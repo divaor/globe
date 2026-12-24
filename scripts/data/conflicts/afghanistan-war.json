@@ -1,0 +1,1156 @@
+{
+  "id": "afghanistan-war",
+  "name": { "en": "War in Afghanistan", "es": "Guerra de Afganistán" },
+  "icon": "🏔️",
+  "era": "contemporary",
+  "region": { "en": "Afghanistan and the borderlands of Pakistan", "es": "Afganistán y las zonas fronterizas de Pakistán" },
+  "start": "2001-10-07",
+  "end": "2021-08-30",
+  "summary": {
+    "en": "After the attacks of 11 September 2001 the United States and its allies drove the Taliban from power in Afghanistan. Twenty years and some 176,000 deaths later the last foreign troops left, and the Taliban ruled again.",
+    "es": "Tras los atentados del 11 de septiembre de 2001, Estados Unidos y sus aliados expulsaron del poder a los talibanes en Afganistán. Veinte años y unos 176 000 muertos después, se fueron las últimas tropas extranjeras y los talibanes volvían a gobernar."
+  },
+  "camera": { "lon": 66.8, "lat": 33.8, "zoom": 6.5 },
+  "sides": [
+    {
+      "id": "taliban",
+      "name": { "en": "Taliban", "es": "Talibanes" },
+      "color": "#57534e",
+      "members": {
+        "en": "The Taliban movement, which ruled most of the country from 1996 to 2001 and called itself the Islamic Emirate of Afghanistan. Al-Qaeda and the Haqqani network fought beside it.",
+        "es": "El movimiento talibán, que gobernó la mayor parte del país entre 1996 y 2001 y se hacía llamar Emirato Islámico de Afganistán. Al Qaeda y la red Haqqani combatieron a su lado."
+      }
+    },
+    {
+      "id": "isk",
+      "name": { "en": "Islamic State (Khorasan)", "es": "Estado Islámico (Jorasán)" },
+      "color": "#7d3c98",
+      "members": {
+        "en": "The Afghan and Pakistani branch of Islamic State, founded in 2015 and hostile to both the Taliban and the government.",
+        "es": "La rama afgana y pakistaní del Estado Islámico, fundada en 2015 y enemiga tanto de los talibanes como del Gobierno."
+      }
+    },
+    {
+      "id": "ttp",
+      "name": { "en": "Pakistani Taliban", "es": "Talibanes pakistaníes" },
+      "color": "#d4a017",
+      "members": {
+        "en": "The Tehrik-e Taliban Pakistan, founded in 2007: a separate movement at war with the Pakistani state.",
+        "es": "El Tehrik e Taliban Pakistan, fundado en 2007: un movimiento distinto, en guerra con el Estado pakistaní."
+      }
+    },
+    {
+      "id": "nato",
+      "name": { "en": "United States and NATO", "es": "Estados Unidos y la OTAN" },
+      "color": "#2e6f9e",
+      "members": {
+        "en": "The United States, the United Kingdom, Germany, Canada, France, Italy, Australia and others: 51 countries in the NATO-led force at its height, with more than 130,000 troops.",
+        "es": "Estados Unidos, el Reino Unido, Alemania, Canadá, Francia, Italia, Australia y otros: 51 países en la fuerza dirigida por la OTAN en su momento de mayor tamaño, con más de 130 000 soldados."
+      }
+    },
+    {
+      "id": "gov",
+      "name": { "en": "Alliance, then Republic", "es": "Alianza, luego República" },
+      "color": "#16a085",
+      "members": {
+        "en": "The armed groups that fought the Taliban before 2001, and from December 2001 the internationally recognised Afghan government with its army and police.",
+        "es": "Los grupos armados que combatían a los talibanes antes de 2001 y, desde diciembre de ese año, el Gobierno afgano reconocido internacionalmente, con su ejército y su policía."
+      }
+    }
+  ],
+  "casualties": {
+    "gov": 69095,
+    "nato": [3468, 3600],
+    "taliban": 52893,
+    "total": 176000,
+    "note": {
+      "en": "Killed in Afghanistan, October 2001 to August 2021: estimates of deaths by direct violence by the Costs of War project (Brown University). Republic: Afghan soldiers and police. Taliban: all opposition fighters. The total includes 46,319 civilians and 3,917 contractors, and leaves out about 67,000 people killed in Pakistan.",
+      "es": "Muertos en Afganistán, de octubre de 2001 a agosto de 2021: estimaciones de muertes por violencia directa del proyecto Costs of War (Universidad de Brown). República: soldados y policías afganos. Talibanes: todos los combatientes de la oposición. El total incluye 46 319 civiles y 3917 contratistas, y no cuenta unos 67 000 muertos en Pakistán."
+    }
+  },
+  "casualtiesNote": {
+    "en": "Nearly all the dead were Afghans. The figures are cautious counts; the true number is probably higher, and they leave out those who died of hunger, disease or lack of care because of the war. The UN mission recorded more than 100,000 civilians killed or injured between 2009 and 2019, most of them by the Taliban and other insurgents, and thousands by Afghan government and international forces. By August 2021 some 5.9 million Afghans had been driven from their homes.",
+    "es": "Casi todos los muertos fueron afganos. Las cifras son recuentos prudentes; el número real es probablemente mayor, y no incluyen a quienes murieron de hambre, enfermedad o falta de atención por la guerra. La misión de la ONU registró más de 100 000 civiles muertos o heridos entre 2009 y 2019, la mayoría a manos de los talibanes y otros insurgentes, y miles a manos de las fuerzas del Gobierno afgano y las internacionales. Hasta agosto de 2021, unos 5,9 millones de afganos habían tenido que dejar sus hogares."
+  },
+  "defs": {
+    "afghanistan": { "a1": "AFG" },
+    "panjshir": {
+      "and": [
+        { "a1": "AFG", "names": ["Parwan", "Kapisa", "Baghlan"] },
+        { "poly": [[69.25, 35.2], [69.5, 35.12], [69.85, 35.25], [70.3, 35.45], [70.6, 36.05], [70.1, 36.05], [69.5, 35.6]] }
+      ]
+    },
+    "alliance": [
+      { "a1": "AFG", "names": ["Badakhshan"] },
+      { "and": [{ "a1": "AFG", "names": ["Takhar"] }, { "poly": [[69.55, 35.0], [71.5, 35.0], [71.5, 38.5], [69.55, 38.5]] }] },
+      {
+        "and": [
+          { "a1": "AFG", "names": ["Parwan", "Kapisa", "Baghlan"] },
+          { "poly": [[69.0, 34.95], [69.35, 34.9], [69.75, 35.15], [70.3, 35.45], [70.6, 36.1], [70.1, 36.1], [69.5, 35.65], [69.0, 35.3]] }
+        ]
+      }
+    ],
+    "capitals": [
+      { "circle": [64.37, 31.58], "km": 22 },
+      { "circle": [65.71, 31.61], "km": 28 },
+      { "circle": [65.87, 32.63], "km": 14 },
+      { "circle": [66.9, 32.1], "km": 14 },
+      { "circle": [68.42, 33.55], "km": 18 },
+      { "circle": [69.22, 33.6], "km": 16 },
+      { "circle": [69.92, 33.33], "km": 18 },
+      { "circle": [68.79, 33.17], "km": 12 },
+      { "circle": [68.87, 36.73], "km": 16 },
+      { "circle": [68.7, 35.94], "km": 18 },
+      { "circle": [69.53, 36.73], "km": 16 },
+      { "circle": [70.58, 37.12], "km": 18 },
+      { "circle": [64.78, 35.92], "km": 16 },
+      { "circle": [65.75, 36.67], "km": 18 },
+      { "circle": [65.93, 36.22], "km": 14 },
+      { "circle": [63.13, 34.99], "km": 14 },
+      { "circle": [62.11, 32.37], "km": 16 },
+      { "circle": [61.86, 30.96], "km": 16 },
+      { "circle": [71.15, 34.87], "km": 12 },
+      { "circle": [70.95, 35.42], "km": 10 },
+      { "circle": [65.25, 34.52], "km": 16 },
+      { "circle": [68.87, 34.4], "km": 12 },
+      { "circle": [69.02, 34.0], "km": 14 }
+    ],
+    "north_helmand": {
+      "and": [
+        { "a1": "AFG", "names": ["Helmand"] },
+        {
+          "poly": [[63.0, 32.35], [63.7, 32.05], [64.2, 31.95], [64.55, 31.9], [64.9, 31.75], [65.3, 31.8], [66.5, 32.3], [66.5, 33.9], [63.0, 33.9]]
+        }
+      ]
+    },
+    "north_kandahar": {
+      "and": [
+        { "a1": "AFG", "names": ["Kandahar"] },
+        {
+          "poly": [[64.4, 31.95], [64.9, 32.0], [65.35, 31.95], [65.8, 32.05], [66.2, 31.95], [66.7, 32.0], [67.2, 32.3], [67.2, 33.3], [64.4, 33.3]]
+        }
+      ]
+    },
+    "panjwai": {
+      "and": [
+        { "a1": "AFG", "names": ["Kandahar"] },
+        { "poly": [[64.5, 31.5], [64.9, 31.35], [65.3, 31.3], [65.55, 31.45], [65.5, 31.7], [65.35, 31.95], [64.9, 32.0], [64.5, 31.95]] }
+      ]
+    },
+    "east_farah": {
+      "and": [
+        { "a1": "AFG", "names": ["Farah"] },
+        { "poly": [[62.55, 31.9], [62.7, 32.3], [62.5, 32.65], [62.75, 32.95], [63.0, 33.4], [64.2, 33.4], [64.2, 31.9]] }
+      ]
+    },
+    "north_badghis": {
+      "and": [
+        { "a1": "AFG", "names": ["Badghis"] },
+        { "poly": [[62.9, 35.45], [63.4, 35.3], [63.75, 35.05], [64.1, 35.0], [64.6, 34.9], [65.0, 35.2], [64.6, 36.4], [62.9, 36.4]] }
+      ]
+    },
+    "west_kunduz": {
+      "and": [
+        { "a1": "AFG", "names": ["Kunduz"] },
+        { "poly": [[67.8, 36.2], [68.45, 36.3], [68.7, 36.55], [68.6, 36.85], [68.85, 37.0], [68.8, 37.4], [67.8, 37.4]] }
+      ]
+    },
+    "north_kunar": {
+      "and": [
+        { "a1": "AFG", "names": ["Kunar"] },
+        { "poly": [[70.5, 34.9], [70.85, 34.95], [71.15, 34.95], [71.7, 34.85], [71.8, 35.5], [70.5, 35.5]] }
+      ]
+    },
+    "zadran": {
+      "and": [
+        { "a1": "AFG", "names": ["Paktia"] },
+        { "poly": [[69.35, 33.0], [69.4, 33.35], [69.5, 33.6], [69.45, 33.85], [69.7, 34.2], [70.4, 34.2], [70.4, 33.0]] }
+      ]
+    },
+    "warduj": {
+      "and": [
+        { "a1": "AFG", "names": ["Badakhshan"] },
+        { "poly": [[70.5, 36.25], [70.9, 36.05], [71.4, 36.1], [71.6, 36.5], [71.45, 36.85], [71.1, 36.9], [70.75, 36.7]] }
+      ]
+    },
+    "faryab_part": {
+      "and": [
+        { "a1": "AFG", "names": ["Faryab"] },
+        { "poly": [[63.4, 35.9], [64.2, 35.75], [64.6, 35.95], [64.9, 36.05], [65.3, 36.3], [65.7, 36.9], [65.0, 37.6], [63.4, 37.0]] }
+      ]
+    },
+    "south_2006": {
+      "minus": [
+        [
+          { "ref": "north_helmand" },
+          { "ref": "panjwai" },
+          { "ref": "north_kandahar" },
+          { "a1": "AFG", "names": ["Urozgan"] },
+          { "a1": "AFG", "names": ["Zabul"] }
+        ],
+        { "ref": "capitals" }
+      ]
+    },
+    "strong_2009": {
+      "minus": [
+        [
+          { "a1": "AFG", "names": ["Helmand", "Kandahar", "Urozgan", "Zabul", "Paktika", "Nuristan", "Maidan Wardak"] },
+          {
+            "and": [
+              { "a1": "AFG", "names": ["Ghazni"] },
+              { "poly": [[67.75, 31.9], [67.6, 32.6], [67.9, 33.05], [68.15, 33.35], [68.3, 33.75], [69.2, 33.75], [69.2, 31.9]] }
+            ]
+          },
+          { "ref": "zadran" },
+          { "ref": "north_kunar" },
+          { "ref": "north_badghis" },
+          { "ref": "east_farah" },
+          { "ref": "west_kunduz" }
+        ],
+        { "ref": "capitals" }
+      ]
+    },
+    "rural_2014": {
+      "minus": [
+        [
+          { "ref": "north_helmand" },
+          { "ref": "north_kandahar" },
+          { "a1": "AFG", "names": ["Urozgan", "Zabul", "Nuristan"] },
+          {
+            "and": [
+              { "a1": "AFG", "names": ["Ghazni"] },
+              { "poly": [[67.75, 31.9], [67.6, 32.6], [67.9, 33.05], [68.15, 33.35], [68.3, 33.75], [69.2, 33.75], [69.2, 31.9]] }
+            ]
+          },
+          {
+            "and": [
+              { "a1": "AFG", "names": ["Paktika"] },
+              { "poly": [[67.9, 31.4], [69.7, 31.4], [69.35, 32.2], [69.2, 32.7], [68.9, 33.0], [67.9, 33.0]] }
+            ]
+          },
+          { "ref": "north_kunar" },
+          { "ref": "north_badghis" },
+          { "ref": "east_farah" },
+          { "ref": "west_kunduz" }
+        ],
+        { "ref": "capitals" }
+      ]
+    },
+    "rural_2015": {
+      "minus": [
+        [
+          { "a1": "AFG", "names": ["Helmand", "Kunduz", "Urozgan", "Zabul", "Nuristan", "Paktika"] },
+          { "ref": "north_kandahar" },
+          {
+            "and": [
+              { "a1": "AFG", "names": ["Ghazni"] },
+              { "poly": [[67.75, 31.9], [67.6, 32.6], [67.9, 33.05], [68.15, 33.35], [68.3, 33.75], [69.2, 33.75], [69.2, 31.9]] }
+            ]
+          },
+          { "ref": "north_kunar" },
+          { "ref": "north_badghis" },
+          { "ref": "east_farah" },
+          { "ref": "faryab_part" },
+          { "ref": "warduj" }
+        ],
+        [
+          { "circle": [64.37, 31.58], "km": 22 },
+          { "circle": [65.87, 32.63], "km": 14 },
+          { "circle": [66.9, 32.1], "km": 14 },
+          { "circle": [68.42, 33.55], "km": 18 },
+          { "circle": [68.79, 33.17], "km": 12 },
+          { "circle": [64.78, 35.92], "km": 16 },
+          { "circle": [63.13, 34.99], "km": 14 },
+          { "circle": [70.95, 35.42], "km": 10 },
+          { "circle": [62.11, 32.37], "km": 16 }
+        ]
+      ]
+    },
+    "rural_2020": {
+      "minus": [
+        [
+          {
+            "a1": "AFG",
+            "names": [
+              "Helmand",
+              "Kandahar",
+              "Urozgan",
+              "Zabul",
+              "Ghazni",
+              "Paktika",
+              "Maidan Wardak",
+              "Logar",
+              "Nuristan",
+              "Kunduz",
+              "Badghis",
+              "Farah",
+              "Faryab",
+              "Sar-e Pol"
+            ]
+          },
+          { "ref": "zadran" },
+          { "ref": "north_kunar" },
+          { "ref": "warduj" },
+          {
+            "and": [
+              { "a1": "AFG", "names": ["Baghlan"] },
+              { "poly": [[68.0, 35.5], [68.5, 35.65], [68.9, 35.75], [69.15, 36.05], [69.3, 36.6], [68.0, 36.8]] }
+            ]
+          },
+          {
+            "and": [
+              { "a1": "AFG", "names": ["Takhar"] },
+              { "poly": [[69.0, 36.3], [69.5, 36.4], [69.75, 36.8], [69.6, 37.2], [69.8, 37.8], [69.0, 37.8]] }
+            ]
+          }
+        ],
+        { "ref": "capitals" }
+      ]
+    },
+    "isk_2015": {
+      "and": [
+        { "a1": "AFG", "names": ["Nangarhar"] },
+        { "poly": [[69.95, 33.85], [71.2, 33.85], [71.2, 34.17], [70.85, 34.2], [70.4, 34.17], [69.95, 34.12]] }
+      ]
+    },
+    "tribal_areas": {
+      "and": [
+        "PAK",
+        {
+          "poly": [[69.2, 31.5], [69.95, 31.6], [70.2, 32.2], [70.45, 32.8], [70.65, 33.2], [70.95, 33.5], [71.4, 33.85], [71.45, 34.25], [71.6, 34.6], [71.4, 35.0], [71.0, 34.95], [69.5, 34.3], [69.0, 32.6]]
+        }
+      ]
+    },
+    "swat": {
+      "and": [
+        "PAK",
+        { "poly": [[72.05, 34.55], [72.35, 34.5], [72.6, 34.62], [72.85, 35.0], [72.75, 35.5], [72.6, 35.8], [72.3, 35.75], [72.15, 35.3]] }
+      ]
+    },
+    "airport": { "circle": [69.21, 34.565], "km": 5 }
+  },
+  "steps": [
+    {
+      "date": "2001-09-09",
+      "title": { "en": "At war since 1979", "es": "En guerra desde 1979" },
+      "text": {
+        "en": "After a Soviet invasion and a civil war, the Taliban rule about nine tenths of Afghanistan and shelter al-Qaeda. On 9 September 2001 al-Qaeda kills their main opponent, Ahmad Shah Massoud.",
+        "es": "Tras una invasión soviética y una guerra civil, los talibanes gobiernan nueve décimas partes de Afganistán y amparan a Al Qaeda. El 9 de septiembre de 2001, Al Qaeda mata a su principal rival, Ahmad Shah Massoud."
+      },
+      "details": {
+        "en": "Soviet troops came in December 1979 to prop up a communist government and left in 1989. The United States, Pakistan and Saudi Arabia armed the mujahideen who fought them. Estimates of the Afghan dead run from half a million to two million, and more than five million people fled. The victorious factions then fought over Kabul and shattered it. The Taliban, a movement of religious students from the south, most of them Pashtuns, promised order. With help from Pakistan they took Kandahar in 1994 and Kabul in 1996. They barred girls from school and women from most work, and in 1998 killed at least 2,000 people in Mazar-i-Sharif, most of them Hazaras. The year before, their opponents in the north had murdered some 2,000 captured Taliban. The Northern Alliance, led by Tajik, Uzbek and Hazara commanders, held out in the north-east. The UN imposed sanctions in 1999 to make the Taliban hand over Osama bin Laden; they refused.",
+        "es": "Las tropas soviéticas llegaron en diciembre de 1979 para sostener a un gobierno comunista y se fueron en 1989. Estados Unidos, Pakistán y Arabia Saudí armaron a los muyahidines que las combatían. Las estimaciones de afganos muertos van de medio millón a dos millones, y más de cinco millones huyeron. Las facciones vencedoras se disputaron luego Kabul y la destrozaron. Los talibanes, un movimiento de estudiantes religiosos del sur, en su mayoría pastunes, prometían orden. Con ayuda de Pakistán tomaron Kandahar en 1994 y Kabul en 1996. Prohibieron la escuela a las niñas y casi todos los trabajos a las mujeres, y en 1998 mataron al menos a 2000 personas en Mazar-i-Sharif, en su mayoría hazaras. Un año antes, sus rivales del norte habían asesinado a unos 2000 talibanes prisioneros. La Alianza del Norte, dirigida por comandantes tayikos, uzbekos y hazaras, resistía en el noreste. En 1999 la ONU impuso sanciones para que los talibanes entregaran a Osama bin Laden; se negaron."
+      },
+      "control": { "taliban": { "minus": [{ "ref": "afghanistan" }, { "ref": "alliance" }] }, "gov": { "ref": "alliance" } },
+      "events": [
+        {
+          "icon": "🪖",
+          "date": "1979-12-27",
+          "text": { "en": "Soviet troops seize Kabul", "es": "Las tropas soviéticas toman Kabul" },
+          "at": [69.17, 34.53]
+        },
+        { "icon": "🏴", "date": "1996-09-27", "text": { "en": "The Taliban take Kabul", "es": "Los talibanes toman Kabul" }, "at": [69.13, 34.5] },
+        {
+          "icon": "🕯️",
+          "date": "1998-08-08",
+          "text": {
+            "en": "Massacre in Mazar-i-Sharif: at least 2,000 killed, most of them Hazaras",
+            "es": "Matanza en Mazar-i-Sharif: al menos 2000 muertos, en su mayoría hazaras"
+          },
+          "at": [67.11, 36.71]
+        },
+        {
+          "icon": "🕯️",
+          "date": "2001-09-09",
+          "text": { "en": "Al-Qaeda assassinates Ahmad Shah Massoud", "es": "Al Qaeda asesina a Ahmad Shah Massoud" },
+          "at": [69.6, 37.25]
+        }
+      ],
+      "camera": { "lon": 66.8, "lat": 33.8, "zoom": 6.5 }
+    },
+    {
+      "date": "2001-11-13",
+      "title": { "en": "The invasion: Kabul falls", "es": "La invasión: cae Kabul" },
+      "text": {
+        "en": "The Taliban will not hand over bin Laden, and on 7 October US and British aircraft begin to bomb. The Northern Alliance, helped by US special forces, takes Mazar-i-Sharif on 9 November and Kabul on the 13th.",
+        "es": "Los talibanes no entregan a Bin Laden y, el 7 de octubre, aviones de EE. UU. y el Reino Unido empiezan a bombardear. La Alianza del Norte, con apoyo de EE. UU., toma Mazar-i-Sharif el 9 de noviembre y Kabul el 13."
+      },
+      "details": {
+        "en": "The Taliban said they needed proof of bin Laden's guilt; President George W. Bush answered that his demands were not open to negotiation. About a thousand US special forces and CIA officers worked with Afghan commanders, some of them on horseback, and called in air strikes. Within a week in November the Taliban lost Mazar-i-Sharif, Taloqan, Bamyan, Herat, Kabul and Jalalabad. In Kabul, music played again and some women uncovered their faces, but many people also remembered the shelling of the 1990s by the same commanders. Kunduz surrendered at the end of the month. Hundreds of Taliban prisoners died in a revolt at the fort of Qala-i-Jangi, and others suffocated or were shot in the lorry containers that General Dostum's men used to move them; he denied a massacre, and their number, from hundreds to 2,000, was never properly investigated. Estimates of the civilians killed by the bombing that autumn and winter run from about 1,000 to more than 3,000.",
+        "es": "Los talibanes dijeron que necesitaban pruebas de la culpa de Bin Laden; el presidente George W. Bush respondió que sus exigencias no se negociaban. Alrededor de mil miembros de las fuerzas especiales y agentes de la CIA trabajaron con comandantes afganos, a veces a caballo, y dirigieron los ataques aéreos. En una semana de noviembre los talibanes perdieron Mazar-i-Sharif, Taloqan, Bamiyán, Herat, Kabul y Jalalabad. En Kabul volvió a sonar música y algunas mujeres se descubrieron el rostro, pero muchos recordaban también los bombardeos de los mismos comandantes en los años noventa. Kunduz se rindió a finales de mes. Cientos de prisioneros talibanes murieron en una revuelta en el fuerte de Qala-i-Jangi, y otros, asfixiados o a tiros en los contenedores en que los trasladaban los hombres del general Dostum; él negó que fuera una matanza, y su número, de cientos a 2000, nunca se investigó a fondo. Las estimaciones de civiles muertos por los bombardeos de ese otoño e invierno van de unos 1000 a más de 3000."
+      },
+      "control": {
+        "taliban": [{ "a1": "AFG", "names": ["Kandahar", "Helmand", "Urozgan", "Zabul"] }, { "a1": "AFG", "names": ["Kunduz"] }],
+        "gov": { "minus": [{ "ref": "afghanistan" }, { "cur": "taliban" }] }
+      },
+      "moves": [
+        { "side": "gov", "path": [[66.6, 35.75], [66.9, 36.2], [67.08, 36.62]], "label": { "en": "Dostum and Atta", "es": "Dostum y Atta" } },
+        {
+          "side": "gov",
+          "path": [[69.27, 35.05], [69.2, 34.8], [69.17, 34.58]],
+          "label": { "en": "From the Panjshir", "es": "Desde el Panjshir" }
+        },
+        { "side": "gov", "path": [[69.75, 36.75], [69.3, 36.75], [68.98, 36.74]] },
+        { "side": "gov", "path": [[63.6, 34.5], [62.9, 34.4], [62.32, 34.36]], "label": { "en": "Ismail Khan", "es": "Ismail Jan" } },
+        {
+          "side": "nato",
+          "by": "air",
+          "path": [[64.6, 28.6], [65.1, 30.0], [65.6, 31.3]],
+          "label": { "en": "US and British aircraft", "es": "Aviones de EE. UU. y el Reino Unido" }
+        }
+      ],
+      "battles": [
+        {
+          "name": { "en": "Fall of Mazar-i-Sharif", "es": "Caída de Mazar-i-Sharif" },
+          "at": [67.11, 36.71],
+          "date": "2001-11-09",
+          "winner": "gov",
+          "result": { "en": "The first big city lost by the Taliban.", "es": "La primera gran ciudad que pierden los talibanes." }
+        },
+        {
+          "name": { "en": "Fall of Kabul", "es": "Caída de Kabul" },
+          "at": [69.17, 34.53],
+          "date": "2001-11-13",
+          "winner": "gov",
+          "result": {
+            "en": "The Taliban leave by night; the Northern Alliance enters almost without a fight.",
+            "es": "Los talibanes se van de noche; la Alianza del Norte entra casi sin combatir."
+          }
+        },
+        {
+          "name": { "en": "Siege of Kunduz", "es": "Sitio de Kunduz" },
+          "at": [68.87, 36.73],
+          "date": "2001-11-26",
+          "winner": "gov",
+          "result": { "en": "The last Taliban city in the north surrenders.", "es": "Se rinde la última ciudad talibán del norte." }
+        },
+        {
+          "name": { "en": "Revolt at Qala-i-Jangi", "es": "Revuelta de Qala-i-Jangi" },
+          "at": [66.98, 36.65],
+          "date": "2001-11-25",
+          "winner": "gov",
+          "casualties": {
+            "taliban": [200, 500],
+            "nato": 1,
+            "note": {
+              "en": "Killed. Taliban and foreign prisoners: estimates; 86 came out alive. The American was the CIA officer Mike Spann, the first US combat death of the war.",
+              "es": "Muertos. Prisioneros talibanes y extranjeros: estimaciones; 86 salieron con vida. El estadounidense fue el agente de la CIA Mike Spann, el primer muerto en combate de su país en la guerra."
+            }
+          }
+        }
+      ],
+      "events": [
+        { "icon": "✈️", "date": "2001-10-07", "text": { "en": "The bombing begins", "es": "Empiezan los bombardeos" }, "at": [65.71, 31.61] }
+      ],
+      "camera": { "lon": 66.8, "lat": 33.8, "zoom": 6.5 }
+    },
+    {
+      "date": "2001-12-17",
+      "title": { "en": "Kandahar, Bonn and Tora Bora", "es": "Kandahar, Bonn y Tora Bora" },
+      "text": {
+        "en": "In Bonn, Afghan leaders choose Hamid Karzai to head a new government; the Taliban are not invited. Kandahar falls two days later. Bin Laden, cornered in the caves of Tora Bora, slips away to Pakistan.",
+        "es": "En Bonn, dirigentes afganos eligen a Hamid Karzai para encabezar un nuevo gobierno; los talibanes no están invitados. Dos días después cae Kandahar. Bin Laden, acorralado en las cuevas de Tora Bora, escapa a Pakistán."
+      },
+      "details": {
+        "en": "The agreement signed on 5 December set out a path to a constitution and elections, and the UN sent a security force, ISAF, at first only to Kabul. Karzai, a Pashtun from a leading family of Kandahar, was then marching on the city with a small band of fighters. The Taliban's leader, Mullah Omar, fled, and many of his men simply went home. Some offered to surrender in return for being left in peace; Washington refused any deal that would spare Omar. Years later diplomats who had been at Bonn, among them the UN's envoy Lakhdar Brahimi, called it a mistake to have left the Taliban out. In the mountains of Tora Bora Afghan militias, a few dozen Western special forces and heavy bombing killed a few hundred al-Qaeda fighters. A US Senate committee's report of 2009 found that bin Laden had been there, and that the refusal to send more US troops let him get away.",
+        "es": "El acuerdo, firmado el 5 de diciembre, trazaba el camino hacia una constitución y unas elecciones, y la ONU autorizó una fuerza de seguridad, la ISAF, al principio solo para Kabul. Karzai, un pastún de una familia influyente de Kandahar, avanzaba entonces hacia la ciudad con un pequeño grupo de combatientes. El jefe talibán, el mulá Omar, huyó, y muchos de sus hombres simplemente se fueron a casa. Algunos ofrecieron rendirse a cambio de que los dejaran en paz; Washington rechazó cualquier acuerdo que perdonara a Omar. Años después, diplomáticos que habían estado en Bonn, como el enviado de la ONU Lajdar Brahimi, dijeron que fue un error dejar fuera a los talibanes. En las montañas de Tora Bora, milicias afganas, unas decenas de soldados de fuerzas especiales occidentales e intensos bombardeos mataron a unos cientos de combatientes de Al Qaeda. Un informe de un comité del Senado de Estados Unidos concluyó en 2009 que Bin Laden había estado allí y que la negativa a enviar más tropas le permitió escapar."
+      },
+      "control": { "taliban": null, "gov": { "ref": "afghanistan" } },
+      "moves": [
+        { "side": "gov", "path": [[65.87, 32.6], [65.75, 32.2], [65.71, 31.72]], "label": { "en": "Karzai", "es": "Karzai" } },
+        { "side": "gov", "path": [[70.42, 34.38], [70.3, 34.25], [70.22, 34.15]] },
+        {
+          "side": "taliban",
+          "path": [[70.2, 34.08], [70.15, 33.95], [70.1, 33.75]],
+          "label": { "en": "Al-Qaeda escapes", "es": "Al Qaeda escapa" }
+        }
+      ],
+      "battles": [
+        {
+          "name": { "en": "Fall of Kandahar", "es": "Caída de Kandahar" },
+          "at": [65.71, 31.61],
+          "date": "2001-12-07",
+          "winner": "gov",
+          "result": {
+            "en": "The Taliban give up the city where their movement began.",
+            "es": "Los talibanes abandonan la ciudad donde nació su movimiento."
+          }
+        },
+        {
+          "name": { "en": "Battle of Tora Bora", "es": "Batalla de Tora Bora" },
+          "at": [70.22, 34.12],
+          "date": "2001-12-06",
+          "winner": "gov",
+          "casualties": {
+            "taliban": [200, 300],
+            "note": {
+              "en": "Killed: al-Qaeda fighters, a rough estimate ('a few hundred').",
+              "es": "Muertos: combatientes de Al Qaeda, estimación aproximada («unos cientos»)."
+            }
+          },
+          "result": { "en": "The caves are taken, but bin Laden escapes.", "es": "Se toman las cuevas, pero Bin Laden escapa." }
+        }
+      ],
+      "events": [
+        {
+          "icon": "📜",
+          "date": "2001-12-05",
+          "text": {
+            "en": "Bonn Agreement: an interim government under Hamid Karzai",
+            "es": "Acuerdo de Bonn: un gobierno interino con Hamid Karzai"
+          },
+          "at": [7.1, 50.73]
+        },
+        {
+          "icon": "🛡️",
+          "date": "2001-12-20",
+          "text": {
+            "en": "The UN authorises an international force, ISAF, for Kabul",
+            "es": "La ONU autoriza una fuerza internacional, la ISAF, para Kabul"
+          },
+          "at": [69.17, 34.53]
+        }
+      ],
+      "camera": { "lon": 67.6, "lat": 33.2, "zoom": 8 }
+    },
+    {
+      "date": "2002-03-02",
+      "title": { "en": "Anaconda and a fragile peace", "es": "Anaconda y una paz frágil" },
+      "text": {
+        "en": "US and Afghan troops fight al-Qaeda and the Taliban in the snow of the Shah-i-Kot valley. Then Washington turns to Iraq. Refugees return, girls go to school, and Afghans vote for the first time in decades.",
+        "es": "Tropas de EE. UU. y afganas combaten a Al Qaeda y a los talibanes en la nieve del valle de Shah-i-Kot. Luego Washington mira hacia Irak. Vuelven refugiados, las niñas van a la escuela y los afganos votan tras décadas."
+      },
+      "details": {
+        "en": "Operation Anaconda, the war's largest battle until then, sent about 2,000 US and 1,000 Afghan troops against far more fighters than expected. Eight Americans died, seven of them on the mountain of Takur Ghar. In the years that followed the country seemed at peace. Millions of refugees came home. An assembly adopted a constitution in January 2004, and in October Karzai won the first direct presidential election. In 2005 women won 68 of the 249 seats in the lower house. But there were few foreign troops, about 8,000 Americans in 2003, when most US forces went to Iraq. Commanders accused of war crimes kept their militias, their share of the opium trade and seats in government. Aid money fed corruption. US forces held prisoners without trial at Bagram, where two Afghans, Habibullah and the taxi driver Dilawar, were beaten to death in December 2002.",
+        "es": "La operación Anaconda, la mayor batalla de la guerra hasta entonces, envió a unos 2000 soldados estadounidenses y 1000 afganos contra muchos más combatientes de los previstos. Murieron ocho estadounidenses, siete de ellos en la montaña de Takur Ghar. En los años siguientes el país parecía en paz. Volvieron millones de refugiados. Una asamblea aprobó una constitución en enero de 2004 y en octubre Karzai ganó las primeras elecciones presidenciales directas. En 2005 las mujeres obtuvieron 68 de los 249 escaños de la cámara baja. Pero había pocas tropas extranjeras: unos 8000 estadounidenses en 2003, cuando el grueso de sus fuerzas fue a Irak. Comandantes acusados de crímenes de guerra conservaron sus milicias, su parte del comercio de opio y puestos en el Gobierno. El dinero de la ayuda alimentó la corrupción. Las fuerzas estadounidenses retenían a presos sin juicio en Bagram, donde dos afganos, Habibullah y el taxista Dilawar, murieron a golpes en diciembre de 2002."
+      },
+      "moves": [
+        {
+          "side": "nato",
+          "path": [[69.26, 34.9], [69.3, 34.2], [69.24, 33.45]],
+          "label": { "en": "Operation Anaconda", "es": "Operación Anaconda" }
+        },
+        { "side": "gov", "path": [[69.2, 33.58], [69.1, 33.45], [69.14, 33.36]] }
+      ],
+      "battles": [
+        {
+          "name": { "en": "Operation Anaconda", "es": "Operación Anaconda" },
+          "at": [69.2, 33.36],
+          "date": "2002-03-02",
+          "winner": "nato",
+          "casualties": {
+            "nato": 8,
+            "taliban": [100, 800],
+            "note": {
+              "en": "Killed. US soldiers; about 80 more were wounded. Taliban and al-Qaeda: estimates differ widely. Some Afghan allies and civilians also died.",
+              "es": "Muertos. Soldados estadounidenses; hubo además unos 80 heridos. Talibanes y Al Qaeda: las estimaciones difieren mucho. Murieron también algunos aliados afganos y civiles."
+            }
+          }
+        }
+      ],
+      "events": [
+        {
+          "icon": "🛡️",
+          "date": "2003-08",
+          "text": { "en": "NATO takes command of ISAF", "es": "La OTAN asume el mando de la ISAF" },
+          "at": [69.17, 34.53]
+        },
+        {
+          "icon": "🗳️",
+          "date": "2004-10-09",
+          "text": { "en": "Hamid Karzai is elected president", "es": "Hamid Karzai es elegido presidente" },
+          "at": [69.13, 34.5]
+        }
+      ],
+      "camera": { "lon": 67.8, "lat": 33.8, "zoom": 8 }
+    },
+    {
+      "date": "2006-09-02",
+      "title": { "en": "The Taliban return", "es": "Vuelven los talibanes" },
+      "text": {
+        "en": "From bases in Pakistan the Taliban rebuild and come back in force to the south. British troops in Helmand and Canadians in Kandahar meet the heaviest fighting since 2001; suicide bombings rise fivefold in a year.",
+        "es": "Desde bases en Pakistán, los talibanes se rehacen y vuelven con fuerza al sur. Británicos en Helmand y canadienses en Kandahar libran los peores combates desde 2001; en un año se quintuplican los atentados suicidas."
+      },
+      "details": {
+        "en": "The Taliban drew on anger at corrupt governors and police, on tribal feuds, on the opium trade and on fear: they burned schools and killed teachers, and murdered those who worked for the government. In 2006 NATO took over the south. British soldiers were scattered in small bases in Sangin, Musa Qala and Now Zad, where whole town centres were wrecked in the fighting. Near Kandahar, Canadians led Operation Medusa, often called NATO's first big land battle. The alliance said it had killed more than 500 Taliban, a figure nobody could check. Suicide attacks rose from 27 in 2005 to 139 in 2006, and most of their victims were civilians. The Taliban also used roadside bombs, which killed farmers and children as well as soldiers. Human Rights Watch counted 116 civilians killed by US and NATO air strikes in 2006 and 321 in 2007. The map shows where each side was strongest; the front was never a line.",
+        "es": "Los talibanes aprovecharon la ira contra gobernadores y policías corruptos, las rencillas tribales, el comercio de opio y el miedo: quemaban escuelas, mataban a maestros y asesinaban a quienes trabajaban para el Gobierno. En 2006 la OTAN se hizo cargo del sur. Los soldados británicos quedaron dispersos en pequeñas bases en Sangin, Musa Qala y Now Zad, y los combates arrasaron el centro de pueblos enteros. Cerca de Kandahar, los canadienses dirigieron la operación Medusa, considerada a menudo la primera gran batalla terrestre de la OTAN. La alianza dijo haber matado a más de 500 talibanes, cifra que nadie pudo comprobar. Los atentados suicidas pasaron de 27 en 2005 a 139 en 2006, y la mayoría de sus víctimas eran civiles. Las bombas en los caminos mataban a campesinos y niños además de soldados. Human Rights Watch contó 116 civiles muertos en ataques aéreos de Estados Unidos y la OTAN en 2006 y 321 en 2007. El mapa muestra dónde era más fuerte cada bando; el frente nunca fue una línea."
+      },
+      "control": { "taliban": { "ref": "south_2006" }, "gov": { "minus": [{ "ref": "afghanistan" }, { "cur": "taliban" }] } },
+      "moves": [
+        { "side": "taliban", "path": [[66.95, 30.3], [66.4, 30.95], [65.9, 31.35]], "label": { "en": "From Quetta", "es": "Desde Quetta" } },
+        { "side": "taliban", "path": [[66.6, 30.1], [65.0, 30.2], [64.2, 31.0]] },
+        {
+          "side": "nato",
+          "path": [[64.25, 31.85], [64.6, 31.98], [64.8, 32.07]],
+          "label": { "en": "British troops", "es": "Tropas británicas" }
+        },
+        { "side": "nato", "path": [[65.68, 31.57], [65.55, 31.56], [65.46, 31.56]] }
+      ],
+      "battles": [
+        {
+          "name": { "en": "Fighting for Sangin", "es": "Combates por Sangin" },
+          "at": [64.83, 32.07],
+          "date": "2006-06",
+          "winner": "none",
+          "casualties": {
+            "nato": [100, 160],
+            "note": {
+              "en": "Killed in the district, 2006 to 2014: more than 100 British soldiers, and later US Marines. The Afghan dead, among them many civilians, were not fully counted.",
+              "es": "Muertos en el distrito, de 2006 a 2014: más de 100 soldados británicos y, después, marines de EE. UU. Los afganos muertos, muchos de ellos civiles, no se contaron por completo."
+            }
+          }
+        },
+        {
+          "name": { "en": "Operation Medusa", "es": "Operación Medusa" },
+          "at": [65.45, 31.56],
+          "date": "2006-09-02",
+          "winner": "nato",
+          "casualties": {
+            "nato": [12, 28],
+            "taliban": [500, 1000],
+            "note": {
+              "en": "Killed. NATO: 12 Canadians in the fighting; the higher figure adds 14 British airmen and others lost at the time. Taliban: NATO's own estimate, not confirmed.",
+              "es": "Muertos. OTAN: 12 canadienses en los combates; la cifra más alta suma a 14 aviadores británicos y otros fallecidos en esos días. Talibanes: estimación de la propia OTAN, sin confirmar."
+            }
+          }
+        }
+      ],
+      "events": [
+        {
+          "icon": "🏴",
+          "date": "2007-02",
+          "text": {
+            "en": "The Taliban seize Musa Qala and hold it until December",
+            "es": "Los talibanes toman Musa Qala y la conservan hasta diciembre"
+          },
+          "at": [64.74, 32.4]
+        }
+      ],
+      "camera": { "lon": 65.6, "lat": 32, "zoom": 11 }
+    },
+    {
+      "date": "2009-05-08",
+      "title": { "en": "Across the Pakistani border", "es": "Al otro lado de la frontera" },
+      "text": {
+        "en": "The Taliban's leaders live in Pakistan, whose army is fighting militants of its own. In 2009 it retakes the Swat valley, and some two million people flee. US drones strike the tribal areas.",
+        "es": "Los jefes talibanes viven en Pakistán, cuyo ejército lucha contra sus propios insurgentes. En 2009 recupera el valle de Swat y unos dos millones de personas huyen. Drones de EE. UU. atacan las zonas tribales."
+      },
+      "details": {
+        "en": "Mullah Omar's council met in and around Quetta, and the Haqqani network worked from North Waziristan. US and Afghan officials accused Pakistan's intelligence service of helping them, to keep India's influence out of Kabul; Pakistan denied it and pointed to its own dead. In 2007 Pakistani militants formed a movement of their own, the TTP, which bombed markets, mosques and army posts and for a time ruled Swat, where it closed girls' schools. A schoolgirl there, Malala Yousafzai, wrote about it; in 2012 a gunman shot her in the head, and she survived. From 2004 the CIA fired missiles from drones at suspects in the tribal areas. Washington said they were precise, but independent groups counted hundreds of civilians among the dead, and many Pakistanis were outraged. Brown University's researchers put the deaths from the war in Pakistan at about 67,000 by 2021, some 24,000 of them civilians.",
+        "es": "El consejo del mulá Omar se reunía en Quetta y sus alrededores, y la red Haqqani actuaba desde Waziristán del Norte. Funcionarios estadounidenses y afganos acusaron al servicio de inteligencia pakistaní de ayudarlos para mantener la influencia de la India lejos de Kabul; Pakistán lo negó y recordó a sus propios muertos. En 2007 los insurgentes pakistaníes formaron su propio movimiento, el TTP, que atacó con bombas mercados, mezquitas y cuarteles y durante un tiempo gobernó Swat, donde cerró escuelas de niñas. Una alumna de allí, Malala Yousafzai, lo contó por escrito; en 2012 un pistolero le disparó en la cabeza, y sobrevivió. Desde 2004 la CIA lanzó misiles desde drones contra sospechosos en las zonas tribales. Washington decía que eran precisos, pero grupos independientes contaron cientos de civiles entre los muertos, y muchos pakistaníes se indignaron. Investigadores de la Universidad de Brown estiman en unos 67 000 los muertos de la guerra en Pakistán hasta 2021, unos 24 000 de ellos civiles."
+      },
+      "control": {
+        "taliban": { "ref": "strong_2009" },
+        "ttp": [{ "ref": "tribal_areas" }, { "ref": "swat" }],
+        "gov": { "minus": [{ "ref": "afghanistan" }, { "cur": "taliban" }] }
+      },
+      "moves": [
+        { "side": "taliban", "path": [[70.05, 33.0], [69.6, 33.35], [69.25, 33.9]], "label": { "en": "Haqqani network", "es": "Red Haqqani" } },
+        { "side": "taliban", "path": [[66.95, 30.3], [66.4, 30.95], [65.9, 31.35]], "label": { "en": "From Quetta", "es": "Desde Quetta" } }
+      ],
+      "battles": [
+        {
+          "name": { "en": "Battle for Swat", "es": "Batalla de Swat" },
+          "at": [72.36, 34.77],
+          "date": "2009-05",
+          "winner": "none",
+          "result": {
+            "en": "The Pakistani army drives the TTP from the valley; about two million people are displaced.",
+            "es": "El ejército pakistaní expulsa al TTP del valle; hay unos dos millones de desplazados."
+          }
+        }
+      ],
+      "events": [
+        {
+          "icon": "🕯️",
+          "date": "2008-08-22",
+          "text": {
+            "en": "US air strike on Azizabad: the UN finds some 90 civilians dead, most of them children",
+            "es": "Ataque aéreo de EE. UU. en Azizabad: la ONU cuenta unos 90 civiles muertos, la mayoría niños"
+          },
+          "at": [62.3, 33.3]
+        },
+        {
+          "icon": "🕯️",
+          "date": "2009-09-04",
+          "text": {
+            "en": "NATO strike on two fuel tankers near Kunduz, ordered by a German officer: about 100 killed, many of them civilians",
+            "es": "Ataque de la OTAN a dos camiones cisterna cerca de Kunduz, ordenado por un oficial alemán: unos 100 muertos, muchos de ellos civiles"
+          },
+          "at": [68.78, 36.6]
+        }
+      ],
+      "camera": { "lon": 69.0, "lat": 33.3, "zoom": 7.5 }
+    },
+    {
+      "date": "2010-02-13",
+      "title": { "en": "The surge and Marja", "es": "El refuerzo y Marja" },
+      "text": {
+        "en": "President Obama sends 30,000 more troops; there are soon about 100,000 Americans. In February 2010 some 15,000 soldiers move on Marja, in Helmand, and later clear districts around Kandahar.",
+        "es": "El presidente Obama envía 30 000 soldados más; pronto hay unos 100 000 estadounidenses. En febrero de 2010, unos 15 000 soldados avanzan sobre Marja, en Helmand, y luego despejan distritos en torno a Kandahar."
+      },
+      "details": {
+        "en": "The plan was to protect towns, win people over and train the Afghan army, and then to leave. Marja's new governor and police were flown in, but the Taliban came back at night, and the fighting went on for months. The UN counted more than 70 civilians killed there between February and April. 2010 and 2011 were the bloodiest years for foreign troops. Night raids on homes killed or captured many Taliban commanders, but also killed people who had nothing to do with them, and shamed families; Karzai demanded that they stop. Some soldiers committed crimes: US soldiers were convicted of murdering civilians in Kandahar province in 2010, and on 11 March 2012 a US sergeant shot dead 16 villagers, nine of them children, in Panjwai. Australia's own inquiry later found credible evidence that its special forces had unlawfully killed 39 Afghans. The Taliban, for their part, murdered officials, elders and teachers. In May 2011 US forces killed bin Laden in Pakistan.",
+        "es": "El plan era proteger las ciudades, ganarse a la población, entrenar al ejército afgano y después marcharse. El nuevo gobernador y los policías de Marja llegaron por aire, pero los talibanes volvían de noche y se combatió durante meses. La ONU contó más de 70 civiles muertos allí entre febrero y abril. 2010 y 2011 fueron los años más sangrientos para las tropas extranjeras. Las incursiones nocturnas en las casas mataron o capturaron a muchos jefes talibanes, pero también mataron a gente ajena a ellos y humillaron a las familias; Karzai exigió que cesaran. Algunos soldados cometieron crímenes: varios militares estadounidenses fueron condenados por asesinar a civiles en la provincia de Kandahar en 2010, y el 11 de marzo de 2012 un sargento mató a tiros a 16 aldeanos, nueve de ellos niños, en Panjwai. Una investigación de la propia Australia halló después indicios creíbles de que sus fuerzas especiales habían matado ilegalmente a 39 afganos. Los talibanes, por su parte, asesinaban a funcionarios, ancianos y maestros. En mayo de 2011, fuerzas estadounidenses mataron a Bin Laden en Pakistán."
+      },
+      "control": { "ttp": { "ref": "tribal_areas" } },
+      "moves": [
+        {
+          "side": "nato",
+          "path": [[64.22, 31.85], [64.15, 31.7], [64.12, 31.55]],
+          "label": { "en": "US Marines and Afghan troops", "es": "Marines y tropas afganas" }
+        },
+        {
+          "side": "nato",
+          "path": [[64.4, 31.9], [64.33, 31.75], [64.25, 31.65]],
+          "label": { "en": "British troops", "es": "Tropas británicas" }
+        },
+        { "side": "nato", "path": [[65.72, 31.68], [65.55, 31.63], [65.35, 31.6]] }
+      ],
+      "battles": [
+        {
+          "name": { "en": "Operation Moshtarak (Marja)", "es": "Operación Moshtarak (Marja)" },
+          "at": [64.12, 31.52],
+          "date": "2010-02-13",
+          "winner": "nato",
+          "result": {
+            "en": "NATO and Afghan troops take the town; the fighting around it goes on for months.",
+            "es": "Las tropas de la OTAN y afganas toman la ciudad; en los alrededores se combate durante meses."
+          }
+        },
+        {
+          "name": { "en": "Offensive around Kandahar", "es": "Ofensiva en torno a Kandahar" },
+          "at": [65.45, 31.6],
+          "date": "2010-09",
+          "winner": "nato",
+          "result": {
+            "en": "The Taliban lose Zhari and Panjwai, their old heartland.",
+            "es": "Los talibanes pierden Zhari y Panjwai, su antiguo bastión."
+          }
+        }
+      ],
+      "events": [
+        {
+          "icon": "🎯",
+          "date": "2011-05-02",
+          "text": {
+            "en": "US forces kill Osama bin Laden in Abbottabad, Pakistan",
+            "es": "Fuerzas de EE. UU. matan a Osama bin Laden en Abbottabad (Pakistán)"
+          },
+          "at": [73.24, 34.17]
+        },
+        {
+          "icon": "🕯️",
+          "date": "2012-03-11",
+          "text": { "en": "A US sergeant kills 16 villagers in Panjwai", "es": "Un sargento estadounidense mata a 16 aldeanos en Panjwai" },
+          "at": [65.5, 31.52]
+        }
+      ],
+      "camera": { "lon": 65.4, "lat": 32, "zoom": 11 }
+    },
+    {
+      "date": "2014-12-28",
+      "title": { "en": "The handover", "es": "El traspaso" },
+      "text": {
+        "en": "NATO ends its combat mission and Afghan forces take over the war, with some 13,000 foreign troops staying to train them. Ashraf Ghani becomes president after a disputed vote and shares power with Abdullah Abdullah.",
+        "es": "La OTAN pone fin a su misión de combate y las fuerzas afganas asumen la guerra; unos 13 000 soldados extranjeros se quedan a entrenarlas. Ashraf Ghani, elegido en un voto disputado, comparte el poder con Abdullah."
+      },
+      "details": {
+        "en": "Afghan soldiers and police had led the fighting since June 2013, and they were already dying in far greater numbers than foreign troops ever had: more than 45,000 between September 2014 and January 2019, President Ghani said later. The army depended on American aircraft, mechanics and money. Some units existed largely on paper, because commanders pocketed the pay of 'ghost soldiers'. Still, Kabul and other cities had changed. Millions of children were at school, more than a third of them girls, there were dozens of newspapers and television channels, and women worked as judges, journalists, police officers and pilots. In the countryside, where most of the fighting was, many families had known little but war, raids and roadside bombs. In parts of the south the surge had pushed the Taliban out of the towns, but as the foreign bases closed one after another they came back.",
+        "es": "Los soldados y policías afganos dirigían los combates desde junio de 2013 y ya morían en número mucho mayor que el de las tropas extranjeras en toda la guerra: más de 45 000 entre septiembre de 2014 y enero de 2019, dijo después el presidente Ghani. El ejército dependía de los aviones, los mecánicos y el dinero de Estados Unidos. Algunas unidades existían sobre todo en el papel, porque sus jefes se quedaban con la paga de «soldados fantasma». Aun así, Kabul y otras ciudades habían cambiado. Millones de niños iban a la escuela, más de un tercio de ellos niñas; había decenas de periódicos y canales de televisión, y las mujeres trabajaban como juezas, periodistas, policías y pilotos. En el campo, donde más se combatía, muchas familias apenas habían conocido otra cosa que la guerra, las incursiones y las bombas en los caminos. En partes del sur, el refuerzo había echado a los talibanes de las ciudades, pero volvieron a medida que cerraban las bases extranjeras."
+      },
+      "control": { "taliban": { "ref": "rural_2014" }, "ttp": null, "gov": { "minus": [{ "ref": "afghanistan" }, { "cur": "taliban" }] } },
+      "events": [
+        {
+          "icon": "🇦🇫",
+          "date": "2013-06-18",
+          "text": { "en": "Afghan forces take the lead across the country", "es": "Las fuerzas afganas asumen el mando en todo el país" },
+          "at": [69.17, 34.53]
+        },
+        {
+          "icon": "🤝",
+          "date": "2014-09-21",
+          "text": { "en": "Ghani and Abdullah agree to share power", "es": "Ghani y Abdullah acuerdan compartir el poder" },
+          "at": [69.13, 34.5]
+        },
+        {
+          "icon": "🚁",
+          "date": "2014-10-26",
+          "text": {
+            "en": "British and US troops leave their great base in Helmand",
+            "es": "Británicos y estadounidenses dejan su gran base en Helmand"
+          },
+          "at": [64.22, 31.86]
+        },
+        {
+          "icon": "🏳️",
+          "date": "2014-12-28",
+          "text": { "en": "NATO's combat mission ends", "es": "Termina la misión de combate de la OTAN" },
+          "at": [69.2, 34.55]
+        }
+      ],
+      "camera": { "lon": 66.8, "lat": 33.8, "zoom": 6.5 }
+    },
+    {
+      "date": "2015-10-03",
+      "title": { "en": "Kunduz, and civilians under fire", "es": "Kunduz: civiles bajo el fuego" },
+      "text": {
+        "en": "The Taliban seize Kunduz for a few days. As Afghan troops fight to retake it, a US aircraft destroys the hospital of Médecins Sans Frontières and kills 42 people. A new enemy, Islamic State, bombs Kabul's Shiites.",
+        "es": "Los talibanes toman Kunduz unos días. En los combates, un avión de EE. UU. destruye el hospital de Médicos Sin Fronteras y mata a 42 personas. Un nuevo enemigo, el Estado Islámico, ataca a los chiíes de Kabul."
+      },
+      "details": {
+        "en": "The dead in the hospital were 24 patients, 14 staff and four relatives who were caring for the sick. The hospital had given its position to all sides. The US military called the strike a mistake; its inquiry found that its forces had broken the law of war, and 16 people were disciplined, none of them prosecuted. Islamic State's Afghan branch, which fought the Taliban as well as the government, held valleys in Nangarhar until 2019. Its bombers sought out Hazaras, most of whom are Shiites: at least 80 were killed at a march in Kabul in July 2016. A lorry bomb in Kabul in May 2017, which nobody claimed, killed more than 90 civilians; a Taliban bomb hidden in an ambulance killed about 100 people in January 2018. When the United States loosened its rules on air strikes in 2017, the number of civilians they killed rose sharply. In every one of these years the UN counted more than 3,000 civilians killed, the largest share by the Taliban.",
+        "es": "Los muertos del hospital eran 24 pacientes, 14 trabajadores y cuatro familiares que cuidaban a los enfermos. El hospital había comunicado su posición a todos los bandos. El ejército estadounidense habló de un error; su investigación concluyó que sus fuerzas habían violado las leyes de la guerra, y sancionó a 16 personas, sin llevar a juicio a ninguna. La rama afgana del Estado Islámico, que combatía tanto a los talibanes como al Gobierno, dominó valles de Nangarhar hasta 2019. Sus terroristas buscaban a los hazaras, en su mayoría chiíes: mataron al menos a 80 en una marcha en Kabul en julio de 2016. Un camión bomba que nadie reivindicó mató a más de 90 civiles en Kabul en mayo de 2017; una bomba talibán oculta en una ambulancia mató a unas 100 personas en enero de 2018. Cuando Estados Unidos relajó en 2017 sus normas sobre ataques aéreos, aumentaron mucho los civiles muertos en ellos. En cada uno de esos años la ONU contó más de 3000 civiles muertos, la mayor parte a manos de los talibanes."
+      },
+      "control": {
+        "taliban": { "ref": "rural_2015" },
+        "isk": { "ref": "isk_2015" },
+        "gov": { "minus": [{ "ref": "afghanistan" }, { "cur": "taliban" }, { "cur": "isk" }] }
+      },
+      "moves": [
+        { "side": "taliban", "path": [[68.4, 36.95], [68.6, 36.85], [68.82, 36.75]] },
+        { "side": "taliban", "path": [[69.05, 36.35], [68.98, 36.55], [68.9, 36.68]] }
+      ],
+      "battles": [
+        {
+          "name": { "en": "Battle of Kunduz", "es": "Batalla de Kunduz" },
+          "at": [68.87, 36.73],
+          "date": "2015-09-28",
+          "winner": "gov",
+          "result": {
+            "en": "The Taliban hold the city for about two weeks, their first provincial capital since 2001; Afghan troops retake it.",
+            "es": "Los talibanes dominan la ciudad unas dos semanas, su primera capital provincial desde 2001; las tropas afganas la recuperan."
+          }
+        }
+      ],
+      "events": [
+        {
+          "icon": "🏥",
+          "date": "2015-10-03",
+          "text": {
+            "en": "US air strike on the MSF hospital in Kunduz: 42 people killed",
+            "es": "Ataque aéreo de EE. UU. al hospital de MSF en Kunduz: 42 muertos"
+          },
+          "at": [68.86, 36.72]
+        },
+        {
+          "icon": "🕯️",
+          "date": "2016-07-23",
+          "text": {
+            "en": "Islamic State bombs a Hazara march in Kabul: at least 80 killed",
+            "es": "El Estado Islámico ataca una marcha hazara en Kabul: al menos 80 muertos"
+          },
+          "at": [69.12, 34.52]
+        },
+        {
+          "icon": "💣",
+          "date": "2017-04-13",
+          "text": {
+            "en": "The US drops its largest conventional bomb on Islamic State tunnels in Nangarhar",
+            "es": "EE. UU. lanza su mayor bomba convencional sobre túneles del Estado Islámico en Nangarhar"
+          },
+          "at": [70.65, 34.07]
+        },
+        {
+          "icon": "🕯️",
+          "date": "2017-05-31",
+          "text": { "en": "Lorry bomb in Kabul: more than 90 civilians killed", "es": "Camión bomba en Kabul: más de 90 civiles muertos" },
+          "at": [69.19, 34.535]
+        },
+        {
+          "icon": "🕯️",
+          "date": "2018-01-27",
+          "text": {
+            "en": "Taliban ambulance bomb in Kabul: about 100 killed",
+            "es": "Bomba talibán en una ambulancia en Kabul: unos 100 muertos"
+          },
+          "at": [69.175, 34.515]
+        }
+      ],
+      "camera": { "lon": 68.6, "lat": 35.2, "zoom": 8.5 }
+    },
+    {
+      "date": "2020-02-29",
+      "title": { "en": "The Doha agreement", "es": "El acuerdo de Doha" },
+      "text": {
+        "en": "In Qatar the United States and the Taliban sign a deal, without the Afghan government: foreign troops will go within 14 months, and the Taliban will not let al-Qaeda threaten other countries from Afghan soil.",
+        "es": "En Catar, Estados Unidos y los talibanes firman un acuerdo sin el Gobierno afgano: las tropas extranjeras se irán en 14 meses y los talibanes no dejarán que Al Qaeda amenace a otros países desde suelo afgano."
+      },
+      "details": {
+        "en": "By then neither side could win. The Taliban held or disputed about half the country, mostly the countryside, while the government kept the cities and provincial capitals. The agreement called for talks among Afghans and for the release of up to 5,000 Taliban prisoners; Ghani, who had not signed it, gave way after months. The talks opened in Doha on 12 September 2020 and went nowhere. Attacks on foreign troops almost stopped, but those on Afghans did not. The UN found that targeted killings rose by about 45 per cent in 2020; judges, journalists and campaigners for women's rights were shot in the streets of Kabul or died in bombs fixed to their cars. In May 2020 gunmen attacked a maternity ward in a Hazara district of the capital and killed 24 people, among them mothers and newborn babies. By January 2021 the United States had cut its force to 2,500 soldiers.",
+        "es": "Para entonces ningún bando podía ganar. Los talibanes dominaban o disputaban cerca de la mitad del país, sobre todo el campo, y el Gobierno conservaba las ciudades y las capitales provinciales. El acuerdo preveía conversaciones entre afganos y la liberación de hasta 5000 presos talibanes; Ghani, que no lo había firmado, cedió al cabo de unos meses. Las conversaciones empezaron en Doha el 12 de septiembre de 2020 y no llevaron a nada. Los ataques a las tropas extranjeras casi cesaron, pero no los ataques a los afganos. La ONU constató que los asesinatos selectivos aumentaron cerca de un 45 por ciento en 2020; jueces, periodistas y defensoras de los derechos de las mujeres morían a tiros en las calles de Kabul o por bombas adosadas a sus autos. En mayo de 2020, unos pistoleros atacaron la sala de maternidad de un barrio hazara de la capital y mataron a 24 personas, entre ellas madres y recién nacidos. En enero de 2021, Estados Unidos había reducido sus fuerzas a 2500 soldados."
+      },
+      "control": { "taliban": { "ref": "rural_2020" }, "isk": null, "gov": { "minus": [{ "ref": "afghanistan" }, { "cur": "taliban" }] } },
+      "events": [
+        {
+          "icon": "📜",
+          "date": "2020-02-29",
+          "text": {
+            "en": "The United States and the Taliban sign an agreement in Doha",
+            "es": "Estados Unidos y los talibanes firman un acuerdo en Doha"
+          },
+          "at": [51.53, 25.29]
+        },
+        {
+          "icon": "🕯️",
+          "date": "2020-05-12",
+          "text": { "en": "Attack on a maternity ward in Kabul: 24 killed", "es": "Ataque a una maternidad en Kabul: 24 muertos" },
+          "at": [69.08, 34.5]
+        },
+        {
+          "icon": "🤝",
+          "date": "2020-09-12",
+          "text": {
+            "en": "Talks between the government and the Taliban open in Doha",
+            "es": "Empiezan en Doha las conversaciones entre el Gobierno y los talibanes"
+          },
+          "at": [51.45, 25.32]
+        }
+      ],
+      "camera": { "lon": 65.5, "lat": 33.4, "zoom": 6 }
+    },
+    {
+      "date": "2021-08-15",
+      "title": { "en": "Ten days in August", "es": "Diez días de agosto" },
+      "text": {
+        "en": "President Biden confirms that US troops will leave. The Taliban overrun the countryside, then take one provincial capital after another from 6 August. On the 15th Ghani flees and they enter Kabul without a battle.",
+        "es": "El presidente Biden confirma la salida de las tropas. Los talibanes se hacen con el campo y, desde el 6 de agosto, con una capital provincial tras otra. El 15, Ghani huye y entran en Kabul sin batalla."
+      },
+      "details": {
+        "en": "On 14 April Biden said that he would not hand the war on to a fifth president. The contractors who kept the Afghan air force flying left with the troops, and the great base at Bagram emptied in one night in early July. Many outposts, short of food, ammunition and pay, gave up after elders arranged their surrender; others fought to the end. Zaranj fell on 6 August, Kunduz on the 8th, Ghazni and Herat on the 12th, Kandahar and Lashkar Gah by the 13th, Mazar-i-Sharif on the 14th and Jalalabad on the morning of the 15th. In the first half of 2021 women and children were nearly half of all civilian casualties, and a bombing at a girls' school in a Hazara part of Kabul, on 8 May, killed at least 85 people, most of them pupils. Critics blame the Doha deal, the way the withdrawal was done, or the corruption of the government; most accounts blame all three.",
+        "es": "El 14 de abril, Biden dijo que no dejaría la guerra a un quinto presidente. Con las tropas se fueron los contratistas que mantenían en vuelo a la fuerza aérea afgana, y la gran base de Bagram se vació en una noche a comienzos de julio. Muchos puestos, sin comida, munición ni paga, se entregaron tras la mediación de los ancianos; otros lucharon hasta el final. Zaranj cayó el 6 de agosto; Kunduz, el 8; Ghazni y Herat, el 12; Kandahar y Lashkar Gah, a más tardar el 13; Mazar-i-Sharif, el 14, y Jalalabad, la mañana del 15. En el primer semestre de 2021, casi la mitad de las víctimas civiles fueron mujeres y niños, y un atentado contra una escuela de niñas en un barrio hazara de Kabul, el 8 de mayo, mató al menos a 85 personas, en su mayoría alumnas. Los críticos culpan al acuerdo de Doha, a la forma de la retirada o a la corrupción del Gobierno; la mayoría de los análisis, a las tres cosas."
+      },
+      "control": {
+        "taliban": { "minus": [{ "ref": "afghanistan" }, { "ref": "panjshir" }, { "ref": "airport" }] },
+        "nato": { "ref": "airport" },
+        "gov": { "ref": "panjshir" }
+      },
+      "moves": [
+        {
+          "side": "taliban",
+          "path": [[62.5, 31.3], [62.1, 31.1], [61.9, 30.99]],
+          "label": { "en": "6 August: Zaranj", "es": "6 de agosto: Zaranj" }
+        },
+        {
+          "side": "taliban",
+          "path": [[68.5, 37.05], [68.7, 36.9], [68.85, 36.76]],
+          "label": { "en": "8 August: Kunduz", "es": "8 de agosto: Kunduz" }
+        },
+        {
+          "side": "taliban",
+          "path": [[62.6, 33.4], [62.4, 33.9], [62.22, 34.28]],
+          "label": { "en": "12 August: Herat", "es": "12 de agosto: Herat" }
+        },
+        { "side": "taliban", "path": [[65.3, 31.65], [65.5, 31.63], [65.67, 31.62]], "label": { "en": "Kandahar", "es": "Kandahar" } },
+        { "side": "taliban", "path": [[68.42, 33.6], [68.75, 34.15], [69.1, 34.47]], "label": { "en": "To Kabul", "es": "Hacia Kabul" } },
+        { "side": "taliban", "path": [[70.4, 34.45], [69.9, 34.55], [69.27, 34.53]] }
+      ],
+      "battles": [
+        {
+          "name": { "en": "Lashkar Gah and Kandahar", "es": "Lashkar Gah y Kandahar" },
+          "at": [65.71, 31.61],
+          "date": "2021-08-13",
+          "winner": "taliban",
+          "result": {
+            "en": "After weeks of street fighting and air strikes the south is lost.",
+            "es": "Tras semanas de combates en las calles y ataques aéreos, se pierde el sur."
+          }
+        },
+        {
+          "name": { "en": "Fall of Mazar-i-Sharif", "es": "Caída de Mazar-i-Sharif" },
+          "at": [67.11, 36.71],
+          "date": "2021-08-14",
+          "winner": "taliban"
+        },
+        {
+          "name": { "en": "Fall of Kabul", "es": "Caída de Kabul" },
+          "at": [69.17, 34.53],
+          "date": "2021-08-15",
+          "winner": "taliban",
+          "result": { "en": "The president flees and the Republic comes to an end.", "es": "El presidente huye y la República llega a su fin." }
+        }
+      ],
+      "events": [
+        {
+          "icon": "📢",
+          "date": "2021-04-14",
+          "text": {
+            "en": "President Biden announces that all US troops will leave",
+            "es": "El presidente Biden anuncia la salida de todas las tropas"
+          }
+        },
+        {
+          "icon": "🕯️",
+          "date": "2021-05-08",
+          "text": {
+            "en": "Bombs at a girls' school in Kabul: at least 85 killed",
+            "es": "Bombas ante una escuela de niñas en Kabul: al menos 85 muertos"
+          },
+          "at": [69.06, 34.49]
+        }
+      ],
+      "camera": { "lon": 66.6, "lat": 33.8, "zoom": 6.5 }
+    },
+    {
+      "date": "2021-08-30",
+      "title": { "en": "The airport and the last flight", "es": "El aeropuerto y el último vuelo" },
+      "text": {
+        "en": "Tens of thousands of people crowd Kabul airport, and more than 120,000 are flown out. On 26 August an Islamic State bomber kills some 170 Afghans and 13 US troops at Abbey Gate. The last US aircraft leaves on the 30th.",
+        "es": "Una multitud se agolpa en el aeropuerto de Kabul y más de 120 000 personas salen por aire. El 26 de agosto, un atacante del Estado Islámico mata a unos 170 afganos y 13 militares de EE. UU. El 30 parte el último avión."
+      },
+      "details": {
+        "en": "On 16 August people ran beside a US transport aircraft and clung to it, and some fell to their deaths. For two weeks families stood day and night in a sewage canal by the walls, holding up papers and children to the soldiers. Many who had worked with foreign armies, embassies and newspapers got out; many more did not. On the 26th a single suicide bomber struck the crowd at Abbey Gate. Three days later a US drone fired at a car in Kabul that was said to carry another bomb. It was driven by an aid worker, Zemari Ahmadi, who was coming home; he and nine members of his family died, seven of them children. The Pentagon at first defended the strike and later called it 'a tragic mistake'. The last aircraft left a minute before midnight on 30 August, and Taliban fighters fired into the air. Only the Panjshir valley still resisted; the Taliban took its main town a week later.",
+        "es": "El 16 de agosto hubo gente que corrió junto a un avión militar estadounidense y se aferró a él, y algunas personas murieron al caer. Durante dos semanas, familias enteras aguardaron día y noche en un canal de aguas residuales junto a los muros, mostrando a los soldados sus papeles y a sus hijos. Muchos de los que habían trabajado con ejércitos, embajadas y periódicos extranjeros lograron salir; muchos más, no. El 26, un solo atacante suicida golpeó a la multitud en la puerta Abbey. Tres días después, un dron estadounidense disparó en Kabul contra un auto que supuestamente llevaba otra bomba. Lo conducía un cooperante, Zemari Ahmadi, que volvía a casa; murieron él y nueve familiares, siete de ellos niños. El Pentágono defendió primero el ataque y luego lo llamó «un trágico error». El último avión partió un minuto antes de la medianoche del 30 de agosto, y combatientes talibanes dispararon al aire. Solo resistía el valle del Panjshir; los talibanes tomaron su capital una semana después."
+      },
+      "control": {
+        "taliban": { "minus": [{ "ref": "afghanistan" }, { "ref": "panjshir" }, { "ref": "airport" }] },
+        "nato": { "ref": "airport" },
+        "gov": { "ref": "panjshir" }
+      },
+      "moves": [
+        {
+          "side": "nato",
+          "by": "air",
+          "path": [[69.21, 34.56], [68.2, 31.5], [66.0, 28.2], [60.0, 25.0]],
+          "label": { "en": "The airlift", "es": "El puente aéreo" }
+        },
+        {
+          "side": "taliban",
+          "path": [[69.2, 34.95], [69.3, 35.15], [69.48, 35.28]],
+          "label": { "en": "Panjshir, 6 September", "es": "Panjshir, 6 de septiembre" }
+        }
+      ],
+      "battles": [
+        {
+          "name": { "en": "Panjshir valley", "es": "Valle del Panjshir" },
+          "at": [69.5, 35.3],
+          "date": "2021-09-06",
+          "winner": "taliban",
+          "result": { "en": "The last area outside Taliban control falls.", "es": "Cae la última zona fuera del control talibán." }
+        }
+      ],
+      "events": [
+        {
+          "icon": "🕯️",
+          "date": "2021-08-26",
+          "text": {
+            "en": "Bombing at Abbey Gate: about 170 Afghans and 13 US service members killed",
+            "es": "Atentado en la puerta Abbey: mueren unos 170 afganos y 13 militares de EE. UU."
+          },
+          "at": [69.225, 34.558]
+        },
+        {
+          "icon": "🕯️",
+          "date": "2021-08-29",
+          "text": {
+            "en": "A US drone strike in Kabul kills 10 civilians, seven of them children",
+            "es": "Un dron de EE. UU. mata en Kabul a 10 civiles, siete de ellos niños"
+          },
+          "at": [69.16, 34.57]
+        },
+        {
+          "icon": "✈️",
+          "date": "2021-08-30",
+          "text": { "en": "The last US aircraft leaves Kabul", "es": "El último avión estadounidense sale de Kabul" },
+          "at": [69.21, 34.565]
+        }
+      ],
+      "camera": { "lon": 68.9, "lat": 34.6, "zoom": 14 }
+    },
+    {
+      "date": "2026-08",
+      "title": { "en": "After the war", "es": "Después de la guerra" },
+      "text": {
+        "en": "The Taliban rule the whole country. Girls may not study beyond primary school, women are shut out of most jobs and public life, and about one Afghan in three goes hungry.",
+        "es": "Los talibanes gobiernan todo el país. Las niñas no pueden estudiar más allá de la primaria, las mujeres están excluidas de la mayoría de los empleos y de la vida pública, y uno de cada tres afganos pasa hambre."
+      },
+      "details": {
+        "en": "The fighting that had killed thousands every year largely stopped, though Islamic State went on bombing, above all Hazaras. The Taliban promised an amnesty, but human rights groups and the UN have documented killings and arrests of former soldiers and officials. Girls over about 12 have been kept out of school since 2021, and women out of universities since December 2022; in August 2026 UNESCO counted 2.4 million girls shut out. In July 2025 the International Criminal Court issued arrest warrants for the Taliban's leader, Hibatullah Akhundzada, and their chief justice for persecuting women and girls. The Taliban reject the court and say that these are internal matters settled by Islamic law; many Muslim governments and scholars disagree. When the war ended so did most foreign aid, and the central bank's reserves abroad were frozen. In August 2026 the UN said that 14 million people faced acute hunger. Iran and Pakistan have meanwhile sent millions of Afghans back.",
+        "es": "Cesaron en gran medida los combates que cada año mataban a miles de personas, aunque el Estado Islámico siguió atentando, sobre todo contra los hazaras. Los talibanes prometieron una amnistía, pero organizaciones de derechos humanos y la ONU han documentado asesinatos y detenciones de antiguos soldados y funcionarios. Las niñas de más de unos 12 años no van a la escuela desde 2021, ni las mujeres a la universidad desde diciembre de 2022; en agosto de 2026 la UNESCO contó 2,4 millones de niñas excluidas. En julio de 2025, la Corte Penal Internacional dictó órdenes de arresto contra el líder talibán, Hibatullah Ajundzada, y el presidente de su Tribunal Supremo por perseguir a mujeres y niñas. Los talibanes rechazan a la corte y dicen que son asuntos internos regidos por la ley islámica; muchos gobiernos y sabios musulmanes discrepan. Con la guerra terminó también la mayor parte de la ayuda, y se congelaron las reservas del banco central en el extranjero. En agosto de 2026, la ONU dijo que 14 millones de personas sufrían hambre aguda. Irán y Pakistán, entretanto, han devuelto a millones de afganos."
+      },
+      "aftermath": true,
+      "control": { "taliban": { "ref": "afghanistan" }, "nato": null, "gov": null },
+      "events": [
+        {
+          "icon": "🚸",
+          "date": "2021-09-18",
+          "text": { "en": "Secondary schools reopen for boys only", "es": "Las escuelas secundarias reabren solo para los varones" },
+          "at": [69.17, 34.53]
+        },
+        {
+          "icon": "🎓",
+          "date": "2022-12-20",
+          "text": { "en": "Women are barred from universities", "es": "Se prohíbe a las mujeres ir a la universidad" },
+          "at": [69.13, 34.52]
+        },
+        {
+          "icon": "⚖️",
+          "date": "2025-07-08",
+          "text": {
+            "en": "The International Criminal Court orders the arrest of two Taliban leaders",
+            "es": "La Corte Penal Internacional ordena detener a dos dirigentes talibanes"
+          },
+          "at": [4.3, 52.1]
+        }
+      ],
+      "camera": { "lon": 66.8, "lat": 33.8, "zoom": 6 }
+    }
+  ],
+  "outcome": {
+    "en": "The war, often called the longest the United States has fought, ended with the Taliban back in power. Bin Laden was dead and al-Qaeda much weakened, but the state that 51 countries had helped to build fell in days. For two decades millions of Afghan children, girls among them, had gone to school, and some 176,000 people had been killed. Afghans are left with a government that few countries recognise, a hungry country, and one of the world's largest refugee populations.",
+    "es": "La guerra, considerada a menudo la más larga librada por Estados Unidos, terminó con los talibanes de nuevo en el poder. Bin Laden había muerto y Al Qaeda estaba muy debilitada, pero el Estado que 51 países habían ayudado a construir cayó en días. Durante dos décadas, millones de niños y niñas afganos habían ido a la escuela, y habían muerto en la guerra unas 176 000 personas. Los afganos quedan con un gobierno que pocos países reconocen, un país hambriento y una de las mayores poblaciones de refugiados del mundo."
+  },
+  "sources": [
+    {
+      "title": "Costs of War, Brown University: Human Cost of Post-9/11 Wars, Direct War Deaths (September 2021)",
+      "url": "https://costsofwar.watson.brown.edu/sites/default/files/papers/Costs-of-War_Direct-War-Deaths_9-1-21.pdf"
+    },
+    {
+      "title": "Costs of War, Brown University: Civilians killed and displaced",
+      "url": "https://costsofwar.watson.brown.edu/costs/human/civilians-killed-displaced"
+    },
+    { "title": "Council on Foreign Relations: The U.S. War in Afghanistan, 1999-2021", "url": "https://www.cfr.org/timeline/us-war-afghanistan" },
+    { "title": "NATO: ISAF's mission in Afghanistan (2001-2014)", "url": "https://www.nato.int/cps/en/natohq/topics_69366.htm" },
+    {
+      "title": "UN News: Afghanistan, civilian casualties exceed 10,000 for sixth straight year (2020)",
+      "url": "https://news.un.org/en/story/2020/02/1057921"
+    },
+    {
+      "title": "UN News: 'Disturbing spike' in Afghan civilian casualties after peace talks began (2021)",
+      "url": "https://news.un.org/en/node/1085442"
+    },
+    {
+      "title": "Human Rights Watch: 'Troops in Contact', airstrikes and civilian deaths in Afghanistan (2008)",
+      "url": "https://www.hrw.org/report/2008/09/08/troops-contact/airstrikes-and-civilian-deaths-afghanistan"
+    },
+    {
+      "title": "Human Rights Watch: World Report 2011, Afghanistan",
+      "url": "https://www.hrw.org/world-report/2011/country-chapters/afghanistan"
+    },
+    {
+      "title": "Médecins Sans Frontières: 42 people killed in the US airstrikes on Kunduz hospital",
+      "url": "https://www.msf.org/kunduz-updated-death-toll-42-people-killed-us-airstrikes-kunduz-hospital"
+    },
+    {
+      "title": "Human Rights Watch: World Report 2017, Afghanistan",
+      "url": "https://www.hrw.org/world-report/2017/country-chapters/afghanistan"
+    },
+    {
+      "title": "Al Jazeera: Mapping the advance of the Taliban (August 2021)",
+      "url": "https://www.aljazeera.com/news/2021/8/15/afghanistan-mapping-the-advance-of-the-taliban-interactive"
+    },
+    {
+      "title": "Human Rights Watch: World Report 2022, Afghanistan",
+      "url": "https://www.hrw.org/world-report/2022/country-chapters/afghanistan"
+    },
+    {
+      "title": "Human Rights Watch: World Report 2026, Afghanistan",
+      "url": "https://www.hrw.org/world-report/2026/country-chapters/afghanistan"
+    },
+    {
+      "title": "PBS NewsHour / AP: 2.4 million Afghan girls shut out of secondary school (August 2026)",
+      "url": "https://www.pbs.org/newshour/world/2-4-million-afghan-girls-shut-out-of-secondary-school-during-5-years-of-taliban-rule-un-says"
+    },
+    { "title": "UN News: hunger in Afghanistan (August 2026)", "url": "https://news.un.org/en/story/2026/08/1168069" }
+  ]
+}
