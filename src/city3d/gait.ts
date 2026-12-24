@@ -31,6 +31,9 @@ export const CLIPS = {
   hold: { rows: 32, seconds: 1 },
   tread: { rows: 32, seconds: 1.5 },
   sweep: { rows: 32, seconds: 1.9 },
+  // Work outside the walls (Phase 4, step 4).
+  hoe: { rows: 32, seconds: 2.5 }, reap: { rows: 24, seconds: 2.3 }, prune: { rows: 24, seconds: 3.4 }, pick: { rows: 32, seconds: 4.2 }, pluck: { rows: 32, seconds: 4.6 },
+  plough: { rows: 32, seconds: 1 }, scull: { rows: 24, seconds: 2.7 }, sit: { rows: 12, seconds: 7 }, mend: { rows: 24, seconds: 3.1 }, lean: { rows: 12, seconds: 9 }, tally: { rows: 24, seconds: 5 },
 } as const;
 export type Clip = keyof typeof CLIPS;
 const NAMES = Object.keys(CLIPS) as Clip[];
@@ -137,6 +140,14 @@ function standing(p: number, m: Manner, on: number, sway = 1): Moment {
   return { turn, free, aside: on * 0.026 };
 }
 
+/** Seated on something knee-high, the feet on the ground. */
+function seated(p: number, m: Manner): Moment {
+  const o = standing(p, m, 1, 0.4), b = Math.sin(p * TAU * 2);
+  o.aside = 0;
+  o.turn.pelvis = q(4); o.turn.spine_01 = q(-6 - m.stoop * 0.4); o.turn.spine_02 = q(-6 + 0.6 * b - m.stoop * 0.3); o.turn.spine_03 = q(-3);
+  for (const [a, sx] of [['l', 1], ['r', -1]] as const) { o.free[`thigh_${a}`] = q(78 + 4 * sx, 0, sx * 6); o.turn[`calf_${a}`] = q(-80 - 5 * sx); o.turn[`foot_${a}`] = q(2, sx * 7); o.turn[`ball_${a}`] = q(0); }
+  return o;
+}
 const bump = (p: number, at: number, wide: number) => { const d = Math.abs(((p - at + 1.5) % 1) - 0.5) / wide; return d < 1 ? (1 + Math.cos(d * Math.PI)) / 2 : 0; };
 
 const POSES: Record<Clip, (p: number, m: Manner) => Moment> = {
@@ -184,6 +195,102 @@ const POSES: Record<Clip, (p: number, m: Manner) => Moment> = {
     o.turn.pelvis = q(1, 5 * s, -4 * s); o.turn.spine_01 = q(-7, -2 * s, 2 * s); o.turn.spine_02 = q(-6, -4 * s, 2 * s); o.turn.spine_03 = q(-4, -3 * s, 1.5 * s);
     o.turn.head = q(-7 + 3 * Math.sin(w * 2), 0, 0);
     o.aside = -0.03 * s;
+    return o;
+  },
+  // Breaking up the ground: the hoe up over the shoulder, down before the left foot, and drawn back (country.ts holds it).
+  hoe: (p, m) => {
+    const o = standing(p, m, 1, 0), up = bump(p, 0.36, 0.34), hit = bump(p, 0.6, 0.14), bend = 36 - 25 * up + 9 * hit;
+    o.aside = 0.01;
+    o.turn.pelvis = q(-6 - 3 * hit, 8, 0); o.turn.spine_01 = q(-bend * 0.38, -3); o.turn.spine_02 = q(-bend * 0.36, -4 + 5 * up); o.turn.spine_03 = q(-bend * 0.26, 4 * up);
+    o.turn.neck_01 = q(4); o.turn.head = q(-8 + 6 * up);
+    o.free.thigh_l = q(27 + 3 * hit, 0, 5); o.turn.calf_l = q(-24 - 5 * hit); o.turn.foot_l = q(2, 6); o.free.thigh_r = q(-9, 0, -6); o.turn.calf_r = q(-13); o.turn.foot_r = q(16, -14); o.turn.ball_r = q(10);
+    o.free.upperarm_r = q(14 + 58 * up, 0, 5); o.turn.lowerarm_r = q(84 + 12 * up, 26, 0); o.turn.hand_r = q(-10);
+    o.free.upperarm_l = q(46 + 62 * up, 0, -3); o.turn.lowerarm_l = q(20 + 22 * up, -12, 0); o.turn.hand_l = q(-6);
+    return o;
+  },
+  // Reaping: bent double, the left hand full of stalks, the sickle drawn through them with the right.
+  reap: (p, m) => {
+    const o = standing(p, m, 1, 0), s = Math.sin(p * TAU), cut = bump(p, 0.45, 0.22);
+    o.aside = 0.015 * s;
+    o.turn.pelvis = q(-22, 4 * s); o.turn.spine_01 = q(-21, 4 * s); o.turn.spine_02 = q(-19, 6 * s); o.turn.spine_03 = q(-12, 5 * s); o.turn.neck_01 = q(12); o.turn.head = q(6, -4 * s);
+    o.free.thigh_l = q(34, 0, 9); o.turn.calf_l = q(-42); o.turn.foot_l = q(8, 9); o.free.thigh_r = q(10, 0, -9); o.turn.calf_r = q(-36); o.turn.foot_r = q(20, -10); o.turn.ball_r = q(6);
+    o.free.upperarm_l = q(34 + 7 * s, 0, 2); o.turn.lowerarm_l = q(16 + 9 * cut, -10, 0); o.turn.hand_l = q(12);
+    o.free.upperarm_r = q(24 + 14 * cut, 0, -26 + 38 * cut); o.turn.lowerarm_r = q(26 + 14 * cut, 22, 0); o.turn.hand_r = q(6, 20 * cut, 0);
+    return o;
+  },
+  // At a vine: the left hand on a cane, the knife drawn towards one with the right, not chopped (Columella 4.25).
+  prune: (p, m) => {
+    const o = standing(p, m, 1, 0.5), pull = bump(p, 0.3, 0.12) + bump(p, 0.62, 0.12), s = Math.sin(p * TAU);
+    o.turn.spine_01 = q(-7); o.turn.spine_02 = q(-7, 4 * s); o.turn.spine_03 = q(-6, 3 * s); o.turn.head = q(-12, 5 * s);
+    o.free.upperarm_l = q(47 + 5 * s, 0, -5); o.turn.lowerarm_l = q(38 + 6 * s, -20, 0); o.turn.hand_l = q(10);
+    o.free.upperarm_r = q(50 - 24 * pull, 0, 5); o.turn.lowerarm_r = q(34 + 42 * pull, 24, 0); o.turn.hand_r = q(8 - 16 * pull);
+    return o;
+  },
+  // Grapes off a low vine, or olives and weeds off the ground: a hand among the leaves, then down to the basket.
+  pick: (p, m) => {
+    const o = standing(p, m, 1, 0.4), down = bump(p, 0.74, 0.24), s = Math.sin(p * TAU * 2);
+    o.turn.pelvis = q(-10); o.turn.spine_01 = q(-13 - 5 * down); o.turn.spine_02 = q(-12 - 5 * down, -8 * down); o.turn.spine_03 = q(-8, -7 * down); o.turn.head = q(-4 - 9 * down, -10 * down);
+    o.free.thigh_l = q(22, 0, 4); o.turn.calf_l = q(-24); o.turn.foot_l = q(2, 7); o.free.thigh_r = q(5, 0, -4); o.turn.calf_r = q(-19); o.turn.foot_r = q(14, -9);
+    o.free.upperarm_l = q(52 + 3 * s, 0, -4); o.turn.lowerarm_l = q(27 + 6 * s, -16, 0);
+    o.free.upperarm_r = q(56 - 44 * down + 3 * s, 0, -8 * down); o.turn.lowerarm_r = q(26 + 14 * down - 5 * s, 20, 0); o.turn.hand_r = q(10 * down);
+    return o;
+  },
+  // Off a tree: an arm up among the branches, the fruit into the basket on the hip.
+  pluck: (p, m) => {
+    const o = standing(p, m, 1, 0.5), up = 1 - bump(p, 0.75, 0.27), s = Math.sin(p * TAU * 3);
+    o.turn.spine_01 = q(1 + 4 * up); o.turn.spine_02 = q(1 + 5 * up, 3 * up); o.turn.spine_03 = q(4 * up, 5 * up); o.turn.neck_01 = q(7 * up); o.turn.head = q(20 * up - 14 * (1 - up), -5 + 6 * up);
+    o.free.upperarm_r = q(24 + 128 * up + 3 * s, 0, 8 - 14 * up); o.turn.lowerarm_r = q(66 - 40 * up, 24 * (1 - up), 0); o.turn.hand_r = q(14 * up);
+    o.free.upperarm_l = q(8, 0, 13); o.turn.lowerarm_l = q(78, -30, 0); o.turn.hand_l = q(6);
+    return o;
+  },
+  // Behind the plough, the right hand on its handle, a rod in the left.
+  plough: (p, m) => {
+    const o = walk(p, { ...m, stride: 0.72, stoop: 13, arms: 0.3 }), s = Math.sin(p * TAU);
+    o.free.upperarm_r = q(27 + 2 * s, 0, 3); o.turn.lowerarm_r = q(34 - 3 * s, 8, 0); o.turn.hand_r = q(-16);
+    o.free.upperarm_l = q(12 + 3 * s, 0, 3); o.turn.lowerarm_l = q(72, -8, 0);
+    o.turn.head = q(5, 4 * s);
+    return o;
+  },
+  // At the oars, one's back to where the boat goes: out over the knees, then back with bent arms.
+  scull: (p, m) => {
+    const o = standing(p, m, 1, 0), pull = 0.5 - 0.5 * Math.cos(p * TAU), drive = Math.sin(p * TAU);
+    o.aside = 0;
+    o.turn.pelvis = q(-9 + 15 * pull); o.turn.spine_01 = q(-11 + 14 * pull); o.turn.spine_02 = q(-9 + 10 * pull); o.turn.spine_03 = q(-5 + 6 * pull); o.turn.head = q(9 - 10 * pull, 6 * drive);
+    for (const [a, sx] of [['l', 1], ['r', -1]] as const) {
+      o.free[`thigh_${a}`] = q(76, 0, sx * 7); o.turn[`calf_${a}`] = q(-46); o.turn[`foot_${a}`] = q(-22, sx * 5); o.turn[`ball_${a}`] = q(0);
+      o.free[`upperarm_${a}`] = q(66 - 58 * pull, 0, sx * (2 + 9 * pull)); o.turn[`lowerarm_${a}`] = q(12 + 76 * pull, sx * 6, 0); o.turn[`hand_${a}`] = q(-14);
+    }
+    return o;
+  },
+  // Seated, the hands in the lap.
+  sit: (p, m) => {
+    const o = seated(p, m), s = Math.sin(p * TAU);
+    for (const [a, sx] of [['l', 1], ['r', -1]] as const) { o.free[`upperarm_${a}`] = q(17 + s, 0, -2 * sx); o.turn[`lowerarm_${a}`] = q(48, -30 * sx, 0); o.turn[`hand_${a}`] = q(8); }
+    o.turn.head = q(-3, 13 * s, 0);
+    return o;
+  },
+  // Seated at a net or some such, a needle in and out.
+  mend: (p, m) => {
+    const o = seated(p, m), s = Math.sin(p * TAU), c = Math.cos(p * TAU);
+    o.free.upperarm_l = q(30 + 3 * c, 0, -3); o.turn.lowerarm_l = q(50 - 4 * c, -18, 0);
+    o.free.upperarm_r = q(30 + 9 * s, 0, 2 - 9 * c); o.turn.lowerarm_r = q(54 + 12 * c, 20, 0); o.turn.hand_r = q(9 * s);
+    o.turn.spine_02 = q(-13); o.turn.head = q(-17 + 4 * s, 3 * c, 0);
+    return o;
+  },
+  // Leaning on a staff.
+  lean: (p, m) => {
+    const o = standing(p, m, -1, 0.7), s = Math.sin(p * TAU);
+    o.turn.spine_01 = q(-4, 0, 3); o.turn.spine_02 = q(-4, 0, 3); o.turn.head = q(-2, 24 * s + 6 * Math.sin(p * TAU * 2), 0);
+    o.free.upperarm_r = q(40, 0, -7); o.turn.lowerarm_r = q(46, 5, 0); o.turn.hand_r = q(-10);
+    o.free.upperarm_l = q(4, 0, 6); o.turn.lowerarm_l = q(30, -26, 0);
+    return o;
+  },
+  // Writing on a tablet held in the left hand, and looking up to count.
+  tally: (p, m) => {
+    const o = standing(p, m, 1, 0.5), up = bump(p, 0.72, 0.22), w = Math.sin(p * TAU * 5) * (1 - up);
+    o.turn.spine_03 = q(-5 + 4 * up); o.turn.head = q(-19 + 22 * up, 9 * up, 0);
+    o.free.upperarm_l = q(20, 0, -2); o.turn.lowerarm_l = q(74, -24, 0); o.turn.hand_l = q(4);
+    o.free.upperarm_r = q(26 + w, 0, 2); o.turn.lowerarm_r = q(76 + 2 * w - 8 * up, 34 + 3 * w, 0); o.turn.hand_r = q(-8);
     return o;
   },
   // On the front board of a cart, the reins in both hands.

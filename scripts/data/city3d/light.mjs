@@ -2,6 +2,8 @@
 // meshes the builders wrote:
 //   node scripts/data/city3d/light.mjs [--fast]   (after build.mjs and build-city.mjs; about 3 minutes, --fast 1.5)
 //   node scripts/data/city3d/light.mjs --lamps    (the lamplight alone, half a minute: after a change to the shops' hours)
+//   node scripts/data/city3d/light.mjs --date=july   (the Sun's light on another day of the farming year, src/city3d/seasons.ts:
+//                                                  after the whole, once for each of january, april, july and september)
 //   node scripts/data/city3d/light.mjs --check    (is the light the one of the meshes as they are now?)
 // Reads public/data/city3d/pompeii/{crossroads,city}.{json,bin} and the houses' insides; writes beside them:
 //   light.json      what is where, and the scales
@@ -9,9 +11,9 @@
 //   light-in.bin    the same for the houses' insides
 //   sky-*.jpg       the same for the ground, as a map (its triangles are too large to hold it), AD 79 and today
 //   sun-*-HH.jpg    the Sun's light thrown back by what it falls on, for each hour of the city's day: its strength and
-//                   where it comes from, on a grid of 1 m at two heights
+//                   where it comes from, on a grid of 1 m at two heights; sun-*-<date>-HHMM.jpg on the other dates
 //   lamps-HH.jpg    AD 79's lamplight (Phase 3, step 2), the same way, for four hours of the night
-// The sky's light doesn't depend on the hour; the Sun's path does, but the city's day is always the same one, so both
+// The sky's light doesn't depend on the hour; the Sun's path does, but the city has five days only, so both
 // can be worked out here in full, light that has bounced twice included, and the app only looks them up, on phones too.
 // All of it is relative: 1 is what open, level ground gets of the sky, or a surface square to the Sun of the Sun.
 import { Worker, isMainThread, parentPort, workerData } from 'node:worker_threads';
@@ -26,8 +28,12 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '../../..');
 const DIR = join(ROOT, 'public/data/city3d/pompeii');
 const FAST = process.argv.includes('--fast');
 // The city's day and place (src/city3d/cities.ts), and the hours the Sun's bounced light is worked out for.
-const DAY = [79, 10, 15], LAT = 40.7499502, LON = 14.4880982;
-const HOURS = [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17];
+const LAT = 40.7499502, LON = 14.4880982;
+// (Another of the year's five days, if one is asked for.)
+const DATE = process.argv.find((a) => a.startsWith('--date='))?.slice(7), SEASONS = DATE ? await import('../../../src/city3d/seasons.ts') : null, OTHER = SEASONS?.DATES.find((d) => d.id === DATE && d.hours.length);
+if (DATE && !OTHER) throw new Error(`no such date: ${DATE}`);
+const DAY = OTHER ? [79, OTHER.month, OTHER.day] : [79, 10, 15];
+const HOURS = OTHER?.hours ?? [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17];
 const EPOCHS = ['then', 'now'];
 
 /** How much light each material throws back (its own colours are the app's, colours.ts; these are their averages). */
@@ -538,6 +544,11 @@ if (isMainThread && process.argv.includes('--check')) {
   if (JSON.stringify(info.lamps?.at) !== JSON.stringify(lampsOf(X, C))) bad.push('the lamps are not where the shops are now (--lamps)');
   for (const f of info.lamps?.files ?? []) if (!files.has(f)) bad.push(`${f} is missing`);
   for (const e of EPOCHS) for (const f of [`sky-${e}.jpg`, ...info.hours.map((h) => `sun-${e}-${String(h).padStart(2, '0')}.jpg`)]) if (!files.has(f)) bad.push(`${f} is missing`);
+  for (const [d, l] of Object.entries(info.dates ?? {})) {
+    if (l.from !== info.from) bad.push(`${d}'s light is of other meshes (--date=${d})`);
+    for (const e of EPOCHS) for (const h of l.hours) { const f = `sun-${e}-${d}-${String(Math.round(h * 100)).padStart(4, '0')}.jpg`; if (!files.has(f)) bad.push(`${f} is missing`); }
+  }
+  if (Object.keys(info.dates ?? {}).length !== 4) bad.push('not all of the four other dates have their light (--date)');
   if (bad.length) { console.error(`the town's light: ${bad.join('; ')}. Run node scripts/data/city3d/light.mjs`); process.exit(1); }
   console.log("the town's light: ok");
 } else if (isMainThread) {
@@ -628,11 +639,14 @@ if (isMainThread && process.argv.includes('--check')) {
     for (const wk of pool) wk.terminate();
     process.exit(0);
   }
+  // (On the other dates only the Sun's own light changes.)
+  const was = OTHER || readdirSync(DIR).includes('light.json') ? JSON.parse(readFileSync(join(DIR, 'light.json'))) : {};
+  if (OTHER && was.from !== meshesNow()) throw new Error('first the whole: the meshes have changed since');
   const shades = await run(EPOCHS.flatMap((epoch) => HOURS.map((_, k) => ({ job: 'shade', epoch, k }))));
   say('shadows laid');
 
   const ground = new Set(GROUND), verts = {};
-  const old = readdirSync(DIR).filter((f) => /^(light|sky-|sun-|lamps-)/.test(f));
+  const old = readdirSync(DIR).filter((f) => (OTHER ? f.startsWith('sun-') && f.includes(`-${DATE}-`) : /^(light|sky-|sun-\w+-\d\d\.|lamps-)/.test(f)));
   const cells = w * h * 2, first = float(cells * CH * 4), grid = float(cells * CH * 4);
   for (const [ei, epoch] of EPOCHS.entries()) {
     // ---- the ground's height, and where walls stand (a cell a wall touches is left to its darker side)
@@ -673,6 +687,13 @@ if (isMainThread && process.argv.includes('--check')) {
       say(`${epoch}: bounced light, pass ${pass + 1}`);
     }
 
+    if (OTHER) {
+      smooth(grid, w, h);
+      for (const [k, hour] of HOURS.entries()) write(SEASONS.sunFile(epoch, DATE, hour), await picture((c) => { const o = (c * CH + k) * 4; return [grid[o], grid[o + 1], grid[o + 2], grid[o + 3]]; }));
+      say(`${epoch}: the hours' pictures`);
+      continue;
+    }
+
     // ---- the ground's map
     await run(rows(fh, 8, (from, to) => ({ job: 'ground', from, to })));
     fillGround(sky, wall, fw, fh);
@@ -690,6 +711,13 @@ if (isMainThread && process.argv.includes('--check')) {
     for (const [k, hour] of HOURS.entries()) write(`sun-${epoch}-${String(hour).padStart(2, '0')}.jpg`, await picture((c) => { const o = (c * CH + k) * 4; return [grid[o], grid[o + 1], grid[o + 2], grid[o + 3]]; }));
     say(`${epoch}: the hours' pictures`);
   }
+  if (OTHER) {
+    for (const wk of pool) wk.terminate();
+    write('light.json', Buffer.from(JSON.stringify({ ...was, dates: { ...was.dates, [DATE]: { from: was.from, hours: HOURS } } })));
+    for (const f of old) if (!(f in sizes)) unlinkSync(join(DIR, f));
+    say(`${DATE}: ${Object.keys(sizes).length - 1} pictures, ${(Object.entries(sizes).reduce((s, [f, n]) => s + (f.endsWith('.jpg') ? n : 0), 0) / 1e6).toFixed(1)} MB`);
+    process.exit(0);
+  }
   const lamps = await byLamplight(trees[EPOCHS.indexOf('then')]);
   for (const wk of pool) wk.terminate();
 
@@ -704,7 +732,7 @@ if (isMainThread && process.argv.includes('--check')) {
   };
   write('light.bin', pack([0, 1]));
   write('light-in.bin', pack([2]));
-  write('light.json', Buffer.from(JSON.stringify({ about: 'The light worked out ahead of time by scripts/data/city3d/light.mjs from the meshes beside it (ODbL, as they are).', from: meshesNow(), at: [x0, z0], size: [w, h], cell: CELL, heights: [LOW, HIGH], off: OFF, max: MAX, faint: FAINT, hours: HOURS, ground: GROUND, lamps })));
+  write('light.json', Buffer.from(JSON.stringify({ about: 'The light worked out ahead of time by scripts/data/city3d/light.mjs from the meshes beside it (ODbL, as they are).', from: meshesNow(), at: [x0, z0], size: [w, h], cell: CELL, heights: [LOW, HIGH], off: OFF, max: MAX, faint: FAINT, hours: HOURS, ground: GROUND, lamps, ...(was.dates ? { dates: was.dates } : {}) })));
   for (const f of old) if (!(f in sizes)) unlinkSync(join(DIR, f));
   const kb = (f) => Math.round(sizes[f] / 1024), of = (e) => Object.keys(sizes).filter((f) => f.startsWith(`sun-${e}`)).map(kb);
   say(`written: ${Object.keys(sizes).filter((f) => !f.startsWith('sun-')).map((f) => `${f} ${kb(f)} KB`).join(', ')}; the hours, ${EPOCHS.map((e) => `${e} ${of(e).join(' ')} KB`).join(', ')}`);

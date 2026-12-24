@@ -11145,6 +11145,29 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   });
   check(villas.corners && villas.end === 0 && villas.at.regina.split(',')[1] === '-8' && villas.at.misteri.split(',')[1] === '0' && villas.cards.join('|') === 'The room of the Mysteries|The road of tombs|Tomb of Naevoleia Tyche' && villas.both,
     `a way on foot to the painted room, and the villas' places and cards (${JSON.stringify(villas)})`);
+  // The farming year (Phase 4, step 4): another date has its own daylight and its own crops, and the town's hours follow the Sun; outside
+  // the walls people are at work, with their tools, and a tap tells what they do. Then October again.
+  const year = await F(async () => {
+    const v = window.atlas.city3d.view, sel = document.querySelector('.c3d-date'), nap = (ms) => new Promise((r) => setTimeout(r, ms)), out = { dates: [...sel.options].map((o) => o.textContent), hidden: sel.hidden };
+    const to = async (d) => { sel.value = d; sel.dispatchEvent(new Event('change')); for (let k = 0; k < 400 && v.info.grown !== d; k++) await nap(100); return v.info.grown; };
+    const noon = v.sun.at(12).alt;
+    out.grown = await to('july');
+    v.setHour(9.5);
+    Object.assign(out, { higher: Math.round(v.sun.at(12).alt - noon), clock: +v.clock.toFixed(1), says: document.querySelector('.c3d-doing').textContent, light: v.townLight.times.then.want?.[0] });
+    let wheat = null;
+    for (let x = -700; x < 700 && !wheat; x += 14) for (let z = -900; z < 700; z += 14) if (v.cropAt(x, z) === 'wheat') { wheat = [x, z]; break; }
+    v.showCard([wheat[0], -wheat[1]], 'then', 'land'); out.field = document.querySelector('.c3d-card').textContent.includes('Ripe wheat'); v.hideCard();
+    v.setView('walk'); v.standAt(v.town.spots.find((s) => s.id === 'port'));
+    const busy = () => v.folk.then.people.filter((w) => w.on && w.here > 0.5 && ['docker', 'clerk', 'sailor'].includes(w.part));
+    for (let k = 0; k < 80 && busy().length < 5; k++) await nap(100);
+    out.harbour = busy().length;
+    v.personCard(busy().find((w) => w.part === 'docker')); out.card = v.info.card; v.hideCard();
+    out.back = await to('october');
+    v.setView('fly');
+    return out;
+  });
+  check(!year.hidden && year.dates.length === 5 && year.dates[4] === '15 October' && year.grown === 'july' && year.higher > 28 && year.higher < 35 && Math.abs(year.clock - 9.9) < 0.15 && /wheat/.test(year.says) && /sun-then-july-0?9/.test(year.light) && year.field && year.harbour >= 5 && year.card === 'A docker' && year.back === 'october',
+    `another date: its Sun, its crops, and the dockers at the harbour (${JSON.stringify(year)})`);
   await F(() => window.atlas.shell.back());
   await wait(500);
   const closed = await F(() => ({ open: window.atlas.city3d.isOpen, el: !!document.querySelector('.c3d'), cls: document.documentElement.classList.contains('c3d-open') }));

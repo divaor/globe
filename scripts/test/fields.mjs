@@ -18,7 +18,9 @@ async function load(file) {
   return import(`file://${out.replace(/\\/g, '/')}?${Date.now()}`);
 }
 const { pompeii, ROADS, SEA, inRing, edgeDist } = await load('src/city3d/site.ts');
-const { REACH, PX, CROPS, ROWS, across, back, onWay, cardOf } = await load('src/city3d/fields.ts');
+const { REACH, PX, CROPS: ALL, ROWS, across, back, onWay, cardOf } = await load('src/city3d/fields.ts');
+// (The file is October's: standing corn and resting land are the other dates', scripts/test/work.mjs.)
+const CROPS = ALL.slice(0, 10);
 let failed = 0;
 const check = (ok, msg) => { console.log(`${ok ? 'ok  ' : 'FAIL'} ${msg}`); if (!ok) failed++; };
 const json = (f) => JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8')), bin = (f) => gunzipSync(fs.readFileSync(path.join(DIR, f)));

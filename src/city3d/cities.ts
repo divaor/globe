@@ -39,8 +39,6 @@ export interface City3DDef {
   lives?: LifePlan[];
   /** The day the Sun is worked out for: year (AD), month, day of the proleptic Gregorian calendar. */
   day: [number, number, number];
-  /** That day in words. */
-  dayName: () => string;
   /** The year of the reconstruction, in words ("AD 79"). */
   then: () => string;
 }
@@ -54,9 +52,9 @@ export const CITIES_3D: City3DDef[] = [{
   outside: ['city3d/pompeii/port', 'city3d/pompeii/villas'],
   lat: 40.7499502, lon: 14.4880982,
   // A day in mid-October AD 79 (17 October in the Romans' own calendar): a charcoal note found in 2018 suggests the
-  // eruption came a week later, in the autumn, not in August.
+  // eruption came a week later, in the autumn, not in August (which is still debated). The town's people, shops and lamps are
+  // worked out for this day; the other days of the farming year are in seasons.ts.
   day: [79, 10, 15],
-  dayName: () => L('a day in October, AD 79', 'un día de octubre del 79 d. C.'),
   then: () => L('AD 79', '79 d. C.'),
   squares: [{ // the forum
     from: [-256, -110], to: [-295, -18], half: 17, school: [-254.9, -60.7],

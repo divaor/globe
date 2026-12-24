@@ -43,7 +43,7 @@ export async function townsDay(view: City3DView): Promise<Day> {
     fountains: (town?.places ?? []).filter((p) => p.kind === 'fountain').map((p) => p.at),
     gates: (town?.places ?? []).filter((p) => p.kind === 'gate').map((p) => p.at),
     square: sq && town ? { from: sq.from, to: sq.to, half: sq.half, school: sq.school, clear: Object.values(def.stands ?? {}).map((s) => s.at) } : null,
-    lives: town ? def.lives : undefined, rise: view.sun.rise, set: view.sun.set,
+    lives: town ? def.lives : undefined, rise: view.usual.rise, set: view.usual.set,
   }).makeSlowly(() => new Promise((r) => { setTimeout(r); }));
 }
 
