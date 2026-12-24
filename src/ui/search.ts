@@ -56,6 +56,8 @@ export class SearchBox {
   onPoint: ((lon: number, lat: number) => void) | null = null;
   /** The search's own places (search/places.ts), once their code is here. */
   private places: ((q: string, score: (name: string) => number, scoreMt: (name: string) => number) => Hit[]) | null = null;
+  /** The filters by their own name (search/filters.ts), once here. */
+  private filters: ((q: string, score: (name: string) => number, known: Found | null) => Hit[]) | null = null;
   /** The other names of things (search/aliases.ts), once here. */
   private aliases: ((q: string, score: (name: string) => number) => Found) | null = null;
   private asked = false;
@@ -95,11 +97,13 @@ export class SearchBox {
     if (this.asked || this.provider()) return;
     this.asked = true;
     try {
-      const [a, p] = await Promise.all([import('../search/aliases'), import('../search/places')]);
+      const [a, p, f, w, st] = await Promise.all([import('../search/aliases'), import('../search/places'), import('../search/filters'), import('../search/past'), import('../search/stories')]);
       const shell = window.atlas!.shell;
       this.aliases = a.findAliases;
-      await p.loadPlaces();
+      this.filters = (q, s, k) => f.searchFilters(this.app, shell, q, s, k?.filter);
+      await Promise.all([p.loadPlaces(), w.loadPast(), st.loadStories()]);
       this.places = (q, s, mt) => p.searchPlaces(this.app, shell, q, s, mt);
+      this.extra.push((q, s) => w.searchPast(this.app, shell, q, s), (q, s) => st.searchStories(this.app, q, s));
       this.refresh();
     } catch { this.asked = false; }
   }
@@ -193,6 +197,7 @@ export class SearchBox {
       const mt = q.replace(/^mt\b\.?\s*/i, 'Mount ');
       out.push(...this.places(q, score, mt === q ? score : matcher(mt)));
     }
+    if (this.filters) out.push(...this.filters(q, score, known));
     // What the filters show: those on first, then those off (choosing one turns it on).
     const listed = new Set<string>();
     const on = new Map(this.app.layers.filter((l) => l.ready).map((l) => [l.def.id, l]));

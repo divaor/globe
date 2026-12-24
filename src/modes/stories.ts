@@ -1704,6 +1704,19 @@ export class StoryMode {
     this.measureBar();
   }
 
+  /** Flies to something of the story by its English name, an item or a battle of this step, and opens its card. */
+  showNamed(name: string) {
+    const c = this.c, st = c?.steps[this.step];
+    if (!c || !st) return;
+    const it = c.items?.find((x) => x.name.en === name);
+    if (it) { this.focusItem(it); return; }
+    const b = st.battles?.find((x) => x.name.en === name);
+    if (!b) return;
+    const v = this.app.renderer.view;
+    v.flyTo({ lon: b.at[0], lat: b.at[1], zoom: Math.max(v.zoom, 4.5) }, 1200);
+    setTimeout(() => { if (this.c === c) this.battleCard(b, st); }, 1250);
+  }
+
   /** Flies to an item and opens its card. */
   private focusItem(it: Omit<Item, 'first'>) {
     const v = this.app.renderer.view;

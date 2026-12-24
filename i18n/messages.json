@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 8548,
+ "count": 8563,
  "messages": [
   {
    "en": " (below sea level)",
@@ -113,7 +113,7 @@
    "where": [
     "src/addons/filters.ts:512",
     "src/layers/choropleth.ts:210",
-    "src/legacy/legacy.ts:534"
+    "src/legacy/legacy.ts:539"
    ]
   },
   {
@@ -1757,7 +1757,7 @@
    "en": "A map link",
    "es": "Un enlace de mapa",
    "where": [
-    "src/ui/search.ts:139"
+    "src/ui/search.ts:143"
    ]
   },
   {
@@ -4083,7 +4083,7 @@
    "en": "All · {0}",
    "es": "Todos · {0}",
    "where": [
-    "src/legacy/legacy.ts:350"
+    "src/legacy/legacy.ts:355"
    ]
   },
   {
@@ -4724,7 +4724,7 @@
    "en": "Another name: {0}",
    "es": "Otro nombre: {0}",
    "where": [
-    "src/ui/search.ts:299"
+    "src/ui/search.ts:304"
    ]
   },
   {
@@ -4964,14 +4964,14 @@
    "en": "Appeared",
    "es": "Aparecen",
    "where": [
-    "src/modes/history.ts:398"
+    "src/modes/history.ts:422"
    ]
   },
   {
    "en": "Approx. area",
    "es": "Superficie aprox.",
    "where": [
-    "src/modes/history.ts:356"
+    "src/modes/history.ts:380"
    ]
   },
   {
@@ -5160,6 +5160,13 @@
     "src/play/hop.ts:437",
     "src/tools/tools.ts:181",
     "src/wild/cards.ts:89"
+   ]
+  },
+  {
+   "en": "Area on this map",
+   "es": "Superficie en este mapa",
+   "where": [
+    "src/search/past.ts:64"
    ]
   },
   {
@@ -6227,7 +6234,7 @@
    "where": [
     "src/app/i18n.ts:37",
     "src/deeptime/deeptime.ts:1199",
-    "src/legacy/legacy.ts:231",
+    "src/legacy/legacy.ts:236",
     "src/religions/page.ts:124",
     "src/seasons/panel.ts:236"
    ]
@@ -7538,7 +7545,7 @@
    "en": "Border precision",
    "es": "Precisión de la frontera",
    "where": [
-    "src/modes/history.ts:357"
+    "src/modes/history.ts:381"
    ]
   },
   {
@@ -8252,7 +8259,7 @@
    "en": "Built on",
    "es": "Se basó en",
    "where": [
-    "src/legacy/legacy.ts:389"
+    "src/legacy/legacy.ts:394"
    ]
   },
   {
@@ -8388,7 +8395,7 @@
    "en": "By subject",
    "es": "Por tema",
    "where": [
-    "src/legacy/legacy.ts:301"
+    "src/legacy/legacy.ts:306"
    ]
   },
   {
@@ -8726,7 +8733,8 @@
    "es": "Capital",
    "where": [
     "src/app/i18n.ts:84",
-    "src/fill/fill.ts:95"
+    "src/fill/fill.ts:95",
+    "src/search/past.ts:62"
    ]
   },
   {
@@ -9689,10 +9697,18 @@
    ]
   },
   {
+   "en": "Civilisation of the past",
+   "es": "Civilización del pasado",
+   "where": [
+    "src/search/past.ts:69",
+    "src/search/past.ts:113"
+   ]
+  },
+  {
    "en": "Civilizations",
    "es": "Civilizaciones",
    "where": [
-    "src/legacy/legacy.ts:309"
+    "src/legacy/legacy.ts:314"
    ]
   },
   {
@@ -10569,8 +10585,8 @@
    "en": "Coordinates",
    "es": "Coordenadas",
    "where": [
-    "src/ui/search.ts:139",
-    "src/ui/search.ts:139"
+    "src/ui/search.ts:143",
+    "src/ui/search.ts:143"
    ]
   },
   {
@@ -10892,7 +10908,7 @@
    "es": "No se pudo saber dónde estás.",
    "where": [
     "src/app/locate.ts:29",
-    "src/legacy/legacy.ts:174"
+    "src/legacy/legacy.ts:179"
    ]
   },
   {
@@ -12502,7 +12518,7 @@
    "en": "Disappeared",
    "es": "Desaparecen",
    "where": [
-    "src/modes/history.ts:399"
+    "src/modes/history.ts:423"
    ]
   },
   {
@@ -15361,7 +15377,8 @@
    "en": "Filter",
    "es": "Filtro",
    "where": [
-    "src/compare/compare.ts:367"
+    "src/compare/compare.ts:367",
+    "src/search/filters.ts:37"
    ]
   },
   {
@@ -15425,14 +15442,14 @@
    "en": "Find a legacy",
    "es": "Buscar un legado",
    "where": [
-    "src/legacy/legacy.ts:281"
+    "src/legacy/legacy.ts:286"
    ]
   },
   {
    "en": "Find a legacy: tomato, algebra, the alphabet…",
    "es": "Busca un legado: tomate, álgebra, el alfabeto…",
    "where": [
-    "src/legacy/legacy.ts:281"
+    "src/legacy/legacy.ts:286"
    ]
   },
   {
@@ -16230,7 +16247,7 @@
    "en": "Formerly",
    "es": "Antes",
    "where": [
-    "src/modes/history.ts:352"
+    "src/modes/history.ts:376"
    ]
   },
   {
@@ -18037,7 +18054,7 @@
    "en": "Grew",
    "es": "Crecen",
    "where": [
-    "src/modes/history.ts:400"
+    "src/modes/history.ts:424"
    ]
   },
   {
@@ -19493,7 +19510,7 @@
    "en": "How it travelled",
    "es": "Cómo viajó",
    "where": [
-    "src/legacy/legacy.ts:443"
+    "src/legacy/legacy.ts:448"
    ]
   },
   {
@@ -20982,6 +20999,14 @@
    ]
   },
   {
+   "en": "In the story: {0}",
+   "es": "En la historia: {0}",
+   "where": [
+    "src/search/stories.ts:81",
+    "src/search/stories.ts:91"
+   ]
+  },
+  {
    "en": "In the summer heat the iron expands, and the Eiffel Tower grows by up to 15 cm.",
    "es": "Con el calor del verano, el hierro se dilata y la torre Eiffel crece hasta 15 cm.",
    "where": [
@@ -21183,7 +21208,7 @@
    "en": "Includes: {0}",
    "es": "Incluye: {0}",
    "where": [
-    "src/ui/search.ts:299"
+    "src/ui/search.ts:304"
    ]
   },
   {
@@ -22144,7 +22169,7 @@
    "en": "Its story",
    "es": "Su historia",
    "where": [
-    "src/legacy/legacy.ts:329"
+    "src/legacy/legacy.ts:334"
    ]
   },
   {
@@ -23636,17 +23661,17 @@
    "en": "Legacies",
    "es": "Legados",
    "where": [
-    "src/legacy/legacy.ts:231"
+    "src/legacy/legacy.ts:236"
    ]
   },
   {
    "en": "Legacies need their data; check your connection.",
    "es": "Los legados necesitan sus datos; revisa tu conexión.",
    "where": [
-    "src/legacy/legacy.ts:184",
-    "src/legacy/legacy.ts:192",
+    "src/legacy/legacy.ts:189",
     "src/legacy/legacy.ts:197",
-    "src/legacy/legacy.ts:839"
+    "src/legacy/legacy.ts:202",
+    "src/legacy/legacy.ts:844"
    ]
   },
   {
@@ -23654,9 +23679,10 @@
    "es": "Legados del pasado",
    "where": [
     "src/legacy/legacy.ts:101",
-    "src/legacy/legacy.ts:116",
-    "src/legacy/legacy.ts:188",
-    "src/legacy/legacy.ts:551"
+    "src/legacy/legacy.ts:117",
+    "src/legacy/legacy.ts:121",
+    "src/legacy/legacy.ts:193",
+    "src/legacy/legacy.ts:556"
    ]
   },
   {
@@ -23664,7 +23690,7 @@
    "es": "Legado",
    "where": [
     "src/app/i18n.ts:329",
-    "src/legacy/legacy.ts:116"
+    "src/legacy/legacy.ts:121"
    ]
   },
   {
@@ -23777,7 +23803,7 @@
    "en": "Less",
    "es": "Menos",
    "where": [
-    "src/legacy/legacy.ts:391"
+    "src/legacy/legacy.ts:396"
    ]
   },
   {
@@ -25581,6 +25607,13 @@
    ]
   },
   {
+   "en": "Map shown",
+   "es": "Mapa mostrado",
+   "where": [
+    "src/search/past.ts:64"
+   ]
+  },
+  {
    "en": "Map style",
    "es": "Estilo del mapa",
    "where": [
@@ -26943,9 +26976,9 @@
    "es": "Más",
    "where": [
     "src/app/i18n.ts:36",
-    "src/legacy/legacy.ts:390",
-    "src/legacy/legacy.ts:391",
-    "src/legacy/legacy.ts:454"
+    "src/legacy/legacy.ts:395",
+    "src/legacy/legacy.ts:396",
+    "src/legacy/legacy.ts:459"
    ]
   },
   {
@@ -26967,7 +27000,7 @@
    "en": "More from them",
    "es": "Más de ellos",
    "where": [
-    "src/legacy/legacy.ts:460"
+    "src/legacy/legacy.ts:465"
    ]
   },
   {
@@ -27254,6 +27287,13 @@
    "where": [
     "src/play/pin.ts:163",
     "src/play/rounds.ts:175"
+   ]
+  },
+  {
+   "en": "Move the dates below to see its borders change.",
+   "es": "Mueve las fechas de abajo para ver cambiar sus fronteras.",
+   "where": [
+    "src/search/past.ts:66"
    ]
   },
   {
@@ -28409,7 +28449,7 @@
     "src/artguide/cards.ts:38",
     "src/green/cards.ts:64",
     "src/guide/guide.ts:155",
-    "src/legacy/legacy.ts:200",
+    "src/legacy/legacy.ts:205",
     "src/modes/stories.ts:813"
    ]
   },
@@ -28723,7 +28763,7 @@
    "en": "No big changes.",
    "es": "Sin cambios grandes.",
    "where": [
-    "src/modes/history.ts:411"
+    "src/modes/history.ts:435"
    ]
   },
   {
@@ -28866,6 +28906,14 @@
    "es": "Aún no hay vida: no existe la Tierra.",
    "where": [
     "src/deeptime/deeptime.ts:1078"
+   ]
+  },
+  {
+   "en": "No longer exists",
+   "es": "Ya no existe",
+   "where": [
+    "src/search/past.ts:69",
+    "src/search/past.ts:113"
    ]
   },
   {
@@ -29217,6 +29265,20 @@
    ]
   },
   {
+   "en": "None of the old maps of the app shows it: the outline is today’s countries there.",
+   "es": "Ningún mapa antiguo de la app lo muestra: el contorno es el de los países de hoy.",
+   "where": [
+    "src/search/past.ts:68"
+   ]
+  },
+  {
+   "en": "None of the old maps of the app shows it: the outline is today’s regions there.",
+   "es": "Ningún mapa antiguo de la app lo muestra: el contorno es el de las regiones de hoy.",
+   "where": [
+    "src/search/past.ts:67"
+   ]
+  },
+  {
    "en": "None of the places in this table were found on the map.",
    "es": "Ninguno de los lugares de esta tabla está en el mapa.",
    "where": [
@@ -29556,7 +29618,7 @@
    "en": "Not in {0}",
    "es": "No en {0}",
    "where": [
-    "src/legacy/legacy.ts:401"
+    "src/legacy/legacy.ts:406"
    ]
   },
   {
@@ -29777,7 +29839,7 @@
    "en": "Nothing by that name yet.",
    "es": "Aún no hay nada con ese nombre.",
    "where": [
-    "src/legacy/legacy.ts:289"
+    "src/legacy/legacy.ts:294"
    ]
   },
   {
@@ -29819,7 +29881,7 @@
    "en": "Nothing recorded for this country yet.",
    "es": "Aún no hay nada registrado para este país.",
    "where": [
-    "src/legacy/legacy.ts:497"
+    "src/legacy/legacy.ts:502"
    ]
   },
   {
@@ -30204,7 +30266,7 @@
    "en": "Old name: {0}",
    "es": "Nombre antiguo: {0}",
    "where": [
-    "src/ui/search.ts:299"
+    "src/ui/search.ts:304"
    ]
   },
   {
@@ -30657,28 +30719,28 @@
    "en": "On the map: a line from every civilization it borrowed from, thicker for more.",
    "es": "En el mapa: una línea desde cada civilización de la que heredó, más gruesa cuanto más.",
    "where": [
-    "src/legacy/legacy.ts:471"
+    "src/legacy/legacy.ts:476"
    ]
   },
   {
    "en": "On the map: each civilization’s homeland at its height. Tap one to open it, or tap any country to see what it borrowed.",
    "es": "En el mapa: la tierra de cada civilización en su apogeo. Toca una para abrirla, o toca cualquier país para ver lo que heredó.",
    "where": [
-    "src/legacy/legacy.ts:314"
+    "src/legacy/legacy.ts:319"
    ]
   },
   {
    "en": "On the map: the countries that use what they gave, darker where more of it is used, and the lines of its journeys.",
    "es": "En el mapa: los países que usan lo que dejaron, más oscuros donde se usa más, y las líneas de sus viajes.",
    "where": [
-    "src/legacy/legacy.ts:362"
+    "src/legacy/legacy.ts:367"
    ]
   },
   {
    "en": "On the maps",
    "es": "En los mapas",
    "where": [
-    "src/modes/history.ts:355"
+    "src/modes/history.ts:379"
    ]
   },
   {
@@ -31205,7 +31267,7 @@
    "en": "Open the point and its other side",
    "es": "Abrir el punto y su otro lado",
    "where": [
-    "src/ui/search.ts:140"
+    "src/ui/search.ts:144"
    ]
   },
   {
@@ -32141,7 +32203,7 @@
    "es": "Parte de",
    "where": [
     "src/app/i18n.ts:96",
-    "src/modes/history.ts:354"
+    "src/modes/history.ts:378"
    ]
   },
   {
@@ -33062,7 +33124,7 @@
     "src/layers/timezones.ts:97",
     "src/legacy/legacy.ts:66",
     "src/play/menu.ts:164",
-    "src/ui/search.ts:116"
+    "src/ui/search.ts:120"
    ]
   },
   {
@@ -34471,7 +34533,7 @@
     "src/addons/player.ts:597",
     "src/deeptime/deeptime.ts:1202",
     "src/learn/learn.ts:2944",
-    "src/modes/stories.ts:1819",
+    "src/modes/stories.ts:1832",
     "src/ui/ambient.ts:93"
    ]
   },
@@ -34586,7 +34648,7 @@
    "en": "Recent searches",
    "es": "Búsquedas recientes",
    "where": [
-    "src/ui/search.ts:290"
+    "src/ui/search.ts:295"
    ]
   },
   {
@@ -35021,7 +35083,7 @@
    "en": "Renamed",
    "es": "Cambian de nombre",
    "where": [
-    "src/modes/history.ts:409"
+    "src/modes/history.ts:433"
    ]
   },
   {
@@ -36673,7 +36735,7 @@
    "en": "Searching…",
    "es": "Buscando…",
    "where": [
-    "src/ui/search.ts:284"
+    "src/ui/search.ts:289"
    ]
   },
   {
@@ -37814,7 +37876,7 @@
    "en": "Shrank",
    "es": "Se reducen",
    "where": [
-    "src/modes/history.ts:401"
+    "src/modes/history.ts:425"
    ]
   },
   {
@@ -38722,7 +38784,7 @@
    "es": "Fuentes",
    "where": [
     "src/app/i18n.ts:203",
-    "src/legacy/legacy.ts:545",
+    "src/legacy/legacy.ts:550",
     "src/religions/page.ts:150"
    ]
   },
@@ -39447,7 +39509,7 @@
    "en": "State or province",
    "es": "Estado o provincia",
    "where": [
-    "src/ui/shell.ts:523"
+    "src/ui/shell.ts:530"
    ]
   },
   {
@@ -39649,7 +39711,7 @@
    "where": [
     "src/addons/player.ts:597",
     "src/learn/learn.ts:2944",
-    "src/modes/stories.ts:1819"
+    "src/modes/stories.ts:1832"
    ]
   },
   {
@@ -39693,6 +39755,13 @@
    "es": "Las historias, las vidas y las guías están en inglés por ahora: llegarán a tu idioma poco a poco.",
    "where": [
     "src/ui/dom.ts:110"
+   ]
+  },
+  {
+   "en": "Story",
+   "es": "Historia",
+   "where": [
+    "src/search/stories.ts:74"
    ]
   },
   {
@@ -40372,7 +40441,7 @@
    "en": "Tap a country on the map",
    "es": "Toca un país en el mapa",
    "where": [
-    "src/legacy/legacy.ts:273"
+    "src/legacy/legacy.ts:278"
    ]
   },
   {
@@ -40535,7 +40604,7 @@
    "en": "Tap any country: what did it borrow from the past?",
    "es": "Toca cualquier país: ¿qué heredó del pasado?",
    "where": [
-    "src/legacy/legacy.ts:274"
+    "src/legacy/legacy.ts:279"
    ]
   },
   {
@@ -41202,7 +41271,7 @@
    "es": "Ponte a prueba",
    "where": [
     "src/addons/player.ts:631",
-    "src/legacy/legacy.ts:313"
+    "src/legacy/legacy.ts:318"
    ]
   },
   {
@@ -47064,7 +47133,7 @@
    "en": "The words",
    "es": "Las palabras",
    "where": [
-    "src/legacy/legacy.ts:430"
+    "src/legacy/legacy.ts:435"
    ]
   },
   {
@@ -47382,6 +47451,13 @@
    ]
   },
   {
+   "en": "There today",
+   "es": "Hoy allí",
+   "where": [
+    "src/search/past.ts:63"
+   ]
+  },
+  {
    "en": "There was no final, but the last match decided the Cup: Brazil needed only a draw, and Uruguay won 2–1 in a stunned Maracanã.",
    "es": "No hubo final, pero el último partido decidió la copa: a Brasil le bastaba un empate, y Uruguay ganó 2-1 en un Maracaná atónito.",
    "where": [
@@ -47421,7 +47497,7 @@
    "en": "They gave us {0}.",
    "es": "Nos dieron {0}.",
    "where": [
-    "src/legacy/legacy.ts:521"
+    "src/legacy/legacy.ts:526"
    ]
   },
   {
@@ -47710,7 +47786,7 @@
    "en": "This is the first map.",
    "es": "Este es el primer mapa.",
    "where": [
-    "src/modes/history.ts:379"
+    "src/modes/history.ts:403"
    ]
   },
   {
@@ -49724,7 +49800,7 @@
    "en": "Under",
    "es": "Bajo",
    "where": [
-    "src/modes/history.ts:353"
+    "src/modes/history.ts:377"
    ]
   },
   {
@@ -50121,21 +50197,21 @@
    "en": "Use where I am",
    "es": "Usar dónde estoy",
    "where": [
-    "src/legacy/legacy.ts:269"
+    "src/legacy/legacy.ts:274"
    ]
   },
   {
    "en": "Used all over the world.",
    "es": "Se usa en todo el mundo.",
    "where": [
-    "src/legacy/legacy.ts:417"
+    "src/legacy/legacy.ts:422"
    ]
   },
   {
    "en": "Used in {0}",
    "es": "Se usa en {0}",
    "where": [
-    "src/legacy/legacy.ts:401"
+    "src/legacy/legacy.ts:406"
    ]
   },
   {
@@ -51152,7 +51228,7 @@
    "en": "What did {0} borrow from the past?",
    "es": "¿Qué heredó {0} del pasado?",
    "where": [
-    "src/legacy/legacy.ts:264"
+    "src/legacy/legacy.ts:269"
    ]
   },
   {
@@ -51331,7 +51407,7 @@
    "en": "What past civilizations gave the world that we still use, how it travelled and who uses it today: {0} things from {1} civilizations.",
    "es": "Lo que las civilizaciones del pasado le dieron al mundo y que aún usamos, cómo viajó y quién lo usa hoy: {0} cosas de {1} civilizaciones.",
    "where": [
-    "src/legacy/legacy.ts:255"
+    "src/legacy/legacy.ts:260"
    ]
   },
   {
@@ -51379,17 +51455,24 @@
    ]
   },
   {
+   "en": "What they gave the world",
+   "es": "Lo que le dieron al mundo",
+   "where": [
+    "src/legacy/legacy.ts:117"
+   ]
+  },
+  {
    "en": "What they gave us",
    "es": "Lo que nos dieron",
    "where": [
-    "src/legacy/legacy.ts:360"
+    "src/legacy/legacy.ts:365"
    ]
   },
   {
    "en": "What they gave us: {0}",
    "es": "Lo que nos dieron: {0}",
    "where": [
-    "src/legacy/legacy.ts:560"
+    "src/legacy/legacy.ts:565"
    ]
   },
   {
@@ -52575,7 +52658,7 @@
    "en": "Where you live",
    "es": "Donde vives",
    "where": [
-    "src/legacy/legacy.ts:279"
+    "src/legacy/legacy.ts:284"
    ]
   },
   {
@@ -53380,7 +53463,7 @@
    "where": [
     "src/learn/learn.ts:507",
     "src/learn/learn.ts:2087",
-    "src/legacy/legacy.ts:311"
+    "src/legacy/legacy.ts:316"
    ]
   },
   {
@@ -53510,7 +53593,7 @@
    "en": "Who uses it today",
    "es": "Quién lo usa hoy",
    "where": [
-    "src/legacy/legacy.ts:396"
+    "src/legacy/legacy.ts:401"
    ]
   },
   {
@@ -54038,7 +54121,7 @@
    "en": "Words and names they gave us",
    "es": "Palabras y nombres que nos dieron",
    "where": [
-    "src/legacy/legacy.ts:520"
+    "src/legacy/legacy.ts:525"
    ]
   },
   {
@@ -54368,6 +54451,13 @@
    "es": "Año de inscripción",
    "where": [
     "src/layers/packs/heritage.ts:190"
+   ]
+  },
+  {
+   "en": "Years",
+   "es": "Años",
+   "where": [
+    "src/search/past.ts:61"
    ]
   },
   {
@@ -55365,7 +55455,7 @@
    "where": [
     "src/companies/companies.ts:63",
     "src/layers/packs/earth.ts:263",
-    "src/legacy/legacy.ts:157"
+    "src/legacy/legacy.ts:162"
    ]
   },
   {
@@ -55589,7 +55679,7 @@
    "en": "approximate",
    "es": "aproximada",
    "where": [
-    "src/modes/history.ts:357"
+    "src/modes/history.ts:381"
    ]
   },
   {
@@ -55847,7 +55937,7 @@
    "es": "h. ",
    "where": [
     "src/lives/lives.ts:25",
-    "src/modes/stories.ts:1906"
+    "src/modes/stories.ts:1919"
    ]
   },
   {
@@ -56572,6 +56662,13 @@
    ]
   },
   {
+   "en": "it is on",
+   "es": "está encendido",
+   "where": [
+    "src/search/filters.ts:37"
+   ]
+  },
+  {
    "en": "it is wider than the field: sweep along it",
    "es": "es más ancho que el campo: recórrelo de lado a lado",
    "where": [
@@ -57172,7 +57269,7 @@
    "en": "moderate",
    "es": "moderada",
    "where": [
-    "src/modes/history.ts:357"
+    "src/modes/history.ts:381"
    ]
   },
   {
@@ -57646,7 +57743,7 @@
    "en": "recognised",
    "es": "reconocida",
    "where": [
-    "src/modes/history.ts:357"
+    "src/modes/history.ts:381"
    ]
   },
   {
@@ -58252,7 +58349,8 @@
    "en": "turns it on",
    "es": "lo enciende",
    "where": [
-    "src/ui/search.ts:224"
+    "src/search/filters.ts:37",
+    "src/ui/search.ts:229"
    ]
   },
   {
@@ -58325,7 +58423,7 @@
    "en": "used everywhere",
    "es": "se usa en todas partes",
    "where": [
-    "src/legacy/legacy.ts:248"
+    "src/legacy/legacy.ts:253"
    ]
   },
   {
@@ -58532,7 +58630,7 @@
     "src/addons/filters.ts:372",
     "src/layers/packs/facts.ts:53",
     "src/layers/packs/regional.ts:334",
-    "src/legacy/legacy.ts:414",
+    "src/legacy/legacy.ts:419",
     "src/mydata/mydata.ts:374"
    ]
   },
@@ -58541,7 +58639,7 @@
    "es": "{0, plural, one {# país} other {# países}} en el mapa",
    "where": [
     "src/layers/packs/facts.ts:191",
-    "src/ui/search.ts:243"
+    "src/ui/search.ts:248"
    ]
   },
   {
@@ -58597,16 +58695,16 @@
    "en": "{0, plural, one {# legacy, oldest first} other {# legacies, oldest first}}",
    "es": "{0, plural, one {# legado, del más antiguo al más reciente} other {# legados, del más antiguo al más reciente}}",
    "where": [
-    "src/legacy/legacy.ts:506"
+    "src/legacy/legacy.ts:511"
    ]
   },
   {
    "en": "{0, plural, one {# legacy} other {# legacies}}",
    "es": "{0, plural, one {# legado} other {# legados}}",
    "where": [
-    "src/legacy/legacy.ts:306",
-    "src/legacy/legacy.ts:321",
-    "src/legacy/legacy.ts:560"
+    "src/legacy/legacy.ts:311",
+    "src/legacy/legacy.ts:326",
+    "src/legacy/legacy.ts:565"
    ]
   },
   {
@@ -58740,14 +58838,14 @@
    "en": "{0, plural, one {and # used everywhere} other {and # used everywhere}}",
    "es": "{0, plural, one {y # que se usa en todas partes} other {y # que se usan en todas partes}}",
    "where": [
-    "src/legacy/legacy.ts:491"
+    "src/legacy/legacy.ts:496"
    ]
   },
   {
    "en": "{0, plural, one {used in # country} other {used in # countries}}",
    "es": "{0, plural, one {se usa en # país} other {se usa en # países}}",
    "where": [
-    "src/legacy/legacy.ts:248"
+    "src/legacy/legacy.ts:253"
    ]
   },
   {
@@ -58890,6 +58988,7 @@
    "where": [
     "src/green/cards.ts:70",
     "src/layers/packs/regional.ts:172",
+    "src/search/past.ts:63",
     "src/wild/cards.ts:64"
    ]
   },
@@ -59511,6 +59610,20 @@
    "es": "{0} está en amarillo.",
    "where": [
     "src/learn/learn.ts:884"
+   ]
+  },
+  {
+   "en": "{0} is on",
+   "es": "{0} está encendido",
+   "where": [
+    "src/search/filters.ts:19"
+   ]
+  },
+  {
+   "en": "{0} is on already",
+   "es": "{0} ya está encendido",
+   "where": [
+    "src/search/filters.ts:16"
    ]
   },
   {
@@ -60411,7 +60524,7 @@
    "en": "{0} uses {1} things from {2} past civilizations.",
    "es": "{0} usa {1} cosas de {2} civilizaciones del pasado.",
    "where": [
-    "src/legacy/legacy.ts:470"
+    "src/legacy/legacy.ts:475"
    ]
   },
   {
@@ -60852,7 +60965,7 @@
    "en": "{0} BC",
    "es": "{0} a. C.",
    "where": [
-    "src/legacy/legacy.ts:771",
+    "src/legacy/legacy.ts:776",
     "src/modes/stories.ts:367"
    ]
   },
@@ -60860,7 +60973,7 @@
    "en": "{0} BC – AD {1}",
    "es": "{0} a. C. – {1} d. C.",
    "where": [
-    "src/legacy/legacy.ts:151",
+    "src/legacy/legacy.ts:156",
     "src/modes/stories.ts:391"
    ]
   },
@@ -60952,7 +61065,7 @@
    "en": "{0}–{1} BC",
    "es": "{0}–{1} a. C.",
    "where": [
-    "src/legacy/legacy.ts:150",
+    "src/legacy/legacy.ts:155",
     "src/modes/stories.ts:390"
    ]
   },

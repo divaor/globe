@@ -1900,6 +1900,8 @@ html.dt-cosmos .brand-name { color: #f2f5fa; text-shadow: 0 1px 6px rgba(0,0,0,.
   .timebar.dt-bar .tb-title { display: none; }
   .timebar.dt-bar .tb-restart { display: none; }
   /* A species' or an event's card sits above the bar; the vital signs make way for it and for the story's caption. */
+  /* Borders through time: a card sits above the dates, not under them (v0.90.0). */
+  html.mode-history .country-card { bottom: calc(var(--hist-bar-h, 210px) + 8px); max-height: max(170px, calc(100dvh - var(--hist-bar-h, 210px) - 250px - var(--safe-t))); }
   html.mode-deeptime .country-card { bottom: calc(var(--dt-bar-h, 230px) + 8px); max-height: calc(100dvh - var(--dt-bar-h, 230px) - 150px); z-index: 4; }
   html.mode-deeptime:has(.country-card:not([hidden])) .dt-vitals, html.dt-playing .dt-vitals { display: none; }
   .timebar.dt-bar .tb-top { justify-content: space-between; gap: 4px; }
