@@ -111,11 +111,16 @@ export class Legacies {
     shell.search.extra.push((q, score) => {
       if (!this.idx) { void this.load().catch(() => {}); return []; }
       const civ = new Map(this.idx.civs.map((c) => [c.id, c]));
-      return findLegacies(q, this.idx, score, 8).map(({ b, s }) => ({
+      // The civilizations themselves (v0.90.0): "Vikings", "Aztecs" (search/aliases.ts).
+      const peoples = this.idx.civs.flatMap((c) => {
+        const s = Math.max(score(c.name.en), score(c.name.es), score(c.short?.en ?? ''), score(c.short?.es ?? ''), score(tx(c.name)));
+        return s < 60 ? [] : [{ kind: 'place' as const, lon: c.at[0], lat: c.at[1], label: tx(c.name), icon: c.icon, score: s + 7, sub: L('What they gave the world', 'Lo que le dieron al mundo'), tag: `🏛️ ${L('Legacies of the past', 'Legados del pasado')}`, pick: () => void this.open({ v: 'civ', civ: c.id }) }];
+      });
+      return [...peoples, ...findLegacies(q, this.idx, score, 8).map(({ b, s }) => ({
         kind: 'place' as const, lon: b.at[0], lat: b.at[1], label: tx(b.name), icon: b.icon, score: s + 6,
         sub: `${L('Legacy', 'Legado')} · ${tx(civ.get(b.c)?.name)}`, tag: `🏛️ ${L('Legacies of the past', 'Legados del pasado')}`,
         pick: () => void this.open({ v: 'item', civ: b.c, id: b.id }),
-      }));
+      }))];
     });
     // A people story's details: what that civilization gave us.
     legacyHook.details = (kind, id) => this.storyLink(kind, id);

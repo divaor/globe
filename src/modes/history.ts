@@ -183,7 +183,7 @@ export class HistoryMode {
     this.savedStack = app.layers.filter((l) => !l.def.hidden).map((l) => l.def.id);
     this.savedProjection = app.projection;
     app.mode = 'history';
-    document.documentElement.classList.add('mode-time');
+    document.documentElement.classList.add('mode-time', 'mode-history');
     app.select(null);
     app.renderer.baseMap = false;
     await app.setStack(['history']);
@@ -207,9 +207,33 @@ export class HistoryMode {
       listLabel: t('whatChanged'),
     });
     app.root.append(this.bar.el);
-    requestAnimationFrame(() => { if (this.bar) { app.renderer.view.insetBottom = this.bar.coveredHeight(); app.renderer.requestRender(); } });
+    // A card opened here sits above the bar, on a phone (its height is in --hist-bar-h).
+    const covered = (this.shell.barInset = this.bar.coveredHeight());
+    document.documentElement.style.setProperty('--hist-bar-h', `${Math.round(covered)}px`);
+    app.renderer.view.insetBottom = covered;
     app.emit('mode', 'history');
     app.renderer.requestRender();
+  }
+
+  /** Opens the timeline at a year's map, or moves it there; ready once that map is drawn. */
+  async goTo(year: number) {
+    await this.ensureIndex();
+    const i = this.snaps.findIndex((s) => s.year === year);
+    if (i < 0) return;
+    if (this.active && this.bar) {
+      const f = i / (this.snaps.length - 1);
+      if (this.bar.playing) this.bar.press();
+      // An earlier map than where the play starts: it starts there.
+      if (f < this.bar.start) this.bar.start = f;
+      this.bar.setPos(f, true);
+    } else await this.enter(year);
+    await this.load(i).catch(() => {});
+  }
+
+  /** The lands of some names on a year's map; "*Name" also takes those the map says were under it. */
+  landsOf(year: number, names: string[]): HShape[] {
+    const l = this.mapOf(year);
+    return l ? l.shapes.filter(({ feature: { properties: p } }) => names.some((k) => (k[0] === '*' ? p.n === k.slice(1) || p.s === k.slice(1) : p.n === k))) : [];
   }
 
   private setPos(p: number) {
@@ -227,9 +251,9 @@ export class HistoryMode {
     const app = this.app;
     this.bar?.destroy();
     this.bar = null;
-    app.renderer.view.insetBottom = 0;
+    app.renderer.view.insetBottom = this.shell.barInset = 0;
     app.mode = null;
-    document.documentElement.classList.remove('mode-time');
+    document.documentElement.classList.remove('mode-time', 'mode-history');
     app.renderer.baseMap = true;
     if (this.shell.sheet.isOpen('changes')) this.shell.sheet.close();
     app.select(null);
