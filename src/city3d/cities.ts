@@ -23,7 +23,7 @@ export interface City3DDef {
   lat: number; lon: number;
   /** Where a walker stands who goes to a place in the Go to list, and what they look at: plan metres, x east and y
    * north. In a place without one they stand as near its middle as they can. */
-  stands?: Record<string, { at: [number, number]; look: [number, number] }>;
+  stands?: Record<string, { at: [number, number]; look: [number, number]; /** how far up from level (radians) */ up?: number }>;
   /** Open squares where people walk across and stand about: along the middle from one end to the other, and how far to
    * each side it is clear; `ways`: how one comes in from the streets round it; `school`: where a teacher has his class,
    * under the colonnade. */
@@ -93,6 +93,7 @@ export const CITIES_3D: City3DDef[] = [{
     or3247807: { at: [-288, 241.5], look: [-302.8, 231] }, // the atrium of the House of the Vettii
     or4192268: { at: [-371, 82.8], look: [-364, 85.9] }, // the House of the Tragic Poet, before its door: the dog inside it
     or14481353: { at: [168.5, -14.4], look: [154, -27] }, // the atrium of the House of Menander
+    notice: { at: [-353.7, 66.6], look: [-355.7, 70], up: 0.2 }, // (not in Go to:) a candidate's notice on a wall
   },
 }];
 
@@ -122,8 +123,11 @@ export class Cities3D {
   toured: ((name: string) => void) | null = null;
   /** The guided tours in the 3D cities, for the app's list of tours. */
   tours() { return CITIES_3D.flatMap((c) => (c.tours ?? []).map((t) => ({ city: L('{0} in 3D', '{0} en 3D', c.name()), id: t.id, icon: t.icon, name: tourName(t.id), stops: t.stops.length, open: () => void this.open(c.id, t.id) }))); }
-  /** Opens a city's 3D view, and starts one of its tours if asked to; false when there is none for it. */
-  async open(id: string, tour = ''): Promise<boolean> {
+  /** The app's quiz about a city, for its list of tours. */
+  quiz: (() => void) | null = null;
+  /** Opens a city's 3D view, and starts one of its tours if asked to, or goes to a place in it (viewer.ts, `see`); false when
+   * there is none for it. */
+  async open(id: string, tour = '', place = ''): Promise<boolean> {
     const def = city3dOf(id);
     if (!def) return false;
     this.close();
@@ -138,7 +142,9 @@ export class Cities3D {
     if (this.view) return true;
     this.view = new m.City3DView(this.app, def, () => { this.view = null; });
     this.view.toured = (t) => this.toured?.(`${id} 3D: ${t}`);
+    this.view.quiz = this.quiz;
     if (tour) this.view.startTour(tour);
+    if (place) this.view.see(place);
     return true;
   }
   close() { this.view?.close(); this.view = null; }

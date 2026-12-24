@@ -11,7 +11,7 @@ export function stopText(tour: string, stop: string): StopText {
     case 'town/air': return {
       title: L('A morning in October, AD 79', 'Una mañana de octubre del año 79'),
       text: L('Some 11,000 people live within these walls, by the usual estimate. The town is nearly seven hundred years old, and has been a Roman colony for a hundred and sixty. Seventeen years ago an earthquake damaged much of it, and some buildings are still being mended. The green mountain behind it is Vesuvius.',
-        'Dentro de estas murallas viven unas 11 000 personas, según el cálculo habitual. La ciudad tiene casi setecientos años, y es colonia romana desde hace ciento sesenta. Hace diecisiete, un terremoto dañó buena parte de ella, y algunos edificios siguen en obras. La montaña verde del fondo es el Vesubio.'),
+        'Dentro de estas murallas viven unas 11 000 personas, según el cálculo habitual. La ciudad tiene casi setecientos años, y es colonia romana desde hace ciento sesenta. Hace diecisiete años, un terremoto dañó buena parte de ella, y algunos edificios siguen en obras. La montaña verde del fondo es el Vesubio.'),
     };
     case 'town/street': return {
       title: L('Crossing the street', 'Cruzar la calle'),
@@ -56,8 +56,8 @@ export function stopText(tour: string, stop: string): StopText {
     // ---- Water, bread and wine
     case 'table/tower': return {
       title: L('Where the water came in', 'Por donde entraba el agua'),
-      text: L('The aqueduct came in at the highest point of the town, by the Vesuvius Gate. A building there parted the water into three, and pipes of lead led it down to the fountains, the baths and some private houses. The earthquake had broken much of that. In AD 79 a new system was still being built, and the tower probably stood idle. Our fountains run all the same.',
-        'El acueducto entraba por el punto más alto de la ciudad, junto a la puerta del Vesubio. Allí un edificio repartía el agua en tres, y unas tuberías de plomo la bajaban a las fuentes, las termas y algunas casas particulares. El terremoto había roto buena parte de todo eso. En el 79 todavía se construía una red nueva, y la torre seguramente no funcionaba. Nuestras fuentes corren de todos modos.'),
+      text: L('The aqueduct came in here, at the highest point of the town. Inside this building the water was parted into three. The pipes left low down in the front, and led it to the fountains, the baths and some private houses. The earthquake had broken much of that. In AD 79 a new system was still being built, and the tower probably stood idle. Our fountains run all the same.',
+        'El acueducto entraba por aquí, por el punto más alto de la ciudad. Dentro de este edificio el agua se repartía en tres. Las tuberías salían por la parte baja de la fachada y la llevaban a las fuentes, las termas y algunas casas particulares. El terremoto había roto buena parte de todo eso. En el 79 todavía se construía una red nueva, y la torre seguramente no funcionaba. Nuestras fuentes corren de todos modos.'),
     };
     case 'table/fountain': return {
       title: L('The fountain on the corner', 'La fuente de la esquina'),
@@ -97,8 +97,8 @@ export function stopText(tour: string, stop: string): StopText {
     // ---- Out of the Herculaneum Gate
     case 'road/gate': return {
       title: L('The Herculaneum Gate', 'La puerta de Herculano'),
-      text: L('The road to Herculaneum and Naples leaves the town here. Pompeii fought Rome and lost, in 89 BC. This gate was built after that, in quieter times: it has nothing to defend it with.',
-        'Por aquí sale de la ciudad el camino a Herculano y a Nápoles. Pompeya luchó contra Roma y perdió, en el 89 a. C. Esta puerta se construyó después, en tiempos más tranquilos: no tiene con qué defenderse.'),
+      text: L('The road to Herculaneum and Naples leaves the town here. Pompeii fought Rome and lost, in 89 BC. This gate was built after that, in quieter times, more to be seen than to defend. Carts went through the middle, people on foot through the narrow ways at the sides. How it looked at the top is imagined.',
+        'Por aquí sale de la ciudad el camino a Herculano y a Nápoles. Pompeya luchó contra Roma y perdió, en el 89 a. C. Esta puerta se construyó después, en tiempos más tranquilos, más para lucir que para defender. Los carros pasaban por el medio, y la gente a pie por los pasos estrechos de los lados. Cómo era por arriba es imaginado.'),
     };
     case 'road/tombs': return {
       title: L('Tombs along the road', 'Tumbas junto al camino'),

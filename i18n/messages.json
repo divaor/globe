@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 8619,
+ "count": 8777,
  "messages": [
   {
    "en": " (below sea level)",
@@ -127,7 +127,7 @@
    "en": ".",
    "es": ",",
    "where": [
-    "src/learn/learn.ts:1891"
+    "src/learn/learn.ts:1903"
    ]
   },
   {
@@ -275,7 +275,7 @@
    "en": "10 questions",
    "es": "10 preguntas",
    "where": [
-    "src/learn/learn.ts:784"
+    "src/learn/learn.ts:796"
    ]
   },
   {
@@ -381,21 +381,21 @@
    "en": "15 April",
    "es": "15 de abril",
    "where": [
-    "src/city3d/viewer.ts:631"
+    "src/city3d/viewer.ts:666"
    ]
   },
   {
    "en": "15 January",
    "es": "15 de enero",
    "where": [
-    "src/city3d/viewer.ts:631"
+    "src/city3d/viewer.ts:666"
    ]
   },
   {
    "en": "15 October",
    "es": "15 de octubre",
    "where": [
-    "src/city3d/viewer.ts:631"
+    "src/city3d/viewer.ts:666"
    ]
   },
   {
@@ -547,7 +547,7 @@
    "en": "25 September",
    "es": "25 de septiembre",
    "where": [
-    "src/city3d/viewer.ts:631"
+    "src/city3d/viewer.ts:666"
    ]
   },
   {
@@ -631,7 +631,7 @@
    "en": "3D (preview)",
    "es": "3D (avance)",
    "where": [
-    "src/city3d/cities.ts:116"
+    "src/city3d/cities.ts:117"
    ]
   },
   {
@@ -696,7 +696,7 @@
    "en": "5 July",
    "es": "5 de julio",
    "where": [
-    "src/city3d/viewer.ts:631"
+    "src/city3d/viewer.ts:666"
    ]
   },
   {
@@ -834,6 +834,13 @@
    ]
   },
   {
+   "en": "81 loaves",
+   "es": "81 panes",
+   "where": [
+    "src/city3d/quiz.ts:23"
+   ]
+  },
+  {
    "en": "846 ecoregions, each with its own mix of plants and animals, in 14 biomes: from the Amazon’s moist forests to the Namib’s fog desert. Tap one for what lives there.",
    "es": "846 ecorregiones, cada una con su propia mezcla de plantas y animales, en 14 biomas: de los bosques húmedos del Amazonas al desierto de niebla del Namib. Toca una para ver qué vive allí.",
    "where": [
@@ -963,7 +970,7 @@
    "en": "A Roman town in 3D",
    "es": "Una ciudad romana en 3D",
    "where": [
-    "src/city3d/cities.ts:113"
+    "src/city3d/cities.ts:114"
    ]
   },
   {
@@ -1059,6 +1066,13 @@
    ]
   },
   {
+   "en": "A boy of six",
+   "es": "Un niño de seis años",
+   "where": [
+    "src/city3d/quiz.ts:62"
+   ]
+  },
+  {
    "en": "A bright Moon is up all through the dark hours: keep faint galaxies for the nights around the new moon ({0}).",
    "es": "Una Luna brillante está arriba durante todas las horas oscuras: deja las galaxias tenues para las noches cercanas a la luna nueva ({0}).",
    "where": [
@@ -1104,7 +1118,7 @@
    "en": "A cave, a mine, a trench, a wreck, a dive: which of two goes deeper?",
    "es": "Una cueva, una mina, una fosa, un naufragio, un buceo: ¿cuál de dos llega más hondo?",
    "where": [
-    "src/learn/learn.ts:506"
+    "src/learn/learn.ts:508"
    ]
   },
   {
@@ -1160,14 +1174,14 @@
    "en": "A club, a ground, a famous match or a game of old: which country is it from?",
    "es": "Un club, una cancha, un partido famoso o un juego antiguo: ¿de qué país es?",
    "where": [
-    "src/learn/learn.ts:478"
+    "src/learn/learn.ts:480"
    ]
   },
   {
    "en": "A club, a ground, a rule book or a player: does it belong to football, rugby, Gaelic football, Australian rules...?",
    "es": "Un club, una cancha, un reglamento o un jugador: ¿es del fútbol, del rugby, del fútbol gaélico, del australiano...?",
    "where": [
-    "src/learn/learn.ts:477"
+    "src/learn/learn.ts:479"
    ]
   },
   {
@@ -1237,7 +1251,7 @@
    "en": "A constellation’s stars and figure, with no names: which one is it?",
    "es": "Las estrellas y la figura de una constelación, sin nombres: ¿cuál es?",
    "where": [
-    "src/learn/learn.ts:518"
+    "src/learn/learn.ts:521"
    ]
   },
   {
@@ -1454,7 +1468,7 @@
    "en": "A famous line in its own language: which book or poem is it from?",
    "es": "Una frase famosa en su propia lengua: ¿de qué libro o poema es?",
    "where": [
-    "src/learn/learn.ts:499"
+    "src/learn/learn.ts:501"
    ]
   },
   {
@@ -1642,6 +1656,13 @@
    ]
   },
   {
+   "en": "A hoard of silver",
+   "es": "Un tesoro de plata",
+   "where": [
+    "src/city3d/quiz.ts:26"
+   ]
+  },
+  {
    "en": "A hothouse: dangerously hot near the equator.",
    "es": "Un invernadero: un calor peligroso cerca del ecuador.",
    "where": [
@@ -1778,7 +1799,7 @@
    "en": "A map of old borders with no names on it: when is it from?",
    "es": "Un mapa de fronteras antiguas sin nombres: ¿de cuándo es?",
    "where": [
-    "src/learn/learn.ts:469"
+    "src/learn/learn.ts:471"
    ]
   },
   {
@@ -1792,7 +1813,7 @@
    "en": "A masterpiece: which museum holds it today?",
    "es": "Una obra maestra: ¿qué museo la tiene hoy?",
    "where": [
-    "src/learn/learn.ts:502"
+    "src/learn/learn.ts:504"
    ]
   },
   {
@@ -1892,14 +1913,14 @@
    "where": [
     "src/addons/player.ts:183",
     "src/addons/player.ts:446",
-    "src/learn/learn.ts:2347"
+    "src/learn/learn.ts:2364"
    ]
   },
   {
    "en": "A new challenge tomorrow.",
    "es": "Mañana hay un reto nuevo.",
    "where": [
-    "src/learn/learn.ts:1806"
+    "src/learn/learn.ts:1818"
    ]
   },
   {
@@ -1913,7 +1934,7 @@
    "en": "A new region to fill in today",
    "es": "Una nueva región para colorear hoy",
    "where": [
-    "src/features.ts:208"
+    "src/features.ts:210"
    ]
   },
   {
@@ -1983,42 +2004,42 @@
    "en": "A photo of a cat, a rabbit, a pigeon, a canary or a goldfish: pick its breed from four.",
    "es": "La foto de un gato, un conejo, una paloma, un canario o un pez dorado: elige su raza entre cuatro.",
    "where": [
-    "src/learn/learn.ts:489"
+    "src/learn/learn.ts:491"
    ]
   },
   {
    "en": "A photo of a cow, a sheep, a goat, a pig or a hen: pick its breed from four.",
    "es": "La foto de una vaca, una oveja, una cabra, un cerdo o una gallina: elige su raza entre cuatro.",
    "where": [
-    "src/learn/learn.ts:486"
+    "src/learn/learn.ts:488"
    ]
   },
   {
    "en": "A photo of a dog: pick its breed from four.",
    "es": "La foto de un perro: elige su raza entre cuatro.",
    "where": [
-    "src/learn/learn.ts:480"
+    "src/learn/learn.ts:482"
    ]
   },
   {
    "en": "A photo of a horse or a pony: pick its breed from four.",
    "es": "La foto de un caballo o un poni: elige su raza entre cuatro.",
    "where": [
-    "src/learn/learn.ts:483"
+    "src/learn/learn.ts:485"
    ]
   },
   {
    "en": "A photo of a plant: tap a place on the globe where it grows wild.",
    "es": "La foto de una planta: toca en el globo un lugar donde crece silvestre.",
    "where": [
-    "src/learn/learn.ts:505"
+    "src/learn/learn.ts:507"
    ]
   },
   {
    "en": "A photo of an animal: tap a place on the globe where it lives in the wild.",
    "es": "La foto de un animal: toca en el globo un lugar donde vive en libertad.",
    "where": [
-    "src/learn/learn.ts:503"
+    "src/learn/learn.ts:505"
    ]
   },
   {
@@ -2032,7 +2053,7 @@
    "en": "A pin under the sea: is it the Mariana Trench, the Mid-Atlantic Ridge or the Hawaiian–Emperor chain?",
    "es": "Un alfiler bajo el mar: ¿es la fosa de las Marianas, la dorsal mesoatlántica o la cadena Hawái-Emperador?",
    "where": [
-    "src/learn/learn.ts:509"
+    "src/learn/learn.ts:511"
    ]
   },
   {
@@ -2053,7 +2074,7 @@
    "en": "A planet, a moon or a dwarf planet turns on the globe, with no names: which one is it?",
    "es": "Un planeta, una luna o un planeta enano gira en el globo, sin nombres: ¿cuál es?",
    "where": [
-    "src/learn/learn.ts:516"
+    "src/learn/learn.ts:519"
    ]
   },
   {
@@ -2100,6 +2121,13 @@
    ]
   },
   {
+   "en": "A pot of soup",
+   "es": "Una olla de sopa",
+   "where": [
+    "src/city3d/quiz.ts:23"
+   ]
+  },
+  {
    "en": "A pottery rider from a tomb here shows the oldest known stirrup: a single loop, probably for mounting. Pairs of stirrups followed, and the Avars brought them to Europe in the 6th century.",
    "es": "Un jinete de cerámica de una tumba de aquí muestra el estribo más antiguo que se conoce: un solo lazo, probablemente para montar. Después llegaron los estribos en pares, y los ávaros los llevaron a Europa en el siglo VI.",
    "where": [
@@ -2128,10 +2156,24 @@
    ]
   },
   {
+   "en": "A purse of gold",
+   "es": "Una bolsa de oro",
+   "where": [
+    "src/city3d/quiz.ts:23"
+   ]
+  },
+  {
+   "en": "A quiz about it",
+   "es": "Un concurso sobre ella",
+   "where": [
+    "src/city3d/viewer.ts:1414"
+   ]
+  },
+  {
    "en": "A racehorse, a draught horse, a pony or a horse of the steppe: which kind is each breed?",
    "es": "Un caballo de carreras, uno de tiro, un poni o un caballo de la estepa: ¿de qué tipo es cada raza?",
    "where": [
-    "src/learn/learn.ts:485"
+    "src/learn/learn.ts:487"
    ]
   },
   {
@@ -2226,6 +2268,13 @@
    ]
   },
   {
+   "en": "A sea captain",
+   "es": "Un capitán de barco",
+   "where": [
+    "src/city3d/quiz.ts:62"
+   ]
+  },
+  {
    "en": "A semi-professional competition",
    "es": "Una competencia semiprofesional",
    "where": [
@@ -2293,6 +2342,13 @@
    "es": "Un medidor de cielo marca entre 15 y 22.5.",
    "where": [
     "src/sky/scope-yoursky.ts:270"
+   ]
+  },
+  {
+   "en": "A sleeping dog",
+   "es": "Un perro dormido",
+   "where": [
+    "src/city3d/quiz.ts:23"
    ]
   },
   {
@@ -2369,7 +2425,7 @@
    "en": "A spot on the Moon or Mars: which mission landed there?",
    "es": "Un punto en la Luna o en Marte: ¿qué misión aterrizó allí?",
    "where": [
-    "src/learn/learn.ts:517"
+    "src/learn/learn.ts:520"
    ]
   },
   {
@@ -2580,7 +2636,7 @@
    "en": "A walk through the town",
    "es": "Un paseo por la ciudad",
    "where": [
-    "src/city3d/cities.ts:100"
+    "src/city3d/cities.ts:101"
    ]
   },
   {
@@ -2608,7 +2664,7 @@
    "en": "A weak link",
    "es": "Una relación débil",
    "where": [
-    "src/learn/learn.ts:2602"
+    "src/learn/learn.ts:2619"
    ]
   },
   {
@@ -2657,7 +2713,7 @@
    "en": "A word or a few letters in one of the world’s scripts: which script is it?",
    "es": "Una palabra o unas letras en una de las escrituras del mundo: ¿cuál es?",
    "where": [
-    "src/learn/learn.ts:496"
+    "src/learn/learn.ts:498"
    ]
   },
   {
@@ -3043,6 +3099,13 @@
    ]
   },
   {
+   "en": "About two thirds",
+   "es": "Unos dos tercios",
+   "where": [
+    "src/city3d/quiz.ts:59"
+   ]
+  },
+  {
    "en": "About {0} (an estimate)",
    "es": "Unos {0} (una estimación)",
    "where": [
@@ -3195,7 +3258,7 @@
    "en": "Abyss (4 000–6 000 m)",
    "es": "Abismo (4 000–6 000 m)",
    "where": [
-    "src/learn/learn.ts:1663"
+    "src/learn/learn.ts:1675"
    ]
   },
   {
@@ -3237,7 +3300,7 @@
    "en": "Across the countries of the world, how are these two linked?",
    "es": "En los países del mundo, ¿cómo se relacionan estos dos?",
    "where": [
-    "src/learn/learn.ts:2628"
+    "src/learn/learn.ts:2645"
    ]
   },
   {
@@ -3366,8 +3429,8 @@
    "es": "Complementos",
    "where": [
     "src/addons/panel.ts:68",
-    "src/features.ts:280",
-    "src/features.ts:281",
+    "src/features.ts:282",
+    "src/features.ts:283",
     "src/ui/filters.ts:19"
    ]
   },
@@ -3980,14 +4043,14 @@
    "en": "All of them",
    "es": "Todos",
    "where": [
-    "src/learn/learn.ts:784"
+    "src/learn/learn.ts:796"
    ]
   },
   {
    "en": "All of time since the Big Bang in one year: where today falls",
    "es": "Todo el tiempo desde el Big Bang en un año: dónde cae hoy",
    "where": [
-    "src/features.ts:257"
+    "src/features.ts:259"
    ]
   },
   {
@@ -4168,6 +4231,13 @@
    "es": "Hace casi 4000 años, trabajadores de lengua semítica en Egipto tomaron unos pocos dibujos egipcios y usaron cada uno por el primer sonido de su nombre. Su cabeza de buey, ʾalp, es la antepasada de nuestra A.",
    "where": [
     "src/learn/tours.ts:613"
+   ]
+  },
+  {
+   "en": "Almost a third",
+   "es": "Casi un tercio",
+   "where": [
+    "src/city3d/quiz.ts:59"
    ]
   },
   {
@@ -4452,7 +4522,7 @@
    "en": "An animal of the sea: does it live in the sunlit zone, the twilight, the midnight zone, the abyss or the trenches?",
    "es": "Un animal del mar: ¿vive en la zona iluminada, la penumbra, la zona de medianoche, el abismo o las fosas?",
    "where": [
-    "src/learn/learn.ts:510"
+    "src/learn/learn.ts:512"
    ]
   },
   {
@@ -4611,6 +4681,13 @@
    ]
   },
   {
+   "en": "And there everyone who came by would read the family’s name.",
+   "es": "Y allí todo el que pasaba leía el nombre de la familia.",
+   "where": [
+    "src/city3d/quiz.ts:36"
+   ]
+  },
+  {
    "en": "Andalusia and Murcia",
    "es": "Andalucía y Murcia",
    "where": [
@@ -4737,7 +4814,7 @@
    "where": [
     "src/app/i18n.ts:238",
     "src/layers/packs/breeds.ts:433",
-    "src/learn/learn.ts:2815",
+    "src/learn/learn.ts:2832",
     "src/modes/stories.ts:207"
    ]
   },
@@ -5416,7 +5493,7 @@
    "en": "Art expert! 🎨",
    "es": "¡Experto en arte! 🎨",
    "where": [
-    "src/learn/learn.ts:2316"
+    "src/learn/learn.ts:2333"
    ]
   },
   {
@@ -5438,7 +5515,7 @@
    "es": "Arte del mundo",
    "where": [
     "src/app/i18n.ts:262",
-    "src/learn/learn.ts:2815",
+    "src/learn/learn.ts:2832",
     "src/modes/stories.ts:215"
    ]
   },
@@ -5559,6 +5636,13 @@
    "es": "Ceniza y roca lanzadas por erupciones explosivas, asentadas y endurecidas.",
    "where": [
     "src/geology/data.ts:133"
+   ]
+  },
+  {
+   "en": "Ash from the eruption, and mud from the rivers after it, pushed the sea almost two kilometres further west.",
+   "es": "La ceniza de la erupción, y después el barro de los ríos, empujaron el mar casi dos kilómetros más al oeste.",
+   "where": [
+    "src/city3d/quiz.ts:72"
    ]
   },
   {
@@ -5932,6 +6016,13 @@
    ]
   },
   {
+   "en": "At the foot of Vesuvius",
+   "es": "Al pie del Vesubio",
+   "where": [
+    "src/city3d/quiz.ts:29"
+   ]
+  },
+  {
    "en": "At the fountain",
    "es": "En la fuente",
    "where": [
@@ -6272,7 +6363,7 @@
    "en": "BC",
    "es": "a. C.",
    "where": [
-    "src/learn/learn.ts:3138",
+    "src/learn/learn.ts:3155",
     "src/space/orrery.ts:55"
    ]
   },
@@ -6377,14 +6468,14 @@
    "es": "Volver al concurso",
    "where": [
     "src/addons/player.ts:215",
-    "src/learn/learn.ts:2020"
+    "src/learn/learn.ts:2032"
    ]
   },
   {
    "en": "Back to the street",
    "es": "Volver a la calle",
    "where": [
-    "src/city3d/viewer.ts:354"
+    "src/city3d/viewer.ts:370"
    ]
   },
   {
@@ -6872,6 +6963,13 @@
    ]
   },
   {
+   "en": "Behind the amphitheatre",
+   "es": "Detrás del anfiteatro",
+   "where": [
+    "src/city3d/quiz.ts:29"
+   ]
+  },
+  {
    "en": "Behind the land walls of Theodosius II, and with Greek fire, a burning liquid made to a secret recipe, the city survived a year-long Arab siege in 717–718.",
    "es": "Tras las murallas de Teodosio II, y con el fuego griego, un líquido incendiario de receta secreta, la ciudad resistió un asedio árabe de un año en 717-718.",
    "where": [
@@ -7124,6 +7222,13 @@
    ]
   },
   {
+   "en": "Beside the forum",
+   "es": "Junto al foro",
+   "where": [
+    "src/city3d/quiz.ts:29"
+   ]
+  },
+  {
    "en": "Beside the globe",
    "es": "Junto al globo",
    "where": [
@@ -7142,8 +7247,8 @@
    "es": "Récord",
    "where": [
     "src/addons/learn.ts:70",
-    "src/learn/learn.ts:546",
-    "src/learn/learn.ts:781",
+    "src/learn/learn.ts:549",
+    "src/learn/learn.ts:793",
     "src/play/hop.ts:115",
     "src/play/hop.ts:122"
    ]
@@ -7307,10 +7412,17 @@
    ]
   },
   {
+   "en": "Beware of the dog",
+   "es": "Cuidado con el perro",
+   "where": [
+    "src/city3d/quiz.ts:50"
+   ]
+  },
+  {
    "en": "Beyond Earth",
    "es": "Más allá de la Tierra",
    "where": [
-    "src/learn/learn.ts:2815",
+    "src/learn/learn.ts:2832",
     "src/space/space.ts:189"
    ]
   },
@@ -7567,7 +7679,7 @@
    "es": "Libros y escritores",
    "where": [
     "src/app/i18n.ts:259",
-    "src/learn/learn.ts:2815",
+    "src/learn/learn.ts:2832",
     "src/modes/stories.ts:214"
    ]
   },
@@ -7582,7 +7694,7 @@
    "en": "Bookworm! 📚",
    "es": "¡Ratón de biblioteca! 📚",
    "where": [
-    "src/learn/learn.ts:2316"
+    "src/learn/learn.ts:2333"
    ]
   },
   {
@@ -7959,7 +8071,7 @@
    "en": "Bred for: {0}",
    "es": "Criada para: {0}",
    "where": [
-    "src/learn/learn.ts:2224"
+    "src/learn/learn.ts:2241"
    ]
   },
   {
@@ -7987,7 +8099,7 @@
    "en": "Breeds, paintings, books, dishes and more: tap the country each one comes from",
    "es": "Razas, pinturas, libros, platos y más: toca el país de donde viene cada uno",
    "where": [
-    "src/features.ts:143"
+    "src/features.ts:145"
    ]
   },
   {
@@ -8340,6 +8452,13 @@
    ]
   },
   {
+   "en": "Burials were banned inside a town",
+   "es": "Estaba prohibido enterrar dentro de una ciudad",
+   "where": [
+    "src/city3d/quiz.ts:35"
+   ]
+  },
+  {
    "en": "Buryatia and Tuva",
    "es": "Buriatia y Tuvá",
    "where": [
@@ -8357,7 +8476,7 @@
    "en": "Business whiz! 💼",
    "es": "¡Experto en empresas! 💼",
    "where": [
-    "src/learn/learn.ts:2316"
+    "src/learn/learn.ts:2333"
    ]
   },
   {
@@ -8821,7 +8940,7 @@
     "src/app/i18n.ts:53",
     "src/fill/fill.ts:52",
     "src/fill/states.ts:27",
-    "src/learn/learn.ts:464",
+    "src/learn/learn.ts:466",
     "src/master/master.ts:46"
    ]
   },
@@ -9467,8 +9586,8 @@
    "en": "Check",
    "es": "Comprobar",
    "where": [
-    "src/learn/learn.ts:1744",
-    "src/learn/learn.ts:2442",
+    "src/learn/learn.ts:1756",
+    "src/learn/learn.ts:2459",
     "src/master/master.ts:792",
     "src/onmap/onmap.ts:407"
    ]
@@ -9505,7 +9624,7 @@
    "en": "Cherry blossom in Kyoto, the wildebeest crossing the Mara…: pick the best month to see it.",
    "es": "Los cerezos en flor de Kioto, los ñus cruzando el Mara…: elige el mejor mes para verlo.",
    "where": [
-    "src/learn/learn.ts:508"
+    "src/learn/learn.ts:510"
    ]
   },
   {
@@ -9646,7 +9765,7 @@
    "en": "Chosen by Wikipedia",
    "es": "Elegidos por Wikipedia",
    "where": [
-    "src/learn/learn.ts:3126"
+    "src/learn/learn.ts:3143"
    ]
   },
   {
@@ -9739,7 +9858,7 @@
    "en": "Cities through time",
    "es": "Ciudades a través del tiempo",
    "where": [
-    "src/learn/learn.ts:2815"
+    "src/learn/learn.ts:2832"
    ]
   },
   {
@@ -9941,7 +10060,7 @@
    "es": "Cerrar",
    "where": [
     "src/app/i18n.ts:82",
-    "src/city3d/viewer.ts:1719",
+    "src/city3d/viewer.ts:1782",
     "src/guide/guide.ts:353",
     "src/guide/guide.ts:353",
     "src/space/around.ts:1191"
@@ -9965,7 +10084,7 @@
    "en": "Close the 3D view",
    "es": "Cerrar la vista 3D",
    "where": [
-    "src/city3d/viewer.ts:328",
+    "src/city3d/viewer.ts:344",
     "src/ui/terrain3d.ts:158"
    ]
   },
@@ -10010,6 +10129,13 @@
    "es": "Cerca: era {0}. {1} puntos.",
    "where": [
     "src/play/whenguess.ts:206"
+   ]
+  },
+  {
+   "en": "Closed today",
+   "es": "Hoy cerrado",
+   "where": [
+    "src/city3d/quiz.ts:50"
    ]
   },
   {
@@ -10250,7 +10376,7 @@
    "en": "Colour in the world, country by country",
    "es": "Colorea el mundo, país por país",
    "where": [
-    "src/features.ts:142"
+    "src/features.ts:144"
    ]
   },
   {
@@ -10435,7 +10561,7 @@
    "es": "Empresas del mundo",
    "where": [
     "src/layers/packs/companies.ts:101",
-    "src/learn/learn.ts:559"
+    "src/learn/learn.ts:562"
    ]
   },
   {
@@ -10450,7 +10576,7 @@
    "es": "Comparar",
    "where": [
     "src/app/i18n.ts:126",
-    "src/city3d/viewer.ts:333",
+    "src/city3d/viewer.ts:349",
     "src/tools/tools.ts:52",
     "src/tools/tools.ts:150"
    ]
@@ -10652,6 +10778,13 @@
    ]
   },
   {
+   "en": "Cooking at home was banned",
+   "es": "Estaba prohibido cocinar en casa",
+   "where": [
+    "src/city3d/quiz.ts:77"
+   ]
+  },
+  {
    "en": "Cooking maize with lime is the secret behind tortillas, tamales and pozole. Without it, people who eat mostly maize fall ill with pellagra.",
    "es": "Cocer el maíz con cal es el secreto de las tortillas, los tamales y el pozole. Sin él, quien come sobre todo maíz enferma de pelagra.",
    "where": [
@@ -10693,7 +10826,7 @@
    "en": "Copied: paste it anywhere",
    "es": "Copiado: pégalo donde quieras",
    "where": [
-    "src/learn/learn.ts:1820"
+    "src/learn/learn.ts:1832"
    ]
   },
   {
@@ -10808,47 +10941,47 @@
    "en": "Correct! ",
    "es": "¡Correcto! ",
    "where": [
-    "src/learn/learn.ts:1141",
-    "src/learn/learn.ts:1148",
-    "src/learn/learn.ts:1223",
-    "src/learn/learn.ts:1228",
-    "src/learn/learn.ts:1991"
+    "src/learn/learn.ts:1153",
+    "src/learn/learn.ts:1160",
+    "src/learn/learn.ts:1235",
+    "src/learn/learn.ts:1240",
+    "src/learn/learn.ts:2003"
    ]
   },
   {
    "en": "Correct! All four in order.",
    "es": "¡Correcto! Los cuatro en orden.",
    "where": [
-    "src/learn/learn.ts:2475"
+    "src/learn/learn.ts:2492"
    ]
   },
   {
    "en": "Correct! It came from: {0}.",
    "es": "¡Correcto! Vino de: {0}.",
    "where": [
-    "src/learn/learn.ts:2172"
+    "src/learn/learn.ts:2189"
    ]
   },
   {
    "en": "Correct! That's {0}.",
    "es": "¡Correcto! Es {0}.",
    "where": [
-    "src/learn/learn.ts:888",
-    "src/learn/learn.ts:2276"
+    "src/learn/learn.ts:900",
+    "src/learn/learn.ts:2293"
    ]
   },
   {
    "en": "Correct! {0} {1}",
    "es": "¡Correcto! {0} {1}",
    "where": [
-    "src/learn/learn.ts:2262"
+    "src/learn/learn.ts:2279"
    ]
   },
   {
    "en": "Correct! {0}.",
    "es": "¡Correcto! {0}.",
    "where": [
-    "src/learn/learn.ts:2198"
+    "src/learn/learn.ts:2215"
    ]
   },
   {
@@ -11047,6 +11180,13 @@
    ]
   },
   {
+   "en": "Counting the votes",
+   "es": "Contar los votos",
+   "where": [
+    "src/city3d/quiz.ts:65"
+   ]
+  },
+  {
    "en": "Counting with zero",
    "es": "Contar con el cero",
    "where": [
@@ -11096,7 +11236,7 @@
    "en": "Countries, capitals, flags, cities, landmarks and more, learned for good: a little each day",
    "es": "Países, capitales, banderas, ciudades, monumentos y más, aprendidos para siempre: un poco cada día",
    "where": [
-    "src/learn/learn.ts:585"
+    "src/learn/learn.ts:588"
    ]
   },
   {
@@ -11128,8 +11268,8 @@
    "en": "Country of the day",
    "es": "País del día",
    "where": [
-    "src/features.ts:172",
-    "src/features.ts:211",
+    "src/features.ts:174",
+    "src/features.ts:213",
     "src/fill/states.ts:313",
     "src/fill/states.ts:553"
    ]
@@ -11699,11 +11839,11 @@
    "en": "Daily challenge",
    "es": "Reto del día",
    "where": [
-    "src/features.ts:196",
     "src/features.ts:198",
-    "src/learn/learn.ts:573",
-    "src/learn/learn.ts:596",
-    "src/learn/learn.ts:598"
+    "src/features.ts:200",
+    "src/learn/learn.ts:576",
+    "src/learn/learn.ts:599",
+    "src/learn/learn.ts:601"
    ]
   },
   {
@@ -11873,7 +12013,7 @@
    "en": "Dark: only the bars are still open",
    "es": "De noche: solo siguen abiertas las tabernas",
    "where": [
-    "src/city3d/viewer.ts:815"
+    "src/city3d/viewer.ts:850"
    ]
   },
   {
@@ -11908,7 +12048,7 @@
    "en": "Data master! 📊",
    "es": "¡Maestro de los datos! 📊",
    "where": [
-    "src/learn/learn.ts:2316"
+    "src/learn/learn.ts:2333"
    ]
   },
   {
@@ -11974,7 +12114,7 @@
    "en": "Day of the year",
    "es": "Día del año",
    "where": [
-    "src/city3d/viewer.ts:359",
+    "src/city3d/viewer.ts:375",
     "src/seasons/panel.ts:184"
    ]
   },
@@ -12155,7 +12295,7 @@
    "en": "Deep digger! ⛏️",
    "es": "¡Gran excavador! ⛏️",
    "where": [
-    "src/learn/learn.ts:2316"
+    "src/learn/learn.ts:2333"
    ]
   },
   {
@@ -12536,6 +12676,13 @@
    ]
   },
   {
+   "en": "Digging began in 1748. In our town the houses in those parts are imagined.",
+   "es": "Se empezó a excavar en 1748. En nuestra ciudad, las casas de esas partes son imaginadas.",
+   "where": [
+    "src/city3d/quiz.ts:60"
+   ]
+  },
+  {
    "en": "Digs, plants and waters the beds, all year round.",
    "es": "Cava, planta y riega los bancales, todo el año.",
    "where": [
@@ -12546,7 +12693,7 @@
    "en": "Dinner time, and the last errands of the day",
    "es": "Hora de cenar y últimos recados del día",
    "where": [
-    "src/city3d/viewer.ts:813"
+    "src/city3d/viewer.ts:848"
    ]
   },
   {
@@ -12609,7 +12756,7 @@
    "en": "Disaster expert! 🌋",
    "es": "¡Experto en desastres! 🌋",
    "where": [
-    "src/learn/learn.ts:2316"
+    "src/learn/learn.ts:2333"
    ]
   },
   {
@@ -12640,7 +12787,7 @@
    "en": "Disease detective! 🔬",
    "es": "¡Detective de epidemias! 🔬",
    "where": [
-    "src/learn/learn.ts:2316"
+    "src/learn/learn.ts:2333"
    ]
   },
   {
@@ -12669,7 +12816,7 @@
    "en": "Dishes of the world",
    "es": "Platos del mundo",
    "where": [
-    "src/learn/learn.ts:472"
+    "src/learn/learn.ts:474"
    ]
   },
   {
@@ -12742,7 +12889,7 @@
    "en": "Do two facts about countries go together? Guess, then see the scatter plot.",
    "es": "¿Van juntos dos datos de los países? Adivina y luego mira el diagrama de dispersión.",
    "where": [
-    "src/learn/learn.ts:520"
+    "src/learn/learn.ts:523"
    ]
   },
   {
@@ -12771,7 +12918,7 @@
    "en": "Dog expert! 🐕",
    "es": "¡Experto en perros! 🐕",
    "where": [
-    "src/learn/learn.ts:2316"
+    "src/learn/learn.ts:2333"
    ]
   },
   {
@@ -12816,8 +12963,8 @@
     "src/addons/player.ts:174",
     "src/fill/fill.ts:992",
     "src/fill/states.ts:554",
-    "src/learn/learn.ts:575",
-    "src/learn/learn.ts:597"
+    "src/learn/learn.ts:578",
+    "src/learn/learn.ts:600"
    ]
   },
   {
@@ -12861,6 +13008,13 @@
    "es": "Burros",
    "where": [
     "src/layers/breeds-data.ts:48"
+   ]
+  },
+  {
+   "en": "Donkeys and enslaved people",
+   "es": "Burros y personas esclavizadas",
+   "where": [
+    "src/city3d/quiz.ts:47"
    ]
   },
   {
@@ -12917,7 +13071,7 @@
    "en": "Down to the core",
    "es": "Hasta el núcleo",
    "where": [
-    "src/learn/learn.ts:507"
+    "src/learn/learn.ts:509"
    ]
   },
   {
@@ -12995,7 +13149,7 @@
    "en": "Drag the sky to look around it.",
    "es": "Arrastra el cielo para mirar alrededor.",
    "where": [
-    "src/learn/learn.ts:1199"
+    "src/learn/learn.ts:1211"
    ]
   },
   {
@@ -13007,9 +13161,9 @@
   },
   {
    "en": "Drag to move · two fingers or right-drag to turn · pinch or scroll to zoom · tap a building to read about it",
-   "es": "Arrastra para moverte · dos dedos o arrastre derecho para girar · pellizca o usa la rueda para acercar · toca un edificio para saber qué era",
+   "es": "Arrastra para moverte · dos dedos o botón derecho para girar · pellizca o usa la rueda para acercar · toca un edificio para saber qué era",
    "where": [
-    "src/city3d/viewer.ts:1556"
+    "src/city3d/viewer.ts:1605"
    ]
   },
   {
@@ -13238,7 +13392,7 @@
    "en": "Each colour is a state, an empire or a people of the time. Their names appear when you answer.",
    "es": "Cada color es un Estado, un imperio o un pueblo de la época. Sus nombres aparecen cuando respondes.",
    "where": [
-    "src/learn/learn.ts:2524"
+    "src/learn/learn.ts:2541"
    ]
   },
   {
@@ -13793,9 +13947,9 @@
    "en": "Eight questions, the same for everyone today",
    "es": "Ocho preguntas, las mismas para todos hoy",
    "where": [
-    "src/features.ts:198",
-    "src/learn/learn.ts:576",
-    "src/learn/learn.ts:597"
+    "src/features.ts:200",
+    "src/learn/learn.ts:579",
+    "src/learn/learn.ts:600"
    ]
   },
   {
@@ -13803,6 +13957,13 @@
    "es": "El Mirador, hacia 300 a. C.",
    "where": [
     "src/learn/tours.ts:945"
+   ]
+  },
+  {
+   "en": "Election notices",
+   "es": "Anuncios electorales",
+   "where": [
+    "src/city3d/quiz.ts:41"
    ]
   },
   {
@@ -14382,7 +14543,7 @@
    "en": "Events from Wikipedia (CC BY-SA).",
    "es": "Acontecimientos de Wikipedia (CC BY-SA).",
    "where": [
-    "src/learn/learn.ts:3191"
+    "src/learn/learn.ts:3208"
    ]
   },
   {
@@ -14700,7 +14861,7 @@
    "en": "Excavated and recorded",
    "es": "Excavado y documentado",
    "where": [
-    "src/city3d/viewer.ts:322"
+    "src/city3d/sure.ts:8"
    ]
   },
   {
@@ -15075,7 +15236,7 @@
    "en": "Farm expert! 🚜",
    "es": "¡Experto en la granja! 🚜",
    "where": [
-    "src/learn/learn.ts:2316"
+    "src/learn/learn.ts:2333"
    ]
   },
   {
@@ -15389,7 +15550,7 @@
    "es": "Llena el mapa",
    "where": [
     "src/addons/panel.ts:218",
-    "src/features.ts:142",
+    "src/features.ts:144",
     "src/fill/fill.ts:142",
     "src/fill/fill.ts:819",
     "src/fill/fill.ts:1008"
@@ -15410,7 +15571,7 @@
    "en": "Fill the map: the region of the day",
    "es": "Llena el mapa: la región del día",
    "where": [
-    "src/features.ts:208"
+    "src/features.ts:210"
    ]
   },
   {
@@ -15439,7 +15600,7 @@
    "en": "Fill the states: the country of the day",
    "es": "Llena los estados: el país del día",
    "where": [
-    "src/features.ts:213"
+    "src/features.ts:215"
    ]
   },
   {
@@ -15611,7 +15772,7 @@
    "en": "Find the country",
    "es": "Encuentra el país",
    "where": [
-    "src/learn/learn.ts:462"
+    "src/learn/learn.ts:464"
    ]
   },
   {
@@ -15710,7 +15871,7 @@
    "en": "First light: warm bread, and the first shutters come down",
    "es": "Primera luz: pan caliente y las primeras tiendas que abren",
    "where": [
-    "src/city3d/viewer.ts:808"
+    "src/city3d/viewer.ts:843"
    ]
   },
   {
@@ -15800,6 +15961,13 @@
    ]
   },
   {
+   "en": "Fish was probably cleaned there, over a basin.",
+   "es": "Probablemente allí se limpiaba el pescado, sobre una pila.",
+   "where": [
+    "src/city3d/quiz.ts:27"
+   ]
+  },
+  {
    "en": "Five letters, five families: A tropical, B dry, C temperate, D continental, E polar. They follow latitude, oceans and mountains.",
    "es": "Cinco letras, cinco familias: A tropical, B seco, C templado, D continental, E polar. Siguen la latitud, los océanos y las montañas.",
    "where": [
@@ -15881,7 +16049,7 @@
    "es": "Banderas",
    "where": [
     "src/fill/fill.ts:53",
-    "src/learn/learn.ts:463",
+    "src/learn/learn.ts:465",
     "src/master/master.ts:47",
     "src/master/world.ts:17"
    ]
@@ -16016,7 +16184,7 @@
    "en": "Fly",
    "es": "Volar",
    "where": [
-    "src/city3d/viewer.ts:334"
+    "src/city3d/viewer.ts:350"
    ]
   },
   {
@@ -16059,7 +16227,7 @@
    "en": "Follow",
    "es": "Seguir",
    "where": [
-    "src/city3d/viewer.ts:1683",
+    "src/city3d/viewer.ts:1735",
     "src/space/tour.ts:186"
    ]
   },
@@ -16102,7 +16270,7 @@
    "en": "Follow someone through their day",
    "es": "Seguir a alguien durante su día",
    "where": [
-    "src/city3d/viewer.ts:346"
+    "src/city3d/viewer.ts:362"
    ]
   },
   {
@@ -16173,7 +16341,7 @@
    "en": "Follow…",
    "es": "Seguir a…",
    "where": [
-    "src/city3d/viewer.ts:1549"
+    "src/city3d/viewer.ts:1598"
    ]
   },
   {
@@ -16267,6 +16435,13 @@
    "es": "Durante siglos, la seda cruzó Asia mientras el gusano de seda se quedaba en China. Entonces, según se cuenta, unos monjes trajeron aquí sus huevos escondidos en sus bastones, y Bizancio empezó a hacer su propia seda.",
    "where": [
     "src/learn/tours.ts:946"
+   ]
+  },
+  {
+   "en": "For hours, from the middle of the night. In a bakery dug up in 2023 the windows by the mills were barred.",
+   "es": "Durante horas, desde la medianoche. En una panadería excavada en 2023 las ventanas junto a los molinos tenían rejas.",
+   "where": [
+    "src/city3d/quiz.ts:48"
    ]
   },
   {
@@ -16483,35 +16658,35 @@
    "en": "Four companies: which one was founded first?",
    "es": "Cuatro empresas: ¿cuál se fundó primero?",
    "where": [
-    "src/learn/learn.ts:514"
+    "src/learn/learn.ts:517"
    ]
   },
   {
    "en": "Four moments of deep time, such as the first fish, the asteroid and the first flowers: put them in order, oldest first.",
    "es": "Cuatro momentos del tiempo profundo, como los primeros peces, el asteroide y las primeras flores: ordénalos, del más antiguo al más reciente.",
    "where": [
-    "src/learn/learn.ts:467"
+    "src/learn/learn.ts:469"
    ]
   },
   {
    "en": "Four moments of sport, such as the first FA Cup final, the first Super Bowl and the founding of the GAA: put them in order, oldest first.",
    "es": "Cuatro momentos del deporte, como la primera final de la FA Cup, el primer Super Bowl y la fundación de la GAA: ordénalos, del más antiguo al más reciente.",
    "where": [
-    "src/learn/learn.ts:479"
+    "src/learn/learn.ts:481"
    ]
   },
   {
    "en": "Four things from the stories, such as a temple, an invention and a painting: put them in time, oldest first.",
    "es": "Cuatro cosas de las historias, como un templo, un invento y una pintura: ordénalas en el tiempo, de la más antigua a la más reciente.",
    "where": [
-    "src/learn/learn.ts:468"
+    "src/learn/learn.ts:470"
    ]
   },
   {
    "en": "Four things under our feet, from a metro station to the inner core: put them in order, shallowest first.",
    "es": "Cuatro cosas bajo nuestros pies, de una estación de metro al núcleo interno: ordénalas de la menos a la más profunda.",
    "where": [
-    "src/learn/learn.ts:507"
+    "src/learn/learn.ts:509"
    ]
   },
   {
@@ -16705,10 +16880,66 @@
    ]
   },
   {
+   "en": "From a fountain in the street",
+   "es": "De una fuente en la calle",
+   "where": [
+    "src/city3d/quiz.ts:44"
+   ]
+  },
+  {
+   "en": "From a gift of sweets",
+   "es": "De un regalo de dulces",
+   "where": [
+    "src/city3d/quiz.ts:20"
+   ]
+  },
+  {
+   "en": "From a list on a wall",
+   "es": "Por una lista en un muro",
+   "where": [
+    "src/city3d/quiz.ts:53"
+   ]
+  },
+  {
+   "en": "From a lit candle",
+   "es": "De una vela encendida",
+   "where": [
+    "src/city3d/quiz.ts:20"
+   ]
+  },
+  {
+   "en": "From a painted plan",
+   "es": "Por un plano pintado",
+   "where": [
+    "src/city3d/quiz.ts:53"
+   ]
+  },
+  {
    "en": "From a place",
    "es": "Desde un lugar",
    "where": [
     "src/sky/sky.ts:368"
+   ]
+  },
+  {
+   "en": "From a rich family’s name",
+   "es": "Del nombre de una familia rica",
+   "where": [
+    "src/city3d/quiz.ts:20"
+   ]
+  },
+  {
+   "en": "From a tap in the kitchen",
+   "es": "De un grifo en la cocina",
+   "where": [
+    "src/city3d/quiz.ts:44"
+   ]
+  },
+  {
+   "en": "From a white toga",
+   "es": "De una toga blanca",
+   "where": [
+    "src/city3d/quiz.ts:20"
    ]
   },
   {
@@ -16737,6 +16968,13 @@
    "es": "De unos 85 km a 500 o 1000 km, más alta cuando el Sol está activo",
    "where": [
     "src/air/sky.ts:51"
+   ]
+  },
+  {
+   "en": "From dried grapes",
+   "es": "Por uvas secas",
+   "where": [
+    "src/city3d/quiz.ts:53"
    ]
   },
   {
@@ -16786,6 +17024,13 @@
    "es": "De nuestros primeros antepasados a las grandes civilizaciones: de dónde venimos, a dónde fuimos y qué construimos.",
    "where": [
     "src/app/i18n.ts:325"
+   ]
+  },
+  {
+   "en": "From sellers with donkeys",
+   "es": "De vendedores con burros",
+   "where": [
+    "src/city3d/quiz.ts:44"
    ]
   },
   {
@@ -16898,10 +17143,24 @@
    ]
   },
   {
+   "en": "From the hollows of their roots",
+   "es": "Por los huecos de sus raíces",
+   "where": [
+    "src/city3d/quiz.ts:53"
+   ]
+  },
+  {
    "en": "From the rest of {0}",
    "es": "Del resto de {0}",
    "where": [
     "src/guide/guide.ts:532"
+   ]
+  },
+  {
+   "en": "From the river Sarno",
+   "es": "Del río Sarno",
+   "where": [
+    "src/city3d/quiz.ts:44"
    ]
   },
   {
@@ -16943,7 +17202,7 @@
    "en": "From which period are its fossils?",
    "es": "¿De qué periodo son sus fósiles?",
    "where": [
-    "src/learn/learn.ts:1908"
+    "src/learn/learn.ts:1920"
    ]
   },
   {
@@ -17213,7 +17472,7 @@
    "en": "Game",
    "es": "Juego",
    "where": [
-    "src/learn/learn.ts:556",
+    "src/learn/learn.ts:559",
     "src/play/host.ts:158"
    ]
   },
@@ -17251,7 +17510,7 @@
    "es": "Juegos del mundo",
    "where": [
     "src/app/i18n.ts:232",
-    "src/learn/learn.ts:2815",
+    "src/learn/learn.ts:2832",
     "src/modes/stories.ts:205"
    ]
   },
@@ -17259,7 +17518,7 @@
    "en": "Games of time",
    "es": "Juegos del tiempo",
    "where": [
-    "src/learn/learn.ts:557"
+    "src/learn/learn.ts:560"
    ]
   },
   {
@@ -17415,7 +17674,7 @@
    "en": "Geography master! 🏆",
    "es": "¡Maestro de la geografía! 🏆",
    "where": [
-    "src/learn/learn.ts:2316"
+    "src/learn/learn.ts:2333"
    ]
   },
   {
@@ -17664,7 +17923,7 @@
    "en": "Go to a place",
    "es": "Ir a un lugar",
    "where": [
-    "src/city3d/viewer.ts:336"
+    "src/city3d/viewer.ts:352"
    ]
   },
   {
@@ -17694,7 +17953,7 @@
    "en": "Go to…",
    "es": "Ir a…",
    "where": [
-    "src/city3d/viewer.ts:495"
+    "src/city3d/viewer.ts:514"
    ]
   },
   {
@@ -17799,7 +18058,7 @@
    "en": "Gold, carbon, iron...: which cosmic process made most of it?",
    "es": "El oro, el carbono, el hierro...: ¿qué proceso del cosmos formó la mayor parte?",
    "where": [
-    "src/learn/learn.ts:519"
+    "src/learn/learn.ts:522"
    ]
   },
   {
@@ -17827,7 +18086,7 @@
    "en": "Golden ears! 🎧",
    "es": "¡Oído de oro! 🎧",
    "where": [
-    "src/learn/learn.ts:2316"
+    "src/learn/learn.ts:2333"
    ]
   },
   {
@@ -17865,6 +18124,13 @@
    "es": "Hoy desaparecidos",
    "where": [
     "src/layers/packs/green.ts:453"
+   ]
+  },
+  {
+   "en": "Good day to you",
+   "es": "Buenos días",
+   "where": [
+    "src/city3d/quiz.ts:50"
    ]
   },
   {
@@ -18009,7 +18275,7 @@
    "es": "¡Muy bien! 🌍",
    "where": [
     "src/addons/player.ts:444",
-    "src/learn/learn.ts:2317"
+    "src/learn/learn.ts:2334"
    ]
   },
   {
@@ -18111,7 +18377,7 @@
    "en": "Green thumb! 🌿",
    "es": "¡Mano verde! 🌿",
    "where": [
-    "src/learn/learn.ts:2316"
+    "src/learn/learn.ts:2333"
    ]
   },
   {
@@ -18291,7 +18557,7 @@
    "en": "Guess the link",
    "es": "Adivina la relación",
    "where": [
-    "src/learn/learn.ts:520"
+    "src/learn/learn.ts:523"
    ]
   },
   {
@@ -18306,9 +18572,9 @@
    "es": "Visitas guiadas",
    "where": [
     "src/addons/panel.ts:216",
-    "src/city3d/viewer.ts:352",
-    "src/learn/learn.ts:364",
-    "src/learn/learn.ts:2838",
+    "src/city3d/viewer.ts:368",
+    "src/learn/learn.ts:366",
+    "src/learn/learn.ts:2855",
     "src/learn/progress.ts:385"
    ]
   },
@@ -18662,6 +18928,13 @@
    ]
   },
   {
+   "en": "He saw burnt rocks at the top, and thought the fire had gone out. Nobody in AD 79 could remember an eruption.",
+   "es": "Vio rocas quemadas en la cima y pensó que el fuego se había apagado. En el año 79 nadie recordaba una erupción.",
+   "where": [
+    "src/city3d/quiz.ts:81"
+   ]
+  },
+  {
    "en": "He talks grain with a dealer. If they quarrel over a measure, there is a stone table by the forum with hollows of set sizes: the town’s official measures.",
    "es": "Habla de grano con un comerciante. Si discuten por una medida, junto al foro hay una mesa de piedra con huecos de tamaños fijos: las medidas oficiales de la ciudad.",
    "where": [
@@ -18694,6 +18967,13 @@
    "es": "Salud y farmacéuticas",
    "where": [
     "src/companies/companies.ts:26"
+   ]
+  },
+  {
+   "en": "Heaps of wool",
+   "es": "Montones de lana",
+   "where": [
+    "src/city3d/quiz.ts:26"
    ]
   },
   {
@@ -18761,7 +19041,7 @@
    "en": "Heir of the ages! 🏺",
    "es": "¡Heredero de los siglos! 🏺",
    "where": [
-    "src/learn/learn.ts:2316"
+    "src/learn/learn.ts:2333"
    ]
   },
   {
@@ -18821,6 +19101,13 @@
    ]
   },
   {
+   "en": "Her father, a senator",
+   "es": "Su padre, un senador",
+   "where": [
+    "src/city3d/quiz.ts:32"
+   ]
+  },
+  {
    "en": "Herculaneum",
    "es": "Herculano",
    "where": [
@@ -18831,7 +19118,7 @@
    "en": "Herding sheep, hunting by scent, keeping someone company...: what was each dog breed made for?",
    "es": "Arrear ovejas, cazar por el olfato, hacer compañía...: ¿para qué se hizo cada raza de perro?",
    "where": [
-    "src/learn/learn.ts:482"
+    "src/learn/learn.ts:484"
    ]
   },
   {
@@ -18862,7 +19149,7 @@
    "en": "Here is {0}.",
    "es": "Aquí está {0}.",
    "where": [
-    "src/learn/learn.ts:2276"
+    "src/learn/learn.ts:2293"
    ]
   },
   {
@@ -18890,7 +19177,7 @@
    "en": "Heritage explorer! 🏛️",
    "es": "¡Explorador del patrimonio! 🏛️",
    "where": [
-    "src/learn/learn.ts:2316"
+    "src/learn/learn.ts:2333"
    ]
   },
   {
@@ -18934,7 +19221,7 @@
    "es": "Ocultar el texto",
    "where": [
     "src/addons/player.ts:612",
-    "src/learn/learn.ts:2949"
+    "src/learn/learn.ts:2966"
    ]
   },
   {
@@ -19173,7 +19460,7 @@
    "en": "History and culture",
    "es": "Historia y cultura",
    "where": [
-    "src/learn/learn.ts:2815"
+    "src/learn/learn.ts:2832"
    ]
   },
   {
@@ -19187,14 +19474,14 @@
    "en": "History master! 🏆",
    "es": "¡Maestro de la historia! 🏆",
    "where": [
-    "src/learn/learn.ts:2316"
+    "src/learn/learn.ts:2333"
    ]
   },
   {
    "en": "History, culture, life, sport and travel",
    "es": "Historia, cultura, vida, deporte y viajes",
    "where": [
-    "src/learn/learn.ts:558"
+    "src/learn/learn.ts:561"
    ]
   },
   {
@@ -19363,7 +19650,7 @@
    "en": "Horse expert! 🐎",
    "es": "¡Experto en caballos! 🐎",
    "where": [
-    "src/learn/learn.ts:2316"
+    "src/learn/learn.ts:2333"
    ]
   },
   {
@@ -19526,7 +19813,7 @@
    "en": "How deep?",
    "es": "¿Qué tan hondo?",
    "where": [
-    "src/learn/learn.ts:506"
+    "src/learn/learn.ts:508"
    ]
   },
   {
@@ -19534,6 +19821,13 @@
    "es": "¿Cómo se veía?",
    "where": [
     "src/sky/scope-guide.ts:88"
+   ]
+  },
+  {
+   "en": "How do we know where each vine stood in a vineyard inside the town?",
+   "es": "¿Cómo sabemos dónde estaba cada vid en un viñedo dentro de la ciudad?",
+   "where": [
+    "src/city3d/quiz.ts:52"
    ]
   },
   {
@@ -19555,6 +19849,13 @@
    "es": "Hasta dónde llega",
    "where": [
     "src/layers/packs/companies.ts:109"
+   ]
+  },
+  {
+   "en": "How far was the beach from the town in AD 79?",
+   "es": "¿A qué distancia de la ciudad estaba la playa en el año 79?",
+   "where": [
+    "src/city3d/quiz.ts:70"
    ]
   },
   {
@@ -19649,6 +19950,13 @@
    ]
   },
   {
+   "en": "How much of Pompeii is still under the ground?",
+   "es": "¿Cuánto de Pompeya sigue bajo tierra?",
+   "where": [
+    "src/city3d/quiz.ts:58"
+   ]
+  },
+  {
    "en": "How much of each ecoregion is protected",
    "es": "Cuánto de cada ecorregión está protegido",
    "where": [
@@ -19723,7 +20031,7 @@
    "en": "How sure are we?",
    "es": "¿Qué tan seguros estamos?",
    "where": [
-    "src/city3d/viewer.ts:362"
+    "src/city3d/viewer.ts:378"
    ]
   },
   {
@@ -19777,6 +20085,20 @@
    "es": "Cómo lo sabemos: ",
    "where": [
     "src/earth/inside.ts:197"
+   ]
+  },
+  {
+   "en": "How well do you know Pompeii?",
+   "es": "¿Cuánto sabes de Pompeya?",
+   "where": [
+    "src/learn/learn.ts:514"
+   ]
+  },
+  {
+   "en": "How were the hot rooms of the baths heated?",
+   "es": "¿Cómo se calentaban las salas calientes de las termas?",
+   "where": [
+    "src/city3d/quiz.ts:73"
    ]
   },
   {
@@ -19853,7 +20175,7 @@
    "en": "Hungarian, Swahili, Malagasy...: which family does each language belong to?",
    "es": "Húngaro, suajili, malgache...: ¿a qué familia pertenece cada lengua?",
    "where": [
-    "src/learn/learn.ts:497"
+    "src/learn/learn.ts:499"
    ]
   },
   {
@@ -20208,14 +20530,14 @@
    "en": "Imagined",
    "es": "Imaginado",
    "where": [
-    "src/city3d/viewer.ts:322"
+    "src/city3d/sure.ts:10"
    ]
   },
   {
    "en": "Imagined: in the part still buried, a fountain stands at the crossings, spaced as they are in the excavated part.",
    "es": "Imaginada: en la parte todavía enterrada hay una fuente en los cruces, separadas como en la parte excavada.",
    "where": [
-    "src/city3d/viewer.ts:1789"
+    "src/city3d/viewer.ts:1857"
    ]
   },
   {
@@ -20426,6 +20748,13 @@
    "es": "En 2021 se halló en una villa al norte de Pompeya un cuarto de 16 m² con tres camas, un arcón y ánforas guardadas: probablemente dormían allí personas esclavizadas.",
    "where": [
     "src/city3d/folk-cards.ts:159"
+   ]
+  },
+  {
+   "en": "In 2024 a team of researchers proposed a lagoon just below the walls. The harbour in our town is imagined.",
+   "es": "En 2024 un equipo de investigadores propuso una laguna justo bajo las murallas. El puerto de nuestra ciudad es imaginado.",
+   "where": [
+    "src/city3d/quiz.ts:30"
    ]
   },
   {
@@ -20912,42 +21241,42 @@
    "en": "In the fields: nobody, it is dark",
    "es": "En los campos: nadie, es de noche",
    "where": [
-    "src/city3d/viewer.ts:790"
+    "src/city3d/viewer.ts:825"
    ]
   },
   {
    "en": "In the fields: the grape harvest",
    "es": "En los campos: la vendimia",
    "where": [
-    "src/city3d/viewer.ts:795"
+    "src/city3d/viewer.ts:830"
    ]
   },
   {
    "en": "In the fields: the last grapes are in, and the oxen plough",
    "es": "En los campos: se recoge la última uva y los bueyes aran",
    "where": [
-    "src/city3d/viewer.ts:796"
+    "src/city3d/viewer.ts:831"
    ]
   },
   {
    "en": "In the fields: the wheat is being cut",
    "es": "En los campos: se siega el trigo",
    "where": [
-    "src/city3d/viewer.ts:794"
+    "src/city3d/viewer.ts:829"
    ]
   },
   {
    "en": "In the fields: vines are pruned, and the last olives picked",
    "es": "En los campos: se podan las vides y se recogen las últimas aceitunas",
    "where": [
-    "src/city3d/viewer.ts:792"
+    "src/city3d/viewer.ts:827"
    ]
   },
   {
    "en": "In the fields: vines in new leaf, apples in flower, the first ploughing",
    "es": "En los campos: brotan las vides, florecen los manzanos y empieza a ararse",
    "where": [
-    "src/city3d/viewer.ts:793"
+    "src/city3d/viewer.ts:828"
    ]
   },
   {
@@ -21116,7 +21445,7 @@
    "en": "In the stories",
    "es": "En las historias",
    "where": [
-    "src/learn/learn.ts:3125"
+    "src/learn/learn.ts:3142"
    ]
   },
   {
@@ -21180,35 +21509,35 @@
    "en": "In which country did it happen?",
    "es": "¿En qué país ocurrió?",
    "where": [
-    "src/learn/learn.ts:1942"
+    "src/learn/learn.ts:1954"
    ]
   },
   {
    "en": "In which country is it?",
    "es": "¿En qué país está?",
    "where": [
-    "src/learn/learn.ts:1942"
+    "src/learn/learn.ts:1954"
    ]
   },
   {
    "en": "In which country was it written?",
    "es": "¿En qué país se escribió?",
    "where": [
-    "src/learn/learn.ts:1942"
+    "src/learn/learn.ts:1954"
    ]
   },
   {
    "en": "In which country was this game played?",
    "es": "¿En qué país se jugaba este juego?",
    "where": [
-    "src/learn/learn.ts:1942"
+    "src/learn/learn.ts:1954"
    ]
   },
   {
    "en": "In which period did it live?",
    "es": "¿En qué periodo vivió?",
    "where": [
-    "src/learn/learn.ts:1908"
+    "src/learn/learn.ts:1920"
    ]
   },
   {
@@ -21667,7 +21996,7 @@
    "where": [
     "src/app/i18n.ts:265",
     "src/layers/packs/heritage.ts:533",
-    "src/learn/learn.ts:2815",
+    "src/learn/learn.ts:2832",
     "src/modes/stories.ts:216",
     "src/play/pin.ts:24"
    ]
@@ -21690,7 +22019,7 @@
    "en": "Inventive mind! 💡",
    "es": "¡Mente inventiva! 💡",
    "where": [
-    "src/learn/learn.ts:2316"
+    "src/learn/learn.ts:2333"
    ]
   },
   {
@@ -21835,6 +22164,13 @@
    ]
   },
   {
+   "en": "It banned such shows there for ten years",
+   "es": "Prohibió allí esos espectáculos diez años",
+   "where": [
+    "src/city3d/quiz.ts:38"
+   ]
+  },
+  {
    "en": "It began outside the Royal Palace, where a crowd tried to stop the French taking away a young prince. The Malasaña district is named after Manuela Malasaña, a teenager executed by French troops.",
    "es": "Empezó ante el Palacio Real, donde la multitud quiso impedir que los franceses se llevaran a un joven infante. El barrio de Malasaña recuerda a Manuela Malasaña, una adolescente ejecutada por las tropas francesas.",
    "where": [
@@ -21852,7 +22188,14 @@
    "en": "It came from: {0}.",
    "es": "Vino de: {0}.",
    "where": [
-    "src/learn/learn.ts:2172"
+    "src/learn/learn.ts:2189"
+   ]
+  },
+  {
+   "en": "It came up to the walls",
+   "es": "Llegaba a las murallas",
+   "where": [
+    "src/city3d/quiz.ts:71"
    ]
   },
   {
@@ -21877,6 +22220,13 @@
    ]
   },
   {
+   "en": "It cured the fever",
+   "es": "Que curaba la fiebre",
+   "where": [
+    "src/city3d/quiz.ts:56"
+   ]
+  },
+  {
    "en": "It doesn’t get dark enough tonight for the sky’s darkness to count.",
    "es": "Esta noche no oscurece lo suficiente para que cuente la oscuridad del cielo.",
    "where": [
@@ -21888,6 +22238,20 @@
    "es": "Vuela de un mundo a otro, siguiendo a cada uno en su camino alrededor del Sol o de su planeta mientras pasa el tiempo, y se acerca o se aleja mientras se queda.",
    "where": [
     "src/space/tour.ts:182"
+   ]
+  },
+  {
+   "en": "It gave a headache until noon",
+   "es": "Que daba dolor de cabeza hasta el mediodía",
+   "where": [
+    "src/city3d/quiz.ts:56"
+   ]
+  },
+  {
+   "en": "It gave the winners land",
+   "es": "Dio tierras a los ganadores",
+   "where": [
+    "src/city3d/quiz.ts:38"
    ]
   },
   {
@@ -21922,7 +22286,7 @@
    "en": "It is best in {0}. ",
    "es": "Su mejor mes es {1}. ",
    "where": [
-    "src/learn/learn.ts:2236"
+    "src/learn/learn.ts:2253"
    ]
   },
   {
@@ -21937,7 +22301,7 @@
    "es": "Está en {0}.",
    "where": [
     "src/fill/fill.ts:672",
-    "src/learn/learn.ts:2250",
+    "src/learn/learn.ts:2267",
     "src/play/outline.ts:116"
    ]
   },
@@ -22007,7 +22371,7 @@
    "en": "It is: ",
    "es": "Es: ",
    "where": [
-    "src/learn/learn.ts:2216"
+    "src/learn/learn.ts:2233"
    ]
   },
   {
@@ -22021,7 +22385,7 @@
    "en": "It is: {0}. ",
    "es": "Es: {0}. ",
    "where": [
-    "src/learn/learn.ts:2183"
+    "src/learn/learn.ts:2200"
    ]
   },
   {
@@ -22036,6 +22400,13 @@
    "es": "Está apartado del resto.",
    "where": [
     "src/fill/states.ts:374"
+   ]
+  },
+  {
+   "en": "It lies in the entrance of the House of the Tragic Poet, with a picture of a dog on its chain.",
+   "es": "Está en la entrada de la Casa del Poeta Trágico, con la imagen de un perro encadenado.",
+   "where": [
+    "src/city3d/quiz.ts:51"
    ]
   },
   {
@@ -22067,12 +22438,47 @@
    ]
   },
   {
+   "en": "It pulled the building down",
+   "es": "Mandó derribar el edificio",
+   "where": [
+    "src/city3d/quiz.ts:38"
+   ]
+  },
+  {
+   "en": "It ran up inside the walls as well. The Stabian Baths are among the oldest public baths known.",
+   "es": "También subía por dentro de los muros. Las termas Estabianas están entre los baños públicos más antiguos que se conocen.",
+   "where": [
+    "src/city3d/quiz.ts:75"
+   ]
+  },
+  {
+   "en": "It sent gladiators as guards",
+   "es": "Envió gladiadores como guardias",
+   "where": [
+    "src/city3d/quiz.ts:38"
+   ]
+  },
+  {
+   "en": "It still stands in the ruins, or lies where it was found.",
+   "es": "Sigue en pie en las ruinas, o está donde se encontró.",
+   "where": [
+    "src/city3d/sure.ts:7"
+   ]
+  },
+  {
+   "en": "It tasted of the sea",
+   "es": "Que sabía a mar",
+   "where": [
+    "src/city3d/quiz.ts:56"
+   ]
+  },
+  {
    "en": "It was ",
    "es": "Era ",
    "where": [
-    "src/learn/learn.ts:1141",
-    "src/learn/learn.ts:1148",
-    "src/learn/learn.ts:1223"
+    "src/learn/learn.ts:1153",
+    "src/learn/learn.ts:1160",
+    "src/learn/learn.ts:1235"
    ]
   },
   {
@@ -22090,11 +22496,18 @@
    ]
   },
   {
+   "en": "It was some five metres of wool, heavy and hot, and kept for occasions.",
+   "es": "Eran unos cinco metros de lana, pesados y calurosos, y se guardaba para las ocasiones.",
+   "where": [
+    "src/city3d/quiz.ts:69"
+   ]
+  },
+  {
    "en": "It was {0}.",
    "es": "Era {0}.",
    "where": [
-    "src/learn/learn.ts:2198",
-    "src/learn/learn.ts:2263",
+    "src/learn/learn.ts:2215",
+    "src/learn/learn.ts:2280",
     "src/play/lifeguess.ts:176",
     "src/play/outline.ts:212",
     "src/play/whenguess.ts:206"
@@ -22104,16 +22517,16 @@
    "en": "It was: ",
    "es": "Era: ",
    "where": [
-    "src/learn/learn.ts:2217",
-    "src/learn/learn.ts:2218",
-    "src/learn/learn.ts:2223"
+    "src/learn/learn.ts:2234",
+    "src/learn/learn.ts:2235",
+    "src/learn/learn.ts:2240"
    ]
   },
   {
    "en": "It was: {0}. ",
    "es": "Era: {0}. ",
    "where": [
-    "src/learn/learn.ts:2209"
+    "src/learn/learn.ts:2226"
    ]
   },
   {
@@ -22191,6 +22604,13 @@
    ]
   },
   {
+   "en": "Its columns stand where they were found. How high the hall was and how it was roofed is reconstructed.",
+   "es": "Sus columnas están donde se encontraron. Qué altura tenía la sala y cómo era su techo está reconstruido.",
+   "where": [
+    "src/city3d/sure.ts:17"
+   ]
+  },
+  {
    "en": "Its edge: overhead from here to the pole",
    "es": "Su borde: encima de aquí hacia el polo",
    "where": [
@@ -22258,15 +22678,50 @@
    "en": "Its outline is from the excavations, as OpenStreetMap maps them; its walls, roofs and columns are drawn in simple forms.",
    "es": "Su contorno viene de las excavaciones, tal como las recoge OpenStreetMap; sus muros, tejados y columnas están dibujados en formas simples.",
    "where": [
-    "src/city3d/viewer.ts:1793"
+    "src/city3d/viewer.ts:1862"
    ]
   },
   {
    "en": "Its outline is from the excavations, as OpenStreetMap maps them; the rooms, roofs and upper floors are reconstructed.",
    "es": "Su contorno viene de las excavaciones, tal como las recoge OpenStreetMap; las habitaciones, los tejados y los pisos altos están reconstruidos.",
    "where": [
-    "src/city3d/viewer.ts:1713",
-    "src/city3d/viewer.ts:1794"
+    "src/city3d/viewer.ts:1765",
+    "src/city3d/viewer.ts:1863"
+   ]
+  },
+  {
+   "en": "Its outline is from the excavations. The columns, the walls and the roof follow other temples of the time.",
+   "es": "Su contorno viene de las excavaciones. Las columnas, los muros y el tejado siguen a otros templos de la época.",
+   "where": [
+    "src/city3d/sure.ts:18"
+   ]
+  },
+  {
+   "en": "Its outline is from the excavations. The rooms, the vaults and the roofs are drawn in simple forms.",
+   "es": "Su contorno viene de las excavaciones. Las salas, las bóvedas y los tejados están dibujados en formas simples.",
+   "where": [
+    "src/city3d/sure.ts:21"
+   ]
+  },
+  {
+   "en": "Its outline is from the excavations. What stands on the counter and hangs before the door is imagined.",
+   "es": "Su contorno viene de las excavaciones. Lo que hay en el mostrador y ante la puerta es imaginado.",
+   "where": [
+    "src/city3d/sure.ts:23"
+   ]
+  },
+  {
+   "en": "Its place and its outline come from the excavations; what is missing is completed.",
+   "es": "Su lugar y su contorno vienen de las excavaciones; lo que falta está completado.",
+   "where": [
+    "src/city3d/sure.ts:8"
+   ]
+  },
+  {
+   "en": "Its place is from the excavations, and part of the steps still stands. The stage and the upper rows are reconstructed.",
+   "es": "Su lugar viene de las excavaciones, y parte de las gradas sigue en pie. El escenario y las filas altas están reconstruidos.",
+   "where": [
+    "src/city3d/sure.ts:19"
    ]
   },
   {
@@ -22551,7 +23006,7 @@
    "es": "Viajes y rutas comerciales",
    "where": [
     "src/app/i18n.ts:241",
-    "src/learn/learn.ts:2815",
+    "src/learn/learn.ts:2832",
     "src/modes/stories.ts:208"
    ]
   },
@@ -22779,7 +23234,7 @@
    "es": "¡Sigue explorando! 🧭",
    "where": [
     "src/addons/player.ts:444",
-    "src/learn/learn.ts:2317"
+    "src/learn/learn.ts:2334"
    ]
   },
   {
@@ -23383,7 +23838,7 @@
    "en": "Language master! 🗣️",
    "es": "¡Maestro de las lenguas! 🗣️",
    "where": [
-    "src/learn/learn.ts:2316"
+    "src/learn/learn.ts:2333"
    ]
   },
   {
@@ -23551,7 +24006,7 @@
    "en": "Late: the last customers go home",
    "es": "Tarde: los últimos clientes vuelven a casa",
    "where": [
-    "src/city3d/viewer.ts:816"
+    "src/city3d/viewer.ts:851"
    ]
   },
   {
@@ -23825,7 +24280,7 @@
    "en": "Legacy of the day",
    "es": "Legado del día",
    "where": [
-    "src/features.ts:265"
+    "src/features.ts:267"
    ]
   },
   {
@@ -24083,7 +24538,7 @@
    "es": "La vida en el tiempo",
    "where": [
     "src/app/i18n.ts:222",
-    "src/learn/learn.ts:2815",
+    "src/learn/learn.ts:2832",
     "src/modes/stories.ts:204"
    ]
   },
@@ -24155,7 +24610,7 @@
    "en": "Like other buildings of the time",
    "es": "Como otros edificios de la época",
    "where": [
-    "src/city3d/viewer.ts:322"
+    "src/city3d/sure.ts:9"
    ]
   },
   {
@@ -24336,7 +24791,7 @@
    "en": "Listen to a short clip of an instrument, a piece or a style of music, and name it.",
    "es": "Escucha un fragmento de un instrumento, una obra o un estilo musical, y di cuál es.",
    "where": [
-    "src/learn/learn.ts:498"
+    "src/learn/learn.ts:500"
    ]
   },
   {
@@ -24413,7 +24868,7 @@
    "en": "Little or no link",
    "es": "Casi ninguna relación",
    "where": [
-    "src/learn/learn.ts:2603"
+    "src/learn/learn.ts:2620"
    ]
   },
   {
@@ -24581,7 +25036,7 @@
    "en": "Loading the town…",
    "es": "Cargando la ciudad…",
    "where": [
-    "src/city3d/viewer.ts:314"
+    "src/city3d/viewer.ts:325"
    ]
   },
   {
@@ -24821,7 +25276,7 @@
    "en": "Longhair or Oriental, a mutation or a wild hybrid; a tumbler, a pouter or a homer: which kind is each cat or pigeon breed?",
    "es": "De pelo largo u oriental, de una mutación o híbrido salvaje; volteadora, buchona o mensajera: ¿de qué tipo es cada raza de gato o de paloma?",
    "where": [
-    "src/learn/learn.ts:491"
+    "src/learn/learn.ts:493"
    ]
   },
   {
@@ -24856,14 +25311,14 @@
    "en": "Look at a masterpiece and pick the artist who made it.",
    "es": "Mira una obra maestra y elige al artista que la hizo.",
    "where": [
-    "src/learn/learn.ts:500"
+    "src/learn/learn.ts:502"
    ]
   },
   {
    "en": "Look at a picture of a World Heritage site and name it.",
    "es": "Mira la foto de un sitio del Patrimonio Mundial y di cuál es.",
    "where": [
-    "src/learn/learn.ts:501"
+    "src/learn/learn.ts:503"
    ]
   },
   {
@@ -25670,6 +26125,20 @@
    ]
   },
   {
+   "en": "Many fish scales",
+   "es": "Muchas escamas de pescado",
+   "where": [
+    "src/city3d/quiz.ts:26"
+   ]
+  },
+  {
+   "en": "Many homes had no kitchen",
+   "es": "Muchas casas no tenían cocina",
+   "where": [
+    "src/city3d/quiz.ts:77"
+   ]
+  },
+  {
    "en": "Many of the stones still stand in the bakeries. In one, dug in 2023, the ring the animals walked is cut into the basalt floor.",
    "es": "Muchas de las piedras siguen en pie en las panaderías. En una, excavada en 2023, el círculo que recorrían los animales está tallado en el suelo de basalto.",
    "where": [
@@ -25697,7 +26166,7 @@
    "where": [
     "src/addons/player.ts:217",
     "src/compare/compare.ts:342",
-    "src/learn/learn.ts:2022",
+    "src/learn/learn.ts:2034",
     "src/play/host.ts:158",
     "src/ui/mapstyle.ts:10"
    ]
@@ -25706,8 +26175,8 @@
    "en": "Map games",
    "es": "Juegos en el mapa",
    "where": [
-    "src/features.ts:221",
     "src/features.ts:223",
+    "src/features.ts:225",
     "src/learn/progress.ts:379",
     "src/play/hop.ts:88",
     "src/play/menu.ts:86"
@@ -25927,7 +26396,7 @@
    "en": "Master detective! 🕵️",
    "es": "¡Gran detective! 🕵️",
    "where": [
-    "src/learn/learn.ts:2316"
+    "src/learn/learn.ts:2333"
    ]
   },
   {
@@ -25970,10 +26439,10 @@
    "es": "Domina el mundo",
    "where": [
     "src/addons/panel.ts:219",
-    "src/features.ts:158",
-    "src/features.ts:161",
+    "src/features.ts:160",
+    "src/features.ts:163",
     "src/fill/fill.ts:906",
-    "src/learn/learn.ts:584"
+    "src/learn/learn.ts:587"
    ]
   },
   {
@@ -26032,49 +26501,49 @@
    "en": "Match finds, works and rulers to their civilization.",
    "es": "Relaciona hallazgos, obras y gobernantes con su civilización.",
    "where": [
-    "src/learn/learn.ts:474"
+    "src/learn/learn.ts:476"
    ]
   },
   {
    "en": "Match fossils and ancient animals to their geologic period.",
    "es": "Relaciona fósiles y animales antiguos con su periodo geológico.",
    "where": [
-    "src/learn/learn.ts:475"
+    "src/learn/learn.ts:477"
    ]
   },
   {
    "en": "Match people, works and inventions to their era.",
    "es": "Relaciona personas, obras e inventos con su época.",
    "where": [
-    "src/learn/learn.ts:473"
+    "src/learn/learn.ts:475"
    ]
   },
   {
    "en": "Match places, people and discoveries to the epidemic they belong to: the Black Death, smallpox, cholera, the 1918 flu...",
    "es": "Relaciona lugares, personas y descubrimientos con la epidemia a la que pertenecen: la peste negra, la viruela, el cólera, la gripe de 1918...",
    "where": [
-    "src/learn/learn.ts:494"
+    "src/learn/learn.ts:496"
    ]
   },
   {
    "en": "Match places, people and goods to the great journey or trade route they belong to.",
    "es": "Relaciona lugares, personas y mercancías con el gran viaje o la ruta comercial a la que pertenecen.",
    "where": [
-    "src/learn/learn.ts:492"
+    "src/learn/learn.ts:494"
    ]
   },
   {
    "en": "Match sacred places, texts and teachers to the faith or school of thought they belong to.",
    "es": "Relaciona lugares sagrados, textos y maestros con la religión o la escuela de pensamiento a la que pertenecen.",
    "where": [
-    "src/learn/learn.ts:493"
+    "src/learn/learn.ts:495"
    ]
   },
   {
    "en": "Match towns, witnesses and discoveries to the eruption, earthquake or tsunami they belong to.",
    "es": "Relaciona pueblos, testigos y descubrimientos con la erupción, el terremoto o el tsunami al que pertenecen.",
    "where": [
-    "src/learn/learn.ts:495"
+    "src/learn/learn.ts:497"
    ]
   },
   {
@@ -26194,7 +26663,7 @@
    "en": "Measured down from the ground, or from the sea’s surface for trenches, wrecks and dives.",
    "es": "Medido desde el suelo, o desde la superficie del mar para fosas, naufragios y buceos.",
    "where": [
-    "src/learn/learn.ts:2089"
+    "src/learn/learn.ts:2101"
    ]
   },
   {
@@ -26701,7 +27170,7 @@
    "en": "Midnight zone (1 000–4 000 m)",
    "es": "Zona de medianoche (1 000–4 000 m)",
    "where": [
-    "src/learn/learn.ts:1663"
+    "src/learn/learn.ts:1675"
    ]
   },
   {
@@ -26729,7 +27198,7 @@
    "en": "Milk or beef, fine wool or long wool, eggs or the table: which kind is each cattle, sheep or chicken breed?",
    "es": "Leche o carne, lana fina o lana larga, huevos o carne: ¿de qué tipo es cada raza de vaca, oveja o gallina?",
    "where": [
-    "src/learn/learn.ts:488"
+    "src/learn/learn.ts:490"
    ]
   },
   {
@@ -27428,7 +27897,7 @@
    "en": "Move the line between AD 79 and today",
    "es": "Mueve la línea entre el 79 d. C. y hoy",
    "where": [
-    "src/city3d/viewer.ts:326"
+    "src/city3d/viewer.ts:342"
    ]
   },
   {
@@ -27491,7 +27960,7 @@
    "en": "Mundora · Daily challenge",
    "es": "Mundora · Reto del día",
    "where": [
-    "src/learn/learn.ts:1816"
+    "src/learn/learn.ts:1828"
    ]
   },
   {
@@ -27576,7 +28045,7 @@
    "es": "Música y baile",
    "where": [
     "src/app/i18n.ts:256",
-    "src/learn/learn.ts:2815",
+    "src/learn/learn.ts:2832",
     "src/modes/stories.ts:213"
    ]
   },
@@ -27830,7 +28299,7 @@
    "en": "Name the sea feature",
    "es": "Nombra la forma submarina",
    "where": [
-    "src/learn/learn.ts:509"
+    "src/learn/learn.ts:511"
    ]
   },
   {
@@ -28081,7 +28550,7 @@
    "es": "Desastres naturales",
    "where": [
     "src/app/i18n.ts:253",
-    "src/learn/learn.ts:2815",
+    "src/learn/learn.ts:2832",
     "src/modes/stories.ts:212"
    ]
   },
@@ -28142,7 +28611,7 @@
    "en": "Nature expert! 🐾",
    "es": "¡Experto en naturaleza! 🐾",
    "where": [
-    "src/learn/learn.ts:2316"
+    "src/learn/learn.ts:2333"
    ]
   },
   {
@@ -28384,14 +28853,14 @@
    "en": "Needs an internet connection ({0}).",
    "es": "Necesita conexión a internet ({0}).",
    "where": [
-    "src/learn/learn.ts:3195"
+    "src/learn/learn.ts:3212"
    ]
   },
   {
    "en": "Needs an internet connection.",
    "es": "Necesita conexión a internet.",
    "where": [
-    "src/learn/learn.ts:3194"
+    "src/learn/learn.ts:3211"
    ]
   },
   {
@@ -28563,7 +29032,7 @@
    "en": "New achievement",
    "es": "Nuevo logro",
    "where": [
-    "src/features.ts:279"
+    "src/features.ts:281"
    ]
   },
   {
@@ -28572,7 +29041,7 @@
    "where": [
     "src/fill/fill.ts:475",
     "src/fill/states.ts:266",
-    "src/learn/learn.ts:446",
+    "src/learn/learn.ts:448",
     "src/master/master.ts:575",
     "src/master/master.ts:727"
    ]
@@ -28615,7 +29084,7 @@
    "es": "¡Nuevo récord personal!",
    "where": [
     "src/addons/player.ts:446",
-    "src/learn/learn.ts:2328"
+    "src/learn/learn.ts:2345"
    ]
   },
   {
@@ -28778,7 +29247,7 @@
    "en": "Night: only the bakers are at work",
    "es": "Noche: solo trabajan los panaderos",
    "where": [
-    "src/city3d/viewer.ts:807"
+    "src/city3d/viewer.ts:842"
    ]
   },
   {
@@ -28793,6 +29262,13 @@
    "es": "Niigata, hacia 1820",
    "where": [
     "src/learn/tours.ts:983"
+   ]
+  },
+  {
+   "en": "Nine tenths",
+   "es": "Nueve décimas partes",
+   "where": [
+    "src/city3d/quiz.ts:59"
    ]
   },
   {
@@ -29279,6 +29755,13 @@
    ]
   },
   {
+   "en": "Nobody has found it yet",
+   "es": "Nadie lo ha encontrado todavía",
+   "where": [
+    "src/city3d/quiz.ts:29"
+   ]
+  },
+  {
    "en": "Nobody knew how to vault a space more than 40 metres wide. Brunelleschi built the dome as two shells, with bricks laid in a herringbone pattern and no wooden frame to hold it up.",
    "es": "Nadie sabía cubrir un espacio de más de 40 metros. Brunelleschi levantó la cúpula como dos cáscaras, con ladrillos en espiga y sin cimbra de madera que la sostuviera.",
    "where": [
@@ -29290,6 +29773,13 @@
    "es": "Nadie sabe dónde. En las casas de Pompeya apenas se distinguen los cuartos de los esclavizados; muchos dormirían en el suelo de un pasillo, una cocina o un almacén.",
    "where": [
     "src/city3d/life-texts.ts:50"
+   ]
+  },
+  {
+   "en": "Nobody knows. It is made up, so that the town is whole.",
+   "es": "Nadie lo sabe. Es inventado, para que la ciudad esté completa.",
+   "where": [
+    "src/city3d/sure.ts:10"
    ]
   },
   {
@@ -29837,7 +30327,7 @@
    "en": "Not quite. ",
    "es": "No exactamente. ",
    "where": [
-    "src/learn/learn.ts:1228"
+    "src/learn/learn.ts:1240"
    ]
   },
   {
@@ -29975,6 +30465,13 @@
    "es": "Nada",
    "where": [
     "src/layers/packs/facts.ts:166"
+   ]
+  },
+  {
+   "en": "Nothing any more",
+   "es": "Ya nada",
+   "where": [
+    "src/city3d/quiz.ts:59"
    ]
   },
   {
@@ -30196,6 +30693,13 @@
    ]
   },
   {
+   "en": "Numerius Popidius Celsinus. His father had been enslaved and could hold no office; the son was let into the town council.",
+   "es": "Numerio Popidio Celsino. Su padre había sido esclavo y no podía tener cargos; al hijo lo admitieron en el consejo de la ciudad.",
+   "where": [
+    "src/city3d/quiz.ts:63"
+   ]
+  },
+  {
    "en": "Nur ad-Din set up pigeon lofts in the towns of Syria, and pigeons carried the state’s messages. The Mamluk sultans later ran relays of them from Cairo.",
    "es": "Nur al-Din instaló palomares en las ciudades de Siria, y las palomas llevaban los mensajes del Estado. Más tarde, los sultanes mamelucos organizaron relevos de palomas desde El Cairo.",
    "where": [
@@ -30249,7 +30753,7 @@
    "en": "Ocean explorer! 🌊",
    "es": "¡Explorador del océano! 🌊",
    "where": [
-    "src/learn/learn.ts:2316"
+    "src/learn/learn.ts:2333"
    ]
   },
   {
@@ -30336,14 +30840,14 @@
    "en": "Official in {0}",
    "es": "Oficial en {0}",
    "where": [
-    "src/learn/learn.ts:2742"
+    "src/learn/learn.ts:2759"
    ]
   },
   {
    "en": "Official in {0} and {1} more",
    "es": "Oficial en {0} y {1} más",
    "where": [
-    "src/learn/learn.ts:2741"
+    "src/learn/learn.ts:2758"
    ]
   },
   {
@@ -30443,7 +30947,7 @@
    "en": "Oldest first:",
    "es": "Del más antiguo al más reciente:",
    "where": [
-    "src/learn/learn.ts:2417"
+    "src/learn/learn.ts:2434"
    ]
   },
   {
@@ -30996,9 +31500,9 @@
    "es": "Tal día como hoy",
    "where": [
     "src/addons/learn.ts:140",
-    "src/features.ts:189",
-    "src/learn/learn.ts:365",
-    "src/learn/learn.ts:3127"
+    "src/features.ts:191",
+    "src/learn/learn.ts:367",
+    "src/learn/learn.ts:3144"
    ]
   },
   {
@@ -31234,6 +31738,13 @@
    ]
   },
   {
+   "en": "Only citizens",
+   "es": "Solo los ciudadanos",
+   "where": [
+    "src/city3d/quiz.ts:68"
+   ]
+  },
+  {
    "en": "Only citizens might wear the toga. It was heavy and hot, and kept for occasions such as calling on one’s patron at dawn.",
    "es": "Solo los ciudadanos podían llevar toga. Pesaba y daba calor, y se reservaba para ocasiones como la visita al patrono al amanecer.",
    "where": [
@@ -31255,6 +31766,20 @@
    ]
   },
   {
+   "en": "Only priests",
+   "es": "Solo los sacerdotes",
+   "where": [
+    "src/city3d/quiz.ts:68"
+   ]
+  },
+  {
+   "en": "Only soldiers",
+   "es": "Solo los soldados",
+   "where": [
+    "src/city3d/quiz.ts:68"
+   ]
+  },
+  {
    "en": "Only some countries may be crossed: you need to know which.",
    "es": "Solo se pueden cruzar algunos países: hay que saber cuáles.",
    "where": [
@@ -31273,6 +31798,13 @@
    "es": "Solo los jardines cuyo año de fundación conoce Wikidata. La ficha de cada jardín enumera las plantas nuestras que crecen silvestres a su alrededor.",
    "where": [
     "src/layers/packs/green.ts:366"
+   ]
+  },
+  {
+   "en": "Only the gods should drink it",
+   "es": "Que solo debían beberlo los dioses",
+   "where": [
+    "src/city3d/quiz.ts:56"
    ]
   },
   {
@@ -31742,7 +32274,7 @@
    "en": "Our planet",
    "es": "Nuestro planeta",
    "where": [
-    "src/learn/learn.ts:2815"
+    "src/learn/learn.ts:2832"
    ]
   },
   {
@@ -31822,7 +32354,7 @@
    "en": "Out of the Herculaneum Gate",
    "es": "Por la puerta de Herculano",
    "where": [
-    "src/city3d/cities.ts:101"
+    "src/city3d/cities.ts:102"
    ]
   },
   {
@@ -32103,6 +32635,13 @@
    ]
   },
   {
+   "en": "Painting street signs",
+   "es": "Pintar letreros en las calles",
+   "where": [
+    "src/city3d/quiz.ts:65"
+   ]
+  },
+  {
    "en": "Paintings",
    "es": "Pinturas",
    "where": [
@@ -32267,7 +32806,7 @@
    "en": "Paper, algebra, the 365-day year, the tomato…: which past civilization gave it to us?",
    "es": "El papel, el álgebra, el año de 365 días, el tomate…: ¿qué civilización del pasado nos lo dio?",
    "where": [
-    "src/learn/learn.ts:511"
+    "src/learn/learn.ts:513"
    ]
   },
   {
@@ -32408,8 +32947,8 @@
    "en": "Part of: {0}",
    "es": "Parte de: {0}",
    "where": [
-    "src/city3d/viewer.ts:1710",
-    "src/city3d/viewer.ts:1759"
+    "src/city3d/viewer.ts:1762",
+    "src/city3d/viewer.ts:1827"
    ]
   },
   {
@@ -32474,7 +33013,7 @@
    "es": "Pausa",
    "where": [
     "src/addons/player.ts:590",
-    "src/learn/learn.ts:2943",
+    "src/learn/learn.ts:2960",
     "src/master/master.ts:920",
     "src/religions/page.ts:175",
     "src/religions/panel.ts:136"
@@ -32767,7 +33306,7 @@
    "en": "Pet expert! 🐾",
    "es": "¡Experto en mascotas! 🐾",
    "where": [
-    "src/learn/learn.ts:2316"
+    "src/learn/learn.ts:2333"
    ]
   },
   {
@@ -33055,14 +33594,14 @@
    "en": "Pick the right capital city.",
    "es": "Elige la capital correcta.",
    "where": [
-    "src/learn/learn.ts:464"
+    "src/learn/learn.ts:466"
    ]
   },
   {
    "en": "Pick the year it was built, made or first recorded.",
    "es": "Elige el año en que se construyó, se hizo o aparece por primera vez.",
    "where": [
-    "src/learn/learn.ts:471"
+    "src/learn/learn.ts:473"
    ]
   },
   {
@@ -33088,7 +33627,7 @@
   },
   {
    "en": "Picking fruit",
-   "es": "Cogiendo fruta",
+   "es": "Recogiendo fruta",
    "where": [
     "src/city3d/folk-cards.ts:58"
    ]
@@ -33102,7 +33641,7 @@
   },
   {
    "en": "Picking olives",
-   "es": "Cogiendo aceitunas",
+   "es": "Recogiendo aceitunas",
    "where": [
     "src/city3d/folk-cards.ts:59"
    ]
@@ -33316,7 +33855,7 @@
    "es": "Epidemias y curas",
    "where": [
     "src/app/i18n.ts:250",
-    "src/learn/learn.ts:2815",
+    "src/learn/learn.ts:2832",
     "src/modes/stories.ts:211"
    ]
   },
@@ -33565,7 +34104,7 @@
    "where": [
     "src/addons/player.ts:440",
     "src/fill/fill.ts:737",
-    "src/learn/learn.ts:2321",
+    "src/learn/learn.ts:2338",
     "src/master/master.ts:956",
     "src/master/master.ts:964"
    ]
@@ -33894,10 +34433,25 @@
    ]
   },
   {
+   "en": "Pompeian at heart! 🏛️",
+   "es": "¡Con alma de Pompeya! 🏛️",
+   "where": [
+    "src/learn/learn.ts:2333"
+   ]
+  },
+  {
+   "en": "Pompeians and visitors from Nuceria had begun with insults, gone on to stones, and then drawn swords.",
+   "es": "Pompeyanos y visitantes de Nuceria empezaron con insultos, siguieron con piedras y acabaron sacando las espadas.",
+   "where": [
+    "src/city3d/quiz.ts:39"
+   ]
+  },
+  {
    "en": "Pompeii",
    "es": "Pompeya",
    "where": [
-    "src/city3d/cities.ts:51"
+    "src/city3d/cities.ts:51",
+    "src/learn/learn.ts:619"
    ]
   },
   {
@@ -34053,6 +34607,13 @@
    ]
   },
   {
+   "en": "Prayers",
+   "es": "Oraciones",
+   "where": [
+    "src/city3d/quiz.ts:41"
+   ]
+  },
+  {
    "en": "Precambrian",
    "es": "Precámbrico",
    "where": [
@@ -34107,7 +34668,7 @@
    "en": "Preview",
    "es": "Avance",
    "where": [
-    "src/city3d/viewer.ts:365"
+    "src/city3d/viewer.ts:381"
    ]
   },
   {
@@ -34317,9 +34878,9 @@
    "en": "Put it on the map",
    "es": "Ponlo en el mapa",
    "where": [
-    "src/features.ts:144",
-    "src/features.ts:177",
-    "src/features.ts:216",
+    "src/features.ts:146",
+    "src/features.ts:179",
+    "src/features.ts:218",
     "src/onmap/onmap.ts:82",
     "src/onmap/onmap.ts:382"
    ]
@@ -34336,7 +34897,7 @@
    "en": "Put it on the map: today",
    "es": "Ponlo en el mapa: hoy",
    "where": [
-    "src/features.ts:218",
+    "src/features.ts:220",
     "src/onmap/onmap.ts:649"
    ]
   },
@@ -34344,7 +34905,7 @@
    "en": "Put them in order",
    "es": "Ordénalos en el tiempo",
    "where": [
-    "src/learn/learn.ts:468"
+    "src/learn/learn.ts:470"
    ]
   },
   {
@@ -34358,14 +34919,14 @@
    "en": "Put them in order: tap the oldest first.",
    "es": "Ordénalos: toca primero el más antiguo.",
    "where": [
-    "src/learn/learn.ts:2417"
+    "src/learn/learn.ts:2434"
    ]
   },
   {
    "en": "Put them in order: tap the shallowest first.",
    "es": "Ordénalas: toca primero la menos profunda.",
    "where": [
-    "src/learn/learn.ts:1721"
+    "src/learn/learn.ts:1733"
    ]
   },
   {
@@ -34436,7 +34997,7 @@
    "es": "Pregunta",
    "where": [
     "src/addons/player.ts:255",
-    "src/learn/learn.ts:2055"
+    "src/learn/learn.ts:2067"
    ]
   },
   {
@@ -34444,9 +35005,9 @@
    "es": "Concurso",
    "where": [
     "src/addons/player.ts:217",
-    "src/learn/learn.ts:363",
-    "src/learn/learn.ts:562",
-    "src/learn/learn.ts:2022"
+    "src/learn/learn.ts:365",
+    "src/learn/learn.ts:565",
+    "src/learn/learn.ts:2034"
    ]
   },
   {
@@ -34503,6 +35064,13 @@
    "es": "Radio desde la azotea, 1920",
    "where": [
     "src/learn/tours.ts:331"
+   ]
+  },
+  {
+   "en": "Rain and water from the fountains ran off down the streets. The gaps let the wheels of the carts through.",
+   "es": "La lluvia y el agua de las fuentes corrían por las calles. Los huecos dejaban pasar las ruedas de los carros.",
+   "where": [
+    "src/city3d/quiz.ts:18"
    ]
   },
   {
@@ -34710,7 +35278,7 @@
     "src/addons/player.ts:597",
     "src/city3d/tour.ts:59",
     "src/deeptime/deeptime.ts:1202",
-    "src/learn/learn.ts:2958",
+    "src/learn/learn.ts:2975",
     "src/modes/stories.ts:1832"
    ]
   },
@@ -34933,7 +35501,7 @@
    "where": [
     "src/app/i18n.ts:88",
     "src/layers/packs/regional.ts:298",
-    "src/learn/learn.ts:556",
+    "src/learn/learn.ts:559",
     "src/master/master.ts:1260",
     "src/mydata/mydata.ts:264"
    ]
@@ -34942,8 +35510,8 @@
    "en": "Region of the day",
    "es": "Región del día",
    "where": [
-    "src/features.ts:166",
-    "src/features.ts:206",
+    "src/features.ts:168",
+    "src/features.ts:208",
     "src/fill/fill.ts:525",
     "src/fill/fill.ts:991"
    ]
@@ -35049,7 +35617,7 @@
    "es": "Religiones y filosofías",
    "where": [
     "src/app/i18n.ts:244",
-    "src/learn/learn.ts:2815",
+    "src/learn/learn.ts:2832",
     "src/modes/stories.ts:209"
    ]
   },
@@ -35133,42 +35701,42 @@
    "en": "Remind me of Put it on the map’s puzzle",
    "es": "Recuérdame el reto de Ponlo en el mapa",
    "where": [
-    "src/features.ts:217"
+    "src/features.ts:219"
    ]
   },
   {
    "en": "Remind me of the Daily challenge",
    "es": "Recuérdame el Reto del día",
    "where": [
-    "src/features.ts:197"
+    "src/features.ts:199"
    ]
   },
   {
    "en": "Remind me of the country of the day",
    "es": "Recuérdame el país del día",
    "where": [
-    "src/features.ts:212"
+    "src/features.ts:214"
    ]
   },
   {
    "en": "Remind me of the map games’ puzzles",
    "es": "Recuérdame los retos de los juegos en el mapa",
    "where": [
-    "src/features.ts:222"
+    "src/features.ts:224"
    ]
   },
   {
    "en": "Remind me of the region of the day",
    "es": "Recuérdame la región del día",
    "where": [
-    "src/features.ts:207"
+    "src/features.ts:209"
    ]
   },
   {
    "en": "Remind me to practise {0}",
    "es": "Recuérdame practicar {0}",
    "where": [
-    "src/features.ts:202"
+    "src/features.ts:204"
    ]
   },
   {
@@ -35184,7 +35752,7 @@
    "en": "Reminders",
    "es": "Recordatorios",
    "where": [
-    "src/features.ts:194",
+    "src/features.ts:196",
     "src/today/reminders.ts:375"
    ]
   },
@@ -35342,7 +35910,7 @@
     "src/addons/player.ts:429",
     "src/app/i18n.ts:205",
     "src/app/i18n.ts:315",
-    "src/learn/learn.ts:2319",
+    "src/learn/learn.ts:2336",
     "src/play/hilo.ts:169"
    ]
   },
@@ -35497,14 +36065,14 @@
    "en": "Right where it grows! ",
    "es": "¡Justo donde crece! ",
    "where": [
-    "src/learn/learn.ts:1990"
+    "src/learn/learn.ts:2002"
    ]
   },
   {
    "en": "Right where it lives! ",
    "es": "¡Justo donde vive! ",
    "where": [
-    "src/learn/learn.ts:1995"
+    "src/learn/learn.ts:2007"
    ]
   },
   {
@@ -36081,7 +36649,7 @@
    "en": "SEAT, Pixar, KFC…: which company owns each one?",
    "es": "SEAT, Pixar, KFC…: ¿qué empresa es dueña de cada una?",
    "where": [
-    "src/learn/learn.ts:515"
+    "src/learn/learn.ts:518"
    ]
   },
   {
@@ -37093,6 +37661,13 @@
    ]
   },
   {
+   "en": "See it in 3D",
+   "es": "Verlo en 3D",
+   "where": [
+    "src/learn/learn.ts:2125"
+   ]
+  },
+  {
    "en": "See it in the sky",
    "es": "Verlo en el cielo",
    "where": [
@@ -37107,7 +37682,7 @@
    "en": "See it in the story",
    "es": "Verlo en la historia",
    "where": [
-    "src/learn/learn.ts:2148"
+    "src/learn/learn.ts:2165"
    ]
   },
   {
@@ -37115,14 +37690,14 @@
    "es": "Verlo en el mapa",
    "where": [
     "src/addons/cards.ts:67",
-    "src/learn/learn.ts:2641"
+    "src/learn/learn.ts:2658"
    ]
   },
   {
    "en": "See it on the timeline",
    "es": "Verlo en la línea de tiempo",
    "where": [
-    "src/learn/learn.ts:2536"
+    "src/learn/learn.ts:2553"
    ]
   },
   {
@@ -37130,7 +37705,7 @@
    "es": "Ver resultado",
    "where": [
     "src/addons/player.ts:345",
-    "src/learn/learn.ts:2031"
+    "src/learn/learn.ts:2043"
    ]
   },
   {
@@ -37158,7 +37733,7 @@
    "en": "See the families on the map",
    "es": "Ver las familias en el mapa",
    "where": [
-    "src/learn/learn.ts:2768"
+    "src/learn/learn.ts:2785"
    ]
   },
   {
@@ -37176,7 +37751,7 @@
    "where": [
     "src/addons/player.ts:215",
     "src/compare/compare.ts:340",
-    "src/learn/learn.ts:2020",
+    "src/learn/learn.ts:2032",
     "src/play/host.ts:156"
    ]
   },
@@ -37495,7 +38070,7 @@
    "en": "Shallowest first:",
    "es": "De la menos a la más profunda:",
    "where": [
-    "src/learn/learn.ts:1721"
+    "src/learn/learn.ts:1733"
    ]
   },
   {
@@ -37602,6 +38177,20 @@
    "es": "Puntería",
    "where": [
     "src/learn/progress.ts:116"
+   ]
+  },
+  {
+   "en": "She did, in her lifetime",
+   "es": "Ella misma, en vida",
+   "where": [
+    "src/city3d/quiz.ts:32"
+   ]
+  },
+  {
+   "en": "She had been enslaved, was freed, and grew rich.",
+   "es": "Había sido esclava, fue liberada y se hizo rica.",
+   "where": [
+    "src/city3d/quiz.ts:33"
    ]
   },
   {
@@ -37877,8 +38466,8 @@
     "src/addons/player.ts:282",
     "src/fill/fill.ts:564",
     "src/fill/states.ts:336",
-    "src/learn/learn.ts:906",
-    "src/learn/learn.ts:2107"
+    "src/learn/learn.ts:918",
+    "src/learn/learn.ts:2119"
    ]
   },
   {
@@ -37981,7 +38570,7 @@
    "es": "Mostrar el texto",
    "where": [
     "src/addons/player.ts:612",
-    "src/learn/learn.ts:2949"
+    "src/learn/learn.ts:2966"
    ]
   },
   {
@@ -38375,21 +38964,21 @@
    "en": "Six places in {0} to put on the map",
    "es": "Seis lugares de {0} para poner en el mapa",
    "where": [
-    "src/features.ts:218"
+    "src/features.ts:220"
    ]
   },
   {
    "en": "Six places of a country to put on the map, Wordle style",
    "es": "Seis lugares de un país para poner en el mapa, al estilo Wordle",
    "where": [
-    "src/features.ts:144"
+    "src/features.ts:146"
    ]
   },
   {
    "en": "Six places to put on the map",
    "es": "Seis lugares para poner en el mapa",
    "where": [
-    "src/features.ts:218"
+    "src/features.ts:220"
    ]
   },
   {
@@ -38584,7 +39173,7 @@
    "en": "Smoking does not lengthen life: in richer countries, where people live longer, more adults also smoke. A third factor, wealth, links the two.",
    "es": "Fumar no alarga la vida: en los países más ricos, donde se vive más, también fuman más adultos. Un tercer factor, la riqueza, une a ambos.",
    "where": [
-    "src/learn/learn.ts:265"
+    "src/learn/learn.ts:267"
    ]
   },
   {
@@ -38627,6 +39216,13 @@
    "es": "Snæfellsjökull: la sombra del Scartaris",
    "where": [
     "src/learn/tours.ts:53"
+   ]
+  },
+  {
+   "en": "So a candidate could greet strangers as friends. The man who whispered was often enslaved.",
+   "es": "Así un candidato saludaba a desconocidos como a amigos. Quien susurraba era a menudo un esclavo.",
+   "where": [
+    "src/city3d/quiz.ts:66"
    ]
   },
   {
@@ -38710,6 +39306,13 @@
    ]
   },
   {
+   "en": "Soldiers were stationed there",
+   "es": "Había soldados destinados allí",
+   "where": [
+    "src/city3d/quiz.ts:77"
+   ]
+  },
+  {
    "en": "Solid ice",
    "es": "Hielo compacto",
    "where": [
@@ -38760,7 +39363,7 @@
   },
   {
    "en": "Some 11,000 people live within these walls, by the usual estimate. The town is nearly seven hundred years old, and has been a Roman colony for a hundred and sixty. Seventeen years ago an earthquake damaged much of it, and some buildings are still being mended. The green mountain behind it is Vesuvius.",
-   "es": "Dentro de estas murallas viven unas 11 000 personas, según el cálculo habitual. La ciudad tiene casi setecientos años, y es colonia romana desde hace ciento sesenta. Hace diecisiete, un terremoto dañó buena parte de ella, y algunos edificios siguen en obras. La montaña verde del fondo es el Vesubio.",
+   "es": "Dentro de estas murallas viven unas 11 000 personas, según el cálculo habitual. La ciudad tiene casi setecientos años, y es colonia romana desde hace ciento sesenta. Hace diecisiete años, un terremoto dañó buena parte de ella, y algunos edificios siguen en obras. La montaña verde del fondo es el Vesubio.",
    "where": [
     "src/city3d/tour-texts.ts:13"
    ]
@@ -38770,6 +39373,13 @@
    "es": "Hace unos 17 000 a 22 000 años, unos pintores cubrieron esta cueva con más de 600 pinturas de caballos, uros y ciervos. Cuatro adolescentes la encontraron en 1940; se cerró en 1963 para salvar las pinturas, y hoy los visitantes ven una copia a tamaño real.",
    "where": [
     "src/learn/tours.ts:708"
+   ]
+  },
+  {
+   "en": "Some 2,500 have been found. One of their painters notes that he worked alone, by moonlight.",
+   "es": "Se han encontrado unos 2500. Uno de sus pintores anota que trabajó solo, a la luz de la luna.",
+   "where": [
+    "src/city3d/quiz.ts:42"
    ]
   },
   {
@@ -38805,6 +39415,13 @@
    "es": "Hace unos 4000 a 5000 años, agricultores de Camerún hablaban protobantú. Sus lenguas se extendieron hasta los Grandes Lagos y Sudáfrica; hoy las hablan unos 350 millones de personas.",
    "where": [
     "src/learn/tours.ts:627"
+   ]
+  },
+  {
+   "en": "Some 600 metres",
+   "es": "A unos 600 metros",
+   "where": [
+    "src/city3d/quiz.ts:71"
    ]
   },
   {
@@ -38857,6 +39474,20 @@
    ]
   },
   {
+   "en": "Some ten kilometres",
+   "es": "A unos diez kilómetros",
+   "where": [
+    "src/city3d/quiz.ts:71"
+   ]
+  },
+  {
+   "en": "Some two kilometres",
+   "es": "A unos dos kilómetros",
+   "where": [
+    "src/city3d/quiz.ts:71"
+   ]
+  },
+  {
    "en": "Some wrecks hold great riches, and start long fights over who owns them. On 8 June 1708 the Spanish galleon San José exploded in a battle with British ships off Cartagena, with about 600 people and a cargo of gold, silver and emeralds. In 2015 the robot submarine REMUS 6000 photographed her bronze cannons, decorated with dolphins, more than 600 m down. Colombia, Spain and a US salvage company have all claimed her, and Colombia keeps the position secret.",
    "es": "Algunos naufragios guardan grandes riquezas y provocan largas disputas sobre quién es su dueño. El 8 de junio de 1708 el galeón español San José explotó en un combate con barcos británicos frente a Cartagena, con unas 600 personas y un cargamento de oro, plata y esmeraldas. En 2015 el submarino robot REMUS 6000 fotografió sus cañones de bronce, decorados con delfines, a más de 600 m de profundidad. Colombia, España y una empresa de rescate estadounidense lo han reclamado, y Colombia mantiene en secreto su posición.",
    "where": [
@@ -38867,7 +39498,7 @@
    "en": "Something from the past that we still use today",
    "es": "Algo del pasado que todavía usamos hoy",
    "where": [
-    "src/features.ts:265"
+    "src/features.ts:267"
    ]
   },
   {
@@ -38902,7 +39533,7 @@
    "en": "Something we still use today.",
    "es": "Algo que todavía usamos hoy.",
    "where": [
-    "src/learn/learn.ts:2091"
+    "src/learn/learn.ts:2103"
    ]
   },
   {
@@ -39153,7 +39784,7 @@
    "en": "Space explorer! 🚀",
    "es": "¡Explorador del espacio! 🚀",
    "where": [
-    "src/learn/learn.ts:2316"
+    "src/learn/learn.ts:2333"
    ]
   },
   {
@@ -39338,7 +39969,7 @@
    "en": "Sports master! 🏆",
    "es": "¡Maestro del deporte! 🏆",
    "where": [
-    "src/learn/learn.ts:2316"
+    "src/learn/learn.ts:2333"
    ]
   },
   {
@@ -39347,7 +39978,7 @@
    "where": [
     "src/app/i18n.ts:235",
     "src/layers/packs/heritage.ts:726",
-    "src/learn/learn.ts:2815",
+    "src/learn/learn.ts:2832",
     "src/modes/stories.ts:206"
    ]
   },
@@ -39561,7 +40192,7 @@
    "en": "Star gazer! ✨",
    "es": "¡Observador de estrellas! ✨",
    "where": [
-    "src/learn/learn.ts:2316"
+    "src/learn/learn.ts:2333"
    ]
   },
   {
@@ -39632,7 +40263,7 @@
    "es": "Empezar de nuevo",
    "where": [
     "src/addons/player.ts:590",
-    "src/learn/learn.ts:2943"
+    "src/learn/learn.ts:2960"
    ]
   },
   {
@@ -39675,8 +40306,8 @@
    "es": "Empezar de nuevo",
    "where": [
     "src/fill/states.ts:535",
-    "src/learn/learn.ts:1742",
-    "src/learn/learn.ts:2440",
+    "src/learn/learn.ts:1754",
+    "src/learn/learn.ts:2457",
     "src/master/master.ts:960"
    ]
   },
@@ -39728,8 +40359,8 @@
    "en": "States and provinces",
    "es": "Estados y provincias",
    "where": [
-    "src/learn/learn.ts:465",
-    "src/learn/learn.ts:811",
+    "src/learn/learn.ts:467",
+    "src/learn/learn.ts:823",
     "src/ui/mapstyle.ts:75"
    ]
   },
@@ -39923,7 +40554,7 @@
    "where": [
     "src/addons/player.ts:597",
     "src/city3d/tour.ts:59",
-    "src/learn/learn.ts:2958",
+    "src/learn/learn.ts:2975",
     "src/modes/stories.ts:1832"
    ]
   },
@@ -40059,7 +40690,14 @@
    "en": "Streaks and badges for each subject · {0} of {1} badges",
    "es": "Rachas e insignias por tema · {0} de {1} insignias",
    "where": [
-    "src/learn/learn.ts:581"
+    "src/learn/learn.ts:584"
+   ]
+  },
+  {
+   "en": "Street names",
+   "es": "Nombres de calles",
+   "where": [
+    "src/city3d/quiz.ts:41"
    ]
   },
   {
@@ -40094,14 +40732,14 @@
    "en": "Strong: one rises, the other falls",
    "es": "Fuerte: uno sube y el otro baja",
    "where": [
-    "src/learn/learn.ts:2604"
+    "src/learn/learn.ts:2621"
    ]
   },
   {
    "en": "Strong: they rise together",
    "es": "Fuerte: suben juntos",
    "where": [
-    "src/learn/learn.ts:2601"
+    "src/learn/learn.ts:2618"
    ]
   },
   {
@@ -40281,7 +40919,7 @@
    "en": "Sunlit zone (0–200 m)",
    "es": "Zona iluminada (0–200 m)",
    "where": [
-    "src/learn/learn.ts:1663"
+    "src/learn/learn.ts:1675"
    ]
   },
   {
@@ -40404,7 +41042,7 @@
    "en": "Survives today",
    "es": "Se conserva hoy",
    "where": [
-    "src/city3d/viewer.ts:322"
+    "src/city3d/sure.ts:7"
    ]
   },
   {
@@ -40633,7 +41271,14 @@
    "en": "Tap a colour on the map to see its name.",
    "es": "Toca un color en el mapa para ver su nombre.",
    "where": [
-    "src/learn/learn.ts:2544"
+    "src/learn/learn.ts:2561"
+   ]
+  },
+  {
+   "en": "Tap a colour to see it alone. Tap a wall to read how we know.",
+   "es": "Toca un color para verlo solo. Toca un muro para leer cómo lo sabemos.",
+   "where": [
+    "src/city3d/viewer.ts:1775"
    ]
   },
   {
@@ -40704,8 +41349,8 @@
    "en": "Tap a numbered one to take it back.",
    "es": "Toca uno con número para quitarlo.",
    "where": [
-    "src/learn/learn.ts:1756",
-    "src/learn/learn.ts:2445"
+    "src/learn/learn.ts:1768",
+    "src/learn/learn.ts:2462"
    ]
   },
   {
@@ -40761,14 +41406,14 @@
    "en": "Tap a place where it grows wild (within 300 km of its range to score).",
    "es": "Toca un lugar donde crece silvestre (a menos de 300 km de su área para puntuar).",
    "where": [
-    "src/learn/learn.ts:2144"
+    "src/learn/learn.ts:2161"
    ]
   },
   {
    "en": "Tap a place where it lives (within 300 km of its range to score).",
    "es": "Toca un lugar donde vive (a menos de 300 km de su área para puntuar).",
    "where": [
-    "src/learn/learn.ts:2144"
+    "src/learn/learn.ts:2161"
    ]
   },
   {
@@ -40874,7 +41519,7 @@
    "en": "Tap it on the globe (labels hidden).",
    "es": "Tócalo en el globo (sin etiquetas).",
    "where": [
-    "src/learn/learn.ts:462"
+    "src/learn/learn.ts:464"
    ]
   },
   {
@@ -40890,7 +41535,7 @@
    "en": "Tap it on the map. You can move and zoom the map.",
    "es": "Tócalo en el mapa. Puedes mover y acercar el mapa.",
    "where": [
-    "src/learn/learn.ts:908"
+    "src/learn/learn.ts:920"
    ]
   },
   {
@@ -40905,7 +41550,7 @@
    "en": "Tap on the globe where a monument, a work, a dish or a fossil comes from.",
    "es": "Toca en el globo de dónde es un monumento, una obra, un plato o un fósil.",
    "where": [
-    "src/learn/learn.ts:470"
+    "src/learn/learn.ts:472"
    ]
   },
   {
@@ -40989,7 +41634,7 @@
    "en": "Tap the country on the globe.",
    "es": "Toca el país en el globo.",
    "where": [
-    "src/learn/learn.ts:2109"
+    "src/learn/learn.ts:2121"
    ]
   },
   {
@@ -41026,7 +41671,7 @@
    "en": "Tap the ground to walk there · drag to look around · tap a building to read about it",
    "es": "Toca el suelo para caminar hasta allí · arrastra para mirar alrededor · toca un edificio para saber qué era",
    "where": [
-    "src/city3d/viewer.ts:1555"
+    "src/city3d/viewer.ts:1604"
    ]
   },
   {
@@ -41070,7 +41715,7 @@
    "en": "Tap the place on the globe (within 500 km to score).",
    "es": "Toca el lugar en el globo (a menos de 500 km para puntuar).",
    "where": [
-    "src/learn/learn.ts:2144"
+    "src/learn/learn.ts:2161"
    ]
   },
   {
@@ -41091,7 +41736,7 @@
    "en": "Tap the state or province in the United States, Mexico, Canada and 45 more countries.",
    "es": "Toca el estado o la provincia en Estados Unidos, México, Canadá y 45 países más.",
    "where": [
-    "src/learn/learn.ts:465"
+    "src/learn/learn.ts:467"
    ]
   },
   {
@@ -41179,6 +41824,13 @@
    "es": "Taqi al-Din construyó uno de los mejores observatorios de su tiempo en Gálata, al otro lado del Cuerno de Oro. Sus enemigos religiosos lo hicieron derribar en 1580.",
    "where": [
     "src/learn/tours.ts:125"
+   ]
+  },
+  {
+   "en": "Teaching children to write",
+   "es": "Enseñar a escribir a los niños",
+   "where": [
+    "src/city3d/quiz.ts:65"
    ]
   },
   {
@@ -41502,6 +42154,13 @@
    ]
   },
   {
+   "en": "That giants had piled it up",
+   "es": "Que lo habían amontonado unos gigantes",
+   "where": [
+    "src/city3d/quiz.ts:80"
+   ]
+  },
+  {
    "en": "That is not a country name we know.",
    "es": "No conocemos ese nombre de país.",
    "where": [
@@ -41550,6 +42209,27 @@
    "es": "Ese es {0}. {1} está marcado.",
    "where": [
     "src/master/master.ts:890"
+   ]
+  },
+  {
+   "en": "That it had once had fire in it",
+   "es": "Que alguna vez había tenido fuego dentro",
+   "where": [
+    "src/city3d/quiz.ts:80"
+   ]
+  },
+  {
+   "en": "That it was full of water",
+   "es": "Que estaba lleno de agua",
+   "where": [
+    "src/city3d/quiz.ts:80"
+   ]
+  },
+  {
+   "en": "That it was made of salt",
+   "es": "Que estaba hecho de sal",
+   "where": [
+    "src/city3d/quiz.ts:80"
    ]
   },
   {
@@ -41626,7 +42306,7 @@
    "en": "The 3D view could not be loaded; check the connection and try again.",
    "es": "No se pudo cargar la vista 3D; revisa la conexión y vuelve a intentarlo.",
    "where": [
-    "src/city3d/cities.ts:135"
+    "src/city3d/cities.ts:139"
    ]
   },
   {
@@ -41661,14 +42341,14 @@
    "en": "The Akhal-Teke, the Percheron, the Criollo...: which country did each horse breed come from?",
    "es": "El akhal-teke, el percherón, el criollo...: ¿de qué país viene cada raza de caballo?",
    "where": [
-    "src/learn/learn.ts:484"
+    "src/learn/learn.ts:486"
    ]
   },
   {
    "en": "The Akita, the Dalmatian, the Basenji...: which country did each dog breed come from?",
    "es": "El akita, el dálmata, el basenji...: ¿de qué país viene cada raza de perro?",
    "where": [
-    "src/learn/learn.ts:481"
+    "src/learn/learn.ts:483"
    ]
   },
   {
@@ -42532,7 +43212,7 @@
    "en": "The Hereford, the Merino, the Leghorn...: which country did each cattle, sheep, pig or poultry breed come from?",
    "es": "La Hereford, la merino, la Leghorn...: ¿de qué país viene cada raza de vaca, oveja, cerdo o ave de corral?",
    "where": [
-    "src/learn/learn.ts:487"
+    "src/learn/learn.ts:489"
    ]
   },
   {
@@ -42791,7 +43471,7 @@
    "en": "The Maine Coon, the Holland Lop, the Jacobin pigeon...: which country did each cat, rabbit, pigeon or fish breed come from?",
    "es": "El Maine Coon, el Holland Lop, la paloma capuchina...: ¿de qué país viene cada raza de gato, conejo, paloma o pez?",
    "where": [
-    "src/learn/learn.ts:490"
+    "src/learn/learn.ts:492"
    ]
   },
   {
@@ -43267,6 +43947,13 @@
    "es": "El Imperio romano está cerca de su máxima extensión, la China de los Han se desmorona y los kushán gobiernan de Asia Central al norte de la India.",
    "where": [
     "src/learn/detective.ts:30"
+   ]
+  },
+  {
+   "en": "The Roman town under Vesuvius: after each question you can go and see for yourself, in 3D.",
+   "es": "La ciudad romana bajo el Vesubio: después de cada pregunta puedes ir a verlo en 3D.",
+   "where": [
+    "src/learn/learn.ts:514"
    ]
   },
   {
@@ -43814,6 +44501,13 @@
    ]
   },
   {
+   "en": "The answer: {0}. ",
+   "es": "La respuesta: {0}. ",
+   "where": [
+    "src/learn/learn.ts:2200"
+   ]
+  },
+  {
    "en": "The app isn’t allowed to know where you are: you can allow it in the phone’s settings.",
    "es": "La app no tiene permiso para saber dónde estás: puedes dárselo en los ajustes del teléfono.",
    "where": [
@@ -43821,8 +44515,8 @@
    ]
   },
   {
-   "en": "The aqueduct came in at the highest point of the town, by the Vesuvius Gate. A building there parted the water into three, and pipes of lead led it down to the fountains, the baths and some private houses. The earthquake had broken much of that. In AD 79 a new system was still being built, and the tower probably stood idle. Our fountains run all the same.",
-   "es": "El acueducto entraba por el punto más alto de la ciudad, junto a la puerta del Vesubio. Allí un edificio repartía el agua en tres, y unas tuberías de plomo la bajaban a las fuentes, las termas y algunas casas particulares. El terremoto había roto buena parte de todo eso. En el 79 todavía se construía una red nueva, y la torre seguramente no funcionaba. Nuestras fuentes corren de todos modos.",
+   "en": "The aqueduct came in here, at the highest point of the town. Inside this building the water was parted into three. The pipes left low down in the front, and led it to the fountains, the baths and some private houses. The earthquake had broken much of that. In AD 79 a new system was still being built, and the tower probably stood idle. Our fountains run all the same.",
+   "es": "El acueducto entraba por aquí, por el punto más alto de la ciudad. Dentro de este edificio el agua se repartía en tres. Las tuberías salían por la parte baja de la fachada y la llevaban a las fuentes, las termas y algunas casas particulares. El terremoto había roto buena parte de todo eso. En el 79 todavía se construía una red nueva, y la torre seguramente no funcionaba. Nuestras fuentes corren de todos modos.",
    "where": [
     "src/city3d/tour-texts.ts:59"
    ]
@@ -43832,6 +44526,13 @@
    "es": "El arco de Ctesifonte",
    "where": [
     "src/learn/tours.ts:263"
+   ]
+  },
+  {
+   "en": "The archaeologist Wilhelmina Jashemski counted 2,014 vines by the amphitheatre that way.",
+   "es": "Así contó la arqueóloga Wilhelmina Jashemski 2014 vides junto al anfiteatro.",
+   "where": [
+    "src/city3d/quiz.ts:54"
    ]
   },
   {
@@ -43990,6 +44691,13 @@
    ]
   },
   {
+   "en": "The bones of a lion",
+   "es": "Los huesos de un león",
+   "where": [
+    "src/city3d/quiz.ts:26"
+   ]
+  },
+  {
    "en": "The branches on the map",
    "es": "Las ramas en el mapa",
    "where": [
@@ -44025,6 +44733,13 @@
    ]
   },
   {
+   "en": "The building still stands, and its outline and arena are mapped. The rows of seats are drawn more evenly than they were.",
+   "es": "El edificio sigue en pie, y su contorno y su arena están en los mapas. Las filas de asientos están dibujadas más regulares de lo que eran.",
+   "where": [
+    "src/city3d/sure.ts:20"
+   ]
+  },
+  {
    "en": "The buildings begun by then",
    "es": "Los edificios empezados hasta entonces",
    "where": [
@@ -44042,7 +44757,7 @@
    "en": "The busiest hours: shopping, work, and talk in the forum",
    "es": "Las horas de más movimiento: compras, trabajo y charla en el foro",
    "where": [
-    "src/city3d/viewer.ts:810"
+    "src/city3d/viewer.ts:845"
    ]
   },
   {
@@ -44091,7 +44806,7 @@
    "en": "The capital of {0} is {1}.",
    "es": "La capital de {0} es {1}.",
    "where": [
-    "src/learn/learn.ts:2263"
+    "src/learn/learn.ts:2280"
    ]
   },
   {
@@ -44134,6 +44849,13 @@
    "es": "El centro está a 6 371 km de profundidad, debajo de unos 2 900 km de manto rocoso y de un océano de hierro líquido. Allí hay una esfera sólida de hierro y níquel de unos 2 440 km de diámetro, a unos 6 000 °C, casi tan caliente como la superficie del Sol. La aplasta una presión unas 3,6 millones de veces mayor que la del aire al nivel del mar.",
    "where": [
     "src/learn/tours.ts:58"
+   ]
+  },
+  {
+   "en": "The century",
+   "es": "El siglo",
+   "where": [
+    "src/city3d/quiz.ts:83"
    ]
   },
   {
@@ -44307,6 +45029,13 @@
    ]
   },
   {
+   "en": "The copies of Pliny’s letter say August; other finds point to October.",
+   "es": "Las copias de la carta de Plinio dicen agosto; otros hallazgos apuntan a octubre.",
+   "where": [
+    "src/city3d/quiz.ts:84"
+   ]
+  },
+  {
    "en": "The country doctor Edward Jenner gave James Phipps, aged 8, cowpox from a milkmaid’s hand. Weeks later smallpox could not make the boy ill: the first vaccine.",
    "es": "El médico rural Edward Jenner le pasó a James Phipps, de 8 años, viruela bovina de la mano de una ordeñadora. Semanas después la viruela no pudo enfermarlo: la primera vacuna.",
    "where": [
@@ -44321,10 +45050,24 @@
    ]
   },
   {
+   "en": "The counts go from 80 to 150. In one, dug out in 2020, there were traces of duck, pig, goat, fish and snails.",
+   "es": "Los recuentos van de 80 a 150. En una, excavada en 2020, había restos de pato, cerdo, cabra, pescado y caracoles.",
+   "where": [
+    "src/city3d/quiz.ts:78"
+   ]
+  },
+  {
    "en": "The court comes to Madrid, 1561",
    "es": "La corte llega a Madrid, 1561",
    "where": [
     "src/learn/tours.ts:223"
+   ]
+  },
+  {
+   "en": "The court is from the excavations. The colonnade round it follows other courts of the town.",
+   "es": "El patio viene de las excavaciones. El pórtico que lo rodea sigue a otros patios de la ciudad.",
+   "where": [
+    "src/city3d/sure.ts:22"
    ]
   },
   {
@@ -44377,6 +45120,13 @@
    ]
   },
   {
+   "en": "The customers",
+   "es": "Los clientes",
+   "where": [
+    "src/city3d/quiz.ts:47"
+   ]
+  },
+  {
    "en": "The daily challenge and more",
    "es": "El reto del día y más",
    "where": [
@@ -44408,14 +45158,14 @@
    "en": "The day after",
    "es": "El día siguiente",
    "where": [
-    "src/learn/learn.ts:3118"
+    "src/learn/learn.ts:3135"
    ]
   },
   {
    "en": "The day before",
    "es": "El día anterior",
    "where": [
-    "src/learn/learn.ts:3116"
+    "src/learn/learn.ts:3133"
    ]
   },
   {
@@ -44522,6 +45272,13 @@
    "es": "La guitarra eléctrica",
    "where": [
     "src/learn/tours.ts:730"
+   ]
+  },
+  {
+   "en": "The emperor",
+   "es": "El emperador",
+   "where": [
+    "src/city3d/quiz.ts:32"
    ]
   },
   {
@@ -45097,7 +45854,7 @@
    "en": "The garden is from the excavations, as OpenStreetMap maps it; the rooms round it are laid out by rule.",
    "es": "El jardín viene de las excavaciones, tal como lo recoge OpenStreetMap; las salas de alrededor están dispuestas según la regla.",
    "where": [
-    "src/city3d/viewer.ts:1761"
+    "src/city3d/viewer.ts:1829"
    ]
   },
   {
@@ -45125,14 +45882,14 @@
    "en": "The globe flies to a place: which of four animals lives there?",
    "es": "El globo vuela a un lugar: ¿cuál de cuatro animales vive allí?",
    "where": [
-    "src/learn/learn.ts:504"
+    "src/learn/learn.ts:506"
    ]
   },
   {
    "en": "The globe shows the place.",
    "es": "El globo muestra el lugar.",
    "where": [
-    "src/learn/learn.ts:2088"
+    "src/learn/learn.ts:2100"
    ]
   },
   {
@@ -45245,6 +46002,13 @@
    "es": "El suelo gira a",
    "where": [
     "src/tools/point.ts:162"
+   ]
+  },
+  {
+   "en": "The ground was softer there",
+   "es": "Allí la tierra era más blanda",
+   "where": [
+    "src/city3d/quiz.ts:35"
    ]
   },
   {
@@ -45452,6 +46216,13 @@
    ]
   },
   {
+   "en": "The land belonged to the temples",
+   "es": "La tierra era de los templos",
+   "where": [
+    "src/city3d/quiz.ts:35"
+   ]
+  },
+  {
    "en": "The land coloured by how much oxygen a breath holds there, from the sea shore to the death zone; where people live high up and where no one can. Tap the land for its height, its oxygen and where water boils.",
    "es": "La tierra coloreada según cuánto oxígeno hay en una respiración, de la costa a la zona de la muerte; dónde vive gente en las alturas y dónde nadie puede. Toca la tierra para ver su altura, su oxígeno y a qué temperatura hierve el agua.",
    "where": [
@@ -45537,7 +46308,7 @@
   },
   {
    "en": "The last olives of the season. Those picked by hand are better than those beaten off the tree, says Varro.",
-   "es": "Las últimas aceitunas de la temporada. Las cogidas a mano son mejores que las que se varean, dice Varrón.",
+   "es": "Las últimas aceitunas de la temporada. Las recogidas a mano son mejores que las que se varean, dice Varrón.",
    "where": [
     "src/city3d/folk-cards.ts:148"
    ]
@@ -45884,6 +46655,13 @@
    ]
   },
   {
+   "en": "The month",
+   "es": "El mes",
+   "where": [
+    "src/city3d/quiz.ts:83"
+   ]
+  },
+  {
    "en": "The more people went about with a candidate, the more he seemed to matter.",
    "es": "Cuanta más gente acompañaba a un candidato, más importante parecía.",
    "where": [
@@ -45922,7 +46700,7 @@
    "en": "The names are hidden: tap each state or province on the map. You can move and zoom the map.",
    "es": "Los nombres están ocultos: toca cada estado o provincia en el mapa. Puedes mover y acercar el mapa.",
    "where": [
-    "src/learn/learn.ts:777"
+    "src/learn/learn.ts:789"
    ]
   },
   {
@@ -46112,7 +46890,7 @@
    "en": "The one founded first.",
    "es": "La que se fundó primero.",
    "where": [
-    "src/learn/learn.ts:1582"
+    "src/learn/learn.ts:1594"
    ]
   },
   {
@@ -46192,6 +46970,13 @@
    "es": "El laúd árabe llega a Córdoba",
    "where": [
     "src/learn/tours.ts:721"
+   ]
+  },
+  {
+   "en": "The oven was still closed when it was dug out. The round loaves had turned to charcoal.",
+   "es": "El horno seguía cerrado cuando lo excavaron. Los panes redondos se habían vuelto carbón.",
+   "where": [
+    "src/city3d/quiz.ts:24"
    ]
   },
   {
@@ -46346,10 +47131,24 @@
    ]
   },
   {
+   "en": "The prices of wine",
+   "es": "Precios del vino",
+   "where": [
+    "src/city3d/quiz.ts:41"
+   ]
+  },
+  {
    "en": "The pyramids of Giza",
    "es": "Las pirámides de Guiza",
    "where": [
     "src/learn/tours.ts:172"
+   ]
+  },
+  {
+   "en": "The queen of Egypt",
+   "es": "La reina de Egipto",
+   "where": [
+    "src/city3d/quiz.ts:62"
    ]
   },
   {
@@ -46431,8 +47230,8 @@
    ]
   },
   {
-   "en": "The road to Herculaneum and Naples leaves the town here. Pompeii fought Rome and lost, in 89 BC. This gate was built after that, in quieter times: it has nothing to defend it with.",
-   "es": "Por aquí sale de la ciudad el camino a Herculano y a Nápoles. Pompeya luchó contra Roma y perdió, en el 89 a. C. Esta puerta se construyó después, en tiempos más tranquilos: no tiene con qué defenderse.",
+   "en": "The road to Herculaneum and Naples leaves the town here. Pompeii fought Rome and lost, in 89 BC. This gate was built after that, in quieter times, more to be seen than to defend. Carts went through the middle, people on foot through the narrow ways at the sides. How it looked at the top is imagined.",
+   "es": "Por aquí sale de la ciudad el camino a Herculano y a Nápoles. Pompeya luchó contra Roma y perdió, en el 89 a. C. Esta puerta se construyó después, en tiempos más tranquilos, más para lucir que para defender. Los carros pasaban por el medio, y la gente a pie por los pasos estrechos de los lados. Cómo era por arriba es imaginado.",
    "where": [
     "src/city3d/tour-texts.ts:100"
    ]
@@ -46475,7 +47274,7 @@
    "en": "The rooms are laid out the way Roman houses usually were: the atrium behind the street door, bedrooms round it, the tablinum facing the door, a garden behind. Where they were in this house exactly is reconstructed.",
    "es": "Las salas están dispuestas como solían estarlo las casas romanas: el atrio tras la puerta de la calle, los dormitorios alrededor, el tablinum frente a la puerta y un jardín detrás. Dónde estaban exactamente en esta casa está reconstruido.",
    "where": [
-    "src/city3d/viewer.ts:1762"
+    "src/city3d/viewer.ts:1830"
    ]
   },
   {
@@ -46708,7 +47507,7 @@
    "en": "The shops open; people call on their patrons",
    "es": "Abren las tiendas; la gente visita a sus patronos",
    "where": [
-    "src/city3d/viewer.ts:809"
+    "src/city3d/viewer.ts:844"
    ]
   },
   {
@@ -46729,7 +47528,7 @@
    "en": "The shutters go up; people head home",
    "es": "Cierran las tiendas; la gente vuelve a casa",
    "where": [
-    "src/city3d/viewer.ts:814"
+    "src/city3d/viewer.ts:849"
    ]
   },
   {
@@ -46743,22 +47542,22 @@
    "en": "The site is closed: nobody about",
    "es": "El sitio está cerrado: no hay nadie",
    "where": [
-    "src/city3d/viewer.ts:804",
-    "src/city3d/viewer.ts:806"
+    "src/city3d/viewer.ts:839",
+    "src/city3d/viewer.ts:841"
    ]
   },
   {
    "en": "The site is open to visitors, from 9:00 to 17:00",
    "es": "El sitio está abierto a las visitas, de 9:00 a 17:00",
    "where": [
-    "src/city3d/viewer.ts:806"
+    "src/city3d/viewer.ts:841"
    ]
   },
   {
    "en": "The site is open to visitors, from 9:00 to 19:00",
    "es": "El sitio está abierto a las visitas, de 9:00 a 19:00",
    "where": [
-    "src/city3d/viewer.ts:804"
+    "src/city3d/viewer.ts:839"
    ]
   },
   {
@@ -46861,7 +47660,7 @@
    "en": "The sound could not be loaded",
    "es": "No se pudo cargar el sonido",
    "where": [
-    "src/city3d/viewer.ts:1323"
+    "src/city3d/viewer.ts:1359"
    ]
   },
   {
@@ -46890,6 +47689,13 @@
    "es": "Las islas de las especias",
    "where": [
     "src/learn/tours.ts:563"
+   ]
+  },
+  {
+   "en": "The square’s outline and the places of many columns are from the excavations. How the colonnades looked higher up is reconstructed.",
+   "es": "El contorno de la plaza y el lugar de muchas columnas vienen de las excavaciones. Cómo eran los pórticos más arriba está reconstruido.",
+   "where": [
+    "src/city3d/sure.ts:16"
    ]
   },
   {
@@ -46932,14 +47738,14 @@
    "en": "The stories need a connection the first time.",
    "es": "Las historias necesitan conexión la primera vez.",
    "where": [
-    "src/learn/learn.ts:3143"
+    "src/learn/learn.ts:3160"
    ]
   },
   {
    "en": "The stories tell nothing of this day yet.",
    "es": "Las historias aún no cuentan nada de este día.",
    "where": [
-    "src/learn/learn.ts:3144"
+    "src/learn/learn.ts:3161"
    ]
   },
   {
@@ -47086,7 +47892,7 @@
    "en": "The telephone, paper, the World Wide Web...: pick who invented it.",
    "es": "El teléfono, el papel, la World Wide Web...: elige quién lo inventó.",
    "where": [
-    "src/learn/learn.ts:512"
+    "src/learn/learn.ts:515"
    ]
   },
   {
@@ -47142,7 +47948,21 @@
    "en": "The town could not be loaded; check the connection and try again.",
    "es": "No se pudo cargar la ciudad; revisa la conexión y vuelve a intentarlo.",
    "where": [
-    "src/city3d/viewer.ts:417"
+    "src/city3d/viewer.ts:436"
+   ]
+  },
+  {
+   "en": "The town, by a vote",
+   "es": "La ciudad, por votación",
+   "where": [
+    "src/city3d/quiz.ts:32"
+   ]
+  },
+  {
+   "en": "The town’s bakers",
+   "es": "Los panaderos de la ciudad",
+   "where": [
+    "src/city3d/quiz.ts:62"
    ]
   },
   {
@@ -47198,7 +48018,7 @@
    "en": "The trenches (below 6 000 m)",
    "es": "Las fosas (más de 6 000 m)",
    "where": [
-    "src/learn/learn.ts:1663"
+    "src/learn/learn.ts:1675"
    ]
   },
   {
@@ -47325,7 +48145,7 @@
    "en": "The wall’s line is from OpenStreetMap; its height, towers and battlements follow what survives of it.",
    "es": "El trazado de la muralla viene de OpenStreetMap; su altura, sus torres y sus almenas siguen lo que se conserva de ella.",
    "where": [
-    "src/city3d/viewer.ts:1791"
+    "src/city3d/viewer.ts:1859"
    ]
   },
   {
@@ -47337,7 +48157,7 @@
   },
   {
    "en": "The wax tablets of the banker Caecilius Iucundus name well over a hundred people who did business here. Some had once been enslaved, and some still were.",
-   "es": "Las tablillas de cera del banquero Cecilio Jucundo nombran a más de cien personas que hacían negocios aquí. Algunas habían sido esclavas, y otras lo eran todavía.",
+   "es": "Las tablillas de cera del banquero Cecilio Jocundo nombran a más de cien personas que hacían negocios aquí. Algunas habían sido esclavas, y otras lo eran todavía.",
    "where": [
     "src/city3d/folk-cards.ts:73"
    ]
@@ -47428,6 +48248,13 @@
    ]
   },
   {
+   "en": "The wind",
+   "es": "El viento",
+   "where": [
+    "src/city3d/quiz.ts:47"
+   ]
+  },
+  {
    "en": "The wine cart",
    "es": "El carro del vino",
    "where": [
@@ -47487,7 +48314,7 @@
    "en": "The world in {0}",
    "es": "El mundo en {0}",
    "where": [
-    "src/learn/learn.ts:2543"
+    "src/learn/learn.ts:2560"
    ]
   },
   {
@@ -47791,6 +48618,13 @@
    ]
   },
   {
+   "en": "There were about forty, and most homes lay less than 80 metres from one.",
+   "es": "Había unas cuarenta, y casi todas las casas quedaban a menos de 80 metros de una.",
+   "where": [
+    "src/city3d/quiz.ts:45"
+   ]
+  },
+  {
    "en": "Thermosphere",
    "es": "Termosfera",
    "where": [
@@ -47831,6 +48665,13 @@
    "es": "Van en el plan que copias o descargas, para que un asistente planee con ellos. Se guardan en este dispositivo.",
    "where": [
     "src/guide/export.ts:121"
+   ]
+  },
+  {
+   "en": "They were free for citizens",
+   "es": "Eran gratis para los ciudadanos",
+   "where": [
+    "src/city3d/quiz.ts:77"
    ]
   },
   {
@@ -47950,7 +48791,7 @@
    "en": "This device cannot draw 3D (WebGL 2 is needed).",
    "es": "Este dispositivo no puede dibujar en 3D (hace falta WebGL 2).",
    "where": [
-    "src/city3d/viewer.ts:401",
+    "src/city3d/viewer.ts:420",
     "src/ui/terrain3d.ts:178"
    ]
   },
@@ -48061,7 +48902,7 @@
    "en": "This game needs its maps; check your connection.",
    "es": "Este juego necesita sus mapas; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:619",
+    "src/learn/learn.ts:631",
     "src/play/whenguess.ts:52",
     "src/play/whenguess.ts:71"
    ]
@@ -48176,7 +49017,7 @@
    "en": "This quiz could not load its questions; try again in a moment.",
    "es": "Este concurso no pudo cargar sus preguntas; vuelve a intentarlo en un momento.",
    "where": [
-    "src/learn/learn.ts:2041"
+    "src/learn/learn.ts:2053"
    ]
   },
   {
@@ -48190,65 +49031,65 @@
    "en": "This quiz needs its map data; check your connection.",
    "es": "Este concurso necesita sus datos de mapa; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:771",
-    "src/learn/learn.ts:821"
+    "src/learn/learn.ts:783",
+    "src/learn/learn.ts:833"
    ]
   },
   {
    "en": "This quiz needs the animal data; check your connection.",
    "es": "Este concurso necesita los datos de animales; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:619"
+    "src/learn/learn.ts:631"
    ]
   },
   {
    "en": "This quiz needs the art guide; check your connection.",
    "es": "Este concurso necesita la guía de arte; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:619"
+    "src/learn/learn.ts:631"
    ]
   },
   {
    "en": "This quiz needs the border data; check your connection.",
    "es": "Este concurso necesita los datos de fronteras; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:619"
+    "src/learn/learn.ts:631"
    ]
   },
   {
    "en": "This quiz needs the companies; check your connection.",
    "es": "Este concurso necesita las empresas; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:619"
+    "src/learn/learn.ts:631"
    ]
   },
   {
    "en": "This quiz needs the country data; check your connection.",
    "es": "Este concurso necesita los datos de los países; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:2574",
-    "src/learn/learn.ts:2671"
+    "src/learn/learn.ts:2591",
+    "src/learn/learn.ts:2688"
    ]
   },
   {
    "en": "This quiz needs the legacies; check your connection.",
    "es": "Este concurso necesita los legados; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:619"
+    "src/learn/learn.ts:631"
    ]
   },
   {
    "en": "This quiz needs the plant data; check your connection.",
    "es": "Este concurso necesita los datos de plantas; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:619"
+    "src/learn/learn.ts:631"
    ]
   },
   {
    "en": "This quiz needs the story collections; check your connection.",
    "es": "Este concurso necesita las colecciones de historias; revisa tu conexión.",
    "where": [
-    "src/learn/learn.ts:748"
+    "src/learn/learn.ts:760"
    ]
   },
   {
@@ -48556,7 +49397,7 @@
    "en": "Time detective",
    "es": "Detective del tiempo",
    "where": [
-    "src/learn/learn.ts:469"
+    "src/learn/learn.ts:471"
    ]
   },
   {
@@ -48570,7 +49411,7 @@
    "en": "Time keeper! ⏳",
    "es": "¡Guardián del tiempo! ⏳",
    "where": [
-    "src/learn/learn.ts:2316"
+    "src/learn/learn.ts:2333"
    ]
   },
   {
@@ -48592,7 +49433,7 @@
    "en": "Time of day",
    "es": "Hora del día",
    "where": [
-    "src/city3d/viewer.ts:356"
+    "src/city3d/viewer.ts:372"
    ]
   },
   {
@@ -48731,6 +49572,20 @@
    ]
   },
   {
+   "en": "To cross with dry feet",
+   "es": "Para cruzar sin mojarse los pies",
+   "where": [
+    "src/city3d/quiz.ts:17"
+   ]
+  },
+  {
+   "en": "To frighten off enemies",
+   "es": "Para asustar a los enemigos",
+   "where": [
+    "src/city3d/quiz.ts:35"
+   ]
+  },
+  {
    "en": "To get the famous horses of the Ferghana valley, Han armies crossed the deserts twice, and forts such as the Jade Gate guarded the road.",
    "es": "Para conseguir los famosos caballos del valle de Ferganá, los ejércitos Han cruzaron dos veces los desiertos, y fuertes como la Puerta de Jade custodiaban la ruta.",
    "where": [
@@ -48742,6 +49597,13 @@
    "es": "Para instalar: en Chrome usa el menú ⋮ → «Instalar app» / «Añadir a pantalla de inicio». En iPhone: Compartir → «Añadir a pantalla de inicio».",
    "where": [
     "src/ui/settings.ts:46"
+   ]
+  },
+  {
+   "en": "To mark the shops",
+   "es": "Para señalar las tiendas",
+   "where": [
+    "src/city3d/quiz.ts:17"
    ]
   },
   {
@@ -48773,6 +49635,13 @@
    ]
   },
   {
+   "en": "To slow the carts down",
+   "es": "Para frenar los carros",
+   "where": [
+    "src/city3d/quiz.ts:17"
+   ]
+  },
+  {
    "en": "To the ends of the Earth",
    "es": "A los confines de la Tierra",
    "where": [
@@ -48791,6 +49660,13 @@
    "es": "A simple vista parece una estrella borrosa. Es una bola de unos 10 millones de estrellas, a unos 17 000 años luz: el cúmulo globular más grande de la Vía Láctea, quizá el núcleo de una pequeña galaxia que esta engulló.",
    "where": [
     "src/learn/tours.ts:1046"
+   ]
+  },
+  {
+   "en": "To tie up animals",
+   "es": "Para atar a los animales",
+   "where": [
+    "src/city3d/quiz.ts:17"
    ]
   },
   {
@@ -48813,16 +49689,16 @@
    "where": [
     "src/app/i18n.ts:276",
     "src/app/i18n.ts:344",
-    "src/city3d/viewer.ts:325",
-    "src/city3d/viewer.ts:333",
-    "src/city3d/viewer.ts:1725"
+    "src/city3d/viewer.ts:341",
+    "src/city3d/viewer.ts:349",
+    "src/city3d/viewer.ts:1788"
    ]
   },
   {
    "en": "Today in deep time",
    "es": "Hoy en el tiempo profundo",
    "where": [
-    "src/features.ts:257"
+    "src/features.ts:259"
    ]
   },
   {
@@ -48948,7 +49824,7 @@
    "en": "Today’s goal: {0} of {1} answers",
    "es": "Meta de hoy: {0} de {1} respuestas",
    "where": [
-    "src/features.ts:159"
+    "src/features.ts:161"
    ]
   },
   {
@@ -49041,7 +49917,7 @@
    "es": "El cielo de esta noche",
    "where": [
     "src/air/sky.ts:75",
-    "src/features.ts:261",
+    "src/features.ts:263",
     "src/sky/sky.ts:364",
     "src/sky/tonight.ts:115",
     "src/sky/tonight.ts:122"
@@ -49214,7 +50090,7 @@
    "en": "Tours…",
    "es": "Visitas…",
    "where": [
-    "src/city3d/viewer.ts:1376"
+    "src/city3d/viewer.ts:1412"
    ]
   },
   {
@@ -49228,7 +50104,7 @@
    "en": "Towards noon: a bite to eat, then a rest indoors",
    "es": "Hacia el mediodía: algo de comer y un descanso en casa",
    "where": [
-    "src/city3d/viewer.ts:811"
+    "src/city3d/viewer.ts:846"
    ]
   },
   {
@@ -49249,7 +50125,7 @@
    "en": "Toyota, Nestlé, Samsung, Bimbo…: which country is each company from?",
    "es": "Toyota, Nestlé, Samsung, Bimbo…: ¿de qué país es cada empresa?",
    "where": [
-    "src/learn/learn.ts:513"
+    "src/learn/learn.ts:516"
    ]
   },
   {
@@ -49693,7 +50569,7 @@
    "en": "Turn the globe to look around.",
    "es": "Gira el globo para mirar.",
    "where": [
-    "src/learn/learn.ts:1120"
+    "src/learn/learn.ts:1132"
    ]
   },
   {
@@ -49715,14 +50591,14 @@
    "en": "Turn the sound off",
    "es": "Quitar el sonido",
    "where": [
-    "src/city3d/viewer.ts:1323"
+    "src/city3d/viewer.ts:1359"
    ]
   },
   {
    "en": "Turn the sound on",
    "es": "Poner el sonido",
    "where": [
-    "src/city3d/viewer.ts:1323"
+    "src/city3d/viewer.ts:1359"
    ]
   },
   {
@@ -49809,7 +50685,7 @@
    "en": "Twilight zone (200–1 000 m)",
    "es": "Penumbra (200–1 000 m)",
    "where": [
-    "src/learn/learn.ts:1663"
+    "src/learn/learn.ts:1675"
    ]
   },
   {
@@ -49858,7 +50734,7 @@
    "en": "Two countries that do not touch, and one country between them: which one do you cross?",
    "es": "Dos países que no se tocan y un país entre ellos: ¿cuál cruzas?",
    "where": [
-    "src/learn/learn.ts:466"
+    "src/learn/learn.ts:468"
    ]
   },
   {
@@ -50355,6 +51231,13 @@
    "es": "Estados Unidos",
    "where": [
     "src/master/master.ts:259"
+   ]
+  },
+  {
+   "en": "Until noon of the next day, that is; and he found it at its best after ten years.",
+   "es": "Hasta el mediodía siguiente, claro; y decía que estaba en su mejor punto a los diez años.",
+   "where": [
+    "src/city3d/quiz.ts:57"
    ]
   },
   {
@@ -51072,14 +51955,14 @@
    "en": "Walk",
    "es": "Caminar",
    "where": [
-    "src/city3d/viewer.ts:334"
+    "src/city3d/viewer.ts:350"
    ]
   },
   {
    "en": "Walk through {0}",
    "es": "Recorrer {0}",
    "where": [
-    "src/city3d/cities.ts:113"
+    "src/city3d/cities.ts:114"
    ]
   },
   {
@@ -51330,6 +52213,13 @@
    ]
   },
   {
+   "en": "Water from the aqueduct",
+   "es": "El agua del acueducto",
+   "where": [
+    "src/city3d/quiz.ts:47"
+   ]
+  },
+  {
    "en": "Water from the street",
    "es": "Agua de la calle",
    "where": [
@@ -51347,7 +52237,7 @@
    "en": "Water, bread and wine",
    "es": "Agua, pan y vino",
    "where": [
-    "src/city3d/cities.ts:101"
+    "src/city3d/cities.ts:102"
    ]
   },
   {
@@ -51577,12 +52467,19 @@
    ]
   },
   {
+   "en": "What are most of the big red words painted on the house fronts?",
+   "es": "¿Qué son casi todas las grandes palabras rojas pintadas en las fachadas?",
+   "where": [
+    "src/city3d/quiz.ts:40"
+   ]
+  },
+  {
    "en": "What are you hearing?",
    "es": "¿Qué estás oyendo?",
    "where": [
     "src/addons/player.ts:118",
-    "src/learn/learn.ts:498",
-    "src/learn/learn.ts:1924"
+    "src/learn/learn.ts:500",
+    "src/learn/learn.ts:1936"
    ]
   },
   {
@@ -51593,10 +52490,45 @@
    ]
   },
   {
+   "en": "What did Pliny the Elder write about Pompeii’s wine?",
+   "es": "¿Qué escribió Plinio el Viejo sobre el vino de Pompeya?",
+   "where": [
+    "src/city3d/quiz.ts:55"
+   ]
+  },
+  {
+   "en": "What did Rome do after the deadly fight at the amphitheatre in AD 59?",
+   "es": "¿Qué hizo Roma tras la pelea mortal en el anfiteatro en el año 59?",
+   "where": [
+    "src/city3d/quiz.ts:37"
+   ]
+  },
+  {
+   "en": "What did the geographer Strabo guess about Vesuvius?",
+   "es": "¿Qué supuso el geógrafo Estrabón sobre el Vesubio?",
+   "where": [
+    "src/city3d/quiz.ts:79"
+   ]
+  },
+  {
    "en": "What did {0} borrow from the past?",
    "es": "¿Qué heredó {0} del pasado?",
    "where": [
     "src/legacy/legacy.ts:269"
+   ]
+  },
+  {
+   "en": "What do historians still debate about the eruption of AD 79?",
+   "es": "¿Qué debaten todavía los historiadores sobre la erupción del año 79?",
+   "where": [
+    "src/city3d/quiz.ts:82"
+   ]
+  },
+  {
+   "en": "What does the mosaic with CAVE CANEM at a house’s door say?",
+   "es": "¿Qué dice el mosaico con CAVE CANEM en la puerta de una casa?",
+   "where": [
+    "src/city3d/quiz.ts:49"
    ]
   },
   {
@@ -51626,7 +52558,7 @@
    "en": "What happened on this day: events, births and deaths",
    "es": "Lo que pasó un día como hoy: hechos, nacimientos y muertes",
    "where": [
-    "src/features.ts:189"
+    "src/features.ts:191"
    ]
   },
   {
@@ -51647,7 +52579,7 @@
    "en": "What is the capital of {0}?",
    "es": "¿Cuál es la capital de {0}?",
    "where": [
-    "src/learn/learn.ts:2085",
+    "src/learn/learn.ts:2097",
     "src/master/master.ts:852"
    ]
   },
@@ -51663,7 +52595,7 @@
    "en": "What is under the pin?",
    "es": "¿Qué hay bajo el alfiler?",
    "where": [
-    "src/learn/learn.ts:1655"
+    "src/learn/learn.ts:1667"
    ]
   },
   {
@@ -51721,30 +52653,30 @@
    "en": "What kind of breed is it?",
    "es": "¿Qué tipo de raza es?",
    "where": [
-    "src/learn/learn.ts:1938",
-    "src/learn/learn.ts:1941"
+    "src/learn/learn.ts:1950",
+    "src/learn/learn.ts:1953"
    ]
   },
   {
    "en": "What kind of farm breed is it?",
    "es": "¿Qué tipo de raza de granja es?",
    "where": [
-    "src/learn/learn.ts:488"
+    "src/learn/learn.ts:490"
    ]
   },
   {
    "en": "What kind of horse is it?",
    "es": "¿Qué tipo de caballo es?",
    "where": [
-    "src/learn/learn.ts:485",
-    "src/learn/learn.ts:1935"
+    "src/learn/learn.ts:487",
+    "src/learn/learn.ts:1947"
    ]
   },
   {
    "en": "What kind of pet breed is it?",
    "es": "¿Qué tipo de raza de mascota es?",
    "where": [
-    "src/learn/learn.ts:491"
+    "src/learn/learn.ts:493"
    ]
   },
   {
@@ -51879,11 +52811,39 @@
    ]
   },
   {
+   "en": "What was a nomenclator’s work?",
+   "es": "¿En qué trabajaba un nomenclator?",
+   "where": [
+    "src/city3d/quiz.ts:64"
+   ]
+  },
+  {
+   "en": "What was found under the round roof in the middle of the market?",
+   "es": "¿Qué se encontró bajo el techo redondo en medio del mercado?",
+   "where": [
+    "src/city3d/quiz.ts:25"
+   ]
+  },
+  {
    "en": "What was it bred for?",
    "es": "¿Para qué se crió?",
    "where": [
-    "src/learn/learn.ts:482",
-    "src/learn/learn.ts:1932"
+    "src/learn/learn.ts:484",
+    "src/learn/learn.ts:1944"
+   ]
+  },
+  {
+   "en": "What was still in the oven of one bakery?",
+   "es": "¿Qué había todavía en el horno de una panadería?",
+   "where": [
+    "src/city3d/quiz.ts:22"
+   ]
+  },
+  {
+   "en": "What were the big stones across Pompeii’s streets for?",
+   "es": "¿Para qué servían las piedras grandes que cruzan las calles de Pompeya?",
+   "where": [
+    "src/city3d/quiz.ts:16"
    ]
   },
   {
@@ -51898,6 +52858,13 @@
    "es": "Lo que sabes, según Domina el mundo: cada país según lo bien que conoces su capital, su bandera o dónde está.",
    "where": [
     "src/master/world.ts:32"
+   ]
+  },
+  {
+   "en": "What you tapped",
+   "es": "Lo que tocaste",
+   "where": [
+    "src/city3d/viewer.ts:1791"
    ]
   },
   {
@@ -51944,29 +52911,29 @@
    "en": "When did it happen?",
    "es": "¿Cuándo ocurrió?",
    "where": [
-    "src/learn/learn.ts:1916"
+    "src/learn/learn.ts:1928"
    ]
   },
   {
    "en": "When is it?",
    "es": "¿Cuándo es?",
    "where": [
-    "src/learn/learn.ts:508"
+    "src/learn/learn.ts:510"
    ]
   },
   {
    "en": "When is the best month to see it?",
    "es": "¿Cuál es el mejor mes para verlo?",
    "where": [
-    "src/learn/learn.ts:2094"
+    "src/learn/learn.ts:2106"
    ]
   },
   {
    "en": "When is this map from?",
    "es": "¿De cuándo es este mapa?",
    "where": [
-    "src/learn/learn.ts:2066",
-    "src/learn/learn.ts:2522"
+    "src/learn/learn.ts:2078",
+    "src/learn/learn.ts:2539"
    ]
   },
   {
@@ -52046,49 +53013,49 @@
    "en": "When was it built?",
    "es": "¿Cuándo se construyó?",
    "where": [
-    "src/learn/learn.ts:1916"
+    "src/learn/learn.ts:1928"
    ]
   },
   {
    "en": "When was it completed?",
    "es": "¿Cuándo se terminó?",
    "where": [
-    "src/learn/learn.ts:1916"
+    "src/learn/learn.ts:1928"
    ]
   },
   {
    "en": "When was it first recorded?",
    "es": "¿Cuándo aparece por primera vez?",
    "where": [
-    "src/learn/learn.ts:1916"
+    "src/learn/learn.ts:1928"
    ]
   },
   {
    "en": "When was it invented?",
    "es": "¿Cuándo se inventó?",
    "where": [
-    "src/learn/learn.ts:1916"
+    "src/learn/learn.ts:1928"
    ]
   },
   {
    "en": "When was it made?",
    "es": "¿Cuándo se hizo?",
    "where": [
-    "src/learn/learn.ts:1916"
+    "src/learn/learn.ts:1928"
    ]
   },
   {
    "en": "When was it written?",
    "es": "¿Cuándo se escribió?",
    "where": [
-    "src/learn/learn.ts:1914"
+    "src/learn/learn.ts:1926"
    ]
   },
   {
    "en": "When was it?",
    "es": "¿Cuándo fue?",
    "where": [
-    "src/learn/learn.ts:471"
+    "src/learn/learn.ts:473"
    ]
   },
   {
@@ -52203,6 +53170,13 @@
    ]
   },
   {
+   "en": "Where did most people in Pompeii get their water?",
+   "es": "¿De dónde sacaba el agua la mayoría de la gente en Pompeya?",
+   "where": [
+    "src/city3d/quiz.ts:43"
+   ]
+  },
+  {
    "en": "Where did they go next?",
    "es": "¿A dónde fueron después?",
    "where": [
@@ -52213,7 +53187,7 @@
    "en": "Where did this happen?",
    "es": "¿Dónde ocurrió?",
    "where": [
-    "src/learn/learn.ts:1915"
+    "src/learn/learn.ts:1927"
    ]
   },
   {
@@ -52249,28 +53223,35 @@
    "es": "¿Dónde crece?",
    "where": [
     "src/green/finder.ts:120",
-    "src/learn/learn.ts:505"
+    "src/learn/learn.ts:507"
    ]
   },
   {
    "en": "Where does it live most often?",
    "es": "¿Dónde vive más a menudo?",
    "where": [
-    "src/learn/learn.ts:1675"
+    "src/learn/learn.ts:1687"
    ]
   },
   {
    "en": "Where does it live?",
    "es": "¿Dónde vive?",
    "where": [
-    "src/learn/learn.ts:503"
+    "src/learn/learn.ts:505"
+   ]
+  },
+  {
+   "en": "Where does the word “candidate” come from?",
+   "es": "¿De dónde viene la palabra «candidato»?",
+   "where": [
+    "src/city3d/quiz.ts:19"
    ]
   },
   {
    "en": "Where does this animal live in the wild?",
    "es": "¿Dónde vive este animal en libertad?",
    "where": [
-    "src/learn/learn.ts:1898"
+    "src/learn/learn.ts:1910"
    ]
   },
   {
@@ -52284,35 +53265,35 @@
    "en": "Where does this dish come from?",
    "es": "¿De dónde es este plato?",
    "where": [
-    "src/learn/learn.ts:1915"
+    "src/learn/learn.ts:1927"
    ]
   },
   {
    "en": "Where does this drink come from?",
    "es": "¿De dónde es esta bebida?",
    "where": [
-    "src/learn/learn.ts:1903"
+    "src/learn/learn.ts:1915"
    ]
   },
   {
    "en": "Where does this instrument come from?",
    "es": "¿De dónde es este instrumento?",
    "where": [
-    "src/learn/learn.ts:1913"
+    "src/learn/learn.ts:1925"
    ]
   },
   {
    "en": "Where does this plant grow wild?",
    "es": "¿Dónde crece silvestre esta planta?",
    "where": [
-    "src/learn/learn.ts:1899"
+    "src/learn/learn.ts:1911"
    ]
   },
   {
    "en": "Where does this spice or sauce come from?",
    "es": "¿De dónde es esta especia o salsa?",
    "where": [
-    "src/learn/learn.ts:1904"
+    "src/learn/learn.ts:1916"
    ]
   },
   {
@@ -52424,8 +53405,8 @@
    "en": "Where exactly its walls and rooms were is reconstructed from other buildings of the time.",
    "es": "Dónde estaban exactamente sus paredes y habitaciones está reconstruido a partir de otros edificios de la época.",
    "where": [
-    "src/city3d/viewer.ts:1714",
-    "src/city3d/viewer.ts:1795"
+    "src/city3d/viewer.ts:1766",
+    "src/city3d/viewer.ts:1864"
    ]
   },
   {
@@ -52447,14 +53428,14 @@
    "en": "Where in the world is this?",
    "es": "¿Dónde está?",
    "where": [
-    "src/learn/learn.ts:1915"
+    "src/learn/learn.ts:1927"
    ]
   },
   {
    "en": "Where in the world?",
    "es": "¿Dónde está?",
    "where": [
-    "src/learn/learn.ts:470"
+    "src/learn/learn.ts:472"
    ]
   },
   {
@@ -52475,9 +53456,9 @@
    "en": "Where is it from?",
    "es": "¿De dónde es?",
    "where": [
-    "src/features.ts:143",
+    "src/features.ts:145",
     "src/fill/fill.ts:925",
-    "src/learn/learn.ts:478"
+    "src/learn/learn.ts:480"
    ]
   },
   {
@@ -52533,15 +53514,15 @@
    "en": "Where is this breed from?",
    "es": "¿De dónde es esta raza?",
    "where": [
-    "src/learn/learn.ts:481"
+    "src/learn/learn.ts:483"
    ]
   },
   {
    "en": "Where is this company from?",
    "es": "¿De dónde es esta empresa?",
    "where": [
-    "src/learn/learn.ts:513",
-    "src/learn/learn.ts:1573"
+    "src/learn/learn.ts:516",
+    "src/learn/learn.ts:1585"
    ]
   },
   {
@@ -52555,14 +53536,14 @@
    "en": "Where is this farm breed from?",
    "es": "¿De dónde es esta raza de granja?",
    "where": [
-    "src/learn/learn.ts:487"
+    "src/learn/learn.ts:489"
    ]
   },
   {
    "en": "Where is this horse from?",
    "es": "¿De dónde es este caballo?",
    "where": [
-    "src/learn/learn.ts:484"
+    "src/learn/learn.ts:486"
    ]
   },
   {
@@ -52576,7 +53557,7 @@
    "en": "Where is this pet breed from?",
    "es": "¿De dónde es esta raza de mascota?",
    "where": [
-    "src/learn/learn.ts:490"
+    "src/learn/learn.ts:492"
    ]
   },
   {
@@ -52591,10 +53572,10 @@
    "es": "¿Dónde está {0}?",
    "where": [
     "src/fill/fill.ts:638",
-    "src/learn/learn.ts:903",
-    "src/learn/learn.ts:2060",
-    "src/learn/learn.ts:2065",
-    "src/learn/learn.ts:2082"
+    "src/learn/learn.ts:915",
+    "src/learn/learn.ts:2072",
+    "src/learn/learn.ts:2077",
+    "src/learn/learn.ts:2094"
    ]
   },
   {
@@ -52659,7 +53640,7 @@
    "en": "Where it stands is from OpenStreetMap; its form follows the town’s other fountains.",
    "es": "Dónde está viene de OpenStreetMap; su forma sigue la de las demás fuentes de la ciudad.",
    "where": [
-    "src/city3d/viewer.ts:1789"
+    "src/city3d/viewer.ts:1857"
    ]
   },
   {
@@ -52953,45 +53934,52 @@
    ]
   },
   {
+   "en": "Where was Pompeii’s harbour?",
+   "es": "¿Dónde estaba el puerto de Pompeya?",
+   "where": [
+    "src/city3d/quiz.ts:28"
+   ]
+  },
+  {
    "en": "Where was most of this element made?",
    "es": "¿Dónde se formó la mayor parte de este elemento?",
    "where": [
-    "src/learn/learn.ts:1202"
+    "src/learn/learn.ts:1214"
    ]
   },
   {
    "en": "Where was this World Cup’s final played?",
    "es": "¿Dónde se jugó la final de este Mundial?",
    "where": [
-    "src/learn/learn.ts:1911"
+    "src/learn/learn.ts:1923"
    ]
   },
   {
    "en": "Where was this animal first tamed?",
    "es": "¿Dónde se domesticó primero este animal?",
    "where": [
-    "src/learn/learn.ts:1907"
+    "src/learn/learn.ts:1919"
    ]
   },
   {
    "en": "Where was this civilization centred?",
    "es": "¿Dónde tenía su centro esta civilización?",
    "where": [
-    "src/learn/learn.ts:1915"
+    "src/learn/learn.ts:1927"
    ]
   },
   {
    "en": "Where was this element made?",
    "es": "¿Dónde se formó este elemento?",
    "where": [
-    "src/learn/learn.ts:519"
+    "src/learn/learn.ts:522"
    ]
   },
   {
    "en": "Where was this found?",
    "es": "¿Dónde se encontró?",
    "where": [
-    "src/learn/learn.ts:1915"
+    "src/learn/learn.ts:1927"
    ]
   },
   {
@@ -53005,14 +53993,14 @@
    "en": "Where was this invented?",
    "es": "¿Dónde se inventó?",
    "where": [
-    "src/learn/learn.ts:1915"
+    "src/learn/learn.ts:1927"
    ]
   },
   {
    "en": "Where was this made?",
    "es": "¿Dónde se hizo?",
    "where": [
-    "src/learn/learn.ts:1915"
+    "src/learn/learn.ts:1927"
    ]
   },
   {
@@ -53026,14 +54014,14 @@
    "en": "Where was this style born?",
    "es": "¿Dónde nació este estilo?",
    "where": [
-    "src/learn/learn.ts:1912"
+    "src/learn/learn.ts:1924"
    ]
   },
   {
    "en": "Where were these Games held?",
    "es": "¿Dónde se celebraron estos Juegos?",
    "where": [
-    "src/learn/learn.ts:1911"
+    "src/learn/learn.ts:1923"
    ]
   },
   {
@@ -53100,17 +54088,24 @@
    ]
   },
   {
+   "en": "Whether it reached Pompeii",
+   "es": "Si llegó a Pompeya",
+   "where": [
+    "src/city3d/quiz.ts:83"
+   ]
+  },
+  {
    "en": "Which World Heritage site is this?",
    "es": "¿Qué sitio del Patrimonio Mundial es este?",
    "where": [
-    "src/learn/learn.ts:1927"
+    "src/learn/learn.ts:1939"
    ]
   },
   {
    "en": "Which World Heritage site?",
    "es": "¿Qué sitio del Patrimonio Mundial?",
    "where": [
-    "src/learn/learn.ts:501"
+    "src/learn/learn.ts:503"
    ]
   },
   {
@@ -53131,36 +54126,36 @@
    "en": "Which book is it from?",
    "es": "¿De qué libro es?",
    "where": [
-    "src/learn/learn.ts:499"
+    "src/learn/learn.ts:501"
    ]
   },
   {
    "en": "Which book or poem is this line from?",
    "es": "¿De qué libro o poema es esta frase?",
    "where": [
-    "src/learn/learn.ts:1925"
+    "src/learn/learn.ts:1937"
    ]
   },
   {
    "en": "Which breed is this?",
    "es": "¿Qué raza es esta?",
    "where": [
-    "src/learn/learn.ts:480",
-    "src/learn/learn.ts:1930"
+    "src/learn/learn.ts:482",
+    "src/learn/learn.ts:1942"
    ]
   },
   {
    "en": "Which came first in sport?",
    "es": "¿Qué fue primero en el deporte?",
    "where": [
-    "src/learn/learn.ts:479"
+    "src/learn/learn.ts:481"
    ]
   },
   {
    "en": "Which came first?",
    "es": "¿Qué fue primero?",
    "where": [
-    "src/learn/learn.ts:467"
+    "src/learn/learn.ts:469"
    ]
   },
   {
@@ -53188,100 +54183,100 @@
    "en": "Which civilization does this belong to?",
    "es": "¿A qué civilización pertenece?",
    "where": [
-    "src/learn/learn.ts:1918"
+    "src/learn/learn.ts:1930"
    ]
   },
   {
    "en": "Which civilization?",
    "es": "¿Qué civilización?",
    "where": [
-    "src/learn/learn.ts:474"
+    "src/learn/learn.ts:476"
    ]
   },
   {
    "en": "Which company is the oldest?",
    "es": "¿Qué empresa es la más antigua?",
    "where": [
-    "src/learn/learn.ts:514"
+    "src/learn/learn.ts:517"
    ]
   },
   {
    "en": "Which constellation is this?",
    "es": "¿Qué constelación es esta?",
    "where": [
-    "src/learn/learn.ts:1198"
+    "src/learn/learn.ts:1210"
    ]
   },
   {
    "en": "Which constellation?",
    "es": "¿Qué constelación?",
    "where": [
-    "src/learn/learn.ts:518"
+    "src/learn/learn.ts:521"
    ]
   },
   {
    "en": "Which country do you cross from {0} to {1}?",
    "es": "¿Qué país cruzas para ir de {0} a {1}?",
    "where": [
-    "src/learn/learn.ts:1386"
+    "src/learn/learn.ts:1398"
    ]
   },
   {
    "en": "Which country does this breed come from?",
    "es": "¿De qué país viene esta raza?",
    "where": [
-    "src/learn/learn.ts:1931"
+    "src/learn/learn.ts:1943"
    ]
   },
   {
    "en": "Which country does this dish come from?",
    "es": "¿De qué país es este plato?",
    "where": [
-    "src/learn/learn.ts:472",
-    "src/learn/learn.ts:1917"
+    "src/learn/learn.ts:474",
+    "src/learn/learn.ts:1929"
    ]
   },
   {
    "en": "Which country does this drink come from?",
    "es": "¿De qué país es esta bebida?",
    "where": [
-    "src/learn/learn.ts:1905"
+    "src/learn/learn.ts:1917"
    ]
   },
   {
    "en": "Which country does this farm breed come from?",
    "es": "¿De qué país viene esta raza de granja?",
    "where": [
-    "src/learn/learn.ts:1937"
+    "src/learn/learn.ts:1949"
    ]
   },
   {
    "en": "Which country does this horse breed come from?",
    "es": "¿De qué país viene esta raza de caballo?",
    "where": [
-    "src/learn/learn.ts:1934"
+    "src/learn/learn.ts:1946"
    ]
   },
   {
    "en": "Which country does this pet breed come from?",
    "es": "¿De qué país viene esta raza de mascota?",
    "where": [
-    "src/learn/learn.ts:1940"
+    "src/learn/learn.ts:1952"
    ]
   },
   {
    "en": "Which country does this spice or sauce come from?",
    "es": "¿De qué país es esta especia o salsa?",
    "where": [
-    "src/learn/learn.ts:1906"
+    "src/learn/learn.ts:1918"
    ]
   },
   {
    "en": "Which country has this flag?",
    "es": "¿De qué país es esta bandera?",
    "where": [
-    "src/learn/learn.ts:463",
-    "src/learn/learn.ts:2083"
+    "src/learn/learn.ts:465",
+    "src/learn/learn.ts:2095"
    ]
   },
   {
@@ -53302,14 +54297,14 @@
    "en": "Which country in between?",
    "es": "¿Qué país hay en medio?",
    "where": [
-    "src/learn/learn.ts:466"
+    "src/learn/learn.ts:468"
    ]
   },
   {
    "en": "Which country is it from?",
    "es": "¿De qué país es?",
    "where": [
-    "src/learn/learn.ts:1942",
+    "src/learn/learn.ts:1954",
     "src/master/packs.ts:79"
    ]
   },
@@ -53374,14 +54369,14 @@
    "en": "Which disaster is it part of?",
    "es": "¿De qué desastre forma parte?",
    "where": [
-    "src/learn/learn.ts:1922"
+    "src/learn/learn.ts:1934"
    ]
   },
   {
    "en": "Which disaster?",
    "es": "¿Qué desastre?",
    "where": [
-    "src/learn/learn.ts:495"
+    "src/learn/learn.ts:497"
    ]
   },
   {
@@ -53395,21 +54390,21 @@
    "en": "Which epidemic is it part of?",
    "es": "¿De qué epidemia forma parte?",
    "where": [
-    "src/learn/learn.ts:1921"
+    "src/learn/learn.ts:1933"
    ]
   },
   {
    "en": "Which epidemic?",
    "es": "¿Qué epidemia?",
    "where": [
-    "src/learn/learn.ts:494"
+    "src/learn/learn.ts:496"
    ]
   },
   {
    "en": "Which era does this belong to?",
    "es": "¿A qué época pertenece?",
    "where": [
-    "src/learn/learn.ts:1943"
+    "src/learn/learn.ts:1955"
    ]
   },
   {
@@ -53444,37 +54439,37 @@
    "en": "Which era?",
    "es": "¿Qué época?",
    "where": [
-    "src/learn/learn.ts:473"
+    "src/learn/learn.ts:475"
    ]
   },
   {
    "en": "Which faith or school of thought does it belong to?",
    "es": "¿A qué religión o escuela de pensamiento pertenece?",
    "where": [
-    "src/learn/learn.ts:1920"
+    "src/learn/learn.ts:1932"
    ]
   },
   {
    "en": "Which faith?",
    "es": "¿Qué religión?",
    "where": [
-    "src/learn/learn.ts:493"
+    "src/learn/learn.ts:495"
    ]
   },
   {
    "en": "Which farm breed is this?",
    "es": "¿Qué raza de granja es esta?",
    "where": [
-    "src/learn/learn.ts:486",
-    "src/learn/learn.ts:1936"
+    "src/learn/learn.ts:488",
+    "src/learn/learn.ts:1948"
    ]
   },
   {
    "en": "Which goes deeper?",
    "es": "¿Cuál llega más hondo?",
    "where": [
-    "src/learn/learn.ts:2089",
-    "src/learn/learn.ts:2368"
+    "src/learn/learn.ts:2101",
+    "src/learn/learn.ts:2385"
    ]
   },
   {
@@ -53558,15 +54553,15 @@
    "en": "Which horse breed is this?",
    "es": "¿Qué raza de caballo es esta?",
    "where": [
-    "src/learn/learn.ts:483",
-    "src/learn/learn.ts:1933"
+    "src/learn/learn.ts:485",
+    "src/learn/learn.ts:1945"
    ]
   },
   {
    "en": "Which instrument are you hearing?",
    "es": "¿Qué instrumento estás oyendo?",
    "where": [
-    "src/learn/learn.ts:1924"
+    "src/learn/learn.ts:1936"
    ]
   },
   {
@@ -53608,14 +54603,14 @@
    "en": "Which journey or trade route is it from?",
    "es": "¿De qué viaje o ruta comercial es?",
    "where": [
-    "src/learn/learn.ts:1919"
+    "src/learn/learn.ts:1931"
    ]
   },
   {
    "en": "Which journey?",
    "es": "¿Qué viaje?",
    "where": [
-    "src/learn/learn.ts:492"
+    "src/learn/learn.ts:494"
    ]
   },
   {
@@ -53629,14 +54624,14 @@
    "en": "Which language family does it belong to?",
    "es": "¿A qué familia de lenguas pertenece?",
    "where": [
-    "src/learn/learn.ts:2757"
+    "src/learn/learn.ts:2774"
    ]
   },
   {
    "en": "Which language family?",
    "es": "¿Qué familia de lenguas?",
    "where": [
-    "src/learn/learn.ts:497"
+    "src/learn/learn.ts:499"
    ]
   },
   {
@@ -53664,15 +54659,15 @@
    "en": "Which museum is it in?",
    "es": "¿En qué museo está?",
    "where": [
-    "src/learn/learn.ts:502",
-    "src/learn/learn.ts:1463"
+    "src/learn/learn.ts:504",
+    "src/learn/learn.ts:1475"
    ]
   },
   {
    "en": "Which nation topped the medal table?",
    "es": "¿Qué país encabezó el medallero?",
    "where": [
-    "src/learn/learn.ts:1910"
+    "src/learn/learn.ts:1922"
    ]
   },
   {
@@ -53686,21 +54681,21 @@
    "en": "Which ocean zone?",
    "es": "¿Qué zona del océano?",
    "where": [
-    "src/learn/learn.ts:510"
+    "src/learn/learn.ts:512"
    ]
   },
   {
    "en": "Which of these animals lives here, in the wild?",
    "es": "¿Cuál de estos animales vive aquí, en libertad?",
    "where": [
-    "src/learn/learn.ts:2088"
+    "src/learn/learn.ts:2100"
    ]
   },
   {
    "en": "Which of these companies is the oldest?",
    "es": "¿Cuál de estas empresas es la más antigua?",
    "where": [
-    "src/learn/learn.ts:1582"
+    "src/learn/learn.ts:1594"
    ]
   },
   {
@@ -53721,22 +54716,22 @@
    "en": "Which period?",
    "es": "¿Qué periodo?",
    "where": [
-    "src/learn/learn.ts:475"
+    "src/learn/learn.ts:477"
    ]
   },
   {
    "en": "Which pet breed is this?",
    "es": "¿Qué raza de mascota es esta?",
    "where": [
-    "src/learn/learn.ts:489",
-    "src/learn/learn.ts:1939"
+    "src/learn/learn.ts:491",
+    "src/learn/learn.ts:1951"
    ]
   },
   {
    "en": "Which piece are you hearing?",
    "es": "¿Qué obra estás oyendo?",
    "where": [
-    "src/learn/learn.ts:1924"
+    "src/learn/learn.ts:1936"
    ]
   },
   {
@@ -53757,14 +54752,14 @@
    "en": "Which script is this?",
    "es": "¿Qué escritura es esta?",
    "where": [
-    "src/learn/learn.ts:1923"
+    "src/learn/learn.ts:1935"
    ]
   },
   {
    "en": "Which script?",
    "es": "¿Qué escritura?",
    "where": [
-    "src/learn/learn.ts:496"
+    "src/learn/learn.ts:498"
    ]
   },
   {
@@ -53778,21 +54773,21 @@
    "en": "Which sport did they play or shape?",
    "es": "¿Qué deporte jugó o ayudó a formar?",
    "where": [
-    "src/learn/learn.ts:1929"
+    "src/learn/learn.ts:1941"
    ]
   },
   {
    "en": "Which sport does it belong to?",
    "es": "¿De qué deporte es?",
    "where": [
-    "src/learn/learn.ts:1929"
+    "src/learn/learn.ts:1941"
    ]
   },
   {
    "en": "Which sport?",
    "es": "¿Qué deporte?",
    "where": [
-    "src/learn/learn.ts:477"
+    "src/learn/learn.ts:479"
    ]
   },
   {
@@ -53806,15 +54801,29 @@
    "en": "Which style of music is this?",
    "es": "¿Qué estilo de música es este?",
    "where": [
-    "src/learn/learn.ts:1924"
+    "src/learn/learn.ts:1936"
+   ]
+  },
+  {
+   "en": "Which volcano it was",
+   "es": "Qué volcán fue",
+   "where": [
+    "src/city3d/quiz.ts:83"
    ]
   },
   {
    "en": "Which world is this?",
    "es": "¿Qué mundo es este?",
    "where": [
-    "src/learn/learn.ts:516",
-    "src/learn/learn.ts:1117"
+    "src/learn/learn.ts:519",
+    "src/learn/learn.ts:1129"
+   ]
+  },
+  {
+   "en": "Whispering people’s names to his master",
+   "es": "Susurrarle a su amo los nombres de la gente",
+   "where": [
+    "src/city3d/quiz.ts:65"
    ]
   },
   {
@@ -53850,17 +54859,24 @@
    "en": "Who gave us this?",
    "es": "¿Quién nos dio esto?",
    "where": [
-    "src/learn/learn.ts:511",
-    "src/learn/learn.ts:2091",
+    "src/learn/learn.ts:513",
+    "src/learn/learn.ts:2103",
     "src/legacy/legacy.ts:316"
+   ]
+  },
+  {
+   "en": "Who had the fine tomb of Naevoleia Tyche built?",
+   "es": "¿Quién mandó construir la hermosa tumba de Nevoleya Tyche?",
+   "where": [
+    "src/city3d/quiz.ts:31"
    ]
   },
   {
    "en": "Who invented it?",
    "es": "¿Quién lo inventó?",
    "where": [
-    "src/learn/learn.ts:512",
-    "src/learn/learn.ts:1928"
+    "src/learn/learn.ts:515",
+    "src/learn/learn.ts:1940"
    ]
   },
   {
@@ -53874,14 +54890,14 @@
    "en": "Who landed here, on {0}?",
    "es": "¿Quién aterrizó aquí, en {0}?",
    "where": [
-    "src/learn/learn.ts:1118"
+    "src/learn/learn.ts:1130"
    ]
   },
   {
    "en": "Who landed here?",
    "es": "¿Quién aterrizó aquí?",
    "where": [
-    "src/learn/learn.ts:517"
+    "src/learn/learn.ts:520"
    ]
   },
   {
@@ -53895,14 +54911,14 @@
    "en": "Who lives here?",
    "es": "¿Quién vive aquí?",
    "where": [
-    "src/learn/learn.ts:504"
+    "src/learn/learn.ts:506"
    ]
   },
   {
    "en": "Who made it?",
    "es": "¿Quién lo hizo?",
    "where": [
-    "src/learn/learn.ts:500",
+    "src/learn/learn.ts:502",
     "src/master/packs.ts:78"
    ]
   },
@@ -53910,7 +54926,7 @@
    "en": "Who made this?",
    "es": "¿Quién hizo esta obra?",
    "where": [
-    "src/learn/learn.ts:1926"
+    "src/learn/learn.ts:1938"
    ]
   },
   {
@@ -53960,8 +54976,15 @@
    "en": "Who owns it?",
    "es": "¿De quién es?",
    "where": [
-    "src/learn/learn.ts:515",
-    "src/learn/learn.ts:1591"
+    "src/learn/learn.ts:518",
+    "src/learn/learn.ts:1603"
+   ]
+  },
+  {
+   "en": "Who paid for the new Temple of Isis, as its inscription says?",
+   "es": "¿Quién pagó el nuevo templo de Isis, según su inscripción?",
+   "where": [
+    "src/city3d/quiz.ts:61"
    ]
   },
   {
@@ -53979,10 +55002,24 @@
    ]
   },
   {
+   "en": "Who turned the millstones in the bakeries?",
+   "es": "¿Quién hacía girar las piedras de moler en las panaderías?",
+   "where": [
+    "src/city3d/quiz.ts:46"
+   ]
+  },
+  {
    "en": "Who uses it today",
    "es": "Quién lo usa hoy",
    "where": [
     "src/legacy/legacy.ts:401"
+   ]
+  },
+  {
+   "en": "Who was allowed to wear the toga?",
+   "es": "¿Quién podía llevar la toga?",
+   "where": [
+    "src/city3d/quiz.ts:67"
    ]
   },
   {
@@ -53996,14 +55033,14 @@
    "en": "Who won this World Cup?",
    "es": "¿Quién ganó este Mundial?",
    "where": [
-    "src/learn/learn.ts:1910"
+    "src/learn/learn.ts:1922"
    ]
   },
   {
    "en": "Who won?",
    "es": "¿Quién ganó?",
    "where": [
-    "src/learn/learn.ts:476"
+    "src/learn/learn.ts:478"
    ]
   },
   {
@@ -54011,6 +55048,20 @@
    "es": "Quién lo escribió",
    "where": [
     "src/religions/page.ts:88"
+   ]
+  },
+  {
+   "en": "Whoever could pay for it",
+   "es": "Quien pudiera pagarla",
+   "where": [
+    "src/city3d/quiz.ts:68"
+   ]
+  },
+  {
+   "en": "Whoever ran for office had his toga whitened with chalk. Candidatus means “one in white”.",
+   "es": "Quien se presentaba a un cargo hacía blanquear su toga con tiza. Candidatus significa «vestido de blanco».",
+   "where": [
+    "src/city3d/quiz.ts:21"
    ]
   },
   {
@@ -54076,6 +55127,20 @@
    "es": "¿Por qué hay estaciones? Paso a paso",
    "where": [
     "src/seasons/panel.ts:230"
+   ]
+  },
+  {
+   "en": "Why did Pompeii have so many bars with hot food?",
+   "es": "¿Por qué había en Pompeya tantas tabernas con comida caliente?",
+   "where": [
+    "src/city3d/quiz.ts:76"
+   ]
+  },
+  {
+   "en": "Why do the tombs stand along the roads outside the gates?",
+   "es": "¿Por qué las tumbas están junto a los caminos, fuera de las puertas?",
+   "where": [
+    "src/city3d/quiz.ts:34"
    ]
   },
   {
@@ -54180,7 +55245,7 @@
    "en": "Wild world",
    "es": "Mundo salvaje",
    "where": [
-    "src/learn/learn.ts:2815"
+    "src/learn/learn.ts:2832"
    ]
   },
   {
@@ -54290,6 +55355,13 @@
    ]
   },
   {
+   "en": "Wipe your feet",
+   "es": "Límpiate los pies",
+   "where": [
+    "src/city3d/quiz.ts:50"
+   ]
+  },
+  {
    "en": "With Alaska’s seas emptied by whalers, Sheldon Jackson shipped 171 reindeer from Siberia, with Chukchi herders. Sámi herders from Norway came later to teach the Iñupiat.",
    "es": "Con los mares de Alaska vaciados por los balleneros, Sheldon Jackson trajo 171 renos de Siberia, con pastores chukchis. Después llegaron pastores sami de Noruega para enseñar a los iñupiat.",
    "where": [
@@ -54332,10 +55404,31 @@
    ]
   },
   {
+   "en": "With hot air under the floor",
+   "es": "Con aire caliente bajo el suelo",
+   "where": [
+    "src/city3d/quiz.ts:74"
+   ]
+  },
+  {
+   "en": "With hot springs",
+   "es": "Con aguas termales",
+   "where": [
+    "src/city3d/quiz.ts:74"
+   ]
+  },
+  {
    "en": "With no tilt, the day here would be 12 hours long all year, and the noon Sun would stand at the same height every day: no seasons at all.",
    "es": "Sin inclinación, aquí el día duraría 12 horas todo el año y el sol del mediodía estaría siempre a la misma altura: no habría estaciones.",
    "where": [
     "src/seasons/panel.ts:343"
+   ]
+  },
+  {
+   "en": "With red-hot stones",
+   "es": "Con piedras al rojo vivo",
+   "where": [
+    "src/city3d/quiz.ts:74"
    ]
   },
   {
@@ -54364,6 +55457,13 @@
    "es": "Con el diagonal la imagen está reflejada: las cartas se pueden voltear para coincidir.",
    "where": [
     "src/sky/scope-views.ts:317"
+   ]
+  },
+  {
+   "en": "With the heat of Vesuvius",
+   "es": "Con el calor del Vesubio",
+   "where": [
+    "src/city3d/quiz.ts:74"
    ]
   },
   {
@@ -54538,7 +55638,7 @@
    "en": "Work is over: the baths fill, and children play",
    "es": "Termina el trabajo: se llenan las termas y juegan los niños",
    "where": [
-    "src/city3d/viewer.ts:812"
+    "src/city3d/viewer.ts:847"
    ]
   },
   {
@@ -54546,6 +55646,13 @@
    "es": "Las obras del monumento se pararon 23 años, con la guerra de Secesión de por medio; aún se ve dónde cambia el color del mármol.",
    "where": [
     "src/learn/tours.ts:376"
+   ]
+  },
+  {
+   "en": "Worked out from buildings of the same kind that are better preserved.",
+   "es": "Deducido de edificios del mismo tipo mejor conservados.",
+   "where": [
+    "src/city3d/sure.ts:9"
    ]
   },
   {
@@ -54573,7 +55680,7 @@
    "en": "World",
    "es": "Mundo",
    "where": [
-    "src/learn/learn.ts:531",
+    "src/learn/learn.ts:534",
     "src/master/master.ts:73",
     "src/play/hop.ts:32",
     "src/then/population.ts:37"
@@ -54590,7 +55697,7 @@
    "en": "World Cup champions, and the countries that topped each Olympics’ medal table.",
    "es": "Los campeones del Mundial y los países que encabezaron el medallero de cada Olimpiada.",
    "where": [
-    "src/learn/learn.ts:476"
+    "src/learn/learn.ts:478"
    ]
   },
   {
@@ -54730,7 +55837,7 @@
    "es": "Escritura y lenguas",
    "where": [
     "src/app/i18n.ts:247",
-    "src/learn/learn.ts:2815",
+    "src/learn/learn.ts:2832",
     "src/modes/stories.ts:210"
    ]
   },
@@ -54948,14 +56055,14 @@
    "en": "You tapped {0}, {1} km away.",
    "es": "Tocaste {0}, a {1} km.",
    "where": [
-    "src/learn/learn.ts:2280"
+    "src/learn/learn.ts:2297"
    ]
   },
   {
    "en": "You tapped {0}. {1} is in yellow, {2} km away.",
    "es": "Tocaste {0}. {1} está en amarillo, a {2} km.",
    "where": [
-    "src/learn/learn.ts:891"
+    "src/learn/learn.ts:903"
    ]
   },
   {
@@ -55115,9 +56222,9 @@
    "en": "Your progress",
    "es": "Tu progreso",
    "where": [
-    "src/learn/learn.ts:367",
-    "src/learn/learn.ts:580",
-    "src/learn/learn.ts:604",
+    "src/learn/learn.ts:369",
+    "src/learn/learn.ts:583",
+    "src/learn/learn.ts:607",
     "src/master/master.ts:1290",
     "src/sky/scope-views.ts:365"
    ]
@@ -55133,7 +56240,7 @@
    "en": "Your review · Master the world",
    "es": "Tu repaso · Domina el mundo",
    "where": [
-    "src/learn/learn.ts:2071"
+    "src/learn/learn.ts:2083"
    ]
   },
   {
@@ -55417,8 +56524,8 @@
    "es": "Terminar",
    "where": [
     "src/addons/player.ts:432",
-    "src/learn/learn.ts:2323",
-    "src/learn/learn.ts:2339",
+    "src/learn/learn.ts:2340",
+    "src/learn/learn.ts:2356",
     "src/seasons/panel.ts:237"
    ]
   },
@@ -55595,7 +56702,7 @@
    "en": "a new one tomorrow",
    "es": "mañana hay otro",
    "where": [
-    "src/learn/learn.ts:575"
+    "src/learn/learn.ts:578"
    ]
   },
   {
@@ -56119,7 +57226,7 @@
    "en": "atomic number",
    "es": "número atómico",
    "where": [
-    "src/learn/learn.ts:1203"
+    "src/learn/learn.ts:1215"
    ]
   },
   {
@@ -56179,7 +57286,7 @@
    "en": "based in {0}",
    "es": "con sede en {0}",
    "where": [
-    "src/learn/learn.ts:1564"
+    "src/learn/learn.ts:1576"
    ]
   },
   {
@@ -56477,7 +57584,7 @@
    "es": "países",
    "where": [
     "src/compare/compare.ts:40",
-    "src/learn/learn.ts:2646",
+    "src/learn/learn.ts:2663",
     "src/master/master.ts:257"
    ]
   },
@@ -56795,8 +57902,8 @@
    "en": "founded in {0}",
    "es": "fundada en {0}",
    "where": [
-    "src/learn/learn.ts:1564",
-    "src/learn/learn.ts:1573"
+    "src/learn/learn.ts:1576",
+    "src/learn/learn.ts:1585"
    ]
   },
   {
@@ -56812,7 +57919,7 @@
    "en": "Correct! All four in order.",
    "es": "¡Correcto! Las cuatro en orden.",
    "where": [
-    "src/learn/learn.ts:1753"
+    "src/learn/learn.ts:1765"
    ]
   },
   {
@@ -57047,7 +58154,7 @@
    "en": "it grows wild in the green squares",
    "es": "crece silvestre en los cuadros verdes",
    "where": [
-    "src/learn/learn.ts:1991"
+    "src/learn/learn.ts:2003"
    ]
   },
   {
@@ -57075,7 +58182,7 @@
    "en": "it lives in the orange squares",
    "es": "vive en los cuadros naranjas",
    "where": [
-    "src/learn/learn.ts:1996"
+    "src/learn/learn.ts:2008"
    ]
   },
   {
@@ -57735,11 +58842,11 @@
    "en": "no answer",
    "es": "sin respuesta",
    "where": [
-    "src/learn/learn.ts:887",
-    "src/learn/learn.ts:1153",
-    "src/learn/learn.ts:1234",
-    "src/learn/learn.ts:1985",
-    "src/learn/learn.ts:2273"
+    "src/learn/learn.ts:899",
+    "src/learn/learn.ts:1165",
+    "src/learn/learn.ts:1246",
+    "src/learn/learn.ts:1997",
+    "src/learn/learn.ts:2290"
    ]
   },
   {
@@ -57896,7 +59003,7 @@
    "en": "on the list since {0}",
    "es": "en la lista desde {0}",
    "where": [
-    "src/learn/learn.ts:2218"
+    "src/learn/learn.ts:2235"
    ]
   },
   {
@@ -58160,11 +59267,11 @@
    "en": "right",
    "es": "correcto",
    "where": [
-    "src/learn/learn.ts:921",
-    "src/learn/learn.ts:1157",
-    "src/learn/learn.ts:1238",
-    "src/learn/learn.ts:2388",
-    "src/learn/learn.ts:2501"
+    "src/learn/learn.ts:933",
+    "src/learn/learn.ts:1169",
+    "src/learn/learn.ts:1250",
+    "src/learn/learn.ts:2405",
+    "src/learn/learn.ts:2518"
    ]
   },
   {
@@ -58251,7 +59358,7 @@
    "en": "since {0} million years ago",
    "es": "desde hace {0} millones de años",
    "where": [
-    "src/learn/learn.ts:1892"
+    "src/learn/learn.ts:1904"
    ]
   },
   {
@@ -58348,8 +59455,8 @@
    "es": "paradas",
    "where": [
     "src/addons/learn.ts:85",
-    "src/learn/learn.ts:2822",
-    "src/learn/learn.ts:2832"
+    "src/learn/learn.ts:2839",
+    "src/learn/learn.ts:2849"
    ]
   },
   {
@@ -58655,7 +59762,7 @@
    "es": "Reproducir",
    "where": [
     "src/addons/player.ts:590",
-    "src/learn/learn.ts:2943",
+    "src/learn/learn.ts:2960",
     "src/religions/panel.ts:136",
     "src/space/around.ts:1263",
     "src/ui/legend.ts:145"
@@ -58909,11 +60016,11 @@
    "en": "wrong",
    "es": "incorrecto",
    "where": [
-    "src/learn/learn.ts:921",
-    "src/learn/learn.ts:1157",
-    "src/learn/learn.ts:1238",
-    "src/learn/learn.ts:2388",
-    "src/learn/learn.ts:2501"
+    "src/learn/learn.ts:933",
+    "src/learn/learn.ts:1169",
+    "src/learn/learn.ts:1250",
+    "src/learn/learn.ts:2405",
+    "src/learn/learn.ts:2518"
    ]
   },
   {
@@ -58942,19 +60049,19 @@
    "en": "you said {0}",
    "es": "dijiste {0}",
    "where": [
-    "src/learn/learn.ts:1153",
-    "src/learn/learn.ts:1234",
-    "src/learn/learn.ts:2365",
-    "src/learn/learn.ts:2372",
-    "src/learn/learn.ts:2500"
+    "src/learn/learn.ts:1165",
+    "src/learn/learn.ts:1246",
+    "src/learn/learn.ts:2382",
+    "src/learn/learn.ts:2389",
+    "src/learn/learn.ts:2517"
    ]
   },
   {
    "en": "you: {0}",
    "es": "tú: {0}",
    "where": [
-    "src/learn/learn.ts:1730",
-    "src/learn/learn.ts:2434"
+    "src/learn/learn.ts:1742",
+    "src/learn/learn.ts:2451"
    ]
   },
   {
@@ -59050,7 +60157,7 @@
    "en": "{0, plural, one {# day} other {# days}} in a row",
    "es": "{0, plural, one {# día seguido} other {# días seguidos}}",
    "where": [
-    "src/learn/learn.ts:221",
+    "src/learn/learn.ts:223",
     "src/master/master.ts:1149",
     "src/master/master.ts:1358",
     "src/master/master.ts:1401",
@@ -59141,7 +60248,7 @@
    "where": [
     "src/addons/learn.ts:74",
     "src/addons/panel.ts:19",
-    "src/learn/learn.ts:562"
+    "src/learn/learn.ts:565"
    ]
   },
   {
@@ -59179,7 +60286,7 @@
    "where": [
     "src/addons/learn.ts:89",
     "src/addons/panel.ts:20",
-    "src/learn/learn.ts:2838"
+    "src/learn/learn.ts:2855"
    ]
   },
   {
@@ -59456,7 +60563,7 @@
    "en": "{0} belongs to {1}.",
    "es": "{0} pertenece a {1}.",
    "where": [
-    "src/learn/learn.ts:1593"
+    "src/learn/learn.ts:1605"
    ]
   },
   {
@@ -59464,7 +60571,7 @@
    "es": "{0} bajo el nivel del mar",
    "where": [
     "src/layers/packs/geology.ts:115",
-    "src/learn/learn.ts:1642"
+    "src/learn/learn.ts:1654"
    ]
   },
   {
@@ -59931,10 +61038,10 @@
    "en": "{0} in 3D",
    "es": "{0} en 3D",
    "where": [
-    "src/city3d/cities.ts:113",
-    "src/city3d/cities.ts:116",
-    "src/city3d/cities.ts:124",
-    "src/city3d/viewer.ts:363"
+    "src/city3d/cities.ts:114",
+    "src/city3d/cities.ts:117",
+    "src/city3d/cities.ts:125",
+    "src/city3d/viewer.ts:379"
    ]
   },
   {
@@ -60007,7 +61114,7 @@
    "en": "{0} is in yellow.",
    "es": "{0} está en amarillo.",
    "where": [
-    "src/learn/learn.ts:888"
+    "src/learn/learn.ts:900"
    ]
   },
   {
@@ -60063,7 +61170,7 @@
    "en": "{0} km",
    "es": "{0} km",
    "where": [
-    "src/learn/learn.ts:419",
+    "src/learn/learn.ts:421",
     "src/sky/neo-words.ts:28",
     "src/sky/neo-words.ts:40",
     "src/sky/sky.ts:771",
@@ -60092,28 +61199,28 @@
     "src/addons/player.ts:396",
     "src/addons/player.ts:443",
     "src/deeptime/deeptime.ts:676",
-    "src/learn/learn.ts:1985"
+    "src/learn/learn.ts:1997"
    ]
   },
   {
    "en": "{0} km away. ",
    "es": "A {0} km. ",
    "where": [
-    "src/learn/learn.ts:1988"
+    "src/learn/learn.ts:2000"
    ]
   },
   {
    "en": "{0} km from where it grows. ",
    "es": "A {0} km de donde crece. ",
    "where": [
-    "src/learn/learn.ts:1990"
+    "src/learn/learn.ts:2002"
    ]
   },
   {
    "en": "{0} km from where it lives. ",
    "es": "A {0} km de donde vive. ",
    "where": [
-    "src/learn/learn.ts:1995"
+    "src/learn/learn.ts:2007"
    ]
   },
   {
@@ -60163,7 +61270,7 @@
    "en": "{0} lives here: its range is in orange.",
    "es": "{0} vive aquí: su área está en naranja.",
    "where": [
-    "src/learn/learn.ts:2243"
+    "src/learn/learn.ts:2260"
    ]
   },
   {
@@ -60485,8 +61592,8 @@
    "en": "{0} of {1} in the right place.",
    "es": "{0} de {1} en su lugar.",
    "where": [
-    "src/learn/learn.ts:1753",
-    "src/learn/learn.ts:2475"
+    "src/learn/learn.ts:1765",
+    "src/learn/learn.ts:2492"
    ]
   },
   {
@@ -60652,7 +61759,7 @@
    "en": "{0} puzzles today: {1}…",
    "es": "{0} retos hoy: {1}…",
    "where": [
-    "src/features.ts:223"
+    "src/features.ts:225"
    ]
   },
   {
@@ -60864,7 +61971,7 @@
    "en": "{0} to review",
    "es": "{0} por repasar",
    "where": [
-    "src/features.ts:159"
+    "src/features.ts:161"
    ]
   },
   {
@@ -60892,7 +61999,7 @@
    "en": "{0} today",
    "es": "{0} hoy",
    "where": [
-    "src/city3d/viewer.ts:888",
+    "src/city3d/viewer.ts:924",
     "src/religions/panel.ts:410"
    ]
   },
@@ -61058,14 +62165,14 @@
    "en": "{0} · Roman hour {1} of 12",
    "es": "{0} · hora romana {1} de 12",
    "where": [
-    "src/city3d/viewer.ts:777"
+    "src/city3d/viewer.ts:812"
    ]
   },
   {
    "en": "{0} · after sunset",
    "es": "{0} · después de la puesta del sol",
    "where": [
-    "src/city3d/viewer.ts:778"
+    "src/city3d/viewer.ts:813"
    ]
   },
   {
@@ -61079,7 +62186,7 @@
    "en": "{0} · before sunrise",
    "es": "{0} · antes de la salida del sol",
    "where": [
-    "src/city3d/viewer.ts:778"
+    "src/city3d/viewer.ts:813"
    ]
   },
   {
@@ -61178,14 +62285,14 @@
    "en": "{0}, {1}",
    "es": "{0}, {1}",
    "where": [
-    "src/city3d/viewer.ts:781"
+    "src/city3d/viewer.ts:816"
    ]
   },
   {
    "en": "{0}, {1} and today",
    "es": "{0}, {1} y hoy",
    "where": [
-    "src/city3d/viewer.ts:888"
+    "src/city3d/viewer.ts:924"
    ]
   },
   {
@@ -61206,15 +62313,16 @@
    "en": "{0}:",
    "es": "{0}:",
    "where": [
-    "src/city3d/viewer.ts:1724",
-    "src/city3d/viewer.ts:1725"
+    "src/city3d/viewer.ts:1787",
+    "src/city3d/viewer.ts:1788",
+    "src/city3d/viewer.ts:1791"
    ]
   },
   {
    "en": "{0}: a language of the {1} family{2, select, none {} other {, like {2}}}.",
    "es": "{0}: una lengua de la familia {1}{2, select, none {} other {, como {2}}}.",
    "where": [
-    "src/learn/learn.ts:2730"
+    "src/learn/learn.ts:2747"
    ]
   },
   {
@@ -61257,7 +62365,7 @@
    "en": "{0}: most often about {1} down, from {2} to {3}. {4}",
    "es": "{0}: casi siempre a unos {1}, de {2} a {3}. {4}",
    "where": [
-    "src/learn/learn.ts:1676"
+    "src/learn/learn.ts:1688"
    ]
   },
   {
@@ -61449,7 +62557,7 @@
    "en": "{0}–{1} million years ago",
    "es": "hace {0}–{1} millones de años",
    "where": [
-    "src/learn/learn.ts:1892"
+    "src/learn/learn.ts:1904"
    ]
   },
   {

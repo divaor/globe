@@ -260,7 +260,7 @@ export class Day {
       for (const c of plan.company ?? []) {
         const [a, b] = c.stops.map((id) => s.stays.findIndex((t) => t.stop === id));
         if (a < 0 || b < a) continue;
-        const own = this.nearby(door.p), w: Soul = { id: this.souls.length, kind: c.kind, role: c.role as Role, status: c.status, speed: plan.speed, aside: -c.off[0] * 0.13, cross: 0.5, stays: [{ ...own, do: 'in', from: 0, till: 0 }], with: s };
+        const own = (c.from && this.door(c.from)) || this.nearby(door.p), w: Soul = { id: this.souls.length, kind: c.kind, role: c.role as Role, status: c.status, speed: plan.speed, aside: -c.off[0] * 0.13, cross: 0.5, stays: [{ ...own, do: 'in', from: 0, till: 0 }], with: s };
         this.souls.push(w);
         // A step behind, round them where they stop, turned to them.
         const lag = -c.off[1] / plan.speed / 3600;

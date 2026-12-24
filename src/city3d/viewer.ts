@@ -13,9 +13,11 @@ import { dataUrl } from '../data/store';
 import type { App } from '../app/app';
 import { WebGPURenderer } from 'three/webgpu';
 import { cityNodeMaterial, setSure, SURE_COLOURS } from './materials';
+import { evidence, sureClasses } from './sure';
 import { Scans } from './scans';
 import { SunDay } from './sun';
 import { AIR_GLOW, PhotoLight, useAgX } from './look';
+import { Ahead, aside, type Way } from './ahead';
 import { Shade, TierWatch, tierChoice, type Tier, depthBias } from './shade';
 import { fastRays, warmRays } from './rays';
 import { Plants } from './plants';
@@ -113,7 +115,11 @@ const OUTSIDE_MATS = new Set(['roof', 'plaster-out', 'ruin', 'ruinfloor', 'meado
 /** The kinds of the town's landmarks, drawn in simple forms (v0.83.0). */
 const LANDMARK_KINDS = new Set(['forum', 'temple', 'basilica', 'theatre', 'amphitheatre', 'baths', 'palaestra', 'public', 'water', 'arch', 'quadriporticus', 'palaestra-large', 'gate', 'tower']);
 const GROUND_MATS = new Set(['paving', 'basalt', 'sidewalk', 'stone', 'floor', 'ruinfloor', 'garden', 'marble', 'kerb', 'meadow', 'sand', 'slabs', 'mosaic']);
-export const t5 = (t: T5 | undefined) => (t ? t[lang() as Lang5] ?? t.en : '');
+export const t5 = (t: T5 | undefined) => {
+  const l = lang() as Lang5, s = t ? t[l] ?? t.en : '';
+  // (French keeps its semicolons, question marks and quotes on the line of the word they follow.)
+  return l === 'fr' ? s.replace(/ ([;:?!»])/g, '\u00a0$1').replace(/« /g, '«\u00a0') : s;
+};
 const EYE = 1.6;
 /** When the ruins close to visitors on a date. */
 export const closesAt = (date: DateId) => (date === 'october' || date === 'january' ? 17 : 19);
@@ -202,6 +208,8 @@ export class City3DView {
     outside: 0,
     /** The scanned surfaces' pictures in use: 512 or 1024 px, 0 none. */
     scans: 0,
+    /** Whether today's ruins and Compare are made ready (ahead.ts): null before that is begun. */
+    ready: null as boolean | null,
   };
   plan: Plan | null = null;
   town: Town | null = null;
@@ -220,6 +228,9 @@ export class City3DView {
   private hintEl: HTMLElement;
   private splitEl: HTMLElement;
   private legendEl: HTMLElement;
+  private sureKeys: HTMLElement[]; private sureSays: HTMLElement;
+  /** The one of the four colours shown alone (-1: all of them). */
+  private sureOnly = -1;
   private titleEl!: HTMLElement;
   private renderer: WebGPURenderer | null = null;
   /** The photoreal look's tier (shade.ts): the full one adds shadows over the whole view and contact shadows. Chosen
@@ -234,7 +245,7 @@ export class City3DView {
   /** Compare's second half is drawn through a copy of the camera: three draws a shadow at most once a frame for each
    * camera, and each half needs its own time's. */
   private readonly camera2 = new THREE.PerspectiveCamera();
-  /** The time whose shadows the shadow maps hold (one set serves both): a view of the other has them drawn again. */
+  /** The time whose shadows the shadow maps hold (one set serves both; 0: neither's): a view of the other has them drawn again. */
   private shadowsOf = THEN;
   private controls: MapControls | null = null;
   private sunLight = new THREE.DirectionalLight(0xffffff, 2.4);
@@ -318,9 +329,14 @@ export class City3DView {
     this.doingEl = h('span', { class: 'c3d-doing muted small' });
     this.sunIconEl = h('span', { 'aria-hidden': 'true' }, '☀️');
     this.hintEl = h('div', { class: 'muted small c3d-hint' });
-    this.legendEl = h('div', { class: 'c3d-legend', hidden: true },
-      ...[L('Survives today', 'Se conserva hoy'), L('Excavated and recorded', 'Excavado y documentado'), L('Like other buildings of the time', 'Como otros edificios de la época'), L('Imagined', 'Imaginado')]
-        .map((t, i) => h('span', { class: 'c3d-key' }, h('i', { style: { background: SURE_COLOURS[i] } }), t)));
+    // The four colours: each can be shown alone, and says what it means.
+    this.sureKeys = sureClasses().map(([name], i) => {
+      const b = h('button', { type: 'button', class: 'c3d-key', 'aria-pressed': 'false' }, h('i', { style: { background: SURE_COLOURS[i] } }), name);
+      b.addEventListener('click', () => this.onlySure(this.sureOnly === i ? -1 : i));
+      return b;
+    });
+    this.sureSays = h('div', { class: 'muted small c3d-key-says' });
+    this.legendEl = h('div', { class: 'c3d-legend', hidden: true }, ...this.sureKeys, this.sureSays);
     const thenLabel = h('span', { class: 'c3d-side c3d-side-l' }, def.then());
     const nowLabel = h('span', { class: 'c3d-side c3d-side-r' }, L('Today', 'Hoy'));
     this.splitEl = h('div', { class: 'c3d-split', hidden: true, role: 'slider', 'aria-label': L('Move the line between AD 79 and today', 'Mueve la línea entre el 79 d. C. y hoy'), tabindex: '0' },
@@ -350,7 +366,7 @@ export class City3DView {
       if (soul) { this.followPerson(soul); this.following?.begin(); }
     });
     this.tourEl = h('select', { class: 'c3d-goto', hidden: true, 'aria-label': L('Guided tours', 'Visitas guiadas') }) as HTMLSelectElement;
-    this.tourEl.addEventListener('change', () => { const id = this.tourEl.value; this.tourEl.value = ''; this.startTour(id); });
+    this.tourEl.addEventListener('change', () => { const id = this.tourEl.value; this.tourEl.value = ''; if (id === 'quiz') { const go = this.quiz; this.close(); go?.(); } else this.startTour(id); });
     this.outEl = h('button', { type: 'button', class: 'c3d-out', hidden: true }, icon(DoorOpen, 16), L('Back to the street', 'Volver a la calle')) as HTMLButtonElement;
     this.outEl.addEventListener('click', () => this.walkOut());
     const time = h('input', { type: 'range', class: 'c3d-slider', min: String(FIRST_HOUR), max: String(LAST_HOUR), step: '0.05', value: String(this.info.hour), 'aria-label': L('Time of day', 'Hora del día') }) as HTMLInputElement;
@@ -359,7 +375,7 @@ export class City3DView {
     this.dateEl = h('select', { class: 'c3d-goto c3d-date', hidden: true, 'aria-label': L('Day of the year', 'Día del año') }, ...DATES.map((d) => h('option', { value: d.id }, this.dateName(d.id)))) as HTMLSelectElement;
     this.dateEl.value = this.info.date;
     this.dateEl.addEventListener('change', () => this.setDate(this.dateEl.value as DateId));
-    const sure = toggle(false, (v) => { this.info.sure = v; setSure(v); this.legendEl.hidden = !v; }, L('How sure are we?', '¿Qué tan seguros estamos?'));
+    const sure = toggle(false, (v) => { this.info.sure = v; this.legendEl.hidden = !v; this.onlySure(-1); }, L('How sure are we?', '¿Qué tan seguros estamos?'));
     this.el = h('div', { class: 'c3d', role: 'dialog', 'aria-label': L('{0} in 3D', '{0} en 3D', def.name()) }, this.canvas, this.labelsEl, this.splitEl,
       h('div', { class: 'c3d-head glass' },
         h('div', { class: 'c3d-title' }, (this.titleEl = h('strong', null, `🏛️ ${def.name()}, ${def.then()}`)), h('span', { class: 'c3d-pre' }, L('Preview', 'Avance')), h('span', { class: 'c3d-area muted small' }, def.area())),
@@ -374,6 +390,9 @@ export class City3DView {
     if (fpsShown()) this.el.append((this.fpsEl = h('div', { class: 'c3d-fps', 'aria-hidden': 'true' })));
     document.documentElement.classList.add('t3d-open', 'c3d-open');
     this.app.root.append(this.el);
+    const foot = this.el.querySelector<HTMLElement>('.c3d-foot')!, tall = new ResizeObserver(() => this.el.style.setProperty('--c3d-foot', `${foot.offsetHeight}px`));
+    tall.observe(foot);
+    this.cleanup.push(() => tall.disconnect());
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') { if (!this.cardEl.hidden) this.hideCard(); else if (this.following) this.unfollow(); else if (this.touring) this.endTour(); else this.close(); return; }
       if ((e.target as HTMLElement)?.closest?.('input,textarea,select')) return;
@@ -545,6 +564,22 @@ export class City3DView {
     // Then, on computers, the scans at twice the size: a phone's screen would not show the difference.
     if (!small && !matchMedia('(pointer: coarse)').matches && !this.closed) await this.scans.load(1024, 8);
     this.info.scans = this.scans.size;
+    // And then what today's ruins and Compare need, so that the picture doesn't stand still when they are asked for.
+    await this.growing;
+    if (this.closed) return;
+    aside(renderer, () => { if (!this.ahead) this.shadowsOf = 0; });
+    this.readyAhead();
+  }
+
+  /** The other pictures being made ready, a little each frame (ahead.ts). */
+  private ahead: Ahead | null = null;
+  private readyAhead() {
+    // (First what hasn't been in view yet of the time on the screen: somebody close by, a lamp.)
+    const of = (time: number) => (1 << time) | (1 << (time + PEOPLE)), passes = !!this.shade, ways: Way[] = [{ layers: of(THEN), passes }, { layers: of(NOW), passes }];
+    // Compare is drawn plainly on the full tier too.
+    if (passes) ways.push({ layers: of(NOW), passes: false }, { layers: of(THEN), passes: false });
+    this.ahead = new Ahead(this.renderer!, this.scene, this.camera, ways);
+    this.info.ready = false;
   }
 
   /** From the air the shops' small things, less than a pixel each, are left out, from the shadows too. */
@@ -839,6 +874,7 @@ export class City3DView {
     this.sunLight = sun;
     this.shade = t === 'full' ? new Shade(this.renderer, this.scene, this.camera, sun, this.light!) : null;
     this.shadowAt = { x: NaN, z: NaN, r: NaN };
+    if (this.info.ready !== null) this.readyAhead();
   }
   /** The Sun's shadows over what is in view (v0.83.0): around the point looked at, as wide as the camera is far (from
    * 80 metres across, close up, to the whole town), drawn again when that changes, the Sun moves or people are near. */
@@ -1375,7 +1411,20 @@ export class City3DView {
     if (!tours.length || !this.walkMap || this.closed) return;
     this.tourEl.replaceChildren(h('option', { value: '' }, L('Tours…', 'Visitas…')), ...tours.map((t) => h('option', { value: t.id }, `${t.icon} ${tourName(t.id)}`)));
     this.tourEl.hidden = false;
+    if (this.quiz) this.tourEl.append(h('option', { value: 'quiz' }, `❓ ${L('A quiz about it', 'Un concurso sobre ella')}`));
     if (this.wanted) this.startTour(this.wanted);
+    if (this.sought) this.see(this.sought);
+  }
+  /** The app's quiz about this city, for the list of tours. */
+  quiz: (() => void) | null = null;
+  private sought = '';
+  /** Goes to a place and stays there, on one's own: a stop of a tour ("town/forum"), or a place that `stands` names. */
+  see(id: string) {
+    if (this.tourEl.hidden) { this.sought = id; return; }
+    this.sought = '';
+    const [tour, stop] = id.split('/'), at = this.def.stands?.[id];
+    const s: TourStop | undefined = stop ? this.def.tours?.find((t) => t.id === tour)?.stops.find((x) => x.id === stop) : at && { id, hour: 10, stand: at };
+    if (s) { this.endTour(); void this.visit(s); }
   }
   startTour(id: string) {
     const plan = this.def.tours?.find((t) => t.id === id);
@@ -1403,9 +1452,9 @@ export class City3DView {
   private dim: { at: THREE.Vector3; ev: number } | null = null;
   /** Whether one is walking to a stop. */
   private strolling = false;
-  /** Takes the camera to a stop of a tour, and the town to its day and hour. */
+  /** Takes the camera to a stop of a tour (or, without one, to a place), and the town to its day and hour. */
   async visit(s: TourStop) {
-    const n = ++this.visits, tour = this.touring!, { stops, id } = tour.plan;
+    const n = ++this.visits, tour = this.touring;
     this.unfollow(); this.hideCard(); this.halt();
     this.info.stop = s.id; this.info.moving = true; this.strolling = false;
     this.press(this.epochSeg, s.epoch === 'now' ? 1 : s.epoch === 'compare' ? 2 : 0);
@@ -1416,16 +1465,16 @@ export class City3DView {
       this.setDate(date);
       // What grows then is made first, so that the camera's way there is smooth.
       await Promise.race([this.growing, new Promise((r) => setTimeout(r, 2500))]);
-      if (this.closed || n !== this.visits || !this.touring) return;
+      if (this.closed || n !== this.visits || this.touring !== tour) return;
     } else if (Math.abs(this.info.hour - s.hour) > 0.02) this.setHour(s.hour);
     this.goTo(s);
-    if (stops[stops.length - 1] === s) this.toured?.(id);
+    if (tour && tour.plan.stops.at(-1) === s) this.toured?.(tour.plan.id);
   }
   /** On foot if it is near, else through the air. */
   private goTo(s: TourStop) {
     const cam = this.camera, turn = new THREE.Euler().setFromQuaternion(cam.quaternion, 'YXZ'), p0 = cam.position.clone(), fov0 = cam.fov, here = this.focus(), foot = this.info.view === 'walk';
     // The panel covers the lower part of the picture: what is looked at stands in the middle of the rest.
-    const below = (fov: number) => this.roomAbove(this.touring!.panel, fov, 0.5);
+    const below = (fov: number) => (this.touring ? this.roomAbove(this.touring.panel, fov, 0.5) : 0);
     const begin = (p1: THREE.Vector3, yaw1: number, pitch1: number, fov1: number, target: THREE.Vector3 | null, on: THREE.Vector3 | null) => {
       const far = Math.hypot(p1.x - p0.x, p1.z - p0.z), d = p0.distanceTo(p1);
       this.glide = { p0, yaw0: turn.y, pitch0: turn.x, fov0, p1, yaw1, pitch1, fov1, target, foot: on, at: 0, rest: 3, dur: still() ? 1 : Math.min(5500, 1900 + d * 5),
@@ -1553,7 +1602,7 @@ export class City3DView {
   private setHint() {
     this.hintEl.textContent = this.info.view === 'walk'
       ? L('Tap the ground to walk there · drag to look around · tap a building to read about it', 'Toca el suelo para caminar hasta allí · arrastra para mirar alrededor · toca un edificio para saber qué era')
-      : L('Drag to move · two fingers or right-drag to turn · pinch or scroll to zoom · tap a building to read about it', 'Arrastra para moverte · dos dedos o arrastre derecho para girar · pellizca o usa la rueda para acercar · toca un edificio para saber qué era');
+      : L('Drag to move · two fingers or right-drag to turn · pinch or scroll to zoom · tap a building to read about it', 'Arrastra para moverte · dos dedos o botón derecho para girar · pellizca o usa la rueda para acercar · toca un edificio para saber qué era');
   }
 
   /** The layers the camera shows: at x (CSS pixels) in Compare, the side x is on. */
@@ -1671,7 +1720,10 @@ export class City3DView {
     }
     // A wall's face: the building is on the far side of it.
     const p: XY = [hit.point.x - n.x * 0.3, -(hit.point.z - n.z * 0.3)];
+    const ext = hit.face && (hit.object as THREE.Mesh).geometry.getAttribute('ext');
+    this.tapped = ext ? Math.min(3, ext.getZ(hit.face!.a)) : null;
     this.showCard(p, epoch, mat);
+    this.tapped = null;
   }
 
   /** The card of someone in the street, with a way to follow them. */
@@ -1712,10 +1764,21 @@ export class City3DView {
     const sureNote = place?.id.startsWith('w') && place.poly
       ? L('Its outline is from the excavations, as OpenStreetMap maps them; the rooms, roofs and upper floors are reconstructed.', 'Su contorno viene de las excavaciones, tal como las recoge OpenStreetMap; las habitaciones, los tejados y los pisos altos están reconstruidos.')
       : L('Where exactly its walls and rooms were is reconstructed from other buildings of the time.', 'Dónde estaban exactamente sus paredes y habitaciones está reconstruido a partir de otros edificios de la época.');
-    this.renderCard({ name, sub: [[own, addr].filter(Boolean).join(' · '), kindName], text, today, note: sureNote }, epoch);
+    this.renderCard({ name, sub: [[own, addr].filter(Boolean).join(' · '), kindName], text, today, note: sureNote, built: true }, epoch);
   }
 
-  private renderCard(c: { name: string; sub: string[]; text: string; today: string; note: string }, epoch: 'then' | 'now' = 'then', more?: HTMLElement) {
+  /** Shows one of the four colours of How sure are we? alone, or all of them (-1), and says what it means. */
+  private onlySure(i: number) {
+    this.sureOnly = i;
+    setSure(this.info.sure, i);
+    this.sureKeys.forEach((b, k) => { b.setAttribute('aria-pressed', String(k === i)); b.classList.toggle('off', i >= 0 && k !== i); });
+    this.sureSays.textContent = i < 0 ? L('Tap a colour to see it alone. Tap a wall to read how we know.', 'Toca un color para verlo solo. Toca un muro para leer cómo lo sabemos.') : sureClasses()[i][1];
+  }
+  /** How sure we are of the surface tapped just now: one of the four. */
+  private tapped: number | null = null;
+
+  private renderCard(c: { name: string; sub: string[]; text: string; today: string; note: string; /** of a building: what was tapped has a colour of its own */ built?: boolean }, epoch: 'then' | 'now' = 'then', more?: HTMLElement) {
+    const sure = c.built && this.tapped !== null ? this.tapped : -1;
     const x = h('button', { type: 'button', class: 'icon-btn c3d-card-x', 'aria-label': L('Close', 'Cerrar') }, icon(X, 18));
     x.addEventListener('click', () => this.hideCard());
     this.cardEl.replaceChildren(
@@ -1723,7 +1786,12 @@ export class City3DView {
       // "AD 79:" and "Today:" (French puts a space before the colon).
       h('p', { class: epoch === 'then' ? 'c3d-now' : '' }, h('strong', null, `${L('{0}:', '{0}:', this.def.then())} `), c.text),
       h('p', { class: epoch === 'now' ? 'c3d-now' : '' }, h('strong', null, `${L('{0}:', '{0}:', L('Today', 'Hoy'))} `), c.today),
-      ...(more ? [h('p', { class: 'c3d-now' }, more)] : []), ...(c.note ? [h('p', { class: 'muted small' }, c.note)] : []));
+      ...(more ? [h('p', { class: 'c3d-now' }, more)] : []));
+    // How we know: at the end, or first of all where that is what is being asked.
+    const known = [...(sure >= 0 ? [h('p', { class: 'small c3d-sure' }, h('i', { style: { background: SURE_COLOURS[sure] } }), h('strong', null, `${L('{0}:', '{0}:', L('What you tapped', 'Lo que tocaste'))} `), sureClasses()[sure][0])] : []),
+      ...(c.note ? [h('p', { class: 'muted small' }, c.note)] : [])];
+    if (this.info.sure && c.built) this.cardEl.firstElementChild!.after(...known); else this.cardEl.append(...known);
+    this.cardEl.scrollTop = 0;
     this.cardEl.hidden = false;
     this.info.card = c.name;
   }
@@ -1790,10 +1858,11 @@ export class City3DView {
       : kind === 'shrine' || kind === 'notice' || kind === 'stones' ? ''
       : kind === 'wall' || kind === 'gate' || kind === 'tower' ? L('The wall’s line is from OpenStreetMap; its height, towers and battlements follow what survives of it.', 'El trazado de la muralla viene de OpenStreetMap; su altura, sus torres y sus almenas siguen lo que se conserva de ella.')
       : kind === 'street' || kind === 'buried' ? ''
+      : place?.id.startsWith('o') && evidence(kind) ? evidence(kind)
       : place?.id.startsWith('o') && LANDMARK_KINDS.has(kind) ? L('Its outline is from the excavations, as OpenStreetMap maps them; its walls, roofs and columns are drawn in simple forms.', 'Su contorno viene de las excavaciones, tal como las recoge OpenStreetMap; sus muros, tejados y columnas están dibujados en formas simples.')
       : place?.id.startsWith('o') ? L('Its outline is from the excavations, as OpenStreetMap maps them; the rooms, roofs and upper floors are reconstructed.', 'Su contorno viene de las excavaciones, tal como las recoge OpenStreetMap; las habitaciones, los tejados y los pisos altos están reconstruidos.')
       : L('Where exactly its walls and rooms were is reconstructed from other buildings of the time.', 'Dónde estaban exactamente sus paredes y habitaciones está reconstruido a partir de otros edificios de la época.');
-    this.renderCard({ name, sub: [place?.addr ?? '', sub], text, today, note }, epoch);
+    this.renderCard({ name, sub: [place?.addr ?? '', sub], text, today, note, built: true }, epoch);
   }
 
   /** The room of a house to walk into at a plan point (the smallest that holds it), if any. */
@@ -2037,6 +2106,13 @@ export class City3DView {
       this.light.aureole.value = finished ? 0 : 1;
     }
     const r = this.renderer;
+    if (this.ahead) {
+      const { taken, shadows } = this.ahead.step(this.shade, this.sunLight);
+      if (shadows) this.shadowsOf = 0;
+      if (this.ahead.done) { this.ahead = null; this.info.ready = true; }
+      this.tierWatch?.quiet(now, 1500);
+      if (taken) { this.info.frames++; return; }
+    }
     const W = this.el.clientWidth, H = this.el.clientHeight;
     const shadowsFor = (time: number) => {
       if (time === this.shadowsOf) return;
@@ -2052,7 +2128,7 @@ export class City3DView {
       r.setScissorTest(true);
       r.setViewport(0, 0, W, H);
       // First the half whose time's shadows the maps hold, then the other's, with them drawn again: once a frame.
-      const first = this.shadowsOf, second = first === THEN ? NOW : THEN;
+      const first = this.shadowsOf || THEN, second = first === THEN ? NOW : THEN;
       for (const [cam, time] of [[this.camera, first], [this.camera2.copy(this.camera, false), second]] as const) {
         this.seeing(time, cam);
         shadowsFor(time);
