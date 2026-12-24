@@ -3203,10 +3203,11 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   await page.evaluate(() => { window.atlas.shell.legend.clearHighlight(); window.atlas.app.deactivate('languages'); });
   const co = await find('40.4, -3.7');
   await choose(0);
-  const coAt = await page.evaluate(() => window.atlas.app.renderer.view.camera());
+  // The point and its other side (v0.70.0): the view leans towards it, with the point itself on the screen.
+  const coAt = await page.evaluate(() => { const p = window.atlas.app.renderer.view.project(-3.7, 40.4); return !!p && p[0] > 0 && p[0] < innerWidth && p[1] > 0 && p[1] < innerHeight; });
   check(tx[0]?.label === 'Texas' && /State, United States/.test(tx[0].sub) && Math.abs(txAt.cam.lon + 99.3) < 3 && txAt.sel === 'USA'
     && pt[0]?.label === 'Portuguese' && /Languages/.test(pt[0].tag) && hl.includes('BRA') && hl.includes('PRT')
-    && /40.40° N, 3.70° W/.test(co[0]?.label ?? '') && Math.abs(coAt.lat - 40.4) < 0.05 && Math.abs(coAt.lon + 3.7) < 0.05,
+    && /^40\.40000° N, 3\.70000° W$/.test(co[0]?.label ?? '') && coAt,
     `"texas": ${tx[0]?.label} (${tx[0]?.sub}); "portuguese" with Languages on: ${hl.length} countries highlighted; "40.4, -3.7": ${co[0]?.label}`);
 
   // The empty box: the recent searches. Spanish.
@@ -11545,6 +11546,82 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const planet = await card();
   check([moved, tapped].every((t) => /^🌋 66 million years ago/.test(t) && /Loading/.test(t) && !/Sea/.test(t)) && /Cretaceous .*Today it is Brazil/.test(planet) && !errors.length,
     `with deep time slow to load: "${moved.slice(0, 50)}", tapped "${tapped.slice(0, 50)}", then "${planet.slice(0, 90)}"`);
+  await ctx.close();
+}
+
+// 96. The search finds things by the names people use (v0.89.0), on a phone. "Tagalog" is first the language of the
+// Philippines: tapping it turns Regional languages on with only that one lit, and opens a card with who speaks it;
+// "Show all languages" puts the rest back. UK, NYC, Burma, Farsi, EU and the like give what they stand for, and the row
+// says the other name. Everest, the Nile, Bali, England and the Eiffel Tower are found and shown; the euro and the EU light
+// up their countries. A card's map area is given back when it closes. In Spanish and German too.
+{
+  const ctx = await browser.newContext({ ...devices['Pixel 7'], serviceWorkers: 'block' });
+  await ctx.addInitScript(() => { try { localStorage.setItem('atlas-globe:hinted', '1'); } catch {} });
+  await ctx.route(/wikidata\.org|wikimedia\.org|wikipedia\.org/, (route) => route.abort());
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  const start = async (lang) => {
+    await page.goto('about:blank');
+    await page.goto(url + `#p=globe&l=political&c=0,30,1.4&lang=${lang}`, { waitUntil: 'load', timeout: 45000 }).catch(() => {});
+    await page.waitForFunction(() => window.atlas?.app?.data?.cities?.length && window.atlas.app.registry.has('organizations') && (document.getElementById('splash')?.classList.contains('hide') ?? true), null, { timeout: 60000 });
+    await page.evaluate(() => window.atlas.shell.search.open('madrid'));
+    await page.waitForFunction(() => { const s = window.atlas.shell.search; return s.places && s.loading.size === 0; }, null, { timeout: 60000 }).catch(() => {});
+  };
+  const find = async (text) => {
+    await page.evaluate(() => { if (!window.atlas.shell.search.isOpen) window.atlas.shell.search.open(); });
+    await page.fill('.search-field', text);
+    await page.waitForTimeout(250);
+    return page.evaluate(() => [...document.querySelectorAll('.search-item')].slice(0, 4).map((x) => ({ label: x.querySelector('.si-label')?.textContent ?? '', also: x.querySelector('.si-also')?.textContent ?? '', sub: x.querySelector('.si-sub')?.textContent ?? '', tag: x.querySelector('.si-tag')?.textContent ?? '' })));
+  };
+  const card = () => page.evaluate(() => { const c = document.querySelector('.country-card:not([hidden])'); return c ? { title: c.querySelector('.card-title')?.textContent ?? '', text: c.innerText } : null; });
+  await start('en');
+
+  // Tagalog.
+  const tl = await find('Tagalog');
+  await page.locator('.search-item').first().click();
+  await page.waitForFunction(() => window.atlas.app.instance('regional-languages')?.ready && document.querySelector('.country-card:not([hidden])'), null, { timeout: 30000 }).catch(() => {});
+  await page.waitForTimeout(1800);
+  const tlCard = await card();
+  const tlMap = await page.evaluate(() => { const a = window.atlas.app, v = a.renderer.view, p = v.project(121, 14.6), i = a.instance('regional-languages'); return { pick: i?.options.pick, manila: p, inset: v.insetBottom, h: innerHeight, lg: i?.def.legend(i, 'en') && { title: i.def.legend(i, 'en').title, act: i.def.legend(i, 'en').actions?.[0]?.label } }; });
+  await page.evaluate(() => { window.atlas.shell.card.hide(); const i = window.atlas.app.instance('regional-languages'); i?.def.legend(i, 'en').actions?.[0]?.onClick(); });
+  await page.waitForTimeout(700);
+  const tlAfter = await page.evaluate(() => { const i = window.atlas.app.instance('regional-languages'); return { pick: i?.options.pick, inset: window.atlas.app.renderer.view.insetBottom, items: i?.def.legend(i, 'en').items.length }; });
+  check(tl[0]?.label === 'Filipino (Tagalog)' && /Philippines/.test(tl[0].sub) && tlCard?.title === 'Filipino (Tagalog)' && /30 million/.test(tlCard.text) && /Philippines/.test(tlCard.text) && tlMap.pick === 'fil'
+    && tlMap.manila && tlMap.manila[1] > 60 && tlMap.manila[1] < tlMap.h - tlMap.inset && tlMap.inset > 100 && /Tagalog/.test(tlMap.lg?.title ?? '') && !tlAfter.pick && tlAfter.inset === 0 && tlAfter.items > 10,
+    `"Tagalog": ${tl[0]?.label} (${tl[0]?.sub}); tapped, the map lights where it is spoken, Manila above its card (${tlMap.manila?.map(Math.round)}); "${tlMap.lg?.act}" puts the rest back (${tlAfter.items} in the legend), and the map its whole area`);
+  await page.evaluate(() => window.atlas.app.deactivate('regional-languages'));
+
+  // By the names people use: the first result, and the other name on its row.
+  const wants = [['UK', 'United Kingdom', 'Another name: UK'], ['America', 'United States of America', ''], ['Burma', 'Myanmar', 'Old name: Burma'], ['Holland', 'Netherlands', 'Another name: Holland'], ['NYC', 'New York City', 'Another name: NYC'], ['LA', 'Los Angeles', 'Another name: LA'],
+    ['Constantinople', 'Istanbul', 'Old name: Constantinople'], ['Farsi', 'Persian', 'Another name: Farsi'], ['Castellano', 'Spanish', 'Another name: Castellano'], ['Tagalog language', 'Filipino (Tagalog)', ''], ['EU', 'European Union', 'Another name: EU'], ['OTAN', 'NATO', ''], ['Dollar', 'US Dollar', ''], ['Ayers Rock', 'Uluru', 'Another name: Ayers Rock'],
+    ['Mt Everest', 'Mount Everest', ''], ['Amazon River', 'Amazon', ''], ['Tasmania', 'Tasmania', ''], ['Bali', 'Bali', ''], ['England', 'England', ''], ['Middle East', 'Middle East', ''], ['Mormon', 'Latter-day Saints', 'Another name: Mormon'], ["Cote d'Ivoire", 'Ivory Coast', 'Another name: Côte d’Ivoire'], ['lodz', 'Łódź', '']];
+  const got = [];
+  for (const [q, label, also] of wants) { const r = (await find(q))[0]; got.push({ q, ok: r?.label === label && r.also === also, r }); }
+  check(got.every((g) => g.ok), `${wants.length} everyday names give what they stand for first (${wants.slice(0, 8).map(([q, l]) => `${q}: ${l}`).join(', ')}…)${got.every((g) => g.ok) ? '' : ' — not ' + got.filter((g) => !g.ok).map((g) => `${g.q}: ${JSON.stringify(g.r)}`).join('; ')}`);
+
+  // Places, a building, a currency, an organisation.
+  const tap = async (q) => { await find(q); await page.locator('.search-item').first().click(); await page.waitForTimeout(2300); return page.evaluate(() => { const v = window.atlas.app.renderer.view; return { at: v.center(), wz: v.webZoom, hl: [...(window.atlas.app.renderer.highlight ?? [])], banner: document.querySelector('.lg-banner:not([hidden])')?.innerText ?? '' }; }); };
+  const ev = await tap('Everest'), evCard = await card();
+  const en = await tap('England'), enCard = await card();
+  const ei = await tap('Eiffel Tower'), eiCard = await card();
+  await page.evaluate(() => window.atlas.shell.card.hide());
+  const eu = await tap('EU'), euro = await tap('euro');
+  check(evCard?.title === 'Mount Everest' && /8,848 m/.test(evCard.text) && Math.abs(ev.at[0] - 86.9) < 0.3 && Math.abs(ev.at[1] - 28) < 0.3 && ev.wz > 7 && enCard?.title === 'England' && Math.abs(en.at[1] - 52.7) < 0.5
+    && eiCard?.title === 'Eiffel Tower' && /1889/.test(eiCard.text) && /Open its story/.test(eiCard.text) && Math.abs(ei.at[0] - 2.29) < 0.1 && ei.wz > 10,
+    `Everest (${evCard?.text.match(/[\d,]+ m/)?.[0]}), England and the Eiffel Tower: found, flown to and each with its card`);
+  check(eu.hl.length === 27 && eu.hl.includes('ESP') && /European Union/.test(eu.banner) && eu.wz > 1.5 && euro.hl.includes('DEU') && !euro.hl.includes('SWE') && /Euro/.test(euro.banner) && euro.at[1] > 30 && euro.at[1] < 60,
+    `the EU lights ${eu.hl.length} countries, the euro ${euro.hl.length}`);
+
+  // Spanish and German.
+  await start('es');
+  const es = [await find('tagalo'), await find('Reino Unido'), await find('Birmania'), await find('OTAN'), await find('Torre Eiffel'), await find('Isla de Pascua'), await find('judío'), await find('Islas Canarias')].map((x) => x[0]);
+  await start('de');
+  const de = [await find('Tagalog'), await find('Vereinigte Staaten'), await find('Donau'), await find('Holland'), await find('Mittelmeer'), await find('Eiffelturm'), await find('Freiheitsstatue'), await find('Schweizer Franken')].map((x) => x[0]);
+  check(es[0]?.label === 'Filipino (tagalo)' && es[1]?.label === 'Reino Unido' && /Birmania/.test(es[2]?.label + es[2]?.also) && es[3]?.label === 'OTAN' && es[4]?.label === 'Torre Eiffel' && es[5]?.label === 'Isla de Pascua' && es[6]?.label === 'Judaísmo' && es[7]?.label === 'Canarias'
+    && /Tagalog/.test(de[0]?.label ?? '') && /Vereinigte Staaten/.test(de[1]?.label ?? '') && de[2]?.label === 'Donau' && de[3]?.label === 'Niederlande' && /Anderer Name: Holland/.test(de[3].also) && de[4]?.label === 'Mittelmeer' && de[5]?.label === 'Eiffelturm' && de[6]?.label === 'Freiheitsstatue' && de[7]?.label === 'Schweizer Franken',
+    `en español: ${es.map((x) => x?.label).join(', ')}; auf Deutsch: ${de.map((x) => x?.label).join(', ')} (${de[3]?.also})`);
+  check(!errors.length, `no page errors in the search by everyday names${errors.length ? ': ' + errors.join(' | ') : ''}`);
   await ctx.close();
 }
 

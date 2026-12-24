@@ -900,7 +900,13 @@ A backup made as Atlas Globe still opens.
   too, and choosing its result turns it on. Names match in any word order, by the start of each word and with a typo
   or two ("rafa nadal", "Nadal Rafael", "rafael nadl"). A result takes you to its dot: close enough that it stands apart
   from its neighbours, ringed, with its card open. With a filter whose legend lists categories on, its entries are
-  found too ("Portuguese" with Languages highlights its countries). An empty box shows your recent searches.
+  found too ("Portuguese" with Languages highlights its countries).
+  Everything also answers to the names people use (v0.89.0): short names (UK, NYC, the EU), names in other languages
+  (Deutschland, Köln, Nueva York), former names (Burma, Constantinople) and everyday names (Tagalog, Farsi, Ayers Rock);
+  the result says which one it was. It finds every language, and shows where it is spoken; currencies and organisations,
+  and lights up their countries; and 3,700 mountains, rivers, lakes, seas, islands, regions and famous buildings that no
+  filter needs to be on for. The names are in `src/search/aliases.ts`, the places in `public/data/search/places.json`
+  (`scripts/data/search/`). An empty box shows your recent searches.
 - **14 projections, smooth morph:** Globe, Plate Carrée, Mercator, Miller, Robinson, Winkel Tripel, Equal Earth,
   Natural Earth, Mollweide, Gall–Peters, Eckert IV, azimuthal equidistant, Lambert azimuthal, stereographic.
   Every filter (vector and imagery) works in every projection.

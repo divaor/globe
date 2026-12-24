@@ -8,6 +8,7 @@ import type { LabelEngine } from '../engine/labels';
 import type { BaseLevel, BBox, DataStore, LOD, Line } from '../data/store';
 import type { Theme } from '../app/theme';
 import type { Lang } from '../app/i18n';
+import type { NameMatch } from '../ui/match';
 
 export type CategoryId =
   | 'political' | 'people' | 'nature' | 'climate' | 'earth' | 'economy' | 'culture' | 'flora' | 'fauna'
@@ -124,6 +125,14 @@ export interface LayerHit {
   score: number;
   /** The web-map zoom to land at (default 9: its dot apart from its neighbours). */
   wz?: number;
+  /** Not a dot but whole countries (a currency's, an organisation's): the map shows them all, and nothing is ringed. */
+  ids?: string[];
+  /** The legend's entry to highlight with it. */
+  item?: LegendItem;
+  /** Not a dot but an area this many degrees wide (where a language is spoken): the map shows it all, no ring. */
+  span?: number;
+  /** The other name it was found by ("Tagalog"). */
+  also?: string;
   /** The item of the filter's crowd (layers/crowd.ts) whose dot to ring, wherever the crowd moved it. */
   dot?: unknown;
   /** Before the flight: what the filter needs to show it (an option put back to everything). */
@@ -191,7 +200,11 @@ export interface LayerDef {
    * (0: no match). Called with the filter's instance when it is on, and with a stand-in (its default options) when it
    * is off, once `searchLoad` has its data.
    */
-  search?(match: (name: string | null | undefined) => number, inst: LayerInstance, lang: Lang): LayerHit[];
+  search?(match: NameMatch, inst: LayerInstance, lang: Lang): LayerHit[];
+  /** Words to leave out of what was typed ("Tagalog language"). */
+  searchDrop?: RegExp;
+  /** Searched from the first letter typed, also when it is off: it needs no loading and has names of two letters (EU). */
+  searchShort?: boolean;
   /** Loads what `search` needs while the filter is off (the search box asks the first time something is typed). */
   searchLoad?(): Promise<void>;
   /** What the search box finds in it, for its hint ("people", "museums"). */

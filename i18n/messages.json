@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 8518,
+ "count": 8548,
  "messages": [
   {
    "en": " (below sea level)",
@@ -645,7 +645,7 @@
    "en": "3D terrain",
    "es": "Relieve en 3D",
    "where": [
-    "src/ui/shell.ts:114",
+    "src/ui/shell.ts:117",
     "src/ui/terrain3d.ts:164",
     "src/ui/terrain3d.ts:165"
    ]
@@ -682,7 +682,7 @@
    "en": "46 alliances and organisations, from the UN, NATO and the EU to BRICS, OPEC, ASEAN, the African Union, Mercosur and the Commonwealth. Pick one, or compare two.",
    "es": "46 alianzas y organizaciones, de la ONU, la OTAN y la UE a los BRICS, la OPEP, la ASEAN, la Unión Africana, Mercosur y la Commonwealth. Elige una o compara dos.",
    "where": [
-    "src/layers/packs/facts.ts:461"
+    "src/layers/packs/facts.ts:491"
    ]
   },
   {
@@ -1757,7 +1757,7 @@
    "en": "A map link",
    "es": "Un enlace de mapa",
    "where": [
-    "src/ui/search.ts:109"
+    "src/ui/search.ts:139"
    ]
   },
   {
@@ -4097,7 +4097,7 @@
    "en": "Alliances and organisations",
    "es": "Alianzas y organizaciones",
    "where": [
-    "src/layers/packs/facts.ts:460"
+    "src/layers/packs/facts.ts:490"
    ]
   },
   {
@@ -4718,6 +4718,13 @@
    "es": "Otra ronda",
    "where": [
     "src/play/tour.ts:261"
+   ]
+  },
+  {
+   "en": "Another name: {0}",
+   "es": "Otro nombre: {0}",
+   "where": [
+    "src/ui/search.ts:299"
    ]
   },
   {
@@ -6616,7 +6623,8 @@
    "en": "Basin",
    "es": "Cuenca",
    "where": [
-    "src/layers/landforms.ts:17"
+    "src/layers/landforms.ts:17",
+    "src/search/places.ts:23"
    ]
   },
   {
@@ -6676,6 +6684,13 @@
    "es": "Bauxita",
    "where": [
     "src/geology/data.ts:236"
+   ]
+  },
+  {
+   "en": "Bay",
+   "es": "Bahía",
+   "where": [
+    "src/search/places.ts:25"
    ]
   },
   {
@@ -7797,7 +7812,7 @@
    "en": "Branch",
    "es": "Rama",
    "where": [
-    "src/layers/packs/facts.ts:92"
+    "src/layers/packs/facts.ts:111"
    ]
   },
   {
@@ -8156,6 +8171,13 @@
    ]
   },
   {
+   "en": "Building or monument",
+   "es": "Edificio o monumento",
+   "where": [
+    "src/search/places.ts:28"
+   ]
+  },
+  {
    "en": "Building, hauling, making things. The earthquake some years before had left plenty to mend.",
    "es": "Construye, carga, fabrica. El terremoto de unos años antes había dejado mucho que reparar.",
    "where": [
@@ -8430,7 +8452,7 @@
    "en": "C (Europlug) fits most E, F, J, K and L sockets too.",
    "es": "El C (europeo) también entra en la mayoría de tomas E, F, J, K y L.",
    "where": [
-    "src/layers/packs/facts.ts:218"
+    "src/layers/packs/facts.ts:247"
    ]
   },
   {
@@ -10017,6 +10039,13 @@
    ]
   },
   {
+   "en": "Coast",
+   "es": "Costa",
+   "where": [
+    "src/search/places.ts:24"
+   ]
+  },
+  {
    "en": "Coastline",
    "es": "Costa",
    "where": [
@@ -10142,7 +10171,7 @@
    "en": "Colour: the language most people speak at home in each region; stripes: another regional language widely spoken there. Tap a region to see its languages.",
    "es": "Color: la lengua que más se habla en casa en cada región; rayas: otra lengua regional muy hablada. Toca una región para ver sus lenguas.",
    "where": [
-    "src/layers/packs/regional.ts:206"
+    "src/layers/packs/regional.ts:289"
    ]
   },
   {
@@ -10156,7 +10185,7 @@
    "en": "Colours",
    "es": "Colores",
    "where": [
-    "src/layers/packs/facts.ts:394",
+    "src/layers/packs/facts.ts:423",
     "src/mydata/panel.ts:129"
    ]
   },
@@ -10354,7 +10383,7 @@
    "en": "Compare with",
    "es": "Comparar con",
    "where": [
-    "src/layers/packs/facts.ts:146"
+    "src/layers/packs/facts.ts:165"
    ]
   },
   {
@@ -10455,7 +10484,8 @@
    "en": "Continent",
    "es": "Continente",
    "where": [
-    "src/app/i18n.ts:87"
+    "src/app/i18n.ts:87",
+    "src/search/places.ts:24"
    ]
   },
   {
@@ -10539,8 +10569,8 @@
    "en": "Coordinates",
    "es": "Coordenadas",
    "where": [
-    "src/ui/search.ts:109",
-    "src/ui/search.ts:109"
+    "src/ui/search.ts:139",
+    "src/ui/search.ts:139"
    ]
   },
   {
@@ -10944,8 +10974,8 @@
     "src/app/i18n.ts:52",
     "src/fill/fill.ts:51",
     "src/layers/packs/heritage.ts:348",
-    "src/master/master.ts:48",
-    "src/master/world.ts:18"
+    "src/layers/packs/regional.ts:175",
+    "src/master/master.ts:48"
    ]
   },
   {
@@ -12165,7 +12195,8 @@
    "en": "Delta",
    "es": "Delta",
    "where": [
-    "src/layers/landforms.ts:18"
+    "src/layers/landforms.ts:18",
+    "src/search/places.ts:26"
    ]
   },
   {
@@ -12186,7 +12217,8 @@
    "en": "Depression",
    "es": "Depresión",
    "where": [
-    "src/layers/landforms.ts:22"
+    "src/layers/landforms.ts:22",
+    "src/search/places.ts:27"
    ]
   },
   {
@@ -12212,7 +12244,8 @@
    "es": "Desierto",
    "where": [
     "src/layers/landforms.ts:14",
-    "src/onmap/onmap.ts:36"
+    "src/onmap/onmap.ts:36",
+    "src/search/places.ts:22"
    ]
   },
   {
@@ -13119,7 +13152,7 @@
    "en": "Each country striped with its national colours.",
    "es": "Cada país a rayas con sus colores nacionales.",
    "where": [
-    "src/layers/packs/facts.ts:376"
+    "src/layers/packs/facts.ts:405"
    ]
   },
   {
@@ -13676,7 +13709,7 @@
    "en": "Electricity",
    "es": "Electricidad",
    "where": [
-    "src/layers/packs/facts.ts:425"
+    "src/layers/packs/facts.ts:454"
    ]
   },
   {
@@ -14325,7 +14358,7 @@
    "en": "Every combination",
    "es": "Todas las combinaciones",
    "where": [
-    "src/layers/packs/facts.ts:198"
+    "src/layers/packs/facts.ts:227"
    ]
   },
   {
@@ -14388,7 +14421,7 @@
    "en": "Every country painted with its own flag.",
    "es": "Cada país pintado con su propia bandera.",
    "where": [
-    "src/layers/packs/facts.ts:346"
+    "src/layers/packs/facts.ts:375"
    ]
   },
   {
@@ -14792,7 +14825,8 @@
    "en": "Family",
    "es": "Familia",
    "where": [
-    "src/layers/packs/geology.ts:221"
+    "src/layers/packs/geology.ts:221",
+    "src/layers/packs/regional.ts:179"
    ]
   },
   {
@@ -15535,6 +15569,13 @@
    ]
   },
   {
+   "en": "First language of",
+   "es": "Lengua materna de",
+   "where": [
+    "src/layers/packs/regional.ts:174"
+   ]
+  },
+  {
    "en": "First light",
    "es": "Primera luz",
    "where": [
@@ -15692,6 +15733,13 @@
    ]
   },
   {
+   "en": "Fjord",
+   "es": "Fiordo",
+   "where": [
+    "src/search/places.ts:27"
+   ]
+  },
+  {
    "en": "Flag",
    "es": "Bandera",
    "where": [
@@ -15719,7 +15767,7 @@
    "en": "Flags on the map",
    "es": "Banderas en el mapa",
    "where": [
-    "src/layers/packs/facts.ts:345"
+    "src/layers/packs/facts.ts:374"
    ]
   },
   {
@@ -15874,7 +15922,7 @@
    "en": "Fold the legend",
    "es": "Ocultar la leyenda",
    "where": [
-    "src/ui/shell.ts:254"
+    "src/ui/shell.ts:257"
    ]
   },
   {
@@ -18162,6 +18210,13 @@
    ]
   },
   {
+   "en": "Gulf",
+   "es": "Golfo",
+   "where": [
+    "src/search/places.ts:25"
+   ]
+  },
+  {
    "en": "Gulf of Mexico",
    "es": "Golfo de México",
    "where": [
@@ -18829,7 +18884,7 @@
    "es": "Punto más alto",
    "where": [
     "src/fill/fill.ts:93",
-    "src/layers/packs/facts.ts:419",
+    "src/layers/packs/facts.ts:448",
     "src/tools/tools.ts:192"
    ]
   },
@@ -21125,6 +21180,13 @@
    ]
   },
   {
+   "en": "Includes: {0}",
+   "es": "Incluye: {0}",
+   "where": [
+    "src/ui/search.ts:299"
+   ]
+  },
+  {
    "en": "Income group",
    "es": "Grupo de ingresos",
    "where": [
@@ -21572,6 +21634,7 @@
    "en": "Island",
    "es": "Isla",
    "where": [
+    "src/search/places.ts:24",
     "src/space/worlds.ts:227"
    ]
   },
@@ -21586,7 +21649,8 @@
    "en": "Islands",
    "es": "Islas",
    "where": [
-    "src/app/i18n.ts:56"
+    "src/app/i18n.ts:56",
+    "src/search/places.ts:24"
    ]
   },
   {
@@ -21601,6 +21665,13 @@
    "es": "Estambul a través del tiempo",
    "where": [
     "src/learn/tours.ts:118"
+   ]
+  },
+  {
+   "en": "Isthmus",
+   "es": "Istmo",
+   "where": [
+    "src/search/places.ts:23"
    ]
   },
   {
@@ -22994,7 +23065,8 @@
    "en": "Lake",
    "es": "Lago",
    "where": [
-    "src/onmap/onmap.ts:34"
+    "src/onmap/onmap.ts:34",
+    "src/search/places.ts:26"
    ]
   },
   {
@@ -23009,7 +23081,7 @@
    "es": "Lagos",
    "where": [
     "src/geology/data.ts:139",
-    "src/layers/landforms.ts:178"
+    "src/layers/landforms.ts:185"
    ]
   },
   {
@@ -23083,8 +23155,8 @@
    "en": "Landforms",
    "es": "Formas del relieve",
    "where": [
-    "src/layers/landforms.ts:43",
-    "src/layers/landforms.ts:109"
+    "src/layers/landforms.ts:50",
+    "src/layers/landforms.ts:116"
    ]
   },
   {
@@ -23134,9 +23206,10 @@
    "es": "Idioma",
    "where": [
     "src/app/i18n.ts:47",
-    "src/layers/packs/facts.ts:98",
-    "src/ui/welcome.ts:37",
-    "src/ui/welcome.ts:46"
+    "src/layers/packs/facts.ts:117",
+    "src/layers/packs/regional.ts:334",
+    "src/layers/packs/regional.ts:337",
+    "src/ui/welcome.ts:37"
    ]
   },
   {
@@ -23150,7 +23223,7 @@
    "en": "Language family",
    "es": "Familia lingüística",
    "where": [
-    "src/layers/packs/facts.ts:91"
+    "src/layers/packs/facts.ts:110"
    ]
   },
   {
@@ -23164,7 +23237,7 @@
    "en": "Language of each region",
    "es": "Lengua de cada región",
    "where": [
-    "src/layers/packs/regional.ts:205"
+    "src/layers/packs/regional.ts:288"
    ]
   },
   {
@@ -23174,7 +23247,7 @@
     "src/app/i18n.ts:89",
     "src/fill/fill.ts:57",
     "src/guide/guide.ts:605",
-    "src/layers/packs/facts.ts:85",
+    "src/layers/packs/facts.ts:104",
     "src/layers/packs/lifepast.ts:193"
    ]
   },
@@ -23182,14 +23255,14 @@
    "en": "Languages (most spoken first)",
    "es": "Lenguas (la más hablada primero)",
    "where": [
-    "src/layers/packs/regional.ts:216"
+    "src/layers/packs/regional.ts:299"
    ]
   },
   {
    "en": "Languages by region, not by country: Catalan, Basque, Cantonese, Maya, Quechua, Kurdish, Tamil, Javanese and many more, where they are spoken.",
    "es": "Lenguas por región, no por país: catalán, euskera, cantonés, maya, quechua, kurdo, tamil, javanés y muchas más, donde se hablan.",
    "where": [
-    "src/layers/packs/regional.ts:129"
+    "src/layers/packs/regional.ts:195"
    ]
   },
   {
@@ -23542,7 +23615,7 @@
    "en": "Leave full screen",
    "es": "Salir de pantalla completa",
    "where": [
-    "src/ui/shell.ts:123"
+    "src/ui/shell.ts:126"
    ]
   },
   {
@@ -25200,7 +25273,7 @@
    "en": "Main",
    "es": "Principal",
    "where": [
-    "src/ui/shell.ts:76"
+    "src/ui/shell.ts:79"
    ]
   },
   {
@@ -25228,15 +25301,15 @@
    "en": "Main language",
    "es": "Lengua principal",
    "where": [
-    "src/layers/packs/facts.ts:90",
-    "src/layers/packs/regional.ts:221"
+    "src/layers/packs/facts.ts:109",
+    "src/layers/packs/regional.ts:304"
    ]
   },
   {
    "en": "Main language, language families and branches of every country.",
    "es": "Lengua principal, familias y ramas lingüísticas de cada país.",
    "where": [
-    "src/layers/packs/facts.ts:86"
+    "src/layers/packs/facts.ts:105"
    ]
   },
   {
@@ -25285,7 +25358,7 @@
    "en": "Major rivers and lakes, with more detail as you zoom.",
    "es": "Ríos y lagos principales, con más detalle al acercarte.",
    "where": [
-    "src/layers/landforms.ts:142"
+    "src/layers/landforms.ts:149"
    ]
   },
   {
@@ -25519,7 +25592,7 @@
    "en": "Map style and states",
    "es": "Estilo del mapa y estados",
    "where": [
-    "src/ui/shell.ts:113"
+    "src/ui/shell.ts:116"
    ]
   },
   {
@@ -26108,7 +26181,7 @@
    "en": "Member of",
    "es": "Miembro de",
    "where": [
-    "src/layers/packs/facts.ts:462"
+    "src/layers/packs/facts.ts:492"
    ]
   },
   {
@@ -27141,7 +27214,15 @@
    "en": "Mountain",
    "es": "Montaña",
    "where": [
+    "src/search/places.ts:22",
     "src/space/worlds.ts:214"
+   ]
+  },
+  {
+   "en": "Mountain pass",
+   "es": "Paso de montaña",
+   "where": [
+    "src/search/places.ts:27"
    ]
   },
   {
@@ -27149,14 +27230,15 @@
    "es": "Cordillera",
    "where": [
     "src/layers/landforms.ts:12",
-    "src/onmap/onmap.ts:35"
+    "src/onmap/onmap.ts:35",
+    "src/search/places.ts:22"
    ]
   },
   {
    "en": "Mountain ranges, deserts, plateaus, plains, basins, peaks and volcanoes.",
    "es": "Cordilleras, desiertos, mesetas, llanuras, cuencas, picos y volcanes.",
    "where": [
-    "src/layers/landforms.ts:44"
+    "src/layers/landforms.ts:51"
    ]
   },
   {
@@ -27735,14 +27817,14 @@
    "en": "National animals",
    "es": "Animales nacionales",
    "where": [
-    "src/layers/packs/facts.ts:295"
+    "src/layers/packs/facts.ts:324"
    ]
   },
   {
    "en": "National colours",
    "es": "Colores nacionales",
    "where": [
-    "src/layers/packs/facts.ts:375"
+    "src/layers/packs/facts.ts:404"
    ]
   },
   {
@@ -27832,14 +27914,14 @@
    "en": "Natural resources",
    "es": "Recursos naturales",
    "where": [
-    "src/layers/packs/facts.ts:468"
+    "src/layers/packs/facts.ts:498"
    ]
   },
   {
    "en": "Natural resources: top producers",
    "es": "Recursos naturales: mayores productores",
    "where": [
-    "src/layers/packs/facts.ts:249"
+    "src/layers/packs/facts.ts:278"
    ]
   },
   {
@@ -28578,7 +28660,7 @@
    "es": "No",
    "where": [
     "src/compare/model.ts:101",
-    "src/layers/packs/facts.ts:66"
+    "src/layers/packs/facts.ts:85"
    ]
   },
   {
@@ -29059,8 +29141,8 @@
    "en": "None",
    "es": "Ninguna",
    "where": [
-    "src/layers/packs/facts.ts:170",
-    "src/layers/packs/regional.ts:228"
+    "src/layers/packs/facts.ts:199",
+    "src/layers/packs/regional.ts:311"
    ]
   },
   {
@@ -29273,6 +29355,15 @@
    "es": "Norte o Centroamérica",
    "where": [
     "src/play/outline.ts:23"
+   ]
+  },
+  {
+   "ctx": "North or South",
+   "key": "North or South\u0004Pole",
+   "en": "Pole",
+   "es": "Polo",
+   "where": [
+    "src/search/places.ts:27"
    ]
   },
   {
@@ -29643,8 +29734,8 @@
     "src/app/i18n.ts:209",
     "src/guide/export.ts:45",
     "src/guide/export.ts:128",
-    "src/layers/packs/regional.ts:217",
-    "src/layers/packs/regional.ts:230"
+    "src/layers/packs/regional.ts:300",
+    "src/layers/packs/regional.ts:313"
    ]
   },
   {
@@ -29672,7 +29763,7 @@
    "en": "Nothing",
    "es": "Nada",
    "where": [
-    "src/layers/packs/facts.ts:147"
+    "src/layers/packs/facts.ts:166"
    ]
   },
   {
@@ -29916,6 +30007,13 @@
    ]
   },
   {
+   "en": "Ocean",
+   "es": "Océano",
+   "where": [
+    "src/search/places.ts:25"
+   ]
+  },
+  {
    "en": "Ocean View, 1923",
    "es": "Ocean View, 1923",
    "where": [
@@ -30038,6 +30136,13 @@
    ]
   },
   {
+   "en": "Official or spoken there, but not the main language",
+   "es": "Oficial o hablada allí, pero no la principal",
+   "where": [
+    "src/layers/packs/regional.ts:279"
+   ]
+  },
+  {
    "en": "Official site",
    "es": "Sitio oficial",
    "where": [
@@ -30093,6 +30198,13 @@
    "where": [
     "src/religions/names.ts:34",
     "src/religions/names.ts:104"
+   ]
+  },
+  {
+   "en": "Old name: {0}",
+   "es": "Nombre antiguo: {0}",
+   "where": [
+    "src/ui/search.ts:299"
    ]
   },
   {
@@ -31093,7 +31205,7 @@
    "en": "Open the point and its other side",
    "es": "Abrir el punto y su otro lado",
    "where": [
-    "src/ui/search.ts:110"
+    "src/ui/search.ts:140"
    ]
   },
   {
@@ -31192,7 +31304,7 @@
    "en": "Organisation",
    "es": "Organización",
    "where": [
-    "src/layers/packs/facts.ts:462"
+    "src/layers/packs/facts.ts:492"
    ]
   },
   {
@@ -31266,7 +31378,7 @@
    "es": "Otras combinaciones",
    "where": [
     "src/compare/compare.ts:182",
-    "src/layers/packs/facts.ts:213"
+    "src/layers/packs/facts.ts:242"
    ]
   },
   {
@@ -31274,6 +31386,23 @@
    "es": "Otras familias",
    "where": [
     "src/then/lifepast.ts:239"
+   ]
+  },
+  {
+   "en": "Other name",
+   "es": "Otro nombre",
+   "where": [
+    "src/layers/packs/regional.ts:173",
+    "src/search/places.ts:65",
+    "src/search/places.ts:87"
+   ]
+  },
+  {
+   "en": "Other names",
+   "es": "Otros nombres",
+   "where": [
+    "src/search/places.ts:65",
+    "src/search/places.ts:87"
    ]
   },
   {
@@ -32016,6 +32145,13 @@
    ]
   },
   {
+   "en": "Part of a city",
+   "es": "Parte de una ciudad",
+   "where": [
+    "src/search/places.ts:28"
+   ]
+  },
+  {
    "en": "Part of a group",
    "es": "Parte de un grupo",
    "where": [
@@ -32123,7 +32259,7 @@
    "en": "Peak",
    "es": "Pico",
    "where": [
-    "src/layers/landforms.ts:112"
+    "src/layers/landforms.ts:119"
    ]
   },
   {
@@ -32181,6 +32317,13 @@
    "es": "El Hombre de Pekín, Homo erectus, que vivió en estas cuevas hace unos 750 000 años. Patrimonio Mundial.",
    "where": [
     "src/geology/data.ts:361"
+   ]
+  },
+  {
+   "en": "Peninsula",
+   "es": "Península",
+   "where": [
+    "src/search/places.ts:23"
    ]
   },
   {
@@ -32526,7 +32669,7 @@
    "en": "Pick a natural resource and see every country that has it, or compare two.",
    "es": "Elige un recurso natural y mira todos los países que lo tienen, o compara dos.",
    "where": [
-    "src/layers/packs/facts.ts:467"
+    "src/layers/packs/facts.ts:497"
    ]
   },
   {
@@ -32919,7 +33062,7 @@
     "src/layers/timezones.ts:97",
     "src/legacy/legacy.ts:66",
     "src/play/menu.ts:164",
-    "src/ui/search.ts:89"
+    "src/ui/search.ts:116"
    ]
   },
   {
@@ -32950,6 +33093,7 @@
    "es": "Llanura",
    "where": [
     "src/layers/landforms.ts:15",
+    "src/search/places.ts:23",
     "src/space/worlds.ts:216"
    ]
   },
@@ -33139,6 +33283,7 @@
    "es": "Meseta",
    "where": [
     "src/layers/landforms.ts:13",
+    "src/search/places.ts:23",
     "src/space/worlds.ts:216"
    ]
   },
@@ -33339,7 +33484,7 @@
    "en": "Plug types",
    "es": "Tipos de enchufe",
    "where": [
-    "src/layers/packs/facts.ts:193"
+    "src/layers/packs/facts.ts:222"
    ]
   },
   {
@@ -33347,7 +33492,7 @@
    "es": "Enchufes",
    "where": [
     "src/guide/guide.ts:609",
-    "src/layers/packs/facts.ts:232"
+    "src/layers/packs/facts.ts:261"
    ]
   },
   {
@@ -34441,7 +34586,7 @@
    "en": "Recent searches",
    "es": "Búsquedas recientes",
    "where": [
-    "src/ui/search.ts:232"
+    "src/ui/search.ts:290"
    ]
   },
   {
@@ -34509,6 +34654,13 @@
    ]
   },
   {
+   "en": "Reef",
+   "es": "Arrecife",
+   "where": [
+    "src/search/places.ts:27"
+   ]
+  },
+  {
    "en": "Reflection nebula",
    "es": "Nebulosa de reflexión",
    "where": [
@@ -34541,7 +34693,7 @@
    "es": "Región",
    "where": [
     "src/app/i18n.ts:88",
-    "src/layers/packs/regional.ts:215",
+    "src/layers/packs/regional.ts:298",
     "src/learn/learn.ts:552",
     "src/master/master.ts:1260",
     "src/mydata/mydata.ts:264"
@@ -34568,8 +34720,15 @@
    "en": "Regional languages",
    "es": "Lenguas regionales",
    "where": [
-    "src/layers/packs/regional.ts:128",
-    "src/layers/packs/regional.ts:228"
+    "src/layers/packs/regional.ts:194",
+    "src/layers/packs/regional.ts:311"
+   ]
+  },
+  {
+   "en": "Regions",
+   "es": "Regiones",
+   "where": [
+    "src/layers/packs/regional.ts:177"
    ]
   },
   {
@@ -34909,6 +35068,13 @@
    ]
   },
   {
+   "en": "Reservoir",
+   "es": "Embalse",
+   "where": [
+    "src/search/places.ts:26"
+   ]
+  },
+  {
    "en": "Reset",
    "es": "Poner a cero",
    "where": [
@@ -34926,8 +35092,8 @@
    "en": "Resource",
    "es": "Recurso",
    "where": [
-    "src/layers/packs/facts.ts:253",
-    "src/layers/packs/facts.ts:468"
+    "src/layers/packs/facts.ts:282",
+    "src/layers/packs/facts.ts:498"
    ]
   },
   {
@@ -35194,7 +35360,8 @@
    "en": "River",
    "es": "Río",
    "where": [
-    "src/onmap/onmap.ts:33"
+    "src/onmap/onmap.ts:33",
+    "src/search/places.ts:25"
    ]
   },
   {
@@ -35209,14 +35376,14 @@
    "es": "Ríos",
    "where": [
     "src/app/i18n.ts:62",
-    "src/layers/landforms.ts:178"
+    "src/layers/landforms.ts:185"
    ]
   },
   {
    "en": "Rivers and lakes",
    "es": "Ríos y lagos",
    "where": [
-    "src/layers/landforms.ts:141"
+    "src/layers/landforms.ts:148"
    ]
   },
   {
@@ -36315,6 +36482,7 @@
    "en": "Sea",
    "es": "Mar",
    "where": [
+    "src/search/places.ts:25",
     "src/then/machine.ts:565",
     "src/then/machine.ts:585",
     "src/then/machine.ts:590"
@@ -36505,7 +36673,7 @@
    "en": "Searching…",
    "es": "Buscando…",
    "where": [
-    "src/ui/search.ts:226"
+    "src/ui/search.ts:284"
    ]
   },
   {
@@ -37023,9 +37191,9 @@
    "en": "Settings and more",
    "es": "Ajustes y más",
    "where": [
-    "src/ui/shell.ts:201",
-    "src/ui/shell.ts:201",
-    "src/ui/shell.ts:324"
+    "src/ui/shell.ts:204",
+    "src/ui/shell.ts:204",
+    "src/ui/shell.ts:327"
    ]
   },
   {
@@ -37121,7 +37289,7 @@
    "en": "Share of world production",
    "es": "Parte de la producción mundial",
    "where": [
-    "src/layers/packs/facts.ts:255"
+    "src/layers/packs/facts.ts:284"
    ]
   },
   {
@@ -37422,6 +37590,13 @@
    ]
   },
   {
+   "en": "Show all languages",
+   "es": "Mostrar todas las lenguas",
+   "where": [
+    "src/layers/packs/regional.ts:281"
+   ]
+  },
+  {
    "en": "Show clock",
    "es": "Mostrar reloj",
    "where": [
@@ -37538,7 +37713,7 @@
    "en": "Show the legend",
    "es": "Mostrar la leyenda",
    "where": [
-    "src/ui/shell.ts:254"
+    "src/ui/shell.ts:257"
    ]
   },
   {
@@ -39272,7 +39447,7 @@
    "en": "State or province",
    "es": "Estado o provincia",
    "where": [
-    "src/ui/shell.ts:487"
+    "src/ui/shell.ts:523"
    ]
   },
   {
@@ -39552,6 +39727,7 @@
    "en": "Strait",
    "es": "Estrecho",
    "where": [
+    "src/search/places.ts:25",
     "src/space/worlds.ts:231"
    ]
   },
@@ -39615,7 +39791,7 @@
    "en": "Stripes: another language widely spoken there",
    "es": "Rayas: otra lengua muy hablada allí",
    "where": [
-    "src/layers/packs/regional.ts:203"
+    "src/layers/packs/regional.ts:286"
    ]
   },
   {
@@ -39923,7 +40099,7 @@
    "es": "Apoya a Mundora",
    "where": [
     "src/ui/settings.ts:153",
-    "src/ui/shell.ts:126"
+    "src/ui/shell.ts:129"
    ]
   },
   {
@@ -45215,6 +45391,13 @@
    ]
   },
   {
+   "en": "The main language there",
+   "es": "La lengua principal allí",
+   "where": [
+    "src/layers/packs/regional.ts:278"
+   ]
+  },
+  {
    "en": "The main rock at the surface",
    "es": "La roca principal en la superficie",
    "where": [
@@ -45387,7 +45570,7 @@
    "en": "The national animal of each country, shown with its emoji.",
    "es": "El animal nacional de cada país, con su emoji.",
    "where": [
-    "src/layers/packs/facts.ts:296"
+    "src/layers/packs/facts.ts:325"
    ]
   },
   {
@@ -48099,7 +48282,7 @@
    "en": "Tip: combine with \"Shaded relief\".",
    "es": "Consejo: combínalo con «Relieve sombreado».",
    "where": [
-    "src/layers/landforms.ts:115"
+    "src/layers/landforms.ts:122"
    ]
   },
   {
@@ -48551,7 +48734,7 @@
    "en": "Top producers",
    "es": "Mayores productores",
    "where": [
-    "src/layers/packs/facts.ts:283"
+    "src/layers/packs/facts.ts:312"
    ]
   },
   {
@@ -49995,6 +50178,7 @@
    "es": "Valle",
    "where": [
     "src/layers/landforms.ts:19",
+    "src/search/places.ts:26",
     "src/space/worlds.ts:214"
    ]
   },
@@ -50358,10 +50542,11 @@
    "en": "Volcano",
    "es": "Volcán",
    "where": [
-    "src/layers/landforms.ts:113",
+    "src/layers/landforms.ts:120",
     "src/layers/packs/earth.ts:407",
     "src/layers/packs/earth.ts:420",
-    "src/layers/packs/earth.ts:429"
+    "src/layers/packs/earth.ts:429",
+    "src/search/places.ts:22"
    ]
   },
   {
@@ -50722,6 +50907,13 @@
    ]
   },
   {
+   "en": "Waterfall",
+   "es": "Cascada",
+   "where": [
+    "src/search/places.ts:26"
+   ]
+  },
+  {
    "en": "Waves struck Japan’s coast though no one there had felt an earthquake. Japanese records and drowned forests in North America later dated a great Cascadia earthquake to 26 January 1700.",
    "es": "Olas golpearon la costa de Japón aunque allí nadie había sentido un terremoto. Los registros japoneses y bosques ahogados de Norteamérica permitieron fechar después un gran terremoto de Cascadia el 26 de enero de 1700.",
    "where": [
@@ -50900,7 +51092,8 @@
    "en": "Wetlands",
    "es": "Humedales",
    "where": [
-    "src/layers/landforms.ts:21"
+    "src/layers/landforms.ts:21",
+    "src/search/places.ts:27"
    ]
   },
   {
@@ -51817,7 +52010,7 @@
    "en": "Where is it found?",
    "es": "¿Dónde se encuentra?",
    "where": [
-    "src/layers/packs/facts.ts:466"
+    "src/layers/packs/facts.ts:496"
    ]
   },
   {
@@ -53078,7 +53271,7 @@
    "en": "Which plugs and sockets each country uses (types A to O): what adapter to pack.",
    "es": "Qué enchufes y tomas usa cada país (tipos A a O): qué adaptador llevar.",
    "where": [
-    "src/layers/packs/facts.ts:194"
+    "src/layers/packs/facts.ts:223"
    ]
   },
   {
@@ -53303,7 +53496,7 @@
    "en": "Who produces the world’s oil, gas, coal, gold, lithium, cobalt, rare earths, diamonds and more.",
    "es": "Quién produce el petróleo, gas, carbón, oro, litio, cobalto, tierras raras, diamantes y más del mundo.",
    "where": [
-    "src/layers/packs/facts.ts:250"
+    "src/layers/packs/facts.ts:279"
    ]
   },
   {
@@ -54190,7 +54383,7 @@
    "where": [
     "src/compare/model.ts:101",
     "src/deeptime/deeptime.ts:679",
-    "src/layers/packs/facts.ts:66",
+    "src/layers/packs/facts.ts:85",
     "src/layers/packs/sports.ts:140",
     "src/wild/cards.ts:90"
    ]
@@ -54363,7 +54556,7 @@
    "es": "Tus datos en otro dispositivo",
    "where": [
     "src/ui/settings.ts:103",
-    "src/ui/shell.ts:119"
+    "src/ui/shell.ts:122"
    ]
   },
   {
@@ -54959,6 +55152,15 @@
    ]
   },
   {
+   "ctx": "a point of land in the sea",
+   "key": "a point of land in the sea\u0004Cape",
+   "en": "Cape",
+   "es": "Cabo",
+   "where": [
+    "src/search/places.ts:26"
+   ]
+  },
+  {
    "en": "a region",
    "es": "una región",
    "where": [
@@ -55029,6 +55231,15 @@
    "es": "una relación muy fuerte",
    "where": [
     "src/compare/compare.ts:46"
+   ]
+  },
+  {
+   "ctx": "a waterway",
+   "key": "a waterway\u0004Canal",
+   "en": "Canal",
+   "es": "Canal",
+   "where": [
+    "src/search/places.ts:25"
    ]
   },
   {
@@ -55183,6 +55394,13 @@
    "es": "unos {0} m de profundidad",
    "where": [
     "src/tools/point.ts:144"
+   ]
+  },
+  {
+   "en": "about {0} people",
+   "es": "unos {0} de personas",
+   "where": [
+    "src/layers/packs/regional.ts:174"
    ]
   },
   {
@@ -56020,6 +56238,15 @@
    ]
   },
   {
+   "ctx": "fewer than a million",
+   "key": "fewer than a million\u0004about {0} people",
+   "en": "about {0} people",
+   "es": "unas {0} personas",
+   "where": [
+    "src/layers/packs/regional.ts:174"
+   ]
+  },
+  {
    "en": "fewer than a thousand",
    "es": "menos de mil",
    "where": [
@@ -56712,6 +56939,13 @@
    ]
   },
   {
+   "en": "languages",
+   "es": "lenguas",
+   "where": [
+    "src/layers/packs/regional.ts:318"
+   ]
+  },
+  {
    "ctx": "languages and scripts, a field of study",
    "key": "languages and scripts, a field of study\u0004Languages",
    "en": "Languages",
@@ -57324,7 +57558,7 @@
    "en": "plugs",
    "es": "enchufes",
    "where": [
-    "src/layers/packs/facts.ts:425"
+    "src/layers/packs/facts.ts:454"
    ]
   },
   {
@@ -58018,7 +58252,7 @@
    "en": "turns it on",
    "es": "lo enciende",
    "where": [
-    "src/ui/search.ts:167"
+    "src/ui/search.ts:224"
    ]
   },
   {
@@ -58026,7 +58260,7 @@
    "es": "tipo",
    "where": [
     "src/guide/guide.ts:609",
-    "src/layers/packs/facts.ts:232"
+    "src/layers/packs/facts.ts:261"
    ]
   },
   {
@@ -58199,7 +58433,7 @@
    "es": "años",
    "where": [
     "src/compare/compare.ts:264",
-    "src/layers/packs/facts.ts:415"
+    "src/layers/packs/facts.ts:444"
    ]
   },
   {
@@ -58296,16 +58530,18 @@
    "es": "{0, plural, one {# país} other {# países}}",
    "where": [
     "src/addons/filters.ts:372",
+    "src/layers/packs/facts.ts:53",
+    "src/layers/packs/regional.ts:334",
     "src/legacy/legacy.ts:414",
-    "src/mydata/mydata.ts:374",
-    "src/ui/legend.ts:211"
+    "src/mydata/mydata.ts:374"
    ]
   },
   {
    "en": "{0, plural, one {# country} other {# countries}} on the map",
    "es": "{0, plural, one {# país} other {# países}} en el mapa",
    "where": [
-    "src/ui/search.ts:185"
+    "src/layers/packs/facts.ts:191",
+    "src/ui/search.ts:243"
    ]
   },
   {
@@ -58653,6 +58889,7 @@
    "es": "{0} y {1} más",
    "where": [
     "src/green/cards.ts:70",
+    "src/layers/packs/regional.ts:172",
     "src/wild/cards.ts:64"
    ]
   },
@@ -60542,6 +60779,13 @@
    ]
   },
   {
+   "en": "{0}: where it is spoken",
+   "es": "{0}: dónde se habla",
+   "where": [
+    "src/layers/packs/regional.ts:280"
+   ]
+  },
+  {
    "en": "{0}: where it lives",
    "es": "{0}: dónde vive",
    "where": [
@@ -61165,14 +61409,14 @@
    "en": "🇪🇺 Europe",
    "es": "🇪🇺 Europa",
    "where": [
-    "src/layers/packs/facts.ts:453"
+    "src/layers/packs/facts.ts:483"
    ]
   },
   {
    "en": "🌍 Africa",
    "es": "🌍 África",
    "where": [
-    "src/layers/packs/facts.ts:455"
+    "src/layers/packs/facts.ts:485"
    ]
   },
   {
@@ -61193,14 +61437,14 @@
    "en": "🌎 Americas",
    "es": "🌎 América",
    "where": [
-    "src/layers/packs/facts.ts:454"
+    "src/layers/packs/facts.ts:484"
    ]
   },
   {
    "en": "🌏 Asia and Pacific",
    "es": "🌏 Asia y Pacífico",
    "where": [
-    "src/layers/packs/facts.ts:457"
+    "src/layers/packs/facts.ts:487"
    ]
   },
   {
@@ -61214,7 +61458,7 @@
    "en": "🌐 Worldwide",
    "es": "🌐 Mundiales",
    "where": [
-    "src/layers/packs/facts.ts:450"
+    "src/layers/packs/facts.ts:480"
    ]
   },
   {
@@ -61228,7 +61472,7 @@
    "en": "🏔️ Eurasia",
    "es": "🏔️ Eurasia",
    "where": [
-    "src/layers/packs/facts.ts:458"
+    "src/layers/packs/facts.ts:488"
    ]
   },
   {
@@ -61242,7 +61486,7 @@
    "en": "💼 Economic clubs",
    "es": "💼 Clubes económicos",
    "where": [
-    "src/layers/packs/facts.ts:451"
+    "src/layers/packs/facts.ts:481"
    ]
   },
   {
@@ -61348,7 +61592,7 @@
    "en": "🕌 Middle East",
    "es": "🕌 Oriente Medio",
    "where": [
-    "src/layers/packs/facts.ts:456"
+    "src/layers/packs/facts.ts:486"
    ]
   },
   {
@@ -61362,7 +61606,7 @@
    "en": "🛡️ Military and security",
    "es": "🛡️ Militares y de seguridad",
    "where": [
-    "src/layers/packs/facts.ts:452"
+    "src/layers/packs/facts.ts:482"
    ]
   },
   {

@@ -464,6 +464,7 @@ a.cr-lic { color: var(--accent); }
 .si-icon { font-size: var(--icon-sm); }
 .si-text { display: flex; flex-direction: column; min-width: 0; }
 .si-label { font-weight: 650; font-size: var(--fs-md); }
+.si-also { display: block; font-size: var(--fs-sm); color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .si-sub { font-size: var(--fs-sm); color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .search-empty { padding: 14px; font-size: var(--fs-md); }
 

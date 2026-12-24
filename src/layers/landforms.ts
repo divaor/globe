@@ -38,6 +38,13 @@ async function ensure() {
   peaks = pk.rows.map((r) => ({ lon: r[0] as number, lat: r[1] as number, name: r[2] as string, es: (r[3] as string) || null, elev: r[4] as number, kind: r[5] as string, mz: r[6] as number }));
 }
 
+/** The outline of a range, a desert, an island… by its name and where it is (the search box rings it). */
+export async function landformShape(name: string, lon: number, lat: number): Promise<Region['feature'] | null> {
+  await ensure();
+  const far = (r: Region) => Math.hypot((((r.c[0] - lon + 540) % 360) - 180) * Math.cos((lat * Math.PI) / 180), r.c[1] - lat);
+  return regions.filter((r) => r.feature.properties.n === name).sort((a, b) => far(a) - far(b))[0]?.feature ?? null;
+}
+
 export const landforms: LayerDef = {
   id: 'landforms', category: 'nature', icon: '🏔️', kind: 'fill', defaultOpacity: 0.7, bakeable: true,
   name: { en: 'Landforms', es: 'Formas del relieve' },

@@ -166,6 +166,8 @@ export class LegendCard {
    */
   private syncHighlight(legends: { inst: LayerInstance; lg: Legend | null }[]) {
     if (!this.activeItem) return;
+    // One the search found that is not among those the legend lists: it stays while its filter is on.
+    if (this.found && `${this.found.inst.def.id}:${this.found.it.label}` === this.activeItem && this.app.instance(this.found.inst.def.id)) { this.showBanner(this.found.inst, this.found.it); return; }
     for (const { inst, lg } of legends) {
       const items = lg?.kind === 'categories' ? lg.items : lg?.kind === 'bivariate' ? lg.cells : null;
       if (!items) continue;
@@ -277,7 +279,8 @@ export class LegendCard {
   }
 
   /** Highlights a legend entry's countries, as a tap on it would (the search box). */
-  highlightItem(inst: LayerInstance, it: LegendItem) {
+  highlightItem(inst: LayerInstance, it: LegendItem, found = false) {
+    this.found = found ? { inst, it } : null;
     const key = `${inst.def.id}:${it.label}`;
     this.activeItem = key;
     this.app.renderer.highlight = new Set(it.ids);
@@ -287,7 +290,10 @@ export class LegendCard {
     this.app.emit('highlight');
   }
 
+  private found: { inst: LayerInstance; it: LegendItem } | null = null;
+
   clearHighlight() {
+    this.found = null;
     this.banner.hidden = true;
     if (!this.activeItem && !this.app.renderer.highlight) return;
     this.activeItem = null;
