@@ -1056,14 +1056,20 @@ A backup made as Atlas Globe still opens.
     spices, sugar, coffee, tea and chocolate) and 248 dishes of the world, with where and when they were born.
   - Great structures: about 220 structures from Göbekli Tepe to the Burj Khalifa (why, how and by whom), the
     Seven Wonders, the race to the sky, and bridges, canals and dams.
-  - Homes, streets and daily life (v0.92.0): 8 stories, 128 steps and 473 items on the things nobody thinks about
-    until they fail. Houses through time, from huts of mammoth bone to printed walls; how the world's peoples build their
-    homes; what we build with, from mud to glass; flats; streets and roads, and who made them; the shape of cities; how
-    water came to every home; and drains, sewers and toilets. Each covers the whole world, says how things were made and
-    who did the work, and ends with how it is done today and who still goes without, with the countries coloured from the
-    figures of the WHO, UNICEF and the World Bank. Two tours: **Under the city**, from the drains of Mohenjo-daro to
-    Tokyo's flood hall, and **A roof over our heads**, from huts of mammoth bone to Villa El Salvador in Lima. The
-    stories are in `scripts/data/living/`.
+  - Homes, streets and daily life (v0.92.0 and v0.93.0): 20 stories, 319 steps and 1,162 items on the things nobody
+    thinks about until they fail.
+    - Building and the city: houses through time, from huts of mammoth bone to printed walls; how the world's peoples
+      build their homes; what we build with, from mud to glass; flats; streets and roads, and who made them; the shape of
+      cities; how water came to every home; and drains, sewers and toilets.
+    - Daily life (v0.93.0): what we throw away; light at night; keeping warm and cool; kitchens and keeping food; washing;
+      beds, chairs and sleep; what we wear; getting around town; shops and markets; childhood and school; fire and safety;
+      and saying goodbye to the dead.
+    - Each covers the whole world, says how things were made and who did the work, and ends with how it is done today and
+      who still goes without, with the countries coloured from the figures of the WHO, UNICEF, the World Bank and others.
+    - Four tours: **Under the city**, from the drains of Mohenjo-daro to Tokyo's flood hall; **A roof over our heads**,
+      from huts of mammoth bone to Villa El Salvador in Lima; **An ordinary day**, from a pea at the window to a hammock;
+      and **Saying goodbye**, nine farewells from a cave in Kenya to a jazz band in New Orleans.
+    - The stories are in `scripts/data/living/`.
   - Peoples and civilizations: 18 stories and 936 items. The human story from Toumaï, 7 million years ago, to
     Homo erectus, the Neanderthals and Denisovans, Out of Africa, the peopling of the Americas and the
     Austronesian voyages; eleven civilizations (Mesopotamia, Egypt, the Indus, Persia, Kush and Aksum, ancient

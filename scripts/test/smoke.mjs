@@ -11815,7 +11815,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await ctx.close();
 }
 
-// 98. Homes, streets and daily life (v0.92.0), on a phone. Its tile in Time travel lists every story, each with a line on
+// 98. Homes, streets and daily life (v0.92.0, twenty stories since v0.93.0), on a phone. Its tile in Time travel lists every story, each with a line on
 // what it tells; "Drains, sewers and toilets" opens at its first step, moves to the Indus drains, and a marker opens its card.
 // The last step colours the countries where people still go without. The tour "Under the city" starts at Mohenjo-daro. The
 // search finds a story by an everyday word and a step by its subject. In Spanish the names and texts are Spanish.
@@ -11833,7 +11833,8 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await picker('Homes, streets and daily life');
   const list = await F(() => ({ cards: [...document.querySelectorAll('.war-card')].map((c) => [c.dataset.war, c.innerText.replace(/\s+/g, ' ').length]), intro: document.querySelector('.war-list')?.innerText.slice(0, 200) ?? '' }));
   const idx = await F(() => fetch('data/living/index.json').then((r) => r.json()).then((j) => (j.conflicts ?? j.stories).map((s) => s.id)));
-  const FIRST = ['houses-through-time', 'homes-of-the-world', 'what-we-build-with', 'living-in-the-sky', 'streets-and-roads', 'the-shape-of-cities', 'water-to-every-home', 'drains-and-toilets'];
+  const FIRST = ['houses-through-time', 'homes-of-the-world', 'what-we-build-with', 'living-in-the-sky', 'streets-and-roads', 'the-shape-of-cities', 'water-to-every-home', 'drains-and-toilets',
+    'rubbish', 'light-at-night', 'warm-and-cool', 'kitchens-and-keeping-food', 'washing-and-bathing', 'beds-and-furniture', 'what-we-wear', 'getting-around-town', 'shops-and-markets', 'childhood-and-school', 'fire-and-safety', 'farewell-to-the-dead'];
   const missing = FIRST.filter((id) => !list.cards.some((c) => c[0] === id));
   check(!missing.length && list.cards.length === idx.length && list.cards.every((c) => c[1] > 60), `Homes, streets and daily life: ${list.cards.length} stories, each with what it tells${missing.length ? ` (missing ${missing.join(', ')})` : ''}`);
 
@@ -11867,6 +11868,26 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await F(() => document.querySelector('.learn-card [aria-label="Close"]')?.click());
   await wait(800);
 
+  // v0.93.0: the tour of a day starts in London's East End, and "Saying goodbye to the dead" opens a step and its card.
+  await F(() => window.atlas.learn.openTours());
+  const hasDay = await page.waitForSelector('[data-tour="An ordinary day"]', { timeout: 8000, state: 'attached' }).then(() => true).catch(() => false);
+  if (hasDay) await F(() => document.querySelector('[data-tour="An ordinary day"]').click());
+  await page.waitForSelector('.learn-card:not([hidden]) .tour-tools', { timeout: 30000 }).catch(() => {});
+  await wait(3500);
+  const day = await F(() => { const v = window.atlas.app.renderer.view; return { mode: window.atlas.app.mode, lon: v.lon, lat: v.lat, n: document.querySelector('.learn-card .tour-tools')?.textContent ?? '', bar: document.querySelector('.wb-title')?.textContent ?? '' }; });
+  check(hasDay && day.mode === 'living' && Math.abs(day.lon + 0.03) < 0.5 && Math.abs(day.lat - 51.51) < 0.5 && /1\/10/.test(day.n), `the tour "An ordinary day" starts in the East End of London (${day.bar})`);
+  await F(() => document.querySelector('.learn-card [aria-label="Close"]')?.click());
+  await wait(800);
+  await F(() => window.atlas.time.stories.living.open('farewell-to-the-dead', 9));
+  await wait(3500);
+  const dead = await F(() => { const m = window.atlas.time.stories.living, it = m.c?.items.find((x) => x.id === 'mixquic'); return { story: m.story?.id ?? '', bar: document.querySelector('.warbar .wb-title')?.textContent ?? '', at: it ? window.atlas.app.renderer.view.project(it.at[0], it.at[1]) : null }; });
+  if (dead.at) await page.touchscreen.tap(dead.at[0], dead.at[1]);
+  await wait(900);
+  const deadCard = await F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  check(/dead/i.test(dead.bar) && /Mixquic|P\u00e1tzcuaro|Mexico/.test(deadCard), `"${dead.bar}" and a marker's card: ${deadCard.slice(0, 100)}`);
+  await F(() => { window.atlas.shell.card.hide(); document.querySelector('.warbar .wb-exit')?.click(); });
+  await wait(1000);
+
   // The search: a story by an everyday word, a step by its subject.
   const find = async (text) => {
     await F(() => { if (!window.atlas.shell.search.isOpen) window.atlas.shell.search.open(); });
@@ -11875,6 +11896,8 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     return F(() => [...document.querySelectorAll('.search-results .search-item')].map((b) => b.innerText.replace(/\s+/g, ' ').trim()).filter(Boolean).slice(0, 4));
   };
   const f1 = await find('sewers'), f2 = await find('qanat'), f3 = await find('drive on the left'), f4 = await find('apartment buildings');
+  const g1 = await find('hammock'), g2 = await find('first supermarket'), g3 = await find('Great Fire of London'), g4 = await find('funerals');
+  check(/hammock/i.test(g1.join('|')) && /first supermarket/i.test(g2.join('|')) && /Great Fire of London/.test(g3.join('|')) && /Saying goodbye to the dead/.test(g4.join('|')), `the search: "hammock" → ${g1[0]}; "first supermarket" → ${g2[0]}; "Great Fire of London" → ${g3[0]}; "funerals" → ${g4[0]}`);
   check(/Drains, sewers and toilets/.test(f1.join('|')) && /[Qq]anat/.test(f2.join('|')) && /drive on the left/.test(f3.join('|')) && f4.length > 0, `the search: "sewers" → ${f1[0]}; "qanat" → ${f2[0]}; "drive on the left" → ${f3[0]}; "apartment buildings" → ${f4[0]}`);
   check(!errors.length, `no page errors in Homes, streets and daily life${errors.length ? ': ' + errors.join(' | ') : ''}`);
   await ctx.close();
