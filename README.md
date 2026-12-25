@@ -860,6 +860,18 @@ A backup made as Atlas Globe still opens.
   - The levels say how most adults in the towns and cities see each thing; the pages say "usual here", not "people here are
     like this", and leave a subject out where no good source was found. The notes are in English and Spanish.
   - A link opens a country's page: `#customs=JPN`. The search finds the subjects by everyday names in five languages.
+- **What's normal to me (Explore → Customs of the world → What's normal to me, v0.96.0):** say where you are from, and see
+  what would be different for you anywhere.
+  - Your country's usual answers count as yours. The app guesses the country from the device until you choose, and you can
+    change any answer that is not yours, one by one.
+  - Every country's page then has "For someone like you": in how many things it is much the same, theme by theme (a count,
+    never one percentage); what is normal to you and against the law there, first; what is normal to you and frowned upon;
+    what is normal there and not to you; and what is done another way.
+  - The countries where the least and the most would surprise you, and the filter **How different from what's normal to me**
+    (Culture), by all the subjects, one theme, or how many things normal to you are against the law there.
+  - "About you, if you like" puts first what touches you (a woman, a same-sex couple, trans or non-binary, no religion, a
+    dog…). It is kept in memory only and forgotten when the app closes. Your country and your answers stay on the device.
+  - A link opens it: `#customs=me`.
 - **Deep time (Explore → Deep time, v0.45.0):** the Earth from its first days to today on one animated, interactive
   timeline, joined with the plate tectonics of Pangea to today. The continents move (the plate model back to a
   billion years ago, an impression before that), and the planet's look changes with time: a magma ocean, an orange
