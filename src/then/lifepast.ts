@@ -41,6 +41,8 @@ export function loadLife(): Promise<void> {
   }, (e) => { loading = null; throw e; }));
 }
 export const lifeReady = () => !!past && !!countries;
+/** A profile's own values at a year, once loaded (Customs of the past: how many children lived). */
+export function lifeOfProfile(id: string, y: number): Vals | null { const p = past?.p.find((x) => x.id === id); return p ? valuesAt(p, Math.min(p.to, Math.max(p.from, y))) : null; }
 /** Whether a name's profiles hold only part of the world (`where`), so a polity of that name is looked at part by part. */
 export const namePartly = (name: string) => (byName.get(name) ?? []).some((p) => !!p.where);
 

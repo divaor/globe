@@ -1,6 +1,7 @@
 // Other words people search the customs subjects by, in the app's five languages (v0.95.0). No browser code.
 export const WORDS: Record<string, string> = {
   me: 'culture shock|where should I live|where could I live|moving abroad|living abroad|would I fit in|choque cultural|dónde podría vivir|mudarse a otro país|vivir en el extranjero|choque de culturas|morar no exterior|choc culturel|vivre à l’étranger|Kulturschock|auswandern|im Ausland leben',
+  past: 'past customs|customs in history|ancient customs|daily life in the past|social classes|castes|human sacrifice|slavery in the past|peasant life|born a slave|costumbres antiguas|costumbres en la historia|clases sociales|castas|sacrificios humanos|esclavitud|vida de campesino|quién hubiera sido',
   shoes: 'shoes off|take off your shoes|removing shoes|slippers|quitarse los zapatos|sin zapatos|pantuflas|tirar os sapatos|enlever ses chaussures|Schuhe ausziehen',
   hand: 'eating with hands|eat with your fingers|comer con las manos|comer com as mãos|manger avec les mains|mit den Händen essen',
   left: 'left hand|left-handed|mano izquierda|zurdo|mão esquerda|main gauche|linke Hand',

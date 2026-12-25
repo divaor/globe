@@ -13,6 +13,8 @@ import {
 import { geoArea, geoCentroid, geoContains, geoDistance } from 'd3-geo';
 import type { Feature, MultiPolygon, Polygon, Position } from 'geojson';
 import { bboxOf } from '../../data/store';
+import { cultureOf, loadPast } from '../../customs/past';
+import { pastHooks } from '../../customs/past-layer';
 import type { App } from '../../app/app';
 import type { HShape } from '../../modes/history';
 import type { LayerDef, LayerInstance, Legend, LegendItem, RenderCtx } from '../types';
@@ -166,6 +168,9 @@ function placeCard(p: Place, y: number, all: Place[]) {
   if (!hereCountry() && navigator.geolocation && APP) {
     links.push({ label: `📍 ${L('Compare with where I am', 'Comparar con dónde estoy')}`, onClick: () => { void locateCountry(APP!, true).then(() => { if (!shell.card.redraw()) placeCard(p, y, all); }); } });
   }
+  // The customs of a culture of about that time, when we have them (Customs of the past).
+  const c = t.p ? cultureOf(t.p.id, y) : undefined;
+  if (c) links.push({ label: `${c.icon} ${L('Its customs, and who you would have been', 'Sus costumbres, y quién habrías sido')}`, onClick: () => pastHooks.open(c.id) });
   links.push({ label: 'Wikipedia', href: wikiSearch(t.p ? two(t.p.n) : p.name) });
   const src = sourcesOf(t, y);
   const extra = h('div', null, h('div', { class: 'city-src' }, L('Rough estimates. Sources: {0}', 'Estimaciones aproximadas. Fuentes: {0}', src)),
@@ -201,7 +206,7 @@ export const lifePast: LayerDef = {
   credit: 'Written for Mundora from historians’ estimates (Maddison Project and others); Gapminder (CC BY 4.0); V-Dem’s Regimes of the World through Our World in Data (CC BY-SA 4.0)',
   then: { what: { en: 'How people lived in each place of the date’s map', es: 'Cómo vivía la gente en cada lugar del mapa de la fecha' }, from: -10000 },
   options: [{ id: 'show', label: { en: 'Show', es: 'Mostrar' }, type: 'select', default: 'score', choices: MEASURES }],
-  async load() { await loadLife(); },
+  async load() { await Promise.all([loadLife(), loadPast().catch(() => { /* its cards go without the link */ })]); },
   onOptionsChanged() { LC.requestRender(); },
   onWhen() { LC.requestRender(); },
   drawFill(rc: RenderCtx, inst) {

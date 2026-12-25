@@ -126,7 +126,7 @@ for (const c of has) {
   out.set(`c/${c}.json`, JSON.stringify({ know: a.know.map((k) => [k.k, k.icon, ...two(k)]), ...(a.varies ? { varies: two(a.varies) } : {}), notes: Object.fromEntries(Object.entries(a.n).map(([k, v]) => [k, two(v)])),
     src: Object.fromEntries(used.map((k) => [k, [sources[k].name, sources[k].url, sources[k].date]])), by: a.s }));
 }
-const old = fs.existsSync(OUT) ? fs.readdirSync(OUT, { recursive: true }).map(String).filter((f) => f.endsWith('.json')) : [];
+const old = fs.existsSync(OUT) ? fs.readdirSync(OUT, { recursive: true }).map(String).filter((f) => f.endsWith('.json') && !f.startsWith('past')) : [];
 if (arg('--check')) {
   const bad = [...out].filter(([f, t]) => !fs.existsSync(path.join(OUT, f)) || fs.readFileSync(path.join(OUT, f), 'utf8') !== t).map(([f]) => f).concat(old.filter((f) => !out.has(f)));
   if (!fs.existsSync(TS) || fs.readFileSync(TS, 'utf8') !== ts) bad.push('src/customs/subjects.ts');

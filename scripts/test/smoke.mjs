@@ -11921,6 +11921,20 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await es.page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {});
   await es.page.waitForTimeout(1500);
   const esBar = await es.page.evaluate(() => ({ title: document.querySelector('.warbar .wb-title')?.textContent ?? '', text: document.querySelector('.warbar')?.innerText.replace(/\s+/g, ' ').slice(0, 220) ?? '' }));
+  // Two things without a Spanish article show their own pictures, not both the first one's (fixed in v0.97.0).
+  await es.ctx.route(/^https:\/\/[a-z-]+\.wikipedia\.org\/api\/rest_v1\/page\/summary\//, (r) => r.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' },
+    body: JSON.stringify({ thumbnail: { source: `https://upload.wikimedia.org/${r.request().url().split('/').pop()}.jpg` } }) }));
+  await es.ctx.route(/^https:\/\/(upload|thumb)\.wikimedia\.org\//, (r) => r.fulfill({ status: 200, contentType: 'image/svg+xml', body: '<svg xmlns="http://www.w3.org/2000/svg" width="8" height="6"><rect width="8" height="6" fill="#888"/></svg>' }));
+  const pics = [];
+  for (const k of [0, 1]) {
+    pics.push(await es.page.evaluate(async (k) => {
+      const m = window.atlas.time.stories.living, it = m.c.items.filter((x) => x.wiki?.en && !x.wiki.es && !x.img)[k];
+      m.itemCard(it);
+      for (let i = 0; i < 40; i++) { const s = [...document.querySelectorAll('.country-card img')].map((x) => x.src).find((x) => /upload\.wikimedia/.test(x)); if (s?.includes(encodeURIComponent(it.wiki.en.replace(/ /g, '_')))) return [it.wiki.en, s]; await new Promise((r) => setTimeout(r, 100)); }
+      return [it.wiki.en, [...document.querySelectorAll('.country-card img')].map((x) => x.src).join(' ') || 'no picture'];
+    }, k));
+  }
+  check(pics.every(([w, s]) => s.includes(encodeURIComponent(w.replace(/ /g, '_')))) && pics[0][1] !== pics[1][1], `sin artículo en español, cada tarjeta con su imagen: ${pics.map((x) => x.join(' → ')).join('; ')}`);
   check(/desagües/i.test(esBar.text) && !es.errors.length, `en español: ${esBar.title}`);
   await es.ctx.close();
 }
@@ -12163,6 +12177,62 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await es.page.waitForSelector('.customs-me', { timeout: 20000 }).catch(() => {});
   const e2 = await es.page.evaluate(() => document.querySelector('.customs')?.innerText.replace(/\s+/g, ' ').slice(0, 160));
   check(/Lo que es normal para mí/.test(e2 ?? '') && !es.errors.length, `en español: ${e2}`);
+  await es.ctx.close();
+}
+
+// 102. Customs of the past (v0.97.0), on a phone. The list of cultures, one culture's page (what would surprise a reader
+// from Mexico, who people were), "Who would you have been?" by the odds, the filter with and without a date, the search,
+// and the link from Life in the past.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=20,30,2&lang=en&customs=past');
+  const F = (fn, arg) => page.evaluate(fn, arg), wait = (ms) => page.waitForTimeout(ms);
+  await page.waitForSelector('[data-customs="past-list"] [data-culture]', { timeout: 20000 }).catch(() => {});
+  const p0 = await F(() => ({ info: window.atlas.customs.info, rows: document.querySelectorAll('[data-customs="past-list"] .customs-row[data-culture]').length, heads: document.querySelectorAll('[data-customs="past-list"] h3').length, pick: document.querySelectorAll('[data-customs="past-pick"] option').length }));
+  check(p0.info.past === 'list' && p0.info.cultures === 69 && p0.rows === 69 && p0.pick === 70 && p0.heads >= 8, `customs of the past: ${p0.rows} cultures in ${p0.heads} groups`);
+
+  // Athens: the comparison with home, and who people were, out of 1,000.
+  await F(() => localStorage.setItem('atlas-globe:customs-me', JSON.stringify({ home: 'MEX', own: {} }))); await page.reload();
+  await page.waitForFunction(() => window.atlas?.customs, null, { timeout: 60000 }).catch(() => {}); await wait(1200);
+  await F(() => window.atlas.customs.open('past:athens'));
+  await page.waitForSelector('.customs-roles [data-role]', { timeout: 20000 }).catch(() => {}); await wait(300);
+  const a = await F(() => ({ past: window.atlas.customs.info.past, roles: [...document.querySelectorAll('[data-role] summary > b')].map((b) => Number(b.textContent.replace(/\D/g, ''))), aspects: document.querySelectorAll('[data-aspect]').length, laws: [...document.querySelectorAll('.customs-versus [data-vs]')].map((x) => `${x.dataset.vs} ${x.dataset.kind}`), sum: document.querySelector('.customs-versus [data-customs="sum"]')?.textContent, src: document.querySelectorAll('.customs-src li').length, est: document.querySelector('[data-customs="estimate"]')?.textContent.length }));
+  check(a.past === 'athens' && a.roles.length >= 6 && a.roles.reduce((n, x) => n + x, 0) === 1000 && a.aspects === 6 && a.laws.some((x) => /^slavery /.test(x)) && a.src >= 3 && a.est > 40,
+    `Athens: ${a.roles.length} ranks (${a.roles.join(' + ')}); "${a.sum}"; ${a.laws.length} differences`);
+
+  // A life by the odds: as a woman, it is told as one; and the draw follows the numbers.
+  await F(() => document.querySelector('[data-sex="woman"]')?.click()); await wait(400);
+  const d1 = await F(() => ({ d: window.atlas.customs.info.drawn, text: document.querySelector('[data-customs="life"]')?.innerText ?? '' }));
+  const odds = await F(() => { const n = {}; for (let i = 0; i < 300; i++) { document.querySelector('[data-customs="draw"]').click(); const r = window.atlas.customs.info.drawn.role; n[r] = (n[r] ?? 0) + 1; } const per = Object.fromEntries([...document.querySelectorAll('[data-role]')].map((r) => [r.dataset.role, Number(r.querySelector('summary > b').textContent.replace(/\D/g, ''))])); return { n, per }; });
+  const big = Object.entries(odds.per).sort((x, y) => y[1] - x[1])[0][0], offBy = Math.max(...Object.entries(odds.per).map(([id, per]) => Math.abs((odds.n[id] ?? 0) / 300 - per / 1000)));
+  check(d1.d.culture === 'athens' && d1.d.woman === true && /You are born a girl/.test(d1.text) && /in 100 children/.test(d1.text) && offBy < 0.13, `a life drawn: ${d1.text.replace(/\s+/g, ' ').slice(0, 90)}…; 300 draws, most often ${big}, at most ${Math.round(offBy * 100)} points from the odds`);
+
+  // The filter: all of them, then those of AD 1500, then by slavery.
+  await F(() => window.atlas.customs.open('past')); await wait(400);
+  await F(() => document.querySelector('[data-customs="past-map"]')?.click());
+  await page.waitForFunction(() => window.atlas.app.instance('customs-past')?.ready, null, { timeout: 30000 }).catch(() => {}); await wait(900);
+  const count = () => F(() => { const l = window.atlas.app.instance('customs-past'), g = l.def.legend(l); return { title: g.title, n: g.items.map((i) => Number(/\((\d+)\)/.exec(i.label)?.[1] ?? 0)).reduce((x, y) => x + y, 0), items: g.items.map((i) => i.label) }; });
+  const l0 = await count(); await F(() => window.atlas.app.setWhen(1500)); await wait(900);
+  const l1 = await count(); await F(() => { window.atlas.app.instance('customs-past').options.subject = 'slavery'; });
+  const l2 = await count(); await F(() => { window.atlas.app.instance('customs-past').options.subject = 'none'; window.atlas.app.setWhen(null); }); await wait(500);
+  check(l0.n === 69 && l1.n >= 12 && l1.n < 40 && l2.n === l1.n && l2.items.length >= 2, `on the map: ${l0.title}; in 1500 ${l1.title}; by slavery ${l2.items.join(', ')}`);
+
+  // The search opens a culture; Life in the past links to its culture.
+  await F(() => window.atlas.app.setWhen(1500)); await F(() => window.atlas.app.deactivate('customs-past'));
+  await F(() => window.atlas.app.activate('life-past')).catch(() => {});
+  await page.waitForFunction(() => window.atlas.app.instance('life-past')?.ready, null, { timeout: 30000 }).catch(() => {}); await wait(1500);
+  await F(() => window.atlas.app.flyTo(-99.1, 19.4, 5)); await wait(1800);
+  await F(() => { const p = window.atlas.app.renderer.view.project(-99.9, 17.9); window.atlas.app.emit('tap', p[0], p[1]); }); await wait(1500);
+  const link = await F(() => [...document.querySelectorAll('a, button')].map((x) => x.textContent).find((x) => /Its customs, and who you would have been/.test(x)) ?? null);
+  await F(() => [...document.querySelectorAll('a, button')].find((x) => /Its customs, and who/.test(x.textContent))?.click()); await wait(1200);
+  const viaLife = await F(() => window.atlas.customs.info.past);
+  check(!!link && viaLife === 'aztec', `Life in the past, the Aztec Empire in 1500: "${link}" opens ${viaLife}`);
+  check(errors.length === 0, `no page errors in Customs of the past${errors.length ? `: ${errors.slice(0, 2).join(' | ')}` : ''}`);
+  await ctx.close();
+
+  const es = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&lang=es&customs=past:aztec');
+  await es.page.waitForSelector('.customs-roles [data-role]', { timeout: 20000 }).catch(() => {});
+  const e2 = await es.page.evaluate(() => document.querySelector('.customs')?.innerText.replace(/\s+/g, ' ').slice(0, 220));
+  check(/mexicas/.test(e2 ?? '') && !es.errors.length, `en español: ${e2}`);
   await es.ctx.close();
 }
 

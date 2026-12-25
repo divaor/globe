@@ -1,6 +1,7 @@
 // Customs of the world (v0.95.0), Explore → Customs of the world: the subjects by theme, each shown on the map with a tap,
 // and a page for every country: what to know first (the laws on top), then what is usual, accepted, frowned upon or against
 // the law there, theme by theme, with its sources. The travel guide's Customs tab shows the same page for a city's country.
+// "Customs of the past" (v0.97.0): cultures of the past, their ranks, and a life drawn by the real odds (past*.ts).
 // "What's normal to me" (v0.96.0): the reader says where they are from, and every page compares (me.ts, mine.ts, compare.ts).
 import { ChevronLeft, Compass, HandHeart, Map as MapIcon } from 'lucide';
 import type { App } from '../app/app';
@@ -13,6 +14,9 @@ import { SUBJECTS, THEMES, type Subject } from './subjects';
 import { homeOf, onMine } from './mine';
 import { mePage, versus } from './me';
 import { ME_LAYER, meHooks, meLayer } from './me-layer';
+import { culture, cultures, loadPast, type Culture } from './past';
+import { backTo, cultureName, drawn, pastList, pastPage, yearsOf, type PastHooks } from './past-page';
+import { PAST_LAYER, pastHooks, pastLayer } from './past-layer';
 import { WORDS } from './words';
 import type { I18nText } from '../layers/types';
 
@@ -26,17 +30,20 @@ export class Customs {
   private iso: string | null = null;
   /** The page "What's normal to me" is showing. */
   private me = false;
+  /** Customs of the past: a culture's id, or 'list'. */
+  private past: string | null = null;
   private insetSet = false;
   /** The travel guide's tab, to make it again when the reader says where they are from. */
   private guide: { el: HTMLElement; iso: string } | null = null;
   /** Tests read this. */
-  get info() { return { open: this.isOpen, country: this.iso, me: this.me, home: homeOf(this.app), subject: this.app.isActive(LAYER) ? chosen(this.app.instance(LAYER)).id : null, countries: countries().length }; }
+  get info() { return { open: this.isOpen, country: this.iso, me: this.me, home: homeOf(this.app), subject: this.app.isActive(LAYER) ? chosen(this.app.instance(LAYER)).id : null, countries: countries().length, past: this.past, cultures: cultures().length, drawn: { ...drawn } }; }
   get isOpen() { return !!this.body; }
 
   constructor(private app: App, private shell: Shell) {
-    app.register([customsLayer, meLayer(app)]);
+    app.register([customsLayer, meLayer(app), pastLayer(app)]);
     hooks.open = (iso) => void this.open(iso);
     meHooks.open = () => void this.open('me');
+    pastHooks.open = (id) => void this.open(id ? `past:${id}` : 'past');
     // Where they are from or an answer changed: the page is made again where it was.
     onMine(() => { if (this.isOpen) this.again(); if (this.guide?.el.isConnected) void this.country(this.guide.el, this.guide.iso); if (app.selection && app.isActive(ME_LAYER)) shell.card.render(); });
     // A country's notes have arrived: its card says them.
@@ -66,6 +73,8 @@ export class Customs {
       if (s0 > 0) out.push({ kind: 'place' as const, lon, lat, label: name(), sub: L('What is usual, frowned upon or against the law, country by country', 'Qué es habitual, mal visto o ilegal, país por país'), icon: '🙏', score: s0 + 8, tag: `🙏 ${L('Section', 'Sección')}`, pick: () => void this.open() });
       const mine = L('What’s normal to me', 'Lo que es normal para mí'), s1 = Math.max(score(mine), ...(WORDS.me ?? '').split('|').map((w) => score(w) - 2));
       if (s1 > 0) out.push({ kind: 'place' as const, lon, lat, label: mine, sub: L('Where daily life would surprise you, by where you are from', 'Dónde te sorprendería la vida diaria, según de dónde eres'), icon: '🧭', score: s1 + 8, tag: `🙏 ${name()}`, pick: () => void this.open('me') });
+      const past = L('Customs of the past', 'Costumbres del pasado'), s2 = Math.max(score(past), score(L('Who would you have been?', '¿Quién habrías sido?')), ...(WORDS.past ?? '').split('|').map((w) => score(w) - 2));
+      if (s2 > 0) out.push({ kind: 'place' as const, lon, lat, label: past, sub: L('Marriage, childhood, rank and strangers in other times, and who you would have been', 'El matrimonio, la infancia, el rango y los extranjeros en otras épocas, y quién habrías sido'), icon: '⏳', score: s2 + 8, tag: `🙏 ${name()}`, pick: () => void this.open('past') });
       for (const s of SUBJECTS) {
         const v = Math.max(score(s.name.en), score(s.name.es), score(tx(s.name)), ...(WORDS[s.id] ?? '').split('|').map((w) => score(w) - 2));
         if (v > 0) out.push({ kind: 'place' as const, lon, lat, label: tx(s.name), sub: tx(s.what), icon: s.icon, score: v + 4, tag: `🙏 ${name()}`, pick: () => void this.show(s.id) });
@@ -84,10 +93,10 @@ export class Customs {
     if (this.isOpen && window.innerWidth < 760) this.shell.sheet.close();
   }
 
-  /** Opens the subjects, a country's page (its code) or "What's normal to me" ("me"). */
+  /** Opens the subjects, a country's page (its code), "What's normal to me" ("me"), the past ("past") or a culture of it ("past:athens"). */
   async open(iso?: string) {
     const body = h('div', { class: 'customs' });
-    this.body = body; this.me = iso === 'me'; this.iso = this.me ? null : iso ?? null;
+    this.body = body; this.me = iso === 'me'; this.past = iso === 'past' ? 'list' : iso?.startsWith('past:') ? iso.slice(5) : null; this.iso = this.me || this.past ? null : iso ?? null;
     this.shell.openPanel(SHEET, L('Customs of the world', 'Costumbres del mundo'), body, () => { if (this.body === body) { this.body = null; this.inset(false); } });
     body.append(h('p', { class: 'muted' }, L('Loading…', 'Cargando…')));
     requestAnimationFrame(() => this.inset(true));
@@ -106,14 +115,27 @@ export class Customs {
 
   private get scroller() { return this.body?.closest('.sheet-body') ?? this.body; }
   private top() { if (this.scroller) this.scroller.scrollTop = 0; }
-  private page(iso: string | null) { this.iso = iso; this.me = false; this.render(); this.top(); if (iso) this.app.flyToCountry(iso); }
-  private showMe() { if (!this.isOpen) { void this.open('me'); return; } this.iso = null; this.me = true; this.render(); this.top(); }
+  private page(iso: string | null) { this.iso = iso; this.me = false; this.past = null; this.render(); this.top(); if (iso) this.app.flyToCountry(iso); }
+  private showMe() { if (!this.isOpen) { void this.open('me'); return; } this.iso = null; this.past = null; this.me = true; this.render(); this.top(); }
   /** The map of how different every country is. */
   private async meMap() {
     if (!this.app.isActive(ME_LAYER)) await this.app.activate(ME_LAYER);
     if (this.isOpen && window.innerWidth < 760) this.shell.sheet.close();
   }
   private get to() { return { page: (iso: string) => this.page(iso), me: () => this.showMe(), map: () => void this.meMap() }; }
+  private showPast(id: string, now = false) {
+    this.iso = null; this.me = false; this.past = id; this.render(undefined, now); this.top();
+    const c = culture(id);
+    if (c) this.app.flyTo(c.at[0], c.at[1], Math.max(3, Math.min(5, this.app.renderer.view.webZoom)));
+  }
+  private get toPast(): PastHooks {
+    const small = () => { if (this.isOpen && window.innerWidth < 760) this.shell.sheet.close(); };
+    return {
+      culture: (id, now) => this.showPast(id, now), page: this.to.page, me: this.to.me,
+      map: () => void (async () => { if (!this.app.isActive(PAST_LAYER)) await this.app.activate(PAST_LAYER); small(); })(),
+      then: (c: Culture) => { this.app.setWhen(Math.round((c.from + c.to) / 2) || 1); this.app.flyTo(c.at[0], c.at[1], 4); small(); },
+    };
+  }
   /** The same page made again: the scroll and the field being used stay where they were. */
   private again() {
     const el = this.scroller, y = el?.scrollTop ?? 0, on = document.activeElement as HTMLElement | null;
@@ -122,9 +144,10 @@ export class Customs {
   }
   private countryName(iso: string) { return this.app.data.name(iso, lang()); }
 
-  private render(then?: () => void) {
+  private render(then?: () => void, now = false) {
     const body = this.body;
     if (!body) return;
+    if (this.past) { void this.renderPast(body, this.past, now).then(then); return; }
     if (this.me) {
       const back = h('button', { type: 'button', class: 'pill sm', 'data-customs': 'back' }, icon(ChevronLeft, 15), L('All the subjects', 'Todos los temas'));
       back.addEventListener('click', () => this.page(null));
@@ -146,15 +169,37 @@ export class Customs {
     const home = homeOf(this.app), meIn = h('button', { type: 'button', class: 'customs-row customs-me-in', 'data-customs': 'me-open' }, h('span', { class: 'customs-ic' }, '🧭'), h('span', { class: 'customs-main' }, h('span', { class: 'customs-name' }, L('What’s normal to me', 'Lo que es normal para mí')),
       h('span', { class: 'customs-note' }, home ? L('Compared with {0}: where daily life would surprise you the least and the most.', 'Comparado con {0}: dónde te sorprendería menos y más la vida diaria.', `${flagEmoji(this.app.data.meta[home]?.a2)} ${this.countryName(home)}`) : L('Say where you are from and see what would be different for you in any country.', 'Di de dónde eres y mira qué sería distinto para ti en cualquier país.'))), icon(Compass, 16));
     meIn.addEventListener('click', () => this.showMe());
+    const pastIn = h('button', { type: 'button', class: 'customs-row customs-me-in', 'data-customs': 'past-open' }, h('span', { class: 'customs-ic' }, '⏳'), h('span', { class: 'customs-main' }, h('span', { class: 'customs-name' }, L('Customs of the past', 'Costumbres del pasado')),
+      h('span', { class: 'customs-note' }, L('Rome, the Mexica, Edo Japan and many more: marriage, childhood, rank and strangers, and who you would have been.', 'Roma, los mexicas, el Japón de Edo y muchas más: matrimonio, infancia, rango y extranjeros, y quién habrías sido.'))));
+    pastIn.addEventListener('click', () => this.showPast('list'));
     body.replaceChildren(
       h('p', null, L('What is normal in one place can surprise, offend or even be a crime in another. Choose a country, or tap one on the map, for what to know there. Or tap a subject to see it across the world.', 'Lo que es normal en un lugar puede sorprender, ofender o hasta ser un delito en otro. Elige un país, o tócalo en el mapa, para saber qué conviene conocer allí. O toca un tema para verlo en todo el mundo.')),
-      pick, meIn,
+      pick, meIn, pastIn,
       ...THEMES.map((th) => h('section', { class: 'customs-theme' }, h('h3', { class: 'sec-title' }, `${th.icon} ${tx(th.name)}`),
         h('div', { class: 'customs-list' }, ...SUBJECTS.filter((s) => s.theme === th.id).map((s) => {
           const b = h('button', { type: 'button', class: 'customs-row', 'data-subject': s.id }, h('span', { class: 'customs-ic' }, s.icon), h('span', { class: 'customs-main' }, h('span', { class: 'customs-name' }, tx(s.name)), h('span', { class: 'customs-note' }, tx(s.what))), icon(MapIcon, 16));
           b.addEventListener('click', () => void this.show(s.id));
           return b;
         })))));
+  }
+
+  /** Customs of the past: the list, or a culture's page. */
+  private async renderPast(body: HTMLElement, id: string, now: boolean) {
+    const here = () => this.body === body && this.past === id;
+    try {
+      if (!cultures().length) { body.replaceChildren(h('p', { class: 'muted' }, L('Loading…', 'Cargando…'))); await loadPast(); }
+      const c = culture(id);
+      if (!here()) return;
+      if (!c) {
+        this.past = 'list';
+        body.replaceChildren(backTo(L('All the subjects', 'Todos los temas'), () => this.page(null)), h('h3', { class: 'customs-title' }, `⏳ ${L('Customs of the past', 'Costumbres del pasado')}`), pastList(this.app, this.toPast));
+        return;
+      }
+      const top = [backTo(L('All the cultures', 'Todas las culturas'), () => this.showPast('list')), h('h3', { class: 'customs-title', 'data-customs-culture': c.id }, `${c.icon} ${cultureName(c)}`)];
+      if (body.querySelector('[data-customs-culture]')?.getAttribute('data-customs-culture') !== c.id) body.replaceChildren(...top, h('p', { class: 'muted small' }, L('Loading…', 'Cargando…')));
+      const parts = await pastPage(this.app, c, this.toPast, now);
+      if (here()) body.replaceChildren(...top, ...parts.filter((x): x is HTMLElement => !!x));
+    } catch { if (here()) body.replaceChildren(h('p', null, L('It could not load. Check the connection and try again.', 'No se pudo cargar. Revisa la conexión e inténtalo de nuevo.'))); }
   }
 
   /** The travel guide's tab: the page of a city's country. */

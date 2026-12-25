@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 9136,
+ "count": 9204,
  "messages": [
   {
    "en": " (below sea level)",
@@ -62,7 +62,7 @@
    "en": "${0} a year",
    "es": "{0} US$ al año",
    "where": [
-    "src/then/lifepast.ts:244"
+    "src/then/lifepast.ts:246"
    ]
   },
   {
@@ -907,7 +907,7 @@
    "en": "; who reached 15 lived to about {0}",
    "es": "; quien llegaba a los 15 vivía hasta unos {0}",
    "where": [
-    "src/then/lifepast.ts:259"
+    "src/then/lifepast.ts:261"
    ]
   },
   {
@@ -1258,7 +1258,7 @@
    "en": "A colony, ruled from overseas",
    "es": "Una colonia, gobernada desde ultramar",
    "where": [
-    "src/then/lifepast.ts:171"
+    "src/then/lifepast.ts:173"
    ]
   },
   {
@@ -1426,7 +1426,7 @@
    "en": "A democracy",
    "es": "Una democracia",
    "where": [
-    "src/then/lifepast.ts:169"
+    "src/then/lifepast.ts:171"
    ]
   },
   {
@@ -1447,7 +1447,7 @@
    "en": "A dictatorship or one party",
    "es": "Una dictadura o un partido único",
    "where": [
-    "src/then/lifepast.ts:172"
+    "src/then/lifepast.ts:174"
    ]
   },
   {
@@ -1841,7 +1841,7 @@
    "en": "A kingdom",
    "es": "Un reino",
    "where": [
-    "src/then/lifepast.ts:164"
+    "src/then/lifepast.ts:166"
    ]
   },
   {
@@ -2387,6 +2387,13 @@
    ]
   },
   {
+   "en": "A rank for life",
+   "es": "Un rango de por vida",
+   "where": [
+    "src/customs/past-subjects.ts:20"
+   ]
+  },
+  {
    "en": "A relief in King Nyuserre’s sun temple shows the oldest known beekeeping: workers blowing smoke into stacked clay hives and sealing honey into jars.",
    "es": "Un relieve del templo solar del rey Niuserra muestra la apicultura más antigua que se conoce: trabajadores que echan humo en colmenas de barro apiladas y guardan la miel en jarras.",
    "where": [
@@ -2404,7 +2411,7 @@
    "en": "A republic: only some could vote",
    "es": "Una república: solo algunos votaban",
    "where": [
-    "src/then/lifepast.ts:168"
+    "src/then/lifepast.ts:170"
    ]
   },
   {
@@ -2853,7 +2860,7 @@
    "en": "A varied diet, with meat and sugar",
    "es": "Una dieta variada, con carne y azúcar",
    "where": [
-    "src/then/lifepast.ts:193"
+    "src/then/lifepast.ts:195"
    ]
   },
   {
@@ -3043,7 +3050,7 @@
    "en": "A year, in 2017 dollars with prices adjusted. Bare survival is about $900.",
    "es": "Al año, en dólares de 2017 ajustados por precios. Sobrevivir apenas cuesta unos 900 dólares.",
    "where": [
-    "src/layers/packs/lifepast.ts:323"
+    "src/layers/packs/lifepast.ts:328"
    ]
   },
   {
@@ -3398,7 +3405,7 @@
    "where": [
     "src/then/cities.ts:167",
     "src/then/cities.ts:210",
-    "src/then/lifepast.ts:273"
+    "src/then/lifepast.ts:275"
    ]
   },
   {
@@ -3426,14 +3433,21 @@
    "en": "About {0} cm",
    "es": "Unos {0} cm",
    "where": [
-    "src/then/lifepast.ts:271"
+    "src/then/lifepast.ts:273"
    ]
   },
   {
    "en": "About {0} in 100",
    "es": "Unos {0} de cada 100",
    "where": [
-    "src/then/lifepast.ts:262"
+    "src/then/lifepast.ts:264"
+   ]
+  },
+  {
+   "en": "About {0} in 100 children died before the age of 5, so many lives ended before all this.",
+   "es": "Unos {0} de cada 100 niños morían antes de los 5 años, así que muchas vidas terminaban antes de todo esto.",
+   "where": [
+    "src/customs/past-page.ts:115"
    ]
   },
   {
@@ -3454,21 +3468,21 @@
    "en": "About {0} years",
    "es": "Unos {0} años",
    "where": [
-    "src/then/lifepast.ts:260"
+    "src/then/lifepast.ts:262"
    ]
   },
   {
    "en": "About {0}%",
    "es": "Cerca del {0} %",
    "where": [
-    "src/then/lifepast.ts:269"
+    "src/then/lifepast.ts:271"
    ]
   },
   {
    "en": "About {0}% of the people",
    "es": "Cerca del {0} % de la gente",
    "where": [
-    "src/then/lifepast.ts:270"
+    "src/then/lifepast.ts:272"
    ]
   },
   {
@@ -3768,10 +3782,10 @@
    "es": "África",
    "where": [
     "src/app/i18n.ts:103",
+    "src/customs/past-page.ts:25",
     "src/master/master.ts:73",
     "src/play/hop.ts:32",
-    "src/play/names.ts:23",
-    "src/play/outline.ts:23"
+    "src/play/names.ts:23"
    ]
   },
   {
@@ -4482,6 +4496,14 @@
    ]
   },
   {
+   "en": "All the cultures",
+   "es": "Todas las culturas",
+   "where": [
+    "src/customs/panel.ts:198",
+    "src/customs/past-layer.ts:76"
+   ]
+  },
+  {
    "en": "All the customs",
    "es": "Todas las costumbres",
    "where": [
@@ -4514,8 +4536,9 @@
    "en": "All the subjects",
    "es": "Todos los temas",
    "where": [
-    "src/customs/panel.ts:129",
-    "src/customs/panel.ts:136"
+    "src/customs/panel.ts:152",
+    "src/customs/panel.ts:159",
+    "src/customs/panel.ts:195"
    ]
   },
   {
@@ -4971,7 +4994,7 @@
    "en": "An empire",
    "es": "Un imperio",
    "where": [
-    "src/then/lifepast.ts:165"
+    "src/then/lifepast.ts:167"
    ]
   },
   {
@@ -5997,10 +6020,24 @@
    ]
   },
   {
+   "en": "As a man",
+   "es": "Como hombre",
+   "where": [
+    "src/customs/past-page.ts:122"
+   ]
+  },
+  {
    "en": "As a student in Strasbourg, Goethe climbed the cathedral’s spire again and again to cure his fear of heights.",
    "es": "De estudiante en Estrasburgo, Goethe subía una y otra vez a la torre de la catedral para vencer su miedo a las alturas.",
    "where": [
     "src/learn/tours.ts:375"
+   ]
+  },
+  {
+   "en": "As a woman",
+   "es": "Como mujer",
+   "where": [
+    "src/customs/past-page.ts:122"
    ]
   },
   {
@@ -6752,6 +6789,13 @@
    ]
   },
   {
+   "en": "Avenging the killing of a relative by killing someone in return.",
+   "es": "Vengar la muerte de un familiar matando a alguien a cambio.",
+   "where": [
+    "src/customs/past-subjects.ts:17"
+   ]
+  },
+  {
    "en": "Average near-surface temperature over a year, land and sea.",
    "es": "Temperatura media del aire cerca de la superficie en un año.",
    "where": [
@@ -7121,7 +7165,7 @@
    "en": "Bands of families, no rulers",
    "es": "Grupos de familias, sin gobernantes",
    "where": [
-    "src/then/lifepast.ts:161"
+    "src/then/lifepast.ts:163"
    ]
   },
   {
@@ -7539,6 +7583,27 @@
    ]
   },
   {
+   "en": "Being a child",
+   "es": "Ser niño",
+   "where": [
+    "src/customs/past-page.ts:33"
+   ]
+  },
+  {
+   "en": "Being a foreigner",
+   "es": "Ser extranjero",
+   "where": [
+    "src/customs/past-page.ts:35"
+   ]
+  },
+  {
+   "en": "Being born noble, commoner or outcast by law, with hardly any way out.",
+   "es": "Nacer noble, plebeyo o marginado por ley, casi sin manera de salir de ahí.",
+   "where": [
+    "src/customs/past-subjects.ts:21"
+   ]
+  },
+  {
    "en": "Belgians turned homing into a sport, with long races and a new bird, the racing homer. Paul Julius Reuter flew stock prices by pigeon between Brussels and Aachen.",
    "es": "Los belgas convirtieron el regreso de las palomas al palomar en un deporte, con carreras largas y un ave nueva, la paloma mensajera de carreras. Paul Julius Reuter enviaba por paloma los precios de la bolsa entre Bruselas y Aquisgrán.",
    "where": [
@@ -7553,6 +7618,13 @@
    ]
   },
   {
+   "en": "Belief and sacrifice",
+   "es": "Creencias y sacrificios",
+   "where": [
+    "src/customs/past-page.ts:36"
+   ]
+  },
+  {
    "en": "Belief, power and the law",
    "es": "Creencias, poder y ley",
    "where": [
@@ -7563,7 +7635,7 @@
    "en": "Beliefs",
    "es": "Creencias",
    "where": [
-    "src/then/lifepast.ts:268"
+    "src/then/lifepast.ts:270"
    ]
   },
   {
@@ -7907,7 +7979,7 @@
    "en": "Better not",
    "es": "Mejor no",
    "where": [
-    "src/customs/panel.ts:21"
+    "src/customs/panel.ts:25"
    ]
   },
   {
@@ -8518,6 +8590,13 @@
    ]
   },
   {
+   "en": "Boy or girl by chance",
+   "es": "Niño o niña al azar",
+   "where": [
+    "src/customs/past-page.ts:122"
+   ]
+  },
+  {
    "en": "Boys at Harrow School, waiting for the rackets court, found that a punctured ball squashed against the walls. Their slower game became squash.",
    "es": "Los muchachos de Harrow School que esperaban turno en la cancha de rackets descubrieron que una pelota pinchada se aplastaba contra las paredes. Su juego más lento se convirtió en el squash.",
    "where": [
@@ -9032,6 +9111,13 @@
    "es": "Pollo a la mantequilla",
    "where": [
     "src/learn/tours.ts:296"
+   ]
+  },
+  {
+   "en": "Buying, owning and selling other people as slaves.",
+   "es": "Comprar, tener y vender a otras personas como esclavas.",
+   "where": [
+    "src/customs/past-subjects.ts:11"
    ]
   },
   {
@@ -10024,6 +10110,13 @@
    ]
   },
   {
+   "en": "Chance decides, by how many people were of each rank. Most lives were not the ones that history tells of.",
+   "es": "Decide el azar, según cuántas personas había de cada rango. La mayoría de las vidas no fueron las que cuenta la historia.",
+   "where": [
+    "src/customs/past-page.ts:128"
+   ]
+  },
+  {
    "en": "Chance overhead now",
    "es": "Probabilidad encima ahora",
    "where": [
@@ -10221,14 +10314,14 @@
    "en": "Chiefs and tribes",
    "es": "Jefes y tribus",
    "where": [
-    "src/then/lifepast.ts:162"
+    "src/then/lifepast.ts:164"
    ]
   },
   {
    "en": "Children dying before 5",
    "es": "Niños que morían antes de los 5",
    "where": [
-    "src/then/lifepast.ts:262"
+    "src/then/lifepast.ts:264"
    ]
   },
   {
@@ -10313,14 +10406,28 @@
    "en": "Choose a country",
    "es": "Elige un país",
    "where": [
-    "src/customs/panel.ts:143"
+    "src/customs/panel.ts:166"
    ]
   },
   {
    "en": "Choose a country…",
    "es": "Elige un país…",
    "where": [
-    "src/customs/panel.ts:143"
+    "src/customs/panel.ts:166"
+   ]
+  },
+  {
+   "en": "Choose a culture",
+   "es": "Elige una cultura",
+   "where": [
+    "src/customs/past-page.ts:59"
+   ]
+  },
+  {
+   "en": "Choose a culture…",
+   "es": "Elige una cultura…",
+   "where": [
+    "src/customs/past-page.ts:59"
    ]
   },
   {
@@ -10479,7 +10586,7 @@
    "en": "City-states",
    "es": "Ciudades-estado",
    "where": [
-    "src/then/lifepast.ts:163"
+    "src/then/lifepast.ts:165"
    ]
   },
   {
@@ -10970,6 +11077,7 @@
    "en": "Colour by",
    "es": "Colorear por",
    "where": [
+    "src/customs/past-layer.ts:44",
     "src/layers/packs/companies.ts:107",
     "src/layers/packs/green.ts:525",
     "src/layers/packs/heritage.ts:188",
@@ -11221,7 +11329,7 @@
    "en": "Compare with where I am",
    "es": "Comparar con dónde estoy",
    "where": [
-    "src/layers/packs/lifepast.ts:167"
+    "src/layers/packs/lifepast.ts:169"
    ]
   },
   {
@@ -11242,7 +11350,7 @@
    "en": "Compared with {0}: where daily life would surprise you the least and the most.",
    "es": "Comparado con {0}: dónde te sorprendería menos y más la vida diaria.",
    "where": [
-    "src/customs/panel.ts:147"
+    "src/customs/panel.ts:170"
    ]
   },
   {
@@ -11715,7 +11823,7 @@
    "en": "Could read",
    "es": "Sabían leer",
    "where": [
-    "src/then/lifepast.ts:269"
+    "src/then/lifepast.ts:271"
    ]
   },
   {
@@ -12254,6 +12362,13 @@
    ]
   },
   {
+   "en": "Cultures of the past, each where it was: who chose a husband, who was free, how foreigners were met, and what was a crime. Colour them by a subject such as slavery, human sacrifice or a rank for life.",
+   "es": "Culturas del pasado, cada una donde estuvo: quién elegía marido, quién era libre, cómo se recibía a los extranjeros y qué era delito. Dales color por un tema como la esclavitud, los sacrificios humanos o el rango de por vida.",
+   "where": [
+    "src/customs/past-layer.ts:40"
+   ]
+  },
+  {
    "en": "Curator",
    "es": "Curador",
    "where": [
@@ -12359,9 +12474,20 @@
    "en": "Customs",
    "es": "Costumbres",
    "where": [
-    "src/customs/panel.ts:48",
-    "src/customs/panel.ts:65",
+    "src/customs/panel.ts:55",
+    "src/customs/panel.ts:72",
     "src/guide/guide.ts:51"
+   ]
+  },
+  {
+   "en": "Customs of the past",
+   "es": "Costumbres del pasado",
+   "where": [
+    "src/customs/panel.ts:76",
+    "src/customs/panel.ts:172",
+    "src/customs/panel.ts:195",
+    "src/customs/past-layer.ts:34",
+    "src/customs/past-layer.ts:39"
    ]
   },
   {
@@ -12369,8 +12495,8 @@
    "es": "Costumbres del mundo",
    "where": [
     "src/customs/layer.ts:18",
-    "src/customs/panel.ts:44",
-    "src/customs/panel.ts:91"
+    "src/customs/panel.ts:51",
+    "src/customs/panel.ts:100"
    ]
   },
   {
@@ -13888,10 +14014,24 @@
    ]
   },
   {
+   "en": "Draw a life",
+   "es": "Sortear una vida",
+   "where": [
+    "src/customs/past-page.ts:101"
+   ]
+  },
+  {
    "en": "Draw a slice",
    "es": "Trazar un corte",
    "where": [
     "src/layers/packs/inside.ts:138"
+   ]
+  },
+  {
+   "en": "Draw another life",
+   "es": "Sortear otra vida",
+   "where": [
+    "src/customs/past-page.ts:118"
    ]
   },
   {
@@ -14459,6 +14599,13 @@
    ]
   },
   {
+   "en": "East Asia and the steppe",
+   "es": "Asia oriental y la estepa",
+   "where": [
+    "src/customs/past-page.ts:27"
+   ]
+  },
+  {
    "en": "East of the Mariana Islands, the old, cold Pacific plate sinks steeply under the Philippine Sea plate. Its trench holds the Challenger Deep, about 11 km below sea level, the deepest known point in the ocean. Water carried down by the sinking plate feeds the volcanoes of the Mariana Islands.",
    "es": "Al este de las islas Marianas, la placa del Pacífico, vieja y fría, se hunde con fuerte inclinación bajo la placa del Mar de Filipinas. Su fosa guarda el abismo Challenger, a unos 11 km bajo el nivel del mar, el punto más profundo conocido del océano. El agua que arrastra la placa al hundirse alimenta los volcanes de las islas Marianas.",
    "where": [
@@ -14740,7 +14887,7 @@
    "en": "Elections, but not free or fair",
    "es": "Elecciones, pero no libres ni justas",
    "where": [
-    "src/then/lifepast.ts:174"
+    "src/then/lifepast.ts:176"
    ]
   },
   {
@@ -14988,7 +15135,7 @@
    "en": "Enslaved or serfs",
    "es": "Esclavos o siervos",
    "where": [
-    "src/then/lifepast.ts:270"
+    "src/then/lifepast.ts:272"
    ]
   },
   {
@@ -15243,7 +15390,7 @@
    "en": "Etiquette",
    "es": "Etiqueta",
    "where": [
-    "src/customs/panel.ts:65"
+    "src/customs/panel.ts:72"
    ]
   },
   {
@@ -15281,10 +15428,10 @@
    "es": "Europa",
    "where": [
     "src/app/i18n.ts:101",
+    "src/customs/past-page.ts:24",
     "src/learn/tours.ts:91",
     "src/master/master.ts:73",
-    "src/play/hop.ts:32",
-    "src/play/names.ts:23"
+    "src/play/hop.ts:32"
    ]
   },
   {
@@ -15660,7 +15807,8 @@
    "en": "Everything, theme by theme",
    "es": "Todo, tema por tema",
    "where": [
-    "src/customs/panel.ts:180"
+    "src/customs/panel.ts:225",
+    "src/customs/past-page.ts:155"
    ]
   },
   {
@@ -15668,6 +15816,13 @@
    "es": "Excavado y documentado",
    "where": [
     "src/city3d/sure.ts:8"
+   ]
+  },
+  {
+   "en": "Executions held in public, with a crowd watching.",
+   "es": "Ejecuciones en público, con gente que va a mirar.",
+   "where": [
+    "src/customs/past-subjects.ts:23"
    ]
   },
   {
@@ -16749,7 +16904,7 @@
    "en": "Fish and sea mammals",
    "es": "Pescado y mamíferos marinos",
    "where": [
-    "src/then/lifepast.ts:191"
+    "src/then/lifepast.ts:193"
    ]
   },
   {
@@ -17251,10 +17406,24 @@
    ]
   },
   {
+   "en": "For a man",
+   "es": "Para un hombre",
+   "where": [
+    "src/customs/past-page.ts:114"
+   ]
+  },
+  {
    "en": "For a second or two as the Sun sets over a clear, flat horizon (the sea is best), its last sliver turns green: the air bends green light a little more than red.",
    "es": "Durante uno o dos segundos, al ponerse el Sol sobre un horizonte limpio y plano (el mar es lo mejor), su último borde se vuelve verde: el aire desvía la luz verde un poco más que la roja.",
    "where": [
     "src/air/sky.ts:79"
+   ]
+  },
+  {
+   "en": "For a woman",
+   "es": "Para una mujer",
+   "where": [
+    "src/customs/past-page.ts:91"
    ]
   },
   {
@@ -17562,14 +17731,14 @@
    "en": "Free elections",
    "es": "Elecciones libres",
    "where": [
-    "src/then/lifepast.ts:175"
+    "src/then/lifepast.ts:177"
    ]
   },
   {
    "en": "Free elections and strong rights",
    "es": "Elecciones libres y derechos firmes",
    "where": [
-    "src/then/lifepast.ts:176"
+    "src/then/lifepast.ts:178"
    ]
   },
   {
@@ -17619,7 +17788,7 @@
    "en": "From 1800, elections and rights by Regimes of the World (V-Dem), for places without a written history here.",
    "es": "Desde 1800, elecciones y derechos según Regimes of the World (V-Dem), para los lugares sin una historia escrita aquí.",
    "where": [
-    "src/layers/packs/lifepast.ts:331"
+    "src/layers/packs/lifepast.ts:336"
    ]
   },
   {
@@ -18444,7 +18613,7 @@
    "en": "Gapminder (life expectancy, income, children), {0}",
    "es": "Gapminder (esperanza de vida, ingreso, niños), {0}",
    "where": [
-    "src/then/lifepast.ts:282"
+    "src/then/lifepast.ts:284"
    ]
   },
   {
@@ -18777,14 +18946,14 @@
    "en": "Go back in time and see how people lived: where you would have wanted to live, life expectancy, income, what people ate, who ruled and what languages they spoke, compared with home today.",
    "es": "Retrocede en el tiempo y mira cómo vivía la gente: dónde habrías querido vivir, la esperanza de vida, el ingreso, qué se comía, quién gobernaba y qué lenguas se hablaban, comparado con tu país hoy.",
    "where": [
-    "src/layers/packs/lifepast.ts:199"
+    "src/layers/packs/lifepast.ts:204"
    ]
   },
   {
    "en": "Go back in time to see what people ate in each place.",
    "es": "Retrocede en el tiempo para ver qué se comía en cada lugar.",
    "where": [
-    "src/layers/packs/lifepast.ts:276"
+    "src/layers/packs/lifepast.ts:281"
    ]
   },
   {
@@ -19027,7 +19196,7 @@
    "en": "Good to know",
    "es": "Conviene saber",
    "where": [
-    "src/customs/panel.ts:176"
+    "src/customs/panel.ts:221"
    ]
   },
   {
@@ -19055,15 +19224,15 @@
    "en": "Government",
    "es": "Gobierno",
    "where": [
-    "src/layers/packs/lifepast.ts:192",
-    "src/then/lifepast.ts:266"
+    "src/layers/packs/lifepast.ts:197",
+    "src/then/lifepast.ts:268"
    ]
   },
   {
    "en": "Government, {0}",
    "es": "Gobierno, {0}",
    "where": [
-    "src/layers/packs/lifepast.ts:329"
+    "src/layers/packs/lifepast.ts:334"
    ]
   },
   {
@@ -19937,7 +20106,7 @@
    "en": "Height of men",
    "es": "Estatura de los hombres",
    "where": [
-    "src/then/lifepast.ts:271"
+    "src/then/lifepast.ts:273"
    ]
   },
   {
@@ -21019,10 +21188,17 @@
    ]
   },
   {
+   "en": "How people lived by custom in {0} cultures of the past: who chose the husband, what became of an unwanted baby, how a foreigner was met, who was born free. Choose one, or let chance give you a life.",
+   "es": "Cómo vivía la gente según sus costumbres en {0} culturas del pasado: quién elegía al marido, qué pasaba con un bebé no deseado, cómo se recibía a un extranjero, quién nacía libre. Elige una, o deja que el azar te dé una vida.",
+   "where": [
+    "src/customs/past-page.ts:66"
+   ]
+  },
+  {
    "en": "How people lived in each place of the date’s map",
    "es": "Cómo vivía la gente en cada lugar del mapa de la fecha",
    "where": [
-    "src/layers/packs/lifepast.ts:202"
+    "src/layers/packs/lifepast.ts:207"
    ]
   },
   {
@@ -21178,6 +21354,13 @@
    ]
   },
   {
+   "en": "Human sacrifice",
+   "es": "Sacrificios humanos",
+   "where": [
+    "src/customs/past-subjects.ts:12"
+   ]
+  },
+  {
    "en": "Humayun’s Tomb, 1565",
    "es": "La tumba de Humayun, 1565",
    "where": [
@@ -21260,6 +21443,13 @@
    "es": "Hurlingham, 1874",
    "where": [
     "src/learn/tours.ts:884"
+   ]
+  },
+  {
+   "en": "Hurting an accused person or a witness to get the truth.",
+   "es": "Hacer sufrir a un acusado o a un testigo para sacarle la verdad.",
+   "where": [
+    "src/customs/past-subjects.ts:19"
    ]
   },
   {
@@ -22097,7 +22287,7 @@
    "en": "In between",
    "es": "En medio",
    "where": [
-    "src/layers/packs/lifepast.ts:308"
+    "src/layers/packs/lifepast.ts:313"
    ]
   },
   {
@@ -22833,14 +23023,14 @@
    "en": "Income per person",
    "es": "Ingreso por persona",
    "where": [
-    "src/then/lifepast.ts:263"
+    "src/then/lifepast.ts:265"
    ]
   },
   {
    "en": "Income per person, {0}",
    "es": "Ingreso por persona, {0}",
    "where": [
-    "src/layers/packs/lifepast.ts:321"
+    "src/layers/packs/lifepast.ts:326"
    ]
   },
   {
@@ -23370,7 +23560,8 @@
    "en": "It could not load. Check the connection and try again.",
    "es": "No se pudo cargar. Revisa la conexión e inténtalo de nuevo.",
    "where": [
-    "src/customs/panel.ts:94",
+    "src/customs/panel.ts:103",
+    "src/customs/panel.ts:202",
     "src/religions/panel.ts:97"
    ]
   },
@@ -23771,6 +23962,14 @@
    "es": "Sus columnas están donde se encontraron. Qué altura tenía la sala y cómo era su techo está reconstruido.",
    "where": [
     "src/city3d/sure.ts:17"
+   ]
+  },
+  {
+   "en": "Its customs, and who you would have been",
+   "es": "Sus costumbres, y quién habrías sido",
+   "where": [
+    "src/customs/past-layer.ts:34",
+    "src/layers/packs/lifepast.ts:173"
    ]
   },
   {
@@ -24541,6 +24740,13 @@
    ]
   },
   {
+   "en": "Killing people for the gods, or to go with a dead ruler.",
+   "es": "Matar personas para los dioses, o para acompañar a un gobernante muerto.",
+   "where": [
+    "src/customs/past-subjects.ts:13"
+   ]
+  },
+  {
    "en": "Kind",
    "es": "Tipo",
    "where": [
@@ -25015,7 +25221,7 @@
    "en": "Language families, {0}",
    "es": "Familias de lenguas, {0}",
    "where": [
-    "src/layers/packs/lifepast.ts:333"
+    "src/layers/packs/lifepast.ts:338"
    ]
   },
   {
@@ -25047,7 +25253,7 @@
     "src/fill/fill.ts:57",
     "src/guide/guide.ts:608",
     "src/layers/packs/facts.ts:107",
-    "src/layers/packs/lifepast.ts:193"
+    "src/layers/packs/lifepast.ts:198"
    ]
   },
   {
@@ -25313,7 +25519,7 @@
    "en": "Laws change. Before you travel, check your government’s advice for this country.",
    "es": "Las leyes cambian. Antes de viajar, revisa los consejos de tu gobierno para este país.",
    "where": [
-    "src/customs/panel.ts:192"
+    "src/customs/panel.ts:237"
    ]
   },
   {
@@ -25425,6 +25631,13 @@
    ]
   },
   {
+   "en": "Leaving a newborn to its fate",
+   "es": "Abandonar a un recién nacido",
+   "where": [
+    "src/customs/past-subjects.ts:14"
+   ]
+  },
+  {
    "en": "Leaving a tip",
    "es": "Dejar propina",
    "where": [
@@ -25436,6 +25649,13 @@
    "es": "Dejar propina después de comer en un restaurante.",
    "where": [
     "src/customs/subjects.ts:47"
+   ]
+  },
+  {
+   "en": "Leaving an unwanted baby to die, or for a stranger to take.",
+   "es": "Dejar morir a un bebé no deseado, o dejarlo para que se lo lleve un extraño.",
+   "where": [
+    "src/customs/past-subjects.ts:15"
    ]
   },
   {
@@ -25697,7 +25917,7 @@
    "en": "Life expectancy",
    "es": "Esperanza de vida",
    "where": [
-    "src/layers/packs/lifepast.ts:189",
+    "src/layers/packs/lifepast.ts:194",
     "src/tools/tools.ts:185"
    ]
   },
@@ -25705,14 +25925,14 @@
    "en": "Life expectancy at birth",
    "es": "Esperanza de vida al nacer",
    "where": [
-    "src/then/lifepast.ts:260"
+    "src/then/lifepast.ts:262"
    ]
   },
   {
    "en": "Life expectancy at birth, {0}",
    "es": "Esperanza de vida al nacer, {0}",
    "where": [
-    "src/layers/packs/lifepast.ts:314"
+    "src/layers/packs/lifepast.ts:319"
    ]
   },
   {
@@ -25726,22 +25946,22 @@
    "en": "Life expectancy, income, freedom, reading and peace together, out of 100. Tap a place to compare it with home.",
    "es": "La esperanza de vida, el ingreso, la libertad, la lectura y la paz juntas, sobre 100. Toca un lugar para compararlo con tu país.",
    "where": [
-    "src/layers/packs/lifepast.ts:309"
+    "src/layers/packs/lifepast.ts:314"
    ]
   },
   {
    "en": "Life in the past",
    "es": "La vida en el pasado",
    "where": [
-    "src/layers/packs/lifepast.ts:198",
-    "src/layers/packs/lifepast.ts:265"
+    "src/layers/packs/lifepast.ts:203",
+    "src/layers/packs/lifepast.ts:270"
    ]
   },
   {
    "en": "Life in {0}",
    "es": "La vida en {0}",
    "where": [
-    "src/layers/packs/lifepast.ts:173"
+    "src/layers/packs/lifepast.ts:178"
    ]
   },
   {
@@ -26326,10 +26546,10 @@
    "es": "Cargando…",
    "where": [
     "src/addons/panel.ts:211",
-    "src/customs/panel.ts:92",
-    "src/customs/panel.ts:171",
-    "src/guide/guide.ts:454",
-    "src/layers/packs/lifepast.ts:265"
+    "src/customs/panel.ts:101",
+    "src/customs/panel.ts:190",
+    "src/customs/panel.ts:199",
+    "src/customs/panel.ts:216"
    ]
   },
   {
@@ -26663,7 +26883,7 @@
    "en": "Lords and vassals",
    "es": "Señores y vasallos",
    "where": [
-    "src/then/lifepast.ts:167"
+    "src/then/lifepast.ts:169"
    ]
   },
   {
@@ -27263,7 +27483,7 @@
    "en": "Maize, beans and squash",
    "es": "Maíz, frijoles y calabaza",
    "where": [
-    "src/then/lifepast.ts:188"
+    "src/then/lifepast.ts:190"
    ]
   },
   {
@@ -27395,7 +27615,7 @@
    "en": "Manners",
    "es": "Modales",
    "where": [
-    "src/customs/panel.ts:65"
+    "src/customs/panel.ts:72"
    ]
   },
   {
@@ -27668,6 +27888,20 @@
    "es": "Mercado",
    "where": [
     "src/fill/where-text.ts:80"
+   ]
+  },
+  {
+   "en": "Marriage",
+   "es": "El matrimonio",
+   "where": [
+    "src/customs/past-page.ts:32"
+   ]
+  },
+  {
+   "en": "Marriage, childhood, rank and strangers in other times, and who you would have been",
+   "es": "El matrimonio, la infancia, el rango y los extranjeros en otras épocas, y quién habrías sido",
+   "where": [
+    "src/customs/panel.ts:77"
    ]
   },
   {
@@ -27958,7 +28192,7 @@
    "en": "May surprise you",
    "es": "Puede sorprenderte",
    "where": [
-    "src/customs/panel.ts:21"
+    "src/customs/panel.ts:25"
    ]
   },
   {
@@ -28078,7 +28312,7 @@
    "en": "Meat and milk of herds",
    "es": "Carne y leche de los rebaños",
    "where": [
-    "src/then/lifepast.ts:190"
+    "src/then/lifepast.ts:192"
    ]
   },
   {
@@ -28620,7 +28854,7 @@
    "en": "Millet and sorghum",
    "es": "Mijo y sorgo",
    "where": [
-    "src/then/lifepast.ts:187"
+    "src/then/lifepast.ts:189"
    ]
   },
   {
@@ -29144,7 +29378,7 @@
    "en": "Most of the gap with today is children: many died before 5. Those who grew up often lived into their 50s or 60s.",
    "es": "Casi toda la diferencia con hoy son los niños: muchos morían antes de los 5. Quienes crecían solían vivir hasta los 50 o 60.",
    "where": [
-    "src/layers/packs/lifepast.ts:316"
+    "src/layers/packs/lifepast.ts:321"
    ]
   },
   {
@@ -31100,7 +31334,7 @@
    "en": "No real elections",
    "es": "Sin elecciones reales",
    "where": [
-    "src/then/lifepast.ts:173"
+    "src/then/lifepast.ts:175"
    ]
   },
   {
@@ -31292,7 +31526,7 @@
    "en": "Nomad tribes under a khan",
    "es": "Tribus nómadas bajo un kan",
    "where": [
-    "src/then/lifepast.ts:170"
+    "src/then/lifepast.ts:172"
    ]
   },
   {
@@ -31741,6 +31975,20 @@
    ]
   },
   {
+   "en": "Not born to it: captured, sold or in debt.",
+   "es": "No se nacía en ella: por captura, venta o deudas.",
+   "where": [
+    "src/customs/past-page.ts:87"
+   ]
+  },
+  {
+   "en": "Not born to it: chosen or trained.",
+   "es": "No se nacía en ella: se elegía o se aprendía.",
+   "where": [
+    "src/customs/past-page.ts:86"
+   ]
+  },
+  {
    "en": "Not built yet",
    "es": "Aún sin construir",
    "where": [
@@ -31779,7 +32027,7 @@
    "en": "Not everyone, not everywhere",
    "es": "No todos, ni en todas partes",
    "where": [
-    "src/customs/panel.ts:187"
+    "src/customs/panel.ts:232"
    ]
   },
   {
@@ -31788,6 +32036,14 @@
    "where": [
     "src/then/cities.ts:177",
     "src/then/cities.ts:206"
+   ]
+  },
+  {
+   "en": "Not free",
+   "es": "Sin libertad",
+   "where": [
+    "src/customs/past-page.ts:91",
+    "src/customs/past-page.ts:110"
    ]
   },
   {
@@ -31812,10 +32068,31 @@
    ]
   },
   {
+   "en": "Not known",
+   "es": "No se sabe",
+   "where": [
+    "src/customs/past-layer.ts:64"
+   ]
+  },
+  {
    "en": "Not known before {0}",
    "es": "No se sabe antes de {0}",
    "where": [
     "src/layers/packs/inside.ts:348"
+   ]
+  },
+  {
+   "en": "Not known well enough ({0})",
+   "es": "No se sabe lo suficiente ({0})",
+   "where": [
+    "src/customs/past-layer.ts:71"
+   ]
+  },
+  {
+   "en": "Not known well enough to say: {0}.",
+   "es": "No se sabe lo suficiente para decirlo: {0}.",
+   "where": [
+    "src/customs/past-page.ts:161"
    ]
   },
   {
@@ -32139,6 +32416,13 @@
    ]
   },
   {
+   "en": "Nothing: only where they were",
+   "es": "Nada: solo dónde estuvieron",
+   "where": [
+    "src/customs/past-layer.ts:45"
+   ]
+  },
+  {
    "en": "Notre-Dame de Paris",
    "es": "Notre-Dame de París",
    "where": [
@@ -32348,6 +32632,7 @@
    "es": "Oceanía",
    "where": [
     "src/app/i18n.ts:106",
+    "src/customs/past-page.ts:29",
     "src/master/master.ts:74",
     "src/play/names.ts:23",
     "src/play/outline.ts:23"
@@ -32379,6 +32664,13 @@
    "es": "Octubre · el desierto florido",
    "where": [
     "src/learn/tours.ts:1150"
+   ]
+  },
+  {
+   "en": "Of every 1,000 people, about how many were of each rank. Tap one to read its life.",
+   "es": "De cada 1000 personas, cuántas eran más o menos de cada rango. Toca uno para leer su vida.",
+   "where": [
+    "src/customs/past-page.ts:153"
    ]
   },
   {
@@ -33737,7 +34029,7 @@
    "en": "Other families",
    "es": "Otras familias",
    "where": [
-    "src/then/lifepast.ts:239"
+    "src/then/lifepast.ts:241"
    ]
   },
   {
@@ -34076,6 +34368,13 @@
    "es": "Propiedad",
    "where": [
     "src/companies/companies.ts:116"
+   ]
+  },
+  {
+   "en": "Owning people",
+   "es": "Tener esclavos",
+   "where": [
+    "src/customs/past-subjects.ts:10"
    ]
   },
   {
@@ -34657,6 +34956,13 @@
    ]
   },
   {
+   "en": "Paying for a marriage",
+   "es": "Pagar por un matrimonio",
+   "where": [
+    "src/customs/past-subjects.ts:24"
+   ]
+  },
+  {
    "en": "Peak",
    "es": "Pico",
    "where": [
@@ -34755,7 +35061,7 @@
     "src/fill/fill.ts:59",
     "src/guide/guide.ts:50",
     "src/layers/packs/heritage.ts:554",
-    "src/then/lifepast.ts:273",
+    "src/then/lifepast.ts:275",
     "src/then/machine.ts:967"
    ]
   },
@@ -36211,7 +36517,7 @@
    "en": "Potatoes, cassava, yams, taro",
    "es": "Papas, yuca, ñame, taro",
    "where": [
-    "src/then/lifepast.ts:189"
+    "src/then/lifepast.ts:191"
    ]
   },
   {
@@ -36792,6 +37098,13 @@
    "es": "Al azar",
    "where": [
     "src/master/master.ts:82"
+   ]
+  },
+  {
+   "en": "Rank, law and punishment",
+   "es": "Rango, ley y castigo",
+   "where": [
+    "src/customs/past-page.ts:37"
    ]
   },
   {
@@ -37632,7 +37945,7 @@
    "en": "Rice",
    "es": "Arroz",
    "where": [
-    "src/then/lifepast.ts:186"
+    "src/then/lifepast.ts:188"
    ]
   },
   {
@@ -38094,6 +38407,13 @@
    ]
   },
   {
+   "en": "Rome, the Mexica, Edo Japan and many more: marriage, childhood, rank and strangers, and who you would have been.",
+   "es": "Roma, los mexicas, el Japón de Edo y muchas más: matrimonio, infancia, rango y extranjeros, y quién habrías sido.",
+   "where": [
+    "src/customs/panel.ts:173"
+   ]
+  },
+  {
    "en": "Rome’s port, with its blocks of flats, warehouses, temples and theatre, to fly over or walk through. Its people and ships come next.",
    "es": "El puerto de Roma, con sus bloques de viviendas, almacenes, templos y teatro, para sobrevolarlo o recorrerlo a pie. Su gente y sus barcos llegarán después.",
    "where": [
@@ -38127,7 +38447,7 @@
    "en": "Rough estimates. Sources: {0}",
    "es": "Estimaciones aproximadas. Fuentes: {0}",
    "where": [
-    "src/layers/packs/lifepast.ts:171"
+    "src/layers/packs/lifepast.ts:176"
    ]
   },
   {
@@ -38238,7 +38558,7 @@
    "en": "Ruled by priests or religious law",
    "es": "Gobernado por sacerdotes o la ley religiosa",
    "where": [
-    "src/then/lifepast.ts:166"
+    "src/then/lifepast.ts:168"
    ]
   },
   {
@@ -38801,7 +39121,7 @@
    "en": "Say where you are from and see what would be different for you in any country.",
    "es": "Di de dónde eres y mira qué sería distinto para ti en cualquier país.",
    "where": [
-    "src/customs/panel.ts:147"
+    "src/customs/panel.ts:170"
    ]
   },
   {
@@ -39264,7 +39584,7 @@
    "en": "Section",
    "es": "Sección",
    "where": [
-    "src/customs/panel.ts:66"
+    "src/customs/panel.ts:73"
    ]
   },
   {
@@ -39427,7 +39747,7 @@
    "where": [
     "src/addons/cards.ts:67",
     "src/customs/me.ts:93",
-    "src/customs/panel.ts:198",
+    "src/customs/panel.ts:243",
     "src/learn/learn.ts:2682"
    ]
   },
@@ -39512,10 +39832,24 @@
    ]
   },
   {
+   "en": "See the world of its time",
+   "es": "Ver el mundo de su época",
+   "where": [
+    "src/customs/past-page.ts:143"
+   ]
+  },
+  {
    "en": "See them on GBIF",
    "es": "Verlos en GBIF",
    "where": [
     "src/layers/packs/geology.ts:358"
+   ]
+  },
+  {
+   "en": "See them on the map",
+   "es": "Verlas en el mapa",
+   "where": [
+    "src/customs/past-page.ts:64"
    ]
   },
   {
@@ -41493,6 +41827,13 @@
    ]
   },
   {
+   "en": "South and Southeast Asia",
+   "es": "Sur y sudeste de Asia",
+   "where": [
+    "src/customs/past-page.ts:26"
+   ]
+  },
+  {
    "en": "South magnetic pole",
    "es": "Polo sur magnético",
    "where": [
@@ -41984,7 +42325,7 @@
    "en": "Standard of living",
    "es": "Nivel de vida",
    "where": [
-    "src/layers/packs/lifepast.ts:190"
+    "src/layers/packs/lifepast.ts:195"
    ]
   },
   {
@@ -43055,6 +43396,13 @@
    ]
   },
   {
+   "en": "Taking revenge yourself",
+   "es": "Vengarse por mano propia",
+   "where": [
+    "src/customs/past-subjects.ts:16"
+   ]
+  },
+  {
    "en": "Talc",
    "es": "Talco",
    "where": [
@@ -43242,7 +43590,7 @@
    "en": "Tap a place for who ruled and how.",
    "es": "Toca un lugar para ver quién gobernaba y cómo.",
    "where": [
-    "src/layers/packs/lifepast.ts:331"
+    "src/layers/packs/lifepast.ts:336"
    ]
   },
   {
@@ -43422,6 +43770,13 @@
    "es": "Toca uno para ver sus obras más conocidas y la guía de arte de la ciudad. De cerca, los museos que se enciman se separan.",
    "where": [
     "src/layers/packs/artmap.ts:64"
+   ]
+  },
+  {
+   "en": "Tap one for its customs and who you would have been. With a date in the Time machine: those of that time.",
+   "es": "Toca una para ver sus costumbres y quién habrías sido. Con una fecha en la máquina del tiempo: las de esa época.",
+   "where": [
+    "src/customs/past-layer.ts:75"
    ]
   },
   {
@@ -44261,6 +44616,7 @@
    "en": "The Americas",
    "es": "América",
    "where": [
+    "src/customs/past-page.ts:28",
     "src/learn/tours.ts:629"
    ]
   },
@@ -45411,6 +45767,13 @@
    ]
   },
   {
+   "en": "The Mediterranean",
+   "es": "El Mediterráneo",
+   "where": [
+    "src/customs/past-page.ts:23"
+   ]
+  },
+  {
    "en": "The Mediterranean (Cs)",
    "es": "El Mediterráneo (Cs)",
    "where": [
@@ -45610,6 +45973,13 @@
    "es": "El Estado nazi construyó el Estadio Olímpico para más de 100 000 espectadores. Hoy la calle de enfrente se llama Jesse-Owens-Allee, y el estadio renovado acogió la final del Mundial de 2006.",
    "where": [
     "src/learn/tours.ts:241"
+   ]
+  },
+  {
+   "en": "The Near East and Persia",
+   "es": "Cercano Oriente y Persia",
+   "where": [
+    "src/customs/past-page.ts:22"
    ]
   },
   {
@@ -46509,7 +46879,7 @@
    "en": "The best places then",
    "es": "Los mejores lugares entonces",
    "where": [
-    "src/layers/packs/lifepast.ts:308"
+    "src/layers/packs/lifepast.ts:313"
    ]
   },
   {
@@ -47012,6 +47382,13 @@
    ]
   },
   {
+   "en": "The cultures of that time",
+   "es": "Las culturas de esa época",
+   "where": [
+    "src/customs/past-layer.ts:43"
+   ]
+  },
+  {
    "en": "The customers",
    "es": "Los clientes",
    "where": [
@@ -47290,7 +47667,7 @@
    "en": "The family of the language most people spoke. Tap a place for the languages themselves.",
    "es": "La familia de la lengua que hablaba la mayoría. Toca un lugar para ver las lenguas.",
    "where": [
-    "src/layers/packs/lifepast.ts:334"
+    "src/layers/packs/lifepast.ts:339"
    ]
   },
   {
@@ -47897,6 +48274,13 @@
    ]
   },
   {
+   "en": "The groom’s family paying for the bride, or hers sending goods with her.",
+   "es": "Que la familia del novio pague por la novia, o que la de ella la envíe con bienes.",
+   "where": [
+    "src/customs/past-subjects.ts:25"
+   ]
+  },
+  {
    "en": "The ground here is about {0} up: a breath holds {1} of the oxygen it would at the sea shore. The top of the weather is about {2} up.",
    "es": "El suelo aquí está a unos {0}: una respiración tiene {1} del oxígeno que tendría en la costa. El techo del clima está a unos {2}.",
    "where": [
@@ -47956,7 +48340,7 @@
    "en": "The hardest places then",
    "es": "Los lugares más duros entonces",
    "where": [
-    "src/layers/packs/lifepast.ts:308"
+    "src/layers/packs/lifepast.ts:313"
    ]
   },
   {
@@ -48272,7 +48656,7 @@
    "en": "The law",
    "es": "La ley",
    "where": [
-    "src/customs/panel.ts:21"
+    "src/customs/panel.ts:25"
    ]
   },
   {
@@ -48335,7 +48719,7 @@
    "en": "The levels say how most adults in the towns and cities see each thing today. They come from laws, government travel advice, surveys and cultural guides, and they simplify: people differ.",
    "es": "Los niveles dicen cómo ve hoy cada cosa la mayoría de los adultos de pueblos y ciudades. Salen de leyes, consejos oficiales de viaje, encuestas y guías culturales, y simplifican: la gente no es toda igual.",
    "where": [
-    "src/customs/panel.ts:190"
+    "src/customs/panel.ts:235"
    ]
   },
   {
@@ -48479,7 +48863,7 @@
    "en": "The main food of most people. Tap a place for what was on the table.",
    "es": "El alimento principal de la mayoría. Toca un lugar para ver qué había en la mesa.",
    "where": [
-    "src/layers/packs/lifepast.ts:327"
+    "src/layers/packs/lifepast.ts:332"
    ]
   },
   {
@@ -49313,7 +49697,7 @@
    "en": "The score weighs life expectancy (35%), income (30%), freedom from slavery and serfdom (15%), reading (10%) and peace (10%).",
    "es": "La puntuación pondera la esperanza de vida (35 %), el ingreso (30 %), la libertad frente a la esclavitud y la servidumbre (15 %), la lectura (10 %) y la paz (10 %).",
    "where": [
-    "src/layers/packs/lifepast.ts:172"
+    "src/layers/packs/lifepast.ts:177"
    ]
   },
   {
@@ -50923,7 +51307,7 @@
    "en": "This filter shows the places of the border maps, from 10,000 BC.",
    "es": "Este filtro muestra los lugares de los mapas de fronteras, desde el 10 000 a. C.",
    "where": [
-    "src/layers/packs/lifepast.ts:280"
+    "src/layers/packs/lifepast.ts:285"
    ]
   },
   {
@@ -51835,7 +52219,7 @@
    "en": "Today, by country. Go back in time to see how people lived then, and where you would have wanted to live.",
    "es": "Hoy, por país. Retrocede en el tiempo para ver cómo vivía la gente entonces y dónde habrías querido vivir.",
    "where": [
-    "src/layers/packs/lifepast.ts:275"
+    "src/layers/packs/lifepast.ts:280"
    ]
   },
   {
@@ -52150,6 +52534,13 @@
    "es": "Toronto, 1975",
    "where": [
     "src/learn/tours.ts:379"
+   ]
+  },
+  {
+   "en": "Torture in court",
+   "es": "Tortura en los juicios",
+   "where": [
+    "src/customs/past-subjects.ts:18"
    ]
   },
   {
@@ -54378,6 +54769,13 @@
    ]
   },
   {
+   "en": "Watching an execution",
+   "es": "Ir a ver una ejecución",
+   "where": [
+    "src/customs/past-subjects.ts:22"
+   ]
+  },
+  {
    "en": "Water and floods",
    "es": "Agua e inundaciones",
    "where": [
@@ -54486,7 +54884,7 @@
    "en": "We found no good source on: {0}.",
    "es": "No encontramos una buena fuente sobre: {0}.",
    "where": [
-    "src/customs/panel.ts:186"
+    "src/customs/panel.ts:231"
    ]
   },
   {
@@ -54500,7 +54898,7 @@
    "en": "We have nothing about its customs yet.",
    "es": "Todavía no tenemos nada sobre sus costumbres.",
    "where": [
-    "src/customs/panel.ts:170"
+    "src/customs/panel.ts:215"
    ]
   },
   {
@@ -54807,7 +55205,7 @@
    "en": "What is normal in one place can surprise, offend or even be a crime in another. Choose a country, or tap one on the map, for what to know there. Or tap a subject to see it across the world.",
    "es": "Lo que es normal en un lugar puede sorprender, ofender o hasta ser un delito en otro. Elige un país, o tócalo en el mapa, para saber qué conviene conocer allí. O toca un tema para verlo en todo el mundo.",
    "where": [
-    "src/customs/panel.ts:150"
+    "src/customs/panel.ts:176"
    ]
   },
   {
@@ -54858,7 +55256,7 @@
    "en": "What is usual, frowned upon or against the law, country by country",
    "es": "Qué es habitual, mal visto o ilegal, país por país",
    "where": [
-    "src/customs/panel.ts:66"
+    "src/customs/panel.ts:73"
    ]
   },
   {
@@ -54974,6 +55372,13 @@
    ]
   },
   {
+   "en": "What may surprise you",
+   "es": "Lo que puede sorprenderte",
+   "where": [
+    "src/customs/past-page.ts:151"
+   ]
+  },
+  {
    "en": "What past civilizations gave the world that we still use, how it travelled and who uses it today: {0} things from {1} civilizations.",
    "es": "Lo que las civilizaciones del pasado le dieron al mundo y que aún usamos, cómo viajó y quién lo usa hoy: {0} cosas de {1} civilizaciones.",
    "where": [
@@ -54984,16 +55389,16 @@
    "en": "What people ate",
    "es": "Qué se comía",
    "where": [
-    "src/layers/packs/lifepast.ts:191",
-    "src/layers/packs/lifepast.ts:276",
-    "src/then/lifepast.ts:264"
+    "src/layers/packs/lifepast.ts:196",
+    "src/layers/packs/lifepast.ts:281",
+    "src/then/lifepast.ts:266"
    ]
   },
   {
    "en": "What people ate in {0}",
    "es": "Qué se comía en {0}",
    "where": [
-    "src/layers/packs/lifepast.ts:326"
+    "src/layers/packs/lifepast.ts:331"
    ]
   },
   {
@@ -55029,6 +55434,13 @@
    "es": "De qué está hecha la corteza",
    "where": [
     "src/geology/rocks.ts:281"
+   ]
+  },
+  {
+   "en": "What the past allowed",
+   "es": "Lo que el pasado permitía",
+   "where": [
+    "src/customs/past-subjects.ts:5"
    ]
   },
   {
@@ -55176,9 +55588,9 @@
    "en": "What’s normal to me",
    "es": "Lo que es normal para mí",
    "where": [
-    "src/customs/panel.ts:67",
-    "src/customs/panel.ts:131",
-    "src/customs/panel.ts:146"
+    "src/customs/panel.ts:74",
+    "src/customs/panel.ts:154",
+    "src/customs/panel.ts:169"
    ]
   },
   {
@@ -55200,7 +55612,7 @@
    "en": "Wheat and barley",
    "es": "Trigo y cebada",
    "where": [
-    "src/then/lifepast.ts:185"
+    "src/then/lifepast.ts:187"
    ]
   },
   {
@@ -55209,9 +55621,9 @@
    "where": [
     "src/addons/filters.ts:245",
     "src/app/i18n.ts:341",
+    "src/customs/past-layer.ts:31",
     "src/deeptime/deeptime.ts:999",
-    "src/green/cards.ts:173",
-    "src/layers/packs/breeds.ts:419"
+    "src/green/cards.ts:173"
    ]
   },
   {
@@ -55392,9 +55804,9 @@
    "where": [
     "src/addons/filters.ts:249",
     "src/app/i18n.ts:342",
+    "src/customs/past-layer.ts:31",
     "src/green/cards.ts:114",
-    "src/green/cards.ts:174",
-    "src/green/cards.ts:191"
+    "src/green/cards.ts:174"
    ]
   },
   {
@@ -55429,7 +55841,7 @@
    "en": "Where I would want to live",
    "es": "Dónde querría vivir",
    "where": [
-    "src/layers/packs/lifepast.ts:188"
+    "src/layers/packs/lifepast.ts:193"
    ]
   },
   {
@@ -55487,7 +55899,7 @@
    "en": "Where daily life would surprise you, by where you are from",
    "es": "Dónde te sorprendería la vida diaria, según de dónde eres",
    "where": [
-    "src/customs/panel.ts:68"
+    "src/customs/panel.ts:75"
    ]
   },
   {
@@ -56024,7 +56436,7 @@
    "en": "Where life is best today",
    "es": "Dónde se vive mejor hoy",
    "where": [
-    "src/layers/packs/lifepast.ts:307"
+    "src/layers/packs/lifepast.ts:312"
    ]
   },
   {
@@ -56132,7 +56544,8 @@
    "en": "Where the least would surprise you",
    "es": "Dónde te sorprendería menos",
    "where": [
-    "src/customs/me.ts:95"
+    "src/customs/me.ts:95",
+    "src/customs/past-page.ts:74"
    ]
   },
   {
@@ -56153,7 +56566,8 @@
    "en": "Where the most would",
    "es": "Dónde te sorprendería más",
    "where": [
-    "src/customs/me.ts:96"
+    "src/customs/me.ts:96",
+    "src/customs/past-page.ts:74"
    ]
   },
   {
@@ -56272,7 +56686,8 @@
    "en": "Where this comes from",
    "es": "De dónde sale esto",
    "where": [
-    "src/customs/panel.ts:189"
+    "src/customs/panel.ts:234",
+    "src/customs/past-page.ts:163"
    ]
   },
   {
@@ -56413,7 +56828,7 @@
    "en": "Where you would want to live in {0}",
    "es": "Dónde querrías vivir en {0}",
    "where": [
-    "src/layers/packs/lifepast.ts:307"
+    "src/layers/packs/lifepast.ts:312"
    ]
   },
   {
@@ -57387,6 +57802,13 @@
    ]
   },
   {
+   "en": "Who people were",
+   "es": "Quién era la gente",
+   "where": [
+    "src/customs/past-page.ts:153"
+   ]
+  },
+  {
    "en": "Who produces the world’s oil, gas, coal, gold, lithium, cobalt, rare earths, diamonds and more.",
    "es": "Quién produce el petróleo, gas, carbón, oro, litio, cobalto, tierras raras, diamantes y más del mundo.",
    "where": [
@@ -57440,6 +57862,15 @@
    "es": "¿Quién ganó?",
    "where": [
     "src/learn/learn.ts:479"
+   ]
+  },
+  {
+   "en": "Who would you have been?",
+   "es": "¿Quién habrías sido?",
+   "where": [
+    "src/customs/panel.ts:76",
+    "src/customs/past-page.ts:62",
+    "src/customs/past-page.ts:127"
    ]
   },
   {
@@ -57644,7 +58075,7 @@
    "en": "Wild plants and game",
    "es": "Plantas silvestres y caza",
    "where": [
-    "src/then/lifepast.ts:192"
+    "src/then/lifepast.ts:194"
    ]
   },
   {
@@ -57981,7 +58412,7 @@
    "en": "Women",
    "es": "Las mujeres",
    "where": [
-    "src/then/lifepast.ts:272"
+    "src/then/lifepast.ts:274"
    ]
   },
   {
@@ -58010,6 +58441,13 @@
    "es": "Mujeres, niños y género",
    "where": [
     "src/customs/subjects.ts:17"
+   ]
+  },
+  {
+   "en": "Women, love and gender",
+   "es": "Las mujeres, el amor y el género",
+   "where": [
+    "src/customs/past-page.ts:34"
    ]
   },
   {
@@ -58255,7 +58693,7 @@
    "en": "Would you want to live here?",
    "es": "¿Querrías vivir aquí?",
    "where": [
-    "src/layers/packs/lifepast.ts:161"
+    "src/layers/packs/lifepast.ts:163"
    ]
   },
   {
@@ -58308,6 +58746,13 @@
    "es": "Escrito para Mundora a partir de los relatos de los museos y los historiadores.",
    "where": [
     "src/artguide/journeys.ts:164"
+   ]
+  },
+  {
+   "en": "Written for this app from the books below. What was usual is told by laws, letters, graves, pictures and travellers, who mostly wrote about the rich, about men and about cities. The numbers are orders of magnitude.",
+   "es": "Escrito para esta app a partir de los libros de abajo. Lo habitual se conoce por leyes, cartas, tumbas, imágenes y viajeros, que casi siempre escribieron sobre los ricos, los hombres y las ciudades. Las cifras son órdenes de magnitud.",
+   "where": [
+    "src/customs/past-page.ts:164"
    ]
   },
   {
@@ -58469,6 +58914,20 @@
    "es": "Yorubalandia y Edo",
    "where": [
     "src/religions/names.ts:170"
+   ]
+  },
+  {
+   "en": "You are born a boy",
+   "es": "Naces niño",
+   "where": [
+    "src/customs/past-page.ts:108"
+   ]
+  },
+  {
+   "en": "You are born a girl",
+   "es": "Naces niña",
+   "where": [
+    "src/customs/past-page.ts:108"
    ]
   },
   {
@@ -59355,7 +59814,7 @@
    "en": "about 1/{0}",
    "es": "cerca de 1/{0}",
    "where": [
-    "src/then/lifepast.ts:251"
+    "src/then/lifepast.ts:253"
    ]
   },
   {
@@ -59404,14 +59863,14 @@
    "en": "about half",
    "es": "cerca de la mitad",
    "where": [
-    "src/then/lifepast.ts:250"
+    "src/then/lifepast.ts:252"
    ]
   },
   {
    "en": "about the same",
    "es": "más o menos lo mismo",
    "where": [
-    "src/then/lifepast.ts:249"
+    "src/then/lifepast.ts:251"
    ]
   },
   {
@@ -59476,7 +59935,7 @@
    "en": "about {0} times as much",
    "es": "unas {0} veces más",
    "where": [
-    "src/then/lifepast.ts:248"
+    "src/then/lifepast.ts:250"
    ]
   },
   {
@@ -59522,7 +59981,7 @@
    "en": "Do",
    "es": "Haz",
    "where": [
-    "src/customs/panel.ts:21"
+    "src/customs/panel.ts:25"
    ]
   },
   {
@@ -60127,6 +60586,13 @@
    "es": "sitio cultural",
    "where": [
     "src/app/i18n.ts:350"
+   ]
+  },
+  {
+   "en": "cultures of the past",
+   "es": "culturas del pasado",
+   "where": [
+    "src/customs/past-layer.ts:85"
    ]
   },
   {
@@ -60739,7 +61205,7 @@
    "en": "A language on its own",
    "es": "Una lengua aislada",
    "where": [
-    "src/then/lifepast.ts:238"
+    "src/then/lifepast.ts:240"
    ]
   },
   {
@@ -60748,7 +61214,7 @@
    "en": "Afro-Asiatic",
    "es": "Afroasiáticas",
    "where": [
-    "src/then/lifepast.ts:211"
+    "src/then/lifepast.ts:213"
    ]
   },
   {
@@ -60757,7 +61223,7 @@
    "en": "Algic",
    "es": "Álgicas",
    "where": [
-    "src/then/lifepast.ts:226"
+    "src/then/lifepast.ts:228"
    ]
   },
   {
@@ -60766,7 +61232,7 @@
    "en": "Arawakan",
    "es": "Arahuacas",
    "where": [
-    "src/then/lifepast.ts:235"
+    "src/then/lifepast.ts:237"
    ]
   },
   {
@@ -60775,7 +61241,7 @@
    "en": "Australian Aboriginal",
    "es": "Aborígenes australianas",
    "where": [
-    "src/then/lifepast.ts:223"
+    "src/then/lifepast.ts:225"
    ]
   },
   {
@@ -60784,7 +61250,7 @@
    "en": "Austroasiatic",
    "es": "Austroasiáticas",
    "where": [
-    "src/then/lifepast.ts:214"
+    "src/then/lifepast.ts:216"
    ]
   },
   {
@@ -60793,7 +61259,7 @@
    "en": "Austronesian",
    "es": "Austronesias",
    "where": [
-    "src/then/lifepast.ts:216"
+    "src/then/lifepast.ts:218"
    ]
   },
   {
@@ -60802,7 +61268,7 @@
    "en": "Aymaran",
    "es": "Aimaras",
    "where": [
-    "src/then/lifepast.ts:234"
+    "src/then/lifepast.ts:236"
    ]
   },
   {
@@ -60811,7 +61277,7 @@
    "en": "Cariban",
    "es": "Caribes",
    "where": [
-    "src/then/lifepast.ts:236"
+    "src/then/lifepast.ts:238"
    ]
   },
   {
@@ -60820,7 +61286,7 @@
    "en": "Chibchan",
    "es": "Chibchas",
    "where": [
-    "src/then/lifepast.ts:232"
+    "src/then/lifepast.ts:234"
    ]
   },
   {
@@ -60829,7 +61295,7 @@
    "en": "Dravidian",
    "es": "Drávidas",
    "where": [
-    "src/then/lifepast.ts:217"
+    "src/then/lifepast.ts:219"
    ]
   },
   {
@@ -60838,7 +61304,7 @@
    "en": "Eskimo-Aleut",
    "es": "Esquimo-aleutianas",
    "where": [
-    "src/then/lifepast.ts:224"
+    "src/then/lifepast.ts:226"
    ]
   },
   {
@@ -60847,7 +61313,7 @@
    "en": "Indo-European",
    "es": "Indoeuropeas",
    "where": [
-    "src/then/lifepast.ts:206"
+    "src/then/lifepast.ts:208"
    ]
   },
   {
@@ -60856,7 +61322,7 @@
    "en": "Iroquoian",
    "es": "Iroquesas",
    "where": [
-    "src/then/lifepast.ts:227"
+    "src/then/lifepast.ts:229"
    ]
   },
   {
@@ -60865,7 +61331,7 @@
    "en": "Japonic",
    "es": "Japónicas",
    "where": [
-    "src/then/lifepast.ts:218"
+    "src/then/lifepast.ts:220"
    ]
   },
   {
@@ -60874,7 +61340,7 @@
    "en": "Kartvelian",
    "es": "Kartvelianas",
    "where": [
-    "src/then/lifepast.ts:212"
+    "src/then/lifepast.ts:214"
    ]
   },
   {
@@ -60883,7 +61349,7 @@
    "en": "Khoisan, with clicks",
    "es": "Joisanas, con chasquidos",
    "where": [
-    "src/then/lifepast.ts:222"
+    "src/then/lifepast.ts:224"
    ]
   },
   {
@@ -60892,7 +61358,7 @@
    "en": "Korean",
    "es": "Coreano",
    "where": [
-    "src/then/lifepast.ts:219"
+    "src/then/lifepast.ts:221"
    ]
   },
   {
@@ -60901,7 +61367,7 @@
    "en": "Kra-Dai",
    "es": "Kra-dai",
    "where": [
-    "src/then/lifepast.ts:215"
+    "src/then/lifepast.ts:217"
    ]
   },
   {
@@ -60910,7 +61376,7 @@
    "en": "Mayan",
    "es": "Mayas",
    "where": [
-    "src/then/lifepast.ts:230"
+    "src/then/lifepast.ts:232"
    ]
   },
   {
@@ -60919,7 +61385,7 @@
    "en": "Mongolic",
    "es": "Mongólicas",
    "where": [
-    "src/then/lifepast.ts:209"
+    "src/then/lifepast.ts:211"
    ]
   },
   {
@@ -60928,7 +61394,7 @@
    "en": "Na-Dene",
    "es": "Na-dené",
    "where": [
-    "src/then/lifepast.ts:225"
+    "src/then/lifepast.ts:227"
    ]
   },
   {
@@ -60937,7 +61403,7 @@
    "en": "Niger-Congo",
    "es": "Níger-Congo",
    "where": [
-    "src/then/lifepast.ts:220"
+    "src/then/lifepast.ts:222"
    ]
   },
   {
@@ -60946,7 +61412,7 @@
    "en": "Nilo-Saharan",
    "es": "Nilo-saharianas",
    "where": [
-    "src/then/lifepast.ts:221"
+    "src/then/lifepast.ts:223"
    ]
   },
   {
@@ -60955,7 +61421,7 @@
    "en": "Oto-Manguean",
    "es": "Otomangues",
    "where": [
-    "src/then/lifepast.ts:231"
+    "src/then/lifepast.ts:233"
    ]
   },
   {
@@ -60964,7 +61430,7 @@
    "en": "Quechuan",
    "es": "Quechuas",
    "where": [
-    "src/then/lifepast.ts:233"
+    "src/then/lifepast.ts:235"
    ]
   },
   {
@@ -60973,7 +61439,7 @@
    "en": "Sino-Tibetan",
    "es": "Sinotibetanas",
    "where": [
-    "src/then/lifepast.ts:213"
+    "src/then/lifepast.ts:215"
    ]
   },
   {
@@ -60982,7 +61448,7 @@
    "en": "Siouan",
    "es": "Siux",
    "where": [
-    "src/then/lifepast.ts:228"
+    "src/then/lifepast.ts:230"
    ]
   },
   {
@@ -60991,7 +61457,7 @@
    "en": "Tungusic",
    "es": "Tungúsicas",
    "where": [
-    "src/then/lifepast.ts:210"
+    "src/then/lifepast.ts:212"
    ]
   },
   {
@@ -61000,7 +61466,7 @@
    "en": "Tupian",
    "es": "Tupíes",
    "where": [
-    "src/then/lifepast.ts:237"
+    "src/then/lifepast.ts:239"
    ]
   },
   {
@@ -61009,7 +61475,7 @@
    "en": "Turkic",
    "es": "Túrquicas",
    "where": [
-    "src/then/lifepast.ts:208"
+    "src/then/lifepast.ts:210"
    ]
   },
   {
@@ -61018,7 +61484,7 @@
    "en": "Uralic",
    "es": "Urálicas",
    "where": [
-    "src/then/lifepast.ts:207"
+    "src/then/lifepast.ts:209"
    ]
   },
   {
@@ -61027,7 +61493,7 @@
    "en": "Uto-Aztecan",
    "es": "Yutoaztecas",
    "where": [
-    "src/then/lifepast.ts:229"
+    "src/then/lifepast.ts:231"
    ]
   },
   {
@@ -62287,7 +62753,7 @@
    "where": [
     "src/app/i18n.ts:234",
     "src/deeptime/deeptime.ts:341",
-    "src/layers/packs/lifepast.ts:296",
+    "src/layers/packs/lifepast.ts:301",
     "src/master/master.ts:968",
     "src/religions/panel.ts:244"
    ]
@@ -62645,6 +63111,20 @@
    "where": [
     "src/layers/packs/facts.ts:194",
     "src/ui/search.ts:248"
+   ]
+  },
+  {
+   "en": "{0, plural, one {# culture} other {# cultures}} of the past",
+   "es": "{0, plural, one {# cultura} other {# culturas}} del pasado",
+   "where": [
+    "src/customs/past-layer.ts:74"
+   ]
+  },
+  {
+   "en": "{0, plural, one {# culture} other {# cultures}} of this time",
+   "es": "{0, plural, one {# cultura} other {# culturas}} de esta época",
+   "where": [
+    "src/customs/past-layer.ts:74"
    ]
   },
   {
@@ -63557,6 +64037,13 @@
    ]
   },
   {
+   "en": "{0} in 1,000",
+   "es": "{0} de cada 1000",
+   "where": [
+    "src/customs/past-page.ts:83"
+   ]
+  },
+  {
    "en": "{0} in 3D",
    "es": "{0} en 3D",
    "where": [
@@ -64080,7 +64567,8 @@
     "src/customs/me-layer.ts:48",
     "src/customs/me-layer.ts:67",
     "src/customs/me.ts:42",
-    "src/customs/me.ts:89"
+    "src/customs/me.ts:89",
+    "src/customs/past-page.ts:70"
    ]
   },
   {
@@ -64183,7 +64671,7 @@
    "en": "{0} out of 100: number {1} of {2} places in {3}",
    "es": "{0} de 100: el número {1} de {2} lugares en {3}",
    "where": [
-    "src/layers/packs/lifepast.ts:162"
+    "src/layers/packs/lifepast.ts:164"
    ]
   },
   {
@@ -64514,6 +65002,13 @@
    ]
   },
   {
+   "en": "{0} to {1}",
+   "es": "De {0} a {1}",
+   "where": [
+    "src/customs/past-page.ts:40"
+   ]
+  },
+  {
    "en": "{0} to {1} across",
    "es": "de {0} a {1} de ancho",
    "where": [
@@ -64546,15 +65041,15 @@
    "en": "{0} today: {1}",
    "es": "{0} hoy: {1}",
    "where": [
-    "src/layers/packs/lifepast.ts:162",
-    "src/then/lifepast.ts:257"
+    "src/layers/packs/lifepast.ts:164",
+    "src/then/lifepast.ts:259"
    ]
   },
   {
    "en": "{0} today: {1}.",
    "es": "{0} hoy: {1}.",
    "where": [
-    "src/layers/packs/lifepast.ts:298"
+    "src/layers/packs/lifepast.ts:303"
    ]
   },
   {
@@ -64636,9 +65131,9 @@
    "where": [
     "src/deeptime/deeptime.ts:93",
     "src/green/data.ts:124",
-    "src/layers/packs/lifepast.ts:315",
-    "src/layers/packs/lifepast.ts:316",
-    "src/then/lifepast.ts:260"
+    "src/layers/packs/lifepast.ts:320",
+    "src/layers/packs/lifepast.ts:321",
+    "src/then/lifepast.ts:262"
    ]
   },
   {
@@ -64669,7 +65164,7 @@
    "en": "{0} yrs",
    "es": "{0} años",
    "where": [
-    "src/layers/packs/lifepast.ts:256"
+    "src/layers/packs/lifepast.ts:261"
    ]
   },
   {

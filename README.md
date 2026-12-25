@@ -872,6 +872,20 @@ A backup made as Atlas Globe still opens.
   - "About you, if you like" puts first what touches you (a woman, a same-sex couple, trans or non-binary, no religion, a
     dog…). It is kept in memory only and forgotten when the app closes. Your country and your answers stay on the device.
   - A link opens it: `#customs=me`.
+- **Customs of the past (Explore → Customs of the world → Customs of the past, v0.97.0):** 69 cultures, from Babylon and the
+  cities of the Indus to Edo Japan, the Inuit and Victorian Britain, and what was usual, accepted, frowned upon or against the
+  law in each.
+  - **Who would you have been?** draws a life by the real odds: most often a farmer, now and then a slave, hardly ever a king.
+    As a woman, as a man or by chance; it says who was not free and how many children did not live to be five.
+  - What would surprise you there, compared with what is normal to you, and what only the past took as normal: slavery, human
+    sacrifice, leaving a newborn to die, blood feud, torture in court, public executions, a rank for life, paying for a bride.
+  - Who people were (six to nine ranks, each with its share of 1,000 people, its life and how it was for a woman), marriage,
+    childhood, foreigners, gender and love, belief and sacrifice, rank and law.
+  - Every share is an estimate and the page says what it rests on. What nobody knows is said to be unknown: the cities of the
+    Indus and Cahokia left no writing that can be read, so they have few answers.
+  - The filter **Customs of the past** (Culture) puts them on the map, with the Time machine's date only those of that time,
+    coloured by any subject. The card of a place in Life in the past links to its culture. The notes are in English and Spanish.
+  - A link opens it: `#customs=past`, or one culture: `#customs=past:athens`.
 - **Deep time (Explore → Deep time, v0.45.0):** the Earth from its first days to today on one animated, interactive
   timeline, joined with the plate tectonics of Pangea to today. The continents move (the plate model back to a
   billion years ago, an impression before that), and the planet's look changes with time: a magma ocean, an orange
@@ -1883,6 +1897,11 @@ v0.95.0; the format, the levels and the rules of writing in `scripts/data/custom
 check:data`): written for this app from national laws, government travel advice (GOV.UK, the US State Department and others),
 UN bodies (UNICEF, the ILO, the WHO), the World Bank, the Pew Research Center, ILGA World, Human Rights Watch, the SBS Cultural
 Atlas and news agencies. Each country's page lists the sources of its laws and the month they were checked.
+
+**Customs of the past** (`scripts/data/customs/build-past.mjs` builds `public/data/customs/past.json`, `public/data/customs/past/`
+and `src/customs/past-subjects.ts`, v0.97.0; the format and the rules in `scripts/data/customs/past/README.md`; its `--check` is
+in `npm run check:data`): written for this app from the histories, law codes, letters and travellers' accounts that each
+culture's page lists. The shares of each rank are orders of magnitude, from historians' estimates where there are any.
 
 **Lives on the map** (`scripts/data/lives/`, one file per person in the format of `scripts/data/lives/README.md`,
 built by `scripts/data/build-conflicts.mjs --kind lives`): written from Wikipedia and the sources each life lists,

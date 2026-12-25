@@ -2191,7 +2191,8 @@ const thumbs = new Map<string, Promise<string | null>>();
 export function wikiThumb(wiki?: Text): Promise<string | null> {
   if (!wiki) return Promise.resolve(null);
   const l = dataLang();
-  const key = `${l}:${wiki[l]}`;
+  // Both titles: with the Spanish one alone, everything without a Spanish article shared one picture.
+  const key = `${l}:${wiki[l]}|${wiki.en}`;
   let p = thumbs.get(key);
   if (!p) {
     p = (async () => {

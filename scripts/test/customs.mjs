@@ -27,8 +27,8 @@ check(!few.length, `every subject has a level in at least 180 countries (${Objec
 // The Vatican has hardly any everyday life of its own to describe
 const FEWEST = { VAT: 19 }, thin = isos.filter((c) => Object.keys(data[c]).length < (FEWEST[c] ?? 20)), most = isos.filter((c) => Object.keys(data[c]).length >= 28).length;
 check(!thin.length && most >= 160, `every country has at least 20 of the 33, and ${most} have 28 or more${thin.length ? `: not ${thin.join(' ')}` : ''}`);
-const noWords = SUBJECTS.filter((s) => !(WORDS[s.id] ?? '').includes('|')).map((s) => s.id), 
-  extra = Object.keys(WORDS).filter((k) => k !== 'me' && !SUBJECTS.some((s) => s.id === k)); // 'me': What's normal to me
+const noWords = SUBJECTS.filter((s) => !(WORDS[s.id] ?? '').includes('|')).map((s) => s.id),
+  extra = Object.keys(WORDS).filter((k) => k !== 'me' && k !== 'past' && !SUBJECTS.some((s) => s.id === k)); // 'me': What's normal to me; 'past': Customs of the past
 check(!noWords.length && !extra.length, `other words to search every subject by${noWords.length + extra.length ? `: ${[...noWords, ...extra].join(', ')}` : ''}`);
 const odd = isos.flatMap((c) => SUBJECTS.filter((s) => { const a = data[c][s.id]; return a != null && (s.choices ? !Array.isArray(a) || a.some((k) => !s.choices[k]) : !LEVELS[a[0]]); }).map((s) => `${c} ${s.id}`));
 check(!odd.length, `every answer is one the app can show${odd.length ? `: not ${odd.slice(0, 5).join(', ')}` : ''}`);
@@ -66,5 +66,23 @@ check(!self.length, `home is like home${self.length ? `: not ${self.slice(0, 8).
 const share = (h, c) => { const x = compare(mineOf(data[h]), data[c]); return x.same.length / x.rows.length; };
 const near = [['MEX', 'COL', 'SAU'], ['IND', 'NPL', 'NLD'], ['SWE', 'NOR', 'YEM'], ['SAU', 'KWT', 'DEU'], ['JPN', 'KOR', 'NGA']].filter(([h, a, b]) => !(share(h, a) > share(h, b))).map((x) => x.join(' '));
 check(!near.length, `the closest are close${near.length ? `: not ${near.join(', ')}` : ''}`);
+// Customs of the past (v0.97.0): the cultures and their ranks, on the real data, and the draw.
+const { drawRole, THEN_SUBJECTS, TODAY } = await load('src/customs/past-rules.ts'), past = J('public/data/customs/past.json'), pages = past.map((c) => [c, J(`public/data/customs/past/${c.id}.json`)]);
+const AREAS = ['near-east', 'mediterranean', 'europe', 'africa', 'south-asia', 'east-asia', 'americas', 'oceania'];
+check(past.length === 69 && AREAS.every((a) => past.filter((c) => c.r === a).length >= 4), `${past.length} cultures of the past: ${AREAS.map((a) => `${a} ${past.filter((c) => c.r === a).length}`).join(', ')}`);
+const sumsOff = pages.filter(([, p]) => p.roles.reduce((n, r) => n + r.per, 0) !== 1000 || p.roles.length < 6 || p.roles.some((r) => !r.life[0] || !r.her[0] || !r.life[1] || !r.her[1])).map(([c]) => c.id);
+check(!sumsOff.length, `every culture's ranks add up to 1,000, each with its life${sumsOff.length ? `: not ${sumsOff.join(', ')}` : ''}`);
+const you = pages.flatMap(([c, p]) => p.roles.filter((r) => !/\byou(r|rs)?\b/i.test(r.life[0])).map((r) => `${c.id} ${r.id}`));
+check(you.length <= 4, `the lives speak to the reader${you.length > 4 ? `: not ${you.slice(0, 8).join(', ')} (${you.length})` : ''}`);
+const R = [{ id: 'a', per: 1 }, { id: 'b', per: 899 }, { id: 'c', per: 100 }], n = { a: 0, b: 0, c: 0 };
+for (let i = 0; i < 1000; i++) n[drawRole(R, i / 1000).id]++;
+check(n.a === 1 && n.b === 899 && n.c === 100 && drawRole(R, 1).id === 'c', `a life by the odds: ${Object.values(n).join(', ')} of 1,000`);
+const only = pages.flatMap(([c, p]) => p.roles.filter((r) => r.only).map((r) => `${c.id} ${r.id} ${r.only}`));
+check(only.length === 7 && pages.every(([, p]) => ['woman', 'man'].every((s) => p.roles.filter((r) => !r.only || r.only === s).length >= 5)), `ranks of one sex only: ${only.join(', ')}`);
+const was = { athens: { slavery: 'u' }, sparta: { slavery: 'u' }, aztec: { sacrifice: 'u' }, 'us-south': { slavery: 'u' }, 'victorian-britain': { slavery: 'x' } };
+const notSo = Object.entries(was).flatMap(([id, o]) => Object.entries(o).filter(([s, l]) => past.find((c) => c.id === id)?.v[s]?.[0] !== l).map(([s, l]) => `${id} ${s}: ${past.find((c) => c.id === id)?.v[s] ?? 'none'}, not ${l}`));
+check(!notSo.length, `the best-known of the past${notSo.length ? `: ${notSo.join('; ')}` : ''}`);
+const then = past.map((c) => compare({ ...TODAY, ...mineOf(data.MEX) }, c.v, THEN_SUBJECTS)), short = past.filter((c, i) => then[i].rows.length < 18).map((c) => c.id);
+check(then.every((c) => c.rows.length === c.law.length + c.stop.length + c.meet.length + c.way.length + c.same.length) && short.length <= 2, `someone from Mexico can be compared with all but ${short.join(' and ')}, of which little is known`);
 console.log(failed ? `\n${failed} check(s) failed` : '\nall checks passed');
 process.exit(failed ? 1 : 0);

@@ -1,0 +1,2865 @@
+{
+ "cultures": [
+  {
+   "id": "babylon",
+   "name": {
+    "en": "Old Babylonian Babylon",
+    "es": "La Babilonia antigua"
+   },
+   "icon": "🧱",
+   "profiles": [
+    "sumer-babylonia"
+   ],
+   "from": -1800,
+   "to": -1595,
+   "at": [
+    44.42,
+    32.54
+   ],
+   "place": {
+    "en": "Babylon, Sippar and the towns of the lower Euphrates, Iraq",
+    "es": "Babilonia, Sippar y las ciudades del bajo Éufrates, Irak"
+   },
+   "intro": {
+    "en": "Mud-brick towns between canals, barley fields and date palms, in the age of King Hammurabi. Almost everything was written on clay: sales, marriages, lawsuits, letters home.",
+    "es": "Ciudades de adobe entre canales, campos de cebada y palmeras de dátiles, en tiempos del rey Hammurabi. Casi todo se escribía en arcilla: ventas, matrimonios, pleitos, cartas a casa."
+   },
+   "v": {
+    "hand": "u",
+    "alcohol": "u",
+    "pork": "a",
+    "dog": "a",
+    "greeting": [
+     "words"
+    ],
+    "haggle": "u",
+    "hair": "a",
+    "arranged": "u",
+    "polygamy": "a~",
+    "cohabit": "f",
+    "divorce": "a~",
+    "young": "u",
+    "foreigner": "a",
+    "gender": "a",
+    "womanfree": "a~",
+    "childwork": "u",
+    "smack": "u",
+    "faith": "f",
+    "slavery": "u",
+    "expose": "a",
+    "feud": "f",
+    "torture": "a",
+    "rank": "a",
+    "execution": "a",
+    "bride": "u"
+   },
+   "notes": {
+    "alcohol": {
+     "en": "Beer was daily food and part of many wages. Women often kept the taverns, and the law fixed how they sold on credit.",
+     "es": "La cerveza era comida de todos los días y parte de muchos sueldos. A menudo eran mujeres quienes llevaban las tabernas, y la ley regulaba su venta a crédito."
+    },
+    "greeting": {
+     "en": "Letters open with a wish: \"May the gods Shamash and Marduk keep you well.\" How people greeted in the street is not written.",
+     "es": "Las cartas empiezan con un deseo: «Que los dioses Shamash y Marduk te den salud». Cómo se saludaba en la calle no quedó escrito."
+    },
+    "polygamy": {
+     "en": "Hammurabi's laws allow a second wife if the first has no child or is ill, and the sick wife must be kept for life. Most men had one.",
+     "es": "Las leyes de Hammurabi permiten otra esposa si la primera no tiene hijos o enferma, y a la enferma hay que mantenerla de por vida. Lo normal era una."
+    },
+    "cohabit": {
+     "en": "The laws say that a woman taken without a contract is not a wife. Without one she had no claim to a wife's rights.",
+     "es": "Las leyes dicen que la mujer tomada sin contrato no es esposa. Sin él, no podía reclamar los derechos de una esposa."
+    },
+    "divorce": {
+     "en": "A man could leave by paying her off. A wife could go home with her dowry if judges found her blameless; if not, the law says drown her.",
+     "es": "El hombre podía irse pagando. La esposa podía volver a su casa con la dote si los jueces la hallaban sin culpa; si no, la ley manda ahogarla."
+    },
+    "young": {
+     "en": "Girls seem to have married at about 14 to 20 and men several years later. No law sets an age, and most of the evidence is later.",
+     "es": "Parece que ellas se casaban entre los 14 y los 20 años, y ellos varios años después. Ninguna ley fija una edad, y casi todos los datos son posteriores."
+    },
+    "gender": {
+     "en": "Some servants of the goddess Ishtar, called assinnu, are described as between man and woman. Scholars debate what their lives were like.",
+     "es": "A algunos servidores de la diosa Ishtar, llamados assinnu, se los describe como algo entre hombre y mujer. Se discute cómo vivían."
+    },
+    "womanfree": {
+     "en": "Women bought, lent, sued and witnessed deeds in their own name, priestesses above all. But a father chose the husband.",
+     "es": "Las mujeres compraban, prestaban, demandaban y eran testigos en su propio nombre, sobre todo las sacerdotisas. Pero el marido lo elegía el padre."
+    },
+    "slavery": {
+     "en": "Slaves were born in the house, captured, bought abroad or sold by relatives in debt. Hiding a runaway meant death by law.",
+     "es": "Los esclavos nacían en la casa, eran cautivos, se compraban lejos o los vendía su familia por deudas. Esconder a un fugitivo se castigaba con la muerte."
+    },
+    "expose": {
+     "en": "Contracts for adopting foundlings say the baby was 'snatched from the dog's mouth'. How many were left is not known.",
+     "es": "Los contratos de adopción de niños abandonados dicen que al bebé lo «arrebataron de la boca del perro». No se sabe cuántos eran."
+    },
+    "feud": {
+     "en": "Judges and assemblies tried killings. The laws set death or a payment in silver, and never mention revenge by the family.",
+     "es": "Los jueces y las asambleas juzgaban las muertes. Las leyes fijan pena de muerte o un pago en plata, y nunca hablan de venganza familiar."
+    },
+    "torture": {
+     "en": "Without proof, the accused could be sent into the river: the river god drowned the guilty and spared the innocent.",
+     "es": "Si no había pruebas, al acusado lo podían mandar al río: el dios del río ahogaba al culpable y perdonaba al inocente."
+    },
+    "rank": {
+     "en": "The laws tell apart free men, commoners and slaves, and price an injury by rank. People could move from one to another.",
+     "es": "Las leyes distinguen hombres libres, plebeyos y esclavos, y ponen precio a una herida según el rango. Se podía pasar de uno a otro."
+    },
+    "execution": {
+     "en": "Hammurabi's laws punish some 30 crimes with death. A burglar was to be killed in front of the hole he made in the wall.",
+     "es": "Las leyes de Hammurabi castigan con la muerte unos 30 delitos. Al ladrón había que matarlo frente al agujero que hizo en la pared."
+    },
+    "bride": {
+     "en": "The groom's family gave silver, sometimes years before the wedding, and the bride brought a dowry that stayed hers and her children's.",
+     "es": "La familia del novio daba plata, a veces años antes de la boda, y la novia traía una dote que era de ella y de sus hijos."
+    }
+   },
+   "roles": [
+    {
+     "id": "palace",
+     "icon": "👑",
+     "kind": "ruler",
+     "name": {
+      "en": "King's family",
+      "es": "Familia del rey"
+     },
+     "per1000": 1,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You live in the palace, hear petitions and letters all day and answer for canals, temples and war. You cancel debts when you take the throne, so that farmers can start again. The priests read a sheep's liver before you march.",
+      "es": "Vives en el palacio, escuchas peticiones y cartas todo el día y respondes por los canales, los templos y la guerra. Al subir al trono perdonas deudas, para que los campesinos puedan empezar de nuevo. Antes de cada campaña, los sacerdotes leen el hígado de una oveja."
+     },
+     "her": {
+      "en": "A king's daughter may be married to a distant ally or dedicated to a god. Letters show royal women running estates and asking for news of home.",
+      "es": "A la hija de un rey la pueden casar con un aliado lejano o dedicarla a un dios. Las cartas muestran a mujeres reales que manejan tierras y piden noticias de casa."
+     }
+    },
+    {
+     "id": "official",
+     "icon": "📜",
+     "kind": "official",
+     "name": {
+      "en": "Judge, scribe or temple head",
+      "es": "Juez, escriba o jefe de templo"
+     },
+     "per1000": 15,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "Your father could pay for years of school: hundreds of signs, sums and Sumerian, a language nobody speaks at home any more. Now you write contracts, count barley or hear cases at the city gate. Your seal, worn round your neck, is your signature.",
+      "es": "Tu padre pudo pagarte años de escuela: cientos de signos, cuentas y sumerio, una lengua que ya nadie habla en casa. Ahora escribes contratos, cuentas cebada o juzgas pleitos a la puerta de la ciudad. Tu sello, colgado del cuello, es tu firma."
+     },
+     "her": {
+      "en": "Your marriage is arranged with a family like yours and your dowry is listed item by item. A few women, mostly in Sippar, are scribes themselves.",
+      "es": "Te casan con alguien de una familia como la tuya, y tu dote se anota cosa por cosa. Unas pocas mujeres, sobre todo en Sippar, son escribas."
+     }
+    },
+    {
+     "id": "merchant",
+     "icon": "⚖️",
+     "kind": "merchant",
+     "name": {
+      "en": "Merchant or moneylender",
+      "es": "Mercader o prestamista"
+     },
+     "per1000": 40,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You send agents up the river for wood, tin, wine and slaves, and lend silver and barley at home. You own a brick house around a courtyard, with your ancestors buried under the floor. A lost boat or a king who cancels debts can ruin you.",
+      "es": "Mandas agentes río arriba por madera, estaño, vino y esclavos, y en casa prestas plata y cebada. Tienes una casa de ladrillo con patio y tus antepasados enterrados bajo el suelo. Un barco perdido o un rey que perdona deudas te pueden arruinar."
+     },
+     "her": {
+      "en": "You watch the stores, the weaving and the slaves, and write to your husband on the road. If he dies, you may live in his house and keep your dowry.",
+      "es": "Cuidas los depósitos, el tejido y a los esclavos, y le escribes a tu marido cuando viaja. Si muere, puedes seguir en su casa y conservar tu dote."
+     }
+    },
+    {
+     "id": "naditu",
+     "icon": "☀️",
+     "kind": "priest",
+     "name": {
+      "en": "Naditu, a woman given to the god Shamash",
+      "es": "Naditu, mujer dedicada al dios Shamash"
+     },
+     "per1000": 4,
+     "free": true,
+     "born": "chosen", "only": "woman",
+     "life": {
+      "en": "As a girl you were given to the sun god. You live in the walled quarter of Sippar among women like you, in your own house. You may not bear children. You pray for your family, buy fields, lease them out and go to court, and adopt a younger naditu to care for you.",
+      "es": "De niña te entregaron al dios del sol. Vives en el barrio amurallado de Sippar, entre mujeres como tú, en casa propia. No puedes tener hijos. Rezas por tu familia, compras campos, los arriendas y vas a juicio, y adoptas a una naditu más joven para que te cuide."
+     },
+     "her": {
+      "en": "Only women hold this rank, most from rich families. Your father gives you a dowry as for a wedding, and your brothers may quarrel with you over it.",
+      "es": "Este rango es solo de mujeres, casi todas de familia rica. Tu padre te da una dote como para una boda, y tus hermanos pueden pelearte por ella."
+     }
+    },
+    {
+     "id": "soldier",
+     "icon": "🏹",
+     "kind": "warrior",
+     "name": {
+      "en": "Soldier with a plot of the king's land",
+      "es": "Soldado con tierra del rey"
+     },
+     "per1000": 120,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "The king gives you a field and a house. In return you march, dig canals or guard a fort when he calls. You may not sell the land, and sending someone in your place is punished by death. If you are captured, the temple or the palace should pay your ransom.",
+      "es": "El rey te da un campo y una casa. A cambio marchas, cavas canales o cuidas un fuerte cuando te llama. No puedes vender la tierra, y mandar a otro en tu lugar se paga con la vida. Si caes preso, el templo o el palacio deben pagar tu rescate."
+     },
+     "her": {
+      "en": "If your husband is captured and there is food in the house, you must wait for him. If there is none, the law lets you live with another man.",
+      "es": "Si a tu marido lo capturan y hay comida en casa, tienes que esperarlo. Si no la hay, la ley te permite irte a vivir con otro hombre."
+     }
+    },
+    {
+     "id": "artisan",
+     "icon": "🧵",
+     "kind": "artisan",
+     "name": {
+      "en": "Craftsman, brewer or barber",
+      "es": "Artesano, cervecero o barbero"
+     },
+     "per1000": 110,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You weave, brew, build boats, press oil or shave heads, and you learned it from your father or a master who adopted you. The law sets your daily pay. If a house you built falls and kills the owner, you can be put to death.",
+      "es": "Tejes, haces cerveza, construyes barcos, prensas aceite o afeitas cabezas, y lo aprendiste de tu padre o de un maestro que te adoptó. La ley fija tu paga diaria. Si una casa que construiste se cae y mata al dueño, te pueden condenar a muerte."
+     },
+     "her": {
+      "en": "You brew, spin and sell, and you may run the tavern on the corner. You must report plotters who meet there, or die for it, the laws say.",
+      "es": "Haces cerveza, hilas y vendes, y quizá llevas la taberna de la esquina. Si allí se reúnen conspiradores tienes que denunciarlos, o mueres, dicen las leyes."
+     }
+    },
+    {
+     "id": "farmer",
+     "icon": "🌾",
+     "kind": "peasant",
+     "name": {
+      "en": "Farmer with his own field",
+      "es": "Campesino con campo propio"
+     },
+     "per1000": 300,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You grow barley, onions and dates and keep a few sheep. The canal is everything: if you let your dyke break and flood a neighbour, you pay for his grain. In a bad year you borrow, and if you cannot pay, your wife or child may work for the lender.",
+      "es": "Siembras cebada y cebollas, cuidas palmeras y unas ovejas. El canal lo es todo: si se rompe tu dique e inunda al vecino, le pagas el grano. En un mal año pides prestado, y si no puedes pagar, tu esposa o tu hijo tal vez trabaje para el acreedor."
+     },
+     "her": {
+      "en": "You grind barley for hours a day, bake flat bread, spin and carry water. The law frees a wife given for debt after three years of work.",
+      "es": "Mueles cebada varias horas al día, haces pan plano, hilas y cargas agua. La ley libera después de tres años de trabajo a la esposa entregada por una deuda."
+     }
+    },
+    {
+     "id": "tenant",
+     "icon": "🧺",
+     "kind": "peasant",
+     "name": {
+      "en": "Tenant or hired labourer",
+      "es": "Arrendatario o jornalero"
+     },
+     "per1000": 310,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You own no land. You rent a field for a third or half of the harvest, tow boats or cut reeds for the palace, and are paid in barley. You live in a reed hut or two rooms. If someone breaks your bone, the law gives you silver; a richer man would get his revenge.",
+      "es": "No tienes tierra. Arriendas un campo por un tercio o la mitad de la cosecha, arrastras barcos o cortas juncos para el palacio, y te pagan con cebada. Vives en una choza o en dos cuartos. Si te rompen un hueso, la ley te da plata; a alguien de más rango, un castigo igual."
+     },
+     "her": {
+      "en": "You work at harvest and in weaving rooms for less barley than a man. Many of your babies do not live, and you wear charms against the demon Lamashtu.",
+      "es": "Trabajas en la cosecha y en talleres de tejido por menos cebada que un hombre. Muchos de tus bebés no viven, y llevas amuletos contra la demonia Lamashtu."
+     }
+    },
+    {
+     "id": "slave",
+     "icon": "⛓️",
+     "kind": "unfree",
+     "name": {
+      "en": "Slave",
+      "es": "Persona esclava"
+     },
+     "per1000": 100,
+     "free": false,
+     "born": "either",
+     "life": {
+      "en": "You were born in the house, taken in war or sold for a debt. You grind, weave, carry and cook, often as the only slave there. A mark or hairstyle shows what you are, and shaving it off is a crime. You may be sold, or freed by adoption if you care for your owners in old age.",
+      "es": "Naciste en la casa, te tomaron en la guerra o te vendieron por una deuda. Mueles, tejes, cargas y cocinas, muchas veces sin otro esclavo al lado. Una marca o un peinado muestra lo que eres. Te pueden vender, o liberar por adopción si cuidas a tus dueños en la vejez."
+     },
+     "her": {
+      "en": "Most slaves in private houses are women. Your owner may take you to bed. If he calls the children his own they inherit; if not, the law frees you all at his death.",
+      "es": "En las casas, la mayoría de los esclavos son mujeres. Tu dueño puede acostarse contigo. Si reconoce a los hijos, heredan; si no, la ley los libera a todos cuando él muere."
+     }
+    }
+   ],
+   "estimate": {
+    "en": "No census exists. The shares are guesses from contracts, ration lists and laws. Houses with slaves usually had one or two; a tenth of all people is a rough middle figure.",
+    "es": "No hay censos. Son cálculos a partir de contratos, listas de raciones y leyes. Las casas con esclavos solían tener uno o dos; una décima parte de la gente es una cifra aproximada."
+   },
+   "aspects": {
+    "marriage": {
+     "en": "Two fathers agreed, or a mother or brother if the father was dead. Silver went to the bride's side and a dowry came with her. Many girls were promised as children and moved in years later. Adultery by a wife could mean death for her and the man, unless her husband forgave her. A husband's affair with a single woman was no crime.",
+     "es": "Se ponían de acuerdo los padres, o la madre o los hermanos si el padre había muerto. La familia de la novia recibía plata y ella llevaba una dote. A muchas las prometían de niñas y se mudaban años después. El adulterio de la esposa podía costarles la vida a ella y al hombre, salvo que el marido perdonara. El del marido con una soltera no era delito."
+    },
+    "childhood": {
+     "en": "Perhaps half of all children died young. Most worked in the field or the house from an early age. A few boys, and very few girls, went to a scribe's house to learn to write; a school poem jokes about a pupil caned all day long. Childless couples adopted, by written contract, so that someone would feed them in old age.",
+     "es": "Quizá la mitad de los niños moría pronto. Casi todos trabajaban desde pequeños en el campo o en la casa. Unos pocos varones, y muy pocas niñas, aprendían a escribir en casa de un escriba; un poema escolar bromea con un alumno al que pegan todo el día. Las parejas sin hijos adoptaban, con contrato, para tener quien las cuidara en la vejez."
+    },
+    "strangers": {
+     "en": "Amorites, Elamites, Kassites and people of the hills lived in the towns, and foreign names are common in the records. Traders came under the protection of treaties and gods. Others arrived as captives. The kings themselves came from Amorite families that had once been outsiders.",
+     "es": "En las ciudades vivían amorreos, elamitas, casitas y gente de las montañas, y los nombres extranjeros abundan en los registros. Los mercaderes viajaban bajo la protección de tratados y dioses. Otros llegaban como cautivos. Los propios reyes venían de familias amorreas que antes habían sido de afuera."
+    },
+    "gender": {
+     "en": "A wife owned her dowry and could go to court, but was drowned for what cost a man nothing. No law of the time mentions love between men or between women. Later omen texts list sex between men among many signs, some of them lucky. Clay plaques sold cheaply show couples making love, and nobody knows for sure what they were for.",
+     "es": "La esposa era dueña de su dote y podía ir a juicio, pero la ahogaban por algo que a un hombre no le costaba nada. Ninguna ley de la época habla del amor entre hombres o entre mujeres. Textos de presagios posteriores incluyen el sexo entre hombres entre muchas señales, algunas de buena suerte. Hay placas de arcilla con parejas haciendo el amor; no se sabe bien para qué eran."
+    },
+    "belief": {
+     "en": "Each city had its great god, fed and dressed every day in a temple, and each person had a small god who looked after them. Illness could mean that you had offended yours. The family poured water for its dead under the floor. Priests read the future in a sheep's liver. No text of this time tells of people killed for the gods.",
+     "es": "Cada ciudad tenía su gran dios, al que se vestía y alimentaba a diario en su templo, y cada persona un dios pequeño que la cuidaba. Enfermarse podía ser señal de haberlo ofendido. La familia les daba agua a sus muertos bajo el suelo. Los sacerdotes leían el futuro en el hígado de una oveja. Ningún texto de la época habla de gente muerta para los dioses."
+    },
+    "order": {
+     "en": "The king was the highest judge, but elders and judges heard most cases, with witnesses and oaths. Hammurabi's stone lists some 280 rulings: an eye for an eye among equals, silver if the victim was a commoner. If a pregnant woman was beaten to death, the attacker's daughter was to die. Court records almost never cite the stone.",
+     "es": "El rey era el juez supremo, pero casi todos los pleitos los veían ancianos y jueces, con testigos y juramentos. La estela de Hammurabi trae unas 280 sentencias: ojo por ojo entre iguales, plata si la víctima era plebeya. Si alguien mataba a golpes a una embarazada, debía morir la hija del agresor. Las actas de los juicios casi nunca citan la estela."
+    }
+   },
+   "surprise": [
+    {
+     "en": "Your dead stay at home: many families are buried under the floor of their own house, with a small chapel beside them.",
+     "es": "Los muertos se quedan en casa: muchas familias están enterradas bajo el suelo de su propia vivienda, con una pequeña capilla al lado."
+    },
+    {
+     "en": "Now and then the king cancels private debts by decree, and people sold for debt go home. Lenders try to write contracts around it.",
+     "es": "De vez en cuando el rey perdona por decreto las deudas privadas, y los vendidos por deudas vuelven a casa. Los prestamistas buscan la manera de esquivarlo."
+    },
+    {
+     "en": "Customers complained then too: an angry letter to a merchant of Ur called Ea-nasir, about bad copper, survives from about 1750 BC.",
+     "es": "Los clientes ya se quejaban: se conserva una carta furiosa a Ea-nasir, mercader de Ur, de hacia 1750 a. C., por un cobre de mala calidad."
+    },
+    {
+     "en": "If you strike someone of higher rank, the law sets 60 lashes with an ox whip, in public.",
+     "es": "Si golpeas a alguien de rango más alto, la ley manda 60 azotes con un látigo de buey, en público."
+    }
+   ],
+   "sources": [
+    "Martha T. Roth, Law Collections from Mesopotamia and Asia Minor (1997)",
+    "Marten Stol, Women in the Ancient Near East (2016)",
+    "Rivkah Harris, Ancient Sippar: A Demographic Study of an Old-Babylonian City (1975)",
+    "Raymond Westbrook (ed.), A History of Ancient Near Eastern Law (2003)",
+    "Marc Van De Mieroop, King Hammurabi of Babylon (2005)"
+   ]
+  },
+  {
+   "id": "egypt-new-kingdom",
+   "name": {
+    "en": "New Kingdom Egypt",
+    "es": "El Egipto del Imperio Nuevo"
+   },
+   "icon": "🏺",
+   "profiles": [
+    "ancient-egypt"
+   ],
+   "from": -1550,
+   "to": -1070,
+   "at": [
+    32.64,
+    25.72
+   ],
+   "place": {
+    "en": "Thebes and the Nile valley, Egypt",
+    "es": "Tebas y el valle del Nilo, Egipto"
+   },
+   "intro": {
+    "en": "Perhaps 3 million people along one river that flooded the fields each summer. We know daily life best from Deir el-Medina, the village of the men who cut the royal tombs, who wrote more than most.",
+    "es": "Quizá 3 millones de personas a lo largo de un río que cada verano inundaba los campos. La vida diaria se conoce sobre todo por Deir el-Medina, la aldea de quienes excavaban las tumbas reales, que escribían más que la mayoría."
+   },
+   "v": {
+    "shoes": "f",
+    "hand": "u",
+    "alcohol": "u",
+    "pork": "a~",
+    "dog": "u",
+    "greeting": [
+     "words",
+     "bow"
+    ],
+    "haggle": "u",
+    "shoulders": "u",
+    "hair": "u",
+    "beach": "a",
+    "arranged": "u",
+    "cousin": "a",
+    "polygamy": "a~",
+    "cohabit": "a",
+    "divorce": "a",
+    "young": "u",
+    "foreigner": "a",
+    "gay": "f",
+    "womanfree": "a",
+    "childwork": "u",
+    "smack": "u",
+    "ruler": "f",
+    "slavery": "a",
+    "expose": "f",
+    "torture": "u",
+    "rank": "a",
+    "execution": "a",
+    "bride": "a"
+   },
+   "notes": {
+    "shoes": {
+     "en": "Sandals came off in temples and before someone of higher rank. Most people went barefoot most of the time.",
+     "es": "Las sandalias se quitaban en los templos y ante alguien de más rango. La mayoría andaba descalza casi siempre."
+    },
+    "pork": {
+     "en": "Pig pens and butchered bones were dug up in the workers' village at Amarna. Priests and temples mostly kept away from pigs.",
+     "es": "En la aldea de trabajadores de Amarna se excavaron corrales y huesos de cerdos sacrificados para comer. Los sacerdotes en general lo evitaban."
+    },
+    "haggle": {
+     "en": "There were no coins. A bed was swapped for grain, oil and a goat, each valued in weights of copper, and both sides argued.",
+     "es": "No había monedas. Una cama se cambiaba por grano, aceite y una cabra, todo valorado en pesos de cobre, y las dos partes discutían."
+    },
+    "cousin": {
+     "en": "First cousins married at Deir el-Medina, and no text calls it wrong. Marrying a full sister was rare outside the royal family.",
+     "es": "En Deir el-Medina había matrimonios entre primos hermanos, y ningún texto lo critica. Casarse con una hermana era raro fuera de la familia real."
+    },
+    "polygamy": {
+     "en": "Kings had many wives. Other men could have two, but the records show it seldom: a second home cost too much.",
+     "es": "Los reyes tenían muchas esposas. Los demás podían tener dos, pero en los registros aparece poco: otro hogar costaba demasiado."
+    },
+    "cohabit": {
+     "en": "No wedding ceremony is known. A couple set up house together, gifts changed hands, and people called them husband and wife.",
+     "es": "No se conoce ninguna ceremonia de boda. La pareja ponía casa, había regalos, y la gente los llamaba marido y mujer."
+    },
+    "divorce": {
+     "en": "Either could leave. As a rule the wife kept what she had brought and a third of what they had earned together.",
+     "es": "Cualquiera de los dos podía irse. Por regla general, la esposa conservaba lo que había traído y un tercio de lo ganado juntos."
+    },
+    "gay": {
+     "en": "No law against it is known. In the Book of the Dead the dead person swears not to have done it, and stories mock the man who is penetrated.",
+     "es": "No se conoce ninguna ley en contra. En el Libro de los Muertos, el difunto jura no haberlo hecho, y los relatos se burlan del hombre penetrado."
+    },
+    "womanfree": {
+     "en": "Women owned land, made wills and went to court alone. In a tax list of about 1145 BC, about one landholder in ten was a woman.",
+     "es": "Las mujeres tenían tierras, hacían testamento e iban solas a juicio. En una lista fiscal de hacia 1145 a. C., una de cada diez personas con parcela era mujer."
+    },
+    "smack": {
+     "en": "'A boy's ear is on his back; he listens when he is beaten,' says a text copied in schools.",
+     "es": "Un texto escolar dice: «El muchacho tiene la oreja en la espalda: escucha cuando le pegan»."
+    },
+    "ruler": {
+     "en": "The king was a god on earth. Yet villagers drew mice in chariots storming a cats' fort, much like his battle scenes; some read it as mockery.",
+     "es": "El rey era un dios en la tierra. Pero en la aldea dibujaban ratones en carros atacando un fuerte de gatos, como en sus batallas; algunos ven ahí una burla."
+    },
+    "slavery": {
+     "en": "Perhaps 8 in 100 people, many of them captives from Nubia and Syria. Some were freed, adopted or married into the owner's family.",
+     "es": "Quizá 8 de cada 100 personas, muchas cautivas de Nubia y Siria. A algunas las liberaban, las adoptaban o se casaban con alguien de la familia."
+    },
+    "expose": {
+     "en": "Egyptian texts praise large families and hardly mention it. Centuries later the Greek Strabo noted that Egyptians raised every child.",
+     "es": "Los textos egipcios elogian las familias grandes y casi no lo mencionan. Siglos después, el griego Estrabón anotó que criaban a todos los hijos."
+    },
+    "torture": {
+     "en": "In the tomb robbery trials of about 1110 BC, suspects and witnesses, men and women, were beaten with sticks until they talked.",
+     "es": "En los juicios por robo de tumbas de hacia 1110 a. C., a sospechosos y testigos, hombres y mujeres, los golpeaban con palos hasta que hablaran."
+    },
+    "rank": {
+     "en": "Sons mostly took their father's job and office. A clever boy who learned to write could climb, and the army opened another way up.",
+     "es": "Los hijos solían heredar el oficio o el cargo del padre. Un muchacho listo que aprendía a escribir podía subir, y el ejército abría otra puerta."
+    },
+    "execution": {
+     "en": "Death was rare and needed the king's word. Rebels and tomb robbers could be impaled; no text says how many people watched.",
+     "es": "La pena de muerte era poco común y la decidía el rey. A rebeldes y ladrones de tumbas los podían empalar; ningún texto dice cuántos miraban."
+    }
+   },
+   "roles": [
+    {
+     "id": "royal",
+     "icon": "👑",
+     "kind": "ruler",
+     "name": {
+      "en": "Pharaoh's family",
+      "es": "Familia del faraón"
+     },
+     "per1000": 1,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You are born in a palace that moves with the court. Tutors teach you to read, ride and shoot. Of many children, one will be the next god-king; the others become priests, officers or nobody much. Your tomb is begun while you are young.",
+      "es": "Naces en un palacio que se muda con la corte. Tus maestros te enseñan a leer, a montar y a tirar con arco. De muchos hijos, uno será el próximo rey dios; los demás serán sacerdotes, oficiales o casi nadie. Tu tumba se empieza cuando eres joven."
+     },
+     "her": {
+      "en": "You may be a king's wife, sister and mother in turn, with your own lands and staff. Foreign princesses arrive as brides; no Egyptian princess is sent out.",
+      "es": "Puedes ser hermana, esposa y madre de rey, con tierras y personal propios. Llegan princesas extranjeras como novias; a ninguna princesa egipcia la mandan afuera."
+     }
+    },
+    {
+     "id": "noble",
+     "icon": "🪭",
+     "kind": "noble",
+     "name": {
+      "en": "Family of a vizier or governor",
+      "es": "Familia de un visir o gobernador"
+     },
+     "per1000": 9,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You run an office for the king: granaries, building works, Nubia. You own fields, a villa with a pool and dozens of servants. You wear fine linen, a wig and gold given by the king himself. If he falls out with you, your name is cut from your tomb.",
+      "es": "Diriges una oficina del rey: graneros, obras, Nubia. Tienes campos, una villa con estanque y decenas de sirvientes. Usas lino fino, peluca y oro que te dio el rey en persona. Si caes en desgracia, borran tu nombre de tu tumba."
+     },
+     "her": {
+      "en": "You are called \"lady of the house\", sing for the god Amun and sit beside your husband at banquets. You die in childbirth as easily as a farmer's wife.",
+      "es": "Te llaman «señora de la casa», cantas para el dios Amón y te sientas junto a tu marido en los banquetes. Un parto te puede matar igual que a una campesina."
+     }
+    },
+    {
+     "id": "scribe",
+     "icon": "✍️",
+     "kind": "official",
+     "name": {
+      "en": "Scribe or tax officer",
+      "es": "Escriba o recaudador"
+     },
+     "per1000": 20,
+     "free": true,
+     "born": "either",
+     "life": {
+      "en": "You are one of the 1 to 5 people in 100 who can read. You were beaten through school, copying letters that tell you how lucky you are. Now you measure fields, count grain and write other people's wills. You do no heavy work and pay no labour duty.",
+      "es": "Eres una de las 1 a 5 personas de cada 100 que saben leer. En la escuela te pegaron mientras copiabas cartas que decían qué suerte tenías. Ahora mides campos, cuentas grano y escribes testamentos ajenos. No haces trabajo pesado ni prestas servicio."
+     },
+     "her": {
+      "en": "You run the house and trade the linen you weave. A few women can read; no woman is known to have held a scribe's office.",
+      "es": "Diriges la casa y cambias el lino que tejes. Unas pocas mujeres saben leer; no se conoce a ninguna con cargo de escriba."
+     }
+    },
+    {
+     "id": "priest",
+     "icon": "🛕",
+     "kind": "priest",
+     "name": {
+      "en": "Priest or temple staff",
+      "es": "Sacerdote o empleado de un templo"
+     },
+     "per1000": 50,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "Most priests serve one month in four and go back to their trade. On duty you shave your whole body, wash several times a day and wear only linen. You feed and dress the god's statue at dawn, then share out the food. The great temple of Amun owns more land than anyone but the king.",
+      "es": "Casi todos los sacerdotes sirven un mes de cada cuatro y vuelven a su oficio. En servicio te afeitas todo el cuerpo, te lavas varias veces al día y solo usas lino. Al amanecer vistes y alimentas a la estatua del dios, y luego se reparte la comida. El templo de Amón tiene más tierra que nadie, salvo el rey."
+     },
+     "her": {
+      "en": "You serve as a singer and shake the sistrum before the god. Women rarely hold priestly posts now, except the God's Wife of Amun, a royal lady.",
+      "es": "Eres cantora y haces sonar el sistro ante el dios. En esta época las mujeres rara vez son sacerdotisas, salvo la Esposa del Dios Amón, de la familia real."
+     }
+    },
+    {
+     "id": "craftsman",
+     "icon": "🖌️",
+     "kind": "artisan",
+     "name": {
+      "en": "Craftsman of the royal tombs or a workshop",
+      "es": "Artesano de las tumbas reales o de un taller"
+     },
+     "per1000": 80,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You cut and paint tombs in the king's valley, eight days on and two off, and are paid in wheat, barley, fish and beer. A clerk notes why you missed work: ill, brewing beer, burying an aunt. About 1157 BC, with the grain late, you put down your tools and sat down behind a temple.",
+      "es": "Excavas y pintas tumbas en el valle de los reyes: ocho días de trabajo y dos de descanso, y te pagan con trigo, cebada, pescado y cerveza. Un escribano anota por qué faltaste: enfermo, haciendo cerveza, enterrando a una tía. Hacia 1157 a. C., el grano no llegaba y tú y los demás dejaron las herramientas y se sentaron detrás de un templo."
+     },
+     "her": {
+      "en": "You run the house alone all week, weave and bake. Your things are yours: Naunakhte, a widow of this village, left nothing to the children who neglected her.",
+      "es": "Llevas la casa sola toda la semana, tejes y haces pan. Lo tuyo es tuyo: Naunakhte, una viuda de esta aldea, no les dejó nada a los hijos que la descuidaron."
+     }
+    },
+    {
+     "id": "soldier",
+     "icon": "🏹",
+     "kind": "warrior",
+     "name": {
+      "en": "Soldier or charioteer",
+      "es": "Soldado o conductor de carro"
+     },
+     "per1000": 60,
+     "free": true,
+     "born": "either",
+     "life": {
+      "en": "You march to Syria or Nubia with a shield, a spear and a bag of bread. You may be Egyptian, Nubian or a captured Sherden from the sea. If you live, you get a plot of land and perhaps a captive. School texts tell boys that your life is all blows and thirst.",
+      "es": "Marchas a Siria o a Nubia con escudo, lanza y una bolsa de pan. Puedes ser egipcio, nubio o un sherden, capturado en el mar. Si vives, te dan una parcela y quizá un cautivo. Los textos escolares les dicen a los niños que tu vida es pura sed y golpes."
+     },
+     "her": {
+      "en": "You work the plot while he is away and may be its holder on the tax list after he dies.",
+      "es": "Trabajas la parcela mientras él no está, y cuando muere puedes figurar tú en la lista de impuestos."
+     }
+    },
+    {
+     "id": "farmer",
+     "icon": "🌾",
+     "kind": "peasant",
+     "name": {
+      "en": "Farmer",
+      "es": "Campesino"
+     },
+     "per1000": 640,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You farm land that belongs to a temple, the king or an officer. The flood leaves black mud; you sow emmer, barley and flax, and tax men measure your crop. In the flood months you may be called to haul stone. You live in mud brick, eat bread, onions, fish and beer, and pay late with a beating.",
+      "es": "Cultivas tierra de un templo, del rey o de un oficial. La crecida deja barro negro; siembras trigo, cebada y lino, y los recaudadores miden tu cosecha. En los meses de inundación te pueden llamar a arrastrar piedra. Vives en una casa de adobe, comes pan, cebolla, pescado y cerveza, y si no pagas te pegan."
+     },
+     "her": {
+      "en": "You bind sheaves, winnow, grind and weave, with a baby on your hip. You pray to Taweret and Bes, the gods who guard births.",
+      "es": "Atas gavillas, avientas el grano, mueles y tejes con un bebé en la cadera. Les rezas a Tueris y a Bes, los dioses que cuidan los partos."
+     }
+    },
+    {
+     "id": "herder",
+     "icon": "🎣",
+     "kind": "fisher",
+     "name": {
+      "en": "Fisher, herder or house servant",
+      "es": "Pescador, pastor o sirviente"
+     },
+     "per1000": 60,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You net fish in the marsh, drive geese or herd cattle that belong to a temple, and hand over most of what you catch. You often work naked or in a loincloth. Crocodiles and hippos are part of the job, and so is the overseer's stick.",
+      "es": "Pescas con red en el pantano, llevas gansos o cuidas ganado de un templo, y entregas casi todo. Muchas veces trabajas desnudo o con un taparrabo. Los cocodrilos y los hipopótamos son parte del oficio, y también el palo del capataz."
+     },
+     "her": {
+      "en": "You gut fish, carry water, nurse a rich woman's baby or grind flour in her kitchen for food and cloth.",
+      "es": "Limpias pescado, cargas agua, amamantas al bebé de una mujer rica o mueles harina en su cocina a cambio de comida y tela."
+     }
+    },
+    {
+     "id": "slave",
+     "icon": "⛓️",
+     "kind": "unfree",
+     "name": {
+      "en": "Slave or war captive",
+      "es": "Persona esclava o cautiva de guerra"
+     },
+     "per1000": 80,
+     "free": false,
+     "born": "either",
+     "life": {
+      "en": "Soldiers marched you here roped at the elbows, or you were born in the house. A king gave you to a temple, or a family bought you for silver and cloth. You weave, plough or serve beer. You may be hired out by the day. Some owners free their people, or adopt them as heirs.",
+      "es": "Los soldados te trajeron atado por los codos, o naciste en la casa. Un rey te regaló a un templo, o una familia te compró con plata y telas. Tejes, aras o sirves cerveza. Te pueden alquilar por días. Algunos dueños liberan a los suyos o los adoptan como herederos."
+     },
+     "her": {
+      "en": "Villagers buy days of your work in shares. You may be made to bear your owner's children; in one papyrus a widow adopted such children and freed them.",
+      "es": "Los vecinos compran días de tu trabajo. Te pueden hacer tener hijos de tu dueño; en un papiro, una viuda adoptó a unos hijos así y los liberó."
+     }
+    }
+   ],
+   "estimate": {
+    "en": "Egyptologists put slaves at no more than 1 in 10 and readers at 1 to 5 in 100. The other shares are rough guesses from land registers, temple lists and tombs.",
+    "es": "Los egiptólogos calculan como máximo 1 esclavo de cada 10 personas y entre 1 y 5 lectores de cada 100. Lo demás es aproximado: registros de tierras, listas de templos y tumbas."
+   },
+   "aspects": {
+    "marriage": {
+     "en": "The groom brought a \"bundle\" of gifts to the bride's father, who gave her to him. She was probably in her teens, he old enough to have a trade. Love songs show that young people also chose with their hearts. In tales an unfaithful wife dies; in real records there are quarrels, oaths and divorces. Many married again.",
+     "es": "El novio le llevaba un «atado» de regalos al padre de la novia, que se la entregaba. Ella era casi siempre adolescente; él ya tenía oficio. Las canciones de amor muestran que los jóvenes también elegían con el corazón. En los cuentos la infiel muere; en los documentos reales hay peleas, juramentos y divorcios. Muchos se volvían a casar."
+    },
+    "childhood": {
+     "en": "Mothers nursed for up to three years. Children are drawn naked, with a side lock of hair, and went to the fields early. Boys who would be scribes started school at about five to ten. Many babies died; at Deir el-Medina some were buried in jars and baskets near the houses.",
+     "es": "Las madres amamantaban hasta tres años. A los niños los dibujaban desnudos, con un mechón de pelo a un lado, y pronto iban al campo. Los que serían escribas empezaban la escuela entre los cinco y los diez años. Morían muchos bebés; en Deir el-Medina a algunos los enterraron en vasijas y canastos junto a las casas."
+    },
+    "strangers": {
+     "en": "On temple walls foreigners are enemies tied at the king's feet. In the streets it was different: Syrians, Nubians and Libyans worked, married, prayed to their own gods and rose to high office. The king kept foreign princes' sons at court, half guests, half hostages. Whoever spoke and dressed as an Egyptian counted as one.",
+     "es": "En los muros de los templos, los extranjeros son enemigos atados a los pies del rey. En la calle era otra cosa: sirios, nubios y libios trabajaban, se casaban, rezaban a sus dioses y llegaban a cargos altos. El rey criaba en la corte a hijos de príncipes extranjeros, mitad huéspedes, mitad rehenes. Quien hablaba y vestía como egipcio contaba como tal."
+    },
+    "gender": {
+     "en": "By law a woman could use her property much as a man could, but offices were for men. Hatshepsut ruled as king for some 20 years, shown with a king's beard. In a tale the god Seth lies with Horus to shame him. Of love between women almost nothing is written. No group is clearly known that lived as neither man nor woman.",
+     "es": "Por ley, una mujer podía hacer con sus bienes casi todo lo que un hombre, pero los cargos eran de ellos. Hatshepsut reinó unos 20 años y la mostraban con barba de rey. En un cuento, el dios Seth se acuesta con Horus para humillarlo. Del amor entre mujeres casi nada se escribió. No se conoce con claridad ningún grupo que viviera como ni hombre ni mujer."
+    },
+    "belief": {
+     "en": "Temples were closed to ordinary people, who met the gods at festivals, in dreams and at home. The dead needed food, a name and a whole body. Nobody was killed to go with a king any more; small figures called shabtis worked for him. But Amenhotep II boasts of killing seven captive princes and hanging their bodies on city walls.",
+     "es": "Los templos estaban cerrados a la gente común, que hallaba a los dioses en fiestas, sueños y altares caseros. Los muertos necesitaban comida, un nombre y el cuerpo entero. Ya no se mataba a nadie para acompañar al rey; trabajaban por él unas figuritas, los ushebtis. Pero Amenhotep II se jacta de haber matado a siete príncipes cautivos y colgado sus cuerpos en las murallas."
+    },
+    "order": {
+     "en": "The king was the highest judge, but village courts of workmen and elders heard most cases. An oracle could also decide: the god's statue, carried on men's shoulders, moved forward or back. Fines and 100 blows were common; cutting off a nose or ears and forced labour in Nubia were harsher. Death was for treason and tomb robbery.",
+     "es": "El rey era el juez supremo, pero casi todo lo resolvían tribunales de aldea, con obreros y ancianos. También decidía un oráculo: la estatua del dios, cargada en hombros, avanzaba o retrocedía. Eran comunes las multas y los 100 golpes; más duros, cortar la nariz o las orejas y los trabajos forzados en Nubia. La muerte era para la traición y el robo de tumbas."
+    }
+   },
+   "surprise": [
+    {
+     "en": "Workers stayed home when a wife or daughter had her period: the tomb builders' attendance list gives it as a reason.",
+     "es": "Los obreros faltaban cuando su esposa o su hija tenía la regla: la lista de asistencia de los constructores de tumbas lo da como motivo."
+    },
+    {
+     "en": "The first strike on record took place here, about 1157 BC, when the grain wages of the royal tomb builders came weeks late.",
+     "es": "Aquí ocurrió la primera huelga de la que hay registro, hacia 1157 a. C., cuando el sueldo en grano de los constructores de tumbas llevaba semanas de atraso."
+    },
+    {
+     "en": "A song for banquets doubted the afterlife: nobody has come back from there, so enjoy the day.",
+     "es": "Una canción de banquete dudaba del más allá: nadie ha vuelto de allí, así que disfruta el día."
+    },
+    {
+     "en": "Men wore eye paint as well as women. It was fashion, and it was also thought to protect the eyes.",
+     "es": "Los hombres se pintaban los ojos igual que las mujeres. Era moda, y también se creía que protegía la vista."
+    }
+   ],
+   "sources": [
+    "Jaana Toivari-Viitala, 'Marriage and Divorce', UCLA Encyclopedia of Egyptology (2013)",
+    "Andrea McDowell, Village Life in Ancient Egypt: Laundry Lists and Love Songs (1999)",
+    "Lynn Meskell, Private Life in New Kingdom Egypt (2002)",
+    "Gay Robins, Women in Ancient Egypt (1993)",
+    "John Baines, Visual and Written Culture in Ancient Egypt (2007)"
+   ]
+  },
+  {
+   "id": "assyria",
+   "name": {
+    "en": "The Assyrian Empire",
+    "es": "El Imperio asirio"
+   },
+   "icon": "🦁",
+   "profiles": [
+    "assyria"
+   ],
+   "from": -911,
+   "to": -609,
+   "at": [
+    43.15,
+    36.36
+   ],
+   "place": {
+    "en": "Nineveh, Kalhu and Ashur, northern Iraq",
+    "es": "Nínive, Kalhu y Asur, norte de Irak"
+   },
+   "intro": {
+    "en": "An empire of armies, roads and moved peoples, ruled from cities on the Tigris. Its kings carved their cruelty to enemies on palace walls to be feared; letters and contracts show a more ordinary life.",
+    "es": "Un imperio de ejércitos, caminos y pueblos trasladados, gobernado desde ciudades a orillas del Tigris. Sus reyes tallaban en los palacios su crueldad con los enemigos para que los temieran; las cartas y los contratos muestran una vida más corriente."
+   },
+   "v": {
+    "hand": "u",
+    "alcohol": "u",
+    "dog": "a",
+    "greeting": [
+     "words",
+     "bow"
+    ],
+    "haggle": "u",
+    "shoulders": "f",
+    "hair": "f",
+    "arranged": "u",
+    "polygamy": "a~",
+    "cohabit": "a",
+    "divorce": "a",
+    "young": "u",
+    "foreigner": "u",
+    "gay": "f",
+    "gender": "a",
+    "womanfree": "f",
+    "childwork": "u",
+    "smack": "u",
+    "ruler": "x",
+    "slavery": "u",
+    "sacrifice": "a",
+    "feud": "a",
+    "torture": "a",
+    "execution": "a",
+    "bride": "u"
+   },
+   "notes": {
+    "hair": {
+     "en": "An older Assyrian law, of about 1075 BC, made wives and daughters cover their heads in the street. No law code survives from the empire itself.",
+     "es": "Una ley asiria más antigua, de hacia 1075 a. C., obligaba a esposas e hijas a cubrirse la cabeza en la calle. Del imperio no se conserva ningún código."
+    },
+    "polygamy": {
+     "en": "Kings had several wives and many concubines. Elsewhere it is seldom recorded, and one contract from Kalhu forbids a second wife.",
+     "es": "Los reyes tenían varias esposas y muchas concubinas. Fuera de la corte casi no aparece, y un contrato de Kalhu prohíbe una segunda esposa."
+    },
+    "cohabit": {
+     "en": "The older laws of about 1075 BC say that a widow who lived two years in a man's house counted as his wife, even with no contract.",
+     "es": "Las leyes más antiguas, de hacia 1075 a. C., dicen que la viuda que vivía dos años en casa de un hombre contaba como su esposa, aun sin contrato."
+    },
+    "divorce": {
+     "en": "Some marriage contracts let either side end it. In one, a husband who came to hate his wife had to pay back double her dowry.",
+     "es": "Algunos contratos permitían que cualquiera de los dos la terminara. En uno, el marido que aborreciera a su esposa debía devolver el doble de la dote."
+    },
+    "foreigner": {
+     "en": "The kings moved whole peoples about, and everyone under the king counted as Assyrian. Mixed names in one family are common.",
+     "es": "Los reyes trasladaban pueblos enteros, y todo súbdito contaba como asirio. Es común hallar nombres de varios pueblos en una misma familia."
+    },
+    "gay": {
+     "en": "No law on it survives from the empire. An older one had a man who lay with his comrade made a eunuch; scholars debate if it meant force.",
+     "es": "Del imperio no se conserva ninguna ley al respecto. Una más antigua mandaba castrar al hombre que se acostara con su compañero; se discute si hablaba de violación."
+    },
+    "gender": {
+     "en": "Texts count men, women and eunuchs as three groups. Eunuchs, castrated as boys, could be slaves or govern provinces.",
+     "es": "Los textos cuentan tres grupos: hombres, mujeres y eunucos. A los eunucos los castraban de niños, y podían ser esclavos o gobernar provincias."
+    },
+    "womanfree": {
+     "en": "Women could buy, sell and go to court, but are never found as witnesses, and the head of the house decided whom they married.",
+     "es": "Las mujeres podían comprar, vender e ir a juicio, pero nunca aparecen como testigos, y el jefe de la casa decidía con quién se casaban."
+    },
+    "smack": {
+     "en": "\"Spare not your son from the rod,\" advise the sayings of Ahiqar, a sage said to have served the kings of Assyria.",
+     "es": "«No le ahorres la vara a tu hijo», aconsejan los dichos de Ahicar, un sabio que, se decía, sirvió a los reyes de Asiria."
+    },
+    "ruler": {
+     "en": "In 672 BC the whole empire swore to protect the king's heir and to report any plot. The oath ends in pages of curses.",
+     "es": "En 672 a. C. todo el imperio juró proteger al heredero del rey y denunciar cualquier complot. El juramento termina con páginas de maldiciones."
+    },
+    "slavery": {
+     "en": "Captives, debtors and children sold by their family. Freeborn people could lose their freedom for a debt, and buy it back.",
+     "es": "Eran cautivos, deudores e hijos vendidos por su familia. Una persona libre podía perder la libertad por una deuda, y comprarla de nuevo."
+    },
+    "sacrifice": {
+     "en": "Rare. If an eclipse threatened the king, a substitute sat on his throne for up to 100 days and was then killed, often with a \"queen\".",
+     "es": "Poco común. Si un eclipse amenazaba al rey, un sustituto ocupaba el trono hasta 100 días y luego lo mataban, a menudo con una «reina»."
+    },
+    "feud": {
+     "en": "A killing was normally settled with a payment. If the killer did not pay, one contract says, he could be killed on the victim's grave.",
+     "es": "Una muerte solía arreglarse con un pago. Si el culpable no pagaba, dice un contrato, lo podían matar sobre la tumba de la víctima."
+    },
+    "torture": {
+     "en": "When proof was lacking, the accused could face the river ordeal: going into the water and letting the god decide.",
+     "es": "Cuando faltaban pruebas, al acusado le podía tocar la prueba del río: entrar al agua y dejar que decidiera el dios."
+    },
+    "execution": {
+     "en": "Some rebels were impaled or flayed where all could see. Letters show it was rarer than the kings' boasts suggest.",
+     "es": "A algunos rebeldes los empalaban o desollaban a la vista de todos. Por las cartas se sabe que era menos común de lo que presumían los reyes."
+    },
+    "bride": {
+     "en": "Contracts list the dowry down to the clothes and copper pots, and probably the groom's family always paid something too.",
+     "es": "Los contratos anotan la dote hasta la ropa y las ollas de cobre, y es probable que la familia del novio también pagara siempre algo."
+    }
+   },
+   "roles": [
+    {
+     "id": "royal",
+     "icon": "👑",
+     "kind": "ruler",
+     "name": {
+      "en": "King's family",
+      "es": "Familia del rey"
+     },
+     "per1000": 1,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You grow up among tutors, scholars and guards. The god Ashur is the real king, and your father is his steward. Letters bring news of eclipses, bad dreams and revolts. If you are the heir, fear your brothers: in 681 BC a king was murdered by his son.",
+      "es": "Creces entre maestros, sabios y guardias. El verdadero rey es el dios Asur, y tu padre lo sirve. Llegan cartas con eclipses, malos sueños y rebeliones. Si eres el heredero, cuídate de tus hermanos: en 681 a. C. a un rey lo asesinó su propio hijo."
+     },
+     "her": {
+      "en": "The queen has her own lands, troops and staff. Naqia, mother of King Esarhaddon, had the empire swear loyalty to her grandson.",
+      "es": "La reina tiene tierras, tropas y personal propios. Naqia, madre del rey Asarhaddón, hizo que el imperio jurara lealtad a su nieto."
+     }
+    },
+    {
+     "id": "magnate",
+     "icon": "🏛️",
+     "kind": "noble",
+     "name": {
+      "en": "Governor or high officer",
+      "es": "Gobernador o alto oficial"
+     },
+     "per1000": 5,
+     "free": true,
+     "born": "either",
+     "life": {
+      "en": "You govern a province: you send the king horses, grain and soldiers, keep his road stations and answer his sharp letters. Your office is not your family's; he can give it to someone else tomorrow. You own villages and a house painted in blue and red.",
+      "es": "Gobiernas una provincia: le mandas al rey caballos, grano y soldados, mantienes las postas del camino y contestas sus cartas severas. El cargo no es de tu familia; mañana se lo puede dar a otro. Tienes aldeas y una casa pintada de azul y rojo."
+     },
+     "her": {
+      "en": "You run a large house with weavers and slaves, lend silver and own land in your name. Outside you go covered and with attendants.",
+      "es": "Diriges una casa grande con tejedoras y esclavos, prestas plata y tienes tierras a tu nombre. Sales cubierta y acompañada."
+     }
+    },
+    {
+     "id": "eunuch",
+     "icon": "🗝️",
+     "kind": "official",
+     "name": {
+      "en": "Eunuch of the king",
+      "es": "Eunuco del rey"
+     },
+     "per1000": 4,
+     "free": true,
+     "born": "taken", "only": "man",
+     "life": {
+      "en": "You were castrated as a boy, and we do not know how the boys were chosen. You have no children to favour, so the king trusts you with keys, armies and provinces. You are shown beardless on the reliefs. If you serve him well, he may promise you a burial.",
+      "es": "Te castraron de niño, y no sabemos cómo elegían a los niños. No tienes hijos a quienes favorecer, así que el rey te confía llaves, ejércitos y provincias. En los relieves apareces sin barba. Si le sirves bien, quizá te prometa un entierro."
+     },
+     "her": {
+      "en": "Texts count eunuchs apart from women and men, with the legal rights of men. In the queen's household they serve beside her women.",
+      "es": "Los textos cuentan a los eunucos aparte de mujeres y hombres, con los derechos legales de los hombres. En la casa de la reina sirven junto a sus mujeres."
+     }
+    },
+    {
+     "id": "scholar",
+     "icon": "🔭",
+     "kind": "priest",
+     "name": {
+      "en": "Scholar, scribe or priest",
+      "es": "Sabio, escriba o sacerdote"
+     },
+     "per1000": 20,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You read the sky, sheep's livers and old tablets for the king, or write his letters in Aramaic ink. Your father taught you. Good omens bring gifts; when the king loses interest, you write begging for a donkey and a coat.",
+      "es": "Lees para el rey el cielo, los hígados de oveja y las tablillas antiguas, o escribes sus cartas con tinta en arameo. Te enseñó tu padre. Un buen presagio trae regalos; cuando el rey pierde el interés, le escribes rogando por un burro y un abrigo."
+     },
+     "her": {
+      "en": "You may be a prophetess of Ishtar of Arbela: the king's scribes write down what the goddess says through you. A few women in the palace are scribes.",
+      "es": "Puedes ser profetisa de Ishtar de Arbela: los escribas del rey anotan lo que la diosa dice por tu boca. En el palacio hay unas pocas mujeres escribas."
+     }
+    },
+    {
+     "id": "craftsman",
+     "icon": "⚒️",
+     "kind": "artisan",
+     "name": {
+      "en": "Craftsman or trader",
+      "es": "Artesano o comerciante"
+     },
+     "per1000": 100,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You carve, dye, forge or trade wine and cloth, and you may have been brought from Damascus or Samaria because of your skill. You live in a crowded house in Ashur or Nineveh, with the family tomb under the back room.",
+      "es": "Tallas, tiñes, forjas o vendes vino y telas, y quizá te trajeron de Damasco o de Samaria por tu oficio. Vives en una casa apretada de Asur o Nínive, con la tumba familiar bajo el cuarto del fondo."
+     },
+     "her": {
+      "en": "You weave for your own trade and for the palace. When your husband dies his sons, or his brothers, decide how you will live, unless a contract protects you.",
+      "es": "Tejes para vender y para el palacio. Cuando muere tu marido, sus hijos o sus hermanos deciden cómo vivirás, salvo que te proteja un contrato."
+     }
+    },
+    {
+     "id": "soldier",
+     "icon": "🛡️",
+     "kind": "warrior",
+     "name": {
+      "en": "Soldier",
+      "es": "Soldado"
+     },
+     "per1000": 90,
+     "free": true,
+     "born": "either",
+     "life": {
+      "en": "You serve the king for part of the year, or all of it in the standing army beside Arameans, Israelites and Medes. You cross mountains and rivers on a blown-up goatskin, build siege ramps and count the dead. The army is the surest way up for a poor man.",
+      "es": "Sirves al rey una parte del año, o todo el año en el ejército permanente, junto a arameos, israelitas y medos. Cruzas montañas y ríos sobre un odre inflado, levantas rampas de asedio y cuentas muertos. Para un pobre, el ejército es la mejor forma de subir."
+     },
+     "her": {
+      "en": "You wait, work the field and borrow grain. The king's officers may give rations to soldiers' widows; many have to ask for them by letter.",
+      "es": "Esperas, trabajas el campo y pides grano prestado. Los oficiales del rey pueden dar raciones a las viudas; muchas tienen que pedirlas por carta."
+     }
+    },
+    {
+     "id": "farmer",
+     "icon": "🌾",
+     "kind": "peasant",
+     "name": {
+      "en": "Farming family",
+      "es": "Familia campesina"
+     },
+     "per1000": 400,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You grow barley and wheat that hang on the rain, and keep sheep and vines. You owe the king grain, straw and days of labour or war. Four or five of you share a mud-brick house. After two dry years you pledge a field, then a child.",
+      "es": "Siembras cebada y trigo que dependen de la lluvia, y tienes ovejas y vides. Le debes al rey grano, paja y días de trabajo o de guerra. Cuatro o cinco personas comparten una casa de adobe. Tras dos años secos empeñas un campo, y luego a un hijo."
+     },
+     "her": {
+      "en": "You grind, bake, weave and hoe. If your husband dies in debt, you and the children may be taken by the lender.",
+      "es": "Mueles, haces pan, tejes y trabajas la tierra. Si tu marido muere con deudas, el acreedor puede llevarse a ti y a los niños."
+     }
+    },
+    {
+     "id": "deportee",
+     "icon": "🧳",
+     "kind": "other",
+     "name": {
+      "en": "Family settled from a conquered land",
+      "es": "Familia traída de una tierra conquistada"
+     },
+     "per1000": 230,
+     "free": true,
+     "born": "taken",
+     "life": {
+      "en": "Soldiers burned your town and marched you for months to land the king wanted farmed. You travelled with your family, an ox cart and rations, because he needed you alive. You are counted as an Assyrian, not a slave, but you cannot go home. Your children speak Aramaic.",
+      "es": "Los soldados quemaron tu ciudad y te llevaron meses a pie hasta una tierra que el rey quería cultivar. Viajaste con tu familia, un carro de bueyes y raciones, porque te necesitaba con vida. Cuentas como asirio, no como esclavo, pero no puedes volver. Tus hijos hablan arameo."
+     },
+     "her": {
+      "en": "Reliefs show women like you on carts with sacks and children. An official writes to the king that the single men should be given wives, and wives are found.",
+      "es": "Los relieves muestran a mujeres como tú en carros, con sacos y niños. Un funcionario le escribe al rey que hay que darles esposa a los hombres solos, y las buscan."
+     }
+    },
+    {
+     "id": "slave",
+     "icon": "⛓️",
+     "kind": "unfree",
+     "name": {
+      "en": "Slave",
+      "es": "Persona esclava"
+     },
+     "per1000": 150,
+     "free": false,
+     "born": "either",
+     "life": {
+      "en": "You were captured, born to a slave or sold for a family debt. You work in a rich house, a field or the palace workshops. You can be sold with the land or alone; the contract gives the buyer 100 days to return you if you have fits. Some save and buy themselves free.",
+      "es": "Te capturaron, naciste de una esclava o te vendieron por una deuda familiar. Trabajas en una casa rica, en el campo o en los talleres del palacio. Te pueden vender con la tierra o sin ella; el comprador tiene 100 días para devolverte si sufres ataques. Algunos ahorran y compran su libertad."
+     },
+     "her": {
+      "en": "You may be bought to bear children for a wife who has none. The older law forbade you to veil: 50 blows if you did.",
+      "es": "Te pueden comprar para tener hijos en lugar de una esposa que no los tiene. La ley antigua te prohibía cubrirte la cabeza: 50 golpes si lo hacías."
+     }
+    }
+   ],
+   "estimate": {
+    "en": "No total is known. One tax survey near Harran lists families; kings' figures suggest over 4 million people were moved in 250 years. The shares are rough guesses.",
+    "es": "No se conoce el total. Un censo cerca de Harrán anota familias; las cifras de los reyes suman más de 4 millones de personas trasladadas en 250 años. Son cálculos aproximados."
+   },
+   "aspects": {
+    "marriage": {
+     "en": "The groom, or his father, agreed it with the bride's father. Officials noted a girl's height rather than her age, so ages are guesses; most brides seem to have been in their teens. A wife without children could give her husband a slave to bear them. A man deep in debt could pledge his wife. Many widows remarried.",
+     "es": "Lo acordaban el novio, o su padre, y el padre de la novia. Los funcionarios anotaban la estatura de las niñas y no la edad, así que solo podemos calcularla; casi todas parecen haber sido adolescentes. La esposa sin hijos podía darle al marido una esclava que los tuviera. Un hombre muy endeudado podía empeñar a su esposa. Muchas viudas se volvían a casar."
+    },
+    "childhood": {
+     "en": "Children were listed as nursing, weaned, or by height: three spans, four spans, five. They worked as soon as they could herd or carry. A few boys learned cuneiform or Aramaic writing. Poor parents sold children in famine years; the childless adopted them for a payment. The older law had a woman who ended her pregnancy impaled.",
+     "es": "A los niños los anotaban como lactantes, destetados o por estatura: tres palmos, cuatro, cinco. Trabajaban en cuanto podían cuidar animales o cargar. Unos pocos varones aprendían escritura cuneiforme o aramea. En años de hambre los pobres vendían hijos, y quien no tenía los adoptaba pagando. La ley antigua mandaba empalar a la mujer que interrumpiera su embarazo."
+    },
+    "strangers": {
+     "en": "Enemies who paid tribute were guests at banquets; enemies who broke an oath were made an example. Millions were marched from their homes: Israelites to the Euphrates, Babylonians to Syria. Once settled they were counted as Assyrians, and their gods were mostly left to them. Traders from Phoenicia and Arabia came and went.",
+     "es": "El enemigo que pagaba tributo era invitado a los banquetes; con el que rompía un juramento se daba el escarmiento. A millones los sacaron de su tierra: israelitas al Éufrates, babilonios a Siria. Ya instalados contaban como asirios, y casi siempre conservaban a sus dioses. Iban y venían mercaderes de Fenicia y Arabia."
+    },
+    "gender": {
+     "en": "Beards marked men on the reliefs, bare chins eunuchs, who were many. Women are seldom shown, but contracts have them owning land and lending money. The older laws let a husband beat his wife. Of love between two women nothing is written. In the cult of Ishtar, some men dressed and acted partly as women.",
+     "es": "En los relieves la barba marca a los hombres y la cara lisa a los eunucos, que eran muchos. A las mujeres casi no se las muestra, pero en los contratos tienen tierras y prestan plata. Las leyes antiguas permitían al marido golpear a la esposa. Del amor entre dos mujeres no hay nada escrito. En el culto de Ishtar, algunos hombres vestían y actuaban en parte como mujeres."
+    },
+    "belief": {
+     "en": "Ashur, Ishtar and Nabu had to be fed and obeyed, and every planet, birth and dream could be a message. The king lived by the advice of omen readers. Clay figures under the floor kept demons out. Killing a person for the gods was no regular rite: the substitute king is the known case, always tied to an eclipse.",
+     "es": "A Asur, Ishtar y Nabu había que alimentarlos y obedecerles, y cada planeta, parto o sueño podía ser un mensaje. El rey vivía pendiente de quienes leían presagios. Unas figuras de barro bajo el suelo alejaban a los demonios. Matar a alguien para los dioses no era un rito habitual: el caso conocido es el del rey sustituto, siempre ligado a un eclipse."
+    },
+    "order": {
+     "en": "One man ruled, and any subject could appeal to \"the king's word\". There were no legal castes, only \"greater\" and \"lesser\" people, and the army could lift a poor man. Judges were officials, and most crimes, theft included, ended in heavy fines. Rebels, not neighbours, filled the scenes of impaling that we remember.",
+     "es": "Mandaba un solo hombre, y cualquier súbdito podía apelar a «la palabra del rey». No había castas legales, solo gente «mayor» y «menor», y en el ejército un pobre podía subir. Juzgaban los funcionarios, y casi todo delito, incluso el robo, terminaba en una multa alta. En las escenas de empalados que recordamos hay rebeldes, no vecinos."
+    }
+   },
+   "surprise": [
+    {
+     "en": "For the opening of his palace in Kalhu, about 879 BC, King Ashurnasirpal says he fed 69,574 guests for ten days.",
+     "es": "Para estrenar su palacio de Kalhu, hacia 879 a. C., el rey Asurnasirpal dice que dio de comer a 69 574 invitados durante diez días."
+    },
+    {
+     "en": "Small clay dogs were buried under a palace doorway in Nineveh as guards. 'Don't think, bite!' is the name of one.",
+     "es": "Bajo una puerta del palacio de Nínive enterraron perritos de barro como guardianes. Uno se llama «¡No pienses, muerde!»."
+    },
+    {
+     "en": "After an eclipse the real king could be hidden and addressed as \"the farmer\" while a substitute sat on the throne.",
+     "es": "Después de un eclipse podían esconder al verdadero rey y llamarlo «el campesino», mientras un sustituto ocupaba el trono."
+    },
+    {
+     "en": "The empire's everyday language came from people it had conquered: Aramaic, written in ink on skin and papyrus.",
+     "es": "La lengua diaria del imperio era la de pueblos que había conquistado: el arameo, escrito con tinta sobre cuero y papiro."
+    }
+   ],
+   "sources": [
+    "Karen Radner, 'Neo-Assyrian Period', in R. Westbrook (ed.), A History of Ancient Near Eastern Law (2003)",
+    "Karen Radner, 'High Visibility Punishment and Deterrent: Impalement in Assyrian Warfare and Legal Practice' (2015)",
+    "Karen Radner, Ancient Assyria: A Very Short Introduction (2015)",
+    "Eckart Frahm (ed.), A Companion to Assyria (2017)",
+    "Bustenay Oded, Mass Deportations and Deportees in the Neo-Assyrian Empire (1979)",
+    "Martha T. Roth, Law Collections from Mesopotamia and Asia Minor (1997)"
+   ]
+  },
+  {
+   "id": "judah",
+   "name": {
+    "en": "The Kingdom of Judah",
+    "es": "El reino de Judá"
+   },
+   "icon": "🫒",
+   "profiles": [
+    "israel-judah"
+   ],
+   "from": -930,
+   "to": -586,
+   "at": [
+    35.23,
+    31.78
+   ],
+   "place": {
+    "en": "Jerusalem and the hills of Judah",
+    "es": "Jerusalén y las montañas de Judá"
+   },
+   "intro": {
+    "en": "A small hill kingdom of terraces, olives and sheep, ruled by the house of David until Babylon burned Jerusalem. Many scholars think that parts of the Bible were written here and edited later; digs show daily life.",
+    "es": "Un pequeño reino de montaña con terrazas, olivos y ovejas, gobernado por la casa de David hasta que Babilonia quemó Jerusalén. Muchos estudiosos creen que parte de la Biblia se escribió aquí y se editó después; las excavaciones muestran la vida diaria."
+   },
+   "v": {
+    "hand": "u",
+    "alcohol": "u",
+    "pork": "f",
+    "dog": "f",
+    "greeting": [
+     "words",
+     "kiss",
+     "bow"
+    ],
+    "kiss": "a",
+    "affection": "f",
+    "haggle": "u",
+    "shoulders": "f",
+    "hair": "f",
+    "arranged": "u",
+    "cousin": "u",
+    "polygamy": "a",
+    "cohabit": "f",
+    "divorce": "a",
+    "young": "u",
+    "foreigner": "f~",
+    "gay": "x",
+    "gender": "f",
+    "womanfree": "f",
+    "childwork": "u",
+    "smack": "u",
+    "faith": "xu",
+    "ruler": "xa",
+    "slavery": "a",
+    "sacrifice": "x",
+    "expose": "f",
+    "feud": "a",
+    "rank": "a",
+    "execution": "a",
+    "bride": "u"
+   },
+   "notes": {
+    "pork": {
+     "en": "Leviticus forbids it. Pig bones are 2 in 100 or fewer at sites in Judah, though one 8th-century house in Jerusalem held a whole young pig.",
+     "es": "El Levítico lo prohíbe. En los sitios de Judá, 2 de cada 100 huesos o menos son de cerdo, aunque en una casa de Jerusalén del siglo VIII a. C. apareció un lechón entero."
+    },
+    "affection": {
+     "en": "In the Song of Songs a woman wishes her lover were her brother: then she could kiss him in the street and nobody would scorn her.",
+     "es": "En el Cantar de los Cantares, una mujer quisiera que su amado fuera su hermano: así podría besarlo en la calle sin que la despreciaran."
+    },
+    "haggle": {
+     "en": "Proverbs describes it: \"Bad, bad,\" says the buyer, and then goes off and boasts. Silver was weighed, for there were no coins.",
+     "es": "Lo cuentan los Proverbios: «Malo, malo», dice el comprador, y al irse se jacta. La plata se pesaba, porque no había monedas."
+    },
+    "hair": {
+     "en": "On Assyrian reliefs of the fall of Lachish in 701 BC, the women and girls of Judah wear long shawls from the head to the hem.",
+     "es": "En los relieves asirios de la caída de Laquis, en 701 a. C., las mujeres y niñas de Judá llevan mantos largos de la cabeza a los pies."
+    },
+    "divorce": {
+     "en": "Deuteronomy speaks of the man giving his wife a written paper. It says nothing of a wife who wants to leave.",
+     "es": "El Deuteronomio habla de un documento escrito que el hombre le da a su esposa. No dice nada de la esposa que quiere irse."
+    },
+    "foreigner": {
+     "en": "Some texts forbid marrying the peoples nearby, fearing their gods. Others tell of Ruth, a Moabite, and of kings' foreign wives.",
+     "es": "Unos textos prohíben casarse con los pueblos vecinos, por temor a sus dioses. Otros cuentan de Rut, moabita, y de las esposas extranjeras de los reyes."
+    },
+    "gay": {
+     "en": "Leviticus sets death for sex between men. Scholars date that text from the 600s BC to after the exile; no case is recorded.",
+     "es": "El Levítico fija la muerte para el sexo entre hombres. El texto se fecha entre el siglo VII a. C. y después del exilio; no consta ningún caso."
+    },
+    "womanfree": {
+     "en": "A father or husband could cancel a woman's vow. Yet Proverbs praises a wife who buys a field, and some seals carry women's names.",
+     "es": "El padre o el marido podía anular el voto de una mujer. Pero los Proverbios elogian a la esposa que compra un campo, y hay sellos con nombre de mujer."
+    },
+    "faith": {
+     "en": "The texts forbid other gods on pain of death, and complain that many prayed to them. Small clay figures of women were found in many homes.",
+     "es": "Los textos prohíben otros dioses bajo pena de muerte, y se quejan de que muchos les rezaban. En muchas casas se hallaron figuritas femeninas de barro."
+    },
+    "ruler": {
+     "en": "Exodus forbids cursing a ruler. Prophets accused kings all the same: King Jehoiakim burned Jeremiah's scroll, and officials later jailed him.",
+     "es": "El Éxodo prohíbe maldecir al gobernante. Aun así, los profetas acusaban a los reyes: Joaquim quemó el rollo de Jeremías, y más tarde lo encarcelaron."
+    },
+    "slavery": {
+     "en": "The laws free Hebrew debt slaves after six years, but keep foreigners for life. They also say not to hand back a runaway.",
+     "es": "Las leyes liberan a los esclavos hebreos por deudas a los seis años, pero no a los extranjeros. También dicen que no se devuelva al fugitivo."
+    },
+    "sacrifice": {
+     "en": "The Bible condemns people who burned children in the valley below Jerusalem. Digs there have found no trace; many scholars think it did happen.",
+     "es": "La Biblia condena a quienes quemaban niños en el valle junto a Jerusalén. Allí no se han hallado restos; muchos estudiosos creen que sí ocurrió."
+    },
+    "expose": {
+     "en": "No law speaks of it. The prophet Ezekiel pictures Jerusalem as a baby girl thrown out in a field, so his hearers knew the idea.",
+     "es": "Ninguna ley lo menciona. El profeta Ezequiel imagina a Jerusalén como una recién nacida tirada en el campo: sus oyentes conocían la idea."
+    },
+    "feud": {
+     "en": "A dead man's nearest relative could kill the killer. The laws name towns of refuge where someone who killed by accident was safe.",
+     "es": "El pariente más cercano podía matar al homicida. Las leyes nombran ciudades de refugio para quien había matado sin querer."
+    },
+    "rank": {
+     "en": "Priests and kings were born to it. For the rest there was no legal nobility, but officials and landowners grew far richer than farmers.",
+     "es": "Se nacía sacerdote o rey. Para los demás no había nobleza legal, pero funcionarios y terratenientes llegaron a ser mucho más ricos que el resto."
+    },
+    "execution": {
+     "en": "Deuteronomy has the town stone the guilty at the gate, the witnesses throwing first. How often it was done is not known.",
+     "es": "El Deuteronomio manda que el pueblo apedree al culpable a la puerta de la ciudad, y que empiecen los testigos. No se sabe cuánto se hacía."
+    }
+   },
+   "roles": [
+    {
+     "id": "royal",
+     "icon": "👑",
+     "kind": "ruler",
+     "name": {
+      "en": "House of David",
+      "es": "Casa de David"
+     },
+     "per1000": 1,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You live in the palace beside the temple. The people of the land anoint you, prophets judge you, and Assyria or Egypt sends for its tribute. You store oil and wine in jars stamped \"for the king\" and wait for the siege.",
+      "es": "Vives en el palacio, junto al templo. El pueblo te unge, los profetas te juzgan, y Asiria o Egipto piden su tributo. Guardas aceite y vino en jarras con el sello «para el rey» y esperas el asedio."
+     },
+     "her": {
+      "en": "The king's mother holds the title of Great Lady. One, Athaliah, ruled Judah alone for about six years. Princesses are married for alliances.",
+      "es": "La madre del rey lleva el título de Gran Señora. Una de ellas, Atalía, gobernó sola unos seis años. A las princesas las casan por alianzas."
+     }
+    },
+    {
+     "id": "official",
+     "icon": "📜",
+     "kind": "official",
+     "name": {
+      "en": "Royal official or great landowner",
+      "es": "Funcionario real o gran terrateniente"
+     },
+     "per1000": 19,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You seal letters and jars for the king and own vineyards in several villages. You eat meat, sit on ivory-inlaid furniture and drink wine flavoured with vanilla from far away. The prophets name you when they speak of those who add field to field.",
+      "es": "Sellas cartas y jarras para el rey y tienes viñas en varias aldeas. Comes carne, te sientas en muebles con marfil y bebes vino con vainilla traída de muy lejos. De ti hablan los profetas cuando acusan a los que juntan campo con campo."
+     },
+     "her": {
+      "en": "You manage stores, servants and cloth, and may own a seal. Isaiah mocks the anklets, veils and perfume bottles of women like you.",
+      "es": "Manejas depósitos, sirvientes y telas, y quizá tienes un sello propio. Isaías se burla de las ajorcas, los velos y los perfumes de mujeres como tú."
+     }
+    },
+    {
+     "id": "priest",
+     "icon": "🕎",
+     "kind": "priest",
+     "name": {
+      "en": "Priest or Levite",
+      "es": "Sacerdote o levita"
+     },
+     "per1000": 20,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "Your father was a priest, so you are. You slaughter the animals people bring, burn the fat, keep the feast days and decide what is clean. You own little land and live on a share of the offerings. When a king closes the country shrines, the priests there lose their work.",
+      "es": "Tu padre era sacerdote, así que tú también. Sacrificas los animales que trae la gente, quemas la grasa, cuidas las fiestas y decides qué es puro. Tienes poca tierra y vives de una parte de las ofrendas. Cuando un rey cierra los santuarios del campo, sus sacerdotes pierden el trabajo."
+     },
+     "her": {
+      "en": "You are not a priest, but you eat the holy food at home. Some women weave for the temple, sing laments or, like Huldah, speak as prophets to the king.",
+      "es": "No eres sacerdotisa, pero comes en casa el alimento sagrado. Algunas mujeres tejen para el templo, cantan lamentos o, como Hulda, son profetisas y aconsejan al rey."
+     }
+    },
+    {
+     "id": "craftsman",
+     "icon": "🏺",
+     "kind": "artisan",
+     "name": {
+      "en": "Potter, smith or trader",
+      "es": "Alfarero, herrero o comerciante"
+     },
+     "per1000": 60,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You work in Jerusalem or Lachish: jars, iron ploughs, dyed wool, bread from the bakers' street. You sell by weight, with small stone weights in your purse, and some people cheat with two sets of them.",
+      "es": "Trabajas en Jerusalén o en Laquis: jarras, arados de hierro, lana teñida, pan de la calle de los panaderos. Vendes al peso, con pequeñas pesas de piedra en la bolsa; hay quien hace trampa con dos juegos distintos."
+     },
+     "her": {
+      "en": "You spin, weave belts for the merchants, bake to sell, or work as a midwife. Your husband speaks for you at the gate.",
+      "es": "Hilas, tejes cinturones para los mercaderes, haces pan para vender o trabajas de partera. Tu marido habla por ti a la puerta de la ciudad."
+     }
+    },
+    {
+     "id": "farmer",
+     "icon": "🌾",
+     "kind": "peasant",
+     "name": {
+      "en": "Farming family with its own land",
+      "es": "Familia campesina con tierra propia"
+     },
+     "per1000": 620,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You live in a pillared house with parents, brothers and animals under one roof. You build terraces, plough after the first rain, press olives and dry figs. You owe a share to the king and a lamb to God. Meat is for feasts; a drought or an army can end it all.",
+      "es": "Vives en una casa de pilares con padres, hermanos y animales bajo el mismo techo. Haces terrazas, aras después de la primera lluvia, prensas aceitunas y secas higos. Le debes una parte al rey y un cordero a Dios. La carne es para las fiestas; una sequía o un ejército puede acabar con todo."
+     },
+     "her": {
+      "en": "You grind grain two or three hours a day, bake, weave, brew and bring up children, of whom perhaps half live. A daughter inherits only if she has no brothers.",
+      "es": "Mueles grano dos o tres horas al día, haces pan, tejes y crías hijos, de los que vive quizá la mitad. La hija hereda solo si no tiene hermanos."
+     }
+    },
+    {
+     "id": "soldier",
+     "icon": "🛡️",
+     "kind": "warrior",
+     "name": {
+      "en": "Soldier of the forts",
+      "es": "Soldado de los fuertes"
+     },
+     "per1000": 30,
+     "free": true,
+     "born": "either",
+     "life": {
+      "en": "You guard a small fort in the Negev, such as Arad, and live on wine, flour and oil issued by written order. You watch for fire signals from the next hill. In 701 BC Assyria took Lachish and most of the towns around it.",
+      "es": "Cuidas un pequeño fuerte en el Néguev, como Arad, y vives del vino, la harina y el aceite que te asignan por escrito. Vigilas las señales de fuego de la colina vecina. En 701 a. C., Asiria tomó Laquis y casi todas las ciudades de alrededor."
+     },
+     "her": {
+      "en": "Most garrisons are men far from home. If the town falls, women and children walk into exile beside the ox carts, as the reliefs of Lachish show.",
+      "es": "Las guarniciones son casi todas de hombres lejos de casa. Si cae la ciudad, las mujeres y los niños van al exilio junto a los carros de bueyes, como en los relieves de Laquis."
+     }
+    },
+    {
+     "id": "herder",
+     "icon": "🐑",
+     "kind": "herder",
+     "name": {
+      "en": "Shepherd of the dry hills",
+      "es": "Pastor de las colinas secas"
+     },
+     "per1000": 80,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You move sheep and goats between the desert edge and the harvested fields, sleep beside them and trade wool and cheese for grain. Lions and wolves are real. An owner may count the flock and make you pay for what is missing.",
+      "es": "Llevas ovejas y cabras entre el borde del desierto y los campos ya cosechados, duermes junto a ellas y cambias lana y queso por grano. Hay leones y lobos de verdad. El dueño cuenta el rebaño y puede cobrarte lo que falta."
+     },
+     "her": {
+      "en": "You draw water, milk, spin as you walk and pitch the tent. Girls herd too, and meet their husbands at the well, the stories say.",
+      "es": "Sacas agua, ordeñas, hilas mientras caminas y armas la tienda. Las muchachas también pastorean, y según los relatos conocen a su marido junto al pozo."
+     }
+    },
+    {
+     "id": "landless",
+     "icon": "🧺",
+     "kind": "peasant",
+     "name": {
+      "en": "Day labourer, widow or resident stranger",
+      "es": "Jornalero, viuda o forastero residente"
+     },
+     "per1000": 120,
+     "free": true,
+     "born": "either",
+     "life": {
+      "en": "You have no field: you fled from the north when Assyria took Samaria, or lost your land to a debt. You are hired by the day and need the pay by sunset. About 620 BC a reaper had a letter written to the governor: the overseer had taken his cloak.",
+      "es": "No tienes campo: huiste del norte cuando Asiria tomó Samaria, o lo perdiste por una deuda. Te contratan por día y necesitas la paga antes de que se ponga el sol. Hacia 620 a. C., un segador mandó escribirle al gobernador: el capataz le había quitado el manto."
+     },
+     "her": {
+      "en": "As a widow you glean what the reapers leave. The laws tell farmers to leave you the edges of the field, and not to take your cloak as a pledge.",
+      "es": "Si eres viuda, recoges lo que dejan los segadores. Las leyes mandan dejarte las orillas del campo y no quitarte el manto como prenda."
+     }
+    },
+    {
+     "id": "slave",
+     "icon": "⛓️",
+     "kind": "unfree",
+     "name": {
+      "en": "Slave or debt servant",
+      "es": "Persona esclava o sierva por deudas"
+     },
+     "per1000": 50,
+     "free": false,
+     "born": "either",
+     "life": {
+      "en": "Your father could not pay, or you were captured or born in the house. You plough, grind and cook, and rest on the seventh day like everyone. The laws free you after six years if you are Hebrew. When the lords of Jerusalem freed theirs in a siege, they soon took them back.",
+      "es": "Tu padre no pudo pagar, o te capturaron, o naciste en la casa. Aras, mueles y cocinas, y descansas el séptimo día como todos. Las leyes te liberan a los seis años si eres hebreo. Los señores de Jerusalén liberaron a los suyos en un asedio, y pronto los volvieron a tomar."
+     },
+     "her": {
+      "en": "A father may sell a daughter to be a man's lesser wife. The law says that he may not sell her on to foreigners, and must feed and clothe her.",
+      "es": "Un padre puede vender a su hija como esposa de segundo rango. La ley dice que el comprador no puede venderla a extranjeros y debe darle comida y ropa."
+     }
+    }
+   ],
+   "estimate": {
+    "en": "Guesses from surveys of villages, house sizes and the Bible's laws. Digs cannot see slavery, so its 5 in 100 is the least sure figure.",
+    "es": "Cálculos a partir de aldeas excavadas, tamaños de casas y leyes de la Biblia. La esclavitud no se ve en una excavación: su 5 por ciento es lo menos seguro."
+   },
+   "aspects": {
+    "marriage": {
+     "en": "Fathers agreed it, often within the clan so that land stayed close. The groom's side paid the mohar; the bride brought gifts of her father's. No text gives an age; brides were probably teenagers, men older. A man could have two wives, and the stories tell how unhappy that could be. The laws set death for a wife's adultery.",
+     "es": "Lo acordaban los padres, a menudo dentro del clan para que la tierra quedara cerca. La familia del novio pagaba el mohar y la novia traía regalos de su padre. Ningún texto da una edad; quizá ellas eran adolescentes y ellos mayores. Un hombre podía tener dos esposas, y los relatos cuentan lo triste que podía ser. Las leyes castigaban con la muerte el adulterio de la esposa."
+    },
+    "childhood": {
+     "en": "Babies were rubbed with salt and wrapped in cloths. Boys were circumcised, on the eighth day by the priestly texts. Mothers often chose the name, and nursed for two or three years. Children weeded, herded and fetched water early. A few learned letters: practice alphabets have been found in small forts. Proverbs urges the rod.",
+     "es": "A los recién nacidos los frotaban con sal y los envolvían en telas. A los varones los circuncidaban, al octavo día según los textos sacerdotales. El nombre lo elegía muchas veces la madre, que amamantaba dos o tres años. Los niños pronto desmalezaban, pastoreaban y traían agua. Unos pocos aprendían a leer. Los Proverbios recomiendan la vara."
+    },
+    "strangers": {
+     "en": "A traveller waited in the square until someone took him in, washed his feet and fed him. The resident stranger had no land and few defenders, so the laws repeat: do not oppress him, for you were strangers in Egypt. Edom, Moab and the Philistines were neighbours, trading partners and enemies by turns.",
+     "es": "El viajero esperaba en la plaza hasta que alguien lo recibía, le lavaba los pies y le daba de comer. El forastero residente no tenía tierra ni quien lo defendiera; por eso las leyes repiten: no lo oprimas, porque ustedes fueron forasteros en Egipto. Edom, Moab y los filisteos eran, por turnos, vecinos, socios y enemigos."
+    },
+    "gender": {
+     "en": "Women saw to bread, cloth and much of the prayer at home; men to the gate and the altar. A wife suspected by her husband had to drink a priest's bitter water as a test. Deuteronomy forbids wearing the other sex's clothes. David mourns Jonathan's love as greater than that of women; readers disagree on his meaning.",
+     "es": "Las mujeres se ocupaban del pan, la tela y buena parte de los rezos en casa; los hombres, de los juicios y el altar. La esposa de quien el marido sospechaba debía beber, como prueba, el agua amarga del sacerdote. El Deuteronomio prohíbe usar ropa del otro sexo. David llora el amor de Jonatán, mayor que el de las mujeres; no hay acuerdo sobre qué quiere decir."
+    },
+    "belief": {
+     "en": "Yahweh was the god of the kingdom, with a temple in Jerusalem and, for long, altars elsewhere: one at Arad held traces of cannabis and frankincense. A tomb text near Hebron seems to name Yahweh \"and his Asherah\". Kings Hezekiah and Josiah, the Bible says, shut the other shrines. Offerings were animals, grain, oil and wine.",
+     "es": "Yahvé era el dios del reino, con un templo en Jerusalén y, por mucho tiempo, altares en otros lugares: en uno de Arad quedaban restos de cannabis e incienso. Un texto de una tumba cerca de Hebrón parece nombrar a Yahvé «y su Asherá». Los reyes Ezequías y Josías, dice la Biblia, cerraron los otros santuarios. Se ofrecían animales, grano, aceite y vino."
+    },
+    "order": {
+     "en": "Elders judged at the town gate; hard cases went to priests or the king. Two witnesses were needed for a death sentence, and beatings stopped at 40 blows. A thief paid back double or more, and whoever could not pay was sold. The law books may tell how things ought to be rather than how they were: no court record survives.",
+     "es": "Los ancianos juzgaban a la puerta de la ciudad; lo difícil iba a los sacerdotes o al rey. Para condenar a muerte hacían falta dos testigos, y los azotes no pasaban de 40. El ladrón devolvía el doble o más, y si no podía, lo vendían. Quizá las leyes digan cómo debía ser y no cómo era: no se conserva ninguna acta de juicio."
+    }
+   },
+   "surprise": [
+    {
+     "en": "Wine jars from the last days of Jerusalem, 586 BC, held traces of vanilla, which must have come from India or East Africa.",
+     "es": "En jarras de vino de los últimos días de Jerusalén, en 586 a. C., había restos de vainilla, llegada de la India o de África oriental."
+    },
+    {
+     "en": "Family and animals shared a house: the sheep downstairs warmed the people who slept above them.",
+     "es": "La familia y los animales compartían casa: las ovejas, abajo, daban calor a quienes dormían arriba."
+    },
+    {
+     "en": "The dead were laid on rock benches in a family cave. Later the bones were swept into a pit with those of the ancestors.",
+     "es": "A los muertos los ponían sobre bancos de roca en una cueva familiar. Después juntaban sus huesos en una fosa con los de los antepasados."
+    },
+    {
+     "en": "Every seventh day nobody worked, not even the slaves or the ox, the Ten Commandments say.",
+     "es": "Cada siete días no trabajaba nadie, ni los esclavos ni el buey, dicen los Diez Mandamientos."
+    }
+   ],
+   "sources": [
+    "Avraham Faust, The Archaeology of Israelite Society in Iron Age II (2012)",
+    "Carol Meyers, Rediscovering Eve: Ancient Israelite Women in Context (2013)",
+    "Pamela Barmash, Homicide in the Biblical World (2005)",
+    "Lidar Sapir-Hen and others, 'Pig Husbandry in Iron Age Israel and Judah', ZDPV 129 (2013)",
+    "Eran Arie, Baruch Rosen and Dvory Namdar, 'Cannabis and Frankincense at the Judahite Shrine of Arad', Tel Aviv 47 (2020)",
+    "Philip J. King and Lawrence E. Stager, Life in Biblical Israel (2001)"
+   ]
+  },
+  {
+   "id": "achaemenid",
+   "name": {
+    "en": "Achaemenid Persia",
+    "es": "La Persia aqueménida"
+   },
+   "icon": "🏹",
+   "profiles": [
+    "achaemenid-persia"
+   ],
+   "from": -550,
+   "to": -330,
+   "at": [
+    52.89,
+    29.93
+   ],
+   "place": {
+    "en": "Persepolis and Persia, heart of an empire from Egypt to the Indus",
+    "es": "Persépolis y Persia, centro de un imperio de Egipto al Indo"
+   },
+   "intro": {
+    "en": "The largest empire the world had yet seen, with dozens of peoples and languages. Much of what is told about Persian customs was written by Greeks, its enemies; clay tablets from Persepolis give another view.",
+    "es": "El imperio más grande que se había visto, con decenas de pueblos y lenguas. Mucho de lo que se cuenta de las costumbres persas lo escribieron los griegos, sus enemigos; las tablillas de Persépolis dan otra mirada."
+   },
+   "v": {
+    "hand": "u",
+    "alcohol": "u",
+    "dog": "u",
+    "greeting": [
+     "kiss",
+     "bow",
+     "words"
+    ],
+    "kiss": "u",
+    "haggle": "f~",
+    "shoulders": "f",
+    "beach": "f",
+    "arranged": "u",
+    "cousin": "a",
+    "polygamy": "a~",
+    "cohabit": "a",
+    "divorce": "a~",
+    "young": "u",
+    "foreigner": "a~",
+    "gender": "a",
+    "womanfree": "a~",
+    "childwork": "u",
+    "faith": "a~",
+    "ruler": "x",
+    "slavery": "a",
+    "torture": "a",
+    "rank": "u",
+    "execution": "a",
+    "bride": "u"
+   },
+   "notes": {
+    "alcohol": {
+     "en": "The tablets list wine as part of many workers' pay. The Greek Herodotus says that Persians discussed great matters drunk, then again sober.",
+     "es": "En las tablillas el vino es parte de la paga de muchos trabajadores. El griego Heródoto dice que trataban lo importante borrachos, y luego otra vez sobrios."
+    },
+    "kiss": {
+     "en": "Herodotus says that equals kissed on the lips, near equals on the cheek, and a man of much lower rank threw himself to the ground.",
+     "es": "Heródoto dice que los iguales se besaban en los labios, los casi iguales en la mejilla, y el de rango mucho menor se echaba al suelo."
+    },
+    "haggle": {
+     "en": "Herodotus has King Cyrus laugh at the Greeks for a place in town where they cheat each other under oath. Babylon, though, lived by trade.",
+     "es": "Heródoto cuenta que el rey Ciro se burlaba del mercado griego, donde se engañaban bajo juramento. Babilonia, en cambio, vivía del comercio."
+    },
+    "polygamy": {
+     "en": "Kings and nobles had several wives. In the contracts of ordinary people in Babylon and Egypt one wife was the rule.",
+     "es": "Los reyes y los nobles tenían varias esposas. En los contratos de la gente común de Babilonia y Egipto, lo normal era una."
+    },
+    "divorce": {
+     "en": "It depended on the people. At Elephantine, in Egypt, contracts of a Judean garrison let the wife leave as well as the husband.",
+     "es": "Dependía del pueblo. En Elefantina, en Egipto, los contratos de una guarnición judía permitían irse tanto a la esposa como al marido."
+    },
+    "young": {
+     "en": "In Babylonian contracts of these centuries most brides seem to be 14 to 20, and grooms years older. For Persia itself we have no ages.",
+     "es": "En los contratos babilonios de estos siglos, casi todas las novias parecen tener de 14 a 20 años, y los novios más. De Persia no hay datos."
+    },
+    "foreigner": {
+     "en": "Contracts show Judeans marrying Egyptians, and Babylonians marrying settlers. Kings mostly took their queens from Persian families.",
+     "es": "Hay contratos de matrimonio entre judíos y egipcios, y entre babilonios y colonos. Los reyes solían elegir como reinas a mujeres persas."
+    },
+    "gender": {
+     "en": "Greek writers tell of castrated men, eunuchs, with great power at court. Some scholars think the title often just meant \"courtier\".",
+     "es": "Los griegos hablan de eunucos, hombres castrados, con gran poder en la corte. Algunos estudiosos creen que el título solía significar «cortesano»."
+    },
+    "womanfree": {
+     "en": "Royal women owned estates, travelled and sealed their own orders, and women led some work teams. Of farmers' wives we know little.",
+     "es": "Las mujeres de la familia real tenían tierras, viajaban y sellaban sus órdenes, y había jefas de cuadrilla. De las campesinas se sabe poco."
+    },
+    "childwork": {
+     "en": "Boys and girls stand beside men and women in the lists of workers fed by the king's stores, with smaller rations.",
+     "es": "En las listas de trabajadores que comían de los almacenes del rey hay niños y niñas junto a los adultos, con raciones más pequeñas."
+    },
+    "faith": {
+     "en": "Each people kept its gods, and the king's stores paid for several cults. Yet Xerxes says he destroyed a sanctuary of \"demons\".",
+     "es": "Cada pueblo conservaba sus dioses, y los almacenes del rey pagaban varios cultos. Pero Jerjes dice que destruyó un santuario de «demonios»."
+    },
+    "ruler": {
+     "en": "No Persian text mocks a king. Royal inscriptions call rebels followers of the Lie; Greek authors tell of men killed for a slight.",
+     "es": "Ningún texto persa se burla de un rey. Las inscripciones llaman a los rebeldes seguidores de la Mentira; los griegos cuentan de muertos por una ofensa."
+    },
+    "slavery": {
+     "en": "Slaves were few beside free people, even in Babylonia. Thousands more were moved to work for the king; whether they were free is debated.",
+     "es": "Los esclavos eran pocos comparados con la gente libre, incluso en Babilonia. A miles más los trasladaron a trabajar para el rey; se discute si eran libres."
+    },
+    "torture": {
+     "en": "Persian sources seldom mention torture to make someone talk. The long cruel scenes come from Greek writers, Ctesias above all.",
+     "es": "Las fuentes persas casi no hablan de tortura para hacer hablar a alguien. Las largas escenas crueles vienen de griegos, sobre todo de Ctesias."
+    },
+    "rank": {
+     "en": "Persians by birth stood first: they paid no tribute, Herodotus says, and a few great families held the high commands.",
+     "es": "Los persas de nacimiento iban primero: no pagaban tributo, dice Heródoto, y unas pocas grandes familias tenían los altos mandos."
+    },
+    "execution": {
+     "en": "King Darius had it carved on a cliff that he cut off a rebel's nose and ears, showed him to the people and impaled him.",
+     "es": "El rey Darío mandó tallar en un acantilado que a un rebelde le cortó la nariz y las orejas, lo mostró al pueblo y lo empaló."
+    }
+   },
+   "roles": [
+    {
+     "id": "royal",
+     "icon": "👑",
+     "kind": "ruler",
+     "name": {
+      "en": "Royal family",
+      "es": "Familia real"
+     },
+     "per1000": 1,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You move with the court between Persepolis, Susa, Babylon and Ecbatana, following the mild weather. You learn to ride, shoot and speak the truth. Your father says he rules by the favour of Ahuramazda. When he dies, brothers may become enemies.",
+      "es": "Te mudas con la corte entre Persépolis, Susa, Babilonia y Ecbatana, según el clima. Aprendes a montar, a tirar con arco y a decir la verdad. Tu padre dice que reina por el favor de Ahuramazda. Cuando muere, los hermanos pueden volverse enemigos."
+     },
+     "her": {
+      "en": "Tablets show King Darius sending his wife Irtashduna 100 sheep and wine for a feast. The locked harem of Greek tales does not fit them well.",
+      "es": "En las tablillas, el rey Darío le manda a su esposa Irtashduna 100 ovejas y vino para un banquete. El harén cerrado de los relatos griegos no encaja con eso."
+     }
+    },
+    {
+     "id": "noble",
+     "icon": "🐎",
+     "kind": "noble",
+     "name": {
+      "en": "Persian noble or satrap",
+      "es": "Noble persa o sátrapa"
+     },
+     "per1000": 9,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You hunt, command cavalry and govern a province bigger than a Greek kingdom from a palace with a walled garden, a \"paradise\". You send the king silver, horses and news. He rewards you with robes and gold, and watches you.",
+      "es": "Cazas, mandas caballería y gobiernas una provincia más grande que un reino griego desde un palacio con jardín amurallado, un «paraíso». Le mandas al rey plata, caballos y noticias. Él te premia con túnicas y oro, y te vigila."
+     },
+     "her": {
+      "en": "You are married to bind two houses together. You may own land and workshops, travel with an escort and give orders under your own seal.",
+      "es": "Te casan para unir a dos familias. Puedes tener tierras y talleres, viajar con escolta y dar órdenes con tu propio sello."
+     }
+    },
+    {
+     "id": "priest",
+     "icon": "🔥",
+     "kind": "priest",
+     "name": {
+      "en": "Magus or priest of a local god",
+      "es": "Mago o sacerdote de un dios local"
+     },
+     "per1000": 20,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You pour offerings to Ahuramazda, to a mountain or to an old Elamite god, and collect grain, wine and sheep for it from the king's store. If you are one of the Magi, you were born to it, sing at sacrifices and explain dreams.",
+      "es": "Haces ofrendas a Ahuramazda, a una montaña o a un antiguo dios elamita, y para eso recoges grano, vino y ovejas del almacén del rey. Si eres uno de los magos, naciste para serlo, cantas en los sacrificios y explicas sueños."
+     },
+     "her": {
+      "en": "Few women appear as priests in the tablets. In Babylon and Egypt, some women of good family hold temple posts and live from their income.",
+      "es": "En las tablillas casi no hay sacerdotisas. En Babilonia y Egipto, algunas mujeres de buena familia tienen cargos en los templos y viven de su renta."
+     }
+    },
+    {
+     "id": "official",
+     "icon": "✒️",
+     "kind": "official",
+     "name": {
+      "en": "Scribe or road official",
+      "es": "Escriba o funcionario de caminos"
+     },
+     "per1000": 20,
+     "free": true,
+     "born": "either",
+     "life": {
+      "en": "You write in Elamite on clay or in Aramaic on leather, and check every jar that leaves the store. Travellers show you a sealed pass and get flour, beer and a bed. Royal couriers change horses at your station and race on.",
+      "es": "Escribes en elamita sobre arcilla o en arameo sobre cuero, y controlas cada jarra que sale del almacén. Los viajeros te muestran un pase sellado y reciben harina, cerveza y cama. Los correos del rey cambian de caballo en tu posta y siguen a toda prisa."
+     },
+     "her": {
+      "en": "Women travel with sealed passes too, some with a guide and servants. In the offices, the scribes with names are nearly all men.",
+      "es": "También hay mujeres que viajan con pase sellado, algunas con guía y sirvientes. En las oficinas, los escribas con nombre son casi todos hombres."
+     }
+    },
+    {
+     "id": "soldier",
+     "icon": "🛡️",
+     "kind": "warrior",
+     "name": {
+      "en": "Soldier with a royal plot",
+      "es": "Soldado con parcela del rey"
+     },
+     "per1000": 80,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "The king gave your family \"bow land\", and in return one of you must serve. You may be a Persian archer, a Saka horseman or a Judean guarding the Nile at Elephantine. Many rent out the field and pay someone, or silver, instead.",
+      "es": "El rey le dio a tu familia una «tierra de arco», y a cambio uno de ustedes tiene que servir. Puedes ser arquero persa, jinete saca o un judío que cuida el Nilo en Elefantina. Muchos alquilan el campo y mandan a otro, o pagan plata."
+     },
+     "her": {
+      "en": "At Elephantine you can own a house, lend money and leave your husband. Elsewhere you keep the plot going while he is gone for years.",
+      "es": "En Elefantina puedes tener casa, prestar dinero y dejar a tu marido. En otras partes mantienes la parcela mientras él falta por años."
+     }
+    },
+    {
+     "id": "artisan",
+     "icon": "⚱️",
+     "kind": "artisan",
+     "name": {
+      "en": "Craftsman or trader",
+      "es": "Artesano o comerciante"
+     },
+     "per1000": 90,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You are a Lydian stonecutter, an Egyptian goldsmith or a Babylonian dealer in dates and loans. Persepolis was built by people from all over the empire, who left marks and drawings scratched on the stone.",
+      "es": "Eres cantero lidio, orfebre egipcio o babilonio que comercia con dátiles y préstamos. Persépolis la construyó gente de todo el imperio, que dejó marcas y dibujos rayados en la piedra."
+     },
+     "her": {
+      "en": "You weave fine cloth, sell beer or lend small sums. In Babylonian contracts your dowry is listed and protected.",
+      "es": "Tejes telas finas, vendes cerveza o prestas pequeñas sumas. En los contratos babilonios tu dote está anotada y protegida."
+     }
+    },
+    {
+     "id": "farmer",
+     "icon": "🌾",
+     "kind": "peasant",
+     "name": {
+      "en": "Farmer",
+      "es": "Campesino"
+     },
+     "per1000": 620,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You grow barley, vines or dates, often with water led from the hills in tunnels. You pay your tax to the satrap in silver or kind and hear his language only from the collector. Kings come and go; your village, gods and laws stay yours.",
+      "es": "Siembras cebada, vides o dátiles, muchas veces con agua traída de las montañas por túneles. Le pagas el impuesto al sátrapa en plata o en especie, y su lengua solo se la oyes al recaudador. Los reyes pasan; tu aldea, tus dioses y tus leyes siguen."
+     },
+     "her": {
+      "en": "You grind, weave, milk and harvest, and marry in the next village. No text from Persia records what you thought.",
+      "es": "Mueles, tejes, ordeñas y cosechas, y te casas en la aldea vecina. Ningún texto de Persia cuenta qué pensabas."
+     }
+    },
+    {
+     "id": "herder",
+     "icon": "🐑",
+     "kind": "herder",
+     "name": {
+      "en": "Herder",
+      "es": "Pastor"
+     },
+     "per1000": 80,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You take sheep and goats up to the Zagros in summer and down in winter. Some mountain peoples pay no tax; the king gives them gifts, Greek writers say, to let his road through. Others herd the king's own flocks for rations.",
+      "es": "Subes con ovejas y cabras a los montes Zagros en verano y bajas en invierno. Algunos pueblos de montaña no pagan impuestos; el rey les da regalos, según los griegos, para poder pasar. Otros cuidan los rebaños del rey a cambio de raciones."
+     },
+     "her": {
+      "en": "You make felt, cheese and tents, load the donkeys and give birth on the road if the time comes.",
+      "es": "Haces fieltro, queso y tiendas, cargas los burros y das a luz en el camino si llega la hora."
+     }
+    },
+    {
+     "id": "worker",
+     "icon": "⛓️",
+     "kind": "unfree",
+     "name": {
+      "en": "Slave or ration worker",
+      "es": "Persona esclava o trabajador a ración"
+     },
+     "per1000": 80,
+     "free": false,
+     "born": "either",
+     "life": {
+      "en": "Clerks count you in a team of Thracians, Egyptians or Lycians: so many men, women, boys and girls, so much barley. You were moved here to build, weave or dig. Or a family in Babylon owns you, and your hand is marked with its name.",
+      "es": "Los escribanos te cuentan en una cuadrilla de tracios, egipcios o licios: tantos hombres, mujeres, niños y niñas, tanta cebada. Te trajeron a construir, tejer o cavar. O eres de una familia de Babilonia y llevas su nombre marcado en la mano."
+     },
+     "her": {
+      "en": "Skilled women get a man's ration, others about a third less. After a birth you get extra beer and flour, twice as much for a boy as for a girl.",
+      "es": "Las que tienen oficio reciben lo mismo que un hombre; las demás, un tercio menos. Tras un parto te dan más cerveza y harina, el doble si es niño."
+     }
+    }
+   ],
+   "estimate": {
+    "en": "No census survives, and the empire was many worlds in one. The shares are rough guesses; Persepolis tablets and Babylonian archives suggest that slaves were few.",
+    "es": "No se conserva ningún censo, y el imperio eran muchos mundos. Son cálculos aproximados; las tablillas de Persépolis y los archivos babilonios indican pocos esclavos."
+   },
+   "aspects": {
+    "marriage": {
+     "en": "Each people kept its own law. In Babylon the bride's family gave a dowry; at Elephantine a groom also paid the bride's father. Persian nobles had several wives and concubines, Herodotus says, and the king sent gifts to the father of most sons. Greeks claimed that some kings wed sisters and daughters; scholars doubt it.",
+     "es": "Cada pueblo tenía su ley. En Babilonia la familia de la novia daba una dote; en Elefantina el novio también le pagaba al padre. Los nobles persas tenían varias esposas y concubinas, dice Heródoto, y el rey mandaba regalos al que tuviera más hijos varones. Los griegos dicen que algunos reyes se casaron con hermanas e hijas; los estudiosos lo dudan."
+    },
+    "childhood": {
+     "en": "Herodotus writes that a Persian boy lived with the women until he was five, so that his father would not grieve if he died, and then learned three things until twenty: to ride, to shoot and to tell the truth. That was for nobles. Other children worked beside their parents. Birthdays were the most celebrated day of the year.",
+     "es": "Heródoto escribe que el niño persa vivía con las mujeres hasta los cinco años, para que el padre no sufriera si moría, y que hasta los veinte aprendía tres cosas: montar, tirar con arco y decir la verdad. Eso era para los nobles. Los demás niños trabajaban junto a sus padres. El cumpleaños era el día más festejado del año."
+    },
+    "strangers": {
+     "en": "The stairs of Persepolis show peoples from Ethiopia to India walking in with gifts, each in their own dress, led by the hand and not in chains. Herodotus says Persians honoured the nearest peoples most and took up foreign customs gladly. Greeks served as doctors and soldiers. Peoples who rebelled could be moved far away.",
+     "es": "Las escaleras de Persépolis muestran pueblos desde Etiopía hasta la India que llegan con regalos, con su propia ropa, de la mano y sin cadenas. Heródoto dice que los persas honraban más a los pueblos vecinos y adoptaban con gusto costumbres ajenas. Había médicos y soldados griegos. A los pueblos rebeldes los podían llevar al otro extremo del imperio."
+    },
+    "gender": {
+     "en": "Women are missing from the reliefs of Persepolis but not from its tablets, where they own, travel and manage. On love between men we have only Greek gossip: Herodotus claims that Persians learned it from the Greeks, and Plutarch later called that absurd. Of love between women nothing is written.",
+     "es": "En los relieves de Persépolis no hay mujeres, pero en sus tablillas sí: tienen bienes, viajan y dirigen. Sobre el amor entre hombres solo hay chismes griegos: Heródoto afirma que los persas lo aprendieron de los griegos, y Plutarco lo llamó absurdo siglos después. Del amor entre mujeres no hay nada escrito."
+    },
+    "belief": {
+     "en": "The kings thanked Ahuramazda, maker of earth, sky and happiness. Persians prayed on hills, without statues, Herodotus says, and honoured fire, water and earth. Offerings were sheep, grain and wine. Only Herodotus tells of people buried alive, nine boys and nine girls in Thrace among them; no Persian text or dig supports it.",
+     "es": "Los reyes daban gracias a Ahuramazda, que creó la tierra, el cielo y la felicidad para la gente. Los persas rezaban en los montes, sin estatuas, dice Heródoto, y honraban el fuego, el agua y la tierra. Ofrecían ovejas, grano y vino. Solo él habla de personas enterradas vivas, como nueve niños y nueve niñas en Tracia; ningún texto ni excavación persa lo apoya."
+    },
+    "order": {
+     "en": "The King of Kings stood above some twenty satraps, and local judges used local laws. Herodotus says that not even the king put a man to death for a single offence, but weighed it against his services. Lying was the worst shame, debt the next. Nobles who rebelled could lose nose, ears and life, and their families with them.",
+     "es": "El Rey de Reyes mandaba sobre unos veinte sátrapas, y los jueces locales usaban las leyes de cada lugar. Heródoto dice que ni el rey mataba a nadie por una sola falta, sino que la pesaba contra sus servicios. Mentir era lo más vergonzoso, y luego deber dinero. Un noble rebelde podía perder la nariz, las orejas y la vida, y con él su familia."
+    }
+   },
+   "surprise": [
+    {
+     "en": "With a sealed pass from the king you could cross the empire and be given flour, beer or wine at every road station.",
+     "es": "Con un pase sellado del rey se podía cruzar el imperio y recibir harina, cerveza o vino en cada posta del camino."
+    },
+    {
+     "en": "Spitting, urinating or washing your hands in a river was forbidden, Herodotus says: rivers were holy.",
+     "es": "Escupir, orinar o lavarse las manos en un río estaba prohibido, dice Heródoto: los ríos eran sagrados."
+    },
+    {
+     "en": "A main course was small, but desserts came one after another. Persians said that Greeks got up from the table hungry.",
+     "es": "Los platos fuertes eran pocos, pero los postres llegaban uno tras otro. Los persas decían que los griegos se levantaban de la mesa con hambre."
+    },
+    {
+     "en": "The Magi left their dead to birds and dogs before burial, Herodotus says, and other Persians covered the body with wax.",
+     "es": "Los magos dejaban a sus muertos a las aves y los perros antes de enterrarlos, dice Heródoto; otros persas cubrían el cuerpo con cera."
+    }
+   ],
+   "sources": [
+    "Pierre Briant, From Cyrus to Alexander: A History of the Persian Empire (2002)",
+    "Maria Brosius, Women in Ancient Persia, 559-331 BC (1996)",
+    "Amélie Kuhrt, The Persian Empire: A Corpus of Sources from the Achaemenid Period (2007)",
+    "Herodotus, The Persian Wars, translated by A. D. Godley (1920)",
+    "Muhammad A. Dandamaev, 'Barda and Bardadari', Encyclopaedia Iranica (1988)"
+   ]
+  },
+  {
+   "id": "sasanian",
+   "name": {
+    "en": "Sasanian Persia",
+    "es": "La Persia sasánida"
+   },
+   "icon": "🔥",
+   "profiles": [
+    "sasanian-persia"
+   ],
+   "from": 224,
+   "to": 651,
+   "at": [
+    44.58,
+    33.09
+   ],
+   "place": {
+    "en": "Ctesiphon, Iran and Mesopotamia",
+    "es": "Ctesifonte, Irán y Mesopotamia"
+   },
+   "intro": {
+    "en": "Rome's great rival for four centuries: a land of fire temples, horsemen and irrigated fields, with large Christian and Jewish communities. Its law book survives in part; much else was written later or by enemies.",
+    "es": "La gran rival de Roma durante cuatro siglos: tierra de templos del fuego, jinetes y campos de riego, con grandes comunidades cristianas y judías. Su libro de leyes se conserva en parte; mucho de lo demás se escribió después o lo contaron enemigos."
+   },
+   "v": {
+    "hand": "u",
+    "alcohol": "u",
+    "dog": "u",
+    "greeting": [
+     "words",
+     "bow"
+    ],
+    "haggle": "u",
+    "shoulders": "f",
+    "arranged": "u",
+    "cousin": "u",
+    "polygamy": "a",
+    "cohabit": "a",
+    "divorce": "a",
+    "young": "u",
+    "foreigner": "f~",
+    "gay": "x",
+    "womanfree": "x",
+    "childwork": "u",
+    "faith": "x~",
+    "ruler": "x",
+    "slavery": "u",
+    "expose": "x",
+    "torture": "a",
+    "rank": "u",
+    "execution": "a",
+    "bride": "u"
+   },
+   "notes": {
+    "dog": {
+     "en": "Holy texts tell people to feed the house dog and fix penalties for hurting one. A dog was brought to look at the dead before the funeral.",
+     "es": "Los textos sagrados mandan dar de comer al perro de la casa y castigan a quien lo hiera. Antes del funeral, un perro debía mirar al muerto."
+    },
+    "cousin": {
+     "en": "Cousins married often. Zoroastrian priests even praised marriage between closest kin; how many ordinary people did it is disputed.",
+     "es": "Era común casarse entre primos. Los sacerdotes zoroastrianos hasta elogiaban la unión entre parientes cercanísimos; se discute cuánta gente lo hacía."
+    },
+    "polygamy": {
+     "en": "A man could take as many wives as he could keep. Nobles had several and kings very many; most farmers had one.",
+     "es": "Un hombre podía tener tantas esposas como pudiera mantener. Los nobles tenían varias y los reyes muchísimas; casi todos los campesinos, una."
+    },
+    "cohabit": {
+     "en": "The law knew lesser unions: a woman could live with a man without her father's consent, or marry for a fixed time, with fewer rights.",
+     "es": "La ley conocía uniones menores: vivir con un hombre sin permiso del padre, o casarse por un tiempo fijado, con menos derechos."
+    },
+    "divorce": {
+     "en": "Normally both had to agree, and a document passed the woman into another man's care. She took her dowry with her.",
+     "es": "Lo normal era que los dos estuvieran de acuerdo, y un documento la ponía al cuidado de otro hombre. Ella se llevaba su dote."
+    },
+    "young": {
+     "en": "Fifteen was the usual age of majority, for girls and boys. Some religious texts speak of girls promised or married from nine.",
+     "es": "La mayoría de edad solía ser a los quince, para ellas y para ellos. Algunos textos religiosos hablan de niñas prometidas o casadas desde los nueve."
+    },
+    "foreigner": {
+     "en": "Priests and bishops both disliked marriages between faiths. They took place all the same: King Khosrow II's favourite wife was a Christian.",
+     "es": "Ni a los sacerdotes ni a los obispos les gustaban los matrimonios entre religiones. Pero los había: la esposa preferida de Cosroes II era cristiana."
+    },
+    "gay": {
+     "en": "The Videvdad, a Zoroastrian text on purity, calls sex between men a sin that nothing can wash away for a willing partner.",
+     "es": "El Videvdad, un texto zoroastriano sobre la pureza, llama al sexo entre hombres un pecado que nada borra si fue consentido."
+    },
+    "womanfree": {
+     "en": "Every woman was under a man's guardianship: father, husband or brother. Within it she could own goods, earn and go to court.",
+     "es": "Toda mujer estaba bajo la tutela de un hombre: padre, marido o hermano. Aun así podía tener bienes, ganar dinero e ir a juicio."
+    },
+    "faith": {
+     "en": "Leaving the Zoroastrian faith could mean death. People born Christian or Jewish kept theirs in most reigns, with waves of persecution.",
+     "es": "Dejar la fe zoroastriana podía costar la vida. Los nacidos cristianos o judíos conservaban la suya en casi todos los reinados, con épocas de persecución."
+    },
+    "ruler": {
+     "en": "The king of kings was honoured almost as a god, and the guilt of one could fall on a whole family, a Roman soldier wrote.",
+     "es": "Al rey de reyes lo honraban casi como a un dios, y la culpa de uno podía caer sobre toda su familia, escribió un soldado romano."
+    },
+    "slavery": {
+     "en": "Slaves were captives, slaves' children or children sold in a famine. A Zoroastrian slave could not be sold to someone of another faith.",
+     "es": "Eran cautivos, hijos de esclavos o niños vendidos en una hambruna. A un esclavo zoroastriano no se lo podía vender a alguien de otra fe."
+    },
+    "expose": {
+     "en": "Causing a child's death by neglect counted as murder in religious law, and a father had to repay whoever fed his abandoned children.",
+     "es": "En la ley religiosa, dejar morir a un niño por descuido era homicidio, y el padre debía pagarle a quien alimentara a los hijos que abandonó."
+    },
+    "torture": {
+     "en": "Doubtful cases could go to an ordeal, by heat or by an oath taken with sulphur water. Christian stories of martyrs tell of torture in prison.",
+     "es": "Los casos dudosos podían ir a una ordalía, con calor o con un juramento de agua con azufre. Los relatos de mártires cristianos cuentan torturas en la cárcel."
+    },
+    "rank": {
+     "en": "Priests, warriors, scribes and commoners were separate estates, and a noble's dress and horse showed it. Few ever crossed over.",
+     "es": "Sacerdotes, guerreros, escribas y gente común formaban estados separados, y se notaba en la ropa y el caballo. Casi nadie pasaba de uno a otro."
+    },
+    "execution": {
+     "en": "Rebels and some Christians were killed in public. The accounts come from Christians and Romans, who had reason to stress it.",
+     "es": "A rebeldes y a algunos cristianos los mataban en público. Lo cuentan cristianos y romanos, que tenían motivos para insistir en ello."
+    }
+   },
+   "roles": [
+    {
+     "id": "royal",
+     "icon": "👑",
+     "kind": "ruler",
+     "name": {
+      "en": "Royal family",
+      "es": "Familia real"
+     },
+     "per1000": 1,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You descend from Sasan, and only his blood may reign. You hunt lions, play polo and, later on, chess, and feast on silver plates. A brother who takes the throne may have you blinded, so that you can never claim it.",
+      "es": "Desciendes de Sasán, y solo su sangre puede reinar. Cazas leones, juegas polo y, más adelante, ajedrez, y comes en platos de plata. El hermano que sube al trono puede mandar que te dejen ciego, para que nunca lo reclames."
+     },
+     "her": {
+      "en": "You are a bride for treaties and a mother of kings. Around 630, with the men of the house dead, two sisters, Boran and Azarmidokht, each ruled in turn.",
+      "es": "Eres novia de tratados y madre de reyes. Hacia 630, muertos los hombres de la familia, reinaron una tras otra dos hermanas, Borán y Azarmidojt."
+     }
+    },
+    {
+     "id": "noble",
+     "icon": "🏰",
+     "kind": "noble",
+     "name": {
+      "en": "Great noble house",
+      "es": "Gran casa noble"
+     },
+     "per1000": 9,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "Your house, perhaps Suren or Mihran, is older than the king's. You own whole districts, ride in mail with your own troops and wear a tall hat with your family's sign. Kings need you and fear you.",
+      "es": "Tu casa, quizá Suren o Mihrán, es más antigua que la del rey. Tienes comarcas enteras, montas con cota de malla y tropas propias y llevas un gorro alto con el signo de tu familia. Los reyes te necesitan y te temen."
+     },
+     "her": {
+      "en": "Your marriage joins two estates. As chief wife you run the household and can manage property; below you live lesser wives and servants.",
+      "es": "Tu matrimonio une dos fortunas. Como esposa principal diriges la casa y puedes administrar bienes; por debajo de ti viven otras esposas y sirvientas."
+     }
+    },
+    {
+     "id": "priest",
+     "icon": "🔥",
+     "kind": "priest",
+     "name": {
+      "en": "Zoroastrian priest or judge",
+      "es": "Sacerdote o juez zoroastriano"
+     },
+     "per1000": 20,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You inherited your office. You tend a fire that must never go out, with a cloth over your mouth so that your breath does not soil it. You know the holy words by heart, judge lawsuits, marry people and cleanse them.",
+      "es": "Heredaste el cargo. Cuidas un fuego que nunca debe apagarse, con un paño en la boca para no ensuciarlo con tu aliento. Sabes de memoria las palabras sagradas, juzgas pleitos, casas a la gente y la purificas."
+     },
+     "her": {
+      "en": "During your period you live apart, away from the fire, as every woman is told to. You can learn prayers, but judging is for men.",
+      "es": "Durante la regla vives aparte, lejos del fuego, como se les manda a todas las mujeres. Puedes aprender rezos, pero juzgar es cosa de hombres."
+     }
+    },
+    {
+     "id": "scribe",
+     "icon": "✒️",
+     "kind": "official",
+     "name": {
+      "en": "Scribe, doctor or astrologer",
+      "es": "Escriba, médico o astrólogo"
+     },
+     "per1000": 10,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You keep tax rolls, letters and law cases in Middle Persian, a script with few letters and many traps. Or you are a doctor who learned from Greek books in Gundeshapur. You can be rich, but you are not noble.",
+      "es": "Llevas impuestos, cartas y pleitos en persa medio, una escritura con pocas letras y muchas trampas. O eres médico y aprendiste con libros griegos en Gundeshapur. Puedes ser rico, pero no noble."
+     },
+     "her": {
+      "en": "You grow up among books, and a few women know the law: the law book tells of women who stopped a judge in the street and out-argued him.",
+      "es": "Creces entre libros, y algunas mujeres saben de leyes: el libro de leyes cuenta de unas que pararon a un juez en la calle y lo dejaron sin respuesta."
+     }
+    },
+    {
+     "id": "dehqan",
+     "icon": "🐎",
+     "kind": "warrior",
+     "name": {
+      "en": "Country squire and horseman",
+      "es": "Señor rural y jinete"
+     },
+     "per1000": 40,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You own a village or a few fields, collect the king's tax there and ride to war when called. You know the old hero tales by heart. After the reforms of the 500s, the king pays for your horse and mail.",
+      "es": "Tienes una aldea o unos campos, cobras allí el impuesto del rey y vas a la guerra a caballo cuando te llama. Sabes de memoria las viejas historias de héroes. Tras las reformas del siglo VI, el rey paga tu caballo y tu cota de malla."
+     },
+     "her": {
+      "en": "If your husband dies without a son, you may be asked to marry a relative of his: your first son then counts as the dead man's heir.",
+      "es": "Si tu marido muere sin hijo varón, te pueden pedir que te cases con un pariente suyo: tu primer hijo contará entonces como heredero del difunto."
+     }
+    },
+    {
+     "id": "artisan",
+     "icon": "🧵",
+     "kind": "merchant",
+     "name": {
+      "en": "Trader or craftsman in town",
+      "es": "Comerciante o artesano de ciudad"
+     },
+     "per1000": 110,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You blow glass, weave silk or trade it from China, and you may well be a Christian or a Jew. Your grandparents may have been marched here from Antioch by a king who wanted their skill. You pay a head tax and answer to your own bishop or rabbi.",
+      "es": "Soplas vidrio, tejes seda o la traes de China, y es muy posible que seas cristiano o judío. Quizá a tus abuelos los trajo de Antioquía un rey que quería su oficio. Pagas un impuesto por persona y respondes ante tu obispo o tu rabino."
+     },
+     "her": {
+      "en": "You spin and weave at home or keep the stall. Your community's own law decides your marriage, your dowry and whether you may leave.",
+      "es": "Hilas y tejes en casa o atiendes el puesto. La ley de tu comunidad decide tu matrimonio, tu dote y si puedes separarte."
+     }
+    },
+    {
+     "id": "farmer",
+     "icon": "🌾",
+     "kind": "peasant",
+     "name": {
+      "en": "Farmer",
+      "es": "Campesino"
+     },
+     "per1000": 640,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You grow barley, rice, dates or cotton with water from canals and tunnels that the whole village digs out each year. You pay land tax, carry loads for the lord and march behind the cavalry with a wicker shield. Farming, the priests say, is a holy work.",
+      "es": "Siembras cebada, arroz, dátiles o algodón con agua de canales y túneles que toda la aldea limpia cada año. Pagas impuesto por la tierra, cargas para el señor y marchas detrás de la caballería con un escudo de mimbre. Cultivar, dicen los sacerdotes, es obra santa."
+     },
+     "her": {
+      "en": "You work the field and the loom and keep the hearth fire clean, for it is holy. A year of famine may force you to give up a child.",
+      "es": "Trabajas en el campo y en el telar, y mantienes limpio el fuego de la casa, porque es sagrado. Un año de hambre te puede obligar a entregar a un hijo."
+     }
+    },
+    {
+     "id": "herder",
+     "icon": "🐑",
+     "kind": "herder",
+     "name": {
+      "en": "Herder",
+      "es": "Pastor"
+     },
+     "per1000": 70,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You move with sheep, goats and camels between plain and mountain. Your dog is your partner, and the holy texts set down what you owe it. Lords hire men like you as archers.",
+      "es": "Te mueves con ovejas, cabras y camellos entre la llanura y la montaña. Tu perro es tu compañero, y los textos sagrados dicen lo que le debes. Los señores contratan a hombres como tú de arqueros."
+     },
+     "her": {
+      "en": "You milk, churn, weave rugs and tent cloth, and marry within your own people, often a cousin.",
+      "es": "Ordeñas, haces mantequilla, tejes alfombras y tela para las tiendas, y te casas entre los tuyos, muchas veces con un primo."
+     }
+    },
+    {
+     "id": "slave",
+     "icon": "⛓️",
+     "kind": "unfree",
+     "name": {
+      "en": "Slave",
+      "es": "Persona esclava"
+     },
+     "per1000": 100,
+     "free": false,
+     "born": "either",
+     "life": {
+      "en": "You were taken in a raid on Roman Syria, born to a slave or sold by hungry parents. You farm for a noble or a fire temple, dig canals or serve in a house. By law you are a thing, but also a person: you may testify.",
+      "es": "Te capturaron en una incursión en la Siria romana, naciste de una esclava o te vendieron tus padres con hambre. Trabajas para un noble o un templo del fuego, cavas canales o sirves en una casa. Por ley eres una cosa, pero también una persona: puedes dar testimonio."
+     },
+     "her": {
+      "en": "Your owner may take you as a concubine. Whether your child is free has been judged differently from one century to the next.",
+      "es": "Tu dueño puede tomarte como concubina. Si tu hijo nace libre o no, se ha juzgado de distinta manera según el siglo."
+     }
+    }
+   ],
+   "estimate": {
+    "en": "No census survives. The order of ranks comes from Sasanian texts, the shares are guesses; the law book deals with slaves at length but gives no number.",
+    "es": "No se conserva ningún censo. El orden de los rangos viene de textos sasánidas; las partes son cálculos. El libro de leyes habla mucho de esclavos, pero sin cifras."
+   },
+   "aspects": {
+    "marriage": {
+     "en": "A full marriage needed the guardian's approval and the bride's consent, and gave her the title \"lady of the house\". Husband and wife could sign how to share their goods. If a man died without a son, his widow or daughter could bear an heir in his name with another man, so that someone would tend the family's fire and prayers.",
+     "es": "El matrimonio pleno pedía la aprobación del tutor y el sí de la novia, y le daba el título de «señora de la casa». Los esposos podían firmar cómo repartir sus bienes. Si un hombre moría sin hijo varón, su viuda o su hija podía tener un heredero en su nombre con otro hombre, para que alguien cuidara el fuego y los rezos de la familia."
+    },
+    "childhood": {
+     "en": "A fire burned for three nights beside a newborn to keep demons off. From five to seven, noble boys learned holy texts, writing, riding, polo and chess, until at fifteen they put on the sacred belt. Other children worked. Christians and Jews had their own schools. Children sold in famines are named in the law book.",
+     "es": "Junto al recién nacido ardía un fuego tres noches, para alejar demonios. Los niños nobles iban a la escuela desde los cinco o siete años: textos sagrados, escritura, equitación, polo y ajedrez, hasta los quince, cuando se ponían el cinturón sagrado. Los demás trabajaban. Cristianos y judíos tenían sus escuelas. La ley nombra a niños vendidos en hambrunas."
+    },
+    "strangers": {
+     "en": "Kings brought home whole cities of Roman captives and built towns for them; many did well there. Traders came from Sogdia, India and Arabia. Once Rome was Christian, Persian Christians were suspected of siding with it, and under Shapur II many were killed over some forty years. In calmer reigns bishops came to court.",
+     "es": "Los reyes se llevaban ciudades enteras de cautivos romanos y les construían pueblos; a muchos les fue bien. Por el país pasaban mercaderes de Sogdiana, India y Arabia. Cuando Roma se hizo cristiana, se sospechó de los cristianos persas, y bajo Sapor II mataron a muchos en unos cuarenta años. En reinados más tranquilos, sus obispos iban a la corte."
+    },
+    "gender": {
+     "en": "Men were guardians and women their wards, yet the law book has wives as business partners and heads of a household. Sex between men was a grave sin to the priests; the Roman Ammianus wrote that Persians avoided it. Love between women is hardly mentioned. Mazdak's followers were accused of sharing wives; only enemies say so.",
+     "es": "Los hombres eran tutores y las mujeres, tuteladas; pero en el libro de leyes hay esposas socias en negocios y jefas de familia. Para los sacerdotes, el sexo entre hombres era pecado grave; el romano Amiano escribió que los persas lo evitaban. El amor entre mujeres casi no se menciona. A los seguidores de Mazdak los acusaron de compartir esposas; solo lo dicen sus enemigos."
+    },
+    "belief": {
+     "en": "The world was a battle between good Ohrmazd and evil Ahriman; each good act helped: tilling, having children, killing snakes. Fire, water and earth had to stay pure, so bodies were left to birds and sun and the bones kept. Animals and bread were offered, not people. Mani, founder of another faith, died in a king's prison.",
+     "es": "El mundo era una batalla entre Ohrmazd, el bueno, y Ahrimán, el malo, y cada buen acto ayudaba: arar, tener hijos, matar serpientes. Fuego, agua y tierra debían seguir puros; por eso los cuerpos se dejaban a las aves y al sol, y luego se juntaban los huesos. Se ofrecían animales y pan, no personas. Mani, fundador de otra fe, murió en la cárcel de un rey."
+    },
+    "order": {
+     "en": "The king of kings ruled with the great houses and the priests. Judges, mostly priests, weighed documents, witnesses and seals. Fines were common, and thieves were branded or jailed; treason and leaving the faith could mean death. Around 500 Mazdak preached sharing out wealth. He and many of his followers were killed.",
+     "es": "El rey de reyes gobernaba con las grandes casas y los sacerdotes. Los jueces, casi siempre sacerdotes, examinaban documentos, testigos y sellos. Había muchas multas, y a los ladrones los marcaban o encarcelaban; la traición y dejar la fe podían costar la vida. Hacia el año 500, Mazdak predicó repartir la riqueza. Lo mataron con muchos de los suyos."
+    }
+   },
+   "surprise": [
+    {
+     "en": "Talking while you ate was a sin in the priests' books: you gave thanks and then were silent until the end.",
+     "es": "Hablar mientras se comía era pecado en los libros de los sacerdotes: se daba gracias y luego se callaba hasta el final."
+    },
+    {
+     "en": "Walking with only one shoe on was listed as a sin, and so was urinating standing up.",
+     "es": "Caminar con un solo zapato figuraba en la lista de pecados, y también orinar de pie."
+    },
+    {
+     "en": "Killing frogs, ants and snakes was a good deed: they belonged to the evil spirit. Hurting a dog or a beaver was a crime.",
+     "es": "Matar ranas, hormigas y serpientes era una buena obra: pertenecían al espíritu del mal. Herir a un perro o a un castor era un delito."
+    },
+    {
+     "en": "Men wore a sword even at feasts and holidays, noticed the Roman officer Ammianus.",
+     "es": "Los hombres llevaban espada hasta en los banquetes y las fiestas, observó el oficial romano Amiano."
+    }
+   ],
+   "sources": [
+    "Touraj Daryaee, Sasanian Persia: The Rise and Fall of an Empire (2009)",
+    "Anahit Perikhanian, The Book of a Thousand Judgements (1997)",
+    "Richard E. Payne, A State of Mixture: Christians, Zoroastrians, and Iranian Political Culture in Late Antiquity (2015)",
+    "Prods Oktor Skjærvø, 'Marriage ii. Next of Kin Marriage in Zoroastrianism', Encyclopaedia Iranica (2013)",
+    "Ammianus Marcellinus, History, translated by J. C. Rolfe (1940)"
+   ]
+  },
+  {
+   "id": "hejaz-before-islam",
+   "name": {
+    "en": "The Hejaz before Islam",
+    "es": "El Hiyaz antes del islam"
+   },
+   "icon": "🐪",
+   "profiles": [
+    "hejaz"
+   ],
+   "from": 500,
+   "to": 622,
+   "at": [
+    39.83,
+    21.42
+   ],
+   "place": {
+    "en": "Mecca, Yathrib and the desert of western Arabia",
+    "es": "La Meca, Yathrib y el desierto del oeste de Arabia"
+   },
+   "intro": {
+    "en": "Towns, oases and herding tribes without a king, where your kin were your safety. Most of what we know was written by Muslims a century or more later, who called it the age of ignorance; poems and rock inscriptions add to it.",
+    "es": "Ciudades, oasis y tribus de pastores sin rey, donde tu familia era tu protección. Casi todo lo escribieron musulmanes un siglo o más después, que llamaban a ese tiempo la época de la ignorancia; lo completan poemas e inscripciones en roca."
+   },
+   "v": {
+    "hand": "u",
+    "alcohol": "u",
+    "pork": "f",
+    "dog": "a",
+    "greeting": [
+     "words"
+    ],
+    "haggle": "u",
+    "hair": "a~",
+    "beach": "a",
+    "arranged": "u",
+    "cousin": "u",
+    "polygamy": "a",
+    "cohabit": "a",
+    "divorce": "u",
+    "young": "u",
+    "foreigner": "f",
+    "gender": "a",
+    "womanfree": "f~",
+    "childwork": "u",
+    "faith": "f",
+    "ruler": "a",
+    "slavery": "u",
+    "sacrifice": "f",
+    "expose": "f",
+    "feud": "u",
+    "rank": "a",
+    "bride": "u"
+   },
+   "notes": {
+    "pork": {
+     "en": "There were few pigs. Jews did not eat pork, and a Christian writer of the 400s says that Arab tribes kept away from it as well.",
+     "es": "Había pocos cerdos. Los judíos no lo comían, y un escritor cristiano del siglo V dice que las tribus árabes tampoco."
+    },
+    "hair": {
+     "en": "Veils seem to have marked women of good family in the towns. Among the herders women worked with their faces, and often their hair, uncovered.",
+     "es": "El velo parece haber distinguido a las mujeres de buena familia en las ciudades. Entre los pastores trabajaban con la cara, y a menudo el pelo, descubiertos."
+    },
+    "beach": {
+     "en": "Muslim writers say that pilgrims who could not borrow clothes from the people of Mecca walked around the Kaaba naked, leaving their own aside.",
+     "es": "Autores musulmanes cuentan que los peregrinos a quienes nadie de La Meca les prestaba ropa daban vueltas a la Kaaba desnudos."
+    },
+    "polygamy": {
+     "en": "Later sources know no limit on wives. Rich chiefs had several; a man with a few camels had one.",
+     "es": "Las fuentes posteriores no conocen un límite de esposas. Los jefes ricos tenían varias; un hombre con pocos camellos, una."
+    },
+    "cohabit": {
+     "en": "A saying of Aisha, Muhammad's wife, recalls other unions: in one, a woman with several partners named which was the father of her child.",
+     "es": "Un dicho de Aisha, esposa de Mahoma, recuerda otras uniones: en una, la mujer con varias parejas decía cuál era el padre de su hijo."
+    },
+    "foreigner": {
+     "en": "Descent counted. The poet Antara, son of an Arab father and an enslaved Ethiopian mother, was a slave until he won his father's name, the story goes.",
+     "es": "Contaba el linaje. Se dice que el poeta Antara, hijo de padre árabe y de una etíope esclavizada, fue esclavo hasta ganarse el nombre de su padre."
+    },
+    "gender": {
+     "en": "Early Muslim sources mention mukhannathun in Medina: men who dressed or moved like women, made music and matches, and visited women freely.",
+     "es": "Las primeras fuentes musulmanas mencionan en Medina a los mujannazun: hombres con modos o ropa de mujer, músicos y casamenteros."
+    },
+    "womanfree": {
+     "en": "Khadija ran her own caravan trade and proposed to Muhammad herself, tradition says. Most women were married off by their guardians.",
+     "es": "Jadiya tenía su propio negocio de caravanas y, según la tradición, ella le propuso matrimonio a Mahoma. A casi todas las casaba su tutor."
+    },
+    "faith": {
+     "en": "Many gods, one God or none in particular were all found here. But turning from the clan's gods was taken as an insult to its ancestors.",
+     "es": "Había quien adoraba a muchos dioses, a uno solo o a ninguno en especial. Pero dejar los del clan se tomaba como una ofensa a los antepasados."
+    },
+    "ruler": {
+     "en": "There was no king to insult. Poets mocked chiefs and whole tribes, and a sharp verse was feared like a wound.",
+     "es": "No había rey a quien insultar. Los poetas se burlaban de jefes y de tribus enteras, y un verso afilado se temía como una herida."
+    },
+    "slavery": {
+     "en": "Most were Arabs captured in raids whose kin did not pay; others were brought from Ethiopia. Some bought their freedom by instalments.",
+     "es": "Casi todos eran árabes capturados en incursiones por quienes nadie pagó; a otros los traían de Etiopía. Algunos compraban su libertad a plazos."
+    },
+    "sacrifice": {
+     "en": "The usual offering was an animal. In a famous story a father vowed to kill a son; his tribe objected, and 100 camels died instead.",
+     "es": "Lo habitual era ofrecer un animal. En un relato famoso, un padre juró matar a un hijo; su tribu se opuso y murieron 100 camellos en su lugar."
+    },
+    "expose": {
+     "en": "The Quran condemns those who buried newborn girls alive or killed children for fear of want. Scholars disagree on how common it was.",
+     "es": "El Corán condena a quienes enterraban vivas a las recién nacidas o mataban a sus hijos por miedo a la pobreza. Se discute qué tan común era."
+    },
+    "feud": {
+     "en": "A killing called for a life from the killer's clan, or for blood money in camels. In the holy months, all fighting had to stop.",
+     "es": "Una muerte pedía una vida del clan del culpable, o un pago en camellos. En los meses sagrados había que dejar de pelear."
+    },
+    "rank": {
+     "en": "Everyone knew who had a noble line and who did not. A person without a tribe needed a protector, and rarely married into a great clan.",
+     "es": "Todos sabían quién tenía un linaje noble y quién no. Alguien sin tribu necesitaba un protector, y rara vez se casaba con gente de un gran clan."
+    },
+    "bride": {
+     "en": "The groom gave camels, goods or silver, the mahr. The Quran later tells men to give it to the woman herself, so often others had kept it.",
+     "es": "El novio daba camellos, bienes o plata, el mahr. El Corán manda después dárselo a la propia mujer: a menudo se lo quedaban otros."
+    }
+   },
+   "roles": [
+    {
+     "id": "chief",
+     "icon": "🏕️",
+     "kind": "noble",
+     "name": {
+      "en": "Clan chief or great merchant",
+      "es": "Jefe de clan o gran mercader"
+     },
+     "per1000": 20,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "Nobody has to obey you; they follow because you feed guests, pay blood money and speak well. You sit in council near the Kaaba, put money into caravans to Syria and Yemen and give water or food to pilgrims. Meanness would cost you your name.",
+      "es": "Nadie está obligado a obedecerte; te siguen porque das de comer a los huéspedes, pagas por las muertes y hablas bien. Te sientas en el consejo cerca de la Kaaba, pones dinero en caravanas a Siria y Yemen y das agua o comida a los peregrinos. La tacañería te costaría el nombre."
+     },
+     "her": {
+      "en": "You may own goods and hire men to trade for you, as Khadija did. Babies of good families in Mecca were sent to wet nurses in the desert.",
+      "es": "Puedes tener bienes y contratar hombres que comercien por ti, como hacía Jadiya. A los bebés de buena familia los mandaban con nodrizas del desierto."
+     }
+    },
+    {
+     "id": "seer",
+     "icon": "🌙",
+     "kind": "priest",
+     "name": {
+      "en": "Poet, soothsayer or shrine keeper",
+      "es": "Poeta, adivino o guardián de un santuario"
+     },
+     "per1000": 10,
+     "free": true,
+     "born": "either",
+     "life": {
+      "en": "You keep the key of a shrine, draw arrows before the god Hubal to answer questions, or speak in rhymed prose when a spirit takes you. As a poet you carry the tribe's memory: thousands of lines and no paper.",
+      "es": "Guardas la llave de un santuario, sacas flechas ante el dios Hubal para responder preguntas o hablas en prosa rimada cuando te toma un espíritu. Si eres poeta, llevas la memoria de la tribu: miles de versos y ningún papel."
+     },
+     "her": {
+      "en": "Women were seers too, asked to settle quarrels. Women sang laments: those of al-Khansa for her brothers are recited to this day.",
+      "es": "También había adivinas, a quienes se pedía resolver pleitos. Las mujeres cantaban lamentos: los de al-Jansa por sus hermanos se recitan hasta hoy."
+     }
+    },
+    {
+     "id": "townsman",
+     "icon": "🧺",
+     "kind": "merchant",
+     "name": {
+      "en": "Trader or craftsman in town",
+      "es": "Comerciante o artesano de ciudad"
+     },
+     "per1000": 100,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You sell hides, raisins and perfume, tan leather or guide caravans. Nothing grows in Mecca, so grain comes from Taif and Yemen. You own a small house of stone and mud and a share, however small, in the next caravan.",
+      "es": "Vendes cueros, pasas y perfume, curtes pieles o guías caravanas. En La Meca no crece nada, así que el grano llega de Taif y de Yemen. Tienes una casita de piedra y barro y una parte, aunque sea pequeña, en la próxima caravana."
+     },
+     "her": {
+      "en": "You sew, tan, sell perfume or deliver babies. If you are divorced or widowed, you go back to your own clan, which must take you in.",
+      "es": "Coses, curtes, vendes perfume o atiendes partos. Si te divorcias o enviudas, vuelves a tu propio clan, que debe recibirte."
+     }
+    },
+    {
+     "id": "jewish-clan",
+     "icon": "🌴",
+     "kind": "artisan",
+     "name": {
+      "en": "Jewish clan of Yathrib or Khaybar",
+      "es": "Clan judío de Yathrib o Jaybar"
+     },
+     "per1000": 120,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You speak Arabic, live in a tower house and grow dates or work as a goldsmith or armourer. You keep the Sabbath and read the Torah with your teachers. Your clan has Arab allies, and when they quarrel you may face other Jews in battle.",
+      "es": "Hablas árabe, vives en una casa torre y cultivas dátiles o trabajas de orfebre o armero. Guardas el sábado y lees la Torá con tus maestros. Tu clan tiene aliados árabes, y cuando ellos pelean puedes tener enfrente a otros judíos."
+     },
+     "her": {
+      "en": "You keep a kosher house and own jewellery that neighbours borrow for weddings. Your marriage follows Jewish law as your teachers know it.",
+      "es": "Llevas una casa según la ley judía y tienes joyas que los vecinos piden prestadas para las bodas. Te casas según esa misma ley, como la conocen tus maestros."
+     }
+    },
+    {
+     "id": "oasis-farmer",
+     "icon": "🌾",
+     "kind": "peasant",
+     "name": {
+      "en": "Date farmer of an oasis",
+      "es": "Cultivador de dátiles de un oasis"
+     },
+     "per1000": 200,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You water palms and barley with a camel that draws the well, and climb each tree by hand to pollinate it. In Yathrib the Aws and the Khazraj, two groups of clans, have fought for years, so you work with a weapon near.",
+      "es": "Riegas palmeras y cebada con un camello que saca agua del pozo, y trepas a cada árbol para polinizarlo a mano. En Yathrib, los Aws y los Jazrach, dos grupos de clanes, llevan años peleando, así que trabajas con un arma cerca."
+     },
+     "her": {
+      "en": "You carry date stones for the animals on your head, grind barley and nurse. Women here are said to speak their minds more than those of Mecca.",
+      "es": "Cargas en la cabeza huesos de dátil para los animales, mueles cebada y amamantas. Se dice que aquí las mujeres opinan más que las de La Meca."
+     }
+    },
+    {
+     "id": "bedouin",
+     "icon": "🐪",
+     "kind": "herder",
+     "name": {
+      "en": "Herder of the desert",
+      "es": "Pastor del desierto"
+     },
+     "per1000": 400,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You follow the rain with camels and goats, live in a tent of woven hair and drink more milk than water. For three days a guest gets the best you have, even an enemy. In a dry year you raid another tribe's camels, trying not to kill.",
+      "es": "Sigues la lluvia con camellos y cabras, vives en una tienda de pelo tejido y bebes más leche que agua. Durante tres días, el huésped recibe lo mejor que tienes, aunque sea un enemigo. En un año seco robas camellos de otra tribu, tratando de no matar a nadie."
+     },
+     "her": {
+      "en": "You own and pitch the tent, milk, weave and find firewood. Later tales say a woman could end a marriage by turning the tent door the other way.",
+      "es": "La tienda es tuya: la armas, y además ordeñas, tejes y buscas leña. Relatos posteriores dicen que una mujer podía acabar un matrimonio girando la entrada de la tienda."
+     }
+    },
+    {
+     "id": "client",
+     "icon": "🤝",
+     "kind": "outcast",
+     "name": {
+      "en": "Protected stranger or freed slave",
+      "es": "Forastero protegido o liberto"
+     },
+     "per1000": 70,
+     "free": true,
+     "born": "either",
+     "life": {
+      "en": "Your own tribe cast you out, or you were freed, or you came to trade and stayed. You live under the word of a protector. If he withdraws it in public, anyone may harm you, and no one will avenge you.",
+      "es": "Tu tribu te expulsó, o te liberaron, o viniste a comerciar y te quedaste. Vives bajo la palabra de un protector. Si la retira en público, cualquiera puede hacerte daño y nadie te vengará."
+     },
+     "her": {
+      "en": "With no brothers near, you have nobody to bargain over your marriage or take you back after it. A woman of a strong clan can give you protection.",
+      "es": "Sin hermanos cerca, nadie negocia tu matrimonio ni te recibe si se acaba. Una mujer de un clan fuerte puede darte protección."
+     }
+    },
+    {
+     "id": "slave",
+     "icon": "⛓️",
+     "kind": "unfree",
+     "name": {
+      "en": "Slave",
+      "es": "Persona esclava"
+     },
+     "per1000": 80,
+     "free": false,
+     "born": "either",
+     "life": {
+      "en": "You were taken in a raid as a child, born to a slave or shipped from Ethiopia. You herd, dig wells, forge or carry loads, and may be beaten without a word from anyone. Some agree on a price with the owner and buy themselves out.",
+      "es": "Te capturaron de niño en una incursión, naciste de una esclava o te trajeron de Etiopía. Pastoreas, cavas pozos, forjas o cargas, y te pueden pegar sin que nadie diga nada. Algunos acuerdan un precio con el dueño y se compran a sí mismos."
+     },
+     "her": {
+      "en": "Your owner may use you as a concubine, and some hire women out as prostitutes, which the Quran later forbids. Your child is a slave unless he claims it.",
+      "es": "Tu dueño puede usarte como concubina, y algunos alquilan mujeres como prostitutas, algo que el Corán prohíbe después. Tu hijo es esclavo si él no lo reconoce."
+     }
+    }
+   ],
+   "estimate": {
+    "en": "Guesswork: no count exists. Recent estimates for Mecca go from some 500 people to 10,000. The order comes from poems and early Muslim histories.",
+    "es": "Pura estimación: no hay recuentos. Para La Meca, los cálculos recientes van de unas 500 personas a 10 000. El orden viene de poemas y de las primeras historias musulmanas."
+   },
+   "aspects": {
+    "marriage": {
+     "en": "A guardian gave the bride, best of all to her father's brother's son, and the groom gave the mahr. Girls married young, though their ages are rarely certain. A man could divorce with a word and take her back again and again. Later texts say that a dead man's heir could claim his widow, which the Quran forbade.",
+     "es": "Un tutor entregaba a la novia, de preferencia al hijo del hermano de su padre, y el novio daba el mahr. Ellas se casaban jóvenes, aunque sus edades rara vez son seguras. El hombre se divorciaba con una palabra y podía recuperarla una y otra vez. Textos posteriores dicen que el heredero podía reclamar a la viuda, algo que el Corán prohibió."
+    },
+    "childhood": {
+     "en": "Sons meant fighters and avengers; the Quran speaks of a father whose face darkens at news of a girl. Yet poets also wrote with tenderness of daughters. Children herded by the age of six or seven. Few learned to write, though thousands of names scratched on rocks show that some herders could. An orphan depended on uncles.",
+     "es": "Un hijo varón era un defensor más; el Corán habla del padre a quien se le oscurece la cara al saber que es niña. Pero hay poetas que escribieron con ternura de sus hijas. A los seis o siete años ya cuidaban animales. Pocos aprendían a escribir, aunque miles de nombres rayados en las rocas muestran que algunos pastores sabían. El huérfano dependía de sus tíos."
+    },
+    "strangers": {
+     "en": "A stranger alone was in danger until someone gave him bread or protection; then he was sacred, and the host's honour hung on it. Fairs such as Ukaz, in the truce months, brought tribes together to trade and recite. Traders from Syria, Yemen and Ethiopia passed through, and Mecca lived from pilgrims.",
+     "es": "Un extraño solo corría peligro hasta que alguien le daba pan o protección; entonces era sagrado, y en ello iba el honor del anfitrión. Ferias como la de Ukaz, en los meses de tregua, reunían a las tribus para comerciar y recitar. Pasaban mercaderes de Siria, Yemen y Etiopía, y La Meca vivía de los peregrinos."
+    },
+    "gender": {
+     "en": "A woman's lot hung on her clan: some traded, owned herds or gave protection to men, others were inherited like goods, later texts say. Those texts were written to show what Islam changed, so historians read them with care. Of love between men or between women in this time we have no sure record.",
+     "es": "La suerte de una mujer dependía de su clan: unas comerciaban, tenían rebaños o daban protección a hombres; a otras las heredaban como un bien, dicen textos posteriores. Esos textos querían mostrar lo que cambió el islam, y los historiadores los leen con cuidado. Del amor entre hombres o entre mujeres no hay datos seguros."
+    },
+    "belief": {
+     "en": "Muslim writers describe idols: Hubal at the Kaaba, the goddesses Allat, al-Uzza and Manat, stones and trees. The inscriptions found from the 500s name mostly one God, so scholars debate how many gods people served by then. Jews lived in the oases, with a few Christians. Pilgrims brought animals to Mecca each year to offer.",
+     "es": "Los autores musulmanes describen ídolos: Hubal en la Kaaba, las diosas Allat, al-Uzza y Manat, piedras y árboles. Las inscripciones del siglo VI halladas hasta ahora nombran casi siempre a un solo Dios, así que se discute a cuántos dioses se servía. En los oasis había judíos, y también unos pocos cristianos. Cada año llegaban peregrinos con animales para ofrecer."
+    },
+    "order": {
+     "en": "There were no police, prisons or judges with force behind them. Your clan answered for you, paid for what you did and avenged you. Elders talked until they agreed, and a respected outsider or a seer could decide a quarrel. The worst punishment was to be cast out: whoever killed an outcast owed nothing.",
+     "es": "No había policía, cárceles ni jueces con fuerza para obligar. Tu clan respondía por ti, pagaba por lo que hacías y te vengaba. Los ancianos hablaban hasta ponerse de acuerdo, y un extraño respetado o un adivino podía decidir un pleito. Lo peor era la expulsión: quien mataba a un expulsado no debía nada."
+    }
+   },
+   "surprise": [
+    {
+     "en": "For some months of the year, by common agreement, you could meet your father's killer at a fair and had to let him go.",
+     "es": "Durante unos meses del año, por acuerdo de todos, podías encontrarte en una feria al asesino de tu padre y tenías que dejarlo ir."
+    },
+    {
+     "en": "Mecca may have been tiny: one study of its family trees puts it at only about 500 people.",
+     "es": "La Meca quizá era diminuta: un estudio de sus genealogías le calcula solo unas 500 personas."
+    },
+    {
+     "en": "A good poem was news, law and weapon at once. When a poet was born to a tribe, the neighbours came to congratulate it, a later writer says.",
+     "es": "Un buen poema era noticia, ley y arma a la vez. Cuando en una tribu surgía un poeta, los vecinos iban a felicitarla, dice un autor posterior."
+    },
+    {
+     "en": "Herders with no school wrote on the desert rocks: names, prayers, and how much they missed someone.",
+     "es": "Pastores sin escuela escribían en las rocas del desierto: nombres, rezos y cuánto extrañaban a alguien."
+    }
+   ],
+   "sources": [
+    "Robert G. Hoyland, Arabia and the Arabs: From the Bronze Age to the Coming of Islam (2001)",
+    "Ilkka Lindstedt, Muhammad and His Followers in Context: The Religious Map of Late Antique Arabia (2023)",
+    "Majied Robinson, 'The Population Size of Muhammad's Mecca and the Creation of the Quraysh', Der Islam 99 (2022)",
+    "Hend Gilli-Elewy, 'On the Provenance of Slaves in Mecca during the Time of the Prophet Muhammad', IJMES 49 (2017)",
+    "Everett K. Rowson, 'The Effeminates of Early Medina', JAOS 111 (1991)",
+    "Patricia Crone, Meccan Trade and the Rise of Islam (1987)"
+   ]
+  },
+  {
+   "id": "baghdad-abbasid",
+   "name": {
+    "en": "Abbasid Baghdad",
+    "es": "La Bagdad abasí"
+   },
+   "icon": "🕌",
+   "profiles": [
+    "abbasid-caliphate"
+   ],
+   "from": 762,
+   "to": 945,
+   "at": [
+    44.37,
+    33.34
+   ],
+   "place": {
+    "en": "Baghdad, Iraq",
+    "es": "Bagdad, Irak"
+   },
+   "intro": {
+    "en": "A new capital that grew into one of the largest cities on Earth, full of paper, books, money and people from everywhere. Most of its writers were men of means; about its porters and enslaved women we know far less.",
+    "es": "Una capital nueva que llegó a ser una de las ciudades más grandes del mundo, llena de papel, libros, dinero y gente de todas partes. Casi todos sus escritores eran hombres acomodados; de sus cargadores y sus esclavas se sabe mucho menos."
+   },
+   "v": {
+    "hand": "u",
+    "left": "f",
+    "alcohol": "xu",
+    "pork": "f~",
+    "dog": "f~",
+    "greeting": [
+     "words",
+     "shake"
+    ],
+    "mixed": "f",
+    "affection": "f",
+    "haggle": "u",
+    "hat": "u",
+    "shoulders": "f",
+    "hair": "f~",
+    "arranged": "u",
+    "cousin": "u",
+    "polygamy": "a",
+    "cohabit": "x",
+    "divorce": "a",
+    "young": "u",
+    "foreigner": "a~",
+    "gay": "xa",
+    "gender": "a~",
+    "womanfree": "x",
+    "childwork": "u",
+    "smack": "u",
+    "faith": "xa",
+    "ruler": "xa",
+    "slavery": "u",
+    "sacrifice": "x",
+    "expose": "x",
+    "feud": "x",
+    "torture": "xu",
+    "execution": "a",
+    "bride": "u"
+   },
+   "notes": {
+    "alcohol": {
+     "en": "The law forbade wine, yet it was drunk at court, in taverns and in monastery gardens. Some jurists allowed a light date drink, nabidh.",
+     "es": "La ley prohibía el vino, pero se bebía en la corte, en tabernas y en jardines de monasterios. Algunos juristas permitían el nabid, una bebida suave de dátiles."
+    },
+    "pork": {
+     "en": "Muslims and Jews did not eat it. Christians, who were many, were allowed to.",
+     "es": "Los musulmanes y los judíos no lo comían. Los cristianos, que eran muchos, lo tenían permitido."
+    },
+    "dog": {
+     "en": "Dogs guarded and hunted, but many kept them out of the house as unclean. Around 900 a man of Baghdad wrote a whole book in praise of them.",
+     "es": "Los perros cuidaban y cazaban, pero muchos no los dejaban entrar en casa por impuros. Hacia el año 900, un bagdadí escribió un libro entero en su elogio."
+    },
+    "hair": {
+     "en": "A free woman covered her hair and often her face. Enslaved women were not held to it, and many jurists said they should not look like free ones.",
+     "es": "La mujer libre se cubría el pelo y a menudo la cara. A las esclavas no se les exigía, y muchos juristas decían que no debían parecer libres."
+    },
+    "cohabit": {
+     "en": "Sex outside marriage was a crime. But a man could lawfully sleep with a woman he owned, and the law did not ask if she wanted it.",
+     "es": "El sexo fuera del matrimonio era delito. Pero un hombre podía acostarse legalmente con una mujer de su propiedad, y la ley no preguntaba si ella quería."
+    },
+    "young": {
+     "en": "A father could marry off a child; living together waited until she was held to be ready. Some jurists let her refuse at puberty in certain cases.",
+     "es": "Un padre podía casar a una niña; la convivencia esperaba a que la creyeran lista. En ciertos casos, algunos juristas la dejaban negarse en la pubertad."
+    },
+    "foreigner": {
+     "en": "Marriages between Arabs, Persians and others were common. A Muslim man could marry a Christian or Jew; a Muslim woman could not.",
+     "es": "Eran comunes los matrimonios entre árabes, persas y otros. Un musulmán podía casarse con una cristiana o una judía; una musulmana, solo con un musulmán."
+    },
+    "gay": {
+     "en": "Jurists set harsh penalties for sex between men. Even so, poets such as Abu Nuwas openly praised beautiful youths.",
+     "es": "Los juristas fijaban penas duras para el sexo entre hombres. Aun así, poetas como Abu Nuwás alababan abiertamente a los muchachos bellos."
+    },
+    "gender": {
+     "en": "Mukhannathun, men with women's ways, worked as musicians and jesters, laughed with and laughed at. Court fashion dressed enslaved girls as boys.",
+     "es": "Los mujannazun, hombres con modos de mujer, eran músicos y bufones; se reían con ellos y de ellos. En la corte se vestía de muchachos a jóvenes esclavas."
+    },
+    "womanfree": {
+     "en": "Most schools of law asked for a guardian to marry a woman; Abu Hanifa's, strong in Iraq, let a grown woman do it. Her money was her own.",
+     "es": "Casi todas las escuelas de derecho pedían un tutor para casar a la mujer; la de Abu Hanifa, fuerte en Irak, no. Su dinero era solo de ella."
+    },
+    "faith": {
+     "en": "Leaving Islam was a capital crime in the law books, and a purge in the 780s killed accused heretics. Yet a few thinkers wrote against prophecy.",
+     "es": "Dejar el islam se castigaba con la muerte en los libros de derecho, y en la década de 780 mataron a acusados de herejía. Aun así, algunos escribieron contra los profetas."
+    },
+    "ruler": {
+     "en": "Verses against caliphs went round the city. The poet Bashshar was killed about 783, for heresy or for mocking the caliph and his vizier.",
+     "es": "Por la ciudad corrían versos contra los califas. Al poeta Bashar lo mataron hacia 783, por hereje o por burlarse del califa y su visir."
+    },
+    "slavery": {
+     "en": "Markets sold people from Africa, the Turkish steppe and Europe. Most served in houses. Freeing a slave was praised as a good deed.",
+     "es": "En los mercados se vendía a gente de África, la estepa turca y Europa. La mayoría servía en casas. Liberar a un esclavo se elogiaba como buena obra."
+    },
+    "expose": {
+     "en": "Killing a newborn was a sin and a crime. Babies were still left at doors; taking one in was a duty, and the law held every foundling to be free.",
+     "es": "Matar a un recién nacido era pecado y delito. Aun así dejaban bebés en las puertas; recogerlos era un deber, y la ley los consideraba libres."
+    },
+    "torture": {
+     "en": "Most jurists threw out a confession made under force. The police beat and jailed suspects all the same, and some officials defended it.",
+     "es": "Casi todos los juristas rechazaban la confesión arrancada por la fuerza. La policía golpeaba y encerraba a sospechosos igual, y algunos lo defendían."
+    },
+    "execution": {
+     "en": "In 922 a crowd watched the mystic al-Hallaj being flogged, mutilated and killed by the Tigris. Rebels' heads were shown on the bridge.",
+     "es": "En 922 una multitud vio cómo azotaban, mutilaban y mataban al místico al-Hallach junto al Tigris. En el puente se exhibían cabezas de rebeldes."
+    }
+   },
+   "roles": [
+    {
+     "id": "caliph",
+     "icon": "👑",
+     "kind": "ruler",
+     "name": {
+      "en": "Caliph's family",
+      "es": "Familia del califa"
+     },
+     "per1000": 1,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You grow up behind palace walls with tutors, eunuchs and half-brothers. Poets praise you for a purse of silver. If you become caliph, you lead the Friday prayer and hear petitions, and after 861 your own Turkish guards may kill you.",
+      "es": "Creces tras los muros del palacio entre maestros, eunucos y medios hermanos. Los poetas te alaban por una bolsa de plata. Si llegas a califa, diriges el rezo del viernes y escuchas peticiones, y después de 861 tus propios guardias turcos te pueden matar."
+     },
+     "her": {
+      "en": "You live apart from strange men, but you can own estates and pay for wells and roads, as Zubayda did for pilgrims. Most caliphs' mothers had been slaves.",
+      "es": "Vives lejos de hombres extraños, pero puedes tener tierras y pagar pozos y caminos, como Zubayda para los peregrinos. La madre de casi todos los califas había sido esclava."
+     }
+    },
+    {
+     "id": "vizier",
+     "icon": "🖋️",
+     "kind": "official",
+     "name": {
+      "en": "Vizier, courtier or general",
+      "es": "Visir, cortesano o general"
+     },
+     "per1000": 9,
+     "free": true,
+     "born": "either",
+     "life": {
+      "en": "You run the state's papers and taxes, often as a Persian whose grandfather was not a Muslim. Your house has a garden, a cook with recipe books and singers. The next vizier may seize it all and beat you until you say where the rest is.",
+      "es": "Llevas los papeles y los impuestos del Estado; a menudo eres persa y tu abuelo no era musulmán. Tu casa tiene jardín, cantantes y un cocinero con recetarios. El próximo visir te puede quitar todo y mandar que te peguen hasta que digas dónde está el resto."
+     },
+     "her": {
+      "en": "You rarely go out, and then veiled and with attendants. You share your husband with other wives or with women he bought, some of them famous poets.",
+      "es": "Sales poco, con velo y acompañada. Compartes a tu marido con otras esposas o con mujeres que compró, algunas de ellas poetas famosas."
+     }
+    },
+    {
+     "id": "scholar",
+     "icon": "📚",
+     "kind": "healer",
+     "name": {
+      "en": "Scholar, judge or doctor",
+      "es": "Sabio, juez o médico"
+     },
+     "per1000": 30,
+     "free": true,
+     "born": "chosen",
+     "life": {
+      "en": "You copy, teach and argue in the mosque, a bookshop or a hospital. If you are a Christian doctor you put Galen into Arabic for a caliph's pay. In the 830s and 840s, scholars who would not say what the caliph wanted about the Quran were jailed or flogged.",
+      "es": "Copias, enseñas y discutes en la mezquita, en una librería o en un hospital. Si eres médico cristiano, traduces a Galeno al árabe con sueldo del califa. En las décadas de 830 y 840, a sabios que no decían del Corán lo que quería el califa los encarcelaron o azotaron."
+     },
+     "her": {
+      "en": "You may learn at home and pass on sayings of the Prophet, and men come to hear them from you. You will not be made a judge or a clerk.",
+      "es": "Puedes estudiar en casa y transmitir dichos del Profeta, y hay hombres que van a escucharlos de ti. No te nombrarán jueza ni secretaria."
+     }
+    },
+    {
+     "id": "merchant",
+     "icon": "💰",
+     "kind": "merchant",
+     "name": {
+      "en": "Merchant",
+      "es": "Mercader"
+     },
+     "per1000": 60,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You deal in silk, pepper, paper or people, with partners from Basra to China, and pay by letter instead of carrying gold. You pray, give alms and hope to see Mecca. A shipwreck or a caliph short of money can empty your house.",
+      "es": "Comercias con seda, pimienta, papel o personas, con socios de Basora a China, y pagas por carta en lugar de llevar oro. Rezas, das limosna y esperas ver La Meca. Un naufragio o un califa sin dinero pueden vaciar tu casa."
+     },
+     "her": {
+      "en": "Your dowry and inheritance are yours by law, half a brother's share. You invest through an agent, since good families keep their women from the market.",
+      "es": "La dote y la herencia son tuyas por ley, aunque heredas la mitad que un hermano. Inviertes por medio de un agente, porque las buenas familias no mandan a sus mujeres al mercado."
+     }
+    },
+    {
+     "id": "soldier",
+     "icon": "⚔️",
+     "kind": "warrior",
+     "name": {
+      "en": "Soldier or Turkish guard",
+      "es": "Soldado o guardia turco"
+     },
+     "per1000": 100,
+     "free": true,
+     "born": "either",
+     "life": {
+      "en": "Your grandfather came from Khurasan with the army that won the empire, or you were bought as a boy on the steppe, trained and later freed. You are paid in coin, late, and riot when it does not come. Townspeople fear your horse in the narrow streets.",
+      "es": "Tu abuelo vino de Jorasán con el ejército que ganó el imperio, o a ti te compraron de niño en la estepa, te entrenaron y luego te liberaron. Te pagan en monedas, tarde, y te amotinas cuando no llegan. En las calles estrechas, la gente le teme a tu caballo."
+     },
+     "her": {
+      "en": "A caliph bought wives for his Turkish troops in Samarra and forbade them to marry local women or divorce. You may be one of those wives, far from home.",
+      "es": "Un califa les compró esposas a sus tropas turcas de Samarra y les prohibió casarse con mujeres del lugar o divorciarse. Puedes ser una de esas esposas, lejos de tu tierra."
+     }
+    },
+    {
+     "id": "craftsman",
+     "icon": "🧵",
+     "kind": "artisan",
+     "name": {
+      "en": "Craftsman or shopkeeper",
+      "es": "Artesano o tendero"
+     },
+     "per1000": 350,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You weave, bake, bind books or sell soap in the street of your trade. You may be Muslim, Christian, Jew or Zoroastrian; in 762 few people in Iraq were Muslims, by 945 most were. An inspector checks your weights. You eat bread, lentils and fish, and meat on good days.",
+      "es": "Tejes, horneas, encuadernas o vendes jabón en la calle de tu oficio. Puedes ser musulmán, cristiano, judío o zoroastriano; en 762 pocos eran musulmanes en Irak, en 945 la mayoría lo eran. Un inspector revisa tus pesas. Comes pan, lentejas y pescado, y carne en los días buenos."
+     },
+     "her": {
+      "en": "You spin thread at home and sell it through a neighbour, or work as a hairdresser, midwife or mourner. You go out to the bath, the graves and weddings.",
+      "es": "Hilas en casa y vendes el hilo por medio de una vecina, o trabajas de peinadora, partera o plañidera. Sales al baño público, al cementerio y a las bodas."
+     }
+    },
+    {
+     "id": "labourer",
+     "icon": "🧺",
+     "kind": "peasant",
+     "name": {
+      "en": "Porter, boatman or labourer",
+      "es": "Cargador, barquero o jornalero"
+     },
+     "per1000": 300,
+     "free": true,
+     "born": "either",
+     "life": {
+      "en": "You left a village because of the taxes. Now you carry loads, row people over the Tigris or make bricks, and sleep in a rented room. When bread goes up, the crowd breaks open the shops, and you may be in it. Floods and fires take whole quarters.",
+      "es": "Dejaste una aldea por los impuestos. Ahora cargas bultos, cruzas gente por el Tigris o haces ladrillos, y duermes en un cuarto alquilado. Cuando sube el pan, la multitud asalta las tiendas, y quizá estés en ella. Las inundaciones y los incendios se llevan barrios enteros."
+     },
+     "her": {
+      "en": "You wash clothes, carry water, nurse other women's babies or sell greens. You cannot afford to stay indoors, whatever the moralists write.",
+      "es": "Lavas ropa, cargas agua, amamantas bebés ajenos o vendes verduras. No te puedes dar el lujo de quedarte en casa, digan lo que digan los moralistas."
+     }
+    },
+    {
+     "id": "poor",
+     "icon": "🪙",
+     "kind": "outcast",
+     "name": {
+      "en": "Beggar, street entertainer or thief",
+      "es": "Mendigo, artista callejero o ladrón"
+     },
+     "per1000": 50,
+     "free": true,
+     "born": "either",
+     "life": {
+      "en": "You live from alms, tricks and songs at the mosque door. Writers collect your slang and your scams with delight. You may join the ayyarun, gangs of young men who rob the rich and, in the siege of 812, fought for the city nearly naked.",
+      "es": "Vives de limosnas, trucos y canciones a la puerta de la mezquita. Los escritores coleccionan con gusto tu jerga y tus engaños. Quizá te unas a los ayyarun, bandas de jóvenes que roban a los ricos y que en el sitio de 812 defendieron la ciudad casi desnudos."
+     },
+     "her": {
+      "en": "You beg with a child in your arms, tell fortunes or sell sex, which the law forbids and the police now and then put up with.",
+      "es": "Pides limosna con un niño en brazos, lees la suerte o vendes sexo, algo que la ley prohíbe y que la policía a veces tolera."
+     }
+    },
+    {
+     "id": "slave",
+     "icon": "⛓️",
+     "kind": "unfree",
+     "name": {
+      "en": "Slave",
+      "es": "Persona esclava"
+     },
+     "per1000": 100,
+     "free": false,
+     "born": "either",
+     "life": {
+      "en": "A dealer had you stripped and checked like a horse. You cook, guard doors, keep shop or carry your owner's child, and he may beat you but not kill you. Near Basra, others dig salt from the marsh; they rose in 869 and held out for 14 years.",
+      "es": "Un tratante te hizo desnudar y te revisaron como a un caballo. Cocinas, cuidas puertas, atiendes la tienda o cargas al hijo de tu dueño, que puede pegarte pero no matarte. Cerca de Basora, otros sacan sal del pantano; se rebelaron en 869 y resistieron 14 años."
+     },
+     "her": {
+      "en": "Your owner may sleep with you by law. If you bear his child and he accepts it, he cannot sell you and you are free when he dies. A trained singer costs a fortune.",
+      "es": "Por ley, tu dueño puede acostarse contigo. Si tienes un hijo suyo y lo reconoce, no puede venderte y quedas libre cuando muere. Una cantante instruida cuesta una fortuna."
+     }
+    }
+   ],
+   "estimate": {
+    "en": "The city lies under today's Baghdad and was never counted; estimates go from 300,000 to over 800,000 people. The shares are guesses from histories, tax and law books.",
+    "es": "La ciudad está bajo la Bagdad de hoy y nunca se contó: se calculan de 300 000 a más de 800 000 personas. Las partes son estimaciones a partir de crónicas y libros de leyes."
+   },
+   "aspects": {
+    "marriage": {
+     "en": "Families arranged it with a contract, and the groom owed the bride the mahr, part of it kept back in case of divorce. A man could have four wives and any number of enslaved concubines; most had one wife. He could divorce with a few words; she could buy her way out or go to a judge. Many women married again.",
+     "es": "Lo arreglaban las familias con un contrato, y el novio le debía a la novia el mahr, una parte guardada por si había divorcio. Un hombre podía tener cuatro esposas y todas las concubinas esclavas que quisiera; casi todos mantenían a una esposa. Él se divorciaba con pocas palabras. Ella podía pagar para irse o acudir al juez. Muchas se volvían a casar."
+    },
+    "childhood": {
+     "en": "On about the seventh day a baby was named, its hair cut and a sheep killed for a feast. Boys were circumcised. Many went to a small school to learn the Quran by heart, reading and sums, with a teacher whose cane was a common joke. Poor children were apprenticed early. Girls of rich houses had tutors; most learned at home.",
+     "es": "Hacia el séptimo día se le ponía nombre al bebé, se le cortaba el pelo y se mataba una oveja para la fiesta. A los varones los circuncidaban. Muchos iban a una escuelita a aprender el Corán de memoria, lectura y cuentas, con un maestro cuya vara daba para chistes. Los pobres entraban pronto de aprendices. Las niñas ricas tenían maestros."
+    },
+    "strangers": {
+     "en": "Everyone came from somewhere: Persians, Arabs, Arameans, Turks, Indians, Greeks. Jews, Christians and Zoroastrians kept their courts and paid a special tax. In 850 Caliph al-Mutawakkil ordered them to wear honey-coloured clothes and had new churches pulled down; for how long is unclear. Many still worked as doctors and clerks.",
+     "es": "Todos venían de alguna parte: persas, árabes, arameos, turcos, indios, griegos. Judíos, cristianos y zoroastrianos tenían sus tribunales y pagaban un impuesto especial. En 850, el califa al-Mutawakkil les ordenó usar ropa color miel y mandó derribar las iglesias nuevas; no está claro cuánto duró. Muchos siguieron siendo médicos y secretarios."
+    },
+    "gender": {
+     "en": "Rich families kept women out of sight; poor women worked in the street. In law two women's word often equalled one man's. Love poems to youths were high art, and the act a crime rarely brought to court. Writers mention women who loved women, mostly to joke or to blame. Mukhannathun had a place as entertainers, not as equals.",
+     "es": "Las familias ricas no dejaban ver a sus mujeres; las pobres trabajaban en la calle. En los juicios, la palabra de dos mujeres solía valer la de un hombre. Los poemas de amor a muchachos eran gran arte, y el acto, un delito que rara vez llegaba a juicio. Se menciona a mujeres que amaban a mujeres, casi siempre en broma o con reproche."
+    },
+    "belief": {
+     "en": "Five calls to prayer shaped the day, and Ramadan the year. Sunnis and Shia, mystics and rationalists argued in the open, sometimes with fists. Christians beat a board to call to Mass, and Muslims came to their monastery feasts. Animals were sacrificed at the great feast; no faith in the city allowed killing people.",
+     "es": "Cinco llamados al rezo marcaban el día, y el Ramadán, el año. Suníes y chiíes, místicos y racionalistas discutían en público, a veces a golpes. Los cristianos llamaban a misa golpeando una tabla, y los musulmanes iban a sus fiestas en los monasterios. En la gran fiesta se sacrificaban animales. Ninguna religión de la ciudad permitía sacrificar personas."
+    },
+    "order": {
+     "en": "The caliph ruled in God's name through viziers, later at the mercy of generals. Judges handled marriage, debts and inheritance by religious law; the police chief dealt with crime as he saw fit, with whip, prison or worse. For a killing, the family could ask for the killer's life or blood money, but only through the authorities.",
+     "es": "El califa gobernaba en nombre de Dios, por medio de visires y, más tarde, a merced de los generales. Los jueces veían matrimonios, deudas y herencias según la ley religiosa; el jefe de policía trataba los delitos a su criterio, con látigo, cárcel o algo peor. Por una muerte, la familia podía pedir la vida del culpable o un pago, pero solo ante la autoridad."
+    }
+   },
+   "surprise": [
+    {
+     "en": "Almost every caliph's mother had been an enslaved woman: a child the master accepted was as free and as noble as any other.",
+     "es": "La madre de casi todos los califas había sido esclava: el hijo que el amo reconocía era tan libre y tan noble como cualquier otro."
+    },
+    {
+     "en": "There was a market of booksellers and paper shops. The writer al-Jahiz, it is said, used to rent the shops to read in them at night.",
+     "es": "Había un mercado de libreros y papeleros. Del escritor al-Yahiz se cuenta que alquilaba las tiendas para leer en ellas de noche."
+    },
+    {
+     "en": "Around 900 a Baghdad writer called his book \"The Superiority of Dogs over Many of Those Who Wear Clothes\".",
+     "es": "Hacia el año 900, un escritor de Bagdad tituló su libro «La superioridad de los perros sobre muchos de los que llevan ropa»."
+    },
+    {
+     "en": "There were books on how a refined person should dress, smell, eat and speak, and enslaved singers followed them as well as princes.",
+     "es": "Había libros sobre cómo debía vestir, oler, comer y hablar una persona refinada, y los seguían tanto los príncipes como las cantantes esclavas."
+    }
+   ],
+   "sources": [
+    "Hugh Kennedy, When Baghdad Ruled the Muslim World (2004)",
+    "Nadia Maria El Cheikh, Women, Islam, and Abbasid Identity (2015)",
+    "Matthew S. Gordon and Kathryn A. Hain (eds), Concubines and Courtesans: Women and Slavery in Islamic History (2017)",
+    "Muhammad Manazir Ahsan, Social Life under the Abbasids (1979)",
+    "Everett K. Rowson, 'Gender Irregularity as Entertainment: Institutionalized Transvestism at the Caliphal Court in Medieval Baghdad' (2003)",
+    "Alexandre Popovic, The Revolt of African Slaves in Iraq in the 3rd/9th Century (1999)"
+   ]
+  }
+ ]
+}
