@@ -1069,6 +1069,18 @@ A backup made as Atlas Globe still opens.
     - Four tours: **Under the city**, from the drains of Mohenjo-daro to Tokyo's flood hall; **A roof over our heads**,
       from huts of mammoth bone to Villa El Salvador in Lima; **An ordinary day**, from a pea at the window to a hammock;
       and **Saying goodbye**, nine farewells from a cave in Kenya to a jazz band in New Orleans.
+    - On the map (v0.94.0), from the buttons at the top of the list or the Filters panel:
+      - **Homes of the world:** 301 kinds of home in 169 countries, from gers, igloos and mud towers to council flats,
+        suburbs, shacks and refugee shelters, coloured by what their walls are made of. A card says whose home it is,
+        what the walls, roof and floor are made of, who builds it and how long it lasts, how people live in it, which
+        problem it solves (cold, heat, floods, wind, earthquakes, a life on the move...) and how it is today, and lights
+        up the countries where it is built. Options pick a material, a problem, or the homes lived in today or in the
+        past; at a past date the map has the homes there were by then. 74 of them open their step in a story, and back.
+      - **Water, toilets and cooking by country:** safe and basic drinking water, safe and basic toilets, people with no
+        toilet at all, and clean cooking (WHO, UNICEF and the World Bank, 2019 or later), each with what it means.
+      - Two quizzes (Where is this home from? and What was this home built for?) and a Pin it pack of 279 homes.
+      - The homes are in `scripts/data/homes/` (one file per part of the world; its README has the format), the figures
+        in `scripts/data/attributes/services_wb.json`.
     - The stories are in `scripts/data/living/`.
   - Peoples and civilizations: 18 stories and 936 items. The human story from Toumaï, 7 million years ago, to
     Homo erectus, the Neanderthals and Denisovans, Out of Africa, the peopling of the Americas and the
@@ -1322,8 +1334,9 @@ A backup made as Atlas Globe still opens.
   same for everyone (the panel's Today list), a best score and badges. The map, its labels and filters come back as
   they were when a game ends.
   - **Pin it:** drop a pin where a place is, five rounds. A pin on the spot scores 5,000; 1,500 km off scores about
-    1,840. Seven packs of places from the app's own data: capitals, World Heritage sites, great structures, battles,
-    dishes, inventions and museums, or all of them mixed. Hard mode hides every name, even the seas'.
+    1,840. Sixteen packs, most of them places from the app's own data (capitals, World Heritage sites, great structures,
+    battles, dishes, inventions, museums, masterpieces, animals, trees, sports grounds, breeds and homes of the world),
+    or all of them mixed. Hard mode hides every name, even the seas'.
   - **Higher or lower:** which of two countries has more people, more forest, more coastline…? Twenty facts, the
     answer shown on the map as that fact's filter. The run goes on until the first wrong answer.
   - **Grand tour:** visit six cities in the shortest way you can find. By air (the shortest flight), by land (the
