@@ -596,6 +596,7 @@ export class City3DView {
     if (this.def.bare) {
       this.loop(); void this.fields();
       await Promise.all([this.loadWalkMap(), town?.inside ? this.loadInside(this.def.file, town.inside) : null, town?.plants ? this.grow() : null, ...this.maps]);
+      this.offerTours();
       if (!this.closed) this.readyAhead();
       return;
     }

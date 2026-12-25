@@ -8,8 +8,9 @@ import { MeshStandardNodeMaterial } from 'three/webgpu';
 import { Day, playerAt, type Do, type Game, type Load, type Soul, type Stay } from './day';
 import type { Folk, Who } from './folk';
 import type { Clip } from './gait';
-import { NOTICE, STALL } from './lives';
+import { NOTICE, POMPEII_LIVES, STALL } from './lives';
 import { lightUp } from './materials';
+import { SHAPES, onShoulder } from './tools';
 import { THEN, PEOPLE, type City3DView } from './viewer';
 import { Lane, feet, rng, turnTo } from './walkers';
 import { wearLife, wearThen } from './wear';
@@ -19,9 +20,9 @@ import { wearLife, wearThen } from './wear';
 const BODIES = { full: 300, light: 230 }, KEEPER = 45;
 const SHOWN: Record<Do, 'counter' | 'look' | 'stand' | 'talk' | 'listen' | 'nuts' | 'tread' | 'sweep'> = { in: 'stand', counter: 'counter', look: 'look', stand: 'stand', talk: 'talk', listen: 'listen', nuts: 'nuts', ball: 'stand', tag: 'stand', tread: 'tread', sweep: 'sweep' };
 /** How they walk with something to carry. */
-const LADEN: Record<Load, Clip> = { jug: 'carry', bread: 'hold', cloth: 'hold' };
+const LADEN: Record<Load, Clip> = { jug: 'carry', bread: 'hold', cloth: 'hold', sack: 'carry', amphora: 'carry' };
 /** And how they stand with it, while a cart passes. */
-const HALT: Record<Load, Clip> = { jug: 'bear', bread: 'clasp', cloth: 'clasp' };
+const HALT: Record<Load, Clip> = { jug: 'bear', bread: 'clasp', cloth: 'clasp', sack: 'bear', amphora: 'bear' };
 /** How far apart two people walk who go side by side or pass each other (m). */
 const ROOM = 0.68;
 /** The ball game: how long each has the ball (s), and how much of that it flies. */
@@ -288,8 +289,8 @@ export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) =
   };
 }
 
-/** What people carry: water jugs on the shoulder, set down on the fountain's rim while they fill; round loaves; folded
- * cloth. And the stall one of the fullers treads in: a tub between two low walls. */
+/** What people carry: water jugs on the shoulder, set down on the fountain's rim while they fill; sacks and jars from the
+ * river, on the shoulder too; round loaves; folded cloth. And the stall one of the fullers treads in: a tub between two low walls. */
 class Things {
   private readonly of: Record<Load | 'broom', THREE.InstancedMesh>;
   /** Where on the fountain's rim someone sets their jug down, by their place at it. */
@@ -300,7 +301,7 @@ class Things {
   private readonly other = new THREE.Vector3();
   constructor(private readonly view: City3DView, private readonly folk: Folk) {
     const town = view.townLight!, thing = (g: THREE.BufferGeometry, colour: number, n: number, rough = 0.85, map: THREE.Texture | null = null) => {
-      const m = new MeshStandardNodeMaterial({ color: colour, roughness: rough, side: THREE.DoubleSide, map });
+      const m = new MeshStandardNodeMaterial({ color: colour, roughness: rough, side: THREE.DoubleSide, map, vertexColors: !!g.getAttribute('color') });
       lightUp(m, town.groundSky('then'), town.bounced('then', false));
       const o = new THREE.InstancedMesh(g, m, n);
       o.frustumCulled = false; o.castShadow = o.receiveShadow = true; o.count = 0; o.visible = false;
@@ -313,9 +314,12 @@ class Things {
     const jug = merged([lathe([[0.001, 0], [0.055, 0], [0.1, 0.07], [0.125, 0.15], [0.11, 0.22], [0.06, 0.28], [0.045, 0.31], [0.058, 0.36], [0.062, 0.37], [0.05, 0.365], [0.036, 0.31]], 18), new THREE.TorusGeometry(0.062, 0.011, 6, 12, Math.PI * 1.05).rotateZ(-Math.PI / 2).translate(0.075, 0.27, 0)]);
     this.of = { jug: thing(jug, 0xa8653f, 40), bread: thing(lathe([[0.001, 0], [0.09, 0], [0.105, 0.025], [0.1, 0.052], [0.085, 0.06], [0.06, 0.075], [0.001, 0.082]], 16), 0x8d5a2c, 24), cloth: thing(folded(), 0xe9e4d4, 6, 0.95),
       // A stick with a bundle of twigs, 1.3 m long, standing on its end.
-      broom: thing(merged([new THREE.CylinderGeometry(0.012, 0.012, 1.1, 6).translate(0, 0.75, 0), new THREE.CylinderGeometry(0.02, 0.085, 0.34, 9).translate(0, 0.17, 0)]), 0x8a6b41, 4) };
+      broom: thing(merged([new THREE.CylinderGeometry(0.012, 0.012, 1.1, 6).translate(0, 0.75, 0), new THREE.CylinderGeometry(0.02, 0.085, 0.34, 9).translate(0, 0.17, 0)]), 0x8a6b41, 4),
+      sack: thing(SHAPES.sack(), 0xffffff, 6), amphora: thing(SHAPES.amphora(), 0xffffff, 6) };
+    // (Both are Pompeii's own.)
+    if (view.def.lives !== POMPEII_LIVES) return;
     this.stall(view, thing);
-    if (view.def.lives?.length) this.notice(thing);
+    this.notice(thing);
   }
   /** The candidate's notice, over one of the made-up ones: red letters on fresh whitewash, tall and narrow as the painters'
    * brushes made them. */
@@ -342,7 +346,6 @@ class Things {
     o.layers.set(THEN);
   }
   private stall(view: City3DView, thing: (g: THREE.BufferGeometry, colour: number, n: number, rough?: number) => THREE.InstancedMesh) {
-    if (!view.def.lives?.length) return;
     const [x, y] = STALL.at, walls = merged([-1, 1].map((s) => new THREE.BoxGeometry(0.16, 0.86, 0.9).translate(s * 0.5, 0.43, 0))), tub = new THREE.LatheGeometry([[0.29, 0.02], [0.36, 0.02], [0.41, 0.3], [0.44, 0.32], [0.43, 0.34], [0.38, 0.33], [0.33, 0.1]].map(([r, h]) => new THREE.Vector2(r, h)), 24);
     const water = new THREE.CircleGeometry(0.37, 20).rotateX(-Math.PI / 2).translate(0, 0.2, 0), at = new THREE.Matrix4().makeRotationY(Math.atan2(Math.cos(STALL.face), -Math.sin(STALL.face))).setPosition(x, view.plan!.floor, -y);
     for (const [g, c, r] of [[walls, 0xb9ad98, 0.95], [tub, 0x9b5f42, 0.8], [water, 0xbdb8a6, 0.35]] as const) { const o = thing(g, c, 1, r); o.setMatrixAt(0, at); o.count = 1; o.visible = true; }
@@ -353,6 +356,7 @@ class Things {
   put(w: Who, load: Load, at: Stay | null, from: Stay | null) {
     const o = this.of[load], jug = load === 'jug';
     if (o.count >= o.instanceMatrix.count || (at && !(at.rim && jug))) return;
+    if (load === 'sack' || load === 'amphora') { o.setMatrixAt(o.count++, onShoulder(this.folk, w, load, this.m)); return; }
     const { a, other, turn, m } = this, size = jug ? 0.25 + 0.75 * ((this.folk.shoulders[w.kind][1] * w.scale) / 1.341) : 1;
     // How far it is on its way: 1 in their hands, 0 on the rim.
     const f = w.fade * w.fade * (3 - 2 * w.fade), held = at ? f : jug && from?.rim ? 1 - f : 1, rim = at ?? from;

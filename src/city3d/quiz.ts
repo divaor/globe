@@ -3,7 +3,7 @@
 // each has a place there to go and see. What is still debated is asked about as such (the harbour, the month of the eruption).
 import { L } from '../app/i18n';
 
-export interface PompeiiQuestion {
+export interface TownQuestion {
   id: string; icon: string;
   q: string; right: string; wrong: [string, string, string];
   /** Why, in a sentence or two, once answered. */
@@ -12,7 +12,7 @@ export interface PompeiiQuestion {
   see: string;
 }
 
-export const pompeiiQuestions = (): PompeiiQuestion[] => [
+export const pompeiiQuestions = (): TownQuestion[] => [
   { id: 'stones', icon: '🦶', see: 'town/street', q: L('What were the big stones across Pompeii’s streets for?', '¿Para qué servían las piedras grandes que cruzan las calles de Pompeya?'),
     right: L('To cross with dry feet', 'Para cruzar sin mojarse los pies'), wrong: [L('To slow the carts down', 'Para frenar los carros'), L('To tie up animals', 'Para atar a los animales'), L('To mark the shops', 'Para señalar las tiendas')],
     note: L('Rain and water from the fountains ran off down the streets. The gaps let the wheels of the carts through.', 'La lluvia y el agua de las fuentes corrían por las calles. Los huecos dejaban pasar las ruedas de los carros.') },
