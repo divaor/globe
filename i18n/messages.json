@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 9594,
+ "count": 9597,
  "messages": [
   {
    "en": " (below sea level)",
@@ -18222,12 +18222,8 @@
   },
   {
    "en": "Food and drink",
-   "es": "Comida y bebida",
-   "esAlso": [
-    "Alimentos y bebidas"
-   ],
+   "es": "Alimentos y bebidas",
    "where": [
-    "src/city3d/ostia-quiz.ts:36",
     "src/companies/companies.ts:25"
    ]
   },
@@ -29209,13 +29205,16 @@
   },
   {
    "en": "Marble",
-   "es": "De mármol",
-   "esAlso": [
-    "Mármol"
-   ],
+   "es": "Mármol",
    "where": [
-    "src/city3d/ostia-quiz.ts:63",
     "src/geology/data.ts:232"
+   ]
+  },
+  {
+   "en": "Marble, cut very thin",
+   "es": "De mármol cortado muy fino",
+   "where": [
+    "src/city3d/ostia-quiz.ts:63"
    ]
   },
   {
@@ -39241,11 +39240,7 @@
   {
    "en": "Relief",
    "es": "Relieve",
-   "esAlso": [
-    "El relevo"
-   ],
    "where": [
-    "src/city3d/ostia-life-texts.ts:68",
     "src/space/space.ts:112",
     "src/ui/terrain3d.ts:124"
    ]
@@ -47219,9 +47214,6 @@
   {
    "en": "The Forum Baths",
    "es": "Las termas del Foro",
-   "esAlso": [
-    "Las termas del foro"
-   ],
    "where": [
     "src/city3d/life-texts.ts:34",
     "src/city3d/ostia-life-texts.ts:17"
@@ -51309,6 +51301,13 @@
    "es": "La parada siguiente",
    "where": [
     "src/city3d/follow.ts:55"
+   ]
+  },
+  {
+   "en": "The next watch takes over",
+   "es": "Llega el relevo",
+   "where": [
+    "src/city3d/ostia-life-texts.ts:68"
    ]
   },
   {
@@ -58033,6 +58032,13 @@
    "es": "Qué había entonces",
    "where": [
     "src/deeptime/deeptime.ts:1094"
+   ]
+  },
+  {
+   "en": "What there was to eat and drink",
+   "es": "Lo que había para comer y beber",
+   "where": [
+    "src/city3d/ostia-quiz.ts:36"
    ]
   },
   {
