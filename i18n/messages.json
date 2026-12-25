@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 9331,
+ "count": 9338,
  "messages": [
   {
    "en": " (below sea level)",
@@ -4190,6 +4190,13 @@
    ]
   },
   {
+   "en": "Against the law for almost everyone",
+   "es": "Prohibido para casi todos",
+   "where": [
+    "src/customs/subjects.ts:99"
+   ]
+  },
+  {
    "en": "Against the law, but common",
    "es": "Prohibido por ley, pero común",
    "where": [
@@ -4812,6 +4819,20 @@
    ]
   },
   {
+   "en": "Allowed with a permit, and some people have one",
+   "es": "Permitido con licencia, y algunas personas tienen arma",
+   "where": [
+    "src/customs/subjects.ts:99"
+   ]
+  },
+  {
+   "en": "Allowed, and many people have one",
+   "es": "Permitido, y mucha gente tiene arma",
+   "where": [
+    "src/customs/subjects.ts:99"
+   ]
+  },
+  {
    "en": "Almost 4,000 years ago, Semitic-speaking workers in Egypt took a few Egyptian pictures and used each for the first sound of its name. Their ox head, ʾalp, is the ancestor of our A.",
    "es": "Hace casi 4000 años, trabajadores de lengua semítica en Egipto tomaron unos pocos dibujos egipcios y usaron cada uno por el primer sonido de su nombre. Su cabeza de buey, ʾalp, es la antepasada de nuestra A.",
    "where": [
@@ -5115,6 +5136,13 @@
    "es": "Un adulto que fuma cannabis en su casa, no como medicina.",
    "where": [
     "src/customs/subjects.ts:95"
+   ]
+  },
+  {
+   "en": "An adult who is not in the police or the army owning a gun, to hunt, for sport or for protection.",
+   "es": "Un adulto que no es policía ni militar y tiene un arma de fuego, para cazar, por deporte o para protegerse.",
+   "where": [
+    "src/customs/subjects.ts:98"
    ]
   },
   {
@@ -21936,7 +21964,7 @@
    "en": "I am left-handed",
    "es": "Soy zurdo o zurda",
    "where": [
-    "src/customs/mine.ts:46"
+    "src/customs/mine.ts:47"
    ]
   },
   {
@@ -21957,7 +21985,7 @@
    "en": "I have a dog",
    "es": "Tengo perro",
    "where": [
-    "src/customs/mine.ts:45"
+    "src/customs/mine.ts:46"
    ]
   },
   {
@@ -21972,6 +22000,13 @@
    "es": "Vivo en pareja, sin matrimonio",
    "where": [
     "src/customs/mine.ts:41"
+   ]
+  },
+  {
+   "en": "I own a gun",
+   "es": "Tengo un arma de fuego",
+   "where": [
+    "src/customs/mine.ts:45"
    ]
   },
   {
@@ -34349,6 +34384,13 @@
    ]
   },
   {
+   "en": "Only with a permit, and few people have one",
+   "es": "Solo con licencia, y pocas personas tienen arma",
+   "where": [
+    "src/customs/subjects.ts:99"
+   ]
+  },
+  {
    "en": "Opacity",
    "es": "Opacidad",
    "where": [
@@ -34959,6 +35001,13 @@
    "es": "Propiedad",
    "where": [
     "src/companies/companies.ts:116"
+   ]
+  },
+  {
+   "en": "Owning a gun",
+   "es": "Tener un arma de fuego",
+   "where": [
+    "src/customs/subjects.ts:97"
    ]
   },
   {

@@ -1,7 +1,7 @@
 # Customs of the world
 
 What is usual, accepted, frowned upon or against the law in each country today: the **Customs of the world** filter, the
-Customs part of a country's card and the Customs tab of the travel guide (v0.95.0). `subjects.json` lists the 33 subjects
+Customs part of a country's card and the Customs tab of the travel guide (v0.95.0). `subjects.json` lists the 34 subjects
 and what each level means. `places/*.json` holds the everyday customs and what a visitor should know, one file per part of
 the world. `laws/*.json` holds the subjects where the law matters, one file per group of subjects, for every country.
 `build-customs.mjs` checks them and writes `public/data/customs/`.
@@ -75,6 +75,13 @@ Every country of the list has every subject, or is left out when there is no goo
 note is needed for every `x`, `xa`, `xu` and `~`, for every law that changed since 2020 (with the year), and wherever the
 level alone would mislead; elsewhere it is optional. The level is how people see it, the law comes on top: polygamy that is
 legal but rare and disliked is `f`; legal and seen as normal, `u`.
+
+**Owning a gun** (`arms.json`, v0.99.0) goes by how many there are where the law allows them, by the Small Arms Survey's
+estimate of 2017 (guns for every 100 people, legal and illegal): `u` from 22, `a` from 7, `f` below that; `x` where almost
+nobody may own one. Set by hand where the figure says something else than the law or the custom: Kosovo and Venezuela (most
+are illegal), Israel (many licences since 2023), Hong Kong and East Timor. It counts guns, not owners: some people have
+several. Where a country's note gives only the estimate, its law was not looked up: that a permit is needed is what is usual
+nearly everywhere. In What's normal to me it counts as normal to you only where it is `u` (`ONLY_USUAL` in compare.ts).
 
 ## Writing
 

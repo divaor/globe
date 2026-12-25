@@ -4,7 +4,7 @@ import type { Level, Subject } from './subjects';
 
 export const PAST_THEME: { id: string; icon: string; name: I18nText } = { id: 'past', icon: '⏳', name: { en: 'What the past allowed', es: 'Lo que el pasado permitía' } };
 /** Today's subjects nobody could tell of in the past. */
-export const NOT_THEN = ['cannabis', 'paper', 'tip'];
+export const NOT_THEN = ['cannabis', 'gun', 'paper', 'tip'];
 /** What only the past knew as usual somewhere. `home`: how today sees it. */
 export const PAST_SUBJECTS: (Subject & { home: Level })[] = [
   { id: 'slavery', theme: 'past', icon: '⛓️', home: 'x', name: { en: 'Owning people', es: 'Tener esclavos' },

@@ -42,6 +42,7 @@ export const ABOUT: { id: string; icon: string; name: I18nText; on: string[] }[]
   { id: 'faith', icon: '💭', name: { en: 'I have no religion', es: 'No tengo religión' }, on: ['faith'] },
   { id: 'alcohol', icon: '🍺', name: { en: 'I drink alcohol', es: 'Bebo alcohol' }, on: ['alcohol'] },
   { id: 'cannabis', icon: '🌿', name: { en: 'I smoke cannabis', es: 'Fumo cannabis' }, on: ['cannabis'] },
+  { id: 'gun', icon: '🎯', name: { en: 'I own a gun', es: 'Tengo un arma de fuego' }, on: ['gun'] },
   { id: 'dog', icon: '🐕', name: { en: 'I have a dog', es: 'Tengo perro' }, on: ['dog'] },
   { id: 'left', icon: '🤚', name: { en: 'I am left-handed', es: 'Soy zurdo o zurda' }, on: ['left'] },
 ];

@@ -18,6 +18,9 @@ const N: Record<Level, number> = { u: 3, a: 2, f: 1, x: 0 };
 /** What people do, whatever the law says: "xu" is usual, "xa" accepted. */
 export const lived = (a: Answer): Level => (typeof a !== 'string' ? 'u' : a[0] === 'x' && (a[1] === 'u' || a[1] === 'a') ? a[1] : (a[0] as Level));
 const ok = (l: Level) => l === 'u' || l === 'a';
+/** Subjects that are normal to someone only where many people do it: that the law allows a few to own a gun does not make
+ *  it normal to the rest, nor a risk to them where it is forbidden. */
+const ONLY_USUAL = new Set(['gun']);
 const forbidden = (a: Answer) => typeof a === 'string' && a[0] === 'x';
 /** An answer without the mark that it varies inside the country. */
 export const plain = (a: Answer): Answer => (typeof a === 'string' ? a.replace('~', '') : a);
@@ -34,12 +37,13 @@ export function compareOne(s: Subject, mine: Answer, there: Answer): Row {
     const a = [mine].flat(), b = [there].flat(), same = a[0] === b[0];
     return { s, mine, there, kind: same ? 'same' : 'way', soft: false, gap: same ? 0 : b.includes(a[0]) ? 1 : 2 };
   }
-  const m = lived(mine), t = lived(there), law = forbidden(there) && ok(m) && !(forbidden(mine) && ok(t)), gap = Math.abs(N[m] - (law ? N.x : N[t]));
-  const kind: Kind = law ? 'law' : ok(m) === ok(t) ? 'same' : ok(m) ? 'stop' : 'meet';
+  const only = ONLY_USUAL.has(s.id), normal = (l: Level) => (only ? l === 'u' : ok(l));
+  const m = lived(mine), t = lived(there), law = forbidden(there) && normal(m) && !(forbidden(mine) && ok(t)), gap = Math.abs(N[m] - (law ? N.x : N[t]));
+  const kind: Kind = law ? 'law' : normal(m) === normal(t) || (only && normal(m) && ok(t)) ? 'same' : normal(m) ? 'stop' : 'meet';
   return { s, mine, there, kind, soft: law && ok(t), gap };
 }
 
-/** Every subject both have an answer for. `subjects`: today's 33, or those of the past too. */
+/** Every subject both have an answer for. `subjects`: today's 34, or those of the past too. */
 export function compare(mine: Mine, there: Record<string, Answer>, subjects: Subject[] = SUBJECTS): Comparison {
   const rows = subjects.filter((s) => mine[s.id] != null && there[s.id] != null).map((s) => compareOne(s, mine[s.id], there[s.id]));
   const of = (k: Kind) => rows.filter((r) => r.kind === k).sort((a, b) => Number(a.soft) - Number(b.soft) || b.gap - a.gap);

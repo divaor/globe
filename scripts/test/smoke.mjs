@@ -12043,7 +12043,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await es.ctx.close();
 }
 
-// 100. Customs of the world (v0.95.0), on a phone. Explore → Customs of the world: the 33 subjects by theme; one of them on
+// 100. Customs of the world (v0.95.0), on a phone. Explore → Customs of the world: the 34 subjects by theme; one of them on
 // the map, coloured by what is usual, accepted, frowned upon or against the law, striped where the law is not kept; a
 // tap on a country says what people do there and its card leads to the country's page: what to know with the laws first,
 // every subject with its level, its sources. The travel guide's Customs tab has the same page; the search finds a subject
@@ -12059,7 +12059,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await page.tap('[data-dock="explore"]'); await wait(250); await page.tap('.menu [data-menu="customs"]');
   await page.waitForSelector('.customs [data-subject]', { timeout: 15000 }).catch(() => {});
   const p0 = await F(() => ({ themes: document.querySelectorAll('.customs .customs-theme').length, rows: document.querySelectorAll('.customs [data-subject]').length, countries: document.querySelectorAll('.customs [data-customs="pick"] option').length - 1 }));
-  check(p0.themes === 6 && p0.rows === 33 && p0.countries === Object.keys(J.data).length && p0.countries >= 195, `Customs of the world: ${p0.rows} subjects in ${p0.themes} themes, ${p0.countries} countries`);
+  check(p0.themes === 6 && p0.rows === 34 && p0.countries === Object.keys(J.data).length && p0.countries >= 195, `Customs of the world: ${p0.rows} subjects in ${p0.themes} themes, ${p0.countries} countries`);
   await F(() => document.querySelector('.customs [data-subject="shoes"]')?.click());
   await page.waitForFunction(() => window.atlas.app.instance('customs')?.ready, null, { timeout: 30000 }).catch(() => {});
   await wait(1200);
@@ -12094,7 +12094,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   // Every subject has a legend and an answer for most countries (fewer for the four with few good sources).
   const LEAST = { paper: 105, hat: 145, beach: 150, cousin: 120 }, plenty = ([id, n, k, ok]) => n >= 2 && k >= (LEAST[id] ?? 180) && ok;
   const each = await F(() => { const l = window.atlas.app.instance('customs'), def = l.def, o = def.options[0], was = l.options.subject, out = []; for (const c of o.choices) { l.options.subject = c.value; const lg = def.legend(l); out.push([c.value, lg.items.length, lg.items.reduce((n, i) => n + (i.ids?.length ?? 0), 0), lg.items.every((i) => i.label && i.color)]); } l.options.subject = was; return out; });
-  check(each.length === 33 && each.every(plenty), `all 33 have a map: from ${Math.min(...each.map((x) => x[2]))} to ${Math.max(...each.map((x) => x[2]))} countries${each.filter((x) => !plenty(x)).map((x) => ` ${x}`).join('')}`);
+  check(each.length === 34 && each.every(plenty), `all 34 have a map: from ${Math.min(...each.map((x) => x[2]))} to ${Math.max(...each.map((x) => x[2]))} countries${each.filter((x) => !plenty(x)).map((x) => ` ${x}`).join('')}`);
 
   // The travel guide's tab.
   await F(() => window.atlas.guide.openCity('tokyo', 'customs').catch(() => {}));
@@ -12137,7 +12137,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await page.selectOption('.customs-me [data-customs="home"]', 'MEX'); await wait(300);
   const m0 = await F(() => ({ info: window.atlas.customs.info, saved: JSON.parse(localStorage.getItem('atlas-globe:customs-me') ?? '{}'), own: document.querySelectorAll('.customs-me [data-own]').length, about: document.querySelectorAll('.customs-me [data-about]').length,
     most: [...document.querySelectorAll('[data-near="most"] [data-iso]')].map((b) => b.dataset.iso), least: [...document.querySelectorAll('[data-near="least"] [data-iso]')].map((b) => b.dataset.iso) }));
-  check(m0.info.me && m0.info.home === 'MEX' && m0.saved.home === 'MEX' && m0.own >= 26 && m0.about === 9 && m0.most.length === 8 && m0.least.length === 8 && !m0.most.some((c) => m0.least.includes(c)),
+  check(m0.info.me && m0.info.home === 'MEX' && m0.saved.home === 'MEX' && m0.own >= 26 && m0.about === 10 && m0.most.length === 8 && m0.least.length === 8 && !m0.most.some((c) => m0.least.includes(c)),
     `What's normal to me, from Mexico: ${m0.own} answers; least surprising ${m0.most.slice(0, 4).join(', ')}, most ${m0.least.slice(0, 4).join(', ')}`);
 
   // Japan's page: the comparison, before every subject.
