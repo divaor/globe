@@ -78,10 +78,14 @@ legal but rare and disliked is `f`; legal and seen as normal, `u`.
 
 **Owning a gun** (`arms.json`, v0.99.0) goes by how many there are where the law allows them, by the Small Arms Survey's
 estimate of 2017 (guns for every 100 people, legal and illegal): `u` from 22, `a` from 7, `f` below that; `x` where almost
-nobody may own one. Set by hand where the figure says something else than the law or the custom: Kosovo and Venezuela (most
-are illegal), Israel (many licences since 2023), Hong Kong and East Timor. It counts guns, not owners: some people have
-several. Where a country's note gives only the estimate, its law was not looked up: that a permit is needed is what is usual
-nearly everywhere. In What's normal to me it counts as normal to you only where it is `u` (`ONLY_USUAL` in compare.ts).
+nobody may own one, or no licences have been given for years. One rule for every country, so a country with few licences and
+many illegal guns stays where its number puts it, and its note says "most of them not registered" where the survey counts
+under a third as registered. Set by hand where the figure says something else than the law or the custom: Kosovo and
+Venezuela (most are illegal), Israel (many licences since 2023), Hong Kong and East Timor, and Mongolia (the estimate is a
+rough guess, and the register of 2026 has far fewer). It counts guns, not owners: some people have several. "Roughly" in a
+note means that the survey guessed from similar countries. The laws of 55 countries were looked up for v0.99.0 and those of
+the other 144 for v0.99.1, each with its sources; where a law was read in an old text or in a news report, the source's name
+has the year. In What's normal to me it counts as normal to you only where it is `u` (`ONLY_USUAL` in compare.ts).
 
 ## Writing
 
