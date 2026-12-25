@@ -1,7 +1,8 @@
-// What is told on the guided tours of Pompeii (tour-stops.ts; Phase 5, docs/pompeii-3d-plan.md, where the sources are). Where
+// What is told on the guided tours of Pompeii (Ostia's is in ostia-tour-texts.ts) (tour-stops.ts; Phase 5, docs/pompeii-3d-plan.md, where the sources are). Where
 // scholars disagree it says so, and where the town shows something that nobody has found it says that too. The eruption is told
 // in words only, at the last stop of the first tour.
 import { L } from '../app/i18n';
+import { ostiaStopText } from './ostia-tour-texts';
 
 export interface StopText { title: string; text: string }
 
@@ -135,6 +136,6 @@ export function stopText(tour: string, stop: string): StopText {
       text: L('On the left is AD 79, on the right today. The beach lay some 600 metres from the Marina Gate. Ash from the eruption, and mud the rivers brought down after it, pushed the sea away: it is now almost two kilometres further west. Drag the line across to see the old lagoon under today’s fields.',
         'A la izquierda, el año 79; a la derecha, hoy. La playa estaba a unos 600 metros de la puerta Marina. La ceniza de la erupción, y el barro que después trajeron los ríos, alejaron el mar: hoy está casi dos kilómetros más al oeste. Arrastra la línea para ver la antigua laguna bajo los campos de hoy.'),
     };
-    default: return { title: '', text: '' };
+    default: return tour === 'port' ? ostiaStopText(stop) : { title: '', text: '' };
   }
 }

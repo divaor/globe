@@ -84,8 +84,8 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   const city3d = new Cities3D(app, shell);
   learn.cityTours = () => city3d.tours();
   city3d.toured = (name) => learn.toured(name);
-  city3d.quiz = () => learn.startPompeiiQuiz();
-  learn.seeCity = (place) => void city3d.open('pompeii', '', place);
+  city3d.quiz = (city) => learn.startTownQuiz(city);
+  learn.seeCity = (city, place) => void city3d.open(city, '', place);
   const space = new Space(app, shell, time);
   const orrery = new Orrery(app, shell, space);
   const sky = new Sky(app, shell, space);

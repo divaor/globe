@@ -16,7 +16,7 @@ async function load(name) {
   fs.writeFileSync(out, output[0].code);
   return import(`file://${out.replace(/\\/g, '/')}?${Date.now()}`);
 }
-const [{ Day }, { SunDay }, { WalkMap }, { Road, along, dogs, milling, MULES }, { ostiaScenes }] = await Promise.all(['day', 'sun', 'walkmap', 'beast-day', 'ostia-work'].map(load));
+const [{ Day }, { SunDay }, { WalkMap }, { Road, along, dogs, milling, MULES }, { ostiaScenes }, { OSTIA_LIVES }] = await Promise.all(['day', 'sun', 'walkmap', 'beast-day', 'ostia-work', 'ostia-lives'].map(load));
 const bin = (f) => { let b = fs.readFileSync(path.join(DIR, f)); if (b[0] === 0x1f) b = gunzipSync(b); return b.buffer.slice(b.byteOffset, b.byteOffset + b.byteLength); };
 let failed = 0;
 const check = (ok, msg) => { console.log(`${ok ? 'ok  ' : 'FAIL'} ${msg}`); if (!ok) failed++; };
@@ -27,7 +27,7 @@ const src = fs.readFileSync(path.join(ROOT, 'src/city3d/cities.ts'), 'utf8'), de
 const sq = lit('squares', '\\n  \\}\\]')[0], baths = lit('baths', '\\]'), roads = lit('roads', '\\}'), stands = lit('stands', '\\n  \\}'), full = +def.match(/\n  full: ([\d.]+)/)[1];
 const sun = new SunDay(41.754074, 12.288301, 200, 7, 5), water = C.places.filter((p) => p.kind === 'fountain' || p.kind === 'basin').map((p) => p.at);
 const plan = { streets: [...C.walks, ...sq.ways.map((line) => ({ w: 0.5, line }))], doors: [...C.doors, ...C.great], great: C.great, shops: C.shops, baths, fountains: water, gates: C.places.filter((p) => p.kind === 'gate').map((p) => p.at),
-  square: { from: sq.from, to: sq.to, half: sq.half, school: sq.school, clear: Object.values(stands).map((s) => s.at) }, rise: sun.rise, set: sun.set, full };
+  square: { from: sq.from, to: sq.to, half: sq.half, school: sq.school, clear: Object.values(stands).map((s) => s.at) }, lives: OSTIA_LIVES, rise: sun.rise, set: sun.set, full };
 const t0 = performance.now(), D = new Day(plan).make(), took = performance.now() - t0, { net } = D;
 
 // ---- The streets, and everyone's day.

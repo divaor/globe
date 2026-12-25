@@ -84,7 +84,7 @@ const ard = () => made([[bar([-0.82, 0.03, 0], [0.82, 0.03, 0], 0.04, 0.04, 9), 
 const vat = () => made([...[[0, 1.03, 2.62, 0.1], [0, -1.03, 2.62, 0.1], [1.26, 0, 0.1, 1.96], [-1.26, 0, 0.1, 1.96]].map(([x, z, w, d]): Part => [new THREE.BoxGeometry(w, 0.13, d).translate(x, 0.065, z), STONE]), [new THREE.BoxGeometry(2.44, 0.02, 1.98).translate(0, 0.045, 0), MUST],
   ...Array.from({ length: 260 }, (_, i): Part => [new THREE.IcosahedronGeometry(0.036, 0).translate((((i * 0.56984) % 1) - 0.5) * 2.36, 0.055 + 0.02 * ((i * 0.37) % 1), (((i * 0.754878) % 1) - 0.5) * 1.9), GRAPE])]);
 
-const SHAPES: Record<Thing, () => THREE.BufferGeometry> = {
+export const SHAPES: Record<Thing, () => THREE.BufferGeometry> = {
   // (Along y from the upper hand down to the blade, which points to z.)
   hoe: () => made([[bar([0, -0.18, 0], [0, 1.24, 0], 0.015, 0.018), PALE], [new THREE.BoxGeometry(0.15, 0.018, 0.2).rotateX(0.24).translate(0, 1.2, 0.11), IRON], [new THREE.CylinderGeometry(0.028, 0.028, 0.07, 8).translate(0, 1.22, 0), IRON]]),
   // (In the hand's own frame: the handle along z.)
@@ -101,6 +101,13 @@ const SHAPES: Record<Thing, () => THREE.BufferGeometry> = {
   plank: () => made([[new THREE.BoxGeometry(0.48, 0.05, 1).translate(0, -0.025, 0), PALE], ...[-0.4, -0.2, 0, 0.2, 0.4].map((z): Part => [new THREE.BoxGeometry(0.44, 0.025, 0.018).translate(0, 0.012, z), WOOD])]),
   oar: () => made([[bar([-0.62, 0, 0], [1.75, 0, 0], 0.02, 0.022), PALE], [new THREE.BoxGeometry(0.62, 0.02, 0.13).translate(1.98, 0, 0), PALE]]),
 };
+
+const tip = new THREE.Matrix4();
+/** Where something carried over the right shoulder is, the hand up to steady it. */
+export function onShoulder(folk: Folk, w: Who, burden: Burden, m: THREE.Matrix4): THREE.Matrix4 {
+  const s = Math.sin(w.yaw), co = Math.cos(w.yaw), [sx, sy, sz] = folk.shoulders[w.kind], bob = 0.012 * Math.cos(w.at * Math.PI * 4), upright = burden === 'grapes', up = upright ? 0.045 : burden === 'sack' ? 0.18 : 0.17, l = sx + (upright ? -0.05 : 0.02), f = sz + (upright ? 0 : 0.05);
+  return m.makeRotationY(w.yaw).multiply(tip.makeRotationX(burden === 'amphora' ? -0.22 : burden === 'sheaf' ? -0.12 : 0)).setPosition(w.x + (co * l + s * f) * w.scale, w.y + (sy + up + bob) * w.scale, w.z + (-s * l + co * f) * w.scale);
+}
 
 export class Tools {
   private readonly all = {} as Record<Thing, THREE.InstancedMesh>;
@@ -126,13 +133,7 @@ export class Tools {
   /** What somebody has on their shoulder, in their hands, beside them. */
   of(w: Who, h: Hand, laden: boolean, clip: string) {
     const { m, k, a, b, c, d } = this, s = Math.sin(w.yaw), co = Math.cos(w.yaw);
-    if (laden && h.burden) {
-      // Over the right shoulder, the hand up to steady it.
-      const [sx, sy, sz] = this.folk.shoulders[w.kind], bob = 0.012 * Math.cos(w.at * Math.PI * 4), upright = h.burden === 'grapes', up = upright ? 0.045 : h.burden === 'sack' ? 0.18 : 0.17, l = sx + (upright ? -0.05 : 0.02), f = sz + (upright ? 0 : 0.05);
-      m.makeRotationY(w.yaw).multiply(k.makeRotationX(h.burden === 'amphora' ? -0.22 : h.burden === 'sheaf' ? -0.12 : 0)).setPosition(w.x + (co * l + s * f) * w.scale, w.y + (sy + up + bob) * w.scale, w.z + (-s * l + co * f) * w.scale);
-      this.put(h.burden, m);
-      return;
-    }
+    if (laden && h.burden) { this.put(h.burden, onShoulder(this.folk, w, h.burden, m)); return; }
     if (h.basket) this.put('basket', m.makeRotationY(w.yaw).setPosition(w.x - co * 0.52 + s * 0.2, w.y, w.z + s * 0.52 + co * 0.2));
     if (!h.tool || w.lod > 1) return;
     if (h.tool === 'hoe') {
