@@ -2,7 +2,7 @@
 // doors and windows, and a ceiling: flat, a vault or a dome. Everything here goes into a file of its own (rooms-<mark>.bin), loaded
 // once the town is on the screen; its light is reckoned by rays (skylight.mjs, indoors). Used by build-plan.mjs, houses.mjs,
 // fill.mjs, places.mjs.
-import { beam, box, lathe, quad } from '../mesh.mjs';
+import { MILL, beam, box, lathe, quad } from '../mesh.mjs';
 import { hash, inRing, ringArea } from '../geom.mjs';
 import { shut } from './plots.mjs';
 
@@ -33,8 +33,8 @@ export function placer(ring, court = null) {
   };
 }
 
-/** I: the rooms' own meshes; B: the builder (houses.mjs) that draws into them. */
-export function roomer(I, B) {
+/** I: the rooms' own meshes; B: the builder (houses.mjs) that draws into them; life: where the shops are noted (life.mjs). */
+export function roomer(I, B, life = null) {
   const { side } = B, known = [];
   const at = (p, k) => hash(p[0], p[1], k), seedAt = (p, k = 5) => Math.floor(at(p, k) * 255), ccw = (r) => (ringArea(shut(r)) > 0 ? r : r.toReversed());
   /** What a tap on it says: kind `room-<kind>` of the cards; `o`: a corner, `f`, `l`: which way deep and wide. */
@@ -164,8 +164,9 @@ export function roomer(I, B) {
     steps([p[0] + d[0] * run * 2, p[1] + d[1] * run * 2], d, w, n - 2, run, 0.19, e, 'ashlar', LEVEL + 0.38, false); return LEVEL + n * 0.19;
   }
 
-  /** A shop behind an opening of a front F: s0 to s1 along it, its front wall's inner face `r` in, D deep. Its goods by a die. */
-  function shop(F, s0, s1, open, r, D, sure, { h = 3.3, seed = seedAt(F.P(s0), 71), host, trade } = {}) {
+  /** A shop behind an opening of a front F: s0 to s1 along it, its front wall's inner face `r` in, D deep. Its goods by a die.
+   * face: the front the opening itself is in, half a metre thick, where that is another one (behind a covered walk). */
+  function shop(F, s0, s1, open, r, D, sure, { h = 3.3, seed = seedAt(F.P(s0), 71), host, trade, face } = {}) {
     const Q = (s, y) => F.P(s, -r - y), ring = [Q(s0, D), Q(s1, D), Q(s1, 0), Q(s0, 0)], c = Q((s0 + s1) / 2, D / 2), die = (k) => at(c, k), W = s1 - s0, mid = (open[0] + open[1]) / 2;
     const paint = [225, 225, 160, 160, 100, 57][Math.floor(die(50) * 6)], w = { mat: 'plaster-in', e: [paint, 1, sure, 0] };
     chamber(ring, { h, wall: w, floor: { mat: 'floor', e: [seed, 2, sure, 0] }, ceil: { kind: 'flat', mat: 'wood', e: [seed, 2, sure, 0] }, doors: [{ p: F.P(mid, -r), w: open[1] - open[0], h1: open[2] }], cell: 2.4 });
@@ -180,6 +181,8 @@ export function roomer(I, B) {
       else for (let k = 0; k < Math.min(3, Math.floor(L / 0.7)); k++) { const p = Q(a - sg * (0.45 + k * 0.62), 0.42); put('basket', p, 0.92, on(62 + k)); lathe(I, 'produce', T, p, 1.1, [[0.21, 0], [0.13, 0.08], [0.001, 0.11]], 6, [on(66 + k), 2, GUESS, 0]); }
     }
     const back = D - 0.2, half = Math.min(W - 0.5, 2.6) / 2, m = (s0 + s1) / 2;
+    // Where its keeper stands: behind the counter, behind the table, or in the middle.
+    life?.shop(face ?? F, open, face ? 0.5 : r, kind, kind === 'bar' || kind === 'food' ? Q(m + sg * 0.55, 1.18) : kind === 'craft' && D > 2.6 ? Q(m + sg * W * 0.12, D * 0.45 + 0.66) : Q(m, D * 0.47));
     if (kind === 'oil') for (let i = 0; i < Math.min(5, Math.floor((W - 0.4) / 0.4)); i++) for (let j = 0; j < 2; j++) put('amphora', Q(s0 + 0.35 + i * 0.4 + j * 0.18, D - 0.3 - j * 0.36), LEVEL, on(70 + i));
     else {
       for (const y of kind === 'cloth' ? [0.55, 1.1, 1.65] : [1.05, 1.6]) shelf(Q(m, back), half * 2, 0.36, y, F.ang, on(63));
@@ -188,6 +191,21 @@ export function roomer(I, B) {
     if (kind === 'craft' && D > 2.6) { const p = Q(m + sg * W * 0.12, D * 0.45); block('wood', p, 1.7, 0.7, 0.74, 0.07, F.ang, on(64)); for (const [x, y] of [[-0.75, -0.25], [0.75, -0.25], [0.75, 0.25], [-0.75, 0.25]]) beam(I, 'wood', T, [...Q(m + sg * W * 0.12 + x, D * 0.45 + y), 0], [...Q(m + sg * W * 0.12 + x, D * 0.45 + y), 0.75], 0.07, 0.07, [on(65), 2, GUESS, 0]); put('basket', Q(wall - sg * 0.45, 0.6), LEVEL, on(67)); }
     if (kind === 'food' || kind === 'oil') for (let k = 0; k < 2; k++) put('sack', Q(far + sg * 0.5, D - 0.5 - k * 0.65), LEVEL, on(68 + k));
     return kind;
+  }
+  /** A bakery open to the street: its mills in a row from front to back, each turned by a donkey, and the oven at the end where
+   * there is room for one. The mills stood in the bakers' back rooms; here they can be seen from the street. */
+  function bakery(F, s0, s1, open, r, D, sure, { h = 3.6, host } = {}) {
+    const Q = (s, y) => F.P(s, -r - y), ring = [Q(s0, D), Q(s1, D), Q(s1, 0), Q(s0, 0)], m = (s0 + s1) / 2, seed = seedAt(F.P(m), 74), e = [seed, 2, sure, 0], mid = (open[0] + open[1]) / 2;
+    chamber(ring, { h, wall: { mat: 'plaster-in', e: [160, 1, sure, 0] }, floor: { mat: 'paving', e: [seed, 7, sure, 0] }, ceil: { kind: 'flat', mat: 'wood', e }, doors: [{ p: F.P(mid, -r), w: open[1] - open[0], h1: open[2] }], cell: 1.6 });
+    record('shop-mill', ring, host);
+    const hours = life?.shop(F, open, r, 'mill', Q(s0 + 0.5, 0.55)), oven = D > 7.6, n = Math.max(1, Math.floor((D - 1.1 - (oven ? 1.7 : 0)) / 3));
+    for (let k = 0; k < n; k++) { const p = Q(m, 2.7 + k * 3); I.at(...p); lathe(I, 'mill', T, p, LEVEL, MILL.lower, 14, [seedAt(p), 2, LIKE, 0]); life?.mill(p, [Math.round(100 * Math.max(0.5, hours[0] - 1.5)) / 100, 13.2]); }
+    if (oven) {
+      const c = Q(m, D - 0.62), O = side(Q(m - 1.15, D - 1.24), Q(m + 1.15, D - 1.24)), G = O.n[0] * F.n[0] + O.n[1] * F.n[1] > 0 ? O : side(O.b, O.a);
+      block('brick', c, 2.3, 1.22, 0, 1.75, F.ang, seed, sure, 110); upright(G, 'dark', G.L / 2 - 0.42, G.L / 2 + 0.42, 0.85, 1.35, [seed, 0, sure, 0], 0.012);
+    }
+    for (let k = 0; k < 3; k++) put('sack', Q(s1 - 0.35, 0.5 + k * 0.5), LEVEL, seedAt(Q(s1, k), 75)); put('basket', Q(s0 + 0.45, 1.25), LEVEL, seed);
+    return true;
   }
   /** An open door with steps that go up to the flats: 1.4 m wide, to a door above. */
   function stairway(F, c, r, D, sure, h) {
@@ -202,6 +220,6 @@ export function roomer(I, B) {
     chamber(r, { h, wall: { mat, e: [seed, 1, sure, mat === 'brick' ? 120 : 0] }, floor: { mat: floorMat, e: [seed, 2, sure, 0] }, open, kind, host });
   }
   const p2 = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]) < 0.02;
-  return { B, sheet, upright, level, round, inWall, inner, chamber, record, known, put, shelf, block, steps, climb, shop, stairway, passage, seedAt, side, I };
+  return { B, sheet, upright, level, round, inWall, inner, chamber, record, known, put, shelf, block, steps, climb, shop, bakery, stairway, passage, seedAt, side, I, life };
 }
 export { GUESS, LIKE };

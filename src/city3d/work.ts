@@ -38,7 +38,7 @@ export interface Team { at: Spot; /** along the furrows */ dir: Spot; /** half a
 /** Animals at grass: sheep, or oxen let out. */
 export interface Flock { at: Spot; dir: Spot; n: number; kind: 'ewe' | 'ox'; hours: Hours; seed: number; roam: number; /** a dog with them, here */ dog?: Spot }
 /** A boat with a man at the oars, round and round. */
-export interface Boat { round: Spot[]; speed: number; phase: number; hours: Hours; id: number }
+export interface Boat { round: Spot[]; speed: number; phase: number; hours: Hours; id: number; /** the water's height, if not the bay's of AD 79 */ y?: number }
 /** Things that only stand there: planks from ship to quay ([from, to] with their heights), a trough for treading. */
 export interface Prop { what: 'plank' | 'vat' | 'baskets'; a: Spot; b: Spot; ha: number; hb: number }
 /** Those who work together: near enough to each other to be shown or not as one. */

@@ -37,18 +37,18 @@ interface Body {
 /** The day's making, from the plan, the town and the city's own places. */
 export async function townsDay(view: City3DView): Promise<Day> {
   const plan = view.plan!, town = view.town, def = view.def, sq = def.squares?.[0];
-  const domus = (town?.houses ?? []).flatMap((h) => h.doors.map((d) => ({ at: [d[0], d[1], Math.atan2(h.f[1], h.f[0])] as [number, number, number], size: h.h ? h.r.length : 0 })));
+  const domus = (town?.houses ?? []).flatMap((h) => (h.doors ?? []).map((d) => ({ at: [d[0], d[1], Math.atan2(h.f[1], h.f[0])] as [number, number, number], size: h.h ? h.r.length : 0 })));
   const streets = town?.walks ?? plan.streets.flatMap((s) => s.lines.map((line) => ({ w: (s.c + s.f) / 2, line })));
   return new Day({
     streets: [...streets, ...(sq && town ? (sq.ways ?? []).map((line) => ({ w: 0.5, line })) : [])],
-    doors: [...(town?.doors ?? []), ...(plan.doors ?? []), ...domus.map((d) => d.at)],
-    great: domus.filter((d) => d.size).sort((a, b) => b.size - a.size).slice(0, 24).map((d) => d.at),
+    doors: [...(town?.doors ?? []), ...(plan.doors ?? []), ...domus.map((d) => d.at), ...(town?.great ?? [])],
+    great: town?.great ?? domus.filter((d) => d.size).sort((a, b) => b.size - a.size).slice(0, 24).map((d) => d.at),
     shops: [...(town?.shops ?? []), ...plan.shops],
     baths: town ? def.baths ?? [] : [],
-    fountains: (town?.places ?? []).filter((p) => p.kind === 'fountain').map((p) => p.at),
+    fountains: (town?.places ?? []).filter((p) => p.kind === 'fountain' || p.kind === 'basin').map((p) => p.at),
     gates: (town?.places ?? []).filter((p) => p.kind === 'gate').map((p) => p.at),
     square: sq && town ? { from: sq.from, to: sq.to, half: sq.half, school: sq.school, clear: Object.values(def.stands ?? {}).map((s) => s.at) } : null,
-    lives: town ? def.lives : undefined, rise: view.usual.rise, set: view.usual.set,
+    lives: town ? def.lives : undefined, rise: view.usual.rise, set: view.usual.set, full: def.full,
   }).makeSlowly(() => new Promise((r) => { setTimeout(r); }));
 }
 

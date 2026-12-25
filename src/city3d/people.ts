@@ -8,7 +8,7 @@ import { townOf79, townsDay } from './crowd';
 import { SPEED } from './day';
 import { Folk, type Look, type Who } from './folk';
 import type { Clip } from './gait';
-import { THEN, NOW, PEOPLE, closesAt, loadBin, type City3DView, type XY } from './viewer';
+import { THEN, NOW, PEOPLE, loadBin, type City3DView, type XY } from './viewer';
 import { Lane, feet, pick, rng, turnTo, weighted, type Feet, type Rand } from './walkers';
 import { PEOPLE_NOW, wearNow } from './wear';
 
@@ -69,6 +69,8 @@ function crossroads(view: City3DView) {
     for (const d of [side, -side]) { const ln = new Lane(offset(l, d), plan.floor); if (ln.len > 8) walks.push(ln); }
     if (s.cls === 'main') { const ln = new Lane(offset(l, 0), 0.02); if (ln.len > 8) middles.push(ln); }
   }
+  // (Of a town without that square, the middle of its main streets.)
+  if (!plan.streets.length) for (const s of view.town?.streets ?? []) if (s.cls === 'main') for (const l of s.lines) if (l.length > 1) { const ln = new Lane(offset(l, 0), 0.02); if (ln.len > 40) middles.push(ln); }
   const sum = walks.reduce((a, l) => a + l.len, 0);
   return { walks, middles, any: (r: Rand) => { let x = r() * sum; for (const l of walks) if ((x -= l.len) <= 0) return l; return walks[0]; } };
 }
@@ -175,7 +177,7 @@ function visitors(view: City3DView, folk: Folk, r: Rand): (dt: number) => void {
   let seen = view.hourSet, first = true;
   /** Those who are there at this hour: at once when the slider jumps, else coming and going one by one. */
   const open = (dt: number) => {
-    const full = fullness(view.hourNow, closesAt(view.info.date) - 17), now = first || view.hourSet !== seen;
+    const full = fullness(view.hourNow, view.closes - 17), now = first || view.hourSet !== seen;
     seen = view.hourSet; first = false;
     for (const w of all) {
       const o = w.who, there = w.from < full;

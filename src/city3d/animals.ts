@@ -44,16 +44,16 @@ export async function addAnimals(view: City3DView, folk: Folk, day: Day): Promis
   if (view.closed) return null;
   for (const o of beasts.objects) view.scene.add(o);
   const mills = [...(plan.mills ?? []), ...(town?.mills ?? [])], shops = [...plan.shops, ...(town?.shops ?? [])], streets = town ? town.streets.map((s) => ({ ...s, c: s.c ?? 2 })) : plan.streets;
-  const fountains = (town?.places ?? []).filter((p) => p.kind === 'fountain').map((p) => [p.at[0], -p.at[1]] as [number, number]);
+  const fountains = (town?.places ?? []).filter((p) => p.kind === 'fountain' || p.kind === 'basin').map((p) => [p.at[0], -p.at[1]] as [number, number]);
   let slowest = 0, t0 = performance.now();
   const road = await new Road({
-    streets, closed: roads?.closed ?? [], ends: roads?.ends ?? {}, quiet: roads?.quiet ?? [], gates: { country: roads?.country ?? [], harbour: roads?.harbour ?? [0, 0] },
+    streets, closed: roads?.closed ?? [], ends: roads?.ends ?? {}, quiet: roads?.quiet ?? [], apart: roads?.apart, gates: { country: roads?.country ?? [], harbour: roads?.harbour ?? [0, 0] },
     shops, bakeries: mills.map((m) => m.at), stones: [...(plan.stones ?? []), ...(town?.stones ?? [])], games: day.games.map((g) => g.p), fountains,
   }).makeSlowly(() => { slowest = Math.max(slowest, performance.now() - t0); return new Promise((r) => { setTimeout(() => { t0 = performance.now(); r(0); }); }); });
   if (view.closed) return null;
   const lying = (p: [number, number]) => !view.walkMap || !!view.walkMap.near('then', p, 0.12);
   // The great houses that one can walk into have a dog inside the door.
-  const guarded = (town?.houses ?? []).filter((h) => h.h && h.r.length > 5).flatMap((h) => h.doors.slice(0, 1).map((d) => ({ at: d, into: Math.atan2(h.f[1], h.f[0]) }))).slice(0, 14);
+  const guarded = (town?.houses ?? []).filter((h) => h.h && h.r.length > 5).flatMap((h) => (h.doors ?? []).slice(0, 1).map((d) => ({ at: d, into: Math.atan2(h.f[1], h.f[0]) }))).slice(0, 14);
   const kennel = dogs(day.net, guarded, (def.squares ?? []).map((s) => [s.from[0] + 8, -s.from[1] - 14] as [number, number]), lying);
   const boxes: Box[] = [], traffic: Traffic = {
     boxes,
