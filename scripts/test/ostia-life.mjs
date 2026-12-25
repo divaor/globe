@@ -16,7 +16,7 @@ async function load(name) {
   fs.writeFileSync(out, output[0].code);
   return import(`file://${out.replace(/\\/g, '/')}?${Date.now()}`);
 }
-const [{ Day }, { SunDay }, { WalkMap }, { Road, along, dogs, milling, MULES }, { ostiaScenes }, { OSTIA_LIVES }] = await Promise.all(['day', 'sun', 'walkmap', 'beast-day', 'ostia-work', 'ostia-lives'].map(load));
+const [{ Day, hasLantern, lanternTime }, { feet }, { SunDay }, { WalkMap }, { Road, along, dogs, milling, MULES }, { ostiaScenes }, { OSTIA_LIVES }] = await Promise.all(['day', 'walkers', 'sun', 'walkmap', 'beast-day', 'ostia-work', 'ostia-lives'].map(load));
 const bin = (f) => { let b = fs.readFileSync(path.join(DIR, f)); if (b[0] === 0x1f) b = gunzipSync(b); return b.buffer.slice(b.byteOffset, b.byteOffset + b.byteLength); };
 let failed = 0;
 const check = (ok, msg) => { console.log(`${ok ? 'ok  ' : 'FAIL'} ${msg}`); if (!ok) failed++; };
@@ -49,8 +49,27 @@ check(D.souls.length > 5000 && !bad && !quick, `${D.souls.length} people's days 
 const stood = new Map(); let places = 0;
 for (const s of D.souls) for (const t of s.stays) if (['look', 'talk', 'listen', 'stand', 'counter'].includes(t.do)) { places++; if (!free(t.p, 0.5)) { const q = `${t.do} ${Math.round(t.p[0] / 5) * 5},${Math.round(-t.p[1] / 5) * 5}`; stood.set(q, (stood.get(q) ?? 0) + 1); } }
 const inWall = [...stood.values()].reduce((a, b) => a + b, 0);
+// Their height is that of the ground right where they stand: here everything more than 5 cm from their own place is a bench 46 cm high.
+{
+  let own = [0, 0], up = 0, n = 0;
+  const h = feet({ walkMap: walk, groundAt: (x, z) => (Math.hypot(x - own[0], z - own[1]) < 0.05 ? 0 : 0.46), focus: () => ({ dist: 1 }) }, 'then'), seen = new Set();
+  for (const s of D.souls) for (const t of s.stays) {
+    const k = t.p.map((v) => v.toFixed(1)).join();
+    if (!['look', 'talk', 'listen', 'stand'].includes(t.do) || seen.has(k) || !walk.near('then', t.p, 0.01)) continue;
+    seen.add(k); n++; own = t.p; h.frame();
+    if (h.under({ x: own[0], z: own[1], lod: 0 }, 0) > 0.1) up++;
+  }
+  check(n > 1000 && !up, `nobody stands on the bench beside them: ${up} of ${n} places where they stop come out too high`);
+}
 check(inWall / places < 0.03, `where they stop is open ground: ${((100 * inWall) / places).toFixed(1)}% of ${places} places is not (${worst(stood)})`);
 const at = (h) => { const n = { about: 0, counter: 0 }; for (const s of D.souls) { const { i, on } = Day.at(s, h), d = s.stays[i].do; if (on >= 0 || !['in', 'counter'].includes(d)) n.about++; else if (d === 'counter') n.counter++; } return n; }, open = (h) => C.shops.filter((s) => s.hours && h >= s.hours[0] + 0.05 && h < s.hours[1] - 0.05).length;
+// After dark: who has a lantern with them.
+{
+  const out = (h) => D.souls.map((s) => { const { i, on } = Day.at(s, h); return { s, st: s.stays[i], on: on >= 0 }; }).filter((q) => q.on || !['in', 'counter'].includes(q.st.do)), lit = (h) => out(h).filter((q) => hasLantern(q.s, q.st, q.on));
+  const four = OSTIA_LIVES.length, night = out(20.6), n = lit(20.6), watch = D.lives.find((s) => s.life.id === 'fireman'), dark = watch.stays.filter((t) => lanternTime(t.from, sun.rise, sun.set) && t.do !== 'in'), hands = [...D.souls].filter((s) => s.with === watch);
+  check(four === 4 && !lanternTime(12, sun.rise, sun.set) && !lanternTime(sun.set, sun.rise, sun.set) && lanternTime(20.1, sun.rise, sun.set) && lanternTime(4, sun.rise, sun.set) && n.length > night.length * 0.35 && n.length < night.length * 0.75 && dark.length >= 4 && dark.every((t) => hasLantern(watch, t, false)) && hands.every((s) => s.stays.every((t) => t.with || t.do === 'counter' || hasLantern(s, t, false))),
+    `after dark ${n.length} of ${night.length} people out at 20:36 have a lantern, the fireman at all ${dark.length} stops of his round, and nobody by day`);
+}
 const T = Object.fromEntries([4, 9, 13, 16, 20.5, 23.9].map((h) => [h, at(h)]));
 check(T[9].about > 700 && T[13].about < T[9].about && T[20.5].about < T[9].about * 0.4 && T[23.9].about < 12, `the town fills and empties: ${Object.keys(T).map((h) => `${h} h ${T[h].about}`).join(', ')}`);
 check([9, 16].every((h) => Math.abs(T[h].counter - open(h)) <= open(h) * 0.12), `the open shops have their keepers: ${[9, 16].map((h) => `${T[h].counter} of ${open(h)}`).join(', ')}`);

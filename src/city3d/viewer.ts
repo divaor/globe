@@ -191,6 +191,10 @@ const FIRST_HOUR = 4, LAST_HOUR = 23.95;
 /** An oil lamp's light at a metre, in the Sun's units: far more than a lamp gives against the Sun, but the eye is used to the
  * dark by then (look.ts, NIGHT). */
 const LAMP: [number, number, number] = [0.0125, 0.0068, 0.0027];
+/** A lantern's, against a lamp's: its panes of horn keep some back. */
+const LANTERN = 0.8;
+/** How much further the eye opens in a narrow street at night with no lamp near (stops). */
+const STREET_EYE = 0.9;
 
 /** Three's renderer draws the city (Look 1, docs/pompeii-3d-plan.md) on WebGPU where the device has it, else on
  * WebGL 2; ?r3d=gl2 in the address, or city3d.renderer = gl2 in localStorage, keeps it on WebGL 2, to check that. */
@@ -871,6 +875,7 @@ export class City3DView {
       if (town) {
         if (night) town.sun.value.set(...LAMP).multiplyScalar(town.lampTimes * Math.max(0, Math.min(1, (-1.9 - alt) / 3)));
         else town.sun.value.copy(this.light.sunHaze.value);
+        town.lantern.value.set(...LAMP).multiplyScalar(night ? LANTERN * Math.max(0, Math.min(1, (-1.9 - alt) / 3)) : 0);
         town.hour(night ? this.clock : this.info.hour, night, this.clock);
       }
       this.night?.hour(this.info.hour, alt, dir, this.clock);
@@ -1039,6 +1044,12 @@ export class City3DView {
       if (n) ev = Math.max(0, open, Math.min((Math.log2(DAYLIGHT) - s / n) * 0.85, 2.8));
       // (Rooms whose light is worked out by their distance from the door are never as dark as those the rays are followed in.)
       if (this.def.bare && this.clock > this.sun.rise && this.clock < this.sun.set) ev *= 1.9;
+      // After dark: a street without a lamp is a little less black than it was, the narrower the more; and by lamps and lanterns the
+      // eye need not open up as far.
+      if (n && this.night && this.light && this.light.night.value > 0) {
+        const lamps = time === 'then' ? this.night.near(pos.x, pos.z, this.clock) : 0, narrow = Math.max(0, Math.min(1, (-0.6 - s / n) / 1.6));
+        ev += (ev / (1 + 3 * lamps) + STREET_EYE * narrow * Math.max(0, 1 - 1.5 * lamps) - Math.min(0.25, 0.2 * lamps) - ev) * this.light.night.value;
+      }
       if (this.dim && Math.hypot(pos.x - this.dim.at.x, pos.z - this.dim.at.z) < 4) ev += this.dim.ev;
       if (this.light) this.light.nearAir.value = 2 ** -this.evEye;
     } else if (this.light) this.light.nearAir.value = 1;

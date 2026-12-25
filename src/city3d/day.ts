@@ -21,6 +21,13 @@ export type Load = 'jug' | 'bread' | 'cloth' | 'sack' | 'amphora';
 export interface Stay { on: On; p: Spot; yaw: number; do: Do; from: number; till: number; /** by way of here: a shop's door */ via?: Spot; /** and from there in, corner by corner */ path?: Spot[]; /** children's games: which, and whose turn */ game?: number; turn?: number; /** carried on the way here */ with?: Load; /** by a fountain: what they carry stands on its rim */ rim?: boolean; /** a stop of one of the lives to follow (lives.ts); seen from behind them */ stop?: string; past?: boolean }
 export interface Soul { id: number; kind: string; /** what their day is about, and what they are in the town's eyes (roles.ts) */ role: Role; status: Status; /** m/s */ speed: number; aside: number; cross: number; stays: Stay[];
   /** one of the four to follow (lives.ts), or with one of them */ life?: LifePlan; with?: Soul; /** the kind of shop they keep */ shop?: string }
+/** Lanterns after dark: so many of those out in the streets carry one, from so long after sunset until so long before sunrise (hours). */
+const LANTERN = { share: 0.5, dusk: 0.3 };
+export const lanternTime = (hour: number, rise: number, set: number) => hour > set + LANTERN.dusk || hour < rise - LANTERN.dusk;
+/** Whether someone has a lantern with them then, at a stay (or on their way to it): the four and their company always, and whoever
+ * is being followed; not who is at work behind a counter, or has something else to carry. */
+export const hasLantern = (s: Soul, st: Stay, onWay: boolean, followed = false) =>
+  !st.with && st.game === undefined && (onWay || st.do !== 'counter') && (followed || !!s.life || !!s.with || (s.id * 0.618034) % 1 < LANTERN.share);
 export interface Game { p: Spot; on: On; yaw: number; do: 'nuts' | 'ball' | 'tag'; players: number }
 /** Where a player stands: round the nuts; at the corners of a long triangle for the ball, for the road is narrow between
  * its pavements; close together before a chase. */

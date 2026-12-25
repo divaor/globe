@@ -9,7 +9,7 @@
 // carry the usual date's only, and read the other four dates' from the website: without a connection the usual date's stand in,
 // at the same time of the day as the townspeople have it.
 import * as THREE from 'three';
-import { Fn, clamp, dot, float, max, mix, normalWorld, normalWorldGeometry, positionWorld, renderGroup, select, smoothstep, sqrt, texture, uniform, uv, vec2, vec3, vec4 } from 'three/tsl';
+import { Fn, If, clamp, dot, float, max, mix, normalWorld, normalWorldGeometry, positionWorld, renderGroup, select, smoothstep, sqrt, texture, uniform, uv, vec2, vec3, vec4 } from 'three/tsl';
 import { NodeMaterial, QuadMesh, type Node, type WebGPURenderer } from 'three/webgpu';
 import { dataUrl } from '../data/store';
 import { cityFile } from './files';
@@ -43,6 +43,9 @@ const LEAST = 0.026;
 /** The bounced light's strength against what the rays bring, fitted to the look target's streets in shade: its walls
  * are paler than the tracer's plain colours for them, and light goes on bouncing after the two turns followed here. */
 const BOUNCED = 1.7;
+
+/** How many of the lanterns people carry light the street about them at once (lanterns.ts), and how far their light goes (m). */
+const LANTERNS = 3, LANTERN_FAR = 9;
 
 /** How long the usual date's light stands in for another's that could not be read, before that is tried again (ms). */
 const RETRY = 20_000;
@@ -220,6 +223,10 @@ export class TownLight {
   /** Of a town with one picture for its lamps: how many of each kind burn (0 to 1), and whether it is night. */
   private readonly burning = uniform(new THREE.Vector3()).setGroup(renderGroup);
   private readonly dark = uniform(0).setGroup(renderGroup);
+  /** The lanterns carried near by after dark (lanterns.ts): where each one's flame is, and how far it is lit up (w, 0 to 1); and the
+   * light of one at a metre: none by day. */
+  readonly lanterns = Array.from({ length: LANTERNS }, () => uniform(new THREE.Vector4()).setGroup(renderGroup));
+  readonly lantern = uniform(new THREE.Vector3()).setGroup(renderGroup);
   private readonly times: Record<Time, Epoch>;
   private constructor(readonly info: Info, base: string, renderer: WebGPURenderer, readonly verts: VertexLight, readonly found: boolean) {
     this.ground = new Set(info.ground);
@@ -297,9 +304,29 @@ export class TownLight {
     const s = max(v, 0);
     return max(s.mul(s), this.tune.least);
   }
+  /** The light of the lanterns carried near by, on the point drawn: worked out here as it is drawn, as they move. No wall stops it,
+   * but one that is turned away from it stays dark. */
+  private carried(): Node<'vec3'> {
+    return Fn(() => {
+      const e = float(0).toVar();
+      If(this.lantern.x.greaterThan(0), () => {
+        for (const l of this.lanterns) {
+          const to = l.xyz.sub(positionWorld), d2 = dot(to, to), on = clamp(dot(normalWorld, to).div(sqrt(d2.add(0.01))).mul(0.75).add(0.25), 0, 1);
+          // (And a little from all round: what the ground and the walls by it throw back.)
+          e.addAssign(l.w.mul(on.div(d2.add(0.35)).add(float(0.11).div(d2.add(0.5)))).mul(smoothstep((LANTERN_FAR / 3) ** 2, LANTERN_FAR ** 2, d2).oneMinus()));
+        }
+      });
+      return this.lantern.mul(e);
+    })() as unknown as Node<'vec3'>;
+  }
+  /** The Sun's light thrown back on to the point drawn, and by night the lamps'; with that of the lanterns carried in AD 79. */
+  bounced(time: Time, wall: boolean): Node<'vec3'> {
+    const e = this.thrown(time, wall);
+    return time === 'then' ? e.add(this.carried()) as Node<'vec3'> : e;
+  }
   /** The Sun's light thrown back on to the point drawn. `wall`: read from a little way out in front of it, so that no
    * light comes through a wall from its other side; not for small things, which might stand against one. */
-  bounced(time: Time, wall: boolean): Node<'vec3'> {
+  private thrown(time: Time, wall: boolean): Node<'vec3'> {
     const { info } = this, [w, h] = info.size, n = normalWorld;
     let p = this.place();
     if (!this.found) {
