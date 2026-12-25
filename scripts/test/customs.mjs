@@ -41,7 +41,7 @@ const KNOWN = {
   shoes: { JPN: 'f', KOR: 'f', SWE: 'f' }, hand: { IND: 'u', ETH: 'u' }, alcohol: { KWT: 'x', IRN: 'x', DEU: 'u' }, pork: { DEU: 'u', SAU: 'x' }, tip: { USA: 'u', JPN: 'f' },
   hair: { IRN: 'x', AFG: 'x', BRA: 'u' }, veil: { FRA: 'x', AFG: 'u' }, polygamy: { FRA: 'x', SEN: 'u' }, divorce: { PHL: 'x', VAT: 'x', SWE: 'u' }, gay: { NLD: 'u', ARG: 'u', THA: 'u', UGA: 'x', IRN: 'x' },
   gender: { DEU: 'u', ARG: 'u', HUN: 'f' }, smack: { SWE: 'x' }, faith: { SAU: 'x', NLD: 'u' }, ruler: { THA: 'x', PRK: 'x' }, cannabis: { CAN: 'u', URY: 'u', SGP: 'x', JPN: 'x' },
-  gun: { USA: 'u', CHE: 'u', FIN: 'u', YEM: 'u', DEU: 'a', JPN: 'f', GBR: 'f', PLW: 'x', SGP: 'x' },
+  gun: { USA: 'u', CHE: 'u', FIN: 'u', YEM: 'u', DEU: 'a', JPN: 'f', GBR: 'f', PLW: 'x', SGP: 'x', NGA: 'x', MNG: 'f', SOM: 'a' },
 };
 const wrong = Object.entries(KNOWN).flatMap(([s, list]) => Object.entries(list).filter(([c, v]) => data[c]?.[s]?.[0] !== v).map(([c, v]) => `${s} ${c}: ${data[c]?.[s] ?? 'none'}, not ${v}`));
 check(!wrong.length, `the best-known answers${wrong.length ? `: ${wrong.join('; ')}` : ''}`);
@@ -52,6 +52,10 @@ const { compare, compareOne, mineOf, lived } = await load('src/customs/compare.t
 const one = (mine, there, id = 'alcohol') => { const r = compareOne(sub(id), mine, there); return `${r.kind}${r.soft ? ' soft' : ''} ${r.gap}`; };
 const cases = [['u', 'u', 'same 0'], ['u', 'a', 'same 1'], ['u', 'x', 'law 3'], ['a', 'x~', 'law 2'], ['u', 'xu', 'law soft 3'], ['u', 'f', 'stop 2'], ['f', 'u~', 'meet 2'], ['f', 'x', 'same 1'], ['x', 'xu', 'meet 3'], ['f', 'xa', 'meet 1'], ['xu', 'xu', 'same 0'], ['xu', 'x', 'law 3'], ['xu', 'u', 'same 0'], ['xa', 'xu', 'same 1']];
 const off = cases.filter(([m, t, k]) => one(m, t) !== k).map(([m, t, k]) => `${m} and ${t}: ${one(m, t)}, not ${k}`);
+// Since v0.99.1 every country's note on guns says something about its law, with its source, not only how many there are.
+const arms = JSON.parse(fs.readFileSync(new URL('../data/customs/laws/arms.json', import.meta.url), 'utf8')).subjects.gun;
+const bare = Object.entries(arms).filter(([, d]) => /^(Fewer than one gun|About one gun|(About|Roughly) \d+ guns)/.test(d.note?.en ?? 'About 1 guns') && d.s.length < 2 || !d.note?.es).map(([c]) => c);
+check(Object.keys(arms).length === 199 && !bare.length, `the law on guns in 199 countries${bare.length ? `, only a number in ${bare.join(' ')}` : ''}`);
 // Owning a gun is normal to you only where many do: from Germany it is what surprises in the United States, and no risk in Singapore.
 const guns = [['u', 'x', 'law 3'], ['a', 'x', 'same 2'], ['a', 'u~', 'meet 1'], ['f', 'u', 'meet 2'], ['u', 'a', 'same 1'], ['u', 'f', 'stop 2'], ['f', 'a', 'same 1']].filter(([m, t, k]) => one(m, t, 'gun') !== k).map(([m, t, k]) => `${m} and ${t}: ${one(m, t, 'gun')}, not ${k}`);
 check(!guns.length, `owning a gun, you and there${guns.length ? `: ${guns.join('; ')}` : ''}`);
