@@ -1,0 +1,2801 @@
+{
+ "cultures": [
+  {
+   "id": "indus",
+   "name": {
+    "en": "Cities of the Indus",
+    "es": "Las ciudades del Indo"
+   },
+   "icon": "🐂",
+   "profiles": [
+    "indus-civilisation"
+   ],
+   "from": -2600,
+   "to": -1900,
+   "at": [
+    68.14,
+    27.33
+   ],
+   "place": {
+    "en": "Mohenjo-daro, Harappa and many villages, Pakistan and north-west India",
+    "es": "Mohenjo-Daro, Harappa y muchas aldeas, Pakistán y el noroeste de la India"
+   },
+   "intro": {
+    "en": "Brick towns with wells, drains and straight streets near the Indus, and many more villages around them. Their writing has not been read, so only walls, bones and objects speak: a good part of this is a guess, and is said to be.",
+    "es": "Ciudades de ladrillo con pozos, desagües y calles rectas cerca del Indo, y muchas más aldeas alrededor. Su escritura no se ha podido leer, así que solo hablan los muros, los huesos y los objetos: buena parte de esto es conjetura, y así se dice."
+   },
+   "v": {
+    "hand": "u",
+    "pork": "a",
+    "dog": "a",
+    "haggle": "a",
+    "hair": "a",
+    "shoulders": "a",
+    "foreigner": "a"
+   },
+   "notes": {
+    "hand": {
+     "en": "A guess: the towns left plates, bowls and shell ladles, and nothing that looks like a fork.",
+     "es": "Es una conjetura: las ciudades dejaron platos, cuencos y cucharones de concha, y nada que parezca un tenedor."
+    },
+    "pork": {
+     "en": "Pig bones are few, yet much of the fat soaked into cooking pots may come from pigs. Cattle, buffalo, sheep and goats were eaten too.",
+     "es": "Hay pocos huesos de cerdo, pero mucha de la grasa que absorbieron las ollas puede ser de cerdo. También se comían vacas, búfalos, ovejas y cabras."
+    },
+    "dog": {
+     "en": "Clay dogs wear collars, and one sits up to beg. Dogs lived among people; whether they slept indoors is not known.",
+     "es": "Hay perros de barro con collar, y uno sentado que pide comida. Los perros vivían entre la gente; no se sabe si dormían adentro."
+    },
+    "haggle": {
+     "en": "No coins existed. Stone cubes weighed goods to the same standard from town to town; how a price was agreed is a guess.",
+     "es": "No había monedas. Con cubos de piedra se pesaba igual de una ciudad a otra; cómo se acordaba un precio es conjetura."
+    },
+    "hair": {
+     "en": "Clay figures of women show tall headdresses and dressed hair, and no veil. What was worn in the street is a guess.",
+     "es": "Las figuras de barro de mujeres llevan tocados altos y el pelo arreglado, sin velo. Qué se usaba en la calle es conjetura."
+    },
+    "shoulders": {
+     "en": "Most clay women wear only a belt, a short skirt and jewellery, and a famous stone man has one bare shoulder. Figures may not show daily dress.",
+     "es": "Casi todas las mujeres de barro llevan solo cinturón, falda corta y joyas, y un célebre hombre de piedra, un hombro desnudo. Quizá no sea la ropa diaria."
+    },
+    "foreigner": {
+     "en": "Teeth show that many people buried at Harappa grew up elsewhere. Some local women lie near men from outside, who may be their husbands.",
+     "es": "Los dientes muestran que muchos enterrados en Harappa crecieron en otro lugar. Algunas mujeres de allí yacen cerca de hombres de afuera, quizá sus maridos."
+    }
+   },
+   "roles": [
+    {
+     "id": "leader",
+     "icon": "🏛️",
+     "kind": "ruler",
+     "name": {
+      "en": "Whoever ran the city",
+      "es": "Quien dirigía la ciudad"
+     },
+     "per1000": 1,
+     "free": true,
+     "born": "either",
+     "life": {
+      "en": "Nobody knows who you were. No palace, royal tomb or portrait of a king has been found, and the stone \"Priest-King\" got his name from archaeologists. You may have been a king, a council or the heads of several great houses. Somebody kept the streets, drains and weights in order for centuries.",
+      "es": "Nadie sabe quién eras. No se ha encontrado palacio, tumba real ni retrato de un rey, y el «Rey-Sacerdote» de piedra recibió ese nombre de los arqueólogos. Quizá eras un rey, un consejo o los jefes de varias casas grandes. Alguien mantuvo en orden calles, desagües y pesas durante siglos."
+     },
+     "her": {
+      "en": "No find says whether women had a seat among those who decided.",
+      "es": "Ningún hallazgo dice si las mujeres tenían un lugar entre quienes decidían."
+     }
+    },
+    {
+     "id": "keeper",
+     "icon": "⚖️",
+     "kind": "official",
+     "name": {
+      "en": "Keeper of streets, wells and weights",
+      "es": "Encargado de calles, pozos y pesas"
+     },
+     "per1000": 9,
+     "free": true,
+     "born": "either",
+     "life": {
+      "en": "Lanes stay clear, wells are lined again as the ground rises, and stone weights match the standard. The covered drains have pits that someone must have emptied. That there were people in charge is worked out from the order of the town. What they were called and who paid them is lost.",
+      "es": "Las calles siguen despejadas, los pozos se vuelven a forrar cuando sube el suelo y las pesas de piedra respetan la medida. Los desagües tapados tienen fosas que alguien vaciaba. Que hubiera encargados se deduce del orden de la ciudad. Cómo se llamaban y quién les pagaba se ha perdido."
+     },
+     "her": {
+      "en": "Who did this work, men or women, no find says.",
+      "es": "Ningún hallazgo dice quién hacía este trabajo, si hombres o mujeres."
+     }
+    },
+    {
+     "id": "merchant",
+     "icon": "🛶",
+     "kind": "merchant",
+     "name": {
+      "en": "Trader with a seal",
+      "es": "Comerciante con sello"
+     },
+     "per1000": 40,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You press a small stone seal, with a one-horned animal and a few signs, into the wet clay that closes a bale. Goods leave by ox cart and boat and reach Mesopotamia, where tablets call a far land Meluhha, most likely yours. Some of your people settled there.",
+      "es": "Aprietas un pequeño sello de piedra, con un animal de un cuerno y unos pocos signos, en el barro húmedo que cierra un bulto. La carga sale en carreta y en barco y llega a Mesopotamia, donde las tablillas llaman Meluhha a una tierra lejana, casi seguro la tuya. Algunos de los tuyos se quedaron a vivir allí."
+     },
+     "her": {
+      "en": "Women were buried with shell bangles, and a few with a copper mirror. Whether you could own a seal and trade is not known.",
+      "es": "A las mujeres las enterraban con pulseras de concha, y a unas pocas con un espejo de cobre. No se sabe si podías tener un sello y comerciar."
+     }
+    },
+    {
+     "id": "artisan",
+     "icon": "📿",
+     "kind": "artisan",
+     "name": {
+      "en": "Bead maker, potter or coppersmith",
+      "es": "Artesano de cuentas, alfarero o herrero de cobre"
+     },
+     "per1000": 120,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You bore a long red carnelian bead for days with a drill of very hard stone, or cut bangles out of sea shell. Workshop and home are often one, and children seem to learn by playing with your clay. Beads like yours have been found in the royal graves of Ur, far to the west.",
+      "es": "Pasas días perforando una larga cuenta de cornalina roja con un taladro de piedra muy dura, o cortas pulseras de conchas de mar. Taller y casa suelen ser lo mismo, y los niños parecen aprender jugando con tu barro. Cuentas como las tuyas han aparecido en las tumbas reales de Ur, muy al oeste."
+     },
+     "her": {
+      "en": "Clay spindle whorls lie in houses of every size, so thread was made almost everywhere. That it was women's work is a guess.",
+      "es": "Hay husos de barro en casas de todos los tamaños, así que se hilaba en casi todas partes. Que fuera trabajo de mujeres es conjetura."
+     }
+    },
+    {
+     "id": "farmer",
+     "icon": "🌾",
+     "kind": "peasant",
+     "name": {
+      "en": "Village farmer",
+      "es": "Campesino de aldea"
+     },
+     "per1000": 620,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You live in a village of mud brick and sow wheat and barley in winter, or millet where the summer rain falls. Humped oxen pull your plough and your cart. Part of the grain ends up in the town: as tax, gift or trade, nobody can say. Most people of your time live like you.",
+      "es": "Vives en una aldea de adobe y siembras trigo y cebada en invierno, o mijo donde llueve en verano. Bueyes con joroba tiran de tu arado y de tu carreta. Parte del grano termina en la ciudad: si es impuesto, regalo o trueque, nadie lo sabe. Casi toda la gente de tu tiempo vive como tú."
+     },
+     "her": {
+      "en": "Grindstones, hearths and round pots fill the houses. Someone ground grain for hours a day; that it was you is a guess from other places.",
+      "es": "Las casas están llenas de piedras de moler, fogones y ollas redondas. Alguien molía grano horas al día; que fueras tú se supone por lo que pasaba en otros lugares."
+     }
+    },
+    {
+     "id": "herder",
+     "icon": "🐃",
+     "kind": "herder",
+     "name": {
+      "en": "Herder of cattle and goats",
+      "es": "Pastor de vacas y cabras"
+     },
+     "per1000": 120,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You take cattle, buffalo and goats from the river grass to drier land and back, and bring animals to the towns. The teeth of beasts eaten there show that some were raised elsewhere. Herders leave few traces in the ground, so little can be told about you.",
+      "es": "Llevas vacas, búfalos y cabras del pasto del río a tierras más secas y de vuelta, y llevas animales a las ciudades. Los dientes de las reses que se comían allí muestran que algunas se criaron en otra parte. Los pastores dejan pocas huellas en la tierra, así que de ti se sabe poco."
+     },
+     "her": {
+      "en": "Milk fat has been found in the clay of old bowls from a small settlement in Gujarat. Who milked and who churned is not known.",
+      "es": "En el barro de cuencos de un pequeño poblado de Gujarat se ha encontrado grasa de leche. No se sabe quién ordeñaba ni quién batía."
+     }
+    },
+    {
+     "id": "fisher",
+     "icon": "🐟",
+     "kind": "fisher",
+     "name": {
+      "en": "Fisher or shell gatherer",
+      "es": "Pescador o recolector de conchas"
+     },
+     "per1000": 40,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You net river fish, or live on the coast, where catfish were caught, probably dried, and carried inland: bones of sea fish were found at Harappa, hundreds of kilometres from the shore. Copper hooks and clay net weights are what is left of your trade.",
+      "es": "Pescas con red en el río, o vives en la costa, donde se atrapaban bagres que, quizá secos, viajaban tierra adentro: en Harappa hay huesos de peces de mar, a cientos de kilómetros de la orilla. Anzuelos de cobre y pesas de barro para las redes son lo que queda de tu oficio."
+     },
+     "her": {
+      "en": "Heaps of shell waste show whole coastal villages cutting bangles. Women wore them for life and were buried with them.",
+      "es": "Montones de restos de concha muestran aldeas costeras enteras que cortaban pulseras. Las mujeres las llevaban toda la vida y las enterraban con ellas."
+     }
+    },
+    {
+     "id": "labourer",
+     "icon": "🧱",
+     "kind": "servant",
+     "name": {
+      "en": "Carrier or drain cleaner",
+      "es": "Cargador o limpiador de desagües"
+     },
+     "per1000": 50,
+     "free": true,
+     "born": "either",
+     "life": {
+      "en": "You carry bricks, empty the pits where the house drains end and haul grain. Some small rooms in rows have been called workers' quarters, without proof. Whether you were hired, served by turns or were bound to someone, the finds do not tell.",
+      "es": "Cargas ladrillos, vacías las fosas donde terminan los desagües de las casas y acarreas grano. A unas hileras de cuartos pequeños se las ha llamado viviendas de trabajadores, sin pruebas. Si te pagaban, servías por turnos o pertenecías a alguien, los hallazgos no lo dicen."
+     },
+     "her": {
+      "en": "One study of skeletons found most wounds and disease among people laid in a pit outside the cemetery, women and children among them.",
+      "es": "Un estudio de esqueletos halló más heridas y enfermedad en la gente dejada en una fosa fuera del cementerio, con mujeres y niños entre ella."
+     }
+    }
+   ],
+   "estimate": {
+    "en": "A guess with little behind it: finds show trades, not how many had each. Most people are thought to have lived in villages. No slave has been identified, which does not prove there were none.",
+    "es": "Una conjetura con poca base: los hallazgos muestran oficios, no cuántos había de cada uno. Se cree que la mayoría vivía en aldeas. No se ha identificado a ningún esclavo, lo que no prueba que no hubiera."
+   },
+   "aspects": {
+    "marriage": {
+     "en": "Nothing written tells of weddings. The teeth of people buried at Harappa show local women laid close to men who had grown up elsewhere, so husbands may have moved in with the wife's family. This rests on a few dozen graves, and those who did the study call it a first reading.",
+     "es": "Ningún texto habla de bodas. Los dientes de los enterrados en Harappa muestran a mujeres del lugar cerca de hombres que crecieron en otra parte, así que quizá el marido se mudaba con la familia de ella. Se basa en unas pocas decenas de tumbas, y sus autores lo presentan como una primera lectura."
+    },
+    "childhood": {
+     "en": "Children had clay carts, whistles, animals and dice, and seem to have made some toys themselves: at Mohenjo-daro almost one find in ten has to do with play. Teeth suggest that some came to Harappa as children, without it being clear why. Hardly any babies lie in the cemeteries; where they were buried is not known.",
+     "es": "Los niños tenían carritos, silbatos, animales y dados de barro, y parece que algunos juguetes los hacían ellos: en Mohenjo-Daro casi uno de cada diez hallazgos tiene que ver con el juego. Los dientes indican que algunos llegaron a Harappa de niños, sin que se sepa por qué. Casi no hay bebés en los cementerios; no se sabe dónde los enterraban."
+    },
+    "strangers": {
+     "en": "Traders from the Indus lived in Mesopotamia, and a seal from there belonged to Shu-ilishu, \"interpreter of the language of Meluhha\", soon before 2000 BC. In Harappa many of the buried had come from outside. No picture of a battle or of bound captives has been found, which does not prove there was peace.",
+     "es": "Comerciantes del Indo vivieron en Mesopotamia, y un sello de allí perteneció a Shu-ilishu, «intérprete de la lengua de Meluhha», poco antes del 2000 a. C. En Harappa muchos enterrados habían llegado de afuera. No se ha hallado ninguna imagen de batallas ni de cautivos atados, lo que no prueba que hubiera paz."
+    },
+    "gender": {
+     "en": "Many clay figures are women with great headdresses. They were long called a \"Mother Goddess\"; Sharri Clark, who studied those of Harappa, finds no proof of it. A few mix the marks of woman and man, and what that meant is unknown. Nothing found speaks of who loved whom.",
+     "es": "Muchas figuras de barro son mujeres con grandes tocados. Por mucho tiempo se las llamó «Diosa Madre»; Sharri Clark, que estudió las de Harappa, no halla pruebas de eso. Unas pocas mezclan rasgos de mujer y de hombre, y no se sabe qué significaba. Ningún hallazgo dice quién amaba a quién."
+    },
+    "belief": {
+     "en": "No building is a temple for certain. The Great Bath of Mohenjo-daro, and seals with a horned figure in a tree, may speak of rites. One seal shows what may be a human head on a stool before that figure: an offering, an ancestor or a story, scholars do not agree. No victim of sacrifice has been identified.",
+     "es": "Ningún edificio es un templo con seguridad. El Gran Baño de Mohenjo-Daro y los sellos con una figura con cuernos en un árbol quizá hablen de ritos. Un sello muestra lo que puede ser una cabeza humana sobre un banco ante esa figura: ofrenda, antepasado o cuento, no hay acuerdo. No se ha identificado a ninguna víctima de sacrificio."
+    },
+    "order": {
+     "en": "With no palace or royal tomb found, some scholars see cities without kings, where wealth was shared more evenly than in other early towns. Others answer that poorer quarters lie undug under silt. At Harappa about 15% of the skulls studied show injuries, many from late times: life there was not free of violence.",
+     "es": "Como no se ha hallado palacio ni tumba real, algunos estudiosos ven ciudades sin reyes, con la riqueza mejor repartida que en otras ciudades antiguas. Otros responden que los barrios pobres siguen sin excavar, bajo el limo. En Harappa cerca del 15 % de los cráneos estudiados tienen heridas, muchas de la época final: la vida no estaba libre de violencia."
+    }
+   },
+   "surprise": [
+    {
+     "en": "Many town houses had a brick floor for bathing, with a drain that ran out to a covered channel in the street.",
+     "es": "Muchas casas de la ciudad tenían un suelo de ladrillo para bañarse, con un desagüe que salía a un canal tapado en la calle."
+    },
+    {
+     "en": "Thousands of short texts are known, most with about five signs. Nobody has been able to read them.",
+     "es": "Se conocen miles de textos cortos, casi todos de unos cinco signos. Nadie ha logrado leerlos."
+    },
+    {
+     "en": "The small stone weights double from one to the next: 1, 2, 4, 8, 16, 32, 64. They match in towns hundreds of kilometres apart.",
+     "es": "Las pequeñas pesas de piedra se duplican de una a otra: 1, 2, 4, 8, 16, 32, 64. Coinciden en ciudades a cientos de kilómetros."
+    },
+    {
+     "en": "Clay dice have six faces with dots, like those still thrown now, though the numbers are placed in another order.",
+     "es": "Los dados de barro tienen seis caras con puntos, como los que se tiran hoy, aunque los números van en otro orden."
+    }
+   ],
+   "sources": [
+    "J. M. Kenoyer, Ancient Cities of the Indus Valley Civilization (1998)",
+    "Adam S. Green, Killing the Priest-King: Addressing Egalitarianism in the Indus Civilization (2021)",
+    "Akshyeta Suryanarayan et al., Lipid residues in pottery from the Indus Civilisation in northwest India (2021)",
+    "Benjamin Valentine et al., Evidence for Patterns of Selective Urban Migration in the Greater Indus Valley (2015)",
+    "Gwen Robbins Schug et al., A peaceful realm? Trauma and social differentiation at Harappa (2012)",
+    "Sharri R. Clark, The Social Lives of Figurines (2017)"
+   ],
+   "few": true
+  },
+  {
+   "id": "maurya",
+   "name": {
+    "en": "Maurya empire",
+    "es": "El Imperio maurya"
+   },
+   "icon": "🦁",
+   "profiles": [
+    "mauryan-empire"
+   ],
+   "from": -322,
+   "to": -185,
+   "at": [
+    85.14,
+    25.61
+   ],
+   "place": {
+    "en": "Pataliputra (today Patna) and most of the Indian subcontinent",
+    "es": "Pataliputra (hoy Patna) y casi todo el subcontinente indio"
+   },
+   "intro": {
+    "en": "A great empire ruled from a wooden-walled city on the Ganges. Three voices tell of it: the edicts of King Ashoka cut in stone, the Greek envoy Megasthenes, and the Arthashastra, a handbook of rule finished later that says what ought to be, not what was.",
+    "es": "Un gran imperio gobernado desde una ciudad con muralla de madera junto al Ganges. Lo cuentan tres voces: los edictos del rey Ashoka en piedra, el enviado griego Megástenes y el Arthashastra, un manual de gobierno terminado más tarde, que dice lo que debía ser y no lo que era."
+   },
+   "v": {
+    "hand": "u",
+    "alcohol": "a~",
+    "pork": "a~",
+    "dog": "a",
+    "greeting": [
+     "palms"
+    ],
+    "mixed": "f",
+    "affection": "f",
+    "hair": "a",
+    "shoulders": "a",
+    "arranged": "u",
+    "cousin": "f~",
+    "polygamy": "a",
+    "cohabit": "f",
+    "divorce": "f~",
+    "young": "u",
+    "foreigner": "f~",
+    "gay": "x",
+    "womanfree": "f~",
+    "childwork": "a",
+    "faith": "a",
+    "ruler": "x",
+    "slavery": "a",
+    "expose": "f",
+    "feud": "x",
+    "torture": "a",
+    "rank": "u~",
+    "bride": "u"
+   },
+   "notes": {
+    "alcohol": {
+     "en": "Megasthenes says Indians drank wine only at sacrifices. The Arthashastra plans state taverns with beds, flowers and spies. Brahmins were to abstain.",
+     "es": "Megástenes dice que solo bebían vino en los sacrificios. El Arthashastra prevé tabernas del Estado con camas, flores y espías. Los brahmanes debían abstenerse."
+    },
+    "pork": {
+     "en": "The Arthashastra lists pigs among animals kept and taxed. Monks, many Brahmins and, in time, King Ashoka turned away from killing for meat.",
+     "es": "El Arthashastra cuenta los cerdos entre los animales que se crían y pagan impuesto. Monjes, muchos brahmanes y, con el tiempo, el rey Ashoka se apartaron de matar por la carne."
+    },
+    "cousin": {
+     "en": "An old rule book, Baudhayana's, says southerners marry a cousin on the mother's or aunt's side, and that northerners must not copy them.",
+     "es": "Un antiguo libro de reglas, el de Baudhayana, dice que en el sur se casan con la hija del tío materno o de la tía paterna, y que en el norte no se debe imitar."
+    },
+    "divorce": {
+     "en": "The Arthashastra lets a couple part \"from mutual hatred\", never against the other's will, and not in the four most honoured kinds of marriage.",
+     "es": "El Arthashastra permite separarse «por odio mutuo», nunca contra la voluntad del otro, y no en las cuatro formas más honradas de matrimonio."
+    },
+    "young": {
+     "en": "The Arthashastra counts a girl as of age at 12 and a boy at 16. How old real couples were is not recorded.",
+     "es": "El Arthashastra da por mayor a la muchacha a los 12 años y al muchacho a los 16. La edad real de las parejas no quedó escrita."
+    },
+    "foreigner": {
+     "en": "Megasthenes says nobody could marry outside their own class. Yet the peace with King Seleucus, about 303 BC, made room for marriages with Greeks.",
+     "es": "Megástenes dice que nadie podía casarse fuera de su clase. Pero la paz con el rey Seleuco, hacia el 303 a. C., admitía matrimonios con griegos."
+    },
+    "gay": {
+     "en": "The Arthashastra sets a fine for sex between men, of its lowest grade. No case is known from the time.",
+     "es": "El Arthashastra pone una multa, de su grado más bajo, al sexo entre hombres. No se conoce ningún caso de la época."
+    },
+    "womanfree": {
+     "en": "The Arthashastra fines a wife who goes out against her husband's wish, yet has women spinning for the state, as spies, and guarding the king.",
+     "es": "El Arthashastra multa a la esposa que sale contra la voluntad del marido, pero emplea a mujeres como hilanderas del Estado, espías y guardias del rey."
+    },
+    "childwork": {
+     "en": "The Arthashastra fines whoever puts a slave under eight, without relatives, to low work against the child's will. Older children had no such shield.",
+     "es": "El Arthashastra multa a quien ponga a un esclavo menor de ocho años, sin parientes, a trabajos bajos contra su voluntad. Los mayores no tenían esa defensa."
+    },
+    "faith": {
+     "en": "Lokayata thinkers denied gods and the next life, and the Arthashastra lists their teaching among the sciences. Ashoka asked all sects to respect each other.",
+     "es": "Los pensadores lokayata negaban a los dioses y la otra vida, y el Arthashastra cuenta su doctrina entre las ciencias. Ashoka pidió respeto entre todas las sectas."
+    },
+    "ruler": {
+     "en": "The Arthashastra has the tongue cut out of whoever insults the king. It also tells him to send spies to hear what people say of him.",
+     "es": "El Arthashastra manda cortar la lengua a quien insulte al rey. También le aconseja enviar espías a oír qué dice la gente de él."
+    },
+    "slavery": {
+     "en": "Megasthenes wrote that no Indian was a slave. He was wrong: Ashoka's edicts ask for kindness to slaves, and the Arthashastra has rules on selling and freeing them.",
+     "es": "Megástenes escribió que ningún indio era esclavo. Se equivocaba: Ashoka pide buen trato para los esclavos, y el Arthashastra regula cómo venderlos y liberarlos."
+    },
+    "expose": {
+     "en": "The Arthashastra gives a child \"cast off by his parents\" to whoever brings it up as a son. So it happened; how often is not known.",
+     "es": "El Arthashastra da al niño «abandonado por sus padres» a quien lo críe como hijo. O sea que ocurría; no se sabe cuánto."
+    },
+    "torture": {
+     "en": "The Arthashastra lists 18 kinds, for suspects thought guilty: not for children, the old, the sick or pregnant women. It warns that fear makes people confess.",
+     "es": "El Arthashastra enumera 18 formas, para sospechosos tenidos por culpables: no para niños, ancianos, enfermos ni embarazadas. Advierte que por miedo se confiesa."
+    },
+    "rank": {
+     "en": "Brahmin books divide people into four orders by birth. Megasthenes saw seven classes, by trade. Real life was looser: the Mauryas' own birth was disputed.",
+     "es": "Los libros brahmánicos dividen a la gente en cuatro órdenes de nacimiento. Megástenes vio siete clases, por oficio. En la vida real había más juego: del origen de los Maurya se discutía."
+    },
+    "bride": {
+     "en": "The Arthashastra protects the wife's own property from her family's gifts. A price paid to her parents was the custom in less honoured marriages.",
+     "es": "El Arthashastra protege los bienes propios de la esposa, regalo de su familia. En los matrimonios menos honrados se pagaba un precio a los padres."
+    }
+   },
+   "roles": [
+    {
+     "id": "king",
+     "icon": "👑",
+     "kind": "ruler",
+     "name": {
+      "en": "King's family",
+      "es": "Familia del rey"
+     },
+     "per1000": 1,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You live in a palace of carved wood among ponds and peacocks. Megasthenes says the king hears cases all day, even while he is rubbed with oil, and changes his bed at night for fear of plots. Sons govern far provinces, and brothers may be your worst danger.",
+      "es": "Vives en un palacio de madera tallada entre estanques y pavos reales. Megástenes dice que el rey oye pleitos todo el día, incluso mientras lo frotan con aceite, y cambia de cama de noche por miedo a las conjuras. Los hijos gobiernan provincias lejanas, y los hermanos pueden ser tu mayor peligro."
+     },
+     "her": {
+      "en": "A king has several queens. An edict records the gifts of one of them, Karuvaki, so that they are counted as hers: mango groves, gardens and almshouses.",
+      "es": "El rey tiene varias reinas. Un edicto registra los regalos de una de ellas, Karuvaki, para que se cuenten como suyos: mangales, jardines y casas de limosna."
+     }
+    },
+    {
+     "id": "brahmin",
+     "icon": "🕉️",
+     "kind": "priest",
+     "name": {
+      "en": "Brahmin, Buddhist or Jain ascetic",
+      "es": "Brahmán, asceta budista o jainista"
+     },
+     "per1000": 39,
+     "free": true,
+     "born": "either",
+     "life": {
+      "en": "Born a Brahmin, you learn the Vedas by heart, offer sacrifices and pay few taxes. Or you leave home, own a bowl and a robe, and beg for food as a follower of the Buddha, of Mahavira or of other masters. Ashoka gives caves and gifts to several sects, and asks them not to insult one another.",
+      "es": "Si naciste brahmán, aprendes los Vedas de memoria, ofreces sacrificios y pagas pocos impuestos. O dejas tu casa, tienes un cuenco y un manto, y pides comida como seguidor de Buda, de Mahavira o de otros maestros. Ashoka da cuevas y regalos a varias sectas y les pide que no se insulten."
+     },
+     "her": {
+      "en": "Women can become Buddhist or Jain nuns. Megasthenes also met women who studied with ascetics and lived without husbands.",
+      "es": "Las mujeres pueden hacerse monjas budistas o jainistas. Megástenes también oyó de mujeres que estudiaban con ascetas y vivían sin marido."
+     }
+    },
+    {
+     "id": "official",
+     "icon": "📜",
+     "kind": "official",
+     "name": {
+      "en": "Officer or scribe of the king",
+      "es": "Funcionario o escriba del rey"
+     },
+     "per1000": 20,
+     "free": true,
+     "born": "either",
+     "life": {
+      "en": "You measure land, collect a share of the harvest, inspect wells and rest houses, or count births and deaths in the city. Ashoka sends you round every few years to hear people and free those jailed without cause. Spies watch you too: the Arthashastra says money sticks to officials as honey to the tongue.",
+      "es": "Mides tierras, cobras parte de la cosecha, revisas pozos y posadas, o cuentas nacimientos y muertes en la ciudad. Ashoka te manda de gira cada pocos años a oír a la gente y liberar a los presos sin causa. También te espían: el Arthashastra dice que el dinero se pega al funcionario como la miel a la lengua."
+     },
+     "her": {
+      "en": "Ashoka named officers to look after women's affairs. Your own place is the house, unless you serve in the palace.",
+      "es": "Ashoka nombró funcionarios para los asuntos de las mujeres. Tu propio lugar es la casa, salvo que sirvas en el palacio."
+     }
+    },
+    {
+     "id": "soldier",
+     "icon": "🐘",
+     "kind": "warrior",
+     "name": {
+      "en": "Soldier or elephant driver",
+      "es": "Soldado o conductor de elefantes"
+     },
+     "per1000": 60,
+     "free": true,
+     "born": "either",
+     "life": {
+      "en": "Megasthenes says soldiers are the largest group after farmers, paid by the king even in peace, with servants to cook and groom horses. You carry a bow as tall as you. In the war for Kalinga, about 261 BC, Ashoka says 100,000 were killed and 150,000 taken away. He wrote that it weighed on him.",
+      "es": "Megástenes dice que los soldados son el grupo mayor después de los campesinos, pagados por el rey aun en la paz, con criados que cocinan y cuidan los caballos. Llevas un arco tan alto como tú. En la guerra de Kalinga, hacia el 261 a. C., Ashoka dice que murieron 100 000 y se llevaron a 150 000. Escribió que le pesaba."
+     },
+     "her": {
+      "en": "You wait for news. Megasthenes says armed women guard the king himself and ride with him to hunt.",
+      "es": "Esperas noticias. Megástenes dice que mujeres armadas cuidan al propio rey y salen con él de cacería."
+     }
+    },
+    {
+     "id": "artisan",
+     "icon": "🪵",
+     "kind": "artisan",
+     "name": {
+      "en": "Craftsman or trader",
+      "es": "Artesano o comerciante"
+     },
+     "per1000": 100,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You carve ivory, cast iron, weave fine cotton or run a stall in the city, most likely your father's trade. Craftsmen's groups have heads who speak for them. The state sets prices, checks weights and takes a toll. Megasthenes says that to cost a craftsman his hand or eye is punished by death.",
+      "es": "Tallas marfil, trabajas el hierro, tejes algodón fino o tienes un puesto en la ciudad, casi siempre el oficio de tu padre. Los gremios tienen jefes que hablan por ellos. El Estado fija precios, revisa pesas y cobra peaje. Megástenes dice que dejar a un artesano sin mano o sin ojo se castiga con la muerte."
+     },
+     "her": {
+      "en": "The Arthashastra has thread sent to the homes of widows, women who do not go out and girls without support, and forbids the clerk to stare at them.",
+      "es": "El Arthashastra manda llevar hilo a las casas de viudas, mujeres que no salen y muchachas sin apoyo, y prohíbe al encargado mirarlas fijo."
+     }
+    },
+    {
+     "id": "farmer",
+     "icon": "🌾",
+     "kind": "peasant",
+     "name": {
+      "en": "Farmer",
+      "es": "Campesino"
+     },
+     "per1000": 620,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You grow rice, barley and millet with two harvests a year, and owe the king a sixth or a quarter. Megasthenes says armies pass by without touching a man at the plough, but Kalinga saw otherwise. The Arthashastra also plans new villages settled with farmers moved from crowded ones.",
+      "es": "Cultivas arroz, cebada y mijo, con dos cosechas al año, y le debes al rey la sexta o la cuarta parte. Megástenes dice que los ejércitos pasan sin tocar al que ara, pero Kalinga vio otra cosa. El Arthashastra también planea aldeas nuevas con campesinos traídos de las más pobladas."
+     },
+     "her": {
+      "en": "You transplant rice, husk grain, fetch water and raise the children. What is given to you at your wedding should stay yours.",
+      "es": "Trasplantas arroz, descascaras grano, traes agua y crías a los hijos. Lo que te regalan en la boda debería seguir siendo tuyo."
+     }
+    },
+    {
+     "id": "forest",
+     "icon": "🏹",
+     "kind": "hunter",
+     "name": {
+      "en": "Herder or forest hunter",
+      "es": "Pastor o cazador del bosque"
+     },
+     "per1000": 80,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You live in tents or huts outside the villages, keep cattle and trap wild beasts and birds that eat the seed, for which the king gives you grain. Forest peoples have their own chiefs. Ashoka warns them that he is sorry for Kalinga but still has the power to punish.",
+      "es": "Vives en tiendas o chozas fuera de las aldeas, crías ganado y atrapas las fieras y aves que se comen la semilla; por eso el rey te da grano. Los pueblos del bosque tienen sus propios jefes. Ashoka les advierte que lamenta lo de Kalinga, pero que conserva el poder de castigar."
+     },
+     "her": {
+      "en": "You gather honey, roots, wood and lac to sell in the villages. Town books speak of your people as wild and say little of women.",
+      "es": "Recoges miel, raíces, leña y laca para vender en las aldeas. Los libros de la ciudad tratan a tu gente de salvaje y de las mujeres dicen poco."
+     }
+    },
+    {
+     "id": "slave",
+     "icon": "⛓️",
+     "kind": "unfree",
+     "name": {
+      "en": "Slave or person working off a debt",
+      "es": "Esclavo o persona que trabaja por una deuda"
+     },
+     "per1000": 50,
+     "free": false,
+     "born": "either",
+     "life": {
+      "en": "You were captured, born in the house, or pledged by your family for a debt. You cook, carry, spin and farm for others. The Arthashastra lets you earn, inherit and buy your freedom, and fines a master who beats you or makes you carry corpses. How often anyone obeyed is not known.",
+      "es": "Te capturaron, naciste en la casa o tu familia te entregó por una deuda. Cocinas, cargas, hilas y labras para otros. El Arthashastra te deja ganar dinero, heredar y comprar tu libertad, y multa al amo que te golpee o te haga cargar cadáveres. Cuántas veces se cumplió, no se sabe."
+     },
+     "her": {
+      "en": "By the same book a master who rapes a pledged woman loses what he lent, and one who has a child by his slave must free both. It is a rule, not a record.",
+      "es": "Según el mismo libro, el amo que viola a una mujer empeñada pierde lo prestado, y si tiene un hijo con su esclava debe liberar a los dos. Es una regla, no un registro."
+     }
+    },
+    {
+     "id": "chandala",
+     "icon": "🪦",
+     "kind": "outcast",
+     "name": {
+      "en": "Chandala, kept outside the town",
+      "es": "Chandala, apartado de la ciudad"
+     },
+     "per1000": 30,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "The Arthashastra puts your home beyond the burial ground. You burn the dead, carry out executions or guard at night. Brahmin books call you the lowest of births and say your touch stains. Buddhist and Jain teachers said that birth makes nobody low, and took in people like you.",
+      "es": "El Arthashastra pone tu casa más allá del cementerio. Quemas a los muertos, ejecutas a los condenados o vigilas de noche. Los libros brahmánicos te llaman lo más bajo por nacimiento y dicen que tu contacto mancha. Maestros budistas y jainistas dijeron que nadie es bajo por nacer, y aceptaron a gente como tú."
+     },
+     "her": {
+      "en": "You share the work and the distance: a separate well, a separate road. A few songs of early Buddhist nuns are by women of humble birth.",
+      "es": "Compartes el trabajo y la distancia: otro pozo, otro camino. Unos pocos cantos de las primeras monjas budistas son de mujeres de origen humilde."
+     }
+    }
+   ],
+   "estimate": {
+    "en": "Drawn from Megasthenes, who names the largest groups but gives no numbers, and from villages everywhere outnumbering towns. The shares of slaves and Chandalas are the least sure.",
+    "es": "Se basa en Megástenes, que nombra los grupos mayores pero sin cifras, y en que las aldeas superaban de lejos a las ciudades. Lo menos seguro es la parte de esclavos y chandalas."
+   },
+   "aspects": {
+    "marriage": {
+     "en": "Parents chose, within one's own order, though the Arthashastra also lists marriage for love, by payment and by capture. Kings and rich men had several wives. It lets widows and deserted wives marry again after a wait. A Greek account of 316 BC tells of an Indian officer's widow burning with him: a rare thing then.",
+     "es": "Elegían los padres, dentro del propio orden, aunque el Arthashastra también nombra el matrimonio por amor, por pago y por rapto. Reyes y ricos tenían varias esposas. Permite que viudas y abandonadas se casen de nuevo tras una espera. Un relato griego cuenta que en el 316 a. C. la viuda de un oficial indio ardió con él: algo raro entonces."
+    },
+    "childhood": {
+     "en": "Birth, naming, first rice and haircut had their rites, above all for sons. Brahmin boys went to live with a teacher; others learned their father's work early. The Arthashastra fines those who cause an abortion and parents who leave a child they could feed. Ashoka's edicts ask children, again and again, to obey father and mother.",
+     "es": "El nacimiento, el nombre, el primer arroz y el corte de pelo tenían sus ritos, sobre todo para los hijos varones. Los niños brahmanes se iban a vivir con un maestro; los demás aprendían pronto el trabajo del padre. El Arthashastra multa a quien causa un aborto y a los padres que abandonan a un hijo. Ashoka pide una y otra vez obedecer a padre y madre."
+    },
+    "strangers": {
+     "en": "Megasthenes says officers in the capital lodged foreigners, sent doctors to the sick, buried the dead and passed their goods to the family. They also watched them. Ashoka had edicts cut in Greek and Aramaic at Kandahar, and sent envoys to Greek kings. Brahmin books called outsiders mleccha, unclean.",
+     "es": "Megástenes dice que en la capital unos funcionarios alojaban a los extranjeros, mandaban médicos a los enfermos, enterraban a los muertos y enviaban sus bienes a la familia. También los vigilaban. Ashoka hizo grabar edictos en griego y arameo en Kandahar y mandó enviados a reyes griegos. Los libros brahmánicos llamaban mleccha, impuro, al de afuera."
+    },
+    "gender": {
+     "en": "The law books put a woman under father, husband and son, yet she could own her wedding gifts, and nuns lived without men. The Arthashastra fines sex between men, and forbids forcing any woman. It names eunuchs as palace servants and spies, and gives them no share of an inheritance.",
+     "es": "Los libros de leyes ponen a la mujer bajo el padre, el marido y el hijo, pero podía tener sus regalos de boda, y las monjas vivían sin hombres. El Arthashastra multa el sexo entre hombres y prohíbe forzar a ninguna mujer. Nombra a los eunucos como sirvientes de palacio y espías, y no les da parte en la herencia."
+    },
+    "belief": {
+     "en": "Brahmins offered animals and butter in fire; Buddhists, Jains and Ajivikas would not kill; most people honoured spirits of trees, snakes and springs. Ashoka, a Buddhist, banned animal sacrifice in his capital and cut the palace kitchen to two peacocks and a deer. He wrote that whoever runs down another's faith harms his own.",
+     "es": "Los brahmanes ofrecían animales y mantequilla al fuego; budistas, jainistas y ajivikas rechazaban matar; la mayoría honraba a espíritus de árboles, serpientes y manantiales. Ashoka se hizo budista, prohibió sacrificar animales en su capital y redujo la cocina real a dos pavos reales y un ciervo. Escribió que quien rebaja la fe ajena daña la suya."
+    },
+    "order": {
+     "en": "The king ruled through officers, governors and spies. Fines, mutilation and death were all used: Megasthenes tells of hands cut off for false witness. The Arthashastra makes penalties heavier the lower the culprit stood below the victim. Ashoka kept the death penalty, but gave the condemned three days to appeal or prepare.",
+     "es": "El rey gobernaba con funcionarios, gobernadores y espías. Había multas, mutilaciones y muerte: Megástenes habla de manos cortadas por falso testimonio. El Arthashastra agrava la pena cuanto más bajo está el culpable respecto de la víctima. Ashoka mantuvo la pena de muerte, pero dio a los condenados tres días para apelar o prepararse."
+    }
+   },
+   "surprise": [
+    {
+     "en": "Ashoka paid for wells, shade trees along the roads, and medical care for people and for animals.",
+     "es": "Ashoka hizo pozos, plantó árboles de sombra en los caminos y dio atención médica a personas y animales."
+    },
+    {
+     "en": "Megasthenes camped with some 400,000 people and says thefts came to under 200 drachmas a day.",
+     "es": "Megástenes acampó con unas 400 000 personas y dice que los robos no pasaban de 200 dracmas al día."
+    },
+    {
+     "en": "People did not sit down to eat together: each had a table with a golden bowl of rice, writes Megasthenes of the rich.",
+     "es": "No se sentaban a comer juntos: cada uno tenía su mesa con un cuenco de oro para el arroz, cuenta Megástenes de los ricos."
+    },
+    {
+     "en": "Ashoka's words were read aloud to crowds on set days, since most people could not read the pillars.",
+     "es": "Las palabras de Ashoka se leían en voz alta en días fijados, porque casi nadie podía leer los pilares."
+    }
+   ],
+   "sources": [
+    "R. Shamasastry (translator), Kautilya's Arthashastra (1915)",
+    "J. W. McCrindle (translator), Ancient India as Described by Megasthenes and Arrian (1877)",
+    "Ven. S. Dhammika (translator), The Edicts of King Asoka (1993)",
+    "Romila Thapar, Asoka and the Decline of the Mauryas (1961)",
+    "Upinder Singh, A History of Ancient and Early Medieval India (2008)"
+   ]
+  },
+  {
+   "id": "gupta",
+   "name": {
+    "en": "Gupta empire",
+    "es": "El Imperio gupta"
+   },
+   "icon": "🪷",
+   "profiles": [
+    "gupta-empire"
+   ],
+   "from": 320,
+   "to": 550,
+   "at": [
+    85.14,
+    25.61
+   ],
+   "place": {
+    "en": "Pataliputra, Ujjain and the plains of northern India",
+    "es": "Pataliputra, Ujjain y las llanuras del norte de la India"
+   },
+   "intro": {
+    "en": "Rich towns, guilds and monasteries in the age of the poet Kalidasa and the astronomer Aryabhata. The law books say how each birth should live; the plays, the Kamasutra and the Chinese pilgrim Faxian show that life did not always follow them.",
+    "es": "Ciudades ricas, gremios y monasterios en tiempos del poeta Kalidasa y del astrónomo Aryabhata. Los libros de leyes dicen cómo debe vivir cada nacimiento; el teatro, el Kamasutra y el peregrino chino Faxian muestran que la vida no siempre los seguía."
+   },
+   "v": {
+    "hand": "u",
+    "left": "f",
+    "alcohol": "f~",
+    "pork": "f~",
+    "dog": "f",
+    "greeting": [
+     "palms",
+     "bow"
+    ],
+    "mixed": "f",
+    "affection": "f",
+    "hair": "a",
+    "shoulders": "a",
+    "veil": "a~",
+    "arranged": "u",
+    "cousin": "f~",
+    "polygamy": "a~",
+    "cohabit": "f",
+    "divorce": "f~",
+    "young": "u",
+    "foreigner": "f~",
+    "gay": "f",
+    "gender": "a~",
+    "womanfree": "f~",
+    "faith": "f",
+    "slavery": "a",
+    "feud": "x",
+    "torture": "a",
+    "rank": "u",
+    "execution": "a~",
+    "bride": "u"
+   },
+   "notes": {
+    "alcohol": {
+     "en": "Faxian, about 400, says nobody drinks but the Chandalas. The plays and the Kamasutra show townspeople with wine. Brahmins were to abstain.",
+     "es": "Faxian dice, hacia el 400, que nadie bebe salvo los chandalas. El teatro y el Kamasutra muestran a gente de ciudad con vino. Los brahmanes debían abstenerse."
+    },
+    "pork": {
+     "en": "Faxian says the middle country kept no pigs or fowls and only Chandalas sold meat. Law books still list meats that may be eaten, so he saw one part of life.",
+     "es": "Faxian dice que en el país central no se criaban cerdos ni gallinas y que solo los chandalas vendían carne. Los libros de leyes aún enumeran carnes permitidas: él vio solo una parte."
+    },
+    "veil": {
+     "en": "In Kalidasa's play, Shakuntala comes before the king with her face veiled. It was a sign of rank or modesty, not a rule for all.",
+     "es": "En la obra de Kalidasa, Shakuntala llega ante el rey con el rostro velado. Era señal de rango o de recato, no una regla para todas."
+    },
+    "cousin": {
+     "en": "Northern law books forbade marrying kin on either side for several generations. In the south, cousins were a usual match.",
+     "es": "Los libros de leyes del norte prohibían casarse con parientes de ambos lados por varias generaciones. En el sur, casarse entre primos era corriente."
+    },
+    "polygamy": {
+     "en": "Kings and rich men took several wives, and the Kamasutra advises wives on living with others. Most men had one.",
+     "es": "Reyes y ricos tomaban varias esposas, y el Kamasutra aconseja a la esposa que convive con otras. La mayoría de los hombres tenía una."
+    },
+    "divorce": {
+     "en": "Narada's law book lets a wife take another husband in five cases, such as his death, long absence or impotence. Other books, Manu's above all, refuse it.",
+     "es": "El libro de leyes de Narada permite a la esposa tomar otro marido en cinco casos, como muerte, larga ausencia o impotencia. Otros, sobre todo el de Manu, lo niegan."
+    },
+    "young": {
+     "en": "Law books urged fathers to marry girls off before puberty. The plays and the Kamasutra show brides who are grown. Both happened.",
+     "es": "Los libros de leyes urgían al padre a casar a la hija antes de la pubertad. El teatro y el Kamasutra muestran novias ya crecidas. Hubo de las dos."
+    },
+    "foreigner": {
+     "en": "Law books forbade marrying outsiders or below one's birth, yet mixed matches are listed by name. A study of genes suggests mixing fell sharply about now; its date is debated.",
+     "es": "Los libros de leyes prohibían casarse con gente de afuera o de menor rango, pero dan nombre a cada mezcla. Un estudio genético sugiere que la mezcla cayó por entonces; se discute la fecha."
+    },
+    "gay": {
+     "en": "The Kamasutra describes sex between men without calling for punishment. Manu's law calls it a loss of caste in one verse and asks only for a bath in another.",
+     "es": "El Kamasutra describe el sexo entre hombres sin pedir castigo. La ley de Manu habla en un verso de perder la casta y en otro pide solo un baño."
+    },
+    "gender": {
+     "en": "The Kamasutra speaks of a \"third nature\", tritiya prakriti: some lived and dressed as women, others as men. Law books kept them from inheriting.",
+     "es": "El Kamasutra habla de una «tercera naturaleza», tritiya prakriti: unos vivían y vestían como mujeres, otros como hombres. Los libros de leyes les negaban la herencia."
+    },
+    "womanfree": {
+     "en": "Law books keep a woman under father, husband and son. Prabhavati Gupta ruled the Vakataka kingdom for her sons, and guild women gave gifts in their own name.",
+     "es": "Los libros de leyes ponen a la mujer bajo el padre, el marido y el hijo. Prabhavati Gupta gobernó el reino vakataka por sus hijos, y hubo mujeres que donaban en su nombre."
+    },
+    "faith": {
+     "en": "Hindus, Buddhists and Jains argued in public and kings gave to all three. But Narada bars an atheist, one who denies the next world, from being a witness.",
+     "es": "Hindúes, budistas y jainistas debatían en público y los reyes daban a los tres. Pero Narada no acepta como testigo al ateo, que niega el otro mundo."
+    },
+    "slavery": {
+     "en": "Narada's law book lists 15 kinds of slave: born in the house, bought, captured, pledged for debt, saved from famine and more. Most could be freed.",
+     "es": "El libro de Narada enumera 15 clases de esclavos: nacidos en la casa, comprados, cautivos, empeñados por deudas, salvados del hambre y más. Casi todos podían ser liberados."
+    },
+    "torture": {
+     "en": "When there were no witnesses, law books allow ordeals by balance, fire, water, poison or holy water. They were meant for grave charges.",
+     "es": "Si no había testigos, los libros de leyes admiten pruebas con balanza, fuego, agua, veneno o agua sagrada. Eran para acusaciones graves."
+    },
+    "rank": {
+     "en": "Birth fixed whom you married, what you did and how you were punished. Guild charters show silk weavers of Mandasor who also became soldiers and scholars.",
+     "es": "El nacimiento fijaba con quién te casabas, qué hacías y cómo te castigaban. Una inscripción de Mandasor habla de tejedores de seda que fueron también soldados y sabios."
+    },
+    "execution": {
+     "en": "Faxian says the king punished with fines and never with death. The play The Little Clay Cart shows a man led to execution through the streets with drums.",
+     "es": "Faxian dice que el rey castigaba con multas y nunca con la muerte. La obra El carrito de barro muestra a un hombre llevado al suplicio por las calles, con tambores."
+    }
+   },
+   "roles": [
+    {
+     "id": "king",
+     "icon": "👑",
+     "kind": "ruler",
+     "name": {
+      "en": "King's family",
+      "es": "Familia del rey"
+     },
+     "per1000": 1,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You are \"king of great kings\", with vassal rulers who send gifts and daughters. Your gold coins show you hunting a lion or playing the lute. You give land to Brahmins and to monasteries, and your victories are cut on an iron pillar that still does not rust. The Huns press on the north-west.",
+      "es": "Eres «rey de grandes reyes», con vasallos que mandan regalos e hijas. Tus monedas de oro te muestran cazando un león o tocando el laúd. Das tierras a brahmanes y monasterios, y tus victorias se graban en un pilar de hierro que aún no se oxida. Los hunos aprietan por el noroeste."
+     },
+     "her": {
+      "en": "Your marriage seals an alliance: the Guptas put Queen Kumaradevi on a coin. Widowed young, Prabhavati Gupta ruled for her sons for some 20 years.",
+      "es": "Tu boda sella una alianza: los Gupta pusieron a la reina Kumaradevi en una moneda. Prabhavati Gupta, viuda joven, gobernó por sus hijos unos 20 años."
+     }
+    },
+    {
+     "id": "brahmin",
+     "icon": "🕉️",
+     "kind": "priest",
+     "name": {
+      "en": "Brahmin, monk or nun",
+      "es": "Brahmán, monje o monja"
+     },
+     "per1000": 59,
+     "free": true,
+     "born": "either",
+     "life": {
+      "en": "You recite, teach, sit in court or keep a temple, one of the first built in stone. A king's gift of a village, written on copper plates, can feed your family for ever. As a Buddhist monk you live in a monastery with fields and servants of its own; at Nalanda, monks begin to gather to study.",
+      "es": "Recitas, enseñas, juzgas o cuidas un templo, de los primeros hechos en piedra. El regalo de una aldea, escrito en placas de cobre, puede alimentar a tu familia para siempre. Como monje budista vives en un monasterio con campos y sirvientes propios; en Nalanda empiezan a reunirse monjes a estudiar."
+     },
+     "her": {
+      "en": "A Brahmin's wife shares the household rites but does not learn the Veda. A Buddhist nun reads and teaches, ranked below every monk.",
+      "es": "La esposa del brahmán participa en los ritos de la casa, pero no aprende el Veda. La monja budista lee y enseña, por debajo de todo monje."
+     }
+    },
+    {
+     "id": "lord",
+     "icon": "🏇",
+     "kind": "noble",
+     "name": {
+      "en": "Officer, landlord or vassal lord",
+      "es": "Funcionario, terrateniente o señor vasallo"
+     },
+     "per1000": 20,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You hold a district for the king, command horsemen in long coats or collect rent from villages. Copper plates give you the right to dues and sometimes to unpaid labour. In town you are the Kamasutra's nagaraka, the man with time for music, flowers, baths and verse.",
+      "es": "Tienes un distrito a nombre del rey, mandas jinetes de casaca larga o cobras rentas a las aldeas. Placas de cobre te dan derecho a tributos y a veces a trabajo sin paga. En la ciudad eres el nagaraka del Kamasutra, el hombre con tiempo para música, flores, baños y versos."
+     },
+     "her": {
+      "en": "You learn to read, draw and sing, and run the stores and servants. You share your husband with other wives, and as a widow you should live plainly.",
+      "es": "Aprendes a leer, dibujar y cantar, y manejas la despensa y a los criados. Compartes al marido con otras esposas, y si enviudas debes vivir con sencillez."
+     }
+    },
+    {
+     "id": "merchant",
+     "icon": "🐫",
+     "kind": "merchant",
+     "name": {
+      "en": "Merchant or guild banker",
+      "es": "Mercader o banquero de gremio"
+     },
+     "per1000": 40,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You send cloth, pepper and gems by caravan and ship, and sit with other guild heads on the town council. Your guild keeps its own rules, lends money and holds gifts for temples. Faxian saw merchant families pay for a hospital where the poor, orphans and the crippled were fed and treated free.",
+      "es": "Mandas telas, pimienta y piedras preciosas en caravanas y barcos, y te sientas con otros jefes de gremio en el consejo de la ciudad. Tu gremio tiene reglas propias, presta dinero y guarda donaciones. Faxian vio a familias de mercaderes pagar un hospital donde a pobres, huérfanos y lisiados los atendían gratis."
+     },
+     "her": {
+      "en": "You keep the household accounts, as the Kamasutra advises. Inscriptions name merchants' wives and daughters who gave money for lamps and statues.",
+      "es": "Llevas las cuentas de la casa, como aconseja el Kamasutra. Hay inscripciones con nombres de mujeres de mercaderes que dieron dinero para lámparas y estatuas."
+     }
+    },
+    {
+     "id": "artisan",
+     "icon": "🧵",
+     "kind": "artisan",
+     "name": {
+      "en": "Craftsman, actor or performer",
+      "es": "Artesano, actor o artista"
+     },
+     "per1000": 90,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You weave silk, cast bronze, press oil or carve stone in your guild's quarter, and your son will do the same. When a guild of silk weavers moved to Mandasor, they paid for a temple of the Sun. Actors and dancers are loved on stage, yet law books will not take their word in court.",
+      "es": "Tejes seda, fundes bronce, prensas aceite o tallas piedra en el barrio de tu gremio, y tu hijo hará lo mismo. Cuando un gremio de tejedores de seda se mudó a Mandasor, pagó un templo del Sol. A actores y bailarines los aman en escena, pero los libros de leyes no aceptan su palabra en un juicio."
+     },
+     "her": {
+      "en": "You spin and dye beside the men. Courtesans learn music, verse and games; the most famous are rich and praised, and still cannot easily become wives.",
+      "es": "Hilas y tiñes junto a los hombres. Las cortesanas aprenden música, versos y juegos; las más famosas son ricas y admiradas, y aun así rara vez llegan a esposas."
+     }
+    },
+    {
+     "id": "farmer",
+     "icon": "🌾",
+     "kind": "peasant",
+     "name": {
+      "en": "Farmer",
+      "es": "Campesino"
+     },
+     "per1000": 590,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You grow rice, wheat, sugar cane and cotton and give about a sixth, more to some lords. Faxian says those on royal land pay part of the harvest and may go or stay as they like. But new gifts of villages to Brahmins and temples sometimes hand over the people who work there as well.",
+      "es": "Cultivas arroz, trigo, caña y algodón y entregas cerca de la sexta parte, más a algunos señores. Faxian dice que quien labra tierra del rey paga parte de la cosecha y se va o se queda si quiere. Pero al regalar aldeas a brahmanes y templos, a veces entregan también a quienes las trabajan."
+     },
+     "her": {
+      "en": "You weed, husk, cook and carry, and marry young. Your worth is counted in sons, but the fields could not be kept without you.",
+      "es": "Desyerbas, descascaras, cocinas y cargas, y te casas joven. Te valoran por los hijos varones, pero sin ti no se sostendrían los campos."
+     }
+    },
+    {
+     "id": "forest",
+     "icon": "🏹",
+     "kind": "hunter",
+     "name": {
+      "en": "Forest dweller or herder",
+      "es": "Gente del bosque o pastor"
+     },
+     "per1000": 70,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You live by hunting, honey, cattle and small clearings in the hills. King Samudragupta's pillar boasts that he made the forest kings his servants. As farms push into the woods, your people may be taken into the villages at the bottom of their order, or move further away.",
+      "es": "Vives de la caza, la miel, el ganado y pequeños claros en los cerros. El pilar del rey Samudragupta presume de haber hecho sus sirvientes a los reyes del bosque. Cuando los cultivos avanzan, a tu gente la pueden meter en las aldeas, en lo más bajo, o se va más lejos."
+     },
+     "her": {
+      "en": "You gather, trade and move more freely than village women. Goddesses of the forest find their way into village shrines.",
+      "es": "Recolectas, comercias y te mueves con más libertad que las mujeres de aldea. Diosas del bosque entran en los altares de los pueblos."
+     }
+    },
+    {
+     "id": "slave",
+     "icon": "⛓️",
+     "kind": "unfree",
+     "name": {
+      "en": "Slave",
+      "es": "Esclavo"
+     },
+     "per1000": 50,
+     "free": false,
+     "born": "either",
+     "life": {
+      "en": "You sweep, fetch water, massage and run errands in a rich house, or work its fields. Narada says slaves do the unclean work, and that one who saves the master's life goes free. At the freeing he breaks a jar on your shoulder, sprinkles you with water and says three times: you are no slave.",
+      "es": "Barres, traes agua, das masajes y haces mandados en una casa rica, o trabajas sus campos. Narada dice que al esclavo le toca el trabajo impuro, y que quien salva la vida del amo queda libre. Para liberarte rompe una vasija que llevas al hombro, te rocía con agua y dice tres veces: no eres esclavo."
+     },
+     "her": {
+      "en": "Your master may use you as he likes, whatever the books say. In The Little Clay Cart, a slave girl is freed by her mistress to marry the man she loves.",
+      "es": "El amo puede usarte como quiera, digan lo que digan los libros. En El carrito de barro, una joven esclava es liberada por su señora para casarse con quien ama."
+     }
+    },
+    {
+     "id": "chandala",
+     "icon": "🪵",
+     "kind": "outcast",
+     "name": {
+      "en": "Chandala, held untouchable",
+      "es": "Chandala, tenido por intocable"
+     },
+     "per1000": 80,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You live outside the walls. Faxian saw it: when Chandalas enter a town they strike a piece of wood, so that others can keep away. You fish, hunt, sell meat, burn the dead and clear away filth, work that others need and despise. Buddhist monasteries were open to you, at least in their rules.",
+      "es": "Vives fuera de las murallas. Faxian lo vio: al entrar en la ciudad, los chandalas golpean un palo para que los demás se aparten. Pescas, cazas, vendes carne, quemas a los muertos y retiras la suciedad, trabajos que otros necesitan y desprecian. Los monasterios budistas te admitían, al menos en sus reglas."
+     },
+     "her": {
+      "en": "You carry the same mark from birth and pass it on. Men of higher birth who come to you must do penance; nobody asks what it cost you.",
+      "es": "Llevas la misma marca desde que naces y la heredan tus hijos. Los hombres de más rango que te buscan deben hacer penitencia; nadie pregunta qué te costó a ti."
+     }
+    }
+   ],
+   "estimate": {
+    "en": "A guess: nobody counted. It follows Faxian, law books and land grants, and leans on farmers being the great majority. The share held untouchable is the least sure of all.",
+    "es": "Una conjetura: nadie contó. Sigue a Faxian, los libros de leyes y las donaciones de tierras, con los campesinos como gran mayoría. Lo menos seguro es cuántos eran tenidos por intocables."
+   },
+   "aspects": {
+    "marriage": {
+     "en": "Parents matched couples by birth and the stars, and the bride brought gifts that stayed hers. A love match had a name, gandharva, and shy approval in plays. Widows were to stay single. At Eran, a pillar of 510 tells of a soldier's wife who died on his pyre: one of the first records, of something still rare.",
+     "es": "Los padres unían a la pareja según nacimiento y astros, y la novia traía regalos que seguían siendo suyos. La boda por amor tenía nombre, gandharva, y cierto aplauso en el teatro. La viuda no debía volver a casarse. En Eran, un pilar del 510 cuenta que la esposa de un soldado murió en su pira: uno de los primeros registros, de algo aún raro."
+    },
+    "childhood": {
+     "en": "Rites marked conception, birth, naming and first solid food, richest for sons. Boys of the three upper orders received a thread and went to a teacher; craft boys served as apprentices, and Narada sets their terms in writing. Girls of good family learned at home. Buddhist and Jain teachers took pupils of any birth.",
+     "es": "Había ritos para la concepción, el nacimiento, el nombre y la primera comida, más ricos para los varones. Los niños de los tres órdenes altos recibían un cordón e iban con un maestro; los de oficio eran aprendices, con condiciones que Narada fija por escrito. Las niñas de buena familia aprendían en casa. Los maestros budistas y jainistas aceptaban a cualquiera."
+    },
+    "strangers": {
+     "en": "Pilgrims from China walked here for Buddhist books, and Faxian stayed for years to copy them and learn the language. Roman and Persian goods came by sea. Books called foreigners mleccha, below the four orders, yet Shaka families had long ruled in the west and taken Indian names. Hun raids brought real fear.",
+     "es": "Peregrinos de China llegaban a pie por libros budistas, y Faxian se quedó años para copiarlos y aprender la lengua. Por mar venían mercancías romanas y persas. Los libros llamaban mleccha al extranjero, por debajo de los cuatro órdenes, pero familias shakas habían gobernado el oeste con nombres indios. Los hunos sí dieron miedo."
+    },
+    "gender": {
+     "en": "A wife was to treat her husband as a god, says the law; the Kamasutra tells her to study its arts. It describes women who love women and men who love men, and a \"third nature\", some of them courtesans, some masseurs. Older translations wrote \"eunuch\", wrongly. Law books shut such people out of rites and inheritance.",
+     "es": "La esposa debía tratar al marido como a un dios, dice la ley; el Kamasutra le aconseja estudiar sus artes. Describe a mujeres que aman a mujeres, a hombres que aman a hombres y una «tercera naturaleza», gente que vivía como cortesana o dando masajes. Traducciones antiguas pusieron «eunuco», por error. La ley los excluía de ritos y herencias."
+    },
+    "belief": {
+     "en": "Devotion to Vishnu, Shiva and the Goddess grew, with images in the first stone temples. Buddhists and Jains had great monasteries, and one family could honour several faiths. Kings still had horses sacrificed. Tales tell of human victims offered to fierce gods; no record of the time proves it was done.",
+     "es": "Crecía la devoción a Vishnu, Shiva y la Diosa, con imágenes en los primeros templos de piedra. Budistas y jainistas tenían grandes monasterios, y una familia podía honrar varias fes. Los reyes aún hacían sacrificar caballos. Hay cuentos de víctimas humanas ofrecidas a dioses terribles; ningún registro de la época prueba que se hiciera."
+    },
+    "order": {
+     "en": "The king ruled with vassals, district officers and town councils of merchants and craftsmen. Faxian says people paid fines and, only for repeated revolt, lost the right hand. Law books list worse, by birth: a Brahmin was banished where a Shudra died. Guilds, castes and villages settled most quarrels.",
+     "es": "El rey gobernaba con vasallos, jefes de distrito y consejos de mercaderes y artesanos. Faxian dice que se pagaban multas y que, solo por rebelión repetida, se perdía la mano derecha. Los libros de leyes prevén cosas peores, según el nacimiento: al brahmán, destierro; al shudra, muerte. Gremios, castas y aldeas resolvían casi todos los pleitos."
+    }
+   },
+   "surprise": [
+    {
+     "en": "Faxian says small daily shopping was paid in cowries, shells brought from the Indian Ocean.",
+     "es": "Faxian dice que las compras pequeñas se pagaban con cauríes, conchas traídas del océano Índico."
+    },
+    {
+     "en": "In Pataliputra's free hospital, writes Faxian, doctors gave the poor food and medicine until they could go home.",
+     "es": "En el hospital gratuito de Pataliputra, escribe Faxian, los médicos daban a los pobres comida y remedios hasta que podían irse."
+    },
+    {
+     "en": "Aryabhata wrote in 499 that the Earth turns on itself, and worked out the length of the year to within minutes.",
+     "es": "Aryabhata escribió en 499 que la Tierra gira sobre sí misma, y calculó la duración del año con minutos de error."
+    },
+    {
+     "en": "A man about town, says the Kamasutra, should bathe every day, chew betel, keep a lute on the wall and teach his parrots to talk.",
+     "es": "El hombre de mundo, dice el Kamasutra, debe bañarse a diario, mascar betel, tener un laúd en la pared y enseñar a hablar a sus loros."
+    }
+   ],
+   "sources": [
+    "James Legge (translator), A Record of Buddhistic Kingdoms, by Fa-Hien (1886)",
+    "Julius Jolly (translator), The Minor Law-Books: Narada, Brihaspati (1889)",
+    "Wendy Doniger and Sudhir Kakar (translators), Kamasutra (2002)",
+    "Upinder Singh, A History of Ancient and Early Medieval India (2008)",
+    "Analabha Basu et al., Genomic reconstruction of the history of extant populations of India (2016)"
+   ]
+  },
+  {
+   "id": "chola",
+   "name": {
+    "en": "Chola kingdom",
+    "es": "El reino chola"
+   },
+   "icon": "🛕",
+   "profiles": [
+    "tamil-kingdoms"
+   ],
+   "from": 985,
+   "to": 1279,
+   "at": [
+    79.13,
+    10.78
+   ],
+   "place": {
+    "en": "Thanjavur and the Kaveri delta, south India",
+    "es": "Thanjavur y el delta del Kaveri, sur de la India"
+   },
+   "intro": {
+    "en": "Rice fields, village assemblies and towering granite temples in the Tamil country. People here speak through thousands of inscriptions on temple walls: gifts, taxes, sales and quarrels, told mostly by those who had something to give.",
+    "es": "Arrozales, asambleas de aldea y enormes templos de granito en el país tamil. La gente habla por miles de inscripciones en los muros de los templos: donaciones, impuestos, ventas y pleitos, contados sobre todo por quienes tenían algo que dar."
+   },
+   "v": {
+    "shoes": "f",
+    "hand": "u",
+    "left": "f",
+    "alcohol": "f~",
+    "greeting": [
+     "palms",
+     "bow"
+    ],
+    "mixed": "f",
+    "affection": "f",
+    "hair": "u",
+    "shoulders": "u",
+    "beach": "a",
+    "arranged": "u",
+    "cousin": "u~",
+    "polygamy": "a~",
+    "cohabit": "f",
+    "divorce": "f",
+    "young": "u",
+    "womanfree": "a~",
+    "childwork": "a",
+    "slavery": "a",
+    "sacrifice": "a~",
+    "feud": "x",
+    "torture": "a",
+    "rank": "u",
+    "execution": "a",
+    "bride": "u"
+   },
+   "notes": {
+    "left": {
+     "en": "Marco Polo, about 1292, says people on this coast eat only with the right hand, and drink without letting the cup touch their lips.",
+     "es": "Marco Polo dice, hacia 1292, que en esta costa se come solo con la mano derecha y se bebe sin que el vaso toque los labios."
+    },
+    "alcohol": {
+     "en": "Chau Ju-kua writes that the king drank no wine, and Marco Polo that a drinker could not stand surety. Other groups drew and sold palm toddy.",
+     "es": "Chau Ju-kua escribe que el rey no bebía vino, y Marco Polo que el bebedor no servía de fiador. Otros grupos sacaban y vendían vino de palma."
+    },
+    "shoulders": {
+     "en": "Marco Polo says everybody, the king included, wore only a cloth round the waist, the king with jewels as well. Bronzes show the same.",
+     "es": "Marco Polo dice que todos, incluido el rey, llevaban solo una tela a la cintura, el rey además con joyas. Los bronces muestran lo mismo."
+    },
+    "cousin": {
+     "en": "A mother's brother's child was the match many families looked for, kings too. Brahmin books from the north disapproved.",
+     "es": "El hijo o la hija del hermano de la madre era la pareja que buscaban muchas familias, también las reales. Los libros brahmánicos del norte lo veían mal."
+    },
+    "polygamy": {
+     "en": "Kings and lords had several wives, and inscriptions name many queens. For most people one wife was the rule.",
+     "es": "Reyes y señores tenían varias esposas, y las inscripciones nombran a muchas reinas. Para casi todos, lo normal era una sola."
+    },
+    "young": {
+     "en": "Law books urged marriage before puberty, for Brahmins above all. Inscriptions hardly ever give a bride's age, so how many did so is not known.",
+     "es": "Los libros de leyes urgían a casarse antes de la pubertad, sobre todo a los brahmanes. Las inscripciones casi nunca dan la edad de la novia: no se sabe cuántas."
+    },
+    "womanfree": {
+     "en": "Women of means owned land, sold it and gave it to temples in their own name. Poorer women appear as workers, and seldom by name.",
+     "es": "Las mujeres con recursos tenían tierras, las vendían y las donaban a templos en su propio nombre. Las pobres figuran como trabajadoras, casi nunca con nombre."
+    },
+    "childwork": {
+     "en": "Marco Polo says merchants sent boys of 13 out with a few coins to trade for themselves. Children sold or given to temples worked there.",
+     "es": "Marco Polo dice que los mercaderes mandaban a sus hijos de 13 años, con unas monedas, a comerciar por su cuenta. Los niños vendidos o dados a templos trabajaban allí."
+    },
+    "slavery": {
+     "en": "Inscriptions record people sold or given to temples, some marked with a trident. In famine, whole families sold themselves and their descendants.",
+     "es": "Las inscripciones registran a personas vendidas o dadas a templos, algunas marcadas con un tridente. En las hambrunas, familias enteras se vendían con sus descendientes."
+    },
+    "sacrifice": {
+     "en": "Carvings show warriors offering their own head to the goddess, and a few inscriptions name such men. It was rare and said to be of their own will.",
+     "es": "Hay relieves de guerreros que ofrecen su propia cabeza a la diosa, y unas pocas inscripciones los nombran. Era raro y, según ellas, por propia voluntad."
+    },
+    "feud": {
+     "en": "Killings came before assemblies and officers. Many killers, above all when it was not meant, had to give a temple 96 sheep to feed a lamp for ever.",
+     "es": "Las muertes se juzgaban ante asambleas y oficiales. Muchos culpables, sobre todo sin intención, debían dar a un templo 96 ovejas para mantener una lámpara por siempre."
+    },
+    "torture": {
+     "en": "A hot iron could decide if a village accountant told the truth. In one case a woman killed herself after an ordeal, and the officer was fined 32 coins.",
+     "es": "Un hierro al rojo podía decidir si el contador de la aldea decía la verdad. Una mujer se mató tras una prueba así, y al oficial lo multaron con 32 monedas."
+    },
+    "rank": {
+     "en": "Hamlets of Paraiyars and craftsmen stood apart from the village. Artisans needed a royal grant to wear sandals or plaster their houses.",
+     "es": "Los caseríos de paraiyares y de artesanos estaban aparte de la aldea. Los artesanos necesitaron un permiso real para usar sandalias o enlucir sus casas."
+    },
+    "execution": {
+     "en": "Chau Ju-kua says light crimes earned 50 to 100 blows, and grave ones beheading or trampling by an elephant. Inscriptions mostly show fines.",
+     "es": "Chau Ju-kua dice que los delitos leves costaban de 50 a 100 golpes, y los graves, la decapitación o ser aplastado por un elefante. Las inscripciones muestran sobre todo multas."
+    }
+   },
+   "roles": [
+    {
+     "id": "king",
+     "icon": "👑",
+     "kind": "ruler",
+     "name": {
+      "en": "King's family",
+      "es": "Familia del rey"
+     },
+     "per1000": 1,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You are called \"king of kings\". You lead wars into Sri Lanka and send a fleet as far as Sumatra, then give the plunder to a temple that touches the clouds. Marco Polo saw a creditor draw a circle round a king of this coast, who did not step out until he had paid.",
+      "es": "Te llaman «rey de reyes». Llevas la guerra a Sri Lanka y mandas una flota hasta Sumatra, y luego das el botín a un templo que toca las nubes. Marco Polo vio a un acreedor trazar un círculo alrededor de un rey de esta costa, que no salió de él hasta pagar."
+     },
+     "her": {
+      "en": "Sembiyan Mahadevi, a widowed queen, rebuilt temples in stone for decades. A few queens burned with their husbands; inscriptions praise it as unusual.",
+      "es": "Sembiyan Mahadevi, reina viuda, rehízo templos en piedra durante décadas. Unas pocas reinas ardieron con el marido; las inscripciones lo alaban como algo fuera de lo común."
+     }
+    },
+    {
+     "id": "brahmin",
+     "icon": "🕉️",
+     "kind": "priest",
+     "name": {
+      "en": "Brahmin of a gifted village",
+      "es": "Brahmán de aldea donada"
+     },
+     "per1000": 49,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You live in a village given to Brahmins, tax free, and share its running. At Uttaramerur, by rules of 921, committees were drawn by lot from names in a pot, among men who owned land and knew the Veda. Whoever stole or hid his accounts was shut out, with his kin.",
+      "es": "Vives en una aldea donada a brahmanes, sin impuestos, y participas en su gobierno. En Uttaramerur, por reglas del 921, los comités se sorteaban con nombres en una olla, entre hombres con tierra que conocían el Veda. El que robaba o no rendía cuentas quedaba excluido, con sus parientes."
+     },
+     "her": {
+      "en": "You marry very young, cook to strict rules of purity and cannot sit in the assembly. As a widow you may not marry again.",
+      "es": "Te casas muy joven, cocinas con reglas estrictas de pureza y no puedes estar en la asamblea. Si enviudas, no te vuelves a casar."
+     }
+    },
+    {
+     "id": "vellala",
+     "icon": "🌾",
+     "kind": "peasant",
+     "name": {
+      "en": "Vellala landholder",
+      "es": "Terrateniente vellala"
+     },
+     "per1000": 150,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "Your family holds rice land by the canal and speaks for the village in the district assembly. You organise the water, collect the king's tax and give sheep or land to the temple, where your name is cut in stone. Law books place you among Shudras; here you are one of the masters.",
+      "es": "Tu familia tiene arrozales junto al canal y habla por la aldea en la asamblea del distrito. Organizas el agua, cobras el impuesto del rey y das ovejas o tierras al templo, donde graban tu nombre en piedra. Los libros de leyes te ponen entre los shudras; aquí eres de los que mandan."
+     },
+     "her": {
+      "en": "You may own land from your parents and give it away. Your name stands on temple walls beside your husband's, and sometimes without it.",
+      "es": "Puedes tener tierras de tus padres y donarlas. Tu nombre está en los muros del templo junto al de tu marido, y a veces sin él."
+     }
+    },
+    {
+     "id": "merchant",
+     "icon": "🐘",
+     "kind": "merchant",
+     "name": {
+      "en": "Merchant of the great guilds",
+      "es": "Mercader de los grandes gremios"
+     },
+     "per1000": 30,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You travel with armed guards in guilds like the Five Hundred, carrying pepper, cloth, horses, pearls and gems. A stone in Sumatra and a Tamil temple in China were set up by people like you. Muslim, Jewish and Chinese traders have their own quarters in the ports.",
+      "es": "Viajas con guardias armados en gremios como el de los Quinientos, con pimienta, telas, caballos, perlas y piedras preciosas. Gente como tú dejó una piedra escrita en Sumatra y un templo tamil en China. Comerciantes musulmanes, judíos y chinos tienen sus barrios en los puertos."
+     },
+     "her": {
+      "en": "You run the house and shop for months while he is at sea, and your jewels are the family's savings.",
+      "es": "Manejas la casa y la tienda durante meses mientras él está en el mar, y tus joyas son los ahorros de la familia."
+     }
+    },
+    {
+     "id": "templewoman",
+     "icon": "🪔",
+     "kind": "servant",
+     "name": {
+      "en": "Woman of the temple",
+      "es": "Mujer del templo"
+     },
+     "per1000": 10,
+     "free": true,
+     "born": "either", "only": "woman",
+     "life": {
+      "en": "Rajaraja brought 400 women to his great temple at Thanjavur and gave each a house and a yearly share of rice. You sing, dance, carry lamps or string flowers, and may own property and make gifts. \"Daughter of god\" is a title of honour here. Later ideas of temple prostitutes do not fit these records.",
+      "es": "Rajaraja llevó 400 mujeres a su gran templo de Thanjavur y dio a cada una casa y una ración anual de arroz. Cantas, bailas, llevas lámparas o ensartas flores, y puedes tener bienes y donar. «Hija del dios» es aquí un título de honor. La idea posterior de la prostituta del templo no encaja con estos registros."
+     },
+     "her": {
+      "en": "Some of you marry; an inscription of 1049 names one with her husband. Others were sold or given as girls, branded, and had no say in it.",
+      "es": "Algunas se casan; una inscripción de 1049 nombra a una con su marido. A otras las vendieron o entregaron de niñas, las marcaron, y nadie les preguntó."
+     }
+    },
+    {
+     "id": "artisan",
+     "icon": "🔨",
+     "kind": "artisan",
+     "name": {
+      "en": "Smith, carver, weaver or oil presser",
+      "es": "Herrero, tallista, tejedor o aceitero"
+     },
+     "per1000": 90,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You cast bronze gods in wax and clay, one mould for each, or weave cotton for export. You live in the craftsmen's quarter and pay tax on loom or forge. Trades are ranged into \"right hand\" and \"left hand\" groups that sometimes come to blows: about 1071 a village was burned.",
+      "es": "Fundes dioses de bronce con cera y barro, un molde para cada uno, o tejes algodón para exportar. Vives en el barrio de artesanos y pagas impuesto por el telar o la fragua. Los oficios se dividen en grupos de «mano derecha» y «mano izquierda» que a veces llegan a pelear: hacia 1071 ardió una aldea."
+     },
+     "her": {
+      "en": "You spin, sort and finish for the family workshop. For making temple garlands, one record gives women half of what men got.",
+      "es": "Hilas, clasificas y rematas en el taller de la familia. Por hacer guirnaldas para el templo, un registro da a las mujeres la mitad que a los hombres."
+     }
+    },
+    {
+     "id": "tenant",
+     "icon": "🐃",
+     "kind": "peasant",
+     "name": {
+      "en": "Tenant farmer, herder or fisher",
+      "es": "Arrendatario, pastor o pescador"
+     },
+     "per1000": 440,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You plough wet fields behind buffaloes and give up a good part of the rice: to the landholder, the king and the temple. Bad rain or a new tax can make you leave, and villages did threaten to leave. Unpaid work on canals is due too. The temple feast is your holiday, your theatre and your bank.",
+      "es": "Aras el arrozal inundado tras los búfalos y entregas buena parte del arroz: al dueño, al rey y al templo. Una mala lluvia o un impuesto nuevo puede hacer que te vayas, y hubo aldeas que amenazaron con irse. También debes trabajo sin paga en los canales. La fiesta del templo es tu descanso, tu teatro y tu banco."
+     },
+     "her": {
+      "en": "You transplant the seedlings bent double in the water, a woman's task, and carry milk or fish to sell.",
+      "es": "Trasplantas los brotes doblada sobre el agua, tarea de mujeres, y llevas leche o pescado a vender."
+     }
+    },
+    {
+     "id": "paraiyar",
+     "icon": "🥁",
+     "kind": "outcast",
+     "name": {
+      "en": "Paraiyar field worker",
+      "es": "Trabajador paraiyar del campo"
+     },
+     "per1000": 180,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You live in a separate hamlet, the paraicceri, and bury your dead in a separate ground. You plough, watch the harvest, beat the drum and tan hides on other people's land, tied to it by custom and debt. Inscriptions rarely speak of you except to say your hamlet pays no tax.",
+      "es": "Vives en un caserío aparte, el paraicceri, y entierras a los tuyos en otro terreno. Aras, cuidas la cosecha, tocas el tambor y curtes cueros en tierra ajena, atado a ella por la costumbre y las deudas. Las inscripciones casi solo te nombran para decir que tu caserío no paga impuesto."
+     },
+     "her": {
+      "en": "You weed and harvest for grain, not coin. The saints' songs praise a few of low birth, like Nandan; not one is a Paraiyar woman.",
+      "es": "Desyerbas y cosechas por grano, no por dinero. Los cantos de los santos alaban a algunos de origen bajo, como Nandan; ninguna es una mujer paraiyar."
+     }
+    },
+    {
+     "id": "slave",
+     "icon": "⛓️",
+     "kind": "unfree",
+     "name": {
+      "en": "Slave of a temple or a household",
+      "es": "Esclavo de un templo o de una casa"
+     },
+     "per1000": 50,
+     "free": false,
+     "born": "either",
+     "life": {
+      "en": "You were sold in a famine, taken in war, given by a master or born to it. Some were branded with the god's trident, or with the king's seal in the palace. In 1088 women of a temple, wrongly taken by the palace, had one mark struck out and the other put on. Records also tell of slaves who refused.",
+      "es": "Te vendieron en una hambruna, te tomaron en guerra, te donó un amo o naciste así. A algunos los marcaban con el tridente del dios, o con el sello del rey en palacio. En 1088, a mujeres de un templo que el palacio se había llevado sin derecho les borraron una marca y les pusieron la otra. También hubo esclavos que se negaron."
+     },
+     "her": {
+      "en": "You husk rice, clean and cook, or serve in the palace quarters, where many women had been taken in war. Your children belong to the same owner.",
+      "es": "Descascaras arroz, limpias y cocinas, o sirves en los recintos del palacio, adonde llevaron a muchas mujeres tomadas en guerra. Tus hijos son del mismo dueño."
+     }
+    }
+   ],
+   "estimate": {
+    "en": "A guess from inscriptions, which name donors far more often than workers, and from later village lists. The shares of Paraiyars, tenants and slaves are the least sure.",
+    "es": "Una conjetura a partir de inscripciones, que nombran a donantes mucho más que a trabajadores, y de listas de aldeas posteriores. Lo menos seguro son paraiyares, arrendatarios y esclavos."
+   },
+   "aspects": {
+    "marriage": {
+     "en": "Families married within their caste, often to a cousin. Chau Ju-kua says a go-between brought a ring, and the groom's side gave land, cloth and betel. Fathers gave daughters land to keep. Some widows, mostly royal, burned on the pyre. In one inscription a woman curses anyone who tries to talk her out of it: so some tried.",
+     "es": "Las familias se casaban dentro de su casta, a menudo con un primo. Chau Ju-kua dice que una casamentera llevaba un anillo y la familia del novio daba tierras, telas y betel. Los padres daban tierras a las hijas. Algunas viudas, casi todas reales, ardieron en la pira. En una inscripción, una mujer maldice a quien quiera disuadirla: o sea que lo intentaban."
+    },
+    "childhood": {
+     "en": "Marco Polo says the hour of each birth was written down for the astrologers. Boys of Brahmin villages studied in temple colleges that gave free rice and beds. Most children herded, weeded or learned the family craft. In famine some were sold. When a boy of six killed another by accident, his father paid for half a lamp.",
+     "es": "Marco Polo dice que se anotaba la hora de cada nacimiento para los astrólogos. En las aldeas brahmánicas los niños estudiaban en colegios de templo, con arroz y cama gratis. Los demás cuidaban animales, desyerbaban o aprendían el oficio. En las hambrunas vendían a algunos. Un niño de seis años mató a otro sin querer, y su padre pagó media lámpara."
+    },
+    "strangers": {
+     "en": "Ports lived from strangers. A king of Srivijaya paid for a Buddhist monastery at Nagapattinam, and the Cholas gave it villages. Arab, Jewish and Chinese merchants had their streets. War was another matter: Sri Lanka's chronicle says the Cholas sacked the monasteries of Anuradhapura, and armies brought home captives.",
+     "es": "Los puertos vivían de los forasteros. Un rey de Srivijaya pagó un monasterio budista en Nagapattinam, y los Chola le dieron aldeas. Mercaderes árabes, judíos y chinos tenían sus calles. La guerra era otra cosa: la crónica de Sri Lanka dice que los Chola saquearon los monasterios de Anuradhapura, y los ejércitos traían cautivos."
+    },
+    "gender": {
+     "en": "Women gave land, lamps and gold, but sat in no assembly. Leslie Orr counted 304 Chola inscriptions with temple women: mostly donors, and only four are called dancers. The Tamil word pedi, for people between man and woman, is older than this time. Of love between men or between women the inscriptions say nothing.",
+     "es": "Las mujeres daban tierras, lámparas y oro, pero no entraban en las asambleas. Leslie Orr contó 304 inscripciones chola con mujeres del templo: casi todas donantes, y solo a cuatro las llaman bailarinas. La palabra tamil pedi, para personas entre hombre y mujer, es más antigua. Del amor entre hombres o entre mujeres, las inscripciones no dicen nada."
+    },
+    "belief": {
+     "en": "Shiva and Vishnu were kings with palaces of stone: woken, bathed, fed and carried through the streets. Hymns in Tamil sang of love for god open to all births, though not all could enter. Buddhists and Jains had their houses too. Village goddesses took cocks and goats. Animals were the usual blood offering.",
+     "es": "Shiva y Vishnu eran reyes con palacios de piedra: los despertaban, bañaban, alimentaban y sacaban por las calles. Los himnos en tamil cantaban un amor a dios abierto a todo nacimiento, aunque no todos podían entrar. Budistas y jainistas también tenían sus casas. A las diosas de aldea les daban gallos y cabras, la ofrenda de sangre habitual."
+    },
+    "order": {
+     "en": "The king's officers surveyed the land and took their share. Below them, assemblies of landholders and Brahmins ran canals, tanks, taxes and trials, with written minutes. Fines were usual, often as a lamp for the god. Birth decided the street you lived in and even your burning ground. Workers had no voice in these assemblies.",
+     "es": "Los oficiales del rey medían la tierra y cobraban su parte. Debajo, asambleas de propietarios y brahmanes manejaban canales, estanques, impuestos y juicios, con actas escritas. Lo normal era la multa, a menudo una lámpara para el dios. El nacimiento decidía tu calle y hasta el lugar donde te quemaban. Los trabajadores no tenían voz allí."
+    }
+   },
+   "surprise": [
+    {
+     "en": "Temples worked as banks: they lent gold to villages and lived on the interest, all written on the walls.",
+     "es": "Los templos funcionaban como bancos: prestaban oro a las aldeas y vivían del interés, todo escrito en los muros."
+    },
+    {
+     "en": "Committee members at Uttaramerur were chosen by lot, by a child who drew palm-leaf tickets from a pot, and served for one year.",
+     "es": "En Uttaramerur los miembros de los comités salían por sorteo: un niño sacaba hojas de palma de una olla, y el cargo duraba un año."
+    },
+    {
+     "en": "A debtor could be held inside a circle drawn on the ground, writes Marco Polo. To step out unpaid was a crime.",
+     "es": "A un deudor se lo podía retener dentro de un círculo trazado en el suelo, escribe Marco Polo. Salir sin pagar era delito."
+    },
+    {
+     "en": "Marco Polo says seafarers were not accepted as sureties: a man who trusted his life to the sea was thought reckless.",
+     "es": "Marco Polo dice que no se aceptaba a los marinos como fiadores: a quien confiaba su vida al mar lo tenían por temerario."
+    }
+   ],
+   "sources": [
+    "K. A. Nilakanta Sastri, The Colas (1955)",
+    "Leslie C. Orr, Donors, Devotees, and Daughters of God: Temple Women in Medieval Tamilnadu (2000)",
+    "F. Hirth and W. W. Rockhill (translators), Chau Ju-kua: His Work on the Chinese and Arab Trade (1911)",
+    "Henry Yule (translator), The Book of Ser Marco Polo (1903)",
+    "Daud Ali, War, Servitude, and the Imperial Household: Palace Women in the Chola Empire (2006)"
+   ]
+  },
+  {
+   "id": "mughal",
+   "name": {
+    "en": "Mughal empire",
+    "es": "El Imperio mogol"
+   },
+   "icon": "🕌",
+   "profiles": [
+    "mughal-empire"
+   ],
+   "from": 1556,
+   "to": 1707,
+   "at": [
+    78.02,
+    27.18
+   ],
+   "place": {
+    "en": "Agra, Delhi, Lahore and most of India",
+    "es": "Agra, Delhi, Lahore y casi toda la India"
+   },
+   "intro": {
+    "en": "One of the richest empires of its day, ruled by Muslim emperors of Central Asian descent over a mostly Hindu people. We know it from the court's own books, such as Abu'l-Fazl's, and from European visitors who understood only part of what they saw.",
+    "es": "Uno de los imperios más ricos de su época: emperadores musulmanes de origen centroasiático y un pueblo en su mayoría hindú. Lo conocemos por los libros de la corte, como los de Abu'l-Fazl, y por viajeros europeos que entendían solo una parte de lo que veían."
+   },
+   "v": {
+    "shoes": "f",
+    "hand": "u",
+    "left": "f",
+    "alcohol": "xu",
+    "pork": "f~",
+    "dog": "f",
+    "greeting": [
+     "palms",
+     "bow"
+    ],
+    "mixed": "f",
+    "affection": "f",
+    "haggle": "u",
+    "hat": "u",
+    "shoulders": "f",
+    "hair": "f",
+    "veil": "a~",
+    "arranged": "u",
+    "cousin": "a~",
+    "polygamy": "a~",
+    "cohabit": "f",
+    "divorce": "f~",
+    "young": "u",
+    "foreigner": "f~",
+    "gay": "xa",
+    "gender": "a",
+    "womanfree": "f",
+    "childwork": "u",
+    "faith": "f",
+    "ruler": "x",
+    "slavery": "a",
+    "sacrifice": "f~",
+    "expose": "xa",
+    "feud": "f",
+    "torture": "a",
+    "rank": "u~",
+    "execution": "u",
+    "bride": "u"
+   },
+   "notes": {
+    "alcohol": {
+     "en": "Islamic law forbids wine, and Jahangir banned making it. He also wrote that he had drunk up to 20 cups a day. Many nobles, soldiers and villagers drank.",
+     "es": "La ley islámica prohíbe el vino, y Jahangir vetó su fabricación. También escribió que llegó a beber 20 copas al día. Bebían muchos nobles, soldados y campesinos."
+    },
+    "pork": {
+     "en": "Forbidden to Muslims and avoided by most Hindus of high caste. Rajputs hunted and ate wild boar.",
+     "es": "Prohibido para los musulmanes y evitado por casi todos los hindúes de casta alta. Los rajputs cazaban y comían jabalí."
+    },
+    "veil": {
+     "en": "Wives of rich Muslims and Rajputs lived behind curtains and went out covered. Village women and most working Hindu women showed their faces.",
+     "es": "Las esposas de musulmanes ricos y de rajputs vivían tras cortinas y salían cubiertas. Las campesinas y casi todas las hindúes que trabajaban iban con la cara descubierta."
+    },
+    "cousin": {
+     "en": "Common among Muslims, though Akbar spoke against it. Most Hindus of the north would not marry kin at all; in the south many did.",
+     "es": "Común entre musulmanes, aunque Akbar hablaba en contra. Casi ningún hindú del norte se casaba con parientes; en el sur, muchos sí."
+    },
+    "polygamy": {
+     "en": "Muslim law allows four wives, and nobles kept many more women. Akbar said one was enough. European visitors noted that most Hindus had one wife.",
+     "es": "La ley musulmana permite cuatro esposas, y los nobles tenían muchas más mujeres. Akbar decía que bastaba una. Los viajeros vieron que casi todos los hindúes tenían una."
+    },
+    "divorce": {
+     "en": "Muslims could divorce, before a judge if they disagreed. Among Hindus of high caste marriage was for life; many lower castes let couples part.",
+     "es": "Los musulmanes podían divorciarse, ante un juez si no había acuerdo. Entre hindúes de casta alta el matrimonio era para siempre; muchas castas bajas permitían separarse."
+    },
+    "young": {
+     "en": "Hindu children were married at about 6 or 7 and lived together from about 12, says Edward Terry. Akbar ordered 14 for girls and 16 for boys, with little effect.",
+     "es": "Los niños hindúes se casaban a los 6 o 7 años y vivían juntos desde los 12, dice Edward Terry. Akbar mandó 14 para ellas y 16 para ellos, con poco efecto."
+    },
+    "foreigner": {
+     "en": "Akbar and his heirs married Rajput princesses, who could keep their gods. For ordinary people, a match across faith or caste was rare and disliked.",
+     "es": "Akbar y sus herederos se casaron con princesas rajputs, que podían conservar sus dioses. Entre la gente común, casarse fuera de la fe o la casta era raro y mal visto."
+    },
+    "gay": {
+     "en": "Islamic law forbade it and trials are hardly known. Poets wrote of love for young men, and the poet Sarmad lived openly with Abhai Chand.",
+     "es": "La ley islámica lo prohibía y casi no se conocen juicios. Los poetas cantaban el amor por jóvenes varones, y el poeta Sarmad vivió abiertamente con Abhai Chand."
+    },
+    "gender": {
+     "en": "Eunuchs called khwajasara, cut as slave boys, guarded harems and some led armies. Hijras, another group, are barely mentioned in the records.",
+     "es": "Los eunucos llamados khwajasara, castrados de niños como esclavos, cuidaban harenes y algunos mandaron ejércitos. De las hijras, otro grupo, apenas se habla."
+    },
+    "slavery": {
+     "en": "Mostly house servants, concubines and eunuchs. In 1562 Akbar forbade enslaving the families of beaten enemies, but it went on.",
+     "es": "Sobre todo sirvientes de casa, concubinas y eunucos. En 1562 Akbar prohibió esclavizar a las familias de los vencidos, pero se siguió haciendo."
+    },
+    "sacrifice": {
+     "en": "Some widows burned with their husbands, Rajputs above all. Akbar forbade forcing them. Pelsaert wrote that \"hundreds, or even thousands\" did not, without blame.",
+     "es": "Algunas viudas ardían con el marido, sobre todo rajputs. Akbar prohibió obligarlas. Pelsaert escribió que «cientos, o hasta miles» no lo hacían, sin reproche."
+    },
+    "expose": {
+     "en": "Jahangir heard that poor families at Rajaur, near Kashmir, strangled newborn girls. He made it a crime punished by death. How far his order reached is not known.",
+     "es": "Jahangir oyó que en Rajaur, cerca de Cachemira, familias pobres estrangulaban a las niñas recién nacidas. Lo castigó con la muerte. No se sabe si lo obedecieron."
+    },
+    "torture": {
+     "en": "Pelsaert says the officers of a dead lord were tortured until they told where his money was. Islamic judges did not accept a confession made under force.",
+     "es": "Pelsaert dice que a los empleados de un señor muerto los torturaban hasta que decían dónde estaba su dinero. Los jueces islámicos no admitían una confesión forzada."
+    },
+    "rank": {
+     "en": "Castes did not marry one another, and sons took their father's trade. At court a slave or a newcomer from Persia could still rise to governor.",
+     "es": "Las castas no se casaban entre sí, y el hijo seguía el oficio del padre. En la corte, en cambio, un esclavo o un recién llegado de Persia podía llegar a gobernador."
+    },
+    "execution": {
+     "en": "English visitors say the emperor judged in public every day and had sentences carried out on Tuesdays, some by elephants, before a crowd.",
+     "es": "Viajeros ingleses cuentan que el emperador juzgaba en público a diario y que los martes se cumplían las penas, algunas con elefantes, ante la multitud."
+    }
+   },
+   "roles": [
+    {
+     "id": "emperor",
+     "icon": "👑",
+     "kind": "ruler",
+     "name": {
+      "en": "Emperor's family",
+      "es": "Familia del emperador"
+     },
+     "per1000": 1,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You show yourself at a balcony at dawn, so that people know you live. You move with a city of tents and thousands of servants. No rule says which son inherits: brothers fight for the throne, and the losers die, go blind or go to prison. You weigh yourself against gold and give it away.",
+      "es": "Te muestras en un balcón al amanecer, para que la gente sepa que vives. Viajas con una ciudad de tiendas y miles de sirvientes. Ninguna regla dice qué hijo hereda: los hermanos pelean por el trono, y los vencidos mueren, quedan ciegos o van a prisión. Te pesan en oro, y el oro se reparte."
+     },
+     "her": {
+      "en": "Princesses own ships, build mosques and write. Nur Jahan had coins struck in her name. Many emperor's daughters never married.",
+      "es": "Las princesas tienen barcos, levantan mezquitas y escriben. Nur Jahan acuñó monedas con su nombre. Muchas hijas de emperadores no se casaron."
+     }
+    },
+    {
+     "id": "noble",
+     "icon": "🏇",
+     "kind": "noble",
+     "name": {
+      "en": "Mansabdar, lord in the emperor's service",
+      "es": "Mansabdar, señor al servicio del emperador"
+     },
+     "per1000": 9,
+     "free": true,
+     "born": "either",
+     "life": {
+      "en": "You hold a rank with a number, and must keep that many horsemen. Persians, Turks, Afghans, Rajputs and Indian Muslims serve side by side. Your income comes from the taxes of lands you change every few years, so you spend fast: when you die the treasury seals your house and takes what you owe.",
+      "es": "Tienes un rango con un número, y debes mantener a esos jinetes. Persas, turcos, afganos, rajputs y musulmanes indios sirven juntos. Vives de los impuestos de tierras que cambian cada pocos años, así que gastas rápido: cuando mueres, el tesoro sella tu casa y cobra lo que debes."
+     },
+     "her": {
+      "en": "You live in the mahal with other wives, 10 to 100 slave women and eunuch guards. You have jewels, gardens and money, and seldom go out.",
+      "es": "Vives en el mahal con otras esposas, de 10 a 100 esclavas y guardias eunucos. Tienes joyas, jardines y dinero, y sales poco."
+     }
+    },
+    {
+     "id": "zamindar",
+     "icon": "🏰",
+     "kind": "noble",
+     "name": {
+      "en": "Zamindar, local landlord",
+      "es": "Zamindar, señor local de la tierra"
+     },
+     "per1000": 40,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "Your clan has held these villages since before the Mughals. You collect the tax, keep a share and have a mud fort with armed men. If the emperor's men ask too much you may refuse, and it can come to war. The Ain counts more than four million such retainers in the whole empire.",
+      "es": "Tu clan tiene estas aldeas desde antes de los mogoles. Cobras el impuesto, te quedas con una parte y tienes un fuerte de barro con hombres armados. Si la gente del emperador pide demasiado, puedes negarte, y eso puede acabar en guerra. El Ain cuenta más de cuatro millones de estos hombres en todo el imperio."
+     },
+     "her": {
+      "en": "Rajput daughters are married into other clans to seal peace. Honour weighs on you: in a lost siege the women might burn themselves together.",
+      "es": "A las hijas rajputs las casan con otros clanes para sellar la paz. El honor pesa sobre ti: en un sitio perdido, las mujeres podían quemarse juntas."
+     }
+    },
+    {
+     "id": "scholar",
+     "icon": "📖",
+     "kind": "priest",
+     "name": {
+      "en": "Mullah, Sufi, Brahmin or Jain monk",
+      "es": "Mulá, sufí, brahmán o monje jainista"
+     },
+     "per1000": 50,
+     "free": true,
+     "born": "either",
+     "life": {
+      "en": "You teach boys to read the Quran, cast horoscopes, recite the Ramayana in Hindi or sit by a saint's tomb where people of all faiths bring flowers. Akbar called scholars of every creed to argue before him on Thursday nights. Under Aurangzeb some temples were pulled down and others got grants.",
+      "es": "Enseñas a los niños a leer el Corán, haces horóscopos, recitas el Ramayana en hindi o cuidas la tumba de un santo adonde llega gente de toda fe con flores. Akbar reunía los jueves por la noche a sabios de todos los credos para que discutieran. Con Aurangzeb, unos templos fueron derribados y otros recibieron donaciones."
+     },
+     "her": {
+      "en": "Your family guards its name, so you marry within it. Women visit the saints' tombs to ask for a child, and some are honoured as saints.",
+      "es": "Tu familia cuida su nombre, así que te casas dentro de ella. Las mujeres visitan tumbas de santos para pedir un hijo, y a algunas las veneran como santas."
+     }
+    },
+    {
+     "id": "merchant",
+     "icon": "💰",
+     "kind": "merchant",
+     "name": {
+      "en": "Merchant or money changer",
+      "es": "Comerciante o cambista"
+     },
+     "per1000": 40,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You send indigo, cotton and sugar to Surat, and paper bills let you pay in cities a month away. Some Jain and Hindu houses lend to princes and to the English company. You live plainly on purpose: a governor who hears that you are rich may find a reason to take it.",
+      "es": "Mandas índigo, algodón y azúcar a Surat, y con letras de papel pagas en ciudades a un mes de camino. Algunas casas jainistas e hindúes prestan a príncipes y a la compañía inglesa. Vives con sencillez a propósito: si un gobernador oye que eres rico, puede hallar un motivo para quitártelo."
+     },
+     "her": {
+      "en": "You are married as a child inside your caste and keep the fasts of the house. Your gold is yours, and it is what is left if he fails.",
+      "es": "Te casan de niña dentro de tu casta y guardas los ayunos de la casa. Tu oro es tuyo, y es lo que queda si él quiebra."
+     }
+    },
+    {
+     "id": "artisan",
+     "icon": "🧵",
+     "kind": "artisan",
+     "name": {
+      "en": "Weaver, craftsman, soldier or servant in town",
+      "es": "Tejedor, artesano, soldado o criado de ciudad"
+     },
+     "per1000": 100,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You earn 5 or 6 copper takas a day, says Pelsaert, who saw Agra in the 1620s, and eat rice with lentils and a little butter at night. A lord's man may drag you to work for half pay and beat you if you complain. Your cotton dresses half the world, and your son will sit at the same loom.",
+      "es": "Ganas 5 o 6 takas de cobre al día, dice Pelsaert, que vio Agra hacia 1625, y de noche comes arroz con lentejas y un poco de mantequilla. El criado de un señor puede llevarte a trabajar por media paga y golpearte si te quejas. Tu algodón viste a medio mundo, y tu hijo se sentará al mismo telar."
+     },
+     "her": {
+      "en": "You spin the thread that he weaves. In the building yards women carry mortar and bricks on their heads, for less.",
+      "es": "Hilas el hilo que él teje. En las obras, las mujeres llevan mezcla y ladrillos en la cabeza, por menos paga."
+     }
+    },
+    {
+     "id": "peasant",
+     "icon": "🌾",
+     "kind": "peasant",
+     "name": {
+      "en": "Peasant",
+      "es": "Campesino"
+     },
+     "per1000": 560,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You grow wheat, rice, cotton and, since a few decades ago, maize and tobacco. A third of the harvest goes in tax under Akbar, often half later, and it must be paid in coin. Your headman bargains for the village. When the rain or the taxman is too hard, you walk away by night to other land.",
+      "es": "Cultivas trigo, arroz, algodón y, desde hace unas décadas, maíz y tabaco. Con Akbar un tercio de la cosecha se va en impuestos, después a menudo la mitad, y se paga en moneda. El jefe de la aldea negocia por todos. Cuando la lluvia o el cobrador aprietan demasiado, te vas de noche a otras tierras."
+     },
+     "her": {
+      "en": "You sow, weed, grind and spin, with your face uncovered. In many farming castes a widow marries again, often her husband's brother.",
+      "es": "Siembras, desyerbas, mueles e hilas, con la cara descubierta. En muchas castas campesinas la viuda se vuelve a casar, a menudo con el hermano del marido."
+     }
+    },
+    {
+     "id": "landless",
+     "icon": "🧹",
+     "kind": "outcast",
+     "name": {
+      "en": "Landless worker held untouchable",
+      "es": "Trabajador sin tierra, tenido por intocable"
+     },
+     "per1000": 150,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You work others' fields, skin dead cattle, sweep and carry waste. Custom forbids you to own the land you plough, to use the village well or to enter the temple. Akbar gave sweepers the name halalkhor, \"who earns honestly\". The poet Ravidas, a leather worker, had sung that no one is low by birth.",
+      "es": "Trabajas campos ajenos, desuellas ganado muerto, barres y cargas desechos. La costumbre te prohíbe tener la tierra que aras, usar el pozo de la aldea o entrar al templo. Akbar llamó a los barrenderos halalkhor, «quien gana su pan con honradez». El poeta Ravidas, curtidor, había cantado que nadie es bajo por nacer."
+     },
+     "her": {
+      "en": "You are midwife to the whole village and may not eat in its houses. Men of high caste who will not take water from you can still use force.",
+      "es": "Eres la partera de toda la aldea y no puedes comer en sus casas. Hombres de casta alta que no aceptan agua de tu mano pueden, aun así, abusar de ti."
+     }
+    },
+    {
+     "id": "slave",
+     "icon": "⛓️",
+     "kind": "unfree",
+     "name": {
+      "en": "Slave or eunuch",
+      "es": "Esclavo o eunuco"
+     },
+     "per1000": 50,
+     "free": false,
+     "born": "taken",
+     "life": {
+      "en": "You were caught in a raid, sold by parents in a famine or born in the house. You fan, cook, sweep and guard. In Bengal boys were cut and sent as tax, which Jahangir forbade on pain of death. Akbar freed his own slaves and called them disciples. A few of you have become generals.",
+      "es": "Te atraparon en una incursión, te vendieron tus padres en una hambruna o naciste en la casa. Abanicas, cocinas, barres y vigilas. En Bengala castraban niños y los mandaban como impuesto, algo que Jahangir prohibió bajo pena de muerte. Akbar liberó a sus esclavos y los llamó discípulos. Unos pocos llegaron a generales."
+     },
+     "her": {
+      "en": "Your owner may take you to bed. If you bear his child, Muslim law says you cannot be sold and go free when he dies.",
+      "es": "Tu amo puede llevarte a su cama. Si le das un hijo, la ley musulmana dice que no te puede vender y que eres libre cuando él muere."
+     }
+    }
+   ],
+   "estimate": {
+    "en": "Historians such as Shireen Moosvi put some 15% of people in towns about 1600. The other shares are guesses from Abu'l-Fazl, travellers and later counts; the landless and slaves are the least sure.",
+    "es": "Historiadores como Shireen Moosvi calculan un 15 % de gente en ciudades hacia 1600. Lo demás es conjetura con Abu'l-Fazl, viajeros y recuentos posteriores; lo menos seguro, los sin tierra y los esclavos."
+   },
+   "aspects": {
+    "marriage": {
+     "en": "Parents and go-betweens matched couples inside caste, clan or sect, and a groom might not see the bride before the day. Akbar asked for the consent of both, and set officers to record weddings and a tax by rank. He allowed widows to marry. In high Hindu castes a widow was to live with a shaved head and one meal a day.",
+     "es": "Padres y casamenteros unían parejas dentro de la casta, el clan o la rama religiosa, y el novio podía no ver a la novia hasta la boda. Akbar pidió el consentimiento de ambos, con registro y un impuesto según el rango. Permitió casarse a las viudas. En las castas hindúes altas, la viuda debía vivir con la cabeza rapada y una comida al día."
+    },
+    "childhood": {
+     "en": "Horoscopes were cast at birth, by Hindus and Muslims alike. Muslim boys were circumcised; Akbar said not before 12, and only if they wished. Boys learned letters with a mullah or a Brahmin, or their father's craft from about seven. In famines parents sold children to feed them; Akbar let them buy the child back when they could.",
+     "es": "Al nacer se hacía el horóscopo, entre hindúes y entre musulmanes. A los niños musulmanes los circuncidaban; Akbar dijo que no antes de los 12 años y solo si querían. Los niños aprendían letras con un mulá o un brahmán, o el oficio del padre desde los siete. En las hambrunas los padres vendían hijos para que comieran; Akbar les dejó recuperarlos."
+    },
+    "strangers": {
+     "en": "Persians and Central Asians came for posts, Armenians, Portuguese, English and Dutch for trade, and Jesuits to argue about God at court. A foreigner was lodged in an inn and could ask the emperor for justice in person. He was also pressed for gifts at every customs house. Hindus of high caste would not eat with him.",
+     "es": "Persas y centroasiáticos venían por cargos; armenios, portugueses, ingleses y holandeses, por comercio; y jesuitas, a discutir de Dios en la corte. El extranjero dormía en posadas y podía pedir justicia al emperador en persona. También le exigían regalos en cada aduana. Los hindúes de casta alta no comían con él."
+    },
+    "gender": {
+     "en": "Rich women lived apart but owned land and ships; poor women worked in fields and streets. Dancers and courtesans had their own quarter in Akbar's capital, with a clerk to register visitors. Love between men filled poems and was called sin by jurists. Sarmad was beheaded in 1661 for his faith and his friends, not for his love.",
+     "es": "Las ricas vivían apartadas, pero tenían tierras y barcos; las pobres trabajaban en campos y calles. Bailarinas y cortesanas tenían su barrio en la capital de Akbar, con un escribiente que anotaba las visitas. El amor entre hombres llenaba poemas y los juristas lo llamaban pecado. A Sarmad lo decapitaron en 1661 por su fe y sus amigos, no por su amor."
+    },
+    "belief": {
+     "en": "Mosques, temples and saints' tombs stood in the same towns. Akbar ended the tax on non-Muslims in 1564 and wrote that nobody be troubled for religion; Aurangzeb brought it back in 1679. The Sikh guru Tegh Bahadur was executed in 1675. Leaving Islam was a crime in law; daily life between Hindus and Muslims was mostly peaceful.",
+     "es": "Mezquitas, templos y tumbas de santos convivían en las mismas ciudades. Akbar quitó en 1564 el impuesto a los no musulmanes y escribió que a nadie se debía molestar por su religión; Aurangzeb lo repuso en 1679. Al gurú sij Tegh Bahadur lo ejecutaron en 1675. Dejar el islam era delito; entre hindúes y musulmanes la vida diaria era casi siempre pacífica."
+    },
+    "order": {
+     "en": "The emperor could raise or ruin any man in a day. Judges used Islamic law, castes and villages their own councils. A thief could lose a hand, a rebel be impaled: Jahangir did so to his son's followers. Pelsaert says the poor were put to death while others paid. Rank showed in how near the throne you stood.",
+     "es": "El emperador estaba por encima de todos y podía elevar o arruinar a un hombre en un día. Los jueces usaban la ley islámica; castas y aldeas, sus consejos. Un ladrón podía perder la mano y un rebelde ser empalado: Jahangir lo hizo con los seguidores de su hijo. Pelsaert dice que ejecutaban a los pobres y los demás pagaban. El rango se veía en la cercanía al trono."
+    }
+   },
+   "surprise": [
+    {
+     "en": "On his birthday the emperor sat in a balance against gold, silk, grain and butter, all given away to the poor.",
+     "es": "En su cumpleaños, el emperador se sentaba en una balanza contra oro, seda, granos y mantequilla, que luego se repartían entre los pobres."
+    },
+    {
+     "en": "Jahangir hung a golden chain with bells from his palace, he says, so that anyone wronged could ring for justice.",
+     "es": "Jahangir cuenta que colgó de su palacio una cadena de oro con campanas, para que cualquier agraviado llamara a pedir justicia."
+    },
+    {
+     "en": "Akbar could probably not read. He had books read aloud to him every day and owned about 24,000 of them.",
+     "es": "Akbar probablemente no sabía leer. Hacía que le leyeran cada día en voz alta y tenía unos 24 000 libros."
+    },
+    {
+     "en": "Cotton cloth from India was worn from Japan to West Africa, and paid for with silver dug in the Americas.",
+     "es": "Las telas de algodón de la India se usaban desde Japón hasta África occidental, y se pagaban con plata sacada de América."
+    }
+   ],
+   "sources": [
+    "H. Blochmann and H. S. Jarrett (translators), The Ain-i Akbari, by Abu'l-Fazl (1873-1894)",
+    "W. H. Moreland and P. Geyl (translators), Jahangir's India: The Remonstrantie of Francisco Pelsaert (1925)",
+    "A. Rogers and H. Beveridge (translators), The Tuzuk-i-Jahangiri, or Memoirs of Jahangir (1909-1914)",
+    "William Foster (editor), Early Travels in India, 1583-1619 (1921)",
+    "Shireen Moosvi, The Economy of the Mughal Empire, c. 1595 (1987)",
+    "Ruby Lal, Domesticity and Power in the Early Mughal World (2005)"
+   ]
+  },
+  {
+   "id": "angkor",
+   "name": {
+    "en": "Angkor, the Khmer empire",
+    "es": "Angkor, el Imperio jemer"
+   },
+   "icon": "🛕",
+   "profiles": [
+    "khmer"
+   ],
+   "from": 900,
+   "to": 1431,
+   "at": [
+    103.87,
+    13.41
+   ],
+   "place": {
+    "en": "Angkor and the plains around the Tonle Sap, Cambodia",
+    "es": "Angkor y las llanuras del Tonlé Sap, Camboya"
+   },
+   "intro": {
+    "en": "A city spread among reservoirs, rice fields and stone temples, home to perhaps 700,000 to 900,000 people at its height. Its daily life is known mainly from one visitor, the Chinese envoy Zhou Daguan, who stayed for a year in 1296 and 1297.",
+    "es": "Una ciudad extendida entre embalses, arrozales y templos de piedra, con quizá 700 000 a 900 000 habitantes en su apogeo. Su vida diaria se conoce sobre todo por un visitante, el enviado chino Zhou Daguan, que pasó un año allí entre 1296 y 1297."
+   },
+   "v": {
+    "shoes": "f",
+    "hand": "u",
+    "left": "f",
+    "alcohol": "u",
+    "pork": "a",
+    "dog": "f",
+    "greeting": [
+     "palms",
+     "bow"
+    ],
+    "haggle": "u",
+    "hair": "u",
+    "shoulders": "u",
+    "beach": "u",
+    "arranged": "a",
+    "polygamy": "a~",
+    "cohabit": "a",
+    "divorce": "a",
+    "young": "u",
+    "foreigner": "a",
+    "gay": "a~",
+    "womanfree": "a~",
+    "childwork": "u",
+    "ruler": "x",
+    "slavery": "u",
+    "sacrifice": "xa",
+    "feud": "x",
+    "torture": "a",
+    "rank": "a~",
+    "execution": "a"
+   },
+   "notes": {
+    "left": {
+     "en": "Rice was eaten with the fingers of the right hand, and the left was for washing after the toilet. People laughed at the Chinese for using paper, says Zhou.",
+     "es": "El arroz se comía con los dedos de la mano derecha; la izquierda era para lavarse en el baño. Se reían de los chinos por usar papel, dice Zhou."
+    },
+    "alcohol": {
+     "en": "Zhou names four kinds of wine, made from honey, leaves, rice and sugar. Buddhist monks drank none.",
+     "es": "Zhou nombra cuatro clases de vino: de miel, de hojas, de arroz y de azúcar. Los monjes budistas no bebían."
+    },
+    "shoulders": {
+     "en": "From the king down, everybody wore a cloth round the waist and went barefoot and bare-chested, women too. The pattern of the cloth showed rank.",
+     "es": "Del rey para abajo, todos llevaban una tela a la cintura e iban descalzos y con el pecho desnudo, también las mujeres. El dibujo de la tela mostraba el rango."
+    },
+    "beach": {
+     "en": "Families shared a pond and bathed in it naked, several times a day, the young apart from the old. Zhou says this caused no shame.",
+     "es": "Las familias compartían un estanque y se bañaban desnudas varias veces al día, los jóvenes aparte de los mayores. Zhou dice que no daba vergüenza."
+    },
+    "polygamy": {
+     "en": "Zhou gives the king five wives and thousands of palace women. Ordinary men seem to have had one wife at a time.",
+     "es": "Zhou da al rey cinco esposas y miles de mujeres de palacio. La gente común parece haber tenido una sola esposa a la vez."
+    },
+    "cohabit": {
+     "en": "Bride and groom had often slept together before the wedding, writes Zhou, and nobody was ashamed or surprised.",
+     "es": "Los novios muchas veces ya habían dormido juntos antes de la boda, escribe Zhou, y a nadie le daba vergüenza ni le extrañaba."
+    },
+    "divorce": {
+     "en": "Zhou was told that a wife put aside a husband who did not please her, and that being away over ten days was a risk. He liked to tell such things.",
+     "es": "A Zhou le contaron que la esposa dejaba al marido que no la complacía, y que ausentarse más de diez días era un riesgo. Le gustaba contar esas cosas."
+    },
+    "foreigner": {
+     "en": "Chinese sailors took local wives as soon as they landed, for company and because women ran the trade. Many never went home.",
+     "es": "Los marinos chinos tomaban esposa del lugar al desembarcar, por compañía y porque ellas llevaban el comercio. Muchos no volvieron nunca."
+    },
+    "gay": {
+     "en": "Zhou saw groups of ten or more men in the market who courted Chinese men in hope of gifts, and disapproved. He speaks of no punishment. No Khmer text explains it.",
+     "es": "Zhou vio en el mercado grupos de diez o más hombres que cortejaban a los chinos por regalos, y lo desaprobó. No habla de castigo. Ningún texto jemer lo explica."
+    },
+    "womanfree": {
+     "en": "Women held the market, from six to noon, on mats laid on the ground for which they paid rent. Some served as scholars and officials at court.",
+     "es": "Las mujeres llevaban el mercado, de seis a mediodía, sobre esteras en el suelo por las que pagaban alquiler. Algunas fueron eruditas y funcionarias de la corte."
+    },
+    "slavery": {
+     "en": "Zhou says rich houses had over 100 slaves, others 10 or 20, and only the poorest none. Most were hill people, bought or hunted.",
+     "es": "Zhou dice que las casas ricas tenían más de 100 esclavos, otras 10 o 20, y solo las más pobres ninguno. Casi todos eran gente de los cerros, comprada o cazada."
+    },
+    "sacrifice": {
+     "en": "Zhou was told that men once took gall from living people at night, a yearly gift for the king of Champa, and that it had been stopped. It is hearsay.",
+     "es": "A Zhou le contaron que antes, de noche, sacaban la hiel a personas vivas, regalo anual para el rey de Champa, y que ya no se hacía. Es de oídas."
+    },
+    "torture": {
+     "en": "A suspected thief had to put a hand in boiling oil; if it was not burned he was innocent. In other quarrels both sides sat days in small stone towers.",
+     "es": "El sospechoso de robo metía la mano en aceite hirviendo; si no se quemaba, era inocente. En otros pleitos, las dos partes pasaban días en torrecillas de piedra."
+    },
+    "rank": {
+     "en": "Parasols, gold pillars for the litter, roof tiles and cloth patterns were allowed by rank. Free families could rise by service to the king.",
+     "es": "Sombrillas, varas de oro en la litera, tejas y dibujos de la tela se permitían según el rango. Las familias libres podían subir sirviendo al rey."
+    },
+    "execution": {
+     "en": "For the worst crimes a man was buried alive in a ditch outside the West Gate, says Zhou. Others lost toes, fingers or nose; most paid fines.",
+     "es": "Por los peores delitos, dice Zhou, enterraban vivo al culpable en una zanja junto a la Puerta Oeste. Otros perdían dedos o nariz; lo más común era la multa."
+    }
+   },
+   "roles": [
+    {
+     "id": "king",
+     "icon": "👑",
+     "kind": "ruler",
+     "name": {
+      "en": "King's family",
+      "es": "Familia del rey"
+     },
+     "per1000": 1,
+     "free": true,
+     "born": "either",
+     "life": {
+      "en": "You ride out on an elephant with a golden sword, behind women carrying candles by daylight. People say you spend each night in a golden tower with a serpent spirit who guards the land. Twice a day you hear petitions at a window. Your own body is said to be sewn with iron against assassins.",
+      "es": "Sales sobre un elefante con una espada de oro, detrás de mujeres que llevan velas de día. La gente dice que cada noche la pasas en una torre dorada con un espíritu serpiente que cuida la tierra. Dos veces al día oyes peticiones en una ventana. Se cuenta que llevas hierro bajo la piel contra los asesinos."
+     },
+     "her": {
+      "en": "Queens taught and built: Indradevi, wife of Jayavarman VII, wrote a long Sanskrit poem in stone and taught nuns.",
+      "es": "Las reinas enseñaban y construían: Indradevi, esposa de Jayavarman VII, escribió un largo poema en sánscrito sobre piedra y enseñó a monjas."
+     }
+    },
+    {
+     "id": "noble",
+     "icon": "☂️",
+     "kind": "noble",
+     "name": {
+      "en": "Lord or royal officer",
+      "es": "Señor u oficial del rey"
+     },
+     "per1000": 29,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You are carried in a litter with golden shafts, under one parasol or four, by rank. You govern villages, judge, count the rice and lead soldiers. Your house may have tiles; common people must use thatch. Most posts go to the king's kin, and those who are not will offer a daughter to the palace.",
+      "es": "Te llevan en una litera con varas de oro, bajo una sombrilla o cuatro, según el rango. Gobiernas aldeas, juzgas, cuentas el arroz y mandas soldados. Tu casa puede tener tejas; la gente común debe usar paja. Casi todos los cargos son para parientes del rey, y quien no lo es ofrece una hija al palacio."
+     },
+     "her": {
+      "en": "Families give their most beautiful daughters to the palace. Other women of rank own land and appear in inscriptions as givers.",
+      "es": "Las familias dan al palacio a sus hijas más hermosas. Otras mujeres de rango tienen tierras y figuran en las inscripciones como donantes."
+     }
+    },
+    {
+     "id": "priest",
+     "icon": "🪷",
+     "kind": "priest",
+     "name": {
+      "en": "Brahmin or Buddhist monk",
+      "es": "Brahmán o monje budista"
+     },
+     "per1000": 40,
+     "free": true,
+     "born": "chosen",
+     "life": {
+      "en": "As a pandita you wear a white thread and may rise to the highest offices. As a Buddhist monk you shave your head, wear yellow, eat once a day, fish and meat but no wine, and read from palm leaves. Shiva, Vishnu, the Buddha and the spirits of the ground all have their share of rice.",
+      "es": "Como pandita llevas un cordón blanco y puedes llegar a los cargos más altos. Como monje budista te rapas, vistes de amarillo, comes una vez al día, pescado y carne pero no vino, y lees en hojas de palma. Shiva, Vishnu, el Buda y los espíritus de la tierra tienen todos su parte de arroz."
+     },
+     "her": {
+      "en": "Zhou saw no nuns, though earlier stones name them. Girls served some temples as dancers and singers.",
+      "es": "Zhou no vio monjas, aunque piedras anteriores las nombran. Algunas niñas servían en los templos como bailarinas y cantantes."
+     }
+    },
+    {
+     "id": "trader",
+     "icon": "🧺",
+     "kind": "merchant",
+     "name": {
+      "en": "Market trader",
+      "es": "Comerciante del mercado"
+     },
+     "per1000": 50,
+     "free": true,
+     "born": "either",
+     "life": {
+      "en": "You buy Chinese dishes, silk, iron pots and paper umbrellas, and sell wax, feathers, ivory and pepper. Small sales are paid in rice or Chinese goods, bigger ones in cloth, the largest in gold and silver. If you are a sailor from China, Zhou says, life here is easy and a wife can be found.",
+      "es": "Compras platos chinos, seda, ollas de hierro y sombrillas de papel, y vendes cera, plumas, marfil y pimienta. Lo pequeño se paga con arroz o cosas chinas, lo mayor con tela, lo más caro con oro y plata. Si eres un marino llegado de China, dice Zhou, aquí la vida es fácil y se encuentra esposa."
+     },
+     "her": {
+      "en": "This is above all your work. You spread your mat in the square each morning and pay the officer his rent for the spot.",
+      "es": "Este es sobre todo tu trabajo. Cada mañana tiendes tu estera en la plaza y le pagas al oficial el alquiler del lugar."
+     }
+    },
+    {
+     "id": "artisan",
+     "icon": "🔨",
+     "kind": "artisan",
+     "name": {
+      "en": "Stonecutter, builder or potter",
+      "es": "Cantero, constructor o alfarero"
+     },
+     "per1000": 80,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You cut sandstone brought by canal and raft from hills some 40 km away and carve gods, battles and markets on miles of wall. Overseers count the days you owe. In the dry season thousands work with you on temples and reservoirs; when a king dies, the work may stop with a face half carved.",
+      "es": "Cortas arenisca traída en balsa por canales desde cerros a unos 40 km y tallas dioses, batallas y mercados en kilómetros de muro. Los capataces cuentan los días que debes. En la estación seca miles trabajan contigo en templos y embalses; cuando muere un rey, la obra puede parar con un rostro a medio tallar."
+     },
+     "her": {
+      "en": "You weave cotton with one end of the cloth tied to your waist and the other to a window: Zhou saw no loom like those of China.",
+      "es": "Tejes algodón con un extremo de la tela atado a la cintura y el otro a una ventana: Zhou no vio telares como los de China."
+     }
+    },
+    {
+     "id": "farmer",
+     "icon": "🌾",
+     "kind": "peasant",
+     "name": {
+      "en": "Rice farmer",
+      "es": "Campesino del arroz"
+     },
+     "per1000": 540,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You get three or four crops a year, writes Zhou, some of it from rice that floats up with the flood. Your house is thatch on stilts, with mats and almost no furniture. Your village owes rice, oil, cloth and days of work to a temple, and men can be called to fight the Siamese with a lance and no training.",
+      "es": "Sacas tres o cuatro cosechas al año, escribe Zhou, parte de un arroz que flota y sube con la inundación. Tu casa es de paja sobre pilotes, con esteras y casi sin muebles. Tu aldea debe arroz, aceite, tela y días de trabajo a un templo, y pueden llamarte a pelear contra los siameses con una lanza y sin instrucción."
+     },
+     "her": {
+      "en": "You plant, husk and sell. After a birth, says Zhou, women bathed in the river the next day, and he could not believe it.",
+      "es": "Siembras, descascaras y vendes. Al día siguiente de un parto, dice Zhou, las mujeres se bañaban en el río, y él no podía creerlo."
+     }
+    },
+    {
+     "id": "fisher",
+     "icon": "🐟",
+     "kind": "fisher",
+     "name": {
+      "en": "Fisher of the great lake",
+      "es": "Pescador del gran lago"
+     },
+     "per1000": 60,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "From July the lake swells until only treetops show, and you move your house to the hills. When it falls, boats can hardly pass and fish can be scooped out by the basket. You dry them, press them into paste and trade them for rice. Crocodiles as big as boats live in the same water.",
+      "es": "Desde julio el lago crece hasta que solo asoman las copas de los árboles, y mudas la casa a los cerros. Cuando baja, casi no pasan los barcos y el pescado se saca con canastas. Lo secas, lo haces pasta y lo cambias por arroz. En la misma agua viven cocodrilos grandes como barcas."
+     },
+     "her": {
+      "en": "You gut, salt and sell the catch, and paddle to market with the children in the boat.",
+      "es": "Limpias, salas y vendes la pesca, y remas al mercado con los niños en la barca."
+     }
+    },
+    {
+     "id": "khnum",
+     "icon": "🕯️",
+     "kind": "unfree",
+     "name": {
+      "en": "Temple servant, khnum",
+      "es": "Servidor de templo, khnum"
+     },
+     "per1000": 130,
+     "free": false,
+     "born": "birth",
+     "life": {
+      "en": "Your name is on a list cut in the temple door, with your mother and brothers. You were given with the land: to grow the god's rice, cook, weave leaves, guard or play music for two weeks of each month. Were you a slave, or a villager who owed service? The same word covers both, and scholars disagree.",
+      "es": "Tu nombre está en una lista tallada en la puerta del templo, con tu madre y tus hermanos. Te donaron junto con la tierra: para cultivar el arroz del dios, cocinar, tejer hojas, vigilar o tocar música dos semanas de cada mes. ¿Eras esclavo, o un aldeano que debía servicio? La misma palabra sirve para los dos, y se discute."
+     },
+     "her": {
+      "en": "The lists hold more women than men, counted with babies at the breast. A dancer had a better lot than those who husked rice.",
+      "es": "En las listas hay más mujeres que hombres, contadas con sus bebés de pecho. A la bailarina le iba mejor que a la que descascaraba arroz."
+     }
+    },
+    {
+     "id": "slave",
+     "icon": "⛓️",
+     "kind": "unfree",
+     "name": {
+      "en": "Slave from the hills",
+      "es": "Esclavo de los cerros"
+     },
+     "per1000": 70,
+     "free": false,
+     "born": "taken",
+     "life": {
+      "en": "You were taken from a hill village and sold for 100 pieces of cloth if young, 30 or 40 if old. You sleep under the house and kneel before you go up. You call your owners father and mother. If you run and are caught, your face is marked in blue and an iron ring is put on your neck or legs.",
+      "es": "Te sacaron de una aldea de los cerros y te vendieron por 100 telas si eras joven, por 30 o 40 si eras viejo. Duermes debajo de la casa y te arrodillas antes de subir. Llamas padre y madre a tus dueños. Si huyes y te atrapan, te marcan la cara de azul y te ponen un aro de hierro en el cuello o las piernas."
+     },
+     "her": {
+      "en": "Your children belong to the house. Zhou says owners thought it low to sleep with a slave, but foreign guests did, and were despised for it.",
+      "es": "Tus hijos son de la casa. Zhou dice que los dueños tenían por bajo acostarse con una esclava; los huéspedes extranjeros lo hacían, y los despreciaban por eso."
+     }
+    }
+   ],
+   "estimate": {
+    "en": "A guess from Zhou's words on slaves and from temple lists: Ta Prohm's, of 1186, counts 12,640 people living there and nearly 80,000 serving it. Many of these were farmers with duties.",
+    "es": "Conjetura a partir de lo que Zhou dice de los esclavos y de listas de templos: la de Ta Prohm, de 1186, cuenta 12 640 residentes y casi 80 000 a su servicio. Muchos eran campesinos con deberes."
+   },
+   "aspects": {
+    "marriage": {
+     "en": "Families agreed on a match and gave cloth, but the young had often chosen already. Zhou thought that girls married too early. Couples parted easily. The house, the shop and the money were largely in the wife's hands; for kings, the mother's line counted much.",
+     "es": "Las familias acordaban la boda y regalaban telas, pero muchas veces los jóvenes ya habían elegido. A Zhou le parecía que ellas se casaban demasiado pronto. Las parejas se separaban con facilidad. Casa, tienda y dinero estaban en gran parte en manos de ella."
+    },
+    "childhood": {
+     "en": "Parents wished a baby girl a hundred husbands. Zhou tells of a rite for girls of 7 to 11 in which a priest was said to take her virginity. He was not allowed to see it and says the truth was hard to learn, so it stays in doubt. Boys went as novices to learn letters from monks. Children of slaves were slaves.",
+     "es": "A la niña recién nacida le deseaban cien maridos. Zhou cuenta de un rito para niñas de 7 a 11 años en que, se decía, un sacerdote les quitaba la virginidad. No lo dejaron verlo y dice que la verdad era difícil de saber, así que queda en duda. Los niños iban de novicios a aprender letras con los monjes. Los hijos de esclavos eran esclavos."
+    },
+    "strangers": {
+     "en": "Chinese traders were first treated with awe: people bowed to the ground. Later, says Zhou, they were cheated like anyone else. Siamese came to weave silk and mend clothes. Enemies from Champa and Siam came with armies. Hill peoples were hunted for slaves, and to call someone by their name, Chuang, was an insult.",
+     "es": "A los comerciantes chinos al principio los trataban con reverencia, hasta el suelo. Después, dice Zhou, los engañaban como a cualquiera. Los siameses llegaban a tejer seda y remendar ropa. De Champa y de Siam venían también ejércitos. A los pueblos de los cerros los cazaban como esclavos, y llamar a alguien por su nombre, chuang, era un insulto."
+    },
+    "gender": {
+     "en": "Women traded, inherited, could read the stars and reckon the calendar, and the palace was guarded and served by thousands of them. Zhou, a man of the Chinese court, found them too free. He noticed men who sought men in the market and wrote it down as a bad custom. What the Khmer themselves called them, we do not know.",
+     "es": "Las mujeres comerciaban, heredaban, podían leer los astros y calcular el calendario, y miles de ellas cuidaban y servían el palacio. A Zhou, hombre de la corte china, le parecían demasiado libres. Notó a hombres que buscaban a hombres en el mercado y lo anotó como mala costumbre. No sabemos cómo los llamaban los propios jemeres."
+    },
+    "belief": {
+     "en": "Kings raised temples to Shiva and Vishnu, then to the Buddha; by Zhou's time monks in yellow were everywhere. Spirits of soil and stone got rice, wine and cocks. Older Chinese books speak of a man killed each year for a mountain spirit: distant and uncertain reports. The dead were often left to dogs and birds, as merit.",
+     "es": "Los reyes alzaron templos a Shiva y Vishnu, y luego al Buda; en tiempos de Zhou había monjes de amarillo por todas partes. A los espíritus de la tierra les daban arroz, vino y gallos. Libros chinos más antiguos hablan de un hombre muerto cada año para un espíritu del cerro: noticias lejanas e inciertas. A muchos difuntos los dejaban a perros y aves, como mérito."
+    },
+    "order": {
+     "en": "Every quarrel, even a small one, went to the king, says Zhou. There was no flogging, only fines, and for grave crimes mutilation or burial alive. Those with cut toes, and dogs, were kept out of the city gates. Lepers lived among everyone without shame. People who did not kneel as the king went by were seized.",
+     "es": "Todo pleito, aun el pequeño, llegaba al rey, dice Zhou. No había azotes, sino multas y, por delitos graves, mutilación o entierro en vida. Quien tenía cortados los dedos del pie no podía cruzar las puertas de la ciudad, y los perros tampoco. Los leprosos vivían entre todos sin vergüenza. Al que no se arrodillaba al paso del rey lo detenían."
+    }
+   },
+   "surprise": [
+    {
+     "en": "A king of about 1200 had 102 hospitals across the empire. His inscription says the sickness of the people hurt him more than his own.",
+     "es": "Un rey de hacia 1200 tuvo 102 hospitales en el imperio. Su inscripción dice que la enfermedad del pueblo le dolía más que la suya."
+    },
+    {
+     "en": "Rockets and firecrackers as big as small cannon lit the New Year, and foreign envoys were invited to watch, writes Zhou.",
+     "es": "Cohetes y petardos grandes como cañoncitos encendían el Año Nuevo, y se invitaba a los enviados extranjeros a verlos, escribe Zhou."
+    },
+    {
+     "en": "Dead oxen that had pulled a cart were left to rot: people would not eat them or take the hide, since they had worked for them.",
+     "es": "Al buey que había tirado de la carreta lo dejaban donde moría: no comían su carne ni usaban su cuero, porque había trabajado para ellos."
+    },
+    {
+     "en": "Angkor's streets, ponds and house mounds lay hidden in forest until lasers fired from aircraft mapped them after 2012.",
+     "es": "Calles, estanques y lugares de casas de Angkor quedaron ocultos en el bosque hasta que un láser desde el aire los trazó a partir de 2012."
+    }
+   ],
+   "sources": [
+    "Zhou Daguan, A Record of Cambodia: The Land and Its People, translated by Peter Harris (2007)",
+    "Paul Pelliot and J. G. d'Arcy Paul (translators), Notes on the Customs of Cambodia, by Chou Ta-Kuan (1967)",
+    "Sarah Klassen et al., Diachronic modeling of the population within the medieval Greater Angkor Region settlement complex (2021)",
+    "Eileen Lustig, Damian Evans and Ngaire Richards, Words across Space and Time: An Analysis of Lexical Items in Khmer Inscriptions (2007)",
+    "David Chandler, A History of Cambodia (2008)",
+    "F. Hirth and W. W. Rockhill (translators), Chau Ju-kua: His Work on the Chinese and Arab Trade (1911)"
+   ]
+  },
+  {
+   "id": "majapahit",
+   "name": {
+    "en": "Majapahit",
+    "es": "Majapahit"
+   },
+   "icon": "🗡️",
+   "profiles": [
+    "java-kingdoms"
+   ],
+   "from": 1293,
+   "to": 1520,
+   "at": [
+    112.38,
+    -7.56
+   ],
+   "place": {
+    "en": "Trowulan and the ports of eastern Java, Indonesia",
+    "es": "Trowulan y los puertos del este de Java, Indonesia"
+   },
+   "intro": {
+    "en": "A Hindu and Buddhist court of red brick among rice fields, with ports where Chinese and Muslim merchants settled. The poem of the court priest Prapancha praises it, in 1365; Ma Huan from China and Tomé Pires from Portugal tell what struck outsiders.",
+    "es": "Una corte hindú y budista de ladrillo rojo entre arrozales, con puertos donde vivían mercaderes chinos y musulmanes. La alaba el poema del sacerdote Prapancha, de 1365; el chino Ma Huan y el portugués Tomé Pires cuentan lo que sorprendía a los de afuera."
+   },
+   "v": {
+    "shoes": "f",
+    "hand": "u",
+    "alcohol": "u~",
+    "pork": "a~",
+    "dog": "a",
+    "greeting": [
+     "palms",
+     "heart"
+    ],
+    "mixed": "f",
+    "affection": "f",
+    "haggle": "a",
+    "hair": "a",
+    "shoulders": "a",
+    "arranged": "u",
+    "polygamy": "a~",
+    "divorce": "a~",
+    "young": "u",
+    "foreigner": "a",
+    "gay": "x",
+    "gender": "a",
+    "womanfree": "a~",
+    "ruler": "x",
+    "slavery": "a",
+    "sacrifice": "a~",
+    "feud": "xu",
+    "rank": "u~",
+    "execution": "a",
+    "bride": "u"
+   },
+   "notes": {
+    "alcohol": {
+     "en": "Palm wine and rice wine flowed at the king's feasts, says the poem of 1365. Some orders of hermits, and strict Muslims in the ports, drank none.",
+     "es": "En las fiestas del rey corrían el vino de palma y el de arroz, dice el poema de 1365. Algunas órdenes de ermitaños y los musulmanes estrictos de los puertos no bebían."
+    },
+    "pork": {
+     "en": "Villages gave pigs to the king and boar was served at his feasts. Muslims in the ports kept away from it.",
+     "es": "Las aldeas regalaban cerdos al rey, y en sus fiestas se servía jabalí. Los musulmanes de los puertos no lo comían."
+    },
+    "dog": {
+     "en": "Ma Huan says the people ate and slept beside their dogs. Lords hunted with hounds in gold and silver collars, writes Pires.",
+     "es": "Ma Huan dice que la gente comía y dormía junto a sus perros. Los señores cazaban con perros de collar de oro y plata, escribe Pires."
+    },
+    "greeting": {
+     "en": "Before a lord, hands were raised together above the head; others laid the right hand on one another's chest. To touch a head could cost a life.",
+     "es": "Ante un señor se alzaban las manos juntas sobre la cabeza; otros se ponían la mano derecha en el pecho uno al otro. Tocar una cabeza podía costar la vida."
+    },
+    "polygamy": {
+     "en": "Kings and nobles had many wives and concubines, and hid them jealously, says Pires. Common people did not, and their wives went about freely.",
+     "es": "Reyes y nobles tenían muchas esposas y concubinas, y las escondían con celo, dice Pires. La gente común no, y sus mujeres andaban libres."
+    },
+    "divorce": {
+     "en": "The Kutara Manawa law lets a wife who will not have her husband leave if she returns twice the bride price. We know it from later copies.",
+     "es": "La ley Kutara Manawa permite irse a la esposa que no quiere al marido si devuelve el doble del precio de la novia. La conocemos por copias posteriores."
+    },
+    "foreigner": {
+     "en": "Chinese settlers, many of them Muslim, lived for generations in Tuban, Gresik and Surabaya. A princess from Champa is remembered at court.",
+     "es": "Chinos, muchos de ellos musulmanes, vivieron por generaciones en Tuban, Gresik y Surabaya. En la corte se recuerda a una princesa de Champa."
+    },
+    "gay": {
+     "en": "One old law text, kept in Bali, gives death for sex between men, or a fine paid to the man, \"the same as adultery\". No case is known.",
+     "es": "Un viejo texto legal guardado en Bali fija la muerte por el sexo entre hombres, o una multa pagada al otro, «igual que en el adulterio». No se conoce ningún caso."
+    },
+    "gender": {
+     "en": "Pires saw many eunuchs in women's dress and hair who guarded the wives of lords. Older inscriptions name kedi among the king's servants.",
+     "es": "Pires vio a muchos eunucos con ropa y peinado de mujer que cuidaban a las esposas de los señores. Inscripciones más antiguas nombran a los kedi entre los servidores del rey."
+    },
+    "womanfree": {
+     "en": "Queens ruled in their own right: Tribhuwana from 1328 and Suhita from 1429. Many women never married or lived as hermits. Noble wives were kept in.",
+     "es": "Hubo reinas que gobernaron por derecho propio: Tribhuwana desde 1328 y Suhita desde 1429. Muchas mujeres no se casaban o eran ermitañas. A las nobles las encerraban."
+    },
+    "slavery": {
+     "en": "People were bound by debt, birth, sentence or war. A royal charter gives a favoured family the right to beat its bondmen until they bleed.",
+     "es": "Se caía en servidumbre por deudas, nacimiento, condena o guerra. Una carta real da a una familia favorecida el derecho de golpear a sus siervos hasta sangrar."
+    },
+    "sacrifice": {
+     "en": "When a lord died, some wives and concubines leapt into his pyre or died by the kris, as Ma Huan and Pires both tell. Many others became hermits instead.",
+     "es": "Al morir un señor, algunas esposas y concubinas saltaban a su pira o morían con el kris, cuentan Ma Huan y Pires. Muchas otras se hacían ermitañas."
+    },
+    "feud": {
+     "en": "Ma Huan says a killer who hid for three days went free, and one caught at once was stabbed. The law codes instead ask for death or heavy fines.",
+     "es": "Ma Huan dice que el que mataba y se escondía tres días quedaba libre, y al atrapado en el acto lo apuñalaban. Las leyes, en cambio, piden muerte o grandes multas."
+    },
+    "rank": {
+     "en": "Prapancha names the four orders and, below them, three low-born groups: Chandala, Mleccha and Tuccha. A gifted servant could still rise: so had Gajah Mada.",
+     "es": "Prapancha nombra los cuatro órdenes y, debajo, tres grupos de bajo nacimiento: chandala, mleccha y tuccha. Un servidor capaz podía subir: así llegó Gajah Mada."
+    },
+    "execution": {
+     "en": "Ma Huan says the condemned were tied with rattan, led a few steps away and stabbed with a kris. He adds that no day passed without one: an outsider's view.",
+     "es": "Ma Huan dice que al condenado lo ataban con ratán, lo apartaban unos pasos y lo mataban con el kris. Agrega que no pasaba un día sin eso: es la mirada de un extranjero."
+    },
+    "bride": {
+     "en": "The groom's side paid a bride price, tukon. Whoever broke a promise of marriage had to give back double, says the Kutara Manawa.",
+     "es": "La familia del novio pagaba un precio, el tukon. Quien rompía una promesa de matrimonio debía devolver el doble, dice la Kutara Manawa."
+    }
+   },
+   "roles": [
+    {
+     "id": "king",
+     "icon": "👑",
+     "kind": "ruler",
+     "name": {
+      "en": "Royal family",
+      "es": "Familia real"
+     },
+     "per1000": 1,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You live behind walls of red brick and ride in an ox cart hung with gold. After the harvest you travel the country, visit shrines and hear complaints. Your parents, aunts and cousins each rule a province and sit in council with you. By 1500 the chief minister rules, and you are hardly seen.",
+      "es": "Vives tras muros de ladrillo rojo y viajas en una carreta de bueyes cubierta de oro. Después de la cosecha recorres el país, visitas santuarios y oyes quejas. Tus padres, tías y primos gobiernan provincias y se sientan contigo en consejo. Hacia 1500 manda el primer ministro, y a ti casi no se te ve."
+     },
+     "her": {
+      "en": "You may rule: Tribhuwana led the realm while Gajah Mada won islands for it. Or you are married to a cousin to keep the lands together.",
+      "es": "Puedes reinar: Tribhuwana dirigió el reino mientras Gajah Mada le ganaba islas. O te casan con un primo para que las tierras sigan juntas."
+     }
+    },
+    {
+     "id": "lord",
+     "icon": "🏇",
+     "kind": "noble",
+     "name": {
+      "en": "Lord or officer of the court",
+      "es": "Señor u oficial de la corte"
+     },
+     "per1000": 19,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You wear a kris with a golden hilt, hunt deer from horseback and keep a troop of lancers. Your pride is quick: an insult or a hand near your head leads to a duel. You hold land for the king and pay him with rice, men and gifts at the yearly feast. You are proud of your verses too.",
+      "es": "Llevas un kris con empuñadura de oro, cazas ciervos a caballo y mantienes una tropa de lanceros. Tu orgullo salta rápido: un insulto o una mano cerca de tu cabeza acaba en duelo. Tienes tierras del rey y le pagas con arroz, hombres y regalos en la fiesta anual. También presumes de tus versos."
+     },
+     "her": {
+      "en": "You go out in a closed cart with servants on foot. When he dies you may be expected to follow him, or you may choose the hills and a hermit's life.",
+      "es": "Sales en carreta cerrada, con criadas a pie. Cuando él muere quizá esperen que lo sigas, o puedes elegir los cerros y la vida de ermitaña."
+     }
+    },
+    {
+     "id": "priest",
+     "icon": "🕉️",
+     "kind": "priest",
+     "name": {
+      "en": "Shaiva or Buddhist priest, or hermit",
+      "es": "Sacerdote shivaíta o budista, o ermitaño"
+     },
+     "per1000": 30,
+     "free": true,
+     "born": "chosen",
+     "life": {
+      "en": "You bless the king, judge by the law books, copy poems on palm leaf or tend one of the temple estates that pay no tax. Or you live as a tapa in the hills with a tall cap, without rice, wine or women, and beg in pairs. Pires says that even the Muslims of the ports honour you.",
+      "es": "Bendices al rey, juzgas según los libros de leyes, copias poemas en hoja de palma o cuidas una de las tierras de templo que no pagan impuesto. O vives como tapa en los cerros, con un gorro alto, sin arroz, vino ni mujeres, y pides de a dos. Pires dice que hasta los musulmanes de los puertos te honran."
+     },
+     "her": {
+      "en": "Pires heard that over 100,000 women lived as hermits, widows and women who never married. The number is hearsay; the custom is known.",
+      "es": "Pires oyó que más de 100 000 mujeres vivían como ermitañas, viudas o nunca casadas. La cifra es de oídas; la costumbre se conoce."
+     }
+    },
+    {
+     "id": "merchant",
+     "icon": "⛵",
+     "kind": "merchant",
+     "name": {
+      "en": "Port merchant, Chinese, Javanese or Muslim",
+      "es": "Mercader de puerto, chino, javanés o musulmán"
+     },
+     "per1000": 30,
+     "free": true,
+     "born": "either",
+     "life": {
+      "en": "Your ships bring pepper from Sumatra and cloves and nutmeg from the Moluccas, and sell them for Chinese silk, dishes and copper coins. You live in Gresik or Tuban with people from Fujian, Gujarat and Champa. A mosque stands near the market, and by 1500 the lords of the ports are Muslims.",
+      "es": "Tus barcos traen pimienta de Sumatra y clavo y nuez moscada de las Molucas, y los cambian por seda, platos y monedas de cobre de China. Vives en Gresik o Tuban con gente de Fujian, Gujarat y Champa. Cerca del mercado hay una mezquita, y hacia 1500 los señores de los puertos son musulmanes."
+     },
+     "her": {
+      "en": "You keep the stall, count the coins and run the house while he sails. In Gresik, tradition honours a woman, Nyai Gede Pinatih, as harbour master.",
+      "es": "Atiendes el puesto, cuentas las monedas y llevas la casa mientras él navega. En Gresik, la tradición honra a una mujer, Nyai Gede Pinatih, como jefa del puerto."
+     }
+    },
+    {
+     "id": "artisan",
+     "icon": "🔨",
+     "kind": "artisan",
+     "name": {
+      "en": "Smith, brickmaker or performer",
+      "es": "Herrero, ladrillero o artista"
+     },
+     "per1000": 80,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You fold iron and nickel into the wavy blade of a kris, press clay into red bricks or make money boxes in the shape of a pig. The capital needs everything: tiles, jewels, pots, masks. At night you may play the gongs while a shadow puppeteer tells old stories until dawn.",
+      "es": "Pliegas hierro y níquel en la hoja ondulada de un kris, moldeas ladrillos rojos o haces alcancías con forma de cerdo. La capital lo necesita todo: tejas, joyas, ollas, máscaras. De noche quizá tocas los gongs mientras un titiritero de sombras cuenta viejas historias hasta el amanecer."
+     },
+     "her": {
+      "en": "You weave and dye cloth and sell pots in the market. Women dance and act in masks beside men, and Pires found them full of grace.",
+      "es": "Tejes y tiñes telas y vendes ollas en el mercado. Las mujeres bailan y actúan con máscaras junto a los hombres, y a Pires le parecieron llenas de gracia."
+     }
+    },
+    {
+     "id": "farmer",
+     "icon": "🌾",
+     "kind": "peasant",
+     "name": {
+      "en": "Rice farmer",
+      "es": "Campesino del arroz"
+     },
+     "per1000": 640,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You cut rice twice a year from fields fed by shared canals. Your house is thatch, with a small brick store where you lock your goods and sit on top. You owe rice, days of work and a place to sleep for the king's officers, unless your village serves a temple and is free of them.",
+      "es": "Cortas arroz dos veces al año en campos regados por canales comunes. Tu casa es de paja, con un pequeño depósito de ladrillo donde guardas tus cosas y te sientas encima. Debes arroz, días de trabajo y techo a los oficiales del rey, salvo que tu aldea sirva a un templo y quede libre de eso."
+     },
+     "her": {
+      "en": "You plant and harvest with a small knife hidden in the palm, so as not to frighten the rice goddess Sri, and you sell what is left over.",
+      "es": "Siembras y cosechas con un cuchillito escondido en la palma, para no asustar a Sri, la diosa del arroz, y vendes lo que sobra."
+     }
+    },
+    {
+     "id": "fisher",
+     "icon": "🎣",
+     "kind": "fisher",
+     "name": {
+      "en": "Fisher, boatman or salt maker",
+      "es": "Pescador, barquero o salinero"
+     },
+     "per1000": 60,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You net the river and the coast, boil salt or pole goods up the Brantas. A charter of 1358 gives the ferry villages their own rights and duties: you carry the king's people and may not be bothered by others. In season you sail as crew to Bali or the Moluccas and may be gone for a year.",
+      "es": "Pescas en el río y la costa, haces sal o subes carga por el Brantas con una pértiga. Una carta de 1358 da a las aldeas de barqueros derechos y deberes: llevas a la gente del rey y nadie más debe molestarte. En temporada navegas a Bali o a las Molucas, y puedes tardar un año en volver."
+     },
+     "her": {
+      "en": "You dry fish, make shrimp paste, mend nets and take it all to market.",
+      "es": "Secas pescado, haces pasta de camarón, remiendas redes y lo llevas todo al mercado."
+     }
+    },
+    {
+     "id": "bondsman",
+     "icon": "⛓️",
+     "kind": "unfree",
+     "name": {
+      "en": "Bondsman or debt slave",
+      "es": "Siervo o esclavo por deudas"
+     },
+     "per1000": 100,
+     "free": false,
+     "born": "either",
+     "life": {
+      "en": "You owe more than you can pay, or your parents did, or you were taken in a war in the east. You farm, row, cook or carry a lord's betel box. Some of you are sold in the ports. If the debt is paid you can go, says the law; until then you may be lent, given or beaten.",
+      "es": "Debes más de lo que puedes pagar, o debían tus padres, o te tomaron en una guerra en el este. Labras, remas, cocinas o llevas la caja de betel de un señor. A algunos los venden en los puertos. Si se paga la deuda puedes irte, dice la ley; hasta entonces te pueden prestar, regalar o golpear."
+     },
+     "her": {
+      "en": "The law says a master who forces a bonded girl loses the debt and she goes home. A rule on palm leaf: we do not know who dared to claim it.",
+      "es": "La ley dice que el amo que fuerza a una muchacha empeñada pierde la deuda y ella vuelve a casa. Es una regla en hoja de palma: no sabemos quién se atrevía a pedirlo."
+     }
+    },
+    {
+     "id": "lowborn",
+     "icon": "🪦",
+     "kind": "outcast",
+     "name": {
+      "en": "Low-born: Chandala and others",
+      "es": "Gente de bajo nacimiento: chandala y otros"
+     },
+     "per1000": 40,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "The court poem counts you with foreigners and outlaws, below the four orders. Older charters list your trades: slaughter, tanning, handling the dead. You live at the edge of the village. How strictly people kept from you in Java is not known; much of this order was learned from Indian books.",
+      "es": "El poema de la corte te cuenta con extranjeros y gente fuera de la ley, por debajo de los cuatro órdenes. Cartas más antiguas nombran tus oficios: matar animales, curtir, tocar a los muertos. Vives al borde de la aldea. No se sabe cuánto te evitaban en Java; mucho de ese orden venía de libros indios."
+     },
+     "her": {
+      "en": "Nothing was written about you. Your daughters may not be taken as wives by priests, say the books; as concubines they were.",
+      "es": "Sobre ti no se escribió nada. Los sacerdotes no pueden tomar a tus hijas por esposas, dicen los libros; como concubinas, sí las tomaban."
+     }
+    }
+   ],
+   "estimate": {
+    "en": "A guess from Prapancha's poem, royal charters and Ma Huan's town sizes. Nobody counted ranks, and bondage ran from light duty to slavery, so that share is the least sure.",
+    "es": "Una conjetura con el poema de Prapancha, cartas reales y el tamaño que Ma Huan da a las ciudades. Nadie contó rangos, y la servidumbre iba de un deber leve a la esclavitud: es lo menos seguro."
+   },
+   "aspects": {
+    "marriage": {
+     "en": "Families agreed on a price. Ma Huan says the groom went to the bride's house and three days later brought her home, with gongs, drums and a little boat of flowers. The law let a wife leave a husband who could not father children, or whom she refused, if the price was paid back. Lords had many wives; most men had one.",
+     "es": "Las familias acordaban un precio. Ma Huan dice que el novio iba a casa de la novia y tres días después la traía a la suya, con gongs, tambores y un barquito de flores. La ley dejaba a la esposa separarse del marido que no podía tener hijos, o al que rechazaba, si se devolvía el precio. Los señores tenían muchas esposas; casi todos, una."
+    },
+    "childhood": {
+     "en": "Boys wore a small dagger from the age of three, says Ma Huan. Children herded buffalo, scared birds from the rice and learned a craft at home; those meant for a temple learned letters from a master. The law spared a child under ten from punishment. Gamblers, writes Pires, sometimes staked their own children.",
+     "es": "Los niños llevaban una daga pequeña desde los tres años, dice Ma Huan. Cuidaban búfalos, espantaban pájaros del arroz y aprendían un oficio en casa; los destinados al templo aprendían letras con un maestro. La ley no castigaba al menor de diez años. Algunos jugadores, escribe Pires, llegaban a apostar a sus propios hijos."
+    },
+    "strangers": {
+     "en": "Traders were welcome, and whole Chinese towns grew on the coast. Prapancha lists guests from India, Cambodia, China and Siam at the great feasts. Other islands had to send tribute, and refusal could bring a fleet. In 1293 a Mongol army came to punish Java; the founder of Majapahit used it, then drove it out.",
+     "es": "Los comerciantes eran bienvenidos, y en la costa crecieron pueblos chinos enteros. Prapancha nombra huéspedes de India, Camboya, China y Siam en las grandes fiestas. Otras islas debían mandar tributo, y negarse podía traer una flota. En 1293 un ejército mongol vino a castigar a Java; el fundador de Majapahit lo usó y luego lo echó."
+    },
+    "gender": {
+     "en": "Women ruled, traded, danced on stage and owned what they inherited; the wives of lords lived watched and hidden. Eunuchs in women's dress served the court, and the law books speak of kedi, whom they bar from taking a married woman. What such people thought of themselves nobody wrote down.",
+     "es": "Las mujeres reinaban, comerciaban, bailaban en escena y tenían lo que heredaban; las esposas de los señores vivían vigiladas y ocultas. Eunucos con ropa de mujer servían en la corte, y los libros de leyes hablan de los kedi, a quienes prohíben tomar a una mujer casada. Qué pensaban ellos de sí mismos, nadie lo escribió."
+    },
+    "belief": {
+     "en": "Shiva and the Buddha were held to be one truth: \"different, yet one\", wrote the poet Tantular. The spirits of mountains and ancestors got flowers, rice and animals. Islam grew first among merchants, and from the 1300s some graves near the court bear Muslim verses. Killing people for the gods is not recorded here.",
+     "es": "Shiva y el Buda se tenían por una sola verdad: «distintos, y sin embargo uno», escribió el poeta Tantular. A espíritus de montañas y antepasados les daban flores, arroz y animales. El islam creció primero entre mercaderes, y desde el siglo XIV hay tumbas con versos musulmanes cerca de la corte. No hay registro de matar gente para los dioses."
+    },
+    "order": {
+     "en": "The king and his kin ruled through ministers, judges and village heads. Written law set fines in coins, by rank, and death for theft, treason or harm to the canals; much could be paid off. Ma Huan saw no flogging, only the kris. When the king passed in procession, a man found in the street could die for it, says Pires.",
+     "es": "El rey y sus parientes gobernaban con ministros, jueces y jefes de aldea. La ley escrita fijaba multas en monedas, según el rango, y la muerte por robo, traición o daños a los canales; mucho se arreglaba pagando. Ma Huan no vio azotes, solo el kris. Si pasaba el rey, quien estuviera en la calle podía morir por eso, dice Pires."
+    }
+   },
+   "surprise": [
+    {
+     "en": "At the king's feast of 1365 the common people were also served frogs, worms, mice and dog, says the court poem, and enjoyed them.",
+     "es": "En la fiesta del rey, según el poema de 1365, a la gente común le servían también ranas, gusanos, ratones y perro, y le gustaban."
+    },
+    {
+     "en": "In a yearly tournament men fought with bamboo spears while their wives stood by with sticks to part them after three rounds.",
+     "es": "En un torneo anual los hombres peleaban con lanzas de bambú, y sus esposas, con palos, los separaban después de tres asaltos."
+    },
+    {
+     "en": "People asked their dying parents whether they wished to be burned, put in the water or left to the dogs on the shore, says Ma Huan.",
+     "es": "A los padres moribundos se les preguntaba si querían ser quemados, echados al agua o dejados a los perros en la playa, dice Ma Huan."
+    },
+    {
+     "en": "Clay money boxes shaped like a round pig were found in the ruins of the capital, broken to get at the coins.",
+     "es": "En las ruinas de la capital se han hallado alcancías de barro con forma de cerdo redondo, rotas para sacar las monedas."
+    }
+   ],
+   "sources": [
+    "Th. G. Th. Pigeaud, Java in the 14th Century: The Nagara-Kertagama by Rakawi Prapanca (1960)",
+    "W. P. Groeneveldt (translator), Notes on the Malay Archipelago and Malacca, Compiled from Chinese Sources (1876)",
+    "Armando Cortesão (translator), The Suma Oriental of Tomé Pires (1944)",
+    "Helen Creese, The Regulation of Marriage and Sexuality in Precolonial Balinese Law Codes (2008)",
+    "Helen Creese, Women of the Kakawin World: Marriage and Sexuality in the Indic Courts of Java and Bali (2004)"
+   ]
+  },
+  {
+   "id": "visayas",
+   "name": {
+    "en": "Visayas before the Spanish",
+    "es": "Las Bisayas antes de los españoles"
+   },
+   "icon": "🛶",
+   "profiles": [
+    "philippines"
+   ],
+   "from": 1300,
+   "to": 1565,
+   "at": [
+    123.9,
+    10.3
+   ],
+   "place": {
+    "en": "Cebu, Panay, Samar, Leyte and Bohol, Philippines",
+    "es": "Cebú, Panay, Samar, Leyte y Bohol, Filipinas"
+   },
+   "intro": {
+    "en": "Villages of stilt houses by the shore, each under its own datu, tied by kinship, trade and raids. The islanders kept their past in songs, so we read of them in Pigafetta (1521), Loarca (1582) and later priests, who came to convert and judged as they wrote.",
+    "es": "Aldeas de casas sobre pilotes junto al mar, cada una con su datu, unidas por parentesco, comercio e incursiones. Guardaban su pasado en cantos, así que las conocemos por Pigafetta (1521), Loarca (1582) y sacerdotes posteriores, que venían a convertir y juzgaban al escribir."
+   },
+   "v": {
+    "shoes": "f",
+    "hand": "u",
+    "alcohol": "u",
+    "pork": "u",
+    "dog": "a",
+    "mixed": "a",
+    "haggle": "u",
+    "hair": "u",
+    "shoulders": "u",
+    "beach": "u",
+    "arranged": "u~",
+    "cousin": "a",
+    "polygamy": "a~",
+    "cohabit": "a",
+    "divorce": "a",
+    "young": "a",
+    "foreigner": "a",
+    "gay": "a~",
+    "gender": "a",
+    "womanfree": "a",
+    "childwork": "u",
+    "slavery": "u",
+    "sacrifice": "a~",
+    "feud": "u",
+    "torture": "a",
+    "rank": "a~",
+    "execution": "f",
+    "bride": "u"
+   },
+   "notes": {
+    "alcohol": {
+     "en": "Palm wine and rice wine were shared from big jars through reeds, at every feast, deal and rite. Loarca says drunkenness ended in jokes or sleep, seldom in anger.",
+     "es": "El vino de palma y el de arroz se tomaban de grandes tinajas con cañas, en cada fiesta, trato y rito. Loarca dice que la borrachera acababa en bromas o sueño, rara vez en ira."
+    },
+    "shoulders": {
+     "en": "Pigafetta saw women in Cebu bare to the waist and men in a cloth. Tattoos from ankle to chest were a man's true dress, earned by courage.",
+     "es": "Pigafetta vio en Cebú a mujeres con el torso desnudo y a hombres con un paño. Los tatuajes, del tobillo al pecho, eran la verdadera ropa del hombre, ganada con valor."
+    },
+    "beach": {
+     "en": "People of all ages bathed in rivers and the sea every day, newborns and their mothers too. The Spanish thought it bad for the health.",
+     "es": "Gente de toda edad se bañaba a diario en ríos y en el mar, también el recién nacido y su madre. A los españoles les parecía malo para la salud."
+    },
+    "arranged": {
+     "en": "Among datus, families and a go-between fixed the match and the price. The poorest slaves only said to each other \"let us marry\", writes Loarca.",
+     "es": "Entre los datus, las familias y un intermediario fijaban la boda y el precio. Los esclavos más pobres solo se decían «casémonos», escribe Loarca."
+    },
+    "polygamy": {
+     "en": "Loarca says men had as many wives as they could pay for, which meant datus. The Jesuit Chirino lived there for years before he met a case.",
+     "es": "Loarca dice que los hombres tenían tantas esposas como podían pagar: es decir, los datus. El jesuita Chirino pasó años allí antes de conocer un caso."
+    },
+    "cohabit": {
+     "en": "Loarca and Chirino say that nobody asked whether a bride had known other men, and that virginity was not prized. Both were shocked.",
+     "es": "Loarca y Chirino dicen que nadie preguntaba si la novia había conocido a otros hombres, y que la virginidad no se valoraba. A los dos les escandalizó."
+    },
+    "divorce": {
+     "en": "At a datu's wedding an old man said it aloud: if the husband failed her, she could go, keep the bride wealth and marry again; if she failed him, he took it back.",
+     "es": "En la boda de un datu un anciano lo decía en voz alta: si el marido fallaba, ella podía irse, quedarse con lo pagado y casarse de nuevo; si fallaba ella, él lo recuperaba."
+    },
+    "gay": {
+     "en": "A text of about 1590 says that bayog, men who lived as women, took husbands; it speaks of Luzon. For the Visayas we have only priests' disapproving hints.",
+     "es": "Un texto de hacia 1590 dice que los bayog, hombres que vivían como mujeres, tenían marido; habla de Luzón. De las Bisayas solo quedan alusiones de sacerdotes que lo reprobaban."
+    },
+    "gender": {
+     "en": "The priest Alcina, in 1668, wrote of the asog of old: men who held themselves \"more like women than like men\", in dress, work and rites. Some were healers.",
+     "es": "El sacerdote Alcina escribió en 1668 sobre los asog de antes: hombres que se tenían «más por mujeres que por hombres» en ropa, trabajo y ritos. Algunos curaban."
+    },
+    "womanfree": {
+     "en": "Women owned goods, traded, led the rites and could leave a husband. Highborn girls, though, were kept indoors until marriage.",
+     "es": "Las mujeres tenían bienes, comerciaban, dirigían los ritos y podían dejar al marido. A las hijas de los grandes, en cambio, las guardaban en casa hasta la boda."
+    },
+    "slavery": {
+     "en": "Loarca tells of three kinds, from house slaves to people who owed five days a month. Debts, fines, hunger and raids made slaves; paying made one free.",
+     "es": "Loarca habla de tres clases, desde esclavos de casa hasta gente que debía cinco días al mes. Deudas, multas, hambre e incursiones hacían esclavos; pagando se salía."
+    },
+    "sacrifice": {
+     "en": "When a great datu died a slave was killed to serve him, says Loarca: a foreigner, never one of their own. In Bohol 70 were said to have been buried with one.",
+     "es": "Al morir un gran datu mataban a un esclavo para que lo sirviera, dice Loarca: un extranjero, nunca uno de los suyos. En Bohol se hablaba de 70 enterrados con uno."
+    },
+    "feud": {
+     "en": "With no judge above the villages, kin took revenge, and it was a point of honour. Go-betweens could end it with gold, or by both sides drinking a drop of blood.",
+     "es": "Sin juez por encima de las aldeas, la familia se vengaba, y era cuestión de honor. Un mediador podía acabarlo con oro, o bebiendo ambos una gota de sangre."
+    },
+    "torture": {
+     "en": "Suspected thieves were put to the test: a stone taken from boiling water, or who stayed longest under water. The Jesuit Colin describes it for the islands.",
+     "es": "A los sospechosos de robo los probaban: sacar una piedra de agua hirviendo, o aguantar más bajo el agua. El jesuita Colín lo describe para las islas."
+    },
+    "rank": {
+     "en": "Datu, timawa and slave were ranks of birth, and people did not marry below their own. Yet war, gold or debt moved many up or down.",
+     "es": "Datu, timawa y esclavo eran rangos de nacimiento, y nadie se casaba con alguien inferior. Pero la guerra, el oro o las deudas subían o bajaban a muchos."
+    },
+    "execution": {
+     "en": "Loarca says no one was put to death for a crime, not even murder. There were fines in gold, and whoever could not pay became a slave.",
+     "es": "Loarca dice que a nadie lo mataban por un delito, ni siquiera por homicidio. Había multas en oro, y quien no podía pagar pasaba a ser esclavo."
+    }
+   },
+   "roles": [
+    {
+     "id": "datu",
+     "icon": "👑",
+     "kind": "noble",
+     "name": {
+      "en": "Datu and family",
+      "es": "El datu y su familia"
+     },
+     "per1000": 30,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You lead a village because people follow you: you share food, settle quarrels and command the war boat. Gold is set in your teeth and hangs from your ears. In 1521 Humabon of Cebu received Magellan's men eating turtle eggs, four jars of palm wine before him. Lapulapu of Mactan fought him instead.",
+      "es": "Diriges una aldea porque la gente te sigue: repartes comida, arreglas pleitos y mandas el barco de guerra. Llevas oro en los dientes y en las orejas. En 1521 Humabon de Cebú recibió a los hombres de Magallanes comiendo huevos de tortuga, ante cuatro tinajas de vino de palma. Lapulapu, de Mactán, prefirió pelear."
+     },
+     "her": {
+      "en": "As a girl you are kept indoors, a binukot, pale and carried on shoulders. As a wife you have gold and slaves of your own and speak at feasts.",
+      "es": "De niña te guardan en casa, binukot, de piel pálida y llevada en hombros. De esposa tienes oro y esclavos propios, y hablas en las fiestas."
+     }
+    },
+    {
+     "id": "baylan",
+     "icon": "🌿",
+     "kind": "healer",
+     "name": {
+      "en": "Baylan, priestess and healer",
+      "es": "Baylan, sacerdotisa y curandera"
+     },
+     "per1000": 10,
+     "free": true,
+     "born": "chosen",
+     "life": {
+      "en": "The spirits chose you through an illness or a dream, and an older baylan taught you. Dressed in gold and garlands, you dance around a live pig until a spirit speaks through you. You ask the diwata for health, rain or luck in war, and keep part of the offering. The friars will call you a witch.",
+      "es": "Los espíritus te eligieron con una enfermedad o un sueño, y te enseñó una baylan mayor. Con oro y guirnaldas, bailas alrededor de un cerdo vivo hasta que un espíritu habla por tu boca. Pides a los diwata salud, lluvia o suerte en la guerra, y te toca parte de la ofrenda. Los frailes te llamarán bruja."
+     },
+     "her": {
+      "en": "Most baylan were women. The men among them were often asog, who dressed and did their hair as women did.",
+      "es": "Casi todas las baylan eran mujeres. Los hombres que lo eran solían ser asog, que vestían y se peinaban como las mujeres."
+     }
+    },
+    {
+     "id": "timawa",
+     "icon": "⚔️",
+     "kind": "warrior",
+     "name": {
+      "en": "Timawa, the datu's companion",
+      "es": "Timawa, compañero del datu"
+     },
+     "per1000": 160,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You are free and choose your datu. You row and fight on his raids, taste his wine before he drinks and sit at his feasts, and he must protect you and avenge you. Each brave deed gives you the right to a new tattoo. A raid can bring gold and captives, or leave you a captive in another island.",
+      "es": "Eres libre y eliges a tu datu. Remas y peleas en sus incursiones, pruebas su vino antes que él y te sientas en sus fiestas; él debe protegerte y vengarte. Cada hazaña te da derecho a un tatuaje nuevo. Una incursión puede traer oro y cautivos, o dejarte cautivo en otra isla."
+     },
+     "her": {
+      "en": "You marry by drinking rice wine from one cup with him. You weave abaca, farm and trade while the boats are away.",
+      "es": "Te casas bebiendo con él vino de arroz de una misma copa. Tejes abacá, cultivas y comercias mientras los barcos están fuera."
+     }
+    },
+    {
+     "id": "craft",
+     "icon": "🏺",
+     "kind": "artisan",
+     "name": {
+      "en": "Smith, boatbuilder or trader",
+      "es": "Herrero, constructor de barcos o comerciante"
+     },
+     "per1000": 50,
+     "free": true,
+     "born": "either",
+     "life": {
+      "en": "You build long boats of planks pegged and lashed without a nail, that Spaniards will say fly like birds. Or you forge blades, cast gold as fine as thread or carry wax, cotton and slaves to trade for Chinese jars, Bornean iron and silk. You carry your own small scale to weigh gold.",
+      "es": "Construyes barcos largos de tablas con espigas y amarras, sin un clavo, que según los españoles vuelan como aves. O forjas hojas, trabajas el oro fino como hilo o llevas cera, algodón y esclavos a cambiar por tinajas chinas, hierro de Borneo y seda. Llevas tu propia balanza para pesar oro."
+     },
+     "her": {
+      "en": "Weaving and potting are your crafts, and much of the market is in women's hands.",
+      "es": "El tejido y la alfarería son tus oficios, y buena parte del mercado está en manos de mujeres."
+     }
+    },
+    {
+     "id": "farmer",
+     "icon": "🌱",
+     "kind": "peasant",
+     "name": {
+      "en": "Shore farmer",
+      "es": "Campesino de la costa"
+     },
+     "per1000": 400,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You clear a patch of forest, burn it and plant rice, millet, taro and bananas, then move on. Rice often runs out before the year does, and then you live on roots. You owe the datu help at harvest, in building and in war. When it goes badly, you borrow, and debt can make a slave of you.",
+      "es": "Limpias un pedazo de monte, lo quemas y siembras arroz, mijo, taro y plátano, y luego te mudas. El arroz suele acabarse antes que el año, y entonces comes raíces. Le debes al datu ayuda en la cosecha, en las obras y en la guerra. Si va mal, pides prestado, y la deuda puede hacerte esclavo."
+     },
+     "her": {
+      "en": "You sow the seed, pound the rice, spin cotton and raise few children: many were thought a shame, since the goods would be split.",
+      "es": "Siembras la semilla, machacas el arroz, hilas algodón y crías pocos hijos: tener muchos daba vergüenza, porque los bienes se repartían."
+     }
+    },
+    {
+     "id": "fisher",
+     "icon": "🎣",
+     "kind": "fisher",
+     "name": {
+      "en": "Fisher",
+      "es": "Pescador"
+     },
+     "per1000": 100,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You know the reefs, the currents and the names of the winds. You fish by torchlight with nets, traps and spears and trade the catch for upland rice. If someone sneezes as you set out, you turn back. Raiders from the next island are a greater danger than storms, so you sleep near your boat.",
+      "es": "Conoces los arrecifes, las corrientes y los nombres de los vientos. Pescas con antorchas, redes, trampas y arpones, y cambias el pescado por arroz del monte. Si alguien estornuda cuando sales, te vuelves. Los que vienen a saquear desde otra isla son más peligrosos que las tormentas, y duermes cerca del barco."
+     },
+     "her": {
+      "en": "You gather shellfish at low tide, salt the fish and carry it up the river to exchange.",
+      "es": "Recoges mariscos con la marea baja, salas el pescado y lo subes por el río para cambiarlo."
+     }
+    },
+    {
+     "id": "upland",
+     "icon": "⛰️",
+     "kind": "hunter",
+     "name": {
+      "en": "People of the hills",
+      "es": "Gente de los cerros"
+     },
+     "per1000": 100,
+     "free": true,
+     "born": "birth",
+     "life": {
+      "en": "You live inland, by clearings and hunting. Some of you are Visayans, some are the dark-skinned people the Spanish will call Negritos, who were here before. You bring rice, cotton, wax and deer to the coast and take back salt, fish and jars. Each side needs the other and trusts it little.",
+      "es": "Vives tierra adentro, de claros y caza. Unos son bisayas; otros, la gente de piel oscura que los españoles llamarán negritos y que estaba aquí desde antes. Llevas arroz, algodón, cera y venado a la costa y vuelves con sal, pescado y tinajas. Los dos lados se necesitan y desconfían."
+     },
+     "her": {
+      "en": "You dig roots, weave baskets and carry the goods down on your back. Of your own songs almost nothing was written.",
+      "es": "Sacas raíces, tejes canastas y bajas la carga a la espalda. De tus propios cantos casi nada quedó escrito."
+     }
+    },
+    {
+     "id": "debtor",
+     "icon": "🌾",
+     "kind": "unfree",
+     "name": {
+      "en": "Tumataban or tumaranpoc, bound householder",
+      "es": "Tumataban o tumaranpoc, siervo con casa"
+     },
+     "per1000": 100,
+     "free": false,
+     "born": "either",
+     "life": {
+      "en": "You have your own house and field, but owe a master one day in four, or five days a month, or rice instead. You fell into it by debt, a fine or birth. If you marry someone free, half your children are free and half are not. Pay what you owe, and you are a timawa again.",
+      "es": "Tienes casa y campo propios, pero le debes a un amo un día de cada cuatro, o cinco días al mes, o arroz en su lugar. Caíste en eso por deudas, una multa o nacimiento. Si te casas con alguien libre, la mitad de tus hijos son libres y la mitad no. Paga lo que debes y vuelves a ser timawa."
+     },
+     "her": {
+      "en": "You spin and weave the master's cotton: half of each month, or one hank a month if your rank is better.",
+      "es": "Hilas y tejes el algodón del amo: medio mes, o una madeja al mes si tu condición es mejor."
+     }
+    },
+    {
+     "id": "ayuey",
+     "icon": "⛓️",
+     "kind": "unfree",
+     "name": {
+      "en": "Ayuey, house slave",
+      "es": "Ayuey, esclavo de la casa"
+     },
+     "per1000": 50,
+     "free": false,
+     "born": "taken",
+     "life": {
+      "en": "You were seized in a raid or born in the master's house. You work three days for him and one for yourself, and he feeds and clothes you. You are worth about two taels of gold. When a datu dies, a slave from another place, the one nobody would miss, may be chosen to die as he did.",
+      "es": "Te atraparon en una incursión o naciste en casa del amo. Trabajas tres días para él y uno para ti, y él te da comida y ropa. Vales unos dos taeles de oro. Cuando muere un datu, pueden elegir a un esclavo de otro lugar, el que nadie echaría de menos, para que muera como él."
+     },
+     "her": {
+      "en": "You serve the master's wife, and he may take you as his. When you marry you get a house, and your burden becomes lighter.",
+      "es": "Sirves a la mujer del amo, y él puede tomarte para sí. Cuando te casas te dan casa, y tu carga se vuelve más ligera."
+     }
+    }
+   ],
+   "estimate": {
+    "en": "A guess: Loarca names these groups but gives no count. W. H. Scott shows that many common people also owed service, so the bound may have been far more than 15%.",
+    "es": "Una conjetura: Loarca nombra estos grupos, pero no da cifras. W. H. Scott muestra que mucha gente común también debía servicio, así que los siervos pudieron ser mucho más del 15 %."
+   },
+   "aspects": {
+    "marriage": {
+     "en": "The groom's side paid in gold and slaves, or he worked for her father. At a great wedding the bride stopped at the ladder, the door and the mat, and got a gift each time. Husband and wife could both part, and children and goods were shared out. Only close kin were forbidden. Men were fond of their wives, Loarca noted.",
+     "es": "La familia del novio pagaba en oro y esclavos, o él trabajaba para el padre de ella. En una gran boda, ella se paraba en la escalera, en la puerta y en la estera, y cada vez recibía un regalo. Los dos podían separarse, y se repartían hijos y bienes. Solo se prohibía casarse con parientes cercanos. Los hombres querían mucho a sus mujeres, anotó Loarca."
+    },
+    "childhood": {
+     "en": "A baby was bathed in the river on the day it was born. One or two children were thought enough: Loarca says many were a disgrace, and a text of about 1590 speaks of women ending pregnancies. Teeth were filed and blackened when a child grew up. Boys learned to row and fight, girls to weave; songs taught them the past.",
+     "es": "Al bebé lo bañaban en el río el día que nacía. Uno o dos hijos parecían suficientes: Loarca dice que tener muchos era una deshonra, y un texto de hacia 1590 habla de mujeres que interrumpían embarazos. Al crecer, les limaban y ennegrecían los dientes. Ellos aprendían a remar y pelear, ellas a tejer; los cantos les enseñaban el pasado."
+    },
+    "strangers": {
+     "en": "A guest got food, wine and betel, and friendship was sealed by tasting each other's blood. Chinese, Malay and Siamese traders came; in Cebu they paid the datu a due. But a person from another village could be seized for a neighbour's debt, and captives from raids were sold or kept. A stranger needed a friend.",
+     "es": "Al huésped le daban comida, vino y betel, y la amistad se sellaba probando la sangre del otro. Llegaban comerciantes chinos, malayos y siameses; en Cebú pagaban un derecho al datu. Pero a alguien de otra aldea lo podían detener por la deuda de un vecino, y a los cautivos los vendían o se los quedaban. El forastero necesitaba un amigo."
+    },
+    "gender": {
+     "en": "Women led the rites, owned property and chose lovers; men wore pins through the penis because, they told Pigafetta, women wished it. The asog lived in many ways as women and could be honoured healers. Priests wrote of all this to condemn it, and Alcina himself admitted he had met only one such person.",
+     "es": "Las mujeres dirigían los ritos, tenían bienes y elegían amantes; los hombres llevaban un perno en el pene porque, le dijeron a Pigafetta, ellas lo querían. Los asog vivían en mucho como mujeres y podían ser curanderos respetados. Los sacerdotes escribieron todo esto para condenarlo, y Alcina conoció solo a una persona así."
+    },
+    "belief": {
+     "en": "Ancestors and diwata lived in trees, rivers and the sky, and got pigs, rice, wine and gold when someone was ill, at sowing and before war. The dead went by boat to another world. Mourners ate no rice until a captive was taken or an enemy killed. By 1565 Islam had reached Manila, but hardly these islands.",
+     "es": "Antepasados y diwata vivían en árboles, ríos y cielo, y recibían cerdos, arroz, vino y oro cuando había un enfermo, en la siembra y antes de la guerra. Los muertos iban en barco a otro mundo. En el luto no se comía arroz hasta tomar un cautivo o matar a un enemigo. En 1565 el islam ya estaba en Manila, pero casi no aquí."
+    },
+    "order": {
+     "en": "There was no king over the islands, only datus and their alliances. Law was custom, kept by elders and paid in gold, by rank; even a datu was fined, though never enslaved. A thief's whole family could answer for a big theft. Raids for captives came when the winds allowed, and every village by the sea had to keep watch.",
+     "es": "No había rey sobre las islas, solo datus y sus alianzas. La ley era la costumbre, guardada por los ancianos y pagada en oro, según el rango; hasta el datu pagaba multas, aunque nunca lo hacían esclavo. Por un robo grande respondía toda la familia. Con viento favorable salían a tomar cautivos, y toda aldea junto al mar debía estar en guardia."
+    }
+   },
+   "surprise": [
+    {
+     "en": "The Spanish called the Visayans Pintados, \"painted ones\", for the tattoos that covered the bodies of the men.",
+     "es": "Los españoles llamaron a los bisayas «pintados», por los tatuajes que cubrían el cuerpo de los hombres."
+    },
+    {
+     "en": "White teeth were thought plain: people filed them, dyed them black or red and set them with gold.",
+     "es": "Los dientes blancos parecían poca cosa: la gente se los limaba, los teñía de negro o rojo y les ponía oro."
+    },
+    {
+     "en": "A meal at Cebu could last five or six hours, says Pigafetta, with food half cooked, very salty and washed down through a reed.",
+     "es": "En Cebú una comida podía durar cinco o seis horas, dice Pigafetta, con platos medio crudos y muy salados, y bebida por una caña."
+    },
+    {
+     "en": "If a datu died, the whole village went quiet: no songs in the boats, spears pointed down, no bright clothes.",
+     "es": "Si moría un datu, toda la aldea callaba: sin cantos en los barcos, con las lanzas hacia abajo y sin ropa de colores."
+    }
+   ],
+   "sources": [
+    "Miguel de Loarca, Relación de las Yslas Filipinas, in Blair and Robertson, vol. 5 (1903)",
+    "Antonio Pigafetta, Primo viaggio intorno al mondo, in Blair and Robertson, vol. 33 (1906)",
+    "Pedro Chirino, Relación de las Islas Filipinas, in Blair and Robertson, vol. 12 (1904)",
+    "William Henry Scott, Barangay: Sixteenth-Century Philippine Culture and Society (1994)",
+    "Carolyn Brewer, Baylan, Asog, Transvestism, and Sodomy: Gender, Sexuality and the Sacred in Early Colonial Philippines (1999)",
+    "Laura Lee Junker, Raiding, Trading, and Feasting: The Political Economy of Philippine Chiefdoms (1999)"
+   ]
+  }
+ ]
+}

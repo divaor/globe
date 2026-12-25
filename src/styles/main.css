@@ -2381,3 +2381,21 @@ button.rel-row { cursor: pointer; }
 .customs-own > span { flex: 1; min-width: 0; font-size: var(--fs-sm); line-height: 1.35; }
 .customs-own .select { flex: 0 1 52%; min-width: 0; }
 .customs-own.changed > span { font-weight: var(--fw-semi); }
+/* Customs of the past (v0.97.0) */
+.customs-past { display: flex; flex-direction: column; gap: 10px; }
+.customs-past .customs-chips .pill, .customs-draw > .pill { align-self: flex-start; }
+.customs-still { cursor: default; background: none; }
+.customs-draw .chip { height: auto; min-height: 34px; padding: 6px 12px; }
+.customs-life { display: flex; flex-direction: column; gap: 6px; }
+.customs-life:empty { display: none; }
+.customs-life-as { font-size: var(--fs-sm); color: var(--muted); }
+.customs-life-role { font-size: var(--fs-lg); font-weight: var(--fw-bold); }
+.customs-roles { display: flex; flex-direction: column; gap: 6px; }
+.customs-role { border: 1px solid var(--line); border-radius: var(--r-md); background: var(--chip); }
+.customs-role summary { display: flex; align-items: center; gap: 10px; padding: 9px 11px; cursor: pointer; list-style: none; }
+.customs-role summary::-webkit-details-marker { display: none; }
+.customs-role summary > b { flex: none; min-width: 2.6em; text-align: right; font-variant-numeric: tabular-nums; }
+.customs-bar { display: block; height: 6px; border-radius: var(--r-xs); background: color-mix(in srgb, var(--muted) 20%, transparent); }
+.customs-bar i { display: block; height: 100%; border-radius: var(--r-xs); background: #7048e8; }
+.customs-role-in { display: flex; flex-direction: column; gap: 6px; padding: 0 11px 11px 45px; font-size: var(--fs-sm); }
+.customs-unfree { color: var(--danger); font-weight: var(--fw-semi); font-size: var(--fs-sm); }

@@ -6,10 +6,10 @@ import { h, icon } from '../ui/dom';
 import { flagEmoji, L, lang, tx } from '../app/i18n';
 import { answersOf, answerText, colorOf, countries, levelName, subject, two, type Answer } from './data';
 import { SUBJECTS, THEMES, type Level, type Subject } from './subjects';
-import { compare, plain, type Comparison, type Row } from './compare';
+import { compare, plain, type Comparison, type Mine, type Row } from './compare';
 import { ABOUT, chosenHome, forget, homeOf, isAbout, mine, ownAnswers, setAbout, setHome, setOwn, touching } from './mine';
 
-export interface Place { id: string; name: string; there: Record<string, Answer>; notes?: Record<string, [string, string]>; subjects?: Subject[]; past?: boolean }
+export interface Place { id: string; name: string; there: Record<string, Answer>; notes?: Record<string, [string, string]>; subjects?: Subject[]; past?: boolean; /** What is normal today wherever one is from, for subjects no country's answers have. */ base?: Mine }
 interface Hooks { page: (iso: string) => void; me: () => void; map: () => void }
 
 const LEVEL_ORDER: Level[] = ['u', 'a', 'f', 'x'];
@@ -53,7 +53,7 @@ export function versus(app: App, p: Place, hooks: Hooks): HTMLElement {
     return el;
   }
   if (home === p.id) { el.append(h('p', null, L('You are from here, so this is what the app takes as normal to you. Not all of it will be.', 'Eres de aquí, así que esto es lo que la app toma como normal para ti. No todo lo será.')), change); return el; }
-  const c = compare(mine(app), p.there, p.subjects), mark = touching(), hit = [...c.law, ...c.stop, ...c.rows.filter((r) => r.kind === 'same' && (r.there[0] === 'x' || r.there[0] === 'f'))].filter((r) => mark.has(r.s.id));
+  const c = compare({ ...p.base, ...mine(app) }, p.there, p.subjects), mark = touching(), hit = [...c.law, ...c.stop, ...c.rows.filter((r) => r.kind === 'same' && (r.there[0] === 'x' || r.there[0] === 'f'))].filter((r) => mark.has(r.s.id));
   const rest = (rows: Row[]) => rows.filter((r) => !hit.includes(r));
   el.append(
     h('p', { 'data-customs': 'sum' }, `${L('Compared with {0}: much the same in {1} of {2} things.', 'Comparado con {0}: casi igual en {1} de {2} cosas.', `${flagOf(app, home)} ${nameOf(app, home)}`, c.same.length, c.rows.length)}${c.most ? ` ${L('The most different: {0}.', 'Lo más distinto: {0}.', themeName(c.most.theme).toLocaleLowerCase(lang()))}` : ''}`),
