@@ -373,9 +373,9 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   // Religions through history: #religion=1, or a religion's page (#religion=islam).
   const rel = shared.get('religion');
   if (rel != null) setTimeout(() => void religions.open(/^[a-z-]{2,}$/.test(rel) ? rel : undefined), 450);
-  // Customs of the world: #customs=1, or a country's page (#customs=JPN).
+  // Customs of the world: #customs=1, a country's page (#customs=JPN) or What's normal to me (#customs=me).
   const cus = shared.get('customs');
-  if (cus != null) setTimeout(() => void customs.open(/^[A-Z]{3}$/.test(cus) ? cus : undefined), 450);
+  if (cus != null) setTimeout(() => void customs.open(/^([A-Z]{3}|me)$/.test(cus) ? cus : undefined), 450);
   const skyAt = shared.get('sky'), galAt = shared.get('galaxy'), elAt = shared.get('element');
   if (skyAt != null) setTimeout(() => sky.open(skyAt && skyAt !== '1' ? { frame: 'celestial', target: skyAt } : {}), 400);
   else if (galAt != null) setTimeout(() => void galaxy.open(galAt && galAt !== '1' ? galAt : undefined), 400);

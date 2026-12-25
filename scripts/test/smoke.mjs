@@ -12054,7 +12054,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await F(() => document.querySelector('.country-card:not([hidden]) [data-customs="country"]')?.click());
   await page.waitForSelector('.customs-know li', { timeout: 15000 }).catch(() => {});
   const p1 = await F(() => { const b = document.querySelector('.customs'); return { iso: b?.querySelector('[data-customs-country]')?.dataset.customsCountry, title: b?.querySelector('.customs-title')?.textContent, know: [...(b?.querySelectorAll('.customs-know li') ?? [])].map((x) => x.className.replace('customs-know-', '')), first: b?.querySelector('.customs-know li')?.innerText.replace(/\s+/g, ' '),
-    rows: [...(b?.querySelectorAll('.customs-row') ?? [])].map((x) => [x.dataset.subject, x.querySelector('.customs-level')?.textContent]), src: b?.querySelectorAll('.customs-src a[href^="https://"]').length }; });
+    rows: [...(b?.querySelectorAll('.customs-row[data-subject]') ?? [])].map((x) => [x.dataset.subject, x.querySelector('.customs-level')?.textContent]), src: b?.querySelectorAll('.customs-src a[href^="https://"]').length }; });
   check(/Shoes on indoors/.test(c1) && /Frowned upon/.test(c1) && /What people do/.test(c1) && p1.iso === 'THA' && p1.know.length >= 4 && p1.know[0] === 'law' && p1.know.lastIndexOf('law') < Math.max(p1.know.indexOf('dont'), p1.know.indexOf('do'), 1) && p1.rows.length === Object.keys(J.data.THA).length && p1.rows.every(([, v]) => v) && p1.src >= 3,
     `Thailand: "${c1.slice(0, 110)}…"; its page: ${p1.know.length} things to know, first "${p1.first?.slice(0, 90)}…", ${p1.rows.length} subjects, ${p1.src} sources`);
   // With the panel open, a tap on another country opens its page; a subject there goes to the map.
@@ -12102,6 +12102,67 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await es.page.waitForSelector('.customs-know li', { timeout: 20000 }).catch(() => {});
   const e1 = await es.page.evaluate(() => { const b = document.querySelector('.customs'); return { title: b?.querySelector('.customs-title')?.textContent, kind: b?.querySelector('.customs-kind')?.textContent, know: b?.querySelector('.customs-know li')?.innerText.replace(/\s+/g, ' ') ?? '', level: b?.querySelector('[data-subject="shoes"] .customs-level')?.textContent, sec: b?.querySelector('.sec-title')?.textContent }; });
   check(/Japón/.test(e1.title ?? '') && e1.sec === 'Conviene saber' && e1.level === 'Mal visto' && !es.errors.length, `en español, desde un enlace: ${e1.title}; ${e1.know.slice(0, 100)}…; zapatos: ${e1.level}`);
+  await es.ctx.close();
+}
+
+// 101. What's normal to me (v0.96.0), on a phone. Customs of the world → What's normal to me: the country is asked, then its
+// usual answers count as the reader's; a country's page compares, the laws first; an answer changed by hand changes the
+// comparison and stays after a reload, while "About you" is forgotten; the filter colours the countries; the search; and all
+// of it can be deleted.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=20,30,2&lang=en&customs=me');
+  const F = (fn, arg) => page.evaluate(fn, arg), wait = (ms) => page.waitForTimeout(ms);
+  await page.waitForSelector('.customs-me [data-customs="home"]', { timeout: 20000 }).catch(() => {});
+  await page.selectOption('.customs-me [data-customs="home"]', 'MEX'); await wait(300);
+  const m0 = await F(() => ({ info: window.atlas.customs.info, saved: JSON.parse(localStorage.getItem('atlas-globe:customs-me') ?? '{}'), own: document.querySelectorAll('.customs-me [data-own]').length, about: document.querySelectorAll('.customs-me [data-about]').length,
+    most: [...document.querySelectorAll('[data-near="most"] [data-iso]')].map((b) => b.dataset.iso), least: [...document.querySelectorAll('[data-near="least"] [data-iso]')].map((b) => b.dataset.iso) }));
+  check(m0.info.me && m0.info.home === 'MEX' && m0.saved.home === 'MEX' && m0.own >= 26 && m0.about === 9 && m0.most.length === 8 && m0.least.length === 8 && !m0.most.some((c) => m0.least.includes(c)),
+    `What's normal to me, from Mexico: ${m0.own} answers; least surprising ${m0.most.slice(0, 4).join(', ')}, most ${m0.least.slice(0, 4).join(', ')}`);
+
+  // Japan's page: the comparison, before every subject.
+  await F(() => window.atlas.customs.open('JPN'));
+  await page.waitForSelector('.customs-versus [data-vs]', { timeout: 15000 }).catch(() => {});
+  const vs = () => F(() => { const v = document.querySelector('.customs-versus'); return { iso: document.querySelector('[data-customs-country]')?.dataset.customsCountry, sum: v?.querySelector('[data-customs="sum"]')?.textContent, fit: [...(v?.querySelectorAll('[data-fit]') ?? [])].map((x) => [x.dataset.fit, x.querySelectorAll('.customs-dots i.on').length, x.querySelectorAll('.customs-dots i').length, x.querySelector('b').textContent]), rows: [...(v?.querySelectorAll('[data-vs]') ?? [])].map((x) => [x.dataset.vs, x.dataset.kind]), heads: [...(v?.querySelectorAll('h4') ?? [])].map((x) => x.textContent) }; });
+  const v1 = await vs(), of = v1.fit.reduce((n, f) => n + f[2], 0), same = v1.fit.reduce((n, f) => n + f[1], 0), kind = (v, id) => v.rows.find((r) => r[0] === id)?.[1];
+  check(v1.iso === 'JPN' && v1.fit.length === 6 && v1.fit.every((f) => f[3] === `${f[1]} of ${f[2]}`) && new RegExp(`${same} of ${of} things`).test(v1.sum ?? '') && kind(v1, 'shoes') === 'stop' && kind(v1, 'greeting') === 'way' && kind(v1, 'tip') === 'stop',
+    `Japan for someone from Mexico: "${v1.sum}"; ${v1.heads.join(', ')}`);
+  // Shoes on is not normal to this reader: no longer a surprise there.
+  await F(() => document.querySelector('.customs-versus [data-customs="me"]')?.click());
+  await page.waitForSelector('.customs-me [data-own="shoes"]', { timeout: 10000 }).catch(() => {});
+  await page.selectOption('.customs-me [data-own="shoes"]', 'f'); await wait(300);
+  await F(() => document.querySelector('.customs-me [data-about="gay"]')?.click()); await wait(200);
+  const m1 = await F(() => ({ saved: JSON.parse(localStorage.getItem('atlas-globe:customs-me') ?? '{}'), all: JSON.stringify({ ...localStorage }), on: document.querySelector('[data-about="gay"]')?.getAttribute('aria-pressed'), undo: document.querySelectorAll('.customs-own.changed').length }));
+  await F(() => window.atlas.customs.open('EGY'));
+  await page.waitForSelector('.customs-versus [data-vs]', { timeout: 15000 }).catch(() => {});
+  const v2 = await vs();
+  await F(() => window.atlas.customs.open('JPN'));
+  await page.waitForFunction(() => document.querySelector('[data-customs-country]')?.dataset.customsCountry === 'JPN' && document.querySelector('.customs-versus [data-vs]'), null, { timeout: 15000 }).catch(() => {});
+  const v3 = await vs();
+  check(m1.saved.own.shoes === 'f' && m1.undo === 1 && m1.on === 'true' && !/gay/.test(m1.all) && /This touches you/.test(v2.heads[0] ?? '') && v2.rows[0]?.[0] === 'gay' && !kind(v3, 'shoes'), `an answer of one's own (${JSON.stringify(m1.saved.own)}) changes Japan's page; Egypt's begins with "${v2.heads[0]}": ${v2.rows[0]?.[0]}; nothing about the reader is stored`);
+
+  // The filter: home in its own colour, the rest by how much is the same, then by the laws.
+  await F(() => window.atlas.customs.open('me')); await wait(400);
+  await F(() => document.querySelector('[data-customs="me-map"]')?.click());
+  await page.waitForFunction(() => window.atlas.app.instance('customs-me')?.ready, null, { timeout: 30000 }).catch(() => {});
+  await wait(900);
+  const lay = await F(() => { const l = window.atlas.app.instance('customs-me'), d = l?.def; if (!l) return null; const g = d.legend(l), a = { title: g.title, items: g.items.map((i) => [i.label, i.ids.length]), home: d.countryColor('MEX', l), jp: d.valueLabel('JPN', l) }; l.options.what = 'law'; const g2 = d.legend(l); a.law = g2.items.map((i) => [i.label, i.ids.length]); l.options.what = 'all'; return a; });
+  check(!!lay && /How different/.test(lay.title) && lay.items.length >= 4 && /Mexico/.test(lay.items[0][0]) && lay.items.reduce((n, i) => n + i[1], 0) === m0.info.countries && /^\d+ of \d+$/.test(lay.jp ?? '') && lay.law.length >= 4, `on the map: ${lay?.title}: ${lay?.items.map((i) => i.join(' ')).join(', ')}; by law: ${lay?.law.map((i) => i.join(' ')).join(', ')}`);
+  check(errors.length === 0, `no page errors in What's normal to me${errors.length ? `: ${errors.slice(0, 2).join(' | ')}` : ''}`);
+
+  // Another visit: the country and the answer are kept, what was said about the reader is not; then everything is forgotten.
+  await page.reload(); await page.waitForFunction(() => window.atlas?.customs, null, { timeout: 60000 }).catch(() => {}); await wait(1500);
+  await F(() => window.atlas.customs.open('me'));
+  await page.waitForSelector('.customs-me [data-own="shoes"]', { timeout: 20000 }).catch(() => {});
+  const m2 = await F(() => ({ home: window.atlas.customs.info.home, shoes: document.querySelector('[data-own="shoes"]')?.value, about: document.querySelectorAll('[data-about][aria-pressed="true"]').length }));
+  await F(() => document.querySelector('[data-customs="forget"]')?.click()); await wait(300);
+  const m3 = await F(() => localStorage.getItem('atlas-globe:customs-me'));
+  check(m2.home === 'MEX' && m2.shoes === 'f' && m2.about === 0 && m3 === null, `the next visit: ${m2.home}, shoes ${m2.shoes}, ${m2.about} things about the reader; "Forget all this" leaves ${m3}`);
+  await ctx.close();
+
+  const es = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&lang=es&customs=me');
+  await es.page.waitForSelector('.customs-me', { timeout: 20000 }).catch(() => {});
+  const e2 = await es.page.evaluate(() => document.querySelector('.customs')?.innerText.replace(/\s+/g, ' ').slice(0, 160));
+  check(/Lo que es normal para mí/.test(e2 ?? '') && !es.errors.length, `en español: ${e2}`);
   await es.ctx.close();
 }
 

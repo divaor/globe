@@ -27,7 +27,8 @@ check(!few.length, `every subject has a level in at least 180 countries (${Objec
 // The Vatican has hardly any everyday life of its own to describe
 const FEWEST = { VAT: 19 }, thin = isos.filter((c) => Object.keys(data[c]).length < (FEWEST[c] ?? 20)), most = isos.filter((c) => Object.keys(data[c]).length >= 28).length;
 check(!thin.length && most >= 160, `every country has at least 20 of the 33, and ${most} have 28 or more${thin.length ? `: not ${thin.join(' ')}` : ''}`);
-const noWords = SUBJECTS.filter((s) => !(WORDS[s.id] ?? '').includes('|')).map((s) => s.id), extra = Object.keys(WORDS).filter((k) => !SUBJECTS.some((s) => s.id === k));
+const noWords = SUBJECTS.filter((s) => !(WORDS[s.id] ?? '').includes('|')).map((s) => s.id), 
+  extra = Object.keys(WORDS).filter((k) => k !== 'me' && !SUBJECTS.some((s) => s.id === k)); // 'me': What's normal to me
 check(!noWords.length && !extra.length, `other words to search every subject by${noWords.length + extra.length ? `: ${[...noWords, ...extra].join(', ')}` : ''}`);
 const odd = isos.flatMap((c) => SUBJECTS.filter((s) => { const a = data[c][s.id]; return a != null && (s.choices ? !Array.isArray(a) || a.some((k) => !s.choices[k]) : !LEVELS[a[0]]); }).map((s) => `${c} ${s.id}`));
 check(!odd.length, `every answer is one the app can show${odd.length ? `: not ${odd.slice(0, 5).join(', ')}` : ''}`);
@@ -45,5 +46,25 @@ const wrong = Object.entries(KNOWN).flatMap(([s, list]) => Object.entries(list).
 check(!wrong.length, `the best-known answers${wrong.length ? `: ${wrong.join('; ')}` : ''}`);
 const GREET = { JPN: 'bow', IND: 'palms', THA: 'palms', DEU: 'shake', GBR: 'shake' }, g = Object.entries(GREET).filter(([c, k]) => data[c]?.greeting?.[0] !== k).map(([c]) => c);
 check(!g.length, `the best-known greetings${g.length ? `: not ${g.join(' ')}` : ''}`);
+// What's normal to me (v0.96.0): the comparison, first on made-up answers, then on the real ones.
+const { compare, compareOne, mineOf, lived } = await load('src/customs/compare.ts'), sub = (id) => SUBJECTS.find((s) => s.id === id);
+const one = (mine, there, id = 'alcohol') => { const r = compareOne(sub(id), mine, there); return `${r.kind}${r.soft ? ' soft' : ''} ${r.gap}`; };
+const cases = [['u', 'u', 'same 0'], ['u', 'a', 'same 1'], ['u', 'x', 'law 3'], ['a', 'x~', 'law 2'], ['u', 'xu', 'law soft 3'], ['u', 'f', 'stop 2'], ['f', 'u~', 'meet 2'], ['f', 'x', 'same 1'], ['x', 'xu', 'meet 3'], ['f', 'xa', 'meet 1'], ['xu', 'xu', 'same 0'], ['xu', 'x', 'law 3'], ['xu', 'u', 'same 0'], ['xa', 'xu', 'same 1']];
+const off = cases.filter(([m, t, k]) => one(m, t) !== k).map(([m, t, k]) => `${m} and ${t}: ${one(m, t)}, not ${k}`);
+check(!off.length, `you and there, ${cases.length} pairs of levels${off.length ? `: ${off.join('; ')}` : ''}`);
+const gr = [one(['shake', 'kiss'], ['shake'], 'greeting'), one(['shake'], ['kiss', 'shake'], 'greeting'), one(['shake'], ['bow'], 'greeting')].join(', ');
+check(gr === 'same 0, way 1, way 2', `greetings: ${gr}`);
+check(lived('xu~') === 'u' && lived('xa') === 'a' && lived('x~') === 'x' && lived('f~') === 'f', 'what people do, whatever the law says');
+const own = mineOf({ alcohol: 'u', shoes: 'f~', young: 'xu~', greeting: ['shake'] }, { alcohol: 'f' });
+check(own.young === 'xu', 'what is common at home against the law is not taken as allowed');
+check(own.alcohol === 'f' && own.shoes === 'f' && own.greeting[0] === 'shake', 'an answer of your own takes the place of your country’s');
+const sums = isos.flatMap((a) => ['MEX', 'JPN', 'EGY'].filter((h) => h !== a).map((h) => { const c = compare(mineOf(data[h]), data[a]); return c.rows.length === c.law.length + c.stop.length + c.meet.length + c.way.length + c.same.length && c.fit.reduce((n, f) => n + f.of, 0) === c.rows.length && c.fit.reduce((n, f) => n + f.same, 0) === c.same.length; }));
+check(sums.every(Boolean), 'every subject is counted once, and the themes add up');
+const self = isos.filter((c) => { const x = compare(mineOf(data[c]), data[c]); return x.stop.length || x.meet.length || x.way.length || x.law.length; });
+check(!self.length, `home is like home${self.length ? `: not ${self.slice(0, 8).join(' ')}` : ''}`);
+// Close and far: neighbours come before the other side of the world.
+const share = (h, c) => { const x = compare(mineOf(data[h]), data[c]); return x.same.length / x.rows.length; };
+const near = [['MEX', 'COL', 'SAU'], ['IND', 'NPL', 'NLD'], ['SWE', 'NOR', 'YEM'], ['SAU', 'KWT', 'DEU'], ['JPN', 'KOR', 'NGA']].filter(([h, a, b]) => !(share(h, a) > share(h, b))).map((x) => x.join(' '));
+check(!near.length, `the closest are close${near.length ? `: not ${near.join(', ')}` : ''}`);
 console.log(failed ? `\n${failed} check(s) failed` : '\nall checks passed');
 process.exit(failed ? 1 : 0);

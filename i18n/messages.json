@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 9075,
+ "count": 9136,
  "messages": [
   {
    "en": " (below sea level)",
@@ -218,6 +218,13 @@
    "where": [
     "src/space/around.ts:62",
     "src/space/orrery.ts:40"
+   ]
+  },
+  {
+   "en": "1 thing",
+   "es": "1 cosa",
+   "where": [
+    "src/customs/me-layer.ts:53"
    ]
   },
   {
@@ -509,6 +516,13 @@
    ]
   },
   {
+   "en": "2 or 3",
+   "es": "2 o 3",
+   "where": [
+    "src/customs/me-layer.ts:53"
+   ]
+  },
+  {
    "en": "2 · The ice sheets",
    "es": "2 · Los mantos de hielo",
    "where": [
@@ -658,6 +672,13 @@
    ]
   },
   {
+   "en": "4 to 6",
+   "es": "De 4 a 6",
+   "where": [
+    "src/customs/me-layer.ts:53"
+   ]
+  },
+  {
    "en": "4 · The upper crust",
    "es": "4 · La corteza superior",
    "where": [
@@ -789,6 +810,13 @@
    "es": "Buscador 6×30",
    "where": [
     "src/sky/scope-views.ts:244"
+   ]
+  },
+  {
+   "en": "7 or more",
+   "es": "7 o más",
+   "where": [
+    "src/customs/me-layer.ts:53"
    ]
   },
   {
@@ -3358,6 +3386,13 @@
    ]
   },
   {
+   "en": "About you, if you like",
+   "es": "Sobre ti, si quieres",
+   "where": [
+    "src/customs/me.ts:99"
+   ]
+  },
+  {
    "en": "About {0} (an estimate)",
    "es": "Unos {0} (una estimación)",
    "where": [
@@ -4479,7 +4514,8 @@
    "en": "All the subjects",
    "es": "Todos los temas",
    "where": [
-    "src/customs/panel.ts:100"
+    "src/customs/panel.ts:129",
+    "src/customs/panel.ts:136"
    ]
   },
   {
@@ -6927,6 +6963,14 @@
    ]
   },
   {
+   "en": "Back to the usual answer",
+   "es": "Volver a la respuesta habitual",
+   "where": [
+    "src/customs/me.ts:118",
+    "src/customs/me.ts:118"
+   ]
+  },
+  {
    "en": "Back to today",
    "es": "Volver a hoy",
    "where": [
@@ -7863,7 +7907,7 @@
    "en": "Better not",
    "es": "Mejor no",
    "where": [
-    "src/customs/panel.ts:17"
+    "src/customs/panel.ts:21"
    ]
   },
   {
@@ -9994,6 +10038,13 @@
    ]
   },
   {
+   "en": "Change what is normal to you",
+   "es": "Cambiar lo que es normal para ti",
+   "where": [
+    "src/customs/me.ts:48"
+   ]
+  },
+  {
    "en": "Changed by heat and pressure",
    "es": "Transformados por calor y presión",
    "where": [
@@ -10262,14 +10313,14 @@
    "en": "Choose a country",
    "es": "Elige un país",
    "where": [
-    "src/customs/panel.ts:107"
+    "src/customs/panel.ts:143"
    ]
   },
   {
    "en": "Choose a country…",
    "es": "Elige un país…",
    "where": [
-    "src/customs/panel.ts:107"
+    "src/customs/panel.ts:143"
    ]
   },
   {
@@ -11137,6 +11188,7 @@
    "where": [
     "src/app/i18n.ts:126",
     "src/city3d/viewer.ts:377",
+    "src/customs/me-layer.ts:42",
     "src/tools/tools.ts:52",
     "src/tools/tools.ts:150"
    ]
@@ -11177,6 +11229,20 @@
    "es": "Comparar con…",
    "where": [
     "src/ui/legend.ts:108"
+   ]
+  },
+  {
+   "en": "Compared with {0}: much the same in {1} of {2} things.",
+   "es": "Comparado con {0}: casi igual en {1} de {2} cosas.",
+   "where": [
+    "src/customs/me.ts:59"
+   ]
+  },
+  {
+   "en": "Compared with {0}: where daily life would surprise you the least and the most.",
+   "es": "Comparado con {0}: dónde te sorprendería menos y más la vida diaria.",
+   "where": [
+    "src/customs/panel.ts:147"
    ]
   },
   {
@@ -12293,8 +12359,8 @@
    "en": "Customs",
    "es": "Costumbres",
    "where": [
-    "src/customs/panel.ts:37",
-    "src/customs/panel.ts:54",
+    "src/customs/panel.ts:48",
+    "src/customs/panel.ts:65",
     "src/guide/guide.ts:51"
    ]
   },
@@ -12303,8 +12369,8 @@
    "es": "Costumbres del mundo",
    "where": [
     "src/customs/layer.ts:18",
-    "src/customs/panel.ts:33",
-    "src/customs/panel.ts:77"
+    "src/customs/panel.ts:44",
+    "src/customs/panel.ts:91"
    ]
   },
   {
@@ -13585,6 +13651,13 @@
     "src/fill/states.ts:554",
     "src/learn/learn.ts:581",
     "src/learn/learn.ts:603"
+   ]
+  },
+  {
+   "en": "Done another way",
+   "es": "Se hace de otra manera",
+   "where": [
+    "src/customs/me.ts:65"
    ]
   },
   {
@@ -15170,7 +15243,7 @@
    "en": "Etiquette",
    "es": "Etiqueta",
    "where": [
-    "src/customs/panel.ts:54"
+    "src/customs/panel.ts:65"
    ]
   },
   {
@@ -15555,11 +15628,11 @@
    "en": "Everything",
    "es": "Todo",
    "where": [
+    "src/customs/me-layer.ts:43",
     "src/layers/packs/breeds.ts:323",
     "src/layers/packs/heritage.ts:633",
     "src/layers/packs/homes.ts:125",
-    "src/layers/packs/inside.ts:496",
-    "src/onmap/onmap.ts:43"
+    "src/layers/packs/inside.ts:496"
    ]
   },
   {
@@ -15581,6 +15654,13 @@
    "es": "Todo lo que guarda este dispositivo se reemplaza por lo del archivo.",
    "where": [
     "src/app/backup.ts:144"
+   ]
+  },
+  {
+   "en": "Everything, theme by theme",
+   "es": "Todo, tema por tema",
+   "where": [
+    "src/customs/panel.ts:180"
    ]
   },
   {
@@ -17227,6 +17307,13 @@
    ]
   },
   {
+   "en": "For someone like you",
+   "es": "Para alguien como tú",
+   "where": [
+    "src/customs/me.ts:50"
+   ]
+  },
+  {
    "en": "For the Yoruba, Ile-Ife is where the orishas created the world. Its king, the Ooni, is still a spiritual leader for Yoruba people everywhere.",
    "es": "Para los yorubas, Ife es el lugar donde los orishas crearon el mundo. Su rey, el Ooni, sigue siendo un guía espiritual para los yorubas de todo el mundo.",
    "where": [
@@ -17255,6 +17342,13 @@
    "es": "Bosques de la era del carbón en pie donde crecieron, hace 310 millones de años, con Hylonomus, uno de los primeros reptiles, dentro de sus troncos huecos. Patrimonio Mundial.",
    "where": [
     "src/geology/data.ts:333"
+   ]
+  },
+  {
+   "en": "Forget all this",
+   "es": "Olvidar todo esto",
+   "where": [
+    "src/customs/me.ts:124"
    ]
   },
   {
@@ -18933,7 +19027,7 @@
    "en": "Good to know",
    "es": "Conviene saber",
    "where": [
-    "src/customs/panel.ts:136"
+    "src/customs/panel.ts:176"
    ]
   },
   {
@@ -20721,6 +20815,14 @@
    ]
   },
   {
+   "en": "How different from what’s normal to me",
+   "es": "Qué tan distinto de lo que es normal para mí",
+   "where": [
+    "src/customs/me-layer.ts:38",
+    "src/customs/me-layer.ts:59"
+   ]
+  },
+  {
    "en": "How do we know where each vine stood in a vineyard inside the town?",
    "es": "¿Cómo sabemos dónde estaba cada vid en un viñedo dentro de la ciudad?",
    "where": [
@@ -20851,6 +20953,13 @@
    "es": "Cómo se vivía",
    "where": [
     "src/religions/page.ts:83"
+   ]
+  },
+  {
+   "en": "How many of the subjects are much the same as for you. Different is not better or worse.",
+   "es": "En cuántos de los temas es casi igual que para ti. Distinto no es mejor ni peor.",
+   "where": [
+    "src/customs/me-layer.ts:60"
    ]
   },
   {
@@ -21217,10 +21326,74 @@
    ]
   },
   {
+   "en": "I am a woman",
+   "es": "Soy mujer",
+   "where": [
+    "src/customs/mine.ts:38"
+   ]
+  },
+  {
+   "en": "I am from…",
+   "es": "Soy de…",
+   "where": [
+    "src/customs/me.ts:52",
+    "src/customs/me.ts:84"
+   ]
+  },
+  {
+   "en": "I am left-handed",
+   "es": "Soy zurdo o zurda",
+   "where": [
+    "src/customs/mine.ts:46"
+   ]
+  },
+  {
+   "en": "I am trans or non-binary",
+   "es": "Soy trans o no binario",
+   "where": [
+    "src/customs/mine.ts:40"
+   ]
+  },
+  {
+   "en": "I drink alcohol",
+   "es": "Bebo alcohol",
+   "where": [
+    "src/customs/mine.ts:43"
+   ]
+  },
+  {
+   "en": "I have a dog",
+   "es": "Tengo perro",
+   "where": [
+    "src/customs/mine.ts:45"
+   ]
+  },
+  {
+   "en": "I have no religion",
+   "es": "No tengo religión",
+   "where": [
+    "src/customs/mine.ts:42"
+   ]
+  },
+  {
+   "en": "I live with a partner, unmarried",
+   "es": "Vivo en pareja, sin matrimonio",
+   "where": [
+    "src/customs/mine.ts:41"
+   ]
+  },
+  {
    "en": "I saw it",
    "es": "Lo vi",
    "where": [
     "src/sky/scope-guide.ts:73"
+   ]
+  },
+  {
+   "en": "I smoke cannabis",
+   "es": "Fumo cannabis",
+   "where": [
+    "src/customs/mine.ts:44"
    ]
   },
   {
@@ -23197,7 +23370,7 @@
    "en": "It could not load. Check the connection and try again.",
    "es": "No se pudo cargar. Revisa la conexión e inténtalo de nuevo.",
    "where": [
-    "src/customs/panel.ts:80",
+    "src/customs/panel.ts:94",
     "src/religions/panel.ts:97"
    ]
   },
@@ -25140,7 +25313,7 @@
    "en": "Laws change. Before you travel, check your government’s advice for this country.",
    "es": "Las leyes cambian. Antes de viajar, revisa los consejos de tu gobierno para este país.",
    "where": [
-    "src/customs/panel.ts:150"
+    "src/customs/panel.ts:192"
    ]
   },
   {
@@ -26153,8 +26326,8 @@
    "es": "Cargando…",
    "where": [
     "src/addons/panel.ts:211",
-    "src/customs/panel.ts:78",
-    "src/customs/panel.ts:131",
+    "src/customs/panel.ts:92",
+    "src/customs/panel.ts:171",
     "src/guide/guide.ts:454",
     "src/layers/packs/lifepast.ts:265"
    ]
@@ -27222,7 +27395,7 @@
    "en": "Manners",
    "es": "Modales",
    "where": [
-    "src/customs/panel.ts:54"
+    "src/customs/panel.ts:65"
    ]
   },
   {
@@ -27785,7 +27958,7 @@
    "en": "May surprise you",
    "es": "Puede sorprenderte",
    "where": [
-    "src/customs/panel.ts:17"
+    "src/customs/panel.ts:21"
    ]
   },
   {
@@ -29164,6 +29337,34 @@
    ]
   },
   {
+   "en": "Much of it different (under {0}%)",
+   "es": "Muy distinto (menos del {0} %)",
+   "where": [
+    "src/customs/me-layer.ts:54"
+   ]
+  },
+  {
+   "en": "Much the same ({0}% or more of the subjects)",
+   "es": "Casi igual ({0} % de los temas o más)",
+   "where": [
+    "src/customs/me-layer.ts:54"
+   ]
+  },
+  {
+   "en": "Much the same as for you",
+   "es": "Casi igual que para ti",
+   "where": [
+    "src/customs/me-layer.ts:67"
+   ]
+  },
+  {
+   "en": "Much the same as for you: {0}",
+   "es": "Casi igual que para ti: {0}",
+   "where": [
+    "src/customs/me.ts:67"
+   ]
+  },
+  {
    "en": "Mud becomes slate, then schist, then gneiss; limestone becomes marble; sandstone becomes quartzite.",
    "es": "El barro se vuelve pizarra, luego esquisto, luego gneis; la caliza se vuelve mármol; la arenisca, cuarcita.",
    "where": [
@@ -29389,6 +29590,13 @@
    "es": "Mi lista de observación",
    "where": [
     "src/sky/scope-views.ts:198"
+   ]
+  },
+  {
+   "en": "My partner is of my own sex",
+   "es": "Mi pareja es de mi mismo sexo",
+   "where": [
+    "src/customs/mine.ts:39"
    ]
   },
   {
@@ -31263,6 +31471,44 @@
    ]
   },
   {
+   "en": "Normal there, not to you",
+   "es": "Normal allí, no para ti",
+   "where": [
+    "src/customs/me.ts:64"
+   ]
+  },
+  {
+   "en": "Normal to me, against the law there",
+   "es": "Normal para mí, ilegal allí",
+   "where": [
+    "src/customs/me-layer.ts:43",
+    "src/customs/me-layer.ts:59"
+   ]
+  },
+  {
+   "en": "Normal to you, a crime there",
+   "es": "Normal para ti, un delito allí",
+   "where": [
+    "src/customs/me.ts:62"
+   ]
+  },
+  {
+   "en": "Normal to you, against the law there",
+   "es": "Normal para ti, prohibido por ley allí",
+   "where": [
+    "src/customs/me-layer.ts:68",
+    "src/customs/me.ts:62"
+   ]
+  },
+  {
+   "en": "Normal to you, frowned upon there",
+   "es": "Normal para ti, mal visto allí",
+   "where": [
+    "src/customs/me-layer.ts:69",
+    "src/customs/me.ts:63"
+   ]
+  },
+  {
    "en": "Norse settlers brought small horses to Iceland from about 870. Tradition says that in 982 the island’s assembly banned bringing in any more, and for over a thousand years almost none came.",
    "es": "Los colonos nórdicos llevaron caballos pequeños a Islandia desde hacia 870. Según la tradición, en 982 la asamblea de la isla prohibió traer más, y durante más de mil años casi no llegó ninguno.",
    "where": [
@@ -31533,7 +31779,7 @@
    "en": "Not everyone, not everywhere",
    "es": "No todos, ni en todas partes",
    "where": [
-    "src/customs/panel.ts:145"
+    "src/customs/panel.ts:187"
    ]
   },
   {
@@ -31776,6 +32022,7 @@
    "en": "Nothing",
    "es": "Nada",
    "where": [
+    "src/customs/me-layer.ts:53",
     "src/layers/packs/facts.ts:169"
    ]
   },
@@ -33086,6 +33333,13 @@
    ]
   },
   {
+   "en": "Only in the past",
+   "es": "Solo en el pasado",
+   "where": [
+    "src/customs/me.ts:18"
+   ]
+  },
+  {
    "en": "Only microbes, too small to see.",
    "es": "Solo microbios, demasiado pequeños para verlos.",
    "where": [
@@ -33696,6 +33950,13 @@
    "es": "Por la puerta de Herculano",
    "where": [
     "src/city3d/cities.ts:138"
+   ]
+  },
+  {
+   "en": "Out of the subjects we know there. Different is not better or worse, and people differ inside every country.",
+   "es": "De los temas que conocemos allí. Distinto no es mejor ni peor, y dentro de cada país la gente es diversa.",
+   "where": [
+    "src/customs/me.ts:97"
    ]
   },
   {
@@ -38537,6 +38798,34 @@
    ]
   },
   {
+   "en": "Say where you are from and see what would be different for you in any country.",
+   "es": "Di de dónde eres y mira qué sería distinto para ti en cualquier país.",
+   "where": [
+    "src/customs/panel.ts:147"
+   ]
+  },
+  {
+   "en": "Say where you are from and see where daily life would surprise you the least and the most, or how many things normal to you are against the law in each country.",
+   "es": "Di de dónde eres y mira dónde te sorprendería menos y más la vida diaria, o cuántas cosas normales para ti son ilegales en cada país.",
+   "where": [
+    "src/customs/me-layer.ts:39"
+   ]
+  },
+  {
+   "en": "Say where you are from to colour the map.",
+   "es": "Di de dónde eres para colorear el mapa.",
+   "where": [
+    "src/customs/me-layer.ts:60"
+   ]
+  },
+  {
+   "en": "Say where you are from, and every page tells what would be different for you there: what you do that is frowned upon or against the law, and what people do that is not done where you come from.",
+   "es": "Di de dónde eres, y cada página cuenta qué sería distinto para ti allí: qué haces que esté mal visto o prohibido, y qué hace la gente que no se hace de donde vienes.",
+   "where": [
+    "src/customs/me.ts:83"
+   ]
+  },
+  {
    "en": "Saying goodbye",
    "es": "La despedida",
    "where": [
@@ -38975,7 +39264,7 @@
    "en": "Section",
    "es": "Sección",
    "where": [
-    "src/customs/panel.ts:55"
+    "src/customs/panel.ts:66"
    ]
   },
   {
@@ -39137,7 +39426,8 @@
    "es": "Verlo en el mapa",
    "where": [
     "src/addons/cards.ts:67",
-    "src/customs/panel.ts:156",
+    "src/customs/me.ts:93",
+    "src/customs/panel.ts:198",
     "src/learn/learn.ts:2682"
    ]
   },
@@ -43482,6 +43772,13 @@
    "es": "Dile a la app con qué observas: las listas, las cartas y los consejos lo siguen. Se guarda en este dispositivo.",
    "where": [
     "src/sky/scope-views.ts:327"
+   ]
+  },
+  {
+   "en": "Tell the app where you are from, to see what would be different for you.",
+   "es": "Dile a la app de dónde eres para ver qué sería distinto para ti.",
+   "where": [
+    "src/customs/me.ts:52"
    ]
   },
   {
@@ -47975,7 +48272,7 @@
    "en": "The law",
    "es": "La ley",
    "where": [
-    "src/customs/panel.ts:17"
+    "src/customs/panel.ts:21"
    ]
   },
   {
@@ -48038,7 +48335,7 @@
    "en": "The levels say how most adults in the towns and cities see each thing today. They come from laws, government travel advice, surveys and cultural guides, and they simplify: people differ.",
    "es": "Los niveles dicen cómo ve hoy cada cosa la mayoría de los adultos de pueblos y ciudades. Salen de leyes, consejos oficiales de viaje, encuestas y guías culturales, y simplifican: la gente no es toda igual.",
    "where": [
-    "src/customs/panel.ts:148"
+    "src/customs/panel.ts:190"
    ]
   },
   {
@@ -48345,6 +48642,13 @@
    "es": "Cuanta más gente acompañaba a un candidato, más importante parecía.",
    "where": [
     "src/city3d/folk-cards.ts:106"
+   ]
+  },
+  {
+   "en": "The most different: {0}.",
+   "es": "Lo más distinto: {0}.",
+   "where": [
+    "src/customs/me.ts:59"
    ]
   },
   {
@@ -50269,6 +50573,13 @@
    ]
   },
   {
+   "en": "Then: {0}",
+   "es": "Entonces: {0}",
+   "where": [
+    "src/customs/me.ts:34"
+   ]
+  },
+  {
    "en": "Theravada",
    "es": "Theravada",
    "where": [
@@ -50325,10 +50636,24 @@
    ]
   },
   {
+   "en": "There: {0}",
+   "es": "Allí: {0}",
+   "where": [
+    "src/customs/me.ts:34"
+   ]
+  },
+  {
    "en": "Thermosphere",
    "es": "Termosfera",
    "where": [
     "src/air/model.ts:67"
+   ]
+  },
+  {
+   "en": "These are the usual answers in {0}. Change the ones that are not yours; they stay on this device.",
+   "es": "Estas son las respuestas habituales en {0}. Cambia las que no sean las tuyas; se quedan en este dispositivo.",
+   "where": [
+    "src/customs/me.ts:109"
    ]
   },
   {
@@ -50647,6 +50972,13 @@
    "es": "Esta secuoya gigante es el árbol más grande de la Tierra por volumen: unos 1500 m³ de madera, 84 m de altura y unos 2200 años de edad.",
    "where": [
     "src/learn/tours.ts:1129"
+   ]
+  },
+  {
+   "en": "This is a guess from your device. Choose another if it is wrong.",
+   "es": "Es una suposición según tu dispositivo. Elige otro si no es así.",
+   "where": [
+    "src/customs/me.ts:86"
    ]
   },
   {
@@ -54154,7 +54486,7 @@
    "en": "We found no good source on: {0}.",
    "es": "No encontramos una buena fuente sobre: {0}.",
    "where": [
-    "src/customs/panel.ts:144"
+    "src/customs/panel.ts:186"
    ]
   },
   {
@@ -54168,7 +54500,7 @@
    "en": "We have nothing about its customs yet.",
    "es": "Todavía no tenemos nada sobre sus costumbres.",
    "where": [
-    "src/customs/panel.ts:130"
+    "src/customs/panel.ts:170"
    ]
   },
   {
@@ -54475,7 +54807,21 @@
    "en": "What is normal in one place can surprise, offend or even be a crime in another. Choose a country, or tap one on the map, for what to know there. Or tap a subject to see it across the world.",
    "es": "Lo que es normal en un lugar puede sorprender, ofender o hasta ser un delito en otro. Elige un país, o tócalo en el mapa, para saber qué conviene conocer allí. O toca un tema para verlo en todo el mundo.",
    "where": [
-    "src/customs/panel.ts:111"
+    "src/customs/panel.ts:150"
+   ]
+  },
+  {
+   "en": "What is normal to me",
+   "es": "Lo que es normal para mí",
+   "where": [
+    "src/customs/me-layer.ts:61"
+   ]
+  },
+  {
+   "en": "What is normal to you",
+   "es": "Lo que es normal para ti",
+   "where": [
+    "src/customs/me.ts:108"
    ]
   },
   {
@@ -54512,7 +54858,7 @@
    "en": "What is usual, frowned upon or against the law, country by country",
    "es": "Qué es habitual, mal visto o ilegal, país por país",
    "where": [
-    "src/customs/panel.ts:55"
+    "src/customs/panel.ts:66"
    ]
   },
   {
@@ -54785,6 +55131,13 @@
    ]
   },
   {
+   "en": "What would surprise you there",
+   "es": "Qué te sorprendería allí",
+   "where": [
+    "src/customs/me.ts:50"
+   ]
+  },
+  {
    "en": "What you have seen",
    "es": "Lo que has observado",
    "where": [
@@ -54799,6 +55152,13 @@
    ]
   },
   {
+   "en": "What you mark is put first where it matters. It is not saved or sent anywhere: the app forgets it when you close it.",
+   "es": "Lo que marques sale primero donde importa. No se guarda ni se envía a ningún lado: la app lo olvida cuando la cierras.",
+   "where": [
+    "src/customs/me.ts:100"
+   ]
+  },
+  {
    "en": "What you tapped",
    "es": "Lo que tocaste",
    "where": [
@@ -54810,6 +55170,15 @@
    "es": "Lo que tu cielo te deja ver",
    "where": [
     "src/sky/scope-yoursky.ts:284"
+   ]
+  },
+  {
+   "en": "What’s normal to me",
+   "es": "Lo que es normal para mí",
+   "where": [
+    "src/customs/panel.ts:67",
+    "src/customs/panel.ts:131",
+    "src/customs/panel.ts:146"
    ]
   },
   {
@@ -55112,6 +55481,13 @@
    "es": "¿Dónde puedo ver…?",
    "where": [
     "src/wild/finder.ts:173"
+   ]
+  },
+  {
+   "en": "Where daily life would surprise you, by where you are from",
+   "es": "Dónde te sorprendería la vida diaria, según de dónde eres",
+   "where": [
+    "src/customs/panel.ts:68"
    ]
   },
   {
@@ -55753,6 +56129,13 @@
    ]
   },
   {
+   "en": "Where the least would surprise you",
+   "es": "Dónde te sorprendería menos",
+   "where": [
+    "src/customs/me.ts:95"
+   ]
+  },
+  {
    "en": "Where the magnetic poles were",
    "es": "Dónde estaban los polos magnéticos",
    "where": [
@@ -55764,6 +56147,13 @@
    "es": "Dónde están los grandes yacimientos",
    "where": [
     "src/geology/rocks.ts:307"
+   ]
+  },
+  {
+   "en": "Where the most would",
+   "es": "Dónde te sorprendería más",
+   "where": [
+    "src/customs/me.ts:96"
    ]
   },
   {
@@ -55882,7 +56272,7 @@
    "en": "Where this comes from",
    "es": "De dónde sale esto",
    "where": [
-    "src/customs/panel.ts:147"
+    "src/customs/panel.ts:189"
    ]
   },
   {
@@ -55995,6 +56385,21 @@
    "es": "¿Por dónde quieres empezar?",
    "where": [
     "src/ui/welcome.ts:71"
+   ]
+  },
+  {
+   "en": "Where you are from",
+   "es": "De dónde eres",
+   "where": [
+    "src/customs/me.ts:52",
+    "src/customs/me.ts:84"
+   ]
+  },
+  {
+   "en": "Where you are from: {0}",
+   "es": "De donde eres: {0}",
+   "where": [
+    "src/customs/me-layer.ts:56"
    ]
   },
   {
@@ -58067,6 +58472,13 @@
    ]
   },
   {
+   "en": "You are from here, so this is what the app takes as normal to you. Not all of it will be.",
+   "es": "Eres de aquí, así que esto es lo que la app toma como normal para ti. No todo lo será.",
+   "where": [
+    "src/customs/me.ts:55"
+   ]
+  },
+  {
    "en": "You are on mobile data.",
    "es": "Estás usando datos móviles.",
    "where": [
@@ -58128,6 +58540,13 @@
    "where": [
     "src/master/master.ts:886",
     "src/master/master.ts:888"
+   ]
+  },
+  {
+   "en": "You: {0}",
+   "es": "Tú: {0}",
+   "where": [
+    "src/customs/me.ts:34"
    ]
   },
   {
@@ -59103,7 +59522,7 @@
    "en": "Do",
    "es": "Haz",
    "where": [
-    "src/customs/panel.ts:17"
+    "src/customs/panel.ts:21"
    ]
   },
   {
@@ -63655,6 +64074,16 @@
    ]
   },
   {
+   "en": "{0} of {1}",
+   "es": "{0} de {1}",
+   "where": [
+    "src/customs/me-layer.ts:48",
+    "src/customs/me-layer.ts:67",
+    "src/customs/me.ts:42",
+    "src/customs/me.ts:89"
+   ]
+  },
+  {
    "en": "{0} of {1} achievements",
    "es": "{0} de {1} logros",
    "where": [
@@ -64096,6 +64525,13 @@
    "es": "De {0} a {1} °C; de {2} a {3} GPa; de {4} a {5} g/cm³.",
    "where": [
     "src/earth/inside.ts:196"
+   ]
+  },
+  {
+   "en": "{0} to {1}%",
+   "es": "Del {0} al {1} %",
+   "where": [
+    "src/customs/me-layer.ts:54"
    ]
   },
   {
@@ -65066,6 +65502,13 @@
    "es": "⚠️ Este archivo es demasiado grande (más de 15 MB).",
    "where": [
     "src/mydata/panel.ts:64"
+   ]
+  },
+  {
+   "en": "⚠️ This touches you",
+   "es": "⚠️ Esto te toca",
+   "where": [
+    "src/customs/me.ts:61"
    ]
   },
   {
