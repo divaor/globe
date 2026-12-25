@@ -84,5 +84,21 @@ const notSo = Object.entries(was).flatMap(([id, o]) => Object.entries(o).filter(
 check(!notSo.length, `the best-known of the past${notSo.length ? `: ${notSo.join('; ')}` : ''}`);
 const then = past.map((c) => compare({ ...TODAY, ...mineOf(data.MEX) }, c.v, THEN_SUBJECTS)), short = past.filter((c, i) => then[i].rows.length < 18).map((c) => c.id);
 check(then.every((c) => c.rows.length === c.law.length + c.stop.length + c.meet.length + c.way.length + c.same.length) && short.length <= 2, `someone from Mexico can be compared with all but ${short.join(' and ')}, of which little is known`);
+// The two quizzes (v0.98.0): four options, one of them right by the data and the others clearly not, and the same questions
+// from the same seed.
+const { whereQs, whoseQs, askable, NOT_ASKED } = await load('src/customs/quiz.ts');
+const seeded = (seed) => { let a = seed >>> 0; return () => { a = (a + 0x6d2b79f5) >>> 0; let x = Math.imul(a ^ (a >>> 15), a | 1); x ^= x + Math.imul(x ^ (x >>> 7), x | 61); return ((x ^ (x >>> 14)) >>> 0) / 4294967296; }; };
+const ids = SUBJECTS.map((s) => s.id), everywhere = () => true;
+const rounds = Array.from({ length: 60 }, (_, i) => whereQs(data, ids, 10, seeded(i + 1), everywhere));
+const isSo = (q, k) => { const v = data[k][q.subject]; return q.ask === 'greet' ? v[0] === q.way : v === (q.ask === 'law' ? 'x' : 'u'); };
+const clearlyNot = (q, k) => { const v = data[k][q.subject]; return q.ask === 'greet' ? !v.includes(q.way) : (q.ask === 'law' ? ['u', 'a'] : ['f', 'x']).includes(v); };
+const qs = rounds.flat(), badQ = qs.filter((q) => new Set(q.options).size !== 4 || !q.options.includes(q.answer) || !isSo(q, q.answer) || q.options.some((k) => k !== q.answer && !clearlyNot(q, k)) || NOT_ASKED.includes(q.subject));
+check(rounds.every((r) => r.length === 10) && !badQ.length, `Usual here, forbidden there: ${qs.length} questions on ${new Set(qs.map((q) => q.subject)).size} subjects, ${['usual', 'law', 'greet'].map((a) => `${qs.filter((q) => q.ask === a).length} ${a}`).join(', ')}${badQ.length ? `; wrong: ${JSON.stringify(badQ[0])}` : ''}`);
+const lines = pages.flatMap(([c, p]) => p.surprise.filter((x) => askable(c, x)).map((line) => ({ c: c.id, line })));
+if (process.argv.includes('--quiz')) console.log(lines.map((x) => `${x.c}: ${x.line[0]}`).join('\n'));
+const whose = Array.from({ length: 60 }, (_, i) => whoseQs(past, lines, 10, seeded(i + 1)));
+const badW = whose.flat().filter((q) => new Set(q.options).size !== 4 || !q.options.includes(q.c) || (q.options.includes('lakota') && q.options.includes('zulu') && ['lakota', 'zulu', 'mapuche'].includes(q.c)));
+check(whose.every((r) => r.length === 10 && new Set(r.map((q) => q.c)).size === 10) && !badW.length && lines.length > 150 && new Set(lines.map((x) => x.c)).size > 60, `Whose custom was this?: ${lines.length} customs of ${new Set(lines.map((x) => x.c)).size} peoples can be asked`);
+check(JSON.stringify(whereQs(data, ids, 10, seeded(7), everywhere)) === JSON.stringify(rounds[6]) && JSON.stringify(whoseQs(past, lines, 10, seeded(7))) === JSON.stringify(whose[6]), 'the same questions from the same seed');
 console.log(failed ? `\n${failed} check(s) failed` : '\nall checks passed');
 process.exit(failed ? 1 : 0);

@@ -12243,6 +12243,78 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await es.ctx.close();
 }
 
+// 103. Customs and society (v0.98.0), on a phone. Its tile in Time travel lists the twelve stories and leads to the customs of
+// today and of the past; a story opens at its first step, a marker opens its card, and the last step is about today. Customs
+// of the world offers each theme's stories and the two quizzes, which are played here to their answer. The search finds a
+// story by an everyday word. In Spanish the names and texts are Spanish.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=0,30,1.4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg), wait = (ms) => page.waitForTimeout(ms);
+  const picker = async () => {
+    await page.tap('[data-dock="explore"]'); await wait(250); await page.tap('.menu [data-menu="time"]'); await wait(300);
+    await F(() => [...document.querySelectorAll('.mode-card')].find((c) => c.textContent.includes('Customs and society'))?.click());
+    await page.waitForSelector('.war-card', { timeout: 15000 }).catch(() => {});
+  };
+  await picker();
+  const TWELVE = ['getting-married', 'love-and-gender', 'saying-hello', 'manners-at-the-table', 'hats-hair-and-veils', 'what-women-could-do', 'children-at-work', 'people-as-property', 'born-to-a-rank', 'the-stranger-at-the-door', 'forbidden', 'gifts-to-the-gods'];
+  const cards = await F(() => [...document.querySelectorAll('.war-card')].map((c) => [c.dataset.war, c.innerText.replace(/\s+/g, ' ').length])), missing = TWELVE.filter((id) => !cards.some((c) => c[0] === id));
+  check(!missing.length && cards.every((c) => c[1] > 60), `Customs and society: ${cards.length} stories, each with what it tells${missing.length ? ` (missing ${missing.join(', ')})` : ''}`);
+  await F(() => document.querySelector('[data-customs-link="past"]')?.click());
+  await page.waitForSelector('[data-customs="past-list"] [data-culture]', { timeout: 20000 }).catch(() => {});
+  const toPast = await F(() => window.atlas.customs.info.past);
+  check(toPast === 'list', 'from the stories to the customs of the past');
+
+  // Customs of the world: the stories of each theme, and one of them opened.
+  await F(() => window.atlas.customs.open());
+  await page.waitForFunction(() => document.querySelectorAll('.customs-stories [data-story]').length >= 6, null, { timeout: 20000 }).catch(() => {});
+  const rows = await F(() => [...document.querySelectorAll('.customs-stories')].map((r) => [r.dataset.stories, ...[...r.querySelectorAll('[data-story]')].map((b) => b.dataset.story)]));
+  await F(() => document.querySelector('[data-story="forbidden"]')?.click());
+  await page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {}); await wait(1500);
+  const s0 = await F(() => ({ mode: window.atlas.app.mode, story: window.atlas.time.stories.society.story?.id, bar: document.querySelector('.warbar .wb-title')?.textContent ?? '', sheet: !!document.querySelector('.sheet:not([hidden]) .customs') }));
+  check(rows.length === 6 && rows.every((r) => r.length > 1) && s0.mode === 'society' && s0.story === 'forbidden' && !!s0.bar && !s0.sheet, `each theme with its stories (${rows.map((r) => `${r[0]} ${r.length - 1}`).join(', ')}); "What must not be done" opens at "${s0.bar}"`);
+  await F(() => { const m = window.atlas.time.stories.society; m.pause(); m.go(1, { user: true }); }); await wait(2500);
+  const it = await F(() => { const m = window.atlas.time.stories.society, r = window.atlas.app.renderer.canvasRect(), v = window.atlas.app.renderer.view, bar = document.querySelector('.warbar').getBoundingClientRect();
+    for (const k of m.c.steps[1].show ?? []) { const x = m.c.items[k], p = x && v.project(x.at[0], x.at[1]); if (p && p[0] > 20 && p[0] < r.width - 20 && p[1] > 90 && p[1] < bar.top - r.top - 20) return { name: x.name.en, at: [r.left + p[0], r.top + p[1]] }; } return null; });
+  if (it) await page.touchscreen.tap(it.at[0], it.at[1]);
+  await wait(900);
+  const card = await F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  check(!!it && card.length > 80, `a marker's card (${it?.name}): ${card.slice(0, 100)}`);
+  await F(() => { const m = window.atlas.time.stories.society; window.atlas.shell.card.hide(); m.go(m.c.steps.length - 1, { user: true }); }); await wait(1500);
+  const last = await F(() => { const st = window.atlas.time.stories.society.c.steps.at(-1); return [st.date, document.querySelector('.warbar .wb-title')?.textContent ?? '']; });
+  check(/^202\d/.test(String(last[0])), `the last step is today: "${last[1]}" (${last[0]})`);
+  await F(() => document.querySelector('.warbar .wb-exit')?.click()); await wait(1000);
+
+  // The two quizzes, started from Customs of the world and from the past, answered right.
+  for (const [kind, where] of [['customwhere', undefined], ['customwhose', 'past']]) {
+    await F((w) => window.atlas.customs.open(w), where);
+    await page.waitForSelector(`[data-customs="${kind}"]`, { timeout: 20000, state: 'attached' }).catch(() => {});
+    await F((k) => document.querySelector(`[data-customs="${k}"]`)?.click(), kind);
+    await page.waitForSelector('.learn-card:not([hidden]) .quiz-opt', { timeout: 30000 }).catch(() => {});
+    const q = await F(() => ({ head: document.querySelector('.learn-card .tool-head')?.textContent ?? '', q: document.querySelector('.learn-card .quiz-q')?.textContent ?? '', item: document.querySelector('.learn-card .quiz-item')?.textContent ?? '', opts: [...document.querySelectorAll('.learn-card .quiz-opt')].map((b) => b.textContent), id: window.atlas.learn.quiz?.qs?.[0]?.id ?? '', options: window.atlas.learn.quiz?.qs?.[0]?.options ?? [] }));
+    await F((n) => document.querySelectorAll('.learn-card .quiz-opt')[n]?.click(), Math.max(0, q.options.indexOf(q.id))); await wait(500);
+    const fb = await F(() => ({ text: document.querySelector('.learn-card .quiz-fb')?.textContent ?? '', ok: window.atlas.learn.quiz?.qs?.[0]?.ok }));
+    check(/1\/10/.test(q.head) && q.opts.length === 4 && new Set(q.opts).size === 4 && q.item.length > 10 && fb.ok === true && fb.text.length > 15, `quiz "${kind}": ${q.q} ${q.item} (${q.opts.join(' / ')}) → ${fb.text.slice(0, 120)}`);
+    await F(() => window.atlas.learn.stopQuiz?.()); await wait(300);
+  }
+
+  const find = async (text) => {
+    await F(() => { if (!window.atlas.shell.search.isOpen) window.atlas.shell.search.open(); });
+    await page.waitForFunction(() => { const s = window.atlas.shell.search; return s.places && s.loading.size === 0; }, null, { timeout: 60000 }).catch(() => {});
+    await page.fill('.search-field', text); await wait(300);
+    return F(() => [...document.querySelectorAll('.search-results .search-item')].map((b) => b.innerText.replace(/\s+/g, ' ').trim()).filter(Boolean).slice(0, 4));
+  };
+  const found = []; for (const w of ['table manners', 'dowry', 'caste system', 'human sacrifice', 'child labour']) found.push([w, await find(w)]);
+  check(found.every(([, l]) => /Customs and society/.test(l.join('|'))), `the search: ${found.map(([w, l]) => `"${w}" → ${l[0]}`).join('; ')}`);
+  check(!errors.length, `no page errors in Customs and society${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+  const es = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=0,30,1.4&lang=es');
+  await es.page.evaluate(() => window.atlas.time.stories.society.open('born-to-a-rank', 0));
+  await es.page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {}); await es.page.waitForTimeout(1500);
+  const esBar = await es.page.evaluate(() => { const m = window.atlas.time.stories.society, st = m.c.steps[0]; return { title: document.querySelector('.warbar .wb-title')?.textContent ?? '', want: st.title.es, same: st.title.es === st.title.en }; });
+  check(esBar.title.includes(esBar.want) && !esBar.same && !es.errors.length, `en español: ${esBar.title}`);
+  await es.ctx.close();
+}
+
 await browser.close();
 console.log(failures.length ? `\n${failures.length} check(s) failed` : '\nall checks passed');
 process.exit(failures.length ? 1 : 0);
