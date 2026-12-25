@@ -26,7 +26,7 @@ const COUNTRIES: Record<string, string> = {
   FIN: 'Suomi', ISL: 'Ísland', POL: 'Polska', HUN: 'Magyarország', HRV: 'Hrvatska', ALB: 'Shqipëria', ROU: 'Rumania|Roumania|România', BGR: 'Bulgariya', UKR: 'Ukrayina', LTU: 'Lietuva', LVA: 'Latvija', EST: 'Eesti', BEL: 'België|Belgique', SRB: 'Srbija', SVN: 'Slovenija', MNE: 'Crna Gora',
   GEO: 'Sakartvelo', ARM: 'Hayastan', AZE: 'Azərbaycan', JPN: 'Nippon|Nihon|Land of the Rising Sun', IND: 'Bharat|Hindustan|Hindustán', EGY: 'Misr', MAR: 'Maroc|Al-Maghrib', DZA: 'Al-Jazair', LBN: 'Lubnan', NZL: 'Aotearoa|NZ', AUS: 'Oz|Down Under|*New Holland|*Nueva Holanda', PER: 'Perú',
   BRA: 'Brasil', DOM: 'DR|D.R.|Dominicana', HTI: '*Saint-Domingue|Ayiti', PRI: 'Borinquen', FLK: 'Falklands|The Falklands|Malvinas|Islas Malvinas', SHN: 'St Helena|St. Helena', GRL: 'Kalaallit Nunaat', FRO: 'Faroes|Faeroe Islands', MAC: 'Macao', HKG: 'HK|H.K.', SGP: 'Singapura',
-  MDV: 'Maldive Islands', WSM: '*Western Samoa', PLW: 'Belau', MDG: '*Malagasy Republic', VIR: 'US Virgin Islands|USVI', VGB: 'BVI', BLM: 'St Barts|St Barths|Saint Barts', SXM: 'St Maarten|St Martin', MAF: 'St Martin', ESH: 'Sahrawi Republic|SADR|*Spanish Sahara|*Sáhara Español', MRT: 'Mauretania',
+  MDV: 'Maldive Islands', WSM: '*Western Samoa', PLW: 'Belau', NRU: 'Naoero|Republic of Naoero', MDG: '*Malagasy Republic', VIR: 'US Virgin Islands|USVI', VGB: 'BVI', BLM: 'St Barts|St Barths|Saint Barts', SXM: 'St Maarten|St Martin', MAF: 'St Martin', ESH: 'Sahrawi Republic|SADR|*Spanish Sahara|*Sáhara Español', MRT: 'Mauretania',
 };
 
 /** Its name in the map's data and its country's id. */
