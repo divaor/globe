@@ -12,7 +12,7 @@ export type Subject = 'geo' | 'history' | 'culture' | 'languages' | 'science' | 
 /** The subjects and their quizzes (the daily challenge counts each question for its own quiz's subject). */
 export const SUBJECTS: Record<Subject, { icon: string; en: string; es: string; ctx?: string; quizzes: string[] }> = {
   geo: { icon: '🗺️', en: 'Geography', es: 'Geografía', quizzes: ['find', 'flag', 'capital', 'region', 'hop', 'where', 'link'] },
-  history: { icon: '🏛️', en: 'History', es: 'Historia', quizzes: ['when', 'order', 'detective', 'era', 'civ', 'journey', 'legacy'] },
+  history: { icon: '🏛️', en: 'History', es: 'Historia', quizzes: ['when', 'order', 'detective', 'era', 'civ', 'journey', 'legacy', 'pompeii'] },
   culture: { icon: '🎨', en: 'Arts and culture', es: 'Arte y cultura', quizzes: ['dish', 'faith', 'listen', 'opening', 'artist', 'site', 'museum'] },
   languages: { icon: '🗣️', en: 'Languages', es: 'Lenguas', ctx: 'languages and scripts, a field of study', quizzes: ['script', 'family'] },
   science: { icon: '🔬', en: 'Science and nature', es: 'Ciencia y naturaleza', quizzes: ['period', 'plague', 'disaster', 'inventor', 'world', 'landed', 'constellation', 'element', 'habitat', 'lives', 'grows', 'season'] },
@@ -204,7 +204,7 @@ export const BADGES: Badge[] = [
   { id: 'onmap-week', icon: '🗓️', en: 'A week on the map', es: 'Una semana en el mapa', how: { en: 'Solve seven puzzles of the day in Put it on the map', es: 'Resuelve siete retos del día en Ponlo en el mapa' }, goal: 1, have: (p) => Number(p.feats.includes('onmap-week')) },
   { id: 'master-comeback', icon: '🔄', en: 'Comeback', es: 'Remontada', how: { en: 'Relearn 20 countries you had forgotten', es: 'Vuelve a aprender 20 países que habías olvidado' }, goal: 20, have: (p) => p.master?.comebacks ?? 0 },
   { id: 'play-daily-7', icon: '🔥', en: 'A week of routes', es: 'Una semana de rutas', how: { en: 'The daily route 7 days in a row', es: 'La ruta del día 7 días seguidos' }, goal: 7, have: (p) => p.play.daily.best },
-  { id: 'tours-all', icon: '🌍', en: 'Globetrotter', es: 'Trotamundos', how: { en: `Follow all ${TOURS.length} tours to the end`, es: `Sigue las ${TOURS.length} visitas hasta el final` }, goal: TOURS.length, have: (p) => p.tours.length },
+  { id: 'tours-all', icon: '🌍', en: 'Globetrotter', es: 'Trotamundos', how: { en: `Follow all ${TOURS.length} tours to the end`, es: `Sigue las ${TOURS.length} visitas hasta el final` }, goal: TOURS.length, have: (p) => TOURS.filter((x) => p.tours.includes(x.en)).length },
 ];
 
 /** Marks the badges just reached as earned and returns them. */
@@ -383,7 +383,7 @@ export function progressPanel(onReset: () => void): HTMLElement {
     h('div', { class: 'prog-row' }, `🖼️ ${fmt(p.seen.works.length)} ${L('masterpieces opened', 'obras maestras abiertas')} · 📖 ${fmt(p.seen.lives.length)} ${L('lives followed to the end', 'vidas seguidas hasta el final')} · 🔭 ${fmt(p.seen.animals.length)} ${L('animals found', 'animales encontrados')}`),
     h('div', { class: 'badge-list' }, ...BADGES.filter((b) => b.id.startsWith('app-')).map(badge)));
   body.append(h('h3', { class: 'sec-title' }, `🧭 ${L('Guided tours', 'Visitas guiadas')}`),
-    h('div', { class: 'prog-row' }, `${fmt(p.tours.length)} ${L('of', 'de')} ${fmt(TOURS.length)} ${L('followed to the end', 'seguidas hasta el final')}`),
+    h('div', { class: 'prog-row' }, `${fmt(TOURS.filter((x) => p.tours.includes(x.en)).length)} ${L('of', 'de')} ${fmt(TOURS.length)} ${L('followed to the end', 'seguidas hasta el final')}`),
     h('div', { class: 'badge-list' }, ...BADGES.filter((b) => b.id.startsWith('tours-')).map(badge)));
   for (const f of progressExtras) { const el = f(); if (el) body.append(el); }
   const reset = h('button', { type: 'button', class: 'pill sm' }, L('Start again from zero', 'Empezar de cero'));

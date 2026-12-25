@@ -1787,6 +1787,19 @@ their stories, and `follow.ts` the camera behind them and the panel; anyone else
 opens (`folk-cards.ts`). `roles.ts` says who is enslaved, freed or free. `scripts/test/pompeii-lives.mjs` tries the four days on the
 real town (`npm run test:pompeii-lives`; part of `npm run check:data`). Sound: `hear.ts` works out what can be heard from where one
 stands and `sound.ts` plays it; the recordings, cut by `scripts/data/city3d/sounds.mjs`, are listed in `sounds.ts` (`npm run test:sound`).
+Guided tours (Phase 5): `tour-stops.ts` has the three tours' stops as plain data, `tour-texts.ts` what is told at them, and `tour.ts`
+the panel; `npm run test:pompeii-tours` tries every stop on the real town. In the phone apps, `scripts/app/lean.mjs` leaves out the
+Sun's light on the four extra dates of the farming year (34 MB): Capacitor runs it by itself after copying the website into an app
+(`capacitor:copy:after` in `package.json`), and the app reads those pictures from the website when somebody picks one of the dates.
+The quiz about the town (Learn → Quiz) is in `quiz.ts`, with a place in the 3D town for each question; `sure.ts` says in words what "How
+sure are we?" shows in colours, and what each kind of building rests on. `ahead.ts` makes today's ruins and Compare ready while AD 79 is
+looked at, so that the picture doesn't stand still when they are first asked for. The Herculaneum Gate and the water tower are built by
+`scripts/data/city3d/pompeii/gate.mjs`.
+**Ostia in 3D** (Phase 6 of `docs/pompeii-3d-plan.md`; `scripts/data/city3d/ostia/`): so far its ground plan about AD 200 and today, with
+the river, the coast and the harbours. `extract.mjs` keeps what OpenStreetMap maps, `build-plan.mjs` makes the plan and `land.mjs` paints the
+country round it (15 seconds; run both after a change to `src/city3d/site-ostia.ts`, which has the coast and the river). `src/city3d/landscapes.ts` says
+what the land and water of each city are, and `files.ts` where its files come from: the phone apps leave Ostia out (`lean.mjs`) and read it from
+the website the first time it is opened. `npm run test:ostia` checks it (part of `npm run check:data`).
 
 **Today's cities at past dates** (`scripts/data/cities/build-modern.mjs` builds `public/data/cities/modern.json`,
 v0.69.0; the format in `scripts/data/cities/modern/README.md`): the cities of `modern-pick.mjs` (the app's cities of

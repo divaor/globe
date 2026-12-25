@@ -6,38 +6,31 @@ import * as THREE from 'three';
 import { SkyMesh } from 'three/examples/jsm/objects/SkyMesh.js';
 import { abs, cameraPosition, cos, distance, float, fract, int, luminance, max, mix, normalWorldGeometry, positionWorld, renderGroup, sin, smoothstep, texture, transformNormalToView, uniform, vec2, vec3, vec4, vertexColor } from 'three/tsl';
 import { MeshPhysicalNodeMaterial, MeshStandardNodeMaterial, type Node } from 'three/webgpu';
-import { L } from '../app/i18n';
 import type { Plan } from './viewer';
 import type { Clouds } from './clouds';
 import { DOME, SKY, type PhotoLight } from './look';
 import { LAYERS, RANGE, type Scans } from './scans';
-import { SEA, inRing, pompeii, type Epoch, type P2 } from './site';
-import { PX, REACH } from './fields';
+import { inRing, type Epoch, type P2 } from './site';
+import { PX } from './fields';
+import type { Axis, Landscape } from './landscapes';
 import { rowsOnGround } from './strips';
 import { SOIL, type DateId } from './seasons';
 
 const THEN = 1, NOW = 2;
 const lin = (c: number) => Math.pow(c, 2.2);
 
-/** The names on the land. */
-const LABELS = {
-  then: () => [{ text: L('Vesuvius', 'Vesubio'), at: new THREE.Vector3(-4900, 1800, -8300) }],
-  now: () => [{ text: L('Vesuvius', 'Vesubio'), at: new THREE.Vector3(-5220, 1330, -7930) }, { text: 'Monte Somma', at: new THREE.Vector3(-4300, 1180, -10400) }],
-};
-
-/** The land's grid lines along an axis, from `from` to `to`: close together round the town, less so over the plain the map
- * of the fields covers, and again on the side where Vesuvius stands (`peak`: from and to), coarse beyond. */
-function lines(from: number, to: number, peak: P2) {
-  const step = (d: number, side: number) => {
-    const a = Math.abs(d);
-    if (a < 900) return 42;
-    if (a < REACH + 100) return 80;
-    if (d * side >= Math.min(...peak.map((p) => p * side)) && d * side <= Math.max(...peak.map((p) => p * side))) return 125;
-    return Math.min(1600, 80 + (a - REACH) * 0.13);
+/** The land's grid lines along an axis: close together round the town, less so over the plain the map of the fields covers,
+ * and again on the side where the mountains stand (Vesuvius), coarse beyond. */
+function lines({ from, to, near, peak, step: high }: Axis) {
+  const step = (d: number) => {
+    if (Math.abs(d) < 900) return 42;
+    if (d > near[0] && d < near[1]) return 80;
+    if (d >= peak[0] && d <= peak[1]) return high;
+    return Math.min(1600, 80 + ((d < 0 ? near[0] - d : d - near[1]) + 100) * 0.13);
   };
   const out = [0];
-  for (let x = 0; x > from; ) { x = Math.max(from, x - step(x, 1)); out.unshift(x); }
-  for (let x = 0; x < to; ) { x = Math.min(to, x + step(x, 1)); out.push(x); }
+  for (let x = 0; x > from; ) { x = Math.max(from, x - step(x)); out.unshift(x); }
+  for (let x = 0; x < to; ) { x = Math.min(to, x + step(x)); out.push(x); }
   return out;
 }
 
@@ -52,13 +45,11 @@ export interface Land {
   /** Whether a place is inside the town wall, where the town's own floors lie on it; whether it is out in the open sea. */
   town(x: number, z: number): boolean; open(x: number, z: number): boolean;
 }
-/** How fine the ground is drawn where it turns: a cliff, a bank, a shore (m). */
-const FINE = 5.4;
 
-function terrain(epoch: Epoch, half: number, ring: P2[] | undefined, clouds: Clouds, scans: Scans): Land {
+function terrain(of: Landscape, epoch: Epoch, half: number, ring: P2[] | undefined, clouds: Clouds, scans: Scans): Land {
   // The town wall's ring in the land's coordinates (x east, z south).
-  const wall = ring?.map(([x, y]) => [x, -y] as P2), site = pompeii(epoch, half, wall), { sea } = site;
-  const xs = lines(-27000, 17000, [-11400, 0]), zs = lines(-27000, 24000, [-14700, 0]);
+  const wall = ring?.map(([x, y]) => [x, -y] as P2), site = of.site(epoch, half, wall), { sea } = site, { mid, reach: REACH } = of.map;
+  const xs = lines(of.x), zs = lines(of.z);
   const nx = xs.length, nz = zs.length;
   const pos: number[] = [], col: number[] = [], idx: number[] = [];
   const point = (x: number, z: number, y = site.height(x, z)) => { pos.push(x, y, z); col.push(...site.colour(x, z, y).map(lin)); return pos.length / 3 - 1; };
@@ -66,14 +57,14 @@ function terrain(epoch: Epoch, half: number, ring: P2[] | undefined, clouds: Clo
   const Y = Float32Array.from({ length: nx * nz }, (_, k) => pos[k * 3 + 1]);
   // Squares where the ground turns sharply are cut into smaller ones. Where such a square meets a whole one its edge is kept
   // straight, so that no gap opens between them.
-  const cut = (list: number[]) => list.slice(1).map((b, i) => Math.max(1, Math.round((b - list[i]) / FINE))), kx = cut(xs), kz = cut(zs);
+  const cut = (list: number[]) => list.slice(1).map((b, i) => Math.max(1, Math.round((b - list[i]) / of.fine))), kx = cut(xs), kz = cut(zs);
   const fine = new Uint8Array((nx - 1) * (nz - 1)), is = (i: number, j: number) => i >= 0 && j >= 0 && i < nx - 1 && j < nz - 1 && fine[j * (nx - 1) + i] === 1;
   for (let j = 0; j < nz - 1; j++) for (let i = 0; i < nx - 1; i++) {
     const w = xs[i + 1] - xs[i], d = zs[j + 1] - zs[j];
     if (w < 90 && d < 90 && site.sharp((xs[i] + xs[i + 1]) / 2, (zs[j] + zs[j + 1]) / 2, Math.hypot(w, d) / 2)) fine[j * (nx - 1) + i] = 1;
   }
   /** The corners of the small squares, by their place along the two sides; and each cut square's heights. */
-  const known = new Map<number, number>(), of = new Map<number, Float32Array>(), along = (k: number[]) => k.reduce((a, n) => [...a, a[a.length - 1] + n], [0]), ax = along(kx), az = along(kz), stride = ax[ax.length - 1] + 1;
+  const known = new Map<number, number>(), heights = new Map<number, Float32Array>(), along = (k: number[]) => k.reduce((a, n) => [...a, a[a.length - 1] + n], [0]), ax = along(kx), az = along(kz), stride = ax[ax.length - 1] + 1;
   for (let j = 0; j < nz - 1; j++) for (let i = 0; i < nx - 1; i++) {
     const a = j * nx + i, b = a + 1, c = a + nx, d = c + 1;
     if (!is(i, j)) { idx.push(a, c, b, b, c, d); continue; }
@@ -90,7 +81,7 @@ function terrain(epoch: Epoch, half: number, ring: P2[] | undefined, clouds: Clo
       at.push(q);
     }
     for (let v = 0; v < n; v++) for (let u = 0; u < m; u++) { const p = v * (m + 1) + u, r = p + m + 1; idx.push(at[p], at[r], at[p + 1], at[p + 1], at[r], at[r + 1]); }
-    of.set(j * (nx - 1) + i, own);
+    heights.set(j * (nx - 1) + i, own);
   }
   known.clear();
   const g = new THREE.BufferGeometry();
@@ -107,10 +98,11 @@ function terrain(epoch: Epoch, half: number, ring: P2[] | undefined, clouds: Clo
   // The map of the fields round the town (close by its squares of 2.3 m would show: the places it is read at are shaken
   // a little). Beyond it the plain goes on in the same way, with the fields of its north-east part laid to and fro, up
   // the volcano's lower slopes (vineyards, then as now) to the woods and scrub, their colours broken up by blotches.
-  const far = max(abs(xz.x), abs(xz.y)), own = smoothstep(REACH, REACH * 0.93, far);
-  const shaken = xz.add(blot(9).xy.sub(0.5).mul(close.mul(3.4)));
+  const off = mid[0] || mid[1] ? xz.sub(vec2(...mid)) : xz, far = max(abs(off.x), abs(off.y)), own = smoothstep(REACH, REACH * 0.93, far);
+  const shaken = off.add(blot(9).xy.sub(0.5).mul(close.mul(3.4)));
   const fold = (x: Node<'float'>, from: number, to: number) => fract(x.div(2 * (to - from))).mul(2).sub(1).abs().mul(to - from).add(from);
-  const inside = map.sample(shaken.div(2 * REACH).add(0.5)).rgb, beyond = map.sample(vec2(fold(xz.x as never, 700, 2050), fold(xz.y as never, -2050, -650)).div(2 * REACH).add(0.5)).rgb;
+  const [x0, x1, z0, z1] = of.fold;
+  const inside = map.sample(shaken.div(2 * REACH).add(0.5)).rgb, beyond = map.sample(vec2(fold(xz.x as never, x0, x1), fold(xz.y as never, z0, z1)).sub(vec2(...mid)).div(2 * REACH).add(0.5)).rgb;
   const flat = smoothstep(230, 70, positionWorld.y).mul(smoothstep(sea + 0.6, sea + 2.2, positionWorld.y));
   const hills = vertexColor().rgb.mul(mix(vec3(1), blot(1900).r.mul(0.5).add(blot(420).g.mul(0.6)).add(blot(90).r.mul(0.5)).add(0.2).mul(vec3(1.07, 1, 0.92)), smoothstep(20, 160, positionWorld.y)));
   // Where it is steep the hill's old lava shows, and thin grass on its ledges.
@@ -121,7 +113,7 @@ function terrain(epoch: Epoch, half: number, ring: P2[] | undefined, clouds: Clo
   // Close by, earth and grass (the scans), so that a field isn't a flat colour to whoever stands in it.
   // The rows of the vines and the beds, and the furrows (AD 79 only).
   const v3 = () => uniform(new THREE.Vector3(1, 1, 1)), v4 = () => uniform(new THREE.Vector4()), year = { wheat: v4(), fallow: v4(), pasture: v4(), stubble: v4(), earth: v3(), vines: v3(), land: v3() };
-  const crops = epoch === 'then' ? texture(none()) : null, rows = crops && rowsOnGround(base, crops, shaken.div(2 * REACH).add(0.5), xz, distance(cameraPosition, positionWorld), year);
+  const crops = of.crops && epoch === 'then' ? texture(none()) : null, rows = crops && rowsOnGround(base, crops, shaken.div(2 * REACH).add(0.5), xz, distance(cameraPosition, positionWorld), year);
   // Beyond the fields' map, and all over today's land, whatever is green (or was in October) goes with the year.
   const grown = smoothstep(0.78, 0.98, base.g.div(max(base.r, 0.001))).mul(steep.oneMinus()), other = base.mul(mix(vec3(1), year.land, grown));
   const tilled = rows ? mix(other, rows.colour, own) : other;
@@ -142,7 +134,7 @@ function terrain(epoch: Epoch, half: number, ring: P2[] | undefined, clouds: Clo
     at(x, z) {
       const i = cell(xs, x), j = cell(zs, z);
       let u = (x - xs[i]) / (xs[i + 1] - xs[i]), v = (z - zs[j]) / (zs[j + 1] - zs[j]), h: ArrayLike<number> = Y, a = j * nx + i, w = nx;
-      const own = of.get(j * (nx - 1) + i);
+      const own = heights.get(j * (nx - 1) + i);
       if (own) {
         u *= kx[i]; v *= kz[j];
         const p = Math.max(0, Math.min(kx[i] - 1, Math.floor(u))), q = Math.max(0, Math.min(kz[j] - 1, Math.floor(v)));
@@ -173,11 +165,9 @@ const blank = () => { const t = new THREE.DataTexture(new Uint8Array([128, 128, 
 /** And for the map of the crops. */
 const none = () => { const t = new THREE.DataTexture(new Uint8Array(1), 1, 1, THREE.RedFormat, THREE.UnsignedByteType); t.needsUpdate = true; return t; };
 
-/** One of the fields' maps (`url`): north up, so its first row is the north. */
-export async function fieldsMap(url: string): Promise<THREE.Texture> {
-  const r = await fetch(url);
-  if (!r.ok) throw new Error(`HTTP ${r.status}`);
-  const t = new THREE.Texture(await createImageBitmap(await r.blob(), { colorSpaceConversion: 'none' }));
+/** One of the fields' maps (`file`: its picture): north up, so its first row is the north. */
+export async function fieldsMap(file: Promise<Blob>): Promise<THREE.Texture> {
+  const t = new THREE.Texture(await createImageBitmap(await file, { colorSpaceConversion: 'none' }));
   t.flipY = false;
   t.colorSpace = THREE.SRGBColorSpace;
   t.minFilter = THREE.LinearMipmapLinearFilter;
@@ -216,12 +206,10 @@ function sky(light: PhotoLight, clouds: Clouds) {
   };
 }
 
-/** The map of the shallows: from where, how far across, and a point's side (m). */
-const SHOAL = { x: -1560, z: -860, w: 3360, h: 3360, cell: 7 };
 /** The sea of one time, and with it the lagoon, the marshes and the river, which lie as low: waves (seconds: `time`), the bed
  * showing through where it is shallow, and surf along the open shore. */
-function water(epoch: Epoch, land: Land, time: Node<'float'>, scans: Scans) {
-  const { x: x0, z: z0, w, h, cell } = SHOAL, nx = w / cell, nz = h / cell, d = new Uint8Array(nx * nz * 2);
+function water(of: Landscape, epoch: Epoch, land: Land, time: Node<'float'>, scans: Scans) {
+  const { x: x0, z: z0, w, h, cell, times } = of.shoal, SEA = of.sea, nx = w / cell, nz = h / cell, d = new Uint8Array(nx * nz * 2);
   // How deep it is, to 4 m, and which of it is the open sea.
   for (let j = 0; j < nz; j++) for (let i = 0; i < nx; i++) d[(j * nx + i) * 2] = Math.max(0, Math.min(255, ((SEA[epoch] - land.at(x0 + (i + 0.5) * cell, z0 + (j + 0.5) * cell)) / 4) * 255));
   // (A little of the beach with it, so that the shore's own edge counts as open.)
@@ -231,7 +219,7 @@ function water(epoch: Epoch, land: Land, time: Node<'float'>, scans: Scans) {
   map.unpackAlignment = 1;
   map.needsUpdate = true;
   const p = positionWorld.xz, st = p.sub(vec2(x0, z0)).div(vec2(w, h)), far = distance(cameraPosition, positionWorld);
-  const known = smoothstep(0, 0.02, st.x).mul(smoothstep(0, 0.02, st.y)).mul(smoothstep(1, 0.98, st.x)).mul(smoothstep(1, 0.98, st.y)).mul(epoch === 'then' ? 1 : 0);
+  const known = smoothstep(0, 0.02, st.x).mul(smoothstep(0, 0.02, st.y)).mul(smoothstep(1, 0.98, st.x)).mul(smoothstep(1, 0.98, st.y)).mul(times.includes(epoch) ? 1 : 0);
   const s = texture(map).sample(st), deep = mix(float(4), s.r.mul(4), known), open = mix(float(1), s.g, known);
   // Waves from the west, long ones on the open sea and ripples everywhere, each lower the further off it is seen.
   const wave = (dx: number, dz: number, long: number, high: Node<'float'> | number, fast: number, to: number) => {
@@ -261,16 +249,11 @@ function water(epoch: Epoch, land: Land, time: Node<'float'>, scans: Scans) {
   return mesh;
 }
 
-export function scenery(plan: Plan, ring: P2[] | undefined, light: PhotoLight, clouds: Clouds, scans: Scans) {
-  const then = terrain('then', plan.half, ring, clouds, scans), now = terrain('now', plan.half, ring, clouds, scans);
-  const time = uniform(0).setGroup(renderGroup), seas = [water('then', then, time, scans), water('now', now, time, scans)];
+export function scenery(of: Landscape, plan: Plan, ring: P2[] | undefined, light: PhotoLight, clouds: Clouds, scans: Scans) {
+  const then = terrain(of, 'then', plan.half, ring, clouds, scans), now = terrain(of, 'now', plan.half, ring, clouds, scans);
+  const time = uniform(0).setGroup(renderGroup), seas = [water(of, 'then', then, time, scans), water(of, 'now', now, time, scans)];
   const s = sky(light, clouds);
-  const labels = [
-    ...LABELS.then().map((l) => ({ ...l, far: 40000, epoch: 'then' as const })),
-    ...LABELS.now().map((l) => ({ ...l, far: 40000, epoch: 'now' as const })),
-    { text: L('Bay of Naples', 'Golfo de Nápoles'), at: new THREE.Vector3(-9000, 0, 4500), far: 40000, epoch: undefined },
-    { text: L('Lattari mountains', 'Montes Lattari'), at: new THREE.Vector3(-2500, 1300, 10200), far: 40000, epoch: undefined },
-  ];
+  const labels = of.labels().map((l) => ({ text: l.text, at: new THREE.Vector3(...l.at), far: 40000, epoch: l.epoch }));
   /** Moves the waves on (s). */
   const waves = (t: number) => { time.value = t % 3600; };
   return { objects: [then.mesh, now.mesh, ...seas, s.mesh] as THREE.Object3D[], sky: s, labels, land: { then, now }, waves };

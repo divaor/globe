@@ -4,6 +4,7 @@ import { L } from '../app/i18n';
 import type { App } from '../app/app';
 import type { Shell } from '../ui/shell';
 import { POMPEII_LIVES, type LifePlan } from './lives';
+import { POMPEII_TOURS, type TourPlan } from './tour-stops';
 import type { City3DView } from './viewer';
 
 export interface City3DDef {
@@ -12,8 +13,14 @@ export interface City3DDef {
   name: () => string;
   /** The part of the city that is modelled. */
   area: () => string;
-  /** The model: data/<file>.json (the plan) and data/<file>.bin (the meshes). */
+  /** The model: data/<file>.json (the plan) and data/<file>.bin (the meshes); of a city with a ground plan only (`bare`), none. */
   file: string;
+  /** Only its ground plan so far (Phase 6): the walls cut off low, seen from the air; no light of its own, nobody in its streets,
+   * no walking about. */
+  bare?: boolean;
+  /** Where the camera starts: the point looked at (x east, y north) and how far from it, east, up and south; how far that point may
+   * go (west, south, east, north), and how far off the camera. Left out: as for Pompeii. */
+  start?: { at: [number, number]; off: [number, number, number] }; reach?: [number, number, number, number]; farthest?: number;
   /** The whole town around it, from the air (v0.83.0): data/<town>.json and .bin. */
   town?: string;
   /** What stands outside its walls (Phase 4), each data/<file>.json (cards, names, places to go to) and .bin (the meshes). */
@@ -22,7 +29,7 @@ export interface City3DDef {
   lat: number; lon: number;
   /** Where a walker stands who goes to a place in the Go to list, and what they look at: plan metres, x east and y
    * north. In a place without one they stand as near its middle as they can. */
-  stands?: Record<string, { at: [number, number]; look: [number, number] }>;
+  stands?: Record<string, { at: [number, number]; look: [number, number]; /** how far up from level (radians) */ up?: number }>;
   /** Open squares where people walk across and stand about: along the middle from one end to the other, and how far to
    * each side it is clear; `ways`: how one comes in from the streets round it; `school`: where a teacher has his class,
    * under the colonnade. */
@@ -37,6 +44,8 @@ export interface City3DDef {
   tavern?: { at: [number, number]; to: [number, number] };
   /** People whose day can be followed (lives.ts). */
   lives?: LifePlan[];
+  /** The guided tours (tour-stops.ts). */
+  tours?: TourPlan[];
   /** The day the Sun is worked out for: year (AD), month, day of the proleptic Gregorian calendar. */
   day: [number, number, number];
   /** The year of the reconstruction, in words ("AD 79"). */
@@ -73,6 +82,7 @@ export const CITIES_3D: City3DDef[] = [{
   // By the tavern on Via di Mercurio whose painting shows wine being brought by cart, the mules resting unyoked.
   tavern: { at: [-371.9, 175.8], to: [-374.1, 180.3] },
   lives: POMPEII_LIVES,
+  tours: POMPEII_TOURS,
   stands: {
     crossroads: { at: [2.5, -6], look: [-6, 15] }, // up Via Stabiana, to Vesuvius
     ow395802069: { at: [-268, -82], look: [-303, 0] }, // the forum, before the Temple of Jupiter
@@ -89,8 +99,24 @@ export const CITIES_3D: City3DDef[] = [{
     or3247807: { at: [-288, 241.5], look: [-302.8, 231] }, // the atrium of the House of the Vettii
     or4192268: { at: [-371, 82.8], look: [-364, 85.9] }, // the House of the Tragic Poet, before its door: the dog inside it
     or14481353: { at: [168.5, -14.4], look: [154, -27] }, // the atrium of the House of Menander
+    notice: { at: [-353.7, 66.6], look: [-355.7, 70], up: 0.2 }, // (not in Go to:) a candidate's notice on a wall
   },
+}, {
+  id: 'ostia',
+  name: () => L('Ostia', 'Ostia'),
+  area: () => L('Its ground plan, with the river, the coast and the harbours. The buildings come next.', 'Su planta, con el río, la costa y los puertos. Los edificios llegarán después.'),
+  file: 'city3d/ostia/city', town: 'city3d/ostia/city', bare: true,
+  lat: 41.754074, lon: 12.288301,
+  // Our choice of a time, for no one day is known: the theatre had just been enlarged, and most of the famous blocks stood.
+  day: [200, 7, 5],
+  then: () => L('about AD 200', 'hacia el 200 d. C.'),
+  // From the south, over the sea: the town, the river's bend behind it.
+  start: { at: [20, 0], off: [-420, 620, 820] }, reach: [-4600, -1300, 1600, 4200], farthest: 5200,
 }];
+
+/** The tours' names (their stories are in tour-texts.ts, which comes with the 3D view). */
+export const tourName = (id: string) => id === 'town' ? L('A walk through the town', 'Un paseo por la ciudad')
+  : id === 'table' ? L('Water, bread and wine', 'Agua, pan y vino') : L('Out of the Herculaneum Gate', 'Por la puerta de Herculano');
 
 export const city3dOf = (id: string) => CITIES_3D.find((c) => c.id === id) ?? null;
 
@@ -102,7 +128,7 @@ export class Cities3D {
     shell.onBack(() => { if (!this.view) return false; this.close(); return true; }, () => !!this.view);
     // The search: "Pompeii 3D", "walk through Pompeii", "Roman town in 3D".
     shell.search.extra.push((_q, score) => CITIES_3D.flatMap((c) => {
-      const words = [L('{0} in 3D', '{0} en 3D', c.name()), L('Walk through {0}', 'Recorrer {0}', c.name()), L('A Roman town in 3D', 'Una ciudad romana en 3D')];
+      const words = [L('{0} in 3D', '{0} en 3D', c.name()), ...(c.bare ? [] : [L('Walk through {0}', 'Recorrer {0}', c.name())]), L('A Roman town in 3D', 'Una ciudad romana en 3D')];
       const s = Math.max(...words.map(score));
       if (s <= 0) return [];
       return [{ kind: 'place' as const, lon: c.lon, lat: c.lat, label: L('{0} in 3D', '{0} en 3D', c.name()), sub: c.area(), icon: '🏛️', score: s + 8, tag: `🏛️ ${L('3D (preview)', '3D (avance)')}`, pick: () => void this.open(c.id) }];
@@ -110,8 +136,15 @@ export class Cities3D {
   }
   get isOpen() { return !!this.view; }
   get info() { return this.view?.info ?? null; }
-  /** Opens a city's 3D view; false when there is none for it. */
-  async open(id: string): Promise<boolean> {
+  /** Told of a tour followed to its last stop, by the name it is counted under. */
+  toured: ((name: string) => void) | null = null;
+  /** The guided tours in the 3D cities, for the app's list of tours. */
+  tours() { return CITIES_3D.flatMap((c) => (c.tours ?? []).map((t) => ({ city: L('{0} in 3D', '{0} en 3D', c.name()), id: t.id, icon: t.icon, name: tourName(t.id), stops: t.stops.length, open: () => void this.open(c.id, t.id) }))); }
+  /** The app's quiz about a city, for its list of tours. */
+  quiz: (() => void) | null = null;
+  /** Opens a city's 3D view, and starts one of its tours if asked to, or goes to a place in it (viewer.ts, `see`); false when
+   * there is none for it. */
+  async open(id: string, tour = '', place = ''): Promise<boolean> {
     const def = city3dOf(id);
     if (!def) return false;
     this.close();
@@ -125,6 +158,10 @@ export class Cities3D {
     }
     if (this.view) return true;
     this.view = new m.City3DView(this.app, def, () => { this.view = null; });
+    this.view.toured = (t) => this.toured?.(`${id} 3D: ${t}`);
+    this.view.quiz = this.quiz;
+    if (tour) this.view.startTour(tour);
+    if (place) this.view.see(place);
     return true;
   }
   close() { this.view?.close(); this.view = null; }

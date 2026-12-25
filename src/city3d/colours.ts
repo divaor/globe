@@ -1168,6 +1168,26 @@ const colour34 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 }, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
+const colour35 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
+
+	const uv = vTuv;
+	const near = sub( 1., smoothstep( 6., 26., distance( camPos, vWPos ) ) );
+	const c = vec3( .8 ).toVar();
+
+	// Flat Roman bricks, 21 cm by 4, in courses of 6 cm with their mortar; from red to yellowish.
+
+	const row = floor( uv.y.div( .06 ) );
+	const u = uv.x.div( .22 ).add( mod( row, 2. ).mul( .5 ) );
+	const id = vec2( floor( u ), row );
+	const joint = max( step( .7, fract( uv.y.div( .06 ) ) ), step( .94, fract( u ) ) );
+	const one = mix( vec3( .58, .37, .27 ), vec3( .67, .49, .35 ), h12( id ) ).mul( add( .9, mul( .16, h12( id.add( 7. ) ) ) ) );
+	c.assign( mix( vec3( .61, .45, .34 ), mix( one, vec3( .62, .56, .47 ), joint ), near ) );
+	c.mulAssign( add( .88, mul( .2, fbm( uv.mul( .9 ) ) ) ) );
+
+	return srgb( clamp( c, 0., 1. ) );
+
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
+
 /** Each material's colour, by its number in MATS: AD 79's and, where it differs, today's. */
 export const COLOURS: Record<number, { then: any; now: any }> = {
   0: { then: colour0, now: colour0 },
@@ -1205,4 +1225,5 @@ export const COLOURS: Record<number, { then: any; now: any }> = {
   32: { then: colour32, now: colour32 },
   33: { then: colour33, now: colour33 },
   34: { then: colour34, now: colour34 },
+  35: { then: colour35, now: colour35 },
 };

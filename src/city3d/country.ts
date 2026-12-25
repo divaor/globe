@@ -121,7 +121,7 @@ export function countryOf79(view: City3DView, folk: Folk): (dt: number) => void 
         const o = tools.boat(g.boat, t);
         x = o.x - Math.sin(o.yaw) * 0.12; z = o.z - Math.cos(o.yaw) * 0.12; yaw = o.yaw + Math.PI; y = o.y - 0.13; clip = 'scull';
       } else {
-        if (go > 0) clip = now.laden ? 'carry' : 'walk'; else if (now.laden) clip = 'carry';
+        if (go > 0) clip = now.laden ? 'carry' : 'walk'; else if (now.laden) clip = 'bear';
         y = now.y ?? ground(g, x, z);
       }
       folk.doing(w, clip);

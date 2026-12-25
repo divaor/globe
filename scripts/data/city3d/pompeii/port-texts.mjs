@@ -22,7 +22,7 @@ const TRACED = T(
 const PLACED = T(
   'Its place is from a map geologists made in 2024 (Aiello and others, CC BY 4.0); how it looked is reconstructed from other buildings of the time.',
   'Su lugar viene de un mapa hecho por geólogos en 2024 (Aiello y otros, CC BY 4.0); su aspecto está reconstruido a partir de otros edificios de la época.',
-  'O seu lugar vem de um mapa feito por geólogos em 2024 (Aiello e outros, CC BY 4.0); a sua aparência é reconstruída a partir de outros edifícios da época.',
+  'Seu lugar vem de um mapa feito por geólogos em 2024 (Aiello e outros, CC BY 4.0); sua aparência é reconstruída a partir de outros edifícios da época.',
   'Son emplacement vient d’une carte établie par des géologues en 2024 (Aiello et autres, CC BY 4.0) ; son aspect est reconstitué d’après d’autres bâtiments de l’époque.',
   'Die Lage stammt aus einer Karte, die Geologen 2024 erstellt haben (Aiello u. a., CC BY 4.0); das Aussehen ist nach anderen Bauten der Zeit rekonstruiert.');
 const INVENTED = T(
@@ -43,7 +43,7 @@ const marsh = {
   text: T(
     'Low, wet ground by the river, under reeds. People cut them for baskets, mats and roofs, and to tie and prop their vines.',
     'Tierras bajas y húmedas junto al río, cubiertas de cañas. La gente las cortaba para cestas, esteras y techos, y para atar y sostener las vides.',
-    'Terras baixas e úmidas junto ao rio, cobertas de juncos. As pessoas cortavam-nos para cestos, esteiras e telhados, e para atar e escorar as videiras.',
+    'Terras baixas e úmidas junto ao rio, cobertas de juncos. Eram cortados para fazer cestos, esteiras e telhados, e para amarrar e escorar as videiras.',
     'Des terres basses et humides près du fleuve, couvertes de roseaux. On les coupait pour faire des paniers, des nattes et des toits, et pour lier et soutenir la vigne.',
     'Tiefes, nasses Land am Fluss, von Schilf bedeckt. Man schnitt es für Körbe, Matten und Dächer und um die Reben zu binden und zu stützen.'),
   today: T(
@@ -81,7 +81,7 @@ export const PLACES = (_site, ships) => [
     text: T(
       'Strabo, who wrote in the time of Augustus, calls Pompeii the port of Nola, Nuceria and Acerrae: goods went up and down the Sarno. Wine, oil and the town’s fish sauce left by ship; grain and fine pottery came in. Where the harbour was is still an open question. In 2024 geologists, after drilling 83 boreholes, proposed this lagoon: sheltered by dunes, open to the sea, and just below the town.',
       'Estrabón, que escribió en tiempos de Augusto, llama a Pompeya el puerto de Nola, Nuceria y Acerra: las mercancías subían y bajaban por el Sarno. Por barco salían vino, aceite y la salsa de pescado de la ciudad; llegaban grano y cerámica fina. Dónde estaba el puerto sigue siendo una pregunta abierta. En 2024 unos geólogos, tras hacer 83 sondeos, propusieron esta laguna: resguardada por dunas, abierta al mar y justo debajo de la ciudad.',
-      'Estrabão, que escreveu no tempo de Augusto, chama a Pompeia o porto de Nola, Nucéria e Acerra: as mercadorias subiam e desciam o Sarno. De navio saíam vinho, azeite e o molho de peixe da cidade; chegavam cereais e cerâmica fina. Onde ficava o porto ainda é uma questão em aberto. Em 2024, geólogos que fizeram 83 sondagens propuseram esta laguna: abrigada por dunas, aberta ao mar e logo abaixo da cidade.',
+      'Estrabão, que escreveu no tempo de Augusto, chama Pompeia de porto de Nola, Nucéria e Acerra: as mercadorias subiam e desciam o Sarno. De navio saíam vinho, azeite e o molho de peixe da cidade; chegavam cereais e cerâmica fina. Onde ficava o porto ainda é uma questão em aberto. Em 2024, geólogos que fizeram 83 sondagens propuseram esta laguna: abrigada por dunas, aberta ao mar e logo abaixo da cidade.',
       'Strabon, qui écrivait au temps d’Auguste, appelle Pompéi le port de Nola, de Nucérie et d’Acerrae : les marchandises montaient et descendaient le Sarno. Le vin, l’huile et la sauce de poisson de la ville partaient par bateau ; le grain et la vaisselle fine arrivaient. L’emplacement du port reste une question ouverte. En 2024, après 83 forages, des géologues ont proposé cette lagune : abritée par des dunes, ouverte sur la mer et juste au pied de la ville.',
       'Strabon, der zur Zeit des Augustus schrieb, nennt Pompeji den Hafen von Nola, Nuceria und Acerrae: Auf dem Sarno wurden Waren hinauf- und hinabgebracht. Wein, Öl und die Fischsauce der Stadt gingen per Schiff hinaus, Getreide und feines Geschirr kamen herein. Wo der Hafen lag, ist bis heute offen. 2024 schlugen Geologen nach 83 Bohrungen diese Lagune vor: von Dünen geschützt, zum Meer hin offen und gleich unterhalb der Stadt.'),
     today: T(
@@ -123,7 +123,7 @@ export const PLACES = (_site, ships) => [
     today: T(
       'Found in 1959 while a motorway was built, and dug again in 1999 and 2000. Most of it lies under the road, in ground full of water.',
       'Se encontró en 1959 al construir una autopista y se volvió a excavar en 1999 y 2000. La mayor parte está bajo la carretera, en un suelo lleno de agua.',
-      'Encontrado em 1959 durante a construção de uma autoestrada e escavado de novo em 1999 e 2000. A maior parte está sob a estrada, em solo cheio de água.',
+      'Encontrado em 1959 durante a construção de uma rodovia e escavado de novo em 1999 e 2000. A maior parte está sob a estrada, em solo cheio de água.',
       'Découvert en 1959 lors de la construction d’une autoroute, et fouillé de nouveau en 1999 et 2000. L’essentiel se trouve sous la route, dans un sol gorgé d’eau.',
       '1959 beim Bau einer Autobahn entdeckt und 1999 und 2000 erneut ausgegraben. Das meiste liegt unter der Straße, in wassergetränktem Boden.'),
   },
@@ -142,7 +142,7 @@ export const PLACES = (_site, ships) => [
     text: T(
       'Archaeologists call it the Pagus Maritimus, the seaside district: a settlement on the dunes south of the way in to the lagoon. It is shown as a fishing village, with boats drawn up on the sand and nets hung to dry. The bay’s small fish went into garum, the salty sauce Pompeii was known for.',
       'Los arqueólogos lo llaman Pagus Maritimus, el barrio marítimo: un poblado en las dunas, al sur de la entrada a la laguna. Se muestra como una aldea de pescadores, con barcas varadas en la arena y redes puestas a secar. Con los peces pequeños de la bahía se hacía el garum, la salsa salada que daba fama a Pompeya.',
-      'Os arqueólogos chamam-lhe Pagus Maritimus, o bairro marítimo: um povoado nas dunas, ao sul da entrada da laguna. É mostrado como uma aldeia de pescadores, com barcos puxados para a areia e redes a secar. Com os peixes pequenos da baía fazia-se o garum, o molho salgado que dava fama a Pompeia.',
+      'Os arqueólogos o chamam de Pagus Maritimus, o bairro marítimo: um povoado nas dunas, ao sul da entrada da laguna. É mostrado como uma aldeia de pescadores, com barcos puxados para a areia e redes secando. Com os peixes pequenos da baía se fazia o garum, o molho salgado que dava fama a Pompeia.',
       'Les archéologues l’appellent Pagus Maritimus, le quartier maritime : un hameau sur les dunes, au sud de l’entrée de la lagune. Il est représenté comme un village de pêcheurs, avec des barques tirées sur le sable et des filets mis à sécher. Les petits poissons de la baie donnaient le garum, la sauce salée qui faisait la renommée de Pompéi.',
       'Archäologen nennen ihn Pagus Maritimus, den Bezirk am Meer: eine Siedlung auf den Dünen südlich der Einfahrt zur Lagune. Er ist als Fischerdorf gezeigt, mit Booten auf dem Sand und Netzen zum Trocknen. Aus den kleinen Fischen der Bucht wurde Garum, die salzige Sauce, für die Pompeji bekannt war.'),
     today: T('Under modern streets and fields.', 'Bajo calles y campos modernos.', 'Sob ruas e campos modernos.', 'Sous des rues et des champs modernes.', 'Unter heutigen Straßen und Feldern.'),

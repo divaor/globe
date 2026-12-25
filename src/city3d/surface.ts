@@ -256,6 +256,7 @@ const MAKE: Record<string, Make> = {
   amphora: simple('clay', { rough: [0.55, 0.8], times: 0.5, grain: 0.9 }),
   jar: simple('clay', { rough: [0.5, 0.72], times: 0.5, grain: 0.9 }),
   oven: simple('clay', { rough: [0.85, 1], times: 0.6 }),
+  brick: simple('clay', { rough: [0.85, 1], times: 0.6, dirt: 0.3 }),
   notice: simple('plaster', { rough: [0.8, 0.95], grain: 0.9 }),
   fresco: simple('fresco', { rough: [0.4, 0.62], grain: 0.6, slope: 0.6 }),
   frieze: simple('fresco', { rough: [0.34, 0.55], grain: 0.7, slope: 0.6 }),

@@ -4,9 +4,8 @@
 // apps (with ?app=1, so they show no donation parts either).
 import donate from '../app/donate.json';
 import { isNative } from '../native/platform';
+import { SITE } from '../native/urls';
 import { lang } from '../app/i18n';
-
-const SITE = 'https://divaor.github.io/globe/';
 
 /** The Ko-fi page, or null in the apps or while there is none. (The smoke test sets window.__atlasKofi.) */
 export function donateUrl(): string | null {

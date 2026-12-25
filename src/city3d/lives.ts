@@ -28,7 +28,7 @@ export interface LifeStop {
   /** Not a part of the story: they only go home in between. */
   quiet?: boolean;
 }
-export interface Companion { role: string; kind: string; status: Status; /** beside them (m, + to their left) and ahead */ off: XY; do: Do; /** with them from this stop to that one */ stops: [string, string] }
+export interface Companion { role: string; kind: string; status: Status; /** the door they come out of, and go back in at (else one near by) */ from?: XY; /** beside them (m, + to their left) and ahead */ off: XY; do: Do; /** with them from this stop to that one */ stops: [string, string] }
 export interface LifePlan {
   id: string; kind: string; status: Status; speed: number; scale: number;
   /** What they wear, as colours on a screen. */
@@ -70,7 +70,7 @@ export const POMPEII_LIVES: LifePlan[] = [
     { id: 'wash', at: FORUM_BATHS, do: 'in', from: 14.7, till: 15.9 },
     { id: 'night', at: [-386.3, 107.7], do: 'in', from: 16.1, till: 24 },
   ], company: [
-    { role: 'doorman', kind: 'old', status: 'enslaved', off: [-0.15, 1.15], do: 'listen', stops: ['toga', 'toga'] },
+    { role: 'doorman', kind: 'old', status: 'enslaved', from: FAUN, off: [-0.15, 1.15], do: 'listen', stops: ['toga', 'toga'] },
   ] },
   // A girl of about twelve, owned by the family of the house with the dog in mosaic.
   { id: 'water', kind: 'girl', status: 'enslaved', speed: 1, scale: 1.04, wear: { cloth: [0.74, 0.66, 0.52] }, home: POET, stops: [

@@ -7,7 +7,7 @@
 import * as THREE from 'three';
 import { IrradianceNode, MeshStandardNodeMaterial } from 'three/webgpu';
 import type { Node } from 'three/webgpu';
-import { attribute, cameraPosition, clamp, dot, float, fract, frontFacing, int, mix, modelPosition, normalWorldGeometry, positionWorld, pow, select, smoothstep, uniform, uv, varying, vec3 } from 'three/tsl';
+import { abs, attribute, cameraPosition, clamp, dot, float, fract, frontFacing, int, mix, modelPosition, normalWorldGeometry, positionWorld, pow, select, smoothstep, uniform, uv, varying, vec3 } from 'three/tsl';
 import { COLOURS } from './colours';
 import type { Scans } from './scans';
 import { painted } from './frieze';
@@ -26,7 +26,9 @@ export const MATS = ['plaster-out', 'plaster-in', 'ruin', 'roof', 'paving', 'sid
   // v0.87.0, the crossroads' paving laid stone by stone; street life: awnings and sacks, baskets, what they held.
   'basalt', 'cloth', 'basket', 'produce',
   // Phase 4, step 3: the painted room of the Villa of the Mysteries; the villas' floors.
-  'frieze', 'mosaic'] as const;
+  'frieze', 'mosaic',
+  // Phase 5, step 2: the front of the water's house by the Vesuvius Gate.
+  'brick'] as const;
 
 /** How sure we are, as colours for the "How sure are we?" view: survives, excavated and recorded, like other
  * buildings of the time, imagined. */
@@ -35,8 +37,11 @@ export const SURE_COLOURS = ['#5b8fd6', '#4caf7a', '#e8c547', '#e5704f'];
 /** The "How sure are we?" switch, and its colours as they are written (sRGB). */
 const sureNode = uniform(0);
 const sureC = SURE_COLOURS.map((c) => vec3(...([1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16) / 255) as [number, number, number])));
-export function setSure(on: boolean) {
+/** One of the four alone, the rest in grey (-1: all four). */
+const onlyNode = uniform(-1);
+export function setSure(on: boolean, only = -1) {
   sureNode.value = on ? 1 : 0;
+  onlyNode.value = on ? only : -1;
 }
 
 /** How rough the surfaces without a scan are (0 a mirror, 1 chalk); the others' own maps say it (surface.ts). Bronze
@@ -48,7 +53,8 @@ function sureColour(colour: Node<'vec3'>, sure: Node<'float'>): Node<'vec3'> {
   const k = int(sure.add(0.5));
   const s = select(k.equal(0), sureC[0], select(k.equal(1), sureC[1], select(k.equal(2), sureC[2], sureC[3]))) as Node<'vec3'>;
   const l = dot(pow(colour, vec3(1 / 2.2)), vec3(0.3, 0.55, 0.15));
-  return pow(clamp(s.mul(l.mul(0.35).add(0.78)), 0, 1), vec3(2.2)) as Node<'vec3'>;
+  const shown = select(onlyNode.lessThan(-0.5).or(abs(float(k).sub(onlyNode)).lessThan(0.5)), s, vec3(0.6)) as Node<'vec3'>;
+  return pow(clamp(shown.mul(l.mul(0.35).add(0.78)), 0, 1), vec3(2.2)) as Node<'vec3'>;
 }
 
 /** A surface's colour, or how sure we are of it when that is asked for. */

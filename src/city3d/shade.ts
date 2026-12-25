@@ -208,6 +208,8 @@ export class Shade {
   readonly beams: Beams;
   /** The scene drawn, before the finish (for reading its light back while tuning). */
   readonly main: ReturnType<typeof pass>;
+  /** The contact shadows, smoothed: a picture of their own. */
+  private readonly smooth: ReturnType<typeof convertToTexture>;
   private readonly seen = new THREE.Matrix4();
   private readonly proj = new THREE.Matrix4();
   /** Where the first cascade ends and the last one, in metres from the eye. */
@@ -242,7 +244,7 @@ export class Shade {
     this.ao.distanceExponent.value = 1.5;
     // GTAO's few samples a pixel leave it grainy: smoothed, keeping to edges in depth and in the normals, into a picture
     // of its own (the smoothing reads the screen's coordinates, which a material's shader doesn't have).
-    const smooth = convertToTexture(denoise(this.ao.getTextureNode(), depth, normal, camera));
+    const smooth = this.smooth = convertToTexture(denoise(this.ao.getTextureNode(), depth, normal, camera));
     const main = pass(scene, camera);
     this.main = main;
     main.contextNode = builtinAOContext(smooth.sample(screenUV).r);
@@ -301,6 +303,22 @@ export class Shade {
     this.see(this.camera.layers.mask);
     this.beams.update(meshes);
     this.pipeline.render();
+  }
+
+  /** Once drawn: three writes the contact shadows' two programs anew for every new surface that has them on it, to the
+   * same words, which was most of the time a new surface took. No more. */
+  settle() {
+    for (const m of [(this.ao as unknown as { _material?: THREE.Material })._material, (this.smooth as unknown as { _quadMesh?: THREE.Mesh })._quadMesh?.material as THREE.Material | undefined]) {
+      if (m && !Object.hasOwn(m, 'needsUpdate')) Object.defineProperty(m, 'needsUpdate', { set: () => { /* nothing new */ }, configurable: true });
+    }
+  }
+
+  /** Draws the scene's own passes only, for whatever the camera sees, and nothing on the screen (ahead.ts). One draw deep, as
+   * they are inside the picture's: three keeps what it makes for each depth apart. */
+  draw(renderer: WebGPURenderer) {
+    const r = renderer as unknown as { _callDepth: number }, main = this.main as unknown as { updateBefore(frame: { renderer: WebGPURenderer }): void };
+    r._callDepth++;
+    try { main.updateBefore({ renderer }); } finally { r._callDepth--; }
   }
 
   /** Every cascade drawn again: they hold the other time's shadows (viewer.ts, shadowsOf). */

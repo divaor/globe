@@ -55,8 +55,8 @@ export function roleName(r: Role, s?: Soul): string {
     case 'vintager': return L('Picking grapes', 'Vendimiando');
     case 'grapes': return L('Carrying the grapes', 'Llevando la uva');
     case 'treader': return L('Treading grapes', 'Pisando la uva');
-    case 'plucker': return L('Picking fruit', 'Cogiendo fruta');
-    case 'olives': return L('Picking olives', 'Cogiendo aceitunas');
+    case 'plucker': return L('Picking fruit', 'Recogiendo fruta');
+    case 'olives': return L('Picking olives', 'Recogiendo aceitunas');
     case 'ploughman': return L('Ploughing', 'Arando');
     case 'shepherd': return L('A shepherd', 'Un pastor');
     case 'gardener': return L('In the vegetable garden', 'En la huerta');
@@ -70,7 +70,7 @@ export function roleName(r: Role, s?: Soul): string {
 function about(r: Role): [string, string] {
   switch (r) {
     case 'keeper': return [L('Here from the boards coming down to their going up. Many shops belonged to the big house behind them and were run by its enslaved or freed people.', 'Está aquí desde que se quitan las tablas hasta que se ponen. Muchas tiendas eran de la casa grande de detrás, y las llevaban sus esclavos o libertos.'),
-      L('The wax tablets of the banker Caecilius Iucundus name well over a hundred people who did business here. Some had once been enslaved, and some still were.', 'Las tablillas de cera del banquero Cecilio Jucundo nombran a más de cien personas que hacían negocios aquí. Algunas habían sido esclavas, y otras lo eran todavía.')];
+      L('The wax tablets of the banker Caecilius Iucundus name well over a hundred people who did business here. Some had once been enslaved, and some still were.', 'Las tablillas de cera del banquero Cecilio Jocundo nombran a más de cien personas que hacían negocios aquí. Algunas habían sido esclavas, y otras lo eran todavía.')];
     case 'baker': return [L('Up since the middle of the night to grind, knead and bake.', 'En pie desde medianoche para moler, amasar y hornear.'),
       L('A loaf found at Herculaneum still bears its stamp: “Of Celer, slave of Quintus Granius Verus”.', 'Un pan hallado en Herculano aún lleva su sello: «De Celer, esclavo de Quinto Granio Vero».')];
     case 'bread': return [L('Bakers had bread ready before sunrise, and somebody in each house was sent for it.', 'Las panaderías tenían pan antes del amanecer, y en cada casa mandaban a alguien por él.'),
@@ -145,7 +145,7 @@ function about(r: Role): [string, string] {
       L('Roman reliefs and mosaics show men treading grapes side by side in a trough.', 'Relieves y mosaicos romanos muestran a hombres pisando la uva codo con codo en una pila.')];
     case 'plucker': return [L('Fruit was sold fresh in town, or dried for the winter.', 'La fruta se vendía fresca en la ciudad, o se secaba para el invierno.'),
       L('Figs, walnuts, almonds and dates, turned to charcoal, were found in the town.', 'En la ciudad se hallaron higos, nueces, almendras y dátiles carbonizados.')];
-    case 'olives': return [L('The last olives of the season. Those picked by hand are better than those beaten off the tree, says Varro.', 'Las últimas aceitunas de la temporada. Las cogidas a mano son mejores que las que se varean, dice Varrón.'),
+    case 'olives': return [L('The last olives of the season. Those picked by hand are better than those beaten off the tree, says Varro.', 'Las últimas aceitunas de la temporada. Las recogidas a mano son mejores que las que se varean, dice Varrón.'),
       L('A glass bottle in the museum in Naples still holds olive oil from the time of the eruption.', 'Una botella de vidrio del museo de Nápoles conserva todavía aceite de oliva de la época de la erupción.')];
     case 'ploughman': return [L('Columella’s rules for him: never stop in the middle of a furrow, use the voice more than the whip, and let the oxen rest at the turn.', 'Las reglas de Columela para él: no parar nunca a mitad de surco, usar más la voz que el látigo y dejar descansar a los bueyes en la vuelta.'),
       L('In Campania, where the soil is light, donkeys pulled the plough too, writes Varro.', 'En Campania, donde la tierra es ligera, también tiraban del arado los burros, escribe Varrón.')];

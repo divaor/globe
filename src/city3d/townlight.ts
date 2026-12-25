@@ -5,11 +5,14 @@
 //     too large for that, a map of half a metre;
 //   - the Sun's bounced light: a grid of 1 m at two heights, with the direction it comes from, one picture an hour; the
 //     two nearest hours are blended into one small texture when the hour changes.
-// Without these files (offline, never opened before) every point gets an even share, and the town still opens.
+// Without these files (offline, never opened before) every point gets an even share, and the town still opens. The phone apps
+// carry the usual date's only, and read the other four dates' from the website: without a connection the usual date's stand in,
+// at the same time of the day as the townspeople have it.
 import * as THREE from 'three';
 import { Fn, clamp, float, max, mix, normalWorld, normalWorldGeometry, positionWorld, renderGroup, select, smoothstep, sqrt, texture, uniform, uv, vec2, vec3, vec4 } from 'three/tsl';
 import { NodeMaterial, QuadMesh, type Node, type WebGPURenderer } from 'three/webgpu';
 import { dataUrl } from '../data/store';
+import { cityFile } from './files';
 import { USUAL, sunFile, type DateId } from './seasons';
 
 export type Time = 'then' | 'now';
@@ -33,11 +36,12 @@ const LEAST = 0.026;
  * are paler than the tracer's plain colours for them, and light goes on bouncing after the two turns followed here. */
 const BOUNCED = 1.7;
 
+/** How long the usual date's light stands in for another's that could not be read, before that is tried again (ms). */
+const RETRY = 20_000;
+
 /** A picture as numbers, not colours, in rows from the north. */
-async function pixels(url: string) {
-  const r = await fetch(url);
-  if (!r.ok) throw new Error(`HTTP ${r.status}`);
-  const b = await createImageBitmap(await r.blob(), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' });
+async function pixels(path: string) {
+  const b = await createImageBitmap(await cityFile(path), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' });
   const cv = document.createElement('canvas');
   cv.width = b.width; cv.height = b.height;
   const g = cv.getContext('2d', { willReadFrequently: true })!;
@@ -107,10 +111,10 @@ class Epoch {
   }
 
   /** The ground's map and the hour's pictures. */
-  async load(hour: number, night: boolean) {
+  async load(hour: number, night: boolean, clock = hour) {
     this.asked = true;
-    this.hour(hour, night);
-    const sky = pixels(dataUrl(`${this.base}sky-${this.name}.jpg`)).then((p) => {
+    this.hour(hour, night, clock);
+    const sky = pixels(`${this.base}sky-${this.name}.jpg`).then((p) => {
       const one = new Uint8Array(p.width * p.height);
       for (let i = 0; i < one.length; i++) one[i] = p.data[i * 4];
       const t = plate(p.width, p.height, one, THREE.RedFormat), was = this.sky.value;
@@ -122,11 +126,18 @@ class Epoch {
     await Promise.allSettled([sky, ...this.coming.values()]);
   }
 
+  private day: DateId = USUAL;
+  /** When a picture of this date could not be read. */
+  private lost = -Infinity;
+  private last: [number, boolean, number] = [12, false, 12];
   /** The day the Sun's pictures are of. */
-  date: DateId = USUAL;
-  /** The hour asked for: its two nearest pictures fetched if need be, and blended once they are here. */
-  hour(hour: number, night = false) {
-    const other = this.info.dates?.[this.date], date = other ? this.date : USUAL, lamps = night ? this.info.lamps : null, H = lamps ? lamps.hours : (other ?? this.info).hours;
+  set date(d: DateId) { this.day = d; this.lost = -Infinity; }
+  /** The hour asked for: its two nearest pictures fetched if need be, and blended once they are here. (`clock`: the same hour
+   * as the town's people have it, whose day is the usual one.) */
+  hour(hour: number, night = false, clock = hour) {
+    this.last = [hour, night, clock];
+    const other = performance.now() - this.lost < RETRY ? undefined : this.info.dates?.[this.day], date = other ? this.day : USUAL, lamps = night ? this.info.lamps : null, H = lamps ? lamps.hours : (other ?? this.info).hours;
+    if (!night && !other) hour = clock;
     if (!this.asked || !H.length) return;
     this.gain.value = night && (this.name === 'now' || !lamps) ? 0 : 1;
     if (!this.gain.value) { this.draw(); return; }
@@ -139,10 +150,18 @@ class Epoch {
     this.want = [file(i), file(i + 1), f];
     for (const x of f <= 0 ? [file(i)] : f >= 1 ? [file(i + 1)] : [file(i), file(i + 1)]) {
       if (this.pictures.has(x) || this.coming.has(x)) continue;
-      this.coming.set(x, pixels(dataUrl(`${this.base}${x}`)).then((p) => {
+      this.coming.set(x, pixels(`${this.base}${x}`).then((p) => {
+        const [w, h] = this.info.size;
+        // (The website's may be of a later town than an app's that has not been updated.)
+        if (!lamps && (p.width !== w || p.height !== h * 3)) throw new Error('another size');
         this.pictures.set(x, plate(p.width, p.height, p.data));
         this.draw();
-      }).catch(() => { /* the hour before stays */ }).finally(() => this.coming.delete(x)));
+      }).catch(() => {
+        // The hour before stays; or, on another date, the usual one's light comes in its place.
+        if (date === USUAL || lamps || date !== this.day) return;
+        this.lost = performance.now();
+        this.hour(...this.last);
+      }).finally(() => this.coming.delete(x)));
     }
     this.draw();
   }
@@ -201,17 +220,20 @@ export class TownLight {
       return new TownLight(NONE, base, renderer, new VertexLight(null), false);
     }
   }
+  /** For a city without such files: the light is in its meshes' vertices alone. */
+  static none(base: string, renderer: WebGPURenderer) { return new TownLight(NONE, base, renderer, new VertexLight(null), false); }
   /** The houses' insides' vertices, with their meshes. */
   async inside(base: string, unzip: (url: string) => Promise<ArrayBuffer>) {
     const b = this.found ? await unzip(dataUrl(`${base}light-in.bin`)).catch(() => null) : null;
     return new VertexLight(b && new Uint8Array(b));
   }
   /** Today's light, once AD 79 is on the screen. */
-  async today(hour: number, night = false) { if (this.found && !this.times.now.asked) await this.times.now.load(hour, night); }
+  async today(hour: number, night = false, clock = hour) { if (this.found && !this.times.now.asked) await this.times.now.load(hour, night, clock); }
   /** To another day of the year: `hour` shows it. */
   set date(d: DateId) { this.times.then.date = this.times.now.date = d; }
-  /** `night`: the lamps' light in place of the Sun's (their hours are the town's own, those of the usual day). */
-  hour(hour: number, night = false) { this.times.then.hour(hour, night); this.times.now.hour(hour, night); }
+  /** `night`: the lamps' light in place of the Sun's (their hours are the town's own, those of the usual day). `clock`: the hour
+   * as the town's people have it. */
+  hour(hour: number, night = false, clock = hour) { this.times.then.hour(hour, night, clock); this.times.now.hour(hour, night, clock); }
   get lamps() { return this.info.lamps?.at ?? []; }
   /** The lamps' light, in the units of the pictures: how much stronger than the Sun's scale they are kept at. */
   get lampTimes() { return this.info.lamps?.times ?? 1; }

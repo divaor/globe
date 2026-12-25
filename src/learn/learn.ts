@@ -61,7 +61,7 @@ function seeded(seed: number): () => number {
 /** FNV-1a: a number from a string (the day). */
 const hash = (str: string) => { let x = 0x811c9dc5; for (let i = 0; i < str.length; i++) { x ^= str.charCodeAt(i); x = Math.imul(x, 0x01000193); } return x >>> 0; };
 
-type QuizKind = 'seafeature' | 'zone' | 'find' | 'flag' | 'capital' | 'where' | 'when' | 'dish' | 'era' | 'civ' | 'period' | 'region' | 'champion' | 'link' | 'journey' | 'faith' | 'script' | 'family' | 'plague' | 'disaster' | 'listen' | 'opening' | 'artist' | 'site' | 'inventor' | 'order' | 'detective' | 'daily' | 'world' | 'landed' | 'constellation' | 'element' | 'hop' | 'museum' | 'habitat' | 'lives' | 'grows' | 'season' | 'deep' | 'layers' | 'legacy' | 'deeporder' | 'cofrom' | 'coold' | 'coowner' | 'sport' | 'sportfrom' | 'sportorder' | 'breed' | 'breedfrom' | 'breedjob' | 'horse' | 'horsefrom' | 'horsejob' | 'farm' | 'farmfrom' | 'farmjob' | 'pet' | 'petfrom' | 'petjob';
+type QuizKind = 'seafeature' | 'zone' | 'find' | 'flag' | 'capital' | 'where' | 'when' | 'dish' | 'era' | 'civ' | 'period' | 'region' | 'champion' | 'link' | 'journey' | 'faith' | 'script' | 'family' | 'plague' | 'disaster' | 'listen' | 'opening' | 'artist' | 'site' | 'inventor' | 'order' | 'detective' | 'daily' | 'world' | 'landed' | 'constellation' | 'element' | 'hop' | 'museum' | 'habitat' | 'lives' | 'grows' | 'season' | 'deep' | 'layers' | 'legacy' | 'deeporder' | 'cofrom' | 'coold' | 'coowner' | 'sport' | 'sportfrom' | 'sportorder' | 'breed' | 'breedfrom' | 'breedjob' | 'horse' | 'horsefrom' | 'horsejob' | 'farm' | 'farmfrom' | 'farmjob' | 'pet' | 'petfrom' | 'petjob' | 'pompeii';
 /** An item of a story collection, tagged with its collection. */
 interface QItem extends CollectionItem { kind: StoryKind; pop?: number }
 /** A site of data/layers/heritage.json (scripts/data/world-heritage/build.py). */
@@ -72,6 +72,8 @@ interface Q {
   sea?: { at?: [number, number]; prompt: string; item?: string; hint?: string; labels: Record<string, string>; note?: string };
   /** v0.64.0, the companies: where the answer is, pinned on the map once answered. */
   co?: { at: [number, number]; text: string };
+  /** How well do you know Pompeii?: its picture, and where in the 3D town the answer is to be seen (city3d/quiz.ts). */
+  town?: { icon: string; see: string };
   id: string; kind?: QuizKind; options?: string[]; item?: QItem; ok?: boolean; given?: string; pick?: string; link?: Link; lang?: string;
   /** Put them in order: the things in the order shown, and the player's order so far (their keys). */
   set?: QItem[]; picked?: string[];
@@ -328,6 +330,10 @@ export class Learn {
   /** The add-ons' quizzes and tours (v0.58.0): each pack's group (v0.63.0). */
   extraQuizzes: (() => HTMLElement[]) | null = null;
   extraTours: (() => HTMLElement[]) | null = null;
+  /** The guided tours in the 3D cities (city3d/cities.ts), which play there. */
+  cityTours: (() => { city: string; id: string; icon: string; name: string; stops: number; open: () => void }[]) | null = null;
+  /** One of them followed to its last stop counts like any other. */
+  toured(name: string) { this.badgeToast(recordTour(name)); }
   /** Closes the quiz or tour on screen (a map game is starting). */
   async closeAll() { this.stopTour(); await this.stopQuiz(); }
   /** A quiz or a tour is on screen (the back button closes it). */
@@ -505,6 +511,7 @@ export class Learn {
       ['seafeature', '🕳️', L('Name the sea feature', 'Nombra la forma submarina'), L('A pin under the sea: is it the Mariana Trench, the Mid-Atlantic Ridge or the Hawaiian–Emperor chain?', 'Un alfiler bajo el mar: ¿es la fosa de las Marianas, la dorsal mesoatlántica o la cadena Hawái-Emperador?')],
       ['zone', '🐙', L('Which ocean zone?', '¿Qué zona del océano?'), L('An animal of the sea: does it live in the sunlit zone, the twilight, the midnight zone, the abyss or the trenches?', 'Un animal del mar: ¿vive en la zona iluminada, la penumbra, la zona de medianoche, el abismo o las fosas?')],
       ['legacy', '🏺', L('Who gave us this?', '¿Quién nos dio esto?'), L('Paper, algebra, the 365-day year, the tomato…: which past civilization gave it to us?', 'El papel, el álgebra, el año de 365 días, el tomate…: ¿qué civilización del pasado nos lo dio?')],
+      ['pompeii', '🏛️', L('How well do you know Pompeii?', '¿Cuánto sabes de Pompeya?'), L('The Roman town under Vesuvius: after each question you can go and see for yourself, in 3D.', 'La ciudad romana bajo el Vesubio: después de cada pregunta puedes ir a verlo en 3D.')],
       ['inventor', '💡', L('Who invented it?', '¿Quién lo inventó?'), L('The telephone, paper, the World Wide Web...: pick who invented it.', 'El teléfono, el papel, la World Wide Web...: elige quién lo inventó.')],
       ['cofrom', '🏢', L('Where is this company from?', '¿De dónde es esta empresa?'), L('Toyota, Nestlé, Samsung, Bimbo…: which country is each company from?', 'Toyota, Nestlé, Samsung, Bimbo…: ¿de qué país es cada empresa?')],
       ['coold', '🗓️', L('Which company is the oldest?', '¿Qué empresa es la más antigua?'), L('Four companies: which one was founded first?', 'Cuatro empresas: ¿cuál se fundó primero?')],
@@ -602,6 +609,15 @@ export class Learn {
 
   /** Who gave us this? (v0.44.0), from Legacies of the past. */
   startLegacyQuiz() { void this.startQuiz('legacy', 'world'); }
+  /** How well do you know Pompeii?, from the 3D town. */
+  startPompeiiQuiz() { void this.startQuiz('pompeii', 'world'); }
+  /** Opens the 3D town at a place. */
+  seeCity: ((place: string) => void) | null = null;
+  private async pompeiiQs(n: number): Promise<Q[]> {
+    const m = await import('../city3d/quiz').catch(() => null);
+    return shuffle(m?.pompeiiQuestions() ?? []).slice(0, n).map((x) => ({ id: 'right', kind: 'pompeii' as QuizKind, options: shuffle(['right', 'w0', 'w1', 'w2']), town: { icon: x.icon, see: x.see },
+      co: { at: [14.4881, 40.75], text: `🏛️ ${L('Pompeii', 'Pompeya')}` }, sea: { prompt: x.q, labels: { right: x.right, w0: x.wrong[0], w1: x.wrong[1], w2: x.wrong[2] }, note: x.note } }));
+  }
   private async startQuiz(kind: QuizKind, region: string) {
     this.beforeStart?.();
     this.stopTour();
@@ -611,7 +627,7 @@ export class Learn {
     if (kind === 'family') { await this.startFamilyQuiz(); return; }
     if (kind === 'capital' || kind === 'daily') await loadDeck();
     if (kind === 'daily') { await this.startDaily(); return; }
-    const qs = kind === 'world' ? await this.worldQs(10) : kind === 'landed' ? await this.landedQs(10) : kind === 'constellation' ? await this.constellationQs(10) : kind === 'element' ? await this.elementQs(10) : kind === 'order' ? await this.orderQs(10) : kind === 'deeporder' ? await this.deepOrderQs(10) : kind === 'sportorder' ? await this.sportOrderQs(10) : kind === 'detective' ? await this.detectiveQs(10) : kind === 'hop' ? await this.hopQs(10, region) : kind === 'museum' ? await this.museumQs(10) : kind === 'habitat' ? await this.habitatQs(10) : kind === 'lives' ? await this.livesQs(10) : kind === 'grows' ? await this.growsQs(10) : kind === 'season' ? await this.seasonQs(10) : kind === 'seafeature' ? await this.seaFeatureQs(10) : kind === 'zone' ? await this.zoneQs(10) : kind === 'deep' ? await this.deepQs(10) : kind === 'layers' ? await this.downQs(8) : kind === 'legacy' ? await this.legacyQs(10) : kind === 'cofrom' || kind === 'coold' || kind === 'coowner' ? await this.companyQs(kind, 10) : ITEM_QUIZZES.includes(kind) ? await this.itemQs(kind, 10) : this.countryQs(kind, region, 10);
+    const qs = kind === 'pompeii' ? await this.pompeiiQs(10) : kind === 'world' ? await this.worldQs(10) : kind === 'landed' ? await this.landedQs(10) : kind === 'constellation' ? await this.constellationQs(10) : kind === 'element' ? await this.elementQs(10) : kind === 'order' ? await this.orderQs(10) : kind === 'deeporder' ? await this.deepOrderQs(10) : kind === 'sportorder' ? await this.sportOrderQs(10) : kind === 'detective' ? await this.detectiveQs(10) : kind === 'hop' ? await this.hopQs(10, region) : kind === 'museum' ? await this.museumQs(10) : kind === 'habitat' ? await this.habitatQs(10) : kind === 'lives' ? await this.livesQs(10) : kind === 'grows' ? await this.growsQs(10) : kind === 'season' ? await this.seasonQs(10) : kind === 'seafeature' ? await this.seaFeatureQs(10) : kind === 'zone' ? await this.zoneQs(10) : kind === 'deep' ? await this.deepQs(10) : kind === 'layers' ? await this.downQs(8) : kind === 'legacy' ? await this.legacyQs(10) : kind === 'cofrom' || kind === 'coold' || kind === 'coowner' ? await this.companyQs(kind, 10) : ITEM_QUIZZES.includes(kind) ? await this.itemQs(kind, 10) : this.countryQs(kind, region, 10);
     if (!qs?.length) { this.needsData(kind === 'detective' ? L('This game needs its maps; check your connection.', 'Este juego necesita sus mapas; revisa tu conexión.') : kind === 'hop' ? L('This quiz needs the border data; check your connection.', 'Este concurso necesita los datos de fronteras; revisa tu conexión.') : kind === 'museum' ? L('This quiz needs the art guide; check your connection.', 'Este concurso necesita la guía de arte; revisa tu conexión.') : kind === 'habitat' || kind === 'lives' ? L('This quiz needs the animal data; check your connection.', 'Este concurso necesita los datos de animales; revisa tu conexión.') : kind === 'grows' || kind === 'season' ? L('This quiz needs the plant data; check your connection.', 'Este concurso necesita los datos de plantas; revisa tu conexión.') : kind === 'legacy' ? L('This quiz needs the legacies; check your connection.', 'Este concurso necesita los legados; revisa tu conexión.') : kind === 'cofrom' || kind === 'coold' || kind === 'coowner' ? L('This quiz needs the companies; check your connection.', 'Este concurso necesita las empresas; revisa tu conexión.') : undefined); return; }
     await this.begin(kind, region, qs);
   }
@@ -2104,7 +2120,12 @@ export class Learn {
       skip.addEventListener('click', () => this.answerFind(null));
       add(this.card, h('div', { class: 'tool-hint' }, L('Tap the country on the globe.', 'Toca el país en el globo.')), h('div', { class: 'tool-actions' }, skip));
     }
-    if (feedback) add(this.card, h('div', { class: `quiz-fb ${feedback.ok ? 'ok' : 'bad'}` }, feedback.text), h('div', { class: 'tool-actions' }, this.nextButton()));
+    if (feedback) {
+      // The 3D town opens over the quiz, which goes on when it is closed.
+      const see = cur.town && this.seeCity ? h('button', { type: 'button', class: 'pill sm' }, L('See it in 3D', 'Verlo en 3D')) : null;
+      see?.addEventListener('click', () => this.seeCity?.(cur.town!.see));
+      add(this.card, h('div', { class: `quiz-fb ${feedback.ok ? 'ok' : 'bad'}` }, feedback.text), h('div', { class: 'tool-actions' }, see, this.nextButton()));
+    }
   }
 
   /** A question about an item: its picture, the options or the globe, and what the answer was. */
@@ -2176,7 +2197,7 @@ export class Learn {
     if (cur.sea) {
       cur.given = cur.sea.labels[o] ?? o;
       if (cur.sea.at) { this.pin = { lon: cur.sea.at[0], lat: cur.sea.at[1], text: cur.sea.labels[cur.id] ?? '' }; this.app.renderer.requestRender(); }
-      this.renderQuiz({ ok, text: `${ok ? L('Correct! ', '¡Correcto! ') : L('It is: {0}. ', 'Es: {0}. ', cur.sea.labels[cur.id])}${cur.sea.note ?? ''}` });
+      this.renderQuiz({ ok, text: `${ok ? L('Correct! ', '¡Correcto! ') : cur.town ? L('The answer: {0}. ', 'La respuesta: {0}. ', cur.sea.labels[cur.id]) : L('It is: {0}. ', 'Es: {0}. ', cur.sea.labels[cur.id])}${cur.sea.note ?? ''}` });
       return;
     }
     if (cur.deep) {
@@ -2309,7 +2330,7 @@ export class Learn {
   /** The result: the score, then every question, right or wrong, with a small picture; a tap shows it on the map. */
   private renderResult() {
     const q = this.quiz!;
-    const top = q.kind === 'legacy' ? L('Heir of the ages! 🏺', '¡Heredero de los siglos! 🏺') : q.kind === 'cofrom' || q.kind === 'coold' || q.kind === 'coowner' ? L('Business whiz! 💼', '¡Experto en empresas! 💼') : q.kind === 'seafeature' || q.kind === 'zone' ? L('Ocean explorer! 🌊', '¡Explorador del océano! 🌊') : q.kind === 'deep' || q.kind === 'layers' ? L('Deep digger! ⛏️', '¡Gran excavador! ⛏️') : q.kind === 'habitat' || q.kind === 'lives' ? L('Nature expert! 🐾', '¡Experto en naturaleza! 🐾') : q.kind === 'grows' || q.kind === 'season' ? L('Green thumb! 🌿', '¡Mano verde! 🌿') : q.kind === 'order' ? L('Time keeper! ⏳', '¡Guardián del tiempo! ⏳') : q.kind === 'detective' ? L('Master detective! 🕵️', '¡Gran detective! 🕵️') : q.kind === 'site' ? L('Heritage explorer! 🏛️', '¡Explorador del patrimonio! 🏛️') : q.kind === 'breed' || q.kind === 'breedfrom' || q.kind === 'breedjob' ? L('Dog expert! 🐕', '¡Experto en perros! 🐕') : q.kind === 'horse' || q.kind === 'horsefrom' || q.kind === 'horsejob' ? L('Horse expert! 🐎', '¡Experto en caballos! 🐎') : q.kind === 'farm' || q.kind === 'farmfrom' || q.kind === 'farmjob' ? L('Farm expert! 🚜', '¡Experto en la granja! 🚜') : q.kind === 'pet' || q.kind === 'petfrom' || q.kind === 'petjob' ? L('Pet expert! 🐾', '¡Experto en mascotas! 🐾') : q.kind === 'world' || q.kind === 'landed' ? L('Space explorer! 🚀', '¡Explorador del espacio! 🚀') : q.kind === 'constellation' || q.kind === 'element' ? L('Star gazer! ✨', '¡Observador de estrellas! ✨') : q.kind === 'inventor' ? L('Inventive mind! 💡', '¡Mente inventiva! 💡') : q.kind === 'champion' ? L('Sports master! 🏆', '¡Maestro del deporte! 🏆') : q.kind === 'family' || q.kind === 'script' ? L('Language master! 🗣️', '¡Maestro de las lenguas! 🗣️') : q.kind === 'link' ? L('Data master! 📊', '¡Maestro de los datos! 📊') : q.kind === 'plague' ? L('Disease detective! 🔬', '¡Detective de epidemias! 🔬') : q.kind === 'disaster' ? L('Disaster expert! 🌋', '¡Experto en desastres! 🌋') : q.kind === 'listen' ? L('Golden ears! 🎧', '¡Oído de oro! 🎧') : q.kind === 'opening' ? L('Bookworm! 📚', '¡Ratón de biblioteca! 📚') : q.kind === 'artist' ? L('Art expert! 🎨', '¡Experto en arte! 🎨') : ITEM_QUIZZES.includes(q.kind) ? L('History master! 🏆', '¡Maestro de la historia! 🏆') : L('Geography master! 🏆', '¡Maestro de la geografía! 🏆');
+    const top = q.kind === 'pompeii' ? L('Pompeian at heart! 🏛️', '¡Con alma de Pompeya! 🏛️') : q.kind === 'legacy' ? L('Heir of the ages! 🏺', '¡Heredero de los siglos! 🏺') : q.kind === 'cofrom' || q.kind === 'coold' || q.kind === 'coowner' ? L('Business whiz! 💼', '¡Experto en empresas! 💼') : q.kind === 'seafeature' || q.kind === 'zone' ? L('Ocean explorer! 🌊', '¡Explorador del océano! 🌊') : q.kind === 'deep' || q.kind === 'layers' ? L('Deep digger! ⛏️', '¡Gran excavador! ⛏️') : q.kind === 'habitat' || q.kind === 'lives' ? L('Nature expert! 🐾', '¡Experto en naturaleza! 🐾') : q.kind === 'grows' || q.kind === 'season' ? L('Green thumb! 🌿', '¡Mano verde! 🌿') : q.kind === 'order' ? L('Time keeper! ⏳', '¡Guardián del tiempo! ⏳') : q.kind === 'detective' ? L('Master detective! 🕵️', '¡Gran detective! 🕵️') : q.kind === 'site' ? L('Heritage explorer! 🏛️', '¡Explorador del patrimonio! 🏛️') : q.kind === 'breed' || q.kind === 'breedfrom' || q.kind === 'breedjob' ? L('Dog expert! 🐕', '¡Experto en perros! 🐕') : q.kind === 'horse' || q.kind === 'horsefrom' || q.kind === 'horsejob' ? L('Horse expert! 🐎', '¡Experto en caballos! 🐎') : q.kind === 'farm' || q.kind === 'farmfrom' || q.kind === 'farmjob' ? L('Farm expert! 🚜', '¡Experto en la granja! 🚜') : q.kind === 'pet' || q.kind === 'petfrom' || q.kind === 'petjob' ? L('Pet expert! 🐾', '¡Experto en mascotas! 🐾') : q.kind === 'world' || q.kind === 'landed' ? L('Space explorer! 🚀', '¡Explorador del espacio! 🚀') : q.kind === 'constellation' || q.kind === 'element' ? L('Star gazer! ✨', '¡Observador de estrellas! ✨') : q.kind === 'inventor' ? L('Inventive mind! 💡', '¡Mente inventiva! 💡') : q.kind === 'champion' ? L('Sports master! 🏆', '¡Maestro del deporte! 🏆') : q.kind === 'family' || q.kind === 'script' ? L('Language master! 🗣️', '¡Maestro de las lenguas! 🗣️') : q.kind === 'link' ? L('Data master! 📊', '¡Maestro de los datos! 📊') : q.kind === 'plague' ? L('Disease detective! 🔬', '¡Detective de epidemias! 🔬') : q.kind === 'disaster' ? L('Disaster expert! 🌋', '¡Experto en desastres! 🌋') : q.kind === 'listen' ? L('Golden ears! 🎧', '¡Oído de oro! 🎧') : q.kind === 'opening' ? L('Bookworm! 📚', '¡Ratón de biblioteca! 📚') : q.kind === 'artist' ? L('Art expert! 🎨', '¡Experto en arte! 🎨') : ITEM_QUIZZES.includes(q.kind) ? L('History master! 🏆', '¡Maestro de la historia! 🏆') : L('Geography master! 🏆', '¡Maestro de la geografía! 🏆');
     const msg = q.score >= 9 ? top : q.score >= 6 ? L('Great job! 🌍', '¡Muy bien! 🌍') : L('Keep exploring! 🧭', '¡Sigue explorando! 🧭');
     if (q.kind === 'daily') { this.renderDailyResult(); return; }
     add(this.card, this.quizHead(`${L('Result', 'Resultado')} ${q.score}/${q.qs.length}`, ''));
@@ -2366,7 +2387,7 @@ export class Learn {
       ? (kind === 'where' ? (it.place ? tx(it.place) : '') : kind === 'when' ? itemWhen(it, Math.min(...(cur.options ?? [cur.id]).map(Number))) : this.optionLabel(kind, cur.id, cur))
       : kind === 'capital' ? this.capital(cur.id) : kind === 'museum' ? this.museumLabel(cur.id) : kind === 'lives' ? this.animalLabel(cur.id) : kind === 'season' ? this.monthLabel(cur.id) : kind === 'deep' ? this.deepLabel(cur.id, true) : kind === 'legacy' ? this.civLabel(cur.id) : cur.sea ? cur.sea.labels[cur.id] ?? '' : '';
     const yours = cur.ok ? '' : kind === 'where' || kind === 'find' ? (cur.given ?? '') : cur.given ? L('you said {0}', 'dijiste {0}', cur.given) : L('no answer', 'sin respuesta');
-    const pic = h('span', { class: 'quiz-thumb' }, it ? it.icon : sp ? sp.e : cur.leg ? cur.leg.icon : '');
+    const pic = h('span', { class: 'quiz-thumb' }, it ? it.icon : sp ? sp.e : cur.leg ? cur.leg.icon : cur.town ? cur.town.icon : '');
     if (it) {
       void itemThumb(it).then((src) => {
         if (!src || !pic.isConnected) return;
@@ -2820,6 +2841,16 @@ export class Learn {
         list.append(c);
       }
       body.append(h('h3', { class: 'sec-title' }, title), list);
+      if (group !== 'cities') continue;
+      const walks = this.cityTours?.() ?? [];
+      for (const city of new Set(walks.map((x) => x.city))) {
+        body.append(h('h3', { class: 'sec-title' }, city), h('div', { class: 'mode-list' }, ...walks.filter((x) => x.city === city).map((x) => {
+          const c = h('button', { type: 'button', class: 'mode-card', 'data-tour': `3d-${x.id}` }, h('span', { class: 'mode-icon' }, x.icon),
+            h('span', { class: 'mode-text' }, h('span', { class: 'mode-title' }, x.name), h('span', { class: 'mode-desc' }, `${x.stops} ${L('stops', 'paradas')}`)));
+          c.addEventListener('click', x.open);
+          return c;
+        })));
+      }
     }
     this.shell.openPanel('tours', L('Guided tours', 'Visitas guiadas'), packs.length ? h('div', null, mundoraFold('tours', [body], L('{0, plural, one {# tour} other {# tours}}', '{0, plural, one {# visita} other {# visitas}}', TOURS.length)), ...packs) : body);
   }

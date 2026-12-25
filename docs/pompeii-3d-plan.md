@@ -24,9 +24,9 @@ the app before Phase 3.
 | Look 3. Light and air | Sky light and bounced light, clouds, haze, sunbeams, an eye that adapts indoors | On the website (PR #138); 60 fps on Diego's phone | After v0.87.0, no version yet |
 | Look 4. Trees and the far town | The grown trees near and far, the fields and Vesuvius, small things left out from the air | On the website (PR #139); 55 to 60 fps on Diego's phone, 24 to 44 in the forum | After v0.87.0, no version yet |
 | 3. People and their day | Better-looking people (now MakeHuman's CC0 bodies) with daily plans, animals, carts, sound, follow a person | In four steps, all on the website: the people (PR #140), their day (PR #142), the animals and carts (PR #143), following someone and the sound (PR #146) | After v0.87.0, no version yet |
-| 4. Countryside and farming | Vineyards, olive groves, gardens, farm villas, the river port, the farming year | In four steps: the shore, the river and the harbour are on the website (PR #148); the fields are built | |
-| 5. Tours and finishing | Guided tours, quizzes, How sure polished, the eruption question | Planned | |
-| 6. The second city | The same tools for a new city and a new style of building | Planned | |
+| 4. Countryside and farming | Vineyards, olive groves, gardens, farm villas, the river port, the farming year | In four steps, all on the website: the shore, the river and the harbour (PR #148), the fields (PR #149), the villas and tombs (PR #153), people at work and the farming year (PR #155) | After v0.87.0 |
+| 5. Tours and finishing | Guided tours, a quiz, How sure polished, smaller phone apps | In two steps, both on the website: the tours and the smaller apps (PR #157), the quiz, How sure are we? and mending (PR #159) | After v0.91.0 |
+| 6. The second city | Ostia, Rome's port, around AD 200: apartment blocks, warehouses, the river and the shore | Step 1, the ground plan with the river and the coast, is built (not on the website yet) | |
 
 Every shipped release went out on 2026-12-08:
 
@@ -990,7 +990,7 @@ are drawn like bar counters; nobody else treads or sweeps; the men at the mills 
 | 1. The shore, the river and the harbour | The coast of AD 79 as geologists mapped it; the lagoon with its quay and ships; walking out of the gates | On the website (PR #148) |
 | 2. The fields | Vines on their stakes, olives, orchards, grain, kitchen gardens; the vineyards and food gardens inside the walls | On the website (PR #149) |
 | 3. Farm villas and tombs | The Villa of the Mysteries in detail, the Villa of Diomedes, the road of tombs, a farm with its press and cellar | On the website (PR #153) |
-| 4. People at work, and the farming year | Dockers, boatmen, farmhands, ploughs and flocks; five dates to choose from, October by default | Built |
+| 4. People at work, and the farming year | Dockers, boatmen, farmhands, ploughs and flocks; five dates to choose from, October by default | On the website (PR #155) |
 
 **Decided** (2026-12-22): about a kilometre round the walls is drawn in detail, and the fields stay simple beyond it; the day
 stays 15 October AD 79, and the date slider comes last, because the town's light is worked out for that one day and each new
@@ -1146,7 +1146,7 @@ entered. The other roads of tombs, before the Nuceria, Stabiae, Vesuvius and Nol
 planted again today are missing. Rooms far from a window are dark, as they were; there are no lamps in them at night. (The seam of
 daylight in the Mysteries' colonnade today was mended with step 4.)
 
-### Step 4: People at work, and the farming year (built)
+### Step 4: People at work, and the farming year (on the website since 2026-12-24)
 
 **What it brings.**
 
@@ -1216,40 +1216,190 @@ same all year; those at work can't be followed.
 2. **How far out to build:** answered: about a kilometre.
 3. **What data to use for the ancient landscape:** answered: the shore and the river (step 1), the villas and tombs (step 3).
 
-## Phase 5: Tours and finishing (planned)
+## Phase 5: Tours and finishing (in two steps)
 
-**What it covers.**
-
-- **Guided tours** of the town, using the app's tours.
-- **Quizzes** about Pompeii, using the app's quizzes.
-- **How sure are we? polished:** a clearer legend, and what the evidence is for each building.
-- **Translations:** already done release by release in five languages, so this is a final check.
-- **The fade between AD 79 and today**, if it is still wanted beside Compare.
-- **Downloading the city ahead** for offline use, if wanted.
-
-**Open questions.**
-
-1. **The eruption.** Whether to show it is Diego's call. If it is shown, the design keeps it restrained and never
-   shows the victims.
-2. **The fade:** is it still wanted, now that Compare's split works?
-
-## Phase 6: The second city (planned)
-
-**What it covers.** The same tools with a new style of building. Candidates:
-
-| City | Why | What's new |
+| Step | What it brings | Status |
 |---|---|---|
-| Herculaneum | Same eruption, same Roman style; most rules carry over | Little new; upper floors and wood survive there |
-| Ostia | Rome's port, Roman style | Apartment blocks (insulae), warehouses, the harbour |
-| Athens around 430 BC | The painted Acropolis | Greek temples and houses; a new palette |
-| Tenochtitlan in 1519 | Compared with Mexico City today, since so little survives | The Mexica style, the lake, causeways and canals |
-| Machu Picchu | Inca stonework and terraces | Dry-stone walls, thatch, steep ground |
+| 1. Guided tours, and smaller apps | Three tours of the town, the last stop of one telling the eruption; the phone apps without the four extra dates' light | On the website (PR #157) |
+| 2. A quiz, How sure are we?, and mending | Questions about Pompeii in the app's quizzes; a clearer legend, and what the evidence is for each building; no more standing still before today's ruins; the Herculaneum Gate and the water tower; jugs and people; a last look at the translations | On the website (PR #159) |
 
-**Open questions.**
+**Decided** (2026-12-24): the eruption is told in words, as the last stop of a tour, with no scene of it and no victims; no fade
+between AD 79 and today, because Compare already does that job; the phone apps fetch the light of the four extra dates when somebody picks
+one, and without a connection those dates open with October's light thrown back in the streets.
 
-1. **Which city.** Herculaneum or Ostia reuse most of the rules; Athens or Tenochtitlan prove the tools work for a
-   new style.
-2. **Data for it:** whether OpenStreetMap maps the ruins as well as it does Pompeii's, and what plans are free to use.
+### Step 1: Guided tours, and smaller apps (on the website since 2026-12-24)
+
+**What it brings.**
+
+- **Three tours,** in the list Tours beside Go to, and among the app's own guided tours, which open the town and start them:
+  A walk through the town (9 stops, from the air to the forum, the baths and the amphitheatre), Water, bread and wine (8 stops, from the
+  water tower to the harbour), and Out of the Herculaneum Gate (8 stops: the tombs, the two villas, Vesuvius, the old shore).
+- **At each stop** the town goes to its hour, and to its date or to today's ruins where the story needs that. The camera walks to the next stop if it
+  is within 75 m, and else flies there over the roofs. Then one is free to look round, walk about and tap things; Next goes on from
+  wherever that led. The text can be read aloud, as in the app's other tours, and a tour followed to its end counts for the badges.
+- **The eruption** is the last stop of the first tour: today's forum, with Vesuvius behind it, and a few sentences.
+- **Smaller phone apps:** 34 MB less, the 88 pictures of the Sun's light on the four extra dates.
+- **Mended:** the line below the clock went on saying "In the fields" after a walk outside the walls.
+
+**What it rests on.** Pliny the Younger, *Letters* 6.16 and 6.20 (the cloud like a pine, early in the afternoon); the park's pages on the pumice
+(some 18 hours, about 2.8 m) and on the morning after; the park's paper of December 2024 on the date (August can't be ruled out). Pliny the Elder
+14.70 (Pompeii's wine), Strabo 5.4.8 (the burnt rocks on Vesuvius), Tacitus, *Annals* 14.17 (the brawl). August Mau, *Pompeii: Its Life and Art*
+(the forum's upright stones, the stonecutters in the Temple of Jupiter, the writing on the basilica's walls); the park's pages on each
+building; pompeii.pictures (the bakery with 81 loaves, Naevoleia Tyche's tomb); World Archaeology (316 stepping stones); Jashemski (2,014 vines);
+Aiello and others 2024 (the shore and the harbour).
+
+**What is said to be unsure:** the month of the eruption, how many got away, whether the water tower worked in AD 79, how many bars there
+were, what the painted room shows and what the ship on the tomb means, and that the harbour has not been found.
+
+**How it is made.**
+
+- `tour-stops.ts`: where each stop is, as plain data. `tour-texts.ts`: what is told there. `tour.ts`: the panel. The viewer's `visit` and
+  `goTo` set the time and take the camera there.
+- `scripts/app/lean.mjs` takes the 88 pictures out of the copy of the website that Capacitor puts in each app (it runs by itself after every
+  copy); `src/native/sitefile.ts` reads one from the website when it is asked for and keeps it in the phone's cache; `townlight.ts` puts October's in
+  its place if that fails. The privacy page says so, because until now the apps read nothing from the website.
+- `scripts/test/pompeii-tours.mjs` (in `check:data`): one can stand at every stop and has room in front; the bar is open, the mill
+  turns and Elpis is at her fountain when one gets there; every stop has its story in both languages, short enough for a phone.
+  `native.mjs`: both sides agree on which files the apps leave out.
+
+**Measured** (headless Edge on a desktop with an RTX 4070 SUPER, WebGPU): a stop is reached in 2.5 to 11 s, at 5 to 12 ms a frame on the
+full tier and 1 to 3 ms on the light tier at a phone's size. (The first time today's ruins or Compare were shown the picture stood still for 0.6 to
+2 s before the camera set off: mended in step 2.) The usual views are as fast as before. `npx cap copy android` left 88 files (33.8 MB) out: 240 MB of data in the
+app's copy, 272 MB on the website. The apps' way of fetching a date was tried in a browser made to look like an app, with and without a
+connection. Not yet tried on a phone, nor in a real app.
+
+**Still short:** the tours do not play by themselves; a tour cannot be shared as a link.
+
+### Step 2: A quiz, How sure are we?, and mending (on the website since 2026-12-24)
+
+**What it brings.**
+
+- **How well do you know Pompeii?,** a quiz among the app's own: 23 questions, ten at a time. After each answer comes the reason, and See it in 3D opens the
+  town at the very place; closing it goes back to the quiz. It is in the town's list of tours too. What is debated is asked about as such: where the harbour
+  was, the month of the eruption.
+- **How sure are we?:** tap one of the four colours to see it alone, the rest in grey, with what it means. Every building's card says how sure we are of the
+  part that was tapped, and what the drawing of such a building rests on.
+- **The Herculaneum Gate** with its three passages and the open court between its vaults, 14 by 18 m, and as it stands today, the middle arch fallen. One can
+  walk through all three. **The water tower** by the Vesuvius Gate with its brick front, three blind arches and three pipes. The tour now stops before it.
+- **No more standing still** the first time today's ruins or Compare are shown.
+- **Jugs, bundles and people** (Diego's phone, 2026-12-24): a jug sits on the shoulder with the hand on it, and stands on the fountain's rim, not beside it;
+  a toga is folded cloth over both arms; two people going the same way walk side by side, not in one place.
+- **The translations** read through once more in all four: about 200 corrections, most of them European Portuguese in the farms' and villas' texts.
+
+**What it rests on.** The gate: Overbeck and Mau 1884 (14 m wide; 4.40 m for the road, 1.35 for each side; the court; the white stucco over a black foot),
+Breton and Dyer (its depth, the side vaults' heights), Mau's plan. The water tower: the plan of 1903 (Notizie degli Scavi), Olsson (the chamber, the pipes),
+OpenStreetMap's outline. **Imagined or estimated:** the gate above its side arches; the tower's height (5 m, from photographs) and its flat roof. The tower
+stands a step or two west of its true place, and is half a metre narrower: the model's street is wider there than the real one.
+
+**How it is made.**
+
+- `ahead.ts`: every surface is drawn by a program of its own, and today's ruins and Compare needed some 40 and 80 of them made at once. They are now made beside
+  the drawing, a few at a time, in the first half minute after the town is there (a sixth of the time at most). A thing whose program isn't ready yet is left
+  out of the picture for a few frames, and never holds it up.
+- `gate.mjs`: the two buildings. The imagined houses that stood where they do give way; two are drawn anew, smaller, after all the others and by a chance of their
+  own, so that no other house, shop or door changed.
+- `quiz.ts`, `sure.ts`: the questions; the four colours and the evidence, in words. A new surface, brick (`colours.ts`).
+- `pompeii-tours.mjs` also walks through the gate's three passages, then and today, and tries the quiz and the evidence.
+
+**Measured** (headless Edge on a desktop with an RTX 4070 SUPER): the first showing of today's ruins from 3.6 s of standing still to none on WebGPU and 0.1 s on
+WebGL 2; Compare from 3 to 5 s to 0.06. While that is being made ready a frame from the air takes 12.9 ms in place of 10.4. The usual views are as fast as before
+(air 10.4 ms, crossroads 10.9, forum 8.4, harbour 5.1, tombs 5.8, Mysteries 4.8). At the crossroads, people overlapped for 1.0 s in half a minute, 2.4 before.
+Not yet tried on a phone.
+
+**The town's files** had to be built again, with the light of all five dates: 67 MB of changed files in the repository's history, more than the 30 MB of
+earlier builds, which had one date.
+
+**Not done:** downloading the city ahead for offline use. The apps carry all of it but four dates' light.
+
+## Phase 6: Ostia (step 1, the ground plan, is built)
+
+**Decided** (2026-12-24): the second city is Ostia, Rome's port. Most of what was made for Pompeii carries over, and it brings
+what Pompeii hasn't got: brick apartment blocks of several storeys, big warehouses, a river front. Herculaneum would have
+been easier but adds little; Athens, Tenochtitlan (1519) and Machu Picchu need a new style of building, and stay candidates for later.
+
+### What there is to build from (checked 2026-12-24)
+
+| What | Source | Licence | What it is good for |
+|---|---|---|---|
+| The plan of the ruins | OpenStreetMap | ODbL, as Pompeii's | The base: some 1,100 outlines of buildings and pieces of wall on the site, 8.4 km more of walls drawn as lines, some fifty named streets, about 100 buildings with their address (regio, insula, door), the river, the town walls in part. 6.8 MB to fetch |
+| The shore, the river, the harbour basin, Portus and its canals in the 1st and 2nd century | [Salomon and others 2016](https://doi.org/10.1371/journal.pone.0162587), figure 2 | CC BY 4.0 | Traced as Pompeii's shore was: the figure has degrees on its edges and a scale |
+| The lie of the land | The Italian environment ministry's laser survey ([how it is given out](https://gn.mase.gov.it/portale/distribuzione-dati-pst)) | CC BY 4.0 | How high the ground and the walls stand today. Whether it covers Ostia, at what grain and how big it is isn't checked. Next best: the region's 5 m model and TINITALY's 10 m, both CC BY 4.0 |
+| The blocks OpenStreetMap leaves blank | The state's plan of the excavations, 1:500, in *Scavi di Ostia I* (1953) | Probably free: see below | Where walls and rooms are, building by building |
+| What each building was, and when it was built | [ostia-antica.org](https://www.ostia-antica.org/), and the excavators' reports it lists | No open licence; commercial copying is forbidden | Facts to look up and cite, told in our own words; no plans or pictures from it |
+
+**How well the ruins are mapped.** About half of the dug-out ground lies within 6 m of something OpenStreetMap maps; at Pompeii it is
+about three quarters. The quarter outside the Porta Marina, the west and the ground round the theatre are drawn wall by wall. The blocks
+north of the forum are mostly blank, the House of Diana among them; the forum's buildings, the Forum Baths and many of the
+large houses are outlines without rooms.
+
+**The plan of 1953.** Italian law (633/1941, articles 11 and 29) protects what the state publishes under its own name and at its own cost for
+twenty years, which for this book would have ended in 1973; Wikimedia Commons treats such works as public domain in the United States
+too. What isn't checked: that the book's title page says it was published that way. Tracing only where the walls stand, with the
+source named, is the careful use of it. This is a reading of the texts, not legal advice.
+
+**Not read:** the archaeological park's own site didn't answer, so what it allows is unknown. **Not free:** the later papers on the
+coast (Salomon and others 2018 and 2020), the Isola Sacra survey (free to read; no licence found), Heinzelmann's survey of what is still
+buried (*Forma Urbis Ostiae*, 2021), Packer's book on the apartment blocks (1971). They can be cited for facts, not traced.
+
+### What was decided
+
+Diego agreed to all of this on 2026-12-24.
+
+1. **The year: about AD 200, in summer,** when ships could sail. By then the forum's Capitolium (about 120), the Garden Houses (from
+   about 125), the Baths of Neptune, the firemen's barracks (132 to 137), the Epagathiana warehouse (about 145 to 150), the House of Diana
+   (about 150) and the Forum Baths (about 160) stood, the theatre had just been enlarged (dedicated in 196), and most of the mosaics of the
+   Square of the Corporations were new. The round temple by the forum came a generation later: step 1 still draws its walls, as it does all that stand today; from step 2 on it is left out of AD 200. Unlike Pompeii's,
+   no single day is known here: the cards must say that the year is a choice.
+2. **How far:** the town inside its walls, the quarter outside the Porta Marina down to the beach, the river front and the necropolis road's
+   beginning. Portus, 3 km north, only as a far shape.
+3. **Heights:** the upper floors are gone. The Garden Houses are estimated at four storeys, about 17.7 m, from their walls' thickness;
+   others by the same rule, and marked as reconstructed.
+4. **The apps:** Pompeii's files are 71 MB, of which the phone apps carry some 37. A second city shouldn't be carried by every phone: the apps would fetch Ostia the
+   first time somebody opens it. The privacy page has to say so first.
+
+**The steps:** the ground plan, the river and the shore, seen from above, then and today; the town in blocks with its storeys and landmarks;
+the streets, shops and rooms; the light, people, ships and sound; cards, a tour and questions.
+
+**What carries over:** reading the map, the geometry, the meshes, the fronts, the light, the walking map, the scanned surfaces, the people, the animals
+and the viewer. **What doesn't:** `build-city.mjs`, whose rules are for Pompeii's low houses round a court; the texts; and the
+places in the viewer that say AD 79, October or Vesuvius.
+
+**Answered** (2026-12-24):
+
+1. **The year:** about AD 200, in summer (the Sun is that of 5 July 200). The cards say "about AD 200".
+2. **The blank blocks:** walls from the plan of 1953 only if its title page shows that the state published it at its own cost. That
+   couldn't be confirmed, so nothing is traced from it. In step 1 these blocks are bare ground whose card says "Not mapped"; step 2
+   fills them with houses made by rule, marked as imagined.
+3. **The phone apps** read Ostia from the website the first time it is opened, and keep it. The privacy page says so in all five languages.
+
+### Step 1: the ground plan, the river and the coast (built 2026-12-24)
+
+**What one sees.** Ostia opens from the card "Ostia" in Cities of the past ("See its ground plan in 3D") and from the search. From the air:
+the streets by name, the walls OpenStreetMap maps (cut off at 2.2 m in AD 200, broken off as ruins today), the Capitolium at its full height,
+the town wall, the Tiber with its old bend, the beach close to the last houses, the salt lagoon with its pans, the first harbour in the
+river bank, and Portus with the harbours of Claudius and Trajan 3 km off. Today: the river's new bed, the sea farther out, fields, suburbs and the
+houses near by. The Sun's hour, Today, Compare, Go to (16 places), How sure are we? and the cards (107 places, in five languages) work as in
+Pompeii. There is no walking about, no people, no sound and no choice of date yet, and the viewer leaves those buttons out.
+
+**From where.** The plan is OpenStreetMap's (`extract.mjs`, 16.9 MB downloaded in all, 0.9 MB kept in `osm-ostia.json`). AD 200's coast, river and
+harbours are traced from figure 2 of Salomon and others 2016 (`src/city3d/site-ostia.ts`), which agrees with today's six-sided lake at Trajan's
+harbour to about 10 m and with the town walls to about 30 m. The study dates no coastline to AD 200: its coast is an estimate, and the
+cards say so. About 27 of the 83 ha inside the town's outline count as dug out, by nearness to something mapped.
+
+**How it is made.** `build-plan.mjs` writes `city.json` and `city-<mark>.bin` (1.8 MB; 141,000 triangles), `land.mjs` paints the country for both times
+(1.1 MB). The land and water of Pompeii and Ostia are now two entries of `landscapes.ts`, drawn by the same `scenery.ts`; Pompeii looks the
+same as before. The list of files carries a `format` number: an app too old for a newer Ostia says that it needs an update.
+
+**Checks.** `npm run test:ostia` (part of `npm run check:data`), the apps' test, and a check in the browser test.
+
+**For the later steps,** from checking the cards against [ostia-antica.org](https://www.ostia-antica.org/) and the study: the Porta Marina no longer
+stood in AD 200 (pulled down in the 1st century; an arch stood just south of it); the Bakery of Silvanus was only being made into a bakery about then;
+the Schola del Traiano is usually put at about 150, but some now think it later than 200; the Capitolium's three gods and the guild of the
+Schola are likely, not proven; the wall and warehouses across the river have no exact dates; the porch of the firemen's shrine may be later.
+Some of this was only seen in search summaries, so look again before building on it.
+
+**Not in step 1:** storeys, roofs, rooms and trees; the lighthouse at Portus (only told in a card); the ground's real heights (the whole plain is
+drawn nearly flat; the laser survey isn't downloaded).
 
 ## Data and permission
 
@@ -1296,13 +1446,13 @@ same all year; those at work can't be followed.
 | 5 | Phase 3 in one release or two? | 3 |
 | 6 | A date slider for the farming year, and the default day: answered, 15 October by default, the slider as the phase's last step | 4 |
 | 7 | How far outside the walls to build, and the data for the ancient landscape: answered, about a kilometre, traced from Aiello and others 2024 | 4 |
-| 8 | Show the eruption or not (Diego's call; restrained, never the victims) | 5 |
-| 9 | Is the fade between AD 79 and today still wanted? | 5 |
-| 10 | Which second city, and the data for it | 6 |
+| 8 | Show the eruption or not: answered, only in words, as the last stop of a tour, with no scene of it and no victims (Phase 5, step 1) | 5 |
+| 9 | Is the fade between AD 79 and today still wanted? Answered: no, Compare does that job | 5 |
+| 10 | Which second city, and the data for it. Answered: Ostia, about AD 200; blank blocks by rule; the phone apps download it on first opening (Phase 6) | 6 |
 | 11 | Were the permission letters sent, and was there a reply? | Data |
 | 12 | Use the CyArk scan to check heights? | Data |
 | 13 | Ship the facade detail and street life before Look 1: answered, yes, as v0.87.0 in today's renderer | Before Look 1 |
-| 14 | Should the apps carry only the light tier? Answered: no, a fast phone takes the full tier (question 21). Phones never load the 1024 px pictures, so the apps carry 8.3 MB they don't use, of about 215 MB; leaving them out is a possible saving | Look 2 |
+| 14 | Should the apps carry only the light tier? Answered: no, a fast phone takes the full tier (question 21). Phones never load the 1024 px pictures, so the apps carry 8.3 MB they don't use; leaving them out is a possible saving (Phase 5's `lean.mjs` could do it) | Look 2 |
 | 15 | May desktops stream about 40 MB more after the first view, beyond the 30 MB limit? Answered: not needed, they stream 8.3 MB | Look 2 |
 | 16 | How sure are we? in a photoreal town: is the colour view enough, or should imagined parts be marked in the normal view too? | Look 1 |
 | 17 | Download Khronos's KTX-Software (Apache 2.0) to compress the textures? Answered: no, ordinary JPEG pictures do (see Look 2) | Look 2 |
@@ -1330,6 +1480,11 @@ same all year; those at work can't be followed.
 | `scripts/data/city3d/hours.mjs`, `src/city3d/shops.ts`, `night.ts` | When each shop opens and closes; the shops' boards; the stars, the Moon and the lamps |
 | `src/city3d/beast-day.ts`, `animals.ts` | The animals and carts: their trips and their day; those near you, on their way |
 | `src/city3d/lives.ts`, `life-texts.ts`, `follow.ts` | The four people to follow: their stops, their stories, the camera and the panel |
+| `src/city3d/tour-stops.ts`, `tour-texts.ts`, `tour.ts` | The guided tours: their stops, what is told there, the panel (Phase 5) |
+| `src/city3d/quiz.ts`, `sure.ts` | The quiz's questions; How sure are we? in words (Phase 5) |
+| `src/city3d/ahead.ts` | Today's ruins and Compare made ready while AD 79 is looked at (Phase 5) |
+| `scripts/data/city3d/pompeii/gate.mjs` | The Herculaneum Gate and the water tower (Phase 5) |
+| `scripts/app/lean.mjs`, `src/native/sitefile.ts` | What the phone apps leave out and read from the website when it is asked for |
 | `src/city3d/roles.ts`, `folk-cards.ts` | Who is enslaved, freed or free; what a tap on somebody tells |
 | `src/city3d/hear.ts`, `sound.ts`, `sounds.ts` | What can be heard from where one stands, how it is played, the recordings |
 | `src/city3d/beasts.ts`, `beast-look.ts`, `beast-gait.ts`, `beast-cards.ts` | How they are drawn, how they move, what a tap on one tells |
