@@ -11158,6 +11158,19 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   });
   check(villas.corners && villas.end === 0 && villas.at.regina.split(',')[1] === '-8' && villas.at.misteri.split(',')[1] === '0' && villas.cards.join('|') === 'The room of the Mysteries|The road of tombs|Tomb of Naevoleia Tyche' && villas.both,
     `a way on foot to the painted room, and the villas' places and cards (${JSON.stringify(villas)})`);
+  // Through a side passage of the Herculaneum Gate from just outside it, and back out: not round by the middle arch.
+  const side = await F(() => {
+    const v = window.atlas.city3d.view, d = [0.404, 0.915], n = [0.915, -0.404], P = (t) => [-589.4 + d[0] * 4.575 + n[0] * t, -(207.5 + d[1] * 4.575 + n[1] * t)], off = [];
+    for (const [from, to] of [[-1, 9], [-4, 22], [22, -4]]) {
+      v.stand(P(from), 0); v.walkTo(...P(to));
+      let most = 0;
+      for (let k = 0; k < 2000 && (v.walk.way.length || v.walk.goal || v.walk.after); k++) { v.stepWalk(0.05); most = Math.max(most, Math.abs((v.walk.pos.x + 589.4) * d[0] + (-v.walk.pos.z - 207.5) * d[1] - 4.575)); }
+      off.push(+most.toFixed(1), +Math.hypot(v.walk.pos.x - P(to)[0], v.walk.pos.z - P(to)[1]).toFixed(1));
+    }
+    v.stand([3, 6], 0);
+    return off;
+  });
+  check(side.every((m) => m < 1.5), `in and out by a side passage of the Herculaneum Gate (metres off the line, and off the goal: ${side})`);
   // The farming year (Phase 4, step 4): another date has its own daylight and its own crops, and the town's hours follow the Sun; outside
   // the walls people are at work, with their tools, and a tap tells what they do. Then October again.
   const year = await F(async () => {
@@ -11211,6 +11224,42 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(!closed.open && !closed.el && !closed.cls, `back closes the 3D view (${JSON.stringify(closed)})`);
   const hits = await F(() => window.atlas.shell.search.extra.flatMap((f) => f('pompeii 3d', (s) => (/Pompeii in 3D/i.test(s) ? 80 : 0))).map((h) => h.label));
   check(hits.includes('Pompeii in 3D'), `the search finds it: ${hits.join(', ')}`);
+  check(errors.length === 0, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await page.context().close();
+}
+
+// 92b. Ostia in 3D (Phase 6, step 1), on a phone: Ostia's card has "See its ground plan in 3D". About AD 200 the Tiber's old bend and the
+// sea lie where today there are fields; a tap on the Capitolium gives its card, bare ground says it isn't mapped. There is nobody
+// to follow and nowhere to walk yet, so those buttons aren't there. Compare shows both times; back closes it; the search finds it.
+{
+  const { page, errors } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=12.288,41.754,8&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  await F(() => window.atlas.app.activate('ancient-cities'));
+  await page.waitForFunction(() => window.atlas.app.instance('ancient-cities')?.ready, null, { timeout: 20000 }).catch(() => {});
+  await F(() => { const l = window.atlas.app.instance('ancient-cities'); const h = l.def.search((s) => (/^ostia$/i.test(s) ? 10 : 0)).find((x) => /Ostia/.test(x.label)); window.atlas.shell.search.onLayerHit?.(l.def, l, h); });
+  await page.waitForSelector('.country-card:not([hidden])', { timeout: 8000 }).catch(() => {});
+  await page.waitForTimeout(500);
+  const btn = await F(() => { const b = [...document.querySelectorAll('.country-card:not([hidden]) a, .country-card:not([hidden]) button')].find((x) => /in 3D/.test(x.textContent)); b?.click(); return b?.textContent.trim() ?? ''; });
+  await page.waitForFunction(() => { const i = window.atlas.city3d.info; return i && i.state !== 'loading' && i.frames > 3; }, null, { timeout: 60000 }).catch(() => {});
+  await page.waitForTimeout(1200);
+  const o = await F(async () => {
+    const v = window.atlas.city3d.view, i = v.info, text = () => document.querySelector('.c3d-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '', card = (at, t, mat) => { v.showCard(at, t, mat); const s = text(); v.hideCard(); return s; };
+    const wet = (t, x, y) => v.land[t].at(x, -y) < v.land[t].sea;
+    const out = { state: i.state, error: i.error, title: document.querySelector('.c3d-title strong')?.textContent, meshes: i.meshes, triangles: i.triangles, people: i.people, buttons: [...document.querySelectorAll('.c3d .seg-btn')].filter((b) => b.offsetParent).map((b) => b.textContent).join(), spots: document.querySelectorAll('.c3d-goto option').length,
+      capitolium: card([-25.5, 43.1], 'then', 'brick'), bare: card([350, -120], 'then', 'meadow'), river: card([-700, 1200], 'then', 'water'), lagoon: [wet('then', 2000, 1200), wet('now', 2000, 1200)] };
+    v.setEpoch('compare');
+    await new Promise((r) => setTimeout(r, 800));
+    out.compare = i.epoch;
+    return out;
+  });
+  check(/See its ground plan in 3D \(preview\)/.test(btn) && o.state === 'ready' && /Ostia, about AD 200/.test(o.title) && o.meshes > 200 && o.triangles > 100000 && o.people === 0 && o.buttons === 'About AD 200,Today,Compare' && o.spots > 10 && o.compare === 'compare',
+    `Ostia's ground plan opens from its card ("${btn}"): ${o.title}, ${o.meshes} meshes, ${Math.round(o.triangles)} triangles; ${o.buttons} ${o.error}`);
+  check(/^Capitolium Temple/.test(o.capitolium) && /^Not mapped/.test(o.bare) && /^The Tiber/.test(o.river) && o.lagoon.join() === 'true,false',
+    `its cards: "${o.capitolium.slice(0, 60)}…", "${o.bare.slice(0, 50)}…", "${o.river.slice(0, 40)}…"; the lagoon was water and is land (${o.lagoon.join()})`);
+  await F(() => window.atlas.shell.back());
+  await page.waitForTimeout(500);
+  const shut = await F(() => !window.atlas.city3d.isOpen && !document.querySelector('.c3d')), hits = await F(() => window.atlas.shell.search.extra.flatMap((f) => f('ostia 3d', (s) => (/Ostia in 3D/i.test(s) ? 80 : 0))).map((h) => h.label));
+  check(shut && hits.includes('Ostia in 3D'), `back closes it, and the search finds it: ${hits.join(', ')}`);
   check(errors.length === 0, `no console errors (${errors.slice(0, 3).join(' | ')})`);
   await page.context().close();
 }

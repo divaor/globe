@@ -26,6 +26,8 @@ import { loadFrieze } from './frieze';
 import { cardOf, type Crop } from './fields';
 import type { Port } from './work';
 import { DATES, USUAL, dayHour, townHour, type DateId } from './seasons';
+import { cityFile } from './files';
+import { landscapeOf } from './landscapes';
 import { fieldsMap, scenery, type Land } from './scenery';
 import { Clouds } from './clouds';
 import { TownLight, VertexLight, type Time } from './townlight';
@@ -51,7 +53,7 @@ import type { City3DDef } from './cities';
 type Lang5 = 'en' | 'es' | 'pt' | 'fr' | 'de';
 export type T5 = Record<Lang5, string>;
 export type XY = [number, number];
-export interface Place { id: string; kind: string; name: T5; own?: string; addr?: string; q?: string; text?: T5; today?: T5; /** How we know (Phase 4). */ note?: T5; at: XY; poly?: XY[][] }
+export interface Place { id: string; kind: string; name: T5; own?: string; addr?: string; q?: string; text?: T5; today?: T5; /** How we know (Phase 4). */ note?: T5; at: XY; poly?: XY[][]; /** there in one time only */ epoch?: 'then' | 'now' }
 /** A shop: where one stands before it, which way is in, how wide it opens; how high, how far in its boards stood, and when
  * it opens and closes (Phase 3, step 2). */
 export interface Shop { at: XY; face: number; kind: string; w: number; h?: number; in?: number; hours?: [number, number] }
@@ -73,7 +75,7 @@ export interface Town {
   streets: { name: string; cls: string; /** half the carriageway */ c?: number; lines: XY[][] }[];
   /** Every street's line and the middle of its pavements, for the people (v0.84.0). */
   walks: { w: number; line: XY[] }[];
-  places: Place[]; kinds: Record<string, { name: T5; text: T5; today: T5 }>;
+  places: Place[]; kinds: Record<string, { name: T5; text: T5; today: T5; note?: T5 }>;
   /** Names on the map: what, where, how high, from how far. */
   labels: { text: T5; at: XY; h: number; far: number; /** only then (what stood outside the walls), or only now */ epoch?: 'then' | 'now' }[];
   /** Places to fly to: the landmarks. */
@@ -82,6 +84,9 @@ export interface Town {
   dug: XY[][];
   /** What the cards of the open fields say of how sure they are (Phase 4, step 2). */
   fieldNote?: T5;
+  /** Of a ground plan (Phase 6): what the cards without a note of their own say of how we know, the town wall's line, and where
+   * the sky's light on the meshes' vertices starts in their file. */
+  note?: T5; walls?: XY[][]; light?: number; /** which app can draw it (FORMAT) */ format?: number;
   shops?: Shop[]; mills?: Mill[]; stones?: Door[]; doors?: Door[];
   meshes: MeshIdx[]; bin: string;
   /** The insides of the houses to walk into (v0.85.0): a file of their own, loaded once the town is on the screen. */
@@ -120,6 +125,13 @@ export const t5 = (t: T5 | undefined) => {
   // (French keeps its semicolons, question marks and quotes on the line of the word they follow.)
   return l === 'fr' ? s.replace(/ ([;:?!»])/g, '\u00a0$1').replace(/« /g, '«\u00a0') : s;
 };
+/** The newest kind of file this version of the app can draw (`format` in scripts/data/city3d/ostia/build-plan.mjs): the phone apps
+ * read a growing city from the website, which may be ahead of them. */
+const FORMAT = 1, NEWER = 'newer';
+/** The detailed part of a city that has none. */
+const NO_PLAN: Plan = { origin: [0, 0], angle: 0, half: 0, floor: 0, streets: [], crossings: [], places: [], kinds: {}, shops: [], gardens: [], blocks: [], meshes: [], bin: '' };
+/** "about AD 200" at the start of a line. */
+const first = (s: string) => s[0].toUpperCase() + s.slice(1);
 const EYE = 1.6;
 /** When the ruins close to visitors on a date. */
 export const closesAt = (date: DateId) => (date === 'october' || date === 'january' ? 17 : 19);
@@ -188,7 +200,9 @@ function segDist(p: XY, a: XY, b: XY) {
 export async function loadBin(url: string): Promise<ArrayBuffer> {
   const r = await fetch(url);
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
-  const raw = await r.arrayBuffer();
+  return unzip(await r.arrayBuffer());
+}
+async function unzip(raw: ArrayBuffer): Promise<ArrayBuffer> {
   const u8 = new Uint8Array(raw, 0, 2);
   if (u8[0] !== 0x1f || u8[1] !== 0x8b) return raw;
   if (typeof DecompressionStream === 'undefined') throw new Error('no DecompressionStream');
@@ -337,17 +351,18 @@ export class City3DView {
     });
     this.sureSays = h('div', { class: 'muted small c3d-key-says' });
     this.legendEl = h('div', { class: 'c3d-legend', hidden: true }, ...this.sureKeys, this.sureSays);
-    const thenLabel = h('span', { class: 'c3d-side c3d-side-l' }, def.then());
+    const thenLabel = h('span', { class: 'c3d-side c3d-side-l' }, first(def.then()));
     const nowLabel = h('span', { class: 'c3d-side c3d-side-r' }, L('Today', 'Hoy'));
-    this.splitEl = h('div', { class: 'c3d-split', hidden: true, role: 'slider', 'aria-label': L('Move the line between AD 79 and today', 'Mueve la línea entre el 79 d. C. y hoy'), tabindex: '0' },
+    this.splitEl = h('div', { class: 'c3d-split', hidden: true, role: 'slider', 'aria-label': L('Move the line between the two times', 'Mueve la línea entre las dos épocas'), tabindex: '0' },
       h('div', { class: 'c3d-split-line' }), h('div', { class: 'c3d-split-knob' }, '⇆'), thenLabel, nowLabel);
     const close = h('button', { type: 'button', class: 'icon-btn c3d-close', 'aria-label': L('Close the 3D view', 'Cerrar la vista 3D') }, icon(X, 20));
     close.addEventListener('click', () => this.close());
-    this.soundEl = h('button', { type: 'button', class: 'icon-btn c3d-sound', hidden: !hasSound() }) as HTMLButtonElement;
+    this.soundEl = h('button', { type: 'button', class: 'icon-btn c3d-sound', hidden: !!def.bare || !hasSound() }) as HTMLButtonElement;
     this.soundEl.addEventListener('click', () => this.sound.toggle());
     this.showSound();
-    const epochSeg = this.epochSeg = segmented<Epoch>('then', [{ value: 'then', label: def.then() }, { value: 'now', label: L('Today', 'Hoy') }, { value: 'compare', label: L('Compare', 'Comparar') }], (v) => this.setEpoch(v));
+    const epochSeg = this.epochSeg = segmented<Epoch>('then', [{ value: 'then', label: first(def.then()) }, { value: 'now', label: L('Today', 'Hoy') }, { value: 'compare', label: L('Compare', 'Comparar') }], (v) => this.setEpoch(v));
     const viewSeg = this.viewSeg = segmented<View>('fly', [{ value: 'fly', label: L('Fly', 'Volar') }, { value: 'walk', label: L('Walk', 'Caminar') }], (v) => this.setView(v));
+    viewSeg.hidden = !!def.bare;
     // The whole town's landmarks, to fly to (v0.83.0); filled once the town has loaded.
     this.gotoEl = h('select', { class: 'c3d-goto', hidden: true, 'aria-label': L('Go to a place', 'Ir a un lugar') }) as HTMLSelectElement;
     this.gotoEl.addEventListener('change', () => {
@@ -433,14 +448,16 @@ export class City3DView {
     this.cleanup.push(() => { this.plants?.dispose(); });
 
     let plan: Plan, buf: ArrayBuffer, town: Town | null, tbuf: ArrayBuffer | null, townLight: TownLight, outside: Outside[];
-    const noTown = (e: unknown) => this.fail(L('The town could not be loaded; check the connection and try again.', 'No se pudo cargar la ciudad; revisa la conexión y vuelve a intentarlo.'), String(e));
+    const noTown = (e: unknown) => (e as Error)?.message === NEWER ? this.fail(L('This city needs a newer version of the app: update it, or open the website.', 'Esta ciudad necesita una versión más nueva de la app: actualízala o abre el sitio web.')) : this.fail(L('The town could not be loaded; check the connection and try again.', 'No se pudo cargar la ciudad; revisa la conexión y vuelve a intentarlo.'), String(e));
     try {
-      const get = <T>(f: string) => fetch(dataUrl(`${f}.json`)).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json() as Promise<T>; });
+      const get = async <T>(f: string) => JSON.parse(await (await cityFile(`${f}.json`)).text()) as T, bin = async (f: string) => unzip(await (await cityFile(f)).arrayBuffer());
+      const list = this.def.town ? get<Town>(this.def.town) : Promise.resolve(null);
       [plan, buf, town, tbuf, townLight, outside] = await Promise.all([
-        get<Plan>(this.def.file), loadBin(dataUrl(`${this.def.file}.bin`)),
-        this.def.town ? get<Town>(this.def.town) : Promise.resolve(null),
-        this.def.town ? loadBin(dataUrl(`${this.def.town}.bin`)) : Promise.resolve(null),
-        TownLight.load(this.folder, renderer, loadBin, this.info.hour),
+        this.def.bare ? NO_PLAN : get<Plan>(this.def.file), this.def.bare ? new ArrayBuffer(0) : bin(`${this.def.file}.bin`),
+        list,
+        // (A city that is still growing has its meshes under a new name each time: its list says which.)
+        this.def.bare ? list.then((t) => { if ((t!.format ?? 0) > FORMAT) throw new Error(NEWER); return bin(this.folder + t!.bin); }) : this.def.town ? bin(`${this.def.town}.bin`) : Promise.resolve(null),
+        this.def.bare ? TownLight.none(this.folder, renderer) : TownLight.load(this.folder, renderer, loadBin, this.info.hour),
         // (Without them the town ends at its walls.)
         Promise.all((this.def.outside ?? []).map((f) => get<Outside>(f).catch(() => null))).then((l) => l.filter((o) => o !== null)),
         // The scanned surfaces, small ones first; without them the town is drawn plain.
@@ -465,7 +482,7 @@ export class City3DView {
     const mats = this.mats;
     try {
       this.addMeshes(plan.meshes, buf, mats, false, townLight.verts);
-      if (town && tbuf) this.addMeshes(town.meshes, tbuf, mats, true, townLight.verts);
+      if (town && tbuf) this.addMeshes(town.meshes, tbuf, mats, true, town.light ? new VertexLight(new Uint8Array(tbuf, town.light)) : townLight.verts, !!town.light);
     } catch (e) {
       return noTown(e); // a file cut short, or not the one its list describes
     }
@@ -489,7 +506,7 @@ export class City3DView {
     this.scene.add(this.sunLight, this.sunLight.target);
     if (this.tier === 'full') this.shade = new Shade(renderer, this.scene, this.camera, this.sunLight, light);
     this.clouds = new Clouds(renderer, light, small || this.tier === 'light');
-    const land = scenery(plan, town?.ring, light, this.clouds, this.scans);
+    const land = scenery(landscapeOf(this.def.id), plan, town?.ring, light, this.clouds, this.scans);
     this.sky = land.sky;
     this.land = land.land;
     this.waves = land.waves;
@@ -522,15 +539,19 @@ export class City3DView {
     controls.screenSpacePanning = false;
     controls.maxPolarAngle = THREE.MathUtils.degToRad(84);
     controls.minDistance = 6;
-    controls.maxDistance = town ? 2600 : 420;
+    controls.maxDistance = this.def.farthest ?? (town ? 2600 : 420);
     controls.zoomToCursor = true;
     // The target stays over the town: the crossroads, the whole town inside its walls, or the country a kilometre round it.
-    this.reach = town ? (outside.length ? OUT : town.bounds) : [-plan.half - 20, -plan.half - 20, plan.half + 20, plan.half + 20];
+    this.reach = this.def.reach ?? (town ? (outside.length ? OUT : town.bounds) : [-plan.half - 20, -plan.half - 20, plan.half + 20, plan.half + 20]);
     controls.addEventListener('change', () => this.within(controls.target));
     this.controls = controls;
-    if (town) {
-      // The whole town from the south-east, Vesuvius beyond it; nearer on a phone held upright, where less of it fits.
-      const k = this.el.clientWidth < this.el.clientHeight ? 0.72 : 1;
+    // Nearer on a phone held upright, where less of it fits.
+    const k = this.el.clientWidth < this.el.clientHeight ? 0.72 : 1, { start } = this.def;
+    if (start) {
+      controls.target.set(start.at[0], 0, -start.at[1]);
+      this.camera.position.set(start.off[0], start.off[1], start.off[2]).multiplyScalar(k).add(controls.target);
+    } else if (town) {
+      // The whole town from the south-east, Vesuvius beyond it.
       controls.target.set(40, 0, -140);
       this.camera.position.set(40 + 660 * k, 250 * k, -140 + 760 * k);
     } else {
@@ -549,6 +570,7 @@ export class City3DView {
     this.info.state = 'ready';
     this.status.textContent = '';
     this.night = new Night(light, this.clouds, this.sun, townLight, this.scene, THEN);
+    if (this.def.bare) { this.loop(); void this.fields(); await Promise.all(this.maps); this.readyAhead(); return; }
     this.shutters = new Shutters([...plan.shops, ...(town?.shops ?? [])], plan.floor, this.scans, townLight, THEN);
     this.scene.add(this.shutters.mesh);
     const people = await import('./people').catch(() => null);
@@ -598,10 +620,15 @@ export class City3DView {
     }
   }
 
-  /** The fields and everything that grows, after the town is on the screen. */
-  private async plant() {
+  /** The maps of the fields, after the town is on the screen. */
+  private maps: Promise<void>[] = [];
+  private fields() {
     const land = this.land!;
-    for (const time of ['then', 'now'] as const) void fieldsMap(dataUrl(`${this.folder}land-${time}.jpg`)).then((t) => { if (this.closed) t.dispose(); else land[time].fields(t); }).catch(() => { /* the plain's own colours */ });
+    this.maps = (['then', 'now'] as const).map((time) => fieldsMap(cityFile(`${this.folder}land-${time}.jpg`)).then((t) => { if (this.closed) t.dispose(); else land[time].fields(t); }).catch(() => { /* the plain's own colours */ }));
+  }
+  /** Those, and everything that grows. */
+  private async plant() {
+    this.fields();
     await this.grow();
   }
 
@@ -753,7 +780,7 @@ export class City3DView {
         mesh.castShadow = !GROUND_MATS.has(m.mat) && m.mat !== 'water' && m.mat !== 'plinth';
         mesh.receiveShadow = true;
         mesh.userData.mat = m.mat;
-        mesh.userData.shades = outside && mesh.castShadow;
+        mesh.userData.shades = outside && mesh.castShadow && !this.def.bare;
         if (SEEN_TO[m.mat] || outside) mesh.userData.ball = geo.boundingSphere!.clone().applyMatrix4(mesh.matrix);
         mesh.userData.town = inTown; mesh.userData.outside = outside;
         fastRays(mesh);
@@ -813,7 +840,7 @@ export class City3DView {
       : this.info.hour < this.sun.rise ? L('{0} · before sunrise', '{0} · antes de la salida del sol', clock) : L('{0} · after sunset', '{0} · después de la puesta del sol', clock);
     this.sunIconEl.textContent = rh ? '☀️' : this.info.hour > this.sun.rise - 1 && this.info.hour < this.sun.set + 1 ? '🌅' : '🌙';
     this.doingEl.textContent = this.doing();
-    this.clockEl.title = L('{0}, {1}', '{0}, {1}', this.dateName(this.info.date), this.def.then());
+    if (!this.def.bare) this.clockEl.title = L('{0}, {1}', '{0}, {1}', this.dateName(this.info.date), this.def.then());
   }
   /** Whether the line below the clock tells of the fields: where one walks outside the walls, or looks from not too high up, and
    * for a minute or two after the date is changed. */
@@ -834,6 +861,7 @@ export class City3DView {
 
   /** What the town is doing at this hour, in a few words (day.ts has the reasons). */
   private doing() {
+    if (this.def.bare) return '';
     const h = this.info.hour, { rise, set } = this.sun, R = (roman: number) => rise + ((set - rise) * roman) / 12;
     // Today the ruins are a site to visit: 9 to 17 from 15 October to 15 March, 9 to 19 the rest of the year.
     if (this.info.epoch === 'now' && closesAt(this.info.date) === 19) return h >= 9 && h < 19 ? L('The site is open to visitors, from 9:00 to 19:00', 'El sitio está abierto a las visitas, de 9:00 a 19:00') : L('The site is closed: nobody about', 'El sitio está cerrado: no hay nadie');
@@ -1043,7 +1071,7 @@ export class City3DView {
     this.halt();
     if (this.posed) this.unpose();
     if (v === 'fly') this.unfollow();
-    if (v === this.info.view) return;
+    if (v === this.info.view || this.def.bare) return;
     this.info.view = v;
     this.hideCard();
     const c = this.controls!;
@@ -1201,7 +1229,9 @@ export class City3DView {
     w.after = null;
     if (this.walkMap && this.reach === OUT && (this.outside(...from) || this.outside(x, z))) {
       w.goal = null;
-      if (!this.walkOutside(from, [x, z])) { w.way = []; w.look = null; w.turn = true; w.goal = new THREE.Vector3(x, 0, z); }
+      const through = this.through(from, [x, z]);
+      if (through) this.follow(through, 16);
+      else if (!this.walkOutside(from, [x, z])) { w.way = []; w.look = null; w.turn = true; w.goal = new THREE.Vector3(x, 0, z); }
       return;
     }
     const to = this.walkMap?.near(this.time, [x, z], 2, this.walkMap.near(this.time, from, 1.2));
@@ -1293,6 +1323,30 @@ export class City3DView {
     this.follow(best.way, 16);
     if (there) last(best.end); else w.after = () => this.walkTo(...to);
     return true;
+  }
+
+  /** The short way through a gate one stands before, or in: by the passage that leads there most directly, where the town's
+   * own map and the finer one of the ground outside meet. Null: there is none, or only a long way round. */
+  private through(from: Spot, to: Spot): Spot[] | null {
+    const { time } = this, town = this.walkMap!, dx = to[0] - from[0], dz = to[1] - from[1], L = Math.hypot(dx, dz);
+    if (L < 0.5 || L > 60) return null;
+    const on = (m: WalkMap, p: Spot, r: number) => (m.holds(p) ? m.near(time, p, r) : null);
+    const leg = (m: WalkMap, p: Spot, q: Spot) => { const end = m.near(time, q, 1.2, m.near(time, p, 1.2)); return end && m.way(time, p, [end], 8); };
+    const good = (way: Spot[]) => way.reduce((s, q, i) => s + Math.hypot(q[0] - (way[i - 1] ?? from)[0], q[1] - (way[i - 1] ?? from)[1]), 0) < 1.25 * L + 2;
+    if (on(town, from, 1.2) && on(town, to, 1.2)) { const way = leg(town, from, to); if (way && good(way)) return way; }
+    for (const m of this.near) for (const [a, b] of [[m, town], [town, m]]) {
+      if (!on(a, from, 1.2) || !on(b, to, 1.2)) continue;
+      const meet: { p: Spot; d: number }[] = [];
+      for (let u = 0; u <= L; u += 0.5) for (let s = -6; s <= 6; s += 0.5) {
+        const p: Spot = [from[0] + (dx * u - dz * s) / L, from[1] + (dz * u + dx * s) / L];
+        if (on(a, p, 0.15) && on(b, p, 0.15)) meet.push({ p, d: Math.hypot(u, s) + Math.hypot(L - u, s) });
+      }
+      for (const { p } of meet.sort((c, d) => c.d - d.d).slice(0, 5)) {
+        const out = leg(a, from, p), back = out && leg(b, p, to), way = back && [...out, ...back];
+        if (way && good(way)) return way;
+      }
+    }
+    return null;
   }
 
   private follow(way: Spot[], most = 7) {
@@ -1690,13 +1744,13 @@ export class City3DView {
     const ndc = new THREE.Vector2(((x - r.left) / r.width) * 2 - 1, -((y - r.top) / r.height) * 2 + 1);
     this.ray.setFromCamera(ndc, this.camera);
     this.ray.layers.set(this.epochAt(x - r.left) === 'then' ? THEN : NOW);
-    this.ray.far = 2000;
+    this.ray.far = this.def.farthest ? this.def.farthest * 1.3 : 2000;
     return this.ray.intersectObjects(only ?? this.meshes, false)[0] ?? null;
   }
 
   private tap(x: number, y: number) {
     if (this.glide) return;
-    const epoch = this.epochAt(x - this.canvas.getBoundingClientRect().left), first = this.hit(x, y), open = this.landHit(this.ray.ray, epoch, first?.distance ?? 4000), hit = open ? null : first;
+    const epoch = this.epochAt(x - this.canvas.getBoundingClientRect().left), first = this.hit(x, y), open = this.landHit(this.ray.ray, epoch, first?.distance ?? Math.max(4000, this.ray.far)), hit = open ? null : first;
     // An animal or a cart in front of it.
     const ray = this.ray.ray.clone(), beast = epoch === 'then' ? this.animals?.beasts.hit(ray, hit?.distance ?? 400) : null;
     // Someone, unless the animal is nearer.
@@ -1784,7 +1838,7 @@ export class City3DView {
     this.cardEl.replaceChildren(
       h('div', { class: 'c3d-card-head' }, h('div', null, h('h3', null, c.name), ...c.sub.filter(Boolean).map((t) => h('div', { class: 'muted small' }, t))), x),
       // "AD 79:" and "Today:" (French puts a space before the colon).
-      h('p', { class: epoch === 'then' ? 'c3d-now' : '' }, h('strong', null, `${L('{0}:', '{0}:', this.def.then())} `), c.text),
+      h('p', { class: epoch === 'then' ? 'c3d-now' : '' }, h('strong', null, `${L('{0}:', '{0}:', first(this.def.then()))} `), c.text),
       h('p', { class: epoch === 'now' ? 'c3d-now' : '' }, h('strong', null, `${L('{0}:', '{0}:', L('Today', 'Hoy'))} `), c.today),
       ...(more ? [h('p', { class: 'c3d-now' }, more)] : []));
     // How we know: at the end, or first of all where that is what is being asked.
@@ -1807,8 +1861,8 @@ export class City3DView {
   private townCard(p: XY, epoch: 'then' | 'now', mat: string) {
     const town = this.town!;
     let place: Place | null = null, area = Infinity;
-    for (const pl of town.places) for (const r of pl.poly ?? []) if (inRing(p, r)) { const a = ringArea(r); if (a < area) { area = a; place = pl; } }
-    const ring = town.ring;
+    for (const pl of town.places) if (!pl.epoch || pl.epoch === epoch) for (const r of pl.poly ?? []) if (inRing(p, r)) { const a = ringArea(r); if (a < area) { area = a; place = pl; } }
+    const { ring, walls } = town;
     let wallD = Infinity;
     for (let i = 1; i < ring.length; i++) wallD = Math.min(wallD, segDist(p, ring[i - 1], ring[i]).d);
     const inside = inRing(p, ring);
@@ -1838,10 +1892,13 @@ export class City3DView {
     if (field) { const f = town.kinds[`${field}-${this.info.grown}`] ?? town.kinds[field]; this.renderCard({ name: t5(f?.name), sub: [], text: t5(f?.text), today: t5(f?.today), note: t5(town.fieldNote) }, epoch); return; }
     if (matKind) { kind = matKind; place = null; }
     else if (place) kind = place.kind;
-    else if (STREET_MATS.has(mat)) {
+    else if (walls ? mat === 'paving' : STREET_MATS.has(mat)) {
       kind = 'street';
       let best = 9;
       for (const st of town.streets) for (const l of st.lines) for (let i = 1; i < l.length; i++) { const d = segDist(p, l[i - 1], l[i]).d; if (d < best) { best = d; name = st.name; } }
+    } else if (walls) {
+      // A ground plan: the town wall, bare ground where nothing is mapped, else a building of the dug-out part.
+      if (mat === 'ashlar' && walls.some((l) => l.some((b, i) => i > 0 && segDist(p, l[i - 1], b).d < 3))) kind = 'wall'; else if (inside && mat) kind = mat === 'garden' || mat === 'meadow' ? 'buried' : 'lot'; else { this.hideCard(); return; }
     } else if (inside && wallD > 6.5) kind = town.dug.some((r) => inRing(p, r)) ? 'lot' : 'buried';
     else if (wallD < 7.5) kind = 'wall';
     else { this.hideCard(); return; }
@@ -1853,7 +1910,7 @@ export class City3DView {
     else name = t5(k?.name);
     const text = t5(place?.text) || t5(k?.text) || t5(town.kinds.lot?.text), today = t5(place?.today) || t5(k?.today) || t5(town.kinds.lot?.today);
     // How the building is drawn: from OpenStreetMap's outline, or by rule.
-    const note = place?.note ? t5(place.note)
+    const note = place?.note ? t5(place.note) : town.note ? (kind === 'buried' || kind === 'street' ? '' : t5(k?.note) || t5(town.note))
       : kind === 'fountain' ? (place?.id.startsWith('fi') ? L('Imagined: in the part still buried, a fountain stands at the crossings, spaced as they are in the excavated part.', 'Imaginada: en la parte todavía enterrada hay una fuente en los cruces, separadas como en la parte excavada.') : L('Where it stands is from OpenStreetMap; its form follows the town’s other fountains.', 'Dónde está viene de OpenStreetMap; su forma sigue la de las demás fuentes de la ciudad.'))
       : kind === 'shrine' || kind === 'notice' || kind === 'stones' ? ''
       : kind === 'wall' || kind === 'gate' || kind === 'tower' ? L('The wall’s line is from OpenStreetMap; its height, towers and battlements follow what survives of it.', 'El trazado de la muralla viene de OpenStreetMap; su altura, sus torres y sus almenas siguen lo que se conserva de ella.')
@@ -1862,7 +1919,8 @@ export class City3DView {
       : place?.id.startsWith('o') && LANDMARK_KINDS.has(kind) ? L('Its outline is from the excavations, as OpenStreetMap maps them; its walls, roofs and columns are drawn in simple forms.', 'Su contorno viene de las excavaciones, tal como las recoge OpenStreetMap; sus muros, tejados y columnas están dibujados en formas simples.')
       : place?.id.startsWith('o') ? L('Its outline is from the excavations, as OpenStreetMap maps them; the rooms, roofs and upper floors are reconstructed.', 'Su contorno viene de las excavaciones, tal como las recoge OpenStreetMap; las habitaciones, los tejados y los pisos altos están reconstruidos.')
       : L('Where exactly its walls and rooms were is reconstructed from other buildings of the time.', 'Dónde estaban exactamente sus paredes y habitaciones está reconstruido a partir de otros edificios de la época.');
-    this.renderCard({ name, sub: [place?.addr ?? '', sub], text, today, note, built: true }, epoch);
+    // (Bare ground has nothing to be sure of.)
+    this.renderCard({ name, sub: [place?.addr ?? '', sub], text, today, note, built: !(town.note && kind === 'buried') }, epoch);
   }
 
   /** The room of a house to walk into at a plan point (the smallest that holds it), if any. */

@@ -12,8 +12,7 @@ import * as THREE from 'three';
 import { Fn, clamp, float, max, mix, normalWorld, normalWorldGeometry, positionWorld, renderGroup, select, smoothstep, sqrt, texture, uniform, uv, vec2, vec3, vec4 } from 'three/tsl';
 import { NodeMaterial, QuadMesh, type Node, type WebGPURenderer } from 'three/webgpu';
 import { dataUrl } from '../data/store';
-import { bridged } from '../native/platform';
-import { onSite } from '../native/urls';
+import { cityFile } from './files';
 import { USUAL, sunFile, type DateId } from './seasons';
 
 export type Time = 'then' | 'now';
@@ -40,15 +39,9 @@ const BOUNCED = 1.7;
 /** How long the usual date's light stands in for another's that could not be read, before that is tried again (ms). */
 const RETRY = 20_000;
 
-async function read(path: string): Promise<Blob> {
-  if (bridged() && onSite(path)) return (await import('../native/sitefile')).siteFile(path);
-  const r = await fetch(dataUrl(path));
-  if (!r.ok) throw new Error(`HTTP ${r.status}`);
-  return r.blob();
-}
 /** A picture as numbers, not colours, in rows from the north. */
 async function pixels(path: string) {
-  const b = await createImageBitmap(await read(path), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' });
+  const b = await createImageBitmap(await cityFile(path), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' });
   const cv = document.createElement('canvas');
   cv.width = b.width; cv.height = b.height;
   const g = cv.getContext('2d', { willReadFrequently: true })!;
@@ -227,6 +220,8 @@ export class TownLight {
       return new TownLight(NONE, base, renderer, new VertexLight(null), false);
     }
   }
+  /** For a city without such files: the light is in its meshes' vertices alone. */
+  static none(base: string, renderer: WebGPURenderer) { return new TownLight(NONE, base, renderer, new VertexLight(null), false); }
   /** The houses' insides' vertices, with their meshes. */
   async inside(base: string, unzip: (url: string) => Promise<ArrayBuffer>) {
     const b = this.found ? await unzip(dataUrl(`${base}light-in.bin`)).catch(() => null) : null;

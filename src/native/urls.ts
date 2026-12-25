@@ -23,8 +23,8 @@ export function isOutside(href: string, base: string): boolean {
 /** The website. */
 export const SITE = 'https://divaor.github.io/globe/';
 /** The files of data/ that the apps leave out and read from the website when they are asked for (scripts/app/lean.mjs, which
- * has the same rule): the Sun's light in a 3D city on the other dates of the farming year. */
-export const onSite = (path: string) => /^city3d\/[a-z]+\/sun-(then|now)-(january|april|july|september)-\d{4}\.jpg$/.test(path);
+ * has the same rule): Ostia in 3D, and the Sun's light in Pompeii on the other dates of the farming year. */
+export const onSite = (path: string) => /^city3d\/(ostia\/.+|[a-z]+\/sun-(then|now)-(january|april|july|september)-\d{4}\.jpg)$/.test(path);
 /** A data file's address on the website, from its address in the app (which carries the version and the file's own mark). */
 export const siteUrl = (path: string, inApp: string) => `${SITE}data/${path}${new URL(inApp).search}`;
 
