@@ -90,6 +90,9 @@ check(/^tiles\/[0-9a-f]{16}\.bin$/.test(a) && a !== b && a === U.tileFile('https
     plugins: [{ name: 'stand-ins', resolveId: (id) => (id in STUB ? `\0${id}` : null), load: (id) => (id[0] === '\0' ? STUB[id.slice(1)] : null) }] });
   const { output } = await bundle.generate({ format: 'esm' }), out = path.join(ROOT, '.cache', 'test-native-sitefile.mjs');
   fs.writeFileSync(out, output[0].code);
+  // The files Ostia's list names go by files.ts, which knows what the apps leave out; asked for in the app itself they would be missing.
+  const seen = fs.readFileSync(path.join(ROOT, 'src/city3d/viewer.ts'), 'utf8');
+  check(['town?.plants', 'town?.walk', 'inside.bin'].every((w) => seen.includes(`cityBin(this.folder + ${w === 'inside.bin' ? w : `(this.${w}`}`)), 'the rooms, the trees and the walkers’ map of a city that is left out are read from the website too');
   const { siteFile } = await import(`${pathToFileURL(out).href}?${Date.now()}`), pic = 'city3d/ostia/land-then.jpg', list = 'city3d/ostia/city.json', got = [];
   got.push(await siteFile(pic), await siteFile(list, true));
   world.version = 2;

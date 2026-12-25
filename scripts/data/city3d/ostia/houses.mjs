@@ -1,6 +1,7 @@
-// Ostia in 3D, step 2 (Phase 6, docs/pompeii-3d-plan.md): how the houses of about AD 200 are drawn, to be seen from the air: brick
-// fronts with their shops, the small windows of the rooms over them, rows of windows on the floors above, balconies, arcades;
-// roofs of tiles worked out edge by edge, terraces, courts. Used by build-plan.mjs and famous.mjs.
+// Ostia in 3D, steps 2 and 3 (Phase 6, docs/pompeii-3d-plan.md): how the houses of about AD 200 are drawn: brick fronts with their
+// shops, the small windows of the rooms over them, rows of windows on the floors above, balconies, arcades; roofs of tiles worked out
+// edge by edge, terraces, courts. The shops, stairs and ways in that can be walked into are rooms.mjs's; from further off a dark
+// plane stands in their openings ('dark': the viewer takes it away near by). Used by build-plan.mjs, famous.mjs, places.mjs.
 import { box, lathe, quad, tri } from '../mesh.mjs';
 import { hash, ringArea } from '../geom.mjs';
 import { boxOf, middle, open, shut } from './plots.mjs';
@@ -29,20 +30,24 @@ export function builder(M) {
   /** A ledge along it: its face, its top and what is seen of it from below. */
   function ledge(F, mat, s0, s1, h0, h1, out, e, from = 0) { flat(F, mat, s0, s1, h0, h1, e, from + out); level(F, mat, s0, s1, from, from + out, h1, e); level(F, mat, s0, s1, from, from + out, h0, e, undefined, true); }
 
-  /** An opening's sides and what is in it. o: {s0, s1, h0, h1, r: how deep, fill: 'boards' | 'dark' | 'pass' (seen through)}. */
-  function hole(F, mat, o, e, floorMat = 'ashlar') {
+  /** An opening's sides and what is in it. o: {s0, s1, h0, h1, r: how deep, fill: 'boards' | 'dark' | 'pass' (seen through) | 'room'
+   * (into a room of rooms.mjs, or a dark plane from far off)}. */
+  function hole(F, mat, o, e, floorMat = o.fill === 'room' || o.walk ? 'slabs' : 'ashlar') {
     const { s0, s1, h0, h1, r } = o, j = [e[0], 3, e[2], e[3]], W = s1 - s0;
     for (const [s, sg] of [[s0, 1], [s1, -1]]) q(mat, [[...F.P(s, 0), h0], [...F.P(s, -r), h0], [...F.P(s, -r), h1], [...F.P(s, 0), h1]], [F.d[0] * sg, F.d[1] * sg, 0], [[0, h0], [r, h0], [r, h1], [0, h1]], j, 0.42);
     level(F, floorMat, s0, s1, -r, 0, h0 + (h0 > 0.05 ? 0 : 0.03), [e[0], 2, e[2], 0], 0.5);
     level(F, mat, s0, s1, -r, 0, h1, j, 0.25, true);
     if (o.fill === 'boards') flat(F, 'wood', s0, s1, h0, h1, [Math.floor(at(F.P(s0), 8) * 255), 0, e[2], 0], -r + 0.01, 0.42);
+    else if (o.fill === 'room') flat(F, 'dark', s0, s1, h0, h1, [e[0], 0, e[2], 0], -r + 0.03, 0.3);
     else if (o.fill !== 'pass') q('brick', [[...F.P(s0, -r), h0], [...F.P(s1, -r), h0], [...F.P(s1, -r), h1], [...F.P(s0, -r), h1]], [F.n[0], F.n[1], 0], [[0, h0], [W, h0], [W, h1], [0, h1]], [e[0], 0, e[2], DARK], 0.3);
   }
   /** A storey's worth of front, h0 to h1, with its openings (all inside it). */
   function band(F, mat, h0, h1, holes, e, s0 = 0, s1 = F.L) {
     if (!holes.length) { flat(F, mat, s0, s1, h0, h1, e); return; }
     const l = [...holes].sort((a, b) => a.s0 - b.s0), lo = Math.min(...l.map((o) => o.h0)), hi = Math.max(...l.map((o) => o.h1));
-    flat(F, mat, s0, s1, h0, lo, e); flat(F, mat, s0, s1, hi, h1, e);
+    // (Below and above them a centimetre over the edge: points are kept in whole centimetres, and a seam would let light through.)
+    if (lo > h0) flat(F, mat, s0, s1, h0, lo + 0.01, e);
+    if (h1 > hi) flat(F, mat, s0, s1, hi - 0.01, h1, e);
     let s = s0;
     for (const o of l) { flat(F, mat, s, o.s0, lo, hi, e); flat(F, mat, o.s0, o.s1, lo, o.h0, e); flat(F, mat, o.s0, o.s1, o.h1, hi, e); s = o.s1; if (o.r) hole(F, mat, o, e); }
     flat(F, mat, s, s1, lo, hi, e);
@@ -67,13 +72,22 @@ export function builder(M) {
     for (const [p, r] of [[s0, c], [c, s1]]) { const a = [p, p === s0 ? h0 + 0.25 * big : h0 + 0.25 * big + rise], b = [r, r === c ? h0 + 0.25 * big + rise : h0 + 0.25 * big]; const nn = [-(b[1] - a[1]), b[0] - a[0]]; q(mat, [[...F.P(a[0], 0), a[1]], [...F.P(b[0], 0), b[1]], [...F.P(b[0], out * 1.5), b[1]], [...F.P(a[0], out * 1.5), a[1]]], [F.d[0] * nn[0], F.d[1] * nn[0], nn[1]], [[0, 0], [1, 0], [1, 0.3], [0, 0.3]], eb); }
   }
 
+  /** Draws what stands under a roof of its own: `v` of the sky's light on all of it. */
+  function shade(v, draw) {
+    const was = new Map([...M.parts.values()].flat().map((p) => [p, p.n]));
+    draw();
+    for (const p of [...M.parts.values()].flat()) { const k = was.get(p) ?? 0; if (p.n > k) (p.dim ??= []).push([k, p.n, v]); }
+  }
   /** A house's front on a street. o: {n: storeys, mat, tone (brick's), seed, sure, base (the ground floor's own), kind: 'main' |
-   * 'lane' | 'court', arcade: how deep the walk behind its piers is, balcony, eave, sparse}. */
+   * 'lane' | 'court', arcade: how deep the walk behind its piers is, balcony, eave, sparse, pass: ways through it {s0, s1, h1},
+   * inside: {shop, stairs}: makes the room behind an opening if there is space for one (fill.mjs), only: just these openings on the
+   * ground floor}. */
   function front(F, o) {
     const { L } = F, { n, mat, seed, eave } = o, tone = mat === 'brick' ? o.tone ?? 0 : 0, e0 = [seed, 0, o.base ?? o.sure, tone], e1 = [seed, 0, o.sure, tone], r = (k) => at(F.P(L / 2), k), G = o.ground ?? GROUND_H;
-    const m = Math.max(1, Math.round((L - 0.9) / (o.kind === 'court' ? 3.6 : 4.7))), w = (L - 0.9) / m, C = (k) => 0.45 + w * (k + 0.5);
+    const { m, w, C } = bays(L, o.kind), pass = o.pass ?? [], free = (a, b) => !pass.some((g) => a < g.s1 + 0.25 && b > g.s0 - 0.25);
     const top0 = n > 1 ? G : eave, holes = [], high = [];
-    const door = o.kind === 'court' ? -1 : m > 2 ? 1 + Math.floor(r(1) * (m - 2)) : r(2) < 0.35 ? 0 : -1;
+    let door = o.kind === 'court' ? -1 : m > 2 ? 1 + Math.floor(r(1) * (m - 2)) : r(2) < 0.35 ? 0 : -1;
+    if (door >= 0 && !free(C(door) - 0.8, C(door) + 0.8)) door = m > 2 ? (door + 1 < m ? door + 1 : door - 1) : -1;
     if (L < 2.4) { flat(F, mat, 0, L, 0, top0, e0); if (n > 1) flat(F, mat, 0, L, top0, eave, e1); return; }
     if (o.arcade) {
       // Piers of brick under the floor above; the shops stand back behind them.
@@ -81,17 +95,19 @@ export function builder(M) {
       for (let k = 0; k < m; k++) holes.push({ s0: C(k) - aw / 2, s1: C(k) + aw / 2, h0: 0, h1: hA, r: 0.75, fill: 'pass' });
       band(F, mat, 0, top0, holes, e0);
       const B = side(F.P(0, -D), F.P(L, -D)), back = [];
-      for (let k = 0; k < m; k++) { const sw = k === door ? 0.8 : Math.min(1.6, w / 2 - 0.5); back.push({ s0: C(k) - sw, s1: C(k) + sw, h0: 0, h1: 3.1, r: 0.5, fill: at(F.P(C(k)), 3) < 0.35 ? 'boards' : 'dark' }); }
-      const was = [...M.parts.values()].flat().map((p) => [p, p.n]);
-      band(B, mat, 0, top0, back, e0);
-      for (const [p, k] of was) if (p.n > k) (p.dim ??= []).push([k, p.n, 0.3]);
+      for (const g of pass) back.push({ s0: g.s0, s1: g.s1, h0: 0, h1: g.h1, r: 0.5, fill: 'pass', walk: 1 });
+      for (let k = 0; k < m; k++) { const c = C(k), sw = k === door ? 0.8 : Math.min(1.6, w / 2 - 0.5), shut = at(F.P(c), 3) < 0.35; if (!free(c - sw, c + sw)) continue; back.push({ s0: c - sw, s1: c + sw, h0: 0, h1: 3.1, r: 0.5, fill: k === door ? (o.inside?.stairs(F, c, D + 0.5) ? 'room' : 'boards') : shut ? 'boards' : o.inside?.shop(F, c, w - 0.44, [c - sw, c + sw, 3.1], D + 0.5) ? 'room' : 'dark' }); }
+      shade(0.3, () => band(B, mat, 0, top0, back, e0));
       level(F, 'sidewalk', 0, L, -D, -0.02, 0.05, [seed, 2, o.sure, 0], 0.34);
     } else {
-      for (let k = 0; k < m; k++) {
+      for (const g of pass) holes.push({ s0: g.s0, s1: g.s1, h0: 0, h1: g.h1, r: g.r ?? 0.4, fill: 'pass', walk: 1 });
+      if (o.only) holes.push(...o.only);
+      for (let k = 0; k < m && !o.only; k++) {
         const c = C(k), x = at(F.P(c), 3);
-        if (k === door) { holes.push({ s0: c - 0.75, s1: c + 0.75, h0: 0, h1: 2.7, r: 0.4, fill: 'boards' }); if (o.kind === 'main' && r(6) < 0.55) porch(F, c, 1.5, 2.7, e0); } else if (o.kind === 'main' || (o.kind === 'lane' && x < 0.42)) {
+        if (!free(c - 0.6, c + 0.6)) { if (o.kind === 'main' && n > 1 && G > 4.8) high.push({ s0: c - 0.42, s1: c + 0.42, h0: 3.75, h1: 4.4, r: 0.3, fill: 'dark' }); continue; }
+        if (k === door) { holes.push({ s0: c - 0.7, s1: c + 0.7, h0: 0, h1: 2.7, r: 0.4, fill: n > 2 && o.inside?.stairs(F, c, 0.4) ? 'room' : 'boards' }); if (o.kind === 'main' && r(6) < 0.55) porch(F, c, 1.5, 2.7, e0); } else if (o.kind === 'main' || (o.kind === 'lane' && x < 0.42)) {
           const sw = Math.min(1.75, w / 2 - 0.5);
-          holes.push({ s0: c - sw, s1: c + sw, h0: 0, h1: 3.05, r: 0.8, fill: at(F.P(c), 4) < 0.3 ? 'boards' : 'dark' });
+          holes.push({ s0: c - sw, s1: c + sw, h0: 0, h1: 3.05, r: 0.6, fill: at(F.P(c), 4) < 0.3 ? 'boards' : o.inside?.shop(F, c, w - 0.44, [c - sw, c + sw, 3.05], 0.6) ? 'room' : 'dark' });
           if (n > 1 && G > 4.8) high.push({ s0: c - 0.42, s1: c + 0.42, h0: 3.75, h1: 4.4, r: 0.3, fill: 'dark' });
         } else if (o.kind === 'court' && x < 0.5) holes.push({ s0: c - 0.55, s1: c + 0.55, h0: 0, h1: 2.4, r: 0.35, fill: 'boards' });
         else if (x < 0.85) holes.push({ s0: c - 0.45, s1: c + 0.45, h0: 1.9, h1: 2.9, r: 0.3, fill: x < 0.6 ? 'boards' : 'dark' });
@@ -159,10 +175,13 @@ export function builder(M) {
       for (let j = 0; j < N && poly.length; j++) if (free[j]) poly = clip(poly, (p) => d[j](p) - cs[k](p));
       const s = side(court[k], court[(k + 1) % court.length]);
       put(poly, [-s.n[0], -s.n[1]], (p) => eave + slope * cs[k](p));
+      if (s.L > 0.5) q(o.gable ?? 'brick', [[...s.P(0, -0.05), eave - 0.02], [...s.P(s.L, -0.05), eave - 0.02], [...s.P(s.L, 0.3), eave - 0.02], [...s.P(0, 0.3), eave - 0.02]], [0, 0, -1], [[0, 0], [s.L, 0], [s.L, 0.35], [0, 0.35]], [e[0], 0, e[2], o.tone ?? 0]);
     }
     // The boards along the eaves; the gables on the walls it doesn't fall to.
     for (let i = 0; i < N; i++) {
       const s = E[i];
+      // (Under the eaves a narrow strip across the top of the wall: no daylight between it and the roof.)
+      if (free[i] && s.L > 0.5) { const o1 = Math.min(0.05, overs[i]), g = o.gable ?? 'brick'; q(g, [[...s.P(0, o1), eave - 0.02], [...s.P(s.L, o1), eave - 0.02], [...s.P(s.L, -0.3), eave - 0.02], [...s.P(0, -0.3), eave - 0.02]], [0, 0, -1], [[0, 0], [s.L, 0], [s.L, 0.35], [0, 0.35]], [e[0], 0, e[2], o.tone ?? 0]); }
       if (free[i]) { const o1 = overs[i]; if (o1 > 0.1 && s.L > 0.5) flat(s, 'wood', -0.1, s.L + 0.1, eave - slope * o1 - 0.16, eave - slope * o1 + 0.01, [e[0], 2, e[2], 0], o1 - 0.02); continue; }
       if (!o.gable) continue;
       const cuts = [0, s.L];
@@ -204,15 +223,20 @@ export function builder(M) {
   /** A tree: an umbrella pine, a cypress or a fruit tree. */
   function tree(p, kind, sure, h = 0) {
     const s = 0.8 + 0.45 * at(p, 21), e = [seedOf(p, 22), 2, sure, kind === 'cypress' ? 1 : 0], crown = kind === 'cypress' ? [[0.01, 1], [0.95, 2.4], [0.75, 6], [0.01, 9]] : kind === 'pine' ? [[0.01, 6.6], [3.1, 7.3], [2.7, 8.6], [0.01, 9.4]] : [[0.01, 1.4], [1.9, 2.3], [1.75, 3.7], [0.01, 4.8]];
-    lathe(M, 'wood', T, p, h, [[0.2 * s, 0], [0.14 * s, (kind === 'pine' ? 7 : 1.8) * s]], 4, [e[0], 2, sure, 0]);
+    // (These are the simple ones, drawn until the grown ones are there, plants.mjs: the foot stays, within their trunks, to stop a walker.)
+    (M.trees ??= []).push({ p, kind, s, h, sure });
+    lathe(M, 'wood', T, p, h, [[0.1 * s, 0], [0.09 * s, kind === 'fruit' ? 0.95 : 1.6 * s]], 4, [e[0], 2, sure, 0]);
+    if (kind === 'pine') lathe(M, 'tree', T, p, h, [[0.09 * s, 1.6 * s], [0.09 * s, 7 * s]], 4, [e[0], 2, sure, 0]);
     lathe(M, 'tree', T, p, h, crown.map(([r, y]) => [r * s, y * s]), 7, e);
   }
   /** A column on its base, `r` thick. */
   const COL = (h, r) => [[r * 1.3, 0], [r * 1.3, r * 0.4], [r, r * 0.7], [r * 0.86, h - r * 2.1], [r * 1.3, h - r * 0.5], [r * 1.3, h]];
   function column(p, h0, h, r, e, seg = 7) { lathe(M, 'column', T, p, h0, COL(h, r), seg, e); }
-  return { q, side, flat, level, ledge, hole, band, archHead, porch, front, roof, terrace, fan, tree, column };
+  return { q, side, flat, level, ledge, hole, band, shade, archHead, porch, front, roof, terrace, fan, tree, column };
 }
 
+/** A front's bays: how many, how wide, the middle of each. */
+export function bays(L, kind) { const m = Math.max(1, Math.round((L - 0.9) / (kind === 'court' ? 3.6 : 4.7))), w = (L - 0.9) / m; return { m, w, C: (k) => 0.45 + w * (k + 0.5) }; }
 /** A convex ring moved in by `d` on every side, or by d[i] on the side i (empty when nothing is left). */
 export function shrink(ring, d) {
   let r = open(ring);

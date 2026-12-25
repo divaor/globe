@@ -1838,9 +1838,10 @@ The quiz about the town (Learn → Quiz) is in `quiz.ts`, with a place in the 3D
 sure are we?" shows in colours, and what each kind of building rests on. `ahead.ts` makes today's ruins and Compare ready while AD 79 is
 looked at, so that the picture doesn't stand still when they are first asked for. The Herculaneum Gate and the water tower are built by
 `scripts/data/city3d/pompeii/gate.mjs`.
-**Ostia in 3D** (Phase 6 of `docs/pompeii-3d-plan.md`; `scripts/data/city3d/ostia/`): so far its ground plan about AD 200 and today, with
-the river, the coast and the harbours. `extract.mjs` keeps what OpenStreetMap maps, `build-plan.mjs` makes the plan and `land.mjs` paints the
-country round it (15 seconds; run both after a change to `src/city3d/site-ostia.ts`, which has the coast and the river). `src/city3d/landscapes.ts` says
+**Ostia in 3D** (Phase 6 of `docs/pompeii-3d-plan.md`; `scripts/data/city3d/ostia/`): the town about AD 200 and today, to fly over and walk
+through, with the river, the coast and the harbours; nobody in it yet. `extract.mjs` keeps what OpenStreetMap maps, `build-plan.mjs` makes the town
+and its rooms (half a minute), `walk.mjs` then works out where one can walk (run it after every `build-plan.mjs`), and `land.mjs` paints the
+country round it (run all three after a change to `src/city3d/site-ostia.ts`, which has the coast and the river). `src/city3d/landscapes.ts` says
 what the land and water of each city are, and `files.ts` where its files come from: the phone apps leave Ostia out (`lean.mjs`) and read it from
 the website the first time it is opened. `npm run test:ostia` checks it (part of `npm run check:data`).
 

@@ -101,9 +101,11 @@ function soft(l: P2[]): P2[] {
   for (let k = 0; k < 2; k++) l = l.flatMap((b, i) => (i === 0 || i === l.length - 1 ? [b] : [l[i - 1], l[i + 1]].map((a) => { const d = Math.hypot(a[0] - b[0], a[1] - b[1]), t = Math.min(0.27, (k ? 16 : 40) / d); return [b[0] + (a[0] - b[0]) * t, b[1] + (a[1] - b[1]) * t] as P2; })));
   return l;
 }
+/** The Tiber of about AD 200 as it is drawn: its middle, and how far it reaches to each side. */
+export const TIBER_THEN = { line: soft(TIBER), half: TIBER_HALF };
 const THEN = {
   coast: [...NORTH.slice(0, 5), ...soft([...NORTH.slice(5), ...BASIN, ...ISLAND]), ...soft(SOUTH.slice(0, 11)), ...SOUTH.slice(11)] as P2[],
-  tiber: new Way(soft(TIBER)), canals: CANALS.map((c) => ({ way: new Way(c.line), half: c.half, quay: c.id === 'entry' || c.id === 'darsena' })), lagoon: closed(soft(LAGOON_OSTIA)),
+  tiber: new Way(TIBER_THEN.line), canals: CANALS.map((c) => ({ way: new Way(c.line), half: c.half, quay: c.id === 'entry' || c.id === 'darsena' })), lagoon: closed(soft(LAGOON_OSTIA)),
   basin: closed(RIVER_BASIN), hexagon: closed(HEXAGON), moles: MOLES.map((m) => ({ line: new Line(m.line), half: m.half })),
 };
 const NOW = { coast: COAST_NOW, tiber: new Way(soft(TIBER_NOW)), fiumicino: new Way(FIUMICINO), hexagon: THEN.hexagon };

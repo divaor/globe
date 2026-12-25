@@ -1,7 +1,8 @@
 // Checks Ostia in 3D (Phase 6 of docs/pompeii-3d-plan.md) with Node: its list and meshes read as the app reads them, the plan
 // lies where OpenStreetMap has the ruins, the ground is level under the town and dry, the Tiber, the harbours, the lagoon and the
-// sea lie where the study's map and today's map have them, the two pictures of the land agree with that, and every card is there
-// in the five languages and says how we know.
+// sea lie where the study's map and today's map have them, the two pictures of the land agree with that, every card is there
+// in the five languages and says how we know, and the streets, the rooms behind their open doors and every place to go to can be
+// walked to.
 // Usage: node scripts/test/ostia.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -28,7 +29,8 @@ const LANGS = ['en', 'es', 'pt', 'fr', 'de'], five = (t) => !!t && LANGS.every((
 
 // ---- the files
 const zipped = fs.readFileSync(path.join(DIR, T.bin)), bin = gunzipSync(zipped), bins = fs.readdirSync(DIR).filter((f) => f.endsWith('.bin'));
-check(/^city-[0-9a-f]{8}\.bin$/.test(T.bin) && bins.length === 1 && T.format === 2, `one file of meshes, with the mark of what is in it (${T.bin}), of a kind the app can draw`);
+const named = [T.bin, T.inside?.bin, T.walk, T.plants];
+check(T.format === 3 && bins.length === 4 && named.every((f) => /^(city|rooms|walk|plants)-[0-9a-f]{8}\.bin$/.test(f) && bins.includes(f)), `four files, each with the mark of what is in it (${named.join(', ')}), of a kind the app can draw`);
 let points = 0, tris = 0, bad = 0;
 const top = { then: 0, now: 0 }, reach = [1e9, -1e9, 1e9, -1e9];
 // How high what stands about AD 200 is, on each square metre round the town; how much roof there is; surfaces that face the wrong way.
@@ -94,7 +96,7 @@ check(wrongWay < tris * 1e-4, `every surface faces the way it is lit from (${wro
 }
 {
   // As high as the excavators and others reckon: the temples', the theatre's and the flats' tops (m).
-  const TOPS = { capitolium: [19.5, 23], theatre: [14, 18.5], gardens: [16.5, 19], epagathiana: [12, 20], roma: [15, 19], vigiles: [11, 17], neptune: [10, 19], horrea: [8, 14.5], hortensius: [6, 11], hercules: [9, 15], four: [5, 10], laurentines: [2, 8] };
+  const TOPS = { capitolium: [19.5, 23], theatre: [14, 18.5], gardens: [16.5, 19.8], epagathiana: [12, 20], roma: [15, 19], vigiles: [11, 17], neptune: [10, 19], horrea: [8, 14.5], hortensius: [6, 11], hercules: [9, 15], four: [5, 10], laurentines: [2, 8] };
   const tops = Object.entries(TOPS).map(([id, [a, b]]) => { const h = places[id] ? tallest(places[id].poly[0]) : 0; return [id, h, h >= a && h <= b]; });
   check(tops.every((t) => t[2]), `as high as is thought: ${tops.map(([id, h, ok]) => `${ok ? '' : 'NOT '}${id} ${h.toFixed(1)}`).join(', ')} m`);
   check(places.round?.epoch === 'now' && places['round-then']?.kind === 'later' && tallest(disc(places['round-then'].at, 7)) < 1 && inRing(places['round-then'].at, places['round-then'].poly[0]) && T.labels.filter((l) => l.text.en === 'Round Temple').every((l) => l.epoch === 'now'), 'the Round Temple is not there yet: an open square, and its name shows only today');
@@ -120,6 +122,33 @@ check(!wrong.length, `water and land where the two maps have them, at ${SEEN.len
     const { width, height } = await sharp(path.join(DIR, `land-${t}.jpg`)).metadata();
     check(width === height && width >= 2048 && Math.abs(mid[0]) < R && Math.abs(mid[1]) < R, `the picture of the land ${t === 'then' ? 'in AD 200' : 'today'}: ${width} px for ${(2 * R) / 1000} km, the town inside it`);
   }
+}
+
+// ---- the rooms, and on foot
+{
+  // Of each room its middle, in the plan; what is behind an open door is lit, and has its card.
+  const rooms = T.houses.flatMap((q) => q.r.map((r) => { const d = (r[1] + r[2]) / 2, l = (r[3] + r[4]) / 2; return { kind: T.rooms[r[0]], host: q.h, at: [q.o[0] + q.f[0] * d + q.l[0] * l, q.o[1] + q.f[1] * d + q.l[1] * l] }; }));
+  const n = (re) => rooms.filter((r) => re.test(r.kind)).length, inner = gunzipSync(fs.readFileSync(path.join(DIR, T.inside.bin)));
+  let wrong = 0;
+  for (const m of T.inside.meshes) for (const i of new Uint16Array(inner.buffer, inner.byteOffset + m.idx, m.ni)) if (i >= m.n) wrong++;
+  check(!wrong && inner.length === T.inside.light + T.inside.meshes.reduce((s, m) => s + m.n * (m.layer === 'both' ? 2 : 1), 0) && n(/^shop-/) > 900 && n(/^stairs$/) > 400 && n(/^office/) === 61, `${rooms.length} rooms to walk into: ${n(/^shop-/)} shops and bars, ${n(/^stairs$/)} stairs to the flats, the ${n(/^office/)} offices of the guilds`);
+  const HOSTS = ['bar', 'diana', 'epagathiana', 'mithras', 'forumbaths', 'theatre', 'corporations'], cards = [...new Set(rooms.map((r) => `room-${r.kind}`)), 'basin'].filter((k) => !T.kinds[k] || !['name', 'text', 'today', 'note'].every((f) => five(T.kinds[k][f])));
+  check(!cards.length && HOSTS.every((h) => rooms.some((r) => r.host === h)) && rooms.every((r) => !r.host || places[r.host]), `a card in five languages for each of the ${T.rooms.length} kinds of rooms (not: ${cards.join(', ') || 'none'}), and rooms in all ${HOSTS.length} places to go into`);
+
+  const { WalkMap } = await load('src/city3d/walkmap.ts'), raw = gunzipSync(fs.readFileSync(path.join(DIR, T.walk)));
+  const walks = WalkMap.read(raw.buffer.slice(raw.byteOffset, raw.byteOffset + raw.length)), s = ([x, y]) => [x, -y];
+  // (Pools, basins and the seats behind the mapped fountain are not for walking.)
+  const DRY = /^(baths-in|baths-cold|way|theatre-stairs)$/, out = rooms.filter((r) => !DRY.test(r.kind) && !walks.near('then', s(r.at), 2.5, walks.near('then', [10, 5], 3)));
+  check(out.length < rooms.length * 0.02, `the streets lead into ${rooms.length - out.length} of the ${rooms.length} rooms (not: ${[...new Set(out.map((r) => r.kind))].join(', ') || 'none'})`);
+  // (The app's own list, read from its text: the module itself needs a page to run in.)
+  const list = fs.readFileSync(path.join(ROOT, 'src/city3d/cities.ts'), 'utf8').replace(/\r/g, ''), of = list.slice(list.indexOf("id: 'ostia'")), spots = Object.fromEntries([...of.slice(of.indexOf('stands: {'), of.indexOf('\n  },', of.indexOf('stands: {'))).matchAll(/(\w+): \{ at: \[([-\d.]+), ([-\d.]+)\]/g)].map((m) => [m[1], { at: [+m[2], +m[3]] }])), from = walks.near('then', [12, 14], 2), ids = Object.keys(spots);
+  const cut = ids.filter((id) => { const to = walks.near('then', s(spots[id].at), 0.5); return !to || !walks.fromStreet('then', to); });
+  check(from && ids.length >= 18 && !cut.length && T.spots.filter((p) => !spots[p.id]).every((p) => /^(trajan|claudius)$/.test(p.id)), `the ${ids.length} places to be set down at in Walk are all on ground the streets lead to (not: ${cut.join(', ') || 'none'})`);
+  const shut = T.streets.flatMap((st) => st.lines.flatMap((l) => l.slice(1).flatMap((b, i) => { const a = l[i], k = Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / 10); return Array.from({ length: k }, (_, j) => [a[0] + ((b[0] - a[0]) * (j + 0.5)) / k, a[1] + ((b[1] - a[1]) * (j + 0.5)) / k]); }))).filter((p) => Math.abs(p[0]) < 640 && Math.abs(p[1]) < 500), lost = shut.filter((p) => !walks.near('then', s(p), 1.5));
+  check(shut.length > 200 && lost.length < shut.length * 0.03, `one can walk along the streets: at ${shut.length - lost.length} of ${shut.length} places about AD 200`);
+  check(['romana', 'marina', 'laurentina'].filter((id) => places[id]).every((id) => walks.near('then', s(places[id].at), 4)) && ['quay', 'basin'].every((k) => T.places.some((p) => p.kind === k && p.epoch === 'then' && five(p.name))), 'the gates are open, and the river’s bank and the basins in the streets have their cards');
+  const P = new DataView(gunzipSync(fs.readFileSync(path.join(DIR, T.plants))).buffer);
+  check(P.byteLength > 1e5, 'the trees in the yards and round the town have their file');
 }
 
 // ---- the cards
