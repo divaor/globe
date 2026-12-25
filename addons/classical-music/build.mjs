@@ -11,6 +11,8 @@ import { buildCore } from './lib/core.mjs';
 import { buildQuizzes } from './lib/quizzes.mjs';
 import { buildLessons, buildTours, buildStories } from './lib/learn.mjs';
 import { buildFills, buildDecks, buildFilters, buildAchievements } from './lib/games.mjs';
+import { cap } from '../shared/util.mjs';
+import { zoomsToMap, fitSteps } from '../shared/zoom.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '../..');
@@ -38,6 +40,10 @@ for (const d of decks) if ((d.cards ?? []).some((c) => c.audio) || d.generate?.s
 // Each lesson ends with its quiz ("Test yourself" at the last stop, Mundora 0.59).
 const quizIds = new Set(quizzes.map((z) => z.id));
 for (const t of tours) if (quizIds.has(`lq-${t.id}`)) t.quiz = `lq-${t.id}`;
+// Every stop marked where it is: a pin with its name (a lesson's page: the place's), kept short:
+// the map leaves out a name that does not fit.
+for (const t of tours) for (const st of t.stops) if (st.at && !st.pins) st.pins = [{ at: st.at, label: cap((st._place ?? st.title).replace(/ *\([^()]*\)/g, ''), 40), icon: st.icon ?? '📍' }];
+for (const t of tours) for (const st of t.stops) delete st._place;
 const P = { quizzes, tours, stories, fills, decks, filters, dailies };
 // --compat-0.58: a copy for Mundora 0.58, which has no listening questions (the music and groups it ignores).
 if (args.has('--compat-0.58')) {
@@ -80,6 +86,9 @@ const pack = {
   items: K.items,
   quizzes, dailies, tours, stories, fills, decks, filters, achievements,
 };
+// The camera on the map's own scale: halls and cities up close. Mundora before 0.100.0 stops at 40.
+zoomsToMap(pack, { max: args.has('--compat-0.58') ? 40 : 400 });
+fitSteps(stories, { max: 64 });   // nearer, Time travel's map has nothing to show around a city
 if (fs.existsSync(path.join(HERE, 'update.txt'))) pack.update = fs.readFileSync(path.join(HERE, 'update.txt'), 'utf8').trim();
 
 // ---- write dist/

@@ -12,6 +12,7 @@ import { buildQuizzes } from './lib/quizzes.mjs';
 import { buildLessons, buildTours, buildStories } from './lib/learn.mjs';
 import { buildFills, buildDecks, buildFilters, buildAchievements } from './lib/games.mjs';
 import { cap } from '../shared/util.mjs';
+import { zoomsToMap } from '../shared/zoom.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '../..');
@@ -96,20 +97,8 @@ const pack = {
   quizzes, dailies, tours, stories, fills, decks, filters, achievements,
 };
 prune(pack);
-// Zoom: the builder writes it on the old docs' scale (5 a country, 8 a city); the map's own is a plain scale (16 a
-// country, 400 a city, the closest; v0.100.0). Stories written on the map's scale are left as they are. Mundora 0.58 stops at 40.
-const realZoom = (z) => Math.round(Math.min(400, z <= 1 ? z : 2 ** (z - 1)) * 100) / 100;
-const zoomWalk = (x, conv) => {
-  if (Array.isArray(x)) { for (const y of x) zoomWalk(y, conv); return; }
-  if (!x || typeof x !== 'object') return;
-  const own = conv && !x._realZoom;
-  delete x._realZoom;
-  for (const [k, v] of Object.entries(x)) {
-    if (k === 'zoom' && typeof v === 'number') { x[k] = own ? realZoom(v) : v; if (args.has('--compat-0.58')) x[k] = Math.min(40, x[k]); }
-    else if (k !== 'space') zoomWalk(v, own);
-  }
-};
-zoomWalk(pack, true);
+// The camera on the map's own scale (stories written on it are left as they are). Mundora before 0.100.0 stops at 40.
+zoomsToMap(pack, { max: args.has('--compat-0.58') ? 40 : 400 });
 if (fs.existsSync(path.join(HERE, 'update.txt'))) pack.update = fs.readFileSync(path.join(HERE, 'update.txt'), 'utf8').trim();
 
 const DIST = argv.includes('--out') ? path.resolve(argv[argv.indexOf('--out') + 1]) : args.has('--compat-0.58') ? path.join(HERE, 'dist', 'compat-0.58') : path.join(HERE, 'dist');

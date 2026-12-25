@@ -156,7 +156,7 @@ export function buildQuizzes(D, K, lessons, log) {
     // Wrong towns from the same country first, then from neighbours in time.
     const pool = composers.filter((x) => x.id !== c.id && x.birthplace).map((x) => ({ value: x.birthplace, y: cy(x) ?? 1700, same: x.country === c.country }));
     return choice(`Where was ${c.name} born?`, c.birthplace, distractors(c.birthplace, pool, 3, r, (x) => (x.same ? 0 : 3) + Math.abs((x.y ?? 0) - (cy(c) ?? 0)) / 100), { item: c.id, note: cap(c.text, 180),
-      ...(c.birthAt ? { after: { at: c.birthAt, zoom: 6, pins: [{ at: c.birthAt, label: c.birthplace, icon: '🎼' }] } } : {}) });
+      ...(c.birthAt ? { after: { at: c.birthAt, zoom: 5, pins: [{ at: c.birthAt, label: c.birthplace, icon: '🎼' }] } } : {}) });
   };
   push({ id: 'composers-born', group: 'Composers', name: 'Where were they born?', icon: '🏠', desc: 'Birthplaces: pick the town, then tap it on the map', count: 10, music: music.mixed,
     generate: [{ ask: 'where', from: { cat: 'composer', tags: ['level-1'] }, km: 350, count: 3, prompt: 'Where was {name} born? Tap the place on the map.' },
@@ -389,7 +389,7 @@ export function buildQuizzes(D, K, lessons, log) {
   for (const z of quizzes) for (const x of z.questions ?? []) {
     if (x.after || x.type === 'tap' || !x.item) continue;
     const p = placeAfter(x.item);
-    if (p) x.after = { at: p.at, zoom: 6, pins: [{ at: p.at, label: p.label, icon: p.icon }] };
+    if (p) x.after = { at: p.at, zoom: 5, pins: [{ at: p.at, label: p.label, icon: p.icon }] };
   }
 
   // ---------------- Dailies ----------------
