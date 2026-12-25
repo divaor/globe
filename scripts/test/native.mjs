@@ -58,18 +58,46 @@ check(/^tiles\/[0-9a-f]{16}\.bin$/.test(a) && a !== b && a === U.tileFile('https
 {
   const L = await import(pathToFileURL(path.join(ROOT, 'scripts/app/lean.mjs')).href);
   const data = path.join(ROOT, 'public/data'), all = L.files(data, 'city3d/'), out = all.filter((f) => L.LEFT_OUT.test(f));
-  const light = JSON.parse(fs.readFileSync(path.join(data, 'city3d/pompeii/light.json'), 'utf8')), due = Object.values(light.dates).reduce((n, d) => n + d.hours.length, 0) * 2;
+  const light = JSON.parse(fs.readFileSync(path.join(data, 'city3d/pompeii/light.json'), 'utf8')), due = Object.values(light.dates).reduce((n, d) => n + d.hours.length, 0) * 2, ostia = all.filter((f) => f.startsWith('city3d/ostia/')).length;
   const mb = out.reduce((n, f) => n + fs.statSync(path.join(data, f)).size, 0) / 1e6;
-  check(out.length === due && due > 0 && all.every((f) => L.LEFT_OUT.test(f) === U.onSite(f)) && !U.onSite('city3d/pompeii/sun-then-10.jpg'),
-    `left to the website: Pompeii's light on its four other dates, by the same rule on both sides (${out.length} files, ${mb.toFixed(1)} MB)`);
+  check(out.length === due + ostia && due > 0 && ostia >= 4 && all.every((f) => L.LEFT_OUT.test(f) === U.onSite(f)) && !U.onSite('city3d/pompeii/sun-then-10.jpg'),
+    `left to the website: Pompeii's light on its four other dates and all of Ostia, by the same rule on both sides (${out.length} files, ${mb.toFixed(1)} MB)`);
   check(U.siteUrl(out[0], `https://localhost/data/${out[0]}?v=1.2.3&d=abc`) === `https://divaor.github.io/globe/data/${out[0]}?v=1.2.3&d=abc`, 'and read from there by the same address and mark');
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'lean-')), dir = path.join(tmp, 'data/city3d/pompeii');
   fs.mkdirSync(dir, { recursive: true });
   for (const f of ['sun-then-10.jpg', 'sun-then-july-0900.jpg', 'sun-now-april-1050.jpg', 'city.json']) fs.writeFileSync(path.join(dir, f), 'x');
-  const { n } = L.lean(tmp), left = fs.readdirSync(dir).sort().join(' ');
+  const own = path.join(tmp, 'data/city3d/ostia');
+  fs.mkdirSync(own);
+  fs.writeFileSync(path.join(own, 'city.json'), 'x');
+  const { n } = L.lean(tmp), left = [...fs.readdirSync(dir), ...fs.readdirSync(own)].sort().join(' ');
   fs.rmSync(tmp, { recursive: true });
-  check(n === 2 && left === 'city.json sun-then-10.jpg', `a copy without them keeps the rest (${left})`);
+  check(n === 3 && left === 'city.json sun-then-10.jpg', `a copy without them keeps the rest (${left})`);
   check(JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8')).scripts['capacitor:copy:after'] === 'node scripts/app/lean.mjs', 'Capacitor takes them out whenever it copies the website into an app');
+}
+
+// How the apps keep those files (src/native/sitefile.ts), with a stand-in website and phone: a picture is read once; a city's list is
+// read anew each time, and from the phone when there is no connection.
+{
+  const world = { online: true, version: 1, asked: [], kept: new Map() };
+  globalThis.__site = world;
+  const STUB = {
+    '@capacitor/filesystem': 'export const Directory = { Cache: "CACHE", Data: "DATA" };',
+    '../data/outside': 'const w = globalThis.__site; export const outside = async (u) => { w.asked.push(u); if (!w.online) throw new Error("offline"); return { ok: true, blob: async () => `v${w.version}` }; };',
+    '../data/store': 'export const dataUrl = (p) => `https://localhost/data/${p}?v=1`;',
+    './tilefiles': 'const w = globalThis.__site; export const fileStore = () => ({ match: async (u) => w.kept.get(u) ?? null, put: async (u, b) => { w.kept.set(u, b); } });',
+  };
+  const bundle = await rolldown({ input: path.join(ROOT, 'src/native/sitefile.ts'), platform: 'neutral', logLevel: 'silent',
+    plugins: [{ name: 'stand-ins', resolveId: (id) => (id in STUB ? `\0${id}` : null), load: (id) => (id[0] === '\0' ? STUB[id.slice(1)] : null) }] });
+  const { output } = await bundle.generate({ format: 'esm' }), out = path.join(ROOT, '.cache', 'test-native-sitefile.mjs');
+  fs.writeFileSync(out, output[0].code);
+  const { siteFile } = await import(`${pathToFileURL(out).href}?${Date.now()}`), pic = 'city3d/ostia/land-then.jpg', list = 'city3d/ostia/city.json', got = [];
+  got.push(await siteFile(pic), await siteFile(list, true));
+  world.version = 2;
+  got.push(await siteFile(pic), await siteFile(list, true));
+  world.online = false;
+  got.push(await siteFile(pic), await siteFile(list, true), await siteFile('city3d/ostia/land-now.jpg').catch((e) => e.message));
+  check(got.join() === 'v1,v1,v1,v2,v1,v2,offline' && world.asked[0].startsWith('https://divaor.github.io/globe/data/city3d/ostia/'),
+    `the phone keeps them: a picture read once, a list anew each time, both there without a connection (${got.join(', ')})`);
 }
 
 // ---- The native projects

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Leaves out of the phone apps what they fetch from the website when it is asked for (Phase 5, docs/pompeii-3d-plan.md): the
 // Sun's light in Pompeii in 3D on the four other dates of the farming year, 34 MB that few open and that would bring the
-// Android app close to the store's limit. src/native/urls.ts has the same rule for the app's side (native.mjs checks that they
+// Android app close to the store's limit; and all of Ostia in 3D (Phase 6). src/native/urls.ts has the same rule for the app's side (native.mjs checks that they
 // agree), src/native/sitefile.ts fetches them, and without a connection the usual date's light stands in (townlight.ts).
 //
 // Capacitor runs this by itself after it has copied dist/ into a native project ("capacitor:copy:after" in package.json), so
@@ -11,7 +11,7 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 /** The files left out, by their path under data/. */
-export const LEFT_OUT = /^city3d\/[a-z]+\/sun-(then|now)-(january|april|july|september)-\d{4}\.jpg$/;
+export const LEFT_OUT = /^city3d\/(ostia\/.+|[a-z]+\/sun-(then|now)-(january|april|july|september)-\d{4}\.jpg)$/;
 /** Where each platform keeps its copy of the website. */
 export const COPY = { android: 'android/app/src/main/assets/public', ios: 'ios/App/App/public' };
 

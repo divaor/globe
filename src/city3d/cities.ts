@@ -13,8 +13,14 @@ export interface City3DDef {
   name: () => string;
   /** The part of the city that is modelled. */
   area: () => string;
-  /** The model: data/<file>.json (the plan) and data/<file>.bin (the meshes). */
+  /** The model: data/<file>.json (the plan) and data/<file>.bin (the meshes); of a city with a ground plan only (`bare`), none. */
   file: string;
+  /** Only its ground plan so far (Phase 6): the walls cut off low, seen from the air; no light of its own, nobody in its streets,
+   * no walking about. */
+  bare?: boolean;
+  /** Where the camera starts: the point looked at (x east, y north) and how far from it, east, up and south; how far that point may
+   * go (west, south, east, north), and how far off the camera. Left out: as for Pompeii. */
+  start?: { at: [number, number]; off: [number, number, number] }; reach?: [number, number, number, number]; farthest?: number;
   /** The whole town around it, from the air (v0.83.0): data/<town>.json and .bin. */
   town?: string;
   /** What stands outside its walls (Phase 4), each data/<file>.json (cards, names, places to go to) and .bin (the meshes). */
@@ -95,6 +101,17 @@ export const CITIES_3D: City3DDef[] = [{
     or14481353: { at: [168.5, -14.4], look: [154, -27] }, // the atrium of the House of Menander
     notice: { at: [-353.7, 66.6], look: [-355.7, 70], up: 0.2 }, // (not in Go to:) a candidate's notice on a wall
   },
+}, {
+  id: 'ostia',
+  name: () => L('Ostia', 'Ostia'),
+  area: () => L('Its ground plan, with the river, the coast and the harbours. The buildings come next.', 'Su planta, con el río, la costa y los puertos. Los edificios llegarán después.'),
+  file: 'city3d/ostia/city', town: 'city3d/ostia/city', bare: true,
+  lat: 41.754074, lon: 12.288301,
+  // Our choice of a time, for no one day is known: the theatre had just been enlarged, and most of the famous blocks stood.
+  day: [200, 7, 5],
+  then: () => L('about AD 200', 'hacia el 200 d. C.'),
+  // From the south, over the sea: the town, the river's bend behind it.
+  start: { at: [20, 0], off: [-420, 620, 820] }, reach: [-4600, -1300, 1600, 4200], farthest: 5200,
 }];
 
 /** The tours' names (their stories are in tour-texts.ts, which comes with the 3D view). */
@@ -111,7 +128,7 @@ export class Cities3D {
     shell.onBack(() => { if (!this.view) return false; this.close(); return true; }, () => !!this.view);
     // The search: "Pompeii 3D", "walk through Pompeii", "Roman town in 3D".
     shell.search.extra.push((_q, score) => CITIES_3D.flatMap((c) => {
-      const words = [L('{0} in 3D', '{0} en 3D', c.name()), L('Walk through {0}', 'Recorrer {0}', c.name()), L('A Roman town in 3D', 'Una ciudad romana en 3D')];
+      const words = [L('{0} in 3D', '{0} en 3D', c.name()), ...(c.bare ? [] : [L('Walk through {0}', 'Recorrer {0}', c.name())]), L('A Roman town in 3D', 'Una ciudad romana en 3D')];
       const s = Math.max(...words.map(score));
       if (s <= 0) return [];
       return [{ kind: 'place' as const, lon: c.lon, lat: c.lat, label: L('{0} in 3D', '{0} en 3D', c.name()), sub: c.area(), icon: '🏛️', score: s + 8, tag: `🏛️ ${L('3D (preview)', '3D (avance)')}`, pick: () => void this.open(c.id) }];
