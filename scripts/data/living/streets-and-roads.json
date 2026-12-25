@@ -1,0 +1,2029 @@
+{
+  "id": "streets-and-roads",
+  "name": { "en": "Streets and roads", "es": "Calles y caminos" },
+  "icon": "🛣️",
+  "era": "contemporary",
+  "region": { "en": "The whole world", "es": "Todo el mundo" },
+  "start": "-3807",
+  "end": "2026",
+  "summary": {
+    "en": "Planks over a marsh, Roman gravel, Inca stairs, wooden blocks, asphalt, traffic lights and potholes: how streets and roads are made, layer by layer, who made them, and who they are for.",
+    "es": "Tablones sobre un pantano, grava romana, escaleras incas, bloques de madera, asfalto, semáforos y baches: cómo se hacen las calles y los caminos, capa por capa, quién los hizo y para quién son."
+  },
+  "camera": { "lon": 25, "lat": 35, "zoom": 2.2 },
+  "sides": [
+    {
+      "id": "road",
+      "name": { "en": "The road in this step", "es": "El camino de este paso" },
+      "color": "#8e5a2b"
+    },
+    {
+      "id": "empire",
+      "name": { "en": "The empire that kept the road", "es": "El imperio que mantenía el camino" },
+      "color": "#d4a017"
+    },
+    {
+      "id": "left",
+      "name": { "en": "Drive on the left today", "es": "Circulan hoy por la izquierda" },
+      "color": "#2e6f9e"
+    },
+    {
+      "id": "rural",
+      "name": {
+        "en": "Under half of rural people near an all-season road (World Bank, 2009-18; 24 countries measured)",
+        "es": "Menos de la mitad de la gente del campo cerca de un camino transitable todo el año (Banco Mundial, 2009-18; 24 países medidos)"
+      },
+      "color": "#c0392b"
+    }
+  ],
+  "steps": [
+    {
+      "date": "-3807",
+      "title": { "en": "Planks across the marsh", "es": "Tablones sobre el pantano" },
+      "text": {
+        "en": "Farmers in the wet Somerset Levels, in England, lay about 2 km of oak planks on crossed poles in 3807 or 3806 BC. We know the year from the tree rings: it is the oldest road dated so exactly.",
+        "es": "En las tierras húmedas de Somerset, Inglaterra, unos agricultores tienden casi 2 km de tablones de roble hacia 3807 o 3806 a. C. Lo dicen los anillos de los árboles: es el camino más antiguo con fecha tan exacta."
+      },
+      "details": {
+        "en": "Nobody built the first paths. Feet, hooves and habit made them, along ridges and down to river crossings, and many roads still follow them. A road begins when people change the ground itself, and the hardest ground was mud. Across the bogs of northern Europe, people laid brushwood, woven hurdles, logs or split planks, and hundreds of these trackways have been found by peat cutters. The simplest kind, logs laid side by side across the way, is called a corduroy road because it looks like the ribbed cloth. It shakes every bone in a cart, but it floats on ground that would swallow a wheel. Armies built such roads in the wars of the 19th and 20th centuries, and foresters lay them today. The wood rots in a few years in the open air; under wet peat, without oxygen, it can last six thousand.",
+        "es": "Nadie construyó los primeros senderos. Los hicieron los pies, las pezuñas y la costumbre, por las lomas y hasta los vados de los ríos, y muchas carreteras todavía los siguen. Un camino empieza cuando la gente cambia el suelo mismo, y el suelo más difícil era el barro. En las turberas del norte de Europa se tendieron ramas, esteras tejidas, troncos o tablones, y los cortadores de turba han hallado cientos de estas pasarelas. La forma más simple, troncos puestos uno junto a otro a lo ancho, se llama en inglés camino de «corduroy» porque parece pana. Sacude todos los huesos en una carreta, pero flota donde una rueda se hundiría. Los ejércitos hicieron caminos así en las guerras de los siglos XIX y XX, y los forestales los tienden hoy. La madera se pudre en pocos años al aire; bajo la turba húmeda, sin oxígeno, puede durar seis mil."
+      },
+      "camera": { "lon": -5.3, "lat": 52.5, "zoom": 10 },
+      "places": [
+        {
+          "id": "sweet-track",
+          "name": { "en": "Sweet Track", "es": "Sweet Track" },
+          "at": [-2.8264, 51.1647],
+          "cat": "street",
+          "type": "site",
+          "date": "-3807",
+          "place": { "en": "Shapwick Heath, Somerset, England", "es": "Shapwick Heath, Somerset, Inglaterra" },
+          "country": "GBR",
+          "text": {
+            "en": "A walkway of single planks, about 40 cm above the reeds, joining an island to a ridge. It was used for only about ten years before the marsh covered it.",
+            "es": "Una pasarela de un solo tablón de ancho, a unos 40 cm sobre los juncos, que unía una isla con una loma. Se usó solo unos diez años antes de que el pantano la cubriera."
+          },
+          "details": {
+            "en": "It is named after Ray Sweet, the peat worker who struck a plank in 1970. The builders felled oak, ash and lime with stone axes, split the trunks with wedges and carried the pieces in ready made. People dropped things as they walked: pots, arrows, and an axe head of polished jadeite from the Alps, never used, perhaps left as a gift. An even older walkway, the Post Track, ran along the same line. Most of the Sweet Track is still in the ground, kept wet by pumps so that it does not rot.",
+            "es": "Lleva el nombre de Ray Sweet, el trabajador que dio con un tablón al cortar turba en 1970. Los constructores talaron robles, fresnos y tilos con hachas de piedra, partieron los troncos con cuñas y llevaron las piezas ya listas. La gente dejaba caer cosas al caminar: ollas, flechas y una cabeza de hacha de jadeíta pulida de los Alpes, sin usar, quizá una ofrenda. Una pasarela aún más antigua, la Post Track, seguía la misma línea. La mayor parte de la Sweet Track sigue bajo tierra, y unas bombas la mantienen húmeda para que no se pudra."
+          },
+          "how": {
+            "en": "Poles driven in slantwise to make an X, with planks resting in the crossing. Once the wood was cut, a small group could have put it together in days.",
+            "es": "Postes clavados en diagonal formando una X, con los tablones apoyados en el cruce. Con la madera ya cortada, un grupo pequeño pudo armarla en unos días."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Planks of oak, ash and lime", "es": "Tablones de roble, fresno y tilo" }
+            },
+            {
+              "label": { "en": "Underneath", "es": "Debajo" },
+              "value": { "en": "Crossed poles and a rail, over reed swamp", "es": "Postes cruzados y una viga, sobre un juncal" }
+            },
+            {
+              "label": { "en": "Width", "es": "Ancho" },
+              "value": { "en": "One plank, for walking in single file", "es": "Un tablón, para caminar en fila" }
+            }
+          ],
+          "wiki": { "en": "Sweet Track", "es": "Sweet Track" }
+        },
+        {
+          "id": "corlea-trackway",
+          "name": { "en": "Corlea Trackway", "es": "Calzada de Corlea" },
+          "at": [-7.847, 53.613],
+          "cat": "street",
+          "type": "site",
+          "date": "-148",
+          "place": { "en": "County Longford, Ireland", "es": "Condado de Longford, Irlanda" },
+          "country": "IRL",
+          "text": {
+            "en": "A road of heavy oak planks laid across an Irish bog in 148 BC, wide enough for carts. It sank under its own weight within a few years, and that is what saved it.",
+            "es": "Un camino de pesados tablones de roble tendido sobre una turbera irlandesa en 148 a. C., con ancho para carretas. En pocos años se hundió por su propio peso, y eso lo salvó."
+          },
+          "details": {
+            "en": "Machines cutting peat for a power station uncovered it in 1984. Hundreds of big oaks had gone into it, far more than walkers needed, so some archaeologists think it was a road for show or ceremony, perhaps on the way between the royal sites of Uisneach and Rathcroghan. An 18-metre stretch now lies in a hall kept cold and damp for it. The rest of the bog, once thick enough to hide a road, has been cut away and burnt for electricity.",
+            "es": "Unas máquinas que cortaban turba para una central eléctrica lo descubrieron en 1984. Se usaron cientos de robles grandes, muchos más de los que hacían falta para caminar, así que algunos arqueólogos creen que era un camino de prestigio o de ceremonia, quizá entre los sitios reales de Uisneach y Rathcroghan. Un tramo de 18 metros descansa hoy en una sala fría y húmeda hecha para él. El resto de la turbera, que tuvo espesor para esconder un camino, se cortó y se quemó para producir electricidad."
+          },
+          "how": {
+            "en": "Split oak planks laid crosswise on two rows of long runners, and pegged down through holes near their ends.",
+            "es": "Tablones de roble partido puestos a lo ancho sobre dos hileras de largueros y fijados con estacas por agujeros en los extremos."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Split oak planks, laid crosswise", "es": "Tablones de roble partido, a lo ancho" }
+            },
+            {
+              "label": { "en": "Underneath", "es": "Debajo" },
+              "value": { "en": "Long runners of birch and other wood, on peat", "es": "Largueros de abedul y otras maderas, sobre turba" }
+            }
+          ],
+          "wiki": { "en": "Corlea Trackway", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "-2500",
+      "title": { "en": "Slabs, bricks and drains", "es": "Losas, ladrillos y desagües" },
+      "text": {
+        "en": "Egypt lays the oldest known paved road to drag stone from a quarry. In the Indus cities, streets run beside covered brick drains; in Ur, the lanes slowly rise on their own rubbish.",
+        "es": "Egipto hace el camino pavimentado más antiguo que se conoce para arrastrar piedra de una cantera. En las ciudades del Indo hay desagües de ladrillo junto a las calles; en Ur, las callejas suben sobre su propia basura."
+      },
+      "details": {
+        "en": "The first paved surfaces were rarely made for walkers. They were made for weight, such as a stone block on a sledge, or for show, such as the way to a temple or a palace. Ordinary streets were beaten earth, and they had a second job: they were where everything went. Ash, broken pots, peelings and dung were thrown out of the door and trodden flat, so the street climbed a little each year. When the doorstep was lower than the lane, people added a step, and in the end they pulled the house down and built higher. Whole towns rose this way on their own rubbish. The people of the Indus cities took another path. Houses there emptied their waste water into drains of baked brick that ran along the street, with covers that could be lifted for cleaning. Four thousand years ago, the question was already the one we have today: a street is not only for moving, it is also where the dirty water goes.",
+        "es": "Las primeras superficies pavimentadas casi nunca se hicieron para caminar. Se hicieron para el peso, como un bloque de piedra sobre un trineo, o para lucirse, como la entrada a un templo o un palacio. Las calles comunes eran de tierra apisonada y tenían otra función: ahí iba a parar todo. Ceniza, ollas rotas, cáscaras y estiércol se tiraban por la puerta y se aplastaban al pisar, así que la calle subía un poco cada año. Cuando la puerta quedaba más baja que la calle, se añadía un escalón, y al final se derribaba la casa y se construía más arriba. Pueblos enteros crecieron así sobre su basura. La gente de las ciudades del Indo eligió otro camino. Allí las casas echaban el agua sucia a desagües de ladrillo cocido que corrían por la calle, con tapas que se levantaban para limpiar. Hace cuatro mil años la pregunta ya era la de hoy: una calle no es solo para moverse, también es por donde se va el agua sucia."
+      },
+      "camera": { "lon": 49.5, "lat": 29, "zoom": 3.0 },
+      "places": [
+        {
+          "id": "lake-moeris-quarry-road",
+          "name": { "en": "Quarry road at Lake Moeris", "es": "Camino de la cantera del lago Moeris" },
+          "at": [30.62, 29.66],
+          "cat": "street",
+          "type": "site",
+          "date": "-2500",
+          "until": "-2100",
+          "place": { "en": "Widan el-Faras, Faiyum, Egypt", "es": "Widan el-Faras, Fayum, Egipto" },
+          "country": "EGY",
+          "text": {
+            "en": "The oldest known road with much of its paving still in place: about 12 km of slabs, some 2 m wide, built between 2500 and 2100 BC to bring black basalt down to a lake.",
+            "es": "El camino más antiguo que se conoce con buena parte de su pavimento: unos 12 km de losas, de unos 2 m de ancho, hechos entre 2500 y 2100 a. C. para bajar basalto negro hasta un lago."
+          },
+          "details": {
+            "en": "The quarrymen paved with whatever lay beside them: slabs of sandstone and limestone, and even logs of petrified wood. The stones show no deep ruts, so the blocks were probably pulled on sledges, perhaps over wooden rollers or beams. When the Nile was in flood, the lake joined the river, and the basalt could travel by boat to Giza and Saqqara, where it became the floors of temples beside the pyramids. No text names the people who dragged it.",
+            "es": "Los canteros pavimentaron con lo que tenían al lado: losas de arenisca y caliza, y hasta troncos de madera petrificada. Las piedras no muestran surcos hondos, así que los bloques se arrastraban probablemente en trineos, quizá sobre rodillos o vigas de madera. Con la crecida del Nilo, el lago se unía al río y el basalto podía viajar en barco hasta Guiza y Saqqara, donde fue el suelo de los templos junto a las pirámides. Ningún texto nombra a quienes lo arrastraron."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": {
+                "en": "Undressed slabs of sandstone, limestone and petrified wood",
+                "es": "Losas sin labrar de arenisca, caliza y madera petrificada"
+              }
+            },
+            {
+              "label": { "en": "Width", "es": "Ancho" },
+              "value": { "en": "About 2 m", "es": "Unos 2 m" }
+            }
+          ],
+          "wiki": { "en": "Lake Moeris Quarry Road", "es": "" }
+        },
+        {
+          "id": "mohenjo-daro-streets",
+          "name": { "en": "Streets of Mohenjo-daro", "es": "Calles de Mohenjo-Daro" },
+          "at": [68.1389, 27.3292],
+          "cat": "street",
+          "type": "site",
+          "date": "-2500",
+          "until": "-1900",
+          "place": { "en": "Mohenjo-daro, Sindh, Pakistan", "es": "Mohenjo-Daro, Sind, Pakistán" },
+          "country": "PAK",
+          "text": {
+            "en": "Avenues up to about 10 m wide and lanes hardly wider than a person, all of earth, with brick drains along the sides. Houses turned blank walls to the big streets and had their doors in the lanes.",
+            "es": "Avenidas de hasta unos 10 m y callejas apenas más anchas que una persona, todas de tierra, con desagües de ladrillo a los lados. Las casas daban muros ciegos a las calles grandes y tenían la puerta en las callejas."
+          },
+          "details": {
+            "en": "From their bathing rooms, waste water ran through a chute in the wall or a clay pipe into the street drain. At intervals there was a brick pit where solids sank, and somebody had to climb down and empty it. Corners of some buildings were rounded or worn smooth, perhaps by passing carts, whose clay toy copies children left behind. The streets rose too, and the brick drains and house walls were built up with them, layer upon layer, for some six hundred years.",
+            "es": "Desde los cuartos de baño, el agua sucia salía por un canal en el muro o un tubo de cerámica hasta el desagüe de la calle. Cada tanto había un pozo de ladrillo donde se asentaban los sólidos, y alguien tenía que bajar a vaciarlo. Las esquinas de algunos edificios eran redondeadas o estaban gastadas, quizá por el paso de las carretas, de las que quedaron copias de barro hechas para jugar. Las calles también subían, y con ellas se alzaban los desagües y los muros, capa sobre capa, durante unos seiscientos años."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Beaten earth, in places with broken brick", "es": "Tierra apisonada, a veces con ladrillo roto" }
+            },
+            {
+              "label": { "en": "Underneath", "es": "Debajo" },
+              "value": {
+                "en": "Drains of baked brick with brick or stone covers",
+                "es": "Desagües de ladrillo cocido con tapas de ladrillo o piedra"
+              }
+            },
+            {
+              "label": { "en": "Width", "es": "Ancho" },
+              "value": { "en": "About 1 m to 10 m", "es": "De 1 m a 10 m, más o menos" }
+            }
+          ],
+          "wiki": { "en": "Mohenjo-daro", "es": "Mohenjo-Daro" },
+          "whs": 138
+        },
+        {
+          "id": "ur-lanes",
+          "name": { "en": "The lanes of Ur", "es": "Las callejas de Ur" },
+          "at": [46.105, 30.961],
+          "cat": "street",
+          "type": "site",
+          "date": "-1900",
+          "place": { "en": "Ur, near Nasiriyah, Iraq", "es": "Ur, cerca de Nasiriya, Irak" },
+          "country": "IRQ",
+          "text": {
+            "en": "Crooked, unpaved lanes between blank walls, too narrow for most carts. Rubbish thrown out of doors raised them so much that people had to build steps down into their own homes.",
+            "es": "Callejas torcidas y sin pavimento entre muros ciegos, demasiado angostas para casi cualquier carreta. La basura las fue levantando tanto que hubo que hacer escalones para bajar a las casas."
+          },
+          "details": {
+            "en": "When Leonard Woolley's team dug here from 1922 to 1934, he gave the lanes the names of English streets, such as Paternoster Row and Church Lane. Some house corners were rounded, which saved donkeys and their loads from sharp edges, and one low brick platform may have been a mounting block. Small shops and chapels opened straight on to the lane. Hundreds of Iraqi workmen dug the streets out again; their foreman, Hamoudi ibn Ibrahim, was one of the great excavators of his day.",
+            "es": "Cuando el equipo de Leonard Woolley excavó aquí, de 1922 a 1934, él dio a las callejas nombres de calles inglesas, como Paternoster Row y Church Lane. Algunas esquinas eran redondeadas, lo que protegía a los burros y sus cargas de los filos, y una plataforma baja de ladrillo quizá servía para montar. Tiendas pequeñas y capillas se abrían directo a la calle. Cientos de trabajadores iraquíes desenterraron las calles; su capataz, Hamoudi ibn Ibrahim, fue uno de los grandes excavadores de su época."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Trodden earth and household rubbish", "es": "Tierra pisada y basura de las casas" }
+            }
+          ],
+          "wiki": { "en": "Ur", "es": "Ur" },
+          "whs": 1481
+        }
+      ]
+    },
+    {
+      "date": "-312",
+      "title": { "en": "Rome builds in layers", "es": "Roma construye por capas" },
+      "text": {
+        "en": "The censor Appius Claudius starts a road from Rome to Capua. Roman builders dig a trench, fill it in layers, crown the top and add kerbs, drains and milestones.",
+        "es": "El censor Apio Claudio empieza una vía de Roma a Capua. Los constructores romanos cavan una zanja, la rellenan por capas, curvan la superficie y añaden bordillos, cunetas y mojones."
+      },
+      "details": {
+        "en": "A good Roman road worked because it stayed dry. Two furrows marked the edges. Between them men dug down to firm ground, or drove in piles if there was none, then filled up with big stones, smaller stones, gravel and sand, each layer rammed. The surface curved so that rain ran off into ditches. Near cities it might be paved with blocks of hard lava; across most of the empire it was gravel. Schoolbooks give the layers neat Latin names, statumen, rudus, nucleus, but those come from Vitruvius's recipe for floors, and digs show that builders used what lay nearby. Soldiers built many roads, and so did contractors, prisoners, enslaved people and villagers who had no choice. A study published in 2025 mapped nearly 300,000 km of Roman roads, large and small. Merchants, tax collectors, letters and new religions used them, but their first purpose was to move an army quickly.",
+        "es": "Una buena vía romana funcionaba porque se mantenía seca. Dos surcos marcaban los bordes. Entre ellos se cavaba hasta suelo firme, o se clavaban pilotes si no lo había, y se rellenaba con piedras grandes, piedras menores, grava y arena, apisonando cada capa. La superficie era curva para que la lluvia corriera a las cunetas. Cerca de las ciudades podía llevar bloques de lava dura; en casi todo el imperio era de grava. Los libros escolares dan a las capas nombres en latín, statumen, rudus, nucleus, pero vienen de la receta de Vitruvio para los suelos de las casas, y las excavaciones muestran que se usaba lo que había cerca. Muchas vías las hicieron los soldados, y también contratistas, presos, esclavizados y campesinos obligados. Un estudio publicado en 2025 trazó casi 300 000 km de vías romanas, grandes y pequeñas. Las usaron mercaderes, recaudadores, cartas y religiones nuevas, pero su primer fin fue mover rápido un ejército."
+      },
+      "camera": { "lon": 15, "lat": 41.2, "zoom": 8 },
+      "moves": [
+        {
+          "side": "road",
+          "path": [[12.52, 41.85], [13.25, 41.29], [14.25, 41.09], [14.78, 41.13], [15.82, 40.96], [17.24, 40.47], [17.94, 40.64]],
+          "by": "land",
+          "label": { "en": "Via Appia, Rome to Brindisi", "es": "Vía Apia, de Roma a Brindisi" }
+        }
+      ],
+      "places": [
+        {
+          "id": "via-appia",
+          "name": { "en": "Via Appia", "es": "Vía Apia" },
+          "at": [12.521, 41.8517],
+          "cat": "street",
+          "type": "structure",
+          "date": "-312",
+          "place": { "en": "Rome, Italy", "es": "Roma, Italia" },
+          "country": "ITA",
+          "text": {
+            "en": "The 'queen of roads', begun in 312 BC as a military road to Capua, about 195 km, and later carried on to the port of Brindisi. Part of it is still walked and driven today.",
+            "es": "La «reina de las vías», empezada en 312 a. C. como camino militar hasta Capua, unos 195 km, y prolongada después hasta el puerto de Brindisi. Hoy todavía se camina y se circula por una parte."
+          },
+          "details": {
+            "en": "At first the surface was gravel; paving with fitted blocks of dark lava came later, section by section. The roadway was about 4 m wide, so that two carts could pass, with raised paths for walkers. For long stretches it runs dead straight, even through the Pontine Marshes, where travellers often preferred a boat on the canal beside it. Tombs lined it, because the dead could not be buried inside the city. In 71 BC some 6,000 followers of Spartacus, who had risen against slavery, were crucified along it.",
+            "es": "Al principio la superficie era de grava; los bloques de lava oscura bien encajados llegaron después, tramo a tramo. La calzada tenía unos 4 m de ancho, para que se cruzaran dos carretas, con aceras altas para caminar. Durante largos trechos es una recta perfecta, incluso por las lagunas Pontinas, donde muchos viajeros preferían ir en bote por el canal de al lado. La bordeaban tumbas, porque no se podía enterrar a nadie dentro de la ciudad. En 71 a. C. se crucificó a lo largo de ella a unos 6000 seguidores de Espartaco, que se había alzado contra la esclavitud."
+          },
+          "by": {
+            "en": "Appius Claudius Caecus, censor; built by contractors and labourers whose names are lost",
+            "es": "Apio Claudio el Ciego, censor; la hicieron contratistas y peones de nombre perdido"
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Fitted blocks of lava, some worn into ruts", "es": "Bloques de lava encajados, algunos con surcos" }
+            },
+            {
+              "label": { "en": "Underneath", "es": "Debajo" },
+              "value": { "en": "Gravel and rammed stones", "es": "Grava y piedras apisonadas" }
+            },
+            {
+              "label": { "en": "Width", "es": "Ancho" },
+              "value": { "en": "About 4.1 m, plus paths", "es": "Unos 4,1 m, más las aceras" }
+            }
+          ],
+          "wiki": { "en": "Appian Way", "es": "Vía Apia" },
+          "whs": 1708
+        },
+        {
+          "id": "tabula-heracleensis",
+          "name": { "en": "Rome's rules for streets", "es": "Las reglas de Roma para sus calles" },
+          "at": [16.671, 40.216],
+          "cat": "street",
+          "type": "work",
+          "date": "-45",
+          "place": { "en": "Found at Heraclea (Policoro), Italy", "es": "Hallada en Heraclea (Policoro), Italia" },
+          "country": "ITA",
+          "text": {
+            "en": "A bronze tablet with laws of about the time of Julius Caesar: each owner must keep up the street in front of the house, water must not stand there, and most carts are banned by day.",
+            "es": "Una tabla de bronce con leyes de la época de Julio César: cada dueño debe mantener la calle frente a su casa, no puede haber agua estancada y casi todas las carretas están prohibidas de día."
+          },
+          "details": {
+            "en": "If an owner did not repair the street, the officials called aediles hired somebody to do it and sent the bill. From sunrise until late afternoon wagons stayed out of Rome, except those of builders, priests, triumphs and the rubbish collectors. So deliveries came at night, and the poet Juvenal complained that only the rich could sleep. The tablet was dug up in a stream bed near Heraclea in the 1730s and is now in Naples. Many towns still make householders sweep, or clear snow from, the pavement at their door.",
+            "es": "Si un dueño no reparaba su tramo, los funcionarios llamados ediles contrataban a alguien y le mandaban la cuenta. Desde el amanecer hasta media tarde las carretas no podían entrar a Roma, salvo las de obras, sacerdotes, triunfos y recolección de basura. Por eso las entregas llegaban de noche, y el poeta Juvenal se quejaba de que solo los ricos podían dormir. La tabla se halló en el lecho de un arroyo cerca de Heraclea hacia 1730 y hoy está en Nápoles. Muchos municipios todavía obligan a los vecinos a barrer la acera de su puerta o a quitar la nieve."
+          },
+          "wiki": { "en": "Tabula Heracleensis", "es": "" }
+        },
+        {
+          "id": "via-domitiana",
+          "name": { "en": "Via Domitiana", "es": "Vía Domiciana" },
+          "at": [14.053, 40.849],
+          "cat": "street",
+          "type": "structure",
+          "date": "95",
+          "place": { "en": "Cumae, near Naples, Italy", "es": "Cumas, cerca de Nápoles, Italia" },
+          "country": "ITA",
+          "text": {
+            "en": "The poet Statius watched this road being built and left our best description: furrows, trench, filling, side stones, and crowds of men felling trees, cutting stone and draining pools.",
+            "es": "El poeta Estacio vio construir esta vía y dejó la mejor descripción: surcos, zanja, relleno, piedras a los lados y una multitud de hombres que talaban, cortaban piedra y secaban charcas."
+          },
+          "details": {
+            "en": "Before the emperor Domitian ordered the road, carriages sank in the sand and swaying travellers spent a whole day on a stretch that, Statius says, now took two hours. He flatters the emperor, but he looked closely. First come the furrows, then deep digging, then other material poured in to make a firm bed, so that the ground will not give way under the blocks. Then the pavement is held tight on both sides by upright stones and many pegs. Parts of today's coast road north of Naples still carry the name Domiziana.",
+            "es": "Antes de que el emperador Domiciano mandara hacer la vía, los carruajes se hundían en la arena y los viajeros pasaban un día entero en un tramo que, dice Estacio, ahora tomaba dos horas. Adula al emperador, pero miró con atención. Primero los surcos, luego la excavación honda, luego otro material para formar una base firme, y que el suelo no ceda bajo los bloques. Después el pavimento se aprieta a ambos lados con piedras de pie y muchas cuñas. Parte de la carretera costera al norte de Nápoles todavía se llama Domiziana."
+          },
+          "wiki": { "en": "Via Domitiana", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "-212",
+      "title": { "en": "Roads for kings and couriers", "es": "Caminos para reyes y correos" },
+      "text": {
+        "en": "China's First Emperor orders a road almost straight north, about 700 km of rammed earth. Persia's Royal Road had long linked Sardis and Susa, and in India Ashoka planted shade trees for travellers.",
+        "es": "El Primer Emperador de China manda abrir un camino casi recto al norte, unos 700 km de tierra apisonada. El Camino Real persa ya unía Sardes y Susa, y en la India Ashoka plantó árboles para dar sombra."
+      },
+      "details": {
+        "en": "A big empire is held together by the speed of its messages. On Persia's Royal Road, Herodotus counted 111 stations with beds and fresh horses. A walker needed about ninety days; the king's riders, passing the letter from hand to hand, seem to have done it in little more than a week. China's First Emperor had a network of wide roads built out from his capital, planted with trees, and ordered all carts to have the same axle length, so that every cart fitted the same ruts. Neither network was paved: packed earth and gravel are kinder to hooves than stone, and quick to mend. Such roads needed guards, inns, wells, ferries and passes to show at the gates. They were seldom open to everybody in the same way. Farmers did the digging as a duty owed to the state, on top of the taxes that travelled along the finished road.",
+        "es": "Un gran imperio se sostiene con la rapidez de sus mensajes. En el Camino Real de Persia, Heródoto contó 111 estaciones con camas y caballos frescos. A pie se tardaban unos noventa días; los jinetes del rey, que se pasaban la carta de mano en mano, parecen haberlo hecho en poco más de una semana. El Primer Emperador de China hizo construir una red de caminos anchos desde su capital, con árboles a los lados, y ordenó que todas las carretas tuvieran el mismo ancho de eje, para que cupieran en los mismos surcos. Ninguna de las dos redes estaba pavimentada: la tierra apisonada y la grava son más suaves para los cascos que la piedra, y fáciles de reparar. Estos caminos necesitaban guardias, posadas, pozos, balsas y permisos para pasar los puestos. Casi nunca estaban abiertos a todos por igual. Los campesinos cavaban por obligación con el Estado, además de los impuestos que viajaban por el camino terminado."
+      },
+      "camera": { "lon": 73, "lat": 35, "zoom": 1.85 },
+      "control": {
+        "empire": { "hist": "Achaemenid Empire", "year": -500 }
+      },
+      "moves": [
+        {
+          "side": "road",
+          "path": [[28.04, 38.49], [30.5, 38.8], [31.98, 39.65], [34.5, 39.8], [37.0, 39.5], [39.2, 38.5], [41.2, 37.4], [43.15, 36.36], [44.4, 35.4], [46.0, 33.6], [48.25, 32.19]],
+          "by": "land",
+          "label": { "en": "Royal Road, Sardis to Susa", "es": "Camino Real, de Sardes a Susa" }
+        },
+        {
+          "side": "road",
+          "path": [[108.55, 34.95], [108.65, 36.3], [109.2, 38.0], [109.7, 39.6], [109.9, 40.6]],
+          "by": "land",
+          "label": { "en": "Straight Road of Qin", "es": "Camino Recto de Qin" }
+        }
+      ],
+      "places": [
+        {
+          "id": "royal-road-gordion",
+          "name": { "en": "Persian Royal Road", "es": "Camino Real persa" },
+          "at": [31.979, 39.651],
+          "cat": "street",
+          "type": "site",
+          "date": "-500",
+          "place": { "en": "Gordion, near Polatlı, Turkey", "es": "Gordion, cerca de Polatlı, Turquía" },
+          "country": "TUR",
+          "text": {
+            "en": "About 2,500 km from Sardis to Susa, with 111 stations where the king's riders changed horses. A stretch dug at Gordion was a gravelled roadway about 6 m wide.",
+            "es": "Unos 2500 km de Sardes a Susa, con 111 estaciones donde los jinetes del rey cambiaban de caballo. Un tramo excavado en Gordion era una calzada de grava de unos 6 m de ancho."
+          },
+          "details": {
+            "en": "Herodotus wrote that neither snow, rain, heat nor darkness stopped the riders, a line now carved on a New York post office. Parts of the route were older than Persia; the Assyrians had already run a relay of royal messengers. Clay tablets from Persepolis record what ordinary travellers on the king's business were given at each stop: so much flour, so much beer or wine, for guides, craftsmen, and women with their children. Nobody could draw rations without a sealed document.",
+            "es": "Heródoto escribió que ni la nieve, ni la lluvia, ni el calor, ni la oscuridad detenían a los jinetes, una frase que hoy está grabada en una oficina de correos de Nueva York. Parte de la ruta era anterior a Persia; los asirios ya tenían relevos de mensajeros reales. Las tablillas de arcilla de Persépolis anotan lo que se daba en cada parada a los viajeros comunes en servicio del rey: tanta harina, tanta cerveza o vino, para guías, artesanos y mujeres con sus hijos. Sin un documento sellado no había raciones."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Packed gravel and earth", "es": "Grava y tierra compactadas" }
+            },
+            {
+              "label": { "en": "Width", "es": "Ancho" },
+              "value": { "en": "About 6 m at Gordion", "es": "Unos 6 m en Gordion" }
+            }
+          ],
+          "wiki": { "en": "Royal Road", "es": "Camino Real Persa" },
+          "whs": 1669
+        },
+        {
+          "id": "babylon-processional-way",
+          "name": { "en": "Processional Way of Babylon", "es": "Vía Procesional de Babilonia" },
+          "at": [44.422, 32.543],
+          "cat": "street",
+          "type": "structure",
+          "date": "-600",
+          "place": { "en": "Babylon, near Hillah, Iraq", "es": "Babilonia, cerca de Hilla, Irak" },
+          "country": "IRQ",
+          "text": {
+            "en": "King Nebuchadnezzar II paved the gods' road with big slabs of limestone and red stone, on a bed of baked bricks set in bitumen. Tar was a road material 2,600 years ago.",
+            "es": "El rey Nabucodonosor II pavimentó el camino de los dioses con grandes losas de caliza y piedra roja, sobre ladrillos cocidos pegados con betún. El alquitrán natural ya se usaba en calles hace 2600 años."
+          },
+          "details": {
+            "en": "The bitumen came from natural seeps along the Euphrates, such as those at Hit. In spring, at the new year festival, statues of the gods were carried along the street between walls of blue glazed brick with walking lions. The king had his name written on the edges of the slabs, on faces nobody would see once they were laid. The rest of the city walked on earth. The gate at the end of the street was dug up by German archaeologists and rebuilt in Berlin.",
+            "es": "El betún salía de filtraciones naturales junto al Éufrates, como las de Hit. En primavera, en la fiesta del año nuevo, se llevaban estatuas de los dioses por la calle, entre muros de ladrillo azul esmaltado con leones en marcha. El rey hizo escribir su nombre en los cantos de las losas, en caras que nadie vería una vez puestas. El resto de la ciudad caminaba sobre tierra. Unos arqueólogos alemanes desenterraron la puerta al final de la calle y la reconstruyeron en Berlín."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Limestone slabs, with red breccia at the sides", "es": "Losas de caliza, con brecha roja a los lados" }
+            },
+            {
+              "label": { "en": "Underneath", "es": "Debajo" },
+              "value": { "en": "Baked bricks laid in bitumen", "es": "Ladrillos cocidos puestos con betún" }
+            }
+          ],
+          "wiki": { "en": "Processional Way, Babylon", "es": "" },
+          "whs": 1278
+        },
+        {
+          "id": "ashoka-road-edict",
+          "name": { "en": "Ashoka's trees and wells", "es": "Los árboles y pozos de Ashoka" },
+          "at": [77.2456, 28.6357],
+          "cat": "street",
+          "type": "work",
+          "date": "-243",
+          "place": { "en": "Delhi, India (brought from Topra, Haryana)", "es": "Delhi, India (traída de Topra, Haryana)" },
+          "country": "IND",
+          "text": {
+            "en": "On a stone pillar the emperor Ashoka says he had banyan trees planted along the roads to give shade to animals and people, and wells dug and rest-houses built at regular distances.",
+            "es": "En una columna de piedra, el emperador Ashoka cuenta que hizo plantar banianos junto a los caminos para dar sombra a animales y personas, y cavar pozos y hacer posadas cada cierta distancia."
+          },
+          "details": {
+            "en": "The long inscription, known as the seventh pillar edict, also mentions mango groves and drinking places. Ashoka adds that earlier kings had done such things too, and that he did them so that people would follow the moral law. The old road across the north of the subcontinent, later called the Grand Trunk Road, passed through his capital, Pataliputra. A road there meant water and shade before it meant a hard surface. The pillar was moved to Delhi in the 14th century on a carriage pulled by hand and by boat.",
+            "es": "La larga inscripción, conocida como el séptimo edicto de los pilares, menciona también huertos de mangos y lugares para beber. Ashoka añade que otros reyes habían hecho lo mismo, y que él lo hizo para que la gente siguiera la ley moral. El viejo camino del norte del subcontinente, llamado después Grand Trunk Road, pasaba por su capital, Pataliputra. Allí un camino significaba agua y sombra antes que una superficie dura. La columna se llevó a Delhi en el siglo XIV en un carro tirado a mano y luego en barco."
+          },
+          "wiki": { "en": "Delhi-Topra pillar", "es": "Pilares de Ashoka" }
+        },
+        {
+          "id": "qin-straight-road",
+          "name": { "en": "The Straight Road of Qin", "es": "El Camino Recto de Qin" },
+          "at": [108.7, 36.3],
+          "cat": "street",
+          "type": "structure",
+          "date": "-212",
+          "place": { "en": "Ziwu Ridge, Shaanxi, China", "es": "Sierra de Ziwu, Shaanxi, China" },
+          "country": "CHN",
+          "text": {
+            "en": "General Meng Tian's men cut through hills and filled valleys to run a road from near the capital to the northern frontier, about 700 km. It was built in about two and a half years.",
+            "es": "Los hombres del general Meng Tian cortaron colinas y rellenaron valles para llevar un camino desde cerca de la capital hasta la frontera norte, unos 700 km. Se hizo en unos dos años y medio."
+          },
+          "details": {
+            "en": "The historian Sima Qian travelled the road a century later. He admired the work and blamed the general: the people were exhausted after years of war, he wrote, and Meng Tian had thought too little of their strength instead of helping the old and the orphans. Long stretches of the packed earth can still be followed along the ridges of Shaanxi and in Inner Mongolia, in places tens of metres wide. In some of them almost no trees grow, because the soil was rammed so hard.",
+            "es": "El historiador Sima Qian recorrió el camino un siglo después. Admiró la obra y culpó al general: la gente estaba agotada tras años de guerra, escribió, y Meng Tian no tuvo en cuenta sus fuerzas en vez de ayudar a los viejos y a los huérfanos. Largos tramos de la tierra apisonada todavía se pueden seguir por las lomas de Shaanxi y en Mongolia Interior, en algunos puntos con decenas de metros de ancho. En algunos casi no crecen árboles, de tan dura que quedó la tierra."
+          },
+          "how": {
+            "en": "Earth rammed layer by layer between cuts and embankments, by soldiers and by people sent to forced labour.",
+            "es": "Tierra apisonada capa por capa entre cortes y terraplenes, por soldados y por gente enviada a trabajos forzados."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Rammed earth", "es": "Tierra apisonada" }
+            },
+            {
+              "label": { "en": "Width", "es": "Ancho" },
+              "value": { "en": "Tens of metres in places", "es": "Decenas de metros en algunos tramos" }
+            }
+          ],
+          "wiki": { "en": "Zhidao (Qin dynasty)", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "79",
+      "title": { "en": "A street you can still read", "es": "Una calle que aún se puede leer" },
+      "text": {
+        "en": "When Vesuvius buries Pompeii, its streets stop in mid-use: ruts, raised pavements, stepping stones over the dirty water, and drops of iron where workers were filling a hole.",
+        "es": "Cuando el Vesubio sepulta Pompeya, sus calles quedan detenidas en pleno uso: surcos, aceras altas, piedras para cruzar sobre el agua sucia y gotas de hierro donde alguien tapaba un hueco."
+      },
+      "details": {
+        "en": "Most of Pompeii had no sewers under its streets. Overflow from the fountains, rain, bath water and whatever came out of the workshops ran down the roadway, and that is why the pavements stand so high. To cross, you used the stepping stones, set so that cart wheels could pass between them. The ruts and the scratches on the kerbs show how drivers moved, and the archaeologist Eric Poehler could even work out that many streets were one-way. The blocks wore out fast in narrow streets, and relaying them could close a street for months. So the town tried something nobody had expected: melted iron, poured into the ruts. His team found hundreds of iron drops and stains. Far to the east, the great streets of Syria's cities were a different thing altogether: wide, with columns, shops and roofs over the walkways, made for strolling as much as for carts.",
+        "es": "Casi toda Pompeya carecía de cloacas bajo las calles. El agua que rebosaba de las fuentes, la lluvia, el agua de los baños y lo que salía de los talleres corrían por la calzada, y por eso las aceras son tan altas. Para cruzar se usaban las piedras, puestas de modo que las ruedas pasaran entre ellas. Los surcos y las marcas en los bordillos muestran cómo circulaban las carretas, y el arqueólogo Eric Poehler pudo deducir que muchas calles eran de un solo sentido. Los bloques se gastaban rápido en las calles angostas, y cambiarlos podía cerrar una calle durante meses. Así que la ciudad probó algo que nadie esperaba: hierro fundido, vertido en los surcos. Su equipo halló cientos de gotas y manchas de hierro. Mucho más al este, las grandes calles de las ciudades de Siria eran otra cosa: anchas, con columnas, tiendas y techo sobre las aceras, hechas tanto para pasear como para las carretas."
+      },
+      "camera": { "lon": 25.8, "lat": 38.4, "zoom": 4.2 },
+      "places": [
+        {
+          "id": "pompeii-stepping-stones",
+          "name": { "en": "Pompeii's stepping stones", "es": "Las piedras para cruzar de Pompeya" },
+          "at": [14.487, 40.7502],
+          "cat": "street",
+          "type": "site",
+          "date": "79",
+          "place": { "en": "Via dell'Abbondanza, Pompeii, Italy", "es": "Via dell'Abbondanza, Pompeya, Italia" },
+          "country": "ITA",
+          "text": {
+            "en": "Big raised blocks across the roadway: you crossed with dry feet, while cart wheels passed through the gaps. The pavements beside them stand 30 cm or more above the street.",
+            "es": "Grandes bloques altos a través de la calzada: se cruzaba con los pies secos mientras las ruedas pasaban por los huecos. Las aceras de al lado están 30 cm o más por encima de la calle."
+          },
+          "details": {
+            "en": "Along the pavement there are holes cut through the kerb for tying up animals, stone benches, counters selling hot food, painted slogans for elections and chips of white marble that may have caught the moonlight. Each owner paid for the pavement in front, so its material changes from door to door: mortar here, crushed tile there, beaten earth in front of somebody who could not or would not pay. Wells of light at night were few. After dark you took a lamp, or an enslaved person carried it for you.",
+            "es": "En la acera hay agujeros en el bordillo para atar animales, bancos de piedra, mostradores de comida caliente, lemas electorales pintados y trocitos de mármol blanco que quizá brillaban con la luna. Cada dueño pagaba la acera de su frente, así que el material cambia de puerta en puerta: mortero aquí, teja molida allá, tierra apisonada ante quien no podía o no quería pagar. De noche había poca luz. Uno llevaba su lámpara, o la llevaba por él una persona esclavizada."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Polygonal blocks of lava", "es": "Bloques poligonales de lava" }
+            },
+            {
+              "label": { "en": "Width", "es": "Ancho" },
+              "value": {
+                "en": "Most roadways 2 to 4 m, the widest streets about 8 m in all",
+                "es": "Casi todas las calzadas de 2 a 4 m; las calles más anchas, unos 8 m en total"
+              }
+            }
+          ],
+          "wiki": { "en": "Via dell'Abbondanza (Pompeii)", "es": "Vía de la Abundancia" },
+          "whs": 829
+        },
+        {
+          "id": "pompeii-iron-repairs",
+          "name": { "en": "Ruts mended with iron", "es": "Surcos reparados con hierro" },
+          "at": [14.4835, 40.752],
+          "cat": "street",
+          "type": "site",
+          "date": "75",
+          "place": { "en": "Pompeii, Italy", "es": "Pompeya, Italia" },
+          "country": "ITA",
+          "text": {
+            "en": "Carts wore grooves deep into the lava blocks. In some streets workers poured in melted iron, perhaps with stone and pottery, a quick repair known from no other Roman town so far.",
+            "es": "Las carretas abrieron surcos hondos en los bloques de lava. En algunas calles se vertió hierro fundido, quizá con piedra y cerámica, un arreglo rápido que hasta ahora no se conoce en otra ciudad romana."
+          },
+          "details": {
+            "en": "The find was published in 2019 by Eric Poehler, Juliana van Roggen and Benjamin Crowther, who walked the streets and counted 434 iron spots and drips. Melting iron needs well over 1,100 degrees, and most scholars had believed that Romans could not pour it at all. Somebody carried the glowing metal through narrow streets and spilled some on the way. It was probably done by enslaved workers of the town or of a contractor. The eruption of AD 79 came when some of the repairs were still new.",
+            "es": "El hallazgo lo publicaron en 2019 Eric Poehler, Juliana van Roggen y Benjamin Crowther, que recorrieron las calles y contaron 434 manchas y gotas de hierro. Fundir hierro exige mucho más de 1100 grados, y casi todos los estudiosos creían que los romanos no podían verterlo. Alguien llevó el metal al rojo por calles angostas y derramó un poco en el camino. Probablemente lo hicieron trabajadores esclavizados de la ciudad o de un contratista. Cuando llegó la erupción del año 79, algunos arreglos todavía eran nuevos."
+          },
+          "wiki": { "en": "Pompeii", "es": "Pompeya" },
+          "whs": 829
+        },
+        {
+          "id": "apamea-colonnade",
+          "name": { "en": "Great Colonnade of Apamea", "es": "Gran Columnata de Apamea" },
+          "at": [36.403, 35.419],
+          "cat": "street",
+          "type": "structure",
+          "date": "115",
+          "place": { "en": "Apamea, near Hama, Syria", "es": "Apamea, cerca de Hama, Siria" },
+          "country": "SYR",
+          "text": {
+            "en": "A main street almost 2 km long, lined with columns, rebuilt after an earthquake in AD 115. Shoppers walked under a roof on each side while carts used the middle.",
+            "es": "Una calle principal de casi 2 km bordeada de columnas, reconstruida tras un terremoto en el año 115. La gente compraba bajo techo a cada lado mientras las carretas usaban el centro."
+          },
+          "details": {
+            "en": "Colonnaded streets were an idea of the Roman east: Antioch, Palmyra, Gerasa and Petra had them too. The roofed walkways gave shade in summer and shelter from winter rain, and rents from the shops helped the city. Over the centuries stalls crept out between the columns, and some historians see in this the beginnings of the covered market. Since 2011 the site has been torn by thousands of looters' pits dug during the war in Syria, clear to see in satellite pictures.",
+            "es": "Las calles con columnas fueron una idea del oriente romano: también las tuvieron Antioquía, Palmira, Gerasa y Petra. Las aceras techadas daban sombra en verano y abrigo de la lluvia en invierno, y el alquiler de las tiendas ayudaba a la ciudad. Con los siglos, los puestos fueron saliendo entre las columnas, y algunos historiadores ven ahí el comienzo del mercado cubierto. Desde 2011 el sitio está destrozado por miles de pozos de saqueadores, abiertos durante la guerra de Siria y bien visibles en las fotos de satélite."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Large limestone blocks", "es": "Grandes bloques de caliza" }
+            },
+            {
+              "label": { "en": "Width", "es": "Ancho" },
+              "value": { "en": "About 37 m with its walkways", "es": "Unos 37 m con sus aceras" }
+            }
+          ],
+          "wiki": { "en": "Great Colonnade at Apamea", "es": "Gran Columnata de Apamea" }
+        }
+      ],
+      "control": { "empire": null }
+    },
+    {
+      "date": "1186",
+      "title": { "en": "Stones and logs over the mud", "es": "Piedras y troncos sobre el barro" },
+      "text": {
+        "en": "From his palace window, King Philip II of France smells the mud stirred up by the carts and orders the main streets of Paris to be paved. Novgorod had walked on logs since the 900s.",
+        "es": "Desde la ventana de su palacio, el rey Felipe II de Francia huele el lodo que levantan las carretas y manda pavimentar las calles principales de París. Nóvgorod caminaba sobre troncos desde el siglo X."
+      },
+      "details": {
+        "en": "The story is told by Rigord, a monk who knew the king: in about 1186 the stench was so strong that Philip, unable to bear it, had the two great streets that crossed in the middle of the city laid with squared slabs. The rest of Paris stayed mud for centuries, and even the paved streets had a gutter down the middle where everything was thrown. Other cities had found their own answers. In the forests of the north, streets were made of split logs and replaced whenever they sank. In Hangzhou, brick and stone covered the streets, but a strip was left soft for galloping messengers. Córdoba's streets hid drains that carried off dirty water in the 10th century. Popular books also say that Baghdad's streets were tarred in the 700s and that all of Córdoba was paved and lit; they rarely name a source from the time, so treat those two claims with care.",
+        "es": "Lo cuenta Rigord, un monje que conoció al rey: hacia 1186 el hedor era tan fuerte que Felipe, sin poder soportarlo, hizo cubrir con losas cuadradas las dos grandes calles que se cruzaban en medio de la ciudad. El resto de París siguió siendo barro durante siglos, y hasta las calles pavimentadas tenían al centro un canal donde se echaba todo. Otras ciudades hallaron su propia respuesta. En los bosques del norte, las calles eran de troncos partidos que se cambiaban cuando se hundían. En Hangzhou, el ladrillo y la piedra cubrían las calles, pero se dejaba una franja blanda para los mensajeros al galope. Las calles de Córdoba escondían desagües para el agua sucia en el siglo X. Los libros populares dicen también que Bagdad tuvo calles alquitranadas en el siglo VIII y que toda Córdoba estaba pavimentada e iluminada; casi nunca citan una fuente de la época, así que conviene tomarlo con cautela."
+      },
+      "camera": { "lon": 50, "lat": 46, "zoom": 1.6 },
+      "places": [
+        {
+          "id": "novgorod-log-streets",
+          "name": { "en": "Novgorod's log streets", "es": "Las calles de troncos de Nóvgorod" },
+          "at": [31.272, 58.518],
+          "cat": "street",
+          "type": "site",
+          "date": "953",
+          "until": "1462",
+          "place": { "en": "Veliky Novgorod, Russia", "es": "Veliki Nóvgorod, Rusia" },
+          "country": "RUS",
+          "text": {
+            "en": "Archaeologists found 28 log pavements stacked one on another in one street, laid between 953 and 1462. Whenever the street sank in the mud, the town simply built a new one on top.",
+            "es": "En una sola calle los arqueólogos hallaron 28 pavimentos de troncos apilados, tendidos entre 953 y 1462. Cuando la calle se hundía en el barro, la ciudad hacía otra encima."
+          },
+          "details": {
+            "en": "Pine logs split in half were laid across long beams, flat side up. In wet, airless soil the wood kept its rings, so each street can be dated almost to the year, and everything lost between two pavements can be dated with it: shoes, toys, combs and more than 1,100 letters on birch bark. In them people ask for a loan, scold a brother, propose marriage; a boy called Onfim practised his alphabet and drew himself as a horseman. Moscow, too, had streets of wood until the 17th century and later.",
+            "es": "Se ponían troncos de pino partidos por la mitad, con la cara plana hacia arriba, sobre vigas largas. En el suelo húmedo y sin aire la madera conservó sus anillos, así que cada calle se fecha casi al año, y con ella todo lo que se perdió entre dos pavimentos: zapatos, juguetes, peines y más de 1100 cartas en corteza de abedul. En ellas la gente pide un préstamo, regaña a un hermano, propone matrimonio; un niño llamado Onfim practicaba el alfabeto y se dibujó como jinete. También Moscú tuvo calles de madera hasta el siglo XVII y después."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Split pine logs, flat side up", "es": "Troncos de pino partidos, con la cara plana arriba" }
+            },
+            {
+              "label": { "en": "Underneath", "es": "Debajo" },
+              "value": { "en": "Long beams, over the older streets", "es": "Vigas largas, sobre las calles anteriores" }
+            },
+            {
+              "label": { "en": "Width", "es": "Ancho" },
+              "value": { "en": "About 4 to 6 m", "es": "De 4 a 6 m, más o menos" }
+            }
+          ],
+          "wiki": { "en": "Novgorod Republic", "es": "Veliki Nóvgorod" },
+          "whs": 604
+        },
+        {
+          "id": "cordoba-streets-drains",
+          "name": { "en": "Córdoba's streets and drains", "es": "Calles y desagües de Córdoba" },
+          "at": [-4.7794, 37.879],
+          "cat": "drain",
+          "type": "site",
+          "date": "950",
+          "place": { "en": "Córdoba, Spain", "es": "Córdoba, España" },
+          "country": "ESP",
+          "text": {
+            "en": "Under the streets of the caliphs' walled city ran stone drains, probably built from the 10th century. Neighbours had to keep their own stretch of street clean and passable.",
+            "es": "Bajo las calles de la ciudad amurallada de los califas corrían desagües de piedra, hechos probablemente desde el siglo X. Cada vecino debía mantener limpio y libre su tramo de calle."
+          },
+          "details": {
+            "en": "A study by two Spanish archaeologists shows the difference between centre and edge. The walled medina had a network of sewers; in the wide new suburbs, latrines emptied into pits near the front door, often shared with next door. Muslim jurists wrote down who had to clean what, how far a balcony could stick out, and that nobody might let dirty water run across the public way. Parts of the drains went on working long after the Christian conquest of 1236.",
+            "es": "Un estudio de dos arqueólogos españoles muestra la diferencia entre el centro y las afueras. La medina amurallada tenía una red de cloacas; en los barrios nuevos, las letrinas vaciaban en pozos cerca de la puerta, muchas veces compartidos con la casa vecina. Los juristas musulmanes escribieron quién debía limpiar cada cosa, cuánto podía sobresalir un balcón y que nadie podía dejar correr agua sucia por la vía pública. Parte de los desagües siguió funcionando mucho después de la conquista cristiana de 1236."
+          },
+          "wiki": { "en": "Caliphate of Córdoba", "es": "Califato de Córdoba" },
+          "whs": 313
+        },
+        {
+          "id": "paris-paving-1186",
+          "name": { "en": "The first paving of Paris", "es": "El primer pavimento de París" },
+          "at": [2.3475, 48.859],
+          "cat": "street",
+          "type": "event",
+          "date": "1186",
+          "place": { "en": "Paris, France", "es": "París, Francia" },
+          "country": "FRA",
+          "text": {
+            "en": "Philip II has the two main streets paved with thick sandstone slabs about a metre across. Paving the rest took centuries: the owners along each street had to pay.",
+            "es": "Felipe II hace pavimentar las dos calles principales con gruesas losas de arenisca de casi un metro. El resto tardó siglos: tenían que pagar los dueños de cada calle."
+          },
+          "details": {
+            "en": "Later kings changed to smaller blocks, the pavés, about 20 cm a side, which paviours set in sand with a hammer and a rammer; the same trade, on its knees, lays them today. In a city of cartwheels the noise was tremendous, and straw was spread before the houses of the sick. The stones had another use: from 1588 to 1968, Parisians in revolt dug them up to throw and to pile into barricades. After May 1968 many streets of the Latin Quarter were covered with asphalt.",
+            "es": "Los reyes siguientes pasaron a bloques menores, los adoquines, de unos 20 cm de lado, que los empedradores asentaban en arena con martillo y pisón; el mismo oficio, de rodillas, los pone hoy. En una ciudad de ruedas el ruido era enorme, y ante las casas de los enfermos se esparcía paja. Las piedras tuvieron otro uso: de 1588 a 1968, los parisinos en revuelta las arrancaron para lanzarlas y hacer barricadas. Después de mayo de 1968, muchas calles del Barrio Latino se cubrieron de asfalto."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Sandstone slabs, later small blocks", "es": "Losas de arenisca, después adoquines" }
+            },
+            {
+              "label": { "en": "Underneath", "es": "Debajo" },
+              "value": { "en": "Sand", "es": "Arena" }
+            }
+          ],
+          "wiki": { "en": "Philip II of France", "es": "Felipe II de Francia" }
+        },
+        {
+          "id": "hangzhou-imperial-street",
+          "name": { "en": "Hangzhou's Imperial Street", "es": "La Calle Imperial de Hangzhou" },
+          "at": [120.169, 30.248],
+          "cat": "street",
+          "type": "site",
+          "date": "1200",
+          "place": { "en": "Hangzhou, China", "es": "Hangzhou, China" },
+          "country": "CHN",
+          "text": {
+            "en": "The main street of the Song capital, paved in brick and stone, ran for over 4 km past shops, teahouses and wine houses. Archaeologists have found its layers 2 m below today's street.",
+            "es": "La calle principal de la capital Song, pavimentada con ladrillo y piedra, corría más de 4 km entre tiendas, casas de té y tabernas. Los arqueólogos hallaron sus capas 2 m por debajo de la calle actual."
+          },
+          "details": {
+            "en": "The city was then called Lin'an and had perhaps a million people. The book of Marco Polo, who says he saw it under the Mongols, describes all its streets as paved with stone and brick, with drains to carry off the rain, so that you could go everywhere with clean feet. But the Great Khan's couriers could not gallop on paving, it adds, so a strip at the side was left as earth for their horses. Collectors came by boat to take the city's night soil and rubbish to the fields.",
+            "es": "La ciudad se llamaba entonces Lin'an y tenía quizá un millón de habitantes. El libro de Marco Polo, que dice haberla visto bajo los mongoles, cuenta que todas sus calles estaban pavimentadas con piedra y ladrillo, con desagües para la lluvia, y que se podía ir a todas partes con los pies limpios. Pero los correos del Gran Kan no podían galopar sobre el pavimento, añade, y a un lado se dejaba una franja de tierra para sus caballos. En barco se recogían los excrementos y la basura para llevarlos a los campos."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Bricks set on edge, and stone slabs", "es": "Ladrillos de canto y losas de piedra" }
+            }
+          ],
+          "wiki": { "en": "Hangzhou", "es": "Hangzhou" }
+        }
+      ]
+    },
+    {
+      "date": "1470",
+      "title": { "en": "Roads without wheels", "es": "Caminos sin ruedas" },
+      "text": {
+        "en": "The Incas join older roads into the Qhapaq Ñan, at least 30,000 km of paving, stairs and rope bridges, for feet and llamas. In the Americas, no wheels means roads can climb steps.",
+        "es": "Los incas unen caminos más antiguos en el Qhapaq Ñan: al menos 30 000 km de calzadas, escaleras y puentes de cuerda, para pies y llamas. En América, sin ruedas, un camino puede subir escalones."
+      },
+      "details": {
+        "en": "People in the Americas knew the wheel, and put it on small clay animals in Mexico, but they had no horses or oxen to pull a cart. So their roads were made for feet, and that changed everything: a road could go straight up a mountain by stairs, or cross a gorge on a bridge of grass. The Incas paid for theirs in labour. Each household owed the state a turn of work, the mit'a, and each community looked after its own stretch, its bridge and its roadside storehouses. Common people needed a reason to travel; the road belonged to the ruler. In Yucatán, Maya cities had built raised roads of white plaster, the sacbeob, that shone in the moonlight. In Chaco Canyon, ancestors of today's Pueblo peoples cut wide, straight roads through the desert, with stairs in the cliffs, some leading to no town we can find. Not every road is for getting somewhere: these were also for processions, for memory and for power.",
+        "es": "En América se conocía la rueda, y en México se la ponían a pequeños animales de barro, pero no había caballos ni bueyes para tirar de una carreta. Los caminos se hicieron para los pies, y eso lo cambió todo: un camino podía subir derecho una montaña con escaleras, o cruzar un cañón por un puente de paja. Los incas pagaban los suyos con trabajo. Cada familia debía al Estado un turno, la mita, y cada comunidad cuidaba su tramo, su puente y sus depósitos. La gente común necesitaba un motivo para viajar; el camino era del soberano. En Yucatán, las ciudades mayas habían hecho caminos elevados de estuco blanco, los sacbeob, que brillaban con la luna. En el cañón del Chaco, antepasados de los actuales pueblos Pueblo abrieron por el desierto caminos anchos y rectos, con escaleras en los barrancos, algunos sin un destino que conozcamos. No todo camino es para llegar a un sitio: estos eran también para las procesiones, la memoria y el poder."
+      },
+      "camera": { "lon": -88, "lat": 10, "zoom": 1.7 },
+      "control": {
+        "empire": { "hist": "Inca Empire", "year": 1500 }
+      },
+      "moves": [
+        {
+          "side": "road",
+          "path": [[-78.5, -0.2], [-79.0, -2.9], [-78.5, -7.16], [-76.82, -9.87], [-74.2, -13.16], [-71.98, -13.52], [-69.9, -15.8], [-68.6, -16.6], [-66.0, -21.5], [-65.4, -24.8], [-67.5, -28.5], [-69.3, -32.7], [-70.65, -33.45]],
+          "by": "land",
+          "label": { "en": "Main Andean road of the Qhapaq Ñan", "es": "Camino principal andino del Qhapaq Ñan" }
+        }
+      ],
+      "places": [
+        {
+          "id": "sacbe-coba-yaxuna",
+          "name": { "en": "White road from Cobá to Yaxuná", "es": "Camino blanco de Cobá a Yaxuná" },
+          "at": [-87.7361, 20.4946],
+          "cat": "street",
+          "type": "structure",
+          "date": "680",
+          "place": { "en": "Cobá, Quintana Roo, Mexico", "es": "Cobá, Quintana Roo, México" },
+          "country": "MEX",
+          "text": {
+            "en": "About 100 km long and some 8 m wide, the longest known Maya road: a raised bed of limestone rubble, finished in white plaster. Its name, sacbe, means 'white road'.",
+            "es": "De unos 100 km de largo y 8 m de ancho, es el camino maya más largo que se conoce: un terraplén de piedra caliza acabado con estuco blanco. Su nombre, sacbé, significa «camino blanco»."
+          },
+          "details": {
+            "en": "It was built around the end of the 600s, when Lady K'awiil Ajaw ruled Cobá. Archaeologists led by Traci Ardren suggest that she wanted a firm hold on Yaxuná, in the middle of the peninsula. Laser scans from the air, published in 2020, showed that the road is not quite straight: it bends to pass through towns that were already there. Maya people still use the word: some speak of a road in the sky, the Milky Way, as a sacbe too.",
+            "es": "Se hizo hacia el final del siglo VII, cuando la señora K'awiil Ajaw gobernaba Cobá. El equipo de la arqueóloga Traci Ardren propone que ella quería dominar Yaxuná, en el centro de la península. Unos escaneos láser desde el aire, publicados en 2020, mostraron que el camino no es del todo recto: se curva para pasar por pueblos que ya estaban allí. Los mayas siguen usando la palabra: algunos llaman también sacbé a un camino del cielo, la Vía Láctea."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "White lime plaster and fine crushed limestone", "es": "Estuco blanco de cal y caliza molida fina" }
+            },
+            {
+              "label": { "en": "Underneath", "es": "Debajo" },
+              "value": { "en": "Limestone boulders and rubble between two walls", "es": "Bloques y cascajo de caliza entre dos muros" }
+            },
+            {
+              "label": { "en": "Width", "es": "Ancho" },
+              "value": { "en": "About 8 m", "es": "Unos 8 m" }
+            }
+          ],
+          "wiki": { "en": "Sacbe", "es": "Sacbé" }
+        },
+        {
+          "id": "chaco-great-north-road",
+          "name": { "en": "Chaco's Great North Road", "es": "El Gran Camino del Norte de Chaco" },
+          "at": [-107.956, 36.07],
+          "cat": "street",
+          "type": "site",
+          "date": "1050",
+          "place": { "en": "Chaco Canyon, New Mexico, United States", "es": "Cañón del Chaco, Nuevo México, Estados Unidos" },
+          "country": "USA",
+          "text": {
+            "en": "A road about 9 m wide, for people who had neither carts nor pack animals. It runs almost due north from the great houses of Chaco to a canyon, and there it seems to end.",
+            "es": "Un camino de unos 9 m de ancho para gente que no tenía ni carretas ni animales de carga. Va casi derecho al norte desde las grandes casas de Chaco hasta un cañón, y allí parece terminar."
+          },
+          "details": {
+            "en": "The builders scraped the soil down to a hard surface and piled it at the edges, and where a cliff stood in the way they cut stairs instead of going round. Most of it can hardly be seen from the ground; aeroplane photographs showed it. For Pueblo people today, whose ancestors made it, north is the direction of the place where people came into this world, and many believe the road was sacred. Hopi, Zuni and other Pueblo nations, and the Navajo Nation around the canyon, still have ties to Chaco.",
+            "es": "Los constructores rasparon la tierra hasta una superficie dura y la amontonaron en los bordes, y donde había un barranco tallaron escaleras en vez de rodearlo. Desde el suelo casi no se ve; lo mostraron las fotos desde un avión. Para los pueblos Pueblo de hoy, cuyos antepasados lo hicieron, el norte es la dirección del lugar por donde la gente llegó a este mundo, y muchos creen que el camino era sagrado. Los hopis, los zuñis y otras naciones Pueblo, y la nación navajo que rodea el cañón, conservan lazos con Chaco."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Bare, scraped earth with low banks", "es": "Tierra raspada con bordes bajos" }
+            },
+            {
+              "label": { "en": "Width", "es": "Ancho" },
+              "value": { "en": "About 9 m", "es": "Unos 9 m" }
+            }
+          ],
+          "wiki": { "en": "Chaco Culture National Historical Park", "es": "Parque histórico nacional de la Cultura Chaco" },
+          "whs": 353
+        },
+        {
+          "id": "qhapaq-nan",
+          "name": { "en": "Qhapaq Ñan", "es": "Qhapaq Ñan" },
+          "at": [-76.8169, -9.8747],
+          "cat": "street",
+          "type": "structure",
+          "date": "1470",
+          "place": { "en": "Huánuco Pampa, Peru", "es": "Huánuco Pampa, Perú" },
+          "country": "PER",
+          "text": {
+            "en": "The Inca road system ran along the Andes and the coast through what are now six countries, with stone paving in the wet, causeways over bogs, stairs, walls and about a day's walk between inns.",
+            "es": "La red de caminos incas recorría los Andes y la costa por lo que hoy son seis países, con piedra donde llovía, terraplenes en los pantanos, escaleras, muros y posadas a un día de camino, más o menos."
+          },
+          "details": {
+            "en": "Much of it was older than the Incas, who took over roads of the Wari, Chimú and others and joined them. Engineers led the water across the road in small stone channels before it could do harm. Relay runners, the chasquis, waited in huts a few kilometres apart and could carry a message about 240 km in a day; by llama the same stretch took two weeks. After the conquest, iron-shod horses and carts broke the paving. Many Andean families still walk these paths to their fields and markets.",
+            "es": "Buena parte era anterior a los incas, que tomaron caminos de los huari, los chimú y otros, y los unieron. Los ingenieros hacían pasar el agua por canalitos de piedra antes de que hiciera daño. Los corredores de relevo, los chasquis, esperaban en chozas a pocos kilómetros unas de otras y podían llevar un mensaje unos 240 km en un día; con llamas, el mismo tramo tomaba dos semanas. Tras la conquista, los caballos herrados y las carretas rompieron el empedrado. Muchas familias andinas siguen usando estos caminos para ir a sus campos y mercados."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Stone, grass or bare sand, according to the land", "es": "Piedra, pasto o arena, según el terreno" }
+            },
+            {
+              "label": { "en": "Underneath", "es": "Debajo" },
+              "value": { "en": "Stone fill, retaining walls and small drains", "es": "Relleno de piedra, muros de contención y desagües" }
+            },
+            {
+              "label": { "en": "Width", "es": "Ancho" },
+              "value": { "en": "From 1 m to over 10 m, often 3 to 4 m", "es": "De 1 m a más de 10 m, a menudo de 3 a 4 m" }
+            }
+          ],
+          "wiki": { "en": "Inca road system", "es": "Caminos del Inca" },
+          "whs": 1459
+        },
+        {
+          "id": "qeswachaka",
+          "name": { "en": "Q'eswachaka", "es": "Q'eswachaka" },
+          "at": [-71.484, -14.3812],
+          "cat": "street",
+          "type": "structure",
+          "date": "1500",
+          "place": { "en": "Quehue, Canas, Cusco, Peru", "es": "Quehue, Canas, Cusco, Perú" },
+          "country": "PER",
+          "text": {
+            "en": "The last Inca rope bridge, about 30 m long, woven from grass. Every June, four Quechua communities cut down the old one and make a new one in three days, and hold a feast on the fourth.",
+            "es": "El último puente inca de cuerda, de unos 30 m, tejido con paja. Cada junio, cuatro comunidades quechuas cortan el viejo y hacen uno nuevo en tres días, y al cuarto hacen fiesta."
+          },
+          "details": {
+            "en": "Each family brings a rope of q'oya grass, twisted by hand, much of it by women. The thin ropes are twisted into thicker ones, and those are braided into six great cables, four for the floor and two for the hands. Men haul them across the gorge of the Apurímac and tie them to stone bases that may be as old as the Incas. Then two bridge masters work from both ends towards the middle. There is a steel bridge close by, but the communities, not the traffic, keep this one alive.",
+            "es": "Cada familia lleva una cuerda de paja q'oya torcida a mano, en gran parte por mujeres. Las cuerdas finas se tuercen en otras más gruesas, y estas se trenzan en seis grandes cables, cuatro para el suelo y dos para las manos. Los hombres los tienden sobre el cañón del Apurímac y los atan a bases de piedra que quizá son de tiempos incas. Luego dos maestros puenteros avanzan desde las dos orillas hacia el medio. Hay un puente de acero muy cerca, pero este lo mantienen vivo las comunidades, no el tránsito."
+          },
+          "how": {
+            "en": "Grass, water, hands and three days. No machines, no metal.",
+            "es": "Paja, agua, manos y tres días. Sin máquinas y sin metal."
+          },
+          "wiki": { "en": "Queshuachaca", "es": "Puente Queshuachaca" }
+        }
+      ]
+    },
+    {
+      "date": "1762",
+      "title": { "en": "Dust, dung and brooms", "es": "Polvo, estiércol y escobas" },
+      "text": {
+        "en": "Westminster takes paving away from householders and lays level stone with raised footways and gutters. In every big city, someone has to clear the dung: sweepers, porters, children.",
+        "es": "Westminster quita a los vecinos el cuidado de la calle y pone piedra pareja, aceras altas y cunetas. En toda gran ciudad alguien tiene que quitar el estiércol: barrenderos, cargadores, niños."
+      },
+      "details": {
+        "en": "Before 1762 each London householder paved, or did not pave, the strip before the door, and the result was a patchwork of humps and holes with a stinking channel down the middle. The new commissioners laid even stone, moved the gutters to the sides, raised the footway behind a kerb and took down the shop signs that creaked over people's heads. The pavement as we know it, a safe shelf for walkers, spread from there to other cities. But the streets still belonged to horses. A working horse drops something like 10 kg of dung a day, and big cities had horses by the tens of thousands. In dry weather it blew about as dust; in wet weather it was a brown soup that long skirts swept up. Farmers bought it while they could use it. The famous story that a newspaper of 1894 foretold London buried under dung seems to be a legend, but the smell was not. And there were cities that did it differently: in Kumasi, a visitor noted, each house burnt its rubbish every morning.",
+        "es": "Antes de 1762, en Londres cada vecino pavimentaba, o no, la franja frente a su puerta, y el resultado era un remiendo de lomos y huecos con un canal hediondo al centro. Los nuevos comisionados pusieron piedra pareja, llevaron las cunetas a los lados, alzaron la acera tras un bordillo y quitaron los letreros que crujían sobre las cabezas. La acera que conocemos, un estante seguro para caminar, pasó de allí a otras ciudades. Pero la calle seguía siendo de los caballos. Un caballo de trabajo deja unos 10 kg de estiércol al día, y las grandes ciudades tenían decenas de miles. Con tiempo seco volaba como polvo; con lluvia era una sopa parda que barrían las faldas largas. Los agricultores lo compraban mientras les servía. La famosa historia de que un diario de 1894 anunció un Londres sepultado en estiércol parece una leyenda, pero el olor no lo era. Y había ciudades que lo hacían de otro modo: en Kumasi, anotó un visitante, cada casa quemaba su basura todas las mañanas."
+      },
+      "camera": { "lon": 50, "lat": 40, "zoom": 1.2 },
+      "places": [
+        {
+          "id": "tokaido",
+          "name": { "en": "Tōkaidō", "es": "Tōkaidō" },
+          "at": [139.026, 35.192],
+          "cat": "street",
+          "type": "structure",
+          "date": "1601",
+          "place": { "en": "Hakone, Kanagawa, Japan", "es": "Hakone, Kanagawa, Japón" },
+          "country": "JPN",
+          "text": {
+            "en": "The coast road between Edo and Kyoto, about 500 km, with 53 post stations. People walked it: carts were banned on most of it, so the surface stayed good for feet and straw sandals.",
+            "es": "El camino costero entre Edo y Kioto, de unos 500 km, con 53 estaciones de posta. La gente lo recorría a pie: las carretas estaban prohibidas en casi todo el trayecto y el suelo se conservaba bien."
+          },
+          "details": {
+            "en": "Pines and cedars gave shade, and a mound with a tree marked each ri, about 4 km. The villages beside the road had to supply porters and horses, and to sweep and sand it before a lord came through with his hundreds of followers. Steep parts at Hakone were paved first with bamboo and then, in 1680, with stone. At the Hakone barrier guards checked guns going in and women going out, for the shogun kept the lords' wives in Edo as hostages. Worn-out sandals, of people and of horses, were gathered up and used as manure.",
+            "es": "Pinos y cedros daban sombra, y un montículo con un árbol marcaba cada ri, unos 4 km. Los pueblos junto al camino debían poner cargadores y caballos, y barrerlo y echarle arena antes de que pasara un señor con cientos de acompañantes. Las cuestas de Hakone se cubrieron primero con bambú y, en 1680, con piedra. En la barrera de Hakone los guardias buscaban armas que entraran y mujeres que salieran, pues el sogún guardaba en Edo como rehenes a las esposas de los señores. Las sandalias gastadas, de gente y de caballos, se recogían para abono."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Gravel and sand, with stone on the steep parts", "es": "Grava y arena, con piedra en las cuestas" }
+            },
+            {
+              "label": { "en": "Width", "es": "Ancho" },
+              "value": { "en": "About 5 to 9 m", "es": "De 5 a 9 m, más o menos" }
+            }
+          ],
+          "wiki": { "en": "Tōkaidō (road)", "es": "Tōkaidō" }
+        },
+        {
+          "id": "westminster-pavements",
+          "name": { "en": "The London pavement", "es": "La acera de Londres" },
+          "at": [-0.13, 51.5065],
+          "cat": "street",
+          "type": "event",
+          "date": "1762",
+          "place": { "en": "Westminster, London, United Kingdom", "es": "Westminster, Londres, Reino Unido" },
+          "country": "GBR",
+          "text": {
+            "en": "The Westminster Paving Act of 1762 set up paid commissioners in place of each householder. Flat stone for walkers, granite blocks for wheels, a kerb between: the modern street was born.",
+            "es": "La ley de pavimentación de Westminster de 1762 puso comisionados con presupuesto en lugar de cada vecino. Losas para caminar, adoquines de granito para las ruedas y un bordillo en medio: nacía la calle moderna."
+          },
+          "details": {
+            "en": "Raised footways were not new: Pompeii had them. What was new was that a public body laid them along whole streets, to one level, and paid for them with a tax on every house. The granite came by sea from Aberdeen, where men and boys dressed the blocks, or setts, by hand. Foreign visitors wrote home that in London you could walk without being splashed or crushed against a wall. Paris got its first pavements in the 1780s and few more until the 1820s; many towns in the world have none today.",
+            "es": "Las aceras altas no eran nuevas: Pompeya las tenía. Lo nuevo era que una entidad pública las hiciera a lo largo de calles enteras, a un mismo nivel, y las pagara con un impuesto a cada casa. El granito llegaba por mar desde Aberdeen, donde hombres y muchachos labraban a mano los adoquines. Los visitantes extranjeros escribían que en Londres se podía caminar sin salpicaduras y sin quedar aplastado contra un muro. París tuvo sus primeras aceras en la década de 1780 y pocas más hasta la de 1820; muchos pueblos del mundo no tienen ninguna hoy."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": {
+                "en": "Flagstones for people, granite setts for wheels",
+                "es": "Losas para la gente, adoquines de granito para las ruedas"
+              }
+            },
+            {
+              "label": { "en": "Underneath", "es": "Debajo" },
+              "value": { "en": "Sand and gravel", "es": "Arena y grava" }
+            }
+          ],
+          "wiki": { "en": "Sidewalk", "es": "Acera" }
+        },
+        {
+          "id": "kumasi-streets",
+          "name": { "en": "The streets of Kumasi", "es": "Las calles de Kumasi" },
+          "at": [-1.62, 6.697],
+          "cat": "street",
+          "type": "site",
+          "date": "1817",
+          "place": { "en": "Kumasi, Ghana", "es": "Kumasi, Ghana" },
+          "country": "GHA",
+          "text": {
+            "en": "In 1817 the British visitor Thomas Bowdich counted 27 named streets in the Asante capital, four of them half a mile long and very wide, laid out with stretched lines, each under a captain.",
+            "es": "En 1817 el visitante británico Thomas Bowdich contó 27 calles con nombre en la capital asante; cuatro medían unos 800 m y eran muy anchas. Se trazaban con cuerdas tensas y cada una tenía un jefe."
+          },
+          "details": {
+            "en": "He watched one being built, with a line stretched on each side to make it regular. Trees stood here and there for people to sit under, and houses showed the street an open front, carved and polished in red clay. The rubbish of each house was burnt every morning behind the street, he wrote, and indoor toilets, unlike those he knew at home, did not smell, because boiling water was poured down them daily. He also saw human sacrifice here and was horrified by it. British troops burnt Kumasi in 1874; the Asante built it again, and it is a city of millions.",
+            "es": "Vio hacer una, con una cuerda tensada a cada lado para que saliera derecha. Había árboles para sentarse a la sombra, y las casas mostraban a la calle un frente abierto, tallado y pulido en arcilla roja. La basura de cada casa se quemaba todas las mañanas detrás de la calle, escribió, y los baños interiores, a diferencia de los de su país, no olían, porque se les echaba agua hirviendo a diario. También presenció sacrificios humanos, que lo horrorizaron. Las tropas británicas quemaron Kumasi en 1874; los asante la reconstruyeron y hoy es una ciudad de millones."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Swept earth", "es": "Tierra barrida" }
+            },
+            {
+              "label": { "en": "Width", "es": "Ancho" },
+              "value": {
+                "en": "45 to 90 m for the four great streets, by Bowdich's estimate",
+                "es": "De 45 a 90 m las cuatro grandes, según Bowdich"
+              }
+            }
+          ],
+          "wiki": { "en": "Kumasi", "es": "Kumasi" }
+        },
+        {
+          "id": "crossing-sweepers",
+          "name": { "en": "Crossing sweepers", "es": "Barrenderos de cruce" },
+          "at": [-0.0985, 51.5137],
+          "cat": "street",
+          "type": "culture",
+          "date": "1851",
+          "place": { "en": "London, United Kingdom", "es": "Londres, Reino Unido" },
+          "country": "GBR",
+          "text": {
+            "en": "For a coin or for nothing, children, old people and the disabled swept a path through the dung so that others could cross clean. Hundreds of them worked London's streets.",
+            "es": "Por una moneda o por nada, niños, ancianos y personas con discapacidad barrían un paso entre el estiércol para que otros cruzaran limpios. En Londres lo hacían cientos de personas."
+          },
+          "details": {
+            "en": "The journalist Henry Mayhew talked with them in the 1850s. One group of boys near St Martin's shared their takings, chose a 'king' and turned somersaults for tips after the theatres closed. A regular corner was guarded for years, and could be left to a friend. The broom was a kind of licence: begging was a crime, sweeping was not. When asphalt, dustcarts and motor cars came, the job died out within a generation. In many cities today people still earn coins at the traffic lights, washing windscreens.",
+            "es": "El periodista Henry Mayhew habló con ellos en la década de 1850. Un grupo de muchachos cerca de St Martin's repartía las ganancias, elegía un «rey» y daba volteretas por unas monedas a la salida de los teatros. Una esquina fija se defendía durante años y se podía dejar a un amigo. La escoba era una especie de permiso: mendigar era delito, barrer no. Cuando llegaron el asfalto, los camiones de basura y los autos, el oficio desapareció en una generación. En muchas ciudades todavía hay gente que gana monedas en los semáforos limpiando parabrisas."
+          },
+          "wiki": { "en": "Crossing sweeper", "es": "" }
+        }
+      ],
+      "control": { "empire": null }
+    },
+    {
+      "date": "1816",
+      "title": { "en": "Small stones, well drained", "es": "Piedra chica y bien drenada" },
+      "text": {
+        "en": "In Bristol, John McAdam shows that a road needs no huge stones underneath: keep the earth dry, spread layers of small broken stone, and the wheels themselves will pack it hard.",
+        "es": "En Bristol, John McAdam muestra que un camino no necesita piedras enormes debajo: basta mantener seca la tierra y extender capas de piedra partida chica, que las mismas ruedas aprietan."
+      },
+      "details": {
+        "en": "By 1700 most of Europe's roads were worse than Rome's. In France the engineer Pierre Trésaguet found a cheaper way in the 1760s: a sloping bed of stones set on edge, with broken stone on top. Thomas Telford used big hand-set foundations too, and his roads were superb and costly. McAdam trusted the soil. If it is dry, he said, it will carry any weight, so raise the road above the water, curve it a little and cover it with about 25 cm of clean, angular stone. No piece should weigh more than six ounces, about 170 g; his surveyors carried scales, and people said that a stone was right if it fitted in the breaker's mouth. The method was cheap because hands were cheap. Women, children and old men from the workhouse sat by the road breaking stone with small hammers. In the colonies convicts did it, or villagers forced to work. By the 1830s 'macadam' was a word in many languages. It had one great fault, which nobody minded much until the car came: dust.",
+        "es": "Hacia 1700 casi todos los caminos de Europa eran peores que los de Roma. En Francia, el ingeniero Pierre Trésaguet halló una forma más barata en la década de 1760: una base inclinada de piedras de canto con piedra partida encima. Thomas Telford también usó grandes cimientos puestos a mano; sus caminos eran magníficos y caros. McAdam confió en el suelo. Si está seco, decía, aguanta cualquier peso: hay que alzar el camino sobre el agua, curvarlo un poco y cubrirlo con unos 25 cm de piedra limpia y angulosa. Ninguna debía pesar más de seis onzas, unos 170 g; sus inspectores llevaban balanza, y se decía que la piedra estaba bien si cabía en la boca del picapedrero. El método era barato porque las manos eran baratas. Mujeres, niños y ancianos de los asilos de pobres partían piedra junto al camino con martillos pequeños. En las colonias lo hacían los presos o aldeanos forzados. Hacia 1830 «macadam» ya era una palabra en muchos idiomas. Tenía un gran defecto que casi no molestó hasta que llegó el auto: el polvo."
+      },
+      "camera": { "lon": 85, "lat": 15, "zoom": 1 },
+      "moves": [
+        {
+          "side": "road",
+          "path": [[92.0, 22.4], [90.4, 23.8], [88.36, 22.57], [83.0, 25.3], [80.3, 26.45], [77.2, 28.65], [74.87, 31.63], [74.34, 31.55], [73.07, 33.6], [71.55, 34.0], [69.2, 34.5]],
+          "by": "land",
+          "label": { "en": "Grand Trunk Road", "es": "Grand Trunk Road" }
+        }
+      ],
+      "places": [
+        {
+          "id": "mcadam",
+          "name": { "en": "John Loudon McAdam", "es": "John Loudon McAdam" },
+          "at": [-2.5879, 51.4545],
+          "cat": "person",
+          "type": "person",
+          "date": "1816",
+          "life": ["1756", "1836"],
+          "place": { "en": "Bristol, England", "es": "Bristol, Inglaterra" },
+          "country": "GBR",
+          "text": {
+            "en": "A Scottish road surveyor who was put in charge of Bristol's toll roads in 1816. His recipe of thin layers of small broken stone changed roads all over the world.",
+            "es": "Inspector de caminos escocés, puesto a cargo de los caminos de peaje de Bristol en 1816. Su receta de capas delgadas de piedra partida chica cambió los caminos de todo el mundo."
+          },
+          "details": {
+            "en": "He had made money in New York as a young man, lost much of it, and spent years and his own savings travelling to look at bad roads. His book of 1816 was reprinted again and again. He took no patent, asked parliament for his expenses and got part of them. He also wanted road work to be a proper, honest profession, because the small toll trusts of his day were often run by somebody's cousin. Two centuries later, a layer of broken stone that locks together is still the heart of nearly every road.",
+            "es": "De joven hizo dinero en Nueva York, perdió buena parte y pasó años, con sus propios ahorros, viajando para mirar malos caminos. Su libro de 1816 se reimprimió muchas veces. No sacó patente; pidió al parlamento que le pagara sus gastos y recibió una parte. También quería que el trabajo de caminos fuera un oficio serio y honrado, porque los pequeños consorcios de peaje de su época solían estar en manos del primo de alguien. Dos siglos después, una capa de piedra partida que se traba sola sigue siendo el corazón de casi todos los caminos."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Stones of about 2 cm, packed by the traffic", "es": "Piedras de unos 2 cm, apretadas por el tránsito" }
+            },
+            {
+              "label": { "en": "Underneath", "es": "Debajo" },
+              "value": {
+                "en": "20 cm of stones up to 7.5 cm, on dry raised soil",
+                "es": "20 cm de piedras de hasta 7,5 cm, sobre tierra seca y elevada"
+              }
+            }
+          ],
+          "wiki": { "en": "John Loudon McAdam", "es": "John Loudon McAdam" }
+        },
+        {
+          "id": "old-great-north-road",
+          "name": { "en": "Old Great North Road", "es": "Antiguo Gran Camino del Norte" },
+          "at": [150.986, -33.372],
+          "cat": "street",
+          "type": "structure",
+          "date": "1826",
+          "end": "1836",
+          "place": { "en": "Wisemans Ferry, New South Wales, Australia", "es": "Wisemans Ferry, Nueva Gales del Sur, Australia" },
+          "country": "AUS",
+          "text": {
+            "en": "Convicts, some in leg irons, cut this road from Sydney towards the Hunter Valley between 1826 and 1836. Its stone walls and drains still stand in the bush.",
+            "es": "Presos deportados, algunos con grilletes, abrieron este camino de Sídney hacia el valle del Hunter entre 1826 y 1836. Sus muros y desagües de piedra siguen en pie en el monte."
+          },
+          "details": {
+            "en": "At Devine's Hill the men built walls more than 10 m high out of sandstone blocks, some weighing over half a tonne, without mortar. Gangs lived in huts beside the work, on bread and salt meat, and could be flogged for slackness. The land was the country of the Darug and Darkinjung peoples, and parts of the line followed tracks they had used for thousands of years; other colonial roads out of Sydney did the same. Soon a steamer to the Hunter was quicker, and the great road was hardly used. Neglect preserved it.",
+            "es": "En Devine's Hill los hombres levantaron muros de más de 10 m con bloques de arenisca, algunos de más de media tonelada, sin mortero. Las cuadrillas vivían en chozas junto a la obra, a pan y carne salada, y podían recibir azotes por flojos. Era tierra de los pueblos darug y darkinjung, y partes del trazado seguían sendas que ellos usaban desde hacía miles de años; lo mismo pasó con otros caminos coloniales que salían de Sídney. Pronto fue más rápido ir al Hunter en vapor y el gran camino casi no se usó. El abandono lo conservó."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Broken sandstone and gravel", "es": "Arenisca partida y grava" }
+            },
+            {
+              "label": { "en": "Underneath", "es": "Debajo" },
+              "value": {
+                "en": "Stone fill with culverts, behind dry walls",
+                "es": "Relleno de piedra con alcantarillas, tras muros en seco"
+              }
+            },
+            {
+              "label": { "en": "Width", "es": "Ancho" },
+              "value": { "en": "About 5 to 6 m", "es": "De 5 a 6 m, más o menos" }
+            }
+          ],
+          "wiki": { "en": "Great North Road (New South Wales)", "es": "" },
+          "whs": 1306
+        },
+        {
+          "id": "rebecca-riots",
+          "name": { "en": "The Rebecca Riots", "es": "Los disturbios de Rebeca" },
+          "at": [-4.719, 51.876],
+          "cat": "event",
+          "type": "event",
+          "date": "1839",
+          "until": "1843",
+          "place": { "en": "Efailwen, Carmarthenshire, Wales", "es": "Efailwen, Carmarthenshire, Gales" },
+          "country": "GBR",
+          "text": {
+            "en": "Welsh farmers paid at gate after gate to cart lime for their fields. At night men in women's dresses, led by a 'Rebecca', smashed the toll gates with axes, from 1839 to 1843.",
+            "es": "Los campesinos galeses pagaban peaje tras peaje para llevar cal a sus campos. De noche, hombres con vestidos de mujer, guiados por una «Rebeca», rompían las barreras a hachazos, de 1839 a 1843."
+          },
+          "details": {
+            "en": "Turnpike trusts, private boards that repaired a road and charged for it, ran some 30,000 km of English and Welsh roads. Tolls paid for smoother roads and faster coaches, and fell hardest on poor people with heavy carts. The name came from the Bible: may Rebekah's children possess the gate of those who hate them. A gatekeeper, Sarah Williams, was killed in 1843. A government inquiry found that the farmers were right about much of it, and the tolls were cut. The argument about who should pay for a road, its users or everybody, has never ended.",
+            "es": "Los consorcios de peaje, juntas privadas que reparaban un camino y cobraban por él, manejaban unos 30 000 km de caminos ingleses y galeses. Los peajes pagaban caminos más lisos y diligencias más rápidas, y pesaban más sobre los pobres con carretas cargadas. El nombre venía de la Biblia: que los hijos de Rebeca posean la puerta de sus enemigos. En 1843 murió una guardiana, Sarah Williams. Una investigación del gobierno dio en buena parte la razón a los campesinos, y los peajes bajaron. La discusión sobre quién debe pagar un camino, quien lo usa o todos, nunca ha terminado."
+          },
+          "wiki": { "en": "Rebecca Riots", "es": "" }
+        },
+        {
+          "id": "grand-trunk-road",
+          "name": { "en": "Grand Trunk Road", "es": "Grand Trunk Road" },
+          "at": [76.9905, 29.6857],
+          "cat": "street",
+          "type": "structure",
+          "date": "1839",
+          "place": { "en": "Karnal, Haryana, India", "es": "Karnal, Haryana, India" },
+          "country": "IND",
+          "text": {
+            "en": "One of Asia's oldest and longest roads, from Bengal to the Khyber. Sher Shah Suri renewed it in the 1540s with inns and wells; the British surfaced it with broken limestone from 1839.",
+            "es": "Uno de los caminos más antiguos y largos de Asia, de Bengala al Khyber. Sher Shah Suri lo renovó hacia 1540 con posadas y pozos; los británicos lo cubrieron con caliza partida desde 1839."
+          },
+          "details": {
+            "en": "Sher Shah's inns had separate kitchens for Hindus and Muslims and stood about two kos, some 6 km, apart; many of his successors' brick distance towers, the kos minars, still stand beside the traffic, one of them near here. The British wanted the road for troops and mail, and famine-relief camps and prisoners supplied part of the labour. The writer Rudyard Kipling called it a river of life. In 1947 refugees filled it in both directions as India and Pakistan were divided. Today lorries, tractors, buses and cows share it.",
+            "es": "Las posadas de Sher Shah tenían cocinas separadas para hindúes y musulmanes y estaban a unos dos kos, 6 km; muchas de las torres de ladrillo que sus sucesores pusieron para marcar las distancias, los kos minar, siguen en pie junto al tránsito, una de ellas cerca de aquí. Los británicos querían el camino para tropas y correo, y parte del trabajo lo hicieron presos y gente de los campos de ayuda por hambruna. El escritor Rudyard Kipling lo llamó un río de vida. En 1947 lo llenaron los refugiados en ambos sentidos, al dividirse la India y Pakistán. Hoy lo comparten camiones, tractores, buses y vacas."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Kankar, lumps of limestone, rammed wet", "es": "Kankar, trozos de caliza apisonados en húmedo" }
+            }
+          ],
+          "wiki": { "en": "Grand Trunk Road", "es": "Grand Trunk Road" }
+        }
+      ]
+    },
+    {
+      "date": "1870",
+      "title": { "en": "Asphalt, wood and bicycles", "es": "Asfalto, madera y bicicletas" },
+      "text": {
+        "en": "Newark, near New York, gets a first strip of sand asphalt. Quiet at last, cities think, and easy to sweep. Cyclists demand smooth roads, and cars will soon need them.",
+        "es": "Newark, cerca de Nueva York, estrena una franja de asfalto con arena. Por fin silencio, piensan las ciudades, y fácil de barrer. Los ciclistas exigen caminos lisos, y pronto los necesitarán los autos."
+      },
+      "details": {
+        "en": "Iron wheels on stone blocks made a roar that stopped conversation. Paris tried a surface of crushed natural asphalt rock, pressed hot, in 1854 and on a busy street in 1858; London followed in 1869. In America the Belgian chemist Edward De Smedt mixed asphalt with sand, in Newark in 1870, and then in Washington with pitch from a lake in Trinidad. Some streets tried wooden blocks set on end instead: wonderfully quiet, but slippery in the rain, and they soaked up horse urine and swelled. Later asphalt came from oil refineries, as what is left when petrol has been taken out, and that made it cheap. The first people to shout for better country roads were cyclists, not motorists. Then cars arrived, with rubber tyres that sucked the dust out of macadam and threw it over fields and washing. Engineers sprayed oil, sea water and tar. The answer was to glue the stones together. It still is: nearly every paved road today is broken stone held by about 5 per cent of black, sticky bitumen.",
+        "es": "Las ruedas de hierro sobre adoquines hacían un estruendo que impedía conversar. París probó una superficie de roca asfáltica molida y prensada en caliente, en 1854 y en una calle concurrida en 1858; Londres la siguió en 1869. En Estados Unidos, el químico belga Edward De Smedt mezcló asfalto con arena, en Newark en 1870, y luego en Washington con brea de un lago de Trinidad. Otras calles probaron bloques de madera puestos de punta: silenciosos, pero resbalosos con la lluvia, y absorbían la orina de los caballos y se hinchaban. Más tarde el asfalto salió de las refinerías, como lo que queda del petróleo al sacar la gasolina, y eso lo hizo barato. Los primeros en exigir mejores caminos rurales fueron los ciclistas, no los automovilistas. Luego llegaron los autos, con llantas de goma que chupaban el polvo del macadam y lo lanzaban sobre campos y ropa tendida. Los ingenieros rociaron aceite, agua de mar y alquitrán. La solución fue pegar las piedras. Sigue siéndolo: casi todo camino pavimentado es piedra partida unida con un 5 por ciento de betún negro y pegajoso."
+      },
+      "camera": { "lon": -42, "lat": 33, "zoom": 2 },
+      "places": [
+        {
+          "id": "newark-asphalt",
+          "name": { "en": "Sheet asphalt", "es": "Pavimento de asfalto" },
+          "at": [-74.1735, 40.7318],
+          "cat": "street",
+          "type": "invention",
+          "date": "1870",
+          "place": {
+            "en": "William Street, Newark, New Jersey, United States",
+            "es": "William Street, Newark, Nueva Jersey, Estados Unidos"
+          },
+          "country": "USA",
+          "text": {
+            "en": "Edward De Smedt's strip before Newark's city hall in 1870 was among the first asphalt roads in the United States. Six years later Pennsylvania Avenue in Washington had it too.",
+            "es": "La franja que Edward De Smedt puso ante el ayuntamiento de Newark en 1870 fue de las primeras de asfalto en Estados Unidos. Seis años después lo tuvo la avenida Pennsylvania, en Washington."
+          },
+          "details": {
+            "en": "It had no joints, so nothing could hide in it: a machine with a round brush or a boy with a scraper could clean it. Doctors who had come to fear germs praised it. Horses slipped and fell on it when it was wet, and residents complained that carriages now went too fast. Rich streets were done first. Poor ones waited, and in New York's crowded tenement quarters asphalt was laid partly for health and partly, people said, because it gave rioters no stones to throw.",
+            "es": "No tenía juntas, así que nada podía esconderse en ella: la limpiaba una máquina de cepillo redondo o un muchacho con una pala. Los médicos, que ya temían a los microbios, la elogiaron. Mojada, hacía resbalar y caer a los caballos, y los vecinos se quejaban de que los carruajes iban ahora demasiado rápido. Primero se hicieron las calles ricas. Las pobres esperaron, y en los barrios apretados de Nueva York se puso asfalto en parte por salud y en parte, se decía, porque no daba piedras que lanzar en los disturbios."
+          },
+          "wiki": { "en": "Asphalt concrete", "es": "Mezcla asfáltica" }
+        },
+        {
+          "id": "pitch-lake",
+          "name": { "en": "Pitch Lake", "es": "Lago de La Brea" },
+          "at": [-61.6281, 10.2326],
+          "cat": "street",
+          "type": "place",
+          "date": "1876",
+          "place": { "en": "La Brea, Trinidad and Tobago", "es": "La Brea, Trinidad y Tobago" },
+          "country": "TTO",
+          "text": {
+            "en": "The world's largest natural lake of asphalt, about 40 hectares. From the 1870s it paved streets in Washington, New York, London and beyond. You can walk on most of it.",
+            "es": "El mayor lago natural de asfalto del mundo, de unas 40 hectáreas. Desde la década de 1870 sirvió para pavimentar calles en Washington, Nueva York, Londres y otras ciudades. Se puede caminar sobre casi todo."
+          },
+          "details": {
+            "en": "Indigenous people knew it long before Walter Raleigh used its pitch in 1595 to mend his leaking ships. For decades men dug it with mattocks in the sun, in lumps they carried on their heads to small rail wagons; the hole they left closed again within days as fresh pitch crept in. The money went mostly to foreign companies, and in 1937 Trinidad's oilfield workers rose up over their pay. Old trees, tools and bones come up out of it, preserved. Pitch from the lake is still sold for roads and runways.",
+            "es": "Los pueblos indígenas lo conocían mucho antes de que Walter Raleigh usara su brea, en 1595, para reparar sus barcos. Durante décadas los hombres la sacaron con azadones bajo el sol, en trozos que llevaban en la cabeza hasta unos vagones; el hueco se cerraba en pocos días con brea nueva. El dinero iba sobre todo a compañías extranjeras, y en 1937 los obreros petroleros de Trinidad se alzaron por sus salarios. De él salen árboles, herramientas y huesos antiguos, bien conservados. Su brea todavía se vende para carreteras y pistas de aterrizaje."
+          },
+          "wiki": { "en": "Pitch Lake", "es": "Lago de asfalto de La Brea" }
+        },
+        {
+          "id": "league-american-wheelmen",
+          "name": { "en": "The Good Roads movement", "es": "El movimiento por los buenos caminos" },
+          "at": [-71.3128, 41.4901],
+          "cat": "transport",
+          "type": "institution",
+          "date": "1880",
+          "place": { "en": "Newport, Rhode Island, United States", "es": "Newport, Rhode Island, Estados Unidos" },
+          "country": "USA",
+          "text": {
+            "en": "Tired of mud and ruts, cyclists formed the League of American Wheelmen in 1880 and campaigned for paved country roads, twenty years before most people had seen a car.",
+            "es": "Cansados del barro y los surcos, los ciclistas fundaron en 1880 la Liga de Ciclistas Estadounidenses y pidieron caminos rurales pavimentados, veinte años antes de que casi nadie viera un auto."
+          },
+          "details": {
+            "en": "They published maps, a magazine called Good Roads, and pictures of wagons stuck to the axle. Farmers were suspicious, since they paid the taxes, until they saw how much a bad road cost them in horses and spoiled fruit. In 1894 the League shut its doors to Black members. Cyclists such as Kittie Knox, a Boston seamstress who had joined before that, went on riding and made the ban look foolish. In Britain and France, too, touring cyclists put up the first signs warning of steep hills.",
+            "es": "Publicaron mapas, una revista llamada Good Roads y fotos de carretas hundidas hasta el eje. Los agricultores desconfiaban, porque ellos pagaban los impuestos, hasta que vieron cuánto les costaba un mal camino en caballos y fruta perdida. En 1894 la Liga cerró la puerta a los socios negros. Ciclistas como Kittie Knox, una costurera de Boston que ya era socia, siguieron pedaleando y dejaron en ridículo la prohibición. También en Gran Bretaña y Francia los ciclistas viajeros pusieron las primeras señales de cuesta peligrosa."
+          },
+          "wiki": { "en": "Good Roads Movement", "es": "" }
+        },
+        {
+          "id": "tarmac",
+          "name": { "en": "Tarmac", "es": "Tarmac" },
+          "at": [-1.123, 52.936],
+          "cat": "street",
+          "type": "invention",
+          "date": "1902",
+          "place": { "en": "Radcliffe Road, Nottingham, England", "es": "Radcliffe Road, Nottingham, Inglaterra" },
+          "country": "GBR",
+          "text": {
+            "en": "The surveyor Edgar Hooley saw a patch of road without dust or ruts: tar had spilled from a barrel and someone had covered it with furnace slag. He patented the mix in 1902.",
+            "es": "El inspector Edgar Hooley vio un trozo de camino sin polvo ni surcos: se había derramado un barril de alquitrán y alguien lo había tapado con escoria de horno. Patentó la mezcla en 1902."
+          },
+          "details": {
+            "en": "Radcliffe Road in Nottingham was one of the first places laid with it. Hooley was a poor salesman, and Alfred Hickman, the owner of a steelworks with mountains of slag to get rid of, took over the company. Coal tar has since been dropped from new roads in most countries, because it can cause cancer; the men who heated and raked it breathed its smoke for a lifetime. What people call tarmac today, on roads and at airports, is nearly always asphalt from oil.",
+            "es": "Radcliffe Road, en Nottingham, fue uno de los primeros lugares donde se usó. Hooley vendía mal, y se quedó con la empresa Alfred Hickman, dueño de una acería con montañas de escoria por eliminar. El alquitrán de hulla ya no se usa en caminos nuevos en casi ningún país, porque puede causar cáncer; los hombres que lo calentaban y extendían respiraron su humo toda la vida. Lo que hoy se llama tarmac, en calles y aeropuertos, es casi siempre asfalto de petróleo."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Slag coated in hot tar, rolled", "es": "Escoria cubierta de alquitrán caliente y aplanada" }
+            }
+          ],
+          "wiki": { "en": "Tarmacadam", "es": "Macadam alquitranado" }
+        }
+      ]
+    },
+    {
+      "date": "1914",
+      "title": { "en": "Learning to share the street", "es": "Aprender a compartir la calle" },
+      "text": {
+        "en": "On 5 August 1914 electric lights begin to direct traffic at a corner in Cleveland. Streets where children played become places with rules, and walkers are told to keep to the edge.",
+        "es": "El 5 de agosto de 1914 unas luces eléctricas empiezan a dirigir el tránsito en una esquina de Cleveland. Las calles donde jugaban los niños se llenan de reglas, y a quien camina se le pide ir por la orilla."
+      },
+      "details": {
+        "en": "For thousands of years a street had been a place to walk, trade, play and argue, with carts pushing through at the speed of a horse. Cars were four or five times as fast. In the 1920s they killed tens of thousands of people in the United States alone, many of them children, and crowds in some cities marched against them. Car clubs and dealers answered with a new idea: the street is for cars, and a person who steps out anywhere is a 'jaywalker', a country fool. Within a generation it had become the law and the habit. The tools of order came one by one, borrowed from railways and seaports: white lines, stop signs, red and green lights, one-way streets, police in white gloves. Countries agreed on four danger signs in Paris in 1909, and on a much longer list in Vienna in 1968. The rules saved many lives. They also settled, almost without a vote, who the street was for.",
+        "es": "Durante miles de años la calle fue un lugar para caminar, vender, jugar y discutir, con carretas que se abrían paso a la velocidad de un caballo. Los autos iban cuatro o cinco veces más rápido. En la década de 1920 mataron a decenas de miles de personas solo en Estados Unidos, muchas de ellas niños, y en algunas ciudades hubo marchas en su contra. Los clubes y vendedores de autos respondieron con una idea nueva: la calle es de los autos, y quien cruza por cualquier parte es un «jaywalker», un tonto de pueblo. En una generación era ley y costumbre. Las herramientas del orden llegaron una a una, prestadas de trenes y puertos: líneas blancas, señales de alto, luces roja y verde, calles de un solo sentido, policías de guantes blancos. Los países acordaron cuatro señales de peligro en París en 1909, y una lista mucho más larga en Viena en 1968. Las reglas salvaron muchas vidas. También decidieron, casi sin votación, de quién era la calle."
+      },
+      "camera": { "lon": -50, "lat": 46, "zoom": 1.7 },
+      "places": [
+        {
+          "id": "bridget-driscoll",
+          "name": { "en": "Bridget Driscoll", "es": "Bridget Driscoll" },
+          "at": [-0.075, 51.422],
+          "cat": "safety",
+          "type": "event",
+          "date": "1896",
+          "place": { "en": "Crystal Palace, London, United Kingdom", "es": "Crystal Palace, Londres, Reino Unido" },
+          "country": "GBR",
+          "text": {
+            "en": "A labourer's wife from Croydon, the first pedestrian known to have been killed by a petrol car in Britain, on 17 August 1896. The car was going at about the speed of a jogger.",
+            "es": "Esposa de un jornalero de Croydon, es la primera peatona que se sabe que murió atropellada por un auto a gasolina en Gran Bretaña, el 17 de agosto de 1896. El auto iba a la velocidad de un trote."
+          },
+          "details": {
+            "en": "She was in her forties and had come with her teenage daughter May to a fair in the grounds. The car was one of three giving rides. Witnesses said that the driver, Arthur Edsall, shouted and rang a bell, and that she stood still, bewildered; most people had never met a machine like it. The jury took six hours and called it an accident. In Ireland the scientist Mary Ward had already died in 1869 under a steam carriage. Since then motor vehicles have killed tens of millions of people.",
+            "es": "Tenía unos cuarenta años y había ido con su hija adolescente, May, a una feria en los jardines. El auto era uno de tres que daban paseos. Los testigos dijeron que el conductor, Arthur Edsall, gritó y tocó una campana, y que ella se quedó quieta, desconcertada; casi nadie había visto una máquina así. El jurado deliberó seis horas y lo llamó accidente. En Irlanda, la científica Mary Ward ya había muerto en 1869 bajo un vehículo de vapor. Desde entonces los vehículos de motor han matado a decenas de millones de personas."
+          },
+          "wiki": { "en": "Death of Bridget Driscoll", "es": "" }
+        },
+        {
+          "id": "jaywalking",
+          "name": { "en": "Jaywalking", "es": "La prohibición de cruzar" },
+          "at": [-94.5786, 39.0997],
+          "cat": "safety",
+          "type": "event",
+          "date": "1912",
+          "place": { "en": "Kansas City, Missouri, United States", "es": "Kansas City, Misuri, Estados Unidos" },
+          "country": "USA",
+          "text": {
+            "en": "Among the first laws against crossing the street where you like. 'Jay' meant a clumsy country visitor; car clubs used the insult to teach walkers that the roadway was no longer theirs.",
+            "es": "Una de las primeras leyes contra cruzar la calle por donde uno quiera. «Jay» era un forastero torpe; los clubes de autos usaron la burla para enseñar que la calzada ya no era de quien camina."
+          },
+          "details": {
+            "en": "In some cities boy scouts handed out cards, and actors dressed as clowns were bumped by cars in parades to make people laugh at the old way of crossing. The historian Peter Norton has shown how hard the motor business worked at it. Later the law was used unevenly: in New York, where the overwhelming majority of tickets went to Black and Latino people, crossing against the light stopped being an offence in 2025. In Britain it was never one on ordinary streets.",
+            "es": "En algunas ciudades los niños exploradores repartían tarjetas, y en los desfiles unos autos empujaban a actores vestidos de payasos para que la gente se riera de la vieja forma de cruzar. El historiador Peter Norton mostró cuánto se esforzó en ello el negocio del automóvil. Después la ley se aplicó de forma desigual: en Nueva York, donde la inmensa mayoría de las multas era para personas negras y latinas, cruzar en rojo dejó de ser falta en 2025. En Gran Bretaña nunca lo fue en las calles comunes."
+          },
+          "wiki": { "en": "Jaywalking", "es": "Cruce imprudente de peatones" }
+        },
+        {
+          "id": "cleveland-traffic-light",
+          "name": { "en": "Cleveland's electric signal", "es": "El semáforo eléctrico de Cleveland" },
+          "at": [-81.6145, 41.5042],
+          "cat": "safety",
+          "type": "invention",
+          "date": "1914",
+          "place": {
+            "en": "Euclid Avenue and East 105th Street, Cleveland, Ohio, United States",
+            "es": "Euclid Avenue y East 105th Street, Cleveland, Ohio, Estados Unidos"
+          },
+          "country": "USA",
+          "text": {
+            "en": "Widely regarded as the first electric traffic signal: red and green lamps on four posts, switched by hand from a booth. Salt Lake City had a policeman's home-made one by 1912.",
+            "es": "Se suele considerar el primer semáforo eléctrico: lámparas rojas y verdes en cuatro postes, manejadas a mano desde una caseta. Salt Lake City tenía ya en 1912 uno casero, hecho por un policía."
+          },
+          "details": {
+            "en": "The design was James Hoge's, wired so that it could never show green both ways at once. The operator could also turn every light red to let a fire engine pass. A yellow light was added by a Detroit policeman, William Potts, in 1920. Garrett Morgan, a Black inventor and businessman in Cleveland, patented a T-shaped signal with a warning stage in 1923, after seeing a bad crash. London had tried a gas-lit signal by Parliament in 1868, until it blew up in a policeman's face. Red means stop because railways used it so. About one man in twelve cannot easily tell red from green, so the red lamp always hangs at the same end.",
+            "es": "El diseño era de James Hoge, cableado para que nunca diera verde en los dos sentidos a la vez. El operador podía además poner todo en rojo para dejar pasar a los bomberos. La luz amarilla la añadió un policía de Detroit, William Potts, en 1920. Garrett Morgan, inventor y empresario negro de Cleveland, patentó en 1923 una señal en forma de T con una fase de aviso, tras ver un choque grave. Londres había probado en 1868 una señal de gas junto al Parlamento, hasta que explotó en la cara de un policía. El rojo significa alto porque así lo usaban los trenes. Cerca de uno de cada doce hombres distingue mal el rojo del verde, y por eso la luz roja va siempre en el mismo extremo."
+          },
+          "wiki": { "en": "Traffic light", "es": "Semáforo" }
+        }
+      ]
+    },
+    {
+      "date": "1956",
+      "title": { "en": "Motorways and what they cut", "es": "Las autopistas y lo que cortaron" },
+      "text": {
+        "en": "In 1956 the United States pays for 66,000 km of interstate highways. In city after city the route runs through Black and poor neighbourhoods, and over a million people lose their homes.",
+        "es": "En 1956 Estados Unidos financia 66 000 km de autopistas interestatales. En una ciudad tras otra el trazado pasa por barrios negros y pobres, y más de un millón de personas pierden su casa."
+      },
+      "details": {
+        "en": "A motorway is a street with nearly everything taken out: no walkers, no shops, no crossings, no doors. Italy opened the first one for cars only in 1924, and Germany followed. The idea is safe and fast between cities. Inside them it did great harm. Land was cheapest where people had been kept poor, and planners marked those blocks as slums and drew the line through them. Rondo in St Paul, Tremé in New Orleans, Overtown in Miami, Black Bottom in Detroit: streets of shops, churches and music, home to Black families whom other districts would not accept, were cut in two or erased. The government's own figures say that more than a million people were moved between 1957 and 1977. Rich neighbourhoods fought back and often won; the French Quarter kept its riverfront. New lanes fill up: easier driving brings more driving, which engineers call induced demand. São Paulo, Cairo, Lagos and Mumbai built their own flyovers past people's windows, and some cities have begun to pull theirs down.",
+        "es": "Una autopista es una calle a la que se le quitó casi todo: ni peatones, ni tiendas, ni cruces, ni puertas. Italia abrió en 1924 la primera solo para autos, y siguió Alemania. Entre ciudades la idea es segura y rápida. Dentro de ellas hizo mucho daño. La tierra era más barata donde se había mantenido pobre a la gente, y los planificadores marcaban esas manzanas como tugurios y trazaban la línea por ahí. Rondo en St. Paul, Tremé en Nueva Orleans, Overtown en Miami, Black Bottom en Detroit: calles de tiendas, iglesias y música, hogar de familias negras que otros barrios no aceptaban, quedaron partidas o borradas. Según el propio gobierno, más de un millón de personas fueron desplazadas entre 1957 y 1977. Los barrios ricos se defendieron y a menudo ganaron; el Barrio Francés conservó su ribera. Los carriles nuevos se llenan: manejar más fácil atrae más autos, lo que los ingenieros llaman demanda inducida. São Paulo, El Cairo, Lagos y Bombay hicieron sus viaductos junto a las ventanas de la gente, y algunas ciudades ya empezaron a derribar los suyos."
+      },
+      "camera": { "lon": -42, "lat": 15, "zoom": 1.3 },
+      "places": [
+        {
+          "id": "autostrada-dei-laghi",
+          "name": { "en": "Autostrada dei Laghi", "es": "Autostrada dei Laghi" },
+          "at": [9.03, 45.57],
+          "cat": "street",
+          "type": "structure",
+          "date": "1924",
+          "place": { "en": "Lainate, north of Milan, Italy", "es": "Lainate, al norte de Milán, Italia" },
+          "country": "ITA",
+          "text": {
+            "en": "Opened in September 1924 between Milan and Varese, it is widely considered the first motorway: a concrete toll road for motor vehicles only. Italy then had fewer than 100,000 cars.",
+            "es": "Abierta en septiembre de 1924 entre Milán y Varese, se suele considerar la primera autopista: un camino de concreto, de peaje y solo para vehículos de motor. Italia tenía entonces menos de 100 000 autos."
+          },
+          "details": {
+            "en": "The engineer Piero Puricelli had to persuade people that a road with no carts, no bicycles and no villages made sense. It had one lane each way and closed at night, when the tollmen, who saluted each car, went home. Others claim the title: Berlin's AVUS, opened in 1921, was partly a race track, and a parkway on Long Island was private. Today the world's longest motorway network is China's, nearly all of it built since 1990.",
+            "es": "El ingeniero Piero Puricelli tuvo que convencer a la gente de que tenía sentido un camino sin carretas, sin bicicletas y sin pueblos. Tenía un carril por sentido y cerraba de noche, cuando se iban a casa los cobradores, que saludaban a cada auto. Otros disputan el título: la AVUS de Berlín, abierta en 1921, era en parte pista de carreras, y una vía de Long Island era privada. Hoy la red de autopistas más larga del mundo es la de China, casi toda hecha desde 1990."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Concrete slabs, 18 to 20 cm thick", "es": "Losas de concreto de 18 a 20 cm" }
+            },
+            {
+              "label": { "en": "Width", "es": "Ancho" },
+              "value": { "en": "8 to 10 m, one lane each way", "es": "De 8 a 10 m, un carril por sentido" }
+            }
+          ],
+          "wiki": { "en": "Autostrada A8 (Italy)", "es": "Autopista A8 (Italia)" }
+        },
+        {
+          "id": "autobahn",
+          "name": { "en": "Autobahn", "es": "Autobahn" },
+          "at": [7.0, 50.84],
+          "cat": "street",
+          "type": "structure",
+          "date": "1932",
+          "place": { "en": "Between Cologne and Bonn, Germany", "es": "Entre Colonia y Bonn, Alemania" },
+          "country": "DEU",
+          "text": {
+            "en": "The Cologne to Bonn motorway opened in 1932, before Hitler took power; Nazi propaganda later claimed the idea. In the war, Jewish people and prisoners were forced to build the network.",
+            "es": "La autopista de Colonia a Bonn se abrió en 1932, antes de que Hitler tomara el poder; la propaganda nazi se adueñó luego de la idea. En la guerra se obligó a personas judías y a prisioneros a construir la red."
+          },
+          "details": {
+            "en": "Konrad Adenauer, then mayor of Cologne, opened it. The Nazis renamed it an ordinary road so that they could open 'the first' themselves in 1935. The works never gave as many jobs as they boasted: about 125,000 men at the peak, on hard shifts and low pay, in camps where some went on strike and were arrested. From 1939 Polish Jews, and then prisoners of war, were made to dig, underfed and beaten, in dozens of roadside camps. Few Germans owned a car, and in the early 1940s some stretches were opened to bicycles.",
+            "es": "La inauguró Konrad Adenauer, entonces alcalde de Colonia. Los nazis la rebajaron a carretera común para poder abrir ellos «la primera» en 1935. Las obras nunca dieron tanto empleo como presumían: unos 125 000 hombres en su mejor momento, con turnos duros y mala paga, en campamentos donde algunos hicieron huelga y fueron detenidos. Desde 1939 se obligó a cavar a judíos polacos y luego a prisioneros de guerra, mal alimentados y golpeados, en decenas de campos junto al camino. Pocos alemanes tenían auto, y a comienzos de la década de 1940 algunos tramos se abrieron a las bicicletas."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Concrete slabs with joints", "es": "Losas de concreto con juntas" }
+            }
+          ],
+          "wiki": { "en": "Autobahn", "es": "Autobahn" }
+        },
+        {
+          "id": "rondo-st-paul",
+          "name": { "en": "Rondo, cut by I-94", "es": "Rondo, partido por la I-94" },
+          "at": [-93.137, 44.9535],
+          "cat": "event",
+          "type": "place",
+          "date": "1956",
+          "until": "1968",
+          "place": { "en": "St Paul, Minnesota, United States", "es": "St. Paul, Minnesota, Estados Unidos" },
+          "country": "USA",
+          "text": {
+            "en": "Before the war half of St Paul's Black residents lived around Rondo Avenue. From 1956 the I-94 motorway took the avenue itself, with hundreds of homes and businesses.",
+            "es": "Antes de la guerra, la mitad de la población negra de St. Paul vivía en torno a la avenida Rondo. Desde 1956 la autopista I-94 se llevó la avenida misma, con cientos de casas y negocios."
+          },
+          "details": {
+            "en": "There was another possible route, along unused railway land to the north. The residents' association could not change the line, but it did get the road put in a trench instead of up in the air. The Reverend George Davis refused to leave his house, and police carried him out. Owners were paid little, and other districts would not sell to Black families. Since 1983 former neighbours have held a festival, Rondo Days, and a group called ReConnect Rondo wants to build a land bridge over the motorway, with homes and shops on top.",
+            "es": "Había otra ruta posible, por unos terrenos ferroviarios sin uso al norte. La asociación de vecinos no pudo cambiar el trazado, pero logró que la vía fuera en una zanja y no elevada. El reverendo George Davis se negó a dejar su casa y la policía lo sacó en brazos. A los dueños se les pagó poco, y en otros barrios no vendían a familias negras. Desde 1983 los antiguos vecinos celebran un festival, Rondo Days, y el grupo ReConnect Rondo quiere hacer un puente de tierra sobre la autopista, con casas y tiendas encima."
+          },
+          "wiki": { "en": "Rondo, Saint Paul, Minnesota", "es": "" }
+        },
+        {
+          "id": "claiborne-avenue",
+          "name": { "en": "Claiborne Avenue", "es": "Avenida Claiborne" },
+          "at": [-90.069, 29.969],
+          "cat": "event",
+          "type": "place",
+          "date": "1966",
+          "place": { "en": "Tremé, New Orleans, United States", "es": "Tremé, Nueva Orleans, Estados Unidos" },
+          "country": "USA",
+          "text": {
+            "en": "Tremé's main street had a wide strip of grass under long rows of oaks, where Black families met for picnics and Mardi Gras. In 1966 the trees were cut and a raised motorway went up.",
+            "es": "La calle principal de Tremé tenía una ancha franja de pasto bajo largas filas de robles, donde las familias negras hacían picnics y celebraban el Mardi Gras. En 1966 talaron los árboles y alzaron una autopista."
+          },
+          "details": {
+            "en": "A second motorway, planned along the river past the French Quarter, was stopped after a long campaign by wealthier and mostly white residents. Claiborne got no such mercy, and scores of Black-owned shops, insurance offices and doctors' rooms closed. People painted oak trees on the concrete columns, and brass bands and Mardi Gras Indians still parade beneath the traffic, on their own old ground. Whether to pull the viaduct down is still argued over, because some fear that a pretty avenue would push out those who are left.",
+            "es": "Otra autopista, prevista junto al río frente al Barrio Francés, se frenó tras una larga campaña de vecinos más ricos y casi todos blancos. Claiborne no tuvo esa suerte, y cerraron decenas de tiendas, aseguradoras y consultorios de dueños negros. La gente pintó robles en las columnas de concreto, y las bandas de metales y los indios del Mardi Gras siguen desfilando bajo el tránsito, en su viejo terreno. Todavía se discute si derribar el viaducto, porque algunos temen que una avenida bonita expulse a los que quedan."
+          },
+          "wiki": { "en": "Claiborne Avenue", "es": "" }
+        },
+        {
+          "id": "minhocao",
+          "name": { "en": "The Minhocão", "es": "El Minhocão" },
+          "at": [-46.648, -23.539],
+          "cat": "street",
+          "type": "structure",
+          "date": "1971",
+          "place": { "en": "São Paulo, Brazil", "es": "São Paulo, Brasil" },
+          "country": "BRA",
+          "text": {
+            "en": "The 'big earthworm', a raised road about 3 km long, was built in little over a year under the military regime, 5 m from bedroom windows. At night and at weekends it belongs to walkers.",
+            "es": "La «gran lombriz», una vía elevada de unos 3 km, se hizo en poco más de un año bajo el régimen militar, a 5 m de las ventanas. De noche y los fines de semana es de quienes caminan."
+          },
+          "details": {
+            "en": "The noise was so bad that the city soon closed it to cars after nine at night. Flats beside it lost much of their value, and poorer tenants moved in. When the traffic stops, people jog, sell coconuts, dance and sunbathe on the lanes, and look at theatre played in the windows. A city law of 2018 says that the cars should go for good. Whether it becomes a park in the air or is torn down is undecided, and the neighbours below, who sleep under it because they have no home, are rarely asked.",
+            "es": "El ruido era tan fuerte que la ciudad pronto lo cerró a los autos después de las nueve de la noche. Los departamentos de al lado perdieron mucho valor y llegaron inquilinos más pobres. Cuando para el tránsito, la gente corre, vende cocos, baila y toma sol en los carriles, y mira obras de teatro en las ventanas. Una ley municipal de 2018 dice que los autos deben irse del todo. No está decidido si será un parque en el aire o se derribará, y casi nunca se pregunta a quienes duermen debajo porque no tienen casa."
+          },
+          "wiki": { "en": "Minhocão (São Paulo)", "es": "Minhocão (São Paulo)" }
+        }
+      ]
+    },
+    {
+      "date": "1967",
+      "title": { "en": "Which side of the road?", "es": "¿Por qué lado se va?" },
+      "text": {
+        "en": "At 5 a.m. on Sunday 3 September 1967, all Sweden moves over from the left to the right. The map shows where people drive on the left today: about a third of the world's population.",
+        "es": "A las 5 de la mañana del domingo 3 de septiembre de 1967, toda Suecia se pasa de la izquierda a la derecha. El mapa muestra dónde se circula hoy por la izquierda: cerca de un tercio de la población mundial."
+      },
+      "details": {
+        "en": "A road needs one rule before all the others: which side do we keep to? Nobody knows for sure why the answers differ. Tales of sword arms and coachmen are hard to prove. What is clear is that empires spread their habit. Britain wrote 'keep left' into law and took it to India, Australia and much of Africa; France and later the United States helped to spread the right. Japan was never a British colony and still keeps left, partly by samurai custom and partly because British engineers helped to build its first railway. Countries change when their neighbours do. Portugal, Austria, Argentina and China moved to the right in the 20th century, and most of West Africa left its British habit in the 1970s so that lorries could cross borders without a muddle. Changing means moving signs, lights, bus doors and tram stops, and retraining every pair of eyes. That is why it hardly ever happens now, and why many crossings in London still have 'LOOK RIGHT' painted on the ground.",
+        "es": "Una calle necesita una regla antes que todas: ¿por qué lado vamos? Nadie sabe con certeza por qué hay respuestas distintas. Las historias de espadas y cocheros son difíciles de probar. Lo claro es que los imperios difundieron su costumbre. Gran Bretaña puso en la ley ir por la izquierda y la llevó a la India, Australia y buena parte de África; Francia, y después Estados Unidos, ayudaron a difundir la derecha. Japón nunca fue colonia británica y va por la izquierda, en parte por costumbre samurái y en parte porque ingenieros británicos ayudaron a hacer su primer ferrocarril. Los países cambian cuando cambian sus vecinos. Portugal, Austria, Argentina y China pasaron a la derecha en el siglo XX, y casi toda África Occidental dejó la costumbre británica en la década de 1970 para que los camiones cruzaran las fronteras sin enredos. Cambiar exige mover señales, semáforos, puertas de autobús y paradas de tranvía, y reeducar cada par de ojos. Por eso ya casi nunca ocurre, y por eso muchos cruces de Londres llevan pintado en el suelo un aviso: miren a la derecha."
+      },
+      "camera": { "lon": 80, "lat": 18, "zoom": 1 },
+      "control": {
+        "left": [
+          "GBR",
+          "IRL",
+          "IMN",
+          "JEY",
+          "GGY",
+          "MLT",
+          "CYP",
+          "IND",
+          "PAK",
+          "BGD",
+          "LKA",
+          "NPL",
+          "BTN",
+          "MDV",
+          "THA",
+          "MYS",
+          "SGP",
+          "BRN",
+          "IDN",
+          "TLS",
+          "JPN",
+          "HKG",
+          "MAC",
+          "AUS",
+          "NZL",
+          "PNG",
+          "FJI",
+          "SLB",
+          "KIR",
+          "TON",
+          "TUV",
+          "WSM",
+          "NRU",
+          "COK",
+          "NIU",
+          "NFK",
+          "PCN",
+          "ZAF",
+          "LSO",
+          "SWZ",
+          "NAM",
+          "BWA",
+          "ZWE",
+          "ZMB",
+          "MOZ",
+          "MWI",
+          "TZA",
+          "KEN",
+          "UGA",
+          "MUS",
+          "SYC",
+          "SHN",
+          "JAM",
+          "BHS",
+          "BRB",
+          "TTO",
+          "GUY",
+          "SUR",
+          "GRD",
+          "LCA",
+          "VCT",
+          "ATG",
+          "KNA",
+          "DMA",
+          "AIA",
+          "MSR",
+          "VGB",
+          "VIR",
+          "CYM",
+          "TCA",
+          "BMU",
+          "FLK"
+        ]
+      },
+      "places": [
+        {
+          "id": "dagen-h",
+          "name": { "en": "H Day in Sweden", "es": "El Día H en Suecia" },
+          "at": [18.0632, 59.3342],
+          "cat": "event",
+          "type": "event",
+          "date": "1967",
+          "place": { "en": "Kungsgatan, Stockholm, Sweden", "es": "Kungsgatan, Estocolmo, Suecia" },
+          "country": "SWE",
+          "text": {
+            "en": "H for höger, 'right'. Cars stopped, crept across, waited and drove on. In a vote in 1955 most Swedes had said no, but their neighbours all kept right, and so did the ferries' passengers.",
+            "es": "H de höger, «derecha». Los autos pararon, cruzaron despacio, esperaron y siguieron. En una votación de 1955 la mayoría de los suecos había dicho que no, pero sus vecinos iban por la derecha."
+          },
+          "details": {
+            "en": "For four years a commission got ready. New signs stood along the roads wrapped in black plastic; that night workers and soldiers uncovered them. The H was printed on milk cartons, gloves and underwear, and a song contest gave the country a tune about keeping right. Buses needed new doors on the other side, and many cities used the moment to scrap their trams. Everybody drove so carefully that accidents fell for a while, and then they went back to normal. Iceland made the same change in May 1968.",
+            "es": "Una comisión lo preparó durante cuatro años. Las señales nuevas esperaban junto a los caminos envueltas en plástico negro; esa noche obreros y soldados las destaparon. La H se imprimió en cartones de leche, guantes y ropa interior, y un concurso dio al país una canción sobre ir por la derecha. Los autobuses necesitaron puertas al otro lado, y muchas ciudades aprovecharon para eliminar sus tranvías. Todos manejaron con tanto cuidado que los accidentes bajaron un tiempo, y luego volvieron a lo normal. Islandia hizo el mismo cambio en mayo de 1968."
+          },
+          "wiki": { "en": "Dagen H", "es": "Dagen H" }
+        },
+        {
+          "id": "ghana-keep-right",
+          "name": { "en": "Ghana moves to the right", "es": "Ghana pasa a la derecha" },
+          "at": [-0.1969, 5.56],
+          "cat": "event",
+          "type": "event",
+          "date": "1974",
+          "place": { "en": "Accra, Ghana", "es": "Acra, Ghana" },
+          "country": "GHA",
+          "text": {
+            "en": "On 4 August 1974 Ghana gave up the British left, two years after Nigeria, to match its French-speaking neighbours. The slogan 'Nifa, Nifa', 'right, right', was sung on the radio.",
+            "es": "El 4 de agosto de 1974 Ghana dejó la izquierda británica, dos años después de Nigeria, para ir como sus vecinos de habla francesa. En la radio se cantaba el lema «Nifa, Nifa», «derecha, derecha»."
+          },
+          "wiki": { "en": "Left- and right-hand traffic", "es": "Sentido de circulación" }
+        },
+        {
+          "id": "samoa-switch",
+          "name": { "en": "Samoa changes to the left", "es": "Samoa se pasa a la izquierda" },
+          "at": [-171.7667, -13.8333],
+          "cat": "event",
+          "type": "event",
+          "date": "2009",
+          "place": { "en": "Apia, Samoa", "es": "Apia, Samoa" },
+          "country": "WSM",
+          "text": {
+            "en": "On 7 September 2009 Samoa went the other way, from right to left, the first country to switch in decades. The reason was cheap second-hand cars from Australia, New Zealand and Japan.",
+            "es": "El 7 de septiembre de 2009 Samoa hizo lo contrario, de la derecha a la izquierda: el primer país en cambiar en décadas. La razón eran los autos usados baratos de Australia, Nueva Zelanda y Japón."
+          },
+          "details": {
+            "en": "At six in the morning sirens and church bells sounded, and the prime minister told everybody over the radio to cross over. Two days' holiday kept the roads quiet, and the sale of alcohol was banned. Thousands had marched against the plan, and a group went to court, fearing that people would die, above all because buses would let children out into the middle of the road. The first days passed calmly. Families could now afford a car sent by relatives overseas, with the steering wheel on the correct side.",
+            "es": "A las seis de la mañana sonaron sirenas y campanas, y el primer ministro pidió por radio que todos cruzaran de lado. Dos días feriados mantuvieron las calles tranquilas, y se prohibió vender alcohol. Miles de personas habían marchado contra el plan y un grupo fue a los tribunales, por miedo a las muertes y, sobre todo, a que los autobuses dejaran a los niños en medio de la calle. Los primeros días pasaron en calma. Las familias podían tener ahora un auto enviado por parientes del extranjero, con el volante en el lado correcto."
+          },
+          "wiki": { "en": "Left- and right-hand traffic", "es": "Sentido de circulación" }
+        }
+      ]
+    },
+    {
+      "date": "1974",
+      "title": { "en": "Streets given back to feet", "es": "Calles devueltas a los pies" },
+      "text": {
+        "en": "Bogotá closes main roads to cars one December Sunday and thousands come out on bicycles. Rotterdam and Copenhagen had already shown that shops do better when people can stroll.",
+        "es": "Bogotá cierra avenidas a los autos un domingo de diciembre y salen miles de personas en bicicleta. Róterdam y Copenhague ya habían mostrado que las tiendas venden más si se puede pasear."
+      },
+      "details": {
+        "en": "By 1970 the car had filled the old streets to the walls. The first cities to turn back were answered with fury: Copenhagen's shopkeepers said that Danes would never stroll like Italians. They did, and trade grew. In the Netherlands, after years in which cars killed hundreds of children, parents and cyclists marched under the words 'Stop the child murder', and Delft tried the woonerf, a yard-street where cars must creep among plants and toys. Disabled people had their own fight, because a kerb is a wall for a wheelchair: activists in Berkeley, California, some of them breaking the concrete themselves, won ramps at the corners in the 1970s, and parents with prams, porters and old people use them too. In Japan, yellow bumps in the pavement speak to feet and canes. Today Paris, Bogotá, Seoul, Barcelona and many others take lanes back from cars. Traffic jams have not disappeared, and neither has the quarrel: a car-free street can also raise the rent.",
+        "es": "Hacia 1970 el auto llenaba las viejas calles hasta los muros. Las primeras ciudades que dieron marcha atrás recibieron furia: los comerciantes de Copenhague decían que los daneses jamás pasearían como los italianos. Pasearon, y las ventas crecieron. En los Países Bajos, tras años en que los autos mataban a cientos de niños, padres y ciclistas marcharon con las palabras «Basta de matar niños», y Delft probó el woonerf, una calle patio donde los autos van a paso de hombre entre plantas y juguetes. Las personas con discapacidad tuvieron su propia lucha, porque un bordillo es un muro para una silla de ruedas: activistas de Berkeley, California, algunos rompiendo el cemento con sus manos, lograron rampas en las esquinas en la década de 1970, y hoy las usan también cochecitos de bebé, cargadores y ancianos. En Japón, unos relieves amarillos en la acera hablan a los pies y a los bastones. Hoy París, Bogotá, Seúl, Barcelona y muchas más quitan carriles a los autos. Los atascos no han desaparecido, y la discusión tampoco: una calle sin autos también puede subir el alquiler."
+      },
+      "camera": { "lon": 10, "lat": 62, "zoom": 1 },
+      "places": [
+        {
+          "id": "lijnbaan",
+          "name": { "en": "Lijnbaan", "es": "Lijnbaan" },
+          "at": [4.477, 51.9195],
+          "cat": "street",
+          "type": "place",
+          "date": "1953",
+          "place": { "en": "Rotterdam, Netherlands", "es": "Róterdam, Países Bajos" },
+          "country": "NLD",
+          "text": {
+            "en": "One of the first shopping streets built from the start without cars. It opened in 1953 where German bombs had wiped out the heart of Rotterdam in 1940.",
+            "es": "Una de las primeras calles comerciales hechas desde el principio sin autos. Se abrió en 1953 donde las bombas alemanas habían arrasado el corazón de Róterdam en 1940."
+          },
+          "details": {
+            "en": "The architects Jo van den Broek and Jaap Bakema drew low shops with a canopy so that you could look in the windows in the rain, with benches, flower boxes and bird cages between, and flats behind around green courts. Deliveries went to the back doors. Planners came from all over the world to see it, and its children are in every country, from Stevenage in England to shopping malls with their own weather. It has been a protected monument since 2010.",
+            "es": "Los arquitectos Jo van den Broek y Jaap Bakema dibujaron tiendas bajas con un alero para mirar vitrinas bajo la lluvia, bancos, jardineras y jaulas de pájaros en medio, y detrás departamentos en torno a patios verdes. Las entregas llegaban por atrás. Vinieron planificadores de todo el mundo, y sus hijas están en todos los países, desde Stevenage, en Inglaterra, hasta los centros comerciales con clima propio. Es monumento protegido desde 2010."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Paving slabs, with no kerbs", "es": "Baldosas, sin bordillos" }
+            },
+            {
+              "label": { "en": "Width", "es": "Ancho" },
+              "value": { "en": "12 to 18 m", "es": "De 12 a 18 m" }
+            }
+          ],
+          "wiki": { "en": "Lijnbaan", "es": "" }
+        },
+        {
+          "id": "stroget",
+          "name": { "en": "Strøget", "es": "Strøget" },
+          "at": [12.5771, 55.6786],
+          "cat": "street",
+          "type": "place",
+          "date": "1962",
+          "place": { "en": "Copenhagen, Denmark", "es": "Copenhague, Dinamarca" },
+          "country": "DNK",
+          "text": {
+            "en": "On 17 November 1962 Copenhagen closed its main shopping street, just over 1 km long, to cars, as a trial. It never opened to them again.",
+            "es": "El 17 de noviembre de 1962 Copenhague cerró a los autos su principal calle comercial, de poco más de 1 km, como prueba. Nunca volvió a abrirse para ellos."
+          },
+          "details": {
+            "en": "There were death threats against the mayor, Alfred Wassard, and policemen stood by on the first day. A young architect, Jan Gehl, began to sit there with a notebook, counting who walked, who stopped and who stayed, and found that people come where there are people. The city took away a few parking places each year, so slowly that nobody could make a great fuss. His way of counting feet instead of cars has since been used in Melbourne, New York, Moscow and Istanbul.",
+            "es": "Hubo amenazas de muerte contra el alcalde, Alfred Wassard, y el primer día vigilaba la policía. Un arquitecto joven, Jan Gehl, empezó a sentarse allí con un cuaderno a contar quién pasaba, quién se detenía y quién se quedaba, y halló que la gente va donde hay gente. La ciudad quitó unos pocos estacionamientos cada año, tan despacio que nadie pudo armar gran escándalo. Su forma de contar pies en vez de autos se ha usado después en Melbourne, Nueva York, Moscú y Estambul."
+          },
+          "wiki": { "en": "Strøget", "es": "Strøget" }
+        },
+        {
+          "id": "tenji-blocks",
+          "name": { "en": "Tactile paving", "es": "Baldosas podotáctiles" },
+          "at": [133.935, 34.6618],
+          "cat": "safety",
+          "type": "invention",
+          "date": "1967",
+          "place": { "en": "Okayama, Japan", "es": "Okayama, Japón" },
+          "country": "JPN",
+          "text": {
+            "en": "Raised bars say 'go this way', raised dots say 'stop'. Seiichi Miyake paid for the first blocks himself; they were laid near a school for the blind in Okayama on 18 March 1967.",
+            "es": "Las barras en relieve dicen «siga por aquí»; los puntos, «alto». Seiichi Miyake pagó de su bolsillo los primeros bloques, puestos cerca de una escuela para ciegos en Okayama el 18 de marzo de 1967."
+          },
+          "details": {
+            "en": "A close friend of Miyake, who kept an inn, was losing his sight. The first years were hard: towns saw no need, and he nearly ran out of money. Then the national railways put the blocks along platform edges, where blind passengers had fallen to their deaths. Since then they have spread to more than 150 countries by most accounts. They work only if they are respected: in many cities the yellow line runs straight into a lamp post, a parked motorbike or a market stall.",
+            "es": "Un amigo cercano de Miyake, dueño de una posada, estaba perdiendo la vista. Los primeros años fueron duros: los municipios no veían la necesidad y él casi se quedó sin dinero. Luego los ferrocarriles nacionales pusieron los bloques al borde de los andenes, donde habían muerto pasajeros ciegos al caer. Desde entonces han llegado, según la mayoría de las cuentas, a más de 150 países. Solo sirven si se respetan: en muchas ciudades la línea amarilla termina en un poste, una moto estacionada o un puesto del mercado."
+          },
+          "wiki": { "en": "Tactile paving", "es": "Pavimento táctil" }
+        },
+        {
+          "id": "ciclovia-bogota",
+          "name": { "en": "Bogotá's Ciclovía", "es": "La Ciclovía de Bogotá" },
+          "at": [-74.064, 4.648],
+          "cat": "street",
+          "type": "event",
+          "date": "1974",
+          "place": { "en": "Bogotá, Colombia", "es": "Bogotá, Colombia" },
+          "country": "COL",
+          "text": {
+            "en": "Every Sunday and holiday, from 7 a.m. to 2 p.m., the city gives main roads to cyclists, skaters, walkers and dogs: 141 km of them in 2026. It has been copied around the world.",
+            "es": "Cada domingo y feriado, de 7 de la mañana a 2 de la tarde, la ciudad entrega avenidas a ciclistas, patinadores, caminantes y perros: 141 km en 2026. Se ha copiado en todo el mundo."
+          },
+          "details": {
+            "en": "It began on 15 December 1974, when a group of cyclists called for a 'great demonstration of the pedal' against pollution and the lack of places to play. It became official in 1976 and nearly died in the 1980s. A hundred thousand cars' worth of asphalt costs almost nothing to open: some cones, and young guardians at the crossings. Poor districts in the south and rich ones in the north use the same road for one morning. Fruit sellers, bicycle menders and huge open-air aerobics classes line the way.",
+            "es": "Empezó el 15 de diciembre de 1974, cuando un grupo de ciclistas llamó a una «gran manifestación del pedal» contra la contaminación y la falta de lugares para jugar. Fue oficial en 1976 y casi muere en la década de 1980. Abrir tanto asfalto no cuesta casi nada: unos conos y jóvenes guardianes en los cruces. Los barrios pobres del sur y los ricos del norte usan la misma calle por una mañana. A lo largo hay vendedores de fruta, reparadores de bicicletas y enormes clases de gimnasia al aire libre."
+          },
+          "wiki": { "en": "Ciclovía", "es": "Ciclovía de Bogotá" }
+        },
+        {
+          "id": "cheonggyecheon",
+          "name": { "en": "Cheonggyecheon", "es": "Cheonggyecheon" },
+          "at": [126.989, 37.569],
+          "cat": "street",
+          "type": "place",
+          "date": "2005",
+          "place": { "en": "Seoul, South Korea", "es": "Seúl, Corea del Sur" },
+          "country": "KOR",
+          "text": {
+            "en": "Seoul tore down a raised motorway that carried 169,000 vehicles a day and dug out the stream buried beneath: almost 6 km of water and paths, open since 2005.",
+            "es": "Seúl derribó una autopista elevada por la que pasaban 169 000 vehículos al día y desenterró el arroyo que había debajo: casi 6 km de agua y senderos, abiertos desde 2005."
+          },
+          "details": {
+            "en": "The stream had been an open drain, lined after the Korean War with the shacks of refugees, and was covered over from 1958. On a summer day the air beside the water is 3 to 6 degrees cooler than on nearby streets. The feared traffic chaos did not come. The price is less often told: hundreds of street traders were moved out, some of them by force, critics call the stream artificial because most of its water is pumped from the Han River, and rents along it rose.",
+            "es": "El arroyo había sido un desagüe abierto, bordeado tras la guerra de Corea por las casuchas de los refugiados, y se tapó desde 1958. En un día de verano, el aire junto al agua está de 3 a 6 grados más fresco que en las calles cercanas. El caos de tránsito que se temía no llegó. El precio se cuenta menos: se sacó a cientos de vendedores ambulantes, a algunos por la fuerza, los críticos lo llaman artificial porque casi toda el agua se bombea del río Han, y los alquileres subieron a su alrededor."
+          },
+          "wiki": { "en": "Cheonggyecheon", "es": "Cheonggyecheon" }
+        }
+      ],
+      "control": { "left": null }
+    },
+    {
+      "date": "2025",
+      "title": { "en": "Cut a street open today", "es": "Una calle abierta en canal, hoy" },
+      "text": {
+        "en": "Under a few centimetres of asphalt lie gravel, sand, cables, gas, water and, deepest, the sewer. When one layer fails, all do: in January 2025 a road near Tokyo swallowed a lorry.",
+        "es": "Bajo unos centímetros de asfalto hay grava, arena, cables, gas, agua y, más hondo, la cloaca. Si falla una capa, fallan todas: en enero de 2025 una calle cerca de Tokio se tragó un camión."
+      },
+      "details": {
+        "en": "Slice through a city street and you will find something like this. On top, about 4 cm of asphalt made to grip tyres, renewed every ten to twenty years. Under it, 10 to 20 cm of coarser asphalt to spread the load, then 20 to 50 cm of crushed stone, which McAdam would recognise, and the soil. In that soil, tangled over 150 years, run the city's veins: phone and power cables about knee-deep, gas and water a metre down, sewers two metres or more. Crews spray coloured marks to find them, and still cut the wrong line. A pothole starts as a crack: water gets in, traffic pumps it about, frost swells it, and the stones come loose. Fixing a crack in time costs far less than fixing the hole. Much of a modern road is reused, since old asphalt can be ground up, heated and laid again. The people who spread it work beside mix at 150 degrees, in summer, with traffic passing at their backs.",
+        "es": "Si se corta una calle de ciudad, aparece algo así. Arriba, unos 4 cm de asfalto hechos para agarrar las llantas, que se renuevan cada diez o veinte años. Debajo, de 10 a 20 cm de asfalto más grueso para repartir el peso, luego de 20 a 50 cm de piedra triturada, que McAdam reconocería, y la tierra. En esa tierra, enredadas durante 150 años, corren las venas de la ciudad: cables de teléfono y de luz a la altura de la rodilla, gas y agua a un metro, cloacas a dos metros o más. Las cuadrillas pintan marcas de colores para ubicarlas, y aun así cortan la que no era. Un bache empieza como una grieta: entra agua, el tránsito la bombea, la helada la hincha y las piedras se sueltan. Tapar la grieta a tiempo cuesta mucho menos que tapar el hoyo. Buena parte de una calle moderna se reutiliza, porque el asfalto viejo se muele, se calienta y se vuelve a tender. Quienes lo extienden trabajan junto a una mezcla a 150 grados, en verano, con el tránsito a la espalda."
+      },
+      "camera": { "lon": 107, "lat": 24, "zoom": 2 },
+      "places": [
+        {
+          "id": "plastic-roads-madurai",
+          "name": { "en": "Roads with plastic waste", "es": "Caminos con basura plástica" },
+          "at": [78.082, 9.883],
+          "cat": "street",
+          "type": "invention",
+          "date": "2002",
+          "place": {
+            "en": "Thiagarajar College of Engineering, Madurai, India",
+            "es": "Escuela de Ingeniería Thiagarajar, Madurai, India"
+          },
+          "country": "IND",
+          "text": {
+            "en": "The chemist Rajagopalan Vasudevan found that shredded bags and wrappers melt on to hot stones and help the asphalt to stick. India has laid some 100,000 km of such roads.",
+            "es": "El químico Rajagopalan Vasudevan halló que las bolsas y envolturas trituradas se funden sobre la piedra caliente y ayudan a pegar el asfalto. India ha hecho unos 100 000 km de caminos así."
+          },
+          "details": {
+            "en": "He gave the patent to the government instead of selling it. Women's groups and waste pickers collect and shred the plastic, about a tonne for each kilometre of a narrow road. Builders say that such roads resist rain and potholes better. Other scientists want longer tests, because worn tyres and roads may shed tiny bits of plastic into soil and rivers, and because a use for waste can become an excuse to go on making it.",
+            "es": "Entregó la patente al gobierno en vez de venderla. Grupos de mujeres y recicladores recogen y trituran el plástico, cerca de una tonelada por kilómetro de camino angosto. Los constructores dicen que así resiste mejor la lluvia y los baches. Otros científicos piden pruebas más largas, porque el desgaste puede soltar trocitos de plástico al suelo y a los ríos, y porque encontrar un uso para la basura puede servir de excusa para seguir produciéndola."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": {
+                "en": "Asphalt with 5 to 10 per cent of its bitumen replaced by plastic",
+                "es": "Asfalto con un 5 a 10 por ciento del betún reemplazado por plástico"
+              }
+            }
+          ],
+          "wiki": { "en": "Rajagopalan Vasudevan", "es": "" }
+        },
+        {
+          "id": "manhole-covers-howrah",
+          "name": { "en": "Howrah's manhole covers", "es": "Las tapas de alcantarilla de Howrah" },
+          "at": [88.29, 22.61],
+          "cat": "street",
+          "type": "culture",
+          "date": "2007",
+          "place": { "en": "Howrah, West Bengal, India", "es": "Howrah, Bengala Occidental, India" },
+          "country": "IND",
+          "text": {
+            "en": "Many of the iron lids in the streets of New York and other rich cities say 'Made in India'. In 2007 reporters showed foundry men in Howrah pouring white-hot iron barefoot.",
+            "es": "Muchas tapas de hierro de las calles de Nueva York y otras ciudades ricas dicen «Hecho en la India». En 2007 unos periodistas mostraron a fundidores de Howrah que vertían hierro al rojo vivo descalzos."
+          },
+          "details": {
+            "en": "The New York Times published the pictures, and the power company Con Edison promised to ask its suppliers for boots and helmets. A cover weighs 100 kg or more, so that traffic cannot lift it. Most are round because a round lid cannot fall down its own hole. Where water is the problem they have slots, where thieves are the problem they are made of plastic, and in Japan nearly every town has its own, cast with flowers, castles or fire engines and painted in colours. Look down: the street tells you who made it.",
+            "es": "El New York Times publicó las fotos, y la compañía eléctrica Con Edison prometió exigir botas y cascos a sus proveedores. Una tapa pesa 100 kg o más, para que el tránsito no la levante. Casi todas son redondas porque así no pueden caer por su propio agujero. Donde el problema es el agua llevan ranuras; donde son los ladrones, se hacen de plástico; y en Japón casi cada pueblo tiene la suya, con flores, castillos o carros de bomberos en colores. Miren hacia abajo: la calle dice quién la hizo."
+          },
+          "wiki": { "en": "Manhole cover", "es": "Tapa de alcantarilla" }
+        },
+        {
+          "id": "budhpura-cobbles",
+          "name": { "en": "Budhpura's cobbles", "es": "Los adoquines de Budhpura" },
+          "at": [75.5, 25.0],
+          "cat": "street",
+          "type": "culture",
+          "date": "2005",
+          "place": { "en": "Budhpura, Bundi district, Rajasthan, India", "es": "Budhpura, distrito de Bundi, Rayastán, India" },
+          "country": "IND",
+          "text": {
+            "en": "Sandstone paving in European squares and gardens is often split by hand here. Investigators found children making cobbles in 2005, and a newspaper found some still at it in 2024.",
+            "es": "Mucha arenisca de plazas y jardines europeos se parte a mano aquí. En 2005 unos investigadores hallaron niños que hacían adoquines, y un diario encontró que en 2024 todavía los había."
+          },
+          "details": {
+            "en": "Families sit in the open and chip offcuts from the quarries into neat cubes, paid by the piece. The dust causes silicosis, a disease of the lungs that has no cure, and the village is known for its many widows. After a Dutch report in 2005, a local group, Manjari, set up zones free of child labour, with schools and a promise from traders. Progress is real and uneven. Britain alone bought over 350,000 tonnes of Indian sandstone in 2021-22, and few buyers ask who split it.",
+            "es": "Las familias se sientan al aire libre y sacan cubos parejos de los restos de las canteras, pagadas por pieza. El polvo causa silicosis, una enfermedad de los pulmones que no tiene cura, y la aldea es conocida por sus muchas viudas. Tras un informe neerlandés de 2005, un grupo local, Manjari, creó zonas libres de trabajo infantil, con escuelas y un compromiso de los comerciantes. El avance es real y desigual. Solo Gran Bretaña compró más de 350 000 toneladas de arenisca india en 2021-22, y pocos compradores preguntan quién la partió."
+          },
+          "how": {
+            "en": "A hammer, a chisel and a stone to sit on, for about ten hours a day.",
+            "es": "Un martillo, un cincel y una piedra para sentarse, unas diez horas al día."
+          },
+          "wiki": { "en": "Sandstone", "es": "Arenisca" }
+        },
+        {
+          "id": "sponge-city-wuhan",
+          "name": { "en": "Sponge streets", "es": "Calles esponja" },
+          "at": [114.3, 30.59],
+          "cat": "drain",
+          "type": "invention",
+          "date": "2015",
+          "place": { "en": "Wuhan, China", "es": "Wuhan, China" },
+          "country": "CHN",
+          "text": {
+            "en": "Hard streets send rain straight into the drains. Since 2015 Chinese cities such as Wuhan have laid paving that lets water through, sunken gardens and ponds to soak it up.",
+            "es": "Las calles duras mandan la lluvia directo al desagüe. Desde 2015, ciudades chinas como Wuhan ponen pavimento que deja pasar el agua, jardines hundidos y estanques que la absorben."
+          },
+          "details": {
+            "en": "The idea owes much to the landscape architect Kongjian Yu, who grew up in a farming village and learned there how to slow water with ponds and terraces; he died in a plane crash in Brazil in 2025. The state's goal was for cities to hold most of their rain by 2030. A sponge has limits: in July 2021 some 200 mm of rain fell on Zhengzhou in one hour and hundreds died, though the city had spent a fortune on such works. Porous paving also needs vacuuming, or its holes fill with dust.",
+            "es": "La idea debe mucho al arquitecto paisajista Kongjian Yu, que creció en una aldea campesina y aprendió allí a frenar el agua con estanques y terrazas; murió en un accidente de avión en Brasil en 2025. La meta del Estado era que las ciudades retuvieran la mayor parte de su lluvia para 2030. Una esponja tiene límites: en julio de 2021 cayeron en Zhengzhou unos 200 mm en una hora y murieron cientos de personas, aunque la ciudad había gastado una fortuna en esas obras. Además, el pavimento poroso hay que aspirarlo, o los poros se llenan de polvo."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Porous brick, asphalt or concrete", "es": "Ladrillo, asfalto o concreto poroso" }
+            },
+            {
+              "label": { "en": "Underneath", "es": "Debajo" },
+              "value": { "en": "Coarse gravel that stores water", "es": "Grava gruesa que guarda el agua" }
+            }
+          ],
+          "wiki": { "en": "Sponge city", "es": "Ciudad esponja" }
+        },
+        {
+          "id": "yashio-sinkhole",
+          "name": { "en": "The hole in Yashio", "es": "El hoyo de Yashio" },
+          "at": [139.839, 35.8226],
+          "cat": "drain",
+          "type": "event",
+          "date": "2025",
+          "place": { "en": "Yashio, Saitama, Japan", "es": "Yashio, Saitama, Japón" },
+          "country": "JPN",
+          "text": {
+            "en": "On 28 January 2025 a crossing collapsed under a lorry. A concrete sewer about 40 years old, eaten away by acid from sewer gas, had let the soil above drain into it.",
+            "es": "El 28 de enero de 2025 un cruce se hundió bajo un camión. Una cloaca de concreto de unos 40 años, corroída por el ácido de sus propios gases, había dejado escapar hacia ella la tierra de encima."
+          },
+          "details": {
+            "en": "The driver, aged 74, could be heard at first; the hole kept growing, sewage filled it, and his body was recovered only in May. More than a million people were asked to use less water, not to bathe or do laundry, so that rescuers could work. Japan ordered its large old sewers to be inspected. The lesson is not Japanese: in most rich countries the pipes laid in the boom years after 1950 are growing old together, out of sight, and nobody wins an election by replacing a drain.",
+            "es": "Al principio se oía al conductor, de 74 años; el hoyo siguió creciendo, se llenó de aguas negras y su cuerpo se recuperó recién en mayo. Se pidió a más de un millón de personas que usaran menos agua, sin bañarse ni lavar ropa, para que trabajaran los rescatistas. Japón ordenó revisar sus grandes cloacas antiguas. La lección no es solo japonesa: en casi todos los países ricos, los tubos puestos en los años de auge después de 1950 envejecen juntos, a escondidas, y nadie gana una elección por cambiar un desagüe."
+          },
+          "wiki": { "en": "2025 Yashio sinkhole", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "2026",
+      "title": { "en": "Roads of earth, roads that kill", "es": "Caminos de tierra, caminos que matan" },
+      "text": {
+        "en": "Coloured: countries where under half of rural people live within 2 km of an all-season road. Meanwhile crashes kill about 1.16 million people a year, most of them not in a car.",
+        "es": "En color: países donde menos de la mitad de la gente del campo vive a 2 km o menos de un camino transitable todo el año. Los choques matan a cerca de 1,16 millones de personas al año, y la mayoría no iba en auto."
+      },
+      "details": {
+        "en": "Two problems share the world's roads. The first is having none. When the rains come, an earth road turns to soup, and a village can lose its market, its teacher and its ambulance for months. The World Bank's first count, in 2006, put about a billion rural people more than 2 km from a road usable all year; of 24 countries measured later, Madagascar stood at 11 per cent of rural people within reach of one, Ethiopia at 22, Nigeria at 25. The second problem is what fast roads do. Traffic is the leading killer of people aged 5 to 29, says the World Health Organization. More than half of the dead were walking, cycling or on a motorbike, and 92 per cent of deaths are in poorer countries, which have about 60 per cent of the vehicles. The cures are plain and cheap: pavements, crossings, helmets, lower speeds. A street is the largest thing a town ever makes together. Who may use it, and who comes home, is still being decided.",
+        "es": "Dos problemas comparten los caminos del mundo. El primero es no tenerlos. Cuando llegan las lluvias, un camino de tierra se vuelve sopa, y una aldea puede quedarse meses sin mercado, sin maestra y sin ambulancia. La primera cuenta del Banco Mundial, en 2006, calculó que unos mil millones de personas del campo vivían a más de 2 km de un camino transitable todo el año; de 24 países medidos después, en Madagascar tenía uno cerca el 11 por ciento de la población rural, en Etiopía el 22, en Nigeria el 25. El segundo problema es lo que hacen los caminos rápidos. El tránsito es la primera causa de muerte entre los 5 y los 29 años, dice la Organización Mundial de la Salud. Más de la mitad de los muertos iba a pie, en bicicleta o en moto, y el 92 por ciento muere en los países más pobres, que tienen cerca del 60 por ciento de los vehículos. Los remedios son simples y baratos: aceras, cruces, cascos, menos velocidad. Una calle es lo más grande que un pueblo hace en común. Quién puede usarla, y quién vuelve a casa, todavía se está decidiendo."
+      },
+      "camera": { "lon": 15, "lat": 27, "zoom": 1 },
+      "control": { "rural": ["PRY", "LBR", "PER", "SLE", "SOM", "NGA", "BDI", "TZA", "MWI", "MLI", "ETH", "MOZ", "LSO", "ZMB", "MDG"] },
+      "places": [
+        {
+          "id": "kolyma-highway",
+          "name": { "en": "The Road of Bones", "es": "El Camino de los Huesos" },
+          "at": [148.16, 62.78],
+          "cat": "street",
+          "type": "structure",
+          "date": "1932",
+          "place": { "en": "Susuman, Magadan region, Russia", "es": "Susumán, región de Magadán, Rusia" },
+          "country": "RUS",
+          "text": {
+            "en": "About 2,000 km of gravel between Magadan and Yakutsk. Prisoners of the Gulag began it in 1932 with picks and wheelbarrows, at down to -50 °C. Many who died lie beside it, or under it.",
+            "es": "Unos 2000 km de grava entre Magadán y Yakutsk. Los presos del Gulag lo empezaron en 1932 con picos y carretillas, hasta a -50 °C. Muchos de los que murieron yacen al lado, o debajo."
+          },
+          "details": {
+            "en": "The camps of Kolyma dug gold, and the road was needed to bring it out. Varlam Shalamov, who spent some fifteen years there, wrote the stories that made the place known. Nobody can say how many died on the road itself. Building on frozen ground has its own rule: never let it thaw, so the roadbed is a thick bank of stone that keeps the cold in. Along the Lena River the last stretch is only finished in winter, when the river itself becomes the bridge.",
+            "es": "Los campos de Kolimá sacaban oro, y el camino hacía falta para llevarlo. Varlam Shalámov, que pasó allí unos quince años, escribió los relatos que dieron a conocer el lugar. Nadie puede decir cuántos murieron en el camino mismo. Construir sobre suelo helado tiene su regla: que nunca se descongele; por eso la base es un grueso terraplén de piedra que guarda el frío. En el río Lena, el último tramo solo se completa en invierno, cuando el río mismo se vuelve puente."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Gravel; asphalt only in parts", "es": "Grava; asfalto solo en partes" }
+            },
+            {
+              "label": { "en": "Underneath", "es": "Debajo" },
+              "value": { "en": "A bank of stone over frozen ground", "es": "Un terraplén de piedra sobre suelo helado" }
+            }
+          ],
+          "wiki": { "en": "R504 Kolyma Highway", "es": "Autopista de Kolimá" }
+        },
+        {
+          "id": "trans-amazonian-highway",
+          "name": { "en": "Trans-Amazonian Highway", "es": "Carretera Transamazónica" },
+          "at": [-52.209, -3.203],
+          "cat": "street",
+          "type": "structure",
+          "date": "1972",
+          "place": { "en": "Altamira, Pará, Brazil", "es": "Altamira, Pará, Brasil" },
+          "country": "BRA",
+          "text": {
+            "en": "About 4,000 km through the forest, opened from 1972 by the military government to bring in landless settlers. Long stretches are still earth, and in the rains lorries sink to their axles.",
+            "es": "Unos 4000 km por la selva, abiertos desde 1972 por el gobierno militar para llevar colonos sin tierra. Largos tramos siguen siendo de tierra, y con las lluvias los camiones se hunden hasta el eje."
+          },
+          "details": {
+            "en": "It crossed the lands of Indigenous peoples such as the Arara, Parakanã and Tenharim, some of whom had never met outsiders. Epidemics, forced removals and violence followed, and Brazil's National Truth Commission wrote about them in 2014. Settlers got a plot and little help. From the air the road looks like a fish's backbone, with ribs of cleared forest on each side: most deforestation in the Amazon happens within a few kilometres of a road. A road is never only a road; it decides what will happen along it.",
+            "es": "Cruzó tierras de pueblos indígenas como los arara, los parakanã y los tenharim, algunos de los cuales nunca habían tratado con gente de fuera. Siguieron epidemias, traslados forzados y violencia, de los que la Comisión Nacional de la Verdad de Brasil escribió en 2014. Los colonos recibieron un lote y poca ayuda. Desde el aire parece la espina de un pescado, con costillas de selva talada a cada lado: casi toda la deforestación de la Amazonía ocurre a pocos kilómetros de un camino. Un camino nunca es solo un camino; decide lo que pasará a su lado."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Laterite earth, with paved sections", "es": "Tierra laterítica, con tramos asfaltados" }
+            }
+          ],
+          "wiki": { "en": "Trans-Amazonian Highway", "es": "Carretera Transamazónica" }
+        },
+        {
+          "id": "ethiopia-village-roads",
+          "name": { "en": "Village roads in Ethiopia", "es": "Caminos de aldea en Etiopía" },
+          "at": [39.47, 13.5],
+          "cat": "street",
+          "type": "culture",
+          "date": "2010",
+          "place": { "en": "Tigray and highland Ethiopia", "es": "Tigray y las tierras altas de Etiopía" },
+          "country": "ETH",
+          "text": {
+            "en": "From 2010 Ethiopia set out to link every rural district by an all-weather road, much of it built by hand. More than 60 million of its rural people were still without one nearby.",
+            "es": "Desde 2010 Etiopía se propuso unir cada distrito rural con un camino transitable todo el año, en buena parte hecho a mano. Más de 60 millones de habitantes del campo seguían sin tener uno cerca."
+          },
+          "details": {
+            "en": "A gravel road is a simple thing: a raised bed, ditches, and pipes where streams cross. Without them the first rains carry it away. Village roads bring fertiliser in and onions out, and studies have found that they cut hunger in bad years. They also need hands every year; in many countries, from Nepal to Peru, small groups, often of women, are paid to keep a stretch clear. For most families here the usual vehicle is still a donkey, or a woman's back with 20 kg of firewood on it.",
+            "es": "Un camino de grava es algo simple: una base elevada, cunetas y tubos donde cruzan los arroyos. Sin eso, las primeras lluvias se lo llevan. Los caminos de aldea traen fertilizante y sacan cebollas, y hay estudios que muestran que reducen el hambre en los años malos. También piden manos cada año; en muchos países, de Nepal a Perú, se paga a grupos pequeños, a menudo de mujeres, por mantener limpio un tramo. Para casi todas las familias de aquí, el vehículo de siempre sigue siendo un burro, o la espalda de una mujer con 20 kg de leña."
+          },
+          "facts": [
+            {
+              "label": { "en": "Surface", "es": "Superficie" },
+              "value": { "en": "Gravel or earth", "es": "Grava o tierra" }
+            },
+            {
+              "label": { "en": "Underneath", "es": "Debajo" },
+              "value": { "en": "A raised bank with ditches and culverts", "es": "Un terraplén con cunetas y alcantarillas" }
+            }
+          ],
+          "wiki": { "en": "Transport in Ethiopia", "es": "Transporte en Etiopía" }
+        },
+        {
+          "id": "helsinki-zero-deaths",
+          "name": { "en": "A year without a road death", "es": "Un año sin muertes en la calle" },
+          "at": [24.9384, 60.1699],
+          "cat": "safety",
+          "type": "event",
+          "date": "2025",
+          "place": { "en": "Helsinki, Finland", "es": "Helsinki, Finlandia" },
+          "country": "FIN",
+          "text": {
+            "en": "From July 2024 to July 2025 nobody died in traffic in Helsinki, a city of almost 700,000. More than half of its streets now have a limit of 30 km/h.",
+            "es": "De julio de 2024 a julio de 2025 nadie murió en el tránsito de Helsinki, una ciudad de casi 700 000 habitantes. Más de la mitad de sus calles tiene ya un límite de 30 km/h."
+          },
+          "details": {
+            "en": "In the late 1980s the city lost about thirty people a year. A traffic engineer there gave the reasons: slower cars, narrower lanes, better pavements and cycle tracks, cameras, and good trams and buses, so that fewer people need to drive. The idea behind it comes from Sweden, whose parliament decided in 1997 that no death in traffic is acceptable: people make mistakes, so streets must forgive them. A body hit at 30 km/h usually survives; at 50 it often does not.",
+            "es": "A fines de la década de 1980 la ciudad perdía unas treinta personas al año. Un ingeniero de tránsito local dio las razones: autos más lentos, carriles más angostos, mejores aceras y ciclovías, cámaras, y buenos tranvías y autobuses, para que menos gente necesite manejar. La idea viene de Suecia, cuyo parlamento decidió en 1997 que ninguna muerte en el tránsito es aceptable: la gente se equivoca, así que las calles deben perdonarla. Un cuerpo golpeado a 30 km/h suele sobrevivir; a 50, muchas veces no."
+          },
+          "wiki": { "en": "Vision Zero", "es": "Visión Cero" }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "en": "The recipe has hardly changed in two thousand years: dry ground, layers of stone, a curved top and somewhere for the water to go. What changes is who the street is for. It has been a drain, a market, a playground, a parade ground and a car park, built by villagers doing their duty, soldiers, prisoners, enslaved people and paid crews. Today some cities are giving lanes back to walkers, while hundreds of millions of people still wait for a road that does not wash away in the rain.",
+    "es": "La receta casi no ha cambiado en dos mil años: suelo seco, capas de piedra, superficie curva y un lugar para que se vaya el agua. Lo que cambia es de quién es la calle. Ha sido desagüe, mercado, patio de juegos, lugar de desfiles y estacionamiento, hecha por aldeanos obligados, soldados, presos, esclavizados y cuadrillas con sueldo. Hoy algunas ciudades devuelven carriles a quienes caminan, mientras cientos de millones de personas todavía esperan un camino que la lluvia no se lleve."
+  },
+  "sources": [
+    {
+      "title": "Lake Moeris Quarry Road (American Society of Civil Engineers)",
+      "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/lake-moeris-quarry-road"
+    },
+    {
+      "title": "Corlea Trackway Visitor Centre (Heritage Ireland)",
+      "url": "https://heritageireland.ie/places-to-visit/corlea-trackway-visitor-centre/"
+    },
+    {
+      "title": "Viae, in Smith's Dictionary of Greek and Roman Antiquities (University of Chicago)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/SMIGRA*/Viae.html"
+    },
+    {
+      "title": "Statius, Silvae IV.3, The Via Domitiana (Poetry in Translation)",
+      "url": "https://www.poetryintranslation.com/PITBR/Latin/StatiusSilvaeBkIV.php"
+    },
+    { "title": "Royal Road (Livius)", "url": "https://www.livius.org/articles/concept/royal-road/" },
+    {
+      "title": "The Iron Streets of Pompeii, Poehler, van Roggen and Crowther (American Journal of Archaeology, 2019)",
+      "url": "https://www.ajaonline.org/article/3885/"
+    },
+    {
+      "title": "Dendrochronological Studies of Medieval Novgorod (Archaeology, Ethnology and Anthropology of Eurasia, 2009)",
+      "url": "https://archaeology.nsc.ru/en/publications/jr-aeae-en/09-37-1/annot-09/"
+    },
+    {
+      "title": "The Archaeology of Novgorod, Valentin L. Yanin (Scientific American, 1990)",
+      "url": "https://www.scientificamerican.com/article/the-archaeology-of-novgorod/"
+    },
+    { "title": "The sanitation of medieval Córdoba (Medievalists.net)", "url": "https://www.medievalists.net/?p=103842" },
+    {
+      "title": "The great white Maya road (University of Miami, 2020)",
+      "url": "https://news.miami.edu/as/stories/2020/02/modern-technology-ardren.html"
+    },
+    {
+      "title": "Chacoan Roads (US National Park Service)",
+      "url": "https://www.nps.gov/chcu/learn/historyculture/chacoan-roads.htm"
+    },
+    {
+      "title": "Annual renewal of the Q'eswachaka bridge (UNESCO)",
+      "url": "https://ich.unesco.org/en/RL/knowledge-skills-and-rituals-related-to-the-annual-renewal-of-the-q-eswachaka-bridge-00594"
+    },
+    {
+      "title": "Photos of the last Inca suspension bridge (National Geographic, 2018)",
+      "url": "https://www.nationalgeographic.com/travel/article/inca-grass-rope-bridge-qeswachaka-unesco"
+    },
+    {
+      "title": "Mission from Cape Coast Castle to Ashantee, T. E. Bowdich, 1819 (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/77375"
+    },
+    { "title": "Edgar Purnell Hooley (Grace's Guide)", "url": "https://www.gracesguide.co.uk/Edgar_Purnell_Hooley" },
+    {
+      "title": "First electric traffic signal installed (History.com)",
+      "url": "https://www.history.com/this-day-in-history/first-electric-traffic-signal-installed"
+    },
+    {
+      "title": "Rondo neighborhood, St. Paul (MNopedia, Minnesota Historical Society)",
+      "url": "https://www.mnhs.org/mnopedia/search/index/place/rondo-neighborhood-st-paul"
+    },
+    {
+      "title": "Freeways Without Futures 2019: Claiborne Expressway (Congress for the New Urbanism)",
+      "url": "https://www.cnu.org/highways-boulevards/freeways-without-futures/2019"
+    },
+    { "title": "H-Day (99% Invisible)", "url": "https://99percentinvisible.org/episode/h-day/" },
+    {
+      "title": "Taking sides in driving (Al Jazeera, 2009)",
+      "url": "https://www.aljazeera.com/news/2009/9/8/taking-sides-in-driving"
+    },
+    { "title": "Ciclovía bogotana (IDRD, Bogotá)", "url": "https://www.idrd.gov.co/recreacion/ciclovia-bogotana" },
+    {
+      "title": "Cheonggyecheon Stream Restoration Project (Landscape Architecture Foundation)",
+      "url": "https://www.landscapeperformance.org/case-study-briefs/cheonggyecheon-stream-restoration-project"
+    },
+    {
+      "title": "How paving with plastic could make a dent in the global waste problem (Yale E360)",
+      "url": "https://e360.yale.edu/features/how-paving-with-plastic-could-make-a-dent-in-the-global-waste-problem"
+    },
+    { "title": "Helsinki goes a full year without a traffic death (Yle, 2025)", "url": "https://yle.fi/a/74-20174831" },
+    {
+      "title": "Road traffic injuries, fact sheet (World Health Organization, July 2026)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries"
+    },
+    {
+      "title": "SDG Atlas 2020, Goal 9: Rural Access Index (World Bank)",
+      "url": "https://datatopics.worldbank.org/sdgatlas/archive/2020/goal-9-industry-innovation-and-infrastructure/"
+    }
+  ]
+}

@@ -1152,7 +1152,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   await page.waitForTimeout(1500);
   const opened = await page.evaluate(() => ({ mode: window.atlas.app.mode, card: !!document.querySelector('.country-card:not([hidden])') }));
   // Any collection the Where quiz draws from.
-  check(['eras', 'food', 'structures', 'people', 'life', 'games', 'sports', 'breeds', 'journeys', 'beliefs', 'writing', 'plagues', 'disasters', 'music', 'art', 'inventions', 'heritage'].includes(opened.mode) && opened.card, `"See it in the story" opens the story at the item (${opened.mode})`);
+  check(['eras', 'food', 'structures', 'living', 'people', 'life', 'games', 'sports', 'breeds', 'journeys', 'beliefs', 'writing', 'plagues', 'disasters', 'music', 'art', 'inventions', 'heritage'].includes(opened.mode) && opened.card, `"See it in the story" opens the story at the item (${opened.mode})`);
   // A city tour: Hagia Sophia (Great structures), then the siege of 717 (Wars), both over Istanbul.
   await menu('Guided tours');
   await page.evaluate(() => document.querySelector('[data-tour="Istanbul through time"]').click());
@@ -11813,6 +11813,78 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     `en español: ${es.map((x) => x?.label).join(', ')}; auf Deutsch: ${de.map((x) => x?.label).join(', ')} (${deText.slice(0, 120)})`);
   check(!errors.length, `no page errors in the search for filters, stories and former countries${errors.length ? ': ' + errors.join(' | ') : ''}`);
   await ctx.close();
+}
+
+// 98. Homes, streets and daily life (v0.92.0), on a phone. Its tile in Time travel lists every story, each with a line on
+// what it tells; "Drains, sewers and toilets" opens at its first step, moves to the Indus drains, and a marker opens its card.
+// The last step colours the countries where people still go without. The tour "Under the city" starts at Mohenjo-daro. The
+// search finds a story by an everyday word and a step by its subject. In Spanish the names and texts are Spanish.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=0,30,1.4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const picker = async (name) => {
+    await page.tap('[data-dock="explore"]'); await wait(250); await page.tap('.menu [data-menu="time"]'); await wait(300);
+    await F((name) => [...document.querySelectorAll('.mode-card')].find((c) => c.textContent.includes(name))?.click(), name);
+    await page.waitForSelector('.war-card', { timeout: 15000 }).catch(() => {});
+  };
+  const state = () => F(() => { const m = window.atlas.time.stories.living; return { mode: window.atlas.app.mode, story: m.story?.id ?? '', step: m.i ?? m.step, bar: document.querySelector('.warbar .wb-title')?.textContent ?? '', items: m.c?.items?.length ?? 0 }; });
+
+  await picker('Homes, streets and daily life');
+  const list = await F(() => ({ cards: [...document.querySelectorAll('.war-card')].map((c) => [c.dataset.war, c.innerText.replace(/\s+/g, ' ').length]), intro: document.querySelector('.war-list')?.innerText.slice(0, 200) ?? '' }));
+  const idx = await F(() => fetch('data/living/index.json').then((r) => r.json()).then((j) => (j.conflicts ?? j.stories).map((s) => s.id)));
+  const FIRST = ['houses-through-time', 'homes-of-the-world', 'what-we-build-with', 'living-in-the-sky', 'streets-and-roads', 'the-shape-of-cities', 'water-to-every-home', 'drains-and-toilets'];
+  const missing = FIRST.filter((id) => !list.cards.some((c) => c[0] === id));
+  check(!missing.length && list.cards.length === idx.length && list.cards.every((c) => c[1] > 60), `Homes, streets and daily life: ${list.cards.length} stories, each with what it tells${missing.length ? ` (missing ${missing.join(', ')})` : ''}`);
+
+  await F(() => document.querySelector('.war-card[data-war="drains-and-toilets"]')?.click());
+  await page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {});
+  await wait(1500);
+  const s0 = await state();
+  await F(() => { const m = window.atlas.time.stories.living; m.pause(); m.go(1, { user: true }); });
+  await wait(2500);
+  const s1 = await state();
+  const at = await F(() => { const m = window.atlas.time.stories.living, it = m.c.items.find((x) => x.id === 'mohenjo-daro-drains'); return window.atlas.app.renderer.view.project(it.at[0], it.at[1]); });
+  if (at) await page.touchscreen.tap(at[0], at[1]);
+  await wait(900);
+  const card = await F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  check(s0.mode === 'living' && s0.story === 'drains-and-toilets' && s0.items > 40 && s1.bar !== s0.bar && /Mohenjo-daro/.test(card), `its first step "${s0.bar}", then "${s1.bar}", and a marker's card: ${card.slice(0, 110)}`);
+  await F(() => { const m = window.atlas.time.stories.living; window.atlas.shell.card.hide(); m.go(m.c.steps.length - 1, { user: true }); });
+  await wait(2500);
+  const last = await F(() => { const m = window.atlas.time.stories.living, st = m.c.steps.at(-1); return { bar: document.querySelector('.warbar .wb-title')?.textContent ?? '', areas: Object.values(st.control ?? {}).flat().length, legend: document.querySelector('.legend, .war-legend, .wb-legend')?.innerText ?? '' }; });
+  check(/toilet/i.test(last.bar) && last.areas > 0, `the last step, today: "${last.bar}", with its countries coloured`);
+  await F(() => document.querySelector('.warbar .wb-exit')?.click());
+  await wait(1200);
+
+  // The tour.
+  await F(() => window.atlas.learn.openTours());
+  const hasTour = await page.waitForSelector('[data-tour="Under the city"]', { timeout: 8000, state: 'attached' }).then(() => true).catch(() => false);
+  if (hasTour) await F(() => document.querySelector('[data-tour="Under the city"]').click());
+  await page.waitForSelector('.learn-card:not([hidden]) .tour-tools', { timeout: 30000 }).catch(() => {});
+  await wait(3500);
+  const tour = await F(() => { const v = window.atlas.app.renderer.view; return { mode: window.atlas.app.mode, lon: v.lon, lat: v.lat, n: document.querySelector('.learn-card .tour-tools')?.textContent ?? '', bar: document.querySelector('.wb-title')?.textContent ?? '' }; });
+  check(hasTour && tour.mode === 'living' && Math.abs(tour.lon - 68.14) < 0.5 && Math.abs(tour.lat - 27.33) < 0.5 && /1\/10/.test(tour.n), `the tour "Under the city" starts at Mohenjo-daro (${tour.bar})`);
+  await F(() => document.querySelector('.learn-card [aria-label="Close"]')?.click());
+  await wait(800);
+
+  // The search: a story by an everyday word, a step by its subject.
+  const find = async (text) => {
+    await F(() => { if (!window.atlas.shell.search.isOpen) window.atlas.shell.search.open(); });
+    await page.waitForFunction(() => { const s = window.atlas.shell.search; return s.places && s.loading.size === 0; }, null, { timeout: 60000 }).catch(() => {});
+    await page.fill('.search-field', text); await wait(300);
+    return F(() => [...document.querySelectorAll('.search-results .search-item')].map((b) => b.innerText.replace(/\s+/g, ' ').trim()).filter(Boolean).slice(0, 4));
+  };
+  const f1 = await find('sewers'), f2 = await find('qanat'), f3 = await find('drive on the left'), f4 = await find('apartment buildings');
+  check(/Drains, sewers and toilets/.test(f1.join('|')) && /[Qq]anat/.test(f2.join('|')) && /drive on the left/.test(f3.join('|')) && f4.length > 0, `the search: "sewers" → ${f1[0]}; "qanat" → ${f2[0]}; "drive on the left" → ${f3[0]}; "apartment buildings" → ${f4[0]}`);
+  check(!errors.length, `no page errors in Homes, streets and daily life${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+  const es = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=0,30,1.4&lang=es');
+  await es.page.evaluate(() => window.atlas.time.stories.living.open('drains-and-toilets', 0));
+  await es.page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {});
+  await es.page.waitForTimeout(1500);
+  const esBar = await es.page.evaluate(() => ({ title: document.querySelector('.warbar .wb-title')?.textContent ?? '', text: document.querySelector('.warbar')?.innerText.replace(/\s+/g, ' ').slice(0, 220) ?? '' }));
+  check(/desagües/i.test(esBar.text) && !es.errors.length, `en español: ${esBar.title}`);
+  await es.ctx.close();
 }
 
 await browser.close();

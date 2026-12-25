@@ -204,7 +204,7 @@ function museumKind(types) {
 }
 
 // ---- What each city's guide holds ----------------------------------------------------------------------------
-const STORY_DIRS = { eras: 'eras', people: 'people', life: 'life', games: 'games', journeys: 'journeys', beliefs: 'beliefs', writing: 'writing', plagues: 'plagues', disasters: 'disasters', music: 'music', books: 'books', art: 'art', inventions: 'inventions', heritage: 'heritage', space: 'space' };
+const STORY_DIRS = { eras: 'eras', living: 'living', people: 'people', life: 'life', games: 'games', journeys: 'journeys', beliefs: 'beliefs', writing: 'writing', plagues: 'plagues', disasters: 'disasters', music: 'music', books: 'books', art: 'art', inventions: 'inventions', heritage: 'heritage', space: 'space' };
 /** A story item, as the guide lists it: [kind, story, step, icon, name, nombre, lon, lat, date, km]. */
 const ref = (kind, x, d) => [kind, x.story, x.step ?? 0, x.icon || '📍', x.name.en, x.name.es || x.name.en, r3(x.at[0]), r3(x.at[1]), x.date ?? '', Math.round(d * 10) / 10];
 
