@@ -34,7 +34,7 @@ import { Tonight } from './sky/tonight';
 import { Seasons } from './seasons/panel';
 import { Around } from './space/around';
 import { SpaceTour, tourSettingsPanel } from './space/tour';
-import { worldHook } from './modes/stories';
+import { customsHook, worldHook } from './modes/stories';
 import { MapGames } from './play/menu';
 import { Master } from './master/master';
 import { FillMap } from './fill/fill';
@@ -233,6 +233,8 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   const art = new ArtGuide(app, shell, guide);
   guide.art = art;
   guide.customs = customs;
+  customs.quiz = (kind) => learn.startCustomsQuiz(kind);
+  customsHook.open = (page) => void customs.open(page);
   // Lives on the map (v0.28.0): its list of lives, two lives side by side, and its links to the guides.
   const lives = new Lives(app, shell, time.stories.lives, guide, art);
   guide.lives = lives;
