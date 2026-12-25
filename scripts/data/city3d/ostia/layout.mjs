@@ -6,7 +6,7 @@ import { LANES, boxOf, middle, open, plotter, shut, tidy } from './plots.mjs';
 /** Outlines that are drawn by hand (famous.mjs), or that are no building of about AD 200: walls inside another building, what was
  * built later, the park's own. */
 export const BY_HAND = new Set(['w143735478', 'w157918854', 'w143828572', 'w227913459', 'w701785400', 'r14700813', 'w701791732', 'w965049381', 'r15826226',
-  'w538110970', 'w1123506258', 'w1069719889', 'w1123506090', 'w1009198630', 'w1303982479', 'w950143355', 'w1105017209', 'w1338948705', 'w1069719890', 'w218815246', 'w982027344']);
+  'w538110970', 'w1123506258', 'w1069719889', 'w1123506090', 'w1009198630', 'w1303982479', 'w950143355', 'w1105017209', 'w1338948705', 'w1069719890', 'w218815246', 'w982027344', 'w1105017198']);
 const NONE = new Set(['w701791185', 'w950143356', 'r3003660', 'w52050478', 'w1240185741', 'w965094786', 'w950144877', 'w1170528384', 'w1170528402', 'w1170528383', 'w1169300975', 'w950163573', 'w950163574', 'w950163575', 'w896371507', 'w384187529', 'w227910797', 'w226402471', 'w225800309', 'w227916795', 'w1185806554', 'w1009195803', 'w1533390385']);
 
 export function layOut({ O, tools, streets, outlines, shapes, thick, squares, RING, WALLS, hand }) {

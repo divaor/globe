@@ -90,11 +90,17 @@ export interface Town {
   shops?: Shop[]; mills?: Mill[]; stones?: Door[]; doors?: Door[];
   meshes: MeshIdx[]; bin: string;
   /** The insides of the houses to walk into (v0.85.0): a file of their own, loaded once the town is on the screen. */
-  inside?: { meshes: MeshIdx[]; bin: string };
+  inside?: { meshes: MeshIdx[]; bin: string; /** where their share of the sky's light starts in the file (Ostia) */ light?: number };
+  /** The walkers' map, of a city that is still growing (its name changes with it). */
+  walk?: string;
   /** The houses to walk into (v0.85.0): each in its own frame (o on its front, f inwards, l along it), the place it is
    * (h), its street doors and its rooms as [kind (an index in rooms), d0, d1, q0, q1, 1 if OpenStreetMap maps it]. */
   rooms?: string[];
   houses?: { h?: string; o: XY; f: XY; l: XY; doors: XY[]; r: number[][] }[];
+  /** What can be climbed about the older time (stairs, seats, the tops of high bases): outlines, x east, y north. */
+  climb?: XY[][];
+  /** What grows there, of a city that is still growing (its name changes with it). */
+  plants?: string;
 }
 /** Outside the walls (Phase 4): what the town has inside them, and the sky's light on the meshes' vertices from byte `light` of
  * their file on. */
@@ -129,7 +135,7 @@ export const t5 = (t: T5 | undefined) => {
 };
 /** The newest kind of file this version of the app can draw (`format` in scripts/data/city3d/ostia/build-plan.mjs): the phone apps
  * read a growing city from the website, which may be ahead of them. */
-const FORMAT = 2, NEWER = 'newer';
+const FORMAT = 3, NEWER = 'newer';
 /** The detailed part of a city that has none. */
 const NO_PLAN: Plan = { origin: [0, 0], angle: 0, half: 0, floor: 0, streets: [], crossings: [], places: [], kinds: {}, shops: [], gardens: [], blocks: [], meshes: [], bin: '' };
 /** "about AD 200" at the start of a line. */
@@ -143,6 +149,10 @@ const SEEN_TO: Record<string, number> = { amphora: 380, counter: 380, oven: 380,
 const GOODS = new Set(['basket', 'produce']);
 /** And how near the insides of the villas are drawn: what is seen of them through a door or over a court. */
 const INSIDE_TO: Record<string, number> = { frieze: 90, mosaic: 260, 'plaster-in': 420, wood: 320, column: 420, oven: 160, bronze: 90, water: 420, stone: 500 };
+/** A city's rooms that are a file of their own (Ostia): how far from their square of the town they are drawn (m; by the camera's
+ * height too), the small things in them, and where the dark in their doorways takes their place. */
+const ROOMS_TO = 175, ROOM_GOODS_TO = 70, DARK_FROM = 150;
+const ROOM_GOODS = new Set(['amphora', 'jar', 'basket', 'produce', 'bronze', 'cloth']);
 /** The sky's share on the ground below which the eye starts to get used to the dark: less than any street has. */
 const DAYLIGHT = 0.17;
 
@@ -364,7 +374,6 @@ export class City3DView {
     this.showSound();
     const epochSeg = this.epochSeg = segmented<Epoch>('then', [{ value: 'then', label: first(def.then()) }, { value: 'now', label: L('Today', 'Hoy') }, { value: 'compare', label: L('Compare', 'Comparar') }], (v) => this.setEpoch(v));
     const viewSeg = this.viewSeg = segmented<View>('fly', [{ value: 'fly', label: L('Fly', 'Volar') }, { value: 'walk', label: L('Walk', 'Caminar') }], (v) => this.setView(v));
-    viewSeg.hidden = !!def.bare;
     // The whole town's landmarks, to fly to (v0.83.0); filled once the town has loaded.
     this.gotoEl = h('select', { class: 'c3d-goto', hidden: true, 'aria-label': L('Go to a place', 'Ir a un lugar') }) as HTMLSelectElement;
     this.gotoEl.addEventListener('change', () => {
@@ -572,7 +581,12 @@ export class City3DView {
     this.info.state = 'ready';
     this.status.textContent = '';
     this.night = new Night(light, this.clouds, this.sun, townLight, this.scene, THEN);
-    if (this.def.bare) { this.loop(); void this.fields(); await Promise.all(this.maps); this.readyAhead(); return; }
+    if (this.def.bare) {
+      this.loop(); void this.fields();
+      await Promise.all([this.loadWalkMap(), town?.inside ? this.loadInside(this.def.file, town.inside) : null, town?.plants ? this.grow() : null, ...this.maps]);
+      if (!this.closed) this.readyAhead();
+      return;
+    }
     this.shutters = new Shutters([...plan.shops, ...(town?.shops ?? [])], plan.floor, this.scans, townLight, THEN);
     this.scene.add(this.shutters.mesh);
     const people = await import('./people').catch(() => null);
@@ -614,6 +628,12 @@ export class City3DView {
     if (Math.hypot(p.x - this.thinned.x, p.y - this.thinned.y, p.z - this.thinned.z) < 8 && out === this.goodsOut) return;
     this.thinned.copy(p); this.goodsOut = out;
     for (const m of this.meshes) {
+      const sq = m.userData.square as XY | undefined;
+      if (sq) {
+        const d = Math.hypot(Math.max(0, Math.abs(p.x - sq[0]) - 100), p.y, Math.max(0, Math.abs(p.z + sq[1]) - 100)), mat = m.userData.mat as string;
+        m.visible = mat === 'dark' ? this.info.inside !== 'ready' || d > DARK_FROM : d < (ROOM_GOODS.has(mat) ? ROOM_GOODS_TO : ROOMS_TO);
+        continue;
+      }
       // (What stands outside the walls throws no shadow that shows from the town.)
       if (m.userData.shades) m.castShadow = p.distanceTo((m.userData.ball as THREE.Sphere).center) - (m.userData.ball as THREE.Sphere).radius < 300;
       const to = SEEN_TO[m.userData.mat as string] ?? (m.userData.outside ? INSIDE_TO[m.userData.mat as string] : undefined);
@@ -650,7 +670,7 @@ export class City3DView {
       if (was) { this.scene.remove(...was.objects); was.dispose(); }
     };
     try {
-      this.seeds.plants ??= await loadBin(dataUrl(`${this.folder}plants.bin`));
+      this.seeds.plants ??= await loadBin(dataUrl(this.folder + (this.town?.plants ?? 'plants.bin')));
       if (stale()) return;
       plants = await Plants.load(this.seeds.plants, date, this.renderer, this.townLight, { then: land.then.at, now: land.now.at }, { then: THEN, now: NOW }, innerWidth < 900);
       if (stale()) { plants.dispose(); return; }
@@ -662,7 +682,7 @@ export class City3DView {
       }
     } catch { return; /* the simple trees stay */ }
     let crops: Crops | null = null;
-    try {
+    if (!this.def.bare) try {
       this.seeds.crops ??= await loadBin(dataUrl(`${this.folder}crops.bin`));
       crops = await Crops.load(this.seeds.crops, date, plants, this.townLight, land.then.at, this.scans, { then: THEN, now: NOW });
     } catch { /* the fields stay flat colours */ }
@@ -671,7 +691,7 @@ export class City3DView {
     if (this.crops) { this.scene.remove(...this.crops.objects); this.crops.dispose(); }
     this.crops = crops;
     if (crops) { land.then.rows(crops.map); this.scene.add(...crops.objects); }
-    for (const l of [land.then, land.now]) l.season(date);
+    if (!this.def.bare) for (const l of [land.then, land.now]) l.season(date);
     this.info.grown = date;
     this.plants!.again();
     this.placeShadow(true);
@@ -720,9 +740,21 @@ export class City3DView {
   }
 
   /** The insides of the houses to walk into: after the town is on the screen, so it shows sooner. */
-  private async loadInside(townFile: string, inside: { meshes: MeshIdx[]; bin: string }) {
+  private async loadInside(townFile: string, inside: { meshes: MeshIdx[]; bin: string; light?: number }) {
     this.info.inside = 'loading';
     try {
+      if (inside.light) {
+        const buf = await unzip(await (await cityFile(this.folder + inside.bin)).arrayBuffer()), n = this.meshes.length;
+        if (this.closed) return;
+        this.addMeshes(inside.meshes, buf, this.mats, true, new VertexLight(new Uint8Array(buf, inside.light)), true);
+        const at = (m: THREE.Mesh) => [m.position.x, -m.position.z] as XY;
+        for (const m of this.meshes.slice(n)) { m.userData.square = at(m); m.castShadow &&= ROOM_GOODS.has(m.userData.mat as string) || m.userData.mat === 'wood' || m.userData.mat === 'plaster-in'; } // (The walls: else the Sun would come in from upstairs.)
+        for (const m of this.meshes.slice(0, n)) if (m.userData.mat === 'dark') m.userData.square = at(m);
+        this.thinned.x = NaN;
+        this.info.meshes = this.meshes.length; this.info.bytes += buf.byteLength; this.info.inside = 'ready';
+        this.placeShadow(true);
+        return;
+      }
       const [buf, light] = await Promise.all([loadBin(dataUrl(townFile.slice(0, townFile.lastIndexOf('/') + 1) + inside.bin)), this.townLight!.inside(this.folder, loadBin)]);
       if (this.closed) return;
       this.addMeshes(inside.meshes, buf, this.mats, true, light);
@@ -982,7 +1014,7 @@ export class City3DView {
       let s = 0, n = 0, open = 0, seen = true;
       for (const d of [0.5, 3, 6]) {
         const q: Spot = [pos.x - Math.sin(yaw) * d, pos.z - Math.cos(yaw) * d];
-        const a = this.townLight.at(time, ...q);
+        const a = this.def.bare ? this.lightOn(...q) : this.townLight.at(time, ...q);
         // Today's ruins have no roofs: where the map is black, it is of the ground under a floor of marble or a podium.
         if (a === null || (time === 'now' && a < 0.02)) continue;
         s += Math.log2(a + 0.012); n++;
@@ -998,6 +1030,16 @@ export class City3DView {
     this.evEye += (ev - this.evEye) * (this.landed ? 1 : 1 - Math.exp(-dt / 0.45));
     this.landed = false;
     this.expose();
+  }
+
+  /** The share of the sky's light on the ground at a place, from the ground's own corners (a city without a map of it). */
+  private lightOn(x: number, z: number): number | null {
+    const hit = this.groundHit(x, z, this.time, this.walk.pos.y + 1.5), f = hit?.face, g = (hit?.object as THREE.Mesh | undefined)?.geometry, l = g?.getAttribute('light');
+    if (!f || !g || !l) return null;
+    const p = g.getAttribute('position'), v = [f.a, f.b, f.c].map((i) => new THREE.Vector3().fromBufferAttribute(p as THREE.BufferAttribute, i)), w = new THREE.Vector3();
+    THREE.Triangle.getBarycoord(hit!.object.worldToLocal(hit!.point.clone()), v[0], v[1], v[2], w);
+    const s = l.getW(f.a) * w.x + l.getW(f.b) * w.y + l.getW(f.c) * w.z;
+    return s * s;
   }
 
   /** One of the look target's views (VIEWS): Walk at street level, Fly held still above; the hour and the exposure
@@ -1052,7 +1094,11 @@ export class City3DView {
     return Math.min(0, Math.max(land.sea, land.at(x, z)));
   }
   /** Outside the walls, where one walks on the open land. */
-  private outside(x: number, z: number) { const land = this.land?.[this.time]; return !!land && !!this.town && !land.town(x, z); }
+  private outside(x: number, z: number) {
+    const land = this.land?.[this.time];
+    // (Ostia's own map goes on past its walls, over the quays and down to the beach.)
+    return !!land && !!this.town && !land.town(x, z) && !(this.def.bare && (!this.walkMap || this.walkMap.holds([x, z])));
+  }
 
   /** Lets go of a held view: the controls take over again, round a point in the town. */
   private unpose() {
@@ -1073,7 +1119,7 @@ export class City3DView {
     this.halt();
     if (this.posed) this.unpose();
     if (v === 'fly') this.unfollow();
-    if (v === this.info.view || this.def.bare) return;
+    if (v === this.info.view) return;
     this.info.view = v;
     this.hideCard();
     const c = this.controls!;
@@ -1117,6 +1163,8 @@ export class City3DView {
     const p = this.def.stands?.[spot.id] ?? this.town?.spots.find((s) => s.id === spot.id)?.stand;
     if (!p) return this.stand([spot.at[0], -spot.at[1]], null);
     this.stand([p.at[0], -p.at[1]], Math.atan2(p.at[0] - p.look[0], p.look[1] - p.at[1]));
+    const up = this.def.stands?.[spot.id]?.up;
+    if (this.def.bare && up !== undefined) this.walk.pitch = up;
   }
 
   /** Puts the walker on the ground nearest to a place, looking a way (null: along the longest view); on the nearest
@@ -1164,6 +1212,7 @@ export class City3DView {
   /** The height of the ground the map means at a place (scripts/data/city3d/walk.mjs): the highest within a man's height
    * of the streets, else the lowest above. */
   private footing(x: number, z: number) {
+    if (this.time === 'then' && this.town?.climb?.some((r) => inRing([x, -z], r))) return this.groundAt(x, z, this.time, 30) ?? 0;
     const low = this.groundAt(x, z, this.time, 1.6);
     if (low !== null) return low;
     let y = 30, g: number | null = null;
@@ -1220,7 +1269,8 @@ export class City3DView {
   private get time(): 'then' | 'now' { return this.info.epoch === 'now' ? 'now' : 'then'; }
 
   private loadWalkMap() {
-    return (this.walkMapAsked ??= loadBin(dataUrl(`${this.folder}walk.bin`)).then((b) => { this.walkMap = WalkMap.read(b); })
+    const own = this.town?.walk;
+    return (this.walkMapAsked ??= (own ? cityFile(this.folder + own).then(async (b) => unzip(await b.arrayBuffer())) : loadBin(dataUrl(`${this.folder}walk.bin`))).then((b) => { this.walkMap = WalkMap.read(b); })
       .catch(() => { /* without it: straight ahead, as far as the first wall */ }));
   }
 
@@ -1747,7 +1797,7 @@ export class City3DView {
     this.ray.setFromCamera(ndc, this.camera);
     this.ray.layers.set(this.epochAt(x - r.left) === 'then' ? THEN : NOW);
     this.ray.far = this.def.farthest ? this.def.farthest * 1.3 : 2000;
-    return this.ray.intersectObjects(only ?? this.meshes, false)[0] ?? null;
+    return this.ray.intersectObjects(only ?? this.meshes.filter((m) => m.visible || !m.userData.square), false)[0] ?? null;
   }
 
   private tap(x: number, y: number) {
@@ -1772,10 +1822,11 @@ export class City3DView {
     if (this.info.view === 'walk' && GROUND_MATS.has(mat) && n.y > 0.7 && mat !== 'kerb') {
       this.walkTo(hit.point.x, hit.point.z);
       this.hideCard();
-      return;
+      // (In a room of Ostia, a counter's or a bench's top also says what it is.)
+      if (!this.def.bare || !(hit.object as THREE.Mesh).userData.square || hit.point.y - this.walk.pos.y < 0.45) return;
     }
-    // A wall's face: the building is on the far side of it.
-    const p: XY = [hit.point.x - n.x * 0.3, -(hit.point.z - n.z * 0.3)];
+    // A wall's face: the building is on the far side of it; in the rooms of Ostia, the room is on the near side.
+    const deep = this.def.bare && (hit.object as THREE.Mesh).userData.square && mat !== 'dark' ? -0.3 : 0.3, p: XY = [hit.point.x - n.x * deep, -(hit.point.z - n.z * deep)];
     const ext = hit.face && (hit.object as THREE.Mesh).geometry.getAttribute('ext');
     this.tapped = ext ? Math.min(3, ext.getZ(hit.face!.a)) : null;
     this.showCard(p, epoch, mat);
@@ -1871,6 +1922,8 @@ export class City3DView {
     let kind = '', name = '', sub = '';
     // The street level (v0.84.0): a painted notice, a street shrine, the stepping stones say what they are.
     const streetD = (q: XY) => { let d = Infinity; for (const st of town.streets) for (const l of st.lines) for (let i = 1; i < l.length; i++) d = Math.min(d, segDist(q, l[i - 1], l[i]).d); return d; };
+    // (A shop or a bar known only by where it was doesn't reach into the street.)
+    if (walls && place?.kind === 'shops' && STREET_MATS.has(mat)) place = null;
     const own = place?.kind === 'fountain' || place?.kind === 'shrine';
     const matKind = own ? '' : mat === 'notice' ? 'notice' : mat === 'fresco' ? 'shrine' : mat === 'stone' && town.kinds.stones && streetD(p) < 2.2 ? 'stones' : '';
     // Inside a house to walk into (v0.85.0): the room, in AD 79 (not its roof, nor its walls to the street).
@@ -1878,10 +1931,10 @@ export class City3DView {
       const room = this.roomAt(p);
       if (room) {
         const k = town.kinds[`room-${room.kind}`];
-        const host = room.house.h ? town.places.find((q) => q.id === room.house.h) : undefined;
+        const host = room.house.h ? town.places.find((q) => q.id === room.house.h && t5(q.name) !== t5(k?.name)) : undefined;
         this.renderCard({
-          name: t5(k?.name), sub: [L('Part of: {0}', 'Parte de: {0}', host ? t5(host.name) : t5(town.kinds.lot?.name))], text: t5(k?.text), today: t5(k?.today),
-          note: room.mapped
+          name: t5(k?.name), sub: [host || !town.note ? L('Part of: {0}', 'Parte de: {0}', host ? t5(host.name) : t5(town.kinds.lot?.name)) : ''], text: t5(k?.text), today: t5(k?.today), built: !!town.note,
+          note: town.note ? t5(k?.note ?? town.note) : room.mapped
             ? L('The garden is from the excavations, as OpenStreetMap maps it; the rooms round it are laid out by rule.', 'El jardín viene de las excavaciones, tal como lo recoge OpenStreetMap; las salas de alrededor están dispuestas según la regla.')
             : L('The rooms are laid out the way Roman houses usually were: the atrium behind the street door, bedrooms round it, the tablinum facing the door, a garden behind. Where they were in this house exactly is reconstructed.', 'Las salas están dispuestas como solían estarlo las casas romanas: el atrio tras la puerta de la calle, los dormitorios alrededor, el tablinum frente a la puerta y un jardín detrás. Dónde estaban exactamente en esta casa está reconstruido.'),
         }, epoch);
@@ -1894,7 +1947,8 @@ export class City3DView {
     if (field) { const f = town.kinds[`${field}-${this.info.grown}`] ?? town.kinds[field]; this.renderCard({ name: t5(f?.name), sub: [], text: t5(f?.text), today: t5(f?.today), note: t5(town.fieldNote) }, epoch); return; }
     if (matKind) { kind = matKind; place = null; }
     else if (place) kind = place.kind;
-    else if (walls ? mat === 'paving' : STREET_MATS.has(mat)) {
+    // (In Ostia yards are paved like pavements: only those by a street are its own.)
+    else if (walls ? mat === 'paving' || mat === 'basalt' || mat === 'kerb' || (mat === 'sidewalk' && epoch === 'then' && streetD(p) < 6.5) : STREET_MATS.has(mat)) {
       kind = 'street';
       let best = 9;
       for (const st of town.streets) for (const l of st.lines) for (let i = 1; i < l.length; i++) { const d = segDist(p, l[i - 1], l[i]).d; if (d < best) { best = d; name = st.name; } }
@@ -1973,11 +2027,14 @@ export class City3DView {
 
   /** The ground's height under a point (in the layers of `epoch`), or null off the model. `from`: how high to look
    * down from (v0.85.0: a walker looks from just above the head, so a gallery's floor overhead is not the ground). */
-  groundAt(x: number, z: number, epoch: 'then' | 'now', from = 12): number | null {
+  private groundHit(x: number, z: number, epoch: 'then' | 'now', from: number) {
     this.ray.set(new THREE.Vector3(x, from, z), new THREE.Vector3(0, -1, 0));
     this.ray.layers.set(epoch === 'then' ? THEN : NOW);
     this.ray.far = 30;
-    const g = this.ray.intersectObjects(this.ground, false)[0], land = this.land?.[epoch];
+    return this.ray.intersectObjects(this.ground, false)[0];
+  }
+  groundAt(x: number, z: number, epoch: 'then' | 'now', from = 12): number | null {
+    const g = this.groundHit(x, z, epoch, from), land = this.land?.[epoch];
     // Outside the walls the open land, where nothing is laid on it: not where it lies under water.
     if (land && this.town && !land.town(x, z)) {
       const y = land.at(x, z);
@@ -2042,7 +2099,9 @@ export class City3DView {
       this.ray.set(new THREE.Vector3(w.pos.x, w.pos.y + 0.6, w.pos.z), move.clone().normalize());
       this.ray.layers.set(epoch === 'then' ? THEN : NOW);
       this.ray.far = L_ + 0.35;
-      const block = this.ray.intersectObjects(this.meshes.filter((m) => !GROUND_MATS.has(m.userData.mat as string)), false)[0];
+      // (Where marble stands upright too, as in Ostia's rooms, what can be walked on stops us by its steep faces.)
+      const solid = !!this.def.bare, ground = (m: THREE.Object3D) => GROUND_MATS.has(m.userData.mat as string);
+      const block = this.ray.intersectObjects(this.meshes.filter((m) => (solid || !ground(m)) && (m.visible || !m.userData.square)), false).find((h) => !ground(h.object) || Math.abs(h.face?.normal.y ?? 1) < 0.3);
       if (block) { w.goal = null; w.after = null; }
       else {
         const nx = w.pos.x + move.x, nz = w.pos.z + move.z;

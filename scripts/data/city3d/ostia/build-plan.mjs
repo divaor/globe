@@ -1,8 +1,9 @@
 #!/usr/bin/env node
-// Ostia in 3D, steps 1 and 2 (Phase 6, docs/pompeii-3d-plan.md): the ground plan and the
-// buildings. About AD 200 the streets, the town wall and the houses with their storeys and roofs: the famous ones by hand
+// Ostia in 3D, steps 1 to 3 (Phase 6, docs/pompeii-3d-plan.md): the ground plan, the
+// buildings, the streets with their pavements and what is behind the doors. About AD 200 the streets, the town wall and the houses with their storeys and roofs: the famous ones by hand
 // (famous.mjs), the others by rule on the plots of the map (layout.mjs, fill.mjs), and made-up ones where nothing is mapped. Today
-// the ruins' walls, the streets and the modern houses round about. Rooms and streets to walk through come in the next steps.
+// the ruins' walls, the streets and the modern houses round about. The rooms to walk into (rooms.mjs, places.mjs) are a file of
+// their own, rooms-<mark>.bin, which the app loads after the town.
 //   node scripts/data/city3d/ostia/build-plan.mjs     (after extract.mjs; some seconds; needs Node 24)
 // Writes public/data/city3d/ostia/city.json and city-<mark>.bin, in the shape of the other towns' files (Town in src/city3d/viewer.ts;
 // the mark is of what is in it, for the phone apps read both from the website and keep them): the meshes, then from byte `light` on the sky's light on every vertex (as for what stands outside Pompeii's walls).
@@ -12,14 +13,19 @@ import { createHash } from 'node:crypto';
 import { mkdirSync, readdirSync, readFileSync, unlinkSync, writeFileSync } from 'node:fs';
 import { Meshes, box, floor, lathe, pack, quad, rim, wall } from '../mesh.mjs';
 import * as geom from '../geom.mjs';
-import { GROUND, HEXAGON, KEPT, LAGOON_OSTIA, MOLES, NORTH_WALL, RIVER_BASIN, ROADS_OSTIA, SHORE_OSTIA, TIBER, TIBER_NOW, WALLS, ostia } from '../../../../src/city3d/site-ostia.ts';
+import { GROUND, HEXAGON, KEPT, LAGOON_OSTIA, MOLES, NORTH_WALL, RIVER_BASIN, ROADS_OSTIA, SHORE_OSTIA, TIBER, TIBER_NOW, TIBER_THEN, WALLS, ostia } from '../../../../src/city3d/site-ostia.ts';
+import { BASIN, ROOMS } from './room-texts.mjs';
 import { KINDS, NAMES, NOTE, PLACES, STREETS, WATER_NOTE } from './texts.mjs';
 import { drawFamous, footprint, footprints } from './famous.mjs';
+import { OPEN } from './places.mjs';
 import { fillTown } from './fill.mjs';
 import { builder } from './houses.mjs';
 import { layOut } from './layout.mjs';
 import { finder } from './plots.mjs';
-import { heights, highest, lightOf } from './skylight.mjs';
+import { plantsFile } from './plants.mjs';
+import { drawBasins, drawQuay } from './quay.mjs';
+import { roomer } from './rooms.mjs';
+import { heights, highest, indoors, lightOf } from './skylight.mjs';
 
 const O = JSON.parse(readFileSync('scripts/data/city3d/ostia/osm-ostia.json', 'utf8')), OUT = 'public/data/city3d/ostia';
 const { hash, inMP, inRing, mpArea, ringArea } = geom;
@@ -97,11 +103,12 @@ const dug = (() => {
 })();
 /** What stood where about AD 200 (layout.mjs): the famous buildings' own ground (famous.mjs), the other plots, the lanes between. */
 const hand = footprints(); hand.outer = dug;
-const lay200 = layOut({ O, tools: { union, diff, inter, bufferLine }, streets, outlines, shapes, thick, squares, RING, WALLS, hand }), lanes = [...lay200.lanes, ...lay200.made.map((l) => ({ c: l.c ?? 2.1, line: l.line, mp: l.mp ?? bufferLine(l.line, 2.1) }))];
+const open200 = diff(union(...OPEN.map((r) => [[shut(ringArea(shut(r)) > 0 ? r : r.toReversed())]])), road, squares, ...hand), squares200 = union(squares, open200);
+const lay200 = layOut({ O, tools: { union, diff, inter, bufferLine }, streets, outlines, shapes, thick, squares: squares200, RING, WALLS, hand }), lanes = [...lay200.lanes, ...lay200.made.map((l) => ({ c: l.c ?? 2.1, line: l.line, mp: l.mp ?? bufferLine(l.line, 2.1) }))].map((l) => ({ ...l, mp: diff(inter(l.mp, SITE), lay200.quay, open200) })).filter((l) => l.mp.length);
 const taken = union(road, squares, named), lots = diff(dug, taken), bare = diff(SITE, union(dug, taken));
 
 // ================================================================== the meshes
-const TILE = 200, M = new Meshes({ x0: -900, y0: -700, w: TILE, h: TILE }), box0 = [-900, -700, 900, 700];
+const TILE = 200, grid = { x0: -900, y0: -700, w: TILE, h: TILE }, M = new Meshes(grid), I = new Meshes(grid), box0 = [-900, -700, 900, 700], rooms = roomer(I, builder(I));
 /** A floor cut into the tiles: the file counts in centimetres from each tile's middle. */
 function lay(mp, h, mat, layer, e) {
   for (let x = box0[0]; x < box0[2]; x += TILE) for (let y = box0[1]; y < box0[3]; y += TILE) {
@@ -112,11 +119,15 @@ function lay(mp, h, mat, layer, e) {
 const e = (x, y, sure, face = 2) => [seedAt(x, y), face, sure, 0];
 // The ground: nothing mapped, dug out, a building's floor, a square.
 {
-  const ways = union(road, squares, ...lanes.map((l) => l.mp)), town = union(lay200.inside, dug);
-  lay(diff(SITE, union(ways, town)), -0.03, 'meadow', 'then', e(1, 1, GUESS)); lay(diff(inter(town, SITE), union(ways, lay200.quay)), -0.02, 'sidewalk', 'then', e(2, 1, LIKE)); lay(diff(lay200.quay, ways), 0, 'slabs', 'then', e(3, 1, GUESS)); lay(squares, 0, 'slabs', 'then', e(4, 1, DUG));
+  const ways = union(road, squares200, ...lanes.map((l) => l.mp)), town = union(lay200.inside, dug);
+  lay(diff(SITE, union(ways, town)), -0.03, 'meadow', 'then', e(1, 1, GUESS)); lay(diff(inter(town, SITE), union(ways, lay200.quay)), -0.02, 'sidewalk', 'then', e(2, 1, LIKE)); lay(diff(lay200.quay, ways), 0, 'sidewalk', 'then', e(3, 1, GUESS)); lay(squares, 0, 'slabs', 'then', e(4, 1, DUG)); lay(open200, 0, 'slabs', 'then', e(5, 1, LIKE));
 }
 lay(bare, -0.03, 'meadow', 'now', e(1, 2, KNOWN)); lay(lots, -0.02, 'ruinfloor', 'now', e(2, 2, KNOWN)); lay(named, 0, 'ruinfloor', 'now', e(3, 2, KNOWN)); lay(squares, 0, 'ruinfloor', 'now', e(4, 2, KNOWN));
-// The streets: a strip along each, its first coordinate across it (the ruts); where two cross, the wider one's on top.
+/** The streets: pavements along the wider ones (how wide is by rule: on the Decumanus some are kept), and between them the
+ * carriageway, a step lower. In the narrow ones carts and people shared the whole width. */
+const pavement = (c) => (c > 4 ? 1.5 : c >= 2.6 ? 1.1 : c >= 2.2 ? 0.8 : 0), SUNK = -0.14;
+// The carriageways: a strip along each, its first coordinate across it (the ruts); where two cross, the wider one's on top.
+const carts = { then: [], now: [] };
 {
   let over = [];
   for (const s of paved) {
@@ -124,20 +135,38 @@ lay(bare, -0.03, 'meadow', 'now', e(1, 2, KNOWN)); lay(lots, -0.02, 'ruinfloor',
       const [a, b] = [l[i - 1], l[i]], L = Math.hypot(b[0] - a[0], b[1] - a[1]);
       if (L < 0.05) continue;
       const d = [(b[0] - a[0]) / L, (b[1] - a[1]) / L], across = (x, y) => [-(x - a[0]) * d[1] + (y - a[1]) * d[0], (x - a[0]) * d[0] + (y - a[1]) * d[1]];
-      let strip = bufferLine([a, b], s.c);
+      const c = s.c - pavement(s.c);
+      let strip = bufferLine([a, b], c);
       // (The outside of a bend, which the strips' square ends leave open.)
-      if (i < l.length - 1) { const p = [], [x, y] = b; for (let k = 0; k <= 10; k++) p.push([x + s.c * Math.cos((k % 10) * Math.PI / 5), y + s.c * Math.sin((k % 10) * Math.PI / 5)]); strip = union(strip, [[p]]); }
+      if (i < l.length - 1) { const p = [], [x, y] = b; for (let k = 0; k <= 10; k++) p.push([x + c * Math.cos((k % 10) * Math.PI / 5), y + c * Math.sin((k % 10) * Math.PI / 5)]); strip = union(strip, [[p]]); }
       const free = over.length ? diff(strip, over) : strip;
-      if (free.length) floor(M.at((a[0] + b[0]) / 2, (a[1] + b[1]) / 2), free, 0.02, 'paving', 'both', e(s.c, 7, KNOWN), across);
+      if (free.length) floor(M.at((a[0] + b[0]) / 2, (a[1] + b[1]) / 2), free, SUNK, 'paving', 'both', e(s.c, 7, KNOWN), across);
       over = over.length ? union(over, strip) : strip;
     }
   }
+  carts.now = over;
   // The lanes between the imagined blocks, about AD 200 only.
   for (const s of lanes) for (let i = 1; i < s.line.length; i++) {
     const [a, b] = [s.line[i - 1], s.line[i]], L = Math.hypot(b[0] - a[0], b[1] - a[1]);
     if (L < 0.05) continue;
-    const d = [(b[0] - a[0]) / L, (b[1] - a[1]) / L], across = (x, y) => [-(x - a[0]) * d[1] + (y - a[1]) * d[0], (x - a[0]) * d[0] + (y - a[1]) * d[1]], strip = inter(s.mp, bufferLine(i < s.line.length - 1 ? [a, b, s.line[i + 1]] : [a, b], s.c)), free = diff(strip, over, squares);
-    if (free.length) { floor(M.at((a[0] + b[0]) / 2, (a[1] + b[1]) / 2), free, 0.02, 'paving', 'then', e(a[0], a[1], GUESS), across); over = union(over, strip); }
+    const d = [(b[0] - a[0]) / L, (b[1] - a[1]) / L], across = (x, y) => [-(x - a[0]) * d[1] + (y - a[1]) * d[0], (x - a[0]) * d[0] + (y - a[1]) * d[1]], strip = inter(s.mp, bufferLine(i < s.line.length - 1 ? [a, b, s.line[i + 1]] : [a, b], s.c - pavement(s.c))), free = diff(strip, over, squares);
+    if (free.length) { floor(M.at((a[0] + b[0]) / 2, (a[1] + b[1]) / 2), free, SUNK, 'paving', 'then', e(a[0], a[1], GUESS), across); over = union(over, free); }
+  }
+  carts.then = over;
+}
+// The pavements, and the kerbs all round the carriageways.
+const walks = { then: diff(union(road, ...lanes.map((l) => l.mp)), carts.then, squares), now: diff(road, carts.now) };
+for (const time of ['then', 'now']) {
+  const sure = time === 'then' ? LIKE : KNOWN, on = finder(walks[time].map((p) => [p]));
+  lay(walks[time], 0, 'sidewalk', time, e(5, time === 'then' ? 1 : 2, sure));
+  for (const poly of carts[time]) for (const ring of poly) for (let i = 1; i < ring.length; i++) {
+    const [a, b] = [ring[i - 1], ring[i]], L = len([a, b]), n = Math.max(1, Math.ceil(L / 9));
+    if (L < 0.04) continue;
+    for (let k = 0; k < n; k++) {
+      const [p, q] = [k / n, (k + 1) / n].map((t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]), m = [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2], d = [(b[1] - a[1]) / L, (a[0] - b[0]) / L], sg = inMP([m[0] + d[0] * 0.08, m[1] + d[1] * 0.08], [poly]) ? 1 : -1, o = [-d[0] * sg * 0.3, -d[1] * sg * 0.3], l = L / n, g = e(...m, sure, 0);
+      quad(M.at(...m), 'kerb', time, [[...p, SUNK - 0.03], [...q, SUNK - 0.03], [...q, 0.01], [...p, 0.01]], [d[0] * sg, d[1] * sg, 0], [[0, SUNK], [l, SUNK], [l, 0], [0, 0]], g);
+      if (on([m[0] + o[0], m[1] + o[1]]) >= 0) quad(M, 'kerb', time, [[...p, 0.01], [...q, 0.01], [q[0] + o[0], q[1] + o[1], 0.01], [p[0] + o[0], p[1] + o[1], 0.01]], [0, 0, 1], [[0, 0], [l, 0], [l, 0.3], [0, 0.3]], e(...m, sure, 2));
+    }
   }
 }
 /** How high a mapped wall is drawn: today as ruins, higher here and lower there; about AD 200 only out by the roads, where no
@@ -187,8 +216,23 @@ for (const l of thick) for (let i = 1; i < l.pts.length; i++) {
 }
 // About AD 200, the buildings.
 const B = builder(M);
-drawFamous(M, B);
-const filled = fillTown(M, B, lay200, { streets, squares, taken: hand, kindOf });
+const { climb } = drawFamous(M, B, rooms);
+const filled = fillTown(M, B, lay200, { streets, squares: squares200, taken: hand, kindOf, rooms });
+const river = (() => { const r = up(GROUND), i = r.findIndex(([x, y]) => x === -600 && y === 40), j = r.findIndex(([x, y]) => x === 562 && y === 479); return r.slice(i, j + 1); })();
+const quay = drawQuay(M, I, rooms, { union, diff, inter, bufferLine, lay, SITE, river, tiber: up(TIBER_THEN.line), half: TIBER_THEN.half });
+/** Where a narrower way meets or crosses one of the wider streets. */
+const crossings = (() => {
+  const all = [...streets.flatMap((s) => s.lines.map((line) => ({ c: s.c, line }))), ...lanes.map((l) => ({ c: l.c, line: l.line }))], out = [];
+  for (const w of all) if (pavement(w.c) >= 1) for (const v of all) if (v !== w && v.c <= w.c) for (let i = 1; i < w.line.length; i++) for (let j = 1; j < v.line.length; j++) {
+    const [a, b, c, d] = [w.line[i - 1], w.line[i], v.line[j - 1], v.line[j]], u = [b[0] - a[0], b[1] - a[1]], q = [d[0] - c[0], d[1] - c[1]], cr = u[0] * q[1] - u[1] * q[0], L = Math.hypot(...u);
+    if (Math.abs(cr) < 1e-6 || L < 1) continue;
+    const s = ((c[0] - a[0]) * q[1] - (c[1] - a[1]) * q[0]) / cr, t = ((c[0] - a[0]) * u[1] - (c[1] - a[1]) * u[0]) / cr;
+    if (s > 0 && s < 1 && t > -0.2 && t < 1.2) out.push({ at: [a[0] + u[0] * s, a[1] + u[1] * s], d: [u[0] / L, u[1] / L], c: w.c, side: pavement(w.c), gap: v.c });
+  }
+  return out;
+})();
+const basins = drawBasins(M, { crossings, walk: walks.then, taken: [] });
+console.log(`rooms ${rooms.known.length}, basins ${basins.length}, goods on the quay ${quay.goods.length}`);
 console.log(`plots ${lay200.plots.length}`, filled.count);
 // The modern houses near the ruins, plain blocks: where one is, and how big the ruins are.
 let modern = 0;
@@ -247,6 +291,9 @@ for (const p of PLACES) {
   const over = p.kind === 'later' ? 0 : 3 + highest(map, poly[0]), low = p.id === 'capitolium' ? 20 : 9;
   if (over > low + 3) labels.push({ text: p.name, at, h: Math.round(over), far: p.far, epoch: 'then' }, { text: p.name, at, h: low, far: p.far, epoch: 'now' }); else labels.push({ text: p.name, at, h: low, far: p.far, ...(over ? {} : { epoch: 'now' }) });
 }
+// The bank of the river, and the basins in the streets: ours, each with a card of its own.
+places.push({ id: 'bank', kind: 'quay', name: KINDS.quay.name, at: mid(quay.deck[0][0]).map(r2), poly: [...quay.deck, ...quay.low, ...diff(lay200.quay, road)].map((p) => round(p[0])), epoch: 'then' });
+basins.forEach((c, i) => places.push({ id: `basin${i}`, kind: 'basin', name: BASIN.name, at: c.map(r2), poly: [disc([...c, 1.3])], epoch: 'then' }));
 for (const [name, text] of Object.entries(STREETS)) {
   const s = streets.find((q) => q.name === name), l = s.lines.reduce((a, b) => (len(b) > len(a) ? b : a)), at = l[Math.floor(l.length / 2)];
   labels.push({ text, at: at.map(r2), h: 3, far: 620 });
@@ -262,22 +309,37 @@ const sky = Buffer.concat(parts.flatMap((p) => (p.layer === 'both' ? [[p, 'then'
   const v = Uint8Array.from({ length: p.n }, (_, i) => (own ? Math.round(127 * Math.sqrt(Math.min(1, Math.max(0, own[i])))) : p.nrm[i * 3 + 1] > 0.5 ? (p.pos[i * 3 + 1] > 0.5 ? 126 : 118) : 74 + 22 * Math.max(0, Math.min(1, p.pos[i * 3 + 1] / 2.5))));
   return Buffer.from(v.map((b, i) => (b - (i > 3 ? v[i - 4] : 0)) & 255));
 }));
-const gz = gzipSync(Buffer.concat([buf, sky]), { level: 9 });
-gz[9] = 3; // the same on every system
 mkdirSync(OUT, { recursive: true });
-const bin = `city-${createHash('sha256').update(buf).update(sky).digest('hex').slice(0, 8)}.bin`;
-for (const f of readdirSync(OUT)) if (/^city(-[0-9a-f]{8})?\.bin$/.test(f) && f !== bin) unlinkSync(`${OUT}/${f}`);
-writeFileSync(`${OUT}/${bin}`, gz);
+/** Writes a file under a name with a mark of what is in it; the older one goes. */
+const save = (name, ...data) => {
+  const all = Buffer.concat(data), gz = gzipSync(all, { level: 9 }), file = `${name}-${createHash('sha256').update(all).digest('hex').slice(0, 8)}.bin`;
+  gz[9] = 3; // the same on every system
+  for (const f of readdirSync(OUT)) if (new RegExp(`^${name}(-[0-9a-f]{8})?\\.bin$`).test(f) && f !== file) unlinkSync(`${OUT}/${f}`);
+  writeFileSync(`${OUT}/${file}`, gz);
+  return { file, kB: Math.round(gz.length / 1e3) };
+};
+const { file: bin, kB } = save('city', buf, sky);
+// The rooms, with their own light.
+const inParts = [...I.parts.values()].flat().filter((p) => p.n), t0 = performance.now(), inLight = indoors(inParts, parts), inside = pack(I, NO_UV);
+const insideSky = Buffer.concat(inLight.map((own) => { const v = Uint8Array.from(own, (s) => Math.round(127 * Math.sqrt(Math.min(1, s)))); return Buffer.from(v.map((b, i) => (b - (i > 3 ? v[i - 4] : 0)) & 255)); }));
+const inFile = save('rooms', inside.buf, insideSky);
+console.log(`rooms: ${inFile.kB} kB, ${inside.index.length} meshes, vertices ${inside.index.reduce((s, m) => s + m.n, 0)}, triangles ${inside.index.reduce((s, m) => s + m.ni / 3, 0)}; light in ${((performance.now() - t0) / 1e3).toFixed(0)} s`);
+// What grows, in and round the town.
+const plants = plantsFile(O, { trees: M.trees, open: (x, y) => inMP([x, y], bare), town: shut(up(GROUND)) }), plantFile = save('plants', plants.file);
+console.log(`plants: ${plants.then} about AD 200, ${plants.now} today; ${plantFile.kB} kB`);
+// What a tap in one of them says: as Pompeii's houses have it, each a frame with its rooms.
+const roomKinds = [...new Set(rooms.known.map((r) => r.kind))].sort(), c2 = (v) => Math.round(v * 100) / 100;
+const houses = rooms.known.map((k) => ({ ...(k.host ? { h: k.host } : {}), o: k.o.map(c2), f: k.f.map((v) => Math.round(v * 1e4) / 1e4), l: k.l.map((v) => Math.round(v * 1e4) / 1e4), r: [[roomKinds.indexOf(k.kind), ...k.box.map(c2)]] }));
 /** French has a space that never breaks before : ; ? ! and inside « ». */
 const french = (k, v) => (k === 'fr' && typeof v === 'string' ? v.replace(/ ([:;?!»])/g, '\u00a0$1').replace(/« /g, '«\u00a0') : v);
 writeFileSync(`${OUT}/city.json`, JSON.stringify({
   about: 'Ostia, about AD 200 and today; made by scripts/data/city3d/ostia/build-plan.mjs. The walls, streets, outlines and names © OpenStreetMap contributors, ODbL 1.0; the coast, river and harbours traced from Salomon and others, PLoS ONE 2016, 11(9), e0162587 (CC BY 4.0).',
   origin: O.origin, floor: 0, bounds: [-640, -545, 735, 482], ring: round(RING), walls: [round(up(WALLS))], note: NOTE,
   streets: streets.map((s) => ({ name: s.name, cls: s.c > 3.2 ? 'main' : 'street', c: s.c, lines: s.lines.map((l) => l.map((p) => p.map(r1))) })),
-  walks: [], places, kinds: KINDS, labels, spots, dug: dug.map((p) => round(p[0])), meshes: index, bin, light: buf.byteLength, format: 2,
+  walks: [], places, kinds: { ...KINDS, basin: BASIN, ...Object.fromEntries(roomKinds.map((k) => [`room-${k}`, ROOMS[k]])) }, labels, spots, dug: dug.map((p) => round(p[0])), meshes: index, bin, light: buf.byteLength, inside: { meshes: inside.index, bin: inFile.file, light: inside.buf.byteLength }, rooms: roomKinds, houses, climb: climb.map(round), plants: plantFile.file, format: 3,
 }, french) + '\n');
 const by = {};
 for (const m of index) by[m.mat] = (by[m.mat] ?? 0) + m.ni / 3;
 console.log(`dug ${Math.round(mpArea(dug))} m2 of ${Math.round(mpArea(SITE))}, named buildings ${Math.round(mpArea(named))}, streets ${Math.round(mpArea(road))}; ${streets.length} streets, ${places.length} places, ${modern} modern houses`);
-console.log(`meshes ${index.length}, vertices ${index.reduce((s, m) => s + m.n, 0)}, triangles ${index.reduce((s, m) => s + m.ni / 3, 0)}; ${(gz.length / 1e3).toFixed(0)} kB`, by);
+console.log(`meshes ${index.length}, vertices ${index.reduce((s, m) => s + m.n, 0)}, triangles ${index.reduce((s, m) => s + m.ni / 3, 0)}; ${kB} kB`, by);
 const kinds = {}; for (const p of places) kinds[p.kind] = (kinds[p.kind] ?? 0) + 1; console.log(kinds);

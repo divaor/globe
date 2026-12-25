@@ -1,10 +1,12 @@
 // Ostia in 3D, step 2 (Phase 6, docs/pompeii-3d-plan.md): the famous buildings of about AD 200, each drawn from what excavators found
 // and published: sizes in metres where one is recorded, else read off the mapped walls; heights mostly estimates by those who
-// studied them. What each rests on is said beside it and on its card (texts.mjs). Used by build-plan.mjs.
-import { box, lathe, tri } from '../mesh.mjs';
-import { ringArea, segDist } from '../geom.mjs';
+// studied them. What each rests on is said beside it and on its card (texts.mjs). Those one can go into are places.mjs's. Used by
+// build-plan.mjs.
+import { box, tri } from '../mesh.mjs';
+import { ringArea } from '../geom.mjs';
 import { FLOOR_H, GRANITE, GROUND_H, GUESS, LIKE, MARBLE, RECORDED, TRAVERTINE, seedOf, shrink } from './houses.mjs';
 import { boxOf, hull, middle, open, shut } from './plots.mjs';
+import { GROUND, drawPlaces } from './places.mjs';
 
 const T = 'then', add = (p, d, t) => [p[0] + d[0] * t, p[1] + d[1] * t], unit = (a, b) => { const L = Math.hypot(b[0] - a[0], b[1] - a[1]); return [(b[0] - a[0]) / L, (b[1] - a[1]) / L]; };
 const ccw = (r) => (ringArea(shut(r)) > 0 ? open(r) : open(r).toReversed()), lerp = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
@@ -40,13 +42,15 @@ const G = {
   mensores: [[-264.3, -29.2], [-271.6, -31.2], [-269.3, -47.4], [-261.4, -48]], republican: [[97.5, 75.5], [104.1, 79.5], [112.8, 65], [106.2, 61]], collegiate: [[-36.3, -87.8], [-52.7, -98.3], [-46.1, -108.4], [-29.8, -98]],
   gateRoma: rect([619, 366.5], 7, 18, TOWN), gateLaurentina: rect([275, -154.6], 6, 16, -0.37),
   fabri: [[-151.5, -162.9], [-143, -146.7], [-207.5, -130.8], [-211.4, -148.6]], fourTemples: [[171.9, 172.5], [177.4, 162.9], [206.3, 179.6], [200.8, 189.1]], monument: [[-249.2, -347.4], [-265.1, -341.9], [-274.4, -357.3], [-255.3, -362.4]], poplicola: [[-239.9, -407.2], [-240.5, -411.9], [-235.2, -413], [-234.6, -407.8]],
+  ...GROUND,
 };
 export const GARDENS = G.gardens;
 /** The ground none of the ordinary houses may stand on: each building's, as a multipolygon, closed and counter-clockwise. */
 export const footprint = (k) => shut(ccw(G[k]));
 export const footprints = () => Object.values(G).map((r) => [[shut(ccw(r))]]);
 
-export function drawFamous(M, B) {
+export function drawFamous(M, B, rooms) {
+  const climb = []; // the outlines of what can be climbed: a temple's stairs and base, the theatre's seats
   const { q, side, flat, level, band, archHead, porch, front, roof, fan, tree, column } = B;
   const on = (r) => { const c = middle(r); M.at(...c); return c; };
   /** A solid on a ring: its sides, and its top. */
@@ -55,7 +59,7 @@ export function drawFamous(M, B) {
   /** Steps down from the front F at height H, out from it. */
   const stairs = (F, s0, s1, H, run, e, mat = 'marble') => {
     const n = Math.max(2, Math.round(H / 0.22)), td = run / n;
-    for (let k = 0; k < n; k++) { const top = H * (1 - k / n), low = H * (1 - (k + 1) / n); flat(F, mat, s0, s1, low, top, [e[0], 0, e[2], 0], k * td); if (k < n - 1) level(F, mat, s0, s1, k * td, (k + 1) * td, low, [e[0], 2, e[2], 0]); }
+    for (let k = 0; k < n; k++) { const top = H * (1 - k / n), low = H * (1 - (k + 1) / n); flat(F, mat, s0, s1, low, top, [e[0], 0, e[2], 0], k * td); if (k < n - 1) level(F, mat === 'ashlar' ? 'slabs' : mat, s0, s1, k * td, (k + 1) * td, low, [e[0], 2, e[2], 0]); }
     for (const [a, b] of [[s0 - 0.6, s0], [s1, s1 + 0.6]]) prism([F.P(a, 0), F.P(b, 0), F.P(b, run), F.P(a, run)], 0, Math.min(H, 1.1), mat, e);
   };
 
@@ -66,7 +70,7 @@ export function drawFamous(M, B) {
     const F = side(a, b), W = F.L, P = (s, y) => F.P(s, -y), e = [seed, 0, sure, 0], eh = [seed, 0, high, 0], gap = (W - 1.8) / (n - 1), y0 = cella ?? 0.9 + gap * (more + 0.6), es = [seed, 0, high, stone];
     on([P(0, 0), P(W, 0), P(W, D), P(0, D)]);
     prism([P(0, 0), P(W, 0), P(W, D), P(0, D)], -0.4, H, mat, e, 'slabs');
-    if (steps && H > 0.3) stairs(F, stairIn, W - stairIn, H, run, e, mat);
+    if (steps && H > 0.3) { stairs(F, stairIn, W - stairIn, H, run, e, mat); climb.push([[stairIn, -run], [W - stairIn, -run], [W - stairIn, 0], [W, 0], [W, D], [0, D], [0, 0], [stairIn, 0]].map(([s, y]) => P(s, y))); }
     const top = H + col, beam = Math.max(0.7, col * 0.16);
     for (let k = 0; k < n; k++) column(P(0.9 + gap * k, 0.9), H, col, r, es, seg);
     for (let k = 1; k <= more; k++) for (const s of [0.9, W - 0.9]) if (0.9 + gap * k < y0 - 0.4) column(P(s, 0.9 + gap * k), H, col, r, es, seg);
@@ -81,18 +85,19 @@ export function drawFamous(M, B) {
     for (const [k, edge] of [[0, side(beamRing[0], beamRing[1])], [2, side(beamRing[2], beamRing[3])]]) { void k; const L = edge.L, h = top + beam; for (const [s0, s1, ha, hb] of [[0, L / 2, h, h + rise], [L / 2, L, h + rise, h]]) q(mat, [[...edge.P(s0, 0.3), ha - 0.28], [...edge.P(s1, 0.3), hb - 0.28], [...edge.P(s1, 0.3), hb + 0.06], [...edge.P(s0, 0.3), ha + 0.06]], [edge.n[0], edge.n[1], 0], [[0, 0], [L / 2, 0], [L / 2, 0.3], [0, 0.3]], eh); }
     return P;
   }
-  /** A covered walk along a line a → b, open on its right: columns under a beam, the roof rising to the wall behind it. */
-  function walkway(a, b, depth, { h = 4.6, r = 0.26, gap = 3.2, rows = 1, mat = 'column', sure = LIKE, high = LIKE, slope = 0.3, wallH = 0, floorMat = 'slabs', seed = 60, ends = true, piers = false, wallMat = 'plaster-out', step = 0.12, stone = 0 } = {}) {
+  /** A covered walk along a line a → b, open on its right: columns under a beam (cols: where, along it), the roof rising to the
+   * wall behind it; doors: ways through that wall {s0, s1, h1}. */
+  function walkway(a, b, depth, { h = 4.6, r = 0.26, gap = 3.2, rows = 1, mat = 'column', sure = LIKE, high = LIKE, slope = 0.3, wallH = 0, floorMat = 'slabs', seed = 60, ends = true, piers = false, wallMat = 'plaster-out', step = 0.12, stone = 0, cols, doors = [] } = {}) {
     const F = side(a, b), n = Math.max(1, Math.round(F.L / gap)), up = h + 0.5, back = up + depth * slope, e = [seed, 2, sure, 0], eh = [seed, 0, high, 0];
     M.at(...F.P(F.L / 2, -depth / 2));
     fan(ccw([F.P(0, 0.3), F.P(F.L, 0.3), F.P(F.L, -depth), F.P(0, -depth)]), step, floorMat, e); flat(F, 'marble', 0, F.L, 0, step, [seed, 0, sure, 0], 0.3);
-    for (let j = 0; j < rows; j++) for (let k = 0; k <= n; k++) { const s = Math.min(F.L - 0.35, Math.max(0.35, (F.L * k) / n)), p = F.P(s, -0.35 - (j * depth) / rows); if (piers) box(M, 'brick', T, p, step, 0.62, 0.62, h - step, F.ang, [seed, 0, sure, 120], 'top'); else column(p, step, h - step + (j * depth * slope) / rows, r, [seed, 0, sure, stone], 7); }
+    for (let j = 0; j < rows; j++) for (const s0 of cols ?? Array.from({ length: n + 1 }, (_, k) => (F.L * k) / n)) { const s = Math.min(F.L - 0.35, Math.max(0.35, s0)), p = F.P(s, -0.35 - (j * depth) / rows); if (piers) box(M, 'brick', T, p, step, 0.62, 0.62, h - step, F.ang, [seed, 0, sure, 120], 'top'); else column(p, step, h - step + (j * depth * slope) / rows, r, [seed, 0, sure, stone], 7); }
     flat(F, piers ? 'brick' : 'plaster-out', 0, F.L, h, up, [seed, 0, high, piers ? 120 : 0], -0.02);
     q(piers ? 'brick' : 'plaster-out', [[...F.P(0, -0.65), h], [...F.P(F.L, -0.65), h], [...F.P(F.L, -0.02), h], [...F.P(0, -0.02), h]].reverse(), [0, 0, -1], [[0, 0], [F.L, 0], [F.L, 0.6], [0, 0.6]], eh, 0.4);
     q('roof', [[...F.P(0, 0.45), up - 0.45 * slope], [...F.P(F.L, 0.45), up - 0.45 * slope], [...F.P(F.L, -depth), back], [...F.P(0, -depth), back]], [F.n[0] * slope, F.n[1] * slope, 1], [[0, 0], [F.L, 0], [F.L, depth], [0, depth]], [seed, 2, high, 0]);
     flat(F, 'wood', 0, F.L, up - 0.45 * slope - 0.14, up - 0.45 * slope, [seed, 2, high, 0], 0.44);
     // The wall behind it, seen between the columns, and its ends.
-    if (wallH !== null) { const W = side(F.P(0, -depth), F.P(F.L, -depth)); flat(W, wallMat, 0, W.L, step, back, [57, 0, high, 0], 0.02, 0.34); if (wallH > back) flat(W, 'plaster-out', 0, W.L, back, wallH, [seed, 0, high, 0], 0.02); const O = side(F.P(F.L, -depth), F.P(0, -depth)); flat(O, 'brick', 0, O.L, 0, Math.max(back, wallH), [seed, 0, high, 100]); }
+    if (wallH !== null) { const W = side(F.P(0, -depth), F.P(F.L, -depth)), in0 = M.buf(wallMat, T, 0).n; band(W, wallMat, step, back, doors.map((o) => ({ s0: o.s0, s1: o.s1, h0: step, h1: o.h1, r: 0.3, fill: 'pass', walk: 1 })), [57, 0, high, 0]); { const b = M.buf(wallMat, T, 0); if (b.n > in0) (b.dim ??= []).push([in0, b.n, 0.34]); } if (wallH > back) flat(W, 'plaster-out', 0, W.L, back, wallH, [seed, 0, high, 0]); const O = side(F.P(F.L, -depth - 0.3), F.P(0, -depth - 0.3)); band(O, 'brick', 0, Math.max(back, wallH), doors.map((o) => ({ s0: F.L - o.s1, s1: F.L - o.s0, h0: 0, h1: o.h1 })), [seed, 0, high, 100]); }
     if (ends) for (const s of [0, F.L]) { const [p, r2] = [F.P(s, -0.02), F.P(s, -depth)], sg = s ? 1 : -1, tri3 = [[...p, up], [...r2, up], [...r2, back]]; tri(M, 'plaster-out', T, tri3, [F.d[0] * sg, F.d[1] * sg, 0], [[0, 0], [depth, 0], [depth, back - up]], eh); }
     return back;
   }
@@ -122,27 +127,42 @@ export function drawFamous(M, B) {
     });
     roof(r, { eave, slope, most: 6, free, gable: mat, tone, e: [seed, 2, high, 0], over: 0.4 });
   }
-  /** A block of n storeys round a court. kinds: by edge 'main' | 'lane' | 'court' | '' (a plain wall). walk: arcades on the court. */
-  function block(ring, court, { n = 3, mat = 'brick', tone = 110, seed = 70, kinds = [], ground = GROUND_H, floors = FLOOR_H, base = RECORDED, high = LIKE, balcony = false, walk = 0, courtMat = 'sidewalk', sparse = false, slope = 0.32, most, eave: top } = {}) {
+  /** A block of n storeys round a court. kinds: by edge 'main' | 'lane' | 'court' | '' (a plain wall). walk: arcades on the court.
+   * gate: a way in, {i: through which edge, at: where along it (0 to 1), w, h, host}. */
+  function block(ring, court, { n = 3, mat = 'brick', tone = 110, seed = 70, kinds = [], ground = GROUND_H, floors = FLOOR_H, base = RECORDED, high = LIKE, balcony = false, walk = 0, courtMat = 'sidewalk', sparse = false, slope = 0.32, most, eave: top, gate } = {}) {
     const r = ccw(ring), eave = top ?? ground + (n - 1) * floors + 0.3, look = { mat, tone: mat === 'brick' ? tone : 0, seed }; on(r);
-    r.forEach((a, i) => { const F = side(a, r[(i + 1) % r.length]), k = kinds[i] ?? 'lane'; if (F.L < 0.1 || k === 'none') return; if (!k) flat(F, mat, 0, F.L, 0, eave, [seed, 0, high, look.tone]); else front(F, { n, ...look, sure: high, base, eave, ground, kind: k, balcony, sparse }); });
+    const way = gate && court ? throughBlock(r, ccw(court), gate, { walk, high, n, seed }) : null;
+    r.forEach((a, i) => { const F = side(a, r[(i + 1) % r.length]), k = kinds[i] ?? 'lane', pass = way && gate.i === i ? [way.out] : undefined; if (F.L < 0.1 || k === 'none') return; if (!k) band(F, mat, 0, eave, pass ?? [], [seed, 0, high, look.tone]); else front(F, { n, ...look, sure: high, base, eave, ground, kind: k, balcony, sparse, pass }); });
     if (!court) { roof(r, { eave, slope, most: most ?? 5, e: [seed, 2, high, 0], gable: mat, tone }); return eave; }
     const C = ccw(court);
     C.forEach((a, i) => {
       const F = side(C[(i + 1) % C.length], a); if (F.L < 0.1) return;
-      if (walk) arcade(F, { n: Math.min(n, 2), ground, floors, eave, storeys: n, mat, tone, seed, high, depth: walk }); else front(F, { n, ...look, sure: high, base, eave, ground, kind: 'court', sparse });
+      if (walk) arcade(F, { n: Math.min(n, 2), ground, floors, eave, storeys: n, mat, tone, seed, high, depth: walk, low: way?.i === i ? (k) => (k === way.k ? 'pass' : null) : null }); else front(F, { n, ...look, sure: high, base, eave, ground, kind: 'court', sparse, pass: way?.i === i ? [way.in] : undefined });
     });
     fan(C, 0.04, courtMat, [seed, 2, base, 0]);
     roof(r, { eave, slope, court: C, most: 99, e: [seed, 2, high, 0], gable: mat, tone });
     return eave;
   }
-  /** A front of round arches on piers, one or two rows, windows above. */
-  function arcade(F, { n = 1, ground = GROUND_H, floors = FLOOR_H, eave, storeys = n, mat = 'brick', tone = 110, seed = 70, high = LIKE, depth = 1.2, bay = 4.2, pier = 1, bays, fill = 'dark' }) {
+  /** The way from the edge gate.i of a block to its court: the passage between them, and the opening at each end. */
+  function throughBlock(r, C, { i, at = 0.5, w = 2.8, h = 3.6, host }, { walk, high, seed }) {
+    const F = side(r[i], r[(i + 1) % r.length]), into = [-F.n[0], -F.n[1]];
+    // Which side of the court lies behind it, seen from the court; how far along that a line straight in comes out.
+    const hit = (s) => { let best = null; C.forEach((a, j) => { const S = side(C[(j + 1) % C.length], a), p = F.P(s), den = into[0] * S.n[0] + into[1] * S.n[1]; if (den < 0.2) return; const t = ((S.a[0] - p[0]) * S.n[0] + (S.a[1] - p[1]) * S.n[1]) / den, q = [p[0] + into[0] * t, p[1] + into[1] * t], l = (q[0] - S.a[0]) * S.d[0] + (q[1] - S.a[1]) * S.d[1]; if (t > 0 && l > 0 && l < S.L && (!best || t < best.t)) best = { j, S, t, l }; }); return best; };
+    let s = F.L * at, B0 = hit(s), k = -1, w2 = w, h2 = h, deep = 0.4;
+    if (walk) { const m = Math.max(1, Math.round(B0.S.L / 4.2)), b = B0.S.L / m; k = Math.min(m - 1, Math.floor(B0.l / b)); w2 = b - 1; h2 = 4.86; deep = walk; const c = B0.S.P(b * (k + 0.5)); s = (c[0] - F.a[0]) * F.d[0] + (c[1] - F.a[1]) * F.d[1]; B0 = hit(s); }
+    const S = B0.S, l0 = B0.l - w2 / 2, l1 = B0.l + w2 / 2, foot = (p) => { const x = (p[0] - F.a[0]) * F.d[0] + (p[1] - F.a[1]) * F.d[1]; return F.P(x, -0.6); }, ring = ccw([foot(S.P(l0)), foot(S.P(l1)), S.P(l1, -deep), S.P(l0, -deep)]);
+    const near = (p, G) => Math.abs((p[0] - G.a[0]) * G.n[0] + (p[1] - G.a[1]) * G.n[1] + deep) < 0.02, open2 = ring.findIndex((p, j) => near(p, S) && near(ring[(j + 1) % 4], S));
+    rooms.chamber(ring, { h: h2, wall: { mat: 'plaster-in', e: [160, 1, high, 0] }, floor: { mat: 'slabs', e: [seed, 2, high, 0] }, ceil: { kind: 'flat' }, open: [open2], doors: [{ p: F.P(s, -0.3), w, h1: h }], kind: 'way', host });
+    return { out: { s0: s - w / 2, s1: s + w / 2, h0: 0, h1: h, r: 0.3, fill: 'pass', walk: 1 }, i: B0.j, k, in: { s0: l0, s1: l1, h0: 0, h1: h2, r: deep } };
+  }
+  /** A front of round arches on piers, one or two rows, windows above. low: what is in the arches of the ground floor (one for
+   * all, or by bay). */
+  function arcade(F, { n = 1, ground = GROUND_H, floors = FLOOR_H, eave, storeys = n, mat = 'brick', tone = 110, seed = 70, high = LIKE, depth = 1.2, bay = 4.2, pier = 1, bays, fill = 'dark', low }) {
     const m = bays ?? Math.max(1, Math.round(F.L / bay)), w = F.L / m, a = w - pier, e = [seed, 0, high, tone];
     for (let f = 0; f < storeys; f++) {
       const h0 = f ? ground + (f - 1) * floors : 0, h1 = f === storeys - 1 ? eave : ground + f * floors, l = [];
       const up = f < n, ww = up ? a : 1.1, sill = up ? h0 + (f ? 0.9 : 0) : h0 + 1, head = up ? Math.min(h1 - 0.35, h0 + (f ? 0 : 0.2) + (h1 - h0) * 0.92) : h0 + 2.5;
-      for (let k = 0; k < m; k++) l.push({ s0: w * (k + 0.5) - ww / 2, s1: w * (k + 0.5) + ww / 2, h0: sill, h1: head, r: up ? depth : 0.3, fill });
+      for (let k = 0; k < m; k++) l.push({ s0: w * (k + 0.5) - ww / 2, s1: w * (k + 0.5) + ww / 2, h0: sill, h1: head, r: up ? depth : 0.3, fill: (!f && (typeof low === 'function' ? low(k) : low)) || fill, walk: !f });
       band(F, mat, h0, h1, l, e);
       if (up) for (const o of l) { const k = Math.min(ww / 2, o.h1 - o.h0 - 0.4); if (ww / 2 <= k + 0.01) archHead(F, mat, o.s0, o.s1, o.h1 - ww / 2, e, 0.01); }
       B.ledge(F, mat, 0, F.L, h1 - 0.22, h1, 0.14, e);
@@ -163,9 +183,9 @@ export function drawFamous(M, B) {
     for (const [s, sg] of [[0, -1], [L, 1]]) for (let k = 0; k < 12; k++) prism([P(s, 1 + k * 0.45), P(s + sg * 1.9, 1 + k * 0.45), P(s + sg * 1.9, 1.45 + k * 0.45), P(s, 1.45 + k * 0.45)], 0, (3.9 * (k + 1)) / 12, 'marble', [140, 0, LIKE, 0]);
   }
   // Covered walks with granite columns on both sides of the square, three steps up.
-  walkway(G.forumNE[3], G.forumNE[0], 7.2, { h: 6.4, r: 0.36, gap: 3.6, sure: RECORDED, floorMat: 'marble', step: 0.5, slope: 0.26, stone: GRANITE });
-  walkway(G.forumNW[0], G.forumNW[1], 7, { h: 6.4, r: 0.36, gap: 3.6, sure: RECORDED, floorMat: 'marble', step: 0.5, slope: 0.26, stone: GRANITE });
-  walkway(G.forumSE[0], G.forumSE[1], 7.2, { h: 6.4, r: 0.36, gap: 3.6, sure: RECORDED, floorMat: 'marble', step: 0.5, slope: 0.26, stone: GRANITE });
+  walkway(G.forumNE[3], G.forumNE[0], 7.2, { h: 6.4, r: 0.36, gap: 3.6, sure: RECORDED, floorMat: 'marble', step: 0.4, slope: 0.26, stone: GRANITE });
+  walkway(G.forumNW[0], G.forumNW[1], 7, { h: 6.4, r: 0.36, gap: 3.6, sure: RECORDED, floorMat: 'marble', step: 0.4, slope: 0.26, stone: GRANITE });
+  walkway(G.forumSE[0], G.forumSE[1], 7.2, { h: 6.4, r: 0.36, gap: 3.6, sure: RECORDED, floorMat: 'marble', step: 0.4, slope: 0.26, stone: GRANITE });
   // The basilica: a raised middle with windows over walks all round, arches on columns towards the forum. Its height is ours.
   {
     const [nw, sw, se, ne] = G.basilica, Q = four(sw, se, ne, nw), low = Q.part(0, 0, 1, 1), high = Q.part(0.27, 0.16, 0.73, 0.84), e = [30, 0, LIKE, 0]; on(low);
@@ -182,60 +202,6 @@ export function drawFamous(M, B) {
   }
   { const [se, sw] = G.curia; temple({ edge: [add(sw, A, 2.2), add(se, A, 2.2)], D: 17.6, H: 1.5, run: 2.1, n: 6, more: 1, col: 7, r: 0.36, cella: 4.4, seed: 60, stone: GRANITE }); }
 
-  // ================================================================== the theatre and the square behind it
-  {
-    const at = (r, k, h) => { const f = Math.PI + (k / BAYS) * Math.PI; return h === undefined ? th(r * Math.cos(f), r * Math.sin(f)) : [...th(r * Math.cos(f), r * Math.sin(f)), h]; }, seed = 70, tone = 130, e = [seed, 0, LIKE, tone], TOP = 16.2;
-    M.group('theatre', ...TH, 0);
-    for (let k = 0; k < BAYS; k++) {
-      // Three rows, by what is left and what was built like it: arches with shops, arches, windows; pilasters of brick between.
-      const F = side(at(OUT, k), at(OUT, k + 1)), w = F.L, o = (h0, h1, a) => [{ s0: w / 2 - a / 2, s1: w / 2 + a / 2, h0, h1, r: 1.6, fill: 'dark' }];
-      band(F, 'brick', 0, 6.4, o(0, 5.4, 3.7), [seed, 0, RECORDED, tone]); archHead(F, 'brick', w / 2 - 1.85, w / 2 + 1.85, 5.4 - 1.85, e, 0.01);
-      band(F, 'brick', 6.4, 11.8, o(7.3, 10.9, 3.2), e); archHead(F, 'brick', w / 2 - 1.6, w / 2 + 1.6, 10.9 - 1.6, e, 0.01);
-      band(F, 'brick', 11.8, TOP, o(13.2, 14.9, 1.3).map((x) => ({ ...x, r: 0.5 })), e);
-      for (const h of [6.4, 11.8, TOP]) B.ledge(F, 'brick', 0, w, h - 0.35, h, 0.28, [seed, 0, LIKE, 60]);
-      box(M, 'brick', T, F.P(0, 0.05), 0, 0.8, 0.4, TOP - 0.3, F.ang, [seed, 0, LIKE, 70], 'top');
-      // The seats: a walk half way up, stairs between the wedges, a covered walk along the top.
-      let r = 13, h = 1.1;
-      const wedge = k % 4 === 1, ring = (r0, r1, h0, h1, mat) => { const [a, b] = [at(r0, k), at(r0, k + 1)], S = side(b, a); flat(S, mat, 0, S.L, h0, h1, [seed, 0, LIKE, 0]); q(mat, [at(r0, k, h1), at(r0, k + 1, h1), at(r1, k + 1, h1), at(r1, k, h1)].reverse(), [0, 0, 1], [[0, 0], [2, 0], [2, 1], [0, 1]], [seed, 2, LIKE, 0]); };
-      ring(11, 13, 0, 1.1, 'ashlar');
-      for (let j = 0; j < 27; j++) { const walk = j === 13, r1 = r + (walk ? 1.5 : 0.76), h1 = h + (walk ? 0.95 : 0.42); ring(r, r1, h, h1, j < 3 ? 'marble' : 'ashlar'); r = r1; h = h1; }
-      ring(r, OUT - 0.5, h, h + 0.5, 'slabs');
-      if (wedge) { const c = at(12, k + 0.5), d = unit(TH, c), n = [-d[1], d[0]]; for (let j = 0; j < 54; j++) { const rr = 13 + (j * (r - 13)) / 54, hh = 1.1 + ((j + 1) * (h - 1.1)) / 54 + 0.06, p = add(TH, d, rr), s = 0.55; q('slabs', [add(p, n, -s), add(p, n, s), add(add(p, d, 0.42), n, s), add(add(p, d, 0.42), n, -s)].map((x) => [...x, hh]), [0, 0, 1], [[0, 0], [1, 0], [1, 0.4], [0, 0.4]], [seed, 2, LIKE, 0]); } }
-      const inner = OUT - 4, hi = h + 0.5; column(at(inner, k + 0.5), hi, TOP - 1.2 - hi, 0.24, [seed, 0, GUESS, MARBLE], 6);
-      { const S = side(at(inner, k + 1), at(inner, k)); flat(S, 'plaster-out', 0, S.L, TOP - 1.2, TOP - 0.7, [seed, 0, GUESS, 0]); const W = side(at(OUT - 0.5, k + 1), at(OUT - 0.5, k)); flat(W, 'plaster-in', 0, W.L, hi, TOP, [40, 1, GUESS, 0], 0, 0.35); }
-      q('roof', [at(inner - 0.4, k, TOP - 0.8), at(inner - 0.4, k + 1, TOP - 0.8), at(OUT + 0.3, k + 1, TOP + 0.3), at(OUT + 0.3, k, TOP + 0.3)].reverse(), [0, 0, 1], [[0, 0], [5, 0], [5, 4], [0, 4]], [seed, 2, GUESS, 0]);
-    }
-    fan(ccw([...Array.from({ length: BAYS + 1 }, (_, k) => at(11.1, k)), th(11.1, 0.6), th(-11.1, 0.6)]), 0.08, 'marble', [seed, 2, RECORDED, 0]);
-    // The ends of the seats, and the passages to the orchestra.
-    for (const sg of [1, -1]) { const S = sg > 0 ? side(th(OUT, 0), th(11, 0)) : side(th(-11, 0), th(-OUT, 0)), X = (r) => (sg > 0 ? OUT - r : r - 11); let r = 13, h = 1.1; flat(S, 'brick', Math.min(X(11), X(13)), Math.max(X(11), X(13)), 0, 1.1, e); for (let j = 0; j < 27; j++) { const walk = j === 13, r1 = r + (walk ? 1.5 : 0.76), h1 = h + (walk ? 0.95 : 0.42); flat(S, 'brick', Math.min(X(r), X(r1)), Math.max(X(r), X(r1)), 0, h1, e); r = r1; h = h1; } flat(S, 'brick', Math.min(X(r), X(OUT)), Math.max(X(r), X(OUT)), 0, TOP, e); }
-    // The stage, and the building behind it: two orders of columns on its front.
-    prism([th(-20, 1.2), th(20, 1.2), th(20, 5), th(-20, 5)], 0, 1.3, 'marble', [seed, 0, LIKE, 0], 'wood');
-    const S = [th(-24, 5), th(24, 5), th(24, 10.6), th(-24, 10.6)], Sf = side(S[0], S[1]), es = [90, 0, GUESS, 0];
-    for (const i of [1, 2, 3]) flat(side(S[i], S[(i + 1) % 4]), 'brick', 0, side(S[i], S[(i + 1) % 4]).L, 0, 13.4, [seed, 0, LIKE, tone]);
-    band(Sf, 'marble', 0, 13.4, [[-9, 2.2, 4.6], [0, 3, 5.4], [9, 2.2, 4.6]].map(([c, w, h1]) => ({ s0: 24 + c - w / 2, s1: 24 + c + w / 2, h0: 1.3, h1: 1.3 + h1, r: 1, fill: 'dark' })), es);
-    for (const [h0, h, r] of [[1.3, 5.4, 0.3], [7.4, 4.4, 0.25]]) { for (let k = 0; k < 14; k++) if (h0 > 5 || Math.abs(-18.2 + 2.8 * k) > 0) column(Sf.P(24 - 18.2 + 2.8 * k + (k % 2 ? -0.5 : 0.5), 1), h0, h, r, [90, 0, GUESS, MARBLE], 7); prism([Sf.P(4.6, 1.5), Sf.P(4.6, 0), Sf.P(43.4, 0), Sf.P(43.4, 1.5)], h0 + h, h0 + h + 0.65, 'marble', es); }
-    roof(S, { eave: 13.4, slope: 0.3, most: 9, e: [seed, 2, GUESS, 0], over: 0.4 });
-  }
-  {
-    // The Square of the Guilds: rooms on three sides behind a double walk of plastered brick columns, a single one behind the stage,
-    // in the middle a temple on a base of 25.5 by 11.3 m, 2.2 m high, among plants.
-    const seed = 60, X0 = -41.5, X1 = 43, Y0 = 16.2, Y1 = 123, room = 4.4, D = 8.6, wall = 6.2;
-    M.at(...th(0, 70)); fan([th(X0 + room + D, Y0), th(X1 - room - D, Y0), th(X1 - room - D, Y1 - room - D), th(X0 + room + D, Y1 - room - D)], 0.03, 'garden', [seed, 2, LIKE, 0]);
-    const o = { h: 5, r: 0.3, gap: 3.4, rows: 2, sure: RECORDED, floorMat: 'slabs', slope: 0.2, wallH: null, ends: false, step: 0.25, seed };
-    const i0 = X0 + room + D, i1 = X1 - room - D, j1 = Y1 - room - D;
-    walkway(th(i0, j1), th(i0, Y0), D, o); walkway(th(i1, Y0), th(i1, j1), D, o); walkway(th(i1 + D, j1), th(i0 - D, j1), D, o);
-    walkway(th(i1 + D + room, Y0), th(i0 - D - room, Y0), Y0 - 11.4, { ...o, rows: 1, h: 5.6, r: 0.32, gap: 3.4, wallH: 7, ends: true, stone: MARBLE });
-    // (The rooms: open to the walk, a plain wall to the street.)
-    for (const r of [[X0, Y0 - 4.8, X0 + room, Y1], [X1 - room, Y0 - 4.8, X1, Y1], [X0 + room, Y1 - room, X1 - room, Y1]]) {
-      const c = [th(r[0], r[1]), th(r[2], r[1]), th(r[2], r[3]), th(r[0], r[3])]; on(c);
-      c.forEach((a, i) => { const F = side(a, c[(i + 1) % 4]), inner = (r[0] === X0 && i === 1) || (r[0] === X1 - room && i === 3) || (r[0] === X0 + room && i === 0), m = Math.round(F.L / 4.6), w = F.L / m; band(F, 'brick', 0, wall + 1.2, inner ? Array.from({ length: m }, (_, k) => ({ s0: w * k + 0.35, s1: w * (k + 1) - 0.35, h0: 0.25, h1: 4.2, r: 0.8, fill: k % 5 === 2 ? 'boards' : 'dark' })) : [], [seed, 0, LIKE, 120]); });
-      roof(c, { eave: wall + 1.2, slope: 0.3, e: [seed, 2, LIKE, 0], over: 0.3 });
-    }
-    const u = unit([227, 239.5], [216.5, 257]), w = [u[1], -u[0]], f = add([231.8, 242.7], u, -3.4);
-    temple({ edge: [add(f, w, -5.65), add(f, w, 5.65)], D: 25.5, H: 2.2, n: 4, more: 1, col: 7.2, r: 0.4, cella: 6.6, seed: 150 });
-    for (let k = 0; k < 9; k++) for (const x of [i0 + 5, i1 - 5]) { const p = th(x + (k % 2 ? 1.2 : -1.2), Y0 + 9 + k * 9.4); M.at(...p); if (k % 3 === 1) { box(M, 'marble', T, p, 0, 0.8, 0.8, 1.3, TOWN, [20, 0, LIKE, 0], 'top'); lathe(M, 'marble', T, p, 1.3, [[0.24, 0], [0.2, 0.9], [0.3, 1.3], [0.1, 1.5], [0.13, 1.7], [0.01, 1.85]], 6, [20, 2, GUESS, 0]); } else tree(p, k % 2 ? 'fruit' : 'cypress', GUESS); }
-  }
-
   // ================================================================== the baths of Neptune and the firemen's barracks
   {
     const Q = four(...G.neptune), seed = 80, tone = 120;
@@ -244,13 +210,13 @@ export function drawFamous(M, B) {
     // The exercise yard, marble columns on three sides; the halls in a row along its east, the cold one the highest.
     const yard = Q.part(0.13, 0.02, 0.56, 1); on(yard); fan(yard, 0.03, 'sand', [seed, 2, RECORDED, 0]);
     const o = { h: 5, r: 0.28, gap: 3.3, sure: RECORDED, floorMat: 'marble', seed, wallH: 6.6, stone: MARBLE };
-    walkway(Q.P(0.2, 0.93), Q.P(0.2, 0.09), 4.2, o); walkway(Q.P(0.2, 0.09), Q.P(0.56, 0.09), 4.2, o); walkway(Q.P(0.56, 0.93), Q.P(0.2, 0.93), 4.2, o);
+    walkway(Q.P(0.2, 0.09), Q.P(0.2, 0.93), 4.2, o); walkway(Q.P(0.56, 0.09), Q.P(0.2, 0.09), 4.2, o); walkway(Q.P(0.2, 0.93), Q.P(0.56, 0.93), 4.2, o);
     for (const [s0, t0, s1, t1, h, w] of [[0.56, 0.02, 1, 0.2, 8.5, 1.8], [0.56, 0.2, 0.78, 0.44, 13.2, 3], [0.78, 0.2, 1, 0.44, 9.4, 2.4], [0.56, 0.44, 0.8, 0.62, 10.4, 2.4], [0.8, 0.44, 1, 0.72, 11.4, 2.8], [0.56, 0.62, 0.8, 0.82, 10.8, 2.6], [0.56, 0.82, 0.8, 1, 8.6, 2], [0.8, 0.72, 1, 1, 7.4, 1.8]]) hall(Q.part(s0, t0, s1, t1), h, { win: { w, h0: h * 0.45, h1: h * 0.86 }, seed, tone });
   }
   {
     // Three floors by the thickness of its walls; arches on piers round the court; at its west end the emperors' shrine.
     const Q = four(...G.barracks), court = Q.part(0.21, 0.24, 0.78, 0.76), w = Q.part(0.13, 0.36, 0.2, 0.64); void w;
-    block(G.barracks, court, { n: 3, tone: 150, seed: 84, kinds: ['lane', 'lane', 'lane', 'lane'], walk: 1.4 });
+    block(G.barracks, court, { n: 3, tone: 150, seed: 84, kinds: ['lane', 'lane', 'lane', 'lane'], walk: 1.4, gate: { i: 1, w: 3, h: 3.8, host: 'vigiles' } });
     const S = side(Q.P(0.215, 0.36), Q.P(0.215, 0.64)); M.at(...S.P(2)); for (const s of [2.4, S.L - 2.4]) column(S.P(s, -1.2), 0.3, 5, 0.32, [84, 0, RECORDED, MARBLE], 9);
     const c = Q.P(0.6, 0.5); box(M, 'marble', T, c, 0, 3, 2, 1.1, TOWN, [84, 0, LIKE, 0], 'top');
   }
@@ -259,48 +225,22 @@ export function drawFamous(M, B) {
   {
     // The Great Warehouse: rooms on all sides, one upper floor added under Commodus; tufa columns round the yard, more rooms in it.
     const yard = shrink(ccw(G.greatHorrea), 17), seed = 88;
-    block(G.greatHorrea, yard, { n: 2, tone: 170, seed, ground: 5.6, kinds: ccw(G.greatHorrea).map(() => 'court'), sparse: true });
+    block(G.greatHorrea, yard, { n: 2, tone: 170, seed, ground: 5.6, kinds: ccw(G.greatHorrea).map(() => 'court'), sparse: true, gate: { i: 6, w: 3, h: 3.6, host: 'horrea' } });
     const y = ccw(yard), c = [98.5, 143.2], ang = Math.atan2(129 - 165.3, 116.5 - 94.5), mid = rect(c, 42.5, 16.2, ang); block(mid, null, { n: 2, tone: 170, seed, ground: 5, floors: 3, kinds: ['court', 'court', 'court', 'court'], most: 9 });
     cloister(y, 4, { h: 4.4, back: 5.6, gap: 3.8, r: 0.32, seed, stone: TRAVERTINE });
   }
   {
-    // Of Epagathus and Epaphroditus: a square court with arches in two rows, the finest brick doorway in the town on its street.
-    const court = [[-102.5, 29.6], [-108.8, 40], [-118, 34.5], [-111.7, 24.1]], seed = 92;
-    block(G.epagathiana, court, { n: 3, tone: 60, seed, kinds: ['main', 'lane', 'lane', 'lane'], walk: 1.6 });
-    const r = ccw(G.epagathianaGate), door = (v) => r.map((_, i) => (i === k ? v : '')); let k = 0, far = Infinity;
-    for (const [i, a] of r.entries()) { const m = lerp(a, r[(i + 1) % 4], 0.5), d = segDist(m, [-171.7, 80.2], [-132.8, 17.3]).d; if (d < far) { far = d; k = i; } }
-    block(r, null, { n: 1, tone: 60, seed, ground: 6.2, eave: 6.6, kinds: door('none') });
-    const F = side(r[k], r[(k + 1) % 4]), e = [seed, 0, RECORDED, 40], c = F.L / 2; M.at(...F.P(c));
-    band(F, 'brick', 0, 3.6, [{ s0: c - 1.3, s1: c + 1.3, h0: 0, h1: 3.6, r: 0.5, fill: 'dark' }], e, 0, F.L); band(F, 'brick', 3.6, 6.6, [], e); for (const s of [c - 1.9, c + 1.9]) column(F.P(s, 0.42), 0, 4.2, 0.28, [seed, 0, RECORDED, TRAVERTINE], 9);
-    B.ledge(F, 'brick', c - 2.5, c + 2.5, 4.2, 4.8, 0.8, e); tri(M, 'brick', T, [[...F.P(c - 2.5, 0.8), 4.8], [...F.P(c + 2.5, 0.8), 4.8], [...F.P(c, 0.8), 6]], [F.n[0], F.n[1], 0], [[0, 0], [5, 0], [2.5, 1.2]], e);
-    for (const [a, b, h0, h1] of [[c - 2.6, c, 4.8, 6.02], [c, c + 2.6, 6.02, 4.8]]) q('roof', [[...F.P(a, 0), h0], [...F.P(b, 0), h1], [...F.P(b, 0.95), h1], [...F.P(a, 0.95), h0]].reverse(), [0, 0, 1], [[0, 0], [2.6, 0], [2.6, 1], [0, 1]], [seed, 2, RECORDED, 0]);
-  }
-  {
     // Of Hortensius: one floor of rooms round a long yard, tufa columns before them.
     const ring = ccw(G.hortensius), yard = shrink(ring, 12.4), seed = 96;
-    block(ring, yard, { n: 1, tone: 190, seed, eave: 5.6, kinds: ring.map(() => ''), courtMat: 'sidewalk' });
+    block(ring, yard, { n: 1, tone: 190, seed, eave: 5.6, kinds: ring.map(() => ''), courtMat: 'sidewalk', gate: { i: 5, at: 0.49, w: 3, h: 3.6, host: 'hortensius' } });
     cloister(yard, 4.2, { h: 4, back: 5.4, gap: 3.6, r: 0.3, seed, stone: TRAVERTINE });
   }
 
   // ================================================================== the Forum Baths
   {
-    // The cold hall 15 to 17 m high and vaulted; along the south, to catch the sun, an octagon, an oval room for sweating and the
-    // warm ones, with windows as big as walls; their heights are estimates, and those of the smaller rooms ours.
-    const seed = 86, tone = 120, yard = [[74, -44], [68, -60], [80, -69.5], [101, -77.5], [128, -83], [141, -66], [140.2, -38]]; on(yard); fan(hull(yard), 0.02, 'sand', [seed, 2, LIKE, 0]);
-    hall(rect([97.5, -20.5], 25, 13, TOWN), 14.6, { win: { w: 5, h0: 7.4, h1: 13.2, gap: 8 }, seed, tone, slope: 0.3 });
-    hall([[64.7, -21.3], [80.8, -12.4], [90, -28], [73.9, -42.5]], 7.6, { win: { w: 1.8, h0: 3.6, h1: 6.2, gap: 5 }, seed, tone });
-    hall([[104, -16.5], [117, 0.8], [130, -19.5], [116, -28.5]], 8.4, { win: { w: 2, h0: 4, h1: 7, gap: 5 }, seed, tone });
-    { const c = [83.8, -11.6]; hall(Array.from({ length: 12 }, (_, k) => [c[0] + 6.4 * Math.cos((k * Math.PI) / 6), c[1] + 6.4 * Math.sin((k * Math.PI) / 6)]), 8.6, { seed, tone, slope: 0.5 }); }
-    const big = (h) => ({ w: 3.2, h0: 2, h1: h - 1.4, gap: 4.6 });
-    hall(Array.from({ length: 8 }, (_, k) => [87.2 + 7.6 * Math.cos(TOWN + ((k + 0.5) * Math.PI) / 4), -42.6 + 7.6 * Math.sin(TOWN + ((k + 0.5) * Math.PI) / 4)]), 11, { win: big(10), seed, tone, slope: 0.42 });
-    hall(Array.from({ length: 14 }, (_, k) => { const f = (k / 14) * Math.PI * 2, x = 8.6 * Math.cos(f), y = 6.6 * Math.sin(f); return [100 + R[0] * x + A[0] * y, -36.6 + R[1] * x + A[1] * y]; }), 9.4, { seed, tone, slope: 0.42 });
-    hall(rect([112.4, -35.4], 13.6, 14, TOWN), 10.6, { win: big(10.6), seed, tone, slope: 0.34 });
-    hall(rect([127, -33.4], 15.5, 21, TOWN), 12.6, { win: big(12.6), seed, tone, slope: 0.34 });
-    hall(Array.from({ length: 10 }, (_, k) => [131.4 + 6.4 * Math.cos((k * Math.PI) / 5), -44 + 6.4 * Math.sin((k * Math.PI) / 5)]), 10.4, { win: { w: 2.4, h0: 2, h1: 8.4, gap: 3.6 }, seed, tone, slope: 0.42 });
-    const o = { h: 4.6, gap: 3.8, piers: true, sure: RECORDED, seed, wallH: 6, ends: false }, g = shrink(hull(yard), 4.6), h = hull(yard);
-    void h; const line = g.filter((p) => p[1] < -52).sort((a, b) => a[0] - b[0]); for (let k = 1; k < line.length; k++) walkway(line[k], line[k - 1], 4.4, o);
-    // The public lavatory by the way in, twenty seats: a low room.
-    hall([[52, -36], [62, -30], [66, -37], [56, -43]].map((p) => add(p, R, 0)), 5, { seed, tone: 100, slope: 0.3 });
+    // (The halls are in places.mjs.) The yard to the south, with its walk on brick piers.
+    const seed = 86, h = hull([[74, -44], [68, -60], [80, -69.5], [101, -77.5], [128, -83], [141, -66], [140.2, -38]]), g = shrink(h, 4.6), line = g.filter((p) => p[1] < -52).sort((a, b) => a[0] - b[0]);
+    for (let k = 1; k < line.length; k++) walkway(line[k], line[k - 1], 4.4, { h: 4.6, gap: 3.8, piers: true, sure: RECORDED, seed, wallH: 6, ends: false });
   }
 
   // ================================================================== the Garden Houses
@@ -368,6 +308,9 @@ export function drawFamous(M, B) {
   }
   for (const [r, h, seed, mat] of [[G.poplicola, 4.6, 138, 'marble'], [G.monument, 3.6, 142, 'ashlar']]) { on(r); prism(r, -0.4, h, mat, [seed, 0, RECORDED, 0]); for (const [d, a, b] of [[-0.25, h, h + 0.35], [0.9, h + 0.35, h + 1.5], [1.7, h + 1.5, h + 2.3]]) prism(shrink(ccw(r), d), a, b, mat, [seed, 0, LIKE, 0]); }
 
+  // ================================================================== those one can go into
+  drawPlaces(M, B, rooms, { walkway, arcade, temple, prism, climb });
+
   // ================================================================== the gates
   // The Porta Romana: two square towers of tufa, 6 m wide (measured), one passage between them; the Laurentina like it. The
   // Porta Marina had been pulled down long before. How high they were nobody knows.
@@ -377,4 +320,5 @@ export function drawFamous(M, B) {
     const l = ccw([at(-1.6, -w / 2), at(1.6, -w / 2), at(1.6, w / 2), at(-1.6, w / 2)]);
     l.forEach((p, i) => { const F = side(p, l[(i + 1) % 4]); if (F.L < 4) return; band(F, 'ashlar', 0, 8, [{ s0: 0.5, s1: F.L - 0.5, h0: 0, h1: 5.6 }], g); archHead(F, 'ashlar', 0.5, F.L - 0.5, 5.6 - (F.L - 1) / 2, g, 0, 1.6); }); fan(l, 8, 'ashlar', [seed, 2, GUESS, 0]); ceiling(l, 5.6, 'ashlar', g);
   }
+  return { climb };
 }
