@@ -2,7 +2,7 @@
 // it, first lines, characters, pen names, settings answered on the map, terms), map filters (birthplaces, settings,
 // characters, literary places, the routes of the journeys as lines, countries by writers and by books) and the
 // achievements on the way to "Master of world literature".
-import { ERAS, eraShort, GENRE_NAMES } from './data.mjs';
+import { ERAS, eraShort, eraName, GENRE_NAMES } from './data.mjs';
 import { fmtYear } from './core.mjs';
 import { playlists, REGIONS, regionOf } from './quizzes.mjs';
 import { yearOf, plain, cap, slug, fold, uniq, okLonLat } from '../../shared/util.mjs';
@@ -16,28 +16,42 @@ export function buildFills(D, K, log) {
     if (!a.country) return null;
     const w = famous(a);
     const clues = [`${eraShort(a.era)}${a.born ? `, born ${fmtYear(yearOf(a.born))}` : ''}`, a.languages.length ? `Wrote in ${a.languages.join(' and ')}` : null, w ? `Wrote “${w.title}”` : null, a.birthplace ? `Born in ${a.birthplace}` : null].filter(Boolean);
-    return { country: a.country, item: a.id, clues: clues.slice(0, 4), note: cap(`${a.name} was born in ${a.birthplace || D.countries.get(a.country)}${a.born ? ` in ${fmtYear(yearOf(a.born))}` : ''}. ${a.text}`, 320) };
+    return { _y: yearOf(a.born) ?? ERAS.find((e) => e.id === a.era)?.start ?? 0, country: a.country, item: a.id, clues: clues.slice(0, 4), note: cap(`${a.name} was born in ${a.birthplace || D.countries.get(a.country)}${a.born ? ` in ${fmtYear(yearOf(a.born))}` : ''}. ${a.text}`, 320) };
   };
-  const set = (id, group, name, icon, desc, targets, prompt, mus) => { const t = targets.filter(Boolean); if (t.length >= 4) fills.push({ id, group, name, icon, desc, prompt, targets: t, music: mus, volume: 0.3 }); };
-  set('homelands', 'Homelands', 'Writers’ homelands', '✍️', 'The great writers: tap the country where each was born', D.authors.filter((a) => a.level === 1).map(authorTarget), 'Where was {name} born?', music.mixed);
-  set('homelands-2', 'Homelands', 'Homelands II', '✍️', 'Writers a reader knows', D.authors.filter((a) => a.level === 2).map(authorTarget), 'Where was {name} born?', music.mixed);
-  set('homelands-3', 'Homelands', 'Homelands III', '✍️', 'Writers for the specialist', D.authors.filter((a) => a.level === 3).map(authorTarget), 'Where was {name} born?', music.mixed);
-  for (const e of ERAS) set(`homelands-${e.id}`, 'Homelands by era', `${eraShort(e.id)} writers`, e.icon, `Where the writers of the ${eraShort(e.id)} were born`, D.authors.filter((a) => a.era === e.id).map(authorTarget), 'Where was {name} born?', music.era[e.id]);
-  set('homelands-women', 'Homelands', 'Women writers’ homelands', '✒️', 'From Enheduanna to Toni Morrison', D.authors.filter((a) => a.gender === 'f').map(authorTarget), 'Where was {name} born?', music.calm);
-  set('nobel', 'Homelands', 'Nobel laureates', '🏅', 'Where the pack’s Nobel Prize winners were born', D.authors.filter((a) => a.nobel).map(authorTarget), 'Where was {name} born?', music.mixed);
+  // A set is a game to finish: one with more than CAP targets is cut, in time order, into parts named by their years.
+  const CAP = 60;
+  // Settings are cut by number (I, II…): their story times would make odd spans. `take` keeps one set, spread over time.
+  const ROMAN = ['', ' I', ' II', ' III', ' IV', ' V', ' VI', ' VII', ' VIII'];
+  const set = (id, group, name, icon, desc, targets, prompt, mus, { spans = true, take = 0 } = {}) => {
+    let t = targets.filter(Boolean).map(noGive).filter((x) => x.clues.length).sort((a, b) => a._y - b._y);
+    if (take && t.length > take) t = Array.from({ length: take }, (_, k) => t[Math.floor((k * t.length) / take)]);
+    if (t.length < 4) return;
+    const parts = Math.ceil(t.length / CAP);
+    for (let k = 0; k < parts; k++) {
+      const part = t.slice(Math.floor((k * t.length) / parts), Math.floor(((k + 1) * t.length) / parts));
+      const span = parts < 2 ? '' : spans ? ` (${fmtYear(part[0]._y)}–${fmtYear(part[part.length - 1]._y)})` : ROMAN[k + 1] ?? ` ${k + 1}`;
+      fills.push({ id: k ? `${id}-p${k + 1}` : id, group, name: cap(`${name}${span}`, 60), icon, desc, prompt, targets: part.map(({ _y, ...x }) => x), music: mus, volume: 0.3 });
+    }
+  };
+  // A clue must not give the answer away: the place's name holds the country's.
+  const noGive = (t) => (t ? { ...t, clues: t.clues.filter((c) => !fold(c).includes(fold(D.countries.get(t.country) ?? '~'))).slice(0, 4) } : null);
+  set('homelands', 'Homelands', 'Writers’ homelands', '✍️', 'The great writers: tap the country where each was born', D.authors.filter((a) => a.level === 1).map(authorTarget), 'Where is {name} from?', music.mixed);
+  set('homelands-2', 'Homelands', 'Homelands II', '✍️', 'Writers a reader knows', D.authors.filter((a) => a.level === 2).map(authorTarget), 'Where is {name} from?', music.mixed);
+  set('homelands-3', 'Homelands', 'Homelands III', '✍️', 'Writers for the specialist', D.authors.filter((a) => a.level === 3).map(authorTarget), 'Where is {name} from?', music.mixed);
+  for (const e of ERAS) set(`homelands-${e.id}`, 'Homelands by era', `${eraShort(e.id)} writers`, e.icon, `${eraName(e.id)}: where its writers come from`, D.authors.filter((a) => a.era === e.id).map(authorTarget), 'Where is {name} from?', music.era[e.id]);
+  set('homelands-women', 'Homelands', 'Women writers’ homelands', '✒️', 'From Enheduanna to Toni Morrison', D.authors.filter((a) => a.gender === 'f').map(authorTarget), 'Where is {name} from?', music.calm);
+  set('nobel', 'Homelands', 'Nobel laureates', '🏅', 'Where the pack’s Nobel Prize winners were born', D.authors.filter((a) => a.nobel).map(authorTarget), 'Where is {name} from?', music.mixed);
   // Where books are set (the country of the setting)
-  const setTarget = (w) => (w.setting?.country ? { country: w.setting.country, name: `${w.title}${w.author ? ` (${K.short(w.author)})` : ''}`, item: w.id, ...(w.music?.length ? { audio: w.music[0].clip } : {}),
+  const setTarget = (w) => (w.setting?.country ? { _y: w.setting.from ?? yearOf(w.year) ?? 0, country: w.setting.country, name: `${w.title}${w.author ? ` (${K.short(w.author)})` : ''}`, item: w.id, ...(w.music?.length ? { audio: w.music[0].clip } : {}),
     clues: [w.setting.from != null ? `Set ${K.setWhen(w.setting)}` : null, w.setting.place ? `In ${w.setting.place.split(',')[0]}` : null].filter(Boolean).slice(0, 2).concat(w.author ? [`By ${K.authorName(w.author)}`] : []).filter(Boolean),
     note: cap(`${w.setting.place}. ${w.setting.text || w.plot}`, 320) } : null);
-  // A clue must not give the answer away: the place's name holds the country's.
-  const noGive = (t) => (t ? { ...t, clues: t.clues.filter((c) => !fold(c).includes(fold(D.countries.get(t.country) ?? '~'))).concat([]).slice(0, 4) } : null);
-  set('settings', 'Where books are set', 'Where are they set?', '🗺️', 'The great books: tap the country where each happens', D.works.filter((w) => w.level === 1).map(setTarget).map(noGive).filter((t) => t?.clues.length), 'Where is {name} set?', music.mixed);
-  set('settings-2', 'Where books are set', 'Where are they set? II', '🗺️', 'More books, all over the world', D.works.filter((w) => w.level >= 2).map(setTarget).map(noGive).filter((t) => t?.clues.length), 'Where is {name} set?', music.mixed);
+  set('settings', 'Where books are set', 'Where are the great books set?', '🗺️', 'Great books from every age: tap the country where each happens', D.works.filter((w) => w.level === 1).map((w) => setTarget(w) && { ...setTarget(w), _y: yearOf(w.year) ?? 0 }), 'Where is {name} set?', music.mixed, { take: CAP });
+  for (const e of ERAS) set(`settings-${e.id}`, 'Where books are set', `Where are they set? ${eraShort(e.id)}`, e.icon, `${eraName(e.id)}: tap the country where each book of the age happens`, D.works.filter((w) => w.era === e.id && w.level <= 2).map((w) => setTarget(w) && { ...setTarget(w), _y: yearOf(w.year) ?? 0 }), 'Where is {name} set?', music.era[e.id], { spans: false });
   const epics = D.works.filter((w) => w.genre === 'epic' && w.setting?.country);
-  set('epics', 'Where books are set', 'Epics of the world', '⚔️', 'Gilgamesh, the Iliad, the Mahabharata, the Shahnameh…', epics.map(setTarget).map(noGive).filter((t) => t?.clues.length), 'Where does {name} happen?', music.era.antiquity);
+  set('epics', 'Where books are set', 'Epics of the world', '⚔️', 'Gilgamesh, the Iliad, the Mahabharata, the Shahnameh…', epics.map(setTarget), 'Where does {name} happen?', music.era.antiquity);
   for (const [rid, [rname, icon]] of Object.entries(REGIONS)) {
     const as = D.authors.filter((a) => regionOf(a.country) === rid);
-    set(`homelands-${rid}`, 'Literatures of the world', `${rname}: writers`, icon, `Where the writers of ${rname.replace(/^The /, 'the ')} were born`, as.map(authorTarget), 'Where was {name} born?', music.region[rid]);
+    set(`homelands-${rid}`, 'Literatures of the world', `${rname}: writers`, icon, `Where the writers of ${rname.replace(/^The /, 'the ')} were born`, as.map(authorTarget), 'Where is {name} from?', music.region[rid]);
   }
   log.push(`fills: ${fills.length}`);
   return fills;
@@ -132,7 +146,7 @@ export function buildFilters(D, K, log) {
   if (langs.length >= 3) filters.push({ id: 'languages', type: 'countries', name: 'Languages of literature', icon: '🗣️', desc: 'The language most of each country’s writers in the pack wrote in', categories: langs.map((l, i) => ({ id: slug(l), name: l, color: PAL[i % PAL.length] })), values: Object.fromEntries(Object.entries(main).map(([c, l]) => [c, slug(l)])) });
   for (const e of ERAS) {
     const ps = D.authors.filter((a) => a.era === e.id && a.birthAt);
-    if (ps.length >= 5) filters.push({ id: `era-${e.id}`, type: 'points', name: `${eraShort(e.id)} writers`, icon: e.icon, desc: `Writers of the ${eraShort(e.id)}`, categories: [{ id: e.id, name: eraShort(e.id), color: e.color }], points: ps.map((a) => ({ id: `${e.id}-${a.id}`, name: a.name, at: a.birthAt, cat: e.id, item: a.id })) });
+    if (ps.length >= 5) filters.push({ id: `era-${e.id}`, type: 'points', name: `${eraShort(e.id)} writers`, icon: e.icon, desc: `${eraName(e.id)}: where its writers were born`, categories: [{ id: e.id, name: eraShort(e.id), color: e.color }], points: ps.map((a) => ({ id: `${e.id}-${a.id}`, name: a.name, at: a.birthAt, cat: e.id, item: a.id })) });
   }
   log.push(`filters: ${filters.length}`);
   return filters;

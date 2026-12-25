@@ -31,6 +31,8 @@ const inCountry = (pt, iso, what) => {
   if (!pt || !iso) return;
   const s = shapes.get(iso);
   if (!s) { problems.push(`${what}: no country shape for ${iso}`); return; }
+  // Crimea: the map's shapes draw it inside Russia; its places are filed under Ukraine.
+  if (iso === 'UKR' && pt[0] > 32.4 && pt[0] < 36.7 && pt[1] > 44.3 && pt[1] < 46.3) return;
   const d = kmTo(pt, s);
   if (d > 30) { const inside = feats.filter((f) => geoContains(f, pt)).map(idOf); problems.push(`${what} ${JSON.stringify(pt)}: ${Math.round(d)} km outside ${iso}; the point is in ${inside.join(',') || 'the sea'}`); }
 };
