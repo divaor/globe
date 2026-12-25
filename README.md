@@ -886,6 +886,14 @@ A backup made as Atlas Globe still opens.
   - The filter **Customs of the past** (Culture) puts them on the map, with the Time machine's date only those of that time,
     coloured by any subject. The card of a place in Life in the past links to its culture. The notes are in English and Spanish.
   - A link opens it: `#customs=past`, or one culture: `#customs=past:athens`.
+- **Customs quizzes and stories (v0.98.0):** the customs of the world as questions, and told through time.
+  - **Usual here, forbidden there** (Learn → Quiz): in which of four countries is this usual, or against the
+    law, and where do people greet each other like this?
+  - **Whose custom was this?** (Learn → Quiz): which of four cultures of the past took this for granted?
+  - Neither asks about the subjects where a game would hurt (slavery, sacrifice, violence, children, who may love whom), and a
+    question is only asked when one answer is right.
+  - Every theme of a country's page, and the pages of the past, link to the stories that tell how the custom changed, and the
+    list of the stories opens the customs map, What's normal to me and Customs of the past.
 - **Deep time (Explore → Deep time, v0.45.0):** the Earth from its first days to today on one animated, interactive
   timeline, joined with the plate tectonics of Pangea to today. The continents move (the plate model back to a
   billion years ago, an impression before that), and the planet's look changes with time: a magma ocean, an orange
@@ -1124,6 +1132,17 @@ A backup made as Atlas Globe still opens.
       - The homes are in `scripts/data/homes/` (one file per part of the world; its README has the format), the figures
         in `scripts/data/attributes/services_wb.json`.
     - The stories are in `scripts/data/living/`.
+  - Customs and society (v0.98.0): 12 stories, 192 steps and 662 items on how people have lived with one another, and on who
+    paid for it.
+    - Manners and faces: greetings, from two kings' handshake in 845 BC to a wave through glass; manners at the table; hats,
+      hair and veils; what was forbidden, and by whom.
+    - Families and love: getting married; what women could do; love and gender.
+    - Rank and power: born to a rank; people as property; children at work; the stranger at the door; gifts to the gods, from
+      the first feasts to a flower on the pavement.
+    - Each covers the whole world, tells the harm plainly and who stood up to it, gives disputed numbers as ranges,
+      and ends with how it is today. No culture is told as better or worse than another.
+    - Three tours: **Good manners around the world**, from Nimrud to a bite of injera; **They said no**, from Yanga's free town
+      to a lunch counter in Greensboro; and **A stranger at the door**, from Sinuhe to a plot of land in Uganda.
   - Peoples and civilizations: 18 stories and 936 items. The human story from Toumaï, 7 million years ago, to
     Homo erectus, the Neanderthals and Denisovans, Out of Africa, the peopling of the Americas and the
     Austronesian voyages; eleven civilizations (Mesopotamia, Egypt, the Indus, Persia, Kush and Aksum, ancient

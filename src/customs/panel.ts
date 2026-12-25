@@ -17,6 +17,7 @@ import { ME_LAYER, meHooks, meLayer } from './me-layer';
 import { culture, cultures, loadPast, type Culture } from './past';
 import { backTo, cultureName, drawn, pastList, pastPage, yearsOf, type PastHooks } from './past-page';
 import { PAST_LAYER, pastHooks, pastLayer } from './past-layer';
+import { storyRow } from './stories';
 import { WORDS } from './words';
 import type { I18nText } from '../layers/types';
 
@@ -180,7 +181,16 @@ export class Customs {
           const b = h('button', { type: 'button', class: 'customs-row', 'data-subject': s.id }, h('span', { class: 'customs-ic' }, s.icon), h('span', { class: 'customs-main' }, h('span', { class: 'customs-name' }, tx(s.name)), h('span', { class: 'customs-note' }, tx(s.what))), icon(MapIcon, 16));
           b.addEventListener('click', () => void this.show(s.id));
           return b;
-        })))));
+        })), storyRow(this.app, th.id))));
+    if (this.quiz) body.append(this.quizButton('customwhere', L('Quiz: usual here, forbidden there', 'Concurso: normal aquí, prohibido allá'), '🙅'));
+  }
+
+  /** Set by features.ts: starts one of the two quizzes (learn/learn.ts). */
+  quiz: ((kind: 'customwhere' | 'customwhose') => void) | null = null;
+  private quizButton(kind: 'customwhere' | 'customwhose', label: string, ic: string) {
+    const b = h('button', { type: 'button', class: 'btn customs-quiz', 'data-customs': kind }, `${ic} ${label}`);
+    b.addEventListener('click', () => { this.shell.sheet.close(); this.quiz?.(kind); });
+    return b;
   }
 
   /** Customs of the past: the list, or a culture's page. */
@@ -192,7 +202,8 @@ export class Customs {
       if (!here()) return;
       if (!c) {
         this.past = 'list';
-        body.replaceChildren(backTo(L('All the subjects', 'Todos los temas'), () => this.page(null)), h('h3', { class: 'customs-title' }, `⏳ ${L('Customs of the past', 'Costumbres del pasado')}`), pastList(this.app, this.toPast));
+        body.replaceChildren(backTo(L('All the subjects', 'Todos los temas'), () => this.page(null)), h('h3', { class: 'customs-title' }, `⏳ ${L('Customs of the past', 'Costumbres del pasado')}`), pastList(this.app, this.toPast),
+          h('h3', { class: 'sec-title' }, L('How it changed: the stories', 'Cómo cambió: las historias')), storyRow(this.app, 'past'), ...(this.quiz ? [this.quizButton('customwhose', L('Quiz: whose custom was this?', 'Concurso: ¿de quién era esta costumbre?'), '🎎')] : []));
         return;
       }
       const top = [backTo(L('All the cultures', 'Todas las culturas'), () => this.showPast('list')), h('h3', { class: 'customs-title', 'data-customs-culture': c.id }, `${c.icon} ${cultureName(c)}`)];

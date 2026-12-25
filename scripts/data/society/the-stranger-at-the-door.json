@@ -1,0 +1,972 @@
+{
+  "id": "the-stranger-at-the-door",
+  "name": { "en": "The stranger at the door", "es": "El extraño en la puerta" },
+  "icon": "🚪",
+  "era": "contemporary",
+  "region": { "en": "The whole world", "es": "Todo el mundo" },
+  "start": "-1900",
+  "end": "2026",
+  "summary": { "en": "Three days of bread, half a broken token, a gate locked at night, a language test in Gaelic, a passport for people without a country: how the world has fed, feared, watched and thrown out its guests and foreigners.", "es": "Tres días de pan, media ficha partida, una puerta cerrada de noche, un dictado en gaélico, un pasaporte para gente sin país: cómo el mundo ha alimentado, temido, vigilado y echado a sus huéspedes y extranjeros." },
+  "camera": { "lon": 30, "lat": 28, "zoom": 1.2 },
+  "sides": [
+    {
+      "id": "tang",
+      "name": { "en": "The Tang empire, about 800", "es": "El imperio Tang, hacia 800" },
+      "color": "#c77d1e"
+    },
+    {
+      "id": "expelled",
+      "name": { "en": "Expelled its Jews (England 1290, France 1394, Spain 1492, Portugal 1497)", "es": "Expulsó a sus judíos (Inglaterra 1290, Francia 1394, España 1492, Portugal 1497)" },
+      "color": "#7d3c98"
+    },
+    {
+      "id": "tookin",
+      "name": { "en": "Ottoman lands, which took many of them in", "es": "Tierras otomanas, que recibieron a muchos" },
+      "color": "#16a085"
+    },
+    {
+      "id": "barred",
+      "name": { "en": "Taxed or barred Chinese immigrants by law", "es": "Gravó o excluyó por ley a los inmigrantes chinos" },
+      "color": "#8e5a2b"
+    },
+    {
+      "id": "unsigned",
+      "name": { "en": "Not party to the Refugee Convention or Protocol (2026)", "es": "Fuera de la Convención y del Protocolo sobre Refugiados (2026)" },
+      "color": "#5d6d7e"
+    },
+    {
+      "id": "schengen",
+      "name": { "en": "Schengen area (2026)", "es": "Zona Schengen (2026)" },
+      "color": "#2e6f9e"
+    },
+    {
+      "id": "ecowas",
+      "name": { "en": "ECOWAS free movement (2026)", "es": "Libre circulación de la CEDEAO (2026)" },
+      "color": "#d4a017"
+    },
+    {
+      "id": "hosts",
+      "name": { "en": "The seven countries with most refugees (end of 2025)", "es": "Los siete países con más refugiados (fines de 2025)" },
+      "color": "#1a7f72"
+    }
+  ],
+  "steps": [
+    {
+      "date": "-1900",
+      "title": { "en": "Water, milk and a letter", "es": "Agua, leche y una carta" },
+      "text": { "en": "In an Egyptian tale a runaway courtier is dying of thirst on the edge of the Sinai when herders give him water and boiled milk. A stranger lives or dies by what others do: some of our oldest stories are about that.", "es": "En un cuento egipcio, un cortesano que huye se muere de sed al borde del Sinaí hasta que unos pastores le dan agua y leche hervida. Un extraño vive o muere según lo que hagan otros: de eso tratan relatos muy antiguos." },
+      "details": { "en": "Before there were police, hotels or consuls, a traveller had no rights at all where nobody knew him. So people in many lands made the guest sacred. He was to be let in, washed, fed and asked no questions until he had eaten, and he in turn must not harm the house. It was kindness, and it was also insurance: next year the host might be the one on the road. The same people could be terrible to strangers of another kind. Captives were marched off and sold, and on the walls of Egyptian temples foreigners are enemies with their arms tied. Yet Syrians and Nubians lived in Egypt, married there and rose to high office. The Bible's laws command Israel again and again not to wrong the stranger, which suggests that people did. Kings who wanted their envoys to come home alive wrote letters for them to show at the border. When the king who signed was weak, as Wenamun found out, the letter was worth little.", "es": "Cuando no había policía, hoteles ni cónsules, un viajero no tenía ningún derecho donde nadie lo conocía. Por eso muchos pueblos hicieron sagrado al huésped. Había que dejarlo entrar, lavarle los pies, darle de comer y no preguntarle nada hasta que terminara, y él no podía dañar la casa. Era bondad, y también era un seguro: al año siguiente el que andaba de camino podía ser el anfitrión. La misma gente podía ser terrible con otra clase de extraños. A los cautivos se los llevaban y los vendían, y en los muros de los templos egipcios los extranjeros son enemigos con los brazos atados. Pero en Egipto vivían sirios y nubios, que se casaban allí y llegaban a altos cargos. Las leyes de la Biblia mandan a Israel una y otra vez no maltratar al extranjero, lo que hace pensar que ocurría. Los reyes que querían ver volver vivos a sus enviados les daban cartas para mostrar en la frontera. Cuando el rey que firmaba era débil, como descubrió Wenamun, la carta valía poco." },
+      "camera": { "lon": 34, "lat": 30.8, "zoom": 5.2 },
+      "places": [
+        {
+          "id": "tale-of-sinuhe",
+          "name": { "en": "Sinuhe among strangers", "es": "Sinuhé entre extraños" },
+          "date": "-1900",
+          "at": [35.9, 33.85],
+          "cat": "stranger",
+          "type": "work",
+          "place": { "en": "Upper Retenu, the highlands of Lebanon and Syria", "es": "Alto Retenu, las tierras altas del Líbano y Siria" },
+          "country": "LBN",
+          "text": { "en": "A courtier who flees Egypt is taken in by a Syrian chief, who gives him land, cattle and his eldest daughter. He grows rich and old there, and longs only to be buried at home.", "es": "Un cortesano que huye de Egipto es acogido por un jefe sirio, que le da tierra, ganado y a su hija mayor. Allí se hace rico y viejo, y solo desea que lo entierren en su país." },
+          "details": { "en": "Schoolboys copied the tale for centuries, so many bits of it survive; the best copy is in Berlin. Sinuhe says of his own open house: I gave water to the thirsty, I put the lost man back on the road, I rescued him who was robbed. In the end Pharaoh forgives him, and he goes home, is washed and shaved, and sleeps in a bed again. It is a story by Egyptians for Egyptians: in it exile is kind, and even so a kind of death.", "es": "Los alumnos copiaron el cuento durante siglos, y por eso quedan muchos fragmentos; la mejor copia está en Berlín. Sinuhé dice de su propia casa abierta: di agua al sediento, devolví al camino al que se había perdido, salvé al que habían robado. Al final el faraón lo perdona, y él vuelve, lo lavan, lo afeitan y duerme otra vez en una cama. Es un relato de egipcios para egipcios: en él el exilio es amable, y aun así es una forma de muerte." },
+          "wiki": { "en": "Story of Sinuhe", "es": "Historia de Sinuhé" }
+        },
+        {
+          "id": "abraham-at-mamre",
+          "name": { "en": "Abraham's three guests", "es": "Los tres huéspedes de Abraham" },
+          "date": "-700",
+          "at": [35.1056, 31.5569],
+          "cat": "stranger",
+          "type": "work",
+          "place": { "en": "Mamre, Hebron, West Bank", "es": "Mamré, Hebrón, Cisjordania" },
+          "country": "PSE",
+          "text": { "en": "In Genesis an old man runs out into the midday heat to beg three strangers to stop, and only later learns who they are. Jews, Christians and Muslims all honour him as the great host.", "es": "En el Génesis, un viejo sale corriendo al calor del mediodía a rogar a tres extraños que se detengan, y solo después sabe quiénes son. Judíos, cristianos y musulmanes lo honran como el gran anfitrión." },
+          "details": { "en": "He offers a morsel of bread and serves a whole calf. In the next chapter the men of Sodom want to abuse the same visitors, and the city burns: many old Jewish commentaries read its sin as cruelty to guests. The Qur'an tells the meal too, in sura 51. The stories were written down long after the time they tell of, perhaps from the 900s to the 500s BC. In Hebron, called al-Khalil after him, 'the friend', a kitchen beside the shrine has fed anyone who comes since the Middle Ages.", "es": "Ofrece un bocado de pan y sirve un ternero entero. En el capítulo siguiente los hombres de Sodoma quieren abusar de los mismos visitantes, y la ciudad arde: muchos comentarios judíos antiguos leen su pecado como crueldad con los huéspedes. El Corán también cuenta la comida, en la sura 51. Los relatos se escribieron mucho después de la época que narran, quizá entre los siglos X y VI a. C. En Hebrón, llamada al-Jalil por él, «el amigo», una cocina junto al santuario da de comer a quien llegue desde la Edad Media." },
+          "quote": { "text": "וְגֵר לֹא תִלְחָץ וְאַתֶּם יְדַעְתֶּם אֶת־נֶפֶשׁ הַגֵּר כִּי־גֵרִים הֱיִיתֶם בְּאֶרֶץ מִצְרָיִם", "lang": "he", "means": { "en": "Do not oppress a stranger: you know the heart of a stranger, for you were strangers in the land of Egypt.", "es": "No oprimas al extranjero: ustedes conocen el corazón del extranjero, porque extranjeros fueron en la tierra de Egipto." }, "from": { "en": "Exodus 23:9", "es": "Éxodo 23:9" }, "free": true },
+          "wiki": { "en": "Abraham", "es": "Abraham" }
+        },
+        {
+          "id": "mitanni-passport-letter",
+          "name": { "en": "Let him through", "es": "Déjenlo pasar" },
+          "date": "-1350",
+          "at": [30.8979, 27.6455],
+          "cat": "law",
+          "type": "work",
+          "place": { "en": "Amarna, Egypt; now in the British Museum, London", "es": "Amarna, Egipto; hoy en el Museo Británico, Londres" },
+          "country": "EGY",
+          "text": { "en": "A clay tablet the size of a hand asks the kings of Canaan to let a messenger of Mitanni pass at once, unharmed and untaxed. It is among the oldest known papers of the passport kind.", "es": "Una tablilla de arcilla del tamaño de una mano pide a los reyes de Canaán que dejen pasar enseguida, sin daño y sin impuestos, a un mensajero de Mitani. Es de los papeles más antiguos conocidos parecidos a un pasaporte." },
+          "details": { "en": "The messenger, Akiya, was on his way to the king of Egypt, his master's 'brother', and in a hurry; the letter does not say why. The letter is in Babylonian, the common language of diplomats from Anatolia to the Nile, and was found with hundreds of others in the palace office at Amarna. Kings kept each other's envoys waiting for years, fed them well and sometimes would not let them go. About a century later Egypt and the Hittites swore peace, and agreed to send back each other's fugitives, on condition that they were not mutilated or killed.", "es": "El mensajero, Akiya, iba a ver al rey de Egipto, «hermano» de su señor, y con prisa; la carta no dice por qué. La carta está en babilonio, la lengua común de los diplomáticos de Anatolia al Nilo, y apareció con cientos de otras en la oficina del palacio de Amarna. Los reyes hacían esperar años a los enviados ajenos, los alimentaban bien y a veces no los dejaban irse. Cerca de un siglo después Egipto y los hititas juraron la paz y acordaron devolverse a los fugitivos, con la condición de que no los mutilaran ni los mataran." },
+          "wiki": { "en": "Amarna letters", "es": "Cartas de Amarna" }
+        },
+        {
+          "id": "wenamun-at-byblos",
+          "name": { "en": "Wenamun without his papers", "es": "Wenamun sin sus papeles" },
+          "date": "-1075",
+          "at": [35.6456, 34.1231],
+          "cat": "stranger",
+          "type": "work",
+          "place": { "en": "Byblos, Lebanon", "es": "Biblos, Líbano" },
+          "country": "LBN",
+          "whs": 295,
+          "text": { "en": "An Egyptian priest sent to buy cedar is robbed on the way and arrives without money or letters. For 29 days the prince of Byblos sends him the same message: get out of my harbour.", "es": "Un sacerdote egipcio enviado a comprar cedro es robado en el camino y llega sin dinero ni cartas. Durante 29 días el príncipe de Biblos le manda el mismo mensaje: vete de mi puerto." },
+          "details": { "en": "He sat in a tent on the beach with the statue of his god. When the prince at last received him, with the waves breaking behind the window, he asked for the letters and for the presents that earlier kings had sent. Egypt was no longer feared. The prince sold the timber, but only when goods had come from home. In Cyprus an angry crowd nearly killed Wenamun, until he found somebody in it who understood Egyptian. There the papyrus, now in Moscow, breaks off. Whether it is a report or a clever story is debated.", "es": "Se quedó en una carpa en la playa, con la estatua de su dios. Cuando el príncipe por fin lo recibió, con las olas rompiendo detrás de la ventana, le pidió las cartas y los regalos que antes mandaban los reyes. A Egipto ya nadie le temía. El príncipe vendió la madera, pero solo cuando llegó mercancía. En Chipre una multitud furiosa casi mata a Wenamun, hasta que halló entre ellos a alguien que entendía egipcio. Ahí se corta el papiro, que hoy está en Moscú. Se discute si es un informe o un cuento muy bien hecho." },
+          "wiki": { "en": "Story of Wenamun", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "-700",
+      "title": { "en": "Zeus is at the door", "es": "Zeus está en la puerta" },
+      "text": { "en": "In the Odyssey every stranger and every beggar comes from Zeus: first the meal, then the questions. Friends in distant cities kept half a token each, so that their grandchildren could fit the halves together.", "es": "En la Odisea todo extraño y todo mendigo viene de Zeus: primero la comida, después las preguntas. Amigos de ciudades lejanas guardaban media ficha cada uno, para que sus nietos pudieran juntar las mitades." },
+      "details": { "en": "The Greek word xenos means stranger, guest and host at once. Latin has the same knot: hospes, host or guest, gave us hospital, hotel and hospitality, while hostis, an old word for a stranger, came to mean enemy. In the Odyssey you can tell people apart by how they treat a man washed up on their shore. The Phaeacians feed him and take him home. The Cyclops eats his guests. The bond made at table passed to the children: in the Iliad a Greek and a Trojan ally find in the middle of a battle that their grandfathers were guest-friends, and swap armour instead of blows. It worked mainly between men of property, who could return a gift. Poor travellers slept in porches and temples. In India texts of about the same centuries told pupils to treat a guest as a god, and law books also said which guests to feed first, by birth. In Persia, Phoenicia and the towns of Etruria, traders relied on tokens and treaties of their own.", "es": "La palabra griega xenos significa a la vez extraño, huésped y anfitrión. El latín tiene el mismo nudo: de hospes, el que recibe o el recibido, vienen hospital, hotel y hospitalidad, mientras que hostis, palabra antigua para el extraño, pasó a significar enemigo. En la Odisea se conoce a la gente por cómo trata a un hombre que el mar arroja a su orilla. Los feacios le dan de comer y lo llevan a casa. El cíclope se come a sus huéspedes. El lazo hecho en la mesa pasaba a los hijos: en la Ilíada, un griego y un aliado de Troya descubren en plena batalla que sus abuelos fueron huéspedes uno del otro, y cambian armaduras en vez de golpes. Funcionaba sobre todo entre hombres con bienes, que podían devolver un regalo. Los viajeros pobres dormían en pórticos y templos. En la India, textos de esos mismos siglos decían a los alumnos que trataran al huésped como a un dios, y los libros de leyes también decían a quién servir primero, según su cuna. En Persia, Fenicia y Etruria los mercaderes tenían sus propias fichas y tratados." },
+      "camera": { "lon": 45, "lat": 32, "zoom": 1.75 },
+      "places": [
+        {
+          "id": "odyssey-swineherd",
+          "name": { "en": "The swineherd's welcome", "es": "La bienvenida del porquerizo" },
+          "date": "-700",
+          "at": [20.718, 38.368],
+          "cat": "stranger",
+          "type": "work",
+          "place": { "en": "Ithaca, Greece", "es": "Ítaca, Grecia" },
+          "country": "GRC",
+          "text": { "en": "Odysseus comes home dressed as a beggar. The rich suitors throw a stool at him. His swineherd Eumaeus, an enslaved man, gives him his own cloak and the best of the pork.", "es": "Odiseo vuelve a su casa vestido de mendigo. Los ricos pretendientes le tiran un banquito. Su porquerizo Eumeo, un hombre esclavizado, le da su propio manto y lo mejor del cerdo." },
+          "details": { "en": "Eumaeus had been stolen as a child and sold by traders, so he knew what it was to be nobody in a strange land. He does not recognise his master. He says only that it would not be right to turn away even a man worse off than this one. When Odysseus reveals himself, the suitors, bad guests who have eaten another man's cattle for years, are killed in the hall. The poem was sung for generations before it was written down, around 700 BC or a little after.", "es": "A Eumeo lo habían robado de niño y lo vendieron unos mercaderes, así que sabía lo que es no ser nadie en tierra extraña. No reconoce a su amo. Dice solamente que no sería justo rechazar ni a uno que estuviera peor que este. Cuando Odiseo se da a conocer, los pretendientes, malos huéspedes que llevan años comiéndose el ganado ajeno, mueren en la sala. El poema se cantó durante generaciones antes de escribirse, hacia 700 a. C. o poco después." },
+          "quote": { "text": "πρὸς γὰρ Διός εἰσιν ἅπαντες ξεῖνοί τε πτωχοί τε· δόσις δ᾽ ὀλίγη τε φίλη τε γίγνεται ἡμετέρη.", "lang": "grc", "means": { "en": "All strangers and beggars come from Zeus, and a gift from people like us is small but dear.", "es": "Todos los extraños y mendigos vienen de Zeus, y el regalo de gente como nosotros es pequeño, pero querido." }, "from": { "en": "Odyssey, book 14", "es": "Odisea, canto 14" }, "free": true },
+          "wiki": { "en": "Xenia (Greek)", "es": "" }
+        },
+        {
+          "id": "tessera-hospitalis",
+          "name": { "en": "Half a token", "es": "Media ficha" },
+          "date": "-550",
+          "at": [10.3236, 36.8529],
+          "cat": "art",
+          "type": "work",
+          "place": { "en": "Carthage, Tunisia", "es": "Cartago, Túnez" },
+          "country": "TUN",
+          "whs": 37,
+          "text": { "en": "A small ivory plaque from a grave at Carthage says in Etruscan: I am Puinel of Carthage. Its flat back could be laid against its twin, kept by a friend across the sea in Italy.", "es": "Una plaquita de marfil de una tumba de Cartago dice en etrusco: soy Puinel, de Cartago. Su reverso plano encajaba con el de su gemela, guardada por un amigo al otro lado del mar, en Italia." },
+          "details": { "en": "Romans called such things tessera hospitalis, a token of guest-friendship. The Greek name for a broken token whose halves match, symbolon, is where our word symbol comes from. In a comedy by Plautus, played in Rome not long after the war with Hannibal, an old Carthaginian finds his lost nephew by comparing tokens at the door. In Spain Celtiberian towns cast theirs in bronze, as clasped hands or little animals, with the terms of the friendship written on the back. A token could stand for a whole town, and pass to the sons.", "es": "Los romanos llamaban a estas piezas tessera hospitalis, ficha de hospitalidad. El nombre griego de la ficha partida cuyas mitades coinciden, symbolon, es el origen de la palabra símbolo. En una comedia de Plauto, representada en Roma poco después de la guerra con Aníbal, un viejo cartaginés encuentra a su sobrino perdido comparando fichas en la puerta. En España, las ciudades celtíberas las fundían en bronce, como manos estrechadas o animalitos, con las condiciones de la amistad escritas atrás. Una ficha podía valer por toda una ciudad, y pasaba a los hijos." },
+          "wiki": { "en": "Hospitium", "es": "" }
+        },
+        {
+          "id": "atithi-devo-bhava",
+          "name": { "en": "Let the guest be your god", "es": "Que el huésped sea tu dios" },
+          "date": "-500",
+          "at": [77.7, 28.98],
+          "cat": "stranger",
+          "type": "work",
+          "place": { "en": "Upper Ganges plain, India", "es": "Llanura alta del Ganges, India" },
+          "country": "IND",
+          "text": { "en": "A teacher in the Taittiriya Upanishad sends his pupils out into life with four rules: treat mother, father, teacher and guest as gods. India's tourist board uses the fourth today.", "es": "Un maestro de la Taittiriya Upanishad despide a sus alumnos con cuatro reglas: traten como dioses a la madre, al padre, al maestro y al huésped. La oficina de turismo de la India usa hoy la cuarta." },
+          "details": { "en": "The word for guest, atithi, is often explained as 'one without a fixed day'. Whoever came at sunset was to get water for the feet, a seat, food and a bed, and a householder should eat only after his guest. Later law books put limits: a guest of low birth was to be fed with the servants. Buddhist and Jain monks turned the custom around and lived entirely as guests, going from door to door with a bowl, at homes of every rank.", "es": "La palabra para huésped, atithi, suele explicarse como «el que no tiene día fijo». A quien llegaba al ponerse el sol había que darle agua para los pies, asiento, comida y cama, y el dueño de casa debía comer solo después de su huésped. Los libros de leyes posteriores pusieron límites: al huésped de baja cuna se le daba de comer con los sirvientes. Monjes budistas y jainas dieron vuelta la costumbre y vivieron enteramente como huéspedes, de puerta en puerta con un cuenco, en casas de todo rango." },
+          "quote": { "text": "अतिथिदेवो भव", "lang": "sa", "latin": "atithidevo bhava", "means": { "en": "Be one for whom the guest is a god.", "es": "Sé alguien para quien el huésped es un dios." }, "from": { "en": "Taittiriya Upanishad 1.11", "es": "Taittiriya Upanishad 1.11" }, "free": true },
+          "wiki": { "en": "Atithi Devo Bhava", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "-430",
+      "title": { "en": "Neighbours for ever foreign", "es": "Vecinos siempre extranjeros" },
+      "text": { "en": "Athens lets foreigners stay for generations, to row, trade and pay a yearly tax, but never to vote or own a house. Sparta sometimes orders all of them out. In 212 Rome makes nearly everyone a citizen at a stroke.", "es": "Atenas deja que los extranjeros se queden generaciones enteras, a remar, comerciar y pagar un impuesto, pero nunca a votar ni a tener casa. Esparta a veces los echa. En 212 Roma hace ciudadanos a casi todos de un golpe." },
+      "details": { "en": "A guest leaves after a few days. What about the one who stays? Each city answered in its own way. In Athens a foreigner who remained more than about a month had to register as a metic, find a citizen as sponsor, and pay twelve drachmas a year, six for a woman on her own; whoever did not pay could be sold. Metics made shields, ran banks, taught philosophy and died in Athens's wars. Aristotle was one. Sparta feared that foreigners brought money and ideas, and from time to time drove them away. In the Persian empire, and later in India under the Mauryas, foreign craftsmen, soldiers and envoys lived under the king's eye. Romans handed out citizenship as a reward, to a man, a town, a province, and in the end to almost every free person in the empire. It did not make them equal: courts had by then begun to give the poor harsher punishments than the rich, citizens or not.", "es": "Un huésped se va a los pocos días. ¿Y el que se queda? Cada ciudad respondió a su manera. En Atenas, el extranjero que permanecía más de un mes, más o menos, debía inscribirse como meteco, buscar un ciudadano que respondiera por él y pagar doce dracmas al año, seis si era una mujer sola; a quien no pagaba lo podían vender. Los metecos hacían escudos, manejaban bancos, enseñaban filosofía y morían en las guerras de Atenas. Aristóteles era uno. Esparta temía que los extranjeros trajeran dinero e ideas, y cada tanto los expulsaba. En el imperio persa, y después en la India de los mauryas, artesanos, soldados y enviados extranjeros vivían bajo la mirada del rey. Los romanos dieron la ciudadanía como premio, a un hombre, a una ciudad, a una provincia, y al final a casi toda persona libre del imperio. Eso no los hizo iguales: para entonces los tribunales ya castigaban con más dureza a los pobres que a los ricos, fueran ciudadanos o no." },
+      "camera": { "lon": 50, "lat": 32, "zoom": 1.75 },
+      "places": [
+        {
+          "id": "athens-metics",
+          "name": { "en": "Lysias, born in Athens, foreigner", "es": "Lisias, nacido en Atenas, extranjero" },
+          "date": "-404",
+          "life": ["-445", "-380"],
+          "at": [23.6431, 37.9428],
+          "cat": "person",
+          "type": "person",
+          "place": { "en": "Piraeus, Greece", "es": "El Pireo, Grecia" },
+          "country": "GRC",
+          "text": { "en": "Pericles himself invited his father from Sicily. The family made shields and paid for Athens's choruses and wars. In 404 BC a junta short of money killed his brother and robbed the house.", "es": "El propio Pericles invitó a su padre desde Sicilia. La familia fabricaba escudos y pagaba coros y guerras de Atenas. En 404 a. C. una junta sin dinero mató a su hermano y saqueó la casa." },
+          "details": { "en": "The men took 700 shields, 120 enslaved workers and the gold earrings from his sister-in-law's ears. Lysias bribed one guard, slipped out through the garden door and got away by boat. He gave money and arms to bring democracy back. A vote to make him a citizen was struck down on a technicality, and he spent the rest of his life writing speeches for Athenians to deliver in court. Plato set his Republic in this family's house in the Piraeus, a book on justice in the home of people without a vote.", "es": "Los hombres se llevaron 700 escudos, 120 trabajadores esclavizados y los aros de oro de las orejas de su cuñada. Lisias sobornó a un guardia, se escapó por la puerta del jardín y huyó en barco. Dio dinero y armas para traer de vuelta la democracia. Un voto que lo hacía ciudadano se anuló por un detalle de forma, y pasó el resto de su vida escribiendo discursos para que los atenienses los dijeran en los juicios. Platón situó la República en la casa de esta familia en El Pireo: un libro sobre la justicia en el hogar de gente sin voto." },
+          "wiki": { "en": "Lysias", "es": "Lisias" }
+        },
+        {
+          "id": "pataliputra-foreigners-board",
+          "name": { "en": "A committee for foreigners", "es": "Un comité para extranjeros" },
+          "date": "-300",
+          "at": [85.1376, 25.5941],
+          "cat": "stranger",
+          "type": "institution",
+          "place": { "en": "Patna, Bihar, India", "es": "Patna, Bihar, India" },
+          "country": "IND",
+          "text": { "en": "The Greek envoy Megasthenes reports that five officers in the Mauryan capital found lodgings for foreigners, nursed the sick, buried the dead and sent their goods to the family. They also reported on them.", "es": "El enviado griego Megástenes cuenta que cinco funcionarios de la capital maurya alojaban a los extranjeros, cuidaban a los enfermos, enterraban a los muertos y mandaban sus bienes a la familia. También los vigilaban." },
+          "details": { "en": "His book on India is lost, and we have it in pieces quoted by later authors, so details are uncertain. The Arthashastra, an Indian handbook of government, fits well with it: innkeepers must report every stranger, and spies go about dressed as pilgrims and cooks. The Maurya king Ashoka had some edicts cut in Greek and Aramaic at Kandahar for the people who lived there. Brahmin books of the time called those who did not speak properly mleccha, much as Greeks said barbarians.", "es": "Su libro sobre la India se perdió, y lo tenemos en pedazos citados por autores posteriores, así que los detalles son inseguros. El Arthashastra, un manual indio de gobierno, coincide bastante: los posaderos deben informar de cada extraño, y hay espías vestidos de peregrinos y de cocineros. El rey maurya Ashoka hizo grabar algunos edictos en griego y arameo en Kandahar, para la gente que vivía allí. Los libros brahmanes de la época llamaban mleccha a quienes no hablaban como se debe, casi como los griegos decían bárbaros." },
+          "wiki": { "en": "Megasthenes", "es": "Megástenes" }
+        },
+        {
+          "id": "edict-of-caracalla",
+          "name": { "en": "The emperor's gift", "es": "El regalo del emperador" },
+          "date": "212",
+          "at": [12.4853, 41.8892],
+          "cat": "law",
+          "type": "event",
+          "place": { "en": "Rome, Italy", "es": "Roma, Italia" },
+          "country": "ITA",
+          "whs": 91,
+          "text": { "en": "Caracalla gives Roman citizenship to nearly all free people of his empire, from Britain to Syria. Millions add his family name, Aurelius, to their own. A torn papyrus keeps part of the text.", "es": "Caracalla da la ciudadanía romana a casi toda la gente libre de su imperio, de Britania a Siria. Millones agregan a su nombre el de su familia, Aurelio. Un papiro roto conserva parte del texto." },
+          "details": { "en": "He says that he does it to thank the gods for saving him from a plot. He had just had his brother Geta murdered. The historian Cassius Dio, who hated him, says that he wanted more people to pay the taxes that only citizens paid. Being foreign now meant something new: no longer the Gaul or the Egyptian next door, but the people beyond the frontier. One group, called dediticii, was left out, and scholars argue about who they were. Enslaved people got nothing.", "es": "Dice que lo hace para agradecer a los dioses que lo salvaran de un complot. Acababa de hacer asesinar a su hermano Geta. El historiador Dion Casio, que lo odiaba, dice que quería que más gente pagara los impuestos que solo pagaban los ciudadanos. Ser extranjero pasó a significar otra cosa: ya no era el galo o el egipcio de al lado, sino la gente del otro lado de la frontera. Un grupo, los dediticios, quedó afuera, y los estudiosos discuten quiénes eran. Los esclavizados no recibieron nada." },
+          "wiki": { "en": "Constitutio Antoniniana", "es": "Constitutio Antoniniana" }
+        }
+      ]
+    },
+    {
+      "date": "750",
+      "title": { "en": "Chang'an, city of foreigners", "es": "Chang'an, ciudad de extranjeros" },
+      "text": { "en": "In the Tang capital live Sogdian bankers, Persian exiles, Turkish officers, and Korean and Japanese students. Foreign food, music and hats are the fashion. Then a war begins, and people look for someone to blame.", "es": "En la capital Tang viven banqueros sogdianos, exiliados persas, oficiales turcos y estudiantes coreanos y japoneses. La comida, la música y los sombreros de afuera están de moda. Luego hay guerra y se busca un culpable." },
+      "details": { "en": "Perhaps a million people lived in Chang'an and just outside it. Foreigners clustered near the Western Market, where wine was poured by women from Central Asia, as poets noted with delight. The Tang law code had a rule for them: people of the same country who wronged each other were judged by their own customs, and only a quarrel between different peoples came under Chinese law. A foreigner could marry a Chinese woman, but not take her home. Several rose to command armies. One of them, An Lushan, whose family was Sogdian and Turkish, rebelled in 755, and the war killed or uprooted millions. Afterwards many Sogdians changed their surnames or claimed other roots. In 760 soldiers killed foreign merchants at Yangzhou, and in the 840s an emperor who wanted monks' land and metal closed Buddhist, Christian, Zoroastrian and Manichaean houses alike. The welcome had lasted for generations. It had never been a right.", "es": "En Chang'an y sus alrededores vivía quizá un millón de personas. Los extranjeros se juntaban cerca del Mercado Occidental, donde servían el vino mujeres de Asia Central, como anotaron encantados los poetas. El código Tang tenía una regla para ellos: a la gente de un mismo país que se hacía daño entre sí se la juzgaba por sus propias costumbres, y solo un pleito entre pueblos distintos iba por la ley china. Un extranjero podía casarse con una china, pero no llevársela a su país. Varios llegaron a mandar ejércitos. Uno de ellos, An Lushan, de familia sogdiana y turca, se rebeló en 755, y la guerra mató o desplazó a millones. Después muchos sogdianos cambiaron de apellido o dijeron tener otro origen. En 760 unos soldados mataron a mercaderes extranjeros en Yangzhou, y en la década de 840 un emperador que quería las tierras y el metal de los monjes cerró por igual casas budistas, cristianas, zoroastrianas y maniqueas. La bienvenida había durado generaciones. Nunca había sido un derecho." },
+      "camera": { "lon": 113, "lat": 28, "zoom": 3.4 },
+      "control": { "tang": { "hist": "Tang Empire", "year": 800 } },
+      "places": [
+        {
+          "id": "xian-stele",
+          "name": { "en": "The stone of the Luminous Religion", "es": "La piedra de la Religión Luminosa" },
+          "date": "0781-02-04",
+          "at": [108.9476, 34.2547],
+          "cat": "art",
+          "type": "work",
+          "place": { "en": "Beilin Museum, Xi'an, China", "es": "Museo Beilin, Xi'an, China" },
+          "country": "CHN",
+          "text": { "en": "Christians from Persia and Syria set up this three-metre stone to tell, in Chinese and Syriac, how an emperor had welcomed their monk Alopen in 635 and let him build in the capital.", "es": "Cristianos de Persia y Siria levantaron esta piedra de tres metros para contar, en chino y en siríaco, cómo un emperador recibió en 635 a su monje Alopen y lo dejó construir en la capital." },
+          "details": { "en": "The text calls God by Chinese names and borrows words from Buddhists and Daoists. A decree quoted on it says that the Way has no constant name, and that teachings are set up to suit each land. Some seventy clergy signed in Syriac. The donor, Yazdbozid, was a priest from Balkh who had served in the army against the rebels. The stone was buried, probably in the persecution of 845, and dug up in the 1620s. Several Western museums had a copy, after a Dane tried to carry off the original in 1907.", "es": "El texto llama a Dios con nombres chinos y toma palabras de budistas y daoístas. Un decreto citado allí dice que el Camino no tiene un nombre fijo y que las enseñanzas se establecen según cada tierra. Unos setenta clérigos firmaron en siríaco. El donante, Yazdbozid, era un sacerdote de Balj que había servido en el ejército contra los rebeldes. La piedra se enterró, quizá en la persecución de 845, y se desenterró en la década de 1620. Varios museos occidentales tuvieron una copia, después de que un danés intentara llevarse el original en 1907." },
+          "wiki": { "en": "Xi'an Stele", "es": "Estela nestoriana" }
+        },
+        {
+          "id": "abe-no-nakamaro",
+          "name": { "en": "The moon over Mount Mikasa", "es": "La luna sobre el monte Mikasa" },
+          "date": "0753",
+          "life": ["0698", "0770"],
+          "at": [105.8412, 21.0285],
+          "cat": "person",
+          "type": "person",
+          "place": { "en": "Hanoi, Viet Nam, then Tang Annam", "es": "Hanói, Vietnam, entonces Annam de los Tang" },
+          "country": "VNM",
+          "text": { "en": "He came from Japan to study at about 19, passed China's exams and never got home. A storm threw his ship onto the coast of Viet Nam, a land he later governed for the Tang.", "es": "Llegó de Japón a estudiar a los 19 años, más o menos, aprobó los exámenes de China y nunca pudo volver. Una tormenta arrojó su barco a la costa de Vietnam, tierra que años después gobernó para los Tang." },
+          "details": { "en": "In 753, after 36 years, he was given leave to go. Friends held a farewell party, and by tradition he wrote this poem as the moon rose. When news came that the ship was lost, his friend Li Bai mourned him in verse: the bright moon does not return, sunk in the blue sea. Nakamaro was alive. Of some 180 aboard his ship, only about ten got back to Chang'an. He died there in 770. Children in Japan learn the poem as one of the Hundred Poets, and play cards with it at New Year.", "es": "En 753, después de 36 años, le dieron permiso para irse. Los amigos le hicieron una despedida y, según la tradición, escribió este poema al salir la luna. Cuando llegó la noticia de que el barco se había perdido, su amigo Li Bai lo lloró en verso: la luna clara no vuelve, se hundió en el mar azul. Nakamaro estaba vivo. De unas 180 personas de su barco, solo unas diez regresaron a Chang'an. Murió allí en 770. En Japón los niños aprenden el poema como uno de los Cien poetas y juegan a las cartas con él en Año Nuevo." },
+          "quote": { "text": "天の原 ふりさけ見れば 春日なる 三笠の山に 出でし月かも", "lang": "ja", "latin": "Ama no hara / furisake mireba / Kasuga naru / Mikasa no yama ni / ideshi tsuki kamo", "means": { "en": "I look up at the wide plain of heaven: is that the moon that rose over Mount Mikasa, at Kasuga?", "es": "Miro la ancha llanura del cielo: ¿es esa la luna que salía sobre el monte Mikasa, en Kasuga?" }, "from": { "en": "Hundred Poets, no. 7", "es": "Cien poetas, n.º 7" }, "free": true },
+          "wiki": { "en": "Abe no Nakamaro", "es": "Abe no Nakamaro" }
+        },
+        {
+          "id": "guangzhou-879",
+          "name": { "en": "Guangzhou, the merchants' port", "es": "Cantón, el puerto de los mercaderes" },
+          "date": "0879",
+          "at": [113.254, 23.125],
+          "cat": "event",
+          "type": "event",
+          "place": { "en": "Guangzhou, China", "es": "Cantón, China" },
+          "country": "CHN",
+          "text": { "en": "Arabs and Persians had their own quarter, judge and mosque here. When Huang Chao's rebels stormed the city, they killed foreigners by the thousand: Muslims, Jews, Christians and Zoroastrians.", "es": "Árabes y persas tenían aquí su barrio, su juez y su mezquita. Cuando los rebeldes de Huang Chao tomaron la ciudad, mataron a miles de extranjeros: musulmanes, judíos, cristianos y zoroastrianos." },
+          "details": { "en": "Abu Zayd of Siraf, who gathered sailors' reports on the Persian Gulf, gives 120,000 dead and says that the number is known because China registered foreigners for tax. Most historians think it too high, and Chinese chronicles, which also date the fall of the city to 879, say little about who died. The rebels cut down the mulberry trees as well, he says, so that silk for the Arab lands failed. Trade shifted for a time to ports in Malaya. Within a century the ships were back, and later Quanzhou had a Muslim quarter of its own.", "es": "Abu Zayd de Siraf, que reunía informes de marineros en el golfo Pérsico, da 120 000 muertos y dice que se sabe el número porque China registraba a los extranjeros para cobrarles. La mayoría de los historiadores lo cree exagerado, y las crónicas chinas, que fechan la caída de la ciudad en 879, dicen poco de quiénes murieron. Los rebeldes también talaron las moreras, cuenta, y faltó seda en los países árabes. El comercio se mudó por un tiempo a puertos de Malaya. Antes de un siglo los barcos habían vuelto, y más tarde Quanzhou tuvo su propio barrio musulmán." },
+          "wiki": { "en": "Guangzhou massacre", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1229",
+      "title": { "en": "Fire, food and three days", "es": "Fuego, comida y tres días" },
+      "text": { "en": "From Iceland to Arabia and the Niger, a guest is fed before anybody asks his business, and often has a claim for three days. Rulers build the same promise in stone: inns where no one pays.", "es": "De Islandia a Arabia y al Níger, al huésped se le da de comer antes de preguntarle a qué viene, y muchas veces tiene derecho a tres días. Los gobernantes ponen la misma promesa en piedra: posadas donde nadie paga." },
+      "details": { "en": "Three days is a number that comes back in many places. It is long enough to rest an animal and heal a foot, and short enough not to ruin the host. Where there was no state to speak of, the rule was kept by honour: whoever broke bread with you was under your protection, even from your own cousins. Among Pashtuns the duty is called melmastia, and with it goes nanawatai, the shelter owed even to an enemy who comes in and asks. Seljuk sultans in Anatolia lined the roads with caravanserais a day's walk apart. Christian monks kept beds on the Great St Bernard pass from about 1050, and Buddhist, and later Sikh, houses fed travellers farther east. The custom had edges. It covered the person at the door, rarely the one beyond the horizon, who could be raided. Women did the cooking and seldom sat with the guest. And a stranger who came with no host, on many coasts, could be seized and sold.", "es": "Tres días es un número que vuelve en muchos lugares. Alcanza para que descanse un animal y se cure un pie, y no arruina al anfitrión. Donde casi no había Estado, la regla se cumplía por honor: quien compartía el pan contigo quedaba bajo tu protección, incluso contra tus propios primos. Entre los pastunes el deber se llama melmastia, y con él va el nanawatai, el refugio que se debe hasta al enemigo que entra y lo pide. Los sultanes selyúcidas de Anatolia llenaron los caminos de caravasares, a un día de marcha uno de otro. Monjes cristianos tuvieron camas en el paso del Gran San Bernardo desde 1050, más o menos, y casas budistas, y más tarde sijs, alimentaron a viajeros más al este. La costumbre tenía bordes. Cubría a quien estaba en la puerta, pocas veces al que vivía detrás del horizonte, a quien se podía atacar. Las mujeres cocinaban y rara vez se sentaban con el huésped. Y en muchas costas, a un extraño sin anfitrión lo podían capturar y vender." },
+      "camera": { "lon": 14, "lat": 35, "zoom": 1.6 },
+      "control": { "tang": null },
+      "places": [
+        {
+          "id": "sultan-han",
+          "name": { "en": "Sultan Han, a palace for caravans", "es": "Sultan Han, un palacio para caravanas" },
+          "date": "1229",
+          "at": [33.5469, 38.2479],
+          "cat": "place",
+          "type": "site",
+          "place": { "en": "Sultanhanı, near Aksaray, Türkiye", "es": "Sultanhanı, cerca de Aksaray, Turquía" },
+          "country": "TUR",
+          "text": { "en": "Behind a carved marble gate thirteen metres high there was room for camels, people and goods. Travellers could stay up to three days for nothing, paid for by the sultan's foundation.", "es": "Detrás de un portal de mármol tallado de trece metros había lugar para camellos, gente y mercancía. Los viajeros podían quedarse hasta tres días sin pagar, a cuenta de la fundación del sultán." },
+          "details": { "en": "Kayqubad I built it in 1229 on the road from Konya to Persia. The deed of a similar inn, the Karatay Han, survives. It says that every guest is to get bread, meat and a bowl of cooked food each day, that the sick are to be nursed and worn-out shoes mended, and that this is for all: Muslim or unbeliever, man or woman, free or slave. It was good business as well. The state insured merchants against robbery, and taxed them at the towns.", "es": "Lo construyó Kaikubad I en 1229, en el camino de Konya a Persia. Se conserva la escritura de una posada parecida, el Karatay Han. Dice que cada huésped recibirá al día pan, carne y un plato de comida caliente, que se cuidará a los enfermos y se remendarán los zapatos gastados, y que es para todos: musulmán o infiel, hombre o mujer, libre o esclavo. También era buen negocio. El Estado aseguraba a los mercaderes contra los robos y les cobraba impuestos en las ciudades." },
+          "wiki": { "en": "Sultan Han", "es": "" }
+        },
+        {
+          "id": "three-days-of-hospitality",
+          "name": { "en": "Three days in the desert", "es": "Tres días en el desierto" },
+          "date": "0630",
+          "at": [39.6111, 24.4672],
+          "cat": "stranger",
+          "type": "culture",
+          "place": { "en": "Medina and the Hejaz, Saudi Arabia", "es": "Medina y el Hiyaz, Arabia Saudita" },
+          "country": "SAU",
+          "text": { "en": "A saying of the prophet Muhammad gives the guest a day and a night of the best, and three days in all; what comes after is charity. Poets praised such hosts before Islam, and Bedouin keep the rule now.", "es": "Un dicho del profeta Mahoma da al huésped un día y una noche de lo mejor, y tres días en total; lo demás es caridad. Los poetas ya alababan a esos anfitriones antes del islam, y los beduinos siguen hoy la regla." },
+          "details": { "en": "The saying adds that a guest must not stay so long that he becomes a burden. In the tent coffee is roasted and pounded loudly in the mortar, so that the neighbours hear that there is a visitor. He is asked no questions at first, and the host may stand while he eats. Poets sang of Hatim al-Tai, who lived before Islam and killed his own horse to feed travellers; 'more generous than Hatim' is a proverb from Morocco to India. When the guest leaves he is under protection until the food is out of his belly, about three days more.", "es": "El dicho agrega que el huésped no debe quedarse tanto que se vuelva una carga. En la tienda, el café se tuesta y se machaca con ruido en el mortero, para que los vecinos oigan que hay visita. Al principio no se le hacen preguntas, y el dueño de casa puede quedarse de pie mientras él come. Los poetas cantaron a Hatim al-Tai, que vivió antes del islam y mató su propio caballo para dar de comer a unos viajeros; «más generoso que Hatim» es un dicho de Marruecos a la India. Al irse, el huésped sigue protegido hasta que la comida sale de su vientre, unos tres días más." },
+          "wiki": { "en": "Hatim al-Tai", "es": "" }
+        },
+        {
+          "id": "havamal-guest",
+          "name": { "en": "What a guest needs", "es": "Lo que necesita un huésped" },
+          "date": "1270",
+          "at": [-21.95, 64.14],
+          "cat": "stranger",
+          "type": "work",
+          "place": { "en": "Reykjavík, Iceland", "es": "Reikiavik, Islandia" },
+          "country": "ISL",
+          "text": { "en": "The Norse poem Hávamál, put in Odin's mouth, starts with a man at the door in winter. He needs fire, food, dry clothes, water, a towel and good talk. Then he should know when to leave.", "es": "El poema nórdico Hávamál, puesto en boca de Odín, empieza con un hombre en la puerta en invierno. Necesita fuego, comida, ropa seca, agua, una toalla y buena charla. Después debe saber cuándo irse." },
+          "details": { "en": "It survives in one small, smoke-dark manuscript, the Codex Regius, written in Iceland about 1270; the verses are older. Its advice is dry and practical. Look behind every door before you go in. Don't drink too much. A guest who stays too long turns from loved to loathed. The Norse who admired these lines also raided monasteries and sold people. In 1971 a Danish warship brought the manuscript home from Copenhagen, and thousands waited on the quay at Reykjavík as if for a guest of honour.", "es": "Se conserva en un manuscrito pequeño y oscurecido por el humo, el Codex Regius, escrito en Islandia hacia 1270; los versos son más antiguos. Sus consejos son secos y prácticos. Mira detrás de cada puerta antes de entrar. No bebas demasiado. El huésped que se queda mucho pasa de querido a odiado. Los nórdicos que admiraban estos versos también asaltaban monasterios y vendían personas. En 1971 un barco de guerra danés trajo el manuscrito de Copenhague, y miles de personas esperaron en el muelle de Reikiavik como a un huésped de honor." },
+          "quote": { "text": "Elds er þörf þeims inn er kominn ok á kné kalinn; matar ok váða er manni þörf, þeim er hefr um fjall farit.", "lang": "non", "means": { "en": "Fire is needed by the one who has come in with cold knees; food and clothes by the man who has crossed the mountain.", "es": "Fuego necesita quien ha entrado con las rodillas heladas; comida y ropa, quien ha cruzado la montaña." }, "from": { "en": "Hávamál, verse 3", "es": "Hávamál, estrofa 3" }, "free": true },
+          "wiki": { "en": "Hávamál", "es": "Hávamál" }
+        },
+        {
+          "id": "igbo-kola",
+          "name": { "en": "He who brings kola brings life", "es": "Quien trae kola trae vida" },
+          "date": "1650",
+          "at": [7.4951, 6.4483],
+          "cat": "stranger",
+          "type": "culture",
+          "place": { "en": "Igbo country, Nigeria", "es": "País igbo, Nigeria" },
+          "country": "NGA",
+          "text": { "en": "In an Igbo home nothing is discussed until the kola nut has been shown to the guest, prayed over, broken and shared. The host eats first, to show that it is safe.", "es": "En una casa igbo no se habla de nada hasta que la nuez de cola se le mostró al huésped, se rezó sobre ella, se partió y se repartió. El anfitrión come primero, para mostrar que no hace daño." },
+          "details": { "en": "The nut is bitter and passes from hand to hand in an order that everyone knows. The number of its lobes is read as a sign: four is good. People say that kola does not understand English, so the prayer is in Igbo. By custom men break it, not women, and many women now question that. In the years of the Atlantic trade a stranger with no host in a town ran a real risk of being seized. The small bitter nut told everyone present that this one was somebody's guest.", "es": "La nuez es amarga y pasa de mano en mano en un orden que todos conocen. El número de sus gajos se lee como una señal: cuatro es bueno. Se dice que la cola no entiende inglés, así que la oración es en igbo. Por costumbre la parten los hombres, no las mujeres, y muchas mujeres hoy lo cuestionan. En los años de la trata atlántica, un extraño sin anfitrión corría verdadero peligro de que lo capturaran. La pequeña nuez amarga les decía a todos los presentes que este era huésped de alguien." },
+          "wiki": { "en": "Kola nut", "es": "Cola (planta)" }
+        }
+      ]
+    },
+    {
+      "date": "1492",
+      "title": { "en": "Four months to leave", "es": "Cuatro meses para irse" },
+      "text": { "en": "Ferdinand and Isabella tell Spain's Jews to be baptised or be gone by the end of July. England had driven out its own in 1290. The Ottoman sultan lets the exiles in, and Thessaloniki fills with Spanish speakers.", "es": "Fernando e Isabel ordenan a los judíos de España bautizarse o irse antes de agosto. Inglaterra había echado a los suyos en 1290. El sultán otomano recibe a los exiliados, y Salónica se llena de gente que habla español." },
+      "details": { "en": "They were no strangers: Jews had lived in Spain for over a thousand years, longer than Castile had existed. An expulsion makes foreigners out of neighbours. In England Edward I, deep in debt, ordered out about 3,000 Jews in 1290 and took their houses. France's kings expelled theirs and called them back, several times, for the money. In Spain mobs had forced tens of thousands to the font in 1391, and the Inquisition was hunting converts suspected of keeping the old faith in secret; the decree says that Jews led them astray. Houses were swapped for a donkey, vineyards for a piece of cloth, wrote a priest who watched them go. Those who fled to Portugal were baptised by force in 1497. Others reached Morocco, Italy and the Ottoman lands, where Jews and Christians could live by their own laws for a tax and as lesser subjects. Spain repeated it in 1609 with the children of its Muslims, by then baptised.", "es": "No eran extraños: los judíos llevaban en España más de mil años, más que la propia Castilla. Una expulsión vuelve extranjeros a los vecinos. En Inglaterra Eduardo I, lleno de deudas, echó en 1290 a unos 3000 judíos y se quedó con sus casas. Los reyes de Francia expulsaron a los suyos y los volvieron a llamar, varias veces, por el dinero. En España, en 1391, turbas habían llevado por la fuerza a decenas de miles a la pila bautismal, y la Inquisición perseguía a conversos sospechosos de guardar en secreto la fe antigua; el decreto dice que los judíos los descarriaban. Se daba una casa por un asno y una viña por un poco de paño, escribió un cura que los vio partir. A los que huyeron a Portugal los bautizaron por la fuerza en 1497. Otros llegaron a Marruecos, a Italia y a tierras otomanas, donde judíos y cristianos podían vivir con sus leyes a cambio de un impuesto y como súbditos de menor rango. España lo repitió en 1609 con los hijos de sus musulmanes, ya bautizados." },
+      "camera": { "lon": 12, "lat": 42.5, "zoom": 3 },
+      "control": { "expelled": [{ "hist": "Castille", "year": 1492 }, { "hist": "Aragón", "year": 1492 }, { "hist": "Portugal", "year": 1492 }, { "hist": "England", "year": 1492 }, { "hist": "France", "year": 1492 }], "tookin": { "hist": "Ottoman Empire", "year": 1500 } },
+      "places": [
+        {
+          "id": "alhambra-decree",
+          "name": { "en": "The Alhambra Decree", "es": "El Edicto de Granada" },
+          "date": "1492-03-31",
+          "at": [-3.59, 37.1761],
+          "cat": "law",
+          "type": "event",
+          "place": { "en": "Granada, Spain", "es": "Granada, España" },
+          "country": "ESP",
+          "whs": 314,
+          "text": { "en": "Three months after taking Granada, in its red palace, the king and queen signed the order. Jews might take their goods, but no gold, silver, coin, arms or horses.", "es": "Tres meses después de tomar Granada, en su palacio rojo, los reyes firmaron la orden. Los judíos podían llevarse sus bienes, pero no oro, plata, moneda, armas ni caballos." },
+          "details": { "en": "How many left is argued over: older books say 200,000 or more, many historians today between 40,000 and 100,000; others were baptised and stayed. A tale says that Isaac Abravanel, the court's Jewish financier, offered a fortune to have it withdrawn, and that the inquisitor Torquemada threw down a crucifix and spoke of thirty pieces of silver; no document of the time shows it. The decree was formally revoked only in 1968. Laws of 2015 in Spain and Portugal let descendants of the expelled ask for citizenship, and many tens of thousands did.", "es": "Cuántos se fueron se discute: los libros viejos dicen 200 000 o más; muchos historiadores actuales, entre 40 000 y 100 000; otros se bautizaron y se quedaron. Se cuenta que Isaac Abravanel, el financista judío de la corte, ofreció una fortuna para que lo retiraran, y que el inquisidor Torquemada arrojó un crucifijo y habló de las treinta monedas de plata; ningún documento de la época lo muestra. El edicto se derogó formalmente recién en 1968. En 2015, leyes de España y Portugal permitieron a los descendientes pedir la ciudadanía, y lo hicieron muchas decenas de miles." },
+          "wiki": { "en": "Alhambra Decree", "es": "Edicto de Granada" }
+        },
+        {
+          "id": "thessaloniki-sephardim",
+          "name": { "en": "Thessaloniki, mother of Israel", "es": "Salónica, madre de Israel" },
+          "date": "1492",
+          "at": [22.9444, 40.6401],
+          "cat": "place",
+          "type": "place",
+          "place": { "en": "Thessaloniki, Greece", "es": "Salónica, Grecia" },
+          "country": "GRC",
+          "text": { "en": "By 1519 over half the city's people were Jews, most of them exiles from Spain. For four centuries its port rested on Saturdays and its porters swore in fifteenth-century Spanish.", "es": "En 1519 más de la mitad de la ciudad era judía, casi toda exiliada de España. Durante cuatro siglos el puerto descansó los sábados y sus cargadores maldijeron en español del siglo XV." },
+          "details": { "en": "Sultan Bayezid II is said to have laughed at Ferdinand, who made his own country poor and the sultan's rich. The line comes from a Jewish chronicle written decades later. The newcomers wove cloth for the Janissaries and set up printing presses. They had synagogues named Castile, Aragon, Lisbon, Majorca. In 1943 the German occupiers sent about 46,000 of the city's Jews to Auschwitz, and fewer than one in twenty lived. Ladino, their Spanish, is spoken now by small and mostly elderly groups, above all in Israel and Türkiye.", "es": "Se dice que el sultán Bayaceto II se rio de Fernando, que empobrecía su país y enriquecía el del sultán. La frase viene de una crónica judía escrita décadas después. Los recién llegados tejieron paño para los jenízaros y montaron imprentas. Tenían sinagogas llamadas Castilla, Aragón, Lisboa, Mallorca. En 1943 los ocupantes alemanes enviaron a Auschwitz a unos 46 000 judíos de la ciudad, y sobrevivió menos de uno de cada veinte. El ladino, su español, lo hablan hoy grupos pequeños y casi siempre de gente mayor, sobre todo en Israel y Turquía." },
+          "wiki": { "en": "History of the Jews in Thessaloniki", "es": "Historia de los judíos de Salónica" }
+        },
+        {
+          "id": "moriscos-expelled",
+          "name": { "en": "The Moriscos are shipped away", "es": "Se llevan a los moriscos" },
+          "date": "1609-10-02",
+          "at": [0.112, 38.844],
+          "cat": "event",
+          "type": "event",
+          "place": { "en": "Dénia, Valencia, Spain", "es": "Denia, Valencia, España" },
+          "country": "ESP",
+          "text": { "en": "Baptised by force a century before, the descendants of Spain's Muslims were given three days to reach the ports. Some 300,000 people were expelled by 1614. Spain had been their only country.", "es": "Bautizados por la fuerza un siglo antes, los descendientes de los musulmanes de España tuvieron tres días para llegar a los puertos. Hacia 1614 habían expulsado a unas 300 000 personas. No conocían otro país." },
+          "details": { "en": "They farmed the irrigated valleys of Valencia and Aragon, and landlords lost whole villages of tenants. Many small children were taken from their parents to be raised as Christians. In North Africa some were robbed on landing and called Christians, for they spoke Spanish or Valencian. In Rabat and Salé they founded a corsair republic, and towns such as Testour in Tunisia keep their tiles, their recipes and their surnames. In Don Quixote, Cervantes has a Morisco, Ricote, say: wherever we are, we weep for Spain.", "es": "Cultivaban las huertas de Valencia y Aragón, y los señores perdieron aldeas enteras de labradores. A muchos niños pequeños los separaron de sus padres para criarlos como cristianos. En el norte de África a algunos los robaron al desembarcar y los llamaron cristianos, porque hablaban español o valenciano. En Rabat y Salé fundaron una república de corsarios, y pueblos como Testour, en Túnez, guardan sus tejas, sus recetas y sus apellidos. En el Quijote, Cervantes hace decir al morisco Ricote: doquiera que estamos lloramos por España." },
+          "wiki": { "en": "Expulsion of the Moriscos", "es": "Expulsión de los moriscos" }
+        }
+      ]
+    },
+    {
+      "date": "1516",
+      "title": { "en": "Walls for foreigners", "es": "Muros para extranjeros" },
+      "text": { "en": "Venice needs foreigners and fears them: German merchants must sleep in one house by the Rialto, and Jews behind gates that are locked at night. Later Japan keeps the Dutch on an island built for the purpose.", "es": "Venecia necesita a los extranjeros y les teme: los alemanes deben dormir en una casa junto al Rialto, y los judíos tras puertas que se cierran de noche. Más tarde Japón tiene a los holandeses en una isla hecha para eso." },
+      "details": { "en": "Between open door and expulsion lay a third way: let them in, and lock them up at night. Rulers liked it, for foreigners in one place can be taxed, protected and watched. Sometimes the foreigners liked it too. The German Hansa ran its own walled wharf in London, and in Bergen its clerks lived in long wooden houses where fires and wives were forbidden. In Venice, Germans, Turks, Albanians and Greeks each had a house, a church or a street. The Jews had no choice, and paid the guards. The word ghetto, probably from the foundry that had stood there, was later used for walled quarters all over Italy, and in the 20th century for the places where Nazis starved Jews before murdering them, and for poor districts of American cities. In East Asia, China confined European traders to a strip of riverbank at Canton from 1757, and allowed no foreign women there at all.", "es": "Entre la puerta abierta y la expulsión había un tercer camino: dejarlos entrar y encerrarlos de noche. A los gobernantes les gustaba, porque a los extranjeros juntos se les cobra, se los protege y se los vigila. A veces también les gustaba a los extranjeros. La Hansa alemana manejaba en Londres su propio muelle amurallado, y en Bergen sus empleados vivían en largas casas de madera donde estaban prohibidos el fuego y las esposas. En Venecia, alemanes, turcos, albaneses y griegos tenían cada uno una casa, una iglesia o una calle. Los judíos no podían elegir, y pagaban a los guardias. La palabra gueto, quizá por la fundición que hubo allí, se usó después para barrios amurallados de toda Italia y, en el siglo XX, para los lugares donde los nazis hambreaban a los judíos antes de asesinarlos, y para barrios pobres de ciudades de Estados Unidos. En Asia oriental, China limitó a los mercaderes europeos a una franja de la orilla en Cantón desde 1757, y allí no admitía a ninguna extranjera." },
+      "camera": { "lon": 76, "lat": 42, "zoom": 1.25 },
+      "control": { "expelled": null, "tookin": null },
+      "places": [
+        {
+          "id": "venice-ghetto",
+          "name": { "en": "The Ghetto of Venice", "es": "El gueto de Venecia" },
+          "date": "1516-03-29",
+          "until": "1797",
+          "at": [12.3266, 45.4453],
+          "cat": "place",
+          "type": "place",
+          "place": { "en": "Cannaregio, Venice, Italy", "es": "Cannaregio, Venecia, Italia" },
+          "country": "ITA",
+          "whs": 394,
+          "text": { "en": "About 700 Jews were moved to an island with two gates and boats patrolling around it. As more came the houses grew upwards, to seven and eight low floors, among the tallest in the city.", "es": "Unos 700 judíos fueron llevados a una isla con dos puertas y barcas que la rondaban. Como llegaban más, las casas crecieron hacia arriba, hasta siete y ocho pisos bajos, de las más altas de la ciudad." },
+          "details": { "en": "By day they went out, with a yellow or red hat, to lend money at rates the city fixed, trade in used clothes or practise medicine; doctors might leave at night for a patient. Germans, Italians, Levantines and Spaniards each built a synagogue, hidden behind plain windows. Venice printed much of the Hebrew world's books. The poet Sara Copia Sulam kept a salon there in the 1620s that Christians attended. Napoleon's soldiers and the Venetians burned the gates in 1797. In 1943 and 1944 some 240 Jews of Venice were deported; the square remembers them.", "es": "De día salían, con un sombrero amarillo o rojo, a prestar dinero a la tasa que fijaba la ciudad, a vender ropa usada o a ejercer la medicina; los médicos podían salir de noche por un paciente. Alemanes, italianos, levantinos y españoles levantaron cada uno su sinagoga, escondida tras ventanas sencillas. Venecia imprimió buena parte de los libros hebreos del mundo. La poeta Sara Copia Sulam tuvo allí, en la década de 1620, un salón al que iban cristianos. Los soldados de Napoleón y los venecianos quemaron las puertas en 1797. En 1943 y 1944 deportaron a unos 240 judíos de Venecia; la plaza los recuerda." },
+          "wiki": { "en": "Venetian Ghetto", "es": "Gueto de Venecia" }
+        },
+        {
+          "id": "fondaco-dei-tedeschi",
+          "name": { "en": "The Germans' house at the Rialto", "es": "La casa de los alemanes en el Rialto" },
+          "date": "1228",
+          "at": [12.3364, 45.4386],
+          "cat": "place",
+          "type": "structure",
+          "place": { "en": "Venice, Italy", "es": "Venecia, Italia" },
+          "country": "ITA",
+          "whs": 394,
+          "text": { "en": "German merchants had to live, store and sell in this one building, under the eye of the city's brokers. Rebuilt after a fire in 1505, it was painted outside by Giorgione and the young Titian.", "es": "Los mercaderes alemanes debían vivir, almacenar y vender en este único edificio, bajo la mirada de los corredores de la ciudad. Rehecho tras un incendio de 1505, lo pintaron por fuera Giorgione y el joven Tiziano." },
+          "details": { "en": "The word fondaco comes from Arabic funduq, an inn for merchants, which comes from Greek pandocheion, a house that takes in everybody. Venetians had met the custom as foreigners themselves, locked into their own funduq in Alexandria each night and at the hour of Friday prayers. The rule was hard but it paid: silver and copper came over the Alps, and pepper went back. Dürer, who stayed nearby in 1506, wrote home that in Venice he was a gentleman, and at home a sponger. It was later a customs house, then the main post office, then a luxury store.", "es": "La palabra fondaco viene del árabe funduq, posada de mercaderes, y esta del griego pandocheion, casa que recibe a todos. Los venecianos habían conocido la costumbre como extranjeros: en Alejandría los encerraban cada noche en su propio funduq, y también a la hora del rezo del viernes. La regla era dura, pero convenía: por los Alpes llegaban plata y cobre, y de vuelta iba la pimienta. Durero, que se alojó cerca en 1506, escribió que en Venecia era un señor, y en su tierra un parásito. Después fue aduana, correo central y tienda de lujo." },
+          "wiki": { "en": "Fondaco dei Tedeschi", "es": "Fondaco dei Tedeschi" }
+        },
+        {
+          "id": "dejima",
+          "name": { "en": "Dejima, an island for the Dutch", "es": "Dejima, una isla para los holandeses" },
+          "date": "1641",
+          "until": "1859",
+          "at": [129.873, 32.7435],
+          "cat": "place",
+          "type": "site",
+          "place": { "en": "Nagasaki, Japan", "es": "Nagasaki, Japón" },
+          "country": "JPN",
+          "text": { "en": "For over 200 years a dozen or so Dutchmen lived on a fan-shaped island, joined to the town by one guarded bridge. In all that time they were almost the only Europeans allowed in Japan.", "es": "Durante más de 200 años una docena de holandeses vivió en una isla con forma de abanico, unida a la ciudad por un puente con guardias. En todo ese tiempo fueron casi los únicos europeos admitidos en Japón." },
+          "details": { "en": "It was built in 1636 for the Portuguese, who were then thrown out for their missionaries. The Dutch, who had come only to trade, were moved in. Once a year their chief went to Edo to bow to the shogun, and was sometimes asked for a song and a dance. Wives were not allowed: when Titia Bergsma came with her husband and baby in 1817 she was sent home, but artists had already drawn her. Interpreters copied Dutch books on anatomy and astronomy, and a whole field was called 'Dutch learning'. Several thousand Chinese lived in Nagasaki too, from 1689 inside a walled quarter.", "es": "Se construyó en 1636 para los portugueses, a quienes luego echaron por sus misioneros. Entonces pasaron allí a los holandeses, que solo querían comerciar. Una vez al año su jefe iba a Edo a inclinarse ante el sogún, que a veces le pedía cantar y bailar. No se admitían esposas: cuando Titia Bergsma llegó con su marido y su bebé en 1817 la mandaron a casa, pero los artistas ya la habían dibujado. Los intérpretes copiaban libros holandeses de anatomía y astronomía, y toda una rama del saber se llamó «estudios holandeses». En Nagasaki también vivían miles de chinos, desde 1689 dentro de un barrio amurallado." },
+          "wiki": { "en": "Dejima", "es": "Dejima" }
+        }
+      ]
+    },
+    {
+      "date": "1621",
+      "title": { "en": "When the guests keep coming", "es": "Cuando siguen llegando huéspedes" },
+      "text": { "en": "In 1621 the Wampanoag leader Ousamequin makes peace with hungry newcomers from England. Peoples of the Americas and the Pacific had exact ways to receive a stranger, and to ask what he wanted.", "es": "En 1621 el jefe wampanoag Ousamequin hace las paces con unos recién llegados hambrientos de Inglaterra. Los pueblos de América y del Pacífico tenían formas precisas de recibir a un extraño y de preguntarle qué quería." },
+      "details": { "en": "A visitor to another people's land did not simply walk in. He stopped at the edge, lit a fire, waited, and was brought in with words and gifts. Among Aboriginal Australians a messenger carried a carved stick; among Māori a warrior laid down a token to see how it was picked up. European ships broke these rules mostly without knowing that there were any. Some were met with food, some with spears, often by people who had good reasons for either. Then more came, with their cattle, their diseases and their deeds, and stayed. In their law the land of non-Christians, or land that was not fenced and ploughed, was there to be taken; Pope Alexander VI had divided the new lands between Spain and Portugal in 1493. The host became the stranger. In 2023 the Vatican formally rejected the 'doctrine of discovery'. Many public events in Australia, Canada and New Zealand now open by naming the people whose land it is, which some find right and others empty.", "es": "Quien visitaba la tierra de otro pueblo no entraba así nomás. Se detenía en el borde, encendía un fuego, esperaba, y lo hacían pasar con palabras y regalos. Entre los aborígenes australianos el mensajero llevaba un palo tallado; entre los maoríes un guerrero dejaba una prenda en el suelo para ver cómo la recogían. Los barcos europeos rompieron esas reglas casi siempre sin saber que existían. A unos los recibieron con comida, a otros con lanzas, muchas veces gente con buenos motivos para lo uno o lo otro. Después llegaron más, con su ganado, sus enfermedades y sus escrituras, y se quedaron. En su ley, la tierra de los no cristianos, o la que no estaba cercada y arada, se podía tomar; el papa Alejandro VI había repartido las tierras nuevas entre España y Portugal en 1493. El anfitrión pasó a ser el extraño. En 2023 el Vaticano rechazó formalmente la «doctrina del descubrimiento». Muchos actos públicos en Australia, Canadá y Nueva Zelanda empiezan hoy nombrando al pueblo dueño de la tierra, lo que a unos les parece justo y a otros vacío." },
+      "camera": { "lon": -143, "lat": 6, "zoom": 1 },
+      "places": [
+        {
+          "id": "ousamequin-peace",
+          "name": { "en": "Ousamequin's peace", "es": "La paz de Ousamequin" },
+          "date": "1621-04-01",
+          "at": [-70.6673, 41.9584],
+          "cat": "event",
+          "type": "event",
+          "place": { "en": "Plymouth, Massachusetts, USA", "es": "Plymouth, Massachusetts, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Half the Mayflower's people had died that winter. The Wampanoag, thinned by a disease that came with earlier ships, agreed to live beside them and to defend each other. It held for 54 years.", "es": "Ese invierno había muerto la mitad de la gente del Mayflower. Los wampanoag, diezmados por una enfermedad que trajeron barcos anteriores, acordaron vivir a su lado y defenderse unos a otros. Duró 54 años." },
+          "details": { "en": "The go-between, Tisquantum, spoke English because an English captain had kidnapped him in 1614 to sell him in Spain. He came back in 1619 to find his whole village dead. In the autumn the two peoples shared a three-day feast. By 1675 the English were many and wanted the land. Ousamequin's son Metacom went to war; he was killed, and his head stood on a pole in Plymouth for years. Since 1970 some Wampanoag and other Native people have met above the harbour on Thanksgiving to keep a day of mourning. Thousands of Wampanoag live in the region now.", "es": "El intermediario, Tisquantum, hablaba inglés porque un capitán inglés lo había secuestrado en 1614 para venderlo en España. Volvió en 1619 y encontró muerta a toda su aldea. En otoño los dos pueblos compartieron un banquete de tres días. En 1675 los ingleses eran muchos y querían la tierra. Metacom, hijo de Ousamequin, fue a la guerra; lo mataron, y su cabeza estuvo años en un palo en Plymouth. Desde 1970 algunos wampanoag y otros indígenas se reúnen sobre el puerto el día de Acción de Gracias para guardar un día de duelo. Miles de wampanoag viven hoy en la región." },
+          "wiki": { "en": "Massasoit", "es": "Massasoit" }
+        },
+        {
+          "id": "woods-edge-wampum",
+          "name": { "en": "Words at the wood's edge", "es": "Palabras al borde del bosque" },
+          "date": "1650",
+          "at": [-76.15, 42.95],
+          "cat": "stranger",
+          "type": "culture",
+          "place": { "en": "Onondaga, New York, USA", "es": "Onondaga, Nueva York, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Visitors to a Haudenosaunee town lit a fire at the edge of the clearing and waited. Hosts came out, wiped the tears from their eyes and cleared their ears and throats, with wampum and with words.", "es": "Quienes visitaban una aldea haudenosaunee encendían un fuego al borde del claro y esperaban. Los anfitriones salían, les secaban las lágrimas y les despejaban los oídos y la garganta, con wampum y con palabras." },
+          "details": { "en": "The idea is that a traveller arrives with dust in his eyes and grief in his chest, and can't talk sense until he is eased. Dutch, French and English governors had to learn the ceremony if they wanted a treaty. The Haudenosaunee, whom others called Iroquois, could be fierce in war, and they also turned captives into relatives: in 1657 a Jesuit counted people of eleven nations in the Seneca country. Their belts record promises. One with two purple rows, for a ship and a canoe going side by side, is held up to governments today.", "es": "La idea es que un viajero llega con polvo en los ojos y pena en el pecho, y no puede hablar con sentido hasta que lo alivian. Los gobernadores holandeses, franceses e ingleses tuvieron que aprender la ceremonia si querían un tratado. Los haudenosaunee, a quienes otros llamaron iroqueses, podían ser feroces en la guerra, y también convertían a cautivos en parientes: en 1657 un jesuita contó gente de once naciones entre los seneca. Sus cinturones guardan promesas. Uno, con dos hileras moradas, por un barco y una canoa que van lado a lado, se muestra hoy a los gobiernos." },
+          "wiki": { "en": "Wampum", "es": "Wampum" }
+        },
+        {
+          "id": "golden-bay-1642",
+          "name": { "en": "A challenge answered wrong", "es": "Un desafío mal respondido" },
+          "date": "1642-12-19",
+          "at": [172.82, -40.79],
+          "cat": "event",
+          "type": "event",
+          "place": { "en": "Golden Bay / Mohua, New Zealand", "es": "Golden Bay / Mohua, Nueva Zelanda" },
+          "country": "NZL",
+          "text": { "en": "Māori of Ngāti Tūmatakōkiri came out in canoes and blew trumpets at Abel Tasman's two ships: a challenge. The Dutch played trumpets back, for fun. Next day four of the sailors were dead.", "es": "Maoríes de Ngāti Tūmatakōkiri salieron en canoas y tocaron trompetas ante los dos barcos de Abel Tasman: un desafío. Los holandeses tocaron las suyas, por diversión. Al día siguiente había cuatro marineros muertos." },
+          "details": { "en": "Tasman fired his guns, named the place Murderers' Bay and sailed away without landing. Gardens stood behind the beach, and canoes may have been guarding the harvest. No European is known to have come again for 127 years. In a pōwhiri, the welcome at a marae, the parts are clear: a warrior's challenge and a leaf or carved dart to be picked up, a woman's call, speeches, the pressing of noses, and food, after which the visitors are strangers no longer. Today presidents and tourists go through it, and schoolchildren learn it.", "es": "Tasman disparó sus cañones, llamó al lugar bahía de los Asesinos y se fue sin desembarcar. Detrás de la playa había huertas, y quizá las canoas cuidaban la cosecha. No se sabe de otro europeo que llegara en 127 años. En un pōwhiri, la bienvenida en un marae, los papeles son claros: el desafío de un guerrero y una hoja o un dardo tallado que hay que recoger, el llamado de una mujer, discursos, las narices que se juntan y la comida, tras la cual los visitantes ya no son extraños. Hoy pasan por ella presidentes y turistas, y los niños la aprenden en la escuela." },
+          "wiki": { "en": "Pōwhiri", "es": "" }
+        },
+        {
+          "id": "tanderrum",
+          "name": { "en": "Tanderrum, the freedom of the bush", "es": "Tanderrum, la libertad del monte" },
+          "date": "1835-06",
+          "at": [144.9631, -37.8136],
+          "cat": "stranger",
+          "type": "culture",
+          "place": { "en": "Melbourne, Australia", "es": "Melbourne, Australia" },
+          "country": "AUS",
+          "text": { "en": "Kulin peoples admitted visitors with leaves, water and food from their land, and the visitors promised to obey its laws. In 1835 a settler called something of the kind a sale of 600,000 acres.", "es": "Los pueblos kulin admitían a los visitantes con hojas, agua y comida de su tierra, y ellos prometían obedecer sus leyes. En 1835 un colono llamó venta de 240 000 hectáreas a algo parecido." },
+          "details": { "en": "John Batman wrote that eight elders had signed his deed in exchange for blankets, knives and flour, and a yearly rent. Many historians think that they took it for a tanderrum: leave to stay, not a transfer. The governor in Sydney declared the paper void, since in British law the land already belonged to the Crown. Within a few years sheep covered the plains, and disease and killings had cut the Kulin to a few hundred. Since 2013 Wurundjeri, Boonwurrung and other Kulin groups have danced a tanderrum in the middle of Melbourne.", "es": "John Batman escribió que ocho ancianos firmaron su escritura a cambio de mantas, cuchillos y harina, y de una renta anual. Muchos historiadores creen que la tomaron por un tanderrum: permiso para quedarse, no traspaso. El gobernador, en Sídney, declaró nulo el papel, porque según la ley británica la tierra ya era de la Corona. En pocos años las ovejas cubrieron las llanuras, y las enfermedades y las matanzas redujeron a los kulin a unos cientos. Desde 2013 los wurundjeri, los boonwurrung y otros grupos kulin bailan un tanderrum en el centro de Melbourne." },
+          "wiki": { "en": "Batman's Treaty", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1882",
+      "title": { "en": "Laws against a people", "es": "Leyes contra un pueblo" },
+      "text": { "en": "In 1882 the United States shuts its door to Chinese workers. Australia in 1901 gives unwanted arrivals a dictation in any European language. For Europeans the gate at Ellis Island is open, for now.", "es": "En 1882 Estados Unidos cierra la puerta a los trabajadores chinos. Australia, en 1901, hace a los indeseados un dictado en cualquier lengua europea. Para los europeos la entrada de Ellis Island está abierta, por ahora." },
+      "details": { "en": "In the 1800s steamships carried tens of millions of people across the oceans, and for much of that time hardly a paper was asked of them. Asylum had friends: Britain let in revolutionaries and kings on the run alike. Then states began to sort. Chinese miners and railway builders had been cheap and welcome while there was gold and track; when work ran short they were beaten, burned out and voted against. The Exclusion Act of 1882 was the first US law to keep out workers of one named nationality. Canada set a tax on each Chinese head in 1885 and closed the door in 1923. New Zealand had its own tax, which it apologised for in 2002. Trade unions and employers, socialists and bishops stood on both sides. At Ellis Island, from 1892, about two in a hundred were turned back, most for illness or for seeming too poor. In 1924 quotas shut that gate too on most southern and eastern Europeans, and barred nearly all Asians.", "es": "En el siglo XIX los vapores llevaron a decenas de millones de personas a través de los océanos, y durante gran parte de ese tiempo casi no se les pedían papeles. El asilo tenía amigos: Gran Bretaña recibía por igual a revolucionarios y a reyes en fuga. Después los Estados empezaron a separar. Los mineros y ferroviarios chinos habían sido baratos y bienvenidos mientras hubo oro y vías; cuando faltó trabajo los golpearon, les quemaron las casas y votaron contra ellos. La Ley de Exclusión de 1882 fue la primera de Estados Unidos en cerrar el paso a trabajadores de una nacionalidad. Canadá puso un impuesto por cada chino en 1885 y cerró la puerta en 1923. Nueva Zelanda tuvo su propio impuesto, por el que pidió perdón en 2002. Hubo sindicatos, patrones y obispos en los dos bandos. En Ellis Island, desde 1892, se rechazaba a unos dos de cada cien, por enfermos o por pobres. En 1924 los cupos cerraron también esa puerta a la mayoría de los europeos del sur y del este, y casi todos los asiáticos quedaron fuera." },
+      "camera": { "lon": -150, "lat": 14, "zoom": 1 },
+      "control": { "barred": ["USA", "CAN", "AUS", "NZL"] },
+      "places": [
+        {
+          "id": "angel-island-poems",
+          "name": { "en": "Poems on the barrack walls", "es": "Poemas en las paredes del barracón" },
+          "date": "1910-01-21",
+          "until": "1940",
+          "at": [-122.4262, 37.8707],
+          "cat": "place",
+          "type": "site",
+          "place": { "en": "Angel Island, San Francisco Bay, USA", "es": "Angel Island, bahía de San Francisco, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Chinese arrivals were held here for weeks, months, once almost two years, and questioned on tiny details of their home villages. Over 200 poems are carved in the wood in classical Chinese.", "es": "A los chinos que llegaban los retenían aquí semanas, meses, una vez casi dos años, y los interrogaban sobre detalles mínimos de su aldea. En la madera quedan más de 200 poemas tallados en chino clásico." },
+          "details": { "en": "How many steps lead to your front door? Who lives in the third house of the second row? A wrong answer meant the ship home. Merchants, students and children of citizens could still enter, and after the 1906 earthquake burned the city's records many young men bought the papers of someone else's son. 'Paper sons' lived under false names for life. The poems speak of shame, boredom and revenge. A park ranger noticed them in 1970, when the building was about to be pulled down. The Exclusion Act was repealed in 1943, when China was an ally in the war.", "es": "¿Cuántos escalones hay hasta tu puerta? ¿Quién vive en la tercera casa de la segunda fila? Una respuesta equivocada significaba el barco de vuelta. Los comerciantes, los estudiantes y los hijos de ciudadanos podían entrar, y cuando el terremoto de 1906 quemó los registros de la ciudad, muchos jóvenes compraron los papeles del hijo de otro. Los «hijos de papel» vivieron toda la vida con nombre falso. Los poemas hablan de vergüenza, tedio y venganza. Un guardaparque los notó en 1970, cuando iban a demoler el edificio. La Ley de Exclusión se derogó en 1943, cuando China era aliada en la guerra." },
+          "wiki": { "en": "Angel Island Immigration Station", "es": "" }
+        },
+        {
+          "id": "wong-kim-ark",
+          "name": { "en": "Wong Kim Ark, born here", "es": "Wong Kim Ark, nacido aquí" },
+          "date": "1898-03-28",
+          "at": [-122.406, 37.795],
+          "cat": "law",
+          "type": "person",
+          "place": { "en": "San Francisco, California, USA", "es": "San Francisco, California, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "A cook born in San Francisco to Chinese parents was refused entry when he came back from a visit to China. The Supreme Court ruled in 1898 that whoever is born in the country is a citizen.", "es": "A un cocinero nacido en San Francisco, de padres chinos, no lo dejaron entrar al volver de una visita a China. La Corte Suprema falló en 1898 que quien nace en el país es ciudadano." },
+          "details": { "en": "Most countries of the Americas give citizenship to nearly every child born on their soil. In Europe, Asia and Africa it passes mainly through the parents. In January 2025 President Trump ordered that children of people in the country unlawfully or for a short time should not count. His lawyers said the 1868 amendment was meant for freed slaves and people with a settled home. The Supreme Court struck the order down on 30 June 2026, with three of the nine justices dissenting. Wong went on living under the old suspicion: his sons too were questioned at Angel Island.", "es": "La mayoría de los países de América da la ciudadanía a casi todo niño nacido en su suelo. En Europa, Asia y África pasa sobre todo por los padres. En enero de 2025 el presidente Trump ordenó que no contaran los hijos de quienes están en el país sin papeles o por poco tiempo. Sus abogados decían que la enmienda de 1868 era para los esclavos liberados y la gente con domicilio fijo. La Corte Suprema anuló la orden el 30 de junio de 2026, con tres de los nueve jueces en contra. Wong siguió viviendo bajo la vieja sospecha: a sus hijos también los interrogaron en Angel Island." },
+          "wiki": { "en": "United States v. Wong Kim Ark", "es": "" }
+        },
+        {
+          "id": "dictation-test",
+          "name": { "en": "Fifty words in Gaelic", "es": "Cincuenta palabras en gaélico" },
+          "date": "1901-12-23",
+          "until": "1958",
+          "at": [144.9739, -37.811],
+          "cat": "law",
+          "type": "event",
+          "place": { "en": "Melbourne, then seat of Australia's parliament", "es": "Melbourne, entonces sede del parlamento de Australia" },
+          "country": "AUS",
+          "text": { "en": "The new Australian parliament did not write 'whites only' into the law. It let officers dictate 50 words in any European language they liked. After 1909 nobody passed.", "es": "El nuevo parlamento australiano no escribió «solo blancos» en la ley. Dejó que los funcionarios dictaran 50 palabras en la lengua europea que quisieran. Después de 1909 nadie aprobó." },
+          "details": { "en": "Britain, which ruled Indians and was allied with Japan, had asked for something less blunt than race. Another act sent home thousands of Pacific Islanders who had cut Queensland's sugar cane, some after decades. In 1934 a Czech anti-fascist, Egon Kisch, who spoke many languages, was tested in Scottish Gaelic; the High Court threw the result out. The test ended in 1958 and the last of the White Australia policy in 1973. In the census of 2021 just over half of Australians had been born abroad or had a parent who was.", "es": "Gran Bretaña, que gobernaba a los indios y era aliada de Japón, había pedido algo menos crudo que la raza. Otra ley devolvió a sus islas a miles de isleños del Pacífico que habían cortado la caña de Queensland, algunos durante décadas. En 1934 a un antifascista checo, Egon Kisch, que hablaba muchas lenguas, le tomaron el dictado en gaélico escocés; el Tribunal Supremo anuló el resultado. La prueba terminó en 1958 y lo último de la política de la Australia Blanca, en 1973. En el censo de 2021 algo más de la mitad de los australianos había nacido fuera o tenía un padre o una madre nacidos fuera." },
+          "wiki": { "en": "Immigration Restriction Act 1901", "es": "" }
+        },
+        {
+          "id": "komagata-maru",
+          "name": { "en": "The Komagata Maru", "es": "El Komagata Maru" },
+          "date": "1914-05-23",
+          "at": [-123.1, 49.292],
+          "cat": "protest",
+          "type": "ship",
+          "place": { "en": "Burrard Inlet, Vancouver, Canada", "es": "Ensenada de Burrard, Vancouver, Canadá" },
+          "country": "CAN",
+          "text": { "en": "376 passengers from Punjab, most of them Sikhs and all British subjects, sat in the harbour for two months. Canada let in some twenty who had lived there before and sent the rest away.", "es": "376 pasajeros de Punyab, casi todos sijs y todos súbditos británicos, pasaron dos meses en el puerto. Canadá dejó entrar a unos veinte que ya habían vivido allí y mandó de vuelta a los demás." },
+          "details": { "en": "A Canadian rule admitted only those who came by one unbroken journey, and no ship sailed from India without a stop. Gurdit Singh, a businessman, hired this one to test it. Sikhs on shore raised money, food and lawyers, and passengers drove off a police tug with coal and firebricks. At last a warship pointed its guns. When the ship reached Bengal in September, police fired on the passengers and about twenty died. Canada's prime minister apologised in parliament in 2016. In the years since, Sikhs have sat in Canada's cabinet and led one of its parties.", "es": "Una norma canadiense solo admitía a quien llegara en un viaje sin escalas, y ningún barco salía de la India sin parar. Gurdit Singh, un empresario, alquiló este para ponerla a prueba. Los sijs de la ciudad juntaron dinero, comida y abogados, y los pasajeros rechazaron a un remolcador de la policía con carbón y ladrillos. Al final un barco de guerra les apuntó con sus cañones. Cuando llegaron a Bengala, en septiembre, la policía disparó contra los pasajeros y murieron unos veinte. El primer ministro de Canadá pidió perdón en el parlamento en 2016. Desde entonces ha habido sijs en el gabinete y al frente de un partido." },
+          "wiki": { "en": "Komagata Maru incident", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1922",
+      "title": { "en": "A passport for the stateless", "es": "Un pasaporte para los apátridas" },
+      "text": { "en": "The First World War leaves borders guarded and millions of people without a country. Fridtjof Nansen, a polar explorer, gets governments to accept a paper for those whom no state calls its own.", "es": "La Primera Guerra Mundial deja fronteras vigiladas y a millones de personas sin país. Fridtjof Nansen, explorador polar, logra que los gobiernos acepten un papel para quienes ningún Estado reconoce." },
+      "details": { "en": "Before 1914 you could cross most of Europe without a passport. The war brought them in against spies and deserters, 'for the duration', and they stayed; a League of Nations conference in Paris in 1920 settled on the little book of 32 pages with a photograph. That was an annoyance for tourists and a wall for others. Russia's new government took citizenship away from about a million people who had fled it. Armenians who had survived the genocide had no state to go back to. Peace treaties moved borders over people's heads and then, in 1923, people over borders. A woman could lose her nationality at the altar. And papers could make you a stranger where you were born: in South Africa, French Algeria, German South West Africa and Soviet cities, people needed leave to live or walk in their own country. States now held a new power, to say who belongs, and a person whom no state claims finds out that rights are hard to use without one.", "es": "Antes de 1914 se podía cruzar casi toda Europa sin pasaporte. La guerra los trajo contra espías y desertores, «mientras dure», y se quedaron; una conferencia de la Sociedad de Naciones en París, en 1920, fijó la libretita de 32 páginas con foto. Eso era una molestia para los turistas y un muro para otros. El nuevo gobierno de Rusia quitó la ciudadanía a cerca de un millón de personas que habían huido. Los armenios que sobrevivieron al genocidio no tenían un Estado al que volver. Los tratados de paz movieron fronteras por encima de la gente y luego, en 1923, gente por encima de las fronteras. Una mujer podía perder su nacionalidad en el altar. Y los papeles podían hacerte extraño donde naciste: en Sudáfrica, la Argelia francesa, el África alemana del Sudoeste y las ciudades soviéticas hacía falta permiso para vivir o caminar en el propio país. Los Estados tenían ahora un nuevo poder, decir quién pertenece, y quien no es de ninguno descubre que sin uno cuesta usar los derechos." },
+      "camera": { "lon": 15, "lat": 9, "zoom": 1.35 },
+      "control": { "barred": null },
+      "places": [
+        {
+          "id": "nansen-passport",
+          "name": { "en": "The Nansen passport", "es": "El pasaporte Nansen" },
+          "date": "1922-07-05",
+          "until": "1938",
+          "at": [6.149, 46.2147],
+          "cat": "law",
+          "type": "invention",
+          "place": { "en": "League of Nations, Geneva, Switzerland", "es": "Sociedad de Naciones, Ginebra, Suiza" },
+          "country": "CHE",
+          "text": { "en": "A sheet with a photo and a stamp, valid for a year, let its holder travel and look for work. Some 450,000 were issued, first to Russians, then to Armenians, Assyrians and others.", "es": "Una hoja con foto y estampilla, válida por un año, permitía a su dueño viajar y buscar trabajo. Se entregaron unas 450 000, primero a rusos, después a armenios, asirios y otros." },
+          "details": { "en": "Marc Chagall, Igor Stravinsky, Anna Pavlova and Robert Capa used one at some time; most holders were labourers, taxi drivers and seamstresses. It did not oblige any country to let you in, only, as a rule, to recognise the paper; over fifty did. Vladimir Nabokov, who had one, called it a sickly green and remembered the contempt of the clerks. Nansen won the Nobel Peace Prize in 1922. His office won it again in 1938, eight years after his death. The fee stamp carried his face.", "es": "Marc Chagall, Ígor Stravinski, Anna Pávlova y Robert Capa lo usaron en algún momento; la mayoría de sus dueños eran peones, taxistas y costureras. No obligaba a ningún país a dejarte entrar, solo, por lo general, a reconocer el papel; lo hicieron más de cincuenta. Vladimir Nabokov, que tuvo uno, lo recordaba de un verde enfermizo, junto con el desprecio de los empleados. Nansen ganó el Nobel de la Paz en 1922. Su oficina lo ganó otra vez en 1938, ocho años después de su muerte. La estampilla llevaba su cara." },
+          "wiki": { "en": "Nansen passport", "es": "Pasaporte Nansen" }
+        },
+        {
+          "id": "lausanne-exchange",
+          "name": { "en": "Sent 'home' to a foreign land", "es": "Enviados «a casa», a tierra extraña" },
+          "date": "1923-01-30",
+          "at": [6.6323, 46.5197],
+          "cat": "law",
+          "type": "event",
+          "place": { "en": "Lausanne, Switzerland", "es": "Lausana, Suiza" },
+          "country": "CHE",
+          "text": { "en": "Greece and Turkey agree to swap minorities, by religion and by force. Over a million Orthodox Christians and some 400,000 Muslims lose the towns where their families had lived for centuries.", "es": "Grecia y Turquía acuerdan cambiar sus minorías, según la religión y por la fuerza. Más de un millón de cristianos ortodoxos y unos 400 000 musulmanes pierden los pueblos donde sus familias vivieron siglos." },
+          "details": { "en": "Most of the Christians had already fled a brutal war; the treaty said that they could never go back. Many of them spoke only Turkish, and in Greece they were called 'baptised in yoghurt'. Muslims from Crete arrived in Anatolia speaking Greek and were called half infidel. Nobody was asked. Diplomats, Nansen among them, thought it cruel and also the least bad way to stop more killing, and it was held up as a model for decades. In western Turkey the stone houses of Kayaköy stand empty on their hill.", "es": "La mayoría de los cristianos ya había huido de una guerra brutal; el tratado dijo que nunca podrían volver. Muchos hablaban solo turco, y en Grecia los llamaban «bautizados en yogur». Los musulmanes de Creta llegaron a Anatolia hablando griego y los llamaban medio infieles. A nadie le preguntaron. Los diplomáticos, Nansen entre ellos, lo creían cruel y también la manera menos mala de frenar las matanzas, y se puso de ejemplo durante décadas. En el oeste de Turquía las casas de piedra de Kayaköy siguen vacías en su colina." },
+          "wiki": { "en": "Population exchange between Greece and Turkey", "es": "Intercambio de población entre Grecia y Turquía" }
+        },
+        {
+          "id": "wives-nationality",
+          "name": { "en": "A wife's country", "es": "El país de la esposa" },
+          "date": "1870",
+          "until": "1948",
+          "at": [-0.1248, 51.4995],
+          "cat": "women",
+          "type": "event",
+          "place": { "en": "Parliament, London, United Kingdom", "es": "Parlamento, Londres, Reino Unido" },
+          "country": "GBR",
+          "text": { "en": "From 1870 a British woman who married a foreigner became a foreigner herself, in her own street. In the First World War some found that they were 'enemy aliens'. Britain changed it in 1948.", "es": "Desde 1870 una británica que se casaba con un extranjero pasaba a ser extranjera, en su propia calle. En la Primera Guerra Mundial algunas resultaron «extranjeras enemigas». El Reino Unido lo cambió en 1948." },
+          "details": { "en": "The idea, taken from Napoleon's code, was that a family has one country, the husband's. Most states of Europe and the Americas had the same rule. In the USA it cost women the vote they had just won, and Congress undid most of it from 1922, but not at first for those who married Asian men. Women's groups lobbied the League of Nations for years, and a UN treaty of 1957 took their side. The other half is unfinished: by the UN refugee agency's count, about two dozen countries in 2025 did not let mothers pass on their nationality to a child as fathers can.", "es": "La idea, tomada del código de Napoleón, era que una familia tiene un solo país, el del marido. Casi todos los Estados de Europa y América tenían la misma regla. En Estados Unidos les costó a las mujeres el voto recién ganado, y el Congreso la deshizo en gran parte desde 1922, pero al principio no para las casadas con asiáticos. Grupos de mujeres insistieron durante años ante la Sociedad de Naciones, y un tratado de la ONU de 1957 les dio la razón. Falta la otra mitad: según la agencia de la ONU para los refugiados, en 2025 había unas dos docenas de países donde una madre no podía dar su nacionalidad a un hijo igual que un padre." },
+          "wiki": { "en": "Convention on the Nationality of Married Women", "es": "" }
+        },
+        {
+          "id": "pass-laws-march",
+          "name": { "en": "A pass to walk in your own country", "es": "Un pase para caminar en tu propio país" },
+          "date": "1956-08-09",
+          "at": [28.2119, -25.7403],
+          "cat": "protest",
+          "type": "event",
+          "place": { "en": "Union Buildings, Pretoria, South Africa", "es": "Union Buildings, Pretoria, Sudáfrica" },
+          "country": "ZAF",
+          "text": { "en": "Black South Africans had to carry a book that said where they might live and work. On 9 August 1956 some 20,000 women marched on the government against it, and stood in silence for thirty minutes.", "es": "Los sudafricanos negros debían llevar una libreta que decía dónde podían vivir y trabajar. El 9 de agosto de 1956 unas 20 000 mujeres marcharon hasta el gobierno contra ella y guardaron silencio treinta minutos." },
+          "details": { "en": "Passes for African and enslaved workers went back to Dutch and British rule in the 1700s and 1800s. Without the right stamp in town after 72 hours you could be arrested, fined, sent to a farm or 'endorsed out' to a homeland you had perhaps never seen. The women left bundles of petitions at the prime minister's door; he was not there. On 21 March 1960, at Sharpeville, police shot into a crowd protesting against passes and killed at least 69. The laws were repealed in 1986. The 9th of August is Women's Day in South Africa.", "es": "Los pases para trabajadores africanos y esclavizados venían del dominio holandés y británico de los siglos XVIII y XIX. Sin el sello correcto, después de 72 horas en la ciudad te podían arrestar, multar, mandar a una granja o devolver a un «territorio patrio» que quizá nunca habías visto. Las mujeres dejaron montones de peticiones en la puerta del primer ministro; no estaba. El 21 de marzo de 1960, en Sharpeville, la policía disparó contra una multitud que protestaba por los pases y mató al menos a 69 personas. Las leyes se derogaron en 1986. El 9 de agosto es el Día de la Mujer en Sudáfrica." },
+          "wiki": { "en": "Pass laws", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1938",
+      "title": { "en": "No room", "es": "No hay lugar" },
+      "text": { "en": "At Évian in 1938, 32 governments speak kindly of Jews fleeing Hitler, and nearly all explain why they can take no more. A few doors open: a port that asks for no visa, a consul's pen, an Albanian farm.", "es": "En Évian, en 1938, 32 gobiernos se apiadan de los judíos que huyen de Hitler, y casi todos explican por qué no pueden recibir más. Se abren pocas puertas: un puerto sin visas, la pluma de un cónsul, una granja albanesa." },
+      "details": { "en": "Germany wanted its Jews gone, and robbed them as they left; other countries did not want them poor. At the lakeside hotel in Évian delegates pointed to unemployment, to full quotas and to the danger of 'importing' a racial problem, as the Australian put it. The Dominican Republic offered to take up to 100,000, though only some hundreds arrived. Britain, which had limited entry to Palestine, took close to 10,000 children, without their parents. Single officials broke rules. Chiune Sugihara, Japan's man in Kaunas, wrote visas by hand all day in the summer of 1940; Ho Feng-Shan did it for China in Vienna; Aristides de Sousa Mendes for Portugal in Bordeaux. He was dismissed and died poor. From 1941 Germany no longer let Jews out and murdered about six million. Not only Jews were on the roads: almost half a million Spaniards had crossed into France in early 1939, and Mexico took in some 20,000 of them.", "es": "Alemania quería que sus judíos se fueran, y les robaba al salir; los demás países no los querían pobres. En el hotel junto al lago de Évian los delegados hablaron de desempleo, de cupos llenos y del peligro de «importar» un problema racial, como dijo el australiano. La República Dominicana ofreció recibir hasta 100 000, aunque llegaron solo unos cientos. Gran Bretaña, que había limitado la entrada a Palestina, recibió a casi 10 000 niños, sin sus padres. Hubo funcionarios que rompieron las reglas. Chiune Sugihara, el hombre de Japón en Kaunas, escribió visas a mano todo el día en el verano de 1940; Ho Feng-Shan lo hizo por China en Viena; Aristides de Sousa Mendes, por Portugal, en Burdeos. Lo destituyeron y murió pobre. Desde 1941 Alemania no dejó salir a los judíos y asesinó a unos seis millones. No solo los judíos andaban por los caminos: casi medio millón de españoles había cruzado a Francia a comienzos de 1939, y México recibió a unos 20 000." },
+      "camera": { "lon": 20, "lat": 46, "zoom": 1 },
+      "places": [
+        {
+          "id": "ms-st-louis",
+          "name": { "en": "The voyage of the St Louis", "es": "El viaje del St. Louis" },
+          "date": "1939-05-27",
+          "at": [-82.34, 23.15],
+          "cat": "stranger",
+          "type": "ship",
+          "place": { "en": "Havana harbour, Cuba", "es": "Puerto de La Habana, Cuba" },
+          "country": "CUB",
+          "text": { "en": "937 passengers, almost all Jews, reached Havana with landing papers that Cuba had just cancelled. It let in 28. The ship sailed along Florida's coast, so close that they saw Miami's lights, and back.", "es": "937 pasajeros, casi todos judíos, llegaron a La Habana con permisos que Cuba acababa de anular. Dejó entrar a 28. El barco pasó frente a Florida, tan cerca que vieron las luces de Miami, y volvió." },
+          "details": { "en": "Captain Gustav Schröder, a German, had ordered his crew to treat the passengers as guests and had Hitler's portrait taken down for prayers. A cable to President Roosevelt got no answer; the State Department told them to wait their turn on the list. While they were at sea Jewish organisations found places in Britain, France, Belgium and the Netherlands. Within a year three of the four were under German occupation. Of the 620 or so who had gone back to the Continent, 254 were murdered in the Holocaust. The US Senate in 2009 and Canada's prime minister in 2018 acknowledged the wrong.", "es": "El capitán Gustav Schröder, alemán, mandó a la tripulación tratar a los pasajeros como huéspedes e hizo quitar el retrato de Hitler para los rezos. Un cable al presidente Roosevelt no tuvo respuesta; el Departamento de Estado les dijo que esperaran su turno en la lista. Mientras navegaban, organizaciones judías consiguieron lugares en Gran Bretaña, Francia, Bélgica y los Países Bajos. Antes de un año, tres de los cuatro estaban bajo ocupación alemana. De los 620, más o menos, que volvieron al continente, 254 fueron asesinados en el Holocausto. El Senado de Estados Unidos en 2009 y el primer ministro de Canadá en 2018 reconocieron la injusticia." },
+          "wiki": { "en": "MS St. Louis", "es": "MS St. Louis" }
+        },
+        {
+          "id": "shanghai-hongkew",
+          "name": { "en": "Shanghai, the port without visas", "es": "Shanghái, el puerto sin visas" },
+          "date": "1939",
+          "at": [121.5129, 31.2537],
+          "cat": "place",
+          "type": "place",
+          "place": { "en": "Hongkou, Shanghai, China", "es": "Hongkou, Shanghái, China" },
+          "country": "CHN",
+          "text": { "en": "Foreign powers and war had left Shanghai with no one checking papers at the dock. Some 18,000 Jews from Germany, Austria and Poland found a way in, and set up cafés, clinics and a football league.", "es": "Las potencias extranjeras y la guerra habían dejado a Shanghái sin nadie que pidiera papeles en el muelle. Unos 18 000 judíos de Alemania, Austria y Polonia entraron así, y abrieron cafés, clínicas y una liga de fútbol." },
+          "details": { "en": "The city was no paradise. Japan had bombed the district of Hongkou two years earlier, and hundreds of thousands of Chinese refugees slept in its lanes. In 1943 the Japanese army, pressed by its German ally, ordered stateless refugees into an area of about two and a half square kilometres, with passes to leave it. Hunger and typhus killed many, Chinese and Jewish. They shared alleys, stoves and air raids. Almost all the refugees lived through the war, and nearly all had left by the 1950s, for America, Australia and Israel. The old synagogue on Changyang Road is a museum.", "es": "La ciudad no era un paraíso. Japón había bombardeado el barrio de Hongkou dos años antes, y cientos de miles de refugiados chinos dormían en sus callejones. En 1943 el ejército japonés, presionado por su aliado alemán, metió a los refugiados sin patria en una zona de unos dos kilómetros cuadrados y medio, de la que se salía con pase. El hambre y el tifus mataron a muchos, chinos y judíos. Compartían callejones, cocinas y bombardeos. Casi todos los refugiados sobrevivieron a la guerra, y casi todos se habían ido en los años cincuenta, a América, Australia e Israel. La vieja sinagoga de la calle Changyang es un museo." },
+          "wiki": { "en": "Shanghai Ghetto", "es": "" }
+        },
+        {
+          "id": "besa-berat",
+          "name": { "en": "Besa", "es": "La besa" },
+          "date": "1943",
+          "at": [19.9522, 40.7058],
+          "cat": "stranger",
+          "type": "culture",
+          "place": { "en": "Berat, Albania", "es": "Berat, Albania" },
+          "country": "ALB",
+          "whs": 569,
+          "text": { "en": "When German troops came in 1943, Albanian families, most of them Muslims, dressed Jewish refugees as peasants and called them cousins. Their word was given, and a guest is not handed over.", "es": "Cuando llegaron las tropas alemanas en 1943, familias albanesas, casi todas musulmanas, vistieron de campesinos a los refugiados judíos y los llamaron primos. Habían dado su palabra, y a un huésped no se lo entrega." },
+          "details": { "en": "Besa is a pledge that must be kept, whatever it costs. The old mountain law, the Kanun, says that the house of an Albanian belongs to God and the guest; the same law ran blood feuds and gave women little say. About 200 Jews lived in the country before the war, and some 1,800 at its end, almost all who had taken shelter there. In Kosovo, then joined to Albania, a German-led unit did round up Jews, and many of them died. Under the communists nobody could speak of the rescues, and the names were collected only after 1990.", "es": "La besa es una promesa que se cumple cueste lo que cueste. La vieja ley de las montañas, el Kanun, dice que la casa del albanés es de Dios y del huésped; la misma ley regía las venganzas de sangre y daba poca voz a las mujeres. Antes de la guerra vivían en el país unos 200 judíos, y al final unos 1800, casi todos los que se habían refugiado allí. En Kosovo, unido entonces a Albania, una unidad al mando alemán sí detuvo a judíos, y muchos murieron. Bajo los comunistas no se podía hablar de los rescates, y los nombres se reunieron recién después de 1990." },
+          "wiki": { "en": "Besa (Albanian culture)", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1951",
+      "title": { "en": "The right not to be sent back", "es": "El derecho a no ser devuelto" },
+      "text": { "en": "In Geneva 26 states write the Refugee Convention: no one may be sent back to a place where life or freedom is in danger. The map shows the UN members that have not joined it or its protocol by 2026.", "es": "En Ginebra 26 Estados escriben la Convención sobre los Refugiados: nadie debe ser devuelto adonde peligre su vida o su libertad. El mapa muestra los miembros de la ONU que en 2026 no están en ella ni en su protocolo." },
+      "details": { "en": "The Universal Declaration of 1948 says that everyone may seek asylum and enjoy it. It does not say that any state must give it. The Convention goes a step further: whoever has a well-founded fear of persecution for race, religion, nationality, group or opinion is a refugee, must not be punished for coming without papers and must not be sent back into danger. Someone who flees hunger or a storm is not covered. It was written about Europe, for events before 1951; a protocol of 1967 dropped the date. Some 149 states had joined one or both by 2026. Many of those that have not lie where the refugees are: Lebanon, Jordan, Pakistan and Bangladesh have sheltered millions all the same, and say that the rich countries leave them to it. African states in 1969 and Latin American ones at Cartagena, Colombia, in 1984 widened the meaning, to take in people who run from war and general violence.", "es": "La Declaración Universal de 1948 dice que toda persona puede buscar asilo y disfrutar de él. No dice que algún Estado deba darlo. La Convención va un paso más allá: quien tiene un temor fundado de ser perseguido por su raza, religión, nacionalidad, grupo u opinión es un refugiado, no debe ser castigado por llegar sin papeles ni devuelto al peligro. Quien huye del hambre o de una tormenta no está incluido. Se escribió pensando en Europa y en hechos anteriores a 1951; un protocolo de 1967 quitó la fecha. En 2026 unos 149 Estados se habían unido a una o a los dos. Muchos de los que no lo han hecho están donde están los refugiados: Líbano, Jordania, Pakistán y Bangladés han dado refugio a millones de todos modos, y dicen que los países ricos los dejan solos. Los Estados africanos en 1969 y los latinoamericanos en Cartagena, Colombia, en 1984 ampliaron el sentido, para incluir a quienes huyen de la guerra y de la violencia general." },
+      "camera": { "lon": 45, "lat": 28, "zoom": 1.5 },
+      "control": { "unsigned": ["AND", "BHR", "BGD", "BRB", "BTN", "BRN", "COM", "CUB", "PRK", "ERI", "GRD", "GUY", "IND", "IDN", "IRQ", "JOR", "KIR", "KWT", "LAO", "LBN", "LBY", "MYS", "MDV", "MHL", "MUS", "FSM", "MNG", "MMR", "NPL", "OMN", "PAK", "PLW", "QAT", "LCA", "SMR", "SAU", "SGP", "LKA", "SYR", "THA", "TON", "ARE", "UZB", "VUT", "VNM"] },
+      "places": [
+        {
+          "id": "refugee-convention",
+          "name": { "en": "The Refugee Convention", "es": "La Convención sobre los Refugiados" },
+          "date": "1951-07-28",
+          "at": [6.14, 46.2266],
+          "cat": "law",
+          "type": "work",
+          "place": { "en": "Palais des Nations, Geneva, Switzerland", "es": "Palacio de las Naciones, Ginebra, Suiza" },
+          "country": "CHE",
+          "text": { "en": "Article 33 is its heart: no state shall expel or return a refugee to a territory where his life or freedom is threatened. Lawyers call it by a French word, non-refoulement.", "es": "El artículo 33 es su corazón: ningún Estado expulsará ni devolverá a un refugiado a un territorio donde peligre su vida o su libertad. Los juristas lo llaman con una palabra francesa, non-refoulement." },
+          "details": { "en": "The office of the UN High Commissioner for Refugees opened that January with a few dozen staff and three years to finish the job. It has never closed. Some governments and scholars now say that the text belongs to another age, that courts have stretched it, and that people should ask for asylum near home. Others, among them the UN agency and most refugee lawyers, answer that it was written because the world had just seen what happens without it.", "es": "La oficina del Alto Comisionado de la ONU para los Refugiados abrió ese enero con unas decenas de empleados y tres años para terminar la tarea. Nunca cerró. Algunos gobiernos y estudiosos dicen hoy que el texto es de otra época, que los tribunales lo han estirado y que el asilo debería pedirse cerca de casa. Otros, entre ellos la agencia de la ONU y la mayoría de los abogados de refugiados, responden que se escribió porque el mundo acababa de ver qué pasa sin él." },
+          "wiki": { "en": "Convention Relating to the Status of Refugees", "es": "Convención sobre el Estatuto de los Refugiados" }
+        },
+        {
+          "id": "partition-wagah",
+          "name": { "en": "Partition, both ways at once", "es": "La Partición, en los dos sentidos" },
+          "date": "1947-08-15",
+          "at": [74.573, 31.6047],
+          "cat": "event",
+          "type": "event",
+          "place": { "en": "Wagah, between Lahore and Amritsar", "es": "Wagah, entre Lahore y Amritsar" },
+          "country": "IND",
+          "text": { "en": "British India was cut in two in a few weeks. Some 12 to 15 million people crossed the new lines, Muslims one way, Hindus and Sikhs the other. Perhaps a million were killed.", "es": "La India británica se partió en dos en pocas semanas. Entre 12 y 15 millones cruzaron las nuevas líneas, musulmanes hacia un lado, hindúes y sijs hacia el otro. Quizá mataron a un millón." },
+          "details": { "en": "The line through Punjab was drawn by a London lawyer who had never been there, and it was published two days after independence. Trains arrived full of dead. Tens of thousands of women were abducted, raped or killed, some by their own families, for 'honour', and both states later sent women back across the border, not always as they wished. India and Pakistan took in their millions as citizens, and neither signed the Convention: it dealt with Europe, they said, and ignored them. At Wagah soldiers of both sides close the gate each evening with high kicks, before a cheering crowd.", "es": "La línea que cruza Punyab la trazó un abogado de Londres que nunca había estado allí, y se publicó dos días después de la independencia. Llegaban trenes llenos de muertos. A decenas de miles de mujeres las raptaron, violaron o mataron, a algunas sus propias familias, por «honor», y los dos Estados devolvieron después a mujeres al otro lado, no siempre como ellas querían. La India y Pakistán recibieron a sus millones como ciudadanos, y ninguno firmó la Convención: trataba de Europa, decían, y a ellos los ignoraba. En Wagah, soldados de ambos lados cierran la puerta cada tarde con patadas al aire, ante un público que aplaude." },
+          "wiki": { "en": "Partition of India", "es": "Partición de la India" }
+        },
+        {
+          "id": "unrwa-camps",
+          "name": { "en": "Tents that became towns", "es": "Carpas que se volvieron ciudades" },
+          "date": "1949",
+          "at": [35.1844, 31.6937],
+          "cat": "place",
+          "type": "place",
+          "place": { "en": "Dheisheh refugee camp, Bethlehem, West Bank", "es": "Campo de refugiados de Dheisheh, Belén, Cisjordania" },
+          "country": "PSE",
+          "text": { "en": "Some 700,000 Palestinians fled or were driven out in the war around Israel's founding in 1948. With their descendants almost six million are registered with a UN agency of their own.", "es": "Unos 700 000 palestinos huyeron o fueron expulsados en la guerra de la fundación de Israel, en 1948. Con sus descendientes, casi seis millones están inscritos en una agencia propia de la ONU." },
+          "details": { "en": "Many families keep the key of the house they left. The UN General Assembly said in December 1948 that refugees who wished to go home and live in peace should be allowed to, or be paid. Palestinians call this a right. Israel's governments reject it: they say that Arab states began the war, that a mass return would end the Jewish state, and that over 800,000 Jews left or were driven from Arab countries and Iran in the decades after, most of whom Israel took in. Dheisheh began in 1949 with rows of tents for people from some 45 villages. More than 15,000 are registered there now, in concrete houses that grow upwards.", "es": "Muchas familias guardan la llave de la casa que dejaron. La Asamblea General de la ONU dijo en diciembre de 1948 que a los refugiados que quisieran volver y vivir en paz se les debía permitir, o pagarles. Los palestinos lo llaman un derecho. Los gobiernos de Israel lo rechazan: dicen que los Estados árabes empezaron la guerra, que un regreso masivo acabaría con el Estado judío y que más de 800 000 judíos se fueron o fueron expulsados de países árabes e Irán en las décadas siguientes, a la mayoría de los cuales recibió Israel. Dheisheh empezó en 1949 con filas de carpas para gente de unas 45 aldeas. Hoy tiene más de 15 000 inscritos, en casas de cemento que crecen hacia arriba." },
+          "wiki": { "en": "Palestinian refugees", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1972",
+      "title": { "en": "Asked to come, told to go", "es": "Los llamaron, los echaron" },
+      "text": { "en": "In August 1972 Idi Amin gives Uganda's Asians ninety days to leave. In the same years Europe's factories recruit workers abroad for a season or two, and are surprised when they stay and have children.", "es": "En agosto de 1972 Idi Amin da noventa días a los asiáticos de Uganda para irse. En esos años las fábricas de Europa traen obreros de afuera por una o dos temporadas, y se sorprenden cuando se quedan y tienen hijos." },
+      "details": { "en": "Empires had moved people about the world as labour, traders and soldiers. When the empires ended, those people were suddenly foreigners, and sometimes the scapegoat. Britain, short of nurses and drivers, had declared in 1948 that all subjects of the crown might come; from 1962 it began to close that door, law by law. West Germany, France, Belgium and the Netherlands signed contracts with Italy, Spain, Türkiye and Morocco. 'We asked for workers, and people came', the Swiss writer Max Frisch put it. In Africa new states drew a line round their citizens too. Ghana expelled hundreds of thousands of Nigerians and others in 1969; Nigeria did the same to Ghanaians in 1983. Oil brought millions of Indians, Egyptians, Pakistanis and Filipinos to the Gulf, where they are now the majority in several states and hardly any may ever become citizens. Children of all these journeys grew up being asked where they were really from.", "es": "Los imperios habían movido gente por el mundo como mano de obra, mercaderes y soldados. Cuando los imperios terminaron, esa gente pasó de pronto a ser extranjera, y a veces el chivo expiatorio. Gran Bretaña, que necesitaba enfermeras y choferes, había declarado en 1948 que todos los súbditos de la corona podían venir; desde 1962 empezó a cerrar esa puerta, ley por ley. Alemania Occidental, Francia, Bélgica y los Países Bajos firmaron contratos con Italia, España, Turquía y Marruecos. «Pedimos obreros y llegaron personas», lo resumió el escritor suizo Max Frisch. En África los Estados nuevos también trazaron una línea alrededor de sus ciudadanos. Ghana expulsó en 1969 a cientos de miles de nigerianos y otros; Nigeria hizo lo mismo con los ghaneses en 1983. El petróleo llevó al Golfo a millones de indios, egipcios, pakistaníes y filipinos, que hoy son mayoría en varios Estados, donde casi ninguno podrá ser ciudadano. Los hijos de todos estos viajes crecieron oyendo la pregunta: ¿y de dónde eres de verdad?" },
+      "camera": { "lon": 13, "lat": 27, "zoom": 1.8 },
+      "control": { "unsigned": null },
+      "places": [
+        {
+          "id": "uganda-asians",
+          "name": { "en": "Ninety days in Uganda", "es": "Noventa días en Uganda" },
+          "date": "1972-08-04",
+          "at": [32.4435, 0.0424],
+          "cat": "event",
+          "type": "event",
+          "place": { "en": "Entebbe Airport, Uganda", "es": "Aeropuerto de Entebbe, Uganda" },
+          "country": "UGA",
+          "text": { "en": "Families who had lived there for three generations flew out with one suitcase and about fifty pounds each. Soldiers took their rings on the road to the airport. Friends of Amin got the shops.", "es": "Familias que llevaban allí tres generaciones se fueron en avión con una maleta y unas cincuenta libras por persona. Los soldados les quitaban los anillos camino al aeropuerto. Las tiendas quedaron para amigos de Amin." },
+          "details": { "en": "Many descended from Indians whom Britain had brought to build the railway, or who came to trade in its wake. Under colonial rule they stood between the British and the Africans, and by independence they held much of the country's commerce, which was resented. Amin called them bloodsuckers and said that God had told him in a dream. About 28,000 went to Britain, where some towns told them to stay away and volunteers met them with coats; thousands more went to Canada and India. The economy fell apart. In the 1990s a new government invited them back and returned many houses.", "es": "Muchos descendían de indios que Gran Bretaña había llevado a construir el ferrocarril, o que llegaron detrás a comerciar. Bajo la colonia estaban entre los británicos y los africanos, y en la independencia tenían buena parte del comercio del país, lo que causaba rencor. Amin los llamó chupasangres y dijo que Dios se lo había ordenado en un sueño. Unos 28 000 fueron a Gran Bretaña, donde algunas ciudades les pidieron que no llegaran y unos voluntarios los esperaron con abrigos; miles más fueron a Canadá y la India. La economía se derrumbó. En los años noventa otro gobierno los invitó a volver y devolvió muchas casas." },
+          "wiki": { "en": "Expulsion of Asians from Uganda", "es": "" }
+        },
+        {
+          "id": "empire-windrush",
+          "name": { "en": "The Windrush generation", "es": "La generación Windrush" },
+          "date": "1948-06-22",
+          "at": [0.364, 51.453],
+          "cat": "stranger",
+          "type": "ship",
+          "place": { "en": "Tilbury, Essex, United Kingdom", "es": "Tilbury, Essex, Reino Unido" },
+          "country": "GBR",
+          "text": { "en": "The Empire Windrush brought some 800 people from the Caribbean to a Britain short of workers, as British subjects. Seventy years later the state asked such people to prove that they were allowed to live there.", "es": "El Empire Windrush llevó a unas 800 personas del Caribe a un país falto de obreros, como súbditos británicos. Setenta años después el Estado pidió a gente así que probara que podía vivir allí." },
+          "details": { "en": "They drove buses and nursed the sick, and met signs in windows: room to let, no coloureds. Carnival in Notting Hill grew from their answer to the riots of 1958. Those who came before 1973 had the right to stay, but many children on their parents' passports never got a paper, and the landing cards were destroyed in 2010. Under rules of 2012 to 2016, meant to make life hard for people without permission, some lost jobs, homes or cancer treatment, and at least 83 were wrongly deported. The government apologised in 2018 and set up a compensation scheme, which claimants say is slow.", "es": "Manejaron autobuses y cuidaron enfermos, y encontraron letreros en las ventanas: se alquila cuarto, no a gente de color. El carnaval de Notting Hill nació de su respuesta a los disturbios de 1958. Quienes llegaron antes de 1973 tenían derecho a quedarse, pero muchos niños que venían en el pasaporte de sus padres nunca recibieron un papel, y las tarjetas de desembarco se destruyeron en 2010. Con normas de 2012 a 2016, pensadas para hacer difícil la vida a quien no tuviera permiso, algunos perdieron el empleo, la casa o el tratamiento contra el cáncer, y al menos 83 fueron deportados por error. El gobierno pidió perdón en 2018 y creó un fondo de compensación que, según los afectados, va lento." },
+          "wiki": { "en": "HMT Empire Windrush", "es": "" }
+        },
+        {
+          "id": "munich-platform-11",
+          "name": { "en": "Platform 11, Munich", "es": "Andén 11, Múnich" },
+          "date": "1961-10-30",
+          "at": [11.5583, 48.1402],
+          "cat": "place",
+          "type": "place",
+          "place": { "en": "Munich Central Station, Germany", "es": "Estación Central de Múnich, Alemania" },
+          "country": "DEU",
+          "text": { "en": "Trains from Istanbul, Athens and Naples ended here. In an old air-raid shelter under the platform workers got a hot meal and a number, and were sent on to Ford, to the mines, to the laundries.", "es": "Aquí terminaban los trenes de Estambul, Atenas y Nápoles. En un viejo refugio antiaéreo bajo el andén los obreros recibían comida caliente y un número, y seguían viaje a la Ford, a las minas, a las lavanderías." },
+          "details": { "en": "The treaty with Türkiye was signed on 30 October 1961. In Istanbul German doctors had looked at teeth and hands. The word was Gastarbeiter, 'guest worker': they were to go home after two years, but bosses did not want to train new people. When recruiting stopped in 1973 many sent for their families, afraid that they could never come back. Until 2000 a child born in Germany to foreign parents was a foreigner. Since 2024 Germany has let new citizens keep their old passport. Some three million people there have roots in Türkiye, among them the founders of the firm behind one of the first Covid vaccines.", "es": "El tratado con Turquía se firmó el 30 de octubre de 1961. En Estambul, médicos alemanes les habían mirado los dientes y las manos. La palabra era Gastarbeiter, «trabajador invitado»: debían volver a los dos años, pero los patrones no querían formar gente nueva. Cuando la contratación se cortó en 1973, muchos llamaron a sus familias, por miedo a no poder regresar. Hasta 2000, un niño nacido en Alemania de padres extranjeros era extranjero. Desde 2024 Alemania permite a los nuevos ciudadanos conservar su pasaporte anterior. Unos tres millones de personas tienen allí raíces en Turquía, entre ellas los fundadores de la empresa de una de las primeras vacunas contra el covid." },
+          "wiki": { "en": "Gastarbeiter", "es": "Gastarbeiter" }
+        },
+        {
+          "id": "ghana-must-go",
+          "name": { "en": "The bag called Ghana Must Go", "es": "La bolsa llamada Ghana Must Go" },
+          "date": "1983-01-17",
+          "at": [3.3792, 6.455],
+          "cat": "stranger",
+          "type": "goods",
+          "place": { "en": "Lagos, Nigeria", "es": "Lagos, Nigeria" },
+          "country": "NGA",
+          "text": { "en": "Nigeria gave two million foreigners two weeks to leave, about half of them Ghanaians. They packed their lives into cheap checked bags, and West Africa has called the bag by that name since.", "es": "Nigeria dio a dos millones de extranjeros dos semanas para irse; cerca de la mitad eran ghaneses. Metieron su vida en bolsas baratas a cuadros, y África occidental las llama así desde entonces." },
+          "details": { "en": "Oil prices had fallen, an election was coming, and ministers blamed foreigners for crime and lost jobs. Roads jammed, the border with Benin was shut for days, and people slept in the open; some died. Many Nigerians remembered 1969, when Ghana had given their own traders two weeks. The same woven plastic bag is a 'Turkish suitcase' in Germany and a 'refugee bag' in other places. Fashion houses have copied it in leather. In 2013 the novelist Taiye Selasi took its name for a book about a family that comes apart and together again.", "es": "El precio del petróleo había caído, se acercaban elecciones y los ministros culpaban a los extranjeros del delito y del desempleo. Las rutas se atascaron, la frontera con Benín estuvo cerrada varios días y la gente durmió a la intemperie; algunos murieron. Muchos nigerianos recordaban 1969, cuando Ghana dio dos semanas a sus propios comerciantes. La misma bolsa de plástico tejido es la «maleta turca» en Alemania y la «bolsa del refugiado» en otros lugares. Casas de moda la han copiado en cuero. En 2013 la novelista Taiye Selasi tomó el nombre para un libro sobre una familia que se separa y se reencuentra." },
+          "wiki": { "en": "Ghana Must Go", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1995",
+      "title": { "en": "Borders without guards", "es": "Fronteras sin guardias" },
+      "text": { "en": "In March 1995 seven European countries stop checking passports where they meet. West Africa had promised its citizens free movement in 1979. The map shows who belongs to the two zones in 2026.", "es": "En marzo de 1995 siete países europeos dejan de pedir pasaporte en sus fronteras comunes. África occidental había prometido libre circulación a sus ciudadanos en 1979. El mapa muestra las dos zonas en 2026." },
+      "details": { "en": "Where the guards leave, borders shrink to a sign by the road. In Baarle, between Belgium and the Netherlands, one runs through cafés. Some 450 million people can now drive from Lisbon to Tallinn without being asked who they are, and settle in most of those countries to work. In South America citizens of the Mercosur states and their partners can live in each other's countries with little more than an identity card and a clean record. But a common inside needs a common outside. As checks went, Europe raised fences and patrols at its edge, and paid neighbours such as Türkiye, Libya and Morocco to hold people back. Its supporters call that the price of freedom inside; its critics count the drowned. Since the arrivals and attacks of 2015 Germany, France, Austria and others have brought back 'temporary' checks again and again. In January 2025 Mali, Burkina Faso and Niger left the West African bloc, and both sides said that their people might go on crossing.", "es": "Donde se van los guardias, la frontera se reduce a un letrero en la ruta. En Baarle, entre Bélgica y los Países Bajos, una pasa por dentro de los cafés. Unos 450 millones de personas pueden ir hoy en auto de Lisboa a Tallin sin que nadie les pregunte quiénes son, e instalarse a trabajar en casi todos esos países. En América del Sur, los ciudadanos del Mercosur y sus asociados pueden vivir unos en el país de otros con poco más que un documento y sin antecedentes penales. Pero un adentro común necesita un afuera común. Al quitar controles, Europa levantó vallas y patrullas en su borde, y pagó a vecinos como Turquía, Libia y Marruecos para que frenaran a la gente. Quienes la apoyan lo llaman el precio de la libertad de adentro; sus críticos cuentan los ahogados. Desde las llegadas y los atentados de 2015, Alemania, Francia, Austria y otros han repuesto una y otra vez controles «temporales». En enero de 2025 Malí, Burkina Faso y Níger dejaron el bloque de África occidental, y las dos partes dijeron que su gente podría seguir cruzando." },
+      "camera": { "lon": -24, "lat": 27, "zoom": 1.4 },
+      "control": { "schengen": ["AUT", "BEL", "BGR", "HRV", "CZE", "DNK", "EST", "FIN", { "minus": ["FRA", { "poly": [[-64, 1], [-50, 1], [-50, 19], [-64, 19]] }] }, "DEU", "GRC", "HUN", "ISL", "ITA", "LVA", "LIE", "LTU", "LUX", "MLT", "NLD", "NOR", "POL", "PRT", "ROU", "SVK", "SVN", "ESP", "SWE", "CHE"], "ecowas": ["BEN", "CPV", "CIV", "GMB", "GHA", "GIN", "GNB", "LBR", "NGA", "SEN", "SLE", "TGO"] },
+      "places": [
+        {
+          "id": "schengen-agreement",
+          "name": { "en": "A signature on the river", "es": "Una firma en el río" },
+          "date": "1985-06-14",
+          "at": [6.3664, 49.4692],
+          "cat": "law",
+          "type": "event",
+          "place": { "en": "Schengen, Luxembourg", "es": "Schengen, Luxemburgo" },
+          "country": "LUX",
+          "text": { "en": "Five governments signed on a pleasure boat moored where Luxembourg, France and Germany meet. Few ministers bothered to come. The village of vineyards gave its name to a visa.", "es": "Cinco gobiernos firmaron en un barco de paseo amarrado donde se tocan Luxemburgo, Francia y Alemania. Pocos ministros se molestaron en ir. El pueblito de viñedos dio nombre a una visa." },
+          "details": { "en": "The year before, lorry drivers had blocked the Alps in anger at the queues for customs. The first seven countries dropped their checks on 26 March 1995. With Bulgaria and Romania, let in fully on 1 January 2025, the area has 29 members, four of them outside the European Union. Cyprus hopes to join in 2027; Ireland stays out, to keep its open border with Northern Ireland. For a Turk, an Indian or a Nigerian the same agreement means one form, one fee and one refusal for them all.", "es": "El año anterior los camioneros habían bloqueado los Alpes, furiosos por las colas de la aduana. Los primeros siete países quitaron los controles el 26 de marzo de 1995. Con Bulgaria y Rumania, admitidas del todo el 1 de enero de 2025, la zona tiene 29 miembros, cuatro de ellos fuera de la Unión Europea. Chipre espera entrar en 2027; Irlanda se queda afuera para mantener abierta su frontera con Irlanda del Norte. Para un turco, un indio o un nigeriano, el mismo acuerdo significa un solo formulario, una sola tarifa y un solo rechazo para todos." },
+          "wiki": { "en": "Schengen Agreement", "es": "Acuerdo de Schengen" }
+        },
+        {
+          "id": "ecowas-free-movement",
+          "name": { "en": "Ninety days, no visa", "es": "Noventa días, sin visa" },
+          "date": "1979-05-29",
+          "at": [-17.4441, 14.6937],
+          "cat": "law",
+          "type": "event",
+          "place": { "en": "Dakar, Senegal", "es": "Dakar, Senegal" },
+          "country": "SEN",
+          "text": { "en": "Sixteen West African states agreed that their citizens could enter each other's countries without a visa, six years before Schengen. Traders had never stopped crossing lines drawn in Berlin and Paris.", "es": "Dieciséis Estados de África occidental acordaron que sus ciudadanos entraran sin visa en los países vecinos, seis años antes que Schengen. Los comerciantes nunca dejaron de cruzar las líneas trazadas en Berlín y París." },
+          "details": { "en": "The Economic Community of West African States, ECOWAS, has its own passport and identity card. Most migrants from the region go to another country of the region, not to Europe: Burkinabè to the cocoa farms of Ivory Coast, Ghanaians and Beninese to Lagos. On the road the promise wears thin. Drivers pay at one checkpoint after another, and the free right to settle depends on local officials. With twelve members left in 2026 it is nonetheless one of the largest areas of free movement in the world.", "es": "La Comunidad Económica de Estados de África Occidental, CEDEAO, tiene pasaporte y documento propios. La mayoría de los migrantes de la región va a otro país de la región, no a Europa: burkineses a las plantaciones de cacao de Costa de Marfil, ghaneses y benineses a Lagos. En la ruta la promesa se gasta. Los choferes pagan en un retén tras otro, y el derecho a instalarse depende del funcionario local. Con doce miembros en 2026, sigue siendo una de las mayores zonas de libre circulación del mundo." },
+          "wiki": { "en": "Economic Community of West African States", "es": "Comunidad Económica de Estados de África Occidental" }
+        },
+        {
+          "id": "simon-bolivar-bridge",
+          "name": { "en": "The bridge at Cúcuta", "es": "El puente de Cúcuta" },
+          "date": "2021-02-08",
+          "at": [-72.4453, 7.8146],
+          "cat": "place",
+          "type": "place",
+          "place": { "en": "Simón Bolívar bridge, Cúcuta, Colombia", "es": "Puente Simón Bolívar, Cúcuta, Colombia" },
+          "country": "COL",
+          "text": { "en": "Millions of Venezuelans walked out over this bridge. In 2021 Colombia offered those already there a ten-year permit to live, work and see a doctor, one of the largest such measures anywhere.", "es": "Millones de venezolanos salieron a pie por este puente. En 2021 Colombia ofreció a quienes ya estaban un permiso de diez años para vivir, trabajar e ir al médico, una de las mayores medidas de ese tipo en el mundo." },
+          "details": { "en": "Older people on both sides remember the traffic the other way, when Colombians fled war and worked in oil-rich Venezuela. Officials gave that as a reason, and also that people who are registered pay taxes and can be found. Not all Colombians agreed; clinics near the border were overrun, and polls turned colder. Peru, Ecuador and Chile, which had been open too, began to ask for visas from 2018 on. At the end of 2025 Colombia counted some 2.8 million refugees and others in need of protection, nearly all Venezuelans, more than any other country.", "es": "La gente mayor de los dos lados recuerda el tránsito al revés, cuando los colombianos huían de la guerra y trabajaban en la Venezuela del petróleo. El gobierno dio esa razón, y también que quien está registrado paga impuestos y se lo puede ubicar. No todos los colombianos estuvieron de acuerdo; las clínicas de la frontera se desbordaron y las encuestas se enfriaron. Perú, Ecuador y Chile, que también habían abierto, empezaron a pedir visa desde 2018. A fines de 2025 Colombia contaba unos 2,8 millones de refugiados y otras personas que necesitan protección, casi todos venezolanos, más que ningún otro país." },
+          "wiki": { "en": "Venezuelan refugee crisis", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "2017",
+      "title": { "en": "Citizens of nowhere", "es": "Ciudadanos de ninguna parte" },
+      "text": { "en": "From August 2017 some 700,000 Rohingya flee Myanmar, which does not count them as its citizens. In November 2026 the UN's highest court rules that the army's campaign was genocide.", "es": "Desde agosto de 2017 unos 700 000 rohinyás huyen de Myanmar, que no los cuenta como ciudadanos. En noviembre de 2026 el máximo tribunal de la ONU falla que la campaña del ejército fue genocidio." },
+      "details": { "en": "A refugee has lost the protection of a state. A stateless person never had it, or had it taken away. No birth certificate, no school place, no bank account, no legal wedding, and nowhere to be deported to. UNHCR counted 4.5 million people like that at the end of 2025 and says that the true number is much higher. About two in five of those counted are Rohingya, Muslims from Rakhine in the west of Myanmar. Their families have lived there for generations, some for centuries; the state calls them Bengali migrants, and its citizenship law of 1982 leaves them off the list of national races. Elsewhere people fell through when a border moved, when a clerk refused, when a mother could not pass on her nationality. It can be mended. Kyrgyzstan went from village to village with lawyers and mobile offices, and in 2019 said that it had no known stateless person left. Kenya has made citizens of the Makonde and the Shona.", "es": "Un refugiado perdió la protección de un Estado. Un apátrida nunca la tuvo, o se la quitaron. Sin acta de nacimiento, sin lugar en la escuela, sin cuenta en el banco, sin boda legal, y sin un país al que deportarlo. ACNUR contaba 4,5 millones de personas así a fines de 2025 y dice que el número verdadero es mucho mayor. Cerca de dos de cada cinco de las contadas son rohinyás, musulmanes de Rakáin, en el oeste de Myanmar. Sus familias viven allí desde hace generaciones, algunas desde hace siglos; el Estado los llama migrantes bengalíes, y su ley de ciudadanía de 1982 no los pone en la lista de razas nacionales. En otros lugares la gente quedó afuera cuando se movió una frontera, cuando un empleado dijo que no, cuando una madre no podía dar su nacionalidad. Tiene arreglo. Kirguistán fue de aldea en aldea con abogados y oficinas móviles, y en 2019 dijo que no le quedaba ningún apátrida conocido. Kenia hizo ciudadanos a los makonde y a los shona." },
+      "camera": { "lon": 12, "lat": 42, "zoom": 1 },
+      "control": { "schengen": null, "ecowas": null },
+      "places": [
+        {
+          "id": "kutupalong-camp",
+          "name": { "en": "Kutupalong", "es": "Kutupalong" },
+          "date": "2017-08-25",
+          "at": [92.148, 21.2126],
+          "cat": "place",
+          "type": "place",
+          "place": { "en": "Cox's Bazar, Bangladesh", "es": "Cox's Bazar, Bangladés" },
+          "country": "BGD",
+          "text": { "en": "Hills that had been forest became in weeks the largest refugee settlement in the world: bamboo, plastic sheets and mud. Bangladesh hosts about 1.2 million Rohingya, and children have grown up here.", "es": "Unas colinas de bosque se volvieron en semanas el mayor asentamiento de refugiados del mundo: bambú, láminas de plástico y barro. Bangladés aloja a cerca de 1,2 millones de rohinyás, y hay niños que crecieron aquí." },
+          "details": { "en": "Attacks by Rohingya militants on police posts on 25 August 2017 were answered by the army with killings, rape and the burning of hundreds of villages. Villagers of Cox's Bazar were the first to help, with rice and roofs, before any agency came. Refugees may not officially work or leave the camps, and fires and landslides kill. Bangladesh, crowded and poor itself, says that it cannot be their home and wants them to return in safety; new fighting in Rakhine has sent more people the other way. Aid has been cut since 2025, and with it rations and schools.", "es": "A los ataques de militantes rohinyás contra puestos de policía, el 25 de agosto de 2017, el ejército respondió con matanzas, violaciones y el incendio de cientos de aldeas. Los vecinos de Cox's Bazar fueron los primeros en ayudar, con arroz y techo, antes de que llegara ninguna agencia. Los refugiados no pueden oficialmente trabajar ni salir de los campos, y los incendios y derrumbes matan. Bangladés, superpoblado y pobre, dice que no puede ser su hogar y quiere que regresen seguros; nuevos combates en Rakáin han traído a más gente. Desde 2025 se recortó la ayuda, y con ella las raciones y las escuelas." },
+          "wiki": { "en": "Kutupalong refugee camp", "es": "" }
+        },
+        {
+          "id": "gambia-v-myanmar",
+          "name": { "en": "The Gambia v. Myanmar", "es": "Gambia contra Myanmar" },
+          "date": "2026-11-19",
+          "at": [4.2956, 52.0866],
+          "cat": "law",
+          "type": "event",
+          "place": { "en": "International Court of Justice, The Hague, Netherlands", "es": "Corte Internacional de Justicia, La Haya, Países Bajos" },
+          "country": "NLD",
+          "text": { "en": "A small African state almost 12,000 kilometres away took Myanmar to court. By nine votes to six the judges held Myanmar responsible for genocide, a finding they had never made against a state before.", "es": "Un pequeño Estado africano, a casi 12 000 kilómetros, llevó a Myanmar a juicio. Por nueve votos a seis, los jueces lo declararon responsable de genocidio, algo que nunca habían fallado contra un Estado." },
+          "details": { "en": "The Gambia filed the case in 2019, after its justice minister, a former prosecutor at the Rwanda tribunal, had visited the camps and recognised, he said, the stench of genocide. Any state that has signed the Genocide Convention may do this, even if none of its people was hurt. Myanmar argued that the army had fought terrorists. The court ordered it to investigate and prosecute suspects and to compensate victims, in an amount to be fixed later. It did not order Myanmar to give the Rohingya citizenship, as The Gambia had asked. Much of Rakhine is now held by a rebel army, not by the government.", "es": "Gambia presentó el caso en 2019, después de que su ministro de Justicia, antes fiscal en el tribunal de Ruanda, visitara los campos y reconociera, dijo, el hedor del genocidio. Cualquier Estado que haya firmado la Convención contra el Genocidio puede hacerlo, aunque no haya víctimas suyas. Myanmar alegó que el ejército combatía a terroristas. La corte le ordenó investigar y juzgar a los sospechosos e indemnizar a las víctimas, con un monto por fijar. No le ordenó dar la ciudadanía a los rohinyás, como pedía Gambia. Hoy buena parte de Rakáin está en manos de un ejército rebelde, no del gobierno." },
+          "wiki": { "en": "Rohingya genocide case", "es": "" }
+        },
+        {
+          "id": "dominican-ruling",
+          "name": { "en": "Born there, foreign since 1929", "es": "Nacidos allí, extranjeros desde 1929" },
+          "date": "2013-09-23",
+          "at": [-69.9312, 18.4861],
+          "cat": "law",
+          "type": "event",
+          "place": { "en": "Santo Domingo, Dominican Republic", "es": "Santo Domingo, República Dominicana" },
+          "country": "DOM",
+          "text": { "en": "The Dominican Constitutional Court ruled that children of foreigners without residence papers, back to 1929, had never been citizens. Most were the children and grandchildren of Haitian cane cutters.", "es": "El Tribunal Constitucional dominicano falló que los hijos de extranjeros sin residencia, desde 1929, nunca habían sido ciudadanos. Casi todos eran hijos y nietos de haitianos que cortaban caña." },
+          "details": { "en": "The state and private mills had brought the cutters in by contract for decades. Human rights bodies put the number affected at well over 100,000, and the Inter-American Court of Human Rights ruled against the country in 2014. Defenders of the judgment said that every nation decides who belongs, that the constitution had always excluded people 'in transit', and that one half of the island cannot be asked to carry the troubles of the other. A law of 2014 gave papers back to those who had been in the civil registry and offered the rest a path as foreigners, which few managed to finish. Deportations to Haiti have risen steeply since 2024.", "es": "El Estado y los ingenios privados habían llevado a los cortadores por contrato durante décadas. Organismos de derechos humanos calcularon más de 100 000 afectados, y la Corte Interamericana de Derechos Humanos falló contra el país en 2014. Los defensores de la sentencia dijeron que cada nación decide quién pertenece, que la constitución siempre había excluido a quienes estaban «en tránsito» y que a una mitad de la isla no se le puede pedir que cargue con los problemas de la otra. Una ley de 2014 devolvió los papeles a quienes estaban en el registro civil y ofreció a los demás un camino como extranjeros, que pocos lograron terminar. Desde 2024 han aumentado mucho las deportaciones a Haití." },
+          "wiki": { "en": "La Sentencia", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "2026",
+      "title": { "en": "At the door now", "es": "En la puerta, hoy" },
+      "text": { "en": "At the end of 2025 war and persecution had uprooted 117.8 million people, most inside their own country. Two in three refugees live in a country next to their own. The map shows the seven largest hosts.", "es": "A fines de 2025 la guerra y la persecución habían desplazado a 117,8 millones de personas, casi todas dentro de su país. Dos de cada tres refugiados viven en un país vecino al suyo. En el mapa, los siete que más reciben." },
+      "details": { "en": "Colombia, Germany, Türkiye, Uganda, Iran, Chad and Pakistan took in the most, and about seven in ten refugees live in low- and middle-income countries. It was the first fall in the total for ten years, partly because people went back to Syria, Afghanistan and Sudan, not always freely or in safety. About the door itself people of good faith disagree. Those who want fewer arrivals, from Denmark's Social Democrats to the parties of the right that lead Italy, say that a country must choose who enters, that welfare, housing and trust have limits, and that open routes enrich smugglers. Those who want wider doors, among them many churches, employers and human rights groups, say that asylum is a duty, that ageing countries need workers, and that walls move deaths elsewhere without ending the journeys. Meanwhile someone goes on putting a plate on the table for a guest, in a tent, a flat or a parish hall. In many languages the word for that person and the word for foreigner are the same.", "es": "Colombia, Alemania, Turquía, Uganda, Irán, Chad y Pakistán son los que más recibieron, y unos siete de cada diez refugiados viven en países de ingresos bajos y medios. Fue la primera baja del total en diez años, en parte porque hubo gente que volvió a Siria, Afganistán y Sudán, no siempre por su voluntad ni a salvo. Sobre la puerta misma no hay acuerdo entre personas de buena fe. Quienes quieren menos llegadas, de los socialdemócratas de Dinamarca a los partidos de derecha que gobiernan Italia, dicen que un país debe elegir quién entra, que el bienestar, la vivienda y la confianza tienen límites y que las rutas abiertas enriquecen a los traficantes. Quienes quieren puertas más anchas, entre ellos muchas iglesias, empresarios y grupos de derechos humanos, dicen que el asilo es un deber, que los países que envejecen necesitan trabajadores y que los muros mudan las muertes de lugar sin acabar con los viajes. Mientras tanto alguien pone un plato más en la mesa, en una carpa, un departamento o un salón parroquial. En muchas lenguas la palabra para esa persona y la palabra extranjero son la misma." },
+      "camera": { "lon": -2, "lat": 24, "zoom": 1 },
+      "control": { "hosts": ["COL", "DEU", "TUR", "UGA", "IRN", "TCD", "PAK"] },
+      "places": [
+        {
+          "id": "porta-d-europa",
+          "name": { "en": "A door with nothing behind it", "es": "Una puerta sin nada detrás" },
+          "date": "2008-06-28",
+          "at": [12.614, 35.4935],
+          "cat": "art",
+          "type": "work",
+          "place": { "en": "Lampedusa, Italy", "es": "Lampedusa, Italia" },
+          "country": "ITA",
+          "text": { "en": "Mimmo Paladino's five-metre gate stands open on the rocks at Europe's southern edge, set with clay shoes, bowls and hands. It remembers those who died trying to reach this island from Africa.", "es": "La puerta de cinco metros de Mimmo Paladino se alza abierta sobre las rocas, en el borde sur de Europa, con zapatos, cuencos y manos de barro. Recuerda a quienes murieron tratando de llegar a esta isla desde África." },
+          "details": { "en": "Lampedusa lies nearer to Tunisia than to Sicily, and some 6,000 people live there. On 3 October 2013 a boat burned and sank half a mile offshore, and 368 people drowned, most of them from Eritrea. Fishermen pulled out whom they could; for years the law of the sea and the fear of being charged with smuggling have pulled them two ways. The UN's migration agency has counted over 30,000 dead or missing in the Mediterranean since 2014, at least 2,108 of them in 2025. Arrivals in Italy fell by about half in 2026; the deaths, on early counts, hardly did.", "es": "Lampedusa está más cerca de Túnez que de Sicilia, y viven allí unas 6000 personas. El 3 de octubre de 2013 un barco se incendió y se hundió cerca de la costa, y se ahogaron 368 personas, casi todas de Eritrea. Los pescadores sacaron a quienes pudieron; desde hace años tiran de ellos la ley del mar por un lado y el miedo a ser acusados de tráfico por el otro. La agencia de la ONU para las migraciones ha contado más de 30 000 muertos o desaparecidos en el Mediterráneo desde 2014, al menos 2108 de ellos en 2025. Las llegadas a Italia bajaron cerca de la mitad en 2026; las muertes, según cuentas provisorias, casi nada." },
+          "wiki": { "en": "Lampedusa", "es": "Lampedusa" }
+        },
+        {
+          "id": "passport-ranking",
+          "name": { "en": "The passport you were born with", "es": "El pasaporte con el que naciste" },
+          "date": "2026-10",
+          "at": [69.2124, 34.5659],
+          "cat": "law",
+          "type": "event",
+          "place": { "en": "Kabul Airport, Afghanistan", "es": "Aeropuerto de Kabul, Afganistán" },
+          "country": "AFG",
+          "text": { "en": "In October 2026 a Singaporean could travel to 193 places without asking for a visa first, and an Afghan to 22. The booklets look much the same. Most people get theirs by birth.", "es": "En octubre de 2026 alguien de Singapur podía viajar a 193 destinos sin pedir visa antes, y alguien de Afganistán, a 22. Las libretas se parecen mucho. La mayoría recibe la suya al nacer." },
+          "details": { "en": "The ranking is made by Henley & Partners, a firm that also helps the rich to acquire a second nationality; several states in the Caribbean and elsewhere sell one for an investment. Everyone else fills in forms, shows bank statements, pays a fee that is not returned and waits. Consulates say that visas keep out people who would overstay. Applicants from Africa and South Asia, students and grandmothers among them, are refused far more often than others. On average a passport opened 58 doors in 2006 and 108 in 2026, but the gap between top and bottom has grown as well.", "es": "La lista la hace Henley & Partners, una empresa que también ayuda a los ricos a conseguir otra nacionalidad; varios Estados del Caribe y de otros lugares la dan a cambio de una inversión. Los demás llenan formularios, muestran cuentas bancarias, pagan una tarifa que no se devuelve y esperan. Los consulados dicen que la visa frena a quienes se quedarían más de lo permitido. A los solicitantes de África y del sur de Asia, estudiantes y abuelas incluidos, se los rechaza mucho más que a otros. En promedio un pasaporte abría 58 puertas en 2006 y 108 en 2026, pero también creció la distancia entre el primero y el último." },
+          "wiki": { "en": "Henley Passport Index", "es": "" }
+        },
+        {
+          "id": "eu-asylum-pact",
+          "name": { "en": "Europe's new rules", "es": "Las nuevas reglas de Europa" },
+          "date": "2026-06-12",
+          "at": [4.3836, 50.8431],
+          "cat": "law",
+          "type": "event",
+          "place": { "en": "Brussels, Belgium", "es": "Bruselas, Bélgica" },
+          "country": "BEL",
+          "text": { "en": "Since 12 June 2026 everyone who enters the EU without papers is screened within seven days, some asylum claims are decided at the border, and states must help each other with places, money or staff.", "es": "Desde el 12 de junio de 2026 a quien entra sin papeles en la UE se lo examina en un plazo de siete días, algunos pedidos de asilo se deciden en la frontera y los Estados deben ayudarse con plazas, dinero o personal." },
+          "details": { "en": "The Pact on Migration and Asylum took eight years of quarrels. The Commission says that it is firm and fair: quick answers, support for countries on the edge such as Greece and Italy, and an exemption from the border procedure for children on their own. Human Rights Watch and others say that people from countries with few successful claims will be judged in haste and in what amounts to detention. Several governments, Poland's among them, have refused to take people in under the sharing rule. More than four million Ukrainians were let in after 2022 under another rule, at once and without an asylum hearing.", "es": "El Pacto sobre Migración y Asilo costó ocho años de peleas. La Comisión dice que es firme y justo: respuestas rápidas, apoyo a países del borde como Grecia e Italia, y los niños que llegan solos exentos del trámite en frontera. Human Rights Watch y otros dicen que a la gente de países con pocos asilos concedidos se la juzgará de prisa y en algo que equivale a una detención. Varios gobiernos, entre ellos el de Polonia, se han negado a recibir gente por la regla del reparto. A más de cuatro millones de ucranianos se los admitió desde 2022 con otra norma, enseguida y sin audiencia de asilo." },
+          "wiki": { "en": "New Pact on Migration and Asylum", "es": "" }
+        },
+        {
+          "id": "bidibidi",
+          "name": { "en": "A plot of land in Bidibidi", "es": "Una parcela en Bidibidi" },
+          "date": "2016-08",
+          "at": [31.35, 3.53],
+          "cat": "place",
+          "type": "place",
+          "place": { "en": "Yumbe, Uganda", "es": "Yumbe, Uganda" },
+          "country": "UGA",
+          "text": { "en": "South Sudanese who cross into Uganda have been given a small plot, the right to work and a place in the village school. With 1.9 million refugees it is Africa's largest host.", "es": "A los sursudaneses que cruzan a Uganda se les ha dado una parcela pequeña, derecho a trabajar y un lugar en la escuela de la aldea. Con 1,9 millones de refugiados, es el país de África que más recibe." },
+          "details": { "en": "Many older people in the north of Uganda were refugees in Sudan themselves in the 1980s, and say so. Bidibidi filled up in four months of 2016 and held over a quarter of a million people, with markets, mud-brick homes and a music hall. The land is lent by local clans, who hoped for roads, clinics and wells in return. Aid has not kept pace with arrivals: in 2025 food rations were cut for many, and quarrels over firewood and water have grown. Officials in Kampala ask how long the door can stay open, and who will help to pay.", "es": "Muchos mayores del norte de Uganda fueron refugiados en Sudán en los años ochenta, y lo dicen. Bidibidi se llenó en cuatro meses de 2016 y llegó a tener más de un cuarto de millón de personas, con mercados, casas de adobe y una sala de música. La tierra la prestan los clanes del lugar, que esperaban a cambio caminos, clínicas y pozos. La ayuda no creció al ritmo de las llegadas: en 2025 se recortaron las raciones de muchos, y han aumentado las peleas por la leña y el agua. En Kampala preguntan cuánto tiempo podrá seguir abierta la puerta y quién ayudará a pagar." },
+          "wiki": { "en": "Bidibidi Refugee Settlement", "es": "" }
+        }
+      ]
+    }
+  ],
+  "outcome": { "en": "The oldest rule about strangers is to feed them first and ask later. Cities, kingdoms and states added others: the token, the tax, the quarter, the expulsion order, the passport, the right not to be sent back. In 2026 states decide who may enter, courts and treaties set some limits to what they decide, and tens of millions of people wait on one side or the other of a door.", "es": "La regla más antigua sobre los extraños es darles de comer primero y preguntar después. Ciudades, reinos y Estados agregaron otras: la ficha, el impuesto, el barrio aparte, la orden de expulsión, el pasaporte, el derecho a no ser devuelto. En 2026 los Estados deciden quién entra, los tribunales y tratados ponen algunos límites a lo que deciden, y decenas de millones de personas esperan de un lado o del otro de una puerta." },
+  "sources": [
+    { "title": "UCL Digital Egypt: the Tale of Sinuhe", "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/sanehat/index.html" },
+    { "title": "William L. Moran: The Amarna Letters, EA 30 (Johns Hopkins University Press, 1992)", "url": "https://www.press.jhu.edu/books/title/2145/amarna-letters" },
+    { "title": "Homer: Odyssey 14, Perseus Digital Library", "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0135:book=14" },
+    { "title": "Lysias: Against Eratosthenes, Perseus Digital Library", "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0154:speech=12" },
+    { "title": "Valerie Hansen: The Silk Road, a New History (Oxford University Press, 2012)", "url": "https://global.oup.com/academic/product/the-silk-road-9780190218423" },
+    { "title": "Hávamál, Codex Regius: The Árni Magnússon Institute, Reykjavík", "url": "https://www.arnastofnun.is/en" },
+    { "title": "Henry Kamen: The Spanish Inquisition (Yale University Press, 4th ed. 2014)", "url": "https://yalebooks.yale.edu/book/9780300180510/the-spanish-inquisition/" },
+    { "title": "Mark Mazower: Salonica, City of Ghosts (2004)", "url": "https://www.penguinrandomhouse.com/books/110509/salonica-city-of-ghosts-by-mark-mazower/" },
+    { "title": "Jewish Museum of Venice: the Ghetto", "url": "https://www.ghettovenezia.com/en/" },
+    { "title": "Angel Island Immigration Station Foundation: history", "url": "https://www.aiisf.org/history" },
+    { "title": "National Archives of Australia: Immigration Restriction Act 1901", "url": "https://www.naa.gov.au/explore-collection/immigration-and-citizenship/immigration-restriction-act-1901" },
+    { "title": "Brookings: Supreme Court upholds birthright citizenship (July 2026)", "url": "https://www.brookings.edu/articles/supreme-court-upholds-birthright-citizenship-rejects-trump-order" },
+    { "title": "Nobel Prize: Fridtjof Nansen, Peace Prize 1922", "url": "https://www.nobelprize.org/prizes/peace/1922/nansen/facts/" },
+    { "title": "South African History Online: the 1956 Women's March", "url": "https://www.sahistory.org.za/article/1956-womens-march-pretoria-9-august" },
+    { "title": "United States Holocaust Memorial Museum: Voyage of the St. Louis", "url": "https://encyclopedia.ushmm.org/content/en/article/voyage-of-the-st-louis" },
+    { "title": "Yad Vashem: Besa, a code of honour", "url": "https://www.yadvashem.org/yv/en/exhibitions/besa/index.asp" },
+    { "title": "UN Treaty Collection: Convention relating to the Status of Refugees, parties", "url": "https://treaties.un.org/pages/ViewDetailsII.aspx?src=TREATY&mtdsg_no=V-2&chapter=5&Temp=mtdsg2&clang=_en" },
+    { "title": "Home Office: Windrush Lessons Learned Review (2020)", "url": "https://www.gov.uk/government/publications/windrush-lessons-learned-review" },
+    { "title": "UNHCR: Global Trends 2025 (June 2026)", "url": "https://www.unhcr.org/sites/default/files/2026-06/global-trends-report-2025.pdf" },
+    { "title": "OPB / AP: UN court rules Myanmar committed genocide against the Rohingya (19 November 2026)", "url": "https://www.opb.org/article/2026/11/19/top-u-n-court-rules-myanmar-committed-genocide-against-rohingya/" },
+    { "title": "European Commission: new migration and asylum rules enter into application (12 June 2026)", "url": "https://home-affairs.ec.europa.eu/news/new-migration-and-asylum-rules-enter-application-what-changing-2026-06-12_en" },
+    { "title": "Human Rights Watch: questions and answers on the EU Pact on Migration and Asylum (June 2026)", "url": "https://www.hrw.org/news/2026/06/10/questions-and-answers-the-eu-pact-on-migration-and-asylum" },
+    { "title": "Euronews: almost 8,000 people died on migration routes in 2025, IOM says (April 2026)", "url": "https://www.euronews.com/2026/04/21/almost-8000-people-died-or-disappeared-on-migration-routes-in-2025-iom-says" },
+    { "title": "Henley Passport Index", "url": "https://www.henleyglobal.com/passport-index" }
+  ]
+}

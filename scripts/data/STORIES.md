@@ -8,6 +8,7 @@ The time-travel collections share the story format of Wars and conquests:
 | Food through time | `scripts/data/food/` | where crops and animals were tamed, how foods travelled, where dishes were born |
 | Great structures | `scripts/data/structures/` | where and when great structures were built, by whom, why and how |
 | Homes, streets and daily life | `scripts/data/living/` | how ordinary things are made and used, then and now, all over the world: homes, building materials, flats, streets, city plans, water, drains and toilets; rubbish, light, heat, kitchens, washing, beds, clothes, transport, shops, school, fire and burial (see [Homes, streets and daily life](#homes-streets-and-daily-life) below) |
+| Customs and society | `scripts/data/society/` | how people have lived together and how the rules changed: marriage, love and gender, greetings, table manners, hats and veils, women's lives, children at work, slavery, castes and ranks, strangers, taboos and offerings (see [Customs and society](#customs-and-society) below) |
 | Peoples and civilizations | `scripts/data/people/` | human origins and migrations, and where civilizations rose and fell, with their capitals, works and what remains |
 | Life through time | `scripts/data/life/` | the story of life on the drifting continents: first life, fossils, extinctions, dinosaurs, mammals, the Ice Age, tamed animals, species then and now (see [Life through time](#life-through-time) below) |
 | Games of the world | `scripts/data/games/` | every Summer and Winter Olympics and every men's and women's World Cup, with the countries that took part, medals, champions and boycotts; the Tour de France and the great marathons (see [Games of the world](#games-of-the-world) below) |
@@ -591,6 +592,30 @@ daily life through time and around the world.
   carry water, the neighbourhoods cleared for a boulevard or a motorway.
 - **Today is part of every story:** its last steps say how it is done now in different countries and who still lacks it, with
   the year and source of every figure (WHO/UNICEF for water and toilets, UN-Habitat for housing).
+
+## Customs and society
+
+Folder `scripts/data/society/`, since v0.98.0. A story follows one rule of living together: where it came from, who kept it, who
+refused it, and how it is now. The customs of today by country are in `scripts/data/customs/`, and those of 69 past cultures
+in `scripts/data/customs/past/`: a story must not contradict them, and they are the first place to look for facts.
+
+- **"Usual here", never "these people are like this".** Say which class, region, century or faith kept a custom, and that others
+  did not. Living peoples in the present tense, with the name they use for themselves.
+- **No ladder of progress ending in Europe.** Several answers at the same time on every inhabited continent. Some freedoms are
+  old and were lost, some cruelties are modern; say what colonial law forbade, imposed or invented.
+- **Harm is told plainly**, in few words and without gore: who suffered, who profited, who objected at the time. No euphemism (a
+  girl married at 12 is a child; an enslaved woman could not consent).
+- **Contested matters** (veils, transgender law, caste quotas, reparations, migration): each side's position as its own, who holds
+  it, and what the law is, with the year. The app takes no side in what is argued today.
+- **Accounts by enemies and conquerors** (Romans on Druids, Spaniards on the Aztecs, missionaries and colonial officers) are named
+  as such, with what archaeology adds.
+- **Our words are not theirs:** nobody of the past is called gay, transgender or non-binary; say what they did and what their time
+  called it.
+- **Good stories that are false** (droit du seigneur, chastity belts, the handshake to show no sword) only as legends, with what is
+  known.
+- **Colours take no side:** on a map of laws or habits, those of the customs map: usual `#1f6fb2`, accepted `#8ecae6`, frowned
+  upon `#f7a23b`, against the law `#c22f2f`.
+- **Not asked in the quizzes:** items of the categories `slavery`, `offering` and `childhood`.
 
 ## World Heritage
 
