@@ -1,0 +1,2375 @@
+[
+ {
+  "id": "cervantes--don-quixote",
+  "author": "cervantes",
+  "title": "Don Quixote",
+  "original": "El ingenioso hidalgo don Quijote de la Mancha",
+  "language": "Spanish",
+  "year": "1605",
+  "yearEnd": "1615",
+  "published": {
+   "place": "Madrid",
+   "at": [
+    -3.7038,
+    40.4168
+   ]
+  },
+  "genre": "novel",
+  "forms": [
+   "frame-narrative",
+   "metafiction",
+   "prose"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "La Mancha, Spain",
+   "at": [
+    -3.0,
+    39.4
+   ],
+   "country": "ESP",
+   "text": "The roads, inns and villages of La Mancha, the Sierra Morena, Aragon and Catalonia in Cervantes's own time."
+  },
+  "journey": [
+   {
+    "place": "His village in La Mancha",
+    "at": [
+     -3.0919,
+     39.1253
+    ],
+    "text": "A village 'whose name I have no desire to recall'; Argamasilla de Alba is one of the traditional candidates."
+   },
+   {
+    "place": "Campo de Montiel",
+    "at": [
+     -2.9,
+     38.75
+    ],
+    "text": "On his first sally he rides at dawn across the ancient plain of Montiel."
+   },
+   {
+    "place": "Puerto Lápice",
+    "at": [
+     -3.4833,
+     39.3236
+    ],
+    "text": "Tradition places here the inn where the innkeeper 'dubs' him a knight."
+   },
+   {
+    "place": "Campo de Criptana",
+    "at": [
+     -3.1236,
+     39.4047
+    ],
+    "text": "On the second sally, with Sancho, he charges the windmills he takes for giants."
+   },
+   {
+    "place": "Sierra Morena",
+    "at": [
+     -3.5,
+     38.38
+    ],
+    "text": "He does penance for Dulcinea in the mountains, imitating Amadís."
+   },
+   {
+    "place": "El Toboso",
+    "at": [
+     -3.0028,
+     39.5136
+    ],
+    "text": "On the third sally he seeks Dulcinea, and Sancho passes off a peasant girl as the enchanted lady."
+   },
+   {
+    "place": "Cave of Montesinos",
+    "at": [
+     -2.85,
+     38.95
+    ],
+    "text": "He is lowered into the cave and returns with marvellous visions."
+   },
+   {
+    "place": "Pedrola",
+    "at": [
+     -1.2153,
+     41.7889
+    ],
+    "text": "The palace of the Duke and Duchess in Aragon, traditionally placed here, where the knight and Sancho are made the butt of elaborate jokes."
+   },
+   {
+    "place": "Barcelona",
+    "at": [
+     2.1734,
+     41.3851
+    ],
+    "text": "He sees the sea and a printing press, and is defeated on the beach by the Knight of the White Moon."
+   },
+   {
+    "place": "His village",
+    "at": [
+     -3.0919,
+     39.1253
+    ],
+    "text": "He returns home, recovers his sanity as Alonso Quijano the Good, and dies."
+   }
+  ],
+  "places": [
+   {
+    "name": "El Toboso",
+    "at": [
+     -3.0028,
+     39.5136
+    ],
+    "role": "Home of Dulcinea, the peasant Aldonza Lorenzo turned into a lady"
+   },
+   {
+    "name": "Toledo",
+    "at": [
+     -4.0273,
+     39.8628
+    ],
+    "role": "In the Alcaná market the narrator buys the Arabic manuscript of Cide Hamete Benengeli"
+   },
+   {
+    "name": "Zaragoza",
+    "at": [
+     -0.8891,
+     41.6488
+    ],
+    "role": "Don Quixote refuses to go there because a false sequel had sent him to its jousts"
+   },
+   {
+    "name": "Barcelona",
+    "at": [
+     2.1734,
+     41.3851
+    ],
+    "role": "The only city he visits, and the scene of his final defeat"
+   }
+  ],
+  "plot": "Alonso Quijano, a gentleman of La Mancha, reads so many books of chivalry that he loses his wits, renames himself Don Quixote, takes the old nag Rocinante and the peasant Sancho Panza as squire, and rides out to right wrongs for his imaginary lady Dulcinea. He fights windmills, sheep and puppets, frees galley slaves and is beaten again and again. In the second part, everyone has read the first, and he is mocked by dukes and defeated by the bachelor Sansón Carrasco; home again, he renounces chivalry and dies.",
+  "why": "Often called the first modern novel: it invented the play of illusion and reality, of reader and book, that the novel has explored ever since.",
+  "details": "Part I appeared in Madrid in 1605 and was an instant success; an impostor named Avellaneda published a false sequel in 1614, which Cervantes mocks in his own Part II of 1615. The pretended Arab historian Cide Hamete and the characters who discuss their own book make it a pioneering metafiction. Translated into English by Thomas Shelton (1612) and into almost every language, it gave the world the word 'quixotic' and shaped Fielding, Sterne, Flaubert, Dostoevsky and Borges.",
+  "firstLine": {
+   "original": "En un lugar de la Mancha, de cuyo nombre no quiero acordarme…",
+   "english": "In a village of La Mancha, the name of which I have no desire to call to mind…",
+   "translator": "John Ormsby",
+   "speaker": "don-quixote"
+  },
+  "quote": {
+   "original": "La libertad, Sancho, es uno de los más preciosos dones que a los hombres dieron los cielos;",
+   "english": "Freedom, Sancho, is one of the most precious gifts that heaven has bestowed upon men;",
+   "translator": "John Ormsby",
+   "speaker": "don-quixote"
+  },
+  "characters": [
+   {
+    "id": "don-quixote",
+    "name": "Don Quixote",
+    "role": "protagonist",
+    "text": "A thin, ageing gentleman who believes he is a knight-errant.",
+    "at": [
+     -3.0,
+     39.4
+    ]
+   },
+   {
+    "id": "sancho-panza",
+    "name": "Sancho Panza",
+    "role": "squire",
+    "text": "A shrewd, earthy peasant who follows his master for the promise of an island to govern."
+   },
+   {
+    "id": "dulcinea",
+    "name": "Dulcinea del Toboso",
+    "role": "lady",
+    "text": "The farm girl Aldonza Lorenzo, idealised into a peerless lady.",
+    "at": [
+     -3.0028,
+     39.5136
+    ]
+   },
+   {
+    "id": "rocinante",
+    "name": "Rocinante",
+    "role": "horse",
+    "text": "The knight's bony old nag."
+   },
+   {
+    "id": "sanson-carrasco",
+    "name": "Sansón Carrasco",
+    "role": "rival",
+    "text": "A Salamanca graduate who fights the knight as the Knight of the Mirrors and of the White Moon.",
+    "at": [
+     2.1734,
+     41.3851
+    ]
+   },
+   {
+    "id": "cide-hamete",
+    "name": "Cide Hamete Benengeli",
+    "role": "fictional author",
+    "text": "The invented Moorish historian whose chronicle the narrator claims to translate.",
+    "at": [
+     -4.0273,
+     39.8628
+    ]
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "symphonic",
+    "composer": "r-strauss",
+    "title": "Don Quixote",
+    "catalog": "Op. 35"
+   },
+   {
+    "kind": "opera",
+    "composer": "massenet",
+    "title": "Don Quichotte"
+   },
+   {
+    "kind": "orchestral",
+    "composer": "telemann",
+    "title": "Burlesque de Quixotte",
+    "catalog": "TWV 55:G10"
+   },
+   {
+    "kind": "ballet",
+    "composer": "minkus",
+    "title": "Don Quixote"
+   },
+   {
+    "kind": "opera",
+    "composer": "falla",
+    "title": "El retablo de maese Pedro"
+   },
+   {
+    "kind": "song",
+    "composer": "ravel",
+    "title": "Don Quichotte à Dulcinée"
+   }
+  ],
+  "themes": [
+   "illusion and reality",
+   "chivalry",
+   "madness",
+   "friendship",
+   "fiction"
+  ],
+  "wiki": "Don Quixote"
+ },
+ {
+  "id": "cervantes--exemplary-novels",
+  "author": "cervantes",
+  "title": "Exemplary Novels",
+  "original": "Novelas ejemplares",
+  "language": "Spanish",
+  "year": "1613",
+  "published": {
+   "place": "Madrid",
+   "at": [
+    -3.7038,
+    40.4168
+   ]
+  },
+  "genre": "short-stories",
+  "forms": [
+   "prose"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age"
+  ],
+  "level": 2,
+  "places": [
+   {
+    "name": "Seville",
+    "at": [
+     -5.9845,
+     37.3891
+    ],
+    "role": "Rinconete and Cortadillo join Monipodio's guild of thieves"
+   },
+   {
+    "name": "Madrid",
+    "at": [
+     -3.7038,
+     40.4168
+    ],
+    "role": "The gypsy girl Preciosa dances in the streets"
+   },
+   {
+    "name": "Valladolid",
+    "at": [
+     -4.7245,
+     41.6523
+    ],
+    "role": "The two talking dogs of the Colloquy guard the Hospital of the Resurrection"
+   },
+   {
+    "name": "Salamanca",
+    "at": [
+     -5.6635,
+     40.9701
+    ],
+    "role": "The student of The Glass Graduate studies here before going mad"
+   },
+   {
+    "name": "Toledo",
+    "at": [
+     -4.0273,
+     39.8628
+    ],
+    "role": "The inn of The Illustrious Kitchen-Maid"
+   },
+   {
+    "name": "Barcelona",
+    "at": [
+     2.1734,
+     41.3851
+    ],
+    "role": "The Two Damsels ends in the city"
+   }
+  ],
+  "plot": "Twelve novellas: comic and realistic tales of rogues, students and dogs, and romantic tales of lost children, kidnappings and disguises, from the thieves' guild of Seville to the gypsy camps around Madrid and the seas of the Mediterranean.",
+  "why": "The book that brought the Italian novella into Spanish and showed Cervantes's range beyond Don Quixote.",
+  "details": "In the prologue Cervantes paints a famous self-portrait and claims to be the first to write novellas in Castilian, his own and not translated. He called them exemplary because each, he said, offers a useful example. Several were adapted for the stage across Europe. The twelve tales include Rinconete and Cortadillo, The Glass Graduate, The Jealous Extremaduran and The Illustrious Kitchen-Maid.",
+  "quote": {
+   "original": "yo soy el primero que he novelado en lengua castellana",
+   "english": "I am the first to have written novellas in the Castilian tongue",
+   "translator": "pack"
+  },
+  "themes": [
+   "realism",
+   "romance",
+   "society"
+  ],
+  "wiki": "Novelas ejemplares"
+ },
+ {
+  "id": "cervantes--la-gitanilla",
+  "author": "cervantes",
+  "partOf": "cervantes--exemplary-novels",
+  "title": "The Little Gypsy Girl",
+  "original": "La gitanilla",
+  "language": "Spanish",
+  "year": "1613",
+  "published": {
+   "place": "Madrid",
+   "at": [
+    -3.7038,
+    40.4168
+   ]
+  },
+  "genre": "novella",
+  "forms": [
+   "prose"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Madrid and Murcia",
+   "at": [
+    -3.7038,
+    40.4168
+   ],
+   "country": "ESP",
+   "text": "The gypsy bands around Madrid and the roads to Murcia in the early 17th century."
+  },
+  "places": [
+   {
+    "name": "Murcia",
+    "at": [
+     -1.1307,
+     37.9922
+    ],
+    "role": "Preciosa's true parents, the corregidor and his wife, are found here"
+   }
+  ],
+  "plot": "Preciosa, the most beautiful and witty of the gypsy girls who dance in Madrid, agrees to marry the young nobleman Juan de Cárcamo only if he lives for two years as a gypsy. He joins the band as Andrés Caballero. Arrested in Murcia after a false accusation, he is saved when Preciosa is revealed as the corregidor's daughter, stolen as a baby.",
+  "why": "The most romantic of the novellas, which made the dancing gypsy girl a figure of European literature.",
+  "details": "Preciosa is often seen as an ancestor of later gypsy heroines such as Hugo's Esmeralda. P. A. Wolff's play Preciosa, based on the novella, was staged with music by Carl Maria von Weber in 1821. It opens the Exemplary Novels and was one of the most imitated, inspiring plays in Spain and abroad. It opens with Cervantes's famous ironic sentence claiming that Gypsies seem to have been born into the world only to be thieves.",
+  "characters": [
+   {
+    "id": "preciosa",
+    "name": "Preciosa",
+    "role": "heroine",
+    "text": "A gypsy girl of fifteen, chaste, clever and a fine dancer.",
+    "at": [
+     -3.7038,
+     40.4168
+    ]
+   },
+   {
+    "id": "andres",
+    "name": "Andrés Caballero",
+    "role": "lover",
+    "text": "The nobleman Juan de Cárcamo in gypsy disguise."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "incidental",
+    "composer": "weber",
+    "title": "Preciosa",
+    "catalog": "Op. 78"
+   }
+  ],
+  "themes": [
+   "love",
+   "identity",
+   "freedom"
+  ],
+  "wiki": "La gitanilla"
+ },
+ {
+  "id": "cervantes--colloquy-of-the-dogs",
+  "author": "cervantes",
+  "partOf": "cervantes--exemplary-novels",
+  "title": "The Dialogue of the Dogs",
+  "original": "El coloquio de los perros",
+  "language": "Spanish",
+  "year": "1613",
+  "published": {
+   "place": "Madrid",
+   "at": [
+    -3.7038,
+    40.4168
+   ]
+  },
+  "genre": "novella",
+  "forms": [
+   "prose",
+   "frame-narrative",
+   "picaresque-structure"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "The Hospital of the Resurrection, Valladolid",
+   "at": [
+    -4.7245,
+    41.6523
+   ],
+   "country": "ESP",
+   "text": "A night in a Valladolid hospital, overheard by a feverish soldier; the dogs' memories range over Andalusia."
+  },
+  "places": [
+   {
+    "name": "Seville",
+    "at": [
+     -5.9845,
+     37.3891
+    ],
+    "role": "Berganza begins life in the city's slaughterhouse"
+   },
+   {
+    "name": "Montilla",
+    "at": [
+     -4.6383,
+     37.5869
+    ],
+    "role": "The old witch Cañizares tells Berganza that he may be a bewitched human child"
+   }
+  ],
+  "plot": "One night two hospital guard dogs, Cipión and Berganza, find they can talk. Berganza tells the story of his life with a series of masters, butchers, shepherds, a merchant, a corrupt constable, a soldier, actors and a witch, while Cipión comments and warns him against gossip. The dialogue is presented as written down by a soldier convalescing from disease.",
+  "why": "A brilliant satire and a picaresque life told by a dog, framed by another tale in a dazzling game of narrators.",
+  "details": "It is framed by The Deceitful Marriage, whose hero Campuzano claims to have overheard the dogs. E. T. A. Hoffmann wrote a sequel about the dog Berganza. Berganza's years with shepherds unmask the idealised pastoral novel, and his time with a constable exposes urban corruption. The dogs Cipión and Berganza find they can talk during one night in the Hospital of the Resurrection in Valladolid, and Berganza tells his life while Cipión comments.",
+  "characters": [
+   {
+    "id": "berganza",
+    "name": "Berganza",
+    "role": "narrator",
+    "text": "A dog who has served many masters."
+   },
+   {
+    "id": "cipion",
+    "name": "Cipión",
+    "role": "listener",
+    "text": "His more philosophical companion."
+   }
+  ],
+  "themes": [
+   "satire",
+   "storytelling",
+   "society"
+  ],
+  "wiki": "The Dialogue of the Dogs"
+ },
+ {
+  "id": "cervantes--la-galatea",
+  "author": "cervantes",
+  "title": "La Galatea",
+  "original": "Primera parte de La Galatea",
+  "language": "Spanish",
+  "year": "1585",
+  "published": {
+   "place": "Alcalá de Henares",
+   "at": [
+    -3.3644,
+    40.4818
+   ]
+  },
+  "genre": "novel",
+  "forms": [
+   "prose",
+   "verse"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "The banks of the Tagus",
+   "at": [
+    -4.0273,
+    39.8628
+   ],
+   "country": "ESP",
+   "text": "An idealised pastoral world along the river Tagus."
+  },
+  "plot": "Shepherds on the banks of the Tagus, above all Elicio and Erastro, both in love with the beautiful Galatea, tell one another their stories of love and jealousy in prose and verse. The book breaks off with a promised second part that never appeared.",
+  "why": "Cervantes's first book, a pastoral romance that he loved to the end of his life.",
+  "details": "In the 'Song of Calliope' Cervantes praises about a hundred living Spanish poets. In Don Quixote the priest spares the Galatea from the fire, waiting for its second part. It mixes prose with many poems, in the tradition of Jorge de Montemayor's Diana. It was Cervantes's first book, and he promised its second part until the end of his life without ever publishing it.",
+  "characters": [
+   {
+    "id": "galatea",
+    "name": "Galatea",
+    "role": "shepherdess",
+    "text": "Beautiful and indifferent to love."
+   },
+   {
+    "id": "elicio",
+    "name": "Elicio",
+    "role": "shepherd",
+    "text": "Her devoted admirer."
+   }
+  ],
+  "themes": [
+   "pastoral",
+   "love",
+   "poetry"
+  ],
+  "wiki": "La Galatea"
+ },
+ {
+  "id": "cervantes--persiles",
+  "author": "cervantes",
+  "title": "The Trials of Persiles and Sigismunda",
+  "original": "Los trabajos de Persiles y Sigismunda",
+  "language": "Spanish",
+  "year": "1617",
+  "published": {
+   "place": "Madrid",
+   "at": [
+    -3.7038,
+    40.4168
+   ]
+  },
+  "genre": "novel",
+  "forms": [
+   "prose",
+   "in-medias-res"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "From the northern seas to Rome",
+   "at": [
+    12.4964,
+    41.9028
+   ],
+   "country": "ITA",
+   "text": "A long pilgrimage from barbarous islands of the far north, through Portugal, Spain, France and Italy, to Rome."
+  },
+  "places": [
+   {
+    "name": "Lisbon",
+    "at": [
+     -9.1393,
+     38.7223
+    ],
+    "role": "The pilgrims land in Lisbon and admire the city"
+   },
+   {
+    "name": "Guadalupe",
+    "at": [
+     -5.3275,
+     39.4528
+    ],
+    "role": "They visit the monastery of Our Lady of Guadalupe"
+   },
+   {
+    "name": "Rome",
+    "at": [
+     12.4964,
+     41.9028
+    ],
+    "role": "The goal of the pilgrimage, where the lovers finally marry"
+   }
+  ],
+  "plot": "Persiles, prince of Thule, and Sigismunda, princess of Frisland, travel disguised as brother and sister under the names Periandro and Auristela, through shipwrecks, captivities and adventures, from the frozen northern seas to Rome, where they marry.",
+  "why": "Cervantes's last work, which he believed would be his best, a Byzantine romance of pilgrimage.",
+  "details": "Cervantes signed the dedication to the Count of Lemos on 19 April 1616, days before his death, opening it with verses from an old ballad about having one foot already in the stirrup. It was published by his widow in 1617. Its first two books take place in dark northern seas and islands, the last two on the pilgrims' road across Portugal, Spain, France and Italy.",
+  "quote": {
+   "original": "Puesto ya el pie en el estribo, / con las ansias de la muerte, / gran señor, ésta te escribo.",
+   "english": "With my foot already in the stirrup, in the throes of death, great lord, I write you this.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "persiles",
+    "name": "Persiles (Periandro)",
+    "role": "hero",
+    "text": "A northern prince travelling in disguise."
+   },
+   {
+    "id": "sigismunda",
+    "name": "Sigismunda (Auristela)",
+    "role": "heroine",
+    "text": "His beloved, posing as his sister."
+   }
+  ],
+  "themes": [
+   "pilgrimage",
+   "love",
+   "adventure"
+  ],
+  "wiki": "The Travails of Persiles and Sigismunda"
+ },
+ {
+  "id": "cervantes--numancia",
+  "author": "cervantes",
+  "title": "The Siege of Numantia",
+  "original": "El cerco de Numancia",
+  "language": "Spanish",
+  "year": "1585",
+  "yearApprox": true,
+  "genre": "tragedy",
+  "forms": [
+   "verse"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Numantia, near Soria",
+   "at": [
+    -2.4444,
+    41.8092
+   ],
+   "country": "ESP",
+   "from": "-0134",
+   "to": "-0133",
+   "text": "The Celtiberian city of Numantia during the Roman siege by Scipio Aemilianus."
+  },
+  "plot": "Surrounded by Scipio's army and starving, the people of Numantia refuse to surrender; they burn their goods and kill themselves rather than be enslaved, and the last survivor, a boy, throws himself from a tower so that Rome has no captive to parade.",
+  "why": "The great Spanish tragedy of collective heroism, revived in times of war and siege.",
+  "details": "Written for the Madrid stage in the 1580s and first printed in 1784, it brings on allegorical figures such as Spain, the river Duero, War, Hunger and Fame, which prophesies Spain's future glory. It belongs to the 1580s, when Cervantes, back from captivity in Algiers, wrote twenty or thirty plays, most of them now lost.",
+  "characters": [
+   {
+    "id": "scipio",
+    "name": "Scipio",
+    "role": "Roman general",
+    "text": "The besieger who wins an empty victory."
+   },
+   {
+    "id": "viriato",
+    "name": "Viriato",
+    "role": "last survivor",
+    "text": "The boy who leaps from the tower."
+   }
+  ],
+  "themes": [
+   "heroism",
+   "freedom",
+   "death"
+  ],
+  "wiki": "El cerco de Numancia"
+ },
+ {
+  "id": "cervantes--interludes",
+  "author": "cervantes",
+  "title": "Eight Interludes",
+  "original": "Ocho entremeses",
+  "language": "Spanish",
+  "year": "1615",
+  "published": {
+   "place": "Madrid",
+   "at": [
+    -3.7038,
+    40.4168
+   ]
+  },
+  "genre": "comedy",
+  "forms": [
+   "prose",
+   "verse"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age"
+  ],
+  "level": 3,
+  "plot": "Short comic pieces, played between the acts of longer plays: in The Marvellous Puppet Show two tricksters tell villagers that only those of pure blood and legitimate birth can see their show, and everyone pretends to see it; in The Divorce Judge unhappy couples plead to separate; in The Cave of Salamanca a student saves an unfaithful wife with fake magic.",
+  "why": "The masterpieces of the Spanish one-act farce, sharper and funnier than Cervantes's full-length plays.",
+  "details": "Published with eight full-length comedies 'never performed', because the stage now belonged to Lope de Vega. The Marvellous Puppet Show satirises the obsession with 'purity of blood' with the logic of The Emperor's New Clothes. They show his ear for street speech and his skill with comic types: braggart soldiers, jealous old husbands, sly students and gullible villagers.",
+  "themes": [
+   "satire",
+   "honour",
+   "illusion"
+  ],
+  "wiki": "Ocho comedias y ocho entremeses nuevos"
+ },
+ {
+  "id": "lope--fuenteovejuna",
+  "author": "lope",
+  "title": "Fuenteovejuna",
+  "original": "Fuenteovejuna",
+  "language": "Spanish",
+  "year": "1619",
+  "published": {
+   "place": "Madrid",
+   "at": [
+    -3.7038,
+    40.4168
+   ]
+  },
+  "genre": "drama",
+  "forms": [
+   "verse"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Fuente Obejuna, Córdoba",
+   "at": [
+    -5.4186,
+    38.2622
+   ],
+   "country": "ESP",
+   "from": "1476",
+   "to": "1476",
+   "text": "The village of Fuente Obejuna in 1476, during the war of succession between Isabella and Juana."
+  },
+  "places": [
+   {
+    "name": "Ciudad Real",
+    "at": [
+     -3.9273,
+     38.9863
+    ],
+    "role": "The Comendador and the young Master of Calatrava besiege the city"
+   },
+   {
+    "name": "Almagro",
+    "at": [
+     -3.712,
+     38.888
+    ],
+    "role": "Seat of the Order of Calatrava, to which the Comendador belongs"
+   }
+  ],
+  "plot": "Fernán Gómez de Guzmán, Comendador of the Order of Calatrava, terrorises the villagers of Fuenteovejuna and pursues their women. When he breaks up the wedding of Laurencia and Frondoso and carries off the bride, she escapes and shames the men into revolt, and the whole village kills him. Under torture by the king's judge, every villager, even the children, answers only that 'Fuenteovejuna did it', and King Ferdinand pardons them.",
+  "why": "The most famous Spanish play about a people rising against tyranny, staged around the world for its collective hero.",
+  "details": "Lope based it on a real uprising of 1476 recorded in a chronicle of the military orders, keeping loyalty to the Catholic Monarchs intact. Laurencia's fiery speech to the men is a great female role. The play was a favourite of revolutionary and Soviet theatres, and Lorca's student company La Barraca toured it in the 1930s.",
+  "quote": {
+   "original": "—¿Quién mató al Comendador? / —Fuenteovejuna, señor.",
+   "english": "Who killed the Comendador? Fuenteovejuna, sir.",
+   "translator": "pack",
+   "speaker": "villagers"
+  },
+  "characters": [
+   {
+    "id": "laurencia",
+    "name": "Laurencia",
+    "role": "heroine",
+    "text": "A spirited village girl who leads the revolt."
+   },
+   {
+    "id": "frondoso",
+    "name": "Frondoso",
+    "role": "lover",
+    "text": "A young villager who defends her."
+   },
+   {
+    "id": "comendador",
+    "name": "Fernán Gómez de Guzmán",
+    "role": "tyrant",
+    "text": "The Comendador of Calatrava."
+   },
+   {
+    "id": "esteban",
+    "name": "Esteban",
+    "role": "mayor",
+    "text": "Laurencia's father, the village alcalde."
+   },
+   {
+    "id": "villagers",
+    "name": "The villagers",
+    "role": "collective hero",
+    "text": "The people of Fuenteovejuna, who act as one.",
+    "at": [
+     -5.4186,
+     38.2622
+    ]
+   }
+  ],
+  "themes": [
+   "tyranny",
+   "honour",
+   "collective action",
+   "justice"
+  ],
+  "wiki": "Fuenteovejuna"
+ },
+ {
+  "id": "lope--peribanez",
+  "author": "lope",
+  "title": "Peribáñez and the Comendador of Ocaña",
+  "original": "Peribáñez y el comendador de Ocaña",
+  "language": "Spanish",
+  "year": "1614",
+  "published": {
+   "place": "Madrid",
+   "at": [
+    -3.7038,
+    40.4168
+   ]
+  },
+  "genre": "drama",
+  "forms": [
+   "verse"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Ocaña and Toledo",
+   "at": [
+    -3.4997,
+    39.9575
+   ],
+   "country": "ESP",
+   "text": "The town of Ocaña near Toledo in the reign of Enrique III, in the early 15th century."
+  },
+  "places": [
+   {
+    "name": "Toledo",
+    "at": [
+     -4.0273,
+     39.8628
+    ],
+    "role": "Casilda's portrait is painted and found here, revealing the Comendador's passion"
+   }
+  ],
+  "plot": "The rich peasant Peribáñez marries the lovely Casilda, and the Comendador of Ocaña, whose life Peribáñez saved, falls for her. To get him out of the way, the Comendador makes him captain of a company of peasants and sends him to war, but Peribáñez returns at night, finds the Comendador trying to force Casilda and kills him. King Enrique pardons him.",
+  "why": "A classic of Lope's peasant honour plays, which gives a commoner the dignity once reserved for nobles.",
+  "details": "Its lyrical scenes of rural life and its songs are among Lope's finest; the play asserts that a peasant's honour is equal to a lord's. Its harvest songs evoke the countryside of Ocaña, near Toledo, and its full title is Peribáñez y el Comendador de Ocaña. To get the peasant out of the way, the Commander of Ocaña makes the newly married Peribáñez captain of a company of village soldiers.",
+  "characters": [
+   {
+    "id": "peribanez",
+    "name": "Peribáñez",
+    "role": "protagonist",
+    "text": "An honourable farmer of Ocaña.",
+    "at": [
+     -3.4997,
+     39.9575
+    ]
+   },
+   {
+    "id": "casilda",
+    "name": "Casilda",
+    "role": "wife",
+    "text": "His faithful, outspoken wife."
+   },
+   {
+    "id": "comendador",
+    "name": "The Comendador",
+    "role": "villain",
+    "text": "A noble who believes rank entitles him to everything."
+   }
+  ],
+  "themes": [
+   "honour",
+   "class",
+   "justice"
+  ],
+  "wiki": "Peribáñez y el comendador de Ocaña"
+ },
+ {
+  "id": "lope--knight-of-olmedo",
+  "author": "lope",
+  "title": "The Knight of Olmedo",
+  "original": "El caballero de Olmedo",
+  "language": "Spanish",
+  "year": "1620",
+  "yearApprox": true,
+  "genre": "tragedy",
+  "forms": [
+   "verse"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Medina del Campo and Olmedo",
+   "at": [
+    -4.9123,
+    41.3125
+   ],
+   "country": "ESP",
+   "text": "The fair town of Medina del Campo and the road to nearby Olmedo in the reign of Juan II of Castile."
+  },
+  "places": [
+   {
+    "name": "Olmedo",
+    "at": [
+     -4.6869,
+     41.2869
+    ],
+    "role": "Home of Don Alonso, the 'flower of Olmedo'"
+   }
+  ],
+  "plot": "Don Alonso, the brilliant knight of Olmedo, falls in love with Inés of Medina and courts her with the help of the go-between Fabia. He triumphs in the bullfights before the king, but his jealous rival Don Rodrigo ambushes him on the road home at night, despite the warnings of a mysterious song, and kills him.",
+  "why": "Lope's most poetic tragedy, built around an old popular song.",
+  "details": "The play grew from a traditional seguidilla about a knight killed at night; Lope turns it into an omen that Alonso hears on his last journey. Fabia is a descendant of Celestina. Written around 1620 and printed in 1641, it begins as a comedy of love and turns into tragedy in its third act. The play moves along the road between Medina del Campo and Olmedo, where Alonso rides back and forth to see Inés.",
+  "quote": {
+   "original": "Que de noche le mataron / al caballero, / la gala de Medina, / la flor de Olmedo.",
+   "english": "For by night they killed the knight, the pride of Medina, the flower of Olmedo.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "alonso",
+    "name": "Don Alonso",
+    "role": "protagonist",
+    "text": "A gallant knight doomed to die young.",
+    "at": [
+     -4.6869,
+     41.2869
+    ]
+   },
+   {
+    "id": "ines",
+    "name": "Doña Inés",
+    "role": "beloved",
+    "text": "A young lady of Medina."
+   },
+   {
+    "id": "fabia",
+    "name": "Fabia",
+    "role": "go-between",
+    "text": "An old woman skilled in love and witchcraft."
+   }
+  ],
+  "themes": [
+   "love",
+   "fate",
+   "jealousy",
+   "omens"
+  ],
+  "wiki": "El caballero de Olmedo"
+ },
+ {
+  "id": "lope--dog-in-the-manger",
+  "author": "lope",
+  "title": "The Dog in the Manger",
+  "original": "El perro del hortelano",
+  "language": "Spanish",
+  "year": "1618",
+  "published": {
+   "place": "Madrid",
+   "at": [
+    -3.7038,
+    40.4168
+   ]
+  },
+  "genre": "comedy",
+  "forms": [
+   "verse"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Naples",
+   "at": [
+    14.2681,
+    40.8518
+   ],
+   "country": "ITA",
+   "text": "The palace of the Countess of Belflor in Spanish Naples."
+  },
+  "plot": "Diana, Countess of Belflor, falls in love with her secretary Teodoro but cannot marry beneath her; like the dog in the manger, she will neither have him nor let her maid Marcela have him. Teodoro's clever servant Tristán solves the problem by inventing a noble father for him, a Greek count who has lost his son, and Diana marries Teodoro knowing the truth.",
+  "why": "One of Lope's most elegant comedies, a witty study of love against social rank.",
+  "details": "The title comes from the proverb of the gardener's dog that neither eats nor lets others eat. Pilar Miró's film (1996) made it popular again. Its verse dialogues on jealousy and pride are among the wittiest Lope wrote. Set in Naples, it shows the Countess Diana falling in love with her secretary Teodoro but refusing to marry beneath her or to let him love her maid Marcela, until the servant Tristán invents a noble father for him.",
+  "characters": [
+   {
+    "id": "diana",
+    "name": "Diana",
+    "role": "countess",
+    "text": "Proud, jealous and in love."
+   },
+   {
+    "id": "teodoro",
+    "name": "Teodoro",
+    "role": "secretary",
+    "text": "Torn between ambition and Marcela."
+   },
+   {
+    "id": "tristan",
+    "name": "Tristán",
+    "role": "servant",
+    "text": "The trickster who invents a pedigree."
+   }
+  ],
+  "themes": [
+   "love",
+   "class",
+   "jealousy"
+  ],
+  "wiki": "The Dog in the Manger"
+ },
+ {
+  "id": "lope--la-dama-boba",
+  "author": "lope",
+  "title": "The Lady Simpleton",
+  "original": "La dama boba",
+  "language": "Spanish",
+  "year": "1613",
+  "genre": "comedy",
+  "forms": [
+   "verse"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Madrid",
+   "at": [
+    -3.7038,
+    40.4168
+   ],
+   "country": "ESP",
+   "text": "A gentleman's house in Madrid in Lope's own time."
+  },
+  "plot": "Of two sisters, Nise is learned and admired while Finea is thought hopelessly foolish, though she has the larger dowry. When the poet Laurencio courts Finea for her money, love awakens her wit, and she outmanoeuvres everyone to marry him.",
+  "why": "A comedy on the education of women and the power of love to transform.",
+  "details": "The manuscript is dated 1613. Its debate between book learning and natural intelligence was much admired in later centuries. Finea's transformation is explained by the Neoplatonic idea of love as a teacher, and the play mocks the pedantic learning of Nise's literary circle. The learned Nise and the simple Finea are courted by Laurencio and Liseo, who in the end exchange partners as Finea changes.",
+  "characters": [
+   {
+    "id": "finea",
+    "name": "Finea",
+    "role": "heroine",
+    "text": "The 'simple' sister who becomes clever."
+   },
+   {
+    "id": "nise",
+    "name": "Nise",
+    "role": "sister",
+    "text": "The learned sister."
+   }
+  ],
+  "themes": [
+   "education",
+   "love",
+   "women"
+  ],
+  "wiki": "La dama boba"
+ },
+ {
+  "id": "lope--punishment-without-revenge",
+  "author": "lope",
+  "title": "Punishment Without Revenge",
+  "original": "El castigo sin venganza",
+  "language": "Spanish",
+  "year": "1631",
+  "genre": "tragedy",
+  "forms": [
+   "verse"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Ferrara",
+   "at": [
+    11.6194,
+    44.8381
+   ],
+   "country": "ITA",
+   "text": "The court of a Duke of Ferrara in the 15th century."
+  },
+  "plot": "The libertine Duke of Ferrara marries the young Casandra, while his illegitimate son Federico, sent to escort her, falls in love with her. Returning from war and learning of their affair, the Duke has Federico kill a bound and hooded figure, who is Casandra, and then has him executed for murdering her: a punishment without public revenge.",
+  "why": "Lope's great late tragedy, a study of honour and hypocrisy.",
+  "details": "Based on Bandello's novella of Niccolò III d'Este, who executed his wife Parisina and his son Ugo in 1425. Lope dated the manuscript 1631; it was printed in 1634. Lope called it a tragedy in the Spanish style, and it is often considered his most perfect play. Lope set it at the court of Ferrara, where the Duke's son Federico and the young Duchess Casandra fall in love while the Duke is away at war.",
+  "characters": [
+   {
+    "id": "duke",
+    "name": "The Duke of Ferrara",
+    "role": "father",
+    "text": "A ruler who punishes sins like his own."
+   },
+   {
+    "id": "casandra",
+    "name": "Casandra",
+    "role": "wife",
+    "text": "His neglected young bride."
+   },
+   {
+    "id": "federico",
+    "name": "Federico",
+    "role": "son",
+    "text": "His illegitimate heir."
+   }
+  ],
+  "themes": [
+   "honour",
+   "incest",
+   "hypocrisy"
+  ],
+  "wiki": "El castigo sin venganza"
+ },
+ {
+  "id": "lope--arte-nuevo",
+  "author": "lope",
+  "title": "The New Art of Writing Plays",
+  "original": "Arte nuevo de hacer comedias en este tiempo",
+  "language": "Spanish",
+  "year": "1609",
+  "published": {
+   "place": "Madrid",
+   "at": [
+    -3.7038,
+    40.4168
+   ]
+  },
+  "genre": "essays",
+  "forms": [
+   "verse",
+   "first-person"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age"
+  ],
+  "level": 2,
+  "plot": "In a verse address to a Madrid academy, Lope ironically confesses that he knows the classical rules but writes to please the crowd. He defends the Spanish comedia: three acts, a mixture of tragic and comic, the use of different verse forms for different situations, plots of honour, and keeping the outcome in suspense to the last scene.",
+  "why": "The manifesto of the Spanish Golden Age theatre, by its most prolific playwright.",
+  "details": "Lope claimed to have written hundreds of plays, many in a day. His recipes, such as sonnets for soliloquies and romances for narratives, describe how the comedia worked. It recommends three acts, keeping the outcome hidden until the last scene, and having women disguise themselves as men, since that always pleases the audience. Lope read it before the Academia de Madrid in 1609.",
+  "quote": {
+   "original": "y, cuando he de escribir una comedia, / encierro los preceptos con seis llaves;",
+   "english": "and when I have to write a play, I lock away the rules with six keys;",
+   "translator": "pack"
+  },
+  "themes": [
+   "theatre",
+   "rules",
+   "popularity"
+  ],
+  "wiki": "Arte nuevo de hacer comedias en este tiempo"
+ },
+ {
+  "id": "lope--la-dorotea",
+  "author": "lope",
+  "title": "La Dorotea",
+  "original": "La Dorotea",
+  "language": "Spanish",
+  "year": "1632",
+  "published": {
+   "place": "Madrid",
+   "at": [
+    -3.7038,
+    40.4168
+   ]
+  },
+  "genre": "novel",
+  "forms": [
+   "prose"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Madrid",
+   "at": [
+    -3.7038,
+    40.4168
+   ],
+   "country": "ESP",
+   "text": "Madrid of the 1580s, the scene of the young Lope's love affair."
+  },
+  "plot": "In a 'prose action' in five acts, the young poet Fernando and the beautiful Dorotea, encouraged by her mother to accept a rich suitor, live a passionate and destructive love; Fernando leaves Madrid, returns and the affair ends in disillusion.",
+  "why": "Lope's autobiographical masterpiece of old age, looking back on his love for the actress Elena Osorio.",
+  "details": "Written as a dialogue like La Celestina, with poems scattered through it, it mixes nostalgia and irony. Its affair led, in real life, to Lope's banishment from Madrid in 1588. Many of its poems are among Lope's finest late lyrics. Lope called it an 'acción en prosa' and published it three years before his death; the young poet Fernando stands for Lope himself and Dorotea for Elena Osorio.",
+  "characters": [
+   {
+    "id": "dorotea",
+    "name": "Dorotea",
+    "role": "beloved",
+    "text": "Modelled on Elena Osorio."
+   },
+   {
+    "id": "fernando",
+    "name": "Fernando",
+    "role": "lover",
+    "text": "The young Lope."
+   }
+  ],
+  "themes": [
+   "love",
+   "memory",
+   "disillusion"
+  ],
+  "wiki": "La Dorotea"
+ },
+ {
+  "id": "gongora--soledades",
+  "author": "gongora",
+  "title": "Solitudes",
+  "original": "Soledades",
+  "language": "Spanish",
+  "year": "1613",
+  "yearApprox": true,
+  "genre": "long-poem",
+  "forms": [
+   "verse"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age",
+   "baroque"
+  ],
+  "level": 2,
+  "plot": "A shipwrecked young pilgrim, rejected in love, is washed ashore and wanders among goatherds and villagers, attends a rustic wedding, and in the second Solitude joins fishermen on the coast; the slight story is a pretext for dazzling descriptions of nature and human work.",
+  "why": "The most difficult and influential poem of the Spanish Baroque, whose dense metaphors and Latinate syntax were called 'culteranismo'.",
+  "details": "When it circulated in manuscript in Madrid in 1613–1614 it caused a literary war: Quevedo and others mocked its obscurity, while admirers wrote commentaries. Forgotten for two centuries, Góngora was rediscovered by the poets who called themselves the Generation of 1927 at his tercentenary. Only two Solitudes were written of the four planned, and the second is unfinished.",
+  "firstLine": {
+   "original": "Era del año la estación florida / en que el mentido robador de Europa",
+   "english": "It was the flowering season of the year, when the disguised robber of Europa",
+   "translator": "pack"
+  },
+  "themes": [
+   "nature",
+   "exile",
+   "artifice"
+  ],
+  "wiki": "Soledades",
+  "published": {
+   "place": "Córdoba",
+   "at": [
+    -4.7794,
+    37.8882
+   ]
+  }
+ },
+ {
+  "id": "gongora--polifemo",
+  "author": "gongora",
+  "title": "The Fable of Polyphemus and Galatea",
+  "original": "Fábula de Polifemo y Galatea",
+  "language": "Spanish",
+  "year": "1612",
+  "yearApprox": true,
+  "genre": "long-poem",
+  "forms": [
+   "ottava-rima"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age",
+   "baroque"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Sicily, at the foot of Etna",
+   "at": [
+    14.9934,
+    37.751
+   ],
+   "country": "ITA",
+   "text": "The coast of Sicily under Mount Etna, in myth."
+  },
+  "places": [
+   {
+    "name": "Mount Etna",
+    "at": [
+     14.9934,
+     37.751
+    ],
+    "role": "The Cyclops lives in a cave on its slopes"
+   },
+   {
+    "name": "Acireale",
+    "at": [
+     15.1667,
+     37.6167
+    ],
+    "role": "The river Acis, into which the slain shepherd is changed, ran here"
+   }
+  ],
+  "plot": "The monstrous Cyclops Polyphemus loves the sea-nymph Galatea, but she loves the beautiful young Acis. Discovering them together, Polyphemus hurls a rock that crushes Acis, whose blood becomes a river flowing to the sea.",
+  "why": "Góngora's most admired poem, a retelling of Ovid in sixty-three dazzling octaves.",
+  "details": "Written around 1612, it circulated in manuscript with the Solitudes and was printed after his death in 1627. Its contrasts of darkness and light, monster and beauty, are a summit of the Baroque. Góngora took the story from Book XIII of Ovid's Metamorphoses. Its 63 octaves tell how the Cyclops Polyphemus, in love with the nymph Galatea, crushes her lover Acis with a rock, and how Acis is turned into a river.",
+  "firstLine": {
+   "original": "Estas que me dictó rimas sonoras, / culta sí, aunque bucólica, Talía",
+   "english": "These sonorous rhymes that Thalia dictated to me, learned indeed, though pastoral,",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "polyphemus",
+    "name": "Polyphemus",
+    "role": "Cyclops",
+    "text": "A one-eyed giant who sings of love.",
+    "at": [
+     14.9934,
+     37.751
+    ]
+   },
+   {
+    "id": "galatea",
+    "name": "Galatea",
+    "role": "nymph",
+    "text": "A sea-nymph of dazzling whiteness."
+   },
+   {
+    "id": "acis",
+    "name": "Acis",
+    "role": "shepherd",
+    "text": "Her young lover."
+   }
+  ],
+  "themes": [
+   "love",
+   "jealousy",
+   "metamorphosis"
+  ],
+  "wiki": "Fábula de Polifemo y Galatea"
+ },
+ {
+  "id": "gongora--mientras-por-competir",
+  "author": "gongora",
+  "title": "While to Compete with Your Hair",
+  "original": "Mientras por competir con tu cabello",
+  "language": "Spanish",
+  "year": "1582",
+  "genre": "lyric-poetry",
+  "forms": [
+   "sonnet"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age",
+   "baroque"
+  ],
+  "level": 3,
+  "plot": "While a young woman's hair outshines gold, her brow the lily, her lips the carnation and her neck crystal, she should enjoy them before all of it turns into earth, smoke, dust, shadow and nothing.",
+  "why": "A famous Baroque answer to Garcilaso's carpe diem sonnet, ending in one of the darkest lines in Spanish poetry.",
+  "details": "Written by the twenty-year-old Góngora, it intensifies Garcilaso's model with a final cascade of nouns that turns beauty into nothingness. It became an emblem of the Baroque theme of desengaño, disillusion, in which beauty and youth are seen as already dust. Like most of Góngora's poems it circulated in manuscript and was printed only after his death, in 1627.",
+  "firstLine": {
+   "original": "Mientras por competir con tu cabello, / oro bruñido al sol relumbra en vano,",
+   "english": "While, to compete with your hair, burnished gold gleams in the sun in vain,",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "en tierra, en humo, en polvo, en sombra, en nada.",
+   "english": "into earth, into smoke, into dust, into shadow, into nothing.",
+   "translator": "pack"
+  },
+  "themes": [
+   "carpe diem",
+   "beauty",
+   "death"
+  ],
+  "wiki": "Luis de Góngora"
+ },
+ {
+  "id": "gongora--andeme-yo-caliente",
+  "author": "gongora",
+  "title": "Let Me Go Warm",
+  "original": "Ándeme yo caliente",
+  "language": "Spanish",
+  "year": "1581",
+  "genre": "lyric-poetry",
+  "forms": [
+   "verse"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age"
+  ],
+  "level": 3,
+  "plot": "A satirical song in which the speaker prefers simple pleasures, fresh bread and butter, orangeade and brandy on winter mornings and roasted chestnuts by the fire, to the worries of power and the vanities of the world, and lets people laugh as they will.",
+  "why": "Góngora's popular, humorous side, in the short form of the letrilla.",
+  "details": "Its refrain became a Spanish proverb for preferring comfort to appearances. The letrilla is a short song with a refrain, often satirical, which Góngora and Quevedo made a favourite Baroque form. In each stanza the speaker sets the ambitions and worries of the great against his own humble comforts, and returns to the refrain.",
+  "firstLine": {
+   "original": "Ándeme yo caliente / y ríase la gente.",
+   "english": "Let me go warm, and let people laugh.",
+   "translator": "pack"
+  },
+  "themes": [
+   "simplicity",
+   "satire"
+  ],
+  "wiki": "Luis de Góngora"
+ },
+ {
+  "id": "quevedo--el-buscon",
+  "author": "quevedo",
+  "title": "The Swindler",
+  "original": "Historia de la vida del Buscón llamado don Pablos",
+  "language": "Spanish",
+  "year": "1626",
+  "published": {
+   "place": "Zaragoza",
+   "at": [
+    -0.8891,
+    41.6488
+   ]
+  },
+  "genre": "picaresque",
+  "forms": [
+   "first-person",
+   "picaresque-structure",
+   "prose",
+   "satire"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age",
+   "baroque"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Segovia, Alcalá, Madrid, Toledo and Seville",
+   "at": [
+    -4.1184,
+    40.9429
+   ],
+   "country": "ESP",
+   "text": "Castile and Andalusia at the turn of the 17th century."
+  },
+  "journey": [
+   {
+    "place": "Segovia",
+    "at": [
+     -4.1184,
+     40.9429
+    ],
+    "text": "Pablos is born to a thieving barber and a mother suspected of witchcraft; he starves at Dómine Cabra's boarding school."
+   },
+   {
+    "place": "Alcalá de Henares",
+    "at": [
+     -3.3644,
+     40.4818
+    ],
+    "text": "As a servant-student he is brutally hazed and becomes a rogue."
+   },
+   {
+    "place": "Segovia",
+    "at": [
+     -4.1184,
+     40.9429
+    ],
+    "text": "He collects his inheritance from his uncle, the town's executioner."
+   },
+   {
+    "place": "Madrid",
+    "at": [
+     -3.7038,
+     40.4168
+    ],
+    "text": "He joins a brotherhood of penniless 'gentlemen' living by tricks."
+   },
+   {
+    "place": "Toledo",
+    "at": [
+     -4.0273,
+     39.8628
+    ],
+    "text": "He becomes an actor and playwright."
+   },
+   {
+    "place": "Seville",
+    "at": [
+     -5.9845,
+     37.3891
+    ],
+    "text": "He turns card-sharp and, after a killing, sails for the Indies."
+   }
+  ],
+  "plot": "Pablos, son of a barber-thief and a dubious mother, longs to be a gentleman. Starved by the miser Cabra, humiliated as a student in Alcalá, disowned by his own family, he tries every trick in Madrid, Toledo and Seville to pass himself off as noble, and is always unmasked. Finally he sails for the Indies, though, as he says, changing place without changing life is no improvement.",
+  "why": "The darkest and most brilliant picaresque novel, a showcase of Quevedo's grotesque wit.",
+  "details": "Written in Quevedo's youth, it was printed without his permission in Zaragoza in 1626. Its verbal fireworks and caricatures, such as the skeletal schoolmaster Cabra, make it more a work of style than of realism. Quevedo never acknowledged it, and its full title calls it an example of vagabonds and a mirror of misers. Its hero Pablos, son of a thieving barber and a witch of Segovia, ends the book by sailing for the Indies.",
+  "firstLine": {
+   "original": "Yo, señor, soy de Segovia.",
+   "english": "I, sir, am from Segovia.",
+   "translator": "pack",
+   "speaker": "pablos"
+  },
+  "quote": {
+   "original": "nunca mejora su estado quien muda solamente de lugar, y no de vida y costumbres.",
+   "english": "he never betters his state who changes only his place, and not his life and habits.",
+   "translator": "pack",
+   "speaker": "pablos"
+  },
+  "characters": [
+   {
+    "id": "pablos",
+    "name": "Pablos",
+    "role": "narrator",
+    "text": "A rogue who wants to be a gentleman.",
+    "at": [
+     -4.1184,
+     40.9429
+    ]
+   },
+   {
+    "id": "cabra",
+    "name": "Dómine Cabra",
+    "role": "schoolmaster",
+    "text": "A miser 'archpoverty' who starves his pupils."
+   },
+   {
+    "id": "don-diego",
+    "name": "Don Diego Coronel",
+    "role": "master",
+    "text": "The young noble whom Pablos serves."
+   }
+  ],
+  "themes": [
+   "social climbing",
+   "hunger",
+   "satire",
+   "deception"
+  ],
+  "wiki": "El Buscón"
+ },
+ {
+  "id": "quevedo--dreams",
+  "author": "quevedo",
+  "title": "Dreams",
+  "original": "Los Sueños",
+  "language": "Spanish",
+  "year": "1627",
+  "published": {
+   "place": "Barcelona",
+   "at": [
+    2.1734,
+    41.3851
+   ]
+  },
+  "genre": "satire",
+  "forms": [
+   "prose",
+   "first-person",
+   "satire"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age",
+   "baroque"
+  ],
+  "level": 3,
+  "plot": "Five satirical visions in which the narrator dreams of the Last Judgement, meets a devil possessing a constable, tours Hell, walks the streets of the world with a wise old guide who shows what lies behind appearances, and visits the realm of Death, where the dead complain of how the living misquote them.",
+  "why": "The masterpiece of Spanish satirical prose, a parade of the vices of every trade and class.",
+  "details": "Written between 1605 and 1622 and first printed in 1627, it was revised to satisfy the Inquisition. Its grotesque visions recall Lucian and Dante and influenced later satirists. In the most famous, The World from Within, an old guide shows the narrator a main street of the world called Hypocrisy. The five are The Dream of the Last Judgement, The Bedevilled Constable, The Dream of Hell, The World from Within and The Dream of Death.",
+  "themes": [
+   "satire",
+   "death",
+   "hypocrisy"
+  ],
+  "wiki": "Los Sueños"
+ },
+ {
+  "id": "quevedo--amor-constante",
+  "author": "quevedo",
+  "title": "Love Constant Beyond Death",
+  "original": "Amor constante más allá de la muerte",
+  "language": "Spanish",
+  "year": "1648",
+  "published": {
+   "place": "Madrid",
+   "at": [
+    -3.7038,
+    40.4168
+   ]
+  },
+  "genre": "lyric-poetry",
+  "forms": [
+   "sonnet"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age",
+   "baroque"
+  ],
+  "level": 2,
+  "plot": "Death may close the poet's eyes and free his soul, but his soul will not forget its love on the far shore: his body will leave its ashes, but they will still feel; it will be dust, but dust in love.",
+  "why": "Often called the greatest sonnet in the Spanish language.",
+  "details": "Published after Quevedo's death in El Parnaso español (1648), it defies the classical image of Lethe, the river of forgetting, with a love that survives as burning ash. Its last tercet promises that the veins that fed such fire and the marrow that burned will become ash, but ash that still feels. Many critics consider it the greatest love sonnet in Spanish.",
+  "firstLine": {
+   "original": "Cerrar podrá mis ojos la postrera / sombra que me llevare el blanco día,",
+   "english": "The last shadow that takes the white day from me may close my eyes,",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "polvo serán, mas polvo enamorado.",
+   "english": "dust they will be, but dust in love.",
+   "translator": "pack"
+  },
+  "themes": [
+   "love",
+   "death",
+   "eternity"
+  ],
+  "wiki": "Francisco de Quevedo"
+ },
+ {
+  "id": "quevedo--don-dinero",
+  "author": "quevedo",
+  "title": "Mighty Knight Is Sir Money",
+  "original": "Poderoso caballero es don Dinero",
+  "language": "Spanish",
+  "genre": "lyric-poetry",
+  "forms": [
+   "verse",
+   "satire"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age",
+   "baroque"
+  ],
+  "level": 3,
+  "plot": "A girl confesses to her mother that she bows to gold, her true lover, and the refrain shows how money makes nobles of the base, brave men of cowards and judges of rogues.",
+  "why": "The most famous satirical song of the Spanish Golden Age, still quoted about money's power.",
+  "details": "A letrilla built on a refrain that personifies money as a gentleman of noble birth, born in the Indies, buried in Genoa, playing on Spain's American silver and its Genoese bankers. The singer-songwriter Paco Ibáñez made a well-known sung version. Each stanza shows money buying what should not be for sale, from noble rank to justice and love, before returning to the refrain.",
+  "quote": {
+   "original": "poderoso caballero / es don Dinero.",
+   "english": "a mighty knight is Sir Money.",
+   "translator": "pack"
+  },
+  "themes": [
+   "money",
+   "satire",
+   "society"
+  ],
+  "wiki": "Francisco de Quevedo",
+  "places": [
+   {
+    "name": "Genoa",
+    "at": [
+     8.9463,
+     44.4056
+    ],
+    "role": "Where money is 'buried', in the vaults of the Genoese bankers who lent to the Spanish crown"
+   }
+  ]
+ },
+ {
+  "id": "tirso--burlador-de-sevilla",
+  "author": "tirso",
+  "title": "The Trickster of Seville and the Stone Guest",
+  "original": "El burlador de Sevilla y convidado de piedra",
+  "language": "Spanish",
+  "year": "1630",
+  "published": {
+   "place": "Barcelona",
+   "at": [
+    2.1734,
+    41.3851
+   ]
+  },
+  "genre": "drama",
+  "forms": [
+   "verse"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age",
+   "baroque"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Seville",
+   "at": [
+    -5.9845,
+    37.3891
+   ],
+   "country": "ESP",
+   "text": "Naples, the coast of Tarragona, Seville and Dos Hermanas in the 14th century, under King Alfonso XI."
+  },
+  "places": [
+   {
+    "name": "Naples",
+    "at": [
+     14.2681,
+     40.8518
+    ],
+    "role": "Don Juan seduces Duchess Isabela in the royal palace by pretending to be her fiancé"
+   },
+   {
+    "name": "Tarragona",
+    "at": [
+     1.2445,
+     41.1189
+    ],
+    "role": "Shipwrecked on the coast, he seduces the fisher-girl Tisbea"
+   },
+   {
+    "name": "Seville",
+    "at": [
+     -5.9845,
+     37.3891
+    ],
+    "role": "He kills Don Gonzalo de Ulloa while trying to seduce his daughter Ana"
+   },
+   {
+    "name": "Dos Hermanas",
+    "at": [
+     -5.9236,
+     37.2833
+    ],
+    "role": "He steals the peasant bride Aminta on her wedding night"
+   },
+   {
+    "name": "Lisbon",
+    "at": [
+     -9.1393,
+     38.7223
+    ],
+    "role": "Don Gonzalo's long praise of the splendours of Lisbon"
+   }
+  ],
+  "plot": "Don Juan Tenorio, a young nobleman who delights in dishonouring women, deceives a duchess in Naples, a fisher-girl on the Tarragona coast, a noble lady and a peasant bride near Seville, always escaping by trickery and the protection of his family. He kills Don Gonzalo, father of one victim, and mockingly invites his stone statue to dinner; the statue comes, invites him back to the chapel, and drags him to Hell.",
+  "why": "It created Don Juan, one of the great myths of Western culture.",
+  "details": "The play is usually attributed to Tirso, though some scholars propose Andrés de Claramonte. Don Juan's refrain, that there is plenty of time before he must repent, defines him. The myth passed to Molière's Dom Juan (1665), Mozart and Da Ponte's Don Giovanni (1787), Byron's Don Juan and Zorrilla's Don Juan Tenorio (1844). Don Juan's victims include the duchess Isabela in Naples, the fisher girl Tisbea, Doña Ana and the peasant bride Aminta, and his famous phrase is '¡Qué largo me lo fiáis!', 'What a long time you are giving me!'",
+  "quote": {
+   "original": "¡Qué largo me lo fiáis!",
+   "english": "What a long time you give me to pay!",
+   "translator": "pack",
+   "speaker": "don-juan"
+  },
+  "characters": [
+   {
+    "id": "don-juan",
+    "name": "Don Juan Tenorio",
+    "role": "protagonist",
+    "text": "A seducer who lives for the 'burla', the trick.",
+    "at": [
+     -5.9845,
+     37.3891
+    ]
+   },
+   {
+    "id": "catalinon",
+    "name": "Catalinón",
+    "role": "servant",
+    "text": "His cowardly, moralising servant."
+   },
+   {
+    "id": "isabela",
+    "name": "Duchess Isabela",
+    "role": "victim",
+    "text": "Deceived in Naples.",
+    "at": [
+     14.2681,
+     40.8518
+    ]
+   },
+   {
+    "id": "tisbea",
+    "name": "Tisbea",
+    "role": "victim",
+    "text": "A fisher-girl who scorned love.",
+    "at": [
+     1.2445,
+     41.1189
+    ]
+   },
+   {
+    "id": "don-gonzalo",
+    "name": "Don Gonzalo de Ulloa",
+    "role": "stone guest",
+    "text": "The commander whose statue avenges him."
+   },
+   {
+    "id": "aminta",
+    "name": "Aminta",
+    "role": "victim",
+    "text": "A peasant bride.",
+    "at": [
+     -5.9236,
+     37.2833
+    ]
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "opera",
+    "composer": "mozart",
+    "title": "Don Giovanni",
+    "catalog": "K. 527"
+   },
+   {
+    "kind": "ballet",
+    "composer": "gluck",
+    "title": "Don Juan"
+   }
+  ],
+  "themes": [
+   "seduction",
+   "honour",
+   "damnation",
+   "pride"
+  ],
+  "wiki": "The Trickster of Seville and the Stone Guest"
+ },
+ {
+  "id": "tirso--condenado-por-desconfiado",
+  "author": "tirso",
+  "title": "Damned for Despair",
+  "original": "El condenado por desconfiado",
+  "language": "Spanish",
+  "year": "1635",
+  "published": {
+   "place": "Madrid",
+   "at": [
+    -3.7038,
+    40.4168
+   ]
+  },
+  "genre": "drama",
+  "forms": [
+   "verse"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age",
+   "baroque"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Naples",
+   "at": [
+    14.2681,
+    40.8518
+   ],
+   "country": "ITA",
+   "text": "Naples and the wild hills around it."
+  },
+  "plot": "The hermit Paulo, after ten years of penance, asks God whether he will be saved and is told by the devil, disguised as an angel, that his end will be that of the ruffian Enrico. Despairing, Paulo becomes a bandit and dies unrepentant, while Enrico, a murderer who still loves his father, repents and is saved.",
+  "why": "A powerful theological drama on grace, faith and despair.",
+  "details": "It dramatises the debates of its time about predestination and free will. Like The Trickster of Seville, its attribution to Tirso has been questioned. Its double ending, with one man going to heaven and the other to hell, made it a classic of Spanish theological drama. The hermit Paulo, after ten years of penance, asks God whether he will be saved and is told by the devil, disguised as an angel, that he will share the fate of Enrico, a criminal of Naples.",
+  "characters": [
+   {
+    "id": "paulo",
+    "name": "Paulo",
+    "role": "hermit",
+    "text": "A man who doubts God's mercy."
+   },
+   {
+    "id": "enrico",
+    "name": "Enrico",
+    "role": "criminal",
+    "text": "A sinner who trusts it."
+   }
+  ],
+  "themes": [
+   "salvation",
+   "despair",
+   "grace"
+  ],
+  "wiki": "El condenado por desconfiado"
+ },
+ {
+  "id": "tirso--don-gil",
+  "author": "tirso",
+  "title": "Don Gil of the Green Breeches",
+  "original": "Don Gil de las calzas verdes",
+  "language": "Spanish",
+  "year": "1615",
+  "genre": "comedy",
+  "forms": [
+   "verse"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Madrid",
+   "at": [
+    -3.7038,
+    40.4168
+   ],
+   "country": "ESP",
+   "text": "Madrid and its gardens in Tirso's own time."
+  },
+  "plot": "Doña Juana, abandoned by Don Martín, who has gone to Madrid under the false name of Don Gil to marry a rich heiress, follows him disguised as a young man in green breeches, also calling herself Don Gil. Soon several Don Gils are loose in Madrid, and Juana's tricks win her faithless lover back.",
+  "why": "A dizzying comedy of disguise and the most famous of Tirso's cross-dressing heroines.",
+  "details": "Its plot of multiplying identities made it a favourite of modern revivals. Juana appears both as the male Don Gil and as a lady named Elvira, while Martín, the heiress Inés and her suitors grow ever more confused. It was first performed in Toledo in 1615. Its title comes from the green breeches Juana wears in her disguise.",
+  "characters": [
+   {
+    "id": "juana",
+    "name": "Doña Juana",
+    "role": "heroine",
+    "text": "A resourceful woman in male disguise."
+   },
+   {
+    "id": "martin",
+    "name": "Don Martín",
+    "role": "lover",
+    "text": "Her faithless fiancé."
+   }
+  ],
+  "themes": [
+   "disguise",
+   "identity",
+   "love"
+  ],
+  "wiki": "Don Gil de las calzas verdes"
+ },
+ {
+  "id": "calderon--life-is-a-dream",
+  "author": "calderon",
+  "title": "Life Is a Dream",
+  "original": "La vida es sueño",
+  "language": "Spanish",
+  "year": "1635",
+  "published": {
+   "place": "Madrid",
+   "at": [
+    -3.7038,
+    40.4168
+   ]
+  },
+  "genre": "drama",
+  "forms": [
+   "verse"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age",
+   "baroque"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "A legendary Poland",
+   "at": [
+    19.945,
+    50.0647
+   ],
+   "country": "POL",
+   "text": "A fabulous kingdom of Poland, with a tower in the wild mountains and the royal court; the point marks Kraków, the Polish royal capital until 1596."
+  },
+  "plot": "King Basilio of Poland, believing a horoscope that his son Segismundo would be a tyrant, has kept him chained in a tower since birth. To test the stars he has him drugged and brought to court, where Segismundo behaves violently, so he is returned to the tower and told it was all a dream. Freed by rebel soldiers, Segismundo, now believing life may be a dream, masters himself, pardons his father and restores the honour of Rosaura.",
+  "why": "The masterpiece of the Spanish Baroque theatre, a philosophical drama on free will, destiny and the illusion of life.",
+  "details": "First performed around 1635 and printed in 1636, it contains the most famous soliloquy in Spanish. Its question whether we can know that we are awake fascinated the German Romantics and philosophers, and it is still staged worldwide. Segismundo's soliloquies, in the first act and at the end of the second, are learned by heart by Spanish schoolchildren.",
+  "firstLine": {
+   "original": "Hipogrifo violento / que corriste parejas con el viento,",
+   "english": "Wild hippogriff that raced the wind,",
+   "translator": "pack",
+   "speaker": "rosaura"
+  },
+  "quote": {
+   "original": "¿Qué es la vida? Un frenesí. / ¿Qué es la vida? Una ilusión, / una sombra, una ficción, / y el mayor bien es pequeño; / que toda la vida es sueño, / y los sueños, sueños son.",
+   "english": "What is life? A frenzy. What is life? An illusion, a shadow, a fiction, and the greatest good is small; for all life is a dream, and dreams are dreams.",
+   "translator": "pack",
+   "speaker": "segismundo"
+  },
+  "characters": [
+   {
+    "id": "segismundo",
+    "name": "Segismundo",
+    "role": "protagonist",
+    "text": "A prince raised as a beast in a tower.",
+    "at": [
+     19.945,
+     50.0647
+    ]
+   },
+   {
+    "id": "basilio",
+    "name": "Basilio",
+    "role": "king",
+    "text": "His learned, fearful father."
+   },
+   {
+    "id": "rosaura",
+    "name": "Rosaura",
+    "role": "heroine",
+    "text": "A Muscovite lady disguised as a man, seeking her honour."
+   },
+   {
+    "id": "clotaldo",
+    "name": "Clotaldo",
+    "role": "jailer",
+    "text": "Segismundo's guardian and Rosaura's father."
+   },
+   {
+    "id": "clarin",
+    "name": "Clarín",
+    "role": "servant",
+    "text": "The comic servant, killed by a stray bullet as he hides."
+   }
+  ],
+  "themes": [
+   "free will",
+   "destiny",
+   "illusion",
+   "honour"
+  ],
+  "wiki": "Life Is a Dream"
+ },
+ {
+  "id": "calderon--mayor-of-zalamea",
+  "author": "calderon",
+  "title": "The Mayor of Zalamea",
+  "original": "El alcalde de Zalamea",
+  "language": "Spanish",
+  "year": "1636",
+  "yearApprox": true,
+  "genre": "drama",
+  "forms": [
+   "verse"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age",
+   "baroque"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Zalamea de la Serena, Extremadura",
+   "at": [
+    -5.6544,
+    38.6556
+   ],
+   "country": "ESP",
+   "from": "1580",
+   "to": "1580",
+   "text": "A village of Extremadura in 1580, as Philip II's army marches to claim the crown of Portugal."
+  },
+  "plot": "Soldiers are billeted in the house of the rich peasant Pedro Crespo, and their captain abducts and rapes his daughter Isabel. Elected mayor, Crespo begs the captain to marry her and, refused, has him arrested, tried and garrotted. King Philip II arrives, accepts that justice has been done and makes Crespo mayor for life.",
+  "why": "Calderón's most admired honour play, in which a peasant asserts that honour belongs to the soul.",
+  "details": "It reworks an earlier play attributed to Lope de Vega. The confrontation between Crespo and the irascible general Don Lope de Figueroa is one of the great duels of Spanish drama. It was printed in 1651 under the title El garrote más bien dado. The rich peasant Pedro Crespo, newly elected mayor, has the captain who raped his daughter Isabel garrotted, and King Philip II approves his justice.",
+  "quote": {
+   "original": "Al rey la hacienda y la vida / se ha de dar; pero el honor / es patrimonio del alma, / y el alma sólo es de Dios.",
+   "english": "To the king we must give our property and our life; but honour is the patrimony of the soul, and the soul belongs to God alone.",
+   "translator": "pack",
+   "speaker": "crespo"
+  },
+  "characters": [
+   {
+    "id": "crespo",
+    "name": "Pedro Crespo",
+    "role": "protagonist",
+    "text": "A proud, wise peasant who becomes mayor.",
+    "at": [
+     -5.6544,
+     38.6556
+    ]
+   },
+   {
+    "id": "isabel",
+    "name": "Isabel",
+    "role": "daughter",
+    "text": "His violated daughter."
+   },
+   {
+    "id": "captain",
+    "name": "Don Álvaro de Ataide",
+    "role": "villain",
+    "text": "An arrogant captain."
+   }
+  ],
+  "themes": [
+   "honour",
+   "justice",
+   "class"
+  ],
+  "wiki": "The Mayor of Zalamea"
+ },
+ {
+  "id": "calderon--great-theatre-of-the-world",
+  "author": "calderon",
+  "title": "The Great Theatre of the World",
+  "original": "El gran teatro del mundo",
+  "language": "Spanish",
+  "year": "1655",
+  "published": {
+   "place": "Madrid",
+   "at": [
+    -3.7038,
+    40.4168
+   ]
+  },
+  "genre": "drama",
+  "forms": [
+   "allegory",
+   "verse",
+   "play-within-a-play"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "spanish-golden-age",
+   "baroque"
+  ],
+  "level": 2,
+  "plot": "The Author, God, decides to stage a play and asks the World to provide costumes and scenery. Souls receive their roles, King, Rich Man, Peasant, Beauty, Discretion, Poor Man and an unborn Child, and act out their lives under the motto 'Do good, for God is God'. When Death ends the play, the World takes back the costumes, and each is judged by how well the part was played.",
+  "why": "The most famous of Calderón's allegorical Corpus Christi plays, the classic image of life as a stage.",
+  "details": "Composed for the Corpus Christi festivities and printed in 1655, it was revived by Hugo von Hofmannsthal in his Salzburg Great World Theatre (1922). God, as the Author, hands out the roles of the King, the Rich Man, the Peasant, the Beggar, Beauty, Discretion and a Child, and the World gives each a costume and takes it back at the end.",
+  "characters": [
+   {
+    "id": "author",
+    "name": "The Author",
+    "role": "God",
+    "text": "The playwright of creation."
+   },
+   {
+    "id": "world",
+    "name": "The World",
+    "role": "stage manager",
+    "text": "Provides and reclaims the costumes."
+   },
+   {
+    "id": "poor-man",
+    "name": "The Poor Man",
+    "role": "role",
+    "text": "Patient in misery."
+   }
+  ],
+  "themes": [
+   "life as theatre",
+   "death",
+   "judgement"
+  ],
+  "wiki": "El gran teatro del mundo"
+ },
+ {
+  "id": "calderon--surgeon-of-his-honour",
+  "author": "calderon",
+  "title": "The Surgeon of His Honour",
+  "original": "El médico de su honra",
+  "language": "Spanish",
+  "year": "1635",
+  "yearApprox": true,
+  "genre": "tragedy",
+  "forms": [
+   "verse"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age",
+   "baroque"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Seville",
+   "at": [
+    -5.9845,
+    37.3891
+   ],
+   "country": "ESP",
+   "text": "Seville and its countryside in the reign of King Pedro I of Castile, in the 14th century."
+  },
+  "plot": "Don Gutierre suspects his innocent wife Mencía of loving Prince Enrique, the king's brother, and, to cure his honour without scandal, forces a surgeon to bleed her to death. King Pedro, learning the truth, makes Gutierre give his hand to Leonor, a woman he once abandoned.",
+  "why": "The most chilling of the Spanish honour tragedies.",
+  "details": "Its cold logic of honour has made critics debate whether Calderón celebrates or condemns it. It was printed in 1637. It forms a trio of wife-murder plays with A secreto agravio, secreta venganza and El pintor de su deshonra. Don Gutierre, suspecting his innocent wife Mencía, has a surgeon bleed her to death, and King Pedro of Castile approves.",
+  "characters": [
+   {
+    "id": "gutierre",
+    "name": "Don Gutierre",
+    "role": "husband",
+    "text": "A man ruled by the code of honour."
+   },
+   {
+    "id": "mencia",
+    "name": "Doña Mencía",
+    "role": "wife",
+    "text": "His innocent victim."
+   },
+   {
+    "id": "pedro",
+    "name": "King Pedro",
+    "role": "king",
+    "text": "The ruler called both the Cruel and the Just."
+   }
+  ],
+  "themes": [
+   "honour",
+   "jealousy",
+   "violence"
+  ],
+  "wiki": "El médico de su honra"
+ },
+ {
+  "id": "calderon--phantom-lady",
+  "author": "calderon",
+  "title": "The Phantom Lady",
+  "original": "La dama duende",
+  "language": "Spanish",
+  "year": "1629",
+  "genre": "comedy",
+  "forms": [
+   "verse"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age",
+   "baroque"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Madrid",
+   "at": [
+    -3.7038,
+    40.4168
+   ],
+   "country": "ESP",
+   "from": "1629",
+   "to": "1629",
+   "text": "A house in Madrid in 1629, at the time of the celebrations for the baptism of Prince Baltasar Carlos."
+  },
+  "plot": "The young widow Doña Ángela, kept hidden by her brothers, secretly visits the room of their guest Don Manuel through a glass cupboard that hides a door, leaving letters and moving his things. His servant Cosme is sure she is a ghost, while Manuel suspects a woman, and after many chases and confusions he marries her.",
+  "why": "Calderón's most popular comedy of intrigue, a perfect machine of suspense and laughter.",
+  "details": "Written early in his career, it shows the cape-and-sword comedy at its height, with its hidden door as the central device. The widow Doña Ángela, kept hidden by her brothers, enters their guest Don Manuel's room through a glass cupboard that conceals a door, and his servant Cosme is sure she is a ghost. Her rebellion against her brothers' control gives the play lasting appeal.",
+  "characters": [
+   {
+    "id": "angela",
+    "name": "Doña Ángela",
+    "role": "heroine",
+    "text": "A widow chafing at confinement."
+   },
+   {
+    "id": "manuel",
+    "name": "Don Manuel",
+    "role": "guest",
+    "text": "A gentleman intrigued by the 'phantom'."
+   },
+   {
+    "id": "cosme",
+    "name": "Cosme",
+    "role": "servant",
+    "text": "A superstitious comic servant."
+   }
+  ],
+  "themes": [
+   "intrigue",
+   "freedom",
+   "love"
+  ],
+  "wiki": "La dama duende"
+ },
+ {
+  "id": "calderon--constant-prince",
+  "author": "calderon",
+  "title": "The Constant Prince",
+  "original": "El príncipe constante",
+  "language": "Spanish",
+  "year": "1629",
+  "genre": "tragedy",
+  "forms": [
+   "verse"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "spanish-golden-age",
+   "baroque"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Fez, Morocco",
+   "at": [
+    -4.9998,
+    34.0181
+   ],
+   "country": "MAR",
+   "from": "1437",
+   "to": "1443",
+   "text": "Tangier and Fez after the failed Portuguese attack on Tangier in 1437."
+  },
+  "places": [
+   {
+    "name": "Tangier",
+    "at": [
+     -5.834,
+     35.7595
+    ],
+    "role": "The Portuguese expedition fails and Prince Fernando is taken hostage"
+   },
+   {
+    "name": "Ceuta",
+    "at": [
+     -5.3213,
+     35.8894
+    ],
+    "role": "The Christian city he refuses to hand over in exchange for his freedom"
+   }
+  ],
+  "plot": "Captured after the failed attack on Tangier, Prince Fernando of Portugal refuses to be ransomed in exchange for the Christian city of Ceuta. Reduced to slavery in Fez, he dies of hardship, and his ghost leads the Portuguese army to victory.",
+  "why": "Calderón's great martyr play, admired by the German Romantics as the summit of Christian drama.",
+  "details": "It is based on the real fate of Infante Fernando, who died a captive in Fez in 1443. August Wilhelm Schlegel translated it into German, and Jerzy Grotowski made a celebrated experimental production of it (1965). Fernando was later venerated in Portugal as 'the Holy Prince'. Calderón gives Fernando a famous sonnet on flowers, answered by the Moorish princess Fénix with one on stars.",
+  "characters": [
+   {
+    "id": "fernando",
+    "name": "Prince Fernando",
+    "role": "protagonist",
+    "text": "A Portuguese prince who chooses captivity.",
+    "at": [
+     -4.9998,
+     34.0181
+    ]
+   },
+   {
+    "id": "king-of-fez",
+    "name": "The King of Fez",
+    "role": "captor",
+    "text": "Who demands Ceuta."
+   }
+  ],
+  "themes": [
+   "faith",
+   "constancy",
+   "martyrdom"
+  ],
+  "wiki": "The Constant Prince"
+ }
+]

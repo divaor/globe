@@ -64,7 +64,7 @@ export interface Place {
   id: string; name: Text; at: LonLat;
   /** The world it is on (default the Earth). */
   world?: WorldId;
-  /** How close the camera comes (1 the whole globe, 4 a country, 8 a city, 12 a street; worlds up to about 30). */
+  /** How close the camera comes, 0.5 to 400: on a phone 1 is the whole globe, 4 a continent, 16 a country, 40 a region, 400 a city (v0.92.0; 40 before). */
   zoom?: number;
   icon?: string; text?: Text; img?: MediaRef;
 }

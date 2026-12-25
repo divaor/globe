@@ -7,8 +7,13 @@ own time), the real places inside it, and the routes its characters travel.
 **Install:** in Mundora, Settings → Add-ons → Install from a file, and pick `release/world-literature.zip`, or install
 from this address (updates come by themselves):
 `https://raw.githubusercontent.com/divaor/globe/main/addons/world-literature/release/world-literature.zip`.
-It needs Mundora 0.59.0 or later; the journeys keep their trail on the map from 0.92.0. For Mundora 0.58,
-`release/world-literature-mundora-0.58.zip` leaves out the two listening comparisons.
+It needs Mundora 0.92.0 or later (journeys keep their trail on the map; tours come as close as a city). For Mundora
+0.58, `release/world-literature-mundora-0.58.zip` leaves out the listening comparison and stops the camera at its
+old closest zoom.
+
+**In numbers (1.0.0):** 430 writers, 1,987 works, 4,555 characters, 198 literary places, 60 literary cities, 79 dated
+days; 122 quizzes (about 28,000 questions), 45 lessons, 249 tours, 487 Time travel stories (lives, the world of their
+books, 130 journeys), 63 Fill the map sets, 15 decks, 22 filters, 71 achievements.
 
 ## What is in it
 
@@ -52,6 +57,9 @@ The build needs the classical-music pack's data (`addons/classical-music/data`, 
 | `data/learning/` | terms, hand-written questions, lessons, forms and their histories, eras, movements |
 | `data/places/` | literary places (houses, libraries, theatres, cafés, graves, landmarks), literary cities, days in fiction |
 | `data/stories/` | Time-travel journeys and histories written for the pack |
+| `data/roster.json` | the 430 writers, their level and batch |
+| `tools/check-data.mjs` | checks the data: points inside their countries, lives in order, dates that make sense |
+| `tools/fix-data.py` | the fixes the checks led to, for data written again by the agents' scripts |
 | `lib/` | the builders: data, catalogue and music, quizzes, lessons, tours and stories, games |
 
 ## Limits
@@ -60,6 +68,9 @@ The build needs the classical-music pack's data (`addons/classical-music/data`, 
   reviewed by a person. Check dates, attributions and quotes before sharing the pack widely.
 - English only.
 - Fictional places stand at the real place they stand for (Macondo at Aracataca), and say so.
-- Imaginary worlds (Middle-earth, Lilliput) have no map journey.
+- Imaginary worlds (Middle-earth, Lilliput) have no map journey, and books set at sea are not asked as a country.
+- Large Fill the map sets come in parts of at most 60; quizzes keep at most 1,000 questions (mixed ones 300), so the
+  pack loads quickly on a phone.
+- Up close (closer than zoom 200) the globe's coasts are coarse in Time travel; stories in one city stop there.
 - Background music is of the era and region; the classical recordings start around 1100, so antiquity mostly plays
   Mundora's few ancient and world-music recordings.

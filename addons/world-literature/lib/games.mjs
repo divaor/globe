@@ -73,9 +73,12 @@ export function buildDecks(D, K, log) {
   if (fl.length >= 8) decks.push({ id: 'first-lines', group: 'Lines', name: 'First lines', icon: '📜', desc: 'From the opening words to the book', music: music.calm,
     cards: uniqBy(fl.map((w) => ({ id: slug(w.id), q: cap(w.firstLine.english ? `“${w.firstLine.english}”` : `“${w.firstLine.original}”`, 300), answer: w.title, ...(w.original && w.original.length < 80 ? { aka: [w.original] } : {}), note: w.author ? K.authorName(w.author) : 'Anonymous' })), 'id') });
   const cc = new Map(); for (const c of D.characters) cc.set(fold(c.name), (cc.get(fold(c.name)) ?? 0) + 1);
-  const chars = D.characters.filter((c) => cc.get(fold(c.name)) === 1 && K.workById.get(c.work)?.level <= 2);
-  if (chars.length >= 8) decks.push({ id: 'characters', group: 'Characters', name: 'Characters and their books', icon: '🎭', desc: 'From the character to the book', music: music.mixed,
-    cards: uniqBy(chars.map((c) => { const w = K.workById.get(c.work); return { id: slug(c.id), q: c.name, answer: w.title, ...(w.original && w.original.length < 80 ? { aka: [w.original] } : {}), note: cap(c.text, 200) }; }), 'id') });
+  // Two decks (a deck holds at most 3000 cards): the great books' characters, then the others'.
+  const charCard = (c) => { const w = K.workById.get(c.work); return { id: slug(c.id), q: c.name, answer: w.title, ...(w.original && w.original.length < 80 ? { aka: [w.original] } : {}), note: cap(c.text, 200) }; };
+  for (const [id, name, lv] of [['characters', 'Characters and their books', 1], ['characters-2', 'Characters and their books II', 2]]) {
+    const chars = D.characters.filter((c) => cc.get(fold(c.name)) === 1 && K.workById.get(c.work)?.level === lv);
+    if (chars.length >= 8) decks.push({ id, group: 'Characters', name, icon: '🎭', desc: lv === 1 ? 'The great books: from the character to the book' : 'More books: from the character to the book', music: music.mixed, cards: uniqBy(chars.map(charCard), 'id').slice(0, 3000) });
+  }
   const pens = D.authors.filter((a) => a.penName && a.aka.some((x) => x.includes(' ')));
   if (pens.length >= 6) decks.push({ id: 'pen-names', group: 'Writers', name: 'Pen names', icon: '🎭', desc: 'From the pen name to the real name', music: music.mixed,
     cards: pens.map((a) => ({ id: a.id, q: a.name, answer: a.aka.find((x) => x.includes(' ') && fold(x) !== fold(a.name)) ?? a.aka[0], note: cap(a.text, 200) })) });

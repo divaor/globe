@@ -1,0 +1,4453 @@
+[
+ {
+  "id": "lesson-craft-narrators",
+  "name": "How a story is told",
+  "icon": "🗣️",
+  "group": "craft",
+  "level": 1,
+  "desc": "Narrators and points of view, from Homer's Muse to Calvino's 'you'.",
+  "pages": [
+   {
+    "title": "A voice that knows the gods",
+    "text": "The Iliad opens by asking the Muse to sing. Its narrator stands outside the story, moves freely between the Greek camp and Troy, and even reports what Zeus and Hera say on Olympus. This all-seeing voice is the oldest narrator in Western literature.",
+    "place": "Troy (Hisarlik)",
+    "at": [
+     26.2389,
+     39.9575
+    ],
+    "zoom": 11,
+    "example": {
+     "author": "homer",
+     "title": "The Iliad",
+     "quote": {
+      "original": "μῆνιν ἄειδε θεὰ Πηληϊάδεω Ἀχιλῆος",
+      "english": "Sing, goddess, the wrath of Achilles, son of Peleus",
+      "translator": "pack"
+     },
+     "note": "The narrator calls on the Muse, then sees everything."
+    },
+    "term": "narrator"
+   },
+   {
+    "title": "Call me Ishmael",
+    "text": "A first-person narrator tells his own story and can know only what he saw, heard or guessed. Melville's Ishmael travels through New Bedford to Nantucket to sign on to a whaler, and his voice sometimes swells far beyond what one sailor could know. The first person gives closeness and limits at once.",
+    "place": "New Bedford, Massachusetts",
+    "at": [
+     -70.9342,
+     41.6362
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "melville",
+     "title": "Moby-Dick",
+     "quote": {
+      "original": "Call me Ishmael.",
+      "english": "",
+      "translator": ""
+     },
+     "note": "Three words that set up a confiding, first-person voice."
+    },
+    "term": "first-person"
+   },
+   {
+    "title": "The witness beside the hero",
+    "text": "A first-person narrator need not be the hero. Nick Carraway rents a house next to Gatsby's mansion on Long Island and watches his neighbour's dream from close by. A witness-narrator lets the hero stay mysterious.",
+    "place": "Great Neck, Long Island",
+    "at": [
+     -73.7285,
+     40.8007
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "fitzgerald",
+     "title": "The Great Gatsby",
+     "quote": {
+      "original": "In my younger and more vulnerable years my father gave me some advice that I've been turning over in my mind ever since.",
+      "english": "",
+      "translator": ""
+     },
+     "note": "Nick opens with himself, not with Gatsby."
+    },
+    "term": "first-person"
+   },
+   {
+    "title": "Omniscience at Yasnaya Polyana",
+    "text": "An omniscient narrator knows every character's mind and can judge, generalise and move across time and space. Tolstoy wrote War and Peace and Anna Karenina on his estate south of Moscow, and his narrator passes from soldiers to emperors, from a dog's mind to a dying man's. The first sentence of Anna Karenina is a general truth only an all-knowing voice could state.",
+    "place": "Yasnaya Polyana",
+    "at": [
+     37.5281,
+     54.0742
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "tolstoy",
+     "title": "Anna Karenina",
+     "quote": {
+      "original": "Все счастливые семьи похожи друг на друга, каждая несчастливая семья несчастлива по-своему.",
+      "english": "Happy families are all alike; every unhappy family is unhappy in its own way.",
+      "translator": "Constance Garnett"
+     },
+     "note": "A generalising, omniscient opening."
+    },
+    "term": "third-person-omniscient"
+   },
+   {
+    "title": "Inside Emma's head",
+    "text": "Jane Austen, revising her novels at Chawton, perfected free indirect discourse: third-person narration that takes on a character's own thoughts and tone. The narrator seems to report facts while quietly letting us hear Emma's self-satisfaction, and the word 'seemed' warns us. Flaubert would make the technique central to the modern novel.",
+    "place": "Chawton, Hampshire",
+    "at": [
+     -0.9876,
+     51.133
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "austen",
+     "title": "Emma",
+     "quote": {
+      "original": "Emma Woodhouse, handsome, clever, and rich, with a comfortable home and happy disposition, seemed to unite some of the best blessings of existence;",
+      "english": "",
+      "translator": ""
+     },
+     "note": "'Seemed' opens a gap between Emma's view and the truth."
+    },
+    "term": "free-indirect-discourse"
+   },
+   {
+    "title": "You, the reader",
+    "text": "Second-person narration addresses 'you', making the reader a character. Italo Calvino's If on a winter's night a traveler (1979), published in Turin, begins by describing you settling down to read the very book in your hands. It is rare and always draws attention to the act of reading.",
+    "place": "Turin",
+    "at": [
+     7.6869,
+     45.0703
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "calvino",
+     "title": "If on a winter's night a traveler",
+     "quote": {
+      "original": "Stai per cominciare a leggere il nuovo romanzo Se una notte d'inverno un viaggiatore di Italo Calvino.",
+      "english": "You are about to begin reading Italo Calvino's new novel, If on a winter's night a traveler.",
+      "translator": "pack"
+     },
+     "note": "The novel addresses its reader."
+    },
+    "term": "second-person"
+   },
+   {
+    "title": "Don't trust the teller",
+    "text": "An unreliable narrator's account cannot be taken at face value: he lies, misunderstands or is mad. Poe's 'The Tell-Tale Heart' (1843), from his Philadelphia years, is told by a murderer who insists on his sanity in the very breath that proves him mad. The reader learns to read against the voice.",
+    "place": "Philadelphia",
+    "at": [
+     -75.1503,
+     39.9619
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "poe",
+     "title": "The Tell-Tale Heart",
+     "quote": {
+      "original": "True!—nervous—very, very dreadfully nervous I had been and am; but why will you say that I am mad?",
+      "english": "",
+      "translator": ""
+     },
+     "note": "Protesting too much."
+    },
+    "term": "unreliable-narrator"
+   },
+   {
+    "title": "One killing, seven versions",
+    "text": "Multiple narrators let a story be told from several sides. In Akutagawa's 'In a Grove' (1922) a woodcutter, a priest, a bandit, the wife and the dead man's ghost (through a medium) all testify about a killing on the road near Kyoto, and their accounts cannot be reconciled. Kurosawa's film Rashomon (1950) made the method world-famous.",
+    "place": "Kyoto",
+    "at": [
+     135.7681,
+     35.0116
+    ],
+    "zoom": 11,
+    "example": {
+     "author": "akutagawa",
+     "title": "In a Grove",
+     "note": "Contradictory testimonies with no final truth."
+    },
+    "term": "multiple-narrators"
+   },
+   {
+    "title": "Stories inside a story",
+    "text": "A frame narrative sets one story around others. In the Thousand and One Nights, Scheherazade tells King Shahryar a tale each night and breaks off at dawn, and inside her tales characters tell tales of their own. Many of the stories are set in the Baghdad of Harun al-Rashid.",
+    "place": "Baghdad",
+    "at": [
+     44.3661,
+     33.3152
+    ],
+    "zoom": 11,
+    "example": {
+     "author": "anon",
+     "title": "The Thousand and One Nights",
+     "tradition": "Arabic (with Persian and Indian sources)",
+     "note": "Scheherazade's storytelling saves her life."
+    },
+    "term": "frame-narrative"
+   }
+  ],
+  "quiz": [
+   {
+    "quiz": "lesson-craft-narrators",
+    "level": 1,
+    "type": "choice",
+    "q": "What kind of narrator does the Iliad have?",
+    "answer": "An all-seeing third-person narrator",
+    "wrong": [
+     "A first-person narrator",
+     "A second-person narrator",
+     "A chorus of soldiers"
+    ],
+    "term": "narrator"
+   },
+   {
+    "quiz": "lesson-craft-narrators",
+    "level": 1,
+    "type": "choice",
+    "q": "“Call me Ishmael” opens which novel?",
+    "answer": "Moby-Dick",
+    "wrong": [
+     "The Scarlet Letter",
+     "Robinson Crusoe",
+     "Treasure Island"
+    ],
+    "term": "first-person"
+   },
+   {
+    "quiz": "lesson-craft-narrators",
+    "level": 1,
+    "type": "choice",
+    "q": "Who narrates The Great Gatsby?",
+    "answer": "Nick Carraway",
+    "wrong": [
+     "Jay Gatsby",
+     "Daisy Buchanan",
+     "Jordan Baker"
+    ],
+    "term": "first-person"
+   },
+   {
+    "quiz": "lesson-craft-narrators",
+    "level": 1,
+    "type": "choice",
+    "q": "“Happy families are all alike…” is the opening of…",
+    "answer": "Anna Karenina",
+    "wrong": [
+     "War and Peace",
+     "Crime and Punishment",
+     "Fathers and Sons"
+    ],
+    "term": "third-person-omniscient"
+   },
+   {
+    "quiz": "lesson-craft-narrators",
+    "level": 2,
+    "type": "choice",
+    "q": "Third-person narration coloured by a character's own thoughts and words is…",
+    "answer": "Free indirect discourse",
+    "wrong": [
+     "Second-person narration",
+     "Skaz",
+     "Stream of consciousness"
+    ],
+    "term": "free-indirect-discourse"
+   },
+   {
+    "quiz": "lesson-craft-narrators",
+    "level": 2,
+    "type": "choice",
+    "q": "Which novel speaks to 'you', the reader, from its first sentence?",
+    "answer": "If on a winter's night a traveler",
+    "wrong": [
+     "Invisible Cities",
+     "The Baron in the Trees",
+     "The Name of the Rose"
+    ],
+    "term": "second-person"
+   },
+   {
+    "quiz": "lesson-craft-narrators",
+    "level": 1,
+    "type": "choice",
+    "q": "The narrator of 'The Tell-Tale Heart' is a classic…",
+    "answer": "Unreliable narrator",
+    "wrong": [
+     "Omniscient narrator",
+     "Implied author",
+     "Witness narrator"
+    ],
+    "term": "unreliable-narrator"
+   },
+   {
+    "quiz": "lesson-craft-narrators",
+    "level": 2,
+    "type": "choice",
+    "q": "Akutagawa's 'In a Grove' is told by…",
+    "answer": "Several witnesses whose accounts conflict",
+    "wrong": [
+     "An omniscient narrator",
+     "Letters between lovers",
+     "The killer's diary alone"
+    ],
+    "term": "multiple-narrators"
+   },
+   {
+    "quiz": "lesson-craft-narrators",
+    "level": 1,
+    "type": "choice",
+    "q": "Who tells the tales of the Thousand and One Nights to King Shahryar?",
+    "answer": "Scheherazade",
+    "wrong": [
+     "Sinbad",
+     "Aladdin",
+     "Harun al-Rashid"
+    ],
+    "term": "frame-narrative"
+   },
+   {
+    "quiz": "lesson-craft-narrators",
+    "level": 1,
+    "type": "truefalse",
+    "q": "A first-person narrator can only report what he or she could know or guess.",
+    "answer": true,
+    "term": "first-person"
+   },
+   {
+    "quiz": "lesson-craft-narrators",
+    "level": 2,
+    "type": "truefalse",
+    "q": "In Emma, the word 'seemed' in the first sentence hints that Emma's view of her life may not be the whole truth.",
+    "answer": true,
+    "term": "free-indirect-discourse"
+   },
+   {
+    "quiz": "lesson-craft-narrators",
+    "level": 2,
+    "type": "choice",
+    "q": "Kurosawa's film based on 'In a Grove' is…",
+    "answer": "Rashomon",
+    "wrong": [
+     "Ikiru",
+     "Ran",
+     "Throne of Blood"
+    ],
+    "term": "multiple-narrators"
+   }
+  ]
+ },
+ {
+  "id": "lesson-craft-plot",
+  "name": "Plot and structure",
+  "icon": "🧭",
+  "group": "craft",
+  "level": 2,
+  "desc": "From Aristotle's beginning, middle and end to Freytag's pyramid and the hero's journey.",
+  "pages": [
+   {
+    "title": "The soul of tragedy",
+    "text": "In the Poetics, written in Athens in the 4th century BC, Aristotle argued that plot (mythos) matters more than character. A plot must be a whole, with a beginning, a middle and an end, and its events must follow by necessity or probability. Two thousand years of plot theory start here.",
+    "place": "Athens (the Lyceum)",
+    "at": [
+     23.7448,
+     37.9752
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "aristotle",
+     "title": "Poetics",
+     "quote": {
+      "original": "ἀρχὴ μὲν οὖν καὶ οἷον ψυχὴ ὁ μῦθος τῆς τραγῳδίας,",
+      "english": "The Plot, then, is the first principle, and, as it were, the soul of a tragedy",
+      "translator": "S. H. Butcher"
+     },
+     "note": "Poetics 6."
+    },
+    "term": "plot"
+   },
+   {
+    "title": "Reversal and recognition",
+    "text": "Aristotle's model plot was Sophocles' Oedipus the King, set in Thebes. A messenger comes to cheer Oedipus and instead reveals who he is: the reversal (peripeteia) and the recognition (anagnorisis) strike together. Aristotle thought this the finest kind of plot.",
+    "place": "Thebes",
+    "at": [
+     23.3194,
+     38.3219
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "sophocles",
+     "title": "Oedipus the King",
+     "note": "The messenger from Corinth brings good news that becomes catastrophe."
+    },
+    "term": "peripeteia"
+   },
+   {
+    "title": "Into the middle of things",
+    "text": "Horace praised Homer for hurrying his listener into the middle of things instead of beginning with the egg. The Odyssey opens in Odysseus' tenth year of wandering, with his son on Ithaca and himself captive on Calypso's island; his earlier adventures come later, told by Odysseus himself at a banquet. The order of telling is not the order of events.",
+    "place": "Ithaca",
+    "at": [
+     20.7167,
+     38.3667
+    ],
+    "zoom": 10,
+    "example": {
+     "author": "horace",
+     "title": "Ars Poetica",
+     "quote": {
+      "original": "semper ad eventum festinat et in medias res / non secus ac notas auditorem rapit",
+      "english": "He always hurries to the outcome and snatches the listener into the middle of things as if they were already known",
+      "translator": "pack"
+     },
+     "note": "Horace on Homer's method."
+    },
+    "term": "in-medias-res"
+   },
+   {
+    "title": "Freytag's pyramid",
+    "text": "In 1863 the German novelist Gustav Freytag drew the five-act play as a pyramid: exposition, rising action, climax, falling action and catastrophe. Hamlet fits it well: the ghost's command, the rising pressure, the play-scene and the killing of Polonius at the peak, then the slide to the duel. The model still shapes how stories are taught.",
+    "place": "Elsinore (Kronborg Castle)",
+    "at": [
+     12.6216,
+     56.039
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "shakespeare",
+     "title": "Hamlet",
+     "note": "Five acts that climb to the play-scene and fall to the final duel."
+    },
+    "term": "freytags-pyramid"
+   },
+   {
+    "title": "The order of telling",
+    "text": "The Russian Formalists distinguished fabula, the events in time order, from syuzhet, the order in which they are told. García Márquez opens One Hundred Years of Solitude with a flash-forward to a firing squad and then a flashback to a childhood afternoon in Macondo, modelled on his birthplace, Aracataca. Time folds in a single sentence.",
+    "place": "Aracataca",
+    "at": [
+     -74.1906,
+     10.591
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "garcia-marquez",
+     "title": "One Hundred Years of Solitude",
+     "quote": {
+      "original": "Muchos años después, frente al pelotón de fusilamiento, el coronel Aureliano Buendía había de recordar aquella tarde remota",
+      "english": "Many years later, facing the firing squad, Colonel Aureliano Buendía was to remember that distant afternoon",
+      "translator": "pack"
+     },
+     "note": "A prolepsis that contains an analepsis."
+    },
+    "term": "flashforward"
+   },
+   {
+    "title": "Chekhov's gun",
+    "text": "Anton Chekhov, born in the port of Taganrog, insisted in his letters that nothing irrelevant belong in a story: a gun shown early must be fired later. In The Seagull, Treplev shoots a gull in Act Two; in the last act a shot is heard offstage, and it is Treplev who has shot himself. Every detail is a promise.",
+    "place": "Taganrog",
+    "at": [
+     38.9,
+     47.21
+    ],
+    "zoom": 11,
+    "example": {
+     "author": "chekhov",
+     "title": "The Seagull",
+     "note": "The shot gull foreshadows the final, offstage shot."
+    },
+    "term": "chekhovs-gun"
+   },
+   {
+    "title": "The epiphany",
+    "text": "Joyce borrowed 'epiphany', the showing-forth of Christ, for a sudden moment of revelation. 'The Dead', set at the Morkan sisters' annual dance on Usher's Island in Dublin, has almost no action: Gabriel Conroy learns of his wife's dead young lover, and the story ends in a vision of snow over all Ireland. Revelation replaces climax.",
+    "place": "Dublin (Usher's Island)",
+    "at": [
+     -6.28,
+     53.346
+    ],
+    "zoom": 14,
+    "example": {
+     "author": "joyce",
+     "title": "Dubliners",
+     "quote": {
+      "original": "His soul swooned slowly as he heard the snow falling faintly through the universe and faintly falling, like the descent of their last end, upon all the living and the dead.",
+      "english": "",
+      "translator": ""
+     },
+     "note": "The last sentence of 'The Dead'."
+    },
+    "term": "epiphany"
+   },
+   {
+    "title": "Thirty-one functions",
+    "text": "In Leningrad in 1928 Vladimir Propp showed that Russian wondertales are built from the same 31 functions in a fixed order: a lack or villainy, the hero's departure, the donor's test, the magic helper, the battle, the return, the wedding. Characters change but roles repeat. Structuralists would generalise his method to all narrative.",
+    "place": "St Petersburg",
+    "at": [
+     30.3351,
+     59.9343
+    ],
+    "zoom": 11,
+    "example": {
+     "author": "anon",
+     "title": "Russian wondertales",
+     "tradition": "Russian (collected by Alexander Afanasyev)",
+     "note": "Propp's corpus of about one hundred tales."
+    },
+    "term": "propps-functions"
+   },
+   {
+    "title": "The oldest hero's journey",
+    "text": "Joseph Campbell (1949) found a single 'monomyth' in hero stories: departure, initiation and return. The Epic of Gilgamesh, from Uruk in Mesopotamia, already follows it: the king leaves his city, crosses the waters of death to Utnapishtim, loses the plant of immortality to a snake, and comes home to his city walls. The hero returns changed, if not victorious.",
+    "place": "Uruk",
+    "at": [
+     45.6361,
+     31.3242
+    ],
+    "zoom": 10,
+    "example": {
+     "author": "anon",
+     "title": "The Epic of Gilgamesh",
+     "tradition": "Mesopotamian (Akkadian)",
+     "note": "The epic ends where it began, at the walls of Uruk."
+    },
+    "term": "heros-journey"
+   }
+  ],
+  "quiz": [
+   {
+    "quiz": "lesson-craft-plot",
+    "level": 1,
+    "type": "choice",
+    "q": "For Aristotle, the 'soul' of tragedy is…",
+    "answer": "The plot",
+    "wrong": [
+     "The characters",
+     "The music",
+     "The spectacle"
+    ],
+    "term": "plot"
+   },
+   {
+    "quiz": "lesson-craft-plot",
+    "level": 2,
+    "type": "choice",
+    "q": "In Oedipus the King, the messenger's news brings both…",
+    "answer": "Reversal and recognition",
+    "wrong": [
+     "Catharsis and hubris",
+     "Exposition and denouement",
+     "Chorus and parabasis"
+    ],
+    "term": "peripeteia"
+   },
+   {
+    "quiz": "lesson-craft-plot",
+    "level": 1,
+    "type": "choice",
+    "q": "'In medias res' means…",
+    "answer": "Into the middle of things",
+    "wrong": [
+     "From the egg",
+     "At the end of the story",
+     "Through the machine"
+    ],
+    "term": "in-medias-res"
+   },
+   {
+    "quiz": "lesson-craft-plot",
+    "level": 2,
+    "type": "choice",
+    "q": "Where does Odysseus tell the story of his earlier adventures?",
+    "answer": "At the banquet of the Phaeacians",
+    "wrong": [
+     "On Calypso's island",
+     "In his palace on Ithaca",
+     "In the Underworld"
+    ],
+    "term": "flashback"
+   },
+   {
+    "quiz": "lesson-craft-plot",
+    "level": 2,
+    "type": "choice",
+    "q": "Freytag's pyramid has how many parts?",
+    "answer": "Five",
+    "wrong": [
+     "Three",
+     "Four",
+     "Seven"
+    ],
+    "term": "freytags-pyramid"
+   },
+   {
+    "quiz": "lesson-craft-plot",
+    "level": 2,
+    "type": "choice",
+    "q": "The Formalists' word for the events in their chronological order is…",
+    "answer": "Fabula",
+    "wrong": [
+     "Syuzhet",
+     "Mythos",
+     "Diegesis"
+    ],
+    "term": "fabula-and-syuzhet"
+   },
+   {
+    "quiz": "lesson-craft-plot",
+    "level": 2,
+    "type": "choice",
+    "q": "One Hundred Years of Solitude opens with a firing squad and a memory of…",
+    "answer": "Discovering ice",
+    "wrong": [
+     "A flood",
+     "A wedding",
+     "A war"
+    ],
+    "term": "flashforward"
+   },
+   {
+    "quiz": "lesson-craft-plot",
+    "level": 1,
+    "type": "choice",
+    "q": "'Chekhov's gun' means that…",
+    "answer": "Every element introduced must matter later",
+    "wrong": [
+     "Every play needs a death",
+     "Guns belong only in comedies",
+     "The hero must be armed"
+    ],
+    "term": "chekhovs-gun"
+   },
+   {
+    "quiz": "lesson-craft-plot",
+    "level": 2,
+    "type": "choice",
+    "q": "In The Seagull, the shot gull of Act Two foreshadows…",
+    "answer": "Treplev's suicide",
+    "wrong": [
+     "Nina's marriage",
+     "Trigorin's death",
+     "Arkadina's triumph"
+    ],
+    "term": "foreshadowing"
+   },
+   {
+    "quiz": "lesson-craft-plot",
+    "level": 2,
+    "type": "choice",
+    "q": "Joyce borrowed 'epiphany', a sudden revelation, from…",
+    "answer": "Christian liturgy",
+    "wrong": [
+     "Greek tragedy",
+     "Japanese Noh",
+     "Arabic rhetoric"
+    ],
+    "term": "epiphany"
+   },
+   {
+    "quiz": "lesson-craft-plot",
+    "level": 2,
+    "type": "choice",
+    "q": "Propp counted how many functions in the Russian wondertale?",
+    "answer": "31",
+    "wrong": [
+     "7",
+     "12",
+     "22"
+    ],
+    "term": "propps-functions"
+   },
+   {
+    "quiz": "lesson-craft-plot",
+    "level": 2,
+    "type": "truefalse",
+    "q": "Gilgamesh's quest ends with his winning immortality.",
+    "answer": false,
+    "note": "A snake steals the plant of rejuvenation.",
+    "term": "heros-journey"
+   },
+   {
+    "quiz": "lesson-craft-plot",
+    "level": 2,
+    "type": "order",
+    "q": "Order these plot theorists by date, earliest first.",
+    "things": [
+     {
+      "text": "Aristotle's Poetics",
+      "value": -335
+     },
+     {
+      "text": "Horace's Ars Poetica",
+      "value": -15
+     },
+     {
+      "text": "Freytag's Technique of the Drama",
+      "value": 1863
+     },
+     {
+      "text": "Campbell's The Hero with a Thousand Faces",
+      "value": 1949
+     }
+    ],
+    "note": "Ancient dates are approximate.",
+    "term": "plot"
+   }
+  ]
+ },
+ {
+  "id": "lesson-craft-character",
+  "name": "Character",
+  "icon": "👤",
+  "group": "craft",
+  "level": 1,
+  "desc": "Heroes, villains, foils, doubles and tricksters: how writers make people out of words.",
+  "pages": [
+   {
+    "title": "The first actor",
+    "text": "Protagonist comes from the Greek for 'first actor', the lead in Athenian tragedy. Sophocles' Antigone sets the protagonist against an antagonist of equal force: Antigone buries her brother against the decree of her uncle Creon, king of Thebes. Both are right in part, and both are destroyed.",
+    "place": "Athens (Theatre of Dionysus)",
+    "at": [
+     23.7275,
+     37.9703
+    ],
+    "zoom": 15,
+    "example": {
+     "author": "sophocles",
+     "title": "Antigone",
+     "note": "Antigone and Creon: two strong wills."
+    },
+    "term": "protagonist"
+   },
+   {
+    "title": "Flat and round",
+    "text": "In lectures at Trinity College, Cambridge, published as Aspects of the Novel (1927), E. M. Forster divided characters into flat (built round a single idea) and round (complex and changing). Flat characters such as Dickens's are easy to recognise and remember; round ones surprise us.",
+    "place": "Cambridge (Trinity College)",
+    "at": [
+     0.1167,
+     52.207
+    ],
+    "zoom": 14,
+    "example": {
+     "author": "forster",
+     "title": "Aspects of the Novel",
+     "quote": {
+      "original": "The test of a round character is whether it is capable of surprising in a convincing way.",
+      "english": "",
+      "translator": ""
+     },
+     "note": "Forster's definition."
+    },
+    "term": "flat-and-round"
+   },
+   {
+    "title": "The foil",
+    "text": "A foil is a character who sets off another by contrast, as a jeweller's foil makes a gem shine. In Hamlet, Laertes and Fortinbras, like Hamlet, have fathers to avenge, but they act at once. Hamlet himself puns on the word before their duel.",
+    "place": "Stratford-upon-Avon",
+    "at": [
+     -1.7079,
+     52.1917
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "shakespeare",
+     "title": "Hamlet",
+     "quote": {
+      "original": "I'll be your foil, Laertes: in mine ignorance / Your skill shall, like a star i' the darkest night, / Stick fiery off indeed.",
+      "english": "",
+      "translator": ""
+     },
+     "note": "Act 5, scene 2."
+    },
+    "term": "foil"
+   },
+   {
+    "title": "The tragic hero",
+    "text": "Aristotle's tragic hero is neither wholly good nor wicked, but falls through some error (hamartia). Oedipus, king of Thebes, is wise and well-meaning, yet his determination to find the truth destroys him. We feel pity because he does not deserve his fate, and fear because he is like us.",
+    "place": "Thebes",
+    "at": [
+     23.3194,
+     38.3219
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "sophocles",
+     "title": "Oedipus the King",
+     "note": "The model tragic hero."
+    },
+    "term": "tragic-hero"
+   },
+   {
+    "title": "The Byronic hero",
+    "text": "Byron created a new type: proud, moody, passionate, guilty of some mysterious sin, contemptuous of society. At ten he inherited Newstead Abbey, his ancestral Gothic house, and his Childe Harold, Manfred and Corsair spread the type across Europe, from Pushkin's Onegin to Emily Brontë's Heathcliff.",
+    "place": "Newstead Abbey",
+    "at": [
+     -1.1936,
+     53.0786
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "byron",
+     "title": "Manfred",
+     "note": "A guilt-ridden hero alone in the Alps."
+    },
+    "term": "byronic-hero"
+   },
+   {
+    "title": "A hero of our time?",
+    "text": "Russian literature named the 'superfluous man': gifted, bored, unable to find a use for himself. Lermontov's Pechorin, in A Hero of Our Time (1840), drifts through the spa towns of the Caucasus, toying with lives and fighting a duel above Pyatigorsk. Lermontov's preface calls the title ironic: the portrait shows the vices of his whole generation.",
+    "place": "Pyatigorsk",
+    "at": [
+     43.059,
+     44.0486
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "lermontov",
+     "title": "A Hero of Our Time",
+     "note": "Pechorin, the antihero of the Caucasus."
+    },
+    "term": "superfluous-man"
+   },
+   {
+    "title": "The picaro",
+    "text": "The picaro is a low-born rogue who survives by his wits, serving one master after another. Lazarillo de Tormes (1554) begins on the bank of the river Tormes at Salamanca, where his blind master knocks his head against a stone bull to teach him a lesson. Through the picaro's eyes, a whole society is exposed.",
+    "place": "Salamanca",
+    "at": [
+     -5.6635,
+     40.9701
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "anon",
+     "title": "Lazarillo de Tormes",
+     "tradition": "Spanish (anonymous, 1554)",
+     "quote": {
+      "original": "Pues sepa Vuestra Merced, ante todas cosas, que a mí llaman Lázaro de Tormes",
+      "english": "Your Honour should know, before anything else, that they call me Lázaro de Tormes",
+      "translator": "pack"
+     },
+     "note": "The picaro addresses a powerful patron."
+    },
+    "term": "picaro"
+   },
+   {
+    "title": "The double",
+    "text": "The doppelgänger is a character's double, often an embodiment of a hidden self. Robert Louis Stevenson, raised in Edinburgh, a city of respectable New Town and squalid Old Town, wrote Strange Case of Dr Jekyll and Mr Hyde (1886). Jekyll's final statement concludes that man is not one but two.",
+    "place": "Edinburgh",
+    "at": [
+     -3.1883,
+     55.9533
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "stevenson",
+     "title": "Strange Case of Dr Jekyll and Mr Hyde",
+     "quote": {
+      "original": "that man is not truly one, but truly two.",
+      "english": "",
+      "translator": ""
+     },
+     "note": "Henry Jekyll's Full Statement of the Case."
+    },
+    "term": "doppelganger"
+   },
+   {
+    "title": "The trickster",
+    "text": "The trickster breaks rules, outwits the strong and sometimes outwits himself. Anansi the spider of Akan stories from Ghana won all stories from the sky god Nyame, and his tales crossed the Atlantic with enslaved Africans to the Caribbean and the Americas. Tricksters also include Hermes, Loki, Coyote and the Monkey King.",
+    "place": "Kumasi",
+    "at": [
+     -1.6244,
+     6.6885
+    ],
+    "zoom": 11,
+    "example": {
+     "author": "anon",
+     "title": "Anansi stories",
+     "tradition": "Akan (Ghana)",
+     "note": "Anansi buys the sky god's stories."
+    },
+    "term": "trickster"
+   },
+   {
+    "title": "Stock types",
+    "text": "A stock character is a familiar type: the miser, the jealous husband, the clever servant. Molière, whose troupe played at the Palais-Royal in Paris, made the miser Harpagon in The Miser (1668) from Plautus's Euclio. A type becomes memorable when a great writer gives it life.",
+    "place": "Paris (Palais-Royal)",
+    "at": [
+     2.337,
+     48.8638
+    ],
+    "zoom": 14,
+    "example": {
+     "author": "moliere",
+     "title": "The Miser",
+     "note": "Harpagon and his beloved money box."
+    },
+    "term": "stock-character"
+   }
+  ],
+  "quiz": [
+   {
+    "quiz": "lesson-craft-character",
+    "level": 1,
+    "type": "choice",
+    "q": "'Protagonist' originally meant…",
+    "answer": "The first actor",
+    "wrong": [
+     "The chorus leader",
+     "The villain",
+     "The playwright"
+    ],
+    "term": "protagonist"
+   },
+   {
+    "quiz": "lesson-craft-character",
+    "level": 1,
+    "type": "choice",
+    "q": "Antigone's antagonist is…",
+    "answer": "Creon",
+    "wrong": [
+     "Oedipus",
+     "Haemon",
+     "Polynices"
+    ],
+    "term": "antagonist"
+   },
+   {
+    "quiz": "lesson-craft-character",
+    "level": 1,
+    "type": "choice",
+    "q": "Who divided characters into flat and round?",
+    "answer": "E. M. Forster",
+    "wrong": [
+     "Aristotle",
+     "Henry James",
+     "Virginia Woolf"
+    ],
+    "term": "flat-and-round"
+   },
+   {
+    "quiz": "lesson-craft-character",
+    "level": 2,
+    "type": "choice",
+    "q": "According to Forster, a round character is one that can…",
+    "answer": "Surprise in a convincing way",
+    "wrong": [
+     "Be summed up in one sentence",
+     "Never change",
+     "Speak in verse"
+    ],
+    "term": "flat-and-round"
+   },
+   {
+    "quiz": "lesson-craft-character",
+    "level": 2,
+    "type": "choice",
+    "q": "In Hamlet, which characters act as foils, avenging fathers without delay?",
+    "answer": "Laertes and Fortinbras",
+    "wrong": [
+     "Horatio and Polonius",
+     "Rosencrantz and Guildenstern",
+     "Claudius and Osric"
+    ],
+    "term": "foil"
+   },
+   {
+    "quiz": "lesson-craft-character",
+    "level": 1,
+    "type": "choice",
+    "q": "Aristotle's tragic hero falls through…",
+    "answer": "An error (hamartia)",
+    "wrong": [
+     "Pure wickedness",
+     "Bad luck alone",
+     "Divine whim"
+    ],
+    "term": "hamartia"
+   },
+   {
+    "quiz": "lesson-craft-character",
+    "level": 1,
+    "type": "choice",
+    "q": "The proud, moody, guilty hero named after a Romantic poet is the…",
+    "answer": "Byronic hero",
+    "wrong": [
+     "Superfluous man",
+     "Picaro",
+     "Wise fool"
+    ],
+    "term": "byronic-hero"
+   },
+   {
+    "quiz": "lesson-craft-character",
+    "level": 2,
+    "type": "choice",
+    "q": "Lermontov's Pechorin is the classic Russian…",
+    "answer": "Superfluous man",
+    "wrong": [
+     "Holy fool",
+     "Little man",
+     "Nihilist"
+    ],
+    "term": "superfluous-man"
+   },
+   {
+    "quiz": "lesson-craft-character",
+    "level": 1,
+    "type": "choice",
+    "q": "Lazarillo de Tormes founded the type of the…",
+    "answer": "Picaro",
+    "wrong": [
+     "Flâneur",
+     "Femme fatale",
+     "Byronic hero"
+    ],
+    "term": "picaro"
+   },
+   {
+    "quiz": "lesson-craft-character",
+    "level": 2,
+    "type": "choice",
+    "q": "Jekyll's statement concludes that man is…",
+    "answer": "Not truly one, but truly two",
+    "wrong": [
+     "Born free but everywhere in chains",
+     "A thinking reed",
+     "A political animal"
+    ],
+    "term": "doppelganger"
+   },
+   {
+    "quiz": "lesson-craft-character",
+    "level": 1,
+    "type": "choice",
+    "q": "Anansi the spider is a trickster from the stories of…",
+    "answer": "The Akan of Ghana",
+    "wrong": [
+     "The Zulu of South Africa",
+     "The Maasai of Kenya",
+     "The Berbers of Morocco"
+    ],
+    "term": "trickster"
+   },
+   {
+    "quiz": "lesson-craft-character",
+    "level": 2,
+    "type": "truefalse",
+    "q": "Molière's Harpagon is modelled on a miser in a comedy by Plautus.",
+    "answer": true,
+    "note": "Euclio in The Pot of Gold.",
+    "term": "stock-character"
+   }
+  ]
+ },
+ {
+  "id": "lesson-craft-figures",
+  "name": "Figures of speech",
+  "icon": "✨",
+  "group": "craft",
+  "level": 1,
+  "desc": "Metaphor, simile, personification, conceit, irony and the figures that make language strange and new.",
+  "pages": [
+   {
+    "title": "The mark of genius",
+    "text": "Aristotle wrote that the greatest gift of all is a command of metaphor, which cannot be learned from others, because it depends on seeing likeness in unlike things. A metaphor states that one thing is another: life a journey, time a river. It is the master figure of poetry and of ordinary speech.",
+    "place": "Athens (the Lyceum)",
+    "at": [
+     23.7448,
+     37.9752
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "aristotle",
+     "title": "Poetics",
+     "quote": {
+      "original": "πολὺ δὲ μέγιστον τὸ μεταφορικὸν εἶναι.",
+      "english": "But the greatest thing by far is to have a command of metaphor.",
+      "translator": "S. H. Butcher"
+     },
+     "note": "Poetics 22."
+    },
+    "term": "metaphor"
+   },
+   {
+    "title": "Like a red, red rose",
+    "text": "A simile compares openly with 'like' or 'as'. Robert Burns, born in a cottage at Alloway in Ayrshire, collected and rewrote Scottish songs; his rose is fresh and also fragile, sprung only in June. The simile keeps the two things distinct while joining them.",
+    "place": "Alloway, Ayrshire",
+    "at": [
+     -4.6318,
+     55.4316
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "burns",
+     "title": "A Red, Red Rose",
+     "quote": {
+      "original": "O my Luve's like a red, red rose / That's newly sprung in June",
+      "english": "",
+      "translator": ""
+     },
+     "note": "A simile in song."
+    },
+    "term": "simile"
+   },
+   {
+    "title": "Leaves and generations",
+    "text": "Homer's similes open windows from the battlefield onto peaceful life: shepherds, storms, lions, leaves. On the plain of Troy, the Lycian hero Glaucus tells Diomedes that human generations are like leaves, scattered by the wind and renewed in spring. Epic similes can run many lines and take on lives of their own.",
+    "place": "Troy (Hisarlik)",
+    "at": [
+     26.2389,
+     39.9575
+    ],
+    "zoom": 11,
+    "example": {
+     "author": "homer",
+     "title": "The Iliad",
+     "quote": {
+      "original": "οἵη περ φύλλων γενεὴ τοίη δὲ καὶ ἀνδρῶν.",
+      "english": "As is the generation of leaves, so is that of men.",
+      "translator": "pack"
+     },
+     "note": "Iliad 6.146."
+    },
+    "term": "epic-simile"
+   },
+   {
+    "title": "Death drives a carriage",
+    "text": "Personification gives human qualities to things or ideas. In her room at the family house in Amherst, Emily Dickinson made Death a courteous suitor who stops his carriage for her and drives slowly past the school, the fields and the setting sun. The figure makes the unthinkable intimate.",
+    "place": "Amherst, Massachusetts",
+    "at": [
+     -72.5133,
+     42.3765
+    ],
+    "zoom": 14,
+    "example": {
+     "author": "dickinson",
+     "title": "Because I could not stop for Death",
+     "quote": {
+      "original": "Because I could not stop for Death – / He kindly stopped for me –",
+      "english": "",
+      "translator": ""
+     },
+     "note": "Death as a gentleman caller."
+    },
+    "term": "personification"
+   },
+   {
+    "title": "The face that launched a thousand ships",
+    "text": "Synecdoche names a part for the whole; metonymy names a thing by something associated with it. Christopher Marlowe, a shoemaker's son from Canterbury, gave Faustus the most famous synecdoche in English: Helen of Troy reduced to her face, and the Greek fleet to the ships it launched. The figure condenses a whole war into one image.",
+    "place": "Canterbury",
+    "at": [
+     1.083,
+     51.2798
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "marlowe",
+     "title": "Doctor Faustus",
+     "quote": {
+      "original": "Was this the face that launch'd a thousand ships, / And burnt the topless towers of Ilium?",
+      "english": "",
+      "translator": ""
+     },
+     "note": "Face for Helen."
+    },
+    "term": "synecdoche"
+   },
+   {
+    "title": "A pair of compasses",
+    "text": "A metaphysical conceit is a far-fetched comparison worked out with logic and wit. John Donne, later Dean of St Paul's, compared two parted lovers to the legs of a drawing compass: one stays fixed while the other roams, and it makes the circle 'just'. Samuel Johnson complained that such poets yoked heterogeneous ideas by violence together.",
+    "place": "London (St Paul's Cathedral)",
+    "at": [
+     -0.0984,
+     51.5138
+    ],
+    "zoom": 14,
+    "example": {
+     "author": "donne",
+     "title": "A Valediction: Forbidding Mourning",
+     "quote": {
+      "original": "If they be two, they are two so / As stiff twin compasses are two;",
+      "english": "",
+      "translator": ""
+     },
+     "note": "The lovers as compass legs."
+    },
+    "term": "conceit"
+   },
+   {
+    "title": "Brawling love",
+    "text": "An oxymoron joins contradictory words; a paradox is a contradictory statement that hides a truth. In Verona, Romeo's first speeches of love are a storm of oxymorons that show his confusion. Love, the play suggests, is made of opposites.",
+    "place": "Verona",
+    "at": [
+     10.9916,
+     45.4384
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "shakespeare",
+     "title": "Romeo and Juliet",
+     "quote": {
+      "original": "O brawling love! O loving hate!",
+      "english": "",
+      "translator": ""
+     },
+     "note": "Act 1, scene 1."
+    },
+    "term": "oxymoron"
+   },
+   {
+    "title": "A truth universally acknowledged",
+    "text": "Irony says one thing and means another. Pride and Prejudice, which Austen revised at Chawton, opens with a 'universal' truth that is really the wish of mothers with daughters to marry. The reader smiles because the sentence turns the claim upside down.",
+    "place": "Chawton, Hampshire",
+    "at": [
+     -0.9876,
+     51.133
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "austen",
+     "title": "Pride and Prejudice",
+     "quote": {
+      "original": "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.",
+      "english": "",
+      "translator": ""
+     },
+     "note": "Verbal irony in the first sentence."
+    },
+    "term": "irony"
+   },
+   {
+    "title": "The whale-road",
+    "text": "A kenning is a compound metaphor of Old Germanic and Norse poetry: whale-road for the sea, bone-house for the body, battle-sweat for blood. Beowulf comes to Denmark to save the hall of Heorot, which legend places near Lejre on Zealand. Kennings make the familiar riddling and new.",
+    "place": "Lejre, Denmark",
+    "at": [
+     11.9744,
+     55.6042
+    ],
+    "zoom": 11,
+    "example": {
+     "author": "anon",
+     "title": "Beowulf",
+     "tradition": "Old English",
+     "quote": {
+      "original": "ofer hronrade",
+      "english": "over the whale-road",
+      "translator": "pack"
+     },
+     "note": "The sea as the road of whales (line 10)."
+    },
+    "term": "kenning"
+   }
+  ],
+  "quiz": [
+   {
+    "quiz": "lesson-craft-figures",
+    "level": 1,
+    "type": "choice",
+    "q": "Who called a command of metaphor 'the mark of genius'?",
+    "answer": "Aristotle",
+    "wrong": [
+     "Plato",
+     "Horace",
+     "Longinus"
+    ],
+    "term": "metaphor"
+   },
+   {
+    "quiz": "lesson-craft-figures",
+    "level": 1,
+    "type": "choice",
+    "q": "“O my Luve's like a red, red rose” is a…",
+    "answer": "Simile",
+    "wrong": [
+     "Metaphor",
+     "Kenning",
+     "Synecdoche"
+    ],
+    "term": "simile"
+   },
+   {
+    "quiz": "lesson-craft-figures",
+    "level": 2,
+    "type": "choice",
+    "q": "Homer compares the generations of men to…",
+    "answer": "Leaves",
+    "wrong": [
+     "Waves",
+     "Stars",
+     "Sand"
+    ],
+    "term": "epic-simile"
+   },
+   {
+    "quiz": "lesson-craft-figures",
+    "level": 1,
+    "type": "choice",
+    "q": "In Dickinson's poem, Death is personified as…",
+    "answer": "A courteous gentleman driving a carriage",
+    "wrong": [
+     "A reaper with a scythe",
+     "A skeleton at a feast",
+     "A ferryman"
+    ],
+    "term": "personification"
+   },
+   {
+    "quiz": "lesson-craft-figures",
+    "level": 2,
+    "type": "choice",
+    "q": "In “the face that launch'd a thousand ships”, the face stands for…",
+    "answer": "Helen of Troy",
+    "wrong": [
+     "Faustus",
+     "Mephistopheles",
+     "Paris"
+    ],
+    "note": "A synecdoche.",
+    "term": "synecdoche"
+   },
+   {
+    "quiz": "lesson-craft-figures",
+    "level": 2,
+    "type": "choice",
+    "q": "Donne compares parted lovers to…",
+    "answer": "The legs of a pair of compasses",
+    "wrong": [
+     "Two candles",
+     "A flea",
+     "A sundial"
+    ],
+    "term": "conceit"
+   },
+   {
+    "quiz": "lesson-craft-figures",
+    "level": 2,
+    "type": "choice",
+    "q": "Who said metaphysical poets yoked heterogeneous ideas by violence together?",
+    "answer": "Samuel Johnson",
+    "wrong": [
+     "John Dryden",
+     "T. S. Eliot",
+     "Alexander Pope"
+    ],
+    "term": "conceit"
+   },
+   {
+    "quiz": "lesson-craft-figures",
+    "level": 1,
+    "type": "choice",
+    "q": "“O brawling love! O loving hate!” is made of…",
+    "answer": "Oxymorons",
+    "wrong": [
+     "Kennings",
+     "Similes",
+     "Litotes"
+    ],
+    "term": "oxymoron"
+   },
+   {
+    "quiz": "lesson-craft-figures",
+    "level": 1,
+    "type": "choice",
+    "q": "The opening of Pride and Prejudice is a famous example of…",
+    "answer": "Irony",
+    "wrong": [
+     "Onomatopoeia",
+     "Kenning",
+     "Synecdoche"
+    ],
+    "term": "irony"
+   },
+   {
+    "quiz": "lesson-craft-figures",
+    "level": 1,
+    "type": "choice",
+    "q": "'Whale-road' for the sea is a…",
+    "answer": "Kenning",
+    "wrong": [
+     "Simile",
+     "Oxymoron",
+     "Litotes"
+    ],
+    "term": "kenning"
+   },
+   {
+    "quiz": "lesson-craft-figures",
+    "level": 2,
+    "type": "truefalse",
+    "q": "A synecdoche substitutes a part for the whole.",
+    "answer": true,
+    "term": "synecdoche"
+   },
+   {
+    "quiz": "lesson-craft-figures",
+    "level": 1,
+    "type": "truefalse",
+    "q": "A simile is a comparison without 'like' or 'as'.",
+    "answer": false,
+    "note": "That describes a metaphor.",
+    "term": "simile"
+   }
+  ]
+ },
+ {
+  "id": "lesson-craft-sound",
+  "name": "The sound of poetry",
+  "icon": "🔔",
+  "group": "craft",
+  "level": 1,
+  "desc": "Rhyme, alliteration, assonance, refrain and rhythm, from Beowulf to Dickinson and Wang Wei.",
+  "pages": [
+   {
+    "title": "Hwæt! Old English alliteration",
+    "text": "Old English poetry did not rhyme: each line had four strong beats, split in two halves, bound by alliteration. Beowulf opens with a call for attention and a line in which the halves are joined by the g of Gardena and geardagum. The poem's world is close to the ship burial found at Sutton Hoo in Suffolk.",
+    "place": "Sutton Hoo, Suffolk",
+    "at": [
+     1.338,
+     52.089
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "anon",
+     "title": "Beowulf",
+     "tradition": "Old English",
+     "quote": {
+      "original": "Hwæt. We Gardena in geardagum, / þeodcyninga, þrym gefrunon",
+      "english": "Listen! We have heard of the glory of the Spear-Danes' kings in days of old",
+      "translator": "pack"
+     },
+     "note": "Alliteration binds each line."
+    },
+    "term": "alliteration"
+   },
+   {
+    "title": "One rhyme for a hundred lines",
+    "text": "Arabic poetry used rhyme for centuries before Europe did. In a classical qasida every line ends on the same rhyme letter, sometimes for a hundred lines. Al-Mutanabbi, court poet of Sayf al-Dawla at Aleppo, wrote odes whose single rhyme rings like a bell to the end.",
+    "place": "Aleppo",
+    "at": [
+     37.1343,
+     36.2021
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "al-mutanabbi",
+     "title": "O the Burning of My Heart (Wa-harra qalbah)",
+     "note": "Every verse ends in the rhyme letter mim."
+    },
+    "term": "monorhyme"
+   },
+   {
+    "title": "Green, how I love you, green",
+    "text": "Spanish ballads (romances) rhyme by assonance: only the vowels of the last stressed syllables match, in every even line. Federico García Lorca, from Granada, used the old form in his Gypsy Ballads (1928). In 'Romance sonámbulo' the even lines all end on á-a: ramas, montaña, baranda.",
+    "place": "Granada",
+    "at": [
+     -3.5986,
+     37.1773
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "lorca",
+     "title": "Gypsy Ballads",
+     "quote": {
+      "original": "Verde que te quiero verde. / Verde viento. Verdes ramas.",
+      "english": "Green, how I love you, green. Green wind. Green branches.",
+      "translator": "pack"
+     },
+     "note": "'Romance sonámbulo'; 'ramas' sets the á-a assonance."
+    },
+    "term": "assonance"
+   },
+   {
+    "title": "The tintinnabulation of the bells",
+    "text": "Onomatopoeia imitates sounds in words. In his last year, in a small cottage in Fordham (now the Bronx), Poe wrote 'The Bells', in which silver sleigh bells, golden wedding bells, brazen alarm bells and iron funeral bells sound through rhyme, repetition and invented words. The poem is almost pure music.",
+    "place": "New York (Poe Cottage, the Bronx)",
+    "at": [
+     -73.8941,
+     40.8653
+    ],
+    "zoom": 14,
+    "example": {
+     "author": "poe",
+     "title": "The Bells",
+     "quote": {
+      "original": "Hear the sledges with the bells— / Silver bells! / What a world of merriment their melody foretells!",
+      "english": "",
+      "translator": ""
+     },
+     "note": "Sound imitates sense."
+    },
+    "term": "onomatopoeia"
+   },
+   {
+    "title": "Slant rhyme",
+    "text": "Emily Dickinson's rhymes are often 'off': soul and all, room and storm. Writing in Amherst, she used near-rhyme to unsettle the hymn tunes her poems are built on. Slant rhyme became a hallmark of modern poetry.",
+    "place": "Amherst, Massachusetts",
+    "at": [
+     -72.5133,
+     42.3765
+    ],
+    "zoom": 14,
+    "example": {
+     "author": "dickinson",
+     "title": "Hope is the thing with feathers",
+     "quote": {
+      "original": "“Hope” is the thing with feathers – / That perches in the soul – / And sings the tune without the words – / And never stops – at all –",
+      "english": "",
+      "translator": ""
+     },
+     "note": "soul / all: a slant rhyme."
+    },
+    "term": "slant-rhyme"
+   },
+   {
+    "title": "The refrain",
+    "text": "A refrain returns at the end of each stanza, gathering meaning. François Villon, poet and thief of 15th-century Paris, ended each stanza of his 'Ballade of the Ladies of Times Past' with a question about the vanished snows. Dante Gabriel Rossetti's 'yester-year' gave English a new word.",
+    "place": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "villon",
+     "title": "Ballade of the Ladies of Times Past",
+     "quote": {
+      "original": "Mais où sont les neiges d'antan?",
+      "english": "But where are the snows of yester-year?",
+      "translator": "Dante Gabriel Rossetti"
+     },
+     "note": "The refrain of the ballade."
+    },
+    "term": "refrain"
+   },
+   {
+    "title": "Sense carried over",
+    "text": "Enjambment carries a sentence over the line end; a caesura breaks a line inside. Milton, blind, finished Paradise Lost in a cottage at Chalfont St Giles in 1665, and its opening sentence runs sixteen lines, its main verb, 'Sing', held back until the sixth. Blank verse becomes a river of sense across the lines.",
+    "place": "Chalfont St Giles",
+    "at": [
+     -0.567,
+     51.633
+    ],
+    "zoom": 14,
+    "example": {
+     "author": "milton",
+     "title": "Paradise Lost",
+     "quote": {
+      "original": "Of Man's first disobedience, and the fruit / Of that forbidden tree, whose mortal taste / Brought death into the World, and all our woe,",
+      "english": "",
+      "translator": ""
+     },
+     "note": "Each line runs on into the next."
+    },
+    "term": "enjambment"
+   },
+   {
+    "title": "Mists and mellow fruitfulness",
+    "text": "After a walk through stubble fields near Winchester in September 1819, Keats wrote 'To Autumn'. Its sounds are heavy and slow: the m and s sounds of the first line, the long vowels, the clusters of consonants that must be chewed. Consonance and assonance make the reader feel ripeness.",
+    "place": "Winchester",
+    "at": [
+     -1.308,
+     51.0632
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "keats",
+     "title": "To Autumn",
+     "quote": {
+      "original": "Season of mists and mellow fruitfulness, / Close bosom-friend of the maturing sun;",
+      "english": "",
+      "translator": ""
+     },
+     "note": "Repeated m, s and l sounds."
+    },
+    "term": "consonance"
+   },
+   {
+    "title": "The music of tones",
+    "text": "Chinese has tones, and classical Chinese poetry patterns them: level tones against oblique ones, line against line. Wang Wei, painter, musician and poet, wrote his Wangchuan poems at his country estate near Lantian, south of Chang'an. In 'Deer Enclosure' sound and silence echo each other.",
+    "place": "Lantian, Shaanxi",
+    "at": [
+     109.3226,
+     34.1512
+    ],
+    "zoom": 10,
+    "example": {
+     "author": "wang-wei",
+     "title": "Deer Enclosure",
+     "quote": {
+      "original": "空山不見人，但聞人語響。",
+      "english": "Empty mountain: no one to be seen. Only the echo of voices is heard.",
+      "translator": "pack"
+     },
+     "note": "Tonal patterning in a quatrain."
+    },
+    "term": "ping-ze"
+   }
+  ],
+  "quiz": [
+   {
+    "quiz": "lesson-craft-sound",
+    "level": 1,
+    "type": "choice",
+    "q": "What binds the line of Old English poetry?",
+    "answer": "Alliteration",
+    "wrong": [
+     "End rhyme",
+     "Syllable count",
+     "Tone"
+    ],
+    "term": "alliteration"
+   },
+   {
+    "quiz": "lesson-craft-sound",
+    "level": 1,
+    "type": "truefalse",
+    "q": "Beowulf is written in rhyming couplets.",
+    "answer": false,
+    "note": "It uses alliterative, accentual verse.",
+    "term": "accentual-verse"
+   },
+   {
+    "quiz": "lesson-craft-sound",
+    "level": 2,
+    "type": "choice",
+    "q": "In a classical Arabic qasida, every line ends…",
+    "answer": "On the same rhyme",
+    "wrong": [
+     "Without rhyme",
+     "In couplets aabb",
+     "With a refrain word"
+    ],
+    "term": "monorhyme"
+   },
+   {
+    "quiz": "lesson-craft-sound",
+    "level": 2,
+    "type": "choice",
+    "q": "Spanish ballads (romances) rhyme by…",
+    "answer": "Assonance in the even lines",
+    "wrong": [
+     "Full rhyme in couplets",
+     "Alliteration",
+     "Eye rhyme"
+    ],
+    "term": "assonance"
+   },
+   {
+    "quiz": "lesson-craft-sound",
+    "level": 1,
+    "type": "choice",
+    "q": "Words that imitate sounds, as in Poe's 'The Bells', are…",
+    "answer": "Onomatopoeia",
+    "wrong": [
+     "Kennings",
+     "Litotes",
+     "Synecdoche"
+    ],
+    "term": "onomatopoeia"
+   },
+   {
+    "quiz": "lesson-craft-sound",
+    "level": 1,
+    "type": "choice",
+    "q": "Dickinson's soul / all is a…",
+    "answer": "Slant rhyme",
+    "wrong": [
+     "Eye rhyme",
+     "Feminine rhyme",
+     "Monorhyme"
+    ],
+    "term": "slant-rhyme"
+   },
+   {
+    "quiz": "lesson-craft-sound",
+    "level": 1,
+    "type": "choice",
+    "q": "Villon's “Mais où sont les neiges d'antan?” closes each stanza as a…",
+    "answer": "Refrain",
+    "wrong": [
+     "Volta",
+     "Caesura",
+     "Kenning"
+    ],
+    "term": "refrain"
+   },
+   {
+    "quiz": "lesson-craft-sound",
+    "level": 2,
+    "type": "choice",
+    "q": "Who gave English the word 'yester-year', translating Villon?",
+    "answer": "Dante Gabriel Rossetti",
+    "wrong": [
+     "Swinburne",
+     "Tennyson",
+     "Keats"
+    ],
+    "term": "refrain"
+   },
+   {
+    "quiz": "lesson-craft-sound",
+    "level": 1,
+    "type": "choice",
+    "q": "A sentence running on past the end of a line is…",
+    "answer": "Enjambment",
+    "wrong": [
+     "Caesura",
+     "End-stopping",
+     "Refrain"
+    ],
+    "term": "enjambment"
+   },
+   {
+    "quiz": "lesson-craft-sound",
+    "level": 2,
+    "type": "choice",
+    "q": "Where did Milton finish Paradise Lost, escaping the plague of 1665?",
+    "answer": "Chalfont St Giles",
+    "wrong": [
+     "Cambridge",
+     "Horton",
+     "Westminster"
+    ],
+    "term": "enjambment"
+   },
+   {
+    "quiz": "lesson-craft-sound",
+    "level": 2,
+    "type": "choice",
+    "q": "Keats wrote 'To Autumn' after a walk near…",
+    "answer": "Winchester",
+    "wrong": [
+     "Hampstead",
+     "Rome",
+     "Grasmere"
+    ],
+    "term": "consonance"
+   },
+   {
+    "quiz": "lesson-craft-sound",
+    "level": 3,
+    "type": "choice",
+    "q": "Classical Chinese verse patterns…",
+    "answer": "Level and oblique tones",
+    "wrong": [
+     "Stresses",
+     "Long and short syllables",
+     "Alliteration"
+    ],
+    "term": "ping-ze"
+   }
+  ]
+ },
+ {
+  "id": "lesson-craft-meter",
+  "name": "Meter and scansion",
+  "icon": "📏",
+  "group": "craft",
+  "level": 3,
+  "desc": "Counting the music: from Homer's hexameter and Valmiki's shloka to Shakespeare's pentameter and Whitman's free verse.",
+  "pages": [
+   {
+    "title": "The hexameter of Homer",
+    "text": "Greek epic meter is quantitative: it measures long and short syllables, not stress. Each line of the hexameter has six feet, dactyls (long-short-short) or spondees (long-long), with a dactyl in the fifth and a long-long or long-short ending. Chios, one of the cities that claimed Homer, had a guild of rhapsodes called the Homeridae.",
+    "place": "Chios",
+    "at": [
+     26.136,
+     38.368
+    ],
+    "zoom": 10,
+    "example": {
+     "author": "homer",
+     "title": "The Odyssey",
+     "quote": {
+      "original": "ἄνδρα μοι ἔννεπε, μοῦσα, πολύτροπον, ὃς μάλα πολλὰ",
+      "english": "Tell me, Muse, of the man of many turns, who wandered very far",
+      "translator": "pack"
+     },
+     "note": "Scansion: ÁN-dra moi | ÉN-ne-pe | MOU-sa po | LÝ-tro-pon | HOS ma-la | POL-la."
+    },
+    "term": "dactylic-hexameter"
+   },
+   {
+    "title": "Arms and the man",
+    "text": "Virgil, born near Mantua, carried the hexameter into Latin epic in the Aeneid. Latin syllables are long by nature or by position (before two consonants). Read for length, the first line falls into two dactyls, two spondees, a dactyl and a final two-syllable foot.",
+    "place": "Mantua",
+    "at": [
+     10.7914,
+     45.1564
+    ],
+    "zoom": 11,
+    "example": {
+     "author": "virgil",
+     "title": "The Aeneid",
+     "quote": {
+      "original": "Arma virumque cano, Troiae qui primus ab oris",
+      "english": "I sing of arms and the man who first from the shores of Troy",
+      "translator": "pack"
+     },
+     "note": "AR-ma vi | RUM-que ca | NO TROI | AE qui | PRI-mus ab | O-ris."
+    },
+    "term": "quantitative-verse"
+   },
+   {
+    "title": "Sappho's stanza",
+    "text": "On Lesbos around 600 BC, Sappho sang in a stanza that bears her name: three long lines and a short closing line of five syllables, the adonic. Catullus and Horace imitated it in Latin, and poets have tried it in English and German ever since. Her hymn to Aphrodite is the only poem of hers to survive complete, or nearly so.",
+    "place": "Mytilene, Lesbos",
+    "at": [
+     26.5547,
+     39.1046
+    ],
+    "zoom": 11,
+    "example": {
+     "author": "sappho",
+     "title": "Hymn to Aphrodite (Fragment 1)",
+     "quote": {
+      "original": "ποικιλόθρον' ἀθανάτ' Ἀφρόδιτα",
+      "english": "Immortal Aphrodite of the ornate throne",
+      "translator": "pack"
+     },
+     "note": "The first line of a Sapphic stanza."
+    },
+    "term": "sapphic-stanza"
+   },
+   {
+    "title": "The first shloka",
+    "text": "Indian tradition says meter was born from grief. Valmiki, seeing a hunter kill one of a pair of cranes, cursed him in words that fell into a new form: two lines of sixteen syllables, the shloka. The god Brahma then told him to use it to tell the story of Rama, prince of Ayodhya.",
+    "place": "Ayodhya",
+    "at": [
+     82.1998,
+     26.7922
+    ],
+    "zoom": 11,
+    "example": {
+     "author": "valmiki",
+     "title": "The Ramayana",
+     "quote": {
+      "original": "mā niṣāda pratiṣṭhāṃ tvam agamaḥ śāśvatīḥ samāḥ / yat krauñcamithunād ekam avadhīḥ kāmamohitam",
+      "english": "Hunter, may you find no rest for endless years, since you killed one of the pair of cranes, lost in love.",
+      "translator": "pack"
+     },
+     "note": "Four quarters of eight syllables each."
+    },
+    "term": "shloka"
+   },
+   {
+    "title": "Four beats on the Malvern Hills",
+    "text": "English kept the old accentual line into the 14th century. William Langland's Piers Plowman opens with a dreamer falling asleep on the Malvern Hills; each line has four main stresses, three of them usually alliterating. Its rhythm still sounds under modern English verse.",
+    "place": "Malvern Hills",
+    "at": [
+     -2.3417,
+     52.1042
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "langland",
+     "title": "Piers Plowman",
+     "quote": {
+      "original": "In a somer seson, whan softe was the sonne,",
+      "english": "",
+      "translator": ""
+     },
+     "note": "Alliterating s on the stresses: SOM-er, SES-on, SOFT-e, SON-ne."
+    },
+    "term": "accentual-verse"
+   },
+   {
+    "title": "Iambic pentameter at the Globe",
+    "text": "Chaucer made the five-beat iambic line English; Marlowe and Shakespeare made it the voice of the stage. A regular line has ten syllables in five iambs, but Shakespeare constantly varies it. Hamlet's most famous line has an extra unstressed eleventh syllable, a feminine ending, and a strong pause after 'be'.",
+    "place": "London (Shakespeare's Globe)",
+    "at": [
+     -0.0971,
+     51.5081
+    ],
+    "zoom": 15,
+    "example": {
+     "author": "shakespeare",
+     "title": "Hamlet",
+     "quote": {
+      "original": "To be, or not to be, that is the question",
+      "english": "",
+      "translator": ""
+     },
+     "note": "to BE | or NOT | to BE | that IS | the QUES | tion."
+    },
+    "term": "iambic-pentameter"
+   },
+   {
+    "title": "The alexandrine of Racine",
+    "text": "The French alexandrine has twelve syllables with a pause after the sixth. Racine's Phèdre was first performed in 1677 at the Hôtel de Bourgogne in Paris, and its most famous line divides cleanly in two. French counts syllables and a mute e before a vowel is elided.",
+    "place": "Paris (Hôtel de Bourgogne)",
+    "at": [
+     2.348,
+     48.8645
+    ],
+    "zoom": 15,
+    "example": {
+     "author": "racine",
+     "title": "Phèdre",
+     "quote": {
+      "original": "C'est Vénus tout entière à sa proie attachée.",
+      "english": "It is Venus herself, wholly fastened on her prey.",
+      "translator": "pack"
+     },
+     "note": "C'est-Vé-nus-tout-en-tiè(re) | à-sa-proie-at-ta-chée: 6 + 6."
+    },
+    "term": "alexandrine"
+   },
+   {
+    "title": "Eleven syllables",
+    "text": "The Italian hendecasyllable has eleven syllables, with its last stress on the tenth. Dante used it for every line of the Divine Comedy, and Petrarch for his sonnets; from Italy it passed into Spanish, Portuguese and English verse. Count the first line of the Inferno.",
+    "place": "Florence",
+    "at": [
+     11.2558,
+     43.7696
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "dante",
+     "title": "Inferno",
+     "quote": {
+      "original": "Nel mezzo del cammin di nostra vita",
+      "english": "Midway upon the journey of our life",
+      "translator": "Henry Wadsworth Longfellow"
+     },
+     "note": "Nel-mez-zo-del-cam-min-di-no-stra-vi-ta: 11."
+    },
+    "term": "hendecasyllable"
+   },
+   {
+    "title": "My uncle, a man of principles",
+    "text": "Russian verse is syllabo-tonic like English, and its favourite line is iambic tetrameter. Pushkin's Eugene Onegin is built in fourteen-line stanzas of it, with feminine and masculine rhymes alternating. The opening line has four stresses and an extra syllable at the end.",
+    "place": "St Petersburg",
+    "at": [
+     30.3351,
+     59.9343
+    ],
+    "zoom": 11,
+    "example": {
+     "author": "pushkin",
+     "title": "Eugene Onegin",
+     "quote": {
+      "original": "Мой дядя самых честных правил",
+      "english": "My uncle, a man of the most honest principles",
+      "translator": "pack"
+     },
+     "note": "moi DYA-dya SA-mykh CHEST-nykh PRA-vil."
+    },
+    "term": "onegin-stanza"
+   },
+   {
+    "title": "Free verse in Brooklyn",
+    "text": "Walt Whitman, a printer and journalist in Brooklyn, published Leaves of Grass himself in 1855. He dropped meter and rhyme for long, chanting lines measured by breath and parallel structure, modelled partly on the King James Bible. Free verse became the main form of modern poetry.",
+    "place": "Brooklyn",
+    "at": [
+     -73.9442,
+     40.6782
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "whitman",
+     "title": "Song of Myself",
+     "quote": {
+      "original": "I celebrate myself, and sing myself,",
+      "english": "",
+      "translator": ""
+     },
+     "note": "A line measured by breath and parallelism, not by feet."
+    },
+    "term": "free-verse"
+   }
+  ],
+  "quiz": [
+   {
+    "quiz": "lesson-craft-meter",
+    "level": 2,
+    "type": "choice",
+    "q": "Greek and Latin meter measures…",
+    "answer": "Long and short syllables",
+    "wrong": [
+     "Stresses",
+     "Tones",
+     "Rhymes"
+    ],
+    "term": "quantitative-verse"
+   },
+   {
+    "quiz": "lesson-craft-meter",
+    "level": 2,
+    "type": "choice",
+    "q": "How many feet are in a dactylic hexameter?",
+    "answer": "Six",
+    "wrong": [
+     "Five",
+     "Four",
+     "Seven"
+    ],
+    "term": "dactylic-hexameter"
+   },
+   {
+    "quiz": "lesson-craft-meter",
+    "level": 2,
+    "type": "choice",
+    "q": "The short last line of the Sapphic stanza is called the…",
+    "answer": "Adonic",
+    "wrong": [
+     "Volta",
+     "Envoi",
+     "Hemistich"
+    ],
+    "term": "sapphic-stanza"
+   },
+   {
+    "quiz": "lesson-craft-meter",
+    "level": 2,
+    "type": "choice",
+    "q": "According to legend, the shloka was born from Valmiki's…",
+    "answer": "Grief at the killing of a crane",
+    "wrong": [
+     "Joy at Rama's coronation",
+     "Dream of Brahma",
+     "Lament for his son"
+    ],
+    "term": "shloka"
+   },
+   {
+    "quiz": "lesson-craft-meter",
+    "level": 2,
+    "type": "choice",
+    "q": "Piers Plowman is written in…",
+    "answer": "Alliterative accentual verse",
+    "wrong": [
+     "Iambic pentameter",
+     "Rhyme royal",
+     "Alexandrines"
+    ],
+    "term": "accentual-verse"
+   },
+   {
+    "quiz": "lesson-craft-meter",
+    "level": 1,
+    "type": "choice",
+    "q": "A regular iambic pentameter line has…",
+    "answer": "Ten syllables in five iambs",
+    "wrong": [
+     "Twelve syllables in six iambs",
+     "Eight syllables in four trochees",
+     "Eleven syllables with a caesura after the sixth"
+    ],
+    "term": "iambic-pentameter"
+   },
+   {
+    "quiz": "lesson-craft-meter",
+    "level": 2,
+    "type": "choice",
+    "q": "Hamlet's “To be, or not to be, that is the question” has eleven syllables because of a…",
+    "answer": "Feminine ending",
+    "wrong": [
+     "Catalexis",
+     "Spondee",
+     "Elision"
+    ],
+    "term": "feminine-ending"
+   },
+   {
+    "quiz": "lesson-craft-meter",
+    "level": 1,
+    "type": "choice",
+    "q": "The French alexandrine has…",
+    "answer": "Twelve syllables",
+    "wrong": [
+     "Ten syllables",
+     "Eleven syllables",
+     "Fourteen syllables"
+    ],
+    "term": "alexandrine"
+   },
+   {
+    "quiz": "lesson-craft-meter",
+    "level": 1,
+    "type": "choice",
+    "q": "How many syllables does “Nel mezzo del cammin di nostra vita” have?",
+    "answer": "11",
+    "wrong": [
+     "10",
+     "12",
+     "9"
+    ],
+    "term": "hendecasyllable"
+   },
+   {
+    "quiz": "lesson-craft-meter",
+    "level": 2,
+    "type": "choice",
+    "q": "Eugene Onegin is written in…",
+    "answer": "Iambic tetrameter",
+    "wrong": [
+     "Iambic pentameter",
+     "Dactylic hexameter",
+     "Free verse"
+    ],
+    "term": "onegin-stanza"
+   },
+   {
+    "quiz": "lesson-craft-meter",
+    "level": 1,
+    "type": "choice",
+    "q": "Whose Leaves of Grass (1855) made free verse famous?",
+    "answer": "Walt Whitman",
+    "wrong": [
+     "Emily Dickinson",
+     "Edgar Allan Poe",
+     "Henry Wadsworth Longfellow"
+    ],
+    "term": "free-verse"
+   },
+   {
+    "quiz": "lesson-craft-meter",
+    "level": 2,
+    "type": "order",
+    "q": "Order these meters' masterpieces by date, earliest first.",
+    "things": [
+     {
+      "text": "Virgil's Aeneid",
+      "value": -19
+     },
+     {
+      "text": "Dante's Inferno",
+      "value": 1314
+     },
+     {
+      "text": "Racine's Phèdre",
+      "value": 1677
+     },
+     {
+      "text": "Whitman's Leaves of Grass",
+      "value": 1855
+     }
+    ],
+    "note": "Ancient and medieval dates are approximate.",
+    "term": "meter"
+   }
+  ]
+ },
+ {
+  "id": "lesson-craft-verse-forms",
+  "name": "Verse forms of the world",
+  "icon": "📜",
+  "group": "craft",
+  "level": 2,
+  "desc": "Sonnet, terza rima, ghazal, rubai, haiku, tanka, regulated verse, villanelle and ottava rima, at the places they were born.",
+  "pages": [
+   {
+    "title": "A little song in Sicily",
+    "text": "The sonnet ('little song') was invented around 1230 at the court of Emperor Frederick II in Sicily, probably by the notary Giacomo da Lentini. Fourteen lines of eleven syllables, an octave and a sestet: a form built for argument and turn. It would conquer Europe.",
+    "place": "Palermo",
+    "at": [
+     13.3615,
+     38.1157
+    ],
+    "zoom": 11,
+    "example": {
+     "author": "giacomo-da-lentini",
+     "title": "Io m'aggio posto in core a Dio servire",
+     "authorName": "Giacomo da Lentini",
+     "note": "One of the earliest sonnets."
+    },
+    "term": "sonnet"
+   },
+   {
+    "title": "Laura and the breeze",
+    "text": "Petrarch perfected the sonnet for Laura, whom he first saw in Avignon in 1327, writing many of his poems in his retreat at Fontaine-de-Vaucluse. His octave rhymes abbaabba, his sestet turns. He loved puns on her name: l'aura, the breeze; lauro, the laurel; l'auro, gold.",
+    "place": "Fontaine-de-Vaucluse",
+    "at": [
+     5.1281,
+     43.9219
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "petrarch",
+     "title": "Canzoniere",
+     "quote": {
+      "original": "Erano i capei d'oro a l'aura sparsi",
+      "english": "Her golden hair was loosened to the breeze",
+      "translator": "pack"
+     },
+     "note": "Sonnet 90: l'aura hides Laura."
+    },
+    "term": "petrarchan-sonnet"
+   },
+   {
+    "title": "So long lives this",
+    "text": "In England the sonnet became three quatrains and a couplet, the form Shakespeare used for his 154 sonnets, printed in 1609. The final couplet often sums up or twists the argument. Sonnet 18 ends by promising that the poem itself will keep its subject alive.",
+    "place": "Stratford-upon-Avon",
+    "at": [
+     -1.7079,
+     52.1917
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "shakespeare",
+     "title": "Sonnets",
+     "quote": {
+      "original": "So long as men can breathe or eyes can see, / So long lives this, and this gives life to thee.",
+      "english": "",
+      "translator": ""
+     },
+     "note": "The couplet of Sonnet 18."
+    },
+    "term": "shakespearean-sonnet"
+   },
+   {
+    "title": "Terza rima",
+    "text": "Dante invented terza rima for the Divine Comedy: tercets rhyming aba bcb cdc, each new rhyme born in the middle of the last tercet, so the poem moves forward like a chain. Exiled from Florence, he finished the Paradiso in Ravenna, where he died in 1321 and is buried.",
+    "place": "Ravenna",
+    "at": [
+     12.1964,
+     44.4184
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "dante",
+     "title": "Inferno",
+     "quote": {
+      "original": "Nel mezzo del cammin di nostra vita / mi ritrovai per una selva oscura, / ché la diritta via era smarrita.",
+      "english": "Midway upon the journey of our life / I found myself within a forest dark, / For the straightforward pathway had been lost.",
+      "translator": "Henry Wadsworth Longfellow"
+     },
+     "note": "vita / oscura / smarrita: a b a."
+    },
+    "term": "terza-rima"
+   },
+   {
+    "title": "The ghazal of Shiraz",
+    "text": "The ghazal is a chain of couplets bound by one rhyme and a repeated refrain word (radif); the opening couplet rhymes in both lines and the last names the poet. Hafez of Shiraz brought it to perfection in the 14th century. Iranians still open his Divan at random to tell their fortunes, and visit his tomb in a garden of Shiraz.",
+    "place": "Shiraz (Tomb of Hafez)",
+    "at": [
+     52.5583,
+     29.6253
+    ],
+    "zoom": 14,
+    "example": {
+     "author": "hafez",
+     "title": "Divan, ghazal 1",
+     "quote": {
+      "original": "الا یا ایها الساقی ادر کأسا و ناولها / که عشق آسان نمود اول ولی افتاد مشکل‌ها",
+      "english": "O saqi, pass the cup around and offer it: for love seemed easy at first, but then came difficulties.",
+      "translator": "pack"
+     },
+     "note": "The matla: both halves rhyme."
+    },
+    "term": "ghazal"
+   },
+   {
+    "title": "The Moving Finger",
+    "text": "The rubai is a Persian quatrain rhyming aaba, complete in itself: four lines for a whole philosophy. Omar Khayyam, mathematician and astronomer of Nishapur, is famous for the quatrains attributed to him. Edward FitzGerald's free English version of 1859 made them a Victorian sensation.",
+    "place": "Nishapur",
+    "at": [
+     58.7958,
+     36.2133
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "omar-khayyam",
+     "title": "Rubaiyat",
+     "quote": {
+      "original": "",
+      "english": "The Moving Finger writes; and, having writ, / Moves on: nor all thy Piety nor Wit / Shall lure it back to cancel half a Line, / Nor all thy Tears wash out a Word of it.",
+      "translator": "Edward FitzGerald"
+     },
+     "note": "FitzGerald keeps the aaba rhyme."
+    },
+    "term": "rubai"
+   },
+   {
+    "title": "The frog at Fukagawa",
+    "text": "The haiku has three phrases of 5, 7 and 5 sound units, a season word and a cutting word that divides it. Bashō wrote his most famous verse in 1686 at his hut in Fukagawa, Edo, where a banana plant (bashō) gave him his name. A sound, then silence.",
+    "place": "Tokyo (Fukagawa)",
+    "at": [
+     139.796,
+     35.682
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "basho",
+     "title": "Old Pond",
+     "quote": {
+      "original": "古池や蛙飛びこむ水の音",
+      "english": "The old pond: a frog jumps in, the sound of water.",
+      "translator": "pack"
+     },
+     "note": "furu ike ya / kawazu tobikomu / mizu no oto: 'ya' is the cut."
+    },
+    "term": "haiku"
+   },
+   {
+    "title": "Thirty-one syllables",
+    "text": "The tanka (waka) of 5-7-5-7-7 sound units was the poetry of the Heian court in Kyoto, exchanged by lovers and collected in imperial anthologies. Ono no Komachi's poem on fading blossoms uses pivot words that make it mean two things at once. The haiku grew from its first three lines.",
+    "place": "Kyoto",
+    "at": [
+     135.7681,
+     35.0116
+    ],
+    "zoom": 11,
+    "example": {
+     "author": "komachi",
+     "title": "Hyakunin Isshu, poem 9",
+     "authorName": "Ono no Komachi",
+     "quote": {
+      "original": "花の色は移りにけりないたづらにわが身世にふるながめせしまに",
+      "english": "The colour of the flowers has faded, in vain, while I passed through the world gazing at the long rains.",
+      "translator": "pack"
+     },
+     "note": "furu and nagame are pivot words."
+    },
+    "term": "tanka"
+   },
+   {
+    "title": "Spring view, 757",
+    "text": "Tang regulated verse (lüshi) has eight lines of five or seven characters, strict tonal patterns and parallel middle couplets. Du Fu wrote 'Spring View' in rebel-held Chang'an during the An Lushan rebellion. Its first couplet sets ruin against unchanging nature.",
+    "place": "Xi'an (Chang'an)",
+    "at": [
+     108.9398,
+     34.3416
+    ],
+    "zoom": 10,
+    "example": {
+     "author": "du-fu",
+     "title": "Spring View",
+     "quote": {
+      "original": "國破山河在，城春草木深。",
+      "english": "The state is broken; mountains and rivers remain. Spring in the city: grass and trees grow deep.",
+      "translator": "pack"
+     },
+     "note": "Parallel lines: state / city, broken / spring."
+    },
+    "term": "regulated-verse"
+   },
+   {
+    "title": "I have lost my turtledove",
+    "text": "The villanelle was born from Italian country songs (villanelle), but its fixed form of nineteen lines with two refrains comes from one poem by Jean Passerat of Troyes, published in 1606. Nineteenth-century French and English poets turned it into a rule, and the 20th century made it a vehicle of obsession and grief.",
+    "place": "Troyes",
+    "at": [
+     4.0744,
+     48.2973
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "passerat",
+     "title": "Villanelle (J'ay perdu ma Tourterelle)",
+     "authorName": "Jean Passerat",
+     "quote": {
+      "original": "J'ay perdu ma Tourterelle",
+      "english": "I have lost my turtledove",
+      "translator": "pack"
+     },
+     "note": "The refrain that founded the form."
+    },
+    "term": "villanelle"
+   },
+   {
+    "title": "Ottava rima at Ferrara",
+    "text": "Ottava rima, eight lines rhyming abababcc, was the stanza of Italian chivalric epic. Ludovico Ariosto wrote Orlando Furioso at the court of the Este in Ferrara, opening with a list of everything he will sing. Byron later used the stanza for the comic Don Juan, using the final couplet for the punchline.",
+    "place": "Ferrara",
+    "at": [
+     11.6198,
+     44.8381
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "ariosto",
+     "title": "Orlando Furioso",
+     "quote": {
+      "original": "Le donne, i cavallier, l'arme, gli amori, / le cortesie, l'audaci imprese io canto,",
+      "english": "Of ladies, knights, of arms, of loves I sing, of courtesies and daring deeds",
+      "translator": "pack"
+     },
+     "note": "The first two lines of the first stanza."
+    },
+    "term": "ottava-rima"
+   }
+  ],
+  "quiz": [
+   {
+    "quiz": "lesson-craft-verse-forms",
+    "level": 1,
+    "type": "choice",
+    "q": "Where was the sonnet invented?",
+    "answer": "At Frederick II's court in Sicily",
+    "wrong": [
+     "In Florence under the Medici",
+     "At the court of Elizabeth I",
+     "In Provence among the troubadours"
+    ],
+    "term": "sonnet"
+   },
+   {
+    "quiz": "lesson-craft-verse-forms",
+    "level": 2,
+    "type": "choice",
+    "q": "Petrarch's octave rhymes…",
+    "answer": "abbaabba",
+    "wrong": [
+     "abababcc",
+     "ababcdcd",
+     "aabbccdd"
+    ],
+    "term": "petrarchan-sonnet"
+   },
+   {
+    "quiz": "lesson-craft-verse-forms",
+    "level": 2,
+    "type": "choice",
+    "q": "Petrarch's beloved Laura is hidden in the word 'l'aura', meaning…",
+    "answer": "The breeze",
+    "wrong": [
+     "The dawn",
+     "The rose",
+     "The star"
+    ],
+    "term": "pun"
+   },
+   {
+    "quiz": "lesson-craft-verse-forms",
+    "level": 1,
+    "type": "choice",
+    "q": "A Shakespearean sonnet ends with a…",
+    "answer": "Couplet",
+    "wrong": [
+     "Tercet",
+     "Refrain",
+     "Envoi"
+    ],
+    "term": "shakespearean-sonnet"
+   },
+   {
+    "quiz": "lesson-craft-verse-forms",
+    "level": 1,
+    "type": "choice",
+    "q": "Terza rima rhymes…",
+    "answer": "aba bcb cdc",
+    "wrong": [
+     "aabb ccdd",
+     "abab cdcd",
+     "aaba bbcb"
+    ],
+    "term": "terza-rima"
+   },
+   {
+    "quiz": "lesson-craft-verse-forms",
+    "level": 2,
+    "type": "choice",
+    "q": "In which city did Dante die and lie buried?",
+    "answer": "Ravenna",
+    "wrong": [
+     "Florence",
+     "Verona",
+     "Rome"
+    ],
+    "term": "terza-rima"
+   },
+   {
+    "quiz": "lesson-craft-verse-forms",
+    "level": 1,
+    "type": "choice",
+    "q": "The repeated refrain word of a ghazal is the…",
+    "answer": "Radif",
+    "wrong": [
+     "Volta",
+     "Kigo",
+     "Envoi"
+    ],
+    "term": "radif"
+   },
+   {
+    "quiz": "lesson-craft-verse-forms",
+    "level": 1,
+    "type": "choice",
+    "q": "A rubai has how many lines?",
+    "answer": "Four",
+    "wrong": [
+     "Two",
+     "Five",
+     "Fourteen"
+    ],
+    "term": "rubai"
+   },
+   {
+    "quiz": "lesson-craft-verse-forms",
+    "level": 1,
+    "type": "choice",
+    "q": "Bashō's frog poem was written at his hut in…",
+    "answer": "Fukagawa, Edo",
+    "wrong": [
+     "Hiraizumi",
+     "Kyoto",
+     "Matsushima"
+    ],
+    "term": "haiku"
+   },
+   {
+    "quiz": "lesson-craft-verse-forms",
+    "level": 2,
+    "type": "choice",
+    "q": "The tanka has how many sound units?",
+    "answer": "31",
+    "wrong": [
+     "17",
+     "14",
+     "19"
+    ],
+    "term": "tanka"
+   },
+   {
+    "quiz": "lesson-craft-verse-forms",
+    "level": 2,
+    "type": "choice",
+    "q": "Du Fu's 'Spring View' (757) is a…",
+    "answer": "Regulated verse (lüshi)",
+    "wrong": [
+     "Ci lyric",
+     "Sijo",
+     "Ghazal"
+    ],
+    "term": "regulated-verse"
+   },
+   {
+    "quiz": "lesson-craft-verse-forms",
+    "level": 3,
+    "type": "choice",
+    "q": "The fixed villanelle form goes back to a poem of 1606 by…",
+    "answer": "Jean Passerat",
+    "wrong": [
+     "Pierre de Ronsard",
+     "François Villon",
+     "Clément Marot"
+    ],
+    "term": "villanelle"
+   },
+   {
+    "quiz": "lesson-craft-verse-forms",
+    "level": 2,
+    "type": "choice",
+    "q": "Orlando Furioso and Byron's Don Juan share which stanza?",
+    "answer": "Ottava rima",
+    "wrong": [
+     "Terza rima",
+     "Rhyme royal",
+     "Spenserian stanza"
+    ],
+    "term": "ottava-rima"
+   },
+   {
+    "quiz": "lesson-craft-verse-forms",
+    "level": 2,
+    "type": "order",
+    "q": "Order by date, earliest first.",
+    "things": [
+     {
+      "text": "The first sonnets in Sicily",
+      "value": 1230
+     },
+     {
+      "text": "Dante dies in Ravenna",
+      "value": 1321
+     },
+     {
+      "text": "Shakespeare's Sonnets printed",
+      "value": 1609
+     },
+     {
+      "text": "FitzGerald's Rubaiyat",
+      "value": 1859
+     }
+    ],
+    "term": "sonnet"
+   }
+  ]
+ },
+ {
+  "id": "lesson-craft-drama",
+  "name": "Tragedy and comedy",
+  "icon": "🎭",
+  "group": "craft",
+  "level": 2,
+  "desc": "From Athens to the Globe to the Absurd: how theatre made us weep, laugh and think.",
+  "pages": [
+   {
+    "title": "Learning through suffering",
+    "text": "Tragedy was born at the festival of Dionysus in Athens, performed before thousands on the slope below the Acropolis. In 458 BC Aeschylus won with the Oresteia, the only surviving trilogy, which ends with the founding of a court of justice. Its chorus sings that Zeus has set the law that wisdom comes through suffering.",
+    "place": "Athens (Theatre of Dionysus)",
+    "at": [
+     23.7275,
+     37.9703
+    ],
+    "zoom": 15,
+    "example": {
+     "author": "aeschylus",
+     "title": "Agamemnon",
+     "quote": {
+      "original": "πάθει μάθος",
+      "english": "learning through suffering",
+      "translator": "pack"
+     },
+     "note": "Agamemnon 177."
+    },
+    "term": "tragedy"
+   },
+   {
+    "title": "The chorus",
+    "text": "The Greek chorus of twelve or fifteen singers danced and commented on the action in the circular orchestra. The great theatre of Epidaurus, built in the 4th century BC and famous for its acoustics, still holds such performances. In Sophocles the chorus speaks for the city: fearful, pious, often a step behind the hero.",
+    "place": "Epidaurus",
+    "at": [
+     23.0793,
+     37.5962
+    ],
+    "zoom": 15,
+    "example": {
+     "author": "sophocles",
+     "title": "Oedipus the King",
+     "note": "The Theban elders who form the chorus."
+    },
+    "term": "chorus"
+   },
+   {
+    "title": "Pity and fear",
+    "text": "Aristotle defined tragedy as the imitation of a serious, complete action that, through pity and fear, brings about the catharsis of such emotions. Scholars still argue whether catharsis means purging, purifying or clarifying. The definition has shaped drama theory ever since.",
+    "place": "Athens (the Lyceum)",
+    "at": [
+     23.7448,
+     37.9752
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "aristotle",
+     "title": "Poetics",
+     "quote": {
+      "original": "δι' ἐλέου καὶ φόβου περαίνουσα τὴν τῶν τοιούτων παθημάτων κάθαρσιν.",
+      "english": "through pity and fear effecting the proper purgation of these emotions.",
+      "translator": "S. H. Butcher"
+     },
+     "note": "Poetics 6."
+    },
+    "term": "catharsis"
+   },
+   {
+    "title": "Old Comedy",
+    "text": "Aristophanes' comedies mocked generals, philosophers and poets by name. In The Frogs (405 BC), Dionysus goes down to Hades to bring back a good tragedian and judges a contest between Aeschylus and Euripides, rowing to a chorus of croaking frogs. In the parabasis the chorus stepped forward to address the Athenians directly.",
+    "place": "Athens (the Agora)",
+    "at": [
+     23.7225,
+     37.9747
+    ],
+    "zoom": 14,
+    "example": {
+     "author": "aristophanes",
+     "title": "The Frogs",
+     "quote": {
+      "original": "βρεκεκεκὲξ κοὰξ κοάξ",
+      "english": "Brekekekex koax koax",
+      "translator": "pack"
+     },
+     "note": "The frogs' chorus."
+    },
+    "term": "comedy"
+   },
+   {
+    "title": "Roman comedy and its types",
+    "text": "Plautus adapted Greek New Comedy for Roman crowds, adding songs, puns and slapstick. His Braggart Soldier (Miles Gloriosus) gave a name to the boastful coward; his cunning slaves, misers and young lovers passed on to Shakespeare and Molière. Rome's first permanent stone theatre, Pompey's, opened in 55 BC, after his death.",
+    "place": "Rome (Theatre of Pompey)",
+    "at": [
+     12.4736,
+     41.8953
+    ],
+    "zoom": 15,
+    "example": {
+     "author": "plautus",
+     "title": "The Braggart Soldier",
+     "note": "Pyrgopolynices, the boastful soldier."
+    },
+    "term": "miles-gloriosus"
+   },
+   {
+    "title": "Noh: the flower of performance",
+    "text": "In 1374, the shogun Ashikaga Yoshimitsu saw the young Zeami perform with his father Kan'ami at Imagumano in Kyoto and became their patron. Zeami shaped Noh into a slow, masked drama of ghosts and memory, with a chorus, flute and drums. His treatises speak of the 'flower' an actor must make bloom.",
+    "place": "Kyoto",
+    "at": [
+     135.7681,
+     35.0116
+    ],
+    "zoom": 11,
+    "example": {
+     "author": "zeami",
+     "title": "Style and the Flower (Fūshikaden)",
+     "note": "Zeami's treatise on the art of Noh."
+    },
+    "term": "noh"
+   },
+   {
+    "title": "To be, or not to be",
+    "text": "The Globe, built on Bankside in 1599, put Shakespeare's tragedies before groundlings standing in the yard. The soliloquy let a character think aloud alone on stage, and Hamlet's are the most famous in any language. The rebuilt Globe stands near the original site.",
+    "place": "London (Shakespeare's Globe)",
+    "at": [
+     -0.0971,
+     51.5081
+    ],
+    "zoom": 15,
+    "example": {
+     "author": "shakespeare",
+     "title": "Hamlet",
+     "quote": {
+      "original": "To be, or not to be, that is the question",
+      "english": "",
+      "translator": ""
+     },
+     "note": "Act 3, scene 1."
+    },
+    "term": "soliloquy"
+   },
+   {
+    "title": "The new art of Madrid",
+    "text": "In Madrid's open-air corrales, Lope de Vega broke the classical rules: three acts instead of five, tragedy and comedy mixed, time and place left free. Calderón's Life Is a Dream (1635), on a Polish prince raised in a tower, asks whether life itself is real. The Teatro Español stands on the site of the old Corral del Príncipe.",
+    "place": "Madrid (Teatro Español)",
+    "at": [
+     -3.7008,
+     40.4147
+    ],
+    "zoom": 15,
+    "example": {
+     "author": "calderon",
+     "title": "Life Is a Dream",
+     "quote": {
+      "original": "que toda la vida es sueño, / y los sueños, sueños son.",
+      "english": "for all of life is a dream, and dreams are only dreams.",
+      "translator": "pack"
+     },
+     "note": "Segismundo's monologue."
+    },
+    "term": "three-unities"
+   },
+   {
+    "title": "Comedy of character",
+    "text": "Molière, actor and manager, turned comedy into a study of obsessions: the hypocrite, the misanthrope, the miser, the hypochondriac. Tartuffe was banned for five years after 1664 for mocking religious hypocrisy. In 1680, seven years after his death, his troupe merged into the Comédie-Française, still called 'the House of Molière'.",
+    "place": "Paris (Comédie-Française)",
+    "at": [
+     2.3363,
+     48.8635
+    ],
+    "zoom": 15,
+    "example": {
+     "author": "moliere",
+     "title": "Tartuffe",
+     "note": "The hypocrite who takes over a family."
+    },
+    "term": "comedy-of-manners"
+   },
+   {
+    "title": "Comedy or tragedy?",
+    "text": "Chekhov's plays, staged by Stanislavski at the Moscow Art Theatre, mix laughter and sorrow until the two cannot be told apart. He insisted that The Cherry Orchard (1904) was a comedy; the director saw a tragedy. Nothing much happens, and everything changes.",
+    "place": "Moscow (Moscow Art Theatre)",
+    "at": [
+     37.6127,
+     55.7605
+    ],
+    "zoom": 15,
+    "example": {
+     "author": "chekhov",
+     "title": "The Cherry Orchard",
+     "note": "Subtitled 'a comedy in four acts'."
+    },
+    "term": "tragicomedy"
+   },
+   {
+    "title": "Making it strange",
+    "text": "Bertolt Brecht wanted spectators to think, not to weep. With songs, captions, actors stepping out of character and lights in plain view, his 'alienation effect' broke the illusion. The Threepenny Opera opened at the Theater am Schiffbauerdamm in 1928, later the home of his Berliner Ensemble.",
+    "place": "Berlin (Theater am Schiffbauerdamm)",
+    "at": [
+     13.3876,
+     52.5216
+    ],
+    "zoom": 15,
+    "example": {
+     "author": "brecht",
+     "title": "The Threepenny Opera",
+     "note": "Songs that interrupt the action and address the audience."
+    },
+    "term": "verfremdungseffekt"
+   },
+   {
+    "title": "Nothing to be done",
+    "text": "In January 1953, at the tiny Théâtre de Babylone on the boulevard Raspail, Samuel Beckett's En attendant Godot had its premiere. Two tramps wait by a tree for someone who never comes. Martin Esslin later grouped Beckett, Ionesco and others as the Theatre of the Absurd.",
+    "place": "Paris (boulevard Raspail)",
+    "at": [
+     2.3268,
+     48.8525
+    ],
+    "zoom": 15,
+    "example": {
+     "author": "beckett",
+     "title": "Waiting for Godot",
+     "quote": {
+      "original": "Nothing to be done.",
+      "english": "",
+      "translator": ""
+     },
+     "note": "The first line of the English version."
+    },
+    "term": "theatre-of-the-absurd"
+   }
+  ],
+  "quiz": [
+   {
+    "quiz": "lesson-craft-drama",
+    "level": 1,
+    "type": "choice",
+    "q": "Greek tragedy was performed at the festival of…",
+    "answer": "Dionysus",
+    "wrong": [
+     "Apollo",
+     "Athena",
+     "Zeus"
+    ],
+    "term": "tragedy"
+   },
+   {
+    "quiz": "lesson-craft-drama",
+    "level": 1,
+    "type": "choice",
+    "q": "The only surviving Greek tragic trilogy is…",
+    "answer": "The Oresteia",
+    "wrong": [
+     "The Theban Plays",
+     "The Trojan Women",
+     "The Persians"
+    ],
+    "note": "Sophocles' three Theban plays were not a trilogy.",
+    "term": "tragedy"
+   },
+   {
+    "quiz": "lesson-craft-drama",
+    "level": 2,
+    "type": "choice",
+    "q": "According to Aristotle, tragedy works through…",
+    "answer": "Pity and fear",
+    "wrong": [
+     "Laughter and scorn",
+     "Love and hate",
+     "Wonder and delight"
+    ],
+    "term": "catharsis"
+   },
+   {
+    "quiz": "lesson-craft-drama",
+    "level": 1,
+    "type": "choice",
+    "q": "In The Frogs, Dionysus goes to Hades to bring back…",
+    "answer": "A good tragic poet",
+    "wrong": [
+     "His mother",
+     "Heracles",
+     "Socrates"
+    ],
+    "term": "comedy"
+   },
+   {
+    "quiz": "lesson-craft-drama",
+    "level": 2,
+    "type": "choice",
+    "q": "The part of Old Comedy in which the chorus addresses the audience is the…",
+    "answer": "Parabasis",
+    "wrong": [
+     "Prologue",
+     "Exodos",
+     "Agon"
+    ],
+    "term": "parabasis"
+   },
+   {
+    "quiz": "lesson-craft-drama",
+    "level": 2,
+    "type": "choice",
+    "q": "Plautus's Miles Gloriosus gave its name to the stock type of the…",
+    "answer": "Braggart soldier",
+    "wrong": [
+     "Clever slave",
+     "Miser",
+     "Jealous husband"
+    ],
+    "term": "miles-gloriosus"
+   },
+   {
+    "quiz": "lesson-craft-drama",
+    "level": 2,
+    "type": "choice",
+    "q": "Who became the patron of Zeami after seeing him perform in 1374?",
+    "answer": "The shogun Ashikaga Yoshimitsu",
+    "wrong": [
+     "Emperor Go-Daigo",
+     "Oda Nobunaga",
+     "Tokugawa Ieyasu"
+    ],
+    "term": "noh"
+   },
+   {
+    "quiz": "lesson-craft-drama",
+    "level": 1,
+    "type": "choice",
+    "q": "The Globe was built on Bankside in…",
+    "answer": "1599",
+    "wrong": [
+     "1564",
+     "1616",
+     "1642"
+    ],
+    "term": "soliloquy"
+   },
+   {
+    "quiz": "lesson-craft-drama",
+    "level": 2,
+    "type": "choice",
+    "q": "Calderón's Life Is a Dream is about a prince raised in…",
+    "answer": "A tower",
+    "wrong": [
+     "A monastery",
+     "A cave by the sea",
+     "A gypsy camp"
+    ],
+    "term": "three-unities"
+   },
+   {
+    "quiz": "lesson-craft-drama",
+    "level": 2,
+    "type": "choice",
+    "q": "Which Molière comedy was banned for mocking religious hypocrisy?",
+    "answer": "Tartuffe",
+    "wrong": [
+     "The Miser",
+     "The Misanthrope",
+     "The Imaginary Invalid"
+    ],
+    "term": "comedy"
+   },
+   {
+    "quiz": "lesson-craft-drama",
+    "level": 2,
+    "type": "choice",
+    "q": "Chekhov insisted that The Cherry Orchard was a…",
+    "answer": "Comedy",
+    "wrong": [
+     "Tragedy",
+     "Melodrama",
+     "Farce in one act"
+    ],
+    "term": "tragicomedy"
+   },
+   {
+    "quiz": "lesson-craft-drama",
+    "level": 2,
+    "type": "choice",
+    "q": "Brecht's technique for breaking the theatrical illusion is the…",
+    "answer": "Alienation effect",
+    "wrong": [
+     "Fourth wall",
+     "Deus ex machina",
+     "Catharsis"
+    ],
+    "term": "verfremdungseffekt"
+   },
+   {
+    "quiz": "lesson-craft-drama",
+    "level": 1,
+    "type": "choice",
+    "q": "In Waiting for Godot, Vladimir and Estragon wait…",
+    "answer": "For someone who never comes",
+    "wrong": [
+     "For a ship to sail",
+     "For their trial",
+     "For the war to end"
+    ],
+    "term": "theatre-of-the-absurd"
+   },
+   {
+    "quiz": "lesson-craft-drama",
+    "level": 1,
+    "type": "order",
+    "q": "Order these by date, earliest first.",
+    "things": [
+     {
+      "text": "The Oresteia",
+      "value": -458
+     },
+     {
+      "text": "The Globe is built",
+      "value": 1599
+     },
+     {
+      "text": "The Threepenny Opera",
+      "value": 1928
+     },
+     {
+      "text": "Waiting for Godot",
+      "value": 1953
+     }
+    ],
+    "term": "tragedy"
+   }
+  ]
+ },
+ {
+  "id": "lesson-craft-novel",
+  "name": "The novel's techniques",
+  "icon": "📖",
+  "group": "craft",
+  "level": 2,
+  "desc": "Letters, digressions, free indirect discourse, stream of consciousness, unreliable and multiple narrators, metafiction.",
+  "pages": [
+   {
+    "title": "A novel of the court",
+    "text": "The Tale of Genji, written by a lady-in-waiting at the Heian court in Kyoto in the early 11th century, is often called the first novel. Murasaki Shikibu follows the shining prince and his descendants through some 400 characters and three generations, with a psychological depth that would not be equalled for centuries. Tradition says she began it at Ishiyama-dera, by Lake Biwa.",
+    "place": "Kyoto (Imperial Palace)",
+    "at": [
+     135.7621,
+     35.0254
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "murasaki",
+     "title": "The Tale of Genji",
+     "note": "Some 54 chapters of love, loss and impermanence."
+    },
+    "term": "novel"
+   },
+   {
+    "title": "A village of La Mancha",
+    "text": "Don Quixote (1605, 1615) is a novel about reading novels. Its narrator claims to translate the work of an Arab historian, Cide Hamete Benengeli; in Part II the characters have read Part I and denounce a forged sequel. With Cervantes the novel becomes aware of itself.",
+    "place": "Campo de Criptana (the windmills)",
+    "at": [
+     -3.124,
+     39.4044
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "cervantes",
+     "title": "Don Quixote",
+     "quote": {
+      "original": "En un lugar de la Mancha, de cuyo nombre no quiero acordarme,",
+      "english": "In a village of La Mancha, whose name I do not care to remember,",
+      "translator": "pack"
+     },
+     "note": "A narrator who refuses to tell."
+    },
+    "term": "metafiction"
+   },
+   {
+    "title": "Letters from Wetzlar",
+    "text": "The epistolary novel tells its story in letters, giving the reader direct access to a writer's feelings as they happen. Goethe drew The Sorrows of Young Werther (1774) from his own unhappy love for Charlotte Buff in Wetzlar. 'Werther fever' swept Europe: young men dressed in his blue coat and yellow waistcoat.",
+    "place": "Wetzlar",
+    "at": [
+     8.5047,
+     50.5558
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "goethe",
+     "title": "The Sorrows of Young Werther",
+     "quote": {
+      "original": "Wie froh bin ich, daß ich weg bin!",
+      "english": "How glad I am that I am gone!",
+      "translator": "pack"
+     },
+     "note": "The first letter, dated 4 May 1771."
+    },
+    "term": "epistolary-novel"
+   },
+   {
+    "title": "The art of digression",
+    "text": "Laurence Sterne, vicar of Coxwold in Yorkshire, wrote most of Tristram Shandy (1759–67) at Shandy Hall. The narrator promises his life and opinions but gets lost in digressions, black and marbled pages and squiggly diagrams of his plot. Viktor Shklovsky called it the most typical novel in world literature, because it lays bare the gap between story and telling.",
+    "place": "Coxwold (Shandy Hall)",
+    "at": [
+     -1.18,
+     54.187
+    ],
+    "zoom": 14,
+    "example": {
+     "author": "sterne",
+     "title": "Tristram Shandy",
+     "note": "A novel that shows its own machinery."
+    },
+    "term": "fabula-and-syuzhet"
+   },
+   {
+    "title": "Inside Emma Bovary",
+    "text": "Flaubert spent five years writing Madame Bovary (1857) in his study at Croisset, on the Seine below Rouen, searching for the one right word. His impersonal narrator dissolves into Emma's consciousness through free indirect discourse, so that her romantic clichés are both felt and judged. The novel was prosecuted for offending public morals and acquitted.",
+    "place": "Croisset, near Rouen",
+    "at": [
+     1.0345,
+     49.4135
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "flaubert",
+     "title": "Madame Bovary",
+     "note": "Emma's dreams told in her own idiom by the narrator."
+    },
+    "term": "free-indirect-discourse"
+   },
+   {
+    "title": "A spiteful man",
+    "text": "Dostoevsky's Notes from Underground (1864) is the monologue of a bitter, nameless former official in St Petersburg. He contradicts himself, mocks his reader and confesses his worst moments, so that we cannot trust a word yet cannot stop listening. It is a founding text of the modern unreliable narrator.",
+    "place": "St Petersburg",
+    "at": [
+     30.3351,
+     59.9343
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "dostoevsky",
+     "title": "Notes from Underground",
+     "quote": {
+      "original": "Я человек больной... Я злой человек.",
+      "english": "I am a sick man.... I am a spiteful man.",
+      "translator": "Constance Garnett"
+     },
+     "note": "The opening."
+    },
+    "term": "unreliable-narrator"
+   },
+   {
+    "title": "Yes I said yes",
+    "text": "Ulysses (1922) begins at the Martello tower at Sandycove, where Joyce had stayed in 1904, and follows Dublin through 16 June 1904. Joyce renders thought directly, in fragments, sensations and associations. The book ends with Molly Bloom's unpunctuated interior monologue.",
+    "place": "Sandycove (the Martello tower)",
+    "at": [
+     -6.1139,
+     53.2887
+    ],
+    "zoom": 15,
+    "example": {
+     "author": "joyce",
+     "title": "Ulysses",
+     "quote": {
+      "original": "and yes I said yes I will Yes.",
+      "english": "",
+      "translator": ""
+     },
+     "note": "The last words of Molly Bloom's monologue."
+    },
+    "term": "interior-monologue"
+   },
+   {
+    "title": "The flowers herself",
+    "text": "Virginia Woolf's Mrs Dalloway (1925) follows one June day in London, moving between the minds of a society hostess and a shell-shocked veteran who never meet. The chimes of Big Ben mark the hours as consciousness flows. Woolf called her method tunnelling into the characters' pasts.",
+    "place": "London (Westminster)",
+    "at": [
+     -0.1246,
+     51.5007
+    ],
+    "zoom": 14,
+    "example": {
+     "author": "woolf",
+     "title": "Mrs Dalloway",
+     "quote": {
+      "original": "Mrs. Dalloway said she would buy the flowers herself.",
+      "english": "",
+      "translator": ""
+     },
+     "note": "The first sentence slides into her mind."
+    },
+    "term": "stream-of-consciousness"
+   },
+   {
+    "title": "Fifteen voices",
+    "text": "In Oxford, Mississippi, at his house Rowan Oak, William Faulkner wrote novels of his invented Yoknapatawpha County. As I Lay Dying (1930) is told in 59 short sections by 15 narrators, as a poor family carries their mother's coffin to be buried in town. The youngest son's grief comes out in one shattering sentence.",
+    "place": "Oxford, Mississippi (Rowan Oak)",
+    "at": [
+     -89.5235,
+     34.3598
+    ],
+    "zoom": 14,
+    "example": {
+     "author": "faulkner",
+     "title": "As I Lay Dying",
+     "quote": {
+      "original": "My mother is a fish.",
+      "english": "",
+      "translator": ""
+     },
+     "note": "Vardaman's chapter: a whole section in five words."
+    },
+    "term": "multiple-narrators"
+   },
+   {
+    "title": "The labyrinth of Buenos Aires",
+    "text": "Borges, director of Argentina's National Library, wrote stories about imaginary books: an encyclopedia that invents a world, a library containing every possible book, a man who rewrites Don Quixote word for word. His Ficciones (1944) made metafiction a world style.",
+    "place": "Buenos Aires",
+    "at": [
+     -58.3816,
+     -34.6037
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "borges",
+     "title": "Ficciones",
+     "note": "'Pierre Menard, Author of the Quixote' and 'The Library of Babel'."
+    },
+    "term": "metafiction"
+   }
+  ],
+  "quiz": [
+   {
+    "quiz": "lesson-craft-novel",
+    "level": 1,
+    "type": "choice",
+    "q": "Who wrote The Tale of Genji?",
+    "answer": "Murasaki Shikibu",
+    "wrong": [
+     "Sei Shōnagon",
+     "Ono no Komachi",
+     "Kenkō"
+    ],
+    "term": "novel"
+   },
+   {
+    "quiz": "lesson-craft-novel",
+    "level": 2,
+    "type": "choice",
+    "q": "The fictional Arab historian whose work Don Quixote claims to translate is…",
+    "answer": "Cide Hamete Benengeli",
+    "wrong": [
+     "Ibn Battuta",
+     "Avellaneda",
+     "Ginés de Pasamonte"
+    ],
+    "term": "metafiction"
+   },
+   {
+    "quiz": "lesson-craft-novel",
+    "level": 1,
+    "type": "choice",
+    "q": "The Sorrows of Young Werther is told mostly through…",
+    "answer": "Letters",
+    "wrong": [
+     "Diary entries of Charlotte",
+     "A chorus",
+     "Court testimony"
+    ],
+    "term": "epistolary-novel"
+   },
+   {
+    "quiz": "lesson-craft-novel",
+    "level": 2,
+    "type": "choice",
+    "q": "Who called Tristram Shandy the most typical novel in world literature?",
+    "answer": "Viktor Shklovsky",
+    "wrong": [
+     "Mikhail Bakhtin",
+     "Samuel Johnson",
+     "E. M. Forster"
+    ],
+    "term": "fabula-and-syuzhet"
+   },
+   {
+    "quiz": "lesson-craft-novel",
+    "level": 2,
+    "type": "choice",
+    "q": "Flaubert wrote Madame Bovary at…",
+    "answer": "Croisset, near Rouen",
+    "wrong": [
+     "Yonville",
+     "Paris",
+     "Trouville"
+    ],
+    "term": "free-indirect-discourse"
+   },
+   {
+    "quiz": "lesson-craft-novel",
+    "level": 2,
+    "type": "truefalse",
+    "q": "Madame Bovary's author was prosecuted for offending public morals and acquitted.",
+    "answer": true,
+    "note": "1857.",
+    "term": "free-indirect-discourse"
+   },
+   {
+    "quiz": "lesson-craft-novel",
+    "level": 1,
+    "type": "choice",
+    "q": "“I am a sick man.... I am a spiteful man.” opens…",
+    "answer": "Notes from Underground",
+    "wrong": [
+     "Crime and Punishment",
+     "The Idiot",
+     "Demons"
+    ],
+    "term": "unreliable-narrator"
+   },
+   {
+    "quiz": "lesson-craft-novel",
+    "level": 1,
+    "type": "choice",
+    "q": "Ulysses begins at…",
+    "answer": "The Martello tower at Sandycove",
+    "wrong": [
+     "Trinity College",
+     "Davy Byrne's pub",
+     "Glasnevin Cemetery"
+    ],
+    "term": "interior-monologue"
+   },
+   {
+    "quiz": "lesson-craft-novel",
+    "level": 2,
+    "type": "choice",
+    "q": "Molly Bloom's closing monologue lacks…",
+    "answer": "Punctuation",
+    "wrong": [
+     "Verbs",
+     "The letter e",
+     "Any mention of Leopold"
+    ],
+    "term": "interior-monologue"
+   },
+   {
+    "quiz": "lesson-craft-novel",
+    "level": 1,
+    "type": "choice",
+    "q": "Mrs Dalloway takes place in…",
+    "answer": "One day in London",
+    "wrong": [
+     "A week in Cornwall",
+     "A year in Paris",
+     "A summer on the Isle of Skye"
+    ],
+    "term": "stream-of-consciousness"
+   },
+   {
+    "quiz": "lesson-craft-novel",
+    "level": 2,
+    "type": "choice",
+    "q": "How many narrators tell As I Lay Dying?",
+    "answer": "15",
+    "wrong": [
+     "2",
+     "7",
+     "1"
+    ],
+    "term": "multiple-narrators"
+   },
+   {
+    "quiz": "lesson-craft-novel",
+    "level": 2,
+    "type": "choice",
+    "q": "Which Borges story imagines a library containing every possible book?",
+    "answer": "The Library of Babel",
+    "wrong": [
+     "The Aleph",
+     "The South",
+     "Funes the Memorious"
+    ],
+    "term": "metafiction"
+   },
+   {
+    "quiz": "lesson-craft-novel",
+    "level": 2,
+    "type": "order",
+    "q": "Order these novels by date, earliest first.",
+    "things": [
+     {
+      "text": "Don Quixote, Part I",
+      "value": 1605
+     },
+     {
+      "text": "Tristram Shandy begins",
+      "value": 1759
+     },
+     {
+      "text": "Werther",
+      "value": 1774
+     },
+     {
+      "text": "Madame Bovary",
+      "value": 1857
+     }
+    ],
+    "term": "novel"
+   }
+  ]
+ },
+ {
+  "id": "lesson-craft-symbol",
+  "name": "Symbol, allegory and myth",
+  "icon": "🕊️",
+  "group": "craft",
+  "level": 2,
+  "desc": "From the flood of Gilgamesh and Plato's cave to the white whale, the green light and Gregor Samsa.",
+  "pages": [
+   {
+    "title": "The oldest myth",
+    "text": "Myths are sacred stories that explain the world: creation, flood, death, the gods. The Epic of Gilgamesh, from Uruk in Mesopotamia, contains a flood story told by Utnapishtim, the survivor who built an ark, with a dove, a swallow and a raven sent out to find land. Its patterns of quest and loss recur as archetypes in literature ever since.",
+    "place": "Uruk",
+    "at": [
+     45.6361,
+     31.3242
+    ],
+    "zoom": 10,
+    "example": {
+     "author": "anon",
+     "title": "The Epic of Gilgamesh",
+     "tradition": "Mesopotamian (Akkadian)",
+     "note": "Tablet XI: the flood."
+    },
+    "term": "archetype"
+   },
+   {
+    "title": "The cave",
+    "text": "An allegory is a story whose people, places and events stand for ideas. In the Republic, written at Athens where he founded his Academy, Plato imagines prisoners chained in a cave who take shadows on the wall for reality, until one is freed and sees the sun. Each part stands for a stage of knowledge.",
+    "place": "Athens (Plato's Academy)",
+    "at": [
+     23.7083,
+     37.9925
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "plato",
+     "title": "Republic",
+     "note": "Book 7: the allegory of the cave."
+    },
+    "term": "allegory"
+   },
+   {
+    "title": "The dark wood",
+    "text": "Dante explained that his poem could be read on several levels: literal, allegorical, moral and spiritual. The dark wood of the first canto is a real wood, a state of sin, and the confusion of anyone lost midway through life. Exiled from Florence in 1302, Dante made his journey through the afterlife a map of the soul.",
+    "place": "Florence",
+    "at": [
+     11.2558,
+     43.7696
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "dante",
+     "title": "Inferno",
+     "quote": {
+      "original": "mi ritrovai per una selva oscura,",
+      "english": "I found myself within a forest dark,",
+      "translator": "Henry Wadsworth Longfellow"
+     },
+     "note": "Inferno 1.2."
+    },
+    "term": "symbol"
+   },
+   {
+    "title": "Pilgrimage from a prison cell",
+    "text": "John Bunyan, a tinker and Baptist preacher, began The Pilgrim's Progress (1678) during his imprisonment in Bedford for preaching without a licence. Christian flees the City of Destruction, sinks in the Slough of Despond, passes through Vanity Fair and reaches the Celestial City. Its names are the allegory: Mr Worldly Wiseman, Giant Despair, Doubting Castle.",
+    "place": "Bedford",
+    "at": [
+     -0.4667,
+     52.136
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "bunyan",
+     "title": "The Pilgrim's Progress",
+     "note": "An allegory of the Christian life as a journey."
+    },
+    "term": "allegory"
+   },
+   {
+    "title": "Thirty birds",
+    "text": "In Attar's The Conference of the Birds (1177), from Nishapur, the hoopoe leads the birds of the world on a perilous quest for their king, the Simurgh. Only thirty survive the seven valleys, and they discover that they themselves are the Simurgh: in Persian, si murgh means 'thirty birds'. The allegory of the soul ends in a pun.",
+    "place": "Nishapur",
+    "at": [
+     58.7958,
+     36.2133
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "attar",
+     "title": "The Conference of the Birds",
+     "note": "Si murgh: 'thirty birds'."
+    },
+    "term": "allegory"
+   },
+   {
+    "title": "The whiteness of the whale",
+    "text": "A symbol, unlike an allegory, has no single fixed meaning. In Moby-Dick (1851) the white whale is God, nature, evil, blankness and much else, and a whole chapter, 'The Whiteness of the Whale', explores why the colour appals. The Pequod sails from Nantucket, once the whaling capital of the world.",
+    "place": "Nantucket",
+    "at": [
+     -70.0995,
+     41.2835
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "melville",
+     "title": "Moby-Dick",
+     "note": "Chapter 42: 'The Whiteness of the Whale'."
+    },
+    "term": "symbol"
+   },
+   {
+    "title": "A forest of symbols",
+    "text": "Baudelaire's sonnet 'Correspondances', in Les Fleurs du mal (Paris, 1857), imagines nature as a temple whose living pillars murmur confused words, and a forest of symbols that watch us. Sounds, colours and perfumes answer one another. The poem became the manifesto of Symbolism.",
+    "place": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "baudelaire",
+     "title": "Correspondances",
+     "quote": {
+      "original": "La Nature est un temple où de vivants piliers / Laissent parfois sortir de confuses paroles;",
+      "english": "Nature is a temple where living pillars sometimes let out confused words;",
+      "translator": "pack"
+     },
+     "note": "The opening lines."
+    },
+    "term": "symbol"
+   },
+   {
+    "title": "The green light",
+    "text": "At the end of a dock across the bay from Gatsby's mansion burns a green light, at the house of Daisy. Fitzgerald makes it the symbol of Gatsby's dream and of the American dream: always ahead, always receding. The novel ends on it.",
+    "place": "Great Neck, Long Island",
+    "at": [
+     -73.7285,
+     40.8007
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "fitzgerald",
+     "title": "The Great Gatsby",
+     "quote": {
+      "original": "Gatsby believed in the green light, the orgastic future that year by year recedes before us.",
+      "english": "",
+      "translator": ""
+     },
+     "note": "The last page."
+    },
+    "term": "symbol"
+   },
+   {
+    "title": "Gregor's metamorphosis",
+    "text": "Kafka's The Metamorphosis (1915), written in Prague, begins with Gregor Samsa waking as a monstrous vermin. Readers have seen it as an allegory of illness, alienation, family, work or Jewish life in Prague, but the story refuses to confirm any of them. Modern symbolism often keeps its meaning open.",
+    "place": "Prague",
+    "at": [
+     14.4378,
+     50.0755
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "kafka",
+     "title": "The Metamorphosis",
+     "quote": {
+      "original": "Als Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich in seinem Bett zu einem ungeheueren Ungeziefer verwandelt.",
+      "english": "When Gregor Samsa woke one morning from troubled dreams, he found himself transformed in his bed into a monstrous vermin.",
+      "translator": "pack"
+     },
+     "note": "The first sentence."
+    },
+    "term": "allegory"
+   }
+  ],
+  "quiz": [
+   {
+    "quiz": "lesson-craft-symbol",
+    "level": 1,
+    "type": "choice",
+    "q": "Who tells Gilgamesh the story of the flood?",
+    "answer": "Utnapishtim",
+    "wrong": [
+     "Enkidu",
+     "Ishtar",
+     "Shamash"
+    ],
+    "term": "archetype"
+   },
+   {
+    "quiz": "lesson-craft-symbol",
+    "level": 1,
+    "type": "choice",
+    "q": "Plato's prisoners in the cave mistake…",
+    "answer": "Shadows on the wall for reality",
+    "wrong": [
+     "The sun for a fire",
+     "Each other for gods",
+     "Dreams for memories"
+    ],
+    "term": "allegory"
+   },
+   {
+    "quiz": "lesson-craft-symbol",
+    "level": 2,
+    "type": "choice",
+    "q": "Dante said his poem could be read on how many levels?",
+    "answer": "Four",
+    "wrong": [
+     "Two",
+     "Three",
+     "Seven"
+    ],
+    "term": "allegory"
+   },
+   {
+    "quiz": "lesson-craft-symbol",
+    "level": 1,
+    "type": "choice",
+    "q": "Bunyan began The Pilgrim's Progress in…",
+    "answer": "Bedford jail",
+    "wrong": [
+     "Westminster Abbey",
+     "Cambridge",
+     "The Tower of London"
+    ],
+    "term": "allegory"
+   },
+   {
+    "quiz": "lesson-craft-symbol",
+    "level": 2,
+    "type": "choice",
+    "q": "In Attar's poem, what do the thirty surviving birds discover?",
+    "answer": "That they themselves are the Simurgh",
+    "wrong": [
+     "That the Simurgh is dead",
+     "That the hoopoe is the king",
+     "That the journey has no end"
+    ],
+    "term": "allegory"
+   },
+   {
+    "quiz": "lesson-craft-symbol",
+    "level": 2,
+    "type": "choice",
+    "q": "Which chapter of Moby-Dick asks why a colour appals?",
+    "answer": "The Whiteness of the Whale",
+    "wrong": [
+     "The Quarter-Deck",
+     "The Try-Works",
+     "The Chase—First Day"
+    ],
+    "term": "symbol"
+   },
+   {
+    "quiz": "lesson-craft-symbol",
+    "level": 1,
+    "type": "truefalse",
+    "q": "A symbol, unlike an allegory, need not have one fixed meaning.",
+    "answer": true,
+    "term": "symbol"
+   },
+   {
+    "quiz": "lesson-craft-symbol",
+    "level": 2,
+    "type": "choice",
+    "q": "Baudelaire's 'Correspondances' calls nature a…",
+    "answer": "Temple with living pillars",
+    "wrong": [
+     "Garden of flowers",
+     "Mirror of the soul",
+     "Book written by God"
+    ],
+    "term": "symbol"
+   },
+   {
+    "quiz": "lesson-craft-symbol",
+    "level": 1,
+    "type": "choice",
+    "q": "What does Gatsby see across the bay?",
+    "answer": "A green light at the end of Daisy's dock",
+    "wrong": [
+     "A lighthouse",
+     "A red lantern",
+     "A burning yacht"
+    ],
+    "term": "symbol"
+   },
+   {
+    "quiz": "lesson-craft-symbol",
+    "level": 1,
+    "type": "choice",
+    "q": "Gregor Samsa wakes up transformed into…",
+    "answer": "A monstrous vermin",
+    "wrong": [
+     "A wolf",
+     "A statue",
+     "An old man"
+    ],
+    "term": "allegory"
+   },
+   {
+    "quiz": "lesson-craft-symbol",
+    "level": 2,
+    "type": "choice",
+    "q": "Kafka wrote The Metamorphosis in…",
+    "answer": "Prague",
+    "wrong": [
+     "Vienna",
+     "Berlin",
+     "Budapest"
+    ],
+    "term": "allegory"
+   },
+   {
+    "quiz": "lesson-craft-symbol",
+    "level": 2,
+    "type": "truefalse",
+    "q": "In Persian, 'si murgh' means 'thirty birds'.",
+    "answer": true,
+    "term": "pun"
+   }
+  ]
+ },
+ {
+  "id": "lesson-craft-satire",
+  "name": "Satire and irony",
+  "icon": "😏",
+  "group": "craft",
+  "level": 2,
+  "desc": "Laughing at power, from Aristophanes and Juvenal to Swift, Voltaire, Gogol, Twain and Orwell.",
+  "pages": [
+   {
+    "title": "Socrates in a basket",
+    "text": "Aristophanes' The Clouds (423 BC) shows Socrates hanging in a basket to study the heavens and teaching a young man how to cheat his creditors. Old Comedy mocked real Athenians by name, in front of the whole city. Plato later suggested the play helped prejudice the jury that condemned Socrates.",
+    "place": "Athens (Theatre of Dionysus)",
+    "at": [
+     23.7275,
+     37.9703
+    ],
+    "zoom": 15,
+    "example": {
+     "author": "aristophanes",
+     "title": "The Clouds",
+     "note": "Socrates in his 'thinkery'."
+    },
+    "term": "satire"
+   },
+   {
+    "title": "It is hard not to write satire",
+    "text": "Quintilian claimed satire as a wholly Roman genre. Juvenal, writing in Rome around AD 100, raged at a city of crooks, upstarts and corrupt patrons. His phrases still circulate: bread and circuses, who will guard the guards?",
+    "place": "Rome (the Forum)",
+    "at": [
+     12.4853,
+     41.8925
+    ],
+    "zoom": 14,
+    "example": {
+     "author": "juvenal",
+     "title": "Satires",
+     "quote": {
+      "original": "difficile est saturam non scribere.",
+      "english": "It is hard not to write satire.",
+      "translator": "pack"
+     },
+     "note": "Satire 1.30."
+    },
+    "term": "satire"
+   },
+   {
+    "title": "Folly praises herself",
+    "text": "Erasmus wrote The Praise of Folly (1511) in a week, he said, at Thomas More's house in London, and dedicated it to More, punning on his name (moria, Greek for folly). Folly herself delivers a speech in her own honour, praising kings, monks and scholars for their foolishness. The irony cuts both ways: in the end, Christian faith itself is a holy folly.",
+    "place": "London (Bucklersbury)",
+    "at": [
+     -0.091,
+     51.513
+    ],
+    "zoom": 15,
+    "example": {
+     "author": "erasmus",
+     "title": "The Praise of Folly",
+     "note": "Moriae Encomium: a pun on More's name."
+    },
+    "term": "irony"
+   },
+   {
+    "title": "A modest proposal",
+    "text": "Jonathan Swift, Dean of St Patrick's Cathedral in Dublin, wrote A Modest Proposal (1729) in the voice of a calm economist who suggests that the children of the Irish poor be sold as food for the rich. The horror of the idea exposes the real cruelty of English policy and Irish landlords. Irony works by making the reader supply the outrage.",
+    "place": "Dublin (St Patrick's Cathedral)",
+    "at": [
+     -6.2715,
+     53.3395
+    ],
+    "zoom": 15,
+    "example": {
+     "author": "swift",
+     "title": "A Modest Proposal",
+     "quote": {
+      "original": "a young healthy child well nursed is at a year old a most delicious, nourishing, and wholesome food",
+      "english": "",
+      "translator": ""
+     },
+     "note": "Deadpan verbal irony."
+    },
+    "term": "verbal-irony"
+   },
+   {
+    "title": "Cultivate our garden",
+    "text": "Voltaire wrote Candide (1759) in Geneva and later lived at Ferney, just inside France. Candide is taught that all is for the best in the best of all possible worlds and meets war, earthquake, slavery and the Inquisition. The gap between the optimism and the horrors is the satire.",
+    "place": "Ferney-Voltaire",
+    "at": [
+     6.107,
+     46.2553
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "voltaire",
+     "title": "Candide",
+     "quote": {
+      "original": "il faut cultiver notre jardin.",
+      "english": "we must cultivate our garden.",
+      "translator": "pack"
+     },
+     "note": "The last words of the book."
+    },
+    "term": "satire"
+   },
+   {
+    "title": "Don't blame the mirror",
+    "text": "Gogol's The Government Inspector (1836) shows a provincial town's officials fawning over a penniless clerk they mistake for an inspector from St Petersburg. Its epigraph is a Russian proverb; at the end the mayor turns to the audience and asks what they are laughing at: they are laughing at themselves.",
+    "place": "St Petersburg",
+    "at": [
+     30.3351,
+     59.9343
+    ],
+    "zoom": 11,
+    "example": {
+     "author": "gogol",
+     "title": "The Government Inspector",
+     "quote": {
+      "original": "На зеркало неча пенять, коли рожа крива.",
+      "english": "Don't blame the mirror if your face is crooked.",
+      "translator": "pack"
+     },
+     "note": "The epigraph (a proverb)."
+    },
+    "term": "satire"
+   },
+   {
+    "title": "What the audience knows",
+    "text": "Dramatic irony arises when the audience knows what a character does not. In Thebes, Oedipus vows to find and punish the murderer of Laius; every word of his curse falls on himself, as the audience knows from the start. Sophocles turns the whole play into a slow revelation of what we already fear.",
+    "place": "Thebes",
+    "at": [
+     23.3194,
+     38.3219
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "sophocles",
+     "title": "Oedipus the King",
+     "note": "The curse on the unknown killer."
+    },
+    "term": "dramatic-irony"
+   },
+   {
+    "title": "All right, then, I'll go to hell",
+    "text": "Mark Twain grew up in Hannibal, on the Mississippi, a slave-holding town. In Huckleberry Finn (1884), Huck decides not to betray the escaped slave Jim, believing that this damns him. The reader knows he has made the right choice: the irony condemns the society that taught him.",
+    "place": "Hannibal, Missouri",
+    "at": [
+     -91.3585,
+     39.7084
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "twain",
+     "title": "Adventures of Huckleberry Finn",
+     "quote": {
+      "original": "All right, then, I'll go to hell",
+      "english": "",
+      "translator": ""
+     },
+     "note": "Chapter 31."
+    },
+    "term": "irony"
+   },
+   {
+    "title": "More equal than others",
+    "text": "George Orwell wrote Animal Farm (1945) in wartime London, as an allegorical satire of the Russian Revolution and Stalin. The farm animals' revolution ends with the pigs walking on two legs. The final commandment is a masterpiece of irony.",
+    "place": "London",
+    "at": [
+     -0.1276,
+     51.5072
+    ],
+    "zoom": 11,
+    "example": {
+     "author": "orwell",
+     "title": "Animal Farm",
+     "quote": {
+      "original": "All animals are equal, but some animals are more equal than others.",
+      "english": "",
+      "translator": ""
+     },
+     "note": "The rewritten commandment."
+    },
+    "term": "satire"
+   }
+  ],
+  "quiz": [
+   {
+    "quiz": "lesson-craft-satire",
+    "level": 1,
+    "type": "choice",
+    "q": "Which philosopher does Aristophanes mock in The Clouds?",
+    "answer": "Socrates",
+    "wrong": [
+     "Plato",
+     "Aristotle",
+     "Diogenes"
+    ],
+    "term": "satire"
+   },
+   {
+    "quiz": "lesson-craft-satire",
+    "level": 1,
+    "type": "choice",
+    "q": "“It is hard not to write satire” is a line of…",
+    "answer": "Juvenal",
+    "wrong": [
+     "Horace",
+     "Martial",
+     "Persius"
+    ],
+    "term": "satire"
+   },
+   {
+    "quiz": "lesson-craft-satire",
+    "level": 2,
+    "type": "choice",
+    "q": "The Praise of Folly puns on the name of…",
+    "answer": "Thomas More",
+    "wrong": [
+     "Martin Luther",
+     "Henry VIII",
+     "John Colet"
+    ],
+    "term": "irony"
+   },
+   {
+    "quiz": "lesson-craft-satire",
+    "level": 1,
+    "type": "choice",
+    "q": "Swift's A Modest Proposal suggests that the children of the poor be…",
+    "answer": "Eaten by the rich",
+    "wrong": [
+     "Sent to America",
+     "Educated by the state",
+     "Adopted by the Church"
+    ],
+    "term": "verbal-irony"
+   },
+   {
+    "quiz": "lesson-craft-satire",
+    "level": 1,
+    "type": "choice",
+    "q": "Candide ends with the advice to…",
+    "answer": "Cultivate our garden",
+    "wrong": [
+     "Trust in providence",
+     "Return to Westphalia",
+     "Go to Eldorado"
+    ],
+    "term": "satire"
+   },
+   {
+    "quiz": "lesson-craft-satire",
+    "level": 2,
+    "type": "choice",
+    "q": "Candide's tutor Pangloss teaches that…",
+    "answer": "All is for the best in the best of all possible worlds",
+    "wrong": [
+     "Man is born free",
+     "The heart has its reasons",
+     "Hell is other people"
+    ],
+    "term": "irony"
+   },
+   {
+    "quiz": "lesson-craft-satire",
+    "level": 2,
+    "type": "choice",
+    "q": "In The Government Inspector, the officials mistake a penniless clerk for…",
+    "answer": "An inspector from St Petersburg",
+    "wrong": [
+     "A prince in disguise",
+     "A rich suitor",
+     "A revolutionary"
+    ],
+    "term": "satire"
+   },
+   {
+    "quiz": "lesson-craft-satire",
+    "level": 1,
+    "type": "choice",
+    "q": "When the audience knows what a character does not, the irony is…",
+    "answer": "Dramatic",
+    "wrong": [
+     "Verbal",
+     "Cosmic",
+     "Socratic"
+    ],
+    "term": "dramatic-irony"
+   },
+   {
+    "quiz": "lesson-craft-satire",
+    "level": 2,
+    "type": "choice",
+    "q": "Huck Finn says “All right, then, I'll go to hell” when he decides…",
+    "answer": "Not to betray Jim",
+    "wrong": [
+     "To run away from Pap",
+     "To join Tom's gang",
+     "To fake his own death"
+    ],
+    "term": "irony"
+   },
+   {
+    "quiz": "lesson-craft-satire",
+    "level": 1,
+    "type": "choice",
+    "q": "Animal Farm is a satirical allegory of…",
+    "answer": "The Russian Revolution and Stalinism",
+    "wrong": [
+     "The French Revolution",
+     "The British Empire",
+     "The American Civil War"
+    ],
+    "term": "satire"
+   },
+   {
+    "quiz": "lesson-craft-satire",
+    "level": 2,
+    "type": "truefalse",
+    "q": "Quintilian claimed satire as a wholly Roman genre.",
+    "answer": true,
+    "note": "'satura quidem tota nostra est'.",
+    "term": "satire"
+   },
+   {
+    "quiz": "lesson-craft-satire",
+    "level": 1,
+    "type": "order",
+    "q": "Order these satires by date, earliest first.",
+    "things": [
+     {
+      "text": "The Clouds",
+      "value": -423
+     },
+     {
+      "text": "The Praise of Folly",
+      "value": 1511
+     },
+     {
+      "text": "A Modest Proposal",
+      "value": 1729
+     },
+     {
+      "text": "Candide",
+      "value": 1759
+     }
+    ],
+    "term": "satire"
+   }
+  ]
+ },
+ {
+  "id": "lesson-craft-critic",
+  "name": "Reading like a critic",
+  "icon": "🔍",
+  "group": "craft",
+  "level": 3,
+  "desc": "Mimesis, the canon, close reading, defamiliarization, the death of the author, feminist and postcolonial criticism, world literature.",
+  "pages": [
+   {
+    "title": "The first canon",
+    "text": "The scholars of the Library of Alexandria edited Homer, divided his epics into 24 books each, and drew up lists of the best authors: nine lyric poets, ten orators, three tragedians. These lists were the first literary canon. Much that was not chosen was not copied, and was lost.",
+    "place": "Alexandria",
+    "at": [
+     29.9092,
+     31.2089
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "pindar",
+     "title": "Odes",
+     "note": "Pindar was counted in the canon of nine lyric poets."
+    },
+    "term": "canon"
+   },
+   {
+    "title": "Copies of copies",
+    "text": "Criticism begins with an argument about imitation. Plato banished the poets from his ideal city because their images are copies of copies, far from truth; Aristotle replied that imitation is natural to humans and teaches us through pleasure. Their debate still frames the question of what literature is for.",
+    "place": "Athens (the Lyceum)",
+    "at": [
+     23.7448,
+     37.9752
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "aristotle",
+     "title": "Poetics",
+     "quote": {
+      "original": "τό τε γὰρ μιμεῖσθαι σύμφυτον τοῖς ἀνθρώποις ἐκ παίδων ἐστὶ",
+      "english": "First, the instinct of imitation is implanted in man from childhood,",
+      "translator": "S. H. Butcher"
+     },
+     "note": "Poetics 4."
+    },
+    "term": "mimesis"
+   },
+   {
+    "title": "To teach and delight",
+    "text": "Horace, born at Venusia (Venosa) in southern Italy, wrote his Art of Poetry as a verse letter. Poets, he said, wish either to profit or to delight, and the best do both. For seventeen centuries, European critics repeated his formula.",
+    "place": "Venosa",
+    "at": [
+     15.8146,
+     40.9618
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "horace",
+     "title": "Ars Poetica",
+     "quote": {
+      "original": "omne tulit punctum qui miscuit utile dulci,",
+      "english": "He has won every vote who has mixed the useful with the sweet,",
+      "translator": "pack"
+     },
+     "note": "Line 343."
+    },
+    "term": "instruct-and-delight"
+   },
+   {
+    "title": "The soul of poetry is suggestion",
+    "text": "In 9th-century Kashmir, Anandavardhana argued that the essence of poetry is dhvani, meaning that resonates beyond the words. Two centuries later Abhinavagupta, also in Kashmir, joined dhvani to rasa, the aesthetic emotion of the reader. Indian criticism put the reader's experience at its centre long before Europe did.",
+    "place": "Srinagar, Kashmir",
+    "at": [
+     74.7973,
+     34.0837
+    ],
+    "zoom": 11,
+    "example": {
+     "author": "anandavardhana",
+     "title": "Dhvanyaloka",
+     "authorName": "Anandavardhana",
+     "quote": {
+      "original": "काव्यस्यात्मा स एवार्थः",
+      "english": "That (suggested) meaning is the soul of poetry",
+      "translator": "pack"
+     },
+     "note": "Dhvanyaloka 1.5."
+    },
+    "term": "dhvani"
+   },
+   {
+    "title": "Practical criticism",
+    "text": "At Cambridge in the 1920s I. A. Richards gave students poems without names or dates and asked them to judge. Their confusion led to Practical Criticism (1929) and to close reading: attention to the words on the page. The American New Critics followed; Cleanth Brooks took the title of The Well Wrought Urn from Donne.",
+    "place": "Cambridge",
+    "at": [
+     0.1218,
+     52.2053
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "donne",
+     "title": "The Canonization",
+     "quote": {
+      "original": "As well a well-wrought urn becomes / The greatest ashes, as half-acre tombs,",
+      "english": "",
+      "translator": ""
+     },
+     "note": "The poem as an urn."
+    },
+    "term": "close-reading"
+   },
+   {
+    "title": "Making the stone stony",
+    "text": "In 1917 in Petrograd, Viktor Shklovsky's 'Art as Device' argued that habit makes us blind, and that art exists to make us feel things again, to make the stone stony. His key example was Tolstoy, who describes the familiar as if seen for the first time. The Russian Formalists turned criticism into the study of devices.",
+    "place": "St Petersburg (Petrograd)",
+    "at": [
+     30.3351,
+     59.9343
+    ],
+    "zoom": 11,
+    "example": {
+     "author": "tolstoy",
+     "title": "Strider (Kholstomer)",
+     "note": "Human property seen through a horse's eyes."
+    },
+    "term": "defamiliarization"
+   },
+   {
+    "title": "The death of the author",
+    "text": "In 1967 Roland Barthes argued that a text is a tissue of quotations and that its meaning lies in the reader, not in the author's life or intentions. He named Mallarmé, who lived and held his Tuesday salons in the rue de Rome in Paris, as the poet who first let language speak in place of the author. The reader is born at the author's expense.",
+    "place": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "mallarme",
+     "title": "A Throw of the Dice",
+     "note": "Barthes's example of language speaking instead of the author."
+    },
+    "term": "death-of-the-author"
+   },
+   {
+    "title": "A room of one's own",
+    "text": "In October 1928 Virginia Woolf lectured to women students at Newnham and Girton colleges in Cambridge on women and fiction. Published as A Room of One's Own (1929), the lectures imagine Shakespeare's gifted sister Judith, who could never have written. Feminist criticism grew from such questions.",
+    "place": "Cambridge (Newnham College)",
+    "at": [
+     0.108,
+     52.2
+    ],
+    "zoom": 14,
+    "example": {
+     "author": "woolf",
+     "title": "A Room of One's Own",
+     "quote": {
+      "original": "a woman must have money and a room of her own if she is to write fiction;",
+      "english": "",
+      "translator": ""
+     },
+     "note": "Woolf's thesis."
+    },
+    "term": "feminist-criticism"
+   },
+   {
+    "title": "An image of Africa",
+    "text": "In 1975, at the University of Massachusetts in Amherst, Chinua Achebe denounced Heart of Darkness for portraying Africa as a backdrop and its people as voiceless. The lecture changed how the classic is taught. Postcolonial criticism asks who speaks for whom.",
+    "place": "Amherst, Massachusetts (UMass)",
+    "at": [
+     -72.5301,
+     42.3868
+    ],
+    "zoom": 13,
+    "example": {
+     "author": "achebe",
+     "title": "An Image of Africa",
+     "note": "The 1975 lecture on Heart of Darkness."
+    },
+    "term": "postcolonial-criticism"
+   },
+   {
+    "title": "Omeros",
+    "text": "Intertextuality means that every text is woven from others. Derek Walcott's Omeros (1990) gives Homer's names, Achille, Hector, Helen, Philoctete, to fishermen and a housemaid on his native St Lucia. The Caribbean answers the classics by rewriting them.",
+    "place": "Castries, St Lucia",
+    "at": [
+     -60.9875,
+     14.0101
+    ],
+    "zoom": 12,
+    "example": {
+     "author": "walcott",
+     "title": "Omeros",
+     "quote": {
+      "original": "This is how, one sunrise, we cut down them canoes.",
+      "english": "",
+      "translator": ""
+     },
+     "note": "The first line."
+    },
+    "term": "intertextuality"
+   },
+   {
+    "title": "The epoch of world literature",
+    "text": "At his house in Weimar in January 1827, Goethe told his secretary Eckermann, after reading a Chinese novel, that national literature now meant little and the epoch of world literature had come. He read Hafez, Kalidasa and Serbian ballads, and wrote his own West-Eastern Divan. The idea of reading the world's literature as one conversation begins here.",
+    "place": "Weimar (Goethe's House)",
+    "at": [
+     11.3291,
+     50.9776
+    ],
+    "zoom": 15,
+    "example": {
+     "author": "goethe",
+     "title": "Conversations with Eckermann (January 1827)",
+     "quote": {
+      "original": "National-Literatur will jetzt nicht viel sagen, die Epoche der Welt-Literatur ist an der Zeit,",
+      "english": "National literature now means little; the epoch of world literature is at hand,",
+      "translator": "pack"
+     },
+     "note": "31 January 1827."
+    },
+    "term": "world-literature"
+   }
+  ],
+  "quiz": [
+   {
+    "quiz": "lesson-craft-critic",
+    "level": 2,
+    "type": "choice",
+    "q": "Where were the first lists of 'best authors', the first canon, drawn up?",
+    "answer": "Alexandria",
+    "wrong": [
+     "Athens",
+     "Rome",
+     "Pergamon"
+    ],
+    "term": "canon"
+   },
+   {
+    "quiz": "lesson-craft-critic",
+    "level": 1,
+    "type": "choice",
+    "q": "Who banished the poets from his ideal republic?",
+    "answer": "Plato",
+    "wrong": [
+     "Aristotle",
+     "Horace",
+     "Longinus"
+    ],
+    "term": "mimesis"
+   },
+   {
+    "quiz": "lesson-craft-critic",
+    "level": 1,
+    "type": "choice",
+    "q": "Horace said the best poets…",
+    "answer": "Mix the useful with the sweet",
+    "wrong": [
+     "Imitate only nature",
+     "Write only for themselves",
+     "Avoid all rules"
+    ],
+    "term": "instruct-and-delight"
+   },
+   {
+    "quiz": "lesson-craft-critic",
+    "level": 3,
+    "type": "choice",
+    "q": "Anandavardhana called the soul of poetry…",
+    "answer": "Dhvani (suggestion)",
+    "wrong": [
+     "Alamkara (ornament)",
+     "Riti (style)",
+     "Vakrokti (oblique speech)"
+    ],
+    "term": "dhvani"
+   },
+   {
+    "quiz": "lesson-craft-critic",
+    "level": 2,
+    "type": "choice",
+    "q": "I. A. Richards's experiments with anonymous poems led to the method of…",
+    "answer": "Close reading",
+    "wrong": [
+     "Deconstruction",
+     "Biographical criticism",
+     "Reader-response theory"
+    ],
+    "term": "close-reading"
+   },
+   {
+    "quiz": "lesson-craft-critic",
+    "level": 2,
+    "type": "choice",
+    "q": "Cleanth Brooks's The Well Wrought Urn takes its title from…",
+    "answer": "Donne's 'The Canonization'",
+    "wrong": [
+     "Keats's 'Ode on a Grecian Urn'",
+     "Browne's Urn Burial",
+     "Shakespeare's Sonnet 55"
+    ],
+    "term": "close-reading"
+   },
+   {
+    "quiz": "lesson-craft-critic",
+    "level": 2,
+    "type": "choice",
+    "q": "Shklovsky said art exists to make…",
+    "answer": "The stone stony",
+    "wrong": [
+     "The reader moral",
+     "The world beautiful",
+     "The author famous"
+    ],
+    "term": "defamiliarization"
+   },
+   {
+    "quiz": "lesson-craft-critic",
+    "level": 2,
+    "type": "choice",
+    "q": "Barthes argued that the birth of the reader must be paid for by…",
+    "answer": "The death of the author",
+    "wrong": [
+     "The death of the novel",
+     "The end of history",
+     "The loss of meaning"
+    ],
+    "term": "death-of-the-author"
+   },
+   {
+    "quiz": "lesson-craft-critic",
+    "level": 1,
+    "type": "choice",
+    "q": "In A Room of One's Own, Woolf imagines a gifted sister of…",
+    "answer": "Shakespeare",
+    "wrong": [
+     "Milton",
+     "Dickens",
+     "Byron"
+    ],
+    "term": "feminist-criticism"
+   },
+   {
+    "quiz": "lesson-craft-critic",
+    "level": 2,
+    "type": "choice",
+    "q": "Achebe's 1975 lecture attacked…",
+    "answer": "Conrad's Heart of Darkness",
+    "wrong": [
+     "Kipling's Kim",
+     "Forster's A Passage to India",
+     "Haggard's King Solomon's Mines"
+    ],
+    "term": "postcolonial-criticism"
+   },
+   {
+    "quiz": "lesson-craft-critic",
+    "level": 1,
+    "type": "choice",
+    "q": "Walcott's Omeros transposes Homer to…",
+    "answer": "St Lucia",
+    "wrong": [
+     "Jamaica",
+     "Trinidad",
+     "Barbados"
+    ],
+    "term": "intertextuality"
+   },
+   {
+    "quiz": "lesson-craft-critic",
+    "level": 1,
+    "type": "choice",
+    "q": "Goethe announced the epoch of 'world literature' in conversation with…",
+    "answer": "Eckermann",
+    "wrong": [
+     "Schiller",
+     "Herder",
+     "Napoleon"
+    ],
+    "term": "world-literature"
+   },
+   {
+    "quiz": "lesson-craft-critic",
+    "level": 2,
+    "type": "order",
+    "q": "Order by date, earliest first.",
+    "things": [
+     {
+      "text": "Goethe on world literature",
+      "value": 1827
+     },
+     {
+      "text": "Shklovsky's 'Art as Device'",
+      "value": 1917
+     },
+     {
+      "text": "Richards's Practical Criticism",
+      "value": 1929
+     },
+     {
+      "text": "Barthes's 'The Death of the Author'",
+      "value": 1967
+     }
+    ],
+    "term": "defamiliarization"
+   }
+  ]
+ }
+]

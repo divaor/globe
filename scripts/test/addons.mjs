@@ -195,6 +195,8 @@ check(lr.length === 1 && lr[0].kind === 'choice' && lr[0].options.length === 2 &
 // ---- a story's trail (v0.92.0)
 check(bad((p) => { p.stories[0].trail = true; }).ok, 'a story with a trail passes');
 check(has(bad((p) => { p.stories[0].trail = 'yes'; }), 'stories[0].trail', 'true or false'), 'a trail is true or false');
+check(bad((p) => { p.tours[0].stops[1].world = undefined; p.tours[0].stops[1].zoom = 400; }).ok, 'a camera can come as close as a city (zoom 400)');
+check(has(bad((p) => { p.tours[0].stops[1].zoom = 500; }), 'tours[0].stops[1].zoom', ''), 'a zoom past 400 is refused');
 const T = await load('src/addons/text.ts');
 const gs = T.byGroup([{ id: 1 }, { id: 2, group: 'B' }, { id: 3, group: 'A' }, { id: 4 }, { id: 5, group: 'B' }]);
 check(gs.map((g) => `${g.name}:${g.xs.map((x) => x.id).join('')}`).join(' ') === ':14 B:25 A:3', 'lists split by their groups, in the order they first appear');

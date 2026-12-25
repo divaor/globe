@@ -354,7 +354,7 @@
     "zoom": {
      "type": "number",
      "minimum": 0.5,
-     "maximum": 40
+     "maximum": 400
     },
     "icon": {
      "type": "string"
@@ -590,7 +590,7 @@
     "zoom": {
      "type": "number",
      "minimum": 0.5,
-     "maximum": 40
+     "maximum": 400
     },
     "place": {
      "$ref": "#/$defs/Id"
@@ -1413,7 +1413,7 @@
     "zoom": {
      "type": "number",
      "minimum": 0.5,
-     "maximum": 40
+     "maximum": 400
     },
     "place": {
      "$ref": "#/$defs/Id"

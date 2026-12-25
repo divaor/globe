@@ -18,7 +18,7 @@ const int = (o = {}) => ({ type: 'integer', ...o });
 const d = (description, s) => ({ description, ...s });
 
 const view = {
-  world: ref('World'), at: ref('LonLat'), zoom: num({ minimum: 0.5, maximum: 40 }), place: ref('Id'),
+  world: ref('World'), at: ref('LonLat'), zoom: num({ minimum: 0.5, maximum: 400 }), place: ref('Id'),
   map: { enum: ['photo', 'elev'] },
   filters: d('The app’s filter ids (docs/ADDONS-IDS.md#filters) and this pack’s filter ids.', arr(str())),
   highlight: d('Countries shaded (Earth).', arr(ref('Country'))), color: ref('Color'),
@@ -86,7 +86,7 @@ const schema = {
       { oneOf: [str({ minLength: 1 }), obj({ src: str({ minLength: 1 }), by: str(), license: str(), page: str(), start: num({ minimum: 0 }), end: num({ minimum: 0 }), alt: ref('Text'), title: ref('Text') }, ['src'])] }),
     Category: obj({ id: ref('Id'), name: ref('Text'), icon: str(), color: ref('Color') }, ['id', 'name']),
     Era: obj({ id: ref('Id'), name: ref('Text'), start: num(), end: num(), icon: str(), color: ref('Color'), text: ref('Text') }, ['id', 'name', 'start', 'end']),
-    Place: obj({ id: ref('Id'), name: ref('Text'), at: ref('LonLat'), world: ref('World'), zoom: num({ minimum: 0.5, maximum: 40 }), icon: str(), text: ref('Text'), img: ref('Media') }, ['id', 'name', 'at']),
+    Place: obj({ id: ref('Id'), name: ref('Text'), at: ref('LonLat'), world: ref('World'), zoom: num({ minimum: 0.5, maximum: 400 }), icon: str(), text: ref('Text'), img: ref('Media') }, ['id', 'name', 'at']),
     Item: obj({
       id: ref('Id'), name: ref('Text'), cat: ref('Id'), tags: arr(str()), icon: str(), at: ref('LonLat'), place: ref('Id'), world: ref('World'), country: ref('Country'),
       date: ref('Date'), end: ref('Date'), era: ref('Id'), by: str(), text: ref('Text'), details: ref('Text'), quote: ref('Text'), img: ref('Media'), audio: ref('Media'),

@@ -11,6 +11,7 @@ import { buildCore } from './lib/core.mjs';
 import { buildQuizzes } from './lib/quizzes.mjs';
 import { buildLessons, buildTours, buildStories } from './lib/learn.mjs';
 import { buildFills, buildDecks, buildFilters, buildAchievements } from './lib/games.mjs';
+import { cap } from '../shared/util.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '../..');
@@ -36,6 +37,8 @@ for (const d of dailies) if ((d.quizzes ?? []).some((id) => soundy.has(id))) { d
 for (const f of fills) if (f.targets.some((t) => t.audio)) { delete f.music; delete f.volume; }
 for (const d of decks) if ((d.cards ?? []).some((c) => c.audio)) { delete d.music; delete d.volume; }
 for (const x of [...tours, ...fills, ...decks, ...dailies]) if (Array.isArray(x.music) && !x.music.length) delete x.music;
+// Every stop marked where it is: a labelled pin at its point (the card covers the top of the map, the pin says where).
+for (const t of tours) for (const st of t.stops) if (st.at && !st.pins && !st.world) st.pins = [{ at: st.at, label: cap(st.title.replace(/^\d+\. /, ''), 60), icon: st.icon ?? '📍' }];
 const quizIds = new Set(quizzes.map((z) => z.id));
 for (const t of tours) if (quizIds.has(`lq-${t.id}`)) t.quiz = `lq-${t.id}`;
 const P = { quizzes, tours, stories, fills, decks, filters, dailies };
@@ -93,6 +96,20 @@ const pack = {
   quizzes, dailies, tours, stories, fills, decks, filters, achievements,
 };
 prune(pack);
+// Zoom: the builder writes it on the old docs' scale (5 a country, 8 a city); the map's own is a plain scale (16 a
+// country, 400 a city, the closest; v0.92.0). Stories written on the map's scale are left as they are. Mundora 0.58 stops at 40.
+const realZoom = (z) => Math.round(Math.min(400, z <= 1 ? z : 2 ** (z - 1)) * 100) / 100;
+const zoomWalk = (x, conv) => {
+  if (Array.isArray(x)) { for (const y of x) zoomWalk(y, conv); return; }
+  if (!x || typeof x !== 'object') return;
+  const own = conv && !x._realZoom;
+  delete x._realZoom;
+  for (const [k, v] of Object.entries(x)) {
+    if (k === 'zoom' && typeof v === 'number') { x[k] = own ? realZoom(v) : v; if (args.has('--compat-0.58')) x[k] = Math.min(40, x[k]); }
+    else if (k !== 'space') zoomWalk(v, own);
+  }
+};
+zoomWalk(pack, true);
 if (fs.existsSync(path.join(HERE, 'update.txt'))) pack.update = fs.readFileSync(path.join(HERE, 'update.txt'), 'utf8').trim();
 
 const DIST = argv.includes('--out') ? path.resolve(argv[argv.indexOf('--out') + 1]) : args.has('--compat-0.58') ? path.join(HERE, 'dist', 'compat-0.58') : path.join(HERE, 'dist');

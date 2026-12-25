@@ -162,7 +162,7 @@ export function loadData(dir, root, log) {
 
 /** How a writer is named in short ("Cervantes: Don Quixote"): by the name readers use, not always the last word. */
 const SHORT = {
-  augustine: 'Augustine', apollonius: 'Apollonius', lucian: 'Lucian', seneca: 'Seneca', 'marcus-aurelius': 'Marcus Aurelius', 'marie-de-france': 'Marie de France',
+  dante: 'Dante', snorri: 'Snorri', rosalia: 'Rosalía de Castro', augustine: 'Augustine', apollonius: 'Apollonius', lucian: 'Lucian', seneca: 'Seneca', 'marcus-aurelius': 'Marcus Aurelius', 'marie-de-france': 'Marie de France',
   chretien: 'Chrétien de Troyes', wolfram: 'Wolfram von Eschenbach', 'walther-vogelweide': 'Walther von der Vogelweide', 'christine-de-pizan': 'Christine de Pizan',
   'marguerite-navarre': 'Marguerite de Navarre', 'juan-ruiz': 'Juan Ruiz', lope: 'Lope de Vega', tirso: 'Tirso de Molina', calderon: 'Calderón', garcilaso: 'Garcilaso',
   'inca-garcilaso': 'Inca Garcilaso', 'sor-juana': 'Sor Juana', 'teresa-avila': 'Teresa of Ávila', 'john-cross': 'John of the Cross', 'guaman-poma': 'Guaman Poma',

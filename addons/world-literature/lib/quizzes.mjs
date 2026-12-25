@@ -69,7 +69,8 @@ export function buildQuizzes(D, K, lessons, log) {
   // ======== Writers ========
   const whoWrote = (w, sameEra) => {
     const a = authorById.get(w.author); if (!a) return null;
-    const pool = authors.filter((x) => x.id !== a.id && (!sameEra || x.era === a.era)).map((x) => ({ value: x.name, y: ay(x) }));
+    // sameEra: true (writers of the same era), 'region' (of the same part of the world), false (any).
+    const pool = authors.filter((x) => x.id !== a.id && (sameEra === 'region' ? regionOf(x.country) === regionOf(a.country) : !sameEra || x.era === a.era)).map((x) => ({ value: x.name, y: ay(x) }));
     return choice(`Who wrote “${w.title}”${w.original && fold(w.original) !== fold(w.title) && w.original.length < 60 ? ` (${w.original})` : ''}?`,
       a.name, distractors(a.name, pool, 3, r, sameEra ? nearYear(ay(a)) : null), { item: w.id, note: cap(`${w.title}${wy(w) != null ? ` (${fmtYear(wy(w))})` : ''}. ${w.why || w.plot}`, 240) });
   };
@@ -163,7 +164,7 @@ export function buildQuizzes(D, K, lessons, log) {
     ...gap.map((w) => { const b = yearOf(authorById.get(w.author).born); return { type: 'truefalse', q: `“${w.title}” (${fmtYear(wy(w))}) is set before its author was born.`, answer: w.setting.from < b, item: w.id, note: `It is set in ${K.setWhen(w.setting)}; ${aname(w.author)} was born in ${fmtYear(b)}.` }; }),
     ...orderSet(timed, r, wlabel),
   ]);
-  const placeQs = works.flatMap((w) => w.places.filter((p) => p.role).map((p) => ({ type: 'tap', q: `In “${w.title}”: ${p.role.replace(/\.$/, '')}. Tap where it is.`, at: p.at, km: 250, item: w.id, view: { at: [Math.round(p.at[0] / 30) * 30, Math.round(p.at[1] / 30) * 30 || 15], zoom: 2 }, after: { at: p.at, zoom: 7, pins: [{ at: p.at, label: p.name, icon: '📖' }] }, note: `${p.name}.` })));
+  const placeQs = works.flatMap((w) => w.places.filter((p) => p.role).map((p) => ({ type: 'tap', q: `In “${w.title}”: ${p.role.replace(/\.$/, '')}. Tap where it is.`, at: p.at, km: 250, item: w.id, view: { at: [Math.round(p.at[0] / 30) * 30, Math.round(p.at[1] / 30) * 30 || 15], zoom: 2 }, after: { at: p.at, zoom: 9, pins: [{ at: p.at, label: p.name, icon: '📖' }] }, note: `${p.name}.` })));
   push({ id: 'places-in-books', group: 'The map of books', name: 'Places in the books', icon: '🧭', desc: 'Inns, castles, islands, cities: find them on the map', music: music.mixed, count: 12 }, placeQs);
   const jw = works.filter((w) => w.journey.length >= 4);
   const journeyQs = [];
@@ -229,7 +230,7 @@ export function buildQuizzes(D, K, lessons, log) {
     if (ws.length < 8) continue;
     const as = authors.filter((a) => regionOf(a.country) === rid);
     push({ id: `world-${rid}`, group: 'Literatures of the world', name: rname, icon, desc: `${ws.length} works and ${as.length} writers: who, where, when`, music: music.region[rid]?.length ? music.region[rid] : music.mixed, count: 12, max: 300 },
-      [...ws.filter((w) => w.author).map((w) => whoWrote(w, false)), ...ws.map(setTap), ...as.map(bornTap), ...ws.map(firstLineQ)]);
+      [...ws.filter((w) => w.author).map((w) => whoWrote(w, 'region')), ...ws.map(setTap), ...as.map(bornTap), ...ws.map(firstLineQ)]);
   }
 
   // ======== Eras ========

@@ -1,0 +1,2404 @@
+[
+ {
+  "id": "herodotus--histories",
+  "author": "herodotus",
+  "title": "The Histories",
+  "original": "Ἱστορίαι (Historiai)",
+  "language": "Ancient Greek (Ionic)",
+  "year": "-0430",
+  "yearApprox": true,
+  "genre": "history",
+  "forms": [
+   "prose"
+  ],
+  "movements": [
+   "classical-greek"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Greece and the Persian Empire",
+   "at": [
+    28.0403,
+    38.4882
+   ],
+   "country": "TUR",
+   "from": "-0560",
+   "to": "-0479",
+   "approx": true,
+   "text": "The Greek world, Egypt, Scythia and the Persian Empire from the reign of Croesus of Lydia to the defeat of Xerxes' invasion in 479 BC."
+  },
+  "places": [
+   {
+    "name": "Babylon",
+    "at": [
+     44.4209,
+     32.5364
+    ],
+    "role": "Herodotus describes its walls, temples and customs in Book 1"
+   },
+   {
+    "name": "Memphis (Egypt)",
+    "at": [
+     31.255,
+     29.8447
+    ],
+    "role": "Book 2 is devoted to Egypt, its priests, pyramids and the Nile"
+   },
+   {
+    "name": "Marathon",
+    "at": [
+     23.97,
+     38.15
+    ],
+    "role": "The Athenians defeat the Persians in 490 BC"
+   },
+   {
+    "name": "Thermopylae",
+    "at": [
+     22.5367,
+     38.7967
+    ],
+    "role": "Leonidas and the Spartans hold the pass in 480 BC"
+   },
+   {
+    "name": "Salamis",
+    "at": [
+     23.5667,
+     37.95
+    ],
+    "role": "The sea battle that turns back Xerxes"
+   },
+   {
+    "name": "Plataea",
+    "at": [
+     23.27,
+     38.214
+    ],
+    "role": "The final land victory of the Greeks in 479 BC"
+   }
+  ],
+  "plot": "Herodotus sets out to explain why Greeks and Persians went to war. He begins with Croesus of Lydia and the rise of Persia under Cyrus, then travels through the customs and marvels of Egypt, Babylon and Scythia as Persia expands. The second half tells of the Ionian revolt, Darius's defeat at Marathon and Xerxes' great invasion, ending with the Greek victories at Salamis, Plataea and Mycale.",
+  "why": "The first great work of history in the Western tradition, which gave the word 'history' (inquiry) its meaning; Cicero called Herodotus the father of history.",
+  "details": "The work was later divided into nine books named after the Muses. Herodotus mixes careful inquiry with storytelling: Gyges and the wife of Candaules, Solon's warning to Croesus, Arion saved by a dolphin, the gold-digging ants of India. He reports what different peoples say and often leaves the reader to judge. He was criticised as a 'father of lies' and defended by modern travellers and archaeologists who found many of his descriptions accurate.",
+  "firstLine": {
+   "original": "Ἡροδότου Ἁλικαρνησσέος ἱστορίης ἀπόδεξις ἥδε, ὡς μήτε τὰ γενόμενα ἐξ ἀνθρώπων τῷ χρόνῳ ἐξίτηλα γένηται",
+   "english": "This is the setting forth of the inquiry of Herodotus of Halicarnassus, so that the things done by men may not fade with time",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "οὐδεὶς γὰρ οὕτω ἀνόητος ἐστὶ ὅστις πόλεμον πρὸ εἰρήνης αἱρέεται· ἐν μὲν γὰρ τῇ οἱ παῖδες τοὺς πατέρας θάπτουσι, ἐν δὲ τῷ οἱ πατέρες τοὺς παῖδας.",
+   "english": "No one is so foolish as to choose war instead of peace: in peace sons bury their fathers, in war fathers bury their sons.",
+   "translator": "pack",
+   "speaker": "croesus"
+  },
+  "characters": [
+   {
+    "id": "croesus",
+    "name": "Croesus",
+    "role": "king of Lydia",
+    "text": "The richest of kings, who learns that wealth is no guarantee of happiness.",
+    "at": [
+     28.0403,
+     38.4882
+    ]
+   },
+   {
+    "id": "cyrus",
+    "name": "Cyrus the Great",
+    "role": "founder of Persia",
+    "text": "Conqueror of Lydia and Babylon."
+   },
+   {
+    "id": "xerxes",
+    "name": "Xerxes",
+    "role": "invader",
+    "text": "The Persian king who bridges the Hellespont and is defeated at Salamis."
+   },
+   {
+    "id": "leonidas",
+    "name": "Leonidas",
+    "role": "Spartan king",
+    "text": "Dies holding the pass of Thermopylae.",
+    "at": [
+     22.5367,
+     38.7967
+    ]
+   },
+   {
+    "id": "themistocles",
+    "name": "Themistocles",
+    "role": "Athenian general",
+    "text": "Wins the battle of Salamis by a trick.",
+    "at": [
+     23.5667,
+     37.95
+    ]
+   },
+   {
+    "id": "solon",
+    "name": "Solon",
+    "role": "Athenian lawgiver",
+    "text": "Warns Croesus to call no one happy before his death."
+   }
+  ],
+  "themes": [
+   "war",
+   "fortune",
+   "hubris",
+   "cultures",
+   "freedom and empire"
+  ],
+  "wiki": "Histories (Herodotus)",
+  "era": "antiquity"
+ },
+ {
+  "id": "herodotus--croesus-and-solon",
+  "author": "herodotus",
+  "title": "Croesus and Solon (Histories, Book 1)",
+  "language": "Ancient Greek (Ionic)",
+  "year": "-0430",
+  "yearApprox": true,
+  "genre": "history",
+  "forms": [
+   "prose"
+  ],
+  "movements": [
+   "classical-greek"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Sardis",
+   "at": [
+    28.0403,
+    38.4882
+   ],
+   "country": "TUR",
+   "from": "-0546",
+   "approx": true,
+   "text": "The court of King Croesus at Sardis, capital of Lydia, before its fall to Cyrus around 546 BC."
+  },
+  "places": [
+   {
+    "name": "Sardis",
+    "at": [
+     28.0403,
+     38.4882
+    ],
+    "role": "Croesus shows Solon his treasures; later the city falls to Cyrus"
+   },
+   {
+    "name": "Delphi",
+    "at": [
+     22.501,
+     38.4824
+    ],
+    "role": "The oracle tells Croesus that if he attacks Persia he will destroy a great empire"
+   },
+   {
+    "name": "Argos",
+    "at": [
+     22.7272,
+     37.6333
+    ],
+    "role": "Home of Cleobis and Biton, the second-happiest men"
+   }
+  ],
+  "plot": "The Athenian sage Solon visits Croesus, who shows him his treasures and asks who is the happiest of men. Solon names Tellus of Athens, who died gloriously after a good life, and the brothers Cleobis and Biton, and warns that no one should be called happy until his life has ended well. Croesus, misreading the Delphic oracle, attacks Persia and loses his kingdom; on the pyre he cries Solon's name, and Cyrus spares him.",
+  "why": "The most famous moral tale in Herodotus, the origin of 'call no man happy until he is dead'.",
+  "details": "Historians note that the meeting is chronologically doubtful, since Solon's travels seem to fall before Croesus's reign; Herodotus uses it to set out his view of fortune and divine envy. The ambiguous oracle about destroying 'a great empire' became proverbial.",
+  "quote": {
+   "original": "πρὶν δ᾽ ἂν τελευτήσῃ, ἐπισχέειν μηδὲ καλέειν κω ὄλβιον ἀλλ᾽ εὐτυχέα",
+   "english": "Until he is dead, hold back and do not yet call him happy, only fortunate.",
+   "translator": "pack",
+   "speaker": "solon"
+  },
+  "characters": [
+   {
+    "id": "croesus",
+    "name": "Croesus",
+    "role": "king",
+    "text": "Proud of his wealth.",
+    "at": [
+     28.0403,
+     38.4882
+    ]
+   },
+   {
+    "id": "solon",
+    "name": "Solon",
+    "role": "sage",
+    "text": "The Athenian lawgiver on his travels."
+   }
+  ],
+  "themes": [
+   "happiness",
+   "fortune",
+   "oracles"
+  ],
+  "wiki": "Croesus",
+  "era": "antiquity"
+ },
+ {
+  "id": "herodotus--battle-of-thermopylae",
+  "author": "herodotus",
+  "title": "Thermopylae (Histories, Book 7)",
+  "language": "Ancient Greek (Ionic)",
+  "year": "-0430",
+  "yearApprox": true,
+  "genre": "history",
+  "forms": [
+   "prose"
+  ],
+  "movements": [
+   "classical-greek"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Thermopylae",
+   "at": [
+    22.5367,
+    38.7967
+   ],
+   "country": "GRC",
+   "from": "-0480",
+   "approx": true,
+   "text": "The narrow pass between Mount Kallidromo and the sea in late summer 480 BC."
+  },
+  "places": [
+   {
+    "name": "Thermopylae",
+    "at": [
+     22.5367,
+     38.7967
+    ],
+    "role": "The 'Hot Gates', where the Greeks block the road south"
+   },
+   {
+    "name": "Anopaea path",
+    "at": [
+     22.53,
+     38.77
+    ],
+    "role": "The mountain track by which the Persians encircle the Greeks"
+   },
+   {
+    "name": "Sparta",
+    "at": [
+     22.4297,
+     37.0755
+    ],
+    "role": "Leonidas's city, whose laws command its soldiers not to retreat"
+   }
+  ],
+  "plot": "As Xerxes' army advances into Greece, King Leonidas of Sparta holds the narrow pass of Thermopylae with a few thousand Greeks, including three hundred Spartans. For two days they throw back the Persians, until a local man, Ephialtes, shows Xerxes a path over the mountain. Leonidas sends most of the allies away and dies fighting with the Spartans, Thespians and Thebans who remain.",
+  "why": "The founding story of heroic last stands, retold from Simonides to the film 300.",
+  "details": "Herodotus records the Spartan Dieneces's reply when told that Persian arrows would hide the sun: then they would fight in the shade. He quotes the epitaph over the Spartan dead, later attributed to Simonides. Herodotus says he learned the names of all three hundred Spartans because they deserved to be remembered. The Greek fleet fought the Persians at Artemisium on the same days.",
+  "quote": {
+   "original": "ὦ ξεῖν᾽, ἀγγέλλειν Λακεδαιμονίοις ὅτι τῇδε / κείμεθα, τοῖς κείνων ῥήμασι πειθόμενοι.",
+   "english": "Stranger, tell the Lacedaemonians that here we lie, obeying their words.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "leonidas",
+    "name": "Leonidas",
+    "role": "Spartan king",
+    "text": "Chooses to stay and die.",
+    "at": [
+     22.5367,
+     38.7967
+    ]
+   },
+   {
+    "id": "xerxes",
+    "name": "Xerxes",
+    "role": "Persian king",
+    "text": "Cannot believe so few will resist."
+   },
+   {
+    "id": "ephialtes",
+    "name": "Ephialtes",
+    "role": "traitor",
+    "text": "Shows the Persians the mountain path."
+   }
+  ],
+  "themes": [
+   "courage",
+   "sacrifice",
+   "freedom",
+   "betrayal"
+  ],
+  "wiki": "Battle of Thermopylae",
+  "era": "antiquity"
+ },
+ {
+  "id": "thucydides--history-of-the-peloponnesian-war",
+  "author": "thucydides",
+  "title": "History of the Peloponnesian War",
+  "original": "Ἱστορίαι (Historiai)",
+  "language": "Ancient Greek (Attic)",
+  "year": "-0400",
+  "yearApprox": true,
+  "genre": "history",
+  "forms": [
+   "prose"
+  ],
+  "movements": [
+   "classical-greek"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Athens and the Greek world",
+   "at": [
+    23.7275,
+    37.9838
+   ],
+   "country": "GRC",
+   "from": "-0431",
+   "to": "-0411",
+   "text": "The war between Athens and Sparta and their allies from 431 BC until the narrative breaks off in 411 BC."
+  },
+  "places": [
+   {
+    "name": "Athens",
+    "at": [
+     23.7275,
+     37.9838
+    ],
+    "role": "The democratic imperial city, struck by plague in 430 BC"
+   },
+   {
+    "name": "Sparta",
+    "at": [
+     22.4297,
+     37.0755
+    ],
+    "role": "Leader of the Peloponnesian League"
+   },
+   {
+    "name": "Corcyra (Corfu)",
+    "at": [
+     19.92,
+     39.62
+    ],
+    "role": "Its dispute with Corinth starts the war; its civil war is analysed in Book 3"
+   },
+   {
+    "name": "Pylos and Sphacteria",
+    "at": [
+     21.67,
+     36.93
+    ],
+    "role": "Spartans surrender on the island in 425 BC, to the Greeks' astonishment"
+   },
+   {
+    "name": "Amphipolis",
+    "at": [
+     23.846,
+     40.823
+    ],
+    "role": "Thucydides fails to save it in 424 BC and is exiled"
+   },
+   {
+    "name": "Syracuse",
+    "at": [
+     15.2866,
+     37.0755
+    ],
+    "role": "The Athenian expedition to Sicily ends in disaster in 413 BC"
+   }
+  ],
+  "plot": "An Athenian general writes the history of the war between Athens and Sparta, which he expected from the start to be the greatest war ever. He analyses its causes, Spartan fear of growing Athenian power, and narrates the plague of Athens, the death of Pericles, the civil war in Corcyra, the Melian Dialogue and the catastrophic Athenian expedition to Sicily. The text breaks off in 411 BC, seven years before the end of the war.",
+  "why": "The founding text of political realism and of critical history, still studied by historians, generals and political scientists.",
+  "details": "Thucydides rejected myth and storytelling and claimed to give an exact account, though he admitted that the speeches he reports, like Pericles' Funeral Oration, give what each speaker would have needed to say. His clinical description of the plague, which he himself caught, and his account of the moral collapse of civil war are among the most admired passages in Greek prose. Hobbes translated him into English in 1629.",
+  "firstLine": {
+   "original": "Θουκυδίδης Ἀθηναῖος ξυνέγραψε τὸν πόλεμον τῶν Πελοποννησίων καὶ Ἀθηναίων, ὡς ἐπολέμησαν πρὸς ἀλλήλους",
+   "english": "Thucydides, an Athenian, wrote the history of the war between the Peloponnesians and the Athenians, how they fought against each other",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "κτῆμά τε ἐς αἰεὶ μᾶλλον ἢ ἀγώνισμα ἐς τὸ παραχρῆμα ἀκούειν ξύγκειται",
+   "english": "It is composed as a possession for all time rather than as a prize piece to be heard for the moment.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "pericles",
+    "name": "Pericles",
+    "role": "Athenian leader",
+    "text": "The statesman who leads Athens into the war and dies of the plague.",
+    "at": [
+     23.7275,
+     37.9838
+    ]
+   },
+   {
+    "id": "cleon",
+    "name": "Cleon",
+    "role": "demagogue",
+    "text": "Aggressive popular leader after Pericles."
+   },
+   {
+    "id": "alcibiades",
+    "name": "Alcibiades",
+    "role": "general",
+    "text": "Brilliant, unscrupulous champion of the Sicilian expedition, who defects to Sparta."
+   },
+   {
+    "id": "nicias",
+    "name": "Nicias",
+    "role": "general",
+    "text": "Cautious commander who dies in Sicily.",
+    "at": [
+     15.2866,
+     37.0755
+    ]
+   },
+   {
+    "id": "brasidas",
+    "name": "Brasidas",
+    "role": "Spartan general",
+    "text": "Takes Amphipolis and dies defending it.",
+    "at": [
+     23.846,
+     40.823
+    ]
+   }
+  ],
+  "themes": [
+   "power",
+   "war",
+   "democracy",
+   "human nature",
+   "fear"
+  ],
+  "wiki": "History of the Peloponnesian War",
+  "era": "antiquity"
+ },
+ {
+  "id": "thucydides--funeral-oration",
+  "author": "thucydides",
+  "title": "Pericles' Funeral Oration (History, Book 2)",
+  "language": "Ancient Greek (Attic)",
+  "year": "-0400",
+  "yearApprox": true,
+  "genre": "history",
+  "forms": [
+   "prose"
+  ],
+  "movements": [
+   "classical-greek"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Kerameikos, Athens",
+   "at": [
+    23.7186,
+    37.9781
+   ],
+   "country": "GRC",
+   "from": "-0430",
+   "approx": true,
+   "text": "The public cemetery outside the walls of Athens, winter 431/430 BC, at the funeral of the first year's war dead."
+  },
+  "plot": "At the state funeral for the Athenians killed in the first year of the war, Pericles praises not so much the dead as the city they died for: a democracy open to all, where citizens love beauty without extravagance and wisdom without softness. He urges the living to become lovers of Athens, and ends with brief words to the families.",
+  "why": "The most famous praise of democracy in antiquity, echoed in Lincoln's Gettysburg Address.",
+  "details": "Thucydides places it just before his account of the plague that devastated Athens, a stark contrast. Whether the words are Pericles' or Thucydides' own is debated, since he admitted to reconstructing speeches. Pericles calls Athens 'an education to Greece' and tells the widows that the greatest glory for a woman is to be least talked about among men. Its ideals have been quoted by statesmen for two centuries.",
+  "quote": {
+   "original": "ἀνδρῶν γὰρ ἐπιφανῶν πᾶσα γῆ τάφος",
+   "english": "For famous men have the whole earth as their tomb.",
+   "translator": "pack",
+   "speaker": "pericles"
+  },
+  "characters": [
+   {
+    "id": "pericles",
+    "name": "Pericles",
+    "role": "speaker",
+    "text": "Leader of democratic Athens.",
+    "at": [
+     23.7186,
+     37.9781
+    ]
+   }
+  ],
+  "themes": [
+   "democracy",
+   "patriotism",
+   "mourning"
+  ],
+  "wiki": "Pericles' Funeral Oration",
+  "era": "antiquity"
+ },
+ {
+  "id": "thucydides--melian-dialogue",
+  "author": "thucydides",
+  "title": "The Melian Dialogue (History, Book 5)",
+  "language": "Ancient Greek (Attic)",
+  "year": "-0400",
+  "yearApprox": true,
+  "genre": "history",
+  "forms": [
+   "prose"
+  ],
+  "movements": [
+   "classical-greek"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Melos",
+   "at": [
+    24.4167,
+    36.7333
+   ],
+   "country": "GRC",
+   "from": "-0416",
+   "to": "-0416",
+   "text": "The island of Melos, neutral and of Spartan origin, besieged by an Athenian fleet in 416 BC."
+  },
+  "plot": "Athenian envoys tell the rulers of neutral Melos to submit to the Athenian empire. They refuse to argue about justice, saying that justice exists only between equals, while the strong do what they can; the Melians appeal to fairness, the gods and Spartan help. Melos refuses, is besieged and taken, the men are killed and the women and children enslaved.",
+  "why": "The classic text of realism in international relations, a chilling debate between power and justice.",
+  "details": "It is the only passage of the History written as a dramatic dialogue. Thucydides follows it immediately with the Sicilian expedition, as if hubris were about to be punished. Melos was a colony of Sparta that had tried to stay neutral. Euripides' Trojan Women, on the enslavement of women after a city's fall, was staged the following spring.",
+  "quote": {
+   "original": "δυνατὰ δὲ οἱ προύχοντες πράσσουσι καὶ οἱ ἀσθενεῖς ξυγχωροῦσιν",
+   "english": "The strong do what they have the power to do, and the weak accept it.",
+   "translator": "pack",
+   "speaker": "athenians"
+  },
+  "characters": [
+   {
+    "id": "athenians",
+    "name": "The Athenian envoys",
+    "role": "imperial power",
+    "text": "Argue that might makes right."
+   },
+   {
+    "id": "melians",
+    "name": "The Melian council",
+    "role": "defenders",
+    "text": "Trust in justice and hope.",
+    "at": [
+     24.4167,
+     36.7333
+    ]
+   }
+  ],
+  "themes": [
+   "power",
+   "justice",
+   "empire"
+  ],
+  "wiki": "Melian Dialogue",
+  "era": "antiquity"
+ },
+ {
+  "id": "plato--apology",
+  "author": "plato",
+  "title": "Apology of Socrates",
+  "original": "Ἀπολογία Σωκράτους",
+  "language": "Ancient Greek (Attic)",
+  "year": "-0390",
+  "yearApprox": true,
+  "genre": "philosophy",
+  "forms": [
+   "prose",
+   "first-person"
+  ],
+  "movements": [
+   "classical-greek"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Athens (law court)",
+   "at": [
+    23.7225,
+    37.9755
+   ],
+   "country": "GRC",
+   "from": "-0399",
+   "to": "-0399",
+   "text": "A popular court of 501 jurors in Athens, spring 399 BC."
+  },
+  "places": [
+   {
+    "name": "Athens",
+    "at": [
+     23.7225,
+     37.9755
+    ],
+    "role": "The court near the Agora where Socrates is tried"
+   },
+   {
+    "name": "Delphi",
+    "at": [
+     22.501,
+     38.4824
+    ],
+    "role": "The oracle told Chaerephon that no one was wiser than Socrates"
+   },
+   {
+    "name": "Potidaea",
+    "at": [
+     23.3333,
+     40.195
+    ],
+    "role": "Socrates recalls serving as a soldier there, at Amphipolis and at Delium"
+   }
+  ],
+  "plot": "Accused of corrupting the young and not believing in the gods of the city, Socrates speaks in his own defence. He explains that the Delphic oracle declared no one wiser than him, and that he found, by questioning politicians, poets and craftsmen, that his wisdom lay in knowing that he knew nothing. Found guilty, he proposes free meals in the town hall as his 'penalty', is condemned to death and calmly tells the jurors that no one knows whether death is a misfortune.",
+  "why": "The portrait of the philosopher as a man of conscience who prefers death to giving up his search for truth.",
+  "details": "Plato was present at the trial, as he says in the text, which purports to give Socrates' speech. Socrates calls himself a gadfly stinging a large, sluggish horse, the city of Athens. The jury voted by a narrow margin to convict him.",
+  "firstLine": {
+   "original": "Ὅτι μὲν ὑμεῖς, ὦ ἄνδρες Ἀθηναῖοι, πεπόνθατε ὑπὸ τῶν ἐμῶν κατηγόρων, οὐκ οἶδα",
+   "english": "How you, men of Athens, have been affected by my accusers, I do not know",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "ὁ δὲ ἀνεξέταστος βίος οὐ βιωτὸς ἀνθρώπῳ",
+   "english": "The unexamined life is not worth living for a human being.",
+   "translator": "pack",
+   "speaker": "socrates"
+  },
+  "characters": [
+   {
+    "id": "socrates",
+    "name": "Socrates",
+    "role": "defendant",
+    "text": "The seventy-year-old philosopher on trial for his life.",
+    "at": [
+     23.7225,
+     37.9755
+    ]
+   },
+   {
+    "id": "meletus",
+    "name": "Meletus",
+    "role": "accuser",
+    "text": "A young poet who brings the charge, cross-examined by Socrates."
+   }
+  ],
+  "themes": [
+   "wisdom",
+   "conscience",
+   "death",
+   "justice"
+  ],
+  "wiki": "Apology (Plato)",
+  "era": "antiquity"
+ },
+ {
+  "id": "plato--crito",
+  "author": "plato",
+  "title": "Crito",
+  "original": "Κρίτων",
+  "language": "Ancient Greek (Attic)",
+  "year": "-0390",
+  "yearApprox": true,
+  "genre": "philosophy",
+  "forms": [
+   "prose"
+  ],
+  "movements": [
+   "classical-greek"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Athens (prison)",
+   "at": [
+    23.7225,
+    37.9755
+   ],
+   "country": "GRC",
+   "from": "-0399",
+   "approx": true,
+   "text": "Socrates' prison cell in Athens at dawn, a few days before his execution."
+  },
+  "plot": "Socrates' old friend Crito visits him in prison and urges him to escape, since everything is arranged and his friends will be blamed for letting him die. Socrates argues that one must never do wrong, even in return for a wrong, and imagines the Laws of Athens addressing him: having lived all his life under them, he cannot break them now. He stays.",
+  "why": "A classic text on the duty to obey the law and on the social contract.",
+  "details": "The speech of the personified Laws is one of the earliest statements of the idea that citizens agree to the laws by choosing to live in a state. It opens at dawn with Crito waiting beside the sleeping Socrates, who has dreamed that a beautiful woman told him he would reach Phthia on the third day, a line from the Iliad meaning that his death is near.",
+  "characters": [
+   {
+    "id": "socrates",
+    "name": "Socrates",
+    "role": "prisoner",
+    "text": "Calm before his execution."
+   },
+   {
+    "id": "crito",
+    "name": "Crito",
+    "role": "friend",
+    "text": "A wealthy friend who has bribed the guards."
+   }
+  ],
+  "themes": [
+   "law",
+   "justice",
+   "citizenship"
+  ],
+  "wiki": "Crito",
+  "era": "antiquity"
+ },
+ {
+  "id": "plato--phaedo",
+  "author": "plato",
+  "title": "Phaedo",
+  "original": "Φαίδων",
+  "language": "Ancient Greek (Attic)",
+  "year": "-0380",
+  "yearApprox": true,
+  "genre": "philosophy",
+  "forms": [
+   "prose",
+   "frame-narrative"
+  ],
+  "movements": [
+   "classical-greek"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Athens (prison)",
+   "at": [
+    23.7225,
+    37.9755
+   ],
+   "country": "GRC",
+   "from": "-0399",
+   "approx": true,
+   "text": "Socrates' last day in prison in Athens, told afterwards by Phaedo to Echecrates at Phlius."
+  },
+  "places": [
+   {
+    "name": "Athens",
+    "at": [
+     23.7225,
+     37.9755
+    ],
+    "role": "The prison where Socrates drinks the hemlock"
+   },
+   {
+    "name": "Phlius",
+    "at": [
+     22.645,
+     37.844
+    ],
+    "role": "Phaedo tells the story to Echecrates in this Peloponnesian town"
+   },
+   {
+    "name": "Delos",
+    "at": [
+     25.2678,
+     37.3964
+    ],
+    "role": "Executions waited for the return of the sacred ship from Delos"
+   }
+  ],
+  "plot": "Phaedo tells how Socrates spent his last day talking with his friends about the immortality of the soul, arguing that philosophy is a preparation for death. After describing the myth of the true earth and the fate of souls, he bathes, takes leave of his family and drinks the hemlock calmly. As the cold rises through his body, he reminds Crito that they owe a cock to Asclepius.",
+  "why": "The death of Socrates, the founding scene of Western philosophy, and a key text on the soul and the theory of Forms.",
+  "details": "Plato notes that he himself was absent, being ill. The description of the poison's effects is famous for its serenity. Satie set extracts in Socrate (1918), and Jacques-Louis David painted The Death of Socrates (1787) from it. Its arguments for the immortality of the soul, from recollection, from opposites and from the theory of Forms, made it a key text for Neoplatonists and Christian thinkers.",
+  "quote": {
+   "original": "ὦ Κρίτων, ἔφη, τῷ Ἀσκληπιῷ ὀφείλομεν ἀλεκτρυόνα· ἀλλὰ ἀπόδοτε καὶ μὴ ἀμελήσητε.",
+   "english": "Crito, he said, we owe a cock to Asclepius; pay it and do not neglect it.",
+   "translator": "pack",
+   "speaker": "socrates"
+  },
+  "characters": [
+   {
+    "id": "socrates",
+    "name": "Socrates",
+    "role": "protagonist",
+    "text": "Spends his last hours arguing for the immortality of the soul.",
+    "at": [
+     23.7225,
+     37.9755
+    ]
+   },
+   {
+    "id": "phaedo",
+    "name": "Phaedo",
+    "role": "narrator",
+    "text": "A young friend of Socrates from Elis."
+   },
+   {
+    "id": "crito",
+    "name": "Crito",
+    "role": "friend",
+    "text": "Hears Socrates' last words."
+   },
+   {
+    "id": "simmias",
+    "name": "Simmias and Cebes",
+    "role": "interlocutors",
+    "text": "Two Theban friends who raise objections."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "symphonic",
+    "composer": "satie",
+    "title": "Socrate"
+   }
+  ],
+  "themes": [
+   "death",
+   "the soul",
+   "philosophy"
+  ],
+  "wiki": "Phaedo",
+  "era": "antiquity"
+ },
+ {
+  "id": "plato--symposium",
+  "author": "plato",
+  "title": "Symposium",
+  "original": "Συμπόσιον (Symposion)",
+  "language": "Ancient Greek (Attic)",
+  "year": "-0380",
+  "yearApprox": true,
+  "genre": "philosophy",
+  "forms": [
+   "prose",
+   "frame-narrative",
+   "multiple-narrators"
+  ],
+  "movements": [
+   "classical-greek"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Athens (house of Agathon)",
+   "at": [
+    23.7275,
+    37.9838
+   ],
+   "country": "GRC",
+   "from": "-0416",
+   "to": "-0416",
+   "text": "A drinking party at the house of the poet Agathon, celebrating his first tragic victory in 416 BC."
+  },
+  "places": [
+   {
+    "name": "Athens",
+    "at": [
+     23.7275,
+     37.9838
+    ],
+    "role": "Agathon's house"
+   },
+   {
+    "name": "Mantinea",
+    "at": [
+     22.3933,
+     37.6167
+    ],
+    "role": "Home of Diotima, the wise woman who taught Socrates about love"
+   },
+   {
+    "name": "Potidaea",
+    "at": [
+     23.3333,
+     40.195
+    ],
+    "role": "Alcibiades recounts Socrates' endurance and courage on campaign there"
+   }
+  ],
+  "plot": "At a party for the poet Agathon, the guests agree to make speeches in praise of Love (Eros). Aristophanes tells the comic myth of the original double humans, split in two by Zeus, who search for their other half; Socrates reports what the priestess Diotima taught him, that love rises from desire for a beautiful body to the love of Beauty itself. Drunken Alcibiades bursts in and gives a speech in praise of Socrates.",
+  "why": "The most famous dialogue on love in Western literature, source of the idea of 'Platonic love' and of the 'other half'.",
+  "details": "The story is told at several removes, by Apollodorus who heard it from Aristodemus. Bernstein's Serenade after Plato's Symposium (1954) has a movement for each speaker, and Satie's Socrate opens with Alcibiades' praise of Socrates. Aristophanes' myth of humans cut in half, searching for their other half, is the origin of the idea of the soulmate. Diotima's 'ladder of love' shaped Renaissance Neoplatonism.",
+  "characters": [
+   {
+    "id": "socrates",
+    "name": "Socrates",
+    "role": "speaker",
+    "text": "Reports Diotima's teaching on love."
+   },
+   {
+    "id": "aristophanes",
+    "name": "Aristophanes",
+    "role": "speaker",
+    "text": "The comic poet, with a fable of split humans."
+   },
+   {
+    "id": "alcibiades",
+    "name": "Alcibiades",
+    "role": "late guest",
+    "text": "Arrives drunk and praises Socrates."
+   },
+   {
+    "id": "diotima",
+    "name": "Diotima",
+    "role": "teacher",
+    "text": "A wise woman of Mantinea.",
+    "at": [
+     22.3933,
+     37.6167
+    ]
+   },
+   {
+    "id": "agathon",
+    "name": "Agathon",
+    "role": "host",
+    "text": "The tragic poet whose victory is celebrated."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "symphonic",
+    "composer": "bernstein",
+    "title": "Serenade after Plato's Symposium"
+   },
+   {
+    "kind": "symphonic",
+    "composer": "satie",
+    "title": "Socrate"
+   }
+  ],
+  "themes": [
+   "love",
+   "beauty",
+   "desire",
+   "philosophy"
+  ],
+  "wiki": "Symposium (Plato)",
+  "era": "antiquity"
+ },
+ {
+  "id": "plato--republic",
+  "author": "plato",
+  "title": "The Republic",
+  "original": "Πολιτεία (Politeia)",
+  "language": "Ancient Greek (Attic)",
+  "year": "-0375",
+  "yearApprox": true,
+  "genre": "philosophy",
+  "forms": [
+   "prose",
+   "first-person",
+   "allegory"
+  ],
+  "movements": [
+   "classical-greek"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Piraeus",
+   "at": [
+    23.647,
+    37.942
+   ],
+   "country": "GRC",
+   "text": "The house of the old merchant Cephalus in the Piraeus, the port of Athens, during a festival of the goddess Bendis."
+  },
+  "places": [
+   {
+    "name": "Piraeus",
+    "at": [
+     23.647,
+     37.942
+    ],
+    "role": "Socrates goes down to the port for the festival"
+   },
+   {
+    "name": "Athens",
+    "at": [
+     23.7275,
+     37.9838
+    ],
+    "role": "The city whose democracy the dialogue implicitly criticises"
+   }
+  ],
+  "plot": "Socrates and his companions ask what justice is and whether the just man is happier than the unjust. To find out, they imagine an ideal city ruled by philosopher-kings, guarded by an educated class without private property or families, from which poets are banished. Socrates presents the allegory of the cave, in which prisoners take shadows for reality, and ends with the myth of Er, a soldier who returns from the dead to tell of the soul's reward.",
+  "why": "The most influential work of political philosophy ever written, which introduced the cave, the philosopher-king and the Ring of Gyges.",
+  "details": "Its ten books range over ethics, education, psychology, art and metaphysics. Thrasymachus's claim that justice is the advantage of the stronger opens the debate. Critics from Aristotle to Karl Popper have attacked its authoritarian city, while utopias from More onward are its descendants.",
+  "firstLine": {
+   "original": "Κατέβην χθὲς εἰς Πειραιᾶ μετὰ Γλαύκωνος τοῦ Ἀρίστωνος",
+   "english": "I went down yesterday to the Piraeus with Glaucon, son of Ariston",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "socrates",
+    "name": "Socrates",
+    "role": "narrator",
+    "text": "Leads the inquiry into justice."
+   },
+   {
+    "id": "thrasymachus",
+    "name": "Thrasymachus",
+    "role": "sophist",
+    "text": "Argues that justice is the interest of the stronger."
+   },
+   {
+    "id": "glaucon",
+    "name": "Glaucon",
+    "role": "interlocutor",
+    "text": "Plato's brother, who tells the story of the Ring of Gyges."
+   },
+   {
+    "id": "cephalus",
+    "name": "Cephalus",
+    "role": "host",
+    "text": "An old, wealthy man who opens the discussion.",
+    "at": [
+     23.647,
+     37.942
+    ]
+   }
+  ],
+  "themes": [
+   "justice",
+   "the ideal state",
+   "education",
+   "knowledge",
+   "the soul"
+  ],
+  "wiki": "Republic (Plato)",
+  "era": "antiquity"
+ },
+ {
+  "id": "plato--phaedrus",
+  "author": "plato",
+  "title": "Phaedrus",
+  "original": "Φαῖδρος",
+  "language": "Ancient Greek (Attic)",
+  "year": "-0370",
+  "yearApprox": true,
+  "genre": "philosophy",
+  "forms": [
+   "prose",
+   "allegory"
+  ],
+  "movements": [
+   "classical-greek"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Banks of the Ilissus, Athens",
+   "at": [
+    23.736,
+    37.968
+   ],
+   "country": "GRC",
+   "text": "Under a plane tree by the river Ilissus outside the walls of Athens on a hot summer day."
+  },
+  "places": [
+   {
+    "name": "Ilissus river",
+    "at": [
+     23.736,
+     37.968
+    ],
+    "role": "The idyllic spot where they sit, one of the few rural settings in Plato"
+   },
+   {
+    "name": "Naucratis (Egypt)",
+    "at": [
+     30.61,
+     30.9
+    ],
+    "role": "Socrates places near Naucratis the god Theuth, who offers the invention of writing to the Egyptian king Thamus"
+   }
+  ],
+  "plot": "Socrates walks outside the city with young Phaedrus, who reads him a speech on love by the orator Lysias. Socrates answers with two speeches of his own, the second describing the soul as a charioteer driving a winged pair of horses, one noble and one unruly, and love as a divine madness. They then discuss good and bad rhetoric and the dangers of writing, which weakens memory.",
+  "why": "Source of the chariot allegory of the soul and of the famous critique of writing, much discussed by modern thinkers such as Derrida.",
+  "details": "It is the only dialogue in which Socrates leaves the city for the countryside, and ends with his prayer to Pan. The myth of the charioteer, whose winged soul glimpsed the Forms before falling into a body, explains love as the memory of beauty. The myth of Theuth argues that writing produces the appearance of wisdom rather than wisdom itself.",
+  "characters": [
+   {
+    "id": "socrates",
+    "name": "Socrates",
+    "role": "speaker",
+    "text": "Unusually inspired by the countryside."
+   },
+   {
+    "id": "phaedrus",
+    "name": "Phaedrus",
+    "role": "young friend",
+    "text": "A lover of speeches."
+   }
+  ],
+  "themes": [
+   "love",
+   "the soul",
+   "rhetoric",
+   "writing"
+  ],
+  "wiki": "Phaedrus (dialogue)",
+  "era": "antiquity"
+ },
+ {
+  "id": "plato--timaeus-critias",
+  "author": "plato",
+  "title": "Timaeus and Critias (the Atlantis dialogues)",
+  "original": "Τίμαιος, Κριτίας",
+  "language": "Ancient Greek (Attic)",
+  "year": "-0360",
+  "yearApprox": true,
+  "genre": "philosophy",
+  "forms": [
+   "prose"
+  ],
+  "movements": [
+   "classical-greek"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Atlantis, beyond the Pillars of Heracles (imaginary)",
+   "at": [
+    -5.6,
+    35.95
+   ],
+   "approx": true,
+   "text": "Athens and the imaginary island of Atlantis 'beyond the Pillars of Heracles' some 9,000 years before Solon; the Strait of Gibraltar stands in for it."
+  },
+  "places": [
+   {
+    "name": "Sais (Egypt)",
+    "at": [
+     30.768,
+     30.965
+    ],
+    "role": "Egyptian priests tell Solon the story of Atlantis"
+   },
+   {
+    "name": "Strait of Gibraltar (Pillars of Heracles)",
+    "at": [
+     -5.6,
+     35.95
+    ],
+    "role": "Atlantis lay in the sea beyond them"
+   },
+   {
+    "name": "Athens",
+    "at": [
+     23.7275,
+     37.9838
+    ],
+    "role": "Ancient Athens defeated Atlantis before both were struck by catastrophe"
+   }
+  ],
+  "plot": "Critias tells a story Solon heard from priests at Sais in Egypt: nine thousand years earlier, a mighty island empire, Atlantis, lying beyond the Pillars of Heracles, attacked the Mediterranean and was defeated by ancient Athens, before the island sank into the sea in a single day and night. Timaeus gives an account of the creation of the cosmos by a divine craftsman. The Critias, describing Atlantis in detail, breaks off unfinished.",
+  "why": "The origin of the legend of Atlantis, and in the Timaeus the most influential account of cosmology in antiquity and the Middle Ages.",
+  "details": "Most scholars regard Atlantis as Plato's invention, a political allegory of an arrogant sea power. The Timaeus was the only work of Plato widely read in Latin in the early Middle Ages, in Calcidius's translation. The Timaeus describes the world as a living being made by a divine craftsman from four elements built of geometrical solids. In Raphael's School of Athens, Plato holds a copy of the Timaeus.",
+  "characters": [
+   {
+    "id": "critias",
+    "name": "Critias",
+    "role": "narrator",
+    "text": "Tells the story of Atlantis."
+   },
+   {
+    "id": "timaeus",
+    "name": "Timaeus of Locri",
+    "role": "cosmologist",
+    "text": "Explains the making of the universe."
+   }
+  ],
+  "themes": [
+   "creation",
+   "utopia",
+   "catastrophe",
+   "myth"
+  ],
+  "wiki": "Atlantis",
+  "era": "antiquity"
+ },
+ {
+  "id": "aristotle--poetics",
+  "author": "aristotle",
+  "title": "Poetics",
+  "original": "Περὶ ποιητικῆς (Peri poietikes)",
+  "language": "Ancient Greek (Attic)",
+  "year": "-0335",
+  "yearApprox": true,
+  "genre": "philosophy",
+  "forms": [
+   "prose"
+  ],
+  "movements": [
+   "classical-greek"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Lyceum, Athens",
+   "at": [
+    23.7445,
+    37.9752
+   ],
+   "country": "GRC",
+   "text": "Lecture notes from Aristotle's school, the Lyceum, in Athens."
+  },
+  "plot": "Aristotle analyses poetry as imitation (mimesis) and defines tragedy as the imitation of a serious, complete action that through pity and fear brings about the catharsis of such emotions. Plot is the soul of tragedy; the best plots turn on reversal and recognition and on a hero who falls through an error (hamartia) rather than wickedness, with Sophocles' Oedipus as the model. He also compares tragedy and epic.",
+  "why": "The founding text of literary theory, whose terms, catharsis, mimesis, hamartia, are still used, and whose rules shaped European drama for centuries.",
+  "details": "The surviving text covers tragedy and epic; a second book on comedy is lost, a loss at the heart of Umberto Eco's The Name of the Rose. Renaissance critics derived the 'three unities' from it, though Aristotle insisted only on unity of action. Its terse style suggests lecture notes.",
+  "firstLine": {
+   "original": "Περὶ ποιητικῆς αὐτῆς τε καὶ τῶν εἰδῶν αὐτῆς",
+   "english": "Concerning the art of poetry itself and its kinds",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "ἔστιν οὖν τραγῳδία μίμησις πράξεως σπουδαίας καὶ τελείας μέγεθος ἐχούσης",
+   "english": "Tragedy, then, is an imitation of an action that is serious and complete, having magnitude",
+   "translator": "pack"
+  },
+  "themes": [
+   "poetry",
+   "tragedy",
+   "imitation",
+   "catharsis"
+  ],
+  "wiki": "Poetics (Aristotle)",
+  "era": "antiquity"
+ },
+ {
+  "id": "aristotle--nicomachean-ethics",
+  "author": "aristotle",
+  "title": "Nicomachean Ethics",
+  "original": "Ἠθικὰ Νικομάχεια (Ethika Nikomacheia)",
+  "language": "Ancient Greek (Attic)",
+  "year": "-0330",
+  "yearApprox": true,
+  "genre": "philosophy",
+  "forms": [
+   "prose"
+  ],
+  "movements": [
+   "classical-greek"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Lyceum, Athens",
+   "at": [
+    23.7445,
+    37.9752
+   ],
+   "country": "GRC"
+  },
+  "plot": "Aristotle asks what the highest human good is and answers: happiness or flourishing (eudaimonia), an activity of the soul in accordance with virtue over a complete life. Virtues of character are habits that hit the mean between excess and deficiency, as courage lies between cowardice and rashness. He discusses justice, practical wisdom, pleasure and, at length, friendship, and ends by praising the contemplative life.",
+  "why": "The most influential work of Western ethics, the basis of 'virtue ethics' and of the doctrine of the golden mean.",
+  "details": "It is traditionally said to be named after Aristotle's son Nicomachus, who may have edited it. Thomas Aquinas wrote a commentary that made it central to medieval thought. Its books on friendship distinguish friendships of utility, of pleasure and of virtue. Its idea that we become just by doing just acts, as builders become builders by building, makes character a matter of habit.",
+  "firstLine": {
+   "original": "Πᾶσα τέχνη καὶ πᾶσα μέθοδος, ὁμοίως δὲ πρᾶξίς τε καὶ προαίρεσις, ἀγαθοῦ τινὸς ἐφίεσθαι δοκεῖ",
+   "english": "Every art and every inquiry, and likewise every action and choice, seems to aim at some good",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "μία γὰρ χελιδὼν ἔαρ οὐ ποιεῖ",
+   "english": "For one swallow does not make a spring.",
+   "translator": "pack"
+  },
+  "themes": [
+   "happiness",
+   "virtue",
+   "friendship",
+   "the mean"
+  ],
+  "wiki": "Nicomachean Ethics",
+  "era": "antiquity"
+ },
+ {
+  "id": "aristotle--politics",
+  "author": "aristotle",
+  "title": "Politics",
+  "original": "Πολιτικά (Politika)",
+  "language": "Ancient Greek (Attic)",
+  "year": "-0330",
+  "yearApprox": true,
+  "genre": "philosophy",
+  "forms": [
+   "prose"
+  ],
+  "movements": [
+   "classical-greek"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Lyceum, Athens",
+   "at": [
+    23.7445,
+    37.9752
+   ],
+   "country": "GRC"
+  },
+  "places": [
+   {
+    "name": "Sparta",
+    "at": [
+     22.4297,
+     37.0755
+    ],
+    "role": "Aristotle criticises its constitution"
+   },
+   {
+    "name": "Crete and Carthage",
+    "at": [
+     10.3233,
+     36.8528
+    ],
+    "role": "Constitutions he compares with Sparta's; Carthage is the only non-Greek one"
+   }
+  ],
+  "plot": "Aristotle argues that the city-state exists by nature and that man is by nature a political animal. He discusses the household and slavery, criticises Plato's Republic, classifies constitutions into kingship, aristocracy and polity and their corrupt forms, tyranny, oligarchy and democracy, and studies what causes revolutions and what makes the best state.",
+  "why": "The founding work of political science, with its classification of governments and its defence of a mixed constitution.",
+  "details": "Aristotle's school collected the constitutions of 158 states; only the Constitution of the Athenians survives, recovered on a papyrus published in 1891. His defence of natural slavery was used and contested for centuries. Aristotle argues that the best practicable state is a 'polity' with a large middle class, mixing democracy and oligarchy. William of Moerbeke's Latin translation in the 13th century made it a central text of medieval political thought.",
+  "quote": {
+   "original": "ὁ ἄνθρωπος φύσει πολιτικὸν ζῷον",
+   "english": "Man is by nature a political animal.",
+   "translator": "pack"
+  },
+  "themes": [
+   "the state",
+   "constitutions",
+   "citizenship",
+   "justice"
+  ],
+  "wiki": "Politics (Aristotle)",
+  "era": "antiquity"
+ },
+ {
+  "id": "theocritus--idylls",
+  "author": "theocritus",
+  "title": "Idylls",
+  "original": "Εἰδύλλια (Eidyllia)",
+  "language": "Ancient Greek (Doric)",
+  "year": "-0270",
+  "yearApprox": true,
+  "published": {
+   "place": "Alexandria",
+   "at": [
+    29.9187,
+    31.2001
+   ]
+  },
+  "genre": "poetry-collection",
+  "forms": [
+   "dactylic-hexameter"
+  ],
+  "movements": [
+   "classical-greek"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Sicily",
+   "at": [
+    14.9934,
+    37.751
+   ],
+   "country": "ITA",
+   "text": "The hills of Sicily and southern Italy, the island of Kos and the streets of Alexandria."
+  },
+  "places": [
+   {
+    "name": "Mount Etna",
+    "at": [
+     14.9934,
+     37.751
+    ],
+    "role": "The Cyclops Polyphemus sings his love for the sea nymph Galatea (Idyll 11)"
+   },
+   {
+    "name": "Syracuse",
+    "at": [
+     15.2866,
+     37.0755
+    ],
+    "role": "Theocritus's home city"
+   },
+   {
+    "name": "Kos",
+    "at": [
+     27.2877,
+     36.8932
+    ],
+    "role": "Idyll 7 describes a harvest festival on the island"
+   },
+   {
+    "name": "Alexandria",
+    "at": [
+     29.9187,
+     31.2001
+    ],
+    "role": "Two Syracusan housewives push through the crowds to the festival of Adonis (Idyll 15)"
+   }
+  ],
+  "plot": "About thirty short poems, many of them pastoral: shepherds and goatherds hold singing contests, mourn the dying herdsman Daphnis and complain of love. Others are miniature dramas and myths, like the Cyclops Polyphemus singing his hopeless love for Galatea, a sorceress casting spells to win back her lover, and two chattering women at a royal festival in Alexandria.",
+  "why": "The invention of pastoral poetry, imitated by Virgil's Eclogues and through him by every pastoral poet from Sannazaro to Milton's Lycidas.",
+  "details": "Theocritus worked at the court of Ptolemy II in Alexandria. Not all the poems in the collection are his. The word 'idyll', meaning a small picture, gave English its word for a peaceful rural scene. In Idyll 1 the detailed description of a carved wooden cup became a model for later descriptions of works of art in poetry. Idyll 15 is a vivid mime of city life in Ptolemaic Alexandria.",
+  "firstLine": {
+   "original": "Ἁδύ τι τὸ ψιθύρισμα καὶ ἁ πίτυς, αἰπόλε, τήνα",
+   "english": "Sweet is the whispering of that pine, goatherd",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "thyrsis",
+    "name": "Thyrsis",
+    "role": "shepherd singer",
+    "text": "Sings the death of Daphnis in Idyll 1."
+   },
+   {
+    "id": "polyphemus",
+    "name": "Polyphemus",
+    "role": "lovesick Cyclops",
+    "text": "Tries to woo the sea nymph Galatea with song.",
+    "at": [
+     14.9934,
+     37.751
+    ]
+   },
+   {
+    "id": "praxinoa",
+    "name": "Praxinoa and Gorgo",
+    "role": "Syracusan housewives",
+    "text": "Chatter their way to the Adonis festival in Alexandria.",
+    "at": [
+     29.9187,
+     31.2001
+    ]
+   }
+  ],
+  "themes": [
+   "pastoral",
+   "love",
+   "song",
+   "nature"
+  ],
+  "wiki": "Idylls (Theocritus)",
+  "era": "antiquity"
+ },
+ {
+  "id": "apollonius--argonautica",
+  "author": "apollonius",
+  "title": "Argonautica",
+  "original": "Ἀργοναυτικά (Argonautika)",
+  "language": "Ancient Greek",
+  "year": "-0250",
+  "yearApprox": true,
+  "published": {
+   "place": "Alexandria",
+   "at": [
+    29.9187,
+    31.2001
+   ]
+  },
+  "genre": "epic",
+  "forms": [
+   "dactylic-hexameter",
+   "verse"
+  ],
+  "movements": [
+   "classical-greek"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "From Iolcus to Colchis",
+   "at": [
+    42.7,
+    42.2679
+   ],
+   "country": "GEO",
+   "approx": true,
+   "text": "The voyage of the Argo in the generation before the Trojan War, from Iolcus in Thessaly to Colchis at the eastern end of the Black Sea and back."
+  },
+  "places": [
+   {
+    "name": "Iolcus (Volos)",
+    "at": [
+     22.9444,
+     39.3622
+    ],
+    "role": "King Pelias sends Jason for the Golden Fleece"
+   },
+   {
+    "name": "Lemnos",
+    "at": [
+     25.0626,
+     39.876
+    ],
+    "role": "An island of women who have killed their men"
+   },
+   {
+    "name": "Bosporus (Clashing Rocks)",
+    "at": [
+     29.13,
+     41.23
+    ],
+    "role": "The Argo passes the Symplegades at the entrance to the Black Sea"
+   },
+   {
+    "name": "Colchis (Kutaisi)",
+    "at": [
+     42.7,
+     42.2679
+    ],
+    "role": "Kingdom of Aeetes, guardian of the Fleece"
+   },
+   {
+    "name": "Corfu (Drepane)",
+    "at": [
+     19.92,
+     39.62
+    ],
+    "role": "Jason and Medea marry among the Phaeacians"
+   }
+  ],
+  "plot": "Sent by King Pelias to fetch the Golden Fleece, Jason sails from Iolcus in the Argo with heroes including Heracles, Orpheus and Castor and Pollux. After adventures on Lemnos and the Black Sea, they reach Colchis, where the king's daughter Medea, struck by Eros, helps Jason yoke fire-breathing bulls and put the serpent guarding the Fleece to sleep. They flee, Medea arranges the murder of her brother, and the Argonauts return by a fantastic route across rivers and seas to Greece.",
+  "why": "The great Hellenistic epic and the first to place a woman's love at the centre, a major model for Virgil's Dido.",
+  "details": "Apollonius was head of the Library of Alexandria. His learned poem is full of geography, myth and the origins of cults and place names, and its psychological portrait of Medea's love in Book 3 is its most admired part. The return journey follows ancient beliefs that the Danube connected the Black Sea with the Adriatic.",
+  "firstLine": {
+   "original": "Ἀρχόμενος σέο, Φοῖβε, παλαιγενέων κλέα φωτῶν / μνήσομαι",
+   "english": "Beginning with you, Phoebus, I will recall the famous deeds of men of long ago",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "jason",
+    "name": "Jason",
+    "role": "leader",
+    "text": "An uncertain, diplomatic hero who depends on Medea.",
+    "at": [
+     22.9444,
+     39.3622
+    ]
+   },
+   {
+    "id": "medea",
+    "name": "Medea",
+    "role": "princess and sorceress",
+    "text": "Torn between her family and her love for Jason.",
+    "at": [
+     42.7,
+     42.2679
+    ]
+   },
+   {
+    "id": "heracles",
+    "name": "Heracles",
+    "role": "hero",
+    "text": "Left behind in Mysia while searching for his lost companion Hylas."
+   }
+  ],
+  "journey": [
+   {
+    "place": "Iolcus (Pagasae)",
+    "at": [
+     22.9444,
+     39.3622
+    ],
+    "text": "The Argo is launched from the bay of Pagasae."
+   },
+   {
+    "place": "Lemnos",
+    "at": [
+     25.0626,
+     39.876
+    ],
+    "text": "The Argonauts stay with Queen Hypsipyle and the women of Lemnos."
+   },
+   {
+    "place": "Cyzicus",
+    "at": [
+     27.887,
+     40.388
+    ],
+    "text": "They accidentally kill their host, King Cyzicus, in a night battle."
+   },
+   {
+    "place": "Cius (Mysia)",
+    "at": [
+     29.16,
+     40.43
+    ],
+    "text": "Hylas is carried off by a water nymph and Heracles is left behind."
+   },
+   {
+    "place": "Bosporus shore (home of Phineus)",
+    "at": [
+     29.07,
+     41.18
+    ],
+    "text": "They free the blind prophet Phineus from the Harpies, and he tells them the way ahead."
+   },
+   {
+    "place": "Bosporus (Symplegades)",
+    "at": [
+     29.13,
+     41.23
+    ],
+    "text": "A dove shows the way through the Clashing Rocks."
+   },
+   {
+    "place": "Colchis (Aia)",
+    "at": [
+     42.7,
+     42.2679
+    ],
+    "text": "Jason wins the Fleece with Medea's help."
+   },
+   {
+    "place": "Mouth of the Danube (Istros)",
+    "at": [
+     29.6,
+     45.2
+    ],
+    "text": "Fleeing the Colchians, they enter the Istros."
+   },
+   {
+    "place": "Po (Eridanus)",
+    "at": [
+     12.5,
+     44.95
+    ],
+    "text": "Through the river where Phaethon fell."
+   },
+   {
+    "place": "Rhône (Rhodanus)",
+    "at": [
+     4.8,
+     43.5
+    ],
+    "text": "Down the Rhône to the Tyrrhenian Sea."
+   },
+   {
+    "place": "Monte Circeo (Aeaea)",
+    "at": [
+     13.0507,
+     41.2367
+    ],
+    "text": "Circe purifies Jason and Medea of the murder of Apsyrtus."
+   },
+   {
+    "place": "Strait of Messina",
+    "at": [
+     15.63,
+     38.25
+    ],
+    "text": "Thetis and the Nereids guide them past Scylla, Charybdis and the Wandering Rocks."
+   },
+   {
+    "place": "Corfu (Drepane)",
+    "at": [
+     19.92,
+     39.62
+    ],
+    "text": "Jason and Medea marry in a cave of the Phaeacians."
+   },
+   {
+    "place": "Lake Tritonis (Libya)",
+    "at": [
+     8.4,
+     33.7
+    ],
+    "text": "Blown to the Libyan desert, they carry the Argo overland for twelve days."
+   },
+   {
+    "place": "Crete",
+    "at": [
+     24.8,
+     35.24
+    ],
+    "text": "Medea destroys the bronze giant Talos."
+   },
+   {
+    "place": "Iolcus (Pagasae)",
+    "at": [
+     22.9444,
+     39.3622
+    ],
+    "text": "Home with the Fleece."
+   }
+  ],
+  "themes": [
+   "love",
+   "heroism",
+   "adventure",
+   "magic",
+   "geography"
+  ],
+  "wiki": "Argonautica",
+  "era": "antiquity"
+ },
+ {
+  "id": "anon--alexander-romance",
+  "author": "anon",
+  "tradition": "Greek (Pseudo-Callisthenes)",
+  "title": "The Alexander Romance",
+  "language": "Ancient Greek",
+  "year": "0300",
+  "yearApprox": true,
+  "genre": "adventure",
+  "forms": [
+   "prose",
+   "epistolary"
+  ],
+  "movements": [
+   "classical-greek"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "From Macedonia to India",
+   "at": [
+    44.4209,
+    32.5364
+   ],
+   "country": "IRQ",
+   "from": "-0356",
+   "to": "-0323",
+   "text": "The life of Alexander the Great (356-323 BC), from his birth in Pella to his death in Babylon, mixed with marvels at the ends of the earth."
+  },
+  "places": [
+   {
+    "name": "Pella",
+    "at": [
+     22.5222,
+     40.7556
+    ],
+    "role": "Capital of Macedonia, where Alexander is born"
+   },
+   {
+    "name": "Siwa Oasis",
+    "at": [
+     25.5195,
+     29.2032
+    ],
+    "role": "Alexander consults the oracle of Ammon"
+   },
+   {
+    "name": "Alexandria",
+    "at": [
+     29.9187,
+     31.2001
+    ],
+    "role": "The city he founds, where his body will rest"
+   },
+   {
+    "name": "Persepolis",
+    "at": [
+     52.8916,
+     29.9355
+    ],
+    "role": "Capital of Darius's Persia"
+   },
+   {
+    "name": "Hydaspes (Jhelum)",
+    "at": [
+     73.5,
+     32.9
+    ],
+    "role": "He defeats King Porus in India"
+   },
+   {
+    "name": "Babylon",
+    "at": [
+     44.4209,
+     32.5364
+    ],
+    "role": "Where he dies, poisoned in this version"
+   }
+  ],
+  "plot": "In this legendary life, Alexander is the son of Queen Olympias and the exiled Egyptian king and magician Nectanebo. He tames Bucephalus, conquers Persia and India, corresponds with Darius, Porus and the Brahmans, and meets Queen Candace. In letters to his mother and Aristotle he describes wonders: descending into the sea in a glass bell, flying with griffins, and talking trees that foretell his death, which comes by poison in Babylon.",
+  "why": "After the Bible, perhaps the most widely translated story of the pre-modern world, retold in Latin, Syriac, Armenian, Persian, Arabic, Ethiopic, Hebrew and every medieval European language.",
+  "details": "The Greek text, falsely attributed to Alexander's historian Callisthenes, took shape in Egypt around the 3rd century AD from earlier materials. It shaped the image of Alexander as Iskandar in Ferdowsi's Shahnameh and Nizami's Iskandarnameh, and as Dhul-Qarnayn in Islamic tradition, as well as the medieval French Roman d'Alexandre, whose twelve-syllable lines gave the alexandrine its name.",
+  "characters": [
+   {
+    "id": "alexander",
+    "name": "Alexander",
+    "role": "protagonist",
+    "text": "The conqueror who seeks the ends of the earth and immortality.",
+    "at": [
+     22.5222,
+     40.7556
+    ]
+   },
+   {
+    "id": "olympias",
+    "name": "Olympias",
+    "role": "mother",
+    "text": "Queen of Macedonia."
+   },
+   {
+    "id": "nectanebo",
+    "name": "Nectanebo",
+    "role": "magician-father",
+    "text": "Last native king of Egypt, who seduces Olympias in the guise of a god."
+   }
+  ],
+  "journey": [
+   {
+    "place": "Pella",
+    "at": [
+     22.5222,
+     40.7556
+    ],
+    "text": "Birth and youth of Alexander."
+   },
+   {
+    "place": "Siwa Oasis",
+    "at": [
+     25.5195,
+     29.2032
+    ],
+    "text": "The oracle of Ammon."
+   },
+   {
+    "place": "Alexandria",
+    "at": [
+     29.9187,
+     31.2001
+    ],
+    "text": "He founds the city."
+   },
+   {
+    "place": "Persepolis",
+    "at": [
+     52.8916,
+     29.9355
+    ],
+    "text": "Victory over Darius."
+   },
+   {
+    "place": "Hydaspes (Jhelum)",
+    "at": [
+     73.5,
+     32.9
+    ],
+    "text": "Battle with Porus and the marvels of India."
+   },
+   {
+    "place": "Babylon",
+    "at": [
+     44.4209,
+     32.5364
+    ],
+    "text": "Death of Alexander."
+   }
+  ],
+  "themes": [
+   "conquest",
+   "the marvellous",
+   "mortality",
+   "fame"
+  ],
+  "wiki": "Alexander Romance",
+  "era": "antiquity"
+ },
+ {
+  "id": "plutarch--parallel-lives",
+  "author": "plutarch",
+  "title": "Parallel Lives",
+  "original": "Βίοι Παράλληλοι (Bioi Paralleloi)",
+  "language": "Ancient Greek",
+  "year": "0110",
+  "yearApprox": true,
+  "published": {
+   "place": "Chaeronea",
+   "at": [
+    22.844,
+    38.495
+   ]
+  },
+  "genre": "history",
+  "forms": [
+   "prose"
+  ],
+  "movements": [
+   "classical-greek"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Greece and Rome",
+   "at": [
+    12.4964,
+    41.9028
+   ],
+   "country": "ITA",
+   "text": "The Greek and Roman worlds from the legendary founders Theseus and Romulus to the end of the Roman Republic."
+  },
+  "places": [
+   {
+    "name": "Chaeronea",
+    "at": [
+     22.844,
+     38.495
+    ],
+    "role": "Plutarch's home town, where he wrote"
+   },
+   {
+    "name": "Athens",
+    "at": [
+     23.7275,
+     37.9838
+    ],
+    "role": "City of Theseus, Solon, Themistocles, Pericles and Alcibiades"
+   },
+   {
+    "name": "Sparta",
+    "at": [
+     22.4297,
+     37.0755
+    ],
+    "role": "City of Lycurgus, Agesilaus and Lysander"
+   },
+   {
+    "name": "Rome",
+    "at": [
+     12.4964,
+     41.9028
+    ],
+    "role": "City of Romulus, the Gracchi, Cicero and Caesar"
+   },
+   {
+    "name": "Alexandria",
+    "at": [
+     29.9187,
+     31.2001
+    ],
+    "role": "Where Antony and Cleopatra die and Caesar fights his Alexandrian war"
+   }
+  ],
+  "plot": "Plutarch writes biographies of famous Greeks and Romans in pairs, Theseus and Romulus, Alexander and Caesar, Demosthenes and Cicero, followed by short comparisons. Less interested in battles than in character, he looks for revealing anecdotes and sayings, and draws moral lessons from the virtues and vices of great men.",
+  "why": "The great source for the ancient world for Renaissance readers; Thomas North's translation provided Shakespeare with the plots of Julius Caesar, Antony and Cleopatra and Coriolanus.",
+  "details": "Twenty-three pairs survive, plus four single lives. Amyot's French translation (1559) was Montaigne's favourite book, and North's English version (1579) was translated from Amyot. Rousseau, Napoleon and the American founders read Plutarch as a school of virtue. Plutarch, a priest at Delphi and a Roman citizen writing under Trajan and Hadrian, meant the pairs to show Greeks and Romans as equals in greatness.",
+  "quote": {
+   "original": "οὔτε γὰρ ἱστορίας γράφομεν, ἀλλὰ βίους",
+   "english": "For it is not histories we are writing, but lives.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "alexander",
+    "name": "Alexander the Great",
+    "role": "subject",
+    "text": "Paired with Julius Caesar."
+   },
+   {
+    "id": "caesar",
+    "name": "Julius Caesar",
+    "role": "subject",
+    "text": "Paired with Alexander.",
+    "at": [
+     12.4964,
+     41.9028
+    ]
+   },
+   {
+    "id": "theseus",
+    "name": "Theseus",
+    "role": "subject",
+    "text": "Legendary founder of Athens, paired with Romulus.",
+    "at": [
+     23.7275,
+     37.9838
+    ]
+   },
+   {
+    "id": "pericles",
+    "name": "Pericles",
+    "role": "subject",
+    "text": "Athenian statesman, paired with Fabius Maximus."
+   },
+   {
+    "id": "cicero",
+    "name": "Cicero",
+    "role": "subject",
+    "text": "Roman orator, paired with Demosthenes."
+   }
+  ],
+  "themes": [
+   "character",
+   "virtue",
+   "ambition",
+   "fortune"
+  ],
+  "wiki": "Parallel Lives",
+  "era": "antiquity"
+ },
+ {
+  "id": "plutarch--life-of-antony",
+  "author": "plutarch",
+  "title": "Life of Antony",
+  "original": "Ἀντώνιος (Antonios)",
+  "language": "Ancient Greek",
+  "year": "0110",
+  "yearApprox": true,
+  "genre": "history",
+  "forms": [
+   "prose"
+  ],
+  "movements": [
+   "classical-greek"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Alexandria",
+   "at": [
+    29.9187,
+    31.2001
+   ],
+   "country": "EGY",
+   "from": "-0083",
+   "to": "-0030",
+   "text": "The life of Mark Antony from Rome to his death with Cleopatra in Alexandria in 30 BC."
+  },
+  "places": [
+   {
+    "name": "Tarsus (river Cydnus)",
+    "at": [
+     34.895,
+     36.9177
+    ],
+    "role": "Cleopatra sails up the Cydnus to meet Antony in a gilded barge"
+   },
+   {
+    "name": "Philippi",
+    "at": [
+     24.2867,
+     41.0122
+    ],
+    "role": "Antony and Octavian defeat Brutus and Cassius"
+   },
+   {
+    "name": "Actium",
+    "at": [
+     20.765,
+     38.95
+    ],
+    "role": "The naval defeat of Antony and Cleopatra by Octavian"
+   },
+   {
+    "name": "Alexandria",
+    "at": [
+     29.9187,
+     31.2001
+    ],
+    "role": "The lovers' last days and suicides"
+   }
+  ],
+  "plot": "Plutarch follows Mark Antony from his reckless youth to his rise as Caesar's lieutenant and his victory at Philippi. Cleopatra, arriving at Tarsus in a golden barge, captivates him; he neglects Rome, quarrels with Octavian and is defeated at Actium. In Alexandria, believing Cleopatra dead, he stabs himself and dies in her arms; she kills herself rather than be led in Octavian's triumph.",
+  "why": "The direct source of Shakespeare's Antony and Cleopatra, whose barge speech follows North's translation of Plutarch closely.",
+  "details": "Paired with the life of the Macedonian king Demetrius, another great man ruined by excess, it is one of Plutarch's most dramatic biographies. Plutarch's sources included his grandfather, who heard stories about the luxury of Antony's court from a doctor who had studied in Alexandria. The description of Cleopatra's arrival on the Cydnus is one of the most famous passages in ancient biography.",
+  "characters": [
+   {
+    "id": "antony",
+    "name": "Mark Antony",
+    "role": "protagonist",
+    "text": "A generous, pleasure-loving general."
+   },
+   {
+    "id": "cleopatra",
+    "name": "Cleopatra",
+    "role": "queen of Egypt",
+    "text": "Seduces and is loved by Antony.",
+    "at": [
+     29.9187,
+     31.2001
+    ]
+   },
+   {
+    "id": "octavian",
+    "name": "Octavian",
+    "role": "rival",
+    "text": "Caesar's heir, the future Augustus."
+   }
+  ],
+  "themes": [
+   "love",
+   "power",
+   "excess",
+   "downfall"
+  ],
+  "wiki": "Mark Antony",
+  "era": "antiquity"
+ },
+ {
+  "id": "plutarch--moralia",
+  "author": "plutarch",
+  "title": "Moralia",
+  "original": "Ἠθικά (Ethika)",
+  "language": "Ancient Greek",
+  "year": "0100",
+  "yearApprox": true,
+  "genre": "essays",
+  "forms": [
+   "prose"
+  ],
+  "movements": [
+   "classical-greek"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Delphi",
+   "at": [
+    22.501,
+    38.4824
+   ],
+   "country": "GRC",
+   "text": "Many essays and dialogues are set at Delphi, where Plutarch was a priest of Apollo, or at his home in Chaeronea."
+  },
+  "places": [
+   {
+    "name": "Delphi",
+    "at": [
+     22.501,
+     38.4824
+    ],
+    "role": "Setting of On the E at Delphi and On the Obsolescence of Oracles"
+   },
+   {
+    "name": "Paxi",
+    "at": [
+     20.188,
+     39.2
+    ],
+    "role": "Sailing past these islands the pilot Thamus is told to announce that Great Pan is dead"
+   },
+   {
+    "name": "Chaeronea",
+    "at": [
+     22.844,
+     38.495
+    ],
+    "role": "Plutarch's home"
+   }
+  ],
+  "plot": "Some seventy-eight essays and dialogues on ethics, religion, politics, education, literature and natural science: how to tell a flatterer from a friend, advice to a bride and groom, a consolation to his wife on the death of their little daughter, Isis and Osiris, why oracles have fallen silent, and a polemic against the 'malice' of Herodotus. Many are dialogues among Plutarch's friends and family at Delphi, Chaeronea and Athens.",
+  "why": "A treasury of ancient thought and anecdote, and a model for Montaigne's Essays.",
+  "details": "The essay On the Obsolescence of Oracles contains the story of the mysterious voice announcing 'Great Pan is dead', later read by Christians as a sign of the end of the pagan gods. Montaigne read it in Amyot's French translation of 1572 and quoted it constantly, and its essays on education, anger and superstition were read as practical wisdom for centuries.",
+  "themes": [
+   "ethics",
+   "religion",
+   "friendship",
+   "grief"
+  ],
+  "wiki": "Moralia",
+  "era": "antiquity"
+ },
+ {
+  "id": "lucian--true-history",
+  "author": "lucian",
+  "title": "A True Story",
+  "original": "Ἀληθῆ διηγήματα (Alethe diegemata)",
+  "language": "Ancient Greek",
+  "year": "0170",
+  "yearApprox": true,
+  "genre": "science-fiction",
+  "forms": [
+   "prose",
+   "first-person",
+   "satire",
+   "metafiction"
+  ],
+  "movements": [
+   "classical-greek"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Beyond the Pillars of Heracles, the Moon and the Isle of the Blessed",
+   "at": [
+    -5.6,
+    35.95
+   ],
+   "approx": true,
+   "text": "A voyage that begins beyond the Strait of Gibraltar and reaches the Moon, the inside of a whale and the Isle of the Blessed (all imaginary)."
+  },
+  "places": [
+   {
+    "name": "Strait of Gibraltar (Pillars of Heracles)",
+    "at": [
+     -5.6,
+     35.95
+    ],
+    "role": "The narrator sails out into the Ocean in search of its far shore"
+   }
+  ],
+  "plot": "The narrator, announcing that everything he will tell is a lie, sails west beyond the Pillars of Heracles. A whirlwind lifts his ship to the Moon, where he is caught up in a war between the king of the Moon, Endymion, and the king of the Sun over the colonisation of the Morning Star. Back on the sea he is swallowed by a whale hundreds of miles long, visits the Isle of the Blessed, where he questions Homer, and receives a secret letter from Odysseus to Calypso.",
+  "why": "A parody of travellers' tales often called the first work of science fiction, with space travel, alien life and interplanetary war.",
+  "details": "Lucian mocks historians and poets, from Herodotus to Homer, who present incredible stories as true. The book was a model for Rabelais, Cyrano de Bergerac and Swift's Gulliver's Travels. The narrator and his crew live for almost two years inside the whale, where they find islands, forests and warring peoples. The book ends with a promise of further adventures 'in the following books', its final lie.",
+  "quote": {
+   "original": "ἓν γὰρ δὴ μόνον ἀληθεύσω λέγων ὅτι ψεύδομαι",
+   "english": "For I will tell the truth in one thing only: in saying that I am lying.",
+   "translator": "pack",
+   "speaker": "narrator"
+  },
+  "characters": [
+   {
+    "id": "narrator",
+    "name": "The narrator",
+    "role": "liar and traveller",
+    "text": "A traveller who admits all his tale is invented."
+   },
+   {
+    "id": "endymion",
+    "name": "Endymion",
+    "role": "king of the Moon",
+    "text": "Wages war on the Sun."
+   },
+   {
+    "id": "homer",
+    "name": "Homer",
+    "role": "poet",
+    "text": "Met on the Isle of the Blessed, where he reveals he was a Babylonian."
+   }
+  ],
+  "themes": [
+   "parody",
+   "travel",
+   "lies and truth",
+   "the marvellous"
+  ],
+  "wiki": "A True Story",
+  "era": "antiquity"
+ },
+ {
+  "id": "lucian--dialogues-of-the-dead",
+  "author": "lucian",
+  "title": "Dialogues of the Dead",
+  "original": "Νεκρικοὶ Διάλογοι (Nekrikoi Dialogoi)",
+  "language": "Ancient Greek",
+  "year": "0165",
+  "yearApprox": true,
+  "genre": "satire",
+  "forms": [
+   "prose",
+   "satire"
+  ],
+  "movements": [
+   "classical-greek"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Hades (entrance at Cape Taenarum)",
+   "at": [
+    22.4842,
+    36.3867
+   ],
+   "country": "GRC",
+   "approx": true,
+   "text": "The underworld, imagined by the Greeks as reached through a cave at Cape Taenarum, the southern tip of the Peloponnese."
+  },
+  "plot": "In about thirty short dialogues, the dead meet in Hades, where wealth, beauty and power count for nothing. The cynic philosopher Menippus mocks kings and rich men stripped of their finery, Alexander is teased for claiming to be a god, Charon makes the dead strip off their possessions before boarding his boat, and Helen is just a skull.",
+  "why": "The model of the 'dialogue of the dead', imitated by Fontenelle and Fénelon, and a classic satire on vanity.",
+  "details": "Lucian, a Syrian from Samosata writing in Greek, mixes the comic dialogue with the cynic tradition of Menippus of Gadara. Diogenes, Croesus, Alexander and Achilles all appear, the rich weeping for their lost treasures while the poor laugh. Erasmus and Thomas More translated Lucian, and his satire was much imitated in the Renaissance.",
+  "characters": [
+   {
+    "id": "menippus",
+    "name": "Menippus",
+    "role": "cynic",
+    "text": "Laughs at everyone in Hades."
+   },
+   {
+    "id": "charon",
+    "name": "Charon",
+    "role": "ferryman",
+    "text": "Collects the fare for crossing to the dead."
+   }
+  ],
+  "themes": [
+   "vanity",
+   "death",
+   "equality"
+  ],
+  "wiki": "Dialogues of the Dead",
+  "era": "antiquity"
+ },
+ {
+  "id": "marcus-aurelius--meditations",
+  "author": "marcus-aurelius",
+  "title": "Meditations",
+  "original": "Τὰ εἰς ἑαυτόν (Ta eis heauton, To Himself)",
+  "language": "Ancient Greek",
+  "year": "0175",
+  "yearApprox": true,
+  "genre": "philosophy",
+  "forms": [
+   "prose",
+   "first-person"
+  ],
+  "movements": [
+   "classical-greek"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Carnuntum, on the Danube frontier",
+   "at": [
+    16.8667,
+    48.1167
+   ],
+   "country": "AUT",
+   "from": "0170",
+   "to": "0180",
+   "approx": true,
+   "text": "Army camps on the Danube frontier during the Marcomannic Wars; notes in the text place parts 'among the Quadi on the Granua' and 'at Carnuntum'."
+  },
+  "places": [
+   {
+    "name": "Carnuntum",
+    "at": [
+     16.8667,
+     48.1167
+    ],
+    "role": "A note in the text reads 'At Carnuntum'"
+   },
+   {
+    "name": "Hron river (Granua)",
+    "at": [
+     18.73,
+     47.82
+    ],
+    "role": "A note in the text reads 'among the Quadi on the Granua'"
+   },
+   {
+    "name": "Rome",
+    "at": [
+     12.4964,
+     41.9028
+    ],
+    "role": "The capital where he was raised and ruled"
+   }
+  ],
+  "plot": "In twelve books of private notes written in Greek, the Roman emperor reminds himself how to live as a Stoic: to accept what cannot be changed, to do his duty to others, to be free from anger, to remember that life is short and everything changes. Book 1 lists what he learned from his family and teachers.",
+  "why": "The most personal work of ancient philosophy, still one of the most read books of practical wisdom.",
+  "details": "The notes were never intended for publication; their title is not Marcus's own. They are first clearly mentioned in the 10th century and were first printed in 1559. Many readers, from Frederick the Great to modern leaders, have kept them at hand.",
+  "firstLine": {
+   "original": "Παρὰ τοῦ πάππου Οὐήρου τὸ καλόηθες καὶ ἀόργητον",
+   "english": "From my grandfather Verus: good character and freedom from anger.",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "ὁ κόσμος ἀλλοίωσις, ὁ βίος ὑπόληψις",
+   "english": "The universe is change; life is opinion.",
+   "translator": "pack",
+   "speaker": "marcus"
+  },
+  "characters": [
+   {
+    "id": "marcus",
+    "name": "Marcus Aurelius",
+    "role": "writer",
+    "text": "The emperor-philosopher, writing for himself.",
+    "at": [
+     16.8667,
+     48.1167
+    ]
+   },
+   {
+    "id": "antoninus",
+    "name": "Antoninus Pius",
+    "role": "adoptive father",
+    "text": "The emperor whose calm and justice Marcus most admired."
+   },
+   {
+    "id": "rusticus",
+    "name": "Junius Rusticus",
+    "role": "teacher",
+    "text": "The Stoic who introduced him to the discourses of Epictetus."
+   }
+  ],
+  "themes": [
+   "duty",
+   "Stoicism",
+   "mortality",
+   "self-discipline"
+  ],
+  "wiki": "Meditations",
+  "era": "antiquity"
+ }
+]

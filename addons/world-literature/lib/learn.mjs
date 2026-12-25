@@ -187,7 +187,7 @@ export function buildStories(D, K, log) {
         areas: { books: { circle: { at: w.setting.at, km: 80 } } }, ...(w.places.length ? { events: w.places.slice(0, 6).map((p) => ({ at: p.at, title: cap(p.name, 80), text: cap(p.role, 300), icon: '📍' })) } : {}), ...(w.music?.length ? { audio: w.music[0].track } : {}) });
     }
     steps.sort((x, y) => dateKey(x.date) - dateKey(y.date));
-    if (steps.length < 3) continue;
+    if (steps.length < 5) continue;   // a birth and at least four books: a story worth travelling
     fillMusic(steps, list);
     if (!steps[0].audio && list.length) steps[0].audio = list[0];
     stories.push({ id: `world-of-${a.id}`, group: 'The world of their books', name: `The world of ${a.name}`, icon: '🌍', summary: cap(`The times and places where ${a.name}'s books happen, in the order of their story time.${a.appLife ? ` (${a.name}'s own life is in Mundora's Lives on the map.)` : ''}`, 300),
@@ -228,13 +228,13 @@ export function buildStories(D, K, log) {
       const out = { date, title: cap(st.title, 80), text: cap(st.text ?? '', 650) };
       const q = st.quote && (st.quote.english || st.quote.original) ? `“${plain(st.quote.english || st.quote.original)}”${st.quote.speaker ? ` (${plain(st.quote.speaker)})` : ''}` : '';
       if (st.details || q) out.details = cap([q, st.details].filter(Boolean).join(' '), 1600);
-      if (okLonLat(st.at)) { out.at = round4(st.at); out.zoom = Math.min(16, Math.max(1.5, st.zoom ?? 5)); }
+      if (okLonLat(st.at)) { out.at = round4(st.at); out.zoom = Math.min(200, Math.max(1, st.zoom ?? 16)); }   // the map's own scale; closer than 200 its coasts are too coarse
       if (st.areas && typeof st.areas === 'object') {
         const a = {};
         for (const [sid, v] of Object.entries(st.areas)) {
           const id = slug(sid); if (!sideIds.has(id)) continue;
           if (v === null) { a[id] = null; continue; }
-          const lst = (Array.isArray(v) ? v : [v]).map((x) => (typeof x === 'string' ? D.iso(x) : x?.circle && okLonLat(x.circle.at) ? { circle: { at: round4(x.circle.at), km: Math.min(2000, Math.max(5, x.circle.km ?? 100)) } } : x?.countries ? { countries: x.countries.map((y) => D.iso(y)).filter(Boolean) } : null)).filter((x) => x && (typeof x === 'string' || x.circle || x.countries?.length));
+          const lst = (Array.isArray(v) ? v : [v]).map((x) => (typeof x === 'string' ? D.iso(x) : x?.circle && okLonLat(x.circle.at) ? { circle: { at: round4(x.circle.at), km: Math.min(2000, Math.max(1, x.circle.km ?? 100)) } } : x?.countries ? { countries: x.countries.map((y) => D.iso(y)).filter(Boolean) } : null)).filter((x) => x && (typeof x === 'string' || x.circle || x.countries?.length));
           if (lst.length) a[id] = lst;
         }
         if (Object.keys(a).length) out.areas = a;
@@ -256,7 +256,7 @@ export function buildStories(D, K, log) {
     if (list.length) steps[0].audio = list[0];
     fillMusic(steps, list);
     const kind = s.kind === 'history' ? 'Histories in books' : s.kind === 'setting' ? 'Books in their time' : 'Journeys';
-    stories.push({ id: `story-${slug(s.id)}`, group: kind, name: cap(s.name, 60), icon: s.icon ?? '📖', summary: cap(s.summary ?? '', 300), start: steps[0].date, end: steps[steps.length - 1].date, sides, steps, trail: s.kind !== 'history', _y: kind === 'Journeys' ? y : -9999, _e: kind === 'Journeys' ? 50 : -1 });
+    stories.push({ id: `story-${slug(s.id)}`, group: kind, name: cap(s.name, 60), icon: s.icon ?? '📖', summary: cap(s.summary ?? '', 300), start: steps[0].date, end: steps[steps.length - 1].date, sides, steps, trail: s.kind !== 'history', _realZoom: true, _y: kind === 'Journeys' ? y : -9999, _e: kind === 'Journeys' ? 50 : -1 });
   }
   // ---- how each form was born and changed
   for (const f of D.learning.forms) {
