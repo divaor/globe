@@ -2541,7 +2541,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   // Lima: what to eat, a dish's story, Wikivoyage's overview.
   await openCity('lima', 'eat', 2500);
   const eat = await page.evaluate(() => ({ tabs: document.querySelectorAll('.guide-tabs [data-tab]').length, dishes: [...document.querySelectorAll('[data-dish]')].map((x) => x.dataset.dish), text: document.querySelector('.guide-tab')?.innerText ?? '', wv: document.querySelector('[data-wv="eat"]')?.innerText ?? '' }));
-  check(eat.tabs === 9 && eat.dishes.some((d) => /ceviche/.test(d)) && /national dish: Ceviche/.test(eat.text) && /From Wikivoyage/.test(eat.wv) && /ceviche is the dish every visitor/.test(eat.wv) && !/A restaurant/.test(eat.wv) && /CC BY-SA/.test(eat.wv),
+  check(eat.tabs === 10 && eat.dishes.some((d) => /ceviche/.test(d)) && /national dish: Ceviche/.test(eat.text) && /From Wikivoyage/.test(eat.wv) && /ceviche is the dish every visitor/.test(eat.wv) && !/A restaurant/.test(eat.wv) && /CC BY-SA/.test(eat.wv),
     `Lima, what to eat: ${eat.dishes.length} dishes (${eat.dishes.slice(0, 3).join(', ')}…), the national dish, and Wikivoyage's overview without its listings, credited`);
   await page.click('[data-dish="pisco-sour"], [data-dish]');
   await page.waitForFunction(() => !!window.atlas.app.mode, null, { timeout: 15000 }).catch(() => {});
@@ -2640,7 +2640,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   await page.evaluate(() => window.atlas.app.setLang('es'));
   await openCity('lima', 'facts');
   const esText = await page.evaluate(() => ({ tabs: [...document.querySelectorAll('.guide-tabs [data-tab]')].map((x) => x.textContent.replace(/^\S+\s/, '')).join(', '), facts: document.querySelector('.guide-tab')?.innerText ?? '' }));
-  check(/Comer, Ver, Museos, Arte, Edificios, Personas, Datos, Historia aquí, Más/.test(esText.tabs) && /Idiomas\s+Español, Quechua, Aimara/i.test(esText.facts) && /sol peruano/i.test(esText.facts) && /Mejores meses para ir/.test(esText.facts), `en español: ${esText.tabs}; "${(/Idiomas[^\n]*\n?[^\n]*/.exec(esText.facts) ?? [''])[0].replace(/\s+/g, ' ')}"`);
+  check(/Comer, Ver, Museos, Arte, Edificios, Personas, Costumbres, Datos, Historia aquí, Más/.test(esText.tabs) && /Idiomas\s+Español, Quechua, Aimara/i.test(esText.facts) && /sol peruano/i.test(esText.facts) && /Mejores meses para ir/.test(esText.facts), `en español: ${esText.tabs}; "${(/Idiomas[^\n]*\n?[^\n]*/.exec(esText.facts) ?? [''])[0].replace(/\s+/g, ' ')}"`);
   await page.evaluate(() => window.atlas.app.setLang('en'));
 
   // Offline: a city's guide comes from the service worker's cache once it has been opened.
@@ -10241,12 +10241,12 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     await page.waitForSelector('.war-card', { timeout: 15000 }).catch(() => {});
   };
 
-  // The picker: every story, and the two filters; a story opens.
+  // The picker: every story, and the filters of every kind of breed; a story opens.
   await openPicker();
   const idx = await F(() => fetch('data/breeds/index.json').then((r) => r.json()));
   const list = idx.conflicts ?? idx.stories ?? [];
   const pk = await F(() => ({ cards: [...document.querySelectorAll('.war-card')].map((c) => c.dataset.war), filters: [...document.querySelectorAll('[data-filter]')].map((b) => b.dataset.filter) }));
-  check(list.length >= 12 && pk.cards.length === list.length && pk.filters.join() === 'dog-breeds,horse-breeds,pack-breeds,tamed', `the Animals we tamed and bred picker: ${pk.cards.length} stories (${list.length} in the index); filters ${pk.filters.join(', ')}`);
+  check(list.length >= 12 && pk.cards.length === list.length && pk.filters.join() === 'dog-breeds,horse-breeds,pack-breeds,cattle-breeds,sheep-breeds,farmyard-breeds,cat-breeds,smallpet-breeds,bird-breeds,fish-breeds,tamed', `the Animals we tamed and bred picker: ${pk.cards.length} stories (${list.length} in the index); filters ${pk.filters.join(', ')}`);
   const first = list.find((s) => s.id === 'wolf-to-dog') ?? list[0];
   await F((id) => document.querySelector(`.war-card[data-war="${id}"]`)?.click(), first?.id);
   await page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {});
@@ -12019,6 +12019,89 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await es.page.waitForTimeout(800);
   const esl = await es.page.evaluate(() => { const l = window.atlas.app.instance('homes'); return l?.def.legend(l); });
   check(/tipos de casa$/.test(esl?.title ?? '') && esl.items.some((i) => /^Madera/.test(i.label)) && !es.errors.length, `en español: ${esl?.title}, ${esl?.items.slice(0, 3).map((i) => i.label).join(', ')}`);
+  await es.ctx.close();
+}
+
+// 100. Customs of the world (v0.95.0), on a phone. Explore → Customs of the world: the 33 subjects by theme; one of them on
+// the map, coloured by what is usual, accepted, frowned upon or against the law, striped where the law is not kept; a
+// tap on a country says what people do there and its card leads to the country's page: what to know with the laws first,
+// every subject with its level, its sources. The travel guide's Customs tab has the same page; the search finds a subject
+// by an everyday name; a shared link opens a country; and the names in Spanish.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=100,15,2&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const card = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  const legend = () => F(() => { const l = window.atlas.app.instance('customs'); return l ? { error: l.error ?? l.state.error ?? null, ...l.def.legend(l) } : null; });
+  const J = await F(() => fetch('data/customs/customs.json').then((r) => r.json()));
+
+  await page.tap('[data-dock="explore"]'); await wait(250); await page.tap('.menu [data-menu="customs"]');
+  await page.waitForSelector('.customs [data-subject]', { timeout: 15000 }).catch(() => {});
+  const p0 = await F(() => ({ themes: document.querySelectorAll('.customs .customs-theme').length, rows: document.querySelectorAll('.customs [data-subject]').length, countries: document.querySelectorAll('.customs [data-customs="pick"] option').length - 1 }));
+  check(p0.themes === 6 && p0.rows === 33 && p0.countries === Object.keys(J.data).length && p0.countries >= 195, `Customs of the world: ${p0.rows} subjects in ${p0.themes} themes, ${p0.countries} countries`);
+  await F(() => document.querySelector('.customs [data-subject="shoes"]')?.click());
+  await page.waitForFunction(() => window.atlas.app.instance('customs')?.ready, null, { timeout: 30000 }).catch(() => {});
+  await wait(1200);
+  const l0 = await legend(), n0 = l0?.items.reduce((n, i) => n + (i.ids?.length ?? 0), 0);
+  check(!l0?.error && /Shoes on indoors/.test(l0?.title ?? '') && l0.items.length >= 3 && n0 === Object.values(J.data).filter((d) => d.shoes).length && !(await F(() => window.atlas.customs.isOpen)), `on the map: ${l0?.title}; ${l0?.items.map((i) => `${i.label} (${i.ids?.length ?? 'stripes'})`).join(', ')}`);
+
+  // Thailand: a tap, its strip, its card and its page.
+  await F(() => { window.atlas.app.select('THA'); });
+  await page.waitForFunction(() => /What people do/.test(document.querySelector('.country-card:not([hidden])')?.innerText ?? ''), null, { timeout: 15000 }).catch(() => {});
+  const c1 = await card();
+  await F(() => document.querySelector('.country-card:not([hidden]) .cc-more')?.click());
+  await wait(300);
+  await F(() => document.querySelector('.country-card:not([hidden]) [data-customs="country"]')?.click());
+  await page.waitForSelector('.customs-know li', { timeout: 15000 }).catch(() => {});
+  const p1 = await F(() => { const b = document.querySelector('.customs'); return { iso: b?.querySelector('[data-customs-country]')?.dataset.customsCountry, title: b?.querySelector('.customs-title')?.textContent, know: [...(b?.querySelectorAll('.customs-know li') ?? [])].map((x) => x.className.replace('customs-know-', '')), first: b?.querySelector('.customs-know li')?.innerText.replace(/\s+/g, ' '),
+    rows: [...(b?.querySelectorAll('.customs-row') ?? [])].map((x) => [x.dataset.subject, x.querySelector('.customs-level')?.textContent]), src: b?.querySelectorAll('.customs-src a[href^="https://"]').length }; });
+  check(/Shoes on indoors/.test(c1) && /Frowned upon/.test(c1) && /What people do/.test(c1) && p1.iso === 'THA' && p1.know.length >= 4 && p1.know[0] === 'law' && p1.know.lastIndexOf('law') < Math.max(p1.know.indexOf('dont'), p1.know.indexOf('do'), 1) && p1.rows.length === Object.keys(J.data.THA).length && p1.rows.every(([, v]) => v) && p1.src >= 3,
+    `Thailand: "${c1.slice(0, 110)}…"; its page: ${p1.know.length} things to know, first "${p1.first?.slice(0, 90)}…", ${p1.rows.length} subjects, ${p1.src} sources`);
+  // With the panel open, a tap on another country opens its page; a subject there goes to the map.
+  const at = await F(() => { const r = window.atlas.app.renderer; r.view.flyTo({ lon: 104, lat: 60, zoom: 2 }, 0); r.requestRender(); return null; });
+  await wait(1200);
+  const pt = await F(() => { const r = window.atlas.app.renderer, rect = r.canvasRect(), p = r.view.project ? r.view.project(100, 62) : null; return p ? [rect.left + p[0], rect.top + p[1]] : null; });
+  if (pt) await page.touchscreen.tap(pt[0], pt[1]);
+  await wait(900);
+  const p2 = await F(() => window.atlas.customs.info);
+  check(at === null && !!pt && p2.open && p2.country === 'RUS', `a tap with the panel open: ${p2.country}`);
+  await F(() => document.querySelector('.customs [data-subject="gay"]')?.click());
+  await wait(900);
+  const l1 = await legend();
+  check(/Same-sex couples/.test(l1?.title ?? '') && l1.items.some((i) => i.label === 'They can marry' && i.ids.length >= 35) && l1.items.some((i) => i.label === 'Against the law' && i.ids.length >= 50), `another subject: ${l1?.title}; ${l1?.items.map((i) => `${i.label} (${i.ids?.length ?? 'stripes'})`).join(', ')}`);
+
+  // Every subject has a legend and an answer for most countries (fewer for the four with few good sources).
+  const LEAST = { paper: 105, hat: 145, beach: 150, cousin: 120 }, plenty = ([id, n, k, ok]) => n >= 2 && k >= (LEAST[id] ?? 180) && ok;
+  const each = await F(() => { const l = window.atlas.app.instance('customs'), def = l.def, o = def.options[0], was = l.options.subject, out = []; for (const c of o.choices) { l.options.subject = c.value; const lg = def.legend(l); out.push([c.value, lg.items.length, lg.items.reduce((n, i) => n + (i.ids?.length ?? 0), 0), lg.items.every((i) => i.label && i.color)]); } l.options.subject = was; return out; });
+  check(each.length === 33 && each.every(plenty), `all 33 have a map: from ${Math.min(...each.map((x) => x[2]))} to ${Math.max(...each.map((x) => x[2]))} countries${each.filter((x) => !plenty(x)).map((x) => ` ${x}`).join('')}`);
+
+  // The travel guide's tab.
+  await F(() => window.atlas.guide.openCity('tokyo', 'customs').catch(() => {}));
+  await wait(1500);
+  let g = await F(() => ({ city: document.querySelector('.guide-city')?.dataset.city, on: document.querySelector('.guide-tabs .chip.on')?.dataset.tab, know: document.querySelectorAll('.guide-tab .customs-know li').length, rows: document.querySelectorAll('.guide-tab .customs-row').length }));
+  if (!g.know) {
+    const id = await F(() => fetch('data/guide/index.json').then((r) => r.json()).then((d) => d.cities.find((c) => c[1] === 'Tokyo')?.[0]));
+    await F((id) => window.atlas.guide.openCity(id, 'customs'), id);
+    await page.waitForSelector('.guide-tab .customs-know li', { timeout: 15000 }).catch(() => {});
+    g = await F(() => ({ city: document.querySelector('.guide-city')?.dataset.city, on: document.querySelector('.guide-tabs .chip.on')?.dataset.tab, know: document.querySelectorAll('.guide-tab .customs-know li').length, rows: document.querySelectorAll('.guide-tab .customs-row').length }));
+  }
+  check(g.on === 'customs' && g.know >= 4 && g.rows >= 26, `the travel guide's Customs tab for Tokyo: ${g.know} things to know, ${g.rows} subjects`);
+  await F(() => window.atlas.shell.sheet.close());
+
+  // The search, by other names.
+  await F(() => { if (!window.atlas.shell.search.isOpen) window.atlas.shell.search.open(); });
+  await page.waitForFunction(() => { const s = window.atlas.shell.search; return s.places && s.loading.size === 0; }, null, { timeout: 60000 }).catch(() => {});
+  const find = async (text) => { await page.fill('.search-field', text); await wait(400); return F(() => [...document.querySelectorAll('.search-results .search-item')].map((b) => b.innerText.replace(/\s+/g, ' ').trim()).filter(Boolean)); };
+  const f1 = await find('tipping'), f2 = await find('customs of the world'), f3 = await find('headscarf');
+  check(/Leaving a tip/.test(f1.slice(0, 4).join('|')) && /Customs of the world/.test(f2[0] ?? '') && /uncovered hair/.test(f3.slice(0, 4).join('|')), `the search: "tipping" → ${f1[0]}; "customs of the world" → ${f2[0]}; "headscarf" → ${f3[0]}`);
+  await F(() => window.atlas.shell.search.close?.());
+  check(errors.length === 0, `no page errors in Customs of the world${errors.length ? `: ${errors.slice(0, 2).join(' | ')}` : ''}`);
+  await ctx.close();
+
+  const es = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&lang=es&customs=JPN');
+  await es.page.waitForSelector('.customs-know li', { timeout: 20000 }).catch(() => {});
+  const e1 = await es.page.evaluate(() => { const b = document.querySelector('.customs'); return { title: b?.querySelector('.customs-title')?.textContent, kind: b?.querySelector('.customs-kind')?.textContent, know: b?.querySelector('.customs-know li')?.innerText.replace(/\s+/g, ' ') ?? '', level: b?.querySelector('[data-subject="shoes"] .customs-level')?.textContent, sec: b?.querySelector('.sec-title')?.textContent }; });
+  check(/Japón/.test(e1.title ?? '') && e1.sec === 'Conviene saber' && e1.level === 'Mal visto' && !es.errors.length, `en español, desde un enlace: ${e1.title}; ${e1.know.slice(0, 100)}…; zapatos: ${e1.level}`);
   await es.ctx.close();
 }
 

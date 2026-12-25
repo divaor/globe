@@ -844,6 +844,22 @@ A backup made as Atlas Globe still opens.
     historians say.
   - Also a filter, **Religions through time** (People): the main religion, the main branch, or one religion's part of the
     people, at the Time machine's date. Followers before about 1850 are estimates, and the panel says how sure they are.
+- **Customs of the world (Explore → Customs of the world, v0.95.0):** what is usual, accepted, frowned upon or against
+  the law today, country by country.
+  - 33 subjects in six themes, for 201 countries: at home and at the table (shoes indoors, eating with your hand, the left
+    hand, alcohol, pork, dogs, toilet paper), meeting people (greetings, kisses, handshakes between men and women, tips,
+    bargaining), clothes (hats, bare shoulders, hair, face veils, topless beaches), love and marriage (arranged marriages,
+    cousins, several wives, living together, divorce, marrying before 18, marrying a foreigner), women, children and gender
+    (same-sex couples, other genders, women who decide for themselves, children who work, smacking), and belief, power and
+    the law (saying you don't believe, mocking those in power, cannabis).
+  - On the map (the filter **Customs of the world**, Culture): one subject at a time, from usual to against the law; stripes
+    where the law forbids it but it is common or tolerated. A tap on a country says what people do there.
+  - A page for every country, from the panel, the Customs button on its card or the travel guide's Customs tab: what to know
+    first (the laws on top, then what to avoid, what to do and what may surprise you), every subject with a note where there
+    is more to say, who does it differently, and the sources with the month the laws were checked.
+  - The levels say how most adults in the towns and cities see each thing; the pages say "usual here", not "people here are
+    like this", and leave a subject out where no good source was found. The notes are in English and Spanish.
+  - A link opens a country's page: `#customs=JPN`. The search finds the subjects by everyday names in five languages.
 - **Deep time (Explore → Deep time, v0.45.0):** the Earth from its first days to today on one animated, interactive
   timeline, joined with the plate tectonics of Pangea to today. The continents move (the plate model back to a
   billion years ago, an impression before that), and the planet's look changes with time: a magma ocean, an orange
@@ -1849,6 +1865,12 @@ country's or region's people followed what, at the dates when it changed, writte
 censuses; 2010 and 2020 are the Pew Research Center's figures (through Our World in Data, CC BY 4.0). Followers are those parts
 times the people living there then (`then/population.json`: HYDE, Gapminder and the UN), with China and India scaled to the
 Maddison Project Database 2023 (CC BY 4.0). The pages are written by hand from the works each one lists.
+
+**Customs of the world** (`scripts/data/customs/build-customs.mjs` builds `public/data/customs/` and `src/customs/subjects.ts`,
+v0.95.0; the format, the levels and the rules of writing in `scripts/data/customs/README.md`; its `--check` is in `npm run
+check:data`): written for this app from national laws, government travel advice (GOV.UK, the US State Department and others),
+UN bodies (UNICEF, the ILO, the WHO), the World Bank, the Pew Research Center, ILGA World, Human Rights Watch, the SBS Cultural
+Atlas and news agencies. Each country's page lists the sources of its laws and the month they were checked.
 
 **Lives on the map** (`scripts/data/lives/`, one file per person in the format of `scripts/data/lives/README.md`,
 built by `scripts/data/build-conflicts.mjs --kind lives`): written from Wikipedia and the sources each life lists,

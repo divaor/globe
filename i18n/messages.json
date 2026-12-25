@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 8937,
+ "count": 9075,
  "messages": [
   {
    "en": " (below sea level)",
@@ -1073,6 +1073,13 @@
    ]
   },
   {
+   "en": "A bow",
+   "es": "Una reverencia",
+   "where": [
+    "src/customs/subjects.ts:39"
+   ]
+  },
+  {
    "en": "A boy of six",
    "es": "Un niño de seis años",
    "where": [
@@ -1150,6 +1157,13 @@
    ]
   },
   {
+   "en": "A child under 14 working for a living, beyond helping a little at home.",
+   "es": "Un niño menor de 14 años que trabaja, más allá de ayudar un poco en casa.",
+   "where": [
+    "src/customs/subjects.ts:87"
+   ]
+  },
+  {
    "en": "A child’s grave, 78,000 years ago",
    "es": "La tumba de un niño, hace 78 000 años",
    "where": [
@@ -1160,7 +1174,7 @@
    "en": "A city or a country…",
    "es": "Una ciudad o un país…",
    "where": [
-    "src/guide/guide.ts:227"
+    "src/guide/guide.ts:229"
    ]
   },
   {
@@ -1311,6 +1325,13 @@
    ]
   },
   {
+   "en": "A couple, a man and a woman, kissing in public.",
+   "es": "Una pareja, hombre y mujer, que se besa en público.",
+   "where": [
+    "src/customs/subjects.ts:45"
+   ]
+  },
+  {
    "en": "A cross of two kinds of animal",
    "es": "Un cruce de dos clases de animal",
    "where": [
@@ -1342,7 +1363,7 @@
    "en": "A day trip away",
    "es": "A una excursión de distancia",
    "where": [
-    "src/guide/guide.ts:576"
+    "src/guide/guide.ts:579"
    ]
   },
   {
@@ -1413,6 +1434,13 @@
    "es": "Un perro",
    "where": [
     "src/city3d/beast-cards.ts:33"
+   ]
+  },
+  {
+   "en": "A dog in the house",
+   "es": "Un perro dentro de casa",
+   "where": [
+    "src/customs/subjects.ts:32"
    ]
   },
   {
@@ -1621,6 +1649,13 @@
    ]
   },
   {
+   "en": "A girl or a boy marrying before the age of 18.",
+   "es": "Que una chica o un chico se case antes de los 18 años.",
+   "where": [
+    "src/customs/subjects.ts:72"
+   ]
+  },
+  {
    "en": "A glass bottle in the museum in Naples still holds olive oil from the time of the eruption.",
    "es": "Una botella de vidrio del museo de Nápoles conserva todavía aceite de oliva de la época de la erupción.",
    "where": [
@@ -1656,6 +1691,13 @@
    ]
   },
   {
+   "en": "A grown woman travelling, working and marrying without asking a man.",
+   "es": "Una mujer adulta que viaja, trabaja y se casa sin pedirle permiso a un hombre.",
+   "where": [
+    "src/customs/subjects.ts:84"
+   ]
+  },
+  {
    "en": "A guard dog",
    "es": "Un perro guardián",
    "where": [
@@ -1666,7 +1708,7 @@
    "en": "A guided tour of {0} through its history, {1} stops.",
    "es": "Una visita guiada por la historia de {0}, {1} paradas.",
    "where": [
-    "src/guide/guide.ts:562"
+    "src/guide/guide.ts:565"
    ]
   },
   {
@@ -1681,6 +1723,27 @@
    "es": "Una sala de doscientos años de antigüedad, para la justicia y los negocios. Quienes esperaban aquí rayaban las paredes. Uno dejó su nombre y la fecha, 3 de octubre del 78 a. C. Otro escribió que le asombraba que la pared no se hubiera caído bajo tantos garabatos.",
    "where": [
     "src/city3d/tour-texts.ts:28"
+   ]
+  },
+  {
+   "en": "A hand on the heart",
+   "es": "La mano en el corazón",
+   "where": [
+    "src/customs/subjects.ts:39"
+   ]
+  },
+  {
+   "en": "A handshake",
+   "es": "Un apretón de manos",
+   "where": [
+    "src/customs/subjects.ts:39"
+   ]
+  },
+  {
+   "en": "A hat on indoors",
+   "es": "Un sombrero puesto en casa ajena",
+   "where": [
+    "src/customs/subjects.ts:51"
    ]
   },
   {
@@ -1719,6 +1782,13 @@
    ]
   },
   {
+   "en": "A hug",
+   "es": "Un abrazo",
+   "where": [
+    "src/customs/subjects.ts:39"
+   ]
+  },
+  {
    "en": "A jack crossed with a mare gives a mule: stronger than a donkey, tougher than a horse, but almost always sterile. In the laws of the Hittites, a mule cost more than a horse.",
    "es": "Un burro cruzado con una yegua da una mula: más fuerte que un burro, más resistente que un caballo, pero casi siempre estéril. En las leyes de los hititas, una mula costaba más que un caballo.",
    "where": [
@@ -1744,6 +1814,13 @@
    "es": "Un reino",
    "where": [
     "src/then/lifepast.ts:164"
+   ]
+  },
+  {
+   "en": "A kiss on the cheek",
+   "es": "Un beso en la mejilla",
+   "where": [
+    "src/customs/subjects.ts:40"
    ]
   },
   {
@@ -1810,10 +1887,45 @@
    ]
   },
   {
+   "en": "A man and a woman living together without being married.",
+   "es": "Un hombre y una mujer que viven juntos sin estar casados.",
+   "where": [
+    "src/customs/subjects.ts:68"
+   ]
+  },
+  {
+   "en": "A man and a woman shaking hands",
+   "es": "Un hombre y una mujer que se dan la mano",
+   "where": [
+    "src/customs/subjects.ts:42"
+   ]
+  },
+  {
+   "en": "A man and a woman who are not family shaking hands.",
+   "es": "Un hombre y una mujer que no son familia y se dan la mano.",
+   "where": [
+    "src/customs/subjects.ts:43"
+   ]
+  },
+  {
    "en": "A man in a toga",
    "es": "Un hombre con toga",
    "where": [
     "src/city3d/folk-cards.ts:24"
+   ]
+  },
+  {
+   "en": "A man keeping his hat or cap on as a guest at someone’s table. Headwear of faith or tradition does not count.",
+   "es": "Un hombre que se deja puesto el sombrero o la gorra en la mesa de otra persona. No cuenta el que se lleva por fe o por tradición.",
+   "where": [
+    "src/customs/subjects.ts:52"
+   ]
+  },
+  {
+   "en": "A man married to more than one wife at the same time.",
+   "es": "Un hombre casado con más de una esposa a la vez.",
+   "where": [
+    "src/customs/subjects.ts:66"
    ]
   },
   {
@@ -1990,7 +2102,7 @@
    "en": "A new region to fill in today",
    "es": "Una nueva región para colorear hoy",
    "where": [
-    "src/features.ts:210"
+    "src/features.ts:213"
    ]
   },
   {
@@ -2383,7 +2495,7 @@
    "en": "A shared trip is now your trip.",
    "es": "Un viaje compartido es ahora tu viaje.",
    "where": [
-    "src/guide/guide.ts:213"
+    "src/guide/guide.ts:215"
    ]
   },
   {
@@ -2808,10 +2920,38 @@
    ]
   },
   {
+   "en": "A woman covering her face in public with a niqab or a burqa.",
+   "es": "Una mujer que se cubre la cara en público con un nicab o un burka.",
+   "where": [
+    "src/customs/subjects.ts:58"
+   ]
+  },
+  {
+   "en": "A woman going out with her hair uncovered.",
+   "es": "Una mujer que sale a la calle con el pelo descubierto.",
+   "where": [
+    "src/customs/subjects.ts:56"
+   ]
+  },
+  {
+   "en": "A woman in shorts and a sleeveless top in a city street.",
+   "es": "Una mujer con pantalón corto y blusa sin mangas en una calle de la ciudad.",
+   "where": [
+    "src/customs/subjects.ts:54"
+   ]
+  },
+  {
    "en": "A woman of the town",
    "es": "Una mujer de la ciudad",
    "where": [
     "src/city3d/folk-cards.ts:28"
+   ]
+  },
+  {
+   "en": "A woman sunbathing topless on a public beach.",
+   "es": "Una mujer que toma sol en topless en una playa pública.",
+   "where": [
+    "src/customs/subjects.ts:60"
    ]
   },
   {
@@ -3388,6 +3528,13 @@
    ]
   },
   {
+   "en": "Accepted",
+   "es": "Aceptado",
+   "where": [
+    "src/customs/subjects.ts:20"
+   ]
+  },
+  {
    "en": "Achievements",
    "es": "Logros",
    "where": [
@@ -3468,7 +3615,7 @@
    "en": "Add my Want to go countries ({0})",
    "es": "Agregar mis países de Quiero ir ({0})",
    "where": [
-    "src/guide/guide.ts:298"
+    "src/guide/guide.ts:300"
    ]
   },
   {
@@ -3503,9 +3650,9 @@
    "en": "Add to trip",
    "es": "Agregar al viaje",
    "where": [
-    "src/guide/guide.ts:382",
-    "src/guide/guide.ts:382",
-    "src/guide/guide.ts:430"
+    "src/guide/guide.ts:384",
+    "src/guide/guide.ts:384",
+    "src/guide/guide.ts:432"
    ]
   },
   {
@@ -3541,8 +3688,8 @@
    "es": "Complementos",
    "where": [
     "src/addons/panel.ts:68",
-    "src/features.ts:282",
-    "src/features.ts:283",
+    "src/features.ts:286",
+    "src/features.ts:287",
     "src/ui/filters.ts:19"
    ]
   },
@@ -3822,6 +3969,48 @@
    "es": "Otra vez",
    "where": [
     "src/earth/waves.ts:93"
+   ]
+  },
+  {
+   "en": "Against the law",
+   "es": "Prohibido por ley",
+   "where": [
+    "src/customs/subjects.ts:20"
+   ]
+  },
+  {
+   "en": "Against the law, but common",
+   "es": "Prohibido por ley, pero común",
+   "where": [
+    "src/customs/data.ts:61"
+   ]
+  },
+  {
+   "en": "Against the law, but tolerated",
+   "es": "Prohibido por ley, pero se tolera",
+   "where": [
+    "src/customs/data.ts:61"
+   ]
+  },
+  {
+   "en": "Against the law, or only with the state’s permission",
+   "es": "Prohibido, o solo con permiso del Estado",
+   "where": [
+    "src/customs/subjects.ts:76"
+   ]
+  },
+  {
+   "en": "Against the law, with a fine",
+   "es": "Prohibido, con una multa",
+   "where": [
+    "src/customs/subjects.ts:96"
+   ]
+  },
+  {
+   "en": "Against the law, with prison possible",
+   "es": "Prohibido, con posible cárcel",
+   "where": [
+    "src/customs/subjects.ts:96"
    ]
   },
   {
@@ -4183,7 +4372,7 @@
    "en": "All of time since the Big Bang in one year: where today falls",
    "es": "Todo el tiempo desde el Big Bang en un año: dónde cae hoy",
    "where": [
-    "src/features.ts:259"
+    "src/features.ts:263"
    ]
   },
   {
@@ -4258,6 +4447,13 @@
    ]
   },
   {
+   "en": "All the customs",
+   "es": "Todas las costumbres",
+   "where": [
+    "src/customs/layer.ts:51"
+   ]
+  },
+  {
    "en": "All the life we know, the clouds and the weather. Birds, insects and spiders ride its winds; bar-headed geese cross the Himalaya at over 7 km.",
    "es": "Toda la vida que conocemos, las nubes y el clima. Aves, insectos y arañas viajan con sus vientos; los ánsares indios cruzan el Himalaya a más de 7 km.",
    "where": [
@@ -4277,6 +4473,13 @@
    "es": "Todos los planetas",
    "where": [
     "src/space/orrery.ts:34"
+   ]
+  },
+  {
+   "en": "All the subjects",
+   "es": "Todos los temas",
+   "where": [
+    "src/customs/panel.ts:100"
    ]
   },
   {
@@ -4357,6 +4560,34 @@
    "es": "Permitidos",
    "where": [
     "src/play/hop.ts:437"
+   ]
+  },
+  {
+   "en": "Allowed by law, and common",
+   "es": "La ley lo permite, y es común",
+   "where": [
+    "src/customs/subjects.ts:73"
+   ]
+  },
+  {
+   "en": "Allowed in very few cases",
+   "es": "Permitido en muy pocos casos",
+   "where": [
+    "src/customs/subjects.ts:73"
+   ]
+  },
+  {
+   "en": "Allowed or not punished, but not sold freely",
+   "es": "Permitido o sin castigo, pero no se vende libremente",
+   "where": [
+    "src/customs/subjects.ts:96"
+   ]
+  },
+  {
+   "en": "Allowed with a parent’s or judge’s consent, and rare",
+   "es": "Permitido con el acuerdo de los padres o de un juez, y poco común",
+   "where": [
+    "src/customs/subjects.ts:73"
    ]
   },
   {
@@ -4642,6 +4873,20 @@
    "es": "Un complemento para Mundora: {0}",
    "where": [
     "src/addons/panel.ts:294"
+   ]
+  },
+  {
+   "en": "An adult having a beer or a glass of wine.",
+   "es": "Un adulto que se toma una cerveza o una copa de vino.",
+   "where": [
+    "src/customs/subjects.ts:29"
+   ]
+  },
+  {
+   "en": "An adult smoking cannabis at home, not as medicine.",
+   "es": "Un adulto que fuma cannabis en su casa, no como medicina.",
+   "where": [
+    "src/customs/subjects.ts:95"
    ]
   },
   {
@@ -6037,6 +6282,13 @@
    ]
   },
   {
+   "en": "At home and at the table",
+   "es": "En casa y en la mesa",
+   "where": [
+    "src/customs/subjects.ts:13"
+   ]
+  },
+  {
    "en": "At home anywhere! 🏡",
    "es": "¡En casa en todas partes! 🏡",
    "where": [
@@ -6489,7 +6741,7 @@
    "en": "Averages of 1961–1990 (CRU CL 2.0, University of East Anglia).",
    "es": "Promedios de 1961–1990 (CRU CL 2.0, Universidad de East Anglia).",
    "where": [
-    "src/guide/guide.ts:661"
+    "src/guide/guide.ts:664"
    ]
   },
   {
@@ -6695,7 +6947,7 @@
    "en": "Back to {0}",
    "es": "Volver a {0}",
    "where": [
-    "src/guide/guide.ts:344",
+    "src/guide/guide.ts:346",
     "src/then/machine.ts:857"
    ]
   },
@@ -6889,6 +7141,20 @@
    "es": "Apenas",
    "where": [
     "src/sky/scope-guide.ts:79"
+   ]
+  },
+  {
+   "en": "Bargaining over the price",
+   "es": "Regatear el precio",
+   "where": [
+    "src/customs/subjects.ts:49"
+   ]
+  },
+  {
+   "en": "Bargaining over the price at a market.",
+   "es": "Regatear el precio en un mercado.",
+   "where": [
+    "src/customs/subjects.ts:50"
    ]
   },
   {
@@ -7243,6 +7509,13 @@
    ]
   },
   {
+   "en": "Belief, power and the law",
+   "es": "Creencias, poder y ley",
+   "where": [
+    "src/customs/subjects.ts:18"
+   ]
+  },
+  {
    "en": "Beliefs",
    "es": "Creencias",
    "where": [
@@ -7481,28 +7754,28 @@
    "en": "Best months",
    "es": "Mejores meses",
    "where": [
-    "src/guide/guide.ts:737"
+    "src/guide/guide.ts:740"
    ]
   },
   {
    "en": "Best months to go: {0} (shaded).",
    "es": "Mejores meses para ir: {0} (sombreados).",
    "where": [
-    "src/guide/guide.ts:659"
+    "src/guide/guide.ts:662"
    ]
   },
   {
    "en": "Best order",
    "es": "Mejor orden",
    "where": [
-    "src/guide/guide.ts:282"
+    "src/guide/guide.ts:284"
    ]
   },
   {
    "en": "Best order: {0} km instead of {1}.",
    "es": "Mejor orden: {0} km en vez de {1}.",
    "where": [
-    "src/guide/guide.ts:284"
+    "src/guide/guide.ts:286"
    ]
   },
   {
@@ -7584,6 +7857,13 @@
    "es": "Betelgeuse, el hombro rojo de Orión, es una estrella supergigante. En los próximos 100 000 años, más o menos, colapsará y estallará como supernova, y esparcirá los elementos que formó.",
    "where": [
     "src/learn/tours.ts:1081"
+   ]
+  },
+  {
+   "en": "Better not",
+   "es": "Mejor no",
+   "where": [
+    "src/customs/panel.ts:17"
    ]
   },
   {
@@ -8302,7 +8582,7 @@
    "en": "Breeds, paintings, books, dishes and more: tap the country each one comes from",
    "es": "Razas, pinturas, libros, platos y más: toca el país de donde viene cada uno",
    "where": [
-    "src/features.ts:145"
+    "src/features.ts:148"
    ]
   },
   {
@@ -8985,7 +9265,7 @@
    "en": "Calling code",
    "es": "Prefijo telefónico",
    "where": [
-    "src/guide/guide.ts:611"
+    "src/guide/guide.ts:614"
    ]
   },
   {
@@ -9908,6 +10188,13 @@
    ]
   },
   {
+   "en": "Children who work",
+   "es": "Niños que trabajan",
+   "where": [
+    "src/customs/subjects.ts:86"
+   ]
+  },
+  {
    "en": "Children’s book",
    "es": "Libro infantil",
    "where": [
@@ -9969,6 +10256,20 @@
    "es": "Elige un archivo CSV",
    "where": [
     "src/mydata/panel.ts:69"
+   ]
+  },
+  {
+   "en": "Choose a country",
+   "es": "Elige un país",
+   "where": [
+    "src/customs/panel.ts:107"
+   ]
+  },
+  {
+   "en": "Choose a country…",
+   "es": "Elige un país…",
+   "where": [
+    "src/customs/panel.ts:107"
    ]
   },
   {
@@ -10153,6 +10454,13 @@
    ]
   },
   {
+   "en": "Clapping hands softly",
+   "es": "Palmadas suaves",
+   "where": [
+    "src/customs/subjects.ts:39"
+   ]
+  },
+  {
    "en": "Class starts at sunrise and goes on till near noon.",
    "es": "La clase empieza al salir el sol y dura casi hasta el mediodía.",
    "where": [
@@ -10299,8 +10607,8 @@
    "where": [
     "src/app/i18n.ts:82",
     "src/city3d/viewer.ts:1894",
-    "src/guide/guide.ts:353",
-    "src/guide/guide.ts:353",
+    "src/guide/guide.ts:355",
+    "src/guide/guide.ts:355",
     "src/space/around.ts:1191"
    ]
   },
@@ -10628,7 +10936,7 @@
    "en": "Colour in the world, country by country",
    "es": "Colorea el mundo, país por país",
    "where": [
-    "src/features.ts:144"
+    "src/features.ts:147"
    ]
   },
   {
@@ -11534,8 +11842,8 @@
    "en": "Country of the day",
    "es": "País del día",
    "where": [
-    "src/features.ts:174",
-    "src/features.ts:213",
+    "src/features.ts:177",
+    "src/features.ts:216",
     "src/fill/states.ts:313",
     "src/fill/states.ts:553"
    ]
@@ -11588,6 +11896,13 @@
    "es": "Coventry, 2020",
    "where": [
     "src/learn/tours.ts:652"
+   ]
+  },
+  {
+   "en": "Covering the face",
+   "es": "Cubrirse la cara",
+   "where": [
+    "src/customs/subjects.ts:57"
    ]
   },
   {
@@ -11975,6 +12290,24 @@
    ]
   },
   {
+   "en": "Customs",
+   "es": "Costumbres",
+   "where": [
+    "src/customs/panel.ts:37",
+    "src/customs/panel.ts:54",
+    "src/guide/guide.ts:51"
+   ]
+  },
+  {
+   "en": "Customs of the world",
+   "es": "Costumbres del mundo",
+   "where": [
+    "src/customs/layer.ts:18",
+    "src/customs/panel.ts:33",
+    "src/customs/panel.ts:77"
+   ]
+  },
+  {
    "en": "Cut where I look",
    "es": "Cortar donde miro",
    "where": [
@@ -12105,8 +12438,8 @@
    "en": "Daily challenge",
    "es": "Reto del día",
    "where": [
-    "src/features.ts:198",
-    "src/features.ts:200",
+    "src/features.ts:201",
+    "src/features.ts:203",
     "src/learn/learn.ts:579",
     "src/learn/learn.ts:602",
     "src/learn/learn.ts:604"
@@ -12402,7 +12735,7 @@
    "en": "Day trips",
    "es": "Excursiones",
    "where": [
-    "src/guide/guide.ts:746"
+    "src/guide/guide.ts:749"
    ]
   },
   {
@@ -13496,6 +13829,13 @@
    ]
   },
   {
+   "en": "Drinking alcohol",
+   "es": "Beber alcohol",
+   "where": [
+    "src/customs/subjects.ts:28"
+   ]
+  },
+  {
    "en": "Drive on the left",
    "es": "Por la izquierda",
    "where": [
@@ -13506,7 +13846,7 @@
    "en": "Driving",
    "es": "Se conduce",
    "where": [
-    "src/guide/guide.ts:610"
+    "src/guide/guide.ts:613"
    ]
   },
   {
@@ -13833,8 +14173,8 @@
    "en": "Earlier",
    "es": "Antes",
    "where": [
-    "src/guide/guide.ts:262",
-    "src/guide/guide.ts:488",
+    "src/guide/guide.ts:264",
+    "src/guide/guide.ts:491",
     "src/religions/panel.ts:250"
    ]
   },
@@ -14122,7 +14462,42 @@
    "es": "Comer",
    "where": [
     "src/guide/guide.ts:49",
-    "src/guide/guide.ts:742"
+    "src/guide/guide.ts:745"
+   ]
+  },
+  {
+   "en": "Eating a main meal with your hand, without cutlery or chopsticks.",
+   "es": "Comer un plato principal con la mano, sin cubiertos ni palillos.",
+   "where": [
+    "src/customs/subjects.ts:25"
+   ]
+  },
+  {
+   "en": "Eating pork",
+   "es": "Comer cerdo",
+   "where": [
+    "src/customs/subjects.ts:30"
+   ]
+  },
+  {
+   "en": "Eating pork, ham or bacon.",
+   "es": "Comer carne de cerdo, jamón o tocino.",
+   "where": [
+    "src/customs/subjects.ts:31"
+   ]
+  },
+  {
+   "en": "Eating with the left hand, or giving and taking things with it.",
+   "es": "Comer con la mano izquierda, o dar y recibir cosas con ella.",
+   "where": [
+    "src/customs/subjects.ts:27"
+   ]
+  },
+  {
+   "en": "Eating with your hand",
+   "es": "Comer con la mano",
+   "where": [
+    "src/customs/subjects.ts:24"
    ]
   },
   {
@@ -14269,7 +14644,7 @@
    "en": "Eight questions, the same for everyone today",
    "es": "Ocho preguntas, las mismas para todos hoy",
    "where": [
-    "src/features.ts:200",
+    "src/features.ts:203",
     "src/learn/learn.ts:582",
     "src/learn/learn.ts:603"
    ]
@@ -14487,6 +14862,13 @@
    ]
   },
   {
+   "en": "Ending a marriage by divorce.",
+   "es": "Terminar un matrimonio con el divorcio.",
+   "where": [
+    "src/customs/subjects.ts:70"
+   ]
+  },
+  {
    "en": "Energy and mining",
    "es": "Energía y minería",
    "where": [
@@ -14511,8 +14893,8 @@
    "en": "English",
    "es": "inglés",
    "where": [
-    "src/guide/guide.ts:677",
-    "src/guide/guide.ts:678"
+    "src/guide/guide.ts:680",
+    "src/guide/guide.ts:681"
    ]
   },
   {
@@ -14782,6 +15164,13 @@
    "where": [
     "src/sky/scope-yoursky.ts:168",
     "src/sky/scope-yoursky.ts:409"
+   ]
+  },
+  {
+   "en": "Etiquette",
+   "es": "Etiqueta",
+   "where": [
+    "src/customs/panel.ts:54"
    ]
   },
   {
@@ -15901,7 +16290,7 @@
    "es": "Llena el mapa",
    "where": [
     "src/addons/panel.ts:218",
-    "src/features.ts:144",
+    "src/features.ts:147",
     "src/fill/fill.ts:142",
     "src/fill/fill.ts:819",
     "src/fill/fill.ts:1008"
@@ -15922,7 +16311,7 @@
    "en": "Fill the map: the region of the day",
    "es": "Llena el mapa: la región del día",
    "where": [
-    "src/features.ts:210"
+    "src/features.ts:213"
    ]
   },
   {
@@ -15951,7 +16340,7 @@
    "en": "Fill the states: the country of the day",
    "es": "Llena los estados: el país del día",
    "where": [
-    "src/features.ts:215"
+    "src/features.ts:218"
    ]
   },
   {
@@ -16200,7 +16589,7 @@
    "en": "First grown here or nearby",
    "es": "Cultivados aquí o cerca por primera vez",
    "where": [
-    "src/guide/guide.ts:534"
+    "src/guide/guide.ts:537"
    ]
   },
   {
@@ -17171,7 +17560,7 @@
    "en": "From Mundora’s travel guide. Weather: CRU CL 2.0, 1961–1990. Museums: Wikidata.",
    "es": "De la guía de viaje de Mundora. Clima: CRU CL 2.0, 1961–1990. Museos: Wikidata.",
    "where": [
-    "src/guide/guide.ts:751"
+    "src/guide/guide.ts:754"
    ]
   },
   {
@@ -17227,7 +17616,7 @@
    "en": "From Wikivoyage",
    "es": "De Wikivoyage",
    "where": [
-    "src/guide/guide.ts:543"
+    "src/guide/guide.ts:546"
    ]
   },
   {
@@ -17374,7 +17763,7 @@
    "en": "From nearby countries",
    "es": "De países cercanos",
    "where": [
-    "src/guide/guide.ts:533"
+    "src/guide/guide.ts:536"
    ]
   },
   {
@@ -17518,7 +17907,7 @@
    "en": "From the rest of {0}",
    "es": "Del resto de {0}",
    "where": [
-    "src/guide/guide.ts:532"
+    "src/guide/guide.ts:535"
    ]
   },
   {
@@ -17588,7 +17977,7 @@
    "en": "From {0}",
    "es": "Desde {0}",
    "where": [
-    "src/guide/guide.ts:624"
+    "src/guide/guide.ts:627"
    ]
   },
   {
@@ -17603,6 +17992,20 @@
    "es": "Desde {0}: unos {1} km en línea recta.",
    "where": [
     "src/guide/export.ts:50"
+   ]
+  },
+  {
+   "en": "Frowned upon",
+   "es": "Mal visto",
+   "where": [
+    "src/customs/subjects.ts:20"
+   ]
+  },
+  {
+   "en": "Frowned upon: flush it",
+   "es": "Mal visto: se tira al inodoro",
+   "where": [
+    "src/customs/subjects.ts:36"
    ]
   },
   {
@@ -18100,6 +18503,13 @@
    ]
   },
   {
+   "en": "Getting divorced",
+   "es": "Divorciarse",
+   "where": [
+    "src/customs/subjects.ts:69"
+   ]
+  },
+  {
    "en": "Geysers",
    "es": "Géiseres",
    "where": [
@@ -18520,6 +18930,13 @@
    ]
   },
   {
+   "en": "Good to know",
+   "es": "Conviene saber",
+   "where": [
+    "src/customs/panel.ts:136"
+   ]
+  },
+  {
    "en": "Goodison Park, 1920",
    "es": "Goodison Park, 1920",
    "where": [
@@ -18697,8 +19114,8 @@
    "es": "Grandes construcciones",
    "where": [
     "src/app/i18n.ts:220",
-    "src/guide/guide.ts:573",
-    "src/guide/guide.ts:744",
+    "src/guide/guide.ts:576",
+    "src/guide/guide.ts:747",
     "src/modes/stories.ts:202",
     "src/play/pin.ts:22"
    ]
@@ -18799,6 +19216,13 @@
    "es": "Greenwich: 0° de longitud",
    "where": [
     "src/layers/packs/coords.ts:209"
+   ]
+  },
+  {
+   "en": "Greeting a friend with a kiss on the cheek.",
+   "es": "Saludar a un amigo o una amiga con un beso en la mejilla.",
+   "where": [
+    "src/customs/subjects.ts:41"
    ]
   },
   {
@@ -20430,6 +20854,13 @@
    ]
   },
   {
+   "en": "How most people see it today; regions, generations and families differ.",
+   "es": "Cómo lo ve hoy la mayoría; cambia según la región, la generación y la familia.",
+   "where": [
+    "src/customs/layer.ts:50"
+   ]
+  },
+  {
    "en": "How much of Pompeii is still under the ground?",
    "es": "¿Cuánto de Pompeya sigue bajo tierra?",
    "where": [
@@ -20572,6 +21003,13 @@
    "es": "Cómo verlo",
    "where": [
     "src/green/cards.ts:177"
+   ]
+  },
+  {
+   "en": "How two adults who meet for the first time usually greet each other.",
+   "es": "Cómo se saludan por lo general dos adultos que se ven por primera vez.",
+   "where": [
+    "src/customs/subjects.ts:38"
    ]
   },
   {
@@ -22094,9 +22532,9 @@
    "en": "In your trip",
    "es": "En tu viaje",
    "where": [
-    "src/guide/guide.ts:382",
-    "src/guide/guide.ts:382",
-    "src/guide/guide.ts:430"
+    "src/guide/guide.ts:384",
+    "src/guide/guide.ts:384",
+    "src/guide/guide.ts:432"
    ]
   },
   {
@@ -22759,6 +23197,7 @@
    "en": "It could not load. Check the connection and try again.",
    "es": "No se pudo cargar. Revisa la conexión e inténtalo de nuevo.",
    "where": [
+    "src/customs/panel.ts:80",
     "src/religions/panel.ts:97"
    ]
   },
@@ -23817,6 +24256,13 @@
    ]
   },
   {
+   "en": "Keeping a dog as a pet inside the home.",
+   "es": "Tener un perro como mascota dentro de la casa.",
+   "where": [
+    "src/customs/subjects.ts:33"
+   ]
+  },
+  {
    "en": "Keeping a shop",
    "es": "A cargo de una tienda",
    "where": [
@@ -23972,6 +24418,20 @@
    "es": "Kinsasa, hacia 1920",
    "where": [
     "src/learn/tours.ts:639"
+   ]
+  },
+  {
+   "en": "Kisses on the cheek",
+   "es": "Besos en la mejilla",
+   "where": [
+    "src/customs/subjects.ts:39"
+   ]
+  },
+  {
+   "en": "Kissing in the street",
+   "es": "Besarse en la calle",
+   "where": [
+    "src/customs/subjects.ts:44"
    ]
   },
   {
@@ -24412,7 +24872,7 @@
    "where": [
     "src/app/i18n.ts:89",
     "src/fill/fill.ts:57",
-    "src/guide/guide.ts:605",
+    "src/guide/guide.ts:608",
     "src/layers/packs/facts.ts:107",
     "src/layers/packs/lifepast.ts:193"
    ]
@@ -24571,8 +25031,8 @@
    "en": "Later",
    "es": "Después",
    "where": [
-    "src/guide/guide.ts:262",
-    "src/guide/guide.ts:488",
+    "src/guide/guide.ts:264",
+    "src/guide/guide.ts:491",
     "src/religions/panel.ts:250"
    ]
   },
@@ -24674,6 +25134,13 @@
    "es": "Leyes y gobierno",
    "where": [
     "src/legacy/legacy.ts:56"
+   ]
+  },
+  {
+   "en": "Laws change. Before you travel, check your government’s advice for this country.",
+   "es": "Las leyes cambian. Antes de viajar, revisa los consejos de tu gobierno para este país.",
+   "where": [
+    "src/customs/panel.ts:150"
    ]
   },
   {
@@ -24785,6 +25252,20 @@
    ]
   },
   {
+   "en": "Leaving a tip",
+   "es": "Dejar propina",
+   "where": [
+    "src/customs/subjects.ts:46"
+   ]
+  },
+  {
+   "en": "Leaving a tip after a meal in a restaurant.",
+   "es": "Dejar propina después de comer en un restaurante.",
+   "where": [
+    "src/customs/subjects.ts:47"
+   ]
+  },
+  {
    "en": "Left behind when seas and lakes dried up.",
    "es": "Lo que quedó cuando se secaron mares y lagos.",
    "where": [
@@ -24838,7 +25319,28 @@
    "en": "Legacy of the day",
    "es": "Legado del día",
    "where": [
-    "src/features.ts:267"
+    "src/features.ts:271"
+   ]
+  },
+  {
+   "en": "Legal and on sale",
+   "es": "Legal y a la venta",
+   "where": [
+    "src/customs/subjects.ts:96"
+   ]
+  },
+  {
+   "en": "Legal, and accepted by many",
+   "es": "Legal, y aceptado por muchos",
+   "where": [
+    "src/customs/subjects.ts:79"
+   ]
+  },
+  {
+   "en": "Legal, but frowned upon",
+   "es": "Legal, pero mal visto",
+   "where": [
+    "src/customs/subjects.ts:79"
    ]
   },
   {
@@ -25262,7 +25764,7 @@
    "en": "Link copied: paste it anywhere",
    "es": "Enlace copiado: pégalo donde quieras",
    "where": [
-    "src/guide/guide.ts:412"
+    "src/guide/guide.ts:414"
    ]
   },
   {
@@ -25513,6 +26015,20 @@
    ]
   },
   {
+   "en": "Living as a gender other than the one given at birth, or as neither a man nor a woman.",
+   "es": "Vivir con un género distinto del que se asignó al nacer, o sin ser hombre ni mujer.",
+   "where": [
+    "src/customs/subjects.ts:81"
+   ]
+  },
+  {
+   "en": "Living as another gender",
+   "es": "Vivir con otro género",
+   "where": [
+    "src/customs/subjects.ts:80"
+   ]
+  },
+  {
    "en": "Living at up to 6,700 m on Everest, the highest animal that lives there all year, eating insects blown up by the wind.",
    "es": "Vive hasta 6700 m en el Everest, el animal más alto que vive allí todo el año, comiendo insectos que sube el viento.",
    "where": [
@@ -25545,6 +26061,13 @@
    "es": "Estromatolitos vivos en agua el doble de salada que el mar: así eran los fósiles más antiguos cuando estaban vivos.",
    "where": [
     "src/geology/data.ts:327"
+   ]
+  },
+  {
+   "en": "Living together unmarried",
+   "es": "Vivir juntos sin casarse",
+   "where": [
+    "src/customs/subjects.ts:67"
    ]
   },
   {
@@ -25630,10 +26153,10 @@
    "es": "Cargando…",
    "where": [
     "src/addons/panel.ts:211",
-    "src/guide/guide.ts:452",
-    "src/layers/packs/lifepast.ts:265",
-    "src/religions/layer.ts:176",
-    "src/religions/panel.ts:91"
+    "src/customs/panel.ts:78",
+    "src/customs/panel.ts:131",
+    "src/guide/guide.ts:454",
+    "src/layers/packs/lifepast.ts:265"
    ]
   },
   {
@@ -26045,6 +26568,13 @@
    "es": "Luis XIV convirtió el pabellón de caza de su padre, a las afueras de París, en un enorme palacio, y en 1682 trasladó allí su corte y su gobierno.",
    "where": [
     "src/learn/tours.ts:108"
+   ]
+  },
+  {
+   "en": "Love and marriage",
+   "es": "Amor y matrimonio",
+   "where": [
+    "src/customs/subjects.ts:16"
    ]
   },
   {
@@ -26578,6 +27108,20 @@
    ]
   },
   {
+   "en": "Making fun of the president, the king or the government out loud.",
+   "es": "Burlarse en voz alta del presidente, del rey o del gobierno.",
+   "where": [
+    "src/customs/subjects.ts:93"
+   ]
+  },
+  {
+   "en": "Making fun of those in power",
+   "es": "Burlarse del poder",
+   "where": [
+    "src/customs/subjects.ts:92"
+   ]
+  },
+  {
    "en": "Mammals",
    "es": "Mamíferos",
    "where": [
@@ -26672,6 +27216,13 @@
    "where": [
     "src/religions/names.ts:14",
     "src/religions/names.ts:94"
+   ]
+  },
+  {
+   "en": "Manners",
+   "es": "Modales",
+   "where": [
+    "src/customs/panel.ts:54"
    ]
   },
   {
@@ -26796,8 +27347,8 @@
    "en": "Map games",
    "es": "Juegos en el mapa",
    "where": [
-    "src/features.ts:223",
-    "src/features.ts:225",
+    "src/features.ts:226",
+    "src/features.ts:228",
     "src/learn/progress.ts:379",
     "src/play/hop.ts:88",
     "src/play/menu.ts:86"
@@ -26947,6 +27498,48 @@
    ]
   },
   {
+   "en": "Marriages the parents arrange",
+   "es": "Matrimonios que arreglan los padres",
+   "where": [
+    "src/customs/subjects.ts:61"
+   ]
+  },
+  {
+   "en": "Marrying a cousin",
+   "es": "Casarse con un primo",
+   "where": [
+    "src/customs/subjects.ts:63"
+   ]
+  },
+  {
+   "en": "Marrying a first cousin.",
+   "es": "Casarse con un primo o una prima hermana.",
+   "where": [
+    "src/customs/subjects.ts:64"
+   ]
+  },
+  {
+   "en": "Marrying a foreigner",
+   "es": "Casarse con una persona extranjera",
+   "where": [
+    "src/customs/subjects.ts:74"
+   ]
+  },
+  {
+   "en": "Marrying before 18",
+   "es": "Casarse antes de los 18",
+   "where": [
+    "src/customs/subjects.ts:71"
+   ]
+  },
+  {
+   "en": "Marrying someone from another country.",
+   "es": "Casarse con alguien de otro país.",
+   "where": [
+    "src/customs/subjects.ts:75"
+   ]
+  },
+  {
    "en": "Mars",
    "es": "Marte",
    "where": [
@@ -27060,8 +27653,8 @@
    "es": "Domina el mundo",
    "where": [
     "src/addons/panel.ts:219",
-    "src/features.ts:160",
     "src/features.ts:163",
+    "src/features.ts:166",
     "src/fill/fill.ts:906",
     "src/learn/learn.ts:590"
    ]
@@ -27189,6 +27782,13 @@
    ]
   },
   {
+   "en": "May surprise you",
+   "es": "Puede sorprenderte",
+   "where": [
+    "src/customs/panel.ts:17"
+   ]
+  },
+  {
    "en": "May · the saguaro’s crown",
    "es": "Mayo · la corona del saguaro",
    "where": [
@@ -27241,7 +27841,7 @@
    "en": "Mean temperature by month (°C), the bars are rain ({0} mm a year); days from about {1} °C to {2} °C.",
    "es": "Temperatura media por mes (°C); las barras son la lluvia ({0} mm al año); días de unos {1} °C a {2} °C.",
    "where": [
-    "src/guide/guide.ts:660"
+    "src/guide/guide.ts:663"
    ]
   },
   {
@@ -27391,6 +27991,13 @@
    "es": "Media",
    "where": [
     "src/play/hop.ts:33"
+   ]
+  },
+  {
+   "en": "Meeting people",
+   "es": "Al encontrarse",
+   "where": [
+    "src/customs/subjects.ts:14"
    ]
   },
   {
@@ -28009,7 +28616,7 @@
    "en": "Money",
    "es": "Moneda",
    "where": [
-    "src/guide/guide.ts:607"
+    "src/guide/guide.ts:610"
    ]
   },
   {
@@ -28273,6 +28880,13 @@
    "es": "Más de 8000 soldados de arcilla de tamaño natural se enterraron hacia el 210 a. C. para proteger al primer emperador de China en el más allá, sin dos caras iguales. Unos campesinos que cavaban un pozo los encontraron en 1974, y siguen donde fueron enterrados.",
    "where": [
     "src/learn/tours.ts:710"
+   ]
+  },
+  {
+   "en": "More than one wife",
+   "es": "Más de una esposa",
+   "where": [
+    "src/customs/subjects.ts:65"
    ]
   },
   {
@@ -28662,7 +29276,7 @@
    "es": "Museos",
    "where": [
     "src/guide/guide.ts:49",
-    "src/guide/guide.ts:745",
+    "src/guide/guide.ts:748",
     "src/play/pin.ts:24"
    ]
   },
@@ -28670,7 +29284,7 @@
    "en": "Museums within a few km of the centre, the best known first (from Wikidata, CC0). Visitor numbers where Wikidata has them.",
    "es": "Museos a pocos km del centro, los más conocidos primero (de Wikidata, CC0). Visitantes cuando Wikidata los tiene.",
    "where": [
-    "src/guide/guide.ts:597"
+    "src/guide/guide.ts:600"
    ]
   },
   {
@@ -28781,7 +29395,7 @@
    "en": "My places",
    "es": "Mis lugares",
    "where": [
-    "src/guide/guide.ts:732"
+    "src/guide/guide.ts:735"
    ]
   },
   {
@@ -28819,8 +29433,8 @@
    "es": "Mi viaje",
    "where": [
     "src/guide/export.ts:35",
-    "src/guide/guide.ts:410",
-    "src/guide/guide.ts:725"
+    "src/guide/guide.ts:412",
+    "src/guide/guide.ts:728"
    ]
   },
   {
@@ -29681,7 +30295,7 @@
    "en": "New achievement",
    "es": "Nuevo logro",
    "where": [
-    "src/features.ts:281"
+    "src/features.ts:285"
    ]
   },
   {
@@ -29701,7 +30315,7 @@
    "where": [
     "src/artguide/cards.ts:38",
     "src/green/cards.ts:64",
-    "src/guide/guide.ts:155",
+    "src/guide/guide.ts:157",
     "src/legacy/legacy.ts:205",
     "src/modes/stories.ts:830"
    ]
@@ -29974,14 +30588,14 @@
    "en": "No Wikivoyage or Wikipedia page is linked to this city on Wikidata.",
    "es": "Ninguna página de Wikivoyage o Wikipedia está enlazada a esta ciudad en Wikidata.",
    "where": [
-    "src/guide/guide.ts:683"
+    "src/guide/guide.ts:686"
    ]
   },
   {
    "en": "No World Heritage site or great structure of ours is near here; Wikivoyage (Read more) has what to see.",
    "es": "Ningún sitio del Patrimonio Mundial ni gran construcción nuestra está cerca; Wikivoyage (Más) tiene qué ver.",
    "where": [
-    "src/guide/guide.ts:579"
+    "src/guide/guide.ts:582"
    ]
   },
   {
@@ -30066,7 +30680,7 @@
    "en": "No cities yet. Add some with +, or start from your Want to go list.",
    "es": "Todavía no hay ciudades. Agrégalas con + o empieza por tu lista de Quiero ir.",
    "where": [
-    "src/guide/guide.ts:240"
+    "src/guide/guide.ts:242"
    ]
   },
   {
@@ -30208,7 +30822,7 @@
    "en": "No month is mild and dry here.",
    "es": "Aquí ningún mes es templado y seco.",
    "where": [
-    "src/guide/guide.ts:659"
+    "src/guide/guide.ts:662"
    ]
   },
   {
@@ -30860,6 +31474,13 @@
    ]
   },
   {
+   "en": "Noses or foreheads touching",
+   "es": "Las narices o las frentes juntas",
+   "where": [
+    "src/customs/subjects.ts:39"
+   ]
+  },
+  {
    "en": "Not a member",
    "es": "No es miembro",
    "where": [
@@ -30902,6 +31523,20 @@
    ]
   },
   {
+   "en": "Not done, it can embarrass",
+   "es": "No se hace, puede incomodar",
+   "where": [
+    "src/customs/subjects.ts:48"
+   ]
+  },
+  {
+   "en": "Not everyone, not everywhere",
+   "es": "No todos, ni en todas partes",
+   "where": [
+    "src/customs/panel.ts:145"
+   ]
+  },
+  {
    "en": "Not founded yet: it began {0}",
    "es": "Aún no fundada: comenzó {0}",
    "where": [
@@ -30920,7 +31555,7 @@
    "en": "Not in the guide: hotels, restaurants by name, prices, visas and safety advice, which change too often to keep right. Wikivoyage and official sites have them.",
    "es": "No están en la guía: hoteles, restaurantes por nombre, precios, visados ni consejos de seguridad, que cambian demasiado para mantenerlos al día. Wikivoyage y los sitios oficiales los tienen.",
    "where": [
-    "src/guide/guide.ts:302"
+    "src/guide/guide.ts:304"
    ]
   },
   {
@@ -30998,6 +31633,13 @@
    "es": "No exactamente. ",
    "where": [
     "src/learn/learn.ts:1243"
+   ]
+  },
+  {
+   "en": "Not recognised, or very hard, and frowned upon",
+   "es": "No se reconoce, o es muy difícil, y está mal visto",
+   "where": [
+    "src/customs/subjects.ts:82"
    ]
   },
   {
@@ -31539,7 +32181,7 @@
    "es": "Sitio oficial",
    "where": [
     "src/artguide/cards.ts:75",
-    "src/guide/guide.ts:592"
+    "src/guide/guide.ts:595"
    ]
   },
   {
@@ -32055,7 +32697,7 @@
     "src/app/i18n.ts:333",
     "src/artguide/artguide.ts:113",
     "src/green/finder.ts:79",
-    "src/guide/guide.ts:432",
+    "src/guide/guide.ts:434",
     "src/learn/progress.ts:202"
    ]
   },
@@ -32185,7 +32827,7 @@
    "es": "Tal día como hoy",
    "where": [
     "src/addons/learn.ts:140",
-    "src/features.ts:191",
+    "src/features.ts:194",
     "src/learn/learn.ts:368",
     "src/learn/learn.ts:3168"
    ]
@@ -32929,14 +33571,14 @@
    "en": "Our Time travel stories do not stop here yet.",
    "es": "Nuestras historias de Viaje en el tiempo aún no pasan por aquí.",
    "where": [
-    "src/guide/guide.ts:665"
+    "src/guide/guide.ts:668"
    ]
   },
   {
    "en": "Our food stories have no dish from here yet.",
    "es": "Nuestras historias de comida aún no tienen platos de aquí.",
    "where": [
-    "src/guide/guide.ts:535"
+    "src/guide/guide.ts:538"
    ]
   },
   {
@@ -33418,6 +34060,13 @@
    ]
   },
   {
+   "en": "Palms together",
+   "es": "Las palmas juntas",
+   "where": [
+    "src/customs/subjects.ts:39"
+   ]
+  },
+  {
    "en": "Palus (a \"marsh\")",
    "es": "Palus (un «pantano»)",
    "where": [
@@ -33513,6 +34162,27 @@
    "es": "La fabricación de papel llegó a Italia, donde el pueblo de Fabriano añadió mazos movidos por agua y las primeras filigranas.",
    "where": [
     "src/learn/tours.ts:828"
+   ]
+  },
+  {
+   "en": "Papers can be changed to man or woman",
+   "es": "Los documentos se pueden cambiar a hombre o mujer",
+   "where": [
+    "src/customs/subjects.ts:82"
+   ]
+  },
+  {
+   "en": "Parents choosing whom their son or daughter marries, with their agreement.",
+   "es": "Que los padres elijan con quién se casa su hijo o su hija, con su acuerdo.",
+   "where": [
+    "src/customs/subjects.ts:62"
+   ]
+  },
+  {
+   "en": "Parents smacking a child at home.",
+   "es": "Que los padres le den una palmada o le peguen a un hijo en casa.",
+   "where": [
+    "src/customs/subjects.ts:89"
    ]
   },
   {
@@ -34293,7 +34963,7 @@
    "en": "Pick the cities you want to visit: for each one, what to eat, what to see, its museums and the practical facts. {0} cities; tap a dot on the map, or search.",
    "es": "Elige las ciudades que quieres visitar: de cada una, qué comer, qué ver, sus museos y los datos prácticos. {0} ciudades; toca un punto en el mapa o busca.",
    "where": [
-    "src/guide/guide.ts:225"
+    "src/guide/guide.ts:227"
    ]
   },
   {
@@ -34589,7 +35259,7 @@
     "src/green/cards.ts:100",
     "src/green/cards.ts:123",
     "src/green/cards.ts:182",
-    "src/guide/guide.ts:95"
+    "src/guide/guide.ts:97"
    ]
   },
   {
@@ -34975,7 +35645,7 @@
    "en": "Plugs",
    "es": "Enchufes",
    "where": [
-    "src/guide/guide.ts:609",
+    "src/guide/guide.ts:612",
     "src/layers/packs/facts.ts:264"
    ]
   },
@@ -35423,7 +36093,7 @@
    "en": "Print",
    "es": "Imprimir",
    "where": [
-    "src/guide/guide.ts:289"
+    "src/guide/guide.ts:291"
    ]
   },
   {
@@ -35591,9 +36261,9 @@
    "en": "Put it on the map",
    "es": "Ponlo en el mapa",
    "where": [
-    "src/features.ts:146",
-    "src/features.ts:179",
-    "src/features.ts:218",
+    "src/features.ts:149",
+    "src/features.ts:182",
+    "src/features.ts:221",
     "src/onmap/onmap.ts:82",
     "src/onmap/onmap.ts:382"
    ]
@@ -35610,7 +36280,7 @@
    "en": "Put it on the map: today",
    "es": "Ponlo en el mapa: hoy",
    "where": [
-    "src/features.ts:220",
+    "src/features.ts:223",
     "src/onmap/onmap.ts:649"
    ]
   },
@@ -36013,7 +36683,7 @@
    "en": "Read it all on Wikivoyage",
    "es": "Leerlo todo en Wikivoyage",
    "where": [
-    "src/guide/guide.ts:545"
+    "src/guide/guide.ts:548"
    ]
   },
   {
@@ -36107,6 +36777,13 @@
    "es": "Búsquedas recientes",
    "where": [
     "src/ui/search.ts:295"
+   ]
+  },
+  {
+   "en": "Recognised, with a third option in documents",
+   "es": "Reconocido, con una tercera opción en los documentos",
+   "where": [
+    "src/customs/subjects.ts:82"
    ]
   },
   {
@@ -36223,8 +36900,8 @@
    "en": "Region of the day",
    "es": "Región del día",
    "where": [
-    "src/features.ts:168",
-    "src/features.ts:208",
+    "src/features.ts:171",
+    "src/features.ts:211",
     "src/fill/fill.ts:525",
     "src/fill/fill.ts:991"
    ]
@@ -36414,42 +37091,42 @@
    "en": "Remind me of Put it on the map’s puzzle",
    "es": "Recuérdame el reto de Ponlo en el mapa",
    "where": [
-    "src/features.ts:219"
+    "src/features.ts:222"
    ]
   },
   {
    "en": "Remind me of the Daily challenge",
    "es": "Recuérdame el Reto del día",
    "where": [
-    "src/features.ts:199"
+    "src/features.ts:202"
    ]
   },
   {
    "en": "Remind me of the country of the day",
    "es": "Recuérdame el país del día",
    "where": [
-    "src/features.ts:214"
+    "src/features.ts:217"
    ]
   },
   {
    "en": "Remind me of the map games’ puzzles",
    "es": "Recuérdame los retos de los juegos en el mapa",
    "where": [
-    "src/features.ts:224"
+    "src/features.ts:227"
    ]
   },
   {
    "en": "Remind me of the region of the day",
    "es": "Recuérdame la región del día",
    "where": [
-    "src/features.ts:209"
+    "src/features.ts:212"
    ]
   },
   {
    "en": "Remind me to practise {0}",
    "es": "Recuérdame practicar {0}",
    "where": [
-    "src/features.ts:204"
+    "src/features.ts:207"
    ]
   },
   {
@@ -36465,7 +37142,7 @@
    "en": "Reminders",
    "es": "Recordatorios",
    "where": [
-    "src/features.ts:196",
+    "src/features.ts:199",
     "src/today/reminders.ts:375"
    ]
   },
@@ -36489,7 +37166,7 @@
    "where": [
     "src/addons/panel.ts:276",
     "src/app/i18n.ts:32",
-    "src/guide/guide.ts:262",
+    "src/guide/guide.ts:264",
     "src/sky/scope-views.ts:294",
     "src/sky/scope-views.ts:381"
    ]
@@ -37545,6 +38222,13 @@
    ]
   },
   {
+   "en": "Same-sex couples",
+   "es": "Parejas del mismo sexo",
+   "where": [
+    "src/customs/subjects.ts:77"
+   ]
+  },
+  {
    "en": "Sample return",
    "es": "Retorno de muestras",
    "where": [
@@ -37857,6 +38541,20 @@
    "es": "La despedida",
    "where": [
     "src/learn/tours.ts:781"
+   ]
+  },
+  {
+   "en": "Saying openly that you have no religion, or that you have left yours.",
+   "es": "Decir abiertamente que no tienes religión o que dejaste la tuya.",
+   "where": [
+    "src/customs/subjects.ts:91"
+   ]
+  },
+  {
+   "en": "Saying you don’t believe",
+   "es": "Decir que no crees",
+   "where": [
+    "src/customs/subjects.ts:90"
    ]
   },
   {
@@ -38215,7 +38913,7 @@
    "en": "Search the guide",
    "es": "Buscar en la guía",
    "where": [
-    "src/guide/guide.ts:227"
+    "src/guide/guide.ts:229"
    ]
   },
   {
@@ -38271,6 +38969,13 @@
    "where": [
     "src/addons/badges.ts:26",
     "src/addons/panel.ts:232"
+   ]
+  },
+  {
+   "en": "Section",
+   "es": "Sección",
+   "where": [
+    "src/customs/panel.ts:55"
    ]
   },
   {
@@ -38432,6 +39137,7 @@
    "es": "Verlo en el mapa",
    "where": [
     "src/addons/cards.ts:67",
+    "src/customs/panel.ts:156",
     "src/learn/learn.ts:2682"
    ]
   },
@@ -38576,6 +39282,13 @@
    "es": "Visible desde aquí: de {0} a {1}, máximo a las {2}.",
    "where": [
     "src/sky/scope-extras.ts:60"
+   ]
+  },
+  {
+   "en": "Seen in some places",
+   "es": "Se ve en algunos lugares",
+   "where": [
+    "src/customs/subjects.ts:36"
    ]
   },
   {
@@ -39134,6 +39847,13 @@
    ]
   },
   {
+   "en": "Shoes on indoors",
+   "es": "Zapatos puestos en casa",
+   "where": [
+    "src/customs/subjects.ts:22"
+   ]
+  },
+  {
    "en": "Shooting stars",
    "es": "Estrellas fugaces",
    "where": [
@@ -39188,6 +39908,13 @@
    "es": "Gatos de pelo corto",
    "where": [
     "src/layers/breeds-data.ts:102"
+   ]
+  },
+  {
+   "en": "Shorts and bare shoulders",
+   "es": "Pantalón corto y hombros descubiertos",
+   "where": [
+    "src/customs/subjects.ts:53"
    ]
   },
   {
@@ -39276,7 +40003,7 @@
     "src/artguide/cards.ts:57",
     "src/artguide/cards.ts:73",
     "src/artguide/cards.ts:109",
-    "src/guide/guide.ts:281"
+    "src/guide/guide.ts:283"
    ]
   },
   {
@@ -39748,21 +40475,21 @@
    "en": "Six places in {0} to put on the map",
    "es": "Seis lugares de {0} para poner en el mapa",
    "where": [
-    "src/features.ts:220"
+    "src/features.ts:223"
    ]
   },
   {
    "en": "Six places of a country to put on the map, Wordle style",
    "es": "Seis lugares de un país para poner en el mapa, al estilo Wordle",
    "where": [
-    "src/features.ts:146"
+    "src/features.ts:149"
    ]
   },
   {
    "en": "Six places to put on the map",
    "es": "Seis lugares para poner en el mapa",
    "where": [
-    "src/features.ts:220"
+    "src/features.ts:223"
    ]
   },
   {
@@ -39891,6 +40618,13 @@
    ]
   },
   {
+   "en": "Smacking children",
+   "es": "Pegarles a los niños",
+   "where": [
+    "src/customs/subjects.ts:88"
+   ]
+  },
+  {
    "en": "Small animals that could hide, burrow or eat almost anything came through: birds, mammals, crocodiles, turtles and lizards.",
    "es": "Sobrevivieron animales pequeños que podían esconderse, excavar o comer casi de todo: aves, mamíferos, cocodrilos, tortugas y lagartos.",
    "where": [
@@ -39958,6 +40692,13 @@
    "es": "Humo en las vigas, 1405",
    "where": [
     "src/learn/tours.ts:762"
+   ]
+  },
+  {
+   "en": "Smoking cannabis",
+   "es": "Fumar cannabis",
+   "where": [
+    "src/customs/subjects.ts:94"
    ]
   },
   {
@@ -40303,7 +41044,7 @@
    "en": "Something from the past that we still use today",
    "es": "Algo del pasado que todavía usamos hoy",
    "where": [
-    "src/features.ts:267"
+    "src/features.ts:271"
    ]
   },
   {
@@ -40652,8 +41393,8 @@
    "en": "Spanish",
    "es": "español",
    "where": [
-    "src/guide/guide.ts:677",
-    "src/guide/guide.ts:678"
+    "src/guide/guide.ts:680",
+    "src/guide/guide.ts:681"
    ]
   },
   {
@@ -41527,6 +42268,13 @@
    ]
   },
   {
+   "en": "Striped: the law forbids it, but it is common or tolerated",
+   "es": "Con rayas: la ley lo prohíbe, pero es común o se tolera",
+   "where": [
+    "src/customs/layer.ts:47"
+   ]
+  },
+  {
    "en": "Stripes: a second one, followed by a quarter or more",
    "es": "Rayas: una segunda, seguida por una cuarta parte o más",
    "where": [
@@ -41773,7 +42521,7 @@
    "en": "Sunrise and sunset today",
    "es": "Amanecer y atardecer hoy",
    "where": [
-    "src/guide/guide.ts:620"
+    "src/guide/guide.ts:623"
    ]
   },
   {
@@ -41978,7 +42726,7 @@
    "en": "Take it out",
    "es": "Quitarlo",
    "where": [
-    "src/guide/guide.ts:488"
+    "src/guide/guide.ts:491"
    ]
   },
   {
@@ -42161,7 +42909,7 @@
    "en": "Tap a dish for its story.",
    "es": "Toca un plato para ver su historia.",
    "where": [
-    "src/guide/guide.ts:536"
+    "src/guide/guide.ts:539"
    ]
   },
   {
@@ -42246,7 +42994,7 @@
    "en": "Tap a site to see where it is; a structure opens its story.",
    "es": "Toca un sitio para ver dónde está; una construcción abre su historia.",
    "where": [
-    "src/guide/guide.ts:580"
+    "src/guide/guide.ts:583"
    ]
   },
   {
@@ -46487,6 +47235,13 @@
    ]
   },
   {
+   "en": "The first greeting",
+   "es": "El primer saludo",
+   "where": [
+    "src/customs/subjects.ts:37"
+   ]
+  },
+  {
    "en": "The first jug",
    "es": "El primer cántaro",
    "where": [
@@ -47217,6 +47972,27 @@
    ]
   },
   {
+   "en": "The law",
+   "es": "La ley",
+   "where": [
+    "src/customs/panel.ts:17"
+   ]
+  },
+  {
+   "en": "The law allows it, many families do not",
+   "es": "La ley lo permite, muchas familias no",
+   "where": [
+    "src/customs/subjects.ts:85"
+   ]
+  },
+  {
+   "en": "The law asks for a man’s permission",
+   "es": "La ley pide el permiso de un hombre",
+   "where": [
+    "src/customs/subjects.ts:85"
+   ]
+  },
+  {
    "en": "The layers",
    "es": "Las capas",
    "where": [
@@ -47256,6 +48032,13 @@
    "es": "La leyenda de un mensajero que corrió hasta Atenas para anunciar una victoria sobre los persas, y murió, le dio su nombre al maratón.",
    "where": [
     "src/learn/tours.ts:504"
+   ]
+  },
+  {
+   "en": "The levels say how most adults in the towns and cities see each thing today. They come from laws, government travel advice, surveys and cultural guides, and they simplify: people differ.",
+   "es": "Los niveles dicen cómo ve hoy cada cosa la mayoría de los adultos de pueblos y ciudades. Salen de leyes, consejos oficiales de viaje, encuestas y guías culturales, y simplifican: la gente no es toda igual.",
+   "where": [
+    "src/customs/panel.ts:148"
    ]
   },
   {
@@ -48900,7 +49683,7 @@
    "en": "The travel guide needs its data; check your connection.",
    "es": "La guía de viaje necesita sus datos; revisa tu conexión.",
    "where": [
-    "src/guide/guide.ts:221"
+    "src/guide/guide.ts:223"
    ]
   },
   {
@@ -49564,6 +50347,13 @@
    ]
   },
   {
+   "en": "They can marry",
+   "es": "Se pueden casar",
+   "where": [
+    "src/customs/subjects.ts:79"
+   ]
+  },
+  {
    "en": "They fly over the Himalaya; tracked at 7,290 m. Their blood holds oxygen better than ours.",
    "es": "Cruzan el Himalaya; seguidos a 7290 m. Su sangre retiene el oxígeno mejor que la nuestra.",
    "where": [
@@ -49715,7 +50505,7 @@
    "en": "This city’s guide could not be loaded; check your connection.",
    "es": "No se pudo cargar la guía de esta ciudad; revisa tu conexión.",
    "where": [
-    "src/guide/guide.ts:456"
+    "src/guide/guide.ts:458"
    ]
   },
   {
@@ -49863,7 +50653,7 @@
    "en": "This is already the shortest order.",
    "es": "Este ya es el orden más corto.",
    "where": [
-    "src/guide/guide.ts:284"
+    "src/guide/guide.ts:286"
    ]
   },
   {
@@ -50242,6 +51032,13 @@
    ]
   },
   {
+   "en": "Throwing used toilet paper into a bin, not down the toilet.",
+   "es": "Tirar el papel higiénico usado a un cesto, no al inodoro.",
+   "where": [
+    "src/customs/subjects.ts:35"
+   ]
+  },
+  {
    "en": "Thurles, 1884",
    "es": "Thurles, 1884",
    "where": [
@@ -50399,7 +51196,7 @@
    "en": "Time there now",
    "es": "Hora allí ahora",
    "where": [
-    "src/guide/guide.ts:618"
+    "src/guide/guide.ts:621"
    ]
   },
   {
@@ -50650,7 +51447,7 @@
    "en": "Today in deep time",
    "es": "Hoy en el tiempo profundo",
    "where": [
-    "src/features.ts:259"
+    "src/features.ts:263"
    ]
   },
   {
@@ -50776,7 +51573,7 @@
    "en": "Today’s goal: {0} of {1} answers",
    "es": "Meta de hoy: {0} de {1} respuestas",
    "where": [
-    "src/features.ts:161"
+    "src/features.ts:164"
    ]
   },
   {
@@ -50784,6 +51581,13 @@
    "es": "Tierras de hoy: más antiguo que el modelo de placas",
    "where": [
     "src/app/i18n.ts:230"
+   ]
+  },
+  {
+   "en": "Toilet paper in the bin",
+   "es": "Papel higiénico al cesto",
+   "where": [
+    "src/customs/subjects.ts:34"
    ]
   },
   {
@@ -50876,7 +51680,7 @@
    "es": "El cielo de esta noche",
    "where": [
     "src/air/sky.ts:75",
-    "src/features.ts:263",
+    "src/features.ts:267",
     "src/sky/sky.ts:364",
     "src/sky/tonight.ts:115",
     "src/sky/tonight.ts:122"
@@ -50993,6 +51797,13 @@
    "es": "Topacio",
    "where": [
     "src/geology/data.ts:237"
+   ]
+  },
+  {
+   "en": "Topless on the beach",
+   "es": "Topless en la playa",
+   "where": [
+    "src/customs/subjects.ts:59"
    ]
   },
   {
@@ -51133,9 +51944,9 @@
    "en": "Travel guide",
    "es": "Guía de viaje",
    "where": [
-    "src/guide/guide.ts:92",
-    "src/guide/guide.ts:305",
-    "src/guide/guide.ts:355"
+    "src/guide/guide.ts:94",
+    "src/guide/guide.ts:307",
+    "src/guide/guide.ts:357"
    ]
   },
   {
@@ -51736,6 +52547,13 @@
    "es": "Dos vidas lado a lado",
    "where": [
     "src/app/i18n.ts:285"
+   ]
+  },
+  {
+   "en": "Two men or two women living openly as a couple.",
+   "es": "Dos hombres o dos mujeres que viven abiertamente como pareja.",
+   "where": [
+    "src/customs/subjects.ts:78"
    ]
   },
   {
@@ -52439,6 +53257,34 @@
    ]
   },
   {
+   "en": "Using the left hand",
+   "es": "Usar la mano izquierda",
+   "where": [
+    "src/customs/subjects.ts:26"
+   ]
+  },
+  {
+   "en": "Usual",
+   "es": "Habitual",
+   "where": [
+    "src/customs/subjects.ts:20"
+   ]
+  },
+  {
+   "en": "Usual and expected",
+   "es": "Habitual y esperada",
+   "where": [
+    "src/customs/subjects.ts:48"
+   ]
+  },
+  {
+   "en": "Usual: the pipes can block",
+   "es": "Habitual: las cañerías se tapan",
+   "where": [
+    "src/customs/subjects.ts:36"
+   ]
+  },
+  {
    "en": "Utah",
    "es": "Utah",
    "where": [
@@ -52960,6 +53806,13 @@
    ]
   },
   {
+   "en": "Walking into someone’s home with your shoes on.",
+   "es": "Entrar en la casa de alguien con los zapatos puestos.",
+   "where": [
+    "src/customs/subjects.ts:23"
+   ]
+  },
+  {
    "en": "Wall",
    "es": "Muralla",
    "where": [
@@ -53291,10 +54144,31 @@
    ]
   },
   {
+   "en": "We found no good source",
+   "es": "No encontramos una buena fuente",
+   "where": [
+    "src/customs/layer.ts:56"
+   ]
+  },
+  {
+   "en": "We found no good source on: {0}.",
+   "es": "No encontramos una buena fuente sobre: {0}.",
+   "where": [
+    "src/customs/panel.ts:144"
+   ]
+  },
+  {
    "en": "We have nobody from here yet.",
    "es": "No tenemos a nadie de aquí todavía.",
    "where": [
     "src/lives/lives.ts:176"
+   ]
+  },
+  {
+   "en": "We have nothing about its customs yet.",
+   "es": "Todavía no tenemos nada sobre sus costumbres.",
+   "where": [
+    "src/customs/panel.ts:130"
    ]
   },
   {
@@ -53322,7 +54196,7 @@
    "en": "Weather by month",
    "es": "El clima mes a mes",
    "where": [
-    "src/guide/guide.ts:657"
+    "src/guide/guide.ts:660"
    ]
   },
   {
@@ -53379,6 +54253,13 @@
    "es": "Te damos la bienvenida a Mundora",
    "where": [
     "src/ui/welcome.ts:58"
+   ]
+  },
+  {
+   "en": "Welcome, not expected",
+   "es": "Bienvenida, no se espera",
+   "where": [
+    "src/customs/subjects.ts:48"
    ]
   },
   {
@@ -53573,7 +54454,7 @@
    "en": "What happened on this day: events, births and deaths",
    "es": "Lo que pasó un día como hoy: hechos, nacimientos y muertes",
    "where": [
-    "src/features.ts:191"
+    "src/features.ts:194"
    ]
   },
   {
@@ -53588,6 +54469,13 @@
    "es": "Qué queda hoy",
    "where": [
     "src/religions/page.ts:144"
+   ]
+  },
+  {
+   "en": "What is normal in one place can surprise, offend or even be a crime in another. Choose a country, or tap one on the map, for what to know there. Or tap a subject to see it across the world.",
+   "es": "Lo que es normal en un lugar puede sorprender, ofender o hasta ser un delito en otro. Elige un país, o tócalo en el mapa, para saber qué conviene conocer allí. O toca un tema para verlo en todo el mundo.",
+   "where": [
+    "src/customs/panel.ts:111"
    ]
   },
   {
@@ -53611,6 +54499,20 @@
    "es": "¿Qué hay bajo el alfiler?",
    "where": [
     "src/learn/learn.ts:1691"
+   ]
+  },
+  {
+   "en": "What is usual, accepted, frowned upon or against the law in each country: shoes indoors, greetings, tips, clothes, alcohol, marriage, same-sex couples, children, faith and more. Choose a subject and tap a country.",
+   "es": "Qué es habitual, aceptado, mal visto o ilegal en cada país: los zapatos en casa, los saludos, las propinas, la ropa, el alcohol, el matrimonio, las parejas del mismo sexo, los niños, la fe y más. Elige un tema y toca un país.",
+   "where": [
+    "src/customs/layer.ts:19"
+   ]
+  },
+  {
+   "en": "What is usual, frowned upon or against the law, country by country",
+   "es": "Qué es habitual, mal visto o ilegal, país por país",
+   "where": [
+    "src/customs/panel.ts:55"
    ]
   },
   {
@@ -53749,6 +54651,20 @@
    ]
   },
   {
+   "en": "What people do",
+   "es": "Qué se hace",
+   "where": [
+    "src/customs/layer.ts:59"
+   ]
+  },
+  {
+   "en": "What people wear",
+   "es": "La ropa",
+   "where": [
+    "src/customs/subjects.ts:15"
+   ]
+  },
+  {
    "en": "What remains",
    "es": "Lo que queda",
    "where": [
@@ -53759,7 +54675,7 @@
    "en": "What the Time travel stories tell of this place: tap one to open its story at that step.",
    "es": "Lo que cuentan de este lugar las historias de Viaje en el tiempo: toca una para abrirla en ese paso.",
    "where": [
-    "src/guide/guide.ts:672"
+    "src/guide/guide.ts:675"
    ]
   },
   {
@@ -54492,7 +55408,7 @@
    "en": "Where is it from?",
    "es": "¿De dónde es?",
    "where": [
-    "src/features.ts:145",
+    "src/features.ts:148",
     "src/fill/fill.ts:925",
     "src/learn/learn.ts:481"
    ]
@@ -54960,6 +55876,13 @@
    "es": "Dónde se inventaron las cosas y cómo viajaron: los cuatro grandes inventos de China, los relojes, las lentes, el vuelo, el telégrafo y la web, la energía, las cosas de todos los días, los primeros en disputa y los inventos de América Latina.",
    "where": [
     "src/app/i18n.ts:269"
+   ]
+  },
+  {
+   "en": "Where this comes from",
+   "es": "De dónde sale esto",
+   "where": [
+    "src/customs/panel.ts:147"
    ]
   },
   {
@@ -56253,7 +57176,7 @@
    "en": "Wikidata lists no museum near the centre of this city.",
    "es": "Wikidata no tiene museos cerca del centro de esta ciudad.",
    "where": [
-    "src/guide/guide.ts:584"
+    "src/guide/guide.ts:587"
    ]
   },
   {
@@ -56274,21 +57197,21 @@
    "en": "Wikivoyage is a free travel guide written by travellers: where to stay, how to get around, restaurants, prices and safety, kept up to date by its writers.",
    "es": "Wikivoyage es una guía de viaje libre escrita por viajeros: dónde dormir, cómo moverse, restaurantes, precios y seguridad, al día gracias a sus autores.",
    "where": [
-    "src/guide/guide.ts:682"
+    "src/guide/guide.ts:685"
    ]
   },
   {
    "en": "Wikivoyage: loading…",
    "es": "Wikivoyage: cargando…",
    "where": [
-    "src/guide/guide.ts:538"
+    "src/guide/guide.ts:541"
    ]
   },
   {
    "en": "Wikivoyage’s “Eat” section could not be read (offline, or no page for this city).",
    "es": "No se pudo leer la sección “Comer” de Wikivoyage (sin conexión o sin página para esta ciudad).",
    "where": [
-    "src/guide/guide.ts:542"
+    "src/guide/guide.ts:545"
    ]
   },
   {
@@ -56657,10 +57580,31 @@
    ]
   },
   {
+   "en": "Women deciding for themselves",
+   "es": "Mujeres que deciden por sí mismas",
+   "where": [
+    "src/customs/subjects.ts:83"
+   ]
+  },
+  {
    "en": "Women here ran bars, wove for a living and lent money. They backed candidates by name, though they could not vote.",
    "es": "Aquí las mujeres llevaban tabernas, tejían para ganarse la vida y prestaban dinero. Apoyaban a candidatos con su nombre, aunque no podían votar.",
    "where": [
     "src/city3d/folk-cards.ts:90"
+   ]
+  },
+  {
+   "en": "Women with uncovered hair",
+   "es": "Mujeres con el pelo descubierto",
+   "where": [
+    "src/customs/subjects.ts:55"
+   ]
+  },
+  {
+   "en": "Women, children and gender",
+   "es": "Mujeres, niños y género",
+   "where": [
+    "src/customs/subjects.ts:17"
    ]
   },
   {
@@ -56717,6 +57661,13 @@
    "es": "Palabras y nombres que nos dieron",
    "where": [
     "src/legacy/legacy.ts:525"
+   ]
+  },
+  {
+   "en": "Words, without touching",
+   "es": "Palabras, sin contacto",
+   "where": [
+    "src/customs/subjects.ts:39"
    ]
   },
   {
@@ -56813,7 +57764,7 @@
     "src/app/i18n.ts:271",
     "src/app/i18n.ts:348",
     "src/fill/fill.ts:95",
-    "src/guide/guide.ts:743",
+    "src/guide/guide.ts:746",
     "src/layers/packs/heritage.ts:363"
    ]
   },
@@ -56821,14 +57772,14 @@
    "en": "World Heritage in the city",
    "es": "Patrimonio Mundial en la ciudad",
    "where": [
-    "src/guide/guide.ts:572"
+    "src/guide/guide.ts:575"
    ]
   },
   {
    "en": "World Heritage since {0}",
    "es": "Patrimonio Mundial desde {0}",
    "where": [
-    "src/guide/guide.ts:567"
+    "src/guide/guide.ts:570"
    ]
   },
   {
@@ -57383,15 +58334,15 @@
    "en": "Your trip",
    "es": "Tu viaje",
    "where": [
-    "src/guide/guide.ts:238",
-    "src/guide/guide.ts:428"
+    "src/guide/guide.ts:240",
+    "src/guide/guide.ts:430"
    ]
   },
   {
    "en": "Your trip is on the map. Open the Travel guide to change it.",
    "es": "Tu viaje está en el mapa. Abre la Guía de viaje para cambiarlo.",
    "where": [
-    "src/guide/guide.ts:393"
+    "src/guide/guide.ts:395"
    ]
   },
   {
@@ -57976,9 +58927,9 @@
    "en": "about",
    "es": "unas",
    "where": [
-    "src/guide/guide.ts:269",
-    "src/guide/guide.ts:624",
-    "src/guide/guide.ts:733"
+    "src/guide/guide.ts:271",
+    "src/guide/guide.ts:627",
+    "src/guide/guide.ts:736"
    ]
   },
   {
@@ -58144,6 +59095,15 @@
    "es": "Instalados",
    "where": [
     "src/addons/panel.ts:109"
+   ]
+  },
+  {
+   "ctx": "advice to a visitor: a thing to do",
+   "key": "advice to a visitor: a thing to do\u0004Do",
+   "en": "Do",
+   "es": "Haz",
+   "where": [
+    "src/customs/panel.ts:17"
    ]
   },
   {
@@ -58524,7 +59484,7 @@
    "en": "by air",
    "es": "en avión",
    "where": [
-    "src/guide/guide.ts:624"
+    "src/guide/guide.ts:627"
    ]
   },
   {
@@ -58560,7 +59520,7 @@
    "en": "capital",
    "es": "capital",
    "where": [
-    "src/guide/guide.ts:437"
+    "src/guide/guide.ts:439"
    ]
   },
   {
@@ -58762,7 +59722,7 @@
    "es": "día",
    "where": [
     "src/guide/export.ts:49",
-    "src/guide/guide.ts:729"
+    "src/guide/guide.ts:732"
    ]
   },
   {
@@ -58777,7 +59737,7 @@
    "es": "días",
    "where": [
     "src/guide/export.ts:49",
-    "src/guide/guide.ts:729"
+    "src/guide/guide.ts:732"
    ]
   },
   {
@@ -58851,7 +59811,7 @@
    "en": "From {0}",
    "es": "De {0}",
    "where": [
-    "src/guide/guide.ts:531"
+    "src/guide/guide.ts:534"
    ]
   },
   {
@@ -59127,14 +60087,14 @@
    "en": "in English",
    "es": "en inglés",
    "where": [
-    "src/guide/guide.ts:543"
+    "src/guide/guide.ts:546"
    ]
   },
   {
    "en": "in Spanish",
    "es": "en español",
    "where": [
-    "src/guide/guide.ts:543"
+    "src/guide/guide.ts:546"
    ]
   },
   {
@@ -60109,7 +61069,7 @@
    "en": "on the left",
    "es": "por la izquierda",
    "where": [
-    "src/guide/guide.ts:610"
+    "src/guide/guide.ts:613"
    ]
   },
   {
@@ -60130,7 +61090,7 @@
    "en": "on the right",
    "es": "por la derecha",
    "where": [
-    "src/guide/guide.ts:610"
+    "src/guide/guide.ts:613"
    ]
   },
   {
@@ -60172,7 +61132,7 @@
    "en": "people",
    "es": "habitantes",
    "where": [
-    "src/guide/guide.ts:437",
+    "src/guide/guide.ts:439",
     "src/play/hop.ts:370"
    ]
   },
@@ -60646,7 +61606,7 @@
    "en": "text CC BY-SA, by Wikivoyage’s writers",
    "es": "texto CC BY-SA, de los autores de Wikivoyage",
    "where": [
-    "src/guide/guide.ts:545"
+    "src/guide/guide.ts:548"
    ]
   },
   {
@@ -60764,7 +61724,7 @@
    "en": "the same as yours",
    "es": "la misma que la tuya",
    "where": [
-    "src/guide/guide.ts:618"
+    "src/guide/guide.ts:621"
    ]
   },
   {
@@ -60786,14 +61746,14 @@
    "en": "the sun does not rise",
    "es": "el sol no sale",
    "where": [
-    "src/guide/guide.ts:620"
+    "src/guide/guide.ts:623"
    ]
   },
   {
    "en": "the sun does not set",
    "es": "el sol no se pone",
    "where": [
-    "src/guide/guide.ts:620"
+    "src/guide/guide.ts:623"
    ]
   },
   {
@@ -60858,7 +61818,7 @@
    "en": "Clear",
    "es": "Vaciar",
    "where": [
-    "src/guide/guide.ts:290"
+    "src/guide/guide.ts:292"
    ]
   },
   {
@@ -60974,7 +61934,7 @@
    "en": "type",
    "es": "tipo",
    "where": [
-    "src/guide/guide.ts:609",
+    "src/guide/guide.ts:612",
     "src/layers/packs/facts.ts:264"
    ]
   },
@@ -61084,6 +62044,15 @@
    "es": "al oeste del meridiano, bajando",
    "where": [
     "src/sky/scope-guide.ts:138"
+   ]
+  },
+  {
+   "ctx": "what the map is about, chosen from a list",
+   "key": "what the map is about, chosen from a list\u0004Subject",
+   "en": "Subject",
+   "es": "Tema",
+   "where": [
+    "src/customs/layer.ts:23"
    ]
   },
   {
@@ -61487,6 +62456,13 @@
    ]
   },
   {
+   "en": "{0} (it varies)",
+   "es": "{0} (varía)",
+   "where": [
+    "src/customs/data.ts:62"
+   ]
+  },
+  {
    "en": "{0} (since {1})",
    "es": "{0} (desde {1})",
    "where": [
@@ -61846,7 +62822,7 @@
    "en": "{0} cities added.",
    "es": "{0} ciudades agregadas.",
    "where": [
-    "src/guide/guide.ts:299"
+    "src/guide/guide.ts:301"
    ]
   },
   {
@@ -62109,14 +63085,14 @@
    "en": "{0} h ahead of you",
    "es": "{0} h más que tú",
    "where": [
-    "src/guide/guide.ts:618"
+    "src/guide/guide.ts:621"
    ]
   },
   {
    "en": "{0} h behind you",
    "es": "{0} h menos que tú",
    "where": [
-    "src/guide/guide.ts:618"
+    "src/guide/guide.ts:621"
    ]
   },
   {
@@ -62361,7 +63337,7 @@
    "en": "{0} km in all.",
    "es": "{0} km en total.",
    "where": [
-    "src/guide/guide.ts:274"
+    "src/guide/guide.ts:276"
    ]
   },
   {
@@ -62886,7 +63862,7 @@
    "en": "{0} puzzles today: {1}…",
    "es": "{0} retos hoy: {1}…",
    "where": [
-    "src/features.ts:225"
+    "src/features.ts:228"
    ]
   },
   {
@@ -63098,7 +64074,7 @@
    "en": "{0} to review",
    "es": "{0} por repasar",
    "where": [
-    "src/features.ts:161"
+    "src/features.ts:164"
    ]
   },
   {
@@ -63171,7 +64147,7 @@
    "es": "{0} visitantes al año",
    "where": [
     "src/artguide/artguide.ts:256",
-    "src/guide/guide.ts:588",
+    "src/guide/guide.ts:591",
     "src/layers/packs/artmap.ts:80"
    ]
   },
@@ -63706,7 +64682,7 @@
    "en": "{0}’s national dish",
    "es": "Plato nacional de {0}",
    "where": [
-    "src/guide/guide.ts:526"
+    "src/guide/guide.ts:529"
    ]
   },
   {
