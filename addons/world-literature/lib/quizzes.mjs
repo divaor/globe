@@ -9,7 +9,8 @@ import { fmtYear } from './core.mjs';
 import { rng, shuffle, distractors, yearOf, plain, cap, fold, uniq, slug } from '../../shared/util.mjs';
 import { fits } from '../../classical-music/lib/core.mjs';
 
-const MAX_Q = 2500;
+// A round asks 10–12; a quiz keeps enough for many rounds without making the pack slow to load on a phone.
+const MAX_Q = 1000;
 const km = (a, b) => { const R = 6371, t = Math.PI / 180; const dLat = (b[1] - a[1]) * t, dLon = (b[0] - a[0]) * t; const x = Math.sin(dLat / 2) ** 2 + Math.cos(a[1] * t) * Math.cos(b[1] * t) * Math.sin(dLon / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(x)); };
 export const REGIONS = {
   europe: ['Europe', '🏰', 'ALB AND AUT BEL BGR BIH BLR CHE CYP CZE DEU DNK ESP EST FIN FRA GBR GRC HRV HUN IRL ISL ITA LIE LTU LUX LVA MDA MKD MLT MNE NLD NOR POL PRT ROU RUS SRB SVK SVN SWE UKR VAT'],
@@ -57,7 +58,8 @@ export function buildQuizzes(D, K, lessons, log) {
     const qs = list.filter(Boolean);
     if (quiz.generate) { quiz.generate = quiz.generate.filter((g) => fits(K.items, ERAS, g.from, g.ask, need[g.ask] ?? 4)); if (!quiz.generate.length) delete quiz.generate; }
     if (qs.length + (quiz.generate?.length ? 10 : 0) < 6) { log.push(`quiz ${quiz.id}: too few questions (${qs.length})`); return; }
-    quizzes.push({ count: 10, volume: 0.25, ...quiz, ...(qs.length ? { questions: shuffle(qs, r).slice(0, MAX_Q) } : {}) });
+    const { max = MAX_Q, ...rest } = quiz;
+    quizzes.push({ count: 10, volume: 0.25, ...rest, ...(qs.length ? { questions: shuffle(qs, r).slice(0, max) } : {}) });
   };
   const lineText = (l) => (l.english ? `“${l.english}”${l.original && fold(l.original) !== fold(l.english) && l.original.length < 200 ? ` (${l.original})` : ''}` : `“${l.original}”`);
   const famWorks = (lvl) => works.filter((w) => (Array.isArray(lvl) ? lvl.includes(w.level) : w.level === lvl));
@@ -161,7 +163,7 @@ export function buildQuizzes(D, K, lessons, log) {
     ...gap.map((w) => { const b = yearOf(authorById.get(w.author).born); return { type: 'truefalse', q: `“${w.title}” (${fmtYear(wy(w))}) is set before its author was born.`, answer: w.setting.from < b, item: w.id, note: `It is set in ${K.setWhen(w.setting)}; ${aname(w.author)} was born in ${fmtYear(b)}.` }; }),
     ...orderSet(timed, r, wlabel),
   ]);
-  const placeQs = works.flatMap((w) => w.places.filter((p) => p.role).map((p) => ({ type: 'tap', q: `In “${w.title}”: ${p.role.replace(/\.$/, '')}. Tap where it is.`, at: p.at, km: 250, item: w.id, view: { at: (w.setting?.at ?? p.at), zoom: 3 }, after: { at: p.at, zoom: 7, pins: [{ at: p.at, label: p.name, icon: '📖' }] }, note: `${p.name}.` })));
+  const placeQs = works.flatMap((w) => w.places.filter((p) => p.role).map((p) => ({ type: 'tap', q: `In “${w.title}”: ${p.role.replace(/\.$/, '')}. Tap where it is.`, at: p.at, km: 250, item: w.id, view: { at: [Math.round(p.at[0] / 30) * 30, Math.round(p.at[1] / 30) * 30 || 15], zoom: 2 }, after: { at: p.at, zoom: 7, pins: [{ at: p.at, label: p.name, icon: '📖' }] }, note: `${p.name}.` })));
   push({ id: 'places-in-books', group: 'The map of books', name: 'Places in the books', icon: '🧭', desc: 'Inns, castles, islands, cities: find them on the map', music: music.mixed, count: 12 }, placeQs);
   const jw = works.filter((w) => w.journey.length >= 4);
   const journeyQs = [];
@@ -226,7 +228,7 @@ export function buildQuizzes(D, K, lessons, log) {
     const ws = works.filter((w) => regionOf(w.author ? authorById.get(w.author)?.country : w.setting?.country) === rid);
     if (ws.length < 8) continue;
     const as = authors.filter((a) => regionOf(a.country) === rid);
-    push({ id: `world-${rid}`, group: 'Literatures of the world', name: rname, icon, desc: `${ws.length} works and ${as.length} writers: who, where, when`, music: music.region[rid]?.length ? music.region[rid] : music.mixed, count: 12 },
+    push({ id: `world-${rid}`, group: 'Literatures of the world', name: rname, icon, desc: `${ws.length} works and ${as.length} writers: who, where, when`, music: music.region[rid]?.length ? music.region[rid] : music.mixed, count: 12, max: 300 },
       [...ws.filter((w) => w.author).map((w) => whoWrote(w, false)), ...ws.map(setTap), ...as.map(bornTap), ...ws.map(firstLineQ)]);
   }
 
@@ -234,7 +236,7 @@ export function buildQuizzes(D, K, lessons, log) {
   for (const e of ERAS) {
     const ws = works.filter((w) => w.era === e.id), as = authors.filter((a) => a.era === e.id);
     if (ws.length < 8) continue;
-    push({ id: `era-${e.id}`, group: 'Eras', name: eraName(e.id), icon: e.icon, desc: `${as.length} writers, ${ws.length} works`, music: eraMusic(e.id), count: 12 },
+    push({ id: `era-${e.id}`, group: 'Eras', name: eraName(e.id), icon: e.icon, desc: `${as.length} writers, ${ws.length} works`, music: eraMusic(e.id), count: 12, max: 300 },
       [...ws.filter((w) => w.author).map((w) => whoWrote(w, true)), ...ws.map(setTap), ...ws.map(firstLineQ), ...uniqueChars.filter((c) => wOf(c).era === e.id).map((c) => { const w = wOf(c); return choice(`Which book is ${c.name} from?`, wlabel(w), distractors(wlabel(w), sameEraWorks(w), 3, r, nearYear(wy(w) ?? 1800)), { item: c.id }); })]);
   }
 
