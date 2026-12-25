@@ -805,7 +805,11 @@ export class City3DView {
         }
         const key = `${m.mat}|${m.layer}|${time}${outside ? '|out' : ''}`;
         let mat = mats.get(key);
-        if (!mat) mats.set(key, (mat = cityNodeMaterial(m.mat, m.layer, time, this.scans, town, outside)));
+        if (!mat) {
+          mats.set(key, (mat = cityNodeMaterial(m.mat, m.layer, time, this.scans, town, outside)));
+          // Ostia's tall fronts cast by both sides too, as roofs do: else a slit of sunlight runs down the corners of its yards.
+          if (this.def.bare && (m.mat === 'brick' || m.mat === 'plaster-out')) mat.shadowSide = THREE.DoubleSide;
+        }
         const mesh = new THREE.Mesh(geo, mat);
         mesh.scale.setScalar(0.01); // centimetres to metres
         if (m.o) mesh.position.set(m.o[0], m.h ?? 0, -m.o[1]); // the tile's middle
