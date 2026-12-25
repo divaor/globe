@@ -26,7 +26,7 @@ the app before Phase 3.
 | 3. People and their day | Better-looking people (now MakeHuman's CC0 bodies) with daily plans, animals, carts, sound, follow a person | In four steps, all on the website: the people (PR #140), their day (PR #142), the animals and carts (PR #143), following someone and the sound (PR #146) | After v0.87.0, no version yet |
 | 4. Countryside and farming | Vineyards, olive groves, gardens, farm villas, the river port, the farming year | In four steps, all on the website: the shore, the river and the harbour (PR #148), the fields (PR #149), the villas and tombs (PR #153), people at work and the farming year (PR #155) | After v0.87.0 |
 | 5. Tours and finishing | Guided tours, a quiz, How sure polished, smaller phone apps | In two steps, both on the website: the tours and the smaller apps (PR #157), the quiz, How sure are we? and mending (PR #159) | After v0.91.0 |
-| 6. The second city | Ostia, Rome's port, around AD 200: apartment blocks, warehouses, the river and the shore | Step 1, the ground plan with the river and the coast, is built (not on the website yet) | |
+| 6. The second city | Ostia, Rome's port, around AD 200: apartment blocks, warehouses, the river and the shore | Four steps, the first three on the website: the ground plan with the river and the coast (PR #160), the buildings (PR #161), streets, shops, rooms and walking (PR #165); the fourth, people, ships, carts, lamps and sound, is built | |
 
 Every shipped release went out on 2026-12-08:
 
@@ -1311,7 +1311,7 @@ earlier builds, which had one date.
 
 **Not done:** downloading the city ahead for offline use. The apps carry all of it but four dates' light.
 
-## Phase 6: Ostia (step 1, the ground plan, is built)
+## Phase 6: Ostia (steps 1 to 4, the ground plan, the buildings, the street level and the people, are built)
 
 **Decided** (2026-12-24): the second city is Ostia, Rome's port. Most of what was made for Pompeii carries over, and it brings
 what Pompeii hasn't got: brick apartment blocks of several storeys, big warehouses, a river front. Herculaneum would have
@@ -1369,10 +1369,10 @@ places in the viewer that say AD 79, October or Vesuvius.
 1. **The year:** about AD 200, in summer (the Sun is that of 5 July 200). The cards say "about AD 200".
 2. **The blank blocks:** walls from the plan of 1953 only if its title page shows that the state published it at its own cost. That
    couldn't be confirmed, so nothing is traced from it. In step 1 these blocks are bare ground whose card says "Not mapped"; step 2
-   fills them with houses made by rule, marked as imagined.
+   filled them with houses made by rule, marked as imagined.
 3. **The phone apps** read Ostia from the website the first time it is opened, and keep it. The privacy page says so in all five languages.
 
-### Step 1: the ground plan, the river and the coast (built 2026-12-24)
+### Step 1: the ground plan, the river and the coast (built 2026-12-24, on the website since then: PR #160)
 
 **What one sees.** Ostia opens from the card "Ostia" in Cities of the past ("See its ground plan in 3D") and from the search. From the air:
 the streets by name, the walls OpenStreetMap maps (cut off at 2.2 m in AD 200, broken off as ruins today), the Capitolium at its full height,
@@ -1400,6 +1400,105 @@ Some of this was only seen in search summaries, so look again before building on
 
 **Not in step 1:** storeys, roofs, rooms and trees; the lighthouse at Portus (only told in a card); the ground's real heights (the whole plain is
 drawn nearly flat; the laser survey isn't downloaded).
+
+### Step 2: the buildings (built 2026-12-24, on the website since then: PR #161)
+
+**What one sees.** About AD 200 the whole town stands within its wall, seen from the air: some 1,700 buildings with storeys, windows, roofs, yards
+and gardens. By hand, from what the excavators found: the Capitolium, the forum with its walks, the basilica, the curia, the temple of Roma and
+Augustus, the theatre, the Square of the Guilds, the baths of Neptune and of the forum, the firemen's barracks, the warehouses of Hortensius and
+Epagathus and the great one, the Garden Houses, the Hall of Trajan, the field of the Great Mother, a dozen smaller temples, the Porta Romana and the
+Porta Laurentina, and tombs. The others by rule, on the plots the map gives. Today is as in step 1.
+
+**Known and made up.** Where nothing is mapped, houses and lanes are made up, and a tap says so ("Imagined building", "Imagined lane"); How sure
+are we? shows them in red. What was built after AD 200 is left out: the Round Temple (about 222 to 244; an open square is drawn, which is a
+guess), the bar of Alexander and Helix, the Christian basilica, the fountain with the cupids. Ten places have new cards or names, 112 in all.
+
+**Heights.** From [ostia-antica.org](https://www.ostia-antica.org/) and the temple measurements at [OpenEdition](https://books.openedition.org/cdf/6333).
+Measured: the Capitolium's base and its walls (up to some 17 m), the bases of the other temples, the Porta Romana's towers (6 m square).
+Scholars' estimates: the Capitolium's full height (over 20 m), three or four storeys as the usual height of flats, from how thick the walls are,
+the Garden Houses' four floors. Nobody knows: the theatre's height, how many roofs were flat, how many fronts were plastered, the gates' height.
+
+**How it is made.** `layout.mjs` cuts the blocks into plots (with `plots.mjs`), `famous.mjs` draws the buildings with a shape of their own, `fill.mjs`
+the others with the fronts and roofs of `houses.mjs`, `skylight.mjs` reckons the sky's light in the streets from a map of heights; `build-plan.mjs`
+puts it together in some 14 s. 712,000 triangles; 9.7 MB (11 MB with the land), which the phone apps read when Ostia is first opened. The list
+of files has `format` 2: an app of step 1 says that it needs an update.
+
+**Speed,** on the desktop, once all views are prepared (17 s): 5 to 9 ms a frame on the full tier, about 2 ms on the light tier, less than Pompeii.
+Not tried on a phone.
+
+**Not in step 2:** walking, rooms and shops; people, ships, sound and lamps; a built quay at the water's edge (the bank is grass); the quarter
+across the river; trees along the roads; the lighthouse at Portus.
+
+### Step 3: streets, shops, rooms and walking (built 2026-12-24)
+
+**What one sees.** Walk works in Ostia, about AD 200 and today, and in Compare: along all the streets, out of the gates, down to the beach, along the
+river, and through 1,988 rooms behind open doors: 1,183 shops and bars (food, pots, oil, cloth, workshops), 529 stairs to the flats, the offices, stores and
+latrines. The streets have kerbs, pavements and basins; the river has a quay of beaten earth with a stone landing, bollards and cranes; the yards and gardens have
+grown trees, today the pines OpenStreetMap maps. Go to has 21 places and sets a walker down in 19 of them.
+
+**The places to go into,** by hand (`places.mjs`): the bar on the Via di Diana, the yard and ground floor of the House of Diana, the Warehouse of Epagathus, the
+theatre (its passages, two stairs to the seats, the stage), the Square of the Guilds with its 61 offices, the Forum Baths, the shrine of Mithras with the seven
+spheres. Their facts are from [ostia-antica.org](https://www.ostia-antica.org/): the [bar](https://www.ostia-antica.org/regio1/2/2-5.htm), the
+[House of Diana](https://www.ostia-antica.org/regio1/3/3-3.htm), [Epagathus](https://www.ostia-antica.org/regio1/8/8-3.htm), the
+[theatre](https://www.ostia-antica.org/regio2/7/7-2.htm), the [baths](https://www.ostia-antica.org/regio1/12/12-6.htm), the
+[shrine](https://www.ostia-antica.org/regio2/8/8-6.htm), the [Temple of Hercules](https://www.ostia-antica.org/regio1/15/15-5.htm).
+
+**The mosaics** (`mosaics.mjs`) are the app's own drawings after what is told of the real ones, not copies, and their cards say so. In office 2 most
+scholars read a guild of furriers, *corpus pellion(um)*; one older reading had another trade.
+
+**Known and made up.** What a shop sold is made up nearly everywhere: only its doorway on the street is known, and not always that. So are the
+quay's look, where most basins stood, the way in to the Temple of Hercules and the small square before the "Imperial Palace". The cards say it,
+room by room (`room-texts.mjs`, five languages, 53 kinds of rooms).
+
+**How it is made.** `rooms.mjs` draws a room behind each open door into a file of its own, loaded once the town is on the screen (a dark
+plane stands in the doorway until then and from afar); `quay.mjs` the river's bank and the basins; `plants.mjs` the trees; `walk.mjs` the walkers' map, with
+the core it now shares with Pompeii's (`../walkable.mjs`: Pompeii's maps came out the same to the byte). 742,000 triangles in the town and as
+many again in the rooms near by; 18 MB in all, which the phone apps read when Ostia is first opened. The list has `format` 3.
+
+**Speed,** on the desktop, once all views are prepared (45 s on the full tier, 8 s on the light one): 7 to 12 ms a frame on the full tier, 2 to 5 ms
+on the light tier. Not tried on a phone.
+
+**Mended on the way.** In step 2 the covered walks of the Square of the Guilds and of the Baths of Neptune were open on the wrong side. A tap on a
+room's wall now gives the room's card, on a counter's top its card and a walk up to it.
+
+**Not in step 3:** people, ships, carts, sound and lamps (step 4); the upper floors and what is up the stairs; the hot baths' pools to step into; the
+theatre's fourth stair, behind a fountain the map has; today's theatre, whose rebuilt seats OpenStreetMap doesn't map; the quarter across the river.
+
+### Step 4: people, ships, carts, lamps and sound (built 2026-12-24)
+
+**What one sees.** The town lives through its day, as Pompeii does: some 7,400 people have a home and a day of their own, about 1,000 are out at 9:00, 320 at the rest hour,
+none before midnight. Shops open and close with their boards, 634 lamps hang by doors, bars and bakeries, and what of them burns lights the street round it. 245 carts
+a day and more than 200 pack animals come by the three gates and go to the river and the shops, never across the forum (our choice); 13 mills turn. Along the Tiber lie 8
+ships, 12 barges and 7 boats, with porters on the planks, clerks, sailors, men at the cranes and seven boats rowing across. Merchants stand before the offices of the
+Square of the Guilds, bathers (dressed) in the yard of the Baths of Neptune and the Forum Baths' cold room, firemen drill in their court and go round at night. Today has visitors until 19:00.
+The sound is Pompeii's eight recordings; nothing was downloaded.
+
+**What is known, and where from.** A tap on anyone tells what was found in Ostia itself (`ostia-cards.ts`, five languages):
+
+- **The river:** barges were towed to Rome in about three days, by men or oxen ([transport on the Tiber](https://ostia-antica.org/introduction/rome-transport-tiber.htm)); two porters carry grain
+  aboard the [Isis Geminiana](https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/sala-delle-nozze-aldobrandine/affresco-raffigurante-limbarcazione-isis-geminiana.html); ships off the shore were unloaded into boats ([Strabo](https://ostia-antica.org/~atexts/strabo.htm));
+  the boatmen's lists of members begin in 152 and 192 ([Arctos](https://journal.fi/arctos/article/download/110061/72147/244366)).
+- **Work:** [bakeries](https://www.ostia-antica.org/dict/topics/bakeries/bakeries.htm), the [donkey mill of Nonius Zethus](https://www.ostia-antica.org/museums/mus-vm-mc-zethus.htm), the [poultry seller](https://www.ostia-antica.org/museum-ostia/inv-134.htm), the
+  [builders' guild](https://www.ostia-antica.org/regio1/12/12-1.htm), the [grain measurers](https://ostiaantica.cultura.gov.it/en/trails/grain-and-bread/), the [coachmen and their mules](https://www.ostia-antica.org/regio2/2/2-3.htm), the
+  [firemen from Rome](https://ostia-antica.org/regio2/5/5-1.htm).
+- **People:** the [midwife of tomb 100](https://www.romanports.org/en/isola-sacra-tombs/tomb-100-0.html), [Junia Libertas](https://ostia-antica.org/dict/topics/golden/golden-7.htm), the [Gamalas](https://journal.fi/arctos/article/download/85928/44802/130445), the
+  [chronicle](https://ostia-antica.org/dict/topics/fasti/fasti.htm), the [relief with two writers](https://brentnongbri.com/2024/08/11/a-relief-from-ostia-showing-writers-at-desks/), the [boys at nuts](https://www.ostia-antica.org/museums/mus-bm-daphnus.htm), the
+  [water pipes](https://ostia-antica.org/dict/topics/water/water.htm).
+
+**Made up.** How many people, carts and ships there were and when they came, everyone's day, what was done in the guilds' offices, where the lamps hung, how the ships
+were built in detail. How many of each trade were enslaved or freed is an estimate, as for Pompeii.
+
+**How it is made.** `life.mjs` works out the opening hours, the lamps and one picture of the ground's light (the sky's share, and what the lamps by doors, in bars and at bakers'
+add), in place of Pompeii's traced light; `quay.mjs` moors the ships, built by `../ships.mjs`, which Pompeii's harbour now shares (its files came out the same to the byte).
+In the app `ostia-work.ts` has the people at a fixed task; `cities.ts` says how the town's squares, baths and roads are used; everything else is Pompeii's code. The list has
+`format` 4, so phone apps from before this step ask for an update when Ostia is opened.
+
+**Speed,** on the desktop: 7 to 17 ms a frame on the full tier (the bakery's street up to 24), against 3 to 14 before the people came; 2 to 9 ms on the light tier. Pompeii's crossroads took 18 to 25 ms in the same hour. Not tried on a
+phone.
+
+**Mended on the way.** Rooms are a stop brighter by day once one is inside. Three back lanes that led nowhere are joined to the streets, and our own lanes no longer run through houses.
+
+**Not in step 4:** people to follow by name, a tour, a quiz; guard dogs; the sound of water and oars; anyone up the stairs or in the quarter across the river.
 
 ## Data and permission
 
@@ -1494,6 +1593,7 @@ drawn nearly flat; the laser survey isn't downloaded).
 | `scripts/data/city3d/textures.mjs`, `public/data/city3d/scans/` | The script that makes the scanned surfaces' pictures, and the pictures |
 | `scripts/data/city3d/walk.mjs`, `src/city3d/walkmap.ts` | Where one can walk, worked out from the meshes (after the two builds), and the app's search for the way; its files are `walk.bin` and, outside the walls, `walk-tombs.bin`, `walk-misteri.bin` and `walk-farm.bin` |
 | `scripts/data/city3d/light.mjs`, `src/city3d/townlight.ts` | The town's light worked out ahead of time (after the two builds), and the app's look-up of it; its files are `light.*`, `sky-*`, `sun-*` and `lamps-*` beside the meshes |
+| `scripts/data/city3d/ostia/life.mjs`, `scripts/data/city3d/ships.mjs`, `src/city3d/ostia-work.ts`, `ostia-cards.ts`, `scripts/test/ostia-life.mjs` | Ostia's life (Phase 6, step 4): opening hours, lamps and their light; the ships of both harbours; who works where; what a tap tells; its checks |
 | `src/city3d/plants.ts`, `grow.ts`, `leaves.ts` | The trees and shrubs: which version of each is drawn, how they are grown, how they are drawn |
 | `scripts/data/city3d/pompeii/build-port.mjs`, `port-texts.mjs` | What stands outside the walls, and its cards (Phase 4); its files are `port.json` and `port.bin` |
 | `scripts/data/city3d/pompeii/build-villas.mjs`, `villa-plans.mjs`, `villa-texts.mjs`, `extract-villas.mjs`, `frieze.py` | The road of tombs, the villas and the farm (Phase 4, step 3): the builder, the plans, the cards, the map's extract, the painted room's figures; the files are `villas.json`, `villas.bin` and `frieze.jpg` |

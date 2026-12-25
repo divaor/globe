@@ -1,0 +1,1218 @@
+{
+  "id": "farewell-to-the-dead",
+  "name": { "en": "Saying goodbye to the dead", "es": "Despedir a los muertos" },
+  "icon": "🪦",
+  "era": "contemporary",
+  "region": { "en": "The whole world", "es": "Todo el mundo" },
+  "start": "-100000",
+  "end": "2026",
+  "summary": { "en": "Every people says goodbye in its own way: with fire, earth, water or sky, in silence or with a brass band. How families care for their dead, and how they keep them close.", "es": "Cada pueblo se despide a su manera: con fuego, tierra, agua o cielo, en silencio o con una banda de música. Cómo cuidan las familias a sus muertos, y cómo los mantienen cerca." },
+  "camera": { "lon": 20, "lat": 25, "zoom": 1.2 },
+  "sides": [
+    { "id": "chinchorro", "name": {"en": "Coast of the Chinchorro (approximate)", "es": "Costa de los chinchorro (aproximada)"}, "color": "#8e5a2b" },
+    {
+      "id": "composting",
+      "name": { "en": "US states where human composting is legal (September 2026)", "es": "Estados de EE. UU. donde es legal el compostaje humano (septiembre de 2026)" },
+      "color": "#16a085"
+    }
+  ],
+  "steps": [
+    {
+      "date": "-100000",
+      "title": { "en": "The first graves we know", "es": "Las primeras tumbas que conocemos" },
+      "text": { "en": "About 100,000 years ago, in a cave near Nazareth, people laid a young person in the earth with a deer's antlers on the chest. We can't know the words, only the care.", "es": "Hace unos 100 000 años, en una cueva cerca de Nazaret, alguien puso en la tierra a un joven con la cornamenta de un ciervo sobre el pecho. No sabemos qué palabras dijeron; solo vemos el cuidado." },
+      "details": { "en": "Many animals stay by their dead: elephants touch the bones, and ape mothers carry a lost baby for days. Digging a place, laying someone down and putting something beside them seems to be a human habit, and perhaps Neanderthals had it too. The oldest graves that most researchers accept are in the caves of Qafzeh and Skhul, in Israel. In Kenya a small child was buried about 78,000 years ago. Older claims, such as burials by the small-brained Homo naledi in South Africa, are still argued over. A grave can only tell us so much. Red ochre, shells or antlers may have been gifts, signs of rank or things whose meaning is lost, and most people of those times left no trace at all: they may have been given to the river, the trees or the fire. What we can say is that more than 3,000 generations ago somebody took time over a person who could no longer give anything back.", "es": "Muchos animales se quedan junto a sus muertos: los elefantes tocan los huesos, y las madres de los simios cargan durante días a la cría perdida. Cavar un lugar, acostar a alguien y dejar algo a su lado parece una costumbre humana, y quizá también la tuvieron los neandertales. Las tumbas más antiguas que acepta la mayoría de los investigadores están en las cuevas de Qafzeh y Skhul, en Israel. En Kenia enterraron a un niño pequeño hace unos 78 000 años. Afirmaciones sobre épocas anteriores, como las de Homo naledi, de cerebro pequeño, en Sudáfrica, siguen en discusión. Una tumba no lo cuenta todo. El ocre rojo, las conchas o las astas pudieron ser regalos, señales de rango o cosas cuyo sentido se perdió, y casi toda la gente de entonces no dejó rastro: quizá la entregaron al río, a los árboles o al fuego. Lo que sí podemos decir es que hace más de 3000 generaciones alguien dedicó tiempo a una persona que ya no podía dar nada a cambio." },
+      "camera": { "lon": 42, "lat": 27, "zoom": 1.65 },
+      "places": [
+        {
+          "id": "qafzeh-burials",
+          "name": { "en": "The graves of Qafzeh", "es": "Las tumbas de Qafzeh" },
+          "icon": "🦌",
+          "date": "-100000",
+          "at": [35.3016, 32.6884],
+          "cat": "death",
+          "type": "site",
+          "place": { "en": "Near Nazareth, Israel", "es": "Cerca de Nazaret, Israel" },
+          "country": "ISR",
+          "text": { "en": "At least a dozen people were found in and before this cave, among them a young woman with a child at her feet, and a youth of about twelve holding antlers.", "es": "En esta cueva y frente a ella se hallaron al menos una docena de personas, entre ellas una mujer joven con un niño a sus pies, y un muchacho de unos doce años con una cornamenta." },
+          "details": { "en": "They were people like us, Homo sapiens. The youth had lived for some time after a serious blow to the head, and may have had trouble speaking and moving, so others must have looked after him or her. Lumps of red ochre and seashells brought from the coast, some 35 kilometres away, lay in the same layers. Such graves are rare: whatever these people usually did with their dead, it was not always this.", "es": "Eran personas como nosotros, Homo sapiens. El muchacho, o la muchacha, había vivido un tiempo después de un golpe grave en la cabeza, y quizá le costaba hablar y moverse, así que otros lo cuidaron. En las mismas capas había trozos de ocre rojo y conchas traídas de la costa, a unos 35 kilómetros. Tumbas así son raras: no sabemos qué hacían normalmente con sus muertos, pero no era siempre esto." },
+          "wiki": { "en": "Skhul and Qafzeh hominins", "es": "" }
+        },
+        {
+          "id": "panga-ya-saidi",
+          "name": { "en": "Mtoto, the child of Panga ya Saidi", "es": "Mtoto, el niño de Panga ya Saidi" },
+          "icon": "🧒",
+          "date": "-78000",
+          "at": [39.7361, -3.6786],
+          "cat": "death",
+          "type": "site",
+          "place": { "en": "Kilifi County, Kenya", "es": "Condado de Kilifi, Kenia" },
+          "country": "KEN",
+          "text": { "en": "The oldest burial known in Africa: a child of about three, laid on one side with the knees drawn up, wrapped, it seems, and with the head on something soft that has gone.", "es": "El entierro más antiguo que se conoce en África: un niño de unos tres años, acostado de lado con las rodillas recogidas, al parecer envuelto y con la cabeza sobre algo blando que ya no está." },
+          "details": { "en": "Researchers from Kenya, Germany and Spain named the child Mtoto, which is 'child' in Swahili. The bones were so soft that the whole block of earth was lifted out in plaster and taken from Nairobi to Burgos to be studied. The way the head and shoulders had settled gave away the lost pillow and wrapping. The cave is still a place of prayer for the Mijikenda people who live around it.", "es": "Investigadores de Kenia, Alemania y España lo llamaron Mtoto, «niño» en suajili. Los huesos eran tan frágiles que sacaron el bloque de tierra entero en yeso y lo llevaron de Nairobi a Burgos para estudiarlo. La forma en que se acomodaron la cabeza y los hombros reveló la almohada y la envoltura perdidas. La cueva sigue siendo un lugar de oración para los mijikenda que viven alrededor." },
+          "wiki": { "en": "Panga ya Saidi", "es": "Panga ya Saidi" }
+        },
+        {
+          "id": "shanidar",
+          "name": { "en": "The flowers of Shanidar", "es": "Las flores de Shanidar" },
+          "icon": "🌼",
+          "date": "-70000",
+          "at": [44.2192, 36.8306],
+          "cat": "death",
+          "type": "site",
+          "place": { "en": "Shanidar Cave, Kurdistan Region, Iraq", "es": "Cueva de Shanidar, Región del Kurdistán, Irak" },
+          "country": "IRQ",
+          "text": { "en": "Clumps of pollen by a Neanderthal's bones gave us the famous 'flower burial'. The flowers may have been brought by burrowing animals or bees instead; the care is less in doubt.", "es": "Unos grumos de polen junto a los huesos de un neandertal dieron origen al famoso «entierro con flores». Quizá las flores las llevaron animales cavadores o abejas; el cuidado se discute menos." },
+          "details": { "en": "Ralph Solecki found the remains of about ten Neanderthals here in the 1950s. One man had lived for years with a withered arm, a bad leg and one blind eye, which he could hardly have done alone. A new team found another, called Shanidar Z, in 2018, more than 70,000 years old, near the same tall rock. Several bodies had been placed in the same spot over time. Whether that was ritual or something simpler, someone had come back.", "es": "Ralph Solecki encontró aquí en los años cincuenta los restos de unos diez neandertales. Un hombre había vivido años con un brazo atrofiado, una pierna mala y un ojo ciego, algo muy difícil de lograr solo. En 2018 un nuevo equipo halló a otra persona, llamada Shanidar Z, de más de 70 000 años, cerca de la misma roca alta. A varios los habían puesto en el mismo lugar a lo largo del tiempo. Fuera un rito o algo más simple, alguien había vuelto." },
+          "wiki": { "en": "Shanidar Cave", "es": "Cueva de Shanidar" }
+        },
+        {
+          "id": "sungir",
+          "name": { "en": "The beads of Sungir", "es": "Las cuentas de Sungir" },
+          "icon": "📿",
+          "date": "-34000",
+          "at": [40.5022, 56.1758],
+          "cat": "death",
+          "type": "site",
+          "place": { "en": "Vladimir, Russia", "es": "Vladímir, Rusia" },
+          "country": "RUS",
+          "text": { "en": "Two boys were laid head to head about 34,000 years ago in clothes sewn with more than 10,000 beads of mammoth ivory, with long ivory spears beside them.", "es": "Hace unos 34 000 años acostaron a dos niños, cabeza con cabeza, con ropa cosida con más de 10 000 cuentas de marfil de mamut y largas lanzas de marfil al lado." },
+          "details": { "en": "Each bead had to be cut, drilled and polished by hand, so the clothes stand for thousands of hours of work, far more than two boys of about ten and twelve could have done. One of them had bowed legs from birth. Whole families must have sat by the fire and made beads, perhaps for years, perhaps not only for this day. An older man nearby had nearly 3,000 beads and 25 bracelets. Their genes show that they were not close relatives.", "es": "Cada cuenta se cortaba, se perforaba y se pulía a mano, así que esa ropa representa miles de horas de trabajo, mucho más de lo que podían hacer dos niños de unos diez y doce años. Uno tenía las piernas arqueadas de nacimiento. Familias enteras debieron sentarse junto al fuego a hacer cuentas, quizá durante años, quizá no solo para ese día. Cerca, un hombre mayor tenía casi 3000 cuentas y 25 brazaletes. Sus genes muestran que no eran parientes cercanos." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "mammoth ivory, fox teeth, red ochre", "es": "marfil de mamut, dientes de zorro, ocre rojo" }
+            }
+          ],
+          "wiki": { "en": "Sungir", "es": "Sungir" }
+        }
+      ]
+    },
+    {
+      "date": "-42000",
+      "title": { "en": "Mungo Lady goes home", "es": "La Dama de Mungo vuelve a casa" },
+      "text": { "en": "Some 42,000 years ago a woman was cremated by a lake in Australia, one of the oldest cremations known. In 1992 scientists gave her back to the people whose country it is.", "es": "Hace unos 42 000 años cremaron a una mujer junto a un lago de Australia; es una de las cremaciones más antiguas que se conocen. En 1992 los científicos la devolvieron a los pueblos de esa tierra." },
+      "details": { "en": "For Aboriginal and Torres Strait Islander peoples the dead belong to Country, and to disturb them hurts the living. Yet for two centuries museums and universities in Australia and Europe collected thousands of ancestors, often from robbed graves. Mungo Lady was found in 1968 and Mungo Man in 1974, and they changed what the world knew of how long people have lived here. The Mutthi Mutthi, Ngiyampaa and Paakantyi asked for them back. She came home in 1992; he came in 2017, in an old black hearse that stopped along the way so that people could greet him. The government approved their reburial in 2022, and the Traditional Owners themselves did not all agree on how it should be done. Customs of mourning are alive and differ from place to place. What is told here is what communities have chosen to make public.", "es": "Para los pueblos aborígenes y los isleños del estrecho de Torres, los muertos pertenecen a su tierra, y molestarlos hiere a los vivos. Sin embargo, durante dos siglos museos y universidades de Australia y Europa juntaron miles de ancestros, muchas veces de tumbas saqueadas. A la Dama de Mungo la hallaron en 1968 y al Hombre de Mungo en 1974, y cambiaron lo que el mundo sabía sobre cuánto hace que vive gente aquí. Los mutthi mutthi, los ngiyampaa y los paakantyi pidieron que volvieran. Ella regresó en 1992; él, en 2017, en un viejo coche fúnebre negro que fue parando en el camino para que la gente lo saludara. El gobierno aprobó en 2022 que se los volviera a enterrar, y los propios dueños tradicionales no estaban todos de acuerdo en cómo hacerlo. Las costumbres de duelo están vivas y cambian de un lugar a otro. Aquí se cuenta lo que las comunidades han decidido hacer público." },
+      "camera": { "lon": 141, "lat": -24, "zoom": 2.7 },
+      "places": [
+        {
+          "id": "mungo-lady",
+          "name": { "en": "Mungo Lady", "es": "La Dama de Mungo" },
+          "icon": "🔥",
+          "date": "-42000",
+          "at": [143.05, -33.75],
+          "cat": "death",
+          "type": "site",
+          "place": { "en": "Lake Mungo, New South Wales, Australia", "es": "Lago Mungo, Nueva Gales del Sur, Australia" },
+          "country": "AUS",
+          "whs": 167,
+          "text": { "en": "Her family burned her body, broke the bones, burned them again and buried the ashes in the sand of the shore. The lake dried up long ago; the dunes kept her.", "es": "Su familia quemó el cuerpo, rompió los huesos, los quemó otra vez y enterró las cenizas en la arena de la orilla. El lago se secó hace mucho; las dunas la guardaron." },
+          "details": { "en": "The geologist Jim Bowler saw the burned bones coming out of the dune and later said that she had been waiting to tell her story. Mungo Man, laid out on his back a few hundred metres away with his hands joined, was sprinkled with red ochre that came from far off. Elders such as Alice Kelly, a Mutthi Mutthi woman, argued with the scientists, then worked with them, and in the end changed the rules of archaeology in Australia. The place is part of the Willandra Lakes World Heritage area.", "es": "El geólogo Jim Bowler vio los huesos quemados que asomaban de la duna, y dijo después que ella estaba esperando para contar su historia. Al Hombre de Mungo, acostado boca arriba a unos cientos de metros con las manos juntas, lo cubrieron con ocre rojo traído de lejos. Mayores como Alice Kelly, mujer mutthi mutthi, discutieron con los científicos, luego trabajaron con ellos y al final cambiaron las reglas de la arqueología en Australia. El lugar es parte de la región de los Lagos Willandra, Patrimonio de la Humanidad." },
+          "wiki": { "en": "Lake Mungo remains", "es": "Lago Mungo" }
+        },
+        {
+          "id": "sorry-business",
+          "name": { "en": "Sorry business", "es": "Sorry business, el tiempo del duelo" },
+          "icon": "🌿",
+          "date": "2026",
+          "at": [133.8807, -23.698],
+          "cat": "death",
+          "type": "culture",
+          "place": { "en": "Alice Springs and communities across Australia", "es": "Alice Springs y comunidades de toda Australia" },
+          "country": "AUS",
+          "text": { "en": "This is what many Aboriginal communities call the time of mourning. Work and meetings stop, family comes from far away, and in many places the person's name is not said for a while.", "es": "Así llaman muchas comunidades aborígenes al tiempo del duelo. Se detienen el trabajo y las reuniones, la familia viene de lejos, y en muchos lugares por un tiempo no se dice el nombre de quien murió." },
+          "details": { "en": "Not saying the name is a way of letting the spirit go and of sparing the family pain. Other people with the same name may be called something else for months or years, and photographs are put away; that is why Australian films and web pages often begin with a warning. In a smoking ceremony green leaves are burned so that the smoke cleans the house and helps the person on their way. The customs differ between peoples, so the polite thing is to ask.", "es": "No decir el nombre es una manera de dejar ir al espíritu y de ahorrarle dolor a la familia. A quienes llevan el mismo nombre se los llama de otro modo durante meses o años, y se guardan las fotos; por eso muchas películas y páginas web australianas empiezan con un aviso. En la ceremonia del humo se queman hojas verdes para limpiar la casa y ayudar a la persona en su camino. Las costumbres cambian de un pueblo a otro; lo amable es preguntar." },
+          "facts": [
+            { "label": {"en": "Lasts", "es": "Cuánto dura"}, "value": {"en": "days to months; the family decides", "es": "de días a meses; decide la familia"} }
+          ],
+          "wiki": { "en": "Australian Aboriginal avoidance practices", "es": "" }
+        },
+        {
+          "id": "tombstone-opening",
+          "name": { "en": "Tombstone opening", "es": "La apertura de la lápida" },
+          "icon": "🎁",
+          "date": "2026",
+          "at": [142.219, -10.585],
+          "cat": "death",
+          "type": "culture",
+          "place": { "en": "Thursday Island, Torres Strait, Australia", "es": "Isla Thursday, estrecho de Torres, Australia" },
+          "country": "AUS",
+          "text": { "en": "A year or more after a funeral, Torres Strait Islanders gather to unveil the gravestone, wrapped like a present. The sad time is over, and the night ends with dance and a feast.", "es": "Un año o más después del funeral, los isleños del estrecho de Torres se reúnen para descubrir la lápida, envuelta como un regalo. Termina el tiempo triste, y la noche acaba con danza y banquete." },
+          "details": { "en": "Families save for a long time, since the stone is fine, the guests are many and people fly in from all over Australia. The in-laws have the task of looking after the family in grief and of preparing the grave. Cloth and gifts cover the stone; a priest blesses it, and then it is uncovered piece by piece. The islands became Christian after 1871, and the custom joins church prayers with the older duty of a second, joyful farewell.", "es": "Las familias ahorran mucho tiempo, porque la piedra es buena, los invitados son muchos y la gente llega en avión desde toda Australia. A los parientes políticos les toca cuidar a la familia en duelo y preparar la tumba. Telas y regalos cubren la piedra; un sacerdote la bendice y luego se descubre pieza por pieza. Las islas se hicieron cristianas después de 1871, y la costumbre une las oraciones de la iglesia con el deber más antiguo de una segunda despedida, alegre." },
+          "wiki": { "en": "Torres Strait Islanders", "es": "Isleños del estrecho de Torres" }
+        }
+      ]
+    },
+    {
+      "date": "-7000",
+      "title": { "en": "Kept close to home", "es": "Cerca de casa" },
+      "text": { "en": "At Çatalhöyük, in today's Turkey, families buried their dead under the floor where they slept. On the coast of the Atacama desert, fishing people made the oldest known mummies.", "es": "En Çatalhöyük, en la actual Turquía, las familias enterraban a sus muertos bajo el piso donde dormían. En la costa del desierto de Atacama, un pueblo de pescadores hizo las momias más antiguas que se conocen." },
+      "details": { "en": "When people settled down, the dead settled too. Under the plaster platforms of one house at Çatalhöyük lay more than sixty people, buried over the years, tightly folded and wrapped in cloth or mats. The floor was closed, plastered white and lived on again. Now and then a skull was taken out, given a new face of plaster and passed on. The Chinchorro of Chile and Peru cared for everyone, the unborn included, not only for chiefs. The Egyptians came to mummies some 2,000 years later and worked at them for more than 3,000 years, because in their belief the soul needed a body to return to. At first only kings had the full treatment, later anyone who could pay. The cemetery of Varna, on the Black Sea, held more gold than has been found everywhere else from that age, a sign that by 4500 BC some people were already much richer than others, even in death.", "es": "Cuando la gente se quedó en un lugar, los muertos se quedaron también. Bajo las plataformas de yeso de una sola casa de Çatalhöyük había más de sesenta personas, enterradas a lo largo de los años, bien plegadas y envueltas en telas o esteras. El piso se cerraba, se cubría de yeso blanco y se seguía viviendo encima. De vez en cuando sacaban un cráneo, le daban un rostro nuevo de yeso y lo conservaban. Los chinchorro de Chile y Perú cuidaban a todos, también a los no nacidos, y no solo a los jefes. Los egipcios llegaron a las momias unos 2000 años más tarde y trabajaron en ellas más de 3000 años, porque creían que el alma necesitaba un cuerpo al que volver. Al principio solo los reyes recibían el tratamiento completo; después, quien pudiera pagarlo. El cementerio de Varna, a orillas del mar Negro, tenía más oro que todo el que se ha hallado de esa época en los demás lugares, señal de que hacia el 4500 a. C. ya había gente mucho más rica que otra, incluso en la muerte." },
+      "camera": { "lon": -20, "lat": 8, "zoom": 1.18 },
+      "control": { "chinchorro": {"land": [[-72.2, -17.2], [-70.6, -17.2], [-69.7, -18.6], [-69.7, -23.5], [-71.2, -23.5]]} },
+      "places": [
+        {
+          "id": "catalhoyuk-floor-burials",
+          "name": { "en": "Under the bed at Çatalhöyük", "es": "Bajo la cama en Çatalhöyük" },
+          "icon": "🏠",
+          "date": "-7000",
+          "at": [32.8282, 37.6664],
+          "cat": "death",
+          "type": "site",
+          "place": { "en": "Near Konya, Turkey", "es": "Cerca de Konya, Turquía" },
+          "country": "TUR",
+          "whs": 1405,
+          "text": { "en": "Babies often lay near the hearth, adults under the clean raised platforms where people slept. One woman was buried holding a plastered and painted skull in her arms.", "es": "Los bebés solían estar cerca del fogón, y los adultos bajo las plataformas limpias donde se dormía. A una mujer la enterraron abrazada a un cráneo cubierto de yeso y pintado." },
+          "details": { "en": "DNA has brought a surprise: many people buried in the same house were not close blood relatives, and where they were, the tie ran mostly through the mothers. A house, then, may have been a family that people joined, not only one that they were born into. The walls were replastered with fine white clay almost every year, sometimes painted with bulls or hands, and after some 70 years a house was filled in and a new one built on top, over the same dead.", "es": "El ADN trajo una sorpresa: muchas personas enterradas en la misma casa no eran parientes cercanas, y cuando lo eran, el lazo pasaba sobre todo por las madres. Una casa, entonces, quizá era una familia a la que la gente se unía, no solo aquella en la que nacía. Las paredes se cubrían con arcilla blanca casi todos los años, a veces pintadas con toros o manos, y a los 70 años más o menos la casa se rellenaba y se construía otra encima, sobre los mismos muertos." },
+          "wiki": { "en": "Çatalhöyük", "es": "Çatalhöyük" }
+        },
+        {
+          "id": "chinchorro-mummies",
+          "name": { "en": "The Chinchorro mummies", "es": "Las momias chinchorro" },
+          "icon": "🎣",
+          "date": "-5000",
+          "at": [-70.319, -18.491],
+          "cat": "death",
+          "type": "culture",
+          "place": { "en": "Arica, Chile", "es": "Arica, Chile" },
+          "country": "CHL",
+          "whs": 1634,
+          "text": { "en": "Some 7,000 years ago the people of this coast began to rebuild their dead with sticks, reeds, clay and paint: a mask with a calm face, a wig of human hair, black or red skin.", "es": "Hace unos 7000 años la gente de esta costa empezó a reconstruir a sus muertos con palos, juncos, barro y pintura: una máscara de rostro tranquilo, una peluca de pelo humano, piel negra o roja." },
+          "details": { "en": "They fished, hunted sea lions and built no monuments. The first bodies treated this way were of babies and children. One idea, not proven, is that arsenic in the river water of Camarones caused many miscarriages, and that grief began the custom. The mummies were not hidden at once: worn feet and new coats of paint suggest that they stayed some time among the living. In Arica today people live on top of them, and neighbours who find one when they dig a drain call the museum.", "es": "Pescaban, cazaban lobos marinos y no levantaron monumentos. Los primeros cuerpos tratados así fueron de bebés y niños. Una idea, no probada, es que el arsénico del agua del río Camarones causaba muchos abortos, y que la costumbre nació del dolor. A las momias no las escondían enseguida: los pies gastados y las capas nuevas de pintura hacen pensar que pasaban un tiempo entre los vivos. Hoy en Arica la gente vive encima de ellas, y el vecino que encuentra una al cavar un desagüe llama al museo." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "sticks, reeds, clay, sea-lion skin, manganese black, red ochre", "es": "palos, juncos, barro, piel de lobo marino, negro de manganeso, ocre rojo" }
+            },
+            {
+              "label": { "en": "Lasts", "es": "Cuánto dura" },
+              "value": { "en": "7,000 years in the desert; damp air is now harming them", "es": "7000 años en el desierto; hoy las daña la humedad" }
+            }
+          ],
+          "wiki": { "en": "Chinchorro mummies", "es": "" }
+        },
+        {
+          "id": "varna-necropolis",
+          "name": { "en": "The gold of Varna", "es": "El oro de Varna" },
+          "icon": "🪙",
+          "date": "-4500",
+          "at": [27.864, 43.213],
+          "cat": "death",
+          "type": "site",
+          "place": { "en": "Varna, Bulgaria", "es": "Varna, Bulgaria" },
+          "country": "BGR",
+          "text": { "en": "A digger driver found it in 1972: about 300 graves and more than 3,000 gold pieces, the oldest large hoard of worked gold known. Most of it lay in only a few of the graves.", "es": "Lo encontró en 1972 el operario de una excavadora: unas 300 tumbas y más de 3000 piezas de oro, el conjunto grande de oro trabajado más antiguo que se conoce. Casi todo estaba en unas pocas tumbas." },
+          "details": { "en": "In one lay a man of over forty with a gold-handled axe, rings, hundreds of beads and golden discs. Some of the richest graves held nobody: a clay face with gold eyes, mouth and earrings had been set where the head should be. Perhaps they were for people lost at sea or far away. Nobody knows, but families of sailors and of the missing have always needed a place to go, and empty graves are found in many lands.", "es": "En una había un hombre de más de cuarenta años con un hacha de mango dorado, anillos, cientos de cuentas y discos de oro. Algunas de las tumbas más ricas no tenían a nadie: donde debía estar la cabeza habían puesto un rostro de barro con ojos, boca y aros de oro. Quizá eran para gente perdida en el mar o muerta lejos. No se sabe, pero las familias de marineros y desaparecidos siempre necesitaron un lugar adonde ir, y hay tumbas vacías en muchos países." },
+          "wiki": { "en": "Varna Necropolis", "es": "Necrópolis de Varna" }
+        },
+        {
+          "id": "saqqara-embalmers",
+          "name": { "en": "The embalmers of Saqqara", "es": "Los embalsamadores de Saqqara" },
+          "icon": "⚱️",
+          "date": "-600",
+          "at": [31.2163, 29.8713],
+          "cat": "death",
+          "type": "site",
+          "place": { "en": "Saqqara, Egypt", "es": "Saqqara, Egipto" },
+          "country": "EGY",
+          "whs": 86,
+          "text": { "en": "A workshop found in 2016 still had its jars, labelled in ink: 'to make his odour pleasant', 'to put on his head'. The resins had come from as far as South-East Asia.", "es": "Un taller hallado en 2016 conservaba sus frascos con etiquetas en tinta: «para que su olor sea agradable», «para poner en su cabeza». Las resinas venían hasta del sudeste de Asia." },
+          "details": { "en": "By about 600 BC mummies were a trade with price lists. The body was dried in natron, a natural salt, for some forty days, then oiled, stuffed and wrapped in hundreds of metres of linen, often old sheets and clothes from home. Priests recited, and a relative or priest touched the mouth of the mummy so that it could breathe, eat and speak again. Families came to the tomb with bread and beer. Poor people were wrapped in a mat and laid in the sand, with a pot or a bead string.", "es": "Hacia el 600 a. C. las momias eran un oficio con lista de precios. El cuerpo se secaba en natrón, una sal natural, unos cuarenta días; después se untaba con aceites, se rellenaba y se envolvía en cientos de metros de lino, muchas veces sábanas y ropa vieja de la casa. Los sacerdotes recitaban, y un pariente o sacerdote tocaba la boca de la momia para que pudiera volver a respirar, comer y hablar. La familia iba a la tumba con pan y cerveza. A los pobres los envolvían en una estera y los dejaban en la arena, con una vasija o un hilo de cuentas." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "natron, plant oils, resin, beeswax, linen", "es": "natrón, aceites, resina, cera de abeja, lino" }
+            },
+            { "label": {"en": "Lasts", "es": "Cuánto dura"}, "value": {"en": "about 70 days of work", "es": "unos 70 días de trabajo"} }
+          ],
+          "wiki": { "en": "Ancient Egyptian funerary practices", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "-500",
+      "title": { "en": "Fire beside the river", "es": "Fuego junto al río" },
+      "text": { "en": "In Varanasi, on the Ganges, cremation fires burn by day and by night, and have for longer than anyone can say. For Hindus fire frees the soul, and the river carries it on.", "es": "En Varanasi, junto al Ganges, los fuegos de cremación arden de día y de noche, desde hace más tiempo del que nadie sabe decir. Para los hindúes el fuego libera el alma, y el río la lleva." },
+      "details": { "en": "Hindus call it antyeshti, the last offering: a life of offerings into the fire ends with one's own body. The family washes and wraps the person and carries the bier on their shoulders, calling 'the name of Ram is truth'. By custom the eldest son walks round the pyre and lights it; today daughters do so too, in more and more families. The ashes go into a river, and for some thirteen days the house is in mourning, with rice balls offered to help the soul on its way. Buddhists, Jains and Sikhs also cremate, each with their own prayers, as the Buddha himself was cremated. Babies and holy men are often buried or given to the water instead. The wood for one pyre weighs some 300 kilos or more and is costly, so many cities offer gas and electric crematoria, and in the two bad waves of COVID-19 in 2020 and 2021 even those could not keep up.", "es": "Los hindúes lo llaman antyeshti, la última ofrenda: una vida de ofrendas al fuego termina con el propio cuerpo. La familia lava y envuelve a la persona y lleva las andas al hombro, diciendo «el nombre de Ram es verdad». Por costumbre, el hijo mayor da vueltas a la pira y la enciende; hoy también lo hacen hijas, en cada vez más familias. Las cenizas van a un río, y durante unos trece días la casa está de luto, con bolitas de arroz que se ofrecen para ayudar al alma en su camino. Budistas, jainas y sijes también creman, cada uno con sus oraciones, como cremaron al propio Buda. A los bebés y a los hombres santos muchas veces se los entierra o se los entrega al agua. La leña de una pira pesa unos 300 kilos o más y es cara, así que muchas ciudades ofrecen crematorios a gas y eléctricos, y en las dos peores olas del COVID-19, en 2020 y 2021, ni siquiera esos alcanzaron." },
+      "camera": { "lon": 97, "lat": 14, "zoom": 2.5 },
+      "control": { "chinchorro": null },
+      "places": [
+        {
+          "id": "manikarnika-ghat",
+          "name": { "en": "Manikarnika Ghat", "es": "Manikarnika Ghat" },
+          "icon": "🔥",
+          "date": "-500",
+          "at": [83.0142, 25.3109],
+          "cat": "death",
+          "type": "place",
+          "place": { "en": "Varanasi, Uttar Pradesh, India", "es": "Varanasi, Uttar Pradesh, India" },
+          "country": "IND",
+          "text": { "en": "Many Hindus hope to die in this city, which they call Kashi: whoever does is freed from being born again. Boats bring the wood, and the Dom community keeps the fire.", "es": "Muchos hindúes desean morir en esta ciudad, que llaman Kashi: quien muere aquí se libera de volver a nacer. La leña llega en barcos, y la comunidad dom cuida el fuego." },
+          "details": { "en": "Families take a light from a flame that the Doms say has never gone out. Their work is needed by everyone, yet caste has long made others keep away from them, and many now want their children to study for other jobs. Some old people move to Varanasi to wait for the end in hostels such as Mukti Bhawan, where the rooms are free or almost free and someone sings. It is a place of prayer, not a show: families ask visitors not to take photographs.", "es": "Las familias toman la llama de un fuego que, según los dom, nunca se ha apagado. Todos necesitan su trabajo, pero la casta hizo que durante siglos los demás se apartaran de ellos, y muchos quieren hoy que sus hijos estudien para otra cosa. Algunos ancianos se mudan a Varanasi a esperar el final en hospedajes como Mukti Bhawan, donde los cuartos son gratis o casi y alguien canta. Es un lugar de oración, no un espectáculo: las familias piden a los visitantes que no saquen fotos." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "mango and other wood, ghee, sandalwood if the family can pay", "es": "madera de mango y otras, ghee, sándalo si la familia puede pagarlo" }
+            },
+            { "label": {"en": "Made by", "es": "Quién lo hace"}, "value": {"en": "men of the Dom community", "es": "hombres de la comunidad dom"} }
+          ],
+          "wiki": { "en": "Manikarnika Ghat", "es": "" }
+        },
+        {
+          "id": "pashupatinath",
+          "name": { "en": "Pashupatinath", "es": "Pashupatinath" },
+          "icon": "🛕",
+          "date": "400",
+          "at": [85.3485, 27.7105],
+          "cat": "death",
+          "type": "place",
+          "place": { "en": "Kathmandu, Nepal", "es": "Katmandú, Nepal" },
+          "country": "NPL",
+          "whs": 121,
+          "text": { "en": "Nepal's great temple of Shiva stands on the Bagmati river. The dying were once brought to its steps with their feet in the water; the stone platforms are still in use every day.", "es": "El gran templo de Shiva en Nepal está junto al río Bagmati. Antes llevaban a los moribundos a sus escalones, con los pies en el agua; las plataformas de piedra se siguen usando todos los días." },
+          "details": { "en": "Sons in mourning shave their heads, wear only white and eat one plain meal a day for thirteen days; many keep some of the rules for a year. After the earthquake of April 2015, which killed about 9,000 people in Nepal, pyres burned here without a pause and spread along the banks. An electric crematorium opened beside them in 2016. It is cheaper, cleaner for the river and saves trees, and at first many families distrusted it.", "es": "Los hijos en duelo se afeitan la cabeza, visten solo de blanco y comen una vez al día algo sencillo durante trece días; muchos cumplen algunas reglas durante un año. Tras el terremoto de abril de 2015, que mató a unas 9000 personas en Nepal, las piras ardieron aquí sin pausa y se extendieron por las orillas. En 2016 abrió al lado un crematorio eléctrico. Es más barato, ensucia menos el río y ahorra árboles, y al principio muchas familias desconfiaban." },
+          "wiki": { "en": "Pashupatinath Temple", "es": "Templo Pashupatinath" }
+        },
+        {
+          "id": "ngaben-bali",
+          "name": { "en": "Ngaben in Bali", "es": "Ngaben en Bali" },
+          "icon": "🐂",
+          "date": "2026",
+          "at": [115.2625, -8.5069],
+          "cat": "death",
+          "type": "culture",
+          "place": { "en": "Ubud, Bali, Indonesia", "es": "Ubud, Bali, Indonesia" },
+          "country": "IDN",
+          "text": { "en": "Balinese Hindus send the dead off in a bull of wood and paper, after a loud, bright procession. Tears are held back if possible, so as not to make the soul want to stay.", "es": "Los hindúes de Bali despiden al muerto en un toro de madera y papel, tras una procesión ruidosa y colorida. Se trata de no llorar, para que el alma no quiera quedarse." },
+          "details": { "en": "The tower that carries the person is turned round three times at each crossroads, so that the spirit cannot find the way back to trouble the house. Because a full ceremony costs so much, a family may bury someone first and wait for years, until the village holds a cremation together and shares the work and the price. Ashes go to the sea. A later rite brings the soul, now pure, back to the family shrine as an ancestor.", "es": "La torre que lleva a la persona se hace girar tres veces en cada cruce de caminos, para que el espíritu no encuentre el camino de vuelta a molestar en la casa. Como la ceremonia completa cuesta mucho, a veces la familia entierra primero a la persona y espera años, hasta que la aldea hace una cremación en común y comparte el trabajo y el gasto. Las cenizas van al mar. Un rito posterior trae el alma, ya pura, al altar de la familia, como ancestro." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "bamboo, wood, paper, cloth and mirrors", "es": "bambú, madera, papel, tela y espejos" }
+            },
+            { "label": {"en": "Made by", "es": "Quién lo hace"}, "value": {"en": "the whole banjar, the neighbourhood", "es": "todo el banjar, el barrio"} }
+          ],
+          "wiki": { "en": "Ngaben", "es": "Ngaben" }
+        }
+      ]
+    },
+    {
+      "date": "-440",
+      "title": { "en": "Given to the sky", "es": "Entregados al cielo" },
+      "text": { "en": "Zoroastrians hold earth, water and fire sacred, too pure to touch death. So for some 2,500 years or more many have given their dead to the sun and the birds.", "es": "Para los zoroastrianos la tierra, el agua y el fuego son sagrados, demasiado puros para tocar la muerte. Por eso, desde hace unos 2500 años o más, muchos han entregado a sus muertos al sol y a las aves." },
+      "details": { "en": "The Greek writer Herodotus heard about it in the 400s BC. The stone towers, dakhma in Persian, came later: a round wall open to the sky, on a hill, where only the bearers may enter. For the faithful it is a last act of charity, to feed other creatures and take nothing from the earth, and in the tower rich and poor lie the same way. Prayers go on for the first three nights, until the soul comes to a bridge where its deeds are weighed. High in Tibet, where the ground is frozen and wood is scarce, Buddhists reached a similar answer by another road: the body is an empty house, and giving it to the vultures is a gift. Both customs need the birds. When India's vultures died out in the 1990s, poisoned by accident, one of the world's oldest ways of saying goodbye was suddenly in doubt.", "es": "El griego Heródoto oyó hablar de ello en el siglo V a. C. Las torres de piedra, dakhma en persa, llegaron después: un muro redondo abierto al cielo, sobre un cerro, donde solo pueden entrar los portadores. Para los fieles es un último acto de caridad, alimentar a otras criaturas sin quitarle nada a la tierra, y en la torre ricos y pobres yacen de la misma manera. Se reza las tres primeras noches, hasta que el alma llega a un puente donde se pesan sus actos. En lo alto del Tíbet, donde el suelo está helado y falta leña, los budistas llegaron a una respuesta parecida por otro camino: el cuerpo es una casa vacía, y darlo a los buitres es un regalo. Las dos costumbres necesitan a las aves. Cuando los buitres de la India se murieron en los años noventa, envenenados por accidente, una de las maneras más antiguas de despedirse quedó de pronto en duda." },
+      "camera": { "lon": 75, "lat": 27, "zoom": 2.7 },
+      "places": [
+        {
+          "id": "yazd-dakhma",
+          "name": { "en": "The towers of silence of Yazd", "es": "Las torres del silencio de Yazd" },
+          "icon": "⛰️",
+          "date": "1850",
+          "at": [54.359, 31.823],
+          "cat": "death",
+          "type": "structure",
+          "place": { "en": "Yazd, Iran", "es": "Yazd, Irán" },
+          "country": "IRN",
+          "text": { "en": "Two round towers on two bare hills, with the houses below where families stayed for the ceremonies. They were in use until about the 1970s; now the dead are laid in lined graves nearby.", "es": "Dos torres redondas en dos cerros pelados, con casas abajo donde las familias se quedaban durante las ceremonias. Se usaron hasta los años setenta, más o menos; hoy los entierros son en tumbas revestidas, al lado." },
+          "details": { "en": "The newer graves are lined with stone or concrete so that the body does not touch the soil, an old rule kept in a new form. The change came as the city grew towards the hills and as many Zoroastrians themselves came to prefer it. The community, some tens of thousands of people in Iran, has kept a fire burning in Yazd that by tradition is more than 1,500 years old. Visitors may walk up to the towers, which are now silent in every sense.", "es": "Las tumbas nuevas se revisten con piedra o cemento para que el cuerpo no toque la tierra: una regla antigua en forma nueva. El cambio llegó cuando la ciudad creció hacia los cerros y muchos zoroastrianos empezaron a preferirlo. La comunidad, unas decenas de miles de personas en Irán, mantiene en Yazd un fuego que, según la tradición, arde desde hace más de 1500 años. Los visitantes pueden subir a las torres, hoy silenciosas en todos los sentidos." },
+          "facts": [
+            { "label": {"en": "Made of", "es": "Hecho de"}, "value": {"en": "stone, brick and mud plaster", "es": "piedra, ladrillo y revoque de barro"} }
+          ],
+          "wiki": { "en": "Tower of Silence", "es": "Torre del silencio" }
+        },
+        {
+          "id": "doongerwadi",
+          "name": { "en": "Doongerwadi", "es": "Doongerwadi" },
+          "icon": "🌳",
+          "date": "1672",
+          "at": [72.805, 18.959],
+          "cat": "death",
+          "type": "place",
+          "place": { "en": "Malabar Hill, Mumbai, India", "es": "Malabar Hill, Bombay, India" },
+          "country": "IND",
+          "text": { "en": "Mumbai's Parsis, whose ancestors came from Persia, have kept their towers since the 1670s in a wooded garden among skyscrapers. Peacocks live there; the vultures are gone.", "es": "Los parsis de Bombay, de antepasados persas, mantienen sus torres desde la década de 1670 en un jardín arbolado entre rascacielos. Allí viven pavos reales; los buitres ya no están." },
+          "details": { "en": "Mirrors that gather sunlight were set up to do part of the birds' work, and not everyone thinks that enough. Some priests hold firmly to the old way. Other families choose cremation, and since 2015 there has been a prayer hall in Worli for them. The community is small and growing smaller, some tens of thousands in India, and talks about this openly and often with pain, for it touches what they owe to their parents.", "es": "Se instalaron espejos que concentran la luz del sol para hacer parte del trabajo de las aves, y no a todos les parece suficiente. Algunos sacerdotes se mantienen firmes en la manera antigua. Otras familias eligen la cremación, y desde 2015 hay para ellas una sala de oración en Worli. La comunidad es pequeña y cada vez menor, unas decenas de miles en la India, y habla de esto abiertamente y muchas veces con dolor, porque toca lo que se les debe a los padres." },
+          "wiki": { "en": "Parsis", "es": "Parsi" }
+        },
+        {
+          "id": "drigung-til",
+          "name": { "en": "Sky burial at Drigung Til", "es": "Entierro celestial en Drigung Til" },
+          "icon": "🦅",
+          "date": "1179",
+          "at": [92.204, 30.1065],
+          "cat": "death",
+          "type": "place",
+          "place": { "en": "Drigung Til Monastery, Tibet, China", "es": "Monasterio de Drigung Til, Tíbet, China" },
+          "country": "CHN",
+          "text": { "en": "Tibetans call it jhator, 'giving alms to the birds'. After days of prayer, at dawn, juniper smoke rises to call the vultures, and the last thing a person owned is given away.", "es": "Los tibetanos lo llaman jhator, «dar limosna a las aves». Tras días de oración, al amanecer, el humo del enebro llama a los buitres, y se regala lo último que tenía la persona." },
+          "details": { "en": "Lamas read to the dead, for up to 49 days, a text that guides the mind through the space between one life and the next. The men who do the work, the rogyapas, do it calmly and even with jokes, since a heavy mood would hold the soul back. Relatives usually stay a little apart. In the past, burial in the ground was mostly for those who had died of certain diseases. Tibetans have asked tourists to keep away, and local rules forbid photographs. Many people in Mongolia follow the same custom.", "es": "Los lamas le leen al muerto, hasta por 49 días, un texto que guía la mente en el espacio entre una vida y la siguiente. Los hombres que hacen el trabajo, los rogyapas, lo hacen con calma y hasta con bromas, porque un ánimo pesado retendría al alma. Los parientes suelen quedarse un poco aparte. Antes, el entierro en la tierra era sobre todo para quienes morían de ciertas enfermedades. Los tibetanos piden a los turistas que no se acerquen, y las reglas locales prohíben las fotos. En Mongolia mucha gente sigue la misma costumbre." },
+          "wiki": { "en": "Sky burial", "es": "Entierro celestial" }
+        },
+        {
+          "id": "vulture-crash",
+          "name": { "en": "What killed the vultures", "es": "Qué mató a los buitres" },
+          "icon": "💊",
+          "date": "2004",
+          "at": [76.94, 30.8],
+          "cat": "death",
+          "type": "event",
+          "place": { "en": "Vulture breeding centre, Pinjore, India", "es": "Centro de cría de buitres, Pinjore, India" },
+          "country": "IND",
+          "text": { "en": "In 2004 scientists found the cause: diclofenac, a cheap painkiller given to cattle, destroys a vulture's kidneys. Three species had lost more than nine birds in ten.", "es": "En 2004 los científicos hallaron la causa: el diclofenaco, un calmante barato que se daba al ganado, destruye los riñones del buitre. Tres especies habían perdido más de nueve de cada diez aves." },
+          "details": { "en": "India, Nepal and Pakistan banned it for animals in 2006, and centres such as this one breed vultures to set them free. Without them dead cattle lay in the fields, wild dogs multiplied and rabies with them; economists estimated in 2024 that some 500,000 more people had died in India in five years as a result. The Parsis had always said that the bird does a sacred job. It turned out that everybody had depended on it.", "es": "India, Nepal y Pakistán lo prohibieron para animales en 2006, y centros como este crían buitres para soltarlos. Sin ellos, el ganado muerto quedaba en el campo, se multiplicaron los perros sueltos y con ellos la rabia; en 2024 unos economistas calcularon que por eso habían muerto en la India unas 500 000 personas más en cinco años. Los parsis siempre dijeron que esa ave hace un trabajo sagrado. Resultó que todos dependíamos de ella." },
+          "wiki": { "en": "Indian vulture", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "100",
+      "title": { "en": "Along the Roman road", "es": "A la orilla del camino romano" },
+      "text": { "en": "Roman law kept graves out of the city, so tombs lined the roads and talked to those who passed: 'Stop, traveller, and read.' Under the fields, the poor and the Christians dug galleries.", "es": "La ley romana sacó las tumbas de la ciudad, así que bordeaban los caminos y hablaban al que pasaba: «Detente, caminante, y lee». Bajo los campos, los pobres y los cristianos cavaban galerías." },
+      "details": { "en": "Rome mostly burned its dead at this time, and slowly turned to burial from the 100s on, long before most people were Christians. What frightened an ordinary Roman was to be thrown into a common pit without a name. So bakers, freed slaves and even slaves joined burial clubs: at Lanuvium in AD 136 you paid an entrance fee and an amphora of good wine, then a few coins a month, and the club promised you a funeral, with members walking behind. Big houses built columbaria, 'dovecotes', walls with hundreds of small niches for urns. In February families took bread, salt and violets to the graves. Half a world away, China's First Emperor had been buried in 210 BC with thousands of soldiers of clay, and with many of the workers who made his tomb. But the lasting Chinese custom is a modest one: once a year, sweep the grave and bring food.", "es": "Roma en esa época sobre todo quemaba a sus muertos, y desde el siglo II pasó de a poco al entierro, mucho antes de que la mayoría fuera cristiana. Lo que asustaba a un romano común era que lo tiraran a una fosa sin nombre. Por eso panaderos, libertos y hasta esclavos se unían a clubes funerarios: en Lanuvio, en el año 136, se pagaba una entrada y un ánfora de buen vino, después unas monedas por mes, y el club prometía un funeral con socios caminando detrás. Las casas grandes construían columbarios, «palomares», paredes con cientos de nichos para urnas. En febrero las familias llevaban pan, sal y violetas a las tumbas. A medio mundo de distancia, al Primer Emperador de China lo habían enterrado en el 210 a. C. con miles de soldados de arcilla, y con muchos de los obreros que hicieron su tumba. Pero la costumbre china que perdura es modesta: una vez al año, barrer la tumba y llevar comida." },
+      "camera": { "lon": 62, "lat": 34, "zoom": 1.45 },
+      "places": [
+        {
+          "id": "appian-way-tombs",
+          "name": { "en": "Tombs on the Appian Way", "es": "Tumbas de la Vía Apia" },
+          "icon": "🏛️",
+          "date": "-30",
+          "at": [12.5209, 41.8521],
+          "cat": "death",
+          "type": "place",
+          "place": { "en": "Rome, Italy", "es": "Roma, Italia" },
+          "country": "ITA",
+          "whs": 1708,
+          "text": { "en": "The round tower of Caecilia Metella is the grandest, but most stones here belong to freed slaves: a dealer in pearls, a baker, couples holding hands, with their names spelled out proudly.", "es": "La torre redonda de Cecilia Metela es la más grande, pero casi todas las lápidas son de libertos: un vendedor de perlas, un panadero, parejas de la mano, con sus nombres escritos con orgullo." },
+          "details": { "en": "A slave had no legal family, and so a stone that said 'husband', 'wife' or 'son' was something won. Many ask the reader to say the name aloud. A common line, shortened to four letters, S.T.T.L., means 'may the earth lie light on you'. Others joke: 'I was not, I was, I am not, I don't care.' Families came with picnics on birthdays, and some tombs had a pipe through which wine could be poured down to the dead.", "es": "Un esclavo no tenía familia ante la ley, así que una piedra que decía «esposo», «esposa» o «hijo» era algo conquistado. Muchas piden al lector que diga el nombre en voz alta. Una frase común, abreviada en cuatro letras, S.T.T.L., significa «que la tierra te sea leve». Otras bromean: «No fui, fui, no soy, no me importa». Las familias iban a comer allí en los cumpleaños, y algunas tumbas tenían un caño por el que se vertía vino para los muertos." },
+          "wiki": { "en": "Appian Way", "es": "Vía Apia" }
+        },
+        {
+          "id": "catacombs-of-rome",
+          "name": { "en": "The catacombs of Callixtus", "es": "Las catacumbas de San Calixto" },
+          "icon": "🕯️",
+          "date": "200",
+          "at": [12.5108, 41.8586],
+          "cat": "death",
+          "type": "structure",
+          "place": { "en": "Rome, Italy", "es": "Roma, Italia" },
+          "country": "ITA",
+          "text": { "en": "Kilometres of galleries on four levels, cut by hand into soft rock that hardens in the air. The church bought them so that poor Christians too could have a place of their own.", "es": "Kilómetros de galerías en cuatro niveles, cavadas a mano en una roca blanda que se endurece con el aire. La iglesia las compró para que también los cristianos pobres tuvieran su lugar." },
+          "details": { "en": "They were cemeteries, not hiding places, as films like to show. Diggers called fossores worked by oil lamp, carrying the earth out in baskets. Each shelf was closed with tiles; into the wet plaster people pressed a coin, a doll or a glass so as to know which was theirs. Christians called the place a 'sleeping room', in Greek koimeterion, and that is our word cemetery. Rome's Jews had catacombs as well, painted with the seven-branched lamp.", "es": "Eran cementerios, no escondites, como les gusta mostrar a las películas. Unos cavadores llamados fossores trabajaban con lámparas de aceite y sacaban la tierra en canastas. Cada estante se cerraba con tejas; en el yeso fresco la gente apretaba una moneda, una muñeca o un vidrio para reconocer el suyo. Los cristianos llamaban al lugar «dormitorio», en griego koimeterion, y de ahí viene la palabra cementerio. También los judíos de Roma tuvieron catacumbas, pintadas con el candelabro de siete brazos." },
+          "wiki": { "en": "Catacomb of Callixtus", "es": "Catacumbas de San Calixto" }
+        },
+        {
+          "id": "qingming",
+          "name": { "en": "Qingming, the day of sweeping the graves", "es": "Qingming, el día de barrer las tumbas" },
+          "icon": "🧹",
+          "date": "732",
+          "at": [109.264, 35.587],
+          "cat": "death",
+          "type": "culture",
+          "place": { "en": "Huangling, Shaanxi, China", "es": "Huangling, Shaanxi, China" },
+          "country": "CHN",
+          "text": { "en": "In early April Chinese families weed and sweep the graves, set out fruit, wine and rice, burn paper money, bow, and then picnic in the spring air. The emperor made it official in 732.", "es": "A comienzos de abril las familias chinas desmalezan y barren las tumbas, dejan fruta, vino y arroz, queman dinero de papel, se inclinan y después comen al aire de la primavera. El emperador lo hizo oficial en 732." },
+          "details": { "en": "Food goes first to the ancestors and then to the living, who eat it together, so nothing is wasted. Shops sell paper shirts, paper cars and paper telephones to burn, so that nobody lacks anything over there. Under Mao the custom was frowned on as superstition; since 2008 it has been a public holiday again. Some cities, worried about smoke and traffic, offer online graves where you can leave a digital flower. Chinese communities from Penang to Lima keep the day.", "es": "La comida es primero para los ancestros y después para los vivos, que la comparten, así que nada se desperdicia. Las tiendas venden camisas, autos y teléfonos de papel para quemar, para que a nadie le falte nada del otro lado. En tiempos de Mao se miraba mal, como superstición; desde 2008 es otra vez feriado. Algunas ciudades, preocupadas por el humo y el tránsito, ofrecen tumbas en línea donde se deja una flor digital. Las comunidades chinas, de Penang a Lima, celebran el día." },
+          "wiki": { "en": "Qingming Festival", "es": "Festividad de Qingming" }
+        }
+      ]
+    },
+    {
+      "date": "632",
+      "title": { "en": "Washed, wrapped and equal", "es": "Lavados, envueltos e iguales" },
+      "text": { "en": "Muslims and Jews bury their dead soon, in plain white cloth, with their own people doing the washing. A king and a porter go into the earth the same way.", "es": "Musulmanes y judíos entierran pronto a sus muertos, con una tela blanca y sencilla, y son los suyos quienes los lavan. Un rey y un cargador van a la tierra de la misma manera." },
+      "details": { "en": "In Islam relatives of the same sex, or a husband or wife, wash the person an odd number of times with water and scent, wrap them in unsewn white cloth and carry them on their shoulders. The community stands in rows for a short prayer with no bowing. The grave is dug so that the face is turned towards Mecca; everyone throws three handfuls of earth. It is best done within a day. Neighbours cook for the family, because people in grief should not have to. In Judaism volunteers of the 'holy society' wash and dress the dead, someone stays with them so that they are never alone, and mourners tear a piece of their clothing. Then comes shiva, seven days at home on low chairs, while others bring food and sit in silence until the mourner speaks. Both faiths ask for modest graves, though many families have built grand ones, and both see it as the kindness that can never be repaid.", "es": "En el islam, parientes del mismo sexo, o el esposo o la esposa, lavan a la persona un número impar de veces con agua y perfume, la envuelven en tela blanca sin costuras y la llevan en hombros. La comunidad reza de pie, en filas, una oración breve sin inclinarse. La tumba se cava de modo que el rostro mire hacia La Meca; cada uno echa tres puñados de tierra. Lo mejor es hacerlo en un día. Los vecinos cocinan para la familia, porque quien está de duelo no debería tener que hacerlo. En el judaísmo, voluntarios de la «sociedad santa» lavan y visten a la persona, alguien la acompaña para que nunca esté sola, y los deudos rasgan un pedazo de su ropa. Después viene la shivá, siete días en casa en sillas bajas, mientras los demás llevan comida y se sientan en silencio hasta que hable quien está de duelo. Las dos religiones piden tumbas modestas, aunque muchas familias las hicieron grandiosas, y las dos lo ven como la bondad que nunca se puede devolver." },
+      "camera": { "lon": 29, "lat": 37, "zoom": 3.3 },
+      "places": [
+        {
+          "id": "al-baqi",
+          "name": { "en": "Al-Baqi", "es": "Al-Baqi" },
+          "icon": "🌙",
+          "date": "622",
+          "at": [39.6139, 24.4672],
+          "cat": "death",
+          "type": "place",
+          "place": { "en": "Medina, Saudi Arabia", "es": "Medina, Arabia Saudita" },
+          "country": "SAU",
+          "text": { "en": "The first Muslim cemetery of Medina, where many of the Prophet's family and companions lie. Today it is a field of bare earth with plain stones and no names.", "es": "El primer cementerio musulmán de Medina, donde están muchos familiares y compañeros del Profeta. Hoy es un campo de tierra con piedras sencillas y sin nombres." },
+          "details": { "en": "Domes once stood over the most honoured graves. They were pulled down in 1806 and again in 1925 or 1926 by those who believe that building over a grave leads people to pray to the dead; many Muslims, above all Shia, mourn that loss every year. At the other end of Muslim custom is Wadi al-Salam in Najaf, Iraq, among the largest cemeteries in the world, where millions of Shia have wished to lie near Imam Ali, under brick tombs that make a whole city. The rites of washing, prayer and burial are nearly the same in both.", "es": "Antes había cúpulas sobre las tumbas más veneradas. Las derribaron en 1806 y otra vez en 1925 o 1926 quienes creen que construir sobre una tumba lleva a rezarles a los muertos; muchos musulmanes, sobre todo chiíes, lloran esa pérdida cada año. En el otro extremo está Wadi al-Salam, en Nayaf, Irak, uno de los cementerios más grandes del mundo, donde millones de chiíes han querido descansar cerca del imán Alí, bajo tumbas de ladrillo que forman una ciudad entera. Los ritos de lavado, oración y entierro son casi los mismos en los dos." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "earth, unmarked stones, a white cotton shroud", "es": "tierra, piedras sin nombre, un sudario blanco de algodón" }
+            }
+          ],
+          "wiki": { "en": "Al-Baqi Cemetery", "es": "Al-Baquí" }
+        },
+        {
+          "id": "mount-of-olives",
+          "name": { "en": "The Mount of Olives", "es": "El Monte de los Olivos" },
+          "icon": "🪨",
+          "date": "-900",
+          "at": [35.244, 31.775],
+          "cat": "death",
+          "type": "place",
+          "place": { "en": "Jerusalem", "es": "Jerusalén" },
+          "text": { "en": "Jews have been buried on this slope facing the old Temple for some 3,000 years. Visitors leave a small stone on the grave: it doesn't wither, and it says 'someone was here'.", "es": "Desde hace unos 3000 años se entierra a judíos en esta ladera, frente al antiguo Templo. Quien visita deja una piedrita en la tumba: no se marchita, y dice «alguien estuvo aquí»." },
+          "details": { "en": "By an old tradition the raising of the dead will begin here, so people have come from far away to spend their last years in the city, and others asked for a handful of its soil in their coffin. Thousands of stones were broken or used for building between 1948 and 1967, when Jews could not reach the place. Christians and Muslims have cemeteries close by, and all three look towards the same walls. Every year, on the date of the death, a child or a relative lights a candle that burns for a whole day.", "es": "Según una vieja tradición, la resurrección de los muertos empezará aquí, y por eso hubo quien vino de lejos a pasar sus últimos años en la ciudad, y quien pidió un puñado de esta tierra en su ataúd. Entre 1948 y 1967, cuando los judíos no podían llegar al lugar, rompieron miles de lápidas o las usaron para construir. Cristianos y musulmanes tienen cementerios muy cerca, y los tres miran hacia los mismos muros. Cada año, en la fecha de la muerte, un hijo o un pariente enciende una vela que arde un día entero." },
+          "wiki": { "en": "Mount of Olives Jewish Cemetery", "es": "Cementerio judío del Monte de los Olivos" }
+        },
+        {
+          "id": "chevra-kadisha",
+          "name": { "en": "The burial society of Prague", "es": "La sociedad funeraria de Praga" },
+          "icon": "🤝",
+          "date": "1564",
+          "at": [14.417, 50.09],
+          "cat": "death",
+          "type": "institution",
+          "place": { "en": "Old Jewish Cemetery, Prague, Czechia", "es": "Antiguo Cementerio Judío, Praga, Chequia" },
+          "country": "CZE",
+          "whs": 616,
+          "text": { "en": "Founded in 1564, it cared for the sick and the dead of the ghetto, rich or poor. With no room to spread, the cemetery grew upwards: in places graves lie some twelve deep.", "es": "Fundada en 1564, cuidaba a los enfermos y a los muertos del gueto, ricos o pobres. Sin lugar para crecer, el cementerio creció hacia arriba: en algunas partes hay unas doce capas de tumbas." },
+          "details": { "en": "A series of paintings from the 1770s shows the members at each task: sitting by the bed, sewing the shroud, washing, carrying, digging, and at the end washing their own hands and holding a yearly dinner. Everyone took a turn, and it was an honour to be asked. Such societies exist today in Buenos Aires, New York, Johannesburg and wherever Jews live. Men wash men and women wash women, and before they leave they ask the dead person's pardon, by name, for any slight.", "es": "Una serie de pinturas de la década de 1770 muestra a los miembros en cada tarea: junto a la cama, cosiendo el sudario, lavando, cargando, cavando y, al final, lavándose las manos y cenando juntos una vez al año. Todos tenían su turno, y que te llamaran era un honor. Hay sociedades así en Buenos Aires, Nueva York, Johannesburgo y donde vivan judíos. Los hombres lavan a los hombres y las mujeres a las mujeres, y antes de irse le piden perdón a la persona, por su nombre, por cualquier falta." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "a linen or cotton shroud with no pockets, a plain wooden coffin", "es": "un sudario de lino o algodón sin bolsillos, un ataúd de madera sencillo" }
+            }
+          ],
+          "wiki": { "en": "Chevra kadisha", "es": "Jevra Kadisha" }
+        }
+      ]
+    },
+    {
+      "date": "834",
+      "title": { "en": "A ship and a forest of lamps", "es": "Un barco y un bosque de lámparas" },
+      "text": { "en": "In Norway two women are buried in a ship with everything they could need for a journey. A year later in Japan, the monk Kukai closes his eyes on Mount Koya, and pilgrims still bring him lamps.", "es": "En Noruega entierran a dos mujeres en un barco con todo lo necesario para un viaje. Un año después, en Japón, el monje Kukai cierra los ojos en el monte Koya, y los peregrinos todavía le llevan lámparas." },
+      "details": { "en": "Is death a journey, or a sleep, or a visit home? The Norse had several answers. Most people were burned or laid in simple graves with a knife or a brooch, some inside a ring of stones shaped like a ship, and only a few had a real one. At Ladby in Denmark and Sutton Hoo in England, too, boats were dragged ashore and covered with earth. In Japan, where Buddhism and older ways live side by side, the dead come back each summer at Obon: families clean the graves, light a small fire at the door so that the spirits find the house, set out their favourite food, dance in the street, and after a few days light them on their way again, in some towns with paper lanterns on a river. Nearly everyone in Japan is cremated today, more than 99 in 100, and the family picks the bones from the ashes together, with chopsticks, from the feet up, so that nobody goes into the urn upside down.", "es": "¿La muerte es un viaje, un sueño o una visita a casa? Los nórdicos tenían varias respuestas. A la mayoría los quemaban o los ponían en tumbas sencillas con un cuchillo o un broche, a algunos dentro de un círculo de piedras con forma de barco, y solo unos pocos tuvieron uno de verdad. También en Ladby, Dinamarca, y en Sutton Hoo, Inglaterra, arrastraron barcos a tierra y los cubrieron. En Japón, donde el budismo convive con costumbres más antiguas, los muertos vuelven cada verano en el Obon: las familias limpian las tumbas, encienden un fueguito en la puerta para que los espíritus encuentren la casa, les sirven su comida favorita, bailan en la calle y a los pocos días los despiden con luces, en algunas ciudades con faroles de papel en un río. Hoy en Japón se crema a casi todos, más de 99 de cada 100, y la familia recoge junta los huesos de las cenizas, con palillos, desde los pies, para que nadie quede cabeza abajo en la urna." },
+      "camera": { "lon": 76, "lat": 44, "zoom": 1.35 },
+      "places": [
+        {
+          "id": "oseberg-ship",
+          "name": { "en": "The Oseberg ship", "es": "El barco de Oseberg" },
+          "icon": "🚢",
+          "date": "834",
+          "at": [10.448, 59.307],
+          "cat": "death",
+          "type": "site",
+          "place": { "en": "Near Tønsberg, Norway", "es": "Cerca de Tønsberg, Noruega" },
+          "country": "NOR",
+          "text": { "en": "The finest Viking ship we have was a grave for two women, one around fifty, the other much older. With them went beds, sledges, a loom, a cart, buckets, apples and fifteen horses.", "es": "El más bello barco vikingo que tenemos fue la tumba de dos mujeres, una de unos cincuenta años y otra mucho mayor. Con ellas fueron camas, trineos, un telar, un carro, baldes, manzanas y quince caballos." },
+          "details": { "en": "Tree rings date the burial chamber to 834. Who were they: a queen and her mother, a priestess, a mistress and a servant who had no choice in the matter? No one knows, and it is right to say so. The ship was tied to a big stone, as if in harbour, and blue clay and turf kept the oak and even the wool from rotting. Robbers dug in during the 900s, and archaeologists in 1904. A new museum is being built around the ship in Oslo.", "es": "Los anillos de los árboles fechan la cámara en 834. ¿Quiénes eran: una reina y su madre, una sacerdotisa, una señora y una sirvienta que no pudo elegir? Nadie lo sabe, y es justo decirlo. El barco estaba atado a una gran piedra, como en puerto, y la arcilla azul y el césped impidieron que se pudrieran el roble y hasta la lana. En el siglo X entraron ladrones, y en 1904, arqueólogos. En Oslo se construye un museo nuevo alrededor del barco." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "oak planks, iron rivets, a burial tent of timber, blue clay and turf", "es": "tablas de roble, remaches de hierro, una cámara de madera, arcilla azul y césped" }
+            }
+          ],
+          "wiki": { "en": "Oseberg ship", "es": "Barco de Oseberg" }
+        },
+        {
+          "id": "okunoin",
+          "name": { "en": "Okunoin", "es": "Okunoin" },
+          "icon": "🏮",
+          "date": "835",
+          "at": [135.605, 34.223],
+          "cat": "death",
+          "type": "place",
+          "place": { "en": "Mount Koya, Wakayama, Japan", "es": "Monte Koya, Wakayama, Japón" },
+          "country": "JPN",
+          "whs": 1142,
+          "text": { "en": "More than 200,000 gravestones stand under giant cedars along a two-kilometre path. At its end Kukai, for his followers, is not dead but deep in meditation; monks carry him two meals a day.", "es": "Más de 200 000 lápidas bajo cedros gigantes a lo largo de un camino de dos kilómetros. Al final, para sus fieles, Kukai no está muerto sino en profunda meditación; los monjes le llevan dos comidas al día." },
+          "details": { "en": "Lords who fought each other in life are neighbours here, and next to them lie farmers, poets and company workers. There is a monument put up by a pest-control firm for the termites it has killed. Small stone figures of Jizo, protector of children and travellers, wear red bibs sewn by mothers who lost a baby. The path is best walked slowly, at dusk, when the lanterns are lit. Some have burned, monks say, for about a thousand years.", "es": "Señores que en vida se hicieron la guerra son vecinos aquí, y a su lado hay campesinos, poetas y empleados de empresas. Hay un monumento que puso una compañía de fumigación por las termitas que mató. Pequeñas figuras de piedra de Jizo, protector de los niños y los viajeros, llevan baberos rojos cosidos por madres que perdieron un bebé. Conviene recorrer el camino despacio, al atardecer, cuando se encienden los faroles. Algunos arden, según los monjes, desde hace unos mil años." },
+          "wiki": { "en": "Mount Kōya", "es": "Monte Kōya" }
+        },
+        {
+          "id": "gozan-no-okuribi",
+          "name": { "en": "The five fires of Kyoto", "es": "Los cinco fuegos de Kioto" },
+          "icon": "🔥",
+          "date": "1603",
+          "at": [135.802, 35.027],
+          "cat": "death",
+          "type": "culture",
+          "place": { "en": "Kyoto, Japan", "es": "Kioto, Japón" },
+          "country": "JPN",
+          "text": { "en": "On the night of 16 August five huge fires are lit on the hills round Kyoto, one of them the character for 'great', to light the visiting spirits back to their own world.", "es": "La noche del 16 de agosto se encienden cinco fuegos enormes en los cerros de Kioto, uno con el carácter «grande», para alumbrar a los espíritus que estuvieron de visita el camino de vuelta a su mundo." },
+          "details": { "en": "Nobody is sure when it began; written records are from the early 1600s. Families of the villages at the foot of each hill have the duty of cutting the pine, stacking it and lighting it, and the job goes from parent to child. People write the names of their dead on thin sticks that are added to the fire. In the city lights go down, the crowd falls quiet, and in about half an hour it is over for another year.", "es": "Nadie sabe bien cuándo empezó; los registros escritos son de comienzos del siglo XVII. Las familias de las aldeas al pie de cada cerro tienen la tarea de cortar el pino, apilarlo y encenderlo, y el oficio pasa de padres a hijos. La gente escribe los nombres de sus muertos en varillas que se suman al fuego. En la ciudad se bajan las luces, la multitud se calla y, en una media hora, todo termina hasta el otro año." },
+          "wiki": { "en": "Gozan no Okuribi", "es": "Gozan no Okuribi" }
+        }
+      ]
+    },
+    {
+      "date": "1348",
+      "title": { "en": "Churchyards, plague and bones", "es": "Camposantos, peste y huesos" },
+      "text": { "en": "In Christian towns the dead lie round the church, in the middle of life. When the Black Death comes in 1348, London opens new ground and still lays people in rows, one by one.", "es": "En los pueblos cristianos los muertos descansan alrededor de la iglesia, en medio de la vida. Cuando llega la Peste Negra en 1348, Londres abre terrenos nuevos y aun así los acuesta en filas, uno por uno." },
+      "details": { "en": "A medieval churchyard was a busy place: markets, plays, children, sheep. Most graves had no stone, only a shroud and a place known to the family, facing east for the morning of the resurrection. Bells were rung and masses paid for, because prayer was thought to shorten the soul's time in purgatory; guilds paid for their poor members. After some years the grave was needed again, and the bones were lifted, with a prayer, and stacked in a charnel house. That was no insult: they were waiting together. Out of this came the great ossuaries, such as Sedlec and the Capuchin crypt in Rome, which say to the visitor, more or less, what you are we were. In the 1700s crowded city churchyards began to frighten people for another reason: their smell and the fear of disease. Paris closed its oldest, the Holy Innocents, in 1780, and moved its dead at night, by cart, with priests singing.", "es": "Un camposanto medieval era un lugar vivo: ferias, teatro, niños, ovejas. Casi ninguna tumba tenía lápida, solo un sudario y un lugar que la familia conocía, mirando al este para la mañana de la resurrección. Se tocaban campanas y se pagaban misas, porque se creía que la oración acortaba el tiempo del alma en el purgatorio; las cofradías pagaban por sus miembros pobres. Después de unos años la tumba se necesitaba otra vez, y los huesos se levantaban, con una oración, y se guardaban en un osario. No era un insulto: esperaban juntos. De ahí nacieron los grandes osarios, como el de Sedlec y la cripta de los capuchinos en Roma, que le dicen al visitante, más o menos, lo que eres, nosotros fuimos. En el siglo XVIII los camposantos repletos de las ciudades empezaron a asustar por otra razón: el olor y el miedo a las enfermedades. París cerró el más viejo, el de los Santos Inocentes, en 1780, y mudó a sus muertos de noche, en carros, con sacerdotes cantando." },
+      "camera": { "lon": 7, "lat": 50.3, "zoom": 4.6 },
+      "places": [
+        {
+          "id": "east-smithfield",
+          "name": { "en": "The Black Death cemetery of East Smithfield", "es": "El cementerio de la peste de East Smithfield" },
+          "icon": "✝️",
+          "date": "1348",
+          "at": [-0.073, 51.509],
+          "cat": "death",
+          "type": "site",
+          "place": { "en": "London, United Kingdom", "es": "Londres, Reino Unido" },
+          "country": "GBR",
+          "text": { "en": "Opened as the plague reached London. Archaeologists expected heaps in a pit; they found careful rows, children beside adults, some in coffins, some with a coin purse still at the belt.", "es": "Lo abrieron cuando la peste llegó a Londres. Los arqueólogos esperaban montones en un pozo; hallaron filas cuidadas, niños junto a adultos, algunos en ataúd, otros con el monedero todavía en el cinturón." },
+          "details": { "en": "Perhaps 2,400 people were buried here in about two years, when a third to a half of the city died. Even in the long trenches, used in the worst weeks, bodies were laid straight, heads to the west. Someone went on doing it properly while neighbours, priests and gravediggers fell ill. In 2011 the plague germ's whole genome was read from teeth found here. The Royal Mint later stood on the site; near the Tower of London people walk over it every day.", "es": "Quizá enterraron aquí a 2400 personas en unos dos años, cuando murió entre un tercio y la mitad de la ciudad. Incluso en las zanjas largas de las peores semanas los cuerpos están derechos, con la cabeza al oeste. Alguien siguió haciéndolo bien mientras enfermaban vecinos, sacerdotes y sepultureros. En 2011 se leyó el genoma completo del germen de la peste en dientes hallados aquí. Después estuvo en el lugar la Casa de la Moneda; cerca de la Torre de Londres, la gente camina por encima todos los días." },
+          "wiki": { "en": "East Smithfield", "es": "" }
+        },
+        {
+          "id": "sedlec-ossuary",
+          "name": { "en": "The ossuary of Sedlec", "es": "El osario de Sedlec" },
+          "icon": "🦴",
+          "date": "1400",
+          "at": [15.2883, 49.9619],
+          "cat": "death",
+          "type": "structure",
+          "place": { "en": "Kutná Hora, Czechia", "es": "Kutná Hora, Chequia" },
+          "country": "CZE",
+          "text": { "en": "An abbot is said to have brought earth from Jerusalem here, and everyone wanted to be buried in it. The bones of some 40,000 people or more now rest in one small chapel.", "es": "Se cuenta que un abad trajo aquí tierra de Jerusalén, y todos quisieron ser enterrados en ella. Hoy los huesos de unas 40 000 personas o más descansan en una pequeña capilla." },
+          "details": { "en": "Plague and the Hussite wars filled the ground. By tradition a half-blind monk first stacked the bones around 1511; in 1870 the woodcarver František Rint arranged them into bells, garlands and a chandelier, and signed his name, also in bones. For the parish it is a sermon, not a curiosity: before God all are equal, and the pyramids stand under golden crowns that promise heaven. Since 2020 visitors have been asked not to take pictures, after too many jokes with the skulls.", "es": "La peste y las guerras husitas llenaron el terreno. Según la tradición, un monje casi ciego apiló los primeros huesos hacia 1511; en 1870 el tallador František Rint los ordenó en campanas, guirnaldas y una araña, y firmó con su nombre, también en huesos. Para la parroquia es un sermón, no una curiosidad: ante Dios todos son iguales, y sobre las pirámides hay coronas doradas que prometen el cielo. Desde 2020 se pide a los visitantes que no saquen fotos, después de demasiadas bromas con los cráneos." },
+          "wiki": { "en": "Sedlec Ossuary", "es": "Osario de Sedlec" }
+        },
+        {
+          "id": "paris-catacombs",
+          "name": { "en": "The Catacombs of Paris", "es": "Las catacumbas de París" },
+          "icon": "💀",
+          "date": "1786",
+          "at": [2.3323, 48.8338],
+          "cat": "death",
+          "type": "structure",
+          "place": { "en": "Paris, France", "es": "París, Francia" },
+          "country": "FRA",
+          "text": { "en": "Old stone quarries under the city took in the dead of its churchyards from 1786: some six million people, moved over the years and later arranged in long, quiet walls.", "es": "Desde 1786 las viejas canteras bajo la ciudad recibieron a los muertos de sus camposantos: unos seis millones de personas, trasladadas a lo largo de los años y ordenadas después en largos muros silenciosos." },
+          "details": { "en": "The Holy Innocents had been used for some 600 years, and in 1780 a cellar wall next to it gave way under the weight. Bones, not bodies, were moved. In the 1810s the quarry inspector Héricart de Thury had them stacked with care and put up verses over the doorways: 'Stop! This is the empire of death.' Nobles, beggars and people killed in the Revolution are all there without names. Less than two kilometres of the tunnels can be visited.", "es": "El de los Santos Inocentes se había usado unos 600 años, y en 1780 cedió bajo el peso la pared de un sótano vecino. Se trasladaron huesos, no cuerpos. En la década de 1810 el inspector de canteras Héricart de Thury los hizo apilar con cuidado y puso versos sobre las puertas: «¡Detente! Este es el imperio de la muerte». Allí están, sin nombre, nobles, mendigos y muertos de la Revolución. Se pueden visitar menos de dos kilómetros de los túneles." },
+          "wiki": { "en": "Catacombs of Paris", "es": "Catacumbas de París" }
+        }
+      ]
+    },
+    {
+      "date": "1600",
+      "title": { "en": "When the dead come to visit", "es": "Cuando los muertos vienen de visita" },
+      "text": { "en": "In Mexico, Guatemala and the Andes, families wait for their dead at the start of November with flowers, bread and their favourite dishes. It is a time for missing them, and for joy.", "es": "En México, Guatemala y los Andes, las familias esperan a sus muertos a comienzos de noviembre con flores, pan y sus platos preferidos. Es un tiempo para extrañarlos y también para alegrarse." },
+      "details": { "en": "What is Indigenous here and what is Spanish? Both, and scholars argue about how much of each. The Mexica had feasts for dead children and adults in late summer, with food and flowers, and believed in a long road to the land of the dead; people in the Andes brought out their ancestors, dressed and fed them. Spain brought All Saints and All Souls, on 1 and 2 November, with candles, bread and masses for souls. In the 1500s friars tried to replace the one with the other, and families quietly joined the two. UNESCO, which listed Mexico's Indigenous festivity in 2008, points out that it also falls at the end of the maize harvest, when there is something to share. It keeps changing. The elegant skeleton Catrina comes from a print by José Guadalupe Posada of about 1910, and Mexico City's big parade began only in 2016, after a James Bond film had invented one.", "es": "¿Qué es indígena aquí y qué es español? Las dos cosas, y los estudiosos discuten cuánto de cada una. Los mexicas tenían fiestas para los niños y los adultos muertos a fines del verano, con comida y flores, y creían en un largo camino al lugar de los muertos; en los Andes sacaban a los ancestros, los vestían y les daban de comer. España trajo Todos los Santos y los Fieles Difuntos, el 1 y el 2 de noviembre, con velas, pan y misas por las almas. En el siglo XVI los frailes quisieron reemplazar lo uno por lo otro, y las familias unieron las dos cosas sin hacer ruido. La UNESCO, que en 2008 inscribió la festividad indígena de México, recuerda que coincide con el final de la cosecha del maíz, cuando hay algo para compartir. Sigue cambiando. La elegante calavera Catrina viene de un grabado de José Guadalupe Posada de hacia 1910, y el gran desfile de la Ciudad de México empezó recién en 2016, después de que lo inventara una película de James Bond." },
+      "camera": { "lon": -83, "lat": 3, "zoom": 2.1 },
+      "places": [
+        {
+          "id": "mixquic",
+          "name": { "en": "Day of the Dead in Mixquic", "es": "Día de Muertos en Mixquic" },
+          "icon": "🏵️",
+          "date": "1600",
+          "at": [-98.964, 19.225],
+          "cat": "death",
+          "type": "culture",
+          "place": { "en": "Mixquic, Mexico City, Mexico", "es": "Mixquic, Ciudad de México, México" },
+          "country": "MEX",
+          "text": { "en": "Paths of orange cempasúchil petals lead from the street to the altar so that no one gets lost. On the last night bells ring, and thousands of candles light the graves: they call it la Alumbrada.", "es": "Caminos de pétalos anaranjados de cempasúchil llevan de la calle al altar para que nadie se pierda. La última noche doblan las campanas y miles de velas alumbran las tumbas: es la Alumbrada." },
+          "details": { "en": "On the altar are water for the thirsty traveller, salt, a photograph, bread, mole, tamales, perhaps a beer and a cigarette, since the person liked them. Children who died come first, on the night of 31 October, and are given sweets and toys; adults come the next day. The dead take only the smell of the food, people say, and the living eat it afterwards. Families stay by the grave all night, talking, praying, singing, and laughing at stories of the one who is missing.", "es": "En el altar hay agua para el viajero sediento, sal, una foto, pan, mole, tamales, quizá una cerveza y un cigarro, porque le gustaban. Los niños llegan primero, la noche del 31 de octubre, y reciben dulces y juguetes; los adultos, al día siguiente. Los muertos solo se llevan el olor de la comida, dicen, y después comen los vivos. Las familias pasan la noche junto a la tumba conversando, rezando, cantando y riéndose con las historias de quien falta." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "marigolds, candles, copal incense, cut paper, bread", "es": "cempasúchil, velas, copal, papel picado, pan" }
+            },
+            {
+              "label": { "en": "Lasts", "es": "Cuánto dura" },
+              "value": { "en": "from 31 October to 2 November; the cooking takes days", "es": "del 31 de octubre al 2 de noviembre; la cocina lleva días" }
+            }
+          ],
+          "wiki": { "en": "San Andrés Mixquic", "es": "San Andrés Míxquic" }
+        },
+        {
+          "id": "janitzio",
+          "name": { "en": "The night of the souls at Lake Pátzcuaro", "es": "La Noche de Ánimas en el lago de Pátzcuaro" },
+          "icon": "🛶",
+          "date": "1600",
+          "at": [-101.652, 19.573],
+          "cat": "death",
+          "type": "culture",
+          "place": { "en": "Janitzio, Michoacán, Mexico", "es": "Janitzio, Michoacán, México" },
+          "country": "MEX",
+          "text": { "en": "On the island and in the villages around the lake, Purépecha families cross the water with arches of flowers and keep watch among the candles until dawn.", "es": "En la isla y en los pueblos del lago, las familias purépechas cruzan el agua con arcos de flores y pasan la noche entre las velas hasta el amanecer." },
+          "details": { "en": "Women and children lay an embroidered cloth over the grave and set out baskets of bread, fruit and fish from the lake; the men often sing or wait at the edge. For someone who died within the year a special arch is carried from the house. It is a vigil, mostly in silence. Tourists now come by the thousand, and communities have begun to set rules: no flash, no walking over graves, no loud music. Some families go earlier in the day to have an hour alone.", "es": "Las mujeres y los niños extienden una tela bordada sobre la tumba y ponen canastas de pan, fruta y pescado del lago; los hombres suelen cantar o esperar en la orilla. Para quien murió ese año se lleva desde la casa un arco especial. Es una vigilia casi toda en silencio. Ahora llegan turistas por miles, y las comunidades empezaron a poner reglas: sin flash, sin pisar las tumbas, sin música fuerte. Algunas familias van más temprano para tener una hora a solas." },
+          "wiki": { "en": "Janitzio", "es": "Janitzio" }
+        },
+        {
+          "id": "sumpango-kites",
+          "name": { "en": "The giant kites of Sumpango", "es": "Los barriletes gigantes de Sumpango" },
+          "icon": "🪁",
+          "date": "1900",
+          "at": [-90.734, 14.647],
+          "cat": "death",
+          "type": "culture",
+          "place": { "en": "Sumpango, Guatemala", "es": "Sumpango, Guatemala" },
+          "country": "GTM",
+          "text": { "en": "On 1 November Kaqchikel Maya families fly paper kites from the cemetery. Small ones climb with messages to the dead; the giants, up to 20 metres across, stand like painted windows.", "es": "El 1 de noviembre las familias mayas kaqchikeles vuelan barriletes de papel desde el cementerio. Los chicos suben con mensajes para los muertos; los gigantes, de hasta 20 metros, se levantan como vitrales." },
+          "details": { "en": "Groups of young people work on one for four to six months, at night after their jobs, pasting thousands of pieces of tissue paper on a frame of bamboo. Many say that the hum of the paper in the wind frightens away bad spirits; others that the string is a telephone line. The pictures speak of maize, grandmothers, the war and the forest. In 2024 UNESCO put the making of the kites of Sumpango and Santiago Sacatepéquez on its list of living heritage.", "es": "Grupos de jóvenes trabajan en uno de cuatro a seis meses, de noche, después del trabajo, pegando miles de pedazos de papel de seda en un armazón de bambú. Muchos dicen que el zumbido del papel en el viento espanta a los malos espíritus; otros, que el hilo es una línea de teléfono. Los dibujos hablan del maíz, las abuelas, la guerra y el bosque. En 2024 la UNESCO inscribió la técnica de los barriletes de Sumpango y Santiago Sacatepéquez en su lista de patrimonio vivo." },
+          "facts": [
+            { "label": {"en": "Made of", "es": "Hecho de"}, "value": {"en": "tissue paper, glue, bamboo, rope", "es": "papel de seda, pegamento, bambú, soga"} }
+          ],
+          "wiki": { "en": "Barriletes Gigantes", "es": "" }
+        },
+        {
+          "id": "tantawawas",
+          "name": { "en": "Bread babies for Todos Santos", "es": "Tantawawas para Todos Santos" },
+          "icon": "🍞",
+          "date": "1600",
+          "at": [-68.15, -16.5],
+          "cat": "death",
+          "type": "culture",
+          "place": { "en": "La Paz, Bolivia", "es": "La Paz, Bolivia" },
+          "country": "BOL",
+          "text": { "en": "At noon on 1 November the souls arrive, and at noon on the 2nd they leave. Aymara and Quechua families lay a table for them with t'antawawas, bread shaped like babies with painted faces.", "es": "El 1 de noviembre al mediodía llegan las almas, y el 2 al mediodía se van. Las familias aimaras y quechuas les ponen la mesa con tantawawas, panes con forma de bebé y cara pintada." },
+          "details": { "en": "Bread ladders help them to come down, a bread horse carries the load, sugar cane is their walking stick, and there is a glass for each. Neighbours and children pray for the dead at the door and are paid in bread and fruit. A new soul is received for three years with special care. A week later, on 8 November, some people in La Paz bring to the cemetery the ñatitas, skulls kept at home as protectors, with hats, flowers and coca leaves; the Catholic Church does not approve, but priests have often given a blessing.", "es": "Unas escaleras de pan las ayudan a bajar, un caballo de pan lleva la carga, la caña de azúcar es su bastón y hay un vaso para cada una. Vecinos y niños rezan por los muertos en la puerta y reciben pan y fruta. A un alma nueva se la espera durante tres años con especial cuidado. Una semana después, el 8 de noviembre, algunas personas de La Paz llevan al cementerio a las ñatitas, cráneos que guardan en casa como protectores, con gorros, flores y hojas de coca; la Iglesia católica no lo aprueba, pero muchas veces hubo sacerdotes que dieron la bendición." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "wheat bread, with a little face of painted plaster or dough", "es": "pan de trigo, con una carita de yeso o masa pintada" }
+            }
+          ],
+          "wiki": { "en": "T'anta wawa", "es": "Guaguas de pan" }
+        }
+      ]
+    },
+    {
+      "date": "1697",
+      "title": { "en": "Graves denied and forgotten", "es": "Tumbas negadas y olvidadas" },
+      "text": { "en": "In 1697 Trinity Church in New York refuses to bury Black people in its churchyard. The enslaved make a cemetery of their own outside the town, and bury their dead with love.", "es": "En 1697 la iglesia de la Trinidad, en Nueva York, se niega a enterrar a personas negras en su camposanto. Los esclavizados hacen su propio cementerio fuera de la ciudad y entierran a los suyos con amor." },
+      "details": { "en": "To deny someone a grave is to say that they were never a person. In New York no more than twelve mourners were allowed at an enslaved person's funeral, and night funerals, an African custom, were forbidden. People found ways: beads, shells, a coin over the eyes, a coffin lid with a pattern of nails. In Rio de Janeiro those who died just after the crossing were thrown into the ground near the wharf without a prayer. The poor and the Black were also the ones whose bodies were stolen, since doctors needed them for anatomy lessons; in 1788 New Yorkers rioted over it, after free and enslaved Black people had asked the city in vain to protect their graves. Cities then built over these places and forgot, or chose to forget. Again and again it was the descendants who insisted that the ground be opened with care, studied, blessed and named.", "es": "Negarle a alguien una tumba es decir que nunca fue una persona. En Nueva York no se permitían más de doce deudos en el funeral de un esclavizado, y los funerales de noche, una costumbre africana, estaban prohibidos. La gente encontró maneras: cuentas, conchas, una moneda sobre los ojos, una tapa de ataúd con un dibujo de clavos. En Río de Janeiro, a los que morían apenas terminada la travesía los echaban a la tierra cerca del muelle, sin una oración. También eran los pobres y los negros aquellos cuyos cuerpos se robaban, porque los médicos los querían para las clases de anatomía; en 1788 hubo disturbios en Nueva York por eso, después de que negros libres y esclavizados pidieran en vano que la ciudad protegiera sus tumbas. Luego las ciudades construyeron encima y olvidaron, o quisieron olvidar. Una y otra vez fueron los descendientes quienes insistieron en que esa tierra se abriera con cuidado, se estudiara, se bendijera y tuviera nombre." },
+      "camera": { "lon": -36, "lat": 16, "zoom": 1.3 },
+      "places": [
+        {
+          "id": "african-burial-ground",
+          "name": { "en": "The African Burial Ground", "es": "El Cementerio Africano de Nueva York" },
+          "icon": "🕊️",
+          "date": "1697",
+          "at": [-74.0044, 40.7145],
+          "cat": "death",
+          "type": "site",
+          "until": "1795",
+          "place": { "en": "Lower Manhattan, New York, USA", "es": "Sur de Manhattan, Nueva York, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "More than 15,000 free and enslaved Africans were buried here, perhaps from the 1630s on. The city forgot them until 1991, when builders of an office tower dug into the graves.", "es": "Más de 15 000 africanos libres y esclavizados fueron enterrados aquí, quizá desde la década de 1630. La ciudad los olvidó hasta 1991, cuando los obreros de una torre de oficinas dieron con las tumbas." },
+          "details": { "en": "Black New Yorkers held vigils until the digging stopped. A team at Howard University in Washington, led by Michael Blakey, studied 419 people and showed how hard their work had been: the backs and necks of women and of children were damaged by loads. In October 2003 they came home in coffins carved in Ghana, with a procession through five cities, and were laid in the same ground. One woman wore a belt of more than a hundred beads. The place has been a national monument since 2006.", "es": "Los neoyorquinos negros hicieron vigilias hasta que la excavación se detuvo. Un equipo de la Universidad Howard, en Washington, dirigido por Michael Blakey, estudió a 419 personas y mostró lo duro que fue su trabajo: las cargas habían dañado la espalda y el cuello de mujeres y niños. En octubre de 2003 volvieron en ataúdes tallados en Ghana, con una procesión por cinco ciudades, y los pusieron en la misma tierra. Una mujer llevaba un cinturón de más de cien cuentas. El lugar es monumento nacional desde 2006." },
+          "wiki": { "en": "African Burial Ground National Monument", "es": "" }
+        },
+        {
+          "id": "pretos-novos",
+          "name": { "en": "The cemetery of the Pretos Novos", "es": "El cementerio de los Pretos Novos" },
+          "icon": "⚓",
+          "date": "1772",
+          "at": [-43.193, -22.896],
+          "cat": "death",
+          "type": "site",
+          "until": "1830",
+          "place": { "en": "Gamboa, Rio de Janeiro, Brazil", "es": "Gamboa, Río de Janeiro, Brasil" },
+          "country": "BRA",
+          "text": { "en": "'New Blacks' was the traders' name for people just landed at Valongo. Tens of thousands of those who died there, mostly young, were put in shared pits. A family found them under its house in 1996.", "es": "«Negros nuevos» llamaban los traficantes a quienes acababan de desembarcar en Valongo. A decenas de miles de los que murieron allí, casi todos jóvenes, los echaron en fosas. Una familia los encontró bajo su casa en 1996." },
+          "details": { "en": "Merced and Petrucio Guimarães were repairing the floor when the workers came upon bones. Instead of hiding it they gave up part of their home, and it is now a memorial with an exhibition, a library and classes on African history. The wharf nearby, uncovered in 2011, was the landing place of several hundred thousand captives, and has been a World Heritage site since 2017. People of Afro-Brazilian faiths come to wash the stones and bring flowers for those who had no funeral.", "es": "Merced y Petrucio Guimarães arreglaban el piso cuando los obreros hallaron huesos. En lugar de esconderlo, cedieron parte de su casa, que hoy es un memorial con una exposición, una biblioteca y cursos de historia africana. El muelle cercano, descubierto en 2011, fue el lugar de desembarco de varios cientos de miles de cautivos, y es Patrimonio de la Humanidad desde 2017. Fieles de religiones afrobrasileñas van a lavar las piedras y llevan flores para quienes no tuvieron funeral." },
+          "wiki": { "en": "Valongo Wharf", "es": "Muelle de Valongo" }
+        },
+        {
+          "id": "ruperts-valley",
+          "name": { "en": "Rupert's Valley", "es": "Rupert's Valley" },
+          "icon": "🌊",
+          "date": "1840",
+          "at": [-5.715, -15.92],
+          "cat": "death",
+          "type": "site",
+          "place": { "en": "Saint Helena, South Atlantic", "es": "Santa Elena, Atlántico Sur" },
+          "country": "SHN",
+          "text": { "en": "The British navy brought here the people it freed from slave ships. About 8,000 of them, too weak from the voyage, died in the camps and lie in this dry valley.", "es": "La marina británica traía aquí a las personas que liberaba de los barcos negreros. Unas 8000, agotadas por el viaje, murieron en los campamentos y están en este valle seco." },
+          "details": { "en": "Work on a road for the island's new airport uncovered some of the graves in 2007 and 2008, and 325 people were lifted out: many were children and teenagers, buried several to a grave, a few still with bead bracelets they had managed to keep. They waited in a store for fourteen years while islanders argued for something better. In August 2022 they were buried again in the valley, in wooden coffins. DNA has since linked some of them to peoples of Gabon and Angola.", "es": "Las obras de un camino para el nuevo aeropuerto dejaron a la vista algunas tumbas en 2007 y 2008, y se retiró a 325 personas: muchas eran niños y adolescentes, enterrados de a varios, y unos pocos conservaban pulseras de cuentas que habían logrado guardar. Esperaron catorce años en un depósito mientras los isleños pedían algo mejor. En agosto de 2022 volvieron a enterrarlos en el valle, en ataúdes de madera. El ADN ha vinculado a algunos con pueblos de Gabón y Angola." },
+          "wiki": { "en": "Saint Helena", "es": "Isla Santa Elena" }
+        },
+        {
+          "id": "burke-and-hare",
+          "name": { "en": "Burke and Hare, and the body snatchers", "es": "Burke y Hare, y los ladrones de cuerpos" },
+          "icon": "🔦",
+          "date": "1828",
+          "at": [-3.196, 55.946],
+          "cat": "death",
+          "type": "event",
+          "place": { "en": "Edinburgh, United Kingdom", "es": "Edimburgo, Reino Unido" },
+          "country": "GBR",
+          "text": { "en": "Anatomy schools paid well and asked nothing. Two men in Edinburgh stopped waiting for burials: they killed sixteen poor lodgers and strangers and sold them to a surgeon.", "es": "Las escuelas de anatomía pagaban bien y no preguntaban nada. Dos hombres de Edimburgo dejaron de esperar los entierros: mataron a dieciséis pobres, huéspedes y desconocidos, y los vendieron a un cirujano." },
+          "details": { "en": "Families had long kept watch in churchyards, and some rented an iron cage, a mortsafe, to lock over the grave until nobody would want what was in it. William Burke was hanged in 1829; Dr Robert Knox, the buyer, was never charged. The Anatomy Act of 1832 ended the trade by giving the schools the unclaimed dead of the workhouses, so that the poor paid once more. Today most medical schools depend on people who choose to give their bodies, and many hold a yearly service to thank them.", "es": "Hacía mucho que las familias montaban guardia en los camposantos, y algunas alquilaban una jaula de hierro para cerrar la tumba hasta que a nadie le interesara lo que había dentro. A William Burke lo ahorcaron en 1829; al doctor Robert Knox, el comprador, nunca lo acusaron. La Ley de Anatomía de 1832 terminó con el negocio entregando a las escuelas a los muertos sin reclamar de los asilos, así que volvieron a pagar los pobres. Hoy la mayoría de las facultades de medicina depende de personas que eligen donar su cuerpo, y muchas hacen cada año una ceremonia para agradecerles." },
+          "wiki": { "en": "Burke and Hare murders", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1804-05-21",
+      "title": { "en": "Gardens for the dead", "es": "Jardines para los muertos" },
+      "text": { "en": "Paris opens a cemetery that is a park, with trees, paths and a plot of one's own. Boston and Buenos Aires follow. Later in the century Europe returns to an old way: fire.", "es": "París abre un cementerio que es un parque, con árboles, senderos y un lugar propio para cada uno. Siguen Boston y Buenos Aires. Más tarde, ese siglo, Europa vuelve a una vieja costumbre: el fuego." },
+      "details": { "en": "Churches had been full for a long time, and doctors blamed the smell for disease. New laws in France, Spain and its colonies sent burial out of the city, often against the wishes of the faithful, who wanted to lie near the altar. What came instead was a new idea of grief: a family grave that you buy, visit on Sunday and decorate. Before public parks existed, people went to cemeteries to walk, court and picnic; Mount Auburn drew guidebooks and carriages. They were never quite equal: marble at the front, common trenches at the back, and separate ground for Protestants, Jews, Black people, the unbaptised and those who had taken their own lives. Modern cremation began in Italy and England as a cause for doctors and freethinkers, with furnaces instead of open fires. The Catholic Church forbade it in 1886 and allowed it in 1963. Today it is the choice of most families in Britain, China, Japan, Thailand and, by about two to one, the United States.", "es": "Las iglesias llevaban mucho tiempo llenas, y los médicos culpaban al olor de las enfermedades. Leyes nuevas en Francia, en España y en sus colonias sacaron los entierros de la ciudad, muchas veces contra el deseo de los fieles, que querían estar cerca del altar. En su lugar llegó una idea nueva del duelo: una tumba familiar que se compra, se visita el domingo y se adorna. Antes de que hubiera parques públicos, la gente iba a los cementerios a caminar, enamorar y comer al aire libre; Mount Auburn tenía guías y carruajes. Nunca fueron del todo iguales: mármol adelante, fosas comunes atrás y terreno aparte para protestantes, judíos, negros, no bautizados y quienes se habían quitado la vida. La cremación moderna empezó en Italia e Inglaterra como causa de médicos y librepensadores, con hornos en lugar de fuegos abiertos. La Iglesia católica la prohibió en 1886 y la permitió en 1963. Hoy la elige la mayoría de las familias en Gran Bretaña, China, Japón, Tailandia y, casi dos de cada tres, en Estados Unidos." },
+      "camera": { "lon": -26, "lat": 10, "zoom": 1.2 },
+      "places": [
+        {
+          "id": "pere-lachaise",
+          "name": { "en": "Père Lachaise", "es": "Père-Lachaise" },
+          "icon": "🌳",
+          "date": "1804-05-21",
+          "at": [2.3933, 48.8614],
+          "cat": "death",
+          "type": "place",
+          "place": { "en": "Paris, France", "es": "París, Francia" },
+          "country": "FRA",
+          "text": { "en": "Its first grave was for a five-year-old girl. To attract buyers the city moved in Molière and the lovers Héloïse and Abélard; now Chopin, Piaf, Wilde and Jim Morrison have daily visitors.", "es": "La primera tumba fue para una niña de cinco años. Para atraer compradores la ciudad trasladó a Molière y a los amantes Eloísa y Abelardo; hoy Chopin, Piaf, Wilde y Jim Morrison tienen visitas todos los días." },
+          "details": { "en": "The architect Brongniart laid it out like an English garden on a hill that had belonged to the Jesuits. Napoleon's government said that every citizen had the right to be buried, whatever his race or religion. At one wall, in May 1871, soldiers shot 147 fighters of the Paris Commune, and people still bring red flowers. Nearby stand the monuments to those deported to Nazi camps. Foxes have moved in lately, since the city stopped using weedkiller.", "es": "El arquitecto Brongniart lo trazó como un jardín inglés en un cerro que había sido de los jesuitas. El gobierno de Napoleón declaró que todo ciudadano tenía derecho a ser enterrado, sin importar su raza o religión. Contra un muro, en mayo de 1871, unos soldados fusilaron a 147 combatientes de la Comuna de París, y la gente todavía lleva flores rojas. Cerca están los monumentos a los deportados a los campos nazis. Hace poco se instalaron zorros, desde que la ciudad dejó de usar herbicidas." },
+          "wiki": { "en": "Père Lachaise Cemetery", "es": "Cementerio del Père Lachaise" }
+        },
+        {
+          "id": "recoleta",
+          "name": { "en": "La Recoleta", "es": "La Recoleta" },
+          "icon": "🐈",
+          "date": "1822-11-17",
+          "at": [-58.393, -34.5875],
+          "cat": "death",
+          "type": "place",
+          "place": { "en": "Buenos Aires, Argentina", "es": "Buenos Aires, Argentina" },
+          "country": "ARG",
+          "text": { "en": "Buenos Aires' first public cemetery, in the garden of a closed convent. The first name in its book is that of a freed Black child, Juan Benito; presidents came later.", "es": "El primer cementerio público de Buenos Aires, en la huerta de un convento cerrado. El primer nombre de su libro es el de un niño negro liberto, Juan Benito; los presidentes llegaron después." },
+          "details": { "en": "It is a town of narrow streets with some 4,700 vaults like little houses, with doors, stairs and lace curtains. Eva Perón, whose body was hidden abroad for years by the military, has rested here since 1976 under a plain black slab with her family's name, Duarte, and there are always fresh flowers. A gravedigger, David Alleno, saved for years to buy himself a statue with his keys, broom and watering can. Rich and poor were soon separated again: most porteños went to Chacarita.", "es": "Es una ciudad de calles angostas con unas 4700 bóvedas como casitas, con puertas, escaleras y cortinas de encaje. Eva Perón, cuyo cuerpo los militares escondieron años en el extranjero, descansa aquí desde 1976 bajo una losa negra sencilla con el apellido de su familia, Duarte, y siempre hay flores frescas. Un cuidador, David Alleno, ahorró durante años para pagarse una estatua con sus llaves, su escoba y su regadera. Ricos y pobres pronto volvieron a separarse: la mayoría de los porteños fue a la Chacarita." },
+          "wiki": { "en": "La Recoleta Cemetery", "es": "Cementerio de la Recoleta" }
+        },
+        {
+          "id": "mount-auburn",
+          "name": { "en": "Mount Auburn", "es": "Mount Auburn" },
+          "icon": "🍂",
+          "date": "1831-09-24",
+          "at": [-71.146, 42.371],
+          "cat": "death",
+          "type": "place",
+          "place": { "en": "Cambridge, Massachusetts, USA", "es": "Cambridge, Massachusetts, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "A wooded hill with ponds and winding paths, planned by gardeners. It was so well loved for walks that it helped to persuade American cities to build public parks.", "es": "Una loma arbolada con lagunas y senderos curvos, planeada por jardineros. Gustaba tanto para pasear que ayudó a convencer a las ciudades de Estados Unidos de hacer parques públicos." },
+          "details": { "en": "Puritan graveyards had been bare places with carved skulls that warned the sinner. Here the stones showed lambs, lilies and sleeping children. Fannie Farmer, who wrote the famous cookbook, and Harriet Jacobs, who escaped from slavery and told her story in a book, lie here. In spring people come before breakfast with binoculars, because tired migrating birds rest in its old trees.", "es": "Los cementerios puritanos eran lugares pelados con calaveras talladas que advertían al pecador. Aquí las lápidas mostraban corderos, lirios y niños dormidos. Aquí están Fannie Farmer, autora de un famoso libro de cocina, y Harriet Jacobs, que escapó de la esclavitud y contó su historia en un libro. En primavera la gente llega antes del desayuno con binoculares, porque las aves migratorias, cansadas, se detienen en sus árboles viejos." },
+          "wiki": { "en": "Mount Auburn Cemetery", "es": "" }
+        },
+        {
+          "id": "woking-crematorium",
+          "name": { "en": "Milan, Woking and the return of cremation", "es": "Milán, Woking y el regreso de la cremación" },
+          "icon": "🔥",
+          "date": "1885-03-26",
+          "at": [-0.5893, 51.3143],
+          "cat": "death",
+          "type": "structure",
+          "place": { "en": "Woking, United Kingdom", "es": "Woking, Reino Unido" },
+          "country": "GBR",
+          "text": { "en": "Milan opened Europe's first modern crematorium in 1876. In Woking, neighbours protested for years, until in 1885 the painter Jeanette Pickersgill became the first person cremated there.", "es": "Milán abrió en 1876 el primer crematorio moderno de Europa. En Woking los vecinos protestaron durante años, hasta que en 1885 la pintora Jeanette Pickersgill fue la primera persona cremada allí." },
+          "details": { "en": "What cleared the way was a Welsh court case. In 1884 William Price, a doctor of 83 who called himself a druid, tried to burn the body of his baby son on a hillside and was arrested; the judge ruled that cremation was not a crime. Hindus and Sikhs in Britain waited much longer for a rite of their own. On the hills above Brighton a white dome, the Chattri, marks where Indian soldiers of the First World War were cremated in the open. In 2010 a court accepted a pyre of wood, as long as it stood within a building.", "es": "Lo que abrió el camino fue un juicio en Gales. En 1884 William Price, un médico de 83 años que se decía druida, intentó quemar en un cerro el cuerpo de su hijo bebé y lo arrestaron; el juez resolvió que cremar no era delito. Los hindúes y los sijes de Gran Bretaña esperaron mucho más por un rito propio. En las colinas sobre Brighton una cúpula blanca, el Chattri, señala dónde cremaron al aire libre a soldados indios de la Primera Guerra Mundial. En 2010 un tribunal aceptó una pira de leña, siempre que estuviera dentro de un edificio." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "brick furnace, first coal or coke, later gas", "es": "horno de ladrillo, primero con carbón o coque, después con gas" }
+            }
+          ],
+          "wiki": { "en": "Woking Crematorium", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1920-11-11",
+      "title": { "en": "Names for the missing", "es": "Nombres para los que faltan" },
+      "text": { "en": "Two years after the First World War, Paris and London each bury one unknown soldier with the honours of a king, for all the families who have no grave to visit.", "es": "Dos años después de la Primera Guerra Mundial, París y Londres entierran cada una a un soldado desconocido con honores de rey, por todas las familias que no tienen una tumba que visitar." },
+      "details": { "en": "War takes people far from home, and that has changed how we bury. In the American Civil War families paid embalmers so that sons could travel back by train, and after Abraham Lincoln's long funeral journey in 1865 embalming became normal in the United States, as it is in few other countries. In 1914-18 so many were lost that sending them home was impossible. Britain's rule was hard for some mothers: no bodies brought back, no bigger stones for officers, everyone the same. The promise of equality was not kept for all. A report by the war graves commission itself said in 2021 that at least 45,000 Africans and Asians, and probably far more, had been left without names or marked worse. A disappeared person leaves another kind of wound, with no body and no date. In Argentina, Bosnia, Mexico and Ukraine, relatives and scientists search, so that one day there can be a funeral.", "es": "La guerra lleva a la gente lejos de su casa, y eso cambió la manera de enterrar. En la guerra civil de Estados Unidos las familias pagaban a embalsamadores para que los hijos volvieran en tren, y tras el largo viaje fúnebre de Abraham Lincoln en 1865 embalsamar se volvió normal en ese país, como en pocos otros. En 1914-1918 se perdió a tantos que devolverlos era imposible. La regla británica fue dura para algunas madres: ningún cuerpo de vuelta, ninguna lápida más grande para los oficiales, todos iguales. La promesa de igualdad no se cumplió con todos. Un informe de la propia comisión de tumbas de guerra dijo en 2021 que al menos 45 000 africanos y asiáticos, y quizá muchos más, habían quedado sin nombre o con un recuerdo peor. Una persona desaparecida deja otra clase de herida, sin cuerpo y sin fecha. En Argentina, Bosnia, México y Ucrania, familiares y científicos buscan, para que un día pueda haber un funeral." },
+      "camera": { "lon": -28, "lat": 10, "zoom": 1.15 },
+      "places": [
+        {
+          "id": "lincoln-embalming",
+          "name": { "en": "Embalming and Lincoln's last journey", "es": "El embalsamamiento y el último viaje de Lincoln" },
+          "icon": "🚂",
+          "date": "1865-04",
+          "at": [-77.0369, 38.9072],
+          "cat": "death",
+          "type": "event",
+          "place": { "en": "Washington, DC, USA", "es": "Washington D. C., Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Embalmers followed the armies of the Civil War. Then millions of people saw President Lincoln's train and his embalmed body on a journey of almost two weeks, and the custom spread.", "es": "Los embalsamadores seguían a los ejércitos de la guerra civil. Después, millones de personas vieron pasar el tren y el cuerpo embalsamado del presidente Lincoln en casi dos semanas de viaje, y la costumbre se extendió." },
+          "details": { "en": "Thomas Holmes, a doctor in Brooklyn, said that he had treated more than 4,000 soldiers. Undertakers took up the method, and the 'viewing' in a funeral home replaced the wake in the family's front room, where for generations women of the house and neighbours had washed and dressed the dead. Judaism and Islam avoid embalming. In 2026 the US funeral directors' association expects 64 per cent of the dead to be cremated and 29 per cent buried.", "es": "Thomas Holmes, médico de Brooklyn, decía haber tratado a más de 4000 soldados. Las funerarias adoptaron el método, y el velorio en un local reemplazó al velorio en la sala de la casa, donde durante generaciones las mujeres de la familia y las vecinas habían lavado y vestido al muerto. El judaísmo y el islam evitan embalsamar. Para 2026, la asociación de funerarias de Estados Unidos calcula un 64 % de cremaciones y un 29 % de entierros." },
+          "wiki": { "en": "Embalming", "es": "Embalsamamiento" }
+        },
+        {
+          "id": "tyne-cot",
+          "name": { "en": "Tyne Cot and the war graves", "es": "Tyne Cot y las tumbas de guerra" },
+          "icon": "🌹",
+          "date": "1917",
+          "at": [2.998, 50.887],
+          "cat": "death",
+          "type": "place",
+          "place": { "en": "Near Passendale, Belgium", "es": "Cerca de Passendale, Bélgica" },
+          "country": "BEL",
+          "whs": 1567,
+          "text": { "en": "Almost 12,000 graves in white rows, more than 8,300 of them without a name. Rudyard Kipling, who had lost his own son, chose the words for those stones: 'Known unto God'.", "es": "Casi 12 000 tumbas en filas blancas, más de 8300 sin nombre. Rudyard Kipling, que había perdido a su propio hijo, eligió las palabras para esas piedras: «Conocido por Dios»." },
+          "details": { "en": "The commission, founded in 1917 by Fabian Ware, cares for about 1.7 million dead of the two world wars in some 150 countries. Gardeners choose plants that flower low, so that rain does not splash mud on the names. The German cemetery at Langemark, a short drive away, is dark, with oaks and flat stones, and there more than 24,000 share one grave. Bones still come up when farmers plough, and are buried with full honours, with relatives found by DNA when that is possible.", "es": "La comisión, fundada en 1917 por Fabian Ware, cuida a cerca de 1,7 millones de muertos de las dos guerras mundiales en unos 150 países. Los jardineros eligen plantas bajas para que la lluvia no salpique de barro los nombres. El cementerio alemán de Langemark, a poca distancia, es oscuro, con robles y piedras planas, y allí más de 24 000 comparten una sola tumba. Todavía aparecen huesos cuando se ara, y se entierran con todos los honores, con parientes hallados por ADN cuando es posible." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "Portland stone, roses, close-cut grass", "es": "piedra de Portland, rosas, césped bien cortado" }
+            }
+          ],
+          "wiki": { "en": "Commonwealth War Graves Commission", "es": "" }
+        },
+        {
+          "id": "unknown-soldier",
+          "name": { "en": "The Unknown Soldier", "es": "El Soldado Desconocido" },
+          "icon": "🔥",
+          "date": "1920-11-11",
+          "at": [2.295, 48.8738],
+          "cat": "death",
+          "type": "event",
+          "place": { "en": "Arc de Triomphe, Paris, France", "es": "Arco del Triunfo, París, Francia" },
+          "country": "FRA",
+          "text": { "en": "A young private laid a bunch of flowers on one of eight coffins at Verdun, and that man became everybody's son. The flame over his tomb has been relit every evening since 1923.", "es": "Un soldado raso puso un ramo de flores sobre uno de ocho ataúdes en Verdún, y ese hombre pasó a ser el hijo de todos. La llama sobre su tumba se aviva cada atardecer desde 1923." },
+          "details": { "en": "In London the same morning the king walked behind the coffin of a man of unknown name and rank to Westminster Abbey, and more than a million people filed past in a week; many mothers felt sure that he was theirs. Tombs like these followed in dozens of countries. DNA has changed the idea: in 1998 the American buried as the unknown of the Vietnam War was identified as Michael Blassie and given back to his family, and that crypt has been left empty.", "es": "Esa misma mañana, en Londres, el rey caminó detrás del ataúd de un hombre sin nombre ni rango conocidos hasta la abadía de Westminster, y más de un millón de personas pasó ante él en una semana; muchas madres estaban seguras de que era el suyo. Después hubo tumbas así en decenas de países. El ADN cambió la idea: en 1998 el estadounidense enterrado como desconocido de la guerra de Vietnam fue identificado como Michael Blassie y devuelto a su familia, y esa cripta quedó vacía." },
+          "wiki": { "en": "Tomb of the Unknown Soldier", "es": "Tumba del soldado desconocido" }
+        },
+        {
+          "id": "eaaf",
+          "name": { "en": "Giving the disappeared their names", "es": "Devolver el nombre a los desaparecidos" },
+          "icon": "🧬",
+          "date": "1984",
+          "at": [-58.464, -34.538],
+          "cat": "death",
+          "type": "institution",
+          "place": { "en": "Buenos Aires, Argentina", "es": "Buenos Aires, Argentina" },
+          "country": "ARG",
+          "text": { "en": "After the dictatorship of 1976-1983, grandmothers and mothers asked science for help. A group of students learned to read bones, and has given many families someone to bury at last.", "es": "Después de la dictadura de 1976-1983, abuelas y madres pidieron ayuda a la ciencia. Un grupo de estudiantes aprendió a leer los huesos, y ha dado a muchas familias, por fin, a quién enterrar." },
+          "details": { "en": "The American anthropologist Clyde Snow trained them in 1984. Human rights groups speak of 30,000 disappeared in Argentina. The team works slowly, with a photograph on the table, and hands the bones over in person. It has since helped in some fifty countries, from El Salvador to South Africa, and named soldiers buried as 'known only to God' in the Falklands (Malvinas). In Mexico, where well over 100,000 people are officially missing, groups of mothers go out with iron rods and shovels and look for their children themselves.", "es": "El antropólogo estadounidense Clyde Snow los formó en 1984. Los organismos de derechos humanos hablan de 30 000 desaparecidos en Argentina. El equipo trabaja despacio, con una foto sobre la mesa, y entrega los huesos en persona. Desde entonces ha ayudado en unos cincuenta países, de El Salvador a Sudáfrica, y puso nombre a soldados enterrados como «solo conocidos por Dios» en las Malvinas. En México, donde hay oficialmente bastante más de 100 000 personas desaparecidas, grupos de madres salen con varillas y palas a buscar ellas mismas a sus hijos." },
+          "wiki": { "en": "Argentine Forensic Anthropology Team", "es": "Equipo Argentino de Antropología Forense" }
+        }
+      ]
+    },
+    {
+      "date": "1951",
+      "title": { "en": "Farewells full of life", "es": "Despedidas llenas de vida" },
+      "text": { "en": "In Teshie, on the coast of Ghana, a carpenter makes a coffin in the shape of what someone loved. In many places a good funeral is long, loud, generous and even funny.", "es": "En Teshie, en la costa de Ghana, un carpintero hace un ataúd con la forma de lo que alguien amó. En muchos lugares, un buen funeral es largo, ruidoso, generoso y hasta divertido." },
+      "details": { "en": "These customs are not from a museum: they are being lived this year. What they share is the feeling that a person does not leave all at once. In Toraja, on Sulawesi, someone who has died is called 'sick' or 'asleep' until the funeral, and is greeted and brought coffee. In Madagascar the ancestors are taken out to dance. In the mountains of Luzon coffins hang on a cliff, nearer to the spirits and safe from floods. In New Orleans the band turns from a hymn to a dance on the way home. All of them cost money, and families argue about it, as they do about weddings; some borrow, some wait for years, some choose something smaller, and churches or governments have at times told them to stop. Visitors are often welcome. They are guests, though, and the people in the photographs are somebody's grandmother: ask first, dress as asked, and bring a gift.", "es": "Estas costumbres no son de museo: se viven este mismo año. Comparten la sensación de que una persona no se va de golpe. En Toraja, en Célebes, a quien ha muerto se le dice «enfermo» o «dormido» hasta el funeral, y se lo saluda y se le lleva café. En Madagascar sacan a los ancestros a bailar. En las montañas de Luzón los ataúdes cuelgan de un acantilado, más cerca de los espíritus y a salvo de las inundaciones. En Nueva Orleans la banda pasa de un himno a un baile en el camino de vuelta. Todas cuestan dinero, y las familias lo discuten, como discuten las bodas; algunas piden prestado, otras esperan años, otras eligen algo más pequeño, y a veces iglesias o gobiernos les han dicho que no lo hagan. Las visitas suelen ser bienvenidas. Pero son invitados, y quien aparece en la foto es la abuela de alguien: hay que preguntar primero, vestirse como pidan y llevar un regalo." },
+      "camera": { "lon": 60, "lat": 5, "zoom": 1.05 },
+      "places": [
+        {
+          "id": "ga-coffins",
+          "name": { "en": "Abebuu adekai, the proverb coffins", "es": "Abebuu adekai, los ataúdes proverbio" },
+          "icon": "🐟",
+          "date": "1951",
+          "at": [-0.1, 5.583],
+          "cat": "death",
+          "type": "work",
+          "place": { "en": "Teshie, Accra, Ghana", "es": "Teshie, Acra, Ghana" },
+          "country": "GHA",
+          "text": { "en": "A fish for a fisherman, a cocoa pod for a farmer, a Bible, a hen with chicks for a good mother. The Ga call them 'boxes of proverbs', and carry them through the streets with songs.", "es": "Un pez para un pescador, una mazorca de cacao para un campesino, una Biblia, una gallina con pollitos para una buena madre. Los ga los llaman «cajas de proverbios» y los llevan por las calles cantando." },
+          "details": { "en": "The carpenters Seth Kane Kwei and Ataa Oko are both named as pioneers, around 1950. It is told that a chief had ordered a chair shaped like a cocoa pod and died before he could use it, so that it became his coffin; and that Kane Kwei then made an aeroplane for his grandmother, who had loved to watch them. A coffin takes a few weeks, costs many months of ordinary wages and is seen for one day. Some churches allow only the Bible inside. Museums collect them, but the best ones are underground.", "es": "A los carpinteros Seth Kane Kwei y Ataa Oko se los nombra como pioneros, hacia 1950. Se cuenta que un jefe encargó una silla con forma de mazorca de cacao y murió antes de usarla, y que se volvió su ataúd; y que después Kane Kwei hizo un avión para su abuela, a quien le encantaba verlos pasar. Un ataúd lleva unas semanas, cuesta muchos meses de un sueldo común y se ve un solo día. Algunas iglesias solo dejan entrar el de la Biblia. Los museos los coleccionan, pero los mejores están bajo tierra." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "local softwood, sandpaper, enamel paint, cloth lining", "es": "madera blanda del lugar, lija, esmalte, forro de tela" }
+            },
+            {
+              "label": { "en": "Made by", "es": "Quién lo hace" },
+              "value": { "en": "family workshops with apprentices", "es": "talleres familiares con aprendices" }
+            }
+          ],
+          "wiki": { "en": "Fantasy coffin", "es": "" }
+        },
+        {
+          "id": "toraja-funerals",
+          "name": { "en": "Toraja: a long goodbye", "es": "Toraja: un largo adiós" },
+          "icon": "🐃",
+          "date": "2026",
+          "at": [119.91, -2.996],
+          "cat": "death",
+          "type": "culture",
+          "place": { "en": "Tana Toraja, Sulawesi, Indonesia", "es": "Tana Toraja, Célebes, Indonesia" },
+          "country": "IDN",
+          "text": { "en": "The person stays at home for months or years, cared for as if ill, until the whole family can gather for the funeral, Rambu Solo'. Only then does the journey to Puya, the land of souls, begin.", "es": "La persona se queda en casa meses o años, cuidada como si estuviera enferma, hasta que toda la familia puede reunirse para el funeral, el Rambu Solo'. Recién entonces empieza el viaje a Puya, la tierra de las almas." },
+          "details": { "en": "Guests arrive by the hundred to houses of bamboo built for the week. Water buffaloes are given and their meat is shared in an exact order, which pays old debts and makes new ones; the buffalo carries the soul. The dead rest in caves, in tombs cut into rock, or in small graves in a living tree for babies, and wooden figures, tau-tau, look out over the rice. Every few years, in some villages, comes ma'nene': families clean the ancestors, dress them in new clothes and take a photograph together. Most Toraja are Christians and see no quarrel in it.", "es": "Llegan cientos de invitados a casas de bambú levantadas para esa semana. Se ofrecen búfalos, y la carne se reparte en un orden exacto que paga viejas deudas y crea otras; el búfalo lleva el alma. Los muertos descansan en cuevas, en tumbas talladas en la roca o, los bebés, en pequeñas tumbas en un árbol vivo, y unas figuras de madera, los tau-tau, miran los arrozales. Cada tantos años, en algunas aldeas, llega el ma'nene': las familias limpian a los ancestros, les ponen ropa nueva y se sacan una foto juntos. La mayoría de los toraja son cristianos y no ven contradicción." },
+          "wiki": { "en": "Torajan people", "es": "Toraya" }
+        },
+        {
+          "id": "famadihana",
+          "name": { "en": "Famadihana, dancing with the ancestors", "es": "Famadihana, bailar con los ancestros" },
+          "icon": "💃",
+          "date": "2026",
+          "at": [47.03, -19.87],
+          "cat": "death",
+          "type": "culture",
+          "place": { "en": "Antsirabe, highlands of Madagascar", "es": "Antsirabe, tierras altas de Madagascar" },
+          "country": "MDG",
+          "text": { "en": "Every five to seven years many Merina and Betsileo families open the tomb, wrap their ancestors in new silk or cotton, tell them the news, and dance with them on their shoulders.", "es": "Cada cinco a siete años muchas familias merina y betsileo abren la tumba, envuelven a sus ancestros en seda o algodón nuevos, les cuentan las novedades y bailan con ellos sobre los hombros." },
+          "details": { "en": "The dead become ancestors only when nothing is left but dust, and until then they feel the cold, so new cloth is a kindness. A brass band plays, there is rice with pork, and children are introduced to great-grandparents they never met. It is held in the dry, cool months from June to September. An astrologer picks the day. Some Protestant churches are against it and the Catholic Church accepts it, and as cloth and feasts grow dearer some families wait longer between one and the next.", "es": "Los muertos se vuelven ancestros solo cuando queda nada más que polvo, y hasta entonces sienten frío, así que la tela nueva es un gesto de cariño. Toca una banda, hay arroz con cerdo, y a los niños les presentan a bisabuelos que nunca conocieron. Se hace en los meses secos y frescos, de junio a septiembre. Un astrólogo elige el día. Algunas iglesias protestantes se oponen y la católica lo acepta, y como la tela y la fiesta cuestan cada vez más, hay familias que esperan más tiempo entre una y otra." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "lambamena, a shroud traditionally of wild silk", "es": "lambamena, un sudario tradicionalmente de seda silvestre" }
+            }
+          ],
+          "wiki": { "en": "Famadihana", "es": "Famadihana" }
+        },
+        {
+          "id": "sagada-hanging-coffins",
+          "name": { "en": "The hanging coffins of Sagada", "es": "Los ataúdes colgantes de Sagada" },
+          "icon": "🧗",
+          "date": "1600",
+          "at": [120.9, 17.084],
+          "cat": "death",
+          "type": "place",
+          "place": { "en": "Sagada, Mountain Province, Philippines", "es": "Sagada, Provincia de la Montaña, Filipinas" },
+          "country": "PHL",
+          "text": { "en": "Kankanaey elders carved their own coffins and were tied high on a limestone cliff, in the pose of a child waiting to be born. The custom is old, was never for everyone, and is now rare.", "es": "Los mayores kankanaey tallaban su propio ataúd y los ataban en lo alto de un acantilado de piedra caliza, en la postura de un niño por nacer. La costumbre es antigua, nunca fue para todos y hoy es rara." },
+          "details": { "en": "Relatives passed the person from hand to hand up to the cliff, glad to touch them, since that brings luck. Up there it is dry, no animal can reach, and the spirits of the ancestors are close. The wooden chairs that hang beside some coffins are the ones used at the wake. Most people in Sagada are Anglicans today and choose the churchyard. Guides from the town take visitors to a point across the valley and ask them not to shout, touch or climb. In China, too, coffins of the Bo people hang on cliffs.", "es": "Los parientes pasaban a la persona de mano en mano hasta el acantilado, contentos de tocarla, porque trae suerte. Allá arriba está seco, no llega ningún animal y los espíritus de los ancestros están cerca. Las sillas de madera que cuelgan junto a algunos ataúdes son las del velorio. La mayoría de la gente de Sagada es hoy anglicana y elige el cementerio de la iglesia. Los guías del pueblo llevan a los visitantes a un punto al otro lado del valle y les piden no gritar, no tocar y no trepar. También en China hay ataúdes del pueblo bo en acantilados." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "hollowed pine logs, now also planks", "es": "troncos de pino ahuecados, hoy también tablas" }
+            }
+          ],
+          "wiki": { "en": "Hanging coffins", "es": "" }
+        },
+        {
+          "id": "jazz-funeral",
+          "name": { "en": "The jazz funeral", "es": "El funeral con jazz" },
+          "icon": "🎺",
+          "date": "1900",
+          "at": [-90.067, 29.961],
+          "cat": "death",
+          "type": "culture",
+          "place": { "en": "Tremé, New Orleans, USA", "es": "Tremé, Nueva Orleans, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Slow hymns on the way to the cemetery. Then the band 'cuts the body loose', the drummer takes the cloth off the snare, and everybody dances behind, with umbrellas and handkerchiefs.", "es": "Himnos lentos camino al cementerio. Después la banda «suelta el cuerpo», el tambor se destapa y todos bailan detrás, con paraguas y pañuelos." },
+          "details": { "en": "African ideas of a homecoming met European brass bands in the Black neighbourhoods of the city after the Civil War. Mutual aid clubs, to which people paid a little every week, made sure that nobody was buried without music; the same clubs still parade on Sundays. The second line is whoever joins in. For a child, or a death by violence, the music may stay slow. After Hurricane Katrina in 2005 a jazz funeral was held for the city itself.", "es": "Las ideas africanas de un regreso a casa se encontraron con las bandas de viento europeas en los barrios negros de la ciudad después de la guerra civil. Los clubes de ayuda mutua, donde se pagaba un poco cada semana, aseguraban que nadie se fuera sin música; esos clubes todavía desfilan los domingos. La «segunda línea» es quien quiera sumarse. Por un niño, o por una muerte violenta, la música puede quedarse lenta. Después del huracán Katrina, en 2005, se hizo un funeral con jazz para la propia ciudad." },
+          "wiki": { "en": "Jazz funeral", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "2020-04",
+      "title": { "en": "When no one could come", "es": "Cuando nadie pudo ir" },
+      "text": { "en": "In the first years of COVID-19 millions of people die, and in many countries families may not wash, hold or even see them. Goodbyes are said through glass, by phone, by video.", "es": "En los primeros años del COVID-19 mueren millones de personas, y en muchos países las familias no pueden lavarlas, abrazarlas ni verlas. Se despiden por un vidrio, por teléfono, por video." },
+      "details": { "en": "The WHO estimates that nearly 15 million more people died in 2020 and 2021 than would have been expected. Rules changed by the week: ten people at a funeral, or two, or none; no singing; a coffin sealed. In Bergamo army trucks carried the dead away at night, in Guayaquil families waited for days with nobody to come for them, in Manaus graves were dug by machine. Some rules saved lives. Some went further than the science asked, and hurt people for little gain. West Africa had already learned in the Ebola epidemic that a safe burial must also be a good one, or people will hide their dead. Many are still holding the ceremony that they missed, on an anniversary, in a garden. If the pandemic taught anything here, it is that all those small things, the washing, the song, the hand on the coffin, the soup afterwards, had been doing important work.", "es": "La OMS calcula que en 2020 y 2021 murieron casi 15 millones de personas más de las esperadas. Las reglas cambiaban cada semana: diez personas en un funeral, o dos, o ninguna; sin cantar; el ataúd sellado. En Bérgamo unos camiones del ejército se llevaron de noche a los muertos, en Guayaquil las familias esperaron días sin que nadie llegara por ellos, en Manaos se abrían tumbas con máquinas. Algunas reglas salvaron vidas. Otras fueron más allá de lo que pedía la ciencia e hicieron daño para ganar muy poco. África occidental ya había aprendido con el ébola que un entierro seguro también tiene que ser un buen entierro, o la gente esconderá a sus muertos. Muchos hacen todavía la ceremonia que les faltó, en un aniversario, en un jardín. Si algo enseñó la pandemia es que todas esas cosas pequeñas, el lavado, el canto, la mano sobre el ataúd, la sopa de después, hacían un trabajo importante." },
+      "camera": { "lon": 5, "lat": 28, "zoom": 1.1 },
+      "places": [
+        {
+          "id": "ebola-safe-burials",
+          "name": { "en": "Safe and dignified burials", "es": "Entierros seguros y dignos" },
+          "icon": "🤲",
+          "date": "2014-11",
+          "at": [-11.19, 7.8767],
+          "cat": "death",
+          "type": "event",
+          "place": { "en": "Kenema, Sierra Leone", "es": "Kenema, Sierra Leona" },
+          "country": "SLE",
+          "text": { "en": "Washing the dead is love, and Ebola passed that way. Teams in white suits at first took bodies away; then families, imams, pastors and scientists worked out a better rite.", "es": "Lavar a los muertos es amor, y por ahí pasaba el ébola. Al principio unos equipos de traje blanco se llevaban los cuerpos; después, familias, imanes, pastores y científicos acordaron un rito mejor." },
+          "details": { "en": "Under the rules that the WHO published in November 2014 the family could choose the shroud and the grave, watch from a few metres, pray, throw earth and write the name. Imams accepted a dry ablution in place of washing, and white bags took the place of black ones, since white is the colour of mourning. The burial teams were mostly local young people. They stopped the disease as much as any hospital, and afterwards many neighbours were afraid to shake their hands.", "es": "Con las reglas que la OMS publicó en noviembre de 2014, la familia podía elegir el sudario y la tumba, mirar a unos metros, rezar, echar tierra y escribir el nombre. Los imanes aceptaron una ablución seca en lugar del lavado, y las bolsas blancas reemplazaron a las negras, porque el blanco es el color del duelo. Los equipos eran sobre todo jóvenes del lugar. Frenaron la enfermedad tanto como cualquier hospital, y después muchos vecinos tenían miedo de darles la mano." },
+          "wiki": { "en": "Western African Ebola epidemic", "es": "Epidemia de ébola de 2014-2016" }
+        },
+        {
+          "id": "hart-island",
+          "name": { "en": "Hart Island", "es": "Hart Island" },
+          "icon": "🏝️",
+          "date": "1869",
+          "at": [-73.77, 40.852],
+          "cat": "death",
+          "type": "place",
+          "place": { "en": "The Bronx, New York, USA", "es": "El Bronx, Nueva York, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "New York has buried more than a million people here since 1869: the poor, the unclaimed, stillborn babies, victims of AIDS and, in 2020, of COVID-19. For most of that time prisoners dug the graves.", "es": "Nueva York ha enterrado aquí a más de un millón de personas desde 1869: pobres, gente sin reclamar, bebés nacidos muertos, víctimas del sida y, en 2020, del COVID-19. Casi siempre cavaron las tumbas presos." },
+          "details": { "en": "For decades it was closed, and a mother who wanted to know where her baby lay had to plead with the prison department. The artist Melinda Hunt and the families got the records opened and made a map with names and stories. In 2021 the island passed from the jails to the parks department. Relatives can now visit the grave twice a month, and there are free guided walks. To be buried here is no disgrace; to be forgotten here would be.", "es": "Durante décadas estuvo cerrada, y una madre que quería saber dónde estaba su bebé tenía que rogarle al departamento de cárceles. La artista Melinda Hunt y las familias lograron que se abrieran los registros e hicieron un mapa con nombres e historias. En 2021 la isla pasó de las cárceles al departamento de parques. Hoy los parientes pueden visitar la tumba dos veces por mes, y hay recorridos guiados gratuitos. Que te entierren aquí no es una vergüenza; lo sería que te olvidaran." },
+          "wiki": { "en": "Hart Island", "es": "" }
+        },
+        {
+          "id": "sri-lanka-forced-cremations",
+          "name": { "en": "White ribbons in Sri Lanka", "es": "Cintas blancas en Sri Lanka" },
+          "icon": "🤍",
+          "date": "2020-04",
+          "at": [79.8612, 6.9271],
+          "cat": "death",
+          "type": "event",
+          "place": { "en": "Colombo, Sri Lanka", "es": "Colombo, Sri Lanka" },
+          "country": "LKA",
+          "text": { "en": "For almost a year the government made everyone who died with COVID-19 be cremated, against the faith of Muslims, though the WHO said that burial was safe. In 2024 it apologised.", "es": "Durante casi un año el gobierno obligó a cremar a toda persona muerta con COVID-19, contra la fe de los musulmanes, aunque la OMS decía que enterrar era seguro. En 2024 pidió perdón." },
+          "details": { "en": "Among them was a baby twenty days old, cremated in December 2020 without his parents' consent. People of every religion then tied strips of white cloth to the gate of the crematorium in Colombo, and the authorities took them down, and others came. Christians and some Buddhists objected to the rule as well. It ended in February 2021 after protests abroad and at home; by the government's own count, 276 Muslims had been cremated.", "es": "Entre ellos hubo un bebé de veinte días, cremado en diciembre de 2020 sin el consentimiento de sus padres. Gente de todas las religiones ató entonces tiras de tela blanca en la reja del crematorio de Colombo; las autoridades las quitaron, y llegaron otras. También se opusieron cristianos y algunos budistas. La regla terminó en febrero de 2021 tras protestas dentro y fuera del país; según la cuenta del propio gobierno, 276 musulmanes habían sido cremados." },
+          "wiki": { "en": "COVID-19 pandemic in Sri Lanka", "es": "" }
+        },
+        {
+          "id": "covid-memorial-wall",
+          "name": { "en": "The wall of hearts", "es": "El muro de los corazones" },
+          "icon": "❤️",
+          "date": "2021-03-29",
+          "at": [-0.1195, 51.5015],
+          "cat": "death",
+          "type": "work",
+          "place": { "en": "Lambeth, London, United Kingdom", "es": "Lambeth, Londres, Reino Unido" },
+          "country": "GBR",
+          "text": { "en": "Without waiting for permission, bereaved families painted red hearts on a wall facing Parliament, one for each person lost. It runs for half a kilometre, and there are more than 200,000.", "es": "Sin pedir permiso, familias en duelo pintaron corazones rojos en un muro frente al Parlamento, uno por cada persona perdida. Ocupa medio kilómetro, y hay más de 200 000." },
+          "details": { "en": "The first paint faded to pink, so every Friday a small group of volunteers comes with tins and brushes to go over the hearts and the names. Passers-by stop, ask for a pen and add a father, a nurse, a friend. Peru, South Africa, Spain, the United States and many other places have made memorials too, some of flags, some of trees, most of them begun not by a government but by people who needed somewhere to stand.", "es": "La primera pintura se fue poniendo rosada, así que cada viernes un grupo de voluntarios llega con latas y pinceles a repasar los corazones y los nombres. La gente que pasa se detiene, pide un marcador y agrega a un padre, una enfermera, un amigo. También Perú, Sudáfrica, España, Estados Unidos y muchos otros lugares hicieron memoriales, algunos de banderas, otros de árboles, casi todos empezados no por un gobierno sino por gente que necesitaba un lugar donde estar." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "masonry paint, first pens, and one brush at a time", "es": "pintura para muros, al principio marcadores, y un pincel a la vez" }
+            }
+          ],
+          "wiki": { "en": "National Covid Memorial Wall", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "2026",
+      "title": { "en": "New ways, the same wish", "es": "Maneras nuevas, el mismo deseo" },
+      "text": { "en": "Big cities are running out of room, and people look for a gentler way for the earth: under a tree, by water, turned into soil. What we want has hardly changed: to be remembered.", "es": "A las grandes ciudades se les acaba el lugar, y la gente busca maneras más suaves para la tierra: bajo un árbol, con agua, convertida en suelo. Lo que queremos casi no cambió: que nos recuerden." },
+      "details": { "en": "In Hong Kong a private niche for an urn can cost more, for its size, than a flat. In Athens and Singapore a grave is lent, not owned. So new customs grow, and some are old ones coming back. In woodland burial grounds, which began in Carlisle, England, in 1993, a tree takes the place of the stone. South Koreans and Swedes gather ashes under a shared pine, Tibetans and Parsis would say that they never needed a tombstone. Phones hold voices, and a profile goes on receiving birthday wishes; there are programs that imitate the way a dead person wrote, and families do not agree on whether that is a comfort. Yet watch what people do on an ordinary day. They cook the dish as she made it. They wear his coat. They tell a child, you laugh just like your grandfather. The oldest graves we know held antlers and beads, and we still bring flowers. Say the name of someone you miss, if your people do that, and you have joined a very long line.", "es": "En Hong Kong un nicho privado para una urna puede costar más, por su tamaño, que un departamento. En Atenas y Singapur la tumba se presta, no se posee. Entonces nacen costumbres nuevas, y algunas son viejas que vuelven. En los bosques cementerio, que empezaron en Carlisle, Inglaterra, en 1993, un árbol ocupa el lugar de la lápida. Surcoreanos y suecos reúnen cenizas bajo un pino compartido; tibetanos y parsis dirían que nunca necesitaron lápida. Los teléfonos guardan voces, y un perfil sigue recibiendo saludos de cumpleaños; hay programas que imitan la manera de escribir de alguien que murió, y las familias no se ponen de acuerdo en si eso consuela. Pero basta mirar lo que hace la gente un día cualquiera. Cocina el plato como lo hacía ella. Usa el abrigo de él. Le dice a un niño: te ríes igual que tu abuelo. Las tumbas más antiguas tenían astas y cuentas, y nosotros seguimos llevando flores. Di el nombre de alguien a quien extrañas, si en tu pueblo se hace, y ya eres parte de una fila muy larga." },
+      "camera": { "lon": 40, "lat": 60, "zoom": 1 },
+      "control": {
+        "composting": {
+          "a1": "USA",
+          "names": ["Washington", "Oregon", "California", "Colorado", "Arizona", "Maryland", "Nevada", "New Jersey", "Vermont", "Maine", "Delaware", "New York", "Georgia", "Minnesota"]
+        }
+      },
+      "places": [
+        {
+          "id": "hong-kong-niches",
+          "name": { "en": "A wall of names in Hong Kong", "es": "Un muro de nombres en Hong Kong" },
+          "icon": "🏢",
+          "date": "2026",
+          "at": [114.151, 22.479],
+          "cat": "death",
+          "type": "place",
+          "place": { "en": "Wo Hop Shek, Hong Kong", "es": "Wo Hop Shek, Hong Kong" },
+          "country": "HKG",
+          "text": { "en": "More than nine in ten people here are cremated, and families long had to wait years for a public niche the size of a shoebox. The government now offers gardens and the sea instead.", "es": "Más de nueve de cada diez personas se creman aquí, y las familias llegaron a esperar años por un nicho público del tamaño de una caja de zapatos. Hoy el gobierno ofrece en cambio jardines y el mar." },
+          "details": { "en": "A traditional grave needs a hillside, good feng shui and sons to sweep it, all scarce in a city of over seven million. While they waited, families kept the urn in a temple, a funeral shop or a cupboard. New public buildings with tens of thousands of niches have eased the queue. A free ferry takes relatives out to scatter ashes, and there is a website where you can offer incense, fruit or roast pork with a click. Many older people still hope for a place where the family can come.", "es": "Una tumba tradicional necesita una ladera, buen feng shui e hijos que la barran, todo escaso en una ciudad de más de siete millones. Mientras esperaban, las familias guardaban la urna en un templo, una funeraria o un armario. Nuevos edificios públicos con decenas de miles de nichos aliviaron la fila. Un ferry gratuito lleva a los parientes a esparcir las cenizas, y hay un sitio web donde se ofrece incienso, fruta o cerdo asado con un clic. Muchos mayores siguen deseando un lugar adonde pueda ir la familia." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "concrete, with a stone plate, a photograph and a vase", "es": "concreto, con una placa de piedra, una foto y un florero" }
+            }
+          ],
+          "wiki": { "en": "Columbarium", "es": "Columbario" }
+        },
+        {
+          "id": "bukit-brown",
+          "name": { "en": "Bukit Brown", "es": "Bukit Brown" },
+          "icon": "🐯",
+          "date": "1922",
+          "at": [103.823, 1.336],
+          "cat": "death",
+          "type": "place",
+          "place": { "en": "Singapore", "es": "Singapur" },
+          "country": "SGP",
+          "text": { "en": "Some 100,000 Chinese graves in a green valley, guarded by stone lions and tiled phoenixes. A road was cut through in the 2010s, after volunteers had recorded thousands of tombs.", "es": "Unas 100 000 tumbas chinas en un valle verde, cuidadas por leones de piedra y fénix de azulejos. En la década de 2010 una carretera lo cortó, después de que unos voluntarios registraran miles de tumbas." },
+          "details": { "en": "Singapore has cleared most of its old cemeteries for housing. It is a hard choice in a small country, and for Bukit Brown citizens made their case with free tours, photographs and patience. Nearly 4,000 graves were opened, with a ceremony, and families claimed about a third of them. The rest of the valley may be built on one day. In the island's one cemetery still open for burial, a grave is kept for 15 years; then the remains are cremated or, if the faith forbids that, buried again in a smaller plot.", "es": "Singapur despejó casi todos sus cementerios viejos para construir viviendas. Es una decisión difícil en un país chico, y por Bukit Brown los ciudadanos dieron la pelea con visitas gratuitas, fotos y paciencia. Se abrieron casi 4000 tumbas, con una ceremonia, y las familias reclamaron cerca de un tercio. Algún día se podría construir en el resto del valle. En el único cementerio de la isla que sigue abierto a entierros, una tumba se mantiene 15 años; después los restos se creman o, si la fe lo prohíbe, se entierran de nuevo en un lugar más pequeño." },
+          "wiki": { "en": "Bukit Brown Cemetery", "es": "" }
+        },
+        {
+          "id": "athens-three-years",
+          "name": { "en": "Three years in Athens", "es": "Tres años en Atenas" },
+          "icon": "🍷",
+          "date": "2019",
+          "at": [23.738, 37.963],
+          "cat": "death",
+          "type": "institution",
+          "place": { "en": "Athens, Greece", "es": "Atenas, Grecia" },
+          "country": "GRC",
+          "text": { "en": "Most graves in the city are rented for three years. Then the family is there when the bones are lifted, washes them, by custom with wine, and takes them to an ossuary.", "es": "En la ciudad casi todas las tumbas se alquilan por tres años. Después la familia está presente cuando se levantan los huesos, los lava, por costumbre con vino, y los lleva a un osario." },
+          "details": { "en": "In villages the exhumation is an old and tender rite: women used to sing laments and welcome the person back into the light for a moment. In a crowded city, with a date on a form and more rent to pay for each extra year, it can feel cruel. The Orthodox Church does not accept cremation, because it holds that the body will rise, and people who wanted it had to travel to Bulgaria. Greece's first crematorium opened in 2019 at Ritsona, about an hour from Athens.", "es": "En los pueblos la exhumación es un rito antiguo y tierno: las mujeres cantaban lamentos y recibían a la persona por un momento en la luz. En una ciudad repleta, con una fecha en un formulario y más alquiler por cada año extra, puede sentirse cruel. La Iglesia ortodoxa no acepta la cremación, porque sostiene que el cuerpo resucitará, y quien la quería tenía que viajar a Bulgaria. El primer crematorio de Grecia abrió en 2019 en Ritsona, a cerca de una hora de Atenas." },
+          "facts": [
+            {
+              "label": { "en": "Lasts", "es": "Cuánto dura" },
+              "value": { "en": "three years; each extra year costs more", "es": "tres años; cada año más cuesta más" }
+            }
+          ],
+          "wiki": { "en": "First Cemetery of Athens", "es": "" }
+        },
+        {
+          "id": "human-composting",
+          "name": { "en": "Becoming soil", "es": "Convertirse en tierra" },
+          "icon": "🌱",
+          "date": "2019-05-21",
+          "at": [-122.325, 47.55],
+          "cat": "death",
+          "type": "invention",
+          "place": { "en": "Seattle, Washington, USA", "es": "Seattle, Washington, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "In 2019 Washington was the first US state to allow it. The body rests in wood chips, straw and alfalfa, and in a month or two becomes about a cubic metre of earth for a garden or a wood.", "es": "En 2019 el estado de Washington fue el primero de EE. UU. en permitirlo. El cuerpo descansa entre astillas, paja y alfalfa, y en un mes o dos se vuelve cerca de un metro cúbico de tierra para un jardín o un bosque." },
+          "details": { "en": "Katrina Spade, a student of architecture, had asked why a city should offer only the furnace or the lawn, and farmers already knew how to do it with animals. Her company opened in Seattle at the end of 2020, with a hall where families can place flowers and leaves themselves. By September 2026 fourteen states had made it legal, by the count of one of the companies. Catholic bishops in several states object that it does not show enough respect for the body; many families say that it feels like going home.", "es": "Katrina Spade, estudiante de arquitectura, se preguntó por qué una ciudad solo podía ofrecer el horno o el césped, y los granjeros ya sabían hacerlo con animales. Su empresa abrió en Seattle a fines de 2020, con una sala donde la familia misma pone flores y hojas. En septiembre de 2026 era legal en catorce estados, según la cuenta de una de las empresas. Obispos católicos de varios estados objetan que no muestra bastante respeto por el cuerpo; muchas familias dicen que se siente como volver a casa." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "wood chips, straw, alfalfa, air and warmth", "es": "astillas, paja, alfalfa, aire y calor" }
+            },
+            {
+              "label": { "en": "Lasts", "es": "Cuánto dura" },
+              "value": { "en": "about 4 to 8 weeks, then some weeks of rest", "es": "unas 4 a 8 semanas, y luego unas semanas de reposo" }
+            }
+          ],
+          "wiki": { "en": "Human composting", "es": "" }
+        },
+        {
+          "id": "tutu-water-cremation",
+          "name": { "en": "Desmond Tutu's plain coffin", "es": "El ataúd sencillo de Desmond Tutu" },
+          "icon": "💧",
+          "date": "2022-01-01",
+          "at": [18.421, -33.925],
+          "cat": "death",
+          "type": "event",
+          "place": { "en": "St George's Cathedral, Cape Town, South Africa", "es": "Catedral de San Jorge, Ciudad del Cabo, Sudáfrica" },
+          "country": "ZAF",
+          "text": { "en": "The archbishop who helped to end apartheid asked for the cheapest coffin, no show, and cremation by water instead of flame. His ashes lie beneath the floor of his cathedral.", "es": "El arzobispo que ayudó a terminar con el apartheid pidió el ataúd más barato, nada de lujo y una cremación con agua en vez de llamas. Sus cenizas están bajo el piso de su catedral." },
+          "details": { "en": "In water cremation, or aquamation, warm water with an alkali does in some hours what the soil does in years, and only the bones are left, to be dried and given to the family. It uses much less energy than fire. The plain pine box had rope handles, and the only flowers were a bunch of carnations from his family. Tutu had often said in sermons that funerals should not leave the living in debt. He was borne out with singing, as he would have wished.", "es": "En la cremación con agua, o acuamación, agua tibia con un álcali hace en unas horas lo que la tierra hace en años, y solo quedan los huesos, que se secan y se entregan a la familia. Gasta mucha menos energía que el fuego. El cajón de pino tenía manijas de soga, y las únicas flores eran un ramo de claveles de la familia. Tutu había dicho muchas veces que un funeral no debería dejar a los vivos con deudas. Lo sacaron cantando, como habría querido." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "water, potassium hydroxide, heat; a pine box with rope handles", "es": "agua, hidróxido de potasio, calor; un cajón de pino con manijas de soga" }
+            }
+          ],
+          "wiki": { "en": "Alkaline hydrolysis (body disposal)", "es": "" }
+        }
+      ]
+    }
+  ],
+  "outcome": { "en": "Nearly everywhere, people take time over their dead. The ways differ so much that one family's duty can shock another, yet the same things come back again and again: washing, a cloth, music or silence, food shared afterwards, a name said aloud. Cities are now short of room and new ways are being tried, but the wish is as old as the first graves: that somebody should remember.", "es": "En casi todas partes la gente dedica tiempo a sus muertos. Las maneras son tan distintas que lo que para una familia es un deber a otra puede asombrarla, pero una y otra vez vuelven las mismas cosas: lavar, envolver en una tela, la música o el silencio, la comida compartida después, un nombre dicho en voz alta. A las ciudades les falta lugar y se prueban maneras nuevas, pero el deseo es tan antiguo como las primeras tumbas: que alguien recuerde." },
+  "sources": [
+    { "title": "University of Cambridge: Shanidar Z", "url": "https://www.cam.ac.uk/stories/shanidarz" },
+    { "title": "Nature: Earliest known human burial in Africa (Panga ya Saidi, 2021)", "url": "https://www.nature.com/articles/s41586-021-03457-8" },
+    { "title": "National Museum of Australia: Mungo Lady", "url": "https://www.nma.gov.au/defining-moments/resources/mungo-lady" },
+    {
+      "title": "UNESCO World Heritage Centre: Settlement and Artificial Mummification of the Chinchorro Culture",
+      "url": "https://whc.unesco.org/en/list/1634"
+    },
+    {
+      "title": "Nature: Biomolecular analyses enable new insights into ancient Egyptian embalming (2023)",
+      "url": "https://www.nature.com/articles/s41586-022-05663-4"
+    },
+    {
+      "title": "UNESCO: Indigenous festivity dedicated to the dead (Mexico)",
+      "url": "https://ich.unesco.org/en/RL/indigenous-festivity-dedicated-to-the-dead-00054"
+    },
+    { "title": "UNESCO World Heritage Centre: Valongo Wharf Archaeological Site", "url": "https://whc.unesco.org/en/list/1548" },
+    { "title": "Instituto Pretos Novos, Rio de Janeiro", "url": "https://pretosnovos.com.br/" },
+    { "title": "US National Park Service: African Burial Ground National Monument", "url": "https://www.nps.gov/afbg/learn/historyculture/index.htm" },
+    {
+      "title": "Nature: A draft genome of Yersinia pestis from victims of the Black Death (East Smithfield, 2011)",
+      "url": "https://www.nature.com/articles/nature10549"
+    },
+    { "title": "Les Catacombes de Paris: history", "url": "https://www.catacombes.paris.fr/en/history" },
+    { "title": "Mount Auburn Cemetery: history", "url": "https://www.mountauburn.org/about/history/" },
+    {
+      "title": "Commonwealth War Graves Commission: report on historical inequalities in commemoration (2021)",
+      "url": "https://www.cwgc.org/non-commemoration-report/"
+    },
+    { "title": "Equipo Argentino de Antropología Forense", "url": "https://eaaf.org/" },
+    {
+      "title": "World Health Organization: 14.9 million excess deaths associated with the COVID-19 pandemic in 2020 and 2021",
+      "url": "https://www.who.int/news/item/05-05-2022-14.9-million-excess-deaths-were-associated-with-the-covid-19-pandemic-in-2020-and-2021"
+    },
+    {
+      "title": "World Health Organization: New WHO safe and dignified burial protocol (2014)",
+      "url": "https://www.who.int/news/item/07-11-2014-new-who-safe-and-dignified-burial-protocol---key-to-reducing-ebola-transmission"
+    },
+    { "title": "City of New York: Hart Island", "url": "https://www.nyc.gov/site/hartisland/index.page" },
+    { "title": "National Funeral Directors Association: statistics (2026 Cremation & Burial Report)", "url": "https://www.nfda.org/news/statistics" },
+    {
+      "title": "Earth Funeral: where is human composting legal? (tracker, September 2026)",
+      "url": "https://earthfuneral.com/resources/tracker-where-human-composting-legal"
+    },
+    { "title": "National Covid Memorial Wall", "url": "https://nationalcovidmemorialwall.org/" }
+  ]
+}

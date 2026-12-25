@@ -682,7 +682,9 @@ const colour20 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 	// Columns: in AD 79 stuccoed, red below and fluted white above; today the bare stone.
 
 	const fl = add( .88, mul( .12, cos( uv.x.mul( 6.2832 ).mul( 18. ) ) ) );
-	c.assign( select( y.lessThan( 1.6 ), vec3( .64, .16, .11 ), vec3( .93, .91, .86 ).mul( mix( 1., fl, sub( 1., far ) ) ) ) );
+	// (Ostia's, by the number in w: 200 white marble, 201 grey granite, 202 travertine, all without the red foot.)
+	const stone = select( vExt.w.greaterThan( 201.5 ), vec3( .76, .7, .6 ), select( vExt.w.greaterThan( 200.5 ), vec3( .62, .61, .6 ), vec3( .93, .91, .86 ) ) );
+	c.assign( select( y.lessThan( 1.6 ).and( vExt.w.lessThan( 199.5 ) ), vec3( .64, .16, .11 ), stone.mul( mix( 1., fl, sub( 1., far ) ) ) ) );
 
 	return srgb( clamp( c, 0., 1. ) );
 
@@ -1168,6 +1170,9 @@ const colour34 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 }, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
+/** The dark of a room seen through its door from the street. */
+const colour36 = /*@__PURE__*/ Fn( () => vec3( .028, .022, .017 ), { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
+
 const colour35 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const uv = vTuv;
@@ -1183,6 +1188,10 @@ const colour35 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 	const one = mix( vec3( .58, .37, .27 ), vec3( .67, .49, .35 ), h12( id ) ).mul( add( .9, mul( .16, h12( id.add( 7. ) ) ) ) );
 	c.assign( mix( vec3( .61, .45, .34 ), mix( one, vec3( .62, .56, .47 ), joint ), near ) );
 	c.mulAssign( add( .88, mul( .2, fbm( uv.mul( .9 ) ) ) ) );
+	// Ostia's houses, each its own brick, by the number in w: 1 red to 254 yellowish; 255 a dark room behind an opening.
+	const w = vExt.w.div( 254. );
+	c.mulAssign( select( vExt.w.lessThan( .5 ), vec3( 1. ), mix( vec3( 1.08, .94, .88 ), vec3( 1.2, 1.22, 1.16 ), w ) ) );
+	c.assign( select( vExt.w.greaterThan( 254.5 ), vec3( .13, .1, .08 ), c ) );
 
 	return srgb( clamp( c, 0., 1. ) );
 
@@ -1226,4 +1235,5 @@ export const COLOURS: Record<number, { then: any; now: any }> = {
   33: { then: colour33, now: colour33 },
   34: { then: colour34, now: colour34 },
   35: { then: colour35, now: colour35 },
+  36: { then: colour36, now: colour36 },
 };

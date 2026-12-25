@@ -115,7 +115,7 @@ const schema = {
     Tour: obj({ id: ref('Id'), name: ref('Text'), desc: ref('Text'), icon: str(), group: d('A heading it is listed under (v0.59.0).', ref('Text')), music: { oneOf: [ref('Media'), arr(ref('Media'))] }, volume: num({ minimum: 0, maximum: 1 }), quiz: d('A quiz of this pack offered at the last stop (v0.59.0).', ref('Id')), stops: arr(ref('Stop'), { minItems: 1, maxItems: 200 }) }, ['id', 'name', 'stops']),
     AreaShape: obj({ countries: arr(ref('Country')), geojson: { oneOf: [str(), { type: 'object' }] }, circle: obj({ at: ref('LonLat'), km: num({ minimum: 1 }) }, ['at', 'km']), poly: arr(ref('LonLat'), { minItems: 3 }) }),
     Area: area,
-    Story: obj({ id: ref('Id'), name: ref('Text'), summary: ref('Text'), icon: str(), group: d('A heading it is listed under (v0.59.0).', ref('Text')), trail: d('Keep the moves of earlier steps on the map, a journey’s route so far (v0.92.0).', { type: 'boolean' }), start: ref('Date'), end: ref('Date'),
+    Story: obj({ id: ref('Id'), name: ref('Text'), summary: ref('Text'), icon: str(), group: d('A heading it is listed under (v0.59.0).', ref('Text')), trail: d('Keep the moves of earlier steps on the map, a journey’s route so far (v0.100.0).', { type: 'boolean' }), start: ref('Date'), end: ref('Date'),
       sides: arr(obj({ id: ref('Id'), name: ref('Text'), color: ref('Color') }, ['id', 'name', 'color'])), at: ref('LonLat'), zoom: num(), world: ref('World'),
       steps: arr(obj({
         date: ref('Date'), title: ref('Text'), text: ref('Text'), details: ref('Text'), at: ref('LonLat'), zoom: num(), place: ref('Id'), world: ref('World'),

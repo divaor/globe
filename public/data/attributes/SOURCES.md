@@ -68,6 +68,12 @@ SOL Somaliland, CYN Northern Cyprus; Taiwan TWN, Western Sahara ESH and Palestin
 | `tobacco_pct` | people | number | 168 | CIA World Factbook, final edition (2025/26), via github.com/factbook/factbook.json | Public domain (U.S. Government work); repository CC0-1.0 |
 | `internet_users_pct` | people | number | 233 | CIA World Factbook, final edition (2025/26), via github.com/factbook/factbook.json | Public domain (U.S. Government work); repository CC0-1.0 |
 | `mobile_per_100` | people | number | 222 | CIA World Factbook, final edition (2025/26), via github.com/factbook/factbook.json | Public domain (U.S. Government work); repository CC0-1.0 |
+| `water_safe_pct` | people | number | 150 | WHO/UNICEF Joint Monitoring Programme, via World Bank Open Data (SH.H2O.SMDW.ZS); `scripts/data/attributes/services.py` | CC BY 4.0 |
+| `water_basic_pct` | people | number | 206 | WHO/UNICEF Joint Monitoring Programme, via World Bank Open Data (SH.H2O.BASW.ZS); `scripts/data/attributes/services.py` | CC BY 4.0 |
+| `toilet_safe_pct` | people | number | 144 | WHO/UNICEF Joint Monitoring Programme, via World Bank Open Data (SH.STA.SMSS.ZS); `scripts/data/attributes/services.py` | CC BY 4.0 |
+| `toilet_basic_pct` | people | number | 203 | WHO/UNICEF Joint Monitoring Programme, via World Bank Open Data (SH.STA.BASS.ZS); `scripts/data/attributes/services.py` | CC BY 4.0 |
+| `no_toilet_pct` | people | number | 196 | WHO/UNICEF Joint Monitoring Programme, via World Bank Open Data (SH.STA.ODFC.ZS); `scripts/data/attributes/services.py` | CC BY 4.0 |
+| `clean_cooking_pct` | people | number | 192 | World Health Organization, via World Bank Open Data (EG.CFT.ACCS.ZS); `scripts/data/attributes/services.py` | CC BY 4.0 |
 | `population` | people | number | 243 | World Bank WDI – SP.POP.TOTL via DataHub (github.com/datasets/population) | CC BY 4.0 |
 | `pop_density` | people | number | 241 | computed: population / area_km2 | see population and area_km2 |
 | `hdi` | people | number | 193 | UNDP Human Development Report 2025 via Our World in Data (ourworldindata.org/grapher/human-development-index) | CC BY 4.0 (OWID); UNDP data CC BY 3.0 IGO |

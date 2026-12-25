@@ -13,10 +13,10 @@ export interface City3DDef {
   name: () => string;
   /** The part of the city that is modelled. */
   area: () => string;
-  /** The model: data/<file>.json (the plan) and data/<file>.bin (the meshes); of a city with a ground plan only (`bare`), none. */
+  /** The model: data/<file>.json (the plan) and data/<file>.bin (the meshes); of a `bare` city, the town's own. */
   file: string;
-  /** Only its ground plan so far (Phase 6): the walls cut off low, seen from the air; no light of its own, nobody in its streets,
-   * no walking about. */
+  /** Made in the shorter way of Phase 6: one file with the town, one with its rooms and one map for walkers, their light in their
+   * meshes; one day of the year. */
   bare?: boolean;
   /** Where the camera starts: the point looked at (x east, y north) and how far from it, east, up and south; how far that point may
    * go (west, south, east, north), and how far off the camera. Left out: as for Pompeii. */
@@ -39,7 +39,9 @@ export interface City3DDef {
   /** The roads (Phase 3, step 3): streets no wheels went into, by name; streets open to them on one side of a point only
    * (x, y, and the way that stays open); streets kept clear of beasts too; the gates carts came in by from the country,
    * and the one on the harbour side. */
-  roads?: { closed: string[]; ends: Record<string, [number, number, number, number]>; quiet: string[]; country: [number, number][]; harbour: [number, number] };
+  roads?: { closed: string[]; ends: Record<string, [number, number, number, number]>; quiet: string[]; country: [number, number][]; harbour: [number, number] | [number, number][]; /** a square no wheels cross, nor beasts: its middle and how far round it */ apart?: [number, number, number] };
+  /** How full its streets are against Pompeii's (day.ts); left out: as its doors are to Pompeii's. */
+  full?: number;
   /** A cart standing unyoked before a tavern, its mules beside it: where its axle is, and which way it points. */
   tavern?: { at: [number, number]; to: [number, number] };
   /** People whose day can be followed (lives.ts). */
@@ -104,14 +106,45 @@ export const CITIES_3D: City3DDef[] = [{
 }, {
   id: 'ostia',
   name: () => L('Ostia', 'Ostia'),
-  area: () => L('Its ground plan, with the river, the coast and the harbours. The buildings come next.', 'Su planta, con el río, la costa y los puertos. Los edificios llegarán después.'),
+  area: () => L('Rome’s port, with its blocks of flats, warehouses, temples and theatre, with people in its streets and ships at the quay', 'El puerto de Roma, con sus bloques de viviendas, almacenes, templos y teatro, con gente en las calles y barcos en el muelle'),
   file: 'city3d/ostia/city', town: 'city3d/ostia/city', bare: true,
   lat: 41.754074, lon: 12.288301,
   // Our choice of a time, for no one day is known: the theatre had just been enlarged, and most of the famous blocks stood.
   day: [200, 7, 5],
   then: () => L('about AD 200', 'hacia el 200 d. C.'),
+  // The forum, from the Capitolium's steps to the Temple of Roma and Augustus; round both temples to the streets behind. The last
+  // three are back lanes the map has loose from the rest.
+  squares: [{
+    from: [-7.8, 18.8], to: [23.5, -33], half: 13, school: [29.5, -14],
+    ways: [[[-41.1, 51.1], [-25.9, 25.9], [-18.5, 15.7], [-4, 12.6]], [[-24.4, 61.3], [-20.1, 62.4], [-18.1, 47.4], [-8.1, 29.9], [-4.9, 23.6], [1, 4.1]], [[27.7, -72], [31, -70], [14.6, -43], [21, -29]], [[52.6, -58.3], [48.9, -60.4], [35.5, -37], [21, -29]], [[37.5, -33.6], [31, -31], [21, -29]],
+      [[-140, 192], [-133.9, 197.9], [-120, 203]], [[181.5, 160], [193.6, 163.6], [217.1, 129.3]], [[213.3, 231.6], [242.9, 232.4], [259.6, 247.1]]],
+  }],
+  baths: [{ at: [83.9, -12.2], share: 4 }, { at: [355, 240], share: 4 }, { at: [183, -131.8], share: 1 }, { at: [-331.9, -45.7], share: 1 }],
+  // In by the Roman and the Laurentine Gate and down to the quay by the Via dei Molini; by the Marine Gate and along the Via della
+  // Foce to the river below the town. That no cart crossed the forum is our choice.
+  roads: { closed: [], quiet: [], ends: {}, country: [[753.3, 443], [284.2, -158.3], [-269.6, -424.2]], harbour: [[3, 227.8], [-386.3, -39.8]], apart: [3, 2, 40] },
+  full: 1,
   // From the south, over the sea: the town, the river's bend behind it.
   start: { at: [20, 0], off: [-420, 620, 820] }, reach: [-4600, -1300, 1600, 4200], farthest: 5200,
+  stands: {
+    forum: { at: [12, -14], look: [-25, 43], up: 0.08 }, // the square, the Capitolium at its end
+    capitolium: { at: [-17.9, 33.8], look: [3, 8] }, // its porch: the forum below
+    theatre: { at: [246.4, 179.3], look: [254.7, 214.4], up: -0.18 }, // among the seats: the stage
+    corporations: { at: [267.7, 247.6], look: [237.2, 299.3], up: -0.1 }, // the double walk with its mosaics
+    neptune: { at: [322, 290], look: [345, 262] }, // the yard for exercise
+    horrea: { at: [85.1, 128.6], look: [95, 165] }, hortensius: { at: [352, 150], look: [368, 120] }, // their yards
+    diana: { at: [38.4, 92], look: [40.1, 99], up: 0.02 }, // the yard: the three arches
+    bar: { at: [20, 59.4], look: [15.6, 61.3], up: -0.1 }, // before the counter
+    epagathiana: { at: [-104.3, 29.7], look: [-115.7, 33.5] }, // its yard
+    mithras: { at: [184.5, 184.3], look: [180.6, 191], up: -0.12 }, // between the benches: the seven arches
+    forumbaths: { at: [90.6, -30.4], look: [105.8, -11], up: 0.1 }, // the cold room
+    gardens: { at: [-299.6, -249], look: [-280, -230] },
+    palace: { at: [-508, -9], look: [-522, -14] }, // the end of the street that leads to it
+    mill: { at: [70.7, 106.4], look: [69, 104], up: -0.1 }, // one of its mills, from inside the door
+    hercules: { at: [-151.5, -36], look: [-166, -29.5], up: 0.06 }, // the ground before it
+    romana: { at: [645, 380], look: [617, 367], up: 0.05 }, // outside the gate
+    marina: { at: [-229, -318], look: [-245, -360] }, tiber: { at: [470, 482], look: [463, 496], up: -0.1 }, // the quay: ships, a crane
+  },
 }];
 
 /** The tours' names (their stories are in tour-texts.ts, which comes with the 3D view). */
@@ -128,7 +161,7 @@ export class Cities3D {
     shell.onBack(() => { if (!this.view) return false; this.close(); return true; }, () => !!this.view);
     // The search: "Pompeii 3D", "walk through Pompeii", "Roman town in 3D".
     shell.search.extra.push((_q, score) => CITIES_3D.flatMap((c) => {
-      const words = [L('{0} in 3D', '{0} en 3D', c.name()), ...(c.bare ? [] : [L('Walk through {0}', 'Recorrer {0}', c.name())]), L('A Roman town in 3D', 'Una ciudad romana en 3D')];
+      const words = [L('{0} in 3D', '{0} en 3D', c.name()), L('Walk through {0}', 'Recorrer {0}', c.name()), L('A Roman town in 3D', 'Una ciudad romana en 3D')];
       const s = Math.max(...words.map(score));
       if (s <= 0) return [];
       return [{ kind: 'place' as const, lon: c.lon, lat: c.lat, label: L('{0} in 3D', '{0} en 3D', c.name()), sub: c.area(), icon: '🏛️', score: s + 8, tag: `🏛️ ${L('3D (preview)', '3D (avance)')}`, pick: () => void this.open(c.id) }];

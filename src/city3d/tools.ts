@@ -11,7 +11,7 @@ import type { Boat, Burden, Hand, Prop, Tool } from './work';
 
 type Thing = Tool | Burden | 'basket' | 'stool' | 'plank' | 'vat' | 'boat' | 'oar' | 'ard';
 /** How many of each there is room for. */
-const ROOM: Record<Thing, number> = { hoe: 24, sickle: 10, knife: 14, staff: 8, rod: 5, tablet: 8, amphora: 14, sack: 18, grapes: 12, sheaf: 3, basket: 26, stool: 14, plank: 8, vat: 1, boat: 4, oar: 8, ard: 5 };
+const ROOM: Record<Thing, number> = { hoe: 24, sickle: 10, knife: 14, staff: 8, rod: 5, tablet: 8, amphora: 14, sack: 18, grapes: 12, sheaf: 3, basket: 26, stool: 14, plank: 40, vat: 1, boat: 5, oar: 10, ard: 5 };
 /** How high the yoke lies on the oxen's necks, and how far each is from the pole (m). */
 const YOKE = 1.23, APART = 0.47;
 const UP = new THREE.Vector3(0, 1, 0), DOWN = new THREE.Vector3(0, -1, 0);
@@ -173,7 +173,7 @@ export class Tools {
     let s = (((t * o.speed + o.phase) % whole) + whole) % whole, i = 0;
     while (i < n - 1 && s > len(i)) { s -= len(i); i++; }
     const f = Math.min(1, s / len(i)), at = (j: number) => { const a = o.round[j % n], b = o.round[(j + 1) % n]; return [a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f]; }, [x, z] = at(i), [x1, z1] = at(i + 1);
-    return { x, z, y: SEA.then + 0.03 * Math.sin(t * 1.1 + o.id), yaw: Math.atan2(x1 - x, z1 - z), stroke: (((t / 2.7 + o.id * 0.37) % 1) + 1) % 1 };
+    return { x, z, y: (o.y ?? SEA.then) + 0.03 * Math.sin(t * 1.1 + o.id), yaw: Math.atan2(x1 - x, z1 - z), stroke: (((t / 2.7 + o.id * 0.37) % 1) + 1) % 1 };
   }
   launch(o: Boat, t: number) {
     const { m, k, base, euler } = this, q = this.boat(o, t);

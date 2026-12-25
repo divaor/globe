@@ -239,7 +239,7 @@ function drawCity(ui: CardUi, c: City, go?: (y: number) => void) {
   }
   const links: { label: string; href?: string; onClick?: () => void }[] = [];
   const in3d = city3dOf(c.id);
-  if (in3d) links.push({ label: in3d.bare ? L('🏛️ See its ground plan in 3D (preview)', '🏛️ Ver su planta en 3D (avance)') : L('🏛️ Walk through it in 3D (preview)', '🏛️ Recórrela en 3D (avance)'), onClick: () => void window.atlas?.city3d.open(c.id) });
+  if (in3d) links.push({ label: L('🏛️ Walk through it in 3D (preview)', '🏛️ Recórrela en 3D (avance)'), onClick: () => void window.atlas?.city3d.open(c.id) });
   if (go && py !== y) links.push({ label: L('See it at its height ({0})', 'Verla en su apogeo ({0})', dateText(py)), onClick: () => go(py) });
   if (c.q) links.push({ label: 'Wikipedia', href: wikiOf(c.q) });
   const extra = h('div', null, chart(c, y), creditEl(c.img ?? null) ?? '', h('div', { class: 'city-src' }, L('Estimates from: {0}', 'Estimaciones de: {0}', c.src.join('; '))));

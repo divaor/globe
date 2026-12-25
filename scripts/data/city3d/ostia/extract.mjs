@@ -49,7 +49,7 @@ const nameOf = (t) => ({ ...(t.name ? { name: t.name } : {}), ...(t['name:en'] ?
 
 const out = {
   about: 'Ostia Antica and its surroundings today, © OpenStreetMap contributors, ODbL 1.0. Made by scripts/data/city3d/ostia/extract.mjs.', origin: ORIGIN, date: '2026-12-24',
-  shapes: [], lines: [], outlines: [], points: [], streets: [], squares: [], townWalls: [], modern: { roads: [], buildings: [], areas: [] },
+  shapes: [], lines: [], outlines: [], points: [], streets: [], squares: [], townWalls: [], trees: [], rows: [], modern: { roads: [], buildings: [], areas: [] },
   around: { coast: [], water: [], areas: [], roads: [], river: [] },
 };
 /** The dug-out town and its tombs: from here on nothing but ruins (m). */
@@ -72,6 +72,7 @@ const area = (id, t, rings) => {
 for (const w of ways.values()) {
   const t = w.tags, pts = ptsOf(w.nd);
   if (pts.length < 2) continue;
+  if (t.natural === 'tree_row') { out.rows.push(pts); continue; }
   const shut = w.nd[0] === w.nd.at(-1) && pts.length > 3;
   if (t.barrier === 'city_wall' && !shut) { out.townWalls.push({ id: `w${w.id}`, pts }); continue; }
   if (shut && (t.building || t.historic || t.ruins || t.natural || t.landuse || t.leisure || (t.highway && t.area === 'yes'))) { area(`w${w.id}`, t, [pts]); continue; }
@@ -90,6 +91,7 @@ for (const r of relations.values()) {
   if (!g) continue;
   for (const o of g.outer) area(`r${r.id}`, t, [ptsOf(o), ...g.inner.map(ptsOf)]);
 }
+for (const n of nodes.values()) if (n.tags.natural === 'tree') out.trees.push(P.xy(n.lon, n.lat).map((v) => Math.round(v * 10) / 10));
 for (const n of nodes.values()) if (n.tags.name && (n.tags.historic || n.tags.archaeological_site || n.tags.tourism || n.tags.ruins)) { const at = P.xy(n.lon, n.lat).map(r2); if (near([at])) out.points.push({ id: `n${n.id}`, ...nameOf(n.tags), at }); }
 
 // ---- the country round about, to a metre, with fewer corners (Douglas and Peucker, 3 m)

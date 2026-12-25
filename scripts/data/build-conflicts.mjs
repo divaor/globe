@@ -56,7 +56,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const DATA = path.join(ROOT, 'public/data');
 
 /** The collections: where their sources and outputs live. */
-export const KINDS = { wars: 'conflicts', eras: 'eras', food: 'food', structures: 'structures', people: 'people', life: 'life', games: 'games', sports: 'sports', breeds: 'breeds', journeys: 'journeys', beliefs: 'beliefs', writing: 'writing', plagues: 'plagues', disasters: 'disasters', music: 'music', books: 'books', art: 'art', inventions: 'inventions', heritage: 'heritage', space: 'space', lives: 'lives' };
+export const KINDS = { wars: 'conflicts', eras: 'eras', food: 'food', structures: 'structures', living: 'living', society: 'society', people: 'people', life: 'life', games: 'games', sports: 'sports', breeds: 'breeds', journeys: 'journeys', beliefs: 'beliefs', writing: 'writing', plagues: 'plagues', disasters: 'disasters', music: 'music', books: 'books', art: 'art', inventions: 'inventions', heritage: 'heritage', space: 'space', lives: 'lives' };
 /** The collections whose deep-time steps are drawn on the continents of their age (the plate model). */
 const PALEO_KINDS = new Set(['life']);
 const srcDir = (kind) => path.join(ROOT, 'scripts/data', KINDS[kind]);
@@ -513,7 +513,7 @@ function checkItem(it, where, coll, catalog = false) {
   for (const k of ITEM_TEXTS) text(it[k], `${where}.${k}`, false);
   if (it.facts != null && !Array.isArray(it.facts)) throw new Error(`${where}: "facts" is [{ "label": {en, es}, "value": {en, es} }]`);
   for (const [j, f] of (it.facts ?? []).entries()) { text(f?.label, `${where}.facts[${j}].label`); text(f?.value, `${where}.facts[${j}].value`); }
-  if (it.wiki != null && (typeof it.wiki !== 'object' || typeof it.wiki.en !== 'string' || typeof it.wiki.es !== 'string' || !it.wiki.en)) throw new Error(`${where}: "wiki" is { "en": "Article title", "es": "Título del artículo" }`);
+  if (it.wiki != null && (typeof it.wiki !== 'object' || typeof it.wiki.en !== 'string' || typeof it.wiki.es !== 'string' || (!it.wiki.en && !it.wiki.es))) throw new Error(`${where}: "wiki" is { "en": "Article title", "es": "Título del artículo" } ("" where that language has no article, never both)`);
   if (it.country != null && !loadCountries().has(it.country)) throw new Error(`${where}: "country" "${it.country}" is not a country code (see --list countries)`);
   // "img": a Wikimedia Commons file for the card, when the article has no picture of its own.
   // An SVG is fine too: Commons serves the card a PNG thumbnail of it.

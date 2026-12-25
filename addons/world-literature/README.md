@@ -7,8 +7,8 @@ own time), the real places inside it, and the routes its characters travel.
 **Install:** in Mundora, Settings → Add-ons → Install from a file, and pick `release/world-literature.zip`, or install
 from this address (updates come by themselves):
 `https://raw.githubusercontent.com/divaor/globe/main/addons/world-literature/release/world-literature.zip`.
-It needs Mundora 0.92.0 or later (journeys keep their trail on the map; tours come as close as a city). For Mundora
-0.58, `release/world-literature-mundora-0.58.zip` leaves out the listening comparison and stops the camera at its
+It needs Mundora 0.100.0 or later (journeys keep their trail on the map; tours come as close as a city). For Mundora
+0.58 to 0.99, `release/world-literature-mundora-0.58.zip` leaves out the listening comparison and stops the camera at its
 old closest zoom.
 
 **In numbers (1.0.0):** 430 writers, 1,987 works, 4,555 characters, 198 literary places, 60 literary cities, 79 dated

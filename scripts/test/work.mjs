@@ -126,6 +126,6 @@ check(line.every((p) => site.height(...p) > -1.5 && !inside(...p)), 'their road 
 
 // ---- Everyone has a card.
 const src = fs.readFileSync(path.join(ROOT, 'src/city3d/folk-cards.ts'), 'utf8'), roles = fs.readFileSync(path.join(ROOT, 'src/city3d/roles.ts'), 'utf8').match(/export type WorkRole = ([^;]+);/)[1].match(/'(\w+)'/g).map((s) => s.slice(1, -1));
-check(roles.length === 22 && roles.every((r) => src.split(`case '${r}':`).length === 3), `${roles.length} kinds of work, each with a name and a story`);
+check(roles.length === 25 && roles.every((r) => src.split(`case '${r}':`).length === 3), `${roles.length} kinds of work, each with a name and a story`);
 console.log(failed ? `${failed} failed` : 'all ok');
 process.exit(failed ? 1 : 0);

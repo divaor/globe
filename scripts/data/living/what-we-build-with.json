@@ -1,0 +1,1257 @@
+{
+  "id": "what-we-build-with",
+  "name": { "en": "What we build with", "es": "Con qué construimos" },
+  "icon": "🧱",
+  "era": "ancient",
+  "region": { "en": "The whole world", "es": "Todo el mundo" },
+  "start": "-8300",
+  "end": "2026",
+  "summary": { "en": "From sun-dried mud to towers of steel and timber: the bricks, joints, cranes and cement that hold up our walls, and the people who mixed, carried, climbed and sometimes died to raise them.", "es": "Del barro secado al sol a las torres de acero y madera: los ladrillos, las uniones, las grúas y el cemento que sostienen nuestras paredes, y la gente que mezcló, cargó, trepó y a veces murió para levantarlas." },
+  "camera": { "lon": 40, "lat": 28, "zoom": 1.6 },
+  "sides": [
+    {
+      "id": "materials",
+      "name": { "en": "Building materials shipped", "es": "Materiales llevados en barco" },
+      "color": "#c0392b"
+    },
+    {
+      "id": "forced",
+      "name": { "en": "Craftsmen forced to move", "es": "Artesanos llevados por la fuerza" },
+      "color": "#7d3c98"
+    },
+    {
+      "id": "brickbelt",
+      "name": { "en": "South Asia's 'brick belt'", "es": "El «cinturón del ladrillo» del sur de Asia" },
+      "color": "#d35400"
+    }
+  ],
+  "steps": [
+    {
+      "date": "-8300",
+      "title": { "en": "Mud, the first brick", "es": "Barro, el primer ladrillo" },
+      "text": { "en": "About 10,000 years ago, builders at Jericho began to shape mud into bricks and dry them in the sun. It needed no fire, no metal and no money, and people still build this way on every inhabited continent.", "es": "Hace unos 10 000 años, en Jericó se empezó a dar forma de ladrillo al barro y a secarlo al sol. No hacía falta fuego, metal ni dinero, y todavía se construye así en todos los continentes habitados." },
+      "details": { "en": "A mud brick is soil with some clay in it, water, and usually chopped straw, which keeps it from cracking as it dries. The clay glues, the sand gives strength, the sun does the baking. A family can make its own, and a thick mud wall stays cool at noon and warm at midnight. The first bricks were shaped by hand like loaves. By about 6000 BC, builders at Tell es-Sawwan, on the Tigris, were using long bricks made in wooden moulds: every brick alike, so walls ran straight and corners met. The enemy is water. A mud wall needs 'a good hat and good boots', a wide roof and a dry foot, and a new coat of plaster every year or few. When a house was past mending, people levelled it and built on top. That is how the great mounds of the Middle East, the tells, grew: they are hills made of old houses.", "es": "Un ladrillo de barro es tierra con algo de arcilla, agua y casi siempre paja picada, que evita que se raje al secarse. La arcilla pega, la arena da fuerza y el sol lo endurece. Una familia puede hacer los suyos, y una pared gruesa de barro está fresca al mediodía y tibia a medianoche. Los primeros se moldeaban a mano, como panes. Hacia el 6000 a. C., en Tell es-Sawwan, junto al Tigris, ya se usaban ladrillos largos hechos en moldes de madera: todos iguales, con muros derechos y esquinas que encajaban. El enemigo es el agua. Una pared de barro necesita «buen sombrero y buenas botas», un techo ancho y un pie seco, y una capa nueva de revoque cada año o cada pocos años. Cuando la casa ya no tenía arreglo, la aplanaban y construían encima. Así crecieron los grandes montículos del Medio Oriente, los tells: son cerros hechos de casas viejas." },
+      "camera": { "lon": 35.6, "lat": 28.9, "zoom": 6 },
+      "places": [
+        {
+          "id": "jericho-mud-brick",
+          "name": { "en": "Mud bricks of Jericho", "es": "Ladrillos de barro de Jericó" },
+          "at": [35.444, 31.871],
+          "cat": "material",
+          "type": "invention",
+          "date": "-8300",
+          "place": { "en": "Tell es-Sultan, Jericho, West Bank", "es": "Tell es-Sultan, Jericó, Cisjordania" },
+          "text": { "en": "Among the oldest known bricks: hand-shaped loaves of mud, dried in the sun. Some later ones carry a herringbone of thumbprints, pressed in so that the mud mortar would grip.", "es": "Están entre los ladrillos más antiguos que se conocen: panes de barro hechos a mano y secados al sol. Algunos, más tardíos, llevan huellas de pulgar en espiga, para que agarrara la mezcla de barro." },
+          "details": { "en": "The archaeologist Kathleen Kenyon dug these houses in the 1950s. The first were round, half sunk in the ground, with bricks humped like a hog's back. The people who made them also raised a stone wall and a tower. Centuries later the houses turned rectangular, the bricks grew long like cigars, and somebody ran a thumb down each one while it was wet. The prints are still sharp: one person's hand, about 9,000 years later. Jericho's builders had no pottery yet, but they had already found the material that would house most of the ancient world.", "es": "La arqueóloga Kathleen Kenyon excavó estas casas en la década de 1950. Las primeras eran redondas, medio hundidas en el suelo, con ladrillos abultados como el lomo de un cerdo. Quienes los hicieron levantaron también una muralla de piedra y una torre. Siglos después las casas se volvieron rectangulares, los ladrillos se alargaron como cigarros y alguien pasó el pulgar por cada uno cuando estaba húmedo. Las huellas siguen nítidas: la mano de una persona, unos 9000 años después. En Jericó aún no había cerámica, pero ya habían encontrado el material que daría casa a casi todo el mundo antiguo." },
+          "how": { "en": "Clayey soil mixed with water and straw, trodden by foot, shaped by hand and left in the sun for days or weeks; laid in mud mortar", "es": "Tierra arcillosa mezclada con agua y paja, pisada, moldeada a mano y dejada al sol días o semanas; se pega con mezcla de barro" },
+          "facts": [
+            {
+              "label": { "en": "Walls", "es": "Paredes" },
+              "value": { "en": "Sun-dried brick, often on a footing of stones", "es": "Ladrillo secado al sol, a menudo sobre una base de piedras" }
+            },
+            {
+              "label": { "en": "Lasts", "es": "Cuánto dura" },
+              "value": { "en": "A generation or more if it is replastered; centuries when well kept", "es": "Una generación o más si se revoca; siglos si se cuida bien" }
+            },
+            {
+              "label": { "en": "Answer to", "es": "Responde a" },
+              "value": { "en": "Hot days, cold nights, and very little timber", "es": "Días calurosos, noches frías y muy poca madera" }
+            }
+          ],
+          "whs": 1687,
+          "wiki": { "en": "Mudbrick", "es": "Adobe" }
+        },
+        {
+          "id": "ain-ghazal-lime-plaster",
+          "name": { "en": "Lime floors of 'Ain Ghazal", "es": "Pisos de cal de 'Ain Ghazal" },
+          "at": [35.977, 31.988],
+          "cat": "material",
+          "type": "invention",
+          "date": "-7200",
+          "place": { "en": "'Ain Ghazal, Amman, Jordan", "es": "'Ain Ghazal, Amán, Jordania" },
+          "text": { "en": "Floors poured in lime plaster, polished smooth and painted red. To make lime, people burned limestone at over 800 °C, long before they fired pots: one of the first artificial materials.", "es": "Pisos hechos con revoque de cal, pulidos y pintados de rojo. Para hacer cal quemaban piedra caliza a más de 800 °C, mucho antes de cocer vasijas: uno de los primeros materiales artificiales." },
+          "details": { "en": "Burnt limestone turns into quicklime, a white lump that hisses and boils when it meets water. Mixed into a paste and spread, it slowly takes back carbon dioxide from the air and becomes limestone again, in the shape you gave it. That trick lies behind most mortar and plaster until the 19th century. It ate wood: a single floor needed tonnes of fuel, and some archaeologists think plaster-making helped strip the hills around the village, though others blame goats and a drier climate. The villagers also used the plaster to model human statues, with eyes outlined in black, that now stare out of museum cases in Amman.", "es": "La caliza quemada se vuelve cal viva, un terrón blanco que silba y hierve al tocar el agua. Hecha pasta y extendida, recupera poco a poco el dióxido de carbono del aire y vuelve a ser caliza, con la forma que uno le dio. Ese truco está detrás de casi todas las mezclas y revoques hasta el siglo XIX. Devoraba leña: un solo piso pedía toneladas de combustible, y algunos arqueólogos creen que la cal ayudó a pelar los cerros de la aldea, aunque otros culpan a las cabras y a un clima más seco. Con la misma pasta modelaron estatuas humanas de ojos delineados en negro, que hoy miran desde las vitrinas de los museos de Amán." },
+          "how": { "en": "Limestone broken up, burned for days in pits with wood or dung, slaked with water, spread, then rubbed smooth with stones", "es": "Caliza partida, quemada durante días en pozos con leña o estiércol, apagada con agua, extendida y alisada con piedras" },
+          "wiki": { "en": "Ayn Ghazal", "es": "" }
+        },
+        {
+          "id": "rekhmire-brickmakers",
+          "name": { "en": "Brickmakers in Rekhmire's tomb", "es": "Los ladrilleros de la tumba de Rejmira" },
+          "at": [32.6083, 25.7325],
+          "cat": "technique",
+          "type": "work",
+          "date": "-1450",
+          "place": { "en": "Luxor, Egypt", "es": "Luxor, Egipto" },
+          "text": { "en": "A painted wall shows every stage: fetching water, hoeing mud, filling the mould, stacking and carrying. Captions say the workers are captives from Nubia and Syria.", "es": "Una pared pintada muestra cada paso: traer agua, trabajar el barro con la azada, llenar el molde, apilar y cargar. Los textos dicen que los trabajadores son cautivos de Nubia y de Siria." },
+          "details": { "en": "Rekhmire was vizier of Egypt, the king's chief minister, and his tomb shows the work he oversaw. Men wade into a pool among lotus plants to fill jars. Others tread and hoe the wet mud, press it into a wooden frame, lift the frame away and leave a row of bricks to dry. An overseer sits near them with a stick. The method has hardly changed, and nor has the word. Egyptian 'djebet', brick, passed through Coptic into Arabic as 'al-tub', into Spanish as 'adobe', and crossed the Atlantic to peoples who had been building with it for thousands of years under other names.", "es": "Rejmira era visir de Egipto, el primer ministro del rey, y su tumba muestra las obras que vigilaba. Unos hombres se meten en un estanque con lotos para llenar vasijas. Otros pisan y remueven el barro, lo aprietan en un marco de madera, levantan el marco y dejan una fila de ladrillos al sol. Cerca está sentado un capataz con un palo. El método casi no cambió, y la palabra tampoco. «Djebet», ladrillo en egipcio, pasó por el copto al árabe como «al-tub», al español como «adobe», y cruzó el Atlántico hasta pueblos que ya construían así desde hacía miles de años, con otros nombres." },
+          "whs": 87,
+          "wiki": { "en": "TT100", "es": "TT100" }
+        }
+      ]
+    },
+    {
+      "date": "-2600",
+      "title": { "en": "Baked brick, beaten earth", "es": "Ladrillo cocido, tierra apisonada" },
+      "text": { "en": "Cities on the Indus baked millions of bricks, all in the same proportions. In northern China people beat damp soil between boards until it rang. Two ways to make earth stand up to the rain.", "es": "Las ciudades del Indo cocieron millones de ladrillos, todos con las mismas proporciones. En el norte de China golpeaban tierra húmeda entre tablas hasta que sonaba. Dos formas de que la tierra resista la lluvia." },
+      "details": { "en": "Above about 900 °C the grains of clay begin to fuse, and the brick rings when you tap it. The price is fuel: every kiln eats a small forest. In Mesopotamia, where wood was scarce, a temple had a heart of sun-dried mud in a thin skin of baked brick, set in sticky black bitumen. The people of the Indus put baked brick wherever water ran: wells, drains, bathing floors, the lower walls. China's answer, 'hangtu', needed no fire. Two boards are set a wall's width apart, a hand's depth of barely damp soil goes in, and people pound it with poles until it is half as deep. Then comes the next layer. Villages did it more than 4,000 years ago, and stretches of the early Great Wall in Gansu, layers of gravel and reeds, still stand after 2,000 years. Baked brick travelled on. At Bagan, in today's Myanmar, builders raised thousands of brick temples from the 11th century to the 13th, with joints so thin that a knife blade hardly fits.", "es": "Por encima de unos 900 °C, los granos de arcilla empiezan a fundirse y el ladrillo suena al golpearlo. El precio es la leña: cada horno se come un bosquecito. En Mesopotamia, donde faltaba, un templo tenía el corazón de barro secado al sol y una piel fina de ladrillo cocido, pegado con betún negro. La gente del Indo ponía ladrillo cocido donde corría el agua: pozos, desagües, pisos de baño, la parte baja de los muros. La respuesta china, el «hangtu», no pedía fuego. Se ponen dos tablas separadas por el ancho del muro, se echa un palmo de tierra apenas húmeda y se golpea con palos hasta que baja a la mitad. Luego viene otra capa. Las aldeas lo hacían hace más de 4000 años, y tramos de la primera Gran Muralla en Gansu, capas de grava y juncos, siguen en pie después de 2000. El ladrillo cocido siguió viaje. En Bagan, en la actual Birmania, se levantaron miles de templos entre los siglos XI y XIII, con juntas tan finas que apenas entra la hoja de un cuchillo." },
+      "camera": { "lon": 82, "lat": 30, "zoom": 1.9 },
+      "places": [
+        {
+          "id": "mohenjo-daro-bricks",
+          "name": { "en": "The Indus brick", "es": "El ladrillo del Indo" },
+          "at": [68.1386, 27.3292],
+          "cat": "material",
+          "type": "invention",
+          "date": "-2600",
+          "place": { "en": "Mohenjo-daro, Sindh, Pakistan", "es": "Mohenjo-Daro, Sind, Pakistán" },
+          "text": { "en": "Twice as wide as it was high, and twice as long as it was wide: 1 to 2 to 4. From one end of the Indus world to the other, bakers kept to those proportions for some 700 years.", "es": "El doble de ancho que de alto y el doble de largo que de ancho: 1, 2 y 4. De una punta a otra del mundo del Indo, los ladrilleros respetaron esas proporciones durante unos 700 años." },
+          "details": { "en": "A brick of those proportions fits the hand and turns corners neatly: two widths make a length, so every row can overlap the last. Nobody knows who set the rule, since no palace has been found and the script can't be read. The bricks were so good that they were robbed. In the 1850s, contractors for the Lahore to Multan railway carted away the baked bricks of Harappa, the other great Indus city, and crushed them for ballast. More than 100 miles of track are said to have been laid on them, before anyone understood that the ruins were 4,000 years old.", "es": "Un ladrillo así cabe en la mano y dobla bien las esquinas: dos anchos hacen un largo, y cada hilera puede trabarse con la anterior. Nadie sabe quién puso la regla, porque no se ha hallado ningún palacio y la escritura no se ha descifrado. Eran tan buenos que se los llevaron. En la década de 1850, los contratistas del ferrocarril de Lahore a Multán cargaron con los ladrillos cocidos de Harappa, la otra gran ciudad del Indo, y los machacaron para el balasto. Se dice que sostuvieron más de 160 km de vía, antes de que alguien entendiera que esas ruinas tenían 4000 años." },
+          "how": { "en": "River silt pressed in wooden moulds, dried, then baked in stacks with wood, reeds and dung as fuel", "es": "Limo del río apretado en moldes de madera, secado y cocido en pilas con leña, juncos y estiércol" },
+          "whs": 138,
+          "wiki": { "en": "Mohenjo-daro", "es": "Mohenjo-Daro" }
+        },
+        {
+          "id": "ur-stamped-bricks",
+          "name": { "en": "The king's name on every brick", "es": "El nombre del rey en cada ladrillo" },
+          "at": [46.1031, 30.9627],
+          "cat": "material",
+          "type": "invention",
+          "date": "-2100",
+          "place": { "en": "Ur, Iraq", "es": "Ur, Irak" },
+          "text": { "en": "The ziggurat of Ur has a core of mud brick inside a jacket of baked brick laid in bitumen. Many bricks were stamped with the name of King Ur-Nammu while still soft.", "es": "El zigurat de Ur tiene un corazón de adobe dentro de una funda de ladrillo cocido pegado con betún. Muchos ladrillos llevan sellado, desde que estaban blandos, el nombre del rey Ur-Nammu." },
+          "details": { "en": "The king took the credit; the wet clay kept other signatures too. Bricks laid out in the sun were walked over by whoever passed, and some from Ur still show the paw prints of dogs. The builders knew how water kills mud. They left small slots through the baked skin, probably to let the core breathe and dry, and laid mats of reeds between courses to spread the load. Baked brick was dear, and a baked brick could be sold again: for centuries people pulled old walls apart to build new ones, and Sumerian kings' names turn up in the kitchens of much later houses.", "es": "El rey se llevó el mérito, pero el barro húmedo guardó otras firmas. Sobre los ladrillos tendidos al sol caminaba quien pasara, y algunos de Ur todavía muestran huellas de patas de perro. Los constructores sabían cómo el agua mata el barro. Dejaron ranuras en la piel de ladrillo cocido, probablemente para que el interior respirara y se secara, y pusieron esteras de juncos entre las hileras para repartir el peso. El ladrillo cocido era caro y se podía volver a vender: durante siglos se desarmaron muros viejos para hacer otros nuevos, y los nombres de los reyes sumerios aparecen en cocinas de casas muy posteriores." },
+          "whs": 1481,
+          "wiki": { "en": "Ziggurat of Ur", "es": "Zigurat de Ur" }
+        },
+        {
+          "id": "zhengzhou-walls",
+          "name": { "en": "Rammed-earth walls of Zhengzhou", "es": "Murallas de tierra de Zhengzhou" },
+          "at": [113.685, 34.75],
+          "cat": "technique",
+          "type": "structure",
+          "date": "-1550",
+          "country": "CHN",
+          "place": { "en": "Zhengzhou, Henan, China", "es": "Zhengzhou, Henan, China" },
+          "text": { "en": "Nearly 7 km of wall around a Shang dynasty city, built of soil beaten in layers no thicker than a hand. You can still see the round dents left by bundles of poles.", "es": "Casi 7 km de muralla alrededor de una ciudad de la dinastía Shang, hecha de tierra golpeada en capas del grueso de una mano. Todavía se ven los huecos redondos de los palos." },
+          "details": { "en": "Stretches still stand among the flats and shops of a modern city of millions, and people walk their dogs along the top. The wall was about 20 metres thick at the base. Tens of thousands of baskets of soil a day had to be dug, carried up and beaten hard, and the beating is hard labour: a good layer is finished when the pole bounces. Written sources of later dynasties say what happened to those who failed. A story told of the city of Tongwan, in the 5th century, has inspectors push an awl into the wall: if it went in, the worker was killed. True or not, builders repeated it.", "es": "Quedan tramos en pie entre los edificios y las tiendas de una ciudad moderna de millones de habitantes, y la gente pasea al perro por encima. La muralla tenía unos 20 metros de grueso en la base. Había que cavar, subir y apisonar decenas de miles de canastos de tierra por día, y golpear es un trabajo durísimo: una buena capa está lista cuando el palo rebota. Los textos de dinastías posteriores cuentan qué pasaba si salía mal. De la ciudad de Tongwan, en el siglo V, se decía que los inspectores clavaban un punzón en el muro: si entraba, mataban al obrero. Cierto o no, los constructores lo repetían." },
+          "how": { "en": "Soil slightly damp, thrown in layers of about 10 cm between boards and beaten with bundles of wooden poles", "es": "Tierra apenas húmeda, echada en capas de unos 10 cm entre tablas y golpeada con haces de palos" },
+          "wiki": { "en": "Zhengzhou Shang City", "es": "Zhengzhou" }
+        },
+        {
+          "id": "linqing-bricks",
+          "name": { "en": "Signed bricks of Linqing", "es": "Ladrillos firmados de Linqing" },
+          "at": [115.705, 36.847],
+          "cat": "material",
+          "type": "goods",
+          "date": "1406",
+          "country": "CHN",
+          "place": { "en": "Linqing, Shandong, China", "es": "Linqing, Shandong, China" },
+          "text": { "en": "Kilns on the Grand Canal fed the building of Beijing's palaces for some 500 years. Bricks were stamped with the year, the kiln and the maker's name: praise if good, blame if not.", "es": "Hornos junto al Gran Canal abastecieron durante unos 500 años las obras de los palacios de Pekín. Los ladrillos llevaban sello con el año, el horno y el nombre del artesano: para el elogio o para la culpa." },
+          "details": { "en": "The clay here lies in thin layers of sand and silt left by the Yellow River, which the brickmakers called 'lotus-petal' earth. Each brick was sieved, soaked, moulded, dried and fired for weeks, then checked: a good one rang like a bell. The state made transport cheap for itself. Boats carrying tax grain north had to take a load of bricks on board, and could not refuse. The bricks went into palaces, tombs and city walls. Workshops near Linqing still make them by the old method, now for repairs to the Forbidden City and other monuments.", "es": "La arcilla de aquí está en capas finas de arena y limo que dejó el río Amarillo, y los ladrilleros la llamaban tierra de «pétalos de loto». Cada ladrillo se colaba, remojaba, moldeaba, secaba y cocía durante semanas, y luego se probaba: el bueno sonaba como una campana. Al Estado el transporte le salía barato. Los barcos que llevaban al norte el grano de los impuestos tenían que cargar ladrillos, y no podían negarse. Con ellos se hicieron palacios, tumbas y murallas. Cerca de Linqing hay talleres que los siguen haciendo a la antigua, ahora para reparar la Ciudad Prohibida y otros monumentos." },
+          "wiki": { "en": "Linqing", "es": "Linqing" }
+        }
+      ]
+    },
+    {
+      "date": "-2560",
+      "title": { "en": "Cutting and moving stone", "es": "Cortar y mover la piedra" },
+      "text": { "en": "Egypt's builders had copper, sand, rope, boats and hard stones to pound with. Diaries, paintings and an obelisk left in its quarry show how they did it, and who did it.", "es": "Los constructores de Egipto tenían cobre, arena, cuerdas, barcos y piedras duras para golpear. Diarios, pinturas y un obelisco abandonado en la cantera cuentan cómo lo hicieron, y quiénes." },
+      "details": { "en": "Soft limestone could be cut with copper chisels, which blunted fast and went back to the smith all day long. Granite could not. For that, workers dropped and rolled balls of dolerite, a harder rock, bruising the surface to powder a few millimetres at a time. Saws were strips of copper without teeth: sand poured under the blade did the cutting. Then came the moving. Sledges ran on tracks of packed clay or timber, and barges rode the Nile flood almost to the building site. Ramps were made of rubble and mud brick, and were cleared away afterwards, which is why people still argue about their shape. The crews were not armies of slaves, as Greek writers later believed. They were farmers called up in turns and a core of paid craftsmen, housed, fed on bread, beer and beef, and buried near their work, some with healed fractures. It was still compulsory, and it still broke backs.", "es": "La caliza blanda se cortaba con cinceles de cobre, que perdían el filo enseguida y volvían todo el día al herrero. El granito, no. Para eso golpeaban con bolas de dolerita, una roca más dura, hasta hacer polvo unos milímetros por vez. Las sierras eran tiras de cobre sin dientes: lo que cortaba era la arena echada debajo. Después había que mover la piedra. Los trineos corrían sobre pistas de arcilla apisonada o de madera, y las barcazas aprovechaban la crecida del Nilo hasta casi el pie de la obra. Las rampas eran de escombro y adobe, y se quitaban al final; por eso todavía se discute qué forma tenían. Las cuadrillas no eran ejércitos de esclavos, como creyeron después autores griegos. Eran campesinos convocados por turnos y un grupo fijo de artesanos pagados, con casa, pan, cerveza y carne de res, enterrados cerca de su obra, algunos con fracturas curadas. Igual era trabajo obligatorio, e igual rompía espaldas." },
+      "camera": { "lon": 31.8, "lat": 27.1, "zoom": 7.5 },
+      "places": [
+        {
+          "id": "merer-logbook",
+          "name": { "en": "Merer's logbook", "es": "El diario de Merer" },
+          "at": [32.65, 28.888],
+          "cat": "technique",
+          "type": "work",
+          "date": "-2560",
+          "place": { "en": "Wadi al-Jarf, Red Sea coast, Egypt", "es": "Wadi al-Jarf, costa del mar Rojo, Egipto" },
+          "text": { "en": "The oldest inked papyri known are a team leader's work diary: about 40 men hauling limestone by boat from the quarries of Tura to the Great Pyramid, back and forth, day by day.", "es": "Los papiros escritos más antiguos que se conocen son el diario de un jefe de cuadrilla: unos 40 hombres que llevaban caliza en barco de las canteras de Tura a la Gran Pirámide, día tras día." },
+          "details": { "en": "French and Egyptian archaeologists found the papyri in 2013, by caves that served as a boat store. Inspector Merer writes the plainest of prose: spent the day loading stones, sailed down the river, spent the night at 'Khufu's Pool'. His crew managed two or three round trips every ten days, steering through canals that brought the Nile's flood close to the plateau. Other sheets are accounts of the bread and beer they were given. For the last great wonder of the ancient world still standing, it is the only known record left by someone who worked on it.", "es": "Arqueólogos franceses y egipcios hallaron los papiros en 2013, junto a unas cuevas que servían de depósito de barcos. El inspector Merer escribe sin adornos: pasó el día cargando piedras, navegó río abajo, pasó la noche en «el Estanque de Keops». Su cuadrilla hacía dos o tres viajes de ida y vuelta cada diez días, por canales que acercaban la crecida del Nilo a la meseta. Otras hojas son cuentas del pan y la cerveza que recibían. De la única gran maravilla del mundo antiguo que sigue en pie, es el único registro conocido de alguien que trabajó en ella." },
+          "wiki": { "en": "Diary of Merer", "es": "Diario de Merer" }
+        },
+        {
+          "id": "djehutihotep-sledge",
+          "name": { "en": "Water poured before the sledge", "es": "Agua delante del trineo" },
+          "at": [30.92, 27.748],
+          "cat": "technique",
+          "type": "work",
+          "date": "-1850",
+          "place": { "en": "Deir el-Bersha, Egypt", "es": "Deir el-Bersha, Egipto" },
+          "text": { "en": "A tomb painting shows 172 men hauling a colossal statue while one pours water on the sand in front. In 2014 physicists found why: damp sand can halve the pull needed.", "es": "La pintura de una tumba muestra a 172 hombres que arrastran una estatua colosal mientras uno echa agua en la arena. En 2014 unos físicos vieron por qué: la arena húmeda puede reducir a la mitad la fuerza." },
+          "details": { "en": "The statue of the governor Djehutihotep stood nearly seven metres high, cut from alabaster and lashed to a wooden sledge with leather pads under the ropes. For a long time the man pouring water was read as a ritual. A team at the University of Amsterdam dragged a small sledge over sand in the laboratory. Dry sand piles up in front of the runners. With just the right amount of water, the grains cling together and the sledge glides; with too much, it bogs down. The rest is teamwork: a man standing on the statue's knees claps the time.", "es": "La estatua del gobernador Djehutihotep medía casi siete metros, era de alabastro e iba atada a un trineo de madera, con almohadillas de cuero bajo las cuerdas. Durante mucho tiempo se creyó que el hombre del agua cumplía un rito. Un equipo de la Universidad de Ámsterdam arrastró un trineo pequeño sobre arena en el laboratorio. La arena seca se amontona delante de los patines. Con la cantidad justa de agua, los granos se pegan y el trineo se desliza; con demasiada, se atasca. El resto es trabajo en equipo: un hombre parado en las rodillas de la estatua marca el ritmo con las palmas." },
+          "wiki": { "en": "Djehutihotep", "es": "Dyehutyhotep" }
+        },
+        {
+          "id": "unfinished-obelisk",
+          "name": { "en": "The unfinished obelisk", "es": "El obelisco inacabado" },
+          "at": [32.8955, 24.077],
+          "cat": "technique",
+          "type": "site",
+          "date": "-1470",
+          "place": { "en": "Aswan, Egypt", "es": "Asuán, Egipto" },
+          "text": { "en": "It would have weighed over 1,000 tonnes, the largest obelisk ever cut. The granite cracked, and work stopped. It still lies in the quarry, with the hollows of the pounding stones all around it.", "es": "Habría pesado más de 1000 toneladas, el mayor obelisco jamás tallado. El granito se rajó y la obra se abandonó. Sigue en la cantera, rodeado de los huecos que dejaron las piedras de golpear." },
+          "details": { "en": "Walk along the trench and you can see how the men were spaced: each had a strip about the width of his shoulders and pounded his patch, then moved. They worked squatting, in full sun, in air thick with stone dust. In the 1920s the engineer Reginald Engelbach tried the dolerite balls himself and reckoned that cutting it free took many months of work by more than a hundred men. Nobody noted who they were. The obelisk is usually linked to the reign of Hatshepsut, though no inscription says so.", "es": "Al caminar por la zanja se ve cómo se repartían los hombres: cada uno tenía una franja del ancho de sus hombros, golpeaba su parte y se corría. Trabajaban en cuclillas, a pleno sol, en un aire espeso de polvo de piedra. En la década de 1920 el ingeniero Reginald Engelbach probó él mismo las bolas de dolerita y calculó que separarlo de la roca exigía muchos meses de trabajo de más de cien hombres. Nadie anotó quiénes eran. Suele atribuirse al reinado de Hatshepsut, aunque ninguna inscripción lo dice." },
+          "size": { "en": "About 42 m long", "es": "Unos 42 m de largo" },
+          "whs": 88,
+          "wiki": { "en": "Unfinished obelisk", "es": "Obelisco inacabado de Asuán" }
+        }
+      ]
+    },
+    {
+      "date": "-515",
+      "title": { "en": "Cranes, vaults and nails", "es": "Grúas, bóvedas y clavos" },
+      "text": { "en": "Greek masons began to lift stones with ropes, pulleys and iron tongs instead of dragging them up ramps. A small paid crew could now do the work of a crowd.", "es": "Los canteros griegos empezaron a levantar las piedras con cuerdas, poleas y tenazas de hierro en lugar de arrastrarlas por rampas. Una cuadrilla pequeña y pagada hacía ahora el trabajo de una multitud." },
+      "details": { "en": "Look at a Greek temple block from about 515 BC and you find odd cuts: a pair of holes for lifting tongs, or a slot shaped like a dovetail for a lewis, three iron wedges that lock inside the stone when the rope pulls. They are the crane's fingerprints. A city of free citizens couldn't call up thousands to haul on ropes, so machines made sense. Rome went further, with cranes driven by men walking inside a wheel, like hamsters; a relief on the tomb of the Haterii family in Rome shows five of them at it. In the 3rd century a stone sawmill at Hierapolis, in today's Turkey, turned a waterwheel's spin into the back-and-forth of saws, using a crank and rods. And there were older tricks that needed no machine at all, such as a mud-brick vault built in the air without wood, still in use from Nubia to Burkina Faso.", "es": "En los bloques de un templo griego de hacia el 515 a. C. hay cortes raros: un par de agujeros para las tenazas, o una ranura en cola de milano para una «castañuela», tres cuñas de hierro que se traban dentro de la piedra cuando tira la cuerda. Son las huellas digitales de la grúa. Una ciudad de ciudadanos libres no podía llamar a miles de personas para tirar de las cuerdas, y las máquinas convenían. Roma fue más lejos, con grúas movidas por hombres que caminaban dentro de una rueda, como hámsteres; un relieve de la tumba de los Haterii, en Roma, muestra a cinco. En el siglo III, un aserradero de piedra en Hierápolis, en la actual Turquía, convertía el giro de una rueda hidráulica en el vaivén de las sierras, con manivela y bielas. Y había trucos más viejos que no pedían máquinas, como una bóveda de adobe levantada en el aire sin madera, todavía en uso de Nubia a Burkina Faso." },
+      "camera": { "lon": 20, "lat": 41, "zoom": 2.8 },
+      "places": [
+        {
+          "id": "greek-crane",
+          "name": { "en": "The first cranes", "es": "Las primeras grúas" },
+          "at": [22.993, 37.916],
+          "cat": "technique",
+          "type": "invention",
+          "date": "-515",
+          "place": { "en": "Isthmia, near Corinth, Greece", "es": "Istmia, cerca de Corinto, Grecia" },
+          "text": { "en": "Rope grooves in temple blocks of about 650 BC near Corinth hint at lifting devices. From about 515 BC, cuts for tongs and lewis irons on Greek stones show that real cranes were at work.", "es": "Surcos de cuerda en bloques de un templo de hacia el 650 a. C., cerca de Corinto, sugieren aparatos para levantar. Desde el 515 a. C., los cortes para tenazas en las piedras griegas prueban que ya había grúas." },
+          "details": { "en": "A winch multiplies the strength of the arm, and each extra pulley multiplies it again, at the cost of more rope to pull. The change shows in the buildings themselves: after cranes arrive, Greek columns are stacked from several drums of a manageable size rather than set up as one enormous shaft. Aeschylus and other playwrights knew the machine too, and used one to fly gods on to the stage: that is the 'deus ex machina'. Rome's treadwheel cranes could lift several tonnes with a handful of men. If a rope broke, everyone below knew it. Accidents hardly appear in the inscriptions, only in the healed and unhealed bones of building workers.", "es": "Un torno multiplica la fuerza del brazo, y cada polea la vuelve a multiplicar, a cambio de tirar de más cuerda. El cambio se nota en los edificios: con las grúas, las columnas griegas pasan a hacerse con varios tambores de tamaño manejable y no con un solo fuste enorme. Esquilo y otros dramaturgos también conocían la máquina y con ella hacían volar dioses sobre el escenario: es el «deus ex machina». Las grúas romanas de rueda levantaban varias toneladas con un puñado de hombres. Si se cortaba una cuerda, lo sabían todos los de abajo. Los accidentes casi no aparecen en las inscripciones, solo en los huesos, soldados o no, de los obreros." },
+          "wiki": { "en": "Crane (machine)", "es": "Grúa (máquina)" }
+        },
+        {
+          "id": "nubian-vault",
+          "name": { "en": "The vault that needs no wood", "es": "La bóveda que no necesita madera" },
+          "at": [32.6105, 25.728],
+          "cat": "technique",
+          "type": "invention",
+          "date": "-1250",
+          "place": { "en": "Ramesseum, Luxor, Egypt", "es": "Ramesseum, Luxor, Egipto" },
+          "text": { "en": "Storerooms behind a pharaoh's temple still have roofs of mud brick. Each arch leans on the one before it, so the vault rises without any wooden support: just hands, mud and a good eye.", "es": "Los depósitos detrás del templo de un faraón conservan techos de adobe. Cada arco se recuesta en el anterior, y la bóveda sube sin ningún apoyo de madera: solo manos, barro y buen ojo." },
+          "details": { "en": "In 1941 the Egyptian architect Hassan Fathy, short of wartime timber, went looking for people who could still build this way. He found masons in Nubian villages near Aswan who roofed a room in a day and a half, two men on a plank throwing the curve by eye. With them he built New Gourna, near Luxor, from 1945. The village itself was a sad story: the families it was meant for had not asked to move, and most refused. But the technique travelled. Since 2000 a French and Burkinabe association, La Voûte Nubienne, has trained masons in the Sahel, where trees for beams are gone and tin roofs turn houses into ovens; thousands of vaults have been built.", "es": "En 1941 el arquitecto egipcio Hassan Fathy, sin madera por la guerra, salió a buscar a quienes todavía supieran construir así. En aldeas nubias cerca de Asuán halló albañiles que techaban un cuarto en un día y medio, dos hombres sobre un tablón que trazaban la curva a ojo. Con ellos levantó Nueva Gourna, cerca de Luxor, desde 1945. El pueblo fue una historia triste: las familias a las que se destinaba no habían pedido mudarse, y casi todas se negaron. Pero la técnica viajó. Desde el año 2000, una asociación francesa y burkinesa, La Voûte Nubienne, forma albañiles en el Sahel, donde ya no hay árboles para vigas y los techos de chapa convierten las casas en hornos; se han hecho miles de bóvedas." },
+          "how": { "en": "Flat, light mud bricks stuck with mud in leaning rings, starting against an end wall", "es": "Adobes chatos y livianos, pegados con barro en anillos inclinados, empezando contra una pared" },
+          "facts": [
+            {
+              "label": { "en": "Roof", "es": "Techo" },
+              "value": { "en": "The vault is the roof, covered with mud plaster", "es": "La bóveda es el techo, cubierta con revoque de barro" }
+            },
+            {
+              "label": { "en": "Lasts", "es": "Cuánto dura" },
+              "value": { "en": "Decades if the coating is renewed; the Ramesseum's are over 3,200 years old", "es": "Décadas si se renueva el revoque; las del Ramesseum tienen más de 3200 años" }
+            },
+            {
+              "label": { "en": "Answer to", "es": "Responde a" },
+              "value": { "en": "Heat, and a land without timber", "es": "El calor y una tierra sin madera" }
+            }
+          ],
+          "whs": 87,
+          "wiki": { "en": "Nubian vault", "es": "Bóveda nubia" }
+        },
+        {
+          "id": "inchtuthil-nails",
+          "name": { "en": "A buried hoard of nails", "es": "Un tesoro de clavos" },
+          "at": [-3.423, 56.541],
+          "cat": "material",
+          "type": "goods",
+          "date": "87",
+          "place": { "en": "Inchtuthil, Perthshire, Scotland", "es": "Inchtuthil, Perthshire, Escocia" },
+          "text": { "en": "When a Roman legion abandoned its fort, it hid about 875,000 iron nails in a pit so that local people couldn't turn them into weapons. They weighed some seven tonnes.", "es": "Cuando una legión romana abandonó su fuerte, escondió unos 875 000 clavos de hierro en un pozo para que los habitantes no hicieran armas con ellos. Pesaban unas siete toneladas." },
+          "details": { "en": "Every one had been hammered out by hand on an anvil, square in section and pointed: small ones for shingles, big ones over 30 cm long for gate timbers. The outer nails rusted into a solid crust that sealed the rest, and when archaeologists opened the pit around 1960 many inside were still bright. A nail was worth hiding because it was work: a smith might make a few hundred in a day. Until machines cut them in the 1790s, people burned old houses to get the nails back, and in many places builders managed with pegs, lashings and joints instead.", "es": "Cada uno se había hecho a martillo sobre un yunque, de sección cuadrada y con punta: chicos para tejas de madera, grandes de más de 30 cm para las vigas de las puertas. Los de afuera se oxidaron en una costra que selló el resto, y cuando los arqueólogos abrieron el pozo hacia 1960 muchos seguían brillantes. Un clavo valía la pena esconderlo porque era trabajo: un herrero hacía unos cientos por día. Hasta que las máquinas empezaron a cortarlos, en la década de 1790, había quien quemaba casas viejas para recuperar los clavos, y en muchos lugares se construía con tarugos, amarres y ensambles." },
+          "wiki": { "en": "Inchtuthil", "es": "Inchtuthil" }
+        }
+      ]
+    },
+    {
+      "date": "-25",
+      "title": { "en": "Rome pours its walls", "es": "Roma vierte sus muros" },
+      "text": { "en": "Roman builders mixed lime with volcanic ash and rubble and got a material that set even under water. Walls no longer had to be cut and stacked: they could be poured, by almost anyone.", "es": "Los romanos mezclaron cal con ceniza volcánica y cascotes y obtuvieron un material que fraguaba hasta bajo el agua. Ya no había que tallar y apilar los muros: se podían verter, y casi cualquiera servía." },
+      "details": { "en": "Lime mortar hardens by breathing air. Add volcanic ash, and a different chemistry takes over: the mix hardens with water, inside thick walls and on the seabed. The Romans laid it by the shovelful with lumps of stone, between two skins of brick or small blocks, so the mould became the face of the wall. It suited an empire. Skilled stonecutters were few; labourers, free or enslaved, were many. Vaults, baths, markets and blocks of flats went up at a speed that amazed visitors. In 2023 a team led from MIT looked at the white lumps of lime in a 2,000-year-old wall at Privernum, long taken for bad mixing. They found signs of quicklime mixed in hot. When a crack lets in rain, those lumps dissolve and fill it again: the wall mends itself. The cost was in the kilns: burning lime took hillsides of wood.", "es": "La mezcla de cal se endurece al respirar aire. Con ceniza volcánica actúa otra química: la masa fragua con el agua, dentro de muros gruesos y en el fondo del mar. Los romanos la echaban a paladas con trozos de piedra entre dos pieles de ladrillo o de bloques pequeños, y así el molde quedaba como cara del muro. Era ideal para un imperio. Los buenos canteros eran pocos; los peones, libres o esclavizados, eran muchos. Bóvedas, termas, mercados y edificios de departamentos subían a una velocidad que asombraba. En 2023, un equipo dirigido desde el MIT estudió los grumos blancos de cal de un muro de 2000 años en Priverno, que siempre se tomaron por mala mezcla. Halló señales de cal viva mezclada en caliente. Cuando una grieta deja pasar la lluvia, esos grumos se disuelven y la rellenan: el muro se cura solo. El costo estaba en los hornos: quemar cal se llevaba laderas enteras de leña." },
+      "camera": { "lon": 24, "lat": 38, "zoom": 4 },
+      "moves": [
+        {
+          "side": "materials",
+          "path": [[14.1, 40.78], [14.25, 40.2], [15.2, 38.9], [15.63, 38.22], [15.6, 37.5], [17.0, 36.6], [21.5, 35.9], [24.0, 34.3], [29.0, 33.9], [33.0, 33.7], [34.86, 32.5]],
+          "by": "sea",
+          "label": { "en": "Volcanic ash to Caesarea", "es": "Ceniza volcánica a Cesarea" }
+        }
+      ],
+      "places": [
+        {
+          "id": "pozzolana",
+          "name": { "en": "Pozzolana, the ash that sets", "es": "Puzolana, la ceniza que fragua" },
+          "at": [14.121, 40.823],
+          "cat": "material",
+          "type": "invention",
+          "date": "-150",
+          "place": { "en": "Pozzuoli, Bay of Naples, Italy", "es": "Pozzuoli, bahía de Nápoles, Italia" },
+          "text": { "en": "Volcanic ash dug near Pozzuoli gave Roman concrete its strength. Vitruvius wrote that it 'by nature produces wonderful results', even for piers built in the sea.", "es": "La ceniza volcánica de los alrededores de Pozzuoli dio su fuerza al concreto romano. Vitruvio escribió que «por naturaleza produce cosas admirables», incluso en muelles hechos en el mar." },
+          "details": { "en": "The ground around Pozzuoli steams and rises and sinks, for the town sits inside a volcano, the Phlegraean Fields. Its ash holds glassy silica and alumina, which react with lime and water to make a glue of crystals. Wherever the Romans lacked it they crushed pots and tiles instead, a trick that builders in India also knew as 'surkhi'. The name stuck. Engineers still call any such powder a pozzolan, and the fly ash and clays used today to replace part of the cement in concrete are the same idea, brought back to cut carbon dioxide.", "es": "El suelo de Pozzuoli humea, sube y baja, porque la ciudad está dentro de un volcán, los Campos Flégreos. Su ceniza tiene sílice y alúmina vítreas, que reaccionan con la cal y el agua y forman un pegamento de cristales. Donde no la tenían, los romanos molían vasijas y tejas, un truco que en la India también se conoce, con el nombre de «surkhi». El nombre quedó. Los ingenieros todavía llaman puzolana a cualquier polvo así, y las cenizas y arcillas que hoy reemplazan parte del cemento en el concreto son la misma idea, recuperada para emitir menos dióxido de carbono." },
+          "wiki": { "en": "Pozzolana", "es": "Puzolana" }
+        },
+        {
+          "id": "caesarea-harbour",
+          "name": { "en": "A harbour poured in the sea", "es": "Un puerto vertido en el mar" },
+          "at": [34.889, 32.503],
+          "cat": "technique",
+          "type": "structure",
+          "date": "-22",
+          "end": "-10",
+          "place": { "en": "Caesarea, Israel", "es": "Cesarea, Israel" },
+          "text": { "en": "King Herod's engineers sank wooden forms off an open coast and filled them with concrete under water. Tests show the ash came by ship from the Bay of Naples, some 2,000 km away.", "es": "Los ingenieros del rey Herodes hundieron moldes de madera frente a una costa abierta y los llenaron de concreto bajo el agua. Los análisis muestran que la ceniza vino en barco de la bahía de Nápoles, a unos 2000 km." },
+          "details": { "en": "There was no bay here, so they made one, with breakwaters that ran hundreds of metres out to sea. Some of the forms were hulls, floated into place like barges and sunk. Divers worked in poor light with stone, baskets and ropes. By some estimates more than 20,000 tonnes of ash were shipped, perhaps as return cargo in grain ships. The harbour, named Sebastos for the emperor Augustus, took about 12 years. Then the seabed sank beneath it, along a fault or because sand gave way, and within a century or two parts lay under water, where divers can visit it today.", "es": "Aquí no había bahía, así que la hicieron, con rompeolas que se metían cientos de metros en el mar. Algunos moldes eran cascos de barco, llevados flotando y hundidos en su sitio. Los buzos trabajaban con poca luz, con piedras, canastos y cuerdas. Según algunos cálculos se embarcaron más de 20 000 toneladas de ceniza, quizá como carga de vuelta de los barcos de grano. El puerto, llamado Sebastos en honor del emperador Augusto, llevó unos 12 años. Después el fondo se hundió, por una falla o porque cedió la arena, y en uno o dos siglos quedaron partes bajo el agua, donde hoy se puede bucear." },
+          "wiki": { "en": "Caesarea Maritima", "es": "Cesarea Marítima" }
+        },
+        {
+          "id": "domitia-lucilla-stamps",
+          "name": { "en": "The brickyards of Domitia Lucilla", "es": "Las ladrilleras de Domicia Lucila" },
+          "at": [12.4922, 41.8902],
+          "cat": "material",
+          "type": "goods",
+          "date": "123",
+          "place": { "en": "Rome, Italy", "es": "Roma, Italia" },
+          "text": { "en": "Thousands of Rome's bricks bear the stamp of a woman. Domitia Lucilla, mother of the emperor Marcus Aurelius, owned the clay pits and kilns, often run by enslaved people and freedmen.", "es": "Miles de ladrillos de Roma llevan el sello de una mujer. Domicia Lucila, madre del emperador Marco Aurelio, era dueña de canteras de arcilla y hornos, a menudo a cargo de esclavos y libertos." },
+          "details": { "en": "Making bricks counted as farming, a decent business for a senator's family, and many of the owners named on stamps are women. The stamp, pressed while the clay was damp, could give the estate, the foreman and the consuls of the year. That is a gift to archaeologists, who date Hadrian's buildings by it, down to the year AD 123, when stamping suddenly boomed. The foremen's names show how work was organised: some men stamped first as slaves and later as freedmen with workers of their own. Those who dug, carried and stoked signed nothing, apart from the odd footprint in the clay.", "es": "Hacer ladrillos se consideraba parte del campo, un negocio decente para una familia de senadores, y muchos dueños nombrados en los sellos son mujeres. El sello, puesto en la arcilla húmeda, podía dar la finca, el capataz y los cónsules del año. Es un regalo para los arqueólogos, que fechan con él los edificios de Adriano, hasta el año 123, cuando de golpe se selló muchísimo. Los nombres de los capataces muestran cómo se organizaba el trabajo: algunos sellan primero como esclavos y después como libertos con trabajadores propios. Los que cavaban, cargaban y alimentaban el horno no firmaron nada, salvo alguna huella de pie en la arcilla." },
+          "wiki": { "en": "Domitia Lucilla", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "450",
+      "title": { "en": "Earth, poured and piled", "es": "Tierra vertida y apilada" },
+      "text": { "en": "On the Peruvian coast the Moche stacked adobes by the million. In the Chihuahuan Desert people poured whole walls of mud, and in Morocco they still ram them. Earth has many recipes.", "es": "En la costa del Perú los moches apilaron adobes por millones. En el desierto de Chihuahua vertían muros enteros de barro, y en Marruecos todavía los apisonan. La tierra tiene muchas recetas." },
+      "details": { "en": "Rome's concrete was one road among several. On Peru's coast, where it almost never rains, adobe goes back at least 5,100 years: at Los Morteros, in the Chao valley, builders used clay that El Niño floods had left behind. North Africa and Spain rammed earth between boards, called tabiya or tapia; many towers of the Alhambra are made of it. In 1790 the French builder François Cointeraux opened a school in Paris to teach the pisé of Lyon's farmers to everybody, and his booklets were read from Denmark to Australia. An earth wall costs little but sweat, keeps out heat, and goes back to the ground without a trace. In return it asks for company. Someone has to patch it after each wet season, and the job is easier with songs, food and neighbours. When people leave, or decide that mud is for the poor, the walls melt within a lifetime.", "es": "El concreto de Roma fue un camino entre varios. En la costa del Perú, donde casi nunca llueve, el adobe tiene al menos 5100 años: en Los Morteros, en el valle de Chao, usaron la arcilla que dejaban las inundaciones de El Niño. En el norte de África y en España se apisonaba tierra entre tablas, la tapia o tapial; de eso son muchas torres de la Alhambra. En 1790 el constructor francés François Cointeraux abrió en París una escuela para enseñar a todos el pisé de los campesinos de Lyon, y sus folletos se leyeron de Dinamarca a Australia. Un muro de tierra cuesta poco más que sudor, frena el calor y vuelve al suelo sin dejar rastro. A cambio pide compañía. Alguien tiene que remendarlo después de cada temporada de lluvias, y el trabajo es más llevadero con canciones, comida y vecinos. Cuando la gente se va, o decide que el barro es de pobres, los muros se deshacen en lo que dura una vida." },
+      "camera": { "lon": -50, "lat": 16, "zoom": 1.1 },
+      "places": [
+        {
+          "id": "huaca-del-sol-adobes",
+          "name": { "en": "The marked adobes of Huaca del Sol", "es": "Los adobes marcados de la Huaca del Sol" },
+          "at": [-78.9935, -8.1325],
+          "cat": "material",
+          "type": "structure",
+          "date": "450",
+          "country": "PER",
+          "place": { "en": "Moche valley, Trujillo, Peru", "es": "Valle de Moche, Trujillo, Perú" },
+          "text": { "en": "More than 100 million adobes went into this Moche pyramid. Over 100 different marks, a foot, a circle, a hand, seem to show which community delivered each batch.", "es": "En esta pirámide moche entraron más de 100 millones de adobes. Más de 100 marcas distintas, un pie, un círculo, una mano, parecen indicar qué comunidad entregó cada partida." },
+          "details": { "en": "The Moche built in tall columns side by side, like books on a shelf, each apparently the task of one group. The marks were pressed with a finger or a cane while the clay was wet. Archaeologists read them as a way of counting labour owed to the rulers: so many bricks from this village, so many from that one. In 1602 Spanish treasure hunters turned the Moche River against the pyramid to wash it open, and most of it was lost in the search for gold. What is left is still one of the largest things ever built of adobe.", "es": "Los moches construían en columnas altas, una al lado de otra, como libros en un estante, y cada una parece haber sido la tarea de un grupo. Las marcas se hacían con el dedo o con una caña en el barro fresco. Los arqueólogos las leen como una forma de contar el trabajo debido a los gobernantes: tantos adobes de esta aldea, tantos de aquella. En 1602, buscadores de tesoros españoles desviaron el río Moche contra la pirámide para abrirla, y casi toda se perdió en la busca del oro. Lo que queda sigue siendo una de las mayores obras de adobe que existen." },
+          "wiki": { "en": "Huaca del Sol", "es": "" }
+        },
+        {
+          "id": "paquime-poured-earth",
+          "name": { "en": "Poured walls of Paquimé", "es": "Los muros vertidos de Paquimé" },
+          "at": [-107.9475, 30.3664],
+          "cat": "technique",
+          "type": "site",
+          "date": "1250",
+          "until": "1450",
+          "country": "MEX",
+          "place": { "en": "Casas Grandes, Chihuahua, Mexico", "es": "Casas Grandes, Chihuahua, México" },
+          "text": { "en": "Here nobody made bricks. Wet earth was packed into forms and left to set, layer on layer, for houses several floors high with drains and pens for breeding macaws.", "es": "Aquí nadie hacía ladrillos. La tierra húmeda se echaba en moldes y se dejaba secar, capa sobre capa, para casas de varios pisos con desagües y corrales donde criaban guacamayas." },
+          "details": { "en": "Paquimé was a trading town of a few thousand people between about 1200 and 1450, in touch with the Pueblo peoples to the north and with Mesoamerica to the south. Walls were thick at the bottom, plastered and painted, with low T-shaped doorways that make you stoop and enter head first: easy to defend, and good at keeping heat in. Channels brought water from a spring. A fire and an attack may have ended it. Without roofs, poured earth goes back to the soil, and today's caretakers coat the ruins with fresh mud each year.", "es": "Paquimé fue un pueblo comerciante de unos miles de habitantes entre 1200 y 1450 aproximadamente, en contacto con los pueblo del norte y con Mesoamérica al sur. Los muros eran gruesos abajo, revocados y pintados, con puertas bajas en forma de T que obligan a agacharse y entrar con la cabeza por delante: fáciles de defender y buenas para guardar el calor. Unos canales traían agua de un manantial. Quizá acabaron con ella un incendio y un ataque. Sin techo, la tierra vuelve a la tierra, y quienes la cuidan hoy cubren las ruinas con barro nuevo cada año." },
+          "facts": [
+            {
+              "label": { "en": "Walls", "es": "Paredes" },
+              "value": { "en": "Poured earth, up to about 1.4 m thick", "es": "Tierra vertida, de hasta 1,4 m de grueso" }
+            },
+            {
+              "label": { "en": "Roof", "es": "Techo" },
+              "value": { "en": "Pine beams, sticks and packed earth", "es": "Vigas de pino, varas y tierra apisonada" }
+            },
+            {
+              "label": { "en": "Answer to", "es": "Responde a" },
+              "value": { "en": "Desert heat, winter cold and raids", "es": "El calor del desierto, el frío del invierno y los ataques" }
+            }
+          ],
+          "whs": 560,
+          "wiki": { "en": "Casas Grandes", "es": "Paquimé" }
+        },
+        {
+          "id": "ait-benhaddou-pise",
+          "name": { "en": "Aït Benhaddou", "es": "Ait Ben Hadu" },
+          "at": [-7.129, 31.047],
+          "cat": "technique",
+          "type": "place",
+          "date": "1650",
+          "country": "MAR",
+          "place": { "en": "Near Ouarzazate, Morocco", "es": "Cerca de Uarzazat, Marruecos" },
+          "text": { "en": "A village of rammed-earth towers on the caravan road to Marrakesh. The oldest houses standing may date from the 17th century, but the method is far older, and still in use in the valleys nearby.", "es": "Un pueblo de torres de tierra apisonada en la ruta de las caravanas a Marrakech. Las casas más antiguas en pie podrían ser del siglo XVII, pero el método es mucho más viejo y sigue en uso en los valles cercanos." },
+          "details": { "en": "In southern Morocco a team of three or four, the master and his helpers, builds with one wooden form that climbs the wall. One fills, one treads, one beats, often singing to keep time. Lower walls are rammed earth; the tops are lighter mud brick set in lozenge patterns. Rain eats the walls from the top, so somebody must go up after every wet winter. That is the weak point: most families have moved across the river to concrete houses with a road and taps, and a mud tower without people lasts only a few decades. Filming crews have paid for part of the repairs.", "es": "En el sur de Marruecos, un equipo de tres o cuatro, el maestro y sus ayudantes, construye con un solo molde de madera que va trepando por el muro. Uno llena, otro pisa, otro golpea, a menudo cantando para llevar el ritmo. Abajo los muros son de tierra apisonada; arriba, de adobe más liviano con dibujos de rombos. La lluvia come los muros desde lo alto, y alguien tiene que subir después de cada invierno lluvioso. Ahí está el punto débil: casi todas las familias se mudaron al otro lado del río, a casas de cemento con calle y agua corriente, y una torre de barro sin gente dura unas pocas décadas. Los rodajes de películas pagaron parte de las reparaciones." },
+          "facts": [
+            {
+              "label": { "en": "Walls", "es": "Paredes" },
+              "value": { "en": "Rammed earth below, mud brick above", "es": "Tierra apisonada abajo, adobe arriba" }
+            },
+            {
+              "label": { "en": "Roof", "es": "Techo" },
+              "value": { "en": "Flat: palm or poplar beams, reeds, beaten earth", "es": "Plano: vigas de palma o álamo, cañas y tierra apisonada" }
+            },
+            {
+              "label": { "en": "Built by", "es": "Quién la construye" },
+              "value": { "en": "A master and two or three helpers", "es": "Un maestro y dos o tres ayudantes" }
+            },
+            {
+              "label": { "en": "Answer to", "es": "Responde a" },
+              "value": { "en": "Desert heat, cold nights, thieves", "es": "Calor del desierto, noches frías y ladrones" }
+            }
+          ],
+          "whs": 444,
+          "wiki": { "en": "Aït Benhaddou", "es": "Ksar de Ait Ben Hadu" }
+        }
+      ]
+    },
+    {
+      "date": "711",
+      "title": { "en": "Wood that gives in an earthquake", "es": "Madera que cede en los temblores" },
+      "text": { "en": "Carpenters in China, Korea and Japan learned to stack hundreds of loose-fitting brackets under a roof. The joints slide and rub when the ground shakes, and the building sways instead of snapping.", "es": "Los carpinteros de China, Corea y Japón aprendieron a apilar cientos de ménsulas que encajan sin pegamento bajo el techo. Cuando tiembla, las uniones se deslizan y rozan, y el edificio se mece en vez de partirse." },
+      "details": { "en": "The Chinese name is 'dougong': blocks and arms of wood locked together like a puzzle, spreading the weight of a heavy tiled roof to the tops of the columns. Columns stand on stones, not in the ground, where they would rot. Nothing is rigid, so the shaking is spent as friction in a thousand small movements. In 1103 the court official Li Jie printed the rules in the 'Yingzao Fashi', a manual that gives sizes for every timber in eight grades and the days of work each task should take, partly to stop builders cheating on public contracts. It is a different answer from the stone vault, not a lesser one. Wood can also be replaced piece by piece, so a hall may be 1,300 years old and still have new parts. Its enemy is fire: most of the great halls of Chang'an, Kaifeng and Nara were lost to it.", "es": "En chino se llama «dougong»: bloques y brazos de madera trabados como un rompecabezas, que reparten el peso de un techo de tejas sobre las columnas. Las columnas se apoyan en piedras, no se clavan en la tierra, donde se pudrirían. Nada es rígido, y el temblor se gasta en el roce de mil movimientos pequeños. En 1103 el funcionario Li Jie imprimió las reglas en el «Yingzao Fashi», un manual que da la medida de cada madera en ocho categorías y los días de trabajo que pide cada tarea, en parte para que los contratistas no hicieran trampa en las obras públicas. Es otra respuesta, no una inferior a la bóveda de piedra. Además, la madera se cambia pieza por pieza, y un salón puede tener 1300 años y partes nuevas. Su enemigo es el fuego: así se perdieron casi todos los grandes salones de Chang'an, Kaifeng y Nara." },
+      "camera": { "lon": 126.5, "lat": 37, "zoom": 4.1 },
+      "places": [
+        {
+          "id": "horyu-ji-pagoda",
+          "name": { "en": "The pagoda of Horyu-ji", "es": "La pagoda de Horyu-ji" },
+          "at": [135.7346, 34.6147],
+          "cat": "technique",
+          "type": "structure",
+          "date": "711",
+          "country": "JPN",
+          "place": { "en": "Ikaruga, Nara, Japan", "es": "Ikaruga, Nara, Japón" },
+          "text": { "en": "Among the oldest wooden buildings standing: a five-storey pagoda rebuilt by about 711. Its central pillar was felled, tree rings say, in 594. It has come through some 1,300 years of earthquakes.", "es": "Uno de los edificios de madera más antiguos en pie: una pagoda de cinco pisos rehecha hacia 711. Su pilar central se taló, según los anillos, en 594. Ha pasado por unos 1300 años de terremotos." },
+          "details": { "en": "Each floor of the pagoda sits on the one below like a stack of hats, not nailed to it, and wobbles its own way. When one storey leans left, the next leans right. The tall pillar in the middle isn't there to hold the floors up; engineers think it keeps them from going too far. The builders chose slow-grown hinoki cypress and kept each piece facing the way it had grown, sunny side to the south. Tsunekazu Nishioka, a carpenter whose family looked after the temple for generations, used to say that you should buy the mountain, not the tree.", "es": "Cada piso de la pagoda se apoya en el de abajo como una pila de sombreros, sin clavarse, y se mueve a su manera. Cuando uno se inclina a la izquierda, el siguiente se inclina a la derecha. El pilar alto del centro no sostiene los pisos; los ingenieros creen que evita que se vayan demasiado lejos. Eligieron ciprés hinoki de crecimiento lento y pusieron cada pieza mirando hacia donde había crecido, con el lado del sol al sur. Tsunekazu Nishioka, un carpintero cuya familia cuidó el templo durante generaciones, solía decir que hay que comprar la montaña, no el árbol." },
+          "how": { "en": "Hinoki cypress split and shaped with adze and spear plane, joined with mortises, wedges and brackets", "es": "Ciprés hinoki partido y labrado con azuela y cepillo de lanza, unido con cajas, cuñas y ménsulas" },
+          "whs": 660,
+          "wiki": { "en": "Hōryū-ji", "es": "Hōryū-ji" }
+        },
+        {
+          "id": "foguang-temple-hall",
+          "name": { "en": "The East Hall of Foguang Temple", "es": "El salón este del templo Foguang" },
+          "at": [113.3872, 38.8692],
+          "cat": "technique",
+          "type": "structure",
+          "date": "857",
+          "country": "CHN",
+          "place": { "en": "Mount Wutai, Shanxi, China", "es": "Monte Wutai, Shanxi, China" },
+          "text": { "en": "Brackets as tall as half a column carry the deep eaves of this Tang dynasty hall of 857. An inscription on a beam names the woman who gave the money: Ning Gongyu.", "es": "Unas ménsulas tan altas como media columna sostienen los grandes aleros de este salón de la dinastía Tang, del año 857. Una inscripción en una viga nombra a la mujer que lo pagó: Ning Gongyu." },
+          "details": { "en": "In 1937 many scholars believed that no building of the Tang age survived in China. The architects Lin Huiyin and Liang Sicheng didn't accept it. They followed a clue in a cave painting to Mount Wutai, by train, by mule and on foot, and crawled into the roof through centuries of bat droppings to measure it. Lin made out the faded ink of Ning Gongyu's name under a beam and matched it with a stone pillar outside. War with Japan broke out within days. An older but much smaller hall, at Nanchan Temple, was recognised later, not far away.", "es": "En 1937 muchos estudiosos creían que en China no quedaba en pie ningún edificio de la época Tang. Los arquitectos Lin Huiyin y Liang Sicheng no se conformaron. Siguieron la pista de una pintura rupestre hasta el monte Wutai, en tren, en mula y a pie, y se arrastraron por el techo entre siglos de guano de murciélago para medirlo. Lin leyó en la tinta borrosa de una viga el nombre de Ning Gongyu y lo halló también en un pilar de piedra de afuera. La guerra con Japón estalló en pocos días. Más tarde se reconoció, no muy lejos, un salón más antiguo pero mucho menor, el del templo Nanchan." },
+          "whs": 1279,
+          "wiki": { "en": "Foguang Temple", "es": "Templo Foguang" }
+        },
+        {
+          "id": "yingxian-pagoda",
+          "name": { "en": "The wooden pagoda of Yingxian", "es": "La pagoda de madera de Yingxian" },
+          "at": [113.1818, 39.565],
+          "cat": "technique",
+          "type": "structure",
+          "date": "1056",
+          "country": "CHN",
+          "place": { "en": "Yingxian, Shanxi, China", "es": "Yingxian, Shanxi, China" },
+          "text": { "en": "67 metres of timber, with more than 50 kinds of bracket and no nails in the frame. Built in 1056 under the Khitan Liao dynasty, it has stood through earthquakes and even shellfire.", "es": "67 metros de madera, con más de 50 tipos de ménsula y sin clavos en la estructura. La levantó en 1056 la dinastía Liao, de los kitán, y ha resistido terremotos y hasta cañonazos." },
+          "details": { "en": "From outside you count five storeys, but there are nine: between them hide four low floors braced with diagonals, which work like stiff rings around a barrel. That is the secret of its strength. In 1926, soldiers in a civil war fired some 200 shells at it. In the 1930s well-meaning locals took out many of the braces and mud walls to put in windows, and the tower began to twist. The second storey now leans visibly. Engineers have argued for decades over the cure: take it apart, hoist the top, or prop it up and leave it be.", "es": "Desde afuera se cuentan cinco pisos, pero hay nueve: entre ellos se esconden cuatro plantas bajas con diagonales, que funcionan como los aros de un barril. Ese es el secreto de su fuerza. En 1926, en una guerra civil, los soldados le dispararon unos 200 proyectiles. En la década de 1930, vecinos bienintencionados quitaron muchas diagonales y tabiques de barro para poner ventanas, y la torre empezó a torcerse. Hoy la segunda planta se inclina a simple vista. Los ingenieros llevan décadas discutiendo el remedio: desarmarla, levantar la parte alta, o apuntalarla y dejarla en paz." },
+          "size": { "en": "67.3 m high", "es": "67,3 m de alto" },
+          "wiki": { "en": "Pagoda of Fogong Temple", "es": "Pagoda Sakyamuni del templo Fogong" }
+        },
+        {
+          "id": "ise-shrine-rebuilding",
+          "name": { "en": "The shrine rebuilt every 20 years", "es": "El santuario que se rehace cada 20 años" },
+          "at": [136.7255, 34.455],
+          "cat": "technique",
+          "type": "structure",
+          "date": "690",
+          "country": "JPN",
+          "place": { "en": "Ise, Mie, Japan", "es": "Ise, Mie, Japón" },
+          "text": { "en": "Every 20 years carpenters build the great shrine of Ise again, on the plot next door, and take down the old one. It has been done 62 times, last in 2013. The next is due in 2033.", "es": "Cada 20 años los carpinteros levantan de nuevo el gran santuario de Ise, en el terreno de al lado, y desarman el viejo. Se ha hecho 62 veces, la última en 2013. La próxima toca en 2033." },
+          "details": { "en": "Is it old or new? Both: the design goes back at least to 690, the wood is a few years old. The rhythm keeps the craft alive, since a carpenter may help as a beginner, lead as a master and advise as an elder. The new shrine takes about 10,000 cypress trees, grown for the purpose, and the old timbers go to other shrines. Japan's temple carpenters have a long memory. The firm Kongo Gumi, founded in Osaka by a builder invited from Korea, traces itself to 578; it ran as a family business for some 1,400 years, until debts pushed it into a larger company in 2006.", "es": "¿Es viejo o nuevo? Las dos cosas: el diseño viene por lo menos del año 690, la madera tiene unos pocos años. Ese ritmo mantiene vivo el oficio, porque un carpintero puede ayudar de aprendiz, dirigir de maestro y aconsejar de viejo. El santuario nuevo pide unos 10 000 cipreses, plantados para eso, y las maderas viejas pasan a otros santuarios. Los carpinteros de templos de Japón tienen la memoria larga. La empresa Kongo Gumi, fundada en Osaka por un constructor invitado de Corea, dice venir del año 578; fue un negocio familiar durante unos 1400 años, hasta que las deudas la llevaron a una empresa mayor en 2006." },
+          "facts": [
+            {
+              "label": { "en": "Walls", "es": "Paredes" },
+              "value": { "en": "Unpainted cypress planks between posts set in the ground", "es": "Tablas de ciprés sin pintar entre postes clavados en la tierra" }
+            },
+            {
+              "label": { "en": "Roof", "es": "Techo" },
+              "value": { "en": "Thick miscanthus thatch", "es": "Paja gruesa de miscanto" }
+            },
+            {
+              "label": { "en": "Lasts", "es": "Cuánto dura" },
+              "value": { "en": "20 years, by rule", "es": "20 años, por norma" }
+            }
+          ],
+          "wiki": { "en": "Ise Shrine", "es": "Santuario de Ise" }
+        }
+      ]
+    },
+    {
+      "date": "1174",
+      "title": { "en": "Masters and their teams", "es": "Los maestros y sus cuadrillas" },
+      "text": { "en": "There were no architects with offices. A master mason drew full-size lines on a plaster floor, hired the crew, tested the lime and climbed the scaffold. Some climbed once too often.", "es": "No había arquitectos con oficina. Un maestro cantero trazaba líneas de tamaño real en un piso de yeso, contrataba la cuadrilla, probaba la cal y subía al andamio. Alguno subió una vez de más." },
+      "details": { "en": "Building was learned by doing it, over years, under somebody who could sack you. In Europe apprentices became journeymen, moved from site to site, and lived by the rules of a lodge, the workshop beside the church. They kept some knowledge to themselves, and cut a personal mark on each stone, often because they were paid by the piece. In West Africa the masons of Djenné have their own association, the barey ton, whose masters are also thought to hold spells that keep a building safe. In the Andes the Inca state called people up by turns to quarry and haul. In Samarkand, Timur simply took the craftsmen he wanted from the cities he had conquered. Women are rarely named, though accounts from Spain, France and Germany pay them, less than men, for carrying water, lime and stones. In winter work stopped: walls were covered with straw and dung against the frost, and the crew went unpaid.", "es": "A construir se aprendía haciéndolo, durante años, a las órdenes de alguien que te podía echar. En Europa el aprendiz pasaba a oficial, iba de obra en obra y vivía según las reglas de la logia, el taller al lado de la iglesia. Guardaban en secreto algunos saberes y tallaban una marca personal en cada piedra, muchas veces porque cobraban por pieza. En África occidental, los albañiles de Djenné tienen su propia asociación, el barey ton, y de sus maestros se cree que también conocen conjuros para proteger un edificio. En los Andes, el Estado inca convocaba a la gente por turnos para sacar y arrastrar piedra. En Samarcanda, Timur simplemente se llevó de las ciudades conquistadas a los artesanos que quería. A las mujeres casi no se las nombra, aunque cuentas de España, Francia y Alemania les pagan, menos que a los hombres, por cargar agua, cal y piedras. En invierno se paraba: los muros se tapaban con paja y estiércol contra la helada, y la cuadrilla no cobraba." },
+      "camera": { "lon": -18, "lat": 30, "zoom": 1 },
+      "moves": [
+        {
+          "side": "forced",
+          "path": [[36.29, 33.51], [40.5, 35.0], [46.3, 35.6], [52.5, 36.0], [59.6, 36.4], [63.8, 38.6], [66.97, 39.65]],
+          "by": "land",
+          "label": { "en": "Craftsmen taken from Damascus", "es": "Artesanos llevados de Damasco" }
+        },
+        {
+          "side": "forced",
+          "path": [[77.2, 28.65], [73.5, 31.5], [70.5, 33.9], [69.1, 34.6], [67.9, 37.0], [66.97, 39.65]],
+          "by": "land",
+          "label": { "en": "and from Delhi", "es": "y de Delhi" }
+        }
+      ],
+      "places": [
+        {
+          "id": "william-of-sens",
+          "name": { "en": "William of Sens", "es": "Guillermo de Sens" },
+          "at": [1.083, 51.2798],
+          "cat": "person",
+          "type": "person",
+          "date": "1174",
+          "place": { "en": "Canterbury, England", "es": "Canterbury, Inglaterra" },
+          "text": { "en": "The French master hired to rebuild Canterbury's burnt choir. In 1178 he fell some 15 metres when the scaffold gave way. He went on directing the work from his bed, then had to go home.", "es": "El maestro francés contratado para rehacer el coro quemado de Canterbury. En 1178 cayó unos 15 metros al ceder el andamio. Siguió dirigiendo la obra desde la cama, hasta que tuvo que volver a su país." },
+          "details": { "en": "We know him because a monk, Gervase, wrote a diary of the building. After the fire of 1174 the monks asked several masters for advice, and they disagreed. William won them over, inspected the ruin carefully and broke the bad news slowly: nearly everything had to come down. He brought stone by sea from Caen, made wooden templates for the stonecutters and designed machines to load and unload the ships. On his fifth year at work he was preparing the great vault when beams broke beneath his feet. Another William, 'the Englishman', small in body but skilled in many crafts, finished the job.", "es": "Lo conocemos porque un monje, Gervasio, escribió un diario de la obra. Después del incendio de 1174, los monjes consultaron a varios maestros, que no se pusieron de acuerdo. Guillermo los convenció, revisó las ruinas con cuidado y les fue dando de a poco la mala noticia: había que derribar casi todo. Trajo piedra por mar desde Caen, hizo plantillas de madera para los canteros y diseñó máquinas para cargar y descargar los barcos. En su quinto año de trabajo preparaba la gran bóveda cuando se rompieron las vigas bajo sus pies. La terminó otro Guillermo, «el Inglés», pequeño de cuerpo pero hábil en muchos oficios." },
+          "whs": 496,
+          "wiki": { "en": "William of Sens", "es": "Guillermo de Sens" }
+        },
+        {
+          "id": "gdansk-crane",
+          "name": { "en": "The treadwheel crane of Gdańsk", "es": "La grúa de rueda de Gdansk" },
+          "at": [18.6575, 54.3508],
+          "cat": "technique",
+          "type": "structure",
+          "date": "1444",
+          "country": "POL",
+          "place": { "en": "Gdańsk, Poland", "es": "Gdansk, Polonia" },
+          "text": { "en": "Men walked inside big wooden wheels to hoist ships' masts, barrels and millstones. Up to four tonnes could be raised 11 metres, on leg power alone.", "es": "Unos hombres caminaban dentro de grandes ruedas de madera para izar mástiles, barriles y piedras de molino. Se podían subir hasta cuatro toneladas a 11 metros, solo con la fuerza de las piernas." },
+          "details": { "en": "Treadwheels vanished from Europe with Rome and came back in the 13th century, on ports and cathedral roofs. A few original ones still sit above church vaults in England, France and Germany, because the easiest thing was to leave them there. Walking the wheel was steady, dull and dangerous work: there was usually no good brake, and if the load ran away the wheel spun with the men inside. Some accounts say blind men were hired for it, as they would not be frightened by the height. The crane at Gdańsk doubled as a town gate. It burned in 1945 and was rebuilt with its great wheels.", "es": "Las grúas de rueda desaparecieron de Europa con Roma y volvieron en el siglo XIII, en puertos y techos de catedrales. Todavía quedan algunas originales sobre las bóvedas de iglesias de Inglaterra, Francia y Alemania, porque lo más fácil fue dejarlas ahí. Caminar en la rueda era un trabajo parejo, aburrido y peligroso: casi nunca había un buen freno, y si la carga se escapaba la rueda giraba con los hombres dentro. Algunas crónicas dicen que contrataban a ciegos, porque no los asustaba la altura. La grúa de Gdansk era también una puerta de la ciudad. Se quemó en 1945 y se rehízo con sus grandes ruedas." },
+          "wiki": { "en": "Żuraw", "es": "" }
+        },
+        {
+          "id": "samarkand-craftsmen",
+          "name": { "en": "Craftsmen taken to Samarkand", "es": "Artesanos llevados a Samarcanda" },
+          "at": [66.975, 39.6547],
+          "cat": "person",
+          "type": "event",
+          "date": "1400",
+          "country": "UZB",
+          "place": { "en": "Samarkand, Uzbekistan", "es": "Samarcanda, Uzbekistán" },
+          "text": { "en": "As he conquered, Timur spared skilled people and marched them home. Tile-makers from Iran, glass-blowers from Damascus and stonemasons from Delhi built his capital, and most never went back.", "es": "Al conquistar, Timur perdonaba a los artesanos y se los llevaba. Azulejeros de Irán, vidrieros de Damasco y canteros de Delhi construyeron su capital, y casi ninguno volvió a su tierra." },
+          "details": { "en": "The Spanish envoy Ruy González de Clavijo, who visited in 1404, wrote that so many had been brought, of so many nations, that the city couldn't hold them and they camped under trees and in caves outside. He watched Timur order a gateway pulled down because it was too low, and have it rebuilt at speed, throwing meat and coins down to the workmen he liked. The hurry shows: the vast mosque called Bibi-Khanym began to crack within a few years. Yet the blend of their skills, above all glazed tile in turquoise and deep blue, spread afterwards to Herat, Isfahan, Bukhara and Mughal India.", "es": "El embajador castellano Ruy González de Clavijo, que llegó en 1404, escribió que habían traído a tantos, y de tantas naciones, que no cabían en la ciudad y vivían bajo los árboles y en cuevas. Vio a Timur mandar derribar un portal porque era bajo y rehacerlo a toda prisa, mientras echaba carne y monedas a los obreros que le gustaban. El apuro se nota: la enorme mezquita de Bibi Janum empezó a rajarse a los pocos años. Pero la mezcla de sus oficios, sobre todo el azulejo vidriado turquesa y azul profundo, se extendió después a Herat, Isfahán, Bujará y la India mogol." },
+          "whs": 603,
+          "wiki": { "en": "Samarkand", "es": "Samarcanda" }
+        },
+        {
+          "id": "inca-stonemasons",
+          "name": { "en": "The stonemasons of Cusco", "es": "Los canteros del Cusco" },
+          "at": [-71.9822, -13.5079],
+          "cat": "technique",
+          "type": "structure",
+          "date": "1450",
+          "country": "PER",
+          "place": { "en": "Sacsayhuamán, Cusco, Peru", "es": "Sacsayhuamán, Cusco, Perú" },
+          "text": { "en": "Blocks of over 100 tonnes, each a different shape, fitted without mortar so that a sheet of paper won't go in. In an earthquake the stones dance and settle back.", "es": "Bloques de más de 100 toneladas, cada uno de otra forma, ajustados sin mezcla hasta que no entra una hoja de papel. En un terremoto las piedras bailan y vuelven a su lugar." },
+          "details": { "en": "Families owed the Inca state a share of labour, the mit'a, and in return were fed and given maize beer from state stores. A chronicler, Pedro Cieza de León, was told of 20,000 men working by turns: some cutting, some hauling with ropes of hide and grass, others digging foundations. There was no iron. The masons pounded with river cobbles harder than the wall, set a stone, saw where it touched, lifted it and pounded again. The quake of 1650 brought down much of Spanish Cusco and left most Inca walls standing. The Spaniards had already carted off Sacsayhuamán's smaller stones to build their houses.", "es": "Las familias debían al Estado inca un turno de trabajo, la mita, y a cambio recibían comida y chicha de los depósitos. Al cronista Pedro Cieza de León le hablaron de 20 000 hombres por turnos: unos cortaban, otros arrastraban con sogas de cuero y de paja, otros abrían los cimientos. No había hierro. Los canteros golpeaban con cantos de río más duros que el muro, ponían la piedra, miraban dónde tocaba, la levantaban y volvían a golpear. El terremoto de 1650 tiró buena parte del Cusco español y dejó en pie casi todos los muros incas. Para entonces los españoles ya se habían llevado las piedras más chicas de Sacsayhuamán para hacer sus casas." },
+          "whs": 273,
+          "wiki": { "en": "Inca architecture", "es": "Arquitectura incaica" }
+        },
+        {
+          "id": "djenne-masons",
+          "name": { "en": "The masons of Djenné", "es": "Los albañiles de Djenné" },
+          "at": [-4.5553, 13.9054],
+          "cat": "technique",
+          "type": "structure",
+          "date": "1907",
+          "country": "MLI",
+          "place": { "en": "Djenné, Mali", "es": "Djenné, Malí" },
+          "text": { "en": "Each year the whole town replasters the great mud mosque in a day. Boys tread the mud, girls and women carry water, young men race up palm-wood spikes with baskets, and the masters watch.", "es": "Una vez al año todo el pueblo revoca en un día la gran mezquita de barro. Los chicos pisan el barro, las mujeres llevan agua, los jóvenes trepan con canastos por los palos de palmera y los maestros vigilan." },
+          "details": { "en": "The mosque we see was built in 1906-07 by the town's masons, led by Ismaila Traoré, on the site of a much older one, with labour the French colonial administration imposed. Each family in Djenné has its own mason, almost like a family doctor, who knows the house and passes it on to his son or apprentice. The plaster is river mud mixed with rice husks and left to rot for weeks: it stinks, and it works. The palm sticks jutting from the walls are a permanent scaffold. War in central Mali has made materials dearer, and the town is on UNESCO's list of heritage in danger, but the plastering goes on.", "es": "La mezquita actual la hicieron en 1906 y 1907 los albañiles del pueblo, dirigidos por Ismaila Traoré, en el lugar de otra mucho más antigua, con mano de obra que impuso la administración colonial francesa. Cada familia de Djenné tiene su albañil, casi como un médico de cabecera, que conoce la casa y se la pasa a su hijo o a su aprendiz. El revoque es barro del río con cáscara de arroz, que se deja pudrir semanas: apesta, y funciona. Los palos de palmera que salen de los muros son un andamio permanente. La guerra en el centro de Malí encarece los materiales, y la ciudad está en la lista de patrimonio en peligro de la UNESCO, pero el revoque sigue." },
+          "facts": [
+            {
+              "label": { "en": "Walls", "es": "Paredes" },
+              "value": { "en": "Mud brick, plastered with mud and rice husks", "es": "Adobe, revocado con barro y cáscara de arroz" }
+            },
+            {
+              "label": { "en": "Built by", "es": "Quién la construye" },
+              "value": { "en": "The masons' association, with everybody helping", "es": "La asociación de albañiles, con ayuda de todos" }
+            },
+            {
+              "label": { "en": "Lasts", "es": "Cuánto dura" },
+              "value": { "en": "As long as it is replastered every year", "es": "Mientras se revoque cada año" }
+            }
+          ],
+          "whs": 116,
+          "wiki": { "en": "Great Mosque of Djenné", "es": "Gran Mezquita de Djenné" }
+        }
+      ]
+    },
+    {
+      "date": "1792",
+      "title": { "en": "Built by people who weren't free", "es": "Construido por gente sin libertad" },
+      "text": { "en": "From Washington to Sydney, many famous walls were raised by enslaved people and convicts. Their names were seldom written down, but their fingerprints are in the bricks.", "es": "De Washington a Sídney, muchos muros famosos los levantaron personas esclavizadas y presidiarios. Casi nunca se anotaron sus nombres, pero sus huellas digitales están en los ladrillos." },
+      "details": { "en": "The trade in human beings was also a trade in builders. Enslaved Africans brought skills with them, in iron, wood, earth and thatch, and learned others by force. In colonial Brazil they rammed the earth walls and carried the stone of churches paid for with gold that other enslaved people had dug. In the southern United States whole towns were built this way: owners rented out carpenters, masons and brickmakers by the year and pocketed the wages. In brick museums in Charleston and Savannah you can put a thumb into the print of someone who turned a wet brick 200 years ago, sometimes a child. Britain sent convicts, and used them in New South Wales, Bermuda and Gibraltar. States still did it in the 20th century, in camps from Siberia to Nazi-run Europe. A building doesn't say who made it. Somebody has to look in the account books.", "es": "El comercio de seres humanos fue también un comercio de constructores. Los africanos esclavizados traían saberes de hierro, madera, tierra y paja, y aprendieron otros a la fuerza. En el Brasil colonial apisonaron los muros de tierra y cargaron las piedras de iglesias pagadas con el oro que otros esclavizados habían sacado. En el sur de Estados Unidos se hicieron así ciudades enteras: los dueños alquilaban por año a carpinteros, albañiles y ladrilleros, y se quedaban con el sueldo. En Charleston y Savannah se puede poner el pulgar en la huella de quien dio vuelta un ladrillo húmedo hace 200 años, a veces un niño. Gran Bretaña usó presidiarios en Nueva Gales del Sur, Bermudas y Gibraltar. En el siglo XX todavía lo hicieron algunos Estados, en campos de Siberia y de la Europa ocupada por los nazis. Un edificio no dice quién lo hizo. Alguien tiene que mirar los libros de cuentas." },
+      "camera": { "lon": -123, "lat": -21, "zoom": 1 },
+      "places": [
+        {
+          "id": "aleijadinho-ouro-preto",
+          "name": { "en": "Aleijadinho and Ouro Preto", "es": "El Aleijadinho y Ouro Preto" },
+          "at": [-43.5033, -20.3868],
+          "cat": "person",
+          "type": "person",
+          "date": "1766",
+          "life": ["1738", "1814-11-18"],
+          "country": "BRA",
+          "place": { "en": "Ouro Preto, Minas Gerais, Brazil", "es": "Ouro Preto, Minas Gerais, Brasil" },
+          "text": { "en": "Brazil's great colonial architect and sculptor was the son of a Portuguese builder and an enslaved African woman. The church of São Francisco de Assis is his masterpiece.", "es": "El gran arquitecto y escultor del Brasil colonial era hijo de un constructor portugués y de una africana esclavizada. La iglesia de São Francisco de Assis es su obra maestra." },
+          "details": { "en": "Antônio Francisco Lisboa was freed at birth by his father, a master carpenter, and trained on his sites. As a man of African descent he met limits: signing contracts and getting paid on equal terms were a struggle. In middle age an illness, never identified for certain, ruined his hands and feet and gave him the nickname 'little cripple'. By his first biographer's account he went on carving with chisels tied to his wrists, and the enslaved craftsmen of his workshop, Maurício, Agostinho and Januário, carried him to work. The town's steep streets of white walls and soapstone were built mostly by enslaved hands, with gold from the mines below.", "es": "A Antônio Francisco Lisboa lo liberó al nacer su padre, un maestro carpintero, y aprendió en sus obras. Por ser descendiente de africanos tropezó con límites: firmar contratos y cobrar lo mismo que otros le costaba una pelea. En la madurez, una enfermedad nunca identificada con certeza le destruyó manos y pies y le dio el apodo de «lisiadito». Según su primer biógrafo siguió tallando con los cinceles atados a las muñecas, y los artesanos esclavizados de su taller, Maurício, Agostinho y Januário, lo llevaban cargado a trabajar. Las calles empinadas de muros blancos y piedra jabón las hicieron sobre todo manos esclavizadas, con el oro de las minas de abajo." },
+          "whs": 124,
+          "wiki": { "en": "Aleijadinho", "es": "Aleijadinho" }
+        },
+        {
+          "id": "sydney-brickfields",
+          "name": { "en": "Convict bricks, shells for lime", "es": "Ladrillos de presos, cal de conchas" },
+          "at": [151.206, -33.879],
+          "cat": "material",
+          "type": "site",
+          "date": "1788",
+          "country": "AUS",
+          "place": { "en": "Brickfield Hill, Sydney, Australia", "es": "Brickfield Hill, Sídney, Australia" },
+          "text": { "en": "Weeks after Britain landed its prisoners on Gadigal land, a convict brickmaker, James Bloodsworth, had them digging clay. Men were harnessed to the brick carts in place of horses.", "es": "Semanas después de que Gran Bretaña desembarcara a sus presos en tierra gadigal, un ladrillero convicto, James Bloodsworth, los tenía sacando arcilla. A los carros de ladrillos ataban hombres en lugar de caballos." },
+          "details": { "en": "The colony had clay but no limestone, and a brick wall needs mortar. So lime was made by burning shells: oysters gathered along the harbour, and the great mounds of shells that Gadigal and other Aboriginal families had built up over thousands of years of meals. Those middens held hearths, tools and burials. Convict women were sent to collect the shells, the kilns smoked, and the oldest record of life on the harbour went into the walls of the town. Mortar in Sydney's early buildings still shows flecks of white shell. Bloodsworth was pardoned and became the colony's master builder; he died poor in 1804 and was given a fine funeral.", "es": "La colonia tenía arcilla pero no caliza, y un muro de ladrillo necesita mezcla. La cal se hizo quemando conchas: ostras juntadas en la bahía y los grandes montículos de conchas que las familias gadigal y otras familias aborígenes habían formado en miles de años de comidas. Esos conchales guardaban fogones, herramientas y entierros. Mandaron a las presas a recoger las conchas, humearon los hornos, y el registro más antiguo de la vida en la bahía terminó en las paredes de la ciudad. En la mezcla de los primeros edificios de Sídney todavía se ven motas blancas de concha. A Bloodsworth lo indultaron y fue el maestro de obras de la colonia; murió pobre en 1804, con un gran funeral." },
+          "wiki": { "en": "Brickfield Hill", "es": "" }
+        },
+        {
+          "id": "white-house-builders",
+          "name": { "en": "Who built the White House", "es": "Quiénes hicieron la Casa Blanca" },
+          "at": [-77.0365, 38.8977],
+          "cat": "person",
+          "type": "structure",
+          "date": "1792",
+          "end": "1800",
+          "country": "USA",
+          "place": { "en": "Washington, D.C., United States", "es": "Washington D. C., Estados Unidos" },
+          "text": { "en": "Payrolls list enslaved carpenters called Peter, Ben, Harry and Daniel. The pay went to their owners. Enslaved people quarried the stone, sawed the wood and baked the bricks.", "es": "Las planillas de pago nombran a carpinteros esclavizados: Peter, Ben, Harry y Daniel. El dinero era para sus dueños. Personas esclavizadas sacaron la piedra, aserraron la madera y cocieron los ladrillos." },
+          "details": { "en": "The new capital was meant to be built by free workers from Europe, but too few came. The commissioners hired enslaved people by the year from planters in Maryland and Virginia instead. They cleared trees, dug clay on the site, fired bricks by the hundred thousand and cut sandstone at Aquia Creek, an unhealthy, snake-ridden island quarry, beside Scottish masons, Irish labourers and free Black workers. The same was true of the Capitol. Four of those carpenters belonged to James Hoban, the White House's architect. In 2016 Michelle Obama said it aloud: 'I wake up every morning in a house that was built by slaves.'", "es": "La nueva capital la iban a construir trabajadores libres de Europa, pero vinieron muy pocos. Los comisionados alquilaron entonces por año a personas esclavizadas de plantaciones de Maryland y Virginia. Talaron árboles, sacaron arcilla en el mismo terreno, cocieron ladrillos por cientos de miles y cortaron arenisca en Aquia Creek, una cantera malsana y llena de víboras, junto a canteros escoceses, peones irlandeses y trabajadores negros libres. Lo mismo pasó con el Capitolio. Cuatro de esos carpinteros eran propiedad de James Hoban, el arquitecto de la Casa Blanca. En 2016 Michelle Obama lo dijo en voz alta: «Me despierto cada mañana en una casa construida por esclavos»." },
+          "wiki": { "en": "White House", "es": "Casa Blanca" }
+        },
+        {
+          "id": "monticello-nailery",
+          "name": { "en": "The boys who made nails", "es": "Los niños que hacían clavos" },
+          "at": [-78.4532, 38.0086],
+          "cat": "material",
+          "type": "site",
+          "date": "1794",
+          "country": "USA",
+          "place": { "en": "Monticello, Virginia, United States", "es": "Monticello, Virginia, Estados Unidos" },
+          "text": { "en": "At Thomas Jefferson's plantation, enslaved boys aged 10 to 16 hammered out up to 10,000 nails a day. He weighed the iron each boy used, to see who wasted it.", "es": "En la plantación de Thomas Jefferson, niños esclavizados de 10 a 16 años forjaban hasta 10 000 clavos por día. Él pesaba el hierro que usaba cada uno, para ver quién lo desperdiciaba." },
+          "details": { "en": "The author of 'all men are created equal' opened the nailery to earn cash when his fields were tired. A dozen or so boys stood at the fires from dawn until dark, repeating the same dozen blows. The quick ones got extra meat or a new suit of clothes; some were whipped for being late or slow. Among the nail boys were Joseph Fossett and Burwell Colbert, who later became skilled blacksmith and butler, and Isaac Granger Jefferson, who told his story in the 1840s. At about the same time, machines that cut nails from iron plate were being patented in New England. Within a generation the hand-made nail was finished as a trade.", "es": "El autor de «todos los hombres son creados iguales» abrió la clavería para tener dinero cuando sus campos estaban cansados. Una docena de chicos trabajaba junto al fuego del alba a la noche, repitiendo los mismos doce golpes. Los rápidos recibían más carne o ropa nueva; a algunos los azotaban por llegar tarde o ir lento. Entre ellos estaban Joseph Fossett y Burwell Colbert, después herrero y mayordomo, e Isaac Granger Jefferson, que contó su historia en la década de 1840. Por esos años se patentaban en Nueva Inglaterra máquinas que cortaban clavos de una plancha de hierro. En una generación, el clavo hecho a mano dejó de ser un oficio." },
+          "whs": 442,
+          "wiki": { "en": "Monticello", "es": "Monticello" }
+        }
+      ]
+    },
+    {
+      "date": "1797",
+      "title": { "en": "Frames against fire and shaking", "es": "Armazones contra el fuego y los temblores" },
+      "text": { "en": "Cotton mills with wooden floors burned like matchboxes. In 1797 a mill at Shrewsbury replaced its timbers with iron columns and beams, and the building that stands on a skeleton was born.", "es": "Las hilanderías con pisos de madera ardían como cajas de fósforos. En 1797 una fábrica de Shrewsbury cambió la madera por columnas y vigas de hierro: nacía el edificio que se sostiene en un esqueleto." },
+      "details": { "en": "For most of history walls did the carrying: the higher the house, the thicker the wall and the smaller the windows. A frame changes the bargain. It takes the load, and walls become curtains. Timber builders had known this for centuries, and in Lisbon, after the earthquake of 1755, engineers put cages of crossed timbers inside new houses so they would flex. Iron came into it with coke furnaces, which made cast iron cheap enough for the bridge that gave Ironbridge its name, in 1779. Cast iron is strong when squeezed and brittle when bent, and some early mills fell down without warning, on top of the people working in them. Rolled wrought iron and then steel solved that. Thin iron sheets had another future: rolled into waves, they became the roof that covers more of the poorer half of the world than any other.", "es": "Durante casi toda la historia el peso lo llevaron los muros: cuanto más alta la casa, más grueso el muro y más chicas las ventanas. Un armazón cambia el trato. Él carga y las paredes pasan a ser cortinas. Los carpinteros lo sabían desde hacía siglos, y en Lisboa, después del terremoto de 1755, los ingenieros metieron jaulas de maderas cruzadas en las casas nuevas para que cedieran sin caer. El hierro entró con los hornos de coque, que abarataron el fundido lo bastante para hacer el puente que dio nombre a Ironbridge, en 1779. El hierro fundido resiste si lo aprietan y se quiebra si lo doblan, y algunas fábricas se cayeron sin aviso sobre quienes trabajaban dentro. Lo resolvieron el hierro laminado y después el acero. La chapa fina tuvo otro destino: ondulada, se volvió el techo que más cubre a la mitad más pobre del mundo." },
+      "camera": { "lon": 62, "lat": 4, "zoom": 1.0 },
+      "moves": [
+        {
+          "side": "materials",
+          "path": [[0.6, 51.48], [1.5, 51.1], [-1.0, 50.35], [-5.8, 49.2], [-10.5, 44.0], [-17.0, 30.0], [-20.5, 12.0], [-12.0, -6.0], [5.0, -30.0], [17.0, -36.5], [45.0, -40.0], [90.0, -42.0], [130.0, -41.0], [142.8, -39.4], [144.55, -38.45], [144.9, -38.05]],
+          "by": "sea",
+          "label": { "en": "Iron houses to the goldfields, 1850s", "es": "Casas de hierro a la fiebre del oro, década de 1850" }
+        },
+        {
+          "side": "materials",
+          "path": [[-20.5, 12.0], [-14.5, 6.5], [-8.0, 3.8], [0.0, 4.8], [3.4, 6.25]],
+          "by": "sea",
+          "label": { "en": "Tin roofs to West Africa", "es": "Techos de chapa a África occidental" }
+        }
+      ],
+      "places": [
+        {
+          "id": "ditherington-flax-mill",
+          "name": { "en": "Ditherington Flax Mill", "es": "La hilandería de Ditherington" },
+          "at": [-2.725, 52.7203],
+          "cat": "technique",
+          "type": "structure",
+          "date": "1797",
+          "country": "GBR",
+          "place": { "en": "Shrewsbury, England", "es": "Shrewsbury, Inglaterra" },
+          "text": { "en": "The oldest iron-framed building in the world still standing, a grandparent of the skyscraper. Charles Bage gave it five floors on cast-iron columns, with brick arches between and no timber to burn.", "es": "El edificio con armazón de hierro más antiguo en pie, abuelo del rascacielos. Charles Bage le dio cinco plantas sobre columnas de hierro fundido, con arcos de ladrillo entre ellas y sin madera que arda." },
+          "details": { "en": "Flax dust floats and catches at a spark, and the owners had just lost a mill in Leeds to fire. Bage, a wine merchant with a gift for sums, worked out how thick each column had to be, one of the earliest such calculations for iron. Inside, the frame didn't make the work kinder. Many of the hands were children, some of them parish apprentices from workhouses, who stood in wet and noise for 12 hours or more. The mill closed in 1886, became a maltings for beer, then a barracks, and stood empty from 1987. It reopened to the public in 2022, still on its first columns.", "es": "El polvo de lino flota y prende con una chispa, y los dueños acababan de perder una fábrica en Leeds por el fuego. Bage, un comerciante de vinos con talento para los números, calculó qué grosor necesitaba cada columna, una de las primeras cuentas de ese tipo para el hierro. Por dentro, el armazón no hizo el trabajo más amable. Buena parte de los obreros eran niños, algunos de ellos aprendices sacados de los asilos de pobres, de pie entre el agua y el ruido 12 horas o más. La fábrica cerró en 1886, fue maltería para cerveza, luego cuartel, y quedó vacía desde 1987. Reabrió al público en 2022, sobre sus primeras columnas." },
+          "wiki": { "en": "Shrewsbury Flaxmill Maltings", "es": "" }
+        },
+        {
+          "id": "gaiola-pombalina",
+          "name": { "en": "Lisbon's earthquake cage", "es": "La jaula antisísmica de Lisboa" },
+          "at": [-9.1365, 38.71],
+          "cat": "technique",
+          "type": "invention",
+          "date": "1758",
+          "country": "PRT",
+          "place": { "en": "Baixa, Lisbon, Portugal", "es": "Baixa, Lisboa, Portugal" },
+          "text": { "en": "After the quake of 1755, engineers put a cage of crossed timbers inside the walls of new houses. It is said that soldiers marched around a model to see if it would stand the shaking.", "es": "Tras el terremoto de 1755, los ingenieros pusieron una jaula de maderas cruzadas dentro de los muros de las casas nuevas. Se cuenta que unos soldados marcharon alrededor de un modelo para probarla." },
+          "details": { "en": "The 'gaiola' is a grid of posts, rails and X-shaped braces, filled in with rubble and plastered over, so that nobody sees it. When the masonry cracks, the wood holds the pieces and gives with the movement. The new quarter was also an early exercise in mass building: windows, iron rails and tiles came in standard sizes, and buildings were lined up with fire walls between them. Around the earthquake belts of the world people had reached much the same idea on their own: 'quincha' of cane and mud in Peru, 'dhajji dewari' in Kashmir, 'himiş' in Turkey. Owners in Lisbon who tear out the cage to enlarge a shop are still a worry for engineers.", "es": "La «gaiola» es una reja de postes, travesaños y cruces en X, rellena de cascotes y revocada, así que nadie la ve. Cuando la pared se raja, la madera sostiene los pedazos y cede con el movimiento. El barrio nuevo fue también un ensayo de construcción en serie: ventanas, barandas y azulejos en medidas fijas, y edificios en fila con muros cortafuegos entre ellos. En otras zonas sísmicas del mundo habían llegado por su cuenta casi a la misma idea: la quincha de caña y barro en el Perú, el «dhajji dewari» en Cachemira, el «himiş» en Turquía. En Lisboa, los dueños que arrancan la jaula para agrandar un local siguen preocupando a los ingenieros." },
+          "wiki": { "en": "Pombaline style", "es": "" }
+        },
+        {
+          "id": "corrugated-iron",
+          "name": { "en": "Corrugated iron", "es": "La chapa ondulada" },
+          "at": [-0.064, 51.506],
+          "cat": "material",
+          "type": "invention",
+          "date": "1829",
+          "place": { "en": "London Docks, England", "es": "Muelles de Londres, Inglaterra" },
+          "text": { "en": "Henry Robinson Palmer found that a thin sheet of iron, bent into waves, could span a dock shed with no beams. Coated in zinc, it became the roof you can carry on your back.", "es": "Henry Robinson Palmer vio que una chapa fina de hierro, doblada en ondas, podía cubrir un galpón del puerto sin vigas. Bañada en zinc, se volvió el techo que se puede llevar al hombro." },
+          "details": { "en": "It packs flat, goes up with a hammer, catches clean rainwater and doesn't burn or rot. So it went everywhere ships went: gold camps, mission churches, army huts, farm sheds in Australia and New Zealand, whole streets in Valparaíso and Ushuaia. In West Africa and the Pacific it has pushed out thatch, which a village once renewed together for nothing, because thatch is work and fire risk and iron is prestige. Those who live under it know the other side. It roars in the rain, freezes in winter, and at noon turns a room into an oven. In much of the world a rusty sheet held down with stones is still the first roof a family owns.", "es": "Se embala plana, se pone con un martillo, junta agua de lluvia limpia y no arde ni se pudre. Por eso fue adonde iban los barcos: campamentos de oro, iglesias de misión, barracas, galpones de Australia y Nueva Zelanda, calles enteras de Valparaíso y Ushuaia. En África occidental y el Pacífico ha desplazado a la paja, que la aldea renovaba en común y gratis, porque la paja da trabajo y puede arder, y la chapa da prestigio. Quien vive debajo conoce la otra cara. Truena con la lluvia, hiela en invierno y al mediodía convierte el cuarto en un horno. En gran parte del mundo, una chapa oxidada con piedras encima sigue siendo el primer techo propio de una familia." },
+          "facts": [
+            {
+              "label": { "en": "Lasts", "es": "Cuánto dura" },
+              "value": { "en": "Decades if galvanised; a few years by the sea if not", "es": "Décadas si está galvanizada; pocos años junto al mar si no lo está" }
+            },
+            {
+              "label": { "en": "Answer to", "es": "Responde a" },
+              "value": { "en": "Rain, fire, and the cost of carrying anything heavier", "es": "La lluvia, el fuego y el costo de llevar algo más pesado" }
+            }
+          ],
+          "wiki": { "en": "Corrugated galvanised iron", "es": "" }
+        },
+        {
+          "id": "south-melbourne-iron-houses",
+          "name": { "en": "Iron houses in the post", "es": "Casas de hierro por barco" },
+          "at": [144.9548, -37.833],
+          "cat": "home",
+          "type": "structure",
+          "date": "1853",
+          "country": "AUS",
+          "place": { "en": "South Melbourne, Australia", "es": "South Melbourne, Australia" },
+          "text": { "en": "In the gold rush there were diggers everywhere and no carpenters. British factories shipped kit houses of iron, numbered piece by piece. A few still stand on Coventry Street.", "es": "En la fiebre del oro sobraban mineros y faltaban carpinteros. Las fábricas británicas mandaban por barco casas de hierro para armar, con las piezas numeradas. Algunas siguen en pie en la calle Coventry." },
+          "details": { "en": "Melbourne's population grew several times over in a few years, and people paid to sleep in tents on swampy ground. A merchant could order a cottage, a shop or a whole church from a catalogue in Liverpool, Glasgow or London and have it bolted together in days. Few buyers loved them: one wrote of heat like a baker's oven, and most were sold off as sheds as soon as brick could be had. They were an early answer to a question builders still ask. If a car can be made in a factory, why not a house? Each generation has tried again.", "es": "La población de Melbourne se multiplicó en pocos años, y había quien pagaba por dormir en una carpa en terreno pantanoso. Un comerciante podía pedir por catálogo a Liverpool, Glasgow o Londres una casita, un negocio o una iglesia entera, y tenerla atornillada en días. Pocos les tomaron cariño: uno habló de un calor de horno de panadero, y casi todas terminaron de galpón en cuanto hubo ladrillo. Fueron una respuesta temprana a una pregunta que los constructores siguen haciéndose. Si un auto sale de una fábrica, ¿por qué no una casa? Cada generación lo ha intentado de nuevo." },
+          "facts": [
+            {
+              "label": { "en": "Walls", "es": "Paredes" },
+              "value": { "en": "Corrugated iron on an iron frame", "es": "Chapa ondulada sobre armazón de hierro" }
+            },
+            { "label": {"en": "Roof", "es": "Techo"}, "value": {"en": "Corrugated iron", "es": "Chapa ondulada"} },
+            {
+              "label": { "en": "Floor", "es": "Piso" },
+              "value": { "en": "Boards, often from the packing crates", "es": "Tablas, a menudo de los cajones de embalaje" }
+            },
+            {
+              "label": { "en": "Built by", "es": "Quién la construye" },
+              "value": { "en": "Two or three people with a spanner, from numbered parts", "es": "Dos o tres personas con una llave, con piezas numeradas" }
+            },
+            {
+              "label": { "en": "Answer to", "es": "Responde a" },
+              "value": { "en": "A gold rush with no builders", "es": "Una fiebre del oro sin constructores" }
+            }
+          ],
+          "wiki": { "en": "Portable Iron Houses", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1824",
+      "title": { "en": "Grey powder, hidden rods", "es": "Polvo gris, varillas escondidas" },
+      "text": { "en": "Joseph Aspdin, a Leeds bricklayer, patented 'Portland' cement in 1824. A Paris gardener put wire inside it to stop his flower pots cracking. Together they made the most used building material on Earth.", "es": "Joseph Aspdin, albañil de Leeds, patentó en 1824 el cemento «Portland». Un jardinero de París le puso alambre dentro para que no se rajaran sus macetas. Juntos dieron el material de construcción más usado del planeta." },
+      "details": { "en": "People in Yorkshire had burned lime for ever; Aspdin burned it with clay, ground the clinker and named the result after Portland stone, the fine white rock of London's churches, which he hoped it would resemble. Hotter kilns in the 1840s made it truly strong. Concrete, though, has a weakness. It bears any amount of squeezing and almost no stretching, so a beam of plain concrete snaps on its underside. Iron is the reverse. By luck the two swell with heat at nearly the same rate and grip each other well. Several people noticed it at about the same time: Joseph-Louis Lambot built a concrete boat in 1848, William Wilkinson patented floors in Newcastle in 1854, and Monier made tubs. François Hennebique turned the trick into a system and a business. The rods have one enemy, rust. When water and salt get in, the iron swells and the concrete spalls. Many concrete buildings age in decades where stone took centuries.", "es": "En Yorkshire se quemaba cal desde siempre; Aspdin la quemó con arcilla, molió el clínker y le puso el nombre de la piedra de Portland, la roca blanca y fina de las iglesias de Londres, a la que esperaba que se pareciera. Los hornos más calientes de la década de 1840 lo hicieron fuerte de verdad. Pero el concreto tiene una debilidad. Aguanta toda la compresión que se quiera y casi nada de estiramiento, así que una viga de concreto solo se parte por abajo. El hierro es al revés. Por suerte los dos se dilatan casi igual con el calor y se agarran bien. Varios lo notaron más o menos a la vez: Joseph-Louis Lambot hizo un bote en 1848, William Wilkinson patentó pisos en Newcastle en 1854 y Monier hizo macetones. François Hennebique convirtió el truco en un sistema y un negocio. Las varillas tienen un enemigo, el óxido. Cuando entran agua y sal, el hierro se hincha y el concreto se descascara. Muchos edificios de concreto envejecen en décadas; la piedra tardaba siglos." },
+      "camera": { "lon": 0.8, "lat": 51.2, "zoom": 6.4 },
+      "places": [
+        {
+          "id": "joseph-aspdin",
+          "name": { "en": "Joseph Aspdin", "es": "Joseph Aspdin" },
+          "at": [-1.5491, 53.7997],
+          "cat": "person",
+          "type": "person",
+          "date": "1824",
+          "life": ["1778", "1855-03-20"],
+          "country": "GBR",
+          "place": { "en": "Leeds, England", "es": "Leeds, Inglaterra" },
+          "text": { "en": "The bricklayer who gave Portland cement its name. He was twice fined for digging up paving stones from the roads: limestone was dear, and the parish kept crushing it for free.", "es": "El albañil que dio nombre al cemento Portland. Dos veces lo multaron por llevarse adoquines de los caminos: la caliza era cara, y ahí la tenía gratis." },
+          "details": { "en": "His patent of 21 October 1824, 'an improvement in the modes of producing an artificial stone', is vague about the heat needed, perhaps on purpose. It is said he carried trays of coloured salts around the kiln to make rivals think the secret lay there. His cement was used for mouldings and stucco and wasn't yet the modern kind. His son William burned the mix hotter, probably by accident, and got something far stronger, then ran up debts, quarrelled and moved on from town to town. Isaac Johnson, a rival, worked out the method properly in the 1840s and lived to be 100.", "es": "Su patente del 21 de octubre de 1824, «una mejora en los modos de producir una piedra artificial», es vaga sobre el calor necesario, quizá a propósito. Se dice que paseaba bandejas con sales de colores alrededor del horno para que los rivales creyeran que ahí estaba el secreto. Su cemento servía para molduras y revoques, y todavía no era el moderno. Su hijo William quemó la mezcla a más temperatura, probablemente por accidente, y obtuvo algo mucho más fuerte; después se llenó de deudas, se peleó y anduvo de ciudad en ciudad. Un rival, Isaac Johnson, resolvió bien el método en la década de 1840 y vivió hasta los 100 años." },
+          "wiki": { "en": "Joseph Aspdin", "es": "Joseph Aspdin" }
+        },
+        {
+          "id": "joseph-monier",
+          "name": { "en": "Monier's flower tubs", "es": "Las macetas de Monier" },
+          "at": [2.328, 48.864],
+          "cat": "material",
+          "type": "invention",
+          "date": "1867",
+          "country": "FRA",
+          "place": { "en": "Paris, France", "es": "París, Francia" },
+          "text": { "en": "Clay tubs cracked and wooden ones rotted, so the gardener Joseph Monier cast his in cement around a basket of iron wire. In Germany, reinforced concrete was long called 'Monierbau'.", "es": "Las macetas de barro se rajaban y las de madera se pudrían, así que el jardinero Joseph Monier las hizo de cemento sobre un canasto de alambre. En Alemania, al concreto armado se lo llamó mucho tiempo «Monierbau»." },
+          "details": { "en": "Monier came from a family of farm workers and could barely read when he was young. He patented his tubs on 16 July 1867 and then, one after another, pipes, tanks, panels, a small bridge, stairs. He placed the iron by feel, usually in the middle, where it does least good; it was German engineers who bought his patents and worked out with numbers that the rods belong where the concrete is pulled. They grew rich and he did not. He went bankrupt, the tax office pursued him, and he died in Paris in 1906 with little to his name except the fame.", "es": "Monier venía de una familia de peones de campo y de joven apenas sabía leer. Patentó sus macetas el 16 de julio de 1867 y después, una tras otra, cañerías, tanques, paneles, un puente pequeño, escaleras. Ponía el hierro a ojo, casi siempre en el medio, donde menos sirve; fueron ingenieros alemanes los que compraron sus patentes y calcularon que las varillas van donde el concreto se estira. Ellos se hicieron ricos y él no. Quebró, lo persiguió el fisco y murió en París en 1906 sin mucho más que la fama." },
+          "wiki": { "en": "Joseph Monier", "es": "Joseph Monier" }
+        },
+        {
+          "id": "hennebique-system",
+          "name": { "en": "Hennebique's frame", "es": "El sistema Hennebique" },
+          "at": [2.3436, 48.8527],
+          "cat": "technique",
+          "type": "invention",
+          "date": "1892",
+          "country": "FRA",
+          "place": { "en": "1 rue Danton, Paris, France", "es": "1 rue Danton, París, Francia" },
+          "text": { "en": "François Hennebique cast columns, beams and floors as one piece, with bent rods where the pull is greatest. Licensed builders spread his patent of 1892 across Europe and to several continents.", "es": "François Hennebique hizo columnas, vigas y pisos de una sola pieza, con varillas dobladas donde más tira el peso. Constructores con licencia llevaron su patente de 1892 por Europa y a varios continentes." },
+          "details": { "en": "'No more disastrous fires' was his slogan, and he had magazines, dinners and photographs to go with it. His office drew the plans and approved agents did the building, a franchise before the word. One result, a flour mill at Swansea of 1897, was among the first such buildings in Britain. His Paris office on the rue Danton is entirely of concrete, dressed up to look like carved stone. In 1903 Cincinnati finished the Ingalls Building, at 16 storeys the first concrete skyscraper. The story goes that a reporter waited outside all night when the props came out, so as not to miss the collapse. It is still there.", "es": "«No más incendios desastrosos» era su lema, y lo acompañaba con revistas, cenas y fotos. Su oficina dibujaba los planos y unos agentes autorizados construían: una franquicia antes de que existiera la palabra. Un molino de harina en Swansea, de 1897, fue uno de los primeros edificios así en Gran Bretaña. Su oficina de París, en la rue Danton, es toda de concreto, disfrazada de piedra tallada. En 1903 Cincinnati terminó el edificio Ingalls, de 16 plantas, el primer rascacielos de concreto. Se cuenta que un periodista esperó afuera toda la noche cuando quitaron los puntales, para no perderse el derrumbe. Todavía está ahí." },
+          "how": { "en": "Wet concrete poured over a cage of steel rods inside wooden boards; props stay for weeks while it hardens", "es": "Concreto fresco volcado sobre una jaula de varillas de acero dentro de tablas; los puntales quedan semanas mientras endurece" },
+          "wiki": { "en": "François Hennebique", "es": "François Hennebique" }
+        }
+      ]
+    },
+    {
+      "date": "1885",
+      "title": { "en": "Steel cage, safe lift", "es": "Jaula de acero, ascensor seguro" },
+      "text": { "en": "Two things kept buildings low: walls that thickened with every floor, and stairs. A steel frame solved the first and a brake on a lift the second. Within 50 years, Manhattan looked the way it does.", "es": "Dos cosas mantenían bajos los edificios: muros que engordaban con cada piso y escaleras. El armazón de acero resolvió lo primero y un freno de ascensor, lo segundo. En 50 años Manhattan ya se parecía a la de hoy." },
+      "details": { "en": "Henry Bessemer's converter of 1856, and the open-hearth furnace after it, made steel by the tonne where it had been made by the bar. Chicago, rebuilding after the fire of 1871 on soft, costly ground, used it to float light buildings on rafts. The app has a story on who went highest; this is about how it is done. Columns arrive on a lorry just when needed. A crane swings a beam in, two people sitting astride the frame catch it, line up the holes with the pointed end of a spanner and put in the first bolts. Until the 1950s a rivet gang of four did the fixing. One heated the rivets, tossed them red-hot through the air to a catcher with a tin bucket, a third held the head and the fourth hammered. They were paid well, by the rivet. An old rule of thumb in the trade reckoned on a death for every floor above the fifteenth; there were no hard hats and no ropes.", "es": "El convertidor de Henry Bessemer, de 1856, y después el horno Martin-Siemens dieron acero por toneladas donde antes se hacía por barras. Chicago, que se reconstruía tras el incendio de 1871 sobre un suelo blando y caro, lo usó para que flotaran edificios livianos sobre balsas de cimiento. Quién llegó más alto lo cuenta otra historia de la app; esta habla de cómo se hace. Las columnas llegan en camión justo a tiempo. La grúa acerca una viga, dos personas sentadas a horcajadas la reciben, alinean los agujeros con la punta de la llave y ponen los primeros bulones. Hasta la década de 1950 lo fijaba una cuadrilla de cuatro. Uno calentaba los remaches y los lanzaba al rojo por el aire, otro los atajaba con un balde, el tercero sostenía la cabeza y el cuarto martillaba. Ganaban bien, por remache. Una vieja regla del oficio calculaba un muerto por cada piso a partir del quince; no había cascos ni arneses." },
+      "camera": { "lon": -79.5, "lat": 42.7, "zoom": 5.4 },
+      "places": [
+        {
+          "id": "haughwout-otis-lift",
+          "name": { "en": "Otis and the lift that didn't fall", "es": "Otis y el ascensor que no caía" },
+          "at": [-73.9999, 40.7223],
+          "cat": "technique",
+          "type": "invention",
+          "date": "1857",
+          "country": "USA",
+          "place": { "en": "Haughwout Building, New York, United States", "es": "Edificio Haughwout, Nueva York, Estados Unidos" },
+          "text": { "en": "In 1854 Elisha Otis stood on a platform high above a New York crowd and had the rope cut. The brake caught. In 1857 this shop on Broadway got the first passenger lift with his device.", "es": "En 1854 Elisha Otis se paró en una plataforma sobre el público de Nueva York e hizo cortar la cuerda. El freno agarró. En 1857 esta tienda de Broadway tuvo el primer ascensor de pasajeros con su aparato." },
+          "details": { "en": "Hoists were ancient and everyone knew that ropes break. Otis's idea was modest: a cart spring held flat by the tension of the rope. If the rope went, the spring jumped out and jammed into teeth on the guide rails. The Haughwout store sold china and glass over five floors, and its lift climbed at a slow walking pace. The effect on cities took a generation. Once the tenth floor was as easy as the first, height stopped being a nuisance and became a view, and rents turned upside down. The lift is still the reason a tower can be lived in, and the first thing whose failure empties one.", "es": "Los montacargas eran antiguos y todos sabían que las cuerdas se cortan. La idea de Otis era modesta: un resorte de carro que la tensión de la cuerda mantenía plano. Si la cuerda se cortaba, el resorte saltaba y se trababa en los dientes de las guías. La tienda Haughwout vendía porcelana y vidrio en cinco pisos, y su ascensor subía a paso lento. El efecto en las ciudades tardó una generación. Cuando el décimo piso fue tan fácil como el primero, la altura dejó de ser un fastidio y pasó a ser una vista, y los alquileres se dieron vuelta. El ascensor sigue siendo la razón de que se pueda vivir en una torre, y lo primero que, al fallar, la vacía." },
+          "wiki": { "en": "E. V. Haughwout Building", "es": "E. V. Haughwout Building" }
+        },
+        {
+          "id": "home-insurance-building",
+          "name": { "en": "Home Insurance Building", "es": "Home Insurance Building" },
+          "at": [-87.632, 41.8796],
+          "cat": "technique",
+          "type": "structure",
+          "date": "1885",
+          "until": "1931",
+          "country": "USA",
+          "place": { "en": "Chicago, United States", "es": "Chicago, Estados Unidos" },
+          "text": { "en": "William Le Baron Jenney hung ten storeys of offices on a frame of iron and steel. Often called the first skyscraper, though others had parts of the idea earlier. Pulled down in 1931.", "es": "William Le Baron Jenney colgó diez pisos de oficinas de un armazón de hierro y acero. Suele llamarse el primer rascacielos, aunque otros tuvieron antes partes de la idea. Se demolió en 1931." },
+          "wiki": { "en": "Home Insurance Building", "es": "Home Insurance Building" }
+        },
+        {
+          "id": "kahnawake-ironworkers",
+          "name": { "en": "The ironworkers of Kahnawà:ke", "es": "Los obreros del acero de Kahnawà:ke" },
+          "at": [-73.679, 45.414],
+          "cat": "person",
+          "type": "culture",
+          "date": "1886",
+          "country": "CAN",
+          "place": { "en": "Kahnawà:ke, near Montreal, Canada", "es": "Kahnawà:ke, cerca de Montreal, Canadá" },
+          "text": { "en": "Men of this Mohawk (Kanien'kehá:ka) community began on a railway bridge in 1886 and went on to raise much of the New York skyline. In 1907 a bridge at Quebec fell and killed 33 of them.", "es": "Hombres de esta comunidad mohawk (kanien'kehá:ka) empezaron en un puente ferroviario en 1886 y levantaron después buena parte del perfil de Nueva York. En 1907 cayó un puente en Quebec y mató a 33." },
+          "details": { "en": "The Canadian Pacific Railway wanted to land its bridge on their reserve and promised jobs in return: labouring jobs, until the crews saw how at ease some of the young men were on the steel. On 29 August 1907 the half-built Quebec Bridge, badly calculated, folded into the St Lawrence and killed 75 workers. Kahnawà:ke has about as many crosses made of steel girders in its cemetery. The women of the community insisted that the men never again all work on the same job, and they spread out, to Detroit, Buffalo and New York, driving home at weekends. People like to say they have no fear of heights. The ironworkers themselves say they are afraid like everyone else, and deal with it better.", "es": "El ferrocarril Canadian Pacific quería apoyar su puente en la reserva y a cambio prometió trabajo: de peones, hasta que las cuadrillas vieron lo cómodos que estaban algunos jóvenes sobre el acero. El 29 de agosto de 1907 el puente de Quebec, a medio hacer y mal calculado, se dobló sobre el San Lorenzo y mató a 75 obreros. En el cementerio de Kahnawà:ke hay cruces hechas con vigas de acero. Las mujeres de la comunidad exigieron que no volvieran a trabajar todos en la misma obra, y se repartieron entre Detroit, Buffalo y Nueva York, con regreso los fines de semana. Se suele decir que no temen a la altura. Ellos dicen que tienen miedo como cualquiera y que lo manejan mejor." },
+          "wiki": { "en": "Mohawk skywalkers", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1949",
+      "title": { "en": "Parts from the factory", "es": "Piezas de fábrica" },
+      "text": { "en": "After 1945 half of Europe and much of Asia had to be rebuilt fast. Cranes that raised themselves, glass that floated and boards of every kind turned building sites into assembly lines.", "es": "Después de 1945 había que reconstruir rápido media Europa y buena parte de Asia. Grúas que se levantaban solas, vidrio que flotaba y tableros de todo tipo convirtieron las obras en líneas de montaje." },
+      "details": { "en": "Watch a house go up in a rich country today and you see little that a mason of 1900 would call building. Walls arrive as panels. Plaster comes as boards of gypsum between sheets of paper, sold in the United States as Sheetrock since 1917 and screwed up in a day where wet plaster took weeks to dry. Plywood, chipboard and glued beams use trees too small or crooked to saw. Foam, foil and plastic pipe are cut with a knife. Work got faster and lighter and often better paid, and old trades shrank. Some of the new materials were poison. Asbestos, a rock that can be spun like wool, was put into roofs, boiler lagging, floor tiles and paint, although doctors had described its lung disease by the 1920s. Its makers knew and kept quiet. The WHO puts the toll at more than 200,000 deaths a year from exposure at work, and over 50 countries have banned it. Many others still use it.", "es": "Quien mire hoy cómo se levanta una casa en un país rico verá poco de lo que un albañil de 1900 llamaría construir. Las paredes llegan en paneles. El yeso viene en placas entre dos hojas de papel, vendidas en Estados Unidos desde 1917 como Sheetrock, que se atornillan en un día; el yeso fresco tardaba semanas en secar. La madera contrachapada, los aglomerados y las vigas encoladas aprovechan árboles chicos o torcidos. La espuma y los caños de plástico se cortan con un cuchillo. El trabajo se volvió más rápido, más liviano y a menudo mejor pagado, y los viejos oficios se achicaron. Algunos materiales nuevos eran veneno. El asbesto o amianto, una roca que se hila como lana, fue a dar a techos, calderas, pisos y pinturas, aunque los médicos ya describían su enfermedad pulmonar en la década de 1920. Los fabricantes lo sabían y callaron. La OMS calcula más de 200 000 muertes al año por exposición en el trabajo, y más de 50 países lo han prohibido. Muchos otros lo siguen usando." },
+      "camera": { "lon": -55, "lat": 48, "zoom": 1.25 },
+      "places": [
+        {
+          "id": "tower-crane",
+          "name": { "en": "The tower crane", "es": "La grúa torre" },
+          "at": [10.129, 48.0743],
+          "cat": "technique",
+          "type": "invention",
+          "date": "1949",
+          "country": "DEU",
+          "place": { "en": "Kirchdorf an der Iller, Germany", "es": "Kirchdorf an der Iller, Alemania" },
+          "text": { "en": "Hans Liebherr's crane came on a trailer, unfolded itself and swung a load in a full circle. Germany was rebuilding its bombed towns; today cranes like it stand over every growing city.", "es": "La grúa de Hans Liebherr llegaba en un remolque, se desplegaba sola y giraba la carga en un círculo completo. Alemania reconstruía sus ciudades bombardeadas; hoy grúas así vigilan toda ciudad que crece." },
+          "details": { "en": "Tower cranes existed before the war, but putting one up was a building job in itself. Now a crane grows with the building: a steel collar jacks up the top, a new section slides in underneath, and the whole thing rises by itself. The operator climbs a ladder in the morning, often 50 metres or more, and may stay up until evening with lunch, a radio and a bottle to pee in. They work by hand signals and a voice in the ear. When the wind passes about 70 km/h they let the arm swing free like a weathercock, since a crane that fights the wind can fall.", "es": "Antes de la guerra ya había grúas torre, pero montar una era una obra en sí misma. Ahora la grúa crece con el edificio: un collar de acero empuja la parte alta hacia arriba, por debajo entra un tramo nuevo y todo sube solo. El operador trepa por una escalera a la mañana, a menudo 50 metros o más, y puede quedarse arriba hasta la tarde con el almuerzo, una radio y una botella para orinar. Trabaja con señas y una voz en el oído. Cuando el viento pasa de unos 70 km/h deja que el brazo gire libre como una veleta, porque una grúa que le hace frente al viento se puede caer." },
+          "wiki": { "en": "Tower crane", "es": "Grúa torre" }
+        },
+        {
+          "id": "float-glass",
+          "name": { "en": "Float glass", "es": "El vidrio flotado" },
+          "at": [-2.737, 53.45],
+          "cat": "material",
+          "type": "invention",
+          "date": "1959",
+          "country": "GBR",
+          "place": { "en": "St Helens, England", "es": "St Helens, Inglaterra" },
+          "text": { "en": "Molten glass poured on to a bath of liquid tin spreads out perfectly flat. Alastair Pilkington's team spent seven years and £7 million on it. Nearly all windows are now made this way.", "es": "El vidrio fundido, vertido sobre un baño de estaño líquido, se extiende perfectamente plano. El equipo de Alastair Pilkington gastó en esto siete años y 7 millones de libras. Casi todas las ventanas se hacen hoy así." },
+          "details": { "en": "Before, you had a choice. Blown or drawn glass was cheap and wavy, and made the street wobble when you looked out. Plate glass was clear but had to be ground and polished on both sides, with sand, noise and great waste. In float glass, a ribbon some three metres wide slides off the tin with both faces shining. The first plant ran for 14 months making glass that could only be smashed and melted again, until one day it came out right. Pilkington licensed it to the world. The glass tower is its child, and so is the bill for cooling it: a glass box in a hot country is a greenhouse with an electricity meter.", "es": "Antes había que elegir. El vidrio soplado o estirado era barato y ondulado, y hacía temblar la calle al mirar por la ventana. El vidrio de espejo era claro, pero había que desgastarlo y pulirlo por los dos lados, con arena, ruido y mucho desperdicio. En el flotado, una cinta de unos tres metros de ancho sale del estaño con las dos caras brillantes. La primera planta pasó 14 meses haciendo vidrio que solo servía para romperlo y volver a fundirlo, hasta que un día salió bien. Pilkington dio licencias a todo el mundo. La torre de vidrio es su hija, y también la cuenta por enfriarla: una caja de vidrio en un país caluroso es un invernadero con medidor de luz." },
+          "wiki": { "en": "Float glass", "es": "Vidrio flotado" }
+        },
+        {
+          "id": "plywood-portland",
+          "name": { "en": "Plywood", "es": "La madera contrachapada" },
+          "at": [-122.756, 45.585],
+          "cat": "material",
+          "type": "invention",
+          "date": "1905",
+          "country": "USA",
+          "place": { "en": "Portland, Oregon, United States", "es": "Portland, Oregón, Estados Unidos" },
+          "text": { "en": "Thin sheets peeled off a log and glued with the grain crossed: light, flat and hard to split. Egypt had veneers; a box factory in Portland made the first big panels for builders in 1905.", "es": "Láminas finas peladas de un tronco y encoladas con la veta cruzada: liviana, plana y difícil de rajar. Egipto ya tenía chapas; una fábrica de cajones de Portland hizo en 1905 los primeros paneles grandes." },
+          "details": { "en": "The factory wanted something to show at the Lewis and Clark fair. The workers spread animal glue with brushes and squeezed the sheets overnight with house jacks. Visitors, mostly door makers, placed orders. Waterproof glues followed in the 1930s, and in the war plywood went into boats, huts and aircraft. A log turned against a long blade unrolls like paper towel, with little sawdust, so a tree gives far more surface than when sawn. It also has a dark side: some of the world's cheap plywood is peeled from rainforest trees cut illegally in Southeast Asia, Central Africa and the Amazon.", "es": "La fábrica quería algo para mostrar en la feria de Lewis y Clark. Los obreros pusieron cola animal con pinceles y prensaron las láminas toda la noche con gatos de levantar casas. Los visitantes, casi todos fabricantes de puertas, hicieron pedidos. En la década de 1930 llegaron las colas a prueba de agua, y en la guerra se hicieron botes, barracas y aviones. Un tronco que gira contra una cuchilla larga se desenrolla como papel de cocina, casi sin aserrín, y da mucha más superficie que aserrado. También tiene su lado oscuro: parte del contrachapado barato del mundo sale de árboles de la selva talados ilegalmente en el Sudeste Asiático, África central y la Amazonía." },
+          "wiki": { "en": "Plywood", "es": "Contrachapado" }
+        },
+        {
+          "id": "asbestos-quebec",
+          "name": { "en": "The town called Asbestos", "es": "La ciudad llamada Asbestos" },
+          "at": [-71.934, 45.772],
+          "cat": "material",
+          "type": "site",
+          "date": "1949",
+          "country": "CAN",
+          "place": { "en": "Val-des-Sources, Quebec, Canada", "es": "Val-des-Sources, Quebec, Canadá" },
+          "text": { "en": "In February 1949 some 5,000 Quebec miners went on strike over pay and the dust in the mills. The town took its name from the mineral, and in 2020 voted to change it to Val-des-Sources.", "es": "En febrero de 1949 unos 5000 mineros de Quebec hicieron huelga por el sueldo y por el polvo de los molinos. La ciudad llevaba el nombre del mineral, y en 2020 votó cambiarlo por Val-des-Sources." },
+          "details": { "en": "The fibres are too fine to see. They lodge in the lung, and the cancer they cause, mesothelioma, may take 40 years to show. The strike was declared illegal and broken by police. The pit, two kilometres across, worked on until 2011, sending most of its fibre abroad, and Canada banned asbestos only in 2018. In Wittenoom, Western Australia, on Banjima land, blue asbestos killed more than 2,000 miners, wives and children who had slid down the grey hills of waste. In Casale Monferrato, in Italy, a factory making asbestos cement roofs killed about 3,000 people, many of whom had never worked in it.", "es": "Las fibras son tan finas que no se ven. Se clavan en el pulmón, y el cáncer que causan, el mesotelioma, puede tardar 40 años en aparecer. La huelga fue declarada ilegal y la quebró la policía. La mina, de dos kilómetros de ancho, siguió hasta 2011, con casi toda la fibra para la exportación, y Canadá recién prohibió el asbesto en 2018. En Wittenoom, Australia Occidental, en tierra banjima, el asbesto azul mató a más de 2000 mineros, esposas y niños que se habían deslizado por los cerros grises de residuos. En Casale Monferrato, Italia, una fábrica de techos de fibrocemento mató a unas 3000 personas, muchas de las cuales nunca habían trabajado ahí." },
+          "wiki": { "en": "Val-des-Sources", "es": "Val-des-Sources" }
+        }
+      ]
+    },
+    {
+      "date": "2013-04-24",
+      "title": { "en": "When buildings kill", "es": "Cuando los edificios matan" },
+      "text": { "en": "On 24 April 2013 a block of clothing factories fell near Dhaka and killed at least 1,134 people. The cracks had been seen the day before. Buildings seldom fall without somebody having been warned.", "es": "El 24 de abril de 2013 se cayó cerca de Daca un edificio de fábricas de ropa y murieron al menos 1134 personas. Las grietas se habían visto el día anterior. Rara vez cae un edificio sin que alguien avisara." },
+      "details": { "en": "Laws about bad building are nearly as old as writing. What has changed is who pays. In Babylon it was the builder, with his life. Today a building code sets the strength of concrete, the spacing of the rods and the width of the stairs, and every rule in it was written after somebody died. The code is only paper, though, unless there is an inspector who can't be bought. The usual causes repeat from country to country: sand from the beach, still salty; too little cement; smooth, thin rods; extra floors added without permission; columns cut away on the ground floor to make a shop. An earthquake then finds the weak ones. Chile shows it can be done. It sits on one of the most violent faults on Earth, wrote its first rules after the quake of 1928, tightened them after each disaster, and holds whoever first sells a home responsible for its structure for ten years.", "es": "Las leyes sobre la mala construcción son casi tan viejas como la escritura. Lo que cambió es quién paga. En Babilonia pagaba el constructor, con la vida. Hoy un código fija la resistencia del concreto, la distancia entre varillas y el ancho de las escaleras, y cada regla se escribió después de alguna muerte. Pero el código es solo papel si no hay un inspector al que no se pueda comprar. Las causas se repiten de país en país: arena de playa, todavía salada; poco cemento; varillas lisas y finas; pisos agregados sin permiso; columnas quitadas en la planta baja para poner un negocio. Después el terremoto encuentra a los débiles. Chile muestra que se puede. Está sobre una de las fallas más violentas de la Tierra, escribió sus primeras reglas tras el terremoto de 1928, las endureció después de cada desastre y hace responsable de la estructura, durante diez años, a quien vende una vivienda por primera vez." },
+      "camera": { "lon": 45, "lat": 18, "zoom": 1 },
+      "places": [
+        {
+          "id": "hammurabi-builders-law",
+          "name": { "en": "Hammurabi's law on builders", "es": "La ley de Hammurabi sobre los constructores" },
+          "at": [44.4209, 32.5364],
+          "cat": "safety",
+          "type": "work",
+          "date": "-1754",
+          "place": { "en": "Babylon, Iraq", "es": "Babilonia, Irak" },
+          "text": { "en": "'If ... the house which he built fall in and kill its owner, then that builder shall be put to death.' Babylon's laws of about 1754 BC also set the fee for a house well built.", "es": "«Si la casa que construyó se cae y mata al dueño, se dará muerte al constructor». Las leyes de Babilonia, de hacia el 1754 a. C., fijaban también el pago por una casa bien hecha." },
+          "details": { "en": "Laws 228 to 233 deal with builders. The fee was two shekels of silver for each plot-measure of house. If the collapse killed the owner's son, the builder's son was to die; if it killed a slave, he owed a slave, for the law valued people by rank. If only goods were lost he replaced them, and if a wall leaned before the job was done he had to strengthen it at his own cost. Whether courts really carried out the harshest clauses is doubtful: no record of a builder's execution is known. The stone with the laws was carried off as war booty to Susa, in Iran, and is now in the Louvre.", "es": "Las leyes 228 a 233 tratan de los constructores. La paga era de dos siclos de plata por cada medida de casa. Si el derrumbe mataba al hijo del dueño, debía morir el hijo del constructor; si mataba a un esclavo, debía otro esclavo, porque la ley valoraba a la gente según su rango. Si solo se perdían bienes, los reponía, y si una pared se inclinaba antes de terminar, tenía que reforzarla a su costa. Es dudoso que se cumplieran las cláusulas más duras: no se conoce ningún registro de un constructor ejecutado. La piedra con las leyes fue llevada como botín de guerra a Susa, en Irán, y hoy está en el Louvre." },
+          "wiki": { "en": "Code of Hammurabi", "es": "Código de Hammurabi" }
+        },
+        {
+          "id": "rana-plaza",
+          "name": { "en": "Rana Plaza", "es": "Rana Plaza" },
+          "at": [90.2545, 23.846],
+          "cat": "safety",
+          "type": "event",
+          "date": "2013-04-24",
+          "country": "BGD",
+          "place": { "en": "Savar, near Dhaka, Bangladesh", "es": "Savar, cerca de Daca, Bangladés" },
+          "text": { "en": "The bank and shops downstairs closed when the cracks appeared. The garment workers upstairs, mostly young women, were ordered back, some under threat of losing a month's pay.", "es": "El banco y los negocios de abajo cerraron al aparecer las grietas. A las costureras de arriba, casi todas mujeres jóvenes, las mandaron volver, a algunas con la amenaza de perder un mes de sueldo." },
+          "details": { "en": "The top floors had been added without a proper permit, to a building meant for shops and not for the weight and shaking of sewing machines and generators. When the power failed that morning, the generators on the roof started up, and the eight storeys folded. About 2,500 people were pulled out alive, one of them, Reshma Begum, after 17 days. The labels in the rubble belonged to brands sold in Europe and North America. Within weeks unions and over 40 brands signed a binding agreement on inspections, the Accord, later joined by about 200 and still running under other names. Thousands of factories were checked and repaired.", "es": "Los últimos pisos se habían agregado sin el permiso debido, a un edificio pensado para negocios y no para el peso y la vibración de máquinas de coser y generadores. Esa mañana se cortó la luz, arrancaron los generadores del techo y las ocho plantas se plegaron. Unas 2500 personas salieron vivas, una de ellas, Reshma Begum, después de 17 días. Las etiquetas entre los escombros eran de marcas que se venden en Europa y América del Norte. En pocas semanas los sindicatos y más de 40 marcas firmaron un acuerdo obligatorio de inspecciones, el Accord, al que después se sumaron unas 200 y que sigue con otros nombres. Se revisaron y repararon miles de fábricas." },
+          "wiki": { "en": "Rana Plaza collapse", "es": "Colapso del Rana Plaza" }
+        },
+        {
+          "id": "antakya-2023",
+          "name": { "en": "Turkey and Syria, 2023", "es": "Turquía y Siria, 2023" },
+          "at": [36.16, 36.202],
+          "cat": "safety",
+          "type": "event",
+          "date": "2023-02-06",
+          "country": "TUR",
+          "place": { "en": "Antakya, Turkey", "es": "Antakya, Turquía" },
+          "text": { "en": "The earthquakes of 6 February 2023 killed more than 53,000 people in Turkey and thousands in Syria. Turkey's code was strict; state amnesties had legalised buildings that broke it.", "es": "Los terremotos del 6 de febrero de 2023 mataron a más de 53 000 personas en Turquía y a miles en Siria. El código turco era exigente; unas amnistías del Estado habían legalizado edificios que no lo cumplían." },
+          "details": { "en": "New luxury blocks lay flat beside old ones that stood. Survivors who dug with their hands found concrete that crumbled between the fingers, with round pebbles and seashells in it. Before the elections of 2018 the government had offered owners a way to register irregular buildings for a fee, and millions applied. Hundreds of builders were arrested, one at Istanbul airport. In the town of Erzin nobody died; its mayor said he had never let illegal building pass, while geologists pointed out that it stands on firmer ground. In northern Syria, houses already weakened by 12 years of war came down on families who had fled there for safety.", "es": "Edificios de lujo nuevos quedaron aplastados al lado de otros viejos que seguían en pie. Quienes cavaban con las manos encontraron concreto que se deshacía entre los dedos, con cantos rodados y conchas de mar. Antes de las elecciones de 2018 el gobierno había ofrecido a los dueños registrar construcciones irregulares a cambio de un pago, y hubo millones de solicitudes. Detuvieron a cientos de constructores, a uno en el aeropuerto de Estambul. En el pueblo de Erzin no murió nadie; su alcalde dijo que nunca había dejado pasar una obra ilegal, y los geólogos señalaron que está sobre un suelo más firme. En el norte de Siria, casas ya debilitadas por 12 años de guerra cayeron sobre familias que habían huido hasta allí." },
+          "wiki": { "en": "2023 Turkey–Syria earthquakes", "es": "Terremotos de Turquía y Siria de 2023" }
+        },
+        {
+          "id": "ikoyi-collapse",
+          "name": { "en": "The tower on Gerrard Road", "es": "La torre de Gerrard Road" },
+          "at": [3.444, 6.453],
+          "cat": "safety",
+          "type": "event",
+          "date": "2021-11-01",
+          "country": "NGA",
+          "place": { "en": "Ikoyi, Lagos, Nigeria", "es": "Ikoyi, Lagos, Nigeria" },
+          "text": { "en": "A 21-storey block of luxury flats, still being built, fell in seconds and killed more than 40 people, most of them workers. The developer was inside. Buildings fall in Lagos every year.", "es": "Un edificio de lujo de 21 pisos, todavía en obra, cayó en segundos y mató a más de 40 personas, casi todas obreros. El promotor estaba adentro. En Lagos se caen edificios todos los años." },
+          "details": { "en": "Officials said the approval had been for fewer floors and that work had been stopped months earlier, then allowed to go on. Nigerian engineers have been listing the reasons for decades: sandcrete blocks moulded with too little cement, beach sand, steel below the stated strength, no soil test, and clients who sack the engineer to save the fee. Land in Lagos costs a fortune and the city grows by hundreds of thousands of people a year, so floors get added. The dead on building sites are usually day labourers, paid each evening, often migrants from Benin, Togo or the north, whose families may take days to learn where they were.", "es": "Las autoridades dijeron que el permiso era para menos pisos y que la obra se había parado meses antes y luego se dejó seguir. Los ingenieros nigerianos llevan décadas enumerando las causas: bloques hechos con poco cemento, arena de playa, acero más débil de lo declarado, ningún estudio de suelo y clientes que echan al ingeniero para ahorrarse el pago. La tierra en Lagos cuesta una fortuna y la ciudad crece en cientos de miles de personas al año, así que se agregan pisos. Los muertos de las obras suelen ser jornaleros que cobran cada noche, muchos llegados de Benín, de Togo o del norte, y sus familias pueden tardar días en saber dónde estaban." },
+          "wiki": { "en": "2021 Lagos high-rise collapse", "es": "Colapso del edificio en Lagos" }
+        },
+        {
+          "id": "chile-building-code",
+          "name": { "en": "Chile, where towers stand", "es": "Chile, donde las torres aguantan" },
+          "at": [-73.05, -36.827],
+          "cat": "safety",
+          "type": "event",
+          "date": "2010-02-27",
+          "country": "CHL",
+          "place": { "en": "Concepción, Chile", "es": "Concepción, Chile" },
+          "text": { "en": "The quake of 27 February 2010, magnitude 8.8, was about 500 times stronger than Haiti's a month earlier. It killed some 525 people, many in the tsunami. Only one modern tower toppled over.", "es": "El terremoto del 27 de febrero de 2010, de magnitud 8,8, fue unas 500 veces más fuerte que el de Haití, un mes antes. Mató a unas 525 personas, muchas por el tsunami. Solo una torre moderna se volcó." },
+          "details": { "en": "That tower, Alto Río, in Concepción, snapped at the base and lay down on its back with its new owners inside; eight died. Everywhere else in the city people walked down cracked stairs, shaken and alive. Chilean builders put thick concrete walls all the way up, which makes for small rooms and stiff buildings, and engineers of a different firm check the sums. In Haiti, where a magnitude 7.0 shock struck Port-au-Prince on 12 January, there was no enforced code, and the dead are counted, very uncertainly, from about 100,000 to over 300,000. It isn't the earthquake that kills, engineers say. It is the building.", "es": "Esa torre, Alto Río, en Concepción, se quebró en la base y quedó acostada de espaldas con sus nuevos dueños adentro; murieron ocho. En el resto de la ciudad la gente bajó por escaleras rajadas, asustada y viva. En Chile se hacen muros gruesos de concreto de arriba abajo, que dan cuartos chicos y edificios rígidos, y los cálculos los revisa otro ingeniero independiente. En Haití, donde un temblor de magnitud 7,0 golpeó Puerto Príncipe el 12 de enero, no se hacía cumplir ningún código, y los muertos se cuentan, con mucha incertidumbre, entre unos 100 000 y más de 300 000. No mata el terremoto, dicen los ingenieros. Mata el edificio." },
+          "wiki": { "en": "2010 Chile earthquake", "es": "Terremoto de Chile de 2010" }
+        }
+      ]
+    },
+    {
+      "date": "2025",
+      "title": { "en": "On the building site today", "es": "En la obra, hoy" },
+      "text": { "en": "How does a building go up now? In one country modules arrive on lorries and are stacked by robots and cranes; in another a woman climbs a bamboo ladder with ten bricks on her head.", "es": "¿Cómo se levanta hoy un edificio? En un país llegan módulos en camión y los apilan grúas y robots; en otro, una mujer sube por una escalera de bambú con diez ladrillos en la cabeza." },
+      "details": { "en": "The order of work is much the same everywhere. Survey, dig, pour the footings, raise the frame, close the roof, then pipes, wires, plaster, paint. What differs is the price of a day's labour. Where wages are high, machines and factories do the heavy part. Where they are low, concrete goes up by hand, in head pans passed along a chain of people. In much of Latin America, Africa and Asia, families are their own builders and go room by room as money comes in, with rods left sticking out of the roof for the floor they hope to add. The trade runs on people from elsewhere: villagers in Chinese cities, South Asians in the Gulf, Central Asians in Russia, Mexicans and Central Americans in the United States, Burmese in Thailand. It is also among the deadliest jobs. The ILO reckons that at least one in six fatal accidents at work happens on a building site, and the commonest cause is still the oldest: falling.", "es": "El orden del trabajo es casi igual en todas partes. Medir, cavar, llenar los cimientos, levantar la estructura, cerrar el techo; después caños, cables, revoque y pintura. Lo que cambia es el precio de un día de trabajo. Donde el sueldo es alto, lo pesado lo hacen máquinas y fábricas. Donde es bajo, el concreto sube a mano, en baldes que pasan de persona en persona. En buena parte de América Latina, África y Asia, las familias son sus propias constructoras y avanzan cuarto por cuarto cuando hay plata, con varillas asomando del techo para el piso que esperan agregar. El oficio vive de gente de otra parte: campesinos en las ciudades chinas, asiáticos del sur en el Golfo, centroasiáticos en Rusia, mexicanos y centroamericanos en Estados Unidos, birmanos en Tailandia. También es de los más mortales. La OIT calcula que al menos uno de cada seis accidentes mortales de trabajo ocurre en una obra, y la causa más común sigue siendo la más vieja: caerse." },
+      "camera": { "lon": 84, "lat": 24, "zoom": 1.5 },
+      "control": { "brickbelt": ["AFG", "PAK", "IND", "NPL", "BGD"] },
+      "places": [
+        {
+          "id": "brick-kilns-south-asia",
+          "name": { "en": "Brick kilns and debt", "es": "Hornos de ladrillo y deudas" },
+          "at": [74.25, 31.25],
+          "cat": "material",
+          "type": "site",
+          "date": "2017",
+          "place": { "en": "Punjab, Pakistan, and across South Asia", "es": "Punyab, Pakistán, y todo el sur de Asia" },
+          "text": { "en": "South Asia makes some 310 billion bricks a year, mostly by hand. Many families work to pay off an advance they can't clear. An ILO report of 2017 put those trapped at up to 68 in 100.", "es": "El sur de Asia hace unos 310 000 millones de ladrillos al año, casi todos a mano. Muchas familias trabajan para pagar un adelanto que nunca se salda. Un informe de la OIT de 2017 calculó hasta 68 atrapados de cada 100." },
+          "details": { "en": "The season runs from about October to June, between monsoons. A family squats in the clay from before dawn: one mixes, one fills the mould, the children turn the bricks to dry. Pay is by the thousand. The advance, 'peshgi', often taken for a wedding or an illness, is passed on to the next season and sometimes the next generation, although bonded labour has been illegal in India since 1976 and in Pakistan since 1992. Figures vary with the method: a survey in Nepal published in 2021 found 3.5 per cent of kiln workers in forced labour, and over 17,000 children at work. The smoke chokes winter cities; kilns with a zigzag path for the fire burn less coal.", "es": "La temporada va más o menos de octubre a junio, entre monzones. La familia trabaja en cuclillas desde antes del alba: uno mezcla, otro llena el molde, los hijos dan vuelta los ladrillos para que sequen. Se paga por millar. El adelanto, «peshgi», pedido a menudo para una boda o una enfermedad, pasa a la temporada siguiente y a veces a los hijos, aunque el trabajo por deudas es ilegal en la India desde 1976 y en Pakistán desde 1992. Las cifras cambian según el método: una encuesta en Nepal publicada en 2021 halló un 3,5 % en trabajo forzoso y más de 17 000 niños trabajando. El humo ahoga las ciudades en invierno; los hornos en zigzag queman menos carbón." },
+          "wiki": { "en": "Brick kiln", "es": "" }
+        },
+        {
+          "id": "hong-kong-bamboo-scaffolding",
+          "name": { "en": "Hong Kong's bamboo scaffolding", "es": "Los andamios de bambú de Hong Kong" },
+          "at": [114.166, 22.319],
+          "cat": "technique",
+          "type": "invention",
+          "date": "2025",
+          "country": "CHN",
+          "place": { "en": "Hong Kong, China", "es": "Hong Kong, China" },
+          "text": { "en": "Poles tied by hand with plastic strips, with no nails or bolts, still wrap towers 40 storeys high. About 2,500 scaffolders were registered in 2025, as the city began moving to metal.", "es": "Cañas atadas a mano con tiras de plástico, sin clavos ni tornillos, siguen envolviendo torres de 40 pisos. En 2025 había unos 2500 andamieros registrados, y la ciudad empezaba a pasar al metal." },
+          "details": { "en": "Bamboo is light, cheap and quick: a team can wrap a small building in a day, balancing on one pole while tying the next. In March 2025 the government asked for metal on half of its new building contracts, citing safety. On 26 November a fire raced up seven of the eight towers of Wang Fuk Court, wrapped for repairs, and killed 168 people. Many blamed the bamboo. The inquiry that reported in October 2026 pointed to netting that wasn't fire-retardant, foam boards over the windows, alarms switched off and workers smoking. Officials now speak of a gradual change; scaffolders fear that a craft handed from master to pupil will end.", "es": "El bambú es liviano, barato y rápido: un equipo envuelve un edificio pequeño en un día, haciendo equilibrio en una caña mientras ata la siguiente. En marzo de 2025 el gobierno pidió metal en la mitad de sus nuevos contratos de edificios, por seguridad. El 26 de noviembre un incendio trepó por siete de las ocho torres de Wang Fuk Court, envueltas por reparaciones, y mató a 168 personas. Muchos culparon al bambú. La investigación, entregada en octubre de 2026, señaló redes que no eran ignífugas, placas de espuma en las ventanas, alarmas apagadas y obreros que fumaban. El gobierno habla ahora de un cambio gradual; los andamieros temen que se acabe un oficio que pasa de maestro a alumno." },
+          "wiki": { "en": "Bamboo scaffolding", "es": "" }
+        },
+        {
+          "id": "gulf-migrant-builders",
+          "name": { "en": "The builders of the Gulf", "es": "Los constructores del Golfo" },
+          "at": [51.531, 25.2854],
+          "cat": "person",
+          "type": "event",
+          "date": "2022-11-20",
+          "country": "QAT",
+          "place": { "en": "Doha, Qatar", "es": "Doha, Catar" },
+          "text": { "en": "Qatar built stadiums, a metro and a new city for the 2022 World Cup with workers from Nepal, India, Bangladesh and beyond. How many died is disputed, partly because nobody looked into it.", "es": "Catar hizo estadios, un metro y una ciudad nueva para el Mundial de 2022 con obreros de Nepal, la India, Bangladés y otros países. Cuántos murieron se discute, en parte porque nadie lo investigó." },
+          "details": { "en": "The Guardian counted 6,500 deaths of South Asian migrants in Qatar between 2010 and 2020, from every cause and in every job. Many certificates said only 'natural causes', for men in their twenties and thirties who had worked in fierce heat. The ILO, using hospital records, counted 50 deaths and about 500 severe injuries at work in 2020 alone. Most had borrowed to pay a recruiter. Under the kafala system a boss could stop a worker changing job or leaving the country. After years of pressure Qatar dropped those rules, set a minimum wage and banned outdoor work in the hottest hours of summer; workers' groups say that unpaid wages are still common.", "es": "The Guardian contó 6500 muertes de migrantes del sur de Asia en Catar entre 2010 y 2020, por cualquier causa y en cualquier trabajo. Muchos certificados decían solo «causas naturales», para hombres de veinte o treinta años que habían trabajado con un calor feroz. La OIT, con registros de hospitales, contó 50 muertes y unas 500 lesiones graves en el trabajo solo en 2020. Casi todos se habían endeudado para pagar a un reclutador. Con la kafala, el patrón podía impedir que un obrero cambiara de empleo o saliera del país. Tras años de presión, Catar eliminó esas reglas, fijó un salario mínimo y prohibió trabajar al sol en las horas más calurosas del verano; aun así, los sueldos impagos siguen siendo comunes, según grupos de trabajadores." },
+          "wiki": { "en": "Migrant workers in the Gulf Cooperation Council region", "es": "" }
+        },
+        {
+          "id": "changsha-factory-flats",
+          "name": { "en": "Ten storeys in 29 hours", "es": "Diez pisos en 29 horas" },
+          "at": [112.939, 28.228],
+          "cat": "technique",
+          "type": "event",
+          "date": "2021-06",
+          "country": "CHN",
+          "place": { "en": "Changsha, Hunan, China", "es": "Changsha, Hunan, China" },
+          "text": { "en": "In June 2021 the Chinese firm Broad bolted together a ten-storey block of flats from factory-made steel boxes in under 29 hours, by its own count. The months of factory work don't show in the film.", "es": "En junio de 2021 la empresa china Broad atornilló un edificio de diez pisos con cajas de acero hechas en fábrica en menos de 29 horas, según su propia cuenta. Los meses de fábrica no salen en el video." },
+          "details": { "en": "Each module folds to the size of a shipping container and comes with wiring, windows and floor in place. Singapore now requires many of its public blocks to be built from finished rooms, stacked like drawers, which means fewer workers, less dust and less noise. Yet most of China was built by hand, by people from its villages. In 2024 nearly 300 million rural migrants worked away from home and about one in seven was in construction: some 43 million people. They are growing old. Their average age was 43, and one in three was over 50. Young people prefer to deliver food, and building firms from Shanghai to Zurich are buying robots that lay bricks, drill ceilings and paint.", "es": "Cada módulo se pliega al tamaño de un contenedor y trae cables, ventanas y piso puestos. Singapur exige ahora que muchos de sus edificios públicos se armen con cuartos terminados, apilados como cajones: menos obreros, menos polvo y menos ruido. Pero casi toda China se hizo a mano, con gente de sus aldeas. En 2024 casi 300 millones de migrantes rurales trabajaban lejos de casa y cerca de uno de cada siete estaba en la construcción: unos 43 millones de personas. Están envejeciendo. Su edad media era de 43 años y casi uno de cada tres pasaba de los 50. Los jóvenes prefieren repartir comida, y empresas de Shanghái a Zúrich compran robots que ponen ladrillos, perforan techos y pintan." },
+          "wiki": { "en": "Broad Group", "es": "" }
+        },
+        {
+          "id": "meti-school-rudrapur",
+          "name": { "en": "The school of mud and bamboo", "es": "La escuela de barro y bambú" },
+          "at": [88.549, 25.726],
+          "cat": "technique",
+          "type": "structure",
+          "date": "2005",
+          "end": "2006",
+          "country": "BGD",
+          "place": { "en": "Rudrapur, Dinajpur, Bangladesh", "es": "Rudrapur, Dinajpur, Bangladés" },
+          "text": { "en": "Anna Heringer, Eike Roswag and villagers built two storeys of earth and bamboo by hand in about six months. Cows and water buffalo trod the mud with straw; no crane was used.", "es": "Anna Heringer, Eike Roswag y gente de la aldea levantaron dos pisos de tierra y bambú a mano en unos seis meses. Vacas y búfalos pisaron el barro con paja; no hubo ninguna grúa." },
+          "details": { "en": "The walls are cob: wet earth and rice straw heaped up, left to dry and trimmed straight with a spade. The first floor hangs on beams of bamboo poles pinned together, and coloured saris line the ceiling upstairs. Behind the classrooms are small caves of clay for children to crawl into and read. In Bangladesh a brick or concrete house says that you have got on in life, and mud says that you haven't. Heringer's answer was to make the mud beautiful, with a proper foundation and a damp course, the two things local houses lacked. Most of the money stayed in the village as wages. It won an Aga Khan Award in 2007.", "es": "Los muros son de tierra húmeda y paja de arroz que se apila, se deja secar y se recorta con una pala. El piso de arriba se apoya en vigas de cañas de bambú unidas, y unos saris de colores cubren el techo. Detrás de las aulas hay cuevitas de arcilla donde los niños se meten a leer. En Bangladés una casa de ladrillo o concreto dice que te fue bien en la vida, y una de barro, que no. La respuesta de Heringer fue hacer hermoso el barro, con buenos cimientos y una capa contra la humedad, que faltaban en las casas del lugar. Casi todo el dinero quedó en la aldea, en sueldos. Ganó un Premio Aga Khan en 2007." },
+          "facts": [
+            {
+              "label": { "en": "Walls", "es": "Paredes" },
+              "value": { "en": "Earth and rice straw, about half a metre thick, on a brick footing", "es": "Tierra y paja de arroz, de medio metro de grueso, sobre base de ladrillo" }
+            },
+            {
+              "label": { "en": "Floor", "es": "Piso" },
+              "value": { "en": "Bamboo beams with earth on top", "es": "Vigas de bambú con tierra encima" }
+            },
+            {
+              "label": { "en": "Roof", "es": "Techo" },
+              "value": { "en": "Corrugated metal on bamboo frames", "es": "Chapa sobre armazones de bambú" }
+            }
+          ],
+          "wiki": { "en": "METI Handmade School", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "2026",
+      "title": { "en": "Less cement, older ideas", "es": "Menos cemento, más ideas viejas" },
+      "text": { "en": "Making cement gives off about 7 per cent of the world's carbon dioxide. Yet a poured roof is what millions of families are saving for. Builders look again at wood, earth and houses that can be mended.", "es": "Hacer cemento causa cerca del 7 % del dióxido de carbono del mundo. Pero millones de familias ahorran para su losa. Los constructores vuelven a mirar la madera, la tierra y las casas que se pueden reparar." },
+      "details": { "en": "None of the old answers was a mistake. A thick earth wall needs no air conditioning in Niamey; a timber frame rides out an earthquake; a lime mortar lets a brick be used again, while cement mortar breaks it. What they lacked was speed, and paperwork: banks lend on concrete, and codes were written for it. Now laws are shifting. Germany, France, India and others have standards for earth walls again, and engineered timber is allowed higher each decade, as thick beams char slowly on the outside and keep their strength within. Printers squeeze out walls of concrete, or of plain local clay as at Tecla, a small house made in Italy in 2021, though people still have to do the roof, the pipes and the doors. The greenest building is mostly the one already standing. And in a village the test is simpler: can the people who live there repair it, with what they have, when the expert has gone home?", "es": "Ninguna de las respuestas viejas era un error. Un muro grueso de tierra no pide aire acondicionado en Niamey; un armazón de madera aguanta un temblor; la mezcla de cal deja usar otra vez el ladrillo, y la de cemento lo rompe. Lo que les faltaba era velocidad y papeles: los bancos prestan para concreto, y los códigos se escribieron para él. Ahora las leyes se mueven. Alemania, Francia, la India y otros países tienen de nuevo normas para muros de tierra, y cada década se permite más altura a la madera industrial, porque las vigas gruesas se carbonizan despacio por fuera y conservan la fuerza por dentro. Hay impresoras que sacan muros de concreto, o de pura arcilla del lugar, como en Tecla, una casita hecha en Italia en 2021, aunque el techo, los caños y las puertas los sigue poniendo la gente. El edificio más ecológico suele ser el que ya está en pie. Y en una aldea la prueba es más simple: ¿pueden repararlo quienes viven ahí, con lo que tienen, cuando el experto se fue a su casa?" },
+      "camera": { "lon": -42, "lat": 27, "zoom": 1.15 },
+      "control": { "brickbelt": null },
+      "places": [
+        {
+          "id": "cement-and-sand",
+          "name": { "en": "Cement and sand", "es": "Cemento y arena" },
+          "at": [6.417, 7.917],
+          "cat": "material",
+          "type": "goods",
+          "date": "2024",
+          "place": { "en": "Obajana, Kogi, Nigeria", "es": "Obajana, Kogi, Nigeria" },
+          "text": { "en": "About 4 billion tonnes of cement a year, half a tonne for each person alive, and roughly half of it made in China. Obajana, in Nigeria, is one of Africa's biggest plants.", "es": "Unos 4000 millones de toneladas de cemento al año, media tonelada por cada persona viva, y cerca de la mitad en China. Obajana, en Nigeria, es una de las mayores plantas de África." },
+          "details": { "en": "Most of the gas doesn't come from the fuel. Limestone holds carbon dioxide, and heating it to 1,450 °C drives the gas out. Replacing part of the clinker with ash, slag or baked clay helps, and it is what the Romans did. World output has been flat for a decade. Concrete also swallows sand, from rivers, beaches and seabeds, as desert grains are too round to bind well. The UN's environment programme put the world's use of sand and gravel at 50 billion tonnes a year in 2022. Dug too fast, it lets riverbanks fall in the Mekong delta, and in India journalists and police who got in the way of sand gangs have been murdered.", "es": "La mayor parte del gas no viene del combustible. La caliza guarda dióxido de carbono, y al calentarla a 1450 °C el gas sale. Ayuda reemplazar parte del clínker con ceniza, escoria o arcilla cocida, como hacían los romanos. La producción mundial lleva una década estable. El concreto también se traga la arena de ríos, playas y fondos marinos, porque la del desierto es demasiado redonda para trabar bien. La ONU calculó en 2022 un consumo mundial de 50 000 millones de toneladas de arena y grava al año. Sacarla demasiado rápido derrumba orillas en el delta del Mekong, y en la India han asesinado a periodistas y policías que estorbaban a las mafias de la arena." },
+          "wiki": { "en": "Cement", "es": "Cemento" }
+        },
+        {
+          "id": "holy-cross-day-builders",
+          "name": { "en": "The day the roof is poured", "es": "El día que se cuela la losa" },
+          "at": [-99.0671, 19.3574],
+          "cat": "technique",
+          "type": "event",
+          "date": "2025-05-03",
+          "country": "MEX",
+          "place": { "en": "Iztapalapa, Mexico City, Mexico", "es": "Iztapalapa, Ciudad de México, México" },
+          "text": { "en": "On 3 May, the Day of the Holy Cross, Mexico's bricklayers put a cross with paper flowers on top of the job, and the owner feeds them. Pouring a home's concrete roof is a party too.", "es": "El 3 de mayo, día de la Santa Cruz, los albañiles de México ponen una cruz con flores de papel en lo alto de la obra, y el dueño invita la comida. Colar la losa de una casa también es una fiesta." },
+          "details": { "en": "A slab must be poured in one go, or it will crack at the joint. So relatives and neighbours come at dawn, mix cement, sand and gravel on the ground or in a hired drum, and carry it up in buckets, on the shoulder, until it is done. Then there is food: mole or carnitas in Mexico, a barbecue in Argentina, chicken and beer in Peru, where the 'techado' has godparents. Next year, or in ten, comes the second floor. Rods left upright on the roof are nicknamed 'varillas de la esperanza', rods of hope. Much of Latin America's housing has been built this way, with hardly any architects and with great skill at stretching money.", "es": "La losa se tiene que colar de una sola vez, o se raja en la unión. Por eso los parientes y vecinos llegan al alba, mezclan cemento, arena y grava en el suelo o en una revolvedora alquilada, y la suben en botes, al hombro, hasta terminar. Después se come: mole o carnitas en México, asado en la Argentina, pollo y cerveza en el Perú, donde el techado tiene padrinos. El año que viene, o dentro de diez, llega el segundo piso. A las varillas que quedan paradas en el techo les dicen «varillas de la esperanza». Buena parte de las viviendas de América Latina se hizo así, casi sin arquitectos y con mucho talento para estirar el dinero." },
+          "wiki": { "en": "Bricklayer", "es": "Albañil" }
+        },
+        {
+          "id": "gando-primary-school",
+          "name": { "en": "Gando Primary School", "es": "La escuela primaria de Gando" },
+          "at": [-0.5, 11.7],
+          "cat": "technique",
+          "type": "structure",
+          "date": "2001",
+          "country": "BFA",
+          "place": { "en": "Gando, Burkina Faso", "es": "Gando, Burkina Faso" },
+          "text": { "en": "Francis Kéré's first building, made with his own village. A raised tin roof shades a ceiling of clay bricks and lets hot air slip out between the two, so the classrooms stay cool with no electricity.", "es": "El primer edificio de Francis Kéré, hecho con su propia aldea. Un techo de chapa levantado da sombra a un cielorraso de ladrillos de tierra y deja escapar el aire caliente: las aulas están frescas sin electricidad." },
+          "details": { "en": "Kéré, a chief's son, was sent away at seven because Gando had no school, and learned in a baking tin-roofed classroom with over 100 children. He won a scholarship to Germany as a carpenter, studied architecture in Berlin and raised the money among friends. At home people wondered why someone who had been to Europe wanted to build with mud. He had them jump on a test arch. Women beat the floors smooth as their mothers had, children carried stones on the way to lessons, and young men learned a trade that they now sell elsewhere. In 2022 he became the first African to win the Pritzker Prize, architecture's highest.", "es": "A Kéré, hijo de un jefe, lo mandaron lejos a los siete años porque en Gando no había escuela, y aprendió en un aula de techo de chapa, ardiente, con más de 100 niños. Ganó una beca a Alemania como carpintero, estudió arquitectura en Berlín y juntó el dinero entre amigos. En casa se preguntaban por qué alguien que había estado en Europa quería construir con barro. Los hizo saltar sobre un arco de prueba. Las mujeres apisonaron los pisos como sus madres, los niños traían piedras camino a clase y los jóvenes aprendieron un oficio que hoy venden en otros lugares. En 2022 fue el primer africano en ganar el Premio Pritzker, el mayor de la arquitectura." },
+          "facts": [
+            {
+              "label": { "en": "Walls", "es": "Paredes" },
+              "value": { "en": "Pressed earth bricks with a little cement", "es": "Ladrillos de tierra prensada con un poco de cemento" }
+            },
+            {
+              "label": { "en": "Roof", "es": "Techo" },
+              "value": { "en": "Tin on a light steel truss, raised above a brick ceiling", "es": "Chapa sobre una armadura liviana de acero, separada del cielorraso de ladrillo" }
+            },
+            {
+              "label": { "en": "Built by", "es": "Quién la construye" },
+              "value": { "en": "The villagers of Gando", "es": "Los vecinos de Gando" }
+            },
+            {
+              "label": { "en": "Answer to", "es": "Responde a" },
+              "value": { "en": "Heat of 40 °C and heavy rain", "es": "Calor de 40 °C y lluvias fuertes" }
+            }
+          ],
+          "wiki": { "en": "Diébédo Francis Kéré", "es": "Diébédo Francis Kéré" }
+        },
+        {
+          "id": "mjostarnet",
+          "name": { "en": "Tall timber: Mjøstårnet", "es": "Madera en altura: Mjøstårnet" },
+          "at": [10.933, 60.876],
+          "cat": "technique",
+          "type": "structure",
+          "date": "2019",
+          "country": "NOR",
+          "place": { "en": "Brumunddal, Norway", "es": "Brumunddal, Noruega" },
+          "text": { "en": "Eighteen storeys and 85.4 metres of glued spruce, with a lift shaft of wood too. Milwaukee's Ascent passed it by about a metre in 2022, and a Sydney tower part of wood is over 180 metres.", "es": "Dieciocho pisos y 85,4 metros de abeto encolado, con el hueco del ascensor también de madera. El Ascent de Milwaukee lo superó por un metro en 2022, y una torre de Sídney, en parte de madera, pasa los 180 metros." },
+          "details": { "en": "The wood came from forests nearby, was glued into beams at a mill 15 km away and was put up almost without scaffolding, a few storeys at a time. The top floors have concrete slabs to add weight, for a tower of wood is so light that wind makes it sway uncomfortably. Sydney's Atlassian Central, which reached its full height in July 2026, is a hybrid: concrete core, steel outside, floors of timber within. The case for wood rests on the forest. A tree stores carbon only while the beam lasts, and only if another tree is planted. Old carpenters knew that too: they planted oaks for their grandchildren to build with.", "es": "La madera vino de bosques cercanos, se encoló en vigas en una planta a 15 km y se montó casi sin andamios, de a pocos pisos. Los de arriba tienen losas de concreto para dar peso, porque una torre de madera es tan liviana que el viento la mece y marea. El Atlassian Central de Sídney, que llegó a su altura total en julio de 2026, es un híbrido: núcleo de concreto, acero por fuera y pisos de madera por dentro. Todo depende del bosque. Un árbol guarda carbono mientras dure la viga, y solo si se planta otro. Los viejos carpinteros también lo sabían: plantaban robles para que construyeran sus nietos." },
+          "size": { "en": "85.4 m, 18 storeys", "es": "85,4 m, 18 pisos" },
+          "wiki": { "en": "Mjøstårnet", "es": "Mjøstårnet" }
+        }
+      ]
+    }
+  ],
+  "outcome": { "en": "Almost everything ever used to build is still in use somewhere: mud brick, thatch, stone, timber, lime, bamboo, steel, glass and concrete. New materials made buildings taller, faster and safer from fire, and moved the danger elsewhere, to quarries, kilns, asbestos lungs and a warming sky. What hasn't changed is that walls are raised by people, often poor and far from home, whose names are not on the plaque. The next question isn't only what we build with, but whether it can be repaired, reused and lived in by those who made it.", "es": "Casi todo lo que alguna vez sirvió para construir sigue en uso en algún lugar: adobe, paja, piedra, madera, cal, bambú, acero, vidrio y concreto. Los materiales nuevos hicieron edificios más altos, más rápidos y más seguros contra el fuego, y llevaron el peligro a otra parte: a las canteras, los hornos, los pulmones con asbesto y un cielo que se calienta. Lo que no cambió es que las paredes las levanta gente, a menudo pobre y lejos de su casa, cuyo nombre no está en la placa. La próxima pregunta no es solo con qué construimos, sino si se podrá reparar, volver a usar y habitar por quienes lo hicieron." },
+  "sources": [
+    {
+      "title": "UNESCO World Heritage Centre: Ancient Jericho/Tell es-Sultan",
+      "url": "https://whc.unesco.org/en/list/1687"
+    },
+    {
+      "title": "PNAS: Mauricio et al., The earliest adobe monumental architecture in the Americas (2021)",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.2102941118"
+    },
+    {
+      "title": "Smithsonian Magazine: The World's Oldest Papyrus and What It Can Tell Us About the Great Pyramids",
+      "url": "https://www.smithsonianmag.com/history/ancient-egypt-shipping-mining-farming-economy-pyramids-180956619/"
+    },
+    {
+      "title": "Physical Review Letters: Fall et al., Sliding Friction on Wet and Dry Sand (2014)",
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.112.175502"
+    },
+    {
+      "title": "MIT News: Riddle solved: Why was Roman concrete so durable? (2023)",
+      "url": "https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106"
+    },
+    {
+      "title": "Vitruvius, The Ten Books on Architecture (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/20239"
+    },
+    {
+      "title": "UNESCO World Heritage Centre: Buddhist Monuments in the Horyu-ji Area",
+      "url": "https://whc.unesco.org/en/list/660"
+    },
+    {
+      "title": "UNESCO World Heritage Centre: Canterbury Cathedral, St Augustine's Abbey and St Martin's Church",
+      "url": "https://whc.unesco.org/en/list/496"
+    },
+    {
+      "title": "White House Historical Association: Did enslaved people build the White House?",
+      "url": "https://www.whitehousehistory.org/questions/did-slaves-build-the-white-house"
+    },
+    {
+      "title": "Monticello: Nailery",
+      "url": "https://www.monticello.org/research-education/thomas-jefferson-encyclopedia/nailery/"
+    },
+    {
+      "title": "Australian Dictionary of Biography: James Bloodsworth",
+      "url": "https://adb.anu.edu.au/biographies/search/?query=bloodsworth"
+    },
+    {
+      "title": "Historic England: Shrewsbury Flaxmill Maltings",
+      "url": "https://historicengland.org.uk/get-involved/visit/shrewsbury-flaxmill-maltings/"
+    },
+    {
+      "title": "Pilkington: The float process",
+      "url": "https://www.pilkington.com/en/global/about/education/the-float-process/the-float-process"
+    },
+    {
+      "title": "World Health Organization: Asbestos, fact sheet (August 2026)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/asbestos"
+    },
+    {
+      "title": "Yale Law School, Avalon Project: The Code of Hammurabi",
+      "url": "https://avalon.law.yale.edu/ancient/hamcode.asp"
+    },
+    {
+      "title": "International Labour Organization: Unlocking bonded labour in South Asia's brick kilns (2017)",
+      "url": "https://www.ilo.org/global/about-the-ilo/newsroom/news/WCMS_542505/lang--en/index.htm"
+    },
+    {
+      "title": "ILO, UNICEF and Nepal's statistics bureau: survey of the brick industry (2021)",
+      "url": "https://www.ilo.org/kathmandu/info/public/pr/WCMS_767696/lang--en/index.htm"
+    },
+    {
+      "title": "Ballard Brief: Brick kiln communities in South Asia (2024)",
+      "url": "https://ballardbrief.byu.edu/issue-briefs/the-harmful-effects-of-living-in-brick-kiln-communities-in-the-south-asia-region"
+    },
+    {
+      "title": "Euronews: Hong Kong's bamboo scaffolding faces gradual phase-out (July 2025)",
+      "url": "https://www.euronews.com/2025/07/30/hong-kongs-traditional-bamboo-scaffolding-faces-gradual-phase-out"
+    },
+    {
+      "title": "The Star: Final report on the Tai Po blaze (October 2026)",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/23/incisive-final-report-on-the-deadly-tai-po-blaze-singles-out-four-government-bodies"
+    },
+    {
+      "title": "China Daily: Survey of rural migrant workers, 2024 (May 2025)",
+      "url": "https://www.chinadaily.com.cn/a/202505/22/WS682e8ff4a310a04af22c0e9e.html"
+    },
+    {
+      "title": "Our World in Data: Global cement production has plateaued (2025)",
+      "url": "https://ourworldindata.org/data-insights/global-cement-production-has-plateaued-over-the-last-decade"
+    },
+    {
+      "title": "UNEP: Sand and Sustainability: 10 Strategic Recommendations to Avert a Crisis (2022)",
+      "url": "https://www.unep.org/resources/report/sand-and-sustainability-10-strategic-recommendations-avert-crisis"
+    },
+    {
+      "title": "Anna Heringer: METI School, Bangladesh",
+      "url": "https://www.anna-heringer.com/projects/meti-school-bangladesh/"
+    },
+    {
+      "title": "New Atlas: Atlassian Central tops out (July 2026)",
+      "url": "https://newatlas.com/architecture/atlassian-central-timber-tower-tops-out/"
+    }
+  ]
+}

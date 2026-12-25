@@ -844,6 +844,56 @@ A backup made as Atlas Globe still opens.
     historians say.
   - Also a filter, **Religions through time** (People): the main religion, the main branch, or one religion's part of the
     people, at the Time machine's date. Followers before about 1850 are estimates, and the panel says how sure they are.
+- **Customs of the world (Explore → Customs of the world, v0.95.0):** what is usual, accepted, frowned upon or against
+  the law today, country by country.
+  - 34 subjects in six themes, for 201 countries: at home and at the table (shoes indoors, eating with your hand, the left
+    hand, alcohol, pork, dogs, toilet paper), meeting people (greetings, kisses, handshakes between men and women, tips,
+    bargaining), clothes (hats, bare shoulders, hair, face veils, topless beaches), love and marriage (arranged marriages,
+    cousins, several wives, living together, divorce, marrying before 18, marrying a foreigner), women, children and gender
+    (same-sex couples, other genders, women who decide for themselves, children who work, smacking), and belief, power and
+    the law (saying you don't believe, mocking those in power, cannabis, and since v0.99.0 owning a gun).
+  - On the map (the filter **Customs of the world**, Culture): one subject at a time, from usual to against the law; stripes
+    where the law forbids it but it is common or tolerated. A tap on a country says what people do there.
+  - A page for every country, from the panel, the Customs button on its card or the travel guide's Customs tab: what to know
+    first (the laws on top, then what to avoid, what to do and what may surprise you), every subject with a note where there
+    is more to say, who does it differently, and the sources with the month the laws were checked.
+  - The levels say how most adults in the towns and cities see each thing; the pages say "usual here", not "people here are
+    like this", and leave a subject out where no good source was found. The notes are in English and Spanish.
+  - A link opens a country's page: `#customs=JPN`. The search finds the subjects by everyday names in five languages.
+- **What's normal to me (Explore → Customs of the world → What's normal to me, v0.96.0):** say where you are from, and see
+  what would be different for you anywhere.
+  - Your country's usual answers count as yours. The app guesses the country from the device until you choose, and you can
+    change any answer that is not yours, one by one.
+  - Every country's page then has "For someone like you": in how many things it is much the same, theme by theme (a count,
+    never one percentage); what is normal to you and against the law there, first; what is normal to you and frowned upon;
+    what is normal there and not to you; and what is done another way.
+  - The countries where the least and the most would surprise you, and the filter **How different from what's normal to me**
+    (Culture), by all the subjects, one theme, or how many things normal to you are against the law there.
+  - "About you, if you like" puts first what touches you (a woman, a same-sex couple, trans or non-binary, no religion, a
+    dog…). It is kept in memory only and forgotten when the app closes. Your country and your answers stay on the device.
+  - A link opens it: `#customs=me`.
+- **Customs of the past (Explore → Customs of the world → Customs of the past, v0.97.0):** 69 cultures, from Babylon and the
+  cities of the Indus to Edo Japan, the Inuit and Victorian Britain, and what was usual, accepted, frowned upon or against the
+  law in each.
+  - **Who would you have been?** draws a life by the real odds: most often a farmer, now and then a slave, hardly ever a king.
+    As a woman, as a man or by chance; it says who was not free and how many children did not live to be five.
+  - What would surprise you there, compared with what is normal to you, and what only the past took as normal: slavery, human
+    sacrifice, leaving a newborn to die, blood feud, torture in court, public executions, a rank for life, paying for a bride.
+  - Who people were (six to nine ranks, each with its share of 1,000 people, its life and how it was for a woman), marriage,
+    childhood, foreigners, gender and love, belief and sacrifice, rank and law.
+  - Every share is an estimate and the page says what it rests on. What nobody knows is said to be unknown: the cities of the
+    Indus and Cahokia left no writing that can be read, so they have few answers.
+  - The filter **Customs of the past** (Culture) puts them on the map, with the Time machine's date only those of that time,
+    coloured by any subject. The card of a place in Life in the past links to its culture. The notes are in English and Spanish.
+  - A link opens it: `#customs=past`, or one culture: `#customs=past:athens`.
+- **Customs quizzes and stories (v0.98.0):** the customs of the world as questions, and told through time.
+  - **Usual here, forbidden there** (Learn → Quiz): in which of four countries is this usual, or against the
+    law, and where do people greet each other like this?
+  - **Whose custom was this?** (Learn → Quiz): which of four cultures of the past took this for granted?
+  - Neither asks about the subjects where a game would hurt (slavery, sacrifice, violence, children, who may love whom), and a
+    question is only asked when one answer is right.
+  - Every theme of a country's page, and the pages of the past, link to the stories that tell how the custom changed, and the
+    list of the stories opens the customs map, What's normal to me and Customs of the past.
 - **Deep time (Explore → Deep time, v0.45.0):** the Earth from its first days to today on one animated, interactive
   timeline, joined with the plate tectonics of Pangea to today. The continents move (the plate model back to a
   billion years ago, an impression before that), and the planet's look changes with time: a magma ocean, an orange
@@ -908,8 +958,8 @@ A backup made as Atlas Globe still opens.
   filter needs to be on for. The names are in `src/search/aliases.ts`, the places in `public/data/search/places.json`
   (`scripts/data/search/`).
   It also finds the filters themselves (v0.90.0), by name or by what people call them ("richest countries", "northern
-  lights", "DST"): choosing one turns it on. It finds the stories, 65 famous subjects told inside them (the French
-  Revolution, the Berlin Wall, the Moon landing) and over 6,200 battles, works, events and people: choosing one opens
+  lights", "DST"): choosing one turns it on. It finds the stories, 106 famous subjects told inside them (the French
+  Revolution, the Berlin Wall, the Moon landing) and over 6,600 battles, works, events and people: choosing one opens
   the story at that step. And 307 countries, empires and civilisations that no longer exist (the Soviet Union, the Ottoman
   Empire, New Spain): choosing one opens Borders through time at a map that has it, outlined, with its years, its capital
   and the countries that are there today; the few on none of the maps show today's regions in their place. An empty box
@@ -1056,6 +1106,43 @@ A backup made as Atlas Globe still opens.
     spices, sugar, coffee, tea and chocolate) and 248 dishes of the world, with where and when they were born.
   - Great structures: about 220 structures from Göbekli Tepe to the Burj Khalifa (why, how and by whom), the
     Seven Wonders, the race to the sky, and bridges, canals and dams.
+  - Homes, streets and daily life (v0.92.0 and v0.93.0): 20 stories, 319 steps and 1,162 items on the things nobody
+    thinks about until they fail.
+    - Building and the city: houses through time, from huts of mammoth bone to printed walls; how the world's peoples
+      build their homes; what we build with, from mud to glass; flats; streets and roads, and who made them; the shape of
+      cities; how water came to every home; and drains, sewers and toilets.
+    - Daily life (v0.93.0): what we throw away; light at night; keeping warm and cool; kitchens and keeping food; washing;
+      beds, chairs and sleep; what we wear; getting around town; shops and markets; childhood and school; fire and safety;
+      and saying goodbye to the dead.
+    - Each covers the whole world, says how things were made and who did the work, and ends with how it is done today and
+      who still goes without, with the countries coloured from the figures of the WHO, UNICEF, the World Bank and others.
+    - Four tours: **Under the city**, from the drains of Mohenjo-daro to Tokyo's flood hall; **A roof over our heads**,
+      from huts of mammoth bone to Villa El Salvador in Lima; **An ordinary day**, from a pea at the window to a hammock;
+      and **Saying goodbye**, nine farewells from a cave in Kenya to a jazz band in New Orleans.
+    - On the map (v0.94.0), from the buttons at the top of the list or the Filters panel:
+      - **Homes of the world:** 301 kinds of home in 169 countries, from gers, igloos and mud towers to council flats,
+        suburbs, shacks and refugee shelters, coloured by what their walls are made of. A card says whose home it is,
+        what the walls, roof and floor are made of, who builds it and how long it lasts, how people live in it, which
+        problem it solves (cold, heat, floods, wind, earthquakes, a life on the move...) and how it is today, and lights
+        up the countries where it is built. Options pick a material, a problem, or the homes lived in today or in the
+        past; at a past date the map has the homes there were by then. 74 of them open their step in a story, and back.
+      - **Water, toilets and cooking by country:** safe and basic drinking water, safe and basic toilets, people with no
+        toilet at all, and clean cooking (WHO, UNICEF and the World Bank, 2019 or later), each with what it means.
+      - Two quizzes (Where is this home from? and What was this home built for?) and a Pin it pack of 279 homes.
+      - The homes are in `scripts/data/homes/` (one file per part of the world; its README has the format), the figures
+        in `scripts/data/attributes/services_wb.json`.
+    - The stories are in `scripts/data/living/`.
+  - Customs and society (v0.98.0): 12 stories, 192 steps and 662 items on how people have lived with one another, and on who
+    paid for it.
+    - Manners and faces: greetings, from two kings' handshake in 845 BC to a wave through glass; manners at the table; hats,
+      hair and veils; what was forbidden, and by whom.
+    - Families and love: getting married; what women could do; love and gender.
+    - Rank and power: born to a rank; people as property; children at work; the stranger at the door; gifts to the gods, from
+      the first feasts to a flower on the pavement.
+    - Each covers the whole world, tells the harm plainly and who stood up to it, gives disputed numbers as ranges,
+      and ends with how it is today. No culture is told as better or worse than another.
+    - Three tours: **Good manners around the world**, from Nimrud to a bite of injera; **They said no**, from Yanga's free town
+      to a lunch counter in Greensboro; and **A stranger at the door**, from Sinuhe to a plot of land in Uganda.
   - Peoples and civilizations: 18 stories and 936 items. The human story from Toumaï, 7 million years ago, to
     Homo erectus, the Neanderthals and Denisovans, Out of Africa, the peopling of the Americas and the
     Austronesian voyages; eleven civilizations (Mesopotamia, Egypt, the Indus, Persia, Kush and Aksum, ancient
@@ -1308,8 +1395,9 @@ A backup made as Atlas Globe still opens.
   same for everyone (the panel's Today list), a best score and badges. The map, its labels and filters come back as
   they were when a game ends.
   - **Pin it:** drop a pin where a place is, five rounds. A pin on the spot scores 5,000; 1,500 km off scores about
-    1,840. Seven packs of places from the app's own data: capitals, World Heritage sites, great structures, battles,
-    dishes, inventions and museums, or all of them mixed. Hard mode hides every name, even the seas'.
+    1,840. Sixteen packs, most of them places from the app's own data (capitals, World Heritage sites, great structures,
+    battles, dishes, inventions, museums, masterpieces, animals, trees, sports grounds, breeds and homes of the world),
+    or all of them mixed. Hard mode hides every name, even the seas'.
   - **Higher or lower:** which of two countries has more people, more forest, more coastline…? Twenty facts, the
     answer shown on the map as that fact's filter. The run goes on until the first wrong answer.
   - **Grand tour:** visit six cities in the shortest way you can find. By air (the shortest flight), by land (the
@@ -1795,9 +1883,10 @@ The quiz about the town (Learn → Quiz) is in `quiz.ts`, with a place in the 3D
 sure are we?" shows in colours, and what each kind of building rests on. `ahead.ts` makes today's ruins and Compare ready while AD 79 is
 looked at, so that the picture doesn't stand still when they are first asked for. The Herculaneum Gate and the water tower are built by
 `scripts/data/city3d/pompeii/gate.mjs`.
-**Ostia in 3D** (Phase 6 of `docs/pompeii-3d-plan.md`; `scripts/data/city3d/ostia/`): so far its ground plan about AD 200 and today, with
-the river, the coast and the harbours. `extract.mjs` keeps what OpenStreetMap maps, `build-plan.mjs` makes the plan and `land.mjs` paints the
-country round it (15 seconds; run both after a change to `src/city3d/site-ostia.ts`, which has the coast and the river). `src/city3d/landscapes.ts` says
+**Ostia in 3D** (Phase 6 of `docs/pompeii-3d-plan.md`; `scripts/data/city3d/ostia/`): the town about AD 200 and today, to fly over and walk
+through, with the river, the coast and the harbours; nobody in it yet. `extract.mjs` keeps what OpenStreetMap maps, `build-plan.mjs` makes the town
+and its rooms (half a minute), `walk.mjs` then works out where one can walk (run it after every `build-plan.mjs`), and `land.mjs` paints the
+country round it (run all three after a change to `src/city3d/site-ostia.ts`, which has the coast and the river). `src/city3d/landscapes.ts` says
 what the land and water of each city are, and `files.ts` where its files come from: the phone apps leave Ostia out (`lean.mjs`) and read it from
 the website the first time it is opened. `npm run test:ostia` checks it (part of `npm run check:data`).
 
@@ -1821,6 +1910,17 @@ country's or region's people followed what, at the dates when it changed, writte
 censuses; 2010 and 2020 are the Pew Research Center's figures (through Our World in Data, CC BY 4.0). Followers are those parts
 times the people living there then (`then/population.json`: HYDE, Gapminder and the UN), with China and India scaled to the
 Maddison Project Database 2023 (CC BY 4.0). The pages are written by hand from the works each one lists.
+
+**Customs of the world** (`scripts/data/customs/build-customs.mjs` builds `public/data/customs/` and `src/customs/subjects.ts`,
+v0.95.0; the format, the levels and the rules of writing in `scripts/data/customs/README.md`; its `--check` is in `npm run
+check:data`): written for this app from national laws, government travel advice (GOV.UK, the US State Department and others),
+UN bodies (UNICEF, the ILO, the WHO), the World Bank, the Pew Research Center, ILGA World, Human Rights Watch, the SBS Cultural
+Atlas and news agencies. Each country's page lists the sources of its laws and the month they were checked.
+
+**Customs of the past** (`scripts/data/customs/build-past.mjs` builds `public/data/customs/past.json`, `public/data/customs/past/`
+and `src/customs/past-subjects.ts`, v0.97.0; the format and the rules in `scripts/data/customs/past/README.md`; its `--check` is
+in `npm run check:data`): written for this app from the histories, law codes, letters and travellers' accounts that each
+culture's page lists. The shares of each rank are orders of magnitude, from historians' estimates where there are any.
 
 **Lives on the map** (`scripts/data/lives/`, one file per person in the format of `scripts/data/lives/README.md`,
 built by `scripts/data/build-conflicts.mjs --kind lives`): written from Wikipedia and the sources each life lists,

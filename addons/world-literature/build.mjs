@@ -97,7 +97,7 @@ const pack = {
 };
 prune(pack);
 // Zoom: the builder writes it on the old docs' scale (5 a country, 8 a city); the map's own is a plain scale (16 a
-// country, 400 a city, the closest; v0.92.0). Stories written on the map's scale are left as they are. Mundora 0.58 stops at 40.
+// country, 400 a city, the closest; v0.100.0). Stories written on the map's scale are left as they are. Mundora 0.58 stops at 40.
 const realZoom = (z) => Math.round(Math.min(400, z <= 1 ? z : 2 ** (z - 1)) * 100) / 100;
 const zoomWalk = (x, conv) => {
   if (Array.isArray(x)) { for (const y of x) zoomWalk(y, conv); return; }

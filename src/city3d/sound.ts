@@ -128,7 +128,7 @@ export class Sound {
     const spot = ([a, b]: [number, number]): Source => ({ x: a, z: -b }), open = (h?: [number, number]) => !!h && hour > h[0] + 0.2 && hour < h[1] - 0.2;
     return {
       x, z, up: f.dist ? Math.max(0, cam.position.y - 1.6) : 0, yaw: Math.atan2(-this.ahead().x, -this.ahead().z), hour: view.hourNow, rise: view.sun.rise, set: view.sun.set, chirp: { january: 0, april: 0.25, july: 1.5, september: 1.25, october: 1 }[view.info.date], people,
-      fountains: now ? [] : near((town?.places ?? []).filter((p) => p.kind === 'fountain').map((p) => spot(p.at))),
+      fountains: now ? [] : near((town?.places ?? []).filter((p) => p.kind === 'fountain' || p.kind === 'basin').map((p) => spot(p.at))),
       carts: (A?.traffic.boxes ?? []).filter((b) => b.half > 0.8 && b.v > 0.1).map((b) => ({ x: b.x, z: b.z, much: b.v })), beasts,
       mills: (A?.mills ?? []).filter((m) => open(m.hours)).map((m) => spot(m.at)),
       hammers: now ? [] : near([...plan.shops, ...(town?.shops ?? [])].filter((s) => s.kind === 'workshop' && open(s.hours)).map((s) => spot(s.at))),
