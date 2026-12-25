@@ -105,6 +105,17 @@ jobs:
       - run: npm ci
       - run: npm run build
       - run: npx cap sync ios
+      - name: Resolve the Swift packages
+        # SwiftPM sometimes fails to download Capacitor's binary frameworks on the runners and then reports the
+        # half-made download as "already exists in file system": start again from an empty artifact cache, up to three
+        # times. Both builds below find the packages resolved.
+        run: |
+          for i in 1 2 3; do
+            rm -rf ~/Library/Caches/org.swift.swiftpm/artifacts
+            if xcodebuild -resolvePackageDependencies -project ios/App/App.xcodeproj -scheme App -derivedDataPath "$RUNNER_TEMP/dd" | tail -n 20; then exit 0; fi
+            echo "Resolving the Swift packages failed (attempt $i)"; sleep $((i * 15))
+          done
+          exit 1
       - name: Build for the simulator (no signing)
         if: ${{ !inputs.upload || env.HAS_ASC != 'true' }}
         run: |

@@ -36,7 +36,7 @@ const OPTIONAL = ['by', 'licenceUrl'];
 const MAX = 160;
 /** Licences the screen shows, in the short form; those before the break have a licence text to link to. */
 const WITH_TEXT = ['CC0', 'CC BY 4.0', 'CC BY-SA 4.0', 'CC BY-IGO 3.0', 'CC0 and CC BY 4.0', 'Public domain and CC BY-SA 4.0', 'ODbL 1.0',
-  'ODC-By 1.0', 'GPL-3.0', 'MIT', 'ISC', 'BSD 3-Clause', 'OFL 1.1', 'Unicode License v3', 'Each file’s own licence', 'Each photo’s own licence'];
+  'ODC-By 1.0', 'CC BY 3.0', 'OGL v3.0', 'OGL – Canada', 'GPL-3.0', 'MIT', 'ISC', 'BSD 3-Clause', 'OFL 1.1', 'Unicode License v3', 'Each file’s own licence', 'Each photo’s own licence'];
 const LICENCES = [...WITH_TEXT, 'Public domain', 'Free to use', 'Free to use with attribution', 'Free to use with citation', 'Cited as a source'];
 
 // ---- The app.
@@ -117,32 +117,34 @@ const KNOWN = [
   'natural earth', 'ocha|humanitarian data exchange', 'geonames', 'blue marble', 'stockli', 'basemap', 'tom patterson|shadedrelief', 'etopo', 'amante',
   'terrain tiles', 'mapzen|tilezen', 'aws', '3dep', 'srtm', 'gmted2010|gmted', 'arcticdem', 'eu dem', 'copernicus',
   'geoscience australia', 'open government licence canada', 'offene daten osterreichs', 'inegi', 'land information new zealand|linz',
-  'kartverket', 'environment agency', 'sentinel 2 cloudless', 'eox', 'gibs', 'worldview', 'eosdis', 'modis', 'viirs', 'amsr2',
+  'kartverket', 'environment agency', 'sentinel 2 cloudless', 'eox', 'gibs', 'worldview', 'eosdis', 'modis', 'viirs', 'amsr2', 'omps',
   'factbook', 'mledoze', 'world bank', 'datahub', 'our world in data|owid', 'global carbon project', 'ember', 'energy institute',
   'undp', 'world happiness report', 'wellbeing research centre', 'gallup', 'ncd risc', 'country coder', 'openstreetmap',
-  'iana|tz database', 'countries ruby gem|countries gem', 'samayo|country json', 'olympedia', 'keithgalli|keith galli',
+  'iana|tz database', 'poly haven|polyhaven', 'makehuman', 'countries ruby gem|countries gem', 'samayo|country json', 'olympedia', 'keithgalli|keith galli',
   'mineral commodity summaries', 'world nuclear association', 'kimberley process',
   // Nature.
   'gbif', 'resolve', 'dinerstein', 'gebco', 'iho', 'wallace', 'olson', 'conservation international',
   // The Earth.
-  'anss|comcat', 'smithsonian|global volcanism program', 'crust1 0', 'laske', 'world magnetic model', 'gufm1', 'igrf', 'pb2002',
+  'space weather prediction center|swpc|ovation', 'glim|global lithological map', 'hartmann', 'major mineral deposits', 'anss|comcat', 'smithsonian|global volcanism program', 'crust1 0', 'laske', 'world magnetic model', 'gufm1', 'igrf', 'pb2002',
   'nordpil', 'ahlenius', 'bird 2003|peter bird', 'nnr morvel56', 'argus', 'merdith', 'gplates', 'chronostratigraphic', 'cgmw',
   'paleobiology database', 'planck', 'fixsen', 'gough', 'connelly', 'kruijer', 'dauphas', 'wang et al', 'era interim', 'ecmwf',
   'dee', 'gpcp', 'adler', 'huffman', 'ersst', 'huang', 'koppen', 'kottek', 'rubel', 'beck', 'koppen climate lookup', 'cru cl',
   'climatic research unit', 'university of east anglia', 'new et al|new m',
+  'hadcrut|met office', 'temp12k|kaufman', 'epica', 'spratt|lisiecki', 'natural resources canada|nrcan|dyke', 'dated 1|hughes', 'paleoclimatology',
   // Space.
   'solar system treks|trek', 'astrogeology', 'planetary nomenclature', 'iau', 'solar system scope', 'jhuapl', 'carnegie',
   'arizona state university', 'dlr', 'space science institute', 'swri', 'gsfc', 'jpl', 'messenger', 'magellan', 'lro', 'viking',
   'mgs', 'galileo', 'voyager', 'cassini', 'dawn', 'new horizons', 'lola', 'mola', 'pds geosciences', 'cgi moon kit', 'standish',
   'small body database', 'd3 celestial', 'olaf frohn', 'xhip', 'kostjuk', 'davenhall', 'vizier', 'seds', 'stellarium', 'eso',
   'brunier', 'hurt', 'johnson', 'astronomical almanac', 'lieske', 'mallama',
+  'openngc|mattia verga', 'washington double star|us naval observatory', 'international meteor organization', 'astronomy engine|cosinekitty',
   // History and the cards' own sources.
-  'historical basemaps', 'ourednik', 'thinkquest', 'unesco|world heritage list', 'slavevoyages|trans atlantic slave trade database',
-  'unaids', 'fao', 'whoi', 'mbari', 'schmidt ocean institute', 'interridge', 'earth impact database', 'cnsa', 'isro', 'jaxa', 'esa',
+  'historical basemaps', 'ourednik', 'thinkquest', 'gapminder', 'maddison', 'pew research', 'v dem|regimes of the world', 'unesco|world heritage list', 'slavevoyages|trans atlantic slave trade database',
+  'aiello', 'venner', 'salomon', 'unaids', 'fao', 'whoi', 'mbari', 'schmidt ocean institute', 'interridge', 'earth impact database', 'cnsa', 'isro', 'jaxa', 'esa',
   // Code and fonts that the README and the credit lines name.
   'flag icons|lipiridis', 'noto', 'jigmo',
   // Words, pictures and what is read live.
-  'wikidata', 'qlever', 'cldr', 'wikisource', 'idescat', 'istat', 'citypopulation', 'wikipedia', 'wikimedia commons', 'wikivoyage',
+  'wikidata', 'qlever', 'cldr', 'wikisource', 'idescat', 'istat', 'citypopulation', 'wikipedia', 'wikimedia commons', 'wikivoyage', 'radio aporee', 'national park service',
   'usgs|u s geological survey', 'open meteo', 'wheretheiss|where the iss', 'inaturalist', 'obis', 'macrostrat', 'nasa', 'noaa', 'ncei',
 ].map((k) => ({ k, alts: k.split('|').map(norm) }));
 const found = (text, n) => n.alts.some((a) => text.includes(a));

@@ -1,0 +1,3723 @@
+{
+ "_about": "Showpiece double and multiple stars for the naked eye, binoculars and small telescopes, chosen to cover both hemispheres and every season (checked November 2026). For each pair, the separation (sep, arcseconds), position angle (pa, degrees from north through east), the year of that measure (epoch) and the magnitudes (mags) are the most recent measure in the Washington Double Star Catalog (US Naval Observatory, summary file of October 2026), and ra/dec are the WDS precise J2000 position of the primary in degrees. For gamma Andromedae the 2025 catalogue entry (8.3 arcseconds) disagrees with every other modern measure, so the 2006 value from the Webb Deep-Sky Society is used instead. 'pair' is the WDS component code (AB where the WDS gives none); for multiple stars the main pair is given and the others are described in the text. hip is the Hipparcos number of the primary, matched by position to the app's star data (XHIP via d3-celestial) and cross-checked with the RASC Double Star Observing Program list. Colours are as described by observers in the cited sources (perceived colours vary with the observer and the telescope). minAperture is the smallest aperture in millimetres that should split the pair comfortably in steady air: 0 for naked-eye pairs and 50 for binocular pairs, otherwise an estimate from the Dawes limit (116/D arcseconds) scaled up for unequal pairs and checked against the observing notes in the sources. Pairs whose stars orbit quickly (for example gamma Virginis, alpha Centauri, 70 Ophiuchi, zeta Herculis, xi Ursae Majoris) change their separation and angle over the years, as their texts say.",
+ "doubles": [
+  {
+   "id": "eta-cas",
+   "name": {
+    "en": "Achird",
+    "es": "Achird"
+   },
+   "desig": "η Cas",
+   "con": "Cas",
+   "hip": 3821,
+   "ra": 12.276,
+   "dec": 57.815,
+   "wds": "00491+5749",
+   "pair": "AB",
+   "mags": [
+    3.52,
+    7.36
+   ],
+   "sep": 13.5,
+   "pa": 327,
+   "epoch": 2025,
+   "colours": {
+    "en": "yellow and orange",
+    "es": "amarilla y anaranjada"
+   },
+   "minAperture": 50,
+   "text": {
+    "en": "A yellow Sun-like star with a fainter orange companion 13″ away: a true binary measured more than a thousand times since William Herschel found it in 1779. Low power splits it; a little more magnification brings out the colours.",
+    "es": "Una estrella amarilla parecida al Sol con una compañera anaranjada más débil a 13″: una binaria verdadera medida más de mil veces desde que William Herschel la descubrió en 1779. Se separa con pocos aumentos; con algunos más resaltan los colores."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, November 2007",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2007/Nov"
+    }
+   ]
+  },
+  {
+   "id": "zeta-psc",
+   "name": {
+    "en": "Zeta Piscium",
+    "es": "Zeta Piscium"
+   },
+   "desig": "ζ Psc",
+   "con": "Psc",
+   "hip": 5737,
+   "ra": 18.433,
+   "dec": 7.575,
+   "wds": "01137+0735",
+   "pair": "AB",
+   "mags": [
+    5.22,
+    6.26
+   ],
+   "sep": 22.8,
+   "pa": 63,
+   "epoch": 2021,
+   "colours": {
+    "en": "yellow and yellow-orange",
+    "es": "amarilla y amarillo anaranjada"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "An easy, bright pair 23″ apart for any small telescope at low power; look for a slightly warmer tint in the fainter star.",
+    "es": "Un par fácil y brillante, separado 23″, para cualquier telescopio pequeño con pocos aumentos; fíjate en el tono algo más cálido de la estrella más débil."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    },
+    {
+     "title": "RASC Double Star Observing Program checklist (2021)",
+     "url": "https://rasc.ca/sites/default/files/RASC%20DS%20main%20checklist%20210411.pdf"
+    }
+   ]
+  },
+  {
+   "id": "beta-tuc",
+   "name": {
+    "en": "Beta Tucanae",
+    "es": "Beta Tucanae"
+   },
+   "desig": "β Tuc",
+   "con": "Tuc",
+   "hip": 2484,
+   "ra": 7.886,
+   "dec": -62.958,
+   "wds": "00315-6257",
+   "pair": "AC",
+   "mags": [
+    4.28,
+    4.51
+   ],
+   "sep": 27.1,
+   "pa": 168,
+   "epoch": 2021,
+   "colours": {
+    "en": "white, both",
+    "es": "blancas las dos"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "Two almost equal white stars 27″ apart, one of the most splendid pairs in the southern sky for a small telescope (steady binoculars may show it too). The fainter star is itself a very close binary for big telescopes.",
+    "es": "Dos estrellas blancas casi iguales separadas 27″, uno de los pares más espléndidos del cielo austral para un telescopio pequeño (unos binoculares bien firmes también pueden mostrarlo). La más débil es a su vez una binaria muy cerrada para telescopios grandes."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, October 2007",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2007/Oct"
+    }
+   ]
+  },
+  {
+   "id": "p-eri",
+   "name": {
+    "en": "p Eridani",
+    "es": "p Eridani"
+   },
+   "desig": "p Eri",
+   "con": "Eri",
+   "hip": 7751,
+   "ra": 24.949,
+   "dec": -56.193,
+   "wds": "01398-5612",
+   "pair": "AB",
+   "mags": [
+    5.78,
+    5.9
+   ],
+   "sep": 11.3,
+   "pa": 185,
+   "epoch": 2024,
+   "colours": {
+    "en": "deep yellow, both",
+    "es": "amarillo intenso, las dos"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "A near neighbour of the Sun, often called the southern 61 Cygni: two orange-yellow dwarf stars of almost equal brightness, 11″ apart, that orbit each other in about 480 years. The gap is slowly widening towards about 11.8″ around 2040.",
+    "es": "Una vecina cercana del Sol, a menudo llamada la 61 Cygni del sur: dos estrellas enanas amarillo anaranjadas casi igual de brillantes, separadas 11″, que se orbitan en unos 480 años. La separación crece poco a poco hasta unos 11.8″ hacia 2040."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, October 2008",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2008/Oct"
+    }
+   ]
+  },
+  {
+   "id": "gamma-ari",
+   "name": {
+    "en": "Mesarthim",
+    "es": "Mesarthim"
+   },
+   "desig": "γ Ari",
+   "con": "Ari",
+   "hip": 8832,
+   "ra": 28.382,
+   "dec": 19.294,
+   "wds": "01535+1918",
+   "pair": "AB",
+   "mags": [
+    4.52,
+    4.58
+   ],
+   "sep": 7.2,
+   "pa": 359,
+   "epoch": 2025,
+   "colours": {
+    "en": "white, both",
+    "es": "blancas las dos"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "A matched pair of white stars 7″ apart, like the headlights of a distant car; Robert Hooke noticed it in 1664 and a 50–60 mm telescope at ×50 splits it easily.",
+    "es": "Un par gemelo de estrellas blancas separadas 7″, como los faros de un auto lejano; Robert Hooke lo notó en 1664 y un telescopio de 50–60 mm a ×50 lo separa con facilidad."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, November 2006",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2006/Nov"
+    },
+    {
+     "title": "Astronomy: Time-tested double stars (G. Chaple)",
+     "url": "https://www.astronomy.com/science/time-tested-double-stars/"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    }
+   ]
+  },
+  {
+   "id": "alpha-psc",
+   "name": {
+    "en": "Alrescha",
+    "es": "Alrescha"
+   },
+   "desig": "α Psc",
+   "con": "Psc",
+   "hip": 9487,
+   "ra": 30.512,
+   "dec": 2.764,
+   "wds": "02020+0246",
+   "pair": "AB",
+   "mags": [
+    4.1,
+    5.17
+   ],
+   "sep": 1.9,
+   "pa": 257,
+   "epoch": 2025,
+   "colours": {
+    "en": "white, both",
+    "es": "blancas las dos"
+   },
+   "minAperture": 100,
+   "text": {
+    "en": "A tight binary, now only about 1.9″ apart and changing very slowly, that needs steady air and ×150 or more; a good test once you have split the easier pairs.",
+    "es": "Una binaria cerrada, ahora a solo 1.9″ y que cambia muy lentamente; necesita aire estable y ×150 o más. Una buena prueba cuando ya separaste los pares fáciles."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, November 2026",
+     "url": "https://webbdeepsky.com/double-stars/2026/doubles/november"
+    }
+   ]
+  },
+  {
+   "id": "gamma-and",
+   "name": {
+    "en": "Almach",
+    "es": "Almach"
+   },
+   "desig": "γ And",
+   "con": "And",
+   "hip": 9640,
+   "ra": 30.975,
+   "dec": 42.33,
+   "wds": "02039+4220",
+   "pair": "A,BC",
+   "mags": [
+    2.31,
+    5.02
+   ],
+   "sep": 9.5,
+   "pa": 63,
+   "epoch": 2006,
+   "colours": {
+    "en": "golden orange and blue",
+    "es": "dorada anaranjada y azul"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "A bright golden-orange star with a small blue companion about 9.5″ away, like a miniature Albireo. The blue star is itself a very close pair beyond the reach of small telescopes.",
+    "es": "Una estrella brillante dorada anaranjada con una pequeña compañera azul a unos 9.5″, como un Albireo en miniatura. La estrella azul es a su vez un par muy cerrado fuera del alcance de los telescopios pequeños."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, December 2006",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2006/Dec"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    },
+    {
+     "title": "Astronomy: Discover the sky's best double stars",
+     "url": "https://www.astronomy.com/observing/discover-the-skys-best-double-stars/"
+    }
+   ]
+  },
+  {
+   "id": "alpha-umi",
+   "name": {
+    "en": "Polaris",
+    "es": "Estrella Polar"
+   },
+   "desig": "α UMi",
+   "con": "UMi",
+   "hip": 11767,
+   "ra": 37.955,
+   "dec": 89.264,
+   "wds": "02318+8916",
+   "pair": "AB",
+   "mags": [
+    2.04,
+    9.1
+   ],
+   "sep": 18.4,
+   "pa": 236,
+   "epoch": 2016,
+   "colours": {
+    "en": "yellowish and blue",
+    "es": "amarillenta y azul"
+   },
+   "minAperture": 60,
+   "text": {
+    "en": "The Pole Star has a faint 9th-magnitude companion 18″ away. Once your eye looks past the glare it is an easy catch for a 60 mm telescope, and it never sets for northern observers.",
+    "es": "La Estrella Polar tiene una compañera débil de magnitud 9 a 18″. Cuando el ojo se acostumbra al brillo de la principal, es fácil con un telescopio de 60 mm, y para quienes observan desde el norte nunca se pone."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    },
+    {
+     "title": "RASC Double Star Observing Program checklist (2021)",
+     "url": "https://rasc.ca/sites/default/files/RASC%20DS%20main%20checklist%20210411.pdf"
+    }
+   ]
+  },
+  {
+   "id": "omega-for",
+   "name": {
+    "en": "Omega Fornacis",
+    "es": "Omega Fornacis"
+   },
+   "desig": "ω For",
+   "con": "For",
+   "hip": 11918,
+   "ra": 38.461,
+   "dec": -28.232,
+   "wds": "02338-2814",
+   "pair": "AB",
+   "mags": [
+    4.95,
+    7.71
+   ],
+   "sep": 11.0,
+   "pa": 246,
+   "epoch": 2013,
+   "colours": {
+    "en": "golden white and grey-blue",
+    "es": "blanco dorada y gris azulada"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "A pretty, unequal pair 11″ apart in a quiet corner of the southern sky; Sissy Haas calls it a showcase pair and its stars have hardly moved since John Herschel found it in 1834.",
+    "es": "Un par bonito y desigual separado 11″ en un rincón tranquilo del cielo austral; Sissy Haas lo llama un par de exhibición y sus estrellas casi no se han movido desde que John Herschel lo descubrió en 1834."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, November 2013",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2013/Nov"
+    }
+   ]
+  },
+  {
+   "id": "eta-per",
+   "name": {
+    "en": "Miram",
+    "es": "Miram"
+   },
+   "desig": "η Per",
+   "con": "Per",
+   "hip": 13268,
+   "ra": 42.674,
+   "dec": 55.895,
+   "wds": "02507+5554",
+   "pair": "AB",
+   "mags": [
+    3.76,
+    8.5
+   ],
+   "sep": 27.1,
+   "pa": 301,
+   "epoch": 2024,
+   "colours": {
+    "en": "light orange and blue",
+    "es": "anaranjado claro y azul"
+   },
+   "minAperture": 60,
+   "text": {
+    "en": "An orange supergiant with a faint blue companion 27″ away: a lovely colour contrast at low to medium power.",
+    "es": "Una supergigante anaranjada con una compañera azul débil a 27″: un hermoso contraste de colores con aumentos bajos o medios."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, December 2008",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2008/Dec"
+    }
+   ]
+  },
+  {
+   "id": "theta-eri",
+   "name": {
+    "en": "Acamar",
+    "es": "Acamar"
+   },
+   "desig": "θ Eri",
+   "con": "Eri",
+   "hip": 13847,
+   "ra": 44.565,
+   "dec": -40.305,
+   "wds": "02583-4018",
+   "pair": "AB",
+   "mags": [
+    3.2,
+    4.12
+   ],
+   "sep": 8.2,
+   "pa": 90,
+   "epoch": 2020,
+   "colours": {
+    "en": "white, both",
+    "es": "blancas las dos"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "A brilliant white pair 8″ apart, about 20° from Achernar, that Webb Society observers call glorious; a small telescope at ×50 splits it.",
+    "es": "Un par blanco y brillante separado 8″, a unos 20° de Achernar, que los observadores de la Webb Society llaman glorioso; un telescopio pequeño a ×50 lo separa."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, December 2006",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2006/Dec"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, November 2020",
+     "url": "https://webbdeepsky.com/double-stars/2020/doubles/november"
+    }
+   ]
+  },
+  {
+   "id": "zeta-ret",
+   "name": {
+    "en": "Zeta Reticuli",
+    "es": "Zeta Reticuli"
+   },
+   "desig": "ζ Ret",
+   "con": "Ret",
+   "hip": 15371,
+   "ra": 49.553,
+   "dec": -62.506,
+   "wds": "03182-6230",
+   "pair": "AB",
+   "mags": [
+    5.3,
+    5.57
+   ],
+   "sep": 309.1,
+   "pa": 217,
+   "epoch": 2016,
+   "colours": {
+    "en": "yellow, both",
+    "es": "amarillas las dos"
+   },
+   "minAperture": 0,
+   "text": {
+    "en": "Two Sun-like yellow stars 5′ apart that sharp eyes can split without any optics under a properly dark sky; binoculars make it easy.",
+    "es": "Dos estrellas amarillas parecidas al Sol separadas 5′, que una vista aguda puede separar sin instrumentos bajo un cielo realmente oscuro; con binoculares es fácil."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "BBC Sky at Night: Zeta Reticuli",
+     "url": "https://skyatnightmagazine.com/space-science/zeta-reticuli-binary-star-sytem"
+    }
+   ]
+  },
+  {
+   "id": "f-eri",
+   "name": {
+    "en": "f Eridani",
+    "es": "f Eridani"
+   },
+   "desig": "f Eri",
+   "con": "Eri",
+   "hip": 17797,
+   "ra": 57.149,
+   "dec": -37.62,
+   "wds": "03486-3737",
+   "pair": "AB",
+   "mags": [
+    4.72,
+    5.25
+   ],
+   "sep": 8.2,
+   "pa": 216,
+   "epoch": 2020,
+   "colours": {
+    "en": "pale yellow, both",
+    "es": "amarillo pálido, las dos"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "A bright, nearly equal pair 8″ apart that John Herschel called a 'superb double star'; the gap has slowly grown since 1826.",
+    "es": "Un par brillante y casi parejo separado 8″ que John Herschel llamó una «estrella doble soberbia»; la separación ha crecido poco a poco desde 1826."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, December 2008",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2008/Dec"
+    }
+   ]
+  },
+  {
+   "id": "32-eri",
+   "name": {
+    "en": "32 Eridani",
+    "es": "32 Eridani"
+   },
+   "desig": "32 Eri",
+   "con": "Eri",
+   "hip": 18255,
+   "ra": 58.573,
+   "dec": -2.955,
+   "wds": "03543-0257",
+   "pair": "AB",
+   "mags": [
+    4.8,
+    5.89
+   ],
+   "sep": 6.9,
+   "pa": 349,
+   "epoch": 2021,
+   "colours": {
+    "en": "yellow and pale blue",
+    "es": "amarilla y azul pálido"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "A tight, colourful pair 7″ apart, a yellow giant with a bluish-white companion; best at about ×100.",
+    "es": "Un par cerrado y colorido separado 7″: una gigante amarilla con una compañera blanco azulada. Se ve mejor a unos ×100."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, December 2012",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2012/Dec"
+    }
+   ]
+  },
+  {
+   "id": "iota-pic",
+   "name": {
+    "en": "Iota Pictoris",
+    "es": "Iota Pictoris"
+   },
+   "desig": "ι Pic",
+   "con": "Pic",
+   "hip": 22531,
+   "ra": 72.73,
+   "dec": -53.462,
+   "wds": "04509-5328",
+   "pair": "AB",
+   "mags": [
+    5.61,
+    6.24
+   ],
+   "sep": 12.7,
+   "pa": 58,
+   "epoch": 2025,
+   "colours": {
+    "en": "yellow, both",
+    "es": "amarillas las dos"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "Two yellowish stars 12.7″ apart that Hartung called 'an excellent object for small telescopes'; a true pair whose position has hardly changed since it was found.",
+    "es": "Dos estrellas amarillentas separadas 12.7″ que Hartung llamó «un objeto excelente para telescopios pequeños»; un par verdadero cuya posición casi no ha cambiado desde su descubrimiento."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, December 2009",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2009/Dec"
+    }
+   ]
+  },
+  {
+   "id": "beta-ori",
+   "name": {
+    "en": "Rigel",
+    "es": "Rigel"
+   },
+   "desig": "β Ori",
+   "con": "Ori",
+   "hip": 24436,
+   "ra": 78.634,
+   "dec": -8.202,
+   "wds": "05145-0812",
+   "pair": "A,BC",
+   "mags": [
+    0.3,
+    6.8
+   ],
+   "sep": 9.4,
+   "pa": 204,
+   "epoch": 2023,
+   "colours": {
+    "en": "blue-white and bluish",
+    "es": "blanco azulada y azulada"
+   },
+   "minAperture": 60,
+   "text": {
+    "en": "Brilliant blue-white Rigel has a 7th-magnitude companion 9.5″ away, about 400 times fainter. In steady air 60–80 mm at ×100 or more shows it; when the air shimmers it hides in the glare.",
+    "es": "La brillante Rigel, blanco azulada, tiene una compañera de magnitud 7 a 9.5″, unas 400 veces más débil. Con aire estable, 60–80 mm a ×100 o más la muestran; si el aire tiembla, se esconde en el resplandor."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, January 2011",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2011/Jan"
+    },
+    {
+     "title": "Astronomy: Observe Orion with ease (G. Chaple)",
+     "url": "https://www.astronomy.com/astronomy-for-beginners/observe-orion-with-ease/"
+    }
+   ]
+  },
+  {
+   "id": "delta-ori",
+   "name": {
+    "en": "Mintaka",
+    "es": "Mintaka"
+   },
+   "desig": "δ Ori",
+   "con": "Ori",
+   "hip": 25930,
+   "ra": 83.002,
+   "dec": -0.299,
+   "wds": "05320-0018",
+   "pair": "AC",
+   "mags": [
+    2.41,
+    6.83
+   ],
+   "sep": 51.8,
+   "pa": 0,
+   "epoch": 2023,
+   "colours": {
+    "en": "white and blue",
+    "es": "blanca y azul"
+   },
+   "minAperture": 50,
+   "text": {
+    "en": "The westernmost star of Orion's Belt has a 7th-magnitude companion 52″ to the north: a wide, easy pair at low power.",
+    "es": "La estrella más occidental del Cinturón de Orión tiene una compañera de magnitud 7 a 52″ hacia el norte: un par amplio y fácil con pocos aumentos."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Astronomy: Observe Orion with ease (G. Chaple)",
+     "url": "https://www.astronomy.com/astronomy-for-beginners/observe-orion-with-ease/"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    }
+   ]
+  },
+  {
+   "id": "lambda-ori",
+   "name": {
+    "en": "Meissa",
+    "es": "Meissa"
+   },
+   "desig": "λ Ori",
+   "con": "Ori",
+   "hip": 26207,
+   "ra": 83.784,
+   "dec": 9.934,
+   "wds": "05351+0956",
+   "pair": "AB",
+   "mags": [
+    3.51,
+    5.45
+   ],
+   "sep": 4.3,
+   "pa": 44,
+   "epoch": 2026,
+   "colours": {
+    "en": "white, both",
+    "es": "blancas las dos"
+   },
+   "minAperture": 60,
+   "text": {
+    "en": "The star at Orion's head is a close pair (4.3″) of hot, brilliant white stars; Astronomy's Glenn Chaple split it with a 60 mm refractor at ×117.",
+    "es": "La estrella de la cabeza de Orión es un par cerrado (4.3″) de estrellas blancas, calientes y brillantes; Glenn Chaple, de la revista Astronomy, lo separó con un refractor de 60 mm a ×117."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Astronomy: Observe Orion with ease (G. Chaple)",
+     "url": "https://www.astronomy.com/astronomy-for-beginners/observe-orion-with-ease/"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, January 2007",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2007/Jan"
+    }
+   ]
+  },
+  {
+   "id": "theta1-ori",
+   "name": {
+    "en": "Trapezium",
+    "es": "Trapecio"
+   },
+   "desig": "θ¹ Ori",
+   "con": "Ori",
+   "hip": 26221,
+   "ra": 83.819,
+   "dec": -5.39,
+   "wds": "05353-0523",
+   "pair": "CD",
+   "mags": [
+    5.06,
+    6.38
+   ],
+   "sep": 13.8,
+   "pa": 60,
+   "epoch": 2021,
+   "colours": {
+    "en": "white, all four",
+    "es": "blancas las cuatro"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "Four young stars in a tiny trapezium at the heart of the Orion Nebula; a small telescope at ×50–70 shows all four, and bigger telescopes in steady air reveal fainter members too.",
+    "es": "Cuatro estrellas jóvenes en un diminuto trapecio en el corazón de la Nebulosa de Orión; un telescopio pequeño a ×50–70 muestra las cuatro, y telescopios mayores con aire estable revelan miembros más débiles."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    },
+    {
+     "title": "Astronomy: Observe Orion with ease (G. Chaple)",
+     "url": "https://www.astronomy.com/astronomy-for-beginners/observe-orion-with-ease/"
+    }
+   ]
+  },
+  {
+   "id": "iota-ori",
+   "name": {
+    "en": "Hatysa",
+    "es": "Hatysa"
+   },
+   "desig": "ι Ori",
+   "con": "Ori",
+   "hip": 26241,
+   "ra": 83.858,
+   "dec": -5.91,
+   "wds": "05354-0555",
+   "pair": "AB",
+   "mags": [
+    2.77,
+    7.73
+   ],
+   "sep": 11.2,
+   "pa": 141,
+   "epoch": 2023,
+   "colours": {
+    "en": "blue-white",
+    "es": "blanco azulada"
+   },
+   "minAperture": 60,
+   "text": {
+    "en": "At the southern tip of Orion's Sword, below the Orion Nebula: a bright star with a faint companion 11″ away that needs about ×100 for a clean split.",
+    "es": "En la punta sur de la Espada de Orión, debajo de la Nebulosa de Orión: una estrella brillante con una compañera débil a 11″ que necesita unos ×100 para verse limpia."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Astronomy: Observe Orion with ease (G. Chaple)",
+     "url": "https://www.astronomy.com/astronomy-for-beginners/observe-orion-with-ease/"
+    }
+   ]
+  },
+  {
+   "id": "sigma-ori",
+   "name": {
+    "en": "Sigma Orionis",
+    "es": "Sigma Orionis"
+   },
+   "desig": "σ Ori",
+   "con": "Ori",
+   "hip": 26549,
+   "ra": 84.687,
+   "dec": -2.6,
+   "wds": "05387-0236",
+   "pair": "AB,D",
+   "mags": [
+    3.76,
+    6.56
+   ],
+   "sep": 12.9,
+   "pa": 84,
+   "epoch": 2025,
+   "colours": {
+    "en": "blue-white",
+    "es": "blanco azulada"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "A lovely multiple star just south-west of Alnitak: a small telescope shows the bright primary with two 6th-magnitude companions 13″ and 42″ to one side, plus a fainter one. The bright star is itself a very close binary.",
+    "es": "Una hermosa estrella múltiple justo al suroeste de Alnitak: un telescopio pequeño muestra la principal con dos compañeras de magnitud 6 a 13″ y 42″ hacia un lado, y otra más débil. La estrella brillante es a su vez una binaria muy cerrada."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Astronomy: Observe Orion with ease (G. Chaple)",
+     "url": "https://www.astronomy.com/astronomy-for-beginners/observe-orion-with-ease/"
+    },
+    {
+     "title": "BBC Sky at Night: 10 wonderful targets to see in Orion",
+     "url": "https://www.skyatnightmagazine.com/advice/targets-see-orion-constellation"
+    }
+   ]
+  },
+  {
+   "id": "zeta-ori",
+   "name": {
+    "en": "Alnitak",
+    "es": "Alnitak"
+   },
+   "desig": "ζ Ori",
+   "con": "Ori",
+   "hip": 26727,
+   "ra": 85.19,
+   "dec": -1.943,
+   "wds": "05407-0157",
+   "pair": "AB",
+   "mags": [
+    1.88,
+    3.7
+   ],
+   "sep": 2.4,
+   "pa": 167,
+   "epoch": 2023,
+   "colours": {
+    "en": "blue-white, both",
+    "es": "blanco azuladas las dos"
+   },
+   "minAperture": 100,
+   "text": {
+    "en": "The eastern star of Orion's Belt is a tight pair (2.4″) of hot blue-white stars, part of a triple system; it needs steady air, about ×150 and 80–100 mm to pull the fainter star out of the glare.",
+    "es": "La estrella oriental del Cinturón de Orión es un par cerrado (2.4″) de estrellas blanco azuladas muy calientes, parte de un sistema triple; necesita aire estable, unos ×150 y 80–100 mm para sacar a la más débil del resplandor."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "BBC Sky at Night: 10 wonderful targets to see in Orion",
+     "url": "https://www.skyatnightmagazine.com/advice/targets-see-orion-constellation"
+    }
+   ]
+  },
+  {
+   "id": "gamma-lep",
+   "name": {
+    "en": "Gamma Leporis",
+    "es": "Gamma Leporis"
+   },
+   "desig": "γ Lep",
+   "con": "Lep",
+   "hip": 27072,
+   "ra": 86.116,
+   "dec": -22.448,
+   "wds": "05445-2227",
+   "pair": "AB",
+   "mags": [
+    3.64,
+    6.28
+   ],
+   "sep": 95.5,
+   "pa": 349,
+   "epoch": 2019,
+   "colours": {
+    "en": "yellow and orange",
+    "es": "amarilla y anaranjada"
+   },
+   "minAperture": 50,
+   "text": {
+    "en": "A wide, unequal pair 96″ apart, yellow and orange, easy in binoculars just south of Orion; the RASC lists it as a true physical pair.",
+    "es": "Un par amplio y desigual separado 96″, amarillo y anaranjado, fácil con binoculares justo al sur de Orión; la RASC lo considera un par físico verdadero."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    },
+    {
+     "title": "RASC Double Star Observing Program checklist (2021)",
+     "url": "https://rasc.ca/sites/default/files/RASC%20DS%20main%20checklist%20210411.pdf"
+    }
+   ]
+  },
+  {
+   "id": "beta-mon",
+   "name": {
+    "en": "Beta Monocerotis",
+    "es": "Beta Monocerotis"
+   },
+   "desig": "β Mon",
+   "con": "Mon",
+   "hip": 30867,
+   "ra": 97.204,
+   "dec": -7.033,
+   "wds": "06288-0702",
+   "pair": "AB",
+   "mags": [
+    4.62,
+    5.0
+   ],
+   "sep": 7.1,
+   "pa": 133,
+   "epoch": 2026,
+   "colours": {
+    "en": "white, all three",
+    "es": "blancas las tres"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "A fine triple: a small telescope at ×50 shows two white stars 7″ apart, and at ×100 the fainter one splits again into a pair 3″ apart, three almost identical stars in one view.",
+    "es": "Una bella estrella triple: un telescopio pequeño a ×50 muestra dos estrellas blancas separadas 7″, y a ×100 la más débil se divide en otro par separado 3″: tres estrellas casi idénticas en un mismo campo."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    },
+    {
+     "title": "RASC Double Star Observing Program checklist (2021)",
+     "url": "https://rasc.ca/sites/default/files/RASC%20DS%20main%20checklist%20210411.pdf"
+    }
+   ]
+  },
+  {
+   "id": "delta-gem",
+   "name": {
+    "en": "Wasat",
+    "es": "Wasat"
+   },
+   "desig": "δ Gem",
+   "con": "Gem",
+   "hip": 35550,
+   "ra": 110.031,
+   "dec": 21.982,
+   "wds": "07201+2159",
+   "pair": "AB",
+   "mags": [
+    3.55,
+    8.18
+   ],
+   "sep": 5.3,
+   "pa": 231,
+   "epoch": 2026,
+   "colours": {
+    "en": "white and reddish",
+    "es": "blanca y rojiza"
+   },
+   "minAperture": 80,
+   "text": {
+    "en": "A bright star with a faint companion 5″ away that observers describe as reddish or purplish; a test of steady air for 80–100 mm. Clyde Tombaugh discovered Pluto on a photograph of this area in 1930.",
+    "es": "Una estrella brillante con una compañera débil a 5″ que los observadores describen como rojiza o violácea; una prueba de aire estable para 80–100 mm. Clyde Tombaugh descubrió Plutón en una fotografía de esta zona en 1930."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, February 2013",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2013/Feb"
+    }
+   ]
+  },
+  {
+   "id": "h3945-cma",
+   "name": {
+    "en": "Winter Albireo",
+    "es": "Albireo de invierno"
+   },
+   "desig": "h3945",
+   "con": "CMa",
+   "hip": 35210,
+   "ra": 109.154,
+   "dec": -23.316,
+   "wds": "07166-2319",
+   "pair": "AB",
+   "mags": [
+    5.0,
+    5.84
+   ],
+   "sep": 26.5,
+   "pa": 50,
+   "epoch": 2020,
+   "colours": {
+    "en": "orange and pale blue",
+    "es": "anaranjada y azul pálido"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "Nicknamed the Winter Albireo: an orange star with a pale blue companion 27″ away, a spectacular colour pair for a small telescope. The two are not related: the orange supergiant is much farther away.",
+    "es": "Apodada el Albireo de invierno: una estrella anaranjada con una compañera azul pálido a 27″, un par de colores espectacular para un telescopio pequeño. No están relacionadas: la supergigante anaranjada está mucho más lejos."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, January 2025",
+     "url": "https://webbdeepsky.com/double-stars/2025/doubles/january"
+    }
+   ]
+  },
+  {
+   "id": "alpha-gem",
+   "name": {
+    "en": "Castor",
+    "es": "Cástor"
+   },
+   "desig": "α Gem",
+   "con": "Gem",
+   "hip": 36850,
+   "ra": 113.649,
+   "dec": 31.888,
+   "wds": "07346+3153",
+   "pair": "AB",
+   "mags": [
+    1.93,
+    2.97
+   ],
+   "sep": 5.7,
+   "pa": 49,
+   "epoch": 2026,
+   "colours": {
+    "en": "white, both",
+    "es": "blancas las dos"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "Two bright white stars about 5.7″ apart that orbit each other over centuries; the gap has been widening for decades. Each is itself a close binary, and with a faint red pair nearby Castor has six stars in all.",
+    "es": "Dos estrellas blancas brillantes a unos 5.7″ que se orbitan a lo largo de siglos; la separación lleva décadas creciendo. Cada una es a su vez una binaria cerrada, y con un par rojo débil cercano, Cástor tiene seis estrellas en total."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, February 2007",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2007/Feb"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, February 2025",
+     "url": "https://webbdeepsky.com/double-stars/2025/doubles/february"
+    },
+    {
+     "title": "Astronomy: Discover the sky's best double stars",
+     "url": "https://www.astronomy.com/observing/discover-the-skys-best-double-stars/"
+    }
+   ]
+  },
+  {
+   "id": "k-pup",
+   "name": {
+    "en": "k Puppis",
+    "es": "k Puppis"
+   },
+   "desig": "k Pup",
+   "con": "Pup",
+   "hip": 37229,
+   "ra": 114.708,
+   "dec": -26.804,
+   "wds": "07388-2648",
+   "pair": "AB",
+   "mags": [
+    4.4,
+    4.62
+   ],
+   "sep": 9.9,
+   "pa": 318,
+   "epoch": 2016,
+   "colours": {
+    "en": "white, both",
+    "es": "blancas las dos"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "Twin 4th-magnitude stars 10″ apart, an easy and eye-catching pair in a small telescope, about 8° east of δ Canis Majoris.",
+    "es": "Estrellas gemelas de magnitud 4 separadas 10″, un par fácil y llamativo en un telescopio pequeño, a unos 8° al este de δ del Can Mayor."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, February 2011",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2011/Feb"
+    }
+   ]
+  },
+  {
+   "id": "gamma-vel",
+   "name": {
+    "en": "Gamma Velorum",
+    "es": "Gamma Velorum"
+   },
+   "desig": "γ Vel",
+   "con": "Vel",
+   "hip": 39953,
+   "ra": 122.383,
+   "dec": -47.337,
+   "wds": "08095-4720",
+   "pair": "AB",
+   "mags": [
+    1.79,
+    4.14
+   ],
+   "sep": 41.2,
+   "pa": 221,
+   "epoch": 2017,
+   "colours": {
+    "en": "white, both",
+    "es": "blancas las dos"
+   },
+   "minAperture": 50,
+   "text": {
+    "en": "One of the brightest and easiest doubles in the sky: a 2nd-magnitude star with a 4th-magnitude companion 41″ away, visible in steady binoculars. The bright star is the brightest Wolf–Rayet star, a rare, very hot and massive kind of star that is blowing off its outer layers.",
+    "es": "Una de las dobles más brillantes y fáciles del cielo: una estrella de magnitud 2 con una compañera de magnitud 4 a 41″, visible con binoculares bien firmes. La brillante es la estrella Wolf-Rayet más brillante, un tipo raro de estrella muy caliente y masiva que está expulsando sus capas externas."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, March 2007",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2007/Mar"
+    }
+   ]
+  },
+  {
+   "id": "zeta-cnc",
+   "name": {
+    "en": "Tegmine",
+    "es": "Tegmine"
+   },
+   "desig": "ζ Cnc",
+   "con": "Cnc",
+   "hip": 40167,
+   "ra": 123.053,
+   "dec": 17.648,
+   "wds": "08122+1739",
+   "pair": "AB,C",
+   "mags": [
+    4.92,
+    5.85
+   ],
+   "sep": 6.3,
+   "pa": 57,
+   "epoch": 2025,
+   "colours": {
+    "en": "yellow, all three",
+    "es": "amarillas las tres"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "A small telescope shows two yellowish stars 6″ apart; at ×200 or more with 100–150 mm the brighter one splits again into a 1.1″ pair. These stars circle each other fairly quickly, so the gaps and angles change over the years.",
+    "es": "Un telescopio pequeño muestra dos estrellas amarillentas separadas 6″; a ×200 o más con 100–150 mm la más brillante se divide en un par de 1.1″. Estas estrellas giran unas alrededor de otras con bastante rapidez, así que las separaciones y ángulos cambian con los años."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, March 2007",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2007/Mar"
+    }
+   ]
+  },
+  {
+   "id": "iota-cnc",
+   "name": {
+    "en": "Iota Cancri",
+    "es": "Iota Cancri"
+   },
+   "desig": "ι Cnc",
+   "con": "Cnc",
+   "hip": 43103,
+   "ra": 131.674,
+   "dec": 28.76,
+   "wds": "08467+2846",
+   "pair": "AB",
+   "mags": [
+    4.13,
+    5.99
+   ],
+   "sep": 30.5,
+   "pa": 308,
+   "epoch": 2022,
+   "colours": {
+    "en": "yellow and blue-white",
+    "es": "amarilla y blanco azulada"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "A spectacular wide pair 30″ apart: a yellow giant with a bluish-white companion, easy at low power in any small telescope.",
+    "es": "Un par amplio y espectacular separado 30″: una gigante amarilla con una compañera blanco azulada, fácil con pocos aumentos en cualquier telescopio pequeño."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, March 2015",
+     "url": "https://webbdeepsky.com/double-stars/2015/doubles/march"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, February 2021",
+     "url": "https://webbdeepsky.com/double-stars/2021/doubles/february"
+    }
+   ]
+  },
+  {
+   "id": "upsilon-car",
+   "name": {
+    "en": "Upsilon Carinae",
+    "es": "Upsilon Carinae"
+   },
+   "desig": "υ Car",
+   "con": "Car",
+   "hip": 48002,
+   "ra": 146.775,
+   "dec": -65.072,
+   "wds": "09471-6504",
+   "pair": "AB",
+   "mags": [
+    3.02,
+    6.0
+   ],
+   "sep": 5.1,
+   "pa": 128,
+   "epoch": 2016,
+   "colours": {
+    "en": "white, both",
+    "es": "blancas las dos"
+   },
+   "minAperture": 70,
+   "text": {
+    "en": "A brilliant white supergiant with a 6th-magnitude white companion 5″ away; the pair has barely changed since the 1830s, so it is almost certainly a true binary.",
+    "es": "Una brillante supergigante blanca con una compañera blanca de magnitud 6 a 5″; el par casi no ha cambiado desde la década de 1830, así que casi seguro es una binaria verdadera."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, March 2017",
+     "url": "https://webbdeepsky.com/double-stars/2017/doubles/march"
+    }
+   ]
+  },
+  {
+   "id": "gamma-leo",
+   "name": {
+    "en": "Algieba",
+    "es": "Algieba"
+   },
+   "desig": "γ Leo",
+   "con": "Leo",
+   "hip": 50583,
+   "ra": 154.993,
+   "dec": 19.841,
+   "wds": "10200+1950",
+   "pair": "AB",
+   "mags": [
+    2.37,
+    3.64
+   ],
+   "sep": 4.8,
+   "pa": 127,
+   "epoch": 2026,
+   "colours": {
+    "en": "golden yellow, both",
+    "es": "amarillo doradas las dos"
+   },
+   "minAperture": 50,
+   "text": {
+    "en": "Two golden-yellow giant stars 4.8″ apart in the Lion's mane, one of the finest doubles in any telescope at about ×100.",
+    "es": "Dos estrellas gigantes amarillo doradas separadas 4.8″ en la melena del León, una de las dobles más bellas en cualquier telescopio a unos ×100."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, March 2009",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2009/Mar"
+    }
+   ]
+  },
+  {
+   "id": "xi-uma",
+   "name": {
+    "en": "Alula Australis",
+    "es": "Alula Australis"
+   },
+   "desig": "ξ UMa",
+   "con": "UMa",
+   "hip": 55203,
+   "ra": 169.545,
+   "dec": 31.529,
+   "wds": "11182+3132",
+   "pair": "AB",
+   "mags": [
+    4.33,
+    4.8
+   ],
+   "sep": 2.6,
+   "pa": 135,
+   "epoch": 2025,
+   "colours": {
+    "en": "yellowish orange, both",
+    "es": "amarillo anaranjadas las dos"
+   },
+   "minAperture": 80,
+   "text": {
+    "en": "Two Sun-like stars 2.6″ apart that complete an orbit in just 60 years; in 1828 it became the first double star to have its orbit worked out, and the gap and angle change noticeably from year to year.",
+    "es": "Dos estrellas parecidas al Sol separadas 2.6″ que completan una órbita en solo 60 años; en 1828 fue la primera estrella doble cuya órbita se calculó, y la separación y el ángulo cambian de forma notable de un año a otro."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, April 2008",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2008/Apr"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, April 2015",
+     "url": "https://webbdeepsky.com/double-stars/2015/doubles/april"
+    }
+   ]
+  },
+  {
+   "id": "n-hya",
+   "name": {
+    "en": "N Hydrae",
+    "es": "N Hydrae"
+   },
+   "desig": "N Hya",
+   "con": "Hya",
+   "hip": 56280,
+   "ra": 173.068,
+   "dec": -29.261,
+   "wds": "11323-2916",
+   "pair": "AB",
+   "mags": [
+    5.64,
+    5.73
+   ],
+   "sep": 9.6,
+   "pa": 210,
+   "epoch": 2016,
+   "colours": {
+    "en": "yellow, both",
+    "es": "amarillas las dos"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "A matched pair of yellow twin stars 9.6″ apart that has changed little in 200 years; easy at ×50.",
+    "es": "Un par de estrellas amarillas gemelas separadas 9.6″ que casi no ha cambiado en 200 años; fácil a ×50."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, April 2013",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2013/Apr"
+    }
+   ]
+  },
+  {
+   "id": "alpha-cru",
+   "name": {
+    "en": "Acrux",
+    "es": "Ácrux"
+   },
+   "desig": "α Cru",
+   "con": "Cru",
+   "hip": 60718,
+   "ra": 186.65,
+   "dec": -63.099,
+   "wds": "12266-6306",
+   "pair": "AB",
+   "mags": [
+    1.25,
+    1.55
+   ],
+   "sep": 3.5,
+   "pa": 111,
+   "epoch": 2024,
+   "colours": {
+    "en": "blue-white, both",
+    "es": "blanco azuladas las dos"
+   },
+   "minAperture": 50,
+   "text": {
+    "en": "The brightest star of the Southern Cross splits at ×60 or more into two brilliant blue-white stars about 3.5″ apart, with a third star 90″ away; Jesuit astronomers first saw it double in 1685.",
+    "es": "La estrella más brillante de la Cruz del Sur se separa a ×60 o más en dos estrellas blanco azuladas brillantes a unos 3.5″, con una tercera a 90″; astrónomos jesuitas la vieron doble por primera vez en 1685."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, April 2007",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2007/Apr"
+    },
+    {
+     "title": "RASC Observer's Handbook supplement: Coloured Double Stars (M. Duval)",
+     "url": "https://rasc.ca/sites/default/files/Supplement_Coloured_Double_Stars_2020.pdf"
+    }
+   ]
+  },
+  {
+   "id": "gamma-cru",
+   "name": {
+    "en": "Gacrux",
+    "es": "Gácrux"
+   },
+   "desig": "γ Cru",
+   "con": "Cru",
+   "hip": 61084,
+   "ra": 187.791,
+   "dec": -57.113,
+   "wds": "12312-5707",
+   "pair": "AB",
+   "mags": [
+    1.83,
+    6.45
+   ],
+   "sep": 133.2,
+   "pa": 24,
+   "epoch": 2018,
+   "colours": {
+    "en": "orange and blue-white",
+    "es": "anaranjada y blanco azulada"
+   },
+   "minAperture": 50,
+   "text": {
+    "en": "The red giant at the top of the Southern Cross has a 6th-magnitude companion about 2′ away: a chance alignment, not a real pair, but a lovely orange-and-blue contrast in steady binoculars or a small telescope.",
+    "es": "La gigante roja de la punta de la Cruz del Sur tiene una compañera de magnitud 6 a unos 2′: una alineación casual, no un par real, pero con un bello contraste anaranjado y azul en binoculares firmes o un telescopio pequeño."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "RASC Observer's Handbook supplement: Coloured Double Stars (M. Duval)",
+     "url": "https://rasc.ca/sites/default/files/Supplement_Coloured_Double_Stars_2020.pdf"
+    }
+   ]
+  },
+  {
+   "id": "24-com",
+   "name": {
+    "en": "24 Comae Berenices",
+    "es": "24 Comae Berenices"
+   },
+   "desig": "24 Com",
+   "con": "Com",
+   "hip": 61418,
+   "ra": 188.782,
+   "dec": 18.377,
+   "wds": "12351+1823",
+   "pair": "AB",
+   "mags": [
+    5.11,
+    6.33
+   ],
+   "sep": 20.1,
+   "pa": 271,
+   "epoch": 2023,
+   "colours": {
+    "en": "yellow and blue-white",
+    "es": "amarilla y blanco azulada"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "A wide, colourful pair 20″ apart, a yellow-orange giant with a bluish companion, easy at low power.",
+    "es": "Un par amplio y colorido separado 20″, una gigante amarillo anaranjada con una compañera azulada, fácil con pocos aumentos."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    },
+    {
+     "title": "RASC Double Star Observing Program checklist (2021)",
+     "url": "https://rasc.ca/sites/default/files/RASC%20DS%20main%20checklist%20210411.pdf"
+    }
+   ]
+  },
+  {
+   "id": "gamma-cen",
+   "name": {
+    "en": "Muhlifain",
+    "es": "Muhlifain"
+   },
+   "desig": "γ Cen",
+   "con": "Cen",
+   "hip": 61932,
+   "ra": 190.379,
+   "dec": -48.96,
+   "wds": "12415-4858",
+   "pair": "AB",
+   "mags": [
+    2.82,
+    2.88
+   ],
+   "sep": 0.6,
+   "pa": 19,
+   "epoch": 2023,
+   "colours": {
+    "en": "white, both",
+    "es": "blancas las dos"
+   },
+   "minAperture": 300,
+   "text": {
+    "en": "Two almost identical white stars that whirl round each other every 84 years. They were only 0.26″ apart in 2011 and are opening up again (about 0.6″ in 2023), so for now it is a test for 250–300 mm in very steady air.",
+    "es": "Dos estrellas blancas casi idénticas que giran una alrededor de la otra cada 84 años. En 2011 estaban a solo 0.26″ y se están abriendo de nuevo (unos 0.6″ en 2023), así que por ahora es una prueba para 250–300 mm con aire muy estable."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, April 2011",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2011/Apr"
+    }
+   ]
+  },
+  {
+   "id": "gamma-vir",
+   "name": {
+    "en": "Porrima",
+    "es": "Porrima"
+   },
+   "desig": "γ Vir",
+   "con": "Vir",
+   "hip": 61941,
+   "ra": 190.415,
+   "dec": -1.449,
+   "wds": "12417-0127",
+   "pair": "AB",
+   "mags": [
+    3.48,
+    3.53
+   ],
+   "sep": 3.2,
+   "pa": 352,
+   "epoch": 2024,
+   "colours": {
+    "en": "yellowish white, both",
+    "es": "blanco amarillentas las dos"
+   },
+   "minAperture": 60,
+   "text": {
+    "en": "Twin stars that orbit every 169 years; they were too close to split in 2005 but are now about 3″ apart and still widening, a lovely sight at ×100.",
+    "es": "Estrellas gemelas que se orbitan cada 169 años; en 2005 estaban demasiado juntas para separarlas, pero ahora están a unos 3″ y siguen abriéndose: una bella vista a ×100."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Astronomy: Discover the sky's best double stars",
+     "url": "https://www.astronomy.com/observing/discover-the-skys-best-double-stars/"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, January 2015",
+     "url": "https://webbdeepsky.com/double-stars/2015/doubles/january"
+    }
+   ]
+  },
+  {
+   "id": "beta-mus",
+   "name": {
+    "en": "Beta Muscae",
+    "es": "Beta Muscae"
+   },
+   "desig": "β Mus",
+   "con": "Mus",
+   "hip": 62322,
+   "ra": 191.57,
+   "dec": -68.108,
+   "wds": "12463-6806",
+   "pair": "AB",
+   "mags": [
+    3.52,
+    3.98
+   ],
+   "sep": 1.0,
+   "pa": 58,
+   "epoch": 2019,
+   "colours": {
+    "en": "white, both",
+    "es": "blancas las dos"
+   },
+   "minAperture": 200,
+   "text": {
+    "en": "A close pair of white stars about 1″ apart for 150–200 mm in good seeing; slow orbital motion is changing the gap over the decades.",
+    "es": "Un par cerrado de estrellas blancas a cerca de 1″ para 150–200 mm con buena estabilidad del aire; un lento movimiento orbital cambia la separación con las décadas."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, April 2008",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2008/Apr"
+    }
+   ]
+  },
+  {
+   "id": "mu-cru",
+   "name": {
+    "en": "Mu Crucis",
+    "es": "Mu Crucis"
+   },
+   "desig": "μ Cru",
+   "con": "Cru",
+   "hip": 63003,
+   "ra": 193.649,
+   "dec": -57.178,
+   "wds": "12546-5711",
+   "pair": "AB",
+   "mags": [
+    3.94,
+    4.95
+   ],
+   "sep": 35.5,
+   "pa": 16,
+   "epoch": 2024,
+   "colours": {
+    "en": "white, both",
+    "es": "blancas las dos"
+   },
+   "minAperture": 50,
+   "text": {
+    "en": "A wide, bright pair 35″ apart beside the Southern Cross, a southern Albireo without the colours, easy in a small telescope or steady binoculars.",
+    "es": "Un par amplio y brillante separado 35″ junto a la Cruz del Sur, un Albireo austral sin los colores, fácil en un telescopio pequeño o con binoculares firmes."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, April 2012",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2012/Apr"
+    }
+   ]
+  },
+  {
+   "id": "alpha-cvn",
+   "name": {
+    "en": "Cor Caroli",
+    "es": "Cor Caroli"
+   },
+   "desig": "α CVn",
+   "con": "CVn",
+   "hip": 63125,
+   "ra": 194.007,
+   "dec": 38.318,
+   "wds": "12560+3819",
+   "pair": "AB",
+   "mags": [
+    2.85,
+    5.52
+   ],
+   "sep": 19.2,
+   "pa": 229,
+   "epoch": 2023,
+   "colours": {
+    "en": "white and pale yellow",
+    "es": "blanca y amarillo pálido"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "The brightest star of the Hunting Dogs is an easy pair 19″ apart at low power; the main star is the prototype of a class of magnetic stars with strange chemical patches on their surface.",
+    "es": "La estrella más brillante de los Perros de Caza es un par fácil separado 19″ con pocos aumentos; la principal es el prototipo de un tipo de estrellas magnéticas con extrañas manchas químicas en su superficie."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, April 2011",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2011/Apr"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    }
+   ]
+  },
+  {
+   "id": "zeta-uma",
+   "name": {
+    "en": "Mizar",
+    "es": "Mizar"
+   },
+   "desig": "ζ UMa",
+   "con": "UMa",
+   "hip": 65378,
+   "ra": 200.981,
+   "dec": 54.925,
+   "wds": "13239+5456",
+   "pair": "AB",
+   "mags": [
+    2.23,
+    3.88
+   ],
+   "sep": 14.4,
+   "pa": 153,
+   "epoch": 2026,
+   "colours": {
+    "en": "white, both",
+    "es": "blancas las dos"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "Sharp eyes see Mizar's partner Alcor 12′ away without optics; a small telescope then splits Mizar itself into two white stars 14″ apart, the first double star ever seen in a telescope (by Castelli, in 1617).",
+    "es": "Una buena vista distingue sin instrumentos a Alcor, la compañera de Mizar, a 12′; un telescopio pequeño separa luego a la propia Mizar en dos estrellas blancas a 14″, la primera estrella doble vista en un telescopio (por Castelli, en 1617)."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, May 2014",
+     "url": "https://webbdeepsky.com/double-stars/2014/doubles/may"
+    },
+    {
+     "title": "Astronomy: Discover the sky's best double stars",
+     "url": "https://www.astronomy.com/observing/discover-the-skys-best-double-stars/"
+    }
+   ]
+  },
+  {
+   "id": "3-cen",
+   "name": {
+    "en": "3 Centauri",
+    "es": "3 Centauri"
+   },
+   "desig": "3 Cen",
+   "con": "Cen",
+   "hip": 67669,
+   "ra": 207.957,
+   "dec": -32.994,
+   "wds": "13518-3300",
+   "pair": "AB",
+   "mags": [
+    4.5,
+    5.97
+   ],
+   "sep": 7.8,
+   "pa": 105,
+   "epoch": 2015,
+   "colours": {
+    "en": "pale yellow and white",
+    "es": "amarillo pálido y blanca"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "An easy pair of hot stars 7.8″ apart for a small telescope at ×50; the stars have closed slightly since their discovery.",
+    "es": "Un par fácil de estrellas calientes separadas 7.8″ para un telescopio pequeño a ×50; se han acercado un poco desde su descubrimiento."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, May 2014",
+     "url": "https://webbdeepsky.com/double-stars/2014/doubles/may"
+    }
+   ]
+  },
+  {
+   "id": "kappa-boo",
+   "name": {
+    "en": "Kappa Boötis",
+    "es": "Kappa Boötis"
+   },
+   "desig": "κ Boo",
+   "con": "Boo",
+   "hip": 69483,
+   "ra": 213.371,
+   "dec": 51.79,
+   "wds": "14135+5147",
+   "pair": "AB",
+   "mags": [
+    4.53,
+    6.62
+   ],
+   "sep": 13.7,
+   "pa": 236,
+   "epoch": 2023,
+   "colours": {
+    "en": "pale yellow and pale blue",
+    "es": "amarillo pálido y azul pálido"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "A neat pair 13.7″ apart right beside ι Boötis, so two doubles fit in one low-power view.",
+    "es": "Un par nítido separado 13.7″ justo al lado de ι Boötis, así que caben dos dobles en un mismo campo con pocos aumentos."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    },
+    {
+     "title": "RASC Double Star Observing Program checklist (2021)",
+     "url": "https://rasc.ca/sites/default/files/RASC%20DS%20main%20checklist%20210411.pdf"
+    }
+   ]
+  },
+  {
+   "id": "alpha-cen",
+   "name": {
+    "en": "Alpha Centauri",
+    "es": "Alfa Centauri"
+   },
+   "desig": "α Cen",
+   "con": "Cen",
+   "hip": 71683,
+   "ra": 219.902,
+   "dec": -60.834,
+   "wds": "14396-6050",
+   "pair": "AB",
+   "mags": [
+    0.01,
+    1.33
+   ],
+   "sep": 8.1,
+   "pa": 5,
+   "epoch": 2023,
+   "colours": {
+    "en": "yellow and orange-yellow",
+    "es": "amarilla y amarillo anaranjada"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "The nearest star system to the Sun (4.4 light-years): two Sun-like stars that orbit every 80 years. About 8″ apart now and still widening, they will close to under 2″ by 2038, but any small telescope splits them today.",
+    "es": "El sistema estelar más cercano al Sol (4.4 años luz): dos estrellas parecidas al Sol que se orbitan cada 80 años. Hoy están a unos 8″ y se siguen separando; hacia 2038 se acercarán a menos de 2″, pero ahora cualquier telescopio pequeño las separa."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, May 2007",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2007/May"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, May 2021",
+     "url": "https://webbdeepsky.com/double-stars/2021/doubles/may"
+    }
+   ]
+  },
+  {
+   "id": "pi-boo",
+   "name": {
+    "en": "Pi Boötis",
+    "es": "Pi Boötis"
+   },
+   "desig": "π Boo",
+   "con": "Boo",
+   "hip": 71762,
+   "ra": 220.181,
+   "dec": 16.418,
+   "wds": "14407+1625",
+   "pair": "AB",
+   "mags": [
+    4.88,
+    5.79
+   ],
+   "sep": 5.4,
+   "pa": 113,
+   "epoch": 2026,
+   "colours": {
+    "en": "bluish and orange",
+    "es": "azulada y anaranjada"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "A pretty, slightly unequal pair 5.4″ apart for about ×80; observers in the RASC coloured-doubles list record blue and orange.",
+    "es": "Un par bonito y algo desigual separado 5.4″ para unos ×80; en la lista de dobles coloridas de la RASC los observadores anotan azul y anaranjado."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "RASC Observer's Handbook supplement: Coloured Double Stars (M. Duval)",
+     "url": "https://rasc.ca/sites/default/files/Supplement_Coloured_Double_Stars_2020.pdf"
+    }
+   ]
+  },
+  {
+   "id": "alpha-cir",
+   "name": {
+    "en": "Alpha Circini",
+    "es": "Alpha Circini"
+   },
+   "desig": "α Cir",
+   "con": "Cir",
+   "hip": 71908,
+   "ra": 220.627,
+   "dec": -64.975,
+   "wds": "14425-6459",
+   "pair": "AB",
+   "mags": [
+    3.18,
+    8.47
+   ],
+   "sep": 15.7,
+   "pa": 224,
+   "epoch": 2016,
+   "colours": {
+    "en": "yellow and red",
+    "es": "amarilla y roja"
+   },
+   "minAperture": 60,
+   "text": {
+    "en": "One of the finest pairs in the far south: a bright yellowish-white star with a faint orange dwarf 16″ away that observers see as yellow and red.",
+    "es": "Uno de los mejores pares del extremo sur: una estrella brillante blanco amarillenta con una enana anaranjada débil a 16″ que los observadores ven amarilla y roja."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, May 2010",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2010/May"
+    },
+    {
+     "title": "RASC Observer's Handbook supplement: Coloured Double Stars (M. Duval)",
+     "url": "https://rasc.ca/sites/default/files/Supplement_Coloured_Double_Stars_2020.pdf"
+    }
+   ]
+  },
+  {
+   "id": "epsilon-boo",
+   "name": {
+    "en": "Izar",
+    "es": "Izar"
+   },
+   "desig": "ε Boo",
+   "con": "Boo",
+   "hip": 72105,
+   "ra": 221.246,
+   "dec": 27.075,
+   "wds": "14450+2704",
+   "pair": "AB",
+   "mags": [
+    2.58,
+    4.81
+   ],
+   "sep": 2.9,
+   "pa": 345,
+   "epoch": 2025,
+   "colours": {
+    "en": "orange and blue-green",
+    "es": "anaranjada y verde azulada"
+   },
+   "minAperture": 100,
+   "text": {
+    "en": "Struve called it Pulcherrima, 'the most beautiful': an orange star with a blue-green companion only 2.9″ away. It needs steady air, ×150 or more and about 100 mm; the glare makes it harder than the numbers suggest.",
+    "es": "Struve la llamó Pulcherrima, «la más bella»: una estrella anaranjada con una compañera verde azulada a solo 2.9″. Necesita aire estable, ×150 o más y unos 100 mm; el resplandor la hace más difícil de lo que indican los números."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, May 2020",
+     "url": "https://webbdeepsky.com/double-stars/2020/doubles/may"
+    },
+    {
+     "title": "Astronomy: Discover the sky's best double stars",
+     "url": "https://www.astronomy.com/observing/discover-the-skys-best-double-stars/"
+    }
+   ]
+  },
+  {
+   "id": "alpha-lib",
+   "name": {
+    "en": "Zubenelgenubi",
+    "es": "Zubenelgenubi"
+   },
+   "desig": "α Lib",
+   "con": "Lib",
+   "hip": 72622,
+   "ra": 222.72,
+   "dec": -16.042,
+   "wds": "14509-1603",
+   "pair": "AB",
+   "mags": [
+    2.74,
+    5.19
+   ],
+   "sep": 230.8,
+   "pa": 314,
+   "epoch": 2016,
+   "colours": {
+    "en": "white and pale yellow",
+    "es": "blanca y amarillo pálido"
+   },
+   "minAperture": 50,
+   "text": {
+    "en": "A wide pair nearly 4′ apart that binoculars split at once (sharp eyes may manage without them); use the lowest power and look for the colour difference.",
+    "es": "Un par amplio de casi 4′ que los binoculares separan al instante (una vista aguda puede lograrlo sin ellos); usa los menores aumentos y busca la diferencia de color."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    },
+    {
+     "title": "Astronomy: Double star fever (G. Chaple)",
+     "url": "https://www.astronomy.com/science/double-star-fever/"
+    }
+   ]
+  },
+  {
+   "id": "xi-boo",
+   "name": {
+    "en": "Xi Boötis",
+    "es": "Xi Boötis"
+   },
+   "desig": "ξ Boo",
+   "con": "Boo",
+   "hip": 72659,
+   "ra": 222.847,
+   "dec": 19.1,
+   "wds": "14514+1906",
+   "pair": "AB",
+   "mags": [
+    4.76,
+    6.95
+   ],
+   "sep": 4.8,
+   "pa": 289,
+   "epoch": 2025,
+   "colours": {
+    "en": "yellow and orange",
+    "es": "amarilla y anaranjada"
+   },
+   "minAperture": 60,
+   "text": {
+    "en": "A beautiful binary of a yellow and an orange dwarf star, 4.8″ apart and unequally bright; the stars move noticeably around each other over the decades.",
+    "es": "Una bella binaria de una enana amarilla y una anaranjada, separadas 4.8″ y de brillo desigual; las estrellas se mueven una alrededor de la otra de forma notable con las décadas."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, May 2007",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2007/May"
+    }
+   ]
+  },
+  {
+   "id": "kappa-lup",
+   "name": {
+    "en": "Kappa Lupi",
+    "es": "Kappa Lupi"
+   },
+   "desig": "κ Lup",
+   "con": "Lup",
+   "hip": 74376,
+   "ra": 227.984,
+   "dec": -48.738,
+   "wds": "15119-4844",
+   "pair": "AB",
+   "mags": [
+    3.83,
+    5.52
+   ],
+   "sep": 26.3,
+   "pa": 143,
+   "epoch": 2020,
+   "colours": {
+    "en": "pale yellow and white",
+    "es": "amarillo pálido y blanca"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "One of the easiest and brightest pairs in the southern sky: two stars 26″ apart that Hartung called pale yellow and others see as yellow-white and white.",
+    "es": "Uno de los pares más fáciles y brillantes del cielo austral: dos estrellas separadas 26″ que Hartung describió como amarillo pálido y otros ven blanco amarillentas y blancas."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, May 2011",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2011/May"
+    }
+   ]
+  },
+  {
+   "id": "mu-boo",
+   "name": {
+    "en": "Alkalurops",
+    "es": "Alkalurops"
+   },
+   "desig": "μ Boo",
+   "con": "Boo",
+   "hip": 75411,
+   "ra": 231.123,
+   "dec": 37.377,
+   "wds": "15245+3723",
+   "pair": "AB",
+   "mags": [
+    4.33,
+    7.09
+   ],
+   "sep": 109.2,
+   "pa": 170,
+   "epoch": 2023,
+   "colours": {
+    "en": "yellow and orange",
+    "es": "amarilla y anaranjada"
+   },
+   "minAperture": 50,
+   "text": {
+    "en": "A wide pair (nearly 2′) at low power; at ×150 the faint companion splits into two stars only 2.2″ apart, making a lovely triple.",
+    "es": "Un par amplio (casi 2′) con pocos aumentos; a ×150 la compañera débil se divide en dos estrellas a solo 2.2″, formando una bonita triple."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    },
+    {
+     "title": "RASC Observer's Handbook supplement: Coloured Double Stars (M. Duval)",
+     "url": "https://rasc.ca/sites/default/files/Supplement_Coloured_Double_Stars_2020.pdf"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, June 2019",
+     "url": "https://webbdeepsky.com/double-stars/2019/doubles/june"
+    }
+   ]
+  },
+  {
+   "id": "delta-ser",
+   "name": {
+    "en": "Delta Serpentis",
+    "es": "Delta Serpentis"
+   },
+   "desig": "δ Ser",
+   "con": "Ser",
+   "hip": 76276,
+   "ra": 233.701,
+   "dec": 10.539,
+   "wds": "15348+1032",
+   "pair": "AB",
+   "mags": [
+    4.17,
+    5.16
+   ],
+   "sep": 4.0,
+   "pa": 171,
+   "epoch": 2024,
+   "colours": {
+    "en": "white and greyish",
+    "es": "blanca y grisácea"
+   },
+   "minAperture": 60,
+   "text": {
+    "en": "A bright, close pair (4″) of similar stars, an easy and attractive split at ×100 in a small telescope; it slowly widened until about 2020 and has now begun to close.",
+    "es": "Un par brillante y cerrado (4″) de estrellas parecidas, fácil y atractivo a ×100 en un telescopio pequeño; se fue abriendo lentamente hasta cerca de 2020 y ahora empezó a cerrarse."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, July 2022",
+     "url": "https://webbdeepsky.com/double-stars/2022/doubles/july"
+    }
+   ]
+  },
+  {
+   "id": "eta-lup",
+   "name": {
+    "en": "Eta Lupi",
+    "es": "Eta Lupi"
+   },
+   "desig": "η Lup",
+   "con": "Lup",
+   "hip": 78384,
+   "ra": 240.031,
+   "dec": -38.397,
+   "wds": "16001-3824",
+   "pair": "AB",
+   "mags": [
+    3.37,
+    7.5
+   ],
+   "sep": 14.8,
+   "pa": 19,
+   "epoch": 2020,
+   "colours": {
+    "en": "white, both",
+    "es": "blancas las dos"
+   },
+   "minAperture": 50,
+   "text": {
+    "en": "A hot, bright star with a 7.5-magnitude companion 15″ away; both look white, and the pair has changed little since it was first noted from Parramatta.",
+    "es": "Una estrella caliente y brillante con una compañera de magnitud 7.5 a 15″; las dos se ven blancas y el par ha cambiado poco desde que se registró por primera vez en Parramatta."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, June 2022",
+     "url": "https://webbdeepsky.com/double-stars/2022/doubles/june"
+    }
+   ]
+  },
+  {
+   "id": "xi-sco",
+   "name": {
+    "en": "Xi Scorpii",
+    "es": "Xi Scorpii"
+   },
+   "desig": "ξ Sco",
+   "con": "Sco",
+   "hip": 78727,
+   "ra": 241.092,
+   "dec": -11.373,
+   "wds": "16044-1122",
+   "pair": "AC",
+   "mags": [
+    4.84,
+    7.3
+   ],
+   "sep": 8.0,
+   "pa": 42,
+   "epoch": 2023,
+   "colours": {
+    "en": "pale gold",
+    "es": "dorado pálido"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "A small telescope shows a 5th-magnitude star with a 7th-magnitude companion 8″ away. With 150 mm and ×200 the bright star splits into a 1.1″ pair that orbits every 46 years, so its gap keeps changing.",
+    "es": "Un telescopio pequeño muestra una estrella de magnitud 5 con una compañera de magnitud 7 a 8″. Con 150 mm y ×200 la brillante se divide en un par de 1.1″ que se orbita cada 46 años, así que su separación va cambiando."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, June 2008",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2008/Jun"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    }
+   ]
+  },
+  {
+   "id": "beta-sco",
+   "name": {
+    "en": "Acrab",
+    "es": "Acrab"
+   },
+   "desig": "β Sco",
+   "con": "Sco",
+   "hip": 78820,
+   "ra": 241.359,
+   "dec": -19.805,
+   "wds": "16054-1948",
+   "pair": "AC",
+   "mags": [
+    2.59,
+    4.52
+   ],
+   "sep": 13.7,
+   "pa": 19,
+   "epoch": 2021,
+   "colours": {
+    "en": "white and blue-green",
+    "es": "blanca y verde azulada"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "A must-see pair: two hot stars 13.7″ apart, easy at ×50 in a 60 mm refractor; many observers see a blue-green tint in the fainter star.",
+    "es": "Un par imperdible: dos estrellas calientes separadas 13.7″, fáciles a ×50 en un refractor de 60 mm; muchos observadores ven un tono verde azulado en la más débil."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Astronomy: Double star fever (G. Chaple)",
+     "url": "https://www.astronomy.com/science/double-star-fever/"
+    },
+    {
+     "title": "Astronomy: Telescopic targets in Scorpius (G. Chaple)",
+     "url": "https://www.astronomy.com/observing/telescopic-targets-in-scorpius/"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, June 2018",
+     "url": "https://webbdeepsky.com/double-stars/2018/doubles/june"
+    }
+   ]
+  },
+  {
+   "id": "nu-sco",
+   "name": {
+    "en": "Jabbah",
+    "es": "Jabbah"
+   },
+   "desig": "ν Sco",
+   "con": "Sco",
+   "hip": 79374,
+   "ra": 242.999,
+   "dec": -19.461,
+   "wds": "16120-1928",
+   "pair": "AC",
+   "mags": [
+    4.35,
+    6.6
+   ],
+   "sep": 41.4,
+   "pa": 336,
+   "epoch": 2021,
+   "colours": {
+    "en": "white",
+    "es": "blancas"
+   },
+   "minAperture": 50,
+   "text": {
+    "en": "The southern Double Double: steady binoculars or a 60 mm telescope show two stars 41″ apart, and at ×150 with 100–150 mm each splits again (1.3″ and 2.4″).",
+    "es": "La Doble Doble del sur: unos binoculares firmes o un telescopio de 60 mm muestran dos estrellas separadas 41″, y a ×150 con 100–150 mm cada una se vuelve a dividir (1.3″ y 2.4″)."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Astronomy: Telescopic targets in Scorpius (G. Chaple)",
+     "url": "https://www.astronomy.com/observing/telescopic-targets-in-scorpius/"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, July 2010",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2010/Jul"
+    }
+   ]
+  },
+  {
+   "id": "sigma-crb",
+   "name": {
+    "en": "Sigma Coronae Borealis",
+    "es": "Sigma Coronae Borealis"
+   },
+   "desig": "σ CrB",
+   "con": "CrB",
+   "hip": 79607,
+   "ra": 243.67,
+   "dec": 33.859,
+   "wds": "16147+3352",
+   "pair": "AB",
+   "mags": [
+    5.62,
+    6.49
+   ],
+   "sep": 7.3,
+   "pa": 240,
+   "epoch": 2026,
+   "colours": {
+    "en": "white and pale orange",
+    "es": "blanca y anaranjado pálido"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "Two Sun-like stars 7.3″ apart that form a slow binary; a neat split at ×80–100. Victorian observers suspected that their colours changed.",
+    "es": "Dos estrellas parecidas al Sol separadas 7.3″ que forman una binaria lenta; se separan bien a ×80–100. Los observadores del siglo XIX sospechaban que sus colores cambiaban."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, June 2007",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2007/Jun"
+    }
+   ]
+  },
+  {
+   "id": "sigma-sco",
+   "name": {
+    "en": "Sigma Scorpii",
+    "es": "Sigma Scorpii"
+   },
+   "desig": "σ Sco",
+   "con": "Sco",
+   "hip": 80112,
+   "ra": 245.297,
+   "dec": -25.593,
+   "wds": "16212-2536",
+   "pair": "AB",
+   "mags": [
+    2.89,
+    8.42
+   ],
+   "sep": 20.5,
+   "pa": 269,
+   "epoch": 2019,
+   "colours": {
+    "en": "white",
+    "es": "blanca"
+   },
+   "minAperture": 60,
+   "text": {
+    "en": "A bright star with an 8th-magnitude companion 20″ to the west, a true pair; the brightness difference makes the faint star elusive in small telescopes, so try averted vision (looking slightly to one side).",
+    "es": "Una estrella brillante con una compañera de magnitud 8 a 20″ hacia el oeste, un par verdadero; la diferencia de brillo la vuelve esquiva en telescopios pequeños, así que prueba la visión lateral (mirar un poco hacia un costado)."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Astronomy: Double star fever (G. Chaple)",
+     "url": "https://www.astronomy.com/science/double-star-fever/"
+    },
+    {
+     "title": "Astronomy: Telescopic targets in Scorpius (G. Chaple)",
+     "url": "https://www.astronomy.com/observing/telescopic-targets-in-scorpius/"
+    }
+   ]
+  },
+  {
+   "id": "rho-oph",
+   "name": {
+    "en": "Rho Ophiuchi",
+    "es": "Rho Ophiuchi"
+   },
+   "desig": "ρ Oph",
+   "con": "Oph",
+   "hip": 80473,
+   "ra": 246.396,
+   "dec": -23.446,
+   "wds": "16256-2327",
+   "pair": "AB",
+   "mags": [
+    5.07,
+    5.74
+   ],
+   "sep": 3.0,
+   "pa": 335,
+   "epoch": 2021,
+   "colours": {
+    "en": "blue-white, both",
+    "es": "blanco azuladas las dos"
+   },
+   "minAperture": 70,
+   "text": {
+    "en": "A beautiful close pair (3″) of hot stars just north of Antares, lying beyond the dark Rho Ophiuchi cloud; two wider companions make a pretty group at low power.",
+    "es": "Un hermoso par cerrado (3″) de estrellas calientes justo al norte de Antares, detrás de la nube oscura de Rho Ophiuchi; dos compañeras más alejadas forman un lindo grupo con pocos aumentos."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, July 2019",
+     "url": "https://webbdeepsky.com/double-stars/2019/doubles/july"
+    }
+   ]
+  },
+  {
+   "id": "alpha-sco",
+   "name": {
+    "en": "Antares",
+    "es": "Antares"
+   },
+   "desig": "α Sco",
+   "con": "Sco",
+   "hip": 80763,
+   "ra": 247.352,
+   "dec": -26.432,
+   "wds": "16294-2626",
+   "pair": "AB",
+   "mags": [
+    0.96,
+    5.4
+   ],
+   "sep": 2.7,
+   "pa": 277,
+   "epoch": 2019,
+   "colours": {
+    "en": "red and greenish",
+    "es": "roja y verdosa"
+   },
+   "minAperture": 150,
+   "text": {
+    "en": "The red supergiant has a 5th-magnitude companion only 2.7″ away that looks greenish beside it: a real challenge needing 150 mm, high power (up to ×300) and very steady air.",
+    "es": "La supergigante roja tiene una compañera de magnitud 5 a solo 2.7″ que a su lado se ve verdosa: un verdadero desafío que requiere 150 mm, muchos aumentos (hasta ×300) y aire muy estable."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Astronomy: Double star fever (G. Chaple)",
+     "url": "https://www.astronomy.com/science/double-star-fever/"
+    },
+    {
+     "title": "Astronomy: Telescopic targets in Scorpius (G. Chaple)",
+     "url": "https://www.astronomy.com/observing/telescopic-targets-in-scorpius/"
+    },
+    {
+     "title": "Astronomy: Discover the sky's best double stars",
+     "url": "https://www.astronomy.com/observing/discover-the-skys-best-double-stars/"
+    }
+   ]
+  },
+  {
+   "id": "zeta-her",
+   "name": {
+    "en": "Zeta Herculis",
+    "es": "Zeta Herculis"
+   },
+   "desig": "ζ Her",
+   "con": "Her",
+   "hip": 81693,
+   "ra": 250.321,
+   "dec": 31.603,
+   "wds": "16413+3136",
+   "pair": "AB",
+   "mags": [
+    2.95,
+    5.4
+   ],
+   "sep": 1.5,
+   "pa": 81,
+   "epoch": 2025,
+   "colours": {
+    "en": "yellow, both",
+    "es": "amarillas las dos"
+   },
+   "minAperture": 200,
+   "text": {
+    "en": "A close, unequal pair in the Keystone of Hercules that orbits every 34.5 years, so its gap changes a lot; at about 1.5″ now, it needs 150–200 mm and high power in steady air.",
+    "es": "Un par cerrado y desigual en la Piedra Angular de Hércules que se orbita cada 34.5 años, así que su separación cambia mucho; hoy, a cerca de 1.5″, necesita 150–200 mm y muchos aumentos con aire estable."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, July 2014",
+     "url": "https://webbdeepsky.com/double-stars/2014/doubles/july"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, March 2011",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2011/Mar"
+    }
+   ]
+  },
+  {
+   "id": "alpha-her",
+   "name": {
+    "en": "Rasalgethi",
+    "es": "Rasalgethi"
+   },
+   "desig": "α Her",
+   "con": "Her",
+   "hip": 84345,
+   "ra": 258.662,
+   "dec": 14.39,
+   "wds": "17146+1423",
+   "pair": "AB",
+   "mags": [
+    3.48,
+    5.4
+   ],
+   "sep": 4.9,
+   "pa": 101,
+   "epoch": 2025,
+   "colours": {
+    "en": "orange-red and blue-green",
+    "es": "rojo anaranjada y verde azulada"
+   },
+   "minAperture": 60,
+   "text": {
+    "en": "A huge red supergiant with a companion 4.9″ away that looks pale blue or green by contrast; a modest telescope at ×100 or more splits it.",
+    "es": "Una enorme supergigante roja con una compañera a 4.9″ que por contraste se ve azul pálido o verdosa; un telescopio modesto a ×100 o más la separa."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Astronomy: Double star fever (G. Chaple)",
+     "url": "https://www.astronomy.com/science/double-star-fever/"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, July 2011",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2011/Jul"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    }
+   ]
+  },
+  {
+   "id": "36-oph",
+   "name": {
+    "en": "36 Ophiuchi",
+    "es": "36 Ophiuchi"
+   },
+   "desig": "36 Oph",
+   "con": "Oph",
+   "hip": 84405,
+   "ra": 258.837,
+   "dec": -26.602,
+   "wds": "17153-2636",
+   "pair": "AB",
+   "mags": [
+    5.12,
+    5.12
+   ],
+   "sep": 5.1,
+   "pa": 137,
+   "epoch": 2025,
+   "colours": {
+    "en": "orange, both",
+    "es": "anaranjadas las dos"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "Two equal orange dwarf stars 5″ apart, only about 19 light-years away, that orbit each other every 500 years or so; a third orange dwarf lies far off in the same binocular view.",
+    "es": "Dos enanas anaranjadas iguales separadas 5″, a solo unos 19 años luz, que se orbitan cada 500 años más o menos; una tercera enana anaranjada está lejos, en el mismo campo de los binoculares."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "StarDate: Orange Triplets (36 Ophiuchi)",
+     "url": "https://legacy.stardate.org/radio/program/orange-triplets"
+    }
+   ]
+  },
+  {
+   "id": "nu-dra",
+   "name": {
+    "en": "Kuma",
+    "es": "Kuma"
+   },
+   "desig": "ν Dra",
+   "con": "Dra",
+   "hip": 85829,
+   "ra": 263.066,
+   "dec": 55.173,
+   "wds": "17322+5511",
+   "pair": "AB",
+   "mags": [
+    4.87,
+    4.9
+   ],
+   "sep": 62.2,
+   "pa": 308,
+   "epoch": 2023,
+   "colours": {
+    "en": "white, both",
+    "es": "blancas las dos"
+   },
+   "minAperture": 50,
+   "text": {
+    "en": "The Dragon's Eyes: two identical white stars 62″ apart that even small binoculars split.",
+    "es": "Los Ojos del Dragón: dos estrellas blancas idénticas separadas 62″ que hasta unos binoculares pequeños separan."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, July 2024",
+     "url": "https://webbdeepsky.com/double-stars/2024/doubles/july"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    }
+   ]
+  },
+  {
+   "id": "psi-dra",
+   "name": {
+    "en": "Dziban",
+    "es": "Dziban"
+   },
+   "desig": "ψ¹ Dra",
+   "con": "Dra",
+   "hip": 86614,
+   "ra": 265.485,
+   "dec": 72.149,
+   "wds": "17419+7209",
+   "pair": "AB",
+   "mags": [
+    4.6,
+    5.59
+   ],
+   "sep": 30.0,
+   "pa": 16,
+   "epoch": 2026,
+   "colours": {
+    "en": "yellow and deeper yellow",
+    "es": "amarilla y amarillo intenso"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "An easy, wide pair 30″ apart high in the north, visible all night all year from mid-northern latitudes.",
+    "es": "Un par amplio y fácil separado 30″, alto en el cielo norte, visible toda la noche todo el año desde latitudes medias del norte."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    },
+    {
+     "title": "RASC Double Star Observing Program checklist (2021)",
+     "url": "https://rasc.ca/sites/default/files/RASC%20DS%20main%20checklist%20210411.pdf"
+    }
+   ]
+  },
+  {
+   "id": "95-her",
+   "name": {
+    "en": "95 Herculis",
+    "es": "95 Herculis"
+   },
+   "desig": "95 Her",
+   "con": "Her",
+   "hip": 88267,
+   "ra": 270.377,
+   "dec": 21.596,
+   "wds": "18015+2136",
+   "pair": "AB",
+   "mags": [
+    4.85,
+    5.2
+   ],
+   "sep": 6.3,
+   "pa": 256,
+   "epoch": 2026,
+   "colours": {
+    "en": "pale and deep yellow",
+    "es": "amarillo pálido y amarillo intenso"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "A pretty pair of nearly equal stars 6″ apart. Victorian observers argued whether their colours (some saw green and red) changed; most observers today see pale and deeper yellow.",
+    "es": "Un par bonito de estrellas casi iguales separadas 6″. Los observadores del siglo XIX discutían si sus colores (algunos veían verde y rojo) cambiaban; hoy la mayoría ve amarillo pálido y amarillo intenso."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, August 2008",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2008/Aug"
+    }
+   ]
+  },
+  {
+   "id": "70-oph",
+   "name": {
+    "en": "70 Ophiuchi",
+    "es": "70 Ophiuchi"
+   },
+   "desig": "70 Oph",
+   "con": "Oph",
+   "hip": 88601,
+   "ra": 271.364,
+   "dec": 2.5,
+   "wds": "18055+0230",
+   "pair": "AB",
+   "mags": [
+    4.22,
+    6.17
+   ],
+   "sep": 6.8,
+   "pa": 117,
+   "epoch": 2026,
+   "colours": {
+    "en": "yellow and orange",
+    "es": "amarilla y anaranjada"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "A nearby binary (about 17 light-years) of two orange-yellow dwarf stars that orbit every 88 years; now about 6.8″ apart, the gap and angle change visibly from decade to decade.",
+    "es": "Una binaria cercana (unos 17 años luz) de dos enanas amarillo anaranjadas que se orbitan cada 88 años; hoy a unos 6.8″, la separación y el ángulo cambian visiblemente de una década a otra."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, July 2008",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2008/Jul"
+    }
+   ]
+  },
+  {
+   "id": "kappa-cra",
+   "name": {
+    "en": "Kappa Coronae Australis",
+    "es": "Kappa Coronae Australis"
+   },
+   "desig": "κ CrA",
+   "con": "CrA",
+   "hip": 90968,
+   "ra": 278.346,
+   "dec": -38.726,
+   "wds": "18334-3844",
+   "pair": "AB",
+   "mags": [
+    5.58,
+    6.16
+   ],
+   "sep": 20.5,
+   "pa": 359,
+   "epoch": 2018,
+   "colours": {
+    "en": "white, both",
+    "es": "blancas las dos"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "A pleasing pair of white stars 20″ apart near the Teapot of Sagittarius; when James Dunlop found it they were closer to 30″ apart.",
+    "es": "Un par agradable de estrellas blancas separadas 20″ cerca de la Tetera de Sagitario; cuando James Dunlop lo descubrió estaban más cerca de 30″."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, July 2021",
+     "url": "https://webbdeepsky.com/double-stars/2021/doubles/july"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, July 2018",
+     "url": "https://webbdeepsky.com/double-stars/2018/doubles/july"
+    }
+   ]
+  },
+  {
+   "id": "epsilon-lyr",
+   "name": {
+    "en": "Double Double",
+    "es": "Doble Doble"
+   },
+   "desig": "ε Lyr",
+   "con": "Lyr",
+   "hip": 91919,
+   "ra": 281.085,
+   "dec": 39.67,
+   "wds": "18443+3940",
+   "pair": "AB,CD",
+   "mags": [
+    4.67,
+    4.56
+   ],
+   "sep": 209.4,
+   "pa": 172,
+   "epoch": 2021,
+   "colours": {
+    "en": "white",
+    "es": "blancas"
+   },
+   "minAperture": 0,
+   "text": {
+    "en": "Keen eyes or binoculars show two stars 3.5′ apart next to Vega; at ×150 or more a small telescope in steady air splits each of them again (2.1″ and 2.4″), giving four white stars.",
+    "es": "Una vista aguda o unos binoculares muestran dos estrellas separadas 3.5′ junto a Vega; a ×150 o más, un telescopio pequeño con aire estable divide cada una otra vez (2.1″ y 2.4″): cuatro estrellas blancas."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    },
+    {
+     "title": "RASC Double Star Observing Program checklist (2021)",
+     "url": "https://rasc.ca/sites/default/files/RASC%20DS%20main%20checklist%20210411.pdf"
+    }
+   ]
+  },
+  {
+   "id": "zeta-lyr",
+   "name": {
+    "en": "Zeta Lyrae",
+    "es": "Zeta Lyrae"
+   },
+   "desig": "ζ Lyr",
+   "con": "Lyr",
+   "hip": 91971,
+   "ra": 281.193,
+   "dec": 37.605,
+   "wds": "18448+3736",
+   "pair": "AD",
+   "mags": [
+    4.34,
+    5.62
+   ],
+   "sep": 43.7,
+   "pa": 150,
+   "epoch": 2025,
+   "colours": {
+    "en": "white and yellowish",
+    "es": "blanca y amarillenta"
+   },
+   "minAperture": 50,
+   "text": {
+    "en": "The third star of the little triangle with Vega and the Double Double: an easy pair 44″ apart in binoculars or any telescope.",
+    "es": "La tercera estrella del pequeño triángulo con Vega y la Doble Doble: un par fácil separado 44″ con binoculares o cualquier telescopio."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, July 2025",
+     "url": "https://webbdeepsky.com/double-stars/2025/doubles/july"
+    }
+   ]
+  },
+  {
+   "id": "beta-lyr",
+   "name": {
+    "en": "Sheliak",
+    "es": "Sheliak"
+   },
+   "desig": "β Lyr",
+   "con": "Lyr",
+   "hip": 92420,
+   "ra": 282.52,
+   "dec": 33.363,
+   "wds": "18501+3322",
+   "pair": "AB",
+   "mags": [
+    3.63,
+    6.69
+   ],
+   "sep": 45.6,
+   "pa": 148,
+   "epoch": 2025,
+   "colours": {
+    "en": "white and greenish",
+    "es": "blanca y verdosa"
+   },
+   "minAperture": 50,
+   "text": {
+    "en": "The bright star is a famous eclipsing variable; its 7th-magnitude companion sits 46″ away, easy at low power.",
+    "es": "La estrella brillante es una famosa variable eclipsante; su compañera de magnitud 7 está a 46″, fácil con pocos aumentos."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    },
+    {
+     "title": "RASC Double Star Observing Program checklist (2021)",
+     "url": "https://rasc.ca/sites/default/files/RASC%20DS%20main%20checklist%20210411.pdf"
+    }
+   ]
+  },
+  {
+   "id": "theta-ser",
+   "name": {
+    "en": "Alya",
+    "es": "Alya"
+   },
+   "desig": "θ¹ Ser",
+   "con": "Ser",
+   "hip": 92946,
+   "ra": 284.055,
+   "dec": 4.204,
+   "wds": "18562+0412",
+   "pair": "AB",
+   "mags": [
+    4.59,
+    4.93
+   ],
+   "sep": 22.4,
+   "pa": 106,
+   "epoch": 2019,
+   "colours": {
+    "en": "white, both",
+    "es": "blancas las dos"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "Two identical white stars 22″ apart, 'like eyes', at the tip of the Serpent's tail; easy at ×30 or more.",
+    "es": "Dos estrellas blancas idénticas separadas 22″, «como ojos», en la punta de la cola de la Serpiente; fáciles a ×30 o más."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, August 2014",
+     "url": "https://webbdeepsky.com/double-stars/2014/doubles/august"
+    }
+   ]
+  },
+  {
+   "id": "gamma-cra",
+   "name": {
+    "en": "Gamma Coronae Australis",
+    "es": "Gamma Coronae Australis"
+   },
+   "desig": "γ CrA",
+   "con": "CrA",
+   "hip": 93825,
+   "ra": 286.605,
+   "dec": -37.063,
+   "wds": "19064-3704",
+   "pair": "AB",
+   "mags": [
+    5.01,
+    5.05
+   ],
+   "sep": 1.6,
+   "pa": 308,
+   "epoch": 2025,
+   "colours": {
+    "en": "pale yellow, both",
+    "es": "amarillo pálido, las dos"
+   },
+   "minAperture": 100,
+   "text": {
+    "en": "Twin yellowish stars that orbit every 122 years, so the gap changes quickly; at about 1.6″ now it is a fine test for 100 mm at high power.",
+    "es": "Estrellas gemelas amarillentas que se orbitan cada 122 años, así que la separación cambia rápido; hoy, a cerca de 1.6″, es una buena prueba para 100 mm con muchos aumentos."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, August 2010",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2010/Aug"
+    }
+   ]
+  },
+  {
+   "id": "beta-cyg",
+   "name": {
+    "en": "Albireo",
+    "es": "Albireo"
+   },
+   "desig": "β Cyg",
+   "con": "Cyg",
+   "hip": 95947,
+   "ra": 292.68,
+   "dec": 27.96,
+   "wds": "19307+2758",
+   "pair": "AB",
+   "mags": [
+    3.19,
+    4.68
+   ],
+   "sep": 34.3,
+   "pa": 54,
+   "epoch": 2025,
+   "colours": {
+    "en": "gold and blue",
+    "es": "dorada y azul"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "The sky's favourite colour pair: a golden star and a sapphire-blue companion 34″ apart, split by any small telescope at low power. Gaia data suggest the two are not actually bound together.",
+    "es": "El par de colores favorito del cielo: una estrella dorada y una compañera azul zafiro separadas 34″, que cualquier telescopio pequeño separa con pocos aumentos. Los datos de Gaia sugieren que en realidad no están unidas."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Astronomy: Discover the sky's best double stars",
+     "url": "https://www.astronomy.com/observing/discover-the-skys-best-double-stars/"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, August 2007",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2007/Aug"
+    }
+   ]
+  },
+  {
+   "id": "16-cyg",
+   "name": {
+    "en": "16 Cygni",
+    "es": "16 Cygni"
+   },
+   "desig": "16 Cyg",
+   "con": "Cyg",
+   "hip": 96895,
+   "ra": 295.455,
+   "dec": 50.525,
+   "wds": "19418+5032",
+   "pair": "AB",
+   "mags": [
+    6.0,
+    6.23
+   ],
+   "sep": 39.9,
+   "pa": 133,
+   "epoch": 2026,
+   "colours": {
+    "en": "yellow, both",
+    "es": "amarillas las dos"
+   },
+   "minAperture": 50,
+   "text": {
+    "en": "Two Sun-like stars of almost equal brightness, 40″ apart and both about 69 light-years away; an easy, pretty pair in a small telescope.",
+    "es": "Dos estrellas parecidas al Sol casi igual de brillantes, separadas 40″ y ambas a unos 69 años luz; un par fácil y bonito en un telescopio pequeño."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, August 2019",
+     "url": "https://webbdeepsky.com/double-stars/2019/doubles/august"
+    }
+   ]
+  },
+  {
+   "id": "alpha-cap",
+   "name": {
+    "en": "Algedi",
+    "es": "Algedi"
+   },
+   "desig": "α Cap",
+   "con": "Cap",
+   "hip": 100064,
+   "ra": 304.513,
+   "dec": -12.545,
+   "wds": "20181-1233",
+   "pair": "AE",
+   "mags": [
+    3.66,
+    4.34
+   ],
+   "sep": 381.2,
+   "pa": 290,
+   "epoch": 2016,
+   "colours": {
+    "en": "yellow, both",
+    "es": "amarillas las dos"
+   },
+   "minAperture": 0,
+   "text": {
+    "en": "An easy naked-eye pair 6′ apart at the head of Capricornus; binoculars show both as yellowish stars, and α¹ has fainter companions of its own for a telescope.",
+    "es": "Un par fácil a simple vista, separado 6′, en la cabeza de Capricornio; los binoculares muestran las dos estrellas amarillentas, y α¹ tiene sus propias compañeras débiles para un telescopio."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    }
+   ]
+  },
+  {
+   "id": "beta-cap",
+   "name": {
+    "en": "Dabih",
+    "es": "Dabih"
+   },
+   "desig": "β Cap",
+   "con": "Cap",
+   "hip": 100345,
+   "ra": 305.253,
+   "dec": -14.781,
+   "wds": "20210-1447",
+   "pair": "AB",
+   "mags": [
+    3.15,
+    6.08
+   ],
+   "sep": 205.2,
+   "pa": 266,
+   "epoch": 2016,
+   "colours": {
+    "en": "yellow and blue",
+    "es": "amarilla y azul"
+   },
+   "minAperture": 50,
+   "text": {
+    "en": "A bright yellow star with a bluish companion 3.4′ away: use binoculars.",
+    "es": "Una estrella amarilla brillante con una compañera azulada a 3.4′: usa binoculares."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    },
+    {
+     "title": "RASC Double Star Observing Program checklist (2021)",
+     "url": "https://rasc.ca/sites/default/files/RASC%20DS%20main%20checklist%20210411.pdf"
+    }
+   ]
+  },
+  {
+   "id": "gamma-del",
+   "name": {
+    "en": "Gamma Delphini",
+    "es": "Gamma Delphini"
+   },
+   "desig": "γ Del",
+   "con": "Del",
+   "hip": 102532,
+   "ra": 311.665,
+   "dec": 16.124,
+   "wds": "20467+1607",
+   "pair": "AB",
+   "mags": [
+    4.36,
+    5.03
+   ],
+   "sep": 8.5,
+   "pa": 266,
+   "epoch": 2025,
+   "colours": {
+    "en": "yellow and pale green",
+    "es": "amarilla y verde pálido"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "One of the finest pairs in the sky for its colours, yellow and a pale greenish companion 8.5″ apart at the Dolphin's nose; a 60 mm telescope at ×60 splits it.",
+    "es": "Uno de los pares más bellos del cielo por sus colores: amarillo y una compañera verde pálido separadas 8.5″, en el hocico del Delfín; un telescopio de 60 mm a ×60 lo separa."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, September 2022",
+     "url": "https://webbdeepsky.com/double-stars/2022/doubles/september"
+    },
+    {
+     "title": "Astronomy: Time-tested double stars (G. Chaple)",
+     "url": "https://www.astronomy.com/science/time-tested-double-stars/"
+    },
+    {
+     "title": "Astronomy: Discover the sky's best double stars",
+     "url": "https://www.astronomy.com/observing/discover-the-skys-best-double-stars/"
+    }
+   ]
+  },
+  {
+   "id": "61-cyg",
+   "name": {
+    "en": "61 Cygni",
+    "es": "61 Cygni"
+   },
+   "desig": "61 Cyg",
+   "con": "Cyg",
+   "hip": 104214,
+   "ra": 316.725,
+   "dec": 38.749,
+   "wds": "21069+3845",
+   "pair": "AB",
+   "mags": [
+    5.35,
+    6.1
+   ],
+   "sep": 32.0,
+   "pa": 154,
+   "epoch": 2025,
+   "colours": {
+    "en": "orange, both",
+    "es": "anaranjadas las dos"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "Two orange dwarf stars 32″ apart, only about 11 light-years away; Bessel used 61 Cygni to make the first measurement of a star's distance. Good binoculars can split it.",
+    "es": "Dos enanas anaranjadas separadas 32″, a solo unos 11 años luz; Bessel usó 61 Cygni para hacer la primera medición de la distancia a una estrella. Unos buenos binoculares pueden separarla."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Astronomy: Discover the sky's best double stars",
+     "url": "https://www.astronomy.com/observing/discover-the-skys-best-double-stars/"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, September 2007",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2007/Sep"
+    }
+   ]
+  },
+  {
+   "id": "beta-cep",
+   "name": {
+    "en": "Alfirk",
+    "es": "Alfirk"
+   },
+   "desig": "β Cep",
+   "con": "Cep",
+   "hip": 106032,
+   "ra": 322.165,
+   "dec": 70.561,
+   "wds": "21287+7034",
+   "pair": "AB",
+   "mags": [
+    3.17,
+    8.63
+   ],
+   "sep": 13.5,
+   "pa": 248,
+   "epoch": 2024,
+   "colours": {
+    "en": "white and blue",
+    "es": "blanca y azul"
+   },
+   "minAperture": 60,
+   "text": {
+    "en": "A bright white star with an 8.6-magnitude companion 13.5″ away; their relative position has hardly changed in more than 200 years.",
+    "es": "Una estrella blanca brillante con una compañera de magnitud 8.6 a 13.5″; su posición relativa casi no ha cambiado en más de 200 años."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, September 2012",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2012/Sep"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, September 2021",
+     "url": "https://webbdeepsky.com/double-stars/2021/doubles/september"
+    }
+   ]
+  },
+  {
+   "id": "xi-cep",
+   "name": {
+    "en": "Xi Cephei",
+    "es": "Xi Cephei"
+   },
+   "desig": "ξ Cep",
+   "con": "Cep",
+   "hip": 108917,
+   "ra": 330.948,
+   "dec": 64.628,
+   "wds": "22038+6438",
+   "pair": "AB",
+   "mags": [
+    4.45,
+    6.4
+   ],
+   "sep": 7.7,
+   "pa": 274,
+   "epoch": 2025,
+   "colours": {
+    "en": "yellowish white and blue",
+    "es": "blanco amarillenta y azul"
+   },
+   "minAperture": 40,
+   "text": {
+    "en": "A pretty, slightly unequal pair 7.7″ apart; observers disagree on the colours, from lemon-white and royal blue to white and tawny.",
+    "es": "Un par bonito y algo desigual separado 7.7″; los observadores no se ponen de acuerdo con los colores: de blanco limón y azul rey a blanco y leonado."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, September 2009",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2009/Sep"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    }
+   ]
+  },
+  {
+   "id": "zeta-aqr",
+   "name": {
+    "en": "Zeta Aquarii",
+    "es": "Zeta Aquarii"
+   },
+   "desig": "ζ Aqr",
+   "con": "Aqr",
+   "hip": 110960,
+   "ra": 337.208,
+   "dec": -0.02,
+   "wds": "22288-0001",
+   "pair": "AB",
+   "mags": [
+    4.34,
+    4.49
+   ],
+   "sep": 2.4,
+   "pa": 153,
+   "epoch": 2025,
+   "colours": {
+    "en": "pale yellow, both",
+    "es": "amarillo pálido, las dos"
+   },
+   "minAperture": 80,
+   "text": {
+    "en": "Two nearly equal yellowish stars about 2.4″ apart, just south of the celestial equator; a slow binary whose gap is gradually changing. Split it at about ×150 in steady air.",
+    "es": "Dos estrellas amarillentas casi iguales a unos 2.4″, justo al sur del ecuador celeste; una binaria lenta cuya separación cambia poco a poco. Sepárala a unos ×150 con aire estable."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, September 2010",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2010/Sep"
+    }
+   ]
+  },
+  {
+   "id": "delta-cep",
+   "name": {
+    "en": "Delta Cephei",
+    "es": "Delta Cephei"
+   },
+   "desig": "δ Cep",
+   "con": "Cep",
+   "hip": 110991,
+   "ra": 337.293,
+   "dec": 58.415,
+   "wds": "22292+5825",
+   "pair": "AC",
+   "mags": [
+    4.21,
+    6.11
+   ],
+   "sep": 41.0,
+   "pa": 192,
+   "epoch": 2025,
+   "colours": {
+    "en": "yellow and blue",
+    "es": "amarilla y azul"
+   },
+   "minAperture": 50,
+   "text": {
+    "en": "The pulsating star that gave Cepheid variables their name has a bluish 6th-magnitude companion 41″ away, probably visible in ordinary binoculars.",
+    "es": "La estrella pulsante que dio nombre a las variables cefeidas tiene una compañera azulada de magnitud 6 a 41″, probablemente visible con binoculares comunes."
+   },
+   "sources": [
+    {
+     "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+     "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+    },
+    {
+     "title": "Webb Deep-Sky Society: Double Star of the Month, October 2013",
+     "url": "https://webbdeepsky.com/double-stars/archive/doubles/2013/Oct"
+    },
+    {
+     "title": "RASC Double Star Observing Program: supplemental information (2021)",
+     "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Washington Double Star Catalog (US Naval Observatory), current summary file (October 2026)",
+   "url": "https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt"
+  },
+  {
+   "title": "Washington Double Star Catalog with constellation and Bayer/Flamsteed names",
+   "url": "https://www.astro.gsu.edu/wds/misc/wds.summ_con.txt"
+  },
+  {
+   "title": "RASC Double Star Observing Program checklist (2021)",
+   "url": "https://rasc.ca/sites/default/files/RASC%20DS%20main%20checklist%20210411.pdf"
+  },
+  {
+   "title": "RASC Double Star Observing Program: supplemental information (2021)",
+   "url": "https://www.rasc.ca/sites/default/files/RASC%20DS%20supplement%20210327.pdf"
+  },
+  {
+   "title": "RASC Observer's Handbook supplement: Coloured Double Stars (M. Duval)",
+   "url": "https://rasc.ca/sites/default/files/Supplement_Coloured_Double_Stars_2020.pdf"
+  },
+  {
+   "title": "Webb Deep-Sky Society: Double Star of the Month archive",
+   "url": "https://webbdeepsky.com/double-stars/archive"
+  },
+  {
+   "title": "Astronomy: Discover the sky's best double stars",
+   "url": "https://www.astronomy.com/observing/discover-the-skys-best-double-stars/"
+  },
+  {
+   "title": "d3-celestial star data (XHIP, Anderson & Francis 2012) used to match Hipparcos numbers",
+   "url": "https://github.com/ofrohn/d3-celestial"
+  }
+ ]
+}

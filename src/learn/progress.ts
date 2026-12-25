@@ -12,11 +12,11 @@ export type Subject = 'geo' | 'history' | 'culture' | 'languages' | 'science' | 
 /** The subjects and their quizzes (the daily challenge counts each question for its own quiz's subject). */
 export const SUBJECTS: Record<Subject, { icon: string; en: string; es: string; ctx?: string; quizzes: string[] }> = {
   geo: { icon: '🗺️', en: 'Geography', es: 'Geografía', quizzes: ['find', 'flag', 'capital', 'region', 'hop', 'where', 'link'] },
-  history: { icon: '🏛️', en: 'History', es: 'Historia', quizzes: ['when', 'order', 'detective', 'era', 'civ', 'journey', 'legacy'] },
+  history: { icon: '🏛️', en: 'History', es: 'Historia', quizzes: ['when', 'order', 'detective', 'era', 'civ', 'journey', 'legacy', 'pompeii'] },
   culture: { icon: '🎨', en: 'Arts and culture', es: 'Arte y cultura', quizzes: ['dish', 'faith', 'listen', 'opening', 'artist', 'site', 'museum'] },
   languages: { icon: '🗣️', en: 'Languages', es: 'Lenguas', ctx: 'languages and scripts, a field of study', quizzes: ['script', 'family'] },
   science: { icon: '🔬', en: 'Science and nature', es: 'Ciencia y naturaleza', quizzes: ['period', 'plague', 'disaster', 'inventor', 'world', 'landed', 'constellation', 'element', 'habitat', 'lives', 'grows', 'season'] },
-  sport: { icon: '🏅', en: 'Sport', es: 'Deporte', quizzes: ['champion'] },
+  sport: { icon: '🏅', en: 'Sport', es: 'Deporte', quizzes: ['champion', 'sport', 'sportfrom', 'sportorder'] },
 };
 export const subjectOf = (kind: string): Subject | null => (Object.keys(SUBJECTS) as Subject[]).find((s) => SUBJECTS[s].quizzes.includes(kind)) ?? null;
 
@@ -48,7 +48,7 @@ export interface Progress {
   };
   /** v0.29.0: things seen around the app (masterpieces opened, lives followed to the end) and done once (a trip across
    * three continents). */
-  seen: { works: string[]; lives: string[]; animals: string[]; plants: string[]; legacies?: string[]; deeptime?: string[] };
+  seen: { works: string[]; lives: string[]; animals: string[]; plants: string[]; legacies?: string[]; deeptime?: string[]; sky?: string[] };
   feats: string[];
   /** v0.34.0 Master the world: the best run of days the daily goal was reached, and countries relearned after they
    * were forgotten (the rest of its badges are feats: a continent's capitals, every capital, the look-alike flags...). */
@@ -62,7 +62,7 @@ export function progress(): Progress {
   if (cache) return cache;
   try { cache = { ...empty(), ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { cache = empty(); }
   cache!.play = { ...emptyPlay(), ...cache!.play };
-  cache!.seen = { works: cache!.seen?.works ?? [], lives: cache!.seen?.lives ?? [], animals: cache!.seen?.animals ?? [], plants: cache!.seen?.plants ?? [], legacies: cache!.seen?.legacies ?? [], deeptime: cache!.seen?.deeptime ?? [] };
+  cache!.seen = { works: cache!.seen?.works ?? [], lives: cache!.seen?.lives ?? [], animals: cache!.seen?.animals ?? [], plants: cache!.seen?.plants ?? [], legacies: cache!.seen?.legacies ?? [], deeptime: cache!.seen?.deeptime ?? [], sky: cache!.seen?.sky ?? [] };
   cache!.feats ??= [];
   return cache!;
 }
@@ -87,6 +87,8 @@ export interface Badge { id: string; icon: string; en: string; es: string; how: 
 const CITY_TOURS = TOURS.filter((x) => x.group === 'cities').map((x) => x.en);
 /** Border hop's knowledge rounds (play/route.ts RULES). */
 const KNOWLEDGE_ROUNDS = 8;
+/** Sightings in the observing log of a kind (v0.60.0). */
+const skySeen = (p: Progress, pre: string) => (p.seen.sky ?? []).filter((k) => k.startsWith(pre)).length;
 export const BADGES: Badge[] = [
   ...(Object.keys(SUBJECTS) as Subject[]).flatMap((s): Badge[] => {
     const S = SUBJECTS[s];
@@ -124,6 +126,8 @@ export const BADGES: Badge[] = [
   { id: 'play-explorer', icon: '🧭', en: 'Navigator', es: 'Navegante', how: { en: 'Every stop of an Explorer’s log within 500 km', es: 'Todas las paradas de una Bitácora a menos de 500 km' }, goal: 1, have: (p) => Number(p.play.feats.includes('explorer-500')) },
   { id: 'play-sunrise', icon: '🌅', en: 'Dawn chaser', es: 'Cazador del alba', how: { en: 'The sunrise within 100 km', es: 'El amanecer a menos de 100 km' }, goal: 1, have: (p) => Number(p.play.feats.includes('sunrise-100')) },
   { id: 'play-lives', icon: '👤', en: 'Know them by their places', es: 'Por sus lugares los conocerás', how: { en: 'A life guessed from its first place', es: 'Una vida adivinada con su primer lugar' }, goal: 1, have: (p) => Number(p.play.feats.includes('life-first')) },
+  // v0.67.0: Guess the date.
+  { id: 'play-when', icon: '🕰️', en: 'Reader of borders', es: 'Lector de fronteras', how: { en: 'Every date right in Guess the date, without the names', es: 'Todas las fechas bien en Adivina la fecha, sin los nombres' }, goal: 1, have: (p) => Number(p.play.feats.includes('when-all')) },
   { id: 'play-cartographer', icon: '🏅', en: 'Cartographer', es: 'Cartógrafo', how: { en: 'Three stars in every map game', es: 'Tres estrellas en todos los juegos en el mapa' }, goal: GAMES.length, have: (p) => GAMES.filter((g) => (p.play.stars[g] ?? 0) >= 3 || (g === 'hop' && p.play.perfect > 0)).length },
   // Around the app.
   { id: 'app-trip', icon: '🧳', en: 'Three-continent trip', es: 'Viaje por tres continentes', how: { en: 'A travel guide trip across three continents', es: 'Un viaje de la guía por tres continentes' }, goal: 1, have: (p) => Number(p.feats.includes('trip-3cont')) },
@@ -141,6 +145,20 @@ export const BADGES: Badge[] = [
   { id: 'app-timetraveller', icon: '⏳', en: 'Time traveller', es: 'Viajero del tiempo', how: { en: 'Watch Deep time’s whole story', es: 'Mira toda la historia del tiempo profundo' }, goal: 1, have: (p) => ((p.seen.deeptime ?? []).includes('story:life') ? 1 : 0) },
   { id: 'app-stardust', icon: '🌌', en: 'Stardust', es: 'Polvo de estrellas', how: { en: 'Watch the story of the universe from the Big Bang', es: 'Mira la historia del universo desde el Big Bang' }, goal: 1, have: (p) => ((p.seen.deeptime ?? []).some((k) => k === 'story:cosmos' || k === 'story:all') ? 1 : 0) },
   { id: 'app-witness', icon: '☄️', en: 'Witness', es: 'Testigo', how: { en: 'See the asteroid that ended the dinosaurs strike', es: 'Mira impactar el asteroide que acabó con los dinosaurios' }, goal: 1, have: (p) => ((p.seen.deeptime ?? []).includes('impact:chicxulub') ? 1 : 0) },
+  // v0.60.0 The telescope companion: sightings logged in the observing log ("o:<id>" an object, "m:31" Messier,
+  // "c:14" Caldwell, "t:galaxy:<id>" by kind).
+  { id: 'sky-first', icon: '🔭', en: 'First light', es: 'Primera luz', how: { en: 'Log your first sighting in the observing log', es: 'Anota tu primera observación en el registro' }, goal: 1, have: (p) => skySeen(p, 'o:') },
+  { id: 'sky-10', icon: '✨', en: 'Stargazer', es: 'Observador de estrellas', how: { en: 'Log 10 sky objects', es: 'Anota 10 objetos del cielo' }, goal: 10, have: (p) => skySeen(p, 'o:') },
+  { id: 'sky-50', icon: '🌠', en: 'Deep-sky hunter', es: 'Cazador de cielo profundo', how: { en: 'Log 50 sky objects', es: 'Anota 50 objetos del cielo' }, goal: 50, have: (p) => skySeen(p, 'o:') },
+  { id: 'sky-m10', icon: '🅼', en: 'Messier: ten', es: 'Messier: diez', how: { en: 'See 10 Messier objects', es: 'Observa 10 objetos Messier' }, goal: 10, have: (p) => skySeen(p, 'm:') },
+  { id: 'sky-m50', icon: '🏅', en: 'Messier: fifty', es: 'Messier: cincuenta', how: { en: 'See 50 Messier objects', es: 'Observa 50 objetos Messier' }, goal: 50, have: (p) => skySeen(p, 'm:') },
+  { id: 'sky-m110', icon: '🏆', en: 'The whole Messier catalogue', es: 'Todo el catálogo Messier', how: { en: 'See all 110 Messier objects', es: 'Observa los 110 objetos Messier' }, goal: 110, have: (p) => skySeen(p, 'm:') },
+  { id: 'sky-c25', icon: '🧭', en: 'Caldwell: twenty-five', es: 'Caldwell: veinticinco', how: { en: 'See 25 Caldwell objects', es: 'Observa 25 objetos Caldwell' }, goal: 25, have: (p) => skySeen(p, 'c:') },
+  { id: 'sky-c109', icon: '👑', en: 'The whole Caldwell catalogue', es: 'Todo el catálogo Caldwell', how: { en: 'See all 109 Caldwell objects', es: 'Observa los 109 objetos Caldwell' }, goal: 109, have: (p) => skySeen(p, 'c:') },
+  { id: 'sky-galaxies', icon: '🌌', en: 'Island universes', es: 'Universos isla', how: { en: 'See 10 galaxies', es: 'Observa 10 galaxias' }, goal: 10, have: (p) => skySeen(p, 't:galaxy:') },
+  { id: 'sky-planetary', icon: '💫', en: 'Dying stars', es: 'Estrellas moribundas', how: { en: 'See 5 planetary nebulae', es: 'Observa 5 nebulosas planetarias' }, goal: 5, have: (p) => skySeen(p, 't:planetary:') },
+  { id: 'sky-globular', icon: '🔆', en: 'Ancient suns', es: 'Soles antiguos', how: { en: 'See 5 globular clusters', es: 'Observa 5 cúmulos globulares' }, goal: 5, have: (p) => skySeen(p, 't:globular:') },
+  { id: 'sky-doubles', icon: '👀', en: 'Seeing double', es: 'Viendo doble', how: { en: 'Split 10 double stars', es: 'Separa 10 estrellas dobles' }, goal: 10, have: (p) => skySeen(p, 't:double:') },
   // v0.33.0: a dive below 6,000 m (Into the deep).
   { id: 'app-diver', icon: '🤿', en: 'Diver', es: 'Buzo', how: { en: 'Dive below 6,000 m', es: 'Bucea a más de 6 000 m' }, goal: 1, have: (p) => Number(p.feats.includes('dive-6000')) },
   // v0.34.0 Master the world.
@@ -186,7 +204,7 @@ export const BADGES: Badge[] = [
   { id: 'onmap-week', icon: '🗓️', en: 'A week on the map', es: 'Una semana en el mapa', how: { en: 'Solve seven puzzles of the day in Put it on the map', es: 'Resuelve siete retos del día en Ponlo en el mapa' }, goal: 1, have: (p) => Number(p.feats.includes('onmap-week')) },
   { id: 'master-comeback', icon: '🔄', en: 'Comeback', es: 'Remontada', how: { en: 'Relearn 20 countries you had forgotten', es: 'Vuelve a aprender 20 países que habías olvidado' }, goal: 20, have: (p) => p.master?.comebacks ?? 0 },
   { id: 'play-daily-7', icon: '🔥', en: 'A week of routes', es: 'Una semana de rutas', how: { en: 'The daily route 7 days in a row', es: 'La ruta del día 7 días seguidos' }, goal: 7, have: (p) => p.play.daily.best },
-  { id: 'tours-all', icon: '🌍', en: 'Globetrotter', es: 'Trotamundos', how: { en: `Follow all ${TOURS.length} tours to the end`, es: `Sigue las ${TOURS.length} visitas hasta el final` }, goal: TOURS.length, have: (p) => p.tours.length },
+  { id: 'tours-all', icon: '🌍', en: 'Globetrotter', es: 'Trotamundos', how: { en: `Follow all ${TOURS.length} tours to the end`, es: `Sigue las ${TOURS.length} visitas hasta el final` }, goal: TOURS.length, have: (p) => TOURS.filter((x) => p.tours.includes(x.en)).length },
 ];
 
 /** Marks the badges just reached as earned and returns them. */
@@ -281,7 +299,7 @@ export function recordGame(game: string, o: { score: number; stars: number; feat
   return award();
 }
 /** Something seen around the app (a masterpiece's card, a life to its end): counted once. */
-export function recordSeen(kind: 'works' | 'lives' | 'animals' | 'plants' | 'legacies' | 'deeptime', id: string): Badge[] {
+export function recordSeen(kind: 'works' | 'lives' | 'animals' | 'plants' | 'legacies' | 'deeptime' | 'sky', id: string): Badge[] {
   const s = progress().seen;
   const list = (s[kind] ??= []);
   if (list.includes(id)) return [];
@@ -365,7 +383,7 @@ export function progressPanel(onReset: () => void): HTMLElement {
     h('div', { class: 'prog-row' }, `🖼️ ${fmt(p.seen.works.length)} ${L('masterpieces opened', 'obras maestras abiertas')} · 📖 ${fmt(p.seen.lives.length)} ${L('lives followed to the end', 'vidas seguidas hasta el final')} · 🔭 ${fmt(p.seen.animals.length)} ${L('animals found', 'animales encontrados')}`),
     h('div', { class: 'badge-list' }, ...BADGES.filter((b) => b.id.startsWith('app-')).map(badge)));
   body.append(h('h3', { class: 'sec-title' }, `🧭 ${L('Guided tours', 'Visitas guiadas')}`),
-    h('div', { class: 'prog-row' }, `${fmt(p.tours.length)} ${L('of', 'de')} ${fmt(TOURS.length)} ${L('followed to the end', 'seguidas hasta el final')}`),
+    h('div', { class: 'prog-row' }, `${fmt(TOURS.filter((x) => p.tours.includes(x.en)).length)} ${L('of', 'de')} ${fmt(TOURS.length)} ${L('followed to the end', 'seguidas hasta el final')}`),
     h('div', { class: 'badge-list' }, ...BADGES.filter((b) => b.id.startsWith('tours-')).map(badge)));
   for (const f of progressExtras) { const el = f(); if (el) body.append(el); }
   const reset = h('button', { type: 'button', class: 'pill sm' }, L('Start again from zero', 'Empezar de cero'));

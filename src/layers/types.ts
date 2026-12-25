@@ -8,6 +8,7 @@ import type { LabelEngine } from '../engine/labels';
 import type { BaseLevel, BBox, DataStore, LOD, Line } from '../data/store';
 import type { Theme } from '../app/theme';
 import type { Lang } from '../app/i18n';
+import type { NameMatch } from '../ui/match';
 
 export type CategoryId =
   | 'political' | 'people' | 'nature' | 'climate' | 'earth' | 'economy' | 'culture' | 'flora' | 'fauna'
@@ -48,7 +49,8 @@ interface LegendBase { title?: string; note?: string; actions?: LegendAction[]; 
 
 export type Legend = LegendBase & (
   | { kind: 'categories'; items: LegendItem[] }
-  | { kind: 'gradient'; stops: string[]; min: string; max: string; mid?: string }
+  /** `total`: the sum, in words, above the bar ("World: 8.1 billion"). */
+  | { kind: 'gradient'; stops: string[]; min: string; max: string; mid?: string; total?: string }
   | { kind: 'html'; html: string }
   /**
    * Two filters at once: a 3 × 3 grid, filter A across (low to high) and filter B up. `cells[a + 3 * b]`
@@ -69,6 +71,8 @@ export interface LayerContext {
   requestRender: () => void;
   /** Tell the UI that a filter's data changed (legend, card). */
   notify?: () => void;
+  /** The Time machine's date (v0.65.0, then/when.ts): a year, negative BC; null for today. */
+  when: () => number | null;
 }
 
 export interface RenderCtx {
@@ -78,6 +82,8 @@ export interface RenderCtx {
   theme: Theme;
   lang: Lang;
   now: number;
+  /** The Time machine's date (v0.65.0): a year, negative BC; null for today. */
+  when: number | null;
   lod: LOD;
   level: BaseLevel;
   moving: boolean;
@@ -119,6 +125,14 @@ export interface LayerHit {
   score: number;
   /** The web-map zoom to land at (default 9: its dot apart from its neighbours). */
   wz?: number;
+  /** Not a dot but whole countries (a currency's, an organisation's): the map shows them all, and nothing is ringed. */
+  ids?: string[];
+  /** The legend's entry to highlight with it. */
+  item?: LegendItem;
+  /** Not a dot but an area this many degrees wide (where a language is spoken): the map shows it all, no ring. */
+  span?: number;
+  /** The other name it was found by ("Tagalog"). */
+  also?: string;
   /** The item of the filter's crowd (layers/crowd.ts) whose dot to ring, wherever the crowd moved it. */
   dot?: unknown;
   /** Before the flight: what the filter needs to show it (an option put back to everything). */
@@ -186,7 +200,11 @@ export interface LayerDef {
    * (0: no match). Called with the filter's instance when it is on, and with a stand-in (its default options) when it
    * is off, once `searchLoad` has its data.
    */
-  search?(match: (name: string | null | undefined) => number, inst: LayerInstance, lang: Lang): LayerHit[];
+  search?(match: NameMatch, inst: LayerInstance, lang: Lang): LayerHit[];
+  /** Words to leave out of what was typed ("Tagalog language"). */
+  searchDrop?: RegExp;
+  /** Searched from the first letter typed, also when it is off: it needs no loading and has names of two letters (EU). */
+  searchShort?: boolean;
   /** Loads what `search` needs while the filter is off (the search box asks the first time something is typed). */
   searchLoad?(): Promise<void>;
   /** What the search box finds in it, for its hint ("people", "museums"). */
@@ -194,6 +212,17 @@ export interface LayerDef {
   /** A tap on something the filter draws (a site, a marker): open its card and return true; else false. */
   tap?(lon: number, lat: number, inst: LayerInstance, ui: LayerTapUi): boolean;
   onOptionsChanged?(inst: LayerInstance): void;
+  /**
+   * The filter shows the Time machine's date (v0.65.0): what it shows at a past date, and the oldest date it has
+   * anything for (a historical year; before it the filter is not drawn and its chip says "not yet"; none: any date).
+   * Filters without it show today at any date, with a "today" mark; before the ice ages they are not drawn. `hide`:
+   * options that only mean something today ("Erupted since 1900"), left out of the legend at a past date. `only`: options
+   * that only mean something at a past date (the political map's "At a past date"), left out of the legend and the
+   * filter's row today (v0.79.0).
+   */
+  then?: { what: I18nText; from?: number | null; hide?: string[]; only?: string[] };
+  /** The Time machine's date changed (LC.when()): rebuild what depends on it. */
+  onWhen?(inst: LayerInstance): void;
   /** Called when the filter is turned off (stop timers, polling...). */
   onDeactivate?(inst: LayerInstance): void;
 }

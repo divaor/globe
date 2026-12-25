@@ -116,7 +116,7 @@ L = {
  'mqy': ('Manggarai', 'Manggarai', AN, 0.9), 'xbr': ('Kambera (Sumba)', 'Kambera (sumba)', AN, 0.25), 'nij': ('Ngaju', 'Ngaju', AN, 0.9),
  'bbc': ('Batak Toba', 'Batak toba', AN, 2.0),
  'pmy': ('Papuan Malay', 'Malayo papú', AN, 1.1), 'iba': ('Iban', 'Iban', AN, 0.8), 'dtp': ('Kadazan-Dusun', 'Kadazan-dusun', AN, 0.3),
- 'fil': ('Filipino', 'Filipino', AN, 30), 'ceb': ('Cebuano', 'Cebuano', AN, 27), 'ilo': ('Ilocano', 'Ilocano', AN, 9.1),
+ 'fil': ('Filipino (Tagalog)', 'Filipino (tagalo)', AN, 30), 'ceb': ('Cebuano', 'Cebuano', AN, 27), 'ilo': ('Ilocano', 'Ilocano', AN, 9.1),
  'hil': ('Hiligaynon', 'Hiligaynon', AN, 9.3), 'war': ('Waray', 'Waray', AN, 3.7), 'bcl': ('Bikol', 'Bicolano', AN, 4.0),
  'pam': ('Kapampangan', 'Pampango', AN, 2.8), 'pag': ('Pangasinan', 'Pangasinense', AN, 1.8), 'krj': ('Kinaray-a', 'Kinaray-a', AN, 1.3),
  'akl': ('Aklanon', 'Aklanón', AN, 0.6), 'cbk': ('Chavacano', 'Chabacano', 'creole (spanish-based)', 0.6), 'tsg': ('Tausug', 'Tausug', AN, 1.1),

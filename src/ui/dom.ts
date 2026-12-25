@@ -46,6 +46,15 @@ export function clear(el: Element) {
   while (el.firstChild) el.removeChild(el.firstChild);
 }
 
+const shownKey = new WeakMap<Element, string>();
+/** A card that scrolls (v0.63.0) starts at its top when it shows something new (the next question, the result, the
+ *  next stop), and stays where it was when the same thing is drawn again (an answer under the question). */
+export function topWhenNew(el: Element, key: string) {
+  if (shownKey.get(el) === key) return;
+  shownKey.set(el, key);
+  el.scrollTop = 0;
+}
+
 export function toggle(checked: boolean, onChange: (v: boolean) => void, label?: string) {
   const input = h('input', { type: 'checkbox', class: 'switch-input' }) as HTMLInputElement;
   input.checked = checked;

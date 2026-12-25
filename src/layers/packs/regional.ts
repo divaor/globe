@@ -2,16 +2,20 @@
 // so languages without national status show on the map: Catalan, Basque, Cantonese, Maya, Quechua...
 // Countries with no regional entries are coloured by their main language. Data:
 // public/data/attributes/regional-languages.json (see SOURCES.md), regions from base/admin1.json.
+// Every language can be found by the search box (v0.89.0), by its everyday names too ("Tagalog", "Farsi"): the map then
+// shows where that one is spoken (the option `pick`), and a card says who speaks it.
+import { stripes } from '../stripes';
 import { geoArea, geoBounds, geoContains } from 'd3-geo';
 import { mesh } from 'topojson-client';
 import type { Topology, GeometryCollection } from 'topojson-specification';
 import type { MultiLineString } from 'geojson';
 import { loadJSON, shapesFrom, chunkLines, type Shape, type Line } from '../../data/store';
+import { spread } from '../../data/spread';
 import { oklch } from '../../engine/colors';
-import { lang, L, tx, nm } from '../../app/i18n';
+import { lang, L, tx, nm, appLocale, fileLang, fmtCompactLong, fmtNumber, Lc, wikiSearch } from '../../app/i18n';
 import { LC } from '../context';
 import type { App } from '../../app/app';
-import type { InfoRow, LayerDef, LegendItem, RenderCtx } from '../types';
+import type { InfoRow, LayerDef, LayerHit, LegendItem, RenderCtx } from '../types';
 
 interface LangInfo { en: string; es: string; family?: string; speakers?: number }
 interface RLData {
@@ -26,7 +30,11 @@ let D: RLData = { languages: {}, regions: {} };
 let regions: Region[] = [];
 const byCountry = new Set<string>(); // countries drawn region by region
 const mainOf: Record<string, string> = {}; // country id -> main language code
-let names: Record<string, { en: string; es: string }> = {};
+const officialOf: Record<string, string[]> = {}; // country id -> its official languages, the main one first
+let names: Record<string, { en: string; es: string; family?: string }> = {};
+const peopleOf: Record<string, number> = {}; // country id -> its people
+let families: Record<string, { en: string; es: string }> = {};
+let APP: App | null = null;
 let edges: Line[] = []; // borders between regions shown in different languages
 let anchors: { code: string; lon: number; lat: number; area: number }[] = [];
 const areaOf = new Map<string, number>(); // language -> area shown (legend order)
@@ -34,8 +42,14 @@ const areaOf = new Map<string, number>(); // language -> area shown (legend orde
 const pickOf = (inst: { options: Record<string, string | boolean> }) => (inst.options.pick ? new Set(String(inst.options.pick).split(',')) : null);
 const nameOf = (code: string) => {
   const n = D.languages[code] ?? names[code];
-  return n ? (tx(n)) : code;
+  if (!n) return code;
+  const s = tx(n);
+  // In a language read from files, the phone's own name for one that has no translation of ours.
+  if (!fileLang() || s !== n.en || code === 'fil') return s;
+  try { const own = new Intl.DisplayNames([appLocale()], { type: 'language', fallback: 'none' }).of(code); return own ? own.charAt(0).toLocaleUpperCase(appLocale()) + own.slice(1) : s; } catch { return s; }
 };
+/** The one language the map shows, when the search asked for it (not a playlist's several). */
+const oneOf = (inst: { options: Record<string, string | boolean> }) => { const p = pickOf(inst); return p?.size === 1 ? [...p][0] : null; };
 const colours = new Map<string, string>();
 // Hand-picked hues for the most widespread languages and their usual neighbours, so that languages
 // sharing a border get clearly different colours (Spanish / Portuguese / Catalan / Basque / Galician,
@@ -62,26 +76,6 @@ function colourOf(code: string) {
 /** A regional language also widely spoken in a region (not its first, not the national language). */
 const alsoLang = (langs: string[], main: string | undefined) => langs.slice(1).find((l) => l !== main && l !== langs[0]) ?? null;
 
-/** Diagonal stripes in a language's colour, drawn at device resolution. */
-const patterns = new Map<string, CanvasPattern | null>();
-function stripes(ctx: CanvasRenderingContext2D, colour: string, scale: number): CanvasPattern | null {
-  const key = `${colour}@${scale}`;
-  if (patterns.has(key)) return patterns.get(key)!;
-  const n = Math.max(4, Math.round(8 * scale));
-  const c = document.createElement('canvas');
-  c.width = c.height = n;
-  const g = c.getContext('2d')!;
-  g.strokeStyle = colour;
-  g.lineWidth = Math.max(1.5, 2.6 * scale);
-  g.beginPath();
-  for (const o of [-n, 0, n]) { g.moveTo(o, n); g.lineTo(o + n, 0); }
-  g.stroke();
-  const p = ctx.createPattern(c, 'repeat');
-  p?.setTransform(new DOMMatrix().scale(1 / scale));
-  patterns.set(key, p);
-  return p;
-}
-
 async function load() {
   if (regions.length) return;
   const [rl, facts, topo] = await Promise.all([
@@ -91,11 +85,13 @@ async function load() {
   ]);
   D = rl;
   names = facts.fields.languages?.categories ?? {};
+  families = facts.fields.language_family?.categories ?? {};
   for (const [id, d] of Object.entries(facts.data)) {
-    const l = (d.languages as string[] | undefined)?.[0];
-    if (l) mainOf[id] = l;
+    const l = d.languages as string[] | undefined;
+    peopleOf[id] = Number(d.population) || 0;
+    if (l?.[0]) { mainOf[id] = l[0]; officialOf[id] = l; }
   }
-  for (const [id, m] of Object.entries(LC.data.meta)) if (!mainOf[id] && m.iso && mainOf[m.iso]) mainOf[id] = mainOf[m.iso];
+  for (const [id, m] of Object.entries(LC.data.meta)) if (!mainOf[id] && m.iso && mainOf[m.iso]) { mainOf[id] = mainOf[m.iso]; officialOf[id] = officialOf[m.iso]; }
   for (const key of Object.keys(D.regions)) byCountry.add(key.split('|')[0]);
   const langsOf = (p: AP): string[] => D.regions[`${p.a}|${p.n}`] ?? (mainOf[p.a] ? [mainOf[p.a]] : []);
   regions = shapesFrom<AP>(topo, 'admin1').filter((s) => byCountry.has(s.feature.properties.a)).map((s) => {
@@ -133,6 +129,57 @@ async function load() {
   }
 }
 
+/** Where a language is spoken: the countries and regions where it is the main one, and those where it is another. */
+interface Where { main: string[]; more: string[]; regions: Region[]; moreRegions: Region[]; lon: number; lat: number; span: number }
+const wheres = new Map<string, Where | null>();
+function whereOf(code: string): Where | null {
+  if (wheres.has(code)) return wheres.get(code)!;
+  const w: Where = { main: [], more: [], regions: [], moreRegions: [], lon: 0, lat: 0, span: 0 };
+  const listed = new Set<string>(); // countries whose regions say where
+  for (const r of regions) {
+    if (r.first === code) w.regions.push(r); else if (r.langs.includes(code)) w.moreRegions.push(r); else continue;
+    listed.add(r.feature.properties.a);
+  }
+  for (const id of Object.keys(LC.data.meta)) {
+    if (!byCountry.has(id) && mainOf[id] === code) w.main.push(id);
+    else if (!listed.has(id) && officialOf[id]?.includes(code)) w.more.push(id);
+  }
+  // The middle of where it is the main language (else of where it is spoken), and how far that reaches.
+  const at = (m: string[], r: Region[]) => [
+    ...m.map((id) => { const s = LC.data.best('50m').byId.get(id), c = LC.data.meta[id]; return { lon: c.lx, lat: c.ly, area: s ? geoArea(s.feature as never) : 1e-6 }; }),
+    ...r.map((x) => ({ lon: x.feature.properties.lx, lat: x.feature.properties.ly, area: x.area }))];
+  w.regions.sort((a, b) => b.area - a.area);
+  w.moreRegions.sort((a, b) => b.area - a.area);
+  const mid = spread(at(w.main, w.regions)) ?? spread(at(w.more, w.moreRegions));
+  if (!mid) { wheres.set(code, null); return null; }
+  Object.assign(w, mid);
+  // All over the world (English): from the country with the most people who speak it as theirs.
+  if (mid.span === 180) { const c = LC.data.meta[countriesOf(w, code)[0]]; if (c) { w.lon = c.lx; w.lat = c.ly; } }
+  wheres.set(code, w);
+  return w;
+}
+/** The countries of a language: those where it is the main one first, each group the most peopled first. */
+function countriesOf(w: Where, code: string): string[] {
+  const all = [...new Set([...w.main, ...w.regions.map((r) => r.feature.properties.a), ...w.more, ...w.moreRegions.map((r) => r.feature.properties.a)])];
+  return all.sort((a, b) => Number(mainOf[b] === code) - Number(mainOf[a] === code) || (peopleOf[b] ?? 0) - (peopleOf[a] ?? 0));
+}
+const countryName = (id: string) => { const m = LC.data.meta[id]; return m ? nm(m.n, m.es) : id; };
+const familyOf = (code: string) => { const f = D.languages[code]?.family ?? names[code]?.family; return f && families[f] ? tx(families[f]) : null; };
+
+/** Who speaks a language, and where. */
+function languageRows(code: string, w: Where, also?: string): InfoRow[] {
+  const rows: InfoRow[] = [], list = countriesOf(w, code), said = D.languages[code]?.speakers;
+  const some = (xs: string[], n: number) => (xs.length > n ? L('{0} and {1} more', '{0} y {1} más', xs.slice(0, n).join(', '), xs.length - n) : xs.join(', '));
+  if (also && !nameOf(code).toLowerCase().includes(also.toLowerCase())) rows.push({ icon: '🏷️', label: L('Other name', 'Otro nombre'), value: also });
+  if (said) rows.push({ icon: '🗣️', label: L('First language of', 'Lengua materna de'), value: said >= 1 ? L('about {0} people', 'unos {0} de personas', fmtCompactLong(said * 1e6)) : Lc('fewer than a million', 'about {0} people', 'unas {0} personas', fmtNumber(said * 1e6)) });
+  rows.push({ icon: '📍', label: list.length > 1 ? L('Countries', 'Países') : L('Country', 'País'), value: some(list.map(countryName), 8) });
+  const byArea = [...w.regions, ...w.moreRegions].filter((r) => mainOf[r.feature.properties.a] !== code);
+  if (byArea.length) rows.push({ icon: '🗺️', label: L('Regions', 'Regiones'), value: some([...new Set(byArea.map((r) => nm(r.feature.properties.n, r.feature.properties.es)))], 8) });
+  const fam = familyOf(code);
+  if (fam) rows.push({ icon: '🌳', label: L('Family', 'Familia'), value: fam });
+  return rows;
+}
+
 function regionAt(lon: number, lat: number): Region | null {
   for (const r of regions) {
     const [[w, s], [e, n]] = geoBounds(r.feature as never);
@@ -168,16 +215,25 @@ const regional: LayerDef = {
       if (m) add(pick && !pick.has(m) ? '' : m, s);
     }
     const visible = rc.visibleShapes(regions);
+    // One language (the search's): full where it is the main one, stripes where it is another of theirs.
+    const one = oneOf(inst), where = one ? whereOf(one) : null, more = new Set(where?.more), striped: Shape<unknown>[] = [];
+    if (where) for (const s of rc.visibleShapes(rc.level.countries)) if (more.has(s.id) && !byCountry.has(s.id)) striped.push(s);
     for (const r of visible) {
       if (!pick) { if (r.first) add(r.first, r); continue; }
       const lit = r.langs.find((c) => pick.has(c));
-      add(lit ?? '', r);
+      if (one && r.first !== one && (lit || more.has(r.feature.properties.a))) { striped.push(r); add('', r); } else add(lit ?? '', r);
     }
     for (const [code, list] of groups) {
       ctx.beginPath();
       for (const s of list) path(s.feature as never);
       ctx.fillStyle = code ? colourOf(code) : rc.theme.dark ? 'rgba(62,72,88,0.75)' : 'rgba(196,201,209,0.8)';
       ctx.fill();
+    }
+    if (striped.length) {
+      const pat = stripes(ctx, colourOf(one!), ctx.getTransform().a || 1);
+      ctx.beginPath();
+      for (const s of striped) path(s.feature as never);
+      if (pat) { ctx.fillStyle = pat; ctx.fill(); }
     }
     if (pick) return;
     // Stripes: another language widely spoken there (Catalan in Barcelona, Maya in Yucatán...).
@@ -215,7 +271,15 @@ const regional: LayerDef = {
       });
     }
   },
-  legend() {
+  legend(inst) {
+    const one = oneOf(inst), w = one ? whereOf(one) : null;
+    if (one && w) {
+      const some: LegendItem[] = [];
+      if (w.main.length || w.regions.length) some.push({ color: colourOf(one), label: L('The main language there', 'La lengua principal allí') });
+      if (w.more.length || w.moreRegions.length) some.push({ color: colourOf(one), label: L('Official or spoken there, but not the main language', 'Oficial o hablada allí, pero no la principal'), shape: 'hatch' });
+      return { kind: 'categories', title: L('{0}: where it is spoken', '{0}: dónde se habla', nameOf(one)), items: some,
+        actions: [{ icon: '💬', label: L('Show all languages', 'Mostrar todas las lenguas'), onClick: () => APP?.setOption('regional-languages', 'pick', '') }] };
+    }
     const regionalCodes = new Set(anchors.map((a) => a.code));
     const codes = [...areaOf.keys()].sort((a, b) => Number(regionalCodes.has(b)) - Number(regionalCodes.has(a)) || areaOf.get(b)! - areaOf.get(a)!);
     const items: LegendItem[] = codes.slice(0, 15).map((c) => ({ color: colourOf(c), label: nameOf(c) }));
@@ -251,6 +315,32 @@ const regional: LayerDef = {
   },
 };
 
+regional.searchHint = { en: 'languages', es: 'lenguas' };
+regional.searchLoad = load;
+// "Tagalog language", "idioma tagalo": the name is what counts.
+regional.searchDrop = /^(the |el |la |a |le |die )?(idioma|lengua|língua|langue|sprache)\s+|\s+(language|sprache)$/i;
+regional.search = (match) => {
+  const out: LayerHit[] = [];
+  for (const code of new Set([...Object.keys(D.languages), ...Object.keys(names)])) {
+    const n = D.languages[code] ?? names[code];
+    const also = match.also?.('lang', code);
+    const s = Math.max(match(n.en), match(n.es), fileLang() ? match(nameOf(code)) : 0), by = also && also.score > s ? also : undefined;
+    if (Math.max(s, by?.score ?? 0) < 45) continue;
+    const w = whereOf(code);
+    if (!w) continue;
+    const list = countriesOf(w, code), said = D.languages[code]?.speakers ?? 0;
+    out.push({
+      label: nameOf(code), icon: '💬', lon: w.lon, lat: w.lat, span: w.span, also: by?.name,
+      sub: `${L('Language', 'Idioma')} · ${list.length > 3 ? L('{0, plural, one {# country} other {# countries}}', '{0, plural, one {# país} other {# países}}', list.length) : list.map(countryName).join(', ')}`,
+      score: Math.max(s, by?.score ?? 0) + Math.min(12, 4 * Math.log10(1 + said)) + (w.main.length || w.regions.length ? 4 : 0),
+      prepare: () => APP?.setOption('regional-languages', 'pick', code),
+      open: (ui) => ui.card('💬', nameOf(code), L('Language', 'Idioma'), languageRows(code, w, by?.name), [{ label: 'Wikipedia', href: wikiSearch(lang() === 'en' ? `${nameOf(code)} language` : nameOf(code)) }]),
+    });
+  }
+  return out.sort((a, b) => b.score - a.score).slice(0, 6);
+};
+
 export default function register(app: App) {
+  APP = app;
   app.register([regional]);
 }

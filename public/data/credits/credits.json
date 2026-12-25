@@ -1,5 +1,8 @@
 {
-  "app": { "licence": "GPL-3.0-or-later", "url": "https://github.com/divaor/globe" },
+  "app": {
+    "licence": "GPL-3.0-or-later",
+    "url": "https://github.com/divaor/globe"
+  },
   "groups": [
     {
       "id": "maps",
@@ -39,11 +42,11 @@
           "name": "GeoNames",
           "by": "GeoNames and its contributors",
           "what": {
-            "en": "Where people live, for the population glow and the city lights, and the places and heights of many cities and towns.",
-            "es": "Dónde vive la gente, para el mapa de población y las luces de las ciudades, y la ubicación y altura de muchas ciudades y pueblos.",
-            "pt": "Onde as pessoas vivem, para o mapa de população e as luzes das cidades, e a posição e a altitude de muitas cidades.",
-            "fr": "Où vivent les gens, pour la carte de la population et les lumières des villes, et la position et l’altitude de nombreuses villes.",
-            "de": "Wo Menschen leben, für die Bevölkerungskarte und die Lichter der Städte, sowie Lage und Höhe vieler Städte und Orte."
+            "en": "Where people live, for the population glow, the city lights and the light pollution map, and the places and heights of many cities and towns.",
+            "es": "Dónde vive la gente, para los mapas de población, de las luces y de la contaminación lumínica, y la ubicación y altura de muchas ciudades y pueblos.",
+            "pt": "Onde as pessoas vivem, para o mapa de população, as luzes das cidades e o mapa de poluição luminosa, e a posição e a altitude de muitas cidades.",
+            "fr": "Où vivent les gens, pour les cartes de la population, des lumières des villes et de la pollution lumineuse, et la position et l’altitude de nombreuses villes.",
+            "de": "Wo Menschen leben, für die Bevölkerungskarte, die Lichter der Städte und die Karte der Lichtverschmutzung, sowie Lage und Höhe vieler Städte und Orte."
           },
           "licence": "CC BY 4.0",
           "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -124,13 +127,13 @@
         {
           "id": "nasa-gibs",
           "name": "NASA GIBS and Worldview",
-          "by": "NASA EOSDIS: VIIRS and MODIS pictures, MODIS greenness (NDVI) and chlorophyll, AMSR2 sea ice",
+          "by": "NASA EOSDIS: VIIRS and MODIS pictures, MODIS greenness (NDVI) and chlorophyll, AMSR2 sea ice, OMPS and OMI ozone",
           "what": {
-            "en": "Yesterday’s real satellite view, and the monthly pictures of green land, ocean plankton and sea ice.",
-            "es": "La vista satelital real de ayer y las imágenes mensuales del verdor de la tierra, el plancton del océano y el hielo marino.",
-            "pt": "A vista real de satélite de ontem e as imagens mensais do verde da terra, do plâncton do oceano e do gelo marinho.",
-            "fr": "La vraie vue satellite d’hier, et les images mensuelles de la végétation, du plancton océanique et de la banquise.",
-            "de": "Die echte Satellitenansicht von gestern und die Monatsbilder des grünen Landes, des Planktons im Meer und des Meereises."
+            "en": "Yesterday’s real satellite view, the monthly pictures of green land, ocean plankton and sea ice, and the ozone layer day by day.",
+            "es": "La vista satelital real de ayer, las imágenes mensuales del verdor de la tierra, el plancton del océano y el hielo marino, y la capa de ozono día a día.",
+            "pt": "A vista real de satélite de ontem, as imagens mensais do verde da terra, do plâncton do oceano e do gelo marinho, e a camada de ozônio dia a dia.",
+            "fr": "La vraie vue satellite d’hier, les images mensuelles de la végétation, du plancton océanique et de la banquise, et la couche d’ozone jour après jour.",
+            "de": "Die echte Satellitenansicht von gestern, die Monatsbilder des grünen Landes, des Planktons im Meer und des Meereises und die Ozonschicht Tag für Tag."
           },
           "licence": "Public domain",
           "url": "https://worldview.earthdata.nasa.gov/"
@@ -292,11 +295,11 @@
           "name": "GBIF",
           "by": "Global Biodiversity Information Facility, and the people and institutions who share their sightings (GBIF.org)",
           "what": {
-            "en": "Where each animal and plant lives, from sightings people shared, and any other species looked up live.",
-            "es": "Dónde vive cada animal y planta, según los avistamientos que compartió la gente, y cualquier otra especie consultada en vivo.",
-            "pt": "Onde vive cada animal e planta, a partir de avistamentos compartilhados, e qualquer outra espécie consultada ao vivo.",
-            "fr": "Où vit chaque animal et chaque plante, d’après les observations partagées, et toute autre espèce cherchée en direct.",
-            "de": "Wo jedes Tier und jede Pflanze lebt, nach geteilten Sichtungen, und jede andere Art, live nachgeschlagen."
+            "en": "Where animals and plants live, from shared sightings; species looked up live; and where the fossils in museums were found.",
+            "es": "Dónde viven animales y plantas, según avistamientos compartidos; especies consultadas en vivo; y dónde se hallaron los fósiles de museos.",
+            "pt": "Onde vivem animais e plantas, a partir de avistamentos compartilhados; espécies consultadas ao vivo; e onde os fósseis dos museus foram achados.",
+            "fr": "Où vivent animaux et plantes, d’après les observations partagées ; les espèces cherchées en direct ; et où ont été trouvés les fossiles des musées.",
+            "de": "Wo Tiere und Pflanzen leben, nach geteilten Sichtungen; live nachgeschlagene Arten; und wo die Fossilien der Museen gefunden wurden."
           },
           "licence": "CC0 and CC BY 4.0",
           "licenceUrl": "https://www.gbif.org/terms",
@@ -397,14 +400,43 @@
           "name": "CRUST1.0",
           "by": "Laske, Masters, Ma and Pasyanos (2013), University of California San Diego",
           "what": {
-            "en": "How thick the crust is under each place, when you dig down to the centre of the Earth.",
-            "es": "El grosor de la corteza bajo cada lugar, cuando cavas hasta el centro de la Tierra.",
-            "pt": "A espessura da crosta sob cada lugar, quando você cava até o centro da Terra.",
-            "fr": "L’épaisseur de la croûte sous chaque lieu, quand tu creuses jusqu’au centre de la Terre.",
-            "de": "Wie dick die Kruste an jedem Ort ist, wenn du bis zum Erdmittelpunkt gräbst."
+            "en": "How thick the crust and each of its layers are under each place: to peel the Earth’s skin, and when you dig down to the centre of the Earth.",
+            "es": "El grosor de la corteza y de cada una de sus capas bajo cada lugar: para pelar la piel de la Tierra, y cuando cavas hasta el centro de la Tierra.",
+            "pt": "A espessura da crosta e de cada uma de suas camadas sob cada lugar: para descascar a pele da Terra, e quando você cava até o centro da Terra.",
+            "fr": "L’épaisseur de la croûte et de chacune de ses couches sous chaque lieu : pour éplucher la peau de la Terre, et quand tu creuses jusqu’au centre de la Terre.",
+            "de": "Wie dick die Kruste und jede ihrer Schichten an jedem Ort ist: um die Haut der Erde zu schälen, und wenn du bis zum Erdmittelpunkt gräbst."
           },
           "licence": "Free to use with citation",
           "url": "https://igppweb.ucsd.edu/~gabi/crust1.html"
+        },
+        {
+          "id": "glim",
+          "name": "GLiM, the Global Lithological Map",
+          "by": "Jens Hartmann and Nils Moosdorf (2012), Universität Hamburg, through PANGAEA",
+          "what": {
+            "en": "The main kind of rock at the surface everywhere on land.",
+            "es": "El tipo principal de roca en la superficie de toda la tierra firme.",
+            "pt": "O principal tipo de rocha na superfície de toda a terra firme.",
+            "fr": "Le principal type de roche à la surface de toutes les terres.",
+            "de": "Die wichtigste Gesteinsart an der Oberfläche überall an Land."
+          },
+          "licence": "CC BY 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "url": "https://doi.org/10.1594/PANGAEA.788537"
+        },
+        {
+          "id": "usgs-major-deposits",
+          "name": "Major Mineral Deposits of the World",
+          "by": "U.S. Geological Survey (Open-File Report 2005-1294)",
+          "what": {
+            "en": "Where the world’s major deposits of metals and minerals are, what they hold and how they formed.",
+            "es": "Dónde están los grandes yacimientos de metales y minerales del mundo, qué contienen y cómo se formaron.",
+            "pt": "Onde estão as grandes jazidas de metais e minerais do mundo, o que contêm e como se formaram.",
+            "fr": "Où se trouvent les grands gisements de métaux et de minéraux du monde, ce qu’ils contiennent et comment ils se sont formés.",
+            "de": "Wo die großen Metall- und Mineralvorkommen der Welt liegen, was sie enthalten und wie sie entstanden sind."
+          },
+          "licence": "Public domain",
+          "url": "https://mrdata.usgs.gov/major-deposits/"
         },
         {
           "id": "world-magnetic-model",
@@ -551,6 +583,20 @@
           "url": "https://www.ncei.noaa.gov/products/extended-reconstructed-sst"
         },
         {
+          "id": "ncep-reanalysis",
+          "name": "NCEP/NCAR Reanalysis 1",
+          "by": "NOAA NCEP and NCAR, via NOAA PSL (Kalnay et al. 1996)",
+          "what": {
+            "en": "The air temperature month by month, averaged over 1991 to 2020, for How the seasons work.",
+            "es": "La temperatura del aire mes a mes, con el promedio de 1991 a 2020, para Cómo funcionan las estaciones.",
+            "pt": "A temperatura do ar mês a mês, com a média de 1991 a 2020, para Como funcionam as estações.",
+            "fr": "La température de l’air mois par mois, en moyenne de 1991 à 2020, pour Comment fonctionnent les saisons.",
+            "de": "Die Lufttemperatur Monat für Monat, gemittelt über 1991 bis 2020, für Wie die Jahreszeiten entstehen."
+          },
+          "licence": "Public domain",
+          "url": "https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.html"
+        },
+        {
           "id": "koppen-geiger",
           "name": "Köppen–Geiger climate map",
           "by": "Kottek et al. (2006) and Rubel et al. (2017), University of Veterinary Medicine Vienna; colours after Beck et al. (2018); through the koppen-climate-lookup package",
@@ -577,6 +623,65 @@
           },
           "licence": "Free to use with citation",
           "url": "https://doi.org/10.3354/cr021001"
+        },
+        {
+          "id": "noaa-paleoclimatology",
+          "name": "World Data Service for Paleoclimatology",
+          "by": "NOAA NCEI; ice cores (Bereiter et al. 2015, EPICA Dome C), Temp12k (Kaufman et al. 2020), Spratt and Lisiecki (2016)",
+          "what": {
+            "en": "The air’s carbon dioxide, the planet’s temperature and the sea level of the last 800,000 years, for the Time machine.",
+            "es": "El dióxido de carbono del aire, la temperatura del planeta y el nivel del mar de los últimos 800 000 años, para la Máquina del tiempo.",
+            "pt": "O dióxido de carbono do ar, a temperatura do planeta e o nível do mar dos últimos 800.000 anos, para a Máquina do tempo.",
+            "fr": "Le dioxyde de carbone de l’air, la température de la planète et le niveau de la mer des 800 000 dernières années, pour la machine à remonter le temps.",
+            "de": "Das Kohlendioxid der Luft, die Temperatur des Planeten und der Meeresspiegel der letzten 800.000 Jahre, für die Zeitmaschine."
+          },
+          "licence": "Public domain",
+          "url": "https://www.ncei.noaa.gov/products/paleoclimatology"
+        },
+        {
+          "id": "hadcrut5",
+          "name": "HadCRUT5",
+          "by": "Met Office Hadley Centre and the Climatic Research Unit, University of East Anglia",
+          "what": {
+            "en": "The world’s temperature year by year since 1850, for the Time machine.",
+            "es": "La temperatura del mundo año por año desde 1850, para la Máquina del tiempo.",
+            "pt": "A temperatura do mundo ano a ano desde 1850, para a Máquina do tempo.",
+            "fr": "La température du monde année après année depuis 1850, pour la machine à remonter le temps.",
+            "de": "Die Temperatur der Welt Jahr für Jahr seit 1850, für die Zeitmaschine."
+          },
+          "licence": "OGL v3.0",
+          "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+          "url": "https://www.metoffice.gov.uk/hadobs/hadcrut5/"
+        },
+        {
+          "id": "nrcan-deglaciation",
+          "name": "Vegetation History, Glaciated North America",
+          "by": "Natural Resources Canada, after Dyke (2004); contains information licensed under the Open Government Licence – Canada",
+          "what": {
+            "en": "How the ice sheets over North America shrank after the last Ice Age, for the Time machine.",
+            "es": "Cómo se redujeron las capas de hielo de América del Norte después de la última glaciación, para la Máquina del tiempo.",
+            "pt": "Como os mantos de gelo da América do Norte diminuíram depois da última glaciação, para a Máquina do tempo.",
+            "fr": "Comment les calottes glaciaires d’Amérique du Nord ont reculé après la dernière glaciation, pour la machine à remonter le temps.",
+            "de": "Wie die Eisschilde Nordamerikas nach der letzten Eiszeit schrumpften, für die Zeitmaschine."
+          },
+          "licence": "OGL – Canada",
+          "licenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
+          "url": "https://ftp.geogratis.gc.ca/pub/nrcan_rncan/vector/geology/veg-history/"
+        },
+        {
+          "id": "dated-1",
+          "name": "DATED-1: the last Eurasian ice sheets",
+          "by": "Hughes, Gyllencreutz, Lohne, Mangerud and Svendsen (2016), on PANGAEA",
+          "what": {
+            "en": "How the ice sheets over Britain, Ireland and Scandinavia grew and melted in the last Ice Age, for the Time machine.",
+            "es": "Cómo crecieron y se derritieron las capas de hielo de Gran Bretaña, Irlanda y Escandinavia en la última glaciación, para la Máquina del tiempo.",
+            "pt": "Como os mantos de gelo da Grã-Bretanha, da Irlanda e da Escandinávia cresceram e derreteram na última glaciação, para a Máquina do tempo.",
+            "fr": "Comment les glaces de Grande-Bretagne, d’Irlande et de Scandinavie ont grandi puis fondu à la dernière glaciation, pour la machine à remonter le temps.",
+            "de": "Wie die Eisschilde über Britannien, Irland und Skandinavien in der letzten Eiszeit wuchsen und schmolzen, für die Zeitmaschine."
+          },
+          "licence": "CC BY 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "url": "https://doi.org/10.1594/PANGAEA.848117"
         }
       ]
     },
@@ -657,13 +762,13 @@
         {
           "id": "jpl-ssd",
           "name": "JPL Solar System Dynamics",
-          "by": "NASA Jet Propulsion Laboratory: approximate planet positions (E. M. Standish) and the Small-Body Database; NASA’s planetary fact sheets",
+          "by": "NASA Jet Propulsion Laboratory: approximate planet positions (E. M. Standish), the Small-Body Database, its Close-Approach Data and Horizons; NASA’s planetary fact sheets",
           "what": {
-            "en": "Where the planets, dwarf planets and Halley’s Comet are on any date, and the worlds’ facts.",
-            "es": "Dónde están los planetas, los planetas enanos y el cometa Halley en cualquier fecha, y los datos de cada mundo.",
-            "pt": "Onde estão os planetas, os planetas anões e o cometa Halley em qualquer data, e os dados de cada mundo.",
-            "fr": "La position des planètes, des planètes naines et de la comète de Halley à toute date, et les données de chaque monde.",
-            "de": "Wo Planeten, Zwergplaneten und der Halleysche Komet an jedem Datum stehen, und die Daten jeder Welt."
+            "en": "Where the planets, dwarf planets and Halley’s Comet are on any date, the worlds’ facts, and the asteroids passing close to the Earth.",
+            "es": "Dónde están los planetas, los planetas enanos y el cometa Halley en cualquier fecha, los datos de cada mundo y los asteroides que pasan cerca de la Tierra.",
+            "pt": "Onde estão os planetas, os planetas anões e o cometa Halley em qualquer data, os dados de cada mundo e os asteroides que passam perto da Terra.",
+            "fr": "La position des planètes, des planètes naines et de la comète de Halley à toute date, les données de chaque monde et les astéroïdes qui frôlent la Terre.",
+            "de": "Wo Planeten, Zwergplaneten und der Halleysche Komet an jedem Datum stehen, die Daten jeder Welt und die Asteroiden, die nah an der Erde vorbeiziehen."
           },
           "licence": "Public domain",
           "url": "https://ssd.jpl.nasa.gov/"
@@ -673,15 +778,58 @@
           "name": "d3-celestial",
           "by": "Olaf Frohn; stars from XHIP (Anderson & Francis 2012) with names after the IAU Working Group on Star Names, Kostjuk (2002) and Smith (1996); borders from Davenhall & Leggett (1989, VizieR); Messier places from SEDS; translations from Stellarium’s sky cultures",
           "what": {
-            "en": "The 5,000 stars, the constellations’ figures, borders and names, and where the Messier objects are.",
-            "es": "Las 5000 estrellas, las figuras, los límites y los nombres de las constelaciones, y dónde están los objetos Messier.",
-            "pt": "As 5.000 estrelas, as figuras, os limites e os nomes das constelações, e onde ficam os objetos Messier.",
-            "fr": "Les 5 000 étoiles, les figures, limites et noms des constellations, et la position des objets de Messier.",
-            "de": "Die 5.000 Sterne, Figuren, Grenzen und Namen der Sternbilder und wo die Messier-Objekte stehen."
+            "en": "The 5,000 stars, the constellations’ figures, borders and names, the Messier objects’ places, and the 36,000 fainter stars of the finder charts.",
+            "es": "Las 5000 estrellas, las figuras, límites y nombres de las constelaciones, dónde están los objetos Messier y las 36 000 estrellas de las cartas de búsqueda.",
+            "pt": "As 5.000 estrelas, as figuras, limites e nomes das constelações, onde ficam os objetos Messier e as 36.000 estrelas das cartas de busca.",
+            "fr": "Les 5 000 étoiles, les figures, limites et noms des constellations, les objets de Messier et les 36 000 étoiles des cartes de repérage.",
+            "de": "Die 5.000 Sterne, Figuren, Grenzen und Namen der Sternbilder, die Orte der Messier-Objekte und die 36.000 Sterne der Aufsuchkarten."
           },
           "licence": "BSD 3-Clause",
           "licenceUrl": "https://spdx.org/licenses/BSD-3-Clause.html",
           "url": "https://github.com/ofrohn/d3-celestial"
+        },
+        {
+          "id": "openngc",
+          "name": "OpenNGC",
+          "by": "Mattia Verga",
+          "what": {
+            "en": "The 2,600 galaxies, nebulae and clusters of Tonight’s sky: every Messier and Caldwell object and the brighter NGC and IC ones.",
+            "es": "Las 2600 galaxias, nebulosas y cúmulos de El cielo de esta noche: todos los objetos Messier y Caldwell y los NGC e IC más brillantes.",
+            "pt": "As 2.600 galáxias, nebulosas e aglomerados de O céu desta noite: todos os objetos Messier e Caldwell e os NGC e IC mais brilhantes.",
+            "fr": "Les 2 600 galaxies, nébuleuses et amas du Ciel de ce soir : tous les objets de Messier et de Caldwell et les NGC et IC les plus brillants.",
+            "de": "Die 2.600 Galaxien, Nebel und Sternhaufen von „Der Himmel heute Nacht“: alle Messier- und Caldwell-Objekte und die helleren NGC- und IC-Objekte."
+          },
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "url": "https://github.com/mattiaverga/OpenNGC"
+        },
+        {
+          "id": "wds",
+          "name": "Washington Double Star Catalog",
+          "by": "US Naval Observatory",
+          "what": {
+            "en": "The latest measures of the double stars: how far apart, at what angle and how bright.",
+            "es": "Las medidas más recientes de las estrellas dobles: qué tan separadas, en qué ángulo y qué tan brillantes.",
+            "pt": "As medidas mais recentes das estrelas duplas: a separação, o ângulo e o brilho.",
+            "fr": "Les dernières mesures des étoiles doubles : leur écart, leur angle et leur éclat.",
+            "de": "Die neuesten Messungen der Doppelsterne: Abstand, Winkel und Helligkeit."
+          },
+          "licence": "Public domain",
+          "url": "https://www.astro.gsu.edu/wds/"
+        },
+        {
+          "id": "imo",
+          "name": "International Meteor Organization",
+          "by": "Meteor Shower Calendar",
+          "what": {
+            "en": "When each meteor shower peaks, where its radiant is and how many meteors to expect.",
+            "es": "Cuándo llega al máximo cada lluvia de meteoros, dónde está su radiante y cuántos meteoros esperar.",
+            "pt": "Quando cada chuva de meteoros atinge o pico, onde fica seu radiante e quantos meteoros esperar.",
+            "fr": "Quand chaque pluie d’étoiles filantes atteint son pic, où est son radiant et combien en attendre.",
+            "de": "Wann jeder Meteorstrom sein Maximum hat, wo sein Radiant liegt und wie viele Meteore zu erwarten sind."
+          },
+          "licence": "Cited as a source",
+          "url": "https://www.imo.net/"
         },
         {
           "id": "eso-milky-way",
@@ -761,6 +909,20 @@
           "url": "https://whc.unesco.org/en/list/"
         },
         {
+          "id": "kennel-clubs",
+          "name": "American Kennel Club and FCI",
+          "by": "American Kennel Club; Fédération Cynologique Internationale",
+          "what": {
+            "en": "The years dog breeds were recognised, their FCI standard numbers, and links to each breed’s page at the American Kennel Club.",
+            "es": "Los años en que se reconocieron las razas de perros, su número de estándar de la FCI y enlaces a la página de cada raza en el American Kennel Club.",
+            "pt": "Os anos em que as raças de cães foram reconhecidas, o número do padrão de cada uma na FCI e links para a página de cada raça no American Kennel Club.",
+            "fr": "Les années de reconnaissance des races de chiens, leur numéro de standard FCI et des liens vers la page de chaque race sur le site de l’American Kennel Club.",
+            "de": "Die Jahre, in denen Hunderassen anerkannt wurden, ihre FCI-Standardnummern und Links zur Seite jeder Rasse beim American Kennel Club."
+          },
+          "licence": "Cited as a source",
+          "url": "https://www.akc.org/"
+        },
+        {
           "id": "slavevoyages",
           "name": "SlaveVoyages",
           "by": "Trans-Atlantic Slave Trade Database, as Wikipedia reports it",
@@ -775,6 +937,66 @@
           "url": "https://www.slavevoyages.org/"
         },
         {
+          "id": "gapminder",
+          "name": "Gapminder",
+          "by": "Gapminder Foundation",
+          "what": {
+            "en": "Life expectancy, income and children’s deaths in every country since 1800, for Life in the past.",
+            "es": "La esperanza de vida, el ingreso y la muerte de niños en cada país desde 1800, para La vida en el pasado.",
+            "pt": "A expectativa de vida, a renda e a morte de crianças em cada país desde 1800, para A vida no passado.",
+            "fr": "L’espérance de vie, le revenu et la mort des enfants dans chaque pays depuis 1800, pour La vie d’autrefois.",
+            "de": "Lebenserwartung, Einkommen und Kindersterblichkeit jedes Landes seit 1800, für Leben in der Vergangenheit."
+          },
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "url": "https://www.gapminder.org/data/"
+        },
+        {
+          "id": "maddison-project",
+          "name": "Maddison Project Database",
+          "by": "Jutta Bolt and Jan Luiten van Zanden, Groningen Growth and Development Centre",
+          "what": {
+            "en": "Income per person in the past, for the estimates in Life in the past, and the people of China and India, for Religions through history.",
+            "es": "El ingreso por persona en el pasado, para La vida en el pasado, y la población de China y la India, para Religiones en la historia.",
+            "pt": "A renda por pessoa no passado, para A vida no passado, e a população da China e da Índia, para Religiões na história.",
+            "fr": "Le revenu par personne dans le passé, pour La vie d’autrefois, et la population de la Chine et de l’Inde, pour Les religions dans l’histoire.",
+            "de": "Das Einkommen pro Kopf früher, für Leben in der Vergangenheit, und die Menschen Chinas und Indiens, für Religionen in der Geschichte."
+          },
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "url": "https://www.rug.nl/ggdc/historicaldevelopment/maddison/"
+        },
+        {
+          "id": "pew-research-center",
+          "name": "Pew Research Center",
+          "by": "Pew Research Center, through Our World in Data",
+          "what": {
+            "en": "The religions people in each country say are theirs, in 2010 and 2020, for Religions through history.",
+            "es": "Las religiones que la gente de cada país dice tener, en 2010 y 2020, para Religiones en la historia.",
+            "pt": "As religiões que as pessoas de cada país dizem ter, em 2010 e 2020, para Religiões na história.",
+            "fr": "Les religions que les habitants de chaque pays disent avoir, en 2010 et 2020, pour Les religions dans l’histoire.",
+            "de": "Die Religionen, die die Menschen jedes Landes für 2010 und 2020 angeben, für Religionen in der Geschichte."
+          },
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "url": "https://ourworldindata.org/religion"
+        },
+        {
+          "id": "v-dem",
+          "name": "V-Dem: Regimes of the World",
+          "by": "V-Dem Institute (Lührmann, Tannenberg and Lindberg), through Our World in Data",
+          "what": {
+            "en": "How each country has been governed since 1800, for Life in the past.",
+            "es": "Cómo se ha gobernado cada país desde 1800, para La vida en el pasado.",
+            "pt": "Como cada país foi governado desde 1800, para A vida no passado.",
+            "fr": "Comment chaque pays a été gouverné depuis 1800, pour La vie d’autrefois.",
+            "de": "Wie jedes Land seit 1800 regiert wurde, für Leben in der Vergangenheit."
+          },
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "url": "https://www.v-dem.net/"
+        },
+        {
           "id": "card-sources",
           "name": "Sources on each card",
           "by": "Museums, universities, encyclopaedias, park services, tourism boards, space agencies (NASA, ESA, CNSA, ISRO, JAXA), the WHO, UNAIDS, NOAA, FAO, WHOI, MBARI, the Schmidt Ocean Institute, InterRidge, the Earth Impact Database and scientific papers",
@@ -787,6 +1009,66 @@
           },
           "licence": "Cited as a source",
           "url": "https://github.com/divaor/globe"
+        },
+        {
+          "id": "aiello-2024",
+          "name": "The coast of Pompeii in AD 79",
+          "by": "Giuseppe Aiello and others, in the journal Land (2024)",
+          "what": {
+            "en": "Where the shore, the harbour lagoon, the river and the dunes lie in Pompeii in 3D, traced from a map in their study.",
+            "es": "Dónde están la costa, la laguna del puerto, el río y las dunas en Pompeya en 3D, calcado de un mapa de su estudio.",
+            "pt": "Onde ficam a costa, a laguna do porto, o rio e as dunas em Pompeia em 3D, traçado a partir de um mapa do seu estudo.",
+            "fr": "L’emplacement du rivage, de la lagune du port, du fleuve et des dunes dans Pompéi en 3D, tracé d’après une carte de leur étude.",
+            "de": "Wo Küste, Hafenlagune, Fluss und Dünen in Pompeji in 3D liegen, nachgezeichnet nach einer Karte aus ihrer Studie."
+          },
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "url": "https://doi.org/10.3390/land13081198"
+        },
+        {
+          "id": "venner-2025",
+          "name": "The gardens and vineyards inside Pompeii",
+          "by": "Jessica Venner, in the Journal of Roman Archaeology (2025), after Wilhelmina Jashemski’s excavations",
+          "what": {
+            "en": "What grew on the farmed plots inside the walls in Pompeii in 3D, and how many vines and trees were counted there.",
+            "es": "Qué crecía en las parcelas cultivadas dentro de las murallas en Pompeya en 3D, y cuántas vides y árboles se contaron allí.",
+            "pt": "O que crescia nos terrenos cultivados dentro das muralhas em Pompeia em 3D, e quantas videiras e árvores foram contadas ali.",
+            "fr": "Ce qui poussait sur les parcelles cultivées dans les murs dans Pompéi en 3D, et combien de vignes et d’arbres y ont été comptés.",
+            "de": "Was auf den bebauten Grundstücken innerhalb der Mauern in Pompeji in 3D wuchs und wie viele Reben und Bäume dort gezählt wurden."
+          },
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "url": "https://doi.org/10.1017/S1047759425100573"
+        },
+        {
+          "id": "salomon-2016",
+          "name": "The harbours and coast of Ostia and Portus",
+          "by": "Ferréol Salomon and others, in the journal PLoS ONE (2016)",
+          "what": {
+            "en": "Where the coast, the Tiber, the harbours and the salt lagoon lie in Ostia in 3D, traced from a map in their study.",
+            "es": "Dónde están la costa, el Tíber, los puertos y la laguna de la sal en Ostia en 3D, calcado de un mapa de su estudio.",
+            "pt": "Onde ficam a costa, o Tibre, os portos e a lagoa do sal em Óstia em 3D, traçado a partir de um mapa do seu estudo.",
+            "fr": "L’emplacement de la côte, du Tibre, des ports et de la lagune du sel dans Ostie en 3D, tracé d’après une carte de leur étude.",
+            "de": "Wo Küste, Tiber, Häfen und Salzlagune in Ostia in 3D liegen, nachgezeichnet nach einer Karte aus ihrer Studie."
+          },
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "url": "https://doi.org/10.1371/journal.pone.0162587"
+        },
+        {
+          "id": "openstreetmap",
+          "name": "OpenStreetMap",
+          "by": "OpenStreetMap contributors",
+          "what": {
+            "en": "Its maps of the ruins of Pompeii and Ostia, wall by wall, from which the 3D towns are built.",
+            "es": "Sus mapas de las ruinas de Pompeya y Ostia, muro a muro, con los que se construyen las ciudades en 3D.",
+            "pt": "Seus mapas das ruínas de Pompeia e Óstia, parede por parede, com os quais as cidades em 3D são construídas.",
+            "fr": "Ses cartes des ruines de Pompéi et d’Ostie, mur par mur, d’où sont tirées les villes en 3D.",
+            "de": "Seine Karten der Ruinen von Pompeji und Ostia, Mauer für Mauer, aus denen die 3D-Städte gebaut werden."
+          },
+          "licence": "ODbL 1.0",
+          "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+          "url": "https://www.openstreetmap.org/copyright"
         }
       ]
     },
@@ -798,11 +1080,11 @@
           "name": "Wikidata",
           "by": "Wikidata’s volunteers; asked through QLever (University of Freiburg)",
           "what": {
-            "en": "Names in many languages, and facts on people, museums, buildings, parks, shipwrecks, animals and plants.",
-            "es": "Nombres en muchos idiomas y datos de personas, museos, edificios, parques, naufragios, animales y plantas.",
-            "pt": "Nomes em muitos idiomas e dados sobre pessoas, museus, edifícios, parques, naufrágios, animais e plantas.",
-            "fr": "Des noms dans de nombreuses langues, et des données sur les personnes, musées, bâtiments, parcs, épaves, animaux et plantes.",
-            "de": "Namen in vielen Sprachen und Daten zu Menschen, Museen, Gebäuden, Parks, Schiffswracks, Tieren und Pflanzen."
+            "en": "Names in many languages, and facts on people, companies, museums, buildings, parks, shipwrecks, animals and plants.",
+            "es": "Nombres en muchos idiomas y datos de personas, empresas, museos, edificios, parques, naufragios, animales y plantas.",
+            "pt": "Nomes em muitos idiomas e dados sobre pessoas, empresas, museus, edifícios, parques, naufrágios, animais e plantas.",
+            "fr": "Des noms dans de nombreuses langues, et des données sur les personnes, entreprises, musées, bâtiments, parcs, épaves, animaux et plantes.",
+            "de": "Namen in vielen Sprachen und Daten zu Menschen, Unternehmen, Museen, Gebäuden, Parks, Schiffswracks, Tieren und Pflanzen."
           },
           "licence": "CC0",
           "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -877,15 +1159,73 @@
           "name": "Wikimedia Commons",
           "by": "The photographers, artists and recordists who share their work there",
           "what": {
-            "en": "Pictures of art, buildings, people, animals and plants, and animal calls and music clips, each with its author and licence.",
-            "es": "Imágenes de arte, edificios, personas, animales y plantas, y sonidos de animales y fragmentos musicales, cada uno con su autor y licencia.",
-            "pt": "Imagens de arte, edifícios, pessoas, animais e plantas, e sons de animais e trechos de música, cada um com seu autor e licença.",
-            "fr": "Des images d’œuvres, de bâtiments, de gens, d’animaux et de plantes, des cris d’animaux et des extraits musicaux, avec auteur et licence.",
-            "de": "Bilder von Kunst, Gebäuden, Menschen, Tieren und Pflanzen sowie Tierstimmen und Musikausschnitte, jeweils mit Urheber und Lizenz."
+            "en": "Pictures of art, buildings, people, animals and plants, and animal calls, music clips and street sounds, each with its author and licence.",
+            "es": "Imágenes de arte, edificios, personas, animales y plantas, y sonidos de animales, de calles y fragmentos musicales, cada uno con su autor y licencia.",
+            "pt": "Imagens de arte, edifícios, pessoas, animais e plantas, e sons de animais, de ruas e trechos de música, cada um com seu autor e licença.",
+            "fr": "Des images d’œuvres, de bâtiments, de gens, d’animaux et de plantes, des cris d’animaux, des bruits et des extraits musicaux, avec auteur et licence.",
+            "de": "Bilder von Kunst, Gebäuden, Menschen, Tieren und Pflanzen sowie Tierstimmen, Geräusche und Musikausschnitte, jeweils mit Urheber und Lizenz."
           },
           "licence": "Each file’s own licence",
           "licenceUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
           "url": "https://commons.wikimedia.org/"
+        },
+        {
+          "id": "poly-haven",
+          "name": "Poly Haven",
+          "by": "Poly Haven’s artists, who give their scans away",
+          "what": {
+            "en": "Scans of real plaster, stone, wood, earth and cloth, which cover the walls, streets and roofs of Pompeii in 3D.",
+            "es": "Escaneos de yeso, piedra, madera, tierra y tela reales, que cubren los muros, las calles y los tejados de Pompeya en 3D.",
+            "pt": "Digitalizações de reboco, pedra, madeira, terra e tecido reais, que cobrem os muros, as ruas e os telhados de Pompeia em 3D.",
+            "fr": "Des scans d’enduits, de pierres, de bois, de terre et de tissus réels, qui couvrent les murs, les rues et les toits de Pompéi en 3D.",
+            "de": "Scans von echtem Putz, Stein, Holz, Erde und Stoff, die Mauern, Straßen und Dächer von Pompeji in 3D bedecken."
+          },
+          "licence": "CC0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "url": "https://polyhaven.com/"
+        },
+        {
+          "id": "makehuman",
+          "name": "MakeHuman",
+          "by": "The MakeHuman community",
+          "what": {
+            "en": "The bodies, faces and skins of the people in Pompeii in 3D, who are nobody real; their clothes are the app’s own.",
+            "es": "Los cuerpos, las caras y la piel de la gente de Pompeya en 3D, que no es nadie real; la ropa es de la propia app.",
+            "pt": "Os corpos, os rostos e a pele das pessoas de Pompeia em 3D, que não são ninguém real; as roupas são do próprio app.",
+            "fr": "Les corps, les visages et la peau des gens de Pompéi en 3D, qui ne sont personne de réel ; leurs habits sont faits par l’app.",
+            "de": "Körper, Gesichter und Haut der Menschen in Pompeji in 3D, die niemand Wirkliches sind; ihre Kleidung stammt von der App selbst."
+          },
+          "licence": "CC0",
+          "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "url": "https://www.makehumancommunity.org/"
+        },
+        {
+          "id": "radio-aporee",
+          "name": "radio aporee",
+          "by": "Its recordists, who share the sounds of places on the Internet Archive",
+          "what": {
+            "en": "A fountain, children playing and a night full of crickets, heard in the streets of Pompeii in 3D.",
+            "es": "Una fuente, niños que juegan y una noche llena de grillos, que se oyen en las calles de Pompeya en 3D.",
+            "pt": "Uma fonte, crianças brincando e uma noite cheia de grilos, que se ouvem nas ruas de Pompeia em 3D.",
+            "fr": "Une fontaine, des enfants qui jouent et une nuit pleine de grillons, à entendre dans les rues de Pompéi en 3D.",
+            "de": "Ein Brunnen, spielende Kinder und eine Nacht voller Grillen, zu hören in den Straßen von Pompeji in 3D."
+          },
+          "licence": "Public domain",
+          "url": "https://archive.org/details/radio-aporee-maps"
+        },
+        {
+          "id": "national-park-service",
+          "name": "National Park Service",
+          "by": "Yellowstone’s Sound Library, with the MSU Acoustic Atlas (Jennifer Jerrett)",
+          "what": {
+            "en": "A horse-drawn wagon, heard as the carts in the streets of Pompeii in 3D.",
+            "es": "Un carro tirado por caballos, que se oye como los carros en las calles de Pompeya en 3D.",
+            "pt": "Uma carroça puxada por cavalos, que se ouve como as carroças nas ruas de Pompeia em 3D.",
+            "fr": "Un chariot tiré par des chevaux, que l’on entend comme les charrettes dans les rues de Pompéi en 3D.",
+            "de": "Ein Pferdewagen, zu hören als die Karren in den Straßen von Pompeji in 3D."
+          },
+          "licence": "Public domain",
+          "url": "https://www.nps.gov/yell/learn/photosmultimedia/soundlibrary.htm"
         }
       ]
     },
@@ -907,15 +1247,29 @@
           "url": "https://earthquake.usgs.gov/earthquakes/feed/"
         },
         {
+          "id": "noaa-swpc",
+          "name": "NOAA Space Weather Prediction Center",
+          "by": "U.S. National Oceanic and Atmospheric Administration",
+          "what": {
+            "en": "Where the aurora is glowing now (the OVATION model) and how stormy the Earth’s magnetic field is (the Kp index).",
+            "es": "Dónde brilla ahora la aurora (el modelo OVATION) y cuán agitado está el campo magnético de la Tierra (el índice Kp).",
+            "pt": "Onde a aurora está brilhando agora (o modelo OVATION) e quão agitado está o campo magnético da Terra (o índice Kp).",
+            "fr": "Où brille l’aurore en ce moment (le modèle OVATION) et à quel point le champ magnétique de la Terre est agité (l’indice Kp).",
+            "de": "Wo das Polarlicht gerade leuchtet (das OVATION-Modell) und wie unruhig das Magnetfeld der Erde ist (der Kp-Index)."
+          },
+          "licence": "Public domain",
+          "url": "https://www.swpc.noaa.gov/"
+        },
+        {
           "id": "open-meteo",
           "name": "Open-Meteo",
           "by": "Open-Meteo.com",
           "what": {
-            "en": "The temperature, sky and wind right now in about 120 capitals and big cities.",
-            "es": "La temperatura, el cielo y el viento en este momento en unas 120 capitales y grandes ciudades.",
-            "pt": "A temperatura, o céu e o vento agora em cerca de 120 capitais e grandes cidades.",
-            "fr": "La température, le ciel et le vent en ce moment dans environ 120 capitales et grandes villes.",
-            "de": "Temperatur, Himmel und Wind in diesem Moment in etwa 120 Hauptstädten und Großstädten."
+            "en": "The temperature, sky and wind right now in about 120 capitals and big cities. Tonight’s clouds, if you turn them on.",
+            "es": "La temperatura, el cielo y el viento en este momento en unas 120 capitales y grandes ciudades. Las nubes de esta noche, si las activas.",
+            "pt": "A temperatura, o céu e o vento agora em cerca de 120 capitais e grandes cidades. As nuvens desta noite, se você ativar.",
+            "fr": "La température, le ciel et le vent en ce moment dans environ 120 capitales et grandes villes. Les nuages de la nuit, si tu les actives.",
+            "de": "Temperatur, Himmel und Wind in diesem Moment in etwa 120 Hauptstädten und Großstädten. Die Wolken heute Nacht, wenn du sie einschaltest."
           },
           "licence": "CC BY 4.0",
           "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -970,11 +1324,11 @@
           "name": "Macrostrat",
           "by": "Macrostrat (University of Wisconsin–Madison) and its partners",
           "what": {
-            "en": "The rocks under your feet wherever you dig down.",
-            "es": "Las rocas bajo tus pies dondequiera que caves.",
-            "pt": "As rochas sob seus pés onde quer que você cave.",
-            "fr": "Les roches sous tes pieds, là où tu creuses.",
-            "de": "Das Gestein unter deinen Füßen, wo immer du gräbst."
+            "en": "The rocks under your feet wherever you dig down or tap, and the geological map coloured by the age of the rocks.",
+            "es": "Las rocas bajo tus pies dondequiera que caves o toques, y el mapa geológico coloreado por la edad de las rocas.",
+            "pt": "As rochas sob seus pés onde quer que você cave ou toque, e o mapa geológico colorido pela idade das rochas.",
+            "fr": "Les roches sous tes pieds, là où tu creuses ou touches, et la carte géologique colorée selon l’âge des roches.",
+            "de": "Das Gestein unter deinen Füßen, wo immer du gräbst oder tippst, und die geologische Karte, nach dem Alter der Gesteine gefärbt."
           },
           "licence": "CC BY 4.0",
           "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -1106,6 +1460,21 @@
           "url": "https://github.com/GoogleChrome/workbox"
         },
         {
+          "id": "astronomy-engine",
+          "name": "Astronomy Engine",
+          "by": "Don Cross",
+          "what": {
+            "en": "Works out the coming eclipses, the Moon passing planets and stars, the meteor showers’ peaks and the Sun over Pompeii in AD 79.",
+            "es": "Calcula los próximos eclipses, la Luna junto a planetas y estrellas, los máximos de las lluvias de meteoros y el Sol sobre Pompeya en el 79 d. C.",
+            "pt": "Calcula os próximos eclipses, a Lua junto a planetas e estrelas, os picos das chuvas de meteoros e o Sol sobre Pompeia em 79 d.C.",
+            "fr": "Calcule les prochaines éclipses, la Lune près des planètes et des étoiles, les pics des étoiles filantes et le Soleil sur Pompéi en 79 apr. J.-C.",
+            "de": "Berechnet die kommenden Finsternisse, den Mond bei Planeten und Sternen, die Maxima der Meteorströme und die Sonne über Pompeji im Jahr 79 n. Chr."
+          },
+          "licence": "MIT",
+          "licenceUrl": "https://spdx.org/licenses/MIT.html",
+          "url": "https://github.com/cosinekitty/astronomy"
+        },
+        {
           "id": "noto-fonts",
           "name": "Noto fonts",
           "by": "The Noto Project Authors (Google)",
@@ -1134,6 +1503,21 @@
           "licence": "CC0",
           "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
           "url": "https://kamichikoichi.github.io/jigmo/"
+        },
+        {
+          "id": "three",
+          "name": "three.js",
+          "by": "Ricardo Cabello (mrdoob) and the three.js authors",
+          "what": {
+            "en": "Draws the cities of the past in 3D: the buildings, the Sun’s light and shadows, the people in the streets.",
+            "es": "Dibuja las ciudades del pasado en 3D: los edificios, la luz y las sombras del Sol, la gente en las calles.",
+            "pt": "Desenha as cidades do passado em 3D: os edifícios, a luz e as sombras do Sol, as pessoas nas ruas.",
+            "fr": "Dessine les villes du passé en 3D : les bâtiments, la lumière et les ombres du Soleil, les gens dans les rues.",
+            "de": "Zeichnet die Städte der Vergangenheit in 3D: die Gebäude, Licht und Schatten der Sonne, die Menschen auf den Straßen."
+          },
+          "licence": "MIT",
+          "licenceUrl": "https://spdx.org/licenses/MIT.html",
+          "url": "https://threejs.org"
         }
       ]
     }

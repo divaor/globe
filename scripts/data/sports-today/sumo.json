@@ -1,0 +1,573 @@
+{
+  "sport": "sumo",
+  "asOf": "2026-12",
+  "about": {
+    "leagueKind": "competition",
+    "text": {
+      "en": "Sumo is Japan's national sport, and professional sumo exists only there: the Japan Sumo Association (1925) holds six 15-day grand tournaments a year in Tokyo, Osaka, Nagoya and Fukuoka, and its wrestlers live in stables under centuries-old rules. Since the 1970s foreigners have risen to the top: the Hawaiians Akebono and Musashimaru and Mongolians such as Hakuhō, with a record 45 titles, became yokozuna, and Ukraine's Aonishiki became an ōzeki in 2025. Elsewhere sumo is an amateur sport with weight classes and women's events, run by the International Sumo Federation (1992), now led by Hakuhō; Japan, Russia and Ukraine have dominated its world championships.",
+      "es": "El sumo es el deporte nacional de Japón, y el sumo profesional solo existe allí: la Asociación Japonesa de Sumo (1925) organiza seis grandes torneos de 15 días al año en Tokio, Osaka, Nagoya y Fukuoka, y sus luchadores viven en establos con reglas centenarias. Desde los años 70 los extranjeros llegaron a la cima: los hawaianos Akebono y Musashimaru y mongoles como Hakuhō, con un récord de 45 títulos, fueron yokozuna, y el ucraniano Aonishiki llegó a ōzeki en 2025. En el resto del mundo el sumo es amateur, con categorías de peso y competencias femeninas, a cargo de la Federación Internacional de Sumo (1992), hoy presidida por Hakuhō; Japón, Rusia y Ucrania dominaron sus campeonatos mundiales."
+    },
+    "body": {
+      "name": {
+        "en": "International Sumo Federation (IFS)",
+        "es": "Federación Internacional de Sumo (IFS)"
+      },
+      "founded": 1992,
+      "members": 84,
+      "wiki": {
+        "en": "International Sumo Federation",
+        "es": "Federación Internacional de Sumo"
+      }
+    },
+    "olympic": {
+      "status": "no",
+      "note": {
+        "en": "Never on the Olympic programme; the IFS, recognised by the IOC, campaigns for it, and amateur sumo has been held at the World Games.",
+        "es": "Nunca estuvo en el programa olímpico; la IFS, reconocida por el COI, busca entrar, y el sumo amateur se disputó en los Juegos Mundiales."
+      }
+    },
+    "pro": {
+      "since": 1684,
+      "note": {
+        "en": "About 1684 the Edo shogunate allowed kanjin-zumo again, paid tournaments held to raise funds for shrines and temples; today's grand tournaments descend from them, six a year since 1958.",
+        "es": "Hacia 1684 el shogunado de Edo volvió a permitir el kanjin-zumo, torneos pagados para reunir fondos para santuarios y templos; los grandes torneos actuales vienen de ellos, seis al año desde 1958."
+      }
+    },
+    "competitions": [
+      {
+        "name": {
+          "en": "Grand sumo tournaments: top-division championship (makuuchi yūshō)",
+          "es": "Grandes torneos de sumo: campeonato de primera división (makuuchi yūshō)"
+        },
+        "first": 1909,
+        "every": 1,
+        "holder": {
+          "en": "Ōnosato (November 2026)",
+          "es": "Ōnosato (noviembre de 2026)"
+        },
+        "wiki": {
+          "en": "Makuuchi",
+          "es": ""
+        }
+      },
+      {
+        "name": {
+          "en": "Sumo World Championships (amateur)",
+          "es": "Campeonato Mundial de Sumo (amateur)"
+        },
+        "first": 1992,
+        "every": 1,
+        "holder": {
+          "en": "Japan, men's and women's teams (Bangkok 2025)",
+          "es": "Japón, equipos masculino y femenino (Bangkok 2025)"
+        },
+        "wiki": {
+          "en": "Sumo World Championships",
+          "es": ""
+        }
+      }
+    ]
+  },
+  "countries": {
+    "JPN": {
+      "level": 4,
+      "member": true,
+      "league": {
+        "name": "Grand sumo tournaments (honbasho)",
+        "es": "Grandes torneos de sumo (honbasho)",
+        "since": 1684,
+        "pro": "pro"
+      },
+      "best": {
+        "en": "Taihō 32 top-division titles, Futabayama 69 straight wins; Ōnosato yokozuna 2025; world team champions 2025",
+        "es": "Taihō, 32 títulos de primera división; Futabayama, 69 victorias seguidas; Ōnosato, yokozuna en 2025; campeón mundial por equipos 2025"
+      },
+      "note": {
+        "en": "The national sport, with baseball: six 15-day tournaments a year, live on NHK; amateur champions can turn professional",
+        "es": "El deporte nacional, junto al béisbol: seis torneos de 15 días al año, en vivo por la NHK; los campeones amateur pueden hacerse profesionales"
+      }
+    },
+    "MNG": {
+      "level": 3,
+      "member": true,
+      "best": {
+        "en": "Hakuhō a record 45 top-division titles; yokozuna Asashōryū, Harumafuji, Kakuryū, Terunofuji and Hōshōryū",
+        "es": "Hakuhō, récord de 45 títulos de primera división; yokozuna Asashōryū, Harumafuji, Kakuryū, Terunofuji y Hōshōryū"
+      },
+      "note": {
+        "en": "Has given the pros most of their foreign stars since the 1990s; tournaments are watched live, though bökh wrestling leads",
+        "es": "Dio al sumo profesional la mayoría de sus estrellas extranjeras desde los años 90; los torneos se ven en vivo, pero manda la lucha bökh"
+      }
+    },
+    "ARG": {
+      "level": 1,
+      "member": true
+    },
+    "AUS": {
+      "level": 1,
+      "member": true
+    },
+    "AUT": {
+      "level": 1,
+      "member": true
+    },
+    "AZE": {
+      "level": 1,
+      "member": true,
+      "note": {
+        "en": "Baku was named host of the 2026 World Championships",
+        "es": "Bakú fue designada sede del Mundial de 2026"
+      }
+    },
+    "BGR": {
+      "level": 1,
+      "member": true,
+      "note": {
+        "en": "Gave the pros Kotoōshū, ōzeki 2005–14 and in 2008 the first European to win a top-division title",
+        "es": "Dio al sumo profesional a Kotoōshū, ōzeki en 2005–14 y en 2008 el primer europeo en ganar un título de primera división"
+      }
+    },
+    "BLR": {
+      "level": 1,
+      "member": true
+    },
+    "BRA": {
+      "level": 1,
+      "member": true,
+      "note": {
+        "en": "Founded the forerunner of the IFS with Japan in 1983; gave the pros Kaisei, sekiwake in 2011",
+        "es": "Fundó con Japón en 1983 el antecesor de la IFS; dio a los profesionales a Kaisei, sekiwake en 2011"
+      }
+    },
+    "CAN": {
+      "level": 1,
+      "member": true
+    },
+    "CHE": {
+      "level": 1,
+      "member": true
+    },
+    "CHL": {
+      "level": 1,
+      "member": true
+    },
+    "CHN": {
+      "level": 1,
+      "member": true,
+      "note": {
+        "en": "Inner Mongolians such as Sōkokurai have wrestled in professional sumo's top division",
+        "es": "Luchadores de Mongolia Interior, como Sōkokurai, llegaron a la primera división del sumo profesional"
+      }
+    },
+    "CIV": {
+      "level": 1,
+      "member": true
+    },
+    "CMR": {
+      "level": 1,
+      "member": true
+    },
+    "COG": {
+      "level": 1,
+      "member": true
+    },
+    "COL": {
+      "level": 1,
+      "member": true
+    },
+    "CUB": {
+      "level": 1,
+      "member": true
+    },
+    "CZE": {
+      "level": 1,
+      "member": true,
+      "note": {
+        "en": "Gave the pros Takanoyama, the first Czech professional to reach the top division",
+        "es": "Dio al sumo profesional a Takanoyama, el primer checo en llegar a primera división"
+      }
+    },
+    "DEU": {
+      "level": 1,
+      "member": true
+    },
+    "DNK": {
+      "level": 1,
+      "member": true
+    },
+    "DOM": {
+      "level": 1,
+      "member": true
+    },
+    "DZA": {
+      "level": 1,
+      "member": true
+    },
+    "EGY": {
+      "level": 1,
+      "member": true,
+      "best": {
+        "en": "World Games lightweight gold 2022; men's world team bronze 2019",
+        "es": "Oro en peso ligero en los Juegos Mundiales 2022; bronce mundial masculino por equipos en 2019"
+      },
+      "note": {
+        "en": "Gave the pros Ōsunaarashi, the first African and Arab wrestler in the top division (2014)",
+        "es": "Dio al sumo profesional a Ōsunaarashi, el primer luchador africano y árabe en la primera división (2014)"
+      }
+    },
+    "EST": {
+      "level": 1,
+      "member": true,
+      "note": {
+        "en": "Gave the pros Baruto, ōzeki in 2010 and top-division champion in January 2012",
+        "es": "Dio al sumo profesional a Baruto, ōzeki en 2010 y campeón de primera división en enero de 2012"
+      }
+    },
+    "FIN": {
+      "level": 1,
+      "member": true
+    },
+    "FJI": {
+      "level": 1,
+      "member": true
+    },
+    "FRA": {
+      "level": 1,
+      "member": true
+    },
+    "GBR": {
+      "level": 1,
+      "member": true
+    },
+    "GEO": {
+      "level": 1,
+      "member": true,
+      "best": {
+        "en": "Men's world team runners-up 2025",
+        "es": "Subcampeón mundial masculino por equipos en 2025"
+      },
+      "note": {
+        "en": "Gave the pros Tochinoshin, ōzeki and top-division champion in 2018, as well as Kokkai and Gagamaru",
+        "es": "Dio al sumo profesional a Tochinoshin, ōzeki y campeón de primera división en 2018, además de Kokkai y Gagamaru"
+      }
+    },
+    "HKG": {
+      "level": 1,
+      "member": true
+    },
+    "HTI": {
+      "level": 1,
+      "member": true
+    },
+    "HUN": {
+      "level": 1,
+      "member": true
+    },
+    "IDN": {
+      "level": 1,
+      "member": true
+    },
+    "IND": {
+      "level": 1,
+      "member": true
+    },
+    "IRL": {
+      "level": 1,
+      "member": true
+    },
+    "IRN": {
+      "level": 1,
+      "member": true
+    },
+    "ISR": {
+      "level": 1,
+      "member": true
+    },
+    "ITA": {
+      "level": 1,
+      "member": true
+    },
+    "JAM": {
+      "level": 1,
+      "member": true
+    },
+    "KAZ": {
+      "level": 1,
+      "member": true,
+      "note": {
+        "en": "Gave the pros Kinbōzan, who reached the top division in the 2020s",
+        "es": "Dio al sumo profesional a Kinbōzan, que llegó a primera división en los años 2020"
+      }
+    },
+    "KEN": {
+      "level": 1,
+      "member": true
+    },
+    "KGZ": {
+      "level": 1,
+      "member": true
+    },
+    "KIR": {
+      "level": 1,
+      "member": true
+    },
+    "KOR": {
+      "level": 1,
+      "member": true,
+      "note": {
+        "en": "Korean-born Kasugaō reached the pros' top division; ssireum, Korea's own wrestling, is better known",
+        "es": "Kasugaō, nacido en Corea, llegó a la primera división profesional; el ssireum, la lucha coreana, es más conocido"
+      }
+    },
+    "LKA": {
+      "level": 1,
+      "member": true
+    },
+    "LTU": {
+      "level": 1,
+      "member": true
+    },
+    "MDA": {
+      "level": 1,
+      "member": true
+    },
+    "MDG": {
+      "level": 1,
+      "member": true
+    },
+    "MEX": {
+      "level": 1,
+      "member": true
+    },
+    "MLI": {
+      "level": 1,
+      "member": true
+    },
+    "MUS": {
+      "level": 1,
+      "member": true
+    },
+    "MYS": {
+      "level": 1,
+      "member": true
+    },
+    "NGA": {
+      "level": 1,
+      "member": true
+    },
+    "NLD": {
+      "level": 1,
+      "member": true
+    },
+    "NOR": {
+      "level": 1,
+      "member": true
+    },
+    "NPL": {
+      "level": 1,
+      "member": true
+    },
+    "NZL": {
+      "level": 1,
+      "member": true
+    },
+    "PAK": {
+      "level": 1,
+      "member": true
+    },
+    "PHL": {
+      "level": 1,
+      "member": true
+    },
+    "POL": {
+      "level": 1,
+      "member": true,
+      "note": {
+        "en": "Among Europe's strongest amateur nations; hosted the 2024 World Championships in Krotoszyn",
+        "es": "Entre las naciones amateur más fuertes de Europa; fue sede del Mundial de 2024 en Krotoszyn"
+      }
+    },
+    "PRI": {
+      "level": 1,
+      "member": true
+    },
+    "PRT": {
+      "level": 1,
+      "member": true
+    },
+    "PRY": {
+      "level": 1,
+      "member": true
+    },
+    "RUS": {
+      "level": 1,
+      "member": true,
+      "best": {
+        "en": "World team champions: men 2016 and 2019, women 2016, 2018 and 2019",
+        "es": "Campeón mundial por equipos: hombres en 2016 y 2019, mujeres en 2016, 2018 y 2019"
+      },
+      "note": {
+        "en": "Gave the pros Rohō, Hakurozan and Amūru, who reached the top division",
+        "es": "Dio al sumo profesional a Rohō, Hakurozan y Amūru, que llegaron a primera división"
+      }
+    },
+    "SEN": {
+      "level": 1,
+      "member": true
+    },
+    "SVK": {
+      "level": 1,
+      "member": true
+    },
+    "SWE": {
+      "level": 1,
+      "member": true
+    },
+    "SYR": {
+      "level": 1,
+      "member": true
+    },
+    "TGO": {
+      "level": 1,
+      "member": true
+    },
+    "THA": {
+      "level": 1,
+      "member": true,
+      "note": {
+        "en": "Hosted the 2025 World Championships in Bangkok",
+        "es": "Fue sede del Mundial de 2025 en Bangkok"
+      }
+    },
+    "TJK": {
+      "level": 1,
+      "member": true
+    },
+    "TKM": {
+      "level": 1,
+      "member": true
+    },
+    "TON": {
+      "level": 1,
+      "member": true,
+      "note": {
+        "en": "Six Tongans joined professional sumo in 1974 with the king's backing, among its first foreign recruits",
+        "es": "Seis tonganos entraron al sumo profesional en 1974 con el apoyo del rey, entre sus primeros extranjeros"
+      }
+    },
+    "TWN": {
+      "level": 1,
+      "member": true,
+      "note": {
+        "en": "Hosted the 2018 World Championships in Taoyuan",
+        "es": "Fue sede del Mundial de 2018 en Taoyuan"
+      }
+    },
+    "UGA": {
+      "level": 1,
+      "member": true
+    },
+    "UKR": {
+      "level": 1,
+      "member": true,
+      "best": {
+        "en": "Women's world team champions 2015, 2023 and 2024; men's runners-up 2023 and 2024",
+        "es": "Campeonas mundiales por equipos en 2015, 2023 y 2024; subcampeón masculino en 2023 y 2024"
+      },
+      "note": {
+        "en": "Gave the pros Aonishiki: ōzeki in 2025 and top-division champion in November 2025, January and July 2026",
+        "es": "Dio al sumo profesional a Aonishiki: ōzeki en 2025 y campeón de primera división en noviembre de 2025 y en enero y julio de 2026"
+      }
+    },
+    "URY": {
+      "level": 1,
+      "member": true
+    },
+    "USA": {
+      "level": 1,
+      "member": true,
+      "best": {
+        "en": "Women's world team runners-up 2025",
+        "es": "Subcampeonas mundiales por equipos en 2025"
+      },
+      "note": {
+        "en": "Hawaii gave the pros Takamiyama, the first foreign champion (1972), Konishiki and the yokozuna Akebono and Musashimaru",
+        "es": "Hawái dio al sumo profesional a Takamiyama, primer campeón extranjero (1972), a Konishiki y a los yokozuna Akebono y Musashimaru"
+      }
+    },
+    "UZB": {
+      "level": 1,
+      "member": true
+    },
+    "VEN": {
+      "level": 1,
+      "member": true
+    },
+    "VNM": {
+      "level": 1,
+      "member": true
+    },
+    "ZAF": {
+      "level": 1,
+      "member": true
+    },
+    "ZWE": {
+      "level": 1,
+      "member": true
+    }
+  },
+  "sources": [
+    {
+      "title": "International Sumo Federation: members by continent",
+      "url": "https://www.ifs-sumo.org/19-members.html"
+    },
+    {
+      "title": "International Sumo Federation: organization and history",
+      "url": "https://www.ifs-sumo.org/19-organization.html"
+    },
+    {
+      "title": "International Sumo Federation: president's greeting (Hakuhō)",
+      "url": "https://www.ifs-sumo.org/19-greeting.html"
+    },
+    {
+      "title": "IFS: World Championships, men's team results",
+      "url": "https://www.ifs-sumo.org/19-result-men-t3.html"
+    },
+    {
+      "title": "IFS: World Championships, women's team results",
+      "url": "https://www.ifs-sumo.org/19-result-women-t2.html"
+    },
+    {
+      "title": "IFS: World Championships, men's individual results",
+      "url": "https://www.ifs-sumo.org/19-result-men-i3.html"
+    },
+    {
+      "title": "IFS: World Games results",
+      "url": "https://www.ifs-sumo.org/19-result-twg-men-i1.html"
+    },
+    {
+      "title": "IFS: calendar (2026 World Championships, Baku)",
+      "url": "https://www.ifs-sumo.org/19-calendar.html"
+    },
+    {
+      "title": "Japan Sumo Association (English site): promotions and news",
+      "url": "https://www.sumo.or.jp/En/"
+    },
+    {
+      "title": "Japan Sumo Association: November 2026 tournament champions",
+      "url": "https://www.sumo.or.jp/EnHonbashoMain/champions/"
+    },
+    {
+      "title": "Combat Press: Aonishiki wins second title (January 2026)",
+      "url": "https://combatpress.com/2026/01/grand-sumo-final-results-aonishiki-runs-it-back-for-second-title/"
+    },
+    {
+      "title": "Asia News Network: Aonishiki wins the Nagoya tournament (July 2026)",
+      "url": "https://asianews.network/?p=290203"
+    },
+    {
+      "title": "Olympedia: International Sumo Federation",
+      "url": "https://www.olympedia.org/organizations/99"
+    }
+  ]
+}

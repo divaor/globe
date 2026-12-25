@@ -8,6 +8,7 @@ import type { Shell } from '../ui/shell';
 import type { RenderCtx } from '../layers/types';
 import { resultCard } from '../ui/result';
 import { h, icon, clear } from '../ui/dom';
+import { suggest } from '../ui/suggest';
 import { fmtNumber, dataLang, tx } from '../app/i18n';
 import { loadJSON } from '../data/store';
 import { Borders, seeded, type BorderData } from './route';
@@ -215,14 +216,14 @@ export class Outline implements HostGame {
       return;
     }
     if (s.miss) this.card.append(h('div', { class: 'quiz-fb bad' }, `${s.miss} ${L('Try {0} of 5.', 'Intento {0} de 5.', s.tries + 1)}`));
-    const list = h('datalist', { id: 'outline-names' }, ...Object.keys(this.app.data.meta).map((k) => h('option', { value: this.name(k) })));
-    const input = h('input', { type: 'text', class: 'names-input', list: 'outline-names', autocomplete: 'off', 'aria-label': L('Country name', 'Nombre del país'), placeholder: L('Type the country…', 'Escribe el país…') }) as HTMLInputElement;
+    const input = h('input', { type: 'text', class: 'names-input', autocomplete: 'off', autocorrect: 'off', autocapitalize: 'words', spellcheck: 'false', 'aria-label': L('Country name', 'Nombre del país'), placeholder: L('Type the country…', 'Escribe el país…') }) as HTMLInputElement;
     const go = h('button', { type: 'button', class: 'pill sm primary', 'data-game': 'guess' }, icon(Send, 15), L('Guess', 'Adivinar'));
     go.addEventListener('click', () => this.guess(input.value));
     input.addEventListener('keydown', (e) => { if (e.key === 'Enter') this.guess(input.value); });
     const skip = h('button', { type: 'button', class: 'pill sm', 'data-game': 'skip' }, icon(SkipForward, 15), L('Show the answer', 'Ver la respuesta'));
     skip.addEventListener('click', () => this.solve('skip'));
-    this.card.append(list, input, h('div', { class: 'hop-actions' }, go, skip));
+    // The names that match what is typed, to tap (v0.72.2).
+    this.card.append(input, suggest(input, Object.keys(this.app.data.meta).map((k) => this.name(k)), (n) => this.guess(n)), h('div', { class: 'hop-actions' }, go, skip));
     setTimeout(() => input.focus(), 50);
   }
 

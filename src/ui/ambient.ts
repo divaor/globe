@@ -38,7 +38,9 @@ export class Ambient {
   private keepNames = () => this.app.renderer.boxesOf([this.captionEl, this.clockEl]);
   private names: { labels: RenderSettings['labels']; scale: number; layer: boolean; regions: boolean } | null = null;
   /** What was on the map before: filters with their options, projection and place, put back on exit. */
-  private saved: { stack: { id: string; options: Record<string, string | boolean> }[]; projection: ProjectionId; camera: { lon: number; lat: number; zoom: number } } | null = null;
+  private saved: { stack: { id: string; options: Record<string, string | boolean> }[]; projection: ProjectionId; camera: { lon: number; lat: number; zoom: number }; when: number | null } | null = null;
+  /** The view on screen is at a date of its own (the Through time playlist, v0.67.0): the Time machine draws it. */
+  dated = false;
   /** The playlist playing, and where in it. */
   private list: Playlist | null = null;
   private idx = 0;
@@ -140,7 +142,7 @@ export class Ambient {
       this.saved = null;
       if (view.current.kind !== 'globe') app.setProjection('globe');
     } else if (this.list) {
-      this.saved = { stack: app.layers.filter((l) => !l.def.hidden).map((l) => ({ id: l.def.id, options: { ...l.options } })), projection: app.projection, camera: view.camera() };
+      this.saved = { stack: app.layers.filter((l) => !l.def.hidden).map((l) => ({ id: l.def.id, options: { ...l.options } })), projection: app.projection, camera: view.camera(), when: app.when };
     } else {
       this.saved = null;
       if (view.current.kind !== 'globe') app.setProjection('globe');
@@ -218,6 +220,9 @@ export class Ambient {
     if (me !== this.run || !app.ambient.on) return;
     // Each view's filters with its own options (and nothing left from the view before).
     for (const lid of it.stack) app.setOptions(lid, it.options?.[lid] ?? {});
+    // Its date (v0.67.0: Through time), else today's map.
+    this.dated = it.when != null;
+    app.setWhen(it.when ?? null);
     // The Earth cut open (Inside the Earth), or not.
     if (it.cut) this.cut?.showCut({ ...it.cut, lon: it.fly?.[0] ?? view.lon });
     else this.cut?.hideCut();
@@ -273,8 +278,10 @@ export class Ambient {
     // A playlist changed the map: what was on it before comes back, and is saved again once it is back.
     const release = () => { if (!app.ambient.on) { app.held = null; app.save(); } };
     const changed = !!this.saved;
+    this.dated = false;
     if (this.saved) {
       const s = this.saved;
+      if (app.when !== s.when) app.setWhen(s.when);
       if (app.projection !== s.projection) app.setProjection(s.projection);
       void app.setStack(s.stack.map((x) => x.id)).then(() => {
         for (const x of s.stack) app.setOptions(x.id, x.options);

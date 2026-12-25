@@ -1,0 +1,85 @@
+// "How well do you know Pompeii?" (Phase 5, step 2, docs/pompeii-3d-plan.md): questions about the town for the app's quizzes
+// (learn/learn.ts). Each answer is told in the 3D town too, by a tour, a card or somebody's day, whose sources serve here; and
+// each has a place there to go and see. What is still debated is asked about as such (the harbour, the month of the eruption).
+import { L } from '../app/i18n';
+
+export interface PompeiiQuestion {
+  id: string; icon: string;
+  q: string; right: string; wrong: [string, string, string];
+  /** Why, in a sentence or two, once answered. */
+  note: string;
+  /** Where to see it: a stop of a tour ("town/forum", tour-stops.ts), or a place in the Go to list by its id. */
+  see: string;
+}
+
+export const pompeiiQuestions = (): PompeiiQuestion[] => [
+  { id: 'stones', icon: '🦶', see: 'town/street', q: L('What were the big stones across Pompeii’s streets for?', '¿Para qué servían las piedras grandes que cruzan las calles de Pompeya?'),
+    right: L('To cross with dry feet', 'Para cruzar sin mojarse los pies'), wrong: [L('To slow the carts down', 'Para frenar los carros'), L('To tie up animals', 'Para atar a los animales'), L('To mark the shops', 'Para señalar las tiendas')],
+    note: L('Rain and water from the fountains ran off down the streets. The gaps let the wheels of the carts through.', 'La lluvia y el agua de las fuentes corrían por las calles. Los huecos dejaban pasar las ruedas de los carros.') },
+  { id: 'candidate', icon: '🗳️', see: 'notice', q: L('Where does the word “candidate” come from?', '¿De dónde viene la palabra «candidato»?'),
+    right: L('From a white toga', 'De una toga blanca'), wrong: [L('From a lit candle', 'De una vela encendida'), L('From a gift of sweets', 'De un regalo de dulces'), L('From a rich family’s name', 'Del nombre de una familia rica')],
+    note: L('Whoever ran for office had his toga whitened with chalk. Candidatus means “one in white”.', 'Quien se presentaba a un cargo hacía blanquear su toga con tiza. Candidatus significa «vestido de blanco».') },
+  { id: 'loaves', icon: '🍞', see: 'table/mill', q: L('What was still in the oven of one bakery?', '¿Qué había todavía en el horno de una panadería?'),
+    right: L('81 loaves', '81 panes'), wrong: [L('A sleeping dog', 'Un perro dormido'), L('A purse of gold', 'Una bolsa de oro'), L('A pot of soup', 'Una olla de sopa')],
+    note: L('The oven was still closed when it was dug out. The round loaves had turned to charcoal.', 'El horno seguía cerrado cuando lo excavaron. Los panes redondos se habían vuelto carbón.') },
+  { id: 'fish', icon: '🐟', see: 'table/market', q: L('What was found under the round roof in the middle of the market?', '¿Qué se encontró bajo el techo redondo en medio del mercado?'),
+    right: L('Many fish scales', 'Muchas escamas de pescado'), wrong: [L('Heaps of wool', 'Montones de lana'), L('A hoard of silver', 'Un tesoro de plata'), L('The bones of a lion', 'Los huesos de un león')],
+    note: L('Fish was probably cleaned there, over a basin.', 'Probablemente allí se limpiaba el pescado, sobre una pila.') },
+  { id: 'harbour', icon: '⛵', see: 'table/port', q: L('Where was Pompeii’s harbour?', '¿Dónde estaba el puerto de Pompeya?'),
+    right: L('Nobody has found it yet', 'Nadie lo ha encontrado todavía'), wrong: [L('Behind the amphitheatre', 'Detrás del anfiteatro'), L('At the foot of Vesuvius', 'Al pie del Vesubio'), L('Beside the forum', 'Junto al foro')],
+    note: L('In 2024 a team of researchers proposed a lagoon just below the walls. The harbour in our town is imagined.', 'En 2024 un equipo de investigadores propuso una laguna justo bajo las murallas. El puerto de nuestra ciudad es imaginado.') },
+  { id: 'tyche', icon: '⚱️', see: 'road/naevoleia', q: L('Who had the fine tomb of Naevoleia Tyche built?', '¿Quién mandó construir la hermosa tumba de Nevoleya Tyche?'),
+    right: L('She did, in her lifetime', 'Ella misma, en vida'), wrong: [L('The emperor', 'El emperador'), L('Her father, a senator', 'Su padre, un senador'), L('The town, by a vote', 'La ciudad, por votación')],
+    note: L('She had been enslaved, was freed, and grew rich.', 'Había sido esclava, fue liberada y se hizo rica.') },
+  { id: 'tombs', icon: '🪦', see: 'road/tombs', q: L('Why do the tombs stand along the roads outside the gates?', '¿Por qué las tumbas están junto a los caminos, fuera de las puertas?'),
+    right: L('Burials were banned inside a town', 'Estaba prohibido enterrar dentro de una ciudad'), wrong: [L('The ground was softer there', 'Allí la tierra era más blanda'), L('To frighten off enemies', 'Para asustar a los enemigos'), L('The land belonged to the temples', 'La tierra era de los templos')],
+    note: L('And there everyone who came by would read the family’s name.', 'Y allí todo el que pasaba leía el nombre de la familia.') },
+  { id: 'brawl', icon: '🏟️', see: 'town/arena', q: L('What did Rome do after the deadly fight at the amphitheatre in AD 59?', '¿Qué hizo Roma tras la pelea mortal en el anfiteatro en el año 59?'),
+    right: L('It banned such shows there for ten years', 'Prohibió allí esos espectáculos diez años'), wrong: [L('It pulled the building down', 'Mandó derribar el edificio'), L('It gave the winners land', 'Dio tierras a los ganadores'), L('It sent gladiators as guards', 'Envió gladiadores como guardias')],
+    note: L('Pompeians and visitors from Nuceria had begun with insults, gone on to stones, and then drawn swords.', 'Pompeyanos y visitantes de Nuceria empezaron con insultos, siguieron con piedras y acabaron sacando las espadas.') },
+  { id: 'notices', icon: '🖌️', see: 'notice', q: L('What are most of the big red words painted on the house fronts?', '¿Qué son casi todas las grandes palabras rojas pintadas en las fachadas?'),
+    right: L('Election notices', 'Anuncios electorales'), wrong: [L('Street names', 'Nombres de calles'), L('Prayers', 'Oraciones'), L('The prices of wine', 'Precios del vino')],
+    note: L('Some 2,500 have been found. One of their painters notes that he worked alone, by moonlight.', 'Se han encontrado unos 2500. Uno de sus pintores anota que trabajó solo, a la luz de la luna.') },
+  { id: 'water', icon: '⛲', see: 'table/fountain', q: L('Where did most people in Pompeii get their water?', '¿De dónde sacaba el agua la mayoría de la gente en Pompeya?'),
+    right: L('From a fountain in the street', 'De una fuente en la calle'), wrong: [L('From a tap in the kitchen', 'De un grifo en la cocina'), L('From the river Sarno', 'Del río Sarno'), L('From sellers with donkeys', 'De vendedores con burros')],
+    note: L('There were about forty, and most homes lay less than 80 metres from one.', 'Había unas cuarenta, y casi todas las casas quedaban a menos de 80 metros de una.') },
+  { id: 'mill', icon: '🫏', see: 'table/mill', q: L('Who turned the millstones in the bakeries?', '¿Quién hacía girar las piedras de moler en las panaderías?'),
+    right: L('Donkeys and enslaved people', 'Burros y personas esclavizadas'), wrong: [L('The wind', 'El viento'), L('Water from the aqueduct', 'El agua del acueducto'), L('The customers', 'Los clientes')],
+    note: L('For hours, from the middle of the night. In a bakery dug up in 2023 the windows by the mills were barred.', 'Durante horas, desde la medianoche. En una panadería excavada en 2023 las ventanas junto a los molinos tenían rejas.') },
+  { id: 'dog', icon: '🐕', see: 'or4192268', q: L('What does the mosaic with CAVE CANEM at a house’s door say?', '¿Qué dice el mosaico con CAVE CANEM en la puerta de una casa?'),
+    right: L('Beware of the dog', 'Cuidado con el perro'), wrong: [L('Good day to you', 'Buenos días'), L('Wipe your feet', 'Límpiate los pies'), L('Closed today', 'Hoy cerrado')],
+    note: L('It lies in the entrance of the House of the Tragic Poet, with a picture of a dog on its chain.', 'Está en la entrada de la Casa del Poeta Trágico, con la imagen de un perro encadenado.') },
+  { id: 'vines', icon: '🍇', see: 'table/vines', q: L('How do we know where each vine stood in a vineyard inside the town?', '¿Cómo sabemos dónde estaba cada vid en un viñedo dentro de la ciudad?'),
+    right: L('From the hollows of their roots', 'Por los huecos de sus raíces'), wrong: [L('From a painted plan', 'Por un plano pintado'), L('From dried grapes', 'Por uvas secas'), L('From a list on a wall', 'Por una lista en un muro')],
+    note: L('The archaeologist Wilhelmina Jashemski counted 2,014 vines by the amphitheatre that way.', 'Así contó la arqueóloga Wilhelmina Jashemski 2014 vides junto al anfiteatro.') },
+  { id: 'wine', icon: '🍷', see: 'table/cellar', q: L('What did Pliny the Elder write about Pompeii’s wine?', '¿Qué escribió Plinio el Viejo sobre el vino de Pompeya?'),
+    right: L('It gave a headache until noon', 'Que daba dolor de cabeza hasta el mediodía'), wrong: [L('Only the gods should drink it', 'Que solo debían beberlo los dioses'), L('It tasted of the sea', 'Que sabía a mar'), L('It cured the fever', 'Que curaba la fiebre')],
+    note: L('Until noon of the next day, that is; and he found it at its best after ten years.', 'Hasta el mediodía siguiente, claro; y decía que estaba en su mejor punto a los diez años.') },
+  { id: 'buried', icon: '⛏️', see: 'town/air', q: L('How much of Pompeii is still under the ground?', '¿Cuánto de Pompeya sigue bajo tierra?'),
+    right: L('Almost a third', 'Casi un tercio'), wrong: [L('Nothing any more', 'Ya nada'), L('About two thirds', 'Unos dos tercios'), L('Nine tenths', 'Nueve décimas partes')],
+    note: L('Digging began in 1748. In our town the houses in those parts are imagined.', 'Se empezó a excavar en 1748. En nuestra ciudad, las casas de esas partes son imaginadas.') },
+  { id: 'isis', icon: '🏛️', see: 'ow1101753181', q: L('Who paid for the new Temple of Isis, as its inscription says?', '¿Quién pagó el nuevo templo de Isis, según su inscripción?'),
+    right: L('A boy of six', 'Un niño de seis años'), wrong: [L('The queen of Egypt', 'La reina de Egipto'), L('The town’s bakers', 'Los panaderos de la ciudad'), L('A sea captain', 'Un capitán de barco')],
+    note: L('Numerius Popidius Celsinus. His father had been enslaved and could hold no office; the son was let into the town council.', 'Numerio Popidio Celsino. Su padre había sido esclavo y no podía tener cargos; al hijo lo admitieron en el consejo de la ciudad.') },
+  { id: 'names', icon: '🤫', see: 'town/forum', q: L('What was a nomenclator’s work?', '¿En qué trabajaba un nomenclator?'),
+    right: L('Whispering people’s names to his master', 'Susurrarle a su amo los nombres de la gente'), wrong: [L('Counting the votes', 'Contar los votos'), L('Painting street signs', 'Pintar letreros en las calles'), L('Teaching children to write', 'Enseñar a escribir a los niños')],
+    note: L('So a candidate could greet strangers as friends. The man who whispered was often enslaved.', 'Así un candidato saludaba a desconocidos como a amigos. Quien susurraba era a menudo un esclavo.') },
+  { id: 'toga', icon: '🧣', see: 'town/basilica', q: L('Who was allowed to wear the toga?', '¿Quién podía llevar la toga?'),
+    right: L('Only citizens', 'Solo los ciudadanos'), wrong: [L('Whoever could pay for it', 'Quien pudiera pagarla'), L('Only priests', 'Solo los sacerdotes'), L('Only soldiers', 'Solo los soldados')],
+    note: L('It was some five metres of wool, heavy and hot, and kept for occasions.', 'Eran unos cinco metros de lana, pesados y calurosos, y se guardaba para las ocasiones.') },
+  { id: 'sea', icon: '🌊', see: 'road/shore', q: L('How far was the beach from the town in AD 79?', '¿A qué distancia de la ciudad estaba la playa en el año 79?'),
+    right: L('Some 600 metres', 'A unos 600 metros'), wrong: [L('Some two kilometres', 'A unos dos kilómetros'), L('Some ten kilometres', 'A unos diez kilómetros'), L('It came up to the walls', 'Llegaba a las murallas')],
+    note: L('Ash from the eruption, and mud from the rivers after it, pushed the sea almost two kilometres further west.', 'La ceniza de la erupción, y después el barro de los ríos, empujaron el mar casi dos kilómetros más al oeste.') },
+  { id: 'baths', icon: '♨️', see: 'town/baths', q: L('How were the hot rooms of the baths heated?', '¿Cómo se calentaban las salas calientes de las termas?'),
+    right: L('With hot air under the floor', 'Con aire caliente bajo el suelo'), wrong: [L('With hot springs', 'Con aguas termales'), L('With red-hot stones', 'Con piedras al rojo vivo'), L('With the heat of Vesuvius', 'Con el calor del Vesubio')],
+    note: L('It ran up inside the walls as well. The Stabian Baths are among the oldest public baths known.', 'También subía por dentro de los muros. Las termas Estabianas están entre los baños públicos más antiguos que se conocen.') },
+  { id: 'bars', icon: '🍲', see: 'table/bar', q: L('Why did Pompeii have so many bars with hot food?', '¿Por qué había en Pompeya tantas tabernas con comida caliente?'),
+    right: L('Many homes had no kitchen', 'Muchas casas no tenían cocina'), wrong: [L('Cooking at home was banned', 'Estaba prohibido cocinar en casa'), L('They were free for citizens', 'Eran gratis para los ciudadanos'), L('Soldiers were stationed there', 'Había soldados destinados allí')],
+    note: L('The counts go from 80 to 150. In one, dug out in 2020, there were traces of duck, pig, goat, fish and snails.', 'Los recuentos van de 80 a 150. En una, excavada en 2020, había restos de pato, cerdo, cabra, pescado y caracoles.') },
+  { id: 'strabo', icon: '🌋', see: 'road/mountain', q: L('What did the geographer Strabo guess about Vesuvius?', '¿Qué supuso el geógrafo Estrabón sobre el Vesubio?'),
+    right: L('That it had once had fire in it', 'Que alguna vez había tenido fuego dentro'), wrong: [L('That it was full of water', 'Que estaba lleno de agua'), L('That giants had piled it up', 'Que lo habían amontonado unos gigantes'), L('That it was made of salt', 'Que estaba hecho de sal')],
+    note: L('He saw burnt rocks at the top, and thought the fire had gone out. Nobody in AD 79 could remember an eruption.', 'Vio rocas quemadas en la cima y pensó que el fuego se había apagado. En el año 79 nadie recordaba una erupción.') },
+  { id: 'month', icon: '📅', see: 'town/end', q: L('What do historians still debate about the eruption of AD 79?', '¿Qué debaten todavía los historiadores sobre la erupción del año 79?'),
+    right: L('The month', 'El mes'), wrong: [L('The century', 'El siglo'), L('Which volcano it was', 'Qué volcán fue'), L('Whether it reached Pompeii', 'Si llegó a Pompeya')],
+    note: L('The copies of Pliny’s letter say August; other finds point to October.', 'Las copias de la carta de Plinio dicen agosto; otros hallazgos apuntan a octubre.') },
+];

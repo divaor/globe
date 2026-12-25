@@ -73,6 +73,7 @@ export function settingsPanel(app: App, reopen: () => void, toast: (m: string) =
       toggle(s.labels.capitals, (v) => { s.labels.capitals = v; save(); }, t('labelCapitals')),
       toggle(s.labels.cities, (v) => { s.labels.cities = v; save(); }, t('labelCities')),
       toggle(s.labels.seas, (v) => { s.labels.seas = v; save(); }, t('labelSeas')),
+      toggle(s.labels.islands !== false, (v) => { s.labels.islands = v; save(); }, t('labelIslands')),
       toggle(s.labels.values, (v) => { s.labels.values = v; save(); }, t('labelValues'))),
     field(t('labelSize'), slider(s.labelScale, 0.8, 1.5, 0.05, (v) => { s.labelScale = v; save(); })),
     h('h3', { class: 'sec-title' }, t('settings')),

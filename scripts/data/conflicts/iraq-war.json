@@ -1,0 +1,872 @@
+{
+  "id": "iraq-war",
+  "name": { "en": "Iraq War", "es": "Guerra de Irak" },
+  "icon": "🏜️",
+  "era": "contemporary",
+  "region": { "en": "Iraq", "es": "Irak" },
+  "start": "2003-03-20",
+  "end": "2011-12-18",
+  "summary": {
+    "en": "A US-led coalition invaded Iraq in 2003 to destroy weapons of mass destruction that were never found, and overthrew Saddam Hussein. Years of occupation, revolt and sectarian killing followed, and later the rise of Islamic State.",
+    "es": "Una coalición encabezada por Estados Unidos invadió Irak en 2003 para destruir armas de destrucción masiva que nunca se hallaron, y derrocó a Sadam Husein. Siguieron años de ocupación, revuelta y matanzas sectarias, y después el auge del Estado Islámico."
+  },
+  "camera": { "lon": 43.7, "lat": 33.2, "zoom": 7.0 },
+  "sides": [
+    {
+      "id": "iraq",
+      "name": { "en": "Saddam Hussein's Iraq", "es": "Irak de Sadam Husein" },
+      "color": "#c0392b",
+      "members": {
+        "en": "The Ba'athist government that ruled until April 2003, its army, the Republican Guard and the Fedayeen militia.",
+        "es": "El Gobierno baazista que mandó hasta abril de 2003, su ejército, la Guardia Republicana y la milicia de los Fedayines."
+      }
+    },
+    {
+      "id": "coalition",
+      "name": { "en": "Coalition and new Iraqi government", "es": "Coalición y nuevo Gobierno iraquí" },
+      "color": "#2e6f9e",
+      "members": {
+        "en": "The United States, the United Kingdom, Australia, Poland and some 35 other countries that sent troops; the Iraqi governments formed from 2004 on and their forces. After 2011, the Iraqi government.",
+        "es": "Estados Unidos, el Reino Unido, Australia, Polonia y otros 35 países, más o menos, que enviaron tropas; los Gobiernos iraquíes formados desde 2004 y sus fuerzas. Después de 2011, el Gobierno iraquí."
+      }
+    },
+    {
+      "id": "kurds",
+      "name": { "en": "Kurdistan Region", "es": "Región del Kurdistán" },
+      "color": "#d4a017",
+      "members": {
+        "en": "The self-governing Kurdish north of Iraq and its peshmerga fighters, allied with the coalition.",
+        "es": "El norte kurdo y autónomo de Irak y sus combatientes, los peshmergas, aliados de la coalición."
+      }
+    },
+    {
+      "id": "insurgents",
+      "name": { "en": "Sunni insurgents", "es": "Insurgentes suníes" },
+      "color": "#e67e22",
+      "members": {
+        "en": "Many separate groups: former soldiers and Ba'athists, nationalists and Islamists, and al-Qaeda in Iraq. The areas shown are those where the government had little or no control.",
+        "es": "Muchos grupos distintos: antiguos soldados y baazistas, nacionalistas e islamistas, y Al Qaeda en Irak. Se muestran las zonas donde el Gobierno tenía poco o ningún control."
+      }
+    },
+    {
+      "id": "mahdi",
+      "name": { "en": "Mahdi Army", "es": "Ejército del Mahdi" },
+      "color": "#7d3c98",
+      "members": { "en": "The Shiite militia of the cleric Muqtada al-Sadr.", "es": "La milicia chií del clérigo Muqtada al-Sadr." }
+    },
+    {
+      "id": "is",
+      "name": { "en": "Islamic State", "es": "Estado Islámico" },
+      "color": "#3b3b3b",
+      "members": {
+        "en": "The armed group that grew out of al-Qaeda in Iraq and held parts of Iraq and Syria from 2014 to 2017.",
+        "es": "El grupo armado que surgió de Al Qaeda en Irak y dominó partes de Irak y Siria entre 2014 y 2017."
+      }
+    }
+  ],
+  "casualties": {
+    "total": [162000, 461000],
+    "note": {
+      "en": "Deaths from 2003 to 2011. Low: violent deaths documented by Iraq Body Count, civilians and combatants of all sides. High: a 2013 survey's estimate of all extra deaths, including those from disease and the collapse of services; its margin of error is very wide. The dead include nearly 4,500 American and 179 British service members.",
+      "es": "Muertes de 2003 a 2011. Baja: muertes violentas documentadas por Iraq Body Count, de civiles y combatientes de todos los bandos. Alta: estimación de una encuesta de 2013 sobre todas las muertes adicionales, incluidas las causadas por enfermedades y por el colapso de los servicios; su margen de error es muy amplio. Entre los muertos hay casi 4500 militares estadounidenses y 179 británicos."
+    }
+  },
+  "casualtiesNote": {
+    "en": "Most of the dead were Iraqi civilians. They were killed by coalition fire and air strikes, by insurgents' bombs, by militias and death squads, and by criminals. Iraq Body Count documented 120,108 civilian deaths by violence from 2003 to 2011 and about 70,000 more in 2014-2017, and says that it misses many. Millions fled their homes.",
+    "es": "La mayoría de los muertos fueron civiles iraquíes. Murieron por disparos y bombardeos de la coalición, por bombas de los insurgentes, a manos de milicias y escuadrones de la muerte, y de delincuentes. Iraq Body Count documentó 120 108 muertes violentas de civiles de 2003 a 2011 y unas 70 000 más en 2014-2017, y advierte que se le escapan muchas. Millones de personas huyeron de sus casas."
+  },
+  "defs": {
+    "krg": { "a1": "IRQ", "names": ["Duhok", "Erbil", "Sulaymaniyah", "Halabja"] },
+    "arab": { "a1": "IRQ", "except": ["Duhok", "Erbil", "Sulaymaniyah", "Halabja"] },
+    "south03": {
+      "and": [
+        { "ref": "arab" },
+        {
+          "poly": [[49.0, 29.0], [49.0, 30.6], [47.9, 30.75], [47.3, 31.0], [46.5, 31.4], [46.2, 32.3], [45.7, 32.65], [45.0, 33.05], [44.55, 33.2], [44.35, 33.12], [44.2, 33.35], [43.95, 33.25], [43.6, 32.85], [43.0, 32.7], [42.4, 33.2], [41.6, 33.9], [40.6, 34.05], [38.0, 33.8], [38.0, 28.5]]
+        }
+      ]
+    },
+    "ins04": {
+      "and": [
+        { "ref": "arab" },
+        { "union": [{ "circle": [43.78, 33.35], "km": 18 }, { "circle": [43.87, 34.2], "km": 14 }, { "circle": [41.15, 34.38], "km": 16 }] }
+      ]
+    },
+    "mahdi04": { "and": [{ "ref": "arab" }, { "union": [{ "circle": [44.36, 32.03], "km": 20 }, { "circle": [44.47, 33.4], "km": 8 }] }] },
+    "ins06": {
+      "and": [
+        { "ref": "arab" },
+        {
+          "poly": [[40.9, 34.6], [41.6, 34.65], [42.4, 34.35], [42.9, 33.85], [43.4, 33.65], [43.95, 33.6], [44.25, 34.0], [43.75, 34.35], [43.7, 34.8], [43.95, 34.85], [44.3, 34.3], [44.75, 34.25], [45.2, 34.0], [45.0, 33.55], [44.6, 33.52], [44.3, 33.6], [44.05, 33.45], [44.15, 33.2], [44.5, 33.12], [44.55, 32.95], [44.1, 32.95], [43.85, 33.15], [43.3, 33.2], [42.6, 33.5], [42.1, 33.95], [41.4, 34.1], [40.9, 34.2]]
+        }
+      ]
+    },
+    "mahdi06": { "and": [{ "ref": "arab" }, { "circle": [44.47, 33.4], "km": 9 }] },
+    "is14": {
+      "and": [
+        { "ref": "arab" },
+        {
+          "poly": [[41.0, 37.3], [42.4, 37.3], [42.45, 36.8], [42.7, 36.6], [43.2, 36.6], [43.5, 36.4], [43.55, 35.95], [43.75, 35.55], [44.1, 35.3], [44.15, 35.05], [44.4, 34.75], [44.75, 34.4], [44.95, 34.25], [44.75, 34.1], [44.2, 34.45], [43.95, 34.45], [43.85, 34.3], [43.7, 34.15], [43.55, 33.8], [43.7, 33.5], [44.05, 33.42], [43.95, 33.2], [43.4, 33.28], [43.0, 33.35], [42.5, 33.9], [42.35, 34.05], [42.1, 33.6], [41.3, 33.0], [40.2, 32.6], [39.0, 32.7], [38.6, 33.3], [40.7, 34.35], [41.0, 34.8], [41.1, 35.8]]
+        }
+      ]
+    },
+    "is14_syria": { "a1": "SYR", "names": ["Al-Raqqah", "Deir ez-Zor"] },
+    "kurd14": {
+      "and": [
+        { "ref": "arab" },
+        {
+          "poly": [[43.2, 36.62], [43.5, 36.42], [43.57, 35.97], [43.77, 35.57], [44.12, 35.32], [44.17, 35.07], [44.42, 34.77], [44.77, 34.42], [45.0, 34.27], [45.4, 34.2], [46.4, 34.2], [46.4, 35.7], [44.6, 36.2], [44.6, 37.4], [42.45, 37.4], [42.45, 36.8], [42.7, 36.5]]
+        }
+      ]
+    },
+    "is16": {
+      "and": [
+        { "ref": "arab" },
+        {
+          "union": [
+            {
+              "poly": [[41.1, 36.05], [41.9, 36.15], [42.4, 36.5], [42.9, 36.45], [43.25, 36.45], [43.35, 36.25], [43.2, 35.95], [43.0, 35.7], [42.4, 35.5], [42.2, 34.9], [42.1, 34.45], [41.9, 34.25], [41.2, 34.15], [40.7, 34.15], [40.7, 36.0]]
+            },
+            { "poly": [[43.45, 35.55], [43.8, 35.55], [44.05, 35.3], [43.95, 35.05], [43.6, 35.0], [43.42, 35.2]] }
+          ]
+        }
+      ]
+    },
+    "is16_syria": {
+      "and": [{ "ref": "is14_syria" }, { "poly": [[37.0, 36.2], [39.2, 36.35], [40.3, 36.0], [43.0, 35.9], [43.0, 33.0], [37.0, 33.0]] }]
+    },
+    "kurd16": {
+      "and": [
+        { "ref": "arab" },
+        {
+          "poly": [[41.0, 36.0], [41.9, 36.05], [42.4, 36.4], [42.9, 36.35], [43.3, 36.4], [43.42, 36.38], [43.55, 36.0], [43.5, 35.58], [43.82, 35.58], [44.1, 35.3], [44.1, 35.05], [44.42, 34.77], [44.77, 34.42], [45.0, 34.27], [45.4, 34.2], [46.4, 34.2], [46.4, 35.7], [44.6, 36.2], [44.6, 37.4], [41.0, 37.4]]
+        }
+      ]
+    }
+  },
+  "steps": [
+    {
+      "date": "2003-02-15",
+      "title": { "en": "The case for war", "es": "Los argumentos para la guerra" },
+      "text": {
+        "en": "The US and British governments say that Iraq is hiding weapons of mass destruction. UN inspectors find none, the Security Council is split, and millions of people march against a war.",
+        "es": "Los Gobiernos de Estados Unidos y el Reino Unido dicen que Irak esconde armas de destrucción masiva. La ONU no las halla, el Consejo de Seguridad se divide y millones de personas marchan contra la guerra."
+      },
+      "details": {
+        "en": "Iraq had no part in the attacks of 11 September 2001. But President George W. Bush argued that Saddam Hussein, who had gassed Iranians and Kurds in the 1980s, could no longer be trusted. In November 2002 the Security Council gave Iraq a 'final opportunity' to disarm, and inspectors led by Hans Blix and Mohamed ElBaradei went back in. On 5 February 2003 the US Secretary of State, Colin Powell, presented evidence to the Council; much of it later proved wrong. The inspectors asked for more time. France, Germany, Russia and China agreed; the United States, Britain and Spain did not. On 15 February between six and ten million people, by the BBC's estimate, marched in hundreds of cities. In 2004 the US-led Iraq Survey Group reported that Iraq had destroyed its stocks years before. Washington and London held that earlier UN resolutions allowed the war; the UN Secretary-General, Kofi Annan, said that it was illegal.",
+        "es": "Irak no tuvo parte en los atentados del 11 de septiembre de 2001. Pero el presidente George W. Bush sostenía que ya no se podía confiar en Sadam Husein, que había usado gas contra iraníes y kurdos en los años ochenta. En noviembre de 2002, el Consejo de Seguridad dio a Irak una «última oportunidad» para desarmarse, y volvieron los inspectores, dirigidos por Hans Blix y Mohamed el-Baradei. El 5 de febrero de 2003, el secretario de Estado de Estados Unidos, Colin Powell, presentó pruebas ante el Consejo; muchas resultaron después falsas. Los inspectores pedían más tiempo. Francia, Alemania, Rusia y China estaban de acuerdo; Estados Unidos, el Reino Unido y España, no. El 15 de febrero, entre seis y diez millones de personas, según la BBC, marcharon en cientos de ciudades. En 2004, el Grupo de Inspección de Irak, dirigido por Estados Unidos, informó de que Irak había destruido sus arsenales años antes. Washington y Londres sostenían que resoluciones anteriores de la ONU permitían la guerra; el secretario general de la ONU, Kofi Annan, dijo que era ilegal."
+      },
+      "control": { "iraq": { "ref": "arab" }, "kurds": { "ref": "krg" }, "coalition": null },
+      "events": [
+        {
+          "icon": "📜",
+          "date": "2002-11-08",
+          "text": {
+            "en": "UN Resolution 1441 gives Iraq a 'final opportunity' to disarm",
+            "es": "La Resolución 1441 de la ONU da a Irak una «última oportunidad» para desarmarse"
+          }
+        },
+        {
+          "icon": "🔎",
+          "date": "2002-11-27",
+          "text": { "en": "UN weapons inspectors go back to work in Iraq", "es": "Los inspectores de armas de la ONU vuelven a trabajar en Irak" },
+          "at": [44.39, 33.32]
+        },
+        {
+          "icon": "✊",
+          "date": "2003-02-15",
+          "text": {
+            "en": "Rome: one of the largest anti-war marches ever held",
+            "es": "Roma: una de las mayores marchas contra la guerra de la historia"
+          },
+          "at": [12.48, 41.89]
+        },
+        {
+          "icon": "✊",
+          "date": "2003-02-15",
+          "text": { "en": "London: about a million people march, or more", "es": "Londres: marcha cerca de un millón de personas, o más" },
+          "at": [-0.13, 51.51]
+        },
+        {
+          "icon": "🏛️",
+          "date": "2003-03-01",
+          "text": {
+            "en": "Turkey's parliament refuses passage to US troops",
+            "es": "El Parlamento de Turquía niega el paso a las tropas de Estados Unidos"
+          },
+          "at": [32.85, 39.93]
+        }
+      ],
+      "camera": { "lon": 38.0, "lat": 35.5, "zoom": 3.6 }
+    },
+    {
+      "date": "2003-03-20",
+      "title": { "en": "The invasion", "es": "La invasión" },
+      "text": {
+        "en": "Without a new UN vote, US, British, Australian and Polish forces invade on 20 March. Columns race north from Kuwait, while Kurdish fighters and US paratroopers open a front in the north.",
+        "es": "Sin una nueva votación de la ONU, fuerzas de Estados Unidos, el Reino Unido, Australia y Polonia invaden Irak el 20 de marzo. Las columnas avanzan desde Kuwait; en el norte atacan kurdos y paracaidistas estadounidenses."
+      },
+      "details": {
+        "en": "The first missiles hit Baghdad before dawn, aimed at Saddam Hussein himself. The invading force was small for the task, about 200,000 soldiers. The British fought for Basra and the south; the Americans drove past the cities towards the capital. Iraq's army, worn down by twelve years of sanctions and bombing, mostly melted away, but the Fedayeen militia ambushed the supply columns, and the fight for the bridges of Nasiriyah lasted more than a week. Families died under bombs and at checkpoints. Iraq Body Count documented some 7,400 civilians killed up to 1 May. The analyst Carl Conetta estimated 7,600 to 10,800 Iraqi combatants dead by the end of April; fewer than 200 American and British soldiers were killed in those weeks. In the north Kurdish peshmerga, self-governing since 1991, advanced towards Kirkuk and Mosul with US special forces.",
+        "es": "Los primeros misiles cayeron en Bagdad antes del amanecer, dirigidos contra el propio Sadam Husein. La fuerza invasora era pequeña para la tarea, unos 200 000 soldados. Los británicos combatieron por Basora y el sur; los estadounidenses dejaron atrás las ciudades camino de la capital. El ejército iraquí, desgastado por doce años de sanciones y bombardeos, se deshizo en su mayor parte, pero la milicia de los Fedayines emboscaba las columnas de suministros, y la lucha por los puentes de Nasiriya duró más de una semana. Murieron familias bajo las bombas y en los puestos de control. Iraq Body Count documentó unos 7400 civiles muertos hasta el 1 de mayo. El analista Carl Conetta calculó entre 7600 y 10 800 combatientes iraquíes muertos hasta fines de abril; en esas semanas murieron menos de 200 soldados estadounidenses y británicos. En el norte, los peshmergas kurdos, con autonomía desde 1991, avanzaron hacia Kirkuk y Mosul junto a fuerzas especiales de Estados Unidos."
+      },
+      "control": { "iraq": { "minus": [{ "ref": "arab" }, { "ref": "south03" }] }, "coalition": { "ref": "south03" } },
+      "moves": [
+        {
+          "side": "coalition",
+          "path": [[47.3, 29.6], [46.2, 30.55], [45.0, 31.35], [43.95, 32.35], [44.0, 32.95], [44.28, 33.25]],
+          "label": { "en": "US Army", "es": "Ejército de EE. UU." }
+        },
+        {
+          "side": "coalition",
+          "path": [[47.6, 29.9], [46.4, 31.0], [45.9, 32.15], [45.2, 32.85], [44.6, 33.22]],
+          "label": { "en": "US Marines", "es": "Marines de EE. UU." }
+        },
+        {
+          "side": "coalition",
+          "path": [[48.05, 29.85], [47.95, 30.2], [47.82, 30.48]],
+          "label": { "en": "British forces", "es": "Fuerzas británicas" }
+        },
+        { "side": "kurds", "path": [[44.3, 36.1], [44.35, 35.75], [44.39, 35.5]] },
+        { "side": "kurds", "path": [[43.8, 36.6], [43.45, 36.45], [43.2, 36.36]] }
+      ],
+      "battles": [
+        {
+          "name": { "en": "Battle of Nasiriyah", "es": "Batalla de Nasiriya" },
+          "at": [46.26, 31.04],
+          "date": "2003-03-23",
+          "winner": "coalition",
+          "details": {
+            "en": "The bridges over the Euphrates open the road to Baghdad after more than a week of fighting.",
+            "es": "Los puentes sobre el Éufrates abren el camino a Bagdad tras más de una semana de combates."
+          }
+        },
+        {
+          "name": { "en": "Battle of Basra", "es": "Batalla de Basora" },
+          "at": [47.8, 30.5],
+          "date": "2003-04-06",
+          "winner": "coalition",
+          "details": {
+            "en": "British troops enter Iraq's second city after two weeks on its outskirts.",
+            "es": "Las tropas británicas entran en la segunda ciudad de Irak tras dos semanas en las afueras."
+          }
+        }
+      ],
+      "events": [
+        {
+          "icon": "🚀",
+          "date": "2003-03-20",
+          "text": { "en": "The first missiles hit Baghdad", "es": "Los primeros misiles alcanzan Bagdad" },
+          "at": [44.39, 33.32]
+        },
+        {
+          "icon": "🪂",
+          "date": "2003-03-26",
+          "text": {
+            "en": "US paratroopers land at Harir, in the Kurdish north",
+            "es": "Paracaidistas de Estados Unidos saltan en Harir, en el norte kurdo"
+          },
+          "at": [44.35, 36.53]
+        }
+      ],
+      "camera": { "lon": 45.2, "lat": 32.6, "zoom": 10.0 }
+    },
+    {
+      "date": "2003-04-09",
+      "title": { "en": "Baghdad falls, the museum is looted", "es": "Cae Bagdad y saquean el museo" },
+      "text": {
+        "en": "US tanks reach the centre of Baghdad on 9 April and Saddam Hussein's rule collapses. Looters strip ministries, hospitals and the National Museum, while US troops have no orders to stop them.",
+        "es": "Los tanques estadounidenses llegan el 9 de abril al centro de Bagdad y el Gobierno de Sadam Husein se derrumba. Los saqueadores vacían ministerios, hospitales y el Museo Nacional; las tropas no tienen orden de impedirlo."
+      },
+      "details": {
+        "en": "A US armoured vehicle helped a crowd pull down a statue of Saddam Hussein, and the picture went round the world. Many Iraqis rejoiced at the end of a dictatorship under which, by Human Rights Watch's estimate, as many as 290,000 people had disappeared. Others feared what would come. Kirkuk and Mosul fell in the next two days, and Tikrit soon after. There were no police left, and too few foreign soldiers to replace them. American troops guarded the Oil Ministry, but the National Museum, home to the treasures of ancient Mesopotamia, was robbed for days, although archaeologists had warned the Pentagon. About 15,000 objects vanished. The 5,000-year-old Warka vase came back; by 2022 only about a third of the losses had been recovered. The National Library burned too. On 1 May President Bush, under a banner reading 'Mission Accomplished', declared that major combat was over.",
+        "es": "Un vehículo blindado estadounidense ayudó a una multitud a derribar una estatua de Sadam Husein, y la imagen dio la vuelta al mundo. Muchos iraquíes celebraron el fin de una dictadura bajo la cual, según estima Human Rights Watch, habían desaparecido hasta 290 000 personas. Otros temían lo que vendría. Kirkuk y Mosul cayeron en los dos días siguientes, y Tikrit poco después. Ya no había policía, y sí muy pocos soldados extranjeros para sustituirla. Las tropas estadounidenses custodiaron el Ministerio de Petróleo, pero el Museo Nacional, hogar de los tesoros de la antigua Mesopotamia, fue saqueado durante días, aunque los arqueólogos habían avisado al Pentágono. Desaparecieron unos 15 000 objetos. El vaso de Warka, de 5000 años, volvió; en 2022 solo se había recuperado cerca de un tercio de lo perdido. También ardió la Biblioteca Nacional. El 1 de mayo, el presidente Bush, bajo un cartel que decía «Misión cumplida», declaró terminados los grandes combates."
+      },
+      "control": { "iraq": null, "coalition": { "ref": "arab" } },
+      "moves": [
+        { "side": "coalition", "path": [[44.4, 33.35], [43.95, 33.95], [43.72, 34.55]], "label": { "en": "To Tikrit", "es": "Hacia Tikrit" } }
+      ],
+      "battles": [
+        {
+          "name": { "en": "Battle of Baghdad", "es": "Batalla de Bagdad" },
+          "at": [44.39, 33.32],
+          "date": "2003-04-09",
+          "winner": "coalition",
+          "details": {
+            "en": "US armoured columns drove into the city from 5 April. There is no reliable count of the soldiers and civilians killed there.",
+            "es": "Columnas blindadas estadounidenses entraron en la ciudad desde el 5 de abril. No hay un recuento fiable de los soldados y civiles que murieron allí."
+          }
+        }
+      ],
+      "events": [
+        {
+          "icon": "🏺",
+          "date": "2003-04-10",
+          "text": { "en": "Looters break into the National Museum", "es": "Los saqueadores entran en el Museo Nacional" },
+          "at": [44.385, 33.328]
+        },
+        {
+          "icon": "🏳️",
+          "date": "2003-04-10",
+          "text": {
+            "en": "Kurdish fighters enter Kirkuk; Mosul falls the next day",
+            "es": "Los combatientes kurdos entran en Kirkuk; Mosul cae al día siguiente"
+          },
+          "at": [44.39, 35.47]
+        },
+        {
+          "icon": "🔥",
+          "date": "2003-04-14",
+          "text": { "en": "The National Library and Archives burn", "es": "Arden la Biblioteca y el Archivo Nacional" },
+          "at": [44.38, 33.35]
+        },
+        {
+          "icon": "📢",
+          "date": "2003-05-01",
+          "text": { "en": "President Bush declares major combat over", "es": "El presidente Bush declara terminados los grandes combates" }
+        }
+      ],
+      "camera": { "lon": 44.2, "lat": 33.8, "zoom": 12.0 }
+    },
+    {
+      "date": "2003-08-19",
+      "title": { "en": "Occupation and revolt", "es": "Ocupación y revuelta" },
+      "text": {
+        "en": "The occupation authority bans senior Ba'athists from public jobs and disbands the army. An armed revolt spreads. On 19 August a truck bomb at the UN's headquarters in Baghdad kills 22 people.",
+        "es": "La autoridad de ocupación expulsa de los empleos públicos a los altos cargos baazistas y disuelve el ejército. Crece una revuelta armada. El 19 de agosto, un camión bomba mata a 22 personas en la sede de la ONU."
+      },
+      "details": {
+        "en": "The two orders, signed in May 2003 by the US administrator, Paul Bremer, cost tens of thousands of officials and teachers their jobs and sent hundreds of thousands of soldiers home, angry, armed and without pay. Ambushes and roadside bombs multiplied. The fighters were former soldiers, nationalists, Islamists and foreign volunteers. The most ruthless group, that of the Jordanian Abu Musab al-Zarqawi, also attacked Shiite civilians; it was the core of the future al-Qaeda in Iraq. The bomb at the Canal Hotel killed the UN envoy, Sérgio Vieira de Mello, and 21 others, and the UN soon withdrew most of its staff; 19 August is now World Humanitarian Day. Ten days later a car bomb at the shrine in Najaf killed Ayatollah Mohammed Baqir al-Hakim and at least 85 worshippers. On 13 December US soldiers found Saddam Hussein hiding in a pit near Tikrit. An Iraqi court convicted him of the killing of 148 people from Dujail, and he was hanged on 30 December 2006.",
+        "es": "Las dos órdenes, firmadas en mayo de 2003 por el administrador estadounidense, Paul Bremer, dejaron sin trabajo a decenas de miles de funcionarios y maestros, y a cientos de miles de soldados en casa, furiosos, armados y sin sueldo. Se multiplicaron las emboscadas y las bombas en las carreteras. Combatían antiguos soldados, nacionalistas, islamistas y voluntarios extranjeros. El grupo más despiadado, el del jordano Abu Musab al-Zarqawi, atacaba también a civiles chiíes; fue el núcleo de la futura Al Qaeda en Irak. La bomba del hotel Canal mató al enviado de la ONU, Sérgio Vieira de Mello, y a otras 21 personas, y la ONU retiró pronto a casi todo su personal; esa fecha es hoy el Día Mundial de la Asistencia Humanitaria. Diez días después, un coche bomba en el santuario de Nayaf mató al ayatolá Mohamed Baqir al-Hakim y al menos a 85 fieles. El 13 de diciembre, soldados estadounidenses hallaron a Sadam Husein oculto en un hoyo cerca de Tikrit. Un tribunal iraquí lo condenó por el asesinato de 148 personas de Dujail, y fue ahorcado el 30 de diciembre de 2006."
+      },
+      "events": [
+        {
+          "icon": "📜",
+          "date": "2003-05-23",
+          "text": { "en": "The occupation authority disbands Iraq's army", "es": "La autoridad de ocupación disuelve el ejército de Irak" },
+          "at": [44.39, 33.31]
+        },
+        {
+          "icon": "🕯️",
+          "date": "2003-08-19",
+          "text": { "en": "Bomb at the UN's Canal Hotel: 22 dead", "es": "Bomba en el hotel Canal, sede de la ONU: 22 muertos" },
+          "at": [44.47, 33.33]
+        },
+        {
+          "icon": "🕯️",
+          "date": "2003-08-29",
+          "text": {
+            "en": "Car bomb at the Imam Ali shrine in Najaf: at least 85 dead",
+            "es": "Coche bomba en el santuario del imán Alí en Nayaf: al menos 85 muertos"
+          },
+          "at": [44.31, 32.0]
+        },
+        {
+          "icon": "⛓️",
+          "date": "2003-12-13",
+          "text": { "en": "Saddam Hussein is captured near Tikrit", "es": "Sadam Husein es capturado cerca de Tikrit" },
+          "at": [43.79, 34.45]
+        }
+      ],
+      "camera": { "lon": 44.0, "lat": 33.3, "zoom": 13.0 }
+    },
+    {
+      "date": "2004-04-28",
+      "title": { "en": "Abu Ghraib and the first Fallujah", "es": "Abu Ghraib y la primera Faluya" },
+      "text": {
+        "en": "US Marines attack Fallujah after four American contractors are killed there, and a Shiite militia rises in the south. Then photographs show US soldiers abusing prisoners at Abu Ghraib.",
+        "es": "Los marines atacan Faluya tras la muerte allí de cuatro contratistas estadounidenses, y una milicia chií se levanta en el sur. Después, unas fotos muestran a soldados de Estados Unidos maltratando a presos en Abu Ghraib."
+      },
+      "details": {
+        "en": "The four guards, from the firm Blackwater, were ambushed on 31 March and their bodies put on display. The assault that followed was halted within days as reports of dead civilians mounted. Iraq Body Count found that 572 to 616 of the roughly 800 people reported killed were civilians, at least 308 of them women and children. The Marines pulled back on 1 May, and insurgents held the city. In the same weeks the Mahdi Army, loyal to the cleric Muqtada al-Sadr, took Najaf and other Shiite towns; it fought there again in August. On 28 April the US network CBS broadcast photographs of prisoners being humiliated, beaten and threatened with dogs. The US Army's own inquiry had already found 'sadistic, blatant, and wanton criminal abuses'. Eleven soldiers were convicted, but no senior official was put on trial. The Red Cross reported that, according to coalition intelligence officers, 70 to 90 per cent of those detained had been arrested by mistake.",
+        "es": "Los cuatro guardias, de la empresa Blackwater, sufrieron una emboscada el 31 de marzo y sus cuerpos fueron exhibidos. El asalto que siguió se detuvo a los pocos días, a medida que llegaban noticias de civiles muertos. Iraq Body Count concluyó que entre 572 y 616 de los cerca de 800 muertos eran civiles, al menos 308 de ellos mujeres y niños. Los marines se retiraron el 1 de mayo y los insurgentes quedaron dueños de la ciudad. En esas mismas semanas, el Ejército del Mahdi, leal al clérigo Muqtada al-Sadr, tomó Nayaf y otras ciudades chiíes; allí volvió a combatir en agosto. El 28 de abril, la cadena estadounidense CBS emitió fotos de presos humillados, golpeados y amenazados con perros. La investigación del propio ejército ya había hallado «abusos criminales sádicos, flagrantes y gratuitos». Once soldados fueron condenados, pero ningún alto cargo fue juzgado. La Cruz Roja informó de que, según oficiales de inteligencia de la coalición, entre el 70 y el 90 por ciento de los detenidos lo habían sido por error."
+      },
+      "control": {
+        "insurgents": { "ref": "ins04" },
+        "mahdi": { "ref": "mahdi04" },
+        "coalition": { "minus": [{ "ref": "arab" }, { "ref": "ins04" }, { "ref": "mahdi04" }] }
+      },
+      "moves": [{ "side": "coalition", "path": [[44.2, 33.3], [43.98, 33.31], [43.82, 33.34]] }],
+      "battles": [
+        {
+          "name": { "en": "First battle of Fallujah", "es": "Primera batalla de Faluya" },
+          "at": [43.78, 33.35],
+          "date": "2004-04-04",
+          "winner": "insurgents",
+          "casualties": {
+            "total": 800,
+            "note": {
+              "en": "Iraqis reported killed, of whom 572 to 616 were civilians according to Iraq Body Count. Some 27 US soldiers also died.",
+              "es": "Iraquíes muertos según los informes, de los que entre 572 y 616 eran civiles según Iraq Body Count. Murieron además unos 27 soldados estadounidenses."
+            }
+          }
+        },
+        {
+          "name": { "en": "Battle of Najaf", "es": "Batalla de Nayaf" },
+          "at": [44.33, 32.0],
+          "date": "2004-08-27",
+          "winner": "coalition",
+          "result": {
+            "en": "After three weeks of fighting, Ayatollah al-Sistani brokers a truce and the militia leaves the shrine.",
+            "es": "Tras tres semanas de combates, el ayatolá Al-Sistani negocia una tregua y la milicia deja el santuario."
+          }
+        }
+      ],
+      "events": [
+        {
+          "icon": "📷",
+          "date": "2004-04-28",
+          "text": { "en": "The photographs from Abu Ghraib prison are broadcast", "es": "Se emiten las fotos de la cárcel de Abu Ghraib" },
+          "at": [44.06, 33.29]
+        },
+        {
+          "icon": "📜",
+          "date": "2004-06-28",
+          "text": {
+            "en": "The occupation authority hands power to an Iraqi interim government",
+            "es": "La autoridad de ocupación entrega el poder a un Gobierno iraquí provisional"
+          },
+          "at": [44.39, 33.31]
+        }
+      ],
+      "camera": { "lon": 43.9, "lat": 33.0, "zoom": 14.0 }
+    },
+    {
+      "date": "2004-11-07",
+      "title": { "en": "Fallujah, house by house", "es": "Faluya, casa por casa" },
+      "text": {
+        "en": "More than 10,000 US troops, with British and Iraqi units, storm Fallujah. It is the hardest city battle US forces have fought since Vietnam. The insurgents lose the city, and much of it is left in ruins.",
+        "es": "Más de 10 000 soldados estadounidenses, con unidades británicas e iraquíes, asaltan Faluya. Es su batalla urbana más dura desde Vietnam. Los insurgentes pierden la ciudad, y gran parte queda en ruinas."
+      },
+      "details": {
+        "en": "Most of the 250,000 to 300,000 inhabitants fled before the attack; about 30,000 stayed. The fighting went from house to house until 23 December. More than 60 per cent of the buildings were damaged and about 20 per cent destroyed, along with some 60 mosques. The dead have been counted in different ways: 1,000 to 1,500 insurgents by US estimates, and about 800 civilians according to a Red Cross official. The United States first denied and then admitted that it had fired white phosphorus at fighters as a weapon. Families came back to checkpoints, rubble and years of rebuilding. Many of the insurgents' leaders, Zarqawi among them, had left before the assault, and attacks soon rose in Mosul and Ramadi. For many Sunni Arabs, who had lost their place in the state after 2003, Fallujah was one more reason to stay away from the coming elections.",
+        "es": "La mayoría de los 250 000 a 300 000 habitantes huyó antes del ataque; unos 30 000 se quedaron. Se combatió de casa en casa hasta el 23 de diciembre. Más del 60 por ciento de los edificios sufrió daños y cerca del 20 por ciento quedó destruido, además de unas 60 mezquitas dañadas. Los muertos se han contado de distintas maneras: entre 1000 y 1500 insurgentes según estimaciones estadounidenses, y unos 800 civiles según un responsable de la Cruz Roja. Estados Unidos negó primero y admitió después que había disparado fósforo blanco contra combatientes como arma. Las familias volvieron a una ciudad de controles y escombros, con años de reconstrucción por delante. Muchos jefes insurgentes, Zarqawi entre ellos, se habían ido antes del asalto, y pronto aumentaron los ataques en Mosul y Ramadi. Para muchos árabes suníes, que habían perdido su lugar en el Estado después de 2003, Faluya fue una razón más para no votar en las elecciones que se acercaban."
+      },
+      "control": {
+        "mahdi": null,
+        "insurgents": { "and": [{ "ref": "arab" }, { "circle": [41.15, 34.38], "km": 16 }] },
+        "coalition": { "minus": [{ "ref": "arab" }, { "circle": [41.15, 34.38], "km": 16 }] }
+      },
+      "moves": [
+        { "side": "coalition", "path": [[43.77, 33.44], [43.78, 33.4], [43.78, 33.36]] },
+        { "side": "insurgents", "path": [[43.7, 33.4], [43.45, 33.45], [43.32, 33.43]] }
+      ],
+      "battles": [
+        {
+          "name": { "en": "Second battle of Fallujah", "es": "Segunda batalla de Faluya" },
+          "at": [43.78, 33.35],
+          "date": "2004-11-07",
+          "winner": "coalition",
+          "casualties": {
+            "coalition": [50, 107],
+            "insurgents": [1000, 1500],
+            "note": {
+              "en": "Killed. Coalition: 38 to 95 Americans, depending on the dates counted, 4 Britons and 8 Iraqi soldiers. About 800 civilians also died according to a Red Cross official; Iraq Body Count gives 581 to 670.",
+              "es": "Muertos. Coalición: entre 38 y 95 estadounidenses, según las fechas que se cuenten, 4 británicos y 8 soldados iraquíes. Murieron además unos 800 civiles según un responsable de la Cruz Roja; Iraq Body Count da entre 581 y 670."
+            }
+          }
+        }
+      ],
+      "camera": { "lon": 43.6, "lat": 33.5, "zoom": 20.0 }
+    },
+    {
+      "date": "2005-01-30",
+      "title": { "en": "Votes, and Haditha", "es": "Las urnas y Haditha" },
+      "text": {
+        "en": "Iraqis vote three times in 2005 in spite of bombs, and approve a new federal constitution. Many Sunni Arabs stay away at first. In November US Marines kill 24 civilians in the town of Haditha.",
+        "es": "Los iraquíes votan tres veces en 2005 a pesar de las bombas y aprueban una nueva Constitución federal. Muchos árabes suníes se abstienen al principio. En noviembre, marines matan a 24 civiles en la ciudad de Haditha."
+      },
+      "details": {
+        "en": "On 30 January more than eight million people voted, and held up fingers stained with purple ink. Shiite and Kurdish parties won; Sunni Arabs, who had boycotted the vote or feared to go, had few seats in the assembly that wrote the constitution. It passed in October and recognised the self-government of Kurdistan, but two mainly Sunni provinces rejected it by more than two thirds. In December more Sunnis voted. The parties took months to form a government, under Nouri al-Maliki, and shared out ministries along sectarian lines. In August a rumour of a suicide bomber caused a crush on a Baghdad bridge that killed about 950 Shiite pilgrims. In Haditha, on 19 November, a roadside bomb killed a US Marine, and his comrades then killed 24 Iraqis, among them women, children and an old man in a wheelchair. The Marines first said that the bomb had killed civilians; the magazine Time exposed the story. Eight Marines were charged and none went to prison.",
+        "es": "El 30 de enero votaron más de ocho millones de personas, que mostraban los dedos manchados de tinta morada. Ganaron los partidos chiíes y kurdos; los árabes suníes, que habían boicoteado la votación o temían ir, tuvieron pocos escaños en la asamblea que redactó la Constitución. Esta se aprobó en octubre y reconoció la autonomía del Kurdistán, pero dos provincias de mayoría suní la rechazaron por más de dos tercios. En diciembre votaron más suníes. Los partidos tardaron meses en formar un Gobierno, con Nuri al-Maliki al frente, y se repartieron los ministerios según líneas sectarias. En agosto, el rumor de un atacante suicida causó una avalancha en un puente de Bagdad que mató a unos 950 peregrinos chiíes. En Haditha, el 19 de noviembre, una bomba en la carretera mató a un marine, y sus compañeros mataron después a 24 iraquíes, entre ellos mujeres, niños y un anciano en silla de ruedas. Los marines dijeron al principio que la bomba había matado a civiles; la revista Time destapó la historia. Ocho marines fueron acusados y ninguno fue a prisión."
+      },
+      "events": [
+        {
+          "icon": "🗳️",
+          "date": "2005-01-30",
+          "text": { "en": "First multi-party election in decades", "es": "Primeras elecciones multipartidistas en décadas" },
+          "at": [44.39, 33.32]
+        },
+        {
+          "icon": "🕯️",
+          "date": "2005-08-31",
+          "text": {
+            "en": "Crush on a bridge in Baghdad: about 950 pilgrims die",
+            "es": "Avalancha en un puente de Bagdad: mueren unos 950 peregrinos"
+          },
+          "at": [44.36, 33.37]
+        },
+        {
+          "icon": "📜",
+          "date": "2005-10-15",
+          "text": { "en": "The new constitution is approved by referendum", "es": "La nueva Constitución se aprueba en referéndum" }
+        },
+        {
+          "icon": "🕯️",
+          "date": "2005-11-19",
+          "text": { "en": "US Marines kill 24 civilians in Haditha", "es": "Marines de Estados Unidos matan a 24 civiles en Haditha" },
+          "at": [42.38, 34.14]
+        }
+      ],
+      "camera": { "lon": 43.5, "lat": 33.7, "zoom": 10.0 }
+    },
+    {
+      "date": "2006-02-22",
+      "title": { "en": "The shrine and the sectarian war", "es": "El santuario y la guerra sectaria" },
+      "text": {
+        "en": "A bomb destroys the golden dome of the al-Askari shrine in Samarra, holy to Shiites. Militias and insurgents turn on each other's communities. The UN counts 34,452 civilians killed in 2006.",
+        "es": "Una bomba destruye la cúpula dorada del santuario de Al-Askari en Samarra, sagrado para los chiíes. Milicias e insurgentes atacan a la población del otro bando. La ONU cuenta 34 452 civiles muertos en 2006."
+      },
+      "details": {
+        "en": "The blast, blamed on al-Qaeda in Iraq, killed no one, but hundreds died in the days that followed, and Sunni mosques were attacked. Shiite militias, some of them inside the police, and Sunni extremists kidnapped and murdered people for their name or their neighbourhood. Car bombs struck markets and queues; on 23 November a series of them killed more than 200 people in Sadr City. Mixed districts of Baghdad became Sunni or Shiite, cut off by concrete walls. Christians, Mandaeans and Palestinians living in Iraq were threatened too. In 2007 the UN refugee agency estimated that more than four million Iraqis had been uprooted, about half of them abroad, mostly in Syria and Jordan. It was a war of armed groups, not of two faiths: many families were mixed, and many Iraqis hid and protected their neighbours. A US air strike killed Zarqawi in June.",
+        "es": "La explosión, atribuida a Al Qaeda en Irak, no mató a nadie, pero en los días siguientes murieron cientos de personas y fueron atacadas mezquitas suníes. Milicias chiíes, algunas dentro de la policía, y extremistas suníes secuestraban y asesinaban a la gente por su nombre o su barrio. Los coches bomba golpeaban mercados y colas; el 23 de noviembre, varios mataron a más de 200 personas en Ciudad Sadr. Los barrios mixtos de Bagdad se volvieron suníes o chiíes, separados por muros de hormigón. También sufrieron amenazas los cristianos, los mandeos y los palestinos que vivían en Irak. En 2007, la agencia de la ONU para los refugiados calculó que más de cuatro millones de iraquíes habían tenido que dejar sus casas, cerca de la mitad en el extranjero, sobre todo en Siria y Jordania. Fue una guerra de grupos armados, no de dos credos: muchas familias eran mixtas, y muchos iraquíes escondieron y protegieron a sus vecinos. Un bombardeo estadounidense mató a Zarqawi en junio."
+      },
+      "control": {
+        "insurgents": { "ref": "ins06" },
+        "mahdi": { "ref": "mahdi06" },
+        "coalition": { "minus": [{ "ref": "arab" }, { "ref": "ins06" }, { "ref": "mahdi06" }] }
+      },
+      "events": [
+        {
+          "icon": "🧳",
+          "date": "2006-10",
+          "text": { "en": "Refugees leave by the thousand for Syria and Jordan", "es": "Miles de refugiados salen hacia Siria y Jordania" },
+          "at": [38.95, 33.42]
+        },
+        {
+          "icon": "🕌",
+          "date": "2006-02-22",
+          "text": { "en": "The dome of the al-Askari shrine is destroyed", "es": "La cúpula del santuario de Al-Askari queda destruida" },
+          "at": [43.87, 34.2]
+        },
+        {
+          "icon": "✈️",
+          "date": "2006-06-07",
+          "text": { "en": "A US air strike kills Abu Musab al-Zarqawi", "es": "Un bombardeo de Estados Unidos mata a Abu Musab al-Zarqawi" },
+          "at": [44.5, 33.82]
+        },
+        {
+          "icon": "🕯️",
+          "date": "2006-11-23",
+          "text": { "en": "Car bombs in Sadr City kill more than 200 people", "es": "Coches bomba matan a más de 200 personas en Ciudad Sadr" },
+          "at": [44.46, 33.39]
+        },
+        { "icon": "⚖️", "date": "2006-12-30", "text": { "en": "Saddam Hussein is hanged", "es": "Sadam Husein es ahorcado" }, "at": [44.36, 33.38] }
+      ],
+      "camera": { "lon": 43.2, "lat": 33.7, "zoom": 10.5 }
+    },
+    {
+      "date": "2007-01-10",
+      "title": { "en": "The surge and the Awakening", "es": "El refuerzo y el Despertar" },
+      "text": {
+        "en": "The US sends almost 30,000 more troops, and Sunni tribes in Anbar turn against al-Qaeda in Iraq. The killing slows after the summer. In September, guards of the firm Blackwater shoot dead 17 civilians in Baghdad.",
+        "es": "EE. UU. envía casi 30 000 soldados más, y tribus suníes de Ambar se vuelven contra Al Qaeda en Irak. La violencia baja tras el verano. En septiembre, guardias de la empresa Blackwater matan a 17 civiles en Bagdad."
+      },
+      "details": {
+        "en": "The Awakening began in Ramadi in September 2006, when Sheikh Abdul Sattar Abu Risha and other tribal leaders joined forces against al-Qaeda in Iraq, which had killed many of their people. The US Army paid about 100,000 local men to keep the peace; Abu Risha was killed by a bomb a year later. The first months of 2007 were very bloody. On 14 August truck bombs in two Yazidi villages near Sinjar killed hundreds of people. On 16 September Blackwater guards opened fire in crowded Nisour Square. Four of them were convicted in the United States in 2014, and President Trump pardoned them in December 2020. In 2008 the Iraqi army took back Basra and Sadr City from the Mahdi Army. Iraq Body Count's figure for civilian deaths fell from 26,112 in 2007 to 5,382 in 2009. Historians still debate how much was due to the extra troops, how much to the tribes, and how much to the fact that many districts had already been divided.",
+        "es": "El Despertar comenzó en Ramadi en septiembre de 2006, cuando el jeque Abdul Sattar Abu Risha y otros jefes tribales se unieron contra Al Qaeda en Irak, que había matado a muchos de los suyos. El ejército de Estados Unidos pagó a unos 100 000 hombres de la zona para mantener la paz; a Abu Risha lo mató una bomba un año después. Los primeros meses de 2007 fueron muy sangrientos. El 14 de agosto, camiones bomba mataron a cientos de personas en dos aldeas yazidíes cerca de Sinyar. El 16 de septiembre, guardias de Blackwater abrieron fuego en la concurrida plaza Nisur. Cuatro de ellos fueron condenados en Estados Unidos en 2014, y el presidente Trump los indultó en diciembre de 2020. En 2008, el ejército iraquí recuperó Basora y Ciudad Sadr de manos del Ejército del Mahdi. Las muertes de civiles que registra Iraq Body Count bajaron de 26 112 en 2007 a 5382 en 2009. Los historiadores aún debaten cuánto se debió a las tropas, cuánto a las tribus y cuánto a que muchos barrios ya estaban divididos."
+      },
+      "control": {
+        "insurgents": {
+          "and": [{ "ref": "ins06" }, { "poly": [[43.65, 34.9], [43.65, 34.3], [44.2, 34.05], [44.3, 33.45], [45.5, 33.4], [45.5, 34.9]] }]
+        },
+        "mahdi": { "ref": "mahdi06" },
+        "coalition": {
+          "minus": [
+            { "ref": "arab" },
+            { "ref": "mahdi06" },
+            { "and": [{ "ref": "ins06" }, { "poly": [[43.65, 34.9], [43.65, 34.3], [44.2, 34.05], [44.3, 33.45], [45.5, 33.4], [45.5, 34.9]] }] }
+          ]
+        }
+      },
+      "moves": [
+        {
+          "side": "coalition",
+          "path": [[43.35, 33.42], [42.9, 33.6], [42.4, 34.1]],
+          "label": { "en": "Anbar Awakening", "es": "Despertar de Ambar" }
+        },
+        { "side": "coalition", "path": [[44.42, 33.4], [44.55, 33.6], [44.62, 33.74]] }
+      ],
+      "battles": [
+        {
+          "name": { "en": "Battle of Ramadi", "es": "Batalla de Ramadi" },
+          "at": [43.3, 33.43],
+          "date": "2006-11-15",
+          "winner": "coalition",
+          "result": {
+            "en": "Tribal fighters and US troops drive al-Qaeda in Iraq out of the city by the spring of 2007.",
+            "es": "Combatientes tribales y tropas estadounidenses expulsan de la ciudad a Al Qaeda en Irak hacia la primavera de 2007."
+          }
+        },
+        {
+          "name": { "en": "Battle of Basra (2008)", "es": "Batalla de Basora (2008)" },
+          "at": [47.8, 30.5],
+          "date": "2008-03-31",
+          "winner": "coalition",
+          "result": {
+            "en": "The Mahdi Army leaves the streets after a truce, and government forces take control of the city.",
+            "es": "El Ejército del Mahdi deja las calles tras una tregua, y las fuerzas del Gobierno toman el control de la ciudad."
+          }
+        }
+      ],
+      "events": [
+        {
+          "icon": "🕯️",
+          "date": "2007-08-14",
+          "text": { "en": "Truck bombs kill hundreds of Yazidis near Sinjar", "es": "Camiones bomba matan a cientos de yazidíes cerca de Sinyar" },
+          "at": [41.7, 36.12]
+        },
+        {
+          "icon": "🕯️",
+          "date": "2007-09-16",
+          "text": {
+            "en": "Blackwater guards kill 17 civilians in Nisour Square",
+            "es": "Guardias de Blackwater matan a 17 civiles en la plaza Nisur"
+          },
+          "at": [44.355, 33.31]
+        }
+      ],
+      "camera": { "lon": 43.4, "lat": 34.0, "zoom": 10.0 }
+    },
+    {
+      "date": "2011-12-18",
+      "title": { "en": "The last convoy", "es": "El último convoy" },
+      "text": {
+        "en": "The last US convoy crosses into Kuwait before dawn on 18 December 2011. It leaves behind an elected government, a divided country and, for many Iraqis, a war that has not ended.",
+        "es": "El último convoy estadounidense entra en Kuwait antes del amanecer del 18 de diciembre de 2011. Deja atrás un Gobierno elegido, un país dividido y, para muchos iraquíes, una guerra que no ha terminado."
+      },
+      "details": {
+        "en": "The date had been fixed by an agreement between the two governments in November 2008. British combat troops had left in 2009, and US troops had left the cities that June. Talks about keeping some soldiers longer failed: Iraq's parliament would not exempt them from Iraqi law. Nearly 4,500 American and 179 British service members had died, and tens of thousands were wounded. Iraq Body Count had documented 120,108 civilians killed by violence. The day after the last convoy left, a warrant was issued for the arrest of the Sunni vice-president, Tariq al-Hashimi, on charges of running death squads, which he denied. In 2012 and 2013 Sunni provinces protested against Maliki's government, and the army killed dozens of people when it stormed a protest camp at Hawija in April 2013. The heirs of al-Qaeda in Iraq, almost destroyed a few years before, were gaining strength again, helped by the war in neighbouring Syria.",
+        "es": "La fecha se había fijado en un acuerdo entre los dos Gobiernos en noviembre de 2008. Las tropas de combate británicas se habían ido en 2009, y las estadounidenses habían salido de las ciudades en junio de ese año. Las conversaciones para dejar algunos soldados más tiempo fracasaron: el Parlamento iraquí no quiso eximirlos de las leyes de Irak. Habían muerto casi 4500 militares estadounidenses y 179 británicos, y decenas de miles estaban heridos. Iraq Body Count había documentado 120 108 civiles muertos por la violencia. Al día siguiente de la salida del último convoy se ordenó detener al vicepresidente suní, Tariq al-Hashimi, acusado de dirigir escuadrones de la muerte, lo que él negó. En 2012 y 2013, las provincias suníes protestaron contra el Gobierno de Maliki, y el ejército mató a decenas de personas al asaltar un campamento de protesta en Hawija en abril de 2013. Los herederos de Al Qaeda en Irak, casi destruidos unos años antes, recuperaban fuerzas, ayudados por la guerra en la vecina Siria."
+      },
+      "control": { "insurgents": null, "mahdi": null, "coalition": { "ref": "arab" } },
+      "moves": [
+        {
+          "side": "coalition",
+          "path": [[44.4, 33.1], [45.1, 31.9], [46.2, 30.9], [47.1, 30.2], [47.55, 29.75]],
+          "label": { "en": "US withdrawal", "es": "Retirada de Estados Unidos" }
+        }
+      ],
+      "events": [
+        {
+          "icon": "📜",
+          "date": "2008-11-17",
+          "text": {
+            "en": "Agreement: all US troops will leave by the end of 2011",
+            "es": "Acuerdo: todas las tropas de Estados Unidos saldrán antes de que acabe 2011"
+          },
+          "at": [44.39, 33.32]
+        },
+        {
+          "icon": "🚚",
+          "date": "2011-12-18",
+          "text": { "en": "The last US convoy leaves Iraq", "es": "El último convoy estadounidense sale de Irak" },
+          "at": [47.1, 30.1]
+        }
+      ],
+      "camera": { "lon": 45.0, "lat": 32.6, "zoom": 8.0 }
+    },
+    {
+      "date": "2014-08-03",
+      "title": { "en": "Islamic State and the Yazidis", "es": "Estado Islámico y los yazidíes" },
+      "text": {
+        "en": "In June 2014 Islamic State, heir to al-Qaeda in Iraq, takes Mosul. In August it attacks the Yazidis of Sinjar, killing men and enslaving women. A UN inquiry calls it genocide.",
+        "es": "En junio de 2014, el Estado Islámico, heredero de Al Qaeda en Irak, toma Mosul. En agosto ataca a los yazidíes de Sinyar: mata a hombres y esclaviza a mujeres. Una investigación de la ONU lo llama genocidio."
+      },
+      "details": {
+        "en": "Mosul, Iraq's second or third largest city, fell on 10 June. Two days later, near Tikrit, the group captured and murdered up to 1,700 unarmed recruits from Camp Speicher, most of them Shiites. It drove the Christians out of Mosul and killed Muslims of both branches who resisted it; most of its victims in Iraq were Muslims. On 3 August it reached Sinjar, home of the Yazidis, a small and ancient religious community. A survey of survivors estimates that 3,100 Yazidis were shot or died of thirst and hunger on the mountain, and that 6,800 were kidnapped. Women and girls were sold as slaves, and boys were trained to fight. In June 2016 a UN commission of inquiry concluded that this was genocide. Kurdish fighters from Syria and Iraq opened a way out for tens of thousands of people, and the United States began air strikes on 8 August. Kurdish forces also took over Kirkuk.",
+        "es": "Mosul, la segunda o tercera ciudad de Irak, cayó el 10 de junio. Dos días después, cerca de Tikrit, el grupo capturó y asesinó hasta a 1700 reclutas desarmados del campamento Speicher, en su mayoría chiíes. Expulsó a los cristianos de Mosul y mató a musulmanes de las dos ramas que se le resistían; la mayoría de sus víctimas en Irak fueron musulmanes. El 3 de agosto llegó a Sinyar, tierra de los yazidíes, una comunidad religiosa pequeña y antigua. Una encuesta a supervivientes calcula que 3100 yazidíes murieron fusilados o de sed y hambre en la montaña, y que 6800 fueron secuestrados. A las mujeres y las niñas las vendieron como esclavas, y a los niños los entrenaron para combatir. En junio de 2016, una comisión de investigación de la ONU concluyó que fue un genocidio. Combatientes kurdos de Siria e Irak abrieron una salida a decenas de miles de personas, y Estados Unidos empezó a bombardear el 8 de agosto. Las fuerzas kurdas ocuparon además Kirkuk."
+      },
+      "aftermath": true,
+      "control": {
+        "is": [{ "ref": "is14" }, { "ref": "is14_syria" }],
+        "kurds": [{ "ref": "krg" }, { "minus": [{ "ref": "kurd14" }, { "ref": "is14" }] }],
+        "coalition": { "minus": [{ "ref": "arab" }, { "ref": "is14" }, { "ref": "kurd14" }] }
+      },
+      "moves": [
+        { "side": "is", "path": [[41.0, 35.6], [42.0, 36.0], [43.0, 36.3]], "label": { "en": "To Mosul", "es": "Hacia Mosul" } },
+        { "side": "is", "path": [[43.15, 36.2], [43.3, 35.4], [43.62, 34.7]] },
+        { "side": "is", "path": [[42.4, 36.3], [42.1, 36.28], [41.88, 36.3]] },
+        { "side": "kurds", "path": [[41.9, 36.4], [41.75, 36.6], [41.6, 36.85]], "label": { "en": "Escape route", "es": "Vía de escape" } }
+      ],
+      "battles": [
+        {
+          "name": { "en": "Fall of Mosul", "es": "Caída de Mosul" },
+          "at": [43.13, 36.34],
+          "date": "2014-06-10",
+          "winner": "is",
+          "result": {
+            "en": "A few thousand fighters at most defeat a garrison many times larger on paper; hundreds of thousands of people flee.",
+            "es": "Unos pocos miles de combatientes, como mucho, derrotan a una guarnición muchas veces mayor sobre el papel; huyen cientos de miles de personas."
+          }
+        }
+      ],
+      "events": [
+        {
+          "icon": "🕯️",
+          "date": "2014-06-12",
+          "text": { "en": "Up to 1,700 recruits from Camp Speicher are murdered", "es": "Asesinan hasta a 1700 reclutas del campamento Speicher" },
+          "at": [43.68, 34.62]
+        },
+        {
+          "icon": "📢",
+          "date": "2014-06-29",
+          "text": { "en": "Islamic State proclaims a caliphate", "es": "Estado Islámico proclama un califato" },
+          "at": [43.13, 36.34]
+        },
+        {
+          "icon": "🕯️",
+          "date": "2014-08-03",
+          "text": { "en": "The genocide of the Yazidis begins in Sinjar", "es": "Empieza en Sinyar el genocidio de los yazidíes" },
+          "at": [41.87, 36.32]
+        }
+      ],
+      "camera": { "lon": 42.6, "lat": 35.2, "zoom": 9.0 }
+    },
+    {
+      "date": "2016-10-17",
+      "title": { "en": "The battle of Mosul", "es": "La batalla de Mosul" },
+      "text": {
+        "en": "Iraqi and Kurdish forces, with US-led air power, take nine months to drive Islamic State from Mosul. The Associated Press counts between 9,000 and 11,000 civilians dead. The old city is left in rubble.",
+        "es": "Fuerzas iraquíes y kurdas, con aviación dirigida por EE. UU., tardan nueve meses en expulsar de Mosul al Estado Islámico. Associated Press cuenta entre 9000 y 11 000 civiles muertos. El casco antiguo queda en ruinas."
+      },
+      "details": {
+        "en": "It was one of the largest urban battles since the Second World War. Islamic State kept residents in their homes as human shields and shot those who tried to flee. The Associated Press found that at least 3,200 civilians were killed by Iraqi or coalition bombs, shells and mortars; the coalition had acknowledged 326. On 17 March 2017 a US air strike in the al-Jadida district killed more than 100 people sheltering in one building. On 21 June the militants blew up the al-Nuri mosque and its leaning minaret, a symbol of the city for more than 800 years. In July the government declared victory. About 40,000 buildings were damaged or destroyed, and Human Rights Watch accused Iraqi troops of killing prisoners. In December 2017 Iraq declared the war against Islamic State over; the group has gone on with scattered attacks. By the end of 2024 the minaret had been rebuilt, with UNESCO's help and many of its old bricks.",
+        "es": "Fue una de las mayores batallas urbanas desde la Segunda Guerra Mundial. Estado Islámico retuvo a los vecinos en sus casas como escudos humanos y disparó contra quienes intentaban huir. Associated Press halló que al menos 3200 civiles murieron por bombas, proyectiles y morteros iraquíes o de la coalición; esta había reconocido 326. El 17 de marzo de 2017, un bombardeo estadounidense en el barrio de Al Yadida mató a más de 100 personas refugiadas en un edificio. El 21 de junio, los yihadistas volaron la mezquita de Al Nuri y su minarete inclinado, símbolo de la ciudad durante más de 800 años. En julio, el Gobierno proclamó la victoria. Unos 40 000 edificios quedaron dañados o destruidos, y Human Rights Watch acusó a tropas iraquíes de matar a prisioneros. En diciembre de 2017, Irak dio por terminada la guerra contra Estado Islámico; el grupo ha seguido con ataques dispersos. A fines de 2024 el minarete estaba reconstruido, con ayuda de la Unesco y muchos de sus viejos ladrillos."
+      },
+      "aftermath": true,
+      "control": {
+        "is": [{ "ref": "is16" }, { "ref": "is16_syria" }],
+        "kurds": [{ "ref": "krg" }, { "minus": [{ "ref": "kurd16" }, { "ref": "is16" }] }],
+        "coalition": { "minus": [{ "ref": "arab" }, { "ref": "is16" }, { "ref": "kurd16" }] }
+      },
+      "moves": [
+        { "side": "coalition", "path": [[43.35, 35.5], [43.25, 35.85], [43.17, 36.25]], "label": { "en": "Iraqi army", "es": "Ejército iraquí" } },
+        { "side": "coalition", "path": [[43.6, 36.25], [43.35, 36.33], [43.2, 36.35]] },
+        { "side": "kurds", "path": [[43.45, 36.62], [43.33, 36.52], [43.24, 36.44]] },
+        { "side": "coalition", "path": [[43.0, 35.7], [42.7, 35.95], [42.45, 36.3]], "label": { "en": "To Tal Afar", "es": "Hacia Tal Afar" } }
+      ],
+      "battles": [
+        {
+          "name": { "en": "Battle of Mosul", "es": "Batalla de Mosul" },
+          "at": [43.13, 36.34],
+          "date": "2016-10-17",
+          "winner": "coalition",
+          "casualties": {
+            "coalition": 8200,
+            "note": {
+              "en": "Iraqi forces killed: the highest estimate, given by the Modern War Institute at West Point; Iraq published no total. Islamic State lost thousands of fighters. Between 9,000 and 11,000 civilians also died (Associated Press).",
+              "es": "Muertos de las fuerzas iraquíes: la estimación más alta, del Modern War Institute de West Point; Irak no publicó un total. Estado Islámico perdió miles de combatientes. Murieron además entre 9000 y 11 000 civiles (Associated Press)."
+            }
+          }
+        }
+      ],
+      "events": [
+        {
+          "icon": "🕯️",
+          "date": "2017-03-17",
+          "text": { "en": "Air strike in al-Jadida: more than 100 civilians dead", "es": "Bombardeo en Al Yadida: más de 100 civiles muertos" },
+          "at": [43.1, 36.33]
+        },
+        {
+          "icon": "🕌",
+          "date": "2017-06-21",
+          "text": {
+            "en": "Islamic State blows up the al-Nuri mosque and its minaret",
+            "es": "Estado Islámico vuela la mezquita de Al Nuri y su minarete"
+          },
+          "at": [43.127, 36.343]
+        },
+        {
+          "icon": "🏳️",
+          "date": "2017-07-10",
+          "text": { "en": "The Iraqi government declares Mosul free", "es": "El Gobierno iraquí declara liberada Mosul" },
+          "at": [43.13, 36.34]
+        }
+      ],
+      "camera": { "lon": 43.0, "lat": 35.9, "zoom": 15.0 }
+    },
+    {
+      "date": "2023-03-20",
+      "title": { "en": "What the war cost", "es": "Lo que costó la guerra" },
+      "text": {
+        "en": "Nobody knows how many people died. Iraq Body Count has documented 200,000 to 227,000 civilians killed by violence since 2003. Surveys that estimate every extra death give much higher figures.",
+        "es": "Nadie sabe cuántas personas murieron. Iraq Body Count ha documentado entre 200 000 y 227 000 civiles muertos por la violencia desde 2003. Las encuestas que estiman todas las muertes adicionales dan cifras mucho mayores."
+      },
+      "details": {
+        "en": "Iraq Body Count, whose figures here are those of early 2026, adds up deaths reported by the press, hospitals and officials, and says that it misses many. Surveys instead question a sample of families and work out a total, so their margins are wide. One by the World Health Organization and Iraq's Health Ministry put violent deaths at 151,000 (between 104,000 and 223,000) up to June 2006. Another, in The Lancet, gave about 655,000 extra deaths for the same period; its methods were strongly criticised. A third, in 2013, estimated 405,000 extra deaths up to mid-2011, more than 60 per cent of them from violence, with a range from 48,000 to 751,000. Only old, abandoned chemical shells were found, no active weapons programme, and in 2016 a British public inquiry concluded that peaceful options had not been exhausted. Iraqis judge the war in many ways. A dictatorship fell, and the country holds elections. In 2019 young people filled the squares to demand jobs and honest government, and hundreds of protesters were killed.",
+        "es": "Iraq Body Count, con cifras aquí de comienzos de 2026, suma las muertes que recogen la prensa, los hospitales y las autoridades, y advierte que se le escapan muchas. Las encuestas preguntan a una muestra de familias y calculan un total, con márgenes amplios. Una de la Organización Mundial de la Salud y el Ministerio de Sanidad iraquí estimó 151 000 muertes violentas (entre 104 000 y 223 000) hasta junio de 2006. Otra, en The Lancet, dio unas 655 000 muertes adicionales en el mismo periodo; sus métodos fueron muy criticados. Una tercera, de 2013, calculó 405 000 muertes adicionales hasta mediados de 2011, más del 60 por ciento por violencia, con un margen de 48 000 a 751 000. Solo se hallaron viejos proyectiles químicos abandonados, ningún programa de armas activo, y en 2016 una investigación pública británica concluyó que no se habían agotado las vías pacíficas. Los iraquíes juzgan la guerra de muchas maneras. Cayó una dictadura, y el país celebra elecciones. En 2019, los jóvenes llenaron las plazas para exigir trabajo y un gobierno honrado, y cientos de manifestantes fueron asesinados."
+      },
+      "aftermath": true,
+      "control": { "is": null, "kurds": { "ref": "krg" }, "coalition": { "ref": "arab" } },
+      "events": [
+        {
+          "icon": "🏛️",
+          "date": "2015-02-28",
+          "text": { "en": "The National Museum in Baghdad reopens", "es": "Reabre el Museo Nacional de Bagdad" },
+          "at": [44.385, 33.328]
+        },
+        {
+          "icon": "📜",
+          "date": "2016-07-06",
+          "text": {
+            "en": "Britain's Iraq Inquiry: the war of 2003 was not a last resort",
+            "es": "Investigación británica sobre Irak: la guerra de 2003 no fue el último recurso"
+          }
+        },
+        {
+          "icon": "✊",
+          "date": "2019-10-01",
+          "text": { "en": "Mass protests begin in Baghdad and the south", "es": "Empiezan protestas masivas en Bagdad y el sur" },
+          "at": [44.4, 33.34]
+        }
+      ],
+      "camera": { "lon": 43.7, "lat": 33.2, "zoom": 7.0 }
+    }
+  ],
+  "outcome": {
+    "en": "The invasion ended Saddam Hussein's dictatorship and brought elections and a self-governing Kurdistan Region written into the constitution. It also broke the state, set armed groups against each other's communities and opened the way for Islamic State. The weapons that had been given as the reason for war were not there. Hundreds of thousands of Iraqis died and millions were uprooted, and trust in the governments that had made the case for war suffered in their own countries.",
+    "es": "La invasión acabó con la dictadura de Sadam Husein y trajo elecciones y una Región del Kurdistán autónoma, reconocida en la Constitución. También rompió el Estado, enfrentó a grupos armados que atacaban a la población del otro bando y abrió el camino al Estado Islámico. Las armas que se dieron como motivo de la guerra no estaban allí. Murieron cientos de miles de iraquíes y millones tuvieron que dejar sus casas, y los Gobiernos que habían defendido la guerra perdieron la confianza de muchos de sus propios ciudadanos."
+  },
+  "sources": [
+    { "title": "Iraq Body Count: Documented civilian deaths from violence", "url": "https://www.iraqbodycount.org/database/" },
+    { "title": "Iraq Body Count: Iraqi deaths from violence 2003-2011", "url": "https://www.iraqbodycount.org/analysis/numbers/2011/" },
+    {
+      "title": "Iraq Body Count: Civilian deaths in Falluja, April 2004",
+      "url": "https://www.iraqbodycount.org/analysis/reference/press-releases/9/"
+    },
+    {
+      "title": "World Health Organization, 2008: 151 000 violent Iraqi deaths since the 2003 invasion",
+      "url": "https://www.who.int/news/item/09-01-2008-new-study-estimates-151-000-violent-iraqi-deaths-since-2003-invasion"
+    },
+    {
+      "title": "PLOS Medicine, 2013: Mortality in Iraq associated with the 2003-2011 war and occupation",
+      "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1001533"
+    },
+    { "title": "Carl Conetta, 2003: The wages of war, Iraqi fatalities in the 2003 conflict", "url": "http://www.comw.org/pda/0310rm8.html" },
+    { "title": "Human Rights Watch, 2004: The road to Abu Ghraib", "url": "https://www.hrw.org/report/2004/06/08/road-abu-ghraib" },
+    {
+      "title": "Modern War Institute at West Point: Second battle of Fallujah",
+      "url": "https://mwi.westpoint.edu/urban-warfare-case-study-7-second-battle-of-fallujah/"
+    },
+    {
+      "title": "Modern War Institute at West Point: Battle of Mosul",
+      "url": "https://mwi.westpoint.edu/urban-warfare-project-case-study-2-battle-of-mosul/"
+    },
+    {
+      "title": "PBS NewsHour: AP finds thousands more civilians were killed in the Mosul battle",
+      "url": "https://www.pbs.org/newshour/show/thousands-more-civilians-were-killed-in-mosul-battle-than-official-tally-ap-finds"
+    },
+    { "title": "UN News, 2007: Over 34,000 civilians killed in Iraq in 2006", "url": "https://news.un.org/en/story/2007/01/205862" },
+    { "title": "UN News, 2016: UN commission of inquiry finds genocide against the Yazidis", "url": "https://news.un.org/en/story/2016/06/532312" },
+    {
+      "title": "PLOS Medicine, 2017: Mortality and kidnapping estimates for the Yazidi population",
+      "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1002297"
+    },
+    { "title": "UK Ministry of Defence: British fatalities, operations in Iraq", "url": "https://www.gov.uk/government/fields-of-operation/iraq" },
+    {
+      "title": "The Art Newspaper, 2022: The Iraq Museum in Baghdad reopens",
+      "url": "https://theartnewspaper.com/2022/03/11/iraq-museum-baghdad-reopens"
+    }
+  ]
+}

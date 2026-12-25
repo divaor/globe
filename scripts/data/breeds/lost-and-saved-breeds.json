@@ -1,0 +1,2603 @@
+{
+  "id": "lost-and-saved-breeds",
+  "name": {
+    "en": "Breeds lost and saved",
+    "es": "Razas perdidas y salvadas"
+  },
+  "icon": "🛟",
+  "era": "medieval",
+  "region": {
+    "en": "Britain and Europe, the Americas, Japan and the Pacific",
+    "es": "Gran Bretaña y Europa, América, Japón y el Pacífico"
+  },
+  "start": "1280",
+  "end": "2023",
+  "summary": {
+    "en": "A kind of dog vanishes when its work, its people or its fashion disappears. The turnspit lost its job to machines, the Old English Bulldog to a ban, and the native dogs of the Americas and the Pacific to conquest and settlers' dogs, while two World Wars nearly finished the Leonberger and the Akita. This is the story of what was lost, and of the breeders, scientists and communities who saved some dogs, found others again and recovered the history of the rest.",
+    "es": "Un tipo de perro desaparece cuando desaparecen su trabajo, su pueblo o su moda. El turnspit perdió su trabajo ante las máquinas, el antiguo bulldog inglés ante una prohibición, y los perros nativos de América y del Pacífico ante la conquista y los perros de los colonos, mientras dos guerras mundiales casi acabaron con el leonberger y el akita. Esta es la historia de lo que se perdió, y de los criadores, científicos y comunidades que salvaron a algunos perros, reencontraron a otros y recuperaron la historia de los demás."
+  },
+  "camera": {
+    "lon": -40,
+    "lat": 25,
+    "zoom": 1.5
+  },
+  "sides": [
+    {
+      "id": "native",
+      "name": {
+        "en": "Dogs that travelled with their peoples",
+        "es": "Perros que viajaron con sus pueblos"
+      },
+      "color": "#16a085"
+    },
+    {
+      "id": "settlers",
+      "name": {
+        "en": "European dogs arrive",
+        "es": "Llegan los perros europeos"
+      },
+      "color": "#c0392b"
+    },
+    {
+      "id": "oldblood",
+      "name": {
+        "en": "Old blood carried into new breeds",
+        "es": "Sangre antigua llevada a nuevas razas"
+      },
+      "color": "#2e6f9e"
+    },
+    {
+      "id": "search",
+      "name": {
+        "en": "Searches for the last dogs",
+        "es": "En busca de los últimos perros"
+      },
+      "color": "#d4a017"
+    }
+  ],
+  "steps": [
+    {
+      "date": "1280",
+      "title": {
+        "en": "Dogs in the voyaging canoes",
+        "es": "Perros en las canoas de travesía"
+      },
+      "text": {
+        "en": "Polynesian voyagers carried dogs, pigs and chickens across the Pacific. About 1280 the ancestors of Māori brought the kurī to Aotearoa New Zealand, at the southern end of Polynesia.",
+        "es": "Los navegantes polinesios llevaron perros, cerdos y gallinas a través del Pacífico. Hacia 1280, los antepasados de los maoríes llevaron el kurī a Aotearoa Nueva Zelanda, en el extremo sur de la Polinesia."
+      },
+      "details": {
+        "en": "Dogs reached the islands of the Pacific from Southeast Asia, and they travelled on with the people who settled the remote islands of eastern Polynesia. Not every canoe carried them: some islands never had dogs, and on others they died out. In Hawaiʻi the ʻīlio was fattened on poi and vegetables and eaten at feasts. Aotearoa, settled from eastern Polynesia in the late 1200s, received the kurī, a small, short-legged dog with a bushy tail. It was a companion and a helper in hunting birds, it was eaten, and its skin and hair were made into cloaks, kahu kurī, that were prized garments of chiefs. In 2015 scientists read the complete mitochondrial genomes of fourteen dogs whose teeth lay in an earth oven at Wairau Bar, one of the first settlements, and found only five closely related types: the founding dogs may have been very few. In the decades after Europeans and their dogs arrived, the kurī faded away.",
+        "es": "Los perros llegaron a las islas del Pacífico desde el Sudeste Asiático y siguieron viaje con los pueblos que poblaron las remotas islas de la Polinesia oriental. No todas las canoas los llevaban: algunas islas nunca tuvieron perros, y en otras se extinguieron. En Hawái el ʻīlio se engordaba con poi y vegetales y se comía en las fiestas. Aotearoa, poblada desde la Polinesia oriental a fines del siglo XIII, recibió el kurī, un perro pequeño, de patas cortas y cola espesa. Era compañía y ayudante en la caza de aves, se comía, y con su piel y su pelo se hacían capas, kahu kurī, que eran prendas preciadas de los jefes. En 2015 unos científicos leyeron los genomas mitocondriales completos de catorce perros cuyos dientes estaban en un horno de tierra de Wairau Bar, uno de los primeros asentamientos, y hallaron solo cinco tipos muy emparentados: los perros fundadores quizá fueron muy pocos. En las décadas que siguieron a la llegada de los europeos y sus perros, el kurī se fue perdiendo."
+      },
+      "camera": {
+        "lon": -172,
+        "lat": -10,
+        "zoom": 1.8
+      },
+      "moves": [
+        {
+          "side": "native",
+          "path": [
+            [
+              -159.78,
+              -21.23
+            ],
+            [
+              -165.0,
+              -26.0
+            ],
+            [
+              -172.0,
+              -31.0
+            ],
+            [
+              179.0,
+              -36.0
+            ],
+            [
+              179.6,
+              -38.0
+            ],
+            [
+              178.9,
+              -39.6
+            ],
+            [
+              177.8,
+              -40.9
+            ],
+            [
+              176.2,
+              -41.9
+            ],
+            [
+              174.9,
+              -41.75
+            ],
+            [
+              174.4,
+              -41.6
+            ],
+            [
+              174.08,
+              -41.51
+            ]
+          ],
+          "by": "sea",
+          "label": {
+            "en": "The kurī in the canoes to Aotearoa, about 1280",
+            "es": "El kurī en las canoas hacia Aotearoa, hacia 1280"
+          }
+        },
+        {
+          "side": "native",
+          "path": [
+            [
+              -149.5,
+              -17.4
+            ],
+            [
+              -150.5,
+              -5.0
+            ],
+            [
+              -153.0,
+              10.0
+            ],
+            [
+              -156.4,
+              19.0
+            ],
+            [
+              -157.9,
+              21.25
+            ]
+          ],
+          "by": "sea",
+          "label": {
+            "en": "Dogs with the voyagers to Hawaiʻi",
+            "es": "Perros con los navegantes hacia Hawái"
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "kuri",
+          "name": {
+            "en": "Kurī",
+            "es": "Kurī"
+          },
+          "at": [
+            175.5,
+            -39
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1280",
+          "until": "1860",
+          "place": {
+            "en": "Aotearoa New Zealand",
+            "es": "Aotearoa Nueva Zelanda"
+          },
+          "country": "NZL",
+          "text": {
+            "en": "The Polynesian dog of Aotearoa, brought by the ancestors of Māori about 1280. Small and bushy-tailed, it was kept, eaten and made into prized cloaks. It was gone by about the 1860s.",
+            "es": "El perro polinesio de Aotearoa, llevado por los antepasados de los maoríes hacia 1280. Pequeño y de cola espesa, se criaba, se comía y con él se hacían capas muy apreciadas. Desapareció hacia la década de 1860."
+          },
+          "details": {
+            "en": "Kurī lived in and around villages, and early European visitors wrote that they howled rather than barked. Dog-skin cloaks, made from strips of skin with the hair left on, were treasured and passed down in families, and dogs appear in Māori stories and proverbs. After Europeans arrived in the early 1800s, kurī bred with the newcomers' dogs and faded away as a type; the date is unclear, but by the 1860s writers spoke of them as gone. The word kurī is still used in Māori for a dog.",
+            "es": "Los kurī vivían en las aldeas y sus alrededores, y los primeros visitantes europeos escribieron que aullaban más que ladraban. Las capas de piel de perro, hechas con tiras de piel con el pelo puesto, eran tesoros que se heredaban en las familias, y los perros aparecen en relatos y proverbios maoríes. Tras la llegada de los europeos a comienzos del siglo XIX, los kurī se cruzaron con los perros de los recién llegados y se fueron perdiendo como tipo; la fecha no es clara, pero en la década de 1860 ya se hablaba de ellos como desaparecidos. En maorí la palabra kurī todavía significa perro."
+          },
+          "wiki": {
+            "en": "Kurī",
+            "es": "Kurī"
+          }
+        },
+        {
+          "id": "wairau-bar",
+          "name": {
+            "en": "Wairau Bar",
+            "es": "Wairau Bar"
+          },
+          "at": [
+            174.064,
+            -41.507
+          ],
+          "cat": "dog",
+          "type": "site",
+          "date": "1290",
+          "place": {
+            "en": "Mouth of the Wairau River, near Blenheim, Marlborough, New Zealand",
+            "es": "Desembocadura del río Wairau, cerca de Blenheim, Marlborough, Nueva Zelanda"
+          },
+          "country": "NZL",
+          "text": {
+            "en": "One of the first settlements in Aotearoa, on a gravel bar at the mouth of the Wairau River, lived in from the late 1200s. The bones of more than a dozen early dogs were found there.",
+            "es": "Uno de los primeros asentamientos de Aotearoa, en una barra de grava en la desembocadura del río Wairau, habitado desde fines del siglo XIII. Allí se hallaron los huesos de más de una docena de perros antiguos."
+          },
+          "details": {
+            "en": "Excavated from the 1940s, Wairau Bar has given the burials of early settlers, moa bones and eggs, and tools and ornaments in the style of tropical eastern Polynesia. In 2015 a team read the complete mitochondrial genomes of fourteen dogs whose teeth were found in one of its earth ovens, and found five closely related types, a sign that the first kurī came from a small group of dogs, perhaps on only a few canoes. The remains of the ancestors buried there were later returned to the Rangitāne iwi and reburied at the site.",
+            "es": "Excavado desde la década de 1940, Wairau Bar ha dado entierros de los primeros pobladores, huesos y huevos de moa, y herramientas y adornos al estilo de la Polinesia oriental tropical. En 2015 un equipo leyó los genomas mitocondriales completos de catorce perros cuyos dientes se hallaron en uno de sus hornos de tierra, y halló cinco tipos muy emparentados, señal de que los primeros kurī venían de un grupo pequeño de perros, quizá llegados en pocas canoas. Los restos de los antepasados enterrados allí se devolvieron después al iwi rangitāne y se volvieron a enterrar en el sitio."
+          },
+          "wiki": {
+            "en": "Wairau Bar",
+            "es": ""
+          }
+        },
+        {
+          "id": "hawaiian-poi-dog",
+          "name": {
+            "en": "Hawaiian Poi Dog",
+            "es": "Perro poi hawaiano"
+          },
+          "at": [
+            -157.98,
+            21.47
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1000",
+          "until": "1900",
+          "place": {
+            "en": "The Hawaiian Islands, United States",
+            "es": "Islas de Hawái, Estados Unidos"
+          },
+          "country": "USA",
+          "text": {
+            "en": "The ʻīlio of Hawaiʻi, a small, placid dog brought by Polynesian voyagers. Fed on poi and vegetables, it was eaten at feasts and kept as a companion. It vanished as a type by about 1900.",
+            "es": "El ʻīlio de Hawái, un perro pequeño y tranquilo llevado por los navegantes polinesios. Alimentado con poi y vegetales, se comía en las fiestas y se tenía como compañía. Desapareció como tipo hacia 1900."
+          },
+          "details": {
+            "en": "Hawaiians kept dogs in large numbers, raised them in their houses and offered them at temples; dog meat was a food of feasts, and dogs' teeth were strung by the hundred into ornaments worn on the legs of hula dancers. The dogs were short-legged and quiet, bred for an easy life rather than for hunting. After Captain Cook's ships arrived in 1778, new dogs came with every ship, and the ʻīlio mixed with them until no pure ones were left. Today 'poi dog' is a fond Hawaiian name for any mixed-breed dog.",
+            "es": "Los hawaianos tenían perros en gran número, los criaban en sus casas y los ofrecían en los templos; la carne de perro era comida de fiestas, y con dientes de perro, por cientos, se hacían adornos para las piernas de las bailarinas de hula. Eran perros de patas cortas y tranquilos, criados para una vida fácil más que para cazar. Tras la llegada de los barcos del capitán Cook en 1778, cada barco trajo perros nuevos, y el ʻīlio se mezcló con ellos hasta que no quedaron puros. Hoy en Hawái se llama poi dog, con cariño, a cualquier perro mestizo."
+          },
+          "wiki": {
+            "en": "Hawaiian Poi Dog",
+            "es": "Perro Poi hawaiano"
+          }
+        }
+      ]
+    },
+    {
+      "date": "1445",
+      "title": {
+        "en": "The white hound of the Talbots",
+        "es": "El sabueso blanco de los Talbot"
+      },
+      "text": {
+        "en": "In 1445 John Talbot, Earl of Shrewsbury, gave Margaret of Anjou a book in which his white hound appears beside him. The talbot, a slow scent hound, lived on in heraldry long after the hounds were gone.",
+        "es": "En 1445 John Talbot, conde de Shrewsbury, regaló a Margarita de Anjou un libro en el que su sabueso blanco aparece a su lado. El talbot, un sabueso lento de rastreo, siguió vivo en la heráldica mucho después de que los perros desaparecieran."
+      },
+      "details": {
+        "en": "Medieval English hunters prized slow, deep-voiced hounds that could follow an old scent for hours. The talbot, heavy and mostly white, was one of them; tradition says such hounds came with the Normans, and they were related to the St Hubert hounds of the Ardennes. John Talbot, the great English captain of the Hundred Years' War, bore the hound as his family's badge, and in the book of romances and chivalry he gave Margaret of Anjou on her marriage to Henry VI, a white talbot stands beside him as he kneels. The hound passed into coats of arms and gave its name to the many inns called The Talbot. As hunting sped up in the 1700s and the fox became the quarry, hunters bred faster hounds, and the talbot was crossed away; it had vanished by about 1800. Its blood is thought to live on in the Southern Hound and, through it, in later British hounds, though its exact place in the hounds' family tree is uncertain.",
+        "es": "Los cazadores ingleses medievales apreciaban los sabuesos lentos y de voz grave capaces de seguir un rastro viejo durante horas. El talbot, pesado y casi todo blanco, era uno de ellos; la tradición dice que esos sabuesos llegaron con los normandos, y estaban emparentados con los sabuesos de San Huberto, de las Ardenas. John Talbot, el gran capitán inglés de la guerra de los Cien Años, llevaba el sabueso como emblema de su familia, y en el libro de novelas de caballería que regaló a Margarita de Anjou cuando se casó con Enrique VI, un talbot blanco aparece junto a él, que está arrodillado. El sabueso pasó a los escudos de armas y dio nombre a las muchas posadas llamadas The Talbot. Cuando la caza se aceleró en el siglo XVIII y el zorro pasó a ser la presa, los cazadores criaron sabuesos más rápidos, y el talbot se diluyó en los cruces; hacia 1800 había desaparecido. Se cree que su sangre sigue viva en el Southern Hound y, a través de él, en sabuesos británicos posteriores, aunque su lugar exacto en el árbol de los sabuesos es incierto."
+      },
+      "camera": {
+        "lon": -1.2,
+        "lat": 51.5,
+        "zoom": 5.2
+      },
+      "places": [
+        {
+          "id": "talbot",
+          "name": {
+            "en": "Talbot",
+            "es": "Talbot"
+          },
+          "at": [
+            -2.75,
+            52.71
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1400",
+          "until": "1800",
+          "place": {
+            "en": "Medieval England; the badge of the Talbot earls of Shrewsbury",
+            "es": "Inglaterra medieval; emblema de los Talbot, condes de Shrewsbury"
+          },
+          "country": "GBR",
+          "text": {
+            "en": "A heavy, white, slow scent hound of medieval England, the badge of the Talbot family. Faster hounds replaced it, and it died out by about 1800.",
+            "es": "Un sabueso pesado, blanco y lento de la Inglaterra medieval, emblema de la familia Talbot. Lo reemplazaron sabuesos más rápidos y desapareció hacia 1800."
+          },
+          "details": {
+            "en": "What the talbot looked like is known mostly from pictures and heraldry: a big, white, heavy-headed hound with long ears and a deep chest. It was used as a lymer or tracking hound, working on a leash to find the deer before the hunt, and perhaps to follow people. In the 1700s, when fox hunting at a gallop became the fashion, it had no place left. Its name lives on in the inn signs of English towns.",
+            "es": "Cómo era el talbot se sabe sobre todo por cuadros y escudos: un sabueso grande, blanco, de cabeza pesada, orejas largas y pecho hondo. Se usaba como perro de traílla o de rastreo, que trabajaba con correa para hallar al ciervo antes de la cacería, y quizá para seguir a personas. En el siglo XVIII, cuando se impuso la caza del zorro al galope, ya no tuvo lugar. Su nombre sobrevive en los letreros de posadas de los pueblos ingleses."
+          },
+          "wiki": {
+            "en": "Talbot (dog breed)",
+            "es": "Talbot (perro)"
+          }
+        },
+        {
+          "id": "john-talbot-earl-of-shrewsbury",
+          "name": {
+            "en": "John Talbot, 1st Earl of Shrewsbury",
+            "es": "John Talbot, conde de Shrewsbury"
+          },
+          "at": [
+            -2.6852,
+            52.9703
+          ],
+          "cat": "dog",
+          "type": "person",
+          "date": "1442",
+          "life": [
+            "1387",
+            "1453-07-17"
+          ],
+          "place": {
+            "en": "Whitchurch, Shropshire, England, where he is buried",
+            "es": "Whitchurch, Shropshire, Inglaterra, donde está enterrado"
+          },
+          "country": "GBR",
+          "text": {
+            "en": "An English commander of the Hundred Years' War, made Earl of Shrewsbury in 1442 and killed at Castillon in 1453. The talbot hound was his family's badge.",
+            "es": "Un comandante inglés de la guerra de los Cien Años, nombrado conde de Shrewsbury en 1442 y muerto en Castillon en 1453. El sabueso talbot era el emblema de su familia."
+          },
+          "details": {
+            "en": "Talbot fought in France for most of his life and was feared and admired there; he was called 'the English Achilles'. He died in the last battle of the war, at Castillon in Gascony, and his body was later brought home and buried at Whitchurch in Shropshire. His heirs, the Earls of Shrewsbury, kept talbot hounds as the supporters of their coat of arms, so the white hound outlived both the man and the breed.",
+            "es": "Talbot combatió en Francia casi toda su vida, donde era temido y admirado; lo llamaban «el Aquiles inglés». Murió en la última batalla de la guerra, en Castillon, en Gascuña, y su cuerpo se llevó después a Inglaterra y se enterró en Whitchurch, en Shropshire. Sus herederos, los condes de Shrewsbury, mantuvieron a los sabuesos talbot como tenantes de su escudo, así que el sabueso blanco sobrevivió al hombre y a la raza."
+          },
+          "wiki": {
+            "en": "John Talbot, 1st Earl of Shrewsbury",
+            "es": "John Talbot, I conde de Shrewsbury"
+          }
+        },
+        {
+          "id": "talbot-shrewsbury-book",
+          "name": {
+            "en": "The Talbot Shrewsbury Book",
+            "es": "El libro de Talbot para Margarita de Anjou"
+          },
+          "at": [
+            1.0993,
+            49.4431
+          ],
+          "cat": "dog",
+          "type": "work",
+          "date": "1445",
+          "by": {
+            "en": "Illuminators of Rouen, for John Talbot",
+            "es": "Iluminadores de Rouen, para John Talbot"
+          },
+          "place": {
+            "en": "Made in Rouen, Normandy; now in the British Library, London",
+            "es": "Hecho en Rouen, Normandía; hoy en la Biblioteca Británica, Londres"
+          },
+          "country": "FRA",
+          "text": {
+            "en": "A great illuminated book that John Talbot gave Margaret of Anjou in 1445. Its opening picture shows Talbot kneeling before the queen, with a white talbot hound beside him.",
+            "es": "Un gran libro iluminado que John Talbot regaló a Margarita de Anjou en 1445. Su primera imagen muestra a Talbot arrodillado ante la reina, con un sabueso talbot blanco junto a él."
+          },
+          "details": {
+            "en": "Made in Rouen, then the English capital in Normandy, the book gathers French romances of Alexander and Charlemagne, Christine de Pizan's book on warfare and chivalry and the statutes of the Order of the Garter, with many painted pictures. It was a wedding gift for the young French bride of Henry VI. Now in the British Library, it holds one of the clearest pictures of a talbot from the time when such hounds still hunted.",
+            "es": "Hecho en Rouen, entonces la capital inglesa en Normandía, el libro reúne novelas francesas de Alejandro y Carlomagno, el libro de Christine de Pizan sobre la guerra y la caballería y los estatutos de la Orden de la Jarretera, con muchas imágenes pintadas. Fue un regalo de bodas para la joven esposa francesa de Enrique VI. Hoy en la Biblioteca Británica, guarda una de las imágenes más claras de un talbot de la época en que esos sabuesos todavía cazaban."
+          },
+          "wiki": {
+            "en": "Talbot Shrewsbury Book",
+            "es": ""
+          }
+        },
+        {
+          "id": "southern-hound",
+          "name": {
+            "en": "Southern Hound",
+            "es": "Southern hound"
+          },
+          "at": [
+            -2.5,
+            51
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1600",
+          "until": "1880",
+          "place": {
+            "en": "Southern England and the West Country",
+            "es": "Sur de Inglaterra y el West Country"
+          },
+          "country": "GBR",
+          "text": {
+            "en": "A big, long-eared, deep-voiced scent hound of southern England, slow but with a superb nose. It died out in the 1800s, but its blood runs in the Beagle, the Harrier and the Otterhound.",
+            "es": "Un sabueso de rastreo grande, de orejas largas y voz grave, del sur de Inglaterra, lento pero de olfato excelente. Desapareció en el siglo XIX, pero su sangre corre en el beagle, el harrier y el otterhound."
+          },
+          "details": {
+            "en": "Hunters on foot or on slow horses followed the Southern Hound after hares and deer, enjoying its ringing voice as much as its nose, and many writers saw it as the talbot's heir. When fox hunting at a gallop came into fashion in the 1700s, faster foxhounds took its place, and it lingered only in a few old-fashioned packs until it disappeared in the 1800s. Emigrants took hounds of this kind to America, where they went into the coonhounds and other American hounds.",
+            "es": "Los cazadores a pie o en caballos lentos seguían al Southern Hound tras liebres y ciervos, y disfrutaban tanto de su voz sonora como de su olfato; muchos autores lo vieron como heredero del talbot. Cuando en el siglo XVIII se puso de moda la caza del zorro al galope, los foxhounds, más rápidos, ocuparon su lugar, y solo quedó en algunas jaurías anticuadas hasta que desapareció en el siglo XIX. Los emigrantes llevaron sabuesos de este tipo a América, donde pasaron a los coonhounds y otros sabuesos estadounidenses."
+          },
+          "wiki": {
+            "en": "Southern Hound",
+            "es": "Southern hound"
+          }
+        }
+      ]
+    },
+    {
+      "date": "1493-11",
+      "title": {
+        "en": "Dogs of the conquerors",
+        "es": "Los perros de los conquistadores"
+      },
+      "text": {
+        "en": "In November 1493 Columbus's second voyage landed mastiffs and greyhounds on Hispaniola. Over the following centuries European dogs all but replaced the native dogs of the Americas.",
+        "es": "En noviembre de 1493 el segundo viaje de Colón desembarcó mastines y lebreles en La Española. En los siglos siguientes, los perros europeos reemplazaron casi por completo a los perros nativos de América."
+      },
+      "details": {
+        "en": "The native dogs of the Americas descended from dogs that came from Siberia with the first peoples, and over thousands of years they took many forms: the hairless dogs of Mexico and Peru, the little techichi, the woolly dogs of the Salish, the sled dogs of the Arctic. Columbus brought about twenty mastiffs and greyhounds on his second voyage, and the Spanish soon used such dogs as weapons against the Taíno and later against peoples across the continent. Settlers' dogs followed in every colony. When scientists compared ancient and modern dogs in 2018, they found that almost nothing of the old American lineages survives in today's dogs. They were replaced through war, epidemics and hunger, the loss of Native land and ways of life, and crossing with European dogs. The strangest survivor is a contagious cancer of dogs, whose cells come from a dog closely related to the ancient dogs of the Americas.",
+        "es": "Los perros nativos de América descendían de perros que llegaron desde Siberia con los primeros pueblos, y en miles de años adoptaron muchas formas: los perros sin pelo de México y el Perú, el pequeño techichi, los perros lanudos de los salish, los perros de trineo del Ártico. Colón llevó unos veinte mastines y lebreles en su segundo viaje, y los españoles pronto usaron esos perros como armas contra los taínos y luego contra pueblos de todo el continente. Los perros de los colonos llegaron con cada colonia. Cuando unos científicos compararon perros antiguos y modernos en 2018, hallaron que casi nada de los antiguos linajes americanos sobrevive en los perros actuales. Fueron reemplazados por la guerra, las epidemias y el hambre, la pérdida de las tierras y los modos de vida indígenas, y los cruces con perros europeos. El sobreviviente más extraño es un cáncer contagioso de los perros, cuyas células vienen de un perro muy emparentado con los antiguos perros de América."
+      },
+      "camera": {
+        "lon": -50,
+        "lat": 25,
+        "zoom": 2.2
+      },
+      "moves": [
+        {
+          "side": "settlers",
+          "path": [
+            [
+              -6.3,
+              36.5
+            ],
+            [
+              -9.5,
+              34.5
+            ],
+            [
+              -17.0,
+              28.0
+            ],
+            [
+              -30.0,
+              22.0
+            ],
+            [
+              -50.0,
+              17.0
+            ],
+            [
+              -60.8,
+              15.6
+            ],
+            [
+              -61.2,
+              15.75
+            ],
+            [
+              -62.5,
+              16.3
+            ],
+            [
+              -64.5,
+              17.3
+            ],
+            [
+              -66.5,
+              17.75
+            ],
+            [
+              -67.5,
+              17.8
+            ],
+            [
+              -67.9,
+              18.6
+            ],
+            [
+              -68.3,
+              19.1
+            ],
+            [
+              -69.1,
+              19.5
+            ],
+            [
+              -70.0,
+              19.85
+            ],
+            [
+              -70.7,
+              20.0
+            ],
+            [
+              -71.08,
+              19.92
+            ]
+          ],
+          "by": "sea",
+          "label": {
+            "en": "Columbus's second voyage, with mastiffs and greyhounds, 1493",
+            "es": "El segundo viaje de Colón, con mastines y lebreles, 1493"
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "la-isabela",
+          "name": {
+            "en": "La Isabela",
+            "es": "La Isabela"
+          },
+          "at": [
+            -71.0797,
+            19.8885
+          ],
+          "cat": "dog",
+          "type": "site",
+          "date": "1494-01-06",
+          "place": {
+            "en": "La Isabela, Puerto Plata, Dominican Republic",
+            "es": "La Isabela, Puerto Plata, República Dominicana"
+          },
+          "country": "DOM",
+          "text": {
+            "en": "The first Spanish town in the Americas, founded by Columbus on the north coast of Hispaniola in January 1494. The dogs of the second voyage came ashore with its settlers.",
+            "es": "La primera ciudad española en América, fundada por Colón en la costa norte de La Española en enero de 1494. Los perros del segundo viaje desembarcaron con sus pobladores."
+          },
+          "details": {
+            "en": "Columbus's second fleet of seventeen ships carried some 1,200 men, with horses, pigs, cattle, seeds and dogs, to found a colony. La Isabela was built on a bluff above the sea, but disease, hunger and conflict with the Taíno drove the settlers away, and within a few years it was abandoned for Santo Domingo. Archaeologists have excavated its houses, church and storehouse, and it is now a national park. From Hispaniola, Spanish dogs spread with each conquest to the islands and the mainland.",
+            "es": "La segunda flota de Colón, de diecisiete barcos, llevó unos 1200 hombres, con caballos, cerdos, vacas, semillas y perros, para fundar una colonia. La Isabela se levantó sobre una barranca frente al mar, pero las enfermedades, el hambre y el conflicto con los taínos ahuyentaron a los pobladores, y en pocos años se abandonó por Santo Domingo. Los arqueólogos excavaron sus casas, su iglesia y su almacén, y hoy es un parque nacional. Desde La Española, los perros españoles se extendieron con cada conquista a las islas y al continente."
+          },
+          "wiki": {
+            "en": "La Isabela",
+            "es": "La Isabela"
+          }
+        },
+        {
+          "id": "techichi",
+          "name": {
+            "en": "Techichi",
+            "es": "Techichi"
+          },
+          "at": [
+            -99.34,
+            20.06
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "900",
+          "until": "1600",
+          "place": {
+            "en": "Central and western Mexico (Tula, the Toltec capital)",
+            "es": "Centro y occidente de México (Tula, la capital tolteca)"
+          },
+          "country": "MEX",
+          "text": {
+            "en": "A small, short-legged dog of ancient Mexico, kept and often eaten by the peoples of the west and the centre, the Toltecs of Tula and later the Aztecs. It died out as a type after the Conquest.",
+            "es": "Un perrito de patas cortas del México antiguo, que criaban y a menudo comían los pueblos del occidente y del centro, los toltecas de Tula y luego los mexicas. Desapareció como tipo después de la Conquista."
+          },
+          "details": {
+            "en": "In the shaft tombs of Colima, from about 300 BC to AD 300, people buried hundreds of clay figures of fat, round little dogs, perhaps as guides for the dead and perhaps because dogs were raised for feasts. Later writers linked the name techichi with the Toltecs of Tula, about AD 900 to 1150. Hernán Cortés saw small dogs raised for eating sold at the great market of Tenochtitlan in 1519. After the Conquest, famine, Spanish settlers and their dogs made the old small dogs vanish as a type. Whether the techichi was a breed in the modern sense is doubtful, but some of its blood survives in the Chihuahua.",
+            "es": "En las tumbas de tiro de Colima, de hacia el 300 a. C. al 300 d. C., se enterraron cientos de figuras de barro de perritos gordos y redondos, quizá como guías de los muertos y quizá porque los perros se criaban para los banquetes. Autores posteriores relacionaron el nombre techichi con los toltecas de Tula, hacia el 900 al 1150 d. C. Hernán Cortés vio perritos criados para comer en venta en el gran mercado de Tenochtitlan en 1519. Después de la Conquista, el hambre, los colonos españoles y sus perros hicieron desaparecer a los antiguos perritos como tipo. Es dudoso que el techichi fuera una raza en el sentido moderno, pero algo de su sangre sobrevive en el chihuahua."
+          },
+          "wiki": {
+            "en": "Techichi",
+            "es": ""
+          }
+        },
+        {
+          "id": "leathlobhair-2018",
+          "name": {
+            "en": "The dogs of the Americas study (2018)",
+            "es": "El estudio de los perros de América (2018)"
+          },
+          "at": [
+            0.1149,
+            52.2043
+          ],
+          "cat": "dog",
+          "type": "work",
+          "date": "2018",
+          "by": {
+            "en": "Máire Ní Leathlobhair, Angela Perri, Laurent Frantz and colleagues",
+            "es": "Máire Ní Leathlobhair, Angela Perri, Laurent Frantz y sus colegas"
+          },
+          "place": {
+            "en": "University of Cambridge, England",
+            "es": "Universidad de Cambridge, Inglaterra"
+          },
+          "country": "GBR",
+          "text": {
+            "en": "A 2018 study in Science of 71 ancient American dogs. They came from Siberia and almost vanished after European contact; their closest living relative is a contagious dog cancer.",
+            "es": "Un estudio de 2018 en la revista Science sobre 71 perros americanos antiguos. Venían de Siberia y casi desaparecieron tras el contacto europeo; su pariente vivo más cercano es un cáncer contagioso de los perros."
+          },
+          "details": {
+            "en": "All the American dogs from before contact formed one line, which had split from Siberian dogs about 15,600 years ago. Within a few centuries of 1492 almost no trace of them remained in living dogs, which descend from dogs brought from Europe; the reasons are still unclear, perhaps disease and the persecution of Native peoples' dogs. Their closest living relative turned out to be the canine transmissible venereal tumour, a cancer passed between dogs, which began in a single dog about 8,000 years ago and has spread around the world.",
+            "es": "Todos los perros americanos anteriores al contacto formaban un solo linaje, que se había separado de los perros siberianos hace unos 15 600 años. Pocos siglos después de 1492 casi no quedaba rastro de ellos en los perros actuales, que descienden de perros traídos de Europa; las causas aún no están claras, quizá las enfermedades y la persecución de los perros de los pueblos indígenas. Su pariente vivo más cercano resultó ser el tumor venéreo transmisible canino, un cáncer que se contagia entre perros, que nació en un solo perro hace unos 8000 años y se ha extendido por todo el mundo."
+          },
+          "wiki": {
+            "en": "Canine transmissible venereal tumor",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1570",
+      "title": {
+        "en": "The dog in the wheel",
+        "es": "El perro de la rueda"
+      },
+      "text": {
+        "en": "In 1570 John Caius listed the turnspit among the dogs of England: a small dog that ran in a wheel to turn the roasting spit. For three centuries such dogs worked in British kitchens.",
+        "es": "En 1570 John Caius incluyó al turnspit entre los perros de Inglaterra: un perro pequeño que corría dentro de una rueda para hacer girar el asador. Durante tres siglos esos perros trabajaron en las cocinas británicas."
+      },
+      "details": {
+        "en": "Before ovens, meat was roasted on a spit in front of an open fire, and someone had to turn it for hours. In many British kitchens that someone was a dog: a small, long-bodied, short-legged animal that ran inside a wooden wheel fixed high on the wall, linked by a belt or chain to the spit. John Caius listed the turnspit among the working curs in his book on English dogs, and by the 1700s it was a type of its own, often crooked-legged and heavy-headed. The work was hot and hard, and dogs worked in shifts; stories say they were taken to church on Sundays to warm their owners' feet. In the 1800s cheap clockwork spit-jacks and then kitchen ranges replaced them, and no one wanted these plain, crooked-legged dogs as pets. By about 1900 they were gone, the clearest case of a breed that died with its job.",
+        "es": "Antes de los hornos, la carne se asaba en un espetón frente al fuego abierto, y alguien tenía que hacerlo girar durante horas. En muchas cocinas británicas ese alguien era un perro: un animal pequeño, de cuerpo largo y patas cortas, que corría dentro de una rueda de madera fija en lo alto de la pared, unida por una correa o una cadena al asador. John Caius incluyó al turnspit entre los perros de trabajo en su libro sobre los perros ingleses, y en el siglo XVIII ya era un tipo propio, a menudo de patas torcidas y cabeza pesada. El trabajo era caluroso y duro, y los perros trabajaban por turnos; se cuenta que los domingos los llevaban a la iglesia para calentar los pies de sus dueños. En el siglo XIX los reemplazaron mecanismos de relojería baratos y luego las cocinas de hierro, y nadie quiso como mascotas a esos perros sencillos y de patas torcidas. Hacia 1900 ya no quedaban, el caso más claro de una raza que murió con su trabajo."
+      },
+      "camera": {
+        "lon": -2,
+        "lat": 52,
+        "zoom": 6
+      },
+      "places": [
+        {
+          "id": "turnspit-dog",
+          "name": {
+            "en": "Turnspit Dog",
+            "es": "Perro turnspit"
+          },
+          "at": [
+            -3.02,
+            51.82
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1570",
+          "until": "1900",
+          "place": {
+            "en": "Kitchens across Britain; the last stuffed one is at Abergavenny, Wales",
+            "es": "Cocinas de toda Gran Bretaña; el último ejemplar disecado está en Abergavenny, Gales"
+          },
+          "country": "GBR",
+          "text": {
+            "en": "A small, long-bodied kitchen dog that ran inside a wheel on the wall to turn meat roasting over the fire. Recorded from 1570, it died out by about 1900.",
+            "es": "Un perro de cocina pequeño y de cuerpo largo que corría dentro de una rueda en la pared para hacer girar la carne que se asaba al fuego. Registrado desde 1570, desapareció hacia 1900."
+          },
+          "details": {
+            "en": "Turnspits were bred for their work, not their looks: short, often crooked legs and a long back. Writers of the 1700s and 1800s found them in inns and great houses across Britain, and the engraver Thomas Bewick drew one for his history of four-footed animals in 1790. They were so tied to the kitchen that their Latin name, given by Caius, meant 'spit-turner'. When machines took the job, the dogs were not kept for anything else, and they vanished almost without notice.",
+            "es": "Los turnspit se criaban por su trabajo, no por su aspecto: patas cortas, a menudo torcidas, y lomo largo. Autores de los siglos XVIII y XIX los vieron en posadas y grandes casas de toda Gran Bretaña, y el grabador Thomas Bewick dibujó uno para su historia de los cuadrúpedos en 1790. Estaban tan ligados a la cocina que su nombre latino, puesto por Caius, significaba «el que gira el asador». Cuando las máquinas les quitaron el trabajo, no se los conservó para nada más, y desaparecieron casi sin que nadie lo notara."
+          },
+          "wiki": {
+            "en": "Turnspit dog",
+            "es": "Turnspit (perro)"
+          }
+        },
+        {
+          "id": "abergavenny-museum",
+          "name": {
+            "en": "Abergavenny Museum and Whiskey the turnspit",
+            "es": "El museo de Abergavenny y Whiskey, el turnspit"
+          },
+          "at": [
+            -3.0167,
+            51.8196
+          ],
+          "cat": "dog",
+          "type": "institution",
+          "date": "1959",
+          "place": {
+            "en": "Abergavenny Castle, Monmouthshire, Wales",
+            "es": "Castillo de Abergavenny, Monmouthshire, Gales"
+          },
+          "country": "GBR",
+          "text": {
+            "en": "The town museum in the grounds of Abergavenny Castle keeps Whiskey, the only known stuffed turnspit dog, the last physical trace of the breed.",
+            "es": "El museo de la ciudad, en el recinto del castillo de Abergavenny, guarda a Whiskey, el único perro turnspit disecado que se conoce, el último rastro físico de la raza."
+          },
+          "details": {
+            "en": "Whiskey is a small dog with a long back, short legs and a curled tail, shown in the museum's display of an old Welsh kitchen. Little is recorded of his life or of when he was preserved. He has become the face of a forgotten working dog: writers on lost breeds, and visitors from far away, come to see him, and he is often shown beside a spit wheel like the one his kind once turned.",
+            "es": "Whiskey es un perro pequeño de lomo largo, patas cortas y cola enroscada, que se exhibe en la muestra de una antigua cocina galesa del museo. Poco se sabe de su vida o de cuándo se lo disecó. Se ha convertido en el rostro de un perro de trabajo olvidado: autores que escriben sobre razas perdidas, y visitantes de lejos, vienen a verlo, y a menudo se lo muestra junto a una rueda de asador como la que hacían girar los de su tipo."
+          },
+          "wiki": {
+            "en": "Abergavenny Museum",
+            "es": ""
+          }
+        },
+        {
+          "id": "of-englishe-dogges",
+          "name": {
+            "en": "Of Englishe Dogges (De Canibus Britannicis)",
+            "es": "De los perros ingleses (De Canibus Britannicis)"
+          },
+          "type": "work",
+          "cat": "dog",
+          "at": [
+            -0.099,
+            51.5138
+          ],
+          "date": "1570",
+          "country": "GBR",
+          "place": {
+            "en": "London, England (by John Caius of Gonville and Caius College, Cambridge)",
+            "es": "Londres, Inglaterra (obra de John Caius, del Gonville and Caius College de Cambridge)"
+          },
+          "by": {
+            "en": "John Caius (translated by Abraham Fleming)",
+            "es": "John Caius (traducido por Abraham Fleming)"
+          },
+          "text": {
+            "en": "John Caius's book on the dogs of Britain, written in Latin in 1570 and put into English in 1576. Among the humble 'curs' it lists the turnspit, the first clear record of the kitchen dog.",
+            "es": "El libro de John Caius sobre los perros de Gran Bretaña, escrito en latín en 1570 y traducido al inglés en 1576. Entre los humildes «perros corrientes» incluye al turnspit, el primer registro claro del perro de cocina."
+          },
+          "details": {
+            "en": "Caius, a Cambridge physician, wrote the book for the Swiss naturalist Conrad Gessner, and sorted the dogs of England into three ranks: the 'gentle' dogs that served the hunt and the lady's lap, the 'homely' dogs of the shepherd and the watch, and the 'curs', the mongrel dogs of no breeding. Among the curs he put the turnspit, which he called in Latin veruversator, the spit-turner, a dog so used to its wheel that it went to work without being told. Abraham Fleming's English version of 1576 made the book the first guide to the dogs of England.",
+            "es": "Caius, médico de Cambridge, escribió el libro para el naturalista suizo Conrad Gessner, y ordenó a los perros de Inglaterra en tres rangos: los perros «nobles», que servían a la caza y al regazo de las damas; los perros «domésticos» del pastor y la guardia; y los «perros corrientes», mestizos sin crianza. Entre estos últimos puso al turnspit, al que llamó en latín veruversator, el que gira el asador, un perro tan acostumbrado a su rueda que se ponía a trabajar sin que se lo ordenaran. La versión inglesa de Abraham Fleming, de 1576, hizo del libro la primera guía de los perros de Inglaterra."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Latin original",
+                "es": "Original en latín"
+              },
+              "value": {
+                "en": "De Canibus Britannicis, 1570",
+                "es": "De Canibus Britannicis, de 1570"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "John Caius",
+            "es": "John Caius"
+          }
+        }
+      ]
+    },
+    {
+      "date": "1829",
+      "title": {
+        "en": "A hunting dog of the north",
+        "es": "Un perro de caza del norte"
+      },
+      "text": {
+        "en": "In 1829 the naturalist John Richardson described the dog of the Hare people around Great Bear Lake, a light hunter that ran down moose on crusted snow. Within fifty years it was gone.",
+        "es": "En 1829 el naturalista John Richardson describió el perro del pueblo hare, en torno al Gran Lago del Oso: un cazador liviano que alcanzaba alces sobre la nieve endurecida. En cincuenta años desapareció."
+      },
+      "details": {
+        "en": "European explorers of the early 1800s recorded dogs that Indigenous peoples had kept for generations, often not long before those dogs vanished. On John Franklin's second Arctic expedition, which wintered at Fort Franklin on Great Bear Lake in 1825–27, the surgeon and naturalist John Richardson studied the dog of the Dene people whom fur traders called the Hare Indians, after the snowshoe hares they lived on; today they are the K'asho Got'ine and their Sahtú Dene neighbours. It was a slender, fox-like dog with pricked ears and a bushy tail, too light to pull heavy loads but fast on the crust of deep snow, where moose and caribou broke through and could be overtaken. Richardson described the type in 1829. As the fur trade brought bigger sled dogs and settlers' dogs down the Mackenzie River, the Hare people's dogs were crossed with them, and by the late 1800s the type had disappeared. A few skins and drawings are all that remain.",
+        "es": "Los exploradores europeos de comienzos del siglo XIX registraron perros que los pueblos indígenas tenían desde hacía generaciones, a menudo poco antes de que esos perros desaparecieran. En la segunda expedición ártica de John Franklin, que invernó en Fort Franklin, a orillas del Gran Lago del Oso, en 1825-1827, el cirujano y naturalista John Richardson estudió el perro del pueblo dene al que los comerciantes de pieles llamaban indios hare (liebre), por las liebres americanas de las que vivían; hoy son los k'asho got'ine y sus vecinos sahtú dene. Era un perro esbelto, parecido a un zorro, de orejas erguidas y cola espesa, demasiado liviano para tirar de cargas pesadas pero veloz sobre la costra de la nieve profunda, donde alces y caribúes se hundían y podían ser alcanzados. Richardson describió el tipo en 1829. Cuando el comercio de pieles llevó por el río Mackenzie perros de trineo más grandes y perros de colonos, los perros del pueblo hare se cruzaron con ellos, y a fines del siglo XIX el tipo había desaparecido. Solo quedan algunas pieles y dibujos."
+      },
+      "camera": {
+        "lon": -110,
+        "lat": 60,
+        "zoom": 2.6
+      },
+      "places": [
+        {
+          "id": "hare-indian-dog",
+          "name": {
+            "en": "Hare Indian Dog",
+            "es": "Perro de los indios hare"
+          },
+          "at": [
+            -123.43,
+            65.19
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1826",
+          "until": "1880",
+          "place": {
+            "en": "Great Bear Lake, Northwest Territories, Canada",
+            "es": "Gran Lago del Oso, Territorios del Noroeste, Canadá"
+          },
+          "country": "CAN",
+          "text": {
+            "en": "A slender, coyote-like hunting dog of the Sahtú Dene around Great Bear Lake, described by John Richardson in 1829. It was crossed away and lost by the late 1800s.",
+            "es": "Un perro de caza esbelto, parecido al coyote, de los sahtú dene del Gran Lago del Oso, descrito por John Richardson en 1829. Se diluyó en los cruces y se perdió a fines del siglo XIX."
+          },
+          "details": {
+            "en": "Richardson wrote that the dogs were gentle and playful at home, and that they were used not for hauling but for hunting: light enough to run on the crust of deep snow, where moose and caribou broke through and could be overtaken. Some naturalists thought it was a tamed coyote, or a cross with one, but there is no proof. As the fur trade brought sled dogs and settlers' dogs into the Mackenzie country, the Hare Indian dog mixed with them and vanished as a type. A few skins and old pictures survive.",
+            "es": "Richardson escribió que en casa estos perros eran mansos y juguetones, y que no se usaban para tirar sino para cazar: eran tan livianos que corrían sobre la costra de la nieve profunda, donde alces y caribúes se hundían y podían ser alcanzados. Algunos naturalistas pensaron que era un coyote domado, o una cruza con él, pero no hay pruebas. Cuando el comercio de pieles llevó perros de trineo y de colonos a la región del Mackenzie, el perro de los indios hare se mezcló con ellos y desapareció como tipo. Quedan algunas pieles y dibujos antiguos."
+          },
+          "wiki": {
+            "en": "Hare Indian Dog",
+            "es": ""
+          }
+        },
+        {
+          "id": "fort-good-hope",
+          "name": {
+            "en": "Fort Good Hope",
+            "es": "Fort Good Hope"
+          },
+          "at": [
+            -128.6333,
+            66.2567
+          ],
+          "cat": "dog",
+          "type": "place",
+          "date": "1805",
+          "place": {
+            "en": "Fort Good Hope, on the Mackenzie River, Northwest Territories, Canada",
+            "es": "Fort Good Hope, a orillas del río Mackenzie, Territorios del Noroeste, Canadá"
+          },
+          "country": "CAN",
+          "text": {
+            "en": "A fur-trade post on the Mackenzie River, first founded in 1805, where the Hare people traded their furs. Traders, their goods and their dogs came north through posts like it.",
+            "es": "Un puesto del comercio de pieles a orillas del río Mackenzie, fundado por primera vez en 1805, donde el pueblo hare cambiaba sus pieles. Por puestos como este llegaron al norte los comerciantes, sus mercancías y sus perros."
+          },
+          "details": {
+            "en": "The North West Company opened the post in 1805, and the Hudson's Bay Company ran it after the two companies merged in 1821. The Hare people brought marten and other furs and took home guns, tea, cloth and metal tools. The trade tied the Dene to a wider world, and with traders and missionaries came new diseases and new dogs that changed the old ways. Today Fort Good Hope is a Dene community, home of the K'asho Got'ine, and its church of Our Lady of Good Hope, painted inside by the missionary Émile Petitot, is a national historic site.",
+            "es": "La Compañía del Noroeste abrió el puesto en 1805, y la Compañía de la Bahía de Hudson lo dirigió después de que ambas compañías se fusionaran en 1821. El pueblo hare traía martas y otras pieles y se llevaba armas, té, telas y herramientas de metal. El comercio unió a los dene con un mundo más amplio, y con los comerciantes y los misioneros llegaron nuevas enfermedades y nuevos perros que cambiaron las antiguas costumbres. Hoy Fort Good Hope es una comunidad dene, hogar de los k'asho got'ine, y su iglesia de Nuestra Señora de la Buena Esperanza, pintada por dentro por el misionero Émile Petitot, es un sitio histórico nacional."
+          },
+          "wiki": {
+            "en": "Fort Good Hope",
+            "es": ""
+          }
+        },
+        {
+          "id": "fauna-boreali-americana",
+          "name": {
+            "en": "Fauna Boreali-Americana",
+            "es": "Fauna Boreali-Americana"
+          },
+          "at": [
+            -0.142,
+            51.5087
+          ],
+          "cat": "dog",
+          "type": "work",
+          "date": "1829",
+          "by": {
+            "en": "John Richardson",
+            "es": "John Richardson"
+          },
+          "place": {
+            "en": "London, England",
+            "es": "Londres, Inglaterra"
+          },
+          "country": "GBR",
+          "text": {
+            "en": "John Richardson's survey of the animals of northern British America, published in London from 1829. Its first volume, on mammals, describes the dogs of the region's peoples.",
+            "es": "El estudio de John Richardson sobre los animales del norte de la América británica, publicado en Londres desde 1829. Su primer tomo, sobre los mamíferos, describe los perros de los pueblos de la región."
+          },
+          "details": {
+            "en": "Richardson, a Scottish naval surgeon, gathered specimens and notes on Franklin's two overland Arctic expeditions, of 1819–22 and 1825–27. The first volume of the Fauna, on the mammals, appeared in 1829 and set the Hare Indian dog beside the wolves and foxes of the north; later volumes covered birds, fishes and insects. It remains a key record of the animals, and the dogs, of the far north before the fur trade and settlement changed them.",
+            "es": "Richardson, un cirujano naval escocés, reunió ejemplares y notas en las dos expediciones árticas por tierra de Franklin, de 1819-1822 y 1825-1827. El primer tomo de la Fauna, sobre los mamíferos, salió en 1829 y puso al perro de los indios hare junto a los lobos y zorros del norte; los tomos siguientes trataron de aves, peces e insectos. Sigue siendo un registro clave de los animales, y de los perros, del lejano norte antes de que el comercio de pieles y la colonización los cambiaran."
+          },
+          "wiki": {
+            "en": "John Richardson (naturalist)",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1835-09-09",
+      "title": {
+        "en": "The end of bull-baiting",
+        "es": "El fin de las peleas con toros"
+      },
+      "text": {
+        "en": "In 1835 Parliament banned bull-baiting. The Old English Bulldog, bred to seize a bull by the nose, lost its job, and within a few decades the old type was gone.",
+        "es": "En 1835 el Parlamento prohibió las peleas de perros con toros. El antiguo bulldog inglés, criado para morder al toro por el hocico, perdió su trabajo, y en pocas décadas el tipo antiguo desapareció."
+      },
+      "details": {
+        "en": "For centuries English towns held bull-baitings at fairs and holidays: a bull was tied to a stake and dogs were set on it one by one, the best of them creeping low to seize the bull's nose and hold on. The bulldog of this sport was taller, longer-legged and more athletic than the Bulldog of today, bred for courage and grip. Stamford, in Lincolnshire, held a yearly bull-running through its streets, by tradition since the 1200s, in which townsmen and dogs chased a bull. Reformers attacked baiting for decades, and the Cruelty to Animals Act of 1835 outlawed it; Stamford's bull-running ended in 1839, after troops and special constables were sent. Some baiting dogs were crossed with terriers for illegal dogfights, and others became the foundation of the show Bulldog, bred from the 1860s for a massive head and a short face. The old athletic type died out by the mid-1800s, and modern breeders in America have tried to recreate it.",
+        "es": "Durante siglos, los pueblos ingleses organizaron peleas de perros con toros en ferias y fiestas: se ataba un toro a una estaca y se le soltaban perros uno por uno; los mejores avanzaban agachados, le mordían el hocico y no lo soltaban. El bulldog de este deporte era más alto, de patas más largas y más atlético que el bulldog actual, criado por su valor y su mordida. Stamford, en Lincolnshire, celebraba cada año una corrida de toros por sus calles, según la tradición desde el siglo XIII, en la que vecinos y perros perseguían a un toro. Los reformistas atacaron estas peleas durante décadas, y la Ley de Crueldad contra los Animales de 1835 las prohibió; la corrida de Stamford terminó en 1839, después de que se enviaran soldados y policías especiales. Algunos perros de pelea se cruzaron con terriers para peleas de perros ilegales, y otros fueron la base del bulldog de exposición, criado desde la década de 1860 para tener una cabeza enorme y una cara corta. El tipo antiguo y atlético desapareció a mediados del siglo XIX, y criadores modernos de Estados Unidos intentaron recrearlo."
+      },
+      "camera": {
+        "lon": -40,
+        "lat": 47,
+        "zoom": 2.2
+      },
+      "places": [
+        {
+          "id": "old-english-bulldog",
+          "name": {
+            "en": "Old English Bulldog",
+            "es": "Antiguo bulldog inglés"
+          },
+          "at": [
+            -0.48,
+            52.65
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1600",
+          "until": "1860",
+          "place": {
+            "en": "England's bull-baiting towns, such as Stamford, Lincolnshire",
+            "es": "Los pueblos ingleses con peleas de toros, como Stamford, Lincolnshire"
+          },
+          "country": "GBR",
+          "text": {
+            "en": "The bull-baiting dog of England from the 1600s: taller, lighter and more athletic than today's Bulldog, bred for courage and grip. The old type was gone by the mid-1800s.",
+            "es": "El perro de pelea con toros de Inglaterra desde el siglo XVII: más alto, liviano y atlético que el bulldog actual, criado por su valor y su mordida. El tipo antiguo había desaparecido a mediados del siglo XIX."
+          },
+          "details": {
+            "en": "Paintings of the early 1800s, such as Abraham Cooper's famous picture of the bulldogs Crib and Rosa (1817), show a lean, square, straight-legged dog with a short but not flat muzzle. Bred by butchers and working men, it was judged only in the ring, by its courage. After the ban its blood went into the Bulldog, the Bull Terrier and the Staffordshire Bull Terrier, while the old type itself faded away.",
+            "es": "Cuadros de comienzos del siglo XIX, como el famoso retrato de los bulldogs Crib y Rosa pintado por Abraham Cooper (1817), muestran un perro magro, cuadrado, de patas rectas y hocico corto pero no chato. Criado por carniceros y obreros, se juzgaba solo en el ruedo, por su valor. Tras la prohibición, su sangre pasó al bulldog, al bull terrier y al staffordshire bull terrier, mientras el tipo antiguo se iba perdiendo."
+          },
+          "wiki": {
+            "en": "Old English Bulldog",
+            "es": "Antiguo Bulldog Inglés"
+          }
+        },
+        {
+          "id": "stamford-bull-running",
+          "name": {
+            "en": "The Stamford bull-running",
+            "es": "La corrida de toros de Stamford"
+          },
+          "at": [
+            -0.4785,
+            52.654
+          ],
+          "cat": "dog",
+          "type": "event",
+          "date": "1839",
+          "place": {
+            "en": "Stamford, Lincolnshire, England",
+            "es": "Stamford, Lincolnshire, Inglaterra"
+          },
+          "country": "GBR",
+          "text": {
+            "en": "A bull chase through the streets of Stamford held every November, by tradition since the 1200s. Townsmen and their dogs ran the bull until 1839, when the custom was suppressed.",
+            "es": "Una persecución de un toro por las calles de Stamford celebrada cada noviembre, según la tradición desde el siglo XIII. Los vecinos y sus perros corrieron al toro hasta 1839, cuando se suprimió la costumbre."
+          },
+          "details": {
+            "en": "Legend says that in the early 1200s the lord of Stamford, William de Warenne, watched butchers' dogs chase a bull through the town and gave a meadow so the sport could be held every year. On the day, shops were shut, a bull was let loose in the streets, and people with clubs and dogs chased it, trying to drive it off the bridge into the River Welland. The new Society for the Prevention of Cruelty to Animals campaigned against it; dragoons and special constables were sent, and the last bull-running was held in 1839.",
+            "es": "La leyenda dice que a comienzos del siglo XIII el señor de Stamford, William de Warenne, vio a los perros de los carniceros perseguir a un toro por el pueblo y donó un prado para que el juego se hiciera cada año. Ese día cerraban las tiendas, se soltaba un toro en las calles, y la gente lo perseguía con garrotes y perros, intentando tirarlo desde el puente al río Welland. La nueva Sociedad para la Prevención de la Crueldad contra los Animales hizo campaña en contra; se enviaron dragones y policías especiales, y la última corrida se celebró en 1839."
+          },
+          "wiki": {
+            "en": "Stamford bull run",
+            "es": ""
+          }
+        },
+        {
+          "id": "cruelty-to-animals-act-1835",
+          "name": {
+            "en": "Cruelty to Animals Act 1835",
+            "es": "Ley de Crueldad contra los Animales de 1835"
+          },
+          "type": "event",
+          "cat": "dog",
+          "at": [
+            -0.1246,
+            51.4995
+          ],
+          "date": "1835-09-09",
+          "country": "GBR",
+          "place": {
+            "en": "Palace of Westminster, London, England",
+            "es": "Palacio de Westminster, Londres, Inglaterra"
+          },
+          "text": {
+            "en": "The British law that banned keeping any place for baiting or fighting bulls, bears, badgers, dogs or other animals, ending bull-baiting and bear-baiting as legal sports.",
+            "es": "La ley británica que prohibió tener cualquier lugar para azuzar o hacer pelear a toros, osos, tejones, perros u otros animales, y terminó con las peleas de toros y osos como deportes legales."
+          },
+          "details": {
+            "en": "The act extended Martin's Act of 1822, which had protected cattle, to dogs and other domestic animals, and it was pushed by the new Society for the Prevention of Cruelty to Animals. Baiting had been defended as a sport of the common people, and some saw the ban as a class law that left fox hunting alone. It was followed by the Cruelty to Animals Act of 1849 and many later laws.",
+            "es": "La ley amplió la Ley de Martin de 1822, que protegía al ganado, a los perros y otros animales domésticos, y la impulsó la nueva Sociedad para la Prevención de la Crueldad contra los Animales. Las peleas se habían defendido como un deporte del pueblo, y algunos vieron la prohibición como una ley de clase que no tocaba la caza del zorro. Le siguieron la Ley de Crueldad contra los Animales de 1849 y muchas leyes posteriores."
+          },
+          "wiki": {
+            "en": "Cruelty to Animals Act 1835",
+            "es": "Ley de Crueldad contra los Animales de 1835"
+          }
+        },
+        {
+          "id": "olde-english-bulldogge",
+          "name": {
+            "en": "Olde English Bulldogge",
+            "es": "Olde English Bulldogge"
+          },
+          "at": [
+            -75.82,
+            39.98
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1971",
+          "place": {
+            "en": "South-eastern Pennsylvania, United States",
+            "es": "Sureste de Pensilvania, Estados Unidos"
+          },
+          "country": "USA",
+          "text": {
+            "en": "A modern breed begun in 1971 by David Leavitt in Pennsylvania, who crossed Bulldogs with other bull breeds to recreate the athletic bulldog of the early 1800s.",
+            "es": "Una raza moderna iniciada en 1971 por David Leavitt en Pensilvania, que cruzó bulldogs con otras razas de tipo bull para recrear el bulldog atlético de comienzos del siglo XIX."
+          },
+          "details": {
+            "en": "Leavitt wanted a dog with the old bulldog's look and drive that could breathe easily and give birth without help, unlike many show Bulldogs. Following a plan used by cattle breeders, he crossed the English Bulldog with the Bullmastiff, the American Pit Bull Terrier and the American Bulldog, and then bred the offspring together. The United Kennel Club recognised the breed in 2014. It shows how a lost type can be imagined back from old paintings, though no one can bring back the dogs of the bull ring themselves.",
+            "es": "Leavitt quería un perro con el aspecto y el empuje del viejo bulldog que respirara bien y pariera sin ayuda, a diferencia de muchos bulldogs de exposición. Siguiendo un plan de los criadores de ganado, cruzó el bulldog inglés con el bullmastiff, el american pit bull terrier y el bulldog americano, y luego cruzó a los descendientes entre sí. El United Kennel Club reconoció la raza en 2014. Muestra cómo puede imaginarse de nuevo un tipo perdido a partir de cuadros antiguos, aunque nadie puede traer de vuelta a los perros del ruedo."
+          },
+          "wiki": {
+            "en": "Olde English Bulldogge",
+            "es": "Olde English Bulldogge"
+          }
+        }
+      ]
+    },
+    {
+      "date": "1859",
+      "title": {
+        "en": "Mutton and the woolly dogs",
+        "es": "Mutton y los perros lanudos"
+      },
+      "text": {
+        "en": "In 1859 a woolly dog called Mutton died, and his pelt went to the Smithsonian. He was one of the last of the dogs that Coast Salish women had bred for their wool for thousands of years.",
+        "es": "En 1859 murió un perro lanudo llamado Mutton, y su piel fue al Smithsonian. Era uno de los últimos perros que las mujeres salish de la costa habían criado por su lana durante miles de años."
+      },
+      "details": {
+        "en": "Around the Salish Sea, Coast Salish peoples kept two kinds of dogs: village dogs for hunting, and small, white, long-haired woolly dogs, kept apart so that they bred true, sometimes on islands. Women cared for them, sheared them, and spun their wool with mountain goat hair and plant fibres into blankets that were among the most valued goods of the region. In 1792 George Vancouver's expedition saw dogs shorn 'as close to the skin as sheep are in England'. In the 1800s epidemics, colonial laws and the loss of land broke the tradition, and cheap trade blankets replaced the woven ones. Mutton was cared for by the naturalist and ethnographer George Gibbs, who worked on the survey of the boundary between the United States and British territory; when the dog died in late 1859, Gibbs sent his pelt to the young Smithsonian Institution, where it lay almost forgotten. By the early 1900s the woolly dogs were gone, and Mutton's pelt was the only one known to survive.",
+        "es": "En torno al mar de los Salish, los pueblos salish de la costa tenían dos tipos de perros: perros de aldea para cazar, y pequeños perros lanudos, blancos y de pelo largo, que se mantenían apartados para que no se cruzaran, a veces en islas. Las mujeres los cuidaban, los esquilaban e hilaban su lana con pelo de cabra montés y fibras vegetales para tejer mantas que estaban entre los bienes más valiosos de la región. En 1792 la expedición de George Vancouver vio perros esquilados «tan al ras como las ovejas en Inglaterra». En el siglo XIX, las epidemias, las leyes coloniales y la pérdida de la tierra quebraron la tradición, y las mantas baratas del comercio reemplazaron a las tejidas. Mutton estaba al cuidado del naturalista y etnógrafo George Gibbs, que trabajaba en la demarcación de la frontera entre Estados Unidos y el territorio británico; cuando el perro murió, a fines de 1859, Gibbs envió su piel al joven Instituto Smithsoniano, donde quedó casi olvidada. A comienzos del siglo XX los perros lanudos ya no existían, y la piel de Mutton era la única que se sabía conservada."
+      },
+      "camera": {
+        "lon": -100,
+        "lat": 44,
+        "zoom": 3
+      },
+      "places": [
+        {
+          "id": "salish-wool-dog",
+          "name": {
+            "en": "Salish Wool Dog",
+            "es": "Perro lanudo salish"
+          },
+          "at": [
+            -122.6,
+            48.3
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "-1000",
+          "until": "1900",
+          "place": {
+            "en": "The Salish Sea (Puget Sound and the Strait of Georgia)",
+            "es": "El mar de los Salish (estrecho de Puget y estrecho de Georgia)"
+          },
+          "country": "USA",
+          "text": {
+            "en": "A small, white dog with a thick, woolly coat, bred by Coast Salish women for thousands of years and sheared for its wool. It was lost by the early 1900s.",
+            "es": "Un perro pequeño y blanco de pelaje espeso y lanudo, criado durante miles de años por las mujeres salish de la costa y esquilado por su lana. Se perdió a comienzos del siglo XX."
+          },
+          "details": {
+            "en": "Woolly dogs were fed and cared for as valued family members, and a woman's dogs were part of her wealth. Their wool, often mixed with mountain goat hair, was woven into blankets used at ceremonies and given at potlatches. Bones of small dogs at old village sites, and the memories of Coast Salish families, tell of a tradition kept alive for thousands of years until colonial rule, epidemics and the trade in factory blankets broke it in the 1800s.",
+            "es": "Los perros lanudos se alimentaban y cuidaban como valiosos miembros de la familia, y los perros de una mujer eran parte de su riqueza. Su lana, a menudo mezclada con pelo de cabra montés, se tejía en mantas que se usaban en ceremonias y se regalaban en los potlatch. Los huesos de perros pequeños en antiguas aldeas, y los recuerdos de las familias salish, hablan de una tradición viva durante miles de años hasta que el dominio colonial, las epidemias y el comercio de mantas de fábrica la quebraron en el siglo XIX."
+          },
+          "wiki": {
+            "en": "Salish Wool Dog",
+            "es": ""
+          }
+        },
+        {
+          "id": "clallam-women-weaving",
+          "name": {
+            "en": "Clallam Women Weaving a Blanket",
+            "es": "Mujeres clallam tejiendo una manta"
+          },
+          "at": [
+            -123.3693,
+            48.4284
+          ],
+          "cat": "dog",
+          "type": "work",
+          "date": "1847",
+          "by": {
+            "en": "Paul Kane",
+            "es": "Paul Kane"
+          },
+          "place": {
+            "en": "Sketched near Fort Victoria, Vancouver Island, Canada; now in the Royal Ontario Museum, Toronto",
+            "es": "Bocetada cerca de Fort Victoria, isla de Vancouver, Canadá; hoy en el Museo Real de Ontario, Toronto"
+          },
+          "country": "CAN",
+          "text": {
+            "en": "Paul Kane's painting of S'Klallam women spinning and weaving, with a small white woolly dog lying beside them, from sketches he made near Fort Victoria in 1847.",
+            "es": "La pintura de Paul Kane de mujeres s'klallam que hilan y tejen, con un pequeño perro lanudo blanco echado a su lado, a partir de bocetos que hizo cerca de Fort Victoria en 1847."
+          },
+          "details": {
+            "en": "The Irish-born Canadian painter travelled west across the fur-trade country in 1845–48 to record the lives of Indigenous peoples. Near Fort Victoria he sketched a S'Klallam village, and back in Toronto he turned his sketches into oil paintings. In this one a woman spins wool on a large spindle while another weaves on an upright loom, and in the foreground lies a white dog with a thick, shaggy coat. It is the best-known picture of a woolly dog, though, like much of Kane's studio work, it arranges and tidies what he saw.",
+            "es": "El pintor canadiense, nacido en Irlanda, viajó al oeste por las tierras del comercio de pieles en 1845-1848 para registrar la vida de los pueblos indígenas. Cerca de Fort Victoria dibujó una aldea s'klallam, y de vuelta en Toronto convirtió sus bocetos en pinturas al óleo. En esta, una mujer hila lana con un gran huso mientras otra teje en un telar vertical, y en primer plano está echado un perro blanco de pelaje espeso y desgreñado. Es la imagen más conocida de un perro lanudo, aunque, como buena parte de la obra de taller de Kane, ordena y embellece lo que vio."
+          },
+          "wiki": {
+            "en": "Paul Kane",
+            "es": "Paul Kane"
+          }
+        },
+        {
+          "id": "mutton-woolly-dog",
+          "name": {
+            "en": "Mutton, the woolly dog",
+            "es": "Mutton, el perro lanudo"
+          },
+          "at": [
+            -77.026,
+            38.8888
+          ],
+          "cat": "dog",
+          "type": "animal",
+          "date": "1859",
+          "place": {
+            "en": "His pelt went to the Smithsonian Institution, Washington, D.C., United States",
+            "es": "Su piel fue al Instituto Smithsoniano, Washington D. C., Estados Unidos"
+          },
+          "country": "USA",
+          "text": {
+            "en": "A Coast Salish woolly dog cared for by the ethnographer George Gibbs. When he died in 1859, his pelt went to the Smithsonian: the only known pelt of a woolly dog.",
+            "es": "Un perro lanudo salish cuidado por el etnógrafo George Gibbs. Cuando murió en 1859, su piel fue al Smithsonian: la única piel de perro lanudo que se conoce."
+          },
+          "details": {
+            "en": "Gibbs worked with the Northwest Boundary Survey from 1857 and recorded the languages and ways of the peoples he met; he probably got Mutton from a Coast Salish community, perhaps in Stó:lō country on the Fraser River. His field journal tells that the dog fell ill and died in late 1859. The pelt, with its thick, crimped white hair, went to the Smithsonian with some of the leg bones and was catalogued as specimen 4762. For more than 160 years it lay in the collections, until scientists and Coast Salish knowledge keepers studied it together.",
+            "es": "Gibbs trabajó con la comisión de límites del noroeste desde 1857 y registró las lenguas y costumbres de los pueblos que conoció; probablemente obtuvo a Mutton de una comunidad salish de la costa, quizá en tierra stó:lō, junto al río Fraser. Su diario de campo cuenta que el perro enfermó y murió a fines de 1859. La piel, de pelo blanco, espeso y ondulado, fue al Smithsonian con algunos huesos de las patas y se catalogó como el ejemplar 4762. Durante más de 160 años quedó en las colecciones, hasta que científicos y guardianes del saber salish la estudiaron juntos."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Specimen",
+                "es": "Ejemplar"
+              },
+              "value": {
+                "en": "USNM 4762, National Museum of Natural History",
+                "es": "USNM 4762, Museo Nacional de Historia Natural"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "Salish Wool Dog",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "1868",
+      "title": {
+        "en": "Belle of the Tweed",
+        "es": "Belle, del Tweed"
+      },
+      "text": {
+        "en": "In 1868 a Tweed Water Spaniel called Belle was mated with a yellow retriever, Nous, at Guisachan in the Highlands. Her local breed soon vanished, but her puppies founded the Golden Retriever.",
+        "es": "En 1868 una Tweed Water Spaniel llamada Belle se cruzó con un retriever amarillo, Nous, en Guisachan, en las Tierras Altas. Su raza local pronto desapareció, pero sus cachorros fundaron el golden retriever."
+      },
+      "details": {
+        "en": "Many local working dogs were never shown or registered, and vanished as quietly as they had lived; some survive only inside the breeds that absorbed them. The Tweed Water Spaniel was the dog of fishermen and wildfowlers on the lower Tweed, around Berwick: a curly, liver-coloured water dog, strong in cold and rough water. Dudley Marjoribanks, a Liberal member of Parliament and later Lord Tweedmouth, wanted a strong, keen retriever for his Highland estate at Guisachan. He had bought Nous, the only yellow puppy in a litter of black wavy-coated retrievers, in Brighton in 1865, and in 1868 he mated him with Belle, a Tweed Water Spaniel from the Tweed valley. Four yellow puppies were born, and Marjoribanks's kennel book records later crosses with black retrievers, an Irish setter and another Tweed spaniel. The Tweed Water Spaniel disappeared as a type later in the century, absorbed into the retrievers, while the golden dogs of Guisachan became one of the most popular breeds in the world.",
+        "es": "Muchos perros de trabajo locales nunca se exhibieron ni se registraron, y desaparecieron tan en silencio como habían vivido; algunos sobreviven solo dentro de las razas que los absorbieron. El Tweed Water Spaniel era el perro de los pescadores y cazadores de aves del bajo Tweed, en torno a Berwick: un perro de agua rizado, color hígado, fuerte en aguas frías y bravas. Dudley Marjoribanks, diputado liberal y luego lord Tweedmouth, quería un retriever fuerte y entusiasta para su finca de Guisachan, en las Tierras Altas. En 1865 había comprado en Brighton a Nous, el único cachorro amarillo de una camada de retrievers negros de pelo ondulado, y en 1868 lo cruzó con Belle, una Tweed Water Spaniel del valle del Tweed. Nacieron cuatro cachorros amarillos, y el libro de cría de Marjoribanks registra cruces posteriores con retrievers negros, un setter irlandés y otro spaniel del Tweed. El Tweed Water Spaniel desapareció como tipo más adelante en ese siglo, absorbido por los retrievers, mientras los perros dorados de Guisachan se volvieron una de las razas más populares del mundo."
+      },
+      "camera": {
+        "lon": -3.4,
+        "lat": 56.6,
+        "zoom": 5.8
+      },
+      "moves": [
+        {
+          "side": "oldblood",
+          "path": [
+            [
+              -2.0,
+              55.77
+            ],
+            [
+              -2.6,
+              55.8
+            ],
+            [
+              -3.19,
+              55.95
+            ],
+            [
+              -3.43,
+              56.4
+            ],
+            [
+              -3.9,
+              56.9
+            ],
+            [
+              -4.22,
+              57.48
+            ],
+            [
+              -4.6,
+              57.33
+            ],
+            [
+              -4.83,
+              57.28
+            ]
+          ],
+          "by": "land",
+          "label": {
+            "en": "Belle from the Tweed to Guisachan, 1868",
+            "es": "Belle, del Tweed a Guisachan, 1868"
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "tweed-water-spaniel",
+          "name": {
+            "en": "Tweed Water Spaniel",
+            "es": "Spaniel de agua del Tweed"
+          },
+          "at": [
+            -2,
+            55.77
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1800",
+          "until": "1890",
+          "place": {
+            "en": "The lower River Tweed around Berwick-upon-Tweed, on the Anglo-Scottish border",
+            "es": "El bajo río Tweed, en torno a Berwick-upon-Tweed, en la frontera anglo-escocesa"
+          },
+          "country": "GBR",
+          "text": {
+            "en": "A curly, liver-coloured water dog of the fishermen and wildfowlers of the lower Tweed. It died out in the late 1800s, but survives in the Golden Retriever's pedigree.",
+            "es": "Un perro de agua rizado, color hígado, de los pescadores y cazadores de aves del bajo Tweed. Desapareció a fines del siglo XIX, pero sobrevive en la genealogía del golden retriever."
+          },
+          "details": {
+            "en": "Writers of the 1800s described it as a local breed of the Berwick area, a strong swimmer used to retrieve ducks and to work in the river's cold, fast water. It was never shown or given a standard, so we know it only from a few descriptions and pictures. Like other local water dogs of Britain, it was absorbed into the new retriever breeds made by sportsmen on their estates, and by the end of the century no Tweed spaniels were left.",
+            "es": "Los autores del siglo XIX lo describieron como una raza local de la zona de Berwick, un nadador fuerte que se usaba para cobrar patos y trabajar en el agua fría y rápida del río. Nunca se exhibió ni tuvo estándar, así que solo se conoce por algunas descripciones e imágenes. Como otros perros de agua locales de Gran Bretaña, quedó absorbido por las nuevas razas de retriever que los cazadores crearon en sus fincas, y a fines del siglo ya no quedaban spaniels del Tweed."
+          },
+          "wiki": {
+            "en": "Tweed Water Spaniel",
+            "es": "Tweed Water Spaniel"
+          }
+        },
+        {
+          "id": "lord-tweedmouth",
+          "name": {
+            "en": "Dudley Marjoribanks, Lord Tweedmouth",
+            "es": "Dudley Marjoribanks, lord Tweedmouth"
+          },
+          "at": [
+            -4.8236,
+            57.2716
+          ],
+          "cat": "dog",
+          "type": "person",
+          "date": "1868",
+          "life": [
+            "1820-12-29",
+            "1894-03-04"
+          ],
+          "place": {
+            "en": "Guisachan House, Glen Affric, Scottish Highlands",
+            "es": "Guisachan House, Glen Affric, Tierras Altas escocesas"
+          },
+          "country": "GBR",
+          "text": {
+            "en": "A wealthy Scottish brewer's heir and Liberal politician who built the Guisachan estate in the Highlands and bred the first Golden Retrievers there from 1868.",
+            "es": "Un rico heredero de una cervecera y político liberal escocés que construyó la finca de Guisachan, en las Tierras Altas, y crió allí los primeros golden retrievers desde 1868."
+          },
+          "details": {
+            "en": "Marjoribanks bought Guisachan in the 1850s and turned it into a sporting estate with a grand house, farms and kennels. He kept careful kennel books from 1835 to 1890, which later let historians trace the Golden Retriever back to Nous and Belle. He was made Baron Tweedmouth in 1881. The house is now a ruin, and Golden Retriever lovers from around the world have gathered there for anniversaries of the breed.",
+            "es": "Marjoribanks compró Guisachan en la década de 1850 y la convirtió en una finca de caza con una gran casa, granjas y perreras. Llevó con cuidado libros de cría de 1835 a 1890, que luego permitieron a los historiadores seguir al golden retriever hasta Nous y Belle. Fue nombrado barón Tweedmouth en 1881. La casa hoy está en ruinas, y amantes del golden retriever de todo el mundo se han reunido allí en los aniversarios de la raza."
+          },
+          "wiki": {
+            "en": "Dudley Marjoribanks, 1st Baron Tweedmouth",
+            "es": ""
+          }
+        },
+        {
+          "id": "golden-retriever",
+          "name": {
+            "en": "Golden Retriever",
+            "es": "Golden retriever"
+          },
+          "at": [
+            -4.83,
+            57.28
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1868",
+          "place": {
+            "en": "Guisachan, near Tomich in Glen Affric, Scottish Highlands",
+            "es": "Guisachan, cerca de Tomich, en Glen Affric, Tierras Altas de Escocia"
+          },
+          "country": "GBR",
+          "text": {
+            "en": "A retriever bred from 1868 at Guisachan by Dudley Marjoribanks, from the yellow Nous and the Tweed Water Spaniel Belle. Named Golden Retriever in 1920, it is now a top family dog.",
+            "es": "Un retriever criado desde 1868 en Guisachan por Dudley Marjoribanks, a partir del amarillo Nous y de la Tweed Water Spaniel Belle. Llamado golden retriever desde 1920, hoy es un gran perro de familia."
+          },
+          "details": {
+            "en": "The Kennel Club first listed the dogs as 'Flat Coats – Golden' in 1903 and as Golden Retrievers from 1920. Early goldens were darker and leaner; show lines grew paler and heavier, while working lines stayed dark gold. The breed became one of the world's favourite family and guide dogs, but cancer kills many goldens, a problem breeders and scientists now study. In this way the blood of a vanished local spaniel lives on in millions of dogs.",
+            "es": "The Kennel Club los inscribió primero como retrievers de pelo liso dorados en 1903 y como golden retrievers desde 1920. Los primeros eran más oscuros y delgados; las líneas de exposición se aclararon y ganaron peso, y las de trabajo siguieron siendo de un dorado oscuro. La raza se volvió uno de los perros de familia y guía favoritos del mundo, pero el cáncer mata a muchos golden, un problema que hoy estudian criadores y científicos. Así, la sangre de un spaniel local desaparecido sigue viva en millones de perros."
+          },
+          "wiki": {
+            "en": "Golden Retriever",
+            "es": "Golden retriever"
+          }
+        }
+      ]
+    },
+    {
+      "date": "1900",
+      "title": {
+        "en": "The last dogs of Tierra del Fuego",
+        "es": "Los últimos perros de Tierra del Fuego"
+      },
+      "text": {
+        "en": "From the 1880s ranchers and gold seekers took Tierra del Fuego, and the Selk'nam were killed in a genocide. Their fox-like dogs, which Darwin had seen, vanished with them by about 1920.",
+        "es": "Desde la década de 1880, estancieros y buscadores de oro ocuparon Tierra del Fuego, y los selk'nam fueron asesinados en un genocidio. Sus perros parecidos a zorros, que Darwin había visto, desaparecieron con ellos hacia 1920."
+      },
+      "details": {
+        "en": "At the tip of South America, the Selk'nam hunted guanacos on the plains of the big island, and the Yaghan and Kawésqar paddled bark canoes through the channels to the south. Travellers saw their small, sharp-muzzled, fox-like animals in the camps and canoes, among them the crew of HMS Beagle with the young Charles Darwin in 1832–34; Darwin heard that the canoe people valued their dogs for catching otters. Then the land was taken. Gold was found in the 1880s, and ranchers brought great flocks of sheep, with Scottish shepherds and their collies, from the Falklands and Patagonia. They treated the guanaco hunters as poachers, and hired men were paid to kill Selk'nam. Survivors were taken to missions, where measles and other diseases killed most of them. Of some 3,000 to 4,000 Selk'nam in the 1880s, only a few hundred were left by the 1910s. Their animals disappeared with their way of life, and by about 1920 the Fuegian dog was gone.",
+        "es": "En el extremo de América del Sur, los selk'nam cazaban guanacos en las llanuras de la isla grande, y los yaganes y los kawésqar remaban en canoas de corteza por los canales del sur. Los viajeros vieron sus animales pequeños, de hocico fino y parecidos a zorros, en los campamentos y las canoas, entre ellos la tripulación del HMS Beagle, con el joven Charles Darwin, en 1832-1834; Darwin oyó que los pueblos canoeros valoraban a sus perros porque cazaban nutrias. Luego les quitaron la tierra. En la década de 1880 se halló oro, y los estancieros llevaron enormes rebaños de ovejas, con pastores escoceses y sus collies, desde las Malvinas y la Patagonia. Trataron a los cazadores de guanacos como ladrones de ganado, y se pagaba a hombres armados por matar selk'nam. Los sobrevivientes fueron llevados a misiones, donde el sarampión y otras enfermedades mataron a la mayoría. De unos 3000 a 4000 selk'nam en la década de 1880, solo quedaban unos cientos en la de 1910. Sus animales desaparecieron con su modo de vida, y hacia 1920 el perro fueguino ya no existía."
+      },
+      "camera": {
+        "lon": -66,
+        "lat": -50,
+        "zoom": 3.8
+      },
+      "moves": [
+        {
+          "side": "settlers",
+          "path": [
+            [
+              -57.85,
+              -51.69
+            ],
+            [
+              -57.65,
+              -51.68
+            ],
+            [
+              -57.75,
+              -51.95
+            ],
+            [
+              -58.6,
+              -52.4
+            ],
+            [
+              -60.2,
+              -52.7
+            ],
+            [
+              -63.5,
+              -52.95
+            ],
+            [
+              -66.2,
+              -53.4
+            ],
+            [
+              -67.62,
+              -53.76
+            ]
+          ],
+          "by": "sea",
+          "label": {
+            "en": "Sheep, shepherds and collies from the Falklands, 1880s",
+            "es": "Ovejas, pastores y collies desde las Malvinas, década de 1880"
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "fuegian-dog",
+          "name": {
+            "en": "Fuegian Dog",
+            "es": "Perro fueguino"
+          },
+          "at": [
+            -67.7,
+            -53.8
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1832",
+          "until": "1920",
+          "place": {
+            "en": "Tierra del Fuego, Argentina and Chile",
+            "es": "Tierra del Fuego, Argentina y Chile"
+          },
+          "country": "ARG",
+          "text": {
+            "en": "The fox-like hunting and camp animal of the peoples of Tierra del Fuego, described from the 1830s. It vanished in the early 1900s, with the genocide of the Selk'nam.",
+            "es": "El animal de caza y de campamento, parecido a un zorro, de los pueblos de Tierra del Fuego, descrito desde la década de 1830. Desapareció a comienzos del siglo XX, con el genocidio de los selk'nam."
+          },
+          "details": {
+            "en": "The Selk'nam of the island's plains used their animals to hunt guanacos and to guard the camps, and the Yaghan canoe people of the southern channels kept them in their canoes and huts. Travellers described them as small, sharp-muzzled and fox-like. When ranchers took the land from the 1880s and the Selk'nam were killed or forced into missions, the animals disappeared too. Only a few museum skins remain, and scientists still debate whether they were dogs, tamed foxes, or both.",
+            "es": "Los selk'nam de las llanuras de la isla usaban sus animales para cazar guanacos y vigilar los campamentos, y los yaganes, pueblo canoero de los canales del sur, los tenían en sus canoas y chozas. Los viajeros los describieron como pequeños, de hocico fino y parecidos a zorros. Cuando los estancieros ocuparon la tierra desde la década de 1880 y los selk'nam fueron asesinados o llevados a misiones, los animales también desaparecieron. Solo quedan algunas pieles de museo, y los científicos aún discuten si eran perros, zorros domados o ambas cosas."
+          },
+          "wiki": {
+            "en": "Fuegian dog",
+            "es": "Perro yagán"
+          }
+        },
+        {
+          "id": "mision-la-candelaria",
+          "name": {
+            "en": "The Salesian mission of La Candelaria",
+            "es": "La misión salesiana de La Candelaria"
+          },
+          "at": [
+            -67.7333,
+            -53.7167
+          ],
+          "cat": "dog",
+          "type": "institution",
+          "date": "1893-11-11",
+          "place": {
+            "en": "Near Río Grande, Tierra del Fuego, Argentina",
+            "es": "Cerca de Río Grande, Tierra del Fuego, Argentina"
+          },
+          "country": "ARG",
+          "text": {
+            "en": "A Catholic mission founded in 1893 near Río Grande by Salesians under José Fagnano, where Selk'nam survivors were gathered. Diseases killed most of those who lived there.",
+            "es": "Una misión católica fundada en 1893 cerca de Río Grande por salesianos dirigidos por José Fagnano, donde se reunió a los selk'nam sobrevivientes. Las enfermedades mataron a la mayoría de quienes vivieron allí."
+          },
+          "details": {
+            "en": "The Salesians saw their missions as a refuge from the killing on the ranches, and many Selk'nam came or were brought there. But the missionaries also set out to turn hunters into Catholic farm workers, with new clothes, food and houses, and in the crowded mission measles, tuberculosis and other diseases spread fast. Rebuilt after a fire in the 1890s, the mission later became a farm school that still teaches today. Its chapel and buildings are a national historic monument, and its cemetery holds many Selk'nam graves.",
+            "es": "Los salesianos veían sus misiones como un refugio frente a las matanzas de las estancias, y muchos selk'nam llegaron allí o fueron llevados. Pero los misioneros también quisieron convertir a los cazadores en peones católicos, con ropa, comida y casas nuevas, y en la misión superpoblada el sarampión, la tuberculosis y otras enfermedades se propagaron rápido. Reconstruida tras un incendio en la década de 1890, la misión se convirtió después en una escuela agrotécnica que sigue funcionando. Su capilla y sus edificios son monumento histórico nacional, y su cementerio guarda muchas tumbas selk'nam."
+          }
+        },
+        {
+          "id": "fuegian-dog-dna-study",
+          "name": {
+            "en": "The Fuegian dog DNA study (2013)",
+            "es": "El estudio de ADN del perro fueguino (2013)"
+          },
+          "at": [
+            -57.5823,
+            -38.0099
+          ],
+          "cat": "dog",
+          "type": "work",
+          "date": "2013",
+          "by": {
+            "en": "Romina Petrigh and Martín Fugassa",
+            "es": "Romina Petrigh y Martín Fugassa"
+          },
+          "place": {
+            "en": "National University of Mar del Plata, Argentina",
+            "es": "Universidad Nacional de Mar del Plata, Argentina"
+          },
+          "country": "ARG",
+          "text": {
+            "en": "A 2013 DNA study of a 'Fuegian dog' kept in a museum in Tierra del Fuego. It found that the animal was not a dog at all, but a culpeo, the Andean fox.",
+            "es": "Un estudio de ADN de 2013 sobre un «perro fueguino» guardado en un museo de Tierra del Fuego. Halló que el animal no era un perro, sino un culpeo, el zorro andino."
+          },
+          "details": {
+            "en": "The two Argentine scientists took hairs from a mounted animal in the ethnographic collection of the Fagnano regional museum at Río Grande, long labelled as a Fuegian dog. Its mitochondrial DNA matched the culpeo, a large South American fox that can be tamed. The result suggests that the Selk'nam kept tamed foxes beside, or instead of, dogs. Other early accounts describe true dogs among the canoe peoples, and in 2023 a review argued that the 'Fuegian dog' was really two animals, a dog and a tamed fox, under one name.",
+            "es": "Los dos científicos argentinos tomaron pelos de un animal embalsamado de la colección etnográfica del museo regional Fagnano, en Río Grande, catalogado desde hacía mucho como perro fueguino. Su ADN mitocondrial coincidió con el del culpeo, un zorro sudamericano grande que puede domarse. El resultado sugiere que los selk'nam tenían zorros domados junto a los perros, o en lugar de ellos. Otros relatos antiguos describen perros verdaderos entre los pueblos canoeros, y en 2023 una revisión sostuvo que el «perro fueguino» eran en realidad dos animales, un perro y un zorro domado, con un mismo nombre."
+          },
+          "wiki": {
+            "en": "Culpeo",
+            "es": "Lycalopex culpaeus"
+          }
+        }
+      ]
+    },
+    {
+      "date": "1922",
+      "title": {
+        "en": "After the Great War",
+        "es": "Después de la Gran Guerra"
+      },
+      "text": {
+        "en": "The First World War was fought across the farms of Flanders and Picardy and left many kennels empty. In 1922 Leonberger breeders started again from just five dogs.",
+        "es": "La Primera Guerra Mundial se libró sobre las granjas de Flandes y Picardía y dejó vacías muchas perreras. En 1922 los criadores del leonberger volvieron a empezar con solo cinco perros."
+      },
+      "details": {
+        "en": "The war of 1914–18 was hard on dogs as well as people. Armies took thousands as messengers, sentries, ambulance dogs and cart dogs, and on the Western Front the trenches ran through the very farms of Flanders and Picardy where drovers' and shepherds' dogs were bred. The Bouvier des Flandres, whose first standard had been agreed only in 1912, was nearly wiped out; it was rebuilt from a few survivors, above all Nic de Sottegem, a dog that had served with the Belgian army and became champion at the dog show held in Antwerp during the Olympic Games of 1920. The Berger Picard, the rough-coated sheepdog of the Somme, was left with very few dogs. In Germany, hunger and the blockade made big dogs hard to feed, and many were put down or starved. The giant Leonberger had all but vanished: Karl Stadelmann and Otto Josenhans searched the country and found about 25 dogs, only five of them fit to breed. With these they founded a new breed club in 1922 and began again.",
+        "es": "La guerra de 1914-1918 fue dura para los perros además de para las personas. Los ejércitos se llevaron miles como mensajeros, centinelas, perros sanitarios y perros de tiro, y en el frente occidental las trincheras atravesaban las mismas granjas de Flandes y Picardía donde se criaban los perros de los boyeros y los pastores. El boyero de Flandes, cuyo primer estándar se había acordado apenas en 1912, casi desapareció; se reconstruyó a partir de unos pocos sobrevivientes, sobre todo Nic de Sottegem, un perro que había servido en el ejército belga y fue campeón en la exposición canina celebrada en Amberes durante los Juegos Olímpicos de 1920. El pastor de Picardía, el perro pastor de pelo áspero del Somme, quedó con muy pocos ejemplares. En Alemania, el hambre y el bloqueo hacían difícil alimentar a los perros grandes, y muchos fueron sacrificados o murieron de hambre. El gigantesco leonberger casi había desaparecido: Karl Stadelmann y Otto Josenhans recorrieron el país y hallaron unos 25 perros, de los que solo cinco eran aptos para criar. Con ellos fundaron un nuevo club de la raza en 1922 y volvieron a empezar."
+      },
+      "camera": {
+        "lon": 5.5,
+        "lat": 50,
+        "zoom": 4.6
+      },
+      "places": [
+        {
+          "id": "bouvier-des-flandres",
+          "name": {
+            "en": "Bouvier des Flandres",
+            "es": "Boyero de Flandes"
+          },
+          "at": [
+            3.123,
+            50.946
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1912",
+          "place": {
+            "en": "Roeselare and the farms of West Flanders, Belgium",
+            "es": "Roeselare y las granjas de Flandes Occidental, Bélgica"
+          },
+          "country": "BEL",
+          "text": {
+            "en": "The big, rough-coated cattle dog of Flemish farms, given a first standard in 1912. The First World War, fought across these fields, nearly wiped it out; a war dog, Nic, helped save it.",
+            "es": "El gran perro boyero de pelo áspero de las granjas flamencas, con un primer estándar en 1912. La Primera Guerra Mundial, librada en esos mismos campos, casi lo hizo desaparecer; un perro de guerra, Nic, ayudó a salvarlo."
+          },
+          "details": {
+            "en": "Farmers, cattle dealers and butchers of Flanders kept these dogs to drive cattle to market, guard the yard and pull carts, and each farm had its own type until breeders at Roeselare agreed a standard in 1912. Two years later the front line ran through West Flanders, and most of the dogs were killed, lost or taken away. Nic de Sottegem, a survivor who had served with the Belgian army, won at Antwerp in 1920 and became the father of the rebuilt breed. Belgium and France agreed a joint standard in 1936. The Bouvier grew heavier and more coated, a guard and show dog more than a drover, and served again as a police and army dog.",
+            "es": "Granjeros, tratantes de ganado y carniceros de Flandes tenían estos perros para llevar el ganado al mercado, cuidar el corral y tirar de carros, y cada granja tenía su tipo hasta que los criadores de Roeselare acordaron un estándar en 1912. Dos años después el frente atravesaba Flandes Occidental, y la mayoría de los perros murieron, se perdieron o se los llevaron. Nic de Sottegem, un sobreviviente que había servido en el ejército belga, ganó en Amberes en 1920 y fue el padre de la raza reconstruida. Bélgica y Francia acordaron un estándar común en 1936. El boyero se volvió más pesado y de pelo más abundante, más perro de guardia y de exposición que de arreo, y volvió a servir como perro policía y militar."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Saved by",
+                "es": "Salvado por"
+              },
+              "value": {
+                "en": "Nic de Sottegem, champion at Antwerp in 1920",
+                "es": "Nic de Sottegem, campeón en Amberes en 1920"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "Bouvier des Flandres",
+            "es": "Boyero de Flandes"
+          }
+        },
+        {
+          "id": "berger-picard",
+          "name": {
+            "en": "Berger Picard",
+            "es": "Pastor de Picardía"
+          },
+          "at": [
+            2.3,
+            49.89
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1863",
+          "place": {
+            "en": "Picardy, around Amiens and the Somme, France",
+            "es": "Picardía, cerca de Amiens y el Somme, Francia"
+          },
+          "country": "FRA",
+          "text": {
+            "en": "The rough-coated sheepdog of Picardy's farms, shown at Paris in 1863. Both World Wars were fought across its homeland on the Somme and left it close to extinction.",
+            "es": "El perro pastor de pelo áspero de las granjas de Picardía, exhibido en París en 1863. Las dos guerras mundiales se libraron en su tierra, el Somme, y lo dejaron al borde de la extinción."
+          },
+          "details": {
+            "en": "Picards herded sheep and cattle around Amiens and the Somme, and are often called the oldest of the French sheepdogs, though their early history is uncertain. Shepherds valued them; fanciers did not, and few were shown. The trenches of the First World War cut through the very farms where they lived, and the Second World War brought fighting there again. After 1945 breeders searched the farms of Picardy for dogs of the old type and rebuilt the breed. It is still rare, but it kept its natural shaggy coat and tall upright ears, and found new fans after the 2005 film Because of Winn-Dixie.",
+            "es": "Los picardos arreaban ovejas y vacas en torno a Amiens y el Somme, y a menudo se los llama los más antiguos de los perros pastores franceses, aunque su historia temprana es incierta. Los pastores los apreciaban; los aficionados a las exposiciones no, y se exhibieron pocos. Las trincheras de la Primera Guerra Mundial cortaron las mismas granjas donde vivían, y la Segunda Guerra Mundial volvió a llevar los combates allí. Después de 1945, los criadores buscaron en las granjas de Picardía perros del tipo antiguo y reconstruyeron la raza. Sigue siendo rara, pero conservó su pelo natural y desgreñado y sus orejas altas y erguidas, y ganó nuevos admiradores con la película de 2005 Mi amigo Winn-Dixie."
+          },
+          "wiki": {
+            "en": "Berger Picard",
+            "es": "Berger Picard"
+          }
+        },
+        {
+          "id": "leonberger",
+          "name": {
+            "en": "Leonberger",
+            "es": "Leonberger"
+          },
+          "at": [
+            9.014,
+            48.799
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1846",
+          "place": {
+            "en": "Leonberg, Baden-Württemberg, Germany",
+            "es": "Leonberg, Baden-Wurtemberg, Alemania"
+          },
+          "country": "DEU",
+          "text": {
+            "en": "A giant dog bred from 1846 by Heinrich Essig of Leonberg, who wanted a dog like the lion on his town's arms. Each World War nearly ended it, and it was rebuilt from a handful of dogs.",
+            "es": "Un perro gigante criado desde 1846 por Heinrich Essig, de Leonberg, que quería un perro como el león del escudo de su ciudad. Cada guerra mundial casi acabó con él, y se reconstruyó a partir de unos pocos perros."
+          },
+          "details": {
+            "en": "Essig, a dealer and town councillor, said he had crossed a Newfoundland with a dog from the Great St Bernard Hospice and later a Pyrenean, and he sold his dogs to royal houses across Europe. A standard was written in the 1890s. After the First World War the breed was refounded from five dogs, and after the Second only a few more survived: breeders often say that every Leonberger today goes back to eight dogs that lived through 1945. Today's Leonberger is a calm family giant, fawn to red with a black mask, and like most very big dogs it is rather short-lived.",
+            "es": "Essig, comerciante y concejal, decía haber cruzado un terranova con un perro del hospicio del Gran San Bernardo y luego con un pirenaico, y vendió sus perros a casas reales de toda Europa. En la década de 1890 se escribió un estándar. Después de la Primera Guerra Mundial la raza se refundó con cinco perros, y después de la Segunda sobrevivieron solo unos pocos más: los criadores suelen decir que todos los leonberger actuales descienden de ocho perros que sobrevivieron a 1945. El leonberger de hoy es un gigante tranquilo de familia, de color leonado a rojizo con máscara negra, y como casi todos los perros muy grandes vive poco."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "After 1918",
+                "es": "Después de 1918"
+              },
+              "value": {
+                "en": "About 25 dogs found, 5 fit to breed",
+                "es": "Unos 25 perros hallados, 5 aptos para criar"
+              }
+            },
+            {
+              "label": {
+                "en": "New breed club",
+                "es": "Nuevo club de la raza"
+              },
+              "value": {
+                "en": "Founded in 1922",
+                "es": "Fundado en 1922"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "Leonberger",
+            "es": "Leonberger"
+          }
+        }
+      ]
+    },
+    {
+      "date": "1945",
+      "title": {
+        "en": "The Second World War",
+        "es": "La Segunda Guerra Mundial"
+      },
+      "text": {
+        "en": "The Second World War brought bombs, hunger and the killing of pets. In Japan most Akitas were killed for their fur; from 1945 Madame Bennert in Brussels gathered the last Löwchen.",
+        "es": "La Segunda Guerra Mundial trajo bombas, hambre y la matanza de mascotas. En Japón la mayoría de los akitas murió por su piel; desde 1945, Madame Bennert, en Bruselas, reunió a los últimos pequeños perros león."
+      },
+      "details": {
+        "en": "When war came in September 1939, by one estimate Londoners took about 400,000 cats and dogs to be put down in a single week, fearing bombs and food shortages, after an official leaflet suggested it might be kindest. Across Europe, rationing made dogs hard to feed, shows stopped and litters were few. The Leonberger fell again to a handful, and in Poland the vet Danuta Hryniewicz later rebuilt the Lowland Sheepdog from a few survivors. In Japan, breeders in Ōdate had founded a society in 1927 to save the Akita from crossbreeding, and in 1931 it was declared a Natural Monument. But as food ran out late in the war, dogs were taken and killed for their fur and meat, and only the army's German Shepherds were spared; some owners hid their Akitas in the mountains or crossed them with Shepherds. After 1945 Japanese breeders rebuilt the old fox-like type from the few survivors, while American servicemen took home the heavier dogs that became the American Akita. In Brussels, Madame Bennert began searching in 1945 for the last little lion dogs.",
+        "es": "Cuando llegó la guerra, en septiembre de 1939, según un cálculo, los londinenses llevaron a sacrificar unos 400 000 gatos y perros en una sola semana, por miedo a las bombas y a la escasez de comida, después de que un folleto oficial sugiriera que eso podía ser lo más compasivo. En toda Europa, el racionamiento hacía difícil alimentar a los perros, las exposiciones se suspendieron y hubo pocas camadas. El leonberger volvió a quedar en unos pocos perros, y en Polonia la veterinaria Danuta Hryniewicz reconstruyó después el pastor polaco de llanura a partir de unos pocos sobrevivientes. En Japón, criadores de Ōdate habían fundado en 1927 una sociedad para salvar al akita de los cruces, y en 1931 fue declarado Monumento Natural. Pero cuando se acabó la comida al final de la guerra, los perros fueron requisados y sacrificados por su piel y su carne, y solo se salvaron los pastores alemanes del ejército; algunos dueños escondieron a sus akitas en las montañas o los cruzaron con pastores alemanes. Después de 1945, los criadores japoneses reconstruyeron el antiguo tipo, parecido al zorro, a partir de los pocos sobrevivientes, mientras soldados estadounidenses se llevaron a su país los perros más pesados que dieron origen al akita americano. En Bruselas, Madame Bennert empezó a buscar en 1945 a los últimos pequeños perros león."
+      },
+      "camera": {
+        "lon": 85,
+        "lat": 45,
+        "zoom": 1.4
+      },
+      "moves": [
+        {
+          "side": "oldblood",
+          "path": [
+            [
+              139.65,
+              35.4
+            ],
+            [
+              139.75,
+              35.15
+            ],
+            [
+              139.75,
+              34.85
+            ],
+            [
+              140.3,
+              34.75
+            ],
+            [
+              142,
+              35
+            ],
+            [
+              155,
+              38
+            ],
+            [
+              180,
+              42
+            ],
+            [
+              -155,
+              40
+            ],
+            [
+              -135,
+              36
+            ],
+            [
+              -118.27,
+              33.72
+            ]
+          ],
+          "by": "sea",
+          "label": {
+            "en": "Akitas taken to America, 1937 and after 1945",
+            "es": "Akitas llevados a Estados Unidos, en 1937 y después de 1945"
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "british-pet-massacre-1939",
+          "name": {
+            "en": "The British pet massacre of 1939",
+            "es": "La matanza de mascotas británica de 1939"
+          },
+          "at": [
+            -0.1276,
+            51.5072
+          ],
+          "cat": "dog",
+          "type": "event",
+          "date": "1939-09",
+          "place": {
+            "en": "London, England",
+            "es": "Londres, Inglaterra"
+          },
+          "country": "GBR",
+          "text": {
+            "en": "In the first days of the Second World War, Britons had hundreds of thousands of pets put down, by one estimate about 400,000 in London in a single week, for fear of bombs and hunger.",
+            "es": "En los primeros días de la Segunda Guerra Mundial, los británicos hicieron sacrificar a cientos de miles de mascotas, según un cálculo unas 400 000 en Londres en una sola semana, por miedo a las bombas y al hambre."
+          },
+          "details": {
+            "en": "Shortly before the war, a government committee on animals in air raids issued a leaflet that told owners who could not send their pets to the country that it might be kindest to have them destroyed. When war was declared on 3 September 1939, queues formed outside vets' surgeries and animal charities, and one charity buried the bodies by the thousand in a meadow at Ilford, east of London. No law required any of it. The historian Hilda Kean, who told the story in 2017, showed how fear and confusion, more than orders, drove the killing. Pedigree breeding suffered too: dog shows stopped, food was rationed and many kennels were broken up for the length of the war.",
+            "es": "Poco antes de la guerra, un comité del gobierno sobre los animales en los bombardeos publicó un folleto que decía a los dueños que no pudieran enviar a sus mascotas al campo que quizá lo más compasivo era sacrificarlas. Cuando se declaró la guerra, el 3 de septiembre de 1939, se formaron filas ante los veterinarios y las sociedades protectoras, y una de ellas enterró los cuerpos por miles en un prado de Ilford, al este de Londres. Ninguna ley lo exigía. La historiadora Hilda Kean, que contó esta historia en 2017, mostró que el miedo y la confusión, más que las órdenes, impulsaron la matanza. La cría de perros de raza también sufrió: las exposiciones se suspendieron, la comida se racionó y muchos criaderos se disolvieron mientras duró la guerra."
+          },
+          "wiki": {
+            "en": "British pet massacre",
+            "es": "Masacre británica de mascotas"
+          }
+        },
+        {
+          "id": "polish-lowland-sheepdog",
+          "name": {
+            "en": "Polish Lowland Sheepdog",
+            "es": "Pastor polaco de llanura"
+          },
+          "at": [
+            19.5,
+            52.1
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1959",
+          "place": {
+            "en": "The lowlands of Poland",
+            "es": "Las llanuras de Polonia"
+          },
+          "country": "POL",
+          "text": {
+            "en": "The shaggy herding dog of the Polish plains. The Second World War left very few; the vet Danuta Hryniewicz rebuilt the breed, and her dog Smok became the model for its 1959 standard.",
+            "es": "El perro pastor lanudo de las llanuras polacas. La Segunda Guerra Mundial dejó muy pocos; la veterinaria Danuta Hryniewicz reconstruyó la raza, y su perro Smok fue el modelo de su estándar de 1959."
+          },
+          "details": {
+            "en": "Shepherds on the Polish plains kept these medium-sized, long-coated dogs to herd and guard sheep. A story says Polish merchants traded some in Scotland in 1514 and that they helped make the Bearded Collie, but it is not proven. The war and the occupation of Poland scattered the farms and their dogs. Afterwards Danuta Hryniewicz searched for survivors and bred from them; her male Smok, 'Dragon', set the type, and the standard was accepted in 1959. All modern dogs trace back to those few post-war survivors. Once a farm worker, it is now mostly a companion and show dog.",
+            "es": "Los pastores de las llanuras polacas tenían estos perros medianos de pelo largo para arrear y cuidar las ovejas. Una historia dice que unos mercaderes polacos cambiaron algunos en Escocia en 1514 y que ayudaron a crear el bearded collie, pero no está probado. La guerra y la ocupación de Polonia dispersaron las granjas y sus perros. Después, Danuta Hryniewicz buscó sobrevivientes y crio con ellos; su macho Smok, «Dragón», fijó el tipo, y el estándar se aceptó en 1959. Todos los perros actuales descienden de esos pocos sobrevivientes de la posguerra. Antes perro de granja, hoy es sobre todo perro de compañía y de exposición."
+          },
+          "wiki": {
+            "en": "Polish Lowland Sheepdog",
+            "es": "Pastor de Valée"
+          }
+        },
+        {
+          "id": "lowchen",
+          "name": {
+            "en": "Löwchen",
+            "es": "Pequeño perro león"
+          },
+          "at": [
+            4.37,
+            50.835
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1550",
+          "place": {
+            "en": "Brussels, Belgium, where it was saved",
+            "es": "Bruselas, Bélgica, donde se salvó"
+          },
+          "country": "BEL",
+          "text": {
+            "en": "A small long-haired dog, clipped like a lion, known in European art from the 1500s. Almost lost by 1945, it was saved from a few dogs gathered by Madame Bennert of Brussels.",
+            "es": "Un perro pequeño de pelo largo, esquilado como un león, conocido en el arte europeo desde el siglo XVI. Casi perdido en 1945, se salvó a partir de unos pocos perros reunidos por Madame Bennert, de Bruselas."
+          },
+          "details": {
+            "en": "Little dogs with a lion clip appear in paintings and tapestries from the 1500s, and the FCI gives France as the breed's home, though its early history is uncertain. By the 1900s few were left. From 1945 Madame Bennert, a Belgian breeder, searched for the last ones, and a German vet, Hans Rickert, bred from her dogs at his kennel; nearly every Löwchen today descends from these few. In the 1960s and early 1970s only a few dozen were registered, and the Guinness Book of Records listed it as the rarest dog breed in the world. Numbers have grown since, but it is still uncommon.",
+            "es": "Perritos con corte de león aparecen en pinturas y tapices desde el siglo XVI, y la FCI da a Francia como su país de origen, aunque su historia temprana es incierta. En el siglo XX quedaban pocos. Desde 1945 Madame Bennert, una criadora belga, buscó a los últimos, y un veterinario alemán, Hans Rickert, crio con sus perros en su criadero; casi todos los pequeños perros león actuales descienden de esos pocos. En la década de 1960 y a comienzos de la de 1970 solo había unas pocas decenas registradas, y el libro Guinness de los récords la presentó como la raza de perro más rara del mundo. Desde entonces su número creció, pero sigue siendo poco común."
+          },
+          "wiki": {
+            "en": "Löwchen",
+            "es": "Pequeño perro león"
+          }
+        },
+        {
+          "id": "akita",
+          "name": {
+            "en": "Akita",
+            "es": "Akita inu"
+          },
+          "at": [
+            140.565,
+            40.271
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1927",
+          "place": {
+            "en": "Ōdate, Akita Prefecture, Japan",
+            "es": "Ōdate, prefectura de Akita, Japón"
+          },
+          "country": "JPN",
+          "text": {
+            "en": "The big spitz of northern Japan, saved from crossbreeding by an Ōdate society in 1927 and named a Natural Monument in 1931. The Second World War nearly finished it again.",
+            "es": "El gran spitz del norte de Japón, salvado de los cruces por una sociedad de Ōdate en 1927 y declarado Monumento Natural en 1931. La Segunda Guerra Mundial casi acabó de nuevo con él."
+          },
+          "details": {
+            "en": "Akitas hunted with the Matagi hunters of the mountains, and in Ōdate they were also set to fight and crossed with Tosas and Western mastiffs, so the old type was fading by the 1920s. The Akita Inu Hozonkai, founded in Ōdate in 1927, set out to save it, and the faithful Hachikō, who waited at Shibuya Station for his dead master, made the breed famous. In the war most Akitas were killed for their fur or died of hunger. From the few survivors, some of them crossbred, Japanese breeders after 1945 bred back to a lighter, fox-faced spitz with a red, sesame, brindle or white coat.",
+            "es": "Los akitas cazaban con los matagi, cazadores de las montañas, y en Ōdate también se los hacía pelear y se los cruzaba con tosas y mastines occidentales, así que el tipo antiguo se iba perdiendo en la década de 1920. La Akita Inu Hozonkai, fundada en Ōdate en 1927, se propuso salvarlo, y el fiel Hachikō, que esperaba en la estación de Shibuya a su dueño muerto, hizo famosa la raza. En la guerra la mayoría de los akitas fueron sacrificados por su piel o murieron de hambre. A partir de los pocos sobrevivientes, algunos cruzados, los criadores japoneses volvieron después de 1945 a un spitz más liviano, de cara de zorro y pelaje rojo, sésamo, atigrado o blanco."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Breed society",
+                "es": "Sociedad de la raza"
+              },
+              "value": {
+                "en": "Akita Inu Hozonkai, founded in Ōdate in 1927",
+                "es": "Akita Inu Hozonkai, fundada en Ōdate en 1927"
+              }
+            },
+            {
+              "label": {
+                "en": "Natural Monument of Japan",
+                "es": "Monumento Natural de Japón"
+              },
+              "value": {
+                "en": "1931",
+                "es": "1931"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "Akita (dog breed)",
+            "es": "Akita Inu"
+          }
+        },
+        {
+          "id": "american-akita",
+          "name": {
+            "en": "American Akita",
+            "es": "Akita americano"
+          },
+          "at": [
+            -118.24,
+            34.05
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1956",
+          "place": {
+            "en": "The United States (the first breed club formed in California)",
+            "es": "Estados Unidos (el primer club de la raza nació en California)"
+          },
+          "country": "USA",
+          "text": {
+            "en": "The heavier, bear-headed Akita kept in the United States from dogs brought home by servicemen after 1945. The FCI split it from the Japanese Akita in 1999.",
+            "es": "El akita más pesado, de cabeza de oso, criado en Estados Unidos a partir de perros que llevaron los soldados después de 1945. La FCI lo separó del akita japonés en 1999."
+          },
+          "details": {
+            "en": "Helen Keller brought the first Akita to the United States in 1937. After the war, servicemen in Japan took home big dogs of the type then common there, which carried the mark of the crosses with mastiffs and German Shepherds. American owners formed a club in 1956 and kept that type, while Japan went back to the lighter, fox-like dog. The two drew apart: the FCI split them in 1999 and has called this one the American Akita since 2006, while the American Kennel Club still treats both as one breed.",
+            "es": "Helen Keller llevó el primer akita a Estados Unidos en 1937. Después de la guerra, soldados destinados en Japón se llevaron perros grandes del tipo entonces común allí, que llevaban la marca de los cruces con mastines y pastores alemanes. Los dueños estadounidenses formaron un club en 1956 y conservaron ese tipo, mientras Japón volvía al perro más liviano, parecido al zorro. Los dos se separaron: la FCI los dividió en 1999 y desde 2006 llama a este akita americano, mientras que el American Kennel Club todavía los trata como una sola raza."
+          },
+          "wiki": {
+            "en": "American Akita",
+            "es": "Akita Americano"
+          }
+        }
+      ]
+    },
+    {
+      "date": "1956",
+      "title": {
+        "en": "The xolo comes home",
+        "es": "El regreso del xolo"
+      },
+      "text": {
+        "en": "By the 1950s the hairless xoloitzcuintle had almost vanished. After a search of remote villages in 1954, Mexico's kennel federation recognised it as a breed in 1956.",
+        "es": "En la década de 1950 el xoloitzcuintle, el perro sin pelo, casi había desaparecido. Tras una búsqueda en pueblos remotos en 1954, la Federación Canófila Mexicana lo reconoció como raza en 1956."
+      },
+      "details": {
+        "en": "For more than 2,000 years hairless dogs had lived with the peoples of Mexico. The Aztecs named the xoloitzcuintle after Xolotl, god of death, believed it guided souls through the underworld, and also ate it. After the Conquest it was crossed with Spanish dogs, often scorned as ugly and eaten in hard times, and it survived mostly in villages of Guerrero, Oaxaca and the west, where people kept it as a warm bedfellow believed to ease aches. In the 1930s and 1940s artists made it a symbol of Mexico's Indigenous past: Frida Kahlo kept xolos at the Blue House in Coyoacán and painted them. Yet pure dogs were very rare, and the American Kennel Club, which had listed it as the Mexican Hairless in 1887, dropped it in 1959 for lack of dogs. In 1954 the Federación Canófila Mexicana sent Norman Pelham Wright to look for pure xolos in remote villages. He brought back about ten, and in 1956 the federation adopted a standard. Today the xolo, in three sizes, is a national symbol.",
+        "es": "Durante más de 2000 años los perros sin pelo vivieron con los pueblos de México. Los aztecas llamaron al xoloitzcuintle por Xólotl, dios de la muerte, creían que guiaba a las almas por el inframundo, y también lo comían. Después de la Conquista se cruzó con perros españoles, a menudo se lo despreció por feo y se lo comió en tiempos difíciles, y sobrevivió sobre todo en pueblos de Guerrero, Oaxaca y el occidente, donde la gente lo tenía como un cálido compañero de cama que, se creía, aliviaba los dolores. En las décadas de 1930 y 1940 los artistas lo hicieron símbolo del pasado indígena de México: Frida Kahlo tenía xolos en la Casa Azul de Coyoacán y los pintó. Aun así, los perros puros eran muy raros, y el American Kennel Club, que lo había registrado como Mexican Hairless en 1887, lo dio de baja en 1959 por falta de perros. En 1954 la Federación Canófila Mexicana envió a Norman Pelham Wright a buscar xolos puros en pueblos remotos. Trajo unos diez, y en 1956 la federación adoptó un estándar. Hoy el xolo, en tres tamaños, es un símbolo nacional."
+      },
+      "camera": {
+        "lon": -100.5,
+        "lat": 18.8,
+        "zoom": 5.2
+      },
+      "moves": [
+        {
+          "side": "search",
+          "path": [
+            [
+              -99.13,
+              19.43
+            ],
+            [
+              -99.23,
+              18.92
+            ],
+            [
+              -99.54,
+              18.35
+            ],
+            [
+              -99.5,
+              17.55
+            ],
+            [
+              -99.7,
+              17.2
+            ]
+          ],
+          "by": "land",
+          "label": {
+            "en": "The search for pure xolos, 1954",
+            "es": "La búsqueda de xolos puros, 1954"
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "xoloitzcuintle",
+          "name": {
+            "en": "Xoloitzcuintle",
+            "es": "Xoloitzcuintle"
+          },
+          "at": [
+            -103.72,
+            19.24
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "-300",
+          "place": {
+            "en": "Western Mexico (Colima); revived in Mexico City",
+            "es": "Occidente de México (Colima); recuperado en Ciudad de México"
+          },
+          "country": "MEX",
+          "text": {
+            "en": "The hairless dog of ancient Mexico, named after the god Xolotl and known from clay figures over 2,000 years old. Nearly lost by the 1950s, it was revived and is now a national symbol.",
+            "es": "El perro sin pelo del México antiguo, llamado así por el dios Xólotl y conocido por figuras de barro de más de 2000 años. Casi perdido en la década de 1950, se recuperó y hoy es un símbolo nacional."
+          },
+          "details": {
+            "en": "Its hairlessness comes from a single gene variant shared with the Peruvian Hairless Dog and the Chinese Crested. Puppies with two copies die before birth, so coated puppies are born in most litters, and hairless dogs often lack premolars. Claims that the breed is 3,500 years old are not proven, but clay dogs from the shaft tombs of Colima, over 2,000 years old, show its forebears. It is bred in three sizes, from toy to standard. In 2016 Mexico City declared it part of its cultural heritage, and the American Kennel Club, which dropped it in 1959, recognised it again in 2011.",
+            "es": "La falta de pelo se debe a una sola variante genética que comparte con el perro sin pelo del Perú y el crestado chino. Los cachorros con dos copias mueren antes de nacer, así que en casi todas las camadas nacen cachorros con pelo, y los perros sin pelo a menudo no tienen premolares. No está probado que la raza tenga 3500 años, pero los perros de barro de las tumbas de tiro de Colima, de más de 2000 años, muestran a sus antepasados. Se cría en tres tamaños, de toy a estándar. En 2016 la Ciudad de México lo declaró parte de su patrimonio cultural, y el American Kennel Club, que lo había dado de baja en 1959, volvió a reconocerlo en 2011."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "First standard",
+                "es": "Primer estándar"
+              },
+              "value": {
+                "en": "Federación Canófila Mexicana, in 1956",
+                "es": "Federación Canófila Mexicana, en 1956"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "Xoloitzcuintle",
+            "es": "Xoloitzcuintle"
+          }
+        },
+        {
+          "id": "federacion-canofila-mexicana",
+          "name": {
+            "en": "Federación Canófila Mexicana",
+            "es": "Federación Canófila Mexicana"
+          },
+          "at": [
+            -99.1332,
+            19.4326
+          ],
+          "cat": "dog",
+          "type": "institution",
+          "date": "1940",
+          "place": {
+            "en": "Mexico City, Mexico",
+            "es": "Ciudad de México, México"
+          },
+          "country": "MEX",
+          "text": {
+            "en": "Mexico's kennel federation, founded in 1940 and a member of the FCI. It sent the 1954 search for the last pure xolos and recognised the breed in 1956.",
+            "es": "La federación canina de México, fundada en 1940 y miembro de la FCI. Organizó en 1954 la búsqueda de los últimos xolos puros y reconoció la raza en 1956."
+          },
+          "details": {
+            "en": "The federation keeps Mexico's stud book and holds the standards of the two breeds Mexico gave the FCI, the xoloitzcuintle and the Chihuahua. When it took up the xolo, only a few pure dogs were known, and it backed the search of 1954 and the breeding programme that followed. Its later work with breeders and the authorities helped turn an almost forgotten village dog into a celebrated breed and a symbol of Mexican identity.",
+            "es": "La federación lleva el libro de orígenes de México y custodia los estándares de las dos razas que México dio a la FCI, el xoloitzcuintle y el chihuahua. Cuando se ocupó del xolo, solo se conocían unos pocos perros puros, y apoyó la búsqueda de 1954 y el programa de cría que la siguió. Su trabajo posterior con criadores y autoridades ayudó a convertir a un perro de pueblo casi olvidado en una raza célebre y un símbolo de la identidad mexicana."
+          }
+        },
+        {
+          "id": "xolo-search-1954",
+          "name": {
+            "en": "The search for the last xolos (1954)",
+            "es": "La búsqueda de los últimos xolos (1954)"
+          },
+          "at": [
+            -99.7,
+            17.2
+          ],
+          "cat": "dog",
+          "type": "event",
+          "date": "1954",
+          "place": {
+            "en": "Remote villages of Guerrero and Oaxaca, Mexico",
+            "es": "Pueblos remotos de Guerrero y Oaxaca, México"
+          },
+          "country": "MEX",
+          "text": {
+            "en": "In 1954 Mexico's kennel federation sent Norman Pelham Wright to look for pure hairless dogs in remote villages of Guerrero and Oaxaca. He found about ten, the base of the revived breed.",
+            "es": "En 1954 la Federación Canófila Mexicana envió a Norman Pelham Wright a buscar perros sin pelo puros en pueblos remotos de Guerrero y Oaxaca. Halló unos diez, la base de la raza recuperada."
+          },
+          "details": {
+            "en": "Wright, a dog expert living in Mexico, travelled with a small team to villages far from the towns, where families still kept hairless dogs as their grandparents had. Many dogs were mixed, but he chose about ten that matched the old type and took them back to Mexico City for a breeding programme. He later wrote a book on the breed, El enigma del xoloitzcuintli. Accounts differ on the details of the journeys, and other searches followed in the 1950s, but the modern xolo was rebuilt from these few village dogs.",
+            "es": "Wright, un experto en perros que vivía en México, viajó con un pequeño equipo a pueblos alejados de las ciudades, donde las familias aún tenían perros sin pelo como sus abuelos. Muchos perros eran mestizos, pero eligió unos diez que se ajustaban al tipo antiguo y los llevó a la Ciudad de México para un programa de cría. Más tarde escribió un libro sobre la raza, El enigma del xoloitzcuintli. Los relatos difieren en los detalles de los viajes, y en la década de 1950 hubo otras búsquedas, pero el xolo moderno se reconstruyó a partir de estos pocos perros de pueblo."
+          },
+          "wiki": {
+            "en": "Xoloitzcuintle",
+            "es": "Xoloitzcuintle"
+          }
+        },
+        {
+          "id": "frida-kahlo",
+          "name": {
+            "en": "Frida Kahlo",
+            "es": "Frida Kahlo"
+          },
+          "at": [
+            -99.1625,
+            19.3551
+          ],
+          "cat": "dog",
+          "type": "person",
+          "date": "1938",
+          "life": [
+            "1907-07-06",
+            "1954-07-13"
+          ],
+          "place": {
+            "en": "The Blue House (Casa Azul), Coyoacán, Mexico City",
+            "es": "La Casa Azul, Coyoacán, Ciudad de México"
+          },
+          "country": "MEX",
+          "text": {
+            "en": "The Mexican painter kept xolos at the Blue House in Coyoacán and put them in her paintings, among them her favourite, Señor Xólotl, helping make the ancient dog a symbol of Mexico.",
+            "es": "La pintora mexicana tenía xolos en la Casa Azul de Coyoacán y los puso en sus cuadros, entre ellos a su favorito, el señor Xólotl, y ayudó a hacer del antiguo perro un símbolo de México."
+          },
+          "details": {
+            "en": "Kahlo and her husband, the muralist Diego Rivera, belonged to a movement that celebrated Mexico's Indigenous past against European fashion, and they filled the Blue House with pre-Columbian art, plants and animals: monkeys, parrots, a deer and a pack of hairless dogs. Xolos appear in her Itzcuintli Dog with Me of about 1938 and in The Love Embrace of the Universe of 1949, where Señor Xólotl lies curled up asleep. The house is now the Frida Kahlo Museum, and xolos still live in its garden.",
+            "es": "Kahlo y su esposo, el muralista Diego Rivera, formaban parte de un movimiento que celebraba el pasado indígena de México frente a la moda europea, y llenaron la Casa Azul de arte prehispánico, plantas y animales: monos, loros, un venado y una jauría de perros sin pelo. Los xolos aparecen en su Perro itzcuintli conmigo, de hacia 1938, y en El abrazo de amor del universo, de 1949, donde el señor Xólotl duerme enroscado. La casa es hoy el Museo Frida Kahlo, y en su jardín todavía viven xolos."
+          },
+          "wiki": {
+            "en": "Frida Kahlo",
+            "es": "Frida Kahlo"
+          }
+        }
+      ]
+    },
+    {
+      "date": "1981",
+      "title": {
+        "en": "Water dogs out of work",
+        "es": "Perros de agua sin trabajo"
+      },
+      "text": {
+        "en": "Laws, taxes and a changing fishery emptied Newfoundland of its water dogs: the last two were photographed in the early 1980s. In Britain, protecting otters in 1978 left the Otterhound without work.",
+        "es": "Leyes, impuestos y una pesca que cambiaba dejaron a Terranova sin sus perros de agua: los dos últimos se fotografiaron a comienzos de los años ochenta. En Gran Bretaña, la protección de la nutria en 1978 dejó al otterhound sin trabajo."
+      },
+      "details": {
+        "en": "For two centuries the medium-sized black water dog of Newfoundland's outports fetched fish that slipped off the hooks and hauled in lines, and English visitors took it home to make the Labrador and other retrievers. At home it had few friends in government. From the late 1700s governors and later laws limited dogs to protect sheep, dog taxes cut their numbers, and in the 1890s British quarantine rules ended the trade in dogs to England. As the fishery changed, the dogs lost their work. By the 1970s only a few old dogs lived in remote outports, and the last two known, both males, were photographed in the early 1980s; with them the line ended, though its blood lives on in millions of retrievers. The Otterhound lost its job in another way. Packs had hunted otters on British rivers for centuries, but pesticides and polluted water made otters scarce, and in 1978 they were protected in England and Wales. The packs broke up or turned to mink, and few hounds found homes.",
+        "es": "Durante dos siglos, el perro de agua negro y mediano de los pueblos pesqueros de Terranova recogió los peces que se soltaban del anzuelo y arrastró los sedales, y los visitantes ingleses se lo llevaron a su país para crear el labrador y otros retrievers. En su tierra tuvo pocos amigos en el gobierno. Desde fines del siglo XVIII, gobernadores y luego leyes limitaron los perros para proteger a las ovejas, los impuestos sobre los perros redujeron su número, y en la década de 1890 las normas británicas de cuarentena acabaron con el comercio de perros hacia Inglaterra. Al cambiar la pesca, los perros perdieron su trabajo. En la década de 1970 solo quedaban algunos perros viejos en pueblos remotos, y los dos últimos que se conocen, ambos machos, se fotografiaron a comienzos de los años ochenta; con ellos terminó el linaje, aunque su sangre sigue viva en millones de retrievers. El otterhound perdió su trabajo de otra manera. Las jaurías habían cazado nutrias en los ríos británicos durante siglos, pero los plaguicidas y la contaminación del agua hicieron escasear a las nutrias, y en 1978 quedaron protegidas en Inglaterra y Gales. Las jaurías se disolvieron o pasaron a cazar visones, y pocos sabuesos encontraron hogar."
+      },
+      "camera": {
+        "lon": -28,
+        "lat": 50,
+        "zoom": 2.6
+      },
+      "moves": [
+        {
+          "side": "oldblood",
+          "path": [
+            [
+              -52.68,
+              47.56
+            ],
+            [
+              -45,
+              48.2
+            ],
+            [
+              -30,
+              49.2
+            ],
+            [
+              -15,
+              49.6
+            ],
+            [
+              -6.5,
+              49.5
+            ],
+            [
+              -3.2,
+              50.2
+            ],
+            [
+              -1.95,
+              50.66
+            ]
+          ],
+          "by": "sea",
+          "label": {
+            "en": "Water dogs to Poole with the cod trade, 1800s",
+            "es": "Perros de agua a Poole con el comercio del bacalao, siglo XIX"
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "st-johns-water-dog",
+          "name": {
+            "en": "St John’s Water Dog",
+            "es": "Perro de agua de San Juan"
+          },
+          "at": [
+            -53.22,
+            47.7
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1700",
+          "until": "1981",
+          "place": {
+            "en": "Fishing outports of Newfoundland, Canada",
+            "es": "Pueblos pesqueros de Terranova, Canadá"
+          },
+          "country": "CAN",
+          "text": {
+            "en": "The fishermen's dog of Newfoundland's outports, short-coated and mostly black, that fetched fish and lines from icy water. Forebear of the Labrador, it died out in the early 1980s.",
+            "es": "El perro de los pescadores de los pueblos de Terranova, de pelo corto y casi todo negro, que recogía peces y sedales del agua helada. Antepasado del labrador, se extinguió a comienzos de los años ochenta."
+          },
+          "details": {
+            "en": "It was never a breed with a stud book, only the working dog of fishing families: medium-sized, with a thick, oily coat, an otter-like tail and often a white blaze on the chest. Ships of the cod trade carried dogs to Poole in Dorset, where English sportsmen bought them for shooting and made them into the Labrador, the Flat-coated and other retrievers. On the island its numbers fell under dog laws and taxes, and the last two known dogs, both old males, were photographed in a remote area in the early 1980s. With no female left, the old water dog was gone.",
+            "es": "Nunca fue una raza con libro de orígenes, sino el perro de trabajo de las familias de pescadores: mediano, de pelo espeso y aceitoso, cola como de nutria y a menudo una mancha blanca en el pecho. Los barcos del comercio del bacalao llevaron perros a Poole, en Dorset, donde los cazadores ingleses los compraron para cazar y los convirtieron en el labrador, el retriever de pelo liso y otros retrievers. En la isla su número cayó por las leyes e impuestos sobre los perros, y los dos últimos que se conocen, ambos machos viejos, se fotografiaron en una zona remota a comienzos de los años ochenta. Sin ninguna hembra, el antiguo perro de agua desapareció."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Last known dogs",
+                "es": "Últimos perros conocidos"
+              },
+              "value": {
+                "en": "Two old males, photographed in the early 1980s",
+                "es": "Dos machos viejos, fotografiados a comienzos de los años ochenta"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "St. John's water dog",
+            "es": "Perro de aguas de San Juan"
+          }
+        },
+        {
+          "id": "newfoundland",
+          "name": {
+            "en": "Newfoundland",
+            "es": "Terranova"
+          },
+          "at": [
+            -52.71,
+            47.56
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1775",
+          "place": {
+            "en": "Island of Newfoundland, Canada",
+            "es": "Isla de Terranova, Canadá"
+          },
+          "country": "CAN",
+          "text": {
+            "en": "The giant cousin of the St John’s water dog, bred on the island to haul nets and wood and save people from the sea. Taken up by fanciers in Britain, it survived as a breed.",
+            "es": "El primo gigante del perro de agua de San Juan, criado en la isla para arrastrar redes y leña y salvar a la gente del mar. Adoptado por criadores británicos, sobrevivió como raza."
+          },
+          "details": {
+            "en": "The two water dogs of Newfoundland went different ways. The big, heavy-coated Newfoundland caught the eye of painters and poets in Britain, from Edwin Landseer to Lord Byron, whose dog Boatswain has a famous tomb, and it became a show breed with its own clubs and stud book. Fanciers in Britain and abroad kept it alive when its working life on the island ended, while its smaller cousin, which no one showed, had no such friends. Newfoundlands still train for water rescue, jumping from boats to tow swimmers ashore.",
+            "es": "Los dos perros de agua de Terranova siguieron caminos distintos. El gran terranova, de pelo espeso, llamó la atención de pintores y poetas en Gran Bretaña, de Edwin Landseer a lord Byron, cuyo perro Boatswain tiene una tumba famosa, y se convirtió en raza de exposición con sus propios clubes y libro de orígenes. Los criadores de Gran Bretaña y de otros países lo mantuvieron vivo cuando terminó su vida de trabajo en la isla, mientras que su primo más pequeño, que nadie exhibía, no tuvo esos amigos. Los terranova todavía se entrenan para el rescate acuático: saltan de los botes y remolcan a los bañistas hasta la orilla."
+          },
+          "wiki": {
+            "en": "Newfoundland dog",
+            "es": "Terranova (perro)"
+          }
+        },
+        {
+          "id": "labrador-retriever",
+          "name": {
+            "en": "Labrador Retriever",
+            "es": "Labrador retriever"
+          },
+          "at": [
+            -1.81,
+            50.77
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1830",
+          "place": {
+            "en": "Heron Court, near Christchurch, Dorset, England",
+            "es": "Heron Court, cerca de Christchurch, Dorset, Inglaterra"
+          },
+          "country": "GBR",
+          "text": {
+            "en": "The retriever made in England and Scotland from St John's water dogs landed at Poole. One of the world's most popular dogs, it carries the lost water dog's blood.",
+            "es": "El retriever creado en Inglaterra y Escocia a partir de perros de agua de San Juan desembarcados en Poole. Uno de los perros más populares del mundo, lleva la sangre del perro de agua perdido."
+          },
+          "details": {
+            "en": "From about 1830 the Earls of Malmesbury bred the dogs they bought from Newfoundland on their Heron Court estate in Dorset, and the Dukes of Buccleuch did the same in the Scottish Borders. When imports stopped late in the century, the two kennels exchanged dogs, and their lines became the Labrador Retriever, recognised by The Kennel Club in 1903. So the outport dog survives, changed, in the gundogs, guide dogs and family dogs of the world: the Labrador was the most registered breed in the United States from 1991 to 2021.",
+            "es": "Desde hacia 1830 los condes de Malmesbury criaron los perros que compraban de Terranova en su finca de Heron Court, en Dorset, y los duques de Buccleuch hicieron lo mismo en los Borders escoceses. Cuando las importaciones se detuvieron a fines del siglo, las dos perreras intercambiaron perros, y sus líneas se convirtieron en el labrador retriever, reconocido por The Kennel Club en 1903. Así, el perro de los pueblos pesqueros sobrevive, cambiado, en los perros de caza, los perros guía y los perros de familia del mundo: el labrador fue la raza más registrada de Estados Unidos de 1991 a 2021."
+          },
+          "wiki": {
+            "en": "Labrador Retriever",
+            "es": "Labrador retriever"
+          }
+        },
+        {
+          "id": "otterhound",
+          "name": {
+            "en": "Otterhound",
+            "es": "Otterhound"
+          },
+          "at": [
+            -2.72,
+            52.06
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1800",
+          "place": {
+            "en": "Rivers of England and Wales",
+            "es": "Ríos de Inglaterra y Gales"
+          },
+          "country": "GBR",
+          "text": {
+            "en": "A big, shaggy hound with webbed feet that hunted otters on British rivers. Since otter hunting ended in 1978 it has become one of the rarest breeds in the world, rarer than the giant panda.",
+            "es": "Un gran sabueso de pelo hirsuto y patas palmeadas que cazaba nutrias en los ríos británicos. Desde que terminó la caza de la nutria en 1978 se ha vuelto una de las razas más raras del mundo, más que el panda gigante."
+          },
+          "details": {
+            "en": "Packs hunted otters on British rivers from the Middle Ages, to protect the fish, and the breed took shape in the 1800s: a large hound with an oily, rough coat that could swim for hours and follow an otter's scent on the water. When otters were protected in 1978, the packs broke up, and few hounds went to homes. Fewer than 1,000 are thought to live worldwide, fewer than the giant pandas in the wild, and in some years fewer than 30 puppies are registered in Britain. The Kennel Club lists it among its vulnerable native breeds, and breeders in Britain and North America work to keep it going.",
+            "es": "Las jaurías cazaron nutrias en los ríos británicos desde la Edad Media, para proteger los peces, y la raza tomó forma en el siglo XIX: un sabueso grande de pelo áspero y aceitoso que podía nadar durante horas y seguir el rastro de una nutria sobre el agua. Cuando las nutrias quedaron protegidas en 1978, las jaurías se disolvieron, y pocos sabuesos fueron a parar a hogares. Se cree que quedan menos de 1000 en el mundo, menos que los pandas gigantes en libertad, y algunos años se registran menos de 30 cachorros en Gran Bretaña. The Kennel Club la incluye entre sus razas nativas vulnerables, y criadores de Gran Bretaña y de América del Norte trabajan para mantenerla."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Puppies registered in the UK, 2017",
+                "es": "Cachorros registrados en el Reino Unido, 2017"
+              },
+              "value": {
+                "en": "24 puppies",
+                "es": "24 cachorros"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "Otterhound",
+            "es": "Otterhound"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2020-08",
+      "title": {
+        "en": "The singing dog found again",
+        "es": "El perro cantor, reencontrado"
+      },
+      "text": {
+        "en": "For half a century no one had studied the singing dogs of New Guinea's mountains in the wild. In 2016 an expedition photographed wild dogs near Puncak Jaya, and in 2020 their DNA showed them to be the original population.",
+        "es": "Durante medio siglo nadie había estudiado en libertad a los perros cantores de las montañas de Nueva Guinea. En 2016 una expedición fotografió perros salvajes cerca del Puncak Jaya, y en 2020 su ADN mostró que eran la población original."
+      },
+      "details": {
+        "en": "The New Guinea singing dog, named for its eerie, yodelling howl, is a close cousin of the Australian dingo: both descend from dogs that came with people from Asia thousands of years ago, and in New Guinea some went wild high in the mountains. Western science described it in 1897, and between the 1950s and the 1970s a few were taken from the highlands. All the singing dogs in zoos and homes, a few hundred, descend from about eight of them brought to the United States, and they are badly inbred. The wild dogs were feared lost, known only from local stories and rare sightings. In 2016 the New Guinea Highland Wild Dog Foundation and the University of Papua led an expedition near Puncak Jaya, New Guinea's highest peak, and photographed fifteen wild dogs. In 2018 a second trip took blood from three of them. In 2020 a team led by Elaine Ostrander at the US National Human Genome Research Institute showed that the highland wild dogs and the captive singing dogs are the same, and that the wild dogs, far richer in genetic variety, could help save the captive ones.",
+        "es": "El perro cantor de Nueva Guinea, llamado así por su aullido inquietante, como un canto tirolés, es primo cercano del dingo australiano: ambos descienden de perros que llegaron con personas desde Asia hace miles de años, y en Nueva Guinea algunos se volvieron salvajes en lo alto de las montañas. La ciencia occidental lo describió en 1897, y entre las décadas de 1950 y 1970 se capturaron algunos en las tierras altas. Todos los perros cantores de zoológicos y hogares, unos cientos, descienden de unos ocho de ellos llevados a Estados Unidos, y están muy consanguíneos. Se temía que los perros salvajes se hubieran perdido; solo se conocían por relatos locales y raros avistamientos. En 2016 la New Guinea Highland Wild Dog Foundation y la Universidad de Papúa dirigieron una expedición cerca del Puncak Jaya, la cumbre más alta de Nueva Guinea, y fotografiaron quince perros salvajes. En 2018 un segundo viaje tomó sangre de tres de ellos. En 2020 un equipo dirigido por Elaine Ostrander, del Instituto Nacional de Investigación del Genoma Humano de Estados Unidos, mostró que los perros salvajes de las tierras altas y los perros cantores en cautiverio son los mismos, y que los salvajes, mucho más ricos en variedad genética, podrían ayudar a salvar a los cautivos."
+      },
+      "camera": {
+        "lon": 141,
+        "lat": -5,
+        "zoom": 4
+      },
+      "moves": [
+        {
+          "side": "search",
+          "path": [
+            [
+              136.89,
+              -4.53
+            ],
+            [
+              137.03,
+              -4.3
+            ],
+            [
+              137.16,
+              -4.07
+            ]
+          ],
+          "by": "land",
+          "label": {
+            "en": "The 2016 expedition into the highlands",
+            "es": "La expedición de 2016 a las tierras altas"
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "new-guinea-singing-dog",
+          "name": {
+            "en": "New Guinea Singing Dog",
+            "es": "Perro cantor de Nueva Guinea"
+          },
+          "at": [
+            144,
+            -6
+          ],
+          "cat": "dog",
+          "type": "breed",
+          "date": "1897",
+          "place": {
+            "en": "Highlands of New Guinea",
+            "es": "Tierras altas de Nueva Guinea"
+          },
+          "country": "PNG",
+          "text": {
+            "en": "A wild dog of New Guinea's high mountains, the dingo's close cousin, named for its yodelling howl. Captive singing dogs come from a few taken in the 1950s–70s; wild ones were found again in 2016.",
+            "es": "Un perro salvaje de las altas montañas de Nueva Guinea, primo cercano del dingo, llamado así por su aullido como un canto tirolés. Los cautivos vienen de unos pocos capturados entre 1950 y 1970; los salvajes se reencontraron en 2016."
+          },
+          "details": {
+            "en": "Singing dogs are small, fox-red and agile, able to climb and to bend their legs out to the side like a cat. Their howl rises and falls in pitch, and a group may howl together in chorus. For decades the only ones known to science lived in zoos and with private keepers, descended from about eight founders, and they show the effects of inbreeding. Whether they count as a breed, a wild dog or a species of their own has long been argued, and their genes now help scientists study how dogs, and perhaps people, learned to use their voices.",
+            "es": "Los perros cantores son pequeños, de color rojizo como el zorro y ágiles, capaces de trepar y de abrir las patas hacia los lados como un gato. Su aullido sube y baja de tono, y un grupo puede aullar a coro. Durante décadas los únicos que conocía la ciencia vivían en zoológicos y con particulares, descendientes de unos ocho fundadores, y muestran los efectos de la consanguinidad. Desde hace mucho se discute si son una raza, un perro salvaje o una especie propia, y hoy sus genes ayudan a los científicos a estudiar cómo los perros, y quizá las personas, aprendieron a usar la voz."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Founders of the captive dogs",
+                "es": "Fundadores de los perros en cautiverio"
+              },
+              "value": {
+                "en": "About 8 dogs",
+                "es": "Unos 8 perros"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "New Guinea singing dog",
+            "es": "Canis lupus hallstromi"
+          }
+        },
+        {
+          "id": "highland-wild-dog-expedition-2016",
+          "name": {
+            "en": "The highland wild dog expedition (2016)",
+            "es": "La expedición del perro salvaje de las tierras altas (2016)"
+          },
+          "at": [
+            137.16,
+            -4.07
+          ],
+          "cat": "dog",
+          "type": "event",
+          "date": "2016",
+          "place": {
+            "en": "Near Puncak Jaya and the Grasberg mine, Central Papua, Indonesia",
+            "es": "Cerca del Puncak Jaya y la mina Grasberg, Papúa Central, Indonesia"
+          },
+          "country": "IDN",
+          "text": {
+            "en": "A 2016 expedition of the New Guinea Highland Wild Dog Foundation and the University of Papua that photographed wild dogs near Puncak Jaya, the first studied there in half a century.",
+            "es": "Una expedición de 2016 de la New Guinea Highland Wild Dog Foundation y la Universidad de Papúa que fotografió perros salvajes cerca del Puncak Jaya, los primeros estudiados allí en medio siglo."
+          },
+          "details": {
+            "en": "The team, led by James McIntyre of the foundation, set camera traps and searched the cold, bare uplands near the huge Grasberg copper and gold mine. They recorded about fifteen dogs, healthy and breeding: proof that the wild dogs had survived. In 2018 a second visit took blood samples from three dogs, which made the genome study possible. The dogs live in a remote land that mining roads have opened up, and scientists hope to protect both the wild population and its mountains.",
+            "es": "El equipo, dirigido por James McIntyre, de la fundación, puso cámaras trampa y recorrió las tierras altas, frías y desnudas, cerca de la enorme mina de cobre y oro de Grasberg. Registraron unos quince perros, sanos y criando: la prueba de que los perros salvajes habían sobrevivido. En 2018 una segunda visita tomó muestras de sangre de tres perros, lo que hizo posible el estudio genómico. Los perros viven en una tierra remota que los caminos mineros han abierto, y los científicos esperan proteger tanto a la población salvaje como a sus montañas."
+          },
+          "wiki": {
+            "en": "Puncak Jaya",
+            "es": "Jaya"
+          }
+        },
+        {
+          "id": "singing-dog-genome-2020",
+          "name": {
+            "en": "The highland wild dog genome study (2020)",
+            "es": "El estudio genómico del perro salvaje de las tierras altas (2020)"
+          },
+          "at": [
+            -77.1036,
+            39.0003
+          ],
+          "cat": "dog",
+          "type": "work",
+          "date": "2020-08",
+          "by": {
+            "en": "Suriani Surbakti, Heidi Parker, Elaine Ostrander and colleagues",
+            "es": "Suriani Surbakti, Heidi Parker, Elaine Ostrander y sus colegas"
+          },
+          "place": {
+            "en": "National Human Genome Research Institute, Bethesda, Maryland, United States",
+            "es": "Instituto Nacional de Investigación del Genoma Humano, Bethesda, Maryland, Estados Unidos"
+          },
+          "country": "USA",
+          "text": {
+            "en": "A 2020 study in PNAS that compared the genomes of highland wild dogs with those of captive singing dogs and found them to be the same dogs: the original population.",
+            "es": "Un estudio de 2020 en PNAS que comparó los genomas de perros salvajes de las tierras altas con los de perros cantores en cautiverio y halló que eran los mismos perros: la población original."
+          },
+          "details": {
+            "en": "The scientists compared the wild dogs' DNA with that of captive singing dogs, dingoes and many other dogs and wolves. The wild and captive dogs were closer to each other than to any other canid, but the wild dogs carried many gene variants that the inbred captive dogs had lost. The team suggested that bringing some wild dogs into conservation breeding could restore that lost variety. Because the singing dog is so old a lineage, its genome also interests scientists who study how dogs, and people, learned to make complex sounds.",
+            "es": "Los científicos compararon el ADN de los perros salvajes con el de perros cantores en cautiverio, dingos y muchos otros perros y lobos. Los salvajes y los cautivos eran más parecidos entre sí que a cualquier otro cánido, pero los salvajes tenían muchas variantes genéticas que los cautivos, consanguíneos, habían perdido. El equipo propuso que llevar algunos perros salvajes a programas de cría para la conservación podría devolver esa variedad perdida. Como el perro cantor es un linaje tan antiguo, su genoma también interesa a los científicos que estudian cómo los perros, y las personas, aprendieron a emitir sonidos complejos."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Published",
+                "es": "Publicado"
+              },
+              "value": {
+                "en": "PNAS, August 2020",
+                "es": "PNAS, agosto de 2020"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "National Human Genome Research Institute",
+            "es": "Instituto Nacional de Investigación del Genoma Humano (Estados Unidos)"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2023-12",
+      "title": {
+        "en": "Mutton's genome",
+        "es": "El genoma de Mutton"
+      },
+      "text": {
+        "en": "In December 2023 scientists and Coast Salish knowledge keepers published the genome of Mutton, the woolly dog of 1859. DNA and the memories of elders and weavers told how the dogs were kept and lost.",
+        "es": "En diciembre de 2023, científicos y guardianes del saber salish publicaron el genoma de Mutton, el perro lanudo de 1859. El ADN y los recuerdos de ancianos y tejedoras contaron cómo se criaron y se perdieron estos perros."
+      },
+      "details": {
+        "en": "Mutton's pelt had lain in the Smithsonian's collections for more than 160 years when a team led by Audrey Lin and Logan Kistler took tiny samples from it. Thirty-two authors, among them Coast Salish weavers and knowledge keepers such as Debra Sparrow of Musqueam, Michael Pavel and Susan Pavel, brought together genetics, chemistry, archaeology and oral history. About 85 per cent of Mutton's ancestry came from the dogs of pre-colonial America, although he lived decades after settlers' dogs arrived: the women who bred woolly dogs had kept them apart with great care. The scientists found gene variants that may explain the woolly coat. The elders and weavers told what the old records left out: the dogs were family members and part of a woman's wealth, and they disappeared as epidemics, colonial rule and the loss of land broke communities apart, and as factory blankets replaced woven ones. The study showed that the woolly dogs were a true breed, shaped by Indigenous women over thousands of years and lost to colonialism within a lifetime.",
+        "es": "La piel de Mutton llevaba más de 160 años en las colecciones del Smithsonian cuando un equipo dirigido por Audrey Lin y Logan Kistler tomó de ella muestras diminutas. Treinta y dos autores, entre ellos tejedoras y guardianes del saber salish como Debra Sparrow, de Musqueam, Michael Pavel y Susan Pavel, unieron la genética, la química, la arqueología y la historia oral. Cerca del 85 % de la ascendencia de Mutton venía de los perros de la América precolonial, aunque vivió décadas después de la llegada de los perros de los colonos: las mujeres que criaban perros lanudos los habían mantenido apartados con gran cuidado. Los científicos hallaron variantes genéticas que podrían explicar el pelaje lanudo. Los ancianos y las tejedoras contaron lo que los viejos registros callaban: los perros eran miembros de la familia y parte de la riqueza de una mujer, y desaparecieron cuando las epidemias, el dominio colonial y la pérdida de la tierra desarticularon las comunidades, y cuando las mantas de fábrica reemplazaron a las tejidas. El estudio mostró que los perros lanudos eran una verdadera raza, formada por mujeres indígenas durante miles de años y perdida por el colonialismo en el lapso de una vida."
+      },
+      "camera": {
+        "lon": -100,
+        "lat": 44,
+        "zoom": 3
+      },
+      "places": [
+        {
+          "id": "woolly-dog-genome-2023",
+          "name": {
+            "en": "The woolly dog genome study (2023)",
+            "es": "El estudio del genoma del perro lanudo (2023)"
+          },
+          "at": [
+            -77.0261,
+            38.8913
+          ],
+          "cat": "dog",
+          "type": "work",
+          "date": "2023-12",
+          "by": {
+            "en": "Audrey Lin, Logan Kistler and 30 co-authors, with Coast Salish knowledge keepers",
+            "es": "Audrey Lin, Logan Kistler y otros 30 autores, con guardianes del saber salish"
+          },
+          "place": {
+            "en": "National Museum of Natural History, Washington, D.C., United States",
+            "es": "Museo Nacional de Historia Natural, Washington D. C., Estados Unidos"
+          },
+          "country": "USA",
+          "text": {
+            "en": "A 2023 study in Science that read the genome of Mutton's pelt and joined it with Coast Salish knowledge. It showed that the woolly dogs kept their own ancient line until colonial times.",
+            "es": "Un estudio de 2023 en Science que leyó el genoma de la piel de Mutton y lo unió al saber salish. Mostró que los perros lanudos conservaron su propio linaje antiguo hasta la época colonial."
+          },
+          "details": {
+            "en": "The team compared Mutton's genome with those of ancient and modern dogs and found that he was the only known Indigenous North American dog from after colonisation with mostly pre-colonial ancestry, a sign of how carefully his breeders had kept their dogs apart. It also measured the chemistry of his hair and bones and searched his genes for the variants behind his wool. Interviews with Coast Salish elders, knowledge keepers and weavers were part of the work, not an afterthought, and they appear in the paper beside the DNA. For the weavers, who still spin mountain goat and sheep wool, the study returned part of their history.",
+            "es": "El equipo comparó el genoma de Mutton con los de perros antiguos y modernos y halló que era el único perro indígena de América del Norte posterior a la colonización con ascendencia mayormente precolonial, señal del cuidado con que sus criadoras habían mantenido apartados a sus perros. También midió la química de su pelo y sus huesos y buscó en sus genes las variantes responsables de su lana. Las entrevistas con ancianos, guardianes del saber y tejedoras salish fueron parte del trabajo, no un añadido, y aparecen en el artículo junto al ADN. Para las tejedoras, que todavía hilan lana de cabra montés y de oveja, el estudio les devolvió una parte de su historia."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Published",
+                "es": "Publicado"
+              },
+              "value": {
+                "en": "Science 382, December 2023",
+                "es": "Science 382, diciembre de 2023"
+              }
+            },
+            {
+              "label": {
+                "en": "Pre-colonial ancestry",
+                "es": "Ascendencia precolonial"
+              },
+              "value": {
+                "en": "About 85 per cent",
+                "es": "Cerca del 85 %"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "National Museum of Natural History",
+            "es": "Museo Nacional de Historia Natural de los Estados Unidos"
+          }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "en": "Dozens of kinds of dog are gone: the turnspit, the talbot, the St John's water dog and almost all the native dogs of the Americas and the Pacific, which survive only in a few museum skins, in old pictures and in the breeds they helped to make. Others, like the Leonberger, the Löwchen, the Akita and the xoloitzcuintle, were saved from a handful of dogs at the cost of much of their genetic variety, and the Otterhound is still rarer than the giant panda. Kennel clubs now watch their rarest native breeds, and scientists working with Indigenous and local communities have found New Guinea's wild singing dogs again and told the woolly dogs' story from a single pelt.",
+    "es": "Decenas de tipos de perro ya no existen: el turnspit, el talbot, el perro de agua de San Juan y casi todos los perros nativos de América y del Pacífico, que sobreviven solo en algunas pieles de museo, en imágenes antiguas y en las razas que ayudaron a crear. Otros, como el leonberger, el pequeño perro león, el akita y el xoloitzcuintle, se salvaron a partir de unos pocos perros, a costa de buena parte de su variedad genética, y el otterhound sigue siendo más raro que el panda gigante. Hoy los kennel clubs vigilan sus razas nativas más raras, y científicos que trabajan con comunidades indígenas y locales reencontraron a los perros cantores salvajes de Nueva Guinea y contaron la historia de los perros lanudos a partir de una sola piel."
+  },
+  "sources": [
+    {
+      "title": "Lin, A. T. et al. (2023), The history of Coast Salish 'woolly dogs' revealed by ancient genomics and Indigenous Knowledge, Science 382",
+      "url": "https://doi.org/10.1126/science.adi6549"
+    },
+    {
+      "title": "Ní Leathlobhair, M. et al. (2018), The evolutionary history of dogs in the Americas, Science 361",
+      "url": "https://doi.org/10.1126/science.aao4776"
+    },
+    {
+      "title": "Surbakti, S. et al. (2020), New Guinea highland wild dogs are the original New Guinea singing dogs, PNAS 117",
+      "url": "https://doi.org/10.1073/pnas.2007242117"
+    },
+    {
+      "title": "Greig, K. et al. (2015), Complete mitochondrial genomes of New Zealand's first dogs, PLoS ONE 10",
+      "url": "https://doi.org/10.1371/journal.pone.0138536"
+    },
+    {
+      "title": "Petrigh, R. S. and Fugassa, M. H. (2013), Molecular identification of a Fuegian dog belonging to the Fagnano Regional Museum ethnographic collection, Quaternary International",
+      "url": "https://www.sciencedirect.com/journal/quaternary-international"
+    },
+    {
+      "title": "Richardson, J. (1829), Fauna Boreali-Americana, part 1: the quadrupeds (Biodiversity Heritage Library)",
+      "url": "https://www.biodiversitylibrary.org/"
+    },
+    {
+      "title": "The Royal Kennel Club: the Otterhound (history and vulnerable native breed status)",
+      "url": "https://www.royalkennelclub.com/search/breeds-a-to-z/breeds/hound/otterhound/"
+    },
+    {
+      "title": "FCI breed standards: Leonberger (145), Löwchen (233), Akita (255), Xoloitzcuintle (234), Peruvian Hairless Dog (310)",
+      "url": "https://www.fci.be/en/Nomenclature/"
+    },
+    {
+      "title": "Bondeson, J. (2011), Amazing Dogs: A Cabinet of Canine Curiosities, Amberley (the turnspit dog)",
+      "url": "https://www.amberley-books.com/"
+    },
+    {
+      "title": "Kean, H. (2017), The Great Cat and Dog Massacre: The Real Story of World War Two's Unknown Tragedy, University of Chicago Press",
+      "url": "https://press.uchicago.edu/"
+    },
+    {
+      "title": "Varner, J. G. and Varner, J. J. (1983), Dogs of the Conquest, University of Oklahoma Press",
+      "url": "https://www.oupress.com/"
+    },
+    {
+      "title": "Smithsonian Institution: researchers and Coast Salish people analyse a 160-year-old woolly dog pelt (2023)",
+      "url": "https://www.si.edu/newsdesk/releases/researchers-coast-salish-people-analyze-160-year-old-indigenous-dog-pelt"
+    },
+    {
+      "title": "National Institutes of Health: scientists use genomics to discover an ancient dog (the highland wild dog, 2020)",
+      "url": "https://www.nih.gov/news-events/news-releases/scientists-use-genomics-discover-ancient-dog-species-may-teach-us-about-human-vocalization"
+    },
+    {
+      "title": "American Kennel Club: the history behind the Leonberger",
+      "url": "https://www.akc.org/expert-advice/dog-breeds/history-behind-the-leonberger/"
+    },
+    {
+      "title": "The Löwchen Club of America: about the Löwchen",
+      "url": "https://thelowchenclubofamerica.org/the-loewchen-breed"
+    },
+    {
+      "title": "Countryfile: the Otterhound, rarer than a white rhino",
+      "url": "https://www.countryfile.com/wildlife/mammals/otterhound-dog-breed-facts"
+    },
+    {
+      "title": "The Royal Kennel Club: vulnerable native breeds",
+      "url": "https://thekennelclub.org.uk/vulnerablebreeds"
+    },
+    {
+      "title": "FCI standard 234: Xoloitzcuintle (history of the breed)",
+      "url": "https://www.fci.be/Nomenclature/Education/234g05-PRE-en.pdf"
+    },
+    {
+      "title": "Wikipedia: Turnspit dog, St. John's water dog, Kurī, Hare Indian dog, Fuegian dog, Salish Wool Dog",
+      "url": "https://en.wikipedia.org/wiki/Turnspit_dog"
+    }
+  ]
+}

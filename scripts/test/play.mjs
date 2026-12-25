@@ -90,7 +90,7 @@ check(pp[0] === 5000 && pp.every((v, i) => i === 0 || v < pp[i - 1]) && Math.abs
 const five = (d) => 5 * G.pinPoints(d);
 check(G.pinStars(five(0)) === 3 && G.pinStars(five(100)) === 3 && G.pinStars(five(600)) === 2 && G.pinStars(five(2500)) === 1, `Pin it stars: five pins 100 km off ${S.starText(G.pinStars(five(100)))}, 600 km ${S.starText(G.pinStars(five(600)))}, 2,500 km ${S.starText(G.pinStars(five(2500)))}`);
 const pins = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data/play/pins.json'), 'utf8')).packs;
-const packNames = ['capitals', 'heritage', 'structures', 'dishes', 'inventions', 'museums', 'battles', 'masterpieces', 'animals', 'trees'];
+const packNames = ['capitals', 'heritage', 'structures', 'dishes', 'inventions', 'museums', 'battles', 'masterpieces', 'animals', 'trees', 'sports', 'dogs', 'horses', 'farm', 'pets'];
 const badPin = Object.values(pins).flat().filter((p) => !p[0] || !p[1] || !(Math.abs(p[2]) <= 180) || !(Math.abs(p[3]) <= 90) || !p[4]);
 const quito = pins.capitals.find((p) => p[0] === 'Quito'), paris = pins.capitals.find((p) => p[0] === 'Paris');
 check(packNames.every((k) => pins[k]?.length >= 40) && !badPin.length && pins.capitals.length >= 190 && pins.capitals.length <= 200 && quito && G.km([quito[2], quito[3]], [-78.5, -0.2]) < 30 && paris && paris[5] === 'France' && paris[6] === 'Francia',
@@ -130,7 +130,25 @@ check(cm.has(P.norm('mexico city')) && cm.has(P.norm('México')) && cb.has(P.nor
 check(G.chainScore(1, 1) === 0 && G.chainScore(15, 2) === 1600 && G.chainStars(15) === 3 && G.chainStars(8) === 2 && G.chainStars(7) === 1, `Border chain: 15 countries over two continents ${G.chainScore(15, 2)} ${S.starText(G.chainStars(15))}`);
 check(G.outlinePoints(1) === 1000 && G.outlinePoints(3) === 500 && G.outlinePoints(5) === 150 && G.outlinePoints(6) === 0 && G.outlineStars(5000) === 3 && G.outlineStars(2500) === 2 && G.outlineStars(1000) === 1,
   `Outline: 1,000 at the first try, 500 at the third, 150 at the fifth; five at the first try ${S.starText(G.outlineStars(5000))}`);
-check(G.GAMES.length === 12 && G.GAMES[0] === 'hop' && new Set(G.GAMES).size === 12 && ['museum', 'climate', 'explorer', 'sunrise', 'lives'].every((g) => G.GAMES.includes(g)), `twelve map games: ${G.GAMES.join(', ')}`);
+check(G.GAMES.length === 13 && G.GAMES[0] === 'hop' && new Set(G.GAMES).size === 13 && ['museum', 'climate', 'explorer', 'sunrise', 'lives', 'when'].every((g) => G.GAMES.includes(g)), `thirteen map games: ${G.GAMES.join(', ')}`);
+
+// v0.67.0: Guess the date. Four dates in time order, far enough apart to tell by their borders; the right one in them.
+{
+  const pool = [-3000, -2000, -1500, -1000, -500, -323, -1, 100, 400, 800, 1000, 1279, 1492, 1530, 1650, 1783, 1815, 1880, 1914, 1920, 1945, 1960, 1994, 2000];
+  let ok = true;
+  for (let k = 0; k < 40; k++) {
+    const rand = R.seeded(`when:${k}`);
+    const answer = pool[k % pool.length];
+    const c = G.whenChoices(rand, pool, answer, G.historyApart);
+    if (!c || c.length !== 4 || !c.includes(answer) || c.some((y, i) => i && y <= c[i - 1]) || c.some((a, i) => c.some((b, j) => j > i && !G.historyApart(a, b)))) { ok = false; break; }
+  }
+  const deep = [-650e6, -520e6, -445e6, -375e6, -300e6, -252e6, -201e6, -150e6, -100e6, -66e6, -56e6, -34e6];
+  const d = G.whenChoices(R.seeded('when:deep'), deep, -66e6, G.deepApart);
+  check(ok && G.historyApart(1914, 1945) && !G.historyApart(1914, 1920) && !G.historyApart(1000, 1100) && G.historyApart(-1000, -323) && d && d.includes(-66e6) && G.deepApart(-66e6, -150e6) && !G.deepApart(-66e6, -100e6),
+    `Guess the date: four dates far enough apart (1914 or 1945, not 1914 or 1920); deep time ${d?.map((y) => `${-y / 1e6} Ma`).join(', ')}`);
+  check(G.whenPoints(0, false) === 1000 && G.whenPoints(0, true) === 600 && G.whenPoints(1, false) === 250 && G.whenPoints(1, true) === 0 && G.whenPoints(2, false) === 0 && G.whenStars(5000) === 3 && G.whenStars(3000) === 2 && G.whenStars(1000) === 1,
+    'Guess the date: 1,000 for the right date, 600 with the names, 250 for the date next to it');
+}
 
 // v0.29.0: Sunrise race's lines. On the March equinox at noon UTC the sun is over 0°, 0°: it rises along 90° W and sets
 // along 90° E; noon is the Greenwich meridian and midnight the 180th.

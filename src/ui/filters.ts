@@ -3,6 +3,8 @@ import { ArrowUp, ArrowDown, X, Search, Check } from 'lucide';
 import { h, icon, toggle, slider, normalize, clear, fillSelect } from './dom';
 import { t, tx, L } from '../app/i18n';
 import { customTag } from '../addons/tag';
+import { packFold } from './fold';
+import { dateStatus, dateText } from '../then/filters';
 import type { App } from '../app/app';
 import type { CategoryId, LayerDef, LayerInstance } from '../layers/types';
 
@@ -21,6 +23,25 @@ export type FiltersPanel = HTMLElement & { bar: HTMLElement; dispose: () => void
 
 /** The search text, kept between openings so the list comes back as you left it (the sheet keeps the scroll). */
 let keptQuery = '';
+/** At a past date, whether the list shows only the filters with data for it (v0.66.0); kept like the search. */
+let keptOnlyThen = false;
+
+/**
+ * What a filter shows at the Time machine's date `y` (v0.66.0), as a small mark: 🕰️ and the date when it has data for
+ * it, "today" when it shows today's, and when it has nothing that far back "not yet" (in the list, the date its data
+ * starts). None today. `short`: the chips' version, the clock alone.
+ */
+export function dateMark(d: LayerDef, y: number | null, short = false): HTMLElement | null {
+  const st = dateStatus(d, y);
+  if (!st || y == null) return null;
+  if (st === 'then') {
+    return h('span', { class: 'tmark then', 'data-st': st, title: L('Shows {0}: {1}', 'Muestra {0}: {1}', dateText(y), tx(d.then!.what)) }, short ? '🕰️' : `🕰️ ${dateText(y)}`);
+  }
+  if (st === 'today') return h('span', { class: 'tmark', 'data-st': st, title: L('This filter shows today, not the date', 'Este filtro muestra el presente, no la fecha') }, L('today', 'hoy'));
+  const from = d.then?.from;
+  return h('span', { class: 'tmark', 'data-st': st, title: L('This filter has nothing this far back', 'Este filtro no tiene nada de una fecha tan lejana') },
+    !short && st === 'early' && from != null ? L('from {0}', 'desde {0}', dateText(from)) : L('not yet', 'aún no'));
+}
 
 export function filtersPanel(app: App): FiltersPanel {
   const root = h('div', { class: 'filters' });
@@ -54,11 +75,14 @@ export function filtersPanel(app: App): FiltersPanel {
       chip(t('labelCapitals'), s.labels.capitals, (v) => (s.labels.capitals = v)),
       chip(t('labelCities'), s.labels.cities, (v) => (s.labels.cities = v)),
       chip(t('labelSeas'), s.labels.seas, (v) => (s.labels.seas = v)),
+      chip(t('labelIslands'), s.labels.islands !== false, (v) => (s.labels.islands = v)),
       chip(t('graticule'), s.graticule, (v) => (s.graticule = v)),
     );
   };
 
+  const onlyThen = () => keptOnlyThen && app.renderer.whenShown != null;
   const matches = (d: LayerDef) => {
+    if (onlyThen() && dateStatus(d, app.renderer.whenShown) !== 'then') return false;
     if (!query) return true;
     const hay = normalize(`${d.name.en} ${d.name.es} ${d.desc.en} ${d.desc.es} ${d.keywords ?? ''} ${catName(d.category)}`);
     return query.split(/\s+/).every((w) => hay.includes(w));
@@ -66,6 +90,19 @@ export function filtersPanel(app: App): FiltersPanel {
 
   const renderList = () => {
     clear(list);
+    // At a past date (v0.66.0): how many filters have data for it, and a switch to list only those.
+    const y = app.renderer.whenShown;
+    if (y != null) {
+      const shown = [...app.registry.values()].filter((d) => !d.hidden);
+      const n = shown.filter((d) => dateStatus(d, y) === 'then').length;
+      const deep = shown.some((d) => dateStatus(d, y) === 'none');
+      const only = h('button', { type: 'button', class: `chip${keptOnlyThen ? ' on' : ''}`, 'aria-pressed': String(keptOnlyThen) }, keptOnlyThen ? icon(Check, 14) : null, L('Only these', 'Solo estos'));
+      only.addEventListener('click', () => { keptOnlyThen = !keptOnlyThen; renderList(); });
+      list.append(h('div', { class: 'then-note' },
+        h('p', null, L('{0, plural, one {# filter has} other {# filters have}} data for {1} (🕰️).', '{0, plural, one {# filtro tiene} other {# filtros tienen}} datos de {1} (🕰️).', n, dateText(y)), ' ',
+          deep ? L('The others have nothing this far back.', 'Los demás no tienen nada de una fecha tan lejana.') : L('The others show today.', 'Los demás muestran el presente.')),
+        only));
+    }
     // Tools that work with the other filters (Compare two filters) come first.
     const featured = [...app.registry.values()].filter((d) => d.featured && !d.hidden && matches(d));
     if (featured.length) {
@@ -80,19 +117,26 @@ export function filtersPanel(app: App): FiltersPanel {
       for (const d of defs) grid.append(filterCard(app, d, tap));
       list.append(h('section', { class: 'cat' }, h('h3', { class: 'cat-title' }, h('span', { class: 'cat-icon' }, cat.icon), t(`cat.${cat.id}`), h('span', { class: 'cat-count' }, String(defs.length))), grid));
     }
-    // The add-ons' filters (v0.58.0), each marked Custom: before your own data.
+    // The add-ons' filters (v0.58.0), each marked Custom: before your own data. Each pack's in a group of its own that
+    // folds (v0.63.0); all open while searching.
     {
       const defs = [...app.registry.values()].filter((d) => !d.hidden && d.category === 'addons' && matches(d));
       if (defs.length) {
-        const grid = h('div', { class: 'card-grid' });
-        for (const d of defs) grid.append(filterCard(app, d, tap));
-        list.append(h('section', { class: 'cat cat-addons' }, h('h3', { class: 'cat-title' }, h('span', { class: 'cat-icon' }, '🧩'), catName('addons'), h('span', { class: 'cat-count' }, String(defs.length))), grid));
+        const packs = new Map<string, LayerDef[]>();
+        for (const d of defs) { const k = d.id.split(':')[1] ?? ''; packs.set(k, [...(packs.get(k) ?? []), d]); }
+        const sec = h('section', { class: 'cat cat-addons' }, h('h3', { class: 'cat-title' }, h('span', { class: 'cat-icon' }, '🧩'), catName('addons'), h('span', { class: 'cat-count' }, String(defs.length))));
+        for (const [id, ds] of packs) {
+          const grid = h('div', { class: 'card-grid' });
+          for (const d of ds) grid.append(filterCard(app, d, tap));
+          sec.append(packFold('filters', { id, name: ds[0].custom ?? id }, packs.size, [grid], L('{0, plural, one {# filter} other {# filters}}', '{0, plural, one {# filtro} other {# filtros}}', ds.length), { force: !!query }));
+        }
+        list.append(sec);
       }
     }
     // Your own data, at the end: your tables' filters, and a button to add one (also in More → Your data).
     {
       const mine = [...app.registry.values()].filter((d) => !d.hidden && d.category === 'mine' && matches(d));
-      if (mine.length || !query || matches({ name: { en: 'your data csv', es: 'tus datos csv' }, desc: { en: 'add', es: 'agregar' }, category: 'mine' } as LayerDef)) {
+      if (mine.length || (!query && !onlyThen()) || matches({ name: { en: 'your data csv', es: 'tus datos csv' }, desc: { en: 'add', es: 'agregar' }, category: 'mine' } as LayerDef)) {
         const grid = h('div', { class: 'card-grid' });
         for (const d of mine) grid.append(filterCard(app, d, tap));
         const addCard = h('button', { type: 'button', class: 'fcard fcard-add', 'data-id': 'my-add' },
@@ -103,7 +147,7 @@ export function filtersPanel(app: App): FiltersPanel {
         list.append(h('section', { class: 'cat cat-mine' }, h('h3', { class: 'cat-title' }, h('span', { class: 'cat-icon' }, '📁'), t('cat.mine'), mine.length ? h('span', { class: 'cat-count' }, String(mine.length)) : null), grid));
       }
     }
-    if (!list.childElementCount) list.append(h('p', { class: 'muted' }, t('noResults')));
+    if (!list.querySelector('.cat')) list.append(h('p', { class: 'muted' }, t('noResults')));
   };
 
   /**
@@ -137,7 +181,13 @@ export function filtersPanel(app: App): FiltersPanel {
     if (tapping) update(); else steady(update);
   });
   const off2 = app.on('registry', () => steady(renderList));
-  return Object.assign(root, { bar: searchRow, dispose: () => { off1(); off2(); } });
+  // The date moved (v0.66.0): the marks follow it, once it settles (the bar can be dragged with the panel open).
+  let whenTimer = 0;
+  const off3 = app.on('when', () => {
+    clearTimeout(whenTimer);
+    whenTimer = window.setTimeout(() => { if (root.isConnected) steady(() => { renderActive(); renderList(); }); }, 150);
+  });
+  return Object.assign(root, { bar: searchRow, dispose: () => { off1(); off2(); off3(); clearTimeout(whenTimer); } });
 }
 
 function updateCards(list: HTMLElement, app: App) {
@@ -150,9 +200,12 @@ function updateCards(list: HTMLElement, app: App) {
 
 function filterCard(app: App, d: LayerDef, onTap: (id: string) => void): HTMLElement {
   const on = app.isActive(d.id);
-  const card = h('button', { type: 'button', class: `fcard${on ? ' on' : ''}`, 'data-id': d.id, 'aria-pressed': String(on), title: tx(d.desc) },
+  // At a past date (v0.66.0) the card says what it shows then: the date's data (and what that is), today's, or nothing.
+  const y = app.renderer.whenShown, st = dateStatus(d, y);
+  const desc = st === 'then' ? tx(d.then!.what) : tx(d.desc);
+  const card = h('button', { type: 'button', class: `fcard${on ? ' on' : ''}${st === 'early' || st === 'none' ? ' then-no' : ''}`, 'data-id': d.id, 'aria-pressed': String(on), title: desc },
     h('span', { class: 'fcard-icon' }, d.icon),
-    h('span', { class: 'fcard-text' }, h('span', { class: 'fcard-name' }, tx(d.name), d.custom != null ? customTag(d.custom) : null), h('span', { class: 'fcard-desc' }, tx(d.desc))),
+    h('span', { class: 'fcard-text' }, h('span', { class: 'fcard-name' }, tx(d.name), d.custom != null ? customTag(d.custom) : null, dateMark(d, y)), h('span', { class: 'fcard-desc' }, desc)),
     h('span', { class: 'fcard-check' }, icon(Check, 14)));
   card.addEventListener('click', () => onTap(d.id));
   return card;
@@ -164,7 +217,7 @@ function activeRow(app: App, inst: LayerInstance): HTMLElement {
   const row = h('div', { class: 'arow' },
     h('div', { class: 'arow-head' },
       h('span', { class: 'arow-icon' }, d.icon),
-      h('span', { class: 'arow-name' }, tx(d.name), d.custom != null ? customTag(d.custom) : null),
+      h('span', { class: 'arow-name' }, tx(d.name), d.custom != null ? customTag(d.custom) : null, dateMark(d, app.renderer.whenShown)),
       status,
       h('span', { class: 'arow-tools' },
         iconBtn(ArrowUp, 'Up', () => app.move(d.id, 1)),
@@ -173,6 +226,8 @@ function activeRow(app: App, inst: LayerInstance): HTMLElement {
     h('div', { class: 'arow-opacity' }, h('span', { class: 'small muted' }, t('opacity')),
       slider(inst.opacity, 0.1, 1, 0.05, (v) => app.setOpacity(d.id, v), t('opacity'))));
   for (const o of d.options ?? []) {
+    // An option for a past date only (the political map's "At a past date") is left out today (v0.79.0).
+    if (app.renderer.whenShown == null && d.then?.only?.includes(o.id)) continue;
     if (o.type === 'select') {
       const sel = h('select', { class: 'select' }) as HTMLSelectElement;
       fillSelect(sel, o.choices.map((c) => ({ value: c.value, label: `${c.icon ? c.icon + ' ' : ''}${tx(c.label)}`, group: c.group ? tx(c.group) : undefined })));

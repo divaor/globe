@@ -189,6 +189,7 @@ check(has(bad((p) => { p.fills[0].volume = 2; }), 'fills[0].volume'), 'a volume 
 check(has(bad((p) => { p.tours[0].quiz = 'nope'; }), 'tours[0].quiz', 'No quiz'), 'a tour’s quiz must exist');
 check(has(bad((p) => { p.quizzes[0].questions.push({ ...listen, wrong: [] }); }), 'wrong', '1 to 3'), 'a listening question with no other sound');
 check(has(bad((p) => { p.quizzes[0].questions.push({ ...listen, answer: { text: 'X' } }); }), 'answer.audio', 'Missing audio'), 'a listening choice with no sound');
+check(has(bad((p) => { p.quizzes[0].questions.push({ ...listen, wrong: [{ text: 'Goldberg', audio: '@aria' }] }); }), 'wrong', 'own words'), 'a listening question with two sounds of the same words');
 const lr = Q.quizRound(good, { id: 'l', name: 'L', count: 1, questions: [listen] }, words, Q.seeded(3));
 check(lr.length === 1 && lr[0].kind === 'choice' && lr[0].options.length === 2 && lr[0].answer === 'Goldberg' && lr[0].sounds?.Goldberg === '@aria' && lr[0].sounds?.Other?.start === 30, 'a listening question becomes a choice with a sound for each answer');
 const T = await load('src/addons/text.ts');

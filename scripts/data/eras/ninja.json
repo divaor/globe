@@ -1,0 +1,1393 @@
+{
+  "id": "ninja",
+  "name": { "en": "Ninja: the spies of Iga and Kōka", "es": "Los ninjas: los espías de Iga y Kōka" },
+  "icon": "🥷",
+  "era": "medieval",
+  "region": { "en": "Japan and the world", "es": "Japón y el mundo" },
+  "start": "1338",
+  "end": "2017",
+  "summary": {
+    "en": "They were scouts and spies, called shinobi, who tried to leave no trace. Plays, pocket books and films turned them into wizards in black. The story of the real people, and of how a legend was made.",
+    "es": "Eran exploradores y espías, llamados shinobi, que intentaban no dejar huella. El teatro, los libros de bolsillo y el cine los volvieron magos de negro. La historia de las personas reales y de cómo se hizo una leyenda."
+  },
+  "camera": { "lon": 136.3, "lat": 34.9, "zoom": 14 },
+  "sides": [
+    {
+      "id": "iga",
+      "name": { "en": "Iga, home of many shinobi", "es": "Iga, tierra de muchos shinobi" },
+      "color": "#7d3c98"
+    },
+    {
+      "id": "koka",
+      "name": { "en": "Kōka, home of many shinobi", "es": "Kōka, tierra de muchos shinobi" },
+      "color": "#16a085"
+    },
+    {
+      "id": "rokkaku",
+      "name": { "en": "Lands of the Rokkaku lords", "es": "Tierras de los señores Rokkaku" },
+      "color": "#d4a017"
+    },
+    { "id": "oda", "name": { "en": "Oda Nobunaga's lands", "es": "Tierras de Oda Nobunaga" }, "color": "#b03a2e" },
+    {
+      "id": "tokugawa",
+      "name": { "en": "Tokugawa Ieyasu; from 1603, the shogunate", "es": "Tokugawa Ieyasu; desde 1603, el sogunato" },
+      "color": "#2e6f9e"
+    },
+    {
+      "id": "fame",
+      "name": { "en": "How the ninja became world famous", "es": "Cómo el ninja se hizo famoso en el mundo" },
+      "color": "#e67e22"
+    }
+  ],
+  "defs": {
+    "iga_land": {
+      "and": [
+        { "a1": "JPN", "names": ["Mie Prefecture"] },
+        {
+          "poly": [
+            [135.7, 35.0],
+            [136.27, 35.0],
+            [136.36, 34.84],
+            [136.33, 34.66],
+            [136.24, 34.55],
+            [136.0, 34.45],
+            [135.7, 34.45]
+          ]
+        }
+      ]
+    },
+    "koka_land": {
+      "and": [
+        { "a1": "JPN", "names": ["Shiga Prefecture"] },
+        { "poly": [[135.9, 34.7], [136.6, 34.7], [136.6, 35.04], [136.35, 35.04], [136.13, 34.99], [135.96, 34.93]] }
+      ]
+    },
+    "home": [{ "ref": "iga_land" }, { "ref": "koka_land" }],
+    "rokkaku_land": {
+      "minus": [
+        {
+          "and": [
+            { "a1": "JPN", "names": ["Shiga Prefecture"] },
+            { "poly": [[135.7, 34.7], [136.7, 34.7], [136.7, 35.27], [136.0, 35.27], [135.7, 35.1]] }
+          ]
+        },
+        { "ref": "koka_land" }
+      ]
+    },
+    "owari": {
+      "and": [
+        { "a1": "JPN", "names": ["Aichi Prefecture"] },
+        { "poly": [[136.5, 35.6], [137.12, 35.6], [137.12, 35.2], [136.98, 34.95], [136.98, 34.6], [136.5, 34.6]] }
+      ]
+    },
+    "mikawa": { "minus": [{ "a1": "JPN", "names": ["Aichi Prefecture"] }, { "ref": "owari" }] },
+    "suruga": {
+      "and": [
+        { "a1": "JPN", "names": ["Shizuoka Prefecture"] },
+        { "poly": [[137.3, 34.4], [138.4, 34.4], [138.75, 34.9], [138.95, 35.05], [138.95, 35.4], [137.3, 35.4]] }
+      ]
+    },
+    "oda1581": {
+      "minus": [
+        [
+          { "ref": "owari" },
+          {
+            "a1": "JPN",
+            "names": [
+              "Gifu Prefecture",
+              "Mie Prefecture",
+              "Shiga Prefecture",
+              "Fukui Prefecture",
+              "Ishikawa Prefecture",
+              "Kyōto Prefecture",
+              "Nara Prefecture",
+              "Ōsaka Prefecture",
+              "Hyōgo Prefecture"
+            ]
+          }
+        ],
+        { "ref": "iga_land" },
+        { "ref": "koka_land" }
+      ]
+    },
+    "japan1603": {
+      "minus": [{ "a1": "JPN", "except": ["Hokkaidō", "Okinawa Prefecture"] }, { "ref": "iga_land" }, { "ref": "koka_land" }]
+    }
+  },
+  "steps": [
+    {
+      "date": "1338",
+      "title": { "en": "Fire on the holy mountain", "es": "Fuego en el monte sagrado" },
+      "camera": { "lon": 135.95, "lat": 34.78, "zoom": 30 },
+      "text": {
+        "en": "In 1338 a skilled 'shinobi' slips by night into the shrine of Iwashimizu, south of Kyoto, and sets it on fire. The war tale Taiheiki tells the story. It is the oldest clear record of what we now call a ninja.",
+        "es": "En 1338, un hábil «shinobi» entra de noche en el santuario de Iwashimizu, al sur de Kioto, y le prende fuego. Lo cuenta el relato de guerra Taiheiki. Es el testimonio claro más antiguo de lo que hoy llamamos ninja."
+      },
+      "details": {
+        "en": "Japan had two rival emperors, and their armies fought around the capital for decades. Troops of the Southern Court held the hilltop shrine; the army of the Ashikaga could not take it, so it sent a man in secret. In the panic that followed, the defenders lost the hill. The word used is shinobi, 'one who hides'. Older texts use it for a thief. The word 'ninja' is another way of reading the same characters, and it became common only in the middle of the 20th century. Where did these men come from? Historians point to the akutō, 'evil bands': local toughs, small landholders and outlaws who defied estates and officials, and who were good at raids, ambushes and arson. Lords began to hire them. Tales of ninja in the days of Prince Shōtoku, around the year 600, were added centuries later to give the art an ancient family tree.",
+        "es": "Japón tenía dos emperadores rivales, y sus ejércitos lucharon durante décadas alrededor de la capital. Las tropas de la Corte del Sur ocupaban el santuario en lo alto del monte; el ejército de los Ashikaga no podía tomarlo, así que envió a un hombre en secreto. En el pánico que siguió, los defensores perdieron la posición. La palabra usada es shinobi, «el que se oculta». En textos más antiguos significa ladrón. «Ninja» es otra lectura de los mismos caracteres, y solo se hizo común a mediados del siglo XX. ¿De dónde salían estos hombres? Los historiadores señalan a los akutō, «bandas malvadas»: matones locales, pequeños propietarios y proscritos que desafiaban a señoríos y funcionarios, y que sabían de asaltos, emboscadas e incendios. Los señores empezaron a contratarlos. Las historias de ninjas en tiempos del príncipe Shōtoku, hacia el año 600, se añadieron siglos después para dar al oficio un origen antiguo."
+      },
+      "control": { "iga": { "ref": "iga_land" }, "koka": { "ref": "koka_land" } },
+      "places": [
+        {
+          "id": "taiheiki",
+          "name": { "en": "Taiheiki", "es": "Taiheiki" },
+          "at": [135.756, 35.032],
+          "cat": "literature",
+          "type": "work",
+          "date": "1370",
+          "country": "JPN",
+          "place": { "en": "Kyoto, Japan", "es": "Kioto, Japón" },
+          "text": {
+            "en": "A long war tale of the 14th century, finished in the 1370s, about the fall of one shogunate and the birth of the next. Its shinobi who burns a shrine is the first in Japanese writing.",
+            "es": "Largo relato de guerra del siglo XIV, terminado en la década de 1370, sobre la caída de un sogunato y el nacimiento de otro. Su shinobi incendiario es el primero de la literatura japonesa."
+          },
+          "details": {
+            "en": "Its title means 'Chronicle of Great Peace', which is bitter or hopeful, since it describes almost nothing but war. Storytellers read it aloud to crowds, and it shaped how the Japanese imagined loyalty and treachery. Like all war tales it mixes facts with invention, so historians check it against letters and diaries. The fire at Iwashimizu did happen. Whether one clever man lit it, as the story says, cannot be proved.",
+            "es": "Su título significa «Crónica de la gran paz», algo amargo o esperanzado, porque casi solo describe guerra. Los narradores lo leían en voz alta ante el público, y dio forma a la idea japonesa de la lealtad y la traición. Como todos los relatos de guerra, mezcla hechos e invención, así que los historiadores lo comparan con cartas y diarios. El incendio de Iwashimizu ocurrió. Que lo provocara un solo hombre astuto, como dice el relato, no se puede demostrar."
+          },
+          "wiki": { "en": "Taiheiki", "es": "Taiheiki" }
+        },
+        {
+          "id": "iwashimizu-hachimangu",
+          "name": { "en": "Iwashimizu Hachimangū", "es": "Iwashimizu Hachimangū" },
+          "at": [135.7003, 34.8797],
+          "cat": "architecture",
+          "icon": "⛩️",
+          "type": "structure",
+          "date": "1338",
+          "country": "JPN",
+          "place": { "en": "Yawata, Kyoto Prefecture, Japan", "es": "Yawata, prefectura de Kioto (Japón)" },
+          "text": {
+            "en": "The shrine of Hachiman, god of warriors, on a wooded hill where three rivers meet. In 1338 it was a fortress in a civil war, and it burned.",
+            "es": "Santuario de Hachiman, dios de los guerreros, en un monte boscoso donde se unen tres ríos. En 1338 era una fortaleza de la guerra civil, y ardió."
+          },
+          "details": {
+            "en": "Founded in 860, it guarded the road and the river between Kyoto and Osaka, so every army wanted the hill. The present buildings were put up in the 1630s by the shogun Tokugawa Iemitsu and are a national treasure. The shrine has another claim to fame: bamboo from its grove, sent to America, made one of Thomas Edison's best light bulb filaments. A monument to Edison stands in the grounds.",
+            "es": "Fundado en 860, vigilaba el camino y el río entre Kioto y Osaka, así que todos los ejércitos querían el monte. Los edificios actuales los levantó en la década de 1630 el sogún Tokugawa Iemitsu y son tesoro nacional. El santuario tiene otro motivo de fama: el bambú de su bosque, enviado a América, dio uno de los mejores filamentos para las bombillas de Thomas Edison. En el recinto hay un monumento a Edison."
+          },
+          "wiki": { "en": "Iwashimizu Hachimangū", "es": "" }
+        },
+        {
+          "id": "akuto",
+          "name": { "en": "Akutō, the 'evil bands'", "es": "Akutō, las «bandas malvadas»" },
+          "at": [136.108, 34.628],
+          "cat": "politics",
+          "icon": "🔥",
+          "type": "culture",
+          "date": "1300",
+          "country": "JPN",
+          "place": {
+            "en": "Nabari, in the old province of Iga, Japan",
+            "es": "Nabari, en la antigua provincia de Iga (Japón)"
+          },
+          "text": {
+            "en": "The name that landlords and officials gave to armed bands who refused to pay or obey. A famous one defied the great temple Tōdai-ji on its estate of Kuroda, in Iga.",
+            "es": "Nombre que terratenientes y funcionarios daban a las bandas armadas que no querían pagar ni obedecer. Una muy conocida desafió al gran templo Tōdai-ji en su hacienda de Kuroda, en Iga."
+          },
+          "details": {
+            "en": "The name comes from their enemies. Many akutō were not bandits by trade but local landholders and their followers, squeezed between a distant temple and a weak government. They built forts, blocked roads, stole harvests and burned storehouses, and at Kuroda they kept it up for generations. Researchers at Mie University see in them the likely ancestors of the shinobi: men who knew their hills, fought in small groups and were used to answering to nobody.",
+            "es": "El nombre es de sus enemigos. Muchos akutō no eran bandidos de oficio, sino propietarios locales con su gente, atrapados entre un templo lejano y un gobierno débil. Levantaban fuertes, cortaban caminos, robaban cosechas y quemaban almacenes, y en Kuroda lo hicieron durante generaciones. Los investigadores de la Universidad de Mie ven en ellos a los probables antepasados de los shinobi: hombres que conocían sus montes, luchaban en grupos pequeños y no estaban acostumbrados a rendir cuentas a nadie."
+          },
+          "wiki": { "en": "Nabari", "es": "Nabari (Mie)" }
+        }
+      ]
+    },
+    {
+      "date": "1487",
+      "title": { "en": "The night raid at Magari", "es": "El asalto nocturno de Magari" },
+      "camera": { "lon": 136.05, "lat": 34.98, "zoom": 30 },
+      "text": {
+        "en": "The young shogun Ashikaga Yoshihisa marches against the lord Rokkaku Takayori, who slips away into the hills of Kōka. Local warriors attack the shogun's camp at Magari by night. Kōka's fame begins here.",
+        "es": "El joven sogún Ashikaga Yoshihisa marcha contra el señor Rokkaku Takayori, que se escabulle por los montes de Kōka. Guerreros locales atacan de noche el campamento del sogún en Magari. Aquí empieza la fama de Kōka."
+      },
+      "details": {
+        "en": "Rokkaku Takayori ruled southern Ōmi, on the road to the capital, and had been seizing the lands of temples and of the shogun's own men. Yoshihisa, twenty-one years old, wanted to show that a shogun could still give orders. He took Takayori's castle easily and found it empty. For a year and a half he sat in camp at Magari while small bands from Kōka, helped by men from Iga, struck and vanished into valleys that he could not control. In 1489 he fell ill and died there. What is solid is the campaign, the raids and the shogun's death from illness. What came later is the legend: that twenty-one ninja of twenty-one families wounded him in one night, or hid in magic smoke. In the Edo period Kōka families were proud to trace themselves to the 'men of Magari', and such lists were useful when asking for a post.",
+        "es": "Rokkaku Takayori gobernaba el sur de Ōmi, en el camino a la capital, y se había apoderado de tierras de templos y de los propios hombres del sogún. Yoshihisa, de veintiún años, quería demostrar que un sogún aún podía dar órdenes. Tomó fácilmente el castillo de Takayori y lo encontró vacío. Durante año y medio esperó en el campamento de Magari mientras pequeñas bandas de Kōka, ayudadas por hombres de Iga, golpeaban y desaparecían en valles que él no controlaba. En 1489 enfermó y murió allí. Lo seguro es la campaña, los asaltos y la muerte del sogún por enfermedad. La leyenda vino después: que veintiún ninjas de veintiuna familias lo hirieron en una noche, o que se ocultaron en humo mágico. En el período Edo, las familias de Kōka se enorgullecían de descender de los «hombres de Magari», y esas listas eran útiles para pedir un cargo."
+      },
+      "control": { "rokkaku": { "ref": "rokkaku_land" } },
+      "moves": [
+        {
+          "side": "rokkaku",
+          "path": [[136.16, 35.146], [136.15, 35.05], [136.17, 34.94]],
+          "label": { "en": "Takayori hides in Kōka", "es": "Takayori se oculta en Kōka" }
+        },
+        {
+          "side": "koka",
+          "path": [[136.17, 34.95], [136.08, 34.98], [136.01, 35.015]],
+          "label": { "en": "Night raids", "es": "Asaltos nocturnos" }
+        }
+      ],
+      "events": [
+        {
+          "icon": "⚰️",
+          "date": "1489",
+          "at": [136.0058, 35.0181],
+          "text": {
+            "en": "Shogun Ashikaga Yoshihisa dies of illness in the camp",
+            "es": "El sogún Ashikaga Yoshihisa muere de enfermedad en el campamento"
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "magari-camp",
+          "name": { "en": "The camp at Magari", "es": "El campamento de Magari" },
+          "at": [136.0058, 35.0181],
+          "cat": "place",
+          "icon": "⛺",
+          "type": "site",
+          "date": "1487",
+          "country": "JPN",
+          "place": { "en": "Rittō, Shiga Prefecture, Japan", "es": "Rittō, prefectura de Shiga (Japón)" },
+          "text": {
+            "en": "From here the shogun governed for a year and a half, with courtiers and poets around him, while Kōka's fighters raided his lines. Earth banks near a temple still mark the place.",
+            "es": "Desde aquí gobernó el sogún durante año y medio, rodeado de cortesanos y poetas, mientras los guerreros de Kōka atacaban sus líneas. Unos taludes junto a un templo aún señalan el lugar."
+          },
+          "details": {
+            "en": "Yoshihisa was the son of Yoshimasa, builder of the Silver Pavilion in Kyoto; the quarrel over which of two heirs should succeed had helped to start the ruinous Ōnin War. In the camp he held poetry meetings, and people of the time blamed his early death on drink. He was twenty-three. Two years later his cousin Yoshitane tried again to crush Takayori, and again Takayori disappeared into Kōka. The lesson was plain to every warlord in the land: small bands who know the ground can wear out a great army.",
+            "es": "Yoshihisa era hijo de Yoshimasa, constructor del Pabellón de Plata de Kioto; la disputa sobre cuál de dos herederos debía sucederlo había ayudado a desatar la ruinosa guerra de Ōnin. En el campamento celebraba reuniones de poesía, y la gente de la época atribuyó su muerte temprana a la bebida. Tenía veintitrés años. Dos años después, su primo Yoshitane volvió a intentar aplastar a Takayori, y otra vez Takayori desapareció en Kōka. La lección era clara para todos los señores de la guerra: unas bandas pequeñas que conocen el terreno pueden agotar a un gran ejército."
+          },
+          "wiki": { "en": "Ashikaga Yoshihisa", "es": "Ashikaga Yoshihisa" }
+        },
+        {
+          "id": "kannonji-castle",
+          "name": { "en": "Kannonji Castle", "es": "Castillo de Kannonji" },
+          "at": [136.1605, 35.1459],
+          "cat": "architecture",
+          "icon": "🏯",
+          "type": "structure",
+          "date": "1487",
+          "country": "JPN",
+          "place": { "en": "Ōmihachiman, Shiga Prefecture, Japan", "es": "Ōmihachiman, prefectura de Shiga (Japón)" },
+          "text": {
+            "en": "Hilltop seat of the Rokkaku family. They rarely fought for it: their real strength was to leave it, hide in Kōka and come back when the enemy had gone.",
+            "es": "Sede de la familia Rokkaku, en lo alto de un monte. Pocas veces lucharon por ella: su verdadera fuerza era abandonarla, esconderse en Kōka y volver cuando el enemigo se había ido."
+          },
+          "details": {
+            "en": "The trick worked for about eighty years. In 1568 Oda Nobunaga marched through on his way to Kyoto, and the Rokkaku fled to Kōka once more. This time the enemy did not go away. They fought on from the hills for some years, and then disappeared from history as a power. Stone walls, unusual for so early a castle, still climb the mountain. From the top one can look across to Azuchi, where Nobunaga built the castle that made this one look old.",
+            "es": "El truco funcionó unos ochenta años. En 1568, Oda Nobunaga pasó por allí camino de Kioto, y los Rokkaku huyeron una vez más a Kōka. Esta vez el enemigo no se fue. Siguieron luchando desde los montes algunos años y luego desaparecieron de la historia como potencia. Muros de piedra, raros en un castillo tan antiguo, aún trepan por la montaña. Desde la cima se ve Azuchi, donde Nobunaga levantó el castillo que hizo parecer viejo a este."
+          },
+          "wiki": { "en": "Kannonji Castle", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1560",
+      "title": { "en": "Leagues without a lord", "es": "Ligas sin señor" },
+      "camera": { "lon": 136.6, "lat": 34.85, "zoom": 30 },
+      "text": {
+        "en": "Iga and Kōka obey no great lord. Their small warrior families form leagues, vote on common rules and defend their valleys together. Warlords at war across Japan hire them as scouts, spies and raiders.",
+        "es": "Iga y Kōka no obedecen a un gran señor. Sus pequeñas familias guerreras forman ligas, votan reglas comunes y defienden juntas sus valles. Señores en guerra de todo Japón las contratan para explorar, espiar y asaltar."
+      },
+      "details": {
+        "en": "From the late 15th century Japan broke into warring domains. In most provinces one lord swallowed the rest. In these two mountain basins, close to Kyoto but hard to enter, nobody did. Hundreds of families lived in small square forts with earth walls; the traces of several hundred still lie among the rice fields of Iga. Their trade was war on a small scale, and they sold it. Lords everywhere used such people, under many names: rappa, suppa, kusa ('grass'), kamari. Their work was to find out the enemy's numbers, watch roads, guard camps at night, set fires, and now and then open a castle gate from inside. They avoided open battle, because a dead spy brings no news. They were not a secret race or a caste. Many were farmers and minor samurai, armed and dressed like their neighbours, and ordinary soldiers in the next campaign.",
+        "es": "Desde finales del siglo XV, Japón se rompió en dominios enfrentados. En casi todas las provincias, un señor se tragó a los demás. En estas dos cuencas de montaña, cerca de Kioto pero difíciles de alcanzar, nadie lo logró. Cientos de familias vivían en pequeños fuertes cuadrados con muros de tierra; aún quedan huellas de varios cientos entre los arrozales de Iga. Su oficio era la guerra en pequeño, y lo vendían. Los señores de todas partes usaban a gente así, con muchos nombres: rappa, suppa, kusa («hierba»), kamari. Su trabajo era averiguar cuántos eran los enemigos, vigilar caminos, custodiar campamentos de noche, prender fuegos y, de vez en cuando, abrir desde dentro la puerta de un castillo. Evitaban la batalla abierta, porque un espía muerto no trae noticias. No eran una raza secreta ni una casta. Muchos eran campesinos y samuráis menores, armados y vestidos como sus vecinos, y soldados corrientes en la campaña siguiente."
+      },
+      "control": { "tokugawa": { "ref": "mikawa" }, "oda": { "ref": "owari" } },
+      "moves": [
+        {
+          "side": "koka",
+          "path": [[136.24, 34.93], [136.5, 34.86], [136.9, 34.83], [137.2, 34.84]],
+          "label": { "en": "Kōka men hired by Ieyasu, 1562", "es": "Hombres de Kōka contratados por Ieyasu, 1562" }
+        }
+      ],
+      "places": [
+        {
+          "id": "iga-league",
+          "name": { "en": "The league of Iga", "es": "La liga de Iga" },
+          "at": [136.17, 34.785],
+          "cat": "politics",
+          "icon": "🔔",
+          "type": "institution",
+          "date": "1560",
+          "country": "JPN",
+          "place": { "en": "Iga, Mie Prefecture, Japan", "es": "Iga, prefectura de Mie (Japón)" },
+          "text": {
+            "en": "A written code of about 1560 shows how Iga governed itself: when an enemy enters, bells ring in every village, and men from seventeen to fifty take up arms.",
+            "es": "Un reglamento escrito hacia 1560 muestra cómo se gobernaba Iga: si entra un enemigo, suenan las campanas en todas las aldeas y los hombres de diecisiete a cincuenta años toman las armas."
+          },
+          "details": {
+            "en": "The code has eleven articles and calls the league sōkoku ikki, a union of the whole province. Older men and monks are to pray for victory. Farmers who take an enemy castle will be made samurai. Anyone who lets a foreign army in will lose his land and his head. It also orders that joint meetings with Kōka go on. Curiously, the only copy was kept by a family of Kōka, and it bears no year; scholars place it between 1552 and 1568. It never mentions secret arts.",
+            "es": "El reglamento tiene once artículos y llama a la liga sōkoku ikki, unión de toda la provincia. Los ancianos y los monjes deben rezar por la victoria. Los campesinos que tomen un castillo enemigo serán hechos samuráis. Quien deje entrar a un ejército de fuera perderá las tierras y la cabeza. También manda que sigan las reuniones con Kōka. Curiosamente, la única copia la guardó una familia de Kōka y no lleva año; los estudiosos la sitúan entre 1552 y 1568. En ningún momento habla de artes secretas."
+          },
+          "wiki": { "en": "Iga ikki", "es": "" }
+        },
+        {
+          "id": "koka-league",
+          "name": { "en": "The league of Kōka", "es": "La liga de Kōka" },
+          "at": [136.258, 34.888],
+          "cat": "politics",
+          "icon": "🤝",
+          "type": "institution",
+          "date": "1560",
+          "country": "JPN",
+          "place": {
+            "en": "Aburahi Shrine, Kōka, Shiga Prefecture, Japan, a meeting place of local warriors",
+            "es": "Santuario Aburahi, Kōka, prefectura de Shiga (Japón), lugar de reunión de guerreros locales"
+          },
+          "text": {
+            "en": "The families of Kōka settled quarrels by majority vote in unions of kin, and the unions sent delegates to a council for the whole district.",
+            "es": "Las familias de Kōka resolvían sus pleitos por mayoría en uniones de parientes, y las uniones enviaban delegados a un consejo de todo el distrito."
+          },
+          "details": {
+            "en": "Its Japanese name is Kōka gunchūsō. Disputes over water, woods and thieves went to arbiters, and the losers had to accept the result. Such self-rule was rare in an age when most of Japan obeyed whoever had the biggest army. It was not equality: these were landholding families, and tenants and women had no voice. Unlike Iga, Kōka had long been loyal to the Rokkaku lords next door, and in the 1570s it bent to Oda Nobunaga in time to escape Iga's fate.",
+            "es": "En japonés se llama Kōka gunchūsō. Los pleitos por el agua, los bosques o los ladrones iban a unos árbitros, y quien perdía debía aceptar el resultado. Un gobierno así era raro en una época en que casi todo Japón obedecía a quien tuviera el ejército más grande. No era igualdad: eran familias con tierras, y los arrendatarios y las mujeres no tenían voz. A diferencia de Iga, Kōka había sido leal durante mucho tiempo a sus vecinos, los señores Rokkaku, y en la década de 1570 se plegó a Oda Nobunaga a tiempo de evitar el destino de Iga."
+          },
+          "wiki": { "en": "Kōka ikki", "es": "" }
+        },
+        {
+          "id": "kaminogo-castle",
+          "name": { "en": "The taking of Kaminogō", "es": "La toma de Kaminogō" },
+          "at": [137.211, 34.8447],
+          "cat": "politics",
+          "icon": "🏯",
+          "type": "event",
+          "date": "1562",
+          "country": "JPN",
+          "place": { "en": "Gamagōri, Aichi Prefecture, Japan", "es": "Gamagōri, prefectura de Aichi (Japón)" },
+          "text": {
+            "en": "In 1562 the young Tokugawa Ieyasu hired some 200 men from Kōka to get inside this castle by night. Its lord was killed, and his sons became hostages.",
+            "es": "En 1562, el joven Tokugawa Ieyasu contrató a unos 200 hombres de Kōka para entrar de noche en este castillo. Murió su señor, y sus hijos quedaron como rehenes."
+          },
+          "details": {
+            "en": "Ieyasu had just broken with the Imagawa family, who still held his wife and his small son. He needed something to trade. The lord of Kaminogō, Udono Nagateru, was a relative of the Imagawa; his two sons, taken alive, were exchanged for Ieyasu's family. It is one of the best known cases of hired shinobi at work, though most of what we know was written down by the Tokugawa side and by proud descendants in Kōka. The link would matter twenty years later.",
+            "es": "Ieyasu acababa de romper con la familia Imagawa, que aún tenía en su poder a su esposa y a su hijo pequeño. Necesitaba algo que canjear. El señor de Kaminogō, Udono Nagateru, era pariente de los Imagawa; sus dos hijos, capturados vivos, se cambiaron por la familia de Ieyasu. Es uno de los casos más conocidos de shinobi contratados, aunque casi todo lo que sabemos lo escribieron el bando de los Tokugawa y los orgullosos descendientes de Kōka. El vínculo sería importante veinte años después."
+          },
+          "wiki": { "en": "Siege of Kaminogō Castle", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1581-10",
+      "title": { "en": "Nobunaga crushes Iga", "es": "Nobunaga aplasta Iga" },
+      "camera": { "lon": 136.15, "lat": 34.8, "zoom": 30 },
+      "text": {
+        "en": "In 1579 Iga throws back an army led by Oda Nobunaga's son. In the autumn of 1581 Nobunaga sends some 40 000 to 50 000 men from several sides at once. Villages and temples burn, and the league is destroyed.",
+        "es": "En 1579, Iga rechaza a un ejército mandado por un hijo de Oda Nobunaga. En el otoño de 1581, Nobunaga envía entre 40 000 y 50 000 hombres por varios lados a la vez. Arden aldeas y templos, y la liga queda destruida."
+      },
+      "details": {
+        "en": "Oda Nobukatsu ruled neighbouring Ise, and in 1579 he attacked without asking his father. The men of Iga knew the passes and were waiting. He lost many soldiers and one of his chief captains, and his father wrote him a furious letter. Two years later Nobunaga did it his own way. His armies came in through half a dozen passes, burning as they went, against a few thousand defenders. The last forts held out for some weeks and then surrendered. No reliable count of the dead exists. The local chronicles were written about a century later by descendants of the losers. One record says that half the people of the province perished. That may be too high, but nobody disputes that farmers, monks, women and children were killed along with fighters. Survivors fled to Kōka, to the mountains of Kii, and to the lands of Ieyasu, who took some of them in.",
+        "es": "Oda Nobukatsu gobernaba la vecina Ise, y en 1579 atacó sin pedir permiso a su padre. Los hombres de Iga conocían los pasos y lo esperaban. Perdió muchos soldados y a uno de sus principales capitanes, y su padre le escribió una carta furiosa. Dos años después, Nobunaga lo hizo a su manera. Sus ejércitos entraron por media docena de pasos, quemando cuanto encontraban, contra unos pocos miles de defensores. Los últimos fuertes resistieron unas semanas y luego se rindieron. No hay un recuento fiable de los muertos. Las crónicas locales las escribieron un siglo después descendientes de los vencidos. Un documento dice que pereció la mitad de la población de la provincia. Puede ser demasiado, pero nadie discute que murieron campesinos, monjes, mujeres y niños junto a los combatientes. Los supervivientes huyeron a Kōka, a los montes de Kii y a las tierras de Ieyasu, que acogió a algunos."
+      },
+      "control": {
+        "rokkaku": null,
+        "oda": { "ref": "oda1581" },
+        "tokugawa": [
+          { "ref": "mikawa" },
+          { "and": [{ "ref": "suruga" }, { "poly": [[137.3, 34.4], [138.22, 34.4], [138.1, 35.4], [137.3, 35.4]] }] }
+        ]
+      },
+      "moves": [
+        {
+          "side": "oda",
+          "path": [[136.47, 34.71], [136.3, 34.69], [136.2, 34.7]],
+          "label": { "en": "From Ise", "es": "Desde Ise" }
+        },
+        {
+          "side": "oda",
+          "path": [[136.42, 34.87], [136.28, 34.84], [136.2, 34.8]],
+          "label": { "en": "Over the Suzuka hills", "es": "Por los montes Suzuka" }
+        },
+        {
+          "side": "oda",
+          "path": [[136.1, 35.03], [136.11, 34.9], [136.12, 34.81]],
+          "label": { "en": "From Kōka", "es": "Desde Kōka" }
+        },
+        {
+          "side": "oda",
+          "path": [[135.86, 34.68], [135.98, 34.7], [136.07, 34.74]],
+          "label": { "en": "From Yamato", "es": "Desde Yamato" }
+        },
+        {
+          "side": "oda",
+          "path": [[135.9, 34.52], [136.02, 34.58], [136.1, 34.63]],
+          "label": { "en": "Towards Nabari", "es": "Hacia Nabari" }
+        }
+      ],
+      "events": [
+        {
+          "icon": "🛡️",
+          "date": "1579-10",
+          "at": [136.3, 34.69],
+          "text": { "en": "Oda Nobukatsu invades Iga and is driven out", "es": "Oda Nobukatsu invade Iga y es rechazado" }
+        },
+        {
+          "icon": "🔥",
+          "date": "1581-10",
+          "at": [136.13, 34.76],
+          "text": {
+            "en": "Six columns enter Iga; villages, temples and forts burn",
+            "es": "Seis columnas entran en Iga; arden aldeas, templos y fuertes"
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "oda-nobunaga",
+          "name": { "en": "Oda Nobunaga", "es": "Oda Nobunaga" },
+          "at": [136.1394, 35.1561],
+          "cat": "politics",
+          "icon": "🔥",
+          "type": "person",
+          "date": "1581",
+          "life": ["1534", "1582"],
+          "country": "JPN",
+          "place": { "en": "Azuchi Castle, Shiga Prefecture, Japan", "es": "Castillo de Azuchi, prefectura de Shiga (Japón)" },
+          "text": {
+            "en": "The warlord who began the reunification of Japan with guns, trade and terror. He could not leave an independent league between his capital and his heir's province.",
+            "es": "El señor de la guerra que inició la reunificación de Japón con armas de fuego, comercio y terror. No podía dejar una liga independiente entre su capital y la provincia de su hijo."
+          },
+          "details": {
+            "en": "Nobunaga opened markets, received Jesuit missionaries and built at Azuchi one of the first great castles with a tower. He also burned the monasteries of Mount Hiei in 1571 and killed thousands there, and had some 20 000 followers of a Buddhist league burned at Nagashima in 1574. Set beside that, Iga was one more stubborn league on a list. In November 1581 he toured the conquered province in person. A famous story says that a gunman of Iga shot at him there; it comes from later writers. Seven months later he was dead.",
+            "es": "Nobunaga abrió mercados, recibió a misioneros jesuitas y levantó en Azuchi uno de los primeros grandes castillos con torre. También quemó los monasterios del monte Hiei en 1571, donde mató a miles, e hizo quemar a unos 20 000 seguidores de una liga budista en Nagashima en 1574. Comparada con eso, Iga era una liga terca más de la lista. En noviembre de 1581 recorrió en persona la provincia conquistada. Una historia famosa dice que un tirador de Iga le disparó allí; viene de escritores posteriores. Siete meses después estaba muerto."
+          },
+          "wiki": { "en": "Oda Nobunaga", "es": "Oda Nobunaga" }
+        },
+        {
+          "id": "hijiyama-castle",
+          "name": { "en": "Hijiyama Castle", "es": "Castillo de Hijiyama" },
+          "at": [136.112, 34.77],
+          "cat": "architecture",
+          "icon": "🏯",
+          "type": "structure",
+          "date": "1581",
+          "country": "JPN",
+          "place": { "en": "Iga, Mie Prefecture, Japan", "es": "Iga, prefectura de Mie (Japón)" },
+          "text": {
+            "en": "A wooded hill beside the town of Ueno where the northern warriors of Iga made one of their last stands. Their night attacks hurt the besiegers, but the fort was taken and burned.",
+            "es": "Un monte boscoso junto a la ciudad de Ueno donde los guerreros del norte de Iga resistieron casi hasta el final. Sus ataques nocturnos dañaron a los sitiadores, pero el fuerte cayó y ardió."
+          },
+          "details": {
+            "en": "Families had fled there with their children. According to the chronicle, the defenders held off the first assault, and slipped away by night before the final one when the wind was right for fire. The last to give in were the people at Kashiwara, in the south, late in the autumn; tradition says that an actor from Nara carried the offer of peace. Today the hill is quiet, with banks and ditches under the trees. The white tower of Ueno Castle across the valley is a building of 1935.",
+            "es": "Allí se habían refugiado familias con sus hijos. Según la crónica, los defensores rechazaron el primer asalto y se escabulleron de noche antes del último, cuando el viento era bueno para el fuego. Los últimos en ceder fueron los de Kashiwara, en el sur, ya avanzado el otoño; la tradición dice que un actor de Nara llevó la oferta de paz. Hoy el monte está tranquilo, con taludes y fosos bajo los árboles. La torre blanca del castillo de Ueno, al otro lado del valle, es un edificio de 1935."
+          },
+          "wiki": { "en": "Siege of Hijiyama", "es": "" }
+        },
+        {
+          "id": "iga-chronicle",
+          "name": { "en": "The chronicle of Iga's war", "es": "La crónica de la guerra de Iga" },
+          "at": [136.13, 34.763],
+          "cat": "literature",
+          "icon": "📖",
+          "type": "work",
+          "date": "1679",
+          "country": "JPN",
+          "place": { "en": "Ueno, Iga, Japan", "es": "Ueno, Iga (Japón)" },
+          "text": {
+            "en": "Iran-ki, written in 1679 by a local scholar, Kikuoka Nyogen, is the main story of how Iga fell. It came almost a hundred years late, and it is on the side of the losers.",
+            "es": "El Iran-ki, escrito en 1679 por un erudito local, Kikuoka Nyogen, es el relato principal de la caída de Iga. Llegó casi cien años tarde y está del lado de los vencidos."
+          },
+          "details": {
+            "en": "Kikuoka gathered family papers and the memories of old people. His heroes, his speeches and his numbers have to be read with that in mind: he gives Iga's enemies enormous losses in 1579, for instance. The biography of Nobunaga by his follower Ōta Gyūichi was written much closer to the events, and it reports the conquest coolly, as a list of forts taken and men killed. Between a proud memory and a victor's report, historians try to work out what happened. The same caution goes for almost every ninja story.",
+            "es": "Kikuoka reunió papeles de familia y recuerdos de ancianos. Sus héroes, sus discursos y sus cifras deben leerse teniéndolo en cuenta: por ejemplo, atribuye pérdidas enormes a los enemigos de Iga en 1579. La biografía de Nobunaga que escribió su seguidor Ōta Gyūichi es mucho más cercana a los hechos y cuenta la conquista con frialdad, como una lista de fuertes tomados y hombres muertos. Entre una memoria orgullosa y el informe del vencedor, los historiadores intentan saber qué pasó. La misma prudencia vale para casi todas las historias de ninjas."
+          },
+          "wiki": { "en": "Tenshō Iga War", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1582-06",
+      "title": { "en": "Ieyasu crosses Iga", "es": "Ieyasu cruza Iga" },
+      "camera": { "lon": 136.4, "lat": 34.9, "zoom": 30 },
+      "text": {
+        "en": "In June 1582 a general turns on Nobunaga, who dies in a burning temple in Kyoto. His ally Tokugawa Ieyasu, near Osaka with a few dozen men, escapes home over the hills of Kōka and Iga.",
+        "es": "En junio de 1582, un general traiciona a Nobunaga, que muere en un templo en llamas en Kioto. Su aliado Tokugawa Ieyasu, cerca de Osaka con unas decenas de hombres, escapa a casa por los montes de Kōka e Iga."
+      },
+      "details": {
+        "en": "Ieyasu was on a pleasure trip in the port of Sakai when the news came. The roads were full of soldiers and of peasants hunting for stragglers to rob; a companion who took another way was killed. He crossed the hills in about three days, reached the sea in Ise and sailed home to Mikawa. That he made the journey is certain. Who helped him is less clear. Later accounts give the leading part to his officer Hattori Hanzō, whose father came from Iga, and who is said to have called out 200 men of Iga and 100 or more of Kōka as an escort. Nearly all of these accounts were written in the 17th century or later, and often by families who hoped that the shogun would remember the favour. Historians find the evidence weak. The result, though, was real: Ieyasu took men of Iga and Kōka into his service, and kept them.",
+        "es": "Ieyasu estaba de viaje de placer en el puerto de Sakai cuando llegó la noticia. Los caminos estaban llenos de soldados y de campesinos que buscaban rezagados para robarles; un compañero que tomó otra ruta fue asesinado. Cruzó los montes en unos tres días, llegó al mar en Ise y navegó hasta Mikawa. Que hizo el viaje es seguro. Quién lo ayudó está menos claro. Los relatos posteriores dan el papel principal a su oficial Hattori Hanzō, cuyo padre era de Iga y que habría reunido como escolta a 200 hombres de Iga y 100 o más de Kōka. Casi todos esos relatos se escribieron en el siglo XVII o después, y a menudo por familias que esperaban que el sogún recordara el favor. Los historiadores consideran débiles las pruebas. El resultado, eso sí, fue real: Ieyasu tomó a su servicio a hombres de Iga y de Kōka, y los conservó."
+      },
+      "control": { "tokugawa": [{ "ref": "mikawa" }, { "ref": "suruga" }] },
+      "moves": [
+        {
+          "side": "tokugawa",
+          "path": [
+            [135.483, 34.573],
+            [135.64, 34.75],
+            [135.85, 34.85],
+            [136.06, 34.88],
+            [136.25, 34.85],
+            [136.45, 34.85],
+            [136.589, 34.834],
+            [136.9, 34.82],
+            [137.0, 34.88],
+            [137.159, 34.956]
+          ],
+          "label": {
+            "en": "Ieyasu's escape, June 1582 (probable route)",
+            "es": "Huida de Ieyasu, junio de 1582 (ruta probable)"
+          }
+        }
+      ],
+      "events": [
+        {
+          "icon": "🔥",
+          "date": "1582-06-21",
+          "at": [135.753, 35.0062],
+          "text": {
+            "en": "Akechi Mitsuhide attacks the Honnō-ji temple; Nobunaga dies",
+            "es": "Akechi Mitsuhide ataca el templo Honnō-ji; muere Nobunaga"
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "tokugawa-ieyasu",
+          "name": { "en": "Tokugawa Ieyasu", "es": "Tokugawa Ieyasu" },
+          "at": [135.483, 34.5733],
+          "cat": "politics",
+          "icon": "🏯",
+          "type": "person",
+          "date": "1582-06",
+          "life": ["1543", "1616"],
+          "country": "JPN",
+          "place": {
+            "en": "Sakai, near Osaka, Japan, where his escape began",
+            "es": "Sakai, cerca de Osaka (Japón), donde empezó su huida"
+          },
+          "text": {
+            "en": "The patient lord who united Japan after 1600 and founded a shogunate that lasted over 250 years. In 1582 he was one road ambush away from being forgotten.",
+            "es": "El paciente señor que unificó Japón después de 1600 y fundó un sogunato que duró más de 250 años. En 1582, una emboscada en el camino habría bastado para que lo olvidáramos."
+          },
+          "details": {
+            "en": "He had been a hostage as a child, and he knew the value of information. He used Kōka men at Kaminogō in 1562, and took in refugees from Iga after 1581. In 1600, before the great battle of Sekigahara, about a hundred men from Kōka helped to hold Fushimi Castle for him against a much larger army; most of them died there. Their descendants were given posts in Edo. The peace that he built was the end of the shinobi as men of war.",
+            "es": "De niño había sido rehén, y sabía lo que vale la información. Usó a hombres de Kōka en Kaminogō en 1562 y acogió a refugiados de Iga después de 1581. En 1600, antes de la gran batalla de Sekigahara, unos cien hombres de Kōka ayudaron a defender para él el castillo de Fushimi contra un ejército mucho mayor; casi todos murieron. Sus descendientes recibieron cargos en Edo. La paz que él construyó fue el fin de los shinobi como hombres de guerra."
+          },
+          "wiki": { "en": "Tokugawa Ieyasu", "es": "Tokugawa Ieyasu" }
+        },
+        {
+          "id": "hattori-hanzo",
+          "name": { "en": "Hattori Hanzō", "es": "Hattori Hanzō" },
+          "at": [137.159, 34.956],
+          "cat": "politics",
+          "icon": "⚔️",
+          "type": "person",
+          "date": "1582-06",
+          "life": ["1542", "1597"],
+          "country": "JPN",
+          "place": {
+            "en": "Okazaki, Aichi Prefecture, Japan, near his birthplace",
+            "es": "Okazaki, prefectura de Aichi (Japón), cerca de donde nació"
+          },
+          "text": {
+            "en": "The most famous 'ninja' of all was a samurai officer. Hattori Masanari, called Hanzō, fought with a spear for Ieyasu and commanded men from Iga. No source shows him spying.",
+            "es": "El «ninja» más famoso de todos fue un oficial samurái. Hattori Masanari, llamado Hanzō, luchó con lanza al servicio de Ieyasu y mandó a hombres de Iga. Ninguna fuente lo muestra espiando."
+          },
+          "details": {
+            "en": "Several heads of the family used the name Hanzō. His father had left Iga to serve lords elsewhere, and he himself was born in Mikawa. His men nicknamed him 'Demon Hanzō' for his courage. A sad story is told of 1579, when Ieyasu's own son was ordered to kill himself: Hanzō was to deal the merciful blow, and could not do it. He later founded a temple in Edo in the young man's memory. In films and games, from Kill Bill to Samurai Shodown, almost nothing remains of him but the name.",
+            "es": "Varios jefes de la familia usaron el nombre de Hanzō. Su padre había dejado Iga para servir a señores de otras tierras, y él nació en Mikawa. Sus hombres lo apodaban «Hanzō el Demonio» por su valor. Se cuenta una historia triste de 1579, cuando al propio hijo de Ieyasu se le ordenó quitarse la vida: Hanzō debía darle el golpe de gracia y no pudo. Más tarde fundó en Edo un templo en memoria del joven. En películas y videojuegos, de Kill Bill a Samurai Shodown, de él queda poco más que el nombre."
+          },
+          "wiki": { "en": "Hattori Hanzō", "es": "Hattori Hanzō" }
+        },
+        {
+          "id": "shiroko-port",
+          "name": { "en": "The boat from Shiroko", "es": "El barco de Shiroko" },
+          "at": [136.589, 34.834],
+          "cat": "place",
+          "icon": "⛵",
+          "type": "place",
+          "date": "1582-06",
+          "country": "JPN",
+          "place": { "en": "Suzuka, Mie Prefecture, Japan", "es": "Suzuka, prefectura de Mie (Japón)" },
+          "text": {
+            "en": "The fishing port from where, by most accounts, Ieyasu sailed across the bay to safety. Several other places on the coast claim the honour.",
+            "es": "El puerto pesquero desde donde, según la mayoría de los relatos, Ieyasu cruzó la bahía hasta ponerse a salvo. Otros lugares de la costa reclaman ese honor."
+          },
+          "details": {
+            "en": "The route is a puzzle in itself. Old texts disagree about which passes he took between the valley of Shigaraki in Kōka and Tsuge in Iga, and towns along the way still debate it, since a visit from the future shogun is good for tourism. A letter written soon afterwards by one of his companions would settle it, but what survives gives only the outline: Sakai, the hills, Ise, a ship, and Mikawa two or three days after the attack in Kyoto.",
+            "es": "La ruta es un enigma. Los textos antiguos no coinciden en qué pasos tomó entre el valle de Shigaraki, en Kōka, y Tsuge, en Iga, y los pueblos del camino aún lo discuten, porque una visita del futuro sogún es buena para el turismo. Una carta escrita enseguida por alguno de sus compañeros lo resolvería, pero lo que se conserva solo da las líneas generales: Sakai, los montes, Ise, un barco y Mikawa, dos o tres días después del ataque de Kioto."
+          },
+          "wiki": { "en": "Suzuka, Mie", "es": "Suzuka" }
+        }
+      ]
+    },
+    {
+      "date": "1603",
+      "title": { "en": "Guards at the shogun's gate", "es": "Guardianes de la puerta del sogún" },
+      "camera": { "lon": 135.6, "lat": 34.6, "zoom": 9.5 },
+      "text": {
+        "en": "Ieyasu becomes shogun in 1603 and rules from Edo, today's Tokyo. Men of Iga and Kōka get modest posts there as gatekeepers, gunners and watchmen. Spying is now a small part of the job.",
+        "es": "Ieyasu se convierte en sogún en 1603 y gobierna desde Edo, la actual Tokio. Hombres de Iga y Kōka reciben allí puestos modestos como porteros, arcabuceros y vigilantes. Espiar es ya una parte pequeña del trabajo."
+      },
+      "details": {
+        "en": "The Iga men lived in their own quarter west of the castle and guarded, among other places, the women's palace and empty mansions. The Kōka men formed a company of musketeers at the main gate. It was steady work, but the pay was poor and the boredom great. About 1605 the men of Iga barricaded themselves in a temple to protest at the way in which Hanzō's son treated them, and he lost his command. Across Japan, domains kept shinobi of their own, some as low samurai and some as peasants called up when needed, to report on neighbours and unrest. In 1716 the shogun Yoshimune trusted neither Iga nor Kōka for his secrets: he brought garden guards from his home province, the oniwaban, who watched officials and travelled in disguise. By then 'Iga-mono' was simply the name of a job, and a son inherited it from his father.",
+        "es": "Los de Iga vivían en su propio barrio, al oeste del castillo, y vigilaban, entre otros lugares, el palacio de las mujeres y mansiones vacías. Los de Kōka formaban una compañía de arcabuceros en la puerta principal. Era un trabajo seguro, pero mal pagado y muy aburrido. Hacia 1605, los hombres de Iga se atrincheraron en un templo para protestar por el trato del hijo de Hanzō, que perdió el mando. En todo Japón, los dominios tenían sus propios shinobi, unos como samuráis de bajo rango y otros como campesinos a los que se llamaba cuando hacían falta, para informar sobre vecinos y revueltas. En 1716, el sogún Yoshimune no confió sus secretos ni a Iga ni a Kōka: llevó de su provincia a unos guardas de jardín, los oniwaban, que vigilaban a los funcionarios y viajaban disfrazados. Para entonces, «Iga-mono» era simplemente el nombre de un empleo que se heredaba de padre a hijo."
+      },
+      "control": { "oda": null, "tokugawa": { "ref": "japan1603" } },
+      "places": [
+        {
+          "id": "hanzomon",
+          "name": { "en": "Hanzōmon", "es": "Hanzōmon" },
+          "at": [139.7415, 35.6845],
+          "cat": "architecture",
+          "icon": "🚪",
+          "type": "structure",
+          "date": "1603",
+          "country": "JPN",
+          "place": { "en": "Imperial Palace, Tokyo, Japan", "es": "Palacio Imperial de Tokio, Japón" },
+          "text": {
+            "en": "The western gate of Edo Castle, probably named after Hattori Hanzō, whose men had their houses beside it. A Tokyo underground line now carries the name.",
+            "es": "La puerta occidental del castillo de Edo, que probablemente debe su nombre a Hattori Hanzō, cuyos hombres vivían al lado. Hoy lleva ese nombre una línea del metro de Tokio."
+          },
+          "details": {
+            "en": "It guarded the start of the Kōshū road, which ran to the mountains. In an emergency the shogun was to leave by this gate, on the opposite side from the sea, and ride west to the castle of Kōfu. The gate burned in the bombing of 1945 and was replaced by one from another part of the castle. Only the imperial family uses it now. Another story, less likely, says that the name comes from half (han) of an elephant (zō) that got stuck in it during a festival parade.",
+            "es": "Vigilaba el comienzo del camino de Kōshū, que llevaba a las montañas. En una emergencia, el sogún debía salir por esta puerta, en el lado contrario al mar, y cabalgar hacia el oeste, hasta el castillo de Kōfu. La puerta ardió en los bombardeos de 1945 y se sustituyó por otra del mismo castillo. Hoy solo la usa la familia imperial. Otra historia, menos probable, dice que el nombre viene de medio (han) elefante (zō) que se atascó en ella durante un desfile."
+          },
+          "wiki": { "en": "Tokyo Imperial Palace", "es": "Kōkyo" }
+        },
+        {
+          "id": "hyakunin-bansho",
+          "name": { "en": "The Hundred-Man Guardhouse", "es": "El cuartel de los cien hombres" },
+          "at": [139.757, 35.6862],
+          "cat": "architecture",
+          "icon": "💂",
+          "type": "structure",
+          "date": "1603",
+          "country": "JPN",
+          "place": {
+            "en": "East Gardens of the Imperial Palace, Tokyo, Japan",
+            "es": "Jardines Orientales del Palacio Imperial, Tokio (Japón)"
+          },
+          "text": {
+            "en": "The long guardhouse on the way to the shogun's keep still stands. Four companies of a hundred men took turns here day and night, one from Iga and one from Kōka.",
+            "es": "Aún está en pie el largo cuartel de guardia del camino a la torre del sogún. Cuatro compañías de cien hombres se turnaban aquí día y noche, una de Iga y otra de Kōka."
+          },
+          "details": {
+            "en": "It is more than fifty metres long, and it is one of the few buildings of the old castle left. Visitors can look inside from the path. This is the best place to meet the real heirs of the shinobi: not on a roof in black, but in a guardroom with a musket, checking the lords who climbed the hill to greet the shogun. The other two companies came from Negoro, once a temple of warrior monks, and from a group known as the Twenty-five Riders.",
+            "es": "Mide más de cincuenta metros y es uno de los pocos edificios que quedan del antiguo castillo. Los visitantes pueden mirar dentro desde el camino. Es el mejor lugar para encontrar a los verdaderos herederos de los shinobi: no de negro en un tejado, sino en una sala de guardia con un arcabuz, controlando a los señores que subían a saludar al sogún. Las otras dos compañías venían de Negoro, antes un templo de monjes guerreros, y de un grupo llamado los Veinticinco Jinetes."
+          },
+          "wiki": { "en": "Edo Castle", "es": "Castillo de Edo" }
+        },
+        {
+          "id": "nippo-jisho",
+          "name": { "en": "The Jesuits' dictionary", "es": "El diccionario de los jesuitas" },
+          "at": [129.873, 32.744],
+          "cat": "learning",
+          "icon": "📖",
+          "type": "work",
+          "date": "1603",
+          "country": "JPN",
+          "place": { "en": "Nagasaki, Japan", "es": "Nagasaki, Japón" },
+          "text": {
+            "en": "The Jesuits' Japanese–Portuguese dictionary, printed in 1603, explains 'xinobi' as a spy who in war slips by night into a castle or a camp to gather information.",
+            "es": "El diccionario japonés-portugués de los jesuitas, impreso en 1603, explica «xinobi» como un espía que en la guerra entra de noche en un castillo o campamento para obtener información."
+          },
+          "details": {
+            "en": "With its 32 000 entries it is a treasure for historians of the Japanese language, because it shows how words sounded and what they meant to people of the time. For our story it is a witness without an axe to grind: foreign priests writing down everyday speech. They mention no magic, no black costume and no secret clans. They describe a soldier's task. The word 'ninja' is not there. A few years later Christianity was banned, and the missionaries were driven out.",
+            "es": "Con sus 32 000 entradas, es un tesoro para los historiadores del japonés, porque muestra cómo sonaban las palabras y qué significaban para la gente de la época. Para nuestra historia es un testigo sin nada que ganar: unos sacerdotes extranjeros que anotaban el habla corriente. No mencionan magia, traje negro ni clanes secretos. Describen una tarea de soldado. La palabra «ninja» no aparece. Pocos años después se prohibió el cristianismo y se expulsó a los misioneros."
+          },
+          "wiki": { "en": "Nippo Jisho", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1638-04",
+      "title": { "en": "Last mission at Hara Castle", "es": "Última misión en el castillo de Hara" },
+      "camera": { "lon": 131.6, "lat": 33.3, "zoom": 16 },
+      "text": {
+        "en": "Starving, overtaxed peasants, many of them Christians, rebel in Shimabara in 1637 and shut themselves in an old castle. Ten men from Kōka creep in to scout. It is the last known battlefield of the shinobi.",
+        "es": "En 1637 se rebelan en Shimabara campesinos hambrientos y agobiados por los impuestos, muchos de ellos cristianos, y se encierran en un viejo castillo. Diez hombres de Kōka entran a espiar. Es su última batalla conocida."
+      },
+      "details": {
+        "en": "The lords of Shimabara and Amakusa had demanded impossible taxes and tortured those who could not pay, while the shogunate hunted down Christians. Some 37 000 people, whole families among them, followed a teenager, Amakusa Shirō, into the ruined castle of Hara. An army of more than 120 000 surrounded them. A diary kept by the family of one of the ten Kōka men tells what they did: they measured the depth of the moats and the height of the walls, stole sacks of food, and one night went inside. They could not understand the local speech or the Christian prayers, so they were soon noticed; two were badly hurt as they got away with an enemy banner. Hunger, not spying, decided the siege. When the castle fell in April 1638, almost everyone in it was killed. Shinobi from other domains served there too. After that Japan was at peace for more than two centuries, and there was little left to spy on.",
+        "es": "Los señores de Shimabara y Amakusa habían exigido impuestos imposibles y torturado a quienes no podían pagar, mientras el sogunato perseguía a los cristianos. Unas 37 000 personas, entre ellas familias enteras, siguieron a un adolescente, Amakusa Shirō, hasta el castillo en ruinas de Hara. Las rodeó un ejército de más de 120 000 hombres. Un diario de la familia de uno de los diez hombres de Kōka cuenta lo que hicieron: midieron la profundidad de los fosos y la altura de los muros, robaron sacos de comida y una noche entraron. No entendían el habla local ni las oraciones cristianas, así que pronto los descubrieron; dos quedaron malheridos al escapar con un estandarte enemigo. Fue el hambre, no el espionaje, lo que decidió el sitio. Cuando cayó el castillo, en abril de 1638, mataron a casi todos los que estaban dentro. También sirvieron allí shinobi de otros dominios. Después, Japón vivió en paz más de dos siglos, y quedó poco que espiar."
+      },
+      "moves": [
+        {
+          "side": "koka",
+          "path": [[136.17, 34.93], [135.2, 34.6], [133.5, 34.2], [131.8, 33.7], [130.6, 33.1], [130.26, 32.66]],
+          "label": { "en": "Ten men from Kōka", "es": "Diez hombres de Kōka" }
+        }
+      ],
+      "events": [
+        {
+          "icon": "⚔️",
+          "date": "1637-12",
+          "at": [130.2, 32.72],
+          "text": {
+            "en": "Peasants rise in Shimabara and on the Amakusa islands",
+            "es": "Se sublevan los campesinos de Shimabara y de las islas Amakusa"
+          }
+        },
+        {
+          "icon": "⚰️",
+          "date": "1638-04",
+          "at": [130.2539, 32.6266],
+          "text": {
+            "en": "Hara Castle falls; almost all of its defenders, women and children included, are killed",
+            "es": "Cae el castillo de Hara; matan a casi todos los defensores, mujeres y niños incluidos"
+          }
+        }
+      ],
+      "places": [
+        {
+          "id": "hara-castle",
+          "name": { "en": "Hara Castle", "es": "Castillo de Hara" },
+          "at": [130.2539, 32.6266],
+          "cat": "place",
+          "icon": "🏯",
+          "type": "site",
+          "date": "1638-04",
+          "country": "JPN",
+          "place": {
+            "en": "Minamishimabara, Nagasaki Prefecture, Japan",
+            "es": "Minamishimabara, prefectura de Nagasaki (Japón)"
+          },
+          "text": {
+            "en": "A headland above the sea where the rebels held out for about three months. Digging here has turned up crosses made from melted musket balls, and the bones of the dead.",
+            "es": "Un cabo sobre el mar donde los rebeldes resistieron unos tres meses. Las excavaciones han sacado a la luz cruces hechas con balas de mosquete fundidas, y los huesos de los muertos."
+          },
+          "details": {
+            "en": "The shogunate asked Dutch traders to shell the castle from a ship, and Protestant gunners fired on Catholic villagers for about two weeks. The siege cost the besiegers thousands of men as well. Afterwards the lord of Shimabara was executed for his misrule, a rare admission of guilt. Portuguese ships were banned from Japan in 1639, and the remaining Christians went into hiding for over two hundred years. Hara is now part of a World Heritage site that remembers them.",
+            "es": "El sogunato pidió a los comerciantes holandeses que bombardearan el castillo desde un barco, y artilleros protestantes dispararon contra aldeanos católicos durante unas dos semanas. El sitio costó también miles de hombres a los sitiadores. Después, el señor de Shimabara fue ejecutado por su mal gobierno, un raro reconocimiento de culpa. En 1639 se prohibieron los barcos portugueses en Japón, y los cristianos que quedaban vivieron ocultos más de doscientos años. Hoy Hara forma parte de un sitio del Patrimonio Mundial que los recuerda."
+          },
+          "whs": 1495,
+          "wiki": { "en": "Hara Castle", "es": "Castillo Hara" }
+        },
+        {
+          "id": "amakusa-shiro",
+          "name": { "en": "Amakusa Shirō", "es": "Amakusa Shirō" },
+          "at": [130.434, 32.587],
+          "cat": "politics",
+          "icon": "✝️",
+          "type": "person",
+          "date": "1637",
+          "life": ["1621", "1638"],
+          "country": "JPN",
+          "place": {
+            "en": "Ōyano, Amakusa islands, Kumamoto Prefecture, Japan",
+            "es": "Ōyano, islas Amakusa, prefectura de Kumamoto (Japón)"
+          },
+          "text": {
+            "en": "The leader of the rebels, about sixteen years old, whom many believed to be sent by heaven. Shinobi were ordered to find out where he was and what he looked like.",
+            "es": "El jefe de los rebeldes, de unos dieciséis años, a quien muchos creían enviado del cielo. A los shinobi se les ordenó averiguar dónde estaba y qué aspecto tenía."
+          },
+          "details": {
+            "en": "His real name was Masuda Tokisada, son of a former Christian samurai. Older men, veterans without a lord, did most of the planning. A shinobi of the Hosokawa lords is said to have set fire to the house in which he was. When the castle fell, he was beheaded; his mother was made to identify the head, which was shown in Nagasaki as a warning. He is remembered as a martyr by some, as a rebel by others, and in games and manga as a sorcerer. The Catholic Church has not declared him a saint, because he took up arms.",
+            "es": "Su verdadero nombre era Masuda Tokisada, hijo de un antiguo samurái cristiano. Los planes los hacían sobre todo hombres mayores, veteranos sin señor. Se dice que un shinobi de los señores Hosokawa incendió la casa donde estaba. Al caer el castillo lo decapitaron; obligaron a su madre a identificar la cabeza, que se expuso en Nagasaki como advertencia. Unos lo recuerdan como mártir, otros como rebelde, y los videojuegos y el manga como hechicero. La Iglesia católica no lo ha declarado santo, porque tomó las armas."
+          },
+          "wiki": { "en": "Amakusa Shirō", "es": "Amakusa Shirō" }
+        }
+      ]
+    },
+    {
+      "date": "1676",
+      "title": { "en": "Secrets written down", "es": "Los secretos, por escrito" },
+      "camera": { "lon": 135.9, "lat": 34.6, "zoom": 30 },
+      "text": {
+        "en": "With no wars left, the skills are being forgotten. In 1676 Fujibayashi Yasutake of Iga collects them in the Bansenshūkai, 22 volumes on spying, disguise, fire, weather and, above all, a true heart.",
+        "es": "Sin guerras, los saberes se olvidan. En 1676, Fujibayashi Yasutake, de Iga, los reúne en el Bansenshūkai: 22 volúmenes sobre espionaje, disfraces, fuego, el tiempo que hará y, sobre todo, un corazón recto."
+      },
+      "details": {
+        "en": "These handbooks are the closest that we can get to the shinobi themselves, but they come late: their authors had never been in a battle, and they wrote partly to win respect and employment. What do they say? Walk like the people around you. Learn the local accent. Travel as a monk, a pedlar, a street performer. Judge the depth of someone's sleep from his snoring. Memorise what you see, and write little. Carry a rope, a stone pencil, medicine, a cloth, a fire tube and a wide straw hat. They give recipes for torches and long lists of tools to open doors and climb walls. For clothes, the Shōninki recommends brown, persimmon, black or dark blue, because everybody wore them. No handbook found so far describes a shinobi throwing a star. All agree that the aim is to come back with news. The first lesson of the Bansenshūkai is moral: these skills are for one's lord and not for oneself, or they are plain theft.",
+        "es": "Estos manuales son lo más cerca que podemos estar de los propios shinobi, pero llegan tarde: sus autores nunca habían visto una batalla, y escribían en parte para ganar respeto y empleo. ¿Qué dicen? Camina como la gente de alrededor. Aprende el acento local. Viaja como monje, vendedor ambulante o artista callejero. Calcula por los ronquidos lo profundo que duerme alguien. Memoriza lo que ves y escribe poco. Lleva una cuerda, un lápiz de piedra, medicinas, una tela, un tubo con fuego y un sombrero de paja ancho. Dan recetas de antorchas y largas listas de herramientas para abrir puertas y trepar muros. Para la ropa, el Shōninki recomienda marrón, caqui, negro o azul oscuro, porque todo el mundo los llevaba. Ningún manual hallado hasta ahora describe a un shinobi lanzando una estrella. Todos coinciden en que el fin es volver con noticias. La primera lección del Bansenshūkai es moral: estas artes son para servir al señor y no a uno mismo; si no, son simple robo."
+      },
+      "places": [
+        {
+          "id": "bansenshukai",
+          "name": { "en": "Bansenshūkai", "es": "Bansenshūkai" },
+          "at": [136.215, 34.855],
+          "cat": "literature",
+          "icon": "📚",
+          "type": "work",
+          "date": "1676",
+          "country": "JPN",
+          "place": { "en": "Iga, Mie Prefecture, Japan", "es": "Iga, prefectura de Mie (Japón)" },
+          "text": {
+            "en": "'Ten thousand rivers flow into the sea': the great encyclopedia of the skills of Iga and Kōka, compiled by Fujibayashi Yasutake in 1676 from older notes and family traditions.",
+            "es": "«Diez mil ríos van al mar»: la gran enciclopedia de los saberes de Iga y Kōka, reunida por Fujibayashi Yasutake en 1676 a partir de notas más antiguas y tradiciones familiares."
+          },
+          "details": {
+            "en": "It leans heavily on Chinese military books, above all Sun Tzu's chapter on spies. One section advises using a woman to get into a household where a man cannot; it does not speak of trained female ninja. In 1789 poor families from Kōka carried a copy to Edo and offered it to the shogunate as proof of their worth, hoping for posts. They were thanked and given some silver. Several handwritten copies survive, and they differ from one another.",
+            "es": "Se apoya mucho en libros militares chinos, sobre todo en el capítulo de Sun Tzu sobre los espías. Una sección aconseja usar a una mujer para entrar en una casa donde un hombre no puede; no habla de mujeres ninja entrenadas. En 1789, familias pobres de Kōka llevaron una copia a Edo y la ofrecieron al sogunato como prueba de su valía, con la esperanza de conseguir cargos. Se lo agradecieron y les dieron algo de plata. Se conservan varias copias manuscritas, distintas entre sí."
+          },
+          "wiki": { "en": "Bansenshūkai", "es": "Bansenshūkai" }
+        },
+        {
+          "id": "shoninki",
+          "name": { "en": "Shōninki", "es": "Shōninki" },
+          "at": [135.1715, 34.2277],
+          "cat": "literature",
+          "icon": "📘",
+          "type": "work",
+          "date": "1681",
+          "country": "JPN",
+          "place": { "en": "Wakayama, Japan", "es": "Wakayama, Japón" },
+          "text": {
+            "en": "'True account of the shinobi', written in 1681 by Natori Masazumi, a samurai of the Kii domain. It reads people as closely as it reads walls: how to win trust, how to spot a liar.",
+            "es": "«Verdadero relato de los shinobi», escrito en 1681 por Natori Masazumi, samurái del dominio de Kii. Estudia a las personas tanto como los muros: cómo ganar confianza, cómo descubrir a un mentiroso."
+          },
+          "details": {
+            "en": "Natori taught military science and had nothing to do with Iga, which shows that shinobi were not the monopoly of two valleys. He lists seven useful disguises, among them the wandering monk with a basket over his head, the mountain ascetic, the merchant and the actor. He warns that a spy who wins every argument learns nothing, because people stop talking. The book has been translated into English, French and other languages. His grave was found again in Wakayama only in this century, and readers from abroad now visit it.",
+            "es": "Natori enseñaba ciencia militar y no tenía nada que ver con Iga, lo que muestra que los shinobi no eran monopolio de dos valles. Enumera siete disfraces útiles, entre ellos el monje errante con un cesto en la cabeza, el asceta de las montañas, el mercader y el actor. Advierte que un espía que gana todas las discusiones no aprende nada, porque la gente deja de hablar. El libro se ha traducido al inglés, al francés y a otras lenguas. Su tumba no se volvió a encontrar, en Wakayama, hasta este siglo, y ahora la visitan lectores de otros países."
+          },
+          "wiki": { "en": "Shōninki", "es": "Shoninki" }
+        },
+        {
+          "id": "ninpiden",
+          "name": { "en": "Ninpiden", "es": "Ninpiden" },
+          "at": [136.133, 34.756],
+          "cat": "literature",
+          "icon": "📜",
+          "type": "work",
+          "date": "1655",
+          "country": "JPN",
+          "place": { "en": "Iga, Mie Prefecture, Japan", "es": "Iga, prefectura de Mie (Japón)" },
+          "text": {
+            "en": "'Secret traditions of the shinobi', the third of the famous handbooks. It carries the name of Hattori Hanzō, but the copies are from the Edo period and scholars doubt that he wrote it.",
+            "es": "«Tradiciones secretas de los shinobi», el tercero de los manuales famosos. Lleva el nombre de Hattori Hanzō, pero las copias son del período Edo y los estudiosos dudan de que lo escribiera él."
+          },
+          "details": {
+            "en": "It is a practical text, with drawings of tools and recipes for fire. It mentions makibishi, spiked seeds or iron points scattered on the ground to slow down pursuers, one of the few 'ninja weapons' of the films that is well documented. Such books were not meant for sale. They ended with an oath and with warnings such as 'pass this on to nobody else', and many details were left out on purpose, marked only with the words 'told by mouth'. What was told by mouth is mostly lost.",
+            "es": "Es un texto práctico, con dibujos de herramientas y recetas de fuego. Menciona los makibishi, semillas con púas o puntas de hierro que se esparcían por el suelo para frenar a los perseguidores, una de las pocas «armas ninja» del cine bien documentadas. Estos libros no se escribían para venderlos. Acababan con un juramento y advertencias como «no lo enseñes a nadie más», y muchos detalles se omitían a propósito, con solo las palabras «se dice de viva voz». Lo que se decía de viva voz se ha perdido casi todo."
+          },
+          "wiki": { "en": "Ninpiden", "es": "" }
+        },
+        {
+          "id": "mizugumo",
+          "name": { "en": "Mizugumo, the 'water spider'", "es": "Mizugumo, la «araña de agua»" },
+          "at": [136.14, 34.748],
+          "cat": "technology",
+          "icon": "💧",
+          "type": "invention",
+          "date": "1676",
+          "country": "JPN",
+          "place": { "en": "Iga, Mie Prefecture, Japan", "es": "Iga, prefectura de Mie (Japón)" },
+          "text": {
+            "en": "A wooden ring drawn in the Bansenshūkai for crossing moats. Films show ninja walking on water with one on each foot. Tests show that this does not work: it was probably a float to sit on.",
+            "es": "Un aro de madera dibujado en el Bansenshūkai para cruzar fosos. En las películas, los ninjas caminan sobre el agua con uno en cada pie. Las pruebas muestran que no funciona: quizá era un flotador para sentarse."
+          },
+          "details": {
+            "en": "The book says little about how to use it, and that silence is where the legend grew. Two small wooden rings cannot carry the weight of a grown person, and nobody could keep their balance on them. With leather in the middle and a pouch of air it could keep a person afloat, or help on the mud of a drained moat. It is a good example of how the story of the ninja was built: an old drawing, a missing explanation, and a wonderful picture that everybody remembers.",
+            "es": "El libro dice poco sobre su uso, y en ese silencio creció la leyenda. Dos pequeños aros de madera no aguantan el peso de un adulto, y nadie podría mantener el equilibrio sobre ellos. Con cuero en el centro y una bolsa de aire podía mantener a alguien a flote, o ayudar en el barro de un foso vaciado. Es un buen ejemplo de cómo se construyó la historia del ninja: un dibujo antiguo, una explicación que falta y una imagen maravillosa que todos recuerdan."
+          },
+          "wiki": { "en": "Mizugumo", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1839",
+      "title": { "en": "A magician on the stage", "es": "Un mago en el escenario" },
+      "camera": { "lon": 137.6, "lat": 35.0, "zoom": 13 },
+      "text": {
+        "en": "In the cities of the long peace, ninja become villains and wizards of novels, prints and kabuki. They vanish in smoke, ride giant toads and wear black. The spy who tried not to be noticed is now a star.",
+        "es": "En las ciudades de la larga paz, los ninjas son villanos y magos de novelas, grabados y kabuki. Se esfuman en humo, montan sapos gigantes y visten de negro. El espía que intentaba pasar inadvertido es ahora una estrella."
+      },
+      "details": {
+        "en": "Readers in Edo and Osaka loved stories of thieves and magic. In a tale from the 1600s a shinobi steals the lid of a jar from Osaka Castle just to prove that he could have killed its lord. In others, men turn into rats or read secret scrolls held between their teeth. They are usually wicked, and an honest samurai defeats them. The black suit belongs to this world. In older pictures shinobi wear ordinary clothes; hooded figures in black appear in theatre and book illustrations from the middle of the 18th century, and by about 1800 they are the rule. On stage, black was a sign that told the audience: this man cannot be seen. It is often said that the idea came from the kuroko, the kabuki stagehands who dress in black and are politely ignored. It is a neat explanation, but no document proves it. Real spies on night raids may have worn dark clothes. They had no uniform.",
+        "es": "A los lectores de Edo y Osaka les encantaban las historias de ladrones y magia. En un cuento del siglo XVII, un shinobi roba la tapa de una jarra del castillo de Osaka solo para demostrar que habría podido matar a su señor. En otros, los hombres se convierten en ratas o leen rollos secretos sujetos entre los dientes. Suelen ser malvados, y un samurái honrado los vence. El traje negro pertenece a este mundo. En las imágenes más antiguas, los shinobi llevan ropa corriente; las figuras encapuchadas de negro aparecen en el teatro y en las ilustraciones desde mediados del siglo XVIII, y hacia 1800 son la norma. En escena, el negro era una señal para el público: a este hombre no se lo ve. Se suele decir que la idea viene de los kuroko, los tramoyistas del kabuki que visten de negro y a los que el público finge no ver. Es una explicación bonita, pero ningún documento la prueba. Los espías de verdad quizá llevaban ropa oscura en los asaltos nocturnos. No tenían uniforme."
+      },
+      "places": [
+        {
+          "id": "ishikawa-goemon",
+          "name": { "en": "Ishikawa Goemon", "es": "Ishikawa Goemon" },
+          "at": [135.7716, 35.0085],
+          "cat": "literature",
+          "icon": "🎭",
+          "type": "person",
+          "date": "1594",
+          "country": "JPN",
+          "place": {
+            "en": "Sanjō riverbank, Kyoto, Japan, where he was executed",
+            "es": "Ribera de Sanjō, Kioto (Japón), donde fue ejecutado"
+          },
+          "text": {
+            "en": "A real robber boiled to death in Kyoto in about 1594. Two centuries later, plays made him a ninja trained in Iga who creeps into a castle to kill the ruler of Japan.",
+            "es": "Un ladrón real, ejecutado en un caldero hirviendo en Kioto hacia 1594. Dos siglos después, el teatro lo convirtió en un ninja formado en Iga que entra en un castillo para matar al amo de Japón."
+          },
+          "details": {
+            "en": "Almost all that is certain is his end: a diary and a note by a Spanish merchant, Bernardino de Ávila Girón, mention the thief and his gang, executed with members of his family. The rest grew on stage. First he was a son who steals out of need; then a kind of Robin Hood; from the late 18th century a master of ninjutsu. In the most famous kabuki scene he sits on top of the great gate of Nanzen-ji, smoking a pipe and admiring the cherry blossom. That gate was built more than thirty years after his death. Old iron bathtubs are still called Goemon baths.",
+            "es": "Lo único casi seguro es su final: un diario y una nota de un mercader español, Bernardino de Ávila Girón, mencionan al ladrón y a su banda, ejecutados junto con miembros de su familia. El resto creció en el escenario. Primero fue un hijo que roba por necesidad; luego, una especie de Robin Hood; desde finales del siglo XVIII, un maestro del ninjutsu. En la escena más famosa del kabuki está sentado en lo alto de la gran puerta de Nanzen-ji, fumando en pipa y admirando los cerezos en flor. Esa puerta se construyó más de treinta años después de su muerte. A las viejas bañeras de hierro todavía se las llama baños de Goemon."
+          },
+          "wiki": { "en": "Ishikawa Goemon", "es": "Ishikawa Goemon" }
+        },
+        {
+          "id": "jiraiya",
+          "name": { "en": "Jiraiya and the giant toad", "es": "Jiraiya y el sapo gigante" },
+          "at": [139.772, 35.686],
+          "cat": "literature",
+          "icon": "🐸",
+          "type": "work",
+          "date": "1839",
+          "country": "JPN",
+          "place": { "en": "Edo (Tokyo), Japan", "es": "Edo (Tokio), Japón" },
+          "text": {
+            "en": "The Tale of the Gallant Jiraiya ran to 43 volumes between 1839 and 1868. Its hero rides or becomes a giant toad, his wife Tsunade commands slugs, and his enemy Orochimaru, snakes.",
+            "es": "La historia del valiente Jiraiya llegó a 43 volúmenes entre 1839 y 1868. Su héroe monta un sapo gigante o se convierte en él, su esposa Tsunade manda sobre las babosas y su enemigo Orochimaru, sobre las serpientes."
+          },
+          "details": {
+            "en": "The robber hero had first appeared in a novel of 1806, with a Chinese story behind him. The long picture book, by several authors, was a best-seller, soon a kabuki play and later one of the first special effects films in Japan. Jiraiya is a sorcerer rather than a spy: his toad magic has nothing to do with Iga or Kōka. But print artists loved him, and readers mixed all these wonders together. Toad, slug and snake hold one another in check, like rock, paper and scissors. Readers of Naruto will know all three names.",
+            "es": "El héroe bandolero apareció por primera vez en una novela de 1806, inspirada en un relato chino. El largo libro ilustrado, de varios autores, fue un éxito de ventas, pronto una obra de kabuki y más tarde una de las primeras películas japonesas con efectos especiales. Jiraiya es más hechicero que espía: su magia de sapos no tiene nada que ver con Iga ni con Kōka. Pero los grabadores lo adoraban, y los lectores mezclaron todas esas maravillas. Sapo, babosa y serpiente se frenan entre sí, como piedra, papel y tijera. Los lectores de Naruto reconocerán los tres nombres."
+          },
+          "wiki": { "en": "Jiraiya", "es": "Jiraiya" }
+        },
+        {
+          "id": "ninja-black-suit",
+          "name": { "en": "The black suit", "es": "El traje negro" },
+          "at": [135.5025, 34.6685],
+          "cat": "art",
+          "icon": "🥷",
+          "type": "culture",
+          "date": "1756",
+          "country": "JPN",
+          "place": {
+            "en": "Dōtonbori, Osaka, Japan, the old theatre district",
+            "es": "Dōtonbori, Osaka (Japón), el antiguo barrio de los teatros"
+          },
+          "text": {
+            "en": "The hooded black costume that everyone knows comes from the theatre and from book illustrators of the 18th and 19th centuries, not from the shinobi.",
+            "es": "El traje negro con capucha que todos conocen viene del teatro y de los ilustradores de los siglos XVIII y XIX, no de los shinobi."
+          },
+          "details": {
+            "en": "An Osaka book of 1756 already draws an intruder in black, although its text says nothing of his clothes. Prints of a hooded man climbing a rope or creeping into a bedroom spread the image, and it later went from Japan to the world. The handbooks do mention a dark jacket for night raids, and a long scarf. A spy's real skill, though, was to look like everybody else. A man in a black mask by daylight would have been the first to be arrested. Historians who once defended the costume have since changed their minds.",
+            "es": "Un libro de Osaka de 1756 ya dibuja a un intruso de negro, aunque el texto no dice nada de su ropa. Los grabados de un hombre encapuchado que trepa por una cuerda o entra en un dormitorio difundieron la imagen, que luego pasó de Japón al mundo. Los manuales sí mencionan una chaqueta oscura para los asaltos nocturnos y un pañuelo largo. Pero la verdadera habilidad de un espía era parecerse a los demás. A un hombre con máscara negra a la luz del día lo habrían detenido el primero. Historiadores que antes defendían el traje han cambiado de opinión."
+          },
+          "wiki": { "en": "Ninja", "es": "Ninja" }
+        },
+        {
+          "id": "shuriken",
+          "name": { "en": "Shuriken, the throwing star", "es": "Shuriken, la estrella arrojadiza" },
+          "at": [135.956, 34.727],
+          "cat": "technology",
+          "icon": "✴️",
+          "type": "invention",
+          "date": "1700",
+          "country": "JPN",
+          "place": {
+            "en": "Yagyū, Nara, Japan, home of a famous school of swordsmen",
+            "es": "Yagyū, Nara (Japón), cuna de una famosa escuela de esgrima"
+          },
+          "text": {
+            "en": "Blades and spikes for throwing were part of samurai training. No record has been found of shinobi using them. The flat star became the ninja's badge only in the 20th century.",
+            "es": "Las cuchillas y púas arrojadizas eran parte del entrenamiento samurái. No se ha hallado ningún documento de shinobi que las usaran. La estrella plana se volvió la insignia del ninja solo en el siglo XX."
+          },
+          "details": {
+            "en": "The word means roughly 'blade hidden in the hand'. Schools of swordsmanship taught it as a side skill, mostly with straight spikes. In old plays and stories ninja throw spikes too. The flat star spread through the books of Fujita Seiko and others before the war, and through films and comics after it. A star is heavy, expensive in good steel, and would soon give away its owner. A spy did better with a kitchen knife or a farm tool, which nobody would question.",
+            "es": "La palabra significa más o menos «hoja oculta en la mano». Las escuelas de esgrima lo enseñaban como habilidad secundaria, casi siempre con púas rectas. En las obras y cuentos antiguos, los ninjas también lanzan púas. La estrella plana se difundió con los libros de Fujita Seiko y otros antes de la guerra, y con el cine y los cómics después. Una estrella pesa, cuesta buen acero y pronto delataría a su dueño. A un espía le convenía más un cuchillo de cocina o una herramienta del campo, que nadie cuestionaría."
+          },
+          "wiki": { "en": "Shuriken", "es": "Shuriken" }
+        }
+      ]
+    },
+    {
+      "date": "1913",
+      "title": { "en": "Sasuke, the good ninja", "es": "Sasuke, el ninja bueno" },
+      "camera": { "lon": 137.4, "lat": 35.1, "zoom": 13 },
+      "text": {
+        "en": "In 1913 a cheap pocket book from Osaka makes a hero of Sarutobi Sasuke, a cheerful boy trained by a master of the Kōka school. Shop boys all over Japan read him, and the ninja changes sides.",
+        "es": "En 1913, un libro de bolsillo barato de Osaka convierte en héroe a Sarutobi Sasuke, un muchacho alegre formado por un maestro de la escuela de Kōka. Lo leen los aprendices de todo Japón, y el ninja cambia de bando."
+      },
+      "details": {
+        "en": "The real shinobi had vanished with the shogunate in 1868. One of their last known tasks, it is said, was to look over the American warships that arrived in 1853. Modern Japan had police, an army and trained intelligence officers, and it laughed at old magic. Then popular entertainment brought it back. Storytellers in Osaka turned their spoken tales into small books that a young worker could afford, with easy readings beside every character. The ninja in them were no longer thieves and assassins. They were loyal, brave and funny. Film followed at once: a trick camera could make a man vanish or turn him into a toad. In the same years the writer Itō Gingetsu tried to explain ninjutsu seriously, as a training of body and mind, and even wrote about it in English. The two streams, fun and mystery, have flowed together ever since. Neither has much to do with a cold night outside a castle in 1560.",
+        "es": "Los verdaderos shinobi habían desaparecido con el sogunato en 1868. Una de sus últimas tareas conocidas, se dice, fue examinar los buques de guerra estadounidenses que llegaron en 1853. El Japón moderno tenía policía, ejército y oficiales de inteligencia, y se reía de la vieja magia. Entonces la devolvió el entretenimiento popular. Unos narradores de Osaka convirtieron sus cuentos orales en libritos que un joven trabajador podía pagar, con la lectura fácil al lado de cada carácter. Sus ninjas ya no eran ladrones ni asesinos. Eran leales, valientes y graciosos. El cine llegó enseguida: una cámara con trucos podía hacer desaparecer a un hombre o convertirlo en sapo. En esos mismos años, el escritor Itō Gingetsu intentó explicar en serio el ninjutsu, como entrenamiento del cuerpo y de la mente, e incluso escribió sobre él en inglés. Las dos corrientes, la diversión y el misterio, van juntas desde entonces. Ninguna tiene mucho que ver con una noche fría ante un castillo en 1560."
+      },
+      "control": { "tokugawa": null },
+      "places": [
+        {
+          "id": "sarutobi-sasuke",
+          "name": { "en": "Sarutobi Sasuke", "es": "Sarutobi Sasuke" },
+          "at": [135.502, 34.681],
+          "cat": "literature",
+          "icon": "🐒",
+          "type": "work",
+          "date": "1913",
+          "country": "JPN",
+          "place": { "en": "Osaka, Japan", "es": "Osaka, Japón" },
+          "text": {
+            "en": "Number 40 of the Tachikawa Bunko pocket books. Sasuke, who leaps like a monkey, serves the lord Sanada Yukimura. He is the first ninja in fiction who is plainly a good man.",
+            "es": "Número 40 de los libros de bolsillo Tachikawa Bunko. Sasuke, que salta como un mono, sirve al señor Sanada Yukimura. Es el primer ninja de la ficción que es claramente un hombre bueno."
+          },
+          "details": {
+            "en": "The name appears in war novels from the 18th century on, but the character that Japan loves was made by a family of storytellers in Osaka who signed together as Sekka Sanjin. They borrowed from Sun Wukong, the Monkey King of the Chinese novel Journey to the West. The books cost little, and an old one could be swapped for a new one for a few coins. The series, also spelled Tatsukawa Bunko, ended in 1924. Claims that a real Sasuke lived have never been proved.",
+            "es": "El nombre aparece en novelas de guerra desde el siglo XVIII, pero el personaje que ama Japón lo creó una familia de narradores de Osaka que firmaba junta como Sekka Sanjin. Tomaron ideas de Sun Wukong, el Rey Mono de la novela china Viaje al Oeste. Los libros costaban poco, y uno usado se cambiaba por otro nuevo por unas monedas. La colección, escrita también Tatsukawa Bunko, terminó en 1924. Nunca se ha demostrado que existiera un Sasuke real."
+          },
+          "wiki": { "en": "Sarutobi Sasuke", "es": "Sarutobi Sasuke" }
+        },
+        {
+          "id": "jiraiya-the-hero",
+          "name": { "en": "Jiraiya the Hero", "es": "Jiraiya el héroe" },
+          "at": [135.73, 35.023],
+          "cat": "art",
+          "icon": "🎬",
+          "type": "work",
+          "date": "1921",
+          "by": { "en": "Makino Shōzō", "es": "Makino Shōzō" },
+          "country": "JPN",
+          "place": { "en": "Kyoto, Japan", "es": "Kioto, Japón" },
+          "text": {
+            "en": "A silent film of 1921 by Makino Shōzō, with Onoe Matsunosuke, Japan's first film star. By stopping the camera, it makes him disappear, and a man becomes a giant toad.",
+            "es": "Película muda de 1921 de Makino Shōzō, con Onoe Matsunosuke, la primera estrella del cine japonés. Al detener la cámara, lo hace desaparecer, y un hombre se convierte en un sapo gigante."
+          },
+          "details": {
+            "en": "Matsunosuke, a small man with large eyes, came from the travelling theatre and made about a thousand films, of which hardly any survive. Children copied him by jumping off walls with their fingers crossed in ninja signs, and newspapers complained about the injuries. The film lasts about twenty minutes and can still be seen. The finger signs come from a real practice, nine gestures of esoteric Buddhism used by mountain ascetics to calm the mind; the old handbooks hardly mention them.",
+            "es": "Matsunosuke, un hombre bajo de ojos grandes, venía del teatro ambulante e hizo cerca de mil películas, de las que casi ninguna se conserva. Los niños lo imitaban saltando de los muros con los dedos cruzados en señales ninja, y los periódicos se quejaban de las heridas. La película dura unos veinte minutos y aún se puede ver. Las señales con los dedos vienen de una práctica real, nueve gestos del budismo esotérico que los ascetas de las montañas usaban para calmar la mente; los viejos manuales apenas las mencionan."
+          },
+          "wiki": { "en": "Jiraiya the Hero", "es": "" }
+        },
+        {
+          "id": "fujita-seiko",
+          "name": { "en": "Fujita Seiko", "es": "Fujita Seiko" },
+          "at": [139.666, 35.706],
+          "cat": "learning",
+          "icon": "🥋",
+          "type": "person",
+          "date": "1938",
+          "life": ["1899", "1966"],
+          "country": "JPN",
+          "place": { "en": "Nakano, Tokyo, Japan", "es": "Nakano, Tokio (Japón)" },
+          "text": {
+            "en": "He called himself the 14th head of a Kōka school of ninjutsu, stuck needles through his body on stage, and taught at the army's Nakano spy school. His family line cannot be checked.",
+            "es": "Se decía decimocuarto maestro de una escuela de ninjutsu de Kōka, se clavaba agujas en el escenario y dio clases en la escuela de espías de Nakano, del ejército. Su linaje no se puede comprobar."
+          },
+          "details": {
+            "en": "He is a hinge between history and show. He collected thousands of old books and manuscripts on the martial arts, now kept at Odawara, and researchers are grateful for them. He also told wonderful stories about himself. Through his books readers met the flat throwing star and much else that is now thought of as 'traditional'. He said that he would leave no successor, because the time for such skills was over. Since then several other people, in Japan and abroad, have been called 'the last ninja'.",
+            "es": "Es una bisagra entre la historia y el espectáculo. Reunió miles de libros y manuscritos antiguos sobre artes marciales, hoy conservados en Odawara, y los investigadores se lo agradecen. También contaba historias maravillosas sobre sí mismo. Con sus libros, los lectores conocieron la estrella arrojadiza plana y muchas otras cosas que hoy se creen «tradicionales». Dijo que no dejaría sucesor, porque el tiempo de esas artes había pasado. Desde entonces, a varias personas más, en Japón y en otros países, se las ha llamado «el último ninja»."
+          },
+          "wiki": { "en": "Seiko Fujita", "es": "Fujita Seiko" }
+        }
+      ]
+    },
+    {
+      "date": "1967-06",
+      "title": { "en": "From novels to James Bond", "es": "De las novelas a James Bond" },
+      "camera": { "lon": 137.2, "lat": 35.3, "zoom": 12 },
+      "text": {
+        "en": "After 1958 novels, comics and films set off a ninja boom in Japan, and the word 'ninja' replaces 'shinobi'. In June 1967 James Bond fights beside ninja in You Only Live Twice, and the West discovers them.",
+        "es": "Desde 1958, novelas, historietas y películas desatan un auge ninja en Japón, y «ninja» sustituye a «shinobi». En junio de 1967, James Bond lucha junto a ninjas en Solo se vive dos veces, y Occidente los descubre."
+      },
+      "details": {
+        "en": "Readers who had come through war and defeat liked these new ninja, who were not magicians with toads but tired workers of the shadows, used by the powerful and thrown away. The novelist Shiba Ryōtarō wrote of them in that way, and the comics of Shirato Sanpei set ninja beside rebel peasants. In the same years Yamada Fūtarō filled his books with impossible powers, sex and death, and made female ninja a fixed part of the genre. The old slang word kunoichi, 'woman', got its new meaning now. Iga and Kōka, two quiet country towns, saw a chance and opened ninja houses for visitors. Then came Bond. His ninja train in karate and swordsmanship at Himeji Castle and storm a volcano with machine guns. For millions of people outside Japan this was the first ninja that they had ever seen: a commando in dark clothes. A new legend had begun, and it needed no Japanese history at all.",
+        "es": "A lectores que habían pasado por la guerra y la derrota les gustaron estos ninjas nuevos, que no eran magos con sapos sino trabajadores cansados de la sombra, usados y desechados por los poderosos. Así los escribió el novelista Shiba Ryōtarō, y las historietas de Shirato Sanpei pusieron a los ninjas junto a campesinos rebeldes. En los mismos años, Yamada Fūtarō llenó sus libros de poderes imposibles, sexo y muerte, e hizo de la mujer ninja una figura fija del género. La vieja palabra de argot kunoichi, «mujer», tomó entonces su nuevo sentido. Iga y Kōka, dos tranquilas ciudades del campo, vieron la oportunidad y abrieron casas ninja para los visitantes. Entonces llegó Bond. Sus ninjas entrenan kárate y esgrima en el castillo de Himeji y asaltan un volcán con ametralladoras. Para millones de personas fuera de Japón, ese fue el primer ninja que vieron: un comando con ropa oscura. Empezaba otra leyenda, que no necesitaba nada de historia japonesa."
+      },
+      "places": [
+        {
+          "id": "koga-ninpocho",
+          "name": { "en": "The Kōga Ninja Scrolls", "es": "Los manuscritos ninja de Kōga" },
+          "at": [139.696, 35.707],
+          "cat": "literature",
+          "icon": "📖",
+          "type": "work",
+          "date": "1959",
+          "by": { "en": "Yamada Fūtarō", "es": "Yamada Fūtarō" },
+          "country": "JPN",
+          "place": { "en": "Tokyo, Japan", "es": "Tokio, Japón" },
+          "text": {
+            "en": "Yamada Fūtarō's novel of 1958–59 sends ten ninja of Iga against ten of Kōka in a duel to the death. The idea of two rival clans, each with strange powers, comes largely from here.",
+            "es": "La novela de Yamada Fūtarō de 1958–59 enfrenta a diez ninjas de Iga con diez de Kōka en un duelo a muerte. La idea de dos clanes rivales, con poderes extraños, viene en gran parte de aquí."
+          },
+          "details": {
+            "en": "In real life Iga and Kōka were neighbours, relatives and usually allies: they held joint meetings, and their families married. Yamada, who had trained as a doctor, invented bodies that stretch, dissolve and poison, all explained in a mock scientific tone. Two of his young ninja, one from each side, are in love, like Romeo and Juliet. The team fight, in which each member has one special power, passed from his books into comics, cartoons and video games around the world.",
+            "es": "En la realidad, Iga y Kōka eran vecinas, parientes y casi siempre aliadas: celebraban reuniones conjuntas y sus familias se casaban entre sí. Yamada, que había estudiado medicina, inventó cuerpos que se estiran, se disuelven y envenenan, todo explicado en un falso tono científico. Dos de sus jóvenes ninjas, uno de cada bando, se aman, como Romeo y Julieta. El combate por equipos en que cada miembro tiene un poder especial pasó de sus libros a las historietas, los dibujos animados y los videojuegos de todo el mundo."
+          },
+          "wiki": { "en": "The Kouga Ninja Scrolls", "es": "" }
+        },
+        {
+          "id": "shinobi-no-mono",
+          "name": { "en": "Shinobi no Mono", "es": "Shinobi no mono" },
+          "at": [135.706, 35.015],
+          "cat": "art",
+          "icon": "🎬",
+          "type": "work",
+          "date": "1962",
+          "by": { "en": "Yamamoto Satsuo", "es": "Yamamoto Satsuo" },
+          "country": "JPN",
+          "place": { "en": "Daiei studio, Uzumasa, Kyoto, Japan", "es": "Estudios Daiei, Uzumasa, Kioto (Japón)" },
+          "text": {
+            "en": "A film of 1962 by Yamamoto Satsuo about Ishikawa Goemon, a village ninja deceived by his own masters. Realistic and dark, it was such a success that seven sequels followed by 1966.",
+            "es": "Película de 1962 de Yamamoto Satsuo sobre Ishikawa Goemon, un ninja de aldea engañado por sus propios jefes. Realista y sombría, tuvo tanto éxito que hasta 1966 le siguieron siete más."
+          },
+          "details": {
+            "en": "The story came from a novel by Murayama Tomoyoshi, printed in the newspaper of the Japanese Communist Party. For him and for the director, the poor men of Iga were workers exploited by their bosses. No magic is used: the hero climbs, listens at ceilings and lets poison run down a thread, a scene that James Bond borrowed five years later. The star was Ichikawa Raizō, a kabuki actor who died at thirty-seven. The film did much to fix the black suit and the tools in the public mind as if they were history.",
+            "es": "La historia venía de una novela de Murayama Tomoyoshi, publicada en el periódico del Partido Comunista de Japón. Para él y para el director, los pobres de Iga eran trabajadores explotados por sus jefes. No hay magia: el héroe trepa, escucha en los techos y deja correr veneno por un hilo, una escena que James Bond tomó prestada cinco años después. El protagonista era Ichikawa Raizō, un actor de kabuki que murió a los treinta y siete años. La película contribuyó mucho a fijar en el público el traje negro y las herramientas como si fueran historia."
+          },
+          "wiki": { "en": "Shinobi no Mono", "es": "" }
+        },
+        {
+          "id": "iga-ninja-museum",
+          "name": { "en": "Ninja Museum of Iga-ryū", "es": "Museo Ninja de Iga-ryū" },
+          "at": [136.129, 34.769],
+          "cat": "learning",
+          "icon": "🏠",
+          "type": "institution",
+          "date": "1964",
+          "country": "JPN",
+          "place": { "en": "Ueno Park, Iga, Mie Prefecture, Japan", "es": "Parque de Ueno, Iga, prefectura de Mie (Japón)" },
+          "text": {
+            "en": "An old farmhouse with hidden doors and a sword under the floorboards, and beside it a museum of tools and handbooks. It opened in the early 1960s; sources give 1961 or 1964.",
+            "es": "Una antigua casa de campo con puertas ocultas y una espada bajo las tablas del suelo, y al lado un museo de herramientas y manuales. Abrió a comienzos de los sesenta; las fuentes dan 1961 o 1964."
+          },
+          "details": {
+            "en": "The man behind it was Okuse Heishichirō, a town official, later mayor, and author of popular books on ninjutsu, whom the newspapers called the Ninjutsu Mayor. He began with a small exhibition in 1952. His ninja house shaped what visitors all over the world expect: revolving walls, trapdoors, daily shows with blades. The museum also keeps real documents. Scholars today take some of Okuse's claims apart, but without him the papers and the interest might both have been lost.",
+            "es": "Detrás estuvo Okuse Heishichirō, funcionario y luego alcalde de la ciudad y autor de libros populares sobre ninjutsu, a quien los periódicos llamaban el Alcalde del Ninjutsu. Empezó con una pequeña exposición en 1952. Su casa ninja dio forma a lo que esperan los visitantes de todo el mundo: paredes giratorias, trampillas, espectáculos diarios con armas. El museo guarda también documentos auténticos. Los estudiosos de hoy desmontan algunas de sus afirmaciones, pero sin él quizá se habrían perdido los papeles y también el interés."
+          },
+          "wiki": { "en": "Ninja Museum of Igaryu", "es": "" }
+        },
+        {
+          "id": "mochizuki-chiyome",
+          "name": { "en": "Mochizuki Chiyome, a modern legend", "es": "Mochizuki Chiyome, una leyenda moderna" },
+          "at": [138.36, 36.356],
+          "cat": "literature",
+          "icon": "❓",
+          "type": "person",
+          "date": "1971",
+          "country": "JPN",
+          "place": { "en": "Tōmi, Nagano Prefecture, Japan", "es": "Tōmi, prefectura de Nagano (Japón)" },
+          "text": {
+            "en": "Books and websites call her the head of a network of female ninja in the 16th century. The claim goes back no further than a popular history of 1971, and no old source supports it.",
+            "es": "Libros y páginas web la presentan como jefa de una red de mujeres ninja en el siglo XVI. La afirmación no va más allá de una historia popular de 1971, y ninguna fuente antigua la respalda."
+          },
+          "details": {
+            "en": "What exists is the text of a letter, dated 1569, that puts a woman of that name in charge of the travelling shrine maidens of the province. The original is not known to survive, its authenticity is doubted, and it says nothing of spying. Researchers at Mie University have found no record of trained women shinobi at all. Women did gather news: servants, wives, travellers and entertainers carried it in every war, and a handbook advises sending a woman where a man would be stopped. Their names were hardly ever written down.",
+            "es": "Lo que existe es el texto de una carta, fechada en 1569, que pone a una mujer de ese nombre a cargo de las sacerdotisas itinerantes de la provincia. No se conoce el original, se duda de su autenticidad y no dice nada de espionaje. Los investigadores de la Universidad de Mie no han encontrado ningún registro de mujeres entrenadas como shinobi. Pero las mujeres sí llevaban noticias: criadas, esposas, viajeras y artistas lo hicieron en todas las guerras, y un manual aconseja enviar a una mujer donde a un hombre lo detendrían. Sus nombres casi nunca se escribieron."
+          },
+          "wiki": { "en": "Mochizuki Chiyome", "es": "Chiyome Mochizuki" }
+        },
+        {
+          "id": "you-only-live-twice",
+          "name": { "en": "You Only Live Twice", "es": "Solo se vive dos veces" },
+          "at": [134.6939, 34.8394],
+          "cat": "art",
+          "icon": "🎬",
+          "type": "work",
+          "date": "1967-06",
+          "country": "GBR",
+          "place": { "en": "Himeji Castle, Hyōgo Prefecture, Japan", "es": "Castillo de Himeji, prefectura de Hyōgo (Japón)" },
+          "text": {
+            "en": "The fifth James Bond film, with Sean Connery. Himeji Castle plays a ninja training school. It gave the word 'ninja' to audiences around the world.",
+            "es": "La quinta película de James Bond, con Sean Connery. El castillo de Himeji hace de escuela de ninjas. Llevó la palabra «ninja» a públicos de todo el mundo."
+          },
+          "details": {
+            "en": "Ian Fleming had visited Japan, and his novel of 1964 already described ninja. The film made them a modern secret service with rocket guns. It also darkened Connery's skin and put him in a wig to pass as a Japanese fisherman, which many viewers now find painful to watch. Japanese martial artists took part, and in the years after its release foreign students began to arrive in Japan, asking to learn ninjutsu.",
+            "es": "Ian Fleming había visitado Japón, y su novela de 1964 ya describía a los ninjas. La película los convirtió en un servicio secreto moderno con armas de cohetes. También le oscureció la piel a Connery y le puso una peluca para que pasara por un pescador japonés, algo que hoy a muchos espectadores les resulta penoso. Participaron expertos japoneses en artes marciales, y en los años siguientes empezaron a llegar a Japón alumnos extranjeros que querían aprender ninjutsu."
+          },
+          "wiki": { "en": "You Only Live Twice (film)", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1984",
+      "title": { "en": "The ninja conquers the world", "es": "El ninja conquista el mundo" },
+      "camera": { "lon": -165, "lat": 44, "zoom": 1.2 },
+      "text": {
+        "en": "In the 1980s ninja are everywhere: cheap action films, toys, video games, mail-order throwing stars. In 1984 two young Americans draw four turtles with masks, as a joke on the craze.",
+        "es": "En los ochenta hay ninjas por todas partes: películas de acción baratas, juguetes, videojuegos, estrellas arrojadizas por correo. En 1984, dos jóvenes estadounidenses dibujan en broma cuatro tortugas con antifaz."
+      },
+      "details": {
+        "en": "The wave began with best-selling novels and with Enter the Ninja in 1981. In American films the ninja was often a faceless enemy from Asia, killed by the dozen, while the hero was a white man who had learned the secret. This was the time of fear of Japanese cars and banks, and the image was not innocent: Asian American children had it shouted at them in school yards. The actor Shō Kosugi was a rare Japanese star. Police worried about the weapons. Several US states banned throwing stars, and Britain forbade their sale in 1988. When the Turtles reached British television, the word 'ninja' itself was thought too violent, and they became the Teenage Mutant Hero Turtles. In Japan people were surprised. There the ninja had become a subject for children. Now he came back from abroad as a killer, an acrobat, the name of a motorcycle and a word for anyone who is very good at something.",
+        "es": "La ola empezó con novelas de gran éxito y con La justicia del ninja, en 1981. En las películas estadounidenses, el ninja era a menudo un enemigo asiático sin rostro que moría por docenas, mientras el héroe era un hombre blanco que había aprendido el secreto. Era la época del miedo a los autos y los bancos japoneses, y la imagen no era inocente: a niños de origen asiático se la gritaban en el patio de la escuela. El actor Shō Kosugi fue una rara estrella japonesa. A la policía le preocupaban las armas. Varios estados de Estados Unidos prohibieron las estrellas arrojadizas, y Gran Bretaña vetó su venta en 1988. Cuando las Tortugas llegaron a la televisión británica, la propia palabra «ninja» pareció demasiado violenta, y se las llamó «tortugas héroes». En Japón hubo sorpresa. Allí el ninja era ya cosa de niños. Ahora volvía del extranjero como asesino, acróbata, nombre de motocicleta y palabra para quien hace algo muy bien."
+      },
+      "moves": [
+        {
+          "side": "fame",
+          "path": [[139.7, 35.7], [170, 43], [-160, 45], [-122, 37.8], [-74, 40.7]],
+          "label": { "en": "Books, films and teachers", "es": "Libros, películas y maestros" }
+        },
+        {
+          "side": "fame",
+          "path": [[135.5, 34.7], [128, 26], [121, 15]],
+          "label": { "en": "Films made in Asia", "es": "Películas rodadas en Asia" }
+        }
+      ],
+      "places": [
+        {
+          "id": "enter-the-ninja",
+          "name": { "en": "Enter the Ninja", "es": "La justicia del ninja" },
+          "at": [120.9842, 14.5995],
+          "cat": "art",
+          "icon": "🎬",
+          "type": "work",
+          "date": "1981",
+          "place": { "en": "Manila, Philippines, where it was filmed", "es": "Manila (Filipinas), donde se rodó" },
+          "text": {
+            "en": "An Italian star, Israeli producers, an American company, a Philippine setting and a white suit for the hero: the film of 1981 that started the ninja craze in the video shops.",
+            "es": "Un protagonista italiano, productores israelíes, una compañía estadounidense, escenario filipino y traje blanco para el héroe: la película de 1981 que desató la fiebre ninja en los videoclubes."
+          },
+          "details": {
+            "en": "Franco Nero, famous from Italian westerns, plays a soldier who trains in Japan and defends a friend's plantation. Shō Kosugi, a karate teacher born in Tokyo, plays his rival in black, and he was so good that he starred in the next films. Cannon Films made them fast and cheap, and rented them to the whole world on tape. Hong Kong studios answered with dozens more, some patched together from other films. In many countries this, and not Kurosawa, was the first Japan that children saw.",
+            "es": "Franco Nero, famoso por los wésterns italianos, es un soldado que se entrena en Japón y defiende la plantación de un amigo. Shō Kosugi, un profesor de kárate nacido en Tokio, hace de su rival de negro, y lo hizo tan bien que protagonizó las siguientes. Cannon Films las rodaba rápido y barato, y las alquiló en video a todo el mundo. Los estudios de Hong Kong respondieron con decenas más, algunas hechas con pedazos de otras películas. En muchos países, este, y no el de Kurosawa, fue el primer Japón que vieron los niños."
+          },
+          "wiki": { "en": "Enter the Ninja", "es": "" }
+        },
+        {
+          "id": "ninja-turtles",
+          "name": { "en": "Teenage Mutant Ninja Turtles", "es": "Las Tortugas Ninja" },
+          "at": [-70.8737, 43.1979],
+          "cat": "art",
+          "icon": "🐢",
+          "type": "work",
+          "date": "1984-05",
+          "by": { "en": "Kevin Eastman and Peter Laird", "es": "Kevin Eastman y Peter Laird" },
+          "country": "USA",
+          "place": { "en": "Dover, New Hampshire, USA", "es": "Dover (Nuevo Hampshire, EE. UU.)" },
+          "text": {
+            "en": "Kevin Eastman and Peter Laird drew a turtle with nunchaku to make each other laugh, borrowed money and printed about 3000 copies. It became one of the biggest toy lines in history.",
+            "es": "Kevin Eastman y Peter Laird dibujaron una tortuga con nunchakus para hacerse reír, pidieron dinero prestado e imprimieron unos 3000 ejemplares. Acabó siendo una de las mayores líneas de juguetes de la historia."
+          },
+          "details": {
+            "en": "The first black and white comic was a parody of the superhero books of the day, full of ninja clans. The four brothers carry the names of artists of the Italian Renaissance, and they learned to fight from a rat. A cartoon of 1987 made them friendlier and gave them their love of pizza. For a whole generation 'ninja' came to mean funny, loyal and green. Sarutobi Sasuke, the joking hero of 1913, might have felt at home among them.",
+            "es": "La primera historieta, en blanco y negro, era una parodia de los superhéroes de la época, llenos de clanes ninja. Los cuatro hermanos llevan nombres de artistas del Renacimiento italiano, y una rata les enseñó a luchar. La serie de dibujos de 1987 los hizo más amables y les dio su amor por la pizza. Para toda una generación, «ninja» pasó a significar gracioso, leal y verde. Sarutobi Sasuke, el héroe bromista de 1913, quizá se habría sentido en casa con ellos."
+          },
+          "wiki": { "en": "Teenage Mutant Ninja Turtles", "es": "Tortugas Ninja" }
+        },
+        {
+          "id": "bujinkan",
+          "name": { "en": "Hatsumi Masaaki and the Bujinkan", "es": "Hatsumi Masaaki y el Bujinkan" },
+          "at": [139.875, 35.955],
+          "cat": "learning",
+          "icon": "🥋",
+          "type": "institution",
+          "date": "1984",
+          "country": "JPN",
+          "place": { "en": "Noda, Chiba Prefecture, Japan", "es": "Noda, prefectura de Chiba (Japón)" },
+          "text": {
+            "en": "A teacher of martial arts near Tokyo whose schools spread ninjutsu to dozens of countries. He says that one of his lineages goes back to the medieval ninja; historians cannot confirm it.",
+            "es": "Maestro de artes marciales cercano a Tokio cuyas escuelas llevaron el ninjutsu a decenas de países. Afirma que uno de sus linajes viene de los ninjas medievales; los historiadores no pueden confirmarlo."
+          },
+          "details": {
+            "en": "Hatsumi, born in 1931, learned from Takamatsu Toshitsugu, a fighter who passed on to him nine schools and their scrolls. The American Stephen Hayes trained with him in the 1970s and wrote the books that brought thousands of students to the art. Some of the schools are documented in the Edo period. For the one called Togakure-ryū, said to be some 800 years old, no evidence older than the 20th century has been accepted by historians. The training itself, with falls, locks and wooden weapons, is real, and people enjoy it on every continent.",
+            "es": "Hatsumi, nacido en 1931, aprendió de Takamatsu Toshitsugu, un luchador que le transmitió nueve escuelas y sus rollos. El estadounidense Stephen Hayes entrenó con él en los años setenta y escribió los libros que acercaron a miles de alumnos. Algunas de las escuelas están documentadas en el período Edo. Para la llamada Togakure-ryū, que tendría unos 800 años, los historiadores no han aceptado ninguna prueba anterior al siglo XX. El entrenamiento, con caídas, llaves y armas de madera, es real, y hay quien lo disfruta en todos los continentes."
+          },
+          "wiki": { "en": "Bujinkan", "es": "Bujinkan" }
+        }
+      ]
+    },
+    {
+      "date": "2017",
+      "title": { "en": "Naruto and the professors", "es": "Naruto y los profesores" },
+      "camera": { "lon": 137.6, "lat": 35.2, "zoom": 13 },
+      "text": {
+        "en": "The manga Naruto, begun in 1999, gives the ninja to a new generation in an orange suit. In 2017 Mie University opens a research centre in Iga, to find out what the real shinobi were.",
+        "es": "El manga Naruto, nacido en 1999, entrega el ninja a otra generación, vestido de naranja. En 2017, la Universidad de Mie abre en Iga un centro de investigación para averiguar cómo eran los verdaderos shinobi."
+      },
+      "details": {
+        "en": "For a long time serious historians in Japan kept away from ninja, which seemed a subject for children and showmen. That changed around 2012, when Mie University began to work with the city of Iga. Its scholars read letters, war records and handbooks, trace the ninja in novels and plays, and ask scientists to test the old recipes and breathing exercises. Many cherished ideas have not survived. The shinobi were not a clan apart, not enemies of the samurai, not trained killers in black, and there is no proof of throwing stars or of female units. What remains is more human: poor men from the hills who were paid to listen, count, wait and come home. The legend is history too, though of a different kind. It shows how each age made the ninja it wanted: a devil for the theatre, a cheerful servant, an exploited worker, a foreign enemy, a lonely boy who longs for friends.",
+        "es": "Durante mucho tiempo, los historiadores serios de Japón evitaron a los ninjas, que parecían un tema de niños y de feriantes. Eso cambió hacia 2012, cuando la Universidad de Mie empezó a trabajar con la ciudad de Iga. Sus estudiosos leen cartas, documentos de guerra y manuales, siguen al ninja por novelas y obras de teatro, y piden a científicos que prueben las viejas recetas y los ejercicios de respiración. Muchas ideas queridas no han sobrevivido. Los shinobi no eran un clan aparte ni enemigos de los samuráis ni asesinos de negro, y no hay pruebas de estrellas arrojadizas ni de unidades femeninas. Lo que queda es más humano: hombres pobres de los montes a los que se pagaba por escuchar, contar, esperar y volver a casa. La leyenda también es historia, aunque de otra clase. Muestra cómo cada época se hizo el ninja que quería: un demonio para el teatro, un criado alegre, un obrero explotado, un enemigo extranjero, un niño solitario que busca amigos."
+      },
+      "places": [
+        {
+          "id": "naruto",
+          "name": { "en": "Naruto", "es": "Naruto" },
+          "at": [139.758, 35.696],
+          "cat": "art",
+          "icon": "🍥",
+          "type": "work",
+          "date": "1999-09",
+          "by": { "en": "Kishimoto Masashi", "es": "Kishimoto Masashi" },
+          "country": "JPN",
+          "place": { "en": "Shūeisha, Tokyo, Japan", "es": "Shūeisha, Tokio (Japón)" },
+          "text": {
+            "en": "Kishimoto Masashi's manga about an orphan who wants to lead his ninja village, printed from 1999 to 2014. It is one of the best-selling comics ever, read in dozens of countries.",
+            "es": "El manga de Kishimoto Masashi sobre un huérfano que quiere dirigir su aldea ninja, publicado de 1999 a 2014. Es uno de los cómics más vendidos de la historia, leído en decenas de países."
+          },
+          "details": {
+            "en": "Naruto shouts, wears orange and could not hide from anyone, and that is part of the joke. But Kishimoto knew the old stories. His teacher figures are called Jiraiya, Tsunade and Orochimaru, with their toads, slugs and snakes, straight from the picture books of 1839. Another character is a Sasuke, and an old leader is a Sarutobi. The hand signs come from Buddhist ritual by way of the silent films. After 700 chapters, the world's most famous ninja is a patchwork of three centuries of stories.",
+            "es": "Naruto grita, viste de naranja y no podría esconderse de nadie, y eso es parte de la gracia. Pero Kishimoto conocía las viejas historias. Sus maestros se llaman Jiraiya, Tsunade y Orochimaru, con sus sapos, babosas y serpientes, salidos de los libros ilustrados de 1839. Otro personaje es un Sasuke, y un viejo líder, un Sarutobi. Las señales con las manos vienen del ritual budista a través del cine mudo. Tras 700 capítulos, el ninja más famoso del mundo es un mosaico de tres siglos de relatos."
+          },
+          "wiki": { "en": "Naruto", "es": "Naruto" }
+        },
+        {
+          "id": "mie-ninja-research-center",
+          "name": { "en": "International Ninja Research Center", "es": "Centro Internacional de Investigación Ninja" },
+          "at": [136.131, 34.766],
+          "cat": "learning",
+          "icon": "🔎",
+          "type": "institution",
+          "date": "2017",
+          "country": "JPN",
+          "place": { "en": "Mie University, Iga, Japan", "es": "Universidad de Mie, Iga (Japón)" },
+          "text": {
+            "en": "Historians, literary scholars and scientists study shinobi here from documents. Mie was the first university to offer ninja studies, with a degree course from 2018.",
+            "es": "Aquí, historiadores, estudiosos de la literatura y científicos investigan a los shinobi a partir de documentos. Mie fue la primera universidad con estudios ninja, con un posgrado desde 2018."
+          },
+          "details": {
+            "en": "Yamada Yūji, a historian of medieval Japan, and the literary scholar Yoshimaru Katsuya have led much of the work. They use two words with care: shinobi for the people of the past, ninja for the figure of fiction. Yamada says that he has not found a single record of a ninja using throwing stars. Yoshimaru showed how thin the evidence for Mochizuki Chiyome is. An international association of researchers was founded in 2018. The centre also publishes old handbooks, so that readers can judge for themselves.",
+            "es": "Yamada Yūji, historiador del Japón medieval, y Yoshimaru Katsuya, estudioso de la literatura, han dirigido buena parte del trabajo. Usan con cuidado dos palabras: shinobi para las personas del pasado, ninja para la figura de ficción. Yamada dice que no ha encontrado ni un solo documento de ninjas que usaran estrellas arrojadizas. Yoshimaru mostró lo débiles que son las pruebas sobre Mochizuki Chiyome. En 2018 se fundó una asociación internacional de investigadores. El centro publica además viejos manuales, para que cada lector pueda juzgar."
+          },
+          "wiki": { "en": "Mie University", "es": "" }
+        },
+        {
+          "id": "koka-ninja-house",
+          "name": { "en": "The ninja house of Kōka", "es": "La casa ninja de Kōka" },
+          "at": [136.18, 34.923],
+          "cat": "architecture",
+          "icon": "🏠",
+          "type": "structure",
+          "date": "1700",
+          "country": "JPN",
+          "place": { "en": "Kōnan, Kōka, Shiga Prefecture, Japan", "es": "Kōnan, Kōka, prefectura de Shiga (Japón)" },
+          "text": {
+            "en": "A real house of a Kōka family, the Mochizuki, from the Edo period, about 300 years old. From outside it is a farmhouse; inside are low hidden floors, trapdoors and a sliding wall.",
+            "es": "Una casa auténtica del período Edo, de unos 300 años, de una familia de Kōka, los Mochizuki. Por fuera es una casa de campo; por dentro hay pisos ocultos muy bajos, trampillas y una pared corrediza."
+          },
+          "details": {
+            "en": "The Mochizuki were among the leading families of the old league. By the time that the house was built there were no wars, and the family made and sold medicines, as many in Kōka did: knowledge of herbs, and salesmen who travelled everywhere, had once been useful to spies as well. Perhaps the hiding places protected the family's papers and recipes from thieves and fire. Drug companies still work in Kōka today. Of all the things that the shinobi knew, the medicine has lasted best.",
+            "es": "Los Mochizuki eran una de las principales familias de la antigua liga. Cuando se construyó la casa ya no había guerras, y la familia fabricaba y vendía medicinas, como muchas en Kōka: conocer las hierbas y tener vendedores que viajaban por todas partes también había servido a los espías. Quizá los escondites protegían de ladrones e incendios los papeles y las recetas. Aún hoy hay laboratorios farmacéuticos en Kōka. De todo lo que sabían los shinobi, lo que mejor ha durado es la medicina."
+          },
+          "wiki": { "en": "Kōka, Shiga", "es": "" }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "en": "From the 14th to the 17th century shinobi gathered news, guarded camps and burned castles for whoever paid them; peace made them gatekeepers. Their handbooks survive, and little else. The black suit, the throwing star and the magic came from theatre, novels and film, first in Japan and then around the world. Researchers now separate the two, and find that the legend is as revealing as the facts.",
+    "es": "Del siglo XIV al XVII, los shinobi reunieron noticias, vigilaron campamentos y quemaron castillos para quien les pagara; la paz los convirtió en porteros. Quedan sus manuales y poco más. El traje negro, la estrella arrojadiza y la magia vinieron del teatro, las novelas y el cine, primero en Japón y luego en todo el mundo. Los investigadores separan ahora una cosa de la otra, y descubren que la leyenda enseña tanto como los hechos."
+  },
+  "sources": [
+    {
+      "title": "Espionage and Sabotage: The Truth About the Ninja, interview with Yamada Yūji (Nippon.com)",
+      "url": "https://www.nippon.com/en/japan-topics/b02354/"
+    },
+    {
+      "title": "What is a ninja? (International Ninja Research Center, Mie University)",
+      "url": "https://ninjacenter.rscn.mie-u.ac.jp/en/ninja/"
+    },
+    {
+      "title": "What is a shinobi? (International Ninja Research Center, Mie University)",
+      "url": "https://ninjacenter.rscn.mie-u.ac.jp/en/blog/2020/0701-2/"
+    },
+    {
+      "title": "Interview with Professor Yamada Yūji (Mie University)",
+      "url": "https://www.mie-u.ac.jp/en/R-navi/interview/human/YujiYamada.html"
+    },
+    {
+      "title": "From Shinobi to Ninja: Sarutobi Sasuke and the Tatsukawa Bunko, Yoshimaru Katsuya (Mie University, 2014)",
+      "url": "https://www.human.mie-u.ac.jp/kenkyu/ken-prj/iga/news/%E8%8B%B1%E8%AA%9E.pdf"
+    },
+    {
+      "title": "Ninja in the entertainment world (National Diet Library, Japan)",
+      "url": "https://www.ndl.go.jp/kaleido/e/entry/33/1.html"
+    },
+    {
+      "title": "Ninja in history (National Diet Library, Japan)",
+      "url": "https://www.ndl.go.jp/kaleido/e/entry/33/2.html"
+    },
+    {
+      "title": "Ninja outfits, shuriken and kunoichi (National Diet Library, Japan)",
+      "url": "https://www.ndl.go.jp/kaleido/e/entry/33/3.html"
+    },
+    {
+      "title": "History of the Koka Ninja (Japan Tourism Agency)",
+      "url": "https://www.mlit.go.jp/tagengo-db/en/R6-00407.html"
+    },
+    {
+      "title": "Iga Ninja: the Ninja Museum (Japan Tourism Agency)",
+      "url": "https://www.mlit.go.jp/tagengo-db/en/R1-01584.html"
+    },
+    {
+      "title": "Tenshō Iga no ran (Ninja Museum of Igaryū)",
+      "url": "https://www.ninja-museum.com/ninja-database-en/?p=491"
+    },
+    {
+      "title": "Fade to Black: the origin of the ninja costume (Critical Ninja Theory)",
+      "url": "https://criticalninjatheory.substack.com/p/fade-to-black"
+    },
+    {
+      "title": "Mochizuki Chiyome: not a ninja (Critical Ninja Theory)",
+      "url": "https://criticalninjatheory.substack.com/p/mochizuki-chiyome-not-a-ninja"
+    },
+    { "title": "Tenshō Iga War (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tenshō_Iga_War" },
+    { "title": "Iga ikki (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Iga_ikki" },
+    { "title": "Shimabara Rebellion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shimabara_Rebellion" }
+  ]
+}

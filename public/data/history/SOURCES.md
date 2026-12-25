@@ -117,6 +117,20 @@ One entry per pair of consecutive snapshots (53 entries):
    - New Zealand is labelled "Kelteminar" (a Central Asian culture) in 5000 BC; it is set to unnamed.
    - Corsica is filed under "Kingdom of Italy" in 1914 only (French in 1900 and 1920); it is moved to France.
    - Two lakes tagged as entities in AD 700 (Lake Vygozero, Lake Segozerskoye) are removed.
+   - **Missing land (v0.69.0).** Some maps leave whole pieces of land out, so they showed as sea. Each map was
+     compared with today's land (Natural Earth 1:50m, without its lakes). The uncovered land inside a box around
+     each such piece (pieces over 500 km²) is added, to the polity that held it or as unnamed land (`GAP_FILLS` in
+     the script):
+     - 500 BC: east Thrace and Cyprus, to the Achaemenid Empire. Darius took Thrace about 512 BC (the satrapy of
+       Skudra, held until 479 BC), and the kings of Cyprus were Persian subjects.
+     - 1300: Finland, to Sweden, as in 1279.
+     - 1783: Sardinia, to the Kingdom of Sardinia.
+     - 1783 and 1800: the west of Hispaniola (Saint-Domingue), to France.
+     - 1815 and 1938: Novaya Zemlya, to the Russian Empire and the USSR. 1938: Chukotka, to the USSR.
+     - Unnamed: Hainan in 323 and 300 BC; Hawaiʻi Island in 200 and 100 BC; Kodiak in 100 BC; Novaya Zemlya in
+       700, 1500 and 1600; parts of east Greenland and Disko Island in 1279, 1300 and 1400; Vancouver Island in
+       1783 and 1800.
+     - Coasts that merely differ a little from today's are left as the source draws them.
 3. **Duplicates:** near-identical named polygons (each covering ≥ 90% of the other) keep the later one in the file,
    which is what the source author saw drawn on top.
    - 1938: Israel → Mandatory Palestine (GB); Oman (British Raj) → Muscat and Oman; Yemen (UK) → Yemen. Qatar

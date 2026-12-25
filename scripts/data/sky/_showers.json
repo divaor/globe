@@ -1,0 +1,1081 @@
+{
+ "_about": "Meteor showers worth watching (checked November 2026): the major showers of the International Meteor Organization's working list of visual meteor showers plus the best minor ones for both hemispheres. Activity dates, solar longitude of the peak (peakSL, degrees, equinox J2000.0), radiant (ra/dec, degrees), speed (V-infinity, km/s) and ZHR (zenithal hourly rate: the number of meteors one observer would see in an hour under a perfectly dark sky with the radiant overhead; real counts are lower) come from Table 5 of the IMO Meteor Shower Calendar 2027. peak is the usual calendar date of that solar longitude (it can move by a day from year to year). drift is the radiant's daily motion in degrees of RA and Dec per day, derived from the radiant positions in Table 6 of the same calendar around the peak (the IMO calls the Draconid drift negligible). For the Perseids the usual ZHR of 100 (2026 list) is given; the 2027 list expects 110 or more. Showers the IMO marks as variable (π-Puppids, June Boötids) have zhrVariable: true and a typical value (about 5 for the π-Puppids per the 2025 calendar; for the June Boötids, whose IMO range is 0 to 100+, about 1, since most years give only a stray meteor). The γ-Normids are no longer in the IMO working list and are left out. Parent bodies are given only where the IMO, NASA or ESA name one.",
+ "showers": [
+  {
+   "id": "QUA",
+   "name": {
+    "en": "Quadrantids",
+    "es": "Cuadrántidas"
+   },
+   "active": [
+    {
+     "m": 12,
+     "d": 28
+    },
+    {
+     "m": 1,
+     "d": 12
+    }
+   ],
+   "peakSL": 283.15,
+   "peak": {
+    "m": 1,
+    "d": 3
+   },
+   "ra": 230,
+   "dec": 49,
+   "drift": [
+    0.7,
+    -0.2
+   ],
+   "zhr": 80,
+   "speed": 41,
+   "parent": {
+    "en": "Asteroid 2003 EH1 (possibly an extinct comet)",
+    "es": "Asteroide 2003 EH1 (quizá un cometa extinto)"
+   },
+   "best": {
+    "en": "Northern hemisphere, in the hours before dawn when the radiant (in northern Boötes) climbs high; it can be seen from latitudes north of about 51° S, but only low down.",
+    "es": "Hemisferio norte, en las horas antes del amanecer, cuando el radiante (en el norte del Boyero) sube alto; se ve desde latitudes al norte de unos 51° S, pero muy bajo."
+   },
+   "text": {
+    "en": "One of the year's strongest showers, but its peak is short (about four hours at more than half strength), so timing and clear January skies matter. The ZHR varies from year to year, roughly 60 to 200.",
+    "es": "Una de las lluvias más intensas del año, pero su máximo es corto (unas cuatro horas a más de la mitad de su fuerza), así que importan el momento y un cielo despejado en enero. La THZ varía de un año a otro, entre unos 60 y 200."
+   },
+   "sources": [
+    {
+     "title": "IMO Meteor Shower Calendar 2027 (J. Rendtel, ed.): working list of visual meteor showers (Table 5), radiant positions (Table 6) and shower notes",
+     "url": "https://www.imo.net/files/meteor-shower/cal2027.pdf"
+    },
+    {
+     "title": "IMO Meteor Shower Calendar 2022 (J. Rendtel, ed.)",
+     "url": "https://www.imo.net/files/meteor-shower/cal2022.pdf"
+    },
+    {
+     "title": "NASA Science: Quadrantids",
+     "url": "https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/"
+    }
+   ]
+  },
+  {
+   "id": "ACE",
+   "name": {
+    "en": "α-Centaurids",
+    "es": "α-Centáuridas"
+   },
+   "active": [
+    {
+     "m": 1,
+     "d": 31
+    },
+    {
+     "m": 2,
+     "d": 20
+    }
+   ],
+   "peakSL": 319.4,
+   "peak": {
+    "m": 2,
+    "d": 8
+   },
+   "ra": 211,
+   "dec": -58,
+   "drift": [
+    1.3,
+    -0.3
+   ],
+   "zhr": 6,
+   "speed": 58,
+   "best": {
+    "en": "Southern hemisphere: the radiant near α and β Centauri is almost circumpolar from most southern places and well up from late evening onwards.",
+    "es": "Hemisferio sur: el radiante, cerca de α y β Centauri, es casi circumpolar desde la mayoría de los lugares australes y está bien alto desde la noche."
+   },
+   "text": {
+    "en": "A southern summer shower of fast meteors. Usually only about 6 per hour at best, but short bursts of 20–30 per hour were seen in 1974 and 1980.",
+    "es": "Una lluvia del verano austral, de meteoros rápidos. Normalmente da unos 6 por hora como máximo, pero en 1974 y 1980 hubo ráfagas cortas de 20 a 30 por hora."
+   },
+   "sources": [
+    {
+     "title": "IMO Meteor Shower Calendar 2027 (J. Rendtel, ed.): working list of visual meteor showers (Table 5), radiant positions (Table 6) and shower notes",
+     "url": "https://www.imo.net/files/meteor-shower/cal2027.pdf"
+    },
+    {
+     "title": "American Meteor Society: annual meteor showers list",
+     "url": "https://www.amsmeteors.org/meteor-showers/2020-meteor-shower-list/"
+    }
+   ]
+  },
+  {
+   "id": "LYR",
+   "name": {
+    "en": "Lyrids",
+    "es": "Líridas"
+   },
+   "active": [
+    {
+     "m": 4,
+     "d": 14
+    },
+    {
+     "m": 4,
+     "d": 30
+    }
+   ],
+   "peakSL": 32.32,
+   "peak": {
+    "m": 4,
+    "d": 22
+   },
+   "ra": 271,
+   "dec": 34,
+   "drift": [
+    1.1,
+    0.0
+   ],
+   "zhr": 18,
+   "speed": 49,
+   "parent": {
+    "en": "Comet C/1861 G1 (Thatcher)",
+    "es": "Cometa C/1861 G1 (Thatcher)"
+   },
+   "best": {
+    "en": "Best from the northern hemisphere after about 22:30 local time, as the radiant near Vega rises; from mid-southern latitudes only well after midnight.",
+    "es": "Mejor desde el hemisferio norte después de las 22:30 hora local, cuando sube el radiante cerca de Vega; desde latitudes medias del sur, solo mucho después de la medianoche."
+   },
+   "text": {
+    "en": "A spring shower of medium-fast meteors whose peak lasts only a few hours and usually brings about 18 per hour; a brief 90 per hour was seen in 1982.",
+    "es": "Una lluvia de velocidad media cuyo máximo dura solo unas horas y suele dar unos 18 meteoros por hora; en 1982 hubo un breve estallido de 90 por hora."
+   },
+   "sources": [
+    {
+     "title": "IMO Meteor Shower Calendar 2027 (J. Rendtel, ed.): working list of visual meteor showers (Table 5), radiant positions (Table 6) and shower notes",
+     "url": "https://www.imo.net/files/meteor-shower/cal2027.pdf"
+    },
+    {
+     "title": "IMO Meteor Shower Calendar 2026 (J. Rendtel, ed.)",
+     "url": "https://www.imo.net/files/meteor-shower/cal2026.pdf"
+    },
+    {
+     "title": "NASA Science: Lyrids",
+     "url": "https://science.nasa.gov/solar-system/meteors-meteorites/lyrids/"
+    }
+   ]
+  },
+  {
+   "id": "PPU",
+   "name": {
+    "en": "π-Puppids",
+    "es": "π-Púppidas"
+   },
+   "active": [
+    {
+     "m": 4,
+     "d": 15
+    },
+    {
+     "m": 4,
+     "d": 28
+    }
+   ],
+   "peakSL": 33.5,
+   "peak": {
+    "m": 4,
+    "d": 24
+   },
+   "ra": 110,
+   "dec": -45,
+   "drift": [
+    0.4,
+    0.0
+   ],
+   "zhr": 5,
+   "speed": 18,
+   "zhrVariable": true,
+   "parent": {
+    "en": "Comet 26P/Grigg–Skjellerup",
+    "es": "Cometa 26P/Grigg–Skjellerup"
+   },
+   "best": {
+    "en": "Southern hemisphere, in the evening before midnight; the radiant in Puppis is very low or setting after about 1 a.m.",
+    "es": "Hemisferio sur, por la noche antes de la medianoche; el radiante en la Popa está muy bajo o poniéndose después de la 1 de la madrugada."
+   },
+   "text": {
+    "en": "A variable shower of very slow meteors: in most years only about 5 per hour, but short displays of around 40 per hour came in 1977 and 1982, when the parent comet was near the Sun.",
+    "es": "Una lluvia variable de meteoros muy lentos: casi todos los años da unos 5 por hora, pero en 1977 y 1982, con el cometa progenitor cerca del Sol, hubo despliegues cortos de unos 40 por hora."
+   },
+   "sources": [
+    {
+     "title": "IMO Meteor Shower Calendar 2027 (J. Rendtel, ed.): working list of visual meteor showers (Table 5), radiant positions (Table 6) and shower notes",
+     "url": "https://www.imo.net/files/meteor-shower/cal2027.pdf"
+    },
+    {
+     "title": "IMO Meteor Shower Calendar 2025 (J. Rendtel, ed.)",
+     "url": "https://www.imo.net/files/meteor-shower/cal2025.pdf"
+    },
+    {
+     "title": "American Meteor Society: annual meteor showers list",
+     "url": "https://www.amsmeteors.org/meteor-showers/2020-meteor-shower-list/"
+    }
+   ]
+  },
+  {
+   "id": "ETA",
+   "name": {
+    "en": "η-Aquariids",
+    "es": "η-Acuáridas"
+   },
+   "active": [
+    {
+     "m": 4,
+     "d": 19
+    },
+    {
+     "m": 5,
+     "d": 28
+    }
+   ],
+   "peakSL": 45.5,
+   "peak": {
+    "m": 5,
+    "d": 6
+   },
+   "ra": 338,
+   "dec": -1,
+   "drift": [
+    0.9,
+    0.4
+   ],
+   "zhr": 50,
+   "speed": 66,
+   "parent": {
+    "en": "Comet 1P/Halley",
+    "es": "Cometa 1P/Halley"
+   },
+   "best": {
+    "en": "Only in the last hours before dawn; much better from the southern hemisphere and the tropics (south of about 40° N), where the radiant in Aquarius rises higher.",
+    "es": "Solo en las últimas horas antes del amanecer; mucho mejor desde el hemisferio sur y los trópicos (al sur de unos 40° N), donde el radiante en Acuario sube más."
+   },
+   "text": {
+    "en": "Very fast meteors made of dust from Halley's Comet, often leaving glowing trails. The peak is broad (above 30 per hour from about 3 to 10 May) and varies between years, roughly 40 to 80.",
+    "es": "Meteoros muy rápidos hechos de polvo del cometa Halley, que a menudo dejan estelas luminosas. El máximo es amplio (más de 30 por hora del 3 al 10 de mayo, más o menos) y varía entre años, aproximadamente de 40 a 80."
+   },
+   "sources": [
+    {
+     "title": "IMO Meteor Shower Calendar 2027 (J. Rendtel, ed.): working list of visual meteor showers (Table 5), radiant positions (Table 6) and shower notes",
+     "url": "https://www.imo.net/files/meteor-shower/cal2027.pdf"
+    },
+    {
+     "title": "NASA Science: Eta Aquariids",
+     "url": "https://science.nasa.gov/solar-system/meteors-meteorites/eta-aquarids/"
+    }
+   ]
+  },
+  {
+   "id": "JBO",
+   "name": {
+    "en": "June Boötids",
+    "es": "Boótidas de junio"
+   },
+   "active": [
+    {
+     "m": 6,
+     "d": 22
+    },
+    {
+     "m": 7,
+     "d": 2
+    }
+   ],
+   "peakSL": 90.3,
+   "peak": {
+    "m": 6,
+    "d": 22
+   },
+   "ra": 221,
+   "dec": 48,
+   "drift": [
+    0.2,
+    -0.2
+   ],
+   "zhr": 1,
+   "speed": 18,
+   "zhrVariable": true,
+   "parent": {
+    "en": "Comet 7P/Pons–Winnecke",
+    "es": "Cometa 7P/Pons–Winnecke"
+   },
+   "best": {
+    "en": "Northern hemisphere: the radiant in Boötes is up almost all night, but the short, bright June nights leave little dark time.",
+    "es": "Hemisferio norte: el radiante en el Boyero está alto casi toda la noche, pero las noches cortas y claras de junio dejan poco tiempo oscuro."
+   },
+   "text": {
+    "en": "Usually little more than a stray slow meteor, but it surprised observers with outbursts of 100 or more per hour in 1998 and 2004, so it is worth a look.",
+    "es": "Casi siempre da apenas algún meteoro lento suelto, pero sorprendió con estallidos de 100 o más por hora en 1998 y 2004, así que vale la pena mirar."
+   },
+   "sources": [
+    {
+     "title": "IMO Meteor Shower Calendar 2027 (J. Rendtel, ed.): working list of visual meteor showers (Table 5), radiant positions (Table 6) and shower notes",
+     "url": "https://www.imo.net/files/meteor-shower/cal2027.pdf"
+    },
+    {
+     "title": "IMO Meteor Shower Calendar 2026 (J. Rendtel, ed.)",
+     "url": "https://www.imo.net/files/meteor-shower/cal2026.pdf"
+    },
+    {
+     "title": "American Meteor Society: annual meteor showers list",
+     "url": "https://www.amsmeteors.org/meteor-showers/2020-meteor-shower-list/"
+    }
+   ]
+  },
+  {
+   "id": "SDA",
+   "name": {
+    "en": "Southern δ-Aquariids",
+    "es": "δ-Acuáridas del Sur"
+   },
+   "active": [
+    {
+     "m": 7,
+     "d": 12
+    },
+    {
+     "m": 8,
+     "d": 23
+    }
+   ],
+   "peakSL": 128.0,
+   "peak": {
+    "m": 7,
+    "d": 31
+   },
+   "ra": 340,
+   "dec": -16,
+   "drift": [
+    0.7,
+    0.3
+   ],
+   "zhr": 25,
+   "speed": 41,
+   "parent": {
+    "en": "Probably comet 96P/Machholz",
+    "es": "Probablemente el cometa 96P/Machholz"
+   },
+   "best": {
+    "en": "Southern hemisphere and the tropics, after midnight when Aquarius is high; from mid-northern latitudes only some of its meteors are seen.",
+    "es": "Hemisferio sur y trópicos, después de la medianoche, cuando Acuario está alto; desde latitudes medias del norte solo se ve una parte de sus meteoros."
+   },
+   "text": {
+    "en": "One of the best annual showers for southern observers, with many bright meteors around a broad peak of about 25 per hour at the end of July.",
+    "es": "Una de las mejores lluvias anuales para el hemisferio sur, con muchos meteoros brillantes en torno a un máximo amplio de unos 25 por hora a fines de julio."
+   },
+   "sources": [
+    {
+     "title": "IMO Meteor Shower Calendar 2027 (J. Rendtel, ed.): working list of visual meteor showers (Table 5), radiant positions (Table 6) and shower notes",
+     "url": "https://www.imo.net/files/meteor-shower/cal2027.pdf"
+    },
+    {
+     "title": "NASA Science: Southern Delta Aquariids",
+     "url": "https://science.nasa.gov/solar-system/meteors-meteorites/delta-aquariids/"
+    },
+    {
+     "title": "American Meteor Society: annual meteor showers list",
+     "url": "https://www.amsmeteors.org/meteor-showers/2020-meteor-shower-list/"
+    }
+   ]
+  },
+  {
+   "id": "CAP",
+   "name": {
+    "en": "α-Capricornids",
+    "es": "α-Capricórnidas"
+   },
+   "active": [
+    {
+     "m": 7,
+     "d": 3
+    },
+    {
+     "m": 8,
+     "d": 15
+    }
+   ],
+   "peakSL": 128.0,
+   "peak": {
+    "m": 7,
+    "d": 31
+   },
+   "ra": 307,
+   "dec": -10,
+   "drift": [
+    0.9,
+    0.3
+   ],
+   "zhr": 5,
+   "speed": 23,
+   "parent": {
+    "en": "Comet 169P/NEAT",
+    "es": "Cometa 169P/NEAT"
+   },
+   "best": {
+    "en": "Both hemispheres, best around midnight to 1 a.m. local time, when Capricornus is high.",
+    "es": "Ambos hemisferios, mejor entre la medianoche y la 1 de la madrugada, cuando Capricornio está alto."
+   },
+   "text": {
+    "en": "Only about 5 meteors per hour, but they are slow and often bright, and fireballs are common; it overlaps the Southern δ-Aquariids, whose meteors are faster.",
+    "es": "Solo unos 5 meteoros por hora, pero son lentos y a menudo brillantes, y son comunes las bolas de fuego; coincide con las δ-Acuáridas del Sur, cuyos meteoros son más rápidos."
+   },
+   "sources": [
+    {
+     "title": "IMO Meteor Shower Calendar 2027 (J. Rendtel, ed.): working list of visual meteor showers (Table 5), radiant positions (Table 6) and shower notes",
+     "url": "https://www.imo.net/files/meteor-shower/cal2027.pdf"
+    },
+    {
+     "title": "ESA: Madrid meteor's cometary origins unearthed (α-Capricornids)",
+     "url": "https://www.esa.int/Space_Safety/Madrid_meteor_s_cometary_origins_unearthed"
+    },
+    {
+     "title": "American Meteor Society: annual meteor showers list",
+     "url": "https://www.amsmeteors.org/meteor-showers/2020-meteor-shower-list/"
+    }
+   ]
+  },
+  {
+   "id": "PER",
+   "name": {
+    "en": "Perseids",
+    "es": "Perseidas"
+   },
+   "active": [
+    {
+     "m": 7,
+     "d": 17
+    },
+    {
+     "m": 8,
+     "d": 24
+    }
+   ],
+   "peakSL": 140.0,
+   "peak": {
+    "m": 8,
+    "d": 13
+   },
+   "ra": 48,
+   "dec": 58,
+   "drift": [
+    1.2,
+    0.1
+   ],
+   "zhr": 100,
+   "speed": 59,
+   "parent": {
+    "en": "Comet 109P/Swift–Tuttle",
+    "es": "Cometa 109P/Swift–Tuttle"
+   },
+   "best": {
+    "en": "Northern hemisphere, from about 22:00–23:00 local time, getting better until dawn; mostly lost from the southern hemisphere and north of about 60° N.",
+    "es": "Hemisferio norte, desde las 22–23 h, y mejor hasta el amanecer; casi no se ve desde el hemisferio sur ni al norte de unos 60° N."
+   },
+   "text": {
+    "en": "The favourite summer shower of the north: fast, bright meteors and fireballs on warm August nights. About 100 per hour at the peak; the IMO expects slightly higher rates in 2027 and 2028.",
+    "es": "La lluvia de verano favorita del norte: meteoros rápidos y brillantes, y bolas de fuego, en las cálidas noches de agosto. Unos 100 por hora en el máximo; la IMO espera tasas algo mayores en 2027 y 2028."
+   },
+   "sources": [
+    {
+     "title": "IMO Meteor Shower Calendar 2027 (J. Rendtel, ed.): working list of visual meteor showers (Table 5), radiant positions (Table 6) and shower notes",
+     "url": "https://www.imo.net/files/meteor-shower/cal2027.pdf"
+    },
+    {
+     "title": "IMO Meteor Shower Calendar 2026 (J. Rendtel, ed.)",
+     "url": "https://www.imo.net/files/meteor-shower/cal2026.pdf"
+    },
+    {
+     "title": "NASA Science: Perseids",
+     "url": "https://science.nasa.gov/solar-system/meteors-meteorites/perseids/"
+    }
+   ]
+  },
+  {
+   "id": "KCG",
+   "name": {
+    "en": "κ-Cygnids",
+    "es": "κ-Cígnidas"
+   },
+   "active": [
+    {
+     "m": 8,
+     "d": 3
+    },
+    {
+     "m": 8,
+     "d": 28
+    }
+   ],
+   "peakSL": 144.0,
+   "peak": {
+    "m": 8,
+    "d": 17
+   },
+   "ra": 286,
+   "dec": 59,
+   "drift": [
+    0.5,
+    0.7
+   ],
+   "zhr": 3,
+   "speed": 23,
+   "best": {
+    "en": "Northern hemisphere, where the radiant in Draco, next to Cygnus, is up all night.",
+    "es": "Hemisferio norte, donde el radiante, en el Dragón junto al Cisne, está alto toda la noche."
+   },
+   "text": {
+    "en": "A weak shower of slow meteors, sometimes bright; enhanced activity in 2007, 2014 and 2021 suggests stronger returns about every seven years.",
+    "es": "Una lluvia débil de meteoros lentos, a veces brillantes; la actividad aumentada de 2007, 2014 y 2021 sugiere regresos más fuertes cada siete años, más o menos."
+   },
+   "sources": [
+    {
+     "title": "IMO Meteor Shower Calendar 2027 (J. Rendtel, ed.): working list of visual meteor showers (Table 5), radiant positions (Table 6) and shower notes",
+     "url": "https://www.imo.net/files/meteor-shower/cal2027.pdf"
+    },
+    {
+     "title": "IMO Meteor Shower Calendar 2026 (J. Rendtel, ed.)",
+     "url": "https://www.imo.net/files/meteor-shower/cal2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "AUR",
+   "name": {
+    "en": "Aurigids",
+    "es": "Aurígidas"
+   },
+   "active": [
+    {
+     "m": 8,
+     "d": 28
+    },
+    {
+     "m": 9,
+     "d": 5
+    }
+   ],
+   "peakSL": 158.6,
+   "peak": {
+    "m": 9,
+    "d": 1
+   },
+   "ra": 91,
+   "dec": 39,
+   "drift": [
+    1.0,
+    -0.1
+   ],
+   "zhr": 6,
+   "speed": 66,
+   "parent": {
+    "en": "Comet C/1911 N1 (Kiess)",
+    "es": "Cometa C/1911 N1 (Kiess)"
+   },
+   "best": {
+    "en": "Northern hemisphere, after about 1 a.m. local time when the radiant in Auriga is high enough.",
+    "es": "Hemisferio norte, después de la 1 de la madrugada, cuando el radiante en el Cochero está suficientemente alto."
+   },
+   "text": {
+    "en": "Usually about 6 fast meteors per hour, but short outbursts of 30–50 per hour came in 1935, 1986, 1994 and 2019, and about 130 per hour for 20 minutes in 2007.",
+    "es": "Normalmente unos 6 meteoros rápidos por hora, pero hubo estallidos cortos de 30 a 50 por hora en 1935, 1986, 1994 y 2019, y unos 130 por hora durante 20 minutos en 2007."
+   },
+   "sources": [
+    {
+     "title": "IMO Meteor Shower Calendar 2027 (J. Rendtel, ed.): working list of visual meteor showers (Table 5), radiant positions (Table 6) and shower notes",
+     "url": "https://www.imo.net/files/meteor-shower/cal2027.pdf"
+    },
+    {
+     "title": "ESA: Observing the Aurigid meteor shower",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Observing_the_Aurigid_Meteor_Shower"
+    }
+   ]
+  },
+  {
+   "id": "SPE",
+   "name": {
+    "en": "September ε-Perseids",
+    "es": "ε-Perseidas de septiembre"
+   },
+   "active": [
+    {
+     "m": 9,
+     "d": 5
+    },
+    {
+     "m": 9,
+     "d": 21
+    }
+   ],
+   "peakSL": 166.7,
+   "peak": {
+    "m": 9,
+    "d": 9
+   },
+   "ra": 48,
+   "dec": 40,
+   "drift": [
+    1.0,
+    0.0
+   ],
+   "zhr": 8,
+   "speed": 64,
+   "best": {
+    "en": "Northern hemisphere, from about 22:00–23:00 local time until dawn.",
+    "es": "Hemisferio norte, desde las 22–23 h hasta el amanecer."
+   },
+   "text": {
+    "en": "A minor shower rich in bright, fast meteors, with surprise bursts in 2008 and 2013; its parent body is still unknown.",
+    "es": "Una lluvia menor rica en meteoros rápidos y brillantes, con estallidos sorpresa en 2008 y 2013; su cuerpo progenitor aún se desconoce."
+   },
+   "sources": [
+    {
+     "title": "IMO Meteor Shower Calendar 2027 (J. Rendtel, ed.): working list of visual meteor showers (Table 5), radiant positions (Table 6) and shower notes",
+     "url": "https://www.imo.net/files/meteor-shower/cal2027.pdf"
+    },
+    {
+     "title": "IMO Meteor Shower Calendar 2026 (J. Rendtel, ed.)",
+     "url": "https://www.imo.net/files/meteor-shower/cal2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "DRA",
+   "name": {
+    "en": "Draconids",
+    "es": "Dracónidas"
+   },
+   "active": [
+    {
+     "m": 10,
+     "d": 6
+    },
+    {
+     "m": 10,
+     "d": 10
+    }
+   ],
+   "peakSL": 195.4,
+   "peak": {
+    "m": 10,
+    "d": 9
+   },
+   "ra": 263,
+   "dec": 56,
+   "drift": [
+    0.0,
+    0.0
+   ],
+   "zhr": 5,
+   "speed": 20,
+   "parent": {
+    "en": "Comet 21P/Giacobini–Zinner",
+    "es": "Cometa 21P/Giacobini–Zinner"
+   },
+   "best": {
+    "en": "Northern hemisphere, in the evening, when the radiant in the Dragon's head is highest (it never sets north of about 45° N).",
+    "es": "Hemisferio norte, al anochecer, cuando el radiante en la cabeza del Dragón está más alto (nunca se pone al norte de unos 45° N)."
+   },
+   "text": {
+    "en": "Usually quiet, with very slow meteors, but famous for the storms of 1933 and 1946 and for outbursts in 2011 (about 300 per hour) and 2018 (about 150).",
+    "es": "Normalmente tranquila, con meteoros muy lentos, pero famosa por las tormentas de 1933 y 1946 y por los estallidos de 2011 (unos 300 por hora) y 2018 (unos 150)."
+   },
+   "sources": [
+    {
+     "title": "IMO Meteor Shower Calendar 2027 (J. Rendtel, ed.): working list of visual meteor showers (Table 5), radiant positions (Table 6) and shower notes",
+     "url": "https://www.imo.net/files/meteor-shower/cal2027.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ORI",
+   "name": {
+    "en": "Orionids",
+    "es": "Oriónidas"
+   },
+   "active": [
+    {
+     "m": 10,
+     "d": 2
+    },
+    {
+     "m": 11,
+     "d": 7
+    }
+   ],
+   "peakSL": 208.0,
+   "peak": {
+    "m": 10,
+    "d": 21
+   },
+   "ra": 95,
+   "dec": 16,
+   "drift": [
+    0.7,
+    0.1
+   ],
+   "zhr": 20,
+   "speed": 66,
+   "parent": {
+    "en": "Comet 1P/Halley",
+    "es": "Cometa 1P/Halley"
+   },
+   "best": {
+    "en": "Both hemispheres, from around midnight (a little earlier in the north) until dawn, as Orion climbs.",
+    "es": "Ambos hemisferios, desde cerca de la medianoche (un poco antes en el norte) hasta el amanecer, a medida que sube Orión."
+   },
+   "text": {
+    "en": "Fast meteors from Halley's Comet with a broad peak of about 20 per hour that can stay similar for several nights; 2006–2009 brought 40–70 per hour.",
+    "es": "Meteoros rápidos del cometa Halley con un máximo amplio de unos 20 por hora que puede mantenerse varias noches; entre 2006 y 2009 hubo 40 a 70 por hora."
+   },
+   "sources": [
+    {
+     "title": "IMO Meteor Shower Calendar 2027 (J. Rendtel, ed.): working list of visual meteor showers (Table 5), radiant positions (Table 6) and shower notes",
+     "url": "https://www.imo.net/files/meteor-shower/cal2027.pdf"
+    },
+    {
+     "title": "IMO Meteor Shower Calendar 2026 (J. Rendtel, ed.)",
+     "url": "https://www.imo.net/files/meteor-shower/cal2026.pdf"
+    },
+    {
+     "title": "NASA Science: Orionids",
+     "url": "https://science.nasa.gov/solar-system/meteors-meteorites/orionids/"
+    }
+   ]
+  },
+  {
+   "id": "STA",
+   "name": {
+    "en": "Southern Taurids",
+    "es": "Táuridas del Sur"
+   },
+   "active": [
+    {
+     "m": 9,
+     "d": 20
+    },
+    {
+     "m": 11,
+     "d": 20
+    }
+   ],
+   "peakSL": 223.0,
+   "peak": {
+    "m": 11,
+    "d": 5
+   },
+   "ra": 52,
+   "dec": 15,
+   "drift": [
+    0.8,
+    0.1
+   ],
+   "zhr": 7,
+   "speed": 27,
+   "parent": {
+    "en": "Comet 2P/Encke",
+    "es": "Cometa 2P/Encke"
+   },
+   "best": {
+    "en": "From any latitude, for much of the night; slightly better from the northern hemisphere.",
+    "es": "Desde cualquier latitud, durante gran parte de la noche; algo mejor desde el hemisferio norte."
+   },
+   "text": {
+    "en": "A long, gentle shower of slow, often bright meteors with a large, spread-out radiant: only 5–10 per hour, but good for beginners learning to trace meteors back to a radiant.",
+    "es": "Una lluvia larga y tranquila de meteoros lentos y a menudo brillantes, con un radiante grande y difuso: solo 5 a 10 por hora, pero ideal para que los principiantes aprendan a seguir los meteoros hasta su radiante."
+   },
+   "sources": [
+    {
+     "title": "IMO Meteor Shower Calendar 2027 (J. Rendtel, ed.): working list of visual meteor showers (Table 5), radiant positions (Table 6) and shower notes",
+     "url": "https://www.imo.net/files/meteor-shower/cal2027.pdf"
+    },
+    {
+     "title": "IMO Meteor Shower Calendar 2026 (J. Rendtel, ed.)",
+     "url": "https://www.imo.net/files/meteor-shower/cal2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "NTA",
+   "name": {
+    "en": "Northern Taurids",
+    "es": "Táuridas del Norte"
+   },
+   "active": [
+    {
+     "m": 10,
+     "d": 20
+    },
+    {
+     "m": 12,
+     "d": 10
+    }
+   ],
+   "peakSL": 230.0,
+   "peak": {
+    "m": 11,
+    "d": 12
+   },
+   "ra": 58,
+   "dec": 22,
+   "drift": [
+    0.9,
+    0.2
+   ],
+   "zhr": 5,
+   "speed": 29,
+   "parent": {
+    "en": "Comet 2P/Encke",
+    "es": "Cometa 2P/Encke"
+   },
+   "best": {
+    "en": "From any latitude, for most of the night; slightly better from the northern hemisphere.",
+    "es": "Desde cualquier latitud, durante casi toda la noche; algo mejor desde el hemisferio norte."
+   },
+   "text": {
+    "en": "The twin of the Southern Taurids, with slow, bright meteors; its rates stay at a gentle plateau of about 5 per hour for days in early to mid November.",
+    "es": "La gemela de las Táuridas del Sur, con meteoros lentos y brillantes; su tasa se mantiene en una meseta suave de unos 5 por hora durante días, a principios y mediados de noviembre."
+   },
+   "sources": [
+    {
+     "title": "IMO Meteor Shower Calendar 2027 (J. Rendtel, ed.): working list of visual meteor showers (Table 5), radiant positions (Table 6) and shower notes",
+     "url": "https://www.imo.net/files/meteor-shower/cal2027.pdf"
+    }
+   ]
+  },
+  {
+   "id": "LEO",
+   "name": {
+    "en": "Leonids",
+    "es": "Leónidas"
+   },
+   "active": [
+    {
+     "m": 11,
+     "d": 6
+    },
+    {
+     "m": 11,
+     "d": 30
+    }
+   ],
+   "peakSL": 235.27,
+   "peak": {
+    "m": 11,
+    "d": 17
+   },
+   "ra": 152,
+   "dec": 22,
+   "drift": [
+    0.6,
+    -0.3
+   ],
+   "zhr": 15,
+   "speed": 71,
+   "parent": {
+    "en": "Comet 55P/Tempel–Tuttle",
+    "es": "Cometa 55P/Tempel–Tuttle"
+   },
+   "best": {
+    "en": "Both hemispheres after about midnight, when the Sickle of Leo rises; the radiant gets higher for northern observers.",
+    "es": "Ambos hemisferios después de la medianoche, cuando sale la Hoz de Leo; el radiante sube más para quienes observan desde el norte."
+   },
+   "text": {
+    "en": "The fastest meteors of any major shower (71 km/s). Usually about 15 per hour, but famous for meteor storms such as 1833, 1966 and 1999–2002; extra activity is possible in some years.",
+    "es": "Los meteoros más rápidos de las grandes lluvias (71 km/s). Normalmente unos 15 por hora, pero famosa por tormentas de meteoros como las de 1833, 1966 y 1999–2002; algunos años puede haber actividad extra."
+   },
+   "sources": [
+    {
+     "title": "IMO Meteor Shower Calendar 2027 (J. Rendtel, ed.): working list of visual meteor showers (Table 5), radiant positions (Table 6) and shower notes",
+     "url": "https://www.imo.net/files/meteor-shower/cal2027.pdf"
+    },
+    {
+     "title": "NASA Science: Leonids",
+     "url": "https://science.nasa.gov/solar-system/meteors-meteorites/leonids/"
+    },
+    {
+     "title": "American Meteor Society: annual meteor showers list",
+     "url": "https://www.amsmeteors.org/meteor-showers/2020-meteor-shower-list/"
+    }
+   ]
+  },
+  {
+   "id": "PUP",
+   "name": {
+    "en": "Puppid-Velids",
+    "es": "Púppidas-Vélidas"
+   },
+   "active": [
+    {
+     "m": 12,
+     "d": 1
+    },
+    {
+     "m": 12,
+     "d": 15
+    }
+   ],
+   "peakSL": 255.0,
+   "peak": {
+    "m": 12,
+    "d": 7
+   },
+   "ra": 123,
+   "dec": -45,
+   "drift": [
+    0.6,
+    0.0
+   ],
+   "zhr": 10,
+   "speed": 44,
+   "best": {
+    "en": "Southern hemisphere and the tropics, all night, highest towards dawn.",
+    "es": "Hemisferio sur y trópicos, toda la noche, más alto hacia el amanecer."
+   },
+   "text": {
+    "en": "A group of weak southern showers from Puppis and Vela with a combined rate of about 10 per hour around 7 December; occasional bright fireballs.",
+    "es": "Un grupo de lluvias australes débiles de la Popa y la Vela que juntas dan unos 10 por hora hacia el 7 de diciembre, con bolas de fuego brillantes de vez en cuando."
+   },
+   "sources": [
+    {
+     "title": "IMO Meteor Shower Calendar 2027 (J. Rendtel, ed.): working list of visual meteor showers (Table 5), radiant positions (Table 6) and shower notes",
+     "url": "https://www.imo.net/files/meteor-shower/cal2027.pdf"
+    },
+    {
+     "title": "American Meteor Society: annual meteor showers list",
+     "url": "https://www.amsmeteors.org/meteor-showers/2020-meteor-shower-list/"
+    }
+   ]
+  },
+  {
+   "id": "GEM",
+   "name": {
+    "en": "Geminids",
+    "es": "Gemínidas"
+   },
+   "active": [
+    {
+     "m": 12,
+     "d": 4
+    },
+    {
+     "m": 12,
+     "d": 20
+    }
+   ],
+   "peakSL": 262.2,
+   "peak": {
+    "m": 12,
+    "d": 14
+   },
+   "ra": 112,
+   "dec": 33,
+   "drift": [
+    1.0,
+    -0.1
+   ],
+   "zhr": 150,
+   "speed": 35,
+   "parent": {
+    "en": "Asteroid 3200 Phaethon",
+    "es": "Asteroide 3200 Faetón"
+   },
+   "best": {
+    "en": "Best from northern and mid-northern latitudes, where the radiant rises at dusk and meteors start in the evening; from the southern hemisphere only from around midnight. The radiant is highest near 2 a.m.",
+    "es": "Mejor desde latitudes medias y altas del norte, donde el radiante sale al anochecer y los meteoros empiezan temprano; desde el hemisferio sur, solo desde cerca de la medianoche. El radiante está más alto hacia las 2 de la madrugada."
+   },
+   "text": {
+    "en": "The richest and most reliable shower of the year, with many bright, medium-speed meteors and a broad peak of more than 100 per hour; its parent is a rocky asteroid, not a comet.",
+    "es": "La lluvia más rica y confiable del año, con muchos meteoros brillantes de velocidad media y un máximo amplio de más de 100 por hora; su progenitor es un asteroide rocoso, no un cometa."
+   },
+   "sources": [
+    {
+     "title": "IMO Meteor Shower Calendar 2027 (J. Rendtel, ed.): working list of visual meteor showers (Table 5), radiant positions (Table 6) and shower notes",
+     "url": "https://www.imo.net/files/meteor-shower/cal2027.pdf"
+    },
+    {
+     "title": "IMO Meteor Shower Calendar 2026 (J. Rendtel, ed.)",
+     "url": "https://www.imo.net/files/meteor-shower/cal2026.pdf"
+    },
+    {
+     "title": "NASA Science: Geminids",
+     "url": "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+    }
+   ]
+  },
+  {
+   "id": "URS",
+   "name": {
+    "en": "Ursids",
+    "es": "Úrsidas"
+   },
+   "active": [
+    {
+     "m": 12,
+     "d": 17
+    },
+    {
+     "m": 12,
+     "d": 26
+    }
+   ],
+   "peakSL": 270.7,
+   "peak": {
+    "m": 12,
+    "d": 22
+   },
+   "ra": 217,
+   "dec": 76,
+   "drift": [
+    0.0,
+    -0.4
+   ],
+   "zhr": 10,
+   "speed": 33,
+   "parent": {
+    "en": "Comet 8P/Tuttle",
+    "es": "Cometa 8P/Tuttle"
+   },
+   "best": {
+    "en": "Northern hemisphere only: the radiant near the Little Dipper never sets from most northern sites and is highest towards morning.",
+    "es": "Solo hemisferio norte: el radiante cerca de la Osa Menor nunca se pone en la mayoría de los lugares del norte y está más alto hacia la mañana."
+   },
+   "text": {
+    "en": "A modest pre-Christmas shower of about 10 per hour, with occasional surprise outbursts (1945, 1986) of up to about 50.",
+    "es": "Una lluvia modesta antes de Navidad, de unos 10 por hora, con estallidos sorpresa ocasionales (1945, 1986) de hasta unos 50."
+   },
+   "sources": [
+    {
+     "title": "IMO Meteor Shower Calendar 2027 (J. Rendtel, ed.): working list of visual meteor showers (Table 5), radiant positions (Table 6) and shower notes",
+     "url": "https://www.imo.net/files/meteor-shower/cal2027.pdf"
+    },
+    {
+     "title": "American Meteor Society: annual meteor showers list",
+     "url": "https://www.amsmeteors.org/meteor-showers/2020-meteor-shower-list/"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "IMO Meteor Shower Calendar 2027 (J. Rendtel, ed.): working list of visual meteor showers (Table 5), radiant positions (Table 6) and shower notes",
+   "url": "https://www.imo.net/files/meteor-shower/cal2027.pdf"
+  },
+  {
+   "title": "IMO Meteor Shower Calendar 2026 (J. Rendtel, ed.)",
+   "url": "https://www.imo.net/files/meteor-shower/cal2026.pdf"
+  },
+  {
+   "title": "American Meteor Society: annual meteor showers list",
+   "url": "https://www.amsmeteors.org/meteor-showers/2020-meteor-shower-list/"
+  },
+  {
+   "title": "IMO: Meteor Shower Calendar 2027 announcement",
+   "url": "https://www.imo.net/meteor-shower-calendar-2027/"
+  }
+ ]
+}

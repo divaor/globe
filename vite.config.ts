@@ -1,13 +1,24 @@
 import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
-import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { readdirSync, readFileSync } from 'node:fs';
 
 const pkg = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8'));
+
+// The 3D cities' files come in pairs, a list of the meshes (.json) and the meshes (.bin), and can change without a new
+// app version. Each one's own mark goes into its address (src/data/store.ts), so that a browser never puts an older
+// copy of one with the other: the town then stayed at "Loading the town…".
+const data = new URL('./public/data/', import.meta.url);
+const marks = Object.fromEntries(readdirSync(new URL('city3d/', data), { recursive: true, encoding: 'utf8' })
+  .filter((f) => /\.(json|bin|jpg)$/.test(f)).sort().map((f) => {
+    const path = `city3d/${f.replaceAll('\\', '/')}`;
+    return [path, createHash('sha256').update(readFileSync(new URL(path, data))).digest('hex').slice(0, 10)];
+  }));
 
 export default defineConfig({
   // Relative base so the same build works on GitHub Pages (/globe/) and any static host.
   base: './',
-  define: { __APP_VERSION__: JSON.stringify(pkg.version) },
+  define: { __APP_VERSION__: JSON.stringify(pkg.version), __DATA_MARKS__: JSON.stringify(marks) },
   build: { target: 'es2022', chunkSizeWarningLimit: 1200, assetsInlineLimit: 0 },
   server: { host: true },
   plugins: [
@@ -44,7 +55,7 @@ export default defineConfig({
         importScripts: ['reminders-sw.js'],
         // App shell + the data needed for the first view are precached; everything else is cached on first use.
         globPatterns: ['**/*.{js,css,html,svg,webmanifest}', 'icons/*.png', 'data/base/countries-110m.json', 'data/base/countries-50m.json',
-          'data/base/countries-meta.json', 'data/base/cities.json', 'data/base/land-110m.json', 'data/layers/marine.json', 'data/layers/physical-50m.json',
+          'data/base/countries-meta.json', 'data/base/cities.json', 'data/search/places.json', 'data/search/stories.json', 'data/search/past.json', 'data/base/land-110m.json', 'data/layers/marine.json', 'data/layers/physical-50m.json',
           // Master the world (v0.34.0) works offline: its deck is kept with the app (its flags once the panel has opened).
           'data/master/deck.json',
           // Fill the map (v0.35.0) too: its clues.

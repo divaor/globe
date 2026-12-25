@@ -67,6 +67,9 @@ Options of `build-history.mjs` (defaults in brackets):
    kept.
 3. **mapshaper pass 1:** sort (named first, then smaller first), `-clean overlap-rule=min-id`, then
    `-dissolve n,s,p,pr`.
+   - **Missing land** (`GAP_FILLS`, v0.69.0): for the maps listed, today's land (Natural Earth 1:50m without its
+     lakes) that no feature covers, inside a box, is added (to a named polity or unnamed), and pass 1 runs again.
+     The build stops if a box finds nothing to fill, which means the source was fixed upstream.
 4. **Sliver elimination** on the topology, then dissolve again.
 5. **mapshaper pass 2:** `-simplify weighted keep-shapes interval=…` and TopoJSON output at quantization 1e5.
    - `fix-geometry` is deliberately not used: it writes non-integer quantized coordinates, and rounding them
@@ -80,5 +83,5 @@ Options of `build-history.mjs` (defaults in brackets):
    - Greedy colouring over all snapshots plus local search.
    - Writing all files.
 
-To add a source fix, extend `TEXT_FIXES`, `WATER_NAMES`, `NAME_FIXES` or `PART_FIXES` in `build-history.mjs` and document it in
+To add a source fix, extend `TEXT_FIXES`, `WATER_NAMES`, `NAME_FIXES`, `PART_FIXES` or `GAP_FILLS` in `build-history.mjs` and document it in
 `SOURCES.md`.

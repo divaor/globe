@@ -7,7 +7,8 @@
 //   - For the rest, the Wikidata item (CC0) behind each name comes from the answers the data builds kept in .cache/,
 //     and its label in each language is asked from QLever (scripts/data/lives/wdqs.mjs).
 // Only names that appear in public/data and read differently from the English are written. Texts that are not names
-// (the data's short phrases) are added from i18n/data-<lang>.json when there is one (translated by hand).
+// (the data's short phrases) are added from i18n/data-<lang>.json when there is one (translated by hand; the famous
+// buildings' and the currencies' names in it come from buildings.mjs).
 // Usage: NODE_USE_ENV_PROXY=1 node scripts/i18n/names.mjs
 import fs from 'node:fs';
 import path from 'node:path';

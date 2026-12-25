@@ -11,7 +11,7 @@ registration. Sources and licences are listed in
 ## Re-running
 
 ```sh
-# 1. inputs (~60 MB) into a NEW empty directory; GitHub raw, npm and PyPI only
+# 1. inputs (~60 MB) into a NEW empty directory; GitHub raw, npm, PyPI and one NOAA PSL file
 scripts/data/rasters/fetch_sources.sh /tmp/raster-src
 
 # 2. a Python environment (system numpy/Pillow are not enough)
@@ -36,6 +36,7 @@ build is deterministic: running it twice gives byte-identical files.
 | `build_basemaps.mjs` | Lanczos3 resampling of the three basemap images to `bluemarble-4k/2k.jpg`, `relief-8k/4k.jpg` and `etopo-4k.jpg` (q85, baseline). |
 | `build_population.py` | `population.png` and `citylights.png`: kernel density on the sphere of GeoNames places, plus each country's unlisted remainder (see SOURCES.md). |
 | `build_climate.py` | `sst.png` (ERSST v5, 1991–2020), `temperature.png` (ERA-Interim 2 m, 2005) and `precipitation.png` (GPCP v2.2, 1981–2010, log), all 1440×720, 8-bit. |
+| `build_seasons.py` | `seasons-temp.png`: the twelve monthly mean temperatures of 1991–2020 (NCEP/NCAR Reanalysis 1, sigma 0.995) on their native 2.5° grid, stacked, 144×876, 8-bit, for How the seasons work. |
 | `koppen_classes.py` | `koppen-classes.json`: Beck et al. (2018) colours, en/es names and descriptions, biome mapping. |
 | `koppen_raster.py` | `koppen.png` (the native 0.5° grid), plus a smoothed ×8 class raster polygonised to an intermediate GeoJSON. Smoothing works on per-class indicators: Gaussian σ = 0.4 cell, then bilinear ×8, then arg-max. Classes are extended 1.5° offshore and clipped to Natural Earth land plus ice shelves, minus large lakes. |
 | `koppen_topology.mjs` | `koppen.json` (TopoJSON). See the steps below. |

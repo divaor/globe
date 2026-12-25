@@ -45,6 +45,11 @@ const MENU_HELPER = () => {
     if (document.querySelector('.menu').hidden || sh['menuGroup'] !== it.group) sh.openTab(it.group);
     document.querySelector(`.menu [data-menu="${it.id}"]`)?.click();
   };
+  // Master the world (v0.63.0): window.__deck(id) chooses a deck as a person would, on the list of decks (back to it
+  // first from a deck's page; the deck's page follows once its cards are in); window.__decks() goes to that list and
+  // reads the names on it.
+  window.__deck = (id) => { document.querySelector('[data-master="all-decks"]')?.click(); document.querySelector(`[data-master-deck="${id}"]`)?.click(); };
+  window.__decks = () => { document.querySelector('[data-master="all-decks"]')?.click(); return [...document.querySelectorAll('[data-master-deck] .mode-title')].map((x) => x.textContent); };
 };
 
 async function open(opts, hash, via = browser) {
@@ -880,7 +885,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
     hash: decodeURIComponent(location.hash), sheet: document.querySelector('.sheet').hidden, sum: document.querySelector('.cmp-sum')?.textContent ?? '',
     stats: document.querySelector('.cmp-stats')?.textContent ?? '', exc: document.querySelectorAll('.cmp-exc .cmp-country').length, w: document.querySelector('.cmp-canvas')?.width ?? 0,
   }));
-  check(/o=compare:a=gdp_per_capita;b=life_expectancy/.test(c1.hash) && c1.sheet && /strong link/.test(c1.sum) && /ρ = 0\.\d\d/.test(c1.stats) && c1.exc === 3 && c1.w > 0, `Compare two filters opens from the Filters panel with its chart (${c1.stats.slice(0, 60)})`);
+  check(/[=|]compare:a=gdp_per_capita;b=life_expectancy/.test(c1.hash) && c1.sheet && /strong link/.test(c1.sum) && /ρ = 0\.\d\d/.test(c1.stats) && c1.exc === 3 && c1.w > 0, `Compare two filters opens from the Filters panel with its chart (${c1.stats.slice(0, 60)})`);
   // "Map" folds the chart away; the legend's nine squares count the countries, and a tap lights them.
   await page.evaluate(() => document.querySelector('.cmp-fold').click());
   await page.waitForTimeout(500);
@@ -1147,7 +1152,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   await page.waitForTimeout(1500);
   const opened = await page.evaluate(() => ({ mode: window.atlas.app.mode, card: !!document.querySelector('.country-card:not([hidden])') }));
   // Any collection the Where quiz draws from.
-  check(['eras', 'food', 'structures', 'people', 'life', 'games', 'journeys', 'beliefs', 'writing', 'plagues', 'disasters', 'music', 'art', 'inventions', 'heritage'].includes(opened.mode) && opened.card, `"See it in the story" opens the story at the item (${opened.mode})`);
+  check(['eras', 'food', 'structures', 'people', 'life', 'games', 'sports', 'breeds', 'journeys', 'beliefs', 'writing', 'plagues', 'disasters', 'music', 'art', 'inventions', 'heritage'].includes(opened.mode) && opened.card, `"See it in the story" opens the story at the item (${opened.mode})`);
   // A city tour: Hagia Sophia (Great structures), then the siege of 717 (Wars), both over Istanbul.
   await menu('Guided tours');
   await page.evaluate(() => document.querySelector('[data-tour="Istanbul through time"]').click());
@@ -2278,7 +2283,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   await page.evaluate(() => window.atlas.play.openMenu());
   await page.waitForSelector('[data-daily]', { timeout: 15000 }).catch(() => {});
   const panel = await page.evaluate(() => ({ daily: [...document.querySelectorAll('[data-daily]')].map((b) => b.dataset.daily), games: [...document.querySelectorAll('[data-game-open]')].map((b) => b.dataset.gameOpen), head: [...document.querySelectorAll('.sheet .sec-title')].map((x) => x.textContent).join(' | ') }));
-  check(panel.daily.length === 12 && panel.games.join() === 'hop,pin,hilo,tour,names,chain,outline,museum,climate,explorer,sunrise,lives,fill,onmap' && /Today · 0\/12/.test(panel.head) && /Games · 14/.test(panel.head), `Map games: ${panel.head}; ${panel.games.join(', ')}`);
+  check(panel.daily.length === 13 && panel.games.join() === 'hop,pin,hilo,tour,names,chain,outline,museum,climate,explorer,sunrise,lives,when,fill,where,onmap' && /Today · 0\/13/.test(panel.head) && /Games · 16/.test(panel.head), `Map games: ${panel.head}; ${panel.games.join(', ')}`);
 
   // Pin it: its own panel, then a real tap and four pins on the spot.
   await page.click('[data-game-open="pin"]');
@@ -2305,7 +2310,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   }
   await page.evaluate(() => window.atlas.play.pin.next());
   const pd = await info('pin');
-  check(pinPanel.packs === 11 && pinPanel.back && !pinMap.names && pinMap.game && pinMap.card && tapped.pin && r1.results?.[0]?.km < 400 && /\d+ km/.test(pinCard) && pd.done && pd.done.score > 20000 && pd.done.stars === 3 && pd.done.badges.includes('play-sharp'),
+  check(pinPanel.packs === 16 && pinPanel.back && !pinMap.names && pinMap.game && pinMap.card && tapped.pin && r1.results?.[0]?.km < 400 && /\d+ km/.test(pinCard) && pd.done && pd.done.score > 20000 && pd.done.stars === 3 && pd.done.badges.includes('play-sharp'),
     `Pin it: ${pinPanel.packs} packs; names hidden; a tap on ${p0.place[0]} lands ${Math.round(r1.results?.[0]?.km)} km off; five rounds ${pd.done?.score} ${'★'.repeat(pd.done?.stars ?? 0)}; badges ${pd.done?.badges.join(', ')}`);
   await page.evaluate(() => window.atlas.play.pin.start({ pack: 'heritage', hard: true }));
   await page.waitForTimeout(600);
@@ -2448,7 +2453,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   await page.evaluate(() => window.atlas.play.openMenu());
   await page.waitForTimeout(600);
   const kept = await page.evaluate(() => ({ chain: document.querySelector('[data-daily="chain"]')?.className ?? '', text: document.querySelector('[data-daily="chain"]')?.textContent ?? '', head: [...document.querySelectorAll('.sheet .sec-title')][0]?.textContent ?? '', p: JSON.parse(localStorage.getItem('atlas-globe:progress') || '{}').play }));
-  check(JSON.stringify(day1) === JSON.stringify(day2) && /done/.test(kept.chain) && /Done: \d+/.test(kept.text) && /Today · 1\/12/.test(kept.head) && kept.p.games.pin >= 1 && kept.p.games.chain >= 2,
+  check(JSON.stringify(day1) === JSON.stringify(day2) && /done/.test(kept.chain) && /Done: \d+/.test(kept.text) && /Today · 1\/13/.test(kept.head) && kept.p.games.pin >= 1 && kept.p.games.chain >= 2,
     `today's puzzles are the same in a second browser (pin ${day1.pin}; ${day1.hilo}; outlines ${day1.outline}); the daily chain is kept: "${kept.text.slice(0, 50)}", ${kept.head}`);
 
   // The panel and the progress in Spanish.
@@ -2456,7 +2461,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   await page.evaluate(() => window.atlas.play.openMenu());
   await page.waitForTimeout(500);
   const esPanel = await page.evaluate(() => ({ title: document.querySelector('.sheet .sheet-title, .sheet h2')?.textContent ?? '', games: [...document.querySelectorAll('[data-game-open] .mode-title')].map((x) => x.textContent) }));
-  check(/Juegos en el mapa/.test(esPanel.title) && esPanel.games.join() === 'Salto de fronteras,Pon el pin,Más o menos,Gran vuelta,Nómbralos todos,Cadena de fronteras,Silueta,De museo en museo,Detective del clima,Bitácora del explorador,Carrera del amanecer,¿De quién es esta vida?,Llena el mapa,Ponlo en el mapa', `en español: ${esPanel.games.join(', ')}`);
+  check(/Juegos en el mapa/.test(esPanel.title) && esPanel.games.join() === 'Salto de fronteras,Pon el pin,Más o menos,Gran vuelta,Nómbralos todos,Cadena de fronteras,Silueta,De museo en museo,Detective del clima,Bitácora del explorador,Carrera del amanecer,¿De quién es esta vida?,Adivina la fecha,Llena el mapa,¿De dónde es?,Ponlo en el mapa', `en español: ${esPanel.games.join(', ')}`);
   await page.evaluate(() => window.atlas.app.setLang('en'));
   await page.evaluate(() => window.atlas.shell.sheet.close());
 
@@ -3198,10 +3203,11 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   await page.evaluate(() => { window.atlas.shell.legend.clearHighlight(); window.atlas.app.deactivate('languages'); });
   const co = await find('40.4, -3.7');
   await choose(0);
-  const coAt = await page.evaluate(() => window.atlas.app.renderer.view.camera());
+  // The point and its other side (v0.70.0): the view leans towards it, with the point itself on the screen.
+  const coAt = await page.evaluate(() => { const p = window.atlas.app.renderer.view.project(-3.7, 40.4); return !!p && p[0] > 0 && p[0] < innerWidth && p[1] > 0 && p[1] < innerHeight; });
   check(tx[0]?.label === 'Texas' && /State, United States/.test(tx[0].sub) && Math.abs(txAt.cam.lon + 99.3) < 3 && txAt.sel === 'USA'
     && pt[0]?.label === 'Portuguese' && /Languages/.test(pt[0].tag) && hl.includes('BRA') && hl.includes('PRT')
-    && /40.40° N, 3.70° W/.test(co[0]?.label ?? '') && Math.abs(coAt.lat - 40.4) < 0.05 && Math.abs(coAt.lon + 3.7) < 0.05,
+    && /^40\.40000° N, 3\.70000° W$/.test(co[0]?.label ?? '') && coAt,
     `"texas": ${tx[0]?.label} (${tx[0]?.sub}); "portuguese" with Languages on: ${hl.length} countries highlighted; "40.4, -3.7": ${co[0]?.label}`);
 
   // The empty box: the recent searches. Spanish.
@@ -4915,10 +4921,11 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   await page.waitForTimeout(1200);
   const panel = await M(() => ({
     open: !!document.querySelector('.mw-panel'), today: document.querySelector('[data-master="today"]')?.textContent ?? '',
-    decks: [...document.querySelectorAll('[data-master="deck"] .seg-btn')].map((b) => b.textContent), legend: document.querySelector('.mw-legend')?.textContent ?? '',
+    legend: document.querySelector('.mw-legend')?.textContent ?? '', page: document.querySelector('.mw-panel')?.dataset.page,
     conts: [...document.querySelectorAll('.mw-cont')].map((r) => r.textContent), modes: [...document.querySelectorAll('[data-master^="mode-"]')].map((b) => b.dataset.master),
+    decks: window.__decks(),
   }));
-  check(inMenu && panel.open && /0 of 20/.test(panel.today) && panel.decks.length === 8 && /13 mastered/.test(panel.legend) && panel.conts.length === 6 && panel.conts.some((c) => /Oceania.*13\/14/.test(c)) && panel.modes.length === 3,
+  check(inMenu && panel.open && panel.page === 'deck' && /0 of 20/.test(panel.today) && panel.decks.length === 8 && /13 mastered/.test(panel.legend) && panel.conts.length === 6 && panel.conts.some((c) => /Oceania.*13\/14/.test(c)) && panel.modes.length === 3,
     `Master the world from More → Learn: the panel (${panel.today.trim()}; ${panel.decks.join(' / ')}; ${panel.legend}; ${panel.conts.find((c) => /Oceania/.test(c))}; ${panel.modes.join(', ')})`);
   // Learn, South America: Brazil (known: tapped), Argentina (new), Colombia (well known: typed), Bolivia (new)…
   await M(() => window.atlas.master.start('learn', { scope: 'SA', reverse: false }));
@@ -5060,7 +5067,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   await page.waitForFunction(() => window.atlas && (document.getElementById('splash')?.classList.contains('hide') ?? true), null, { timeout: 60000 });
   await M(() => window.atlas.master.openPanel());
   await page.waitForTimeout(800);
-  const esPanel = await M(() => ({ title: document.querySelector('.sheet:not([hidden]) h2, .sheet:not([hidden]) .sheet-title')?.textContent ?? '', decks: [...document.querySelectorAll('[data-master="deck"] .seg-btn')].map((b) => b.textContent).join(' / '), learn: document.querySelector('[data-master="mode-learn"] .mode-title')?.textContent }));
+  const esPanel = await M(() => ({ title: document.querySelector('.sheet:not([hidden]) h2, .sheet:not([hidden]) .sheet-title')?.textContent ?? '', learn: document.querySelector('[data-master="mode-learn"] .mode-title')?.textContent, decks: window.__decks().join(' / ') }));
   await M(() => window.atlas.master.start('learn', { deck: 'capitals', scope: 'world' }));
   await page.waitForTimeout(1500);
   const esQ = await M(() => document.querySelector('[data-master="question"]')?.textContent ?? '');
@@ -5413,11 +5420,11 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
 }
 
 // 40. Today (v0.37.0), on a phone: every daily in one place. The bottom bar has Today (with a dot while something is
-// left today) among Filters, Globe, Time, Space and More. Its panel: today's date, "0 of 17 done" (16 before v0.38.0's
+// left today) among Filters, Globe, Time, Space and More. Its panel: today's date, "0 of 18 done" (17 before v0.67.0, 16 before v0.38.0's
 // country of the day), the Daily
 // challenge, Master the world's goal, Fill the map's region of the day, Put it on the map's puzzle of the day, the 12
 // map games' puzzles as tiles, On this day. A map game's puzzle played from its tile and the region of the day filled
-// from its line are marked done; Share my day puts them in one message. The Map games panel lists all 14 games. In
+// from its line are marked done; Share my day puts them in one message. The Map games panel lists all 16 games. In
 // Spanish.
 {
   const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=20,30,1.4&lang=en');
@@ -5437,7 +5444,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
     share: !document.querySelector('[data-today="share"]')?.disabled,
   }));
   let t = await read();
-  check(t.open && /0 of 17 done/.test(t.head) && t.main.join() === 'daily,master,fill,states,onmap' && t.tiles.length === 12 && t.tiles.every((x) => !x.done) && t.read && !t.share,
+  check(t.open && /0 of 18 done/.test(t.head) && t.main.join() === 'daily,master,fill,states,onmap' && t.tiles.length === 13 && t.tiles.every((x) => !x.done) && t.read && !t.share,
     `Today: "${t.head.replace(/Share my day.*/, '').trim()}"; ${t.main.join(', ')}; ${t.tiles.length} map games; On this day; Share my day waits for something done`);
   // A map game's puzzle from its tile: Climate detective, a pin on each city.
   await page.tap('[data-today-item="game-climate"]');
@@ -5465,9 +5472,9 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   const fillDone = await F(() => document.querySelector('[data-today-item="fill"]')?.classList.contains('done'));
   const dot = await F(() => !!document.querySelector('[data-dock="today"] .dock-dot'));
   const text = await F(() => window.atlas.today.shareText());
-  check(climateDay && climate?.done && /✓/.test(climate.mark) && fillDone && /2 of 17 done/.test(t.head) && t.share && dot
-    && /2\/17/.test(text) && /Region of the day: ★ \d+\/\d+/.test(text) && /🎮 \S+ \d/.test(text),
-    `played from Today${[climateDay, climate?.done, fillDone, t.share, dot].every(Boolean) ? '' : ` (${JSON.stringify({ climateDay, tile: climate?.done, fillDone, share: t.share, dot })})`}: Climate detective (${climate?.mark}) and the region of the day, both ticked; "${t.head.replace(/Share my day.*/, '').trim()}"; the dot stays (15 left); Share my day: "${text.split('\n').slice(0, 3).join(' / ')}"`);
+  check(climateDay && climate?.done && /✓/.test(climate.mark) && fillDone && /2 of 18 done/.test(t.head) && t.share && dot
+    && /2\/18/.test(text) && /Region of the day: ★ \d+\/\d+/.test(text) && /🎮 \S+ \d/.test(text),
+    `played from Today${[climateDay, climate?.done, fillDone, t.share, dot].every(Boolean) ? '' : ` (${JSON.stringify({ climateDay, tile: climate?.done, fillDone, share: t.share, dot })})`}: Climate detective (${climate?.mark}) and the region of the day, both ticked; "${t.head.replace(/Share my day.*/, '').trim()}"; the dot stays (16 left); Share my day: "${text.split('\n').slice(0, 3).join(' / ')}"`);
   // On this day opens from its card; Your progress from the head.
   await page.tap('[data-today-item="onthisday"]');
   await page.waitForTimeout(1500);
@@ -5480,11 +5487,11 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   await page.tap('[data-today="progress"]');
   await page.waitForTimeout(800);
   const prog = await F(() => window.atlas.shell.sheet.isOpen('progress'));
-  // The Map games panel: all 14 games.
+  // The Map games panel: all 16 games.
   await F(() => window.atlas.play.openMenu());
   await page.waitForTimeout(1500);
   const games = await F(() => [...document.querySelectorAll('[data-game-open]')].map((x) => x.dataset.gameOpen));
-  check(otd && prog && games.length === 14 && games.includes('fill') && games.includes('onmap'), `On this day and Your progress open from Today; the Map games panel lists all ${games.length} games (with Fill the map and Put it on the map)`);
+  check(otd && prog && games.length === 16 && games.includes('fill') && games.includes('where') && games.includes('onmap'), `On this day and Your progress open from Today; the Map games panel lists all ${games.length} games (with Fill the map and Put it on the map)`);
   check(!errors.length, `no page errors in Today's checks${errors.length ? ': ' + errors.join(' | ') : ''}`);
   // In Spanish.
   await page.goto(url + '?r=40#p=globe&l=political&lang=es', { waitUntil: 'networkidle', timeout: 45000 }).catch(() => {});
@@ -5493,7 +5500,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   await page.tap('[data-dock="today"]');
   await page.waitForTimeout(2500);
   const es = await F(() => ({ title: document.querySelector('.sheet:not([hidden]) .sheet-title')?.textContent ?? '', head: document.querySelector('[data-today="head"]')?.textContent ?? '', secs: [...document.querySelectorAll('.today-panel .sec-title')].map((x) => x.textContent), dock: document.querySelector('[data-dock="today"]')?.textContent ?? '' }));
-  check(es.title === 'Hoy' && es.dock === 'Hoy' && /2 de 17 hechos/.test(es.head) && /^[A-ZÁÉÍÓÚ]/.test(es.head) && !/ De /.test(es.head) && es.secs.some((x) => /Los retos de hoy/.test(x)) && es.secs.some((x) => /Juegos en el mapa · 1\/12/.test(x)),
+  check(es.title === 'Hoy' && es.dock === 'Hoy' && /2 de 18 hechos/.test(es.head) && /^[A-ZÁÉÍÓÚ]/.test(es.head) && !/ De /.test(es.head) && es.secs.some((x) => /Los retos de hoy/.test(x)) && es.secs.some((x) => /Juegos en el mapa · 1\/13/.test(x)),
     `en español: ${es.title}; "${es.head.replace(/Compartir mi día.*/, '').trim()}"; ${es.secs.join(' / ')}`);
   await ctx.close();
 }
@@ -5744,17 +5751,17 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   const F = (fn, arg) => page.evaluate(fn, arg);
   await F(() => window.atlas.master.openPanel());
   await page.waitForTimeout(1200);
-  await page.tap('[data-master="deck"] .seg-btn:nth-child(4)');
+  await page.tap('[data-master-deck="states"]');
   await page.waitForTimeout(1500);
   const p0 = await F(() => ({
-    decks: [...document.querySelectorAll('[data-master="deck"] .seg-btn')].map((b) => b.textContent).join(' / '), hint: !!document.querySelector('[data-master="states-hint"]'),
+    decks: document.querySelector('[data-master="deck-title"]')?.textContent ?? '', hint: !!document.querySelector('[data-master="states-hint"]'),
     bell: !!document.querySelector('[data-remind="master:states"]'), rows: [...document.querySelectorAll('.mw-cont')].map((r) => `${r.dataset.scope}:${r.querySelector('.mw-cont-n')?.textContent}`),
     scope: document.querySelector('[data-master="sscope"]')?.value, n: document.querySelectorAll('[data-master="sscope"] option').length,
     world: /Your world/.test(document.querySelector('.mw-panel')?.textContent ?? ''), terr: /territories/.test(document.querySelector('.mw-panel')?.textContent ?? ''),
     order: [...document.querySelectorAll('[data-master="order"] option')].find((o) => o.value === 'continent')?.textContent,
     learn: document.querySelector('[data-master="mode-learn"] .mode-desc')?.textContent ?? '',
   }));
-  check(/📍 States( |$)/.test(p0.decks) && p0.hint && p0.bell && p0.rows.length === 12 && p0.rows[0] === 'MEX:0/31' && p0.rows.includes('CHL:0/16') && p0.scope === 'MEX' && p0.n === 13 && !p0.world && !p0.terr && p0.order === 'Country by country' && /0 due today · 5 new/.test(p0.learn),
+  check(/📍State capitals/.test(p0.decks) && p0.hint && p0.bell && p0.rows.length === 12 && p0.rows[0] === 'MEX:0/31' && p0.rows.includes('CHL:0/16') && p0.scope === 'MEX' && p0.n === 13 && !p0.world && !p0.terr && p0.order === 'Country by country' && /0 due today · 5 new/.test(p0.learn),
     `the State capitals deck: ${p0.decks}; progress by country (${p0.rows.slice(0, 3).join(', ')}…); Mexico of ${p0.n} choices; its 🔔; "${p0.order}"; no Your world or territories`);
   // Learn in Chile.
   await page.selectOption('[data-master="sscope"]', 'CHL');
@@ -5821,13 +5828,13 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   const es = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&lang=es');
   await es.page.evaluate(() => window.atlas.master.openPanel());
   await es.page.waitForTimeout(1200);
-  await es.page.tap('[data-master="deck"] .seg-btn:nth-child(4)');
+  await es.page.tap('[data-master-deck="states"]');
   await es.page.waitForTimeout(1200);
-  const esd = await es.page.evaluate(() => [...document.querySelectorAll('[data-master="deck"] .seg-btn')].map((b) => b.textContent).join(' / '));
+  const esd = await es.page.evaluate(() => document.querySelector('[data-master="deck-title"]')?.textContent ?? '');
   await es.page.evaluate(() => window.atlas.master.start('learn', { deck: 'states', scope: 'ARG' }));
   await es.page.waitForTimeout(2500);
   const esq = await es.page.evaluate(() => ({ prompt: document.querySelector('[data-master="question"]')?.textContent ?? '', id: window.atlas.master.info?.q.id ?? '', title: document.querySelector('.play-card .tool-head strong')?.textContent ?? '' }));
-  check(/📍 Estados( |$)/.test(esd) && /^¿Cuál es la capital de \S/.test(esq.prompt) && esq.id.startsWith('ARG|') && /Capitales de estados/.test(esq.title), `en español: ${esd}; "${esq.prompt}" (${esq.title})`);
+  check(/📍Capitales de estados/.test(esd) && /^¿Cuál es la capital de \S/.test(esq.prompt) && esq.id.startsWith('ARG|') && /Capitales de estados/.test(esq.title), `en español: ${esd}; "${esq.prompt}" (${esq.title})`);
   await es.ctx.close();
 }
 
@@ -5843,14 +5850,16 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   const F = (fn, arg) => page.evaluate(fn, arg);
   await F(() => window.atlas.master.openPanel());
   await page.waitForTimeout(1200);
-  const decks = await F(() => [...document.querySelectorAll('[data-master="deck"] .seg-btn')].map((b) => b.textContent));
-  await page.tap('[data-master="deck"] .seg-btn:nth-child(5)');
+  const decks = await F(() => window.__decks());
+  await page.tap('[data-master-deck="outlines"]');
   await page.waitForTimeout(1200);
   const po = await F(() => ({ hint: document.querySelector('[data-master="deck-hint"]')?.textContent ?? '', world: /Your world/.test(document.querySelector('.mw-panel')?.textContent ?? ''), bell: !!document.querySelector('[data-remind="master:outlines"]'), conts: document.querySelectorAll('.mw-cont').length }));
-  await page.tap('[data-master="deck"] .seg-btn:nth-child(6)');
+  await page.tap('[data-master="all-decks"]');
+  await page.waitForTimeout(400);
+  await page.tap('[data-master-deck="cities"]');
   await page.waitForTimeout(1500);
   const pc = await F(() => ({ hint: document.querySelector('[data-master="deck-hint"]')?.textContent ?? '', world: /Your world/.test(document.querySelector('.mw-panel')?.textContent ?? ''), terr: /territories/.test(document.querySelector('.mw-panel')?.textContent ?? ''), bell: !!document.querySelector('[data-remind="master:cities"]'), legend: document.querySelector('.mw-legend')?.textContent ?? '' }));
-  check(decks.length === 8 && /Outlines/.test(decks[4]) && /Cities/.test(decks[5]) && /Landmarks/.test(decks[6]) && /Nature/.test(decks[7]) && /shape/.test(po.hint) && po.world && po.bell && po.conts === 6
+  check(decks.length === 8 && /Outlines/.test(decks[4]) && /Big cities/.test(decks[5]) && /Landmarks/.test(decks[6]) && /Rivers/.test(decks[7]) && /shape/.test(po.hint) && po.world && po.bell && po.conts === 6
     && /250 best-known cities/.test(pc.hint) && !pc.world && !pc.terr && pc.bell && /250 to meet/.test(pc.legend),
     `the panel's eight decks (${decks.join(' / ')}); Outlines with Your world and its 🔔; Big cities: "${pc.hint.slice(0, 60)}…", ${pc.legend.match(/\d+ to meet/)?.[0]}, no Your world`);
   // A question of each.
@@ -5943,13 +5952,15 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   const legend = () => F(() => document.querySelector('.mw-legend')?.textContent ?? '');
   await F(() => window.atlas.master.openPanel());
   await page.waitForTimeout(1200);
-  await page.tap('[data-master="deck"] .seg-btn:nth-child(6)');
+  await page.tap('[data-master-deck="cities"]');
   await page.waitForTimeout(1500);
   const c0 = { legend: await legend(), sw: await F(() => ({ has: !!document.querySelector('[data-master="hard"]'), on: document.querySelector('[data-master="hard"] .switch-input')?.checked, label: document.querySelector('[data-master="hard"] .switch-label')?.textContent ?? '' })) };
   await page.tap('[data-master="hard"] .switch');
   await page.waitForTimeout(2000);
   const c1 = await legend();
-  await page.tap('[data-master="deck"] .seg-btn:nth-child(7)');
+  await page.tap('[data-master="all-decks"]');
+  await page.waitForTimeout(400);
+  await page.tap('[data-master-deck="landmarks"]');
   await page.waitForTimeout(1500);
   const l0 = await legend();
   await page.tap('[data-master="hard"] .switch');
@@ -6049,11 +6060,13 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   check(res && res.stars === res.want && res.rows === 5 && /ok/.test(res.marks) && /near|miss/.test(res.marks) && res.again && res.share && res.h >= 44,
     `the result card: ${res?.stars}★ of ${res?.want}, ${res?.score} points, 5 rows (${res?.marks}), Share and Play again ${res?.h}px tall`);
   await F(() => window.atlas.play.pin.stop?.());
-  // Master the world's decks: each emoji over its name.
+  // Master the world's decks (v0.63.0): eight cards, each emoji beside its name, each easy to tap, all inside the panel.
   await F(() => window.atlas.master.openPanel());
   await page.waitForTimeout(1200);
-  const decks = await F(() => [...document.querySelectorAll('[data-master="deck"] .seg-btn')].map((b) => { const i = b.querySelector('.seg-ic')?.getBoundingClientRect(), l = b.querySelector('.seg-label')?.getBoundingClientRect(); return i && l ? Math.round(l.top - i.bottom) : null; }));
-  check(decks.length === 8 && decks.every((g) => g !== null && g >= -1 && g < 12), `the eight decks, each emoji over its name (gaps ${decks.join(', ')} px)`);
+  await F(() => window.__decks());
+  await page.waitForTimeout(300);
+  const decks = await F(() => [...document.querySelectorAll('[data-master-deck]')].map((b) => { const r = b.getBoundingClientRect(), i = b.querySelector('.mode-icon')?.getBoundingClientRect(), l = b.querySelector('.mode-title')?.getBoundingClientRect(); return i && l ? { h: Math.round(r.height), gap: Math.round(l.left - i.right), w: r.right <= innerWidth + 1 && r.left >= -1 } : null; }));
+  check(decks.length === 8 && decks.every((d) => d && d.h >= 44 && d.gap >= 0 && d.gap < 24 && d.w), `the eight decks as cards, each emoji beside its name (${decks.map((d) => d && `${d.h}px/${d.gap}`).join(', ')})`);
   await F(() => window.atlas.shell.sheet.close());
   // The hover label (a mouse over a country) goes when a card opens.
   await F(() => { const r = window.atlas.app.renderer; r.view.flyTo({ lon: 2.5, lat: 46.5, zoom: 3 }, 0); r.requestRender(); });
@@ -6550,7 +6563,8 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
 // the keyboard open (its height given to the map, as the browser reports it), the question is framed again and the
 // whole country fits between the card's bottom edge and the keyboard (v0.43.4: on a phone with little room left, the
 // map's least height of 200 px reached up under the card); with the keyboard closed, it is framed for the whole free
-// area again. In both, the country fills at least half the room.
+// area again. In both, the country fills at least half the room. Typing, the names that match show in a row docked
+// above the app's bar, to tap (v0.72.2).
 for (const dev of ['Pixel 7', 'iPhone 13']) {
   const { page, errors, ctx } = await open({ ...devices[dev] }, '#p=globe&l=political&c=10,25,1.1&lang=en');
   const F = (fn, arg) => page.evaluate(fn, arg);
@@ -6582,6 +6596,22 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const fills = (b) => Math.max(b.h / b.room, b.w / b.vw) >= 0.5;
   check(open0.typing && open0.inside && kb.kb > 0 && kb.inside && fills(kb) && after.inside && fills(after),
     `${dev}: ${kb.id} fits between the card and the keyboard (${kb.w}×${kb.h} px in ${kb.room} px of room), and is framed for the whole area again after (${after.w}×${after.h} px in ${after.room} px)`);
+  // The names to tap while typing (v0.72.2), in place of the browser's list (a drop-down over the box and the
+  // keyboard on Android): "moz" offers Mozambique in a row docked above the app's bar, and a tap answers with it.
+  await F(() => { const m = window.atlas.master; m.s.q.id = 'MOZ'; m.s.q.step = 'type'; m.render(); });
+  await page.waitForTimeout(400);
+  await page.focus('[data-master="type"]');
+  await page.keyboard.type('moz', { delay: 30 });
+  await page.waitForTimeout(500);
+  const strip = await F(() => {
+    const r = document.querySelector('.name-strip:not([hidden])'), d = document.querySelector('.dock')?.getBoundingClientRect();
+    return r && { docked: r.classList.contains('docked'), names: [...r.querySelectorAll('.name-chip')].map((c) => c.textContent), aboveBar: !d || r.getBoundingClientRect().bottom <= d.top + 1, lists: document.querySelectorAll('datalist, input[list]').length };
+  });
+  await page.tap('.name-strip .name-chip');
+  await page.waitForTimeout(700);
+  const picked = await F(() => ({ fb: document.querySelector('.play-card .quiz-fb')?.textContent ?? document.querySelector('.play-card')?.innerText.slice(0, 120) ?? '', rows: document.querySelectorAll('.name-strip:not([hidden])').length }));
+  check(strip?.docked && strip.names[0] === 'Mozambique' && strip.aboveBar && strip.lists === 0 && /Mozambique/.test(picked.fb) && picked.rows === 0,
+    `${dev}: typing "moz" offers ${strip?.names.join(', ')} above the app's bar (no browser list); a tap answers: ${picked.fb.replace(/\s+/g, ' ').slice(0, 60)}`);
   check(!errors.length, `the keyboard (${dev}): no page errors${errors.length ? ': ' + errors.join(' | ') : ''}`);
   await ctx.close();
 }
@@ -6814,6 +6844,16 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const q1 = await F(() => ({ fb: document.querySelector('.quiz-fb')?.textContent ?? '', pin: window.atlas.learn['pin'] }));
   check(q0?.n === 10 && q0.buttons === 4 && new Set(q0.opts).size === 4 && q0.opts.includes(q0.right) && !!q0.leg && /\S/.test(q0.item ?? '') && /It came from|Correct/.test(q1.fb) && !!q1.pin,
     `"Who gave us this?": ${q0?.n} questions, "${q0?.item}" from ${q0?.opts?.join('/')} → "${q1.fb}", pinned at ${q1.pin?.lon},${q1.pin?.lat}`);
+  await F(() => window.atlas.learn.stopQuiz?.());
+  // How well do you know Pompeii? (Phase 5 of the 3D town): the answer's reason, and a way to go and see it.
+  await F(() => window.atlas.learn.startPompeiiQuiz());
+  await page.waitForFunction(() => window.atlas.learn.quiz?.kind === 'pompeii', null, { timeout: 15000 }).catch(() => {});
+  await page.waitForTimeout(800);
+  const p0 = await F(() => { const q = window.atlas.learn.quiz; return q && { n: q.qs.length, asked: document.querySelector('.quiz-q')?.textContent ?? '', note: q.qs[0].sea.note, buttons: document.querySelectorAll('.quiz-opts button').length }; });
+  await page.click('.quiz-opts button');
+  await page.waitForTimeout(800);
+  const p1 = await F(() => ({ fb: document.querySelector('.quiz-fb')?.textContent ?? '', see: [...document.querySelectorAll('.tool-actions button')].some((b) => b.textContent === 'See it in 3D') }));
+  check(p0?.n === 10 && p0.buttons === 4 && /\?$/.test(p0.asked) && /Correct|The answer:/.test(p1.fb) && p1.fb.includes(p0.note) && p1.see, `"How well do you know Pompeii?": "${p0?.asked}" → "${p1.fb}"${p1.see ? ', with a way to go and see' : ''}`);
   await F(() => window.atlas.learn.stopQuiz?.());
   // Today: the legacy of the day.
   await F(() => window.atlas.today.openPanel());
@@ -7749,6 +7789,27 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await at('fit');
   const s1 = await look();
   check(s1.orbits === 11 && s1.members.length === 11 && s1.members.filter((m) => m.on).length >= 9, `zoomed out, ${s1.members.length} planets and the like on ${s1.orbits} orbits round it (${s1.members.filter((m) => m.on).map((m) => m.id).join(', ')})`);
+  // Turning freely and zoomed out, time plays and the solar system holds still: the planets keep their places on the
+  // screen (they move only along their orbits) while the Sun turns under the camera. Zoomed in, the camera turns with
+  // the Sun and its map holds still. (v0.60.1: zoomed out, at a day a second, they wheeled round with the Sun's turning.)
+  const spots = () => q.evaluate(() => Object.fromEntries(window.atlas.around.info.members.filter((m) => m.on).map((m) => [m.id, [m.x, m.y]])));
+  const clock = () => q.evaluate(() => ({ jd: window.atlas.around.info.jd, held: window.atlas.around.info.held, lon: window.atlas.app.renderer.view.lon }));
+  const p0 = await spots(), k0 = await clock();
+  await q.evaluate(() => window.atlas.around.play(1)); await q.waitForTimeout(2000);
+  await q.evaluate(() => window.atlas.around.pause()); await q.waitForTimeout(400);
+  const p1 = await spots(), k1 = await clock();
+  const outer = ['jupiter', 'saturn', 'uranus', 'neptune'].filter((id) => p0[id] && p1[id]);
+  const moved = Math.max(0, ...outer.map((id) => Math.hypot(p1[id][0] - p0[id][0], p1[id][1] - p0[id][1])));
+  await q.evaluate(() => window.atlas.around.now()); await q.waitForTimeout(300);
+  await q.evaluate(() => { const v = window.atlas.app.renderer.view; v.flyTo({ zoom: 1.2 }, 1); window.atlas.app.renderer.requestRender(); }); await q.waitForTimeout(800);
+  const z0 = await clock();
+  await q.evaluate(() => window.atlas.around.play(1)); await q.waitForTimeout(1500);
+  await q.evaluate(() => window.atlas.around.pause()); await q.waitForTimeout(300);
+  const z1 = await clock();
+  await q.evaluate(() => window.atlas.around.now()); await q.waitForTimeout(300);
+  check(k1.jd - k0.jd > 1.5 && k1.held > 10 && outer.length >= 2 && moved < 4 && Math.abs(k1.lon - k0.lon) > 1 && z1.jd - z0.jd > 0.1 && z1.held === z0.held && Math.abs(z1.lon - z0.lon) < 1e-6,
+    `time plays zoomed out: ${(k1.jd - k0.jd).toFixed(1)} days on, ${outer.join(', ')} keep their places (${moved.toFixed(1)} px at most) as the Sun turns ${Math.abs(k1.lon - k0.lon).toFixed(1)}° under the camera; zoomed in, its map holds still as ${(z1.jd - z0.jd).toFixed(2)} days go by`);
+  await at('fit');
   await q.click('[data-around="lock"]'); await q.waitForTimeout(300);
   const menu = await q.$$eval('[data-lock]', (b) => b.map((x) => `${x.dataset.lock}${x.dataset.target ? ':' + x.dataset.target : ''}`));
   await q.click('[data-lock="follow"][data-target="mars"]'); await q.waitForTimeout(2200);
@@ -8070,10 +8131,11 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(['quiz', 'daily', 'tour', 'story', 'fill', 'deck', 'filter'].every((k) => opens.includes(k)), `the pack's page opens each thing it adds (${[...new Set(opens)].join(', ')})`);
   await F(() => window.atlas.shell.sheet.close());
 
-  // Quizzes: in Learn → Quiz under Custom; a round of every kind of question, with taps on the Earth and the Moon.
+  // Quizzes: in Learn → Quiz under the pack's heading, marked Custom (v0.63.0: open, the only pack); a round of every
+  // kind of question, with taps on the Earth and the Moon.
   await F(() => window.atlas.learn.openQuizMenu());
   await wait(500);
-  const menu = await F(() => ({ quiz: !!document.querySelector('[data-addon-quiz="smoke-pack:basics"] .custom-tag'), daily: !!document.querySelector('[data-addon-daily="smoke-pack:day"]') }));
+  const menu = await F(() => { const f = document.querySelector('[data-fold="quiz:pack:smoke-pack"]'); return { quiz: !!f?.open && !!f.querySelector('.fold-head .custom-tag') && !!f.querySelector('[data-addon-quiz="smoke-pack:basics"]'), daily: !!f?.querySelector('[data-addon-daily="smoke-pack:day"]') }; });
   await page.click('[data-addon-quiz="smoke-pack:basics"]');
   const tapAt = async (lon, lat) => { const p = await F(([lo, la]) => window.atlas.app.renderer.view.project(lo, la), [lon, lat]); if (p) await page.mouse.click(p[0], p[1]); };
   const round = [];
@@ -8155,11 +8217,12 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(fill.POL === 3, `Fill the map: the pack's set, Poland found first time (${JSON.stringify(fill)})`);
   await F(() => window.atlas.play.host.close());
   await wait(1000);
-  // Master the world: its deck under Custom.
+  // Master the world: its deck's page, marked Custom; on the list of decks, chosen under the pack's heading.
   await F(() => { const a = window.atlas.addons; a.open.deck(a.live.get('smoke-pack'), 'works'); });
   await wait(1500);
-  const deck = await F(() => ({ on: document.querySelector('[data-master-pack="addon:smoke-pack:works"]')?.getAttribute('aria-pressed'), tag: !!document.querySelector('[data-master-pack] .custom-tag') }));
-  check(deck.on === 'true' && deck.tag, 'Master the world: the pack\'s deck, marked Custom, chosen');
+  const deck = await F(() => ({ page: document.querySelector('.mw-panel')?.dataset.page, tag: !!document.querySelector('[data-master="deck-title"] .custom-tag'), list: window.__decks().length,
+    on: document.querySelector('[data-master-pack="addon:smoke-pack:works"]')?.getAttribute('aria-pressed'), fold: !!document.querySelector('[data-fold="master:pack:smoke-pack"]')?.open, ftag: !!document.querySelector('[data-fold="master:pack:smoke-pack"] .fold-head .custom-tag') }));
+  check(deck.page === 'deck' && deck.tag && deck.list === 8 && deck.on === 'true' && deck.fold && deck.ftag, `Master the world: the pack's deck, marked Custom, on its page; chosen on the list, under the pack's heading (${JSON.stringify(deck)})`);
   await F(() => window.atlas.shell.sheet.close());
 
   // Filters: under Add-ons on the Earth, marked Custom; on Mars in its bar.
@@ -8196,6 +8259,122 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(!errors.length, `no page errors, add-ons${errors.length ? ': ' + errors.join(' | ') : ''}`);
   await ctx.close();
 }
+// 69c. Add-ons, music everywhere (v0.59.0): a pack's quizzes and tours listed under its groups' headings; a quiz with
+// its own music (a ♫ button turns it off and on, as in the tours) and a listening question: three sounds side by side,
+// named A, B, C until the answer, then with their words; a tour whose last stop offers its quiz, "Test yourself"; a
+// question whose clip starts by itself shows it playing (v0.59.1).
+{
+  const tone = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
+  const snd = (t) => ({ src: tone, by: 'Mundora', license: 'CC0', title: t });
+  // Seconds of quiet as a WAV (8 kHz, 8 bits): long enough to be playing while it is looked at.
+  const quiet = (secs) => {
+    const n = 8000 * secs, b = Buffer.alloc(44 + n, 0x80);
+    b.write('RIFF', 0); b.writeUInt32LE(36 + n, 4); b.write('WAVEfmt ', 8); b.writeUInt32LE(16, 16); b.writeUInt16LE(1, 20); b.writeUInt16LE(1, 22);
+    b.writeUInt32LE(8000, 24); b.writeUInt32LE(8000, 28); b.writeUInt16LE(1, 32); b.writeUInt16LE(8, 34); b.write('data', 36); b.writeUInt32LE(n, 40);
+    return b.toString('base64');
+  };
+  const pack = {
+    mundora: 1, id: 'music-pack', version: '1.0.0', name: 'Music pack', icon: '🎶', languages: ['en'],
+    media: { a: snd('One'), b: snd('Two'), c: snd('Three'), long: { ...snd('Four seconds'), src: `data:audio/wav;base64,${quiet(4)}` } },
+    quizzes: [
+      { id: 'plain', name: 'Plain quiz', questions: [{ q: 'Two and two?', answer: 'Four', wrong: ['Five', 'Three'] }, { q: 'Three and three?', answer: 'Six', wrong: ['Five', 'Seven'] }] },
+      { id: 'ear', name: 'Ear training', group: 'Listening', music: '@a', volume: 0.3, order: 'given', questions: [
+        { type: 'listen', q: 'Which one is Baroque?', answer: { text: 'Bach', audio: '@a' }, wrong: [{ text: 'Chopin', audio: '@b' }, { text: 'Ravel', audio: '@c' }] },
+        { q: 'Who wrote the Goldberg Variations?', answer: 'Bach', wrong: ['Handel', 'Vivaldi'] },
+      ] },
+      { id: 'clip', name: 'Name that piece', group: 'Listening', questions: [
+        { q: 'Which piece is this?', audio: '@long', answer: 'The Goldberg Variations', wrong: ['The Four Seasons', 'Water Music'] },
+      ] },
+    ],
+    tours: [{ id: 'lesson', name: 'A lesson', group: 'Lessons', quiz: 'ear', stops: [
+      { title: 'Leipzig', text: 'Where Bach worked.', at: [12.37, 51.34], zoom: 4 },
+      { title: 'Paris', text: 'Where Chopin lived.', at: [2.35, 48.85], zoom: 4 },
+    ] }],
+  };
+  const { page, errors, ctx } = await open({ viewport: { width: 1200, height: 860 } }, '#p=globe&c=10,45,3&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  await F(() => window.__menu('^Add-ons$'));
+  await page.waitForSelector('[data-addons="from-file"]', { timeout: 10000 });
+  await page.setInputFiles('[data-addons="file"]', { name: 'music.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(pack)) });
+  await page.waitForSelector('[data-addons="install"]', { timeout: 10000 });
+  await page.click('[data-addons="install"]');
+  await page.waitForSelector('[data-addon="music-pack"]', { timeout: 10000 });
+  await F(() => window.atlas.shell.sheet.close());
+  // Learn → Quiz: the grouped quiz under its heading, after the one with no group.
+  await F(() => window.atlas.learn.openQuizMenu());
+  await wait(500);
+  const qlist = await F(() => {
+    const head = [...document.querySelectorAll('.addon-group')].find((x) => x.textContent === 'Listening');
+    const ids = [...document.querySelectorAll('[data-addon-quiz^="music-pack:"]')].map((b) => b.dataset.addonQuiz);
+    return { head: !!head, after: head?.nextElementSibling?.dataset.addonQuiz ?? '', ids };
+  });
+  await page.click('[data-addon-quiz="music-pack:ear"]');
+  await wait(1600);
+  const q1 = await F(() => ({
+    q: document.querySelector('.addon-card .quiz-q')?.textContent ?? '',
+    music: document.querySelector('.addon-card [data-addon-music]')?.dataset.addonMusic ?? '',
+    rows: [...document.querySelectorAll('.addon-card .addon-listen-row')].map((r) => ({ label: r.querySelector('.quiz-opt')?.textContent ?? '', player: r.children.length > 1 })),
+  }));
+  await page.click('.addon-card [data-addon-opt="Bach"]');
+  await wait(500);
+  const q1a = await F(() => ({
+    fb: document.querySelector('.addon-card [data-addon-fb]')?.dataset.addonFb ?? '',
+    labels: [...document.querySelectorAll('.addon-card .addon-listen-row .quiz-opt')].map((b) => b.textContent),
+  }));
+  check(qlist.head && qlist.after === 'music-pack:ear' && qlist.ids[0] === 'music-pack:plain' && /Baroque/.test(q1.q) && q1.rows.length === 3 && q1.rows.every((r, k) => r.label === 'ABC'[k] && r.player)
+    && q1a.fb === 'ok' && q1a.labels.every((l) => /^[ABC] · (Bach|Chopin|Ravel)$/.test(l)),
+    `a pack's quizzes under their group ("Listening": ${qlist.ids.join(', ')}); a listening question: ${q1.rows.map((r) => r.label).join(' ')} each with a player, answered right, then ${q1a.labels.join(', ')}`);
+  // The quiz's music: its button turns it off, and on again (the tours' switch).
+  await page.click('.addon-card [data-addon-music]');
+  await wait(300);
+  const off = await F(() => ({ key: localStorage.getItem('atlas-addons:music'), btn: document.querySelector('.addon-card [data-addon-music]')?.dataset.addonMusic }));
+  await page.click('.addon-card [data-addon-music]');
+  await wait(300);
+  const on = await F(() => ({ key: localStorage.getItem('atlas-addons:music'), btn: document.querySelector('.addon-card [data-addon-music]')?.dataset.addonMusic }));
+  check(q1.music === 'on' && off.key === '0' && off.btn === 'off' && on.key === '1' && on.btn === 'on', `the quiz's music: a ♫ button (${q1.music}), turned off (${off.key}) and on again (${on.key})`);
+  await F(() => document.querySelector('.addon-card .icon-btn[aria-label="Close"]')?.click());
+  await wait(1200);
+  // Learn → Guided tours: the tour under its group; at its last stop, its quiz.
+  await F(() => window.atlas.learn.openTours());
+  await wait(500);
+  const tlist = await F(() => { const head = [...document.querySelectorAll('.addon-group')].find((x) => x.textContent === 'Lessons'); return { head: !!head, after: head?.nextElementSibling?.dataset.addonTour ?? '' }; });
+  await F(() => window.atlas.shell.sheet.close());
+  await F(() => { const a = window.atlas.addons; a.open.tour(a.live.get('music-pack'), 'lesson'); });
+  await wait(2200);
+  const first = await F(() => !!document.querySelector('.addon-card [data-addon-tour-quiz]'));
+  await page.click('.addon-card [data-addon-tour-next]');
+  await wait(2200);
+  const last = await F(() => document.querySelector('.addon-card [data-addon-tour-quiz]')?.dataset.addonTourQuiz ?? '');
+  if (last) await page.click('.addon-card [data-addon-tour-quiz]');
+  await wait(1600);
+  const started = await F(() => document.querySelector('.addon-card .quiz-q')?.textContent ?? '');
+  check(tlist.head && tlist.after === 'music-pack:lesson' && !first && last === 'ear' && /Baroque/.test(started),
+    `a pack's tours under their group ("Lessons"); "Test yourself" only at the last stop, and it starts the tour's quiz (${started})`);
+  await F(() => document.querySelector('.addon-card .icon-btn[aria-label="Close"]')?.click());
+  await wait(1200);
+  // A question whose clip starts by itself: its player shows it playing (Pause, the time running), not ▶ and 0:00
+  // (v0.59.1: the player was made before it was on the page and stopped listening), and a tap pauses it.
+  await F(() => window.atlas.learn.openQuizMenu());
+  await wait(500);
+  await page.click('[data-addon-quiz="music-pack:clip"]');
+  await wait(1800);
+  const clipOf = () => F(() => {
+    const w = document.querySelector('.addon-card .item-clip');
+    return { playing: !!w && (w.classList.contains('playing') || w.classList.contains('loading')), btn: w?.querySelector('.clip-play')?.getAttribute('aria-label') ?? '', time: w?.querySelector('.clip-time')?.textContent ?? '' };
+  });
+  const auto1 = await clipOf();
+  await wait(700);
+  const auto2 = await clipOf();
+  await page.click('.addon-card .clip-play');
+  await wait(300);
+  const paused = await clipOf();
+  check(auto1.playing && auto1.btn === 'Pause' && /^0:0[1-4] \/ 0:04$/.test(auto2.time) && auto2.time !== '0:00 / 0:04' && !paused.playing && paused.btn === 'Listen',
+    `a question's clip that starts by itself shows as playing (${auto1.btn}, ${auto1.time} → ${auto2.time}); a tap pauses it (${paused.btn})`);
+  check(!errors.length, `no page errors, music and listening${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+}
+
 // 69b. The sample pack from a link: #addon=<address> shows it before installing; it installs whole.
 {
   const { page, errors, ctx } = await open({ viewport: { width: 1000, height: 760 } }, `#addon=${encodeURIComponent(new URL('data/addons/sample.zip', url).href)}`);
@@ -8206,6 +8385,3432 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const live = await page.evaluate(() => window.atlas.addons.packs().map((l) => ({ id: l.id, q: l.pack.quizzes?.length ?? 0, t: l.pack.tours?.length ?? 0, s: l.pack.stories?.length ?? 0 })));
   check(pv.install && live.some((l) => l.id === 'mundora-sample' && l.q && l.t && l.s), `a link #addon=… shows the sample pack before installing, and it installs (${pv.text.replace(/\s+/g, ' ').slice(0, 80)}…)`);
   check(!errors.length, `no page errors, an add-on from a link${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+}
+
+
+// 70. The telescope companion (v0.60.0), on a phone in Madrid on the night of 30 November 2026. Tonight's sky's
+// deep-sky list (2,600 objects: by kind, by what you observe with, tonight or up now, a search); the Find it guide for
+// M31 (where it is now, every second; a star-hop from a bright star and its chart turned three ways; its height
+// through the night; the eyepiece; the pointing table on round minutes); "I saw it" in the log, with the First light
+// badge and the Messier count; My telescope (a 200 mm Dobsonian: ×48 with the 25 mm); night-vision red light; the
+// coming events and the craters on the terminator; the cloud forecast only when allowed, asking with the place rounded
+// to a tenth of a degree (Open-Meteo answered by the test); the phone's compass steering to the target and its
+// correction; the sky view zoomed on NGC 891 with the telescope's circles, the middle's coordinates and "My sky"; Your sky
+// (Madrid's centre a city sky by the towns' estimate; what a moonless night and a dark site add; darker skies nearby
+// and planning from one; the sky set by hand, by a count of stars at night, and back to the estimate); Spanish.
+{
+  const tz = { ...devices['Pixel 7'], locale: 'en-GB', timezoneId: 'Europe/Madrid', permissions: ['accelerometer', 'gyroscope', 'magnetometer'] };
+  const sc = await open(tz, '#p=globe&l=political&c=-3.7,40.4,1.1&lang=en');
+  const p = sc.page;
+  const asked = [];
+  await p.route('**/api.open-meteo.com/**', (route) => {
+    asked.push(route.request().url());
+    const t0 = Date.parse('2026-11-30T12:00:00Z'), hours = 36, k = [...Array(hours).keys()];
+    const iso = (i) => new Date(t0 + i * 3600e3).toISOString().slice(0, 13) + ':00';
+    route.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify({ hourly: {
+      time: k.map(iso), cloud_cover: k.map((i) => (i >= 10 && i <= 14 ? 5 : 80)), cloud_cover_low: k.map(() => 10), cloud_cover_high: k.map(() => 10),
+      relative_humidity_2m: k.map(() => 70), temperature_2m: k.map(() => 3), dew_point_2m: k.map(() => 2), wind_speed_10m: k.map(() => 2), wind_speed_250hPa: k.map(() => 15), visibility: k.map(() => 40000) } }) });
+  });
+  const jd = Date.parse('2026-11-30T21:30:00Z') / 86400000 + 2440587.5;
+  await p.evaluate((jd) => window.atlas.tonight.open({ lon: -3.7, lat: 40.42, label: 'Madrid', jd }), jd);
+  await p.waitForFunction(() => window.atlas.tonight.info.targets.length > 0, null, { timeout: 20000 }).catch(() => {});
+  await p.waitForTimeout(800);
+  const rows = () => p.evaluate(() => [...document.querySelectorAll('.scope-row')].map((r) => ({ id: r.dataset.target, desc: r.querySelector('.mode-desc')?.textContent ?? '' })));
+  const all = await rows();
+  await p.click('[data-scope-type="galaxy"]'); await p.waitForTimeout(300);
+  const gal = await rows();
+  await p.click('[data-scope-type="all"]'); await p.click('[data-scope-using="eye"]'); await p.waitForTimeout(300);
+  const eye = await rows();
+  await p.click('[data-scope-mode="now"]'); await p.waitForTimeout(300);
+  const now = await p.evaluate(() => [...document.querySelectorAll('.scope-when')].map((x) => x.textContent ?? ''));
+  await p.click('[data-scope-using="mine"]'); await p.click('[data-scope-mode="tonight"]');
+  await p.fill('[data-scope="search"]', 'NGC 891'); await p.waitForTimeout(300);
+  const found = await rows();
+  await p.fill('[data-scope="search"]', ''); await p.waitForTimeout(200);
+  check(all.length === 12 && all.some((r) => r.id === 'M31') && all.some((r) => r.id === 'M45') && gal.length >= 6 && gal.every((r) => /galax/i.test(r.desc))
+    && eye.some((r) => r.id === 'M45') && eye.length < 12 + 99 && now.length > 0 && now.every((x) => /^Now \d+° up/.test(x)) && found.some((r) => r.id === 'NGC 891'),
+    `the deep-sky list: ${all.map((r) => r.id).slice(0, 6).join(', ')}…; ${gal.length} galaxies; by eye ${eye.map((r) => r.id).slice(0, 5).join(', ')}…; up now "${now[0]}"; the search finds NGC 891`);
+  // Find it: M31.
+  await p.click('.scope-row[data-target="M31"]');
+  await p.waitForFunction(() => window.atlas.tonight.info.guide === 'M31' && window.atlas.tonight.info.hop > 0, null, { timeout: 20000 }).catch(() => {});
+  await p.waitForTimeout(600);
+  const live0 = await p.evaluate(() => window.atlas.tonight.info.live);
+  await p.waitForTimeout(2200);
+  const g = await p.evaluate(() => {
+    const c = document.querySelector('[data-guide="chart"]'), d = c?.getContext('2d')?.getImageData(0, 0, c.width, c.height).data;
+    let ink = 0; if (d) for (let k = 0; k < d.length; k += 16) if (d[k] + d[k + 1] + d[k + 2] > 300) ink++;
+    return { live: window.atlas.tonight.info.live, hop: window.atlas.tonight.info.hop, title: document.querySelector('.sheet-title-text')?.textContent ?? '', alt: document.querySelector('.scope-alt')?.textContent ?? '',
+      say: document.querySelector('.scope-say')?.textContent ?? '', coords: document.querySelector('.scope-coords')?.textContent ?? '', steps: [...document.querySelectorAll('.scope-steps li')].map((x) => x.textContent ?? ''), ink,
+      times: [...document.querySelectorAll('.scope-tr:not(.scope-th) span:first-child')].map((x) => x.textContent ?? '') };
+  });
+  check(g.title === 'Find it' && g.live >= live0 + 2 && /°/.test(g.alt) && /Face the (north|south|east|west)/.test(g.say) && /Right ascension 0h 4\dm/.test(g.coords) && /Declination \+41°/.test(g.coords)
+    && g.hop >= 2 && /^Start at \S/.test(g.steps[0]) && g.steps.some((x) => /Andromeda Galaxy is [\d.]+°/.test(x)) && g.ink > 40 && g.times.length > 10 && g.times.every((x) => /:[0-5][05]$/.test(x)),
+    `Find it for M31: ${g.alt} up, "${g.say}"; ${g.coords.slice(0, 60)}…; updated ${g.live - live0}× in 2 s; ${g.hop} stars: "${g.steps[0].slice(0, 60)}…"; the table every 5 min: ${g.times.slice(0, 3).join(', ')}…`);
+  // The chart turned three ways, and the table every minute.
+  await p.click('[data-chart="finder"]'); await p.waitForTimeout(250); const c1 = await p.evaluate(() => document.querySelector('[data-guide="chart"]').toDataURL().length);
+  await p.click('[data-chart="eyepiece"]'); await p.waitForTimeout(250); const c2 = await p.evaluate(() => document.querySelector('[data-guide="chart"]').toDataURL().length);
+  await p.click('[data-step="1"]'); await p.waitForTimeout(250);
+  const n1 = await p.evaluate(() => document.querySelectorAll('.scope-tr:not(.scope-th)').length);
+  check(c1 !== c2 && n1 > g.times.length * 3, `the chart in the finder and in the eyepiece differ; minute by minute: ${n1} rows`);
+  // I saw it: the log, the badge, the count.
+  await p.click('[data-guide="saw"]'); await p.click('[data-rating="3"]'); await p.fill('[data-guide="notes"]', 'Core and dust lane');
+  await p.click('[data-guide="save-log"]');
+  await p.waitForTimeout(600);
+  const logged = await p.evaluate(() => ({ toast: document.querySelector('.toast')?.textContent ?? '', log: JSON.parse(localStorage.getItem('atlas-globe:observing') || '{}'), prog: JSON.parse(localStorage.getItem('atlas-globe:progress') || '{}') }));
+  check(logged.log.log?.M31?.[0]?.notes === 'Core and dust lane' && logged.log.log.M31[0].rating === 3 && logged.prog.badges?.['sky-first'] && (logged.prog.seen?.sky ?? []).includes('m:31') && /First light/.test(logged.toast),
+    `"I saw it" logs M31 (★★★, notes kept) and earns ${logged.toast.replace(/\s+/g, ' ').slice(0, 60)}`);
+  // My telescope: a 200 mm Dobsonian.
+  await p.evaluate(() => window.atlas.tonight.go({ k: 'gear' }));
+  await p.waitForSelector('[data-gear="preset"]');
+  await p.selectOption('[data-gear="preset"]', 'd200'); await p.waitForTimeout(300);
+  const gear = await p.evaluate(() => ({ eps: [...document.querySelectorAll('.scope-ep-out')].map((x) => x.textContent ?? ''), scope: JSON.parse(localStorage.getItem('atlas-globe:telescope') || '{}').scope }));
+  check(gear.scope?.aperture === 200 && gear.scope.focal === 1200 && gear.eps.some((x) => /^×48 · 1\.0\d° of sky/.test(x)), `My telescope: a ${gear.scope?.aperture} mm f/${gear.scope?.focal / gear.scope?.aperture}; "${gear.eps[1]}"`);
+  // The log page.
+  await p.evaluate(() => window.atlas.tonight.go({ k: 'log' }));
+  await p.waitForSelector('[data-prog="messier"]', { timeout: 10000 }).catch(() => {});
+  const lg = await p.evaluate(() => ({ m: document.querySelector('[data-prog="messier"]')?.textContent ?? '', entries: document.querySelectorAll('.scope-entry').length, badge: document.querySelector('.scope-badge.on')?.textContent ?? '' }));
+  check(/1 \/ 110/.test(lg.m) && lg.entries === 1 && /First light/.test(lg.badge), `the observing log: Messier ${lg.m.replace(/\D+/g, ' ').trim()}, ${lg.entries} entry, "${lg.badge}"`);
+  // Your sky: the estimate in Tonight's sky.
+  await p.evaluate(() => window.atlas.tonight.go({ k: 'main' }));
+  await p.waitForSelector('[data-scope="sky-box"]', { timeout: 10000 }).catch(() => {});
+  await p.waitForTimeout(300);
+  const yb = await p.evaluate(() => {
+    const c = document.querySelector('[data-sky="night"]'), d = c?.getContext('2d')?.getImageData(0, 0, c.width, c.height).data;
+    let ink = 0; if (d) for (let k = 0; k < d.length; k += 16) if (d[k + 2] > 180 && d[k] < 200) ink++;
+    const i = window.atlas.tonight.info;
+    return { kind: i.sky, sqm: i.sqm, moonAlt: i.moonAlt, head: document.querySelector('[data-scope="sky-box"] .scope-skyhead')?.textContent ?? '', src: document.querySelector('[data-scope="sky-box"] > .muted')?.textContent ?? '',
+      lines: [...document.querySelectorAll('[data-scope="sky-box"] .scope-skybox p')].map((x) => x.textContent ?? ''), pill: document.querySelector('[data-tonight="sky"]')?.textContent ?? '', ink };
+  });
+  check(yb.kind === 'city' && yb.sqm < 18.6 && /^City sky · Bortle [89] · 1[78]\.\d mag\/arcsec² · stars to magnitude [34]\.\d overhead/.test(yb.head) && /inside the lights of Madrid/.test(yb.src) && yb.pill === 'City sky'
+    && yb.lines.some((x) => /^At \d+:\d\d: stars to magnitude \d\.\d overhead\./.test(x)) && yb.lines.some((x) => /^Darkest from /.test(x)) && (yb.moonAlt < 3 || yb.lines.some((x) => /The Moon makes the sky [\d.]+ times brighter/.test(x))) && yb.ink > 20,
+    `Your sky in Madrid's centre: "${yb.head}"; ${yb.src}; ${yb.lines.join(' ')}`);
+  // Its page: what a moonless night and a dark site add, darker skies, tips.
+  await p.click('[data-tonight="sky"]');
+  await p.waitForFunction(() => document.querySelectorAll('[data-reach]').length === 3, null, { timeout: 20000 }).catch(() => {});
+  const yp = await p.evaluate(() => ({ title: document.querySelector('.sheet-title-text')?.textContent ?? '', reach: [...document.querySelectorAll('[data-reach]')].map((x) => (x.querySelector('.muted')?.textContent ?? '').split(' / ').map(Number)),
+    darker: [...document.querySelectorAll('.scope-darker')].map((x) => x.textContent ?? ''), tips: [...document.querySelectorAll('[data-sky="tips"] li')].map((x) => x.textContent ?? ''), found: window.atlas.tonight.info.darker }));
+  const [rn, rm, rd] = yp.reach.map((x) => x[0]);
+  check(yp.title === 'Your sky' && yp.reach.length === 3 && rn <= rm && rm <= rd && rd > rn + 5 && yp.reach[0][1] > 40 && yp.found >= 1 && yp.darker.length >= 2 && yp.darker.every((x) => /^About \d+ km to the [a-z-]+: (Suburban sky \(Bortle [56]\)|Countryside sky \(Bortle [34]\)|Truly dark sky \(Bortle [12]\))\./.test(x))
+    && yp.tips.length >= 5 && yp.tips.some((x) => /shadow of a wall/.test(x)) && yp.tips.some((x) => /UHC or OIII/.test(x)),
+    `the Your sky page: Messier objects that show well ${rn}, without the Moon ${rm}, under a dark sky ${rd} of ${yp.reach[0][1]}; ${yp.darker.map((x) => x.replace('Plan from there', '')).join(' ')}; ${yp.tips.length} tips`);
+  // Set by hand, then back to the estimate.
+  await p.click('[data-sky-set="rural"]'); await p.waitForTimeout(300);
+  const set1 = await p.evaluate(() => ({ kind: window.atlas.tonight.info.sky, src: document.querySelector('[data-sky="source"]')?.textContent ?? '', skies: JSON.parse(localStorage.getItem('atlas-globe:telescope') || '{}').skies ?? [] }));
+  await p.click('[data-sky="estimate"]'); await p.waitForTimeout(300);
+  const set2 = await p.evaluate(() => ({ kind: window.atlas.tonight.info.sky, skies: JSON.parse(localStorage.getItem('atlas-globe:telescope') || '{}').skies ?? [] }));
+  check(set1.kind === 'rural' && /^Set by you on /.test(set1.src) && set1.skies.length === 1 && set1.skies[0].sqm === 20.8 && set1.skies[0].how === 'kind' && set2.kind === 'city' && set2.skies.length === 0,
+    `the sky set by hand for this place (${set1.kind}, kept as ${set1.skies[0]?.sqm}), then back to the estimate (${set2.kind})`);
+  // Plan from a darker place, then back to Madrid.
+  await p.click('[data-sky="go-darker"]'); await p.waitForTimeout(600);
+  const moved = await p.evaluate(() => ({ place: window.atlas.tonight.info.place, kind: window.atlas.tonight.info.sky, view: window.atlas.tonight.info.view }));
+  check(moved.view === 'main' && moved.place && Math.hypot(moved.place.lon + 3.7, moved.place.lat - 40.42) > 0.1 && moved.kind !== 'city', `"Plan from there" moves Tonight's sky to ${moved.place?.lon}, ${moved.place?.lat}: a ${moved.kind} sky`);
+  await p.evaluate((jd) => window.atlas.tonight.open({ lon: -3.7, lat: 40.42, label: 'Madrid', jd }), jd);
+  await p.waitForTimeout(500);
+  // Red light.
+  await p.evaluate(() => window.atlas.tonight.go({ k: 'main' }));
+  await p.click('[data-tonight="red"]'); await p.waitForTimeout(200);
+  const red = await p.evaluate(() => ({ on: document.documentElement.classList.contains('red-light'), layer: !!document.getElementById('red-light') && !document.getElementById('red-light').hidden }));
+  // What the eye sees: red where the panel's text is, black where the night is (not one red sheet).
+  const shot = await p.screenshot({ type: 'png' });
+  const redPx = await p.evaluate(async (b64) => {
+    const img = new Image(); img.src = `data:image/png;base64,${b64}`; await img.decode();
+    const c = document.createElement('canvas'); c.width = img.width; c.height = img.height; const x = c.getContext('2d'); x.drawImage(img, 0, 0);
+    const d = x.getImageData(0, 0, c.width, c.height).data; let dark = 0, red = 0, other = 0;
+    for (let k = 0; k < d.length; k += 16) { if (d[k] < 40 && d[k + 1] < 30) dark++; else if (d[k + 1] < 30 && d[k + 2] < 30) red++; else other++; }
+    return { dark, red, other };
+  }, shot.toString('base64'));
+  await p.click('[data-tonight="red"]'); await p.waitForTimeout(200);
+  const redOff = await p.evaluate(() => document.documentElement.classList.contains('red-light'));
+  check(red.on && red.layer && !redOff && redPx.dark > redPx.red * 0.2 && redPx.red > 0 && redPx.other < (redPx.dark + redPx.red) * 0.02,
+    `red light: only reds and darks on the screen (${redPx.red} red, ${redPx.dark} dark, ${redPx.other} other samples), and it goes again`);
+  // Events and the Moon's terminator.
+  await p.waitForFunction(() => window.atlas.tonight.info.events > 0, null, { timeout: 20000 }).catch(() => {});
+  const ev = await p.evaluate(() => ({ n: window.atlas.tonight.info.events, kinds: [...document.querySelectorAll('.scope-event')].map((x) => x.dataset.event), term: window.atlas.tonight.info.terminator }));
+  check(ev.n >= 3 && ev.kinds.includes('conjunction') && ev.term.length >= 6, `coming up: ${ev.kinds.join(', ')}; on the terminator: ${ev.term.slice(0, 4).join(', ')}…`);
+  // The forecast: nothing asked until allowed; then the place rounded.
+  const before = asked.length;
+  await p.click('[data-scope="forecast-on"]');
+  await p.waitForFunction(() => window.atlas.tonight.info.forecast === 'shown', null, { timeout: 15000 }).catch(() => {});
+  const fc = await p.evaluate(() => ({ state: window.atlas.tonight.info.forecast, bars: document.querySelectorAll('.scope-fc-h').length, text: document.querySelector('.scope-forecast')?.textContent ?? '' }));
+  check(before === 0 && asked.length === 1 && /latitude=40\.4&longitude=-3\.7&/.test(asked[0]) && fc.state === 'shown' && fc.bars > 5 && /Clearest: /.test(fc.text) && /Dew likely/.test(fc.text),
+    `the forecast asks only once allowed, for latitude 40.4, longitude −3.7: ${fc.bars} hours, "${(fc.text.match(/Clearest: [^.]+\./) ?? [''])[0]}"`);
+  // The phone points the way.
+  await p.evaluate(() => window.atlas.tonight.go({ k: 'guide', id: 'M31' }));
+  await p.waitForFunction(() => window.atlas.tonight.info.guide === 'M31', null, { timeout: 15000 }).catch(() => {});
+  await p.click('[data-guide="phone"]'); await p.waitForTimeout(300);
+  const aim = async (alt, az) => { for (let k = 0; k < 25; k++) await p.evaluate(([alt, az]) => window.dispatchEvent(Object.assign(new Event('deviceorientationabsolute'), { alpha: (360 - az) % 360, beta: 90 + alt, gamma: 0, absolute: true })), [alt, az]); await p.waitForTimeout(150); return p.evaluate(() => document.querySelector('[data-guide="steer"]')?.textContent ?? ''); };
+  const tgt = await p.evaluate(() => { const t = document.querySelector('.scope-alt')?.textContent, a = document.querySelector('.scope-az')?.textContent; return [parseFloat(t), parseFloat(a)]; });
+  const off = await aim(tgt[0] - 10, tgt[1] - 30), on = await aim(tgt[0], tgt[1]);
+  check(/turn right 3\d°/.test(off) && /raise 1\d°/.test(off) && /On target/.test(on), `pointing the phone 30° left and 10° low: "${off.slice(0, 40)}"; on it: "${on.slice(0, 30)}"`);
+  // The sky view zoomed on NGC 891, with the circles.
+  await p.evaluate(() => window.atlas.tonight.go({ k: 'guide', id: 'NGC 891' }));
+  await p.waitForFunction(() => window.atlas.tonight.info.guide === 'NGC 891', null, { timeout: 15000 }).catch(() => {});
+  await p.click('[data-guide="sky"]');
+  await p.waitForFunction(() => window.atlas.sky.info.open, null, { timeout: 15000 }).catch(() => {});
+  await p.waitForTimeout(1200);
+  await p.click('[data-sky="circles"]'); await p.waitForTimeout(500);
+  const sk = await p.evaluate(() => ({ readout: document.querySelector('[data-sky="readout"]')?.textContent ?? '' }));
+  check(/RA 2h 2[23]m/.test(sk.readout) && /Dec \+42° /.test(sk.readout) && /[0-9.]+° across/.test(sk.readout), `the sky view on NGC 891: "${sk.readout}"`);
+  // "My sky": the sky view shows only the stars Madrid's lights let through, under their glow.
+  const lim0 = await p.evaluate(() => window.atlas.sky.info.limit);
+  await p.click('[data-sky="real"]'); await p.waitForTimeout(400);
+  const lim1 = await p.evaluate(() => window.atlas.sky.info.limit);
+  await p.click('[data-sky="real"]'); await p.waitForTimeout(200);
+  check(lim0 >= 6 && lim1 < lim0 - 2, `"My sky" in the sky view from Madrid's centre: stars to magnitude ${lim1} instead of ${lim0}`);
+  // A count of stars, at night: eight charts of a pattern high up, fewer stars to more; the pick kept for the place.
+  await p.clock.setFixedTime(new Date('2026-11-30T21:30:00Z'));
+  await p.evaluate(() => window.atlas.sky.close());
+  await p.evaluate((jd) => window.atlas.tonight.open({ lon: -3.7, lat: 40.42, label: 'Madrid', jd }, { k: 'sky' }), jd);
+  await p.waitForSelector('[data-sky="count-open"]', { timeout: 10000 }).catch(() => {});
+  await p.click('[data-sky="count-open"]');
+  await p.waitForFunction(() => document.querySelectorAll('.scope-countpick').length === 8, null, { timeout: 15000 }).catch(() => {});
+  await p.waitForTimeout(400);
+  const cnt = await p.evaluate(() => {
+    const ink = (c) => { const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let n = 0; for (let k = 0; k < d.length; k += 4) if (d[k] > 150 && d[k + 2] > 150) n++; return n; };
+    const cs = [...document.querySelectorAll('.scope-countchart')];
+    return { n: cs.length, first: cs[0] ? ink(cs[0]) : 0, last: cs[7] ? ink(cs[7]) : 0, text: document.querySelector('[data-sky="count"] p')?.textContent ?? '', tests: window.atlas.tonight.info.skyTest };
+  });
+  await p.click('[data-count="5"]'); await p.waitForTimeout(400);
+  const counted = await p.evaluate(() => ({ kind: window.atlas.tonight.info.sky, sqm: window.atlas.tonight.info.sqm, src: document.querySelector('[data-sky="source"]')?.textContent ?? '', skies: JSON.parse(localStorage.getItem('atlas-globe:telescope') || '{}').skies ?? [] }));
+  check(cnt.n === 8 && cnt.tests >= 1 && cnt.last > cnt.first * 1.5 && /^Away from lights, .* Find \S/.test(cnt.text) && counted.skies[0]?.how === 'stars' && /^Counted by you with the stars on /.test(counted.src) && counted.sqm > 18.5 && counted.sqm < 21,
+    `a star count: ${cnt.n} charts (${cnt.first} → ${cnt.last} lit pixels); "${cnt.text.slice(0, 90)}…"; stars to 5 there make the sky ${counted.sqm} here (${counted.kind})`);
+  await p.clock.resume().catch(() => {});
+  check(!sc.errors.length, `the telescope companion: no page errors${sc.errors.length ? ': ' + sc.errors.join(' | ') : ''}`);
+  await sc.ctx.close();
+  // In Spanish.
+  const es = await open({ ...tz, locale: 'es-MX' }, '#p=globe&l=political&c=-3.7,40.4,1.1&lang=es');
+  await es.page.evaluate((jd) => window.atlas.tonight.open({ lon: -3.7, lat: 40.42, label: 'Madrid', jd }, { k: 'guide', id: 'M57' }), jd);
+  await es.page.waitForFunction(() => window.atlas.tonight.info.guide === 'M57', null, { timeout: 15000 }).catch(() => {});
+  await es.page.waitForTimeout(800);
+  const esT = await es.page.evaluate(() => ({ title: document.querySelector('.sheet-title-text')?.textContent ?? '', name: document.querySelector('.scope-name')?.textContent ?? '', say: document.querySelector('.scope-say')?.textContent ?? '' }));
+  check(esT.title === 'Encuéntralo' && /Anillo/.test(esT.name) && /Mira hacia|horizonte/.test(esT.say), `in Spanish: "${esT.title}", ${esT.name}; "${esT.say}"`);
+  await es.page.evaluate(() => window.atlas.tonight.go({ k: 'sky' }));
+  await es.page.waitForTimeout(500);
+  const esS = await es.page.evaluate(() => ({ title: document.querySelector('.sheet-title-text')?.textContent ?? '', head: document.querySelector('.scope-skyhead')?.textContent ?? '', src: document.querySelector('[data-sky="source"]')?.textContent ?? '' }));
+  check(esS.title === 'Tu cielo' && /^Cielo de ciudad · Bortle \d/.test(esS.head) && /luces de Madrid/.test(esS.src), `Tu cielo: "${esS.head}"; ${esS.src}`);
+  check(!es.errors.length, `the telescope companion in Spanish: no page errors${es.errors.length ? ': ' + es.errors.join(' | ') : ''}`);
+  await es.ctx.close();
+}
+
+// 71. Light pollution and asteroids passing close (v0.61.0), on a phone in Madrid on the night of 30 November 2026. The
+// Light pollution filter: Madrid's centre a city sky (Bortle 8 or 9), the Namib a truly dark one (Bortle 1); Your sky
+// reads the map (17.4–17.8 mag/arcsec² in Madrid) and its "Light pollution map" button turns the filter on and steps
+// aside. The asteroids: the next three in Tonight's sky; the page of all of them, those closer than the Moon (Apophis
+// among them) and those seen from Madrid; Apophis seen by eye on 13 April 2029; its path across the sky from Madrid with
+// the times on it and Apophis on it 39,000 km away; its flyby round the Earth in the space view (Tonight's sky closes,
+// the view zooms out, time plays, the distance in the bar comes down); the close ones among the coming events; Spanish.
+{
+  const tz = { ...devices['Pixel 7'], locale: 'en-GB', timezoneId: 'Europe/Madrid' };
+  const sc = await open(tz, '#p=globe&l=political&c=-3.7,40.4,1.1&lang=en');
+  const p = sc.page;
+  // The filter, and what a tap on it says.
+  await p.evaluate(() => window.atlas.app.setStack(['political', 'lightpollution']));
+  await p.waitForTimeout(2500);
+  const lp = await p.evaluate(() => {
+    const app = window.atlas.app, L = app.registry.get('lightpollution'), inst = app.instance('lightpollution');
+    const read = (lon, lat) => (L.pick(lon, lat, inst, 'en') ?? []).map((r) => `${r.label}: ${r.value}`).join(' | ');
+    return { on: app.isActive('lightpollution'), madrid: read(-3.70, 40.42), namib: read(15.3, -24.7) };
+  });
+  check(lp.on && /Bortle [89]/.test(lp.madrid) && /City sky|Inner-city|city/i.test(lp.madrid) && /Bortle 1/.test(lp.namib) && /mag\/arcsec²/.test(lp.madrid),
+    `the Light pollution filter: Madrid "${lp.madrid}"; the Namib "${lp.namib}"`);
+  await p.evaluate(() => window.atlas.app.setStack(['political']));
+  // Your sky reads the map, and its button turns the filter on.
+  const jd = Date.parse('2026-11-30T21:30:00Z') / 86400000 + 2440587.5;
+  await p.evaluate((jd) => window.atlas.tonight.open({ lon: -3.7, lat: 40.42, label: 'Madrid', jd }), jd);
+  await p.waitForFunction(() => window.atlas.tonight.info.sqm > 0 && window.atlas.tonight.info.neo > 0, null, { timeout: 20000 }).catch(() => {});
+  await p.waitForTimeout(800);
+  const ys = await p.evaluate(() => ({ sqm: window.atlas.tonight.info.sqm, kind: window.atlas.tonight.info.sky, neo: window.atlas.tonight.info.neo,
+    rows: [...document.querySelectorAll('[data-scope="neo"] [data-neo]')].map((r) => r.innerText.replace(/\s+/g, ' ')) }));
+  check(ys.sqm >= 17.2 && ys.sqm <= 18.0 && ys.kind === 'city', `Your sky in Madrid's centre from the map: ${ys.sqm} mag/arcsec², ${ys.kind}`);
+  check(ys.neo === 3 && ys.rows.length === 3 && ys.rows.every((r) => /\d{4}/.test(r) && /km/.test(r) && /across/.test(r) && /km\/s/.test(r)),
+    `the next asteroids passing close: ${ys.rows.map((r) => r.slice(0, 70)).join(' / ')}`);
+  await p.evaluate(() => window.atlas.tonight.go({ k: 'sky' }));
+  await p.waitForSelector('[data-scope="sky"] [data-sky="map"]', { timeout: 10000 }).catch(() => {});
+  await p.click('[data-scope="sky"] [data-sky="map"]');
+  await p.waitForTimeout(1500);
+  const mp = await p.evaluate(() => ({ on: window.atlas.app.isActive('lightpollution'), open: window.atlas.tonight.isOpen, toast: document.querySelector('.toast')?.textContent ?? '' }));
+  check(mp.on && !mp.open && /light pollution map/i.test(mp.toast), `"Light pollution map" turns the filter on and steps aside: "${mp.toast}"`);
+  await p.evaluate(() => window.atlas.app.setStack(['political']));
+  // All of them, closer than the Moon, seen from here.
+  await p.evaluate((jd) => window.atlas.tonight.open({ lon: -3.7, lat: 40.42, label: 'Madrid', jd }, { k: 'neo' }), jd);
+  await p.waitForFunction(() => document.querySelectorAll('[data-scope="neo-all"] [data-neo]').length > 0, null, { timeout: 20000 }).catch(() => {});
+  const all = await p.evaluate(() => ({ n: document.querySelectorAll('[data-scope="neo-all"] [data-neo]').length, more: !document.querySelector('[data-tonight="neo-more"]')?.hidden, title: document.querySelector('.sheet-title-text')?.textContent ?? '',
+    note: document.querySelector('.scope-eventsview > p')?.textContent ?? '' }));
+  await p.click('[data-show="moon"]'); await p.waitForTimeout(400);
+  const moon = await p.evaluate(() => [...document.querySelectorAll('[data-scope="neo-all"] [data-neo]')].map((r) => ({ id: r.dataset.neo, name: r.querySelector('strong')?.textContent ?? '', text: r.innerText.replace(/\s+/g, ' ') })));
+  await p.click('[data-show="seen"]'); await p.waitForTimeout(1500);
+  const seen = await p.evaluate(() => [...document.querySelectorAll('[data-scope="neo-all"] [data-neo]')].map((r) => r.innerText.replace(/\s+/g, ' ')));
+  const apo = moon.find((r) => r.id === '99942');
+  check(all.title === 'Asteroids passing close' && all.n === 40 && all.more && /None of these passes can hit the Earth/.test(all.note)
+    && moon.length >= 5 && moon.every((r) => /closer than the Moon/.test(r.text)) && !!apo && apo.name === 'Apophis'
+    && /2029/.test(apo.text) && /38,000 km/.test(apo.text) && /By eye from a dark place: magnitude 3/.test(apo.text)
+    && seen.length >= 5 && seen.every((r) => /^☄️ .* (By eye|With binoculars|With a small telescope)/.test(r)),
+    `all ${all.n} shown (more to come); closer than the Moon: ${moon.map((r) => r.name).join(', ')}; "${apo?.text.slice(0, 150)}…"; ${seen.length} seen from Madrid`);
+  // Its path across the sky from Madrid.
+  await p.click('[data-show="moon"]'); await p.waitForTimeout(400);
+  await p.click('[data-neo="99942"] [data-neo-act="sky"]');
+  await p.waitForFunction(() => window.atlas.sky.info.open && window.atlas.sky.info.track?.segs > 0, null, { timeout: 20000 }).catch(() => {});
+  await p.waitForTimeout(800);
+  const tr = await p.evaluate(() => ({ t: window.atlas.sky.info.track, jd: window.atlas.sky.info.jd, frame: window.atlas.sky.info.frame }));
+  check(tr.t?.id === 'neo:99942' && tr.t.segs > 40 && tr.t.ticks >= 3 && tr.t.on && Math.abs(tr.t.km - 39400) < 1500 && tr.frame === 'horizon' && Math.abs(tr.jd - 2462240.366) < 0.2,
+    `Apophis across Madrid's sky on 13 April 2029: ${tr.t?.segs} stretches, ${tr.t?.ticks} times marked, on screen at (${Math.round(tr.t?.x)}, ${Math.round(tr.t?.y)}), ${tr.t?.km?.toLocaleString('en')} km away`);
+  // Its flyby round the Earth.
+  await p.evaluate(() => window.atlas.sky.close());
+  await p.evaluate((jd) => window.atlas.tonight.open({ lon: -3.7, lat: 40.42, label: 'Madrid', jd }, { k: 'neo' }), jd);
+  await p.waitForFunction(() => document.querySelectorAll('[data-scope="neo-all"] [data-neo]').length > 0, null, { timeout: 20000 }).catch(() => {});
+  await p.click('[data-show="moon"]'); await p.waitForTimeout(400);
+  await p.click('[data-neo="99942"] [data-neo-act="flyby"]');
+  await p.waitForFunction(() => window.atlas.around.info.flyby?.on, null, { timeout: 20000 }).catch(() => {});
+  await p.waitForTimeout(1000);
+  const f0 = await p.evaluate(() => ({ f: window.atlas.around.info.flyby, playing: window.atlas.around.info.playing, open: window.atlas.tonight.isOpen, on: window.atlas.around.info.on, bar: document.querySelector('[data-around="fly"]')?.textContent ?? '' }));
+  await p.waitForTimeout(3000);
+  const f1 = await p.evaluate(() => ({ f: window.atlas.around.info.flyby, bar: document.querySelector('[data-around="fly"]')?.textContent ?? '' }));
+  check(!f0.open && f0.on && f0.playing && f0.f?.id === '99942' && f0.f.on && !!f0.f.ca && f1.f.km < f0.f.km - 5000 && /^☄️Apophis: [\d,]+ km away \([\d.]+× the Moon’s distance\)/.test(f1.bar),
+    `the flyby round the Earth: Tonight's sky closed, time plays, ${Math.round(f0.f?.km ?? 0).toLocaleString('en')} → ${Math.round(f1.f?.km ?? 0).toLocaleString('en')} km; the bar "${f1.bar}"`);
+  await p.click('[data-around="fly-end"]'); await p.waitForTimeout(300);
+  const gone = await p.evaluate(() => ({ f: window.atlas.around.info.flyby, hidden: document.querySelector('[data-around="fly"]')?.hidden }));
+  check(gone.f === null && gone.hidden, 'its ✕ ends the flyby');
+  // The close ones among the coming events.
+  await p.evaluate((jd) => window.atlas.tonight.open({ lon: -3.7, lat: 40.42, label: 'Madrid', jd }, { k: 'events' }), jd);
+  await p.waitForFunction(() => window.atlas.tonight.info.events > 0, null, { timeout: 30000 }).catch(() => {});
+  await p.waitForTimeout(500);
+  const ev = await p.evaluate(() => [...document.querySelectorAll('.scope-event[data-event="asteroid"]')].map((r) => r.innerText.replace(/\s+/g, ' ')));
+  check(ev.length >= 1 && ev.every((r) => /^☄️ Asteroid \S.* passes the Earth/.test(r)), `coming up: ${ev.map((r) => r.slice(0, 80)).join(' / ')}`);
+  check(!sc.errors.length, `light pollution and asteroids: no page errors${sc.errors.length ? ': ' + sc.errors.join(' | ') : ''}`);
+  await sc.ctx.close();
+  // In Spanish.
+  const es = await open({ ...tz, locale: 'es-MX' }, '#p=globe&l=political&c=-3.7,40.4,1.1&lang=es');
+  await es.page.evaluate((jd) => window.atlas.tonight.open({ lon: -3.7, lat: 40.42, label: 'Madrid', jd }, { k: 'neo' }), jd);
+  await es.page.waitForFunction(() => document.querySelectorAll('[data-scope="neo-all"] [data-neo]').length > 0, null, { timeout: 20000 }).catch(() => {});
+  await es.page.click('[data-show="moon"]'); await es.page.waitForTimeout(400);
+  const esT = await es.page.evaluate(() => ({ title: document.querySelector('.sheet-title-text')?.textContent ?? '', apo: document.querySelector('[data-neo="99942"]')?.innerText.replace(/\s+/g, ' ') ?? '' }));
+  check(esT.title === 'Asteroides que pasan cerca' && /más cerca que la Luna/.test(esT.apo) && /A simple vista desde un lugar oscuro/.test(esT.apo), `in Spanish: "${esT.title}"; "${esT.apo.slice(0, 120)}…"`);
+  check(!es.errors.length, `light pollution and asteroids in Spanish: no page errors${es.errors.length ? ': ' + es.errors.join(' | ') : ''}`);
+  await es.ctx.close();
+}
+
+// 72. Two fixes from the phone (v0.61.1). Fill the map's countries of Western Europe on a phone: a tap in Switzerland
+// 18 px from Liechtenstein is Switzerland (it was Liechtenstein: a tiny country won within 26 px even on a bigger one),
+// and a tap on Liechtenstein is still Liechtenstein. The solar system's bar: played on from Mars and paused, then on the
+// Sun it no longer says "Mars round the Sun"; its ✕ goes back to now and puts the bar away, and it comes back the next
+// time the neighbourhood comes into view.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=8,47,1.4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const info = () => F(() => window.atlas.fill.info);
+  await F(() => window.atlas.fill.start({ cat: 'countries', scope: 'r:Western Europe' }));
+  await page.waitForFunction(() => window.atlas.fill.info.cur, null, { timeout: 30000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const askFor = async (id) => {
+    for (let k = 0; k < 12; k++) {
+      await page.waitForFunction(() => window.atlas.fill.info.cur, null, { timeout: 15000 }).catch(() => {});
+      const i = await info();
+      if (i.cur?.id === id) return true;
+      await F(() => { const f = window.atlas.fill; if (f.info.cur) { f.answer(f.info.cur.id); f.next(); } });
+      await page.waitForTimeout(150);
+    }
+    return false;
+  };
+  // A point in Switzerland 18 px west of Liechtenstein's western edge, at its middle's height.
+  const nearLie = () => F(() => {
+    const app = window.atlas.app, v = app.renderer.view, r = app.renderer.canvasRect();
+    const geom = app.data.best('50m').byId.get('LIE').feature.geometry;
+    const ring = geom.type === 'Polygon' ? geom.coordinates[0] : geom.coordinates[0][0];
+    const ps = ring.map((q) => v.project(q[0], q[1])).filter(Boolean);
+    const x = Math.min(...ps.map((p) => p[0])) - 18, y = ps.reduce((t, p) => t + p[1], 0) / ps.length;
+    const g = v.invert(x, y), m = app.data.meta.LIE, c = v.project(m.lx, m.ly);
+    return { x: r.left + x, y: r.top + y, under: g ? app.renderer.countryAt(g[0], g[1]) : null, lie: c && [r.left + c[0], r.top + c[1]] };
+  });
+  const askedChe = await askFor('CHE');
+  const pt = await nearLie();
+  await page.touchscreen.tap(pt.x, pt.y);
+  await page.waitForTimeout(400);
+  const che = await info();
+  const askedLie = await askFor('LIE');
+  const pt2 = await nearLie();
+  await page.touchscreen.tap(pt2.lie[0], pt2.lie[1]);
+  await page.waitForTimeout(400);
+  const lie = await info();
+  check(askedChe && pt.under === 'CHE' && che.ans?.id === 'CHE' && che.ans.ok && askedLie && lie.ans?.id === 'LIE' && lie.ans.ok,
+    `a tap in Switzerland 18 px from Liechtenstein is ${che.ans?.id ?? '—'}; a tap on Liechtenstein is ${lie.ans?.id ?? '—'}`);
+  await F(() => window.atlas.fill.stop());
+  await F(() => window.atlas.shell.sheet.close());
+  // The solar system's bar.
+  const fit = async () => { for (let k = 0; k < 2; k++) { await F(() => { const a = window.atlas.around, v = window.atlas.app.renderer.view; v.flyTo({ zoom: a.info.fitMoons }, 1); window.atlas.app.renderer.requestRender(); }); await page.waitForTimeout(700); } };
+  const bar = () => F(() => ({ hidden: document.querySelector('[data-around="bar"]')?.hidden, closed: window.atlas.around.info.closed, world: window.atlas.around.info.world, date: document.querySelector('[data-around="date"]')?.textContent ?? '',
+    orbit: document.querySelector('[data-around="orbit"]:not([hidden])')?.innerText.replace(/\n/g, ' / ') ?? '', playing: window.atlas.around.info.playing }));
+  await F(() => window.atlas.space.enter('mars'));
+  await page.waitForFunction(() => window.atlas.space.surface.id === 'mars', null, { timeout: 20000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  await fit();
+  await F(() => window.atlas.around.play(2)); await page.waitForTimeout(1500); await F(() => window.atlas.around.pause()); await page.waitForTimeout(300);
+  const onMars = await bar();
+  await F(() => window.atlas.space.enter('sun'));
+  await page.waitForFunction(() => window.atlas.space.surface.id === 'sun' && window.atlas.around.info.world === 'sun', null, { timeout: 20000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  await fit();
+  const onSun = await bar();
+  check(/^Mars round the Sun: \d+%/.test(onMars.orbit) && !onMars.hidden && onSun.world === 'sun' && !onSun.hidden && onSun.orbit === '' && onSun.date === onMars.date,
+    `paused on Mars: "${onMars.orbit.slice(0, 40)}…"; then on the Sun at the same moment (${onSun.date}): no orbit line`);
+  await page.tap('[data-around="close"]'); await page.waitForTimeout(400);
+  const closed = await bar();
+  await F(() => { const v = window.atlas.app.renderer.view; v.flyTo({ zoom: 1.4 }, 1); window.atlas.app.renderer.requestRender(); }); await page.waitForTimeout(900);
+  await fit();
+  const back = await bar();
+  check(closed.hidden && closed.closed && !closed.playing && back.closed === false && !back.hidden && back.date === 'Now',
+    `the bar's ✕ puts it away (back to now); zoomed in and out again, it is back: "${back.date}"`);
+  check(!errors.length, `the two fixes: no page errors${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+}
+
+// 73. Asteroids round the Earth (v0.62.0), on a phone. Tonight's sky's list says each asteroid's other close passes
+// (within 7.5 million km, 1900 to 2200, from JPL): Apophis last passed on 14 April 1998 and comes back in April 2051;
+// one with no other close pass says nothing of the kind. In the space view round the Earth, at a moment near Apophis's
+// pass it is drawn on its way, named with how far it is; a tap shows its card (closest, size, speed, last and next
+// close passes, how many) and the card's "See the flyby" plays it. The bar's ☄️ lists the next ones from the moment
+// shown. In Spanish.
+{
+  const tz = { ...devices['Pixel 7'], locale: 'en-GB', timezoneId: 'Europe/Madrid' };
+  const sc = await open(tz, '#p=globe&l=political&c=-3.7,40.4,1.1&lang=en');
+  const p = sc.page;
+  const jd = Date.parse('2026-11-30T21:30:00Z') / 86400000 + 2440587.5;
+  await p.evaluate((jd) => window.atlas.tonight.open({ lon: -3.7, lat: 40.42, label: 'Madrid', jd }, { k: 'neo' }), jd);
+  await p.waitForFunction(() => document.querySelectorAll('[data-scope="neo-all"] [data-neo]').length > 0, null, { timeout: 20000 }).catch(() => {});
+  await p.click('[data-show="moon"]'); await p.waitForTimeout(400);
+  const lone = await p.evaluate(async () => {
+    const d = await (await fetch('data/sky/neo.json')).json();
+    const ids = new Set(d.approaches.map((a) => a.id));
+    return [...ids].filter((id) => d.passes[id].length === 0);
+  });
+  const rows = await p.evaluate(() => Object.fromEntries([...document.querySelectorAll('[data-scope="neo-all"] [data-neo]')].map((r) => [r.dataset.neo, r.querySelector('[data-neo-hist]')?.textContent ?? ''])));
+  await p.click('[data-show="all"]'); await p.waitForTimeout(400);
+  const allRows = await p.evaluate(() => Object.fromEntries([...document.querySelectorAll('[data-scope="neo-all"] [data-neo]')].map((r) => [r.dataset.neo, r.querySelector('[data-neo-hist]')?.textContent ?? null])));
+  const noHist = Object.keys(allRows).filter((id) => lone.includes(id));
+  check(/Last close pass: 14 Apr 1998, 3\.6 million km/.test(rows['99942']) && /Next close pass: 20 Apr 2051/.test(rows['99942']) && /It comes back: 8 close passes between 1900 and 2200/.test(rows['99942'])
+    && noHist.length >= 1 && noHist.every((id) => allRows[id] === null),
+    `Apophis: "${rows['99942']}"; ${noHist.length} listed with no other close pass, and no such line (${noHist.slice(0, 3).join(', ')})`);
+  await p.evaluate(() => window.atlas.shell.sheet.close());
+  // Round the Earth, half a day before Apophis's closest approach.
+  const at = await p.evaluate(async () => {
+    const a = window.atlas.around, d = await (await fetch('data/sky/neo.json')).json(), apo = d.approaches.find((x) => x.id === '99942');
+    a.pause(); a['sim'] = apo.jd - 69.184 / 86400 - 0.3; a.pause();
+    const v = window.atlas.app.renderer.view; v.flyTo({ zoom: 1.1 }, 1); window.atlas.app.renderer.requestRender();
+    return apo.jd;
+  });
+  await p.waitForTimeout(800);
+  for (let k = 0; k < 3; k++) { await p.evaluate(() => { const a = window.atlas.around, v = window.atlas.app.renderer.view; v.flyTo({ zoom: a.info.fitMoons }, 1); window.atlas.app.renderer.requestRender(); }); await p.waitForTimeout(800); }
+  await p.waitForFunction(() => window.atlas.around.info.neo.some((x) => x.id === '99942'), null, { timeout: 15000 }).catch(() => {});
+  const drawn = await p.evaluate(() => ({ neo: window.atlas.around.info.neo, world: window.atlas.around.info.world, btn: !document.querySelector('[data-around="neo"]')?.hidden }));
+  const ap = drawn.neo.find((x) => x.id === '99942');
+  if (ap) { const r = await p.evaluate(() => { const r = window.atlas.app.renderer.canvasRect(); return [r.left, r.top]; }); await p.touchscreen.tap(r[0] + ap.x, r[1] + ap.y); }
+  await p.waitForTimeout(700);
+  const card = await p.evaluate(() => ({ title: document.querySelector('.card-title')?.textContent ?? '', body: document.querySelector('.card-body')?.innerText.replace(/\n+/g, ' / ') ?? '' }));
+  check(drawn.world === 'earth' && drawn.btn && !!ap && card.title === 'Apophis' && /Closest/.test(card.body) && /Last close pass/.test(card.body) && /1998/.test(card.body) && /Next close pass/.test(card.body) && /2051/.test(card.body) && /Close passes, 1900 to 2200/.test(card.body),
+    `round the Earth half a day before: Apophis drawn at (${Math.round(ap?.x ?? 0)}, ${Math.round(ap?.y ?? 0)}); its card "${card.title}": ${card.body.slice(0, 160)}…`);
+  await p.evaluate(() => { const b = [...document.querySelectorAll('.card-body .card-actions button')].find((x) => /See the flyby/.test(x.textContent ?? '')); b?.click(); });
+  await p.waitForTimeout(1500);
+  const fly = await p.evaluate(() => window.atlas.around.info.flyby);
+  check(fly?.id === '99942', `the card's "See the flyby" plays it (${fly?.id}, ${Math.round(fly?.km ?? 0).toLocaleString('en')} km)`);
+  await p.click('[data-around="fly-end"]').catch(() => {});
+  await p.click('[data-around="neo"]'); await p.waitForTimeout(800);
+  const list = await p.evaluate(() => ({ ids: window.atlas.around.info.neoList, title: document.querySelector('.card-title')?.textContent ?? '', links: [...document.querySelectorAll('.card-body .card-actions button')].map((x) => x.textContent ?? '').filter((t) => t.startsWith('☄️')) }));
+  check(list.title === 'Asteroids passing close' && list.ids.length === 6 && list.links.length === 6 && list.links.every((t) => /^☄️ \S.* · .*\d{4} · /.test(t)),
+    `the bar's ☄️: ${list.ids.length} from the moment shown, "${list.links.slice(0, 2).join('" / "')}" …`);
+  check(!sc.errors.length, `asteroids round the Earth: no page errors${sc.errors.length ? ': ' + sc.errors.join(' | ') : ''}`);
+  await sc.ctx.close();
+  // In Spanish.
+  const es = await open({ ...tz, locale: 'es-MX' }, '#p=globe&l=political&c=-3.7,40.4,1.1&lang=es');
+  await es.page.evaluate((jd) => window.atlas.tonight.open({ lon: -3.7, lat: 40.42, label: 'Madrid', jd }, { k: 'neo' }), jd);
+  await es.page.waitForFunction(() => document.querySelectorAll('[data-scope="neo-all"] [data-neo]').length > 0, null, { timeout: 20000 }).catch(() => {});
+  await es.page.click('[data-show="moon"]'); await es.page.waitForTimeout(400);
+  const esH = await es.page.evaluate(() => document.querySelector('[data-neo="99942"] [data-neo-hist]')?.textContent ?? '');
+  check(/Último paso cercano: 14 abr 1998/.test(esH) && /Vuelve una y otra vez: 8 pasos cercanos/.test(esH), `en español: "${esH}"`);
+  check(!es.errors.length, `asteroids in Spanish: no page errors${es.errors.length ? ': ' + es.errors.join(' | ') : ''}`);
+  await es.ctx.close();
+}
+
+// 74. Easier menus (v0.63.0), on a phone. Master the world opens on its decks with nothing played yet: eight cards,
+// each saying what it asks; a deck's page puts what to practise first (State capitals' country before Learn, Run and
+// Marathon; Capitals' regions and territories too), then Play, then the progress, with the settings folded away (and
+// remembered open once opened); "All decks" goes back. With two add-on packs, each menu (Master, Fill the map, Quiz,
+// Guided tours) has Mundora's part open and each pack's folded under its name, marked Custom; a pack opened is
+// remembered. A pack quiz of ten long questions: the card scrolls, each new question from its top, and the result's
+// Done can be reached. In Spanish.
+{
+  const mk = (id, name, icon, n) => ({
+    mundora: 1, id, version: '1.0.0', name: { en: name, es: `${name} ES` }, icon, languages: ['en', 'es'],
+    categories: [{ id: 'person', name: 'Person', color: '#e64980' }, { id: 'work', name: 'Work', color: '#7048e8' }],
+    items: [
+      { id: 'bach', name: 'Bach', cat: 'person', country: 'DEU', at: [12.37, 51.34] }, { id: 'mozart', name: 'Mozart', cat: 'person', country: 'AUT', at: [16.37, 48.21] },
+      { id: 'chopin', name: 'Chopin', cat: 'person', country: 'POL', at: [20.33, 52.27] }, { id: 'liszt', name: 'Liszt', cat: 'person', country: 'HUN', at: [19.04, 47.5] },
+      { id: 'w1', name: 'Goldberg Variations', cat: 'work', by: 'bach' }, { id: 'w2', name: 'Requiem', cat: 'work', by: 'mozart' },
+      { id: 'w3', name: 'Nocturnes', cat: 'work', by: 'chopin' }, { id: 'w4', name: 'Hungarian Rhapsodies', cat: 'work', by: 'liszt' },
+    ],
+    quizzes: [{ id: 'long', name: `${name} quiz`, questions: Array.from({ length: n }, (_, i) => ({ q: `Question ${i + 1}: which composer, born in a small town and known across Europe for a long life of music, wrote the Goldberg Variations?`, answer: 'Bach', wrong: ['Handel', 'Vivaldi', 'Telemann'], note: 'A long note about the piece and its composer. '.repeat(40) })) }],
+    tours: [{ id: 'trip', name: `${name} tour`, stops: [{ title: 'Vienna', text: 'A city of music.', at: [16.37, 48.21] }] }],
+    fills: [{ id: 'homes', name: 'Homelands', targets: [{ country: 'POL', item: 'chopin' }, { country: 'AUT', item: 'mozart' }] }],
+    decks: [{ id: 'works', name: 'Who wrote it?', generate: { from: { cat: 'work' }, show: 'name', ask: 'by' } }],
+  });
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const folds = () => F(() => Object.fromEntries([...document.querySelectorAll('.sheet:not([hidden]) .fold')].map((d) => [d.dataset.fold, d.open])));
+  const before = (a, b) => F(([a, b]) => { const x = document.querySelector(a), y = document.querySelector(b); return !!x && !!y && !!(x.compareDocumentPosition(y) & Node.DOCUMENT_POSITION_FOLLOWING); }, [a, b]);
+  // Master: the decks first.
+  await F(() => window.atlas.master.openPanel());
+  await wait(1200);
+  const list = await F(() => ({ page: document.querySelector('.mw-panel')?.dataset.page, title: [...document.querySelectorAll('.mw-panel .sec-title')].map((x) => x.textContent).join(),
+    cards: [...document.querySelectorAll('[data-master-deck]')].map((b) => `${b.dataset.masterDeck}: ${b.querySelector('.mode-desc')?.textContent ?? ''}`), folds: document.querySelectorAll('.mw-panel .fold').length }));
+  check(list.page === 'decks' && /Choose a deck/.test(list.title) && list.cards.length === 8 && /capitals: The capital of every country/.test(list.cards[0]) && /states: The capitals of states/.test(list.cards[3]) && list.folds === 0,
+    `Master the world, nothing played: "${list.title}", ${list.cards.length} decks, each saying what it asks ("${list.cards[0]}")`);
+  // State capitals: the country first, then Play, then the progress; the settings folded.
+  await page.tap('[data-master-deck="states"]');
+  await wait(1500);
+  const st = await F(() => ({ page: document.querySelector('.mw-panel')?.dataset.page, title: document.querySelector('[data-master="deck-title"]')?.textContent ?? '', secs: [...document.querySelectorAll('.mw-panel .sec-title')].map((x) => x.textContent),
+    settings: document.querySelector('[data-fold="master:settings"]')?.open, order: !!document.querySelector('[data-fold="master:settings"] [data-master="order"]') }));
+  const stOrder = [await before('[data-master="all-decks"]', '[data-master="deck-title"]'), await before('[data-master="deck-title"]', '[data-master="sscope"]'), await before('[data-master="sscope"]', '[data-master="mode-learn"]'),
+    await before('[data-master="mode-marathon"]', '[data-master="progress"]'), await before('[data-master="progress"]', '[data-fold="master:settings"]')];
+  check(st.page === 'deck' && /State capitals/.test(st.title) && st.secs.join('|') === 'What to practise|Play|Your progress' && stOrder.every(Boolean) && st.settings === false && st.order,
+    `State capitals' page: ${st.secs.join(' → ')}; the country before Learn (${stOrder.join(',')}); the settings folded`);
+  // Back to the decks, then Capitals: the regions and territories before Play.
+  await page.tap('[data-master="all-decks"]');
+  await wait(400);
+  const back = await F(() => ({ page: document.querySelector('.mw-panel')?.dataset.page, top: document.querySelector('.mw-panel').closest('.sheet-body')?.scrollTop ?? -1 }));
+  await page.tap('[data-master-deck="capitals"]');
+  await wait(1200);
+  const capOrder = [await before('[data-master="scope"]', '[data-master="mode-learn"]'), await before('[data-master="territories"]', '[data-master="mode-learn"]'), await before('[data-master="progress"]', '[data-master="your-world"]')];
+  check(back.page === 'decks' && back.top === 0 && capOrder.every(Boolean), `"All decks" goes back to the top of the list; Capitals: regions and territories before Play, Your world with the progress (${capOrder.join(',')})`);
+  // The settings, opened: remembered.
+  await page.tap('[data-fold="master:settings"] > summary');
+  await wait(300);
+  await F(() => window.atlas.shell.sheet.close());
+  await wait(300);
+  await F(() => window.atlas.master.openPanel());
+  await wait(1200);
+  const kept = await F(() => ({ page: document.querySelector('.mw-panel')?.dataset.page, open: document.querySelector('[data-fold="master:settings"]')?.open, saved: JSON.parse(localStorage.getItem('atlas-globe:folds') || '{}')['master:settings'] }));
+  check(kept.page === 'deck' && kept.open === true && kept.saved === true, `the settings opened stay open (${JSON.stringify(kept)})`);
+  await F(() => window.atlas.shell.sheet.close());
+  // Two packs.
+  for (const p of [mk('pack-a', 'Composers A', '🎻', 10), mk('pack-b', 'Composers B', '🎺', 2)]) {
+    await F(async (p) => { const a = window.atlas.addons; const pv = await a.read(new Blob([JSON.stringify(p)], { type: 'application/json' }), `${p.id}.json`); if (!pv.pack) throw new Error(JSON.stringify(pv.checked?.errors)); await a.install(pv); }, p).catch((e) => console.log(`note: install ${p.id}: ${e.message}`));
+  }
+  await F(() => window.atlas.master.openPanel());
+  await wait(1200);
+  // (The panel opens where it was left: Capitals' page, scrolled down to the settings; "All decks" is above.)
+  await F(() => window.__decks());
+  await wait(500);
+  const mf = await folds();
+  const mHead = await F(() => ({ tag: !!document.querySelector('[data-fold="master:pack:pack-a"] .fold-head .custom-tag'), name: document.querySelector('[data-fold="master:pack:pack-a"] .fold-title')?.textContent ?? '', sub: document.querySelector('[data-fold="master:pack:pack-a"] .fold-sub')?.textContent ?? '', mundora: document.querySelector('[data-fold="master:mundora"] [data-master-deck="capitals"]') !== null }));
+  await page.tap('[data-fold="master:pack:pack-b"] > summary');
+  await wait(300);
+  const mOpen = await F(() => { const r = document.querySelector('[data-fold="master:pack:pack-b"] [data-master-pack]')?.getBoundingClientRect(); return !!r && r.height > 0; });
+  await F(() => window.atlas.shell.sheet.close());
+  await wait(300);
+  await F(() => window.atlas.master.openPanel());
+  await wait(1200);
+  // (The panel opens where it was left: the list of decks.)
+  await F(() => window.__decks());
+  await wait(500);
+  const mf2 = await folds();
+  check(mf['master:mundora'] === true && mf['master:pack:pack-a'] === false && mf['master:pack:pack-b'] === false && mHead.tag && /Composers A/.test(mHead.name) && /1 deck/.test(mHead.sub) && mHead.mundora && mOpen && mf2['master:pack:pack-b'] === true && mf2['master:pack:pack-a'] === false,
+    `Master with two packs: Mundora's decks open, each pack folded under its name (“${mHead.name}”, ${mHead.sub}); Composers B opened and remembered (${JSON.stringify(mf2)})`);
+  await F(() => window.atlas.shell.sheet.close());
+  // Fill the map, Quiz, Guided tours.
+  await F(() => window.atlas.fill.openPanel());
+  await wait(1500);
+  const ff = await folds();
+  const fIn = await F(() => !!document.querySelector('[data-fold="fill:pack:pack-a"] [data-fill="packs"]') && !!document.querySelector('[data-fold="fill:mundora"] [data-fill="mode"]'));
+  await F(() => window.atlas.shell.sheet.close());
+  await F(() => window.atlas.learn.openQuizMenu());
+  await wait(800);
+  const qf = await folds();
+  const qIn = await F(() => !!document.querySelector('[data-fold="quiz:pack:pack-a"] [data-addon-quiz="pack-a:long"]') && !!document.querySelector('[data-fold="quiz:pack:pack-a"] .fold-head .custom-tag'));
+  await F(() => window.atlas.shell.sheet.close());
+  await F(() => window.atlas.learn.openTours());
+  await wait(800);
+  const tf = await folds();
+  await F(() => window.atlas.shell.sheet.close());
+  check(ff['fill:mundora'] && ff['fill:pack:pack-a'] === false && ff['fill:pack:pack-b'] === false && fIn && qf['quiz:mundora'] && qf['quiz:pack:pack-a'] === false && qIn && tf['tours:mundora'] && tf['tours:pack:pack-b'] === false,
+    `Fill the map, Quiz and Guided tours: Mundora's part open, each pack folded (${Object.keys(ff).length}, ${Object.keys(qf).length} and ${Object.keys(tf).length} groups)`);
+  // A pack quiz of ten long questions.
+  await F(() => window.atlas.learn.openQuizMenu());
+  await wait(800);
+  await page.tap('[data-fold="quiz:pack:pack-a"] > summary');
+  await wait(300);
+  await page.tap('[data-addon-quiz="pack-a:long"]');
+  await page.waitForSelector('[data-addon-player]:not([hidden]) [data-addon-opt]', { timeout: 15000 });
+  const card = () => F(() => { const c = document.querySelector('[data-addon-player]'); return { sh: c.scrollHeight, ch: c.clientHeight, top: c.scrollTop }; });
+  let first = null, reset = null;
+  for (let i = 0; i < 10; i++) {
+    await F(() => document.querySelector('[data-addon-player] [data-addon-opt]')?.click());
+    await wait(250);
+    if (i === 0) { first = await card(); await F(() => { const c = document.querySelector('[data-addon-player]'); c.scrollTop = c.scrollHeight; }); await wait(150); first.down = (await card()).top; }
+    await F(() => [...document.querySelectorAll('[data-addon-player] .tool-actions button')].find((b) => /Next|See result/.test(b.textContent))?.click());
+    await wait(350);
+    if (i === 0) reset = (await card()).top;
+  }
+  await wait(500);
+  const res = await F(() => { const c = document.querySelector('[data-addon-player]'); return { head: c.querySelector('.tool-head')?.textContent ?? '', rows: c.querySelectorAll('.result-row').length, sh: c.scrollHeight, ch: c.clientHeight, oy: getComputedStyle(c).overflowY, bottom: Math.round(c.getBoundingClientRect().bottom) }; });
+  await F(() => { const c = document.querySelector('[data-addon-player]'); c.scrollTop = c.scrollHeight; });
+  await wait(300);
+  const done = await F(() => { const c = document.querySelector('[data-addon-player]'), d = c.querySelector('[data-addon-done]')?.getBoundingClientRect(), r = c.getBoundingClientRect(); return { top: c.scrollTop, in: !!d && d.top >= r.top && d.bottom <= r.bottom + 1 && d.bottom <= innerHeight }; });
+  check(first.sh > first.ch && first.down > 0 && reset === 0 && /Result \d+\/10/.test(res.head) && res.rows === 10 && res.oy === 'auto' && res.sh > res.ch && res.bottom <= (await F(() => innerHeight)) && done.top > 0 && done.in,
+    `a pack quiz of ten long questions: the answered card scrolls (${first.ch} of ${first.sh}px), the next starts at its top (${reset}); "${res.head}": ${res.rows} rows in ${res.ch} of ${res.sh}px, scrolled ${done.top}px to Done`);
+  await F(() => document.querySelector('[data-addon-done]')?.click());
+  await wait(800);
+  check(!errors.length, `no page errors in the menus${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+  // In Spanish.
+  const es = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&lang=es');
+  await es.page.evaluate(() => window.atlas.master.openPanel());
+  await es.page.waitForTimeout(1200);
+  const esl = await es.page.evaluate(() => ({ title: [...document.querySelectorAll('.mw-panel .sec-title')].map((x) => x.textContent).join(), first: document.querySelector('[data-master-deck] .mode-desc')?.textContent ?? '' }));
+  await es.page.tap('[data-master-deck="states"]');
+  await es.page.waitForTimeout(1500);
+  const esd = await es.page.evaluate(() => ({ back: document.querySelector('[data-master="all-decks"]')?.textContent ?? '', secs: [...document.querySelectorAll('.mw-panel .sec-title')].map((x) => x.textContent).join(' · '), set: document.querySelector('[data-fold="master:settings"] .fold-title')?.textContent ?? '' }));
+  check(/Elige un mazo/.test(esl.title) && esl.first === 'La capital de cada país' && /Todos los mazos/.test(esd.back) && esd.secs === 'Qué practicar · Jugar · Tu progreso' && /Ajustes|Configuración/.test(esd.set),
+    `en español: "${esl.title}" ("${esl.first}"); "${esd.back.trim()}", ${esd.secs}, ${esd.set}`);
+  check(!es.errors.length, `menus in Spanish: no page errors${es.errors.length ? ': ' + es.errors.join(' | ') : ''}`);
+  await es.ctx.close();
+}
+
+// 75. Companies of the world (v0.64.0), on a phone. The filter's legend counts the companies by sector (more than
+// 10,000 once the second file has joined), by who owns them, how far they reach and when they were founded; only the
+// state-owned ones when asked. A tap on a town in Japan with several companies lists them, and a tap on one opens its
+// card. The search finds Toyota (Japanese, 1937, worldwide) and SEAT, whose card says it belongs to the Volkswagen
+// Group; a tap there opens the group's card, which lists the companies it owns, SEAT among them. The three quizzes
+// ask four options each. In Spanish, the legend and a card.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=137,36,3.4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const cardText = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText ?? '');
+  const legend = () => F(() => { const l = window.atlas.app.instance('companies'); const g = l.def.legend(l); return { title: g.title, items: g.items.map((i) => i.label) }; });
+  await F(() => window.atlas.app.activate('companies'));
+  // The second file joins in the background: more than 10,000 companies then.
+  await page.waitForFunction(() => { const l = window.atlas.app.instance('companies'); return !!l && /^1\d([.,]\d)?\s?K/.test(l.def.legend(l).title); }, null, { timeout: 45000 }).catch(() => {});
+  const bySector = await legend();
+  const opt = async (k, v) => { await F(([k, v]) => window.atlas.app.setOption('companies', k, v), [k, v]); await wait(250); return legend(); };
+  const byOwn = await opt('color', 'own'), byReach = await opt('color', 'reach'), byYear = await opt('color', 'founded');
+  await opt('color', 'sector');
+  const state = await opt('own', 'state');
+  await opt('own', 'all');
+  const n = (t) => { const m = /([\d.,]+)\s?(K?)/.exec(t); return m ? parseFloat(m[1].replace(',', '.')) * (m[2] ? 1000 : 1) : 0; };
+  check(n(bySector.title) >= 10000 && bySector.items.length >= 11 && bySector.items.some((x) => /Banks and finance/.test(x)) && bySector.items.some((x) => /Vehicles/.test(x)),
+    `the legend: "${bySector.title}" in ${bySector.items.length} sectors (${bySector.items.slice(0, 3).join(', ')}…)`);
+  check(['Listed', 'Privately held', 'State-owned', 'Co-operative', 'Part of a group'].every((w) => byOwn.items.some((x) => x.includes(w))) && byReach.items.length === 5 && byReach.items.some((x) => /Worldwide/.test(x)) && byYear.items.length >= 5,
+    `colour by owner (${byOwn.items.join(', ')}), reach (${byReach.items.length}) and founding (${byYear.items.length})`);
+  check(n(state.title) > 300 && n(state.title) < n(bySector.title) / 3, `only the state-owned: "${state.title}"`);
+
+  // A town in Japan with several companies: its list, and one company's card.
+  await F(() => { const r = window.atlas.app.renderer; r.view.flyTo({ lon: 139.75, lat: 35.68, zoom: 5.2 }, 0); r.requestRender(); });
+  await wait(1500);
+  const spot = await F(() => {
+    const v = window.atlas.app.renderer.view, rect = window.atlas.app.renderer.canvasRect();
+    const p = (window.atlas.app.instance('companies').state.crowd?.placed ?? []).filter((x) => x.x > 40 && x.x < v.w - 40 && x.y > 120 && x.y < v.h - 260 && x.it[0].country === 'JPN' && x.it[1].length >= 3).sort((a, b) => b.it[1].length - a.it[1].length)[0];
+    return p && { x: rect.left + p.x, y: rect.top + p.y, place: p.it[0].name[0], n: p.it[1].length };
+  });
+  if (spot) await page.touchscreen.tap(spot.x, spot.y);
+  await page.waitForSelector('.co-panel [data-co]', { timeout: 8000 }).catch(() => {});
+  await wait(400);
+  const town = await F(() => ({ open: window.atlas.shell.sheet.isOpen('companies'), place: document.querySelector('.co-panel')?.dataset.place, rows: [...document.querySelectorAll('.co-panel [data-co] .guide-item-title')].map((x) => x.textContent), where: document.querySelector('.co-panel .born-where')?.textContent ?? '' }));
+  await page.tap('.co-panel [data-co]');
+  await page.waitForSelector('.country-card:not([hidden]) .co-group', { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const first = await cardText();
+  check(!!spot && town.open && town.place === spot.place && town.rows.length >= 3 && /Japan/.test(town.where) && first.includes(town.rows[0]) && /Based in/.test(first) && /Sector/.test(first) && /Ownership/.test(first) && /Reach \(estimated\)/.test(first),
+    `a tap on ${spot?.place} (${spot?.n} companies): ${town.rows.slice(0, 3).join(', ')}…; ${town.rows[0]}'s card`);
+
+  // The search box: Toyota, then SEAT and its group.
+  const find = async (q, re, label) => {
+    await F(() => { window.atlas.shell.card.hide(); window.atlas.shell.sheet.close(); window.atlas.shell.search.open(); });
+    await wait(400);
+    await page.keyboard.type(q);
+    await wait(1200);
+    const hits = await F(() => [...document.querySelectorAll('.search-results [role="option"]')].map((e) => e.textContent));
+    await F(([re, label]) => [...document.querySelectorAll('.search-results [role="option"]')].find((e) => (label ? e.querySelector('.si-label')?.textContent === label : true) && new RegExp(re).test(e.textContent))?.click(), [re, label]);
+    await page.waitForSelector('.country-card:not([hidden]) .co-group', { timeout: 8000 }).catch(() => {});
+    await wait(800);
+    return { hits, card: await cardText() };
+  };
+  const toyota = await find('Toyota', 'Toyota(?! Industries| Tsusho| Boshoku).*1937');
+  check(/Founded\s+1937/.test(toyota.card) && /Based in\s+Toyota, Japan/.test(toyota.card) && /Vehicles and aerospace/.test(toyota.card) && /Worldwide/.test(toyota.card),
+    `the search finds Toyota (${toyota.hits.slice(0, 2).join(' | ').slice(0, 120)}): ${toyota.card.replace(/\s+/g, ' ').slice(0, 160)}`);
+  const seat = await find('SEAT', 'Spanish', 'SEAT');
+  const grp = await F(() => ({ up: [...document.querySelectorAll('.country-card:not([hidden]) .co-group [data-co]')].map((b) => b.dataset.co), secs: [...document.querySelectorAll('.country-card:not([hidden]) .co-sec')].map((x) => x.textContent) }));
+  check(/Belongs to/.test(grp.secs.join()) && grp.up.includes('Q156578') && /Spain/.test(seat.card) && /Part of Volkswagen Group|part of Volkswagen Group/i.test(seat.card),
+    `SEAT's card: ${grp.secs.join(' / ')} (${grp.up.join(', ')})`);
+  await F(() => document.querySelector('.country-card:not([hidden]) .co-group [data-co="Q156578"]')?.click());
+  await page.waitForFunction(() => /Volkswagen Group/.test(document.querySelector('.country-card:not([hidden]) .card-title')?.textContent ?? ''), null, { timeout: 8000 }).catch(() => {});
+  await wait(800);
+  const vw = await F(() => ({ title: document.querySelector('.country-card:not([hidden]) .card-title')?.textContent ?? '', text: document.querySelector('.country-card:not([hidden])')?.innerText ?? '', kids: [...document.querySelectorAll('.country-card:not([hidden]) .co-group [data-co]')].map((b) => b.dataset.co) }));
+  check(vw.title === 'Volkswagen Group' && /Owns \d+ compan/.test(vw.text) && vw.kids.includes('Q188217') && vw.kids.length >= 5 && /Germany/.test(vw.text),
+    `the Volkswagen Group's card lists ${vw.kids.length} companies it owns, SEAT among them`);
+  await F(() => window.atlas.shell.card.hide());
+
+  // The quizzes: four options each, and an answer.
+  const quiz = async (k) => {
+    await F((k) => window.atlas.learn['startQuiz'](k, 'world'), k);
+    await page.waitForSelector('.learn-card:not([hidden]) .quiz-opt', { timeout: 30000 }).catch(() => {});
+    const q = await F(() => ({ head: document.querySelector('.learn-card .tool-head')?.textContent ?? '', q: document.querySelector('.learn-card .quiz-q')?.textContent ?? '', item: document.querySelector('.learn-card .quiz-item')?.textContent ?? '', opts: [...document.querySelectorAll('.learn-card .quiz-opt')].map((b) => b.textContent) }));
+    await F(() => document.querySelector('.learn-card .quiz-opt')?.click());
+    await wait(500);
+    q.fb = await F(() => document.querySelector('.learn-card .quiz-fb')?.textContent ?? '');
+    await F(() => window.atlas.learn['stopQuiz']());
+    await wait(300);
+    return q;
+  };
+  const qf = await quiz('cofrom'), qo = await quiz('coold'), qw = await quiz('coowner');
+  const four = (q) => q.opts.length === 4 && new Set(q.opts).size === 4 && /1\/10/.test(q.head) && q.fb.length > 10;
+  check(four(qf) && /Where is this company from/.test(qf.q) && !!qf.item, `quiz "cofrom": ${qf.item} (${qf.opts.join(' / ')}) → ${qf.fb.slice(0, 80)}`);
+  check(four(qo) && /oldest/.test(qo.q), `quiz "coold": ${qo.opts.join(' / ')} → ${qo.fb.slice(0, 80)}`);
+  check(four(qw) && /Who owns it/.test(qw.q) && !!qw.item, `quiz "coowner": ${qw.item} (${qw.opts.join(' / ')}) → ${qw.fb.slice(0, 80)}`);
+  check(!errors.length, `companies: no page errors${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+
+  // In Spanish.
+  const es = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&lang=es');
+  await es.page.evaluate(() => window.atlas.app.activate('companies'));
+  await es.page.waitForFunction(() => { const l = window.atlas.app.instance('companies'); return !!l && l.def.legend(l).items.length >= 8; }, null, { timeout: 30000 }).catch(() => {});
+  const esl = await es.page.evaluate(() => { const l = window.atlas.app.instance('companies'); const g = l.def.legend(l); return { title: g.title, items: g.items.map((i) => i.label) }; });
+  await es.page.evaluate(() => window.atlas.shell.search.open());
+  await es.page.waitForTimeout(400);
+  await es.page.keyboard.type('Bimbo');
+  await es.page.waitForTimeout(1200);
+  await es.page.evaluate(() => [...document.querySelectorAll('.search-results [role="option"]')].find((e) => /Bimbo/.test(e.textContent))?.click());
+  await es.page.waitForSelector('.country-card:not([hidden]) .co-group', { timeout: 8000 }).catch(() => {});
+  await es.page.waitForTimeout(800);
+  const bimbo = await es.page.evaluate(() => document.querySelector('.country-card:not([hidden])')?.innerText ?? '');
+  check(/empresas/.test(esl.title) && esl.items.some((x) => /Bancos y finanzas/.test(x)) && /Con sede en\s+.*México/.test(bimbo) && /Fundada\s+19\d\d/.test(bimbo) && /Propiedad/.test(bimbo) && /Alcance \(estimado\)/.test(bimbo) && /Alimentos y bebidas/.test(bimbo),
+    `en español: "${esl.title}"; ${bimbo.replace(/\s+/g, ' ').slice(0, 160)}`);
+  check(!es.errors.length, `companies in Spanish: no page errors${es.errors.length ? ': ' + es.errors.join(' | ') : ''}`);
+  await es.ctx.close();
+}
+
+// 76. The whole Earth at a date (v0.65.0), on a phone. A link to 1492 opens the time bar there; the political map is
+// the border map of 1492 (Castile in Spain) and its legend says so. The bar steps to the stop before. Population follows
+// the date (Spain in 1492 a few million, a tag-free chip) and Companies says "not yet" in 500 BC. 21,000 years ago:
+// ice sheets in the legend, the sea 100 m lower in The world then. Life then at 66 million years ago draws its fossil
+// dots, and a tap opens one's card; the deep past's legend offers "What lived then". Volcanoes in 1815 are those
+// erupting then, Tambora among them; World Heritage in 1990 counts that year's list. ✕ comes back to today. In Spanish.
+// v0.66.0: Population's numbers of the date (the world's in the legend, Spain's in a tap, the countries' on the map) and
+// the Filters panel's marks (🕰️ for the filters with data for the date, "Only these").
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&when=1492&c=-4,40,2.2&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const leg = (id) => F((id) => { const l = window.atlas.app.instance(id); const g = l && l.def.legend(l); return g ? { title: g.title ?? '', note: g.note ?? '', items: (g.items ?? []).map((i) => i.label), actions: (g.actions ?? []).map((a) => a.label) } : null; }, id);
+  const chips = () => F(() => [...document.querySelectorAll('.fchip')].map((c) => c.innerText.replace(/\s+/g, ' ').trim()));
+  const setWhen = async (y) => { await F((y) => window.atlas.app.setWhen(y), y); await wait(1500); };
+  // A time ago as a historical year (no year 0), as the app counts it from this year.
+  const ago = (a) => { const x = new Date().getFullYear() - a; return x > 0 ? x : x - 1; };
+  await page.waitForFunction(() => window.atlas.then.info?.loaded, null, { timeout: 20000 }).catch(() => {});
+  await wait(1500);
+  const bar = await F(() => ({ open: !!document.querySelector('[data-then=bar]'), date: document.querySelector('[data-then=date]')?.textContent, sub: document.querySelector('[data-then=sub]')?.textContent }));
+  const pol = await leg('political');
+  check(bar.open && bar.date === '1492' && /Columbus/.test(bar.sub ?? '') && /Borders as of 1492/.test(pol.title) && pol.items.some((x) => /state or people of the time/.test(x)),
+    `a link to 1492: the bar (${bar.date}, "${bar.sub}"), the legend "${pol.title}"`);
+  const sp = await F(() => { const r = window.atlas.app.renderer, p = r.view.project(-4, 40), rect = r.canvasRect(); return p && { x: rect.left + p[0], y: rect.top + p[1] }; });
+  if (sp) await page.touchscreen.tap(sp.x, sp.y);
+  await page.waitForSelector('.country-card:not([hidden])', { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const castile = await F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  check(/Castil/.test(castile) && /Spain/.test(castile), `a tap in Spain in 1492: ${castile.slice(0, 120)}`);
+  await F(() => window.atlas.shell.card.hide());
+  await page.tap('.tm-prev');
+  await wait(800);
+  const prev = await F(() => window.atlas.app.when);
+  check(prev === 1400, `one stop back: ${prev}`);
+
+  // Population and Companies at a date.
+  await setWhen(1492);
+  await F(() => window.atlas.app.activate('fact-population'));
+  await page.waitForFunction(() => { const l = window.atlas.app.instance('fact-population'); return !!l && /1492/.test(l.def.legend(l)?.title ?? ''); }, null, { timeout: 20000 }).catch(() => {});
+  await wait(800);
+  const pop = await leg('fact-population');
+  const esp = await F(() => window.atlas.app.instance('fact-population').state.cache?.vals?.ESP ?? 0);
+  const popChip = (await chips()).find((c) => /Population/.test(c)) ?? '';
+  check(/Population · 1492/.test(pop.title) && /HYDE/.test(pop.note) && esp > 4e6 && esp < 12e6 && !/today|not yet/i.test(popChip), `Population in 1492: "${pop.title}", Spain ${Math.round(esp / 1e5) / 10} million; chip "${popChip}"`);
+  // In Castile, where no city's mark is under the finger (Toledo's is at -4, 40 since v0.68.0).
+  const sp2 = await F(() => {
+    const r = window.atlas.app.renderer, rect = r.canvasRect();
+    for (const [lon, lat] of [[-4, 40], [-6, 41], [-7, 42], [-6.5, 42.5], [-5.5, 42.5], [-3, 42.5], [-6, 39], [-3, 39]]) {
+      const p = r.view.project(lon, lat);
+      if (p && r.countryAt(lon, lat) === 'ESP' && !window.atlas.then.hasCityAt(p[0], p[1])) return { x: rect.left + p[0], y: rect.top + p[1], at: [lon, lat] };
+    }
+    return null;
+  });
+  if (sp2) await page.touchscreen.tap(sp2.x, sp2.y);
+  await page.waitForSelector('.country-card:not([hidden])', { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const popCard = await F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  await F(() => window.atlas.shell.card.hide());
+  await wait(800);
+  const popTotal = await F(() => { if (document.querySelector('.legend-body')?.hidden) document.querySelector('.legend-toggle')?.click(); return document.querySelector('.legend .lg-total')?.textContent ?? ''; });
+  const nums = await F(() => window.atlas.app.renderer.labels.drawn.filter((d) => /^\d[\d.,]*\s?[KMk]?$/.test(d.text)).map((d) => d.text));
+  check(/World: about \d+ million/.test(popTotal) && /Castil/.test(popCard) && /People then, within today’s borders about [\d.]+ million/.test(popCard) && nums.length >= 2 && /🕰️/.test(popChip),
+    `Population's numbers in 1492: "${popTotal}"; a tap: ${popCard.slice(0, 140)}; on the map ${nums.slice(0, 6).join(', ')}`);
+  await F(() => window.atlas.shell.openFilters());
+  await wait(800);
+  const fl = await F(() => ({ note: document.querySelector('.then-note')?.textContent ?? '', pop: document.querySelector('.fcard[data-id="fact-population"] .tmark')?.dataset.st, today: document.querySelectorAll('.fcard .tmark[data-st="today"]').length }));
+  await F(() => document.querySelector('.then-note .chip')?.click());
+  await wait(300);
+  const only = await F(() => [...document.querySelectorAll('.fcard')].map((c) => c.querySelector('.tmark')?.dataset.st ?? '-'));
+  await F(() => document.querySelector('.then-note .chip')?.click());
+  await F(() => window.atlas.shell.sheet.close());
+  check(/\d+ filters have data for 1492/.test(fl.note) && fl.pop === 'then' && fl.today > 50 && only.length > 5 && only.every((x) => x === 'then'),
+    `the Filters panel in 1492: "${fl.note}"; Population ${fl.pop}, ${fl.today} marked today; Only these: ${only.length}${only.every((x) => x === 'then') ? '' : ` (${only.join(',')})`}`);
+  await F(() => window.atlas.app.deactivate('fact-population'));
+  await F(() => window.atlas.app.activate('companies'));
+  await setWhen(-500);
+  const coChip = (await chips()).find((c) => /Companies/.test(c)) ?? '';
+  // Its legend: the shared "nothing this far back" note, no option pickers.
+  const coLeg = await F(() => { if (document.querySelector('.legend-body')?.hidden) document.querySelector('.legend-toggle')?.click();
+    const sec = [...document.querySelectorAll('.legend .lg')].find((x) => /Companies/.test(x.innerText) || x.querySelector('.lg-note')?.textContent.includes('Nothing this far back'));
+    return { note: sec?.querySelector('.lg-note')?.textContent ?? '', opts: !!sec?.querySelector('.lg-opts') }; });
+  check(/not yet/i.test(coChip) && /Nothing this far back/.test(coLeg.note) && !coLeg.opts, `Companies in 500 BC: "${coChip}"; legend "${coLeg.note.slice(0, 60)}"${coLeg.opts ? ' WITH option pickers' : ''}`);
+  await F(() => window.atlas.app.deactivate('companies'));
+
+  // 21,000 years ago: the ice, and The world then.
+  await setWhen(ago(21000));
+  const ice = await leg('political');
+  await page.tap('[data-then=world]');
+  await page.waitForSelector('[data-then=world-panel]', { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const world = await F(() => document.querySelector('[data-then=world-panel]')?.innerText.replace(/\s+/g, ' ') ?? '');
+  await F(() => window.atlas.shell.sheet.close());
+  check(ice.items.some((x) => /Ice sheet/.test(x)) && ice.items.some((x) => /Today's coast/.test(x)) && /lower/.test(ice.note) && /Sea level\s*-1[0-3]\d m|−1[0-3]\d m/.test(world),
+    `21,000 years ago: ${ice.items.join(', ')}; ${ice.note.slice(0, 60)}; ${world.slice(0, 160)}`);
+  check(ice.actions.some((a) => /What lived then/.test(a)), `the ice age's legend offers ${ice.actions.join(', ')}`);
+
+  // 66 million years ago: Life then.
+  await setWhen(ago(66e6));
+  await F(() => window.atlas.app.activate('life-then'));
+  await page.waitForFunction(() => window.atlas.time.deep.hits.length > 3, null, { timeout: 20000 }).catch(() => {});
+  await wait(800);
+  const life = await leg('life-then');
+  const dot = await F(() => { const r = window.atlas.app.renderer, rect = r.canvasRect(), v = r.view; const h = window.atlas.time.deep.hits.find((x) => x.x > 30 && x.x < v.w - 30 && x.y > 140 && x.y < v.h - 260); return h && { x: rect.left + h.x, y: rect.top + h.y, n: window.atlas.time.deep.hits.length }; });
+  if (dot) await page.touchscreen.tap(dot.x, dot.y);
+  await page.waitForSelector('.country-card:not([hidden])', { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const fossil = await F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  check(/Life then: 66 million years ago/.test(life.title) && /\d+ kinds of life/.test(life.note) && !!dot && /Lived|Fossils found|When/.test(fossil),
+    `Life then at 66 million years ago: "${life.title}", ${life.note.slice(0, 50)}; ${dot?.n} dots; a tap: ${fossil.slice(0, 100)}`);
+  await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('life-then'); });
+
+  // Volcanoes in 1815, World Heritage in 1990.
+  await F(() => window.atlas.app.activate('volcanoes'));
+  await setWhen(1815);
+  await page.waitForFunction(() => { const l = window.atlas.app.instance('volcanoes'); return !!l && /erupting/.test(l.def.legend(l)?.title ?? ''); }, null, { timeout: 20000 }).catch(() => {});
+  const vol = await leg('volcanoes');
+  // Its own picker; the political map's "At a past date" stays.
+  const tambora = await F(() => [...document.querySelectorAll('.legend select')].filter((s) => s.getAttribute('aria-label') !== 'At a past date').length);
+  check(/^\d+ volcanoes erupting around 1815/.test(vol.title) && tambora === 0, `Volcanoes in 1815: "${vol.title}" (no "Show" picker at a date)`);
+  await F(() => window.atlas.app.deactivate('volcanoes'));
+  await F(() => window.atlas.app.activate('heritage'));
+  await setWhen(1990);
+  await page.waitForFunction(() => { const l = window.atlas.app.instance('heritage'); return !!l && /1990/.test(l.def.legend(l)?.title ?? ''); }, null, { timeout: 20000 }).catch(() => {});
+  const whs = await leg('heritage');
+  const n = Number((/^([\d,]+)/.exec(whs.title)?.[1] ?? '0').replace(/,/g, ''));
+  check(/World Heritage sites in 1990/.test(whs.title) && n > 250 && n < 400, `World Heritage in 1990: "${whs.title}"`);
+  await F(() => window.atlas.app.deactivate('heritage'));
+
+  // Back to today.
+  await page.tap('[data-then=today]');
+  await wait(800);
+  const back = await F(() => ({ when: window.atlas.app.when, bar: !!document.querySelector('[data-then=bar]'), title: (() => { const l = window.atlas.app.instance('political'); return l.def.legend(l)?.title ?? ''; })() }));
+  check(back.when === null && !back.bar && !/Borders as of/.test(back.title), `✕: today again (legend "${back.title}")`);
+  check(!errors.length, `time machine: no page errors${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+
+  // In Spanish.
+  const es = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&when=1492&lang=es');
+  await es.page.waitForFunction(() => window.atlas.then.info?.loaded, null, { timeout: 20000 }).catch(() => {});
+  await es.page.waitForTimeout(1500);
+  const esl = await es.page.evaluate(() => { const l = window.atlas.app.instance('political'); return l.def.legend(l)?.title ?? ''; });
+  await es.page.evaluate(() => window.atlas.app.setWhen(-500));
+  await es.page.waitForTimeout(1200);
+  const esd = await es.page.evaluate(() => document.querySelector('[data-then=date]')?.textContent);
+  check(/Fronteras de 1492/.test(esl) && esd === '500 a. C.', `en español: "${esl}", "${esd}"`);
+  check(!es.errors.length, `time machine in Spanish: no page errors${es.errors.length ? ': ' + es.errors.join(' | ') : ''}`);
+  await es.ctx.close();
+}
+
+// 77. Masterpieces' journeys and playing with time (v0.67.0), on a phone. In the year 1000 the Rosetta Stone lies
+// forgotten in the Nile Delta: a tap near Sais lists it as not yet found, and its card says so ("Then"), shows where it
+// was found and when, and its journey (found 1799, in the British Museum from 1802), drawn on the map; the card sits
+// above the time bar. Today, "Where they were made or found" puts it back at Rashid, with lines to the museum. The world
+// then in 1492: the pole star of the time and the sky that night; the year you were born (1985: then and now, share,
+// forget); Then and now (⇄) goes to today and back; the sky of 2800 BC has its date in BC. Guess the date, the daily:
+// the names and the time bar hidden, five rounds, the date put back after. The Through time playlist dates the globe.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political,masterpieces&when=1000&c=30,31,3&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const tapAt = async (lon, lat) => { const sp = await F(([lon, lat]) => { const r = window.atlas.app.renderer, p = r.view.project(lon, lat), rect = r.canvasRect(); return p && { x: rect.left + p[0], y: rect.top + p[1] }; }, [lon, lat]); if (sp) await page.touchscreen.tap(sp.x, sp.y); return !!sp; };
+  const cardText = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  await page.waitForFunction(() => window.atlas.then.info?.loaded && window.atlas.art, null, { timeout: 20000 }).catch(() => {});
+  await wait(3500);
+  await tapAt(30.77, 30.96);
+  await page.waitForSelector('.country-card:not([hidden]) .art-works-item', { timeout: 8000 }).catch(() => {});
+  const spot = await cardText();
+  await F(() => document.querySelector('.country-card:not([hidden]) .art-works-item')?.click());
+  await page.waitForFunction(() => window.atlas.art.info.focus?.kind === 'work', null, { timeout: 8000 }).catch(() => {});
+  await wait(800);
+  const work = await cardText();
+  const steps = await F(() => [...document.querySelectorAll('.country-card:not([hidden]) [data-journey] li')].map((x) => x.innerText.replace(/\s+/g, ' ')));
+  const focus = await F(() => window.atlas.art.info.focus);
+  const fit = await F(() => { const c = document.querySelector('.country-card:not([hidden])')?.getBoundingClientRect(), b = document.querySelector('[data-then=bar]')?.getBoundingClientRect(); return c && b ? Math.round(b.top - c.bottom) : null; });
+  check(/not yet found/i.test(spot) && /Rosetta Stone/.test(work) && /Found at Fort Julien, Rashid \(Rosetta\) · 1799/.test(work) && /In 1000: not yet found/.test(work)
+    && steps.some((s) => /1799 · Found/.test(s)) && steps.some((s) => /1802 · In the museum: British Museum/.test(s)) && focus?.id === 'Q48584' && focus.n >= 5 && fit != null && fit >= 0,
+    `the Rosetta Stone in 1000: "${spot.slice(0, 80)}"; its card ${work.slice(0, 150)}; journey ${steps.length} steps (${steps.map((s) => s.slice(0, 30)).join(' | ')}); drawn ${JSON.stringify(focus)}; ${fit}px above the time bar`);
+  await F(() => window.atlas.shell.card.hide());
+  await page.tap('[data-then=today]');
+  await wait(800);
+  await F(() => window.atlas.app.setOption('masterpieces', 'show', 'origin'));
+  await wait(1500);
+  await tapAt(30.39, 31.44);
+  await page.waitForSelector('.country-card:not([hidden]) .art-works-item', { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const origin = await cardText();
+  const ofocus = await F(() => window.atlas.art.info.focus);
+  check(/Made or found here/.test(origin) && /Rosetta Stone/.test(origin) && ofocus?.kind === 'origin' && ofocus.n >= 1, `today, where they were made or found: ${origin.slice(0, 120)}; lines ${JSON.stringify(ofocus)}`);
+  await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('masterpieces'); });
+
+  // The world then in 1492: the pole star, the sky that night, the year you were born.
+  await F(() => window.atlas.then.set(1492));
+  await wait(1200);
+  await F(() => window.atlas.then.openWorld());
+  await page.waitForSelector('[data-then=world-panel]', { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const w1 = await F(() => ({ rows: [...document.querySelectorAll('.tm-rows .result-row')].map((r) => r.innerText.replace(/\s+/g, ' ')), sky: !!document.querySelector('[data-then=sky]'), born: !!document.querySelector('.tm-born-input') }));
+  const poleRow = w1.rows.find((r) => /Pole star/.test(r)) ?? '';
+  check(/Polaris, 3° from the pole/.test(poleRow) && w1.sky && w1.born, `The world then in 1492: "${poleRow}", the sky ${w1.sky}, the year you were born ${w1.born}`);
+  await page.fill('.tm-born-input', '1985');
+  await page.tap('[data-then=born-go]');
+  await page.waitForSelector('.tm-born-card', { timeout: 8000 }).catch(() => {});
+  await wait(800);
+  const born = await F(() => ({ when: window.atlas.app.when, title: document.querySelector('.sheet:not([hidden]) .sheet-title, .sheet:not([hidden]) h2')?.textContent ?? '', card: document.querySelector('.tm-born-card')?.innerText.replace(/\s+/g, ' ') ?? '', share: !!document.querySelector('[data-then=born-share]'), kept: localStorage.getItem('atlas-born') }));
+  check(born.when === 1985 && /the year you were born/.test(born.title) && /People: .*billion → .*billion/.test(born.card) && /CO₂/.test(born.card) && born.share && born.kept === '1985',
+    `born in 1985: "${born.title}"; ${born.card.slice(0, 140)}`);
+  await page.tap('[data-then=born-forget]');
+  await wait(400);
+  const forgot = await F(() => localStorage.getItem('atlas-born'));
+  check(forgot == null, `"Forget my year" forgets it (${forgot})`);
+  await F(() => window.atlas.shell.sheet.close());
+  await wait(500);
+
+  // Then and now.
+  await page.tap('[data-then=flip]');
+  await wait(800);
+  const f1 = await F(() => ({ when: window.atlas.app.when, flipped: window.atlas.then.info.flipped, sub: document.querySelector('[data-then=sub]')?.textContent ?? '' }));
+  await page.tap('[data-then=flip]');
+  await wait(800);
+  const f2 = await F(() => ({ when: window.atlas.app.when, flipped: window.atlas.then.info.flipped }));
+  check(f1.when == null && f1.flipped === 1985 && /goes back to 1985/.test(f1.sub) && f2.when === 1985 && f2.flipped == null, `Then and now: ${JSON.stringify(f1)}, back ${JSON.stringify(f2)}`);
+
+  // The sky of 2800 BC, from Egypt.
+  await F(() => { window.atlas.then.set(-2800); window.atlas.app.renderer.view.flyTo({ lon: 31, lat: 30, zoom: 2 }, 10); });
+  await wait(1000);
+  await F(() => window.atlas.then.skyThen(-2800));
+  await page.waitForFunction(() => window.atlas.sky.info.open, null, { timeout: 15000 }).catch(() => {});
+  await wait(1500);
+  const sky = await F(() => ({ open: window.atlas.sky.info.open, time: document.querySelector('.sky-time')?.textContent ?? '' }));
+  check(sky.open && /2800 BC/.test(sky.time), `the sky that night in 2800 BC: "${sky.time}"`);
+  await F(() => window.atlas.sky.close());
+  await wait(800);
+
+  // Guess the date, today's.
+  await F(() => window.atlas.then.set(1700));
+  await wait(800);
+  await F(() => window.atlas.play.when.start({ day: '2026-12-04' }));
+  await page.waitForFunction(() => window.atlas.play.when.info?.round, null, { timeout: 15000 }).catch(() => {});
+  await wait(1500);
+  const g1 = await F(() => ({ secret: window.atlas.then.info.secret, bar: !!document.querySelector('[data-then=bar]'), chip: !!document.querySelector('.tm-chip'), title: document.querySelector('.play-card')?.innerText.split('\n')[0] ?? '', hash: location.hash.includes('when=1700') }));
+  const picks = [];
+  for (let k = 0; k < 5; k++) {
+    const r = await F(() => window.atlas.play.when.info.round);
+    if (!r) break;
+    if (k === 1) { await F(() => document.querySelector('.play-card [data-game="names"]')?.click()); await wait(300); }
+    const right = r.choices.indexOf(r.y);
+    await F((y) => document.querySelector(`.play-card [data-when="${y}"]`)?.click(), r.choices[k === 2 ? (right + 1) % 4 : right]);
+    await wait(400);
+    picks.push(`${r.deep ? 'deep ' : ''}${r.y}`);
+    await F(() => document.querySelector('.play-card [data-game="next"]')?.click());
+    await wait(1200);
+  }
+  const g2 = await F(() => window.atlas.play.when.info);
+  check(g1.secret && !g1.bar && !g1.chip && /Daily Guess the date · 1\/5/.test(g1.title) && g1.hash && picks.length === 5 && /^deep/.test(picks[4]) && [3600, 3850].includes(g2?.done?.score) && g2.done.stars >= 2,
+    `Guess the date (daily): "${g1.title}", names and bar hidden ${g1.secret && !g1.bar && !g1.chip}; rounds ${picks.join(', ')}; ${g2?.done?.score} points, ${g2?.done?.stars}★`);
+  await F(() => window.atlas.play.when.stop());
+  await wait(1500);
+  const g3 = await F(() => ({ when: window.atlas.app.when, secret: window.atlas.then.info.secret, bar: !!document.querySelector('[data-then=bar]') }));
+  check(g3.when === 1700 && !g3.secret && g3.bar, `after the game: the date back at ${g3.when}, the bar ${g3.bar}`);
+
+  // Through time: the screensaver dates the globe, and gives the date back.
+  await F(() => { window.atlas.app.ambient.secs = 15; window.atlas.app.ambient.narrate = false; window.atlas.shell.ambient.start('through-time'); });
+  await wait(3000);
+  const a1 = await F(() => ({ when: window.atlas.app.when, on: window.atlas.then.info.on, bar: !!document.querySelector('[data-then=bar]')?.checkVisibility({ opacityProperty: true }) }));
+  await F(() => window.atlas.shell.ambient.stop());
+  await wait(1500);
+  const a2 = await F(() => window.atlas.app.when);
+  check(a1.when === 1945 && a1.on && !a1.bar && a2 === 1700, `Through time: starts at ${a1.when} (drawn ${a1.on}, no bar ${!a1.bar}); after, ${a2}`);
+  check(!errors.length, `journeys and playing with time: no page errors${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+}
+
+// 78. Cities of the past and Drain the oceans at a date (v0.68.0), on a phone. In 1 BC the Time machine names the
+// cities of the date by itself (Rome, Teotihuacan), with their names of the time; a tap on Teotihuacan opens its card:
+// about 30,000 people then, the Pyramid of the Sun not built yet (about 200), its height and what it is today, with
+// "See it at its height", which takes the date there and draws the card again at it. The Cities of the past filter at
+// that date: the cities lived in, sized by people, and the ruins of those already left (Ur: "Ruins: left about 500
+// BC"). Today it lists the cities of the past (Troy in ruins). The search finds Byzantium by its old name. Drain the
+// oceans in 1 BC starts at the date's sea level (−1 m); picking −120 m drains further (Doggerland dry, the note gives
+// the date's level), its button goes back to the date's level, and a new date starts again at its own.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&when=-1&c=-60,20,1.6&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const tapAt = async (lon, lat) => { const sp = await F(([lon, lat]) => { const r = window.atlas.app.renderer, p = r.view.project(lon, lat), rect = r.canvasRect(); return p && { x: rect.left + p[0], y: rect.top + p[1] }; }, [lon, lat]); if (sp) await page.touchscreen.tap(sp.x, sp.y); return !!sp; };
+  const cardText = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  const leg = (id) => F((id) => { const l = window.atlas.app.instance(id); const g = l && l.def.legend(l); return g ? { title: g.title ?? '', note: g.note ?? '', items: (g.items ?? []).map((i) => i.label), actions: (g.actions ?? []).map((a) => a.label) } : null; }, id);
+  await page.waitForFunction(() => window.atlas.then.info?.loaded, null, { timeout: 20000 }).catch(() => {});
+  await page.waitForFunction(() => window.atlas.then.cityDots?.length > 5, null, { timeout: 20000 }).catch(() => {});
+  await wait(1500);
+  const named = await F(() => window.atlas.then.cityDots.map((d) => d.c.id));
+  check(named.includes('teotihuacan') && !named.includes('tenochtitlan'), `in 1 BC the Time machine names ${named.length} cities: ${named.slice(0, 8).join(', ')}…`);
+  await F(() => window.atlas.app.renderer.view.flyTo({ lon: -98.84, lat: 19.69, zoom: 7 }, 10));
+  await wait(1500);
+  await tapAt(-98.8436, 19.6925);
+  await page.waitForSelector('.country-card:not([hidden])', { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const teo = await cardText();
+  check(/Teotihuac/.test(teo) && /People then/.test(teo) && /About [\d,]+ \(an estimate\)/.test(teo) && /Not built yet.*Pyramid of the Sun/.test(teo) && /At its height/.test(teo) && /Ruins/.test(teo) && /See it at its height/.test(teo),
+    `Teotihuacan in 1 BC: ${teo.slice(0, 260)}`);
+  await F(() => [...document.querySelectorAll('.country-card:not([hidden]) a, .country-card:not([hidden]) button')].find((b) => /See it at its height/.test(b.textContent))?.click());
+  await wait(1200);
+  const height = await F(() => window.atlas.app.when);
+  const teo2 = await cardText();
+  // The card is drawn again at that date (v0.72.1): the pyramid stands, and the button is gone.
+  check(height != null && height > 300 && height < 600 && /Standing then.*Pyramid of the Sun/.test(teo2) && !/Not built yet.*Pyramid of the Sun/.test(teo2) && !/See it at its height/.test(teo2),
+    `"See it at its height" goes to ${height}, and the card follows: ${teo2.slice(0, 200)}`);
+  await F(() => window.atlas.shell.card.hide());
+
+  // The filter in 1 BC: the cities lived in and the ruins.
+  await F(() => { window.atlas.then.set(-1); window.atlas.app.activate('ancient-cities'); });
+  await page.waitForFunction(() => window.atlas.app.instance('ancient-cities')?.ready, null, { timeout: 15000 }).catch(() => {});
+  await wait(1200);
+  const l1 = await leg('ancient-cities');
+  const n1 = Number(/Lived in \((\d+)\)/.exec(l1?.items.join(' ') ?? '')?.[1] ?? 0), r1 = Number(/Already ruins \((\d+)\)/.exec(l1?.items.join(' ') ?? '')?.[1] ?? 0);
+  const dotsOff = await F(() => window.atlas.then.cityDots.length);
+  check(/Cities in 1 BC/.test(l1?.title ?? '') && n1 > 80 && r1 > 10 && dotsOff === 0, `the filter in 1 BC: "${l1?.title}", ${l1?.items.join(', ')}; the Time machine's own names step aside (${dotsOff})`);
+  await F(() => window.atlas.app.renderer.view.flyTo({ lon: 46.1, lat: 30.96, zoom: 7 }, 10));
+  await wait(1500);
+  await tapAt(46.103, 30.963);
+  await page.waitForSelector('.country-card:not([hidden])', { timeout: 8000 }).catch(() => {});
+  await wait(400);
+  const ur = await cardText();
+  check(/Ur\b/.test(ur) && /Ruins: left/.test(ur), `Ur in 1 BC: ${ur.slice(0, 160)}`);
+  await F(() => window.atlas.shell.card.hide());
+
+  // Today: the cities of the past; Troy in ruins.
+  await page.tap('[data-then=today]');
+  await wait(1000);
+  const l2 = await leg('ancient-cities');
+  check(/\d+ cities of the past/.test(l2?.title ?? '') && Number(/(\d+)/.exec(l2?.title ?? '')?.[1]) >= 200 && l2.items.some((i) => /Still lived in/.test(i)) && l2.items.some((i) => /^Ruins/.test(i)), `today: "${l2?.title}", ${l2?.items.join(', ')}`);
+  const hits = await F(() => { const l = window.atlas.app.instance('ancient-cities'); const q = 'byzantium'; return l.def.search((s) => (s.toLowerCase().startsWith(q) ? 10 : 0)).map((h) => h.label); });
+  check(hits.some((h) => /Byzantium/.test(h)), `the search finds Byzantium: ${hits.join(' | ')}`);
+  await F(() => window.atlas.app.deactivate('ancient-cities'));
+
+  // Drain the oceans in 1 BC: from the date's level, then further.
+  await F(() => { window.atlas.then.set(-1); window.atlas.app.activate('sealevel'); window.atlas.app.renderer.view.flyTo({ lon: 3, lat: 54, zoom: 3 }, 10); });
+  await page.waitForFunction(() => window.atlas.app.instance('sealevel')?.ready, null, { timeout: 15000 }).catch(() => {});
+  await wait(1200);
+  const s1 = await leg('sealevel');
+  await F(() => window.atlas.app.setOption('sealevel', 'level', '-120'));
+  await wait(1200);
+  const s2 = await leg('sealevel');
+  await F(() => { const l = window.atlas.app.instance('sealevel'); l.def.legend(l).actions.find((a) => /sea level of the date/.test(a.label))?.onClick(); });
+  await wait(800);
+  const s3 = await leg('sealevel');
+  await F(() => window.atlas.app.setOption('sealevel', 'level', '-60'));
+  await wait(500);
+  await F(() => window.atlas.then.set(1492));
+  await wait(1200);
+  const s4 = await leg('sealevel');
+  check(/Sea level −?\d+ m · 1 BC/.test(s1?.title ?? '') && /pick a level or press play/.test(s1?.note ?? '')
+    && /In 1 BC the sea was at/.test(s2?.note ?? '') && s2.actions.some((a) => /sea level of the date/.test(a)) && !/· 1 BC/.test(s2.title)
+    && /· 1 BC/.test(s3?.title ?? '') && /· 1492/.test(s4?.title ?? ''),
+    `Drain the oceans in 1 BC: "${s1?.title}" → picked −120 m "${s2?.title}" (${s2?.note.slice(0, 80)}) → the date's level "${s3?.title}"; a new date "${s4?.title}"`);
+  check(!errors.length, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await ctx.close();
+}
+
+// 79. The past, more of it (v0.69.0), on a phone. In 500 BC East Thrace and Cyprus are Persian land (the border map
+// left them empty), and the political map draws today's borders faintly over the old map ("Today’s borders" in its
+// legend; "Only the old map" takes them away). In 1815 the Time machine names today's cities that already existed
+// (New York, Montreal, York for Toronto) in their own colour; a tap on New York gives its people then, from the
+// censuses, who ruled it and its urban area today; the search finds it as New Amsterdam; the Cape is Cape Colony, not
+// "Dutch East Indies". Life in the past in 1500:
+// where you would want to live, with the best three places; a tap on a place says whether you would want to live
+// there, out of 100, and compares it with home today; its life expectancy view; today, where life is best.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&when=-500&c=28,40,4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const tapAt = async (lon, lat) => { const sp = await F(([lon, lat]) => { const r = window.atlas.app.renderer, p = r.view.project(lon, lat), rect = r.canvasRect(); return p && { x: rect.left + p[0], y: rect.top + p[1] }; }, [lon, lat]); if (sp) await page.touchscreen.tap(sp.x, sp.y); return !!sp; };
+  const cardText = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  const leg = (id) => F((id) => { const l = window.atlas.app.instance(id); const g = l && l.def.legend(l); return g ? { title: g.title ?? '', note: g.note ?? '', items: (g.items ?? []).map((i) => i.label), actions: (g.actions ?? []).map((a) => a.label) } : null; }, id);
+  await page.waitForFunction(() => window.atlas.then.info?.loaded, null, { timeout: 20000 }).catch(() => {});
+  await page.waitForFunction(() => window.atlas.then.polityAt(27.5, 41.2), null, { timeout: 20000 }).catch(() => {});
+  const thrace = await F(() => [window.atlas.then.polityAt(27.5, 41.2), window.atlas.then.polityAt(33.5, 35.1)]);
+  check(thrace.every((n) => /Achaemenid/.test(n ?? '')), `500 BC: East Thrace and Cyprus are held by ${thrace.join(', ')}`);
+  const p1 = await leg('political');
+  await F(() => window.atlas.app.setOption('political', 'past', 'none'));
+  await wait(600);
+  const p2 = await leg('political');
+  await F(() => window.atlas.app.setOption('political', 'past', 'lines'));
+  check(p1?.items.includes('Today’s borders') && p2 && !p2.items.includes('Today’s borders'), `the political legend in 500 BC: ${p1?.items.join(', ')}; only the old map: ${p2?.items.join(', ')}`);
+
+  // 1815: today's cities that already existed.
+  await F(() => { window.atlas.then.set(1815); window.atlas.app.renderer.view.flyTo({ lon: -76, lat: 42, zoom: 5 }, 10); });
+  await page.waitForFunction(() => window.atlas.then.cityDots?.some((d) => d.c.m), null, { timeout: 20000 }).catch(() => {});
+  await wait(1500);
+  const named = await F(() => window.atlas.then.cityDots.filter((d) => d.c.m).map((d) => { const c = d.c, n = (c.names ?? []).find((x) => x[0] <= 1815 && 1815 <= x[1]); return n ? n[2] : c.n[0]; }));
+  check(named.includes('New York City') && named.includes('Montreal') && named.includes('York') && !named.includes('Toronto'), `in 1815 the Time machine names today's cities: ${named.slice(0, 12).join(', ')}…`);
+  // The Cape is British in 1815, not a second "Dutch East Indies" (the source map's label).
+  const cape = await F(() => window.atlas.then.polityAt(24, -32.5));
+  check(/Cape Colony/.test(cape ?? ''), `1815: the Cape is held by ${cape}`);
+  await F(() => window.atlas.app.renderer.view.flyTo({ lon: -74, lat: 40.72, zoom: 8 }, 10));
+  await wait(1500);
+  await tapAt(-73.996, 40.722);
+  await page.waitForSelector('.country-card:not([hidden])', { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const ny = await cardText();
+  check(/New York/.test(ny) && /People then/.test(ny) && /census of|between the counts/.test(ny) && /Ruled by/.test(ny) && /urban area/.test(ny) && /New Amsterdam/.test(ny), `New York in 1815: ${ny.slice(0, 300)}`);
+  await F(() => window.atlas.shell.card.hide());
+  await F(() => window.atlas.app.activate('ancient-cities'));
+  await page.waitForFunction(() => window.atlas.app.instance('ancient-cities')?.ready, null, { timeout: 15000 }).catch(() => {});
+  await wait(800);
+  const c1 = await leg('ancient-cities');
+  const hits = await F(() => { const l = window.atlas.app.instance('ancient-cities'); const q = 'new amsterdam'; return l.def.search((s) => (s.toLowerCase().startsWith(q) ? 10 : 0)).map((h) => h.label); });
+  check(c1?.items.some((i) => /Today’s cities, already there \(\d+\)/.test(i)) && hits.some((h) => /New Amsterdam \(New York/.test(h)), `Cities of the past in 1815: ${c1?.items.join(', ')}; the search: ${hits.join(' | ')}`);
+  await F(() => window.atlas.app.deactivate('ancient-cities'));
+
+  // Life in the past in 1500.
+  await F(() => { window.atlas.then.set(1500); window.atlas.app.activate('life-past'); window.atlas.app.renderer.view.flyTo({ lon: -99, lat: 19.4, zoom: 5 }, 10); });
+  await page.waitForFunction(() => window.atlas.app.instance('life-past')?.ready, null, { timeout: 20000 }).catch(() => {});
+  await page.waitForFunction(() => { const l = window.atlas.app.instance('life-past'); return (l?.def.legend(l)?.actions ?? []).length >= 3; }, null, { timeout: 20000 }).catch(() => {});
+  const lf1 = await leg('life-past');
+  check(/Where you would want to live in 1500/.test(lf1?.title ?? '') && lf1.actions.length >= 3 && /^🥇|·/.test(lf1.actions[0] ?? ''), `Life in the past in 1500: "${lf1?.title}", ${lf1?.actions.join(' | ')}`);
+  await wait(1200);
+  // A tap in the Aztec lands, away from the cities the Time machine names (their tap opens the city).
+  const free = await F(() => { const r = window.atlas.app.renderer, rect = r.canvasRect(); for (let i = 0; i < 40; i++) { const lon = -98.6 + (i % 8) * 0.25, lat = 20.6 - Math.floor(i / 8) * 0.3, p = r.view.project(lon, lat); if (p && !window.atlas.then.hasCityAt(p[0], p[1])) return { x: rect.left + p[0], y: rect.top + p[1] }; } return null; });
+  if (free) await page.touchscreen.tap(free.x, free.y);
+  await page.waitForSelector('.country-card:not([hidden])', { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const aztec = await cardText();
+  check(/Would you want to live here\?/.test(aztec) && /out of 100/.test(aztec) && /Life expectancy/.test(aztec) && /today:/.test(aztec), `a place in 1500: ${aztec.slice(0, 320)}`);
+  await F(() => window.atlas.shell.card.hide());
+  await F(() => window.atlas.app.setOption('life-past', 'show', 'life'));
+  await wait(600);
+  const lf2 = await leg('life-past');
+  await page.tap('[data-then=today]');
+  await wait(1000);
+  await F(() => window.atlas.app.setOption('life-past', 'show', 'score'));
+  await wait(600);
+  const lf3 = await leg('life-past');
+  check(/Life expectancy at birth, 1500/.test(lf2?.title ?? '') && /Where life is best today/.test(lf3?.title ?? ''), `its views: "${lf2?.title}"; today: "${lf3?.title}"`);
+  check(!errors.length, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await ctx.close();
+}
+
+// 80. A point and its other side, coordinates, true size (v0.70.0). The search reads coordinates written in many
+// ways (degrees, a UTM reference, a map link) and opens the point there: its card says how far it is through the
+// Earth to the other side (New Zealand for Madrid), with the coordinates in every format. The Latitude and longitude
+// filter: its special lines, the UTM grid, the centre's coordinates and a point there from its legend. True size:
+// two countries' outlines at once, one dragged with the mouse while the map stays still, and how much a flat map
+// stretches it there.
+{
+  const { page, errors, ctx } = await open({ viewport: { width: 1280, height: 800 } }, '#p=globe&l=political&c=0,30,1.4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const cardText = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  const search = async (q) => {
+    await F(() => { window.atlas.shell.card.hide(); window.atlas.shell.search.open(); });
+    await wait(300);
+    await page.fill('.search-field', q);
+    await wait(900);
+    return F(() => [...document.querySelectorAll('.search-results [role="option"]')].map((e) => e.textContent.replace(/\s+/g, ' ')));
+  };
+  const deg = await search('40°25′00.5″N 3°42′13.7″W');
+  const utm = await search('30T 440290 4474257');
+  const link = await search('https://www.google.com/maps/place/Madrid/@40.43,-3.81,11z/data=!3m1!4b1!8m2!3d40.4168!4d-3.7038');
+  check([deg, utm, link].every((h) => /40\.4168\d?° N, 3\.7038\d?° W.*Open the point and its other side/.test(h[0] ?? '')) && /UTM/.test(utm[0]) && /map link/i.test(link[0]),
+    `the search reads coordinates: ${deg[0]} | ${utm[0]} | ${link[0]}`);
+  await F(() => document.querySelector('.search-results [role="option"]')?.click());
+  await page.waitForSelector('.country-card:not([hidden]) .pt-formats', { timeout: 8000 }).catch(() => {});
+  await wait(1500);
+  const pt = await F(() => window.atlas.tools.point.point);
+  const card = await cardText();
+  const formats = await F(() => [...document.querySelectorAll('.pt-format-value')].map((e) => e.textContent));
+  check(pt && Math.abs(pt[0] - 40.4168) < 1e-3 && Math.abs(pt[1] + 3.7038) < 1e-3 && /The other side/.test(card) && /New Zealand/.test(card) && /Straight through the Earth\s*12,7\d\d km/.test(card) && /A compass here/.test(card),
+    `the point in Madrid: ${card.slice(0, 260)}…`);
+  check(formats.includes('30T 440290 4474257') && formats.includes('30T VK 40290 74257') && formats.includes('8CGRC78W+PF') && formats.some((f) => /40°25′00\.5″ N/.test(f)),
+    `its coordinates in every format: ${formats.join(' · ')}`);
+  await F(() => { window.atlas.tools.stop(); window.atlas.shell.card.hide(); });
+
+  // The Latitude and longitude filter.
+  await F(() => window.atlas.app.activate('coords'));
+  await page.waitForFunction(() => window.atlas.app.instance('coords')?.ready, null, { timeout: 15000 }).catch(() => {});
+  await wait(600);
+  const leg = () => F(() => { const l = window.atlas.app.instance('coords'), g = l.def.legend(l); return { title: g.title, items: (g.items ?? []).map((i) => i.label), note: g.note ?? '', actions: (g.actions ?? []).map((a) => a.label) }; });
+  const g1 = await leg();
+  await F(() => window.atlas.app.setOption('coords', 'grid', 'utm'));
+  await wait(500);
+  const g2 = await leg();
+  check(g1.title === 'Latitude and longitude' && g1.items.some((i) => /^Equator: 0°/.test(i)) && g1.items.some((i) => /^Tropics: 23\.4°/.test(i)) && /111 km/.test(g1.note) && /60 zones 6° wide/.test(g2.note) && g1.actions.length === 2,
+    `Latitude and longitude: ${g1.items.join(', ')}; its UTM grid: ${g2.note.slice(0, 50)}…; ${g1.actions.join(' | ')}`);
+  await F(() => { window.atlas.app.renderer.view.flyTo({ lon: 2.35, lat: 48.86, zoom: 8 }, 10); });
+  await wait(1200);
+  await F(() => { const l = window.atlas.app.instance('coords'); l.def.legend(l).actions[1].onClick(); });
+  await wait(1500);
+  const here = await F(() => window.atlas.tools.point.point);
+  check(here && Math.abs(here[0] - 48.86) < 0.05 && Math.abs(here[1] - 2.35) < 0.05, `"A point here and its other side" opens it at the centre: ${here?.map((v) => v.toFixed(3)).join(', ')}`);
+  await F(() => { window.atlas.tools.stop(); window.atlas.shell.card.hide(); window.atlas.app.deactivate('coords'); });
+
+  // True size on Mercator: Brazil tapped on the map, then Greenland; Brazil dragged north with the mouse.
+  await F(() => { window.atlas.app.setProjection('mercator', false); window.atlas.app.renderer.view.flyTo({ lon: -30, lat: 0, zoom: 1.2 }, 10); });
+  await wait(1500);
+  await F(() => window.atlas.tools.start('truesize'));
+  const at = (lon, lat) => F(([lon, lat]) => { const r = window.atlas.app.renderer, p = r.view.project(lon, lat), rect = r.canvasRect(); return p && { x: rect.left + p[0], y: rect.top + p[1] }; }, [lon, lat]);
+  const br = await at(-51, -10);
+  await page.mouse.click(br.x, br.y);
+  await wait(400);
+  await F(() => window.atlas.tools.truesize.add('GRL'));
+  await wait(400);
+  const ts1 = await F(() => window.atlas.tools.truesize.outlines.map((o) => o.id));
+  const cam0 = await F(() => { const v = window.atlas.app.renderer.view; return [v.lon, v.lat, v.zoom]; });
+  const from = await F(() => { const o = window.atlas.tools.truesize.outlines.find((x) => x.id === 'BRA'); return o.at; });
+  const a = await at(from[0], from[1]), b = await at(from[0] + 10, 50);
+  await page.mouse.move(a.x, a.y);
+  await page.mouse.down();
+  for (let i = 1; i <= 12; i++) await page.mouse.move(a.x + ((b.x - a.x) * i) / 12, a.y + ((b.y - a.y) * i) / 12);
+  await page.mouse.up();
+  await wait(600);
+  const moved = await F(() => window.atlas.tools.truesize.outlines.find((x) => x.id === 'BRA'));
+  const cam1 = await F(() => { const v = window.atlas.app.renderer.view; return [v.lon, v.lat, v.zoom]; });
+  const bar = await F(() => document.querySelector('.toolbar:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  const k = await F(() => window.atlas.tools.truesize.stretchAt(0, 60));
+  check(ts1.join() === 'BRA,GRL' && moved && Math.abs(moved.at[1] - 50) < 2 && Math.abs(moved.km2 - 8.5e6) < 0.3e6 && cam1.every((v, i) => Math.abs(v - cam0[i]) < 1e-6),
+    `true size: ${ts1.join(', ')}; Brazil dragged to ${moved?.at.map((v) => v.toFixed(1)).join(', ')} (${Math.round(moved?.km2 / 1e3)} thousand km²), the map still (${cam0.map((v) => v.toFixed(2))} → ${cam1.map((v) => v.toFixed(2))})`);
+  check(/Brazil: 8\.\dM km²/.test(bar) && /×2\.\d the size it would have at the Equator/.test(bar) && Math.abs(k - 4) < 0.05, `the bar: ${bar.slice(0, 200)}; Mercator draws 60° N ×${k?.toFixed(2)}`);
+  check(!errors.length, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await ctx.close();
+}
+
+// 81. The sky above (v0.71.0). Climb from La Paz: the column starts at its ground (about 3,800 m, the average of its
+// 25 km square, in the troposphere, with about two thirds of the sea shore's oxygen), 30 marks at their heights (a
+// mark opens its card), a tap reads another height; the layers and Look up tabs; the air drawn to scale. The three
+// filters: Thin air (its bands and a tap's card), Aurora now (NOAA's live oval and the Kp index) and The ozone layer
+// (NASA's latest day, and the hole under 220 Dobson units on 1 October).
+{
+  const { page, errors, ctx } = await open({ viewport: { width: 1280, height: 800 } }, '#p=globe&l=political&c=-60,-10,1.2&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  await F(() => window.atlas.air.climbAt(-68.15, -16.5));
+  await page.waitForSelector('.climb-svg', { timeout: 15000 }).catch(() => {});
+  await wait(1200);
+  const i1 = await F(() => { const i = window.atlas.air.info; return { ...i, reading: i.reading && { layer: i.reading.layer.id, o2: i.reading.o2, temp: i.reading.temp } }; });
+  const marks = await F(() => document.querySelectorAll('.climb-svg .dive-animal').length);
+  const read1 = await F(() => document.querySelector('.climb-read')?.innerText.replace(/\s+/g, ' ') ?? '');
+  check(i1.open && i1.tab === 'climb' && i1.ground > 3.2 && i1.ground < 4.3 && i1.reading?.layer === 'troposphere' && i1.reading.o2 > 0.55 && i1.reading.o2 < 0.72 && marks >= 25 && /Oxygen in a breath/.test(read1) && /Water boils at 8\d °C/.test(read1),
+    `climb from La Paz: ground ${i1.ground} km, ${i1.reading?.layer}, O2 ${(i1.reading?.o2 * 100).toFixed(0)} %, ${marks} marks; ${read1.slice(0, 160)}…`);
+  await F(() => document.querySelector('.climb-svg [data-air="everest"]')?.dispatchEvent(new MouseEvent('click', { bubbles: true })));
+  await wait(600);
+  const ev = await F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  await F(() => document.querySelector('.climb-svg').scrollIntoView({ block: 'center' }));
+  await wait(400);
+  const box2 = await F(() => { const r = document.querySelector('.climb-svg').getBoundingClientRect(); return { x: r.left + r.width * 0.48, y: Math.min(innerHeight - 40, Math.max(40, r.top + r.height * 0.5)) }; });
+  await page.mouse.click(box2.x, box2.y);
+  await wait(400);
+  const i2 = await F(() => window.atlas.air.info);
+  check(/Everest/.test(ev) && /8,849 m/.test(ev) && i2.height > i1.ground + 1, `Everest's card: ${ev.slice(0, 120)}…; a tap on the column reads ${i2.height?.toFixed(1)} km`);
+  await F(() => { window.atlas.shell.card.hide(); document.querySelectorAll('.air .seg-btn')[1]?.click(); });
+  await wait(600);
+  const layers = await F(() => document.querySelector('.air')?.innerText ?? '');
+  await F(() => document.querySelectorAll('.air .seg-btn')[2]?.click());
+  await wait(600);
+  const look = await F(() => document.querySelector('.air')?.innerText ?? '');
+  await F(() => document.querySelector('.air-scale input, .air-scale [role="switch"], .air-scale button')?.click());
+  await wait(400);
+  const i3 = await F(() => window.atlas.air.info);
+  check(['Troposphere', 'Stratosphere', 'Mesosphere', 'Thermosphere', 'Exosphere', 'magnetic shield'].every((w) => layers.includes(w)) && /Aurora/.test(look) && /ozone/i.test(look) && i3.tab === 'look' && i3.toScale,
+    `the layers tab (${layers.length} characters), Look up (${look.length}), the air to scale: ${i3.toScale}`);
+  await F(() => { window.atlas.air.toScale = false; window.atlas.shell.sheet.close(); });
+  await wait(400);
+
+  // Thin air.
+  await F(() => window.atlas.app.activate('thin-air'));
+  await page.waitForFunction(() => window.atlas.app.instance('thin-air')?.ready, null, { timeout: 20000 }).catch(() => {});
+  const thin = await F(() => {
+    const l = window.atlas.app.instance('thin-air'), g = l.def.legend(l);
+    let got = null;
+    l.def.tap(-68.15, -16.5, l, { card: (...a) => { got = a; }, project: () => null, x: 0, y: 0 });
+    return { items: g.items.map((i) => i.label), title: got?.[1], rows: got?.[3]?.map((r) => `${r.label}: ${r.value}`) };
+  });
+  check(thin.items.length === 6 && /^Up to 1,500 m/.test(thin.items[0]) && /death zone/.test(thin.items[5]) && /above the sea/.test(thin.title ?? '') && thin.rows?.some((r) => /Oxygen in a breath: \d\d % of the sea shore’s/.test(r)),
+    `Thin air: ${thin.items[0]} … ${thin.items[5]}; La Paz: ${thin.title} · ${thin.rows?.join(' · ')}`);
+  await F(() => window.atlas.app.deactivate('thin-air'));
+
+  // Aurora now (live from NOAA).
+  await F(() => window.atlas.app.activate('aurora'));
+  await page.waitForFunction(() => { const l = window.atlas.app.instance('aurora'); return l?.ready || l?.error; }, null, { timeout: 45000 }).catch(() => {});
+  const aur = await F(() => {
+    const l = window.atlas.app.instance('aurora'), g = l.def.legend(l), e = l.state.edges;
+    return { error: l.error ?? l.state.error, kp: l.state.kp, edges: e ? e.north.filter((x) => x != null).length + e.south.filter((x) => x != null).length : 0, title: g.title, items: g.items.length };
+  });
+  check(!aur.error && aur.edges > 200 && typeof aur.kp === 'number' && /^Aurora now · Kp/.test(aur.title) && aur.items === 5,
+    `Aurora now: ${aur.title}; the oval's edge at ${aur.edges} longitudes${aur.error ? `; error: ${aur.error}` : ''}`);
+  await F(() => window.atlas.app.deactivate('aurora'));
+
+  // The ozone layer (NASA GIBS): the latest day, then the hole on 1 October.
+  await F(() => window.atlas.app.activate('ozone'));
+  await page.waitForFunction(() => { const l = window.atlas.app.instance('ozone'); return l?.ready || l?.error; }, null, { timeout: 60000 }).catch(() => {});
+  const ozStat = () => F(() => {
+    const l = window.atlas.app.instance('ozone'), g = l.state.grid;
+    let lo = 999, hi = 0, n = 0;
+    if (g) for (const v of g.du) if (Number.isFinite(v)) { n++; if (v < lo) lo = v; if (v > hi) hi = v; }
+    return { error: l.error ?? l.state.error, key: l.state.key, lo, hi, share: g ? n / g.du.length : 0, title: l.def.legend(l).title };
+  });
+  const oz1 = await ozStat();
+  await F(() => window.atlas.app.setOption('ozone', 'when', 'hole'));
+  await page.waitForFunction(() => /-10-01$/.test(window.atlas.app.instance('ozone')?.state.key ?? ''), null, { timeout: 60000 }).catch(() => {});
+  const oz2 = await ozStat();
+  check(!oz1.error && oz1.share > 0.5 && oz1.lo > 50 && oz1.hi < 700 && /The ozone layer · \d{4}-\d\d-\d\d/.test(oz1.title) && /-10-01$/.test(oz2.key ?? '') && oz2.lo < 220,
+    `the ozone layer: ${oz1.title} (${oz1.key}, ${Math.round(oz1.lo)}–${Math.round(oz1.hi)} DU, ${(oz1.share * 100).toFixed(0)} % measured); the hole: ${oz2.key}, lowest ${Math.round(oz2.lo)} DU${oz1.error ? `; error: ${oz1.error}` : ''}`);
+  check(!errors.length, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await ctx.close();
+}
+
+// 82. The rocks below (v0.72.0). Peel the Earth in the Caspian basin, north of the sea (over 15 km of
+// sediments): the panel's Peel tab with its column and slice, and its slider down to the mantle; the Rocks, Fossils and
+// Minerals tabs, each turning on its filter. The five filters: the Earth's layers (a tap's card), Rock types (GLiM's
+// class and Macrostrat's local map), Rocks by age (Macrostrat's tiles and its unit at a tap), Fossils (GBIF's map, a
+// famous site and the records near a tap) and Mines and minerals (USGS's deposits; Escondida's copper).
+{
+  const { page, errors, ctx } = await open({ viewport: { width: 1280, height: 800 } }, '#p=globe&l=political&c=50,40,1.2&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const goTo = async (lon, lat, wz) => { await F(([lon, lat, wz]) => { const v = window.atlas.app.renderer.view; v.flyTo({ lon, lat, zoom: Math.min(v.maxZoom, v.zoom * 2 ** (wz - v.webZoom)) }, 300); }, [lon, lat, wz]); await wait(900); };
+  const tapAt = async (lon, lat) => { const sp = await F(([lon, lat]) => { const r = window.atlas.app.renderer, p = r.view.project(lon, lat), rect = r.canvasRect(); return p && { x: rect.left + p[0], y: rect.top + p[1] }; }, [lon, lat]); if (sp) await page.mouse.click(sp.x, sp.y); return !!sp; };
+  const card = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  const cardDone = (re) => page.waitForFunction((re) => { const t = document.querySelector('.country-card:not([hidden])')?.innerText ?? ''; return t && !new RegExp(re).test(t); }, re, { timeout: 30000 }).catch(() => {});
+  const ready = (id, ms = 40000) => page.waitForFunction((id) => { const l = window.atlas.app.instance(id); return l?.ready || l?.error; }, id, { timeout: ms }).catch(() => {});
+  const state = (id) => F((id) => { const l = window.atlas.app.instance(id); return l ? { error: l.error ?? l.state.error ?? null, options: { ...l.options }, legend: l.def.legend(l) } : null; }, id);
+
+  // Peel in the Caspian basin.
+  await F(() => window.atlas.rocks.peelAt(48.5, 49.5));
+  await page.waitForSelector('.geo-slice', { timeout: 15000 }).catch(() => {});
+  await ready('earth-layers');
+  await wait(800);
+  const p1 = await F(() => { const i = window.atlas.rocks.info; return { open: i.open, tab: i.tab, peel: i.peel, sed: i.column?.sed, moho: i.column?.moho, rects: document.querySelectorAll('.geo-slice rect').length, text: document.querySelector('.geo')?.innerText.replace(/\s+/g, ' ') ?? '' }; });
+  const l1 = await state('earth-layers');
+  check(p1.open && p1.tab === 'peel' && p1.peel === 'sediments' && p1.sed > 15 && p1.moho > 30 && p1.moho < 55 && p1.rects > 150 && /The crust here is [\d.]+ km thick; the mantle starts [\d.]+ km below sea level/.test(p1.text) && /depths stretched/.test(p1.text) && /^3\/7 · The sediments · how thick/.test(l1?.legend.title ?? ''),
+    `peel in the Caspian basin: ${p1.sed} km of sediments, the mantle ${p1.moho} km down, a slice of ${p1.rects} pieces; legend: ${l1?.legend.title}`);
+  await F(() => { const s = document.querySelector('[data-geo="peel"]'); s.value = '6'; s.dispatchEvent(new Event('input', { bubbles: true })); });
+  await wait(800);
+  const l2 = await state('earth-layers'), p2 = await F(() => ({ peel: window.atlas.rocks.info.peel, name: document.querySelector('.geo-peel-name')?.textContent, peeled: document.querySelectorAll('.geo-row.peeled').length }));
+  check(p2.peel === 'mantle' && l2?.options.peel === 'mantle' && /7\/7 · The mantle/.test(p2.name ?? '') && /^7\/7 · The mantle · how deep it starts/.test(l2?.legend.title ?? '') && p2.peeled >= 3,
+    `the slider down to the mantle: ${p2.name}, ${p2.peeled} layers peeled; legend: ${l2?.legend.title}`);
+
+  // The other tabs, each turning on its filter.
+  const tab = async (n) => { await F((n) => document.querySelectorAll('.geo .seg-btn')[n]?.click(), n); await wait(500); return F(() => document.querySelector('.geo')?.innerText.replace(/\s+/g, ' ') ?? ''); };
+  const rocksText = await tab(1);
+  await F(() => document.querySelector('[data-geo-rock="sedimentary"]')?.click());
+  await ready('rock-types');
+  const r1 = await state('rock-types');
+  await F(() => window.atlas.rocks.open('fossils'));
+  await wait(500);
+  const fossilsText = await F(() => document.querySelector('.geo')?.innerText.replace(/\s+/g, ' ') ?? '');
+  await F(() => document.querySelector('[data-geo-fossil="trilobites"]')?.click());
+  await ready('fossils');
+  const f1 = await state('fossils');
+  await F(() => window.atlas.rocks.open('minerals'));
+  await wait(500);
+  const mineralsText = await F(() => document.querySelector('.geo')?.innerText.replace(/\s+/g, ' ') ?? '');
+  await F(() => document.querySelector('[data-geo-mine="copper"]')?.click());
+  await ready('mines');
+  const m1 = await state('mines');
+  check(/Igneous: born from fire/.test(rocksText) && /Sedimentary: laid down in layers/.test(rocksText) && /Metamorphic/.test(rocksText) && r1?.options.show === 'sedimentary'
+    && /Burgess Shale/.test(fossilsText) && f1?.options.group === 'trilobites' && /Trilobites/.test(f1?.legend.title ?? '')
+    && /Oxygen/.test(mineralsText) && /Silicon/.test(mineralsText) && m1?.options.what === 'copper' && /^🟠 Copper · [\d,]+ deposits/.test(m1?.legend.title ?? ''),
+    `the tabs: Rocks → Rock types (${r1?.options.show}), Fossils → ${f1?.legend.title}, Minerals → ${m1?.legend.title}`);
+  for (const id of ['rock-types', 'fossils', 'mines']) await F((id) => window.atlas.app.deactivate(id), id);
+  await F(() => window.atlas.shell.sheet.close());
+  await wait(400);
+
+  // The Earth's layers: a tap's card (still peeled to the mantle).
+  await goTo(48.5, 49.5, 3);
+  await tapAt(48.5, 49.5);
+  await wait(600);
+  const c1 = await card();
+  check(/The layers here/.test(c1) && /The sediments [\d.]+ km/.test(c1) && /The mantle starts [\d.]+ km below sea level/.test(c1) && /The crust in all/.test(c1),
+    `the Earth's layers, a tap: ${c1.slice(0, 160)}…`);
+  await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('earth-layers'); });
+
+  // Rock types: GLiM's class in Colorado, and Macrostrat's local map.
+  await F(() => window.atlas.app.activate('rock-types'));
+  await ready('rock-types');
+  const r2 = await state('rock-types');
+  await goTo(-105, 39.5, 4);
+  await tapAt(-105, 39.5);
+  await cardDone('Asking Macrostrat');
+  const c2 = await card();
+  check(!r2?.error && r2?.legend.items.length >= 12 && /Family/.test(c2) && /Dig down from here/.test(c2),
+    `Rock types: ${r2?.legend.items.length} classes; Colorado: ${c2.slice(0, 200)}…`);
+  await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('rock-types'); });
+
+  // Rocks by age (Macrostrat's tiles): the unit at a tap in southern Germany.
+  await F(() => window.atlas.app.activate('rocks-age'));
+  await ready('rocks-age', 60000);
+  const a1 = await state('rocks-age');
+  await goTo(10, 48, 5);
+  await wait(1500);
+  await tapAt(10, 48);
+  await cardDone('Asking Macrostrat');
+  const c3 = await card();
+  check(!a1?.error && /The age of the rocks at the surface/.test(a1?.legend.title ?? '') && a1?.legend.items.length >= 10 && /Age/.test(c3) && /Period/.test(c3),
+    `Rocks by age: ${a1?.legend.items.length} periods; southern Germany: ${c3.slice(0, 200)}…${a1?.error ? `; error: ${a1.error}` : ''}`);
+  await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('rocks-age'); });
+
+  // Fossils (GBIF): a famous site, then the records near a tap in the American West.
+  await F(() => window.atlas.app.activate('fossils'));
+  await ready('fossils', 60000);
+  const f2 = await state('fossils');
+  await goTo(-110, 47, 3.5);
+  await tapAt(-116.47, 51.43);
+  await wait(600);
+  const c4 = await card();
+  await F(() => window.atlas.shell.card.hide());
+  await goTo(-104, 43, 4);
+  await tapAt(-104, 43);
+  await cardDone('Asking GBIF');
+  const c5 = await card();
+  check(!f2?.error && /Burgess Shale/.test(c4) && /508 million years/.test(c4) && /Fossil records [\d,]+/.test(c5) && /See them on GBIF/.test(c5),
+    `Fossils: the Burgess Shale's card (${c4.slice(0, 80)}…); near a tap: ${c5.slice(0, 200)}…${f2?.error ? `; error: ${f2.error}` : ''}`);
+  await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('fossils'); });
+
+  // Mines and minerals: Escondida, the biggest copper mine.
+  await F(() => window.atlas.app.activate('mines', { options: { what: 'copper' } }));
+  await ready('mines');
+  const esc = await F(() => fetch('data/geology/deposits.json').then((r) => r.json()).then((j) => j.d.find((d) => /Escondida/.test(d[0]))));
+  await goTo(esc?.[1] ?? -69.07, esc?.[2] ?? -24.27, 5);
+  await tapAt(esc?.[1] ?? -69.07, esc?.[2] ?? -24.27);
+  await wait(600);
+  const c6 = await card();
+  check(!!esc && /Escondida/.test(c6) && /Copper/.test(c6) && /Who mines the most/.test(c6),
+    `Mines and minerals: ${c6.slice(0, 200)}…`);
+  await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('mines'); });
+  check(!errors.length, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await ctx.close();
+}
+
+// 83. Sports through time and Sports today (v0.73.0), on a phone. Explore → Time travel → Sports through time lists
+// the collection's stories with two buttons for its map filters, and a story opens with its bar. Where sports were
+// born: the legend counts the places, and Sheffield FC's card says when it was founded and opens its story. Sports
+// today: football's heat map (Brazil a national passion, its card with its league, FIFA and its best results), the
+// national leagues and FIFA's members; rugby's Britain with its four nations on its card. The quizzes Which sport?,
+// Where was it born? and Which came first? (sports), and Pin it's sport pack.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=0,30,1.4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const goTo = async (lon, lat, z) => { await F(([lon, lat, z]) => { const r = window.atlas.app.renderer; r.view.flyTo({ lon, lat, zoom: z }, 0); r.requestRender(); }, [lon, lat, z]); await wait(1000); };
+  const tapAt = async (lon, lat) => { const xy = await F(([lon, lat]) => window.atlas.app.renderer.view.project(lon, lat), [lon, lat]); if (xy) await page.touchscreen.tap(xy[0], xy[1]); return !!xy; };
+  const card = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  // A country's card opens as a strip of three rows: its title opens the whole card.
+  const closeCard = () => F(() => { document.querySelector('.country-card:not([hidden]) .card-close')?.click(); window.atlas.shell.card.hide(); });
+  const fullCard = async () => { await F(() => document.querySelector('.country-card:not([hidden]) .cc-title')?.click()); await wait(500); return card(); };
+  const ready = (id, ms = 30000) => page.waitForFunction((id) => { const l = window.atlas.app.instance(id); return l?.ready || l?.error; }, id, { timeout: ms }).catch(() => {});
+  const state = (id) => F((id) => { const l = window.atlas.app.instance(id); return l ? { error: l.error ?? l.state.error ?? null, options: { ...l.options }, legend: l.def.legend(l) } : null; }, id);
+  const openPicker = async () => {
+    await page.tap('[data-dock="explore"]'); await wait(250); await page.tap('.menu [data-menu="time"]'); await wait(300);
+    await F(() => [...document.querySelectorAll('.mode-card')].find((c) => /Sports through time/.test(c.textContent))?.click());
+    await page.waitForSelector('.war-card', { timeout: 15000 }).catch(() => {});
+  };
+
+  // The picker: every story, and the two filters.
+  await openPicker();
+  const idx = await F(() => fetch('data/sports/index.json').then((r) => r.json()));
+  const list = idx.conflicts ?? idx.stories ?? [];
+  const pk = await F(() => ({ cards: [...document.querySelectorAll('.war-card')].map((c) => c.dataset.war), filters: [...document.querySelectorAll('[data-filter]')].map((b) => b.dataset.filter) }));
+  check(list.length >= 12 && pk.cards.length === list.length && pk.filters.join() === 'sports-today,sports', `the Sports through time picker: ${pk.cards.length} stories (${list.length} in the index); filters ${pk.filters.join(', ')}`);
+  const first = list.find((s) => s.id === 'the-rules-of-football') ?? list[0];
+  await F((id) => document.querySelector(`.war-card[data-war="${id}"]`)?.click(), first?.id);
+  await page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {});
+  await wait(1500);
+  const bar = await F(() => ({ mode: window.atlas.app.mode, title: document.querySelector('.warbar .wb-title')?.textContent ?? '' }));
+  check(bar.mode === 'sports' && bar.title.length > 3, `a story opens: ${bar.mode}, "${bar.title}"`);
+  await F(() => document.querySelector('.warbar .wb-exit')?.click());
+  await wait(1500);
+
+  // Where sports were born, from the picker's button: Sheffield FC's card and its story.
+  await openPicker();
+  await F(() => document.querySelector('[data-filter="sports"]')?.click());
+  await ready('sports');
+  const s1 = await state('sports');
+  const items = await F(() => fetch('data/sports/items.json').then((r) => r.json()).then((j) => j.items));
+  const sfc = items.find((x) => x.id === 'sheffield-fc');
+  await goTo(sfc?.at[0] ?? -1.47, sfc?.at[1] ?? 53.38, 40);
+  await tapAt(sfc?.at[0] ?? -1.47, sfc?.at[1] ?? 53.38);
+  await wait(800);
+  const c1 = await card();
+  check(!s1?.error && /^\d+ places in the story of sport/.test(s1?.legend.title ?? '') && Number(/^\d+/.exec(s1?.legend.title ?? '')?.[0]) >= 150 && s1?.legend.items.length >= 6
+    && /Sheffield/.test(c1) && /Founded/.test(c1) && /1857/.test(c1) && /Open its story/.test(c1),
+    `Where sports were born: ${s1?.legend.title}, ${s1?.legend.items.length} sports; Sheffield FC: ${c1.slice(0, 120)}…`);
+  await F(() => [...document.querySelectorAll('.country-card:not([hidden]) button')].find((b) => /Open its story/.test(b.textContent))?.click());
+  await page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {});
+  await wait(1500);
+  const bar2 = await F(() => ({ mode: window.atlas.app.mode, title: document.querySelector('.warbar .wb-title')?.textContent ?? '' }));
+  check(bar2.mode === 'sports' && sfc && bar2.title.length > 3, `"Open its story" opens Sheffield FC's story (${bar2.title})`);
+  await F(() => document.querySelector('.warbar .wb-exit')?.click());
+  await wait(1500);
+  await closeCard();
+  await F(() => window.atlas.app.deactivate('sports'));
+
+  // Sports today, from the picker's other button: football's heat map and Brazil's card.
+  await openPicker();
+  await F(() => document.querySelector('[data-filter="sports-today"]')?.click());
+  await ready('sports-today');
+  const t1 = await state('sports-today');
+  await goTo(-47.9, -12, 3);
+  await tapAt(-47.9, -12);
+  await wait(800);
+  const c2 = await fullCard();
+  check(!t1?.error && /^⚽ Football \(soccer\) · How popular it is/.test(t1?.legend.title ?? '') && t1?.legend.items.length === 4 && /World body: FIFA/.test(t1?.legend.note ?? '') && /Olympic/.test(t1?.legend.note ?? '') && /As of 2026-12/.test(t1?.legend.note ?? '')
+    && /How popular\s*A national passion/.test(c2) && /League/.test(c2) && /Série A/.test(c2) && /Member of FIFA\s*since 19\d\d/.test(c2) && /Best results/.test(c2),
+    `Sports today: ${t1?.legend.title}; Brazil: ${c2.slice(0, 220)}…`);
+  await closeCard();
+  await F(() => window.atlas.app.setOption('sports-today', 'show', 'league'));
+  await wait(400);
+  const t2 = await state('sports-today');
+  await F(() => window.atlas.app.setOption('sports-today', 'show', 'member'));
+  await wait(400);
+  const t3 = await state('sports-today');
+  check(/· National leagues/.test(t2?.legend.title ?? '') && t2?.legend.items.some((i) => /A professional league/.test(i.label)) && /· Members of FIFA/.test(t3?.legend.title ?? '') && t3?.legend.items.some((i) => /Full member/.test(i.label)),
+    `the leagues (${t2?.legend.items.map((i) => i.label).join(', ')}) and FIFA's members (${t3?.legend.items.map((i) => i.label).join(', ')})`);
+  // Rugby: Britain's four nations.
+  await F(() => { window.atlas.app.setOption('sports-today', 'sport', 'rugby'); window.atlas.app.setOption('sports-today', 'show', 'level'); });
+  await wait(500);
+  const t4 = await state('sports-today');
+  await goTo(-2, 53, 4);
+  await tapAt(-1.5, 52.5);
+  await wait(800);
+  const c3 = await fullCard();
+  check(/^🏉 Rugby union · How popular it is/.test(t4?.legend.title ?? '') && /World Rugby/.test(t4?.legend.note ?? '') && /England/.test(c3) && /Scotland/.test(c3) && /Wales/.test(c3) && /Six Nations|Premiership/.test(c3),
+    `rugby: ${t4?.legend.title}; Britain: ${c3.slice(0, 220)}…`);
+  await closeCard();
+  await F(() => window.atlas.app.deactivate('sports-today'));
+
+  // The quizzes.
+  for (const kind of ['sport', 'sportfrom']) {
+    await F((k) => window.atlas.learn.startQuiz(k, 'world'), kind);
+    await page.waitForSelector('.learn-card:not([hidden]) .quiz-opt', { timeout: 30000 }).catch(() => {});
+    const q = await F(() => ({ head: document.querySelector('.learn-card .tool-head')?.textContent ?? '', q: document.querySelector('.learn-card .quiz-q')?.textContent ?? '', item: document.querySelector('.learn-card .quiz-item, .learn-card .item-sample')?.textContent ?? '', opts: [...document.querySelectorAll('.learn-card .quiz-opt')].map((b) => b.textContent) }));
+    await F(() => document.querySelector('.learn-card .quiz-opt')?.click());
+    await wait(400);
+    const fb = await F(() => document.querySelector('.learn-card .quiz-fb')?.textContent ?? '');
+    check(/1\/10/.test(q.head) && q.opts.length === 4 && new Set(q.opts).size === 4 && !!q.item && !!fb, `quiz "${kind}": ${q.q} ${q.item} (${q.opts.join(' / ')}) → ${fb.slice(0, 60)}`);
+    await F(() => window.atlas.learn.stopQuiz?.());
+    await wait(300);
+  }
+  await F(() => window.atlas.learn.startQuiz('sportorder', 'world'));
+  await page.waitForFunction(() => window.atlas.learn.quiz?.qs?.length, null, { timeout: 15000 }).catch(() => {});
+  await wait(600);
+  const oq = await F(() => { const q = window.atlas.learn.quiz; return q && { n: q.qs.length, set: q.qs[0].set?.map((x) => x.name.en) }; });
+  check(oq?.n === 10 && oq.set?.length === 4, `Which came first? (sports): ${oq?.n} rounds of four (${oq?.set?.join(' / ')})`);
+  await F(() => window.atlas.learn.stopQuiz?.());
+
+  // Pin it's sport pack.
+  await F(() => window.atlas.play.pin.start({ pack: 'sports' }));
+  await page.waitForFunction(() => !!window.atlas.play.pin.info, null, { timeout: 15000 }).catch(() => {});
+  const pin = await F(() => { const i = window.atlas.play.pin.info; return i && { pack: i.pack, place: i.place?.[0] }; });
+  const pins = await F(() => fetch('data/play/pins.json').then((r) => r.json()).then((j) => (j.packs ?? j).sports?.length ?? 0));
+  check(pin?.pack === 'sports' && !!pin.place && pins >= 40, `Pin it, sport's grounds and clubs: ${pins} places; first "${pin?.place}"`);
+  await F(() => window.atlas.play.pin.stop?.());
+  check(!errors.length, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await ctx.close();
+}
+
+// 84. Sports through time: bat, stick and racket (v0.74.0), on a phone. The picker lists the new stories and a
+// cricket story opens. Where sports were born, one sport at a time: Lord's for cricket, the Victoria Skating Rink for
+// ice hockey. Sports today for each of the eleven new sports (their legend, world body and date); India's cricket
+// card (a national passion, its league, the ICC), the ICC's associate members, Canada's ice hockey. The Which sport?
+// quiz knows all the sports.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=0,30,1.4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const goTo = async (lon, lat, z) => { await F(([lon, lat, z]) => { const r = window.atlas.app.renderer; r.view.flyTo({ lon, lat, zoom: z }, 0); r.requestRender(); }, [lon, lat, z]); await wait(1000); };
+  const tapAt = async (lon, lat) => { const xy = await F(([lon, lat]) => window.atlas.app.renderer.view.project(lon, lat), [lon, lat]); if (xy) await page.touchscreen.tap(xy[0], xy[1]); return !!xy; };
+  const card = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  const closeCard = () => F(() => { document.querySelector('.country-card:not([hidden]) .card-close')?.click(); window.atlas.shell.card.hide(); });
+  const fullCard = async () => { await F(() => document.querySelector('.country-card:not([hidden]) .cc-title')?.click()); await wait(500); return card(); };
+  const ready = (id, ms = 30000) => page.waitForFunction((id) => { const l = window.atlas.app.instance(id); return l?.ready || l?.error; }, id, { timeout: ms }).catch(() => {});
+  const state = (id) => F((id) => { const l = window.atlas.app.instance(id); return l ? { error: l.error ?? l.state.error ?? null, options: { ...l.options }, legend: l.def.legend(l) } : null; }, id);
+  const openPicker = async () => {
+    await page.tap('[data-dock="explore"]'); await wait(250); await page.tap('.menu [data-menu="time"]'); await wait(300);
+    await F(() => [...document.querySelectorAll('.mode-card')].find((c) => /Sports through time/.test(c.textContent))?.click());
+    await page.waitForSelector('.war-card', { timeout: 15000 }).catch(() => {});
+  };
+  const NEW = ['cricket-and-its-laws', 'cricket-goes-round-the-world', 'baseball-from-rounders', 'baseball-around-the-world', 'tennis', 'racket-sports', 'golf', 'polo', 'field-hockey', 'ice-hockey', 'lacrosse'];
+
+  // The picker and a cricket story.
+  await openPicker();
+  const idx = await F(() => fetch('data/sports/index.json').then((r) => r.json()));
+  const list = idx.conflicts ?? idx.stories ?? [];
+  const cards = await F(() => [...document.querySelectorAll('.war-card')].map((c) => c.dataset.war));
+  const missing = NEW.filter((id) => !cards.includes(id));
+  check(list.length >= 23 && !missing.length && cards.length === list.length, `the picker: ${cards.length} stories, the new ones all there${missing.length ? ` (missing ${missing.join(', ')})` : ''}`);
+  await F(() => document.querySelector('.war-card[data-war="cricket-and-its-laws"]')?.click());
+  await page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {});
+  await wait(1500);
+  const bar = await F(() => ({ mode: window.atlas.app.mode, title: document.querySelector('.warbar .wb-title')?.textContent ?? '' }));
+  check(bar.mode === 'sports' && bar.title.length > 3, `a cricket story opens: ${bar.mode}, "${bar.title}"`);
+  await F(() => document.querySelector('.warbar .wb-exit')?.click());
+  await wait(1500);
+
+  // Where sports were born, one sport at a time.
+  const items = await F(() => fetch('data/sports/items.json').then((r) => r.json()).then((j) => j.items));
+  const cats = (await F(() => fetch('data/sports/index.json').then((r) => r.json()))).categories ?? [];
+  const per = Object.fromEntries(['cricket', 'baseball', 'tennis', 'badminton', 'tabletennis', 'squash', 'golf', 'hockey', 'icehockey', 'lacrosse', 'polo'].map((c) => [c, items.filter((x) => x.cat === c).length]));
+  await F(() => window.atlas.app.activate('sports'));
+  await ready('sports');
+  for (const [sport, id, re] of [['cricket', 'lords', /Lord/], ['icehockey', 'montreal-victoria-rink', /Victoria Skating Rink/]]) {
+    await F((s) => window.atlas.app.setOption('sports', 'sport', s), sport);
+    await wait(400);
+    const it = items.find((x) => x.id === id);
+    await goTo(it?.at[0] ?? 0, it?.at[1] ?? 0, 40);
+    await tapAt(it?.at[0] ?? 0, it?.at[1] ?? 0);
+    await wait(800);
+    const c = await card();
+    const s = await state('sports');
+    check(!!it && !s?.error && re.test(c) && /Open its story/.test(c), `Where sports were born, ${sport} only (${per[sport]} places): ${c.slice(0, 110)}…`);
+    await closeCard();
+  }
+  check(cats.length >= 20 && Object.values(per).every((n) => n >= 8), `${cats.length} sports in the collection; places per new sport: ${Object.entries(per).map(([c, n]) => `${c} ${n}`).join(', ')}`);
+  await F(() => window.atlas.app.deactivate('sports'));
+
+  // Sports today for each new sport.
+  await F(() => window.atlas.app.activate('sports-today'));
+  await ready('sports-today');
+  const today = [];
+  for (const sport of ['cricket', 'baseball', 'tennis', 'badminton', 'tabletennis', 'squash', 'golf', 'hockey', 'icehockey', 'lacrosse', 'polo']) {
+    await F((s) => { window.atlas.app.setOption('sports-today', 'sport', s); window.atlas.app.setOption('sports-today', 'show', 'level'); }, sport);
+    await page.waitForFunction((s) => { const l = window.atlas.app.instance('sports-today'); return l && (l.error || l.def.legend(l)?.title?.includes('How popular')) && l.options.sport === s; }, sport, { timeout: 15000 }).catch(() => {});
+    await wait(300);
+    const t = await state('sports-today');
+    const name = cats.find((c) => c.id === sport)?.name.en ?? sport;
+    // The legend lists only the levels some country has: golf, squash, field hockey, lacrosse and polo are nobody's national passion.
+    today.push({ sport, ok: !t?.error && t?.legend.title.includes(`${name} · How popular it is`) && t?.legend.items.length >= 2 && t?.legend.items.length <= 4 && /World body/.test(t?.legend.note ?? '') && /As of 20\d\d-\d\d/.test(t?.legend.note ?? ''), title: t?.legend.title });
+  }
+  check(today.every((t) => t.ok), `Sports today for the eleven new sports: ${today.map((t) => (t.ok ? t.sport : `${t.sport} ✗ (${t.title})`)).join(', ')}`);
+  await F(() => window.atlas.app.setOption('sports-today', 'sport', 'cricket'));
+  await wait(500);
+  await goTo(78.9, 22, 3);
+  await tapAt(78.9, 22);
+  await wait(800);
+  const india = await fullCard();
+  await closeCard();
+  await F(() => window.atlas.app.setOption('sports-today', 'show', 'member'));
+  await wait(400);
+  const icc = await state('sports-today');
+  check(/How popular\s*A national passion/.test(india) && /Indian Premier League|IPL/.test(india) && /Member of/.test(india) && icc?.legend.items.some((i) => /Associate member/.test(i.label)),
+    `cricket: India ${india.slice(0, 200)}…; members (${icc?.legend.items.map((i) => i.label).join(', ')})`);
+  await F(() => { window.atlas.app.setOption('sports-today', 'sport', 'icehockey'); window.atlas.app.setOption('sports-today', 'show', 'level'); });
+  await wait(500);
+  await goTo(-100, 56, 3);
+  await tapAt(-100, 56);
+  await wait(800);
+  const canada = await fullCard();
+  check(/How popular\s*A national passion/.test(canada) && /NHL|National Hockey League/.test(canada), `ice hockey: Canada ${canada.slice(0, 200)}…`);
+  await closeCard();
+  await F(() => window.atlas.app.deactivate('sports-today'));
+
+  // The Which sport? quiz knows all the sports.
+  await F(() => window.atlas.learn.startQuiz('sport', 'world'));
+  await page.waitForSelector('.learn-card:not([hidden]) .quiz-opt', { timeout: 30000 }).catch(() => {});
+  const sq = await F(() => ({ cats: window.atlas.learn.sportCats?.size ?? 0, opts: [...document.querySelectorAll('.learn-card .quiz-opt')].map((b) => b.textContent) }));
+  check(sq.cats >= 19 && sq.opts.length === 4, `Which sport? draws on ${sq.cats} sports (${sq.opts.join(' / ')})`);
+  await F(() => window.atlas.learn.stopQuiz?.());
+  check(!errors.length, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await ctx.close();
+}
+
+// 85. Sports through time: court, combat, speed and water (v0.75.0), on a phone. The picker lists the new stories
+// and the basketball story opens. Where sports were born, one sport at a time: Naismith's YMCA school for basketball,
+// the Kodokan for judo. Sports today for each of the eighteen new sports (their legend, world body and date);
+// Lithuania's basketball card, and sumo, a sport of competitions rather than leagues: Japan's card names its top
+// competition, and the league view says "National competitions". The Which sport? quiz knows all the sports.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=0,30,1.4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const goTo = async (lon, lat, z) => { await F(([lon, lat, z]) => { const r = window.atlas.app.renderer; r.view.flyTo({ lon, lat, zoom: z }, 0); r.requestRender(); }, [lon, lat, z]); await wait(1000); };
+  const tapAt = async (lon, lat) => { const xy = await F(([lon, lat]) => window.atlas.app.renderer.view.project(lon, lat), [lon, lat]); if (xy) await page.touchscreen.tap(xy[0], xy[1]); return !!xy; };
+  const card = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  const closeCard = () => F(() => { document.querySelector('.country-card:not([hidden]) .card-close')?.click(); window.atlas.shell.card.hide(); });
+  const fullCard = async () => { await F(() => document.querySelector('.country-card:not([hidden]) .cc-title')?.click()); await wait(500); return card(); };
+  const ready = (id, ms = 30000) => page.waitForFunction((id) => { const l = window.atlas.app.instance(id); return l?.ready || l?.error; }, id, { timeout: ms }).catch(() => {});
+  const state = (id) => F((id) => { const l = window.atlas.app.instance(id); return l ? { error: l.error ?? l.state.error ?? null, options: { ...l.options }, legend: l.def.legend(l) } : null; }, id);
+  const openPicker = async () => {
+    await page.tap('[data-dock="explore"]'); await wait(250); await page.tap('.menu [data-menu="time"]'); await wait(300);
+    await F(() => [...document.querySelectorAll('.mode-card')].find((c) => /Sports through time/.test(c.textContent))?.click());
+    await page.waitForSelector('.war-card', { timeout: 15000 }).catch(() => {});
+  };
+  const NEW = ['basketball', 'volleyball', 'handball', 'gymnastics', 'boxing', 'wrestling', 'sumo', 'martial-arts', 'fencing', 'athletics', 'swimming', 'surfing', 'cycling', 'motor-racing', 'horse-racing', 'skiing'];
+  const SPORTS = ['basketball', 'volleyball', 'handball', 'boxing', 'wrestling', 'judo', 'karate', 'taekwondo', 'fencing', 'sumo', 'athletics', 'swimming', 'gymnastics', 'cycling', 'motorsport', 'horseracing', 'skiing', 'surfing'];
+
+  // The picker and the basketball story.
+  await openPicker();
+  const idx = await F(() => fetch('data/sports/index.json').then((r) => r.json()));
+  const list = idx.conflicts ?? idx.stories ?? [];
+  const cards = await F(() => [...document.querySelectorAll('.war-card')].map((c) => c.dataset.war));
+  const missing = NEW.filter((id) => !cards.includes(id));
+  check(list.length >= 39 && !missing.length && cards.length === list.length, `the picker: ${cards.length} stories, the new ones all there${missing.length ? ` (missing ${missing.join(', ')})` : ''}`);
+  await F(() => document.querySelector('.war-card[data-war="basketball"]')?.click());
+  await page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {});
+  await wait(1500);
+  const bar = await F(() => ({ mode: window.atlas.app.mode, title: document.querySelector('.warbar .wb-title')?.textContent ?? '' }));
+  check(bar.mode === 'sports' && bar.title.length > 3, `the basketball story opens: ${bar.mode}, "${bar.title}"`);
+  await F(() => document.querySelector('.warbar .wb-exit')?.click());
+  await wait(1500);
+
+  // Where sports were born, one sport at a time.
+  const items = await F(() => fetch('data/sports/items.json').then((r) => r.json()).then((j) => j.items));
+  const cats = idx.categories ?? [];
+  const per = Object.fromEntries(SPORTS.map((c) => [c, items.filter((x) => x.cat === c).length]));
+  await F(() => window.atlas.app.activate('sports'));
+  await ready('sports');
+  for (const [sport, id, re] of [['basketball', 'springfield-ymca-training-school', /Springfield/], ['judo', 'kodokan', /K[oō]d[oō]kan/]]) {
+    await F((s) => window.atlas.app.setOption('sports', 'sport', s), sport);
+    await wait(400);
+    const it = items.find((x) => x.id === id);
+    await goTo(it?.at[0] ?? 0, it?.at[1] ?? 0, 40);
+    await tapAt(it?.at[0] ?? 0, it?.at[1] ?? 0);
+    await wait(800);
+    const c = await card();
+    const s = await state('sports');
+    check(!!it && !s?.error && re.test(c) && /Open its story/.test(c), `Where sports were born, ${sport} only (${per[sport]} places): ${c.slice(0, 110)}…`);
+    await closeCard();
+  }
+  check(cats.length >= 38 && Object.values(per).every((n) => n >= 5), `${cats.length} sports in the collection; places per new sport: ${Object.entries(per).map(([c, n]) => `${c} ${n}`).join(', ')}`);
+  await F(() => window.atlas.app.deactivate('sports'));
+
+  // Sports today for each new sport. Only basketball, volleyball and handball have leagues; the others hold competitions.
+  await F(() => window.atlas.app.activate('sports-today'));
+  await ready('sports-today');
+  const today = [];
+  for (const sport of SPORTS) {
+    await F((s) => { window.atlas.app.setOption('sports-today', 'sport', s); window.atlas.app.setOption('sports-today', 'show', 'level'); }, sport);
+    await page.waitForFunction((s) => { const l = window.atlas.app.instance('sports-today'); return l && (l.error || l.def.legend(l)?.title?.includes('How popular')) && l.options.sport === s; }, sport, { timeout: 15000 }).catch(() => {});
+    await wait(300);
+    const t = await state('sports-today');
+    const name = cats.find((c) => c.id === sport)?.name.en ?? sport;
+    // The legend lists only the levels some country has.
+    today.push({ sport, ok: !t?.error && t?.legend.title.includes(`${name} · How popular it is`) && t?.legend.items.length >= 2 && t?.legend.items.length <= 4 && /World body|No world body/.test(t?.legend.note ?? '') && /As of 20\d\d-\d\d/.test(t?.legend.note ?? ''), title: t?.legend.title });
+  }
+  check(today.every((t) => t.ok), `Sports today for the eighteen new sports: ${today.map((t) => (t.ok ? t.sport : `${t.sport} ✗ (${t.title})`)).join(', ')}`);
+  await F(() => window.atlas.app.setOption('sports-today', 'sport', 'basketball'));
+  await wait(500);
+  await goTo(23.9, 55.3, 5);
+  await tapAt(23.9, 55.3);
+  await wait(800);
+  const lithuania = await fullCard();
+  await closeCard();
+  check(/How popular\s*A national passion/.test(lithuania) && /League/.test(lithuania), `basketball: Lithuania ${lithuania.slice(0, 200)}…`);
+  await F(() => { window.atlas.app.setOption('sports-today', 'sport', 'sumo'); window.atlas.app.setOption('sports-today', 'show', 'level'); });
+  await wait(500);
+  await goTo(138.5, 36.5, 4);
+  await tapAt(138.5, 36.5);
+  await wait(800);
+  const japan = await fullCard();
+  await closeCard();
+  await F(() => window.atlas.app.setOption('sports-today', 'show', 'league'));
+  await wait(400);
+  const comp = await state('sports-today');
+  check(/How popular\s*(A national passion|A major sport)/.test(japan) && /Top competition/.test(japan) && /A professional competition/.test(japan)
+    && /National competitions/.test(comp?.legend.title ?? '') && comp?.legend.items.some((i) => /competition/.test(i.label)),
+    `sumo: Japan ${japan.slice(0, 200)}…; ${comp?.legend.title} (${comp?.legend.items.map((i) => i.label).join(', ')})`);
+  await F(() => window.atlas.app.deactivate('sports-today'));
+
+  // The Which sport? quiz knows all the sports.
+  await F(() => window.atlas.learn.startQuiz('sport', 'world'));
+  await page.waitForSelector('.learn-card:not([hidden]) .quiz-opt', { timeout: 30000 }).catch(() => {});
+  const sq = await F(() => ({ cats: window.atlas.learn.sportCats?.size ?? 0, opts: [...document.querySelectorAll('.learn-card .quiz-opt')].map((b) => b.textContent) }));
+  check(sq.cats >= 37 && sq.opts.length === 4, `Which sport? draws on ${sq.cats} sports (${sq.opts.join(' / ')})`);
+  await F(() => window.atlas.learn.stopQuiz?.());
+  check(!errors.length, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await ctx.close();
+}
+
+// 86. Island names, and Sardinia's own past (v0.76.0), on a phone. Over the western Mediterranean the map names
+// Sardinia, Corsica and the Balearic Islands (an island group, in small capitals) in their own style; Islands in the
+// labels takes them away, and so do the country names (games hide them with those). They stay at a past date. In 8000
+// BC, Life in the past gives Sardinia its own foragers and Madagascar its own, though the border map draws both as
+// one "Hunters-gatherers" shape.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=6,40,1.4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const drawn = () => F(() => window.atlas.app.renderer.labels.drawn.map((d) => d.text));
+  const goTo = async (lon, lat, z) => { await F(([lon, lat, z]) => { const r = window.atlas.app.renderer; r.view.flyTo({ lon, lat, zoom: z }, 0); r.requestRender(); }, [lon, lat, z]); await wait(1200); };
+  const tapAt = async (lon, lat) => { const sp = await F(([lon, lat]) => { const r = window.atlas.app.renderer, p = r.view.project(lon, lat), rect = r.canvasRect(); return p && { x: rect.left + p[0], y: rect.top + p[1] }; }, [lon, lat]); if (sp) await page.touchscreen.tap(sp.x, sp.y); return !!sp; };
+  const cardText = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  await page.waitForFunction(() => window.atlas.app.renderer.islands?.length > 300, null, { timeout: 20000 }).catch(() => {});
+  const info = await F(() => { const r = window.atlas.app.renderer; return { n: r.islands.length, groups: r.islands.filter((i) => i.group).length, sardinia: r.islands.find((i) => i.name === 'Sardinia'), iceland: r.islands.some((i) => i.name === 'Iceland') }; });
+  check(info.n > 300 && info.groups > 50 && info.sardinia?.es === 'Cerdeña' && !info.iceland, `${info.n} island names (${info.groups} groups); Sardinia is "${info.sardinia?.es}" in Spanish; Iceland keeps its country name`);
+  await goTo(7, 40.5, 5.2);
+  const names = await drawn();
+  check(['Sardinia', 'Corsica', 'Sicily'].every((n) => names.includes(n)) && ['ITALY', 'FRANCE'].every((n) => names.includes(n)), `the western Mediterranean names its islands: ${names.filter((n) => /Sardinia|Corsica|Balearic|Sicily|Mallorca/i.test(n)).join(', ')} (with ${names.filter((n) => /ITALY|FRANCE|SPAIN/.test(n)).join(', ')})`);
+  const style = await F(() => { const r = window.atlas.app.renderer, th = r.theme ?? null; return { island: th?.island ?? null }; });
+  await F(() => { const r = window.atlas.app.renderer; r.settings.labels.islands = false; r.requestRender(); });
+  await wait(800);
+  const off = await drawn();
+  await F(() => { const r = window.atlas.app.renderer; r.settings.labels.islands = true; r.settings.labels.countries = false; r.requestRender(); });
+  await wait(800);
+  const noCountries = await drawn();
+  await F(() => { const r = window.atlas.app.renderer; r.settings.labels.countries = true; r.requestRender(); });
+  check(!off.includes('Sardinia') && !noCountries.includes('Sardinia'), `Islands off: ${off.includes('Sardinia') ? 'Sardinia still there' : 'gone'}; country names off: ${noCountries.includes('Sardinia') ? 'Sardinia still there' : 'gone'}${style.island ? ` (island colour ${style.island})` : ''}`);
+
+  // 8000 BC: the names stay, and Life in the past tells Sardinia from Madagascar.
+  await page.waitForFunction(() => window.atlas.then, null, { timeout: 20000 }).catch(() => {});
+  await F(() => window.atlas.then.set(-8000));
+  await page.waitForFunction(() => window.atlas.then.info?.loaded && window.atlas.then.polityAt(9, 40), null, { timeout: 20000 }).catch(() => {});
+  const polities = await F(() => [window.atlas.then.polityAt(9, 40), window.atlas.then.polityAt(46.9, -19.5)]);
+  // Closer in, with room for the Balearic Islands' name (a group, in capitals) beside Sardinia's.
+  await goTo(6, 40, 6.5);
+  await page.waitForFunction(() => window.atlas.app.renderer.labels.drawn.some((d) => d.text === 'Sardinia'), null, { timeout: 5000 }).catch(() => {});
+  const past = await drawn();
+  check(past.includes('Sardinia') && past.some((n) => n === 'BALEARIC ISLANDS' || n === 'Mallorca'), `in 8000 BC the map still names the islands: ${past.filter((n) => /Sardinia|Corsica|BALEARIC|Mallorca|Menorca|Sicily/.test(n)).join(', ')}`);
+  await goTo(9, 40.1, 5.5);
+  await F(() => window.atlas.app.activate('life-past'));
+  await page.waitForFunction(() => window.atlas.app.instance('life-past')?.ready, null, { timeout: 20000 }).catch(() => {});
+  await wait(1200);
+  await tapAt(9.05, 40.0);
+  await page.waitForSelector('.country-card:not([hidden])', { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const sard = await cardText();
+  await F(() => window.atlas.shell.card.hide());
+  await goTo(46.9, -19.5, 4.5);
+  await tapAt(46.9, -19.5);
+  await page.waitForSelector('.country-card:not([hidden])', { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const mada = await cardText();
+  await F(() => window.atlas.shell.card.hide());
+  check(polities[0] && polities[0] === polities[1] && /Prehistoric Sardinia/.test(sard) && !/Island hunter-gatherers|Madagascar/.test(sard) && /Island hunter-gatherers/.test(mada) && !/Sardinia/.test(mada),
+    `8000 BC, both "${polities[0]}": Sardinia ${sard.slice(0, 140)}… / Madagascar ${mada.slice(0, 120)}…`);
+  await F(() => window.atlas.app.deactivate('life-past'));
+  check(!errors.length, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await ctx.close();
+}
+
+// 87. Animals we tamed and bred and the Dog breeds map (v0.77.0), on a phone. Explore → Time travel → Animals we
+// tamed and bred lists its stories with two buttons for its map filters, and a story opens with its bar. Dog breeds:
+// the legend counts the breeds by group; a breed's card says where, since when and what it was bred for, how it
+// changed and the breeds it came from (a tap on one opens its card); at 1800 the map has fewer breeds; the search
+// finds a breed. Where animals were tamed: its legend, and a site's card opens its story. The quizzes Which breed is
+// this?, Where is this breed from? and What was it bred for?, and Pin it's dog breeds pack.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=0,40,1.4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const goTo = async (lon, lat, z) => { await F(([lon, lat, z]) => { const r = window.atlas.app.renderer; r.view.flyTo({ lon, lat, zoom: z }, 0); r.requestRender(); }, [lon, lat, z]); await wait(1200); };
+  const tapAt = async (lon, lat) => { const sp = await F(([lon, lat]) => { const r = window.atlas.app.renderer, p = r.view.project(lon, lat), rect = r.canvasRect(); return p && { x: rect.left + p[0], y: rect.top + p[1] }; }, [lon, lat]); if (sp) await page.touchscreen.tap(sp.x, sp.y); return !!sp; };
+  // A dot of a filter's crowd, wherever the crowd moved it.
+  const tapDot = async (layer, id) => { const sp = await F(([layer, id]) => { const l = window.atlas.app.instance(layer), p = l?.state.crowd?.placed.find((d) => d.it.id === id), rect = window.atlas.app.renderer.canvasRect(); return p && { x: rect.left + p.x, y: rect.top + p.y }; }, [layer, id]); if (sp) await page.touchscreen.tap(sp.x, sp.y); return !!sp; };
+  const card = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  const closeCard = () => F(() => { document.querySelector('.country-card:not([hidden]) .card-close')?.click(); window.atlas.shell.card.hide(); });
+  const ready = (id, ms = 30000) => page.waitForFunction((id) => { const l = window.atlas.app.instance(id); return l?.ready || l?.error; }, id, { timeout: ms }).catch(() => {});
+  const state = (id) => F((id) => { const l = window.atlas.app.instance(id); return l ? { error: l.error ?? l.state.error ?? null, options: { ...l.options }, legend: l.def.legend(l) } : null; }, id);
+  const openPicker = async () => {
+    await page.tap('[data-dock="explore"]'); await wait(250); await page.tap('.menu [data-menu="time"]'); await wait(300);
+    await F(() => [...document.querySelectorAll('.mode-card')].find((c) => /Animals we tamed and bred/.test(c.textContent))?.click());
+    await page.waitForSelector('.war-card', { timeout: 15000 }).catch(() => {});
+  };
+
+  // The picker: every story, and the two filters; a story opens.
+  await openPicker();
+  const idx = await F(() => fetch('data/breeds/index.json').then((r) => r.json()));
+  const list = idx.conflicts ?? idx.stories ?? [];
+  const pk = await F(() => ({ cards: [...document.querySelectorAll('.war-card')].map((c) => c.dataset.war), filters: [...document.querySelectorAll('[data-filter]')].map((b) => b.dataset.filter) }));
+  check(list.length >= 12 && pk.cards.length === list.length && pk.filters.join() === 'dog-breeds,horse-breeds,pack-breeds,tamed', `the Animals we tamed and bred picker: ${pk.cards.length} stories (${list.length} in the index); filters ${pk.filters.join(', ')}`);
+  const first = list.find((s) => s.id === 'wolf-to-dog') ?? list[0];
+  await F((id) => document.querySelector(`.war-card[data-war="${id}"]`)?.click(), first?.id);
+  await page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {});
+  await wait(1500);
+  const bar = await F(() => ({ mode: window.atlas.app.mode, title: document.querySelector('.warbar .wb-title')?.textContent ?? '' }));
+  check(bar.mode === 'breeds' && bar.title.length > 3, `a story opens: ${bar.mode}, "${bar.title}"`);
+  await F(() => document.querySelector('.warbar .wb-exit')?.click());
+  await wait(1500);
+
+  // Dog breeds, from the picker's button: the legend, a breed's card and the breed it came from.
+  await openPicker();
+  await F(() => document.querySelector('[data-filter="dog-breeds"]')?.click());
+  await ready('dog-breeds');
+  const d1 = await state('dog-breeds');
+  const atlas = await F(() => fetch('data/breeds-atlas/dog.json').then((r) => r.json()));
+  const n0 = Number(/^(\d+)/.exec(d1?.legend.title ?? '')?.[1] ?? 0);
+  check(!d1?.error && /^\d+ dog breeds$/.test(d1?.legend.title ?? '') && n0 === atlas.breeds.length && n0 >= 350 && d1.legend.items.filter((i) => /\(\d+\)$/.test(i.label)).length >= 10 && d1.legend.items.some((i) => /^Hollow: lost breeds/.test(i.label)),
+    `Dog breeds: ${d1?.legend.title}; ${d1?.legend.items.map((i) => i.label).join(', ')}`);
+  const byId = new Map(atlas.breeds.map((b) => [b.id, b]));
+  const kid = atlas.breeds.find((b) => b.wp >= 30 && b.pa?.some((p) => byId.has(p)) && b.s !== 'lost');
+  const parent = byId.get(kid?.pa.find((p) => byId.has(p)));
+  await goTo(kid?.at[0] ?? 0, kid?.at[1] ?? 50, 9);
+  await tapDot('dog-breeds', kid?.id);
+  await wait(800);
+  const c1 = await card();
+  check(!!kid && c1.includes(kid.n[0]) && /Where/.test(c1) && /Since/.test(c1) && /Bred for/.test(c1) && /How it changed:/.test(c1) && /Wikipedia/.test(c1) && c1.includes(`← ${parent?.n[0]}`),
+    `${kid?.n[0]}'s card: ${c1.slice(0, 200)}…`);
+  await F((name) => [...document.querySelectorAll('.country-card:not([hidden]) button, .country-card:not([hidden]) a')].find((b) => b.textContent === `← ${name}`)?.click(), parent?.n[0]);
+  await wait(600);
+  const c2 = await card();
+  const sel = await F(() => window.atlas.app.instance('dog-breeds')?.state.sel);
+  check(c2.includes(parent?.n[0] ?? '?') && c2.includes(`→ ${kid?.n[0]}`) && sel === parent?.id, `the breed it came from: ${parent?.n[0]}'s card (${c2.slice(0, 120)}…), its lines drawn (${sel})`);
+  await closeCard();
+  // At 1800, fewer breeds; the search finds a breed.
+  await F(() => window.atlas.then.set(1800));
+  await wait(1200);
+  const d2 = await state('dog-breeds');
+  const n1 = Number(/^(\d+)/.exec(d2?.legend.title ?? '')?.[1] ?? 0);
+  const then = atlas.breeds.filter((b) => b.y <= 1800 && (b.l == null || b.l >= 1800)).length;
+  check(/^\d+ dog breeds by 1800$/.test(d2?.legend.title ?? '') && n1 > 20 && n1 < n0 && Math.abs(n1 - then) <= then * 0.1, `at 1800: ${d2?.legend.title} (${then} begun and not lost by then)`);
+  await F(() => window.atlas.then.set(null));
+  await wait(800);
+  const hits = await F(() => { const l = window.atlas.app.instance('dog-breeds'); return l.def.search((s) => (s && /^akita/i.test(s) ? 90 : 0), l, 'en').map((h) => `${h.label} · ${h.sub}`); });
+  check(hits.length >= 1 && /Japan/.test(hits.join()), `the search finds the Akita: ${hits.join(' | ')}`);
+  await F(() => window.atlas.app.deactivate('dog-breeds'));
+
+  // Where animals were tamed, from the picker's other button: a site's card opens its story.
+  await openPicker();
+  await F(() => document.querySelector('[data-filter="tamed"]')?.click());
+  await ready('tamed');
+  const t1 = await state('tamed');
+  const items = await F(() => fetch('data/breeds/items.json').then((r) => r.json()).then((j) => j.items));
+  const site = items.find((x) => x.id === 'bonn-oberkassel') ?? items.find((x) => x.type === 'site');
+  await goTo(site.at[0], site.at[1], 40);
+  await tapAt(site.at[0], site.at[1]);
+  await wait(800);
+  const c3 = await card();
+  check(!t1?.error && /^\d+ places in the story of tamed animals$/.test(t1?.legend.title ?? '') && Number(/^\d+/.exec(t1?.legend.title ?? '')?.[0]) >= 300 && t1.legend.items.length >= 15
+    && c3.includes(site.name.en) && /Open its story/.test(c3),
+    `Where animals were tamed: ${t1?.legend.title}, ${t1?.legend.items.length} animals; ${site.name.en}: ${c3.slice(0, 120)}…`);
+  await F(() => [...document.querySelectorAll('.country-card:not([hidden]) button')].find((b) => /Open its story/.test(b.textContent))?.click());
+  await page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {});
+  await wait(1500);
+  const bar2 = await F(() => ({ mode: window.atlas.app.mode, title: document.querySelector('.warbar .wb-title')?.textContent ?? '' }));
+  check(bar2.mode === 'breeds' && bar2.title.length > 3, `"Open its story" opens ${site.name.en}'s story (${bar2.title})`);
+  await F(() => document.querySelector('.warbar .wb-exit')?.click());
+  await wait(1500);
+  await closeCard();
+  // A breed of the stories: "On the Dog breeds map" opens that map with the breed chosen.
+  const br = items.find((x) => x.type === 'breed' && x.cat === 'dog' && byId.has(x.id));
+  await goTo(br.at[0], br.at[1], 9);
+  if (!(await tapDot('tamed', br.id))) await tapAt(br.at[0], br.at[1]);
+  await wait(800);
+  const c4 = await card();
+  await F(() => [...document.querySelectorAll('.country-card:not([hidden]) button')].find((b) => /On the Dog breeds map/.test(b.textContent))?.click());
+  await ready('dog-breeds');
+  await wait(1500);
+  const sel2 = await F(() => window.atlas.app.instance('dog-breeds')?.state.sel);
+  check(c4.includes(br.name.en) && /On the Dog breeds map/.test(c4) && sel2 === br.id, `${br.name.en}'s card in the stories: "On the Dog breeds map" opens that map with it chosen (${sel2})`);
+  await closeCard();
+  await F(() => window.atlas.app.deactivate('dog-breeds'));
+  await F(() => window.atlas.app.deactivate('tamed'));
+
+  // The quizzes.
+  for (const kind of ['breed', 'breedfrom', 'breedjob']) {
+    await F((k) => window.atlas.learn.startQuiz(k, 'world'), kind);
+    await page.waitForSelector('.learn-card:not([hidden]) .quiz-opt', { timeout: 30000 }).catch(() => {});
+    const q = await F(() => ({ head: document.querySelector('.learn-card .tool-head')?.textContent ?? '', q: document.querySelector('.learn-card .quiz-q')?.textContent ?? '', item: document.querySelector('.learn-card .quiz-item')?.textContent ?? '', img: !!document.querySelector('.learn-card .quiz-img'), opts: [...document.querySelectorAll('.learn-card .quiz-opt')].map((b) => b.textContent) }));
+    await F(() => document.querySelector('.learn-card .quiz-opt')?.click());
+    await wait(400);
+    const fb = await F(() => document.querySelector('.learn-card .quiz-fb')?.textContent ?? '');
+    check(/1\/10/.test(q.head) && q.opts.length === 4 && new Set(q.opts).size === 4 && (kind === 'breed' ? !q.item && q.img : !!q.item) && /Bred for: /.test(fb), `quiz "${kind}": ${q.q} ${q.item} (${q.opts.join(' / ')}) → ${fb.slice(0, 90)}`);
+    await F(() => window.atlas.learn.stopQuiz?.());
+    await wait(300);
+  }
+
+  // Pin it's dog breeds pack.
+  await F(() => window.atlas.play.pin.start({ pack: 'dogs' }));
+  await page.waitForFunction(() => !!window.atlas.play.pin.info, null, { timeout: 15000 }).catch(() => {});
+  const pin = await F(() => { const i = window.atlas.play.pin.info; return i && { pack: i.pack, place: i.place?.[0] }; });
+  const pins = await F(() => fetch('data/play/pins.json').then((r) => r.json()).then((j) => (j.packs ?? j).dogs?.length ?? 0));
+  check(pin?.pack === 'dogs' && !!pin.place && pins >= 150, `Pin it, dog breeds: ${pins} breeds; first "${pin?.place}"`);
+  await F(() => window.atlas.play.pin.stop?.());
+  check(!errors.length, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await ctx.close();
+}
+
+// 88. Horses and pack animals (v0.78.0), on a phone. Horse breeds, from the picker's button: the legend counts the
+// breeds by group, a breed's card says where, since when and what it was bred for and links the breed it came from,
+// at 1000 BC there are fewer, the search finds the Akhal-Teke. Donkey, camel, llama and reindeer breeds: the legend
+// counts its groups and a breed's card opens. A horse story opens with its bar; a horse breed of the stories has "On
+// the Horse breeds map". The quizzes Which horse breed is this?, Where is this horse from? and What kind of horse is
+// it?, and Pin it's horses pack.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=0,40,1.4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const goTo = async (lon, lat, z) => { await F(([lon, lat, z]) => { const r = window.atlas.app.renderer; r.view.flyTo({ lon, lat, zoom: z }, 0); r.requestRender(); }, [lon, lat, z]); await wait(1200); };
+  const tapAt = async (lon, lat) => { const sp = await F(([lon, lat]) => { const r = window.atlas.app.renderer, p = r.view.project(lon, lat), rect = r.canvasRect(); return p && { x: rect.left + p[0], y: rect.top + p[1] }; }, [lon, lat]); if (sp) await page.touchscreen.tap(sp.x, sp.y); return !!sp; };
+  const tapDot = async (layer, id) => { const sp = await F(([layer, id]) => { const l = window.atlas.app.instance(layer), p = l?.state.crowd?.placed.find((d) => d.it.id === id), rect = window.atlas.app.renderer.canvasRect(); return p && { x: rect.left + p.x, y: rect.top + p.y }; }, [layer, id]); if (sp) await page.touchscreen.tap(sp.x, sp.y); return !!sp; };
+  const card = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  const closeCard = () => F(() => { document.querySelector('.country-card:not([hidden]) .card-close')?.click(); window.atlas.shell.card.hide(); });
+  const ready = (id, ms = 30000) => page.waitForFunction((id) => { const l = window.atlas.app.instance(id); return l?.ready || l?.error; }, id, { timeout: ms }).catch(() => {});
+  const state = (id) => F((id) => { const l = window.atlas.app.instance(id); return l ? { error: l.error ?? l.state.error ?? null, options: { ...l.options }, legend: l.def.legend(l) } : null; }, id);
+  const openPicker = async () => {
+    await page.tap('[data-dock="explore"]'); await wait(250); await page.tap('.menu [data-menu="time"]'); await wait(300);
+    await F(() => [...document.querySelectorAll('.mode-card')].find((c) => /Animals we tamed and bred/.test(c.textContent))?.click());
+    await page.waitForSelector('.war-card', { timeout: 15000 }).catch(() => {});
+  };
+
+  // Horse breeds: the legend, a breed's card and the breed it came from.
+  await openPicker();
+  await F(() => document.querySelector('[data-filter="horse-breeds"]')?.click());
+  await ready('horse-breeds');
+  const h1 = await state('horse-breeds');
+  const atlas = await F(() => fetch('data/breeds-atlas/horse.json').then((r) => r.json()));
+  const n0 = Number(/^(\d+)/.exec(h1?.legend.title ?? '')?.[1] ?? 0);
+  check(!h1?.error && /^\d+ horse breeds$/.test(h1?.legend.title ?? '') && n0 === atlas.breeds.length && n0 >= 200 && h1.legend.items.filter((i) => /\(\d+\)$/.test(i.label)).length >= 9,
+    `Horse breeds: ${h1?.legend.title}; ${h1?.legend.items.map((i) => i.label).join(', ')}`);
+  const byId = new Map(atlas.breeds.map((b) => [b.id, b]));
+  const kid = atlas.breeds.filter((b) => b.pa?.some((p) => byId.has(p)) && b.s !== 'lost').sort((a, b) => b.wp - a.wp)[0];
+  const parent = byId.get(kid?.pa.find((p) => byId.has(p)));
+  await goTo(kid?.at[0] ?? 0, kid?.at[1] ?? 50, 9);
+  await tapDot('horse-breeds', kid?.id);
+  await wait(800);
+  const c1 = await card();
+  check(!!kid && c1.includes(kid.n[0]) && /Where/.test(c1) && /Since/.test(c1) && /Bred for/.test(c1) && /How it changed:/.test(c1) && c1.includes(`← ${parent?.n[0]}`),
+    `${kid?.n[0]}'s card: ${c1.slice(0, 200)}…`);
+  await F((name) => [...document.querySelectorAll('.country-card:not([hidden]) button, .country-card:not([hidden]) a')].find((b) => b.textContent === `← ${name}`)?.click(), parent?.n[0]);
+  await wait(600);
+  const c2 = await card();
+  const sel = await F(() => window.atlas.app.instance('horse-breeds')?.state.sel);
+  check(c2.includes(parent?.n[0] ?? '?') && sel === parent?.id, `the breed it came from: ${parent?.n[0]}'s card (${c2.slice(0, 120)}…), chosen (${sel})`);
+  await closeCard();
+  await F(() => window.atlas.then.set(-1000));
+  await wait(1200);
+  const h2 = await state('horse-breeds');
+  const n1 = Number(/^(\d+)/.exec(h2?.legend.title ?? '')?.[1] ?? 0);
+  const then = atlas.breeds.filter((b) => b.y <= -1000 && (b.l == null || b.l >= -1000)).length;
+  check(/^\d+ horse breeds by 1,?000 BC$/.test(h2?.legend.title ?? '') && n1 < n0 && Math.abs(n1 - then) <= Math.max(2, then * 0.1), `at 1000 BC: ${h2?.legend.title} (${then} begun by then)`);
+  await F(() => window.atlas.then.set(null));
+  await wait(800);
+  const hits = await F(() => { const l = window.atlas.app.instance('horse-breeds'); return l.def.search((s) => (s && /^akhal/i.test(s) ? 90 : 0), l, 'en').map((h) => `${h.label} · ${h.sub}`); });
+  check(hits.length >= 1 && /Turkmenistan/.test(hits.join()), `the search finds the Akhal-Teke: ${hits.join(' | ')}`);
+  await F(() => window.atlas.app.deactivate('horse-breeds'));
+
+  // Donkey, camel, llama and reindeer breeds.
+  await openPicker();
+  await F(() => document.querySelector('[data-filter="pack-breeds"]')?.click());
+  await ready('pack-breeds');
+  const p1 = await state('pack-breeds');
+  const pack = await F(() => fetch('data/breeds-atlas/pack.json').then((r) => r.json()));
+  const pb = pack.breeds.filter((b) => b.s !== 'lost').sort((a, b) => b.wp - a.wp)[0];
+  await goTo(pb.at[0], pb.at[1], 9);
+  if (!(await tapDot('pack-breeds', pb.id))) await tapAt(pb.at[0], pb.at[1]);
+  await wait(800);
+  const c3 = await card();
+  check(!p1?.error && /^\d+ breeds of pack animals$/.test(p1?.legend.title ?? '') && Number(/^\d+/.exec(p1?.legend.title ?? '')?.[0]) === pack.breeds.length && p1.legend.items.filter((i) => /\(\d+\)$/.test(i.label)).length >= 6
+    && c3.includes(pb.n[0]) && /Bred for/.test(c3),
+    `Pack animals: ${p1?.legend.title}; ${p1?.legend.items.map((i) => i.label).join(', ')}; ${pb.n[0]}: ${c3.slice(0, 120)}…`);
+  await closeCard();
+  await F(() => window.atlas.app.deactivate('pack-breeds'));
+
+  // A horse story, and a horse breed of the stories on the Horse breeds map.
+  await openPicker();
+  await F(() => document.querySelector('.war-card[data-war="taming-the-horse"]')?.click());
+  await page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {});
+  await wait(1500);
+  const bar = await F(() => ({ mode: window.atlas.app.mode, title: document.querySelector('.warbar .wb-title')?.textContent ?? '' }));
+  check(bar.mode === 'breeds' && /horse/i.test(bar.title), `a horse story opens: ${bar.mode}, "${bar.title}"`);
+  await F(() => document.querySelector('.warbar .wb-exit')?.click());
+  await wait(1500);
+  await openPicker();
+  await F(() => document.querySelector('[data-filter="tamed"]')?.click());
+  await ready('tamed');
+  await wait(1500);
+  const items = await F(() => fetch('data/breeds/items.json').then((r) => r.json()).then((j) => j.items));
+  const br = items.find((x) => x.type === 'breed' && x.cat === 'horse' && byId.has(x.id) && x.id === 'akhal-teke') ?? items.find((x) => x.type === 'breed' && x.cat === 'horse' && byId.has(x.id));
+  await goTo(br.at[0], br.at[1], 9);
+  if (!(await tapDot('tamed', br.id))) await tapAt(br.at[0], br.at[1]);
+  await wait(800);
+  const c4 = await card();
+  await F(() => [...document.querySelectorAll('.country-card:not([hidden]) button')].find((b) => /On the Horse breeds map/.test(b.textContent))?.click());
+  await ready('horse-breeds');
+  await wait(1500);
+  const sel2 = await F(() => window.atlas.app.instance('horse-breeds')?.state.sel);
+  check(c4.includes(br.name.en) && /On the Horse breeds map/.test(c4) && sel2 === br.id, `${br.name.en}'s card in the stories: "On the Horse breeds map" opens that map with it chosen (${sel2})`);
+  await closeCard();
+  await F(() => window.atlas.app.deactivate('horse-breeds'));
+  await F(() => window.atlas.app.deactivate('tamed'));
+
+  // The quizzes.
+  for (const kind of ['horse', 'horsefrom', 'horsejob']) {
+    await F((k) => window.atlas.learn.startQuiz(k, 'world'), kind);
+    await page.waitForSelector('.learn-card:not([hidden]) .quiz-opt', { timeout: 30000 }).catch(() => {});
+    const q = await F(() => ({ head: document.querySelector('.learn-card .tool-head')?.textContent ?? '', q: document.querySelector('.learn-card .quiz-q')?.textContent ?? '', item: document.querySelector('.learn-card .quiz-item')?.textContent ?? '', img: !!document.querySelector('.learn-card .quiz-img'), opts: [...document.querySelectorAll('.learn-card .quiz-opt')].map((b) => b.textContent) }));
+    await F(() => document.querySelector('.learn-card .quiz-opt')?.click());
+    await wait(400);
+    const fb = await F(() => document.querySelector('.learn-card .quiz-fb')?.textContent ?? '');
+    check(/1\/10/.test(q.head) && q.opts.length === 4 && new Set(q.opts).size === 4 && (kind === 'horse' ? !q.item && q.img : !!q.item) && /Bred for: /.test(fb), `quiz "${kind}": ${q.q} ${q.item} (${q.opts.join(' / ')}) → ${fb.slice(0, 90)}`);
+    await F(() => window.atlas.learn.stopQuiz?.());
+    await wait(300);
+  }
+
+  // Pin it's horses pack.
+  await F(() => window.atlas.play.pin.start({ pack: 'horses' }));
+  await page.waitForFunction(() => !!window.atlas.play.pin.info, null, { timeout: 15000 }).catch(() => {});
+  const pin = await F(() => { const i = window.atlas.play.pin.info; return i && { pack: i.pack, place: i.place?.[0] }; });
+  const pins = await F(() => fetch('data/play/pins.json').then((r) => r.json()).then((j) => (j.packs ?? j).horses?.length ?? 0));
+  check(pin?.pack === 'horses' && !!pin.place && pins >= 100, `Pin it, horses and pack animals: ${pins} breeds; first "${pin?.place}"`);
+  await F(() => window.atlas.play.pin.stop?.());
+  check(!errors.length, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await ctx.close();
+}
+
+// 89. Farm animals (v0.79.0), on a phone. Cattle breeds, from the picker's button: the legend counts the breeds by
+// group, a breed's card says where, since when and what it was bred for and links the breed it came from, at 1000 BC
+// there are fewer, the search finds the Hereford. Sheep and goat breeds, and pig and poultry breeds: the legend counts
+// its groups and a breed's card opens. A farm story opens with its bar; a cattle breed of the stories has "On the
+// Cattle breeds map". The quizzes Which farm breed is this?, Where is this farm breed from? and What kind of farm breed
+// is it?, and Pin it's farm pack.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=0,40,1.4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const goTo = async (lon, lat, z) => { await F(([lon, lat, z]) => { const r = window.atlas.app.renderer; r.view.flyTo({ lon, lat, zoom: z }, 0); r.requestRender(); }, [lon, lat, z]); await wait(1200); };
+  const tapAt = async (lon, lat) => { const sp = await F(([lon, lat]) => { const r = window.atlas.app.renderer, p = r.view.project(lon, lat), rect = r.canvasRect(); return p && { x: rect.left + p[0], y: rect.top + p[1] }; }, [lon, lat]); if (sp) await page.touchscreen.tap(sp.x, sp.y); return !!sp; };
+  const tapDot = async (layer, id) => { const sp = await F(([layer, id]) => { const l = window.atlas.app.instance(layer), p = l?.state.crowd?.placed.find((d) => d.it.id === id), rect = window.atlas.app.renderer.canvasRect(); return p && { x: rect.left + p.x, y: rect.top + p.y }; }, [layer, id]); if (sp) await page.touchscreen.tap(sp.x, sp.y); return !!sp; };
+  const card = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  const closeCard = () => F(() => { document.querySelector('.country-card:not([hidden]) .card-close')?.click(); window.atlas.shell.card.hide(); });
+  const ready = (id, ms = 30000) => page.waitForFunction((id) => { const l = window.atlas.app.instance(id); return l?.ready || l?.error; }, id, { timeout: ms }).catch(() => {});
+  const state = (id) => F((id) => { const l = window.atlas.app.instance(id); return l ? { error: l.error ?? l.state.error ?? null, options: { ...l.options }, legend: l.def.legend(l) } : null; }, id);
+  const openPicker = async () => {
+    await page.tap('[data-dock="explore"]'); await wait(250); await page.tap('.menu [data-menu="time"]'); await wait(300);
+    await F(() => [...document.querySelectorAll('.mode-card')].find((c) => /Animals we tamed and bred/.test(c.textContent))?.click());
+    await page.waitForSelector('.war-card', { timeout: 15000 }).catch(() => {});
+  };
+
+  // Cattle breeds: the legend, a breed's card and the breed it came from.
+  await openPicker();
+  await F(() => document.querySelector('[data-filter="cattle-breeds"]')?.click());
+  await ready('cattle-breeds');
+  const h1 = await state('cattle-breeds');
+  const atlas = await F(() => fetch('data/breeds-atlas/cattle.json').then((r) => r.json()));
+  const n0 = Number(/^(\d+)/.exec(h1?.legend.title ?? '')?.[1] ?? 0);
+  check(!h1?.error && /^\d+ cattle breeds$/.test(h1?.legend.title ?? '') && n0 === atlas.breeds.length && n0 >= 180 && h1.legend.items.filter((i) => /\(\d+\)$/.test(i.label)).length >= 9,
+    `Cattle breeds: ${h1?.legend.title}; ${h1?.legend.items.map((i) => i.label).join(', ')}`);
+  const byId = new Map(atlas.breeds.map((b) => [b.id, b]));
+  const kid = atlas.breeds.filter((b) => b.pa?.some((p) => byId.has(p)) && b.s !== 'lost').sort((a, b) => b.wp - a.wp)[0];
+  const parent = byId.get(kid?.pa.find((p) => byId.has(p)));
+  await goTo(kid?.at[0] ?? 0, kid?.at[1] ?? 50, 9);
+  await tapDot('cattle-breeds', kid?.id);
+  await wait(800);
+  const c1 = await card();
+  check(!!kid && c1.includes(kid.n[0]) && /Where/.test(c1) && /Since/.test(c1) && /Bred for/.test(c1) && /How it changed:/.test(c1) && c1.includes(`← ${parent?.n[0]}`),
+    `${kid?.n[0]}'s card: ${c1.slice(0, 200)}…`);
+  await F((name) => [...document.querySelectorAll('.country-card:not([hidden]) button, .country-card:not([hidden]) a')].find((b) => b.textContent === `← ${name}`)?.click(), parent?.n[0]);
+  await wait(600);
+  const c2 = await card();
+  const sel = await F(() => window.atlas.app.instance('cattle-breeds')?.state.sel);
+  check(c2.includes(parent?.n[0] ?? '?') && sel === parent?.id, `the breed it came from: ${parent?.n[0]}'s card (${c2.slice(0, 120)}…), chosen (${sel})`);
+  await closeCard();
+  // The political map's "At a past date" option is only in the legend at a past date (v0.79.0).
+  // (On a phone the legend starts folded, and draws its body only when opened.)
+  const legendOpen = (open) => F((open) => { const l = document.querySelector('.legend'); if (l && l.classList.contains('collapsed') === open) l.querySelector('.legend-toggle')?.click(); }, open);
+  const pastOpt = () => F(() => [...document.querySelectorAll('.lg-opt-label')].some((e) => e.textContent === 'At a past date'));
+  await legendOpen(true);
+  await wait(500);
+  const opt0 = await pastOpt();
+  await F(() => window.atlas.then.set(-1000));
+  await wait(1200);
+  const opt1 = await pastOpt();
+  await legendOpen(false);
+  check(!opt0 && opt1, `the political map's "At a past date" option: today ${opt0 ? 'shown' : 'left out'}, at 1000 BC ${opt1 ? 'shown' : 'left out'}`);
+  const h2 = await state('cattle-breeds');
+  const n1 = Number(/^(\d+)/.exec(h2?.legend.title ?? '')?.[1] ?? 0);
+  const then = atlas.breeds.filter((b) => b.y <= -1000 && (b.l == null || b.l >= -1000)).length;
+  check(/^\d+ cattle breeds by 1,?000 BC$/.test(h2?.legend.title ?? '') && n1 < n0 && Math.abs(n1 - then) <= Math.max(2, then * 0.1), `at 1000 BC: ${h2?.legend.title} (${then} begun by then)`);
+  await F(() => window.atlas.then.set(null));
+  await wait(800);
+  const hits = await F(() => { const l = window.atlas.app.instance('cattle-breeds'); return l.def.search((s) => (s && /^hereford/i.test(s) ? 90 : 0), l, 'en').map((h) => `${h.label} · ${h.sub}`); });
+  check(hits.length >= 1 && /United Kingdom|England/.test(hits.join()), `the search finds the Hereford: ${hits.join(' | ')}`);
+  await F(() => window.atlas.app.deactivate('cattle-breeds'));
+
+  // Sheep and goat breeds, and pig and poultry breeds.
+  for (const [id, file, title, groups] of [['sheep-breeds', 'sheep', /^\d+ sheep and goat breeds$/, 9], ['farmyard-breeds', 'farmyard', /^\d+ pig and poultry breeds$/, 8]]) {
+    await openPicker();
+    await F((id) => document.querySelector(`[data-filter="${id}"]`)?.click(), id);
+    await ready(id);
+    const p1 = await state(id);
+    const doc = await F((f) => fetch(`data/breeds-atlas/${f}.json`).then((r) => r.json()), file);
+    const pb = doc.breeds.filter((b) => b.s !== 'lost').sort((a, b) => b.wp - a.wp)[0];
+    await goTo(pb.at[0], pb.at[1], 9);
+    if (!(await tapDot(id, pb.id))) await tapAt(pb.at[0], pb.at[1]);
+    await wait(800);
+    const c3 = await card();
+    check(!p1?.error && title.test(p1?.legend.title ?? '') && Number(/^\d+/.exec(p1?.legend.title ?? '')?.[0]) === doc.breeds.length && doc.breeds.length >= 150 && p1.legend.items.filter((i) => /\(\d+\)$/.test(i.label)).length >= groups
+      && c3.includes(pb.n[0]) && /Bred for/.test(c3),
+      `${id}: ${p1?.legend.title}; ${p1?.legend.items.map((i) => i.label).join(', ')}; ${pb.n[0]}: ${c3.slice(0, 120)}…`);
+    await closeCard();
+    await F((id) => window.atlas.app.deactivate(id), id);
+  }
+
+  // A farm story, and a cattle breed of the stories on the Cattle breeds map.
+  await openPicker();
+  await F(() => document.querySelector('.war-card[data-war="from-aurochs-to-cattle"]')?.click());
+  await page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {});
+  await wait(1500);
+  const bar = await F(() => ({ mode: window.atlas.app.mode, title: document.querySelector('.warbar .wb-title')?.textContent ?? '' }));
+  check(bar.mode === 'breeds' && /aurochs|cattle|bull/i.test(bar.title), `a farm story opens: ${bar.mode}, "${bar.title}"`);
+  await F(() => document.querySelector('.warbar .wb-exit')?.click());
+  await wait(1500);
+  await openPicker();
+  await F(() => document.querySelector('[data-filter="tamed"]')?.click());
+  await ready('tamed');
+  await wait(1500);
+  const items = await F(() => fetch('data/breeds/items.json').then((r) => r.json()).then((j) => j.items));
+  const br = items.find((x) => x.type === 'breed' && x.cat === 'cattle' && byId.has(x.id) && x.id === 'hereford') ?? items.find((x) => x.type === 'breed' && x.cat === 'cattle' && byId.has(x.id));
+  await goTo(br.at[0], br.at[1], 9);
+  if (!(await tapDot('tamed', br.id))) await tapAt(br.at[0], br.at[1]);
+  await wait(800);
+  const c4 = await card();
+  await F(() => [...document.querySelectorAll('.country-card:not([hidden]) button')].find((b) => /On the Cattle breeds map/.test(b.textContent))?.click());
+  await ready('cattle-breeds');
+  await wait(1500);
+  const sel2 = await F(() => window.atlas.app.instance('cattle-breeds')?.state.sel);
+  check(c4.includes(br.name.en) && /On the Cattle breeds map/.test(c4) && sel2 === br.id, `${br.name.en}'s card in the stories: "On the Cattle breeds map" opens that map with it chosen (${sel2})`);
+  await closeCard();
+  await F(() => window.atlas.app.deactivate('cattle-breeds'));
+  await F(() => window.atlas.app.deactivate('tamed'));
+
+  // The quizzes.
+  for (const kind of ['farm', 'farmfrom', 'farmjob']) {
+    await F((k) => window.atlas.learn.startQuiz(k, 'world'), kind);
+    await page.waitForSelector('.learn-card:not([hidden]) .quiz-opt', { timeout: 30000 }).catch(() => {});
+    const q = await F(() => ({ head: document.querySelector('.learn-card .tool-head')?.textContent ?? '', q: document.querySelector('.learn-card .quiz-q')?.textContent ?? '', item: document.querySelector('.learn-card .quiz-item')?.textContent ?? '', img: !!document.querySelector('.learn-card .quiz-img'), opts: [...document.querySelectorAll('.learn-card .quiz-opt')].map((b) => b.textContent) }));
+    await F(() => document.querySelector('.learn-card .quiz-opt')?.click());
+    await wait(400);
+    const fb = await F(() => document.querySelector('.learn-card .quiz-fb')?.textContent ?? '');
+    check(/1\/10/.test(q.head) && q.opts.length === 4 && new Set(q.opts).size === 4 && (kind === 'farm' ? !q.item && q.img : !!q.item) && /Bred for: /.test(fb), `quiz "${kind}": ${q.q} ${q.item} (${q.opts.join(' / ')}) → ${fb.slice(0, 90)}`);
+    await F(() => window.atlas.learn.stopQuiz?.());
+    await wait(300);
+  }
+
+  // Pin it's farm pack.
+  await F(() => window.atlas.play.pin.start({ pack: 'farm' }));
+  await page.waitForFunction(() => !!window.atlas.play.pin.info, null, { timeout: 15000 }).catch(() => {});
+  const pin = await F(() => { const i = window.atlas.play.pin.info; return i && { pack: i.pack, place: i.place?.[0] }; });
+  const pins = await F(() => fetch('data/play/pins.json').then((r) => r.json()).then((j) => (j.packs ?? j).farm?.length ?? 0));
+  check(pin?.pack === 'farm' && !!pin.place && pins >= 100, `Pin it, farm animals: ${pins} breeds; first "${pin?.place}"`);
+  await F(() => window.atlas.play.pin.stop?.());
+  check(!errors.length, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await ctx.close();
+}
+// 90. Pets and the science of breeding (v0.80.0), on a phone. Cat breeds, from the picker's button: the legend counts
+// the breeds by group, a breed's card says where, since when and what it was bred for and links the breed it came from,
+// at 1900 there are fewer, the search finds the Maine Coon. Rabbit and small-pet breeds, pigeon and cage-bird breeds,
+// and goldfish, koi and bred fish: the legend counts its groups and a breed's card opens. A pet story opens with its
+// bar; a cat breed of the stories has "On the Cat breeds map". The quizzes Which pet breed is this?, Where is this pet
+// breed from? and What kind of pet breed is it?, and Pin it's pets pack.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=0,40,1.4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const goTo = async (lon, lat, z) => { await F(([lon, lat, z]) => { const r = window.atlas.app.renderer; r.view.flyTo({ lon, lat, zoom: z }, 0); r.requestRender(); }, [lon, lat, z]); await wait(1200); };
+  const tapAt = async (lon, lat) => { const sp = await F(([lon, lat]) => { const r = window.atlas.app.renderer, p = r.view.project(lon, lat), rect = r.canvasRect(); return p && { x: rect.left + p[0], y: rect.top + p[1] }; }, [lon, lat]); if (sp) await page.touchscreen.tap(sp.x, sp.y); return !!sp; };
+  const tapDot = async (layer, id) => { const sp = await F(([layer, id]) => { const l = window.atlas.app.instance(layer), p = l?.state.crowd?.placed.find((d) => d.it.id === id), rect = window.atlas.app.renderer.canvasRect(); return p && { x: rect.left + p.x, y: rect.top + p.y }; }, [layer, id]); if (sp) await page.touchscreen.tap(sp.x, sp.y); return !!sp; };
+  const card = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  const closeCard = () => F(() => { document.querySelector('.country-card:not([hidden]) .card-close')?.click(); window.atlas.shell.card.hide(); });
+  const ready = (id, ms = 30000) => page.waitForFunction((id) => { const l = window.atlas.app.instance(id); return l?.ready || l?.error; }, id, { timeout: ms }).catch(() => {});
+  const state = (id) => F((id) => { const l = window.atlas.app.instance(id); return l ? { error: l.error ?? l.state.error ?? null, options: { ...l.options }, legend: l.def.legend(l) } : null; }, id);
+  const openPicker = async () => {
+    await page.tap('[data-dock="explore"]'); await wait(250); await page.tap('.menu [data-menu="time"]'); await wait(300);
+    await F(() => [...document.querySelectorAll('.mode-card')].find((c) => /Animals we tamed and bred/.test(c.textContent))?.click());
+    await page.waitForSelector('.war-card', { timeout: 15000 }).catch(() => {});
+  };
+
+  // Cat breeds: the legend, a breed's card and the breed it came from.
+  await openPicker();
+  await F(() => document.querySelector('[data-filter="cat-breeds"]')?.click());
+  await ready('cat-breeds');
+  const h1 = await state('cat-breeds');
+  const atlas = await F(() => fetch('data/breeds-atlas/cat.json').then((r) => r.json()));
+  const n0 = Number(/^(\d+)/.exec(h1?.legend.title ?? '')?.[1] ?? 0);
+  check(!h1?.error && /^\d+ cat breeds$/.test(h1?.legend.title ?? '') && n0 === atlas.breeds.length && n0 >= 85 && h1.legend.items.filter((i) => /\(\d+\)$/.test(i.label)).length >= 6,
+    `Cat breeds: ${h1?.legend.title}; ${h1?.legend.items.map((i) => i.label).join(', ')}`);
+  const byId = new Map(atlas.breeds.map((b) => [b.id, b]));
+  const kid = atlas.breeds.filter((b) => b.pa?.some((p) => byId.has(p)) && b.s !== 'lost').sort((a, b) => b.wp - a.wp)[0];
+  const parent = byId.get(kid?.pa.find((p) => byId.has(p)));
+  await goTo(kid?.at[0] ?? 0, kid?.at[1] ?? 50, 9);
+  if (!(await tapDot('cat-breeds', kid?.id))) await tapAt(kid?.at[0] ?? 0, kid?.at[1] ?? 50);
+  await wait(800);
+  const c1 = await card();
+  check(!!kid && c1.includes(kid.n[0]) && /Where/.test(c1) && /Since/.test(c1) && /Bred for/.test(c1) && /How it changed:/.test(c1) && c1.includes(`← ${parent?.n[0]}`),
+    `${kid?.n[0]}'s card: ${c1.slice(0, 200)}…`);
+  await F((name) => [...document.querySelectorAll('.country-card:not([hidden]) button, .country-card:not([hidden]) a')].find((b) => b.textContent === `← ${name}`)?.click(), parent?.n[0]);
+  await wait(600);
+  const c2 = await card();
+  const sel = await F(() => window.atlas.app.instance('cat-breeds')?.state.sel);
+  check(c2.includes(parent?.n[0] ?? '?') && sel === parent?.id, `the breed it came from: ${parent?.n[0]}'s card (${c2.slice(0, 120)}…), chosen (${sel})`);
+  await closeCard();
+  await F(() => window.atlas.then.set(1900));
+  await wait(1200);
+  const h2 = await state('cat-breeds');
+  const n1 = Number(/^(\d+)/.exec(h2?.legend.title ?? '')?.[1] ?? 0);
+  const then = atlas.breeds.filter((b) => b.y <= 1900 && (b.l == null || b.l >= 1900)).length;
+  check(/^\d+ cat breeds by 1900$/.test(h2?.legend.title ?? '') && n1 < n0 && Math.abs(n1 - then) <= Math.max(2, then * 0.1), `at 1900: ${h2?.legend.title} (${then} begun by then)`);
+  await F(() => window.atlas.then.set(null));
+  await wait(800);
+  const hits = await F(() => { const l = window.atlas.app.instance('cat-breeds'); return l.def.search((s) => (s && /^maine coon/i.test(s) ? 90 : 0), l, 'en').map((h) => `${h.label} · ${h.sub}`); });
+  check(hits.length >= 1 && /United States|Maine/.test(hits.join()), `the search finds the Maine Coon: ${hits.join(' | ')}`);
+  await F(() => window.atlas.app.deactivate('cat-breeds'));
+
+  // Rabbit and small-pet breeds, pigeon and cage-bird breeds, and goldfish, koi and bred fish.
+  for (const [id, file, title, groups, least] of [['smallpet-breeds', 'smallpet', /^\d+ rabbit and small-pet breeds$/, 5, 80], ['bird-breeds', 'bird', /^\d+ pigeon and cage-bird breeds$/, 6, 110], ['fish-breeds', 'fish', /^\d+ goldfish, koi and bred fish$/, 4, 60]]) {
+    await openPicker();
+    await F((id) => document.querySelector(`[data-filter="${id}"]`)?.click(), id);
+    await ready(id);
+    const p1 = await state(id);
+    const doc = await F((f) => fetch(`data/breeds-atlas/${f}.json`).then((r) => r.json()), file);
+    const pb = doc.breeds.filter((b) => b.s !== 'lost').sort((a, b) => b.wp - a.wp)[0];
+    await goTo(pb.at[0], pb.at[1], 9);
+    if (!(await tapDot(id, pb.id))) await tapAt(pb.at[0], pb.at[1]);
+    await wait(800);
+    const c3 = await card();
+    check(!p1?.error && title.test(p1?.legend.title ?? '') && Number(/^\d+/.exec(p1?.legend.title ?? '')?.[0]) === doc.breeds.length && doc.breeds.length >= least && p1.legend.items.filter((i) => /\(\d+\)$/.test(i.label)).length >= groups
+      && c3.includes(pb.n[0]) && /Bred for/.test(c3),
+      `${id}: ${p1?.legend.title}; ${p1?.legend.items.map((i) => i.label).join(', ')}; ${pb.n[0]}: ${c3.slice(0, 120)}…`);
+    await closeCard();
+    await F((id) => window.atlas.app.deactivate(id), id);
+  }
+
+  // A pet story, and a cat breed of the stories on the Cat breeds map.
+  await openPicker();
+  await F(() => document.querySelector('.war-card[data-war="cats-who-tamed-themselves"]')?.click());
+  await page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {});
+  await wait(1500);
+  const bar = await F(() => ({ mode: window.atlas.app.mode, title: document.querySelector('.warbar .wb-title')?.textContent ?? '' }));
+  check(bar.mode === 'breeds' && /wildcat|granary|cat/i.test(bar.title), `a pet story opens: ${bar.mode}, "${bar.title}"`);
+  await F(() => document.querySelector('.warbar .wb-exit')?.click());
+  await wait(1500);
+  await openPicker();
+  await F(() => document.querySelector('[data-filter="tamed"]')?.click());
+  await ready('tamed');
+  await wait(1500);
+  const items = await F(() => fetch('data/breeds/items.json').then((r) => r.json()).then((j) => j.items));
+  const br = items.find((x) => x.type === 'breed' && x.cat === 'cat' && x.id === 'maine-coon') ?? items.find((x) => x.type === 'breed' && x.cat === 'cat' && byId.has(x.id));
+  await goTo(br.at[0], br.at[1], 9);
+  if (!(await tapDot('tamed', br.id))) await tapAt(br.at[0], br.at[1]);
+  await wait(800);
+  const c4 = await card();
+  await F(() => [...document.querySelectorAll('.country-card:not([hidden]) button')].find((b) => /On the Cat breeds map/.test(b.textContent))?.click());
+  await ready('cat-breeds');
+  await wait(1500);
+  const sel2 = await F(() => window.atlas.app.instance('cat-breeds')?.state.sel);
+  check(c4.includes(br.name.en) && /On the Cat breeds map/.test(c4) && sel2 === br.id, `${br.name.en}'s card in the stories: "On the Cat breeds map" opens that map with it chosen (${sel2})`);
+  await closeCard();
+  await F(() => window.atlas.app.deactivate('cat-breeds'));
+  await F(() => window.atlas.app.deactivate('tamed'));
+
+  // The quizzes.
+  for (const kind of ['pet', 'petfrom', 'petjob']) {
+    await F((k) => window.atlas.learn.startQuiz(k, 'world'), kind);
+    await page.waitForSelector('.learn-card:not([hidden]) .quiz-opt', { timeout: 30000 }).catch(() => {});
+    const q = await F(() => ({ head: document.querySelector('.learn-card .tool-head')?.textContent ?? '', q: document.querySelector('.learn-card .quiz-q')?.textContent ?? '', item: document.querySelector('.learn-card .quiz-item')?.textContent ?? '', img: !!document.querySelector('.learn-card .quiz-img'), opts: [...document.querySelectorAll('.learn-card .quiz-opt')].map((b) => b.textContent) }));
+    await F(() => document.querySelector('.learn-card .quiz-opt')?.click());
+    await wait(400);
+    const fb = await F(() => document.querySelector('.learn-card .quiz-fb')?.textContent ?? '');
+    check(/1\/10/.test(q.head) && q.opts.length === 4 && new Set(q.opts).size === 4 && (kind === 'pet' ? !q.item && q.img : !!q.item) && /Bred for: /.test(fb), `quiz "${kind}": ${q.q} ${q.item} (${q.opts.join(' / ')}) → ${fb.slice(0, 90)}`);
+    await F(() => window.atlas.learn.stopQuiz?.());
+    await wait(300);
+  }
+
+  // Pin it's pets pack.
+  await F(() => window.atlas.play.pin.start({ pack: 'pets' }));
+  await page.waitForFunction(() => !!window.atlas.play.pin.info, null, { timeout: 15000 }).catch(() => {});
+  const pin = await F(() => { const i = window.atlas.play.pin.info; return i && { pack: i.pack, place: i.place?.[0] }; });
+  const pins = await F(() => fetch('data/play/pins.json').then((r) => r.json()).then((j) => (j.packs ?? j).pets?.length ?? 0));
+  check(pin?.pack === 'pets' && !!pin.place && pins >= 200, `Pin it, pets: ${pins} breeds; first "${pin?.place}"`);
+  await F(() => window.atlas.play.pin.stop?.());
+  check(!errors.length, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await ctx.close();
+}
+// 91. How the seasons work (v0.81.0), on a phone. From the Explore menu: the panel opens with the Seasons filter on
+// (its legend a date with the year's player). Step by step: the tilt, June (north summer, the Sun over 23.4° N),
+// December (the other way round), and in the tropics Singapore's day stays near 12 hours and its warmth within a few
+// degrees (wet and dry seasons), inland Yakutsk swings by tens of degrees, Longyearbyen has no day in December, and
+// with no tilt the Sun stays over the equator. A tap on the globe picks a place; the slider, the player and the tilt
+// move things; closing puts the filter away. On its own the filter colours by temperature and its tap rows say so;
+// the search finds it.
+{
+  const { page, errors } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=0,20,1&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const info = () => F(() => JSON.parse(JSON.stringify(window.atlas.seasons.info)));
+  const chips = () => F(() => [...document.querySelectorAll('.seasons .ss-chip')].map((c) => c.textContent).join(' / '));
+  const click = (sel) => F((sel) => document.querySelector(sel)?.click(), sel);
+  const ready = (id, ms = 30000) => page.waitForFunction((id) => { const l = window.atlas.app.instance(id); return l?.ready || l?.error; }, id, { timeout: ms }).catch(() => {});
+
+  await F(() => window.__menu('How the seasons work'));
+  await page.waitForSelector('.seasons [data-seasons="orbit"]', { timeout: 15000 }).catch(() => {});
+  await ready('seasons');
+  const leg0 = await F(() => { const l = window.atlas.app.instance('seasons'); return l ? { title: l.def.legend(l).title, player: !!l.def.legend(l).player, error: l.error ?? null } : null; });
+  const i0 = await info();
+  check(i0.open && !leg0?.error && /\d/.test(leg0?.title ?? '') && leg0?.player && i0.orbit > 0 && i0.show === 'seasons', `the panel opens with the Seasons filter: legend "${leg0?.title}", player ${leg0?.player}, orbit drawn ${i0.orbit}×`);
+
+  // Step by step.
+  await click('.seasons [data-seasons="start"]'); await wait(400);
+  const s1 = await info();
+  await click('.seasons [data-seasons="next"]'); await wait(500);
+  const s2 = await info(), c2 = await chips();
+  check(s1.step === 'tilt' && s2.step === 'june' && /-06-2[01]$/.test(s2.day) && Math.abs(s2.dec - 23.44) < 0.05 && /North: summer/.test(c2) && /South: winter/.test(c2), `June: ${s2.day}, Sun over ${s2.dec}°, ${c2}`);
+  await click('.seasons [data-seasons="next"]'); await wait(500);
+  const s3 = await info(), c3 = await chips();
+  check(s3.step === 'december' && /-12-2[12]$/.test(s3.day) && Math.abs(s3.dec + 23.44) < 0.05 && /North: winter/.test(c3), `December: ${s3.day}, Sun over ${s3.dec}°, ${c3}`);
+  await F(() => window.atlas.seasons.go(5));
+  await page.waitForFunction(() => window.atlas.seasons.info.place?.swing != null, null, { timeout: 20000 }).catch(() => {});
+  const s6 = await info();
+  check(s6.step === 'tropics' && s6.place?.band === 'tropics' && s6.place.day > 12 && s6.place.day < 12.3 && s6.place.swing != null && s6.place.swing < 4 && /wet and dry/.test(s6.place.note) && s6.show === 'temp',
+    `the tropics: ${s6.place?.label}, ${s6.place?.day} h of day, a swing of ${s6.place?.swing} °C: "${s6.place?.note.slice(0, 80)}…"`);
+  await click('.seasons [data-seasons="next"]'); await wait(600);
+  const s7 = await info();
+  check(s7.step === 'inland' && s7.place?.label === 'Yakutsk' && s7.place.swing > 40 && /Far from the sea/.test(s7.place.note), `far from the sea: ${s7.place?.label} swings ${s7.place?.swing} °C`);
+  await click('.seasons [data-seasons="next"]'); await wait(600);
+  const s8 = await info();
+  check(s8.step === 'poles' && s8.place?.band === 'polar' && s8.place.day === 0 && s8.place.noon < 0, `the poles: ${s8.place?.label} in December, ${s8.place?.day} h of day, noon Sun ${s8.place?.noon}°`);
+  await click('.seasons [data-seasons="next"]'); await wait(600);
+  const s9 = await info();
+  check(s9.step === 'notilt' && s9.tilt === 0 && Math.abs(s9.dec) < 0.01 && s9.place?.day >= 12 && s9.place.day < 12.7 && s9.show === 'sun', `no tilt: the Sun over ${s9.dec}°, ${s9.place?.day} h of day in ${s9.place?.label} (a little over 12: the air bends the light)`);
+  await click('.seasons [data-seasons="next"]'); await wait(400);
+  const s10 = await info();
+  check(s10.step === null && s10.tilt === 23.44 && (await F(() => !!document.querySelector('.seasons [data-seasons="start"]'))), `done: back to the Earth's tilt (${s10.tilt}°)`);
+
+  // A tap on the globe picks a place (Buenos Aires, near the top of the map).
+  await F(() => { const r = window.atlas.app.renderer; r.view.flyTo({ lon: -58.4, lat: -42, zoom: 2.5 }, 0); r.requestRender(); });
+  await wait(1200);
+  const sp = await F(() => { const r = window.atlas.app.renderer, p = r.view.project(-58.4, -34.6), rect = r.canvasRect(); return p && { x: rect.left + p[0], y: rect.top + p[1] }; });
+  if (sp) await page.touchscreen.tap(sp.x, sp.y);
+  await wait(800);
+  const t1 = await info();
+  check(/Argentina|Uruguay/.test(t1.place?.label ?? '') && t1.place.band === 'middle' && t1.open, `a tap picks a place: ${t1.place?.label}, ${t1.place?.season}, the panel still open`);
+
+  // The slider, the player and the tilt.
+  await F(() => { const r = document.querySelector('.seasons [data-seasons="slider"]'); r.value = '354'; r.dispatchEvent(new Event('input', { bubbles: true })); });
+  await wait(300);
+  const d1 = (await info()).day;
+  await F(() => { document.querySelector('.seasons [data-seasons="chart"]').dataset.kept = '1'; });
+  await click('.seasons [data-seasons="play"]'); await wait(1600);
+  const d2 = (await info()).day;
+  // v0.82.1: while the year plays the chart is the same one, drawn at once each time (a new one flashed blank).
+  const kept = await F(() => { const c = document.querySelector('.seasons [data-seasons="chart"]'); const px = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let ink = 0; for (let i = 3; i < px.length; i += 4) if (px[i]) ink++; return { same: c.dataset.kept === '1', ink }; });
+  await click('.seasons [data-seasons="play"]'); await wait(300);
+  check(/-12-2[01]$/.test(d1) && d2 !== d1, `the slider goes to ${d1}; playing moves on to ${d2}`);
+  check(kept.same && kept.ink > 500, `while it plays the year chart stays drawn, not made again (same: ${kept.same}, ${kept.ink} pixels drawn)`);
+  // v0.82.1: "Use my location" says what went wrong, and falls back to the last place found.
+  await F(() => { const geo = (ok, fail) => (o) => ({ getCurrentPosition: (a, b) => (ok ? a({ coords: { latitude: 19.43, longitude: -99.13 }, timestamp: Date.now() }) : b(fail)) }); window.__geo = geo;
+    Object.defineProperty(navigator, 'geolocation', { configurable: true, value: geo(false, { code: 2, message: 'Location services are not enabled.' })() }); localStorage.removeItem('atlas-globe:last-place'); });
+  await click('.seasons [data-seasons="locate"]'); await wait(600);
+  const off1 = await F(() => document.querySelector('.toast')?.textContent ?? '');
+  await F(() => Object.defineProperty(navigator, 'geolocation', { configurable: true, value: window.__geo(true)() }));
+  await click('.seasons [data-seasons="locate"]'); await wait(800);
+  const got = (await info()).place?.label ?? '';
+  await F(() => Object.defineProperty(navigator, 'geolocation', { configurable: true, value: window.__geo(false, { code: 3, message: 'Timeout expired' })() }));
+  await click('.seasons [data-seasons="locate"]'); await wait(800);
+  const off2 = await F(() => document.querySelector('.toast')?.textContent ?? ''), last = (await info()).place?.label ?? '';
+  check(/location is turned off/.test(off1) && got === 'Your location' && /took too long/.test(off2) && /last found/.test(off2) && /Mexico/.test(last),
+    `Use my location: "${off1}"; found: ${got}; slow: "${off2}" → ${last}`);
+  await F(() => { const r = document.querySelector('.seasons [data-seasons="tilt"]'); r.value = '45'; r.dispatchEvent(new Event('input', { bubbles: true })); });
+  await wait(300);
+  const k = await info(), note = await F(() => document.querySelector('.seasons .ss-tilt-note')?.textContent ?? '');
+  check(k.tilt === 45 && /Tropics at 45/.test(note), `the tilt at ${k.tilt}°: "${note}"`);
+  await F(() => window.atlas.seasons.close());
+  await wait(500);
+  const off = await F(() => ({ on: window.atlas.app.isActive('seasons'), open: window.atlas.seasons.info.open }));
+  check(!off.on && !off.open, `closing puts the Seasons filter away (${JSON.stringify(off)})`);
+
+  // On its own: by temperature, the tap's rows; and the search.
+  await F(() => window.atlas.app.activate('seasons', { options: { show: 'temp' } }));
+  await ready('seasons');
+  await wait(1500);
+  const solo = await F(() => { const l = window.atlas.app.instance('seasons'); const lg = l.def.legend(l); return { kind: lg.kind, note: lg.note, action: lg.actions?.[0]?.label ?? '', rows: (l.def.pick(129.7, 62, l, 'en') ?? []).map((r) => `${r.label}: ${r.value}`) }; });
+  check(solo.kind === 'gradient' && /1991–2020/.test(solo.note ?? '') && /How the seasons work/.test(solo.action) && solo.rows.some((r) => /^This time of year: -?−?\d+\s°C/.test(r)) && solo.rows.some((r) => /^Daylight:/.test(r)),
+    `the filter by temperature: ${solo.rows.join(' · ')}`);
+  await F(() => window.atlas.app.deactivate('seasons'));
+  const hits = await F(() => window.atlas.shell.search.extra.flatMap((f) => f('solstice', (s) => (/solstice/i.test(s) ? 80 : 0))).map((h) => h.label));
+  check(hits.includes('How the seasons work'), `the search finds it from "solstice": ${hits.join(', ')}`);
+  check(errors.length === 0, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await page.context().close();
+}
+
+// 92. Pompeii in 3D (v0.82.0, preview), on a phone. Pompeii's card in Cities of the past has "Walk through it in 3D":
+// the crossroads of Via dell'Abbondanza and Via Stabiana loads (the plan and the gzipped meshes, three.js on demand)
+// and draws AD 79 with its people and names. Today shows the ruins (title "Pompeii today"), Compare splits the screen
+// with a line the arrow keys move, "How sure are we?" shows its four colours, the time slider gives the Roman hour, a
+// tap on a house opens its card (what it was in AD 79 and what is left), Walk puts the eye on the street and a tap on
+// the ground walks there; back closes it. The search finds "Pompeii in 3D". v0.83.0: the whole town round the crossroads
+// (every block, the wall and its gates, the landmarks) loads with it; its Go to list flies to the forum, a tap there gives
+// the forum's card, and the part never dug says it is still buried. v0.84.0: the street level across the town (public
+// fountains, street shrines, painted notices, people in every street) and the first landmarks in detail: the forum's
+// porticoes belong to its card. v0.85.0: houses to walk into, their rooms loaded once the town shows (the House of the
+// Faun with its two atria; a room's card says what it was and whose), and more landmarks in detail (the Temple of
+// Isis's card tells of its purgatorium). v0.87.0: the facade detail and street life: the crossroads' paving laid stone
+// by stone, awnings over its shops and their goods out, and the town's woodwork (door leaves, shutters, the eaves).
+// Look 1: three's renderer draws it, on WebGPU or else on WebGL 2, with the photoreal light (the phone's light tier).
+{
+  const { page, errors } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=14.485,40.749,8&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const info = () => F(() => JSON.parse(JSON.stringify(window.atlas.city3d.info ?? null)));
+  const seg = (label) => F((label) => [...document.querySelectorAll('.c3d .seg-btn')].find((b) => b.textContent === label)?.click(), label);
+  await F(() => window.atlas.app.activate('ancient-cities'));
+  await page.waitForFunction(() => window.atlas.app.instance('ancient-cities')?.ready, null, { timeout: 20000 }).catch(() => {});
+  // As a search result would: the filter's hit for Pompeii, flown to with its card.
+  await F(() => { const l = window.atlas.app.instance('ancient-cities'); const h = l.def.search((s) => (/^pompeii$/i.test(s) ? 10 : 0)).find((x) => /Pompeii/.test(x.label)); window.atlas.shell.search.onLayerHit?.(l.def, l, h); });
+  await page.waitForSelector('.country-card:not([hidden])', { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const btn = await F(() => [...document.querySelectorAll('.country-card:not([hidden]) a, .country-card:not([hidden]) button')].find((b) => /Walk through it in 3D/.test(b.textContent))?.textContent ?? '');
+  check(/Walk through it in 3D \(preview\)/.test(btn), `Pompeii's card has "${btn.trim()}"`);
+  await F(() => [...document.querySelectorAll('.country-card:not([hidden]) a, .country-card:not([hidden]) button')].find((b) => /Walk through it in 3D/.test(b.textContent))?.click());
+  await page.waitForFunction(() => { const i = window.atlas.city3d.info; return i && i.state !== 'loading' && i.frames > 3; }, null, { timeout: 90000 }).catch(() => {});
+  await wait(1500);
+  const i0 = await info(), title = await F(() => document.querySelector('.c3d-title strong')?.textContent ?? '');
+  check(i0?.state === 'ready' && i0.meshes >= 20 && i0.triangles > 100000 && i0.people > 50 && i0.labels > 0 && /Pompeii, AD 79/.test(title) && i0.bytes > 3e6,
+    `the 3D view opens: "${title}", ${i0?.meshes} meshes, ${Math.round(i0?.triangles ?? 0)} triangles, ${i0?.people} people, ${i0?.labels} names, ${Math.round((i0?.bytes ?? 0) / 1e6 * 10) / 10} MB unzipped in ${i0?.loadMs} ms, ${i0?.fps} fps here ${i0?.error ?? ''}`);
+  check(i0?.renderer === 'webgpu' || i0?.renderer === 'webgl2', `three's renderer draws it (on ${i0?.renderer || 'nothing'})`);
+  const town = await F(() => { const v = window.atlas.city3d.view; return { places: v.town?.places.length ?? 0, spots: [...document.querySelectorAll('.c3d-goto option')].map((o) => o.textContent) }; });
+  check(i0.meshes > 250 && i0.triangles > 500000 && town.places > 300 && town.spots.length >= 10 && town.spots.includes('Forum') && town.spots.includes('Amphitheatre'),
+    `the whole town: ${town.places} places to tap; Go to: ${town.spots.slice(1, 6).join(', ')}…`);
+  await F(() => { const s = document.querySelector('.c3d-goto'); s.value = [...s.options].find((o) => o.textContent === 'Forum').value; s.dispatchEvent(new Event('change')); });
+  await wait(4500);
+  const fl = await F(() => { const v = window.atlas.city3d.view; const t = v.controls.target; const f = v.town.places.find((p) => p.name.en === 'Forum'); return { d: Math.hypot(t.x - f.at[0], -t.z - f.at[1]), labels: [...document.querySelectorAll('.c3d-label')].filter((l) => l.style.display !== 'none').map((l) => l.textContent) }; });
+  check(fl.d < 5 && fl.labels.includes('Forum'), `Go to Forum flies there (${fl.d.toFixed(1)} m off); names shown: ${fl.labels.slice(0, 5).join(', ')}`);
+  const mid = await F(() => { const b = document.querySelector('.c3d-canvas').getBoundingClientRect(); return { x: b.left + b.width / 2, y: b.top + b.height / 2 }; });
+  await page.touchscreen.tap(mid.x, mid.y);
+  await wait(800);
+  const fc = await F(() => document.querySelector('.c3d-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  check(/^Forum/.test(fc) && /travertine/.test(fc) && /Today: .*Temple of Jupiter/.test(fc), `a tap on the forum: ${fc.slice(0, 160)}`);
+  const bur = await F(() => { window.atlas.city3d.view.showCard([300, 300], 'then'); return document.querySelector('.c3d-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? ''; });
+  check(/^Still buried/.test(bur) && /never been dug/.test(bur), `the part never dug: ${bur.slice(0, 120)}`);
+  await F(() => window.atlas.city3d.view.hideCard());
+  const lv = await F(() => {
+    const v = window.atlas.city3d.view, P = v.town.places;
+    const fo = P.find((p) => p.kind === 'fountain'), sh = P.find((p) => p.kind === 'shrine');
+    // Painted notices are on the town's walls, outside the crossroads' square (which keeps its own model).
+    const ns = v.town.streets.flatMap((st) => st.lines.flat()).find((q) => !v.inCrossroads(q)) ?? [0, 0];
+    const txt = (at, mat) => { v.showCard(at, 'then', mat); return document.querySelector('.c3d-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? ''; };
+    const out = { fountains: P.filter((p) => p.kind === 'fountain').length, shrines: P.filter((p) => p.kind === 'shrine').length, walks: v.town.walks.length,
+      fountain: fo ? txt(fo.at) : '', shrine: sh ? txt(sh.at) : '', notice: txt(ns, 'notice'), portico: txt([-292.3, -76.2]) };
+    v.hideCard();
+    return out;
+  });
+  check(lv.fountains >= 15 && lv.shrines >= 3 && lv.walks > 100 && /^Public fountain/.test(lv.fountain) && /^Shrine of the crossroads gods/.test(lv.shrine) && /^Painted notice/.test(lv.notice) && /^Forum/.test(lv.portico) && i0.triangles > 750000 && i0.people > 150,
+    `the street level: ${lv.fountains} fountains, ${lv.shrines} shrines, ${lv.walks} streets to walk, ${i0.people} people; cards "${lv.fountain.slice(0, 40)}…", "${lv.shrine.slice(0, 40)}…", "${lv.notice.slice(0, 30)}…"; the forum's portico: "${lv.portico.slice(0, 20)}…"`);
+  await page.waitForFunction(() => window.atlas.city3d.info?.inside !== 'loading', null, { timeout: 60000 }).catch(() => {});
+  const hi = await F(() => {
+    const v = window.atlas.city3d.view, T = v.town;
+    const faun = T.places.find((p) => p.name.en === 'House of the Faun'), h = T.houses?.find((x) => x.h === faun?.id);
+    const atria = h ? h.r.filter((r) => T.rooms[r[0]] === 'atrium') : [];
+    const txt = (at, mat) => { v.showCard(at, 'then', mat); return document.querySelector('.c3d-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? ''; };
+    const a = atria[0], d = a ? (a[1] + a[2]) / 2 : 0, q = a ? (a[3] + a[4]) / 2 : 0;
+    const isis = T.places.find((p) => p.name.en === 'Temple of Isis');
+    const out = { inside: v.info.inside, houses: T.houses?.length ?? 0, atria: atria.length, room: a ? txt([h.o[0] + h.f[0] * d + h.l[0] * q, h.o[1] + h.f[1] * d + h.l[1] * q], 'floor') : '', isis: isis ? txt(isis.at) : '' };
+    v.hideCard();
+    return out;
+  });
+  check(hi.inside === 'ready' && hi.houses >= 300 && hi.atria >= 2 && /^Atrium/.test(hi.room) && /Part of: House of the Faun/.test(hi.room) && /purgatorium/.test(hi.isis),
+    `houses to walk into: ${hi.houses}, their insides ${hi.inside}; the House of the Faun has ${hi.atria} atria; a room's card: "${hi.room.slice(0, 60)}…"; Isis: "${(hi.isis.match(/[^.]*purgatorium[^.]*/) ?? [''])[0].trim().slice(0, 70)}…"`);
+  const fd = await F(() => {
+    // Triangles drawn in a material, in the crossroads' model (town false) or the whole town's (true).
+    const tri = (mat, town) => window.atlas.city3d.view.meshes.filter((m) => m.userData.mat === mat && m.userData.town === town).reduce((s, m) => s + (m.geometry.index?.count ?? 0) / 3, 0);
+    return { basalt: tri('basalt', false), cloth: tri('cloth', false), basket: tri('basket', false), produce: tri('produce', false), wood: tri('wood', true) };
+  });
+  check(fd.basalt > 100000 && fd.cloth > 1000 && fd.basket > 5000 && fd.produce > 5000 && fd.wood > 150000,
+    `the facade detail and street life: the crossroads' paving stones ${fd.basalt} triangles, its awnings ${fd.cloth}, baskets ${fd.basket} and what they hold ${fd.produce}; the town's woodwork ${fd.wood}`);
+  const tl = await F(() => { const t = window.atlas.city3d.view.townLight; return { found: !!t?.found, street: t?.at('then', 0, 0) ?? 0, room: t?.at('then', -294, -228) ?? 1 }; });
+  check(tl.found && tl.street > 0.4 && tl.room < 0.1, `the town's light worked out ahead of time: the sky's share at the crossroads ${tl.street.toFixed(2)}, in the House of the Vettii ${tl.room.toFixed(3)}`);
+  // Look 4: the grown plants stand in for the town's simple trees, the nearest whole; from the air the shops' pots are left out.
+  await page.waitForFunction(() => window.atlas.city3d.view.plants, null, { timeout: 60000 }).catch(() => {});
+  const pl = await F(async () => {
+    const v = window.atlas.city3d.view, P = v.plants, was = [v.camera.position.clone(), v.controls.target.clone()];
+    if (!P) return null;
+    const next = () => new Promise((r) => { const n = v.info.frames; const t = setInterval(() => { if (v.info.frames > n + 2) { clearInterval(t); r(); } }, 50); });
+    const pots = () => v.meshes.filter((m) => m.userData.mat === 'amphora' && m.visible).length;
+    v.flight = null; v.controls.target.set(520, 3.4, -128); v.camera.position.set(486, 1.8, -130); await next();
+    const T = P.times.then, sum = (l) => l.reduce((n, f) => n + f.n, 0), near = sum(T.near), mid = sum(T.mid), low = pots();
+    v.controls.target.set(0, 0, 0); v.camera.position.set(900, 900, 900); await next();
+    const out = { counts: P.counts, near, mid, up: sum(T.near) + sum(T.mid), old: v.meshes.filter((m) => m.userData.mat === 'tree' && m.layers.mask).length, low, high: pots() };
+    v.camera.position.copy(was[0]); v.controls.target.copy(was[1]);
+    return out;
+  });
+  check(pl && pl.counts.then > 25000 && pl.counts.now > 25000 && pl.near > 20 && pl.mid > 200 && pl.up === 0 && pl.old === 0 && pl.high < pl.low,
+    `the grown plants: ${JSON.stringify(pl)}`);
+  await seg('Today'); await wait(800);
+  const i1 = await info(), t1 = await F(() => document.querySelector('.c3d-title strong')?.textContent ?? '');
+  check(i1.epoch === 'now' && /Pompeii today/.test(t1), `Today: ${i1.epoch}, "${t1}"`);
+  await seg('Compare'); await wait(500);
+  await F(() => { const s = document.querySelector('.c3d-split'); s.focus(); s.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowLeft', bubbles: true })); });
+  await wait(500);
+  const i2 = await info(), split = await F(() => ({ shown: !document.querySelector('.c3d-split').hidden, sides: [...document.querySelectorAll('.c3d-side')].map((x) => x.textContent).join(' | ') }));
+  check(i2.epoch === 'compare' && split.shown && Math.abs(i2.split - 0.45) < 0.01 && /AD 79 \| Today/.test(split.sides), `Compare: the line at ${i2.split}, sides ${split.sides}`);
+  await F(() => document.querySelector('.c3d .switch-input').click()); await wait(400);
+  const keys = await F(() => [...document.querySelectorAll('.c3d-legend:not([hidden]) .c3d-key')].map((k) => k.textContent));
+  check((await info()).sure && keys.length === 4 && /Survives today/.test(keys[0]) && /Imagined/.test(keys[3]), `How sure are we?: ${keys.join(', ')}`);
+  const only = await F(() => { const k = document.querySelectorAll('.c3d-key'); k[3].click(); const on = [...k].map((x) => x.getAttribute('aria-pressed')).join(), says = document.querySelector('.c3d-key-says').textContent; k[3].click(); return { on, says, back: [...k].every((x) => x.getAttribute('aria-pressed') === 'false') }; });
+  check(only.on === 'false,false,false,true' && /Nobody knows/.test(only.says) && only.back, `How sure are we?: one colour alone, with what it means ("${only.says}")`);
+  await F(() => document.querySelector('.c3d .switch-input').click());
+  await F(() => { const r = document.querySelector('.c3d-slider'); r.value = '15'; r.dispatchEvent(new Event('input', { bubbles: true })); });
+  await wait(300);
+  const clock = await F(() => document.querySelector('.c3d-clock')?.textContent ?? '');
+  check(/^15:00 · Roman hour (9|10) of 12$/.test(clock), `the time slider: "${clock}"`);
+  // v0.82.1: past sunset the time says so, and the slider keeps its width (beside it, the shorter text made it jump).
+  const dusk = await F(() => { const r = document.querySelector('.c3d-slider'); const w0 = r.getBoundingClientRect().width; r.value = r.max; r.dispatchEvent(new Event('input', { bubbles: true })); return { w0, w1: r.getBoundingClientRect().width, text: document.querySelector('.c3d-clock')?.textContent ?? '' }; });
+  check(/after sunset$/.test(dusk.text) && Math.abs(dusk.w1 - dusk.w0) < 0.5, `at the end of the day: "${dusk.text}", the slider ${Math.round(dusk.w0)} → ${Math.round(dusk.w1)} px`);
+  // The day (Phase 3, step 2): at night the shops are boarded up, a few people are at the bars and the stars are out; what
+  // the town is doing is said under the time.
+  await seg('AD 79'); await wait(600);
+  const hourAt = (h) => F((h) => { const r = document.querySelector('.c3d-slider'); r.value = String(h); r.dispatchEvent(new Event('input', { bubbles: true })); }, h);
+  await page.waitForFunction(() => window.atlas.city3d.view.folk.then && window.atlas.city3d.view.folk.now, null, { timeout: 60000 }).catch(() => {});
+  const byHour = {};
+  for (const h of [9.75, 19.5, 23.5]) {
+    await hourAt(h); await wait(1200);
+    byHour[h] = await F(() => { const v = window.atlas.city3d.view; return { out: v.folk.then.people.filter((w) => w.on).length, boards: v.shutters.mesh.count, lamps: v.night.flames.visible ? v.night.flames.geometry.instanceCount : 0, stars: !!v.night.stars?.visible, says: document.querySelector('.c3d-doing').textContent }; });
+  }
+  check(byHour[9.75].out > byHour[19.5].out * 1.5 && byHour[23.5].out < 12 && byHour[9.75].boards < 50 && byHour[19.5].boards > 600 && !byHour[9.75].lamps && byHour[19.5].lamps > 100 && byHour[23.5].lamps < byHour[19.5].lamps && byHour[19.5].stars && !byHour[9.75].stars && /bars/.test(byHour[19.5].says), `the town by the hour: ${JSON.stringify(byHour)}`);
+  await hourAt(10); await wait(300);
+  // A tap on the House of the Citharist's roof, the camera turned to look down on it.
+  await F(() => { const v = window.atlas.city3d.view; const p = v.plan.places.find((x) => x.name.en === 'House of the Citharist'); v.controls.target.set(p.at[0], 0, -p.at[1]); v.camera.position.set(p.at[0] + 10, 70, -p.at[1] + 30); v.controls.update(); });
+  await wait(600);
+  const sp = await F(() => { const v = window.atlas.city3d.view; const p = v.plan.places.find((x) => x.name.en === 'House of the Citharist'); const q = v.camera.position.clone().set(p.at[0], 6.5, -p.at[1]).project(v.camera); const r = document.querySelector('.c3d-canvas').getBoundingClientRect(); return { x: r.left + ((q.x + 1) / 2) * r.width, y: r.top + ((1 - q.y) / 2) * r.height }; });
+  await page.touchscreen.tap(sp.x, sp.y);
+  await wait(800);
+  const card = await F(() => document.querySelector('.c3d-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  check(/House of the Citharist/.test(card) && /AD 79: .*cithara/.test(card) && /Today: /.test(card), `a tap on a house: ${card.slice(0, 200)}`);
+  await seg('Walk'); await wait(800);
+  const w0 = await F(() => { const c = window.atlas.city3d.view.camera.position; return [c.x, c.y, c.z]; });
+  const r = await F(() => { const b = document.querySelector('.c3d-canvas').getBoundingClientRect(); return { x: b.left + b.width / 2, y: b.top + b.height * 0.66 }; });
+  await page.touchscreen.tap(r.x, r.y);
+  await wait(2500);
+  const w1 = await F(() => { const c = window.atlas.city3d.view.camera.position; return [c.x, c.y, c.z]; });
+  const moved = Math.hypot(w1[0] - w0[0], w1[2] - w0[2]);
+  check((await info()).view === 'walk' && w0[1] > 1.4 && w0[1] < 2.2 && moved > 1, `Walk: the eye at ${w0[1].toFixed(2)} m; a tap on the street walks ${moved.toFixed(1)} m`);
+  // Out of a house: into a room of the House of the Citharist, and back by the button.
+  await page.waitForFunction(() => window.atlas.city3d.view.walkMap, null, { timeout: 20000 }).catch(() => {});
+  const inn = await F(() => { const v = window.atlas.city3d.view, q = v.walkMap?.near('then', [-303, -228], 6); if (!q) return false; v.walk.pos.set(q[0], 0.3, q[1]); v.walk.way = []; return true; });
+  await wait(900);
+  const outShown = await F(() => !document.querySelector('.c3d-out').hidden);
+  if (outShown) await page.click('.c3d-out');
+  await page.waitForFunction(() => document.querySelector('.c3d-out').hidden && !window.atlas.city3d.view.walk.way.length, null, { timeout: 30000 }).catch(() => {});
+  const outside = await F(() => document.querySelector('.c3d-out').hidden);
+  check(inn && outShown && outside, `Walk: inside a house the way back is offered (${outShown}), and leads to the street (${outside})`);
+  // The people of both times: they come after the town, are drawn near and far, and go about their day.
+  const folk = await F(async () => {
+    const v = window.atlas.city3d.view, nap = (ms) => new Promise((r) => setTimeout(r, ms));
+    for (let i = 0; i < 80 && !(v.folk.then && v.folk.now); i++) await nap(250);
+    const f = v.folk.then; if (!f || !v.folk.now) return null;
+    v.walk.pos.set(2.5, 0.3, 6); await nap(900);
+    const at = f.people.map((w) => [w.x, w.z]), drawn = f.drawn.reduce((a, b) => a + b, 0);
+    await nap(900);
+    return { then: f.people.length, now: v.folk.now.people.length, drawn, moved: f.people.filter((w, i) => Math.hypot(w.x - at[i][0], w.z - at[i][1]) > 0.1).length,
+      doing: [...new Set(f.people.map((w) => w.clip))].length };
+  });
+  check(folk && folk.then > 200 && folk.now > 60 && folk.drawn > 5 && folk.moved > 40 && folk.doing > 4, `the people of AD 79 and today are there and move (${JSON.stringify(folk)})`);
+  // The animals (Phase 3, step 3): carts and pack animals on the roads in the morning, a mill turning, dogs; a cart
+  // drives on, and stops before whoever stands in its way; a tap on it tells what it is.
+  await page.waitForFunction(() => window.atlas.city3d.view.animals, null, { timeout: 60000 }).catch(() => {});
+  await hourAt(9.25); await wait(800);
+  const farm = await F(async () => {
+    const v = window.atlas.city3d.view, A = v.animals;
+    // (So many frames, however long they take here: time in the town goes on by a tenth of a second a frame at most.)
+    const frames = async (n) => { const till = v.info.frames + n; for (let k = 0; k < 400 && v.info.frames < till; k++) await new Promise((r) => setTimeout(r, 50)); };
+    if (!A) return null;
+    v.setView('walk'); v.walk.pos.set(2.5, v.footing(2.5, 6), 6); await frames(6);
+    const carts = () => A.traffic.boxes.filter((b) => b.ahead > 3), all = A.beasts.beasts, mill = all.find((b) => b.on && A.beasts.names[b.kind] === 'mill'), turned = mill?.yaw, kinds = [...new Set(all.filter((b) => b.on).map((b) => A.beasts.names[b.kind]))].sort().join(' ');
+    const at = carts().map((b) => [b.x, b.z]); await frames(12);
+    const moved = carts().some((b, i) => at[i] && Math.hypot(b.x - at[i][0], b.z - at[i][1]) > 0.02), turns = !!mill && Math.abs(mill.yaw - turned) > 0.01;
+    // In the road, two metres before one that is driving.
+    const c = carts().find((b) => b.v > 0.8); let stopped = false;
+    if (c) { v.walk.pos.set(c.x + c.dx * 5, 0.02, c.z + c.dz * 5); const you = [v.walk.pos.x, v.walk.pos.z]; await frames(12); stopped = carts().some((b) => b.late && b.v === 0 && Math.hypot(b.x - you[0], b.z - you[1]) < 8); }
+    return { trips: A.road.trips.length, dogs: A.dogs.length, onRoad: A.traffic.boxes.length, moved, turns, stopped, kinds };
+  });
+  check(farm && farm.trips > 400 && farm.dogs > 40 && farm.onRoad > 0 && farm.moved && farm.turns && farm.stopped && /cart/.test(farm.kinds) && /mill/.test(farm.kinds), `the animals and carts of AD 79 are about (${JSON.stringify(farm)})`);
+  // Following someone (Phase 3, step 4): one of the four from the list, their next stop by the arrow, their story told; then
+  // whoever is tapped in the street, with their card; and on one's own again.
+  const led = await F(async () => {
+    const v = window.atlas.city3d.view, sel = document.querySelectorAll('.c3d-goto')[1], nap = (ms) => new Promise((r) => setTimeout(r, ms));
+    const names = [...sel.options].slice(1).map((o) => o.textContent), title = () => document.querySelector('.c3d-life-title')?.textContent ?? '';
+    sel.value = 'water'; sel.dispatchEvent(new Event('change')); await nap(900);
+    const first = title(), at = v.clock;
+    document.querySelector('.c3d-life-nav .icon-btn:last-child').click(); await nap(1500);
+    const w = v.crowd.body(v.following.soul), near = w ? Math.hypot(w.x - v.camera.position.x, w.z - v.camera.position.z) : 99, jug = w?.clip, next = title(), later = v.clock > at;
+    document.querySelector('.c3d-life .c3d-card-x').click(); await nap(300);
+    const free = !v.following && !document.querySelector('.c3d-life') && v.info.view === 'walk';
+    const other = v.folk.then.people.find((p) => p.on && p.here > 0.9 && v.crowd.soul(p) && !v.crowd.soul(p).life);
+    if (other) v.personCard(other);
+    const card = document.querySelector('.c3d-card')?.textContent ?? '';
+    document.querySelector('.c3d-follow')?.click(); await nap(500);
+    const them = v.info.following; v.unfollow();
+    return { names: names.length, first, next, later, near: +near.toFixed(1), jug, free, card: /nslaved|orn free/.test(card), them };
+  });
+  check(led.names === 4 && /First light/.test(led.first) && /first jug/.test(led.next) && led.later && led.near < 6 && led.free && led.card && !!led.them, `someone's day can be followed (${JSON.stringify(led)})`);
+  // Through the door of the House of the Tragic Poet and into its hall: the camera keeps its eye on her, whatever is in the way.
+  const door = await F(async () => {
+    const v = window.atlas.city3d.view, soul = v.day.lives.find((s) => s.life.id === 'water');
+    v.followPerson(soul);
+    const f = v.following, dt = 1 / 15;
+    f.to(soul.stays.findIndex((t) => t.stop === 'jars'));
+    let lost = 0, jumps = 0, was = null;
+    for (let k = 0; k < 30 / dt; k++) {
+      f.step(dt, v.camera); v.tick(dt); for (const g of v.tickers) g(dt, k * dt);
+      const c = v.camera.position, way = f.head.clone().sub(c), far = way.length() - 0.03, yaw = f.yaw + f.turned;
+      v.ray.set(c.clone(), way.normalize()); v.ray.layers.set(1); v.ray.far = far;
+      if (v.ray.intersectObjects(v.meshes, false).length) lost += dt;
+      if (was !== null && Math.abs(Math.atan2(Math.sin(yaw - was), Math.cos(yaw - was))) > 0.4) jumps++;
+      was = yaw;
+      if (k % 45 === 44) await new Promise((r) => setTimeout(r, 0));
+    }
+    const at = soul.stays[f.at].stop; v.unfollow();
+    return { at, lost: +lost.toFixed(2), jumps };
+  });
+  check(door.at === 'jars' && door.lost < 0.5 && door.jumps < 4, `whoever is followed stays in sight through a door (${JSON.stringify(door)})`);
+  await hourAt(10); await wait(300);
+  // Go to while walking: set down there on foot, though no street leads in; and from low over a place, Walk starts there.
+  const stood = await F(async () => {
+    const v = window.atlas.city3d.view, sel = document.querySelector('.c3d-goto'), nap = (ms) => new Promise((r) => setTimeout(r, ms));
+    const go = async (en) => { sel.value = v.town.spots.find((s) => s.name.en === en).id; sel.dispatchEvent(new Event('change')); await nap(700); return [v.info.view, Math.round(v.walk.pos.x), Math.round(-v.walk.pos.z), +v.camera.position.y.toFixed(1)]; };
+    const seg = async (t) => { [...document.querySelectorAll('.c3d .seg-btn')].find((b) => b.textContent === t).click(); await nap(700); };
+    const isis = await go('Temple of Isis'), arena = await go('Amphitheatre');
+    await seg('Fly');
+    const over = [Math.round(v.controls.target.x), Math.round(-v.controls.target.z)];
+    v.flight = null; v.controls.target.set(-42, 0, 6); v.camera.position.set(-30, 16, 18); v.controls.update();
+    await seg('Walk');
+    return { isis, arena, over, baths: Math.round(Math.hypot(v.walk.pos.x + 42, v.walk.pos.z - 6)) };
+  });
+  check(/^walk,2[0-3],-8[0-3],/.test(stood.isis.join()) && /^walk,597,146,/.test(stood.arena.join()) && /^597,146$/.test(stood.over.join()) && stood.baths < 12,
+    `Go to on foot, and Walk where the camera is: ${JSON.stringify(stood)}`);
+  // Outside the walls (Phase 4): on foot at the harbour, whose quay is there to stand on; from there back into the town by a
+  // gate; the lagoon's card says how we know; today there is dry land.
+  const country = await F(async () => {
+    const v = window.atlas.city3d.view, w = v.walk, nap = (ms) => new Promise((r) => setTimeout(r, ms));
+    for (let k = 0; k < 100 && v.info.outside < 2; k++) await nap(200);
+    await nap(500);
+    const at = () => [Math.round(w.pos.x), Math.round(-w.pos.z), +w.pos.y.toFixed(1)], walk = () => { for (let k = 0; k < 4000 && (w.way.length || w.goal || w.after); k++) v.stepWalk(0.05); return at(); };
+    v.standAt(v.town.spots.find((s) => s.id === 'port'));
+    v.stepWalk(0.05);
+    const quay = at();
+    v.walkTo(2.5, 6);
+    const town = walk();
+    v.walkTo(-905, 712);
+    const beach = walk();
+    v.showCard([-100, -560], 'then', 'water');
+    const card = v.info.card, note = document.querySelector('.c3d-card').textContent.includes('Imagined');
+    v.hideCard();
+    return { outside: v.info.outside, quay, town, beach, card, note, lagoon: [v.land.then, v.land.now].map((l) => +(l.at(-100, 560) - l.sea).toFixed(1)) };
+  });
+  check(country.outside === 2 && country.quay.join() === '-118,-480,-12.5' && country.town.slice(0, 2).join() === '3,-6' && country.beach.slice(0, 2).join() === '-905,-712' && country.card === 'The harbour' && country.note && country.lagoon[0] < -1.5 && country.lagoon[1] > 3,
+    `the harbour, the way there and back, and the shore (${JSON.stringify(country)})`);
+  // What is grown (Phase 4, step 2): vines stand round a walker sent to the vineyards; a field's card and a plot's say how we
+  // know; today's vines are only the replanted ones; and the names outside the walls of what is gone are AD 79's alone.
+  const grown = await F(async () => {
+    const v = window.atlas.city3d.view, nap = (ms) => new Promise((r) => setTimeout(r, ms));
+    for (let k = 0; k < 100 && !v.crops; k++) await nap(200);
+    if (!v.crops) return {};
+    const spot = v.town.spots.find((s) => s.id === 'vineyards'), eye = v.camera.position.clone().set(spot.stand.at[0], 2.4, -spot.stand.at[1]);
+    v.crops.pick('then', eye, 1);
+    const vines = v.crops.near[0].vine.n + v.crops.mid[0].vine.n;
+    const card = (p, mat) => { v.showCard(p, 'then', mat); const r = [v.info.card, /Imagined/.test(document.querySelector('.c3d-card').textContent)]; v.hideCard(); return r.join(); };
+    const at = [spot.stand.look[0], spot.stand.look[1]];
+    const out = { vines, crop: v.crops.at(at[0], -at[1]), field: card(at, 'land'), plot: card([520, 250], 'garden'), today: v.crops.counts.now, names: v.labels.filter((l) => l.epoch === 'then').length };
+    v.crops.pick('then', v.camera.position, 1);
+    return out;
+  });
+  check(grown.vines > 500 && grown.crop === 'vines' && grown.field === 'Vineyard,true' && grown.plot === 'The vineyard by the amphitheatre,false' && grown.today > 2000 && grown.names === 7,
+    `vines round the walker, the fields' cards and the plots' (${JSON.stringify(grown)})`);
+  // Beyond the Herculaneum Gate (Phase 4, step 3): from the crossroads there is a way on foot into the painted room of the Villa of the
+  // Mysteries; the Go to list stands a walker in it, in the garden court of Diomedes and at the farm, today too; the cards say so.
+  const villas = await F(() => {
+    const v = window.atlas.city3d.view, spot = (id) => v.town.spots.find((s) => s.id === id), foot = () => v.walk.pos.toArray().map((n) => Math.round(n)).join();
+    v.stand([3, 6], 0);
+    const p = spot('misteri-room').stand.at;
+    v.walkTo(p[0], -p[1]);
+    const way = v.walk.way, end = way.length ? Math.hypot(way[way.length - 1][0] - p[0], way[way.length - 1][1] + p[1]) : 99, corners = way.length;
+    v.walk.way = [];
+    const at = {};
+    for (const id of ['tombs', 'diomede', 'misteri', 'misteri-room', 'regina']) { v.standAt(spot(id)); at[id] = foot(); }
+    const card = (q, mat) => { v.showCard(q, 'then', mat); const r = v.info.card; v.hideCard(); return r; };
+    const out = { corners: corners > 5, end: Math.round(end), at, cards: [card([p[0], p[1]], 'frieze'), card([-690, 246.5], 'paving'), card([-749.8, 264], 'marble')], both: v.labels.filter((l) => !l.epoch).length > 5 };
+    v.stand([3, 6], 0);
+    return out;
+  });
+  check(villas.corners && villas.end === 0 && villas.at.regina.split(',')[1] === '-8' && villas.at.misteri.split(',')[1] === '0' && villas.cards.join('|') === 'The room of the Mysteries|The road of tombs|Tomb of Naevoleia Tyche' && villas.both,
+    `a way on foot to the painted room, and the villas' places and cards (${JSON.stringify(villas)})`);
+  // Through a side passage of the Herculaneum Gate from just outside it, and back out: not round by the middle arch.
+  const side = await F(() => {
+    const v = window.atlas.city3d.view, d = [0.404, 0.915], n = [0.915, -0.404], P = (t) => [-589.4 + d[0] * 4.575 + n[0] * t, -(207.5 + d[1] * 4.575 + n[1] * t)], off = [];
+    for (const [from, to] of [[-1, 9], [-4, 22], [22, -4]]) {
+      v.stand(P(from), 0); v.walkTo(...P(to));
+      let most = 0;
+      for (let k = 0; k < 2000 && (v.walk.way.length || v.walk.goal || v.walk.after); k++) { v.stepWalk(0.05); most = Math.max(most, Math.abs((v.walk.pos.x + 589.4) * d[0] + (-v.walk.pos.z - 207.5) * d[1] - 4.575)); }
+      off.push(+most.toFixed(1), +Math.hypot(v.walk.pos.x - P(to)[0], v.walk.pos.z - P(to)[1]).toFixed(1));
+    }
+    v.stand([3, 6], 0);
+    return off;
+  });
+  check(side.every((m) => m < 1.5), `in and out by a side passage of the Herculaneum Gate (metres off the line, and off the goal: ${side})`);
+  // The farming year (Phase 4, step 4): another date has its own daylight and its own crops, and the town's hours follow the Sun; outside
+  // the walls people are at work, with their tools, and a tap tells what they do. Then October again.
+  const year = await F(async () => {
+    const v = window.atlas.city3d.view, sel = document.querySelector('.c3d-date'), nap = (ms) => new Promise((r) => setTimeout(r, ms)), out = { dates: [...sel.options].map((o) => o.textContent), hidden: sel.hidden };
+    const to = async (d) => { sel.value = d; sel.dispatchEvent(new Event('change')); for (let k = 0; k < 400 && v.info.grown !== d; k++) await nap(100); return v.info.grown; };
+    const noon = v.sun.at(12).alt;
+    out.grown = await to('july');
+    v.setHour(9.5);
+    Object.assign(out, { higher: Math.round(v.sun.at(12).alt - noon), clock: +v.clock.toFixed(1), says: document.querySelector('.c3d-doing').textContent, light: v.townLight.times.then.want?.[0] });
+    let wheat = null;
+    for (let x = -700; x < 700 && !wheat; x += 14) for (let z = -900; z < 700; z += 14) if (v.cropAt(x, z) === 'wheat') { wheat = [x, z]; break; }
+    v.showCard([wheat[0], -wheat[1]], 'then', 'land'); out.field = document.querySelector('.c3d-card').textContent.includes('Ripe wheat'); v.hideCard();
+    v.setView('walk'); v.standAt(v.town.spots.find((s) => s.id === 'port'));
+    const busy = () => v.folk.then.people.filter((w) => w.on && w.here > 0.5 && ['docker', 'clerk', 'sailor'].includes(w.part));
+    for (let k = 0; k < 80 && busy().length < 5; k++) await nap(100);
+    out.harbour = busy().length;
+    v.personCard(busy().find((w) => w.part === 'docker')); out.card = v.info.card; v.hideCard();
+    out.back = await to('october');
+    v.setView('fly');
+    return out;
+  });
+  check(!year.hidden && year.dates.length === 5 && year.dates[4] === '15 October' && year.grown === 'july' && year.higher > 28 && year.higher < 35 && Math.abs(year.clock - 9.9) < 0.15 && /wheat/.test(year.says) && /sun-then-july-0?9/.test(year.light) && year.field && year.harbour >= 5 && year.card === 'A docker' && year.back === 'october',
+    `another date: its Sun, its crops, and the dockers at the harbour (${JSON.stringify(year)})`);
+  // The guided tours (Phase 5): from the air to the first street, each stop with its story; the last one stands among today's ruins, tells
+  // the eruption and counts for the badges; then the town is one's own again.
+  const tour = await F(async () => {
+    const v = window.atlas.city3d.view, nap = (ms) => new Promise((r) => setTimeout(r, ms)), next = () => document.querySelector('.c3d-next').click(), out = {};
+    for (let k = 0; k < 200 && v.tourEl.hidden; k++) await nap(100);
+    const at = async () => { for (let k = 0; k < 300 && v.info.moving; k++) await nap(100); return [document.querySelector('.c3d-tour h3').textContent, v.info.view, v.info.epoch, v.info.hour]; };
+    out.names = [...v.tourEl.options].slice(1).map((o) => o.textContent);
+    v.tourEl.value = 'town'; v.tourEl.dispatchEvent(new Event('change'));
+    out.first = await at();
+    next();
+    out.second = await at();
+    out.near = Math.round(Math.hypot(v.camera.position.x - 10, v.camera.position.z - 12.5));
+    let counted = ''; const was = v.toured; v.toured = (t) => { counted = t; was?.(t); };
+    v.touring.to(8);
+    out.last = await at();
+    out.told = /cloud shaped like a pine tree/.test(document.querySelector('.c3d-tour p').textContent);
+    out.counted = counted;
+    next();
+    out.over = !v.touring && !document.querySelector('.c3d-tour') && !v.info.tour;
+    v.setEpoch('then'); v.setView('fly');
+    return out;
+  });
+  check(tour.names.length === 3 && tour.first[1] === 'fly' && /Crossing the street/.test(tour.second[0]) && tour.second[1] === 'walk' && tour.near < 2 && tour.last[2] === 'now' && tour.told && tour.counted === 'town' && tour.over,
+    `a guided tour, from the air to what happened (${JSON.stringify(tour)})`);
+  await F(() => window.atlas.shell.back());
+  await wait(500);
+  const closed = await F(() => ({ open: window.atlas.city3d.isOpen, el: !!document.querySelector('.c3d'), cls: document.documentElement.classList.contains('c3d-open') }));
+  check(!closed.open && !closed.el && !closed.cls, `back closes the 3D view (${JSON.stringify(closed)})`);
+  const hits = await F(() => window.atlas.shell.search.extra.flatMap((f) => f('pompeii 3d', (s) => (/Pompeii in 3D/i.test(s) ? 80 : 0))).map((h) => h.label));
+  check(hits.includes('Pompeii in 3D'), `the search finds it: ${hits.join(', ')}`);
+  check(errors.length === 0, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await page.context().close();
+}
+
+// 92b. Ostia in 3D (Phase 6, step 1), on a phone: Ostia's card has "See its ground plan in 3D". About AD 200 the Tiber's old bend and the
+// sea lie where today there are fields; a tap on the Capitolium gives its card, bare ground says it isn't mapped. There is nobody
+// to follow and nowhere to walk yet, so those buttons aren't there. Compare shows both times; back closes it; the search finds it.
+{
+  const { page, errors } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=12.288,41.754,8&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  await F(() => window.atlas.app.activate('ancient-cities'));
+  await page.waitForFunction(() => window.atlas.app.instance('ancient-cities')?.ready, null, { timeout: 20000 }).catch(() => {});
+  await F(() => { const l = window.atlas.app.instance('ancient-cities'); const h = l.def.search((s) => (/^ostia$/i.test(s) ? 10 : 0)).find((x) => /Ostia/.test(x.label)); window.atlas.shell.search.onLayerHit?.(l.def, l, h); });
+  await page.waitForSelector('.country-card:not([hidden])', { timeout: 8000 }).catch(() => {});
+  await page.waitForTimeout(500);
+  const btn = await F(() => { const b = [...document.querySelectorAll('.country-card:not([hidden]) a, .country-card:not([hidden]) button')].find((x) => /in 3D/.test(x.textContent)); b?.click(); return b?.textContent.trim() ?? ''; });
+  await page.waitForFunction(() => { const i = window.atlas.city3d.info; return i && i.state !== 'loading' && i.frames > 3; }, null, { timeout: 60000 }).catch(() => {});
+  await page.waitForTimeout(1200);
+  const o = await F(async () => {
+    const v = window.atlas.city3d.view, i = v.info, text = () => document.querySelector('.c3d-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '', card = (at, t, mat) => { v.showCard(at, t, mat); const s = text(); v.hideCard(); return s; };
+    const wet = (t, x, y) => v.land[t].at(x, -y) < v.land[t].sea;
+    const out = { state: i.state, error: i.error, title: document.querySelector('.c3d-title strong')?.textContent, meshes: i.meshes, triangles: i.triangles, people: i.people, buttons: [...document.querySelectorAll('.c3d .seg-btn')].filter((b) => b.offsetParent).map((b) => b.textContent).join(), spots: document.querySelectorAll('.c3d-goto option').length,
+      capitolium: card([-25.5, 43.1], 'then', 'brick'), bare: card([350, -120], 'then', 'meadow'), river: card([-700, 1200], 'then', 'water'), lagoon: [wet('then', 2000, 1200), wet('now', 2000, 1200)] };
+    v.setEpoch('compare');
+    await new Promise((r) => setTimeout(r, 800));
+    out.compare = i.epoch;
+    return out;
+  });
+  check(/See its ground plan in 3D \(preview\)/.test(btn) && o.state === 'ready' && /Ostia, about AD 200/.test(o.title) && o.meshes > 200 && o.triangles > 100000 && o.people === 0 && o.buttons === 'About AD 200,Today,Compare' && o.spots > 10 && o.compare === 'compare',
+    `Ostia's ground plan opens from its card ("${btn}"): ${o.title}, ${o.meshes} meshes, ${Math.round(o.triangles)} triangles; ${o.buttons} ${o.error}`);
+  check(/^Capitolium Temple/.test(o.capitolium) && /^Not mapped/.test(o.bare) && /^The Tiber/.test(o.river) && o.lagoon.join() === 'true,false',
+    `its cards: "${o.capitolium.slice(0, 60)}…", "${o.bare.slice(0, 50)}…", "${o.river.slice(0, 40)}…"; the lagoon was water and is land (${o.lagoon.join()})`);
+  await F(() => window.atlas.shell.back());
+  await page.waitForTimeout(500);
+  const shut = await F(() => !window.atlas.city3d.isOpen && !document.querySelector('.c3d')), hits = await F(() => window.atlas.shell.search.extra.flatMap((f) => f('ostia 3d', (s) => (/Ostia in 3D/i.test(s) ? 80 : 0))).map((h) => h.label));
+  check(shut && hits.includes('Ostia in 3D'), `back closes it, and the search finds it: ${hits.join(', ')}`);
+  check(errors.length === 0, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await page.context().close();
+}
+
+// 93. Where is it from? (v0.86.0), on a phone. The Map games list has it as a game of its own: it opens Fill the map at
+// its nine categories, A bit of everything in Easy. Each category's map holds only the countries that have one. Animal
+// breeds in Central America: Mexico's best known is the Chihuahua, with its picture and its kind; a miss gives the
+// neighbours, the right answer its stars (kept in the map of its own), what the breed is for and the picture's credit.
+// Famous people in Hard: someone less known than Germany's best known; the years after a miss, where they were born once
+// answered. The pictures (Wikimedia Commons, and Wikidata for the portraits) are stand-ins here. In Spanish.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=20,30,1.4&lang=en');
+  const pic = Buffer.from('/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/wAALCAABAAEBAREA/8QAFAABAAAAAAAAAAAAAAAAAAAACf/EABQQAQAAAAAAAAAAAAAAAAAAAAD/2gAIAQEAAD8AKp//2Q==', 'base64');
+  await ctx.route(/^https:\/\/commons\.wikimedia\.org\/w\/api\.php/, (r) => r.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{}' }));
+  await ctx.route(/^https:\/\/(upload|commons)\.wikimedia\.org\/(?!w\/api)/, (r) => r.fulfill({ status: 200, body: pic, contentType: 'image/jpeg' }));
+  await ctx.route(/^https:\/\/www\.wikidata\.org\//, (r) => r.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify({ claims: { P18: [{ mainsnak: { datavalue: { value: 'Stand-in.jpg' } } }] } }) }));
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const info = () => F(() => window.atlas.fill.info);
+  const text = (sel) => F((sel) => document.querySelector(sel)?.textContent ?? '', sel);
+  await F(() => window.atlas.play.openMenu());
+  await page.waitForTimeout(1200);
+  const tile = await text('[data-game-open="where"]');
+  await page.tap('[data-game-open="where"]');
+  await page.waitForTimeout(1800);
+  const panel = await F(() => ({ chips: [...document.querySelectorAll('[data-fill="where"] [data-where]')].map((b) => b.dataset.where).join(), on: document.querySelector('[data-fill="where"] .chip.on')?.dataset.where, level: [...document.querySelectorAll('[data-fill="level"] .seg-btn')].map((b) => b.textContent + (b.classList.contains('on') ? '*' : '')).join('/'), desc: document.querySelector('[data-fill="level-desc"]')?.textContent ?? '' }));
+  check(/Where is it from\?/.test(tile) && panel.chips === 'breeds,art,books,music,people,inventions,buildings,dishes,mixed' && panel.on === 'mixed' && panel.level === 'Easy*/Hard' && /best-known/.test(panel.desc),
+    `Where is it from? from the Map games list: ${panel.chips}, ${panel.on} on, ${panel.level} ("${panel.desc}")`);
+  // Each category's map counts its own countries, and Hard only those with something less known.
+  const counts = {};
+  for (const c of ['breeds', 'art', 'books', 'music', 'people', 'inventions', 'buildings', 'dishes', 'mixed']) {
+    await page.tap(`[data-where="${c}"]`);
+    await page.waitForTimeout(700);
+    counts[c] = +((await text('[data-fill="world"]')).match(/of (\d+)/)?.[1] ?? 0);
+  }
+  await page.tap('[data-fill="level"] .seg-btn:nth-child(2)');
+  await page.waitForTimeout(500);
+  counts.hard = +((await text('[data-fill="world"]')).match(/of (\d+)/)?.[1] ?? 0);
+  const hardDesc = await text('[data-fill="level-desc"]');
+  const lists = ['art', 'books', 'music', 'inventions', 'buildings', 'dishes'];
+  const WHERE_MIN = { art: 55, books: 110, music: 120, inventions: 50, buildings: 170, dishes: 130 };
+  check(counts.breeds >= 90 && counts.people >= 180 && lists.every((c) => counts[c] >= WHERE_MIN[c]) && counts.mixed >= Math.max(...Object.values(counts).slice(0, 8)) && counts.hard > 100 && counts.hard < counts.mixed && /less known/.test(hardDesc),
+    `countries in each map: ${Object.entries(counts).map(([k, v]) => `${k} ${v}`).join(', ')} ("${hardDesc}")`);
+  // Animal breeds in Central America, Easy: Mexico's is the Chihuahua.
+  await F(() => window.atlas.fill.start({ cat: 'breeds:easy', scope: 'r:Central America' }));
+  await page.waitForTimeout(2600);
+  let i = await info();
+  for (let k = 0; k < 12 && i.cur?.id !== 'MEX'; k++) { await F(() => { const f = window.atlas.fill; f.answer(f.info.cur.id); f.next(); }); await page.waitForTimeout(150); i = await info(); }
+  const card = await F(() => ({ prompt: document.querySelector('[data-fill="prompt"]')?.textContent ?? '', item: document.querySelector('[data-fill="item"]')?.textContent ?? '', photo: document.querySelector('[data-fill="photo"]')?.getAttribute('src') ?? '', credit: !!document.querySelector('.mw-credit') }));
+  await F((id) => window.atlas.fill.answer(id), i.ids.find((x) => x !== 'MEX'));
+  const miss = await text('[data-fill="hint"]');
+  await F(() => window.atlas.fill.answer('MEX'));
+  await page.waitForTimeout(400);
+  const after = await F(() => ({ fb: document.querySelector('[data-fill="feedback"]')?.textContent ?? '', all: document.querySelector('[data-fill="item"]')?.parentElement?.textContent ?? '', credit: document.querySelector('.mw-credit')?.textContent ?? '', map: JSON.parse(localStorage.getItem('atlas-globe:fill')).maps['breeds:easy'] }));
+  check(i.cur?.id === 'MEX' && i.item?.name === 'Chihuahua' && i.item.r === 1 && card.prompt === 'Where does this breed come from?' && /Chihuahua/.test(card.item) && /Dog breed/.test(card.item) && /Special:FilePath/.test(card.photo) && !card.credit
+    && /borders/.test(miss) && /Mexico ★★/.test(after.fb) && /Wikimedia Commons/.test(after.credit) && after.map?.MEX === 2,
+    `breeds: "${card.prompt}" ${card.item} (a picture, its credit once answered: "${after.credit}"); a miss: "${miss}"; then "${after.fb}", kept (${after.map?.MEX} stars)`);
+  // Famous people in Western Europe, Hard: Germany's is someone less known than Albert Einstein.
+  await F(() => window.atlas.fill.start({ cat: 'people:hard', scope: 'r:Western Europe' }));
+  await page.waitForTimeout(2600);
+  i = await info();
+  for (let k = 0; k < 12 && i.cur?.id !== 'DEU'; k++) { await F(() => { const f = window.atlas.fill; f.answer(f.info.cur.id); f.next(); }); await page.waitForTimeout(150); i = await info(); }
+  const pPrompt = await text('[data-fill="prompt"]');
+  const c0 = await F(() => document.querySelectorAll('[data-fill="clues"] li').length);
+  await F(() => window.atlas.fill.answer('POL'));
+  const years = await text('[data-fill="clues"]');
+  await F(() => window.atlas.fill.answer('DEU'));
+  await page.waitForTimeout(300);
+  const born = await F(() => document.querySelector('[data-fill="item"]')?.parentElement?.textContent ?? '');
+  check(i.cur?.id === 'DEU' && i.item?.cat === 'people' && i.item.r >= 2 && i.item.name !== 'Albert Einstein' && pPrompt === 'Where was this person born?' && c0 === 0 && /\d{3,4}/.test(years) && /Born in /.test(born),
+    `people, Hard: ${i.item?.name} (rank ${i.item?.r}) for Germany; "${pPrompt}", the years after a miss ("${years}"), then where they were born`);
+  // In Spanish.
+  await F(() => { window.atlas.fill.stop(); window.atlas.app.setLang('es'); });
+  await F(() => window.atlas.fill.openWhere());
+  await page.waitForTimeout(1500);
+  const es = await F(() => ({ chips: [...document.querySelectorAll('[data-fill="where"] [data-where]')].map((b) => b.textContent).join(' / '), level: [...document.querySelectorAll('[data-fill="level"] .seg-btn')].map((b) => b.textContent).join('/') }));
+  await F(() => window.atlas.fill.start({ cat: 'breeds:easy', scope: 'r:South America' }));
+  await page.waitForTimeout(1500);
+  const esQ = await text('[data-fill="prompt"]');
+  check(/Razas de animales/.test(es.chips) && /Un poco de todo/.test(es.chips) && es.level === 'Fácil/Difícil' && esQ === '¿De dónde es esta raza?', `en español: ${es.chips}; ${es.level}; "${esQ}"`);
+  await F(() => { window.atlas.fill.stop(); window.atlas.app.setLang('en'); });
+  check(!errors.length, `no page errors in Where is it from?${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+}
+
+// 94. Religions through history (v0.88.0), on a phone. From the Explore menu: the panel with the filter on, today's
+// largest religion Christianity with about 2.3 billion. At 750 it is Hinduism, and 1600 is too close or Chinese religion;
+// dragging, stepping and playing move the Time machine's date. A tap on Egypt gives what its people followed then and
+// when that changed, by religion and by branch on the map. A page (Islam): how it began twice told, the books with who
+// wrote them, the people (no picture of Muhammad), the branches, the steps that take the map to their date and place, and
+// a tie that opens another page. Closed, a tap on land opens the place's card, which follows the date (v0.88.2): moved in
+// the Time machine, and dragging a finger along its chart, as along the panel's own. The filter alone, with one religion's
+// part of the people, before 3000 BC and where nobody lived; the link and the search; in Spanish.
+{
+  const { page, errors } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=20,25,1.2&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const info = () => F(() => JSON.parse(JSON.stringify(window.atlas.religions.info)));
+  const text = (sel) => F((sel) => document.querySelector(sel)?.textContent ?? '', sel);
+  const click = (sel) => F((sel) => document.querySelector(sel)?.click(), sel);
+  const when = (y) => F((y) => window.atlas.app.setWhen(y), y);
+  // A place's figures as they stand: the date and the text over the chart, its white line (per cent of the way) and the
+  // line of text under it.
+  const place = (sel) => F((sel) => { const b = document.querySelector(sel), x = b?.querySelector('.rel-cross')?.getAttribute('x1'); return b && { when: window.atlas.app.when, sub: b.closest('.country-card')?.querySelector('.card-sub')?.textContent ?? '', rows: [...b.querySelectorAll('.rel-row')].map((r) => r.querySelector('.rel-row-n').textContent + ' ' + r.querySelector('.rel-row-v').textContent), line: Math.round((x / 340) * 100), read: b.querySelector('.rel-read').textContent, y: Math.round(b.querySelector('.rel-areas').getBoundingClientRect().top), links: [...(b.closest('.country-card')?.querySelectorAll('.card-actions .pill') ?? [])].map((l) => l.textContent) }; }, sel);
+  // A finger along a chart, from one part of its width to another; what it showed at each stop.
+  const cdp = await page.context().newCDPSession(page);
+  const drag = async (sel, from, to, stops = 6) => {
+    await F((sel) => document.querySelector(sel).querySelector('.rel-areas').scrollIntoView({ block: 'center' }), sel); await wait(400);
+    const r = await F((sel) => { const b = document.querySelector(sel).querySelector('.rel-areas').getBoundingClientRect(); return { x: b.x, y: b.y + b.height / 2, w: b.width }; }, sel), seen = [];
+    const at = (k) => [{ x: r.x + r.w * (from + (to - from) * k), y: r.y }];
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: at(0) });
+    for (let k = 0; k <= stops; k++) { await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: at(k / stops) }); await wait(120); seen.push(await place(sel)); }
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] }); await wait(200);
+    return seen;
+  };
+  /** The figures are of the date the map shows, at every stop: the text under the chart, and its line where the finger is. */
+  const follows = (seen, from, to) => new Set(seen.map((s) => s.when)).size > 4 && seen.every((s, k) => Math.abs(s.line - 100 * (from + ((to - from) * k) / (seen.length - 1))) <= 3 && s.read.startsWith(s.when == null ? 'Today' : s.when < 0 ? `${-s.when} BC` : s.when < 100 ? `AD ${s.when}` : String(s.when)));
+  const cells = (ids) => F((ids) => { const i = window.atlas.app.instance('religions'), l = i.def.legend(i); return { title: l.title, items: (l.items ?? []).map((x) => x.label), note: l.note, ids }; }, ids);
+
+  await F(() => window.__menu('Religions through history'));
+  await page.waitForFunction(() => window.atlas.religions.info.top.length, null, { timeout: 30000 }).catch(() => {});
+  await wait(800);
+  const t0 = await info(), lead0 = await text('.religions [data-rel="lead"]');
+  check(t0.open && t0.year === 2020 && t0.top[0]?.c === 'chr' && t0.top[0].millions > 2200 && t0.top[0].millions < 2350 && t0.top[1]?.c === 'isl' && /Christianity/.test(lead0) && /2\.3 billion people, 29% of everyone/.test(lead0),
+    `today: "${lead0}"`);
+  const rows = await F(() => [...document.querySelectorAll('.religions [data-rel="rank"] [data-rel-row]')].map((r) => r.dataset.relRow));
+  const spans = await F(() => document.querySelectorAll('.religions [data-rel="spans"] > *').length);
+  check(rows.slice(0, 4).join() === 'chr,isl,hin,bud' && rows.includes('non') && rows.length > 15 && spans > 10, `the ranking (${rows.length}: ${rows.slice(0, 6).join(', ')}…) and the largest age by age (${spans} spans)`);
+
+  await click('[data-rel-year="750"]'); await wait(700);
+  const t1 = await info(), lead1 = await text('.religions [data-rel="lead"]');
+  check(t1.year === 750 && t1.top[0].c === 'hin' && /^The largest in 750: Hinduism/.test(lead1) && (await F(() => window.atlas.app.when)) === 750, `750: "${lead1}"`);
+  await when(-3000); await wait(400);
+  await click('.religions [data-rel="play"]'); await wait(2500);
+  const p1 = await info();
+  await click('.religions [data-rel="play"]'); await wait(300);
+  const p2 = await info(); await wait(900);
+  const p3 = await info();
+  check(p1.playing && p1.year > -3000 && !p2.playing && p3.year === p2.year, `Play goes through the dates (${p1.year} after 2.5 s) and pauses at ${p3.year}`);
+
+  // A tap on Egypt.
+  await when(750); await wait(500);
+  const spot = await F(() => { const p = window.atlas.app.renderer.view.project(29.5, 26.5); return p && [p[0], p[1]]; });
+  await page.touchscreen.tap(spot[0], spot[1]); await wait(900);
+  const eg = await info(), box = await text('.religions [data-rel="place"]');
+  check(eg.place === 'EGY' && eg.mix?.[0]?.[0] === 'chr' && eg.mix.some(([c]) => c === 'isl') && /Egypt/.test(box) && /Oriental Orthodox/.test(box) && /at first: Gods of ancient Egypt/.test(box) && /from \d+: Islam/.test(box), `a tap on Egypt in 750: ${(eg.mix ?? []).map(([c, v]) => `${c} ${Math.round(v)}`).join(', ')}`);
+  const pd = await drag('.religions [data-rel="place"]', 0.15, 0.85);
+  check(follows(pd, 0.15, 0.85) && /Gods of ancient Egypt/.test(pd[0].rows[0]) && /Islam/.test(pd.at(-1).rows[0]), `a finger along Egypt's chart in the panel: ${pd.map((s) => `${s.when} (${s.rows[0]})`).join(', ')}`);
+  await when(1600); await wait(300);
+  await F(() => document.querySelectorAll('.religions [data-rel="by"] .seg-btn')[1].click()); await wait(700);
+  const br = await cells();
+  check(/Main branch of religion, 1600/.test(br.title) && br.items.some((x) => /Catholic/.test(x)) && br.items.some((x) => /Sunni/.test(x)) && br.items.some((x) => /Protestant/.test(x)), `by branch: ${br.items.slice(0, 6).join(' / ')}`);
+
+  // A page.
+  await F(() => window.atlas.religions.open('islam'));
+  await page.waitForSelector('[data-rel-page="islam"]', { timeout: 15000 }).catch(() => {});
+  await wait(800);
+  const pg = await F(() => {
+    const el = document.querySelector('[data-rel-page="islam"]'), sec = (id) => el.querySelector(`[data-rel-sec="${id}"]`);
+    return { secs: [...el.querySelectorAll('[data-rel-sec]')].map((s) => s.dataset.relSec), began: sec('began').textContent, books: sec('books').textContent, people: sec('people').textContent, muhammad: !!sec('people').querySelector('.rel-item img'), branches: sec('branches').querySelectorAll('[data-branch]').length, steps: el.querySelectorAll('[data-step]').length, ties: el.querySelectorAll('[data-rel-tie]').length, src: sec('sources').textContent.length };
+  });
+  check(['began', 'beliefs', 'life', 'books', 'people', 'branches', 'grew', 'places', 'today', 'ties', 'sources'].every((s) => pg.secs.includes(s)) && /As its followers tell it/.test(pg.began) && /What historians say/.test(pg.began) && /Who wrote it/.test(pg.books) && /its followers say/.test(pg.books) && /Muhammad/.test(pg.people) && !pg.muhammad && pg.branches > 5 && pg.steps > 6 && pg.ties > 2,
+    `Islam's page: ${pg.secs.length} sections, ${pg.branches} branches, ${pg.steps} steps, ${pg.ties} ties`);
+  await click('[data-step="1"]'); await wait(1900);
+  const st = await F(() => { const v = window.atlas.app.renderer.view, c = v.center(); return { step: window.atlas.religions.info.step, when: window.atlas.app.when, show: window.atlas.app.instance('religions').options.show, lon: Math.round(c[0]), lat: Math.round(c[1]) }; });
+  check(st.step === 1 && st.when === 622 && st.show === 'of:isl' && Math.abs(st.lon - 40) < 8 && Math.abs(st.lat - 23) < 8, `a step takes the map to its date and place: ${st.when} at ${st.lon}, ${st.lat}`);
+  const tie = await F(() => { const b = document.querySelector('[data-rel-tie]'); b.click(); return b.dataset.relTie; });
+  await page.waitForSelector(`[data-rel-page="${tie}"]`, { timeout: 15000 }).catch(() => {});
+  await wait(300);
+  const tied = (await info()).page;
+  await click('.religions [data-rel="back"]'); await wait(500);
+  const list = await F(() => [...document.querySelectorAll('.religions [data-rel-open]')].map((b) => b.dataset.relOpen));
+  check(tied === tie && list.length === 53 && new Set(list).size === 53 && list[0] === 'christianity', `a tie opens ${tie}; All religions lists ${list.length}`);
+  // Every page opens and says how its religion began.
+  const bad = await F(async (ids) => {
+    const out = [];
+    for (const id of ids) {
+      await window.atlas.religions.open(id);
+      for (let k = 0; k < 40 && !document.querySelector(`[data-rel-page="${id}"]`); k++) await new Promise((r) => setTimeout(r, 25));
+      const el = document.querySelector(`[data-rel-page="${id}"]`);
+      if (!el || !el.querySelector('[data-rel-sec="began"]') || /undefined|NaN|\[object/.test(el.textContent)) out.push(id);
+    }
+    return out;
+  }, list);
+  check(!bad.length, `all 53 pages open${bad.length ? ': not ' + bad.join(', ') : ''}`);
+
+  // Closed: the card of a place.
+  await F(() => window.atlas.religions.close()); await wait(500);
+  await when(1500); await F(() => { window.atlas.app.setOption('religions', 'show', 'main'); window.atlas.then.close(); window.atlas.app.renderer.view.flyTo({ lon: 45, lat: 24, zoom: 1.6 }, 1); }); await wait(1200);
+  const at = await F(() => { const p = window.atlas.app.renderer.view.project(47, 21); return [p[0], p[1]]; });
+  await page.touchscreen.tap(at[0], at[1]); await wait(900);
+  const card = await text('[data-rel="card"]'), sub = await F(() => document.querySelector('[data-rel="card"]')?.closest('.country-card')?.textContent ?? '');
+  check(!(await info()).open && /Islam/.test(card) && /Sunni/.test(card) && /Religion, 1500/.test(sub), `a tap on Arabia in 1500: "${sub.slice(0, 90)}"`);
+  // The card follows the date: the Time machine's, and its own chart's.
+  await when(500); await wait(300);
+  const c5 = await place('[data-rel="card"]');
+  await when(-5000); await wait(300);
+  const c0 = await F(() => { const c = document.querySelector('[data-rel="card"]'); return `${c.closest('.country-card').querySelector('.card-sub').textContent} / ${c.firstElementChild.textContent}`; });
+  await when(1234); await wait(300);
+  const c12 = await place('[data-rel="card"]');
+  check(/^Religion, 500 · about/.test(c5.sub) && !c5.rows.some((r) => /Islam/.test(r)) && c5.read.startsWith('500: ') && !c5.links.some((l) => /Islam/.test(l)) && c0 === 'Religion, 5000 BC / These maps start in 3000 BC.'
+    && /^Religion, 1234 · about/.test(c12.sub) && /Islam/.test(c12.rows[0]) && c12.read.startsWith('1234: Islam') && c12.links.some((l) => /About: Islam/.test(l)) && c12.line > c5.line,
+    `the card follows the Time machine: "${c5.sub}" (${c5.rows[0]}, line at ${c5.line}%), "${c0}", "${c12.sub}" (${c12.rows[0]}, line at ${c12.line}%)`);
+  const cd = await drag('[data-rel="card"]', 0.3, 0.9), back = await drag('[data-rel="card"]', 0.9, 0.3);
+  check(follows(cd, 0.3, 0.9) && follows(back, 0.9, 0.3) && new Set(back.map((s) => s.y)).size === 1 && cd.every((s) => s.sub.startsWith(`Religion, ${s.read.split(':')[0].replace('Today', 'today')}`)) && !/Islam/.test(cd[0].rows[0]) && /Islam/.test(cd.at(-1).rows[0]), `a finger along the card's chart, and back with the chart staying at its height: ${cd.map((s) => `${s.when} (${s.rows[0]})`).join(', ')}`);
+  await when(1500);
+  await F(() => window.atlas.app.setOption('religions', 'show', 'of:bud')); await wait(300);
+  const only = await cells();
+  await F(() => window.atlas.app.setOption('religions', 'show', 'main')); await when(-1000); await wait(300);
+  const old = await cells();
+  await when(-5000); await wait(300);
+  const early = await cells();
+  check(/Buddhism: part of the people, 1500/.test(only.title) && /million people/.test(only.note) && old.items.some((x) => /Nobody lived there yet/.test(x)) && /starts in 3000 BC/.test(early.note), `one religion: "${only.title}", ${only.note}; before 3000 BC: "${early.note.slice(0, 40)}…"`);
+  await when(null);
+  const hits = await F(() => window.atlas.shell.search.extra.flatMap((f) => f('sikhism', (s) => (/sikhism/i.test(s) ? 80 : 0))).map((h) => h.label));
+  check(hits.includes('Sikhism'), `the search finds a religion: ${hits.join(', ')}`);
+  // In Spanish, from a link.
+  await F(() => { window.atlas.app.setLang('es'); location.hash = '#religion=judaism'; }); await wait(300);
+  await F(() => window.atlas.religions.open('judaism')); await wait(900);
+  const es = await text('[data-rel-page="judaism"]');
+  await click('.religions [data-rel="back"]'); await F(() => document.querySelector('.religions .seg-btn').click()); await wait(700);
+  await when(1000); await wait(300);
+  const esLead = await text('.religions [data-rel="lead"]');
+  check(/Cómo empezó/.test(es) && /Quién lo escribió/.test(es) && /millones de personas/.test(esLead), `en español: "${esLead}"`);
+  await F(() => window.atlas.app.setLang('en'));
+  check(!errors.length, `no page errors in Religions through history${errors.length ? ': ' + errors.slice(0, 3).join(' | ') : ''}`);
+  await page.context().close();
+}
+
+// 95. The cards of a place, a city and Life in the past follow the date (v0.88.2), on a phone. A tap near Madrid in 1500
+// opens Castile; at other dates the card tells who held that place then, up to the ice age, the dinosaurs and today's
+// Spain, and back; also with a finger along the time bar. Closed, it stays closed. Life in the past does the same with
+// its own card, also from its list of the best places. A city's card goes from not founded to its height and its ruins,
+// with the same picture and scrolled where it was. A masterpiece's, the place's where
+// it lay and a magnetic pole's follow at once (v0.88.3). A slow border map is not waited for. In Guess the date nothing is told.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&when=1500&c=-3,40,9&lang=en');
+  await page.route(/wikimedia|wikipedia/, (r) => r.abort());
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const card = () => F(() => { const c = document.querySelector('.country-card'); return c.hidden ? '' : c.innerText.replace(/\s+/g, ' '); });
+  /** The date set, and the card once its border map has loaded: what `re` waits for, or whatever it says after 5 s. */
+  const at = async (y, re) => { await F((y) => window.atlas.app.setWhen(y), y); await page.waitForFunction((re) => { const c = document.querySelector('.country-card'); return !c.hidden && new RegExp(re).test(c.innerText.replace(/\s+/g, ' ')); }, re.source, { timeout: 5000 }).catch(() => {}); return card(); };
+  await page.waitForFunction(() => window.atlas.then.info?.loaded && window.atlas.then.polityAt(-4, 40), null, { timeout: 20000 }).catch(() => {});
+  await wait(1200);
+  // Away from the cities the Time machine names (their tap opens the city).
+  const free = () => F(() => { const r = window.atlas.app.renderer, rect = r.canvasRect(); for (let i = 0; i < 40; i++) { const lon = -3.4 + (i % 8) * 0.25, lat = 41 - Math.floor(i / 8) * 0.4, p = r.view.project(lon, lat); if (p && !window.atlas.then.hasCityAt(p[0], p[1])) return { x: rect.left + p[0], y: rect.top + p[1] }; } return null; });
+  const tapFree = async () => { const p = await free(); if (p) await page.touchscreen.tap(p.x, p.y); await wait(700); return card(); };
+  const said = {};
+  said[1500] = await tapFree();
+  for (const [y, re] of [[1000, /Borders as of 1000/], [100, /Borders as of AD 100/], [-20000, /22,000 years ago/], [-66000000, /66 million years ago Cretaceous/], [1700, /Borders as of 1700/]]) said[y] = await at(y, re);
+  said.today = await at(null, /Capital Madrid/);
+  const chosen = await F(() => window.atlas.app.selection);
+  said.back = await at(1000, /Borders as of 1000/);
+  const left = await F(() => window.atlas.app.selection);
+  check(/Castil+e Borders as of 1500/.test(said[1500]) && /Caliphate of Córdoba Borders as of 1000/.test(said[1000]) && /Roman Empire Borders as of AD 100/.test(said[100]) && /22,000 years ago This place, then/.test(said[-20000]) && /Sea level −/.test(said[-20000])
+    && /66 million years ago Cretaceous/.test(said[-66000000]) && /Spain Borders as of 1700/.test(said[1700]) && /^Spain Europe/.test(said.today) && chosen === 'ESP' && said.back === said[1000] && left == null,
+    `the card of a place follows the date: ${Object.entries(said).map(([y, t]) => `${y} "${t.slice(0, 44)}"`).join('; ')}`);
+
+  // A finger along the time bar: at every stop the card is of the date the map shows, as a new tap there would say.
+  const track = await F(() => { const b = document.querySelector('.tm-track').getBoundingClientRect(); return { x: b.x, y: b.y + b.height / 2, w: b.width }; });
+  const cdp = await ctx.newCDPSession(page), drag = [];
+  const pt = (k) => [{ x: track.x + track.w * k, y: track.y }];
+  await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: pt(0.72) });
+  for (let k = 0.72; k < 0.93; k += 0.04) {
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: pt(k) });
+    await wait(500);
+    drag.push(await F(() => { const c = document.querySelector('.country-card'), t = window.atlas.then, y = window.atlas.app.when; return { y, title: c.querySelector('.card-title')?.textContent, sub: c.querySelector('.card-sub')?.textContent, who: y == null ? null : t.polityAt(-3.4, 41), map: y == null ? null : t.borderLabel(y) }; }));
+  }
+  await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+  check(new Set(drag.map((d) => d.y)).size > 4 && new Set(drag.map((d) => d.title)).size > 2 && drag.every((d) => (d.who ? d.title === d.who && d.sub.includes(d.map) : /This place, then/.test(d.sub))),
+    `a finger along the time bar: ${drag.map((d) => `${d.y} ${d.title} (${d.sub})`).join(', ')}`);
+  await page.tap('.country-card .card-close');
+  await at(1500, /never/);
+  check((await card()) === '', 'closed, the card stays closed at another date');
+
+  // Life in the past.
+  await F(() => window.atlas.app.activate('life-past'));
+  await page.waitForFunction(() => window.atlas.app.instance('life-past')?.ready, null, { timeout: 15000 }).catch(() => {});
+  await wait(800);
+  const l1 = await tapFree(), l2 = await at(100, /Life in 100 /), l3 = await at(1850, /Life in 1850/), l4 = await at(null, /Capital Madrid/), l5 = await at(100, /Life in 100 /);
+  await F(() => { const l = window.atlas.app.instance('life-past'); l.def.legend(l).actions[0].onClick(); });
+  await wait(900);
+  const best = await card(), best2 = await at(800, /Life in 800/);
+  check(/^\S+ Castil+e .*Life in 1500 .*places in 1500/.test(l1) && /^\S+ Roman Empire .*Life in 100 .*places in 100 /.test(l2) && /^\S+ Spain Life in 1850 .*places in 1850/.test(l3) && /^Spain Europe/.test(l4) && l5 === l2 && /Life in 100 .*number 1 of \d+ places in 100 /.test(best) && /Life in 800 .*number \d+ of \d+ places in 800 /.test(best2),
+    `Life in the past follows the date: "${l1.slice(0, 110)}"; "${l2.slice(0, 100)}"; "${l3.slice(0, 80)}"; today "${l4.slice(0, 20)}"; from the list "${best.slice(0, 90)}", then "${best2.slice(0, 90)}"`);
+  await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('life-past'); });
+
+  // A city: Teotihuacan. The pictures are blocked here: the element is what has to stay.
+  await F(() => { window.atlas.app.setWhen(400); window.atlas.app.renderer.view.flyTo({ lon: -98.84, lat: 19.69, zoom: 7 }, 10); });
+  await page.waitForFunction(() => window.atlas.then.cityDots?.some((d) => d.c.id === 'teotihuacan'), null, { timeout: 15000 }).catch(() => {});
+  await wait(800);
+  const spot = await F(() => { const r = window.atlas.app.renderer, p = r.view.project(-98.8436, 19.6925), rect = r.canvasRect(); return { x: rect.left + p[0], y: rect.top + p[1] }; });
+  await page.touchscreen.tap(spot.x, spot.y); await wait(700);
+  const t1 = await card();
+  await F(() => { const c = document.querySelector('.country-card'); c.scrollTop = 60; window.__pic = c.querySelector('.card-img'); });
+  const t2 = await at(-1000, /Not founded yet/), t3 = await at(900, /Ruins: left/), t4 = await at(100, /100 .*People then/);
+  const kept = await F(() => { const c = document.querySelector('.country-card'); return { pic: !!window.__pic && c.querySelector('.card-img') === window.__pic, top: Math.round(c.scrollTop) }; });
+  const people = (t) => Number(/People then About ([\d,]+)/.exec(t)?.[1].replaceAll(',', '') ?? 0);
+  check(/Teotihuac/.test(t1) && people(t1) > people(t4) && people(t4) > 0 && /1000 BC .*Not founded yet/.test(t2) && /^\S+ Teotihuac\S+ Ruins · 900/.test(t3) && kept.pic && kept.top === 60,
+    `a city's card follows the date: ${people(t4)} people in 100, ${people(t1)} in 400; "${t2.slice(0, 90)}"; "${t3.slice(0, 60)}"; its picture stays (${kept.pic}), scrolled at ${kept.top}`);
+
+  // A masterpiece (v0.88.3): the Rosetta Stone's card and that of the place near Sais where it lay, then the magnetic poles'.
+  // They need no border map, so they follow at once: read in the same moment the date is set.
+  const now = (y) => F((y) => { window.atlas.app.setWhen(y); const c = document.querySelector('.country-card'); return { text: c.hidden ? '' : c.innerText.replace(/\s+/g, ' '), step: [...c.querySelectorAll('.art-journey-step.now')].map((x) => x.innerText.replace(/\s+/g, ' ')).join() }; }, y);
+  const tapAt = async (lon, lat) => { const p = await F(([lon, lat]) => { const r = window.atlas.app.renderer, p = r.view.project(lon, lat), rect = r.canvasRect(); return p && { x: rect.left + p[0], y: rect.top + p[1] }; }, [lon, lat]); if (p) await page.touchscreen.tap(p.x, p.y); await wait(700); return card(); };
+  await F(() => { window.atlas.shell.card.hide(); window.atlas.app.setWhen(1000); void window.atlas.app.activate('masterpieces'); window.atlas.app.renderer.view.flyTo({ lon: 30, lat: 31, zoom: 3 }, 10); });
+  await page.waitForFunction(() => window.atlas.app.instance('masterpieces')?.ready, null, { timeout: 15000 }).catch(() => {});
+  await wait(1800);
+  const s0 = await tapAt(30.77, 30.96), s1 = await now(-100), s2 = await now(1850), s3 = await now(1000);
+  await F(() => document.querySelector('.country-card .art-works-item')?.click());
+  await page.waitForFunction(() => window.atlas.art.info.focus?.kind === 'work', null, { timeout: 8000 }).catch(() => {});
+  await wait(500);
+  const w0 = await card(), w1 = await now(-1000), w2 = await now(1801), w3 = await now(1900), w4 = await now(null), w5 = await now(1000);
+  const drawn = await F(() => window.atlas.art.info.focus);
+  check(/In the ground here, not yet found 1 .*Rosetta Stone/.test(s0) && /100 BC .*Here then 1 .*Rosetta Stone/.test(s1.text) && /1850 .*Here then 0/.test(s2.text) && s3.text === s0
+    && /In 1000: not yet found/.test(w0) && /In 1000 BC: not made yet/.test(w1.text) && !w1.step && /Then In 1801: /.test(w2.text) && /In 1900: British Museum/.test(w3.text) && /1802 · In the museum: British Museum/.test(w3.step) && !/ Then In /.test(w4.text) && /Rosetta Stone/.test(w4.text) && w5.text === w0 && drawn?.id === 'Q48584',
+    `a masterpiece follows the date: its place "${s1.text.slice(0, 60)}", "${s2.text.slice(0, 80)}"; the Rosetta Stone ${[w1, w2, w3, w5].map((w) => `"${/Then (In .{0,48})/.exec(w.text)?.[1]}"`).join(', ')}, its step in 1900 "${w3.step.slice(0, 40)}"`);
+  await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('masterpieces'); window.atlas.app.setWhen(1900); void window.atlas.app.activate('magnetic'); window.atlas.app.renderer.view.flyTo({ lon: -97, lat: 70, zoom: 3 }, 10); });
+  await page.waitForFunction(() => window.atlas.app.instance('magnetic')?.ready, null, { timeout: 15000 }).catch(() => {});
+  await wait(1500);
+  const p0 = await tapAt(-96.2, 70.46), p1700 = await now(1700), p1500 = await now(1500), pNow = await now(null);
+  check(/North magnetic pole 1900 .*Where it was 70\.5°N/.test(p0) && /pole 1700 .*Where it was 74\.6°N/.test(p1700.text) && /pole 1500 .*Not known before 1590/.test(p1500.text) && /pole Today .*Where it is today/.test(pNow.text) && !/Where it was/.test(pNow.text),
+    `the magnetic pole follows the date: "${p0.slice(0, 70)}"; "${p1700.text.slice(0, 70)}"; "${p1500.text.slice(0, 74)}"; "${pNow.text.slice(0, 60)}"`);
+  await F(() => window.atlas.app.deactivate('magnetic'));
+
+  // Guess the date hides its date everywhere: a card left open must not follow it there.
+  await F(() => { window.atlas.then.hide({ names: false }); window.atlas.app.setWhen(1800); });
+  await wait(900);
+  const secret = await card();
+  await F(() => window.atlas.then.hide(null));
+  check(!/1800/.test(secret), `while a date is hidden the card does not tell it ("${secret.slice(0, 40)}")`);
+  check(!errors.length, `no page errors in the cards that follow the date${errors.length ? ': ' + errors.slice(0, 3).join(' | ') : ''}`);
+  await ctx.close();
+}
+{
+  // A border map that is slow to load, held back here on a fresh page: a place's card says the new date within half a
+  // second all the same, without the old date's ruler, and who held it once the map is there. (The service worker would
+  // answer for the file, out of the hold's reach.)
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'], serviceWorkers: 'block' }, '#p=globe&l=political&when=1500&c=-3,40,9&lang=en');
+  let release = () => {};
+  const held = new Promise((r) => { release = r; });
+  let asked = 0;
+  await page.route(/history\/world_1300/, async (r) => { asked++; await held; await r.continue(); });
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const card = () => F(() => { const c = document.querySelector('.country-card'); return c.hidden ? '' : c.innerText.replace(/\s+/g, ' '); });
+  await page.waitForFunction(() => window.atlas.then.info?.loaded && window.atlas.then.polityAt(-4, 40), null, { timeout: 20000 }).catch(() => {});
+  await F(() => window.atlas.then.openPlace(-3.4, 40.2));
+  const before = await card();
+  await F(() => window.atlas.app.setWhen(1300));
+  await page.waitForTimeout(500);
+  const waiting = await card();
+  release();
+  await page.waitForFunction(() => /Borders as of 1300/.test(document.querySelector('.country-card').innerText), null, { timeout: 8000 }).catch(() => {});
+  const after = await card();
+  check(asked === 1 && /Borders as of 1500/.test(before) && /1300/.test(waiting) && !/Borders as of|1500|Castil/.test(waiting) && /Castile Borders as of 1300/.test(after) && !errors.length,
+    `with a slow border map (asked ${asked}): "${before.slice(0, 40)}", then "${waiting.slice(0, 60)}", then "${after.slice(0, 40)}"`);
+  // Deep time's planet held back: a place that was land is not called sea meanwhile, neither when the date changes nor
+  // when it is tapped at that date.
+  let let66 = () => {};
+  const held66 = new Promise((r) => { let66 = r; });
+  await page.route(/\/data\/(paleo|deeptime)\//, async (r) => { await held66; await r.continue(); });
+  await F(() => { window.atlas.then.openPlace(-50, -10); window.atlas.app.setWhen(-66000000); });
+  await page.waitForTimeout(500);
+  const moved = await card();
+  await F(() => window.atlas.then.openPlace(-50, -10));
+  const tapped = await card();
+  let66();
+  await page.waitForFunction(() => /Cretaceous/.test(document.querySelector('.country-card').innerText), null, { timeout: 8000 }).catch(() => {});
+  const planet = await card();
+  check([moved, tapped].every((t) => /^🌋 66 million years ago/.test(t) && /Loading/.test(t) && !/Sea/.test(t)) && /Cretaceous .*Today it is Brazil/.test(planet) && !errors.length,
+    `with deep time slow to load: "${moved.slice(0, 50)}", tapped "${tapped.slice(0, 50)}", then "${planet.slice(0, 90)}"`);
+  await ctx.close();
+}
+
+// 96. The search finds things by the names people use (v0.89.0), on a phone. "Tagalog" is first the language of the
+// Philippines: tapping it turns Regional languages on with only that one lit, and opens a card with who speaks it;
+// "Show all languages" puts the rest back. UK, NYC, Burma, Farsi, EU and the like give what they stand for, and the row
+// says the other name. Everest, the Nile, Bali, England and the Eiffel Tower are found and shown; the euro and the EU light
+// up their countries. A card's map area is given back when it closes. In Spanish and German too.
+{
+  const ctx = await browser.newContext({ ...devices['Pixel 7'], serviceWorkers: 'block' });
+  await ctx.addInitScript(() => { try { localStorage.setItem('atlas-globe:hinted', '1'); } catch {} });
+  await ctx.route(/wikidata\.org|wikimedia\.org|wikipedia\.org/, (route) => route.abort());
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  const start = async (lang) => {
+    await page.goto('about:blank');
+    await page.goto(url + `#p=globe&l=political&c=0,30,1.4&lang=${lang}`, { waitUntil: 'load', timeout: 45000 }).catch(() => {});
+    await page.waitForFunction(() => window.atlas?.app?.data?.cities?.length && window.atlas.app.registry.has('organizations') && (document.getElementById('splash')?.classList.contains('hide') ?? true), null, { timeout: 60000 });
+    await page.evaluate(() => window.atlas.shell.search.open('madrid'));
+    await page.waitForFunction(() => { const s = window.atlas.shell.search; return s.places && s.loading.size === 0; }, null, { timeout: 60000 }).catch(() => {});
+  };
+  const find = async (text) => {
+    await page.evaluate(() => { if (!window.atlas.shell.search.isOpen) window.atlas.shell.search.open(); });
+    await page.fill('.search-field', text);
+    await page.waitForTimeout(250);
+    return page.evaluate(() => [...document.querySelectorAll('.search-item')].slice(0, 4).map((x) => ({ label: x.querySelector('.si-label')?.textContent ?? '', also: x.querySelector('.si-also')?.textContent ?? '', sub: x.querySelector('.si-sub')?.textContent ?? '', tag: x.querySelector('.si-tag')?.textContent ?? '' })));
+  };
+  const card = () => page.evaluate(() => { const c = document.querySelector('.country-card:not([hidden])'); return c ? { title: c.querySelector('.card-title')?.textContent ?? '', text: c.innerText } : null; });
+  await start('en');
+
+  // Tagalog.
+  const tl = await find('Tagalog');
+  await page.locator('.search-item').first().click();
+  await page.waitForFunction(() => window.atlas.app.instance('regional-languages')?.ready && document.querySelector('.country-card:not([hidden])'), null, { timeout: 30000 }).catch(() => {});
+  await page.waitForTimeout(1800);
+  const tlCard = await card();
+  const tlMap = await page.evaluate(() => { const a = window.atlas.app, v = a.renderer.view, p = v.project(121, 14.6), i = a.instance('regional-languages'); return { pick: i?.options.pick, manila: p, inset: v.insetBottom, h: innerHeight, lg: i?.def.legend(i, 'en') && { title: i.def.legend(i, 'en').title, act: i.def.legend(i, 'en').actions?.[0]?.label } }; });
+  await page.evaluate(() => { window.atlas.shell.card.hide(); const i = window.atlas.app.instance('regional-languages'); i?.def.legend(i, 'en').actions?.[0]?.onClick(); });
+  await page.waitForTimeout(700);
+  const tlAfter = await page.evaluate(() => { const i = window.atlas.app.instance('regional-languages'); return { pick: i?.options.pick, inset: window.atlas.app.renderer.view.insetBottom, items: i?.def.legend(i, 'en').items.length }; });
+  check(tl[0]?.label === 'Filipino (Tagalog)' && /Philippines/.test(tl[0].sub) && tlCard?.title === 'Filipino (Tagalog)' && /30 million/.test(tlCard.text) && /Philippines/.test(tlCard.text) && tlMap.pick === 'fil'
+    && tlMap.manila && tlMap.manila[1] > 60 && tlMap.manila[1] < tlMap.h - tlMap.inset && tlMap.inset > 100 && /Tagalog/.test(tlMap.lg?.title ?? '') && !tlAfter.pick && tlAfter.inset === 0 && tlAfter.items > 10,
+    `"Tagalog": ${tl[0]?.label} (${tl[0]?.sub}); tapped, the map lights where it is spoken, Manila above its card (${tlMap.manila?.map(Math.round)}); "${tlMap.lg?.act}" puts the rest back (${tlAfter.items} in the legend), and the map its whole area`);
+  await page.evaluate(() => window.atlas.app.deactivate('regional-languages'));
+
+  // By the names people use: the first result, and the other name on its row.
+  const wants = [['UK', 'United Kingdom', 'Another name: UK'], ['America', 'United States of America', ''], ['Burma', 'Myanmar', 'Old name: Burma'], ['Holland', 'Netherlands', 'Another name: Holland'], ['NYC', 'New York City', 'Another name: NYC'], ['LA', 'Los Angeles', 'Another name: LA'],
+    ['Constantinople', 'Istanbul', 'Old name: Constantinople'], ['Farsi', 'Persian', 'Another name: Farsi'], ['Castellano', 'Spanish', 'Another name: Castellano'], ['Tagalog language', 'Filipino (Tagalog)', ''], ['EU', 'European Union', 'Another name: EU'], ['OTAN', 'NATO', ''], ['Dollar', 'US Dollar', ''], ['Ayers Rock', 'Uluru', 'Another name: Ayers Rock'],
+    ['Mt Everest', 'Mount Everest', ''], ['Amazon River', 'Amazon', ''], ['Tasmania', 'Tasmania', ''], ['Bali', 'Bali', ''], ['England', 'England', ''], ['Middle East', 'Middle East', ''], ['Mormon', 'Latter-day Saints', 'Another name: Mormon'], ["Cote d'Ivoire", 'Ivory Coast', 'Another name: Côte d’Ivoire'], ['lodz', 'Łódź', '']];
+  const got = [];
+  for (const [q, label, also] of wants) { const r = (await find(q))[0]; got.push({ q, ok: r?.label === label && r.also === also, r }); }
+  check(got.every((g) => g.ok), `${wants.length} everyday names give what they stand for first (${wants.slice(0, 8).map(([q, l]) => `${q}: ${l}`).join(', ')}…)${got.every((g) => g.ok) ? '' : ' — not ' + got.filter((g) => !g.ok).map((g) => `${g.q}: ${JSON.stringify(g.r)}`).join('; ')}`);
+
+  // Places, a building, a currency, an organisation.
+  const tap = async (q) => { await find(q); await page.locator('.search-item').first().click(); await page.waitForTimeout(2300); return page.evaluate(() => { const v = window.atlas.app.renderer.view; return { at: v.center(), wz: v.webZoom, hl: [...(window.atlas.app.renderer.highlight ?? [])], banner: document.querySelector('.lg-banner:not([hidden])')?.innerText ?? '' }; }); };
+  const ev = await tap('Everest'), evCard = await card();
+  const en = await tap('England'), enCard = await card();
+  const ei = await tap('Eiffel Tower'), eiCard = await card();
+  await page.evaluate(() => window.atlas.shell.card.hide());
+  const eu = await tap('EU'), euro = await tap('euro');
+  check(evCard?.title === 'Mount Everest' && /8,848 m/.test(evCard.text) && Math.abs(ev.at[0] - 86.9) < 0.3 && Math.abs(ev.at[1] - 28) < 0.3 && ev.wz > 7 && enCard?.title === 'England' && Math.abs(en.at[1] - 52.7) < 0.5
+    && eiCard?.title === 'Eiffel Tower' && /1889/.test(eiCard.text) && /Open its story/.test(eiCard.text) && Math.abs(ei.at[0] - 2.29) < 0.1 && ei.wz > 10,
+    `Everest (${evCard?.text.match(/[\d,]+ m/)?.[0]}), England and the Eiffel Tower: found, flown to and each with its card`);
+  check(eu.hl.length === 27 && eu.hl.includes('ESP') && /European Union/.test(eu.banner) && eu.wz > 1.5 && euro.hl.includes('DEU') && !euro.hl.includes('SWE') && /Euro/.test(euro.banner) && euro.at[1] > 30 && euro.at[1] < 60,
+    `the EU lights ${eu.hl.length} countries, the euro ${euro.hl.length}`);
+
+  // Spanish and German.
+  await start('es');
+  const es = [await find('tagalo'), await find('Reino Unido'), await find('Birmania'), await find('OTAN'), await find('Torre Eiffel'), await find('Isla de Pascua'), await find('judío'), await find('Islas Canarias')].map((x) => x[0]);
+  await start('de');
+  const de = [await find('Tagalog'), await find('Vereinigte Staaten'), await find('Donau'), await find('Holland'), await find('Mittelmeer'), await find('Eiffelturm'), await find('Freiheitsstatue'), await find('Schweizer Franken')].map((x) => x[0]);
+  check(es[0]?.label === 'Filipino (tagalo)' && es[1]?.label === 'Reino Unido' && /Birmania/.test(es[2]?.label + es[2]?.also) && es[3]?.label === 'OTAN' && es[4]?.label === 'Torre Eiffel' && es[5]?.label === 'Isla de Pascua' && es[6]?.label === 'Judaísmo' && es[7]?.label === 'Canarias'
+    && /Tagalog/.test(de[0]?.label ?? '') && /Vereinigte Staaten/.test(de[1]?.label ?? '') && de[2]?.label === 'Donau' && de[3]?.label === 'Niederlande' && /Anderer Name: Holland/.test(de[3].also) && de[4]?.label === 'Mittelmeer' && de[5]?.label === 'Eiffelturm' && de[6]?.label === 'Freiheitsstatue' && de[7]?.label === 'Schweizer Franken',
+    `en español: ${es.map((x) => x?.label).join(', ')}; auf Deutsch: ${de.map((x) => x?.label).join(', ')} (${de[3]?.also})`);
+  check(!errors.length, `no page errors in the search by everyday names${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+}
+
+// 97. The search finds the filters, the stories and the countries that no longer exist (v0.90.0), on a phone.
+// "Population" is first the filter, and turns it on; "WW2" opens its story; "French Revolution" opens a story at the
+// step that tells it; "Battle of Stalingrad", with its card. "USSR" opens Borders through time at its map, outlined, with its
+// card; from there "Yugoslavia" moves the map to its years; South Vietnam, on none of the maps, shows today's provinces.
+// "Vikings" opens what they gave the world. In Spanish and German too.
+{
+  const ctx = await browser.newContext({ ...devices['Pixel 7'], serviceWorkers: 'block' });
+  await ctx.addInitScript(() => { try { localStorage.setItem('atlas-globe:hinted', '1'); } catch {} });
+  await ctx.route(/wikidata\.org|wikimedia\.org|wikipedia\.org/, (route) => route.abort());
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  const start = async (lang) => {
+    await page.goto('about:blank');
+    await page.goto(url + `#p=globe&l=political&c=0,30,1.4&lang=${lang}`, { waitUntil: 'load', timeout: 45000 }).catch(() => {});
+    await page.waitForFunction(() => window.atlas?.app?.data?.cities?.length && window.atlas.app.registry.has('organizations') && (document.getElementById('splash')?.classList.contains('hide') ?? true), null, { timeout: 60000 });
+    await page.evaluate(() => window.atlas.shell.search.open('madrid'));
+    await page.waitForFunction(() => { const s = window.atlas.shell.search; return s.places && s.loading.size === 0; }, null, { timeout: 60000 }).catch(() => {});
+  };
+  const find = async (text) => {
+    await page.evaluate(() => { if (!window.atlas.shell.search.isOpen) window.atlas.shell.search.open(); });
+    await page.fill('.search-field', text);
+    await page.waitForTimeout(250);
+    return page.evaluate(() => [...document.querySelectorAll('.search-item')].slice(0, 5).map((x) => ({ label: x.querySelector('.si-label')?.textContent ?? '', also: x.querySelector('.si-also')?.textContent ?? '', sub: x.querySelector('.si-sub')?.textContent ?? '', tag: x.querySelector('.si-tag')?.textContent ?? '' })));
+  };
+  /** Types it and taps the first result. */
+  const tap = async (text, until, arg = null) => {
+    const r = (await find(text))[0];
+    await page.locator('.search-item').first().click();
+    await page.waitForFunction(until, arg, { timeout: 30000 }).catch(() => {});
+    return r;
+  };
+  const state = () => page.evaluate(() => {
+    const { app, time } = window.atlas, c = document.querySelector('.country-card:not([hidden])'), s = app.mode && time.stories[app.mode], v = app.renderer.view;
+    return { mode: app.mode ?? null, story: s?.story?.id ?? null, step: s ? s.step : null, playing: s ? !!s.playing : null, year: document.querySelector('.timebar .tb-year')?.textContent ?? '', at: v.center(), title: c?.querySelector('.card-title')?.textContent ?? '', text: c?.innerText.replace(/\s+/g, ' ') ?? '' };
+  });
+  const cardIs = (t) => document.querySelector('.country-card:not([hidden]) .card-title')?.textContent === t;
+  await start('en');
+
+  // Filters.
+  const pop = await tap('population', () => window.atlas.app.instance('fact-population')?.ready);
+  const quakes = (await find('quakes'))[0], wealth = (await find('richest countries'))[0], again = (await find('population'))[0];
+  const popOn = await page.evaluate(() => window.atlas.app.isActive('fact-population'));
+  check(popOn && pop?.label === 'Population' && /Filter · People · turns it on/.test(pop.tag) && /it is on/.test(again?.tag ?? '') && quakes?.label === 'Earthquakes (live)' && /Quakes/.test(quakes.also) && wealth?.label === 'GDP per capita',
+    `"population" is the filter (${pop?.tag}), tapped it is on; "quakes": ${quakes?.label}; "richest countries": ${wealth?.label}`);
+
+  // Stories, a famous subject, a battle.
+  const ww2 = await tap('WW2', () => window.atlas.time.stories.wars.story?.id === 'ww2');
+  const s1 = await state();
+  const fr = await tap('French Revolution', () => window.atlas.time.stories.eras.story?.id === 'enlightenment');
+  const s2 = await state();
+  const st = await tap('battle of stalingrad', cardIs, 'Battle of Stalingrad');
+  await page.waitForTimeout(400);
+  const s3 = await state();
+  check(ww2?.label === 'World War II' && /1931–|1939–|1945/.test(ww2.sub) && s1.mode === 'wars' && s1.step === 0 && !s1.playing && fr?.label === 'The French Revolution' && s2.mode === 'eras' && s2.step === 14 && !s2.playing,
+    `"WW2": ${ww2?.label} (${ww2?.sub}); "French Revolution": step ${s2.step} of ${s2.story}, paused`);
+  check(s3.mode === 'wars' && s3.story === 'ww2' && s3.title === 'Battle of Stalingrad' && Math.abs(s3.at[0] - 44.5) < 2 && Math.abs(s3.at[1] - 48.7) < 2, `"battle of stalingrad" (${st?.sub}): its story with its card, at ${s3.at.map((x) => x.toFixed(1))}`);
+
+  // The stories of v0.91.0: a crisis by its short name, one step of a war by its own name, an era and a language.
+  const nine = await tap('9/11', () => window.atlas.time.stories.wars.story?.id === 'september-11'), n1 = await state();
+  const pigs = await tap('Bay of Pigs', () => window.atlas.time.stories.wars.story?.id === 'cuban-missile-crisis'), n2 = await state();
+  const zulu = await tap('Boer War', () => window.atlas.time.stories.wars.story?.id === 'scramble-for-africa'), n3 = await state();
+  const espe = await tap('Esperanto', () => window.atlas.time.stories.writing.story?.id === 'esperanto'), n4 = await state();
+  const news = { malvinas: (await find('Malvinas war'))[0], arab: (await find('Arab Spring'))[0], carta: (await find('Magna Carta'))[0], ninja: (await find('ninjas'))[0], sign: (await find('sign language'))[0], syria: (await find('Syrian civil war'))[0] };
+  check(n1.story === 'september-11' && n1.step === 0 && n2.story === 'cuban-missile-crisis' && n2.step === 0 && /Bay of Pigs/.test(pigs?.label ?? '') && n3.story === 'scramble-for-africa' && n3.step === 9 && n4.mode === 'writing' && n4.story === 'esperanto',
+    `the new stories open from the search: ${[nine, pigs, zulu, espe].map((x) => x?.label).join(', ')}`);
+  check(/Falklands/.test(news.malvinas?.label ?? '') && /Arab Spring/.test(news.arab?.label ?? '') && /Magna Carta/.test(news.carta?.label ?? '') && /ninja/i.test(news.ninja?.label ?? '') && /sign language/i.test(news.sign?.label ?? '') && /Syrian civil war/.test(news.syria?.label ?? ''),
+    `and by the names people use: ${Object.values(news).map((x) => x?.label).join(', ')}`);
+
+  // Countries that no longer exist: from a story to the old maps, then to another year, then to today's map.
+  const su = await tap('USSR', cardIs, 'Soviet Union');
+  await page.waitForTimeout(1800);
+  const p1 = await state();
+  const yu = await tap('Yugoslavia', cardIs, 'Yugoslavia');
+  await page.waitForTimeout(1800);
+  const p2 = await state();
+  const vn = await tap('South Vietnam', cardIs, 'South Vietnam');
+  await page.waitForTimeout(1800);
+  const p3 = await state();
+  check(su?.label === 'Soviet Union' && /USSR/.test(su.also) && /1922–1991/.test(su.sub) && p1.mode === 'history' && /1922–1991/.test(p1.text) && /Moscow/.test(p1.text) && /Russia, .*and \d+ more/.test(p1.text) && /km²/.test(p1.text) && p1.at[1] > 45,
+    `"USSR": ${su?.label} (${su?.also}); on the old map (${p1.year}): ${p1.text.slice(0, 190)}`);
+  check(yu?.label === 'Yugoslavia' && p2.mode === 'history' && /Belgrade/.test(p2.text) && Math.abs(p2.at[0] - 18) < 6 && Math.abs(p2.at[1] - 44) < 5 && vn && p3.mode === null && /Saigon/.test(p3.text) && /None of the old maps/.test(p3.text) && Math.abs(p3.at[0] - 107) < 4,
+    `then Yugoslavia (map ${p2.year}, capital ${/Belgrade/.exec(p2.text)?.[0]}) and South Vietnam, on none of the maps: today's provinces, back on today's map`);
+  const vik = await tap('Vikings', () => document.querySelector('.sheet:not([hidden])'));
+  await page.waitForTimeout(500);
+  const vikSheet = await page.evaluate(() => document.querySelector('.sheet:not([hidden])')?.innerText.slice(0, 400) ?? '');
+  check(vik?.label === 'Norse and Vikings' && /Vikings/.test(vikSheet), `"Vikings" opens what they gave the world: ${vikSheet.replace(/\s+/g, ' ').slice(0, 80)}`);
+  const maps = await tap('old maps', () => window.atlas.app.mode === 'history');
+  const m1 = await state();
+  check(/Borders through time/.test(maps?.label ?? '') && m1.mode === 'history', `"old maps" opens ${maps?.label}`);
+
+  // Spanish and German.
+  await start('es');
+  const es = [await find('población'), await find('segunda guerra mundial'), await find('revolución francesa'), await find('URSS'), await find('imperio otomano'), await find('vikingos')].map((x) => x[0]);
+  await start('de');
+  const de = [await find('Einwohner'), await find('Zweiter Weltkrieg'), await find('Mauerfall'), await find('DDR'), await find('Osmanisches Reich')].map((x) => x[0]);
+  const deCard = await tap('Osmanisches Reich', cardIs, 'Osmanisches Reich'), deText = (await state()).text;
+  check(es[0]?.label === 'Población' && es[1]?.label === 'Segunda Guerra Mundial' && es[2]?.label === 'La Revolución Francesa' && es[3]?.label === 'Unión Soviética' && es[4]?.label === 'Imperio otomano' && es[5]?.label === 'Nórdicos y vikingos'
+    && de[0]?.label === 'Bevölkerung' && de[1]?.label === 'Zweiter Weltkrieg' && de[2]?.label === 'Die Berliner Mauer' && de[3]?.label === 'DDR' && de[4]?.label === 'Osmanisches Reich' && deCard && /Konstantinopel/.test(deText) && /Türkei/.test(deText),
+    `en español: ${es.map((x) => x?.label).join(', ')}; auf Deutsch: ${de.map((x) => x?.label).join(', ')} (${deText.slice(0, 120)})`);
+  check(!errors.length, `no page errors in the search for filters, stories and former countries${errors.length ? ': ' + errors.join(' | ') : ''}`);
   await ctx.close();
 }
 

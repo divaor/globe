@@ -336,7 +336,12 @@ export function checkPack(raw: unknown, ctx: CheckContext = {}): Checked {
       };
       choice(l.answer, `${path}.answer`);
       if (!Array.isArray(l.wrong) || l.wrong.length < 1 || l.wrong.length > 3) err(`${path}.wrong`, 'Needs 1 to 3 other sounds.');
-      else l.wrong.forEach((c, k) => choice(c, `${path}.wrong[${k}]`));
+      else {
+        l.wrong.forEach((c, k) => choice(c, `${path}.wrong[${k}]`));
+        // The answers are told apart by their words: two alike would be one answer.
+        const said = [l.answer, ...l.wrong].filter(isObj).map((c) => JSON.stringify(c.text));
+        if (new Set(said).size < said.length) err(`${path}.wrong`, 'Each sound needs its own words: two sounds have the same.');
+      }
     } else err(`${path}.type`, `Unknown question type "${String(type)}" (choice, truefalse, tap, year, order or listen).`);
   };
   const playlist = (m: unknown, path: string) => { if (m == null) return; if (Array.isArray(m)) m.forEach((x, k) => mediaRef(x, `${path}[${k}]`, 'audio')); else mediaRef(m, path, 'audio'); };

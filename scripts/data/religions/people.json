@@ -1,0 +1,16 @@
+{
+  "about": "People for the religion counts where the app's population data (HYDE before 1800, Gapminder to 1949) is far from what most historians say: China before 1820, and India with Pakistan and Bangladesh before 1947. Millions, Maddison Project Database 2023 (Bolt and van Zanden, CC BY 4.0); straight lines between the years, and today's countries keep their own part of the total. After the last year the app's own data takes over within four years.",
+  "aboutAdd": "Places the app's population data has nothing for before a date (HYDE's country series start late or never). Millions, rough: Ireland's counties of today's Republic by census from 1841, before then the usual estimates for the island; the others in line with their neighbours and with McEvedy and Jones, Atlas of World Population History (1978).",
+  "add": {
+    "IRL": [[-3000, 0.04], [-1000, 0.08], [1, 0.12], [500, 0.25], [1000, 0.3], [1300, 0.7], [1400, 0.5], [1500, 0.65], [1600, 0.8], [1700, 1.6], [1750, 2.1], [1800, 4.0], [1841, 6.53], [1851, 5.11], [1861, 4.4], [1871, 4.05], [1881, 3.87], [1891, 3.47], [1901, 3.22], [1926, 2.97], [1950, 2.91]],
+    "PSE": [[-3000, 0.05], [-2000, 0.08], [-1000, 0.09], [-600, 0.2], [-550, 0.1], [1, 0.35], [100, 0.3], [500, 0.45], [700, 0.35], [1000, 0.25], [1200, 0.2], [1400, 0.1], [1500, 0.1], [1600, 0.13], [1800, 0.166]],
+    "SRB": [[-3000, 0.08], [-1000, 0.15], [1, 0.4], [500, 0.35], [1000, 0.5], [1300, 0.9], [1500, 0.9], [1700, 1.0], [1800, 2.15]],
+    "MNE": [[-3000, 0.01], [1, 0.03], [1000, 0.04], [1500, 0.06], [1700, 0.08], [1800, 0.127]],
+    "XKX": [[-3000, 0.01], [1, 0.06], [1000, 0.09], [1500, 0.15], [1700, 0.2], [1800, 0.384], [1900, 0.45], [1931, 0.55], [1950, 0.778]],
+    "SSD": [[-3000, 0.05], [1, 0.3], [1000, 0.5], [1500, 0.78], [1600, 0.859]]
+  },
+  "groups": [
+    { "of": ["CHN"], "p": [[1, 59.6], [1000, 59], [1500, 103], [1600, 160], [1700, 138], [1820, 381]] },
+    { "of": ["IND", "PAK", "BGD"], "p": [[1, 75], [1000, 75], [1500, 110], [1600, 135], [1700, 165], [1820, 209], [1850, 235.8], [1870, 253], [1890, 279.6], [1900, 284.5], [1910, 302.1], [1920, 305.6], [1930, 336.4], [1940, 386.8], [1946, 415.2]] }
+  ]
+}

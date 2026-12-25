@@ -17,7 +17,7 @@
 // (in front of the Sun when nearer). Names are drawn after every disc, so none goes under another body. While time
 // runs, the bar tells how far round its orbit the world (or the planet followed) has gone since today.
 import { geoRotation } from 'd3-geo';
-import { Orbit, Play, Pause, RotateCcw, Check } from 'lucide';
+import { Orbit, Play, Pause, RotateCcw, Check, X } from 'lucide';
 import { julian, type V3 } from '../sky/astro';
 import { loadTex, drawDisc, renderWorld, screenAxes, type Tex } from '../sky/tonight-draw';
 import { systemOf, axesOf, BODIES, PLANETS, inFrame, helio, sunOrbit, pathAround, lockFrame, lockCamera, lockAngles, orbitProgress, AU_KM, SUN_KM, type System, type Lock } from './system';
@@ -28,6 +28,13 @@ import type { Shell } from '../ui/shell';
 import type { RenderCtx } from '../layers/types';
 import { fmtNumber, appLocale, Lc } from '../app/i18n';
 import { h, icon, clear } from '../ui/dom';
+import { path as neoPath, geoAt, neoName, utc as neoUtc, LD_KM, type Approach } from '../sky/scope-neo';
+import { loadNeoData, neoData, closeWords, sizeWords, kmWords, passDate, passWords, historyOf } from '../sky/neo-words';
+import type { InfoRow } from '../layers/types';
+
+/** How long either side of closest approach an asteroid's pass shows (days): long enough to see it come and go (four
+ *  times its closest distance and two of the Moon's), from half a day to six. */
+const flyHalf = (a: Approach) => Math.max(0.5, Math.min(6, (4 * a.au * AU_KM + 2 * LD_KM) / a.v / 86400));
 
 type DiscLook = Parameters<typeof drawDisc>[3];
 /** A world's kept picture: the way it was seen from (and which way was up), its radius in it, its size and pixels to
@@ -109,6 +116,15 @@ export class Around {
     orbit: null as null | { id: string; laps: number; pct: number; day: number; period: number; left: number; local: number | null; localPeriod: number | null },
     /** The Sun's own look (v0.54.0): its edge darkened, its glow. */
     sunlit: false,
+    /** Steps the camera was held still in space while time ran (v0.60.1). */
+    held: 0,
+    /** A flyby shown (v0.61.0): which, how far it is now (km), and where it and its closest point are on the screen. */
+    flyby: null as null | { id: string; km: number; x: number; y: number; ca: { x: number; y: number } | null; on: boolean },
+    /** The bar closed with its ✕ (v0.61.1), until the neighbourhood next comes into view, time plays or a lock is set. */
+    closed: false,
+    /** Asteroids passing the Earth drawn at the moment shown (v0.62.0), and the list the bar's ☄️ last showed. */
+    neo: [] as { id: string; x: number; y: number }[],
+    neoList: [] as string[],
   };
 
   // ---- time (v0.51.0): now, or a moment of its own while playing or paused --------------------------------------
@@ -116,6 +132,170 @@ export class Around {
   private playing = false;
   private speed = 1;
   private jd(): number { return this.sim ?? julian(new Date()); }
+
+  // ---- a close approach (v0.61.0) ------------------------------------------------------------------------------------
+  /** The asteroid whose flyby is shown round the Earth, its path (J2000 km from the Earth, by moment) and its span. */
+  private fly: { a: Approach; pts: { jd: number; r: V3 }[]; from: number; to: number } | null = null;
+
+  /**
+   * Shows an asteroid passing the Earth (from Tonight's sky): the Earth turning freely, zoomed out until the path fits,
+   * the clock set before closest approach and playing (an hour a second for the close ones), the path drawn with the
+   * asteroid on it, its distance in the bar, the closest point marked.
+   */
+  flyby(a: Approach) {
+    const ca = neoUtc(a.jd), half = flyHalf(a);
+    const from = ca - half, to = ca + half;
+    this.fly = { a, pts: neoPath(a, from, to, 240), from, to };
+    this.setLock('free');
+    this.sim = from;
+    // Zoomed out until the path (and the Moon's orbit) fits, on the next frame (once the view around the globe has
+    // worked out how far out the zoom may go: Tonight's sky has just closed).
+    this.flyFar = Math.max(LD_KM * 1.05, ...this.fly.pts.map((p) => Math.hypot(...p.r)));
+    this.play(2 * half <= 3 ? 0 : 1);
+    this.renderUi();
+    this.app.renderer.requestRender();
+  }
+  private flyFar: number | null = null;
+  private fitFly() {
+    const g = this.g, view = this.app.renderer.view;
+    if (!g || this.flyFar == null || !this.enabled()) return;
+    const room = Math.max(60, Math.min(g.w / 2, (g.bottom - g.top) / 2) - 26);
+    view.flyTo({ zoom: Math.max(view.minZoom, room / ((this.flyFar / 6371) * g.fb)) }, 900);
+    this.flyFar = null;
+  }
+  endFlyby() { this.fly = null; this.flyFar = null; this.info.flyby = null; this.renderUi(); this.app.renderer.requestRender(); }
+
+  /** The flyby's path round the Earth: the stretch gone by brighter, the asteroid now, its closest point. */
+  private flyPath(ctx: CanvasRenderingContext2D, g: G, near: boolean) {
+    const f = this.fly, sys = this.sys;
+    if (!f || !sys || sys.me !== 'earth') return;
+    const jd = this.jd();
+    const at = (r: V3) => this.screen(g, inFrame(sys.axes, r).map((x) => x / sys.R) as V3);
+    const pts = f.pts.map((p) => ({ ...at(p.r), jd: p.jd }));
+    ctx.save();
+    ctx.lineWidth = 1.8;
+    for (let k = 1; k < pts.length; k++) {
+      const a = pts[k - 1], b = pts[k];
+      if ((a.z + b.z >= 0) !== near) continue;
+      const done = b.jd <= jd;
+      ctx.strokeStyle = done ? 'rgba(255,150,90,0.95)' : 'rgba(255,150,90,0.45)';
+      ctx.setLineDash(done ? [] : [5, 5]);
+      ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+    }
+    ctx.setLineDash([]);
+    if (!near) { ctx.restore(); return; }
+    // Its closest point.
+    const caR = geoAt(f.a, neoUtc(f.a.jd)), c = at(caR);
+    ctx.fillStyle = 'rgba(255,214,120,0.95)';
+    ctx.beginPath(); ctx.arc(c.x, c.y, 3.5, 0, Math.PI * 2); ctx.fill();
+    const caText = L('Closest: {0} km', 'Lo más cerca: {0} km', fmtNumber(Math.round(f.a.au * AU_KM / 100) * 100));
+    ctx.font = '600 11px system-ui, sans-serif'; ctx.textAlign = 'left';
+    ctx.lineWidth = 3; ctx.strokeStyle = 'rgba(2,6,16,0.8)'; ctx.strokeText(caText, c.x + 7, c.y + 14);
+    ctx.fillStyle = 'rgba(255,224,160,0.95)'; ctx.fillText(caText, c.x + 7, c.y + 14);
+    // The asteroid now.
+    let ref: { x: number; y: number } | null = null, km = 0;
+    if (jd >= f.from - 1 && jd <= f.to + 1) {
+      const r = geoAt(f.a, jd), q = at(r);
+      km = Math.hypot(...r);
+      ref = q;
+      ctx.fillStyle = '#ffb070'; ctx.strokeStyle = 'rgba(2,6,16,0.9)'; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.arc(q.x, q.y, 5, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      const name = neoName(f.a);
+      ctx.font = '700 12px system-ui, sans-serif'; ctx.textAlign = 'left';
+      ctx.lineWidth = 3; ctx.strokeStyle = 'rgba(2,6,16,0.85)'; ctx.strokeText(name, q.x + 9, q.y - 6);
+      ctx.fillStyle = '#ffd2a8'; ctx.fillText(name, q.x + 9, q.y - 6);
+    }
+    ctx.restore();
+    this.info.flyby = { id: f.a.id, km, x: ref?.x ?? NaN, y: ref?.y ?? NaN, ca: c.z >= 0 ? { x: c.x, y: c.y } : null, on: !!ref };
+    this.renderFly(km);
+  }
+
+  // ---- asteroids passing the Earth at the moment shown (v0.62.0) -----------------------------------------------------
+  /** Set by the app: Tonight's sky's page of all the asteroids passing close. */
+  onNeoList: (() => void) | null = null;
+  private neoAsked = false;
+  private neoPaths = new Map<string, { jd: number; r: V3 }[]>();
+  /** Round the Earth, every asteroid within its days either side of closest approach at the moment shown: its path
+   *  faint and dashed, it named with how far it is now; a tap on it shows its card. */
+  private nearNeo(ctx: CanvasRenderingContext2D, g: G, near: boolean) {
+    const sys = this.sys;
+    if (!sys || sys.me !== 'earth') return;
+    const d = neoData();
+    if (!d) {
+      if (!this.neoAsked) { this.neoAsked = true; void loadNeoData().then(() => this.app.renderer.requestRender()).catch(() => { this.neoAsked = false; }); }
+      return;
+    }
+    const jd = this.jd();
+    const at = (r: V3) => this.screen(g, inFrame(sys.axes, r).map((x) => x / sys.R) as V3);
+    const shown: { id: string; x: number; y: number }[] = [];
+    ctx.save();
+    for (const a of d.approaches) {
+      const ca = neoUtc(a.jd), half = flyHalf(a);
+      if (this.fly?.a === a || Math.abs(jd - ca) > half) continue;
+      const key = `${a.id}@${a.jd}`;
+      let pts = this.neoPaths.get(key);
+      if (!pts) { pts = neoPath(a, ca - half, ca + half, 120); this.neoPaths.set(key, pts); }
+      const sp = pts.map((q) => at(q.r));
+      ctx.lineWidth = 1.2; ctx.setLineDash([3, 4]); ctx.strokeStyle = 'rgba(255,190,140,0.5)';
+      for (let k = 1; k < sp.length; k++) {
+        const u = sp[k - 1], v = sp[k];
+        if ((u.z + v.z >= 0) !== near) continue;
+        ctx.beginPath(); ctx.moveTo(u.x, u.y); ctx.lineTo(v.x, v.y); ctx.stroke();
+      }
+      ctx.setLineDash([]);
+      if (!near) continue;
+      const r = geoAt(a, jd), q = at(r);
+      // Behind the Earth: hidden by it.
+      if (q.z < 0 && Math.hypot(q.x - g.cx, q.y - g.cy) < g.R) continue;
+      ctx.fillStyle = '#ffb070'; ctx.strokeStyle = 'rgba(2,6,16,0.9)'; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.arc(q.x, q.y, 4, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      const label = `${neoName(a)} · ${kmWords(Math.hypot(...r) / AU_KM)}`;
+      ctx.font = '600 11px system-ui, sans-serif'; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+      ctx.lineWidth = 3; ctx.strokeStyle = 'rgba(2,6,16,0.85)'; ctx.strokeText(label, q.x + 8, q.y - 7);
+      ctx.fillStyle = '#ffd2a8'; ctx.fillText(label, q.x + 8, q.y - 7);
+      this.spots.push({ id: `neo:${a.id}`, x: q.x, y: q.y, r: 18, go: () => this.neoCard(a) });
+      shown.push({ id: a.id, x: q.x, y: q.y });
+    }
+    ctx.restore();
+    if (near) this.info.neo = shown;
+  }
+
+  /** An asteroid's card: how far now, its closest approach, size and speed, its last and next close passes and how
+   *  often it comes back (each only when there is one); its flyby and the whole list. */
+  neoCard(a: Approach) {
+    const r = geoAt(a, this.jd()), ca = neoUtc(a.jd);
+    const when = new Date((ca - 2440587.5) * 86400000).toLocaleString(appLocale(), { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+    const rows: InfoRow[] = [
+      { icon: '📍', label: L('At the moment shown', 'En el momento mostrado'), value: kmWords(Math.hypot(...r) / AU_KM) },
+      { icon: '🎯', label: L('Closest', 'Lo más cerca'), value: `${when} · ${closeWords(a)}` },
+      { icon: '📐', label: L('Size', 'Tamaño'), value: sizeWords(a) },
+      { icon: '🚀', label: L('Speed', 'Velocidad'), value: L('{0} km/s', '{0} km/s', fmtNumber(a.v, 1)) },
+    ];
+    const hs = historyOf(a);
+    if (hs?.last) rows.push({ icon: '⏮️', label: L('Last close pass', 'Último paso cercano'), value: passWords(hs.last) });
+    if (hs?.next) rows.push({ icon: '⏭️', label: L('Next close pass', 'Próximo paso cercano'), value: passWords(hs.next) });
+    if (hs && hs.count >= 2) rows.push({ icon: '🔁', label: L('Close passes, 1900 to 2200', 'Pasos cercanos, de 1900 a 2200'), value: fmtNumber(hs.count) });
+    const links: { label: string; onClick: () => void }[] = [];
+    if (this.fly?.a !== a) links.push({ label: L('See the flyby', 'Ver el paso'), onClick: () => { this.shell.card.hide(); this.flyby(a); } });
+    if (this.onNeoList) links.push({ label: L('All asteroids passing close', 'Todos los asteroides que pasan cerca'), onClick: () => { this.shell.card.hide(); this.onNeoList!(); } });
+    this.shell.card.showCustom('☄️', neoName(a), L('Asteroid passing close', 'Asteroide que pasa cerca'), rows, links,
+      [L('A close pass is one within 7.5 million km (19.5 times the Moon’s distance). None of these passes can hit the Earth.', 'Un paso cercano es uno a menos de 7,5 millones de km (19,5 veces la distancia a la Luna). Ninguno de estos pasos puede chocar con la Tierra.')]);
+  }
+
+  /** The bar's ☄️ round the Earth: the next asteroids passing close from the moment shown, a tap on one for its
+   *  flyby. */
+  async neoList() {
+    const d = await loadNeoData().catch(() => null);
+    if (!d) { this.shell.toast(L('Couldn’t load the asteroids.', 'No se pudieron cargar los asteroides.')); return; }
+    const jd = this.jd();
+    const next = d.approaches.filter((a) => neoUtc(a.jd) + flyHalf(a) >= jd).slice(0, 6);
+    this.info.neoList = next.map((a) => a.id);
+    const links = next.map((a) => ({ label: `☄️ ${neoName(a)} · ${passDate(a.jd)} · ${kmWords(a.au)}`, onClick: () => { this.shell.card.hide(); this.flyby(a); } }));
+    if (this.onNeoList) links.push({ label: L('All asteroids passing close', 'Todos los asteroides que pasan cerca'), onClick: () => { this.shell.card.hide(); this.onNeoList!(); } });
+    const from = new Date((jd - 2440587.5) * 86400000).toLocaleDateString(appLocale(), { day: 'numeric', month: 'short', year: 'numeric' });
+    this.shell.card.showCustom('☄️', L('Asteroids passing close', 'Asteroides que pasan cerca'), Lc('a date', 'From {0}', 'Desde el {0}', from), [], links,
+      [L('Tap one to watch it pass the Earth. None of these passes can hit the Earth.', 'Toca uno para verlo pasar junto a la Tierra. Ninguno de estos pasos puede chocar con la Tierra.')]);
+  }
 
   // ---- the lock (v0.51.0) ----------------------------------------------------------------------------------------
   private lock: Lock = 'free';
@@ -192,6 +372,7 @@ export class Around {
     if (id === 'sun' && lock !== 'free') lock = 'follow';
     if (id !== 'sun' && lock === 'follow') lock = 'ride';
     if (!id || view.current.kind !== 'globe') lock = 'free';
+    if (lock !== 'free') this.info.closed = false;
     this.lock = lock;
     if (lock === 'follow') this.target = target && PLANETS.includes(target) ? target : this.target ?? 'earth';
     this.set = null;
@@ -294,13 +475,36 @@ export class Around {
 
   private tick = (dt: number): boolean => {
     if (!this.playing) return false;
-    let jd = this.jd() + (SPEEDS[this.speed].days * dt) / 1000;
+    const was = this.jd();
+    let jd = was + (SPEEDS[this.speed].days * dt) / 1000;
     if (jd > JD_MAX || jd < JD_MIN) { jd = Math.max(JD_MIN, Math.min(JD_MAX, jd)); this.pause(); }
     this.sim = jd;
+    if (this.holding()) this.holdInSpace(this.world()!, was, jd);
     this.renderDate();
     return this.playing;
   };
+  /** Turning freely with the solar system in view (v0.60.1): the camera keeps still in space while time runs, and the
+   *  world turns under it. Before, the camera turned with the world, so the planets, their orbits and the stars wheeled
+   *  round the screen with its turning: on the Sun once in 25 days, on the Earth once a day (at a day a second, a whole
+   *  turn every second). Zoomed in, the camera still turns with the world and its map holds still. */
+  private holding(): boolean {
+    const id = this.world();
+    return !!id && this.lock === 'free' && this.alpha > 0 && !!BODIES[id] && this.app.renderer.view.current.kind === 'globe' && !this.app.renderer.view.morphing;
+  }
+  private holdInSpace(id: string, jd0: number, jd1: number) {
+    const view = this.app.renderer.view;
+    const a0 = axesOf(id, jd0), a1 = axesOf(id, jd1);
+    const lo = view.lon * RAD, la = view.lat * RAD;
+    const c: V3 = [Math.cos(la) * Math.cos(lo), Math.cos(la) * Math.sin(lo), Math.sin(la)];
+    // Where the camera is in space, then where that is on the world now (a turn about its pole: the roll stays).
+    const C = [0, 1, 2].map((k) => c[0] * a0.X[k] + c[1] * a0.Y[k] + c[2] * a0.pole[k]) as V3;
+    const c1 = inFrame(a1, C);
+    view.lon = Math.atan2(c1[1], c1[0]) / RAD;
+    view.lat = Math.max(-89.9, Math.min(89.9, Math.asin(Math.max(-1, Math.min(1, c1[2]))) / RAD));
+    this.info.held++;
+  }
   play(speed = this.speed) {
+    this.info.closed = false;
     this.speed = Math.max(0, Math.min(SPEEDS.length - 1, speed));
     if (this.sim == null) this.sim = julian(new Date());
     this.playing = true;
@@ -318,10 +522,20 @@ export class Around {
   turn(deg: number) { if (this.lock !== 'free') { this.az = wrap(this.az + deg); this.app.renderer.requestRender(); } }
   dateText(): string { return this.dateEl?.textContent ?? ''; }
 
+  /** The bar's ✕ (v0.61.1): back to now, no flyby, and the bar out of the way until the neighbourhood next comes into
+   *  view (zoomed in and out again, or another world), time plays or a lock is set. */
+  closeBar() {
+    this.endFlyby();
+    this.now();
+    this.info.closed = true;
+    this.syncUi();
+  }
+
   /** Back to now, live. */
   now() {
     this.pause();
     this.sim = null;
+    this.fly = null; this.info.flyby = null;
     this.renderUi();
     this.app.renderer.requestRender();
   }
@@ -367,6 +581,7 @@ export class Around {
     this.boxes = [];
     this.later = [];
     this.update(g);
+    if (this.flyFar != null) this.fitFly();
     if (this.info.world === 'saturn') this.rings(bg, g, false);
     if (this.info.world === 'sun') this.corona(bg, g);
     if (!this.alpha || !this.sys) { this.wasOn = false; return; }
@@ -398,7 +613,9 @@ export class Around {
       this.orbits(ctx, g, true);
       this.members(ctx, g, true);
       ctx.restore();
-      if (!this.wasOn) { this.wasOn = true; this.hint(); }
+      if (!this.wasOn) { this.wasOn = true; this.info.closed = false; }
+      // Not while the globe is only passing by, turning from one far place to another.
+      if (!this.app.renderer.view.animating) this.hint();
     }
     this.info.frames++;
   }
@@ -437,6 +654,8 @@ export class Around {
       n++;
     }
     this.info.orbits = n;
+    this.flyPath(ctx, g, near);
+    this.nearNeo(ctx, g, near);
     // Round the Sun: it fades in once the moons' orbits are all in view (nearer, it would be a line through the globe).
     const k = sys.me !== 'sun' && this.info.fitMoons > 0 ? Math.max(0, Math.min(1, Math.log(this.info.fitMoons / g.zoom) / Math.log(3))) : 0;
     if (k > 0) {
@@ -807,7 +1026,9 @@ export class Around {
     const id = this.world();
     const view = this.app.renderer.view;
     if (!id || !BODIES[id] || view.current.kind !== 'globe' || view.morphing) return null;
-    const jd = this.lock === 'free' ? julian(new Date()) : this.jd();
+    // Free and zoomed in, the camera turns with the world: the stars are set by the real moment, so they keep still
+    // while time runs. Locked, riding, or held still in space with the solar system in view: at the moment shown.
+    const jd = this.lock === 'free' && !this.holding() ? julian(new Date()) : this.jd();
     if (this.riding()) {
       const r = this.rideAxes(id, jd);
       return { right: r.X, up: r.Y, fwd: r.F, lift: view.shiftY, scale: r.fpx };
@@ -930,7 +1151,20 @@ export class Around {
   private playBtn!: HTMLButtonElement;
   private dateEl!: HTMLElement;
   private speedBtn!: HTMLButtonElement;
+  private flyEl!: HTMLElement;
+  private flyText!: HTMLElement;
+  private lastFly = '';
+  /** The flyby in the bar: its name and how far it is now. */
+  private renderFly(km: number) {
+    if (!this.flyEl) return;
+    this.flyEl.hidden = !this.fly;
+    if (!this.fly) return;
+    const name = neoName(this.fly.a);
+    const t = km ? L('{0}: {1} km away ({2}× the Moon’s distance)', '{0}: a {1} km ({2} veces la distancia a la Luna)', name, fmtNumber(Math.round(km / 100) * 100), fmtNumber(km / LD_KM, km < LD_KM ? 2 : 1)) : name;
+    if (t !== this.lastFly) { this.lastFly = t; this.flyText.textContent = t; }
+  }
   private nowBtn!: HTMLButtonElement;
+  private neoBtn!: HTMLButtonElement;
   /** How far round its orbit (v0.54.0). */
   private orbitEl!: HTMLElement;
   private shown = false;
@@ -952,8 +1186,16 @@ export class Around {
     this.speedBtn.addEventListener('click', () => { this.speed = (this.speed + 1) % SPEEDS.length; if (!this.playing) this.play(); else this.renderUi(); });
     this.nowBtn = h('button', { type: 'button', class: 'chip around-now', 'data-around': 'now' }, icon(RotateCcw, 14), h('span', null, L('Now', 'Ahora'))) as HTMLButtonElement;
     this.nowBtn.addEventListener('click', () => this.now());
+    this.neoBtn = h('button', { type: 'button', class: 'chip around-neo', hidden: true, 'data-around': 'neo', 'aria-label': L('Asteroids passing close', 'Asteroides que pasan cerca') }, h('span', null, '☄️'), h('span', null, L('Asteroids', 'Asteroides'))) as HTMLButtonElement;
+    this.neoBtn.addEventListener('click', () => void this.neoList());
+    const closeBtn = h('button', { type: 'button', class: 'icon-btn sm around-close', 'data-around': 'close', 'aria-label': L('Close', 'Cerrar'), title: L('Close', 'Cerrar') }, icon(X, 16));
+    closeBtn.addEventListener('click', () => this.closeBar());
     this.orbitEl = h('div', { class: 'around-orbit', hidden: true, 'data-around': 'orbit', 'aria-live': 'off' });
-    this.bar = h('div', { class: 'around-bar glass', hidden: true, 'data-around': 'bar' }, this.playBtn, h('div', { class: 'around-mid' }, this.dateEl, this.speedBtn), this.nowBtn, this.orbitEl);
+    this.flyText = h('span', { class: 'around-fly-text' });
+    const flyEnd = h('button', { type: 'button', class: 'icon-btn sm', 'data-around': 'fly-end', 'aria-label': L('Close', 'Cerrar') }, icon(X, 14));
+    flyEnd.addEventListener('click', () => this.endFlyby());
+    this.flyEl = h('div', { class: 'around-fly', hidden: true, 'data-around': 'fly' }, h('span', null, '☄️'), this.flyText, flyEnd);
+    this.bar = h('div', { class: 'around-bar glass', hidden: true, 'data-around': 'bar' }, this.playBtn, h('div', { class: 'around-mid' }, this.dateEl, this.speedBtn), this.nowBtn, this.neoBtn, closeBtn, this.orbitEl, this.flyEl);
     root.append(this.menu, this.bar);
     this.renderUi();
   }
@@ -996,15 +1238,23 @@ export class Around {
   }
   private closeMenu() { this.menu.hidden = true; this.lockBtn.setAttribute('aria-expanded', 'false'); }
 
-  /** Shows the button and the bar while the neighbourhood shows (or while locked or playing). */
+  /** Shows the button and the bar while the neighbourhood shows (or while locked or playing); the bar not once closed
+   *  (v0.61.1). On another world the orbit's line is worked out again (v0.61.1: paused on Mars, then on the Sun, it
+   *  still said "Mars round the Sun"). */
   private syncUi() {
-    const show = !!this.world() && this.app.renderer.view.current.kind === 'globe' && (this.alpha > 0 || this.lock !== 'free' || this.playing);
-    if (show === this.shown) return;
-    this.shown = show;
-    this.lockBtn.hidden = !show;
-    this.bar.hidden = !show;
-    if (!show) this.closeMenu();
+    const id = this.world();
+    const show = !!id && this.app.renderer.view.current.kind === 'globe' && (this.alpha > 0 || this.lock !== 'free' || this.playing);
+    if (show !== this.shown) {
+      this.shown = show;
+      this.lockBtn.hidden = !show;
+      if (!show) this.closeMenu();
+    }
+    const bar = show && !this.info.closed;
+    if (bar !== this.barShown) { this.barShown = bar; this.bar.hidden = !bar; }
+    if ((id ?? '') !== this.barWorld) { this.barWorld = id ?? ''; this.lastOrbit = ''; this.renderOrbit(); this.neoBtn.hidden = id !== 'earth'; }
   }
+  private barShown = false;
+  private barWorld = '';
 
   private renderUi() {
     if (!this.playBtn) return;
@@ -1017,6 +1267,7 @@ export class Around {
     this.lockBtn.setAttribute('aria-pressed', String(this.lock !== 'free'));
     this.lastDate = '';
     this.renderDate();
+    if (this.flyEl) this.flyEl.hidden = !this.fly;
   }
   private lastDate = '';
   private renderDate() {

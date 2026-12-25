@@ -30,6 +30,9 @@ run "$PY" -I "$HERE/build_climate.py" --ersst "$SRC/nc/ersstv5.nc" \
   --land "$NE/ne_50m_land.geojson" --lakes "$NE/ne_50m_lakes.geojson" \
   --ice-shelves "$NE/ne_50m_antarctic_ice_shelves_polys.geojson" "$OUT/raster" "$WORK/meta"
 
+echo "== the seasons: monthly temperatures, 1991-2020"
+run "$PY" -I "$HERE/build_seasons.py" "$SRC/psl/air.sig995.mon.ltm.1991-2020.nc" "$OUT/raster" "$WORK/meta"
+
 echo "== Köppen"
 run "$PY" -I "$HERE/koppen_classes.py" "$OUT/layers/koppen-classes.json"
 run "$PY" -I "$HERE/koppen_raster.py" --mjs "$SRC/koppen/package/dist/index.mjs" \

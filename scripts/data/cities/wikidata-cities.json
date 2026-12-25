@@ -1,0 +1,2301 @@
+{
+ "about": "The Wikidata (CC0) item matched to each city of the past by fetch-cities.mjs, with its picture (P18) and its names in Portuguese, French and German. id → { q, km (from the hand-written place), img, pt, fr, de }.",
+ "cities": {
+  "memphis": {
+   "q": "Q5715",
+   "km": 0.2,
+   "img": "Memphis, Ramses II, Ancient Egypt.jpg",
+   "pt": "Mênfis",
+   "fr": "Memphis",
+   "de": "Memphis"
+  },
+  "thebes-egypt": {
+   "q": "Q101583",
+   "km": 4,
+   "img": "Luxor temple27.JPG",
+   "pt": "Tebas",
+   "fr": "Thèbes",
+   "de": "Theben"
+  },
+  "amarna": {
+   "q": "Q5736",
+   "km": 2.1,
+   "img": "Amarna 1 llegenda.jpg",
+   "pt": "Amarna",
+   "fr": "Amarna",
+   "de": "Amarna"
+  },
+  "alexandria": {
+   "q": "Q87",
+   "km": 1.2,
+   "img": "AlexandriaSkyline.jpg",
+   "pt": "Alexandria",
+   "fr": "Alexandrie",
+   "de": "Alexandria"
+  },
+  "heliopolis-egypt": {
+   "q": "Q191687",
+   "km": 1.8,
+   "img": "CairoObeliskSesostris1.jpg",
+   "pt": "Heliópolis",
+   "fr": "Héliopolis",
+   "de": "Heliopolis"
+  },
+  "abydos-egypt": {
+   "q": "Q192268",
+   "km": 0.3,
+   "img": "AbydosFacade.jpg",
+   "pt": "Abidos",
+   "fr": "Abydos",
+   "de": "Abydos"
+  },
+  "hierakonpolis": {
+   "q": "Q278988",
+   "km": 0.1,
+   "img": "Kingscorpion.jpg",
+   "pt": "Nekhen",
+   "fr": "Nekhen",
+   "de": "Hierakonpolis"
+  },
+  "tanis": {
+   "q": "Q210598",
+   "km": 0,
+   "img": "Ruins of Tanis.jpg",
+   "pt": "Tânis",
+   "fr": "Tanis",
+   "de": "Tanis"
+  },
+  "avaris": {
+   "q": "Q309282",
+   "km": 1,
+   "img": "Lower Egypt-en.png",
+   "pt": "Aváris",
+   "fr": "Avaris",
+   "de": "Avaris"
+  },
+  "sais": {
+   "q": "Q381038",
+   "km": 0.1,
+   "img": "Jean-Francois Champollion - Plan Des Ruines De Sais.cropped.png",
+   "pt": "Saís",
+   "fr": "Saïs",
+   "de": "Sais"
+  },
+  "heracleion": {
+   "q": "Q1607758",
+   "km": 0.6,
+   "img": "Canopus menouthis herakleion.jpg",
+   "pt": "Thonis-Heracleion",
+   "fr": "Héracléion",
+   "de": "Herakleion"
+  },
+  "aswan": {
+   "q": "Q29888",
+   "km": 1.4,
+   "img": "Panoramic view of Aswan 2, Egypt.jpg",
+   "pt": "Assuão",
+   "fr": "Assouan",
+   "de": "Assuan"
+  },
+  "cairo": {
+   "q": "Q85",
+   "km": 1.7,
+   "img": "Cairo Skyline (2020).jpg",
+   "pt": "Cairo",
+   "fr": "Le Caire",
+   "de": "Kairo"
+  },
+  "kerma": {
+   "q": "Q1107569",
+   "km": 0.2,
+   "img": "Kerma city.JPG",
+   "pt": "Kerma",
+   "fr": "Kerma",
+   "de": "Kerma"
+  },
+  "napata": {
+   "q": "Q743282",
+   "km": 1.2,
+   "img": "Amun in Barkal.jpg",
+   "pt": "Napata",
+   "fr": "Napata",
+   "de": "Napata"
+  },
+  "meroe": {
+   "q": "Q5780",
+   "km": 3.1,
+   "img": "Sudan Meroe Pyramids 2001.JPG",
+   "pt": "Meroe",
+   "fr": "Méroé",
+   "de": "Meroe"
+  },
+  "old-dongola": {
+   "q": "Q433112",
+   "km": 0,
+   "img": "Church of the Granite Columns 2007-10-03 02.jpg",
+   "pt": "Velha Dongola",
+   "fr": "Vieux Dongola",
+   "de": "Alt Dunqula"
+  },
+  "aksum": {
+   "q": "Q5832",
+   "km": 2.2,
+   "img": "ET Axum asv2018-01 img34 view from hill.jpg",
+   "pt": "Aksum",
+   "fr": "Aksoum",
+   "de": "Aksum"
+  },
+  "adulis": {
+   "q": "Q378940",
+   "km": 0.4,
+   "img": "MapHymiariteKingdom.jpg",
+   "pt": "Adulis",
+   "fr": "Adulis",
+   "de": "Adulis"
+  },
+  "lalibela": {
+   "q": "Q207590",
+   "km": 0.8,
+   "img": "Bete Giyorgis 01.jpg",
+   "pt": "Lalibela",
+   "fr": "Lalibela",
+   "de": "Lalibela"
+  },
+  "gondar": {
+   "q": "Q218861",
+   "km": 1,
+   "img": "Gonder from the Goha hotel.jpg",
+   "pt": "Gondar",
+   "fr": "Gondar",
+   "de": "Gonder"
+  },
+  "mogadishu": {
+   "q": "Q2449",
+   "km": 0.4,
+   "img": "Pictures from an armed convoy trip in Mogadishu.jpg",
+   "pt": "Mogadixo",
+   "fr": "Mogadiscio",
+   "de": "Mogadischu"
+  },
+  "kilwa-kisiwani": {
+   "q": "Q1741475",
+   "km": 2.8,
+   "img": "GreatMosque.jpg",
+   "pt": "Ilha Quíloa",
+   "fr": "Kilwa Kisiwani",
+   "de": "Kilwa Kisiwani"
+  },
+  "gedi": {
+   "q": "Q898500",
+   "km": 0.7,
+   "img": "Great Mosque of Gede.jpg",
+   "pt": "Gedi",
+   "fr": "Gede",
+   "de": "Gedi"
+  },
+  "great-zimbabwe": {
+   "q": "Q209217",
+   "km": 0.2,
+   "img": "Great-Zimbabwe-6.jpg",
+   "pt": "Grande Zimbabwe",
+   "fr": "Monument national du Grand Zimbabwe",
+   "de": "Groß-Simbabwe"
+  },
+  "carthage": {
+   "q": "Q6343",
+   "km": 0.1,
+   "img": "Tunisie Carthage Ruines 08.JPG",
+   "pt": "Cartago",
+   "fr": "Carthage",
+   "de": "Karthago"
+  },
+  "utica": {
+   "q": "Q166523",
+   "km": 0.1,
+   "img": "TUNISIE UTIQUE 05.JPG",
+   "pt": "Útica",
+   "fr": "Utique",
+   "de": "Utica"
+  },
+  "leptis-magna": {
+   "q": "Q191504",
+   "km": 0.1,
+   "img": "Leptis Magna (29) (8288918733).jpg",
+   "pt": "Léptis Magna",
+   "fr": "Leptis Magna",
+   "de": "Leptis Magna"
+  },
+  "sabratha": {
+   "q": "Q192918",
+   "km": 0,
+   "img": "Theatre of Sabratha, Libya.jpg",
+   "pt": "Sabratha",
+   "fr": "Sabratha",
+   "de": "Sabrata"
+  },
+  "cyrene": {
+   "q": "Q44112",
+   "km": 0.3,
+   "img": "Archaeological Site of Cyrene-109025.jpg",
+   "pt": "Cirene",
+   "fr": "Cyrène",
+   "de": "Kyrene"
+  },
+  "volubilis": {
+   "q": "Q391215",
+   "km": 3.8,
+   "img": "Volubilis 1990.jpg",
+   "pt": "Volubilis",
+   "fr": "Oualili",
+   "de": "Volubilis"
+  },
+  "timgad": {
+   "q": "Q459629",
+   "km": 0.1,
+   "img": "Timgad تيمقاد 10.jpg",
+   "pt": "Timgad",
+   "fr": "Timgad",
+   "de": "Timgad"
+  },
+  "dougga": {
+   "q": "Q32378",
+   "km": 0,
+   "img": "Dougga, Beja.jpg",
+   "pt": "Thugga",
+   "fr": "Dougga",
+   "de": "Dougga"
+  },
+  "hippo-regius": {
+   "q": "Q858024",
+   "km": 0.5,
+   "img": "Hippo Regius, Africa Proconsularis, Algeria - 52575435338.jpg",
+   "pt": "Hipona",
+   "fr": "Hippone",
+   "de": "Hippo Regius"
+  },
+  "thysdrus": {
+   "q": "Q17097490",
+   "km": 0.1,
+   "img": "Thysdrus rebatel 1875.jpg",
+   "pt": null,
+   "fr": "Thysdrus",
+   "de": "Thysdrus"
+  },
+  "kairouan": {
+   "q": "Q179570",
+   "km": 0.5,
+   "img": "View of Kairouan from the Minaret of the Great Mosque - Tunisia - 1899.jpg",
+   "pt": "Kairouan",
+   "fr": "Kairouan",
+   "de": "Kairouan"
+  },
+  "fez": {
+   "q": "Q80985",
+   "km": 3.7,
+   "img": "Medina of Fes, Marocco.jpg",
+   "pt": "Fez",
+   "fr": "Fès",
+   "de": "Fès"
+  },
+  "marrakesh": {
+   "q": "Q101625",
+   "km": 0.8,
+   "img": "Djemaa el Fna, evening.JPG",
+   "pt": "Marraquexe",
+   "fr": "Marrakech",
+   "de": "Marrakesch"
+  },
+  "sijilmasa": {
+   "q": "Q1334331",
+   "km": 1.1,
+   "img": "The northern gate of sijilmassa Mansouria.jpg",
+   "pt": "Sijilmassa",
+   "fr": "Sijilmassa",
+   "de": "Sidschilmasa"
+  },
+  "koumbi-saleh": {
+   "q": "Q682728",
+   "km": 1.1,
+   "img": "Archaeological site of Koumbi Saleh.jpg",
+   "pt": "Cumbi-Salé",
+   "fr": "Koumbi Saleh",
+   "de": "Koumbi Saleh"
+  },
+  "djenne": {
+   "q": "Q213507",
+   "km": 0.9,
+   "img": "Djenné.jpg",
+   "pt": "Djenné",
+   "fr": "Djenné",
+   "de": "Djenné"
+  },
+  "timbuktu": {
+   "q": "Q9427",
+   "km": 0.1,
+   "img": "Timbuktu Mosque Sankore.jpg",
+   "pt": "Tombuctu",
+   "fr": "Tombouctou",
+   "de": "Timbuktu"
+  },
+  "gao": {
+   "q": "Q188904",
+   "km": 2.1,
+   "img": "Tombeau dAskia in Gao by David Sessoms.jpg",
+   "pt": "Gao",
+   "fr": "Gao",
+   "de": "Gao"
+  },
+  "ife": {
+   "q": "Q180084",
+   "km": 2,
+   "img": "Faculty of Medicine, Obafemi Awolowo University, Ile-Ife, Osun State, Nigeria (12998041954).jpg",
+   "pt": "Ifé",
+   "fr": "Ile Ife",
+   "de": "Ile-Ife"
+  },
+  "benin-city": {
+   "q": "Q320704",
+   "km": 2.5,
+   "img": "New Benin Market, Benin City.jpg",
+   "pt": "Cidade do Benim",
+   "fr": "Benin City",
+   "de": "Benin Stadt"
+  },
+  "kano": {
+   "q": "Q182984",
+   "km": 7.8,
+   "img": "KanofromDalaHill.jpg",
+   "pt": "Kano",
+   "fr": "Kano",
+   "de": "Kano"
+  },
+  "teotihuacan": {
+   "q": "Q172613",
+   "km": 0,
+   "img": "ZA77 Teotihuacán edo de mex Herberto de la rosa.jpg",
+   "pt": "Teotihuacan",
+   "fr": "Teotihuacan",
+   "de": "Teotihuacán"
+  },
+  "tenochtitlan": {
+   "q": "Q13695",
+   "km": 0,
+   "img": "Vista completa de Tenochtitlán.jpg",
+   "pt": "Tenochtitlán",
+   "fr": "Mexico-Tenochtitlan",
+   "de": "Tenochtitlan"
+  },
+  "texcoco": {
+   "q": "Q2047652",
+   "km": 2.3,
+   "img": "Baños de Nezahualcoyotl.JPG",
+   "pt": "Texcoco",
+   "fr": "Tezcoco",
+   "de": null
+  },
+  "cholula": {
+   "q": "Q7380613",
+   "km": 0.1,
+   "img": "Mexico.Pue.Cholula.Pyramid.03.jpg",
+   "pt": null,
+   "fr": null,
+   "de": null
+  },
+  "xochicalco": {
+   "q": "Q797120",
+   "km": 0.1,
+   "img": "Mexico xochicalco pyramids.JPG",
+   "pt": "Xochicalco",
+   "fr": "Xochicalco",
+   "de": "Archäologische Denkmalzone von Xochicalco"
+  },
+  "el-tajin": {
+   "q": "Q753895",
+   "km": 0,
+   "img": "El Tajín, Nischenpyramide.(fcm).jpg",
+   "pt": "El Tajín",
+   "fr": "El Tajín",
+   "de": "El Tajín"
+  },
+  "tzintzuntzan": {
+   "q": "Q1574289",
+   "km": 0.3,
+   "img": "ViewTownRuinstztztz.JPG",
+   "pt": "Tzintzuntzan",
+   "fr": "Tzintzuntzan",
+   "de": "Tzintzuntzan"
+  },
+  "paquime": {
+   "q": "Q853265",
+   "km": 1.3,
+   "img": "Zona arqueológica de Paquimé 2020.jpg",
+   "pt": "Paquimé",
+   "fr": "Paquimé",
+   "de": "Paquimé"
+  },
+  "monte-alban": {
+   "q": "Q464899",
+   "km": 0,
+   "img": "Monte Albán archeological site, Oaxaca.jpg",
+   "pt": "Monte Albán",
+   "fr": "Monte Albán",
+   "de": "Monte Albán"
+  },
+  "mitla": {
+   "q": "Q1366027",
+   "km": 0,
+   "img": "BestConservedBuilding-Mitla-Oaxaca-Mexico.jpg",
+   "pt": "Mitla",
+   "fr": "Mitla",
+   "de": "Mitla"
+  },
+  "la-venta": {
+   "q": "Q913166",
+   "km": 1.2,
+   "img": "La Venta Pirámide cara norte.jpg",
+   "pt": "La Venta",
+   "fr": "La Venta",
+   "de": "La Venta"
+  },
+  "tres-zapotes": {
+   "q": "Q508251",
+   "km": 0.8,
+   "img": "Tres Zapotes01.JPG",
+   "pt": "Tres Zapotes",
+   "fr": "Tres Zapotes",
+   "de": "Tres Zapotes"
+  },
+  "el-mirador": {
+   "q": "Q504904",
+   "km": 0,
+   "img": "Elmiradortigre.jpg",
+   "pt": "El Mirador",
+   "fr": "El Mirador",
+   "de": "El Mirador"
+  },
+  "tikal": {
+   "q": "Q181172",
+   "km": 0,
+   "img": "Tikal 3.jpg",
+   "pt": "Tikal",
+   "fr": "Tikal",
+   "de": "Tikal"
+  },
+  "calakmul": {
+   "q": "Q272771",
+   "km": 0,
+   "img": "In Calakmul, Mexico (8726963632).jpg",
+   "pt": "Calakmul",
+   "fr": "Calakmul",
+   "de": "Calakmul"
+  },
+  "palenque": {
+   "q": "Q181427",
+   "km": 0,
+   "img": "055 Palenque Pakal Maji (29).JPG",
+   "pt": "Palenque",
+   "fr": "Palenque",
+   "de": "Palenque"
+  },
+  "copan": {
+   "q": "Q214827",
+   "km": 0.1,
+   "img": "Copán Stela B.jpg",
+   "pt": "Copán",
+   "fr": "Copán",
+   "de": "Copán"
+  },
+  "caracol": {
+   "q": "Q1035336",
+   "km": 0.1,
+   "img": "Caracol-Temple.jpg",
+   "pt": "El Caracol",
+   "fr": "Caracol",
+   "de": "Caracol"
+  },
+  "chichen-itza": {
+   "q": "Q5859",
+   "km": 0,
+   "img": "Chichen Itza 3.jpg",
+   "pt": "Chichén Itzá",
+   "fr": "Chichén Itzá",
+   "de": "Chichén Itzá"
+  },
+  "uxmal": {
+   "q": "Q213232",
+   "km": 0,
+   "img": "Panoramica Uxmal.jpg",
+   "pt": "Uxmal",
+   "fr": "Uxmal",
+   "de": "Uxmal"
+  },
+  "mayapan": {
+   "q": "Q567966",
+   "km": 0,
+   "img": "Mayapan perspectiva 1.jpg",
+   "pt": "Mayapan",
+   "fr": "Mayapan",
+   "de": "Mayapán"
+  },
+  "tulum": {
+   "q": "Q725883",
+   "km": 0,
+   "img": "Tulum 2006 2.jpg",
+   "pt": "Tulum",
+   "fr": "Tulum",
+   "de": "Tulum"
+  },
+  "coba": {
+   "q": "Q1104936",
+   "km": 1.1,
+   "img": "Coba El Castillo.JPG",
+   "pt": "Cobá",
+   "fr": "Cobá",
+   "de": "Cobá"
+  },
+  "dzibilchaltun": {
+   "q": "Q26596",
+   "km": 0.7,
+   "img": "Dzibilchaltun.jpg",
+   "pt": null,
+   "fr": "Dzibilchaltún",
+   "de": "Dzibilchaltún"
+  },
+  "kaminaljuyu": {
+   "q": "Q1081581",
+   "km": 0.8,
+   "img": "Kaminaljuyu 11.jpg",
+   "pt": "Kaminaljuyú",
+   "fr": "Kaminaljuyú",
+   "de": "Kaminaljuyú"
+  },
+  "poverty-point": {
+   "q": "Q964745",
+   "km": 0.6,
+   "img": "Mound A at Poverty Point.jpg",
+   "pt": "Poverty Point",
+   "fr": "Poverty Point",
+   "de": "Poverty Point"
+  },
+  "snaketown": {
+   "q": "Q30621864",
+   "km": 0,
+   "img": null,
+   "pt": null,
+   "fr": null,
+   "de": null
+  },
+  "chaco-canyon": {
+   "q": "Q49786970",
+   "km": 0.5,
+   "img": "Chaco Canyon Chetro Ketl great kiva plaza NPS.jpg",
+   "pt": null,
+   "fr": "Chaco Canyon",
+   "de": null
+  },
+  "mesa-verde": {
+   "q": "Q49693597",
+   "km": 4.4,
+   "img": null,
+   "pt": null,
+   "fr": null,
+   "de": null
+  },
+  "cahokia": {
+   "q": "Q333661",
+   "km": 0.8,
+   "img": "Cahokia Mounds -- UNESCO reconstruction.jpg",
+   "pt": "Sítio Histórico Estadual dos Cahokia Mounds",
+   "fr": "Cahokia",
+   "de": "Cahokia Mounds"
+  },
+  "moundville": {
+   "q": "Q984454",
+   "km": 1,
+   "img": "Moundville Archaeological Park 02.JPG",
+   "pt": "Moundville",
+   "fr": "Moundville",
+   "de": "Moundville"
+  },
+  "lanse-aux-meadows": {
+   "q": "Q189113",
+   "km": 0.3,
+   "img": "Authentic Viking recreation.jpg",
+   "pt": "L'Anse aux Meadows",
+   "fr": "L'Anse aux Meadows",
+   "de": "L’Anse aux Meadows"
+  },
+  "caral": {
+   "q": "Q219279",
+   "km": 0,
+   "img": "PeruCaral01.jpg",
+   "pt": null,
+   "fr": null,
+   "de": null
+  },
+  "chavin-de-huantar": {
+   "q": "Q732554",
+   "km": 0.1,
+   "img": "Chavin - Août 2007.jpg",
+   "pt": "Chavin de Huantar",
+   "fr": "Chavín de Huántar",
+   "de": "Chavín de Huántar"
+  },
+  "cahuachi": {
+   "q": "Q1025802",
+   "km": 0,
+   "img": "Cahuachi 14.jpg",
+   "pt": "Cahuachi",
+   "fr": "Cahuachi",
+   "de": "Cahuáchi"
+  },
+  "moche": {
+   "q": "Q6887544",
+   "km": 4.3,
+   "img": "PlazaMoche2.JPG",
+   "pt": null,
+   "fr": "Moche",
+   "de": "Moche"
+  },
+  "tiwanaku": {
+   "q": "Q61750",
+   "km": 0,
+   "img": "Zonnepoort tiwanaku.jpg",
+   "pt": "Tiwanaku",
+   "fr": "Tiwanaku",
+   "de": "Tiwanaku"
+  },
+  "pachacamac": {
+   "q": "Q430563",
+   "km": 0.9,
+   "img": "Templos del Sol Viejo Pintado.jpg",
+   "pt": "Pachacamac",
+   "fr": "Pachacamac",
+   "de": "Pachacámac"
+  },
+  "chan-chan": {
+   "q": "Q277540",
+   "km": 0,
+   "img": "Chan Chan, 2023 (32).jpg",
+   "pt": "Chan Chan",
+   "fr": "Chan Chan",
+   "de": "Chan Chan"
+  },
+  "cusco": {
+   "q": "Q5582862",
+   "km": 0.1,
+   "img": "Cathedral at Cuszo Peru.jpg",
+   "pt": "Cusco",
+   "fr": "Cuzco",
+   "de": "Cusco"
+  },
+  "machu-picchu": {
+   "q": "Q676203",
+   "km": 0.1,
+   "img": "Machu Picchu, 2023 (012).jpg",
+   "pt": "Machu Picchu",
+   "fr": "Machu Picchu",
+   "de": "Machu Picchu"
+  },
+  "ollantaytambo": {
+   "q": "Q916382",
+   "km": 0,
+   "img": "Ollantaytambo, 2023 (11).jpg",
+   "pt": "Ollantaytambo",
+   "fr": "Ollantaytambo",
+   "de": "Ollantaytambo"
+  },
+  "kuelap": {
+   "q": "Q1361820",
+   "km": 0.1,
+   "img": "Kuelap.jpg",
+   "pt": "Kuelap",
+   "fr": "Kuélap",
+   "de": "Kuelap"
+  },
+  "quito": {
+   "q": "Q2900",
+   "km": 0,
+   "img": "FACHADA ASAMBLEA NACIONAL. QUITO, 20 DE FEBRERO 2020. 01.jpg",
+   "pt": "Quito",
+   "fr": "Quito",
+   "de": "Quito"
+  },
+  "ciudad-perdida": {
+   "q": "Q1094367",
+   "km": 0,
+   "img": "Lost City Ruins.jpg",
+   "pt": "Buriticá 200",
+   "fr": "Ciudad Perdida",
+   "de": "Ciudad Perdida"
+  },
+  "kuhikugu": {
+   "q": "Q6442109",
+   "km": 0,
+   "img": null,
+   "pt": "Kuhikugu",
+   "fr": "Kuhikugu",
+   "de": "Kuhikugu"
+  },
+  "mohenjo-daro": {
+   "q": "Q5725",
+   "km": 0.3,
+   "img": "Mohenjodaro Sindh.jpeg",
+   "pt": "Mohenjo-daro",
+   "fr": "Mohenjo-daro",
+   "de": "Mohenjo-Daro"
+  },
+  "harappa": {
+   "q": "Q185562",
+   "km": 0.4,
+   "img": "WellAndBathingPlatforms-Harappa.jpg",
+   "pt": "Harappa",
+   "fr": "Harappa",
+   "de": "Harappa"
+  },
+  "dholavira": {
+   "q": "Q9468",
+   "km": 0.3,
+   "img": "Cicular houses Dholavira.jpg",
+   "pt": "Dolavira",
+   "fr": "Dholavira",
+   "de": "Dholavira"
+  },
+  "lothal": {
+   "q": "Q9443",
+   "km": 0.1,
+   "img": "Archeological Remains at the Lower Town of Lothal.jpg",
+   "pt": "Lothal",
+   "fr": "Lothal",
+   "de": "Lothal"
+  },
+  "kalibangan": {
+   "q": "Q1722226",
+   "km": 0.2,
+   "img": "Westernmound.jpg",
+   "pt": null,
+   "fr": "Kalibangan",
+   "de": "Kalibangan"
+  },
+  "taxila": {
+   "q": "Q156093",
+   "km": 1.3,
+   "img": "Double-Headed Eagle Stupa at Sirkap 08.jpg",
+   "pt": "Taxila",
+   "fr": "Taxila",
+   "de": "Taxila"
+  },
+  "pataliputra": {
+   "q": "Q389755",
+   "km": 3.8,
+   "img": "Pataliputra6.jpg",
+   "pt": null,
+   "fr": "Pataliputra",
+   "de": "Pataliputra"
+  },
+  "rajgir": {
+   "q": "Q863683",
+   "km": 2.2,
+   "img": "Shanti Stupa, Rajgir.jpg",
+   "pt": "Rajgir",
+   "fr": "Rajgir",
+   "de": "Rajgir"
+  },
+  "varanasi": {
+   "q": "Q79980",
+   "km": 0.9,
+   "img": "Varanasi, India, Varanasi skyline in the evening.jpg",
+   "pt": "Varanasi",
+   "fr": "Bénarès",
+   "de": "Varanasi"
+  },
+  "ujjain": {
+   "q": "Q200119",
+   "km": 0.9,
+   "img": "Mahakaleshwar Temple, Ujjain.jpg",
+   "pt": "Ujjain",
+   "fr": "Ujjain",
+   "de": "Ujjain"
+  },
+  "mathura": {
+   "q": "Q200311",
+   "km": 0.9,
+   "img": "Mathura Temple-Mathura-India0001.JPG",
+   "pt": "Mathura",
+   "fr": "Mathura",
+   "de": "Mathura"
+  },
+  "hampi": {
+   "q": "Q26732",
+   "km": 1.1,
+   "img": "Hampi, India, Granite boulders of Matanga Hill.jpg",
+   "pt": "Conjunto Monumental de Hampi",
+   "fr": "ensemble monumental de Hampi",
+   "de": "Hampi"
+  },
+  "anuradhapura": {
+   "q": "Q5724",
+   "km": 2,
+   "img": "SL Anuradhapura asv2020-01 img11 Ruwanwelisaya Stupa.jpg",
+   "pt": "Anuradhapura",
+   "fr": "Anurâdhapura",
+   "de": "Anuradhapura"
+  },
+  "polonnaruwa": {
+   "q": "Q394443",
+   "km": 1.1,
+   "img": "Polonnaruwa 02.jpg",
+   "pt": "Cidade Antiga de Polonnaruva",
+   "fr": "Polonnâruvâ",
+   "de": "Polonnaruwa"
+  },
+  "madurai": {
+   "q": "Q228405",
+   "km": 0.1,
+   "img": "Madurai, India.jpg",
+   "pt": "Madurai",
+   "fr": "Madurai",
+   "de": "Madurai"
+  },
+  "kanchipuram": {
+   "q": "Q212332",
+   "km": 0.9,
+   "img": "Kailasanathar temple Kanchipuram (16).jpg",
+   "pt": "Kanchipuram",
+   "fr": "Kanchipuram",
+   "de": "Kanchipuram"
+  },
+  "delhi": {
+   "q": "Q1353",
+   "km": 2.8,
+   "img": "Red Fort in Delhi 03-2016 img3.jpg",
+   "pt": "Deli",
+   "fr": "Delhi",
+   "de": "Delhi"
+  },
+  "fatehpur-sikri": {
+   "q": "Q179046",
+   "km": 0.3,
+   "img": "Fatehpur Sikri- Hamamm.jpg",
+   "pt": "Fatehpur Sikri",
+   "fr": "Fatehpur-Sikrī",
+   "de": "Fatehpur Sikri"
+  },
+  "nalanda": {
+   "q": "Q216243",
+   "km": 0.1,
+   "img": "Nalanda The Great Stupa.jpg",
+   "pt": "Nalanda",
+   "fr": "Nâlandâ",
+   "de": "Nalanda"
+  },
+  "gaur": {
+   "q": "Q1496277",
+   "km": 1.7,
+   "img": "Entry gate at Gaur, Malda..jpg",
+   "pt": null,
+   "fr": "Gaur",
+   "de": "Gaur (Bengalen)"
+  },
+  "thanjavur": {
+   "q": "Q41496",
+   "km": 0.2,
+   "img": "Marshal Hall, Thanjavur.jpg",
+   "pt": "Thanjavur",
+   "fr": "Tanjavûr",
+   "de": "Thanjavur"
+  },
+  "lahore": {
+   "q": "Q11739",
+   "km": 4.7,
+   "img": "Eye Of Lahore (Minar e Pakistan) evening.jpg",
+   "pt": "Laore",
+   "fr": "Lahore",
+   "de": "Lahore"
+  },
+  "erlitou": {
+   "q": "Q2692927",
+   "km": 0.4,
+   "img": "20240815 Erlitou Site 05.jpg",
+   "pt": null,
+   "fr": null,
+   "de": "Erlitou"
+  },
+  "zhengzhou": {
+   "q": "Q30340",
+   "km": 2,
+   "img": "20220812 Central Business District of Zhengdong New Area.jpg",
+   "pt": "Zhengzhou",
+   "fr": "Zhengzhou",
+   "de": "Zhengzhou"
+  },
+  "anyang": {
+   "q": "Q324293",
+   "km": 4.3,
+   "img": "安阳 - panoramio.jpg",
+   "pt": "Anyang",
+   "fr": "Anyang",
+   "de": "Anyang"
+  },
+  "sanxingdui": {
+   "q": "Q929072",
+   "km": 0.6,
+   "img": "三星堆出土青铜大立人像, 2017-09-17.jpg",
+   "pt": null,
+   "fr": "Sanxingdui",
+   "de": "Sanxingdui"
+  },
+  "shimao": {
+   "q": "Q24036336",
+   "km": 2.5,
+   "img": "Shimao east gate (2100 BCE) and decorated wall of the central citadel (2300 BCE).png",
+   "pt": null,
+   "fr": "Shimao",
+   "de": null
+  },
+  "taosi": {
+   "q": "Q217859",
+   "km": 1.2,
+   "img": "Shanxi Museum - a painted pottery jar.JPG",
+   "pt": "Taosi",
+   "fr": "Taosi",
+   "de": "Taosi"
+  },
+  "linzi": {
+   "q": "Q225872",
+   "km": 6.6,
+   "img": "Linzi road.JPG",
+   "pt": null,
+   "fr": "district de Linzi",
+   "de": "Linzi"
+  },
+  "changan": {
+   "q": "Q6501000",
+   "km": 9.2,
+   "img": "ChinaTrip2005-110.jpg",
+   "pt": "Changan",
+   "fr": "Chang'an",
+   "de": "Chang’an"
+  },
+  "luoyang": {
+   "q": "Q187136",
+   "km": 2.5,
+   "img": "China Luoyang.png",
+   "pt": "Luoyang",
+   "fr": "Luoyang",
+   "de": "Luoyang"
+  },
+  "kaifeng": {
+   "q": "Q208471",
+   "km": 0.7,
+   "img": "鼓楼夜市 - panoramio (1).jpg",
+   "pt": "Kaifeng",
+   "fr": "Kaifeng",
+   "de": "Kaifeng"
+  },
+  "hangzhou": {
+   "q": "Q4970",
+   "km": 0,
+   "img": "Huanglong & Broken Bridge - Hangzhou City & West Lake near Broken Bridge.jpg",
+   "pt": "Hangzhou",
+   "fr": "Hangzhou",
+   "de": "Hangzhou"
+  },
+  "nanjing": {
+   "q": "Q16666",
+   "km": 2,
+   "img": "Nanjing CBD from City Wall.jpg",
+   "pt": "Nanquim",
+   "fr": "Nankin",
+   "de": "Nanjing"
+  },
+  "beijing": {
+   "q": "Q956",
+   "km": 4.2,
+   "img": "Skyline of Beijing CBD with B-5906 approaching (20211016171955).jpg",
+   "pt": "Pequim",
+   "fr": "Pékin",
+   "de": "Peking"
+  },
+  "quanzhou": {
+   "q": "Q68695",
+   "km": 0.2,
+   "img": "20230130 Old City of Quanzhou 01.jpg",
+   "pt": "Quanzhou",
+   "fr": "Quanzhou",
+   "de": "Quanzhou"
+  },
+  "dunhuang": {
+   "q": "Q319114",
+   "km": 0.2,
+   "img": "The view from my room at the Yang Guan Hotel, Dunhuang, Gansu, China, June 6, 2010 - panoramio.jpg",
+   "pt": "Dunhuang",
+   "fr": "Dunhuang",
+   "de": "Dunhuang"
+  },
+  "gaochang": {
+   "q": "Q877381",
+   "km": 0.2,
+   "img": "Turpan-gaochang-d10.jpg",
+   "pt": null,
+   "fr": "Gaochang",
+   "de": "Kocho"
+  },
+  "karakorum": {
+   "q": "Q62677",
+   "km": 1.5,
+   "img": "Karakorum Silver Tree.jpg",
+   "pt": "Caracórum",
+   "fr": "Karakorum",
+   "de": "Karakorum"
+  },
+  "xanadu": {
+   "q": "Q471765",
+   "km": 0.1,
+   "img": "Xanadu (54565367991).jpg",
+   "pt": "Shangdu",
+   "fr": "Shangdu",
+   "de": "Shangdu"
+  },
+  "khara-khoto": {
+   "q": "Q1584528",
+   "km": 0.6,
+   "img": "Khara-khoto.jpg",
+   "pt": "Khara-Khoto",
+   "fr": "Khara-Khoto",
+   "de": "Karakhoto"
+  },
+  "gyeongju": {
+   "q": "Q42097",
+   "km": 2.7,
+   "img": "Korea-Gyeongju-Hanok-01.jpg",
+   "pt": "Gyeongju",
+   "fr": "Gyeongju",
+   "de": "Gyeongju"
+  },
+  "nara": {
+   "q": "Q169134",
+   "km": 0.6,
+   "img": "Kasuga-taisha, chumon-1.jpg",
+   "pt": "Nara",
+   "fr": "Nara",
+   "de": "Nara"
+  },
+  "kyoto": {
+   "q": "Q34600",
+   "km": 1.4,
+   "img": "Pedestrian road with pavements, paper umbrellas and people in yukata, Higashiyama-ku, Kyoto, Japan.jpg",
+   "pt": "Quioto",
+   "fr": "Kyoto",
+   "de": "Kyōto"
+  },
+  "kamakura": {
+   "q": "Q200267",
+   "km": 0.7,
+   "img": "230128 Hasedera Kamakura Kanagawa pref Japan09s3.jpg",
+   "pt": "Kamakura",
+   "fr": "Kamakura",
+   "de": "Kamakura"
+  },
+  "angkor": {
+   "q": "Q163607",
+   "km": 2.9,
+   "img": "Angkor Wat W-Seite.jpg",
+   "pt": "Angkor",
+   "fr": "Angkor",
+   "de": "Angkor"
+  },
+  "bagan": {
+   "q": "Q29317",
+   "km": 0.3,
+   "img": "Bagan, Myanmar, Htilominlo Temple and other Buddhist stupas in Bagan plain.jpg",
+   "pt": "Pagã",
+   "fr": "Bagan",
+   "de": "Bagan"
+  },
+  "ayutthaya": {
+   "q": "Q203370",
+   "km": 1.8,
+   "img": "Naresuan-Road-Ayutthaya.jpg",
+   "pt": "Ayutthaya",
+   "fr": "Ayutthaya",
+   "de": "Phra Nakhon Si Ayutthaya"
+  },
+  "oc-eo": {
+   "q": "Q2344822",
+   "km": 1.8,
+   "img": "Ruins of Nam Linh Son archaeological site, Oc Eo.jpg",
+   "pt": null,
+   "fr": "Óc Eo",
+   "de": null
+  },
+  "trowulan": {
+   "q": "Q25259418",
+   "km": 1.7,
+   "img": null,
+   "pt": null,
+   "fr": "Trowulan",
+   "de": "Trowulan"
+  },
+  "palembang": {
+   "q": "Q8131",
+   "km": 1.6,
+   "img": "Montage of Palembang.jpg",
+   "pt": "Palimbão",
+   "fr": "Palembang",
+   "de": "Palembang"
+  },
+  "thang-long": {
+   "q": "Q1858",
+   "km": 1.2,
+   "img": "Tháp Rùa - NKS.jpg",
+   "pt": "Hanói",
+   "fr": "Hanoï",
+   "de": "Hanoi"
+  },
+  "malacca": {
+   "q": "Q185221",
+   "km": 0.9,
+   "img": "Malacca River Walk 2012.JPG",
+   "pt": "Malaca",
+   "fr": "Malacca",
+   "de": "Malakka"
+  },
+  "samarkand": {
+   "q": "Q5753",
+   "km": 1.4,
+   "img": "Sherdor madrasah 3.jpg",
+   "pt": "Samarcanda",
+   "fr": "Samarcande",
+   "de": "Samarqand"
+  },
+  "bukhara": {
+   "q": "Q5764",
+   "km": 1.2,
+   "img": "Kalon-Ensemble Buchara.jpg",
+   "pt": "Bucara",
+   "fr": "Boukhara",
+   "de": "Buchara"
+  },
+  "merv": {
+   "q": "Q193325",
+   "km": 0.3,
+   "img": "Merv City Walls (10) (44747325714).jpg",
+   "pt": "Merv",
+   "fr": "Merv",
+   "de": "Merw"
+  },
+  "balkh": {
+   "q": "Q182159",
+   "km": 0.2,
+   "img": "15c green mosque.jpg",
+   "pt": "Bactro",
+   "fr": "Balkh",
+   "de": "Balch"
+  },
+  "nisa": {
+   "q": "Q854672",
+   "km": 0.7,
+   "img": "Nisa.jpg",
+   "pt": "Nisa",
+   "fr": "Nisa",
+   "de": "Nisa"
+  },
+  "ai-khanoum": {
+   "q": "Q857845",
+   "km": 0.1,
+   "img": "AiKhanumCapitals.jpg",
+   "pt": "Ai-Khanoum",
+   "fr": "Aï Khanoum",
+   "de": "Ai Chanum"
+  },
+  "otrar": {
+   "q": "Q956911",
+   "km": 0.1,
+   "img": "Ovidio Guaita 16.jpg",
+   "pt": "Otrar",
+   "fr": "Otrar",
+   "de": "Otrar"
+  },
+  "khiva": {
+   "q": "Q486195",
+   "km": 0.4,
+   "img": "KhivaWalls.jpg",
+   "pt": "Khiva",
+   "fr": "Khiva",
+   "de": "Xiva"
+  },
+  "termez": {
+   "q": "Q491879",
+   "km": 7.4,
+   "img": "Termez Sultan-Saodat.jpg",
+   "pt": "Termez",
+   "fr": "Termez",
+   "de": "Termiz"
+  },
+  "gonur-depe": {
+   "q": "Q3110595",
+   "km": 0.3,
+   "img": "Gonur ruins.jpg",
+   "pt": null,
+   "fr": "Gonur-depe",
+   "de": "Gonur Depe"
+  },
+  "sarazm": {
+   "q": "Q422929",
+   "km": 0.4,
+   "img": "Sarazm,area12-W.jpg",
+   "pt": "Sarazm",
+   "fr": "Sarazm",
+   "de": "Sarasm"
+  },
+  "herat": {
+   "q": "Q45313",
+   "km": 1,
+   "img": "View of Herat in 2009.jpg",
+   "pt": "Herat",
+   "fr": "Hérat",
+   "de": "Herat"
+  },
+  "kabul": {
+   "q": "Q5838",
+   "km": 2.5,
+   "img": "Kabul TV Hill view.jpg",
+   "pt": "Cabul",
+   "fr": "Kaboul",
+   "de": "Kabul"
+  },
+  "knossos": {
+   "q": "Q173527",
+   "km": 0,
+   "img": "Knossos - North Portico 02.jpg",
+   "pt": "Cnossos",
+   "fr": "Cnossos",
+   "de": "Knossos"
+  },
+  "phaistos": {
+   "q": "Q249707",
+   "km": 0,
+   "img": "Festos1(js).jpg",
+   "pt": "Festo",
+   "fr": "Phaïstos",
+   "de": "Phaistos"
+  },
+  "akrotiri": {
+   "q": "Q421232",
+   "km": 0.1,
+   "img": "Akrotiri minoan town.jpg",
+   "pt": "Acrotíri",
+   "fr": "Akrotiri (Santorin)",
+   "de": "Akrotiri"
+  },
+  "mycenae": {
+   "q": "Q132564",
+   "km": 0,
+   "img": "Lions-Gate-Mycenae.jpg",
+   "pt": "Micenas",
+   "fr": "Mycènes",
+   "de": "Mykene"
+  },
+  "pylos": {
+   "q": "Q3904982",
+   "km": 0.1,
+   "img": "Hearth of the megaron of Pylos.jpg",
+   "pt": null,
+   "fr": "Pylos",
+   "de": "Pylos"
+  },
+  "tiryns": {
+   "q": "Q217379",
+   "km": 0.1,
+   "img": "Passageway of the galleries within the walls of Tiryns.jpg",
+   "pt": "Tirinto",
+   "fr": "Tirynthe",
+   "de": "Tiryns"
+  },
+  "thebes-greece": {
+   "q": "Q5760",
+   "km": 0.1,
+   "img": "Καδμεία, Θήβα 3823.jpg",
+   "pt": "Tebas",
+   "fr": "Thèbes",
+   "de": "Thiva"
+  },
+  "athens": {
+   "q": "Q1524",
+   "km": 1.4,
+   "img": "Akropolis 2015.jpg",
+   "pt": "Atenas",
+   "fr": "Athènes",
+   "de": "Athen"
+  },
+  "sparta": {
+   "q": "Q5690",
+   "km": 0.6,
+   "img": "Sparta.jpg",
+   "pt": "Esparta",
+   "fr": "Sparte",
+   "de": "Sparta"
+  },
+  "corinth": {
+   "q": "Q103011",
+   "km": 5.5,
+   "img": "2007 Greece Corinthian Gulf & Corinth.jpg",
+   "pt": "Corinto",
+   "fr": "Corinthe",
+   "de": "Korinth"
+  },
+  "argos": {
+   "q": "Q189901",
+   "km": 0.8,
+   "img": "The city of Argos from the Castle of Larissa on September 5, 2020.jpg",
+   "pt": "Argos",
+   "fr": "Argos",
+   "de": "Argos"
+  },
+  "delphi": {
+   "q": "Q75459",
+   "km": 0.1,
+   "img": "Delfi Apollons tempel.jpg",
+   "pt": "Delfos",
+   "fr": "Delphes",
+   "de": "Delphi"
+  },
+  "olympia": {
+   "q": "Q38888",
+   "km": 0,
+   "img": "Olympic Flame, the Start of the Olympic Torch Relay (51224124860).jpg",
+   "pt": "Olímpia",
+   "fr": "Olympie",
+   "de": "Olympia"
+  },
+  "pella-macedonia": {
+   "q": "Q213679",
+   "km": 0.2,
+   "img": "Pella House atrium.jpg",
+   "pt": "Pela",
+   "fr": "Pella",
+   "de": "Pella"
+  },
+  "thessaloniki": {
+   "q": "Q17151",
+   "km": 1,
+   "img": "Thessalonica Montage L.png",
+   "pt": "Salonica",
+   "fr": "Thessalonique",
+   "de": "Thessaloniki"
+  },
+  "philippi": {
+   "q": "Q379652",
+   "km": 0,
+   "img": "Филипи през 2007.jpg",
+   "pt": "Filipos",
+   "fr": "Philippes",
+   "de": "Philippi"
+  },
+  "rhodes": {
+   "q": "Q188731",
+   "km": 1.3,
+   "img": "Medieval City of Rhodes 03.jpg",
+   "pt": "Rodes",
+   "fr": "Rhodes",
+   "de": "Rhodos"
+  },
+  "delos": {
+   "q": "Q173148",
+   "km": 1.1,
+   "img": "Ruines de Délos.jpg",
+   "pt": "Delos",
+   "fr": "Délos",
+   "de": "Delos"
+  },
+  "syracuse": {
+   "q": "Q13670",
+   "km": 0.3,
+   "img": "Ortigia dall'alto.jpg",
+   "pt": "Siracusa",
+   "fr": "Syracuse",
+   "de": "Syrakus"
+  },
+  "akragas": {
+   "q": "Q3607380",
+   "km": 1,
+   "img": "Akragas 406 a.C..jpg",
+   "pt": null,
+   "fr": "Agrigente",
+   "de": "Akragant"
+  },
+  "selinunte": {
+   "q": "Q952173",
+   "km": 0.1,
+   "img": "Sicily Selinunte Temple E (Hera).JPG",
+   "pt": "Selinunte",
+   "fr": "Sélinonte",
+   "de": "Selinunt"
+  },
+  "paestum": {
+   "q": "Q329967",
+   "km": 0.2,
+   "img": "Aerial image of Paestum (view from the south).jpg",
+   "pt": "Pesto",
+   "fr": "Paestum",
+   "de": "Paestum"
+  },
+  "taranto": {
+   "q": "Q13498",
+   "km": 1,
+   "img": "Castello Aragonese(Taranto).JPG",
+   "pt": "Tarento",
+   "fr": "Tarente",
+   "de": "Tarent"
+  },
+  "naples": {
+   "q": "Q2634",
+   "km": 1.6,
+   "img": "Naples from the Castello Sant Elmo with Abbazia San Martino the port and the Vesuv.jpg",
+   "pt": "Nápoles",
+   "fr": "Naples",
+   "de": "Neapel"
+  },
+  "pompeii": {
+   "q": "Q43332",
+   "km": 0.4,
+   "img": "Pompeii (4873744179).jpg",
+   "pt": "Pompeia",
+   "fr": "Pompéi",
+   "de": "Pompeji"
+  },
+  "herculaneum": {
+   "q": "Q178813",
+   "km": 0,
+   "img": "Antigua ciudad de Herculano, Italia, 2023-03-27, DD 141.jpg",
+   "pt": "Herculano",
+   "fr": "Herculanum",
+   "de": "Herculaneum"
+  },
+  "rome": {
+   "q": "Q220",
+   "km": 0.2,
+   "img": "Rome Skyline (8012016319).jpg",
+   "pt": "Roma",
+   "fr": "Rome",
+   "de": "Rom"
+  },
+  "ostia": {
+   "q": "Q1012797",
+   "km": 0.4,
+   "img": "Frigidarium Terme del Foro Ostia Antica 2006-09-08.jpg",
+   "pt": "Óstia",
+   "fr": "Ostie",
+   "de": "Ostia Antica"
+  },
+  "veii": {
+   "q": "Q677935",
+   "km": 0.4,
+   "img": "Bagni della Regina Veio.jpg",
+   "pt": "Veios",
+   "fr": "Véies",
+   "de": "Veji"
+  },
+  "tarquinia": {
+   "q": "Q179999",
+   "km": 2.6,
+   "img": "Tarquinia town square AvL.JPG",
+   "pt": "Tarquinia",
+   "fr": "Tarquinia",
+   "de": "Tarquinia"
+  },
+  "capua": {
+   "q": "Q58477",
+   "km": 4.1,
+   "img": "Capua - 4026716846.jpg",
+   "pt": "Cápua",
+   "fr": "Capoue",
+   "de": "Capua"
+  },
+  "ravenna": {
+   "q": "Q13364",
+   "km": 0.3,
+   "img": "Basilica of San Vitale.jpg",
+   "pt": "Ravena",
+   "fr": "Ravenne",
+   "de": "Ravenna"
+  },
+  "milan": {
+   "q": "Q490",
+   "km": 0.5,
+   "img": "Milano, Duomo with Milan Cathedral and Galleria Vittorio Emanuele II, 2016.jpg",
+   "pt": "Milão",
+   "fr": "Milan",
+   "de": "Mailand"
+  },
+  "aquileia": {
+   "q": "Q53216",
+   "km": 0.3,
+   "img": "Basilica Patriarcale (Aquileia) - Exterior.jpg",
+   "pt": "Aquileia",
+   "fr": "Aquilée",
+   "de": "Aquileia"
+  },
+  "venice": {
+   "q": "Q641",
+   "km": 0.6,
+   "img": "Venizi - lanscape from San Giorgio Maggiore.jpg",
+   "pt": "Veneza",
+   "fr": "Venise",
+   "de": "Venedig"
+  },
+  "constantinople": {
+   "q": "Q16869",
+   "km": 0.5,
+   "img": "Byzantine Constantinople-en.png",
+   "pt": "Constantinopla",
+   "fr": "Constantinople",
+   "de": "Konstantinopel"
+  },
+  "marseille": {
+   "q": "Q23482",
+   "km": 0.7,
+   "img": "View of Marseille from Notre-Dame de la Garde 4.jpg",
+   "pt": "Marselha",
+   "fr": "Marseille",
+   "de": "Marseille"
+  },
+  "emporion": {
+   "q": "Q93335904",
+   "km": 0.2,
+   "img": null,
+   "pt": null,
+   "fr": "Emporion",
+   "de": null
+  },
+  "cadiz": {
+   "q": "Q15682",
+   "km": 0.6,
+   "img": "Cadiz aerea.jpg",
+   "pt": "Cádis",
+   "fr": "Cadix",
+   "de": "Cádiz"
+  },
+  "carthago-nova": {
+   "q": "Q162615",
+   "km": 0.2,
+   "img": "Panoramica de Cartagena desde el Castillo de San Julián (27126393499) (cropped).jpg",
+   "pt": "Cartagena",
+   "fr": "Carthagène",
+   "de": "Cartagena"
+  },
+  "tarraco": {
+   "q": "Q15088",
+   "km": 0.4,
+   "img": "E5320-Vista-de-Tarragona.jpg",
+   "pt": "Tarragona",
+   "fr": "Tarragone",
+   "de": "Tarragona"
+  },
+  "emerita-augusta": {
+   "q": "Q14323",
+   "km": 1,
+   "img": "Mérida. Mayor square. Badajoz. Extremadura. Spain (4923902587).jpg",
+   "pt": "Mérida",
+   "fr": "Mérida",
+   "de": "Mérida"
+  },
+  "italica": {
+   "q": "Q658893",
+   "km": 0.3,
+   "img": "Amphitheatre Italica, Spain.jpg",
+   "pt": "Itálica",
+   "fr": "Italica",
+   "de": "Italica"
+  },
+  "numantia": {
+   "q": "Q623407",
+   "km": 0.1,
+   "img": "Nunmancia 1.JPG",
+   "pt": "Numância",
+   "fr": "Numance",
+   "de": "Numantia"
+  },
+  "cordoba": {
+   "q": "Q5818",
+   "km": 1.2,
+   "img": "Centro Histórico, 16.9 -- 2023 -- Córdoba, España.jpg",
+   "pt": "Córdova",
+   "fr": "Cordoue",
+   "de": "Córdoba"
+  },
+  "toledo": {
+   "q": "Q5836",
+   "km": 1.3,
+   "img": "Toledo (37737041515).jpg",
+   "pt": "Toledo",
+   "fr": "Tolède",
+   "de": "Toledo"
+  },
+  "seville": {
+   "q": "Q8717",
+   "km": 0.3,
+   "img": "Sevilla Luft 120308.JPG",
+   "pt": "Sevilha",
+   "fr": "Séville",
+   "de": "Sevilla"
+  },
+  "granada": {
+   "q": "Q8810",
+   "km": 0.6,
+   "img": "\"Der Blick von der Alhambra auf Granada ist einfach atemberaubend\". 01.jpg",
+   "pt": "Granada",
+   "fr": "Grenade",
+   "de": "Granada"
+  },
+  "paris": {
+   "q": "Q90",
+   "km": 0.6,
+   "img": "La Tour Eiffel vue de la Tour Saint-Jacques, Paris août 2014 (2).jpg",
+   "pt": "Paris",
+   "fr": "Paris",
+   "de": "Paris"
+  },
+  "lyon": {
+   "q": "Q456",
+   "km": 1.4,
+   "img": "01. Panorama de Lyon pris depuis le toit de la Basilique de Fourvière.jpg",
+   "pt": "Lyon",
+   "fr": "Lyon",
+   "de": "Lyon"
+  },
+  "nimes": {
+   "q": "Q42807",
+   "km": 0.1,
+   "img": "Nîmes, Centre ville.jpg",
+   "pt": "Nîmes",
+   "fr": "Nîmes",
+   "de": "Nîmes"
+  },
+  "arles": {
+   "q": "Q48292",
+   "km": 0.1,
+   "img": "2360.Blick vom Ufer der Rhone auf Arles-Provence.JPG",
+   "pt": "Arles",
+   "fr": "Arles",
+   "de": "Arles"
+  },
+  "trier": {
+   "q": "Q3138",
+   "km": 0.1,
+   "img": "Trier 126x.jpg",
+   "pt": "Tréveris",
+   "fr": "Trèves",
+   "de": "Trier"
+  },
+  "cologne": {
+   "q": "Q365",
+   "km": 0.5,
+   "img": "Stadtbild Köln (50MP).jpg",
+   "pt": "Colónia",
+   "fr": "Cologne",
+   "de": "Köln"
+  },
+  "london": {
+   "q": "Q84",
+   "km": 2.8,
+   "img": "London Skyline (125508655).jpeg",
+   "pt": "Londres",
+   "fr": "Londres",
+   "de": "London"
+  },
+  "york": {
+   "q": "Q42462",
+   "km": 1.3,
+   "img": "York (Aerial view).jpg",
+   "pt": "Iorque",
+   "fr": "York",
+   "de": "York"
+  },
+  "bibracte": {
+   "q": "Q650053",
+   "km": 0.2,
+   "img": "Bibracte (Mont Beuvray) 17.jpg",
+   "pt": "Bibracte",
+   "fr": "Bibracte",
+   "de": "Bibracte"
+  },
+  "alesia": {
+   "q": "Q835966",
+   "km": 0.2,
+   "img": "Vue aérienne vestiges Alésia.jpg",
+   "pt": "Alésia",
+   "fr": "site archéologique d'Alésia",
+   "de": "Alesia"
+  },
+  "manching": {
+   "q": "Q252036",
+   "km": 0.1,
+   "img": "Manching Friedenskirche Sued.JPG",
+   "pt": "Manching",
+   "fr": "Manching",
+   "de": "Manching"
+  },
+  "aachen": {
+   "q": "Q1017",
+   "km": 0.1,
+   "img": "Aachen Germany Imperial-Cathedral-01.jpg",
+   "pt": "Aachen",
+   "fr": "Aix-la-Chapelle",
+   "de": "Aachen"
+  },
+  "aquincum": {
+   "q": "Q623345",
+   "km": 2.5,
+   "img": "Polgárváros1.jpg",
+   "pt": "Aquincum",
+   "fr": "Aquincum",
+   "de": "Aquincum"
+  },
+  "sirmium": {
+   "q": "Q833060",
+   "km": 0.2,
+   "img": "Sirmium, Imperial Palace.jpg",
+   "pt": "Sirmium",
+   "fr": "Sirmium",
+   "de": "Sirmium"
+  },
+  "birka": {
+   "q": "Q208177",
+   "km": 0.2,
+   "img": "BirkaExcavation1.png",
+   "pt": "Birka",
+   "fr": "Birka",
+   "de": "Birka"
+  },
+  "hedeby": {
+   "q": "Q165414",
+   "km": 0,
+   "img": "Archäologisches Bodendenkmal Haithabu in der Gemeinde Busdorf im Kreis Schleswig-Flensburg in Schleswig-Holstein B1.JPG",
+   "pt": "Hedeby",
+   "fr": "Hedeby",
+   "de": "Haithabu"
+  },
+  "novgorod": {
+   "q": "Q2235",
+   "km": 0.1,
+   "img": "Veliky Novgorod montage (2015).png",
+   "pt": "Veliky Novgorod",
+   "fr": "Novgorod",
+   "de": "Weliki Nowgorod"
+  },
+  "kyiv": {
+   "q": "Q1899",
+   "km": 0.7,
+   "img": "Kyiv (234807751).jpeg",
+   "pt": "Kiev",
+   "fr": "Kiev",
+   "de": "Kiew"
+  },
+  "talianki": {
+   "q": "Q7679481",
+   "km": 0.5,
+   "img": "Talianki (Trypillian city).jpg",
+   "pt": null,
+   "fr": "Talianki",
+   "de": null
+  },
+  "chersonesos": {
+   "q": "Q638445",
+   "km": 0.2,
+   "img": "Chersonesos ruins.jpg",
+   "pt": "Quersoneso",
+   "fr": "Chersonèse",
+   "de": "Chersones"
+  },
+  "krakow": {
+   "q": "Q31487",
+   "km": 0,
+   "img": "Zamek Królewski na Wawelu (1).jpg",
+   "pt": "Cracóvia",
+   "fr": "Cracovie",
+   "de": "Krakau"
+  },
+  "prague": {
+   "q": "Q1085",
+   "km": 0.1,
+   "img": "Petřín Tower View IMG 3020.JPG",
+   "pt": "Praga",
+   "fr": "Prague",
+   "de": "Prag"
+  },
+  "eridu": {
+   "q": "Q210065",
+   "km": 1.1,
+   "img": null,
+   "pt": "Eridu",
+   "fr": "Eridu",
+   "de": "Eridu"
+  },
+  "uruk": {
+   "q": "Q168518",
+   "km": 0.2,
+   "img": "Part of front of Inanna temple of Kara Indasch from Uruk Vorderasiatisches Museum Berlin.jpg",
+   "pt": "Uruque",
+   "fr": "Uruk",
+   "de": "Uruk"
+  },
+  "ur": {
+   "q": "Q5699",
+   "km": 0.2,
+   "img": "Ur-Nassiriyah.jpg",
+   "pt": "Ur",
+   "fr": "Ur",
+   "de": "Ur"
+  },
+  "girsu": {
+   "q": "Q853946",
+   "km": 1.2,
+   "img": "Basse Mesopotamie DA.PNG",
+   "pt": "Girsu",
+   "fr": "Girsu",
+   "de": "Girsu"
+  },
+  "kish": {
+   "q": "Q132272",
+   "km": 0.1,
+   "img": "Babilonia durante la dinastía Casitas Siglo XIII adC ES.svg",
+   "pt": "Quis",
+   "fr": "Kish",
+   "de": "Kiš"
+  },
+  "nippur": {
+   "q": "Q188395",
+   "km": 0.1,
+   "img": "Ruins from a temple in Naffur.jpg",
+   "pt": "Nippur",
+   "fr": "Nippur",
+   "de": "Nippur"
+  },
+  "babylon": {
+   "q": "Q5684",
+   "km": 0.1,
+   "img": "DSC 0658-Recovered.jpg",
+   "pt": "Babilónia",
+   "fr": "Babylone",
+   "de": "Babylon"
+  },
+  "nineveh": {
+   "q": "Q5680",
+   "km": 0.9,
+   "img": "Nineveh mashki gate from west.JPG",
+   "pt": "Nínive",
+   "fr": "Ninive",
+   "de": "Ninive"
+  },
+  "assur": {
+   "q": "Q200200",
+   "km": 0.1,
+   "img": "Ashur (Qal'at Sherqat)-115188.jpg",
+   "pt": "Assur",
+   "fr": "Assur",
+   "de": "Aššur"
+  },
+  "nimrud": {
+   "q": "Q237614",
+   "km": 0,
+   "img": "Nimrud 081119-F-5855M-033.jpg",
+   "pt": "Nimrud",
+   "fr": "Nimroud",
+   "de": "Nimrud"
+  },
+  "mari": {
+   "q": "Q244762",
+   "km": 0.1,
+   "img": "Mari-Zimri Lim Palace.jpg",
+   "pt": "Mari",
+   "fr": "Mari",
+   "de": "Mari"
+  },
+  "erbil": {
+   "q": "Q132754",
+   "km": 0,
+   "img": "Citadel (old city) of Hewlêr (Erbil).jpg",
+   "pt": "Arbil",
+   "fr": "Erbil",
+   "de": "Erbil"
+  },
+  "hatra": {
+   "q": "Q466614",
+   "km": 0,
+   "img": "Hatra ruins.jpg",
+   "pt": "Hatra",
+   "fr": "Hatra",
+   "de": "Hatra"
+  },
+  "dura-europos": {
+   "q": "Q464266",
+   "km": 0,
+   "img": "Aerial view of Dura in late 1930s.jpg",
+   "pt": "Dura Europos",
+   "fr": "Doura Europos",
+   "de": "Dura Europos"
+  },
+  "ctesiphon": {
+   "q": "Q192541",
+   "km": 0,
+   "img": "Ctesiphon.jpg",
+   "pt": "Ctesifonte",
+   "fr": "Ctésiphon",
+   "de": "Seleukia-Ktesiphon"
+  },
+  "seleucia-tigris": {
+   "q": "Q1136681",
+   "km": 4.1,
+   "img": "Karte Seleucia Ktesiphon-it.png",
+   "pt": "Selêucia do Tigre",
+   "fr": "Séleucie du Tigre",
+   "de": null
+  },
+  "baghdad": {
+   "q": "Q1530",
+   "km": 2.8,
+   "img": null,
+   "pt": "Bagdá",
+   "fr": "Bagdad",
+   "de": "Bagdad"
+  },
+  "samarra": {
+   "q": "Q170047",
+   "km": 0.9,
+   "img": "The spiral minaret in Samarra.jpg",
+   "pt": "Samarra",
+   "fr": "Samarra",
+   "de": "Samarra"
+  },
+  "nisibis": {
+   "q": "Q1553052",
+   "km": 0.9,
+   "img": "Nusaybin364.jpg",
+   "pt": "Nusaybin",
+   "fr": "Nusaybin",
+   "de": "Nusaybin"
+  },
+  "edessa": {
+   "q": "Q1190403",
+   "km": 3.4,
+   "img": "Urfa Castle 01.jpg",
+   "pt": "Edessa",
+   "fr": "Édesse",
+   "de": null
+  },
+  "harran": {
+   "q": "Q199547",
+   "km": 0.8,
+   "img": "Harran beehive houses (2).JPG",
+   "pt": "Harã",
+   "fr": "Harran",
+   "de": "Harran"
+  },
+  "ebla": {
+   "q": "Q5743",
+   "km": 0.1,
+   "img": "Ebla.jpg",
+   "pt": "Ebla",
+   "fr": "Ebla",
+   "de": "Ebla"
+  },
+  "ugarit": {
+   "q": "Q191369",
+   "km": 0.3,
+   "img": "Ugarit Corbel.jpg",
+   "pt": "Ugarit",
+   "fr": "Ougarit",
+   "de": "Ugarit"
+  },
+  "byblos": {
+   "q": "Q173532",
+   "km": 0.1,
+   "img": "Byblos Libanon 2003.JPG",
+   "pt": "Biblos",
+   "fr": "Byblos",
+   "de": "Byblos"
+  },
+  "tyre": {
+   "q": "Q82070",
+   "km": 0.6,
+   "img": "SubmergedEgyptianHarbour TyreSour Lebanon RomanDeckert04112019.jpg",
+   "pt": "Tiro",
+   "fr": "Tyr",
+   "de": "Tyros"
+  },
+  "sidon": {
+   "q": "Q163490",
+   "km": 0.5,
+   "img": "SidonNewCity.jpg",
+   "pt": "Sídon",
+   "fr": "Sidon",
+   "de": "Sidon"
+  },
+  "jericho": {
+   "q": "Q5687",
+   "km": 2.4,
+   "img": "Jerycho-panorama.jpg",
+   "pt": "Jericó",
+   "fr": "Jéricho",
+   "de": "Jericho"
+  },
+  "jerusalem": {
+   "q": "Q1218",
+   "km": 0.3,
+   "img": "Dome of the Rock seen from the Mount of Olives (12395649153) (cropped).jpg",
+   "pt": "Jerusalém",
+   "fr": "Jérusalem",
+   "de": "Jerusalem"
+  },
+  "megiddo": {
+   "q": "Q951336",
+   "km": 0.7,
+   "img": "KibbutzMeggido.JPG",
+   "pt": "Megiddo",
+   "fr": "Megiddo",
+   "de": null
+  },
+  "damascus": {
+   "q": "Q3766",
+   "km": 1.3,
+   "img": "Damascus coll.jpg",
+   "pt": "Damasco",
+   "fr": "Damas",
+   "de": "Damaskus"
+  },
+  "aleppo": {
+   "q": "Q41183",
+   "km": 0.2,
+   "img": "Aleppo, View of the city, Syria.jpg",
+   "pt": "Alepo",
+   "fr": "Alep",
+   "de": "Aleppo"
+  },
+  "antioch": {
+   "q": "Q80561",
+   "km": 0.1,
+   "img": "Antakya - 2011-04-10.jpg",
+   "pt": "Antáquia",
+   "fr": "Antakya",
+   "de": "Antakya"
+  },
+  "palmyra": {
+   "q": "Q5747",
+   "km": 1,
+   "img": "Palmira al capvespre (2495033007).jpg",
+   "pt": "Palmira",
+   "fr": "Palmyre",
+   "de": "Palmyra"
+  },
+  "petra": {
+   "q": "Q5788",
+   "km": 0,
+   "img": "The Treasury, Petra, Jordan5.jpg",
+   "pt": "Petra",
+   "fr": "Pétra",
+   "de": "Petra"
+  },
+  "caesarea-maritima": {
+   "q": "Q319242",
+   "km": 0.1,
+   "img": "קיסריה העתיקה.jpg",
+   "pt": "Cesareia Marítima",
+   "fr": "Césarée",
+   "de": "Caesarea Maritima"
+  },
+  "gerasa": {
+   "q": "Q31565",
+   "km": 1,
+   "img": "Jerash City.jpg",
+   "pt": "Gérasa",
+   "fr": "Jerash",
+   "de": "Jarash"
+  },
+  "baalbek": {
+   "q": "Q178835",
+   "km": 1,
+   "img": "Temple of Bacchus.jpg",
+   "pt": "Baalbek",
+   "fr": "Baalbek",
+   "de": "Baalbek"
+  },
+  "catalhoyuk": {
+   "q": "Q192522",
+   "km": 0.1,
+   "img": "CatalHoyukSouthArea.JPG",
+   "pt": "Çatalhüyük",
+   "fr": "Çatal Höyük",
+   "de": "Çatalhöyük"
+  },
+  "hattusa": {
+   "q": "Q181007",
+   "km": 0,
+   "img": "Lion Gate, Hattusa 13 (cropped).jpg",
+   "pt": "Hattusa",
+   "fr": "Hattusa",
+   "de": "Hattuša"
+  },
+  "troy": {
+   "q": "Q22647",
+   "km": 0.1,
+   "img": "Walls of Troy (2).jpg",
+   "pt": "Troia",
+   "fr": "Troie",
+   "de": "Troja"
+  },
+  "gordion": {
+   "q": "Q542854",
+   "km": 0.1,
+   "img": "Ruins of Gordion 3.JPG",
+   "pt": null,
+   "fr": "Gordion",
+   "de": "Gordion"
+  },
+  "sardis": {
+   "q": "Q232615",
+   "km": 0,
+   "img": "The Bath-Gymnasium complex at Sardis, late 2nd - early 3rd century AD, Sardis, Turkey (17098680002).jpg",
+   "pt": "Sárdis",
+   "fr": "Sardes",
+   "de": "Sardes"
+  },
+  "ephesus": {
+   "q": "Q47611",
+   "km": 0,
+   "img": "Ephesus Celsus Library Façade.jpg",
+   "pt": "Éfeso",
+   "fr": "Éphèse",
+   "de": "Ephesos"
+  },
+  "miletus": {
+   "q": "Q169460",
+   "km": 0.2,
+   "img": "The Theater of Miletus.jpg",
+   "pt": "Mileto",
+   "fr": "Milet",
+   "de": "Milet"
+  },
+  "pergamon": {
+   "q": "Q18986",
+   "km": 0.3,
+   "img": "Temple of Trajan, Pergamon 01.jpg",
+   "pt": "Pérgamo",
+   "fr": "Pergame",
+   "de": "Pergamon"
+  },
+  "halicarnassus": {
+   "q": "Q5843680",
+   "km": 0,
+   "img": "The ruins of the Mausoleum at Halicarnassus.jpg",
+   "pt": "Halicarnasso",
+   "fr": "Halicarnasse",
+   "de": "Halikarnassos"
+  },
+  "ani": {
+   "q": "Q546010",
+   "km": 0.1,
+   "img": "Ani Archeological Site, March 2020 1.jpg",
+   "pt": "Ani",
+   "fr": "Ani",
+   "de": "Ani"
+  },
+  "susa": {
+   "q": "Q180773",
+   "km": 0.1,
+   "img": "The Apadana, a large hypostyle room of 36 columns in the Palace of Darius, Susa, capital of Elam and of the Achaemenid Empire, Iran (46950284624).jpg",
+   "pt": "Susa",
+   "fr": "Suse",
+   "de": "Susa"
+  },
+  "persepolis": {
+   "q": "Q129072",
+   "km": 0,
+   "img": "Gate of All Nations, Persepolis.jpg",
+   "pt": "Persépolis",
+   "fr": "Persépolis",
+   "de": "Persepolis"
+  },
+  "pasargadae": {
+   "q": "Q230025",
+   "km": 1.3,
+   "img": "Pasargadae, Marv Dasht, near Shiraz - 4-8-2013.jpg",
+   "pt": "Pasárgada",
+   "fr": "Pasargades",
+   "de": "Pasargadae"
+  },
+  "ecbatana": {
+   "q": "Q696193",
+   "km": 0.1,
+   "img": "Excavations in Ecbatana.jpg",
+   "pt": "Ecbátana",
+   "fr": "Ecbatane",
+   "de": "Ekbatana"
+  },
+  "isfahan": {
+   "q": "Q42053",
+   "km": 1.9,
+   "img": "Naghshe jahan 01.jpg",
+   "pt": "Isfahan",
+   "fr": "Ispahan",
+   "de": "Isfahan"
+  },
+  "shiraz": {
+   "q": "Q6397066",
+   "km": 1.3,
+   "img": "Darvaze Ghoran11.jpg",
+   "pt": "Xiraz",
+   "fr": "Chiraz",
+   "de": "Schiras"
+  },
+  "tabriz": {
+   "q": "Q80053",
+   "km": 0.8,
+   "img": "Panorama of Tabriz.jpg",
+   "pt": "Tabriz",
+   "fr": "Tabriz",
+   "de": "Täbris"
+  },
+  "nishapur": {
+   "q": "Q131350",
+   "km": 2.6,
+   "img": "Nishapur Panorama at north view.jpg",
+   "pt": "Nishapur",
+   "fr": "Nishapur",
+   "de": "Nischapur"
+  },
+  "mecca": {
+   "q": "Q5806",
+   "km": 0.1,
+   "img": "Makkah Montage.jpg",
+   "pt": "Meca",
+   "fr": "La Mecque",
+   "de": "Mekka"
+  },
+  "medina": {
+   "q": "Q35484",
+   "km": 0.3,
+   "img": "Madeena masjid nabavi 12122008230.jpg",
+   "pt": "Medina",
+   "fr": "Médine",
+   "de": "Medina"
+  },
+  "marib": {
+   "q": "Q335478",
+   "km": 4.1,
+   "img": "MaribCity001.jpg",
+   "pt": "Ma'rib",
+   "fr": "Marib",
+   "de": "Ma'rib"
+  },
+  "sanaa": {
+   "q": "Q2471",
+   "km": 1.1,
+   "img": "San'a03 flickr.jpg",
+   "pt": "Sana",
+   "fr": "Sanaa",
+   "de": "Sanaa"
+  }
+ }
+}

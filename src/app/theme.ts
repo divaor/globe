@@ -18,6 +18,8 @@ export interface Theme {
   labelHalo: string;
   labelMuted: string;
   sea: string;
+  /** Island names (v0.76.0): a warm colour of their own, so they read as neither a country nor a sea. */
+  island: string;
   city: string;
   capital: string;
   /** Lines between states and provinces, and their names. */
@@ -46,6 +48,7 @@ export const THEMES: Record<'dark' | 'light', Theme> = {
     labelHalo: 'rgba(5,14,30,0.82)',
     labelMuted: '#cfe3ff',
     sea: 'rgba(170,215,255,0.72)',
+    island: '#f3d9a4',
     city: '#ffffff',
     capital: '#ff5a5f',
     region: 'rgba(255,255,255,0.5)',
@@ -71,6 +74,7 @@ export const THEMES: Record<'dark' | 'light', Theme> = {
     labelHalo: 'rgba(255,255,255,0.88)',
     labelMuted: '#3b4a63',
     sea: 'rgba(30,80,140,0.62)',
+    island: '#7a5212',
     city: '#1d2433',
     capital: '#d6283a',
     region: 'rgba(70,60,50,0.42)',

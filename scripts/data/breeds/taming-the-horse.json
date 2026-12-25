@@ -1,0 +1,1940 @@
+{
+  "id": "taming-the-horse",
+  "name": {
+    "en": "Taming the horse",
+    "es": "La domesticación del caballo"
+  },
+  "icon": "🐎",
+  "era": "prehistory",
+  "region": {
+    "en": "The Eurasian steppe, Ice Age Europe and the Americas",
+    "es": "La estepa euroasiática, la Europa de la Edad de Hielo y América"
+  },
+  "start": "-36000",
+  "end": "2024-06-06",
+  "summary": {
+    "en": "People hunted and painted wild horses for tens of thousands of years before they tamed them. This story follows the evidence, from the cave walls of France to Botai, the Yamnaya kurgans and the Volga–Don steppe, and shows how ancient DNA overturned old ideas about where our horses came from, when people first rode them and how breeders changed their gaits and colours.",
+    "es": "La gente cazó y pintó caballos salvajes durante decenas de miles de años antes de domesticarlos. Esta historia sigue las pruebas, de las paredes de las cuevas de Francia a Botai, los kurganes yamnaya y la estepa del Volga y el Don, y muestra cómo el ADN antiguo derribó viejas ideas sobre de dónde vienen nuestros caballos, cuándo se montaron por primera vez y cómo los criadores cambiaron sus pasos y sus colores."
+  },
+  "camera": {
+    "lon": 40,
+    "lat": 45,
+    "zoom": 1.8
+  },
+  "sides": [
+    {
+      "id": "beringia",
+      "name": {
+        "en": "Horses cross into Asia over Beringia",
+        "es": "Los caballos pasan a Asia por Beringia"
+      },
+      "color": "#2e6f9e"
+    },
+    {
+      "id": "dom2",
+      "name": {
+        "en": "The spread of the DOM2 horse",
+        "es": "La expansión del caballo DOM2"
+      },
+      "color": "#8e5a2b"
+    },
+    {
+      "id": "gait",
+      "name": {
+        "en": "The gait gene sails to Iceland",
+        "es": "El gen del paso navega hasta Islandia"
+      },
+      "color": "#16a085"
+    }
+  ],
+  "steps": [
+    {
+      "date": "-36000",
+      "title": {
+        "en": "Horses on the cave walls",
+        "es": "Caballos en las paredes de las cuevas"
+      },
+      "text": {
+        "en": "In the Ice Age, wild horses grazed the cold steppes from Spain to Alaska. People hunted them, and across Ice Age art the horse is the animal they pictured most often.",
+        "es": "En la Edad de Hielo, los caballos salvajes pastaban en las estepas frías de España a Alaska. La gente los cazaba, y en todo el arte de la Edad de Hielo el caballo es el animal que más se representó."
+      },
+      "details": {
+        "en": "Wild horses (Equus ferus) were among the commonest large animals of the 'mammoth steppe', the dry, cold grassland that covered much of Ice Age Eurasia and North America. They were smaller and stockier than most horses today, with short, upright manes, and they lived in herds that followed the grass with the seasons. People ate their meat and used their hides, bones and sinews. They also made them into art. In the Chauvet Cave in southern France, painted about 36,000 years ago, four horse heads stand in a row on the Panel of the Horses, drawn in charcoal and shaded to give them depth. In the Vogelherd Cave in Germany, someone carved a tiny horse from mammoth ivory at about the same time. At Pech Merle, two horses were painted about 25,000 years ago with black spots on their coats. From Portugal to the Urals, the horse is the animal Ice Age artists drew, painted and carved more than any other.",
+        "es": "Los caballos salvajes (Equus ferus) estaban entre los grandes animales más comunes de la «estepa del mamut», el pastizal seco y frío que cubría gran parte de Eurasia y de Norteamérica en la Edad de Hielo. Eran más pequeños y robustos que la mayoría de los caballos actuales, con crines cortas y erguidas, y vivían en manadas que seguían el pasto según las estaciones. La gente comía su carne y usaba su piel, sus huesos y sus tendones. También los convirtió en arte. En la cueva de Chauvet, en el sur de Francia, pintada hace unos 36 000 años, cuatro cabezas de caballo se alinean en el Panel de los Caballos, dibujadas con carbón y sombreadas para darles volumen. En la cueva de Vogelherd, en Alemania, alguien talló por la misma época un caballito de marfil de mamut. En Pech Merle, hace unos 25 000 años, se pintaron dos caballos con manchas negras en el pelaje. De Portugal a los Urales, el caballo es el animal que los artistas de la Edad de Hielo dibujaron, pintaron y tallaron más que ningún otro."
+      },
+      "camera": {
+        "lon": 4.5,
+        "lat": 46.5,
+        "zoom": 4.6
+      },
+      "places": [
+        {
+          "id": "chauvet-cave",
+          "name": {
+            "en": "Chauvet Cave",
+            "es": "Cueva de Chauvet"
+          },
+          "at": [
+            4.4161,
+            44.3895
+          ],
+          "cat": "horse",
+          "type": "site",
+          "date": "-36000",
+          "place": {
+            "en": "Vallon-Pont-d'Arc, Ardèche, France",
+            "es": "Vallon-Pont-d'Arc, Ardèche, Francia"
+          },
+          "country": "FRA",
+          "text": {
+            "en": "A cave in southern France found in 1994, with some of the oldest known paintings: lions, mammoths, rhinos and the four horse heads of the Panel of the Horses, about 36,000 years old.",
+            "es": "Una cueva del sur de Francia hallada en 1994, con algunas de las pinturas más antiguas conocidas: leones, mamuts, rinocerontes y las cuatro cabezas de caballo del Panel de los Caballos, de unos 36 000 años."
+          },
+          "details": {
+            "en": "Three cavers, Jean-Marie Chauvet, Éliette Brunel and Christian Hillaire, found the cave on 18 December 1994. A rockfall had sealed its entrance tens of thousands of years ago, keeping the art and the bones of cave bears untouched. Radiocarbon dates show two periods of visits, the first between about 37,000 and 33,500 years ago. The horses are drawn in charcoal, their outlines scraped and shaded so that their heads seem to come out of the rock; one has its mouth open, as if neighing. The cave is closed to the public, and a full-size replica opened nearby in 2015.",
+            "es": "Tres espeleólogos, Jean-Marie Chauvet, Éliette Brunel y Christian Hillaire, hallaron la cueva el 18 de diciembre de 1994. Un derrumbe había sellado su entrada hace decenas de miles de años y conservó intactos el arte y los huesos de osos de las cavernas. Las dataciones por radiocarbono muestran dos épocas de visitas, la primera entre hace unos 37 000 y 33 500 años. Los caballos están dibujados con carbón, con los contornos raspados y sombreados para que sus cabezas parezcan salir de la roca; uno tiene la boca abierta, como si relinchara. La cueva está cerrada al público, y en 2015 se abrió cerca una réplica a tamaño real."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Found",
+                "es": "Hallazgo"
+              },
+              "value": {
+                "en": "18 December 1994",
+                "es": "18 de diciembre de 1994"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "Chauvet Cave",
+            "es": "Cueva de Chauvet"
+          },
+          "whs": 1426
+        },
+        {
+          "id": "vogelherd-horse",
+          "name": {
+            "en": "The Vogelherd horse",
+            "es": "El caballo de Vogelherd"
+          },
+          "at": [
+            10.1942,
+            48.5586
+          ],
+          "cat": "horse",
+          "type": "work",
+          "date": "-35000",
+          "by": {
+            "en": "An unknown Aurignacian carver",
+            "es": "Un tallador auriñaciense desconocido"
+          },
+          "place": {
+            "en": "Vogelherd Cave, Lone valley, Baden-Württemberg, Germany",
+            "es": "Cueva de Vogelherd, valle del Lone, Baden-Wurtemberg, Alemania"
+          },
+          "country": "DEU",
+          "text": {
+            "en": "A horse less than 5 cm long, carved from mammoth ivory some 35,000 years ago: one of the oldest figures of an animal ever found.",
+            "es": "Un caballo de menos de 5 cm de largo, tallado en marfil de mamut hace unos 35 000 años: una de las figuras de animales más antiguas que se han hallado."
+          },
+          "details": {
+            "en": "Gustav Riek dug the Vogelherd Cave in 1931 and found a group of small ivory figures, among them this horse with an arched neck, worn smooth as if it had been carried or handled for a long time. It belongs to the Aurignacian, the culture of the first modern humans in Europe. The figure is kept at the University of Tübingen's museum in Hohentübingen Castle. Since 2017 the caves of the Swabian Jura, where some of the oldest figurative art and musical instruments in the world were found, have been a World Heritage site.",
+            "es": "Gustav Riek excavó la cueva de Vogelherd en 1931 y halló un grupo de pequeñas figuras de marfil, entre ellas este caballo de cuello arqueado, gastado y liso como si alguien lo hubiera llevado o tocado durante mucho tiempo. Pertenece al Auriñaciense, la cultura de los primeros humanos modernos de Europa. La figura se guarda en el museo de la Universidad de Tubinga, en el castillo de Hohentübingen. Desde 2017 las cuevas del Jura de Suabia, donde se hallaron algunas de las obras de arte figurativo y de los instrumentos musicales más antiguos del mundo, son Patrimonio de la Humanidad."
+          },
+          "wiki": {
+            "en": "Vogelherd Cave",
+            "es": ""
+          },
+          "whs": 1527
+        },
+        {
+          "id": "pech-merle",
+          "name": {
+            "en": "Pech Merle",
+            "es": "Pech Merle"
+          },
+          "at": [
+            1.6447,
+            44.5075
+          ],
+          "cat": "horse",
+          "type": "site",
+          "date": "-25000",
+          "place": {
+            "en": "Cabrerets, Lot, France",
+            "es": "Cabrerets, Lot, Francia"
+          },
+          "country": "FRA",
+          "text": {
+            "en": "A cave in the Lot valley with the 'Spotted Horses', two horses covered in black dots and ringed by hand stencils, painted about 25,000 years ago.",
+            "es": "Una cueva del valle del Lot con los «Caballos moteados», dos caballos cubiertos de puntos negros y rodeados de manos en negativo, pintados hace unos 25 000 años."
+          },
+          "details": {
+            "en": "Local teenagers explored the cave in 1922 with the priest and prehistorian Amédée Lemozi. Its best-known panel, nearly four metres long, shows two horses back to back, their bodies and the space around them dotted with black spots, with hand stencils beside them. Radiocarbon dates the paint to about 25,000 years ago. For a long time many experts read the spots as symbols, since spotted horses were thought to be a product of later breeding. In 2011 ancient DNA showed that leopard-spotted horses already lived in Ice Age Europe, so the painters may have drawn what they saw.",
+            "es": "Unos adolescentes del lugar exploraron la cueva en 1922 con el sacerdote y prehistoriador Amédée Lemozi. Su panel más famoso, de casi cuatro metros de largo, muestra dos caballos de espaldas, con el cuerpo y el espacio que los rodea salpicados de manchas negras, junto a manos en negativo. El radiocarbono fecha la pintura hace unos 25 000 años. Durante mucho tiempo muchos expertos leyeron las manchas como símbolos, porque se creía que los caballos moteados eran fruto de la cría posterior. En 2011 el ADN antiguo mostró que ya vivían caballos de manchas de leopardo en la Europa de la Edad de Hielo, así que los pintores quizá dibujaron lo que veían."
+          },
+          "wiki": {
+            "en": "Pech Merle",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "-17000",
+      "title": {
+        "en": "Hunting the wild horse",
+        "es": "La caza del caballo salvaje"
+      },
+      "text": {
+        "en": "Late in the Ice Age, hunters ambushed herds of horses on their seasonal paths at places like the Rock of Solutré, and painted them at Lascaux and on the rocks of the Côa valley.",
+        "es": "A fines de la Edad de Hielo, los cazadores emboscaban manadas de caballos en sus rutas de cada estación, en lugares como la roca de Solutré, y los pintaban en Lascaux y en las rocas del valle del Côa."
+      },
+      "details": {
+        "en": "For the hunters of the last Ice Age, the horse was above all meat. Herds followed the same routes every year between winter and summer pastures, and people waited for them where the land made them easy to trap. Below the Rock of Solutré, in Burgundy, hunters killed horses for some 20,000 years and left the bones of tens of thousands of animals. In 1872 a novel by Adrien Arcelin, one of the site's first excavators, imagined whole herds being driven over the cliff. The picture stuck, but no bones lie at the foot of the cliff: the horses were trapped and killed in a hollow below the rock. About 17,000 years ago painters at Lascaux covered the walls with horses, more than any other animal, and in the Côa valley of Portugal hunters pecked horses, aurochs and ibex into the open-air rocks. These were wild animals, admired and eaten; nothing suggests anyone yet tried to keep them.",
+        "es": "Para los cazadores de la última Edad de Hielo, el caballo era ante todo carne. Las manadas seguían cada año las mismas rutas entre los pastos de invierno y de verano, y la gente las esperaba donde el terreno facilitaba atraparlas. Al pie de la roca de Solutré, en Borgoña, los cazadores mataron caballos durante unos 20 000 años y dejaron los huesos de decenas de miles de animales. En 1872, una novela de Adrien Arcelin, uno de los primeros excavadores del sitio, imaginó manadas enteras empujadas desde el acantilado. La imagen se impuso, pero al pie del acantilado no hay huesos: los caballos eran acorralados y muertos en una hondonada bajo la roca. Hace unos 17 000 años, los pintores de Lascaux llenaron las paredes de caballos, más que de ningún otro animal, y en el valle del Côa, en Portugal, los cazadores grabaron caballos, uros e íbices en rocas al aire libre. Eran animales salvajes, admirados y comidos; nada indica que alguien intentara todavía tenerlos."
+      },
+      "camera": {
+        "lon": -1,
+        "lat": 44,
+        "zoom": 4.4
+      },
+      "places": [
+        {
+          "id": "solutre",
+          "name": {
+            "en": "Rock of Solutré",
+            "es": "Roca de Solutré"
+          },
+          "at": [
+            4.7197,
+            46.2989
+          ],
+          "cat": "horse",
+          "type": "site",
+          "date": "-20000",
+          "place": {
+            "en": "Solutré-Pouilly, Saône-et-Loire, France",
+            "es": "Solutré-Pouilly, Saona y Loira, Francia"
+          },
+          "country": "FRA",
+          "text": {
+            "en": "A limestone ridge in Burgundy where Ice Age hunters killed horses for some 20,000 years; the bones of tens of thousands of animals lie below it. It gave its name to the Solutrean culture.",
+            "es": "Una cresta de caliza en Borgoña donde los cazadores de la Edad de Hielo mataron caballos durante unos 20 000 años; bajo ella yacen los huesos de decenas de miles de animales. Dio su nombre a la cultura solutrense."
+          },
+          "details": {
+            "en": "Digs since 1866 have uncovered a vast bed of horse bones below the rock. The horses were probably killed in spring and autumn, when the herds passed along the valley of the Saône. Adrien Arcelin, who dug here, wrote a novel in 1872 under the pen name Adrien Cranile, in which hunters drive horses off the cliff. The scene became famous, but later studies showed that the animals were trapped and killed in a hollow at the foot of the rock, about a hundred metres from the cliff. A museum at the site tells the story.",
+            "es": "Las excavaciones desde 1866 han sacado a la luz un enorme lecho de huesos de caballo bajo la roca. Los caballos probablemente se mataban en primavera y en otoño, cuando las manadas pasaban por el valle del Saona. Adrien Arcelin, que excavó aquí, escribió en 1872 una novela con el seudónimo de Adrien Cranile, en la que los cazadores empujan caballos desde el acantilado. La escena se hizo famosa, pero estudios posteriores mostraron que los animales eran acorralados y muertos en una hondonada al pie de la roca, a unos cien metros del acantilado. Un museo en el sitio cuenta la historia."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Legend",
+                "es": "Leyenda"
+              },
+              "value": {
+                "en": "Herds driven off the cliff (a novel of 1872)",
+                "es": "Manadas empujadas desde el acantilado (una novela de 1872)"
+              }
+            },
+            {
+              "label": {
+                "en": "Record",
+                "es": "Registro"
+              },
+              "value": {
+                "en": "Horses killed in a natural trap at the foot of the rock",
+                "es": "Caballos muertos en una trampa natural al pie de la roca"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "Rock of Solutré",
+            "es": ""
+          }
+        },
+        {
+          "id": "lascaux",
+          "name": {
+            "en": "Lascaux",
+            "es": "Lascaux"
+          },
+          "at": [
+            1.1675,
+            45.0542
+          ],
+          "cat": "horse",
+          "type": "site",
+          "date": "-17000",
+          "place": {
+            "en": "Montignac, Dordogne, France",
+            "es": "Montignac, Dordoña, Francia"
+          },
+          "country": "FRA",
+          "text": {
+            "en": "The cave called the 'Sistine Chapel of prehistory', painted about 17,000 years ago. Horses are its commonest animal, among them the small, round-bellied 'Chinese horses'.",
+            "es": "La cueva llamada la «Capilla Sixtina de la prehistoria», pintada hace unos 17 000 años. El caballo es su animal más frecuente, entre ellos los pequeños «caballos chinos» de vientre redondo."
+          },
+          "details": {
+            "en": "Four teenagers, led by Marcel Ravidat, found the cave in September 1940. Its walls hold some 600 paintings and about 1,500 engravings; horses outnumber every other animal, alongside aurochs, deer and bison. Some have the thick coats and short legs of steppe horses, and one falls upside down, perhaps fleeing a trap. Visitors' breath and lights harmed the paintings, and the cave was closed in 1963; replicas let the public see it today.",
+            "es": "Cuatro adolescentes, guiados por Marcel Ravidat, hallaron la cueva en septiembre de 1940. Sus paredes tienen unas 600 pinturas y cerca de 1500 grabados; los caballos superan a cualquier otro animal, junto a uros, ciervos y bisontes. Algunos tienen el pelaje espeso y las patas cortas de los caballos de estepa, y uno cae patas arriba, quizá huyendo de una trampa. El aliento y las luces de los visitantes dañaron las pinturas, y la cueva se cerró en 1963; hoy el público la conoce por réplicas."
+          },
+          "wiki": {
+            "en": "Lascaux",
+            "es": "Cueva de Lascaux"
+          },
+          "whs": 85
+        },
+        {
+          "id": "coa-valley-rock-art",
+          "name": {
+            "en": "Côa Valley rock art",
+            "es": "Arte rupestre del valle del Côa"
+          },
+          "at": [
+            -7.1394,
+            41.0803
+          ],
+          "cat": "horse",
+          "type": "site",
+          "date": "-25000",
+          "place": {
+            "en": "Côa valley, Vila Nova de Foz Côa, Portugal",
+            "es": "Valle del Côa, Vila Nova de Foz Côa, Portugal"
+          },
+          "country": "PRT",
+          "text": {
+            "en": "Hundreds of figures engraved on open-air rocks along the Côa river, many of them horses, made between about 25,000 and 10,000 years ago and saved from a dam in 1995.",
+            "es": "Cientos de figuras grabadas en rocas al aire libre a lo largo del río Côa, muchas de ellas caballos, hechas entre hace unos 25 000 y 10 000 años y salvadas de una represa en 1995."
+          },
+          "details": {
+            "en": "Most Ice Age art survives in caves, but in the valley of the Côa, in northern Portugal, people engraved horses, aurochs and ibex on schist rocks in the open air. The engravings came to light during work on a dam in the early 1990s. After a national campaign under the slogan 'the engravings can't swim', the government stopped the dam in 1995, and the valley became a World Heritage site in 1998. Some horses are drawn with several heads, perhaps to show them moving.",
+            "es": "Casi todo el arte de la Edad de Hielo sobrevive en cuevas, pero en el valle del Côa, en el norte de Portugal, la gente grabó caballos, uros e íbices en rocas de esquisto al aire libre. Los grabados salieron a la luz durante las obras de una represa a principios de la década de 1990. Tras una campaña nacional con el lema «los grabados no saben nadar», el gobierno detuvo la represa en 1995, y el valle fue declarado Patrimonio de la Humanidad en 1998. Algunos caballos tienen varias cabezas, quizá para mostrarlos en movimiento."
+          },
+          "wiki": { "en": "Prehistoric Rock Art Sites in the Côa Valley and Siega Verde", "es": "" },
+          "whs": 866
+        }
+      ]
+    },
+    {
+      "date": "-12000",
+      "title": {
+        "en": "Gone from the Americas",
+        "es": "Desaparecidos de América"
+      },
+      "text": {
+        "en": "Horses evolved in North America and crossed into Asia over the Bering land bridge. As the Ice Age ended they died out in the Americas, and did not return until 1493.",
+        "es": "Los caballos evolucionaron en Norteamérica y pasaron a Asia por el puente de Beringia. Al terminar la Edad de Hielo se extinguieron en América, y no volvieron hasta 1493."
+      },
+      "details": {
+        "en": "The horse family is American. Fossils trace it over more than 50 million years, from small forest browsers with several toes to the one-toed grazers of the genus Equus, which appeared in North America about four million years ago. Again and again horses crossed the Bering land bridge, when low seas joined Alaska and Siberia, and spread across Eurasia and Africa as horses, asses and zebras. In 2013 a leg bone frozen at Thistle Creek in the Yukon for some 700,000 years yielded the oldest genome read until then. Then, at the end of the last Ice Age, between about 13,000 and 11,000 years ago, horses vanished from the Americas with the mammoths and many other large animals, as the climate warmed, grassland turned to shrub and forest, and human hunters spread. Traces of horse DNA in Yukon soils suggest a few lingered for thousands of years more. The next horses to set foot in the Americas came on Columbus's ships.",
+        "es": "La familia del caballo es americana. Los fósiles la siguen durante más de 50 millones de años, desde pequeños ramoneadores del bosque con varios dedos hasta los pastadores de un solo dedo del género Equus, que aparecieron en Norteamérica hace unos cuatro millones de años. Una y otra vez los caballos cruzaron el puente de Beringia, cuando el mar bajo unía Alaska y Siberia, y se extendieron por Eurasia y África como caballos, asnos y cebras. En 2013, un hueso de pata congelado durante unos 700 000 años en Thistle Creek, en el Yukón, dio el genoma más antiguo leído hasta entonces. Luego, al final de la última Edad de Hielo, entre hace unos 13 000 y 11 000 años, los caballos desaparecieron de América junto con los mamuts y muchos otros grandes animales, mientras el clima se calentaba, el pastizal se volvía matorral y bosque, y los cazadores humanos se expandían. Rastros de ADN de caballo en suelos del Yukón sugieren que algunos resistieron miles de años más. Los siguientes caballos que pisaron América llegaron en los barcos de Colón."
+      },
+      "camera": {
+        "lon": -140,
+        "lat": 55,
+        "zoom": 2.4
+      },
+      "moves": [
+        {
+          "side": "beringia",
+          "by": "land",
+          "icon": "🐎",
+          "label": {
+            "en": "Horses cross Beringia into Asia",
+            "es": "Los caballos cruzan Beringia hacia Asia"
+          },
+          "path": [
+            [
+              -114.95,
+              42.79
+            ],
+            [
+              -122,
+              50
+            ],
+            [
+              -132,
+              58
+            ],
+            [
+              -140,
+              63
+            ],
+            [
+              -152,
+              65.5
+            ],
+            [
+              -162,
+              66
+            ],
+            [
+              -170,
+              65.8
+            ],
+            [
+              -178,
+              66.2
+            ],
+            [
+              172,
+              66
+            ],
+            [
+              160,
+              65
+            ],
+            [
+              145,
+              63
+            ],
+            [
+              130,
+              62
+            ]
+          ]
+        }
+      ],
+      "places": [
+        {
+          "id": "hagerman-horse",
+          "name": {
+            "en": "The Hagerman horse",
+            "es": "El caballo de Hagerman"
+          },
+          "at": [
+            -114.9454,
+            42.7903
+          ],
+          "cat": "horse",
+          "type": "site",
+          "date": "-3500000",
+          "place": {
+            "en": "Hagerman Fossil Beds, Idaho, United States",
+            "es": "Yacimientos fósiles de Hagerman, Idaho, Estados Unidos"
+          },
+          "country": "USA",
+          "text": {
+            "en": "Equus simplicidens, one of the oldest members of the horse genus, lived in Idaho about 3.5 million years ago. A quarry here gave the remains of some 200 animals.",
+            "es": "Equus simplicidens, uno de los miembros más antiguos del género del caballo, vivió en Idaho hace unos 3,5 millones de años. Una cantera de aquí dio los restos de unos 200 animales."
+          },
+          "details": {
+            "en": "A rancher, Elmer Cook, showed the bones to a geologist in 1928, and the Smithsonian Institution dug the 'Horse Quarry' from 1929, taking out several complete skeletons. The Hagerman horse was a sturdy animal about the size of a small modern horse, and many scientists think it looked rather like a zebra, to which it may have been close. It is Idaho's state fossil, and the site became a national monument in 1988.",
+            "es": "Un ganadero, Elmer Cook, mostró los huesos a un geólogo en 1928, y la Institución Smithsonian excavó la «Cantera del Caballo» desde 1929 y sacó varios esqueletos completos. El caballo de Hagerman era un animal robusto, del tamaño de un caballo moderno pequeño, y muchos científicos creen que se parecía bastante a una cebra, con la que quizá estaba emparentado. Es el fósil oficial del estado de Idaho, y el sitio se convirtió en monumento nacional en 1988."
+          },
+          "wiki": {
+            "en": "Hagerman horse",
+            "es": ""
+          }
+        },
+        {
+          "id": "thistle-creek-horse",
+          "name": {
+            "en": "The Thistle Creek horse",
+            "es": "El caballo de Thistle Creek"
+          },
+          "at": [
+            -139.48,
+            63.06
+          ],
+          "cat": "horse",
+          "type": "site",
+          "date": "-700000",
+          "place": {
+            "en": "Thistle Creek, Yukon, Canada",
+            "es": "Thistle Creek, Yukón, Canadá"
+          },
+          "country": "CAN",
+          "text": {
+            "en": "A horse leg bone kept frozen in Yukon permafrost for 560,000–780,000 years. Its genome, read in 2013, was the oldest ever sequenced at the time.",
+            "es": "Un hueso de pata de caballo conservado en el permafrost del Yukón durante 560 000 a 780 000 años. Su genoma, leído en 2013, fue el más antiguo secuenciado hasta entonces."
+          },
+          "details": {
+            "en": "The bone came from frozen ground in the Klondike gold fields. Ludovic Orlando, Eske Willerslev and their team in Copenhagen pieced its DNA together and compared it with the genomes of a 43,000-year-old horse, modern breeds, a Przewalski's horse and a donkey. They found that the ancestor of all horses, asses and zebras lived about 4–4.5 million years ago, twice as long ago as thought, and that Przewalski's horse split from the line of domestic horses about 38,000–72,000 years ago.",
+            "es": "El hueso salió de la tierra helada de los yacimientos de oro del Klondike. Ludovic Orlando, Eske Willerslev y su equipo en Copenhague reconstruyeron su ADN y lo compararon con los genomas de un caballo de hace 43 000 años, razas modernas, un caballo de Przewalski y un burro. Hallaron que el ancestro de todos los caballos, asnos y cebras vivió hace unos 4 a 4,5 millones de años, el doble de lo que se pensaba, y que el caballo de Przewalski se separó del linaje de los caballos domésticos hace unos 38 000 a 72 000 años."
+          },
+          "wiki": { "en": "Evolution of the horse", "es": "" }
+        },
+        {
+          "id": "beringia",
+          "name": {
+            "en": "The Bering land bridge",
+            "es": "El puente de Beringia"
+          },
+          "at": [
+            -170,
+            65.5
+          ],
+          "cat": "horse",
+          "type": "place",
+          "date": "-20000",
+          "place": {
+            "en": "The Bering Strait, between Alaska and Chukotka",
+            "es": "El estrecho de Bering, entre Alaska y Chukotka"
+          },
+          "text": {
+            "en": "When ice ages lowered the seas, a wide plain joined Siberia and Alaska. Horses crossed it from America into Asia many times, and some crossed back.",
+            "es": "Cuando las glaciaciones bajaban el nivel del mar, una amplia llanura unía Siberia y Alaska. Los caballos la cruzaron muchas veces de América a Asia, y algunos volvieron."
+          },
+          "details": {
+            "en": "Beringia was a land of cold, dry grass, home to mammoths, bison, lions and horses. Studies of ancient horse DNA show that horses moved across it in both directions during the Ice Ages, mixing the herds of the two continents. People crossed it too, into the Americas. The bridge flooded for the last time about 11,000 years ago, and the Bering Strait has divided Asia from America ever since.",
+            "es": "Beringia era una tierra de pasto frío y seco, hogar de mamuts, bisontes, leones y caballos. Los estudios de ADN de caballos antiguos muestran que los caballos la cruzaron en ambos sentidos durante las glaciaciones y mezclaron las manadas de los dos continentes. También la cruzó la gente, hacia América. El puente se inundó por última vez hace unos 11 000 años, y desde entonces el estrecho de Bering separa Asia de América."
+          },
+          "wiki": { "en": "Beringia", "es": "" }
+        },
+        {
+          "id": "yukon-sediment-dna",
+          "name": {
+            "en": "The last horses of the Yukon",
+            "es": "Los últimos caballos del Yukón"
+          },
+          "at": [
+            -139.4319,
+            64.06
+          ],
+          "cat": "horse",
+          "type": "work",
+          "date": "2021-12-08",
+          "by": {
+            "en": "Tyler Murchie, Hendrik Poinar and colleagues",
+            "es": "Tyler Murchie, Hendrik Poinar y colegas"
+          },
+          "place": {
+            "en": "Klondike, near Dawson City, Yukon, Canada",
+            "es": "Klondike, cerca de Dawson City, Yukón, Canadá"
+          },
+          "country": "CAN",
+          "text": {
+            "en": "A 2021 study of DNA in frozen Klondike soils suggested that horses and mammoths lived on in the Yukon thousands of years after their last known bones, perhaps until about 5,000 years ago.",
+            "es": "Un estudio de 2021 del ADN en suelos helados del Klondike sugirió que los caballos y los mamuts sobrevivieron en el Yukón miles de años después de sus últimos huesos conocidos, quizá hasta hace unos 5000 años."
+          },
+          "details": {
+            "en": "Murchie, Poinar and colleagues at McMaster University drilled frozen silt near Dawson City and read the scraps of DNA left by plants and animals over 30,000 years. They saw the grassy 'mammoth steppe' give way to shrubs and forest between about 13,500 and 10,000 years ago. Yet horse and mammoth DNA kept turning up in younger layers. If the dates hold, the last American horses lingered in shrinking patches of grass, and a changing climate did much of the damage, though scientists still debate the part played by human hunters.",
+            "es": "Murchie, Poinar y sus colegas de la Universidad McMaster perforaron limos helados cerca de Dawson City y leyeron los restos de ADN dejados por plantas y animales a lo largo de 30 000 años. Vieron cómo la «estepa del mamut» de pastos daba paso a matorrales y bosques entre hace unos 13 500 y 10 000 años. Sin embargo, el ADN de caballo y de mamut seguía apareciendo en capas más recientes. Si las fechas se confirman, los últimos caballos americanos resistieron en manchas de pasto cada vez más pequeñas, y el cambio del clima hizo gran parte del daño, aunque los científicos todavía discuten el papel de los cazadores humanos."
+          },
+          "wiki": { "en": "Equus lambei", "es": "" }
+        },
+        {
+          "id": "othniel-charles-marsh",
+          "name": {
+            "en": "Othniel Charles Marsh",
+            "es": "Othniel Charles Marsh"
+          },
+          "at": [
+            -72.9223,
+            41.3163
+          ],
+          "cat": "horse",
+          "type": "person",
+          "date": "1876",
+          "life": [
+            "1831-10-29",
+            "1899-03-18"
+          ],
+          "place": {
+            "en": "Yale University, New Haven, Connecticut, United States",
+            "es": "Universidad Yale, New Haven, Connecticut, Estados Unidos"
+          },
+          "country": "USA",
+          "text": {
+            "en": "The Yale palaeontologist who collected fossil horses across the American West; his series of ever larger horses with fewer toes became a textbook proof of evolution.",
+            "es": "El paleontólogo de Yale que reunió caballos fósiles por todo el Oeste estadounidense; su serie de caballos cada vez más grandes y con menos dedos se volvió una prueba clásica de la evolución."
+          },
+          "details": {
+            "en": "Marsh led student expeditions into the West from 1870 and gathered fossils of horses from small four-toed browsers to one-toed grazers. In 1876 Thomas Henry Huxley visited him and, in lectures in New York, presented the series as 'demonstrative evidence' of evolution. Charles Darwin wrote to Marsh in 1880 that his work on the fossil animals of North America had given 'the best support to the theory of evolution' in twenty years. Today the horse family is seen not as a straight line but as a bushy tree with many side branches.",
+            "es": "Marsh dirigió expediciones de estudiantes al Oeste desde 1870 y reunió fósiles de caballos, desde pequeños ramoneadores de cuatro dedos hasta pastadores de un solo dedo. En 1876 Thomas Henry Huxley lo visitó y, en unas conferencias en Nueva York, presentó la serie como «prueba demostrativa» de la evolución. Charles Darwin le escribió a Marsh en 1880 que su trabajo sobre los animales fósiles de Norteamérica había dado «el mejor apoyo a la teoría de la evolución» en veinte años. Hoy la familia del caballo no se ve como una línea recta, sino como un árbol frondoso con muchas ramas laterales."
+          },
+          "wiki": {
+            "en": "Othniel Charles Marsh",
+            "es": "Othniel Charles Marsh"
+          }
+        }
+      ]
+    },
+    {
+      "date": "-4200",
+      "title": {
+        "en": "The Dereivka stallion",
+        "es": "El semental de Dereivka"
+      },
+      "text": {
+        "en": "Herders of the Ukrainian and Volga steppes kept cattle and sheep and ate many horses. In 1991 a stallion from Dereivka seemed to prove riding by 4000 BC, until its skull was dated.",
+        "es": "Los pastores de las estepas de Ucrania y del Volga criaban vacas y ovejas y comían muchos caballos. En 1991, un semental de Dereivka pareció probar que se montaba hacia 4000 a. C., hasta que se fechó su cráneo."
+      },
+      "details": {
+        "en": "After the Ice Age, wild horses survived on the open steppes from Ukraine to Kazakhstan, while forests spread across most of Europe. The farmers and herders who moved onto the steppe hunted them, and slowly came to count them among their animals. At Khvalynsk on the Volga, about 4500 BC, horse bones were already laid in graves alongside those of cattle and sheep. At Dereivka, a settlement of the Sredny Stog culture on the Dnieper of about 4200–3700 BC, more than half of the animal bones were horse. In 1991 David Anthony and Dorcas Brown reported that a stallion buried there, its skull and forelegs laid out as if in a ritual, had wear on its premolars like that left by a bit. It looked like the oldest ridden horse in the world. But in 2000 radiocarbon dates showed that the 'cult stallion' had been buried in a pit dug in the Iron Age, about 3,500 years later. The question of the first riders was open again.",
+        "es": "Después de la Edad de Hielo, los caballos salvajes sobrevivieron en las estepas abiertas de Ucrania a Kazajistán, mientras los bosques cubrían casi toda Europa. Los agricultores y pastores que llegaron a la estepa los cazaban, y poco a poco empezaron a contarlos entre sus animales. En Jvalynsk, junto al Volga, hacia 4500 a. C., ya se colocaban huesos de caballo en las tumbas junto a los de vacas y ovejas. En Dereivka, un asentamiento de la cultura de Sredni Stog junto al Dniéper, de hacia 4200–3700 a. C., más de la mitad de los huesos de animales eran de caballo. En 1991, David Anthony y Dorcas Brown informaron que un semental enterrado allí, con el cráneo y las patas delanteras dispuestos como en un ritual, tenía en los premolares un desgaste como el que deja un bocado. Parecía el caballo montado más antiguo del mundo. Pero en 2000 las dataciones por radiocarbono mostraron que el «semental de culto» había sido enterrado en un pozo cavado en la Edad del Hierro, unos 3500 años después. La pregunta de los primeros jinetes volvía a quedar abierta."
+      },
+      "camera": {
+        "lon": 41,
+        "lat": 50.5,
+        "zoom": 4.2
+      },
+      "places": [
+        {
+          "id": "dereivka",
+          "name": {
+            "en": "Dereivka",
+            "es": "Dereivka"
+          },
+          "at": [
+            33.6683,
+            48.9333
+          ],
+          "cat": "horse",
+          "type": "site",
+          "date": "-4200",
+          "place": {
+            "en": "Dereivka, Kirovohrad Oblast, Ukraine",
+            "es": "Dereivka, óblast de Kirovogrado, Ucrania"
+          },
+          "country": "UKR",
+          "text": {
+            "en": "A settlement of the Sredny Stog culture on the Dnieper, about 4200–3700 BC, where horse bones outnumber all others. Its famous 'bitted' stallion turned out to be thousands of years younger.",
+            "es": "Un asentamiento de la cultura de Sredni Stog junto al Dniéper, de hacia 4200–3700 a. C., donde los huesos de caballo superan a todos los demás. Su famoso semental «con bocado» resultó ser miles de años más reciente."
+          },
+          "details": {
+            "en": "Dmytro Telegin excavated Dereivka in the 1960s. Its many horse bones fuelled a long debate: were these horses hunted, herded or ridden? Once the stallion was redated, its tooth wear could no longer count as evidence of riding in the Copper Age, and most scholars now see Dereivka's horses as hunted or loosely managed wild animals. The site is a lesson in how a single clue can mislead.",
+            "es": "Dmitró Teleguin excavó Dereivka en la década de 1960. Sus numerosos huesos de caballo alimentaron un largo debate: ¿eran caballos cazados, pastoreados o montados? Una vez fechado de nuevo el semental, el desgaste de sus dientes ya no servía como prueba de monta en la Edad del Cobre, y la mayoría de los especialistas ve hoy los caballos de Dereivka como animales salvajes cazados o apenas manejados. El sitio es una lección de cómo una sola pista puede engañar."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Thought in 1991",
+                "es": "Lo que se creyó en 1991"
+              },
+              "value": {
+                "en": "The oldest ridden horse, about 4000 BC",
+                "es": "El caballo montado más antiguo, hacia 4000 a. C."
+              }
+            },
+            {
+              "label": {
+                "en": "Dated in 2000",
+                "es": "Fechado en 2000"
+              },
+              "value": {
+                "en": "An Iron Age burial",
+                "es": "Un entierro de la Edad del Hierro"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "Sredny Stog culture",
+            "es": ""
+          }
+        },
+        {
+          "id": "khvalynsk",
+          "name": {
+            "en": "Khvalynsk",
+            "es": "Jvalynsk"
+          },
+          "at": [
+            48.0333,
+            52.4833
+          ],
+          "cat": "horse",
+          "type": "site",
+          "date": "-4500",
+          "place": {
+            "en": "Khvalynsk, Saratov Oblast, Russia",
+            "es": "Jvalynsk, óblast de Sarátov, Rusia"
+          },
+          "country": "RUS",
+          "text": {
+            "en": "A Copper Age cemetery on the Volga, about 4500 BC, where parts of horses were placed in graves with those of cattle and sheep: an early sign that horses had a place among the herders' animals.",
+            "es": "Un cementerio de la Edad del Cobre junto al Volga, de hacia 4500 a. C., con partes de caballos en las tumbas junto a las de vacas y ovejas: señal temprana de que el caballo tenía un lugar entre los animales de los pastores."
+          },
+          "details": {
+            "en": "Excavated from 1977, the cemetery held more than 150 graves. Offerings of animal parts, often heads and hooves, lay in and above them: sheep and goats most often, then cattle, and also horses. To the archaeologist David Anthony this shows that horses were counted with domestic animals in ritual, though whether they were tamed is unknown. Ancient genomes of the Khvalynsk people show the steppe ancestry that later spread with the Yamnaya.",
+            "es": "Excavado desde 1977, el cementerio tenía más de 150 tumbas. Ofrendas de partes de animales, a menudo cabezas y pezuñas, yacían dentro y encima de ellas: ovejas y cabras sobre todo, luego vacas y también caballos. Para el arqueólogo David Anthony, esto muestra que los caballos se contaban con los animales domésticos en los ritos, aunque no se sabe si estaban domesticados. Los genomas antiguos de la gente de Jvalynsk muestran la ascendencia esteparia que luego se extendió con los yamnaya."
+          },
+          "wiki": {
+            "en": "Khvalynsk culture",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "-3500",
+      "title": {
+        "en": "Milk and doubts at Botai",
+        "es": "Leche y dudas en Botai"
+      },
+      "text": {
+        "en": "On the steppe of northern Kazakhstan, the villagers of Botai lived on horses and left mare's milk in their pots. Whether they tamed them is still argued, and their horses were not the ancestors of ours.",
+        "es": "En la estepa del norte de Kazajistán, los aldeanos de Botai vivían de los caballos y dejaron leche de yegua en sus vasijas. Todavía se discute si los domesticaron, y sus caballos no fueron los ancestros de los nuestros."
+      },
+      "details": {
+        "en": "Botai is the oldest place where many scholars see people living with horses rather than only hunting them. In 2009 Alan Outram's team at the University of Exeter, with Sandra Olsen and others, put three clues together: fats of mare's milk in potsherds, damage on teeth that a rope or leather bridle could cause, and leg bones more slender than those of wild horses. Other researchers doubt every clue. In 2021 William Taylor and Christina Barrón-Ortiz argued that the tooth damage was natural, and the slim legs may only reflect the local wild horses. Then genetics turned the question around. In 2018 the team of Ludovic Orlando read the genomes of horses from Botai and nearby sites and found that they gave rise not to today's domestic horses but to Przewalski's horses. If Botai's people tamed horses, their herd went its own way, and its descendants returned to the wild. The horses we ride came from somewhere else.",
+        "es": "Botai es el lugar más antiguo donde muchos especialistas ven a gente que vivía con los caballos, y no solo los cazaba. En 2009, el equipo de Alan Outram en la Universidad de Exeter, con Sandra Olsen y otros, reunió tres pistas: grasas de leche de yegua en fragmentos de vasijas, daños en los dientes que podría causar una brida de cuerda o de cuero, y huesos de las patas más delgados que los de los caballos salvajes. Otros investigadores dudan de cada pista. En 2021, William Taylor y Christina Barrón-Ortiz sostuvieron que el daño de los dientes era natural, y las patas delgadas quizá solo reflejan a los caballos salvajes del lugar. Luego la genética dio vuelta la pregunta. En 2018, el equipo de Ludovic Orlando leyó los genomas de caballos de Botai y de sitios cercanos y halló que no dieron origen a los caballos domésticos de hoy, sino a los caballos de Przewalski. Si la gente de Botai domesticó caballos, su manada siguió su propio camino y sus descendientes volvieron a la vida libre. Los caballos que montamos vinieron de otra parte."
+      },
+      "camera": {
+        "lon": 67.6,
+        "lat": 52,
+        "zoom": 4.4
+      },
+      "places": [
+        {
+          "id": "botai",
+          "name": {
+            "en": "Botai",
+            "es": "Botai"
+          },
+          "at": [
+            67.645,
+            53.303
+          ],
+          "cat": "horse",
+          "type": "site",
+          "date": "-3500",
+          "place": {
+            "en": "North Kazakhstan Region, Kazakhstan",
+            "es": "Provincia de Kazajistán Septentrional, Kazajistán"
+          },
+          "country": "KAZ",
+          "text": {
+            "en": "A village of horse hunters or herders of about 3500 BC, with the oldest traces of mare's milk and perhaps of bridles; its horses gave rise to Przewalski's horse.",
+            "es": "Una aldea de cazadores o criadores de caballos de hacia 3500 a. C., con los rastros más antiguos de leche de yegua y quizá de bridas; sus caballos dieron origen al caballo de Przewalski."
+          },
+          "details": {
+            "en": "Botai's pit houses, excavated by Viktor Zaibert from the 1980s, held a vast heap of horse bones, more than 99 per cent of all the animal bones found. Its people may have hunted whole herds, but also seem to have kept horses close at hand. The 2018 genomes, studied by Ludovic Orlando's team, showed that Botai horses are the ancestors of Przewalski's horses, while today's domestic horses descend from another population. Botai shows that people lived closely with horses long before the modern horse appeared.",
+            "es": "Las casas semienterradas de Botai, excavadas por Víktor Zaibert desde la década de 1980, guardaban un enorme montón de huesos de caballo, más del 99 % de todos los huesos de animales hallados. Sus habitantes quizá cazaban manadas enteras, pero también parecen haber tenido caballos cerca. Los genomas de 2018, estudiados por el equipo de Ludovic Orlando, mostraron que los caballos de Botai son los ancestros de los caballos de Przewalski, mientras que los caballos domésticos de hoy descienden de otra población. Botai muestra que la gente vivía muy cerca de los caballos mucho antes de que apareciera el caballo moderno."
+          },
+          "wiki": {
+            "en": "Botai culture",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "-3000",
+      "title": {
+        "en": "Did the Yamnaya ride?",
+        "es": "¿Montaban los yamnaya?"
+      },
+      "text": {
+        "en": "About 3000 BC, Yamnaya herders spread from the steppe deep into Europe. In 2023 some of their skeletons were said to show the strains of riding, but horse DNA tells another story.",
+        "es": "Hacia 3000 a. C., los pastores yamnaya se extendieron desde la estepa hasta el corazón de Europa. En 2023 se dijo que algunos de sus esqueletos mostraban las huellas de la monta, pero el ADN de los caballos cuenta otra historia."
+      },
+      "details": {
+        "en": "The Yamnaya lived from their herds, travelled in ox-drawn wagons and buried their dead under mounds called kurgans. Within a few centuries their descendants carried steppe ancestry, and probably the Indo-European languages, from Hungary to the Altai and on across Europe. Many scholars long pictured them on horseback. In 2023 Martin Trautmann, Volker Heyd and colleagues studied 217 skeletons from kurgans in Bulgaria, Romania and Hungary and found five, from about 3000–2500 BC, with signs of 'horsemanship syndrome': worn hips, damaged spines and thigh bones marked by gripping. Other researchers answered that such wear can come from other hard work, such as long journeys in carts. Horse genomes add a twist: the horses of Yamnaya times were not of the DOM2 line that would later spread everywhere, and in 2024 Orlando's team found no sign of large-scale horse breeding before about 2200 BC. The Yamnaya may have ridden local horses now and then, but it was oxen and wagons that carried them west.",
+        "es": "Los yamnaya vivían de sus rebaños, viajaban en carretas tiradas por bueyes y enterraban a sus muertos bajo montículos llamados kurganes. En pocos siglos sus descendientes llevaron la ascendencia esteparia, y probablemente las lenguas indoeuropeas, de Hungría al Altái y por toda Europa. Durante mucho tiempo, muchos especialistas los imaginaron a caballo. En 2023, Martin Trautmann, Volker Heyd y sus colegas estudiaron 217 esqueletos de kurganes de Bulgaria, Rumania y Hungría y hallaron cinco, de hacia 3000–2500 a. C., con signos del «síndrome del jinete»: caderas gastadas, columnas dañadas y fémures marcados por el esfuerzo de sujetarse. Otros investigadores respondieron que ese desgaste puede venir de otros trabajos duros, como los largos viajes en carreta. Los genomas de caballos añaden un giro: los caballos de la época yamnaya no eran del linaje DOM2 que luego se extendería por todas partes, y en 2024 el equipo de Orlando no halló señales de cría de caballos a gran escala antes de hacia 2200 a. C. Quizá los yamnaya montaron de vez en cuando caballos locales, pero fueron los bueyes y las carretas los que los llevaron al oeste."
+      },
+      "camera": {
+        "lon": 26,
+        "lat": 44.5,
+        "zoom": 5
+      },
+      "places": [
+        {
+          "id": "malomirovo-rider",
+          "name": {
+            "en": "The Malomirovo rider",
+            "es": "El jinete de Malomirovo"
+          },
+          "at": [
+            26.65,
+            42.27
+          ],
+          "cat": "horse",
+          "type": "site",
+          "date": "-3000",
+          "place": {
+            "en": "Malomirovo kurgan, Yambol Province, Bulgaria",
+            "es": "Kurgán de Malomirovo, provincia de Yambol, Bulgaria"
+          },
+          "country": "BGR",
+          "text": {
+            "en": "A Yamnaya man buried under a kurgan in Bulgaria about 5,000 years ago. In 2023 his skeleton was read as one of the oldest signs of horse riding; critics disagree.",
+            "es": "Un hombre yamnaya enterrado bajo un kurgán en Bulgaria hace unos 5000 años. En 2023 su esqueleto se interpretó como una de las señales más antiguas de la monta a caballo; los críticos no están de acuerdo."
+          },
+          "details": {
+            "en": "The man was 65 to 75 years old when he died. His hips, spine and thigh bones show changes that the researchers count among six signs of habitual riding, and he scored at least four. With four others from Romania, Bulgaria and Hungary, he was presented in Science Advances as one of the oldest known riders. Critics, among them the archaeologist William Taylor, reply that these signs are not specific to riding, and that the horses of the time were not yet bred in large numbers.",
+            "es": "El hombre tenía entre 65 y 75 años cuando murió. Sus caderas, su columna y sus fémures muestran cambios que los investigadores cuentan entre seis señales de la monta habitual, y él reunía al menos cuatro. Junto con otros cuatro de Rumania, Bulgaria y Hungría, se presentó en Science Advances como uno de los jinetes más antiguos conocidos. Los críticos, entre ellos el arqueólogo William Taylor, responden que esas señales no son exclusivas de la monta, y que los caballos de la época todavía no se criaban en grandes cantidades."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Skeletons studied",
+                "es": "Esqueletos estudiados"
+              },
+              "value": {
+                "en": "217, of which 5 'riders' (2023)",
+                "es": "217, de ellos 5 «jinetes» (2023)"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "Yamnaya culture",
+            "es": ""
+          }
+        }
+      ]
+    },
+    {
+      "date": "-2200",
+      "title": {
+        "en": "A new horse on the Don",
+        "es": "Un caballo nuevo en el Don"
+      },
+      "text": {
+        "en": "Ancient DNA shows that every domestic horse alive descends from the DOM2 horses of the lower Volga–Don, bred from about 2200 BC for a calm temper and a strong back.",
+        "es": "El ADN antiguo muestra que todos los caballos domésticos vivos descienden de los caballos DOM2 del bajo Volga y el Don, criados desde hacia 2200 a. C. por su carácter tranquilo y su lomo fuerte."
+      },
+      "details": {
+        "en": "In 2021 Pablo Librado and Ludovic Orlando, with more than 150 co-authors, compared the genomes of 273 horses that lived between about 50,000 and 200 BC across Eurasia. One population of the western steppe, which they called DOM2, turned out to be the ancestor of all domestic horses today. Its homeland lay between the lower Volga and the Don, and around 2200 BC it began to grow fast and spread. Earlier theories that placed the first domestic horses at Botai, in Anatolia or in Iberia were ruled out: the horses of those places belonged to other lines, which left almost nothing behind. Among the genes that changed most in DOM2 horses, two stand out: ZFPM1, linked in mice to calmness and less fear, and GSDMC, linked to the spine and back. Breeders seem to have picked horses that would accept people and carry loads, and perhaps riders. Within a few centuries the new horse was on the move.",
+        "es": "En 2021, Pablo Librado y Ludovic Orlando, con más de 150 coautores, compararon los genomas de 273 caballos que vivieron entre hace unos 50 000 años y el 200 a. C. en toda Eurasia. Una población de la estepa occidental, a la que llamaron DOM2, resultó ser la ancestra de todos los caballos domésticos actuales. Su tierra natal estaba entre el bajo Volga y el Don, y hacia 2200 a. C. empezó a crecer rápido y a expandirse. Las teorías que ubicaban los primeros caballos domésticos en Botai, en Anatolia o en la península ibérica quedaron descartadas: los caballos de esos lugares pertenecían a otros linajes, que casi no dejaron rastro. Entre los genes que más cambiaron en los caballos DOM2 destacan dos: ZFPM1, ligado en ratones a la calma y a un menor miedo, y GSDMC, ligado a la columna y al lomo. Los criadores parecen haber elegido caballos que aceptaran a la gente y cargaran pesos, y quizá jinetes. En pocos siglos, el caballo nuevo se puso en marcha."
+      },
+      "camera": {
+        "lon": 28,
+        "lat": 47,
+        "zoom": 3
+      },
+      "places": [
+        {
+          "id": "lower-volga-don",
+          "name": {
+            "en": "The lower Volga–Don steppe",
+            "es": "La estepa del bajo Volga y el Don"
+          },
+          "at": [
+            43.5,
+            48
+          ],
+          "cat": "horse",
+          "type": "place",
+          "date": "-2200",
+          "place": {
+            "en": "Volgograd and Rostov regions, Russia",
+            "es": "Regiones de Volgogrado y Rostov, Rusia"
+          },
+          "country": "RUS",
+          "text": {
+            "en": "The homeland of the modern domestic horse: the DOM2 horses, ancestors of every horse breed alive today, took shape here and began to spread across Eurasia about 2200 BC.",
+            "es": "La cuna del caballo doméstico moderno: los caballos DOM2, ancestros de todas las razas de caballos vivas, se formaron aquí y empezaron a extenderse por Eurasia hacia 2200 a. C."
+          },
+          "details": {
+            "en": "Between the great bends of the Volga and the Don, the steppe offered rich grass and water. Ancient genomes show that the horses here differed from those of Botai, Anatolia, Iberia and Siberia. Breeders selected for tameness and strength, and a 2024 study by the same team found that horse generations became shorter around 2200 BC, the sign of people controlling breeding to raise more foals. From the Volga–Don the new horse travelled in every direction, replacing local wild and managed horses almost everywhere.",
+            "es": "Entre las grandes curvas del Volga y el Don, la estepa ofrecía pastos ricos y agua. Los genomas antiguos muestran que los caballos de aquí eran distintos de los de Botai, Anatolia, la península ibérica y Siberia. Los criadores eligieron la mansedumbre y la fuerza, y un estudio de 2024 del mismo equipo halló que las generaciones de caballos se acortaron hacia 2200 a. C., señal de que la gente controlaba la cría para obtener más potros. Desde el Volga y el Don el caballo nuevo viajó en todas direcciones y reemplazó casi en todas partes a los caballos locales, salvajes o manejados."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Genes chosen by breeders",
+                "es": "Genes elegidos por los criadores"
+              },
+              "value": {
+                "en": "ZFPM1 (calm), GSDMC (strong back)",
+                "es": "ZFPM1 (calma), GSDMC (lomo fuerte)"
+              }
+            },
+            {
+              "label": {
+                "en": "Ancient genomes studied",
+                "es": "Genomas antiguos estudiados"
+              },
+              "value": {
+                "en": "273 (2021)",
+                "es": "273 (2021)"
+              }
+            }
+          ],
+          "wiki": {
+            "en": "Domestication of the horse",
+            "es": "Domesticación del caballo"
+          }
+        },
+        {
+          "id": "dom2-study-2021",
+          "name": {
+            "en": "The DOM2 study (2021)",
+            "es": "El estudio DOM2 (2021)"
+          },
+          "at": [
+            1.4442,
+            43.6045
+          ],
+          "cat": "horse",
+          "type": "work",
+          "date": "2021-10-20",
+          "by": {
+            "en": "Pablo Librado, Ludovic Orlando and colleagues",
+            "es": "Pablo Librado, Ludovic Orlando y colegas"
+          },
+          "place": {
+            "en": "Centre for Anthropobiology and Genomics of Toulouse, France",
+            "es": "Centro de Antropobiología y Genómica de Toulouse, Francia"
+          },
+          "country": "FRA",
+          "text": {
+            "en": "The Nature paper that found the homeland of the domestic horse, the lower Volga–Don of about 2200 BC, after reading the genomes of 273 ancient horses.",
+            "es": "El artículo de Nature que halló la cuna del caballo doméstico, el bajo Volga y el Don hacia 2200 a. C., tras leer los genomas de 273 caballos antiguos."
+          },
+          "details": {
+            "en": "The team gathered bones from sites across Eurasia, from Iberia to Siberia, and sequenced their DNA in Toulouse and other laboratories. The paper showed that DOM2 horses reached Central Asia by about 2000 BC, together with the spoked-wheel chariot and Sintashta-style burials, which tied the horse's spread to the people who drove it. It also found that the Yamnaya's expansion into Europe, centuries earlier, had not carried DOM2 horses with it.",
+            "es": "El equipo reunió huesos de sitios de toda Eurasia, de la península ibérica a Siberia, y secuenció su ADN en Toulouse y otros laboratorios. El artículo mostró que los caballos DOM2 llegaron a Asia Central hacia 2000 a. C., junto con el carro de ruedas de rayos y los entierros de tipo Sintashta, lo que ató la expansión del caballo a la gente que lo conducía. También halló que la expansión yamnaya hacia Europa, siglos antes, no había llevado caballos DOM2."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Ancient genomes",
+                "es": "Genomas antiguos"
+              },
+              "value": {
+                "en": "273",
+                "es": "273"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "-2050",
+      "title": {
+        "en": "Spoked wheels at Sintashta",
+        "es": "Ruedas de rayos en Sintashta"
+      },
+      "text": {
+        "en": "East of the Urals, the Sintashta people built ringed fortresses and buried chariots with pairs of horses. Light and fast, the chariot gave the DOM2 horse its first great job.",
+        "es": "Al este de los Urales, el pueblo de Sintashta construyó fortalezas circulares y enterró carros con parejas de caballos. Ligero y rápido, el carro le dio al caballo DOM2 su primer gran trabajo."
+      },
+      "details": {
+        "en": "Between about 2100 and 1800 BC, some twenty fortified settlements rose on the steppe east of the southern Urals, ringed with walls and ditches and full of copper furnaces. Their graves held the oldest known chariots: two-wheeled carts with spoked wheels about a metre across, known from the stains and slots their wood left in the soil, laid beside pairs of sacrificed horses. Disc-shaped cheekpieces of bone or antler, with studs on the inside, pressed on the horse's mouth when the driver pulled the reins, so a team could be steered at speed. Some archaeologists doubt that these narrow vehicles were fit for battle; others see in them the racing and fighting cars praised in the oldest Indo-Iranian hymns. Either way, the horses buried at Sintashta and Arkaim belong to the DOM2 line. Horse, harness and chariot now travelled together.",
+        "es": "Entre hacia 2100 y 1800 a. C., una veintena de asentamientos fortificados surgieron en la estepa al este de los Urales del sur, rodeados de murallas y fosos y llenos de hornos de cobre. Sus tumbas guardaban los carros más antiguos conocidos: vehículos de dos ruedas de rayos de cerca de un metro de diámetro, conocidos por las manchas y huecos que su madera dejó en la tierra, colocados junto a parejas de caballos sacrificados. Unas piezas en forma de disco, de hueso o de asta, con salientes por dentro, presionaban la boca del caballo cuando el conductor tiraba de las riendas, para guiar al tiro a gran velocidad. Algunos arqueólogos dudan de que esos vehículos estrechos sirvieran para la batalla; otros ven en ellos los carros de carrera y de combate que alaban los himnos indoiranios más antiguos. En cualquier caso, los caballos enterrados en Sintashta y Arkaim pertenecen al linaje DOM2. El caballo, el arnés y el carro viajaban ahora juntos."
+      },
+      "camera": {
+        "lon": 60,
+        "lat": 52.6,
+        "zoom": 5.6
+      },
+      "places": [
+        {
+          "id": "sintashta",
+          "name": {
+            "en": "Sintashta",
+            "es": "Sintashta"
+          },
+          "at": [
+            60.3,
+            52.5
+          ],
+          "cat": "horse",
+          "type": "site",
+          "date": "-2050",
+          "place": {
+            "en": "Chelyabinsk Oblast, Russia",
+            "es": "Óblast de Cheliábinsk, Rusia"
+          },
+          "country": "RUS",
+          "text": {
+            "en": "A fortified settlement east of the Urals whose graves, of about 2100–1800 BC, hold the oldest known chariots on spoked wheels, buried with pairs of DOM2 horses.",
+            "es": "Un asentamiento fortificado al este de los Urales cuyas tumbas, de hacia 2100–1800 a. C., guardan los carros con ruedas de rayos más antiguos conocidos, enterrados con parejas de caballos DOM2."
+          },
+          "details": {
+            "en": "The Sintashta people built round fortified towns, smelted copper and buried their leaders with chariots, weapons and sacrificed horses, often in pairs, with cheekpieces of bone and antler to control them. Their light two-horse chariots spread across Eurasia within a few centuries, to the Near East, Egypt, India and China. The genomes of Sintashta horses belong to the DOM2 line, and many scholars link the culture with the spread of the Indo-Iranian languages.",
+            "es": "El pueblo de Sintashta construyó ciudades fortificadas redondas, fundía cobre y enterraba a sus jefes con carros, armas y caballos sacrificados, a menudo en parejas, con piezas de hueso y asta para guiarlos. Sus carros ligeros de dos caballos se extendieron por Eurasia en pocos siglos, hasta el Cercano Oriente, Egipto, la India y China. Los genomas de los caballos de Sintashta pertenecen al linaje DOM2, y muchos especialistas relacionan esta cultura con la expansión de las lenguas indoiranias."
+          },
+          "wiki": {
+            "en": "Sintashta culture",
+            "es": "Cultura de Sintashta"
+          }
+        },
+        {
+          "id": "arkaim",
+          "name": {
+            "en": "Arkaim",
+            "es": "Arkaim"
+          },
+          "at": [
+            59.5711,
+            52.6494
+          ],
+          "cat": "horse",
+          "type": "site",
+          "date": "-2000",
+          "place": {
+            "en": "Chelyabinsk Oblast, Russia",
+            "es": "Óblast de Cheliábinsk, Rusia"
+          },
+          "country": "RUS",
+          "text": {
+            "en": "A round fortified settlement of the Sintashta culture, of about 2000 BC, found in 1987 and saved from a planned reservoir. Its two rings of houses held perhaps 1,500–2,500 people.",
+            "es": "Un asentamiento fortificado y circular de la cultura de Sintashta, de hacia 2000 a. C., hallado en 1987 y salvado de un embalse proyectado. Sus dos anillos de casas albergaban quizá de 1500 a 2500 personas."
+          },
+          "details": {
+            "en": "Archaeologists led by Gennady Zdanovich began to dig Arkaim in 1987, just before the valley was to be flooded for irrigation; scientists and the public campaigned, and the reservoir was abandoned. The town had two rings of timber and earth houses inside its walls, with wells and copper furnaces in many homes. It is now a reserve, visited by tourists and also by groups who see it as a mystical 'ancient observatory', a claim archaeologists reject.",
+            "es": "Arqueólogos dirigidos por Guennadi Zdanóvich empezaron a excavar Arkaim en 1987, justo antes de que el valle se inundara para riego; científicos y vecinos hicieron campaña y el embalse se abandonó. La ciudad tenía dos anillos de casas de madera y tierra dentro de sus murallas, con pozos y hornos de cobre en muchas viviendas. Hoy es una reserva que visitan turistas y también grupos que la ven como un místico «observatorio antiguo», idea que los arqueólogos rechazan."
+          },
+          "wiki": {
+            "en": "Arkaim",
+            "es": "Arkaim"
+          }
+        }
+      ]
+    },
+    {
+      "date": "-1500",
+      "title": {
+        "en": "Across Eurasia",
+        "es": "A través de Eurasia"
+      },
+      "text": {
+        "en": "Within a few centuries the new horse and its chariot reached Egypt, India, Scandinavia and China. By about 1500 BC it had replaced almost every other horse in Eurasia.",
+        "es": "En pocos siglos, el caballo nuevo y su carro llegaron a Egipto, la India, Escandinavia y China. Hacia 1500 a. C. ya había reemplazado a casi todos los demás caballos de Eurasia."
+      },
+      "details": {
+        "en": "The DOM2 horse travelled with traders, warriors and herders. By about 2000 BC it was in Anatolia and Central Asia. Around 1700–1600 BC it reached the Nile, where horses appear with the Hyksos kings of the delta and in an Egyptian fortress in Nubia. By about 1500 BC it was in the Punjab, where the poets of the Rigveda praised swift horses and the horse sacrifice. By about 1300 BC it pulled the chariots of the Shang kings of China. In the far north, people of the Nordic Bronze Age pictured a horse drawing the sun across the sky. Ancient genomes show that wherever DOM2 arrived, the local horses disappeared within a few centuries, probably because breeders preferred the calmer, stronger newcomers and crossed them into their herds. It was the first time one bred animal swept across a continent and replaced its relatives, and not the last.",
+        "es": "El caballo DOM2 viajó con comerciantes, guerreros y pastores. Hacia 2000 a. C. ya estaba en Anatolia y en Asia Central. Hacia 1700–1600 a. C. llegó al Nilo, donde aparecen caballos con los reyes hicsos del delta y en una fortaleza egipcia de Nubia. Hacia 1500 a. C. estaba en el Panyab, donde los poetas del Rigveda alababan a los caballos veloces y el sacrificio del caballo. Hacia 1300 a. C. tiraba de los carros de los reyes Shang de China. En el lejano norte, la gente de la Edad del Bronce nórdica imaginó un caballo que arrastraba el sol por el cielo. Los genomas antiguos muestran que, adondequiera que llegaba el DOM2, los caballos locales desaparecían en pocos siglos, probablemente porque los criadores preferían a los recién llegados, más tranquilos y fuertes, y los cruzaban con sus manadas. Fue la primera vez que un animal criado por la gente recorrió un continente y reemplazó a sus parientes, y no la última."
+      },
+      "camera": {
+        "lon": 62,
+        "lat": 42,
+        "zoom": 2
+      },
+      "moves": [
+        {
+          "side": "dom2",
+          "by": "land",
+          "icon": "🐎",
+          "label": {
+            "en": "To Anatolia and Egypt",
+            "es": "Hacia Anatolia y Egipto"
+          },
+          "path": [
+            [
+              43.5,
+              48
+            ],
+            [
+              44,
+              45
+            ],
+            [
+              47.5,
+              43
+            ],
+            [
+              48.3,
+              41.5
+            ],
+            [
+              45,
+              40
+            ],
+            [
+              40,
+              38.5
+            ],
+            [
+              37,
+              36
+            ],
+            [
+              35.5,
+              33
+            ],
+            [
+              33.5,
+              31
+            ],
+            [
+              31.8,
+              30.8
+            ],
+            [
+              32.6,
+              25.7
+            ],
+            [
+              31.3,
+              21.9
+            ]
+          ]
+        },
+        {
+          "side": "dom2",
+          "by": "land",
+          "label": {
+            "en": "To India",
+            "es": "Hacia la India"
+          },
+          "path": [
+            [
+              60.3,
+              52.5
+            ],
+            [
+              62,
+              46
+            ],
+            [
+              61.5,
+              40
+            ],
+            [
+              64,
+              37.5
+            ],
+            [
+              67,
+              35.5
+            ],
+            [
+              70,
+              34
+            ],
+            [
+              73,
+              31.5
+            ]
+          ]
+        },
+        {
+          "side": "dom2",
+          "by": "land",
+          "label": {
+            "en": "To China",
+            "es": "Hacia China"
+          },
+          "path": [
+            [
+              60.3,
+              52.5
+            ],
+            [
+              70,
+              50
+            ],
+            [
+              80,
+              45.5
+            ],
+            [
+              88,
+              44
+            ],
+            [
+              95,
+              41
+            ],
+            [
+              100,
+              38
+            ],
+            [
+              105,
+              36
+            ],
+            [
+              110,
+              35
+            ],
+            [
+              114.3,
+              36.1
+            ]
+          ]
+        },
+        {
+          "side": "dom2",
+          "by": "land",
+          "label": {
+            "en": "To the North",
+            "es": "Hacia el norte"
+          },
+          "path": [
+            [
+              43.5,
+              48
+            ],
+            [
+              38,
+              47.5
+            ],
+            [
+              32,
+              47.5
+            ],
+            [
+              26,
+              49
+            ],
+            [
+              20,
+              51
+            ],
+            [
+              15,
+              53
+            ],
+            [
+              11.6,
+              55.9
+            ]
+          ]
+        }
+      ],
+      "places": [
+        {
+          "id": "buhen-horse",
+          "name": {
+            "en": "The Buhen horse",
+            "es": "El caballo de Buhen"
+          },
+          "at": [
+            31.2833,
+            21.9167
+          ],
+          "cat": "horse",
+          "type": "site",
+          "date": "-1675",
+          "place": {
+            "en": "Buhen, near Wadi Halfa, Sudan (now under Lake Nasser)",
+            "es": "Buhen, cerca de Wadi Halfa, Sudán (hoy bajo el lago Nasser)"
+          },
+          "country": "SDN",
+          "text": {
+            "en": "The skeleton of a horse found in an Egyptian fortress on the Nile in Nubia, dated to about 1675 BC: one of the oldest horses known from the Nile valley.",
+            "es": "El esqueleto de un caballo hallado en una fortaleza egipcia junto al Nilo, en Nubia, fechado hacia 1675 a. C.: uno de los caballos más antiguos conocidos del valle del Nilo."
+          },
+          "details": {
+            "en": "The British Egyptologist Walter Emery found the horse in the late 1950s at Buhen, a fortress built by the pharaohs of the Middle Kingdom to guard the second cataract of the Nile. Wear on one of its teeth may come from a bit. Its date is debated: it lay in a layer of about 1675 BC, but some archaeologists think it may belong to a later period. The fortress was drowned by Lake Nasser after the Aswan High Dam was built in the 1960s.",
+            "es": "El egiptólogo británico Walter Emery halló el caballo a fines de la década de 1950 en Buhen, una fortaleza construida por los faraones del Reino Medio para vigilar la segunda catarata del Nilo. El desgaste de uno de sus dientes quizá se deba a un bocado. Su fecha se discute: yacía en una capa de hacia 1675 a. C., pero algunos arqueólogos creen que puede ser de una época posterior. La fortaleza quedó bajo el lago Nasser tras la construcción de la gran presa de Asuán en la década de 1960."
+          },
+          "wiki": {
+            "en": "Buhen",
+            "es": ""
+          }
+        },
+        {
+          "id": "rigveda",
+          "name": {
+            "en": "The Rigveda",
+            "es": "El Rigveda"
+          },
+          "at": [
+            73,
+            31.5
+          ],
+          "cat": "horse",
+          "type": "work",
+          "date": "-1500",
+          "by": {
+            "en": "Vedic poets",
+            "es": "Poetas védicos"
+          },
+          "place": {
+            "en": "The Punjab, in today's Pakistan and India",
+            "es": "El Panyab, entre los actuales Pakistán e India"
+          },
+          "text": {
+            "en": "The oldest Sanskrit hymns, composed about 1500–1200 BC. They praise swift horses and chariots, and two hymns describe the horse sacrifice, the ashvamedha.",
+            "es": "Los himnos más antiguos en sánscrito, compuestos hacia 1500–1200 a. C. Alaban a los caballos veloces y a los carros, y dos himnos describen el sacrificio del caballo, el ashvamedha."
+          },
+          "details": {
+            "en": "The hymns were passed down by word of mouth for many centuries before they were written down. Their gods race across the sky in chariots, and Indra and the twin Ashvins are praised as givers of horses. Hymns 1.162 and 1.163 describe a horse being prepared, sacrificed and praised, a rite that later kings performed to claim the lands a chosen horse wandered across in a year. Many scholars link the Rigveda's language, and its love of horses and chariots, to the steppe peoples of the Sintashta and Andronovo cultures.",
+            "es": "Los himnos se transmitieron de boca en boca durante muchos siglos antes de escribirse. Sus dioses cruzan el cielo en carros, e Indra y los gemelos Ashvin son alabados como dadores de caballos. Los himnos 1.162 y 1.163 describen cómo se prepara, se sacrifica y se alaba a un caballo, un rito que reyes posteriores celebraban para reclamar las tierras que un caballo elegido recorría en un año. Muchos especialistas relacionan la lengua del Rigveda, y su amor por los caballos y los carros, con los pueblos esteparios de las culturas de Sintashta y Andrónovo."
+          },
+          "wiki": {
+            "en": "Rigveda",
+            "es": ""
+          }
+        },
+        {
+          "id": "trundholm-sun-chariot",
+          "name": {
+            "en": "Trundholm sun chariot",
+            "es": "Carro solar de Trundholm"
+          },
+          "at": [
+            11.565,
+            55.915
+          ],
+          "cat": "horse",
+          "type": "work",
+          "date": "-1400",
+          "by": {
+            "en": "A smith of the Nordic Bronze Age",
+            "es": "Un herrero de la Edad del Bronce nórdica"
+          },
+          "place": {
+            "en": "Trundholm bog, Zealand, Denmark",
+            "es": "Turbera de Trundholm, Selandia, Dinamarca"
+          },
+          "country": "DNK",
+          "text": {
+            "en": "A bronze horse on wheels pulling a disc gilded on one side, made in Denmark about 1400 BC: the sun, drawn across the sky by a horse.",
+            "es": "Un caballo de bronce sobre ruedas que tira de un disco dorado por un lado, hecho en Dinamarca hacia 1400 a. C.: el sol, arrastrado por el cielo por un caballo."
+          },
+          "details": {
+            "en": "A farmer ploughing a drained bog at Trundholm found it in 1902. The disc is gilded on one side only: perhaps the bright day side, with the dark side for the sun's journey back through the night. The horse is one of the oldest images of a domestic horse in northern Europe, and its six-wheeled stand shows that wheeled vehicles were familiar there. It is one of the treasures of the National Museum of Denmark in Copenhagen.",
+            "es": "Un agricultor que araba una turbera desecada en Trundholm lo halló en 1902. El disco está dorado de un solo lado: quizá el lado brillante del día, con el lado oscuro para el viaje de regreso del sol por la noche. El caballo es una de las imágenes más antiguas de un caballo doméstico en el norte de Europa, y su base de seis ruedas muestra que allí se conocían los vehículos con ruedas. Es uno de los tesoros del Museo Nacional de Dinamarca, en Copenhague."
+          },
+          "wiki": {
+            "en": "Trundholm sun chariot",
+            "es": "Carro solar de Trundholm"
+          }
+        }
+      ]
+    },
+    {
+      "date": "-700",
+      "title": {
+        "en": "Bit, saddle and shoe",
+        "es": "Bocado, silla y herradura"
+      },
+      "text": {
+        "en": "For centuries riders sat on bare backs or simple cloths. The oldest saddle known, two leather cushions stuffed with hair and straw, was buried at Yanghai, in western China, about 2,700 years ago.",
+        "es": "Durante siglos los jinetes montaron a pelo o sobre simples mantas. La silla más antigua conocida, dos cojines de cuero rellenos de pelo y paja, fue enterrada en Yanghai, en el oeste de China, hace unos 2700 años."
+      },
+      "details": {
+        "en": "The chariot came first and riding in war much later, and the gear for riding grew slowly. The bit came early: cheekpieces of bone and antler, then bronze and, later, iron mouthpieces gave a rider control of the horse's head. Soft saddles followed. A woman buried at Yanghai, near Turpan, sometime between 727 and 396 BC was laid out as if seated on her saddle, made of cowhide cushions filled with deer and camel hair; the frozen Pazyryk tombs of the Altai held similar pads, finely decorated. Saddles with a rigid frame, which spread a rider's weight and held the rider in place, came later: the Romans used one with four horns, known from leather covers found at forts such as Vindolanda. Stirrups came last, in China about AD 300. Nailed iron horseshoes became common in Europe in the Middle Ages, though when they first appeared is debated; before them, the Romans tied iron 'hipposandals' on for hard roads.",
+        "es": "Primero vino el carro y mucho después la monta en la guerra, y el equipo para montar creció despacio. El bocado llegó pronto: piezas de hueso y de asta, luego embocaduras de bronce y, más tarde, de hierro le dieron al jinete control de la cabeza del caballo. Después vinieron las sillas blandas. Una mujer enterrada en Yanghai, cerca de Turfán, en algún momento entre 727 y 396 a. C., fue colocada como si estuviera sentada en su silla, hecha de cojines de cuero de vaca rellenos de pelo de ciervo y de camello; las tumbas heladas de Pazyryk, en el Altái, guardaban almohadillas parecidas, finamente decoradas. Las sillas con armazón rígido, que reparten el peso del jinete y lo sujetan, llegaron más tarde: los romanos usaban una de cuatro cuernos, conocida por fundas de cuero halladas en fuertes como Vindolanda. Los estribos llegaron al final, en China hacia el año 300. Las herraduras de hierro clavadas se hicieron comunes en Europa en la Edad Media, aunque se discute cuándo aparecieron; antes, los romanos ataban «hiposandalias» de hierro para los caminos duros."
+      },
+      "camera": {
+        "lon": 50,
+        "lat": 48,
+        "zoom": 2.2
+      },
+      "places": [
+        {
+          "id": "yanghai-saddle",
+          "name": {
+            "en": "The Yanghai saddle",
+            "es": "La silla de Yanghai"
+          },
+          "at": [
+            89.6,
+            42.8
+          ],
+          "cat": "horse",
+          "type": "site",
+          "date": "-700",
+          "place": {
+            "en": "Yanghai cemetery, near Turpan, Xinjiang, China",
+            "es": "Cementerio de Yanghai, cerca de Turfán, Xinjiang, China"
+          },
+          "country": "CHN",
+          "text": {
+            "en": "A cemetery of the Turpan basin where a woman was buried with the oldest known saddle, of about 727–396 BC: two leather cushions filled with deer and camel hair and straw.",
+            "es": "Un cementerio de la cuenca de Turfán donde una mujer fue enterrada con la silla de montar más antigua conocida, de hacia 727–396 a. C.: dos cojines de cuero rellenos de pelo de ciervo y de camello y de paja."
+          },
+          "details": {
+            "en": "Yanghai's dry desert soil has preserved hundreds of burials, with felt hats, woollen clothes and some of the oldest trousers in the world. The saddle was published in 2023 by Patrick Wertmann and colleagues. It has no wooden frame, but its stuffed cushions, stitched cover and girth were already the main parts of a soft saddle. It is as old as, or older than, the saddles of the Pazyryk tombs, which had been the oldest known.",
+            "es": "El suelo seco del desierto de Yanghai ha conservado cientos de entierros, con sombreros de fieltro, ropa de lana y algunos de los pantalones más antiguos del mundo. La silla fue publicada en 2023 por Patrick Wertmann y sus colegas. No tiene armazón de madera, pero sus cojines rellenos, su funda cosida y su cincha ya eran las partes principales de una silla blanda. Es tan antigua como las sillas de las tumbas de Pazyryk, que eran las más antiguas conocidas, o más todavía."
+          },
+          "wiki": {
+            "en": "Saddle",
+            "es": "Silla de montar"
+          }
+        },
+        {
+          "id": "pazyryk-burials",
+          "name": {
+            "en": "The Pazyryk burials",
+            "es": "Los kurganes de Pazyryk"
+          },
+          "at": [
+            88.4,
+            50.7333
+          ],
+          "cat": "horse",
+          "type": "site",
+          "date": "-300",
+          "place": {
+            "en": "Pazyryk valley, Ulagan District, Altai Republic, Russia",
+            "es": "Valle de Pazyryk, distrito de Ulagán, República de Altái, Rusia"
+          },
+          "country": "RUS",
+          "text": {
+            "en": "Frozen tombs of Altai chiefs, of the 4th–3rd centuries BC, which kept horses with their felt saddles, bridles and antlered masks, a carriage and the oldest knotted carpet.",
+            "es": "Tumbas heladas de jefes del Altái, de los siglos IV y III a. C., que conservaron caballos con sus sillas de fieltro, sus bridas y sus máscaras con astas, un carruaje y la alfombra anudada más antigua."
+          },
+          "details": {
+            "en": "Mikhail Gryaznov dug the first kurgan in 1929 and Sergei Rudenko the others in 1947–1949. Ice that formed in the log chambers preserved bodies, tattoos, clothes, felt hangings and the horses buried beside the chiefs, harnessed as if for a last ride. The finds, now in the Hermitage in Saint Petersburg, show how richly the riders of the steppe dressed their horses: saddle covers of felt and leather, cut-out animal figures, gold foil and decorated manes.",
+            "es": "Mijaíl Griáznov excavó el primer kurgán en 1929 y Serguéi Rudenko los demás en 1947–1949. El hielo formado en las cámaras de troncos conservó cuerpos, tatuajes, ropas, tapices de fieltro y los caballos enterrados junto a los jefes, enjaezados como para una última cabalgata. Los hallazgos, hoy en el Hermitage de San Petersburgo, muestran con cuánto lujo vestían a sus caballos los jinetes de la estepa: mantas de silla de fieltro y cuero, figuras de animales recortadas, láminas de oro y crines adornadas."
+          },
+          "wiki": { "en": "Pazyryk culture", "es": "" }
+        },
+        {
+          "id": "vindolanda",
+          "name": {
+            "en": "Vindolanda",
+            "es": "Vindolanda"
+          },
+          "at": [
+            -2.3606,
+            54.9911
+          ],
+          "cat": "horse",
+          "type": "site",
+          "date": "85",
+          "place": {
+            "en": "Near Hexham, Northumberland, England",
+            "es": "Cerca de Hexham, Northumberland, Inglaterra"
+          },
+          "country": "GBR",
+          "text": {
+            "en": "A Roman fort near Hadrian's Wall whose wet soil kept leather covers of four-horned saddles, the kind that held Roman cavalrymen firmly in place without stirrups.",
+            "es": "Un fuerte romano cerca del Muro de Adriano cuyo suelo húmedo conservó fundas de cuero de sillas de cuatro cuernos, las que sujetaban con firmeza a los jinetes romanos sin estribos."
+          },
+          "details": {
+            "en": "Vindolanda is famous for its writing tablets, but its waterlogged layers also kept shoes, tents and saddle covers from around AD 100. The covers, with holes for the horns, showed how the Roman saddle worked: two horns at the front and two at the back gripped the rider's thighs. In the 1980s the historian Peter Connolly built a working copy and showed that a rider could throw a spear, swing a sword and lean out of the saddle without stirrups.",
+            "es": "Vindolanda es famosa por sus tablillas escritas, pero sus capas empapadas también conservaron zapatos, tiendas y fundas de sillas de alrededor del año 100. Las fundas, con agujeros para los cuernos, mostraron cómo funcionaba la silla romana: dos cuernos delante y dos detrás sujetaban los muslos del jinete. En la década de 1980, el historiador Peter Connolly construyó una copia que funcionaba y mostró que un jinete podía lanzar una jabalina, blandir una espada e inclinarse fuera de la silla sin estribos."
+          },
+          "wiki": {
+            "en": "Vindolanda",
+            "es": "Vindolanda"
+          }
+        }
+      ]
+    },
+    {
+      "date": "850",
+      "title": {
+        "en": "The gait keeper",
+        "es": "El gen del paso"
+      },
+      "text": {
+        "en": "One change in the DMRT3 gene lets horses amble, a smooth four-beat gait. The oldest horses known to carry it lived in York about AD 850, and Norse settlers took it to Iceland.",
+        "es": "Un solo cambio en el gen DMRT3 permite a los caballos ir de paso llano, un andar suave en cuatro tiempos. Los caballos más antiguos que lo llevan vivieron en York hacia el año 850, y los colonos nórdicos lo llevaron a Islandia."
+      },
+      "details": {
+        "en": "Most horses walk, trot and gallop. Gaited horses, such as the Icelandic horse with its tölt, the Paso Fino and the Tennessee Walking Horse, have a smooth extra gait that spares the rider on long journeys. In 2012 Leif Andersson's team at Uppsala found that nearly all of them carry the same change in one gene, DMRT3, which works in the nerve cells of the spinal cord that coordinate the legs. They called it the 'gait keeper'. In 2016 a study of ancient horse DNA found the mutation first in horses from York of about 850–900 and soon after in Iceland, settled by Norse people from about 870. The ambling horse was probably bred in Britain and carried to Iceland on Norse ships, where it thrived; across medieval Europe ambling palfreys became the favoured mounts for travel, and the Spanish later took them to the Americas. The same gene also helps harness racers trot and pace fast without breaking into a gallop.",
+        "es": "La mayoría de los caballos caminan, trotan y galopan. Los caballos de paso, como el caballo islandés con su tölt, el paso fino y el Tennessee Walking Horse, tienen un andar extra y suave que descansa al jinete en los viajes largos. En 2012, el equipo de Leif Andersson en Uppsala halló que casi todos llevan el mismo cambio en un gen, DMRT3, que actúa en las neuronas de la médula espinal que coordinan las patas. Lo llamaron el «guardián del paso». En 2016, un estudio de ADN de caballos antiguos halló la mutación primero en caballos de York de hacia 850–900 y poco después en Islandia, poblada por nórdicos desde hacia 870. El caballo de paso probablemente se crió en Gran Bretaña y viajó a Islandia en barcos nórdicos, donde prosperó; en la Europa medieval los palafrenes de paso llano fueron las monturas preferidas para viajar, y más tarde los españoles los llevaron a América. El mismo gen ayuda a los caballos de carreras al trote a trotar y a ir de paso rápido sin pasar al galope."
+      },
+      "camera": {
+        "lon": -8,
+        "lat": 60,
+        "zoom": 3.4
+      },
+      "moves": [
+        {
+          "side": "gait",
+          "by": "sea",
+          "icon": "⛵",
+          "label": {
+            "en": "Ambling horses sail to Iceland",
+            "es": "Los caballos de paso navegan a Islandia"
+          },
+          "path": [
+            [
+              -0.4,
+              54.3
+            ],
+            [
+              -1,
+              56.5
+            ],
+            [
+              -2,
+              59
+            ],
+            [
+              -4.5,
+              60.8
+            ],
+            [
+              -6.6,
+              61.9
+            ],
+            [
+              -10,
+              63.4
+            ],
+            [
+              -13.5,
+              64.6
+            ],
+            [
+              -15,
+              64
+            ],
+            [
+              -17,
+              63.45
+            ],
+            [
+              -18.5,
+              63.35
+            ],
+            [
+              -20.2,
+              63.4
+            ]
+          ]
+        }
+      ],
+      "places": [
+        {
+          "id": "york-ambling-horses",
+          "name": {
+            "en": "The ambling horses of York",
+            "es": "Los caballos de paso de York"
+          },
+          "at": [
+            -1.0815,
+            53.959
+          ],
+          "cat": "horse",
+          "type": "site",
+          "date": "850",
+          "place": {
+            "en": "York, England",
+            "es": "York, Inglaterra"
+          },
+          "country": "GBR",
+          "text": {
+            "en": "Horse bones from Viking-age York, of about 850–900, are the oldest yet found carrying the 'gait keeper' mutation of the ambling horses.",
+            "es": "Huesos de caballo de la York de la época vikinga, de hacia 850–900, son los más antiguos hallados hasta ahora con la mutación del «guardián del paso» de los caballos de paso llano."
+          },
+          "details": {
+            "en": "York, the Viking Jórvík, was a busy trading town after the Norse took it in 866. In 2016 Saskia Wutke, Arne Ludwig and colleagues tested ancient horses from across Eurasia for the DMRT3 mutation. It was missing in older horses and first appeared in these English bones, and soon after in Iceland. The researchers suggest that ambling horses, prized for comfortable travel, were bred in Britain and taken to Iceland by Norse settlers, then spread across medieval Europe.",
+            "es": "York, la Jórvík vikinga, era un activo pueblo comercial después de que los nórdicos la tomaran en 866. En 2016, Saskia Wutke, Arne Ludwig y sus colegas buscaron la mutación DMRT3 en caballos antiguos de toda Eurasia. Faltaba en los caballos más antiguos y apareció primero en estos huesos ingleses, y poco después en Islandia. Los investigadores sugieren que los caballos de paso llano, apreciados para viajar con comodidad, se criaron en Gran Bretaña y los colonos nórdicos los llevaron a Islandia, y luego se extendieron por la Europa medieval."
+          },
+          "wiki": { "en": "Ambling gait", "es": "" }
+        },
+        {
+          "id": "gait-keeper-study",
+          "name": {
+            "en": "The 'gait keeper' discovery (2012)",
+            "es": "El descubrimiento del «guardián del paso» (2012)"
+          },
+          "at": [
+            17.6283,
+            59.8423
+          ],
+          "cat": "horse",
+          "type": "work",
+          "date": "2012-08-30",
+          "by": {
+            "en": "Leif Andersson and colleagues",
+            "es": "Leif Andersson y colegas"
+          },
+          "place": {
+            "en": "Uppsala, Sweden",
+            "es": "Upsala, Suecia"
+          },
+          "country": "SWE",
+          "text": {
+            "en": "In 2012 Leif Andersson's team found that one change in the DMRT3 gene lets horses pace and tölt. It is shared by gaited breeds and trotters across the world.",
+            "es": "En 2012, el equipo de Leif Andersson halló que un cambio en el gen DMRT3 permite a los caballos ir de paso y de tölt. Lo comparten las razas de paso y los trotones de todo el mundo."
+          },
+          "details": {
+            "en": "The team compared Icelandic horses that can pace, a fast lateral gait, with those that cannot, and found one region of the genome that made the difference. The mutation cuts short a protein in spinal nerve cells; mice without the gene moved their legs in unusual patterns. Later tests of 141 breeds found it in most gaited breeds, from the Mongolian horse to the Peruvian Paso, and in harness racers. Breeders now use a DNA test for it.",
+            "es": "El equipo comparó caballos islandeses que pueden ir de paso, un andar lateral rápido, con otros que no pueden, y halló una región del genoma que marcaba la diferencia. La mutación acorta una proteína de las neuronas de la médula espinal; los ratones sin el gen movían las patas de manera extraña. Pruebas posteriores en 141 razas la hallaron en la mayoría de las razas de paso, del caballo mongol al caballo peruano de paso, y en los caballos de carreras al trote. Hoy los criadores usan una prueba de ADN para detectarla."
+          }
+        },
+        {
+          "id": "icelandic-horse",
+          "name": {
+            "en": "Icelandic horse",
+            "es": "Caballo islandés"
+          },
+          "at": [
+            -19.45,
+            65.55
+          ],
+          "cat": "horse",
+          "type": "breed",
+          "date": "874",
+          "place": {
+            "en": "Iceland; Skagafjörður is its best-known breeding region",
+            "es": "Islandia; Skagafjörður es su región de cría más conocida"
+          },
+          "country": "ISL",
+          "text": {
+            "en": "The small, tough horse brought by Norse settlers from about 870. No horse has been brought in since a law of 982, and it keeps the tölt, a smooth running walk, and the flying pace.",
+            "es": "El caballo pequeño y resistente que trajeron los colonos nórdicos desde hacia 870. Desde una ley de 982 no se ha traído ningún caballo, y conserva el tölt, un paso llano suave, y el paso volador."
+          },
+          "details": {
+            "en": "Iceland's horses came with the first settlers from Norway and the British Isles. The Althing, the island's assembly, is said to have banned imports of horses in 982, and the ban still holds: an Icelandic horse that leaves the country may never return. Kept apart for over a thousand years, the breed carries the DMRT3 mutation at a high rate and has five gaits: walk, trot, canter, tölt and flying pace. Horses were vital for travel in a land without roads, and some 80,000 live in Iceland today, with many more abroad.",
+            "es": "Los caballos de Islandia llegaron con los primeros colonos de Noruega y de las islas británicas. Se dice que el Althing, la asamblea de la isla, prohibió importar caballos en 982, y la prohibición sigue vigente: un caballo islandés que sale del país no puede volver. Aislada durante más de mil años, la raza lleva la mutación DMRT3 con mucha frecuencia y tiene cinco andares: paso, trote, galope, tölt y paso volador. Los caballos eran vitales para viajar en una tierra sin caminos, y hoy viven en Islandia unos 80 000, y muchos más en el extranjero."
+          },
+          "wiki": {
+            "en": "Icelandic horse",
+            "es": "Caballo islandés"
+          }
+        }
+      ]
+    },
+    {
+      "date": "1909",
+      "title": {
+        "en": "The last wild horses",
+        "es": "Los últimos caballos salvajes"
+      },
+      "text": {
+        "en": "The tarpan, Europe's last free-living horse, died out in 1909. Przewalski's horse survived only in zoos, and breeders tried to bring back the 'wild horse' from farm ponies.",
+        "es": "El tarpán, el último caballo de vida libre de Europa, se extinguió en 1909. El caballo de Przewalski solo sobrevivió en zoológicos, y los criadores intentaron recuperar el «caballo salvaje» a partir de ponis de granja."
+      },
+      "details": {
+        "en": "Free-living horses roamed the steppes of Ukraine and southern Russia into the 19th century. Farmers hunted them because they ate hay and lured away domestic mares, and the last known tarpan died in captivity in 1909. Whether tarpans were truly wild or feral horses mixed with domestic ones is still debated. In Mongolia, Przewalski's horse held out in the Dzungarian Gobi until the 1960s; it was saved by breeding the few caught around 1900 in zoos, and returned to the wild from 1992. In the 1930s scientists tried to 'recreate' the tarpan: in Poland Tadeusz Vetulani bred mouse-dun farm horses in the Białowieża forest, giving the Konik, and in Portugal Ruy d'Andrade kept the dun Sorraia horses as a living relic of the wild horse of Iberia. DNA shows that these are domestic horses, hardy and old-looking. Since DNA also showed Przewalski's horses descend from the herds of Botai, it seems that no truly wild horse survives anywhere.",
+        "es": "Los caballos de vida libre recorrieron las estepas de Ucrania y del sur de Rusia hasta el siglo XIX. Los granjeros los cazaban porque se comían el heno y se llevaban a las yeguas domésticas, y el último tarpán conocido murió en cautiverio en 1909. Todavía se discute si los tarpanes eran salvajes de verdad o caballos cimarrones mezclados con domésticos. En Mongolia, el caballo de Przewalski resistió en el Gobi de Dzungaria hasta la década de 1960; se salvó criando en zoológicos a los pocos capturados hacia 1900, y volvió a la vida libre desde 1992. En la década de 1930, algunos científicos intentaron «recrear» el tarpán: en Polonia, Tadeusz Vetulani crió caballos de granja de color ratonero en el bosque de Białowieża, de donde salió el konik, y en Portugal Ruy d'Andrade conservó los caballos sorraia, de color bayo, como reliquia viva del caballo salvaje de la península ibérica. El ADN muestra que son caballos domésticos, resistentes y de aspecto antiguo. Como el ADN también mostró que los caballos de Przewalski descienden de las manadas de Botai, parece que ya no queda en ninguna parte un caballo verdaderamente salvaje."
+      },
+      "camera": {
+        "lon": 40,
+        "lat": 50,
+        "zoom": 2.3
+      },
+      "places": [
+        {
+          "id": "tarpan",
+          "name": {
+            "en": "Tarpan",
+            "es": "Tarpán"
+          },
+          "at": [
+            34,
+            46.7
+          ],
+          "cat": "horse",
+          "type": "breed",
+          "date": "1769",
+          "place": {
+            "en": "The steppes of southern Ukraine, around Kherson",
+            "es": "Las estepas del sur de Ucrania, en torno a Jersón"
+          },
+          "country": "UKR",
+          "text": {
+            "en": "The free-living horse of the western steppes, mouse-dun with a dark mane, seen and described by Samuel Gmelin in 1769. The last known one died in captivity in 1909.",
+            "es": "El caballo de vida libre de las estepas occidentales, de color ratonero y crin oscura, que Samuel Gmelin vio y describió en 1769. El último conocido murió en cautiverio en 1909."
+          },
+          "details": {
+            "en": "Gmelin, a German naturalist exploring for the Russian Academy of Sciences, saw the horses near Bobrov in 1769 and described them as small, fast and grey-brown. Herds raided farms and stole domestic mares, and they were hunted out; the last free mare was killed in the Kherson steppe around 1879. Some scientists see the tarpan as Europe's last wild horse, others as a feral mix of wild and domestic horses. The name lives on in breeds bred to look like it.",
+            "es": "Gmelin, un naturalista alemán que exploraba para la Academia de Ciencias de Rusia, vio los caballos cerca de Bobrov en 1769 y los describió como pequeños, veloces y de color pardo grisáceo. Las manadas asaltaban granjas y se llevaban yeguas domésticas, y fueron cazadas hasta desaparecer; la última yegua libre murió en la estepa de Jersón hacia 1879. Algunos científicos ven en el tarpán el último caballo salvaje de Europa, y otros una mezcla cimarrona de caballos salvajes y domésticos. El nombre sigue vivo en razas criadas para parecérsele."
+          },
+          "wiki": { "en": "Tarpan", "es": "Equus ferus ferus" }
+        },
+        {
+          "id": "przewalskis-horse",
+          "name": {
+            "en": "Przewalski's horse (takhi)",
+            "es": "Caballo de Przewalski (takhi)"
+          },
+          "at": [
+            105.8783,
+            47.765
+          ],
+          "cat": "horse",
+          "type": "place",
+          "date": "1992",
+          "place": {
+            "en": "Hustai National Park, Töv Province, Mongolia",
+            "es": "Parque nacional Hustai, provincia de Töv, Mongolia"
+          },
+          "country": "MNG",
+          "text": {
+            "en": "The stocky horse of the Mongolian steppe, descended from Botai's horses, died out in the wild in the 1960s; bred in zoos, it was brought back to Mongolia's Hustai park in 1992.",
+            "es": "El robusto caballo de la estepa mongola, descendiente de los caballos de Botai, se extinguió en estado salvaje en la década de 1960; criado en zoológicos, volvió al parque Hustai de Mongolia en 1992."
+          },
+          "details": {
+            "en": "The takhi, as Mongolians call it, became known in Europe from a skull and hide given to the explorer Nikolai Przhevalsky in 1878. Hunting, war and herders' livestock pushed it out of its last refuge in the Dzungarian Gobi; the last one seen in the wild was in 1969. All living Przewalski's horses descend from about a dozen animals caught around 1900 and one domestic mare. Bred in zoos, they were returned to Hustai and other reserves from 1992, and hundreds now live free in Mongolia again.",
+            "es": "El takhi, como lo llaman los mongoles, se conoció en Europa por un cráneo y una piel entregados al explorador Nikolái Przhevalski en 1878. La caza, la guerra y el ganado de los pastores lo expulsaron de su último refugio en el Gobi de Dzungaria; el último visto en libertad fue en 1969. Todos los caballos de Przewalski vivos descienden de una docena de animales capturados hacia 1900 y de una yegua doméstica. Criados en zoológicos, volvieron a Hustai y otras reservas desde 1992, y hoy cientos viven de nuevo en libertad en Mongolia."
+          },
+          "wiki": {
+            "en": "Przewalski's horse",
+            "es": "Equus ferus przewalskii"
+          }
+        },
+        {
+          "id": "konik",
+          "name": {
+            "en": "Konik",
+            "es": "Konik"
+          },
+          "at": [
+            22.72,
+            50.54
+          ],
+          "cat": "horse",
+          "type": "breed",
+          "date": "1923",
+          "place": {
+            "en": "Around Biłgoraj, south-eastern Poland",
+            "es": "En torno a Biłgoraj, sureste de Polonia"
+          },
+          "country": "POL",
+          "text": {
+            "en": "A small mouse-dun horse of eastern Poland, named as a breed in the 1920s by Tadeusz Vetulani, who believed these farm horses carried tarpan blood. Today koniks graze nature reserves across Europe.",
+            "es": "Un caballo pequeño y ratonero del este de Polonia, reconocido como raza en la década de 1920 por Tadeusz Vetulani, que creía que estos caballos de granja tenían sangre de tarpán. Hoy los koniks pastan en reservas naturales de toda Europa."
+          },
+          "details": {
+            "en": "Vetulani, a professor at Poznań, studied the small horses of peasant farms around Biłgoraj, and in 1936 bought some of the right colour and build and kept them free-living in the Białowieża forest. During the Second World War the herd was scattered, and some were taken to Germany, where the Heck brothers used them in their own 'tarpan' project. After the war Polish breeders carried on at Popielno, in Masuria. DNA shows koniks are domestic horses like any other, but their hardiness makes them good grazers of wetlands, from the Netherlands to Latvia.",
+            "es": "Vetulani, profesor en Poznań, estudió los caballos pequeños de las granjas campesinas de la zona de Biłgoraj, y en 1936 compró algunos del color y la complexión adecuados y los dejó vivir libres en el bosque de Białowieża. Durante la Segunda Guerra Mundial la manada se dispersó, y algunos fueron llevados a Alemania, donde los hermanos Heck los usaron en su propio proyecto de «tarpán». Después de la guerra, criadores polacos siguieron en Popielno, en Masuria. El ADN muestra que los koniks son caballos domésticos como cualquier otro, pero su resistencia los hace buenos pastadores de humedales, de los Países Bajos a Letonia."
+          },
+          "wiki": {
+            "en": "Konik",
+            "es": "Konik"
+          }
+        },
+        {
+          "id": "sorraia",
+          "name": {
+            "en": "Sorraia",
+            "es": "Sorraia"
+          },
+          "at": [
+            -8.53,
+            38.96
+          ],
+          "cat": "horse",
+          "type": "breed",
+          "date": "1937",
+          "place": {
+            "en": "The lower Sorraia valley, near Coruche, Portugal",
+            "es": "Valle bajo del Sorraia, cerca de Coruche, Portugal"
+          },
+          "country": "PRT",
+          "text": {
+            "en": "A small dun horse with stripes on its legs, kept from 1937 by the Portuguese zoologist Ruy d'Andrade, who saw in it the ancient wild horse of Iberia.",
+            "es": "Un caballo bayo y pequeño con rayas en las patas, conservado desde 1937 por el zoólogo portugués Ruy d'Andrade, que veía en él al antiguo caballo salvaje de la península ibérica."
+          },
+          "details": {
+            "en": "D'Andrade first saw these horses in 1920 near the Sorraia river and in 1937 gathered a few to found a herd. He believed they were the ancestors of the Andalusian, the Lusitano and the horses taken to the Americas. Only a few hundred Sorraias live today, all descended from those few, and inbreeding is a worry. Genetic studies so far show it is a domestic horse descended, like all others, from the DOM2 line, but an old and rare type worth keeping.",
+            "es": "D'Andrade vio por primera vez estos caballos en 1920 cerca del río Sorraia y en 1937 reunió unos pocos para fundar una manada. Creía que eran los ancestros del andaluz, del lusitano y de los caballos llevados a América. Hoy solo viven unos pocos cientos de sorraias, todos descendientes de aquellos pocos, y la consanguinidad preocupa. Los estudios genéticos muestran hasta ahora que es un caballo doméstico que desciende, como todos, del linaje DOM2, pero de un tipo antiguo y raro que vale la pena conservar."
+          },
+          "wiki": {
+            "en": "Sorraia",
+            "es": "Sorraia"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2011-11",
+      "title": {
+        "en": "Spots on the cave wall",
+        "es": "Manchas en la pared de la cueva"
+      },
+      "text": {
+        "en": "Ancient DNA showed in 2011 that leopard-spotted horses roamed Ice Age Europe, so the Pech Merle painters drew what they saw. After taming, breeders multiplied colours that wild horses rarely had.",
+        "es": "El ADN antiguo mostró en 2011 que en la Europa glacial había caballos con manchas de leopardo: los pintores de Pech Merle dibujaron lo que veían. Tras domesticarlos, los criadores multiplicaron colores raros en la naturaleza."
+      },
+      "details": {
+        "en": "Wild horses were mostly bay or dun, colours that hide an animal on the open steppe. In 2009 Arne Ludwig, Michael Hofreiter and colleagues tested ancient horses for the genes behind coat colour and found that, soon after taming, colours multiplied: chestnut, black, white spotting, cream and more. Breeders kept them, perhaps to tell their animals apart, perhaps to show off, perhaps because a striking horse was worth more. In 2011 a second study, led by Melanie Pruvost, read the colour genes of 31 horses from before domestication, from Siberia to Iberia. Eighteen were bay, seven black and six carried the leopard-complex gene that gives a pale coat with dark spots, as on the Appaloosa and the Knabstrupper today. All the colours of the cave paintings, including the spots of Pech Merle, were therefore real. The study settled a long argument: the cave painters were showing the horses they hunted, not only symbols.",
+        "es": "Los caballos salvajes eran casi siempre castaños o bayos, colores que esconden a un animal en la estepa abierta. En 2009, Arne Ludwig, Michael Hofreiter y sus colegas estudiaron en caballos antiguos los genes del color del pelaje y hallaron que, poco después de la domesticación, los colores se multiplicaron: alazán, negro, manchas blancas, crema y más. Los criadores los conservaron, quizá para distinguir a sus animales, quizá para lucirse, quizá porque un caballo llamativo valía más. En 2011, un segundo estudio, dirigido por Melanie Pruvost, leyó los genes del color de 31 caballos anteriores a la domesticación, de Siberia a la península ibérica. Dieciocho eran castaños, siete negros y seis llevaban el gen del complejo leopardo, que da un pelaje claro con manchas oscuras, como el del appaloosa y el knabstrupper actuales. Todos los colores de las pinturas rupestres, incluidas las manchas de Pech Merle, eran por lo tanto reales. El estudio zanjó una larga discusión: los pintores de las cuevas mostraban los caballos que cazaban, y no solo símbolos."
+      },
+      "camera": {
+        "lon": 12.5,
+        "lat": 54,
+        "zoom": 5.4
+      },
+      "places": [
+        {
+          "id": "cave-horse-colours-study",
+          "name": {
+            "en": "The cave horses' colours (2011)",
+            "es": "Los colores de los caballos de las cuevas (2011)"
+          },
+          "at": [
+            13.5181,
+            52.478
+          ],
+          "cat": "horse",
+          "type": "work",
+          "date": "2011-11",
+          "by": {
+            "en": "Melanie Pruvost, Arne Ludwig, Michael Hofreiter and colleagues",
+            "es": "Melanie Pruvost, Arne Ludwig, Michael Hofreiter y colegas"
+          },
+          "place": {
+            "en": "Leibniz Institute for Zoo and Wildlife Research, Berlin, Germany",
+            "es": "Instituto Leibniz de Investigación en Zoológicos y Fauna Silvestre, Berlín, Alemania"
+          },
+          "country": "DEU",
+          "text": {
+            "en": "A study of ancient horse DNA that found the leopard-spotting gene in horses of the Ice Age, so the spotted horses of Pech Merle may have been drawn from life.",
+            "es": "Un estudio de ADN de caballos antiguos que halló el gen de las manchas de leopardo en caballos de la Edad de Hielo, así que los caballos moteados de Pech Merle quizá se dibujaron del natural."
+          },
+          "details": {
+            "en": "The team read the coat-colour genes of 31 horses from before domestication, found at sites from Siberia to Iberia. Eighteen were bay, seven black and six leopard-spotted. Published in PNAS, it answered art historians who had argued that the dots of Pech Merle were abstract signs. It built on the same group's 2009 study in Science, which showed that coat colours became far more varied once people began to breed horses.",
+            "es": "El equipo leyó los genes del color del pelaje de 31 caballos anteriores a la domesticación, hallados en sitios de Siberia a la península ibérica. Dieciocho eran castaños, siete negros y seis tenían manchas de leopardo. Publicado en PNAS, respondió a los historiadores del arte que sostenían que los puntos de Pech Merle eran signos abstractos. Partía del estudio del mismo grupo de 2009 en Science, que mostró que los colores del pelaje se volvieron mucho más variados cuando la gente empezó a criar caballos."
+          },
+          "wiki": {
+            "en": "Leopard complex",
+            "es": ""
+          }
+        },
+        {
+          "id": "knabstrupper",
+          "name": {
+            "en": "Knabstrupper",
+            "es": "Knabstrupper"
+          },
+          "at": [
+            11.58,
+            55.64
+          ],
+          "cat": "horse",
+          "type": "breed",
+          "date": "1812",
+          "place": {
+            "en": "The Knabstrup estate, Zealand, Denmark",
+            "es": "La finca de Knabstrup, Selandia, Dinamarca"
+          },
+          "country": "DNK",
+          "text": {
+            "en": "Denmark's spotted horse, founded in 1812 from a leopard-spotted mare, the Flaebe mare, bought by Major Villars Lunn of the Knabstrup estate.",
+            "es": "El caballo moteado de Dinamarca, fundado en 1812 a partir de una yegua con manchas de leopardo, la yegua de Flaebe, comprada por el mayor Villars Lunn de la finca de Knabstrup."
+          },
+          "details": {
+            "en": "The mare, said to be of Spanish blood, was bred to Frederiksborg stallions, and her spotted foals were prized as carriage, cavalry and circus horses. Breeding for colour alone, and too much inbreeding, weakened the line in the late 19th century, and crosses with other breeds in the 20th century saved it. Its spots come from the same leopard-complex gene as the Appaloosa's, the one a 2011 study found in horses of the Ice Age.",
+            "es": "La yegua, de la que se decía que tenía sangre española, se cruzó con sementales de Frederiksborg, y sus potros moteados fueron muy apreciados como caballos de carruaje, de caballería y de circo. La cría solo por el color y demasiada consanguinidad debilitaron el linaje a fines del siglo XIX, y los cruces con otras razas en el siglo XX lo salvaron. Sus manchas vienen del mismo gen del complejo leopardo que las del appaloosa, el que un estudio de 2011 halló en caballos de la Edad de Hielo."
+          },
+          "wiki": { "en": "Knabstrupper", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "2024-06-06",
+      "title": {
+        "en": "Breeding speeds up",
+        "es": "La cría se acelera"
+      },
+      "text": {
+        "en": "In 2024, 475 ancient genomes showed that breeders nearly halved the time between horse generations about 2200 BC, the moment the horse became the engine of the Bronze Age.",
+        "es": "En 2024, 475 genomas antiguos mostraron que los criadores casi redujeron a la mitad el tiempo entre generaciones de caballos hacia 2200 a. C., el momento en que el caballo se volvió el motor de la Edad del Bronce."
+      },
+      "details": {
+        "en": "Pablo Librado, Ludovic Orlando and colleagues measured, in the genomes of ancient horses, how closely related each animal's parents were and how long the gaps were between generations. Around 2200 BC the generation time dropped from about seven years to about four, while the DOM2 population grew fast. Breeders were deciding which horses mated and raising foals young to meet a booming demand for chariot and riding horses. The study found no such breeding in Yamnaya times, which casts doubt on the idea of mass horseback migrations about 3000 BC; any riding then was on a small scale. Today about 60 million horses live in the world. All of them, from Shetland ponies to Thoroughbreds and the horses of the Mongolian steppe, are children of the DOM2 horses of the Don, except for a few thousand Przewalski's horses, the last heirs of Botai.",
+        "es": "Pablo Librado, Ludovic Orlando y sus colegas midieron, en los genomas de caballos antiguos, qué tan emparentados estaban los padres de cada animal y cuánto tiempo pasaba entre generaciones. Hacia 2200 a. C., el tiempo entre generaciones bajó de unos siete años a unos cuatro, mientras la población DOM2 crecía rápido. Los criadores decidían qué caballos se apareaban y criaban potros jóvenes para responder a una demanda en auge de caballos de carro y de monta. El estudio no halló esa cría en la época yamnaya, lo que pone en duda la idea de migraciones masivas a caballo hacia 3000 a. C.; si se montaba entonces, era en pequeña escala. Hoy viven en el mundo unos 60 millones de caballos. Todos, de los ponis Shetland a los pura sangre y los caballos de la estepa mongola, son hijos de los caballos DOM2 del Don, salvo unos pocos miles de caballos de Przewalski, los últimos herederos de Botai."
+      },
+      "camera": {
+        "lon": 1.4,
+        "lat": 44,
+        "zoom": 4.2
+      },
+      "places": [
+        {
+          "id": "horse-mobility-study-2024",
+          "name": {
+            "en": "The 2024 horse-breeding study",
+            "es": "El estudio de 2024 sobre la cría de caballos"
+          },
+          "at": [
+            1.45,
+            43.56
+          ],
+          "cat": "horse",
+          "type": "work",
+          "date": "2024-06-06",
+          "by": {
+            "en": "Pablo Librado, Ludovic Orlando and colleagues",
+            "es": "Pablo Librado, Ludovic Orlando y colegas"
+          },
+          "place": {
+            "en": "Centre for Anthropobiology and Genomics of Toulouse, France",
+            "es": "Centro de Antropobiología y Genómica de Toulouse, Francia"
+          },
+          "country": "FRA",
+          "text": {
+            "en": "A Nature study of 475 ancient horse genomes that dated the start of controlled horse breeding, and of travel on horseback across Eurasia, to about 2200 BC.",
+            "es": "Un estudio de Nature de 475 genomas antiguos de caballos que fechó hacia 2200 a. C. el comienzo de la cría controlada de caballos y de los viajes a caballo por toda Eurasia."
+          },
+          "details": {
+            "en": "By counting long stretches of DNA inherited identically from both parents, the team estimated each population's size and generation time through the past. The drop in generation time around 2200 BC, they argue, marks the moment people began to breed horses at scale. The paper's title sums it up: 'Widespread horse-based mobility arose around 2200 BCE in Eurasia'. It challenged the view that the Yamnaya spread across Europe on horseback some 800 years earlier.",
+            "es": "Contando largos tramos de ADN heredados idénticos de ambos padres, el equipo estimó el tamaño de cada población y el tiempo entre generaciones a lo largo del pasado. La caída del tiempo entre generaciones hacia 2200 a. C., sostienen, marca el momento en que la gente empezó a criar caballos a gran escala. El título del artículo lo resume: «La movilidad generalizada a caballo surgió hacia 2200 a. C. en Eurasia». Puso en duda la idea de que los yamnaya se extendieron por Europa a caballo unos 800 años antes."
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "Generation time",
+                "es": "Tiempo entre generaciones"
+              },
+              "value": {
+                "en": "About 7 years, then about 4 after 2200 BC",
+                "es": "Unos 7 años, y unos 4 después de 2200 a. C."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "en": "No tamed animal changed history more than the horse: for 4,000 years it set the speed of war, trade and news, until engines took over in the 20th century. The story of its taming is still being rewritten: cave art, Botai's pots, the Dereivka stallion and the Yamnaya skeletons each told a different tale, until ancient DNA pointed to the lower Volga–Don about 2200 BC. The truly wild horses are gone, and every horse alive except Przewalski's horse descends from the DOM2 herds that breeders made calm, strong and quick to multiply.",
+    "es": "Ningún animal domesticado cambió más la historia que el caballo: durante 4000 años marcó la velocidad de la guerra, el comercio y las noticias, hasta que los motores lo reemplazaron en el siglo XX. La historia de su domesticación se sigue reescribiendo: el arte de las cuevas, las vasijas de Botai, el semental de Dereivka y los esqueletos yamnaya contaron cada uno una historia distinta, hasta que el ADN antiguo señaló el bajo Volga y el Don hacia 2200 a. C. Los caballos verdaderamente salvajes desaparecieron, y todos los caballos vivos salvo el de Przewalski descienden de las manadas DOM2 que los criadores volvieron tranquilas, fuertes y rápidas para multiplicarse."
+  },
+  "sources": [
+    {
+      "title": "Outram et al., 'The earliest horse harnessing and milking', Science (2009)",
+      "url": "https://doi.org/10.1126/science.1168594"
+    },
+    {
+      "title": "Gaunitz et al., 'Ancient genomes revisit the ancestry of domestic and Przewalski's horses', Science (2018)",
+      "url": "https://doi.org/10.1126/science.aao3297"
+    },
+    {
+      "title": "Librado et al., 'The origins and spread of domestic horses from the Western Eurasian steppes', Nature (2021)",
+      "url": "https://doi.org/10.1038/s41586-021-04018-9"
+    },
+    {
+      "title": "Librado et al., 'Widespread horse-based mobility arose around 2200 BCE in Eurasia', Nature (2024)",
+      "url": "https://doi.org/10.1038/s41586-024-07597-5"
+    },
+    {
+      "title": "Trautmann et al., 'First bioanthropological evidence for Yamnaya horsemanship', Science Advances (2023)",
+      "url": "https://doi.org/10.1126/sciadv.ade2451"
+    },
+    {
+      "title": "Taylor & Barrón-Ortiz, 'Rethinking the evidence for early horse domestication at Botai', Scientific Reports (2021)",
+      "url": "https://doi.org/10.1038/s41598-021-86832-9"
+    },
+    {
+      "title": "Orlando et al., 'Recalibrating Equus evolution using the genome sequence of an early Middle Pleistocene horse', Nature (2013)",
+      "url": "https://doi.org/10.1038/nature12323"
+    },
+    {
+      "title": "Murchie et al., 'Collapse of the mammoth-steppe in central Yukon as revealed by ancient environmental DNA', Nature Communications (2021)",
+      "url": "https://doi.org/10.1038/s41467-021-27439-6"
+    },
+    {
+      "title": "McMaster University, 'Ancient DNA found in soil samples reveals mammoths, Yukon wild horses survived thousands of years longer than believed'",
+      "url": "https://news.mcmaster.ca/ancient-dna-found-in-soil-samples-reveals-mammoths-yukon-wild-horses-survived-thousands-of-years-longer-than-believed/"
+    },
+    {
+      "title": "Andersson et al., 'Mutations in DMRT3 affect locomotion in horses and spinal circuit function in mice', Nature (2012)",
+      "url": "https://doi.org/10.1038/nature11399"
+    },
+    {
+      "title": "Wutke et al., 'The origin of ambling horses', Current Biology (2016)",
+      "url": "https://doi.org/10.1016/j.cub.2016.07.001"
+    },
+    {
+      "title": "Ludwig et al., 'Coat color variation at the beginning of horse domestication', Science (2009)",
+      "url": "https://doi.org/10.1126/science.1172750"
+    },
+    {
+      "title": "Pruvost et al., 'Genotypes of predomestic horses match phenotypes painted in Paleolithic works of cave art', PNAS (2011)",
+      "url": "https://doi.org/10.1073/pnas.1108982108"
+    },
+    {
+      "title": "Archaeology magazine, '2,700-year-old saddle found in China' (Yanghai, 2023)",
+      "url": "https://archaeology.org/news/2023/05/25/230526-china-yanghai-saddle/"
+    },
+    {
+      "title": "Roche de Solutré: the history of research",
+      "url": "https://rochedesolutre.com/en/prehistory-to-discover/high-place-of-prehistory/the-history-of-research/"
+    },
+    {
+      "title": "American Museum of Natural History, The Horse: a slaughtering site (Solutré)",
+      "url": "https://amnh.org/exhibitions/horse/horses-and-hunters/slaughtering-site"
+    },
+    {
+      "title": "David W. Anthony, The Horse, the Wheel, and Language (Princeton University Press, 2007)",
+      "url": "https://press.princeton.edu/books/paperback/9780691148182/the-horse-the-wheel-and-language"
+    },
+    {
+      "title": "Wikipedia: Domestication of the horse",
+      "url": "https://en.wikipedia.org/wiki/Domestication_of_the_horse"
+    }
+  ]
+}

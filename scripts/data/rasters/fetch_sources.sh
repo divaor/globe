@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Download every input of the raster / climate-layer build into SRC_DIR.
 # Use a new, empty directory: everything in it is untrusted third-party data.
-# Only GitHub (raw), the npm registry and PyPI are contacted.
+# Only GitHub (raw), the npm registry, PyPI and NOAA PSL (one file) are contacted.
 #
 # Usage: scripts/data/rasters/fetch_sources.sh SRC_DIR
 set -euo pipefail
@@ -11,7 +11,7 @@ cd "$SRC"
 RAW=https://raw.githubusercontent.com
 get() { curl -sS -fL --retry 3 -o "$2" "$1"; printf '  %-48s %10s bytes\n' "$2" "$(stat -c %s "$2")"; }
 
-mkdir -p basemap nc geocat ne koppen pypi
+mkdir -p basemap nc geocat ne koppen pypi psl
 
 echo "basemap images (matplotlib/basemap, basemap-data)"
 for f in bmng.jpg shadedrelief.jpg etopo1.jpg; do
@@ -25,6 +25,9 @@ echo "NCAR/geocat-datafiles: ERA-Interim 2 m temperature 2005, GPCP v2.2 1979-20
 for f in T2M_ERAINT_rectilinear_grid_2D.nc V22_GPCP.1979-2010.nc; do
   get "$RAW/NCAR/geocat-datafiles/main/netcdf_files/$f" "geocat/$f"
 done
+
+echo "NOAA PSL: NCEP/NCAR Reanalysis 1 monthly mean air temperature, 1991-2020 normals (How the seasons work)"
+get "https://downloads.psl.noaa.gov/Datasets/ncep.reanalysis.derived/surface/air.sig995.mon.ltm.1991-2020.nc" "psl/air.sig995.mon.ltm.1991-2020.nc"
 
 echo "Natural Earth 50m land, lakes, Antarctic ice shelves"
 for f in ne_50m_land ne_50m_lakes ne_50m_antarctic_ice_shelves_polys; do

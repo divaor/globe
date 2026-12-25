@@ -26,6 +26,8 @@ import {
   type Plant, type PlantGroup, type Garden, type FamousTree, type Spectacle, type Crop, type GreenData,
 } from '../../green/data';
 import { plantCard, gardenCard, treeCard, ecoCard, spectacleCard, cropCard, plantStatusBadge, spectacleKind, monthsText, type GreenLinks } from '../../green/cards';
+import { begunBy, dateText, thenKey, thenYear } from '../../then/filters';
+import { yearOfAgo } from '../../then/when';
 
 let APP: App | null = null;
 let SHELL: Shell | null = null;
@@ -310,6 +312,11 @@ export const plantsOfTheWorld: LayerDef = {
 
 // ---- Botanical gardens and Famous trees -----------------------------------------------------------------------
 const least = (z: number) => (z < 2 ? 40 : z < 3 ? 25 : z < 4 ? 14 : z < 5 ? 8 : z < 6 ? 4 : 0);
+/** At a past date (the Time machine) there are far fewer: up to this many are all shown at any zoom. */
+const FEW_THEN = 80;
+
+/** The gardens of the kind chosen; at a past date, those founded by then (a garden with no known founding year is left out). */
+const gardensThen = (kind: string) => (gardens ?? []).filter((g) => (kind === 'all' || g.k === kind) && begunBy(g.since));
 
 export const botanicalGardens: LayerDef = {
   id: 'gardens', category: 'flora', icon: '🌺', kind: 'overlay', stackOrder: 5,
@@ -317,6 +324,8 @@ export const botanicalGardens: LayerDef = {
   desc: { en: 'About 1,300 botanical gardens and arboretums around the world, from Padua (1545) to today.', es: 'Unos 1300 jardines botánicos y arboretos de todo el mundo, desde Padua (1545) hasta hoy.' },
   keywords: 'botanical garden arboretum greenhouse plants jardin botanico arboreto invernadero plantas',
   credit: 'Wikidata (CC0)',
+  // (Founding years from Wikidata, for about half of them; the oldest: 1535.)
+  then: { what: { en: 'The gardens founded by then', es: 'Los jardines fundados hasta entonces' }, from: 1535 },
   options: [{ id: 'kind', label: { en: 'Show', es: 'Mostrar' }, type: 'select', default: 'all', choices: [
     { value: 'all', label: { en: 'All', es: 'Todos' } },
     { value: 'bg', label: { en: 'Botanical gardens', es: 'Jardines botánicos' }, icon: '🌺' },
@@ -326,9 +335,10 @@ export const botanicalGardens: LayerDef = {
   onOptionsChanged() { LC.requestRender(); },
   drawOverlay(rc, inst) {
     if (!gardens) return;
-    const kind = String(inst.options.kind ?? 'all'), min = least(rc.webZoom);
+    const kind = String(inst.options.kind ?? 'all'), shown = gardensThen(kind);
+    const min = thenYear() != null && shown.length <= FEW_THEN ? 0 : least(rc.webZoom);
     const crowd = crowdOf<Garden>(inst, 8);
-    const placed = crowd.place(rc, () => gardens!.filter((g) => g.sl >= min && (kind === 'all' || g.k === kind)), (g) => g.at, () => 9, (g) => g.sl, kind);
+    const placed = crowd.place(rc, () => shown.filter((g) => g.sl >= min), (g) => g.at, () => 9, (g) => g.sl, `${kind}|${thenKey()}`);
     crowd.leaders(rc, (g) => (g.k === 'arb' ? '#2f9e44' : '#e64980'));
     const { ctx } = rc;
     for (const p of placed) {
@@ -344,14 +354,16 @@ export const botanicalGardens: LayerDef = {
     for (const p of crowd.placed) crowd.name(rc, p, { text: nm(p.it), priority: 200 + Math.min(300, p.it.sl * 4), size: 10.5, weight: 700, color: rc.theme.label, halo: rc.theme.labelHalo });
   },
   legend(inst) {
-    const list = gardens ?? [];
-    const kind = String(inst.options.kind ?? 'all');
+    const list = gardensThen('all');
+    const kind = String(inst.options.kind ?? 'all'), when = thenYear();
     const n = (k: string) => list.filter((g) => g.k === k).length;
+    const total = fmtCompact(list.filter((g) => kind === 'all' || g.k === kind).length);
     return {
-      kind: 'categories', title: L('{0} gardens', '{0} jardines', fmtCompact(list.filter((g) => kind === 'all' || g.k === kind).length)),
+      kind: 'categories', title: when == null ? L('{0} gardens', '{0} jardines', total) : L('{0} gardens founded by {1}', '{0} jardines fundados hasta {1}', total, dateText(when)),
       items: [['bg', '#e64980', '🌺', L('Botanical gardens', 'Jardines botánicos')], ['arb', '#2f9e44', '🌳', L('Arboretums', 'Arboretos')]].filter(([k]) => kind === 'all' || k === kind)
         .map(([k, color, icon, label]) => ({ color, icon, label: `${label} (${fmtCompact(n(k))})`, shape: 'dot' as const })),
-      note: L('From Wikidata. A garden’s card lists the plants of ours that grow wild around it.', 'De Wikidata. La ficha de cada jardín enumera las plantas nuestras que crecen silvestres a su alrededor.'),
+      note: when == null ? L('From Wikidata. A garden’s card lists the plants of ours that grow wild around it.', 'De Wikidata. La ficha de cada jardín enumera las plantas nuestras que crecen silvestres a su alrededor.')
+        : L('Only the gardens whose founding year Wikidata knows. A garden’s card lists the plants of ours that grow wild around it.', 'Solo los jardines cuyo año de fundación conoce Wikidata. La ficha de cada jardín enumera las plantas nuestras que crecen silvestres a su alrededor.'),
     };
   },
   tap(_lon, _lat, inst, ui) {
@@ -375,12 +387,32 @@ export const botanicalGardens: LayerDef = {
 };
 
 const treeColor = (t: FamousTree) => (t.rec ? '#f59f00' : t.status === 'gone' || t.status === 'fallen' ? '#868e96' : '#2b8a3e');
+/**
+ * The year a tree began, if known: when it was planted (Wikidata), else, for the trees checked by hand, from its age in
+ * words ("about 4,850 years", "perhaps 1,400 to 3,000 years", "planted in 288 BC"): the youngest age said, so a tree
+ * is shown only once it surely stood. Unknown ("thousands of years"): null.
+ */
+function treeFrom(t: FamousTree): number | null {
+  if (t.since != null) return t.since;
+  const s = t.age?.en;
+  if (!s) return null;
+  const planted = /planted in ([\d,]+)( BC)?/.exec(s);
+  if (planted) { const y = Number(planted[1].replace(/,/g, '')); return planted[2] ? -y : y; }
+  const age = /([\d,]+)(?: to [\d,]+)? years/.exec(s);
+  return age ? yearOfAgo(Number(age[1].replace(/,/g, ''))) : null;
+}
+const treeStart = new Map<FamousTree, number | null>();
+const treeFromOf = (t: FamousTree) => (treeStart.has(t) ? treeStart.get(t)! : treeStart.set(t, treeFrom(t)).get(t)!);
+/** The trees of the kind chosen; at a past date (the Time machine), those already growing then (a tree of unknown age is left out). */
+const treesThen = (kind: string) => (trees ?? []).filter((t) => (kind === 'all' || (kind === 'records') === !!t.rec) && begunBy(treeFromOf(t)));
 export const famousTrees: LayerDef = {
   id: 'trees', category: 'flora', icon: '🌳', kind: 'overlay', stackOrder: 5,
   name: { en: 'Famous trees', es: 'Árboles famosos' },
   desc: { en: 'The tallest, oldest, widest and best-loved trees: Hyperion, Methuselah, General Sherman, the Árbol del Tule, the Bodhi tree and hundreds more.', es: 'Los árboles más altos, viejos, anchos y queridos: Hyperion, Matusalén, el General Sherman, el Árbol del Tule, el árbol Bodhi y cientos más.' },
   keywords: 'tree famous oldest tallest record sequoia baobab olive yew arbol famoso mas viejo mas alto record secuoya baobab olivo tejo',
   credit: 'Wikidata (CC0); record holders checked by hand (sources on each card)',
+  // (A tree's planting year or its age; the oldest: Old Tjikko's roots, about 9,500 years.)
+  then: { what: { en: 'The famous trees already growing then', es: 'Los árboles famosos que ya crecían entonces' }, from: yearOfAgo(9500) },
   options: [{ id: 'kind', label: { en: 'Show', es: 'Mostrar' }, type: 'select', default: 'all', choices: [
     { value: 'all', label: { en: 'All', es: 'Todos' } },
     { value: 'records', label: { en: 'Record holders', es: 'Récords' }, icon: '🏆' },
@@ -390,9 +422,10 @@ export const famousTrees: LayerDef = {
   onOptionsChanged() { LC.requestRender(); },
   drawOverlay(rc, inst) {
     if (!trees) return;
-    const kind = String(inst.options.kind ?? 'all'), min = least(rc.webZoom);
+    const kind = String(inst.options.kind ?? 'all'), shown = treesThen(kind);
+    const min = thenYear() != null && shown.length <= FEW_THEN ? 0 : least(rc.webZoom);
     const crowd = crowdOf<FamousTree>(inst, 8);
-    const placed = crowd.place(rc, () => trees!.filter((t) => (t.rec ? true : t.sl >= min) && (kind === 'all' || (kind === 'records') === !!t.rec)), (t) => t.at, (t) => (t.rec ? 10 : 8), (t) => (t.rec ? 1000 : 0) + t.sl, kind);
+    const placed = crowd.place(rc, () => shown.filter((t) => t.rec || t.sl >= min), (t) => t.at, (t) => (t.rec ? 10 : 8), (t) => (t.rec ? 1000 : 0) + t.sl, `${kind}|${thenKey()}`);
     crowd.leaders(rc, treeColor);
     const { ctx } = rc;
     for (const p of placed) {
@@ -408,16 +441,19 @@ export const famousTrees: LayerDef = {
     for (const p of crowd.placed) if (p.it.rec || rc.webZoom >= 2.6) crowd.name(rc, p, { text: nm(p.it), priority: (p.it.rec ? 600 : 200) + Math.min(300, p.it.sl * 4), size: 10.5, weight: 700, color: rc.theme.label, halo: rc.theme.labelHalo });
   },
   legend(inst) {
-    const list = trees ?? [];
-    const kind = String(inst.options.kind ?? 'all');
+    const list = treesThen('all');
+    const kind = String(inst.options.kind ?? 'all'), when = thenYear();
     const recs = list.filter((t) => t.rec);
+    const total = fmtCompact(list.filter((t) => kind === 'all' || (kind === 'records') === !!t.rec).length);
     return {
-      kind: 'categories', title: L('{0} famous trees', '{0} árboles famosos', fmtCompact(list.filter((t) => kind === 'all' || (kind === 'records') === !!t.rec).length)),
+      kind: 'categories', title: when == null ? L('{0} famous trees', '{0} árboles famosos', total) : L('{0} famous trees growing in {1}', '{0} árboles famosos que crecían en {1}', total, dateText(when)),
       items: [
         ...(kind !== 'others' ? [{ color: '#f59f00', icon: '🏆', label: L('Record holders ({0})', 'Récords ({0})', recs.length), shape: 'dot' as const }] : []),
-        ...(kind !== 'records' ? [{ color: '#2b8a3e', icon: '🌳', label: L('Remarkable trees', 'Árboles notables'), shape: 'dot' as const }, { color: '#868e96', icon: '🌳', label: L('Fallen or gone', 'Caídos o desaparecidos'), shape: 'dot' as const }] : []),
+        ...(kind !== 'records' ? [{ color: '#2b8a3e', icon: '🌳', label: L('Remarkable trees', 'Árboles notables'), shape: 'dot' as const },
+          { color: '#868e96', icon: '🌳', label: when == null ? L('Fallen or gone', 'Caídos o desaparecidos') : L('Gone today', 'Hoy desaparecidos'), shape: 'dot' as const }] : []),
       ],
-      note: L('A dashed ring: kept secret to protect it, drawn at its park. Trees from Wikidata; the record holders checked by hand.', 'Anillo punteado: se mantiene en secreto para protegerlo y se dibuja en su parque. Árboles de Wikidata; los récords, revisados a mano.'),
+      note: when == null ? L('A dashed ring: kept secret to protect it, drawn at its park. Trees from Wikidata; the record holders checked by hand.', 'Anillo punteado: se mantiene en secreto para protegerlo y se dibuja en su parque. Árboles de Wikidata; los récords, revisados a mano.')
+        : L('Only the trees whose age or planting year is known. A dashed ring: kept secret to protect it, drawn at its park.', 'Solo los árboles cuya edad o año de plantación se conoce. Anillo punteado: se mantiene en secreto para protegerlo y se dibuja en su parque.'),
     };
   },
   tap(_lon, _lat, inst, ui) {
@@ -756,6 +792,13 @@ function showCrop(c: Crop) {
   LC.requestRender(); LC.notify?.();
 }
 
+/** The crop chosen, if it was grown by the date shown (the Time machine). */
+const focusThen = () => (cropFocus && begunBy(cropFocus.date) ? cropFocus : null);
+/** The crops grown by the date (all today). */
+const cropsThen = () => (crops ?? []).filter((c) => begunBy(c.date));
+/** The steps of a crop's journey taken by the date (all today). */
+const spreadThen = (c: Crop) => c.spread.filter((s) => begunBy(s.date));
+
 /** An arrow along the great circle from a to b. */
 function arrow(rc: RenderCtx, a: [number, number], b: [number, number], color: string, width: number) {
   const { ctx, path } = rc;
@@ -776,6 +819,8 @@ export const firstCrops: LayerDef = {
   desc: { en: 'About 60 crops where people first grew them, and how they spread: wheat in the Fertile Crescent, maize in Mexico, potatoes in the Andes, rice on the Yangtze, coffee in Ethiopia.', es: 'Unos 60 cultivos donde se cultivaron por primera vez y cómo se extendieron: el trigo en el Creciente Fértil, el maíz en México, la papa en los Andes, el arroz en el Yangtsé, el café en Etiopía.' },
   keywords: 'crops domestication origin farming agriculture wheat maize rice potato food cultivos domesticacion origen agricultura trigo maiz arroz papa comida',
   credit: 'Compiled from archaeobotany papers and FAO (sources on each card)',
+  // (The oldest: the fig, about 9400 BC.)
+  then: { what: { en: 'The crops grown by then, and how far they had spread', es: 'Los cultivos que ya se cultivaban entonces y hasta dónde habían llegado' }, from: -9400 },
   options: [{ id: 'arrows', label: { en: 'Journeys', es: 'Viajes' }, type: 'toggle', default: false }],
   async load() { crops ??= await loadCrops(); if (!crops) throw new Error('no data'); data ??= await loadGreen(); },
   onOptionsChanged() { LC.requestRender(); },
@@ -784,43 +829,45 @@ export const firstCrops: LayerDef = {
     if (!crops) return;
     const { ctx } = rc;
     const dark = rc.theme.dark;
+    // (At a past date, the Time machine's: the crops grown by then, and the steps of their journeys taken by then.)
+    const shown = cropsThen(), focus = focusThen();
     // The journeys: every crop's faintly (when asked), the chosen crop's boldly.
-    if (inst.options.arrows) for (const c of crops) if (c !== cropFocus) for (const s of c.spread) arrow(rc, s.from, s.to, dark ? 'rgba(255,212,59,0.28)' : 'rgba(230,119,0,0.3)', 1.2);
-    if (cropFocus) {
-      for (const s of cropFocus.spread) arrow(rc, s.from, s.to, dark ? '#ffd43b' : '#e67700', 2.6);
+    if (inst.options.arrows) for (const c of shown) if (c !== focus) for (const s of spreadThen(c)) arrow(rc, s.from, s.to, dark ? 'rgba(255,212,59,0.28)' : 'rgba(230,119,0,0.3)', 1.2);
+    if (focus) {
+      for (const s of spreadThen(focus)) arrow(rc, s.from, s.to, dark ? '#ffd43b' : '#e67700', 2.6);
       // Its homeland: a circle of its radius.
-      const r = cropFocus.origin.km / 6371 * rc.view.pxPerRadian, p = rc.project(cropFocus.origin.at[0], cropFocus.origin.at[1]);
+      const r = focus.origin.km / 6371 * rc.view.pxPerRadian, p = rc.project(focus.origin.at[0], focus.origin.at[1]);
       if (p) { ctx.beginPath(); ctx.arc(p[0], p[1], Math.max(14, r), 0, Math.PI * 2); ctx.fillStyle = dark ? 'rgba(255,212,59,0.18)' : 'rgba(230,119,0,0.16)'; ctx.fill(); ctx.setLineDash([5, 4]); ctx.strokeStyle = dark ? '#ffd43b' : '#e67700'; ctx.lineWidth = 1.6; ctx.stroke(); ctx.setLineDash([]); }
     }
     const crowd = crowdOf<Crop>(inst, 10);
-    const placed = crowd.place(rc, () => crops!, (c) => c.origin.at, (c) => (c === cropFocus ? 14 : 11), (c) => (c === cropFocus ? 100 : 0) - c.date / 1000);
+    const placed = crowd.place(rc, () => shown, (c) => c.origin.at, (c) => (c === focus ? 14 : 11), (c) => (c === focus ? 100 : 0) - c.date / 1000, thenKey());
     crowd.leaders(rc, () => (dark ? '#ffd43b' : '#e67700'));
     for (const p of placed) {
       ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
       ctx.fillStyle = dark ? 'rgba(10,20,40,0.75)' : 'rgba(255,250,235,0.92)'; ctx.fill();
-      ctx.lineWidth = p.it === cropFocus ? 3 : 1.6; ctx.strokeStyle = dark ? '#ffd43b' : '#e67700'; ctx.stroke();
+      ctx.lineWidth = p.it === focus ? 3 : 1.6; ctx.strokeStyle = dark ? '#ffd43b' : '#e67700'; ctx.stroke();
       const g = glyph(p.it.e, p.r * 1.3, rc.dpr), gs = g.width / rc.dpr;
       ctx.drawImage(g, p.x - gs / 2, p.y - gs / 2, gs, gs);
     }
   },
   labels(rc, inst) {
-    const crowd = crowdOf<Crop>(inst, 10);
-    for (const p of crowd.placed) if (rc.webZoom >= 2.2 || p.it === cropFocus) crowd.name(rc, p, { text: tt(p.it.n), sub: yearText(p.it.date), priority: p.it === cropFocus ? 900 : 400, size: 10.5, weight: 700, color: rc.theme.label, halo: rc.theme.labelHalo });
-    if (cropFocus) for (const s of cropFocus.spread) {
+    const crowd = crowdOf<Crop>(inst, 10), focus = focusThen();
+    for (const p of crowd.placed) if (rc.webZoom >= 2.2 || p.it === focus) crowd.name(rc, p, { text: tt(p.it.n), sub: yearText(p.it.date), priority: p.it === focus ? 900 : 400, size: 10.5, weight: 700, color: rc.theme.label, halo: rc.theme.labelHalo });
+    if (focus) for (const s of spreadThen(focus)) {
       const at = rc.project(s.to[0], s.to[1]);
       if (at) rc.labels.add({ text: tt(s.label), sub: yearText(s.date), x: at[0], y: at[1] + 12, priority: 700, size: 10, weight: 600, color: rc.theme.label, halo: rc.theme.labelHalo });
     }
   },
   legend() {
-    const list = crops ?? [];
-    if (cropFocus) return {
-      kind: 'categories', title: `${cropFocus.e} ${tt(cropFocus.n)}: ${L('its journey', 'su viaje')}`,
-      items: [{ color: '#e67700', label: L('First grown about {0}', 'Primer cultivo hacia {0}', yearText(cropFocus.date)), shape: 'dot' }, ...cropFocus.spread.map((s) => ({ color: '#ffd43b', label: `${tt(s.label)} · ${yearText(s.date)}`, shape: 'line' as const }))],
-      actions: [{ label: L('All crops', 'Todos los cultivos'), icon: '🌾', onClick: () => { cropFocus = null; LC.requestRender(); LC.notify?.(); }, primary: true }, { label: L('Its card', 'Su ficha'), icon: cropFocus.e, onClick: () => void openCrop(cropFocus!.id) }],
+    const list = cropsThen(), focus = focusThen(), when = thenYear();
+    if (focus) return {
+      kind: 'categories', title: when == null ? `${focus.e} ${tt(focus.n)}: ${L('its journey', 'su viaje')}` : `${focus.e} ${tt(focus.n)}: ${L('its journey by {0}', 'su viaje hasta {0}', dateText(when))}`,
+      items: [{ color: '#e67700', label: L('First grown about {0}', 'Primer cultivo hacia {0}', yearText(focus.date)), shape: 'dot' }, ...spreadThen(focus).map((s) => ({ color: '#ffd43b', label: `${tt(s.label)} · ${yearText(s.date)}`, shape: 'line' as const }))],
+      actions: [{ label: L('All crops', 'Todos los cultivos'), icon: '🌾', onClick: () => { cropFocus = null; LC.requestRender(); LC.notify?.(); }, primary: true }, { label: L('Its card', 'Su ficha'), icon: focus.e, onClick: () => void openCrop(focus.id) }],
     };
     const old = list.filter((c) => c.date <= -5000).length;
     return {
-      kind: 'categories', title: L('{0} crops where they were first grown', '{0} cultivos donde se cultivaron por primera vez', list.length),
+      kind: 'categories', title: when == null ? L('{0} crops where they were first grown', '{0} cultivos donde se cultivaron por primera vez', list.length) : L('{0} crops already grown in {1}, where they were first grown', '{0} cultivos que ya se cultivaban en {1}, donde se cultivaron por primera vez', list.length, dateText(when)),
       items: [{ color: '#e67700', label: L('{0} of them more than 7,000 years ago', '{0} de ellos hace más de 7000 años', old), shape: 'dot' }],
       note: L('Tap a crop for when and where it was first grown, and its journey around the world. Turn on Journeys to see them all.', 'Toca un cultivo para ver cuándo y dónde se cultivó por primera vez, y su viaje por el mundo. Activa Viajes para verlos todos.'),
     };

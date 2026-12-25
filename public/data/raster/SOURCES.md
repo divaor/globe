@@ -24,6 +24,26 @@ All five were resampled with Lanczos3 (sharp).
 | `population.png` 2048×1024 | GeoNames populated places with at least 500 inhabitants (`cities500`, 234,908 places) and GeoNames country totals, taken from the PyPI package `geonamescache` 3.0.2 | CC BY 4.0. Credit: "Population data © GeoNames (geonames.org)" |
 | `citylights.png` 2048×1024 | Same data | CC BY 4.0 (GeoNames) |
 
+## Light pollution (v0.61.0; 8-bit grayscale, 0 = natural sky)
+
+| File | Source | Licence |
+|---|---|---|
+| `lightpollution.png` 4096×2048 | GeoNames places of 500 people or more (`cities500.txt`, the 198,306 rows with a population of at least 500), each weighted by a light per person from its country's World Bank income group in Natural Earth's countries (1, 0.7, 0.45, 0.25) | CC BY 4.0 (GeoNames); Natural Earth is public domain |
+
+`scripts/data/rasters/build_lightpollution.py` adds up the glow of every town over every spot with Walker's law (1977):
+a town of P people d km away brightens the sky overhead by about K · P · d^-2.5 natural skies, faded beyond 200 km
+(exp(−d/200)), cut at 300 km, with a big town's own size (0.006·√P km) as its nearest distance. The sum is a
+convolution done by bands of latitude with the kernel widened by 1/cos(latitude). Very bright skies level off
+(b / (1 + b / 122)). K = 0.0017 and the levelling off were fitted to 15 reference sky brightnesses rounded from the
+World Atlas of Artificial Night Sky Brightness (Falchi et al. 2016), used only as figures to compare with (none of its
+data is used or shipped): the fit is within 0.36 mag/arcsec² on average, and `scripts/test/scope.mjs` checks eight of
+the places to 0.8. It is an estimate of a clear, moonless sky from the towns' sizes, not a satellite measurement.
+
+Values: 0 where the sky is natural (21.95 mag/arcsec² or darker), else 1..255 for 21.95 down to 15.0 mag/arcsec²
+(linear). The app paints it by the Bortle scale; Tonight's sky → Your sky reads it.
+
+## Population (details)
+
 `population.png` is a Gaussian kernel density computed on the sphere. The kernel
 has a fixed width in kilometres, is widened by 1/cos(latitude) in longitude, and
 wraps across the antimeridian:
@@ -69,6 +89,12 @@ and `co2` cover only January–June 1850 (historical) and January–June 2015
 (ssp370) for CanESM5, MIROC6 and CESM2-WACCM, which is not enough for an annual
 climatology.
 
+## The seasons (v0.81.0; 8-bit grayscale, 144×876, the native grid)
+
+| File | Encoding | Source | Licence |
+|---|---|---|---|
+| `seasons-temp.png` | linear, −64 to 44 °C (0.43 °C a step), global; the **12 monthly means stacked**, January on top, each 144×73 (rows: latitudes 90 to −90 every 2.5°, poles included; columns: longitudes −180 to 177.5) | NCEP/NCAR Reanalysis 1 (Kalnay et al. 1996), air temperature at sigma 0.995 (about 40 m up), **1991–2020 long-term monthly means**. File `air.sig995.mon.ltm.1991-2020.nc` from NOAA PSL (downloads.psl.noaa.gov). Not upsampled: How the seasons work interpolates between the pixel centres. | NOAA data, free to use; credit "NCEP-NCAR Reanalysis 1 data provided by the NOAA PSL, Boulder, Colorado, USA" |
+
 ## Related layers in `../layers/`
 
 | File | Content | Source | Licence |
@@ -86,6 +112,7 @@ climatology.
 - Dee, D. P. et al. (2011). The ERA-Interim reanalysis. *Q. J. R. Meteorol. Soc.* 137, 553–597.
 - Huang, B. et al. (2017). Extended Reconstructed Sea Surface Temperature, Version 5 (ERSSTv5). *J. Climate* 30, 8179–8205.
 - Huffman, G. J. et al. (2009). Improving the global precipitation record: GPCP Version 2.1. *Geophys. Res. Lett.* 36, L17808.
+- Kalnay, E. et al. (1996). The NCEP/NCAR 40-Year Reanalysis Project. *Bull. Amer. Meteor. Soc.* 77, 437–471.
 - Kottek, M. et al. (2006). World Map of the Köppen-Geiger climate classification updated. *Meteorol. Z.* 15, 259–263.
 - Rubel, F. et al. (2017). The climate of the European Alps: Shift of very high resolution Köppen-Geiger climate zones 1800–2100. *Meteorol. Z.* 26, 115–125.
 - Stöckli, R. et al. (2005). The Blue Marble Next Generation. NASA Earth Observatory.

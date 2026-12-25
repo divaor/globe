@@ -53,6 +53,7 @@ const STRINGS: Record<string, [string, string] | [string, string, string]> = {
   labelCapitals: ['Capitals', 'Capitales'],
   labelCities: ['Cities', 'Ciudades'],
   labelSeas: ['Seas and oceans', 'Mares y océanos'],
+  labelIslands: ['Islands', 'Islas'],
   labelValues: ['Filter values under country names', 'Valores del filtro bajo los nombres de país'],
   showAll: ['Everything about', 'Todo sobre'],
   showLess: ['Show less', 'Ver menos'],
@@ -231,6 +232,12 @@ const STRINGS: Record<string, [string, string] | [string, string, string]> = {
   gamesTitle: ['Games of the world', 'Juegos del mundo'],
   gamesDesc: ['Every Olympics and every World Cup: the host city, the countries that took part, the medals, the champions and the boycotts; the Tour de France and the great marathons.', 'Todos los Juegos Olímpicos y todos los Mundiales: la ciudad sede, los países que participaron, las medallas, los campeones y los boicots; el Tour de Francia y los grandes maratones.'],
   gamesIntro: ['Pick a story to see it on the map. Each Games colours the countries by how they took part, with an arc from each to the host city. Tap a country for its medals or result, a marker for its card, and "Details" for the medal table.', 'Elige una historia para verla en el mapa. Cada edición colorea los países según cómo participaron, con un arco de cada uno a la ciudad sede. Toca un país para ver sus medallas o su resultado, un marcador para ver su ficha, y "Detalles" para el medallero.'],
+  sportsTitle: ['Sports through time', 'El deporte a través del tiempo'],
+  sportsDesc: ['How the world’s sports began and changed: the ancient ball games, the first rules, clubs and leagues, the trophies, the women who fought to play, and how one game split into many.', 'Cómo nacieron y cambiaron los deportes del mundo: los antiguos juegos de pelota, las primeras reglas, clubes y ligas, los trofeos, las mujeres que lucharon por jugar y cómo un juego se dividió en muchos.'],
+  sportsIntro: ['Pick a story to see it on the map. Each marker is where something happened: a rule book written, a club founded, a trophy first played for. Arrows show how a game travelled. Tap a marker for its card.', 'Elige una historia para verla en el mapa. Cada marcador es donde algo pasó: un reglamento escrito, un club fundado, un trofeo disputado por primera vez. Las flechas muestran cómo viajó un juego. Toca un marcador para ver su ficha.'],
+  breedsTitle: ['Animals we tamed and bred', 'Los animales que domesticamos y criamos'],
+  breedsDesc: ['How people tamed wolves, wild cattle, horses, cats and many more, and bred them into the dogs, livestock and pets of today: where and when, how, and how they changed.', 'Cómo la gente domesticó lobos, uros, caballos, gatos y muchos más, y los crió hasta hacerlos los perros, el ganado y las mascotas de hoy: dónde y cuándo, cómo y cómo cambiaron.'],
+  breedsIntro: ['Pick a story to see it on the map. Each marker is where something happened: a first tamed animal, a breed shaped, a kennel club or a show. Arrows show how animals travelled with people. Tap a marker for its card.', 'Elige una historia para verla en el mapa. Cada marcador es donde algo pasó: un primer animal domesticado, una raza formada, un club o una exposición. Las flechas muestran cómo viajaron los animales con la gente. Toca un marcador para ver su ficha.'],
   journeysTitle: ['Journeys and trade routes', 'Viajes y rutas comerciales'],
   journeysDesc: ['Great journeys, from Xuanzang, Marco Polo and Ibn Battuta to Cook and the race to the Poles, and the routes that carried silk, spices, gold and salt, and enslaved people across the Atlantic.', 'Grandes viajes, de Xuanzang, Marco Polo e Ibn Battuta a Cook y la carrera a los polos, y las rutas que llevaron seda, especias, oro y sal, y personas esclavizadas a través del Atlántico.'],
   journeysIntro: ['Pick a story to see it on the map. Each step draws the next stretch of the journey, and the way already travelled stays on the map. Tap a marker for its card, and "Details" for more.', 'Elige una historia para verla en el mapa. Cada paso dibuja el siguiente tramo del viaje, y el camino ya recorrido queda en el mapa. Toca un marcador para ver su ficha, y "Detalles" para saber más.'],
@@ -634,6 +641,11 @@ export function fmtNumber(v: number, digits = 0): string {
 
 export function fmtCompact(v: number): string {
   return new Intl.NumberFormat(locale(), { notation: 'compact', maximumFractionDigits: 1 }).format(v);
+}
+
+/** A big number in words: "6.4 million", "1.2 billion" (v0.66.0). */
+export function fmtCompactLong(v: number): string {
+  return new Intl.NumberFormat(locale(), { notation: 'compact', compactDisplay: 'long', maximumFractionDigits: 1 }).format(v);
 }
 
 export function fmtMoney(v: number): string {

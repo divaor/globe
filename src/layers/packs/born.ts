@@ -13,6 +13,8 @@ import { crowdOf, type Placed } from '../crowd';
 import { loadBorn, loadBornAll, onBornMore, loadLives, personCard, FIELDS, fieldName, nm, years, what, type BornData, type BornPlace, type Person, type PersonLinks } from '../../lives/born';
 import { creditEl } from '../../artguide/cards';
 import { regionAt, regionType, regionName } from '../../engine/regions';
+import { aliveAt, begunBy, dateText, thenKey, thenYear } from '../../then/filters';
+import { thisYear } from '../../then/when';
 
 let APP: App | null = null;
 let SHELL: Shell | null = null;
@@ -38,17 +40,27 @@ export function personLinks(): PersonLinks {
   };
 }
 
+/**
+ * The year a person died, for the Time machine: their death year; when it is not known, and they were born so long ago
+ * that they cannot be living (some people of antiquity), a lifetime of 60 years, so they do not live on for ever.
+ */
+const endOf = (p: Person) => p.died ?? (p.born < thisYear() - 115 ? p.born + 60 : null);
+/** Whether a person is shown at the date: today everyone; at a past date (the Time machine), those alive then, or, by where they died, those who had died by then. */
+const atThen = (p: Person, died: boolean, when: number | null) => when == null || (died ? begunBy(p.died, when) : aliveAt(p.born, endOf(p), when));
+
 let memo: { key: string; places: Map<BornPlace, Person[]>; dots: [BornPlace, Person[]][] } | null = null;
 /** The places on the map with the filter's options: each with its people, the best known first. */
 function shown(inst: LayerInstance): Map<BornPlace, Person[]> {
   const field = String(inst.options.field ?? 'all'), per = PERIODS.find((p) => p[0] === inst.options.period) ?? PERIODS[0], died = inst.options.show === 'died';
+  const when = thenYear();
   // (The second file's people join after the first's: a new version of the lists.)
-  const key = `${field}|${per[0]}|${died}|${data?.version ?? 0}`;
+  const key = `${field}|${per[0]}|${died}|${data?.version ?? 0}|${thenKey(when)}`;
   if (memo?.key === key) return memo.places;
   const places = new Map<BornPlace, Person[]>();
   for (const p of data?.people ?? []) {
     if (field !== 'all' && p.field !== field) continue;
     if (per[0] !== 'all' && (p.born < per[2] || p.born >= per[3])) continue;
+    if (!atThen(p, died, when)) continue;
     const pl = died ? p.diedAt : p.place;
     if (!pl) continue;
     (places.get(pl) ?? places.set(pl, []).get(pl)!).push(p);
@@ -64,8 +76,9 @@ const APART = 9;
 type Dot = [BornPlace, Person[]];
 /** This frame's dots: the places shown at this zoom, each with its people. The place of the better-known person keeps its spot. */
 function dots(rc: RenderCtx, inst: LayerInstance): Placed<Dot>[] {
-  const min = least(rc.webZoom);
   shown(inst);
+  // (At a past date there are far fewer people: a few hundred places are all shown at any zoom.)
+  const min = thenYear() != null && memo!.dots.length <= 400 ? 0 : least(rc.webZoom);
   return crowdOf<Dot>(inst, APART).place(rc, () => memo!.dots.filter((d) => d[1][0].sl >= min),
     (d) => d[0].at, (d) => radius(d[1].length, rc.webZoom), (d) => 1 + d[1][0].sl, memo!.key);
 }
@@ -91,6 +104,8 @@ export const bornHere: LayerDef = {
   desc: { en: 'Where 35,000 well-known people were born, the world’s best known and each country’s own: scientists, writers, artists, musicians, leaders and athletes. Tap a place for its people.', es: 'Dónde nacieron 35 000 personas conocidas, las más conocidas del mundo y las de cada país: científicos, escritores, artistas, músicos, líderes y deportistas. Toca un lugar para ver a su gente.' },
   keywords: 'born birthplace people famous who lives biography died nacio nacimiento personas famosos quien vidas biografia murio',
   credit: 'Wikidata (CC0)',
+  // (The oldest birth year in the data: 3501 BC.)
+  then: { what: { en: 'The people alive then, where they were born', es: 'Las personas que vivían entonces, donde nacieron' }, from: -3501 },
   options: [
     { id: 'field', label: { en: 'Field', es: 'Campo' }, type: 'select', default: 'all', choices: [{ value: 'all', label: { en: 'Everyone', es: 'Todos' } }, ...Object.entries(FIELDS).map(([value, f]) => ({ value, label: f.name, icon: f.icon }))] },
     { id: 'period', label: { en: 'Born', es: 'Nacidos', ctx: 'a filter: when people were born' }, type: 'select', default: 'all', choices: PERIODS.map(([value, label]) => ({ value, label })) },
@@ -124,9 +139,12 @@ export const bornHere: LayerDef = {
     const n = new Map<string, number>();
     let total = 0;
     for (const people of places.values()) for (const p of people) { n.set(p.field, (n.get(p.field) ?? 0) + 1); total++; }
-    const died = inst.options.show === 'died';
+    const died = inst.options.show === 'died', when = thenYear();
+    const title = when == null ? (died ? L('Where {0} people died', 'Dónde murieron {0} personas', fmtCompact(total)) : L('Where {0} people were born', 'Dónde nacieron {0} personas', fmtCompact(total)))
+      : died ? L('Where {0} people had died by {1}', 'Dónde habían muerto {0} personas hasta {1}', fmtCompact(total), dateText(when))
+      : L('Where {0} people alive in {1} were born', 'Dónde nacieron {0} personas que vivían en {1}', fmtCompact(total), dateText(when));
     return {
-      kind: 'categories', title: died ? L('Where {0} people died', 'Dónde murieron {0} personas', fmtCompact(total)) : L('Where {0} people were born', 'Dónde nacieron {0} personas', fmtCompact(total)),
+      kind: 'categories', title,
       items: Object.keys(FIELDS).filter((f) => n.get(f)).map((f) => ({ color: FIELDS[f].color, label: `${FIELDS[f].icon} ${fieldName(f)} (${fmtCompact(n.get(f)!)})`, shape: 'dot' as const })),
       note: L('A dot is a place, in the colour of its best-known person; bigger, more people. Zoom in for more places, and tap one for its people. The world’s best known (articles in 48 Wikipedias or more), each country’s own (8 or more) and everyone the app features elsewhere.', 'Un punto es un lugar, del color de su persona más conocida; más grande, más personas. Acerca el mapa para ver más lugares, y toca uno para ver a su gente. Las más conocidas del mundo (con artículos en 48 Wikipedias o más), las de cada país (8 o más) y todas las que la app presenta en otras partes.'),
     };

@@ -1,5 +1,6 @@
 // Saved offline areas' tiles in the apps (v0.43.0): one file per tile in the app's data folder (tiles/<hash>.bin),
-// named by a hash of the tile's address. See src/engine/tilestore.ts.
+// named by a hash of the tile's address. See src/engine/tilestore.ts. And what the app reads from the website
+// (sitefile.ts), the same way in the phone's cache folder, which the phone empties when it is short of room.
 import { Directory, Filesystem } from '@capacitor/filesystem';
 import type { TileStore } from '../engine/tilestore';
 import { tileFile } from './urls';
@@ -17,19 +18,19 @@ function fromBase64(s: string): Blob {
   return new Blob([bytes]);
 }
 
-export function fileStore(): TileStore {
+export function fileStore(directory = Directory.Data): TileStore {
   return {
     async match(url) {
       try {
-        const r = await Filesystem.readFile({ path: tileFile(url), directory: Directory.Data });
+        const r = await Filesystem.readFile({ path: tileFile(url), directory });
         return typeof r.data === 'string' ? fromBase64(r.data) : r.data;
       } catch { return null; }
     },
     async put(url, blob) {
-      await Filesystem.writeFile({ path: tileFile(url), data: await toBase64(blob), directory: Directory.Data, recursive: true });
+      await Filesystem.writeFile({ path: tileFile(url), data: await toBase64(blob), directory, recursive: true });
     },
     async delete(url) {
-      try { await Filesystem.deleteFile({ path: tileFile(url), directory: Directory.Data }); } catch { /* gone already */ }
+      try { await Filesystem.deleteFile({ path: tileFile(url), directory }); } catch { /* gone already */ }
     },
   };
 }

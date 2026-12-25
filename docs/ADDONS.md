@@ -631,7 +631,7 @@ A tour flies from stop to stop, on the Earth, other worlds, the solar system, th
 | `seconds` | how long before the next stop when playing (default 9, or the reading time + a pause) |
 | `item` | an item whose card "More about it" opens |
 
-The tour plays by itself from its first stop (the reader can pause it, step through, fold the card, turn the voice and the music on or off). The last stop counts it as followed (for achievements). Readers can turn the music off; it stays off for every pack's tours until turned on again. Quizzes', sets' and decks' background music has its own switch (Settings → Add-ons).
+The tour plays by itself from its first stop (the reader can pause it, step through, fold the card, turn the voice and the music on or off). The last stop counts it as followed (for achievements). Readers can turn the music off; it stays off for every pack's tours (and quizzes, sets and decks) until turned on again.
 
 ---
 
@@ -1054,7 +1054,7 @@ Quizzes can show the sky with `bare: true` (no names) and `focus` (one constella
 | a story step | `audio` | with music on (the story's ♪), like the app's stories |
 | a story event, a filter point | `audio` | on its card |
 | a Fill the map target, a deck card | `audio` | with the question |
-| a quiz, a daily, a Fill the map set, a deck | `music` | background music while it plays (v0.59.0), looped or in turn; it waits while the question's, target's or card's own sound plays (and, in quizzes and decks, until a question with sounds is answered); readers turn it off with its own switch (Settings → Add-ons, or a quiz's ♫ button) |
+| a quiz, a daily, a Fill the map set, a deck | `music` | background music while it plays (v0.59.0), looped or in turn; it waits while the question's, target's or card's own sound plays; the same switch as the tours' music turns it off |
 | a listen question | each choice's `audio` | its own player, A, B, C, D (v0.59.0) |
 
 **Tips:**

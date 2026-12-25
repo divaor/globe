@@ -1,10 +1,13 @@
 import { politicalColor, continentSwatch } from '../engine/colors';
 import { t, tx, L } from '../app/i18n';
 import { LC } from './context';
-import type { LayerDef } from './types';
+import type { LayerDef, Legend } from './types';
 import { mapView } from '../engine/style';
 
 const ORDER = ['AS', 'AF', 'EU', 'NA', 'SA', 'OC', 'AN'];
+
+/** At a past date the Time machine paints that date's Earth in this filter's place, and says what its colours are. */
+export const politicalThen: { legend: (() => Legend | null) | null } = { legend: null };
 
 /** The default filter: every country its own colour, colour family = continent. */
 export const political: LayerDef = {
@@ -20,12 +23,25 @@ export const political: LayerDef = {
   },
   keywords: 'countries borders nations continents países fronteras naciones continentes',
   credit: 'Natural Earth (public domain)',
+  // At a past date the Time machine draws that date's borders in its place (then/machine.ts), and over them today's
+  // borders, faint and dashed, to see where the peoples of the time were (v0.69.0).
+  options: [
+    { id: 'past', label: { en: 'At a past date', es: 'En una fecha pasada' }, type: 'select', default: 'lines', choices: [
+      { value: 'lines', label: { en: 'Today’s borders over the old map', es: 'Las fronteras de hoy sobre el mapa antiguo' }, icon: '➖' },
+      { value: 'names', label: { en: 'Today’s borders and names', es: 'Las fronteras y los nombres de hoy' }, icon: '🏷️' },
+      { value: 'none', label: { en: 'Only the old map', es: 'Solo el mapa antiguo' }, icon: '🗺️' },
+    ] },
+  ],
+  // The "At a past date" option only shows at a past date: today it would change nothing (v0.79.0).
+  then: { what: { en: 'The Earth of the date: its borders, ice and coasts, or its continents', es: 'La Tierra de la fecha: sus fronteras, hielo y costas, o sus continentes' }, only: ['past'] },
   countryColor(id, _inst, rc) {
     const m = LC.data.meta[id];
     if (!m) return null;
     return politicalColor(m.ct, m.mc, id, rc.theme.dark);
   },
   legend(_inst, lng) {
+    const then = LC.when() != null ? politicalThen.legend?.() : null;
+    if (then) return then;
     // In the Map and Satellite styles the countries are not coloured: say so, and where the colours are.
     if (mapView.style !== 'atlas') {
       return {

@@ -15,6 +15,7 @@ import { Reminders } from './today/reminders';
 import { settingsExtras } from './ui/settings';
 import { ALL_DECKS } from './master/srs';
 import { TimeTravel } from './modes';
+import { TimeMachine } from './then/machine';
 import { STORY_KINDS, storyHashKey } from './modes/stories';
 import { Tools } from './tools/tools';
 import { Learn, dailyNumber } from './learn/learn';
@@ -23,12 +24,14 @@ import { PersonalMaps } from './personal/personal';
 import { Compare } from './compare/compare';
 import { TerrainUI } from './ui/terrain';
 import { Terrain3D } from './ui/terrain3d';
+import { Cities3D } from './city3d/cities';
 import { Space } from './space/space';
 import { Orrery } from './space/orrery';
 import { Sky } from './sky/sky';
 import { Galaxy } from './sky/galaxy';
 import { Elements } from './sky/elements';
 import { Tonight } from './sky/tonight';
+import { Seasons } from './seasons/panel';
 import { Around } from './space/around';
 import { SpaceTour, tourSettingsPanel } from './space/tour';
 import { worldHook } from './modes/stories';
@@ -48,6 +51,9 @@ import { mapView } from './engine/style';
 import { outside, inatLoad, clientName } from './data/outside';
 import { InsideEarth } from './earth/inside';
 import { DeepSea } from './ocean/deep';
+import { SkyAbove } from './air/sky';
+import { RocksBelow } from './geology/rocks';
+import { Religions } from './religions/panel';
 import { Legacies } from './legacy/legacy';
 import { shouldWelcome, showWelcome } from './ui/welcome';
 import { backGesture } from './ui/backnav';
@@ -58,7 +64,7 @@ import { attachLearn } from './addons/learn';
 import { progressExtras } from './learn/progress';
 
 
-declare global { interface Window { atlas?: { app: App; shell: Shell; time: TimeTravel; tools: Tools; learn: Learn; personal: PersonalMaps; compare: Compare; terrain: TerrainUI; terrain3d: Terrain3D; space: Space; orrery: Orrery; sky: Sky; tonight: Tonight; around: Around; galaxy: Galaxy; elements: Elements; myData: MyData; addons: Addons; hop: BorderHop; play: MapGames; guide: TravelGuide; art: ArtGuide; lives: Lives; wild: Wild; plants: Plants; inside: InsideEarth; deep: DeepSea; legacy: Legacies; master: Master; fill: FillMap; onmap: PutOnMap; today: Today; reminders: Reminders; i18n: { L: typeof L; t: typeof t; tx: typeof tx; nm: typeof nm } } } }
+declare global { interface Window { atlas?: { app: App; shell: Shell; time: TimeTravel; then: TimeMachine; tools: Tools; learn: Learn; personal: PersonalMaps; compare: Compare; terrain: TerrainUI; terrain3d: Terrain3D; city3d: Cities3D; space: Space; orrery: Orrery; sky: Sky; tonight: Tonight; seasons: Seasons; around: Around; galaxy: Galaxy; elements: Elements; myData: MyData; addons: Addons; hop: BorderHop; play: MapGames; guide: TravelGuide; art: ArtGuide; lives: Lives; wild: Wild; plants: Plants; inside: InsideEarth; deep: DeepSea; air: SkyAbove; rocks: RocksBelow; religions: Religions; legacy: Legacies; master: Master; fill: FillMap; onmap: PutOnMap; today: Today; reminders: Reminders; i18n: { L: typeof L; t: typeof t; tx: typeof tx; nm: typeof nm } } } }
 
 type Native = typeof import('./native/boot') | null;
 
@@ -73,6 +79,12 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   const compare = new Compare(app, shell, time);
   const terrain = new TerrainUI(app, shell);
   const terrain3d = new Terrain3D(app, shell, terrain);
+  // Cities of the past in 3D (v0.82.0): Pompeii's crossroads in AD 79 and today; three.js loads only when opened.
+  const city3d = new Cities3D(app, shell);
+  learn.cityTours = () => city3d.tours();
+  city3d.toured = (name) => learn.toured(name);
+  city3d.quiz = () => learn.startPompeiiQuiz();
+  learn.seeCity = (place) => void city3d.open('pompeii', '', place);
   const space = new Space(app, shell, time);
   const orrery = new Orrery(app, shell, space);
   const sky = new Sky(app, shell, space);
@@ -81,6 +93,8 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   // Tonight's sky (v0.49.0): the Moon now, the planets and what to see tonight from any place.
   const tonight = new Tonight(app, shell, space);
   tonight.skyView = sky;
+  // How the seasons work (v0.81.0): the tilted Earth beside the Sun, the seasons everywhere on any day, and why.
+  const seasons = new Seasons(app, shell);
   learn.sky = sky;
   learn.elements = elements;
   learn.space = space;
@@ -94,7 +108,18 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   const tour = new SpaceTour(app, space, around);
   shell.ambient.tour = tour;
   shell.ambient.tourPanel = (start) => tourSettingsPanel(app, start);
-  around.enabled = () => !play.host.current && !learn.busy && (!app.ambient.on || tour.running) && !tonight.isOpen;
+  around.enabled = () => !play.host.current && !learn.busy && (!app.ambient.on || tour.running) && !tonight.isOpen && !seasons.isOpen;
+  // The Time machine (v0.65.0): one date for the whole Earth, under the filters that are on; a game, a quiz or tour,
+  // or the screensaver show today's map (but Guess the date's hidden date, and the Through time playlist's dates, v0.67.0).
+  const then = new TimeMachine(app, shell, time);
+  then.blocked = () => !!play.host.current || learn.busy || (app.ambient.on && !shell.ambient.dated);
+  // Religions through history (v0.88.0): the world by religion at the Time machine's date, with a slider of its own.
+  const religions = new Religions(app, shell, then, (id) => void time.stories.beliefs.open(id).catch(() => {}));
+  then.quiet = () => app.ambient.on || religions.isOpen;
+  // An asteroid passing close (v0.61.0): Tonight's sky closes and the space view shows the flyby round the Earth.
+  tonight.onFlyby = (a) => around.flyby(a);
+  // From the space view round the Earth (v0.62.0): all the asteroids passing close, in Tonight's sky.
+  around.onNeoList = () => void tonight.open(undefined, { k: 'neo' });
   const hop = play.hop;
   play.host.beforeStart = () => learn.closeAll();
   play.host.exitMode = async () => { await time.modes.find((m) => m.id === app.mode)?.exit(); };
@@ -113,9 +138,11 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   const onmap = new PutOnMap(app, shell, play.host);
   play.extraToday.push(async () => ((await fill.states.ready()) ? fill.states.dailyCard() : null));
   play.extraToday.push(async () => ((await onmap.ready()) ? onmap.dailyCard() : null));
-  // Both are games too, in the Map games panel's list (v0.37.0), with their own panels.
+  // Both are games too, in the Map games panel's list (v0.37.0), with their own panels; and Fill the map's Where is it
+  // from? (v0.86.0), which opens its panel at those maps.
   play.extraGames.push(
     { id: 'fill', icon: 'fill', title: () => L('Fill the map', 'Llena el mapa'), desc: () => L('Colour in the world, country by country', 'Colorea el mundo, país por país'), open: () => void fill.openPanel() },
+    { id: 'where', icon: 'where', title: () => L('Where is it from?', '¿De dónde es?'), desc: () => L('Breeds, paintings, books, dishes and more: tap the country each one comes from', 'Razas, pinturas, libros, platos y más: toca el país de donde viene cada uno'), open: () => void fill.openWhere() },
     { id: 'onmap', icon: 'onmap', title: () => L('Put it on the map', 'Ponlo en el mapa'), desc: () => L('Six places of a country to put on the map, Wordle style', 'Seis lugares de un país para poner en el mapa, al estilo Wordle'), open: () => void onmap.openPanel() },
   );
   // Today (v0.37.0): every daily in one place, from the bottom bar; each game adds itself.
@@ -214,7 +241,12 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   // Inside the Earth (v0.32.0): More → Inside the Earth, the globe cut open, dig down from here, seismic waves.
   const inside = new InsideEarth(app, shell);
   const deep = new DeepSea(app, shell);
+  const air = new SkyAbove(app, shell);
+  // The rocks below (v0.72.0): peel the Earth's skin, rocks, fossils and minerals.
+  const rocks = new RocksBelow(app, shell);
   learn.inside = inside;
+  // A point and its other side (v0.70.0): its card digs down there.
+  tools.dig = (lon, lat) => void inside.digAt(lon, lat);
   shell.ambient.cut = inside;
   // Legacies of the past (v0.44.0): what past civilizations gave us, where it went, who uses it today.
   const legacy = new Legacies(app, shell);
@@ -262,7 +294,7 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   attachLearn(addons, { app, shell, space, around, sky, orrery, time, today, learn, play });
   void addons.init();
   if (shared.get('addon')) setTimeout(() => void addonsPanel.fromLink(shared.get('addon')!), 600);
-  const atlas = { app, shell, time, tools, learn, personal, compare, terrain, terrain3d, space, orrery, sky, tonight, around, galaxy, elements, myData, addons, hop, play, guide, art, lives, wild, plants, inside, deep, legacy, master, fill, onmap, today, reminders, i18n: { L, t, tx, nm }, outside: { fetch: outside, inatLoad, clientName } };
+  const atlas = { app, shell, time, then, tools, learn, personal, compare, terrain, terrain3d, city3d, space, orrery, sky, tonight, seasons, around, galaxy, elements, myData, addons, hop, play, guide, art, lives, wild, plants, inside, deep, air, rocks, religions, legacy, master, fill, onmap, today, reminders, i18n: { L, t, tx, nm }, outside: { fetch: outside, inatLoad, clientName } };
   await Promise.all(Object.values(packs).map(async (load) => {
     try {
       const mod = (await load()) as { default?: (app: App, shell: Shell) => void | Promise<void> };
@@ -328,6 +360,15 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
     const c = tn.split(',').map(Number);
     setTimeout(() => void tonight.open(c.length === 2 && c.every(isFinite) ? { lon: c[0], lat: c[1] } : undefined), 450);
   }
+  // How the seasons work: #seasons=1, or #seasons=lon,lat (a place's card).
+  const ss = shared.get('seasons');
+  if (ss != null) {
+    const c = ss.split(',').map(Number);
+    setTimeout(() => void seasons.open(c.length === 2 && c.every(isFinite) ? { lon: c[0], lat: c[1] } : undefined), 450);
+  }
+  // Religions through history: #religion=1, or a religion's page (#religion=islam).
+  const rel = shared.get('religion');
+  if (rel != null) setTimeout(() => void religions.open(/^[a-z-]{2,}$/.test(rel) ? rel : undefined), 450);
   const skyAt = shared.get('sky'), galAt = shared.get('galaxy'), elAt = shared.get('element');
   if (skyAt != null) setTimeout(() => sky.open(skyAt && skyAt !== '1' ? { frame: 'celestial', target: skyAt } : {}), 400);
   else if (galAt != null) setTimeout(() => void galaxy.open(galAt && galAt !== '1' ? galAt : undefined), 400);

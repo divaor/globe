@@ -224,6 +224,16 @@ async function main() {
   // Museums with three works or more, the best known first.
   const museums = cands.map((m) => ({ ...m, works: (works[m.id] ?? []).filter((w) => known(w.id)) })).filter((m) => m.works.length >= 3)
     .sort((a, b) => b.works.slice(0, 10).reduce((s, w) => s + w.sl, 0) - a.works.slice(0, 10).reduce((s, w) => s + w.sl, 0));
+  // Works Wikidata gives to one museum but shown in another (v0.67.0, found writing their journeys): Bernini's Rape of
+  // Proserpina is in the Galleria Borghese (not the Louvre); Ingres's The Source, the Louvre's, hangs in the Musée
+  // d'Orsay; Millais's Ophelia is at Tate Britain (not the National Gallery).
+  const SHOWN_IN = { Q2352789: 'Q841506', Q1215604: 'Q23402', Q1065493: 'Q195436' };
+  for (const [wid, mid] of Object.entries(SHOWN_IN)) {
+    let w = null;
+    for (const m of museums) { const i = m.works.findIndex((x) => x.id === wid); if (i >= 0) w = m.works.splice(i, 1)[0]; }
+    const to = museums.find((m) => m.id === mid);
+    if (w && to) { to.works.push(w); to.works.sort((x, y) => y.sl - x.sl); }
+  }
   // A work in two museums' lists (a collection that is part of both) stays with the first one.
   const seen = new Set();
   for (const m of museums) m.works = m.works.filter((w) => !seen.has(w.id) && seen.add(w.id)).slice(0, 25);
@@ -233,7 +243,11 @@ async function main() {
   const ai = new Map(artistIds.map((x, i) => [x, i]));
   const museumRows = kept.map((m) => { const [en, es] = name(m.id); return [m.id, en, es, m.at[0], m.at[1], m.city, m.v || 0, m.sl, m.web ?? null]; });
   const workRows = [];
-  kept.forEach((m, mi) => { for (const w of m.works) { const [en, es] = name(w.id); workRows.push([w.id, en, es, workKind(w.types), mi, ai.has(w.creator) ? ai.get(w.creator) : -1, w.year, w.img, w.sl]); } });
+  // BC years as QLever reads them (v0.67.0, wikidata-journeys.json by fetch-journeys.mjs): Wikidata's query service gave
+  // 196 BC as -195 and some as AD (the Cyrus Cylinder in 539).
+  const inc = fs.existsSync(path.join(HERE, 'wikidata-journeys.json')) ? read(path.join(HERE, 'wikidata-journeys.json')).inc ?? {} : {};
+  const made = (w) => (inc[w.id] != null && (inc[w.id] < 0 || w.year === 0 || (w.year != null && w.year <= 0)) ? inc[w.id] : w.year === 0 ? null : w.year);
+  kept.forEach((m, mi) => { for (const w of m.works) { const [en, es] = name(w.id); workRows.push([w.id, en, es, workKind(w.types), mi, ai.has(w.creator) ? ai.get(w.creator) : -1, made(w), w.img, w.sl]); } });
   const artistRows = artistIds.map((x) => { const [en, es] = name(x); return [x, en, es, L(x).sl]; });
   const collections = { about: 'Museums and their best-known works, from Wikidata (CC0), by scripts/data/artguide/build-artguide.mjs (a nombre of 0 is the same as name). museums: [qid, name, nombre, lon, lat, guide city, visitors a year, Wikipedias, website]; works: [qid, name, nombre, kind, museum, artist (-1: unknown), year, Commons picture, Wikipedias]; artists: [qid, name, nombre, Wikipedias].', museums: museumRows, works: workRows, artists: artistRows };
 

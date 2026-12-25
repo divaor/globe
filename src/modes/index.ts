@@ -60,7 +60,7 @@ export class TimeTravel {
       else await deep.enter(Number(ma));
     })());
     // Each story collection opens its list of stories; the mode starts when one is picked.
-    const icons: Record<StoryKind, string> = { wars: '⚔️', eras: '🎨', food: '🌾', structures: '🏛️', people: '🏺', life: '🦕', games: '🏅', journeys: '🧭', beliefs: '🛐', writing: '✍️', plagues: '🦠', disasters: '🌋', music: '🎵', books: '📚', art: '🖼️', inventions: '💡', heritage: '🏛️', space: '🚀', lives: '👤' };
+    const icons: Record<StoryKind, string> = { wars: '⚔️', eras: '🎨', food: '🌾', structures: '🏛️', people: '🏺', life: '🦕', games: '🏅', sports: '⚽', breeds: '🐕', journeys: '🧭', beliefs: '🛐', writing: '✍️', plagues: '🦠', disasters: '🌋', music: '🎵', books: '📚', art: '🖼️', inventions: '💡', heritage: '🏛️', space: '🚀', lives: '👤' };
     for (const kind of STORY_KINDS) {
       const m = (this.stories[kind] = new StoryMode(app, shell, kind));
       this.add({
@@ -70,8 +70,9 @@ export class TimeTravel {
     }
     // A filter's card (the inventions map, an animal, a plant, a life) or On this day opens the story its item comes
     // from, at its step, paused and with all its controls (guided tours call show(), which leaves those to the tour).
-    // (`back`: where the story's X goes back to, the list it was opened from.)
-    app.on('open-story', (kind, id, step, back) => void (async () => {
+    // (`back`: where the story's X goes back to, the list it was opened from; `item`: the English name of something in
+    // it to show too, a battle or a work: the search.)
+    app.on('open-story', (kind, id, step, back, item) => void (async () => {
       const k = kind as StoryKind;
       const m = this.stories[k];
       if (!m) return;
@@ -79,7 +80,20 @@ export class TimeTravel {
       shell.sheet.close();
       shell.card.hide();
       await m.openAt(String(id), Number(step), typeof back === 'function' ? (back as () => void) : undefined);
+      if (typeof item === 'string') m.showNamed(item);
     })());
+    // A collection's list, or a timeline, by its id (the search).
+    app.on('open-mode', (id) => void this.enter(String(id)));
+    // Borders through time at a year's map, whatever is open (the search: a country that no longer exists); `then` once
+    // the map is there.
+    app.on('open-borders', (year, then) => void (async () => {
+      if (app.mode && app.mode !== 'history') await this.modes.find((x) => x.id === app.mode)?.exit();
+      shell.sheet.close();
+      shell.card.hide();
+      await history.goTo(Number(year));
+      if (typeof then === 'function') (then as (h: HistoryMode) => void)(history);
+    })());
+    shell.leaveMode = async () => { if (app.mode) await this.modes.find((x) => x.id === app.mode)?.exit(); };
     shell.addMenu({ id: 'time', icon: History, label: () => t('timeTravel'), order: 10, group: 'explore', onClick: () => this.open() });
     // In a mode, taps go to the mode instead of selecting today's countries.
     shell.tapHandlers.unshift((x, y, g) => {

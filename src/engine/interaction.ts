@@ -12,6 +12,11 @@ export interface InteractionHandlers {
 
 interface Pt { x: number; y: number }
 
+/** Something on the map that a finger or the mouse can take hold of and drag (a true-size outline, v0.70.0) instead of
+ * moving the map: `hit` says whether a point on screen is on it, `grab` starts the drag there. */
+export interface Grab { move(sx: number, sy: number): void; end?(): void }
+export interface Grabber { hit(sx: number, sy: number): boolean; grab(sx: number, sy: number): Grab }
+
 export class Interaction {
   private pointers = new Map<number, Pt>();
   private down: { x: number; y: number; t: number; moved: boolean } | null = null;
@@ -22,6 +27,9 @@ export class Interaction {
   private zoomAnim: Ticker | null = null;
   private lastTap = 0;
   private hoverRaf = 0;
+  private grab: Grab | null = null;
+  /** Things that can be dragged; the first one hit takes the drag. */
+  readonly grabbers: Grabber[] = [];
   enabled = true;
 
   constructor(private el: HTMLElement, private r: Renderer, private h: InteractionHandlers) {
@@ -66,14 +74,25 @@ export class Interaction {
     this.pointers.set(e.pointerId, p);
     if (this.pointers.size === 1) {
       this.begin();
+      const g = this.grabbers.find((x) => x.hit(p.x, p.y));
+      this.grab = g ? g.grab(p.x, p.y) : null;
+      if (this.grab) this.el.style.cursor = 'grabbing';
       this.down = { x: p.x, y: p.y, t: performance.now(), moved: false };
       this.last = p;
       this.samples = [{ ...p, t: performance.now() }];
     } else if (this.pointers.size === 2) {
+      this.endGrab();
       this.pinch = this.pinchState();
       if (this.down) this.down.moved = true;
     }
   };
+
+  private endGrab() {
+    if (!this.grab) return;
+    this.grab.end?.();
+    this.grab = null;
+    this.el.style.cursor = '';
+  }
 
   private pinchState() {
     const [a, b] = [...this.pointers.values()];
@@ -84,7 +103,10 @@ export class Interaction {
     const p = this.pos(e);
     if (!this.pointers.has(e.pointerId)) {
       if (e.pointerType === 'mouse' && !this.hoverRaf) {
-        this.hoverRaf = requestAnimationFrame(() => { this.hoverRaf = 0; this.h.onHover(p.x, p.y); });
+        this.hoverRaf = requestAnimationFrame(() => {
+          this.hoverRaf = 0; this.h.onHover(p.x, p.y);
+          if (this.grabbers.length || this.el.style.cursor === 'grab') this.el.style.cursor = this.grabbers.some((g) => g.hit(p.x, p.y)) ? 'grab' : '';
+        });
       }
       return;
     }
@@ -101,7 +123,7 @@ export class Interaction {
     if (!this.down || !this.last) return;
     if (!this.down.moved && Math.hypot(p.x - this.down.x, p.y - this.down.y) > 5) this.down.moved = true;
     if (this.down.moved) {
-      view.panBy(p.x - this.last.x, p.y - this.last.y);
+      if (this.grab) this.grab.move(p.x, p.y); else view.panBy(p.x - this.last.x, p.y - this.last.y);
       this.r.requestRender();
     }
     this.last = p;
@@ -122,8 +144,9 @@ export class Interaction {
     }
     if (this.pointers.size > 0) return;
     this.pinch = null;
-    const d = this.down;
+    const d = this.down, grabbed = !!this.grab;
     this.down = null;
+    this.endGrab();
     const now = performance.now();
     if (d && !d.moved && now - d.t < 500) {
       const p = this.pos(e);
@@ -138,9 +161,9 @@ export class Interaction {
       this.finish();
       return;
     }
-    // Fling.
+    // Fling (not after dragging something).
     const s = this.samples;
-    if (s.length >= 2) {
+    if (s.length >= 2 && !grabbed) {
       const a = s[0], b = s[s.length - 1];
       const dt = Math.max(1, b.t - a.t);
       let vx = (b.x - a.x) / dt, vy = (b.y - a.y) / dt;
