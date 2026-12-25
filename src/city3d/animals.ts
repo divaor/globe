@@ -18,6 +18,8 @@ import { upRoad } from './work';
 
 /** How many carts and pack animals are shown at once, on the full and the light tier. */
 const ROOM = { full: [10, 18], light: [6, 10] };
+/** Where the man at the mill stands, from its middle and from the bar (m), and how much he turns out from it. */
+const PUSH = { out: 0.72, back: 0.6, turn: 0.15 };
 /** A donkey's pace round the mill (m/s). */
 const PACE = 0.74;
 const COATS: Record<'ass' | 'mule' | 'dog', RGB[]> = {
@@ -187,10 +189,10 @@ function life(view: City3DView, folk: Folk, A: Animals, day: Day): (dt: number) 
       if (works) ass.at = t.way / beasts.stride(ass, 'mill');
       beasts.pass(ass, dt);
       if (works) {
-        // The man goes behind the bar on the other side.
-        const a = yaw + Math.PI - 0.74, R = 0.95;
-        man.x = t.at[0] - Math.cos(a) * R; man.z = t.at[1] + Math.sin(a) * R; man.y = floor + 0.005; man.yaw = a;
-        folk.doing(man, 'push'); folk.go(man, dt, (PACE * R) / ROUND);
+        // The man goes behind the bar on the other side, both hands on it: out along it, a step back from it, nearly square to it.
+        const a = yaw + Math.PI, { out, back, turn } = PUSH, ca = Math.cos(a), sa = Math.sin(a);
+        man.x = t.at[0] - ca * out - sa * back; man.z = t.at[1] + sa * out - ca * back; man.y = floor + 0.005; man.yaw = a - turn;
+        folk.doing(man, 'push'); folk.go(man, dt, (PACE * Math.hypot(out, back)) / ROUND);
       }
     }
   };
