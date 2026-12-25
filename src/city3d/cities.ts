@@ -4,6 +4,8 @@ import { L } from '../app/i18n';
 import type { App } from '../app/app';
 import type { Shell } from '../ui/shell';
 import { POMPEII_LIVES, type LifePlan } from './lives';
+import { OSTIA_LIVES } from './ostia-lives';
+import { OSTIA_TOURS } from './ostia-tour';
 import { POMPEII_TOURS, type TourPlan } from './tour-stops';
 import type { City3DView } from './viewer';
 
@@ -113,17 +115,19 @@ export const CITIES_3D: City3DDef[] = [{
   day: [200, 7, 5],
   then: () => L('about AD 200', 'hacia el 200 d. C.'),
   // The forum, from the Capitolium's steps to the Temple of Roma and Augustus; round both temples to the streets behind. The last
-  // three are back lanes the map has loose from the rest.
+  // six are lanes the map has loose from the rest, by the theatre to the Square of the Guilds among them.
   squares: [{
     from: [-7.8, 18.8], to: [23.5, -33], half: 13, school: [29.5, -14],
-    ways: [[[-41.1, 51.1], [-25.9, 25.9], [-18.5, 15.7], [-4, 12.6]], [[-24.4, 61.3], [-20.1, 62.4], [-18.1, 47.4], [-8.1, 29.9], [-4.9, 23.6], [1, 4.1]], [[27.7, -72], [31, -70], [14.6, -43], [21, -29]], [[52.6, -58.3], [48.9, -60.4], [35.5, -37], [21, -29]], [[37.5, -33.6], [31, -31], [21, -29]],
-      [[-140, 192], [-133.9, 197.9], [-120, 203]], [[181.5, 160], [193.6, 163.6], [217.1, 129.3]], [[213.3, 231.6], [242.9, 232.4], [259.6, 247.1]]],
+    ways: [[[-41.1, 51.1], [-25.9, 25.9], [-18.5, 15.7], [-4, 12.6]], [[-24.4, 61.3], [-20.1, 62.4], [-15, 47.4], [-6.2, 38], [-6.3, 28], [-3.5, 22], [1, 4.1]], [[27.7, -72], [31, -70], [14.6, -43], [21, -29]], [[52.6, -58.3], [48.9, -60.4], [35.5, -37], [21, -29]], [[37.5, -33.6], [31, -31], [21, -29]],
+      [[-140, 192], [-133.9, 197.9], [-120, 203]], [[181.5, 160.2], [194, 164.4], [217.9, 129.9]], [[213.3, 231.6], [242.9, 232.4], [259.6, 247.1]], [[268.5, 161], [272.8, 169.4], [272.4, 177.2], [272.8, 221.6], [269.4, 227], [259.6, 247.1]], [[287.9, 237.4], [281.4, 233.8], [269.4, 242]], [[339.5, 338.2], [343.2, 339.5], [354.9, 324], [355.8, 321.9]]],
   }],
   baths: [{ at: [83.9, -12.2], share: 4 }, { at: [355, 240], share: 4 }, { at: [183, -131.8], share: 1 }, { at: [-331.9, -45.7], share: 1 }],
   // In by the Roman and the Laurentine Gate and down to the quay by the Via dei Molini; by the Marine Gate and along the Via della
   // Foce to the river below the town. That no cart crossed the forum is our choice.
   roads: { closed: [], quiet: [], ends: {}, country: [[753.3, 443], [284.2, -158.3], [-269.6, -424.2]], harbour: [[3, 227.8], [-386.3, -39.8]], apart: [3, 2, 40] },
   full: 1,
+  lives: OSTIA_LIVES,
+  tours: OSTIA_TOURS,
   // From the south, over the sea: the town, the river's bend behind it.
   start: { at: [20, 0], off: [-420, 620, 820] }, reach: [-4600, -1300, 1600, 4200], farthest: 5200,
   stands: {
@@ -144,12 +148,14 @@ export const CITIES_3D: City3DDef[] = [{
     hercules: { at: [-151.5, -36], look: [-166, -29.5], up: 0.06 }, // the ground before it
     romana: { at: [645, 380], look: [617, 367], up: 0.05 }, // outside the gate
     marina: { at: [-229, -318], look: [-245, -360] }, tiber: { at: [470, 482], look: [463, 496], up: -0.1 }, // the quay: ships, a crane
+    // (Not in Go to:) the firemen's yard, before the emperors' shrine; the temple of Serapis; a shop for poultry.
+    barracks: { at: [313.8, 320.8], look: [294, 311.6] }, serapis: { at: [-364, -85], look: [-376, -87], up: 0.08 }, poultry: { at: [-243.4, -51.6], look: [-241, -46.4], up: -0.05 },
   },
 }];
 
 /** The tours' names (their stories are in tour-texts.ts, which comes with the 3D view). */
 export const tourName = (id: string) => id === 'town' ? L('A walk through the town', 'Un paseo por la ciudad')
-  : id === 'table' ? L('Water, bread and wine', 'Agua, pan y vino') : L('Out of the Herculaneum Gate', 'Por la puerta de Herculano');
+  : id === 'port' ? L('A day in Rome’s port', 'Un día en el puerto de Roma') : id === 'table' ? L('Water, bread and wine', 'Agua, pan y vino') : L('Out of the Herculaneum Gate', 'Por la puerta de Herculano');
 
 export const city3dOf = (id: string) => CITIES_3D.find((c) => c.id === id) ?? null;
 
@@ -174,7 +180,7 @@ export class Cities3D {
   /** The guided tours in the 3D cities, for the app's list of tours. */
   tours() { return CITIES_3D.flatMap((c) => (c.tours ?? []).map((t) => ({ city: L('{0} in 3D', '{0} en 3D', c.name()), id: t.id, icon: t.icon, name: tourName(t.id), stops: t.stops.length, open: () => void this.open(c.id, t.id) }))); }
   /** The app's quiz about a city, for its list of tours. */
-  quiz: (() => void) | null = null;
+  quiz: ((city: string) => void) | null = null;
   /** Opens a city's 3D view, and starts one of its tours if asked to, or goes to a place in it (viewer.ts, `see`); false when
    * there is none for it. */
   async open(id: string, tour = '', place = ''): Promise<boolean> {
@@ -192,7 +198,7 @@ export class Cities3D {
     if (this.view) return true;
     this.view = new m.City3DView(this.app, def, () => { this.view = null; });
     this.view.toured = (t) => this.toured?.(`${id} 3D: ${t}`);
-    this.view.quiz = this.quiz;
+    this.view.quiz = this.quiz && (() => this.quiz!(id));
     if (tour) this.view.startTour(tour);
     if (place) this.view.see(place);
     return true;

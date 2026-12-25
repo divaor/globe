@@ -1311,7 +1311,7 @@ earlier builds, which had one date.
 
 **Not done:** downloading the city ahead for offline use. The apps carry all of it but four dates' light.
 
-## Phase 6: Ostia (steps 1 to 4, the ground plan, the buildings, the street level and the people, are built)
+## Phase 6: Ostia (steps 1 to 5 are built: the ground plan, the buildings, the street level, the people, and a tour, a quiz and people to follow)
 
 **Decided** (2026-12-24): the second city is Ostia, Rome's port. Most of what was made for Pompeii carries over, and it brings
 what Pompeii hasn't got: brick apartment blocks of several storeys, big warehouses, a river front. Herculaneum would have
@@ -1464,7 +1464,7 @@ room's wall now gives the room's card, on a counter's top its card and a walk up
 **Not in step 3:** people, ships, carts, sound and lamps (step 4); the upper floors and what is up the stairs; the hot baths' pools to step into; the
 theatre's fourth stair, behind a fountain the map has; today's theatre, whose rebuilt seats OpenStreetMap doesn't map; the quarter across the river.
 
-### Step 4: people, ships, carts, lamps and sound (built 2026-12-24)
+### Step 4: people, ships, carts, lamps and sound (built 2026-12-24, on the website since 2026-12-25: PR #170)
 
 **What one sees.** The town lives through its day, as Pompeii does: some 7,400 people have a home and a day of their own, about 1,000 are out at 9:00, 320 at the rest hour,
 none before midnight. Shops open and close with their boards, 634 lamps hang by doors, bars and bakeries, and what of them burns lights the street round it. 245 carts
@@ -1499,6 +1499,45 @@ phone.
 **Mended on the way.** Rooms are a stop brighter by day once one is inside. Three back lanes that led nowhere are joined to the streets, and our own lanes no longer run through houses.
 
 **Not in step 4:** people to follow by name, a tour, a quiz; guard dogs; the sound of water and oars; anyone up the stairs or in the quarter across the river.
+
+### Step 5: people to follow, a tour and a quiz (built 2026-12-25)
+
+**What one sees.** "Follow…" has four people, invented but typical, each with nine to eleven stops from first light to night. Their days cross: the porter unloads the African's
+ship, the African buys a goose from the poultry seller, and at night the fireman finds the porter at the bar.
+
+| Who | What they show |
+|---|---|
+| Felix, a porter | Enslaved and hired out by the day; sacks and jars from the quay to the Great Warehouse and to the warehouse of Epagathus and Epaphroditus |
+| Cornelia Chreste, who sells poultry | Freed, with a shop of her own: her former owner, her daughter born free, her tomb |
+| Saturninus, from Africa | Free but no citizen; sees to a shipowner's business: the office, the forum, a rented room, the wind |
+| Vitalis, a fireman | Freed without full rights, which he gets by serving: drill, baths, the night round |
+
+"Tours…" has **A day in Rome's port**, 12 stops from the air at 8:45 to the lamps at 20:33, and the last one in Compare: where the sea went. **How well do you know Ostia?** asks ten of
+25 questions; "See it in 3D" goes to the place each answer is about. The tour and the quiz are also in the app's own lists. All texts are in five languages.
+
+**What is known, and where from.** Checked for this step:
+
+- **Trade:** the [Square of the Corporations](https://www.ostia-antica.org/regio2/7/7-4.htm) and its offices ([Sullecthum](https://www.ostia-antica.org/piazzale/p-s23.htm), [Carthage](https://www.ostia-antica.org/piazzale/p-s18.htm), [Sabratha](https://www.ostia-antica.org/piazzale/p-s14.htm)), the
+  [Great Warehouse](https://www.ostia-antica.org/regio2/9/9-7.htm), the [grain measurers](https://www.ostia-antica.org/regio1/19/19-1.htm), [cargoes and voyages](https://ostia-antica.org/introduction/cargoes-ships-navigation.htm), [sailing in winter](https://www.romanports.org/en/articles/human-interest/156-winter-shipping.html),
+  a [sailor's letter about the grain ships](https://www.attalus.org/docs/select1/p113.html), the [poultry shop's relief](https://www.ostia-antica.org/museum-ostia/inv-134.htm).
+- **The firemen:** their [barracks](https://ostia-antica.org/regio2/5/5-1.htm), [Claudius's cohort](https://cts.perseids.org/read/latinLit/phi1348/abo015/perseus-eng2/25), the [law on their duties](https://ostia-antica.org/dict/topics/caserma/digesta.htm), [why they were in the harbours](https://www.ostia-antica.org/dict/topics/caserma/harbours.htm), the
+  [citizenship they earned](https://en.wikipedia.org/wiki/Lex_Visellia), the [tired man's graffito](https://www.ostia-antica.org/dict/topics/caserma/graffiti-guardhouse.htm) (from a guardhouse in Rome, decades later).
+- **Enslaved, freed, foreign:** [collars](https://daily.jstor.org/slave-collars-in-ancient-rome/) (mostly of the 300s and 400s, and the story says so), [who worked in the ports](https://cambridge.org/core/journals/annales-histoire-sciences-sociales-english-edition/article/work-statuses-of-slaves-and-freedmen-in-the-great-ports-of-the-roman-world-first-century-bcesecond-century-ce/D54FA70B9F33DA6C34CD2C67A1447FF2),
+  the [estimates of the population](https://ostia-antica.org/dict/topics/population/population-composition.htm), the [edict of 212](https://en.wikipedia.org/wiki/Constitutio_Antoniniana), the [tombs by the Porta Laurentina](https://ostia-antica.org/dict/plnec/plnec.htm).
+- **Places:** the [theatre](https://www.ostia-antica.org/regio2/7/7-2.htm), the [House of Diana](https://www.ostia-antica.org/regio1/3/3-3.htm), the [bar](https://www.ostia-antica.org/regio1/2/2-5.htm), the [bakery](https://www.ostia-antica.org/regio1/3/3-1.htm), the [Seven Spheres](https://www.ostia-antica.org/regio2/8/8-6.htm) and the other [shrines of
+  Mithras](https://www.ostia-antica.org/dict/topics/mithraea/intro.htm), the [Serapeum](https://www.ostia-antica.org/regio3/17/17-4.htm), the [Forum Baths](https://www.ostia-antica.org/regio1/12/12-6.htm), the [Baths of Neptune](https://www.ostia-antica.org/regio2/4/4-2.htm), [how it was dug out](https://ostia-antica.org/dict/topics/excavations/excavations16.htm)
+  and [what became of it](https://ostia-antica.org/introduction/ostia-later.htm).
+
+**Made up.** The four people, their names and their hours. The stories say so, and where historians don't know or don't agree.
+
+**How it is made.** `ostia-lives.ts` and `ostia-life-texts.ts`, `ostia-tour.ts` and `ostia-tour-texts.ts`, `ostia-quiz.ts`; the camera, the panels and the quiz are Pompeii's code, which now asks which city
+it is in. A stop may have a way of its own (`way` in `lives.ts`) where the network of streets doesn't reach. Three places the streets didn't lead to were joined to them: the Square of the
+Guilds, the barracks' gate and the lane by the Capitolium. Sacks and jars are carried on the shoulder. `scripts/test/ostia-tour.mjs` walks the four days on the walking map and
+checks that they meet, that nobody goes through a wall or comes late, and that every stop and question leads somewhere. No new data, no downloads, no new `format`.
+
+**Speed,** on the desktop: as before (forum 7.4 ms a frame, the bar 8.3, the mill 10.7 on the full tier; the live site gave 7.4, 8.0 and 10.6 in the same hour); following someone 7.5 to 10.3. Not tried on a phone.
+
+**Not in step 5:** a lantern for the night round (the bakery's stop at 20:06 is very dark); guard dogs; the sound of water and oars; anyone up the stairs or in the quarter across the river; tours as links.
 
 ## Data and permission
 
@@ -1594,6 +1633,7 @@ phone.
 | `scripts/data/city3d/walk.mjs`, `src/city3d/walkmap.ts` | Where one can walk, worked out from the meshes (after the two builds), and the app's search for the way; its files are `walk.bin` and, outside the walls, `walk-tombs.bin`, `walk-misteri.bin` and `walk-farm.bin` |
 | `scripts/data/city3d/light.mjs`, `src/city3d/townlight.ts` | The town's light worked out ahead of time (after the two builds), and the app's look-up of it; its files are `light.*`, `sky-*`, `sun-*` and `lamps-*` beside the meshes |
 | `scripts/data/city3d/ostia/life.mjs`, `scripts/data/city3d/ships.mjs`, `src/city3d/ostia-work.ts`, `ostia-cards.ts`, `scripts/test/ostia-life.mjs` | Ostia's life (Phase 6, step 4): opening hours, lamps and their light; the ships of both harbours; who works where; what a tap tells; its checks |
+| `src/city3d/ostia-lives.ts`, `ostia-life-texts.ts`, `ostia-tour.ts`, `ostia-tour-texts.ts`, `ostia-quiz.ts`, `scripts/test/ostia-tour.mjs` | Ostia's people to follow, its tour and its quiz (Phase 6, step 5), and their checks |
 | `src/city3d/plants.ts`, `grow.ts`, `leaves.ts` | The trees and shrubs: which version of each is drawn, how they are grown, how they are drawn |
 | `scripts/data/city3d/pompeii/build-port.mjs`, `port-texts.mjs` | What stands outside the walls, and its cards (Phase 4); its files are `port.json` and `port.bin` |
 | `scripts/data/city3d/pompeii/build-villas.mjs`, `villa-plans.mjs`, `villa-texts.mjs`, `extract-villas.mjs`, `frieze.py` | The road of tombs, the villas and the farm (Phase 4, step 3): the builder, the plans, the cards, the map's extract, the painted room's figures; the files are `villas.json`, `villas.bin` and `frieze.jpg` |

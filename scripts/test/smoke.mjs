@@ -6846,7 +6846,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     `"Who gave us this?": ${q0?.n} questions, "${q0?.item}" from ${q0?.opts?.join('/')} → "${q1.fb}", pinned at ${q1.pin?.lon},${q1.pin?.lat}`);
   await F(() => window.atlas.learn.stopQuiz?.());
   // How well do you know Pompeii? (Phase 5 of the 3D town): the answer's reason, and a way to go and see it.
-  await F(() => window.atlas.learn.startPompeiiQuiz());
+  await F(() => window.atlas.learn.startTownQuiz('pompeii'));
   await page.waitForFunction(() => window.atlas.learn.quiz?.kind === 'pompeii', null, { timeout: 15000 }).catch(() => {});
   await page.waitForTimeout(800);
   const p0 = await F(() => { const q = window.atlas.learn.quiz; return q && { n: q.qs.length, asked: document.querySelector('.quiz-q')?.textContent ?? '', note: q.qs[0].sea.note, buttons: document.querySelectorAll('.quiz-opts button').length }; });
@@ -6854,6 +6854,16 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await page.waitForTimeout(800);
   const p1 = await F(() => ({ fb: document.querySelector('.quiz-fb')?.textContent ?? '', see: [...document.querySelectorAll('.tool-actions button')].some((b) => b.textContent === 'See it in 3D') }));
   check(p0?.n === 10 && p0.buttons === 4 && /\?$/.test(p0.asked) && /Correct|The answer:/.test(p1.fb) && p1.fb.includes(p0.note) && p1.see, `"How well do you know Pompeii?": "${p0?.asked}" → "${p1.fb}"${p1.see ? ', with a way to go and see' : ''}`);
+  await F(() => window.atlas.learn.stopQuiz?.());
+  // The same about Ostia (Phase 6, step 5): its questions all lead to places in Ostia.
+  await F(() => window.atlas.learn.startTownQuiz('ostia'));
+  await page.waitForFunction(() => window.atlas.learn.quiz?.kind === 'ostia', null, { timeout: 15000 }).catch(() => {});
+  await page.waitForTimeout(800);
+  const o0 = await F(() => { const q = window.atlas.learn.quiz; return q && { n: q.qs.length, asked: document.querySelector('.quiz-q')?.textContent ?? '', city: q.qs.every((x) => x.town.city === 'ostia'), buttons: document.querySelectorAll('.quiz-opts button').length }; });
+  await page.click('.quiz-opts button');
+  await page.waitForTimeout(800);
+  const o1 = await F(() => [...document.querySelectorAll('.tool-actions button')].some((b) => b.textContent === 'See it in 3D'));
+  check(o0?.n === 10 && o0.buttons === 4 && /\?$/.test(o0.asked) && o0.city && o1, `"How well do you know Ostia?": "${o0?.asked}"${o1 ? ', with a way to go and see' : ''}`);
   await F(() => window.atlas.learn.stopQuiz?.());
   // Today: the legacy of the day.
   await F(() => window.atlas.today.openPanel());
@@ -11228,12 +11238,12 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await page.context().close();
 }
 
-// 92b. Ostia in 3D (Phase 6, steps 1 to 4), on a phone: Ostia's card has "Walk through it in 3D". About AD 200 the Tiber's old bend
+// 92b. Ostia in 3D (Phase 6, steps 1 to 5), on a phone: Ostia's card has "Walk through it in 3D". About AD 200 the Tiber's old bend
 // and the sea lie where today there are fields; a tap on the Capitolium gives its card, a house and a lane where nothing is mapped say that
-// they are made up, the Round Temple that it wasn't there yet; the ground there today says it isn't mapped. There is nobody
-// to follow by name yet, so that button isn't there. People are in its streets, porters at its ships, carts on their way; a porter's card
+// they are made up, the Round Temple that it wasn't there yet; the ground there today says it isn't mapped. People are in its streets, porters at its ships, carts on their way; a porter's card
 // tells what was found here, and there is a button for the sound. In Walk, Go to sets one down before the bar's counter, in a room with a card of its own, and
-// the streets lead from the forum to there. Compare shows both times; back closes it; the search finds it.
+// the streets lead from the forum to there. Follow… has four people of Ostia's own, and the poultry seller is at her counter at her hour; Tours… has the
+// day in Rome's port, whose second stop is the quay. Compare shows both times; back closes it; the search finds it.
 {
   const { page, errors } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=12.288,41.754,8&lang=en');
   const F = (fn, arg) => page.evaluate(fn, arg);
@@ -11270,6 +11280,16 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     const porter = v.folk.then?.people.find((p) => p.part === 'docker');
     out.porter = porter ? (v.personCard(porter), text()) : 'none';
     v.hideCard();
+    for (let k = 0; k < 120 && (v.tourEl.hidden || v.followEl.hidden); k++) await new Promise((r) => setTimeout(r, 250));
+    const list = (el) => el.hidden ? '' : [...el.options].slice(1).map((e) => e.textContent).join();
+    out.follow = list(v.followEl); out.tours = list(v.tourEl);
+    v.followPerson(v.day.lives.find((s) => s.life.id === 'poultry')); v.setHour(9.5);
+    await new Promise((r) => setTimeout(r, 1500));
+    out.life = document.querySelector('.c3d-life')?.innerText.replace(/\s+/g, ' ') ?? '';
+    v.startTour('port'); v.touring.to(1);
+    for (let k = 0; k < 80 && v.info.moving; k++) await new Promise((r) => setTimeout(r, 250));
+    out.tour = `${v.info.stop}: ${document.querySelector('.c3d-tour')?.innerText.replace(/\s+/g, ' ') ?? ''}`;
+    v.endTour();
     v.setView('fly');
     return out;
   });
@@ -11279,6 +11299,8 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     `its cards: "${o.capitolium.slice(0, 60)}…", "${o.bare.slice(0, 50)}…", "${o.house.slice(0, 40)}…", "${o.lane.slice(0, 40)}…", "${o.round.slice(0, 40)}…", "${o.river.slice(0, 40)}…"; the lagoon was water and is land (${o.lagoon.join()})`);
   check(o.off < 0.6 && o.end < 1 && /^Counter room Part of: Bar on the Via di Diana/.test(o.room) && /Street About AD 200/.test(o.kerb), `on foot: before the counter (${o.off.toFixed(2)} m off), and a way there from the forum (${o.end.toFixed(2)} m off); "${o.room.slice(0, 50)}…", "${o.kerb.slice(0, 40)}…"`);
   check(o.people > 150 && o.trips > 300 && o.moored[0] > 20 && o.moored[1] > 400 && o.sound && /Isis|river boat being loaded/.test(o.porter), `its life: ${o.people} people drawn, ${o.trips} trips by cart and pack animal, ${o.moored.join(' ships and ')} lamps; "${o.porter.slice(0, 60)}…"`);
+  check(/Felix/.test(o.follow) && /Cornelia Chreste/.test(o.follow) && /Saturninus/.test(o.follow) && /Vitalis/.test(o.follow) && /^Cornelia Chreste/.test(o.life) && /A goose for Saturninus/.test(o.life) && /A day in Rome’s port/.test(o.tours) && /A quiz about it/.test(o.tours) && /^quay: The quay on the Tiber/.test(o.tour),
+    `its people to follow: ${o.follow}: "${o.life.slice(0, 90)}…"; its tour: ${o.tours}: "${o.tour.slice(0, 60)}…"`);
   await F(() => window.atlas.shell.back());
   await page.waitForTimeout(500);
   const shut = await F(() => !window.atlas.city3d.isOpen && !document.querySelector('.c3d')), hits = await F(() => window.atlas.shell.search.extra.flatMap((f) => f('ostia 3d', (s) => (/Ostia in 3D/i.test(s) ? 80 : 0))).map((h) => h.label));
