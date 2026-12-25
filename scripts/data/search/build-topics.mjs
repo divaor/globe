@@ -14,7 +14,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../.
 const OUT = path.join(DATA, 'search/stories.json');
 const read = (f) => JSON.parse(fs.readFileSync(path.join(DATA, f), 'utf8'));
 // The specialised collections first: a thing told in several opens the story that is about it.
-const KINDS = ['wars', 'space', 'plagues', 'disasters', 'beliefs', 'structures', 'art', 'music', 'books', 'writing', 'food', 'games', 'life', 'people', 'eras', 'journeys', 'sports', 'breeds', 'inventions', 'heritage'];
+const KINDS = ['wars', 'space', 'plagues', 'disasters', 'beliefs', 'structures', 'art', 'music', 'books', 'writing', 'food', 'living', 'games', 'life', 'people', 'eras', 'journeys', 'sports', 'breeds', 'inventions', 'heritage'];
 const NO_ITEMS = new Set(['sports', 'breeds', 'inventions', 'heritage']);
 const dir = (k) => (k === 'wars' ? 'conflicts' : k);
 const problems = [], bad = (m) => problems.push(m);
