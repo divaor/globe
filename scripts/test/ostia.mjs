@@ -22,17 +22,39 @@ let failed = 0;
 const check = (ok, msg) => { console.log(`${ok ? 'ok  ' : 'FAIL'} ${msg}`); if (!ok) failed++; };
 const S = await load('src/city3d/site-ostia.ts'), T = JSON.parse(fs.readFileSync(path.join(DIR, 'city.json'), 'utf8')), O = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/data/city3d/ostia/osm-ostia.json'), 'utf8'));
 const land = { then: S.ostia('then'), now: S.ostia('now') };
+const disc = ([x, y], r) => Array.from({ length: 9 }, (_, k) => [x + r * Math.cos((k * Math.PI) / 4), y + r * Math.sin((k * Math.PI) / 4)]);
 const inRing = ([x, y], r) => { let c = false; for (let i = 0, j = r.length - 1; i < r.length; j = i++) if (r[i][1] > y !== r[j][1] > y && x < ((r[j][0] - r[i][0]) * (y - r[i][1])) / (r[j][1] - r[i][1]) + r[i][0]) c = !c; return c; };
 const LANGS = ['en', 'es', 'pt', 'fr', 'de'], five = (t) => !!t && LANGS.every((l) => typeof t[l] === 'string' && t[l].trim());
 
 // ---- the files
 const zipped = fs.readFileSync(path.join(DIR, T.bin)), bin = gunzipSync(zipped), bins = fs.readdirSync(DIR).filter((f) => f.endsWith('.bin'));
-check(/^city-[0-9a-f]{8}\.bin$/.test(T.bin) && bins.length === 1 && T.format === 1, `one file of meshes, with the mark of what is in it (${T.bin}), of a kind the app can draw`);
+check(/^city-[0-9a-f]{8}\.bin$/.test(T.bin) && bins.length === 1 && T.format === 2, `one file of meshes, with the mark of what is in it (${T.bin}), of a kind the app can draw`);
 let points = 0, tris = 0, bad = 0;
 const top = { then: 0, now: 0 }, reach = [1e9, -1e9, 1e9, -1e9];
+// How high what stands about AD 200 is, on each square metre round the town; how much roof there is; surfaces that face the wrong way.
+const X0 = -700, Y0 = -620, GW = 1500, GH = 1180, map = new Float32Array(GW * GH).fill(-9);
+let roof = 0, wrongWay = 0;
+const AIR = new Set(['cloth', 'tree', 'wood']);
 for (const m of T.meshes) {
   const pos = new Int16Array(bin.buffer, bin.byteOffset + m.pos, m.n * 3), idx = new Uint16Array(bin.buffer, bin.byteOffset + m.idx, m.ni), [ox, oy] = m.o ?? [0, 0];
   for (const i of idx) if (i >= m.n) bad++;
+  if (m.layer !== 'now') {
+    const nrm = new Int8Array(bin.buffer, bin.byteOffset + m.nrm, m.n * 4), P = (i) => [ox + pos[i * 3] / 100, oy - pos[i * 3 + 2] / 100, pos[i * 3 + 1] / 100];
+    for (let i = 0; i < m.ni; i += 3) {
+      const a = P(idx[i]), b = P(idx[i + 1]), c = P(idx[i + 2]), u = [b[0] - a[0], b[1] - a[1], b[2] - a[2]], v = [c[0] - a[0], c[1] - a[1], c[2] - a[2]];
+      const n = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]], area = Math.hypot(...n) / 2, k = idx[i] * 4;
+      // (Plan x, y, h; the file has x, h, −y.)
+      if (area > 0.05 && n[0] * nrm[k] - n[1] * nrm[k + 2] + n[2] * nrm[k + 1] < 0) wrongWay++;
+      if (AIR.has(m.mat)) continue;
+      const A = n[2];
+      if (m.mat === 'roof') roof += Math.abs(A) / 2;
+      if (Math.abs(A) < 0.05) continue;
+      for (let y = Math.max(0, Math.ceil(Math.min(a[1], b[1], c[1]) - Y0 - 0.5)); y <= Math.min(GH - 1, Math.max(a[1], b[1], c[1]) - Y0 - 0.5); y++) for (let x = Math.max(0, Math.ceil(Math.min(a[0], b[0], c[0]) - X0 - 0.5)); x <= Math.min(GW - 1, Math.max(a[0], b[0], c[0]) - X0 - 0.5); x++) {
+        const px = X0 + x + 0.5 - a[0], py = Y0 + y + 0.5 - a[1], s = (px * v[1] - py * v[0]) / A, t = (u[0] * py - u[1] * px) / A;
+        if (s >= 0 && t >= 0 && s + t <= 1) map[y * GW + x] = Math.max(map[y * GW + x], a[2] + u[2] * s + v[2] * t);
+      }
+    }
+  }
   for (let i = 0; i < m.n; i++) {
     const x = ox + pos[i * 3] / 100, y = oy - pos[i * 3 + 2] / 100, h = pos[i * 3 + 1] / 100;
     for (const t of m.layer === 'both' ? ['then', 'now'] : [m.layer]) top[t] = Math.max(top[t], h);
@@ -41,13 +63,13 @@ for (const m of T.meshes) {
   points += m.n; tris += m.ni / 3;
 }
 const lit = T.meshes.reduce((n, m) => n + m.n * (m.layer === 'both' ? 2 : 1), 0);
-check(!bad && points > 100e3 && tris > 60e3 && bin.length === T.light + lit, `${T.meshes.length} meshes, ${points} points and ${tris} triangles, each point with its light`);
-check(zipped.length < 4e6 && ['then', 'now'].every((t) => fs.statSync(path.join(DIR, `land-${t}.jpg`)).size < 1.5e6), `a phone loads ${(fs.readdirSync(DIR).reduce((n, f) => n + fs.statSync(path.join(DIR, f)).size, 0) / 1e6).toFixed(1)} MB for all of it`);
-check(top.then > 16 && top.then < 21 && top.now < 21 && reach.every((v) => Math.abs(v) < 1700), `nothing is higher than the Capitolium (${top.then.toFixed(1)} m), or farther than ${Math.max(...reach.map(Math.abs)).toFixed(0)} m from the forum`);
+check(!bad && points > 600e3 && tris > 300e3 && bin.length === T.light + lit, `${T.meshes.length} meshes, ${points} points and ${tris} triangles, each point with its light`);
+check(zipped.length < 12e6 && ['then', 'now'].every((t) => fs.statSync(path.join(DIR, `land-${t}.jpg`)).size < 1.5e6), `a phone loads ${(fs.readdirSync(DIR).reduce((n, f) => n + fs.statSync(path.join(DIR, f)).size, 0) / 1e6).toFixed(1)} MB for all of it`);
+check(top.then > 19 && top.then < 23.5 && top.now < 21 && reach.every((v) => Math.abs(v) < 1700), `nothing about AD 200 is higher than ${top.then.toFixed(1)} m, today than ${top.now.toFixed(1)} m, or farther than ${Math.max(...reach.map(Math.abs)).toFixed(0)} m from the forum`);
 
 // ---- the plan
 const places = Object.fromEntries(T.places.map((p) => [p.id, p]));
-const NAMED = ['forum', 'capitolium', 'theatre', 'corporations', 'neptune', 'vigiles', 'horrea', 'diana', 'epagathiana', 'gardens', 'forumbaths', 'cartilius', 'romana', 'marina', 'laurentina', 'tiber', 'river', 'river-now', 'riverport', 'trajan', 'claudius', 'island', 'lagoon', 'beach', 'sea', 'north'];
+const NAMED = ['forum', 'capitolium', 'theatre', 'corporations', 'neptune', 'vigiles', 'horrea', 'diana', 'epagathiana', 'gardens', 'forumbaths', 'roma', 'basilica', 'curia', 'round', 'four', 'hercules', 'hortensius', 'cartilius', 'romana', 'marina', 'laurentina', 'tiber', 'river', 'river-now', 'riverport', 'trajan', 'claudius', 'island', 'lagoon', 'beach', 'sea', 'north'];
 check(NAMED.every((id) => places[id]?.poly?.length), `${NAMED.length} places looked for have their outline (missing: ${NAMED.filter((id) => !places[id]).join(', ') || 'none'})`);
 const cap = O.outlines.find((o) => o.id === 'w143735478').rings[0], at = places.capitolium.at;
 check(inRing(at, cap) && Math.hypot(at[0], at[1]) < 60 && at[1] > places.forum.at[1] && Math.abs(T.origin[0] - 12.2883) < 1e-3 && Math.abs(T.origin[1] - 41.754) < 1e-3, 'the Capitolium stands north of the forum, where OpenStreetMap has it');
@@ -55,6 +77,28 @@ check(T.ring.length === S.GROUND.length + 1 && S.GROUND.every(([x, z], i) => T.r
 check(T.streets.length > 40 && T.streets.some((s) => s.name === 'Decumano Massimo') && T.dug.length > 0, `${T.streets.length} streets by name, among them the Decumanus Maximus`);
 const inTown = T.places.filter((p) => p.kind !== 'land' && p.kind !== 'tomb' && p.kind !== 'later' && !inRing(p.at, T.ring));
 check(inTown.length < T.places.length * 0.12, `the buildings lie inside the town’s ground, but ${inTown.length} beyond its edge`);
+
+// ---- the buildings about AD 200
+const high = (x, y) => map[Math.floor(y - Y0) * GW + Math.floor(x - X0)] ?? -9, tallest = (r) => { let t = 0; const xs = r.map((p) => p[0]), ys = r.map((p) => p[1]); for (let x = Math.min(...xs); x <= Math.max(...xs); x++) for (let y = Math.min(...ys); y <= Math.max(...ys); y++) if (inRing([x, y], r)) t = Math.max(t, high(x, y)); return t; };
+check(wrongWay < tris * 1e-4, `every surface faces the way it is lit from (${wrongWay} of ${tris} don't)`);
+{
+  // Within the wall: roofs over most of the ground, and no house in a street.
+  const wall = T.walls[0], hull = [...wall, ...S.TIBER.map(([x, z]) => [x, -z]).filter(([x]) => x > -640 && x < 760)];
+  let town = 0, built = 0;
+  for (let x = -520; x < 600; x += 5) for (let y = -420; y < 420; y += 5) if (inRing([x, y], hull)) { town++; if (high(x, y) > 2.5) built++; }
+  check(town > 15000 && built / town > 0.5 && built / town < 0.85 && roof > 250e3, `houses stand on ${Math.round((100 * built) / town)}% of the ground within the wall and the river, under ${(roof / 1e4).toFixed(0)} ha of roofs`);
+  const GATES = [[619, 366.5], [275, -154.6]], shut = [];
+  let n = 0;
+  for (const st of T.streets) for (const l of st.lines) for (let i = 1; i < l.length; i++) { const [a, b] = [l[i - 1], l[i]], L = Math.hypot(b[0] - a[0], b[1] - a[1]); for (let s = 1; s < L; s += 4) { const p = [a[0] + ((b[0] - a[0]) * s) / L, a[1] + ((b[1] - a[1]) * s) / L]; n++; if (high(...p) > 1 && !GATES.some((g) => Math.hypot(p[0] - g[0], p[1] - g[1]) < 9)) shut.push(`${st.name ?? '?'} ${p.map(Math.round)}`); } }
+  check(n > 1000 && shut.length < n * 0.005, `the streets are open to the sky: nothing stands in ${n - shut.length} of ${n} places along them (${shut.slice(0, 5).join('; ') || 'none'})`);
+}
+{
+  // As high as the excavators and others reckon: the temples', the theatre's and the flats' tops (m).
+  const TOPS = { capitolium: [19.5, 23], theatre: [14, 18.5], gardens: [16.5, 19], epagathiana: [12, 20], roma: [15, 19], vigiles: [11, 17], neptune: [10, 19], horrea: [8, 14.5], hortensius: [6, 11], hercules: [9, 15], four: [5, 10], laurentines: [2, 8] };
+  const tops = Object.entries(TOPS).map(([id, [a, b]]) => { const h = places[id] ? tallest(places[id].poly[0]) : 0; return [id, h, h >= a && h <= b]; });
+  check(tops.every((t) => t[2]), `as high as is thought: ${tops.map(([id, h, ok]) => `${ok ? '' : 'NOT '}${id} ${h.toFixed(1)}`).join(', ')} m`);
+  check(places.round?.epoch === 'now' && places['round-then']?.kind === 'later' && tallest(disc(places['round-then'].at, 7)) < 1 && inRing(places['round-then'].at, places['round-then'].poly[0]) && T.labels.filter((l) => l.text.en === 'Round Temple').every((l) => l.epoch === 'now'), 'the Round Temple is not there yet: an open square, and its name shows only today');
+}
 
 // ---- the land
 let off = 0;
@@ -82,7 +126,7 @@ check(!wrong.length, `water and land where the two maps have them, at ${SEEN.len
 const texts = T.places.filter((p) => !five(p.name) || (p.text && !five(p.text)) || (p.today && !five(p.today)) || (p.note && !five(p.note))).map((p) => p.id);
 const bare = T.places.filter((p) => !(p.text || T.kinds[p.kind]?.text) || !(p.today || T.kinds[p.kind]?.today)).map((p) => p.id);
 check(!texts.length && !bare.length && five(T.note), `${T.places.length} cards in five languages, each saying what it was, what is left and how we know (not: ${[...texts, ...bare].slice(0, 8).join(', ') || 'none'})`);
-check(Object.values(T.kinds).every((k) => five(k.name)) && ['street', 'wall', 'lot', 'buried'].every((k) => five(T.kinds[k]?.text) && five(T.kinds[k].today)), `${Object.keys(T.kinds).length} kinds of buildings named in five languages, and what is told of a street, the wall, an unnamed building and bare ground`);
+check(Object.values(T.kinds).every((k) => five(k.name)) && ['street', 'wall', 'lot', 'buried', 'imagined', 'lane', 'quay', 'later'].every((k) => five(T.kinds[k]?.text) && five(T.kinds[k].today)), `${Object.keys(T.kinds).length} kinds of buildings named in five languages, and what is told of a street, the wall, an unnamed building, bare ground and what is made up`);
 check(['tiber', 'river', 'riverport', 'trajan', 'claudius', 'lagoon', 'beach', 'sea'].every((id) => /2016/.test(places[id].note?.en ?? '') && /estimate/.test(places[id].note.en)), 'the cards of the coast, river and harbours name the study and call its coast an estimate');
 check(T.labels.length > 25 && T.labels.every((l) => five(l.text)) && T.spots.length > 10 && T.spots.every((s) => five(s.name) && places[s.id]), `${T.labels.length} names on the map and ${T.spots.length} places to go to`);
 

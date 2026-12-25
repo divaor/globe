@@ -104,7 +104,7 @@ export const CITIES_3D: City3DDef[] = [{
 }, {
   id: 'ostia',
   name: () => L('Ostia', 'Ostia'),
-  area: () => L('Its ground plan, with the river, the coast and the harbours. The buildings come next.', 'Su planta, con el río, la costa y los puertos. Los edificios llegarán después.'),
+  area: () => L('Rome’s port, with its blocks of flats, warehouses, temples and theatre, seen from the air. Walking through it comes next.', 'El puerto de Roma, con sus bloques de viviendas, almacenes, templos y teatro, visto desde el aire. Recorrerlo a pie llegará después.'),
   file: 'city3d/ostia/city', town: 'city3d/ostia/city', bare: true,
   lat: 41.754074, lon: 12.288301,
   // Our choice of a time, for no one day is known: the theatre had just been enlarged, and most of the famous blocks stood.

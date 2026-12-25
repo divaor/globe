@@ -84,7 +84,7 @@ export interface Town {
   dug: XY[][];
   /** What the cards of the open fields say of how sure they are (Phase 4, step 2). */
   fieldNote?: T5;
-  /** Of a ground plan (Phase 6): what the cards without a note of their own say of how we know, the town wall's line, and where
+  /** Of Ostia (Phase 6): what the cards without a note of their own say of how we know, the town wall's line, and where
    * the sky's light on the meshes' vertices starts in their file. */
   note?: T5; walls?: XY[][]; light?: number; /** which app can draw it (FORMAT) */ format?: number;
   shops?: Shop[]; mills?: Mill[]; stones?: Door[]; doors?: Door[];
@@ -114,6 +114,8 @@ export type View = 'fly' | 'walk';
 export const THEN = 1, NOW = 2;
 /** The people of each are on a layer of their own, this many further on: they are left out of the far shadows (shade.ts). */
 export const PEOPLE = 2;
+/** Of Ostia: the kinds whose text says itself what we know and what we don't. */
+const NO_NOTE = new Set(['lot', 'buried', 'street', 'imagined', 'lane', 'quay', 'later']);
 const STREET_MATS = new Set(['paving', 'basalt', 'sidewalk', 'kerb']);
 /** What a house shows outside: a tap on it is the house's card, not a room's (v0.85.0). */
 const OUTSIDE_MATS = new Set(['roof', 'plaster-out', 'ruin', 'ruinfloor', 'meadow', 'tree']);
@@ -127,7 +129,7 @@ export const t5 = (t: T5 | undefined) => {
 };
 /** The newest kind of file this version of the app can draw (`format` in scripts/data/city3d/ostia/build-plan.mjs): the phone apps
  * read a growing city from the website, which may be ahead of them. */
-const FORMAT = 1, NEWER = 'newer';
+const FORMAT = 2, NEWER = 'newer';
 /** The detailed part of a city that has none. */
 const NO_PLAN: Plan = { origin: [0, 0], angle: 0, half: 0, floor: 0, streets: [], crossings: [], places: [], kinds: {}, shops: [], gardens: [], blocks: [], meshes: [], bin: '' };
 /** "about AD 200" at the start of a line. */
@@ -1870,7 +1872,7 @@ export class City3DView {
     // The street level (v0.84.0): a painted notice, a street shrine, the stepping stones say what they are.
     const streetD = (q: XY) => { let d = Infinity; for (const st of town.streets) for (const l of st.lines) for (let i = 1; i < l.length; i++) d = Math.min(d, segDist(q, l[i - 1], l[i]).d); return d; };
     const own = place?.kind === 'fountain' || place?.kind === 'shrine';
-    const matKind = own ? '' : mat === 'notice' ? 'notice' : mat === 'fresco' ? 'shrine' : mat === 'stone' && streetD(p) < 2.2 ? 'stones' : '';
+    const matKind = own ? '' : mat === 'notice' ? 'notice' : mat === 'fresco' ? 'shrine' : mat === 'stone' && town.kinds.stones && streetD(p) < 2.2 ? 'stones' : '';
     // Inside a house to walk into (v0.85.0): the room, in AD 79 (not its roof, nor its walls to the street).
     if (!matKind && epoch === 'then' && !OUTSIDE_MATS.has(mat) && !STREET_MATS.has(mat)) {
       const room = this.roomAt(p);
@@ -1896,9 +1898,11 @@ export class City3DView {
       kind = 'street';
       let best = 9;
       for (const st of town.streets) for (const l of st.lines) for (let i = 1; i < l.length; i++) { const d = segDist(p, l[i - 1], l[i]).d; if (d < best) { best = d; name = st.name; } }
+      if (walls && epoch === 'then' && (this.tapped === null ? best === 9 : this.tapped === 3)) { kind = 'lane'; name = ''; }
     } else if (walls) {
-      // A ground plan: the town wall, bare ground where nothing is mapped, else a building of the dug-out part.
-      if (mat === 'ashlar' && walls.some((l) => l.some((b, i) => i > 0 && segDist(p, l[i - 1], b).d < 3))) kind = 'wall'; else if (inside && mat) kind = mat === 'garden' || mat === 'meadow' ? 'buried' : 'lot'; else { this.hideCard(); return; }
+      // A town known in part (Ostia): its wall, open ground, what we made up where nothing is mapped, else a building of the dug-out part.
+      const dug = town.dug.some((r) => inRing(p, r)), madeUp = epoch === 'then' && (this.tapped === null ? !dug : this.tapped === 3);
+      if (mat === 'ashlar' && walls.some((l) => l.some((b, i) => i > 0 && segDist(p, l[i - 1], b).d < 3))) kind = 'wall'; else if (inside && mat) kind = mat === 'meadow' || (epoch === 'now' && mat === 'garden') ? 'buried' : madeUp ? (mat === 'slabs' ? 'quay' : 'imagined') : 'lot'; else { this.hideCard(); return; }
     } else if (inside && wallD > 6.5) kind = town.dug.some((r) => inRing(p, r)) ? 'lot' : 'buried';
     else if (wallD < 7.5) kind = 'wall';
     else { this.hideCard(); return; }
@@ -1910,7 +1914,7 @@ export class City3DView {
     else name = t5(k?.name);
     const text = t5(place?.text) || t5(k?.text) || t5(town.kinds.lot?.text), today = t5(place?.today) || t5(k?.today) || t5(town.kinds.lot?.today);
     // How the building is drawn: from OpenStreetMap's outline, or by rule.
-    const note = place?.note ? t5(place.note) : town.note ? (kind === 'buried' || kind === 'street' ? '' : t5(k?.note) || t5(town.note))
+    const note = place?.note ? t5(place.note) : town.note ? t5(k?.note) || (NO_NOTE.has(kind) ? '' : t5(town.note))
       : kind === 'fountain' ? (place?.id.startsWith('fi') ? L('Imagined: in the part still buried, a fountain stands at the crossings, spaced as they are in the excavated part.', 'Imaginada: en la parte todavía enterrada hay una fuente en los cruces, separadas como en la parte excavada.') : L('Where it stands is from OpenStreetMap; its form follows the town’s other fountains.', 'Dónde está viene de OpenStreetMap; su forma sigue la de las demás fuentes de la ciudad.'))
       : kind === 'shrine' || kind === 'notice' || kind === 'stones' ? ''
       : kind === 'wall' || kind === 'gate' || kind === 'tower' ? L('The wall’s line is from OpenStreetMap; its height, towers and battlements follow what survives of it.', 'El trazado de la muralla viene de OpenStreetMap; su altura, sus torres y sus almenas siguen lo que se conserva de ella.')

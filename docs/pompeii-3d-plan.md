@@ -26,7 +26,7 @@ the app before Phase 3.
 | 3. People and their day | Better-looking people (now MakeHuman's CC0 bodies) with daily plans, animals, carts, sound, follow a person | In four steps, all on the website: the people (PR #140), their day (PR #142), the animals and carts (PR #143), following someone and the sound (PR #146) | After v0.87.0, no version yet |
 | 4. Countryside and farming | Vineyards, olive groves, gardens, farm villas, the river port, the farming year | In four steps, all on the website: the shore, the river and the harbour (PR #148), the fields (PR #149), the villas and tombs (PR #153), people at work and the farming year (PR #155) | After v0.87.0 |
 | 5. Tours and finishing | Guided tours, a quiz, How sure polished, smaller phone apps | In two steps, both on the website: the tours and the smaller apps (PR #157), the quiz, How sure are we? and mending (PR #159) | After v0.91.0 |
-| 6. The second city | Ostia, Rome's port, around AD 200: apartment blocks, warehouses, the river and the shore | Step 1, the ground plan with the river and the coast, is built (not on the website yet) | |
+| 6. The second city | Ostia, Rome's port, around AD 200: apartment blocks, warehouses, the river and the shore | Step 1, the ground plan with the river and the coast, is on the website (PR #160); step 2, the buildings, is built (not on the website yet) | |
 
 Every shipped release went out on 2026-12-08:
 
@@ -1311,7 +1311,7 @@ earlier builds, which had one date.
 
 **Not done:** downloading the city ahead for offline use. The apps carry all of it but four dates' light.
 
-## Phase 6: Ostia (step 1, the ground plan, is built)
+## Phase 6: Ostia (steps 1 and 2, the ground plan and the buildings, are built)
 
 **Decided** (2026-12-24): the second city is Ostia, Rome's port. Most of what was made for Pompeii carries over, and it brings
 what Pompeii hasn't got: brick apartment blocks of several storeys, big warehouses, a river front. Herculaneum would have
@@ -1369,10 +1369,10 @@ places in the viewer that say AD 79, October or Vesuvius.
 1. **The year:** about AD 200, in summer (the Sun is that of 5 July 200). The cards say "about AD 200".
 2. **The blank blocks:** walls from the plan of 1953 only if its title page shows that the state published it at its own cost. That
    couldn't be confirmed, so nothing is traced from it. In step 1 these blocks are bare ground whose card says "Not mapped"; step 2
-   fills them with houses made by rule, marked as imagined.
+   filled them with houses made by rule, marked as imagined.
 3. **The phone apps** read Ostia from the website the first time it is opened, and keep it. The privacy page says so in all five languages.
 
-### Step 1: the ground plan, the river and the coast (built 2026-12-24)
+### Step 1: the ground plan, the river and the coast (built 2026-12-24, on the website since then: PR #160)
 
 **What one sees.** Ostia opens from the card "Ostia" in Cities of the past ("See its ground plan in 3D") and from the search. From the air:
 the streets by name, the walls OpenStreetMap maps (cut off at 2.2 m in AD 200, broken off as ruins today), the Capitolium at its full height,
@@ -1400,6 +1400,34 @@ Some of this was only seen in search summaries, so look again before building on
 
 **Not in step 1:** storeys, roofs, rooms and trees; the lighthouse at Portus (only told in a card); the ground's real heights (the whole plain is
 drawn nearly flat; the laser survey isn't downloaded).
+
+### Step 2: the buildings (built 2026-12-24)
+
+**What one sees.** About AD 200 the whole town stands within its wall, seen from the air: some 1,700 buildings with storeys, windows, roofs, yards
+and gardens. By hand, from what the excavators found: the Capitolium, the forum with its walks, the basilica, the curia, the temple of Roma and
+Augustus, the theatre, the Square of the Guilds, the baths of Neptune and of the forum, the firemen's barracks, the warehouses of Hortensius and
+Epagathus and the great one, the Garden Houses, the Hall of Trajan, the field of the Great Mother, a dozen smaller temples, the Porta Romana and the
+Porta Laurentina, and tombs. The others by rule, on the plots the map gives. Today is as in step 1.
+
+**Known and made up.** Where nothing is mapped, houses and lanes are made up, and a tap says so ("Imagined building", "Imagined lane"); How sure
+are we? shows them in red. What was built after AD 200 is left out: the Round Temple (about 222 to 244; an open square is drawn, which is a
+guess), the bar of Alexander and Helix, the Christian basilica, the fountain with the cupids. Ten places have new cards or names, 112 in all.
+
+**Heights.** From [ostia-antica.org](https://www.ostia-antica.org/) and the temple measurements at [OpenEdition](https://books.openedition.org/cdf/6333).
+Measured: the Capitolium's base and its walls (up to some 17 m), the bases of the other temples, the Porta Romana's towers (6 m square).
+Scholars' estimates: the Capitolium's full height (over 20 m), three or four storeys as the usual height of flats, from how thick the walls are,
+the Garden Houses' four floors. Nobody knows: the theatre's height, how many roofs were flat, how many fronts were plastered, the gates' height.
+
+**How it is made.** `layout.mjs` cuts the blocks into plots (with `plots.mjs`), `famous.mjs` draws the buildings with a shape of their own, `fill.mjs`
+the others with the fronts and roofs of `houses.mjs`, `skylight.mjs` reckons the sky's light in the streets from a map of heights; `build-plan.mjs`
+puts it together in some 14 s. 712,000 triangles; 9.7 MB (11 MB with the land), which the phone apps read when Ostia is first opened. The list
+of files has `format` 2: an app of step 1 says that it needs an update.
+
+**Speed,** on the desktop, once all views are prepared (17 s): 5 to 9 ms a frame on the full tier, about 2 ms on the light tier, less than Pompeii.
+Not tried on a phone.
+
+**Not in step 2:** walking, rooms and shops; people, ships, sound and lamps; a built quay at the water's edge (the bank is grass); the quarter
+across the river; trees along the roads; the lighthouse at Portus.
 
 ## Data and permission
 
