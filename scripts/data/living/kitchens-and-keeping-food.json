@@ -1,0 +1,1742 @@
+{
+  "id": "kitchens-and-keeping-food",
+  "name": { "en": "The kitchen, and keeping food", "es": "La cocina y cómo guardar la comida" },
+  "icon": "🍳",
+  "era": "contemporary",
+  "region": { "en": "The whole world", "es": "Todo el mundo" },
+  "start": "-20000",
+  "end": "2026",
+  "summary": {
+    "en": "From scorched pots in a Chinese cave to app riders at the door: how people cook, who does the work, and the clever ways they keep food from spoiling.",
+    "es": "De las ollas chamuscadas de una cueva china a los repartidores de las aplicaciones: cómo cocina la gente, quién hace el trabajo y con qué ingenio se evita que la comida se eche a perder."
+  },
+  "camera": { "lon": 30, "lat": 25, "zoom": 1.3 },
+  "sides": [
+    { "id": "trade", "name": { "en": "Food and forks on the move", "es": "Comidas y tenedores que viajan" }, "color": "#2e6f9e" },
+    { "id": "chopsticks", "name": { "en": "Where most people eat with chopsticks", "es": "Donde la mayoría come con palillos" }, "color": "#c0392b" },
+    {
+      "id": "smoke",
+      "name": { "en": "Sub-Saharan Africa: 22% cook with clean fuels (2024)", "es": "África subsahariana: el 22 % cocina con energía limpia (2024)" },
+      "color": "#5d6d7e"
+    }
+  ],
+  "steps": [
+    {
+      "date": "-20000",
+      "title": { "en": "The first pots", "es": "Las primeras ollas" },
+      "text": {
+        "en": "Hunters camping in a cave in southern China cook in clay pots about 20,000 years ago, long before anyone farms. A pot can stand in the embers and stew what a spit cannot.",
+        "es": "Unos cazadores que acampan en una cueva del sur de China cocinan en ollas de barro hace unos 20 000 años, mucho antes de la agricultura. Una olla guisa entre las brasas lo que un asador no puede."
+      },
+      "details": {
+        "en": "For most of human history a meal was roasted on embers, baked in hot ash or wrapped in leaves. Water could be boiled without a pot, by dropping hot stones into a skin or a bark basket, but it was slow work. A clay pot changed what counted as food. Tough roots, bones, shellfish and seeds gave up their goodness in hot water, and nothing dripped into the fire. Soup and mush also fed people with few teeth: the very old and the very young. The oldest pots known are from China, and Japan has some nearly as old. They were not made by farmers, as scholars once believed, but by people who hunted, fished and gathered. Other peoples cooked very well with no pots at all. In Australia people ground seeds into flour and baked it in the ashes, and some still do.",
+        "es": "Durante casi toda la historia humana, la comida se asó en las brasas, se horneó en la ceniza caliente o se envolvió en hojas. Se podía hervir agua sin olla, echando piedras calientes en un cuero o en un cesto de corteza, pero era un trabajo lento. La olla de barro cambió lo que se podía comer. Las raíces duras, los huesos, los mariscos y las semillas soltaban todo lo bueno en el agua caliente, y nada goteaba en el fuego. Las sopas y las papillas alimentaban además a quien tenía pocos dientes: los más viejos y los más chicos. Las ollas más antiguas que se conocen son de China, y Japón tiene algunas casi igual de viejas. No las hicieron agricultores, como se creía antes, sino gente que cazaba, pescaba y recolectaba. Otros pueblos cocinaban muy bien sin ollas. En Australia se molían semillas para hacer harina y se horneaba la masa en la ceniza, y hay quienes todavía lo hacen."
+      },
+      "camera": { "lon": 139.5, "lat": 2.5, "zoom": 1.54 },
+      "places": [
+        {
+          "id": "xianrendong-pots",
+          "name": { "en": "Pots of Xianrendong Cave", "es": "Las ollas de la cueva Xianrendong" },
+          "at": [117.1734, 28.7383],
+          "cat": "kitchen",
+          "icon": "🏺",
+          "type": "site",
+          "date": "-20000",
+          "country": "CHN",
+          "place": { "en": "Wannian, Jiangxi, China", "es": "Wannian, Jiangxi, China" },
+          "text": {
+            "en": "Bits of thick, rough pots about 20,000 years old, the oldest known. Scorch marks and soot on the outside suggest that they stood over a fire.",
+            "es": "Trozos de ollas gruesas y toscas de unos 20 000 años, las más antiguas que se conocen. Las marcas de fuego y el hollín por fuera indican que se ponían sobre las llamas."
+          },
+          "details": {
+            "en": "The pots were perhaps 20 centimetres across, with walls about a centimetre thick. Nobody has yet proved what was cooked in them, but the cave floor is full of split deer bones, and boiling is a good way to get at marrow and fat. In 2012 a team from China and the United States dated the layers around the sherds. The answer, 20,000 to 19,000 years ago, put cooking pots in the coldest part of the last Ice Age, some 10,000 years before farming.",
+            "es": "Las ollas medían quizá 20 centímetros de ancho, con paredes de cerca de un centímetro. Nadie ha probado todavía qué se cocinaba en ellas, pero el piso de la cueva está lleno de huesos de ciervo partidos, y hervirlos es una buena forma de sacar la médula y la grasa. En 2012 un equipo de China y Estados Unidos fechó las capas donde estaban los trozos. El resultado, entre 20 000 y 19 000 años, puso las ollas en lo más frío de la última Edad de Hielo, unos 10 000 años antes de la agricultura."
+          },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": {
+                "en": "Local clay mixed with crushed rock, shaped by hand and baked in an open fire",
+                "es": "Barro del lugar mezclado con roca molida, modelado a mano y cocido en una fogata"
+              }
+            },
+            {
+              "label": { "en": "Used for", "es": "Se usa para" },
+              "value": { "en": "Probably boiling meat, bones and plants", "es": "Probablemente hervir carne, huesos y plantas" }
+            }
+          ],
+          "wiki": { "en": "Xianren Cave", "es": "" }
+        },
+        {
+          "id": "jomon-pots",
+          "name": { "en": "Jōmon pots with fish stew", "es": "Ollas jōmon con guiso de pescado" },
+          "at": [135.88, 35.56],
+          "cat": "kitchen",
+          "icon": "🍲",
+          "type": "site",
+          "date": "-14000",
+          "country": "JPN",
+          "place": { "en": "Torihama, Wakasa, Fukui, Japan", "es": "Torihama, Wakasa, Fukui, Japón" },
+          "text": {
+            "en": "Burnt crusts inside some of Japan's oldest pots, over 11,000 years old, still held traces of fat from fish and other water animals: leftovers of the oldest meals proved to be cooked in clay.",
+            "es": "La costra quemada de algunas de las ollas más antiguas de Japón, de más de 11 000 años, guardaba grasa de peces y otros animales de agua: sobras de las comidas en olla más antiguas que se han comprobado."
+          },
+          "details": {
+            "en": "In 2013 chemists tested 101 burnt crusts from Jōmon pots found across Japan, some of them from the lakeside shell mound at Torihama. Most of the crusts came from animals of rivers and the sea. Perhaps the pots came out for special moments, such as the salmon run, when a crowd gathered and there was more fish than anyone could eat. The potters pressed twisted cords into the wet clay, and that pattern gives the whole period its name: jōmon means 'cord-marked'.",
+            "es": "En 2013 unos químicos analizaron 101 costras quemadas de ollas jōmon halladas en todo Japón, algunas en el conchero de Torihama, junto a un lago. Casi todas venían de animales de río y de mar. Quizá las ollas se usaban en momentos especiales, como la subida del salmón, cuando se juntaba mucha gente y había más pescado del que se podía comer. Los alfareros apretaban cuerdas torcidas contra el barro húmedo, y ese dibujo da nombre a toda la época: jōmon quiere decir «marcado con cuerda»."
+          },
+          "wiki": { "en": "Jōmon pottery", "es": "Cerámica Jōmon" }
+        },
+        {
+          "id": "cuddie-springs-grindstones",
+          "name": { "en": "Grindstones of Cuddie Springs", "es": "Las piedras de moler de Cuddie Springs" },
+          "at": [147.31, -30.37],
+          "cat": "kitchen",
+          "icon": "🪨",
+          "type": "site",
+          "date": "-30000",
+          "country": "AUS",
+          "place": { "en": "Near Brewarrina, New South Wales, Australia", "es": "Cerca de Brewarrina, Nueva Gales del Sur, Australia" },
+          "text": {
+            "en": "Stones used to grind seeds at a drying lake about 30,000 years ago, by the dating of their finders. Aboriginal Australians were among the first known people to make flour.",
+            "es": "Piedras para moler semillas junto a una laguna que se secaba, de hace unos 30 000 años según quienes las hallaron. Los aborígenes australianos están entre los primeros en hacer harina."
+          },
+          "details": {
+            "en": "Grass seeds are tiny and hard: a morning's gathering makes a few flat cakes. Women did most of this work. They collected the seeds, rubbed off the husks, tossed them clean in a wooden dish and ground them with a little water, and the paste was baked in hot ashes. Some scholars doubt the dates at Cuddie Springs, because the layers may have been disturbed. No one doubts the skill. Today Aboriginal bakers and farmers are bringing back flours of native grasses and seeds.",
+            "es": "Las semillas de pasto son diminutas y duras: una mañana de recolección da unas pocas tortas planas. Casi todo este trabajo lo hacían las mujeres. Juntaban las semillas, les quitaban la cáscara, las aventaban en una bandeja de madera y las molían con un poco de agua, y la masa se horneaba en la ceniza caliente. Algunos expertos dudan de las fechas de Cuddie Springs, porque las capas pudieron removerse. Nadie duda del saber. Hoy panaderos y agricultores aborígenes recuperan harinas de pastos y semillas nativos."
+          },
+          "wiki": { "en": "Cuddie Springs", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "-8500",
+      "title": { "en": "Grinding, all day long", "es": "Moler todo el día" },
+      "text": {
+        "en": "Bread and tortillas begin with grinding, on the knees, for hours a day. At Abu Hureyra in Syria the work marked the bones of the first farmers, above all the women's.",
+        "es": "El pan y la tortilla empiezan por moler, de rodillas, varias horas al día. En Abu Hureyra, Siria, ese trabajo dejó marcas en los huesos de los primeros agricultores, sobre todo en los de las mujeres."
+      },
+      "details": {
+        "en": "Dry grain keeps for a year or more, which is why farmers could live in one place. But somebody has to turn it into food, fresh every day, because meal goes rancid. A household needed kilos of flour, and a flat stone gives it slowly. In most places the job was women's, or was given to enslaved people. In Homer's Odyssey twelve women grind for the palace of Odysseus, and one, too weak to finish her share, curses the guests she works for. Later the Romans turned their mills with donkeys and with prisoners. Water mills took over in many lands, but not everywhere. In Mexico and Central America the kneeling stone, the metate, was in daily use until electric mills came to the villages in the 20th century. Across much of Africa the thump of wooden pestles still starts the morning. When a village gets a mill, the first thing it gives women is time.",
+        "es": "El grano seco dura un año o más, y por eso los agricultores pudieron vivir en un solo lugar. Pero alguien tiene que volverlo comida, y todos los días, porque la harina se pone rancia. Una casa necesitaba kilos de harina, y una piedra plana la da despacio. Casi en todas partes el trabajo era de las mujeres, o se lo daban a personas esclavizadas. En la Odisea de Homero, doce mujeres muelen para el palacio de Odiseo, y una, demasiado débil para terminar su parte, maldice a los invitados para los que trabaja. Más tarde los romanos movían sus molinos con burros y con presos. Los molinos de agua se impusieron en muchas tierras, pero no en todas. En México y Centroamérica el metate se usó a diario hasta que llegaron a los pueblos los molinos eléctricos, en el siglo XX. En buena parte de África, el golpe de los morteros de madera todavía abre la mañana. Cuando una aldea consigue un molino, lo primero que les da a las mujeres es tiempo."
+      },
+      "camera": { "lon": -37.5, "lat": 45, "zoom": 1.07 },
+      "places": [
+        {
+          "id": "abu-hureyra",
+          "name": { "en": "The grinders of Abu Hureyra", "es": "Las molenderas de Abu Hureyra" },
+          "at": [38.4, 35.866],
+          "cat": "kitchen",
+          "icon": "🦴",
+          "type": "site",
+          "date": "-8500",
+          "until": "1974",
+          "country": "SYR",
+          "place": { "en": "On the Euphrates, Syria (now under Lake Assad)", "es": "A orillas del Éufrates, Siria (hoy bajo el lago Assad)" },
+          "text": {
+            "en": "One of the first farming villages known. Many women's skeletons have worn knees, damaged lower backs and crushed big toes: the marks of kneeling at a stone and pushing for hours.",
+            "es": "Una de las primeras aldeas agrícolas conocidas. Muchos esqueletos de mujer tienen las rodillas gastadas, la espalda dañada y los dedos gordos aplastados: huellas de moler de rodillas durante horas."
+          },
+          "details": {
+            "en": "The anatomist Theya Molleson read these bones for years. She saw that the toes had been bent under the foot for so long that the joints changed shape, and that the thigh bones and lower back had taken the strain of each push and pull. Teeth told the rest of the story: grit from the stones was in the flour, and it ground down the eaters too. The village was dug in a hurry in 1972 and 1973, before a new dam put it under water.",
+            "es": "La anatomista Theya Molleson leyó estos huesos durante años. Vio que los dedos de los pies habían pasado tanto tiempo doblados que las articulaciones cambiaron de forma, y que los muslos y la espalda baja cargaban con el esfuerzo de cada empujón. Los dientes contaban el resto: la harina llevaba arenilla de las piedras y también gastaba a quien la comía. La aldea se excavó a las apuradas en 1972 y 1973, antes de que una represa nueva la dejara bajo el agua."
+          },
+          "wiki": { "en": "Tell Abu Hureyra", "es": "Tell Abu Hureyra" }
+        },
+        {
+          "id": "metate",
+          "name": { "en": "Metate", "es": "Metate" },
+          "at": [-96.52, 17.0295],
+          "cat": "kitchen",
+          "icon": "🌽",
+          "type": "invention",
+          "date": "-3000",
+          "country": "MEX",
+          "place": { "en": "Teotitlán del Valle, Oaxaca, Mexico", "es": "Teotitlán del Valle, Oaxaca, México" },
+          "text": {
+            "en": "A sloping stone and a hand roller, the mano. For thousands of years women in Mexico and Central America knelt at it before dawn to grind maize for the day's tortillas.",
+            "es": "Una piedra inclinada y un rodillo de mano. Durante miles de años, las mujeres de México y Centroamérica se arrodillaron ante ella antes del amanecer para moler el maíz de las tortillas del día."
+          },
+          "details": {
+            "en": "The maize is first cooked with lime, left overnight and rinsed: this is nixtamal, and it makes the grain softer and far more nourishing. Then it is ground, two or three passes, to a smooth dough. Historians reckon that feeding a family took up to five or six hours of grinding a day. Village mills changed that from the 1920s on, though some husbands complained about the taste. In Oaxaca cooks still keep a metate for moles, chocolate and feast-day dough, and it is handed from mother to daughter.",
+            "es": "El maíz primero se cuece con cal, se deja toda la noche y se enjuaga: es el nixtamal, y así el grano queda más blando y alimenta mucho más. Luego se muele, en dos o tres pasadas, hasta tener una masa lisa. Los historiadores calculan que alimentar a una familia pedía hasta cinco o seis horas de molienda al día. Los molinos de los pueblos cambiaron eso desde la década de 1920, aunque algunos maridos se quejaban del sabor. En Oaxaca las cocineras todavía guardan un metate para los moles, el chocolate y la masa de las fiestas, y pasa de madres a hijas."
+          },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "Volcanic stone, shaped with hammer and chisel", "es": "Piedra volcánica, tallada con martillo y cincel" }
+            },
+            { "label": { "en": "Used for", "es": "Se usa para" }, "value": { "en": "Maize dough, chillies, cacao", "es": "Masa de maíz, chiles, cacao" } },
+            {
+              "label": { "en": "Lasts", "es": "Cuánto dura" },
+              "value": { "en": "Generations; the face is re-pecked when it grows smooth", "es": "Generaciones; se vuelve a picar la cara cuando se pone lisa" }
+            }
+          ],
+          "wiki": { "en": "Metate", "es": "Metate" }
+        },
+        {
+          "id": "mortar-and-pestle-mali",
+          "name": { "en": "Mortar and pestle", "es": "Mortero y mano" },
+          "at": [-4.1956, 14.4843],
+          "cat": "kitchen",
+          "icon": "🥣",
+          "type": "invention",
+          "date": "2000",
+          "country": "MLI",
+          "place": { "en": "Mopti region, Mali", "es": "Región de Mopti, Malí" },
+          "text": {
+            "en": "Women and girls across the Sahel pound millet in tall wooden mortars, two or three to one mortar, clapping between the strokes to keep time. A shared mill saves them hours.",
+            "es": "En todo el Sahel, mujeres y niñas machacan el mijo en altos morteros de madera, dos o tres por mortero, y dan palmadas entre golpe y golpe para llevar el ritmo. Un molino común les ahorra horas."
+          },
+          "details": {
+            "en": "Pounding first knocks off the bran, then breaks the grain into meal for tô, the thick porridge of the evening. Songs pass the time and sometimes carry gossip or complaints. In the late 1990s Mali began to install 'multifunctional platforms': a small diesel engine, owned by a women's group, that drives a mill, a husker and a battery charger. Where a mill works, more girls can be in school in the morning. When it breaks or fuel costs too much, the pestles come out again.",
+            "es": "Primero los golpes quitan el salvado y luego rompen el grano para hacer harina para el tô, la papilla espesa de la noche. Los cantos acortan el rato y a veces llevan chismes o quejas. A fines de la década de 1990, Malí empezó a instalar «plataformas multifuncionales»: un pequeño motor diésel, de un grupo de mujeres, que mueve un molino, una descascaradora y un cargador de baterías. Donde el molino funciona, más niñas pueden estar en la escuela por la mañana. Cuando se rompe o el combustible sale muy caro, vuelven los morteros."
+          },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "One block of hard wood, hollowed with an adze", "es": "Un solo bloque de madera dura, ahuecado con azuela" }
+            },
+            {
+              "label": { "en": "Made by", "es": "Quién lo hace" },
+              "value": { "en": "Woodcarvers; used by women and girls", "es": "Talladores de madera; lo usan mujeres y niñas" }
+            }
+          ],
+          "wiki": { "en": "Mortar and pestle", "es": "Mortero (utensilio)" }
+        }
+      ]
+    },
+    {
+      "date": "-2500",
+      "title": { "en": "Ovens of clay", "es": "Hornos de barro" },
+      "text": {
+        "en": "Slap the dough on the wall of a hot clay jar and bread is ready in minutes. From Egypt to the Indus, bakers of 4,500 years ago already used ovens that their heirs still light today.",
+        "es": "Se pega la masa a la pared de una tinaja caliente y en minutos hay pan. De Egipto al Indo, los panaderos de hace 4500 años ya usaban hornos que sus herederos siguen encendiendo."
+      },
+      "details": {
+        "en": "An oven eats fuel, so people learned to share it or to make it small. In dry lands with little wood, the best answer was a clay cylinder with a fire at the bottom. It heats in half an hour with twigs, vine cuttings or dung cakes, it bakes thin bread on its walls in a minute or two, and a pot can sit on top. The people of Mesopotamia called it tinuru. The word travelled with the thing: tannur in Arabic and Hebrew, tanur in Persian, tandoor in Hindi and Punjabi. In towns the oven became a shared place. A child carries the family's dough on a tray, the baker knows every loaf by its mark, and the news of the street is told while it bakes. Bread was wages too. The builders of the pyramids were paid in loaves and beer, baked and brewed beside the building site.",
+        "es": "Un horno come leña, así que la gente aprendió a compartirlo o a hacerlo chico. En tierras secas y con poca madera, la mejor respuesta fue un cilindro de barro con el fuego en el fondo. Se calienta en media hora con ramitas, sarmientos o tortas de estiércol, cuece el pan fino en sus paredes en uno o dos minutos, y encima cabe una olla. En Mesopotamia lo llamaban tinuru. La palabra viajó con la cosa: tannur en árabe y hebreo, tanur en persa, tandoor en hindi y panyabí. En las ciudades el horno se volvió un lugar común. Un niño lleva la masa de la familia en una bandeja, el hornero conoce cada pan por su marca, y mientras se hornea se cuentan las noticias de la calle. El pan también era salario. A los constructores de las pirámides se les pagaba con panes y cerveza, hechos al lado de la obra."
+      },
+      "camera": { "lon": 35.5, "lat": 36.5, "zoom": 1.57 },
+      "places": [
+        {
+          "id": "tannur",
+          "name": { "en": "Tannur", "es": "Tannur" },
+          "at": [46.1031, 30.9626],
+          "cat": "kitchen",
+          "icon": "🔥",
+          "type": "invention",
+          "date": "-2500",
+          "country": "IRQ",
+          "place": { "en": "Ur, Iraq", "es": "Ur, Irak" },
+          "text": {
+            "en": "A clay oven shaped like a jar, open at the top. Ovens like it have been dug up in homes and streets all over ancient Mesopotamia, and Iraqi families still bake flat khubz in them.",
+            "es": "Un horno de barro con forma de tinaja, abierto por arriba. Se han hallado hornos así en casas y calles de toda la antigua Mesopotamia, y las familias iraquíes todavía hacen en ellos su pan plano, el khubz."
+          },
+          "details": {
+            "en": "The baker wets the back of the round dough, lays it on a cushion and slaps it against the hot wall. It sticks, blisters and is peeled off before it falls into the coals. Many are still built by hand, often by women: rolls of clay mixed with straw or goat hair, one ring at a time, each left to dry before the next. In many village yards the oven stands outside, so the heat and smoke stay out of the house.",
+            "es": "Quien hornea moja la masa por detrás, la pone en un cojín y la pega de un golpe a la pared caliente. La masa se adhiere, se ampolla y se despega antes de que caiga en las brasas. Muchos todavía se hacen a mano, a menudo por mujeres: rollos de barro con paja o pelo de cabra, un anillo a la vez, y cada uno se deja secar antes de poner el siguiente. En muchos patios de aldea el horno está afuera, y así el calor y el humo no entran en la casa."
+          },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "Clay with straw or goat hair, dried in the sun", "es": "Barro con paja o pelo de cabra, secado al sol" }
+            },
+            { "label": { "en": "Used for", "es": "Se usa para" }, "value": { "en": "Flat bread, meat, a pot on top", "es": "Pan plano, carne, una olla encima" } }
+          ],
+          "wiki": { "en": "Tandoor", "es": "Tandoor" },
+          "whs": 1481
+        },
+        {
+          "id": "giza-bakery",
+          "name": { "en": "Bakeries of the pyramid builders", "es": "Las panaderías de los constructores de pirámides" },
+          "at": [31.1379, 29.9696],
+          "cat": "kitchen",
+          "icon": "🍞",
+          "type": "site",
+          "date": "-2500",
+          "country": "EGY",
+          "place": { "en": "Giza, Egypt", "es": "Guiza, Egipto" },
+          "text": {
+            "en": "South of the Sphinx, archaeologists found bakeries that fed the pyramid workers: rooms deep in ash, vats for dough and heavy clay moulds that were heated and used as small ovens.",
+            "es": "Al sur de la Esfinge, los arqueólogos hallaron las panaderías que alimentaban a los obreros de las pirámides: cuartos llenos de ceniza, tinas para la masa y pesados moldes de barro que servían de horno."
+          },
+          "details": {
+            "en": "The bakers heated bell-shaped moulds in an open fire, stood them in rows in the embers, poured in batter of emmer wheat and barley and covered each with a second hot mould. In 1993 a team led by Mark Lehner built a copy of the bakery and, after many failures, baked a dense, sour, heavy loaf. The rooms were low, smoky and very hot. Paintings in tombs show one baker shielding his face from the heat with his hand.",
+            "es": "Los panaderos calentaban moldes en forma de campana en una fogata, los ponían en filas entre las brasas, vertían una masa líquida de escanda y cebada y tapaban cada uno con otro molde caliente. En 1993 un equipo dirigido por Mark Lehner hizo una copia de la panadería y, tras muchos fracasos, logró un pan denso, ácido y pesado. Los cuartos eran bajos, con humo y muy calurosos. En las pinturas de las tumbas, un panadero se protege la cara del calor con la mano."
+          },
+          "wiki": { "en": "Workmen's Village, Giza", "es": "" },
+          "whs": 86
+        },
+        {
+          "id": "tandoor",
+          "name": { "en": "Tandoor", "es": "Tandoor" },
+          "at": [74.1305, 29.4741],
+          "cat": "kitchen",
+          "icon": "🫓",
+          "type": "invention",
+          "date": "-2500",
+          "country": "IND",
+          "place": { "en": "Kalibangan, Rajasthan, India", "es": "Kalibangan, Rayastán, India" },
+          "text": {
+            "en": "Houses at Kalibangan, a town of the Indus people, had clay ovens much like today's tandoors. In Punjab, neighbours have long shared one, the sanjha chulha, and queued to bake their rotis.",
+            "es": "Las casas de Kalibangan, ciudad de los pueblos del Indo, tenían hornos parecidos a los tandoores de hoy. En el Punyab, las vecinas compartieron por mucho tiempo uno, el sanjha chulha, para hacer sus rotis."
+          },
+          "details": {
+            "en": "One hot oven for a whole lane saved fuel, and it gave women a place to meet without having to ask anyone. After the Partition of 1947, refugees from western Punjab carried the tandoor to Delhi. There cooks at the Moti Mahal restaurant made chicken in it famous, and the bread oven of the villages became a restaurant oven around the world. Gas stoves and shop-bought bread have closed many village tandoors, but at weddings and by the roadside they still roar.",
+            "es": "Un solo horno caliente para toda la calle ahorraba leña y daba a las mujeres un lugar donde juntarse sin pedirle permiso a nadie. Tras la Partición de 1947, los refugiados del Punyab occidental llevaron el tandoor a Delhi. Allí los cocineros del restaurante Moti Mahal hicieron famoso el pollo al tandoor, y el horno de pan de las aldeas pasó a los restaurantes del mundo. Las cocinas de gas y el pan de tienda cerraron muchos tandoores de aldea, pero en las bodas y al borde de los caminos todavía rugen."
+          },
+          "wiki": { "en": "Tandoor", "es": "Tandoor" }
+        },
+        {
+          "id": "fez-ferran",
+          "name": { "en": "Neighbourhood oven of Fez", "es": "El horno de barrio de Fez" },
+          "at": [-4.9739, 34.0653],
+          "cat": "kitchen",
+          "type": "institution",
+          "date": "1300",
+          "country": "MAR",
+          "place": { "en": "Medina of Fez, Morocco", "es": "Medina de Fez, Marruecos" },
+          "text": {
+            "en": "Each quarter of the old city has its ferran, a wood-fired oven. Families make dough at home, send it on a board under a cloth and pay a small fee to have it baked.",
+            "es": "Cada barrio de la ciudad vieja tiene su ferrán, un horno de leña. Las familias hacen la masa en casa, la mandan en una tabla tapada con un paño y pagan unas monedas para que la horneen."
+          },
+          "details": {
+            "en": "An old saying lists what a proper quarter needs: a mosque, a school, a fountain, a bathhouse and an oven. The baker tells the loaves apart by shape, by the cloth or by a wooden stamp pressed into the dough, and rarely mixes them up. The oven also takes trays of peppers, sweets for weddings and, in some places, the heat goes next door to the bathhouse. Home ovens and bakery bread have taken many customers, and each year some ferrans go cold.",
+            "es": "Un viejo dicho enumera lo que necesita un buen barrio: una mezquita, una escuela, una fuente, un baño y un horno. El hornero distingue los panes por la forma, por el paño o por un sello de madera marcado en la masa, y rara vez los confunde. El horno recibe también bandejas de pimientos y dulces de boda, y en algunos lugares su calor sirve al baño de al lado. Los hornos caseros y el pan de panadería se llevaron a muchos clientes, y cada año se apaga algún ferrán."
+          },
+          "wiki": { "en": "Communal oven", "es": "" },
+          "whs": 170
+        }
+      ]
+    },
+    {
+      "date": "-800",
+      "title": { "en": "An oven in the ground", "es": "Un horno bajo la tierra" },
+      "text": {
+        "en": "Heat stones in a pit, lay in the food, cover it with leaves and earth, and wait. Peoples of the Pacific and the Andes, an ocean apart, still cook their feasts this way.",
+        "es": "Calentar piedras en un hoyo, poner la comida, taparla con hojas y tierra, y esperar. Pueblos del Pacífico y de los Andes, separados por un océano, siguen cocinando así sus fiestas."
+      },
+      "details": {
+        "en": "An earth oven needs no pot and no metal, only stones that do not crack, leaves that do not poison and people who agree to work together. It is one of the oldest ways to cook a large meal, and it was found many times over, on every inhabited continent. The settlers who sailed into the islands of the Pacific carried pigs, chickens, taro and breadfruit with them, and the oven came along as knowledge. In Samoa young men make the umu on Sunday morning so that it is ready after church. In Aotearoa New Zealand a hāngī feeds hundreds at a wedding or a funeral. In the high Andes the potatoes and the meat go in with herbs, and the first share belongs to the earth. A buried oven is slow, but it burns little wood, nothing dries out and the cook is free to talk.",
+        "es": "Un horno de tierra no necesita olla ni metal, solo piedras que no estallen, hojas que no envenenen y gente que se ponga de acuerdo para trabajar. Es una de las formas más antiguas de cocinar para muchos, y se descubrió una y otra vez en todos los continentes habitados. Los navegantes que poblaron las islas del Pacífico llevaban cerdos, gallinas, taro y árbol del pan, y el horno viajó como saber. En Samoa los jóvenes preparan el umu el domingo por la mañana para que esté listo después de la iglesia. En Aotearoa Nueva Zelanda, un hāngī alimenta a cientos en una boda o un funeral. En lo alto de los Andes, las papas y la carne entran con hierbas, y la primera porción es de la tierra. Un horno enterrado es lento, pero gasta poca leña, nada se reseca y quien cocina queda libre para conversar."
+      },
+      "camera": { "lon": -123, "lat": -34, "zoom": 1.17 },
+      "places": [
+        {
+          "id": "samoan-umu",
+          "name": { "en": "Umu of Samoa", "es": "El umu de Samoa" },
+          "at": [-171.98, -13.84],
+          "cat": "kitchen",
+          "icon": "🌴",
+          "type": "dish",
+          "date": "-800",
+          "country": "WSM",
+          "place": { "en": "Upolu, Samoa", "es": "Upolu, Samoa" },
+          "text": {
+            "en": "Hot stones, food wrapped in leaves and a thick cover of banana leaves: no pit is needed. Taro, breadfruit, fish and palusami, taro leaves in coconut cream, are ready in an hour or so.",
+            "es": "Piedras calientes, comida envuelta en hojas y una gruesa tapa de hojas de plátano: no hace falta hoyo. El taro, el fruto del pan, el pescado y el palusami, hojas de taro con crema de coco, tardan cerca de una hora."
+          },
+          "details": {
+            "en": "People reached Samoa about 2,800 years ago, and heaps of cracked cooking stones are among the commonest things archaeologists find there. The umu is usually the young men's work: they grate and squeeze the coconuts, scale the fish, split the wood and move the stones with tongs of green stem. They serve the elders first and eat last. A saying links service with authority: 'the road to power is service'.",
+            "es": "La gente llegó a Samoa hace unos 2800 años, y los montones de piedras de cocina quemadas están entre lo que más encuentran allí los arqueólogos. El umu suele ser tarea de los jóvenes varones: rallan y exprimen los cocos, limpian el pescado, parten la leña y mueven las piedras con pinzas de tallo verde. Sirven primero a los mayores y comen al final. Un dicho une el servicio y la autoridad: «el camino al poder es el servicio»."
+          },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "Volcanic stones, wood, coconut husk, banana leaves", "es": "Piedras volcánicas, leña, cáscara de coco, hojas de plátano" }
+            },
+            { "label": { "en": "Made by", "es": "Quién lo hace" }, "value": { "en": "Usually young men", "es": "Por lo general, los jóvenes varones" } }
+          ],
+          "wiki": { "en": "Umu", "es": "" }
+        },
+        {
+          "id": "hangi",
+          "name": { "en": "Hāngī", "es": "Hāngī" },
+          "at": [176.2536, -38.1636],
+          "cat": "kitchen",
+          "icon": "♨️",
+          "type": "dish",
+          "date": "1300",
+          "country": "NZL",
+          "place": { "en": "Whakarewarewa, Rotorua, New Zealand", "es": "Whakarewarewa, Rotorua, Nueva Zelanda" },
+          "text": {
+            "en": "The Māori earth oven: red-hot stones, baskets of meat and kūmara, wet cloths and a lid of soil. In Rotorua families also cook in boxes set over natural steam.",
+            "es": "El horno de tierra maorí: piedras al rojo, canastos con carne y kūmara (batata), paños mojados y una tapa de tierra. En Rotorua, las familias cocinan además en cajas sobre el vapor natural."
+          },
+          "details": {
+            "en": "The ancestors of the Māori brought the oven from the tropics around 1300 and changed it for a colder land: a deeper pit, new leaves and, later, wire baskets and wet sacks. The food steams for about three hours and comes out smoky and soft. On the marae, the meeting place of a community, the kitchen crew starts before dawn, and a guest who is well fed carries the good name of the hosts home. The hosts' failure would be told for years as well.",
+            "es": "Los antepasados de los maoríes trajeron el horno del trópico hacia 1300 y lo cambiaron para una tierra más fría: un hoyo más hondo, otras hojas y, más tarde, canastos de alambre y sacos mojados. La comida se hace al vapor unas tres horas y sale blanda y ahumada. En el marae, el lugar de reunión de la comunidad, el equipo de cocina empieza antes del alba, y el invitado que come bien lleva a su casa el buen nombre de los anfitriones. Un fracaso también se contaría por años."
+          },
+          "wiki": { "en": "Hāngī", "es": "Hangi" }
+        },
+        {
+          "id": "pachamanca",
+          "name": { "en": "Pachamanca", "es": "Pachamanca" },
+          "at": [-75.2049, -12.0651],
+          "cat": "kitchen",
+          "icon": "🥔",
+          "type": "dish",
+          "date": "1400",
+          "country": "PER",
+          "place": { "en": "Huancayo, Junín, Peru", "es": "Huancayo, Junín, Perú" },
+          "text": {
+            "en": "In Quechua, 'earth pot'. Potatoes, broad beans, maize tamales and marinated meat cook between hot stones under herbs, sacks and soil. Peru named it national heritage in 2003.",
+            "es": "En quechua, «olla de tierra». Papas, habas, humitas y carne adobada se cuecen entre piedras calientes, bajo hierbas, sacos y tierra. En 2003 el Perú la declaró patrimonio cultural de la nación."
+          },
+          "details": {
+            "en": "The order matters. Potatoes and sweet potatoes go in first, against the hottest stones; then the meat, rubbed with chillies and huacatay, a dark Andean herb; and the broad beans in their pods on top. A cross or flowers mark the mound, and often a little chicha, maize beer, is poured out for Pachamama, the Earth. A smaller kind, the huatia, is made in the potato field at harvest: a dome of dry clods is heated and then knocked down over the potatoes.",
+            "es": "El orden importa. Primero van las papas y los camotes, contra las piedras más calientes; luego la carne, untada con ají y huacatay, una hierba andina oscura; y arriba las habas en su vaina. Una cruz o unas flores marcan el montículo, y muchas veces se derrama un poco de chicha para la Pachamama, la Tierra. Una forma más chica, la huatia, se hace en la chacra durante la cosecha de papa: se calienta una cúpula de terrones secos y se derrumba sobre las papas."
+          },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "River stones, wood, herbs, wet sacks and earth", "es": "Piedras de río, leña, hierbas, sacos mojados y tierra" }
+            },
+            {
+              "label": { "en": "Used for", "es": "Se usa para" },
+              "value": { "en": "Harvests, weddings, patron saints' days", "es": "Cosechas, bodas, fiestas patronales" }
+            }
+          ],
+          "wiki": { "en": "Pachamanca", "es": "Pachamanca" }
+        }
+      ]
+    },
+    {
+      "date": "-400",
+      "title": { "en": "Frost, sun, wind and salt", "es": "Helada, sol, viento y sal" },
+      "text": {
+        "en": "The hard part is not cooking food but keeping it. People freeze-dry potatoes in the Andes, hang cod in the Arctic wind, pack bison with fat and bury cabbage in jars.",
+        "es": "Lo difícil no es cocinar la comida, sino guardarla. La gente seca papas con la helada en los Andes, cuelga bacalao al viento del Ártico, mezcla bisonte con grasa y entierra col en tinajas."
+      },
+      "details": {
+        "en": "Food rots because small living things eat it first. Long before anyone saw a microbe, people learned what stops them: dryness, cold, smoke, salt, acid and fat that shuts out air. Each region used what its weather gave for free. The high Andes have burning sun by day and hard frost by night. The Lofoten islands have a dry, cold wind from February to May. The Great Plains have hot, dry summers and bison. In Korea, salted cabbage in a jar lets the right bacteria win, and they make the acid that keeps the others out. Women in West Africa press a butter from shea nuts that keeps for months in the heat. Keeping food was also a way to keep power: whoever held the storehouse fed the army and the hungry. And the taste stayed, even after fridges came. Few people need kimchi or stockfish to survive now. They simply miss them.",
+        "es": "La comida se pudre porque unos seres muy pequeños se la comen antes. Mucho antes de que alguien viera un microbio, la gente aprendió qué los detiene: lo seco, el frío, el humo, la sal, el ácido y la grasa que no deja pasar el aire. Cada región usó lo que su clima le daba gratis. Los altos Andes tienen un sol fuerte de día y helada dura de noche. Las islas Lofoten tienen un viento frío y seco de febrero a mayo. Las Grandes Llanuras, veranos secos y bisontes. En Corea, la col salada en una tinaja deja que ganen las bacterias buenas, que hacen el ácido que frena a las otras. En África occidental, las mujeres sacan de la nuez de karité una manteca que dura meses en el calor. Guardar comida también era guardar poder: quien tenía el depósito alimentaba al ejército y a los hambrientos. Y el gusto quedó, incluso con refrigeradores. Hoy pocos necesitan kimchi o bacalao seco para sobrevivir. Simplemente los extrañan."
+      },
+      "camera": { "lon": -54, "lat": 33, "zoom": 1 },
+      "moves": [
+        {
+          "side": "trade",
+          "path": [[12.9, 67.85], [11.6, 67.2], [9.6, 65], [6.5, 63.3], [4.3, 62], [4.3, 60.7], [5, 60.45]],
+          "by": "sea",
+          "label": { "en": "Stockfish to Bergen (Middle Ages)", "es": "El bacalao seco llega a Bergen (Edad Media)" }
+        }
+      ],
+      "places": [
+        {
+          "id": "chuno",
+          "name": { "en": "Chuño", "es": "Chuño" },
+          "at": [-68.67, -16.55],
+          "cat": "kitchen",
+          "icon": "🥔",
+          "type": "dish",
+          "date": "-400",
+          "country": "BOL",
+          "place": { "en": "Altiplano near Tiwanaku, Bolivia", "es": "Altiplano cerca de Tiwanaku, Bolivia" },
+          "text": {
+            "en": "Small potatoes left out for several freezing nights, trodden by bare feet to press out the water and dried in the sun. Light as cork, they keep for years.",
+            "es": "Papas chicas que se dejan varias noches a la helada, se pisan con los pies descalzos para sacarles el agua y se secan al sol. Livianas como corcho, duran años."
+          },
+          "details": {
+            "en": "June and July are the season, when nights on the altiplano fall well below zero and no rain comes. White chuño, tunta or moraya, also soaks for weeks in a cold stream, which washes out the bitterness. The Inca state filled long rows of stone storehouses, the qullqas, with it, enough to feed armies and villages after a bad harvest. Families still make it, boil it in soups and trade it, and warmer winters worry them: without hard frost there is no chuño.",
+            "es": "La temporada es junio y julio, cuando en el altiplano las noches bajan mucho de cero y no llueve. El chuño blanco, tunta o moraya, pasa además semanas en un arroyo frío, que le quita lo amargo. El Estado inca llenaba con él largas filas de depósitos de piedra, las qullqas, y así alimentaba a ejércitos y a pueblos tras una mala cosecha. Las familias todavía lo hacen, lo echan en sopas y lo cambian por otras cosas, y los inviernos más tibios les preocupan: sin helada fuerte no hay chuño."
+          },
+          "facts": [
+            { "label": { "en": "Made of", "es": "Hecho de" }, "value": { "en": "Potatoes, frost, sun and feet", "es": "Papas, helada, sol y pies" } },
+            { "label": { "en": "Lasts", "es": "Cuánto dura" }, "value": { "en": "Years, some say ten or more", "es": "Años; algunos dicen que diez o más" } }
+          ],
+          "wiki": { "en": "Chuño", "es": "Chuño" }
+        },
+        {
+          "id": "head-smashed-in",
+          "name": { "en": "Pemmican at Head-Smashed-In", "es": "El pemmican de Head-Smashed-In" },
+          "at": [-113.654, 49.7494],
+          "cat": "kitchen",
+          "icon": "🦬",
+          "type": "site",
+          "date": "-3700",
+          "country": "CAN",
+          "place": { "en": "Near Fort Macleod, Alberta, Canada", "es": "Cerca de Fort Macleod, Alberta, Canadá" },
+          "text": {
+            "en": "For nearly 6,000 years people of the Plains drove bison over this cliff. Much of the meat was dried, pounded, mixed with fat and berries and packed in hide bags: food for a winter.",
+            "es": "Durante casi 6000 años, los pueblos de las Llanuras llevaron bisontes a este precipicio. Mucha carne se secaba, se molía, se mezclaba con grasa y bayas y se guardaba en bolsas de cuero para el invierno."
+          },
+          "details": {
+            "en": "The word pemmican comes from Cree. The Blackfoot, whose land this is, call their own kind mokaakin. Women did the longest part of the work: slicing the meat thin, drying it on racks over smoky fires, boiling broken bones for the finest fat and sewing the bags. Sealed under tallow, it lasted for years. From the 1780s Métis families sold it by the tonne to the fur companies, whose canoes ran on it, until hunters with guns destroyed the bison herds in the 1870s and 1880s.",
+            "es": "La palabra pemmican viene del cree. Los pies negros, los blackfoot, dueños de esta tierra, llaman mokaakin al suyo. Las mujeres hacían la parte más larga del trabajo: cortar la carne en láminas, secarla en bastidores sobre fuegos con humo, hervir huesos rotos para sacar la mejor grasa y coser las bolsas. Sellado con sebo, duraba años. Desde la década de 1780, las familias métis lo vendieron por toneladas a las compañías de pieles, cuyas canoas dependían de él, hasta que cazadores con fusiles acabaron con las manadas en las décadas de 1870 y 1880."
+          },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "Dried bison, melted fat, saskatoon berries or chokecherries", "es": "Bisonte seco, grasa derretida y bayas silvestres" }
+            },
+            { "label": { "en": "Lasts", "es": "Cuánto dura" }, "value": { "en": "Years in a sealed hide bag", "es": "Años en una bolsa de cuero sellada" } }
+          ],
+          "wiki": { "en": "Pemmican", "es": "Pemmican" },
+          "whs": 158
+        },
+        {
+          "id": "stockfish-lofoten",
+          "name": { "en": "Stockfish of Lofoten", "es": "El bacalao seco de Lofoten" },
+          "at": [12.9826, 67.8786],
+          "cat": "kitchen",
+          "icon": "🐟",
+          "type": "goods",
+          "date": "1100",
+          "country": "NOR",
+          "place": { "en": "Å, Lofoten Islands, Norway", "es": "Å, islas Lofoten, Noruega" },
+          "text": {
+            "en": "Cod tied in pairs by the tail and hung on wooden racks from February to May. No salt: the cold wind takes the water and leaves a fish as hard as a plank that keeps for years.",
+            "es": "Bacalaos atados de a dos por la cola y colgados en bastidores de madera de febrero a mayo. Sin sal: el viento frío les saca el agua y quedan duros como tablas y buenos por años."
+          },
+          "details": {
+            "en": "The fish loses about four fifths of its weight, so it was easy to ship, and in the Middle Ages it was Norway's great export through Bergen. To eat it you beat it with a hammer and soak it for days. Italy bakes it, and so does Nigeria, which loves it most: Igbo cooks call it okporoko, for the noise it makes in the pot. It spread there as relief food during the Biafra war of 1967 to 1970. Children in Lofoten still earn pocket money by cutting out the tongues.",
+            "es": "El pescado pierde unas cuatro quintas partes de su peso, así que era fácil de embarcar, y en la Edad Media fue la gran exportación noruega, por el puerto de Bergen. Para comerlo se golpea con un martillo y se remoja varios días. Italia lo guisa, y también Nigeria, donde más lo quieren: los cocineros igbo lo llaman okporoko, por el ruido que hace en la olla. Se difundió allí como ayuda durante la guerra de Biafra, de 1967 a 1970. En Lofoten, los niños todavía ganan algo de dinero cortando las lenguas."
+          },
+          "facts": [
+            { "label": { "en": "Made of", "es": "Hecho de" }, "value": { "en": "Cod, cold wind and time", "es": "Bacalao, viento frío y tiempo" } },
+            { "label": { "en": "Lasts", "es": "Cuánto dura" }, "value": { "en": "Several years", "es": "Varios años" } }
+          ],
+          "wiki": { "en": "Stockfish", "es": "Pescado seco" }
+        },
+        {
+          "id": "shea-butter-kirikongo",
+          "name": { "en": "Shea butter of Kirikongo", "es": "La manteca de karité de Kirikongo" },
+          "at": [-3.33, 12.6],
+          "cat": "kitchen",
+          "icon": "🧈",
+          "type": "site",
+          "date": "100",
+          "country": "BFA",
+          "place": { "en": "Near Douroula, Burkina Faso", "es": "Cerca de Douroula, Burkina Faso" },
+          "text": {
+            "en": "Burnt nutshells in the mounds of Kirikongo show that people were making shea butter here by about AD 100. It is cooking fat, lamp oil and skin cream, and women still make it.",
+            "es": "Cáscaras quemadas en los montículos de Kirikongo muestran que allí se hacía manteca de karité hacia el 100 d. C. Sirve para cocinar, para la lámpara y para la piel, y las mujeres todavía la hacen."
+          },
+          "details": {
+            "en": "The nuts fall in the rainy season. Women gather them at dawn, boil and dry them, crack them, roast the kernels, grind them and beat the brown paste with water by hand until the fat turns white and floats. A kilo of butter takes many hours, much firewood and several kilos of nuts. Dried kernels keep for months, so the butter can be made when it is needed. The same cooks ferment the seeds of the néré tree into soumbala, a strong seasoning that keeps without cold.",
+            "es": "Las nueces caen en la época de lluvias. Las mujeres las juntan al alba, las hierven y secan, las parten, tuestan la semilla, la muelen y baten la pasta oscura con agua, a mano, hasta que la grasa se pone blanca y flota. Un kilo de manteca pide muchas horas, mucha leña y varios kilos de nueces. Las semillas secas duran meses, y así la manteca se hace cuando hace falta. Las mismas cocineras fermentan las semillas del árbol néré para hacer soumbala, un condimento fuerte que se conserva sin frío."
+          },
+          "facts": [
+            {
+              "label": { "en": "Made by", "es": "Quién lo hace" },
+              "value": { "en": "Women, often in cooperatives today", "es": "Mujeres, hoy muchas veces en cooperativas" }
+            }
+          ],
+          "wiki": { "en": "Shea butter", "es": "Manteca de karité" }
+        },
+        {
+          "id": "kimjang",
+          "name": { "en": "Kimjang, the kimchi days", "es": "Kimjang, los días del kimchi" },
+          "at": [126.978, 37.566],
+          "cat": "kitchen",
+          "icon": "🥬",
+          "type": "event",
+          "date": "1600",
+          "country": "KOR",
+          "place": { "en": "Seoul, South Korea", "es": "Seúl, Corea del Sur" },
+          "text": {
+            "en": "In late autumn Korean families and neighbours salt cabbages, rub them with chilli, garlic and fermented seafood and fill jars for the winter. Everyone goes home with a share.",
+            "es": "A fines del otoño, familias y vecinos de Corea salan coles, las untan con ají, ajo y mariscos fermentados y llenan tinajas para el invierno. Todos vuelven a casa con su parte."
+          },
+          "details": {
+            "en": "Koreans salted and fermented vegetables many centuries before chillies arrived from the Americas, around 1600, and gave kimchi its red. The work follows the year: shrimp and anchovies are salted in spring, sea salt is bought in summer, chillies are dried as the heat ends. The jars, onggi, breathe a little, and were buried to the neck so that they neither froze nor warmed. Flat dwellers now own a second fridge just for kimchi. UNESCO listed kimjang in 2013, and North Korea's kimchi-making in 2015.",
+            "es": "Los coreanos salaban y fermentaban verduras muchos siglos antes de que el ají llegara de América, hacia 1600, y le diera al kimchi su color rojo. El trabajo sigue el año: en primavera se salan camarones y anchoas, en verano se compra la sal de mar y al final del calor se secan los ajíes. Las tinajas, onggi, respiran un poco, y se enterraban hasta el cuello para que no se congelaran ni se calentaran. Hoy, en los departamentos, muchos tienen un segundo refrigerador solo para el kimchi. La UNESCO inscribió el kimjang en 2013 y la preparación del kimchi en Corea del Norte en 2015."
+          },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "Cabbage or radish, salt, chilli, garlic, salted shrimp", "es": "Col o rábano, sal, ají, ajo, camarones salados" }
+            },
+            { "label": { "en": "Lasts", "es": "Cuánto dura" }, "value": { "en": "Months, and it goes on souring", "es": "Meses, y sigue agriándose" } }
+          ],
+          "wiki": { "en": "Kimjang", "es": "Kimjang" }
+        }
+      ]
+    },
+    {
+      "date": "79",
+      "title": { "en": "Eating out in Pompeii", "es": "Comer en la calle en Pompeya" },
+      "text": {
+        "en": "Many people in Roman towns had no kitchen, only a brazier or nothing at all. They bought hot stew, bread and wine at a street counter with jars sunk into it.",
+        "es": "Mucha gente en las ciudades romanas no tenía cocina, solo un brasero o ni eso. Compraba guiso caliente, pan y vino en un mostrador de la calle con tinajas empotradas."
+      },
+      "details": {
+        "en": "Rich Romans had kitchens, and enslaved cooks to sweat in them: small, dark rooms with a masonry bench on which charcoal burned under pots and grills, often right beside the latrine. The poor lived upstairs in rented rooms, where a cooking fire was a danger to the whole block. So they ate out. Pompeii had about eighty counters open to the street, one or more on every busy corner. We call them thermopolia, though Romans more often said popina or taberna, and well-off writers sneered at them as dens of gamblers and thieves. The food was real food: pork, fish, snails, goat, beans, flat bread. Over most of it went garum, a salty sauce of fermented fish that did the job soy sauce or fish sauce does in Asia. When Vesuvius erupted in AD 79, some of the jars were still full.",
+        "es": "Los romanos ricos tenían cocina, y cocineros esclavizados para sudar en ella: cuartos chicos y oscuros, con un banco de mampostería donde ardía el carbón bajo ollas y parrillas, muchas veces al lado de la letrina. Los pobres alquilaban cuartos en los pisos altos, donde un fuego era un peligro para todo el edificio. Así que comían afuera. Pompeya tenía unos ochenta mostradores abiertos a la calle, uno o más en cada esquina animada. Los llamamos termopolios, aunque los romanos decían más bien popina o taberna, y los autores acomodados los despreciaban como cuevas de jugadores y ladrones. La comida era comida de verdad: cerdo, pescado, caracoles, cabra, habas, pan plano. A casi todo se le echaba garum, una salsa salada de pescado fermentado que hacía lo que hoy hace en Asia la salsa de soja o la de pescado. Cuando el Vesubio entró en erupción, en el año 79, algunas tinajas seguían llenas."
+      },
+      "camera": { "lon": 4, "lat": 39, "zoom": 4.71 },
+      "places": [
+        {
+          "id": "thermopolium-regio-v",
+          "name": { "en": "Snack bar of Regio V", "es": "El termopolio de la Regio V" },
+          "at": [14.4882, 40.7531],
+          "cat": "kitchen",
+          "icon": "🍲",
+          "type": "site",
+          "date": "79",
+          "country": "ITA",
+          "place": { "en": "Pompeii, Italy", "es": "Pompeya, Italia" },
+          "text": {
+            "en": "A painted counter with food still in its jars, dug out fully in 2020: pork, goat, fish and snails, and wine with ground beans. Two ducks and a cockerel are painted on the front like a menu.",
+            "es": "Un mostrador pintado con comida todavía en sus tinajas, excavado por completo en 2020: cerdo, cabra, pescado y caracoles, y vino con habas molidas. Al frente hay pintados dos patos y un gallo, como un menú."
+          },
+          "details": {
+            "en": "On one side a dog on a lead is painted, and somebody scratched an insult about a man called Nicias into its frame. Bones of a very small dog lay close by, and so did those of at least two people. The jars were sunk into the masonry, which kept food warm for a while but made them hard to clean, so some scholars think that such jars mostly held dry goods. Here the scraps of stew inside tell another story, at least for this shop.",
+            "es": "A un lado hay pintado un perro con correa, y alguien raspó en el marco un insulto contra un hombre llamado Nicias. Cerca aparecieron huesos de un perro muy chico y de al menos dos personas. Las tinajas iban empotradas en la mampostería, que guardaba un rato el calor pero las hacía difíciles de limpiar; por eso algunos expertos piensan que solían tener alimentos secos. Aquí los restos de guiso cuentan otra cosa, al menos en este local."
+          },
+          "wiki": { "en": "Thermopolium", "es": "Termopolio" },
+          "whs": 829
+        },
+        {
+          "id": "garum-baelo",
+          "name": { "en": "Garum works of Baelo Claudia", "es": "Las fábricas de garum de Baelo Claudia" },
+          "at": [-5.7746, 36.0899],
+          "cat": "kitchen",
+          "icon": "🐟",
+          "type": "site",
+          "date": "-100",
+          "country": "ESP",
+          "place": { "en": "Bolonia, near Tarifa, Spain", "es": "Bolonia, cerca de Tarifa, España" },
+          "text": {
+            "en": "Stone vats beside a beach where tuna and small fish were packed with salt. The solid part was salted fish; the liquid from fish guts was garum, the sauce on every Roman table.",
+            "es": "Piletas de piedra junto a una playa, donde se ponían en sal atunes y pescados chicos. Lo sólido era pescado salado; el líquido de las vísceras era el garum, la salsa de toda mesa romana."
+          },
+          "details": {
+            "en": "Guts, blood and small fish lay in salt under the sun for weeks or months, stirred now and then. The fish's own juices broke the flesh down, and salt kept the rot away. The clear liquid was drawn off and shipped in jars across the empire. The best cost as much as perfume, Pliny complained; the dregs went to the poor and the enslaved. Such workshops stank, and stood at the edge of town. Spanish researchers have made garum again, with help from remains found in jars at Pompeii.",
+            "es": "Vísceras, sangre y pescados chicos pasaban semanas o meses en sal, al sol, y se revolvían de vez en cuando. Los propios jugos del pescado deshacían la carne, y la sal evitaba la podredumbre. El líquido claro se sacaba y viajaba en ánforas por todo el imperio. El mejor costaba como un perfume, se quejaba Plinio; el fondo quedaba para los pobres y los esclavizados. Estos talleres apestaban y estaban en las afueras. Investigadores españoles volvieron a hacer garum con ayuda de los restos hallados en unas tinajas de Pompeya."
+          },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "Fish guts, small fish and salt", "es": "Vísceras de pescado, pescados chicos y sal" }
+            },
+            {
+              "label": { "en": "Lasts", "es": "Cuánto dura" },
+              "value": { "en": "Many months, even years, in a sealed jar", "es": "Muchos meses, incluso años, en un ánfora sellada" }
+            }
+          ],
+          "wiki": { "en": "Garum", "es": "Garum" }
+        }
+      ]
+    },
+    {
+      "date": "600",
+      "title": { "en": "Griddles, stones and a stove god", "es": "Planchas, piedras y un dios del fogón" },
+      "text": {
+        "en": "A volcano buries a village in El Salvador with supper still in the pots. In Ethiopia bakers pour flat bread on clay griddles, and in Japan a closed stove gets its own god.",
+        "es": "Un volcán entierra una aldea de El Salvador con la cena en las ollas. En Etiopía el pan plano se cuece en planchas de barro, y en Japón un fogón cerrado tiene su propio dios."
+      },
+      "details": {
+        "en": "Most kitchens in history were not rooms. They were a fire between three stones, a few pots and a grinding stone, under a roof of their own or in the open yard, away from the thatch and the sleepers. Three stones hold a round pot steady on any ground, and they cost nothing. But they let most of the heat escape. So cooks in many places built something better, with mud: a raised hearth, a griddle over a low fire, a stove with a mouth for the wood and holes for the pots. Such stoves save fuel and backs, and they changed the food too. A griddle makes flat breads; a closed stove with a deep pot steams rice. The fire was also the heart of the house. In China and Japan a god lives in it, watching the family; in Mexico people buried the cord of a newborn girl beside it, to keep her close to home.",
+        "es": "Casi todas las cocinas de la historia no fueron cuartos. Fueron un fuego entre tres piedras, unas ollas y una piedra de moler, bajo un techo propio o en el patio, lejos de la paja y de los que duermen. Tres piedras sostienen una olla redonda en cualquier suelo, y no cuestan nada. Pero dejan escapar casi todo el calor. Así que en muchos lugares se hizo algo mejor, con barro: un fogón elevado, una plancha sobre fuego bajo, una estufa con boca para la leña y huecos para las ollas. Esas estufas ahorran leña y dolores de espalda, y también cambiaron la comida. En una plancha se hacen panes planos; en un fogón cerrado con olla honda, arroz al vapor. El fuego era además el corazón de la casa. En China y Japón vive en él un dios que vigila a la familia; en México se enterraba junto al fogón el cordón de la niña recién nacida, para que no se alejara del hogar."
+      },
+      "camera": { "lon": -25, "lat": 25, "zoom": 1 },
+      "places": [
+        {
+          "id": "joya-de-ceren",
+          "name": { "en": "Kitchens of Joya de Cerén", "es": "Las cocinas de Joya de Cerén" },
+          "at": [-89.3694, 13.8275],
+          "cat": "kitchen",
+          "icon": "🌋",
+          "type": "site",
+          "date": "600",
+          "country": "SLV",
+          "place": { "en": "San Juan Opico, La Libertad, El Salvador", "es": "San Juan Opico, departamento de La Libertad, El Salvador" },
+          "text": {
+            "en": "A farming village buried by ash about AD 600. The people got away; their kitchens stayed: three hearth stones, pots of beans, strings of chillies, a metate, finger marks on unwashed bowls.",
+            "es": "Una aldea campesina enterrada por la ceniza hacia el año 600. La gente escapó; sus cocinas quedaron: tres piedras de fogón, ollas con frijoles, ristras de chiles, un metate y huellas de dedos en platos sin lavar."
+          },
+          "details": {
+            "en": "Each family had separate buildings for sleeping, for storing and for cooking. The kitchens were round or square, with walls of poles and a thatched roof that let the smoke out. Food hung from the beams, out of reach of mice, and chilli and cacao stood in pots. The eruption of the nearby Loma Caldera vent probably came in the early evening: supper had been served, but the dishes had not been washed and the sleeping mats were still rolled up in the rafters.",
+            "es": "Cada familia tenía construcciones separadas para dormir, para guardar y para cocinar. Las cocinas eran redondas o cuadradas, con paredes de palos y un techo de paja que dejaba salir el humo. La comida colgaba de las vigas, lejos de los ratones, y había ollas con chile y cacao. La erupción de la cercana Loma Caldera llegó probablemente al anochecer: la cena estaba servida, pero los platos no se habían lavado y los petates seguían enrollados entre las vigas."
+          },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "Poles, mud, thatch and three stones", "es": "Palos, barro, paja y tres piedras" }
+            },
+            {
+              "label": { "en": "Used for", "es": "Se usa para" },
+              "value": { "en": "Beans, maize, squash, manioc, cacao", "es": "Frijoles, maíz, calabaza, yuca, cacao" }
+            }
+          ],
+          "wiki": { "en": "Joya de Cerén", "es": "Joya de Cerén" },
+          "whs": 675
+        },
+        {
+          "id": "aksum-mitad",
+          "name": { "en": "Mitad, the injera griddle", "es": "Mitad, la plancha de la injera" },
+          "at": [38.7199, 14.1211],
+          "cat": "kitchen",
+          "icon": "🫓",
+          "type": "invention",
+          "date": "500",
+          "country": "ETH",
+          "place": { "en": "Aksum, Ethiopia", "es": "Aksum, Etiopía" },
+          "text": {
+            "en": "A wide clay plate over a fire for injera, the sour flat bread on which a whole meal is served. Pieces of such griddles turn up at Aksum from about AD 500.",
+            "es": "Un plato ancho de barro sobre el fuego para hacer injera, el pan plano y ácido sobre el que se sirve toda la comida. En Aksum aparecen trozos de estas planchas desde cerca del año 500."
+          },
+          "details": {
+            "en": "Teff flour and water stand for two or three days until they bubble. The batter is poured in a spiral, covered, and lifted off when small holes, the 'eyes', open all over the top. Everyone eats from one round tray with the right hand, and a good host puts a wrapped mouthful in a guest's mouth: gursha, a sign of affection. The open fire under a mitad burns a great deal of wood. In the cities many homes now bake on electric ones, when the power is on.",
+            "es": "La harina de teff con agua reposa dos o tres días, hasta que burbujea. La masa se vierte en espiral, se tapa y se levanta cuando se abren por toda la cara unos agujeritos, los «ojos». Todos comen de una misma bandeja redonda, con la mano derecha, y un buen anfitrión pone un bocado envuelto en la boca del invitado: es la gursha, una muestra de cariño. El fuego abierto bajo la mitad gasta muchísima leña. En las ciudades, muchas casas usan ya planchas eléctricas, cuando hay luz."
+          },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "Clay with crushed grit, polished with oily seeds", "es": "Barro con arenilla, pulido con semillas aceitosas" }
+            },
+            { "label": { "en": "Made by", "es": "Quién lo hace" }, "value": { "en": "Women potters", "es": "Mujeres alfareras" } }
+          ],
+          "wiki": { "en": "Mitad", "es": "Injera" },
+          "whs": 15
+        },
+        {
+          "id": "kamado",
+          "name": { "en": "Kamado", "es": "Kamado" },
+          "at": [135.51, 34.57],
+          "cat": "kitchen",
+          "icon": "🍚",
+          "type": "invention",
+          "date": "450",
+          "country": "JPN",
+          "place": { "en": "Sakai, Osaka, Japan", "es": "Sakai, Osaka, Japón" },
+          "text": {
+            "en": "A closed clay stove with a hole for the pot, brought to Japan by settlers from the Korean peninsula in the 400s. It saved wood, steamed the rice and moved the fire to the wall.",
+            "es": "Un fogón cerrado de barro con un hueco para la olla, llevado a Japón en el siglo V por gente de la península coreana. Ahorraba leña, cocía el arroz al vapor y puso el fuego junto a la pared."
+          },
+          "details": {
+            "en": "'To divide the kamado' still means to start a new household. Its god, Kamado-gami or Kōjin, was given a pine branch and clean water, for a careless stove could burn down a street. In China the stove god Zaojun reports on the family to heaven at the end of every year, so people smear honey or sticky sweets on the lips of his picture. A rhyme taught girls to cook rice: a gentle start, a hard boil, and never lift the lid, even if the baby cries.",
+            "es": "«Dividir el kamado» todavía significa formar un hogar nuevo. A su dios, Kamado-gami o Kōjin, se le ofrecían una rama de pino y agua limpia, porque un fogón descuidado podía quemar una calle entera. En China, el dios del fogón, Zaojun, informa al cielo sobre la familia cada fin de año, y por eso se unta miel o dulce pegajoso en los labios de su imagen. Una rima enseñaba a las niñas a hacer arroz: empezar suave, hervir fuerte y no levantar la tapa, aunque llore el bebé."
+          },
+          "wiki": { "en": "Kamado", "es": "Kamado" }
+        }
+      ]
+    },
+    {
+      "date": "1100",
+      "title": { "en": "Wok, chopsticks and a scandalous fork", "es": "Wok, palillos y un tenedor escandaloso" },
+      "text": {
+        "en": "In Song China cooks chop food small and fry it fast, and Kaifeng's shops send meals to the door. In Venice a Byzantine princess shocks a monk by eating with a golden fork.",
+        "es": "En la China Song se corta la comida en trozos chicos y se fríe rápido, y los locales de Kaifeng mandan comidas a domicilio. En Venecia, una princesa bizantina escandaliza a un monje con su tenedor de oro."
+      },
+      "details": {
+        "en": "How you cut decides how you eat. In China the cutting is done in the kitchen, with one broad cleaver, and the pieces reach the table ready for two sticks. Thin pieces also cook in moments, which matters where wood is dear. In much of Europe meat came to the table in big joints, and each guest carried a knife. In India, Ethiopia, the Arab lands and much of Africa the right hand is the finest tool: it feels the heat, and it needs no washing-up but its own. None of these ways is older manners or better manners. In the 1100s Kaifeng was perhaps the largest city in the world, and its cookshops never seemed to close. Meanwhile a two-pronged fork was creeping from Byzantium into Italy, where it found its true calling with pasta. England laughed at forks until the 1600s.",
+        "es": "La manera de cortar decide la manera de comer. En China se corta en la cocina, con una sola cuchilla ancha, y los trozos llegan a la mesa listos para dos palillos. Los trozos finos, además, se cocinan en un momento, y eso importa donde la leña es cara. En buena parte de Europa la carne llegaba a la mesa en piezas grandes, y cada invitado llevaba su cuchillo. En India, Etiopía, las tierras árabes y buena parte de África, la mano derecha es la herramienta más fina: siente el calor y no hay más que lavarla a ella. Ninguna de estas maneras es más atrasada ni más educada. En el siglo XII, Kaifeng era quizá la ciudad más grande del mundo, y sus casas de comida parecían no cerrar nunca. Mientras tanto, un tenedor de dos puntas se colaba de Bizancio a Italia, donde encontró su verdadera vocación con la pasta. Inglaterra se rio de los tenedores hasta el siglo XVII."
+      },
+      "camera": { "lon": 71, "lat": 44.5, "zoom": 1.33 },
+      "control": { "chopsticks": ["CHN", "JPN", "KOR", "PRK", "VNM", "TWN"] },
+      "moves": [
+        {
+          "side": "trade",
+          "path": [[28.98, 41], [27.5, 40.75], [26.3, 40.1], [25.4, 39.2], [24.9, 37.7], [22.9, 36.2], [20.6, 37], [19, 40.3], [17.3, 42.3], [14.5, 44.2], [12.6, 45.35]],
+          "by": "sea",
+          "label": { "en": "The fork reaches Venice (11th century)", "es": "El tenedor llega a Venecia (siglo XI)" }
+        }
+      ],
+      "places": [
+        {
+          "id": "anyang-chopsticks",
+          "name": { "en": "Chopsticks", "es": "Palillos" },
+          "at": [114.3139, 36.1267],
+          "cat": "kitchen",
+          "icon": "🥢",
+          "type": "invention",
+          "date": "-1200",
+          "country": "CHN",
+          "place": { "en": "Yinxu, Anyang, China", "es": "Yinxu, Anyang, China" },
+          "text": {
+            "en": "Bronze sticks from a royal tomb at Yinxu, about 1200 BC, are among the oldest known. They were probably for lifting food from hot pots; eating with chopsticks became usual about a thousand years later.",
+            "es": "Unas varillas de bronce de una tumba real de Yinxu, de hacia el 1200 a. C., están entre las más antiguas. Quizá servían para sacar comida de la olla; comer con palillos se hizo común unos mil años después."
+          },
+          "details": {
+            "en": "From China they spread to Korea, Japan and Vietnam, and each place made its own. Korean ones are flat and made of metal, and go with a long spoon. Japanese ones are short and pointed, good for picking fish off the bone. Chinese ones are long, for reaching shared dishes. Wooden throwaway chopsticks began in Japan and now use up tens of billions of pairs a year. Never stand a pair upright in a bowl of rice: it looks like incense for the dead.",
+            "es": "De China pasaron a Corea, Japón y Vietnam, y cada lugar hizo los suyos. Los coreanos son planos y de metal, y van con una cuchara larga. Los japoneses son cortos y puntiagudos, buenos para sacar el pescado de la espina. Los chinos son largos, para alcanzar los platos compartidos. Los palillos desechables de madera empezaron en Japón y hoy se gastan decenas de miles de millones de pares al año. Nunca se clavan de pie en el arroz: parecen incienso para los muertos."
+          },
+          "wiki": { "en": "Chopsticks", "es": "Palillos chinos" },
+          "whs": 1114
+        },
+        {
+          "id": "wok",
+          "name": { "en": "Wok", "es": "Wok" },
+          "at": [113.2644, 23.1291],
+          "cat": "kitchen",
+          "icon": "🥘",
+          "type": "invention",
+          "date": "1000",
+          "country": "CHN",
+          "place": { "en": "Guangzhou, China", "es": "Cantón (Guangzhou), China" },
+          "text": {
+            "en": "A thin, round iron pan over a fierce fire. It cooks finely cut food in a minute or two with little oil and little wood, and it can also steam, boil, deep-fry and smoke.",
+            "es": "Una sartén de hierro, fina y redonda, sobre un fuego fuerte. Cocina la comida bien picada en uno o dos minutos, con poco aceite y poca leña, y también sirve para cocer al vapor, hervir, freír y ahumar."
+          },
+          "details": {
+            "en": "Round-bottomed cooking pots are far older in China, but thin cast-iron woks and quick frying spread with cheap iron under the Song. The shape sits in the hole of a clay stove, so the flames lick all around it. Cantonese cooks speak of wok hei, the 'breath of the wok': the smoky taste of food tossed through very high heat. Flat electric plates and small flats make it hard to catch, and a new pan must first be seasoned with oil until it turns black.",
+            "es": "En China las ollas de fondo redondo son mucho más antiguas, pero los woks finos de hierro colado y las frituras rápidas se extendieron con el hierro barato de los Song. La forma encaja en el hueco de un fogón de barro, y las llamas la envuelven. Los cocineros cantoneses hablan del wok hei, el «aliento del wok»: el gusto ahumado de la comida salteada a fuego muy alto. En las placas eléctricas planas cuesta lograrlo, y un wok nuevo primero se cura con aceite hasta que se pone negro."
+          },
+          "facts": [
+            { "label": { "en": "Made of", "es": "Hecho de" }, "value": { "en": "Cast iron or beaten steel", "es": "Hierro colado o acero martillado" } },
+            { "label": { "en": "Lasts", "es": "Cuánto dura" }, "value": { "en": "Decades, if it is dried and oiled", "es": "Décadas, si se seca y se aceita" } }
+          ],
+          "wiki": { "en": "Wok", "es": "Wok" }
+        },
+        {
+          "id": "kaifeng-cookshops",
+          "name": { "en": "Meals sent out in Kaifeng", "es": "Comida a domicilio en Kaifeng" },
+          "at": [114.3416, 34.7972],
+          "cat": "kitchen",
+          "icon": "🥡",
+          "type": "place",
+          "date": "1120",
+          "country": "CHN",
+          "place": { "en": "Kaifeng, Henan, China", "es": "Kaifeng, Henan, China" },
+          "text": {
+            "en": "The Song capital ate out day and night: noodle houses, pie shops, teahouses, night markets. Waiters shouted long orders from memory, and shops sent dishes to people's homes.",
+            "es": "La capital de los Song comía fuera de casa de día y de noche: casas de fideos, de empanadas y de té, mercados nocturnos. Los mozos cantaban de memoria largos pedidos, y los locales mandaban platos a las casas."
+          },
+          "details": {
+            "en": "Meng Yuanlao had lived there as a young man. After the Jurchen took the city in 1127 he fled south, and as an old man he wrote down everything he missed, dish by dish. He remembers a waiter who never mixed up an order and could be scolded, fined or dismissed for one mistake. Families hired whole teams for a wedding: cooks, dishes, tables and people to serve. Rice cakes, stuffed buns, iced drinks and offal were all sold in the street until long past midnight.",
+            "es": "Meng Yuanlao había vivido allí de joven. Cuando los yurchen tomaron la ciudad en 1127, huyó al sur, y de viejo escribió todo lo que extrañaba, plato por plato. Recuerda a mozos que no confundían un pedido y a los que un solo error les costaba un reto, una multa o el puesto. Para una boda, las familias contrataban equipos completos: cocineros, vajilla, mesas y gente para servir. Pasteles de arroz, bollos rellenos, bebidas heladas y menudos se vendían en la calle hasta mucho después de medianoche."
+          },
+          "quote": {
+            "text": "市井經紀之家，往往只於市店旋買飲食，不置家蔬。",
+            "lang": "zh",
+            "latin": "Shìjǐng jīngjì zhī jiā, wǎngwǎng zhǐ yú shìdiàn xuán mǎi yǐnshí, bù zhì jiā shū",
+            "means": {
+              "en": "'Families in trade often simply buy their food and drink from the shops, and keep no vegetables at home.'",
+              "es": "«Las familias de comerciantes suelen comprar la comida y la bebida en los locales, y no guardan verduras en casa.»"
+            },
+            "from": { "en": "Meng Yuanlao, Dreams of Splendour of the Eastern Capital, 1147", "es": "Meng Yuanlao, Sueños del esplendor de la capital del Este, 1147" },
+            "free": true
+          },
+          "wiki": { "en": "Dongjing Meng Hua Lu", "es": "" }
+        },
+        {
+          "id": "byzantine-fork",
+          "name": { "en": "The fork comes to Venice", "es": "El tenedor llega a Venecia" },
+          "at": [12.3398, 45.4343],
+          "cat": "kitchen",
+          "icon": "🍴",
+          "type": "invention",
+          "date": "1070",
+          "country": "ITA",
+          "place": { "en": "Venice, Italy", "es": "Venecia, Italia" },
+          "text": {
+            "en": "A Byzantine princess married to a doge ate with a small gold fork. The monk Peter Damian wrote that her death from disease was punishment for such luxury.",
+            "es": "Una princesa bizantina casada con un dogo comía con un tenedorcito de oro. El monje Pedro Damián escribió que su muerte por una enfermedad fue el castigo de tanto lujo."
+          },
+          "details": {
+            "en": "Table forks were known in Byzantium and Persia long before. Italians took them up slowly, and by the 1400s they were winding pasta on them. The English traveller Thomas Coryat brought the habit home in 1608 and was teased for it; sailors of the Royal Navy, it is said, still thought forks unmanly much later. With the fork came other changes: knives lost their sharp points, and each person got a plate of their own instead of sharing a dish or a slab of bread.",
+            "es": "Los tenedores de mesa se conocían desde mucho antes en Bizancio y en Persia. Los italianos los adoptaron de a poco, y en el siglo XV ya enrollaban la pasta con ellos. El viajero inglés Thomas Coryat llevó la costumbre a su país en 1608 y se burlaron de él; se dice que mucho después los marinos ingleses todavía los creían poco viriles. Con el tenedor llegaron otros cambios: los cuchillos perdieron la punta y cada persona tuvo su plato, en vez de compartir una fuente o una rebanada de pan."
+          },
+          "wiki": { "en": "Fork", "es": "Tenedor" }
+        }
+      ]
+    },
+    {
+      "date": "1530",
+      "title": { "en": "Kitchens that feed hundreds", "es": "Cocinas para cientos" },
+      "text": {
+        "en": "Palaces, soup kitchens and temples cook for whole crowds. Boys turn the spits in England, a sultan's wife feeds Jerusalem's poor, and in Amritsar everyone sits on the same floor.",
+        "es": "Palacios, comedores y templos cocinan para multitudes. En Inglaterra unos niños giran los asadores, la esposa de un sultán da de comer a los pobres de Jerusalén y en Amritsar todos se sientan en el mismo suelo."
+      },
+      "details": {
+        "en": "A big kitchen was a workshop, with ranks, uniforms, theft and burns. At Hampton Court about 200 people worked to serve two meals a day to several hundred, and the worst job was the spit: hours beside a roaring hearth, wet with sweat, turning tonnes of meat by hand. In the Ottoman palace the kitchens were so important that army ranks were named after cooking, and soldiers who rebelled turned their soup cauldrons upside down. Big kitchens also fed people who could not pay. All over the Muslim world rich founders, many of them women, left land and mills whose income paid for free bread and soup. The Sikh gurus went further. In their langar the food is free and plain, and rich and poor, of any faith or caste, sit in one row to eat it. The one in Amritsar is still among the largest kitchens on Earth.",
+        "es": "Una cocina grande era un taller, con rangos, uniformes, robos y quemaduras. En Hampton Court unas 200 personas servían dos comidas diarias a varios cientos, y el peor puesto era el asador: horas junto a un fuego enorme, empapados de sudor, girando a mano toneladas de carne. En el palacio otomano las cocinas eran tan importantes que los grados del ejército llevaban nombres de cocina, y los soldados rebeldes volcaban sus calderos de sopa. Las cocinas grandes también alimentaban a quien no podía pagar. En todo el mundo musulmán, fundadores ricos, muchas de ellas mujeres, dejaban tierras y molinos cuya renta pagaba pan y sopa gratis. Los gurús sijs fueron más lejos. En su langar la comida es gratis y sencilla, y ricos y pobres, de cualquier fe o casta, se sientan en una misma fila. El de Amritsar sigue siendo una de las cocinas más grandes de la Tierra."
+      },
+      "camera": { "lon": 42, "lat": 44.5, "zoom": 1.75 },
+      "control": { "chopsticks": null },
+      "places": [
+        {
+          "id": "hampton-court-kitchens",
+          "name": { "en": "Spit boys of Hampton Court", "es": "Los niños del asador de Hampton Court" },
+          "at": [-0.3379, 51.4036],
+          "cat": "kitchen",
+          "icon": "🍖",
+          "type": "place",
+          "date": "1530",
+          "country": "GBR",
+          "place": { "en": "Hampton Court Palace, London, England", "es": "Palacio de Hampton Court, Londres, Inglaterra" },
+          "text": {
+            "en": "Henry VIII's kitchens filled some fifty rooms. Boys and men sat beside the great fires all day turning iron spits by hand, for a wage, ale and a share of the food.",
+            "es": "Las cocinas de Enrique VIII llenaban unos cincuenta cuartos. Niños y hombres pasaban el día junto a los grandes fuegos girando a mano los asadores de hierro, por un salario, cerveza y algo de comida."
+          },
+          "details": {
+            "en": "There was a boiling house, a pastry house, a spicery, a fish larder and an office that wrote everything down. In 1526 the king's household rules told the master cooks to stop the scullions from going about naked or in filthy clothes, and from sleeping by the kitchen fires. Later the boys lost their job to machines: falling weights, fans in the chimney turned by the smoke, and small long-bodied dogs bred to run in a wheel.",
+            "es": "Había una casa de hervidos, una de masas, una despensa de especias, otra de pescado y una oficina que anotaba todo. En 1526, las reglas de la casa real ordenaron a los maestros cocineros que los ayudantes no anduvieran desnudos o con ropa inmunda, ni durmieran junto a los fuegos. Más tarde las máquinas les quitaron el puesto a los niños: pesas que bajaban, aspas en la chimenea movidas por el humo y perritos de cuerpo largo criados para correr en una rueda."
+          },
+          "wiki": { "en": "Hampton Court Palace", "es": "Palacio de Hampton Court" }
+        },
+        {
+          "id": "topkapi-kitchens",
+          "name": { "en": "Kitchens of Topkapı Palace", "es": "Las cocinas del palacio de Topkapı" },
+          "at": [28.9853, 41.0118],
+          "cat": "kitchen",
+          "icon": "🍲",
+          "type": "place",
+          "date": "1475",
+          "country": "TUR",
+          "place": { "en": "Istanbul, Turkey", "es": "Estambul, Turquía" },
+          "text": {
+            "en": "Twenty tall chimneys in a row above ten great kitchens. They fed about 4,000 people on an ordinary day and many more at feasts, from soup for the guards to the sultan's own dishes.",
+            "es": "Veinte chimeneas altas en fila sobre diez grandes cocinas. Alimentaban a unas 4000 personas en un día común y a muchas más en las fiestas, desde la sopa de los guardias hasta los platos del sultán."
+          },
+          "details": {
+            "en": "The architect Sinan rebuilt them after a fire in 1574. Hundreds of cooks lived and prayed beside their work, each with a speciality: pilaf, kebabs, vegetables, or halva, which had its own hall and also made medicines and soap. The janissaries, the sultan's guard, called their colonel 'the soup-maker' and treated the regiment's cauldron as others treat a flag. If they tipped it over and beat on it, the city knew that a mutiny had begun.",
+            "es": "El arquitecto Sinán las reconstruyó tras un incendio en 1574. Cientos de cocineros vivían y rezaban junto a su trabajo, cada uno con su especialidad: pilaf, kebabs, verduras o halva, que tenía su propia sala y donde se hacían también remedios y jabón. Los jenízaros, la guardia del sultán, llamaban a su coronel «el sopero» y trataban el caldero del regimiento como otros tratan una bandera. Si lo volcaban y lo golpeaban, la ciudad sabía que había motín."
+          },
+          "wiki": { "en": "Topkapı Palace", "es": "Palacio de Topkapi" },
+          "whs": 356
+        },
+        {
+          "id": "haseki-imaret",
+          "name": { "en": "Soup kitchen of Haseki Sultan", "es": "El comedor de Haseki Sultan" },
+          "at": [35.2335, 31.7789],
+          "cat": "kitchen",
+          "icon": "🥣",
+          "type": "institution",
+          "date": "1552",
+          "place": { "en": "Old City of Jerusalem", "es": "Ciudad vieja de Jerusalén" },
+          "text": {
+            "en": "Hürrem Sultan, once a captive and then wife of Suleiman the Magnificent, founded it in 1552 to give free bread and soup to hundreds a day. It still hands out meals.",
+            "es": "Hürrem Sultan, antes cautiva y luego esposa de Solimán el Magnífico, lo fundó en 1552 para dar pan y sopa gratis a cientos cada día. Todavía reparte comida."
+          },
+          "details": {
+            "en": "The founding deed fixes everything: rice soup in the morning, wheat soup in the evening, how much butter, chickpeas and wood to use, one ladle and one loaf each, and who eats first. The income of more than twenty villages and several mills paid for it, so in the end farmers bore the cost of the charity. Such places were called imaret in Turkish and takiyya in Arabic. In Ramadan the queue at the old door is at its longest.",
+            "es": "El acta de fundación lo fija todo: sopa de arroz por la mañana, sopa de trigo por la tarde, cuánta manteca, garbanzos y leña se usan, un cucharón y un pan por persona, y quién come primero. La renta de más de veinte aldeas y varios molinos lo pagaba, así que al final la caridad la costeaban los campesinos. Estos lugares se llamaban imaret en turco y takiyya en árabe. En ramadán, la fila ante la vieja puerta es la más larga."
+          },
+          "wiki": { "en": "Haseki Sultan Imaret", "es": "" },
+          "whs": 148
+        },
+        {
+          "id": "amritsar-langar",
+          "name": { "en": "Langar at the Golden Temple", "es": "El langar del Templo Dorado" },
+          "at": [74.8773, 31.6203],
+          "cat": "kitchen",
+          "icon": "🍛",
+          "type": "institution",
+          "date": "1577",
+          "country": "IND",
+          "place": { "en": "Amritsar, Punjab, India", "es": "Amritsar, Punyab, India" },
+          "text": {
+            "en": "The free kitchen of the Sikhs, open day and night. Volunteers roll out flat breads, stir vats of lentils and wash steel trays for tens of thousands of visitors a day, whoever they are.",
+            "es": "La cocina gratuita de los sijs, abierta día y noche. Voluntarios amasan panes planos, revuelven calderos de lentejas y lavan bandejas de acero para decenas de miles de visitantes al día, sean quienes sean."
+          },
+          "details": {
+            "en": "The first guru, Nanak, began the custom around 1500, and the third, Amar Das, asked guests to eat with everybody else before they met him. By tradition even the emperor Akbar sat down on the floor. That broke a hard rule of caste, about who may cook for whom and eat beside whom. The food is vegetarian, so nobody has to refuse it. Gifts pay for the flour and the gas, and washing the dishes is thought an honour.",
+            "es": "El primer gurú, Nanak, inició la costumbre hacia 1500, y el tercero, Amar Das, pedía a sus visitantes que comieran con todos antes de verlo. Según la tradición, hasta el emperador Akbar se sentó en el suelo. Eso rompía una dura regla de casta sobre quién cocina para quién y quién come al lado de quién. La comida es vegetariana, así que nadie tiene que rechazarla. Las donaciones pagan la harina y el gas, y lavar los platos se considera un honor."
+          },
+          "wiki": { "en": "Langar (Sikhism)", "es": "Langar" }
+        }
+      ]
+    },
+    {
+      "date": "1795",
+      "title": { "en": "Shutting the fire in a box", "es": "El fuego encerrado en una caja" },
+      "text": {
+        "en": "An open hearth roasts the cook and sends most heat up the chimney. Count Rumford walls it in, gas pipes arrive, and in Virginia an enslaved chef works at a stove from Paris.",
+        "es": "El hogar abierto asa a quien cocina y manda casi todo el calor por la chimenea. El conde Rumford lo encierra, llega el gas por cañería y en Virginia un chef esclavizado usa una cocina de París."
+      },
+      "details": {
+        "en": "For centuries the European kitchen meant bending over a fire on the floor, with skirts near the flames and a cauldron that weighed as much as a child. Burns and scalds were a common way for women to die. The closed range changed the posture of cooking: pots stood at waist height, each over its own small fire, and one could simmer while another boiled. First came brick and tile stoves, in France and in the Spanish Americas; then, in the 1800s, black cast iron. Now a cook could make several dishes at once, so more was expected of her. A coal range had to be cleaned of ash, rubbed with black lead and lit before the family woke, and in richer homes a maid did it at five in the morning. Good cooking had long been the work of people whose names were not on the menu. A few of those names are known.",
+        "es": "Durante siglos, cocinar en Europa fue agacharse sobre un fuego en el piso, con la falda cerca de las llamas y un caldero que pesaba como un niño. Las quemaduras eran una causa común de muerte entre las mujeres. La cocina cerrada cambió la postura: las ollas quedaron a la altura de la cintura, cada una sobre su propio fuego chico, y una podía cocer a fuego lento mientras otra hervía. Primero fueron de ladrillo y azulejos, en Francia y en la América española; después, en el siglo XIX, de hierro negro. Ahora se podían hacer varios platos a la vez, así que se esperaba más de la cocinera. Había que sacar la ceniza, lustrar el hierro con grafito y encender el carbón antes de que despertara la familia, y en las casas ricas eso lo hacía una criada a las cinco de la mañana. La buena cocina fue durante mucho tiempo obra de gente cuyo nombre no salía en el menú. De algunos sí se sabe."
+      },
+      "camera": { "lon": -54.5, "lat": 44.5, "zoom": 1.25 },
+      "places": [
+        {
+          "id": "santa-rosa-kitchen",
+          "name": { "en": "Kitchen of the Santa Rosa convent", "es": "La cocina del convento de Santa Rosa" },
+          "at": [-98.1985, 19.0476],
+          "cat": "kitchen",
+          "icon": "🫕",
+          "type": "place",
+          "date": "1740",
+          "country": "MEX",
+          "place": { "en": "Puebla, Mexico", "es": "Puebla, México" },
+          "text": {
+            "en": "A vaulted kitchen covered in Talavera tiles, with a long raised stove of brick: small charcoal fires below, clay pots on top. Tradition says that mole poblano was invented here.",
+            "es": "Una cocina abovedada, cubierta de azulejos de Talavera, con un largo fogón elevado de ladrillo: fuegos chicos de carbón abajo y ollas de barro arriba. La tradición dice que aquí nació el mole poblano."
+          },
+          "details": {
+            "en": "The mole story, of a flustered nun and a visiting bishop, is a legend with many versions. Sauces of ground chillies, seeds and tomato were made in Mexico long before the convent. What the kitchen does show is the meeting of two worlds in one room: metates and clay pots beside glazed tiles, sugar, cinnamon and pork. The nuns gave their names to the sweets and sauces. Much of the grinding and scrubbing was done by servants, many of them Indigenous women.",
+            "es": "La historia del mole, con una monja en apuros y un obispo de visita, es una leyenda con muchas versiones. En México se hacían salsas de chiles, semillas y jitomate molidos mucho antes del convento. Lo que la cocina sí muestra es el encuentro de dos mundos en un cuarto: metates y ollas de barro junto a azulejos, azúcar, canela y cerdo. Las monjas pusieron su nombre a los dulces y las salsas. Buena parte de moler y fregar la hacían criadas, muchas de ellas indígenas."
+          },
+          "wiki": { "en": "Mole (sauce)", "es": "Mole poblano" },
+          "whs": 416
+        },
+        {
+          "id": "james-hemings",
+          "name": { "en": "James Hemings", "es": "James Hemings" },
+          "at": [-78.4532, 38.0086],
+          "cat": "person",
+          "type": "person",
+          "date": "1787",
+          "life": ["1765", "1801"],
+          "country": "USA",
+          "place": { "en": "Monticello, Virginia, United States", "es": "Monticello, Virginia, Estados Unidos" },
+          "text": {
+            "en": "An enslaved man whom Thomas Jefferson took to Paris to learn French cooking. He became head chef, taught his brother Peter as the price of his freedom, and was freed in 1796.",
+            "es": "Un hombre esclavizado al que Thomas Jefferson llevó a París para aprender cocina francesa. Fue jefe de cocina, enseñó a su hermano Peter como precio de su libertad y quedó libre en 1796."
+          },
+          "details": {
+            "en": "In France, where he could have asked for his freedom, he ran the kitchen of the American minister and paid a tutor to teach him French. Back home he cooked on a 'stew stove', a brick counter with small charcoal fires; archaeologists uncovered the remains of one at Monticello. Macaroni with cheese, ice cream and whipped cream spread in the United States partly through kitchens like his. Before he left he wrote, in a clear hand, a list of every pot and pan. He took his own life in 1801, aged 36.",
+            "es": "En Francia, donde pudo haber pedido la libertad, dirigió la cocina del ministro estadounidense y pagó a un maestro para aprender francés. De vuelta en casa cocinaba en un fogón de ladrillo con pequeños fuegos de carbón; los arqueólogos hallaron en Monticello los restos de uno. Los macarrones con queso, el helado y la crema batida se difundieron en Estados Unidos en parte por cocinas como la suya. Antes de irse escribió, con letra clara, una lista de cada olla y cada sartén. Se quitó la vida en 1801, a los 36 años."
+          },
+          "wiki": { "en": "James Hemings", "es": "James Hemings" },
+          "whs": 442
+        },
+        {
+          "id": "rumford-range",
+          "name": { "en": "Rumford's range", "es": "La cocina de Rumford" },
+          "at": [11.582, 48.1372],
+          "cat": "kitchen",
+          "icon": "♨️",
+          "type": "invention",
+          "date": "1795",
+          "country": "DEU",
+          "place": { "en": "Munich, Germany", "es": "Múnich, Alemania" },
+          "by": { "en": "Benjamin Thompson, Count Rumford", "es": "Benjamin Thompson, conde Rumford" },
+          "text": {
+            "en": "Benjamin Thompson, an American who became Count Rumford in Bavaria, put each pot in its own hole over a small closed fire. It used a fraction of the fuel and spared the cook the blaze.",
+            "es": "Benjamin Thompson, estadounidense que fue conde Rumford en Baviera, puso cada olla en su hueco sobre un fuego chico y cerrado. Gastaba una fracción de la leña y evitaba el calor a quien cocinaba."
+          },
+          "details": {
+            "en": "He built it for the workhouse in Munich, where he had beggars rounded up and put to making army uniforms, and he worked out the cheapest soup that would keep them on their feet: barley, peas, potatoes and sour beer. He measured everything, from the loss of heat up a chimney to how long people chewed bread. His own ranges were large, for hospitals and barracks. Iron-makers in Britain and America shrank the idea into the kitchen stove of the 1800s.",
+            "es": "La construyó para el asilo de trabajo de Múnich, donde hizo encerrar a los mendigos para coser uniformes del ejército, y calculó la sopa más barata que los mantuviera en pie: cebada, arvejas, papas y cerveza agria. Medía todo, desde el calor que se iba por la chimenea hasta el tiempo que la gente masticaba el pan. Sus cocinas eran grandes, para hospitales y cuarteles. Los fabricantes de hierro de Gran Bretaña y Estados Unidos achicaron la idea hasta la estufa de cocina del siglo XIX."
+          },
+          "wiki": { "en": "Benjamin Thompson", "es": "Benjamin Thompson" }
+        },
+        {
+          "id": "gas-cooker",
+          "name": { "en": "Gas cooker", "es": "Cocina de gas" },
+          "at": [-0.8973, 52.2405],
+          "cat": "kitchen",
+          "icon": "🔵",
+          "type": "invention",
+          "date": "1826",
+          "country": "GBR",
+          "place": { "en": "Northampton, England", "es": "Northampton, Inglaterra" },
+          "by": { "en": "James Sharp", "es": "James Sharp" },
+          "text": {
+            "en": "James Sharp, of the Northampton gas company, put a gas oven in his own kitchen in 1826 and later opened a factory. People feared poison and explosions, and it took fifty years to catch on.",
+            "es": "James Sharp, de la compañía de gas de Northampton, puso un horno de gas en su propia cocina en 1826 y luego abrió una fábrica. La gente temía el veneno y las explosiones, y tardó cincuenta años en gustar."
+          },
+          "details": {
+            "en": "Gas needed no carrying, no kindling and no ash, and it could be turned down in a second. The chef Alexis Soyer showed it off to visitors at London's Reform Club from the 1840s. What made it common was the way it was sold: in the 1880s and 1890s gas companies rented cookers out and fitted slot meters, so that a poor family could buy a dinner's worth of gas for a penny. When the penny ran out, so did the flame.",
+            "es": "El gas no había que cargarlo ni encenderlo con astillas, no dejaba ceniza y se bajaba en un segundo. El chef Alexis Soyer lo mostraba a las visitas en el Reform Club de Londres desde la década de 1840. Lo que lo volvió común fue la manera de venderlo: hacia 1880 y 1890 las compañías alquilaban las cocinas y ponían medidores con ranura, y una familia pobre podía comprar por un penique el gas de una cena. Cuando se acababa el penique, se apagaba la llama."
+          },
+          "wiki": { "en": "Gas stove", "es": "Cocina de gas" }
+        }
+      ]
+    },
+    {
+      "date": "1858",
+      "title": { "en": "Jars, tins and tin openers", "es": "Frascos, latas y abrelatas" },
+      "text": {
+        "en": "Sealed and boiled, food keeps for years. The tin came first and the tin opener decades later. A factory in Uruguay feeds armies, and Pasteur explains why any of it works.",
+        "es": "Sellada y hervida, la comida dura años. Primero llegó la lata y, décadas después, el abrelatas. Una fábrica de Uruguay alimenta ejércitos, y Pasteur explica por qué todo eso funciona."
+      },
+      "details": {
+        "en": "Our story of everyday inventions tells how Nicolas Appert won a prize in 1810 for food sealed in glass, and how the tin followed the same year in London. Early tins were thick iron, closed by hand with solder, and the label on one told the user to cut round the top with a chisel and hammer. They went to sailors, soldiers and explorers. Home cooks had to wait for thinner cans, proper openers and cheap jars with a screw lid. Then, each autumn, farm kitchens filled with steam and rows of peaches. Appert did not know why heat worked. Louis Pasteur did: it kills the living things that spoil food. That idea also made town milk safe, and saved a great many babies. But tins fed empires as well as pantries. Meat from the grasslands of South America, boiled and packed by workers from all over the world, went to the trenches of two world wars.",
+        "es": "Nuestra historia de los inventos de todos los días cuenta cómo Nicolas Appert ganó en 1810 un premio por la comida sellada en vidrio, y cómo la lata llegó el mismo año en Londres. Las primeras latas eran de hierro grueso, cerradas a mano con soldadura, y la etiqueta de una pedía cortar la tapa con martillo y cincel. Eran para marinos, soldados y exploradores. Las cocinas de casa esperaron a que hubiera latas más finas, buenos abrelatas y frascos baratos con tapa de rosca. Entonces, cada otoño, las cocinas del campo se llenaron de vapor y de filas de duraznos. Appert no sabía por qué servía el calor. Louis Pasteur sí: mata a los seres vivos que echan a perder la comida. Esa idea también hizo segura la leche de las ciudades y salvó a muchísimos bebés. Pero las latas alimentaron imperios además de despensas. La carne de las llanuras de Sudamérica, hervida y envasada por obreros de todo el mundo, fue a las trincheras de dos guerras mundiales."
+      },
+      "camera": { "lon": -32, "lat": 9, "zoom": 1.17 },
+      "places": [
+        {
+          "id": "tin-opener",
+          "name": { "en": "Tin opener", "es": "Abrelatas" },
+          "at": [-73.0515, 41.5582],
+          "cat": "kitchen",
+          "icon": "🥫",
+          "type": "invention",
+          "date": "1858",
+          "country": "USA",
+          "place": { "en": "Waterbury, Connecticut, United States", "es": "Waterbury, Connecticut, Estados Unidos" },
+          "by": { "en": "Ezra J. Warner", "es": "Ezra J. Warner" },
+          "text": {
+            "en": "Ezra Warner patented a hooked blade in January 1858, nearly fifty years after the tin. It was so fierce that grocers opened the tin before the customer took it home.",
+            "es": "Ezra Warner patentó una cuchilla curva en enero de 1858, casi cincuenta años después de la lata. Era tan peligrosa que los tenderos abrían la lata antes de que el cliente se la llevara."
+          },
+          "details": {
+            "en": "Before that soldiers used bayonets, pocket knives or a stone. In London Robert Yeates, a cutler, sold a claw-shaped opener from 1855. In 1870 William Lyman, also of Connecticut, added a wheel that rolls round the rim, and the two-handled kind that most kitchens know came in the 1920s. By then tins had thinner walls, and corned beef came with its own little key soldered to the side. The ring-pull, patented by Ermal Fraze in 1963, has nearly put the tool out of work.",
+            "es": "Antes los soldados usaban la bayoneta, la navaja o una piedra. En Londres, Robert Yeates, cuchillero, vendió desde 1855 un abrelatas en forma de garra. En 1870 William Lyman, también de Connecticut, le puso una rueda que gira por el borde, y el modelo de dos mangos que conocen casi todas las cocinas es de la década de 1920. Para entonces las latas eran más finas, y el corned beef traía su propia llavecita soldada al costado. El abrefácil de anillo, patentado por Ermal Fraze en 1963, casi dejó sin trabajo a la herramienta."
+          },
+          "wiki": { "en": "Can opener", "es": "Abrelatas" }
+        },
+        {
+          "id": "mason-jar",
+          "name": { "en": "Mason jar", "es": "Frasco Mason" },
+          "at": [-74.006, 40.7128],
+          "cat": "kitchen",
+          "icon": "🍑",
+          "type": "invention",
+          "date": "1858",
+          "country": "USA",
+          "place": { "en": "New York, United States", "es": "Nueva York, Estados Unidos" },
+          "by": { "en": "John Landis Mason", "es": "John Landis Mason" },
+          "text": {
+            "en": "John Landis Mason, a tinsmith, patented a glass jar with a threaded neck and screw lid at 26. A farm family could now bottle a summer's fruit, and use the jars again next year.",
+            "es": "John Landis Mason, hojalatero de 26 años, patentó un frasco de vidrio con cuello de rosca y tapa. Una familia del campo ya podía envasar la fruta del verano y usar los frascos otra vez al año siguiente."
+          },
+          "details": {
+            "en": "Mason sold his rights cheaply and died poor in 1902, while the Ball brothers of Indiana made a fortune from jars like his. In both world wars governments told citizens to can their vegetables, and women shared pressure canners in community halls. It is hot, exact work: beans or meat bottled with too little heat can grow the germ of botulism, which has no smell. Home canning came back in 2020, and for a few months the United States ran short of lids.",
+            "es": "Mason vendió sus derechos por poco y murió pobre en 1902, mientras los hermanos Ball, de Indiana, hacían una fortuna con frascos como el suyo. En las dos guerras mundiales, los gobiernos pidieron a la gente que envasara sus verduras, y las mujeres compartían ollas a presión en salones del barrio. Es un trabajo caluroso y exacto: los frijoles o la carne con poco calor pueden criar el germen del botulismo, que no huele. Las conservas caseras volvieron en 2020, y por unos meses faltaron tapas en Estados Unidos."
+          },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "Glass, a zinc or steel lid and a rubber ring", "es": "Vidrio, tapa de cinc o acero y un aro de goma" }
+            },
+            {
+              "label": { "en": "Lasts", "es": "Cuánto dura" },
+              "value": { "en": "The jar, for decades; the food, a year or more", "es": "El frasco, décadas; la comida, un año o más" }
+            }
+          ],
+          "wiki": { "en": "Mason jar", "es": "Tarro Mason" }
+        },
+        {
+          "id": "pasteur-heating",
+          "name": { "en": "Pasteurisation", "es": "Pasteurización" },
+          "at": [2.3446, 48.8422],
+          "cat": "kitchen",
+          "icon": "🥛",
+          "type": "invention",
+          "date": "1864",
+          "country": "FRA",
+          "place": { "en": "Paris, France", "es": "París, Francia" },
+          "by": { "en": "Louis Pasteur", "es": "Louis Pasteur" },
+          "text": {
+            "en": "Pasteur showed that living germs turn wine and milk sour, and that gentle heat, well below boiling, stops them. Heated milk later saved countless city babies.",
+            "es": "Pasteur mostró que unos gérmenes vivos agrian el vino y la leche, y que un calor suave, muy por debajo del hervor, los frena. La leche calentada salvó después a incontables bebés de las ciudades."
+          },
+          "details": {
+            "en": "Town milk in the 1800s came warm from cowsheds, thinned with water and sometimes whitened with chalk, and it carried tuberculosis and deadly diarrhoea. In New York the shop owner Nathan Straus, who had lost two children, opened depots of clean, heated milk for poor mothers in 1893, and deaths fell wherever they opened. Dairies fought the rules for years, saying that heat spoiled the taste. Chicago was the first big city to demand pasteurised milk, in 1908 to 1909.",
+            "es": "La leche de las ciudades del siglo XIX llegaba tibia de los establos, rebajada con agua y a veces blanqueada con tiza, y llevaba tuberculosis y diarreas mortales. En Nueva York, el comerciante Nathan Straus, que había perdido dos hijos, abrió en 1893 puestos de leche limpia y calentada para madres pobres, y las muertes bajaron donde los había. Las lecherías combatieron las normas durante años, diciendo que el calor arruinaba el sabor. Chicago fue la primera gran ciudad en exigir leche pasteurizada, en 1908-1909."
+          },
+          "wiki": { "en": "Pasteurization", "es": "Pasteurización" }
+        },
+        {
+          "id": "fray-bentos",
+          "name": { "en": "Fray Bentos, kitchen of the world", "es": "Fray Bentos, la cocina del mundo" },
+          "at": [-58.3336, -33.1178],
+          "cat": "kitchen",
+          "icon": "🥩",
+          "type": "place",
+          "date": "1865",
+          "until": "1979",
+          "country": "URY",
+          "place": { "en": "Fray Bentos, Uruguay", "es": "Fray Bentos, Uruguay" },
+          "text": {
+            "en": "A meat works on the Uruguay River that boiled down whole herds into meat extract and corned beef. People from more than 55 countries worked there, and its tins fed soldiers of both world wars.",
+            "es": "Un frigorífico sobre el río Uruguay que convertía manadas enteras en extracto de carne y corned beef. Trabajó allí gente de más de 55 países, y sus latas alimentaron a soldados de las dos guerras mundiales."
+          },
+          "details": {
+            "en": "The German chemist Justus von Liebig had a recipe for beef extract but in Europe meat was too dear. In Uruguay cattle were killed for their hides and the meat was left to rot. The factory, opened in 1865, sold the brown paste as strength in a jar, and later as Oxo cubes. In busy years it killed over a thousand animals a day. Nothing was wasted, the workers said, but the moo. It closed in 1979; the works, the offices and the workers' houses are now a World Heritage site.",
+            "es": "El químico alemán Justus von Liebig tenía una receta de extracto de carne, pero en Europa la carne era muy cara. En Uruguay se mataba el ganado por el cuero y la carne se pudría en el campo. La fábrica, abierta en 1865, vendía la pasta oscura como fuerza en un frasco, y después como cubitos Oxo. En los años fuertes faenaba más de mil animales por día. Se aprovechaba todo, decían los obreros, menos el mugido. Cerró en 1979; la planta, las oficinas y las casas de los obreros son hoy Patrimonio Mundial."
+          },
+          "wiki": { "en": "Liebig's Extract of Meat Company", "es": "Paisaje industrial Fray Bentos" },
+          "whs": 1464
+        }
+      ]
+    },
+    {
+      "date": "1926",
+      "title": { "en": "The kitchen as a machine", "es": "La cocina como máquina" },
+      "text": {
+        "en": "An architect who says she had never cooked plans a kitchen like a ship's galley, with everything in reach. Ten thousand are built in Frankfurt. Soviet planners want no home kitchens at all.",
+        "es": "Una arquitecta que decía no haber cocinado nunca diseña una cocina como la de un barco, con todo a mano. En Fráncfort se construyen diez mil. Los planificadores soviéticos no quieren ninguna cocina en casa."
+      },
+      "details": {
+        "en": "After the First World War fewer people had servants and many women had paid jobs, so somebody noticed how badly kitchens were arranged. In the United States Christine Frederick and Lillian Gilbreth counted steps with a stopwatch, as engineers did in factories. In Frankfurt Margarete Schütte-Lihotzky turned the same idea into a room of about 1.9 by 3.4 metres for the city's new flats for workers: sink, stove, worktop and labelled drawers in one short walk. Nearly every fitted kitchen since is its descendant. Not everyone was happy. The room was too small for two, so it fixed the idea that one woman cooks alone; tenants missed eating by the stove. Others asked a bolder question: why should every home cook at all? Soviet cities built factory kitchens with canteens to free women from the pot. The queues were long and the soup was thin, but the question has not gone away.",
+        "es": "Tras la Primera Guerra Mundial menos gente tenía criadas y muchas mujeres trabajaban fuera, y alguien notó lo mal ordenadas que estaban las cocinas. En Estados Unidos, Christine Frederick y Lillian Gilbreth contaron pasos con un cronómetro, como los ingenieros en las fábricas. En Fráncfort, Margarete Schütte-Lihotzky convirtió la misma idea en un cuarto de unos 1,9 por 3,4 metros para los nuevos departamentos obreros: pileta, cocina, mesada y cajones con etiqueta en un recorrido corto. Casi todas las cocinas integrales descienden de ella. No todos quedaron contentos. No cabían dos personas, y así se fijó la idea de que una mujer cocina sola; los inquilinos extrañaban comer junto al fuego. Otros hicieron una pregunta más audaz: ¿por qué tiene que cocinar cada casa? Las ciudades soviéticas levantaron fábricas-cocina con comedores para liberar a las mujeres de la olla. Las filas eran largas y la sopa aguada, pero la pregunta sigue en pie."
+      },
+      "camera": { "lon": -15.5, "lat": 45, "zoom": 1.3 },
+      "places": [
+        {
+          "id": "frankfurt-kitchen",
+          "name": { "en": "Frankfurt kitchen", "es": "La cocina de Fráncfort" },
+          "at": [8.6297, 50.1557],
+          "cat": "kitchen",
+          "icon": "📐",
+          "type": "invention",
+          "date": "1926",
+          "country": "DEU",
+          "place": { "en": "Römerstadt, Frankfurt, Germany", "es": "Römerstadt, Fráncfort, Alemania" },
+          "by": { "en": "Margarete Schütte-Lihotzky", "es": "Margarete Schütte-Lihotzky" },
+          "text": {
+            "en": "A fitted kitchen of about six square metres, built into some 10,000 city flats from 1926. Blue paint, because flies were thought to avoid it, and metal drawers that pour like jugs.",
+            "es": "Una cocina integral de unos seis metros cuadrados, puesta en unos 10 000 departamentos municipales desde 1926. Pintura azul, porque se creía que espantaba las moscas, y cajones de metal que vierten como jarras."
+          },
+          "details": {
+            "en": "The designer timed each task and studied the galleys of railway dining cars. She put in a swivel stool, a lamp on a rail, a fold-down ironing board, a gutter in the worktop for peelings and an oak bin for flour, since tannin keeps worms away. A sliding door let the cook watch the children in the living room. The cost went on the rent. Many were ripped out in the 1960s and 1970s. Museums in London, New York and Vienna now collect them.",
+            "es": "La diseñadora cronometró cada tarea y estudió las cocinas de los vagones comedor del tren. Puso un taburete giratorio, una lámpara sobre riel, una tabla de planchar plegable, una canaleta en la mesada para las cáscaras y un cajón de roble para la harina, porque el tanino aleja los gusanos. Una puerta corrediza dejaba ver a los niños en la sala. El costo se sumaba al alquiler. Muchas se arrancaron en las décadas de 1960 y 1970. Hoy las coleccionan museos de Londres, Nueva York y Viena."
+          },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "Painted wood, tiles, aluminium drawers", "es": "Madera pintada, azulejos, cajones de aluminio" }
+            },
+            { "label": { "en": "Size", "es": "Tamaño" }, "value": { "en": "About 1.9 by 3.4 metres", "es": "Unos 1,9 por 3,4 metros" } }
+          ],
+          "wiki": { "en": "Frankfurt kitchen", "es": "Cocina de Fráncfort" }
+        },
+        {
+          "id": "margarete-schutte-lihotzky",
+          "name": { "en": "Margarete Schütte-Lihotzky", "es": "Margarete Schütte-Lihotzky" },
+          "at": [16.3738, 48.2082],
+          "cat": "person",
+          "type": "person",
+          "date": "1926",
+          "life": ["1897-01-23", "2000-01-18"],
+          "country": "AUT",
+          "place": { "en": "Vienna, Austria", "es": "Viena, Austria" },
+          "text": {
+            "en": "One of Austria's first women architects. She designed kindergartens, workers' flats and the famous kitchen, joined the resistance to the Nazis and spent four years in prison.",
+            "es": "Una de las primeras arquitectas de Austria. Diseñó jardines de infancia, viviendas obreras y la famosa cocina, se unió a la resistencia contra los nazis y pasó cuatro años presa."
+          },
+          "details": {
+            "en": "She worked in Frankfurt, the Soviet Union and Turkey. In December 1940 she went back to Vienna to carry messages for the Communist resistance; the Gestapo arrested her within weeks, and she escaped a death sentence. After the war Austria gave her few public jobs because of her politics. She grew tired of being asked about one room out of a long life's work, and said late in life that she would never have built that kitchen had she known. She died five days before her 103rd birthday.",
+            "es": "Trabajó en Fráncfort, la Unión Soviética y Turquía. En diciembre de 1940 volvió a Viena para llevar mensajes de la resistencia comunista; la Gestapo la detuvo a las pocas semanas, y se salvó de una condena a muerte. Tras la guerra, Austria le dio pocos encargos públicos por sus ideas. Se cansó de que le preguntaran por un solo cuarto de una larga vida de trabajo, y ya mayor decía que, de haberlo sabido, nunca habría hecho esa cocina. Murió cinco días antes de cumplir 103 años."
+          },
+          "wiki": { "en": "Margarete Schütte-Lihotzky", "es": "Margarete Schütte-Lihotzky" }
+        },
+        {
+          "id": "lillian-gilbreth",
+          "name": { "en": "Lillian Gilbreth", "es": "Lillian Gilbreth" },
+          "at": [-74.209, 40.8259],
+          "cat": "person",
+          "type": "person",
+          "date": "1929",
+          "life": ["1878-05-24", "1972-01-02"],
+          "country": "USA",
+          "place": { "en": "Montclair, New Jersey, United States", "es": "Montclair, Nueva Jersey, Estados Unidos" },
+          "text": {
+            "en": "An engineer, psychologist and mother of twelve who studied movement in factories and then at the stove. Shelves in the fridge door and the pedal bin are credited to her.",
+            "es": "Ingeniera, psicóloga y madre de doce hijos que estudió los movimientos en las fábricas y después junto a la cocina. Se le atribuyen los estantes en la puerta del refrigerador y el basurero de pedal."
+          },
+          "details": {
+            "en": "When her husband and partner Frank died in 1924, factories would not hire a woman alone, so she turned to homes. She filmed women baking a cake and moved the furniture until the walking all but vanished. She asked thousands of women their height to find the best level for a sink. Her idea of putting stove, sink and cold store close together became the 'work triangle' of kitchen books. She herself, her children wrote, hardly cooked; a handyman did.",
+            "es": "Cuando murió su esposo y socio Frank, en 1924, las fábricas no contrataban a una mujer sola, así que se dedicó a las casas. Filmó a mujeres haciendo un pastel y movió los muebles hasta que casi no hubo que caminar. Preguntó su altura a miles de mujeres para saber a qué nivel poner la pileta. Su idea de juntar la cocina, la pileta y el refrigerador se volvió el «triángulo de trabajo» de los manuales. Ella misma, contaron sus hijos, casi no cocinaba; lo hacía un empleado."
+          },
+          "wiki": { "en": "Lillian Moller Gilbreth", "es": "Lillian Moller Gilbreth" }
+        },
+        {
+          "id": "samara-factory-kitchen",
+          "name": { "en": "Factory kitchen of Samara", "es": "La fábrica-cocina de Samara" },
+          "at": [50.17, 53.216],
+          "cat": "kitchen",
+          "icon": "🏭",
+          "type": "structure",
+          "date": "1932",
+          "country": "RUS",
+          "place": { "en": "Samara, Russia", "es": "Samara, Rusia" },
+          "by": { "en": "Yekaterina Maksimova", "es": "Yekaterina Maksímova" },
+          "text": {
+            "en": "A canteen shaped, from above, like a hammer and sickle, designed by the architect Yekaterina Maksimova. Meals were cooked in the hammer and travelled by conveyor to diners in the sickle.",
+            "es": "Un comedor que, visto desde arriba, tiene forma de hoz y martillo, obra de la arquitecta Yekaterina Maksímova. Se cocinaba en el martillo, y los platos iban por cinta a los comensales de la hoz."
+          },
+          "details": {
+            "en": "It fed the workers of a munitions plant, thousands of meals a day, and it had a gym, a library and a post for free medical help. The first kitchen of the kind opened in Ivanovo in 1925. The slogan was 'Down with kitchen slavery!'. In practice women staffed most of these places, families found the food dull, and by the late 1930s the state was praising home cooking again. The building fell into decay, was saved by local campaigners and reopened in 2024 as a branch of the Tretyakov Gallery.",
+            "es": "Daba miles de comidas al día a los obreros de una fábrica de municiones, y tenía gimnasio, biblioteca y un puesto de atención médica gratuita. La primera cocina de este tipo abrió en Ivánovo en 1925. La consigna era «¡Abajo la esclavitud de la cocina!». En la práctica, casi todo el personal eran mujeres, a las familias la comida les parecía sosa, y a fines de la década de 1930 el Estado volvía a elogiar la cocina casera. El edificio cayó en ruina, lo salvaron los vecinos y reabrió en 2024 como sede de la Galería Tretiakov."
+          },
+          "wiki": { "en": "Factory-kitchen", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1927",
+      "title": { "en": "Cold in a box at home", "es": "El frío en una caja en casa" },
+      "text": {
+        "en": "First a man brings ice up the stairs; then a white box makes its own cold. In Labrador, Inuit skill teaches Birdseye to freeze fish, and in Nigeria two clay pots do the job without a plug.",
+        "es": "Primero un hombre sube el hielo por la escalera; después una caja blanca hace su propio frío. En Labrador, el saber inuit enseña a Birdseye a congelar pescado, y en Nigeria bastan dos ollas de barro."
+      },
+      "details": {
+        "en": "Winter food used to live in cellars, wells, caves and ice houses. From the 1800s families in American and European cities kept a wooden icebox lined with zinc, and a card in the window told the iceman how many pounds to carry up. The drip tray was always overflowing. The electric fridge of the 1920s cost as much as a car at first and leaked poisonous gas when it broke. Then it became ordinary, and it changed shopping, cooking and work: one big trip a week, leftovers, ice cubes, cold milk. In the United States nearly every home had one by the 1950s; in much of Asia and Latin America they spread from the 1970s and 1980s on; in many African villages they are still rare. Freezers followed, then plastic boxes with tight lids. Clay pots, wet sand and shade did part of the same work all along.",
+        "es": "La comida del invierno vivía antes en sótanos, pozos, cuevas y casas de hielo. Desde el siglo XIX, las familias de ciudades de América y Europa tenían un mueble de madera forrado de cinc, y un cartel en la ventana le decía al repartidor cuántas libras de hielo subir. La bandeja del agua siempre se desbordaba. El refrigerador eléctrico de la década de 1920 costaba al principio como un auto y, si se rompía, soltaba gases tóxicos. Luego se volvió normal y cambió las compras, la cocina y el trabajo: un viaje grande por semana, sobras, cubos de hielo, leche fría. En Estados Unidos casi todas las casas tenían uno en la década de 1950; en gran parte de Asia y América Latina se extendió desde las de 1970 y 1980; en muchas aldeas de África todavía es raro. Siguieron los congeladores y las cajas de plástico con tapa. Las ollas de barro, la arena mojada y la sombra hicieron siempre parte del mismo trabajo."
+      },
+      "camera": { "lon": -33.5, "lat": 25, "zoom": 1.29 },
+      "places": [
+        {
+          "id": "clarence-birdseye",
+          "name": { "en": "Clarence Birdseye", "es": "Clarence Birdseye" },
+          "at": [-57.02, 53.7],
+          "cat": "person",
+          "icon": "❄️",
+          "type": "person",
+          "date": "1912",
+          "life": ["1886-12-09", "1956-10-07"],
+          "country": "CAN",
+          "place": { "en": "Sandwich Bay, Labrador, Canada", "es": "Bahía Sandwich, Labrador, Canadá" },
+          "text": {
+            "en": "A New Yorker trading furs in Labrador saw that fish caught by Inuit froze at once in the wind and tasted fresh months later. He built machines that froze food as fast.",
+            "es": "Un neoyorquino que comerciaba pieles en Labrador vio que el pescado de los inuit se congelaba al instante con el viento y meses después sabía fresco. Construyó máquinas que congelaban igual de rápido."
+          },
+          "details": {
+            "en": "The secret is speed. Slow freezing makes big ice crystals that tear the flesh, and it thaws to mush. Birdseye pressed packets of fish between very cold metal plates in Gloucester, Massachusetts, from the mid-1920s, and sold the business in 1929 for 22 million dollars. In March 1930 a few shops in Springfield offered the first frozen peas, spinach and meat. The Inuit, who had always known the method, got the credit in his stories but no share in the money.",
+            "es": "El secreto es la velocidad. Congelar despacio forma cristales grandes que rompen la carne, y al descongelarse queda blanda. Desde mediados de la década de 1920, Birdseye prensó paquetes de pescado entre placas de metal muy frías en Gloucester, Massachusetts, y en 1929 vendió el negocio por 22 millones de dólares. En marzo de 1930, unas tiendas de Springfield ofrecieron las primeras arvejas, espinacas y carnes congeladas. Los inuit, que conocían el método desde siempre, recibieron el mérito en sus relatos, pero nada del dinero."
+          },
+          "wiki": { "en": "Clarence Birdseye", "es": "Clarence Birdseye" }
+        },
+        {
+          "id": "monitor-top",
+          "name": { "en": "Monitor Top fridge", "es": "El refrigerador Monitor Top" },
+          "at": [-73.9396, 42.8142],
+          "cat": "kitchen",
+          "icon": "🧊",
+          "type": "invention",
+          "date": "1927",
+          "country": "USA",
+          "place": { "en": "Schenectady, New York, United States", "es": "Schenectady, Nueva York, Estados Unidos" },
+          "text": {
+            "en": "General Electric's steel fridge with its motor in a round drum on top. It cost about 300 dollars, a fortune for most, and still sold more than a million, because it rarely broke.",
+            "es": "El refrigerador de acero de General Electric, con el motor en un tambor redondo arriba. Costaba unos 300 dólares, una fortuna para la mayoría, y aun así vendió más de un millón, porque casi no se rompía."
+          },
+          "details": {
+            "en": "Its name came from the gun turret of the warship Monitor. Earlier home fridges had their machinery in the cellar and belts that wore out. This one was sealed for life. It cooled with sulphur dioxide or methyl formate, which stink or poison if they escape. Makers changed in the 1930s to Freon, safe in the kitchen but, as chemists found in 1974, harmful to the ozone layer high above. Those gases were banned from 1987 on, and today's fridges mostly run on a little butane or similar gases.",
+            "es": "Su nombre venía de la torreta del buque de guerra Monitor. Los refrigeradores anteriores tenían la maquinaria en el sótano y correas que se gastaban. Este estaba sellado de por vida. Enfriaba con dióxido de azufre o formiato de metilo, que apestan o envenenan si se escapan. En la década de 1930 los fabricantes pasaron al freón, seguro en la cocina pero dañino, como hallaron unos químicos en 1974, para la capa de ozono. Esos gases se fueron prohibiendo desde 1987, y los refrigeradores de hoy usan sobre todo un poco de butano o gases parecidos."
+          },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "Sheet steel, porcelain enamel, a sealed motor", "es": "Chapa de acero, esmalte y un motor sellado" }
+            },
+            { "label": { "en": "Cost", "es": "Costo" }, "value": { "en": "About 300 dollars in 1927", "es": "Unos 300 dólares en 1927" } }
+          ],
+          "wiki": { "en": "Refrigerator", "es": "Refrigerador" }
+        },
+        {
+          "id": "tupperware",
+          "name": { "en": "Tupperware", "es": "Tupperware" },
+          "at": [-81.4076, 28.292],
+          "cat": "kitchen",
+          "icon": "🥡",
+          "type": "invention",
+          "date": "1946",
+          "country": "USA",
+          "place": { "en": "Kissimmee, Florida, United States", "es": "Kissimmee, Florida, Estados Unidos" },
+          "by": { "en": "Earl Tupper and Brownie Wise", "es": "Earl Tupper y Brownie Wise" },
+          "text": {
+            "en": "Plastic boxes with an airtight 'burp'. They sold badly in shops until Brownie Wise, a single mother, sold them at parties in living rooms, by women to women.",
+            "es": "Cajas de plástico con una tapa hermética que «eructa». Se vendían mal en las tiendas hasta que Brownie Wise, madre sola, las vendió en fiestas en la sala de casa, de mujer a mujer."
+          },
+          "details": {
+            "en": "Earl Tupper, a chemist, made the boxes from a waxy waste of oil refining. In 1951 he took them out of the shops and put Wise in charge of home parties. She was on the cover of Business Week in 1954, the first woman there. For many housewives it was the first money of their own. In 1958 Tupper fired her with one year's pay and had her name cut from the company's history. Parties spread to Japan, Mexico and Indonesia. The company filed for bankruptcy in September 2024.",
+            "es": "Earl Tupper, químico, hizo las cajas con un residuo ceroso del petróleo. En 1951 las sacó de las tiendas y puso a Wise al frente de las fiestas. En 1954 ella salió en la tapa de Business Week, la primera mujer en lograrlo. Para muchas amas de casa fue el primer dinero propio. En 1958 Tupper la despidió con un año de sueldo y borró su nombre de la historia de la empresa. Las fiestas llegaron a Japón, México e Indonesia. La compañía se declaró en quiebra en septiembre de 2024."
+          },
+          "wiki": { "en": "Tupperware", "es": "Tupperware" }
+        },
+        {
+          "id": "pot-in-pot",
+          "name": { "en": "Pot-in-pot cooler", "es": "El refrigerador de dos ollas" },
+          "at": [9.3392, 11.7562],
+          "cat": "kitchen",
+          "icon": "🏺",
+          "type": "invention",
+          "date": "1995",
+          "country": "NGA",
+          "place": { "en": "Jigawa State, Nigeria", "es": "Estado de Jigawa, Nigeria" },
+          "text": {
+            "en": "A clay pot inside a larger one with wet sand between them. As the water evaporates, the inside cools. The teacher Mohammed Bah Abba gave out thousands to farmers from 1995 on.",
+            "es": "Una olla de barro dentro de otra más grande, con arena mojada en el medio. Al evaporarse el agua, el interior se enfría. El maestro Mohammed Bah Abba repartió miles entre campesinos desde 1995."
+          },
+          "details": {
+            "en": "Porous jars have kept water cool in Egypt, India and Spain for thousands of years. Bah Abba came from a family of potters and saw that spinach wilted in a day in the northern heat, so girls had to hawk it at once instead of going to school. In his pots tomatoes and peppers kept for about three weeks. Local potters made them for less than two dollars a pair. It works only in dry air, and it needs watering twice a day, but it never has a power cut.",
+            "es": "Las tinajas porosas enfrían el agua en Egipto, la India y España desde hace miles de años. Bah Abba venía de una familia de alfareros y veía que la espinaca se marchitaba en un día con el calor del norte, y que las niñas tenían que salir a venderla en vez de ir a la escuela. En sus ollas, los tomates y los pimientos duraban unas tres semanas. Los alfareros del lugar las hacían por menos de dos dólares el par. Solo sirve con aire seco y hay que mojarla dos veces al día, pero nunca se le corta la luz."
+          },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "Two clay pots, sand, water, a wet cloth", "es": "Dos ollas de barro, arena, agua, un paño mojado" }
+            },
+            {
+              "label": { "en": "Cost", "es": "Costo" },
+              "value": { "en": "Under two dollars a pair around 2000", "es": "Menos de dos dólares el par hacia el año 2000" }
+            }
+          ],
+          "wiki": { "en": "Pot-in-pot refrigerator", "es": "Refrigerador pot-in-pot" }
+        }
+      ]
+    },
+    {
+      "date": "1959",
+      "title": { "en": "Quick food and a quarrel", "es": "Comida rápida y una discusión" },
+      "text": {
+        "en": "Rice that cooks itself, noodles in minutes, dinner on a tray. In Moscow, in a model American kitchen, Nixon and Khrushchev argue over whose washing machine frees women.",
+        "es": "Arroz que se cocina solo, fideos en minutos, cena en bandeja. En Moscú, en una cocina modelo estadounidense, Nixon y Jrushchov discuten qué lavarropas libera a las mujeres."
+      },
+      "details": {
+        "en": "In the 1950s the kitchen became a promise. New flats in Tokyo, São Paulo, Stockholm and Detroit came with an electric socket, and industry had something to plug into it. Some of the new things truly gave time back. Before the electric rice cooker, someone in every Japanese home got up before dawn to light the fire and watch the pot. The pressure cooker did the same for beans and lentils in India, Mexico and Brazil, where its hiss is still the sound of late morning. Other novelties saved minutes and sold salt. And time saved was often spent on higher standards: cleaner floors, more varied dinners. Politicians joined in. When Vice-President Nixon praised labour-saving kitchens, Khrushchev replied that American houses were built to last only twenty years, and asked whether there was a machine to push food down your throat. Neither man asked who would be standing at the stove.",
+        "es": "En la década de 1950 la cocina se volvió una promesa. Los departamentos nuevos de Tokio, São Paulo, Estocolmo y Detroit venían con enchufe, y la industria tenía qué enchufarle. Algunas novedades devolvieron tiempo de verdad. Antes de la arrocera eléctrica, en cada casa japonesa alguien se levantaba antes del alba para encender el fuego y cuidar la olla. La olla a presión hizo lo mismo con los frijoles y las lentejas en la India, México y Brasil, donde su silbido todavía es el sonido de media mañana. Otras novedades ahorraban minutos y vendían sal. Y el tiempo ganado se iba a menudo en exigencias más altas: pisos más limpios, cenas más variadas. Los políticos se metieron también. Cuando el vicepresidente Nixon elogió las cocinas que ahorran trabajo, Jrushchov contestó que las casas estadounidenses se hacían para durar solo veinte años y preguntó si había una máquina para empujar la comida por la garganta. Ninguno preguntó quién estaría parado frente a la cocina."
+      },
+      "camera": { "lon": 162.5, "lat": 45, "zoom": 1 },
+      "places": [
+        {
+          "id": "kitchen-debate",
+          "name": { "en": "The kitchen debate", "es": "El debate de la cocina" },
+          "at": [37.6766, 55.7986],
+          "cat": "event",
+          "icon": "🗣️",
+          "type": "event",
+          "date": "1959-07-24",
+          "country": "RUS",
+          "place": { "en": "Sokolniki Park, Moscow, Russia", "es": "Parque Sokólniki, Moscú, Rusia" },
+          "text": {
+            "en": "At a US exhibition on 24 July 1959, Richard Nixon and Nikita Khrushchev argued about communism and capitalism beside a lemon-yellow General Electric kitchen.",
+            "es": "En una exposición de Estados Unidos, el 24 de julio de 1959, Richard Nixon y Nikita Jrushchov discutieron sobre comunismo y capitalismo junto a una cocina General Electric amarillo limón."
+          },
+          "wiki": { "en": "Kitchen Debate", "es": "Debate de cocina" }
+        },
+        {
+          "id": "rice-cooker",
+          "name": { "en": "Electric rice cooker", "es": "Arrocera eléctrica" },
+          "at": [139.7454, 35.6187],
+          "cat": "kitchen",
+          "icon": "🍚",
+          "type": "invention",
+          "date": "1955",
+          "country": "JPN",
+          "place": { "en": "Tokyo, Japan", "es": "Tokio, Japón" },
+          "by": { "en": "Yoshitada and Fumiko Minami, for Toshiba", "es": "Yoshitada y Fumiko Minami, para Toshiba" },
+          "text": {
+            "en": "Toshiba's cooker went on sale in December 1955. Fumiko Minami tested it at home for over two years, cooking pot after pot until it worked in cold, heat and wind.",
+            "es": "La arrocera de Toshiba salió a la venta en diciembre de 1955. Fumiko Minami la probó en casa durante más de dos años, olla tras olla, hasta que funcionó con frío, calor y viento."
+          },
+          "details": {
+            "en": "Her husband Yoshitada ran a small workshop and mortgaged the house to pay for the trials. Their trick was a double pot: water in the outer pot boiled away in about twenty minutes, the temperature jumped and a metal strip bent and cut the current. The rice was done, and nobody had to watch. Shops thought that sleeping past dawn was lazy; Toshiba sold it through electricity companies in the villages instead. Within a few years about half of Japan's homes had one.",
+            "es": "Su esposo, Yoshitada, tenía un taller chico e hipotecó la casa para pagar las pruebas. El truco era una olla doble: el agua de la olla de afuera se evaporaba en unos veinte minutos, la temperatura saltaba y una lámina de metal se doblaba y cortaba la corriente. El arroz estaba listo y nadie tenía que vigilarlo. En las tiendas pensaban que dormir después del alba era de perezosas; Toshiba la vendió en las aldeas con las compañías eléctricas. En pocos años, cerca de la mitad de las casas japonesas tenía una."
+          },
+          "wiki": { "en": "Rice cooker", "es": "Arrocera" }
+        },
+        {
+          "id": "instant-noodles",
+          "name": { "en": "Instant noodles", "es": "Fideos instantáneos" },
+          "at": [135.4267, 34.8183],
+          "cat": "kitchen",
+          "icon": "🍜",
+          "type": "invention",
+          "date": "1958-08-25",
+          "country": "JPN",
+          "place": { "en": "Ikeda, Osaka, Japan", "es": "Ikeda, Osaka, Japón" },
+          "by": { "en": "Momofuku Ando", "es": "Momofuku Ando" },
+          "text": {
+            "en": "Momofuku Ando flash-fried noodles in his garden shed so that hot water brings them back in minutes. The world ate about 124 billion servings in 2025.",
+            "es": "Momofuku Ando frio fideos en el cobertizo de su jardín para que el agua caliente los reviva en minutos. En 2025 el mundo comió unos 124 000 millones de porciones."
+          },
+          "details": {
+            "en": "Ando, born in Taiwan under Japanese rule, remembered the long queues for a bowl of soup in bombed Osaka. Our story of everyday inventions tells how he did it. At first the packets cost more than fresh noodles. Now they are the cheapest hot meal in the shop, for students, night workers, soldiers and prisoners, who even trade with them. Every country seasons its own: Indonesia with fried shallots, Mexico with lime and chilli, Nigeria with peppers and an egg.",
+            "es": "Ando, nacido en Taiwán bajo dominio japonés, recordaba las largas filas por un plato de sopa en la Osaka bombardeada. Nuestra historia de los inventos de todos los días cuenta cómo lo hizo. Al principio los paquetes costaban más que los fideos frescos. Hoy son la comida caliente más barata de la tienda, para estudiantes, trabajadores nocturnos, soldados y presos, que hasta los usan como moneda. Cada país los condimenta a su modo: Indonesia con chalotas fritas, México con limón y chile, Nigeria con pimientos y huevo."
+          },
+          "wiki": { "en": "Instant noodles", "es": "Fideos instantáneos" }
+        },
+        {
+          "id": "tv-dinner",
+          "name": { "en": "TV dinner", "es": "La cena de televisión" },
+          "at": [-95.9345, 41.2565],
+          "cat": "kitchen",
+          "icon": "📺",
+          "type": "dish",
+          "date": "1954",
+          "country": "USA",
+          "place": { "en": "Omaha, Nebraska, United States", "es": "Omaha, Nebraska, Estados Unidos" },
+          "text": {
+            "en": "Turkey, peas and sweet potato in a tray with three hollows, straight from freezer to oven. Swanson sold about ten million in the first full year.",
+            "es": "Pavo, arvejas y camote en una bandeja con tres huecos, del congelador al horno. Swanson vendió unos diez millones en el primer año completo."
+          },
+          "details": {
+            "en": "Who had the idea is disputed: the salesman Gerry Thomas told a good story about 260 tons of unsold turkey in a railway car, but others in the firm denied it. Frozen meals on trays had been served on aircraft before. The bacteriologist Betty Cronin did the hard part: getting the chicken, the potatoes and the vegetables ready at the same moment, and safe. Some husbands wrote to complain that they missed their wives' cooking.",
+            "es": "Quién tuvo la idea está en disputa: el vendedor Gerry Thomas contaba una buena historia de 260 toneladas de pavo sin vender en un vagón de tren, pero otros en la empresa la negaron. En los aviones ya se habían servido comidas congeladas en bandeja. La bacterióloga Betty Cronin hizo lo difícil: que el pollo, las papas y las verduras estuvieran listos al mismo tiempo, y sin riesgo. Algunos maridos escribieron para quejarse de que extrañaban la comida de su esposa."
+          },
+          "wiki": { "en": "TV dinner", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "2020-07-01",
+      "title": { "en": "Someone else is cooking", "es": "Cocina otra persona" },
+      "text": {
+        "en": "Street stalls, lunch carriers, soup pots run by neighbours, and riders sent by an app. In Brazil the riders switch off their phones and strike for better pay and safety.",
+        "es": "Puestos callejeros, repartidores de almuerzos, ollas del barrio y motociclistas mandados por una aplicación. En Brasil los repartidores apagan el teléfono y hacen huelga por mejor paga y seguridad."
+      },
+      "details": {
+        "en": "Buying dinner is not a modern vice; Pompeii and Kaifeng did it. In much of Asia, Africa and Latin America the street is the kitchen of working people, and most of its cooks are women who live on the day's takings. Cities have treated them as dirt, as colour for tourists or, at best, as citizens with a trade. Singapore moved its street cooks into covered centres with taps and drains, and UNESCO now lists the culture that grew there. In Lima, when work stopped, neighbours put their food in one big pot. The newest cook is the one you never see: a kitchen with no dining room, reached only through a phone. The app sets the price, the rider supplies the motorbike, the fuel and the risk. During the pandemic of 2020 riders were called heroes. On 1 July thousands of them stopped to ask for more than applause.",
+        "es": "Comprar la cena no es un vicio moderno: ya lo hacían Pompeya y Kaifeng. En buena parte de Asia, África y América Latina, la calle es la cocina de quienes trabajan, y casi todas sus cocineras son mujeres que viven de lo que venden en el día. Las ciudades las han tratado como suciedad, como color para turistas o, en el mejor caso, como ciudadanas con un oficio. Singapur llevó a sus cocineros a centros techados con agua y desagües, y la UNESCO reconoce hoy la cultura que creció allí. En Lima, cuando se cortó el trabajo, los vecinos juntaron la comida en una sola olla. El cocinero más nuevo es el que nunca se ve: una cocina sin comedor, a la que solo se llega por el teléfono. La aplicación pone el precio; el repartidor pone la moto, la nafta y el riesgo. En la pandemia de 2020 los llamaron héroes. El 1 de julio, miles pararon para pedir algo más que aplausos."
+      },
+      "camera": { "lon": 33, "lat": -21, "zoom": 1 },
+      "places": [
+        {
+          "id": "dabbawalas",
+          "name": { "en": "Dabbawalas of Mumbai", "es": "Los dabbawalas de Bombay" },
+          "at": [72.8274, 18.9353],
+          "cat": "kitchen",
+          "icon": "🍱",
+          "type": "institution",
+          "date": "1890",
+          "country": "IND",
+          "place": { "en": "Churchgate, Mumbai, India", "es": "Churchgate, Bombay, India" },
+          "text": {
+            "en": "Men in white caps carry home-cooked lunches from suburban kitchens to office desks by bicycle, train and cart, and bring the empty tins back. A code of paint marks keeps them in order.",
+            "es": "Hombres de gorra blanca llevan almuerzos caseros de las cocinas de los suburbios a las oficinas, en bicicleta, tren y carro, y devuelven las viandas vacías. Un código de marcas de pintura evita las confusiones."
+          },
+          "details": {
+            "en": "Mahadeo Havaji Bachche is said to have begun with about a hundred carriers in 1890, when clerks of every caste, faith and region wanted their own family's food. Most carriers come from villages near Pune, and share the earnings equally. Before the pandemic about 5,000 of them moved some 200,000 lunches a day. Working from home and food apps have cut deep: in 2025 their association spoke of about 1,500 men.",
+            "es": "Se cuenta que Mahadeo Havaji Bachche empezó con un centenar de repartidores en 1890, cuando empleados de todas las castas, religiones y regiones querían la comida de su casa. La mayoría viene de aldeas cercanas a Pune, y se reparten las ganancias por igual. Antes de la pandemia, unos 5000 llevaban cerca de 200 000 almuerzos al día. El trabajo en casa y las aplicaciones los golpearon mucho: en 2025 su asociación hablaba de unos 1500 hombres."
+          },
+          "wiki": { "en": "Dabbawala", "es": "Dabbawala" }
+        },
+        {
+          "id": "hawker-centres",
+          "name": { "en": "Hawker centres of Singapore", "es": "Los centros de puestos de Singapur" },
+          "at": [103.8448, 1.2803],
+          "cat": "kitchen",
+          "icon": "🍜",
+          "type": "place",
+          "date": "1971",
+          "country": "SGP",
+          "place": { "en": "Maxwell Food Centre, Singapore", "es": "Maxwell Food Centre, Singapur" },
+          "text": {
+            "en": "From the late 1960s the government registered street cooks and moved them off the pavements into roofed halls with water and drains. A hot meal is still cheap, and tables are shared.",
+            "es": "Desde fines de la década de 1960, el gobierno registró a los cocineros callejeros y los pasó de las veredas a salones techados con agua y desagües. Comer caliente sigue siendo barato, y las mesas se comparten."
+          },
+          "details": {
+            "en": "One stall makes one thing, often for a lifetime: chicken rice, laksa, roti prata, satay. Chinese, Malay and Indian cooks work side by side, and people 'chope' a seat by leaving a packet of tissues on it. UNESCO listed the culture in 2020. The worry is age. Many cooks are near sixty or older, the hours are hard and the kitchens are hot, and their children, whom the stall put through university, would rather do something else.",
+            "es": "Cada puesto hace una sola cosa, muchas veces durante toda la vida: arroz con pollo, laksa, roti prata, satay. Cocineros chinos, malayos e indios trabajan lado a lado, y la gente «reserva» asiento dejando un paquete de pañuelos. La UNESCO reconoció esta cultura en 2020. La preocupación es la edad. Muchos cocineros rondan los sesenta años o más, el horario es duro y las cocinas, calurosas, y sus hijos, que fueron a la universidad gracias al puesto, prefieren otra cosa."
+          },
+          "wiki": { "en": "Hawker centre", "es": "Centro de vendedores ambulantes" }
+        },
+        {
+          "id": "ollas-comunes-lima",
+          "name": { "en": "Common pots of Lima", "es": "Las ollas comunes de Lima" },
+          "at": [-76.9367, -12.213],
+          "cat": "kitchen",
+          "icon": "🍲",
+          "type": "institution",
+          "date": "1979",
+          "country": "PER",
+          "place": { "en": "Villa El Salvador and other districts, Lima, Peru", "es": "Villa El Salvador y otros distritos, Lima, Perú" },
+          "text": {
+            "en": "Women of Lima's new neighbourhoods have pooled money, wood and work since the late 1970s to cook for many families at once. In the pandemic of 2020 the common pots came back in their hundreds.",
+            "es": "Desde fines de la década de 1970, las mujeres de los barrios nuevos de Lima juntan dinero, leña y trabajo para cocinar para muchas familias a la vez. En la pandemia de 2020 las ollas comunes volvieron por cientos."
+          },
+          "details": {
+            "en": "Some became 'comedores populares', people's kitchens with a cooking rota, state rice and a small price per plate. In the crisis years around 1990 thousands of them kept the city fed. The women also learned to run meetings, keep accounts and face down officials. María Elena Moyano, a leader of the women's federation of Villa El Salvador, defended them against the Shining Path, which murdered her in 1992. Hillside pots still cook with firewood when there is no money for gas.",
+            "es": "Algunas se volvieron comedores populares, con turnos para cocinar, arroz del Estado y un precio chico por plato. En la crisis de alrededor de 1990, miles de ellos alimentaron a la ciudad. Las mujeres aprendieron también a dirigir asambleas, llevar cuentas y plantarse ante los funcionarios. María Elena Moyano, dirigente de la federación de mujeres de Villa El Salvador, los defendió de Sendero Luminoso, que la asesinó en 1992. En los cerros, las ollas todavía cocinan con leña cuando no hay plata para el gas."
+          },
+          "facts": [
+            {
+              "label": { "en": "Made by", "es": "Quién lo hace" },
+              "value": { "en": "Neighbours, nearly all women, in turns", "es": "Vecinas, casi siempre mujeres, por turnos" }
+            }
+          ],
+          "wiki": { "en": "Soup kitchen", "es": "Comedor popular" }
+        },
+        {
+          "id": "app-riders-brazil",
+          "name": { "en": "The app riders' strike", "es": "El paro de los repartidores" },
+          "at": [-46.6559, -23.5614],
+          "cat": "kitchen",
+          "icon": "🛵",
+          "type": "event",
+          "date": "2020-07-01",
+          "country": "BRA",
+          "place": { "en": "Avenida Paulista, São Paulo, Brazil", "es": "Avenida Paulista, São Paulo, Brasil" },
+          "text": {
+            "en": "On 1 July 2020 thousands of Brazilian delivery riders logged off their apps and rode through the cities. They asked for better pay per trip, insurance, masks and an end to sudden blocking.",
+            "es": "El 1 de julio de 2020, miles de repartidores brasileños cerraron la aplicación y recorrieron las ciudades en moto. Pedían mejor pago por viaje, seguro, mascarillas y el fin de los bloqueos sin aviso."
+          },
+          "details": {
+            "en": "They called it Breque dos Apps, 'the apps' brake'. One of the best known voices, Paulo 'Galo' Lima, made a point that stuck: riders carry food on their backs while they are hungry. In many countries the companies say that riders are independent; courts and parliaments disagree with each other. Spain in 2021 and the European Union in 2024 passed laws that presume many riders to be employees. Elsewhere they still pay for their own fuel, falls and rain.",
+            "es": "Lo llamaron Breque dos Apps, «el freno a las aplicaciones». Una de las voces más conocidas, Paulo «Galo» Lima, dijo algo que quedó: los repartidores llevan comida en la espalda mientras pasan hambre. En muchos países las empresas dicen que son independientes; tribunales y parlamentos no se ponen de acuerdo. España en 2021 y la Unión Europea en 2024 aprobaron leyes que presumen que muchos son empleados. En otras partes todavía pagan de su bolsillo la nafta, las caídas y la lluvia."
+          },
+          "wiki": { "en": "Online food ordering", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "2026",
+      "title": { "en": "Smoke, gas and unpaid hours", "es": "Humo, gas y horas sin pago" },
+      "text": {
+        "en": "About 2 billion people still cook on smoky fires, and the smoke kills about 2.9 million a year. Gas and electric rings spread, better in Asia than in Africa. Women do most of the work everywhere.",
+        "es": "Unos 2000 millones de personas todavía cocinan con fuegos que humean, y ese humo mata a unos 2,9 millones al año. El gas y la electricidad avanzan, más en Asia que en África. Las mujeres hacen casi todo."
+      },
+      "details": {
+        "en": "The number of people without clean cooking has fallen by about a billion since 2010, mostly because China, India, Indonesia and their neighbours moved to gas and electricity. In sub-Saharan Africa only 22 per cent of people cooked with clean fuels in 2024, and as the population grew, so did the number who breathe smoke: 997 million in Africa that year. The World Health Organization puts deaths from household smoke at 2.9 million in 2021, more than 309,000 of them children under five. The answers are known: gas, biogas from dung, electricity, better stoves. They cost money that poor families must find again every month. Time is the other bill. Women and girls spend about two and a half times as many hours as men on unpaid work at home, UN Women says. And homes throw away more food than shops and restaurants together.",
+        "es": "Desde 2010, unos 1000 millones de personas dejaron de cocinar con humo, sobre todo porque China, la India, Indonesia y sus vecinos pasaron al gas y a la electricidad. En África subsahariana solo el 22 % cocinaba con energía limpia en 2024 y, como la población creció, también creció el número de quienes respiran humo: 997 millones en África ese año. La Organización Mundial de la Salud calcula 2,9 millones de muertes por el humo del hogar en 2021, más de 309 000 de ellas de menores de cinco años. Las respuestas se conocen: gas, biogás de estiércol, electricidad, mejores estufas. Cuestan un dinero que las familias pobres tienen que encontrar otra vez cada mes. El tiempo es la otra cuenta. Las mujeres y las niñas dedican unas dos veces y media más horas que los hombres al trabajo no pagado en casa, dice ONU Mujeres. Y las casas tiran más comida que las tiendas y los restaurantes juntos."
+      },
+      "camera": { "lon": -9, "lat": 42, "zoom": 1 },
+      "control": {
+        "smoke": ["AGO", "BEN", "BWA", "BFA", "BDI", "CMR", "CAF", "TCD", "COG", "COD", "CIV", "DJI", "GNQ", "ERI", "ETH", "SWZ", "GAB", "GMB", "GHA", "GIN", "GNB", "KEN", "LSO", "LBR", "MDG", "MWI", "MLI", "MRT", "MOZ", "NAM", "NER", "NGA", "RWA", "SEN", "SLE", "SOM", "ZAF", "SSD", "TZA", "TGO", "UGA", "ZMB", "ZWE"]
+      },
+      "places": [
+        {
+          "id": "three-stone-fire",
+          "name": { "en": "Three-stone fire", "es": "El fuego de tres piedras" },
+          "at": [33.7741, -13.9626],
+          "cat": "kitchen",
+          "icon": "🔥",
+          "type": "invention",
+          "date": "2024",
+          "country": "MWI",
+          "place": { "en": "Rural Malawi", "es": "Zonas rurales de Malaui" },
+          "text": {
+            "en": "The cheapest stove there is: three stones, a pot and wood. It is still the main one for hundreds of millions of families, and most of its heat misses the pot.",
+            "es": "La cocina más barata que existe: tres piedras, una olla y leña. Todavía es la principal para cientos de millones de familias, y casi todo su calor no llega a la olla."
+          },
+          "details": {
+            "en": "Wood has to be found, cut and carried on the head, often for hours, and girls miss school for it. Indoors the smoke stings the eyes, blackens the roof and gets into the lungs of whoever stirs the pot and of the baby on her back. People know this well. They keep the fire because it is free, because it warms and lights the room, dries the maize hung above it and takes any size of pot. A new stove that cannot do those things ends up in a corner.",
+            "es": "Hay que buscar la leña, cortarla y cargarla en la cabeza, a menudo durante horas, y por eso las niñas faltan a la escuela. Adentro, el humo arde en los ojos, ennegrece el techo y entra en los pulmones de quien revuelve la olla y del bebé que lleva en la espalda. La gente lo sabe muy bien. Mantiene el fuego porque es gratis, porque calienta e ilumina, seca el maíz colgado arriba y acepta ollas de cualquier tamaño. Una estufa nueva que no hace todo eso termina en un rincón."
+          },
+          "facts": [
+            { "label": { "en": "Made of", "es": "Hecho de" }, "value": { "en": "Three stones", "es": "Tres piedras" } },
+            { "label": { "en": "Made by", "es": "Quién lo hace" }, "value": { "en": "Mostly women and girls", "es": "Casi siempre mujeres y niñas" } }
+          ],
+          "wiki": { "en": "Cook stove", "es": "" }
+        },
+        {
+          "id": "ujjwala",
+          "name": { "en": "Ujjwala, gas for poor kitchens", "es": "Ujjwala, gas para las cocinas pobres" },
+          "at": [84.1487, 25.7584],
+          "cat": "kitchen",
+          "icon": "🧯",
+          "type": "institution",
+          "date": "2016-05-01",
+          "country": "IND",
+          "place": { "en": "Ballia, Uttar Pradesh, India", "es": "Ballia, Uttar Pradesh, India" },
+          "text": {
+            "en": "A government plan begun in 2016 that puts a cooking gas connection in the name of the woman of a poor household. It has reached more than 100 million homes.",
+            "es": "Un plan del gobierno, iniciado en 2016, que pone una conexión de gas para cocinar a nombre de la mujer de cada hogar pobre. Ha llegado a más de 100 millones de casas."
+          },
+          "details": {
+            "en": "The first cylinder and stove came on easy terms, and ministers praised the end of smoke. The hard part is the refill. A full cylinder can cost several days' wages, so many families cook tea and quick things on gas and keep the clay chulha for the slow pot and the animals' feed. Since 2022 the state has paid part of each refill for these homes, and use has risen. Researchers call the mix 'stove stacking', and it is how most of the world changes its kitchens.",
+            "es": "La primera garrafa y la cocina llegaban con facilidades, y los ministros celebraban el fin del humo. Lo difícil es recargar. Una garrafa llena puede costar varios días de sueldo, así que muchas familias hacen el té y lo rápido con gas y dejan la chulha de barro para la olla lenta y la comida de los animales. Desde 2022 el Estado paga una parte de cada recarga, y el uso ha subido. Los investigadores llaman a esa mezcla «sumar estufas», y así cambia sus cocinas casi todo el mundo."
+          },
+          "wiki": { "en": "Pradhan Mantri Ujjwala Yojana", "es": "" }
+        },
+        {
+          "id": "jiko",
+          "name": { "en": "Kenya Ceramic Jiko", "es": "El jiko de cerámica de Kenia" },
+          "at": [36.8219, -1.2921],
+          "cat": "kitchen",
+          "icon": "♨️",
+          "type": "invention",
+          "date": "1982",
+          "country": "KEN",
+          "place": { "en": "Nairobi, Kenya", "es": "Nairobi, Kenia" },
+          "text": {
+            "en": "A small metal charcoal stove, shaped like an hourglass, with a clay liner. Made by street metalworkers and potters, it uses about a third less charcoal than the all-metal kind.",
+            "es": "Una estufa chica de carbón, de metal, con forma de reloj de arena y forro de barro. La hacen hojalateros y alfareros de la calle, y gasta cerca de un tercio menos de carbón que la de puro metal."
+          },
+          "details": {
+            "en": "It grew out of an idea from Thailand's bucket stove, reworked in the early 1980s by Kenyan craftspeople, women's groups and engineers. Nobody owns a patent, so workshops in Gikomba market hammer it from old oil drums and sell it cheaply, and the design has spread to a dozen countries. It saves money and trees, not lungs: charcoal still gives off carbon monoxide, and must never be left burning in a closed room.",
+            "es": "Nació de una idea de la estufa de balde de Tailandia, adaptada a comienzos de la década de 1980 por artesanos, grupos de mujeres e ingenieros de Kenia. Nadie tiene la patente, así que los talleres del mercado de Gikomba la hacen a martillo con viejos tambores de aceite y la venden barata, y el diseño llegó a una docena de países. Ahorra dinero y árboles, no pulmones: el carbón sigue soltando monóxido de carbono y nunca debe quedar encendido en un cuarto cerrado."
+          },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "Scrap steel and a fired clay liner", "es": "Chapa reciclada y un forro de barro cocido" }
+            },
+            {
+              "label": { "en": "Made by", "es": "Quién lo hace" },
+              "value": { "en": "Street metalworkers and potters", "es": "Hojalateros y alfareros de la calle" }
+            }
+          ],
+          "wiki": { "en": "Jiko", "es": "" }
+        },
+        {
+          "id": "induction-ecuador",
+          "name": { "en": "Ecuador's electric cookers", "es": "Las cocinas de inducción de Ecuador" },
+          "at": [-78.4678, -0.1807],
+          "cat": "kitchen",
+          "icon": "⚡",
+          "type": "invention",
+          "date": "2014",
+          "country": "ECU",
+          "place": { "en": "Quito, Ecuador", "es": "Quito, Ecuador" },
+          "text": {
+            "en": "In 2014 Ecuador set out to replace three million gas cookers with electric induction ones, run by its new dams. Only a fraction were sold, because subsidised gas stayed cheap.",
+            "es": "En 2014 Ecuador se propuso cambiar tres millones de cocinas de gas por cocinas eléctricas de inducción, alimentadas por sus nuevas represas. Se vendió solo una parte, porque el gas subsidiado siguió barato."
+          },
+          "details": {
+            "en": "Induction heats the pot itself and not the air, so it wastes little, but it needs pans with a magnetic base and strong wiring. Families got credit on the electricity bill and some free power each month. Several hundred thousand homes changed over. Then trust in the grid was tested: in the drought of 2024 the dams ran low and the country had power cuts of up to fourteen hours a day, and the old gas cylinder came out again. Kitchens change only as fast as what feeds them.",
+            "es": "La inducción calienta la olla y no el aire, así que desperdicia poco, pero necesita ollas con base magnética y una buena instalación. Las familias tenían crédito en la cuenta de luz y algo de electricidad gratis cada mes. Cambiaron varios cientos de miles de casas. Después se puso a prueba la confianza en la red: en la sequía de 2024 las represas bajaron, hubo apagones de hasta catorce horas diarias y volvió a salir el viejo cilindro de gas. Las cocinas cambian solo tan rápido como lo que las alimenta."
+          },
+          "wiki": { "en": "Induction cooking", "es": "Cocina de inducción" }
+        },
+        {
+          "id": "food-waste",
+          "name": { "en": "A billion meals in the bin", "es": "Mil millones de comidas a la basura" },
+          "at": [36.8172, -1.2336],
+          "cat": "kitchen",
+          "icon": "🥀",
+          "type": "event",
+          "date": "2022",
+          "country": "KEN",
+          "place": { "en": "UN Environment Programme, Nairobi, Kenya", "es": "Programa de la ONU para el Medio Ambiente, Nairobi, Kenia" },
+          "text": {
+            "en": "The UN counted 1.05 billion tonnes of food wasted in 2022, nearly a fifth of all that reached shops and tables. Homes threw away about 60 per cent of it.",
+            "es": "La ONU contó 1050 millones de toneladas de comida desperdiciada en 2022, casi un quinto de la que llegó a tiendas y mesas. Las casas tiraron cerca del 60 %."
+          },
+          "details": {
+            "en": "That is at least a billion meals a day, in a year when over 700 million people went hungry. It is not only a habit of rich countries: homes in poorer ones waste nearly as much per head, partly because fridges are few and power fails. Old kitchens knew the cure and gave it names: bread pudding, fried rice, chilaquiles, ribollita, pickles. South Korea weighs each home's food scraps and charges by the kilo, and recycles nearly all of them as feed, compost and gas.",
+            "es": "Son por lo menos mil millones de comidas al día, en un año en que más de 700 millones de personas pasaron hambre. No es solo costumbre de países ricos: en los más pobres se tira casi lo mismo por persona, en parte porque hay pocos refrigeradores y falla la luz. Las viejas cocinas conocían la cura y le pusieron nombre: budín de pan, arroz frito, chilaquiles, ribollita, encurtidos. Corea del Sur pesa las sobras de cada casa, cobra por kilo y recicla casi todas como alimento animal, abono y gas."
+          },
+          "wiki": { "en": "Food loss and waste", "es": "Desperdicio de alimentos" }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "en": "A kitchen is a fire, a sharp edge, some water and a place to keep things, and nearly every people found its own way to arrange the four. Gas, tins and fridges took away much of the smoke, the carrying and the fear of winter. They did not take away the question of who cooks. In 2026 women still do two and a half times as much unpaid work at home as men, and about two billion people still breathe smoke to eat a hot meal.",
+    "es": "Una cocina es un fuego, un filo, un poco de agua y un lugar donde guardar, y casi todos los pueblos encontraron su manera de ordenar esas cuatro cosas. El gas, las latas y los refrigeradores quitaron buena parte del humo, de la carga y del miedo al invierno. No quitaron la pregunta de quién cocina. En 2026 las mujeres todavía hacen dos veces y media más trabajo no pagado en casa que los hombres, y unos 2000 millones de personas aún respiran humo para comer caliente."
+  },
+  "sources": [
+    {
+      "title": "Wu et al., Early Pottery at 20,000 Years Ago in Xianrendong Cave, China (Science, 2012)",
+      "url": "https://www.science.org/doi/10.1126/science.1218643"
+    },
+    { "title": "Craig et al., Earliest evidence for the use of pottery (Nature, 2013)", "url": "https://www.nature.com/articles/nature12109" },
+    {
+      "title": "Theya Molleson, The Eloquent Bones of Abu Hureyra (Scientific American, 1994)",
+      "url": "https://www.scientificamerican.com/article/the-eloquent-bones-of-abu-hureyra/"
+    },
+    {
+      "title": "Archaeological Park of Pompeii: The ancient snack bar of Regio V (2020)",
+      "url": "https://pompeiisites.org/en/comunicati/the-ancient-snack-bar-of-regio-v-resurfaces-in-its-entirety-with-scenes-of-still-life-food-residues-animal-bones-and-victims-of-the-eruption/"
+    },
+    { "title": "UNESCO World Heritage: Joya de Cerén Archaeological Site", "url": "https://whc.unesco.org/en/list/675/" },
+    { "title": "UNESCO World Heritage: Head-Smashed-In Buffalo Jump", "url": "https://whc.unesco.org/en/list/158/" },
+    { "title": "UNESCO World Heritage: Fray Bentos Industrial Landscape", "url": "https://whc.unesco.org/en/list/1464/" },
+    {
+      "title": "UNESCO: Kimjang, making and sharing kimchi in the Republic of Korea",
+      "url": "https://ich.unesco.org/en/RL/kimjang-making-and-sharing-kimchi-in-the-republic-of-korea-00881"
+    },
+    {
+      "title": "UNESCO: Hawker culture in Singapore",
+      "url": "https://ich.unesco.org/en/RL/hawker-culture-in-singapore-community-dining-and-culinary-practices-in-a-multicultural-urban-context-01568"
+    },
+    { "title": "Monticello: James Hemings", "url": "https://www.monticello.org/research-education/thomas-jefferson-encyclopedia/james-hemings/" },
+    {
+      "title": "Historic Royal Palaces: Henry VIII's Kitchens, Hampton Court Palace",
+      "url": "https://www.hrp.org.uk/hampton-court-palace/whats-on/henry-viiis-kitchens/"
+    },
+    { "title": "MoMA: Counter Space, Design and the Modern Kitchen (2010)", "url": "https://www.moma.org/calendar/exhibitions/1062" },
+    { "title": "World Instant Noodles Association: Global demand (2025)", "url": "https://instantnoodles.org/en/noodles/demand/table/" },
+    {
+      "title": "WHO: Household air pollution (fact sheet, December 2025)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/household-air-pollution-and-health"
+    },
+    {
+      "title": "World Bank, IEA, IRENA, UN and WHO: Tracking SDG 7, The Energy Progress Report 2026",
+      "url": "https://trackingsdg7.esmap.org/sites/default/files/download-documents/SDG7-Report2026-0623-V4-4Web.pdf"
+    },
+    {
+      "title": "UN Women: What is unpaid care work and how does it power the economy?",
+      "url": "https://www.unwomen.org/en/articles/faqs/faqs-what-is-unpaid-care-work-and-how-does-it-power-the-economy"
+    },
+    { "title": "UNEP: Food Waste Index Report 2024", "url": "https://www.unep.org/resources/publication/food-waste-index-report-2024" },
+    {
+      "title": "Free Press Journal: Dabbawala International Experience Centre opens in Bandra (August 2025)",
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-news-dabbawala-international-experience-centre-opens-in-bandra-showcasing-135-year-old-lunch-delivery-legacy"
+    }
+  ]
+}
