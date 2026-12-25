@@ -1500,7 +1500,7 @@ phone.
 
 **Not in step 4:** people to follow by name, a tour, a quiz; guard dogs; the sound of water and oars; anyone up the stairs or in the quarter across the river.
 
-### Step 5: people to follow, a tour and a quiz (built 2026-12-25)
+### Step 5: people to follow, a tour and a quiz (built 2026-12-25, on the website since then: PR #173)
 
 **What one sees.** "Follow…" has four people, invented but typical, each with nine to eleven stops from first light to night. Their days cross: the porter unloads the African's
 ship, the African buys a goose from the poultry seller, and at night the fireman finds the porter at the bar.
@@ -1537,7 +1537,20 @@ checks that they meet, that nobody goes through a wall or comes late, and that e
 
 **Speed,** on the desktop: as before (forum 7.4 ms a frame, the bar 8.3, the mill 10.7 on the full tier; the live site gave 7.4, 8.0 and 10.6 in the same hour); following someone 7.5 to 10.3. Not tried on a phone.
 
-**Not in step 5:** a lantern for the night round (the bakery's stop at 20:06 is very dark); guard dogs; the sound of water and oars; anyone up the stairs or in the quarter across the river; tours as links.
+**Not in step 5:** guard dogs; the sound of water and oars; anyone up the stairs or in the quarter across the river; tours as links.
+
+### After step 5: lanterns, and feet on the ground (built 2026-12-25)
+
+From a phone: the fireman's way to the bar was too dark, and a man in the bar's doorway floated.
+
+- **Lanterns** (`lanterns.ts`, in both cities). The streets had no lights of their own, so whoever went out at night carried a light or had one carried. Bronze lanterns, a round base and a lid with an oil lamp between
+  them and chains to hold it by, were [found at Herculaneum and Pompeii](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/SMIGRA*/Laterna.html); their panes were of horn or bladder. From about 20 minutes after sunset the four to follow, those with them and whoever is
+  followed have one, and half of the others who are out (that half is a guess). It hangs from the right hand of whoever walks or stands, and is set down beside whoever talks.
+  Up to 48 are drawn. The three nearest light the street, first of all that of whoever is followed: worked out for each point as it is drawn, without shadows, so their light goes through walls.
+- **The eye at night** opens up to 0.9 of a stop further in a narrow street with no lamp near, and less far beside lamps.
+- **Feet on the ground.** The ground's height was looked up at the middle of a 35 cm square. In the bar's doorway that lay on top of the counter's end, 46 cm up. It is now looked up right where somebody is.
+
+`scripts/test/ostia-life.mjs` checks who has a lantern and when, and that nobody stands on what is beside them. **Speed,** on the desktop: the same with and without the lanterns' light (the bar 7.5 ms a frame, the mill 9.9, the night round 7.1). Not tried on a phone.
 
 ## Data and permission
 
@@ -1616,6 +1629,7 @@ checks that they meet, that nobody goes through a wall or comes late, and that e
 | `src/city3d/day.ts`, `streets.ts`, `crowd.ts` | AD 79's people: everyone's day; the streets as a network and the ways along them; those near you, going about it, and the children's games |
 | `src/city3d/people.ts`, `walkers.ts`, `wear.ts`, `folk.ts`, `folk-look.ts`, `gait.ts` | Today's visitors; what all walkers share; what everyone wears; who is drawn, near to far; how they are drawn; how they move |
 | `scripts/data/city3d/hours.mjs`, `src/city3d/shops.ts`, `night.ts` | When each shop opens and closes; the shops' boards; the stars, the Moon and the lamps |
+| `src/city3d/lanterns.ts` | The lanterns people carry after dark, and which of them light the street |
 | `src/city3d/beast-day.ts`, `animals.ts` | The animals and carts: their trips and their day; those near you, on their way |
 | `src/city3d/lives.ts`, `life-texts.ts`, `follow.ts` | The four people to follow: their stops, their stories, the camera and the panel |
 | `src/city3d/tour-stops.ts`, `tour-texts.ts`, `tour.ts` | The guided tours: their stops, what is told there, the panel (Phase 5) |

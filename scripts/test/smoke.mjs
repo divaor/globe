@@ -11286,6 +11286,13 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     v.followPerson(v.day.lives.find((s) => s.life.id === 'poultry')); v.setHour(9.5);
     await new Promise((r) => setTimeout(r, 1500));
     out.life = document.querySelector('.c3d-life')?.innerText.replace(/\s+/g, ' ') ?? '';
+    // After dark: the fireman's round, by the light of his lantern and his comrade's.
+    const lit = () => v.townLight.lanterns.filter((l) => l.value.w > 0.5).length * (v.townLight.lantern.value.x > 0 ? 1 : 0), round = v.day.lives.find((s) => s.life.id === 'fireman');
+    out.noon = lit();
+    v.followPerson(round); v.setClock(round.stays.find((s) => s.stop === 'oven').from + 0.02);
+    for (let k = 0; k < 40 && lit() < 2; k++) await new Promise((r) => setTimeout(r, 250));
+    out.lit = lit();
+    v.setHour(9.5);
     v.startTour('port'); v.touring.to(1);
     for (let k = 0; k < 80 && v.info.moving; k++) await new Promise((r) => setTimeout(r, 250));
     out.tour = `${v.info.stop}: ${document.querySelector('.c3d-tour')?.innerText.replace(/\s+/g, ' ') ?? ''}`;
@@ -11299,6 +11306,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     `its cards: "${o.capitolium.slice(0, 60)}…", "${o.bare.slice(0, 50)}…", "${o.house.slice(0, 40)}…", "${o.lane.slice(0, 40)}…", "${o.round.slice(0, 40)}…", "${o.river.slice(0, 40)}…"; the lagoon was water and is land (${o.lagoon.join()})`);
   check(o.off < 0.6 && o.end < 1 && /^Counter room Part of: Bar on the Via di Diana/.test(o.room) && /Street About AD 200/.test(o.kerb), `on foot: before the counter (${o.off.toFixed(2)} m off), and a way there from the forum (${o.end.toFixed(2)} m off); "${o.room.slice(0, 50)}…", "${o.kerb.slice(0, 40)}…"`);
   check(o.people > 150 && o.trips > 300 && o.moored[0] > 20 && o.moored[1] > 400 && o.sound && /Isis|river boat being loaded/.test(o.porter), `its life: ${o.people} people drawn, ${o.trips} trips by cart and pack animal, ${o.moored.join(' ships and ')} lamps; "${o.porter.slice(0, 60)}…"`);
+  check(o.noon === 0 && o.lit >= 2, `after dark ${o.lit} lanterns light the fireman's way, and by day ${o.noon}`);
   check(/Felix/.test(o.follow) && /Cornelia Chreste/.test(o.follow) && /Saturninus/.test(o.follow) && /Vitalis/.test(o.follow) && /^Cornelia Chreste/.test(o.life) && /A goose for Saturninus/.test(o.life) && /A day in Rome’s port/.test(o.tours) && /A quiz about it/.test(o.tours) && /^quay: The quay on the Tiber/.test(o.tour),
     `its people to follow: ${o.follow}: "${o.life.slice(0, 90)}…"; its tour: ${o.tours}: "${o.tour.slice(0, 60)}…"`);
   await F(() => window.atlas.shell.back());

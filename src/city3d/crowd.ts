@@ -5,7 +5,7 @@
 import * as THREE from 'three';
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 import { MeshStandardNodeMaterial } from 'three/webgpu';
-import { Day, playerAt, type Do, type Game, type Load, type Soul, type Stay } from './day';
+import { Day, hasLantern, lanternTime, playerAt, type Do, type Game, type Load, type Soul, type Stay } from './day';
 import type { Folk, Who } from './folk';
 import type { Clip } from './gait';
 import { NOTICE, POMPEII_LIVES, STALL } from './lives';
@@ -117,7 +117,7 @@ export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) =
     w.fade = 0;
     if (b.lane) { const q = b.lane.at(s); w.clip = gait(b); w.x = q.x; w.z = q.z; w.yaw = Math.atan2(q.dx, q.dz); } else { w.clip = SHOWN[st.do]; w.x = st.p[0]; w.z = st.p[1]; w.yaw = st.yaw; }
     w.y = floor;
-    w.y = ground.at(w, floor);
+    w.y = ground.under(w, floor);
   };
 
   const reach = () => { const p = view.focus(), light = view.tier === 'light'; return { x: p.x, z: p.z, R: p.dist ? Math.max(70, Math.min(240, p.dist * 0.55)) : light ? 95 : 125, most: light ? BODIES.light : BODIES.full }; };
@@ -239,7 +239,7 @@ export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) =
     // (The last step to their place, if a game or someone in the way had them elsewhere.)
     const dx = st.p[0] - w.x, dz = st.p[1] - w.z, d = Math.hypot(dx, dz), go = Math.min(d, dt * 0.6);
     if (d > 0.01) { w.x += (dx / d) * go; w.z += (dz / d) * go; }
-    w.y += (ground.at(w, floor) - w.y) * Math.min(1, dt * 9 || 1);
+    w.y += (ground.under(w, floor) - w.y) * Math.min(1, dt * 9 || 1);
     turnTo(w, st.yaw, dt);
     folk.go(w, dt, 0);
   };
@@ -265,6 +265,22 @@ export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) =
     }
   };
 
+  /** The lanterns after dark. */
+  const lanterns = (dt: number, hour: number) => {
+    const all = view.night?.lanterns, star = view.following?.soul;
+    if (!all) return;
+    all.begin();
+    const f = lanternTime(hour, day.plan.rise, day.plan.set) ? view.focus() : null;
+    if (f) for (const b of bodies) {
+      const s = b.soul;
+      if (!s || b.who.here <= 0.5) continue;
+      const mine = !!star && (s === star || s.with === star);
+      if (!hasLantern(s, s.stays[b.i], !!b.lane, mine)) continue;
+      all.carry(folk, b.who, mine, dt, f.x, f.z, (x, z, from) => view.groundAt(x, z, 'then', from));
+    }
+    all.end(dt);
+  };
+
   jump(view.clock);
   return (dt) => {
     const hour = view.clock;
@@ -286,6 +302,7 @@ export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) =
     things.begin();
     for (const b of bodies) if (b.soul && b.who.lod < 2) { const st = b.soul.stays[b.i]; if (b.who.here <= 0.5) continue; if (st.with) things.put(b.who, st.with, b.lane ? null : st, b.lane && b.i ? b.soul.stays[b.i - 1] : null); if (!b.lane && b.who.clip === 'sweep') things.sweep(b.who); }
     things.end();
+    lanterns(dt, hour);
   };
 }
 
