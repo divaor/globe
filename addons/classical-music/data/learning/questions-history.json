@@ -1,0 +1,4033 @@
+[
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "order",
+  "q": "Put these eras in chronological order.",
+  "things": [
+   {
+    "text": "Medieval",
+    "value": 500
+   },
+   {
+    "text": "Renaissance",
+    "value": 1400
+   },
+   {
+    "text": "Baroque",
+    "value": 1600
+   },
+   {
+    "text": "Classical",
+    "value": 1750
+   }
+  ]
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "order",
+  "q": "Put these later eras in chronological order.",
+  "things": [
+   {
+    "text": "Classical",
+    "value": 1750
+   },
+   {
+    "text": "Romantic",
+    "value": 1820
+   },
+   {
+    "text": "Modern",
+    "value": 1900
+   },
+   {
+    "text": "Postwar",
+    "value": 1945
+   }
+  ]
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "In which era did Johann Sebastian Bach work?",
+  "answer": "Baroque",
+  "wrong": [
+   "Renaissance",
+   "Classical",
+   "Romantic"
+  ],
+  "note": "He died in 1750, the conventional end of the Baroque."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "In which era did Mozart work?",
+  "answer": "Classical",
+  "wrong": [
+   "Baroque",
+   "Romantic",
+   "Renaissance"
+  ],
+  "note": "1756–1791."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "To which era does Chopin belong?",
+  "answer": "Romantic",
+  "wrong": [
+   "Classical",
+   "Baroque",
+   "Modern"
+  ],
+  "note": "1810–1849."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "In which era did Hildegard of Bingen live?",
+  "answer": "Medieval",
+  "wrong": [
+   "Renaissance",
+   "Baroque",
+   "Classical"
+  ],
+  "note": "1098–1179."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "To which era does Palestrina belong?",
+  "answer": "Renaissance",
+  "wrong": [
+   "Medieval",
+   "Baroque",
+   "Classical"
+  ],
+  "note": "He died in 1594."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "To which era does Stravinsky's The Rite of Spring (1913) belong?",
+  "answer": "Modern",
+  "wrong": [
+   "Romantic",
+   "Classical",
+   "Contemporary"
+  ],
+  "note": "The era of 1900–1945."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "To which era does John Cage's 4'33'' (1952) belong?",
+  "answer": "Postwar",
+  "wrong": [
+   "Romantic",
+   "Baroque",
+   "Medieval"
+  ],
+  "note": "The avant-garde after 1945."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "To which era does Arvo Pärt's Spiegel im Spiegel (1978) belong?",
+  "answer": "Contemporary",
+  "wrong": [
+   "Romantic",
+   "Baroque",
+   "Renaissance"
+  ],
+  "note": "Music since about 1975."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which dates are usually given for the Baroque era?",
+  "answer": "1600–1750",
+  "wrong": [
+   "1400–1600",
+   "1750–1820",
+   "1820–1900"
+  ],
+  "note": "From the first operas to the death of Bach."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which dates are usually given for the Classical era?",
+  "answer": "1750–1820",
+  "wrong": [
+   "1600–1750",
+   "1820–1900",
+   "1900–1945"
+  ],
+  "note": "Haydn, Mozart and the young Beethoven."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which era is famous for the basso continuo?",
+  "answer": "Baroque",
+  "wrong": [
+   "Classical",
+   "Romantic",
+   "Medieval"
+  ],
+  "note": "A bass line with improvised chords."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "In which era was opera born?",
+  "answer": "Baroque",
+  "wrong": [
+   "Medieval",
+   "Classical",
+   "Romantic"
+  ],
+  "note": "In Florence around 1600."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "In which era was Gregorian chant the main written music?",
+  "answer": "Medieval",
+  "wrong": [
+   "Renaissance",
+   "Baroque",
+   "Classical"
+  ],
+  "note": "It took shape in the eighth and ninth centuries."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "In which era did the Italian madrigal flourish?",
+  "answer": "Renaissance",
+  "wrong": [
+   "Medieval",
+   "Classical",
+   "Romantic"
+  ],
+  "note": "From about 1530 to the early 1600s."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "In which era did the symphony and string quartet take their classic shape?",
+  "answer": "Classical",
+  "wrong": [
+   "Baroque",
+   "Renaissance",
+   "Modern"
+  ],
+  "note": "Above all in the hands of Haydn."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "In which era were the symphonic poem, the nocturne and the song cycle born?",
+  "answer": "Romantic",
+  "wrong": [
+   "Baroque",
+   "Classical",
+   "Postwar"
+  ],
+  "note": "The nineteenth century."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "In which era did Schoenberg invent twelve-tone composition?",
+  "answer": "Modern",
+  "wrong": [
+   "Romantic",
+   "Postwar",
+   "Contemporary"
+  ],
+  "note": "In the early 1920s."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "In which era was musique concrète invented?",
+  "answer": "Postwar",
+  "wrong": [
+   "Modern",
+   "Romantic",
+   "Contemporary"
+  ],
+  "note": "By Pierre Schaeffer in 1948."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which keyboard instrument replaced the harpsichord in the Classical era?",
+  "answer": "The fortepiano",
+  "wrong": [
+   "The organ",
+   "The clavichord only",
+   "The synthesizer"
+  ],
+  "note": "Its hammers allowed loud and soft by touch."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Listen: which era does this accompaniment suggest?",
+  "answer": "Baroque",
+  "wrong": [
+   "Classical",
+   "Romantic",
+   "Modern"
+  ],
+  "note": "Cello and harpsichord playing a basso continuo.",
+  "example": {
+   "synth": "basso-continuo"
+  }
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Listen: which era does this kind of music come from?",
+  "answer": "Medieval",
+  "wrong": [
+   "Classical",
+   "Romantic",
+   "Contemporary"
+  ],
+  "note": "Organum: a chant with a parallel voice.",
+  "example": {
+   "synth": "organum"
+  }
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Listen: this left-hand pattern is typical of which era?",
+  "answer": "Classical",
+  "wrong": [
+   "Medieval",
+   "Renaissance",
+   "Postwar"
+  ],
+  "note": "The Alberti bass.",
+  "example": {
+   "synth": "alberti-bass"
+  }
+ },
+ {
+  "quiz": "eras-1",
+  "level": 2,
+  "type": "choice",
+  "q": "Listen: which era invented this technique?",
+  "answer": "Modern (early twentieth century)",
+  "wrong": [
+   "Baroque",
+   "Classical",
+   "Medieval"
+  ],
+  "note": "A twelve-tone row in its four forms.",
+  "example": {
+   "synth": "twelve-tone-row"
+  }
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Listen: sudden blocks of loud and soft are typical of which era?",
+  "answer": "Baroque",
+  "wrong": [
+   "Romantic",
+   "Classical",
+   "Contemporary"
+  ],
+  "note": "Terraced dynamics.",
+  "example": {
+   "synth": "terraced-dynamics"
+  }
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Listen: a single unaccompanied line like this is typical of which era?",
+  "answer": "Medieval",
+  "wrong": [
+   "Baroque",
+   "Classical",
+   "Romantic"
+  ],
+  "note": "Monophony, the texture of chant.",
+  "example": {
+   "synth": "monophony"
+  }
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which three composers are the great masters of the Viennese Classical style?",
+  "answer": "Haydn, Mozart and Beethoven",
+  "wrong": [
+   "Bach, Handel and Vivaldi",
+   "Schubert, Schumann and Brahms",
+   "Schoenberg, Berg and Webern"
+  ],
+  "note": "All worked in Vienna."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Long singing melodies, rich chromatic harmony and huge orchestras are hallmarks of which era?",
+  "answer": "Romantic",
+  "wrong": [
+   "Baroque",
+   "Renaissance",
+   "Medieval"
+  ],
+  "note": "The nineteenth century."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "In which era did Richard Wagner work?",
+  "answer": "Romantic",
+  "wrong": [
+   "Classical",
+   "Baroque",
+   "Postwar"
+  ],
+  "note": "1813–1883."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "With which movement is Debussy most associated?",
+  "answer": "Impressionism",
+  "wrong": [
+   "Expressionism",
+   "Minimalism",
+   "Verismo"
+  ],
+  "note": "Though he disliked the label."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "In which era did Vivaldi work?",
+  "answer": "Baroque",
+  "wrong": [
+   "Renaissance",
+   "Classical",
+   "Romantic"
+  ],
+  "note": "1678–1741."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "To which era does Brahms belong?",
+  "answer": "Romantic",
+  "wrong": [
+   "Classical",
+   "Baroque",
+   "Modern"
+  ],
+  "note": "1833–1897."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "To which era does Josquin des Prez belong?",
+  "answer": "Renaissance",
+  "wrong": [
+   "Medieval",
+   "Baroque",
+   "Classical"
+  ],
+  "note": "He died in 1521."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "To which era does Guillaume de Machaut belong?",
+  "answer": "Medieval",
+  "wrong": [
+   "Renaissance",
+   "Baroque",
+   "Classical"
+  ],
+  "note": "He died in 1377."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Philip Glass is a leading figure of which style?",
+  "answer": "Minimalism",
+  "wrong": [
+   "Serialism",
+   "Impressionism",
+   "Bel canto"
+  ],
+  "note": "Einstein on the Beach, 1976."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "To which era does Shostakovich's Fifth Symphony (1937) belong?",
+  "answer": "Modern",
+  "wrong": [
+   "Romantic",
+   "Classical",
+   "Contemporary"
+  ],
+  "note": "Written under Stalin."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "truefalse",
+  "q": "The Classical era came before the Baroque.",
+  "answer": false,
+  "note": "Baroque (1600–1750), then Classical (1750–1820)."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "truefalse",
+  "q": "Beethoven's music bridges the Classical and Romantic eras.",
+  "answer": true,
+  "note": "His late works pointed far into the future."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Smooth imitative polyphony with full triads, often for unaccompanied choir, is typical of which era?",
+  "answer": "Renaissance",
+  "wrong": [
+   "Baroque",
+   "Romantic",
+   "Postwar"
+  ],
+  "note": "Josquin, Palestrina, Byrd."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 2,
+  "type": "choice",
+  "q": "Which era began with the experiments of the Florentine Camerata?",
+  "answer": "Baroque",
+  "wrong": [
+   "Renaissance",
+   "Classical",
+   "Medieval"
+  ],
+  "note": "Monody and opera around 1600."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 1,
+  "type": "choice",
+  "q": "In which era did music printing begin?",
+  "answer": "Renaissance",
+  "wrong": [
+   "Medieval",
+   "Baroque",
+   "Classical"
+  ],
+  "note": "Petrucci's Odhecaton, 1501."
+ },
+ {
+  "quiz": "eras-1",
+  "level": 2,
+  "type": "choice",
+  "q": "Of which era is the Ars nova a part?",
+  "answer": "Medieval",
+  "wrong": [
+   "Renaissance",
+   "Baroque",
+   "Contemporary"
+  ],
+  "note": "The fourteenth century."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "The galant style marks the transition into which era?",
+  "answer": "Classical",
+  "wrong": [
+   "Renaissance",
+   "Romantic",
+   "Modern"
+  ],
+  "note": "Light, tuneful music of the mid-eighteenth century."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which composer is the central figure of the Empfindsamkeit?",
+  "answer": "C. P. E. Bach",
+  "wrong": [
+   "J. S. Bach",
+   "Handel",
+   "Gluck"
+  ],
+  "note": "The 'sensitive style' of North Germany."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "The Mannheim orchestra flourished in which era?",
+  "answer": "Classical",
+  "wrong": [
+   "Baroque",
+   "Romantic",
+   "Renaissance"
+  ],
+  "note": "From the 1740s to 1778."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "The Notre-Dame school of Léonin and Pérotin belongs to which era?",
+  "answer": "Medieval",
+  "wrong": [
+   "Renaissance",
+   "Baroque",
+   "Classical"
+  ],
+  "note": "Around 1160–1250."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "In which era did the first public opera house open?",
+  "answer": "Baroque",
+  "wrong": [
+   "Renaissance",
+   "Classical",
+   "Romantic"
+  ],
+  "note": "Venice, 1637."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "The Council of Trent, which influenced church music, took place in which era?",
+  "answer": "Renaissance",
+  "wrong": [
+   "Medieval",
+   "Baroque",
+   "Classical"
+  ],
+  "note": "1545–1563."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "In which era did the clarinet become a regular member of the orchestra?",
+  "answer": "Classical",
+  "wrong": [
+   "Baroque",
+   "Renaissance",
+   "Medieval"
+  ],
+  "note": "Mozart loved it."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 1,
+  "type": "choice",
+  "q": "Who paid for most written music in the Middle Ages?",
+  "answer": "The Church",
+  "wrong": [
+   "Ticket-buying audiences",
+   "Record companies",
+   "Music publishers"
+  ],
+  "note": "With courts and universities."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which composer's break with the Archbishop of Salzburg in 1781 is a milestone for the independent composer?",
+  "answer": "Mozart",
+  "wrong": [
+   "Haydn",
+   "Gluck",
+   "Salieri"
+  ],
+  "note": "He became a freelance in Vienna."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 1,
+  "type": "choice",
+  "q": "In which era did travelling virtuosos such as Paganini and Liszt become celebrities?",
+  "answer": "Romantic",
+  "wrong": [
+   "Baroque",
+   "Classical",
+   "Medieval"
+  ],
+  "note": "The 1820s to 1850s."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 1,
+  "type": "choice",
+  "q": "The troubadours belong to which era?",
+  "answer": "Medieval",
+  "wrong": [
+   "Renaissance",
+   "Baroque",
+   "Romantic"
+  ],
+  "note": "The twelfth and thirteenth centuries."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "The 'contenance angloise' influenced composers at the start of which era?",
+  "answer": "Renaissance",
+  "wrong": [
+   "Medieval",
+   "Baroque",
+   "Classical"
+  ],
+  "note": "Dunstaple's influence on Du Fay and Binchois."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Les Six belong to which era?",
+  "answer": "Modern",
+  "wrong": [
+   "Romantic",
+   "Postwar",
+   "Contemporary"
+  ],
+  "note": "Paris around 1920."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "The Darmstadt summer courses were the centre of which era's avant-garde?",
+  "answer": "Postwar",
+  "wrong": [
+   "Romantic",
+   "Modern",
+   "Classical"
+  ],
+  "note": "From 1946."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "IRCAM opened in Paris in 1977, in which era?",
+  "answer": "Contemporary",
+  "wrong": [
+   "Postwar",
+   "Modern",
+   "Romantic"
+  ],
+  "note": "Founded by Boulez."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Bel canto opera belongs to which era?",
+  "answer": "Romantic",
+  "wrong": [
+   "Baroque",
+   "Classical",
+   "Modern"
+  ],
+  "note": "Rossini, Bellini, Donizetti."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "The hallmark 'isorhythm' belongs to which era?",
+  "answer": "Medieval",
+  "wrong": [
+   "Renaissance",
+   "Baroque",
+   "Romantic"
+  ],
+  "note": "The Ars nova motet."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "The hallmark 'leitmotif' belongs to which era?",
+  "answer": "Romantic",
+  "wrong": [
+   "Baroque",
+   "Classical",
+   "Renaissance"
+  ],
+  "note": "Wagner's music dramas."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "The hallmark 'ritornello form' belongs to which era?",
+  "answer": "Baroque",
+  "wrong": [
+   "Classical",
+   "Romantic",
+   "Medieval"
+  ],
+  "note": "Vivaldi's concertos."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "The hallmark 'Sprechstimme' belongs to which era?",
+  "answer": "Modern",
+  "wrong": [
+   "Romantic",
+   "Classical",
+   "Baroque"
+  ],
+  "note": "Schoenberg's Pierrot lunaire, 1912."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "The hallmark 'graphic scores' belongs to which era?",
+  "answer": "Postwar",
+  "wrong": [
+   "Romantic",
+   "Baroque",
+   "Classical"
+  ],
+  "note": "Feldman, Cage and others."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "The hallmark 'tintinnabuli' belongs to which era?",
+  "answer": "Contemporary",
+  "wrong": [
+   "Medieval",
+   "Renaissance",
+   "Romantic"
+  ],
+  "note": "Arvo Pärt, from 1976."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "The hallmark 'word painting in madrigals' belongs to which era?",
+  "answer": "Renaissance",
+  "wrong": [
+   "Medieval",
+   "Classical",
+   "Postwar"
+  ],
+  "note": "Marenzio, Monteverdi, Weelkes."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which instrument family replaced the viols during the Baroque?",
+  "answer": "The violin family",
+  "wrong": [
+   "The recorders",
+   "The saxophones",
+   "The lutes"
+  ],
+  "note": "Built above all in Cremona."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "In which city did the Amatis, Stradivari and Guarneri build their violins?",
+  "answer": "Cremona",
+  "wrong": [
+   "Venice",
+   "Mantua",
+   "Vienna"
+  ],
+  "note": "In Lombardy."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "In which era did the basso continuo disappear from most orchestral music?",
+  "answer": "Classical",
+  "wrong": [
+   "Baroque",
+   "Romantic",
+   "Modern"
+  ],
+  "note": "The fortepiano and fuller orchestration took its place."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Of which era is Sturm und Drang a phase?",
+  "answer": "Classical",
+  "wrong": [
+   "Baroque",
+   "Romantic",
+   "Modern"
+  ],
+  "note": "Agitated minor-key works of the 1760s and 1770s."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "To which era does musical expressionism belong?",
+  "answer": "Modern",
+  "wrong": [
+   "Romantic",
+   "Postwar",
+   "Classical"
+  ],
+  "note": "Schoenberg, Berg and Webern around 1908–25."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 1,
+  "type": "choice",
+  "q": "Whose death in 1750 conventionally marks the end of the Baroque?",
+  "answer": "Johann Sebastian Bach",
+  "wrong": [
+   "Handel",
+   "Vivaldi",
+   "Rameau"
+  ],
+  "note": "Handel died in 1759."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 1,
+  "type": "choice",
+  "q": "Which year is conventionally the beginning of the Baroque?",
+  "answer": "1600",
+  "wrong": [
+   "1500",
+   "1650",
+   "1700"
+  ],
+  "note": "Peri's Euridice."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 1,
+  "type": "choice",
+  "q": "Which 1913 premiere is a landmark of modernism?",
+  "answer": "The Rite of Spring",
+  "wrong": [
+   "La traviata",
+   "The Nutcracker",
+   "Messiah"
+  ],
+  "note": "Stravinsky, Paris."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "order",
+  "q": "Put these sacred works in order of composition, earliest first.",
+  "things": [
+   {
+    "text": "Messe de Nostre Dame",
+    "value": 1365
+   },
+   {
+    "text": "Missa Papae Marcelli",
+    "value": 1567
+   },
+   {
+    "text": "Messiah",
+    "value": 1742
+   },
+   {
+    "text": "Ein deutsches Requiem",
+    "value": 1868
+   }
+  ]
+ },
+ {
+  "quiz": "eras-2",
+  "level": 3,
+  "type": "choice",
+  "q": "In which city did the Nazis hold their 'Degenerate Music' exhibition in 1938?",
+  "answer": "Düsseldorf",
+  "wrong": [
+   "Munich",
+   "Berlin",
+   "Leipzig"
+  ],
+  "note": "It attacked Jewish, modernist and jazz-influenced music."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which official Soviet doctrine pressured composers such as Shostakovich and Prokofiev?",
+  "answer": "Socialist realism",
+  "wrong": [
+   "Total serialism",
+   "Neoclassicism",
+   "Futurism"
+  ],
+  "note": "Music was to be accessible and optimistic."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "In which era did public concert halls, conservatories and music journals multiply?",
+  "answer": "Romantic",
+  "wrong": [
+   "Medieval",
+   "Renaissance",
+   "Baroque"
+  ],
+  "note": "Leipzig's conservatory opened in 1843, the Vienna Musikverein's hall in 1870."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "In which era did radio, recording and sound film transform how music reached listeners?",
+  "answer": "Modern",
+  "wrong": [
+   "Romantic",
+   "Classical",
+   "Baroque"
+  ],
+  "note": "1900–1945."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "In which era did the Reformation create the Lutheran chorale?",
+  "answer": "Renaissance",
+  "wrong": [
+   "Medieval",
+   "Baroque",
+   "Classical"
+  ],
+  "note": "First hymnals in 1524."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which era saw the Querelle des Bouffons and Gluck's reforms of opera?",
+  "answer": "Classical",
+  "wrong": [
+   "Medieval",
+   "Renaissance",
+   "Romantic"
+  ],
+  "note": "1752 and 1762."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Who paid for much new music in the postwar era?",
+  "answer": "Public broadcasters, state agencies and foundations",
+  "wrong": [
+   "Only monasteries",
+   "Only royal courts",
+   "Only the composers themselves"
+  ],
+  "note": "Radio studios in Paris and Cologne, for example."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "truefalse",
+  "q": "Instruments such as the vielle, rebec and shawm belong to the Medieval sound world.",
+  "answer": true,
+  "note": "Along with the psaltery, harp and portative organ."
+ },
+ {
+  "quiz": "eras-2",
+  "level": 2,
+  "type": "truefalse",
+  "q": "Minimalism began in the Romantic era.",
+  "answer": false,
+  "note": "It began in America around 1960."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "order",
+  "q": "Put these sub-periods in chronological order.",
+  "things": [
+   {
+    "text": "Ars antiqua",
+    "value": 1170
+   },
+   {
+    "text": "Ars nova",
+    "value": 1310
+   },
+   {
+    "text": "Burgundian school",
+    "value": 1420
+   },
+   {
+    "text": "Venetian school",
+    "value": 1527
+   }
+  ]
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "Which came first, the ars antiqua or the ars nova?",
+  "answer": "The ars antiqua",
+  "wrong": [
+   "The ars nova",
+   "They were simultaneous",
+   "Neither: both are Baroque"
+  ],
+  "note": "The 'old art' of the thirteenth century."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "Which composer and theorist is associated with the Ars nova?",
+  "answer": "Philippe de Vitry",
+  "wrong": [
+   "Guido of Arezzo",
+   "Franco of Cologne",
+   "Gioseffo Zarlino"
+  ],
+  "note": "Around 1320."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Where did the ars subtilior flourish?",
+  "answer": "At the papal court of Avignon and southern courts",
+  "wrong": [
+   "At Notre-Dame in Paris",
+   "At St Mark's in Venice",
+   "At the court of Henry VIII"
+  ],
+  "note": "Around 1370–1420."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "In which country did the trecento style flourish?",
+  "answer": "Italy",
+  "wrong": [
+   "France",
+   "England",
+   "Spain"
+  ],
+  "note": "Fourteenth-century madrigals and ballatas."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 3,
+  "type": "choice",
+  "q": "The 'Landini cadence' is named after a composer of which style?",
+  "answer": "Trecento",
+  "wrong": [
+   "Ars antiqua",
+   "Franco-Flemish",
+   "Galant"
+  ],
+  "note": "Francesco Landini of Florence."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "Which two composers led the Burgundian school?",
+  "answer": "Du Fay and Binchois",
+  "wrong": [
+   "Léonin and Pérotin",
+   "Byrd and Tallis",
+   "Lully and Rameau"
+  ],
+  "note": "Fifteenth century."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "From which region did the Franco-Flemish composers come?",
+  "answer": "Northern France and the Low Countries",
+  "wrong": [
+   "Southern Italy",
+   "Castile",
+   "Bavaria"
+  ],
+  "note": "Trained in cathedral choir schools such as Cambrai."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "Who was the leading composer of the Roman school?",
+  "answer": "Palestrina",
+  "wrong": [
+   "Monteverdi",
+   "Willaert",
+   "Gesualdo"
+  ],
+  "note": "Serene Counter-Reformation polyphony."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "Which technique is the trademark of the Venetian school?",
+  "answer": "Cori spezzati (divided choirs)",
+  "wrong": [
+   "Isorhythm",
+   "Twelve-tone rows",
+   "Phasing"
+  ],
+  "note": "St Mark's Basilica."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Which anthology of 1588 launched the English madrigal school?",
+  "answer": "Musica transalpina",
+  "wrong": [
+   "The Triumphs of Oriana",
+   "Parthenia",
+   "Odhecaton"
+  ],
+  "note": "Italian madrigals with English words."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "Which composer is a master of the Spanish Golden Age?",
+  "answer": "Tomás Luis de Victoria",
+  "wrong": [
+   "Manuel de Falla",
+   "Isaac Albéniz",
+   "Joaquín Rodrigo"
+  ],
+  "note": "He died in Madrid in 1611."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "Which composer belongs to the late Baroque?",
+  "answer": "Johann Sebastian Bach",
+  "wrong": [
+   "Claudio Monteverdi",
+   "Jacopo Peri",
+   "Heinrich Schütz"
+  ],
+  "note": "Late Baroque: about 1700–1750."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "Which composer belongs to the middle Baroque?",
+  "answer": "Henry Purcell",
+  "wrong": [
+   "Giulio Caccini",
+   "Domenico Scarlatti",
+   "Joseph Haydn"
+  ],
+  "note": "Middle Baroque: about 1650–1700."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "Which composer belongs to the early Baroque?",
+  "answer": "Claudio Monteverdi",
+  "wrong": [
+   "Antonio Vivaldi",
+   "George Frideric Handel",
+   "Jean-Philippe Rameau"
+  ],
+  "note": "Early Baroque: about 1600–1650."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Which treatise of 1725 codified the stile antico of Palestrina?",
+  "answer": "Fux's Gradus ad Parnassum",
+  "wrong": [
+   "Rameau's Traité de l'harmonie",
+   "Zarlino's Le istitutioni harmoniche",
+   "Quantz's flute treatise"
+  ],
+  "note": "Species counterpoint."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Which composer is a representative of the colonial Baroque?",
+  "answer": "Juan Gutiérrez de Padilla",
+  "wrong": [
+   "Heitor Villa-Lobos",
+   "Alberto Ginastera",
+   "Carlos Chávez"
+  ],
+  "note": "Chapel master of Puebla Cathedral."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "What characterises the galant style?",
+  "answer": "Light, tuneful melody over simple accompaniment",
+  "wrong": [
+   "Dense counterpoint in many voices",
+   "Atonal harmony",
+   "Long sustained drones"
+  ],
+  "note": "A reaction against late-Baroque complexity."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "What does 'Empfindsamkeit' mean?",
+  "answer": "Sensitivity",
+  "wrong": [
+   "Storm and stress",
+   "Joke",
+   "Fantasy"
+  ],
+  "note": "The 'sensitive style'."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Which Haydn symphony is a classic of the Sturm und Drang?",
+  "answer": "No. 45, Farewell",
+  "wrong": [
+   "No. 94, Surprise",
+   "No. 101, Clock",
+   "No. 104, London"
+  ],
+  "note": "In the rare key of F-sharp minor, 1772."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "Who founded the Mannheim school?",
+  "answer": "Johann Stamitz",
+  "wrong": [
+   "Christian Cannabich",
+   "Carl Stamitz",
+   "Johann Christian Bach"
+  ],
+  "note": "In the 1740s."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "Which composer led the opera reform of the 1760s and 1770s?",
+  "answer": "Christoph Willibald Gluck",
+  "wrong": [
+   "Antonio Salieri",
+   "Johann Adolph Hasse",
+   "Niccolò Piccinni"
+  ],
+  "note": "From Orfeo ed Euridice to Iphigénie en Tauride."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "Which three composers are the masters of bel canto opera?",
+  "answer": "Rossini, Bellini and Donizetti",
+  "wrong": [
+   "Verdi, Puccini and Mascagni",
+   "Mozart, Gluck and Salieri",
+   "Monteverdi, Cavalli and Cesti"
+  ],
+  "note": "Roughly 1813–1850."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "Who were the leading figures of the New German School?",
+  "answer": "Liszt and Wagner",
+  "wrong": [
+   "Brahms and Joachim",
+   "Mendelssohn and Schumann",
+   "Bruckner and Mahler"
+  ],
+  "note": "The 'music of the future'."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Which two musicians signed an 1860 manifesto against the New German School?",
+  "answer": "Brahms and Joachim",
+  "wrong": [
+   "Liszt and Wagner",
+   "Berlioz and Gounod",
+   "Verdi and Boito"
+  ],
+  "note": "It was leaked to the press before publication."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "In which country did the Five, or Mighty Handful, work?",
+  "answer": "Russia",
+  "wrong": [
+   "Bohemia",
+   "Norway",
+   "Hungary"
+  ],
+  "note": "Balakirev, Cui, Borodin, Mussorgsky and Rimsky-Korsakov."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "Which opera launched verismo?",
+  "answer": "Cavalleria rusticana",
+  "wrong": [
+   "La traviata",
+   "Carmen",
+   "Turandot"
+  ],
+  "note": "Mascagni, 1890."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 1,
+  "type": "choice",
+  "q": "Which composer is the leading figure of musical impressionism?",
+  "answer": "Claude Debussy",
+  "wrong": [
+   "Arnold Schoenberg",
+   "Paul Hindemith",
+   "Igor Stravinsky"
+  ],
+  "note": "Ravel is the other great name."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "Which composer is the leading figure of musical expressionism?",
+  "answer": "Arnold Schoenberg",
+  "wrong": [
+   "Claude Debussy",
+   "Erik Satie",
+   "Francis Poulenc"
+  ],
+  "note": "With his pupils Berg and Webern."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "Which work is the landmark of musical primitivism?",
+  "answer": "The Rite of Spring",
+  "wrong": [
+   "Prélude à l'après-midi d'un faune",
+   "Pierrot lunaire",
+   "Pulcinella"
+  ],
+  "note": "1913."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What were the Italian futurist Luigi Russolo's noise-making instruments called?",
+  "answer": "Intonarumori",
+  "wrong": [
+   "Ondes Martenot",
+   "Theremins",
+   "Prepared pianos"
+  ],
+  "note": "'Noise intoners'."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "Which work is a landmark of neoclassicism?",
+  "answer": "Stravinsky's Pulcinella",
+  "wrong": [
+   "Schoenberg's Erwartung",
+   "Debussy's La mer",
+   "Mahler's Eighth Symphony"
+  ],
+  "note": "1920, after music then attributed to Pergolesi."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Which two figures championed Les Six?",
+  "answer": "Erik Satie and Jean Cocteau",
+  "wrong": [
+   "Debussy and Ravel",
+   "Diaghilev and Nijinsky",
+   "Boulez and Messiaen"
+  ],
+  "note": "Paris, around 1920."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "Who were Schoenberg's two most famous pupils?",
+  "answer": "Alban Berg and Anton Webern",
+  "wrong": [
+   "Pierre Boulez and Karlheinz Stockhausen",
+   "Darius Milhaud and Arthur Honegger",
+   "Béla Bartók and Zoltán Kodály"
+  ],
+  "note": "From 1904."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Which work sparked total serialism?",
+  "answer": "Messiaen's Mode de valeurs et d'intensités",
+  "wrong": [
+   "Schoenberg's Suite, Op. 25",
+   "Cage's Music of Changes",
+   "Ligeti's Atmosphères"
+  ],
+  "note": "Written at Darmstadt in 1949."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "Who founded musique concrète?",
+  "answer": "Pierre Schaeffer",
+  "wrong": [
+   "Edgard Varèse",
+   "Karlheinz Stockhausen",
+   "Iannis Xenakis"
+  ],
+  "note": "Paris, 1948."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "What is aleatory music?",
+  "answer": "Music involving chance",
+  "wrong": [
+   "Music for winds only",
+   "Music without rhythm",
+   "Music in twelve keys"
+  ],
+  "note": "From the Latin alea, dice."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 3,
+  "type": "choice",
+  "q": "With which country's composers is sonorism associated?",
+  "answer": "Poland",
+  "wrong": [
+   "France",
+   "Hungary",
+   "Estonia"
+  ],
+  "note": "Penderecki, Górecki in the 1960s."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "Which composer developed micropolyphony?",
+  "answer": "György Ligeti",
+  "wrong": [
+   "Pierre Boulez",
+   "Luigi Nono",
+   "Steve Reich"
+  ],
+  "note": "Atmosphères, 1961."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "Which composers are associated with 'holy minimalism'?",
+  "answer": "Pärt, Górecki and Tavener",
+  "wrong": [
+   "Reich, Riley and Glass",
+   "Boulez, Stockhausen and Nono",
+   "Ligeti, Kurtág and Xenakis"
+  ],
+  "note": "Slow, spiritual music from the 1970s on."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Which two French composers founded spectralism?",
+  "answer": "Gérard Grisey and Tristan Murail",
+  "wrong": [
+   "Pierre Boulez and Olivier Messiaen",
+   "Francis Poulenc and Darius Milhaud",
+   "Henri Dutilleux and Maurice Ohana"
+  ],
+  "note": "From the 1970s."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 2,
+  "type": "choice",
+  "q": "Which composer coined the term polystylism?",
+  "answer": "Alfred Schnittke",
+  "wrong": [
+   "Sofia Gubaidulina",
+   "Arvo Pärt",
+   "Dmitri Shostakovich"
+  ],
+  "note": "Collisions of historical and popular styles."
+ },
+ {
+  "quiz": "eras-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Which composer is most associated with the 'new complexity'?",
+  "answer": "Brian Ferneyhough",
+  "wrong": [
+   "John Adams",
+   "Philip Glass",
+   "John Tavener"
+  ],
+  "note": "Extremely dense notation."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 1,
+  "type": "choice",
+  "q": "What is the earliest form of written polyphony?",
+  "answer": "Organum",
+  "wrong": [
+   "The madrigal",
+   "The fugue",
+   "The sonata"
+  ],
+  "note": "Described in Musica enchiriadis around 900."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "How was the motet born?",
+  "answer": "Words were added to the upper voices of Notre-Dame clausulae",
+  "wrong": [
+   "Monks set the Psalms to dance tunes",
+   "Troubadours added a bass to their songs",
+   "Organists improvised on hymns"
+  ],
+  "note": "Early thirteenth-century Paris."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "What did a thirteenth-century motet often do?",
+  "answer": "Sing different texts in different voices at the same time",
+  "wrong": [
+   "Use only instruments",
+   "Repeat one verse many times",
+   "Set a single word"
+  ],
+  "note": "Sometimes Latin and French together."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Who wrote the first complete polyphonic Mass Ordinary by a single known composer?",
+  "answer": "Guillaume de Machaut",
+  "wrong": [
+   "Guillaume Du Fay",
+   "Léonin",
+   "Philippe de Vitry"
+  ],
+  "note": "Messe de Nostre Dame, 1360s."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "What is a parody Mass?",
+  "answer": "A Mass reworking all the voices of an existing motet or chanson",
+  "wrong": [
+   "A comic Mass",
+   "A Mass for a carnival",
+   "A Mass sung backwards"
+  ],
+  "note": "Common in the sixteenth century."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Whose is the earliest surviving polyphonic Requiem?",
+  "answer": "Ockeghem's",
+  "wrong": [
+   "Mozart's",
+   "Du Fay's",
+   "Victoria's"
+  ],
+  "note": "Du Fay's Requiem is lost."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Around when was the Renaissance Italian madrigal born?",
+  "answer": "About 1530",
+  "wrong": [
+   "About 1430",
+   "About 1630",
+   "About 1730"
+  ],
+  "note": "In Florence and Rome."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 3,
+  "type": "choice",
+  "q": "How does the Renaissance madrigal differ from the earlier frottola?",
+  "answer": "It is through-composed, following each line of the poem",
+  "wrong": [
+   "It is always for one voice",
+   "It has no words",
+   "It is strophic with a refrain"
+  ],
+  "note": "Each line receives new music."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "What led to the decline of the polyphonic madrigal after about 1630?",
+  "answer": "The rise of solo song with continuo and opera",
+  "wrong": [
+   "The invention of the piano",
+   "A papal ban",
+   "The Thirty Years' War destroyed all the music"
+  ],
+  "note": "Monteverdi's late madrigals already use continuo."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "From which prayer meetings does the oratorio take its name?",
+  "answer": "Those of Filippo Neri's Congregation of the Oratory in Rome",
+  "wrong": [
+   "Those of Luther in Wittenberg",
+   "Those of the Jesuits in Paris",
+   "Those of the Venetian doges"
+  ],
+  "note": "Late sixteenth century."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Which work founded the English oratorio in 1732?",
+  "answer": "Handel's Esther",
+  "wrong": [
+   "Handel's Messiah",
+   "Purcell's Dido and Aeneas",
+   "Haydn's Creation"
+  ],
+  "note": "Given unstaged at the King's Theatre."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "In which city did the word 'cantata' first appear in print, in the 1620s?",
+  "answer": "Venice",
+  "wrong": [
+   "Leipzig",
+   "Paris",
+   "London"
+  ],
+  "note": "For songs for solo voice and continuo."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 3,
+  "type": "choice",
+  "q": "Which pastor's texts of 1700 brought recitative and aria into the Lutheran church cantata?",
+  "answer": "Erdmann Neumeister",
+  "wrong": [
+   "Martin Luther",
+   "Barthold Heinrich Brockes",
+   "Picander"
+  ],
+  "note": "For the court of Weissenfels."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 3,
+  "type": "choice",
+  "q": "In which city did the oratorio Passion with rhymed librettos develop around 1700?",
+  "answer": "Hamburg",
+  "wrong": [
+   "Rome",
+   "Vienna",
+   "Dresden"
+  ],
+  "note": "Brockes's Passion libretto of 1712."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "From which Renaissance instrumental form did the fugue grow?",
+  "answer": "The ricercar",
+  "wrong": [
+   "The pavane",
+   "The ballade",
+   "The frottola"
+  ],
+  "note": "Imitative pieces modelled on the motet."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 1,
+  "type": "choice",
+  "q": "Which dance is NOT one of the four core dances of the Baroque suite?",
+  "answer": "Waltz",
+  "wrong": [
+   "Allemande",
+   "Courante",
+   "Sarabande"
+  ],
+  "note": "The fourth core dance is the gigue."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "How many players does a Baroque trio sonata usually need?",
+  "answer": "Four",
+  "wrong": [
+   "Three",
+   "Two",
+   "Six"
+  ],
+  "note": "Two melody instruments plus a two-player continuo."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "What were the two types of Baroque sonata?",
+  "answer": "Sonata da chiesa and sonata da camera",
+  "wrong": [
+   "Sonata seria and sonata buffa",
+   "Sonata maggiore and sonata minore",
+   "Sonata pian and sonata forte"
+  ],
+  "note": "Church and chamber sonatas."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Whose concerti grossi, Op. 6, defined the genre?",
+  "answer": "Arcangelo Corelli's",
+  "wrong": [
+   "Antonio Vivaldi's",
+   "George Frideric Handel's",
+   "Johann Sebastian Bach's"
+  ],
+  "note": "Published in 1714."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Who fixed the fast–slow–fast solo concerto with ritornello form?",
+  "answer": "Antonio Vivaldi",
+  "wrong": [
+   "Arcangelo Corelli",
+   "Johann Stamitz",
+   "Giuseppe Tartini"
+  ],
+  "note": "L'estro armonico, 1711."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 3,
+  "type": "choice",
+  "q": "Who gave sonata form its name, in 1845?",
+  "answer": "Adolf Bernhard Marx",
+  "wrong": [
+   "Anton Reicha",
+   "Joseph Haydn",
+   "Heinrich Christoph Koch"
+  ],
+  "note": "Reicha had described it in 1826."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "From which earlier form did sonata form grow?",
+  "answer": "Binary form",
+  "wrong": [
+   "Rondo",
+   "Fugue",
+   "Strophic song"
+  ],
+  "note": "Its two halves expanded into exposition, development and recapitulation."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "From what did the concert symphony grow?",
+  "answer": "The Italian opera overture",
+  "wrong": [
+   "The French chanson",
+   "The Lutheran chorale",
+   "The organ toccata"
+  ],
+  "note": "Fast–slow–fast."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 1,
+  "type": "choice",
+  "q": "Who created the string quartet?",
+  "answer": "Joseph Haydn",
+  "wrong": [
+   "Johann Sebastian Bach",
+   "Antonio Vivaldi",
+   "Franz Schubert"
+  ],
+  "note": "Around 1757."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "What is the plan of a French overture?",
+  "answer": "A slow, dotted section followed by a fast fugal one",
+  "wrong": [
+   "Fast, slow, fast",
+   "A theme and variations",
+   "A single slow movement"
+  ],
+  "note": "Created by Lully."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "What is the plan of an Italian overture?",
+  "answer": "Fast, slow, fast",
+  "wrong": [
+   "Slow, fast, slow",
+   "Slow and dotted, then fugal",
+   "One continuous fugue"
+  ],
+  "note": "The ancestor of the symphony."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Which work of 1826 began the concert overture tradition?",
+  "answer": "Mendelssohn's A Midsummer Night's Dream Overture",
+  "wrong": [
+   "Beethoven's Egmont",
+   "Rossini's William Tell",
+   "Weber's Der Freischütz"
+  ],
+  "note": "Written by a seventeen-year-old."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 1,
+  "type": "choice",
+  "q": "Who invented the symphonic poem?",
+  "answer": "Franz Liszt",
+  "wrong": [
+   "Hector Berlioz",
+   "Bedřich Smetana",
+   "Jean Sibelius"
+  ],
+  "note": "Weimar, 1850s."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Which genre inherited the storytelling role of the symphonic poem in the twentieth century?",
+  "answer": "The film score",
+  "wrong": [
+   "The string quartet",
+   "The madrigal",
+   "The Mass"
+  ],
+  "note": "With Wagnerian leitmotifs."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Which pianist published the first piano nocturnes, in Russia in 1812?",
+  "answer": "John Field",
+  "wrong": [
+   "Frédéric Chopin",
+   "Franz Liszt",
+   "Gabriel Fauré"
+  ],
+  "note": "From 1812."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Whose études turned technical studies into concert poetry?",
+  "answer": "Chopin's",
+  "wrong": [
+   "Czerny's",
+   "Clementi's",
+   "Cramer's"
+  ],
+  "note": "Op. 10 and Op. 25."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Which court entertainment of 1581 is often called the first ballet?",
+  "answer": "Ballet comique de la reine",
+  "wrong": [
+   "Ballet royal de la nuit",
+   "Les Indes galantes",
+   "Giselle"
+  ],
+  "note": "Staged in Paris."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "From which medieval form does the rondo take its name?",
+  "answer": "The rondeau",
+  "wrong": [
+   "The virelai",
+   "The organum",
+   "The conductus"
+  ],
+  "note": "A song with a recurring refrain."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Who turned the minuet into the faster scherzo?",
+  "answer": "Beethoven",
+  "wrong": [
+   "Bach",
+   "Handel",
+   "Lully"
+  ],
+  "note": "Haydn had already used the name in his Op. 33."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 3,
+  "type": "choice",
+  "q": "What fate did the full da capo aria meet after about 1770?",
+  "answer": "It was shortened and then abandoned for freer forms",
+  "wrong": [
+   "It became the only aria form in opera",
+   "It was banned by the Church",
+   "It turned into the fugue"
+  ],
+  "note": "After Gluck's reforms."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 3,
+  "type": "choice",
+  "q": "From which country did the chaconne reach Italy around 1600?",
+  "answer": "Spain",
+  "wrong": [
+   "Hungary",
+   "Poland",
+   "England"
+  ],
+  "note": "A wild dance said to have come from the Americas."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "What does 'toccata' come from?",
+  "answer": "The Italian toccare, to touch",
+  "wrong": [
+   "The Latin for trumpet",
+   "A Spanish dance",
+   "The name of an organist"
+  ],
+  "note": "A piece to show off the keyboard."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 3,
+  "type": "choice",
+  "q": "Which French harpsichordists wrote preludes without rhythmic values?",
+  "answer": "Louis Couperin and his successors",
+  "wrong": [
+   "Rameau and Lully",
+   "Debussy and Ravel",
+   "Machaut and Vitry"
+  ],
+  "note": "Unmeasured preludes."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "What was the original purpose of the chorale prelude?",
+  "answer": "To introduce a hymn before the congregation sang it",
+  "wrong": [
+   "To open an opera",
+   "To accompany a dance",
+   "To end a concert"
+  ],
+  "note": "Played on the organ."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Who were the founders of operetta in 1850s Paris?",
+  "answer": "Offenbach and Hervé",
+  "wrong": [
+   "Strauss and Lehár",
+   "Gilbert and Sullivan",
+   "Bizet and Gounod"
+  ],
+  "note": "Offenbach's Bouffes-Parisiens opened in 1855."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Which feature defines the Singspiel?",
+  "answer": "German opera with spoken dialogue",
+  "wrong": [
+   "A sung Mass in German",
+   "An Italian comic intermezzo",
+   "A Spanish dance"
+  ],
+  "note": "Mozart's Magic Flute is one."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Which theatre was the home of grand opera?",
+  "answer": "The Paris Opéra",
+  "wrong": [
+   "La Scala, Milan",
+   "Covent Garden, London",
+   "The Bolshoi, Moscow"
+  ],
+  "note": "From 1828 to the 1860s."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "Which librettist's texts were set hundreds of times in opera seria?",
+  "answer": "Pietro Metastasio",
+  "wrong": [
+   "Lorenzo Da Ponte",
+   "Arrigo Boito",
+   "Felice Romani"
+  ],
+  "note": "From Didone abbandonata, 1724."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "choice",
+  "q": "After what is the zarzuela named?",
+  "answer": "A royal hunting lodge near Madrid",
+  "wrong": [
+   "A Spanish dance",
+   "A famous singer",
+   "A river in Andalusia"
+  ],
+  "note": "The Palacio de la Zarzuela."
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "order",
+  "q": "Put these forms and genres in order of their birth, earliest first.",
+  "things": [
+   {
+    "text": "Organum",
+    "value": 900
+   },
+   {
+    "text": "Madrigal",
+    "value": 1530
+   },
+   {
+    "text": "Opera",
+    "value": 1598
+   },
+   {
+    "text": "Symphonic poem",
+    "value": 1854
+   }
+  ]
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "order",
+  "q": "Put these in order of their birth, earliest first.",
+  "things": [
+   {
+    "text": "Motet",
+    "value": 1210
+   },
+   {
+    "text": "Trio sonata",
+    "value": 1607
+   },
+   {
+    "text": "String quartet",
+    "value": 1757
+   },
+   {
+    "text": "Twelve-tone composition",
+    "value": 1921
+   }
+  ]
+ },
+ {
+  "quiz": "history-of-forms",
+  "level": 2,
+  "type": "truefalse",
+  "q": "The concerto grosso faded in the later eighteenth century but was revived by twentieth-century composers.",
+  "answer": true,
+  "note": "Stravinsky's Dumbarton Oaks and Schnittke's concerti grossi, for example."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Which Benedictine abbey restored the medieval versions of Gregorian chant in the nineteenth century?",
+  "answer": "Solesmes",
+  "wrong": [
+   "Cluny",
+   "Monte Cassino",
+   "Montserrat"
+  ],
+  "note": "Refounded by Dom Prosper Guéranger in 1833."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Which liturgical chant tradition survives in Milan?",
+  "answer": "Ambrosian chant",
+  "wrong": [
+   "Mozarabic chant",
+   "Gallican chant",
+   "Old Roman chant"
+  ],
+  "note": "Named after St Ambrose."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "What were the troubadours of southern France called in the north?",
+  "answer": "Trouvères",
+  "wrong": [
+   "Minnesänger",
+   "Goliards",
+   "Jongleurs only"
+  ],
+  "note": "They sang in Old French."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "What were the German poet-musicians of courtly love called?",
+  "answer": "Minnesänger",
+  "wrong": [
+   "Meistersinger",
+   "Troubadours",
+   "Stadtpfeifer"
+  ],
+  "note": "Walther von der Vogelweide was the greatest."
+ },
+ {
+  "quiz": "traditions",
+  "level": 3,
+  "type": "choice",
+  "q": "Which Spanish king compiled the Cantigas de Santa Maria?",
+  "answer": "Alfonso X",
+  "wrong": [
+   "Philip II",
+   "Ferdinand of Aragon",
+   "Charles V"
+  ],
+  "note": "'The Wise', thirteenth century."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Who compiled the Magnus liber organi?",
+  "answer": "Léonin",
+  "wrong": [
+   "Pérotin",
+   "Guido of Arezzo",
+   "Franco of Cologne"
+  ],
+  "note": "At Notre-Dame in Paris."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Which Franco-Flemish composer spent decades directing the Bavarian court chapel in Munich?",
+  "answer": "Orlande de Lassus",
+  "wrong": [
+   "Josquin des Prez",
+   "Johannes Ockeghem",
+   "Jacob Obrecht"
+  ],
+  "note": "He wrote over 2,000 works."
+ },
+ {
+  "quiz": "traditions",
+  "level": 3,
+  "type": "choice",
+  "q": "Which cathedral choir school trained Du Fay?",
+  "answer": "Cambrai",
+  "wrong": [
+   "Antwerp",
+   "Bruges",
+   "Liège"
+  ],
+  "note": "He later returned there as a canon."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Which Venetian basilica was the home of the polychoral style?",
+  "answer": "St Mark's",
+  "wrong": [
+   "Santa Maria della Salute",
+   "San Zaccaria",
+   "The Frari"
+  ],
+  "note": "The doge's chapel."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Which German composer took the Venetian style home to Dresden?",
+  "answer": "Heinrich Schütz",
+  "wrong": [
+   "Michael Praetorius",
+   "Johann Pachelbel",
+   "Georg Philipp Telemann"
+  ],
+  "note": "He studied with Giovanni Gabrieli."
+ },
+ {
+  "quiz": "traditions",
+  "level": 1,
+  "type": "choice",
+  "q": "Whose theses of 1517 launched the Reformation and the Lutheran chorale?",
+  "answer": "Martin Luther",
+  "wrong": [
+   "John Calvin",
+   "Ulrich Zwingli",
+   "Thomas Cranmer"
+  ],
+  "note": "In Wittenberg."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Which collection of short chorale preludes did Bach begin at Weimar?",
+  "answer": "The Orgelbüchlein",
+  "wrong": [
+   "The Clavier-Übung",
+   "The Musical Offering",
+   "The Art of Fugue"
+  ],
+  "note": "The 'Little Organ Book'."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Which Florentine-born composer dominated French music under Louis XIV?",
+  "answer": "Jean-Baptiste Lully",
+  "wrong": [
+   "Jean-Philippe Rameau",
+   "Marc-Antoine Charpentier",
+   "François Couperin"
+  ],
+  "note": "Superintendent of the king's music."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "What are agréments in French Baroque music?",
+  "answer": "Ornaments indicated by small signs",
+  "wrong": [
+   "Royal privileges to print music",
+   "Dances in triple time",
+   "Contracts with singers"
+  ],
+  "note": "Couperin explained them carefully."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Which Paris debate of the 1730s pitted the followers of the old master against the new?",
+  "answer": "Lullistes versus Ramistes",
+  "wrong": [
+   "Gluckists versus Piccinnists",
+   "Wagnerians versus Brahmsians",
+   "Ancients versus Moderns of Notre-Dame"
+  ],
+  "note": "After Rameau's Hippolyte et Aricie, 1733."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Which Italian composer retired from opera after Guillaume Tell in 1829?",
+  "answer": "Gioachino Rossini",
+  "wrong": [
+   "Giuseppe Verdi",
+   "Vincenzo Bellini",
+   "Gaetano Donizetti"
+  ],
+  "note": "He lived almost forty more years."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Which opera by Verdi premiered in Cairo?",
+  "answer": "Aida",
+  "wrong": [
+   "Otello",
+   "Nabucco",
+   "Rigoletto"
+  ],
+  "note": "24 December 1871."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Who wrote 'New Paths', the article hailing the young Brahms?",
+  "answer": "Robert Schumann",
+  "wrong": [
+   "Franz Liszt",
+   "Eduard Hanslick",
+   "Richard Wagner"
+  ],
+  "note": "1853."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Who wrote about six hundred lieder?",
+  "answer": "Franz Schubert",
+  "wrong": [
+   "Johannes Brahms",
+   "Hugo Wolf",
+   "Felix Mendelssohn"
+  ],
+  "note": "In his short life of 31 years."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Which composer is called the father of Russian music?",
+  "answer": "Mikhail Glinka",
+  "wrong": [
+   "Pyotr Tchaikovsky",
+   "Modest Mussorgsky",
+   "Sergei Rachmaninoff"
+  ],
+  "note": "A Life for the Tsar, 1836."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Which Czech composer's opera The Bartered Bride became a national symbol?",
+  "answer": "Bedřich Smetana",
+  "wrong": [
+   "Antonín Dvořák",
+   "Leoš Janáček",
+   "Zdeněk Fibich"
+  ],
+  "note": "1866."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Which Norwegian composer lived at Troldhaugen near Bergen?",
+  "answer": "Edvard Grieg",
+  "wrong": [
+   "Johan Halvorsen",
+   "Christian Sinding",
+   "Ole Bull"
+  ],
+  "note": "Now a museum."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Which Hungarian composers collected peasant songs with a phonograph?",
+  "answer": "Bartók and Kodály",
+  "wrong": [
+   "Liszt and Erkel",
+   "Lehár and Kálmán",
+   "Ligeti and Kurtág"
+  ],
+  "note": "From 1905–06."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Which painting gave impressionism its name?",
+  "answer": "Monet's Impression, soleil levant",
+  "wrong": [
+   "Renoir's Bal du moulin de la Galette",
+   "Manet's Olympia",
+   "Degas's The Dance Class"
+  ],
+  "note": "Painted in Le Havre."
+ },
+ {
+  "quiz": "traditions",
+  "level": 3,
+  "type": "choice",
+  "q": "Which suite of 1903 contains Debussy's gamelan-inspired Pagodes?",
+  "answer": "Estampes",
+  "wrong": [
+   "Images",
+   "Children's Corner",
+   "Suite bergamasque"
+  ],
+  "note": "For piano."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "What did Schoenberg forbid at the concerts of his Society for Private Musical Performances?",
+  "answer": "Applause and critics",
+  "wrong": [
+   "Pianos",
+   "Women performers",
+   "Music by living composers"
+  ],
+  "note": "Vienna, 1918–21."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Which Berg opera is about a poor soldier driven to murder?",
+  "answer": "Wozzeck",
+  "wrong": [
+   "Lulu",
+   "Erwartung",
+   "Moses und Aron"
+  ],
+  "note": "Berlin, 1925."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Where was Terry Riley's In C first performed?",
+  "answer": "San Francisco",
+  "wrong": [
+   "New York",
+   "Los Angeles",
+   "London"
+  ],
+  "note": "At the Tape Music Center, 1964."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Which minimalist studied drumming in Ghana?",
+  "answer": "Steve Reich",
+  "wrong": [
+   "Philip Glass",
+   "Terry Riley",
+   "John Adams"
+  ],
+  "note": "In 1970."
+ },
+ {
+  "quiz": "traditions",
+  "level": 3,
+  "type": "choice",
+  "q": "Where was Juan de Araujo chapel master?",
+  "answer": "La Plata (now Sucre), Bolivia",
+  "wrong": [
+   "Lima, Peru",
+   "Cuzco, Peru",
+   "Bogotá, Colombia"
+  ],
+  "note": "He wrote lively villancicos."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Which Jesuit organist-composer died in Córdoba, Argentina in 1726?",
+  "answer": "Domenico Zipoli",
+  "wrong": [
+   "Manuel de Zumaya",
+   "José Maurício Nunes Garcia",
+   "Juan Gutiérrez de Padilla"
+  ],
+  "note": "His music was sung in the Chiquitos missions."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Which Brazilian composer wrote the Bachianas Brasileiras?",
+  "answer": "Heitor Villa-Lobos",
+  "wrong": [
+   "Carlos Gomes",
+   "Ernesto Nazareth",
+   "Camargo Guarnieri"
+  ],
+  "note": "Nine works, 1930–45."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Which Argentine composer created nuevo tango?",
+  "answer": "Astor Piazzolla",
+  "wrong": [
+   "Alberto Ginastera",
+   "Carlos Gardel",
+   "Carlos Chávez"
+  ],
+  "note": "Libertango, 1974."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Which French organ builder created the 'symphonic organ'?",
+  "answer": "Aristide Cavaillé-Coll",
+  "wrong": [
+   "Gottfried Silbermann",
+   "Arp Schnitger",
+   "François-Henri Clicquot"
+  ],
+  "note": "Nineteenth century."
+ },
+ {
+  "quiz": "traditions",
+  "level": 3,
+  "type": "choice",
+  "q": "Which organist of Notre-Dame died at the console in 1937?",
+  "answer": "Louis Vierne",
+  "wrong": [
+   "Charles-Marie Widor",
+   "César Franck",
+   "Marcel Dupré"
+  ],
+  "note": "During his 1,750th recital."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Who built the first pianos, in Florence?",
+  "answer": "Bartolomeo Cristofori",
+  "wrong": [
+   "Gottfried Silbermann",
+   "Sébastien Érard",
+   "Ignace Pleyel"
+  ],
+  "note": "Around 1700."
+ },
+ {
+  "quiz": "traditions",
+  "level": 3,
+  "type": "choice",
+  "q": "What did Érard's double-escapement action of 1821 make easier?",
+  "answer": "Rapid repetition of the same note",
+  "wrong": [
+   "Playing louder bass notes",
+   "Tuning the piano",
+   "Pedalling"
+  ],
+  "note": "A gift to virtuosos."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Which instruments did Beethoven bring into the symphony in the finale of his Fifth?",
+  "answer": "Trombones, piccolo and contrabassoon",
+  "wrong": [
+   "Saxophones and harp",
+   "Celesta and organ",
+   "Voices and percussion"
+  ],
+  "note": "1808."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "Where did Wagner hide the orchestra?",
+  "answer": "In a covered, sunken pit at Bayreuth",
+  "wrong": [
+   "Behind a curtain at La Scala",
+   "Offstage in a separate room",
+   "In the roof of the theatre"
+  ],
+  "note": "The Festspielhaus opened in 1876."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "What did Guido of Arezzo use to help singers read pitches exactly?",
+  "answer": "A staff of lines a third apart",
+  "wrong": [
+   "Numbers for each note",
+   "Coloured dots without lines",
+   "Letters of the Greek alphabet only"
+  ],
+  "note": "Around 1025."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "choice",
+  "q": "How did Petrucci print his music in 1501?",
+  "answer": "In several passes: staff lines, then notes, then words",
+  "wrong": [
+   "By hand-copying with stencils",
+   "In a single impression",
+   "By photography"
+  ],
+  "note": "Multiple-impression printing."
+ },
+ {
+  "quiz": "traditions",
+  "level": 2,
+  "type": "truefalse",
+  "q": "Gregorian chant is still sung today.",
+  "answer": true,
+  "note": "In monasteries, churches and concert halls."
+ },
+ {
+  "quiz": "traditions",
+  "level": 3,
+  "type": "choice",
+  "q": "Which theorist explained the major and minor triads in Le istitutioni harmoniche of 1558?",
+  "answer": "Gioseffo Zarlino",
+  "wrong": [
+   "Jean-Philippe Rameau",
+   "Boethius",
+   "Johannes Tinctoris"
+  ],
+  "note": "Maestro di cappella of St Mark's."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 2,
+  "type": "choice",
+  "q": "In which city did the ninth-century hymnographer Kassia live?",
+  "answer": "Constantinople",
+  "wrong": [
+   "Rome",
+   "Alexandria",
+   "Ravenna"
+  ],
+  "note": "Her Troparion is sung on Holy Wednesday."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 3,
+  "type": "choice",
+  "q": "According to legend, which emperor did Kassia fail to marry because of a witty reply?",
+  "answer": "Theophilos",
+  "wrong": [
+   "Justinian",
+   "Charlemagne",
+   "Constantine V"
+  ],
+  "note": "At a bride-show."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 1,
+  "type": "choice",
+  "q": "Which twelfth-century abbess was also a visionary writer, scientist and composer?",
+  "answer": "Hildegard of Bingen",
+  "wrong": [
+   "Héloïse",
+   "Clare of Assisi",
+   "Kassia"
+  ],
+  "note": "1098–1179."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 3,
+  "type": "choice",
+  "q": "In which year was Hildegard of Bingen named a Doctor of the Church?",
+  "answer": "2012",
+  "wrong": [
+   "1179",
+   "1500",
+   "1903"
+  ],
+  "note": "By Pope Benedict XVI."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 2,
+  "type": "choice",
+  "q": "Which trobairitz wrote 'A chantar m'er de so qu'ieu non volria'?",
+  "answer": "The Comtessa de Dia (Beatriz)",
+  "wrong": [
+   "Eleanor of Aquitaine",
+   "Marie de France",
+   "Christine de Pizan"
+  ],
+  "note": "The only trobairitz song with a surviving melody."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 2,
+  "type": "choice",
+  "q": "Who published the first printed book of music by a woman?",
+  "answer": "Maddalena Casulana",
+  "wrong": [
+   "Francesca Caccini",
+   "Barbara Strozzi",
+   "Hildegard of Bingen"
+  ],
+  "note": "Madrigals, Venice, 1568."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 3,
+  "type": "choice",
+  "q": "What did Casulana say she wanted to show in her 1568 dedication?",
+  "answer": "The vain error of men who think they alone have intellect",
+  "wrong": [
+   "That madrigals were sinful",
+   "That women should not compose",
+   "That music should return to chant"
+  ],
+  "note": "A bold statement for her time."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 2,
+  "type": "choice",
+  "q": "Which opera by Francesca Caccini is the earliest surviving opera by a woman?",
+  "answer": "La liberazione di Ruggiero dall'isola d'Alcina",
+  "wrong": [
+   "Céphale et Procris",
+   "Euridice",
+   "Il pomo d'oro"
+  ],
+  "note": "Florence, 1625."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 3,
+  "type": "choice",
+  "q": "By what nickname was Francesca Caccini known?",
+  "answer": "La Cecchina",
+  "wrong": [
+   "La Serenissima",
+   "La Divina",
+   "La Malibran"
+  ],
+  "note": "She served the Medici court."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 2,
+  "type": "choice",
+  "q": "In which city did Barbara Strozzi live and publish her music?",
+  "answer": "Venice",
+  "wrong": [
+   "Florence",
+   "Rome",
+   "Naples"
+  ],
+  "note": "Eight volumes of vocal music."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 3,
+  "type": "choice",
+  "q": "Which poet raised Barbara Strozzi and promoted her career?",
+  "answer": "Giulio Strozzi",
+  "wrong": [
+   "Torquato Tasso",
+   "Giambattista Marino",
+   "Pietro Metastasio"
+  ],
+  "note": "Probably her natural father."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 2,
+  "type": "choice",
+  "q": "Which French harpsichordist played for Louis XIV as a child?",
+  "answer": "Élisabeth Jacquet de La Guerre",
+  "wrong": [
+   "Louise Farrenc",
+   "Cécile Chaminade",
+   "Augusta Holmès"
+  ],
+  "note": "She later wrote an opera for the Paris Opéra."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 2,
+  "type": "choice",
+  "q": "What was the title of Jacquet de La Guerre's opera of 1694?",
+  "answer": "Céphale et Procris",
+  "wrong": [
+   "Armide",
+   "Atys",
+   "Hippolyte et Aricie"
+  ],
+  "note": "The first opera by a woman staged by the Académie royale de musique."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 3,
+  "type": "choice",
+  "q": "Which academy admitted Marianna Martines in 1773, the first woman so honoured?",
+  "answer": "The Accademia Filarmonica of Bologna",
+  "wrong": [
+   "The Académie française",
+   "The Royal Society",
+   "The Vienna Academy of Fine Arts"
+  ],
+  "note": "Mozart had been admitted in 1770."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 3,
+  "type": "choice",
+  "q": "Which Viennese pianist-composer, blind from early childhood, was admired across Europe?",
+  "answer": "Maria Theresia von Paradis",
+  "wrong": [
+   "Marianna Martines",
+   "Josepha Auernhammer",
+   "Maria Anna Mozart"
+  ],
+  "note": "She toured Paris and London in the 1780s."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 2,
+  "type": "choice",
+  "q": "Whose sister was Fanny Hensel?",
+  "answer": "Felix Mendelssohn's",
+  "wrong": [
+   "Robert Schumann's",
+   "Franz Schubert's",
+   "Johannes Brahms's"
+  ],
+  "note": "Born Fanny Mendelssohn in 1805."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 2,
+  "type": "choice",
+  "q": "Which song by Fanny was published under Felix's name and sung by Queen Victoria?",
+  "answer": "Italien",
+  "wrong": [
+   "Auf Flügeln des Gesanges",
+   "Gretchen am Spinnrade",
+   "Widmung"
+  ],
+  "note": "Felix confessed the truth in 1842."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 2,
+  "type": "choice",
+  "q": "Whom did Fanny Mendelssohn marry?",
+  "answer": "The painter Wilhelm Hensel",
+  "wrong": [
+   "The poet Heinrich Heine",
+   "The composer Carl Zelter",
+   "The pianist Ignaz Moscheles"
+  ],
+  "note": "In 1829."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 2,
+  "type": "choice",
+  "q": "In which year did Fanny Hensel die, a few months before her brother Felix?",
+  "answer": "1847",
+  "wrong": [
+   "1829",
+   "1856",
+   "1869"
+  ],
+  "note": "Felix died in November 1847."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 2,
+  "type": "choice",
+  "q": "At what age did Clara Wieck first appear at the Leipzig Gewandhaus?",
+  "answer": "Nine",
+  "wrong": [
+   "Five",
+   "Sixteen",
+   "Twenty"
+  ],
+  "note": "In 1828."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 3,
+  "type": "choice",
+  "q": "Clara Schumann's portrait appeared on which banknote?",
+  "answer": "The German 100-mark note",
+  "wrong": [
+   "The Austrian 50-schilling note",
+   "The Swiss 20-franc note",
+   "The euro 10 note"
+  ],
+  "note": "From 1989 until the euro."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 2,
+  "type": "choice",
+  "q": "How many children did Clara and Robert Schumann have?",
+  "answer": "Eight",
+  "wrong": [
+   "Two",
+   "Four",
+   "Twelve"
+  ],
+  "note": "She toured for decades to support them."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 2,
+  "type": "choice",
+  "q": "Which Clara Schumann work, written when she was a teenager, did she play at the Gewandhaus in 1835?",
+  "answer": "Her Piano Concerto in A minor",
+  "wrong": [
+   "Her Piano Trio in G minor",
+   "Her Three Romances for violin",
+   "Her Variations on a Theme by Robert Schumann"
+  ],
+  "note": "Mendelssohn conducted."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 3,
+  "type": "choice",
+  "q": "Which Paris Conservatoire professor won equal pay after the success of her Nonet?",
+  "answer": "Louise Farrenc",
+  "wrong": [
+   "Cécile Chaminade",
+   "Pauline Viardot",
+   "Mel Bonis"
+  ],
+  "note": "She taught there from 1842 to 1873."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 2,
+  "type": "choice",
+  "q": "Which composer was the first woman composer awarded the Légion d'honneur, in 1913?",
+  "answer": "Cécile Chaminade",
+  "wrong": [
+   "Lili Boulanger",
+   "Augusta Holmès",
+   "Nadia Boulanger"
+  ],
+  "note": "Famous for her flute Concertino."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 3,
+  "type": "choice",
+  "q": "Which composer wrote the Ode triomphale for the centenary of the French Revolution in 1889?",
+  "answer": "Augusta Holmès",
+  "wrong": [
+   "Cécile Chaminade",
+   "Louise Farrenc",
+   "Germaine Tailleferre"
+  ],
+  "note": "Performed at the Exposition Universelle."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 2,
+  "type": "choice",
+  "q": "What did Ethel Smyth use to conduct fellow suffragettes from her prison window?",
+  "answer": "A toothbrush",
+  "wrong": [
+   "A spoon",
+   "A pencil",
+   "A knitting needle"
+  ],
+  "note": "In Holloway prison, 1912."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 2,
+  "type": "choice",
+  "q": "Which Ethel Smyth opera was staged at the Metropolitan Opera in 1903?",
+  "answer": "Der Wald",
+  "wrong": [
+   "The Wreckers",
+   "The Boatswain's Mate",
+   "Fête galante"
+  ],
+  "note": "The only opera by a woman at the Met until 2016."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 2,
+  "type": "choice",
+  "q": "Under what name did Amy Beach publish her music?",
+  "answer": "Mrs H. H. A. Beach",
+  "wrong": [
+   "A. M. Cheney",
+   "Amy Boston",
+   "A. Beach-Smith"
+  ],
+  "note": "Her husband was a Boston surgeon."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 2,
+  "type": "choice",
+  "q": "Which orchestra premiered Amy Beach's Gaelic Symphony in 1896?",
+  "answer": "The Boston Symphony Orchestra",
+  "wrong": [
+   "The New York Philharmonic",
+   "The Chicago Symphony Orchestra",
+   "The Philadelphia Orchestra"
+  ],
+  "note": "The first symphony by an American woman to be performed and published."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 2,
+  "type": "choice",
+  "q": "In which city was Florence Price born?",
+  "answer": "Little Rock, Arkansas",
+  "wrong": [
+   "Chicago, Illinois",
+   "New Orleans, Louisiana",
+   "Atlanta, Georgia"
+  ],
+  "note": "In 1887."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 3,
+  "type": "choice",
+  "q": "Which great contralto often sang Florence Price's spiritual arrangements, such as My Soul's Been Anchored in the Lord?",
+  "answer": "Marian Anderson",
+  "wrong": [
+   "Jessye Norman",
+   "Leontyne Price",
+   "Ella Fitzgerald"
+  ],
+  "note": "Price is no relation to Leontyne Price."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 1,
+  "type": "choice",
+  "q": "With which cantata did Lili Boulanger win the Prix de Rome in 1913?",
+  "answer": "Faust et Hélène",
+  "wrong": [
+   "La mort de Cléopâtre",
+   "L'enfant prodigue",
+   "Psalm 130"
+  ],
+  "note": "The first woman to win it."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 2,
+  "type": "choice",
+  "q": "How old was Lili Boulanger when she died?",
+  "answer": "Twenty-four",
+  "wrong": [
+   "Thirty-six",
+   "Forty-five",
+   "Sixty"
+  ],
+  "note": "In 1918."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 2,
+  "type": "choice",
+  "q": "Which of these composers studied with Nadia Boulanger?",
+  "answer": "Aaron Copland",
+  "wrong": [
+   "Igor Stravinsky",
+   "Claude Debussy",
+   "Arnold Schoenberg"
+  ],
+  "note": "Also Glass, Piazzolla and Carter, among many."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 3,
+  "type": "choice",
+  "q": "Whose Viola Sonata tied for first prize in a 1919 competition, leading jurors to suspect a pseudonym?",
+  "answer": "Rebecca Clarke",
+  "wrong": [
+   "Ethel Smyth",
+   "Amy Beach",
+   "Germaine Tailleferre"
+  ],
+  "note": "In Elizabeth Sprague Coolidge's competition."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 3,
+  "type": "choice",
+  "q": "Who told Sofia Gubaidulina to continue on her 'mistaken path'?",
+  "answer": "Dmitri Shostakovich",
+  "wrong": [
+   "Sergei Prokofiev",
+   "Alfred Schnittke",
+   "Arvo Pärt"
+  ],
+  "note": "Encouragement disguised as a warning."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 2,
+  "type": "choice",
+  "q": "Which violin concerto by Gubaidulina is built on the theme of Bach's Musical Offering?",
+  "answer": "Offertorium",
+  "wrong": [
+   "In tempus praesens",
+   "Dialog: Ich und Du",
+   "Glorious Percussion"
+  ],
+  "note": "Premiered by Gidon Kremer in 1981."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 3,
+  "type": "choice",
+  "q": "Which Leningrad composer, a pupil of Shostakovich, wrote uncompromising works of hammering intensity?",
+  "answer": "Galina Ustvolskaya",
+  "wrong": [
+   "Sofia Gubaidulina",
+   "Elena Firsova",
+   "Valentina Serova"
+  ],
+  "note": "She studied with Shostakovich at the Leningrad Conservatory."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 2,
+  "type": "choice",
+  "q": "From which country did Kaija Saariaho come?",
+  "answer": "Finland",
+  "wrong": [
+   "Sweden",
+   "Estonia",
+   "Norway"
+  ],
+  "note": "She made her home in Paris."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 3,
+  "type": "choice",
+  "q": "Which Korean-born composer, a pupil of Ligeti, won the Grawemeyer Award for her Violin Concerto?",
+  "answer": "Unsuk Chin",
+  "wrong": [
+   "Isang Yun",
+   "Younghi Pagh-Paan",
+   "Jin Hi Kim"
+  ],
+  "note": "In 2004."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 3,
+  "type": "choice",
+  "q": "Which composer and accordionist developed the practice of Deep Listening?",
+  "answer": "Pauline Oliveros",
+  "wrong": [
+   "Meredith Monk",
+   "Laurie Anderson",
+   "Joan Tower"
+  ],
+  "note": "From 1988."
+ },
+ {
+  "quiz": "women-composers",
+  "level": 2,
+  "type": "order",
+  "q": "Put these composers in order of birth, earliest first.",
+  "things": [
+   {
+    "text": "Francesca Caccini",
+    "value": 1587
+   },
+   {
+    "text": "Élisabeth Jacquet de La Guerre",
+    "value": 1665
+   },
+   {
+    "text": "Fanny Mendelssohn",
+    "value": 1805
+   },
+   {
+    "text": "Lili Boulanger",
+    "value": 1893
+   }
+  ]
+ },
+ {
+  "quiz": "women-composers",
+  "level": 2,
+  "type": "truefalse",
+  "q": "Clara Schumann once wrote that a woman must not desire to compose.",
+  "answer": true,
+  "note": "In her diary, 1839, reflecting the prejudices of her time."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 1,
+  "type": "choice",
+  "q": "Which is the oldest opera whose music survives complete?",
+  "answer": "Peri's Euridice",
+  "wrong": [
+   "Monteverdi's L'Orfeo",
+   "Cavalli's Giasone",
+   "Purcell's Dido and Aeneas"
+  ],
+  "note": "Florence, 1600."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 2,
+  "type": "choice",
+  "q": "What is generally considered the first opera, though its music is mostly lost?",
+  "answer": "Peri's Dafne",
+  "wrong": [
+   "Monteverdi's Arianna",
+   "Caccini's Euridice",
+   "Cesti's Il pomo d'oro"
+  ],
+  "note": "Florence, 1598."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 1,
+  "type": "choice",
+  "q": "Which was the first public opera house?",
+  "answer": "The Teatro San Cassiano in Venice",
+  "wrong": [
+   "La Scala in Milan",
+   "The Paris Opéra",
+   "The San Carlo in Naples"
+  ],
+  "note": "Opened in 1637."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 2,
+  "type": "choice",
+  "q": "Which opera house, opened in 1737, is the oldest in continuous use?",
+  "answer": "Teatro di San Carlo, Naples",
+  "wrong": [
+   "La Fenice, Venice",
+   "La Scala, Milan",
+   "Covent Garden, London"
+  ],
+  "note": "La Scala opened in 1778."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 2,
+  "type": "choice",
+  "q": "Which city opened Germany's first public opera house in 1678?",
+  "answer": "Hamburg",
+  "wrong": [
+   "Berlin",
+   "Dresden",
+   "Munich"
+  ],
+  "note": "The Oper am Gänsemarkt."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 3,
+  "type": "choice",
+  "q": "Which composer wrote Dafne (1627), usually considered the first German opera, now lost?",
+  "answer": "Heinrich Schütz",
+  "wrong": [
+   "Reinhard Keiser",
+   "Georg Philipp Telemann",
+   "Johann Hermann Schein"
+  ],
+  "note": "For a wedding at Torgau."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 2,
+  "type": "choice",
+  "q": "Which work of 1600 is often called the first oratorio?",
+  "answer": "Cavalieri's Rappresentatione di Anima, et di Corpo",
+  "wrong": [
+   "Carissimi's Jephte",
+   "Handel's Esther",
+   "Bach's Christmas Oratorio"
+  ],
+  "note": "Performed in Rome."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 1,
+  "type": "choice",
+  "q": "What was the first book of polyphonic music printed from movable type?",
+  "answer": "The Harmonice musices Odhecaton",
+  "wrong": [
+   "The Gutenberg Bible",
+   "Musica transalpina",
+   "Parthenia"
+  ],
+  "note": "Petrucci, Venice, 1501."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 2,
+  "type": "choice",
+  "q": "Which 1597 piece is among the first to specify loud and soft dynamics?",
+  "answer": "Giovanni Gabrieli's Sonata pian' e forte",
+  "wrong": [
+   "Monteverdi's Vespers",
+   "Byrd's Mass for Five Voices",
+   "Dowland's Lachrimae"
+  ],
+  "note": "Published in Venice."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 1,
+  "type": "choice",
+  "q": "Who invented the piano?",
+  "answer": "Bartolomeo Cristofori",
+  "wrong": [
+   "Johann Andreas Stein",
+   "Henry Steinway",
+   "Ignaz Pleyel"
+  ],
+  "note": "In Florence, around 1700."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 3,
+  "type": "choice",
+  "q": "Which composer published the first music written specifically for the piano, in 1732?",
+  "answer": "Lodovico Giustini",
+  "wrong": [
+   "Domenico Scarlatti",
+   "Carl Philipp Emanuel Bach",
+   "Muzio Clementi"
+  ],
+  "note": "Twelve sonatas 'da cimbalo di piano e forte', Florence."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 2,
+  "type": "choice",
+  "q": "Which is the oldest complete musical composition that can be read today?",
+  "answer": "The Seikilos epitaph",
+  "wrong": [
+   "The Hurrian hymn",
+   "Sumer is icumen in",
+   "The Te Deum"
+  ],
+  "note": "Carved on a gravestone around the first century AD."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 3,
+  "type": "choice",
+  "q": "Which orchestra, founded as a court ensemble in 1548, is one of the oldest in the world?",
+  "answer": "The Staatskapelle Dresden",
+  "wrong": [
+   "The Vienna Philharmonic",
+   "The London Symphony Orchestra",
+   "The Berlin Philharmonic"
+  ],
+  "note": "Founded by Elector Moritz of Saxony."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 2,
+  "type": "choice",
+  "q": "Which Leipzig orchestra traces its history to a concert society founded in 1743?",
+  "answer": "The Gewandhaus Orchestra",
+  "wrong": [
+   "The Thomanerchor",
+   "The MDR Symphony Orchestra",
+   "The Leipzig Opera Orchestra"
+  ],
+  "note": "One of the oldest civic orchestras."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 2,
+  "type": "choice",
+  "q": "Which two famous orchestras were both founded in 1842?",
+  "answer": "The Vienna Philharmonic and the New York Philharmonic",
+  "wrong": [
+   "The Berlin Philharmonic and the Concertgebouw",
+   "The London Symphony and the Boston Symphony",
+   "The Chicago Symphony and the Philadelphia Orchestra"
+  ],
+  "note": "Otto Nicolai founded the Vienna Philharmonic."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 3,
+  "type": "choice",
+  "q": "Who began London's first public concerts with paid admission, in 1672?",
+  "answer": "John Banister",
+  "wrong": [
+   "Henry Purcell",
+   "George Frideric Handel",
+   "Johann Peter Salomon"
+  ],
+  "note": "A violinist who held concerts in his house."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 2,
+  "type": "choice",
+  "q": "From which city's orphanages does the word 'conservatory' come?",
+  "answer": "Naples",
+  "wrong": [
+   "Venice",
+   "Paris",
+   "Vienna"
+  ],
+  "note": "The conservatori 'conserved' orphans and taught them music."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 2,
+  "type": "choice",
+  "q": "In which year was the Paris Conservatoire founded?",
+  "answer": "1795",
+  "wrong": [
+   "1695",
+   "1843",
+   "1875"
+  ],
+  "note": "During the French Revolution."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 2,
+  "type": "choice",
+  "q": "Which is the first complete polyphonic Mass by a single known composer?",
+  "answer": "Machaut's Messe de Nostre Dame",
+  "wrong": [
+   "Du Fay's Missa L'homme armé",
+   "Ockeghem's Missa prolationum",
+   "The Tournai Mass"
+  ],
+  "note": "The Tournai Mass is a compilation of anonymous movements."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 2,
+  "type": "choice",
+  "q": "Which is usually called the first song cycle by a major composer?",
+  "answer": "Beethoven's An die ferne Geliebte",
+  "wrong": [
+   "Schubert's Die schöne Müllerin",
+   "Schumann's Dichterliebe",
+   "Mahler's Lieder eines fahrenden Gesellen"
+  ],
+  "note": "1816."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 2,
+  "type": "choice",
+  "q": "Which composer, working in Weimar in the 1850s, coined the term 'symphonic poem'?",
+  "answer": "Franz Liszt",
+  "wrong": [
+   "Richard Strauss",
+   "Hector Berlioz",
+   "Bedřich Smetana"
+  ],
+  "note": "In Weimar in the 1850s; Strauss later preferred 'tone poem'."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 3,
+  "type": "choice",
+  "q": "Which was the first work built entirely on a twelve-tone row?",
+  "answer": "Schoenberg's Suite for Piano, Op. 25",
+  "wrong": [
+   "Berg's Wozzeck",
+   "Webern's Symphony, Op. 21",
+   "Schoenberg's Pierrot lunaire"
+  ],
+  "note": "Begun in 1921."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 2,
+  "type": "choice",
+  "q": "Which was the first piece of musique concrète?",
+  "answer": "Schaeffer's Étude aux chemins de fer",
+  "wrong": [
+   "Varèse's Poème électronique",
+   "Stockhausen's Studie I",
+   "Cage's Imaginary Landscape No. 1"
+  ],
+  "note": "Broadcast in 1948."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 2,
+  "type": "choice",
+  "q": "Which famous composer wrote one of the first original film scores, in 1908?",
+  "answer": "Camille Saint-Saëns",
+  "wrong": [
+   "Claude Debussy",
+   "Erik Satie",
+   "Richard Strauss"
+  ],
+  "note": "L'assassinat du duc de Guise."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 2,
+  "type": "choice",
+  "q": "Which composer is often cited as one of the most prolific in history, with over 3,000 works?",
+  "answer": "Georg Philipp Telemann",
+  "wrong": [
+   "Johann Sebastian Bach",
+   "Wolfgang Amadeus Mozart",
+   "Joseph Haydn"
+  ],
+  "note": "Including over a thousand church cantatas."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 1,
+  "type": "choice",
+  "q": "How many numbered symphonies did Haydn write?",
+  "answer": "104",
+  "wrong": [
+   "9",
+   "41",
+   "56"
+  ],
+  "note": "Mozart's last was No. 41, Beethoven wrote nine."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 2,
+  "type": "choice",
+  "q": "How many keyboard sonatas did Domenico Scarlatti compose?",
+  "answer": "555",
+  "wrong": [
+   "32",
+   "104",
+   "212"
+  ],
+  "note": "Catalogued by Ralph Kirkpatrick."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 2,
+  "type": "choice",
+  "q": "Which composer wrote over six hundred songs?",
+  "answer": "Franz Schubert",
+  "wrong": [
+   "Robert Schumann",
+   "Johannes Brahms",
+   "Hugo Wolf"
+  ],
+  "note": "Plus symphonies, sonatas and chamber music."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 2,
+  "type": "choice",
+  "q": "Which performance is planned to last until the year 2640?",
+  "answer": "Cage's Organ²/ASLSP in Halberstadt",
+  "wrong": [
+   "Wagner's Ring at Bayreuth",
+   "Satie's Vexations in Paris",
+   "Riley's In C in San Francisco"
+  ],
+  "note": "It began in 2001."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 1,
+  "type": "choice",
+  "q": "Which symphony's premiere was advertised with over a thousand performers?",
+  "answer": "Mahler's Eighth",
+  "wrong": [
+   "Beethoven's Ninth",
+   "Berlioz's Symphonie fantastique",
+   "Shostakovich's Seventh"
+  ],
+  "note": "Munich, 1910."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 1,
+  "type": "choice",
+  "q": "For how many independent voices is Tallis's Spem in alium written?",
+  "answer": "Forty",
+  "wrong": [
+   "Twelve",
+   "Twenty-four",
+   "Sixty"
+  ],
+  "note": "Eight five-voice choirs."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 2,
+  "type": "choice",
+  "q": "Over how many evenings is Wagner's Ring cycle performed?",
+  "answer": "Four",
+  "wrong": [
+   "One",
+   "Two",
+   "Seven"
+  ],
+  "note": "Das Rheingold, Die Walküre, Siegfried, Götterdämmerung."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 3,
+  "type": "choice",
+  "q": "Which is the earliest surviving opera composed and performed in the Americas?",
+  "answer": "La púrpura de la rosa",
+  "wrong": [
+   "La Partenope",
+   "Il Guarany",
+   "Celos aun del aire matan"
+  ],
+  "note": "Lima, 1701, by Tomás de Torrejón y Velasco."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 1,
+  "type": "choice",
+  "q": "Who was the first woman to win the Prix de Rome in composition?",
+  "answer": "Lili Boulanger",
+  "wrong": [
+   "Nadia Boulanger",
+   "Cécile Chaminade",
+   "Germaine Tailleferre"
+  ],
+  "note": "In 1913."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 2,
+  "type": "choice",
+  "q": "Who wrote the earliest surviving opera by a woman?",
+  "answer": "Francesca Caccini",
+  "wrong": [
+   "Barbara Strozzi",
+   "Ethel Smyth",
+   "Fanny Hensel"
+  ],
+  "note": "1625."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 3,
+  "type": "choice",
+  "q": "Who became the youngest winner of the Pulitzer Prize for Music, in 2013?",
+  "answer": "Caroline Shaw",
+  "wrong": [
+   "John Adams",
+   "Steve Reich",
+   "Jennifer Higdon"
+  ],
+  "note": "For Partita for 8 Voices."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 2,
+  "type": "choice",
+  "q": "Which electronic instrument, invented in Russia around 1920, is played without being touched?",
+  "answer": "The theremin",
+  "wrong": [
+   "The ondes Martenot",
+   "The Moog synthesizer",
+   "The Hammond organ"
+  ],
+  "note": "Invented by Léon Theremin."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 3,
+  "type": "choice",
+  "q": "Which composer recorded part of one of his Hungarian Dances for Edison's company in 1889?",
+  "answer": "Johannes Brahms",
+  "wrong": [
+   "Franz Liszt",
+   "Pyotr Tchaikovsky",
+   "Antonín Dvořák"
+  ],
+  "note": "One of the earliest recordings of a major composer."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 3,
+  "type": "choice",
+  "q": "Which London theatre, opened in 1881, was the first public building lit entirely by electricity?",
+  "answer": "The Savoy Theatre",
+  "wrong": [
+   "Covent Garden",
+   "The Royal Albert Hall",
+   "Drury Lane"
+  ],
+  "note": "Home of Gilbert and Sullivan."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 3,
+  "type": "choice",
+  "q": "Which pianist's London concerts of 1840 were advertised as 'recitals', an early use of the word?",
+  "answer": "Franz Liszt",
+  "wrong": [
+   "Frédéric Chopin",
+   "Clara Schumann",
+   "Sigismond Thalberg"
+  ],
+  "note": "He played whole programmes alone."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 2,
+  "type": "choice",
+  "q": "Who wrote the first concertos for keyboard and orchestra?",
+  "answer": "Johann Sebastian Bach",
+  "wrong": [
+   "Mozart",
+   "Handel",
+   "Haydn"
+  ],
+  "note": "For his Collegium Musicum in Leipzig."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 2,
+  "type": "choice",
+  "q": "In which year did the first Bayreuth Festival open with the complete Ring?",
+  "answer": "1876",
+  "wrong": [
+   "1848",
+   "1865",
+   "1901"
+  ],
+  "note": "13 August 1876."
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 2,
+  "type": "order",
+  "q": "Put these firsts in chronological order, earliest first.",
+  "things": [
+   {
+    "text": "First printed polyphony (Odhecaton)",
+    "value": 1501
+   },
+   {
+    "text": "First surviving opera (Euridice)",
+    "value": 1600
+   },
+   {
+    "text": "First public opera house",
+    "value": 1637
+   },
+   {
+    "text": "First music written for the piano",
+    "value": 1732
+   }
+  ]
+ },
+ {
+  "quiz": "firsts-and-records",
+  "level": 2,
+  "type": "truefalse",
+  "q": "The first opera by a woman staged at the Metropolitan Opera was by Ethel Smyth.",
+  "answer": true,
+  "note": "Der Wald, 1903."
+ }
+]

@@ -1,0 +1,1268 @@
+[
+ {
+  "id": "sonnet",
+  "term": "Sonnet",
+  "kind": "verse-form",
+  "level": 1,
+  "short": "A fourteen-line poem, usually in iambic pentameter or hendecasyllables",
+  "text": "A sonnet is a poem of fourteen lines with a set rhyme scheme and a turn of thought (the volta). Its main types are the Petrarchan, Shakespearean and Spenserian.",
+  "details": "The sonnet was invented around the 1230s at the Sicilian court of Emperor Frederick II, probably by the notary Giacomo da Lentini. Dante and above all Petrarch made it the vehicle of love poetry; it spread to Spain (Garcilaso, Lope de Vega, Quevedo), France (Ronsard, du Bellay) and England (Wyatt, Surrey, Sidney, Shakespeare, Milton). Wordsworth revived it, and it has never died: Baudelaire, Rilke's Sonnets to Orpheus, Neruda's love sonnets. Lope de Vega even wrote a sonnet about having to write a sonnet.",
+  "lang": "Italian sonetto, 'little song'",
+  "examples": [
+   {
+    "author": "lope",
+    "title": "Instant Sonnet (Soneto de repente)",
+    "quote": {
+     "original": "Un soneto me manda hacer Violante, / que en mi vida me he visto en tanto aprieto; / catorce versos dicen que es soneto; / burla burlando van los tres delante.",
+     "english": "Violante orders me to write a sonnet; never in my life have I been in such a fix. Fourteen lines, they say, make a sonnet; joke by joke, three are already done.",
+     "translator": "pack"
+    },
+    "note": "A sonnet that counts its own lines as it goes."
+   },
+   {
+    "author": "wordsworth",
+    "title": "Nuns Fret Not",
+    "quote": {
+     "original": "Nuns fret not at their convent's narrow room;",
+     "english": "",
+     "translator": ""
+    },
+    "note": "A sonnet defending the sonnet's narrow room."
+   }
+  ],
+  "related": [
+   "petrarchan-sonnet",
+   "shakespearean-sonnet",
+   "spenserian-sonnet",
+   "volta",
+   "sonnet-sequence"
+  ]
+ },
+ {
+  "id": "petrarchan-sonnet",
+  "term": "Petrarchan sonnet",
+  "aka": [
+   "Italian sonnet"
+  ],
+  "kind": "verse-form",
+  "level": 2,
+  "short": "Octave abbaabba plus sestet cdecde or cdcdcd",
+  "text": "The Petrarchan or Italian sonnet divides into an octave (eight lines, abbaabba) that presents a problem or feeling and a sestet (six lines, cdecde or cdcdcd) that answers or turns it.",
+  "details": "Francesco Petrarca (1304–1374) wrote 317 sonnets for Laura in his Canzoniere. The form's two unequal parts suit argument and reversal; the volta falls at line 9. Milton's sonnets, Wordsworth's 'The world is too much with us', Keats's 'On First Looking into Chapman's Homer' and Elizabeth Barrett Browning's sonnets are Petrarchan in English.",
+  "examples": [
+   {
+    "author": "petrarch",
+    "title": "Canzoniere 134",
+    "quote": {
+     "original": "Pace non trovo, et non ò da far guerra; / e temo, et spero; et ardo, et son un ghiaccio;",
+     "english": "I find no peace, and have no means to make war; and I fear, and hope; and burn, and am ice;",
+     "translator": "pack"
+    },
+    "note": "The lover's contradictions: the root of the Petrarchan conceit."
+   },
+   {
+    "author": "milton",
+    "title": "When I Consider How My Light Is Spent",
+    "quote": {
+     "original": "When I consider how my light is spent, / Ere half my days, in this dark world and wide,",
+     "english": "",
+     "translator": ""
+    },
+    "note": "A Petrarchan sonnet on Milton's blindness."
+   }
+  ],
+  "related": [
+   "sonnet",
+   "volta"
+  ]
+ },
+ {
+  "id": "shakespearean-sonnet",
+  "term": "Shakespearean sonnet",
+  "aka": [
+   "English sonnet",
+   "Elizabethan sonnet"
+  ],
+  "kind": "verse-form",
+  "level": 1,
+  "short": "Three quatrains and a couplet: abab cdcd efef gg",
+  "text": "The Shakespearean or English sonnet has three quatrains and a final rhyming couplet (abab cdcd efef gg), often with a sharp turn or summary in the couplet.",
+  "details": "Henry Howard, Earl of Surrey, devised the scheme in the 1530s–40s because English has fewer rhymes than Italian. Shakespeare's 154 Sonnets (published 1609) made it famous: most address a young man, the later ones a 'dark lady'. The couplet can clinch an argument, as in Sonnet 18's promise that the poem will keep the beloved alive.",
+  "examples": [
+   {
+    "author": "shakespeare",
+    "title": "Sonnet 18",
+    "quote": {
+     "original": "So long as men can breathe or eyes can see, / So long lives this, and this gives life to thee.",
+     "english": "",
+     "translator": ""
+    },
+    "note": "The closing couplet (gg) makes the claim of poetic immortality."
+   },
+   {
+    "author": "shakespeare",
+    "title": "Sonnet 130",
+    "quote": {
+     "original": "My mistress' eyes are nothing like the sun;",
+     "english": "",
+     "translator": ""
+    },
+    "note": "An anti-Petrarchan sonnet that mocks the usual comparisons."
+   }
+  ],
+  "related": [
+   "sonnet",
+   "couplet",
+   "quatrain"
+  ]
+ },
+ {
+  "id": "spenserian-sonnet",
+  "term": "Spenserian sonnet",
+  "kind": "verse-form",
+  "level": 2,
+  "short": "Interlinked quatrains and a couplet: abab bcbc cdcd ee",
+  "text": "The Spenserian sonnet links its three quatrains by carrying a rhyme from one into the next (abab bcbc cdcd ee), ending with a couplet.",
+  "details": "Edmund Spenser used it in Amoretti (1595), a sequence celebrating his courtship of Elizabeth Boyle that ends in the marriage poem Epithalamion. The chain of rhymes mirrors the interlaced stanza of his Faerie Queene.",
+  "examples": [
+   {
+    "author": "spenser",
+    "title": "Amoretti 75",
+    "quote": {
+     "original": "One day I wrote her name upon the strand, / But came the waves and washed it away:",
+     "english": "",
+     "translator": ""
+    },
+    "note": "The opening of Spenser's most famous sonnet, on poetry outlasting time."
+   }
+  ],
+  "related": [
+   "sonnet",
+   "spenserian-stanza"
+  ]
+ },
+ {
+  "id": "sonnet-sequence",
+  "term": "Sonnet sequence",
+  "kind": "verse-form",
+  "level": 2,
+  "short": "A series of linked sonnets telling a story or exploring a love",
+  "text": "A sonnet sequence (or cycle) is a group of sonnets that together trace a relationship, a story or a meditation.",
+  "details": "Petrarch's Canzoniere set the model: 366 poems for Laura, before and after her death. Elizabethan England caught a sonnet craze after Sidney's Astrophil and Stella (written early 1580s, printed 1591): Spenser's Amoretti, Shakespeare's Sonnets. Later sequences include Elizabeth Barrett Browning's Sonnets from the Portuguese (1850) and Rilke's Sonnets to Orpheus (1923).",
+  "examples": [
+   {
+    "author": "sidney",
+    "title": "Astrophil and Stella",
+    "quote": {
+     "original": "Loving in truth, and fain in verse my love to show,",
+     "english": "",
+     "translator": ""
+    },
+    "note": "The first sonnet, written in alexandrines, ends with the Muse's advice 'look in thy heart, and write'."
+   }
+  ],
+  "related": [
+   "sonnet",
+   "petrarchan-sonnet"
+  ]
+ },
+ {
+  "id": "villanelle",
+  "term": "Villanelle",
+  "kind": "verse-form",
+  "level": 2,
+  "short": "Nineteen lines on two rhymes, with two alternating refrains",
+  "text": "A villanelle has nineteen lines: five tercets (aba) and a quatrain (abaa). The first and third lines return alternately as refrains and come together at the end.",
+  "details": "The name comes from the Italian villanella, a rustic song. The fixed form descends from Jean Passerat's 'J'ay perdu ma Tourterelle' (1606), codified by 19th-century French theorists and taken up by English poets. Its obsessive refrains suit grief and compulsion: Dylan Thomas's 'Do not go gentle into that good night' (1951) and Elizabeth Bishop's 'One Art' (1976). Sylvia Plath wrote 'Mad Girl's Love Song' as a student.",
+  "lang": "Italian villanella, 'country song'",
+  "examples": [
+   {
+    "author": "plath",
+    "title": "Mad Girl's Love Song",
+    "quote": {
+     "original": "I shut my eyes and all the world drops dead;",
+     "english": "",
+     "translator": ""
+    },
+    "note": "The first refrain of Plath's villanelle."
+   }
+  ],
+  "related": [
+   "refrain",
+   "terza-rima"
+  ]
+ },
+ {
+  "id": "sestina",
+  "term": "Sestina",
+  "kind": "verse-form",
+  "level": 3,
+  "short": "Six stanzas rotating the same six end-words, plus an envoi",
+  "text": "A sestina has six six-line stanzas and a three-line envoi. Instead of rhymes, the same six end-words return in every stanza in a rotating order (6-1-5-2-4-3), and all six appear in the envoi.",
+  "details": "The troubadour Arnaut Daniel invented it around 1200. Dante wrote one ('Al poco giorno e al gran cerchio d'ombra', with end-words shadow, hills, grass, green, stone, lady) and Petrarch nine; Sidney wrote a double sestina, Kipling a 'Sestina of the Tramp-Royal' (1896), and Pound, Auden and Bishop revived it. The returning words make it a form of obsession.",
+  "lang": "Italian sestina, from sesto, 'sixth'",
+  "examples": [
+   {
+    "author": "dante",
+    "title": "Rime (Al poco giorno e al gran cerchio d'ombra)",
+    "quote": {
+     "original": "Al poco giorno e al gran cerchio d'ombra",
+     "english": "To the short day and the great circle of shadow",
+     "translator": "pack"
+    },
+    "note": "The first line of Dante's sestina; 'ombra' (shadow) is one of the six end-words."
+   }
+  ],
+  "related": [
+   "ballade"
+  ]
+ },
+ {
+  "id": "ballad",
+  "term": "Ballad",
+  "kind": "verse-form",
+  "level": 1,
+  "short": "A narrative song or poem in short stanzas, often with a refrain",
+  "text": "A ballad tells a story, usually tragic, in simple stanzas (most often the ballad stanza), with dialogue, repetition and abrupt leaps.",
+  "details": "Folk ballads were sung and passed on orally across Europe; Francis Child collected 305 English and Scottish ballads (1882–98). Spain has its romances, Germany its Balladen. The Romantics wrote literary ballads: Wordsworth and Coleridge's Lyrical Ballads (1798) opened with 'The Rime of the Ancient Mariner', Goethe wrote 'Erlkönig' (1782), and Keats 'La Belle Dame sans Merci'.",
+  "examples": [
+   {
+    "author": "goethe",
+    "title": "The Erl-King",
+    "quote": {
+     "original": "Wer reitet so spät durch Nacht und Wind? / Es ist der Vater mit seinem Kind;",
+     "english": "Who rides so late through night and wind? It is the father with his child;",
+     "translator": "pack"
+    },
+    "note": "A literary ballad opening with a question and answer."
+   },
+   {
+    "author": "coleridge",
+    "title": "The Rime of the Ancient Mariner",
+    "quote": {
+     "original": "It is an ancient Mariner, / And he stoppeth one of three.",
+     "english": "",
+     "translator": ""
+    },
+    "note": "A literary ballad in ballad stanzas."
+   }
+  ],
+  "related": [
+   "ballad-stanza",
+   "refrain",
+   "ballade"
+  ]
+ },
+ {
+  "id": "ballade",
+  "term": "Ballade",
+  "kind": "verse-form",
+  "level": 3,
+  "short": "A French form: three eight-line stanzas and an envoi, with a refrain",
+  "text": "The ballade has three stanzas of eight lines (ababbcbC) on the same rhymes and a four-line envoi (bcbC), each ending with the same refrain line. The envoi often begins 'Prince'.",
+  "details": "It flourished in 14th- and 15th-century France with Guillaume de Machaut, Christine de Pizan, Charles d'Orléans and François Villon, whose 'Ballade des dames du temps jadis' asks where the famous women of the past have gone. It is not the same as the narrative ballad.",
+  "examples": [
+   {
+    "author": "villon",
+    "title": "Ballade of the Ladies of Times Past",
+    "quote": {
+     "original": "Mais où sont les neiges d'antan?",
+     "english": "But where are the snows of yester-year?",
+     "translator": "Dante Gabriel Rossetti"
+    },
+    "note": "The refrain that ends each stanza and the envoi."
+   }
+  ],
+  "related": [
+   "ballad",
+   "refrain",
+   "ubi-sunt"
+  ]
+ },
+ {
+  "id": "ode",
+  "term": "Ode",
+  "kind": "verse-form",
+  "level": 1,
+  "short": "A formal, elevated lyric addressing a subject",
+  "text": "An ode is a serious lyric poem, often addressed to a person, thing or idea, in an elevated style and elaborate stanzas.",
+  "details": "Pindar (5th century BC) wrote choral odes for victors at the Olympic and other games, in triads of strophe, antistrophe and epode. Horace wrote calmer, personal odes in regular stanzas. Abraham Cowley's 'Pindarics' launched the irregular English ode; Schiller's 'An die Freude' (set by Beethoven), and the great odes of Keats (1819) and Shelley are Romantic peaks. Neruda's Odas elementales (1954) addressed onions and socks.",
+  "lang": "Greek oide, 'song'",
+  "examples": [
+   {
+    "author": "pindar",
+    "title": "Olympian Ode 1",
+    "quote": {
+     "original": "Ἄριστον μὲν ὕδωρ,",
+     "english": "Best is water,",
+     "translator": "pack"
+    },
+    "note": "The opening of Pindar's ode for Hieron of Syracuse."
+   },
+   {
+    "author": "keats",
+    "title": "Ode to a Nightingale",
+    "quote": {
+     "original": "My heart aches, and a drowsy numbness pains / My sense, as though of hemlock I had drunk,",
+     "english": "",
+     "translator": ""
+    },
+    "note": "A Romantic ode in ten-line stanzas."
+   }
+  ],
+  "related": [
+   "apostrophe",
+   "sapphic-stanza"
+  ]
+ },
+ {
+  "id": "elegy",
+  "term": "Elegy",
+  "kind": "verse-form",
+  "level": 1,
+  "short": "A poem of mourning or reflection on death",
+  "text": "An elegy laments the dead or meditates on loss and mortality. A pastoral elegy mourns in the guise of shepherds.",
+  "details": "In Greek and Latin, 'elegy' meant any poem in elegiac couplets, including love poems. The pastoral elegy runs from Theocritus's lament for Daphnis to Milton's Lycidas (1637, for his drowned college friend Edward King), Shelley's Adonais (1821, for Keats) and Arnold's Thyrsis. Other great elegies: Jorge Manrique's Coplas for his father, Tennyson's In Memoriam (1850), Whitman's 'When Lilacs Last in the Dooryard Bloom'd' (for Lincoln) and Lorca's lament for the bullfighter Ignacio Sánchez Mejías.",
+  "lang": "Greek elegos, 'lament'",
+  "examples": [
+   {
+    "author": "milton",
+    "title": "Lycidas",
+    "quote": {
+     "original": "Yet once more, O ye laurels, and once more / Ye myrtles brown, with ivy never sere,",
+     "english": "",
+     "translator": ""
+    },
+    "note": "The opening of the pastoral elegy for Edward King."
+   }
+  ],
+  "related": [
+   "elegiac-couplet",
+   "pastoral",
+   "ubi-sunt"
+  ]
+ },
+ {
+  "id": "epigram",
+  "term": "Epigram",
+  "kind": "verse-form",
+  "level": 1,
+  "short": "A short, witty poem with a pointed ending",
+  "text": "An epigram is a brief poem, often a couplet or quatrain, that ends in a witty or surprising point.",
+  "details": "The word means 'inscription': Greek epigrams were carved on tombs and offerings (Simonides' epitaph for the Spartans at Thermopylae). Martial perfected the satirical Latin epigram. Ben Jonson called his poems Epigrams; Pope wrote the couplet engraved on the collar of a dog he gave the Prince of Wales. Today the word also means any terse, witty saying.",
+  "lang": "Greek epigramma, 'inscription'",
+  "examples": [
+   {
+    "author": "pope",
+    "title": "Epigram Engraved on the Collar of a Dog",
+    "quote": {
+     "original": "I am his Highness' dog at Kew; / Pray tell me, sir, whose dog are you?",
+     "english": "",
+     "translator": ""
+    },
+    "note": "The sting comes in the last line."
+   },
+   {
+    "author": "jonson",
+    "title": "On My First Son",
+    "quote": {
+     "original": "Farewell, thou child of my right hand, and joy;",
+     "english": "",
+     "translator": ""
+    },
+    "note": "A grave epigram: the boy was named Benjamin, Hebrew for 'son of the right hand'."
+   }
+  ],
+  "related": [
+   "elegiac-couplet",
+   "couplet"
+  ]
+ },
+ {
+  "id": "limerick",
+  "term": "Limerick",
+  "kind": "verse-form",
+  "level": 1,
+  "short": "A comic five-line poem rhyming aabba",
+  "text": "A limerick is a humorous five-line poem (aabba) in anapestic rhythm: lines 1, 2 and 5 have three beats, lines 3 and 4 two.",
+  "details": "The form was popularised by Edward Lear's A Book of Nonsense (1846), whose limericks usually end by repeating the first line. The name is linked to the Irish county and city of Limerick, perhaps from a party song 'Will you come up to Limerick?'. Later writers made the last line the punchline.",
+  "examples": [
+   {
+    "author": "lear",
+    "title": "A Book of Nonsense",
+    "authorName": "Edward Lear",
+    "quote": {
+     "original": "There was an Old Man with a beard, / Who said, 'It is just as I feared!— / Two Owls and a Hen, / Four Larks and a Wren, / Have all built their nests in my beard!'",
+     "english": "",
+     "translator": ""
+    },
+    "note": "aabba, anapestic, absurd."
+   }
+  ],
+  "related": [
+   "anapest",
+   "epigram"
+  ]
+ },
+ {
+  "id": "haiku",
+  "term": "Haiku",
+  "kind": "verse-form",
+  "level": 1,
+  "short": "A Japanese poem of 5-7-5 syllables with a season word",
+  "text": "A haiku is a short Japanese poem of seventeen on (sound units) in three phrases of 5-7-5, usually with a season word (kigo) and a cutting word (kireji).",
+  "details": "It began as the hokku, the opening verse of linked renga. Matsuo Bashō (1644–1694) raised it to high art; Yosa Buson and Kobayashi Issa followed, and Masaoka Shiki gave it the name 'haiku' in the 1890s and made it independent. Imagist poets in English discovered it around 1910. A good haiku juxtaposes two images and leaves the connection to the reader.",
+  "examples": [
+   {
+    "author": "basho",
+    "title": "Old Pond",
+    "quote": {
+     "original": "古池や蛙飛び込む水の音",
+     "english": "The old pond: a frog jumps in, the sound of water.",
+     "translator": "pack"
+    },
+    "note": "furu ike ya / kawazu tobikomu / mizu no oto (1686). 'Ya' is the kireji; the frog is a spring kigo."
+   }
+  ],
+  "related": [
+   "kigo",
+   "kireji",
+   "renga",
+   "tanka",
+   "haibun"
+  ]
+ },
+ {
+  "id": "tanka",
+  "term": "Tanka",
+  "aka": [
+   "waka"
+  ],
+  "kind": "verse-form",
+  "level": 2,
+  "short": "A Japanese poem of 5-7-5-7-7 syllables (waka)",
+  "text": "A tanka ('short song') is a 31-on Japanese poem in five phrases of 5-7-5-7-7. It is the classical form of waka (Japanese poetry).",
+  "details": "It was the poetry of the Heian court: lovers exchanged tanka after a night together, and the imperial anthologies (Kokinshū, 905) ranked thousands of them. Ki no Tsurayuki's preface to the Kokinshū says Japanese poetry has the human heart as its seed. The Tale of Genji contains nearly 800 poems. The anthology Hyakunin Isshu (One Hundred Poets, One Poem Each) is still played as a card game at New Year.",
+  "examples": [
+   {
+    "author": "murasaki",
+    "title": "Hyakunin Isshu, poem 57",
+    "quote": {
+     "original": "めぐりあひて見しやそれともわかぬまに雲がくれにし夜半の月かな",
+     "english": "Meeting at last, before I could tell if it was you I saw, you hid in the clouds, midnight moon.",
+     "translator": "pack"
+    },
+    "note": "meguri aite / mishi ya sore tomo / wakanu ma ni / kumogakure nishi / yowa no tsuki kana: a friend glimpsed and gone like the moon. The first phrase has an extra syllable, a licence (jiamari)."
+   }
+  ],
+  "related": [
+   "haiku",
+   "renga",
+   "makurakotoba",
+   "kakekotoba"
+  ]
+ },
+ {
+  "id": "renga",
+  "term": "Renga",
+  "kind": "verse-form",
+  "level": 3,
+  "short": "Japanese linked verse composed by several poets in turn",
+  "text": "Renga is collaborative linked poetry: poets take turns adding stanzas of 5-7-5 and 7-7 on, each linking to the previous one but shifting away from the one before it.",
+  "details": "Serious renga peaked in the 15th century with masters such as Sōgi (Minase Sangin, 1488). Its comic, colloquial offshoot, haikai no renga, became Bashō's art; his school preferred the 36-stanza kasen. Strict rules governed where the moon and blossoms must appear. The opening stanza (hokku) later became the independent haiku.",
+  "examples": [
+   {
+    "author": "basho",
+    "title": "The Monkey's Straw Raincoat (Sarumino)",
+    "note": "The 1691 anthology of Bashō's school, with kasen renga composed by Bashō and his disciples."
+   }
+  ],
+  "related": [
+   "haiku",
+   "tanka"
+  ]
+ },
+ {
+  "id": "ghazal",
+  "term": "Ghazal",
+  "kind": "verse-form",
+  "level": 2,
+  "short": "Rhyming couplets with a refrain, signed with the poet's pen name",
+  "text": "A ghazal is a lyric of five to fifteen couplets (bayts or shers). Each couplet stands alone; all share a rhyme (qafiya) and often a refrain (radif). The first couplet (matla) rhymes in both lines; the last (maqta) usually contains the poet's pen name (takhallus).",
+  "details": "Born in Arabic love poetry, the ghazal was perfected in Persian by Saadi, Rumi and above all Hafez of Shiraz (14th century), then flourished in Ottoman Turkish (Fuzuli) and Urdu (Mir, Ghalib, Faiz). Its themes are love, longing, wine and mystical union, often all at once. Goethe's West-östlicher Divan (1819) answered Hafez, and German poets such as Rückert and Platen wrote ghazals.",
+  "lang": "Arabic ghazal, 'love talk'",
+  "examples": [
+   {
+    "author": "ghalib",
+    "title": "Divan-e Ghalib",
+    "quote": {
+     "original": "ہزاروں خواہشیں ایسی کہ ہر خواہش پہ دم نکلے / بہت نکلے مرے ارمان لیکن پھر بھی کم نکلے",
+     "english": "Thousands of desires, each worth dying for; many of my longings came true, and yet too few.",
+     "translator": "pack"
+    },
+    "note": "The matla: 'nikle' is the radif, 'dam / kam' the qafiya."
+   }
+  ],
+  "related": [
+   "radif",
+   "qafiya",
+   "matla",
+   "takhallus",
+   "bayt"
+  ]
+ },
+ {
+  "id": "rubai",
+  "term": "Rubai",
+  "aka": [
+   "rubaiyat (plural)"
+  ],
+  "kind": "verse-form",
+  "level": 2,
+  "short": "A Persian quatrain rhyming aaba (or aaaa)",
+  "text": "A rubai (plural rubaiyat) is a Persian quatrain, usually rhyming aaba, with a turn in the third, unrhymed line and a punch in the fourth.",
+  "details": "The form was used by Rudaki, Rumi and many others, and is linked above all with Omar Khayyam of Nishapur (1048–1131), mathematician and astronomer, to whom hundreds of quatrains are attributed (how many are really his is disputed). Edward FitzGerald's free English version, The Rubaiyat of Omar Khayyam (1859), became one of the most popular poems in English and kept the aaba scheme.",
+  "lang": "Arabic ruba'i, 'made of four'",
+  "examples": [
+   {
+    "author": "omar-khayyam",
+    "title": "Rubaiyat",
+    "quote": {
+     "original": "",
+     "english": "The Moving Finger writes; and, having writ, / Moves on: nor all thy Piety nor Wit / Shall lure it back to cancel half a Line, / Nor all thy Tears wash out a Word of it.",
+     "translator": "Edward FitzGerald"
+    },
+    "note": "FitzGerald's free English version keeps the aaba rhyme: writ / Wit / Line / it (text of the later editions)."
+   }
+  ],
+  "related": [
+   "quatrain",
+   "carpe-diem",
+   "ghazal"
+  ]
+ },
+ {
+  "id": "qasida",
+  "term": "Qasida",
+  "kind": "verse-form",
+  "level": 2,
+  "short": "The long Arabic ode on a single rhyme",
+  "text": "A qasida is a long monorhymed poem, classically in three movements: the nasib (remembering a lost love at an abandoned campsite), the rahil (a desert journey) and the main purpose: praise, boast, satire or elegy.",
+  "details": "It is the great form of pre-Islamic Arabic poetry, crowned by the Mu'allaqat, and of the Abbasid court, where al-Mutanabbi (915–965) wrote panegyrics for Sayf al-Dawla in Aleppo. Every line ends on the same rhyme. Persian, Turkish and Urdu poets adopted the qasida for praise poems; al-Busiri's Burda (13th century), in praise of the Prophet, is recited across the Muslim world.",
+  "lang": "Arabic qasida, 'purposeful (poem)'",
+  "examples": [
+   {
+    "author": "al-mutanabbi",
+    "title": "O the Burning of My Heart (Wa-harra qalbah)",
+    "quote": {
+     "original": "الخيل والليل والبيداء تعرفني / والسيف والرمح والقرطاس والقلم",
+     "english": "The horses, the night and the desert know me, and the sword, the spear, the paper and the pen.",
+     "translator": "pack"
+    },
+    "note": "A boast (fakhr) inside a qasida rhyming in -m."
+   }
+  ],
+  "related": [
+   "nasib",
+   "muallaqat",
+   "monorhyme",
+   "ghazal"
+  ]
+ },
+ {
+  "id": "shloka",
+  "term": "Shloka",
+  "kind": "verse-form",
+  "level": 2,
+  "short": "The Sanskrit epic couplet: four quarters of eight syllables",
+  "text": "The shloka (śloka) is the verse of the Sanskrit epics: two lines of sixteen syllables, each made of two eight-syllable quarters (padas), in the anushtubh meter, with rules mainly for the 5th to 7th syllables of each quarter.",
+  "details": "Tradition says the shloka was born when the sage Valmiki saw a hunter kill one of a pair of mating krauncha birds: his grief (shoka) poured out as a verse (shloka), and he went on to compose the Ramayana, earning the title adi-kavi, 'first poet'. The Mahabharata and the Bhagavad Gita are also mostly in shlokas.",
+  "lang": "Sanskrit śloka",
+  "examples": [
+   {
+    "author": "valmiki",
+    "title": "Ramayana",
+    "quote": {
+     "original": "मा निषाद प्रतिष्ठां त्वमगमः शाश्वतीः समाः। यत्क्रौञ्चमिथुनादेकमवधीः काममोहितम्॥",
+     "english": "May you find no rest, hunter, for endless years, for you killed one of the pair of krauncha birds, lost in love.",
+     "translator": "pack"
+    },
+    "note": "mā niṣāda pratiṣṭhāṃ tvam agamaḥ śāśvatīḥ samāḥ: the legendary first shloka."
+   }
+  ],
+  "related": [
+   "epic",
+   "quantitative-verse",
+   "kavya"
+  ]
+ },
+ {
+  "id": "regulated-verse",
+  "term": "Regulated verse",
+  "aka": [
+   "lüshi"
+  ],
+  "kind": "verse-form",
+  "level": 3,
+  "short": "Tang Chinese poem of eight lines with set tones and parallel couplets",
+  "text": "Regulated verse (lüshi) has eight lines of five or seven characters, one rhyme on the even lines, prescribed patterns of level and oblique tones, and parallel (antithetical) middle couplets (lines 3–4 and 5–6).",
+  "details": "Its rules were fixed in the early Tang dynasty (late 7th century), and it became the central form of the civil-service examinations and of Tang poetry. Du Fu (712–770) is its supreme master; his 'Spring View', written in occupied Chang'an in 757 during the An Lushan rebellion, opens with a famous parallel couplet. The four-line jueju follows similar tonal rules.",
+  "examples": [
+   {
+    "author": "du-fu",
+    "title": "Spring View",
+    "quote": {
+     "original": "國破山河在，城春草木深。",
+     "english": "The state is broken; mountains and rivers remain. Spring in the city: grass and trees grow deep.",
+     "translator": "pack"
+    },
+    "note": "Each line pairs with the other: state/city, broken/spring, mountains-rivers/grass-trees."
+   }
+  ],
+  "related": [
+   "jueju",
+   "ping-ze",
+   "antithesis"
+  ]
+ },
+ {
+  "id": "jueju",
+  "term": "Jueju",
+  "kind": "verse-form",
+  "level": 2,
+  "short": "A Chinese quatrain of five or seven characters per line",
+  "text": "A jueju ('cut-off lines') is a four-line Chinese poem with five or seven characters per line, following the tonal rules of regulated verse.",
+  "details": "Its brevity demands suggestion: a scene, a turn, an unstated feeling. Li Bai's 'Quiet Night Thought' (twenty characters) is perhaps the most memorised poem in China. The four lines often follow the pattern qi-cheng-zhuan-he: opening, development, turn, conclusion.",
+  "examples": [
+   {
+    "author": "li-bai",
+    "title": "Quiet Night Thought",
+    "quote": {
+     "original": "床前明月光，疑是地上霜。舉頭望明月，低頭思故鄉。",
+     "english": "Before my bed, the bright moonlight; I take it for frost on the ground. I raise my head and gaze at the bright moon; I lower my head and think of home.",
+     "translator": "pack"
+    },
+    "note": "Twenty characters: setting, illusion, turn, homesickness."
+   }
+  ],
+  "related": [
+   "regulated-verse",
+   "kishotenketsu"
+  ]
+ },
+ {
+  "id": "ci",
+  "term": "Ci (song lyric)",
+  "kind": "verse-form",
+  "level": 3,
+  "short": "Chinese lyrics written to the patterns of tunes",
+  "text": "A ci is a Chinese lyric written to fit the pattern (cipai) of an existing tune, which fixes the number of lines, their uneven lengths, tones and rhymes. The tune title says nothing about the content.",
+  "details": "The form grew from popular songs of the late Tang and flourished in the Song dynasty (960–1279). Critics distinguish the delicate, restrained (wanyue) style of Liu Yong and Li Qingzhao from the bold, unrestrained (haofang) style of Su Shi and Xin Qiji. Li Qingzhao's 'Slow Song' opens with fourteen reduplicated characters.",
+  "lang": "Chinese 詞 ci, 'words'",
+  "examples": [
+   {
+    "author": "li-qingzhao",
+    "title": "Slow Song (Shengsheng man)",
+    "quote": {
+     "original": "尋尋覓覓，冷冷清清，淒淒慘慘戚戚。",
+     "english": "Searching, seeking; cold, clear; sad, wretched, grieving.",
+     "translator": "pack"
+    },
+    "note": "Fourteen characters in seven doubled pairs, written to the tune 'Shengsheng man'."
+   }
+  ],
+  "related": [
+   "regulated-verse",
+   "epizeuxis"
+  ]
+ },
+ {
+  "id": "pantoum",
+  "term": "Pantoum",
+  "kind": "verse-form",
+  "level": 3,
+  "short": "Chained quatrains: lines 2 and 4 return as lines 1 and 3",
+  "text": "The pantoum, adapted from the Malay pantun, is a chain of quatrains (abab) in which the second and fourth lines of each stanza become the first and third of the next; often the last stanza returns to the poem's first line.",
+  "details": "Victor Hugo printed a translated Malay pantun in the notes to Les Orientales (1829), and French poets adapted the form. Baudelaire's 'Harmonie du soir' (1857) is a free pantoum whose repeating lines turn like a slow waltz.",
+  "lang": "Malay pantun",
+  "examples": [
+   {
+    "author": "baudelaire",
+    "title": "The Flowers of Evil (Harmonie du soir)",
+    "quote": {
+     "original": "Voici venir les temps où vibrant sur sa tige / Chaque fleur s'évapore ainsi qu'un encensoir;",
+     "english": "Now comes the time when, quivering on its stem, each flower breathes out like a censer;",
+     "translator": "pack"
+    },
+    "note": "The second line returns as the first line of the next stanza."
+   }
+  ],
+  "related": [
+   "refrain",
+   "quatrain"
+  ]
+ },
+ {
+  "id": "sijo",
+  "term": "Sijo",
+  "kind": "verse-form",
+  "level": 3,
+  "short": "A Korean three-line poem with a twist in the last line",
+  "text": "The sijo is a Korean form of three long lines (about 14–16 syllables each, in four groups), the third line beginning with a turn or surprise.",
+  "details": "It flourished in the Joseon dynasty (1392–1910) among scholars and kisaeng (female entertainers). Hwang Jini (16th century), the most celebrated kisaeng poet, punned on names: her famous sijo calls to a 'blue stream' (Byeokgyesu, also a nobleman's name) and mentions the 'bright moon' (Myeongwol, her own name).",
+  "examples": [
+   {
+    "author": "hwang-jini",
+    "title": "Blue Stream in the Green Hills",
+    "quote": {
+     "original": "청산리 벽계수야 수이 감을 자랑 마라",
+     "english": "Blue stream in the green hills, do not boast of flowing away so fast:",
+     "translator": "pack"
+    },
+    "note": "The first line; 'byeokgyesu' (blue stream) is also the name of the man she addresses."
+   }
+  ],
+  "related": [
+   "pun"
+  ]
+ },
+ {
+  "id": "doha",
+  "term": "Doha",
+  "kind": "verse-form",
+  "level": 3,
+  "short": "A rhymed couplet of Hindi and related languages",
+  "text": "The doha is a self-contained rhyming couplet used in medieval Hindi and Apabhramsha; each line has 24 matras (moras), divided 13 + 11.",
+  "details": "Its brevity made it the vehicle of proverbial wisdom and devotion: the bhakti poet Kabir (15th century, Varanasi) taught in dohas, and Tulsidas interspersed them through his Awadhi Ramcharitmanas (1570s), along with the four-line chaupai. Many dohas of Kabir are still quoted as proverbs in India.",
+  "examples": [
+   {
+    "author": "kabir",
+    "title": "Dohas",
+    "quote": {
+     "original": "बुरा जो देखन मैं चला, बुरा न मिलिया कोय। जो दिल खोजा आपना, मुझसा बुरा न कोय॥",
+     "english": "I went looking for the wicked and found no one wicked; when I searched my own heart, no one was as wicked as I.",
+     "translator": "pack"
+    },
+    "note": "A two-line doha with a turn in the second line."
+   }
+  ],
+  "related": [
+   "couplet"
+  ]
+ },
+ {
+  "id": "masnavi",
+  "term": "Masnavi",
+  "kind": "verse-form",
+  "level": 2,
+  "short": "Persian narrative poetry in rhyming couplets",
+  "text": "The masnavi is a long poem in rhyming couplets (aa bb cc…), each couplet with its own rhyme; it is the form of Persian epic, romance and mystical teaching.",
+  "details": "Because each couplet rhymes only internally, it suits tens of thousands of lines. Ferdowsi's Shahnameh (completed 1010), Nizami's Khamsa (including Layla and Majnun), Attar's The Conference of the Birds and Rumi's six-book Masnavi (13th century, Konya), sometimes called 'the Quran in Persian', are all masnavis.",
+  "lang": "Arabic mathnawi, 'doubled'",
+  "examples": [
+   {
+    "author": "rumi",
+    "title": "Masnavi",
+    "quote": {
+     "original": "بشنو این نی چون شکایت می‌کند / از جدایی‌ها حکایت می‌کند",
+     "english": "Listen to this reed, how it complains, telling a tale of separations.",
+     "translator": "pack"
+    },
+    "note": "The opening couplet: the reed cut from its reed-bed is the soul torn from God."
+   }
+  ],
+  "related": [
+   "couplet",
+   "epic",
+   "ghazal"
+  ]
+ },
+ {
+  "id": "blank-verse",
+  "term": "Blank verse",
+  "kind": "verse-form",
+  "level": 1,
+  "short": "Unrhymed iambic pentameter",
+  "text": "Blank verse is unrhymed iambic pentameter, the main line of English drama and of English epic and meditative poetry.",
+  "details": "The Earl of Surrey introduced it in his translation of books of the Aeneid (1540s). Marlowe's 'mighty line' made it the voice of Elizabethan drama, and Shakespeare loosened it into speech. Milton chose it for Paradise Lost (1667), defending 'English heroic verse without rime' against the fashion for rhymed couplets; Wordsworth's Prelude and Tennyson's 'Ulysses' are in blank verse.",
+  "examples": [
+   {
+    "author": "milton",
+    "title": "Paradise Lost",
+    "quote": {
+     "original": "The Measure is English Heroic Verse without Rime, as that of Homer in Greek, and of Virgil in Latin;",
+     "english": "",
+     "translator": ""
+    },
+    "note": "Milton's prefatory note 'The Verse' (1668)."
+   },
+   {
+    "author": "marlowe",
+    "title": "Doctor Faustus",
+    "quote": {
+     "original": "Was this the face that launch'd a thousand ships,",
+     "english": "",
+     "translator": ""
+    },
+    "note": "Marlowe's 'mighty line'."
+   }
+  ],
+  "related": [
+   "iambic-pentameter",
+   "free-verse",
+   "heroic-couplet"
+  ]
+ },
+ {
+  "id": "free-verse",
+  "term": "Free verse",
+  "aka": [
+   "vers libre"
+  ],
+  "kind": "verse-form",
+  "level": 1,
+  "short": "Poetry without regular meter or rhyme",
+  "text": "Free verse (vers libre) does without a regular metrical pattern or rhyme scheme, building its rhythm from phrases, breath, repetition and line breaks.",
+  "details": "Biblical psalms in translation and Macpherson's Ossian anticipated it; Walt Whitman's Leaves of Grass (1855) made it a democratic manifesto. In France, Rimbaud's 'Marine' and 'Mouvement' (1886) and the Symbolists Gustave Kahn and Jules Laforgue introduced vers libre. By the 1910s the Imagists, Eliot and Pound made it the norm of modern poetry.",
+  "examples": [
+   {
+    "author": "whitman",
+    "title": "Song of Myself",
+    "quote": {
+     "original": "I celebrate myself, and sing myself, / And what I assume you shall assume, / For every atom belonging to me as good belongs to you.",
+     "english": "",
+     "translator": ""
+    },
+    "note": "Long, unmetered lines driven by repetition."
+   }
+  ],
+  "related": [
+   "blank-verse",
+   "prose-poem",
+   "anaphora"
+  ]
+ },
+ {
+  "id": "dramatic-monologue",
+  "term": "Dramatic monologue",
+  "kind": "verse-form",
+  "level": 2,
+  "short": "A poem spoken by a character to a silent listener",
+  "text": "A dramatic monologue is a poem in the voice of a character (not the poet), speaking to a silent listener at a dramatic moment and revealing more than he intends.",
+  "details": "Robert Browning perfected it in Dramatic Lyrics (1842): in 'My Last Duchess' the Duke of Ferrara, showing a portrait of his late wife to an envoy, lets slip that he had her killed. Tennyson's 'Ulysses' (1842) and Eliot's 'The Love Song of J. Alfred Prufrock' (1915) are other models. Its ancestor is Ovid's Heroides, verse letters by mythical heroines.",
+  "examples": [
+   {
+    "author": "robert-browning",
+    "title": "My Last Duchess",
+    "quote": {
+     "original": "That's my last Duchess painted on the wall, / Looking as if she were alive.",
+     "english": "",
+     "translator": ""
+    },
+    "note": "The Duke speaks; the listener never answers."
+   },
+   {
+    "author": "tennyson",
+    "title": "Ulysses",
+    "quote": {
+     "original": "To strive, to seek, to find, and not to yield.",
+     "english": "",
+     "translator": ""
+    },
+    "note": "The old Ulysses' final line."
+   }
+  ],
+  "related": [
+   "monologue",
+   "soliloquy",
+   "unreliable-narrator"
+  ]
+ },
+ {
+  "id": "stanza",
+  "term": "Stanza",
+  "kind": "stanza",
+  "level": 1,
+  "short": "A group of lines forming a unit of a poem",
+  "text": "A stanza is a group of lines set off as a unit, usually with a repeated pattern of meter and rhyme: couplet, tercet, quatrain, octave and so on.",
+  "details": "The word is Italian for 'room' or 'stopping place'; Dante in De vulgari eloquentia called the stanza the room that holds the whole art of the canzone. Fixed stanzas carry history: terza rima recalls Dante, ottava rima Ariosto, the Spenserian stanza The Faerie Queene. In Greek choral lyric the units were called strophes.",
+  "lang": "Italian stanza, 'room'",
+  "examples": [
+   {
+    "author": "coleridge",
+    "title": "The Rime of the Ancient Mariner",
+    "quote": {
+     "original": "Water, water, every where, / And all the boards did shrink; / Water, water, every where, / Nor any drop to drink.",
+     "english": "",
+     "translator": ""
+    },
+    "note": "A four-line stanza (quatrain) rhyming abcb."
+   }
+  ],
+  "related": [
+   "couplet",
+   "quatrain",
+   "ode"
+  ]
+ },
+ {
+  "id": "couplet",
+  "term": "Couplet",
+  "kind": "stanza",
+  "level": 1,
+  "short": "Two consecutive lines, usually rhymed",
+  "text": "A couplet is a pair of lines, usually rhyming and of the same length; it can be a whole poem, a stanza, or the ending of a sonnet or scene.",
+  "details": "Shakespeare often closes scenes with a rhyming couplet to signal an exit, and his sonnets end with one. Closed couplets, complete in sense, are the unit of Dryden and Pope; the Persian masnavi, the Hindi doha and the Tamil kural are couplet forms.",
+  "examples": [
+   {
+    "author": "shakespeare",
+    "title": "Hamlet",
+    "quote": {
+     "original": "The play's the thing / Wherein I'll catch the conscience of the king.",
+     "english": "",
+     "translator": ""
+    },
+    "note": "A rhyming couplet ends Act 2."
+   }
+  ],
+  "related": [
+   "heroic-couplet",
+   "masnavi",
+   "doha",
+   "bayt"
+  ]
+ },
+ {
+  "id": "heroic-couplet",
+  "term": "Heroic couplet",
+  "kind": "stanza",
+  "level": 2,
+  "short": "Rhyming pairs of iambic pentameter lines",
+  "text": "Heroic couplets are rhymed pairs of iambic pentameter lines (aa bb cc), usually 'closed', ending in a pause.",
+  "details": "Chaucer used them in most of The Canterbury Tales. They became the dominant meter of English poetry from Dryden (1660s) to the death of Pope (1744), used for satire, epic translation (Pope's Iliad) and moral essays. Their balance suits antithesis and epigram. 'Heroic' refers to their use in heroic (epic) poetry and drama.",
+  "examples": [
+   {
+    "author": "dryden",
+    "title": "Mac Flecknoe",
+    "quote": {
+     "original": "All human things are subject to decay, / And when fate summons, monarchs must obey:",
+     "english": "",
+     "translator": ""
+    },
+    "note": "The mock-heroic opening of Dryden's satire."
+   }
+  ],
+  "related": [
+   "couplet",
+   "iambic-pentameter",
+   "end-stopped-line",
+   "mock-epic"
+  ]
+ },
+ {
+  "id": "terza-rima",
+  "term": "Terza rima",
+  "kind": "stanza",
+  "level": 2,
+  "short": "Interlocking tercets rhyming aba bcb cdc",
+  "text": "Terza rima is a chain of three-line stanzas (tercets) in which the middle line of each sets the rhyme of the next: aba bcb cdc… ending with a single line or couplet.",
+  "details": "Dante invented it for the Divine Comedy (about 1308–1321); the forward-pulling rhyme mirrors the journey, and the number three echoes the Trinity. Boccaccio and Petrarch used it; in English Shelley's 'Ode to the West Wind' builds sonnets of terza rima. Derek Walcott's Omeros (1990) loosely adapts it to a Caribbean Homer.",
+  "lang": "Italian, 'third rhyme'",
+  "examples": [
+   {
+    "author": "dante",
+    "title": "Inferno",
+    "quote": {
+     "original": "Nel mezzo del cammin di nostra vita / mi ritrovai per una selva oscura, / ché la diritta via era smarrita. / Ahi quanto a dir qual era è cosa dura / esta selva selvaggia e aspra e forte / che nel pensier rinova la paura!",
+     "english": "Midway upon the journey of our life / I found myself within a forest dark, / For the straightforward pathway had been lost. / Ah me! how hard a thing it is to say / What was this forest savage, rough, and stern, / Which in the very thought renews the fear.",
+     "translator": "Henry Wadsworth Longfellow"
+    },
+    "note": "vita / oscura / smarrita, then dura / forte / paura: 'oscura' seeds the next rhyme."
+   }
+  ],
+  "related": [
+   "hendecasyllable"
+  ]
+ },
+ {
+  "id": "quatrain",
+  "term": "Quatrain",
+  "kind": "stanza",
+  "level": 1,
+  "short": "A stanza of four lines",
+  "text": "A quatrain is a four-line stanza or poem, with many rhyme schemes: abab (alternate), abba (envelope), aabb, abcb (ballad), aaba (rubai).",
+  "details": "It is the most common stanza in English and in many traditions: the ballad stanza, the In Memoriam stanza (abba), the Persian rubai, the Chinese jueju and the Tamil and Sanskrit four-line verses.",
+  "examples": [
+   {
+    "author": "blake",
+    "title": "The Tyger",
+    "quote": {
+     "original": "Tyger Tyger, burning bright, / In the forests of the night; / What immortal hand or eye, / Could frame thy fearful symmetry?",
+     "english": "",
+     "translator": ""
+    },
+    "note": "A quatrain of two rhyming couplets (aabb), the second a half rhyme."
+   }
+  ],
+  "related": [
+   "stanza",
+   "ballad-stanza",
+   "rubai",
+   "jueju"
+  ]
+ },
+ {
+  "id": "ballad-stanza",
+  "term": "Ballad stanza",
+  "aka": [
+   "common meter",
+   "common measure"
+  ],
+  "kind": "stanza",
+  "level": 1,
+  "short": "Four lines of 4-3-4-3 stresses rhyming abcb",
+  "text": "The ballad stanza is a quatrain whose lines alternate four and three stresses (usually iambic tetrameter and trimeter), rhyming abcb (or abab). In hymns it is called common meter.",
+  "details": "It is the stanza of folk ballads, of Protestant hymns (Isaac Watts) and of Emily Dickinson, who bent hymn meter to strange ends. Coleridge's 'Rime of the Ancient Mariner' is the most famous literary use.",
+  "examples": [
+   {
+    "author": "coleridge",
+    "title": "The Rime of the Ancient Mariner",
+    "quote": {
+     "original": "Water, water, every where, / Nor any drop to drink.",
+     "english": "",
+     "translator": ""
+    },
+    "note": "A four-stress line followed by a three-stress line."
+   }
+  ],
+  "related": [
+   "ballad",
+   "fourteener",
+   "quatrain"
+  ]
+ },
+ {
+  "id": "ottava-rima",
+  "term": "Ottava rima",
+  "kind": "stanza",
+  "level": 2,
+  "short": "An eight-line stanza rhyming abababcc",
+  "text": "Ottava rima is an eight-line stanza rhyming abababcc, in hendecasyllables (Italian) or iambic pentameter (English).",
+  "details": "Boccaccio used it in his Filostrato and Teseida (1330s–40s); it became the stanza of Italian chivalric epic (Pulci, Boiardo, Ariosto's Orlando Furioso, Tasso's Jerusalem Delivered) and of Camões' Portuguese epic The Lusiads (1572). Byron's Don Juan uses its final couplet for comic deflation; Yeats chose it for 'Sailing to Byzantium'.",
+  "lang": "Italian, 'eighth rhyme'",
+  "examples": [
+   {
+    "author": "byron",
+    "title": "Don Juan",
+    "quote": {
+     "original": "I want a hero: an uncommon want, / When every year and month sends forth a new one,",
+     "english": "",
+     "translator": ""
+    },
+    "note": "The opening of Don Juan's first ottava rima stanza."
+   },
+   {
+    "author": "camoes",
+    "title": "The Lusiads",
+    "quote": {
+     "original": "As armas e os barões assinalados",
+     "english": "The arms and the illustrious barons",
+     "translator": "pack"
+    },
+    "note": "The first line of Camões' epic, echoing Virgil's 'Arma virumque'."
+   }
+  ],
+  "related": [
+   "stanza",
+   "chivalric-romance",
+   "epic"
+  ]
+ },
+ {
+  "id": "rhyme-royal",
+  "term": "Rhyme royal",
+  "kind": "stanza",
+  "level": 3,
+  "short": "A seven-line stanza rhyming ababbcc",
+  "text": "Rhyme royal is a seven-line stanza of iambic pentameter rhyming ababbcc.",
+  "details": "Chaucer introduced it in English in Troilus and Criseyde and The Parliament of Fowls. The name is usually explained by its use in The Kingis Quair, attributed to King James I of Scotland. Shakespeare's The Rape of Lucrece (1594) is in rhyme royal.",
+  "examples": [
+   {
+    "author": "chaucer",
+    "title": "Troilus and Criseyde",
+    "quote": {
+     "original": "The double sorwe of Troilus to tellen,",
+     "english": "To tell the double sorrow of Troilus,",
+     "translator": "pack"
+    },
+    "note": "The first line of a poem in rhyme royal."
+   }
+  ],
+  "related": [
+   "stanza",
+   "ottava-rima"
+  ]
+ },
+ {
+  "id": "spenserian-stanza",
+  "term": "Spenserian stanza",
+  "kind": "stanza",
+  "level": 2,
+  "short": "Eight pentameters and an alexandrine rhyming ababbcbcc",
+  "text": "The Spenserian stanza has nine lines: eight of iambic pentameter and a final alexandrine (six feet), rhyming ababbcbcc.",
+  "details": "Edmund Spenser invented it for The Faerie Queene (1590–96). The long last line gives each stanza a slow, lingering close. The Romantics revived it: Byron's Childe Harold's Pilgrimage, Keats's 'The Eve of St Agnes', Shelley's Adonais.",
+  "examples": [
+   {
+    "author": "spenser",
+    "title": "The Faerie Queene",
+    "quote": {
+     "original": "A Gentle Knight was pricking on the plaine,",
+     "english": "",
+     "translator": ""
+    },
+    "note": "The first line: the Redcrosse Knight rides out."
+   }
+  ],
+  "related": [
+   "alexandrine",
+   "stanza",
+   "spenserian-sonnet"
+  ]
+ },
+ {
+  "id": "onegin-stanza",
+  "term": "Onegin stanza",
+  "kind": "stanza",
+  "level": 3,
+  "short": "Pushkin's fourteen-line stanza of iambic tetrameter",
+  "text": "The Onegin stanza has fourteen lines of iambic tetrameter rhyming AbAbCCddEffEgg (capitals for feminine rhymes, lower case for masculine).",
+  "details": "Pushkin invented it for his 'novel in verse' Eugene Onegin (1823–1831), about 400 stanzas long. It combines the alternating, paired and enclosing rhymes before ending in a couplet that often turns on a joke. Vikram Seth's The Golden Gate (1986) is a novel in Onegin stanzas set in San Francisco.",
+  "examples": [
+   {
+    "author": "pushkin",
+    "title": "Eugene Onegin",
+    "quote": {
+     "original": "Мой дядя самых честных правил,",
+     "english": "My uncle, a man of most honest principles,",
+     "translator": "pack"
+    },
+    "note": "The first line, with a feminine ending (rhyme A)."
+   }
+  ],
+  "related": [
+   "tetrameter",
+   "sonnet",
+   "stanza"
+  ]
+ },
+ {
+  "id": "sapphic-stanza",
+  "term": "Sapphic stanza",
+  "aka": [
+   "Sapphics"
+  ],
+  "kind": "stanza",
+  "level": 3,
+  "short": "Three eleven-syllable lines and a short fourth, after Sappho",
+  "text": "The Sapphic stanza has three lines of eleven syllables and a short fifth-syllable line (the adonic: long-short-short-long-long), in quantitative meter.",
+  "details": "Sappho of Lesbos (about 600 BC) used it in her hymn to Aphrodite. Catullus imitated it, translating Sappho's poem of jealousy (his Poem 51), and Horace used it often in his Odes, alongside the Alcaic stanza of Sappho's contemporary Alcaeus. Swinburne and others tried it in English.",
+  "examples": [
+   {
+    "author": "sappho",
+    "title": "Hymn to Aphrodite (Fragment 1)",
+    "quote": {
+     "original": "ποικιλόθρον' ἀθανάτ' Ἀφρόδιτα,",
+     "english": "Immortal Aphrodite of the intricate throne,",
+     "translator": "pack"
+    },
+    "note": "The first line of the only complete poem of Sappho to survive."
+   }
+  ],
+  "related": [
+   "ode",
+   "quantitative-verse",
+   "stanza"
+  ]
+ },
+ {
+  "id": "burns-stanza",
+  "term": "Burns stanza",
+  "aka": [
+   "Standard Habbie"
+  ],
+  "kind": "stanza",
+  "level": 3,
+  "short": "Six lines rhyming aaabab, with two short lines",
+  "text": "The Burns stanza (Standard Habbie) has six lines rhyming aaabab: lines 1, 2, 3 and 5 are tetrameters, lines 4 and 6 dimeters.",
+  "details": "It takes its name 'Standard Habbie' from Robert Sempill's 17th-century elegy for the piper Habbie Simson, and was used by Scots poets before Burns made it his own in poems such as 'To a Mouse' and 'To a Louse' (1785–86). The short lines give a deflating, comic snap.",
+  "examples": [
+   {
+    "author": "burns",
+    "title": "To a Mouse",
+    "quote": {
+     "original": "Wee, sleekit, cow'rin, tim'rous beastie, / O, what a panic's in thy breastie!",
+     "english": "",
+     "translator": ""
+    },
+    "note": "The first two lines of the stanza; the short fourth line follows."
+   }
+  ],
+  "related": [
+   "stanza"
+  ]
+ },
+ {
+  "id": "refrain",
+  "term": "Refrain",
+  "kind": "stanza",
+  "level": 1,
+  "short": "A line or phrase repeated at intervals in a poem or song",
+  "text": "A refrain is a line, phrase or stanza repeated regularly, usually at the end of stanzas.",
+  "details": "Refrains come from song and communal performance: ballads, hymns, work songs. Fixed forms such as the ballade, rondeau, villanelle and triolet are built on them; Poe's 'The Raven' turns on its single word 'Nevermore'. A refrain can keep its words while its meaning darkens with each return.",
+  "examples": [
+   {
+    "author": "poe",
+    "title": "The Raven",
+    "quote": {
+     "original": "Quoth the Raven, 'Nevermore.'",
+     "english": "",
+     "translator": ""
+    },
+    "note": "The refrain, repeated until it becomes a verdict."
+   }
+  ],
+  "related": [
+   "ballade",
+   "villanelle",
+   "ballad",
+   "epizeuxis"
+  ]
+ },
+ {
+  "id": "volta",
+  "term": "Volta",
+  "kind": "stanza",
+  "level": 2,
+  "short": "The turn of thought in a sonnet",
+  "text": "The volta ('turn') is the point where a sonnet's argument or mood shifts: at line 9 in the Petrarchan sonnet, often at the final couplet in the Shakespearean.",
+  "details": "Petrarchan sonnets pivot from octave to sestet; Shakespeare's sonnets may turn at line 9 and again in the couplet, often signalled by 'But', 'Yet' or 'And yet'. Sonnet 130 spends twelve lines denying the mistress every conventional beauty, then turns in the couplet to affirm a truer love.",
+  "lang": "Italian volta, 'turn'",
+  "examples": [
+   {
+    "author": "shakespeare",
+    "title": "Sonnet 130",
+    "quote": {
+     "original": "And yet, by heaven, I think my love as rare / As any she belied with false compare.",
+     "english": "",
+     "translator": ""
+    },
+    "note": "The turn: after the mockery, a declaration."
+   }
+  ],
+  "related": [
+   "sonnet",
+   "petrarchan-sonnet",
+   "shakespearean-sonnet"
+  ]
+ }
+]

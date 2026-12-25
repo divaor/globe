@@ -1,0 +1,4463 @@
+[
+ {
+  "id": "goethe--faust-1",
+  "author": "goethe",
+  "title": "Faust, Part One",
+  "original": "Faust. Eine Tragödie",
+  "language": "German",
+  "year": "1808",
+  "published": {
+   "place": "Tübingen",
+   "at": [
+    9.0576,
+    48.5216
+   ]
+  },
+  "genre": "tragedy",
+  "forms": [
+   "verse"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "weimar-classicism",
+   "sturm-und-drang"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "A late-medieval German university town, Gretchen's little town and the Harz mountains",
+   "country": "DEU",
+   "text": "Goethe gives no date: the world is that of the 16th-century legend of Doctor Faustus, with a scholar's Gothic study, a student cellar in Leipzig and a witches' sabbath on the Brocken."
+  },
+  "places": [
+   {
+    "name": "Auerbachs Keller, Leipzig",
+    "at": [
+     12.3754,
+     51.339
+    ],
+    "role": "Mephistopheles' first stop with Faust: the drinking scene in the wine cellar"
+   },
+   {
+    "name": "Brocken, Harz",
+    "at": [
+     10.6156,
+     51.7991
+    ],
+    "role": "Walpurgis Night, the witches' sabbath on 30 April"
+   },
+   {
+    "name": "Knittlingen",
+    "at": [
+     8.757,
+     49.024
+    ],
+    "role": "Traditional birthplace of the historical Johann Georg Faust (c. 1480)"
+   },
+   {
+    "name": "Staufen im Breisgau",
+    "at": [
+     7.731,
+     47.882
+    ],
+    "role": "Where the historical Faust is said to have died around 1541"
+   },
+   {
+    "name": "Frankfurt am Main",
+    "at": [
+     8.6821,
+     50.1109
+    ],
+    "role": "Goethe's home town, where he saw the 1772 execution of the child-murderess Susanna Margaretha Brandt that shaped Gretchen's fate"
+   }
+  ],
+  "plot": "God allows Mephistopheles to tempt the despairing scholar Faust. Faust signs a wager: if he ever begs a moment to stay, his soul is forfeit. Rejuvenated in a witch's kitchen, he seduces the young Gretchen; her mother dies of a sleeping draught, her brother Valentin is killed by Faust, and Gretchen drowns their baby. In prison, mad, she refuses to flee and is saved by heaven as Faust is dragged away.",
+  "why": "The central work of German literature: it turned a puppet-play legend into a drama of modern restlessness, knowledge and desire, and gave the language hundreds of proverbs.",
+  "details": "Goethe worked on Faust for about sixty years. An early draft (the 'Urfaust') dates from the 1770s, a 'Fragment' appeared in 1790, and Part One was published by Cotta in 1808. It mixes every verse form, from Knittelvers doggerel to madrigal lines and songs, and every tone, from cellar farce to the Gretchen tragedy. Its songs (Gretchen at the Spinning Wheel, the King of Thule, the Song of the Flea) were set by Schubert, Beethoven, Berlioz and Mussorgsky, and the whole drama fed the operas of Gounod and Berlioz and Liszt's Faust Symphony.",
+  "firstLine": {
+   "original": "Ihr naht euch wieder, schwankende Gestalten,",
+   "english": "You come near again, you wavering shapes,",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "Habe nun, ach! Philosophie, / Juristerei und Medizin, / Und leider auch Theologie / Durchaus studiert, mit heißem Bemühn. / Da steh ich nun, ich armer Tor! / Und bin so klug als wie zuvor;",
+   "english": "I have now, alas, studied philosophy, law and medicine, and sadly theology too, thoroughly and with burning effort. And here I stand, poor fool, no wiser than before.",
+   "translator": "pack",
+   "speaker": "faust"
+  },
+  "characters": [
+   {
+    "id": "faust",
+    "name": "Heinrich Faust",
+    "role": "protagonist",
+    "text": "An ageing scholar who has mastered every faculty and found no meaning; he bets his soul that no pleasure will ever satisfy him."
+   },
+   {
+    "id": "mephistopheles",
+    "name": "Mephistopheles",
+    "role": "the devil",
+    "text": "Witty, cynical tempter: 'the spirit that always denies', part of the power that wills evil and always works good."
+   },
+   {
+    "id": "gretchen",
+    "name": "Gretchen (Margarete)",
+    "role": "heroine",
+    "text": "A pious young woman of the town whose love for Faust ends in infanticide, madness and salvation."
+   },
+   {
+    "id": "wagner",
+    "name": "Wagner",
+    "role": "Faust's assistant",
+    "text": "A dry pedant, the scholar Faust no longer wants to be."
+   },
+   {
+    "id": "valentin",
+    "name": "Valentin",
+    "role": "Gretchen's brother",
+    "text": "A soldier killed by Faust in a duel; dying, he curses his sister."
+   },
+   {
+    "id": "martha",
+    "name": "Marthe Schwerdtlein",
+    "role": "neighbour",
+    "text": "Gretchen's worldly neighbour, courted by Mephistopheles in the garden scenes."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "opera",
+    "composer": "gounod",
+    "title": "Faust"
+   },
+   {
+    "kind": "cantata",
+    "composer": "berlioz",
+    "title": "La damnation de Faust",
+    "catalog": "Op. 24"
+   },
+   {
+    "kind": "symphonic",
+    "composer": "liszt",
+    "title": "A Faust Symphony",
+    "catalog": "S.108"
+   },
+   {
+    "kind": "song",
+    "composer": "schubert",
+    "title": "Gretchen am Spinnrade",
+    "catalog": "D 118"
+   },
+   {
+    "kind": "song",
+    "composer": "beethoven",
+    "title": "Aus Goethes Faust (Song of the Flea)",
+    "catalog": "Op. 75 No. 3"
+   },
+   {
+    "kind": "song",
+    "composer": "mussorgsky",
+    "title": "Song of the Flea"
+   },
+   {
+    "kind": "overture",
+    "composer": "wagner",
+    "title": "A Faust Overture"
+   }
+  ],
+  "themes": [
+   "knowledge and its limits",
+   "the pact with the devil",
+   "desire",
+   "guilt and redemption",
+   "striving"
+  ],
+  "wiki": "Faust, Part One"
+ },
+ {
+  "id": "goethe--faust-2",
+  "author": "goethe",
+  "title": "Faust, Part Two",
+  "original": "Faust. Der Tragödie zweiter Teil",
+  "language": "German",
+  "year": "1832",
+  "published": {
+   "place": "Weimar",
+   "at": [
+    11.3235,
+    50.9795
+   ]
+  },
+  "genre": "tragedy",
+  "forms": [
+   "verse",
+   "allegory"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "weimar-classicism"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "The Emperor's court, mythical Greece and a stretch of reclaimed coast",
+   "country": "GRC",
+   "text": "Part Two leaves the small German town for the whole of history and myth: an imperial court, a Classical Walpurgis Night in Thessaly, Helen's Sparta and Arcadia, and finally a coast won from the sea."
+  },
+  "places": [
+   {
+    "name": "Pharsalus (Farsala), Thessaly",
+    "at": [
+     22.3833,
+     39.2967
+    ],
+    "role": "The Classical Walpurgis Night is held on the Pharsalian Fields"
+   },
+   {
+    "name": "Sparta",
+    "at": [
+     22.4297,
+     37.0755
+    ],
+    "role": "Helen returns to the palace of Menelaus in Act III"
+   },
+   {
+    "name": "Arcadia (Peloponnese)",
+    "at": [
+     22.37,
+     37.5
+    ],
+    "role": "Faust and Helen's idyll and the birth of Euphorion"
+   },
+   {
+    "name": "Weimar",
+    "at": [
+     11.3235,
+     50.9795
+    ],
+    "role": "Goethe sealed the finished manuscript in 1831, months before his death"
+   }
+  ],
+  "plot": "Faust serves a bankrupt emperor, inventing paper money with Mephistopheles, then searches for Helen of Troy through the Classical Walpurgis Night. He marries her in Arcadia; their son Euphorion, a portrait of Byron, falls to his death and Helen vanishes. Old and blind, Faust drains land from the sea, causing the deaths of the old couple Philemon and Baucis; at the instant he imagines a free people on free land he says the fatal words and dies, but angels carry his soul away.",
+  "why": "Goethe's testament: a vast allegory of modern economy, technology, classical beauty and striving, ending in the 'Eternal Feminine' that Mahler set in his Eighth Symphony.",
+  "details": "Goethe returned to Faust in his last years and completed the second part in 1831, sealing it to be published after his death; it appeared in 1832. Its five acts are almost independent dramas, crowded with mythological figures, from the homunculus in a glass vial to sirens and sphinxes. The final scene of mountain gorges and anchorites, the Chorus Mysticus and its last lines became the text of the second part of Mahler's Symphony No. 8 and of the last section of Schumann's Scenes from Goethe's Faust.",
+  "quote": {
+   "original": "Alles Vergängliche / Ist nur ein Gleichnis; / Das Unzulängliche, / Hier wird's Ereignis; / Das Unbeschreibliche, / Hier ist's getan; / Das Ewig-Weibliche / Zieht uns hinan.",
+   "english": "All that passes is only a likeness; the inadequate here becomes event; the indescribable here is done; the Eternal Feminine draws us upward.",
+   "translator": "pack",
+   "source": "Chorus Mysticus, the closing lines of the drama"
+  },
+  "characters": [
+   {
+    "id": "faust",
+    "name": "Faust",
+    "role": "protagonist",
+    "text": "Now a statesman, lover of Helen and engineer of new land."
+   },
+   {
+    "id": "mephistopheles",
+    "name": "Mephistopheles",
+    "role": "the devil",
+    "text": "Still at Faust's side, cheated of his soul at the end."
+   },
+   {
+    "id": "helen",
+    "name": "Helen of Troy",
+    "role": "the ideal of beauty",
+    "text": "Summoned from the underworld, she becomes Faust's wife in Arcadia.",
+    "at": [
+     22.37,
+     37.5
+    ]
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "symphonic",
+    "composer": "mahler",
+    "title": "Symphony No. 8 (Part II: closing scene of Faust)"
+   },
+   {
+    "kind": "choral",
+    "composer": "schumann",
+    "title": "Scenes from Goethe's Faust"
+   }
+  ],
+  "themes": [
+   "striving",
+   "beauty",
+   "money and progress",
+   "salvation",
+   "the Eternal Feminine"
+  ],
+  "wiki": "Faust, Part Two"
+ },
+ {
+  "id": "goethe--werther",
+  "author": "goethe",
+  "title": "The Sorrows of Young Werther",
+  "original": "Die Leiden des jungen Werthers",
+  "language": "German",
+  "year": "1774",
+  "published": {
+   "place": "Leipzig",
+   "at": [
+    12.3731,
+    51.3397
+   ]
+  },
+  "genre": "epistolary-novel",
+  "forms": [
+   "epistolary",
+   "first-person"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "sturm-und-drang",
+   "sentimentalism"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Wahlheim (modelled on Garbenheim near Wetzlar), Hesse",
+   "at": [
+    8.539,
+    50.565
+   ],
+   "country": "DEU",
+   "from": "1771",
+   "to": "1772",
+   "text": "The letters run from 4 May 1771 to December 1772 in a village and small town modelled on Garbenheim and Wetzlar, where Goethe had worked at the Imperial Chamber Court."
+  },
+  "places": [
+   {
+    "name": "Wetzlar",
+    "at": [
+     8.5049,
+     50.5558
+    ],
+    "role": "Goethe met Charlotte Buff here at a ball in 1772; the town of the novel"
+   },
+   {
+    "name": "Garbenheim",
+    "at": [
+     8.539,
+     50.565
+    ],
+    "role": "The village Goethe turned into Werther's beloved 'Wahlheim'"
+   },
+   {
+    "name": "Leipzig",
+    "at": [
+     12.3731,
+     51.3397
+    ],
+    "role": "Published here at the 1774 book fair"
+   }
+  ],
+  "plot": "Werther, a sensitive young man, writes to his friend Wilhelm about his love for Lotte, who is engaged to the sober Albert. He leaves, fails in a diplomatic post, returns and finds her married. After a last meeting in which he reads her Ossian, he borrows Albert's pistols and shoots himself.",
+  "why": "The first European bestseller and the manifesto of Sturm und Drang: it made Goethe famous overnight and set off a 'Werther fever' of blue coats, yellow waistcoats and, it was said, imitation suicides.",
+  "details": "Goethe wrote the novel in a few weeks in 1774, mixing his unrequited love for Charlotte Buff in Wetzlar with the suicide of his acquaintance Karl Wilhelm Jerusalem, who had borrowed pistols from Lotte's husband-to-be. The letters show only Werther's voice until an editor takes over to narrate his last days. Napoleon claimed to have read it seven times and discussed it with Goethe at Erfurt in 1808. Massenet turned it into one of the great French operas (1892).",
+  "firstLine": {
+   "original": "Wie froh bin ich, daß ich weg bin!",
+   "english": "How glad I am that I have got away!",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "Ich kehre in mich selbst zurück, und finde eine Welt!",
+   "english": "I turn back into myself and find a world!",
+   "translator": "pack",
+   "speaker": "werther"
+  },
+  "characters": [
+   {
+    "id": "werther",
+    "name": "Werther",
+    "role": "protagonist and letter-writer",
+    "text": "A young man of genius and excessive feeling, in love with nature, Homer, Ossian and Lotte.",
+    "at": [
+     8.539,
+     50.565
+    ]
+   },
+   {
+    "id": "lotte",
+    "name": "Lotte (Charlotte S.)",
+    "role": "beloved",
+    "text": "A warm, practical young woman who cares for her motherless siblings; engaged to Albert."
+   },
+   {
+    "id": "albert",
+    "name": "Albert",
+    "role": "rival",
+    "text": "Lotte's calm, reasonable fiancé, then husband; Werther dies with his pistols."
+   },
+   {
+    "id": "wilhelm",
+    "name": "Wilhelm",
+    "role": "addressee",
+    "text": "The friend to whom almost all the letters are written; he never answers on the page."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "opera",
+    "composer": "massenet",
+    "title": "Werther"
+   }
+  ],
+  "themes": [
+   "unrequited love",
+   "nature",
+   "suicide",
+   "feeling against society"
+  ],
+  "wiki": "The Sorrows of Young Werther"
+ },
+ {
+  "id": "goethe--italian-journey",
+  "author": "goethe",
+  "title": "Italian Journey",
+  "original": "Italienische Reise",
+  "language": "German",
+  "year": "1816",
+  "yearEnd": "1829",
+  "genre": "travel",
+  "forms": [
+   "prose",
+   "epistolary",
+   "first-person"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "weimar-classicism"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Italy from the Brenner to Sicily",
+   "at": [
+    12.4964,
+    41.9028
+   ],
+   "country": "ITA",
+   "from": "1786",
+   "to": "1788",
+   "text": "Goethe's real journey of September 1786 to June 1788, with Rome as its heart."
+  },
+  "places": [
+   {
+    "name": "Casa di Goethe, Via del Corso, Rome",
+    "at": [
+     12.479,
+     41.91
+    ],
+    "role": "Where he lodged with the painter Tischbein"
+   },
+   {
+    "name": "Palermo",
+    "at": [
+     13.3615,
+     38.1157
+    ],
+    "role": "In the public garden he searched for the 'primal plant'"
+   },
+   {
+    "name": "Vesuvius",
+    "at": [
+     14.426,
+     40.821
+    ],
+    "role": "He climbed the active volcano three times in 1787"
+   }
+  ],
+  "plot": "Goethe slips away from Karlsbad at three in the morning and travels incognito to Italy. In Verona, Venice and above all Rome he rediscovers classical art and himself; he climbs Vesuvius, sails to Sicily and returns to Rome before going home to Weimar in 1788, a changed man.",
+  "why": "The model of the German love affair with Italy: it turned the Grand Tour into an inner rebirth and announced Goethe's classical period.",
+  "details": "Goethe fled his duties at the Weimar court in 1786 and travelled under the name of the painter Johann Philipp Möller. Thirty years later he shaped his letters and diaries into a book, published in 1816 and 1817, with the 'Second Stay in Rome' added in 1829. It mixes sightseeing, geology, botany, carnival and art. The motto 'Auch ich in Arkadien!' ('I too in Arcadia!') and the portrait of Goethe in the Roman Campagna by Tischbein became icons of the classical journey south.",
+  "firstLine": {
+   "original": "Früh drei Uhr stahl ich mich aus Karlsbad, weil man mich sonst nicht fortgelassen hätte.",
+   "english": "At three in the morning I stole away from Karlsbad, because otherwise they would not have let me go.",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "Auch ich in Arkadien!",
+   "english": "I too in Arcadia!",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "goethe",
+    "name": "Goethe",
+    "role": "narrator and traveller",
+    "text": "The 37-year-old minister and poet, travelling incognito."
+   },
+   {
+    "id": "tischbein",
+    "name": "Johann Heinrich Wilhelm Tischbein",
+    "role": "painter and guide",
+    "text": "German painter in Rome, his host and companion to Naples."
+   }
+  ],
+  "journey": [
+   {
+    "place": "Karlsbad (Karlovy Vary)",
+    "at": [
+     12.871,
+     50.2319
+    ],
+    "text": "3 September 1786: he slips away before dawn."
+   },
+   {
+    "place": "Brenner Pass",
+    "at": [
+     11.5075,
+     47.0026
+    ],
+    "text": "Crossing the Alps into the south."
+   },
+   {
+    "place": "Lake Garda (Torbole)",
+    "at": [
+     10.875,
+     45.871
+    ],
+    "text": "First sight of the south; at Malcesine he is nearly arrested as a spy for sketching the castle."
+   },
+   {
+    "place": "Verona",
+    "at": [
+     10.9916,
+     45.4384
+    ],
+    "text": "The Roman amphitheatre, his first great antiquity."
+   },
+   {
+    "place": "Venice",
+    "at": [
+     12.3155,
+     45.4408
+    ],
+    "text": "Palladio, gondoliers singing Tasso, the sea."
+   },
+   {
+    "place": "Rome",
+    "at": [
+     12.4964,
+     41.9028
+    ],
+    "text": "Arrives 29 October 1786: 'only now do I begin to live'."
+   },
+   {
+    "place": "Naples",
+    "at": [
+     14.2681,
+     40.8518
+    ],
+    "text": "Spring 1787: Vesuvius, Pompeii and the bay."
+   },
+   {
+    "place": "Palermo",
+    "at": [
+     13.3615,
+     38.1157
+    ],
+    "text": "Sicily in April 1787, the key to everything, he says."
+   },
+   {
+    "place": "Rome",
+    "at": [
+     12.4964,
+     41.9028
+    ],
+    "text": "The second Roman stay, until April 1788."
+   },
+   {
+    "place": "Weimar",
+    "at": [
+     11.3235,
+     50.9795
+    ],
+    "text": "Home in June 1788."
+   }
+  ],
+  "themes": [
+   "rebirth",
+   "classical art",
+   "Italy",
+   "nature and science"
+  ],
+  "wiki": "Italian Journey"
+ },
+ {
+  "id": "goethe--elective-affinities",
+  "author": "goethe",
+  "title": "Elective Affinities",
+  "original": "Die Wahlverwandtschaften",
+  "language": "German",
+  "year": "1809",
+  "published": {
+   "place": "Tübingen",
+   "at": [
+    9.0576,
+    48.5216
+   ]
+  },
+  "genre": "novel",
+  "forms": [
+   "prose"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "weimar-classicism"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "An aristocratic country estate in Germany",
+   "country": "DEU",
+   "text": "An unnamed estate with a park, a lake and a new house on the hill, in Goethe's own time; no real place is named."
+  },
+  "plot": "Eduard and Charlotte, a married couple, invite the Captain and the young Ottilie to their estate. Like chemical elements, the four regroup: Eduard falls for Ottilie and Charlotte for the Captain. A child is born resembling the absent lovers; it drowns in the lake while in Ottilie's care, and Ottilie starves herself to death.",
+  "why": "A cool, modern novel of marriage and desire that borrows its title from chemistry; it influenced writers from Thomas Mann to Walter Benjamin.",
+  "details": "The title is a term of 18th-century chemistry (attractio electiva, from Torbern Bergman), explained by the characters themselves in a famous conversation: substances leave one partner for another as if by choice. Goethe wrote the novel in 1808 and 1809 and called it his best book. Its landscape gardening, tableaux vivants and symbols (the glass with the initials E and O that does not break) are as important as its plot.",
+  "characters": [
+   {
+    "id": "eduard",
+    "name": "Eduard",
+    "role": "baron",
+    "text": "Impulsive, wealthy husband who falls passionately for Ottilie."
+   },
+   {
+    "id": "charlotte",
+    "name": "Charlotte",
+    "role": "his wife",
+    "text": "Rational and self-controlled, drawn to the Captain."
+   },
+   {
+    "id": "ottilie",
+    "name": "Ottilie",
+    "role": "Charlotte's niece",
+    "text": "Silent, saintly girl whose renunciation ends in death."
+   }
+  ],
+  "themes": [
+   "marriage",
+   "chemistry of passion",
+   "renunciation",
+   "nature and culture"
+  ],
+  "wiki": "Elective Affinities"
+ },
+ {
+  "id": "goethe--wilhelm-meister",
+  "author": "goethe",
+  "title": "Wilhelm Meister's Apprenticeship",
+  "original": "Wilhelm Meisters Lehrjahre",
+  "language": "German",
+  "year": "1795",
+  "yearEnd": "1796",
+  "published": {
+   "place": "Berlin",
+   "at": [
+    13.405,
+    52.52
+   ]
+  },
+  "genre": "bildungsroman",
+  "forms": [
+   "prose"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "weimar-classicism"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Towns and country houses of 18th-century Germany",
+   "country": "DEU",
+   "text": "A merchant's son travels with actors through unnamed German towns and noble houses in Goethe's own century."
+  },
+  "places": [
+   {
+    "name": "Lake Maggiore",
+    "at": [
+     8.6,
+     45.95
+    ],
+    "role": "Mignon's lost Italian home, revealed at the end"
+   },
+   {
+    "name": "Weimar",
+    "at": [
+     11.3235,
+     50.9795
+    ],
+    "role": "Where Goethe, director of the court theatre, wrote the novel"
+   }
+  ],
+  "plot": "Wilhelm, a merchant's son, leaves home to join a troupe of actors and dreams of a national theatre; he stages Hamlet. He rescues the mysterious child Mignon and meets an old Harper. Gradually a secret Society of the Tower reveals that it has guided his education, and Wilhelm, giving up the stage, finds his place in life and marries Natalie.",
+  "why": "The model of the Bildungsroman, the novel of a young person's formation, imitated by Novalis, Dickens, Thomas Mann and many others.",
+  "details": "Goethe reworked an earlier theatrical novel into this book, published in 1795 and 1796; Schiller read it chapter by chapter. Its long discussion of Hamlet shaped how the Romantics read Shakespeare. The songs of Mignon and the Harper, above all 'Kennst du das Land' and 'Nur wer die Sehnsucht kennt', became the most often set lyrics in German song, by Beethoven, Schubert, Schumann, Wolf and Tchaikovsky, and Ambroise Thomas made Mignon the heroine of an opera.",
+  "quote": {
+   "original": "Kennst du das Land, wo die Zitronen blühn, / Im dunkeln Laub die Gold-Orangen glühn,",
+   "english": "Do you know the land where the lemons blossom, where golden oranges glow among dark leaves?",
+   "translator": "pack",
+   "speaker": "mignon"
+  },
+  "characters": [
+   {
+    "id": "wilhelm",
+    "name": "Wilhelm Meister",
+    "role": "protagonist",
+    "text": "A young man who seeks himself first in the theatre."
+   },
+   {
+    "id": "mignon",
+    "name": "Mignon",
+    "role": "child singer",
+    "text": "An enigmatic Italian child rescued from acrobats; she sings of a lost southern land and dies of longing."
+   },
+   {
+    "id": "harper",
+    "name": "The Harper",
+    "role": "wandering musician",
+    "text": "A guilt-ridden old singer, later revealed as Mignon's father."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "opera",
+    "composer": "thomas",
+    "title": "Mignon"
+   },
+   {
+    "kind": "song",
+    "composer": "beethoven",
+    "title": "Mignon (Kennst du das Land)",
+    "catalog": "Op. 75 No. 1"
+   },
+   {
+    "kind": "song",
+    "composer": "tchaikovsky",
+    "title": "None but the Lonely Heart",
+    "catalog": "Op. 6 No. 6"
+   },
+   {
+    "kind": "song",
+    "composer": "schumann",
+    "title": "Requiem für Mignon",
+    "catalog": "Op. 98b"
+   }
+  ],
+  "themes": [
+   "self-formation",
+   "theatre",
+   "longing",
+   "vocation"
+  ],
+  "wiki": "Wilhelm Meister's Apprenticeship"
+ },
+ {
+  "id": "goethe--gotz",
+  "author": "goethe",
+  "title": "Götz von Berlichingen",
+  "original": "Götz von Berlichingen mit der eisernen Hand",
+  "language": "German",
+  "year": "1773",
+  "genre": "history-play",
+  "forms": [
+   "prose"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "sturm-und-drang"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Franconia and Swabia in the age of the Peasants' War",
+   "at": [
+    9.471,
+    49.311
+   ],
+   "country": "DEU",
+   "from": "1520",
+   "to": "1525",
+   "approx": true,
+   "text": "The world of the imperial knight Götz of the iron hand at the end of the old order, around the German Peasants' War of 1525."
+  },
+  "places": [
+   {
+    "name": "Jagsthausen",
+    "at": [
+     9.471,
+     49.311
+    ],
+    "role": "Götz's castle, birthplace of the historical knight"
+   },
+   {
+    "name": "Heilbronn",
+    "at": [
+     9.2185,
+     49.1427
+    ],
+    "role": "Götz is imprisoned in the town"
+   },
+   {
+    "name": "Bamberg",
+    "at": [
+     10.8869,
+     49.8988
+    ],
+    "role": "The bishop's court where his old friend Weislingen is corrupted"
+   }
+  ],
+  "plot": "The honest knight Götz, who lost his right hand in battle and wears an iron one, defends the old freedoms against princes and bishops. His childhood friend Weislingen betrays him for the seductive Adelheid. Forced to lead rebellious peasants, Götz is captured and dies in prison with the word 'freedom' on his lips.",
+  "why": "The play that launched Sturm und Drang: Shakespearean in its free structure, it broke the French unities and was translated by the young Walter Scott.",
+  "details": "Goethe based the play on the autobiography of the real Götz von Berlichingen (c. 1480–1562). Published in 1773 and staged in Berlin in 1774, it jumps between dozens of scenes and places like a chronicle play. A famously coarse line of Götz to the imperial messenger made his name a German byword. Walter Scott's English translation (1799) was one of his first works and pointed him toward the historical novel.",
+  "characters": [
+   {
+    "id": "gotz",
+    "name": "Götz von Berlichingen",
+    "role": "protagonist",
+    "text": "A free imperial knight with an iron hand, loyal only to the emperor."
+   },
+   {
+    "id": "weislingen",
+    "name": "Adelbert von Weislingen",
+    "role": "false friend",
+    "text": "Götz's friend who betrays him at the bishop's court."
+   },
+   {
+    "id": "adelheid",
+    "name": "Adelheid von Walldorf",
+    "role": "femme fatale",
+    "text": "Ambitious beauty who poisons Weislingen."
+   }
+  ],
+  "themes": [
+   "freedom",
+   "loyalty",
+   "end of chivalry",
+   "betrayal"
+  ],
+  "wiki": "Götz von Berlichingen (play)"
+ },
+ {
+  "id": "goethe--egmont",
+  "author": "goethe",
+  "title": "Egmont",
+  "original": "Egmont",
+  "language": "German",
+  "year": "1788",
+  "published": {
+   "place": "Leipzig",
+   "at": [
+    12.3731,
+    51.3397
+   ]
+  },
+  "genre": "tragedy",
+  "forms": [
+   "prose",
+   "five-acts"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "sturm-und-drang",
+   "weimar-classicism"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Brussels under Spanish rule",
+   "at": [
+    4.3525,
+    50.8467
+   ],
+   "country": "BEL",
+   "from": "1567",
+   "to": "1568",
+   "text": "The Spanish Netherlands at the start of the Dutch Revolt, when the Duke of Alba arrived to crush dissent."
+  },
+  "places": [
+   {
+    "name": "Grand-Place, Brussels",
+    "at": [
+     4.3525,
+     50.8467
+    ],
+    "role": "The historical Count Egmont was beheaded here on 5 June 1568"
+   }
+  ],
+  "plot": "Count Egmont, a carefree hero of the Netherlands, ignores William of Orange's warning and stays when the Duke of Alba arrives. Alba arrests him; his sweetheart Klärchen tries to raise the people of Brussels and, failing, poisons herself. In his cell Egmont dreams of Freedom with Klärchen's features and goes to his death as the drums announce the uprising.",
+  "why": "A drama of liberty against tyranny, remembered above all through Beethoven's incidental music and its famous overture.",
+  "details": "Goethe began Egmont in Frankfurt in 1775 and completed it in Rome in 1787. He made the historical Egmont, a married father of many children, into a young lover. The final vision and the 'victory symphony' that the stage directions call for invited music: Beethoven wrote his incidental music, Op. 84, for a Vienna production in 1810, when the play's message of resistance to an occupying power had new meaning under Napoleon.",
+  "characters": [
+   {
+    "id": "egmont",
+    "name": "Count Egmont",
+    "role": "protagonist",
+    "text": "A charismatic, trusting nobleman who refuses to flee."
+   },
+   {
+    "id": "klarchen",
+    "name": "Klärchen",
+    "role": "Egmont's beloved",
+    "text": "A burgher's daughter who tries to rouse Brussels to free him."
+   },
+   {
+    "id": "alba",
+    "name": "Duke of Alba",
+    "role": "antagonist",
+    "text": "Philip II's iron governor."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "incidental",
+    "composer": "beethoven",
+    "title": "Egmont (incidental music and overture)",
+    "catalog": "Op. 84"
+   }
+  ],
+  "themes": [
+   "freedom",
+   "tyranny",
+   "trust",
+   "love"
+  ],
+  "wiki": "Egmont (play)"
+ },
+ {
+  "id": "goethe--erlkonig",
+  "author": "goethe",
+  "title": "The Erl-King",
+  "original": "Erlkönig",
+  "language": "German",
+  "year": "1782",
+  "published": {
+   "place": "Weimar",
+   "at": [
+    11.3235,
+    50.9795
+   ]
+  },
+  "genre": "lyric-poetry",
+  "forms": [
+   "verse",
+   "dramatic-monologue"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "sturm-und-drang"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "A night ride through wind and forest",
+   "country": "DEU",
+   "text": "No place is named: a father rides home through the night with his feverish son."
+  },
+  "places": [
+   {
+    "name": "Weimar",
+    "at": [
+     11.3235,
+     50.9795
+    ],
+    "role": "Written for Goethe's Singspiel 'Die Fischerin', performed in the park at Tiefurt near Weimar in 1782"
+   }
+  ],
+  "plot": "A father gallops through the night holding his son. The boy sees and hears the Erl-King, who first lures him with games and his daughters, then threatens force; the father explains each vision away as mist, rustling leaves and willows. When they reach the farm, the child in his arms is dead.",
+  "why": "The most famous German ballad, almost all in dialogue, made immortal by Schubert's song, his Op. 1.",
+  "details": "Goethe took the elf king from Herder's translation of a Danish ballad ('Erlkönigs Tochter'), where 'Eller' (elf) was mistranslated as 'Erle' (alder). The poem has four voices, narrator, father, son and Erl-King, which Schubert, aged 18, distinguished in a single song in 1815 over a galloping piano. It is the classic example of a 'through-composed' Lied. Goethe first wrote it in 1782 as a song for the Singspiel Die Fischerin. Carl Loewe's setting of 1818 is the other classic version.",
+  "firstLine": {
+   "original": "Wer reitet so spät durch Nacht und Wind? / Es ist der Vater mit seinem Kind;",
+   "english": "Who rides so late through night and wind? It is the father with his child.",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "In seinen Armen das Kind war tot.",
+   "english": "In his arms the child was dead.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "father",
+    "name": "The father",
+    "role": "rider",
+    "text": "Rational, desperate, he cannot see what his son sees."
+   },
+   {
+    "id": "son",
+    "name": "The son",
+    "role": "child",
+    "text": "Feverish boy who sees the Erl-King."
+   },
+   {
+    "id": "erlking",
+    "name": "The Erl-King",
+    "role": "supernatural tempter",
+    "text": "A spirit king who wants the child."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "song",
+    "composer": "schubert",
+    "title": "Erlkönig",
+    "catalog": "D 328"
+   }
+  ],
+  "themes": [
+   "death",
+   "the supernatural",
+   "childhood",
+   "reason and imagination"
+  ],
+  "wiki": "Erlkönig (Goethe)"
+ },
+ {
+  "id": "goethe--sorcerers-apprentice",
+  "author": "goethe",
+  "title": "The Sorcerer's Apprentice",
+  "original": "Der Zauberlehrling",
+  "language": "German",
+  "year": "1797",
+  "genre": "lyric-poetry",
+  "forms": [
+   "verse"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "weimar-classicism"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "A sorcerer's house (after an ancient Egyptian tale)",
+   "country": "DEU",
+   "text": "Goethe adapts a story from Lucian set among Egyptian magicians, but his poem keeps no named place."
+  },
+  "places": [
+   {
+    "name": "Memphis, Egypt",
+    "at": [
+     31.255,
+     29.844
+    ],
+    "role": "In Lucian's original 'The Lover of Lies', the magician Pancrates learned his art in Egypt"
+   }
+  ],
+  "plot": "While his master is away, an apprentice uses a spell to make a broom fetch water. He cannot stop it; when he splits it with an axe, two brooms carry water and the house floods. The old sorcerer returns and calms the spirits with one word.",
+  "why": "A perfect comic ballad about power we cannot control, made world-famous by Dukas's symphonic scherzo and Disney's Fantasia.",
+  "details": "Goethe wrote it in 1797, the 'ballad year' in which he and Schiller competed in writing ballads, and took the story from Lucian of Samosata's 'Philopseudes'. Its refrain 'Walle! walle / Manche Strecke' imitates the rushing water. Paul Dukas's 'L'apprenti sorcier' (1897) follows the poem closely, and Mickey Mouse played the apprentice in Fantasia (1940). It was first published in Schiller's Musen-Almanach for 1798, beside the other ballads of that year.",
+  "firstLine": {
+   "original": "Hat der alte Hexenmeister / Sich doch einmal wegbegeben!",
+   "english": "So the old master sorcerer has gone out for once!",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "Die ich rief, die Geister, / Werd ich nun nicht los.",
+   "english": "The spirits that I called, I cannot now get rid of.",
+   "translator": "pack",
+   "speaker": "apprentice"
+  },
+  "characters": [
+   {
+    "id": "apprentice",
+    "name": "The apprentice",
+    "role": "protagonist",
+    "text": "A boastful pupil who knows the spell to start but not to stop."
+   },
+   {
+    "id": "sorcerer",
+    "name": "The old sorcerer",
+    "role": "master",
+    "text": "Returns to restore order."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "symphonic",
+    "composer": "dukas",
+    "title": "L'apprenti sorcier"
+   }
+  ],
+  "themes": [
+   "hubris",
+   "technology out of control",
+   "magic"
+  ],
+  "wiki": "The Sorcerer's Apprentice"
+ },
+ {
+  "id": "goethe--west-eastern-divan",
+  "author": "goethe",
+  "title": "West-Eastern Divan",
+  "original": "West-östlicher Divan",
+  "language": "German",
+  "year": "1819",
+  "published": {
+   "place": "Stuttgart",
+   "at": [
+    9.1829,
+    48.7758
+   ]
+  },
+  "genre": "poetry-collection",
+  "forms": [
+   "verse",
+   "ghazal",
+   "intertextuality"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "weimar-classicism"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Shiraz of Hafez, imagined from the Rhine and Main",
+   "at": [
+    52.5836,
+    29.5918
+   ],
+   "country": "IRN",
+   "text": "An imaginary flight to the Persian East of Hafez, written while Goethe travelled to the Rhine and Main in 1814 and 1815."
+  },
+  "places": [
+   {
+    "name": "Shiraz",
+    "at": [
+     52.5836,
+     29.5918
+    ],
+    "role": "City of Hafez, Goethe's 'twin' in the poems"
+   },
+   {
+    "name": "Gerbermühle, Frankfurt",
+    "at": [
+     8.717,
+     50.105
+    ],
+    "role": "Summer house of the Willemers, where Goethe met Marianne, the 'Suleika' of the book"
+   },
+   {
+    "name": "Heidelberg Castle",
+    "at": [
+     8.7153,
+     49.4106
+    ],
+    "role": "Where Goethe wrote 'Gingo biloba' for Marianne in 1815"
+   }
+  ],
+  "plot": "Twelve books of poems in which the poet Hatem and the beloved Suleika answer each other, alongside books of the singer, of Hafez, of love, of the tavern and of paradise. Some of Suleika's poems were in fact written by Marianne von Willemer.",
+  "why": "The great Western dialogue with Persian poetry: it coined the idea of 'world literature' in practice and inspired Rückert, Platen and the ghazal in German.",
+  "details": "Goethe read Joseph von Hammer-Purgstall's German translation of Hafez in 1814 and answered it with his own 'divan' (a poet's collected poems). He studied Persian and Arabic script, added long prose notes for Western readers, and fell in love with the young Marianne von Willemer, who wrote several poems he included. The book opens with 'Hegire', a flight east from a Europe of collapsing thrones. Schubert, Mendelssohn and Schumann set its Suleika songs.",
+  "firstLine": {
+   "original": "Nord und West und Süd zersplittern, / Throne bersten, Reiche zittern,",
+   "english": "North and West and South are splitting, thrones are bursting, empires tremble,",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "hatem",
+    "name": "Hatem",
+    "role": "the poet",
+    "text": "Goethe's mask as an ageing Eastern poet."
+   },
+   {
+    "id": "suleika",
+    "name": "Suleika",
+    "role": "the beloved",
+    "text": "Hatem's young beloved; behind her stands Marianne von Willemer."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "song",
+    "composer": "schubert",
+    "title": "Suleika I",
+    "catalog": "D 720"
+   }
+  ],
+  "themes": [
+   "East and West",
+   "love",
+   "poetry",
+   "world literature"
+  ],
+  "wiki": "West–östlicher Diwan"
+ },
+ {
+  "id": "schiller--robbers",
+  "author": "schiller",
+  "title": "The Robbers",
+  "original": "Die Räuber",
+  "language": "German",
+  "year": "1781",
+  "published": {
+   "place": "Stuttgart",
+   "at": [
+    9.1829,
+    48.7758
+   ]
+  },
+  "genre": "drama",
+  "forms": [
+   "prose",
+   "five-acts"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "sturm-und-drang"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "The Moor family castle in Franconia and the Bohemian forests",
+   "at": [
+    13.6,
+    49.0
+   ],
+   "country": "DEU",
+   "text": "Germany in Schiller's century; the robber band roams the Bohemian forests."
+  },
+  "places": [
+   {
+    "name": "Mannheim National Theatre",
+    "at": [
+     8.466,
+     49.4875
+    ],
+    "role": "Premiere on 13 January 1782, when the audience reportedly broke into tumult"
+   },
+   {
+    "name": "Bohemian Forest",
+    "at": [
+     13.6,
+     49.0
+    ],
+    "role": "Where Karl Moor's band of robbers hides"
+   }
+  ],
+  "plot": "Franz Moor forges letters so that his father disowns his elder brother Karl, a student in Leipzig. Karl becomes the captain of a band of robbers fighting injustice, while Franz imprisons their father and covets Karl's beloved Amalia. Karl returns in disguise; Franz kills himself, the old Count dies, and Karl, bound by his oath to the robbers, kills Amalia and gives himself up.",
+  "why": "Schiller's explosive debut, written as a student at a military academy: a revolt of youth and freedom that made him a fugitive and a legend.",
+  "details": "Schiller wrote the play secretly at the Duke of Württemberg's Karlsschule and published it at his own expense in 1781. The Mannheim premiere in 1782 was one of the great nights of German theatre; the second edition carried a lion and the motto 'In tirannos'. The Duke forbade him to write, and Schiller fled Stuttgart in September 1782. The French Revolution made him an honorary citizen in 1792 as 'le sieur Gille'. Verdi based I masnadieri (London, 1847) on the play.",
+  "characters": [
+   {
+    "id": "karl-moor",
+    "name": "Karl Moor",
+    "role": "protagonist",
+    "text": "Idealistic elder son who becomes a noble robber chief."
+   },
+   {
+    "id": "franz-moor",
+    "name": "Franz Moor",
+    "role": "villain",
+    "text": "The cold, envious younger brother, a materialist schemer."
+   },
+   {
+    "id": "amalia",
+    "name": "Amalia von Edelreich",
+    "role": "Karl's beloved",
+    "text": "Faithful to Karl, she dies by his hand."
+   },
+   {
+    "id": "old-moor",
+    "name": "Maximilian, Count von Moor",
+    "role": "father",
+    "text": "Deceived and imprisoned by Franz."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "opera",
+    "composer": "verdi",
+    "title": "I masnadieri"
+   }
+  ],
+  "themes": [
+   "freedom",
+   "brothers",
+   "justice and crime",
+   "rebellion"
+  ],
+  "wiki": "The Robbers"
+ },
+ {
+  "id": "schiller--intrigue-and-love",
+  "author": "schiller",
+  "title": "Intrigue and Love",
+  "original": "Kabale und Liebe",
+  "language": "German",
+  "year": "1784",
+  "published": {
+   "place": "Mannheim",
+   "at": [
+    8.466,
+    49.4875
+   ]
+  },
+  "genre": "tragedy",
+  "forms": [
+   "prose",
+   "five-acts"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "sturm-und-drang"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "The residence town of a small German prince",
+   "country": "DEU",
+   "text": "An unnamed 18th-century German court, transparently modelled on Württemberg."
+  },
+  "places": [
+   {
+    "name": "Frankfurt am Main",
+    "at": [
+     8.6821,
+     50.1109
+    ],
+    "role": "Premiere on 13 April 1784"
+   }
+  ],
+  "plot": "Ferdinand, the son of a prince's chief minister, loves Luise, daughter of the town musician Miller. His father and the secretary Wurm force Luise to write a false love letter to save her parents. Ferdinand poisons her and himself; she reveals the truth as she dies.",
+  "why": "The great German 'bourgeois tragedy': it attacks a court that sells soldiers and crushes love across class lines.",
+  "details": "Schiller wrote the play during his flight from Stuttgart, partly in hiding at Bauerbach in Thuringia. One scene shows the prince's mistress Lady Milford receiving jewels paid for by selling young men as soldiers to fight in America, a real practice of German princes. The musician Miller is one of the first sympathetic portraits of a musician on the German stage. Verdi made it Luisa Miller (Naples, 1849).",
+  "characters": [
+   {
+    "id": "ferdinand",
+    "name": "Ferdinand von Walter",
+    "role": "protagonist",
+    "text": "A passionate young major who loves beneath his class."
+   },
+   {
+    "id": "luise",
+    "name": "Luise Miller",
+    "role": "heroine",
+    "text": "The musician's daughter, torn between love and duty."
+   },
+   {
+    "id": "miller",
+    "name": "Miller",
+    "role": "town musician",
+    "text": "Luise's honest, blunt father."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "opera",
+    "composer": "verdi",
+    "title": "Luisa Miller"
+   }
+  ],
+  "themes": [
+   "class",
+   "love",
+   "court corruption",
+   "fathers and children"
+  ],
+  "wiki": "Intrigue and Love"
+ },
+ {
+  "id": "schiller--don-carlos",
+  "author": "schiller",
+  "title": "Don Carlos",
+  "original": "Don Karlos, Infant von Spanien",
+  "language": "German",
+  "year": "1787",
+  "published": {
+   "place": "Leipzig",
+   "at": [
+    12.3731,
+    51.3397
+   ]
+  },
+  "genre": "tragedy",
+  "forms": [
+   "blank-verse",
+   "five-acts"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "sturm-und-drang",
+   "weimar-classicism"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "The court of Philip II at Aranjuez and Madrid",
+   "at": [
+    -3.6024,
+    40.0319
+   ],
+   "country": "ESP",
+   "from": "1568",
+   "approx": true,
+   "text": "Spain in the year of the death of the real Don Carlos (1568), at the height of the Inquisition and the revolt of Flanders."
+  },
+  "places": [
+   {
+    "name": "Royal Palace of Aranjuez",
+    "at": [
+     -3.6024,
+     40.0319
+    ],
+    "role": "Act I: the gardens where Carlos meets the queen"
+   },
+   {
+    "name": "Madrid",
+    "at": [
+     -3.7038,
+     40.4168
+    ],
+    "role": "The royal palace of the later acts"
+   },
+   {
+    "name": "Flanders (Brussels)",
+    "at": [
+     4.3517,
+     50.8503
+    ],
+    "role": "The rebellious province Carlos and Posa want to free"
+   }
+  ],
+  "plot": "Prince Carlos loves Elisabeth of Valois, once promised to him and now the wife of his father, Philip II. His friend the Marquis of Posa wins the king's trust and asks him for freedom of thought, while plotting to send Carlos to free Flanders. Posa sacrifices himself to save Carlos, but the king hands his son to the Grand Inquisitor.",
+  "why": "Schiller's first verse drama and his great plea for liberty of conscience; Posa's line 'Sire, give freedom of thought' became a slogan.",
+  "details": "Schiller worked on the play from 1783 to 1787, moving from family drama to political tragedy; it is his first play in blank verse, after the Shakespearean and Lessing model. Verdi's French grand opera Don Carlos (Paris, 1867) keeps the confrontation of Posa and the king and adds a famous duet of Philip and the Grand Inquisitor. Parts of it first appeared in Schiller's own journal Thalia from 1785, and the play premiered in Hamburg in August 1787.",
+  "firstLine": {
+   "original": "Die schönen Tage in Aranjuez / Sind nun zu Ende.",
+   "english": "The beautiful days in Aranjuez are now at an end.",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "Geben Sie / Gedankenfreiheit.",
+   "english": "Give freedom of thought.",
+   "translator": "pack",
+   "speaker": "posa"
+  },
+  "characters": [
+   {
+    "id": "carlos",
+    "name": "Don Carlos",
+    "role": "protagonist",
+    "text": "The idealistic, unhappy heir to the Spanish throne."
+   },
+   {
+    "id": "philip",
+    "name": "Philip II",
+    "role": "king and father",
+    "text": "A lonely, suspicious absolute monarch."
+   },
+   {
+    "id": "posa",
+    "name": "Marquis of Posa",
+    "role": "friend",
+    "text": "The voice of Enlightenment freedom, who dies for Carlos."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "opera",
+    "composer": "verdi",
+    "title": "Don Carlos"
+   }
+  ],
+  "themes": [
+   "freedom of thought",
+   "fathers and sons",
+   "friendship",
+   "tyranny"
+  ],
+  "wiki": "Don Carlos (play)"
+ },
+ {
+  "id": "schiller--wallenstein",
+  "author": "schiller",
+  "title": "Wallenstein",
+  "original": "Wallenstein",
+  "language": "German",
+  "year": "1799",
+  "published": {
+   "place": "Jena",
+   "at": [
+    11.5892,
+    50.9271
+   ]
+  },
+  "genre": "tragedy",
+  "forms": [
+   "blank-verse"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "weimar-classicism"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "The imperial army's winter quarters at Pilsen and the fortress of Eger",
+   "at": [
+    13.3776,
+    49.7384
+   ],
+   "country": "CZE",
+   "from": "1634",
+   "to": "1634",
+   "text": "Bohemia in February 1634, during the Thirty Years' War, in the last days of the general Albrecht von Wallenstein."
+  },
+  "places": [
+   {
+    "name": "Pilsen (Plzeň)",
+    "at": [
+     13.3776,
+     49.7384
+    ],
+    "role": "Wallenstein's camp and headquarters"
+   },
+   {
+    "name": "Eger (Cheb)",
+    "at": [
+     12.3707,
+     50.0796
+    ],
+    "role": "Where Wallenstein was murdered on 25 February 1634"
+   }
+  ],
+  "plot": "A trilogy: 'Wallenstein's Camp' shows the soldiers; 'The Piccolomini' the generals' intrigues; 'Wallenstein's Death' the fall of the hesitating commander. Trusting the stars and his friend Octavio Piccolomini, Wallenstein toys with treason against the emperor, is betrayed and assassinated at Eger, while Octavio's son Max dies in battle and Wallenstein's daughter Thekla mourns him.",
+  "why": "The summit of German historical drama, written after Schiller had become a professor of history; a study of power, fate and hesitation.",
+  "details": "The three parts were premiered in Weimar under Goethe's direction in 1798 and 1799. The Camp is in rhyming doggerel (Knittelvers), the tragedies in blank verse. Its prologue contains the famous line 'Ernst ist das Leben, heiter ist die Kunst'. Smetana wrote a symphonic poem on 'Wallenstein's Camp' and Vincent d'Indy a Wallenstein trilogy for orchestra. The historical Albrecht von Wallenstein, imperial generalissimo of the Thirty Years' War, was murdered at Eger (Cheb) in 1634, as in the play.",
+  "quote": {
+   "original": "Ernst ist das Leben, heiter ist die Kunst.",
+   "english": "Life is earnest, art is serene.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "wallenstein",
+    "name": "Albrecht von Wallenstein",
+    "role": "protagonist",
+    "text": "The emperor's great general, proud, superstitious and fatally undecided.",
+    "at": [
+     12.3707,
+     50.0796
+    ]
+   },
+   {
+    "id": "octavio",
+    "name": "Octavio Piccolomini",
+    "role": "false friend",
+    "text": "Loyal to the emperor, he works for Wallenstein's fall."
+   },
+   {
+    "id": "max",
+    "name": "Max Piccolomini",
+    "role": "young idealist",
+    "text": "Octavio's son, torn between Wallenstein and duty."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "symphonic",
+    "composer": "smetana",
+    "title": "Wallenstein's Camp"
+   },
+   {
+    "kind": "symphonic",
+    "composer": "d-indy",
+    "title": "Wallenstein (trilogy)"
+   }
+  ],
+  "themes": [
+   "power",
+   "fate and astrology",
+   "loyalty",
+   "war"
+  ],
+  "wiki": "Wallenstein (play)"
+ },
+ {
+  "id": "schiller--mary-stuart",
+  "author": "schiller",
+  "title": "Mary Stuart",
+  "original": "Maria Stuart",
+  "language": "German",
+  "year": "1800",
+  "published": {
+   "place": "Tübingen",
+   "at": [
+    9.0576,
+    48.5216
+   ]
+  },
+  "genre": "tragedy",
+  "forms": [
+   "blank-verse",
+   "five-acts"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "weimar-classicism"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Fotheringhay Castle and Westminster",
+   "at": [
+    -0.44,
+    52.526
+   ],
+   "country": "GBR",
+   "from": "1587",
+   "to": "1587",
+   "text": "England in the last days before Mary Queen of Scots was beheaded at Fotheringhay on 8 February 1587."
+  },
+  "places": [
+   {
+    "name": "Fotheringhay",
+    "at": [
+     -0.44,
+     52.526
+    ],
+    "role": "Mary's prison and place of execution"
+   },
+   {
+    "name": "Palace of Westminster, London",
+    "at": [
+     -0.1246,
+     51.4995
+    ],
+    "role": "Elizabeth's court, where she hesitates to sign the death warrant"
+   }
+  ],
+  "plot": "Mary, Queen of Scots, imprisoned in England, has been condemned to death. Leicester and the young Mortimer plot to save her; in an invented meeting in the park, Mary humiliates Elizabeth. Elizabeth signs the warrant and, keeping her hands clean, lets her secretary deliver it; Mary goes serenely to her death and Elizabeth is left alone.",
+  "why": "The model historical tragedy of two queens, whose invented meeting has been borrowed by opera and film ever since.",
+  "details": "Schiller wrote the play in 1799 and 1800 in Weimar; it premiered there on 14 June 1800. The two queens never met in history; Schiller's confrontation scene is the heart of the drama. Donizetti's Maria Stuarda (1835) keeps it, including Mary's insult to Elizabeth, which got the opera banned in Naples. Schiller compressed the events before Mary's execution at Fotheringhay in February 1587 into a few days and made both queens younger than they really were.",
+  "characters": [
+   {
+    "id": "mary",
+    "name": "Mary Stuart",
+    "role": "protagonist",
+    "text": "The captive Catholic Queen of Scots, who finds dignity in death.",
+    "at": [
+     -0.44,
+     52.526
+    ]
+   },
+   {
+    "id": "elizabeth",
+    "name": "Elizabeth I",
+    "role": "antagonist",
+    "text": "The Queen of England, trapped between policy and image."
+   },
+   {
+    "id": "leicester",
+    "name": "Earl of Leicester",
+    "role": "courtier",
+    "text": "Elizabeth's favourite, who plays both sides."
+   },
+   {
+    "id": "mortimer",
+    "name": "Mortimer",
+    "role": "conspirator",
+    "text": "A young Catholic convert who plans to free Mary."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "opera",
+    "composer": "donizetti",
+    "title": "Maria Stuarda"
+   }
+  ],
+  "themes": [
+   "power",
+   "rivalry",
+   "guilt",
+   "dignity"
+  ],
+  "wiki": "Mary Stuart (Schiller play)"
+ },
+ {
+  "id": "schiller--maid-of-orleans",
+  "author": "schiller",
+  "title": "The Maid of Orleans",
+  "original": "Die Jungfrau von Orleans",
+  "language": "German",
+  "year": "1801",
+  "published": {
+   "place": "Berlin",
+   "at": [
+    13.405,
+    52.52
+   ]
+  },
+  "genre": "tragedy",
+  "forms": [
+   "blank-verse"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "weimar-classicism",
+   "romanticism"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "France in the Hundred Years' War",
+   "at": [
+    1.9093,
+    47.903
+   ],
+   "country": "FRA",
+   "from": "1429",
+   "to": "1431",
+   "approx": true,
+   "text": "Joan of Arc's campaigns: from Domrémy to the relief of Orléans and the coronation at Reims."
+  },
+  "places": [
+   {
+    "name": "Domrémy",
+    "at": [
+     5.674,
+     48.442
+    ],
+    "role": "The shepherd girl's village, where she hears her calling"
+   },
+   {
+    "name": "Orléans",
+    "at": [
+     1.9093,
+     47.903
+    ],
+    "role": "The besieged city she relieves"
+   },
+   {
+    "name": "Reims Cathedral",
+    "at": [
+     4.034,
+     49.2535
+    ],
+    "role": "The coronation of Charles VII"
+   }
+  ],
+  "plot": "A shepherd girl called by the Virgin leads the French army to victory, on condition that she never love a man. On the battlefield she spares the English knight Lionel because she has fallen in love with him, and loses her strength. Accused of witchcraft by her own father, she is captured by the English, breaks her chains in a miracle and dies victorious on the field.",
+  "why": "Schiller's 'romantic tragedy' rewrote history: his Joan dies in battle, not at the stake.",
+  "details": "Premiered in Leipzig in 1801, the play was an enormous success. It contains the much-quoted line of the English commander Talbot: 'Against stupidity the gods themselves fight in vain.' Verdi (Giovanna d'Arco, 1845) and Tchaikovsky (The Maid of Orleans, 1881) built operas on it. His Joan loses her divine strength when she falls in love with the English knight Lionel and regains it in captivity, breaking her chains to rescue the French king.",
+  "quote": {
+   "original": "Mit der Dummheit kämpfen Götter selbst vergebens.",
+   "english": "Against stupidity the gods themselves fight in vain.",
+   "translator": "pack",
+   "speaker": "talbot"
+  },
+  "characters": [
+   {
+    "id": "johanna",
+    "name": "Johanna (Joan of Arc)",
+    "role": "protagonist",
+    "text": "A shepherd girl turned warrior, who must renounce love.",
+    "at": [
+     5.674,
+     48.442
+    ]
+   },
+   {
+    "id": "charles",
+    "name": "Charles VII",
+    "role": "king",
+    "text": "The weak dauphin she crowns at Reims."
+   },
+   {
+    "id": "talbot",
+    "name": "Talbot",
+    "role": "English commander",
+    "text": "A sceptic who dies cursing human folly."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "opera",
+    "composer": "verdi",
+    "title": "Giovanna d'Arco"
+   },
+   {
+    "kind": "opera",
+    "composer": "tchaikovsky",
+    "title": "The Maid of Orleans"
+   }
+  ],
+  "themes": [
+   "vocation",
+   "faith",
+   "patriotism",
+   "love and duty"
+  ],
+  "wiki": "The Maid of Orleans (play)"
+ },
+ {
+  "id": "schiller--william-tell",
+  "author": "schiller",
+  "title": "William Tell",
+  "original": "Wilhelm Tell",
+  "language": "German",
+  "year": "1804",
+  "published": {
+   "place": "Tübingen",
+   "at": [
+    9.0576,
+    48.5216
+   ]
+  },
+  "genre": "drama",
+  "forms": [
+   "blank-verse",
+   "five-acts"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "weimar-classicism"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "The forest cantons around Lake Lucerne",
+   "at": [
+    8.6441,
+    46.8804
+   ],
+   "country": "CHE",
+   "from": "1307",
+   "to": "1308",
+   "approx": true,
+   "text": "Switzerland at the legendary founding of the Confederacy, under the Habsburg bailiff Gessler."
+  },
+  "places": [
+   {
+    "name": "Rütli meadow",
+    "at": [
+     8.5938,
+     46.9696
+    ],
+    "role": "The oath of the three cantons at night"
+   },
+   {
+    "name": "Altdorf",
+    "at": [
+     8.6441,
+     46.8804
+    ],
+    "role": "Gessler's hat on a pole and the apple shot"
+   },
+   {
+    "name": "Tellsplatte",
+    "at": [
+     8.5945,
+     46.9183
+    ],
+    "role": "Tell leaps from Gessler's boat in the storm"
+   },
+   {
+    "name": "Hohle Gasse, Küssnacht",
+    "at": [
+     8.44,
+     47.0858
+    ],
+    "role": "The sunken lane where Tell ambushes and kills Gessler"
+   },
+   {
+    "name": "Bürglen",
+    "at": [
+     8.67,
+     46.876
+    ],
+    "role": "Tell's traditional home village"
+   }
+  ],
+  "plot": "The Swiss of Uri, Schwyz and Unterwalden suffer under the tyrant Gessler and swear an oath on the Rütli. The marksman Tell refuses to bow to Gessler's hat and is forced to shoot an apple from his son's head; he succeeds, is arrested, escapes in a storm and kills Gessler in the sunken lane at Küssnacht. The people rise and the castles fall.",
+  "why": "Schiller's last completed play and the Swiss national myth on stage; Rossini's opera and its overture carried it around the world.",
+  "details": "Schiller never visited Switzerland; Goethe, back from a Swiss journey in 1797, passed the subject to him, and Schiller studied maps and chronicles. The play premiered in Weimar on 17 March 1804. The Rütli oath ('Wir wollen sein ein einzig Volk von Brüdern') is still recited in Switzerland, and the play has been performed at Interlaken and Altdorf for generations. Rossini's Guillaume Tell (Paris, 1829) was his last opera.",
+  "quote": {
+   "original": "Durch diese hohle Gasse muß er kommen, / Es führt kein andrer Weg nach Küßnacht.",
+   "english": "Through this sunken lane he has to come; there is no other way to Küssnacht.",
+   "translator": "pack",
+   "speaker": "tell"
+  },
+  "characters": [
+   {
+    "id": "tell",
+    "name": "Wilhelm Tell",
+    "role": "protagonist",
+    "text": "A solitary hunter and marksman, slow to act but decisive.",
+    "at": [
+     8.6441,
+     46.8804
+    ]
+   },
+   {
+    "id": "gessler",
+    "name": "Hermann Gessler",
+    "role": "tyrant",
+    "text": "The Habsburg bailiff who sets up the hat on the pole."
+   },
+   {
+    "id": "stauffacher",
+    "name": "Werner Stauffacher",
+    "role": "conspirator",
+    "text": "A free farmer of Schwyz who leads the oath."
+   },
+   {
+    "id": "walter",
+    "name": "Walter Tell",
+    "role": "Tell's son",
+    "text": "Stands still for the apple shot."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "opera",
+    "composer": "rossini",
+    "title": "Guillaume Tell"
+   }
+  ],
+  "themes": [
+   "liberty",
+   "tyranny",
+   "community",
+   "justified violence"
+  ],
+  "wiki": "William Tell (play)"
+ },
+ {
+  "id": "schiller--ode-to-joy",
+  "author": "schiller",
+  "title": "Ode to Joy",
+  "original": "An die Freude",
+  "language": "German",
+  "year": "1786",
+  "published": {
+   "place": "Leipzig",
+   "at": [
+    12.3731,
+    51.3397
+   ]
+  },
+  "genre": "ode",
+  "forms": [
+   "verse"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "sturm-und-drang"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Written in Saxony (Leipzig and Dresden), 1785",
+   "at": [
+    12.3731,
+    51.3397
+   ],
+   "country": "DEU",
+   "text": "No story: the poem is anchored where Schiller wrote it, in the happy months spent near his friend Christian Gottfried Körner."
+  },
+  "places": [
+   {
+    "name": "Schillerhaus, Leipzig-Gohlis",
+    "at": [
+     12.364,
+     51.361
+    ],
+    "role": "The farmhouse where Schiller lived in the summer of 1785"
+   },
+   {
+    "name": "Vienna, Theater am Kärntnertor",
+    "at": [
+     16.37,
+     48.203
+    ],
+    "role": "Beethoven's Ninth, with its choral finale on the ode, premiered on 7 May 1824"
+   },
+   {
+    "name": "Strasbourg",
+    "at": [
+     7.7521,
+     48.5734
+    ],
+    "role": "Beethoven's melody became the anthem of the Council of Europe in 1972 and of the European Union"
+   }
+  ],
+  "plot": "A hymn of celebration addressed to Joy, the 'spark of the gods', which unites all people as brothers under a loving father above the stars. The chorus calls for millions to embrace.",
+  "why": "Through Beethoven's Ninth Symphony it became perhaps the most famous poem in the world and the anthem of Europe.",
+  "details": "Schiller wrote the poem in 1785 for a Masonic-style drinking society of friends and published it in his journal Thalia in 1786; he later thought it a bad poem and revised it in 1803, changing 'Bettler werden Fürstenbrüder' (beggars become princes' brothers) to 'Alle Menschen werden Brüder'. Beethoven planned to set it as early as 1793 and finally used it, in shortened form, in the finale of his Symphony No. 9 (1824). Schubert also set it.",
+  "firstLine": {
+   "original": "Freude, schöner Götterfunken, / Tochter aus Elysium, / Wir betreten feuertrunken, / Himmlische, dein Heiligtum!",
+   "english": "Joy, beautiful spark of the gods, daughter of Elysium, drunk with fire we enter, heavenly one, your sanctuary!",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "Alle Menschen werden Brüder",
+   "english": "All people become brothers",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "joy",
+    "name": "Joy (Freude)",
+    "role": "addressee",
+    "text": "Hailed as the 'beautiful spark of the gods, daughter of Elysium', whose magic reunites what custom has divided."
+   },
+   {
+    "id": "chorus",
+    "name": "The chorus",
+    "role": "chorus",
+    "text": "The company of friends who answer each stanza, beginning 'Seid umschlungen, Millionen!' (Be embraced, you millions!)."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "symphonic",
+    "composer": "beethoven",
+    "title": "Symphony No. 9 (choral finale)",
+    "catalog": "Op. 125"
+   },
+   {
+    "kind": "song",
+    "composer": "schubert",
+    "title": "An die Freude",
+    "catalog": "D 189"
+   }
+  ],
+  "themes": [
+   "joy",
+   "brotherhood",
+   "humanity",
+   "God"
+  ],
+  "wiki": "Ode to Joy"
+ },
+ {
+  "id": "novalis--hymns-to-the-night",
+  "author": "novalis",
+  "title": "Hymns to the Night",
+  "original": "Hymnen an die Nacht",
+  "language": "German",
+  "year": "1800",
+  "published": {
+   "place": "Berlin",
+   "at": [
+    13.405,
+    52.52
+   ]
+  },
+  "genre": "lyric-poetry",
+  "forms": [
+   "prose-poetry",
+   "verse"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "romanticism"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Sophie von Kühn's grave at Grüningen, Thuringia",
+   "at": [
+    10.948,
+    51.23
+   ],
+   "country": "DEU",
+   "from": "1797",
+   "approx": true,
+   "text": "Six hymns rooted in the poet's vision at the grave of his fiancée, who died in 1797 aged fifteen."
+  },
+  "places": [
+   {
+    "name": "Weißenfels",
+    "at": [
+     11.9686,
+     51.2006
+    ],
+    "role": "Novalis's family home, where he died in 1801"
+   }
+  ],
+  "plot": "Turning from the light of day, the poet praises the night, in which he meets his dead beloved at her grave and glimpses eternity. The cycle moves from personal grief through a history of the world's religions to Christ, ending in longing for death as a homecoming.",
+  "why": "The purest work of early German Romanticism: night, death and love fused into a mystical vision that echoes down to Wagner's Tristan.",
+  "details": "Novalis (Friedrich von Hardenberg) became engaged to Sophie von Kühn in 1795, when she was barely thirteen; her death in March 1797 and his ecstatic experience at her grave that May are behind the hymns. They appeared in 1800 in the Schlegel brothers' journal Athenaeum, mostly in rhythmic prose with verse passages. The night as the true realm of love returns in the second act of Wagner's Tristan und Isolde.",
+  "characters": [
+   {
+    "id": "poet",
+    "name": "The poet",
+    "role": "speaker",
+    "text": "A mourner who discovers in night a higher world."
+   },
+   {
+    "id": "beloved",
+    "name": "The beloved",
+    "role": "the dead fiancée",
+    "text": "Inspired by Sophie von Kühn."
+   }
+  ],
+  "themes": [
+   "night",
+   "death",
+   "love",
+   "mysticism"
+  ],
+  "wiki": "Hymns to the Night"
+ },
+ {
+  "id": "novalis--heinrich-von-ofterdingen",
+  "author": "novalis",
+  "title": "Heinrich von Ofterdingen",
+  "original": "Heinrich von Ofterdingen",
+  "language": "German",
+  "year": "1802",
+  "published": {
+   "place": "Berlin",
+   "at": [
+    13.405,
+    52.52
+   ]
+  },
+  "genre": "novel",
+  "forms": [
+   "prose",
+   "allegory"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "romanticism"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Thuringia and Swabia in the age of the Minnesänger",
+   "at": [
+    10.319,
+    50.974
+   ],
+   "country": "DEU",
+   "from": "1200",
+   "approx": true,
+   "text": "A legendary Middle Ages: the young poet travels from Eisenach to his grandfather in Augsburg."
+  },
+  "places": [
+   {
+    "name": "Eisenach and the Wartburg",
+    "at": [
+     10.306,
+     50.966
+    ],
+    "role": "Home of Heinrich, the legendary minstrel of the Wartburg singers' contest"
+   }
+  ],
+  "plot": "The young Heinrich dreams of a blue flower and sets out with his mother from Eisenach to Augsburg. On the way, merchants, a captive Saracen woman, a miner and a hermit teach him about poetry, history and nature. In Augsburg he meets the poet Klingsohr and falls in love with his daughter Mathilde. The unfinished second part, after Mathilde's death, was to transform the whole world into poetry.",
+  "why": "It gave Romanticism its emblem, the 'blue flower' of infinite longing, and an anti-Wilhelm Meister: a novel about becoming a poet.",
+  "details": "Novalis wrote it in 1799 and 1800 as a reply to Goethe's Wilhelm Meister, which he found too prosaic; it was published unfinished after his death, in 1802, by Ludwig Tieck and Friedrich Schlegel. The hero is the legendary minstrel of the Wartburg contest, which Wagner later put on stage in Tannhäuser. The 'blaue Blume' became the symbol of the whole movement.",
+  "firstLine": {
+   "original": "Die Eltern lagen schon und schliefen, die Wanduhr schlug ihren einförmigen Takt,",
+   "english": "His parents were already in bed asleep; the wall clock was beating its monotonous time,",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "Wo gehn wir denn hin? Immer nach Hause.",
+   "english": "Where are we going, then? Always home.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "heinrich",
+    "name": "Heinrich von Ofterdingen",
+    "role": "protagonist",
+    "text": "A young poet who dreams of the blue flower.",
+    "at": [
+     10.319,
+     50.974
+    ]
+   },
+   {
+    "id": "mathilde",
+    "name": "Mathilde",
+    "role": "beloved",
+    "text": "Klingsohr's daughter, whose face Heinrich saw in the flower."
+   },
+   {
+    "id": "klingsohr",
+    "name": "Klingsohr",
+    "role": "master poet",
+    "text": "Heinrich's teacher in Augsburg."
+   }
+  ],
+  "journey": [
+   {
+    "place": "Eisenach",
+    "at": [
+     10.319,
+     50.974
+    ],
+    "text": "Heinrich dreams of the blue flower and leaves home with his mother."
+   },
+   {
+    "place": "Augsburg",
+    "at": [
+     10.8978,
+     48.3705
+    ],
+    "text": "He reaches his grandfather's house, meets Klingsohr and Mathilde."
+   }
+  ],
+  "themes": [
+   "poetry",
+   "longing",
+   "dream",
+   "the blue flower"
+  ],
+  "wiki": "Heinrich von Ofterdingen"
+ },
+ {
+  "id": "holderlin--hyperion",
+  "author": "holderlin",
+  "title": "Hyperion, or the Hermit in Greece",
+  "original": "Hyperion oder der Eremit in Griechenland",
+  "language": "German",
+  "year": "1797",
+  "yearEnd": "1799",
+  "published": {
+   "place": "Tübingen",
+   "at": [
+    9.0576,
+    48.5216
+   ]
+  },
+  "genre": "epistolary-novel",
+  "forms": [
+   "epistolary",
+   "first-person"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "romanticism"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Greece under Ottoman rule during the revolt of 1770",
+   "at": [
+    23.46,
+    37.5
+   ],
+   "country": "GRC",
+   "from": "1770",
+   "approx": true,
+   "text": "Modern Greece at the time of the Orlov revolt and the Russo-Turkish war, seen through the eyes of a young Greek in love with ancient Hellas."
+  },
+  "places": [
+   {
+    "name": "Tinos",
+    "at": [
+     25.16,
+     37.54
+    ],
+    "role": "Hyperion's island home"
+   },
+   {
+    "name": "Smyrna (İzmir)",
+    "at": [
+     27.1428,
+     38.4237
+    ],
+    "role": "Where he meets his fiery friend Alabanda"
+   },
+   {
+    "name": "Kalaureia (Poros)",
+    "at": [
+     23.46,
+     37.5
+    ],
+    "role": "Diotima's island, where they fall in love"
+   },
+   {
+    "name": "Mystras",
+    "at": [
+     22.37,
+     37.07
+    ],
+    "role": "The revolt in the Peloponnese ends in plunder near Misistra"
+   },
+   {
+    "name": "Çeşme",
+    "at": [
+     26.306,
+     38.324
+    ],
+    "role": "The naval battle of Chesme (1770), where Hyperion seeks death"
+   },
+   {
+    "name": "Salamis",
+    "at": [
+     23.49,
+     37.96
+    ],
+    "role": "He ends as a hermit on the island"
+   }
+  ],
+  "plot": "In letters to his German friend Bellarmin, Hyperion tells of his youth, his friendship with Alabanda and his love for Diotima, who embodies the beauty of ancient Greece. He joins the 1770 uprising against the Turks, but his soldiers loot and murder; he is wounded at Chesme, Diotima dies, and after a bitter visit to Germany he returns to Greece as a hermit reconciled with nature.",
+  "why": "Hölderlin's only novel, a lyrical prose poem of longing for Greece; its 'Song of Fate' was set by Brahms.",
+  "details": "Diotima is a portrait of Susette Gontard, the banker's wife in Frankfurt whom Hölderlin loved while tutoring her children. The novel appeared in two volumes (1797, 1799) from Cotta in Tübingen. Its 'Hyperions Schicksalslied' contrasts the blissful gods with suffering humans, who fall 'like water thrown from cliff to cliff'; Brahms made it his Schicksalslied, Op. 54 (1871). Its full title is 'Hyperion, or the Hermit in Greece', and it is told in letters written after the events.",
+  "quote": {
+   "original": "Ihr wandelt droben im Licht / Auf weichem Boden, selige Genien!",
+   "english": "You walk above in the light, on soft ground, blessed spirits!",
+   "translator": "pack",
+   "speaker": "hyperion"
+  },
+  "characters": [
+   {
+    "id": "hyperion",
+    "name": "Hyperion",
+    "role": "protagonist and letter-writer",
+    "text": "A young Greek idealist torn between action and contemplation.",
+    "at": [
+     25.16,
+     37.54
+    ]
+   },
+   {
+    "id": "diotima",
+    "name": "Diotima",
+    "role": "beloved",
+    "text": "The embodiment of harmony and beauty, named after Socrates' teacher in Plato's Symposium.",
+    "at": [
+     23.46,
+     37.5
+    ]
+   },
+   {
+    "id": "alabanda",
+    "name": "Alabanda",
+    "role": "friend",
+    "text": "A man of action who draws Hyperion into the revolt."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "choral",
+    "composer": "brahms",
+    "title": "Schicksalslied",
+    "catalog": "Op. 54"
+   }
+  ],
+  "themes": [
+   "Greece",
+   "love",
+   "revolution",
+   "nature",
+   "loss"
+  ],
+  "wiki": "Hyperion (Hölderlin novel)"
+ },
+ {
+  "id": "holderlin--bread-and-wine",
+  "author": "holderlin",
+  "title": "Bread and Wine",
+  "original": "Brod und Wein",
+  "language": "German",
+  "year": "1800",
+  "yearApprox": true,
+  "genre": "lyric-poetry",
+  "forms": [
+   "elegiac-couplet"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "romanticism"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "A German town at nightfall; the vanished Greece of the gods",
+   "country": "DEU",
+   "text": "The elegy moves from a quiet evening town to the festivals of ancient Greece, which the gods have left."
+  },
+  "places": [
+   {
+    "name": "Delphi",
+    "at": [
+     22.501,
+     38.4824
+    ],
+    "role": "The poem calls the reader to Parnassus and the Delphic rocks"
+   },
+   {
+    "name": "Isthmus of Corinth",
+    "at": [
+     22.99,
+     37.93
+    ],
+    "role": "Where the open sea roars, in the poem's journey to Greece"
+   }
+  ],
+  "plot": "An elegy in nine stanzas: night falls on a town, and the poet, addressing his friend Heinse, mourns the departure of the gods of Greece. Bread and wine remain as their gifts and signs that they, and Christ the last of them, will return.",
+  "why": "The greatest German elegy and the source of the question that modern philosophy, from Heidegger on, kept asking: what are poets for in a destitute time?",
+  "details": "Hölderlin wrote the poem around 1800 in elegiac couplets (alternating hexameters and pentameters), the classical form he made his own. Only the first stanza was printed in his lifetime, under the title 'Die Nacht'. The seventh stanza asks 'und wozu Dichter in dürftiger Zeit?', a line Heidegger used as the title of a famous lecture. The poem moves from a quiet German town at nightfall to the vanished festivals of ancient Greece, and to the gods who have withdrawn, leaving bread and wine as their signs.",
+  "firstLine": {
+   "original": "Rings um ruhet die Stadt; still wird die erleuchtete Gasse,",
+   "english": "All around the town is at rest; the lamp-lit lane grows still,",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "und wozu Dichter in dürftiger Zeit?",
+   "english": "and what are poets for in a destitute time?",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "friend",
+    "name": "The friend",
+    "role": "addressee",
+    "text": "Addressed in the seventh stanza with the words 'But friend, we come too late': the gods live on, but above our heads, in another world. The elegy is dedicated to the novelist Wilhelm Heinse."
+   }
+  ],
+  "themes": [
+   "absent gods",
+   "Greece and Christ",
+   "night",
+   "the role of the poet"
+  ],
+  "wiki": "Brot und Wein"
+ },
+ {
+  "id": "holderlin--half-of-life",
+  "author": "holderlin",
+  "title": "Half of Life",
+  "original": "Hälfte des Lebens",
+  "language": "German",
+  "year": "1804",
+  "published": {
+   "place": "Frankfurt am Main",
+   "at": [
+    8.6821,
+    50.1109
+   ]
+  },
+  "genre": "lyric-poetry",
+  "forms": [
+   "verse"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "romanticism"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "A lake landscape between summer and winter",
+   "country": "DEU",
+   "text": "Two stanzas: a ripe summer landscape over a lake, then a cold, speechless winter."
+  },
+  "plot": "The first stanza shows yellow pears and wild roses hanging into a lake where swans dip their heads. The second asks where the poet will find flowers when winter comes, and sees only cold walls and clattering weathervanes.",
+  "why": "Fourteen lines that many consider the most perfect poem in German, a premonition of the poet's own coming darkness.",
+  "details": "Published in December 1804 in Wilmans's 'Taschenbuch für das Jahr 1805' among Hölderlin's 'Night Songs', just before his mental collapse. The poem is unrhymed and built on a stark contrast of two stanzas, the two halves of a life. Britten set it in his Six Hölderlin Fragments (1958). The first stanza shows yellow pears and wild roses hanging into a lake where swans dip their heads; the second asks where the flowers will be in winter, and ends with walls standing speechless and cold and weathervanes clattering in the wind.",
+  "firstLine": {
+   "original": "Mit gelben Birnen hänget / Und voll mit wilden Rosen / Das Land in den See,",
+   "english": "With yellow pears and full of wild roses the land hangs into the lake,",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "Weh mir, wo nehm' ich, wenn / Es Winter ist, die Blumen,",
+   "english": "Alas, where shall I find, when it is winter, the flowers,",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "swans",
+    "name": "The swans",
+    "role": "addressees",
+    "text": "The 'gracious swans' who, drunk with kisses, dip their heads into the 'holy-sober' water."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "song",
+    "composer": "britten",
+    "title": "Six Hölderlin Fragments: Hälfte des Lebens",
+    "catalog": "Op. 61"
+   }
+  ],
+  "themes": [
+   "time",
+   "loss",
+   "nature",
+   "madness"
+  ],
+  "wiki": "Hälfte des Lebens"
+ },
+ {
+  "id": "holderlin--patmos",
+  "author": "holderlin",
+  "title": "Patmos",
+  "original": "Patmos",
+  "language": "German",
+  "year": "1803",
+  "genre": "lyric-poetry",
+  "forms": [
+   "verse"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "romanticism"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "The Aegean island of Patmos",
+   "at": [
+    26.547,
+    37.31
+   ],
+   "country": "GRC",
+   "text": "A genius carries the poet from his home to Asia and the island where Saint John wrote the Revelation."
+  },
+  "places": [
+   {
+    "name": "Patmos",
+    "at": [
+     26.547,
+     37.31
+    ],
+    "role": "The island of Saint John's exile"
+   },
+   {
+    "name": "Bad Homburg",
+    "at": [
+     8.6105,
+     50.2268
+    ],
+    "role": "Written for the Landgrave of Hesse-Homburg, who had asked for a Christian poem"
+   }
+  ],
+  "plot": "In this free-verse hymn the poet is carried across the sea to Asia and Patmos, recalls John and Christ's last days among the disciples. He meditates on the absence of God and the task of poets to keep the 'firm letter' of scripture.",
+  "why": "One of the great late hymns, opening with lines that have become a proverb of hope in danger.",
+  "details": "Hölderlin dedicated 'Patmos' in 1803 to Landgrave Friedrich V of Hesse-Homburg. It is written in free rhythms modelled on Pindar's odes. Its opening, 'Nah ist / Und schwer zu fassen der Gott. / Wo aber Gefahr ist, wächst / Das Rettende auch', is among the most quoted lines in German. Patmos is the Aegean island where, by tradition, John wrote the Book of Revelation; the poet imagines being carried there and meditates on Christ's death and the disciples' memory of him.",
+  "firstLine": {
+   "original": "Nah ist / Und schwer zu fassen der Gott. / Wo aber Gefahr ist, wächst / Das Rettende auch.",
+   "english": "Near is the god and hard to grasp. But where danger is, the saving power grows too.",
+   "translator": "pack"
+  },
+  "themes": [
+   "God",
+   "danger and salvation",
+   "Greece and Christianity"
+  ],
+  "wiki": "Patmos (Hölderlin)"
+ },
+ {
+  "id": "hoffmann--nutcracker",
+  "author": "hoffmann",
+  "title": "The Nutcracker and the Mouse King",
+  "original": "Nußknacker und Mausekönig",
+  "language": "German",
+  "year": "1816",
+  "published": {
+   "place": "Berlin",
+   "at": [
+    13.405,
+    52.52
+   ]
+  },
+  "genre": "fairy-tales",
+  "forms": [
+   "prose",
+   "frame-narrative"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "romanticism",
+   "children-literature"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "The Stahlbaum family's parlour on Christmas Eve",
+   "country": "DEU",
+   "text": "A German doctor's house at Christmas, no town named; Hoffmann wrote it in Berlin for the children of his friend Julius Hitzig, Fritz and Marie."
+  },
+  "places": [
+   {
+    "name": "Berlin",
+    "at": [
+     13.405,
+     52.52
+    ],
+    "role": "Written and published here in 1816, in a collection of children's tales"
+   },
+   {
+    "name": "Mariinsky Theatre, St Petersburg",
+    "at": [
+     30.286,
+     59.9257
+    ],
+    "role": "Tchaikovsky's ballet, based on Dumas's French version, premiered here in December 1892"
+   }
+  ],
+  "plot": "On Christmas Eve, Marie Stahlbaum receives a nutcracker from her godfather Drosselmeier. At midnight the toys come to life and fight the seven-headed Mouse King; Marie saves the Nutcracker by throwing her slipper. Drosselmeier tells the tale of Princess Pirlipat and the cursed nut. The Nutcracker, really Drosselmeier's nephew, takes Marie to the Kingdom of Dolls and later returns to marry her.",
+  "why": "The source of the most famous ballet in the world and a founding text of the uncanny children's fantasy.",
+  "details": "Hoffmann published the tale in 1816 in a volume of 'Kinder-Märchen' with Contessa and Fouqué. It is darker than the ballet: Marie is wounded by glass and doubted by her family. Alexandre Dumas adapted it into French in 1844, softening it, and Petipa and Tchaikovsky used Dumas's version for The Nutcracker (1892), whose Christmas tree and Sugar Plum Fairy now belong to every winter.",
+  "firstLine": {
+   "original": "Am vierundzwanzigsten Dezember durften die Kinder des Medizinalrats Stahlbaum den ganzen Tag über durchaus nicht in die Mittelstube hinein,",
+   "english": "On the twenty-fourth of December the children of Dr Stahlbaum were not allowed into the middle room the whole day long,",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "marie",
+    "name": "Marie Stahlbaum",
+    "role": "heroine",
+    "text": "A seven-year-old girl who believes in the Nutcracker when no one else does."
+   },
+   {
+    "id": "nutcracker",
+    "name": "The Nutcracker",
+    "role": "hero",
+    "text": "A wooden nutcracker, in truth young Drosselmeier under a spell."
+   },
+   {
+    "id": "drosselmeier",
+    "name": "Godfather Drosselmeier",
+    "role": "uncle and clockmaker",
+    "text": "A mysterious judge and maker of mechanical toys, half-wizard."
+   },
+   {
+    "id": "mouse-king",
+    "name": "The Mouse King",
+    "role": "villain",
+    "text": "A seven-headed king of mice."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "ballet",
+    "composer": "tchaikovsky",
+    "title": "The Nutcracker",
+    "catalog": "Op. 71"
+   }
+  ],
+  "themes": [
+   "Christmas",
+   "imagination",
+   "childhood",
+   "the uncanny"
+  ],
+  "wiki": "The Nutcracker and the Mouse King"
+ },
+ {
+  "id": "hoffmann--sandman",
+  "author": "hoffmann",
+  "title": "The Sandman",
+  "original": "Der Sandmann",
+  "language": "German",
+  "year": "1816",
+  "published": {
+   "place": "Berlin",
+   "at": [
+    13.405,
+    52.52
+   ]
+  },
+  "genre": "short-story",
+  "forms": [
+   "epistolary",
+   "frame-narrative",
+   "unreliable-narrator"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "romanticism",
+   "gothic"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Nathanael's home town and a German university town",
+   "country": "DEU",
+   "text": "Unnamed German towns of Hoffmann's own time; the student lives opposite Professor Spalanzani."
+  },
+  "plot": "As a child Nathanael believed that the lawyer Coppelius, his father's sinister partner in alchemy, was the Sandman who steals children's eyes; his father died in an explosion. As a student he thinks he recognises Coppelius in the barometer-seller Coppola, buys a spyglass and falls in love with Olimpia, the professor's daughter, who turns out to be an automaton. Driven mad, he later tries to throw his fiancée Clara from a tower and leaps to his death when he sees Coppelius below.",
+  "why": "The classic tale of the uncanny: it inspired Freud's essay 'The Uncanny' (1919), Delibes's ballet Coppélia and the first act of Offenbach's Tales of Hoffmann.",
+  "details": "The story opens the 'Nachtstücke' ('Night Pieces', 1816–17). It begins with letters, then a narrator interrupts to tell the rest, leaving the reader unsure whether Coppelius is a demon or a madman's fantasy. The mechanical doll Olimpia, loved for her mechanical 'Ach, ach!', became the model of the beautiful automaton from opera to science fiction. Freud read the hero's terror of losing his eyes as an image of castration anxiety, while Delibes's Coppélia (1870) turned the story into comedy.",
+  "characters": [
+   {
+    "id": "nathanael",
+    "name": "Nathanael",
+    "role": "protagonist",
+    "text": "A student poet haunted by a childhood terror."
+   },
+   {
+    "id": "coppelius",
+    "name": "Coppelius / Coppola",
+    "role": "the Sandman",
+    "text": "A repulsive lawyer and a barometer-seller who may be the same demonic figure."
+   },
+   {
+    "id": "olimpia",
+    "name": "Olimpia",
+    "role": "automaton",
+    "text": "Spalanzani's mechanical 'daughter', whom Nathanael loves."
+   },
+   {
+    "id": "clara",
+    "name": "Clara",
+    "role": "fiancée",
+    "text": "Sensible and clear-sighted, she cannot save him."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "ballet",
+    "composer": "delibes",
+    "title": "Coppélia"
+   },
+   {
+    "kind": "opera",
+    "composer": "offenbach",
+    "title": "Les contes d'Hoffmann (Olympia act)"
+   }
+  ],
+  "themes": [
+   "the uncanny",
+   "eyes and seeing",
+   "automata",
+   "madness"
+  ],
+  "wiki": "The Sandman (short story)"
+ },
+ {
+  "id": "hoffmann--golden-pot",
+  "author": "hoffmann",
+  "title": "The Golden Pot",
+  "original": "Der goldne Topf",
+  "language": "German",
+  "year": "1814",
+  "published": {
+   "place": "Bamberg",
+   "at": [
+    10.8869,
+    49.8988
+   ]
+  },
+  "genre": "novella",
+  "forms": [
+   "prose"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "romanticism"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Dresden on Ascension Day",
+   "at": [
+    13.7373,
+    51.0504
+   ],
+   "country": "DEU",
+   "from": "1813",
+   "approx": true,
+   "text": "The everyday Dresden of Hoffmann's own time, with its Black Gate, the Elbe and Linke's Bath, invaded by a world of spirits."
+  },
+  "places": [
+   {
+    "name": "Black Gate (Schwarzes Tor), today's Albertplatz, Dresden",
+    "at": [
+     13.75,
+     51.063
+    ],
+    "role": "Anselmus knocks over the apple-woman's basket here"
+   },
+   {
+    "name": "Elbe at Dresden",
+    "at": [
+     13.74,
+     51.055
+    ],
+    "role": "Where he sees the three gold-green snakes in an elder bush"
+   }
+  ],
+  "plot": "The clumsy student Anselmus upsets an old apple-woman's basket and is cursed. Under an elder bush he falls in love with Serpentina, a little green-gold snake, daughter of the Archivarius Lindhorst, who is really a salamander from Atlantis. Torn between her and the conventional Veronika, he is imprisoned in a glass bottle, but finally wins Serpentina and the golden pot and goes to live in Atlantis.",
+  "why": "Hoffmann's most perfect fairy tale for adults, a blueprint for urban fantasy where the magical hides inside the ordinary city.",
+  "details": "Hoffmann wrote it in 1813 in Dresden, amid the Napoleonic battles he witnessed, and published it in 1814 in the third volume of his 'Fantasiestücke in Callots Manier'. It is told in twelve 'vigils' (Vigilien). Its mix of comic realism and myth influenced Gogol, Dostoevsky and Bulgakov. The archivist Lindhorst, a salamander spirit in disguise, and the old apple-woman, a witch, fight for the soul of the clumsy student Anselmus.",
+  "firstLine": {
+   "original": "Am Himmelfahrtstage, nachmittags um drei Uhr, rannte ein junger Mensch in Dresden durchs Schwarze Tor",
+   "english": "On Ascension Day, at three in the afternoon, a young man in Dresden came running through the Black Gate",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "anselmus",
+    "name": "Anselmus",
+    "role": "protagonist",
+    "text": "An awkward student with the soul of a poet.",
+    "at": [
+     13.75,
+     51.063
+    ]
+   },
+   {
+    "id": "serpentina",
+    "name": "Serpentina",
+    "role": "beloved",
+    "text": "A green-gold snake, a spirit-maiden."
+   },
+   {
+    "id": "lindhorst",
+    "name": "Archivarius Lindhorst",
+    "role": "master",
+    "text": "A keeper of archives who is a salamander prince."
+   }
+  ],
+  "themes": [
+   "poetry against philistinism",
+   "magic in the everyday",
+   "love"
+  ],
+  "wiki": "The Golden Pot"
+ },
+ {
+  "id": "hoffmann--mademoiselle-de-scuderi",
+  "author": "hoffmann",
+  "title": "Mademoiselle de Scuderi",
+  "original": "Das Fräulein von Scuderi",
+  "language": "German",
+  "year": "1819",
+  "genre": "novella",
+  "forms": [
+   "prose",
+   "frame-narrative"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "romanticism",
+   "gothic"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Paris under Louis XIV",
+   "at": [
+    2.3522,
+    48.8566
+   ],
+   "country": "FRA",
+   "from": "1680",
+   "approx": true,
+   "text": "Paris at the time of the poison affair, when nobles carrying jewels at night are murdered in the streets."
+  },
+  "places": [
+   {
+    "name": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "role": "The nightly murders and the trial"
+   },
+   {
+    "name": "Versailles",
+    "at": [
+     2.1204,
+     48.8049
+    ],
+    "role": "Mademoiselle de Scudéry pleads with the king"
+   }
+  ],
+  "plot": "A series of murders terrifies Paris: men bringing jewels to their mistresses are stabbed. The elderly writer Madeleine de Scudéry sets out to save a young journeyman accused of killing his master, the great goldsmith René Cardillac. She discovers that Cardillac himself was the murderer, a craftsman who could not bear to part with his creations.",
+  "why": "Often called the first German detective story, two decades before Poe; Hindemith made it the opera Cardillac.",
+  "details": "The novella appeared in 1819 and was then included in Hoffmann's cycle 'Die Serapionsbrüder'. The real Madeleine de Scudéry (1607–1701) was a famous novelist. The couplet she writes, 'Un amant qui craint les voleurs n'est point digne d'amour', sets the plot in motion. Paul Hindemith's expressionist opera Cardillac (Dresden, 1926) is based on it. The goldsmith Cardillac, who murders his clients to recover the jewels he cannot bear to part with, is a classic portrait of an artist possessed by his own work.",
+  "quote": {
+   "original": "Un amant qui craint les voleurs n'est point digne d'amour.",
+   "english": "A lover who fears thieves is not worthy of love.",
+   "translator": "pack",
+   "speaker": "scuderi"
+  },
+  "characters": [
+   {
+    "id": "scuderi",
+    "name": "Madeleine de Scudéry",
+    "role": "detective figure",
+    "text": "An elderly, respected poet who seeks the truth."
+   },
+   {
+    "id": "cardillac",
+    "name": "René Cardillac",
+    "role": "goldsmith and murderer",
+    "text": "A genius craftsman who kills to recover his jewels."
+   },
+   {
+    "id": "olivier",
+    "name": "Olivier Brusson",
+    "role": "accused",
+    "text": "Cardillac's apprentice, in love with his daughter Madelon."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "opera",
+    "composer": "hindemith",
+    "title": "Cardillac"
+   }
+  ],
+  "themes": [
+   "crime",
+   "the artist's obsession",
+   "justice"
+  ],
+  "wiki": "Mademoiselle de Scuderi"
+ },
+ {
+  "id": "kleist--michael-kohlhaas",
+  "author": "kleist",
+  "title": "Michael Kohlhaas",
+  "original": "Michael Kohlhaas",
+  "language": "German",
+  "year": "1810",
+  "published": {
+   "place": "Berlin",
+   "at": [
+    13.405,
+    52.52
+   ]
+  },
+  "genre": "novella",
+  "forms": [
+   "prose"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "romanticism"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "The banks of the Havel, Brandenburg and Saxony",
+   "at": [
+    13.154,
+    52.395
+   ],
+   "country": "DEU",
+   "from": "1530",
+   "to": "1540",
+   "approx": true,
+   "text": "Brandenburg and Saxony in the time of Luther, based on the real horse-dealer Hans Kohlhase, executed in Berlin in 1540."
+  },
+  "places": [
+   {
+    "name": "Kohlhasenbrück, Berlin-Wannsee",
+    "at": [
+     13.154,
+     52.395
+    ],
+    "role": "A place on the Havel named after the real Hans Kohlhase"
+   },
+   {
+    "name": "Dresden",
+    "at": [
+     13.7373,
+     51.0504
+    ],
+    "role": "The Saxon court that denies him justice"
+   },
+   {
+    "name": "Wittenberg",
+    "at": [
+     12.6484,
+     51.8664
+    ],
+    "role": "Kohlhaas burns parts of the city; he meets Luther here"
+   },
+   {
+    "name": "Leipzig",
+    "at": [
+     12.3731,
+     51.3397
+    ],
+    "role": "Another city he sets on fire"
+   },
+   {
+    "name": "Berlin",
+    "at": [
+     13.405,
+     52.52
+    ],
+    "role": "Where he is executed"
+   }
+  ],
+  "plot": "The honest horse-dealer Michael Kohlhaas has two horses seized and ruined by the Junker von Tronka. Denied justice by courts corrupted by the Junker's relatives, and after his wife dies petitioning for him, he takes the law into his own hands, burning towns. Luther persuades him to accept an amnesty; in the end he wins his case, the horses are restored, and he is beheaded for his crimes.",
+  "why": "A classic of German prose about the sense of justice turned murderous; it has inspired writers from Kafka to E. L. Doctorow.",
+  "details": "Kleist published the complete novella in 1810 in the first volume of his stories, a fragment having appeared in 1808. Its long sentences, dense with clauses, and its cool reporting of horrors are unique. Kafka loved to read it aloud. The opening sentence calls Kohlhaas 'one of the most upright and at the same time most terrible men of his age'.",
+  "firstLine": {
+   "original": "An den Ufern der Havel lebte, um die Mitte des sechzehnten Jahrhunderts, ein Roßhändler, namens Michael Kohlhaas, Sohn eines Schulmeisters, einer der rechtschaffensten zugleich und entsetzlichsten Menschen seiner Zeit.",
+   "english": "On the banks of the Havel, around the middle of the sixteenth century, there lived a horse-dealer called Michael Kohlhaas, a schoolmaster's son, one of the most upright and at the same time most terrible men of his age.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "kohlhaas",
+    "name": "Michael Kohlhaas",
+    "role": "protagonist",
+    "text": "A law-abiding horse-dealer whose sense of justice makes him a rebel.",
+    "at": [
+     13.154,
+     52.395
+    ]
+   },
+   {
+    "id": "tronka",
+    "name": "Junker Wenzel von Tronka",
+    "role": "antagonist",
+    "text": "A Saxon nobleman who seizes his horses."
+   },
+   {
+    "id": "luther",
+    "name": "Martin Luther",
+    "role": "historical figure",
+    "text": "The reformer who reproaches Kohlhaas and helps him.",
+    "at": [
+     12.6484,
+     51.8664
+    ]
+   }
+  ],
+  "themes": [
+   "justice",
+   "revenge",
+   "law and the individual"
+  ],
+  "wiki": "Michael Kohlhaas"
+ },
+ {
+  "id": "kleist--marquise-of-o",
+  "author": "kleist",
+  "title": "The Marquise of O—",
+  "original": "Die Marquise von O...",
+  "language": "German",
+  "year": "1808",
+  "published": {
+   "place": "Dresden",
+   "at": [
+    13.7373,
+    51.0504
+   ]
+  },
+  "genre": "novella",
+  "forms": [
+   "prose"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "romanticism"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "M..., a city in northern Italy, during a war",
+   "country": "ITA",
+   "text": "An unnamed town in upper Italy taken by Russian troops in a war of Kleist's time."
+  },
+  "plot": "A virtuous widow announces in the newspaper that she is pregnant without knowing how, and asks the father to come forward. During the storming of her father's citadel a Russian officer, Count F., had rescued her from soldiers, then violated her while she was unconscious. He presents himself; she marries him, and after a long estrangement forgives him.",
+  "why": "A short masterpiece of irony and shocking candour, opening with one of the most startling first sentences in German; filmed by Éric Rohmer (1976).",
+  "details": "Published in 1808 in Kleist's Dresden journal Phöbus, it scandalised readers. The crucial event is hidden in a dash in the text. Kleist's terse, ironic style and the family's absurd reactions (the father's fury, the mother's test, the near-incestuous reconciliation) make it a study of honour and emotion. That first sentence reports that a widowed marquise of excellent reputation has announced in the newspapers that she has become pregnant without knowing how, and asks the father to come forward.",
+  "characters": [
+   {
+    "id": "marquise",
+    "name": "The Marquise of O—",
+    "role": "protagonist",
+    "text": "A widow with two children whose honour is tested."
+   },
+   {
+    "id": "count-f",
+    "name": "Count F.",
+    "role": "Russian officer",
+    "text": "Her rescuer and violator, an 'angel' and a 'devil' to her."
+   }
+  ],
+  "themes": [
+   "honour",
+   "guilt and forgiveness",
+   "family"
+  ],
+  "wiki": "The Marquise of O"
+ },
+ {
+  "id": "kleist--prince-of-homburg",
+  "author": "kleist",
+  "title": "The Prince of Homburg",
+  "original": "Prinz Friedrich von Homburg oder die Schlacht bei Fehrbellin",
+  "language": "German",
+  "year": "1821",
+  "published": {
+   "place": "Berlin",
+   "at": [
+    13.405,
+    52.52
+   ]
+  },
+  "genre": "drama",
+  "forms": [
+   "blank-verse"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "romanticism"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Fehrbellin and Berlin, Brandenburg",
+   "at": [
+    12.7647,
+    52.8128
+   ],
+   "country": "DEU",
+   "from": "1675",
+   "to": "1675",
+   "text": "The Brandenburg victory over the Swedes at Fehrbellin on 28 June 1675."
+  },
+  "places": [
+   {
+    "name": "Fehrbellin",
+    "at": [
+     12.7647,
+     52.8128
+    ],
+    "role": "The battle the prince wins by disobeying orders"
+   },
+   {
+    "name": "Berlin",
+    "at": [
+     13.405,
+     52.52
+    ],
+    "role": "The Elector's court and the prince's prison"
+   }
+  ],
+  "plot": "The dreamy Prince of Homburg, distracted by love for Princess Natalie, misses his battle orders and attacks too soon, winning the battle of Fehrbellin. The Elector condemns him to death for disobedience. After a terrifying fear of death, the prince accepts the law; at the moment of execution he is crowned with a wreath and pardoned.",
+  "why": "Kleist's last and greatest play, a dream-like drama of law, feeling and the fear of death; Henze made it an opera.",
+  "details": "Written in 1809–1811 and published by Ludwig Tieck in 1821, after Kleist's suicide, the play opens and closes with the sleepwalking prince in a garden. Its scene of naked fear of death shocked Prussian audiences. Hans Werner Henze's opera Der Prinz von Homburg (Hamburg, 1960), with a libretto by Ingeborg Bachmann, emphasises the dreamer against the military state. The prince wins the Battle of Fehrbellin (1675) by disobeying orders.",
+  "quote": {
+   "original": "Nun, o Unsterblichkeit, bist du ganz mein!",
+   "english": "Now, O immortality, you are wholly mine!",
+   "translator": "pack",
+   "speaker": "homburg"
+  },
+  "characters": [
+   {
+    "id": "homburg",
+    "name": "Prince Friedrich of Homburg",
+    "role": "protagonist",
+    "text": "A young cavalry general and dreamer.",
+    "at": [
+     12.7647,
+     52.8128
+    ]
+   },
+   {
+    "id": "elector",
+    "name": "The Elector of Brandenburg",
+    "role": "ruler",
+    "text": "Frederick William, the Great Elector, who tests him."
+   },
+   {
+    "id": "natalie",
+    "name": "Princess Natalie of Orange",
+    "role": "beloved",
+    "text": "Pleads for his life."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "opera",
+    "composer": "henze",
+    "title": "Der Prinz von Homburg"
+   }
+  ],
+  "themes": [
+   "law and feeling",
+   "fear of death",
+   "dream",
+   "duty"
+  ],
+  "wiki": "The Prince of Homburg"
+ },
+ {
+  "id": "grimm--household-tales",
+  "author": "grimm",
+  "title": "Children's and Household Tales (Grimms' Fairy Tales)",
+  "original": "Kinder- und Hausmärchen",
+  "language": "German",
+  "year": "1812",
+  "yearEnd": "1857",
+  "published": {
+   "place": "Berlin",
+   "at": [
+    13.405,
+    52.52
+   ]
+  },
+  "genre": "fairy-tales",
+  "forms": [
+   "prose",
+   "frame-narrative"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "romanticism",
+   "children-literature"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "The German-speaking lands, especially Hesse",
+   "at": [
+    9.4797,
+    51.3127
+   ],
+   "country": "DEU",
+   "text": "Timeless folk-tale worlds of forests, mills and castles, collected mostly in and around Kassel."
+  },
+  "places": [
+   {
+    "name": "Kassel",
+    "at": [
+     9.4797,
+     51.3127
+    ],
+    "role": "Where the Grimms gathered most of the tales from friends and storytellers"
+   },
+   {
+    "name": "Niederzwehren",
+    "at": [
+     9.452,
+     51.285
+    ],
+    "role": "Home of the storyteller Dorothea Viehmann, a source of many tales of volume 2"
+   },
+   {
+    "name": "Steinau an der Straße",
+    "at": [
+     9.464,
+     50.313
+    ],
+    "role": "The Grimms' childhood home"
+   },
+   {
+    "name": "Berlin",
+    "at": [
+     13.405,
+     52.52
+    ],
+    "role": "Published by Georg Reimer: volume 1 in December 1812, volume 2 in 1815"
+   }
+  ],
+  "plot": "A collection of about 200 folk tales, among them Snow White, Hansel and Gretel, Cinderella, Little Red Cap, Rapunzel, Rumpelstiltskin and Briar Rose. They were gathered from oral storytellers and older books and retold in a simple 'folk' style.",
+  "why": "One of the most widely translated books in the world; it defined the fairy tale for the world and founded the scientific study of folklore.",
+  "details": "Jacob and Wilhelm Grimm began collecting tales around 1806 in Kassel, as part of a Romantic search for the 'voice of the people'. Their sources were mostly educated young women of Kassel families and storytellers such as Dorothea Viehmann, some of Huguenot background. Wilhelm in particular revised the tales in each edition, making them more polished, Christian and suitable for children; the seventh edition of 1857 contains 210 items. The first tale is 'The Frog King'.",
+  "firstLine": {
+   "original": "In den alten Zeiten, wo das Wünschen noch geholfen hat, lebte ein König, dessen Töchter waren alle schön,",
+   "english": "In the old times, when wishing still helped, there lived a king whose daughters were all beautiful,",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "dummling",
+    "name": "Dummling (the Simpleton)",
+    "role": "recurring hero",
+    "text": "The despised youngest son who succeeds where his clever brothers fail, as in The Golden Goose and The Three Feathers."
+   },
+   {
+    "id": "stepmother",
+    "name": "The wicked stepmother",
+    "role": "recurring villain",
+    "text": "A figure the Grimms strengthened in later editions, where she replaced the cruel mothers of Snow White and Hansel and Gretel."
+   }
+  ],
+  "themes": [
+   "folk tradition",
+   "good and evil",
+   "transformation",
+   "childhood"
+  ],
+  "wiki": "Grimms' Fairy Tales"
+ },
+ {
+  "id": "grimm--hansel-and-gretel",
+  "author": "grimm",
+  "title": "Hansel and Gretel",
+  "original": "Hänsel und Gretel",
+  "language": "German",
+  "year": "1812",
+  "published": {
+   "place": "Berlin",
+   "at": [
+    13.405,
+    52.52
+   ]
+  },
+  "genre": "fairy-tales",
+  "forms": [
+   "prose"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "children-literature"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "A woodcutter's hut at the edge of a great forest",
+   "country": "DEU",
+   "text": "A timeless forest in a time of famine; no place is named."
+  },
+  "places": [
+   {
+    "name": "Kassel",
+    "at": [
+     9.4797,
+     51.3127
+    ],
+    "role": "Where the Grimms gathered most of the tales from friends and storytellers"
+   },
+   {
+    "name": "Weimar Court Theatre",
+    "at": [
+     11.327,
+     50.979
+    ],
+    "role": "Humperdinck's opera premiered here in December 1893, conducted by Richard Strauss"
+   }
+  ],
+  "plot": "In a famine, a poor woodcutter and his wife abandon their two children in the forest. Hansel's trail of pebbles brings them home once, but birds eat his breadcrumbs the second time. They find a house made of bread and sugar where a witch fattens Hansel to eat him; Gretel pushes the witch into the oven, and the children return home with her treasure.",
+  "why": "The archetypal tale of children abandoned and saving themselves; Humperdinck's opera made it a Christmas classic.",
+  "details": "Tale number 15 of the collection. In the first edition of 1812 it is the children's own mother who abandons them; later editions made her a stepmother. Engelbert Humperdinck's opera Hänsel und Gretel (1893), with a libretto by his sister Adelheid Wette, softened the tale further and is often the first opera children see. The trail of pebbles and breadcrumbs, the house made of bread and cake and the witch pushed into her own oven are among the best-known images in fairy tale.",
+  "quote": {
+   "original": "Knusper, knusper, Knäuschen, / wer knuspert an meinem Häuschen?",
+   "english": "Nibble, nibble, little mouse, who is nibbling at my house?",
+   "translator": "pack",
+   "speaker": "witch"
+  },
+  "characters": [
+   {
+    "id": "hansel",
+    "name": "Hansel",
+    "role": "brother",
+    "text": "Clever boy who leaves the trail of pebbles."
+   },
+   {
+    "id": "gretel",
+    "name": "Gretel",
+    "role": "sister",
+    "text": "Tricks the witch into the oven."
+   },
+   {
+    "id": "witch",
+    "name": "The witch",
+    "role": "villain",
+    "text": "Lives in a house of bread and sugar and eats children."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "opera",
+    "composer": "humperdinck",
+    "title": "Hänsel und Gretel"
+   }
+  ],
+  "themes": [
+   "abandonment",
+   "hunger",
+   "cleverness",
+   "home"
+  ],
+  "wiki": "Hansel and Gretel"
+ },
+ {
+  "id": "grimm--snow-white",
+  "author": "grimm",
+  "title": "Snow White",
+  "original": "Schneewittchen",
+  "language": "German",
+  "year": "1812",
+  "published": {
+   "place": "Berlin",
+   "at": [
+    13.405,
+    52.52
+   ]
+  },
+  "genre": "fairy-tales",
+  "forms": [
+   "prose"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "children-literature"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "A royal castle and the forest of the seven dwarfs, beyond the seven mountains",
+   "country": "DEU",
+   "text": "A fairy-tale kingdom; German towns have since claimed the tale."
+  },
+  "places": [
+   {
+    "name": "Kassel",
+    "at": [
+     9.4797,
+     51.3127
+    ],
+    "role": "Where the Grimms gathered most of the tales from friends and storytellers"
+   },
+   {
+    "name": "Lohr am Main",
+    "at": [
+     9.579,
+     49.999
+    ],
+    "role": "Claims the tale through an 18th-century 'talking mirror' made in its glassworks (a local tradition)"
+   },
+   {
+    "name": "Bergfreiheit, near Bad Wildungen",
+    "at": [
+     9.16,
+     51.09
+    ],
+    "role": "A mining village that calls itself the 'Snow White village' (a local tradition)"
+   }
+  ],
+  "plot": "A queen wishes for a child white as snow, red as blood and black as ebony. Her successor, asking her magic mirror who is fairest, learns it is Snow White and orders her killed. The girl flees to seven dwarfs; the queen tries a lace, a comb and a poisoned apple. A prince takes the glass coffin away, the apple falls from her throat, and the wicked queen must dance to death in red-hot iron shoes.",
+  "why": "With its mirror, apple and glass coffin, one of the best-known stories on earth, especially since Disney's first feature film (1937).",
+  "details": "Tale number 53. In the 1812 edition the jealous queen is Snow White's own mother. The talking mirror, the three temptations and the punishment of the iron shoes are among the most famous motifs in folklore. Two German towns, Lohr am Main and Bad Wildungen, compete to be her 'real' home. The Grimms' seven dwarfs have no names; they received names and personalities only in later stage and screen versions.",
+  "quote": {
+   "original": "Spieglein, Spieglein an der Wand, / Wer ist die Schönste im ganzen Land?",
+   "english": "Mirror, mirror on the wall, who is the fairest in the whole land?",
+   "translator": "pack",
+   "speaker": "queen"
+  },
+  "characters": [
+   {
+    "id": "snow-white",
+    "name": "Snow White",
+    "role": "heroine",
+    "text": "A princess white as snow, red as blood, black-haired as ebony."
+   },
+   {
+    "id": "queen",
+    "name": "The wicked queen",
+    "role": "villain",
+    "text": "Her stepmother, consumed by vanity."
+   },
+   {
+    "id": "dwarfs",
+    "name": "The seven dwarfs",
+    "role": "protectors",
+    "text": "Miners who take her in beyond the seven mountains."
+   }
+  ],
+  "themes": [
+   "vanity",
+   "envy",
+   "death and rebirth",
+   "beauty"
+  ],
+  "wiki": "Snow White"
+ },
+ {
+  "id": "grimm--little-red-cap",
+  "author": "grimm",
+  "title": "Little Red Riding Hood (Little Red Cap)",
+  "original": "Rotkäppchen",
+  "language": "German",
+  "year": "1812",
+  "published": {
+   "place": "Berlin",
+   "at": [
+    13.405,
+    52.52
+   ]
+  },
+  "genre": "fairy-tales",
+  "forms": [
+   "prose"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "children-literature"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "A village and the grandmother's house in the wood",
+   "country": "DEU",
+   "text": "A timeless forest path; no place is named."
+  },
+  "places": [
+   {
+    "name": "Kassel",
+    "at": [
+     9.4797,
+     51.3127
+    ],
+    "role": "Where the Grimms gathered most of the tales from friends and storytellers"
+   },
+   {
+    "name": "Schwalm region, Hesse",
+    "at": [
+     9.216,
+     50.927
+    ],
+    "role": "Its traditional costume with a red cap made it the tourist 'Little Red Cap country'"
+   }
+  ],
+  "plot": "A little girl in a red velvet cap is sent through the wood with cake and wine for her sick grandmother. The wolf persuades her to pick flowers, runs ahead, swallows the grandmother and lies in her bed. After the famous questions about ears, eyes, hands and mouth, he swallows the girl too; a huntsman cuts them out and they fill the wolf's belly with stones.",
+  "why": "The best-known cautionary tale of Europe; the Grimms added the rescuing huntsman to Perrault's grim French version.",
+  "details": "Tale number 26, told to the Grimms in Kassel, and close to Charles Perrault's 'Le Petit Chaperon rouge' (1697), in which the wolf wins. The Grimms' happy ending and second episode (a second wolf drowned in a trough) made it a story of rescue rather than only warning. The dialogue with the wolf disguised as the grandmother, about her big ears, eyes, hands and mouth, builds to one of the most famous lines in folklore.",
+  "quote": {
+   "original": "Ei, Großmutter, was hast du für große Ohren!",
+   "english": "Oh, grandmother, what big ears you have!",
+   "translator": "pack",
+   "speaker": "little-red-cap"
+  },
+  "characters": [
+   {
+    "id": "little-red-cap",
+    "name": "Little Red Cap",
+    "role": "heroine",
+    "text": "A trusting girl who strays from the path."
+   },
+   {
+    "id": "wolf",
+    "name": "The wolf",
+    "role": "villain",
+    "text": "A smooth-talking predator."
+   },
+   {
+    "id": "huntsman",
+    "name": "The huntsman",
+    "role": "rescuer",
+    "text": "Cuts open the sleeping wolf."
+   }
+  ],
+  "themes": [
+   "danger",
+   "obedience",
+   "deception"
+  ],
+  "wiki": "Little Red Riding Hood"
+ },
+ {
+  "id": "grimm--cinderella",
+  "author": "grimm",
+  "title": "Cinderella",
+  "original": "Aschenputtel",
+  "language": "German",
+  "year": "1812",
+  "published": {
+   "place": "Berlin",
+   "at": [
+    13.405,
+    52.52
+   ]
+  },
+  "genre": "fairy-tales",
+  "forms": [
+   "prose"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "children-literature"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "A rich man's house and the king's palace",
+   "country": "DEU",
+   "text": "A timeless fairy-tale kingdom."
+  },
+  "places": [
+   {
+    "name": "Kassel",
+    "at": [
+     9.4797,
+     51.3127
+    ],
+    "role": "Where the Grimms gathered most of the tales from friends and storytellers"
+   }
+  ],
+  "plot": "A rich man's daughter, mistreated by her stepmother and stepsisters, plants a hazel twig on her mother's grave. The tree and its white bird give her dresses for the king's three-day festival. The prince finds her golden slipper on the pitch-covered stairs; the stepsisters cut off toe and heel to fit it, but doves reveal the blood, and at the wedding the doves peck out the sisters' eyes.",
+  "why": "A darker, magic-tree version of the world's most widespread tale type, different from Perrault's fairy godmother and pumpkin.",
+  "details": "Tale number 21. There is no fairy godmother and no glass slipper: help comes from the tree on the mother's grave and the birds, who also sort lentils from the ashes. The tale type is ancient and global, from the Chinese Ye Xian to the Egyptian Rhodopis. Rossini's La Cenerentola and Prokofiev's ballet follow Perrault's version rather than the Grimms'.",
+  "quote": {
+   "original": "Bäumchen, rüttel dich und schüttel dich, / wirf Gold und Silber über mich.",
+   "english": "Little tree, shake and quiver, throw gold and silver over me.",
+   "translator": "pack",
+   "speaker": "cinderella"
+  },
+  "characters": [
+   {
+    "id": "cinderella",
+    "name": "Aschenputtel (Cinderella)",
+    "role": "heroine",
+    "text": "A patient, mourning girl who sleeps in the ashes."
+   },
+   {
+    "id": "stepsisters",
+    "name": "The stepsisters",
+    "role": "rivals",
+    "text": "Beautiful outside, black-hearted inside."
+   },
+   {
+    "id": "prince",
+    "name": "The prince",
+    "role": "suitor",
+    "text": "Searches for the owner of the golden slipper."
+   }
+  ],
+  "themes": [
+   "grief",
+   "kindness rewarded",
+   "cruelty punished"
+  ],
+  "wiki": "Cinderella"
+ },
+ {
+  "id": "grimm--rapunzel",
+  "author": "grimm",
+  "title": "Rapunzel",
+  "original": "Rapunzel",
+  "language": "German",
+  "year": "1812",
+  "published": {
+   "place": "Berlin",
+   "at": [
+    13.405,
+    52.52
+   ]
+  },
+  "genre": "fairy-tales",
+  "forms": [
+   "prose"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "children-literature"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "A tower in the forest",
+   "country": "DEU",
+   "text": "A tower without doors or stairs in a timeless forest."
+  },
+  "places": [
+   {
+    "name": "Trendelburg",
+    "at": [
+     9.42,
+     51.574
+    ],
+    "role": "Its castle tower is shown as the 'Rapunzel tower' on the German Fairy Tale Route (a local tradition)"
+   }
+  ],
+  "plot": "A man steals rampion from a sorceress's garden for his pregnant wife and must give up their child. The sorceress shuts the girl, Rapunzel, in a tower and climbs up her long hair. A prince does the same; when the sorceress discovers them she cuts off the hair, banishes Rapunzel to a wilderness and blinds the prince, who wanders until her tears restore his sight.",
+  "why": "The emblematic tale of the girl in the tower, with one of fairy tale's most famous refrains.",
+  "details": "Tale number 12, taken from a German literary version of 1790 by Friedrich Schulz, itself adapted from a French tale by Mademoiselle de La Force (1698). In the first edition Rapunzel innocently asks why her dress is getting tight; Wilhelm Grimm later removed the hint of pregnancy. Her name is the German word for a salad plant, rampion, which her pregnant mother craves from the witch's garden; the witch is called Mother Gothel. Disney's Tangled (2010) is based on the tale.",
+  "quote": {
+   "original": "Rapunzel, Rapunzel, / laß mir dein Haar herunter.",
+   "english": "Rapunzel, Rapunzel, let down your hair to me.",
+   "translator": "pack",
+   "speaker": "sorceress"
+  },
+  "characters": [
+   {
+    "id": "rapunzel",
+    "name": "Rapunzel",
+    "role": "heroine",
+    "text": "A girl with immensely long golden hair, locked in a tower."
+   },
+   {
+    "id": "sorceress",
+    "name": "Mother Gothel (the sorceress)",
+    "role": "captor",
+    "text": "Raises Rapunzel and imprisons her."
+   },
+   {
+    "id": "prince",
+    "name": "The prince",
+    "role": "lover",
+    "text": "Blinded by thorns, healed by tears."
+   }
+  ],
+  "themes": [
+   "captivity",
+   "love",
+   "growing up"
+  ],
+  "wiki": "Rapunzel"
+ },
+ {
+  "id": "grimm--rumpelstiltskin",
+  "author": "grimm",
+  "title": "Rumpelstiltskin",
+  "original": "Rumpelstilzchen",
+  "language": "German",
+  "year": "1812",
+  "published": {
+   "place": "Berlin",
+   "at": [
+    13.405,
+    52.52
+   ]
+  },
+  "genre": "fairy-tales",
+  "forms": [
+   "prose"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "children-literature"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "A miller's house and the king's castle",
+   "country": "DEU",
+   "text": "A timeless kingdom."
+  },
+  "places": [
+   {
+    "name": "Kassel",
+    "at": [
+     9.4797,
+     51.3127
+    ],
+    "role": "Where the Grimms gathered most of the tales from friends and storytellers"
+   }
+  ],
+  "plot": "A boastful miller claims his daughter can spin straw into gold. Locked in a room by the king, she is saved three times by a little man, the third time by promising him her first child. When he comes for the baby, she must guess his name; a messenger overhears him singing it by a fire, and when she names him he tears himself in two.",
+  "why": "The classic tale of the secret name and its power.",
+  "details": "Tale number 55. The motif of guessing a helper's name is found across Europe, from the English 'Tom Tit Tot' to the Swedish 'Titteli Ture'. In the 1857 version Rumpelstiltskin stamps so hard that his foot goes into the ground and he tears himself apart. A miller boasts that his daughter can spin straw into gold; the little man does it for her in exchange for her necklace, then her ring, and finally the promise of her first child, unless she can guess his name.",
+  "quote": {
+   "original": "Ach, wie gut, daß niemand weiß, / daß ich Rumpelstilzchen heiß!",
+   "english": "Oh, how good that no one knows that Rumpelstiltskin is my name!",
+   "translator": "pack",
+   "speaker": "rumpelstiltskin"
+  },
+  "characters": [
+   {
+    "id": "miller-daughter",
+    "name": "The miller's daughter",
+    "role": "heroine",
+    "text": "Becomes queen through another's magic."
+   },
+   {
+    "id": "rumpelstiltskin",
+    "name": "Rumpelstiltskin",
+    "role": "magical helper",
+    "text": "A little man who spins straw into gold for a price."
+   }
+  ],
+  "themes": [
+   "names and power",
+   "bargains",
+   "boasting"
+  ],
+  "wiki": "Rumpelstiltskin"
+ },
+ {
+  "id": "grimm--briar-rose",
+  "author": "grimm",
+  "title": "Little Briar Rose (Sleeping Beauty)",
+  "original": "Dornröschen",
+  "language": "German",
+  "year": "1812",
+  "published": {
+   "place": "Berlin",
+   "at": [
+    13.405,
+    52.52
+   ]
+  },
+  "genre": "fairy-tales",
+  "forms": [
+   "prose"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "children-literature"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "A royal castle surrounded by a thorn hedge",
+   "country": "DEU",
+   "text": "A timeless kingdom."
+  },
+  "places": [
+   {
+    "name": "Sababurg",
+    "at": [
+     9.534,
+     51.573
+    ],
+    "role": "The castle in the Reinhardswald known as the 'Sleeping Beauty castle' (a local tradition)"
+   }
+  ],
+  "plot": "A thirteenth wise woman, not invited to a princess's christening, curses her to die from a spindle at fifteen; the twelfth softens the curse to a hundred years' sleep. The princess pricks her finger and the whole castle falls asleep behind a hedge of briar roses. After a hundred years a prince passes through the flowering hedge, kisses her, and everyone awakes.",
+  "why": "The Grimms' version of the Sleeping Beauty, shorter than Perrault's, whose tale inspired Tchaikovsky's ballet.",
+  "details": "Tale number 50. The Grimms nearly left it out as too close to Perrault's 'La Belle au bois dormant' (1697). Their version ends at the awakening, without Perrault's second half in which an ogress mother-in-law tries to eat the children. The frozen court, with the cook about to box the kitchen boy's ear, is a famous comic image. The king owns only twelve golden plates, so the thirteenth wise woman is not invited to the feast, and takes her revenge.",
+  "characters": [
+   {
+    "id": "briar-rose",
+    "name": "Briar Rose",
+    "role": "heroine",
+    "text": "A princess cursed to sleep for a hundred years."
+   },
+   {
+    "id": "thirteenth-wise-woman",
+    "name": "The thirteenth wise woman",
+    "role": "villain",
+    "text": "Takes revenge for not being invited."
+   },
+   {
+    "id": "prince",
+    "name": "The prince",
+    "role": "rescuer",
+    "text": "Arrives just when the hundred years are over."
+   }
+  ],
+  "themes": [
+   "fate",
+   "time",
+   "awakening"
+  ],
+  "wiki": "Sleeping Beauty"
+ },
+ {
+  "id": "grimm--bremen-town-musicians",
+  "author": "grimm",
+  "title": "The Bremen Town Musicians",
+  "original": "Die Bremer Stadtmusikanten",
+  "language": "German",
+  "year": "1819",
+  "published": {
+   "place": "Berlin",
+   "at": [
+    13.405,
+    52.52
+   ]
+  },
+  "genre": "fairy-tales",
+  "forms": [
+   "prose"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "children-literature"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "The road to Bremen",
+   "at": [
+    8.807,
+    53.076
+   ],
+   "country": "DEU",
+   "text": "Four old animals set out for the free city of Bremen to become town musicians."
+  },
+  "places": [
+   {
+    "name": "Bremen Town Hall",
+    "at": [
+     8.807,
+     53.076
+    ],
+    "role": "Gerhard Marcks's bronze statue of the four animals (1953) stands beside it"
+   }
+  ],
+  "plot": "A donkey, a dog, a cat and a rooster, all too old to be useful and about to be killed, set off to be town musicians in Bremen. In the forest they find a robbers' house, stand on each other's backs and 'sing' so frightfully that the robbers flee. They settle there happily and never reach Bremen.",
+  "why": "A comic tale of solidarity among the old and unwanted, now the emblem of the city of Bremen.",
+  "details": "Tale number 27, added in the second edition of 1819. The donkey's argument, 'Something better than death you can find anywhere', has become proverbial. The irony that the musicians never arrive in Bremen has not stopped the city from adopting them; their statue's front legs are rubbed shiny by visitors for luck. Gerhard Marcks's bronze statue of the four animals stands beside Bremen's town hall.",
+  "quote": {
+   "original": "etwas Besseres als den Tod findest du überall",
+   "english": "something better than death you can find anywhere",
+   "translator": "pack",
+   "speaker": "donkey"
+  },
+  "characters": [
+   {
+    "id": "donkey",
+    "name": "The donkey",
+    "role": "leader",
+    "text": "Old and worn out, he proposes the journey."
+   },
+   {
+    "id": "dog",
+    "name": "The dog",
+    "role": "musician",
+    "text": "Too old to hunt."
+   },
+   {
+    "id": "cat",
+    "name": "The cat",
+    "role": "musician",
+    "text": "Too old to catch mice."
+   },
+   {
+    "id": "rooster",
+    "name": "The rooster",
+    "role": "musician",
+    "text": "Destined for the soup pot."
+   }
+  ],
+  "journey": [
+   {
+    "place": "Bremen (their goal)",
+    "at": [
+     8.807,
+     53.076
+    ],
+    "text": "The free city where they hope to become town musicians, and which they never reach."
+   }
+  ],
+  "themes": [
+   "solidarity",
+   "old age",
+   "courage"
+  ],
+  "wiki": "Town Musicians of Bremen"
+ },
+ {
+  "id": "grimm--pied-piper",
+  "author": "grimm",
+  "title": "The Pied Piper of Hamelin",
+  "original": "Die Kinder zu Hameln",
+  "language": "German",
+  "year": "1816",
+  "published": {
+   "place": "Berlin",
+   "at": [
+    13.405,
+    52.52
+   ]
+  },
+  "genre": "other",
+  "forms": [
+   "prose"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "romanticism"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Hamelin on the Weser",
+   "at": [
+    9.357,
+    52.1037
+   ],
+   "country": "DEU",
+   "from": "1284",
+   "to": "1284",
+   "text": "The legend dates the event to 26 June 1284, the day of Saints John and Paul."
+  },
+  "places": [
+   {
+    "name": "Hamelin (Hameln)",
+    "at": [
+     9.357,
+     52.1037
+    ],
+    "role": "The town and its 'Bungelosenstraße', the lane where no music may be played"
+   },
+   {
+    "name": "Transylvania",
+    "at": [
+     24.5,
+     46.5
+    ],
+    "role": "One version says the children came out of the mountain in Siebenbürgen"
+   }
+  ],
+  "plot": "A stranger in a coat of many colours promises to rid Hamelin of rats for a fee and leads them with his pipe into the Weser. When the townspeople refuse to pay, he returns and pipes the children away; 130 of them follow him into a mountain and are never seen again.",
+  "why": "The most famous German legend, possibly preserving the memory of a real loss of children in 1284; Browning retold it in English verse.",
+  "details": "The Grimms included the story in their 'Deutsche Sagen' (German Legends, 1816–1818), a collection of local legends tied to real places, unlike the placeless fairy tales. Chronicle evidence of the loss of Hamelin's children goes back to the Middle Ages; the rats were added later. Historians have suggested emigration to the east, a crusade or an epidemic. Robert Browning's poem (1842) made it famous in English.",
+  "characters": [
+   {
+    "id": "piper",
+    "name": "The Pied Piper",
+    "role": "stranger",
+    "text": "A rat-catcher in a many-coloured coat.",
+    "at": [
+     9.357,
+     52.1037
+    ]
+   },
+   {
+    "id": "townspeople",
+    "name": "The people of Hamelin",
+    "role": "deceivers",
+    "text": "They refuse to pay and lose their children."
+   }
+  ],
+  "themes": [
+   "broken promises",
+   "loss",
+   "music as power"
+  ],
+  "wiki": "Pied Piper of Hamelin"
+ },
+ {
+  "id": "heine--book-of-songs",
+  "author": "heine",
+  "title": "Book of Songs",
+  "original": "Buch der Lieder",
+  "language": "German",
+  "year": "1827",
+  "published": {
+   "place": "Hamburg",
+   "at": [
+    9.9937,
+    53.5511
+   ]
+  },
+  "genre": "poetry-collection",
+  "forms": [
+   "verse"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "romanticism"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Heine's youth: Düsseldorf, Hamburg, the Harz and the North Sea",
+   "at": [
+    9.9937,
+    53.5511
+   ],
+   "country": "DEU",
+   "from": "1817",
+   "to": "1827",
+   "approx": true,
+   "text": "Poems of unrequited love written between 1817 and 1826, sparked by his cousins in Hamburg."
+  },
+  "places": [
+   {
+    "name": "Hamburg",
+    "at": [
+     9.9937,
+     53.5511
+    ],
+    "role": "Home of his rich uncle Salomon and of the cousins Amalie and Therese he loved in vain"
+   },
+   {
+    "name": "Norderney",
+    "at": [
+     7.158,
+     53.707
+    ],
+    "role": "The North Sea island where he wrote 'Die Nordsee' cycles, among the first German free verse"
+   },
+   {
+    "name": "Düsseldorf",
+    "at": [
+     6.7735,
+     51.2277
+    ],
+    "role": "His birthplace on the Rhine"
+   }
+  ],
+  "plot": "Five cycles, 'Junge Leiden', 'Lyrisches Intermezzo', 'Die Heimkehr', 'Aus der Harzreise' and 'Die Nordsee', tell in simple folk-song stanzas of love, betrayal and longing. Their feeling is constantly undercut by irony.",
+  "why": "The most popular book of German poetry and one of the most often set to music, by Schubert, Schumann, Mendelssohn, Brahms and hundreds of others.",
+  "details": "Published by Hoffmann und Campe in Hamburg in 1827, the book made Heine famous across Europe. His trick is the 'Stimmungsbrechung', the sudden ironic break of mood at the end of a sentimental poem. Schumann's Dichterliebe (1840) sets sixteen poems from the Lyrical Intermezzo; Schubert set six in Schwanengesang, including 'Der Doppelgänger'; Mendelssohn's 'Auf Flügeln des Gesanges' is also from the book.",
+  "firstLine": {
+   "original": "Im wunderschönen Monat Mai, / Als alle Knospen sprangen,",
+   "english": "In the wondrous lovely month of May, when all the buds were bursting,",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "poet",
+    "name": "The lyric 'I'",
+    "role": "speaker",
+    "text": "A young poet who sings of unhappy love with irony and self-mockery, often undercutting the sentiment in the last line."
+   },
+   {
+    "id": "beloved",
+    "name": "The beloved",
+    "role": "unattainable love",
+    "text": "The cold girl who marries another; biographers have often linked her to Heine's cousin Amalie in Hamburg."
+   },
+   {
+    "id": "lorelei",
+    "name": "The Lorelei",
+    "role": "siren",
+    "text": "Combs her golden hair on the Rhine rock and lures boatmen to their death.",
+    "at": [
+     7.7297,
+     50.1391
+    ]
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "song",
+    "composer": "schumann",
+    "title": "Dichterliebe",
+    "catalog": "Op. 48"
+   },
+   {
+    "kind": "song",
+    "composer": "schumann",
+    "title": "Liederkreis",
+    "catalog": "Op. 24"
+   },
+   {
+    "kind": "song",
+    "composer": "schubert",
+    "title": "Schwanengesang (Heine songs)",
+    "catalog": "D 957"
+   },
+   {
+    "kind": "song",
+    "composer": "mendelssohn",
+    "title": "Auf Flügeln des Gesanges",
+    "catalog": "Op. 34 No. 2"
+   }
+  ],
+  "themes": [
+   "unrequited love",
+   "irony",
+   "the sea",
+   "longing"
+  ],
+  "wiki": "Book of Songs (Heine)"
+ },
+ {
+  "id": "heine--lorelei",
+  "author": "heine",
+  "title": "The Lorelei",
+  "original": "Die Lore-Ley",
+  "language": "German",
+  "year": "1824",
+  "genre": "lyric-poetry",
+  "forms": [
+   "verse"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "romanticism"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "The Loreley rock above the Rhine near St. Goarshausen",
+   "at": [
+    7.73,
+    50.139
+   ],
+   "country": "DEU",
+   "text": "A steep slate rock at the narrowest bend of the Middle Rhine, feared by boatmen."
+  },
+  "places": [
+   {
+    "name": "Loreley rock",
+    "at": [
+     7.73,
+     50.139
+    ],
+    "role": "The rock, about 130 metres high, where the siren combs her golden hair"
+   }
+  ],
+  "plot": "The poet cannot get an old tale out of his mind: on the rock above the Rhine at sunset a beautiful maiden combs her golden hair and sings. A boatman, gazing up at her, does not see the reefs and is swallowed by the waves.",
+  "why": "The most famous German poem about the Rhine; set by Friedrich Silcher as a folk song, it was so beloved that, according to a famous story, Nazi-era songbooks printed it as 'author unknown' because its poet was Jewish.",
+  "details": "The Lorelei was not an old legend but an invention of Clemens Brentano, in a ballad of 1801. Heine's poem of 1824, included in 'Die Heimkehr' in the Book of Songs, turned her into a siren and a myth. Silcher's melody of 1837 made it a folk song; Liszt and Clara Schumann also set it. The Lorelei rock rises steeply above a narrow and dangerous bend of the Rhine near Sankt Goarshausen.",
+  "firstLine": {
+   "original": "Ich weiß nicht, was soll es bedeuten, / Daß ich so traurig bin; / Ein Märchen aus alten Zeiten, / Das kommt mir nicht aus dem Sinn.",
+   "english": "I do not know what it means that I am so sad; a tale from olden times will not leave my mind.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "lorelei",
+    "name": "The Lorelei",
+    "role": "siren",
+    "text": "A golden-haired maiden whose song lures boatmen to their deaths.",
+    "at": [
+     7.73,
+     50.139
+    ]
+   },
+   {
+    "id": "boatman",
+    "name": "The boatman",
+    "role": "victim",
+    "text": "Gazes up and is lost."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "song",
+    "composer": "liszt",
+    "title": "Die Loreley",
+    "catalog": "S.273"
+   }
+  ],
+  "themes": [
+   "the Rhine",
+   "fatal beauty",
+   "song",
+   "melancholy"
+  ],
+  "wiki": "Lorelei"
+ },
+ {
+  "id": "heine--harz-journey",
+  "author": "heine",
+  "title": "The Harz Journey",
+  "original": "Die Harzreise",
+  "language": "German",
+  "year": "1826",
+  "published": {
+   "place": "Hamburg",
+   "at": [
+    9.9937,
+    53.5511
+   ]
+  },
+  "genre": "travel",
+  "forms": [
+   "prose",
+   "satire",
+   "first-person"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "romanticism"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Göttingen and the Harz mountains",
+   "at": [
+    10.6156,
+    51.7991
+   ],
+   "country": "DEU",
+   "from": "1824",
+   "to": "1824",
+   "text": "Heine's walking tour of September 1824, from the university town of Göttingen over the Brocken."
+  },
+  "places": [
+   {
+    "name": "Göttingen",
+    "at": [
+     9.9158,
+     51.5413
+    ],
+    "role": "The pedantic university town Heine mocks"
+   },
+   {
+    "name": "Brocken",
+    "at": [
+     10.6156,
+     51.7991
+    ],
+    "role": "Night in the summit inn among students"
+   }
+  ],
+  "plot": "A student flees the dry university town of Göttingen and walks through the Harz, meeting miners, philistines, travelling journeymen and students. He climbs the Brocken, spends a riotous night in the inn and descends along the Ilse river, which sings to him as a princess.",
+  "why": "Heine's breakthrough in prose: it mixed travel writing, satire and poetry and invented a witty, personal feuilleton style.",
+  "details": "The text appeared in 1826 as the first part of Heine's 'Reisebilder' (Travel Pictures). Its opening mocks Göttingen, 'famous for its sausages and its university'. Poems inserted along the way, such as the 'Bergidylle', later went into the Book of Songs. Heine made the walk in autumn 1824 as a law student in Göttingen, climbing the Brocken, the witches' mountain of Goethe's Faust, and on the same trip he visited Goethe himself in Weimar.",
+  "firstLine": {
+   "original": "Die Stadt Göttingen, berühmt durch ihre Würste und Universität, gehört dem Könige von Hannover,",
+   "english": "The town of Göttingen, famous for its sausages and its university, belongs to the King of Hanover,",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "narrator",
+    "name": "The narrator",
+    "role": "student traveller",
+    "text": "Heine's ironic self-portrait."
+   }
+  ],
+  "journey": [
+   {
+    "place": "Göttingen",
+    "at": [
+     9.9158,
+     51.5413
+    ],
+    "text": "Departure from the university town."
+   },
+   {
+    "place": "Osterode am Harz",
+    "at": [
+     10.2531,
+     51.7271
+    ],
+    "text": "Entering the Harz."
+   },
+   {
+    "place": "Clausthal",
+    "at": [
+     10.3406,
+     51.8048
+    ],
+    "text": "He visits the silver mines."
+   },
+   {
+    "place": "Goslar",
+    "at": [
+     10.4291,
+     51.9059
+    ],
+    "text": "The old imperial town."
+   },
+   {
+    "place": "Brocken",
+    "at": [
+     10.6156,
+     51.7991
+    ],
+    "text": "Sunset and a night of drinking at the summit."
+   },
+   {
+    "place": "Ilsenburg",
+    "at": [
+     10.6806,
+     51.8672
+    ],
+    "text": "Down the singing Ilse valley."
+   }
+  ],
+  "themes": [
+   "travel",
+   "satire of philistines",
+   "nature"
+  ],
+  "wiki": "Die Harzreise"
+ },
+ {
+  "id": "heine--germany-a-winters-tale",
+  "author": "heine",
+  "title": "Germany. A Winter's Tale",
+  "original": "Deutschland. Ein Wintermärchen",
+  "language": "German",
+  "year": "1844",
+  "published": {
+   "place": "Hamburg",
+   "at": [
+    9.9937,
+    53.5511
+   ]
+  },
+  "genre": "long-poem",
+  "forms": [
+   "verse",
+   "satire",
+   "first-person"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "romanticism"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "A winter journey from Paris to Hamburg",
+   "at": [
+    9.9937,
+    53.5511
+   ],
+   "country": "DEU",
+   "from": "1843",
+   "to": "1843",
+   "text": "Based on Heine's visit to his mother in Hamburg in late 1843, his first return to Germany in twelve years."
+  },
+  "places": [
+   {
+    "name": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "role": "Heine's place of exile since 1831"
+   },
+   {
+    "name": "Hamburg",
+    "at": [
+     9.9937,
+     53.5511
+    ],
+    "role": "His mother's home and the goal of the journey"
+   }
+  ],
+  "plot": "The exiled poet travels through Germany in November and mocks what he sees: Prussian soldiers, censors, the unfinished Cologne Cathedral, the Teutoburg Forest of Arminius, the sleeping emperor Barbarossa. In Hamburg the city goddess Hammonia shows him the stench of Germany's future.",
+  "why": "A brilliant verse satire of German nationalism and censorship, banned in Prussia on publication.",
+  "details": "Written in folk-song quatrains, the poem was published in 1844 by Hoffmann und Campe and immediately banned; its title plays on Shakespeare's 'Winter's Tale'. Heine's poetic route through Prussia differs from the way he actually travelled. In 'Nachtgedanken' of the same period he wrote the famous lines 'Denk ich an Deutschland in der Nacht, / Dann bin ich um den Schlaf gebracht'.",
+  "firstLine": {
+   "original": "Im traurigen Monat November war's, / Die Tage wurden trüber,",
+   "english": "It was in the sad month of November, the days were growing gloomier,",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "hammonia",
+    "name": "Hammonia",
+    "role": "goddess of Hamburg",
+    "text": "The city's patron goddess, who receives the poet in Hamburg and shows him a vision of Germany's future.",
+    "at": [
+     9.9937,
+     53.5511
+    ]
+   },
+   {
+    "id": "barbarossa",
+    "name": "Emperor Barbarossa",
+    "role": "sleeping emperor",
+    "text": "The emperor of legend, whom the poet meets in a dream inside the Kyffhäuser mountain and finds hopelessly out of date."
+   }
+  ],
+  "journey": [
+   {
+    "place": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "text": "The poet leaves his exile."
+   },
+   {
+    "place": "Aachen",
+    "at": [
+     6.0839,
+     50.7753
+    ],
+    "text": "First sight of Prussian soldiers and the Prussian eagle."
+   },
+   {
+    "place": "Cologne",
+    "at": [
+     6.9603,
+     50.9375
+    ],
+    "text": "The unfinished cathedral, 'a Bastille of the spirit'."
+   },
+   {
+    "place": "Teutoburg Forest (Detmold)",
+    "at": [
+     8.839,
+     51.912
+    ],
+    "text": "The battle of Arminius and the Romans, ironically celebrated."
+   },
+   {
+    "place": "Minden",
+    "at": [
+     8.917,
+     52.289
+    ],
+    "text": "A nightmare in the fortress."
+   },
+   {
+    "place": "Hanover",
+    "at": [
+     9.732,
+     52.3759
+    ],
+    "text": "The kingdom of the hated King Ernest Augustus."
+   },
+   {
+    "place": "Hamburg",
+    "at": [
+     9.9937,
+     53.5511
+    ],
+    "text": "His mother, the burnt-out city and the goddess Hammonia."
+   }
+  ],
+  "themes": [
+   "exile",
+   "nationalism",
+   "censorship",
+   "homeland"
+  ],
+  "wiki": "Germany. A Winter's Tale"
+ }
+]

@@ -11,6 +11,7 @@ import type { Pack } from './format';
 import { measure, packProgress, resetProgress, badgeKey } from './progress';
 import { customTag } from './tag';
 import { ptx } from './text';
+import { soundtrack, musicWanted, setMusicWanted, bgWanted } from './soundtrack';
 
 /** What a pack adds, in words: "12 quizzes · 3 tours". */
 export function contentLine(p: Pack): string {
@@ -102,7 +103,11 @@ export class AddonsPanel {
       h('p', { class: 'small' }, h('a', { href: GUIDE, target: '_blank', rel: 'noopener', 'data-addons': 'guide' }, L('How to make an add-on (a guide for people and AI assistants)', 'Cómo hacer un complemento (una guía para personas y asistentes de IA)'))),
       h('div', { class: 'tool-actions' }, fromFile, sample), input,
       h('div', { class: 'addons-link' }, url, fromLink),
-      status);
+      status,
+      // Music (v0.59.0): the tours' soundtrack, and the background music of quizzes, maps to fill and decks.
+      h('div', { class: 'addons-music', 'data-addons': 'music' },
+        toggle(musicWanted(), (v) => setMusicWanted(v), L('Music in the add-ons’ tours', 'Música en las visitas de los complementos')),
+        toggle(bgWanted(), (v) => soundtrack.setWanted(v), L('Background music in the add-ons’ quizzes, maps to fill and decks', 'Música de fondo en los concursos, mapas para llenar y mazos de los complementos'))));
     const list = h('div', { class: 'addons-list' });
     const packs = this.addons.stored.slice().sort((a, b) => a.installed - b.installed);
     if (packs.length) {

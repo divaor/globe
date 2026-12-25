@@ -354,7 +354,7 @@
     "zoom": {
      "type": "number",
      "minimum": 0.5,
-     "maximum": 40
+     "maximum": 400
     },
     "icon": {
      "type": "string"
@@ -590,7 +590,7 @@
     "zoom": {
      "type": "number",
      "minimum": 0.5,
-     "maximum": 40
+     "maximum": 400
     },
     "place": {
      "$ref": "#/$defs/Id"
@@ -1413,7 +1413,7 @@
     "zoom": {
      "type": "number",
      "minimum": 0.5,
-     "maximum": 40
+     "maximum": 400
     },
     "place": {
      "$ref": "#/$defs/Id"
@@ -1817,6 +1817,10 @@
     "group": {
      "description": "A heading it is listed under (v0.59.0).",
      "$ref": "#/$defs/Text"
+    },
+    "trail": {
+     "description": "Keep the moves of earlier steps on the map, a journey’s route so far (v0.100.0).",
+     "type": "boolean"
     },
     "start": {
      "$ref": "#/$defs/Date"

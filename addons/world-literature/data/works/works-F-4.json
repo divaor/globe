@@ -1,0 +1,2396 @@
+[
+ {
+  "id": "stoker--dracula",
+  "author": "stoker",
+  "title": "Dracula",
+  "language": "English",
+  "year": "1897",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "gothic-novel",
+  "forms": [
+   "epistolary",
+   "multiple-narrators"
+  ],
+  "era": "realism",
+  "movements": [
+   "gothic",
+   "victorian"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Transylvania, Whitby and London",
+   "at": [
+    24.784,
+    47.257
+   ],
+   "country": "ROU",
+   "text": "Count Dracula's castle near the Borgo Pass in the Carpathians, the Yorkshire port of Whitby and late-Victorian London, in the 1890s."
+  },
+  "places": [
+   {
+    "name": "Bistrița (Bistritz)",
+    "at": [
+     24.5,
+     47.133
+    ],
+    "role": "Harker's last stop before the castle; villagers press crucifixes on him"
+   },
+   {
+    "name": "Borgo Pass (Tihuța Pass)",
+    "at": [
+     24.784,
+     47.257
+    ],
+    "role": "The Count's calèche collects Harker here"
+   },
+   {
+    "name": "Whitby",
+    "at": [
+     -0.615,
+     54.486
+    ],
+    "role": "The ship Demeter runs aground and a great dog leaps ashore; Lucy sleepwalks to the churchyard"
+   },
+   {
+    "name": "St Mary's Church, Whitby",
+    "at": [
+     -0.608,
+     54.4885
+    ],
+    "role": "The clifftop churchyard where Mina sees a dark figure bending over Lucy"
+   },
+   {
+    "name": "Purfleet",
+    "at": [
+     0.24,
+     51.482
+    ],
+    "role": "Carfax, the old estate the Count buys, next to Seward's asylum"
+   },
+   {
+    "name": "Varna",
+    "at": [
+     27.9147,
+     43.2141
+    ],
+    "role": "The hunters wait here for the ship carrying the Count's coffin home"
+   }
+  ],
+  "plot": "The young solicitor Jonathan Harker travels to Transylvania to arrange the sale of a London house to Count Dracula and finds himself a prisoner of a vampire. The Count sails to England, lands at Whitby and preys on Lucy Westenra, who dies and becomes a vampire until she is destroyed. Led by Professor Van Helsing, Harker, his wife Mina, Dr Seward, Arthur Holmwood and Quincey Morris sterilise the Count's boxes of earth and pursue him back to his castle, where he is killed at sunset.",
+  "why": "The vampire novel that created the modern myth of Dracula, endlessly reborn in theatre, film and popular culture.",
+  "details": "Stoker researched it for seven years; on holiday in Whitby in 1890 he found the name Dracula, linked to the Wallachian prince Vlad III, in a book in the town library. The story is told entirely through diaries, letters, ship's logs, newspaper cuttings and phonograph recordings, giving modern technology a role against ancient evil. Critics read it as a story of Victorian anxieties about sexuality, foreigners and science.",
+  "firstLine": {
+   "original": "3 May. Bistritz.—Left Munich at 8:35 P.M., on 1st May, arriving at Vienna early next morning;"
+  },
+  "quote": {
+   "original": "Listen to them—the children of the night. What music they make!",
+   "speaker": "count-dracula"
+  },
+  "characters": [
+   {
+    "id": "count-dracula",
+    "name": "Count Dracula",
+    "role": "villain",
+    "text": "An ancient Transylvanian nobleman and vampire.",
+    "at": [
+     24.784,
+     47.257
+    ]
+   },
+   {
+    "id": "jonathan-harker",
+    "name": "Jonathan Harker",
+    "role": "protagonist",
+    "text": "A young English solicitor."
+   },
+   {
+    "id": "mina-harker",
+    "name": "Mina Harker",
+    "role": "heroine",
+    "text": "Jonathan's resourceful wife, who compiles the documents."
+   },
+   {
+    "id": "lucy-westenra",
+    "name": "Lucy Westenra",
+    "role": "victim",
+    "text": "Mina's friend, who becomes a vampire.",
+    "at": [
+     -0.615,
+     54.486
+    ]
+   },
+   {
+    "id": "van-helsing",
+    "name": "Abraham Van Helsing",
+    "role": "vampire hunter",
+    "text": "A Dutch professor of medicine and metaphysics."
+   },
+   {
+    "id": "renfield",
+    "name": "R. M. Renfield",
+    "role": "madman",
+    "text": "An asylum inmate who eats flies and serves his 'Master'."
+   }
+  ],
+  "journey": [
+   {
+    "place": "Munich",
+    "at": [
+     11.582,
+     48.1351
+    ],
+    "text": "Harker begins his journal."
+   },
+   {
+    "place": "Vienna",
+    "at": [
+     16.3738,
+     48.2082
+    ],
+    "text": "He continues east by train."
+   },
+   {
+    "place": "Budapest",
+    "at": [
+     19.0402,
+     47.4979
+    ],
+    "text": "'Buda-Pesth', where he feels he is leaving the West."
+   },
+   {
+    "place": "Cluj-Napoca (Klausenburgh)",
+    "at": [
+     23.6236,
+     46.7712
+    ],
+    "text": "He eats paprika chicken at the Hotel Royale."
+   },
+   {
+    "place": "Bistrița (Bistritz)",
+    "at": [
+     24.5,
+     47.133
+    ],
+    "text": "Villagers warn him; it is the eve of St George's Day."
+   },
+   {
+    "place": "Borgo Pass",
+    "at": [
+     24.784,
+     47.257
+    ],
+    "text": "The Count's carriage takes him to the castle."
+   },
+   {
+    "place": "Whitby",
+    "at": [
+     -0.615,
+     54.486
+    ],
+    "text": "The Count arrives in England aboard the Demeter."
+   },
+   {
+    "place": "London",
+    "at": [
+     -0.1276,
+     51.5072
+    ],
+    "text": "The Count's lairs in Piccadilly, Bermondsey and Mile End."
+   },
+   {
+    "place": "Galați (Galatz)",
+    "at": [
+     28.05,
+     45.4353
+    ],
+    "text": "The hunters chase the Count's coffin up the rivers."
+   },
+   {
+    "place": "Castle Dracula",
+    "at": [
+     24.784,
+     47.257
+    ],
+    "text": "The Count is destroyed at sunset at the castle gates."
+   }
+  ],
+  "themes": [
+   "evil",
+   "sexuality",
+   "modernity and superstition",
+   "invasion"
+  ],
+  "wiki": "Dracula"
+ },
+ {
+  "id": "stoker--draculas-guest",
+  "author": "stoker",
+  "title": "Dracula's Guest",
+  "language": "English",
+  "year": "1914",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "short-story",
+  "forms": [
+   "first-person"
+  ],
+  "era": "modernism",
+  "movements": [
+   "gothic"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "The countryside near Munich on Walpurgis Night",
+   "at": [
+    11.582,
+    48.1351
+   ],
+   "country": "DEU",
+   "text": "A young Englishman's walk from Munich into a deserted village on the night of 30 April."
+  },
+  "plot": "Ignoring his coachman's warnings, an English traveller walks alone on Walpurgis Night to an abandoned village, shelters from a snowstorm in a tomb inscribed to a countess of Gratz, sees her rise, and is saved from a giant wolf by soldiers sent by Dracula.",
+  "why": "Probably a deleted opening chapter of Dracula, published by Stoker's widow after his death.",
+  "details": "Florence Stoker published it in 1914 in a collection of the same name. The tomb's inscription and the snowstorm anticipate the novel's atmosphere; the story also inspired the 1936 film Dracula's Daughter.",
+  "themes": [
+   "the supernatural",
+   "warning"
+  ],
+  "wiki": "Dracula's Guest"
+ },
+ {
+  "id": "stoker--jewel-of-seven-stars",
+  "author": "stoker",
+  "title": "The Jewel of Seven Stars",
+  "language": "English",
+  "year": "1903",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "gothic-novel",
+  "forms": [
+   "first-person"
+  ],
+  "era": "modernism",
+  "movements": [
+   "gothic"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "A London house and a Cornish clifftop",
+   "at": [
+    -0.1276,
+    51.5072
+   ],
+   "country": "GBR",
+   "text": "The London house of an Egyptologist and a remote house on the Cornish coast, around 1900."
+  },
+  "places": [
+   {
+    "name": "Egypt",
+    "at": [
+     32.6,
+     25.7
+    ],
+    "role": "Trelawny excavated the tomb of the sorceress Queen Tera"
+   }
+  ],
+  "plot": "The Egyptologist Abel Trelawny is found in a trance beside a sarcophagus brought from the tomb of the ancient queen Tera, and mysterious attacks follow. With his daughter Margaret, who bears an uncanny resemblance to the queen, and the narrator Malcolm Ross, he attempts the 'Great Experiment' to resurrect Tera in a Cornish cave.",
+  "why": "One of the first novels of the mummy's curse, which shaped the later 'mummy' films.",
+  "details": "The 1903 edition ends in disaster, with everyone but the narrator dead; a 1912 edition, possibly revised by the publisher, substitutes a happy ending.",
+  "characters": [
+   {
+    "id": "margaret-trelawny",
+    "name": "Margaret Trelawny",
+    "role": "heroine",
+    "text": "A young woman who may be the vessel of an Egyptian queen."
+   }
+  ],
+  "themes": [
+   "ancient Egypt",
+   "resurrection",
+   "science and magic"
+  ],
+  "wiki": "The Jewel of Seven Stars"
+ },
+ {
+  "id": "stoker--lair-of-white-worm",
+  "author": "stoker",
+  "title": "The Lair of the White Worm",
+  "language": "English",
+  "year": "1911",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "gothic-novel",
+  "era": "modernism",
+  "movements": [
+   "gothic"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "An estate in the old English kingdom of Mercia",
+   "country": "GBR",
+   "text": "Country houses in the English Midlands, the heart of ancient Mercia."
+  },
+  "plot": "Adam Salton comes from Australia to his great-uncle's estate and discovers that the beautiful Lady Arabella March is the human form of a vast, ancient white worm living in a deep pit beneath her house. With his friends he destroys her with dynamite during a lightning storm.",
+  "why": "Stoker's last novel, a bizarre, feverish horror tale that later became a cult film by Ken Russell (1988).",
+  "details": "Written in Stoker's final illness, it draws on the English legend of the Lambton Worm and other dragon tales.",
+  "themes": [
+   "ancient evil",
+   "the monstrous feminine"
+  ],
+  "wiki": "The Lair of the White Worm"
+ },
+ {
+  "id": "kipling--plain-tales",
+  "author": "kipling",
+  "title": "Plain Tales from the Hills",
+  "language": "English",
+  "year": "1888",
+  "published": {
+   "place": "Calcutta",
+   "at": [
+    88.3639,
+    22.5726
+   ]
+  },
+  "genre": "short-stories",
+  "forms": [
+   "first-person"
+  ],
+  "era": "realism",
+  "movements": [
+   "victorian"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Simla and British India",
+   "at": [
+    77.1734,
+    31.1048
+   ],
+   "country": "IND",
+   "text": "The hill station of Simla and the cantonments of British India in the 1880s."
+  },
+  "places": [
+   {
+    "name": "Shimla (Simla)",
+    "at": [
+     77.1734,
+     31.1048
+    ],
+    "role": "The summer capital of British India, scene of gossip and intrigue"
+   },
+   {
+    "name": "Lahore",
+    "at": [
+     74.3587,
+     31.5204
+    ],
+    "role": "Kipling wrote many of the tales as a young journalist here"
+   }
+  ],
+  "plot": "Forty short tales of Anglo-Indian life: flirtations and scandals among officials' wives in Simla, the soldiers Mulvaney, Ortheris and Learoyd, the policeman Strickland who passes as a native, and Indians caught between worlds.",
+  "why": "Kipling's first collection of stories, which made him famous at twenty-two.",
+  "details": "Most appeared first in the Civil and Military Gazette of Lahore, where Kipling worked from 1882. The book was published in Calcutta by Thacker, Spink and Co. and quickly reached London, where critics hailed a new voice.",
+  "characters": [
+   {
+    "id": "mrs-hauksbee",
+    "name": "Mrs Hauksbee",
+    "role": "society lady",
+    "text": "A clever, mischievous queen of Simla society.",
+    "at": [
+     77.1734,
+     31.1048
+    ]
+   }
+  ],
+  "themes": [
+   "empire",
+   "society",
+   "cultural divide"
+  ],
+  "wiki": "Plain Tales from the Hills"
+ },
+ {
+  "id": "kipling--man-who-would-be-king",
+  "author": "kipling",
+  "title": "The Man Who Would Be King",
+  "language": "English",
+  "year": "1888",
+  "published": {
+   "place": "Allahabad",
+   "at": [
+    81.8463,
+    25.4358
+   ]
+  },
+  "genre": "short-story",
+  "forms": [
+   "frame-narrative",
+   "first-person"
+  ],
+  "era": "realism",
+  "movements": [
+   "victorian"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Kafiristan (Nuristan), Afghanistan",
+   "at": [
+    70.9,
+    35.3
+   ],
+   "country": "AFG",
+   "text": "A remote mountain land beyond the North-West Frontier, then called Kafiristan, in the 1880s; the frame is a newspaper office in a hot Indian city."
+  },
+  "places": [
+   {
+    "name": "Marwar Junction",
+    "at": [
+     73.605,
+     25.735
+    ],
+    "role": "The narrator meets Peachey Carnehan on a train"
+   },
+   {
+    "name": "Lahore",
+    "at": [
+     74.3587,
+     31.5204
+    ],
+    "role": "Kipling's own newspaper office, like the narrator's, was here"
+   }
+  ],
+  "plot": "Two vagabond ex-soldiers, Daniel Dravot and Peachey Carnehan, sign a contract to make themselves kings of Kafiristan. With rifles and a knowledge of Freemasonry they conquer the tribes, and Dravot is worshipped as a god, a son of Alexander. When he insists on marrying, his terrified bride bites him, he bleeds and is exposed as a man; he is thrown from a rope bridge, and the crippled Carnehan returns to the narrator with Dravot's crowned head.",
+  "why": "A dark parable of imperial ambition, among Kipling's finest stories; John Huston filmed it in 1975.",
+  "details": "It was first published in The Phantom 'Rickshaw and Other Eerie Tales in the Indian Railway Library series. The real Kafiristan was conquered by the Emir of Afghanistan in 1895-96 and renamed Nuristan.",
+  "quote": {
+   "original": "Brother to a Prince and fellow to a beggar if he be found worthy."
+  },
+  "characters": [
+   {
+    "id": "dravot",
+    "name": "Daniel Dravot",
+    "role": "adventurer",
+    "text": "A red-bearded ex-soldier who becomes a god-king.",
+    "at": [
+     70.9,
+     35.3
+    ]
+   },
+   {
+    "id": "carnehan",
+    "name": "Peachey Carnehan",
+    "role": "adventurer",
+    "text": "Dravot's partner, who survives to tell the tale."
+   }
+  ],
+  "journey": [
+   {
+    "place": "Marwar Junction",
+    "at": [
+     73.605,
+     25.735
+    ],
+    "text": "The narrator meets Carnehan on the train."
+   },
+   {
+    "place": "Lahore",
+    "at": [
+     74.3587,
+     31.5204
+    ],
+    "text": "The two men visit the narrator's newspaper office (Kipling's own paper was in Lahore) to study maps, then set out disguised as a mad priest and his servant."
+   },
+   {
+    "place": "Kafiristan",
+    "at": [
+     70.9,
+     35.3
+    ],
+    "text": "They conquer the valleys and Dravot is crowned."
+   }
+  ],
+  "themes": [
+   "empire",
+   "hubris",
+   "brotherhood"
+  ],
+  "wiki": "The Man Who Would Be King"
+ },
+ {
+  "id": "kipling--mandalay",
+  "author": "kipling",
+  "title": "Mandalay",
+  "language": "English",
+  "year": "1890",
+  "genre": "lyric-poetry",
+  "forms": [
+   "verse",
+   "dramatic-monologue"
+  ],
+  "era": "realism",
+  "movements": [
+   "victorian"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Moulmein and the road to Mandalay, Burma",
+   "at": [
+    97.625,
+    16.49
+   ],
+   "country": "MMR",
+   "text": "A British soldier back in grey London remembers his Burmese girl in Moulmein, recently conquered Burma, in the 1880s."
+  },
+  "places": [
+   {
+    "name": "Mawlamyine (Moulmein)",
+    "at": [
+     97.625,
+     16.49
+    ],
+    "role": "The pagoda by the sea where the girl waits"
+   },
+   {
+    "name": "Mandalay",
+    "at": [
+     96.0891,
+     21.9588
+    ],
+    "role": "The royal city taken by the British in 1885"
+   },
+   {
+    "name": "London",
+    "at": [
+     -0.1276,
+     51.5072
+    ],
+    "role": "Where the soldier now walks 'from Chelsea to the Strand'"
+   }
+  ],
+  "plot": "A former soldier, bored by London's fog and housemaids, longs for Burma and the girl Supi-yaw-lat who waited for him by the Moulmein pagoda, and for the steamers on the Irrawaddy to Mandalay.",
+  "why": "One of the most famous of Kipling's Barrack-Room Ballads, written in soldiers' Cockney; it became a popular song.",
+  "details": "First printed in the Scots Observer in 1890 and collected in Barrack-Room Ballads (1892). Its geography is impressionistic: the Moulmein pagoda does not look towards Mandalay, and flying fish do not play in the Irrawaddy. Oley Speaks set it to music in 1907, and Frank Sinatra recorded it.",
+  "firstLine": {
+   "original": "By the old Moulmein Pagoda, lookin' lazy at the sea,"
+  },
+  "quote": {
+   "original": "On the road to Mandalay, / Where the flyin'-fishes play,"
+  },
+  "themes": [
+   "nostalgia",
+   "empire",
+   "exoticism"
+  ],
+  "wiki": "Mandalay (poem)"
+ },
+ {
+  "id": "kipling--jungle-book",
+  "author": "kipling",
+  "title": "The Jungle Book",
+  "language": "English",
+  "year": "1894",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "short-stories",
+  "forms": [
+   "prose",
+   "verse"
+  ],
+  "era": "realism",
+  "movements": [
+   "children-literature",
+   "victorian"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "The Seeonee hills (Seoni), central India",
+   "at": [
+    79.543,
+    22.085
+   ],
+   "country": "IND",
+   "text": "The jungles around the Waingunga river in the Seoni hills of central India, with other tales set on a Bering Sea island, in a Bengal garden and in Assam."
+  },
+  "places": [
+   {
+    "name": "Seoni",
+    "at": [
+     79.543,
+     22.085
+    ],
+    "role": "The Seeonee hills where the wolf pack raises Mowgli"
+   },
+   {
+    "name": "Waingunga River",
+    "at": [
+     79.9,
+     21.8
+    ],
+    "role": "The river of Mowgli's jungle and of Shere Khan's death"
+   },
+   {
+    "name": "Sugauli (Segowlee)",
+    "at": [
+     84.79,
+     26.77
+    ],
+    "role": "The cantonment bungalow where Rikki-Tikki-Tavi fights the cobras"
+   },
+   {
+    "name": "St Paul Island, Pribilofs",
+    "at": [
+     -170.278,
+     57.15
+    ],
+    "role": "Novastoshnah beach, birthplace of Kotick the White Seal"
+   },
+   {
+    "name": "Garo Hills",
+    "at": [
+     90.5,
+     25.5
+    ],
+    "role": "Little Toomai sees the elephants dance"
+   },
+   {
+    "name": "Naulakha, Dummerston, Vermont",
+    "at": [
+     -72.558,
+     42.851
+    ],
+    "role": "Kipling wrote the book in his house here"
+   }
+  ],
+  "plot": "A baby lost by woodcutters is adopted by wolves and named Mowgli, the 'man-cub'. Taught the Law of the Jungle by Baloo the bear and protected by Bagheera the panther, he is saved from monkeys by the python Kaa and finally kills the tiger Shere Khan. Other stories tell of Kotick the white seal's quest for a safe beach, the mongoose Rikki-Tikki-Tavi and the elephant boy Toomai.",
+  "why": "One of the best-loved animal fables ever written; its Mowgli stories inspired the Wolf Cubs and many films.",
+  "details": "Kipling wrote it in Vermont, drawing on memories of India. Each story is followed by a poem. A second volume, The Second Jungle Book, followed in 1895. Robert Baden-Powell based the Cub Scouts' rituals on the wolf pack, and Disney's 1967 film made Baloo a jolly entertainer.",
+  "firstLine": {
+   "original": "It was seven o'clock of a very warm evening in the Seeonee hills when Father Wolf woke up from his day's rest,"
+  },
+  "quote": {
+   "original": "We be of one blood, ye and I.",
+   "speaker": "mowgli",
+   "note": "The Master Word of the Jungle."
+  },
+  "characters": [
+   {
+    "id": "mowgli",
+    "name": "Mowgli",
+    "role": "protagonist",
+    "text": "A boy raised by wolves.",
+    "at": [
+     79.543,
+     22.085
+    ]
+   },
+   {
+    "id": "baloo",
+    "name": "Baloo",
+    "role": "teacher",
+    "text": "The sleepy brown bear who teaches the Law of the Jungle."
+   },
+   {
+    "id": "bagheera",
+    "name": "Bagheera",
+    "role": "protector",
+    "text": "A black panther who bought Mowgli's life with a bull."
+   },
+   {
+    "id": "shere-khan",
+    "name": "Shere Khan",
+    "role": "antagonist",
+    "text": "A lame tiger who hunts the man-cub."
+   },
+   {
+    "id": "kaa",
+    "name": "Kaa",
+    "role": "ally",
+    "text": "An ancient, hypnotic rock python."
+   },
+   {
+    "id": "rikki-tikki-tavi",
+    "name": "Rikki-Tikki-Tavi",
+    "role": "hero",
+    "text": "A brave mongoose who kills two cobras.",
+    "at": [
+     84.79,
+     26.77
+    ]
+   }
+  ],
+  "themes": [
+   "law",
+   "belonging",
+   "nature",
+   "growing up"
+  ],
+  "wiki": "The Jungle Book"
+ },
+ {
+  "id": "kipling--captains-courageous",
+  "author": "kipling",
+  "title": "Captains Courageous",
+  "language": "English",
+  "year": "1897",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "adventure",
+  "era": "realism",
+  "movements": [
+   "children-literature"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "The Grand Banks of Newfoundland",
+   "at": [
+    -50.0,
+    45.0
+   ],
+   "country": null,
+   "text": "A fishing season aboard a Gloucester schooner on the cod banks of the North Atlantic in the 1890s."
+  },
+  "places": [
+   {
+    "name": "Grand Banks",
+    "at": [
+     -50.0,
+     45.0
+    ],
+    "role": "The fishing grounds where the schooner We're Here works"
+   },
+   {
+    "name": "Gloucester, Massachusetts",
+    "at": [
+     -70.662,
+     42.615
+    ],
+    "role": "Home port of the fishermen"
+   }
+  ],
+  "plot": "Harvey Cheyne, the spoilt son of an American millionaire, falls overboard from a liner and is rescued by the Portuguese fisherman Manuel. The skipper Disko Troop refuses to take him home before the season ends, and a summer of hard work on the schooner We're Here makes a man of him.",
+  "why": "A vivid sea story and Kipling's only novel set in America.",
+  "details": "Kipling researched the New England fishing fleet while living in Vermont. Harvey's father's record train journey across America to meet his son is a famous set piece. The 1937 film won Spencer Tracy an Oscar as Manuel.",
+  "characters": [
+   {
+    "id": "harvey-cheyne",
+    "name": "Harvey Cheyne",
+    "role": "protagonist",
+    "text": "A rich, spoilt boy transformed by work."
+   },
+   {
+    "id": "disko-troop",
+    "name": "Disko Troop",
+    "role": "skipper",
+    "text": "The wise master of the We're Here.",
+    "at": [
+     -70.662,
+     42.615
+    ]
+   }
+  ],
+  "themes": [
+   "work",
+   "maturity",
+   "the sea"
+  ],
+  "wiki": "Captains Courageous"
+ },
+ {
+  "id": "kipling--kim",
+  "author": "kipling",
+  "title": "Kim",
+  "language": "English",
+  "year": "1901",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "novel",
+  "forms": [
+   "picaresque-structure"
+  ],
+  "era": "modernism",
+  "movements": [
+   "victorian"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Lahore, the Grand Trunk Road and the Himalayas",
+   "at": [
+    74.3587,
+    31.5204
+   ],
+   "country": "PAK",
+   "text": "British India in the 1880s, during the 'Great Game' of espionage between Britain and Russia, from Lahore across the plains to Benares and the high Himalayas."
+  },
+  "places": [
+   {
+    "name": "Zamzama gun, Lahore",
+    "at": [
+     74.307,
+     31.568
+    ],
+    "role": "Kim sits astride the great cannon outside the Lahore Museum"
+   },
+   {
+    "name": "Lahore Museum",
+    "at": [
+     74.308,
+     31.5685
+    ],
+    "role": "The 'Wonder House' where the lama meets the curator, modelled on Kipling's father"
+   },
+   {
+    "name": "Ambala (Umballa)",
+    "at": [
+     76.7767,
+     30.3782
+    ],
+    "role": "Kim carries Mahbub Ali's secret message to Colonel Creighton"
+   },
+   {
+    "name": "Lucknow",
+    "at": [
+     80.9462,
+     26.8467
+    ],
+    "role": "St Xavier's school, where Kim is educated"
+   },
+   {
+    "name": "Shimla (Simla)",
+    "at": [
+     77.1734,
+     31.1048
+    ],
+    "role": "Lurgan Sahib trains Kim in the jewel game"
+   },
+   {
+    "name": "Varanasi (Benares)",
+    "at": [
+     82.9739,
+     25.3176
+    ],
+    "role": "The lama stays at the Temple of the Tirthankars"
+   }
+  ],
+  "plot": "Kim, an orphaned Irish boy living as a street child in Lahore, becomes the disciple of a Tibetan lama searching for the River of the Arrow. Travelling the Grand Trunk Road, he is recognised by his father's regiment, sent to school and recruited into the British secret service by Colonel Creighton and the horse trader Mahbub Ali. In the Himalayas he foils two Russian spies, and the lama finds his river.",
+  "why": "Kipling's masterpiece, a loving panorama of India and a classic spy novel that popularised the phrase 'the Great Game'.",
+  "details": "Kipling worked on it for years with his father, who had been curator of the Lahore Museum. Its picture of the friendship between the boy and the lama, and of the teeming life of the road, made it beloved even by readers critical of its imperial politics; Edward Said wrote an influential introduction to it.",
+  "firstLine": {
+   "original": "He sat, in defiance of municipal orders, astride the gun Zam-Zammah on her brick platform opposite the old Ajaib-Gher—the Wonder House, as the natives called the Lahore Museum."
+  },
+  "quote": {
+   "original": "I am Kim. I am Kim. And what is Kim?",
+   "speaker": "kim"
+  },
+  "characters": [
+   {
+    "id": "kim",
+    "name": "Kim (Kimball O'Hara)",
+    "role": "protagonist",
+    "text": "An Irish orphan who lives as an Indian street boy.",
+    "at": [
+     74.3587,
+     31.5204
+    ]
+   },
+   {
+    "id": "teshoo-lama",
+    "name": "The Teshoo Lama",
+    "role": "teacher",
+    "text": "A gentle Tibetan abbot seeking enlightenment."
+   },
+   {
+    "id": "mahbub-ali",
+    "name": "Mahbub Ali",
+    "role": "spy",
+    "text": "An Afghan horse trader and British agent."
+   },
+   {
+    "id": "creighton",
+    "name": "Colonel Creighton",
+    "role": "spymaster",
+    "text": "An ethnographer who runs the secret service."
+   },
+   {
+    "id": "hurree-babu",
+    "name": "Hurree Chunder Mookerjee",
+    "role": "agent",
+    "text": "A learned Bengali spy."
+   }
+  ],
+  "journey": [
+   {
+    "place": "Lahore",
+    "at": [
+     74.3587,
+     31.5204
+    ],
+    "text": "Kim meets the lama at the Wonder House."
+   },
+   {
+    "place": "Ambala",
+    "at": [
+     76.7767,
+     30.3782
+    ],
+    "text": "He delivers Mahbub Ali's message."
+   },
+   {
+    "place": "Grand Trunk Road",
+    "at": [
+     77.0,
+     29.0
+    ],
+    "text": "The great road of India, 'a river of life'."
+   },
+   {
+    "place": "Lucknow",
+    "at": [
+     80.9462,
+     26.8467
+    ],
+    "text": "Kim goes to school at St Xavier's."
+   },
+   {
+    "place": "Shimla",
+    "at": [
+     77.1734,
+     31.1048
+    ],
+    "text": "Training with Lurgan Sahib."
+   },
+   {
+    "place": "Varanasi",
+    "at": [
+     82.9739,
+     25.3176
+    ],
+    "text": "He rejoins the lama."
+   },
+   {
+    "place": "The Himalayas",
+    "at": [
+     77.5,
+     31.8
+    ],
+    "text": "They outwit the Russian spies in the mountains."
+   }
+  ],
+  "themes": [
+   "identity",
+   "the Great Game",
+   "spiritual quest",
+   "India"
+  ],
+  "wiki": "Kim (novel)"
+ },
+ {
+  "id": "kipling--just-so-stories",
+  "author": "kipling",
+  "title": "Just So Stories",
+  "original": "Just So Stories for Little Children",
+  "language": "English",
+  "year": "1902",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "children",
+  "forms": [
+   "prose"
+  ],
+  "era": "modernism",
+  "movements": [
+   "children-literature"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "The world 'in the beginning of years'",
+   "at": [
+    33.58,
+    -25.2
+   ],
+   "country": "MOZ",
+   "text": "Mythic times, in places such as the banks of the Limpopo, an island in the Red Sea and the wet Wild Woods."
+  },
+  "places": [
+   {
+    "name": "Limpopo River",
+    "at": [
+     33.58,
+     -25.2
+    ],
+    "role": "Where the Elephant's Child gets his trunk from the Crocodile"
+   },
+   {
+    "name": "Red Sea",
+    "at": [
+     38.5,
+     20.0
+    ],
+    "role": "The uninhabited island of 'How the Rhinoceros Got His Skin'"
+   }
+  ],
+  "plot": "Comic origin tales told to 'O Best Beloved': how the whale got its throat, the camel its hump, the leopard its spots and the elephant its trunk; how the first letter was written; and the cat that walked by himself.",
+  "why": "Classic bedtime fables whose rhythms and refrains were made to be read aloud.",
+  "details": "Kipling first told the stories to his daughter Josephine, who died in 1899 aged six, and illustrated the book himself. The phrase 'just so' came from her insistence that they be told exactly the same each time.",
+  "quote": {
+   "original": "the great grey-green, greasy Limpopo River, all set about with fever-trees,",
+   "note": "'The Elephant's Child'."
+  },
+  "characters": [
+   {
+    "id": "elephants-child",
+    "name": "The Elephant's Child",
+    "role": "protagonist",
+    "text": "A curious young elephant full of 'satiable curtiosity'."
+   }
+  ],
+  "themes": [
+   "origins",
+   "curiosity",
+   "storytelling"
+  ],
+  "wiki": "Just So Stories"
+ },
+ {
+  "id": "kipling--if",
+  "author": "kipling",
+  "title": "If—",
+  "language": "English",
+  "year": "1910",
+  "genre": "lyric-poetry",
+  "forms": [
+   "verse",
+   "iambic-pentameter"
+  ],
+  "era": "modernism",
+  "movements": [
+   "victorian"
+  ],
+  "level": 1,
+  "plot": "A father tells his son the virtues that will make him a man: calm under blame, patience, honesty, indifference to triumph and disaster, and the will to keep going.",
+  "why": "Often voted Britain's favourite poem; two of its lines are written above the players' entrance to the Centre Court at Wimbledon.",
+  "details": "Published in Rewards and Fairies (1910), it was inspired, Kipling said, by Leander Starr Jameson, leader of the failed Jameson Raid in South Africa. Its Stoic ideal of the English gentleman has also been much parodied.",
+  "firstLine": {
+   "original": "If you can keep your head when all about you / Are losing theirs and blaming it on you,"
+  },
+  "quote": {
+   "original": "If you can meet with Triumph and Disaster / And treat those two impostors just the same;"
+  },
+  "themes": [
+   "stoicism",
+   "manhood",
+   "virtue"
+  ],
+  "wiki": "If—"
+ },
+ {
+  "id": "wells--time-machine",
+  "author": "wells",
+  "title": "The Time Machine",
+  "language": "English",
+  "year": "1895",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "science-fiction",
+  "forms": [
+   "frame-narrative",
+   "first-person"
+  ],
+  "era": "realism",
+  "movements": [
+   "science-fiction"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Richmond, and the Thames valley in the year 802,701",
+   "at": [
+    -0.3037,
+    51.4613
+   ],
+   "country": "GBR",
+   "text": "The Time Traveller's house in Richmond, Surrey, in the 1890s, and the same valley in the year AD 802,701, where humanity has split into two species."
+  },
+  "places": [
+   {
+    "name": "Richmond",
+    "at": [
+     -0.3037,
+     51.4613
+    ],
+    "role": "The Time Traveller's house and laboratory"
+   }
+  ],
+  "plot": "A Victorian scientist tells his dinner guests that he has travelled to the year 802,701. He found the childlike Eloi living idly above ground and the ape-like Morlocks toiling below, who feed on them; he befriends the Eloi girl Weena and loses her in a forest fire. Escaping to a dying Earth millions of years ahead, he returns, then vanishes again into time.",
+  "why": "The book that made time travel a staple of fiction, and a parable of class society and evolution.",
+  "details": "Wells had studied biology under T. H. Huxley, and the Eloi and Morlocks are a Darwinian projection of the idle rich and the labouring poor. Though earlier stories involved time travel, Wells's machine, steered by levers, gave the idea its modern form.",
+  "firstLine": {
+   "original": "The Time Traveller (for so it will be convenient to speak of him) was expounding a recondite matter to us."
+  },
+  "characters": [
+   {
+    "id": "time-traveller",
+    "name": "The Time Traveller",
+    "role": "protagonist",
+    "text": "An unnamed English scientist and inventor.",
+    "at": [
+     -0.3037,
+     51.4613
+    ]
+   },
+   {
+    "id": "weena",
+    "name": "Weena",
+    "role": "friend",
+    "text": "An Eloi girl he saves from drowning."
+   },
+   {
+    "id": "morlocks",
+    "name": "The Morlocks",
+    "role": "monsters",
+    "text": "Pale subterranean descendants of the working class."
+   }
+  ],
+  "themes": [
+   "evolution",
+   "class",
+   "time",
+   "decline"
+  ],
+  "wiki": "The Time Machine"
+ },
+ {
+  "id": "wells--island-of-doctor-moreau",
+  "author": "wells",
+  "title": "The Island of Doctor Moreau",
+  "language": "English",
+  "year": "1896",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "science-fiction",
+  "forms": [
+   "first-person",
+   "frame-narrative"
+  ],
+  "era": "realism",
+  "movements": [
+   "science-fiction",
+   "gothic"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "An island in the Pacific",
+   "country": "GBR",
+   "text": "A small volcanic island in the South Pacific in the late 1880s."
+  },
+  "plot": "The shipwrecked Edward Prendick is taken to a remote island where the exiled vivisectionist Dr Moreau surgically transforms animals into human-like Beast Folk who chant his Law. When Moreau is killed by one of his creatures, the Beast Folk revert to animals, and Prendick escapes, haunted ever after by the beast in humanity.",
+  "why": "A disturbing fable about science without ethics and the thin line between human and animal.",
+  "details": "Written amid public debate on vivisection, it was attacked by reviewers as blasphemous. The Beast Folk's litany 'Are we not Men?' has echoed through popular culture.",
+  "characters": [
+   {
+    "id": "prendick",
+    "name": "Edward Prendick",
+    "role": "narrator",
+    "text": "A gentleman with some training in biology."
+   },
+   {
+    "id": "moreau",
+    "name": "Dr Moreau",
+    "role": "scientist",
+    "text": "A vivisectionist who makes beasts into men."
+   }
+  ],
+  "themes": [
+   "science",
+   "ethics",
+   "evolution"
+  ],
+  "wiki": "The Island of Doctor Moreau"
+ },
+ {
+  "id": "wells--invisible-man",
+  "author": "wells",
+  "title": "The Invisible Man",
+  "original": "The Invisible Man: A Grotesque Romance",
+  "language": "English",
+  "year": "1897",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "science-fiction",
+  "era": "realism",
+  "movements": [
+   "science-fiction"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Iping, West Sussex",
+   "at": [
+    -0.788,
+    50.997
+   ],
+   "country": "GBR",
+   "text": "A Sussex village and the nearby downs in the late 1890s."
+  },
+  "places": [
+   {
+    "name": "Iping, West Sussex",
+    "at": [
+     -0.788,
+     50.997
+    ],
+    "role": "The stranger takes a room at the Coach and Horses inn"
+   }
+  ],
+  "plot": "A bandaged stranger arrives at an inn in Iping and makes the village suspicious; he is Griffin, a scientist who has made himself invisible and cannot reverse it. He bullies the tramp Marvel into helping him, plans a reign of terror and confides in his old fellow student Kemp, who betrays him. Griffin is beaten to death by a crowd and slowly becomes visible again.",
+  "why": "A classic of science fiction and of the scientist corrupted by power.",
+  "details": "Serialised in Pearson's Weekly in 1897, it was filmed by James Whale in 1933 with Claude Rains, whose face is seen only at the end.",
+  "firstLine": {
+   "original": "The stranger came early in February, one wintry day, through a biting wind and a driving snow, the last snowfall of the year, over the down, walking from Bramblehurst railway station, and carrying a little portmanteau in his thickly gloved hand."
+  },
+  "characters": [
+   {
+    "id": "griffin",
+    "name": "Griffin",
+    "role": "antihero",
+    "text": "An albino scientist who becomes invisible.",
+    "at": [
+     -0.788,
+     50.997
+    ]
+   },
+   {
+    "id": "kemp",
+    "name": "Dr Kemp",
+    "role": "former friend",
+    "text": "A scientist who turns against Griffin."
+   }
+  ],
+  "themes": [
+   "science",
+   "power",
+   "isolation"
+  ],
+  "wiki": "The Invisible Man"
+ },
+ {
+  "id": "wells--war-of-the-worlds",
+  "author": "wells",
+  "title": "The War of the Worlds",
+  "language": "English",
+  "year": "1898",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "science-fiction",
+  "forms": [
+   "first-person"
+  ],
+  "era": "realism",
+  "movements": [
+   "science-fiction"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Woking and London",
+   "at": [
+    -0.565,
+    51.329
+   ],
+   "country": "GBR",
+   "text": "The Surrey towns around Woking, where Wells lived, and a deserted London, at the turn of the 20th century."
+  },
+  "places": [
+   {
+    "name": "Horsell Common, Woking",
+    "at": [
+     -0.565,
+     51.329
+    ],
+    "role": "The first Martian cylinder lands in a sandpit"
+   },
+   {
+    "name": "Shepperton",
+    "at": [
+     -0.45,
+     51.39
+    ],
+    "role": "Artillery brings down a Martian fighting machine at the Thames"
+   },
+   {
+    "name": "Primrose Hill, London",
+    "at": [
+     -0.16,
+     51.539
+    ],
+    "role": "The narrator finds the last Martians dead"
+   },
+   {
+    "name": "Grover's Mill, New Jersey",
+    "at": [
+     -74.606,
+     40.311
+    ],
+    "role": "Landing site in Orson Welles's 1938 radio adaptation, which panicked some listeners"
+   }
+  ],
+  "plot": "Cylinders from Mars land near Woking, and Martians in giant tripods destroy everything with heat-rays and black smoke. The narrator flees through Surrey, is trapped in a ruined house with a hysterical curate and reaches a dead London, while his brother escapes to the Essex coast, where the ironclad Thunder Child sinks two machines. The invaders finally die, killed by earthly bacteria to which they have no resistance.",
+  "why": "The founding story of alien invasion, written as a mirror of British imperial conquest.",
+  "details": "Wells said the idea came from a conversation with his brother about the extermination of the Tasmanians by Europeans. Serialised in Pearson's Magazine in 1897, it has been adapted for radio, film and Jeff Wayne's 1978 musical; Orson Welles's 1938 broadcast relocated it to New Jersey.",
+  "firstLine": {
+   "original": "No one would have believed in the last years of the nineteenth century that this world was being watched keenly and closely by intelligences greater than man's and yet as mortal as his own;"
+  },
+  "characters": [
+   {
+    "id": "narrator",
+    "name": "The narrator",
+    "role": "protagonist",
+    "text": "An unnamed philosophical writer in Woking.",
+    "at": [
+     -0.558,
+     51.319
+    ]
+   },
+   {
+    "id": "artilleryman",
+    "name": "The artilleryman",
+    "role": "survivor",
+    "text": "A soldier with grand plans for life underground."
+   },
+   {
+    "id": "martians",
+    "name": "The Martians",
+    "role": "invaders",
+    "text": "Octopus-like beings in towering fighting machines."
+   }
+  ],
+  "journey": [
+   {
+    "place": "Horsell Common",
+    "at": [
+     -0.565,
+     51.329
+    ],
+    "text": "The narrator watches the first cylinder open."
+   },
+   {
+    "place": "Leatherhead",
+    "at": [
+     -0.329,
+     51.296
+    ],
+    "text": "He drives his wife to safety with relatives."
+   },
+   {
+    "place": "Shepperton and Weybridge",
+    "at": [
+     -0.45,
+     51.39
+    ],
+    "text": "He witnesses the battle at the Thames."
+   },
+   {
+    "place": "Sheen",
+    "at": [
+     -0.268,
+     51.464
+    ],
+    "text": "He is trapped for days in a ruined house with the curate."
+   },
+   {
+    "place": "Putney Hill",
+    "at": [
+     -0.22,
+     51.456
+    ],
+    "text": "He meets the artilleryman."
+   },
+   {
+    "place": "Primrose Hill",
+    "at": [
+     -0.16,
+     51.539
+    ],
+    "text": "He finds the Martians dead."
+   }
+  ],
+  "themes": [
+   "invasion",
+   "imperialism",
+   "evolution",
+   "survival"
+  ],
+  "wiki": "The War of the Worlds"
+ },
+ {
+  "id": "wells--first-men-in-moon",
+  "author": "wells",
+  "title": "The First Men in the Moon",
+  "language": "English",
+  "year": "1901",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "science-fiction",
+  "forms": [
+   "first-person"
+  ],
+  "era": "modernism",
+  "movements": [
+   "science-fiction"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Lympne, Kent, and the Moon",
+   "at": [
+    1.027,
+    51.074
+   ],
+   "country": "GBR",
+   "text": "A cottage in Lympne on the Kent coast around 1900, and the caverns beneath the Moon's surface."
+  },
+  "places": [
+   {
+    "name": "Lympne, Kent",
+    "at": [
+     1.027,
+     51.074
+    ],
+    "role": "Bedford's bungalow and Cavor's laboratory"
+   },
+   {
+    "name": "Littlestone-on-Sea",
+    "at": [
+     0.97,
+     50.98
+    ],
+    "role": "Bedford's sphere lands back on the beach"
+   }
+  ],
+  "plot": "The bankrupt businessman Bedford and the eccentric scientist Cavor build a sphere coated with Cavorite, a substance that blocks gravity, and fly to the Moon. They find the insect-like Selenites living in caverns in a rigidly specialised society; Bedford escapes home alone, while Cavor sends radio messages from the court of the Grand Lunar until he is silenced.",
+  "why": "A classic of space travel and of satirical anthropology.",
+  "details": "Serialised in The Strand Magazine in 1900-01, it later became a 1964 film with effects by Ray Harryhausen.",
+  "characters": [
+   {
+    "id": "cavor",
+    "name": "Cavor",
+    "role": "scientist",
+    "text": "An absent-minded inventor."
+   },
+   {
+    "id": "bedford",
+    "name": "Bedford",
+    "role": "narrator",
+    "text": "A businessman looking for profit."
+   }
+  ],
+  "themes": [
+   "space travel",
+   "society",
+   "science"
+  ],
+  "wiki": "The First Men in the Moon"
+ },
+ {
+  "id": "wells--country-of-the-blind",
+  "author": "wells",
+  "title": "The Country of the Blind",
+  "language": "English",
+  "year": "1904",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "short-story",
+  "era": "modernism",
+  "movements": [
+   "science-fiction"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "A hidden valley in the Andes of Ecuador",
+   "at": [
+    -78.817,
+    -1.469
+   ],
+   "country": "ECU",
+   "text": "An isolated valley cut off by a landslide in the Ecuadorian Andes, where a community has been blind for fifteen generations."
+  },
+  "plot": "The mountaineer Nunez falls into a hidden Andean valley whose people have no idea of sight. Expecting to rule, he is treated as a madman; he falls in love with Medina-saroté, but the elders will let him marry her only if his eyes are removed. On the eve of the operation he climbs out of the valley.",
+  "why": "A famous parable about perception, conformity and the arrogance of believing oneself superior.",
+  "details": "Published in The Strand in 1904, it takes its ironic theme from the proverb that Nunez repeats to himself, which turns out to be false. Wells revised the ending in 1939.",
+  "quote": {
+   "original": "In the Country of the Blind the One-eyed Man is King.",
+   "speaker": "nunez"
+  },
+  "characters": [
+   {
+    "id": "nunez",
+    "name": "Nunez",
+    "role": "protagonist",
+    "text": "A mountaineer from the Andes, whom the blind villagers call 'Bogota'."
+   }
+  ],
+  "themes": [
+   "perception",
+   "conformity",
+   "difference"
+  ],
+  "wiki": "The Country of the Blind"
+ },
+ {
+  "id": "flaubert--madame-bovary",
+  "author": "flaubert",
+  "title": "Madame Bovary",
+  "original": "Madame Bovary: Mœurs de province",
+  "language": "French",
+  "year": "1856",
+  "yearEnd": "1857",
+  "published": {
+   "place": "Paris",
+   "at": [
+    2.3522,
+    48.8566
+   ]
+  },
+  "genre": "novel",
+  "forms": [
+   "free-indirect-discourse",
+   "serial-publication"
+  ],
+  "era": "realism",
+  "movements": [
+   "realism"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Yonville-l'Abbaye (Ry) and Rouen, Normandy",
+   "at": [
+    1.342,
+    49.472
+   ],
+   "country": "FRA",
+   "from": "1835",
+   "to": "1846",
+   "approx": true,
+   "text": "Provincial Normandy in the 1830s and 1840s: the villages of Tostes and Yonville, traditionally identified with Ry, and the city of Rouen."
+  },
+  "places": [
+   {
+    "name": "Ry",
+    "at": [
+     1.342,
+     49.472
+    ],
+    "role": "Village traditionally taken as the model for Yonville, where the Bovarys live"
+   },
+   {
+    "name": "Tôtes",
+    "at": [
+     1.049,
+     49.68
+    ],
+    "role": "Tostes, Charles's first practice"
+   },
+   {
+    "name": "Rouen Cathedral",
+    "at": [
+     1.095,
+     49.44
+    ],
+    "role": "Léon meets Emma here before the famous cab ride through the city"
+   },
+   {
+    "name": "Rouen",
+    "at": [
+     1.0993,
+     49.4431
+    ],
+    "role": "Emma sees Lucia di Lammermoor at the theatre and meets Léon on Thursdays"
+   }
+  ],
+  "plot": "Emma, a farmer's daughter fed on romantic novels, marries the dull country doctor Charles Bovary and is bored to despair. She has affairs with the landowner Rodolphe, who abandons her, and the young clerk Léon, and runs up ruinous debts with the merchant Lheureux. Facing seizure of their goods and refused by her lovers, she swallows arsenic and dies in agony; Charles dies soon after, and the pharmacist Homais prospers.",
+  "why": "The model of the modern realist novel: a perfectly controlled, impersonal style that changed fiction for good.",
+  "details": "Flaubert spent nearly five years polishing it, sentence by sentence. Serialised in the Revue de Paris in 1856, it led to the trial of Flaubert, his publisher and printer for offending public morals; they were acquitted in February 1857 and the book became a sensation. The story is said to draw on the case of Delphine Delamare, a doctor's wife in Ry. Its use of free indirect discourse, slipping into Emma's mind without quotation, became a basic tool of the novel, and the word 'bovarysme' entered French.",
+  "firstLine": {
+   "original": "Nous étions à l'Étude, quand le Proviseur entra, suivi d'un nouveau habillé en bourgeois et d'un garçon de classe qui portait un grand pupitre.",
+   "english": "We were in study hall when the headmaster came in, followed by a new boy dressed in ordinary clothes and by a school servant carrying a large desk.",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "Elle se répétait : « J'ai un amant ! un amant ! »",
+   "english": "She kept saying to herself: 'I have a lover! a lover!'",
+   "translator": "pack",
+   "speaker": "emma-bovary"
+  },
+  "characters": [
+   {
+    "id": "emma-bovary",
+    "name": "Emma Bovary",
+    "role": "protagonist",
+    "text": "A romantic, restless provincial wife.",
+    "at": [
+     1.342,
+     49.472
+    ]
+   },
+   {
+    "id": "charles-bovary",
+    "name": "Charles Bovary",
+    "role": "husband",
+    "text": "A mediocre, devoted country doctor."
+   },
+   {
+    "id": "rodolphe",
+    "name": "Rodolphe Boulanger",
+    "role": "lover",
+    "text": "A cynical landowner who seduces Emma."
+   },
+   {
+    "id": "leon",
+    "name": "Léon Dupuis",
+    "role": "lover",
+    "text": "A young clerk who shares Emma's romantic tastes."
+   },
+   {
+    "id": "homais",
+    "name": "Homais",
+    "role": "pharmacist",
+    "text": "A pompous, progress-loving pharmacist."
+   },
+   {
+    "id": "lheureux",
+    "name": "Lheureux",
+    "role": "merchant",
+    "text": "A draper and moneylender who ruins Emma."
+   }
+  ],
+  "themes": [
+   "romantic illusion",
+   "boredom",
+   "adultery",
+   "bourgeois life"
+  ],
+  "wiki": "Madame Bovary"
+ },
+ {
+  "id": "flaubert--salammbo",
+  "author": "flaubert",
+  "title": "Salammbô",
+  "language": "French",
+  "year": "1862",
+  "published": {
+   "place": "Paris",
+   "at": [
+    2.3522,
+    48.8566
+   ]
+  },
+  "genre": "historical-novel",
+  "era": "realism",
+  "movements": [
+   "realism",
+   "parnassianism"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Carthage during the Mercenary War",
+   "at": [
+    10.3233,
+    36.8528
+   ],
+   "country": "TUN",
+   "from": "-0241",
+   "to": "-0237",
+   "text": "Carthage and its hinterland during the revolt of its unpaid mercenaries after the First Punic War, 241-237 BC."
+  },
+  "places": [
+   {
+    "name": "Carthage",
+    "at": [
+     10.3233,
+     36.8528
+    ],
+    "role": "The city of Hamilcar, with its temples of Tanit and Moloch"
+   },
+   {
+    "name": "Megara, Carthage",
+    "at": [
+     10.325,
+     36.865
+    ],
+    "role": "The suburb where the mercenaries feast in Hamilcar's gardens"
+   }
+  ],
+  "plot": "Unpaid mercenaries feast in the gardens of the general Hamilcar Barca and revolt against Carthage. Their Libyan leader Mâtho falls in love with Hamilcar's daughter Salammbô, a priestess of the moon goddess Tanit, and steals the goddess's sacred veil. Salammbô goes to his tent to recover it; after a savage war, Mâtho is tortured to death through the streets on her wedding day, and she dies at the sight.",
+  "why": "Flaubert's spectacular recreation of the ancient world, which inspired painters, composers and later historical epics.",
+  "details": "Flaubert travelled to Tunisia in 1858 to see the ruins and based the story on the historian Polybius. Its violent, jewelled descriptions, including child sacrifice to Moloch, shocked and dazzled readers. Mussorgsky began an opera on it in the 1860s but left it unfinished.",
+  "firstLine": {
+   "original": "C'était à Mégara, faubourg de Carthage, dans les jardins d'Hamilcar.",
+   "english": "It was at Megara, a suburb of Carthage, in the gardens of Hamilcar.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "salammbo",
+    "name": "Salammbô",
+    "role": "heroine",
+    "text": "Hamilcar's daughter, a priestess of Tanit.",
+    "at": [
+     10.3233,
+     36.8528
+    ]
+   },
+   {
+    "id": "matho",
+    "name": "Mâtho",
+    "role": "rebel",
+    "text": "A giant Libyan mercenary leader."
+   },
+   {
+    "id": "hamilcar",
+    "name": "Hamilcar Barca",
+    "role": "general",
+    "text": "Carthage's great commander, father of Hannibal."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "opera",
+    "composer": "mussorgsky",
+    "title": "Salammbô (unfinished opera)",
+    "year": "1866"
+   }
+  ],
+  "themes": [
+   "the ancient world",
+   "war",
+   "religion",
+   "desire"
+  ],
+  "wiki": "Salammbô"
+ },
+ {
+  "id": "flaubert--sentimental-education",
+  "author": "flaubert",
+  "title": "Sentimental Education",
+  "original": "L'Éducation sentimentale",
+  "language": "French",
+  "year": "1869",
+  "published": {
+   "place": "Paris",
+   "at": [
+    2.3522,
+    48.8566
+   ]
+  },
+  "genre": "bildungsroman",
+  "forms": [
+   "free-indirect-discourse"
+  ],
+  "era": "realism",
+  "movements": [
+   "realism"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Paris under Louis-Philippe and the 1848 Revolution",
+   "at": [
+    2.3522,
+    48.8566
+   ],
+   "country": "FRA",
+   "from": "1840",
+   "to": "1869",
+   "text": "Paris from 1840 to 1851, with an epilogue in 1867-69, and Frédéric's home town of Nogent-sur-Seine."
+  },
+  "places": [
+   {
+    "name": "Quai Saint-Bernard, Paris",
+    "at": [
+     2.36,
+     48.848
+    ],
+    "role": "The steamboat leaves here on 15 September 1840"
+   },
+   {
+    "name": "Nogent-sur-Seine",
+    "at": [
+     3.502,
+     48.493
+    ],
+    "role": "Frédéric's provincial home"
+   },
+   {
+    "name": "Fontainebleau",
+    "at": [
+     2.7,
+     48.4047
+    ],
+    "role": "Frédéric and Rosanette stay here during the June Days of 1848"
+   }
+  ],
+  "plot": "On a Seine steamboat the eighteen-year-old Frédéric Moreau falls in love with Madame Arnoux, the wife of an art dealer, and loves her hopelessly for years. Drifting through Paris, he dabbles in art and politics, has affairs with the courtesan Rosanette and the rich Madame Dambreuse, and lives through the Revolution of 1848 and Louis-Napoleon's coup, achieving nothing. Years later he and his friend Deslauriers agree that the best moment of their lives was a failed boyhood visit to a brothel.",
+  "why": "The great novel of a lost generation and of disillusion, admired by Kafka and seen as a forerunner of modernism.",
+  "details": "Flaubert called it 'the moral history of the men of my generation'. It drew on his own lifelong love for Élisa Schlésinger, whom he met at Trouville when he was fourteen. Its flat, ironic narration of historical events, including the sack of the Tuileries in 1848, puzzled reviewers and was a commercial failure.",
+  "firstLine": {
+   "original": "Le 15 septembre 1840, vers six heures du matin, la Ville-de-Montereau, près de partir, fumait à gros tourbillons devant le quai Saint-Bernard.",
+   "english": "On 15 September 1840, at about six in the morning, the Ville-de-Montereau, about to leave, was pouring out great whirls of smoke in front of the quai Saint-Bernard.",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "C'est là ce que nous avons eu de meilleur !",
+   "english": "That was the best time we ever had!",
+   "translator": "pack",
+   "speaker": "frederic-moreau",
+   "note": "The last line of the novel."
+  },
+  "characters": [
+   {
+    "id": "frederic-moreau",
+    "name": "Frédéric Moreau",
+    "role": "protagonist",
+    "text": "A passive young man of vague ambitions.",
+    "at": [
+     2.3522,
+     48.8566
+    ]
+   },
+   {
+    "id": "madame-arnoux",
+    "name": "Marie Arnoux",
+    "role": "beloved",
+    "text": "The virtuous wife Frédéric adores."
+   },
+   {
+    "id": "deslauriers",
+    "name": "Deslauriers",
+    "role": "friend",
+    "text": "Frédéric's ambitious, envious school friend."
+   }
+  ],
+  "themes": [
+   "disillusion",
+   "love",
+   "history",
+   "failure"
+  ],
+  "wiki": "Sentimental Education"
+ },
+ {
+  "id": "flaubert--three-tales",
+  "author": "flaubert",
+  "title": "Three Tales",
+  "original": "Trois Contes",
+  "language": "French",
+  "year": "1877",
+  "published": {
+   "place": "Paris",
+   "at": [
+    2.3522,
+    48.8566
+   ]
+  },
+  "genre": "short-stories",
+  "era": "realism",
+  "movements": [
+   "realism"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Pont-l'Évêque, Normandy; medieval legend; ancient Judaea",
+   "at": [
+    0.183,
+    49.287
+   ],
+   "country": "FRA",
+   "text": "A Normandy town in the 19th century, a medieval legend and the fortress of Machaerus in the 1st century."
+  },
+  "places": [
+   {
+    "name": "Pont-l'Évêque",
+    "at": [
+     0.183,
+     49.287
+    ],
+    "role": "Félicité serves Madame Aubain for half a century"
+   },
+   {
+    "name": "Rouen Cathedral",
+    "at": [
+     1.095,
+     49.44
+    ],
+    "role": "A stained-glass window of Saint Julian inspired the second tale"
+   },
+   {
+    "name": "Machaerus",
+    "at": [
+     35.628,
+     31.564
+    ],
+    "role": "Herod's fortress, setting of 'Hérodias'"
+   }
+  ],
+  "plot": "'A Simple Heart' follows the humble servant Félicité, who loses everyone she loves and, dying, sees her stuffed parrot Loulou as the Holy Spirit. 'The Legend of Saint Julian the Hospitator' tells of a hunter who kills his parents and becomes a saint. 'Hérodias' recounts the day John the Baptist was beheaded.",
+  "why": "Three perfect stories in three styles, modern, medieval and ancient, the summit of Flaubert's art.",
+  "details": "'A Simple Heart' was written partly for George Sand, who had urged him to write something compassionate; she died before it was finished. The parrot inspired Julian Barnes's novel Flaubert's Parrot (1984). Massenet's opera Hérodiade (1881) is based on 'Hérodias'.",
+  "firstLine": {
+   "original": "Pendant un demi-siècle, les bourgeoises de Pont-l'Évêque envièrent à Mme Aubain sa servante Félicité.",
+   "english": "For half a century the housewives of Pont-l'Évêque envied Madame Aubain her servant Félicité.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "felicite",
+    "name": "Félicité",
+    "role": "protagonist",
+    "text": "A devoted, simple servant.",
+    "at": [
+     0.183,
+     49.287
+    ]
+   },
+   {
+    "id": "loulou",
+    "name": "Loulou",
+    "role": "parrot",
+    "text": "Félicité's beloved parrot."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "opera",
+    "composer": "massenet",
+    "title": "Hérodiade",
+    "year": "1881"
+   }
+  ],
+  "themes": [
+   "devotion",
+   "sainthood",
+   "simplicity"
+  ],
+  "wiki": "Three Tales (Flaubert)"
+ },
+ {
+  "id": "flaubert--bouvard-et-pecuchet",
+  "author": "flaubert",
+  "title": "Bouvard and Pécuchet",
+  "original": "Bouvard et Pécuchet",
+  "language": "French",
+  "year": "1881",
+  "published": {
+   "place": "Paris",
+   "at": [
+    2.3522,
+    48.8566
+   ]
+  },
+  "genre": "satire",
+  "forms": [
+   "satire"
+  ],
+  "era": "realism",
+  "movements": [
+   "realism"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Chavignolles, Normandy",
+   "at": [
+    -0.3,
+    49.05
+   ],
+   "country": "FRA",
+   "text": "An imaginary village 'between Caen and Falaise', where two Parisian clerks retire in the 1840s."
+  },
+  "places": [
+   {
+    "name": "Boulevard Bourdon, Paris",
+    "at": [
+     2.368,
+     48.85
+    ],
+    "role": "The two clerks meet on a bench on a hot summer day"
+   }
+  ],
+  "plot": "Two copy-clerks meet by chance on a Paris bench, become friends and, thanks to an inheritance, retire to the country. They try every branch of knowledge in turn, from agriculture and chemistry to medicine, history, politics and religion, failing absurdly each time; Flaubert planned that they would end copying again.",
+  "why": "Flaubert's unfinished encyclopaedic satire of human stupidity, a forerunner of modernist irony.",
+  "details": "Flaubert claimed to have read over 1,500 books for it. Published posthumously in 1881, it was to be accompanied by a 'Dictionary of Received Ideas', a catalogue of clichés.",
+  "firstLine": {
+   "original": "Comme il faisait une chaleur de trente-trois degrés, le boulevard Bourdon se trouvait absolument désert.",
+   "english": "As it was thirty-three degrees in the heat, the boulevard Bourdon was absolutely deserted.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "bouvard",
+    "name": "Bouvard",
+    "role": "protagonist",
+    "text": "A jovial copy-clerk."
+   },
+   {
+    "id": "pecuchet",
+    "name": "Pécuchet",
+    "role": "protagonist",
+    "text": "His gloomy, earnest friend."
+   }
+  ],
+  "themes": [
+   "stupidity",
+   "knowledge",
+   "friendship"
+  ],
+  "wiki": "Bouvard et Pécuchet"
+ },
+ {
+  "id": "baudelaire--flowers-of-evil",
+  "author": "baudelaire",
+  "title": "The Flowers of Evil",
+  "original": "Les Fleurs du mal",
+  "language": "French",
+  "year": "1857",
+  "published": {
+   "place": "Paris",
+   "at": [
+    2.3522,
+    48.8566
+   ]
+  },
+  "genre": "poetry-collection",
+  "forms": [
+   "verse",
+   "sonnet",
+   "alexandrine"
+  ],
+  "era": "realism",
+  "movements": [
+   "symbolism",
+   "decadence",
+   "parnassianism"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Paris",
+   "at": [
+    2.3522,
+    48.8566
+   ],
+   "country": "FRA",
+   "text": "The Paris of the Second Empire, its crowds, its poor, its prostitutes and its old streets being torn down by Haussmann, in the 1840s-60s."
+  },
+  "places": [
+   {
+    "name": "Hôtel de Lauzun, Île Saint-Louis",
+    "at": [
+     2.357,
+     48.852
+    ],
+    "role": "Baudelaire lived here in the 1840s, when many of the poems were written"
+   },
+   {
+    "name": "Palais de Justice, Paris",
+    "at": [
+     2.345,
+     48.8556
+    ],
+    "role": "The 1857 trial that banned six poems"
+   }
+  ],
+  "plot": "About a hundred poems arranged in sections, 'Spleen and Ideal', 'Parisian Scenes', 'Wine', 'Flowers of Evil', 'Revolt' and 'Death', trace the poet's swing between the ideal of beauty and the boredom and corruption of modern life, ending in a final voyage towards the unknown.",
+  "why": "The most influential collection of poems of the 19th century, the starting point of modern poetry and of symbolism.",
+  "details": "On publication in June 1857 the book was prosecuted for offending public morals; Baudelaire was fined and six poems were banned, a ban not lifted until 1949. The enlarged second edition of 1861 added the 'Parisian Scenes'. Poems such as 'Correspondances', with its idea that colours, sounds and scents answer one another, became manifestos of symbolism. Debussy set five of the poems to music.",
+  "firstLine": {
+   "original": "La Nature est un temple où de vivants piliers / Laissent parfois sortir de confuses paroles ;",
+   "english": "Nature is a temple where living pillars / Sometimes let out confused words;",
+   "translator": "pack",
+   "note": "Opening of 'Correspondances'."
+  },
+  "quote": {
+   "original": "— Hypocrite lecteur, — mon semblable, — mon frère !",
+   "english": "Hypocrite reader, my fellow, my brother!",
+   "translator": "pack",
+   "note": "Last line of the prefatory poem 'Au lecteur'."
+  },
+  "adaptations": [
+   {
+    "kind": "song",
+    "composer": "debussy",
+    "title": "Cinq poèmes de Charles Baudelaire",
+    "year": "1889"
+   },
+   {
+    "kind": "song",
+    "composer": "berg",
+    "title": "Der Wein (concert aria on three poems from 'Le Vin')",
+    "year": "1929"
+   }
+  ],
+  "themes": [
+   "spleen",
+   "beauty",
+   "the city",
+   "sin",
+   "modernity"
+  ],
+  "wiki": "Les Fleurs du mal"
+ },
+ {
+  "id": "baudelaire--invitation-au-voyage",
+  "author": "baudelaire",
+  "title": "Invitation to the Voyage",
+  "original": "L'Invitation au voyage",
+  "language": "French",
+  "year": "1857",
+  "published": {
+   "place": "Paris",
+   "at": [
+    2.3522,
+    48.8566
+   ]
+  },
+  "genre": "lyric-poetry",
+  "forms": [
+   "verse"
+  ],
+  "era": "realism",
+  "movements": [
+   "symbolism"
+  ],
+  "level": 3,
+  "plot": "The poet invites his beloved, 'my child, my sister', to a dreamlike land that resembles her, where canals sleep, ships come from the ends of the world and everything is order and beauty.",
+  "why": "One of the most musical poems in French, with one of its most famous refrains.",
+  "details": "Part of Les Fleurs du mal, it has a prose-poem twin in Le Spleen de Paris; its canals and ships have suggested Holland to many readers. Henri Duparc's song setting of 1870 is a masterpiece of French mélodie.",
+  "firstLine": {
+   "original": "Mon enfant, ma sœur, / Songe à la douceur / D'aller là-bas vivre ensemble !",
+   "english": "My child, my sister, / Think of the sweetness / Of going there to live together!",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "Là, tout n'est qu'ordre et beauté, / Luxe, calme et volupté.",
+   "english": "There, all is only order and beauty, / Luxury, calm and pleasure.",
+   "translator": "pack",
+   "note": "The refrain."
+  },
+  "adaptations": [
+   {
+    "kind": "song",
+    "composer": "duparc",
+    "title": "L'Invitation au voyage",
+    "year": "1870"
+   }
+  ],
+  "themes": [
+   "escape",
+   "love",
+   "beauty"
+  ],
+  "wiki": "L'Invitation au voyage"
+ },
+ {
+  "id": "baudelaire--paris-spleen",
+  "author": "baudelaire",
+  "title": "Paris Spleen",
+  "original": "Le Spleen de Paris (Petits poèmes en prose)",
+  "language": "French",
+  "year": "1869",
+  "published": {
+   "place": "Paris",
+   "at": [
+    2.3522,
+    48.8566
+   ]
+  },
+  "genre": "poetry-collection",
+  "forms": [
+   "prose-poetry"
+  ],
+  "era": "realism",
+  "movements": [
+   "symbolism",
+   "decadence"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "The boulevards of Haussmann's Paris",
+   "at": [
+    2.33,
+    48.87
+   ],
+   "country": "FRA",
+   "text": "The new boulevards, cafés and crowds of Second Empire Paris in the 1860s."
+  },
+  "plot": "Fifty short prose poems record scenes of the modern city: a poor family staring into a glittering café, a poet who loses his halo in the mud of a boulevard, an old clown, a glazier tormented by the poet, and the call to be always drunk, on wine, poetry or virtue.",
+  "why": "It made the prose poem a major form of modern literature.",
+  "details": "Published posthumously in 1869, it opens with a dedication to Arsène Houssaye describing the dream of a poetic prose 'without rhythm and without rhyme', supple enough for the shocks of consciousness in the great city.",
+  "quote": {
+   "original": "Il faut être toujours ivre. Tout est là : c'est l'unique question.",
+   "english": "One must always be drunk. That is everything: it is the only question.",
+   "translator": "pack",
+   "note": "'Enivrez-vous'."
+  },
+  "themes": [
+   "the city",
+   "modernity",
+   "poverty",
+   "art"
+  ],
+  "wiki": "Paris Spleen"
+ },
+ {
+  "id": "baudelaire--artificial-paradises",
+  "author": "baudelaire",
+  "title": "Artificial Paradises",
+  "original": "Les Paradis artificiels",
+  "language": "French",
+  "year": "1860",
+  "published": {
+   "place": "Paris",
+   "at": [
+    2.3522,
+    48.8566
+   ]
+  },
+  "genre": "essays",
+  "forms": [
+   "prose"
+  ],
+  "era": "realism",
+  "movements": [
+   "decadence"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Paris",
+   "at": [
+    2.357,
+    48.852
+   ],
+   "country": "FRA",
+   "text": "The Hôtel de Lauzun on the Île Saint-Louis, where the Club des Hashischins met in the 1840s."
+  },
+  "plot": "A study of hashish and opium: Baudelaire describes the stages of hashish intoxication and retells Thomas De Quincey's Confessions of an English Opium-Eater, concluding that drugs offer a false paradise that destroys the will.",
+  "why": "A classic of the literature of drugs and of the search for an 'artificial' ideal.",
+  "details": "Baudelaire had attended meetings of the Club des Hashischins with Théophile Gautier at the Hôtel de Lauzun. The second part is a free adaptation of De Quincey.",
+  "themes": [
+   "intoxication",
+   "imagination",
+   "will"
+  ],
+  "wiki": "Les Paradis artificiels"
+ },
+ {
+  "id": "baudelaire--painter-of-modern-life",
+  "author": "baudelaire",
+  "title": "The Painter of Modern Life",
+  "original": "Le Peintre de la vie moderne",
+  "language": "French",
+  "year": "1863",
+  "published": {
+   "place": "Paris",
+   "at": [
+    2.3522,
+    48.8566
+   ]
+  },
+  "genre": "essays",
+  "forms": [
+   "prose"
+  ],
+  "era": "realism",
+  "movements": [
+   "symbolism"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Paris",
+   "at": [
+    2.3522,
+    48.8566
+   ],
+   "country": "FRA",
+   "text": "The streets, fashions and crowds of Paris in the 1850s and 1860s."
+  },
+  "plot": "An essay on the illustrator Constantin Guys, 'Monsieur G.', which defines the artist as a flâneur who merges with the crowd and finds beauty in fashion, make-up, soldiers and the fleeting surface of modern life.",
+  "why": "It gave the word 'modernity' its artistic meaning and made the flâneur a key figure of modern culture.",
+  "details": "Published in Le Figaro in 1863, it argues that beauty has an eternal half and a changing, contemporary half, and that the artist's task is to capture the present.",
+  "quote": {
+   "original": "La modernité, c'est le transitoire, le fugitif, le contingent, la moitié de l'art, dont l'autre moitié est l'éternel et l'immuable.",
+   "english": "Modernity is the transitory, the fugitive, the contingent, the half of art whose other half is the eternal and the immutable.",
+   "translator": "pack"
+  },
+  "themes": [
+   "modernity",
+   "the city",
+   "art",
+   "fashion"
+  ],
+  "wiki": "The Painter of Modern Life"
+ }
+]

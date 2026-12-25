@@ -1,0 +1,3589 @@
+[
+ {
+  "id": "largo",
+  "term": "Largo",
+  "aka": [
+   "larghetto"
+  ],
+  "kind": "tempo",
+  "level": 1,
+  "short": "Very slow and broad",
+  "text": "Largo asks for a very slow, broad tempo, usually with a dignified, spacious character.",
+  "details": "Largo is one of the slowest common tempo marks, roughly 40 to 60 beats per minute, and suggests breadth as well as slowness. Baroque composers used it for solemn movements; the aria 'Ombra mai fù' from Handel's Serse is known worldwide as 'Handel's Largo', although the score actually marks it Larghetto. The diminutive larghetto means a little less slow. Grave is slower and heavier still. The most famous Romantic largo is the slow movement of Dvořák's New World Symphony.",
+  "lang": "Italian: 'broad'",
+  "examples": [
+   {
+    "synth": "tempo-ladder",
+    "listen": "The phrase is heard first at largo, then at faster and faster tempos."
+   },
+   {
+    "composer": "dvorak",
+    "work": "Symphony No. 9 in E minor, 'From the New World'",
+    "catalog": "Op. 95",
+    "movement": 2,
+    "listen": "Largo: slow brass and woodwind chords open the movement before the cor anglais tune."
+   }
+  ],
+  "related": [
+   "lento",
+   "adagio",
+   "andante"
+  ],
+  "eras": [
+   "baroque",
+   "romantic"
+  ]
+ },
+ {
+  "id": "lento",
+  "term": "Lento",
+  "kind": "tempo",
+  "level": 1,
+  "short": "Slow",
+  "text": "Lento means slow, often with a heavy or lingering feeling.",
+  "details": "Lento sits close to largo and adagio in speed, and composers use the three words loosely. Chopin marked his E major Étude Op. 10 No. 3 'Lento ma non troppo' (slow but not too much), and many twentieth-century composers preferred lento for still, meditative music: Górecki's Third Symphony opens with a long lento canon in the double basses.",
+  "lang": "Italian: 'slow'",
+  "examples": [
+   {
+    "composer": "chopin",
+    "work": "Étude in E major",
+    "catalog": "Op. 10 No. 3",
+    "listen": "Lento ma non troppo: the famous singing melody begins at once over a gentle accompaniment."
+   },
+   {
+    "composer": "gorecki",
+    "work": "Symphony No. 3, 'Symphony of Sorrowful Songs'",
+    "catalog": "Op. 36",
+    "movement": 1,
+    "listen": "The double basses begin a slow canon at the bottom of the orchestra."
+   }
+  ],
+  "related": [
+   "largo",
+   "adagio"
+  ],
+  "eras": [
+   "romantic",
+   "postwar"
+  ]
+ },
+ {
+  "id": "adagio",
+  "term": "Adagio",
+  "aka": [
+   "adagietto",
+   "adagio molto"
+  ],
+  "kind": "tempo",
+  "level": 1,
+  "short": "Slow and at ease",
+  "text": "Adagio is a slow tempo, usually expressive and singing; the word also names a slow movement.",
+  "details": "Adagio literally means 'at ease'. In the Baroque it could be slower than largo; by the nineteenth century it was generally understood as slow and lyrical, around 55 to 75 beats per minute. Because so many slow movements carry the mark, 'an adagio' became a name for the movement itself. Famous examples include Barber's Adagio for Strings, the Adagio sostenuto that opens Beethoven's Moonlight Sonata and the Adagietto (a little adagio) of Mahler's Fifth Symphony.",
+  "lang": "Italian: 'at ease'",
+  "examples": [
+   {
+    "synth": "tempo-ladder",
+    "listen": "The second statement of the phrase is at adagio."
+   },
+   {
+    "composer": "barber",
+    "work": "Adagio for Strings",
+    "catalog": "Op. 11",
+    "listen": "Molto adagio: a slow, stepwise melody rises in the violins over held chords."
+   }
+  ],
+  "related": [
+   "largo",
+   "andante",
+   "lento"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "andante",
+  "term": "Andante",
+  "kind": "tempo",
+  "level": 1,
+  "short": "At a walking pace",
+  "text": "Andante is a moderately slow, flowing tempo, like a relaxed walk.",
+  "details": "Andante comes from the Italian andare, to go or walk. Eighteenth-century musicians thought of it as a steady, moving tempo rather than a truly slow one, and Classical slow movements are very often andantes, such as the Andante of Haydn's Surprise Symphony with its sudden loud chord. Confusingly, composers disagreed about whether 'più andante' meant faster or slower; most took andante as the moving pace and its diminutive andantino as slightly quicker.",
+  "lang": "Italian: 'walking'",
+  "examples": [
+   {
+    "synth": "tempo-ladder",
+    "listen": "The third statement of the phrase is at andante."
+   },
+   {
+    "composer": "haydn",
+    "work": "Symphony No. 94 in G major, 'Surprise'",
+    "catalog": "Hob. I:94",
+    "movement": 2,
+    "listen": "Andante: a simple tune in the strings, played quietly, then even more quietly."
+   }
+  ],
+  "related": [
+   "andantino",
+   "adagio",
+   "moderato"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "andantino",
+  "term": "Andantino",
+  "kind": "tempo",
+  "level": 1,
+  "short": "A little andante, usually slightly faster",
+  "text": "Andantino is a diminutive of andante and normally means a little quicker than andante.",
+  "details": "Because 'andante' already means a moving, walking pace, the diminutive has been read in two ways: slightly slower (less walking) or slightly faster (a lighter step). Beethoven himself was unsure and asked a publisher how the term should be understood. Today most musicians take andantino as a little quicker than andante. Tchaikovsky's Fourth Symphony has a slow movement marked 'Andantino in modo di canzona', in the manner of a song.",
+  "lang": "Italian: 'a little walking'",
+  "examples": [
+   {
+    "composer": "tchaikovsky",
+    "work": "Symphony No. 4 in F minor",
+    "catalog": "Op. 36",
+    "movement": 2,
+    "listen": "Andantino in modo di canzona: a melancholy oboe solo over pizzicato strings."
+   },
+   {
+    "composer": "schubert",
+    "work": "Piano Sonata in A major",
+    "catalog": "D. 959",
+    "movement": 2,
+    "listen": "Andantino: a bleak, rocking melody in F-sharp minor."
+   }
+  ],
+  "related": [
+   "andante",
+   "allegretto"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "moderato",
+  "term": "Moderato",
+  "kind": "tempo",
+  "level": 1,
+  "short": "At a moderate speed",
+  "text": "Moderato asks for a moderate tempo, neither fast nor slow; it often qualifies another word, as in allegro moderato.",
+  "details": "On its own, moderato suggests a steady middle tempo of roughly 100 to 110 beats per minute. More often it softens another mark: allegro moderato is a restrained allegro. Rachmaninoff's Second Piano Concerto and Shostakovich's Fifth Symphony both open with movements marked Moderato, showing that a moderate tempo can carry great weight.",
+  "lang": "Italian: 'moderate'",
+  "examples": [
+   {
+    "synth": "tempo-ladder",
+    "listen": "The fourth statement of the phrase is at moderato."
+   },
+   {
+    "composer": "rachmaninoff",
+    "work": "Piano Concerto No. 2 in C minor",
+    "catalog": "Op. 18",
+    "movement": 1,
+    "listen": "Moderato: the piano alone plays tolling chords that grow louder before the strings take the tune."
+   }
+  ],
+  "related": [
+   "andante",
+   "allegretto",
+   "allegro"
+  ],
+  "eras": [
+   "romantic",
+   "modern"
+  ]
+ },
+ {
+  "id": "allegretto",
+  "term": "Allegretto",
+  "kind": "tempo",
+  "level": 1,
+  "short": "Moderately fast, lighter than allegro",
+  "text": "Allegretto is a little slower and lighter than allegro, often graceful or dance-like.",
+  "details": "Allegretto became common in the Classical era for graceful, moderately quick movements, minuets and rondos. It does not have to be cheerful: the famous second movement of Beethoven's Seventh Symphony is an Allegretto in A minor built on a solemn repeated rhythm, which audiences at the 1813 premiere demanded to hear again.",
+  "lang": "Italian: 'a little cheerful'",
+  "examples": [
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 7 in A major",
+    "catalog": "Op. 92",
+    "movement": 2,
+    "listen": "Allegretto: after a wind chord, the low strings start a quiet repeated long-short-short-long-long rhythm."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 8 in F major",
+    "catalog": "Op. 93",
+    "movement": 2,
+    "listen": "Allegretto scherzando: ticking repeated chords in the winds under a light violin tune."
+   }
+  ],
+  "related": [
+   "allegro",
+   "andantino",
+   "moderato"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "allegro",
+  "term": "Allegro",
+  "aka": [
+   "allegro con brio",
+   "allegro molto"
+  ],
+  "kind": "tempo",
+  "level": 1,
+  "short": "Fast and lively",
+  "text": "Allegro is the standard fast tempo, lively and bright; most first movements and finales are allegros.",
+  "details": "Allegro originally described a mood (cheerful) more than a speed, but by the eighteenth century it meant simply fast, roughly 120 to 156 beats per minute. It is often qualified: allegro con brio (with spirit), allegro ma non troppo (fast but not too much), allegro molto (very fast), allegro moderato. Sonata-form first movements of Classical symphonies, sonatas and concertos are usually allegros.",
+  "lang": "Italian: 'cheerful'",
+  "examples": [
+   {
+    "synth": "tempo-ladder",
+    "listen": "The fifth statement of the phrase is at allegro."
+   },
+   {
+    "composer": "mozart",
+    "work": "Eine kleine Nachtmusik",
+    "catalog": "K. 525",
+    "movement": 1,
+    "listen": "Allegro: a bold rising arpeggio in unison opens the serenade."
+   }
+  ],
+  "related": [
+   "allegretto",
+   "vivace",
+   "presto"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "vivace",
+  "term": "Vivace",
+  "aka": [
+   "vivacissimo",
+   "allegro vivace"
+  ],
+  "kind": "tempo",
+  "level": 1,
+  "short": "Lively and fast",
+  "text": "Vivace means lively and brisk, usually about as fast as allegro or a little faster.",
+  "details": "Vivace describes energy as much as speed. In Baroque music it can mean a vigorous moderate tempo, as in the first movement of Bach's Concerto for Two Violins; later it usually means faster than allegro. Combinations such as allegro vivace and vivacissimo (very lively) are common.",
+  "lang": "Italian: 'lively'",
+  "examples": [
+   {
+    "composer": "bach",
+    "work": "Concerto for Two Violins in D minor",
+    "catalog": "BWV 1043",
+    "movement": 1,
+    "listen": "Vivace: the second violins begin the fugal theme and the first violins answer."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 8 in F major",
+    "catalog": "Op. 93",
+    "movement": 1,
+    "listen": "Allegro vivace e con brio: the full orchestra launches the main theme without introduction."
+   }
+  ],
+  "related": [
+   "allegro",
+   "presto"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "presto",
+  "term": "Presto",
+  "aka": [
+   "presto agitato"
+  ],
+  "kind": "tempo",
+  "level": 1,
+  "short": "Very fast",
+  "text": "Presto means very fast, faster than allegro.",
+  "details": "Presto is used for brilliant finales and storms. Vivaldi's 'Summer' concerto ends with a Presto depicting a hailstorm; Beethoven's Moonlight Sonata ends with a furious Presto agitato. Faster still is prestissimo. A related word, 'presto' in everyday Italian, simply means 'quickly' or 'soon'.",
+  "lang": "Italian: 'quick'",
+  "examples": [
+   {
+    "synth": "tempo-ladder",
+    "listen": "The last statement of the phrase is at presto."
+   },
+   {
+    "composer": "vivaldi",
+    "work": "Violin Concerto in G minor, 'Summer' (The Four Seasons)",
+    "catalog": "RV 315",
+    "movement": 3,
+    "listen": "Presto: tremolo strings and rushing scales paint a summer storm."
+   }
+  ],
+  "related": [
+   "prestissimo",
+   "vivace",
+   "allegro"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "prestissimo",
+  "term": "Prestissimo",
+  "kind": "tempo",
+  "level": 1,
+  "short": "As fast as possible",
+  "text": "Prestissimo is the fastest common tempo mark: extremely fast.",
+  "details": "Prestissimo is rare and reserved for movements of headlong virtuosity. Beethoven used it for the finale of his very first piano sonata, Op. 2 No. 1 in F minor, and for the stormy second movement of his late Sonata Op. 109.",
+  "lang": "Italian: 'very quick'",
+  "examples": [
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 1 in F minor",
+    "catalog": "Op. 2 No. 1",
+    "movement": 4,
+    "listen": "Prestissimo: rapid triplets and crashing chords from the first bar."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 30 in E major",
+    "catalog": "Op. 109",
+    "movement": 2,
+    "listen": "Prestissimo: an agitated E minor movement that starts at full tilt."
+   }
+  ],
+  "related": [
+   "presto"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "accelerando",
+  "term": "Accelerando",
+  "aka": [
+   "accel."
+  ],
+  "kind": "tempo",
+  "level": 1,
+  "short": "Gradually getting faster",
+  "text": "Accelerando (accel.) tells the players to speed up gradually.",
+  "details": "An accelerando builds excitement and often goes with a crescendo. Grieg's 'In the Hall of the Mountain King' is one long accelerando: the same tune repeats faster and louder until it explodes. The opposite is ritardando or rallentando; a more urgent, pressing acceleration is called stringendo.",
+  "lang": "Italian: 'accelerating'",
+  "examples": [
+   {
+    "synth": "accelerando"
+   },
+   {
+    "composer": "grieg",
+    "work": "Peer Gynt Suite No. 1",
+    "catalog": "Op. 46",
+    "movement": 4,
+    "listen": "In the Hall of the Mountain King: the tune starts slowly and quietly in the low instruments and keeps speeding up."
+   }
+  ],
+  "related": [
+   "ritardando",
+   "stringendo",
+   "crescendo"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "ritardando",
+  "term": "Ritardando",
+  "aka": [
+   "rit.",
+   "ritard.",
+   "rallentando",
+   "rall."
+  ],
+  "kind": "tempo",
+  "level": 1,
+  "short": "Gradually getting slower",
+  "text": "Ritardando (rit. or ritard.) and rallentando (rall.) ask for a gradual slowing down.",
+  "details": "A ritardando slows the music little by little, typically at the end of a phrase or piece, while ritenuto holds back at once. Rallentando means much the same, with a sense of relaxing. Performers in the Baroque and Classical periods often slowed at final cadences even when nothing was written; Romantic scores are full of rit., rall. and allargando (broadening).",
+  "lang": "Italian: 'slowing'",
+  "examples": [
+   {
+    "synth": "ritardando"
+   }
+  ],
+  "related": [
+   "ritenuto",
+   "a-tempo",
+   "accelerando"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "a-tempo",
+  "term": "A tempo",
+  "aka": [
+   "tempo primo",
+   "Tempo I"
+  ],
+  "kind": "tempo",
+  "level": 1,
+  "short": "Return to the previous tempo",
+  "text": "A tempo tells the players to return to the main tempo after a change such as a ritardando.",
+  "details": "After a ritardando, a fermata or a rubato passage, 'a tempo' restores the basic speed. A related mark, 'tempo primo' (Tempo I), returns to the very first tempo of the movement after a section in a different speed, for example after a slower middle section of a nocturne.",
+  "lang": "Italian: 'in time'",
+  "examples": [
+   {
+    "synth": "ritardando",
+    "listen": "Imagine 'a tempo' written after this slowing: the next phrase would start at the original speed."
+   }
+  ],
+  "related": [
+   "ritardando",
+   "rubato"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "rubato",
+  "term": "Rubato",
+  "aka": [
+   "tempo rubato"
+  ],
+  "kind": "tempo",
+  "level": 2,
+  "short": "Flexible tempo, stretching and catching up for expression",
+  "text": "Rubato means expressive freedom of tempo: the performer stretches some notes and hurries others.",
+  "details": "Tempo rubato literally means 'robbed time'. In the eighteenth century it often meant that the melody pulled against a strict accompaniment: Mozart wrote to his father in 1777 that in an adagio his left hand did not know that the right hand was playing rubato. In the Romantic period, especially in Chopin and Liszt, rubato came to mean flexible pacing of the whole texture. Too much rubato can sound mannered; good rubato stays tied to the underlying pulse.",
+  "lang": "Italian: 'robbed' (time)",
+  "examples": [
+   {
+    "synth": "rubato",
+    "listen": "The same phrase is played strictly first, then with rubato."
+   },
+   {
+    "composer": "chopin",
+    "work": "Nocturne in E-flat major",
+    "catalog": "Op. 9 No. 2",
+    "listen": "The singing melody lingers and moves on freely over a steady rocking accompaniment."
+   }
+  ],
+  "related": [
+   "accelerando",
+   "ritardando",
+   "nocturne"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "fermata",
+  "term": "Fermata",
+  "aka": [
+   "pause",
+   "corona"
+  ],
+  "kind": "tempo",
+  "level": 1,
+  "short": "Hold the note or rest longer than written",
+  "text": "A fermata (a dot under an arch) means the note, chord or rest is held longer than its written value.",
+  "details": "How long a fermata lasts is up to the performer or conductor. In Baroque chorales fermatas mark the ends of lines rather than long holds. In concertos a fermata over a chord signals the place for the soloist's cadenza. The most famous fermatas in music are in the opening bars of Beethoven's Fifth Symphony, where the long held notes after the short-short-short motif create suspense.",
+  "lang": "Italian: 'stop'",
+  "examples": [
+   {
+    "synth": "fermata"
+   },
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 5 in C minor",
+    "catalog": "Op. 67",
+    "movement": 1,
+    "listen": "The famous four-note motif is played twice, each time ending on a long held note under a fermata."
+   }
+  ],
+  "related": [
+   "cadenza",
+   "a-tempo"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "ritenuto",
+  "term": "Ritenuto",
+  "aka": [
+   "riten."
+  ],
+  "kind": "tempo",
+  "level": 2,
+  "short": "Held back, slower at once",
+  "text": "Ritenuto (riten.) means held back: the tempo becomes slower immediately rather than gradually.",
+  "details": "The difference between ritenuto and ritardando is often blurred in practice, but strictly ritenuto is a sudden change of pace, for a few notes or a phrase, while ritardando is a gradual slowing. The abbreviation 'rit.' is ambiguous, so careful editors write 'riten.' for ritenuto. Ravel and Debussy use ritenuto often for delicate breathing spaces.",
+  "lang": "Italian: 'held back'",
+  "examples": [
+   {
+    "synth": "ritardando",
+    "listen": "This is a gradual slowing; ritenuto would slow at once."
+   }
+  ],
+  "related": [
+   "ritardando",
+   "a-tempo"
+  ],
+  "eras": [
+   "romantic",
+   "modern"
+  ]
+ },
+ {
+  "id": "stringendo",
+  "term": "Stringendo",
+  "kind": "tempo",
+  "level": 2,
+  "short": "Pressing forward, getting faster and tenser",
+  "text": "Stringendo means pressing on: the music speeds up with growing intensity, usually toward a climax.",
+  "details": "Stringendo is a kind of accelerando with a sense of tightening and urgency, often combined with a crescendo. It is common in Italian opera and in Romantic piano music, where it drives a phrase toward its peak before an a tempo or a broad climax.",
+  "lang": "Italian: 'tightening'",
+  "examples": [
+   {
+    "synth": "accelerando",
+    "listen": "A gradual speeding up; a stringendo adds a feeling of pressing tension."
+   }
+  ],
+  "related": [
+   "accelerando",
+   "crescendo"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "alla-breve",
+  "term": "Alla breve",
+  "aka": [
+   "cut time",
+   "2/2"
+  ],
+  "kind": "tempo",
+  "level": 2,
+  "short": "Cut time: two half-note beats per bar",
+  "text": "Alla breve, written as a C with a vertical stroke, means 2/2 time: count two minim (half-note) beats per bar.",
+  "details": "The name comes from mensural notation, where the breve was the unit of the beat. In the Baroque, alla breve signalled the old sacred 'stile antico', with white notes and a brisk minim pulse, as in many fugues. Today 'cut time' tells performers to feel two beats instead of four, which makes the music flow faster. Marches and overture allegros are often in cut time.",
+  "lang": "Italian: 'by the breve'",
+  "examples": [
+   {
+    "synth": "form-fugue",
+    "listen": "A fugue like this might be written alla breve, counted in two broad beats."
+   }
+  ],
+  "related": [
+   "time-signature",
+   "simple-meter"
+  ],
+  "eras": [
+   "renaissance",
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "listesso-tempo",
+  "term": "L'istesso tempo",
+  "aka": [
+   "lo stesso tempo"
+  ],
+  "kind": "tempo",
+  "level": 3,
+  "short": "Same beat speed despite a new time signature",
+  "text": "L'istesso tempo means 'the same tempo': when the time signature changes, the beat keeps its speed.",
+  "details": "The mark appears where a piece moves, for example, from 2/4 to 6/8: the beat (a crotchet, then a dotted crotchet) stays the same length, so the pulse is unbroken while its subdivision changes from two to three. It avoids the confusion of whether the note values or the beats should stay constant.",
+  "lang": "Italian: 'the same tempo'",
+  "examples": [
+   {
+    "synth": "triplets",
+    "listen": "When duplets give way to triplets, the beat itself can keep the same speed, as l'istesso tempo requires."
+   }
+  ],
+  "related": [
+   "simple-meter",
+   "compound-meter",
+   "time-signature"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "pianissimo",
+  "term": "Pianissimo (pp)",
+  "aka": [
+   "pp",
+   "ppp"
+  ],
+  "kind": "dynamics",
+  "level": 1,
+  "short": "Very soft",
+  "text": "Pianissimo (pp) means very soft; ppp and beyond are softer still.",
+  "details": "Composers have pushed the scale of softness ever further: Verdi asked for pppp, and Tchaikovsky wrote pppppp for the bassoon in the first movement of his Pathétique Symphony. Soft playing is technically harder than loud playing, especially for winds and singers, and a true orchestral pianissimo is one of the most thrilling sounds in music.",
+  "lang": "Italian: 'very soft'",
+  "examples": [
+   {
+    "synth": "diminuendo",
+    "listen": "The music fades to pianissimo."
+   },
+   {
+    "composer": "schubert",
+    "work": "Symphony No. 8 in B minor, 'Unfinished'",
+    "catalog": "D. 759",
+    "movement": 1,
+    "listen": "Cellos and double basses alone begin a mysterious theme pianissimo."
+   }
+  ],
+  "related": [
+   "piano-dynamic",
+   "fortissimo",
+   "morendo"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "piano-dynamic",
+  "term": "Piano (p)",
+  "aka": [
+   "p"
+  ],
+  "kind": "dynamics",
+  "level": 1,
+  "short": "Soft",
+  "text": "Piano (p) means soft. The instrument's full name, pianoforte, means 'soft-loud'.",
+  "details": "Piano is the basic soft dynamic. One of the first pieces to print dynamics was Giovanni Gabrieli's 'Sonata pian' e forte' of 1597, which contrasts soft and loud passages for two instrumental choirs. The keyboard instrument invented by Cristofori around 1700 was called gravicembalo col piano e forte because, unlike the harpsichord, it could play soft and loud by touch.",
+  "lang": "Italian: 'soft'",
+  "examples": [
+   {
+    "synth": "terraced-dynamics",
+    "listen": "Listen for the soft blocks, the echo answers to the loud ones."
+   },
+   {
+    "composer": "haydn",
+    "work": "Symphony No. 94 in G major, 'Surprise'",
+    "catalog": "Hob. I:94",
+    "movement": 2,
+    "listen": "The theme is played piano, then repeated pianissimo before the surprise."
+   }
+  ],
+  "related": [
+   "forte",
+   "pianissimo",
+   "mezzo-piano"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "mezzo-piano",
+  "term": "Mezzo piano (mp)",
+  "aka": [
+   "mp"
+  ],
+  "kind": "dynamics",
+  "level": 1,
+  "short": "Moderately soft",
+  "text": "Mezzo piano (mp) means moderately soft, a little louder than piano.",
+  "details": "The 'mezzo' (half) dynamics fill the middle of the scale: mp is moderately soft and mf moderately loud. They became common in the late eighteenth and nineteenth centuries as composers wrote more detailed dynamics. In practice dynamics are relative: an mp in a Mahler symphony and an mp in a solo song mean different absolute volumes.",
+  "lang": "Italian: 'half soft'",
+  "examples": [
+   {
+    "synth": "crescendo",
+    "listen": "A crescendo passes through mezzo piano on its way from soft to loud."
+   }
+  ],
+  "related": [
+   "piano-dynamic",
+   "mezzo-forte"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "mezzo-forte",
+  "term": "Mezzo forte (mf)",
+  "aka": [
+   "mf"
+  ],
+  "kind": "dynamics",
+  "level": 1,
+  "short": "Moderately loud",
+  "text": "Mezzo forte (mf) means moderately loud, a little softer than forte.",
+  "details": "Mezzo forte is often treated as the 'normal' playing level. When a score gives no dynamic at all, players tend to start around mf. Like the other marks, it is relative to the instrument, the hall and the surrounding music.",
+  "lang": "Italian: 'half loud'",
+  "examples": [
+   {
+    "synth": "crescendo",
+    "listen": "The middle of this crescendo passes through mezzo forte."
+   }
+  ],
+  "related": [
+   "forte",
+   "mezzo-piano"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "forte",
+  "term": "Forte (f)",
+  "aka": [
+   "f"
+  ],
+  "kind": "dynamics",
+  "level": 1,
+  "short": "Loud",
+  "text": "Forte (f) means loud.",
+  "details": "Forte is the basic loud dynamic. In Baroque music, forte and piano were often the only two levels marked, alternating in blocks. The Classical orchestra made dramatic contrasts between forte and piano a central effect, and the nineteenth century extended the range up to fff and beyond.",
+  "lang": "Italian: 'strong, loud'",
+  "examples": [
+   {
+    "synth": "terraced-dynamics",
+    "listen": "Loud blocks alternate with soft echoes."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 3 in E-flat major, 'Eroica'",
+    "catalog": "Op. 55",
+    "movement": 1,
+    "listen": "Two loud hammer-blow chords open the symphony."
+   }
+  ],
+  "related": [
+   "piano-dynamic",
+   "fortissimo",
+   "sforzando"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "fortissimo",
+  "term": "Fortissimo (ff)",
+  "aka": [
+   "ff",
+   "fff"
+  ],
+  "kind": "dynamics",
+  "level": 1,
+  "short": "Very loud",
+  "text": "Fortissimo (ff) means very loud; fff and more are louder still.",
+  "details": "Fortissimo moments are structural events: a climax, an opening gesture, a final cadence. Beethoven's Fifth Symphony opens with its famous motif marked ff in strings and clarinets. Romantic and modern composers wrote fff and even ffff, as Tchaikovsky did in his Fourth and Sixth symphonies.",
+  "lang": "Italian: 'very loud'",
+  "examples": [
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 5 in C minor",
+    "catalog": "Op. 67",
+    "movement": 1,
+    "listen": "The four-note motif is hammered out fortissimo in unison."
+   },
+   {
+    "synth": "crescendo",
+    "listen": "The end of the crescendo reaches fortissimo."
+   }
+  ],
+  "related": [
+   "forte",
+   "pianissimo",
+   "crescendo"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "crescendo",
+  "term": "Crescendo",
+  "aka": [
+   "cresc.",
+   "hairpin"
+  ],
+  "kind": "dynamics",
+  "level": 1,
+  "short": "Gradually getting louder",
+  "text": "A crescendo (cresc., or an opening wedge-shaped 'hairpin') means gradually getting louder.",
+  "details": "The written crescendo became a sensation in the 1740s to 1770s with the Mannheim orchestra, whose long, disciplined swells (the 'Mannheim roller') astonished visitors. Rossini built whole overtures around repeated phrases that grow louder, the 'Rossini crescendo', and Ravel's Boléro is a single crescendo lasting about fifteen minutes. The two wedge-shaped signs for crescendo and diminuendo are called hairpins.",
+  "lang": "Italian: 'growing'",
+  "examples": [
+   {
+    "synth": "crescendo"
+   },
+   {
+    "synth": "mannheim-steamroller",
+    "listen": "A long Mannheim-style orchestral crescendo over a repeated bass."
+   },
+   {
+    "composer": "ravel",
+    "work": "Boléro",
+    "listen": "A snare drum begins the ostinato rhythm almost inaudibly; the whole piece is one long crescendo."
+   }
+  ],
+  "related": [
+   "diminuendo"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "diminuendo",
+  "term": "Diminuendo",
+  "aka": [
+   "decrescendo",
+   "dim.",
+   "decresc."
+  ],
+  "kind": "dynamics",
+  "level": 1,
+  "short": "Gradually getting softer",
+  "text": "Diminuendo (dim.) or decrescendo (decresc., or a closing wedge-shaped hairpin) means gradually getting softer.",
+  "details": "Diminuendo and decrescendo are synonyms. A diminuendo can close a phrase gently, fade a piece into silence, or follow a climax. When the fading suggests dying away completely, composers write morendo or perdendosi.",
+  "lang": "Italian: 'diminishing'",
+  "examples": [
+   {
+    "synth": "diminuendo"
+   }
+  ],
+  "related": [
+   "crescendo",
+   "morendo"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "sforzando",
+  "term": "Sforzando",
+  "aka": [
+   "sfz",
+   "sf",
+   "sforzato"
+  ],
+  "kind": "dynamics",
+  "level": 1,
+  "short": "A sudden strong accent on one note or chord",
+  "text": "Sforzando (sfz or sf) means a sudden, forceful accent on a single note or chord.",
+  "details": "Sforzando is relative to the surrounding dynamic: an sf in a piano passage is a sharp jolt, not necessarily very loud. Beethoven used sforzandos obsessively, often on weak beats, to create violent syncopations and rhythmic shocks; the first movement of the Eroica Symphony is full of them. Related marks are rinforzando (rfz, reinforcing a few notes) and fortepiano.",
+  "lang": "Italian: 'forcing'",
+  "examples": [
+   {
+    "synth": "sforzando"
+   },
+   {
+    "composer": "haydn",
+    "work": "Symphony No. 94 in G major, 'Surprise'",
+    "catalog": "Hob. I:94",
+    "movement": 2,
+    "listen": "After a quiet tune, the full orchestra suddenly crashes in with a loud chord at the end of the phrase."
+   }
+  ],
+  "related": [
+   "accent",
+   "fortepiano-dynamic",
+   "subito"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "fortepiano-dynamic",
+  "term": "Fortepiano (fp)",
+  "aka": [
+   "fp"
+  ],
+  "kind": "dynamics",
+  "level": 2,
+  "short": "Loud, then immediately soft",
+  "text": "Fortepiano (fp) means play loud and then drop at once to soft.",
+  "details": "An fp chord is struck strongly and its continuation is soft, an effect especially telling on sustaining instruments like strings and winds. Not to be confused with the fortepiano, the early piano. Beethoven's Pathétique Sonata opens with a C minor chord marked fp, and the Mannheim orchestra made the effect famous.",
+  "lang": "Italian: 'loud-soft'",
+  "examples": [
+   {
+    "synth": "fortepiano"
+   },
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 8 in C minor, 'Pathétique'",
+    "catalog": "Op. 13",
+    "movement": 1,
+    "listen": "The Grave introduction opens with a fortepiano C minor chord followed by soft dotted rhythms."
+   }
+  ],
+  "related": [
+   "sforzando",
+   "subito"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "subito",
+  "term": "Subito",
+  "aka": [
+   "subito piano",
+   "sub. p"
+  ],
+  "kind": "dynamics",
+  "level": 2,
+  "short": "Suddenly",
+  "text": "Subito means suddenly, as in subito piano (suddenly soft) or subito forte.",
+  "details": "Subito changes break the expectation that dynamics move gradually. Beethoven was famous for the subito piano: a crescendo builds and then, instead of the expected climax, the music drops suddenly to soft. Haydn's Surprise Symphony makes a joke of the opposite, a sudden fortissimo.",
+  "lang": "Italian: 'suddenly'",
+  "examples": [
+   {
+    "composer": "haydn",
+    "work": "Symphony No. 94 in G major, 'Surprise'",
+    "catalog": "Hob. I:94",
+    "movement": 2,
+    "listen": "The quiet theme is cut off by a sudden fortissimo chord."
+   },
+   {
+    "synth": "terraced-dynamics",
+    "listen": "Each change of level here is sudden, not gradual."
+   }
+  ],
+  "related": [
+   "sforzando",
+   "fortepiano-dynamic"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "morendo",
+  "term": "Morendo",
+  "aka": [
+   "perdendosi",
+   "smorzando"
+  ],
+  "kind": "dynamics",
+  "level": 2,
+  "short": "Dying away",
+  "text": "Morendo means dying away: the sound gradually fades, often slowing too.",
+  "details": "Morendo combines diminuendo with a sense of ending, often accompanied by a slackening of tempo. It is common at the ends of slow Romantic pieces. Similar words are perdendosi (losing itself), smorzando (extinguishing) and calando (dropping).",
+  "lang": "Italian: 'dying'",
+  "examples": [
+   {
+    "synth": "diminuendo",
+    "listen": "A fade like a morendo ending."
+   }
+  ],
+  "related": [
+   "diminuendo",
+   "pianissimo"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "terraced-dynamics",
+  "term": "Terraced dynamics",
+  "aka": [
+   "block dynamics",
+   "echo dynamics"
+  ],
+  "kind": "dynamics",
+  "level": 2,
+  "short": "Abrupt shifts between loud and soft levels",
+  "text": "Terraced dynamics move between loud and soft in sudden blocks rather than gradual swells, typical of Baroque music.",
+  "details": "The harpsichord and organ change volume by changing registers or manuals, which naturally produces steps rather than slopes, and the Baroque concerto grosso alternates the full orchestra (tutti) with a small solo group. Echo effects, a phrase repeated softly, were popular. Modern scholars warn that 'terraced' is only part of the story: Baroque singers and string players also shaped notes and phrases with gradual swells.",
+  "examples": [
+   {
+    "synth": "terraced-dynamics"
+   },
+   {
+    "composer": "g-gabrieli",
+    "work": "Sonata pian' e forte",
+    "listen": "One instrumental choir plays softly; later both choirs together play loud."
+   }
+  ],
+  "related": [
+   "forte",
+   "piano-dynamic",
+   "concerto-grosso",
+   "tutti"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "legato",
+  "term": "Legato",
+  "kind": "articulation",
+  "level": 1,
+  "short": "Smoothly connected, without gaps",
+  "text": "Legato means playing notes smoothly connected, with no silence between them.",
+  "details": "Legato is usually shown by a slur over the notes or by the word legato. Singers, string players (in one bow) and wind players (in one breath) achieve it naturally; pianists must join notes with careful fingering and pedal. Legato became the ideal of Romantic 'singing' playing; Baroque keyboard music, by contrast, used a more varied, articulated touch.",
+  "lang": "Italian: 'tied together'",
+  "examples": [
+   {
+    "synth": "legato"
+   },
+   {
+    "synth": "staccato-vs-legato",
+    "listen": "The first version is short and detached, the second smooth."
+   }
+  ],
+  "related": [
+   "staccato",
+   "slur",
+   "portato"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "staccato",
+  "term": "Staccato",
+  "kind": "articulation",
+  "level": 1,
+  "short": "Short and detached",
+  "text": "Staccato means notes played short and separated, shown by a dot above or below the note.",
+  "details": "A staccato note sounds for less than its written value, with a little silence after it. Staccato gives music lightness, humour or energy. Haydn's 'Clock' Symphony takes its name from the ticking staccato accompaniment of its slow movement. Shorter still is staccatissimo.",
+  "lang": "Italian: 'detached'",
+  "examples": [
+   {
+    "synth": "staccato"
+   },
+   {
+    "synth": "staccato-vs-legato"
+   },
+   {
+    "composer": "haydn",
+    "work": "Symphony No. 101 in D major, 'The Clock'",
+    "catalog": "Hob. I:101",
+    "movement": 2,
+    "listen": "Bassoons and plucked strings tick in short notes under the tune."
+   }
+  ],
+  "related": [
+   "legato",
+   "staccatissimo",
+   "spiccato"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "staccatissimo",
+  "term": "Staccatissimo",
+  "kind": "articulation",
+  "level": 2,
+  "short": "Extremely short and detached",
+  "text": "Staccatissimo, marked with a small wedge or vertical stroke, means very short, sharply detached notes.",
+  "details": "In eighteenth-century notation the stroke and the dot were often used interchangeably, so whether Mozart's strokes mean 'very short' or simply 'accented and detached' is debated by editors. In later music the wedge clearly means a crisper, more pointed staccato.",
+  "lang": "Italian: 'very detached'",
+  "examples": [
+   {
+    "synth": "staccato",
+    "listen": "Imagine these notes even shorter and sharper."
+   }
+  ],
+  "related": [
+   "staccato",
+   "marcato"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "tenuto",
+  "term": "Tenuto",
+  "aka": [
+   "ten."
+  ],
+  "kind": "articulation",
+  "level": 2,
+  "short": "Held for full value, slightly stressed",
+  "text": "Tenuto (a short line over the note) means hold the note for its full value, often with slight emphasis.",
+  "details": "Tenuto can mean several related things: sustain the note fully, lean on it a little, or even stretch it slightly in time. Combined with a staccato dot it produces portato. Romantic composers such as Brahms and Tchaikovsky use tenuto marks to shape expressive melodies.",
+  "lang": "Italian: 'held'",
+  "examples": [
+   {
+    "synth": "tenuto"
+   }
+  ],
+  "related": [
+   "portato",
+   "legato",
+   "accent"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "marcato",
+  "term": "Marcato",
+  "aka": [
+   "marcato accent"
+  ],
+  "kind": "articulation",
+  "level": 2,
+  "short": "Marked: strongly accented",
+  "text": "Marcato, shown by a small upward-pointing wedge, means each note is strongly accented and separated.",
+  "details": "Marcato is heavier than an ordinary accent and is often used for emphatic, march-like passages. As a word, marcato can also mean that a melody should stand out clearly from its accompaniment, as in 'il canto ben marcato'.",
+  "lang": "Italian: 'marked'",
+  "examples": [
+   {
+    "synth": "marcato"
+   }
+  ],
+  "related": [
+   "accent",
+   "sforzando",
+   "staccatissimo"
+  ],
+  "eras": [
+   "romantic",
+   "modern"
+  ]
+ },
+ {
+  "id": "accent",
+  "term": "Accent",
+  "kind": "articulation",
+  "level": 1,
+  "short": "Emphasis on a particular note",
+  "text": "An accent, a small sideways wedge over the note, means it is played with extra stress at its start.",
+  "details": "Accents give rhythm its shape. Metrical accents fall naturally on strong beats; written accents can reinforce them or contradict them to create syncopation. Stravinsky's Rite of Spring is famous for irregular accents that hammer on unpredictable beats in 'The Augurs of Spring'.",
+  "lang": "From Latin accentus",
+  "examples": [
+   {
+    "synth": "accent"
+   },
+   {
+    "composer": "stravinsky",
+    "work": "The Rite of Spring",
+    "movement": "The Augurs of Spring",
+    "listen": "A single stamping chord is repeated by the strings with violent accents on irregular beats."
+   }
+  ],
+  "related": [
+   "marcato",
+   "sforzando",
+   "syncopation"
+  ],
+  "eras": [
+   "classical",
+   "modern"
+  ]
+ },
+ {
+  "id": "portato",
+  "term": "Portato",
+  "aka": [
+   "louré",
+   "mezzo staccato"
+  ],
+  "kind": "articulation",
+  "level": 2,
+  "short": "Gently separated notes within a slur",
+  "text": "Portato (dots or tenuto lines under a slur) means notes slightly separated but still sustained, between legato and staccato.",
+  "details": "On string instruments portato is played with several gently pulsed notes in one bow, a technique also called louré. On keyboard it gives a speaking, sighing quality. Baroque composers sometimes used it to imitate the tremulant stop of the organ.",
+  "lang": "Italian: 'carried'",
+  "examples": [
+   {
+    "synth": "tenuto",
+    "listen": "Held notes like these, slightly separated under a slur, would be played portato."
+   }
+  ],
+  "related": [
+   "legato",
+   "staccato",
+   "tenuto"
+  ],
+  "eras": [
+   "baroque",
+   "romantic"
+  ]
+ },
+ {
+  "id": "slur",
+  "term": "Slur",
+  "kind": "articulation",
+  "level": 1,
+  "short": "Curved line joining different notes legato",
+  "text": "A slur is a curved line over or under notes of different pitch, meaning they are played legato.",
+  "details": "For strings a slur means the notes are played in one bow; for winds in one breath without tonguing; for singers on one syllable. A slur also shapes phrasing: the first note of a slurred group is often slightly stressed and the last one lightened. Do not confuse it with a tie, which joins two notes of the same pitch.",
+  "examples": [
+   {
+    "synth": "legato",
+    "listen": "Notes like these would be written under slurs."
+   }
+  ],
+  "related": [
+   "legato",
+   "tie",
+   "phrase"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "tie",
+  "term": "Tie",
+  "kind": "articulation",
+  "level": 1,
+  "short": "Curved line joining two same-pitch notes into one",
+  "text": "A tie is a curved line joining two notes of the same pitch, so that they sound as one note lasting both values.",
+  "details": "Ties let a note last across a bar line or create durations that cannot be written with a single note value. They are essential for syncopation and for suspensions in harmony, where a note is tied over into a new chord against which it becomes dissonant.",
+  "examples": [
+   {
+    "synth": "syncopation",
+    "listen": "Off-beat notes tied over the beat create syncopation."
+   },
+   {
+    "synth": "suspension",
+    "listen": "The suspended note is tied over from the previous chord."
+   }
+  ],
+  "related": [
+   "slur",
+   "syncopation",
+   "suspension"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "trill",
+  "term": "Trill",
+  "aka": [
+   "shake",
+   "tr"
+  ],
+  "kind": "ornament",
+  "level": 1,
+  "short": "Rapid alternation of a note with its upper neighbour",
+  "text": "A trill (tr) is a rapid alternation between a written note and the note a step above.",
+  "details": "Baroque trills usually start on the upper note, as C. P. E. Bach and other eighteenth-century writers explain, and work as an expressive dissonance at cadences. From the early nineteenth century, pianists such as Hummel recommended starting on the main note. Trills end concerto cadenzas and can become a texture of their own, as in Beethoven's late sonatas. Schubert's last sonata has a famous low, rumbling trill in its opening bars.",
+  "lang": "Italian trillo",
+  "examples": [
+   {
+    "synth": "trill"
+   },
+   {
+    "composer": "schubert",
+    "work": "Piano Sonata in B-flat major",
+    "catalog": "D. 960",
+    "movement": 1,
+    "listen": "After the calm opening theme, a quiet trill rumbles in the deep bass."
+   }
+  ],
+  "related": [
+   "mordent",
+   "turn",
+   "cadenza"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "mordent",
+  "term": "Mordent",
+  "aka": [
+   "Pralltriller",
+   "inverted mordent"
+  ],
+  "kind": "ornament",
+  "level": 2,
+  "short": "Quick alternation: main note, neighbour, main note",
+  "text": "A mordent is a quick ornament: the main note, the note below (or above) and back to the main note.",
+  "details": "In Baroque usage the mordent proper goes to the lower neighbour and is written with a short squiggle crossed by a vertical line; the version going to the upper neighbour is the inverted mordent or Pralltriller. Ornaments like this add bite to the beginning of a note. Bach's Toccata and Fugue in D minor famously opens with a mordent-like flourish on A.",
+  "lang": "Italian mordente: 'biting'",
+  "examples": [
+   {
+    "synth": "mordent"
+   },
+   {
+    "composer": "bach",
+    "work": "Toccata and Fugue in D minor",
+    "catalog": "BWV 565",
+    "movement": 1,
+    "listen": "The organ opens with a quick ornamented flourish on A, then a descending run."
+   }
+  ],
+  "related": [
+   "trill",
+   "turn",
+   "embellishment"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "turn",
+  "term": "Turn",
+  "aka": [
+   "gruppetto"
+  ],
+  "kind": "ornament",
+  "level": 2,
+  "short": "Four-note figure circling a note",
+  "text": "A turn (a sideways S) is a four-note figure: the note above, the main note, the note below, the main note.",
+  "details": "The turn, or gruppetto, decorates a note by circling around it. It is common in Baroque and Classical music and became a fingerprint of bel canto opera and of Wagner, whose melodies use the turn for intense yearning. An inverted turn starts from below.",
+  "examples": [
+   {
+    "synth": "turn"
+   }
+  ],
+  "related": [
+   "mordent",
+   "trill",
+   "embellishment"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "appoggiatura",
+  "term": "Appoggiatura",
+  "aka": [
+   "leaning note"
+  ],
+  "kind": "ornament",
+  "level": 2,
+  "short": "Leaning dissonant note on the beat, resolving by step",
+  "text": "An appoggiatura is a dissonant 'leaning' note that falls on the beat and then resolves by step to the harmony note.",
+  "details": "The appoggiatura takes time from the note it decorates and is stressed, which is why it sounds expressive, like a sigh. It can be written as a small grace note or fully in normal notes; as a harmonic event it is a non-chord tone approached by leap and resolved by step. Eighteenth-century singers added appoggiaturas in recitatives where the text stress required it, even when not written. Psychologists studying why music gives listeners 'chills' often point to appoggiaturas.",
+  "lang": "Italian appoggiare: 'to lean'",
+  "examples": [
+   {
+    "synth": "appoggiatura"
+   },
+   {
+    "synth": "appoggiatura-melodic",
+    "listen": "The ornament on its own: a leaning note resolving down by step."
+   }
+  ],
+  "related": [
+   "acciaccatura",
+   "suspension",
+   "dissonance",
+   "grace-note"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "acciaccatura",
+  "term": "Acciaccatura",
+  "aka": [
+   "crushed note"
+  ],
+  "kind": "ornament",
+  "level": 2,
+  "short": "Crushed grace note played as fast as possible",
+  "text": "An acciaccatura is a very quick grace note, written small with a slash through its stem, crushed in before the main note.",
+  "details": "Unlike the appoggiatura, the acciaccatura takes almost no time: it is a quick crunch. Domenico Scarlatti used actual 'crushed' dissonances in chords, and the term also once meant striking a dissonant note together with a chord and releasing it at once. In everyday use, a slashed small note means 'as short as possible'.",
+  "lang": "Italian: 'crushing'",
+  "examples": [
+   {
+    "synth": "acciaccatura"
+   }
+  ],
+  "related": [
+   "appoggiatura",
+   "grace-note"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "grace-note",
+  "term": "Grace note",
+  "aka": [
+   "grace"
+  ],
+  "kind": "ornament",
+  "level": 1,
+  "short": "Small ornamental note not counted in the bar",
+  "text": "A grace note is a small-printed ornamental note whose time is not counted in the bar.",
+  "details": "Grace notes include the acciaccatura (short, slashed) and the appoggiatura (longer, on the beat). They come from the tradition of improvised ornamentation: early composers wrote the basic notes and left the 'graces' to performers; later composers wrote them in small notes to control them.",
+  "examples": [
+   {
+    "synth": "acciaccatura",
+    "listen": "A quick grace note before the main note."
+   }
+  ],
+  "related": [
+   "acciaccatura",
+   "appoggiatura",
+   "embellishment"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "arpeggio",
+  "term": "Arpeggio",
+  "aka": [
+   "arpeggiation",
+   "broken chord",
+   "rolled chord"
+  ],
+  "kind": "ornament",
+  "level": 1,
+  "short": "Chord notes played one after another",
+  "text": "An arpeggio (or arpeggiation) plays the notes of a chord one after another instead of together, like a harp.",
+  "details": "Arpeggios can be an ornament (a rolled chord, shown by a wavy vertical line), an accompaniment (broken-chord patterns) or a melody. The Prelude in C major that opens Bach's Well-Tempered Clavier is built entirely from arpeggiated chords. Virtuoso études by Chopin and Liszt cover the keyboard with sweeping arpeggios.",
+  "lang": "Italian arpeggiare: 'to play the harp'",
+  "examples": [
+   {
+    "synth": "arpeggio"
+   },
+   {
+    "synth": "broken-chord",
+    "listen": "Broken chords as an accompaniment pattern."
+   },
+   {
+    "composer": "bach",
+    "work": "Prelude and Fugue in C major (Well-Tempered Clavier, Book 1)",
+    "catalog": "BWV 846",
+    "movement": 1,
+    "listen": "Each bar of the prelude spells out one chord as a rippling pattern."
+   }
+  ],
+  "related": [
+   "alberti-bass",
+   "triad"
+  ],
+  "eras": [
+   "baroque",
+   "romantic"
+  ]
+ },
+ {
+  "id": "glissando",
+  "term": "Glissando",
+  "aka": [
+   "gliss."
+  ],
+  "kind": "ornament",
+  "level": 1,
+  "short": "A continuous slide from one pitch to another",
+  "text": "A glissando (gliss.) is a slide from one note to another, either through all the notes in between or smoothly through every pitch.",
+  "details": "On a harp or piano a glissando sweeps across the strings or keys; on trombone, strings and voice it can be a continuous slide. Gershwin's Rhapsody in Blue opens with a clarinet trill and a long rising glissando, added in rehearsal by the clarinettist. Xenakis's Metastasis builds huge sound masses from dozens of string glissandi.",
+  "lang": "Italianised from French glisser: 'to slide'",
+  "examples": [
+   {
+    "synth": "glissando"
+   },
+   {
+    "composer": "gershwin",
+    "work": "Rhapsody in Blue",
+    "listen": "A clarinet trill leads into a famous long upward glissando."
+   }
+  ],
+  "related": [
+   "portamento"
+  ],
+  "eras": [
+   "romantic",
+   "modern"
+  ]
+ },
+ {
+  "id": "portamento",
+  "term": "Portamento",
+  "kind": "ornament",
+  "level": 2,
+  "short": "Expressive slide between two notes",
+  "text": "Portamento is an expressive slide between two notes, used by singers and string players.",
+  "details": "Portamento is subtler than a glissando: a quick slide that connects notes for expression. It was a normal part of singing and string playing in the nineteenth and early twentieth centuries, as early recordings show, and then fell out of fashion after about 1930. Historically informed performers of Romantic music have revived it.",
+  "lang": "Italian: 'carrying'",
+  "examples": [
+   {
+    "synth": "portamento"
+   }
+  ],
+  "related": [
+   "glissando",
+   "legato"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "embellishment",
+  "term": "Embellishment",
+  "aka": [
+   "ornamentation",
+   "ornament"
+  ],
+  "kind": "ornament",
+  "level": 1,
+  "short": "Decoration added to a melody",
+  "text": "Embellishment is any decoration added to a melody: trills, turns, runs and grace notes.",
+  "details": "In Baroque and early Classical music performers were expected to embellish, especially in slow movements and in the repeats of da capo arias, and treatises explained how. Chopin's melodies, influenced by bel canto opera, write out elaborate embellishments in tiny notes that flow like coloratura singing.",
+  "examples": [
+   {
+    "synth": "form-variations",
+    "start": 12,
+    "listen": "The first variation (0:12) decorates the theme with embellishments."
+   },
+   {
+    "composer": "chopin",
+    "work": "Nocturne in E-flat major",
+    "catalog": "Op. 9 No. 2",
+    "listen": "The melody is decorated with turns and ornamental runs from the start."
+   }
+  ],
+  "related": [
+   "trill",
+   "turn",
+   "mordent",
+   "da-capo-aria"
+  ],
+  "eras": [
+   "baroque",
+   "romantic"
+  ]
+ },
+ {
+  "id": "cadenza",
+  "term": "Cadenza",
+  "kind": "ornament",
+  "level": 1,
+  "short": "Solo virtuoso passage, originally improvised, near a movement's end",
+  "text": "A cadenza is a free, virtuosic solo passage, traditionally improvised, played near the end of a concerto movement or aria.",
+  "details": "In the Classical concerto the orchestra stops on a chord (the cadential six-four) marked with a fermata, and the soloist improvises on the movement's themes before ending with a trill on the dominant, when the orchestra returns. Mozart wrote down some cadenzas; Beethoven, in his Emperor Concerto, told the soloist not to add one ('non si fa una cadenza'). Many soloists today play cadenzas written by famous performers such as Joachim or Kreisler.",
+  "lang": "Italian: 'cadence'",
+  "examples": [
+   {
+    "composer": "beethoven",
+    "work": "Piano Concerto No. 5 in E-flat major, 'Emperor'",
+    "catalog": "Op. 73",
+    "movement": 1,
+    "listen": "The piano answers each orchestral chord with cadenza-like flourishes at the very start."
+   },
+   {
+    "composer": "vaughan-williams",
+    "work": "The Lark Ascending",
+    "listen": "The solo violin rises in a free, unbarred cadenza over a held chord."
+   }
+  ],
+  "related": [
+   "fermata",
+   "concerto",
+   "trill"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "pizzicato",
+  "term": "Pizzicato",
+  "aka": [
+   "pizz."
+  ],
+  "kind": "technique-strings",
+  "level": 1,
+  "short": "Plucking the strings with the fingers",
+  "text": "Pizzicato (pizz.) means plucking the strings with the fingers instead of using the bow.",
+  "details": "Monteverdi's Combattimento di Tancredi e Clorinda (1624) contains one of the earliest notated uses of pizzicato. Tchaikovsky wrote a whole scherzo for plucked strings in his Fourth Symphony, and Bartók invented the 'snap' pizzicato, where the string rebounds against the fingerboard. The instruction to return to the bow is 'arco'.",
+  "lang": "Italian: 'pinched, plucked'",
+  "examples": [
+   {
+    "synth": "pizzicato"
+   },
+   {
+    "composer": "vivaldi",
+    "work": "Violin Concerto in F minor, 'Winter' (The Four Seasons)",
+    "catalog": "RV 297",
+    "movement": 2,
+    "listen": "Largo: the violins pluck raindrops while the soloist sings above."
+   },
+   {
+    "composer": "tchaikovsky",
+    "work": "Symphony No. 4 in F minor",
+    "catalog": "Op. 36",
+    "movement": 3,
+    "listen": "Pizzicato ostinato: the whole string section plays plucked."
+   }
+  ],
+  "related": [
+   "arco",
+   "col-legno"
+  ],
+  "eras": [
+   "baroque",
+   "romantic"
+  ]
+ },
+ {
+  "id": "arco",
+  "term": "Arco",
+  "kind": "technique-strings",
+  "level": 1,
+  "short": "Play with the bow",
+  "text": "Arco means play with the bow, usually cancelling a previous pizzicato.",
+  "details": "Bowing is the normal way to play the violin family, so arco appears only after other techniques. The bow's speed, pressure and contact point change the sound enormously, and string players spend years learning bow control.",
+  "lang": "Italian: 'bow'",
+  "examples": [
+   {
+    "synth": "arco-vs-pizzicato",
+    "listen": "The same notes plucked and then bowed."
+   }
+  ],
+  "related": [
+   "pizzicato",
+   "col-legno",
+   "spiccato"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "col-legno",
+  "term": "Col legno",
+  "aka": [
+   "col legno battuto"
+  ],
+  "kind": "technique-strings",
+  "level": 2,
+  "short": "Playing with the wood of the bow",
+  "text": "Col legno means striking (battuto) or drawing (tratto) the strings with the wooden stick of the bow.",
+  "details": "Col legno produces a dry, clicking, skeletal sound. Berlioz used it in the witches' sabbath of the Symphonie fantastique (1830) to evoke dancing skeletons, and Holst's 'Mars' opens with violins and violas tapping the menacing five-beat rhythm col legno. Many players use a cheap bow for it to protect their good one.",
+  "lang": "Italian: 'with the wood'",
+  "examples": [
+   {
+    "composer": "holst",
+    "work": "The Planets",
+    "catalog": "Op. 32",
+    "movement": 1,
+    "listen": "Mars: strings tap a relentless five-beat rhythm with the wood of their bows."
+   }
+  ],
+  "related": [
+   "pizzicato",
+   "arco"
+  ],
+  "eras": [
+   "romantic",
+   "modern"
+  ]
+ },
+ {
+  "id": "sul-ponticello",
+  "term": "Sul ponticello",
+  "aka": [
+   "pont."
+  ],
+  "kind": "technique-strings",
+  "level": 3,
+  "short": "Bowing very close to the bridge for a glassy sound",
+  "text": "Sul ponticello means bowing near the bridge, producing a thin, glassy, eerie sound rich in high overtones.",
+  "details": "The technique suppresses the fundamental and brings out upper partials, giving a whistling, metallic colour. Often combined with tremolo for ghostly effects, it is common in twentieth-century string writing from Schoenberg and Bartók to horror-film scores.",
+  "lang": "Italian: 'on the little bridge'",
+  "examples": [],
+  "related": [
+   "sul-tasto",
+   "tremolo"
+  ],
+  "eras": [
+   "modern",
+   "postwar"
+  ]
+ },
+ {
+  "id": "sul-tasto",
+  "term": "Sul tasto",
+  "aka": [
+   "flautando",
+   "sulla tastiera"
+  ],
+  "kind": "technique-strings",
+  "level": 3,
+  "short": "Bowing over the fingerboard for a soft, veiled sound",
+  "text": "Sul tasto means bowing over the fingerboard, producing a soft, flute-like, veiled tone.",
+  "details": "Bowing farther from the bridge weakens the upper overtones, giving a hollow, dreamy sound, which is why the effect is also called flautando. Debussy and Ravel use it for misty colours.",
+  "lang": "Italian: 'on the fingerboard'",
+  "examples": [],
+  "related": [
+   "sul-ponticello"
+  ],
+  "eras": [
+   "romantic",
+   "modern"
+  ]
+ },
+ {
+  "id": "tremolo",
+  "term": "Tremolo",
+  "aka": [
+   "trem."
+  ],
+  "kind": "technique-strings",
+  "level": 1,
+  "short": "Rapid repetition of a note, or alternation of two",
+  "text": "Tremolo is the rapid repetition of a single note (bowed tremolo) or rapid alternation between two notes.",
+  "details": "Monteverdi introduced string tremolo in 1624 as part of his agitated 'stile concitato'. Romantic composers used shimmering tremolo for mystery and suspense: Bruckner's symphonies often open out of a pianissimo string tremolo, so commonly that it is called 'Bruckner's mist'. A timpani roll is a percussion tremolo.",
+  "lang": "Italian: 'trembling'",
+  "examples": [
+   {
+    "synth": "tremolo"
+   },
+   {
+    "composer": "bruckner",
+    "work": "Symphony No. 4 in E-flat major, 'Romantic'",
+    "catalog": "WAB 104",
+    "movement": 1,
+    "listen": "Over a hushed string tremolo, a solo horn calls."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 9 in D minor",
+    "catalog": "Op. 125",
+    "movement": 1,
+    "listen": "Out of quiet tremolo and bare fifths, fragments of the theme fall."
+   }
+  ],
+  "related": [
+   "vibrato",
+   "trill",
+   "sul-ponticello"
+  ],
+  "eras": [
+   "baroque",
+   "romantic"
+  ]
+ },
+ {
+  "id": "harmonics",
+  "term": "Harmonics",
+  "aka": [
+   "flageolet tones"
+  ],
+  "kind": "technique-strings",
+  "level": 2,
+  "short": "Flute-like high notes made by lightly touching the string",
+  "text": "Harmonics are high, pure, flute-like tones made by lightly touching a string at a node instead of pressing it down.",
+  "details": "Touching the string at half its length gives the octave, at a third the twelfth, and so on, isolating the overtones of the harmonic series. Natural harmonics use an open string; artificial harmonics stop the string with one finger and touch it lightly with another. Mahler's First Symphony begins with a sustained A in harmonics across the strings, a sound he likened to nature awakening.",
+  "examples": [
+   {
+    "composer": "mahler",
+    "work": "Symphony No. 1 in D major",
+    "movement": 1,
+    "listen": "A high shimmering A in string harmonics, with distant woodwind calls."
+   }
+  ],
+  "related": [
+   "harmonic-series",
+   "double-stop"
+  ],
+  "eras": [
+   "romantic",
+   "modern"
+  ]
+ },
+ {
+  "id": "double-stop",
+  "term": "Double stop",
+  "aka": [
+   "triple stop",
+   "multiple stop"
+  ],
+  "kind": "technique-strings",
+  "level": 2,
+  "short": "Playing two strings at once",
+  "text": "A double stop means playing two notes at once on two strings; triple and quadruple stops play chords.",
+  "details": "Double stops let a single string player create harmony and even counterpoint. Bach's sonatas and partitas for solo violin are full of chords; the great Chaconne in D minor opens with them. Because a bow can sustain only two strings at once, chords of three or four notes are broken quickly from the bottom up.",
+  "examples": [
+   {
+    "composer": "bach",
+    "work": "Partita No. 2 in D minor for solo violin",
+    "catalog": "BWV 1004",
+    "movement": 5,
+    "listen": "Chaconne: the violin opens with solemn chords on several strings."
+   },
+   {
+    "composer": "elgar",
+    "work": "Cello Concerto in E minor",
+    "catalog": "Op. 85",
+    "movement": 1,
+    "listen": "The cello opens with a declamatory phrase in rich chords."
+   }
+  ],
+  "related": [
+   "harmonics",
+   "chaconne"
+  ],
+  "eras": [
+   "baroque",
+   "romantic"
+  ]
+ },
+ {
+  "id": "spiccato",
+  "term": "Spiccato",
+  "aka": [
+   "sautillé",
+   "ricochet"
+  ],
+  "kind": "technique-strings",
+  "level": 3,
+  "short": "Bouncing the bow off the string for light detached notes",
+  "text": "Spiccato is a bowing in which the bow bounces lightly off the string, producing crisp, detached notes.",
+  "details": "Spiccato is used for fast, light staccato passages in Classical and Romantic string music. Related bowings include sautillé (a fast bounce from the bow's own spring) and ricochet (several notes in one throw of the bow). In contrast, détaché is separate strokes kept on the string.",
+  "lang": "Italian: 'separated'",
+  "examples": [
+   {
+    "synth": "staccato",
+    "listen": "Short detached notes like these would be played spiccato by strings."
+   }
+  ],
+  "related": [
+   "staccato",
+   "arco"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "con-sordino",
+  "term": "Con sordino",
+  "aka": [
+   "sordino",
+   "mute",
+   "senza sordino"
+  ],
+  "kind": "technique-strings",
+  "level": 2,
+  "short": "With mute",
+  "text": "Con sordino means play with a mute, which softens and veils the tone; senza sordino means remove it.",
+  "details": "String mutes clip onto the bridge; brass mutes go into the bell and can sound soft or harsh. Muted strings give the slow movement of Mozart's Piano Concerto No. 21 its dreamy colour, and Bartók's Music for Strings, Percussion and Celesta begins with muted violas. On Beethoven's piano, 'senza sordino' meant without dampers, with the pedal down.",
+  "lang": "Italian: 'with mute'",
+  "examples": [
+   {
+    "composer": "mozart",
+    "work": "Piano Concerto No. 21 in C major",
+    "catalog": "K. 467",
+    "movement": 2,
+    "listen": "Andante: muted violins sing over plucked basses."
+   },
+   {
+    "composer": "bartok",
+    "work": "Music for Strings, Percussion and Celesta",
+    "catalog": "Sz. 106",
+    "movement": 1,
+    "listen": "Muted violas quietly announce a winding chromatic fugue subject."
+   }
+  ],
+  "related": [
+   "damper-pedal",
+   "pizzicato"
+  ],
+  "eras": [
+   "classical",
+   "modern"
+  ]
+ },
+ {
+  "id": "vibrato",
+  "term": "Vibrato",
+  "kind": "technique-strings",
+  "level": 2,
+  "short": "Regular slight wavering of pitch for warmth",
+  "text": "Vibrato is a slight, regular wavering of pitch that adds warmth and intensity to a sustained note.",
+  "details": "String players rock the finger on the string; singers and wind players vary breath and throat. Eighteenth-century treatises, including Leopold Mozart's of 1756, treated vibrato as an occasional ornament. Continuous vibrato became standard for violinists only in the early twentieth century, with Fritz Kreisler a key influence, which is why historically informed performers use it sparingly in Baroque music.",
+  "lang": "Italian: 'vibrated'",
+  "examples": [
+   {
+    "synth": "inst-violin",
+    "listen": "Listen to the tone of the sustained notes."
+   }
+  ],
+  "related": [
+   "tremolo",
+   "historically-informed-performance"
+  ],
+  "eras": [
+   "romantic",
+   "modern"
+  ]
+ },
+ {
+  "id": "scordatura",
+  "term": "Scordatura",
+  "kind": "technique-strings",
+  "level": 3,
+  "short": "Retuning a string instrument's strings",
+  "text": "Scordatura is the retuning of a string instrument's strings to unusual pitches for special effects or chords.",
+  "details": "Biber's Rosary Sonatas (around 1676) use a different tuning in almost every sonata. In Saint-Saëns's Danse macabre the solo violin's E string is tuned down to E-flat so that Death's fiddle sounds the tritone A to E-flat on open strings, and in Mahler's Fourth Symphony the solo violin is tuned a tone higher to sound like a coarse country fiddle.",
+  "lang": "Italian: 'mistuning'",
+  "examples": [
+   {
+    "composer": "saint-saens",
+    "work": "Danse macabre",
+    "catalog": "Op. 40",
+    "listen": "After the harp strikes midnight, the solo violin plays the tritone on its retuned strings."
+   }
+  ],
+  "related": [
+   "tritone",
+   "double-stop"
+  ],
+  "eras": [
+   "baroque",
+   "romantic"
+  ]
+ },
+ {
+  "id": "damper-pedal",
+  "term": "Damper pedal",
+  "aka": [
+   "sustaining pedal",
+   "sustain pedal"
+  ],
+  "kind": "technique-keyboard",
+  "level": 1,
+  "short": "Right pedal lifting dampers to sustain notes",
+  "text": "The damper (sustaining) pedal is the right pedal of the piano; it lifts all the dampers so notes keep ringing.",
+  "details": "With the dampers raised, notes sustain after the keys are released and other strings vibrate in sympathy, giving the piano its resonant glow. Early Viennese pianos used a knee lever. Beethoven asked for the first movement of the Moonlight Sonata to be played 'senza sordino', meaning without dampers, keeping the pedal down. Chopin's and Debussy's music depends on subtle pedalling.",
+  "examples": [
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 14 in C-sharp minor, 'Moonlight'",
+    "catalog": "Op. 27 No. 2",
+    "movement": 1,
+    "listen": "Pedalled triplets create a misty, sustained haze."
+   }
+  ],
+  "related": [
+   "una-corda",
+   "con-sordino"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "una-corda",
+  "term": "Una corda",
+  "aka": [
+   "soft pedal",
+   "tre corde"
+  ],
+  "kind": "technique-keyboard",
+  "level": 2,
+  "short": "Soft pedal shifting the hammers to fewer strings",
+  "text": "Una corda ('one string') is the left, soft pedal, which shifts the hammers so they strike fewer strings.",
+  "details": "On Viennese pianos of Beethoven's time the action could shift so that each hammer struck one, two or three strings. Beethoven exploited this in the slow movement of his Fourth Piano Concerto and in the Sonata Op. 101. On modern grands the shift reduces three strings to two and changes the tone colour as well as the volume. 'Tre corde' cancels it.",
+  "lang": "Italian: 'one string'",
+  "examples": [],
+  "related": [
+   "damper-pedal"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "alberti-bass",
+  "term": "Alberti bass",
+  "kind": "technique-keyboard",
+  "level": 1,
+  "short": "Broken-chord accompaniment: low, high, middle, high",
+  "text": "An Alberti bass is a left-hand accompaniment that breaks chords into the pattern lowest, highest, middle, highest.",
+  "details": "Named after the Venetian Domenico Alberti (died in the 1740s), who used it constantly, the pattern keeps the harmony moving on keyboards whose tone fades quickly. It is a hallmark of the galant and Classical style, heard in countless sonatas by Mozart, Haydn and Clementi, most famously the opening of Mozart's Sonata in C major K. 545.",
+  "examples": [
+   {
+    "synth": "alberti-bass"
+   },
+   {
+    "composer": "mozart",
+    "work": "Piano Sonata No. 16 in C major",
+    "catalog": "K. 545",
+    "movement": 1,
+    "listen": "The left hand plays an Alberti bass under the simple tune from the first bar."
+   }
+  ],
+  "related": [
+   "arpeggio",
+   "galant"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "stride",
+  "term": "Stride",
+  "aka": [
+   "stride piano"
+  ],
+  "kind": "technique-keyboard",
+  "level": 3,
+  "short": "Left hand leaping between bass notes and chords",
+  "text": "Stride is a jazz piano style in which the left hand leaps between low bass notes on the strong beats and chords on the weak beats.",
+  "details": "Stride grew out of ragtime in Harlem in the 1910s and 1920s, with pianists like James P. Johnson, Fats Waller and Willie 'The Lion' Smith. Its oom-pah left hand derives from the march-like bass of ragtime, but with more swing and improvisation. Gershwin learned from these players and their influence is heard in his piano writing.",
+  "examples": [],
+  "related": [
+   "syncopation"
+  ],
+  "eras": [
+   "modern"
+  ]
+ },
+ {
+  "id": "hand-crossing",
+  "term": "Hand crossing",
+  "aka": [
+   "crossing hands"
+  ],
+  "kind": "technique-keyboard",
+  "level": 2,
+  "short": "One hand crossing over the other on the keyboard",
+  "text": "Hand crossing means one hand crosses over the other to play notes on the far side of the keyboard.",
+  "details": "Domenico Scarlatti made spectacular hand crossings a trademark of his sonatas. Bach used them in the Gigue of his Partita No. 1, and Romantic virtuosos such as Liszt turned them into visual theatre. On two-manual harpsichords crossings were easier because the hands could play on different keyboards.",
+  "examples": [
+   {
+    "composer": "bach",
+    "work": "Partita No. 1 in B-flat major",
+    "catalog": "BWV 825",
+    "movement": "Gigue",
+    "listen": "Gigue: the left hand repeatedly leaps over the right to play high and low notes."
+   }
+  ],
+  "related": [
+   "toccata"
+  ],
+  "eras": [
+   "baroque",
+   "romantic"
+  ]
+ },
+ {
+  "id": "prepared-piano",
+  "term": "Prepared piano",
+  "kind": "technique-keyboard",
+  "level": 2,
+  "short": "Piano with objects placed between the strings",
+  "text": "A prepared piano has screws, bolts, rubber or other objects placed between its strings, turning it into a percussion orchestra.",
+  "details": "John Cage invented the prepared piano in 1940 for a dance piece, Bacchanale, in Seattle, when there was no room for a percussion ensemble. His Sonatas and Interludes (1946–48) specify exactly which objects go where. Each key produces a different gong-, drum- or bell-like sound, often compared to a gamelan.",
+  "examples": [
+   {
+    "composer": "cage",
+    "work": "Sonatas and Interludes",
+    "movement": 1,
+    "listen": "Each key produces a muted, metallic or drum-like sound instead of a normal piano tone."
+   }
+  ],
+  "related": [
+   "cluster"
+  ],
+  "eras": [
+   "postwar"
+  ]
+ },
+ {
+  "id": "cluster",
+  "term": "Tone cluster",
+  "aka": [
+   "cluster chord"
+  ],
+  "kind": "technique-keyboard",
+  "level": 2,
+  "short": "Chord of many adjacent notes sounded together",
+  "text": "A tone cluster is a chord of many adjacent notes sounded together, played on piano with the fist, forearm or a board.",
+  "details": "Henry Cowell named the technique in the 1910s; Ives's Concord Sonata calls for a strip of wood to press down a cluster. After 1950 orchestral clusters became a sound world of their own: Penderecki's Threnody to the Victims of Hiroshima and Ligeti's Atmosphères are built from dense bands of adjacent pitches.",
+  "examples": [
+   {
+    "synth": "chord-cluster"
+   },
+   {
+    "composer": "penderecki",
+    "work": "Threnody to the Victims of Hiroshima",
+    "listen": "Strings enter at their highest possible pitches, forming a screaming band of sound."
+   },
+   {
+    "composer": "ligeti",
+    "work": "Atmosphères",
+    "listen": "A huge, soft cluster spread across the whole string and wind orchestra."
+   }
+  ],
+  "related": [
+   "quartal-harmony",
+   "prepared-piano"
+  ],
+  "eras": [
+   "modern",
+   "postwar"
+  ]
+ },
+ {
+  "id": "flutter-tonguing",
+  "term": "Flutter-tonguing",
+  "aka": [
+   "Flatterzunge",
+   "frullato"
+  ],
+  "kind": "technique-winds",
+  "level": 3,
+  "short": "Rolling an R while blowing a wind instrument",
+  "text": "Flutter-tonguing is a wind technique in which the player rolls an R (or gargles) while blowing, producing a buzzing, fluttering tone.",
+  "details": "Richard Strauss used flutter-tonguing in Don Quixote (1897) for the bleating of sheep, and Mahler, Schoenberg and later composers used it for menace or colour. It is notated with slashes through the note stem and the word 'flutt.' or 'Flatterzunge'.",
+  "examples": [],
+  "related": [
+   "tremolo",
+   "circular-breathing"
+  ],
+  "eras": [
+   "romantic",
+   "modern"
+  ]
+ },
+ {
+  "id": "circular-breathing",
+  "term": "Circular breathing",
+  "kind": "technique-winds",
+  "level": 3,
+  "short": "Breathing in through the nose while blowing out",
+  "text": "Circular breathing lets a wind player sustain sound indefinitely by breathing in through the nose while pushing air out from the cheeks.",
+  "details": "The technique is ancient: players of the didgeridoo, the Sardinian launeddas and many Asian oboes use it. In Western classical music it has been used by contemporary performers for unbroken lines and drones, and by some virtuosos for very long phrases.",
+  "examples": [],
+  "related": [
+   "drone",
+   "flutter-tonguing"
+  ],
+  "eras": [
+   "postwar",
+   "contemporary"
+  ]
+ },
+ {
+  "id": "coloratura",
+  "term": "Coloratura",
+  "aka": [
+   "coloratura soprano"
+  ],
+  "kind": "technique-voice",
+  "level": 2,
+  "short": "Florid, agile singing with runs and trills",
+  "text": "Coloratura is elaborate vocal ornamentation: fast runs, leaps and trills, and also the light, agile voice that sings it.",
+  "details": "Coloratura was central to Baroque and bel canto opera. The Queen of the Night's arias in Mozart's Magic Flute rise to a high F, and Lucia's mad scene in Donizetti's Lucia di Lammermoor duets with a flute. Delibes's 'Bell Song' from Lakmé opens with a wordless coloratura vocalise.",
+  "lang": "Italian: 'colouring'",
+  "examples": [
+   {
+    "composer": "delibes",
+    "work": "Lakmé",
+    "movement": "Bell Song",
+    "listen": "The soprano opens with a wordless, florid cadenza, almost unaccompanied."
+   }
+  ],
+  "related": [
+   "melisma",
+   "bel-canto",
+   "vocalise"
+  ],
+  "eras": [
+   "baroque",
+   "romantic"
+  ]
+ },
+ {
+  "id": "melisma",
+  "term": "Melisma",
+  "kind": "technique-voice",
+  "level": 1,
+  "short": "Many notes sung on a single syllable",
+  "text": "A melisma is a group of many notes sung on one syllable of text.",
+  "details": "Melismas go back to Gregorian chant, where the final 'a' of Alleluia could carry a long, jubilant melody (the jubilus). Baroque composers used them for word-painting and brilliance, as in Handel's choruses, and gospel and pop singers still use them. The opposite is syllabic setting.",
+  "lang": "Greek: 'song'",
+  "examples": [
+   {
+    "synth": "melisma"
+   },
+   {
+    "synth": "syllabic",
+    "listen": "For contrast: one note per syllable."
+   }
+  ],
+  "related": [
+   "syllabic",
+   "coloratura"
+  ],
+  "eras": [
+   "medieval",
+   "baroque"
+  ]
+ },
+ {
+  "id": "syllabic",
+  "term": "Syllabic",
+  "aka": [
+   "syllabic setting"
+  ],
+  "kind": "technique-voice",
+  "level": 1,
+  "short": "One note per syllable",
+  "text": "Syllabic text-setting gives each syllable of the text one note.",
+  "details": "Syllabic setting makes words easy to understand, which is why hymns, chorales, folk songs and many patter songs use it. The Council of Trent (1545–63) and Protestant reformers both favoured clear text-setting in church music. Neumatic setting, with two to four notes per syllable, lies between syllabic and melismatic.",
+  "examples": [
+   {
+    "synth": "syllabic"
+   },
+   {
+    "synth": "melisma",
+    "listen": "For contrast: many notes on one syllable."
+   }
+  ],
+  "related": [
+   "melisma",
+   "recitative",
+   "chorale"
+  ],
+  "eras": [
+   "medieval",
+   "renaissance"
+  ]
+ },
+ {
+  "id": "falsetto",
+  "term": "Falsetto",
+  "aka": [
+   "head voice"
+  ],
+  "kind": "technique-voice",
+  "level": 2,
+  "short": "Light, high male voice register above normal range",
+  "text": "Falsetto is the light, high vocal register above a man's normal chest voice.",
+  "details": "Falsetto uses only the edges of the vocal folds, giving a flute-like tone. Countertenors build on falsetto (or head voice) to sing alto parts, a tradition kept alive in English cathedral choirs. Yodelling switches rapidly between chest voice and falsetto.",
+  "lang": "Italian: 'false' (voice)",
+  "examples": [],
+  "related": [
+   "castrato"
+  ],
+  "eras": [
+   "renaissance",
+   "baroque"
+  ]
+ },
+ {
+  "id": "messa-di-voce",
+  "term": "Messa di voce",
+  "kind": "technique-voice",
+  "level": 3,
+  "short": "Swelling and fading on one sustained note",
+  "text": "Messa di voce is a sustained note that swells from soft to loud and back to soft, a classic test of vocal control.",
+  "details": "The messa di voce was a cornerstone of eighteenth- and nineteenth-century singing teaching and of bel canto. Castrati such as Farinelli were famed for long, perfectly controlled swells. Instrumentalists imitated it with the crescendo-diminuendo on long notes.",
+  "lang": "Italian: 'placing of the voice'",
+  "examples": [
+   {
+    "synth": "crescendo",
+    "listen": "A messa di voce adds a matching diminuendo after a swell like this."
+   }
+  ],
+  "related": [
+   "bel-canto",
+   "crescendo"
+  ],
+  "eras": [
+   "baroque",
+   "romantic"
+  ]
+ },
+ {
+  "id": "sprechstimme",
+  "term": "Sprechstimme",
+  "aka": [
+   "Sprechgesang",
+   "speech-song"
+  ],
+  "kind": "technique-voice",
+  "level": 3,
+  "short": "Half-sung, half-spoken vocal delivery",
+  "text": "Sprechstimme is a vocal style between speech and song: the singer touches the notated pitch and lets it slide away.",
+  "details": "Schoenberg made Sprechstimme famous in Pierrot lunaire (1912), where notes with crosses on their stems are 'spoken' in rhythm and approximate pitch. Humperdinck had used notated speech-song earlier, and Berg used it in Wozzeck and Lulu. Performers still debate how much pitch to keep.",
+  "lang": "German: 'speaking voice'",
+  "examples": [
+   {
+    "composer": "schoenberg",
+    "work": "Pierrot lunaire",
+    "catalog": "Op. 21",
+    "movement": 1,
+    "listen": "Mondestrunken: the reciter half-speaks, half-sings over piano, flute and violin."
+   }
+  ],
+  "related": [
+   "expressionism",
+   "atonality"
+  ],
+  "eras": [
+   "modern"
+  ]
+ },
+ {
+  "id": "vocalise",
+  "term": "Vocalise",
+  "kind": "technique-voice",
+  "level": 2,
+  "short": "Wordless singing on a vowel",
+  "text": "A vocalise is a piece or passage sung without words, on a vowel.",
+  "details": "Vocalises began as singing exercises and became concert pieces. Rachmaninoff's Vocalise (1915) is a wordless song for soprano and piano; Villa-Lobos's Bachianas Brasileiras No. 5 opens its Aria with a soprano vocalise over eight cellos; Debussy and Ravel used wordless choirs as orchestral colours.",
+  "lang": "French: 'vocal exercise'",
+  "examples": [
+   {
+    "composer": "rachmaninoff",
+    "work": "Vocalise",
+    "catalog": "Op. 34 No. 14",
+    "listen": "A long, wordless melody unfolds over a gentle piano accompaniment."
+   },
+   {
+    "composer": "villa-lobos",
+    "work": "Bachianas Brasileiras No. 5",
+    "movement": 1,
+    "listen": "Aria: after a plucked introduction, the soprano sings a wordless melody over the cellos."
+   }
+  ],
+  "related": [
+   "melisma",
+   "coloratura"
+  ],
+  "eras": [
+   "romantic",
+   "modern"
+  ]
+ },
+ {
+  "id": "castrato",
+  "term": "Castrato",
+  "kind": "technique-voice",
+  "level": 2,
+  "short": "Male singer castrated before puberty to keep a high voice",
+  "text": "A castrato was a male singer castrated before puberty, keeping a high voice with an adult's power and lungs.",
+  "details": "Castrati dominated Italian opera seria in the seventeenth and eighteenth centuries: Farinelli, Senesino and Caffarelli were celebrities, and Handel wrote many heroic roles for them. The practice declined in the nineteenth century; the last known castrato, Alessandro Moreschi of the Sistine Chapel, made recordings in 1902–04. Today their roles are sung by countertenors or mezzo-sopranos.",
+  "lang": "Italian: 'castrated'",
+  "examples": [
+   {
+    "composer": "handel",
+    "work": "Serse",
+    "catalog": "HWV 40",
+    "movement": "Ombra mai fù",
+    "listen": "This aria was written for the castrato Caffarelli; it is sung today by countertenors or mezzos."
+   }
+  ],
+  "related": [
+   "opera-seria",
+   "falsetto",
+   "bel-canto"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "motif",
+  "term": "Motif",
+  "aka": [
+   "motive"
+  ],
+  "kind": "melody",
+  "level": 1,
+  "short": "Short recognisable musical idea used as a building block",
+  "text": "A motif is the smallest recognisable musical idea, a few notes with a distinctive rhythm or shape, that a composer repeats and develops.",
+  "details": "Motifs are the cells from which larger themes and whole movements grow. The four-note 'short-short-short-long' of Beethoven's Fifth Symphony is the most famous example: it saturates the first movement and returns in later ones. Developing a motif means fragmenting, transposing, inverting or reharmonising it. Shostakovich signed many works with his DSCH motif (D, E-flat, C, B in German notation).",
+  "lang": "French motif, from Latin motivus: 'moving'",
+  "examples": [
+   {
+    "synth": "motif-development",
+    "listen": "A short motif is fragmented and transformed."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 5 in C minor",
+    "catalog": "Op. 67",
+    "movement": 1,
+    "listen": "The short-short-short-long motif opens the work and is passed through the whole orchestra."
+   }
+  ],
+  "related": [
+   "theme",
+   "sequence",
+   "development",
+   "leitmotif"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "theme",
+  "term": "Theme",
+  "kind": "melody",
+  "level": 1,
+  "short": "Main musical idea of a piece or section",
+  "text": "A theme is a principal melody or musical idea on which a piece or section is built.",
+  "details": "Themes are longer and more complete than motifs, usually a phrase or a period. Sonata form presents and contrasts themes (first and second subjects); a theme and variations takes one theme through a series of transformations; a fugue is built on a theme called the subject. Haydn's 'Emperor' Quartet uses his own hymn tune as the theme of its slow movement's variations.",
+  "lang": "Greek: 'something laid down'",
+  "examples": [
+   {
+    "composer": "haydn",
+    "work": "String Quartet in C major, 'Emperor'",
+    "catalog": "Op. 76 No. 3",
+    "movement": 2,
+    "listen": "The first violin plays Haydn's hymn tune, the theme of the variations that follow."
+   },
+   {
+    "synth": "form-variations",
+    "end": 12,
+    "listen": "The theme is stated at the start."
+   }
+  ],
+  "related": [
+   "motif",
+   "theme-and-variations",
+   "first-subject"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "phrase",
+  "term": "Phrase",
+  "kind": "melody",
+  "level": 1,
+  "short": "A musical sentence ending with a cadence",
+  "text": "A phrase is a unit of melody that makes musical sense on its own, like a sentence, usually ending with a cadence.",
+  "details": "Classical phrases are often four bars long and pair up into larger units. Phrasing, the way a performer shapes and separates phrases, is like breathing in speech. Singers and wind players phrase naturally with the breath; pianists and string players must imagine it.",
+  "lang": "Greek: 'expression, way of speaking'",
+  "examples": [
+   {
+    "synth": "cadence-imperfect",
+    "listen": "A short phrase that ends on an open, questioning cadence."
+   },
+   {
+    "composer": "mozart",
+    "work": "Eine kleine Nachtmusik",
+    "catalog": "K. 525",
+    "movement": 1,
+    "listen": "Two contrasting phrases: a bold unison rising figure answered by a graceful falling one."
+   }
+  ],
+  "related": [
+   "period",
+   "cadence",
+   "slur"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "period",
+  "term": "Period",
+  "aka": [
+   "antecedent and consequent",
+   "antecedent",
+   "consequent"
+  ],
+  "kind": "melody",
+  "level": 2,
+  "short": "Antecedent and consequent phrases forming a unit",
+  "text": "A period is a pair of phrases: an antecedent ending on a weak cadence, answered by a consequent ending on a strong one.",
+  "details": "The antecedent and consequent work like question and answer. In a parallel period both phrases begin alike; the antecedent ends on an imperfect (half) cadence and the consequent on a perfect cadence in the tonic or a new key. The theme of the first movement of Mozart's Sonata in A major K. 331 is a classic example of this balanced, symmetrical construction, which is typical of the Classical style.",
+  "lang": "Greek: 'circuit'",
+  "examples": [
+   {
+    "synth": "cadence-imperfect",
+    "listen": "The antecedent of a period ends with a half cadence like this."
+   },
+   {
+    "synth": "cadence-perfect",
+    "listen": "The consequent closes with a perfect cadence."
+   },
+   {
+    "composer": "mozart",
+    "work": "Piano Sonata No. 11 in A major",
+    "catalog": "K. 331",
+    "movement": 1,
+    "listen": "The theme: a four-bar question answered by a four-bar reply."
+   }
+  ],
+  "related": [
+   "phrase",
+   "imperfect-cadence",
+   "perfect-cadence"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "sequence",
+  "term": "Sequence",
+  "aka": [
+   "Rosalia"
+  ],
+  "kind": "melody",
+  "level": 2,
+  "short": "A pattern repeated at successively higher or lower pitches",
+  "text": "A sequence repeats a melodic or harmonic pattern several times, each time starting on a higher or lower step.",
+  "details": "Sequences drive Baroque music forward: Vivaldi and Corelli spin out passages through chains of sequences, often following the circle of fifths. Rising sequences build tension; falling ones release it. Eighteenth-century Germans mocked overused rising-step sequences as 'Rosalia' (after a popular Italian song) or 'cobbler's patches'.",
+  "lang": "Latin sequentia: 'following'",
+  "examples": [
+   {
+    "synth": "sequence"
+   },
+   {
+    "synth": "melodic-sequence",
+    "listen": "A melodic figure repeated step by step."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 21 in C major, 'Waldstein'",
+    "catalog": "Op. 53",
+    "movement": 1,
+    "listen": "The quiet pulsing opening phrase is immediately repeated one step lower."
+   }
+  ],
+  "related": [
+   "circle-of-fifths",
+   "motif",
+   "episode"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "inversion",
+  "term": "Inversion (melodic)",
+  "aka": [
+   "mirror"
+  ],
+  "kind": "melody",
+  "level": 2,
+  "short": "A melody turned upside down",
+  "text": "Melodic inversion turns a melody upside down: every rising interval falls by the same amount and vice versa.",
+  "details": "Inversion is a classic contrapuntal device. Fugues often present their subject in inversion; Bach's Art of Fugue contains mirror fugues that can be played in inverted form. In twelve-tone music inversion is one of the four basic forms of the row. Rachmaninoff's famous 18th variation in the Rhapsody on a Theme of Paganini is Paganini's theme inverted and slowed down. Not to be confused with the inversion of a chord.",
+  "examples": [
+   {
+    "synth": "inversion"
+   },
+   {
+    "composer": "rachmaninoff",
+    "work": "Rhapsody on a Theme of Paganini",
+    "catalog": "Op. 43",
+    "movement": "Variation 18",
+    "listen": "The lyrical D-flat major tune is Paganini's theme turned upside down."
+   }
+  ],
+  "related": [
+   "retrograde",
+   "augmentation",
+   "twelve-tone-row",
+   "chord-inversion"
+  ],
+  "eras": [
+   "baroque",
+   "modern"
+  ]
+ },
+ {
+  "id": "retrograde",
+  "term": "Retrograde",
+  "aka": [
+   "cancrizans",
+   "crab"
+  ],
+  "kind": "melody",
+  "level": 2,
+  "short": "A melody played backwards",
+  "text": "Retrograde means playing a melody backwards, from its last note to its first.",
+  "details": "Retrograde is hard to hear but has fascinated composers for centuries. Machaut's rondeau 'Ma fin est mon commencement' ('my end is my beginning') makes one voice the other backwards; Bach's Musical Offering contains a crab canon; Haydn's Symphony No. 47 has a minuet whose second half is the first half backwards. In serial music the retrograde and retrograde inversion are basic row forms.",
+  "lang": "Latin: 'going backwards'",
+  "examples": [
+   {
+    "synth": "retrograde"
+   },
+   {
+    "synth": "twelve-tone-row",
+    "listen": "The row is played forwards, inverted, backwards and inverted backwards."
+   }
+  ],
+  "related": [
+   "inversion",
+   "canon",
+   "twelve-tone-row"
+  ],
+  "eras": [
+   "medieval",
+   "baroque",
+   "modern"
+  ]
+ },
+ {
+  "id": "augmentation",
+  "term": "Augmentation",
+  "kind": "melody",
+  "level": 2,
+  "short": "A theme in longer note values",
+  "text": "Augmentation presents a theme in longer note values, usually doubled, so it sounds slower and grander.",
+  "details": "In fugues an augmented subject often appears near the end as a climax, sometimes in the bass under other entries. Bach's Art of Fugue has a counterpoint 'per augmentationem et diminutionem' combining the subject at several speeds. Romantic composers used augmentation for apotheoses: a theme returns broadly in the brass at the end.",
+  "lang": "Latin: 'increase'",
+  "examples": [
+   {
+    "synth": "augmentation"
+   }
+  ],
+  "related": [
+   "diminution",
+   "fugue",
+   "stretto"
+  ],
+  "eras": [
+   "baroque",
+   "romantic"
+  ]
+ },
+ {
+  "id": "diminution",
+  "term": "Diminution",
+  "kind": "melody",
+  "level": 2,
+  "short": "A theme in shorter note values",
+  "text": "Diminution presents a theme in shorter note values, usually halved, so it sounds faster.",
+  "details": "Diminution is the opposite of augmentation and appears in fugues and canons. In Renaissance and Baroque practice, 'diminutions' also meant improvised ornamentation that fills long notes with faster ones, and treatises taught how to 'divide' a melody.",
+  "lang": "Latin: 'decrease'",
+  "examples": [
+   {
+    "synth": "diminution"
+   }
+  ],
+  "related": [
+   "augmentation",
+   "embellishment"
+  ],
+  "eras": [
+   "renaissance",
+   "baroque"
+  ]
+ },
+ {
+  "id": "syncopation",
+  "term": "Syncopation",
+  "kind": "rhythm",
+  "level": 1,
+  "short": "Accents on weak beats or off-beats",
+  "text": "Syncopation shifts the accent onto weak beats or between beats, against the expected pulse.",
+  "details": "Syncopation creates tension and drive. It is achieved by ties over strong beats, accents on weak beats or rests on strong beats. It is essential to ragtime and jazz but is everywhere in classical music: Mozart's Symphony No. 25 and Piano Concerto No. 20 both open with restless syncopated strings, and Beethoven loved accents on weak beats.",
+  "lang": "Greek: 'cutting off'",
+  "examples": [
+   {
+    "synth": "syncopation"
+   },
+   {
+    "composer": "mozart",
+    "work": "Symphony No. 25 in G minor",
+    "catalog": "K. 183",
+    "movement": 1,
+    "listen": "The strings play agitated syncopated repeated notes from the first bar."
+   },
+   {
+    "composer": "mozart",
+    "work": "Piano Concerto No. 20 in D minor",
+    "catalog": "K. 466",
+    "movement": 1,
+    "listen": "Low strings open with muttering syncopations, off the beat."
+   }
+  ],
+  "related": [
+   "accent",
+   "hemiola",
+   "tie"
+  ],
+  "eras": [
+   "classical",
+   "modern"
+  ]
+ },
+ {
+  "id": "hemiola",
+  "term": "Hemiola",
+  "kind": "rhythm",
+  "level": 3,
+  "short": "Two bars of three felt as three of two",
+  "text": "Hemiola is a rhythmic shift in which two bars in triple time are articulated as three bars in duple time (3:2).",
+  "details": "The word means 'one and a half' in Greek, the ratio 3:2. Hemiolas are a standard way of slowing into a cadence in Baroque minuets, courantes and sarabandes, where two bars of 3/4 suddenly feel like one bar of 3/2. Brahms loved hemiola and metric ambiguity, as in the opening of his Third Symphony; Bernstein's 'America' from West Side Story alternates 6/8 and 3/4.",
+  "lang": "Greek: 'one and a half'",
+  "examples": [
+   {
+    "synth": "hemiola"
+   },
+   {
+    "composer": "brahms",
+    "work": "Symphony No. 3 in F major",
+    "catalog": "Op. 90",
+    "movement": 1,
+    "listen": "The sweeping first theme cuts across the 6/4 bar lines."
+   }
+  ],
+  "related": [
+   "syncopation",
+   "polyrhythm",
+   "compound-meter"
+  ],
+  "eras": [
+   "renaissance",
+   "baroque",
+   "romantic"
+  ]
+ },
+ {
+  "id": "dotted-rhythm",
+  "term": "Dotted rhythm",
+  "kind": "rhythm",
+  "level": 1,
+  "short": "Long-short pattern made with dotted notes",
+  "text": "A dotted rhythm pairs a long dotted note with a short one, giving a jagged, springy long-short pattern.",
+  "details": "A dot adds half the note's value. Dotted rhythms are typical of marches and of the French overture, whose slow opening section is grand and stately with sharp dotted figures; Baroque players often over-dotted them for extra majesty. Handel's Messiah overture is a fine example.",
+  "examples": [
+   {
+    "synth": "dotted-rhythm"
+   },
+   {
+    "composer": "handel",
+    "work": "Messiah",
+    "catalog": "HWV 56",
+    "movement": "Overture",
+    "listen": "The Grave opening moves in stately dotted rhythms in the French style."
+   }
+  ],
+  "related": [],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "triplet",
+  "term": "Triplet",
+  "aka": [
+   "tuplet"
+  ],
+  "kind": "rhythm",
+  "level": 1,
+  "short": "Three notes in the time of two",
+  "text": "A triplet fits three equal notes into the time normally taken by two of the same kind.",
+  "details": "Triplets are written with a small 3 over the group. They can give a smooth, rolling feel, as in the first movement of Beethoven's Moonlight Sonata, or a galloping urgency, as in the piano part of Schubert's Erlkönig. Other irregular groups (quintuplets, sextuplets) are called tuplets.",
+  "examples": [
+   {
+    "synth": "triplets"
+   },
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 14 in C-sharp minor, 'Moonlight'",
+    "catalog": "Op. 27 No. 2",
+    "movement": 1,
+    "listen": "Steady triplets roll throughout under the melody."
+   },
+   {
+    "composer": "schubert",
+    "work": "Erlkönig",
+    "catalog": "D. 328",
+    "listen": "The piano hammers galloping triplet octaves."
+   }
+  ],
+  "related": [
+   "polyrhythm",
+   "compound-meter"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "polyrhythm",
+  "term": "Polyrhythm",
+  "aka": [
+   "cross-rhythm"
+  ],
+  "kind": "rhythm",
+  "level": 3,
+  "short": "Two or more conflicting rhythms at once",
+  "text": "Polyrhythm is the simultaneous use of two or more conflicting rhythmic divisions, such as three against two.",
+  "details": "Three against two and four against three are common in Romantic piano music: Chopin's Fantaisie-Impromptu sets fast groups of four in the right hand against six in the left. Polyrhythm is fundamental to much West and Central African music, and twentieth-century composers like Ives, Nancarrow, Ligeti and Carter built complex layers of different speeds.",
+  "lang": "Greek: 'many rhythms'",
+  "examples": [
+   {
+    "synth": "polyrhythm",
+    "listen": "Three against two."
+   },
+   {
+    "composer": "chopin",
+    "work": "Fantaisie-Impromptu in C-sharp minor",
+    "catalog": "Op. 66",
+    "listen": "The right hand's fast fours run against the left hand's rolling sixes."
+   }
+  ],
+  "related": [
+   "hemiola",
+   "triplet",
+   "syncopation"
+  ],
+  "eras": [
+   "romantic",
+   "modern"
+  ]
+ },
+ {
+  "id": "ostinato",
+  "term": "Ostinato",
+  "aka": [
+   "basso ostinato"
+  ],
+  "kind": "rhythm",
+  "level": 1,
+  "short": "A pattern repeated persistently",
+  "text": "An ostinato is a short musical pattern, melodic or rhythmic, repeated persistently throughout a passage.",
+  "details": "Ostinatos give music hypnotic power and unity. A repeating bass is called a ground bass (basso ostinato). Ravel's Boléro repeats the same snare-drum rhythm for the whole piece; Holst's 'Mars' hammers a five-beat ostinato; Orff's 'O Fortuna' and minimalist music depend on repeated patterns.",
+  "lang": "Italian: 'obstinate'",
+  "examples": [
+   {
+    "synth": "ostinato"
+   },
+   {
+    "composer": "holst",
+    "work": "The Planets",
+    "catalog": "Op. 32",
+    "movement": 1,
+    "listen": "Mars: a relentless rhythm in 5/4 repeats in the strings and timpani."
+   },
+   {
+    "composer": "ravel",
+    "work": "Boléro",
+    "listen": "The snare drum's rhythm repeats unchanged from the first bar."
+   }
+  ],
+  "related": [
+   "ground-bass",
+   "minimalism"
+  ],
+  "eras": [
+   "baroque",
+   "modern"
+  ]
+ },
+ {
+  "id": "simple-meter",
+  "term": "Simple meter",
+  "aka": [
+   "simple time",
+   "duple",
+   "triple",
+   "quadruple"
+  ],
+  "kind": "rhythm",
+  "level": 1,
+  "short": "Beats divide into two equal parts",
+  "text": "In simple meter each beat divides naturally into two: 2/4, 3/4 and 4/4 are simple meters.",
+  "details": "The top number of a simple time signature gives the number of beats (two, three or four) and the bottom gives the beat unit. Marches are typically in simple duple time, waltzes and minuets in simple triple, and much music in simple quadruple, often called common time.",
+  "examples": [
+   {
+    "composer": "mozart",
+    "work": "Eine kleine Nachtmusik",
+    "catalog": "K. 525",
+    "movement": 1,
+    "listen": "A clear four beats to the bar, each dividing into two."
+   },
+   {
+    "synth": "form-minuet-trio",
+    "listen": "A minuet counts in simple triple time: three beats in a bar."
+   }
+  ],
+  "related": [
+   "compound-meter",
+   "time-signature"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "compound-meter",
+  "term": "Compound meter",
+  "aka": [
+   "compound time"
+  ],
+  "kind": "rhythm",
+  "level": 1,
+  "short": "Beats divide into three equal parts",
+  "text": "In compound meter each beat divides into three: 6/8, 9/8 and 12/8 are compound meters.",
+  "details": "6/8 has two dotted-crotchet beats, each of three quavers, giving a lilting, rocking feel typical of jigs, barcarolles and pastorales. The 'Pastoral Symphony' in Handel's Messiah and the many 12/8 sicilianos of the Baroque use compound time. The first movement of Mozart's A major Sonata K. 331 opens with a gentle theme in 6/8.",
+  "examples": [
+   {
+    "composer": "mozart",
+    "work": "Piano Sonata No. 11 in A major",
+    "catalog": "K. 331",
+    "movement": 1,
+    "listen": "The theme sways in 6/8, two beats each divided into three."
+   },
+   {
+    "synth": "triplets",
+    "listen": "Groups of three like those inside a compound beat."
+   }
+  ],
+  "related": [
+   "simple-meter",
+   "triplet",
+   "time-signature"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "anacrusis",
+  "term": "Anacrusis",
+  "aka": [
+   "upbeat",
+   "pickup"
+  ],
+  "kind": "rhythm",
+  "level": 1,
+  "short": "Upbeat note or notes before the first strong beat",
+  "text": "An anacrusis (upbeat, pickup) is one or more notes that come before the first full bar, leading into the first downbeat.",
+  "details": "Many melodies begin with an upbeat because speech often starts on unstressed syllables. When a piece begins with an anacrusis, the final bar is often shortened to balance it. The theme of Mozart's Symphony No. 40 enters on a short upbeat figure.",
+  "lang": "Greek: 'pushing back'",
+  "examples": [
+   {
+    "composer": "mozart",
+    "work": "Symphony No. 40 in G minor",
+    "catalog": "K. 550",
+    "movement": 1,
+    "listen": "After a bar of viola accompaniment, the violins' theme begins with a short upbeat figure."
+   }
+  ],
+  "related": [
+   "phrase",
+   "simple-meter"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "isorhythm",
+  "term": "Isorhythm",
+  "aka": [
+   "talea",
+   "color"
+  ],
+  "kind": "rhythm",
+  "level": 3,
+  "short": "Repeating rhythmic pattern combined with a repeating pitch series",
+  "text": "Isorhythm is a medieval technique in which a repeating rhythmic pattern (talea) is combined with a repeating series of pitches (color) of a different length.",
+  "details": "Typical of the fourteenth-century Ars nova motet, isorhythm was used by Philippe de Vitry and Guillaume de Machaut, usually in the tenor voice built on a chant fragment, and survived into the fifteenth century in ceremonial motets such as Dufay's 'Nuper rosarum flores' for the consecration of Florence Cathedral in 1436. The term itself was coined by a modern scholar, Friedrich Ludwig, around 1904.",
+  "lang": "Greek: 'equal rhythm'",
+  "examples": [
+   {
+    "composer": "machaut",
+    "work": "Messe de Nostre Dame",
+    "movement": 1,
+    "listen": "Kyrie: the lowest voices repeat a fixed rhythmic pattern under the florid upper voices."
+   }
+  ],
+  "related": [
+   "cantus-firmus",
+   "motet"
+  ],
+  "eras": [
+   "medieval"
+  ]
+ },
+ {
+  "id": "interval",
+  "term": "Interval",
+  "kind": "melody",
+  "level": 1,
+  "short": "The distance between two pitches",
+  "text": "An interval is the distance between two notes, named by counting letter names (a third, a fifth) and qualified as major, minor, perfect, augmented or diminished.",
+  "details": "Intervals are the atoms of melody and harmony. Perfect intervals (unison, fourth, fifth, octave) were the consonances of medieval music; thirds and sixths became consonant in the late Middle Ages. Played one after the other an interval is melodic; together it is harmonic. Learning to recognise intervals by ear is the basis of musicianship training.",
+  "lang": "Latin intervallum: 'space between walls'",
+  "examples": [
+   {
+    "synth": "interval-perfect-5th"
+   },
+   {
+    "synth": "interval-major-3rd"
+   },
+   {
+    "synth": "interval-minor-2nd"
+   }
+  ],
+  "related": [
+   "consonance",
+   "dissonance",
+   "tritone"
+  ],
+  "eras": [
+   "medieval",
+   "renaissance"
+  ]
+ },
+ {
+  "id": "word-painting",
+  "term": "Word painting",
+  "aka": [
+   "madrigalism",
+   "text painting"
+  ],
+  "kind": "melody",
+  "level": 2,
+  "short": "Music imitating the meaning of the words",
+  "text": "Word painting is the musical illustration of a text's meaning: rising notes for 'ascend', a sigh for 'sorrow', a long note for 'eternal'.",
+  "details": "Word painting was a passion of the Italian and English madrigalists, and is also called madrigalism. Thomas Weelkes's 'As Vesta was from Latmos hill descending' sets 'descending' to falling scales, 'two by two' to two voices and 'all alone' to a single voice. Bach and Handel used word painting constantly.",
+  "examples": [
+   {
+    "composer": "weelkes",
+    "work": "As Vesta was from Latmos hill descending",
+    "listen": "The word 'descending' is set to falling lines in the opening phrase."
+   },
+   {
+    "synth": "melisma",
+    "listen": "A long melisma can paint words such as 'rejoice'."
+   }
+  ],
+  "related": [
+   "madrigal",
+   "melisma"
+  ],
+  "eras": [
+   "renaissance",
+   "baroque"
+  ]
+ },
+ {
+  "id": "tonic",
+  "term": "Tonic",
+  "aka": [
+   "keynote",
+   "I"
+  ],
+  "kind": "harmony",
+  "level": 1,
+  "short": "The home note and chord of a key",
+  "text": "The tonic is the first note of a scale, the home note of the key, and the chord built on it (I).",
+  "details": "In tonal music everything pulls toward the tonic; the key is named after it. Pieces usually begin and end on the tonic chord, and the strongest cadence, the perfect cadence, moves from dominant to tonic. In functional harmony the tonic is the point of rest.",
+  "examples": [
+   {
+    "synth": "cadence-perfect",
+    "listen": "The final chord is the tonic: home."
+   }
+  ],
+  "related": [
+   "dominant",
+   "subdominant",
+   "tonality",
+   "functional-harmony"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "dominant",
+  "term": "Dominant",
+  "aka": [
+   "V"
+  ],
+  "kind": "harmony",
+  "level": 1,
+  "short": "Fifth degree of the scale and its chord (V)",
+  "text": "The dominant is the fifth note of the scale and the chord built on it (V), which pulls strongly back to the tonic.",
+  "details": "The dominant chord contains the leading note, a semitone below the tonic, which is why V to I sounds so final. Adding a seventh gives the dominant seventh chord, which pulls even harder. In sonata form the second subject of a major-key exposition is usually in the dominant key.",
+  "examples": [
+   {
+    "synth": "chord-dominant-7th",
+    "listen": "A dominant seventh chord, longing to resolve."
+   },
+   {
+    "synth": "cadence-perfect"
+   }
+  ],
+  "related": [
+   "tonic",
+   "subdominant",
+   "seventh-chord",
+   "leading-note"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "subdominant",
+  "term": "Subdominant",
+  "aka": [
+   "IV"
+  ],
+  "kind": "harmony",
+  "level": 1,
+  "short": "Fourth degree of the scale and its chord (IV)",
+  "text": "The subdominant is the fourth note of the scale and the chord built on it (IV), a fifth below the tonic.",
+  "details": "The name means 'under-dominant': it lies as far below the tonic as the dominant lies above. The subdominant usually leads toward the dominant, and the plagal 'Amen' cadence goes IV to I. Turning to the subdominant near the end of a piece gives a feeling of relaxation.",
+  "examples": [
+   {
+    "synth": "cadence-plagal",
+    "listen": "IV to I: the subdominant resolving to the tonic."
+   }
+  ],
+  "related": [
+   "tonic",
+   "dominant",
+   "plagal-cadence"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "leading-note",
+  "term": "Leading note",
+  "aka": [
+   "leading tone",
+   "subtonic"
+  ],
+  "kind": "harmony",
+  "level": 2,
+  "short": "Seventh degree, a semitone below the tonic",
+  "text": "The leading note is the seventh degree of the major scale, a semitone below the tonic, which it 'leads' up to.",
+  "details": "The strong pull of the leading note to the tonic is the engine of tonal cadences. In minor keys the seventh degree is raised by an accidental to create a leading note, giving the harmonic minor scale. Medieval and Renaissance singers raised leading notes at cadences by the rules of musica ficta even when not written.",
+  "examples": [
+   {
+    "synth": "scale-major",
+    "listen": "Listen to the seventh note pulling up to the top tonic."
+   },
+   {
+    "synth": "scale-harmonic-minor",
+    "listen": "The raised seventh creates a leading note in minor."
+   }
+  ],
+  "related": [
+   "tonic",
+   "dominant",
+   "harmonic-minor"
+  ],
+  "eras": [
+   "renaissance",
+   "baroque"
+  ]
+ },
+ {
+  "id": "triad",
+  "term": "Triad",
+  "aka": [
+   "common chord"
+  ],
+  "kind": "harmony",
+  "level": 1,
+  "short": "Three-note chord of root, third and fifth",
+  "text": "A triad is a three-note chord built from a root with the third and fifth above it.",
+  "details": "There are four kinds: major (major third plus minor third), minor (minor plus major), diminished (two minor thirds) and augmented (two major thirds). The major and minor triads are the foundation of Western tonal harmony from about 1600 to 1900. Renaissance theorists such as Zarlino were the first to explain the major and minor triads as harmonic units.",
+  "lang": "Greek: 'group of three'",
+  "examples": [
+   {
+    "synth": "chord-major"
+   },
+   {
+    "synth": "chord-minor"
+   },
+   {
+    "synth": "chord-diminished"
+   },
+   {
+    "synth": "chord-augmented"
+   }
+  ],
+  "related": [
+   "seventh-chord",
+   "chord-inversion",
+   "consonance"
+  ],
+  "eras": [
+   "renaissance",
+   "baroque"
+  ]
+ },
+ {
+  "id": "seventh-chord",
+  "term": "Seventh chord",
+  "aka": [
+   "dominant seventh"
+  ],
+  "kind": "harmony",
+  "level": 2,
+  "short": "Triad plus a seventh above the root",
+  "text": "A seventh chord adds a fourth note, a seventh above the root, to a triad.",
+  "details": "The most important is the dominant seventh (major triad plus minor seventh), the engine of tonal cadences. Others include the major seventh, minor seventh, half-diminished and diminished seventh. In Classical harmony the seventh is a dissonance that resolves down by step; in jazz and in composers like Debussy and Satie seventh chords are colours that need not resolve.",
+  "examples": [
+   {
+    "synth": "chord-dominant-7th"
+   },
+   {
+    "synth": "chord-major-7th"
+   },
+   {
+    "synth": "chord-half-diminished-7th"
+   },
+   {
+    "synth": "chord-diminished-7th"
+   }
+  ],
+  "related": [
+   "triad",
+   "dominant",
+   "diminished-seventh"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "chord-inversion",
+  "term": "Inversion (of a chord)",
+  "aka": [
+   "first inversion",
+   "second inversion",
+   "six-four chord"
+  ],
+  "kind": "harmony",
+  "level": 2,
+  "short": "Chord with a note other than the root in the bass",
+  "text": "A chord is inverted when a note other than its root is in the bass: first inversion has the third in the bass, second inversion the fifth.",
+  "details": "Inversions make bass lines smoother and give harmony variety. In figured bass, first inversion is marked 6 (or 6/3) and second inversion 6/4. The second-inversion tonic chord before the dominant at a cadence, the cadential six-four, traditionally signals a concerto cadenza. The Neapolitan chord is usually used in first inversion, hence 'Neapolitan sixth'.",
+  "examples": [
+   {
+    "synth": "chord-neapolitan",
+    "listen": "The Neapolitan chord here is in first inversion, a 'sixth chord'."
+   }
+  ],
+  "related": [
+   "triad",
+   "figured-bass",
+   "neapolitan-sixth"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "consonance",
+  "term": "Consonance",
+  "kind": "harmony",
+  "level": 1,
+  "short": "Stable, restful combination of notes",
+  "text": "Consonance is a combination of notes that sounds stable and at rest.",
+  "details": "What counts as consonant has changed over time. Medieval theory accepted only the unison, octave, fifth and fourth; thirds and sixths became accepted consonances in the late Middle Ages, especially in English music; the fourth came to be treated as dissonant against the bass. Physically, consonant intervals have simple frequency ratios, such as 2:1 for the octave and 3:2 for the fifth.",
+  "lang": "Latin: 'sounding together'",
+  "examples": [
+   {
+    "synth": "dissonance-resolution",
+    "listen": "A dissonance resolves to a consonance."
+   },
+   {
+    "synth": "interval-perfect-5th"
+   }
+  ],
+  "related": [
+   "dissonance",
+   "resolution",
+   "harmonic-series"
+  ],
+  "eras": [
+   "medieval",
+   "renaissance"
+  ]
+ },
+ {
+  "id": "dissonance",
+  "term": "Dissonance",
+  "kind": "harmony",
+  "level": 1,
+  "short": "Tense, unstable combination of notes",
+  "text": "Dissonance is a combination of notes that sounds tense or unstable and seems to need resolution.",
+  "details": "Dissonance creates the tension that drives tonal music; its resolution creates release. Renaissance counterpoint controlled dissonance strictly (passing notes, suspensions); later composers used it ever more freely, from Mozart's 'Dissonance' Quartet introduction to Wagner's chromaticism. Schoenberg spoke of the 'emancipation of the dissonance': in atonal music dissonances no longer need to resolve.",
+  "lang": "Latin: 'sounding apart'",
+  "examples": [
+   {
+    "synth": "dissonance-resolution"
+   },
+   {
+    "composer": "mozart",
+    "work": "String Quartet No. 19 in C major, 'Dissonance'",
+    "catalog": "K. 465",
+    "movement": 1,
+    "listen": "The slow introduction piles up clashing entries before the sunny Allegro."
+   }
+  ],
+  "related": [
+   "consonance",
+   "resolution",
+   "suspension",
+   "atonality"
+  ],
+  "eras": [
+   "classical",
+   "modern"
+  ]
+ },
+ {
+  "id": "resolution",
+  "term": "Resolution",
+  "kind": "harmony",
+  "level": 1,
+  "short": "Movement from dissonance to consonance",
+  "text": "Resolution is the movement of a dissonant note or chord to a consonant one.",
+  "details": "In tonal music dissonances normally resolve by step, usually downward: a suspended fourth falls to the third, a dominant seventh's seventh falls by step. Delaying or avoiding resolution creates longing; Wagner's Tristan und Isolde withholds full resolution for hours.",
+  "examples": [
+   {
+    "synth": "dissonance-resolution"
+   },
+   {
+    "synth": "suspension"
+   }
+  ],
+  "related": [
+   "dissonance",
+   "suspension",
+   "tristan-chord"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "suspension",
+  "term": "Suspension",
+  "kind": "harmony",
+  "level": 2,
+  "short": "A note held over into a chord where it clashes, then resolving",
+  "text": "A suspension is a note held over from one chord into the next, where it becomes dissonant before resolving down by step.",
+  "details": "A suspension has three stages: preparation (consonant), suspension (dissonant, on a strong beat) and resolution. Common types are 4–3, 7–6 and 9–8. Chains of suspensions give Renaissance polyphony and Baroque slow movements their aching expressiveness; Pergolesi's Stabat Mater opens with famous interlocking suspensions in the violins.",
+  "examples": [
+   {
+    "synth": "suspension",
+    "listen": "4–3 suspensions: the held note clashes, then falls by step."
+   },
+   {
+    "composer": "pergolesi",
+    "work": "Stabat Mater",
+    "movement": 1,
+    "listen": "The two violin lines rub against each other in a chain of suspensions."
+   }
+  ],
+  "related": [
+   "dissonance",
+   "resolution",
+   "appoggiatura",
+   "tie"
+  ],
+  "eras": [
+   "renaissance",
+   "baroque"
+  ]
+ },
+ {
+  "id": "passing-note",
+  "term": "Passing note",
+  "aka": [
+   "passing tone"
+  ],
+  "kind": "harmony",
+  "level": 2,
+  "short": "Non-chord note moving by step between two chord notes",
+  "text": "A passing note is a non-chord note that fills the gap between two chord notes by stepwise motion.",
+  "details": "Passing notes are the most common dissonances. They usually fall on weak beats (unaccented passing notes) but can fall on strong beats (accented passing notes). Walking basses and running melodies are full of them. Other non-chord notes include neighbour notes, suspensions, appoggiaturas, escape notes and anticipations.",
+  "examples": [
+   {
+    "synth": "walking-bass",
+    "listen": "The bass walks by step, linking chord notes with passing notes."
+   }
+  ],
+  "related": [
+   "suspension",
+   "appoggiatura",
+   "dissonance"
+  ],
+  "eras": [
+   "renaissance",
+   "baroque"
+  ]
+ },
+ {
+  "id": "pedal-point",
+  "term": "Pedal point",
+  "aka": [
+   "organ point",
+   "pedal"
+  ],
+  "kind": "harmony",
+  "level": 2,
+  "short": "Sustained bass note under changing harmonies",
+  "text": "A pedal point is a note sustained (or repeated) in the bass while the harmonies above change, clashing and then agreeing with it.",
+  "details": "The name comes from the organ pedals, which can hold a bass note indefinitely. Dominant pedals build expectation before a recapitulation or the end of a fugue; tonic pedals give a sense of arrival. Brahms's First Symphony opens with pounding timpani on a C pedal, and Strauss's Also sprach Zarathustra begins with a deep low C from organ, contrabassoon and double basses.",
+  "examples": [
+   {
+    "synth": "pedal-point"
+   },
+   {
+    "composer": "brahms",
+    "work": "Symphony No. 1 in C minor",
+    "catalog": "Op. 68",
+    "movement": 1,
+    "listen": "Timpani beat a repeated low C under rising and falling chromatic lines."
+   },
+   {
+    "composer": "r-strauss",
+    "work": "Also sprach Zarathustra",
+    "catalog": "Op. 30",
+    "listen": "A deep low C rumbles before the trumpets' sunrise call."
+   }
+  ],
+  "related": [
+   "drone",
+   "dominant",
+   "retransition"
+  ],
+  "eras": [
+   "baroque",
+   "romantic"
+  ]
+ },
+ {
+  "id": "drone",
+  "term": "Drone",
+  "kind": "harmony",
+  "level": 1,
+  "short": "Continuous sustained note or notes",
+  "text": "A drone is a sustained note or chord, usually low, held throughout a passage or piece.",
+  "details": "Drones are one of music's oldest textures: bagpipes, hurdy-gurdies and the Indian tanpura provide continuous drones. Medieval organum and chant were sometimes sung over held notes. Composers imitate bagpipe drones in pastoral music, and Wagner's Das Rheingold begins with 136 bars over a low E-flat drone, the sound of the river.",
+  "examples": [
+   {
+    "synth": "drone"
+   },
+   {
+    "composer": "wagner",
+    "work": "Das Rheingold",
+    "catalog": "WWV 86A",
+    "movement": "Prelude",
+    "listen": "A low E-flat in the double basses is held while horns rise in a slowly growing chord."
+   },
+   {
+    "composer": "monteverdi",
+    "work": "L'Orfeo",
+    "catalog": "SV 318",
+    "movement": "Toccata",
+    "listen": "Brass fanfares over a drone open the opera."
+   }
+  ],
+  "related": [
+   "pedal-point",
+   "organum"
+  ],
+  "eras": [
+   "medieval",
+   "baroque"
+  ]
+ }
+]

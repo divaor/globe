@@ -168,7 +168,7 @@ export function checkPack(raw: unknown, ctx: CheckContext = {}): Checked {
   const places = list('places', MAX.places);
   places.forEach((x, i) => {
     text(x.name, `places[${i}].name`); lonLat(x.at, `places[${i}].at`); world(x.world, `places[${i}].world`);
-    num(x.zoom, `places[${i}].zoom`, 0.5, 40); if (x.text != null) text(x.text, `places[${i}].text`); mediaRef(x.img, `places[${i}].img`, 'img');
+    num(x.zoom, `places[${i}].zoom`, 0.5, 400); if (x.text != null) text(x.text, `places[${i}].text`); mediaRef(x.img, `places[${i}].img`, 'img');
   });
   const placeIds = ids(places);
   const place = (x: unknown, path: string) => { if (x != null && (typeof x !== 'string' || !placeIds.has(x))) err(path, `No place "${String(x)}" in "places".`); };
@@ -247,7 +247,7 @@ export function checkPack(raw: unknown, ctx: CheckContext = {}): Checked {
     if (!isObj(v)) { err(path, 'A view is an object.'); return; }
     world(v.world, `${path}.world`);
     if (v.at != null) lonLat(v.at, `${path}.at`);
-    num(v.zoom, `${path}.zoom`, 0.5, 40); place(v.place, `${path}.place`);
+    num(v.zoom, `${path}.zoom`, 0.5, 400); place(v.place, `${path}.place`);
     if (v.map != null && v.map !== 'photo' && v.map !== 'elev') err(`${path}.map`, '"photo" or "elev".');
     if (v.filters != null && (!Array.isArray(v.filters) || v.filters.some((f) => typeof f !== 'string'))) err(`${path}.filters`, 'A list of filter ids.');
     v.highlight?.forEach((c, k) => country(c, `${path}.highlight[${k}]`));
@@ -468,7 +468,8 @@ export function checkPack(raw: unknown, ctx: CheckContext = {}): Checked {
     text(s.name, `${at}.name`); if (s.summary != null) text(s.summary, `${at}.summary`);
     extras(s, at, false);
     date(s.start, `${at}.start`, true); date(s.end, `${at}.end`, true);
-    if (s.at != null) lonLat(s.at, `${at}.at`); num(s.zoom, `${at}.zoom`, 0.5, 40); world(s.world, `${at}.world`);
+    if (s.at != null) lonLat(s.at, `${at}.at`); num(s.zoom, `${at}.zoom`, 0.5, 400); world(s.world, `${at}.world`);
+    if (s.trail != null && typeof s.trail !== 'boolean') err(`${at}.trail`, 'true or false.');
     const sides = Array.isArray(s.sides) ? s.sides.filter(isObj) : [];
     if (s.sides != null && !Array.isArray(s.sides)) err(`${at}.sides`, 'A list of sides.');
     const sideIds = new Set<string>();
@@ -483,7 +484,7 @@ export function checkPack(raw: unknown, ctx: CheckContext = {}): Checked {
       const y = yearOf(st.date as string);
       if (y != null) { if (y < last) warn(`${sp}.date`, 'Earlier than the step before.'); last = y; }
       text(st.title, `${sp}.title`); text(st.text, `${sp}.text`); if (st.details != null) text(st.details, `${sp}.details`);
-      if (st.at != null) lonLat(st.at, `${sp}.at`); num(st.zoom, `${sp}.zoom`, 0.5, 40); place(st.place, `${sp}.place`); world(st.world, `${sp}.world`);
+      if (st.at != null) lonLat(st.at, `${sp}.at`); num(st.zoom, `${sp}.zoom`, 0.5, 400); place(st.place, `${sp}.place`); world(st.world, `${sp}.world`);
       if (st.areas != null) {
         if (!isObj(st.areas)) err(`${sp}.areas`, 'An object: {"<side id>": area}.');
         else for (const [side, a] of Object.entries(st.areas)) {
