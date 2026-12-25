@@ -160,11 +160,39 @@ export function loadData(dir, root, log) {
   return { countries, authors, authorById, works, characters, learning, places, journeys, iso, pt };
 }
 
+/** How a writer is named in short ("Cervantes: Don Quixote"): by the name readers use, not always the last word. */
+const SHORT = {
+  augustine: 'Augustine', apollonius: 'Apollonius', lucian: 'Lucian', seneca: 'Seneca', 'marcus-aurelius': 'Marcus Aurelius', 'marie-de-france': 'Marie de France',
+  chretien: 'Chrétien de Troyes', wolfram: 'Wolfram von Eschenbach', 'walther-vogelweide': 'Walther von der Vogelweide', 'christine-de-pizan': 'Christine de Pizan',
+  'marguerite-navarre': 'Marguerite de Navarre', 'juan-ruiz': 'Juan Ruiz', lope: 'Lope de Vega', tirso: 'Tirso de Molina', calderon: 'Calderón', garcilaso: 'Garcilaso',
+  'inca-garcilaso': 'Inca Garcilaso', 'sor-juana': 'Sor Juana', 'teresa-avila': 'Teresa of Ávila', 'john-cross': 'John of the Cross', 'guaman-poma': 'Guaman Poma',
+  'machado-de-assis': 'Machado de Assis', 'vargas-llosa': 'Vargas Llosa', 'garcia-marquez': 'García Márquez', lorca: 'Lorca', galdos: 'Galdós', 'pardo-bazan': 'Pardo Bazán',
+  clarin: 'Clarín', eca: 'Eça de Queirós', 'guimaraes-rosa': 'Guimarães Rosa', 'la-fontaine': 'La Fontaine', 'la-rochefoucauld': 'La Rochefoucauld', lafayette: 'Madame de La Fayette',
+  'ts-eliot': 'T. S. Eliot', 'george-eliot': 'George Eliot', 'mary-shelley': 'Mary Shelley', 'percy-shelley': 'Shelley', 'charlotte-bronte': 'Charlotte Brontë', 'emily-bronte': 'Emily Brontë',
+  'anne-bronte': 'Anne Brontë', 'elizabeth-browning': 'Elizabeth Barrett Browning', 'robert-browning': 'Browning', 'george-sand': 'George Sand', grimm: 'Grimm', tennyson: 'Tennyson', byron: 'Byron',
+  'o-henry': 'O. Henry', 'anne-frank': 'Anne Frank', 'kate-chopin': 'Kate Chopin', 'harper-lee': 'Harper Lee', 'jack-london': 'Jack London', ngugi: 'Ngũgĩ', pramoedya: 'Pramoedya',
+  murasaki: 'Murasaki', 'sei-shonagon': 'Sei Shōnagon', zeami: 'Zeami', basho: 'Bashō', chikamatsu: 'Chikamatsu', 'abu-nuwas': 'Abu Nuwas', 'ibn-tufail': 'Ibn Tufail',
+  'ibn-battuta': 'Ibn Battuta', 'ibn-khaldun': 'Ibn Khaldun', saadi: 'Saadi', attar: 'Attar', nizami: 'Nizami', 'omar-khayyam': 'Omar Khayyam', 'yunus-emre': 'Yunus Emre',
+  'amir-khusrau': 'Amir Khusrau', 'al-maarri': 'Al-Maʿarri', 'al-mutanabbi': 'Al-Mutanabbi', nezahualcoyotl: 'Nezahualcóyotl', 'thomas-more': 'Thomas More', 'samuel-johnson': 'Samuel Johnson',
+  'henry-james': 'Henry James', 'thomas-mann': 'Thomas Mann', 'jose-marti': 'Martí', 'jose-hernandez': 'José Hernández', 'antonio-machado': 'Antonio Machado', 'primo-levi': 'Primo Levi',
+  'langston-hughes': 'Langston Hughes', 'mulk-raj-anand': 'Mulk Raj Anand', 'eileen-chang': 'Eileen Chang', 'bessie-head': 'Bessie Head', 'tayeb-salih': 'Tayeb Salih',
+  'patrick-white': 'Patrick White', 'janet-frame': 'Janet Frame', 'stephen-crane': 'Stephen Crane', 'christina-rossetti': 'Christina Rossetti', 'fernando-de-rojas': 'Fernando de Rojas',
+  'jorge-manrique': 'Jorge Manrique', 'saint-exupery': 'Saint-Exupéry', beauvoir: 'Beauvoir', 'marivaux': 'Marivaux', 'hwang-jini': 'Hwang Jini', sudraka: 'Shudraka',
+};
 export const surnameOf = (a) => {
   if (!a) return '';
-  const special = { 'Murasaki Shikibu': 'Murasaki', 'Sei Shōnagon': 'Sei Shōnagon', 'Matsuo Bashō': 'Bashō', 'Dante Alighieri': 'Dante', 'Miguel de Cervantes': 'Cervantes', 'Lope de Vega': 'Lope de Vega', 'Juana Inés de la Cruz': 'Sor Juana', 'Teresa of Ávila': 'Teresa of Ávila', 'John of the Cross': 'John of the Cross', 'Brothers Grimm': 'Grimm', 'Lord Byron': 'Byron', 'Alfred, Lord Tennyson': 'Tennyson', 'Mark Twain': 'Twain', 'O. Henry': 'O. Henry', 'Inca Garcilaso de la Vega': 'Inca Garcilaso', 'Garcilaso de la Vega': 'Garcilaso' };
-  if (special[a.name]) return special[a.name];
-  if (/^(Li|Du|Wang|Bai|Su|Lu|Lao|Ba|Cao|Pu|Wu|Shi|Luo|Tang|Qu|Sima|Tao|Hwang)\b/.test(a.name) && !a.name.includes(',')) return a.name;   // Chinese and Korean names: family name first
-  return a.name.replace(/,.*$/, '').split(' ').slice(-1)[0];
+  if (SHORT[a.id]) return SHORT[a.id];
+  if (/^(Li|Du|Wang|Bai|Su|Lu|Lao|Ba|Cao|Pu|Wu|Shi|Luo|Tang|Qu|Sima|Tao|Hwang) /.test(a.name) && !a.name.includes(',')) return a.name;   // family name first
+  const n = a.name.replace(/,.*$/, '').replace(/ \(.*\)$/, '');
+  if (/ of /.test(n)) return n.split(' of ')[0];
+  return n.split(' ').slice(-1)[0];
 };
+/** Short names, made unique: two writers who would share one ("Eliot") are named in full. */
+export function setShortNames(authors) {
+  const count = new Map();
+  for (const a of authors) { const s = surnameOf(a); count.set(s, (count.get(s) ?? 0) + 1); }
+  const out = new Map();
+  for (const a of authors) { const s = surnameOf(a); out.set(a.id, count.get(s) > 1 ? a.name.replace(/ \(.*\)$/, '') : s); }
+  return out;
+}
 export { fold };

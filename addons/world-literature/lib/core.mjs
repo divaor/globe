@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { loadData as loadClassical } from '../../classical-music/lib/data.mjs';
 import { buildCore as coreClassical } from '../../classical-music/lib/core.mjs';
-import { GENRE_NAMES, eraName, eraShort, surnameOf } from './data.mjs';
+import { GENRE_NAMES, eraName, eraShort, surnameOf, setShortNames } from './data.mjs';
 import { yearOf, plain, cap, slug, fold, uniq, okLonLat, round4, shortHash } from '../../shared/util.mjs';
 
 /** Mundora's own recordings of the world's music (public/data/music and books items), by the region they suit. */
@@ -33,7 +33,8 @@ export function buildCore(D, root, log) {
   const add = (it) => { if (itemIds.has(it.id)) { log.push(`item ${it.id} twice`); return; } itemIds.add(it.id); items.push(it); };
   const addPlace = (p) => { if (!placeIds.has(p.id) && okLonLat(p.at)) { placeIds.add(p.id); places.push(p); } };
   const authorName = (id) => D.authorById.get(id)?.name ?? null;
-  const short = (id) => surnameOf(D.authorById.get(id));
+  const shortNames = setShortNames(D.authors);
+  const short = (id) => shortNames.get(id) ?? surnameOf(D.authorById.get(id));
   const byLine = (w) => (w.author ? authorName(w.author) : `Anonymous${w.tradition ? ` (${w.tradition})` : ''}`);
 
   // ---- music: the classical pack's checked recordings, and the app's world recordings
@@ -212,7 +213,7 @@ export function exampleText(D, e) {
   const q = e.quote;
   const line = q ? (q.english ? `“${plain(q.english)}”${q.original && plain(q.original) !== plain(q.english) ? ` (${plain(q.original)})` : ''}` : q.original ? `“${plain(q.original)}”` : '') : '';
   const w = resolveWork(D, e);
-  const who = [e.author && D.authorById.get(e.author)?.name, w?.title ?? plain(e.title)].filter(Boolean).join(', ');
+  const who = [(e.author && D.authorById.get(e.author)?.name) || plain(e.authorName), w?.title ?? plain(e.title)].filter(Boolean).join(', ');
   const s = [line, who ? `(${who})` : '', e.note ? plain(e.note) : ''].filter(Boolean).join(' ');
   return s || null;
 }

@@ -48,6 +48,13 @@ if (args.has('--compat-0.58')) {
   for (const t of tours) if (t.quiz && gone.has(t.quiz)) delete t.quiz;
 }
 const achievements = buildAchievements(P);
+// Optional words left empty (a note with nothing to say) are dropped: the format refuses empty text.
+const OPTIONAL = new Set(['note', 'details', 'desc', 'summary', 'caption', 'quote', 'label', 'text']);
+const prune = (x) => {
+  if (Array.isArray(x)) { x.forEach(prune); return; }
+  if (!x || typeof x !== 'object') return;
+  for (const [k, v] of Object.entries(x)) { if (OPTIONAL.has(k) && typeof v === 'string' && !v.trim()) delete x[k]; else prune(v); }
+};
 
 const version = JSON.parse(fs.readFileSync(path.join(HERE, 'version.json'), 'utf8')).version;
 const pack = {
@@ -81,6 +88,7 @@ const pack = {
   items: K.items,
   quizzes, dailies, tours, stories, fills, decks, filters, achievements,
 };
+prune(pack);
 if (fs.existsSync(path.join(HERE, 'update.txt'))) pack.update = fs.readFileSync(path.join(HERE, 'update.txt'), 'utf8').trim();
 
 const DIST = argv.includes('--out') ? path.resolve(argv[argv.indexOf('--out') + 1]) : args.has('--compat-0.58') ? path.join(HERE, 'dist', 'compat-0.58') : path.join(HERE, 'dist');

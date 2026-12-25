@@ -68,7 +68,7 @@ export function buildQuizzes(D, K, lessons, log) {
   const whoWrote = (w, sameEra) => {
     const a = authorById.get(w.author); if (!a) return null;
     const pool = authors.filter((x) => x.id !== a.id && (!sameEra || x.era === a.era)).map((x) => ({ value: x.name, y: ay(x) }));
-    return choice(`Who wrote ${w.genre === 'poetry-collection' || w.genre === 'lyric-poetry' ? 'the poems' : ''}“${w.title}”${w.original && fold(w.original) !== fold(w.title) && w.original.length < 60 ? ` (${w.original})` : ''}?`.replace('poems“', 'poems “'),
+    return choice(`Who wrote “${w.title}”${w.original && fold(w.original) !== fold(w.title) && w.original.length < 60 ? ` (${w.original})` : ''}?`,
       a.name, distractors(a.name, pool, 3, r, sameEra ? nearYear(ay(a)) : null), { item: w.id, note: cap(`${w.title}${wy(w) != null ? ` (${fmtYear(wy(w))})` : ''}. ${w.why || w.plot}`, 240) });
   };
   push({ id: 'who-wrote', group: 'Writers', name: 'Who wrote it?', icon: '✍️', desc: 'The great books and their writers', music: music.mixed }, famWorks(1).map((w) => whoWrote(w, false)));
@@ -109,7 +109,7 @@ export function buildQuizzes(D, K, lessons, log) {
   // ======== Books ========
   const dated = works.filter((w) => wy(w) != null && !w.yearApprox && wy(w) >= 1000);
   push({ id: 'books-year', group: 'Books', name: 'When was it published?', icon: '📅', desc: 'Dates of the great books', music: music.mixed },
-    dated.filter((w) => w.level <= 2).map((w) => ({ type: 'year', q: `When was “${w.title}” first published?`, year: wy(w), item: w.id, note: `${wlabel(w)}, ${wy(w)}.` })));
+    dated.filter((w) => w.level <= 2).map((w) => ({ type: 'year', q: `When was “${w.title}” first ${GENRE_FAMILY(w.genre) === 'Play' ? 'performed or published' : 'published'}?`, year: wy(w), item: w.id, note: `${wlabel(w)}, ${wy(w)}.` })));
   const orderQ = (pool, n) => {
     const out = [], seen = new Set();
     for (let i = 0; i < Math.min(n, pool.length * 2); i++) {
@@ -140,7 +140,8 @@ export function buildQuizzes(D, K, lessons, log) {
 
   // ======== The map: settings, places, journeys ========
   const setWords = (w) => [w.setting?.place, K.setWhen(w.setting)].filter(Boolean).join(', ');
-  const setTap = (w) => (w.setting?.at ? { type: 'tap', q: `Where is “${w.title}” set? Tap the place.`, at: w.setting.at, km: 400, item: w.id, view: { at: [Math.round(w.setting.at[0] / 40) * 40, 25], zoom: 1.3 }, note: cap(`${setWords(w)}. ${w.setting.text}`, 260) } : null);
+  // Only settings in a country: imaginary lands placed at sea (Lilliput) are not asked on the map.
+  const setTap = (w) => (w.setting?.at && w.setting.country ? { type: 'tap', q: `Where is “${w.title}” set? Tap the place.`, at: w.setting.at, km: 400, item: w.id, view: { at: [Math.round(w.setting.at[0] / 40) * 40, 25], zoom: 1.3 }, note: cap(`${setWords(w)}. ${w.setting.text}`, 260) } : null);
   push({ id: 'set-where', group: 'The map of books', name: 'Where is it set?', icon: '🗺️', desc: 'Tap the place where each great book happens', music: music.mixed }, works.filter((w) => w.level === 1).map(setTap));
   push({ id: 'set-where-2', group: 'The map of books', name: 'Where is it set? II', icon: '🗺️', desc: 'Less famous books, all over the world', music: music.mixed, count: 12 }, works.filter((w) => w.level >= 2).map(setTap));
   const setW = works.filter((w) => w.setting?.at && w.setting.place);
@@ -242,7 +243,7 @@ export function buildQuizzes(D, K, lessons, log) {
   for (const lv of [1, 2, 3]) {
     const ts = terms.filter((t) => (t.level ?? 1) === lv);
     if (ts.length < 6) continue;
-    const def = (t) => choice(`What is ${/^[aeiou]/i.test(t.term) ? 'an' : 'a'} ${plain(t.term).toLowerCase().startsWith('the ') ? plain(t.term).slice(4) : plain(t.term)}?`.replace(/^What is an? ([A-Z][a-z]+ [A-Z])/, 'What is $1'), cap(t.short, 120), distractors(cap(t.short, 120), terms.filter((x) => x.id !== t.id && (x.kind === t.kind || lv === 1)).map((x) => cap(x.short, 120)), 3, r), { item: `term-${slug(t.id)}`, note: cap(t.text, 220) });
+    const def = (t) => choice(`What does “${plain(t.term)}” mean?`, cap(t.short, 120), distractors(cap(t.short, 120), terms.filter((x) => x.id !== t.id && (x.kind === t.kind || lv === 1)).map((x) => cap(x.short, 120)), 3, r), { item: `term-${slug(t.id)}`, note: cap(t.text, 220) });
     const name = (t) => choice(`Which term means: ${cap(t.short, 140)}?`, plain(t.term), distractors(plain(t.term), terms.filter((x) => x.id !== t.id && x.kind === t.kind).map((x) => plain(x.term)), 3, r), { item: `term-${slug(t.id)}` });
     push({ id: `terms-${lv}`, group: 'Craft', name: ['Literary terms I', 'Literary terms II', 'Literary terms III (master)'][lv - 1], icon: '📖', desc: `${ts.length} terms: what do they mean?`, music: music.calm }, [...ts.map(def), ...ts.map(name)]);
   }

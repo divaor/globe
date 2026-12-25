@@ -194,8 +194,9 @@ export function buildStories(D, K, log) {
       start: steps[0].date, end: steps[steps.length - 1].date, sides: [{ id: 'books', name: `${K.short(a.id)}'s books`, color: eraColor(a.era) }], steps, trail: false, _y: 9999, _e: 99 });
   }
   // ---- each book that travels: its characters' journey, with its trail
-  const authoredJourneys = new Set(D.journeys.map((j) => fold(j.work ?? '')));
-  for (const w of D.works.filter((x) => x.journey.length >= 4 && !authoredJourneys.has(fold(x.title)))) {
+  // A book with a journey story written for the pack keeps that one only.
+  const authored = new Set(D.journeys.map((j) => resolveWork(D, { author: j.author, title: j.work ?? j.name })?.id).filter(Boolean));
+  for (const w of D.works.filter((x) => x.journey.length >= 4 && !authored.has(x.id))) {
     const y0 = w.setting?.from ?? wy(w) ?? 1800;
     const span = w.setting?.to != null && w.setting.to > y0 ? w.setting.to - y0 : 0;
     const dates = journeyDates(w.journey, y0, span);
