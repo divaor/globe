@@ -359,6 +359,8 @@ export interface Story {
   steps: StoryStep[];
   /** A heading it is listed under, among the pack's others (v0.59.0): "Lessons: forms", "Biographies". */
   group?: Text;
+  /** Keep the moves of earlier steps on the map, a journey's route so far (v0.92.0); otherwise each fades at the next step. */
+  trail?: boolean;
 }
 
 // ---- Filters --------------------------------------------------------------------------------------

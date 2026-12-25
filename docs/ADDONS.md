@@ -680,6 +680,7 @@ It is the best way to tell a history: the spread of opera, a composer's travels,
 | `at`, `zoom`, `world` | the first camera (default the first step's) |
 | `steps` | 1–300 steps, in date order |
 | `group` | a heading it is listed under in Custom stories (v0.59.0): `"Biographies"` |
+| `trail` | `true`: the moves of earlier steps stay on the map, so a journey's route builds up step by step (v0.92.0); without it, each move fades at the next step |
 
 **A step:**
 
@@ -730,7 +731,7 @@ Today's countries are a good stand-in for old realms in broad strokes. For histo
 - Place ids that don't exist are dropped (at least two points must remain).
 - Colour: the move's `color`, else its side's, else the pack's.
 - `land`: solid, with an arrow; `sea`: dashed; `air`: solid; `space`: dotted. `icon` replaces the arrowhead; `label` shows halfway once it is drawn.
-- A move shows during its step and fades at the next.
+- A move shows during its step and fades at the next, unless the story has `trail: true` (v0.92.0): then the route so far stays drawn, and the camera keeps it in view.
 
 **Events and items**
 - Events are markers in an "Events" group (default icon 📜). Their date defaults to the step's. They stay as small dots in later steps.
@@ -802,8 +803,8 @@ How a set plays:
   - The first two `clues` show after the first two misses; all of them show with the answer.
   - With no clue left, the app's own hints follow (a neighbouring country, then a circle).
 - With `item`, the target takes the item's name, picture and sound unless it gives its own; `note` falls back to the item's `text`.
-- A sound plays as its target is asked (since v0.59.0; before, only from its play button). Credits (`by`, `license`) show after the answer.
-- Several targets can share a country: a tap on a country already filled counts as a miss when it is not the answer, as any other (since v0.59.0).
+- A sound plays as its target is asked (since v0.92.0; before, only from its play button). Credits (`by`, `license`) show after the answer.
+- Several targets can share a country: a tap on a country already filled counts as a miss when it is not the answer, as any other (since v0.92.0; before, it said the country was filled already).
 - A target whose country the map does not know is left out.
 
 ---

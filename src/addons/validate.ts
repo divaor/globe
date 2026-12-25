@@ -469,6 +469,7 @@ export function checkPack(raw: unknown, ctx: CheckContext = {}): Checked {
     extras(s, at, false);
     date(s.start, `${at}.start`, true); date(s.end, `${at}.end`, true);
     if (s.at != null) lonLat(s.at, `${at}.at`); num(s.zoom, `${at}.zoom`, 0.5, 40); world(s.world, `${at}.world`);
+    if (s.trail != null && typeof s.trail !== 'boolean') err(`${at}.trail`, 'true or false.');
     const sides = Array.isArray(s.sides) ? s.sides.filter(isObj) : [];
     if (s.sides != null && !Array.isArray(s.sides)) err(`${at}.sides`, 'A list of sides.');
     const sideIds = new Set<string>();
