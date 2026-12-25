@@ -214,6 +214,8 @@ export async function loadBin(url: string): Promise<ArrayBuffer> {
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
   return unzip(await r.arrayBuffer());
 }
+/** A file of a city by its path under data/, unzipped: in the phone apps, from the website if they leave it out (files.ts). */
+const cityBin = async (path: string) => unzip(await (await cityFile(path)).arrayBuffer());
 async function unzip(raw: ArrayBuffer): Promise<ArrayBuffer> {
   const u8 = new Uint8Array(raw, 0, 2);
   if (u8[0] !== 0x1f || u8[1] !== 0x8b) return raw;
@@ -670,7 +672,7 @@ export class City3DView {
       if (was) { this.scene.remove(...was.objects); was.dispose(); }
     };
     try {
-      this.seeds.plants ??= await loadBin(dataUrl(this.folder + (this.town?.plants ?? 'plants.bin')));
+      this.seeds.plants ??= await cityBin(this.folder + (this.town?.plants ?? 'plants.bin'));
       if (stale()) return;
       plants = await Plants.load(this.seeds.plants, date, this.renderer, this.townLight, { then: land.then.at, now: land.now.at }, { then: THEN, now: NOW }, innerWidth < 900);
       if (stale()) { plants.dispose(); return; }
@@ -744,7 +746,7 @@ export class City3DView {
     this.info.inside = 'loading';
     try {
       if (inside.light) {
-        const buf = await unzip(await (await cityFile(this.folder + inside.bin)).arrayBuffer()), n = this.meshes.length;
+        const buf = await cityBin(this.folder + inside.bin), n = this.meshes.length;
         if (this.closed) return;
         this.addMeshes(inside.meshes, buf, this.mats, true, new VertexLight(new Uint8Array(buf, inside.light)), true);
         const at = (m: THREE.Mesh) => [m.position.x, -m.position.z] as XY;
@@ -1273,8 +1275,7 @@ export class City3DView {
   private get time(): 'then' | 'now' { return this.info.epoch === 'now' ? 'now' : 'then'; }
 
   private loadWalkMap() {
-    const own = this.town?.walk;
-    return (this.walkMapAsked ??= (own ? cityFile(this.folder + own).then(async (b) => unzip(await b.arrayBuffer())) : loadBin(dataUrl(`${this.folder}walk.bin`))).then((b) => { this.walkMap = WalkMap.read(b); })
+    return (this.walkMapAsked ??= cityBin(this.folder + (this.town?.walk ?? 'walk.bin')).then((b) => { this.walkMap = WalkMap.read(b); })
       .catch(() => { /* without it: straight ahead, as far as the first wall */ }));
   }
 
