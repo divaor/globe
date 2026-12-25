@@ -30,7 +30,7 @@ export function buildLessons(D, K, log) {
       if (!pg?.title || !pg.text) continue;
       const at = okLonLat(pg.at) ? round4(pg.at) : null;
       const stop = { title: cap(pg.title, 80), text: cap(pg.text, 700) };
-      if (at) { stop.at = at; stop.zoom = Math.min(16, Math.max(2, pg.zoom ?? 5)); } else if (stops.length) { Object.assign(stop, { at: stops[stops.length - 1].at, zoom: stops[stops.length - 1].zoom }); } else { stop.at = [10, 48]; stop.zoom = 3; }
+      if (at) { stop.at = at; stop.zoom = Math.min(16, Math.max(2, pg.zoom ?? 5)); if (pg.place) stop._place = pg.place; } else if (stops.length) { Object.assign(stop, { at: stops[stops.length - 1].at, zoom: stops[stops.length - 1].zoom }); } else { stop.at = [10, 48]; stop.zoom = 3; }
       const snd = pg.example ? K.exampleSound(pg.example) : null;
       if (snd) {
         stop.sound = snd;

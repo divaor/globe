@@ -11,7 +11,7 @@ It needs Mundora 0.100.0 or later (journeys keep their trail on the map; tours c
 0.58 to 0.99, `release/world-literature-mundora-0.58.zip` leaves out the listening comparison and stops the camera at its
 old closest zoom.
 
-**In numbers (1.0.0):** 430 writers, 1,987 works, 4,555 characters, 198 literary places, 60 literary cities, 79 dated
+**In numbers (1.0.1):** 430 writers, 1,987 works, 4,555 characters, 198 literary places, 60 literary cities, 79 dated
 days; 122 quizzes (about 28,000 questions), 45 lessons, 249 tours, 487 Time travel stories (lives, the world of their
 books, 130 journeys), 63 Fill the map sets, 15 decks, 22 filters, 71 achievements.
 
