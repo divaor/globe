@@ -9,17 +9,23 @@
 // carry the usual date's only, and read the other four dates' from the website: without a connection the usual date's stand in,
 // at the same time of the day as the townspeople have it.
 import * as THREE from 'three';
-import { Fn, clamp, float, max, mix, normalWorld, normalWorldGeometry, positionWorld, renderGroup, select, smoothstep, sqrt, texture, uniform, uv, vec2, vec3, vec4 } from 'three/tsl';
+import { Fn, clamp, dot, float, max, mix, normalWorld, normalWorldGeometry, positionWorld, renderGroup, select, smoothstep, sqrt, texture, uniform, uv, vec2, vec3, vec4 } from 'three/tsl';
 import { NodeMaterial, QuadMesh, type Node, type WebGPURenderer } from 'three/webgpu';
 import { dataUrl } from '../data/store';
 import { cityFile } from './files';
 import { USUAL, sunFile, type DateId } from './seasons';
 
 export type Time = 'then' | 'now';
+/** An oil lamp: x, z, y, lit from, till; in a town with one picture for them all (Lit), which of its three kinds it is. */
+export type Lamp = [number, number, number, number, number, number?];
+/** Of a town whose own light is in its meshes (Ostia; scripts/data/city3d/ostia/life.mjs): a picture of the ground, a metre to the
+ * square, with the square roots of the sky's share near it and of the light of the lamps by doors, in bars and at bakers', all
+ * alight; and the lamps. */
+export interface Lit { at: [number, number]; size: [number, number]; cell: number; lamps: Lamp[]; picture: ArrayBuffer | null }
 interface Info { at: [number, number]; size: [number, number]; cell: number; heights: [number, number]; off: number; max: number; faint: number; hours: number[]; ground: string[];
   /** AD 79's oil lamps (Phase 3, step 2): the hours of the night their light is worked out for and its pictures, how many
    * times more than the Sun's these hold, and every lamp: x, z, y, lit from, till. */
-  lamps?: { hours: number[]; files: string[]; times: number; at: [number, number, number, number, number][] };
+  lamps?: { hours: number[]; files: string[]; times: number; at: Lamp[] };
   /** The other dates of the farming year (Phase 4, step 4): the hours their Sun's light is worked out for. */
   dates?: Partial<Record<DateId, { hours: number[] }>> }
 
@@ -27,6 +33,8 @@ interface Info { at: [number, number]; size: [number, number]; cell: number; hei
 const NONE: Info = { at: [-1, -1], size: [2, 2], cell: 1, heights: [1.5, 5], off: 0.9, max: 0.3, faint: 0.02, hours: [], ground: [] };
 /** The share of the sky's light every point gets then (its square root in 127ths), and the Sun's bounced light. */
 const EVEN = 90, EVEN_SUN = 0.05;
+/** How much stronger than the Sun's scale the lamps of a town with one picture for them all are (Lit). */
+const ALIGHT = 0.5;
 /** How many hours' pictures are kept for each time (11 MB each on the graphics card). */
 const KEEP = 4;
 /** Even the darkest room gets this much of the sky's light: some always finds its way in, more often than the rays
@@ -126,6 +134,15 @@ class Epoch {
     await Promise.allSettled([sky, ...this.coming.values()]);
   }
 
+  /** A picture that has it all in one (Lit). */
+  whole([w, h]: [number, number], data: Uint8Array) {
+    const was = this.sky.value, one = new Uint8Array(w * h);
+    for (let i = 0; i < one.length; i++) one[i] = data[i * 4];
+    this.sky.value = plate(w, h, data);
+    this.map = { w, h, data: one };
+    was.dispose();
+  }
+
   private day: DateId = USUAL;
   /** When a picture of this date could not be read. */
   private lost = -Infinity;
@@ -200,6 +217,9 @@ export class TownLight {
   /** How strong both are, for tuning against the look target. */
   readonly tune = { sun: uniform(BOUNCED).setGroup(renderGroup), least: uniform(LEAST).setGroup(renderGroup) };
   private readonly ground: Set<string>;
+  /** Of a town with one picture for its lamps: how many of each kind burn (0 to 1), and whether it is night. */
+  private readonly burning = uniform(new THREE.Vector3()).setGroup(renderGroup);
+  private readonly dark = uniform(0).setGroup(renderGroup);
   private readonly times: Record<Time, Epoch>;
   private constructor(readonly info: Info, base: string, renderer: WebGPURenderer, readonly verts: VertexLight, readonly found: boolean) {
     this.ground = new Set(info.ground);
@@ -220,8 +240,12 @@ export class TownLight {
       return new TownLight(NONE, base, renderer, new VertexLight(null), false);
     }
   }
-  /** For a city without such files: the light is in its meshes' vertices alone. */
-  static none(base: string, renderer: WebGPURenderer) { return new TownLight(NONE, base, renderer, new VertexLight(null), false); }
+  /** For a city without such files: the light is in its meshes' vertices, and for whoever walks there in its picture (`lit`). */
+  static none(base: string, renderer: WebGPURenderer, lit?: Lit) {
+    const t = new TownLight(lit ? { ...NONE, at: lit.at, size: lit.size, cell: lit.cell, lamps: { hours: [], files: [], times: ALIGHT, at: lit.picture ? lit.lamps : [] } } : NONE, base, renderer, new VertexLight(null), false), all = lit?.picture;
+    if (lit && all && all.byteLength === lit.size[0] * lit.size[1] * 4) t.times.then.whole(lit.size, new Uint8Array(all));
+    return t;
+  }
   /** The houses' insides' vertices, with their meshes. */
   async inside(base: string, unzip: (url: string) => Promise<ArrayBuffer>) {
     const b = this.found ? await unzip(dataUrl(`${base}light-in.bin`)).catch(() => null) : null;
@@ -233,7 +257,14 @@ export class TownLight {
   set date(d: DateId) { this.times.then.date = this.times.now.date = d; }
   /** `night`: the lamps' light in place of the Sun's (their hours are the town's own, those of the usual day). `clock`: the hour
    * as the town's people have it. */
-  hour(hour: number, night = false, clock = hour) { this.times.then.hour(hour, night, clock); this.times.now.hour(hour, night, clock); }
+  hour(hour: number, night = false, clock = hour) {
+    this.times.then.hour(hour, night, clock); this.times.now.hour(hour, night, clock);
+    if (this.found) return;
+    const on = [0, 0, 0], all = [1e-6, 1e-6, 1e-6];
+    for (const l of this.lamps) { all[l[5] ?? 0]++; if (clock >= l[3] && clock < l[4]) on[l[5] ?? 0]++; }
+    this.burning.value.set(on[0] / all[0], on[1] / all[1], on[2] / all[2]);
+    this.dark.value = night ? 1 : 0;
+  }
   get lamps() { return this.info.lamps?.at ?? []; }
   /** The lamps' light, in the units of the pictures: how much stronger than the Sun's scale they are kept at. */
   get lampTimes() { return this.info.lamps?.times ?? 1; }
@@ -271,6 +302,12 @@ export class TownLight {
   bounced(time: Time, wall: boolean): Node<'vec3'> {
     const { info } = this, [w, h] = info.size, n = normalWorld;
     let p = this.place();
+    if (!this.found) {
+      // By day the same everywhere; by night the lamps', strongest up to where they hang.
+      if (wall) p = p.add(normalWorldGeometry.xz.mul(vec2(0.8 / (w * info.cell), 0.8 / (h * info.cell))));
+      const s = this.times[time].sky.sample(p).gba, lamps = time === 'then' && info.lamps ? dot(s.mul(s), this.burning).mul(smoothstep(8, 2, positionWorld.y)) : float(0);
+      return this.sun.mul(this.tint).mul(mix(float(EVEN_SUN), lamps as Node<'float'>, this.dark)).mul(this.tune.sun).mul(smoothstep(16, 9, positionWorld.y)) as Node<'vec3'>;
+    }
     if (wall) p = p.add(normalWorldGeometry.xz.mul(vec2(info.off / (w * info.cell), info.off / (h * info.cell))));
     // Half a cell in from the tiles' edges, so that neither height reads the other's.
     const u = clamp(p.x, 0, 1), v = clamp(p.y, 0.5 / h, 1 - 0.5 / h).mul(0.5);

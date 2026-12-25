@@ -14,7 +14,8 @@ export const GROUND_H = 5.2, FLOOR_H = 3.5;
 const T = 'then', Z = [0, 0, 1];
 export const seedOf = (p, k = 5) => Math.floor(hash(p[0], p[1], k) * 255), at = (p, k) => hash(p[0], p[1], k);
 
-export function builder(M) {
+/** life: where the doors and shops are noted (life.mjs). */
+export function builder(M, life = null) {
   /** A quad; `dim`: how much of the sky it sees, where the town's own shape doesn't say (indoors, in a doorway): 0 to 1. */
   function q(mat, P, n, uv, e, dim) {
     const l = Math.hypot(...n) || 1;
@@ -96,7 +97,7 @@ export function builder(M) {
       band(F, mat, 0, top0, holes, e0);
       const B = side(F.P(0, -D), F.P(L, -D)), back = [];
       for (const g of pass) back.push({ s0: g.s0, s1: g.s1, h0: 0, h1: g.h1, r: 0.5, fill: 'pass', walk: 1 });
-      for (let k = 0; k < m; k++) { const c = C(k), sw = k === door ? 0.8 : Math.min(1.6, w / 2 - 0.5), shut = at(F.P(c), 3) < 0.35; if (!free(c - sw, c + sw)) continue; back.push({ s0: c - sw, s1: c + sw, h0: 0, h1: 3.1, r: 0.5, fill: k === door ? (o.inside?.stairs(F, c, D + 0.5) ? 'room' : 'boards') : shut ? 'boards' : o.inside?.shop(F, c, w - 0.44, [c - sw, c + sw, 3.1], D + 0.5) ? 'room' : 'dark' }); }
+      for (let k = 0; k < m; k++) { const c = C(k), sw = k === door ? 0.8 : Math.min(1.6, w / 2 - 0.5), shut = at(F.P(c), 3) < 0.35; if (!free(c - sw, c + sw)) continue; back.push({ s0: c - sw, s1: c + sw, h0: 0, h1: 3.1, r: 0.5, fill: k === door ? (life?.door(B, c), o.inside?.stairs(F, c, D + 0.5) ? 'room' : 'boards') : shut ? 'boards' : o.inside?.shop(F, c, w - 0.44, [c - sw, c + sw, 3.1], D + 0.5, B) ? 'room' : (life?.board(B, [c - sw, c + sw, 3.1], 0.5), 'dark') }); }
       shade(0.3, () => band(B, mat, 0, top0, back, e0));
       level(F, 'sidewalk', 0, L, -D, -0.02, 0.05, [seed, 2, o.sure, 0], 0.34);
     } else {
@@ -105,9 +106,9 @@ export function builder(M) {
       for (let k = 0; k < m && !o.only; k++) {
         const c = C(k), x = at(F.P(c), 3);
         if (!free(c - 0.6, c + 0.6)) { if (o.kind === 'main' && n > 1 && G > 4.8) high.push({ s0: c - 0.42, s1: c + 0.42, h0: 3.75, h1: 4.4, r: 0.3, fill: 'dark' }); continue; }
-        if (k === door) { holes.push({ s0: c - 0.7, s1: c + 0.7, h0: 0, h1: 2.7, r: 0.4, fill: n > 2 && o.inside?.stairs(F, c, 0.4) ? 'room' : 'boards' }); if (o.kind === 'main' && r(6) < 0.55) porch(F, c, 1.5, 2.7, e0); } else if (o.kind === 'main' || (o.kind === 'lane' && x < 0.42)) {
+        if (k === door) { life?.door(F, c, o.rich); holes.push({ s0: c - 0.7, s1: c + 0.7, h0: 0, h1: 2.7, r: 0.4, fill: n > 2 && o.inside?.stairs(F, c, 0.4) ? 'room' : 'boards' }); if (o.kind === 'main' && r(6) < 0.55) porch(F, c, 1.5, 2.7, e0); } else if (o.kind === 'main' || (o.kind === 'lane' && x < 0.42)) {
           const sw = Math.min(1.75, w / 2 - 0.5);
-          holes.push({ s0: c - sw, s1: c + sw, h0: 0, h1: 3.05, r: 0.6, fill: at(F.P(c), 4) < 0.3 ? 'boards' : o.inside?.shop(F, c, w - 0.44, [c - sw, c + sw, 3.05], 0.6) ? 'room' : 'dark' });
+          holes.push({ s0: c - sw, s1: c + sw, h0: 0, h1: 3.05, r: 0.6, fill: at(F.P(c), 4) < 0.3 ? 'boards' : o.inside?.shop(F, c, w - 0.44, [c - sw, c + sw, 3.05], 0.6) ? 'room' : (life?.board(F, [c - sw, c + sw, 3.05], 0.6), 'dark') });
           if (n > 1 && G > 4.8) high.push({ s0: c - 0.42, s1: c + 0.42, h0: 3.75, h1: 4.4, r: 0.3, fill: 'dark' });
         } else if (o.kind === 'court' && x < 0.5) holes.push({ s0: c - 0.55, s1: c + 0.55, h0: 0, h1: 2.4, r: 0.35, fill: 'boards' });
         else if (x < 0.85) holes.push({ s0: c - 0.45, s1: c + 0.45, h0: 1.9, h1: 2.9, r: 0.3, fill: x < 0.6 ? 'boards' : 'dark' });

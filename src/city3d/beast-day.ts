@@ -30,6 +30,7 @@ const ROUNDS = { cart: [[-0.35, 0.92], [0.7, 0.9], [2.0, 0.78], [2.75, 0.72]], p
 type Rand = () => number;
 function rng(seed: number): Rand { let a = seed >>> 0; return () => { a = (a + 0x6d2b79f5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
 const dist = (a: Spot, b: Spot) => Math.hypot(a[0] - b[0], a[1] - b[1]);
+const long = (l: Spot[]) => { let n = 0; for (let i = 1; i < l.length; i++) n += dist(l[i - 1], l[i]); return n; };
 const ease = (x: number) => { const t = Math.max(0, Math.min(1, x)); return t * t * (3 - 2 * t); };
 
 /** A line to drive along: a road's middle with its corners rounded, moved to one side, with places to pull out at. */
@@ -125,7 +126,8 @@ export interface RoadPlan {
   closed: string[]; ends: Record<string, [number, number, number, number]>;
   /** Closed to beasts too. */ quiet: string[];
   /** Where carts come in from the country, and the gate on the harbour side. */
-  gates: { country: [number, number][]; harbour: [number, number] };
+  gates: { country: [number, number][]; harbour: [number, number] | [number, number][] };
+  /** An open square no wheels cross: its middle and how far round it. */ apart?: [number, number, number];
   shops: Shop[]; bakeries: [number, number][];
   stones: [number, number, number][];
   /** Where children play in the road: beasts go another way; and the fountains at its edge, which they go round (x, z). */ games: Spot[]; fountains: Spot[];
@@ -134,6 +136,21 @@ export interface RoadPlan {
 /** A trip's places in time, every STEP seconds from its start (`k0`: when that is): how far along it is (`on`), where the
  * rounds of what it takes up are (`at`: x and z of each), and when it stands. */
 interface Track { kind: 'cart' | 'pack'; k0: number; on: Float32Array; at: Float32Array; stands: { k0: number; k1: number }[] }
+
+/** A line in pieces, without what lies within a circle. */
+function without(line: [number, number][], [x, y, r]: [number, number, number]) {
+  const out: [number, number][][] = [];
+  let run: [number, number][] = [];
+  for (let i = 1; i < line.length; i++) {
+    const [a, b] = [line[i - 1], line[i]], n = Math.max(1, Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / 2));
+    for (let k = i > 1 ? 1 : 0; k <= n; k++) {
+      const p: [number, number] = [a[0] + ((b[0] - a[0]) * k) / n, a[1] + ((b[1] - a[1]) * k) / n];
+      if (Math.hypot(p[0] - x, p[1] - y) < r) { if (run.length > 1) out.push(run); run = []; } else if (!run.length || k === n || k === 0) run.push(p); else if (k < n && Math.hypot(a[0] + ((b[0] - a[0]) * (k + 1)) / n - x, a[1] + ((b[1] - a[1]) * (k + 1)) / n - y) < r) run.push(p);
+    }
+  }
+  if (run.length > 1) out.push(run);
+  return out;
+}
 
 export class Road {
   readonly trips: Trip[] = [];
@@ -144,9 +161,10 @@ export class Road {
   private readonly stones: Spot[];
   constructor(readonly plan: RoadPlan, seed = 41) {
     this.r = rng(seed);
+    const whole = (l: [number, number][]) => [l], parts = plan.apart ? (l: [number, number][]) => without(l, plan.apart!) : whole;
     const open = (name: string, line: [number, number][]) => { const e = plan.ends[name]; return e ? [[e[0], e[1]] as [number, number], ...line.filter((p) => (p[0] - e[0]) * e[2] + (p[1] - e[1]) * e[3] > 1).sort((a, b) => (a[0] - b[0]) * e[2] + (a[1] - b[1]) * e[3])] : line; };
-    this.carts = new Streets(plan.streets.filter((s) => s.cls === 'main' && !plan.closed.includes(s.name)).flatMap((s) => s.lines.map((l) => ({ w: s.c, line: open(s.name, l) }))));
-    this.lanes = new Streets(plan.streets.filter((s) => !plan.quiet.includes(s.name)).flatMap((s) => s.lines.map((l) => ({ w: s.c, line: open(s.name, l) }))));
+    this.carts = new Streets(plan.streets.filter((s) => s.cls === 'main' && !plan.closed.includes(s.name)).flatMap((s) => s.lines.flatMap(parts).map((l) => ({ w: s.c, line: open(s.name, l) }))));
+    this.lanes = new Streets(plan.streets.filter((s) => !plan.quiet.includes(s.name)).flatMap((s) => s.lines.flatMap(parts).map((l) => ({ w: s.c, line: open(s.name, l) }))));
     this.stones = plan.stones.map(([x, y]) => [x, -y]);
     for (const g of plan.games) this.lanes.shut(g, 4);
   }
@@ -159,10 +177,12 @@ export class Road {
   }
 
   private *all(): Generator<void> {
-    const { r, plan } = this, at = (net: Streets, p: [number, number], reach = 16) => net.by([p[0], -p[1]], reach), country = plan.gates.country.map((g) => at(this.carts, g)).filter((x): x is On => !!x), harbour = at(this.carts, plan.gates.harbour);
+    const { r, plan } = this, at = (net: Streets, p: [number, number], reach = 16) => net.by([p[0], -p[1]], reach), country = plan.gates.country.map((g) => at(this.carts, g)).filter((x): x is On => !!x), quays = (Array.isArray(plan.gates.harbour[0]) ? plan.gates.harbour : [plan.gates.harbour]) as [number, number][], harbours = quays.map((g) => at(this.carts, g)).filter((x): x is On => !!x);
+    // (Each gate has its own way down to the river: the shortest.)
+    const short = (all: Spot[][]) => all.filter((l) => l.length > 1).sort((a, b) => long(a) - long(b))[0] ?? [];
     // ---- Carts: down to the harbour gate till noon, up from it in the afternoon.
-    if (harbour && country.length) for (const [down, first, last, n] of [[true, 5.3, 11.4, 150], [false, 12.8, 16.9, 95]] as const) {
-      const ways = country.map((g) => down ? this.carts.road(g, harbour) : this.carts.road(harbour, g)).filter((l) => l.length > 1);
+    if (harbours.length && country.length) for (const [down, first, last, n] of [[true, 5.3, 11.4, 150], [false, 12.8, 16.9, 95]] as const) {
+      const ways = country.map((g) => short(harbours.map((q) => down ? this.carts.road(g, q) : this.carts.road(q, g)))).filter((l) => l.length > 1);
       for (let i = 0; i < n; i++) {
         const line = ways[Math.floor(r() * ways.length)];
         if (!line) break;
@@ -172,7 +192,7 @@ export class Road {
       }
     }
     // ---- Pack animals: bread before sunrise, then in from the gates to the shops and out again, some all afternoon.
-    const gates = [...plan.gates.country, plan.gates.harbour].map((g) => at(this.lanes, g)).filter((x): x is On => !!x), shops = plan.shops.filter((s) => s.hours).map((s) => ({ s, on: at(this.lanes, s.at, 8) })).filter((x): x is { s: Shop; on: On } => !!x.on);
+    const gates = [...plan.gates.country, ...quays].map((g) => at(this.lanes, g)).filter((x): x is On => !!x), shops = plan.shops.filter((s) => s.hours).map((s) => ({ s, on: at(this.lanes, s.at, 8) })).filter((x): x is { s: Shop; on: On } => !!x.on);
     const near = (p: Spot, R: number, tries = 30) => { let best = shops[0], bd = Infinity; for (let k = 0; k < tries; k++) { const q = shops[Math.floor(r() * shops.length)], d = Math.abs(dist([q.s.at[0], -q.s.at[1]], p) - R * r()); if (d < bd) { bd = d; best = q; } } return best; };
     const go = (stops: On[], load: Load, h: number, slack: number, halts: number) => {
       const line: Spot[] = [];

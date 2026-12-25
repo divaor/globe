@@ -1,9 +1,10 @@
 // AD 79's people at work outside the walls, brought to life (Phase 4, step 4, docs/pompeii-3d-plan.md). work.ts knows who is at
 // what in which field, at the harbour, on the beaches and the roads, at any moment of each of the year's dates; here those near
 // the camera get one of some ninety bodies, and what they work with (tools.ts): the plough behind its two oxen, the boats on the
-// lagoon, hoes and baskets, jars and sacks on the shoulder.
+// lagoon, hoes and baskets, jars and sacks on the shoulder. In Ostia they are those of the river and the public places (ostia-work.ts).
 import type { Beast } from './beasts';
 import type { Folk, RGB, Who } from './folk';
+import { ostiaScenes } from './ostia-work';
 import type { DateId } from './seasons';
 import { Tools } from './tools';
 import type { City3DView } from './viewer';
@@ -76,10 +77,10 @@ export function countryOf79(view: City3DView, folk: Folk): (dt: number) => void 
   /** Who is near enough, and who of them gets a body. */
   const gather = (hour: number, t: number) => {
     const p = view.focus(), light = view.tier === 'light', most = BODIES[light ? 'light' : 'full'], R = p.dist ? Math.max(90, Math.min(240, p.dist * 0.55)) : light ? 105 : 150;
-    if (date !== view.info.date) { date = view.info.date; fixed = scenes(date, view.port); fields = new Map(); }
+    if (date !== view.info.date) { date = view.info.date; fixed = view.def.bare ? ostiaScenes(view.town!) : scenes(date, view.port); fields = new Map(); }
     const near = fixed.filter((g) => Math.hypot(g.at[0] - p.x, g.at[1] - p.z) < R + g.r);
     // (The fields are this date's once its crops stand in them.)
-    if (view.info.grown === date) for (const f of fieldsNear(p.x, p.z, R + 60)) {
+    if (!view.def.bare && view.info.grown === date) for (const f of fieldsNear(p.x, p.z, R + 60)) {
       let g = fields.get(f.key);
       if (g === undefined) fields.set(f.key, (g = gangAt(f, date, (x, z) => view.cropAt(x, z))));
       if (g && Math.hypot(g.at[0] - p.x, g.at[1] - p.z) < R + g.r) near.push(g);

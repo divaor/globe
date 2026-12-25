@@ -11228,10 +11228,11 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await page.context().close();
 }
 
-// 92b. Ostia in 3D (Phase 6, steps 1 to 3), on a phone: Ostia's card has "Walk through it in 3D". About AD 200 the Tiber's old bend
+// 92b. Ostia in 3D (Phase 6, steps 1 to 4), on a phone: Ostia's card has "Walk through it in 3D". About AD 200 the Tiber's old bend
 // and the sea lie where today there are fields; a tap on the Capitolium gives its card, a house and a lane where nothing is mapped say that
 // they are made up, the Round Temple that it wasn't there yet; the ground there today says it isn't mapped. There is nobody
-// to follow yet, so that button isn't there. In Walk, Go to sets one down before the bar's counter, in a room with a card of its own, and
+// to follow by name yet, so that button isn't there. People are in its streets, porters at its ships, carts on their way; a porter's card
+// tells what was found here, and there is a button for the sound. In Walk, Go to sets one down before the bar's counter, in a room with a card of its own, and
 // the streets lead from the forum to there. Compare shows both times; back closes it; the search finds it.
 {
   const { page, errors } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=12.288,41.754,8&lang=en');
@@ -11264,14 +11265,20 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     v.walkTo(at[0], -at[1]);
     const end = v.walk.way.at(-1);
     out.end = end ? Math.hypot(end[0] - at[0], end[1] + at[1]) : 99;
+    for (let k = 0; k < 240 && !(i.people && v.animals); k++) await new Promise((r) => setTimeout(r, 250));
+    out.people = i.people; out.trips = v.animals?.road.trips.length ?? 0; out.moored = [v.town.ships.length, v.town.lamps.length]; out.sound = !v.soundEl.hidden;
+    const porter = v.folk.then?.people.find((p) => p.part === 'docker');
+    out.porter = porter ? (v.personCard(porter), text()) : 'none';
+    v.hideCard();
     v.setView('fly');
     return out;
   });
-  check(/Walk through it in 3D \(preview\)/.test(btn) && o.state === 'ready' && /Ostia, about AD 200/.test(o.title) && o.meshes > 200 && o.triangles > 300000 && o.people === 0 && o.buttons === 'About AD 200,Today,Compare,Fly,Walk' && o.spots > 10 && o.compare === 'compare',
+  check(/Walk through it in 3D \(preview\)/.test(btn) && o.state === 'ready' && /Ostia, about AD 200/.test(o.title) && o.meshes > 200 && o.triangles > 300000 && o.buttons === 'About AD 200,Today,Compare,Fly,Walk' && o.spots > 10 && o.compare === 'compare',
     `Ostia opens from its card ("${btn}"): ${o.title}, ${o.meshes} meshes, ${Math.round(o.triangles)} triangles; ${o.buttons} ${o.error}`);
   check(/^Capitolium Temple/.test(o.capitolium) && /^Not mapped/.test(o.bare) && /^Imagined building/.test(o.house) && /^Imagined lane/.test(o.lane) && /^Round Temple Built after AD 200/.test(o.round) && /^The Tiber/.test(o.river) && o.lagoon.join() === 'true,false',
     `its cards: "${o.capitolium.slice(0, 60)}…", "${o.bare.slice(0, 50)}…", "${o.house.slice(0, 40)}…", "${o.lane.slice(0, 40)}…", "${o.round.slice(0, 40)}…", "${o.river.slice(0, 40)}…"; the lagoon was water and is land (${o.lagoon.join()})`);
   check(o.off < 0.6 && o.end < 1 && /^Counter room Part of: Bar on the Via di Diana/.test(o.room) && /Street About AD 200/.test(o.kerb), `on foot: before the counter (${o.off.toFixed(2)} m off), and a way there from the forum (${o.end.toFixed(2)} m off); "${o.room.slice(0, 50)}…", "${o.kerb.slice(0, 40)}…"`);
+  check(o.people > 150 && o.trips > 300 && o.moored[0] > 20 && o.moored[1] > 400 && o.sound && /Isis|river boat being loaded/.test(o.porter), `its life: ${o.people} people drawn, ${o.trips} trips by cart and pack animal, ${o.moored.join(' ships and ')} lamps; "${o.porter.slice(0, 60)}…"`);
   await F(() => window.atlas.shell.back());
   await page.waitForTimeout(500);
   const shut = await F(() => !window.atlas.city3d.isOpen && !document.querySelector('.c3d')), hits = await F(() => window.atlas.shell.search.extra.flatMap((f) => f('ostia 3d', (s) => (/Ostia in 3D/i.test(s) ? 80 : 0))).map((h) => h.label));

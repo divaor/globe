@@ -12,10 +12,16 @@ import { finder, shut } from './plots.mjs';
 /** Storeys of buildings that are known by name: as high as their walls' thickness or stairs tell, or the like of others. */
 const STOREYS = { w955071141: 4, w982097497: 4, w1132338136: 3, w1009198674: 3, w950196094: 3, w965035686: 3, w1069678050: 4, w375078505: 4, w982097333: 3, w1069720695: 3, w1069797007: 3, w1009176525: 3, w1270615441: 2, w952683659: 2 };
 
+/** Bakeries that were dug, about AD 200 all of them at work: the one in the block on the Via dei Molini (I,III,1), the one on the
+ * Semita dei Cippi (I,XIII,4), the House of the Ovens (II,VI,7); and one more by the Great Warehouse, where others lie undug. Whose
+ * ground they stood on is known, not which opening led to the mills: how many rooms with mills we put near each. */
+const BAKERIES = [{ at: [62, 118], R: 24, n: 2 }, { at: [178, -58], R: 34, n: 2 }, { at: [287, 262], R: 32, n: 2 }, { at: [150, 118], R: 34, n: 1 }];
+
 /** Seeds of the outer plaster (colours.ts) that come out cream, white, ochre, and now and then red. */
 const PLASTER = [4, 39, 74, 109, 144, 179, 214, 249, 21, 57, 92, 127, 161, 196, 231, 57, 127, 196, 31, 66, 101, 136, 171, 12, 82, 150];
 
 export function fillTown(M, B, lay, { streets, squares, kindOf, taken, rooms }) {
+  const { life } = rooms, ovens = BAKERIES.map((b) => ({ ...b }));
   const { plots, lanes } = lay, houseAt = finder([...plots.map((p) => [[shut(p.ring)]]), ...taken]);
   // The street a front stands on: how wide it is, whether it is a main one.
   const ways = [...streets.flatMap((s) => s.lines.map((l) => ({ c: s.c, l }))), ...lanes.map((l) => ({ c: l.c, l: l.line })), ...lay.made.map((l) => ({ c: 2.1, l: l.line }))];
@@ -51,7 +57,12 @@ export function fillTown(M, B, lay, { streets, squares, kindOf, taken, rooms }) 
     const box4 = (F, s0, s1, r, D, k = 0) => [F.P(s0 - k, -r + k), F.P(s1 + k, -r + k), F.P(s1 + k, -r - D - k), F.P(s0 - k, -r - D - k)];
     return {
       pl,
-      shop: (F, c, w, open, r) => { for (const D of [5, 4.1, 3.3, 2.5]) if (pl.fit(box4(F, c - w / 2, c + w / 2, r, D), box4(F, c - w / 2, c + w / 2, r, D, 0.16))) { rooms.shop(F, c - w / 2, c + w / 2, open, r, D, sureIn, { seed: seedOf(F.P(c), 71) }); return true; } return false; },
+      shop: (F, c, w, open, r, face) => {
+        const near = !face && w > 3.5 && ovens.find((o) => o.n > 0 && Math.hypot(F.P(c)[0] - o.at[0], F.P(c)[1] - o.at[1]) < o.R);
+        if (near) for (const D of [10.2, 9.1, 7, 4.3]) if (pl.fit(box4(F, c - w / 2, c + w / 2, r, D), box4(F, c - w / 2, c + w / 2, r, D, 0.16))) { near.n--; return rooms.bakery(F, c - w / 2, c + w / 2, open, r, D, sureIn); }
+        for (const D of [5, 4.1, 3.3, 2.5]) if (pl.fit(box4(F, c - w / 2, c + w / 2, r, D), box4(F, c - w / 2, c + w / 2, r, D, 0.16))) { rooms.shop(F, c - w / 2, c + w / 2, open, r, D, sureIn, { seed: seedOf(F.P(c), 71), face }); return true; }
+        return false;
+      },
       stairs: (F, c, r) => { for (const D of [5, 4.2, 3.4]) if (pl.fit(box4(F, c - 0.74, c + 0.74, r, D), box4(F, c - 0.74, c + 0.74, r, D, 0.16))) { rooms.stairway(F, c, r, D, sureIn, 3.3); return true; } return false; },
     };
   }
@@ -85,7 +96,7 @@ export function fillTown(M, B, lay, { streets, squares, kindOf, taken, rooms }) 
     // Covered walks along the Decumanus: on many of its fronts from the Porta Romana to the theatre, and by the Porta Marina.
     const bal = at(p.at, 36) < 0.4, walk = o.arcade ?? ((p.at[0] > 300 || p.at[1] < -225) && p.box.W > 12.5 && at(p.at, 37) < 0.7 ? 4 : 0);
     const In = inside(p, C, sure), W = wayIn(p, C, 0.95), deep = (i) => (s[i] > 4.5 && walk ? walk + 0.5 : 0.4);
-    if (W) In.pl.taken.push(passage(W, deep(W.i), 2.9, GUESS));
+    if (W) { In.pl.taken.push(passage(W, deep(W.i), 2.9, GUESS)); life?.door(W.F, (W.s0 + W.s1) / 2, false, 0.95); }
     // (The widest street's side first: its shops get the space at the corners.)
     p.ring.map((a, i) => i).sort((x, y) => s[y] - s[x]).forEach((i) => {
       const F = B.side(p.ring[i], p.ring[(i + 1) % p.ring.length]);
@@ -125,8 +136,8 @@ export function fillTown(M, B, lay, { streets, squares, kindOf, taken, rooms }) 
     const sure = p.sure === GUESS ? GUESS : LIKE, L = { ...look(p, sure) }, eave = 4.9, C = court(p, 5.6, 5.5), e = [L.seed, 0, sure, L.tone];
     // (Round its court runs a covered walk, 1.9 m deep; the way in from the street ends there.)
     const walkIn = C && shrinkOut(C, 1.9), In = inside(p, walkIn, sure), W = wayIn(p, walkIn, 0.85);
-    if (W) In.pl.taken.push(passage(W, 0.4, 2.9, GUESS));
-    p.ring.forEach((a, i) => { const F = B.side(a, p.ring[(i + 1) % p.ring.length]); if (F.L < 0.05) return; if (p.sides[i]) B.front(F, { n: 1, ...L, sure, eave, kind: p.sides[i] >= 2.4 ? 'main' : 'lane', inside: In, pass: W?.i === i ? [{ s0: W.s0, s1: W.s1, h1: 2.9 }] : [] }); else B.flat(F, L.mat, 0, F.L, 0, eave, e); });
+    if (W) { In.pl.taken.push(passage(W, 0.4, 2.9, GUESS)); life?.door(W.F, (W.s0 + W.s1) / 2, true, 0.85); }
+    p.ring.forEach((a, i) => { const F = B.side(a, p.ring[(i + 1) % p.ring.length]); if (F.L < 0.05) return; if (p.sides[i]) B.front(F, { n: 1, ...L, sure, eave, rich: !W, kind: p.sides[i] >= 2.4 ? 'main' : 'lane', inside: In, pass: W?.i === i ? [{ s0: W.s0, s1: W.s1, h1: 2.9 }] : [] }); else B.flat(F, L.mat, 0, F.L, 0, eave, e); });
     if (!C) { B.roof(p.ring, { eave, e: [L.seed, 2, sure, 0], free: p.sides.map((x) => x > 0), gable: L.mat, tone: L.tone }); note('domus'); return; }
     B.shade(0.3, () => walkIn.forEach((a, i) => { const Q = B.side(walkIn[(i + 1) % 4], a); B.band(Q, 'plaster-in', 0, eave - 0.1, W?.j === i ? [{ s0: W.q0, s1: W.q1, h0: 0, h1: 2.9, r: 0.35, fill: 'pass', walk: 1 }] : [], [40, 1, sure, 0]); }));
     C.forEach((a, i) => { const F = B.side(C[(i + 1) % 4], a), m = Math.max(2, Math.round(F.L / 2.6)); for (let k = 0; k < m; k++) B.column(F.P((F.L * k) / m), 0, 3.6, 0.2, [L.seed, 2, sure, 0], 6); B.flat(F, 'plaster-out', 0, F.L, 3.6, eave + 0.02, e, 0.16); });
@@ -176,6 +187,8 @@ export function fillTown(M, B, lay, { streets, squares, kindOf, taken, rooms }) 
     M.at(...p.at); p.seed = seedOf(p.at); p.sides = sides(p.ring);
     const w = Math.max(0, ...p.sides), kind = p.of ? kindOf(p.of.name ?? '', p.of.building, p.of.site) : '', r = at(p.at, 1), small = p.box.W < 4.6 || p.area < 42;
     p.kind = kind;
+    // (The bakery's block on the Via dei Molini: its mills stood in long rooms, so it has no court here.)
+    if (inRing([60, 118], shut(p.ring))) { insula(p, 3, { court: null }); continue; }
     if (p.tomb || (!p.inside && p.of && kind === 'lot')) { room(p, 3.2 + 1.6 * r); continue; } // tombs by the roads
     if (p.of) {
       const n = STOREYS[p.of.id];
