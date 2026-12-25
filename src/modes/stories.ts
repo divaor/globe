@@ -188,10 +188,10 @@ export interface CollectionItem extends Omit<Item, 'first'> {
 }
 
 /** The collections of stories. */
-export type StoryKind = 'wars' | 'eras' | 'food' | 'structures' | 'people' | 'life' | 'games' | 'sports' | 'breeds' | 'journeys' | 'beliefs' | 'writing' | 'plagues' | 'disasters' | 'music' | 'books' | 'art' | 'inventions' | 'heritage' | 'space' | 'lives';
+export type StoryKind = 'wars' | 'eras' | 'food' | 'structures' | 'living' | 'people' | 'life' | 'games' | 'sports' | 'breeds' | 'journeys' | 'beliefs' | 'writing' | 'plagues' | 'disasters' | 'music' | 'books' | 'art' | 'inventions' | 'heritage' | 'space' | 'lives';
 /** A collection's icon and name (for lists outside Time travel, such as the travel guide's History here). */
 export const storyKind = (k: StoryKind) => ({ icon: KINDS[k].icon, name: KINDS[k].name });
-export const STORY_KINDS: StoryKind[] = ['wars', 'eras', 'food', 'structures', 'people', 'life', 'games', 'sports', 'breeds', 'journeys', 'beliefs', 'writing', 'plagues', 'disasters', 'music', 'books', 'art', 'inventions', 'heritage', 'space', 'lives'];
+export const STORY_KINDS: StoryKind[] = ['wars', 'eras', 'food', 'structures', 'living', 'people', 'life', 'games', 'sports', 'breeds', 'journeys', 'beliefs', 'writing', 'plagues', 'disasters', 'music', 'books', 'art', 'inventions', 'heritage', 'space', 'lives'];
 /** The collections, with the add-ons' Custom stories (v0.58.0): not in STORY_KINDS, its stories come from a StorySource. */
 export type CollectionKind = StoryKind | 'addons';
 /** `paleo`: its old steps are drawn on the continents of their age. `worlds`: its steps may happen on another world. */
@@ -200,6 +200,7 @@ const KINDS: Record<CollectionKind, { dir: string; hash: string; icon: string; n
   eras: { dir: 'eras', hash: 'eras', icon: '🎨', name: { en: 'Eras and ideas', es: 'Épocas e ideas' } },
   food: { dir: 'food', hash: 'food', icon: '🌾', name: { en: 'Food through time', es: 'La comida en el tiempo' } },
   structures: { dir: 'structures', hash: 'structures', icon: '🏛️', name: { en: 'Great structures', es: 'Grandes construcciones' } },
+  living: { dir: 'living', hash: 'living', icon: '🏘️', name: { en: 'Homes, streets and daily life', es: 'Casas, calles y vida diaria' } },
   people: { dir: 'people', hash: 'people', icon: '🏺', name: { en: 'Peoples and civilizations', es: 'Pueblos y civilizaciones' } },
   life: { dir: 'life', hash: 'life', icon: '🦕', name: { en: 'Life through time', es: 'La vida en el tiempo' }, paleo: true },
   games: { dir: 'games', hash: 'games', icon: '🏅', name: { en: 'Games of the world', es: 'Juegos del mundo' } },
@@ -236,6 +237,9 @@ export interface StorySource {
   /** More at the end of a step's details (where the story comes from). */
   details?: (c: Conflict, st: Step) => HTMLElement[];
 }
+/** A home of "Homes, streets and daily life" that the Homes of the world filter has too (layers/packs/homes.ts fills this in). */
+export const homesHook: { links?: (it: Omit<Item, 'first'>) => { label: string; href?: string; onClick?: () => void }[] } = {};
+
 /**
  * Lives on the map (set by lives/lives.ts): its own list of lives, two lives side by side ("a~b"), and what it adds
  * to a step's details and to a marker's card.
@@ -559,6 +563,19 @@ export class StoryMode {
         return b;
       };
       wrap.append(h('div', { class: 'chip-row' }, filter('sports-today', '🏟️', L('Sports today: where each is played', 'El deporte hoy: dónde se juega cada uno')), filter('sports', '⚽', L('Where sports were born', 'Dónde nacieron los deportes'))));
+    }
+    // Homes, streets and daily life (v0.94.0): the homes of the world, and who has safe water, a safe toilet and a clean
+    // kitchen today, on the map.
+    if (this.kind === 'living') {
+      const filter = (id: string, ic: string, label: string) => {
+        const b = h('button', { type: 'button', class: 'pill story-browse-all', 'data-filter': id }, `${ic} ${label}`);
+        b.addEventListener('click', () => { this.shell.sheet.close(); void this.app.activate(id); });
+        return b;
+      };
+      wrap.append(h('div', { class: 'chip-row' }, filter('homes', '🏡', L('Homes of the world, on the map', 'Casas del mundo, en el mapa')),
+        filter('fact-water_safe_pct', '🚰', L('Who has safe water at home', 'Quién tiene agua segura en casa')),
+        filter('fact-toilet_safe_pct', '🚽', L('Who has a safe toilet', 'Quién tiene un baño seguro')),
+        filter('fact-clean_cooking_pct', '🍳', L('Who cooks without smoke', 'Quién cocina sin humo'))));
     }
     // Animals we tamed and bred (v0.77.0; horses and pack animals v0.78.0; farm animals v0.79.0; pets v0.80.0): the breeds
     // where each took shape, and the stories' places, on the map.
@@ -1623,6 +1640,8 @@ export class StoryMode {
     }
     // A person with a life in Lives on the map: follow it. A place to visit: its city's guide.
     links.push(...(livesHook.links?.(c, it) ?? []));
+    // A kind of home: its card on the Homes of the world filter.
+    if (this.kind === 'living' && !this.source) links.push(...(homesHook.links?.(it) ?? []));
     const sub = [cat ? `${cat.icon} ${tx(cat.name)}` : '', c ? tx(c.name) : ''].filter(Boolean).join(' · ');
     // A Games' host city: its medal table (or a World Cup's last four) under the facts.
     const g = it.type === 'games' ? c?.steps.find((st) => st.games && `games-${st.games.id}` === it.id)?.games : undefined;

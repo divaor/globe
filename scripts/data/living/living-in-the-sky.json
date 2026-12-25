@@ -1,0 +1,1335 @@
+{
+  "id": "living-in-the-sky",
+  "name": { "en": "Flats: living above each other", "es": "Departamentos: vivir unos encima de otros" },
+  "icon": "🏢",
+  "era": "ancient",
+  "region": { "en": "The whole world", "es": "Todo el mundo" },
+  "start": "-218",
+  "end": "2026",
+  "summary": { "en": "Two thousand years of neighbours overhead: Rome's rickety insulae, mud towers, tenements and maids' rooms, brooms against landlords, council palaces, concrete panels, and who can pay for a flat today.", "es": "Dos mil años de vecinos en el piso de arriba: las ínsulas destartaladas de Roma, torres de barro, conventillos y cuartos de criada, escobas contra los caseros, palacios municipales, paneles de concreto, y quién puede pagar hoy un departamento." },
+  "camera": { "lon": 15, "lat": 38, "zoom": 1.6 },
+  "sides": [
+    {
+      "id": "panels",
+      "name": { "en": "Panel housing: the USSR and its allies", "es": "Vivienda de paneles: la URSS y sus aliados" },
+      "color": "#8e5a2b"
+    },
+    {
+      "id": "flats",
+      "name": { "en": "Mostly flats: over half of people (Europe 2024, Singapore 2026) or of homes (South Korea 2025)", "es": "Mayoría en departamentos: más de la mitad de la gente (Europa 2024, Singapur 2026) o de las viviendas (Corea del Sur 2025)" },
+      "color": "#2e86c1"
+    }
+  ],
+  "steps": [
+    {
+      "date": "-218",
+      "title": { "en": "Rome stacks its people", "es": "Roma apila a su gente" },
+      "text": { "en": "Rome had a million people and nowhere to put them, so it went up: blocks of five floors and more, shops at street level, a single room under the tiles for the poor. The Romans called a block an insula, an island.", "es": "Roma tenía un millón de habitantes y ningún lugar donde ponerlos, así que creció hacia arriba: edificios de cinco pisos o más, negocios a la calle y un cuarto bajo las tejas para los pobres. Los llamaban «ínsulas»." },
+      "details": { "en": "The higher you lived, the less you paid and the worse you slept. The first floor up might have several rooms, painted walls, even window panes. Above that came wooden stairs, partitions and lodgers. There was no water upstairs: you carried it, or paid a carrier, and you cooked on a brazier in a building full of wood. Slops went into a vat under the stairs or out of the window. The poet Martial complained of his three long flights, and Juvenal of a city held up mostly by thin props, where landlords papered over the cracks and told tenants to sleep well. After fires and collapses, Augustus limited new street fronts to 70 Roman feet, about 21 metres, and Trajan cut it to 60. A 4th-century register counts some 46,000 insulae and only about 1,800 private houses. Scholars still argue over what exactly was being counted, but nearly everyone in Rome lived over, under or beside someone else.", "es": "Cuanto más arriba se vivía, menos se pagaba y peor se dormía. El primer piso podía tener varios cuartos, paredes pintadas y hasta vidrios. Más arriba venían las escaleras de madera, los tabiques y los inquilinos de paso. No había agua: se subía a mano o se pagaba a un aguatero, y se cocinaba en un brasero en un edificio lleno de madera. Las aguas sucias iban a una tinaja bajo la escalera o por la ventana. El poeta Marcial se quejaba de sus tres tramos largos, y Juvenal, de una ciudad sostenida con puntales flacos, donde los dueños tapaban las grietas y mandaban a los inquilinos a dormir tranquilos. Tras incendios y derrumbes, Augusto limitó las fachadas nuevas a 70 pies romanos, unos 21 metros, y Trajano las bajó a 60. Un registro del siglo IV cuenta unas 46 000 ínsulas y solo unas 1800 casas particulares. Todavía se discute qué se contaba exactamente, pero casi todos en Roma vivían encima, debajo o al lado de alguien." },
+      "camera": { "lon": 12.42, "lat": 41.84, "zoom": 30 },
+      "places": [
+        {
+          "id": "livy-ox",
+          "name": { "en": "The ox on the third floor", "es": "El buey del tercer piso" },
+          "at": [12.481, 41.8887],
+          "cat": "event",
+          "type": "event",
+          "date": "-218",
+          "place": { "en": "Forum Boarium, Rome, Italy", "es": "Foro Boario, Roma, Italia" },
+          "text": { "en": "The historian Livy lists bad omens for the winter of 218 BC. In the cattle market an ox climbed the stairs to the third storey of a house and, scared by the shouts of the tenants, threw itself off.", "es": "El historiador Livio enumera los malos augurios del invierno del 218 a. C. En el mercado de ganado, un buey subió por la escalera hasta el tercer piso de una casa y, asustado por los gritos de los vecinos, se arrojó." },
+          "details": { "en": "Livy tells it, two centuries later, because the priests wrote it down as a sign that the gods were angry: Hannibal had just crossed the Alps. For us it is a different kind of sign. By 218 BC a house of three storeys, with stairs wide enough for an ox and tenants to frighten it, was nothing to remark on. The ox was the news, not the building. It is among the oldest known mentions of ordinary people living stacked in Rome.", "es": "Livio lo cuenta dos siglos después, porque los sacerdotes lo anotaron como señal de que los dioses estaban enojados: Aníbal acababa de cruzar los Alpes. Para nosotros es otra clase de señal. En el 218 a. C., una casa de tres pisos, con una escalera donde cabía un buey y vecinos que lo asustaran, no le llamaba la atención a nadie. La noticia era el buey, no el edificio. Es una de las menciones más antiguas que se conocen de gente común viviendo apilada en Roma." },
+          "wiki": { "en": "Forum Boarium", "es": "Foro Boario" }
+        },
+        {
+          "id": "crassus",
+          "name": { "en": "Crassus, the landlord", "es": "Craso, el casero" },
+          "at": [12.4853, 41.8925],
+          "cat": "person",
+          "type": "person",
+          "date": "-70",
+          "life": ["-115", "-53"],
+          "place": { "en": "Rome, Italy", "es": "Roma, Italia" },
+          "text": { "en": "Rome's richest man bought houses while they were burning, and the ones next door, from owners too frightened to bargain. He kept more than 500 enslaved architects and builders.", "es": "El hombre más rico de Roma compraba casas mientras ardían, y también las de al lado, a dueños demasiado asustados para regatear. Tenía más de 500 arquitectos y albañiles esclavizados." },
+          "details": { "en": "The story comes from Plutarch, who thought it shameful, and who adds that most of Rome came into his hands this way. Property was where senators put their money, since trade was beneath them, and rents were high. Cicero owned blocks as well; in one letter he jokes that two of his shops have collapsed and that even the mice have moved out, never mind the tenants. Between owner and tenant stood middlemen who leased a whole building and let it room by room. Rent day came on the first of July. Those who couldn't pay were on the street with their bed, a table and a lamp, as Martial describes.", "es": "Lo cuenta Plutarco, que lo consideraba vergonzoso, y agrega que así llegó a sus manos la mayor parte de Roma. Los senadores ponían su dinero en propiedades, porque el comercio era indigno de ellos, y los alquileres eran altos. Cicerón también tenía edificios; en una carta bromea con que dos de sus locales se han caído y que hasta los ratones se mudaron, ni hablar de los inquilinos. Entre el dueño y el inquilino había intermediarios que tomaban el edificio entero y lo alquilaban cuarto por cuarto. Se pagaba el primero de julio. Quien no podía quedaba en la calle con su cama, una mesa y una lámpara, como describe Marcial." },
+          "wiki": { "en": "Marcus Licinius Crassus", "es": "Marco Licinio Craso" }
+        },
+        {
+          "id": "insula-ara-coeli",
+          "name": { "en": "A block under the Capitol", "es": "Un edificio al pie del Capitolio" },
+          "at": [12.4818, 41.8935],
+          "cat": "block",
+          "type": "structure",
+          "date": "110",
+          "place": { "en": "Insula dell'Ara Coeli, Rome, Italy", "es": "Insula dell'Ara Coeli, Roma, Italia" },
+          "text": { "en": "Wedged against the hill stand the lower floors of a five-storey block: shops, then decent rooms, then rows of dark little cells. By one estimate some 380 people lived here.", "es": "Encajados contra la colina quedan los pisos bajos de un edificio de cinco plantas: negocios, luego cuartos decentes, luego filas de celdas oscuras. Según un cálculo, vivían aquí unas 380 personas." },
+          "details": { "en": "It survived because the Middle Ages built a church on it, and was dug out in the 1920s when Mussolini cleared the neighbourhood around the Capitol. Climb it in your mind and society changes with each flight. The shopkeeper slept on a wooden loft above his counter. On the second floor there was light and a little space. On the third, doors open off a corridor into rooms of about ten square metres, some without a window, and each perhaps held a family. Tourists on their way to the Colosseum walk past without noticing: it looks like a cellar.", "es": "Sobrevivió porque la Edad Media construyó una iglesia encima, y la desenterraron en la década de 1920, cuando Mussolini despejó el barrio que rodeaba el Capitolio. Al subir con la imaginación, la sociedad cambia en cada tramo. El tendero dormía en un altillo de madera sobre el mostrador. En el segundo piso había luz y algo de espacio. En el tercero, un pasillo da a cuartos de unos diez metros cuadrados, algunos sin ventana, y en cada uno quizá vivía una familia. Los turistas que van al Coliseo pasan de largo: parece un sótano." },
+          "how": { "en": "Builders poured lime mortar and rubble between brick faces, floor by floor, over vaulted shops. The upper storeys were lighter, with timber beams and partitions.", "es": "Se echaba mortero de cal con cascotes entre caras de ladrillo, piso por piso, sobre negocios abovedados. Los pisos altos eran más livianos, con vigas y tabiques de madera." },
+          "facts": [
+            {
+              "label": { "en": "Walls", "es": "Paredes" },
+              "value": { "en": "Concrete faced with brick", "es": "Concreto revestido de ladrillo" }
+            },
+            {
+              "label": { "en": "Floor", "es": "Piso" },
+              "value": { "en": "Concrete vaults below, timber above", "es": "Bóvedas de concreto abajo, madera arriba" }
+            },
+            {
+              "label": { "en": "Answer to", "es": "Responde a" },
+              "value": { "en": "A million people within walking distance of the Forum", "es": "Un millón de personas a distancia de a pie del Foro" }
+            }
+          ],
+          "whs": 91,
+          "wiki": { "en": "Insula dell'Ara Coeli", "es": "Insula dell'Ara Coeli" }
+        },
+        {
+          "id": "ostia-house-of-diana",
+          "name": { "en": "House of Diana, Ostia", "es": "Casa de Diana, Ostia" },
+          "at": [12.289, 41.754],
+          "cat": "block",
+          "type": "structure",
+          "date": "140",
+          "place": { "en": "Ostia Antica, Italy", "es": "Ostia Antica, Italia" },
+          "text": { "en": "In Rome's port you can still walk into a block of flats: shops with counters, a stair straight from the street, a courtyard for light with a shared cistern, and one latrine for everybody.", "es": "En el puerto de Roma todavía se puede entrar a un edificio de departamentos: negocios con mostrador, una escalera directa a la calle, un patio de luz con cisterna compartida y una sola letrina para todos." },
+          "details": { "en": "Ostia silted up and emptied, so nobody built over it. Its brick fronts, with balconies and big windows on the street, look oddly modern, like a district of Naples or Barcelona. The House of Diana had at least three floors, probably four. The best flats in town had a long hall lit by large windows, with a good room at each end. The poorest tenants had a bed space. Next door is a bar with a marble counter and a painted menu, because in rooms without a kitchen people ate out, standing up: chickpeas, sausages, hot wine.", "es": "Ostia quedó tapada por el limo y se vació, así que nadie construyó encima. Sus frentes de ladrillo, con balcones y ventanas grandes a la calle, parecen raramente modernos, como un barrio de Nápoles o de Barcelona. La Casa de Diana tenía por lo menos tres pisos, probablemente cuatro. Los mejores departamentos tenían un pasillo largo con ventanales y un buen cuarto en cada punta. Los inquilinos más pobres, un lugar donde poner la cama. Al lado hay un bar con mostrador de mármol y un menú pintado, porque en cuartos sin cocina se comía afuera y de pie: garbanzos, salchichas, vino caliente." },
+          "wiki": { "en": "Ostia Antica", "es": "Ostia Antica" }
+        }
+      ]
+    },
+    {
+      "date": "1047",
+      "title": { "en": "Mountain houses on the Nile", "es": "Casas como montañas junto al Nilo" },
+      "text": { "en": "A Persian traveller saw Fustat, old Cairo, from afar and took it for a mountain. He wrote of houses of seven storeys and some of fourteen, with a garden on one of the roofs.", "es": "Un viajero persa vio Fustat, el viejo Cairo, desde lejos y la tomó por una montaña. Escribió sobre casas de siete pisos y algunas de catorce, con un jardín en una de las azoteas." },
+      "details": { "en": "Medieval Europe had few towns above 50,000 people. Fustat and Cairo had several times that, squeezed between the river and the desert, and lived upwards. Al-Muqaddasi, writing around 985, compared the houses to minarets and said that up to 200 people might live in one, mostly in the middle floors, since the ground floor was left empty or used for stores. Nasir Khusraw's fourteen storeys may be a traveller's exaggeration, and no such tower survives. But the documents of the city's Jewish community, kept for centuries in a synagogue storeroom, back up the picture: they show Muslims, Christians and Jews sharing buildings, renting floors, and owning a fraction of a house. Diggers found cesspits, water pipes and shafts for air in the ruins. Fustat burned in 1168, and its people moved to Cairo next door, where the rental block above a warehouse, the rab', carried on until modern times.", "es": "En la Europa medieval pocas ciudades pasaban de 50 000 habitantes. Fustat y El Cairo tenían varias veces eso, apretadas entre el río y el desierto, y vivían hacia arriba. Al-Muqaddasi, hacia 985, comparó las casas con alminares y dijo que en una podían vivir hasta 200 personas, sobre todo en los pisos del medio, porque la planta baja quedaba vacía o servía de depósito. Los catorce pisos de Nasir Jusraw pueden ser exageración de viajero, y no queda en pie ninguna torre así. Pero los documentos de la comunidad judía, guardados durante siglos en el depósito de una sinagoga, respaldan la imagen: musulmanes, cristianos y judíos compartían edificios, alquilaban pisos y eran dueños de una fracción de una casa. En las ruinas aparecieron pozos ciegos, cañerías y conductos de aire. Fustat ardió en 1168 y su gente se mudó a El Cairo, al lado, donde el edificio de alquiler encima de un depósito, el rab', siguió hasta la época moderna." },
+      "camera": { "lon": 31.25, "lat": 30.025, "zoom": 30 },
+      "places": [
+        {
+          "id": "fustat-tower-houses",
+          "name": { "en": "The tall houses of Fustat", "es": "Las casas altas de Fustat" },
+          "at": [31.236, 30.006],
+          "cat": "block",
+          "type": "place",
+          "date": "1047",
+          "until": "1168",
+          "place": { "en": "Fustat, Cairo, Egypt", "es": "Fustat, El Cairo, Egipto" },
+          "text": { "en": "On a seven-storey roof, wrote Nasir Khusraw, a man had raised a calf until it was an ox. Up there it turned a water wheel that watered orange and banana trees and flowers.", "es": "En una azotea de siete pisos, escribió Nasir Jusraw, un hombre había criado un ternero hasta hacerlo buey. Ahí arriba movía una noria que regaba naranjos, bananos y flores." },
+          "details": { "en": "Nasir Khusraw came from what is now Tajikistan, a tax official who had given up wine and gone on pilgrimage after a dream. He counted things for a living and liked to give figures, which historians treat with care. He says that lamps burned all day in some streets because the houses shut out the sun. The buildings were of brick, with wooden floors, light wells and wind-scoops on the roof that caught the breeze from the north. Water came up on the backs of donkeys and men, 52,000 camels' worth a day by his count.", "es": "Nasir Jusraw venía de lo que hoy es Tayikistán: un funcionario de impuestos que había dejado el vino y salido en peregrinación después de un sueño. Vivía de contar cosas y le gustaba dar cifras, que los historiadores toman con cuidado. Dice que en algunas calles había lámparas encendidas todo el día porque las casas tapaban el sol. Los edificios eran de ladrillo, con pisos de madera, patios de luz y captadores en el techo que recogían la brisa del norte. El agua subía a lomo de burro y de hombre, la carga de 52 000 camellos por día según su cuenta." },
+          "wiki": { "en": "Fustat", "es": "Fustat" }
+        },
+        {
+          "id": "geniza-house-shares",
+          "name": { "en": "One twenty-fourth of a house", "es": "La veinticuatroava parte de una casa" },
+          "at": [31.2311, 30.0058],
+          "cat": "block",
+          "type": "work",
+          "date": "1100",
+          "place": { "en": "Ben Ezra Synagogue, Cairo, Egypt", "es": "Sinagoga Ben Ezra, El Cairo, Egipto" },
+          "text": { "en": "Hundreds of thousands of scraps of paper survived in this synagogue. Among them are deeds in which people buy, sell, pawn or give a daughter a few 24ths of a house, floor and all.", "es": "En esta sinagoga sobrevivieron cientos de miles de papeles. Entre ellos hay escrituras en las que la gente compra, vende, empeña o da a una hija unas pocas veinticuatroavas partes de una casa." },
+          "details": { "en": "Nothing with God's name on it could be thrown away, so letters, bills and contracts were dropped through a hole into a closed room, the geniza, and stayed there for up to a thousand years. The historian S. D. Goitein spent his life reading them. We meet a widow who lets her upper floor, partners quarrelling over a shared stair, a buyer who insists that no window may look into his courtyard. A bride's share of a house was her safety net. It is one of the earliest close-ups we have of how neighbours of several religions got along, or didn't, on the same staircase.", "es": "Nada que llevara el nombre de Dios se podía tirar, así que cartas, cuentas y contratos se echaban por un hueco a un cuarto cerrado, la geniza, y allí quedaban hasta mil años. El historiador S. D. Goitein pasó la vida leyéndolos. Conocemos a una viuda que alquila su piso alto, a unos socios que se pelean por la escalera compartida, a un comprador que exige que ninguna ventana dé a su patio. La parte de una casa que recibía una novia era su red de seguridad. Es uno de los primeros retratos de cerca de cómo se llevaban, o no, vecinos de varias religiones en una misma escalera." },
+          "whs": 89,
+          "wiki": { "en": "Cairo Geniza", "es": "Geniza de El Cairo" }
+        },
+        {
+          "id": "wikala-al-ghuri",
+          "name": { "en": "Flats over the warehouse", "es": "Departamentos sobre el depósito" },
+          "at": [31.2618, 30.0454],
+          "cat": "block",
+          "type": "structure",
+          "date": "1505",
+          "country": "EGY",
+          "place": { "en": "Wikala of al-Ghuri, Cairo, Egypt", "es": "Wikala de al-Ghuri, El Cairo, Egipto" },
+          "text": { "en": "Merchants kept goods and camels below. Above, with their own entrance from the street, were flats let by the month, each on three levels, with a latrine and lattice windows over the court.", "es": "Los mercaderes guardaban abajo mercancías y camellos. Arriba, con entrada propia desde la calle, había departamentos por mes, cada uno en tres niveles, con letrina y celosías sobre el patio." },
+          "details": { "en": "Sultan al-Ghuri built it as an investment, and the rents paid for his mosque and school across the way. That was the usual arrangement: a pious foundation, a waqf, owned the block, and a caretaker collected the money and mended the stairs. The tenants were craftsmen and small traders who could not afford a courtyard house. Turning the flat on its side was clever. Each family had its own staircase inside, so it had a reception room, a bedroom and a roof terrace to sleep on in summer, and nobody walked through anybody else's home. It is now an arts centre.", "es": "El sultán al-Ghuri lo hizo como inversión, y los alquileres pagaban su mezquita y su escuela, enfrente. Era lo habitual: una fundación piadosa, un waqf, era dueña del edificio, y un encargado cobraba y arreglaba las escaleras. Los inquilinos eran artesanos y pequeños comerciantes que no podían pagar una casa con patio. Repartir el departamento hacia arriba fue ingenioso. Cada familia tenía su escalera adentro, y así su sala, su dormitorio y una azotea para dormir en verano, sin que nadie pasara por la casa de otro. Hoy es un centro cultural." },
+          "facts": [
+            {
+              "label": { "en": "Walls", "es": "Paredes" },
+              "value": { "en": "Stone below, brick above", "es": "Piedra abajo, ladrillo arriba" }
+            },
+            {
+              "label": { "en": "Roof", "es": "Techo" },
+              "value": { "en": "Flat, used for sleeping in the hot months", "es": "Plano, para dormir en los meses de calor" }
+            },
+            {
+              "label": { "en": "Answer to", "es": "Responde a" },
+              "value": { "en": "Dear land, and traders who stayed for a season", "es": "Suelo caro y mercaderes que se quedaban una temporada" }
+            }
+          ],
+          "whs": 89
+        }
+      ]
+    },
+    {
+      "date": "1100",
+      "title": { "en": "Pueblo villages, floor on floor", "es": "Pueblos de varios pisos" },
+      "text": { "en": "In the dry south-west of North America, Pueblo people built terraced villages up to five storeys high, where one family's roof is the next one's front yard. Some have been lived in for nearly 1,000 years.", "es": "En el suroeste seco de América del Norte, la gente pueblo levantó aldeas escalonadas de hasta cinco pisos, donde el techo de una familia es el patio de otra. Algunas llevan casi 1000 años habitadas." },
+      "details": { "en": "Rooms were added in rows, like cells in a honeycomb. Those at the back and at the bottom, dark and cool, kept two or three years of maize, for the rains could fail. People lived in front and above, where the terraces catch the winter sun. There were no street doors at first: you climbed a ladder to the roof and went down another through the smoke hole, and in danger the ladders were pulled up. Much of life went on outside, on the roofs, where women ground maize, dried peaches and chillies, and gathered to watch the dances in the plaza. In many pueblos the houses belong to the women and pass from mother to daughter. Today there are 19 pueblos in New Mexico, and the Hopi villages in Arizona, besides Ysleta del Sur in Texas. Most families now live in newer houses nearby and keep the old rooms for feast days.", "es": "Los cuartos se agregaban en filas, como celdas de un panal. Los de atrás y los de abajo, oscuros y frescos, guardaban maíz para dos o tres años, porque la lluvia podía fallar. Se vivía adelante y arriba, donde las terrazas reciben el sol de invierno. Al principio no había puertas a la calle: se subía por una escalera de mano al techo y se bajaba por otra a través del hueco del humo, y ante el peligro se retiraban las escaleras. Buena parte de la vida pasaba afuera, en los techos, donde las mujeres molían maíz, secaban duraznos y chiles y se juntaban a ver las danzas de la plaza. En muchos pueblos las casas son de las mujeres y pasan de madre a hija. Hoy hay 19 pueblos en Nuevo México, además de las aldeas hopi de Arizona e Ysleta del Sur en Texas. Casi todas las familias viven ahora en casas más nuevas, cerca, y guardan los cuartos viejos para los días de fiesta." },
+      "camera": { "lon": -106.7, "lat": 35.75, "zoom": 14 },
+      "places": [
+        {
+          "id": "pueblo-bonito",
+          "name": { "en": "Pueblo Bonito", "es": "Pueblo Bonito" },
+          "at": [-107.9617, 36.0607],
+          "cat": "block",
+          "type": "site",
+          "date": "850",
+          "until": "1150",
+          "country": "USA",
+          "place": { "en": "Chaco Canyon, New Mexico, United States", "es": "Cañón del Chaco, Nuevo México, Estados Unidos" },
+          "text": { "en": "A single D-shaped building of at least 650 rooms, four or five storeys high at the back, built in stages from about 850. Its beams were carried from mountains some 75 km away.", "es": "Un solo edificio en forma de D, con al menos 650 cuartos y cuatro o cinco pisos en la parte de atrás, hecho por etapas desde hacia el 850. Las vigas se trajeron a mano de montañas a unos 75 km." },
+          "details": { "en": "How many people lived here is a puzzle. If every room was a home, about 1,000; but there are few hearths and little household rubbish, and many archaeologists now think of perhaps 100 permanent residents, guarding a ceremonial centre that filled up for gatherings. Macaws from Mexico, cacao and turquoise were found in its rooms. It was empty by about 1150, in a time of long droughts. Hopi, Zuni, Acoma and other Pueblo peoples count it among the places of their ancestors, who, they say, did not vanish but moved on, as they were meant to.", "es": "Cuánta gente vivía aquí es un enigma. Si cada cuarto era un hogar, unas 1000 personas; pero hay pocos fogones y poca basura doméstica, y muchos arqueólogos piensan ahora en unos 100 residentes permanentes, a cargo de un centro ceremonial que se llenaba en las reuniones. En sus cuartos aparecieron guacamayas de México, cacao y turquesas. Hacia 1150 estaba vacío, en una época de largas sequías. Los hopi, los zuñi, los acoma y otros pueblos lo cuentan entre los lugares de sus antepasados, que, según dicen, no desaparecieron: siguieron camino, como debía ser." },
+          "facts": [
+            {
+              "label": { "en": "Walls", "es": "Paredes" },
+              "value": { "en": "Thin slabs of sandstone set in mud, thicker at the bottom", "es": "Lajas finas de arenisca con barro, más gruesas abajo" }
+            },
+            {
+              "label": { "en": "Roof", "es": "Techo" },
+              "value": { "en": "Pine and fir beams, brush and clay", "es": "Vigas de pino y abeto, ramas y arcilla" }
+            }
+          ],
+          "whs": 353,
+          "wiki": { "en": "Pueblo Bonito", "es": "Pueblo Bonito" }
+        },
+        {
+          "id": "taos-pueblo",
+          "name": { "en": "Taos Pueblo", "es": "Taos Pueblo" },
+          "at": [-105.5459, 36.4386],
+          "cat": "block",
+          "type": "place",
+          "date": "1300",
+          "country": "USA",
+          "place": { "en": "Taos, New Mexico, United States", "es": "Taos, Nuevo México, Estados Unidos" },
+          "text": { "en": "Two great blocks of adobe, up to five storeys, face each other across a creek. Built probably between 1000 and 1450, they are still home. By choice there is no electricity or piped water inside.", "es": "Dos grandes bloques de adobe, de hasta cinco pisos, se miran a los lados de un arroyo. Hechos probablemente entre 1000 y 1450, siguen habitados. Por decisión propia, adentro no hay luz eléctrica ni agua corriente." },
+          "details": { "en": "The people call themselves the people of the red willow, and speak Tiwa. Each family owns its rooms and replasters them every year with mud and straw. Walls half a metre thick or more hold the day's warmth through a mountain winter. The doors and windows came after the Spanish did; before that the way in was by the roof. In 1680 Taos was a centre of the great revolt that drove the Spaniards out for 12 years. In 1970, after a struggle of 64 years, the community won back its sacred Blue Lake and the forest above, which feed the creek it drinks from.", "es": "Su gente se llama a sí misma el pueblo del sauce rojo y habla tiwa. Cada familia es dueña de sus cuartos y los revoca todos los años con barro y paja. Los muros, de medio metro o más, guardan el calor del día durante el invierno de montaña. Las puertas y ventanas llegaron después de los españoles; antes se entraba por el techo. En 1680 Taos fue un centro de la gran rebelión que echó a los españoles durante 12 años. En 1970, tras una lucha de 64 años, la comunidad recuperó su sagrado lago Azul y el bosque de arriba, que alimentan el arroyo del que bebe." },
+          "how": { "en": "Earth, straw and water are pressed into bricks and dried in the sun. Pine logs from the mountains carry a roof of poles, brush and packed earth, which is the terrace of the floor above.", "es": "Se moldean ladrillos de tierra, paja y agua y se secan al sol. Troncos de pino de la montaña sostienen un techo de varas, ramas y tierra apisonada, que es la terraza del piso de arriba." },
+          "facts": [
+            {
+              "label": { "en": "Walls", "es": "Paredes" },
+              "value": { "en": "Adobe, plastered with mud each year", "es": "Adobe, revocado con barro cada año" }
+            },
+            {
+              "label": { "en": "Roof", "es": "Techo" },
+              "value": { "en": "Pine logs, poles and packed earth", "es": "Troncos de pino, varas y tierra apisonada" }
+            },
+            {
+              "label": { "en": "Lasts", "es": "Cuánto dura" },
+              "value": { "en": "Centuries, with yearly care", "es": "Siglos, con cuidado anual" }
+            },
+            {
+              "label": { "en": "Answer to", "es": "Responde a" },
+              "value": { "en": "Cold winters, raids and little rain", "es": "Inviernos fríos, ataques y poca lluvia" }
+            }
+          ],
+          "whs": 492,
+          "wiki": { "en": "Taos Pueblo", "es": "Pueblo de Taos" }
+        },
+        {
+          "id": "acoma-pueblo",
+          "name": { "en": "Acoma, the Sky City", "es": "Acoma, la ciudad del cielo" },
+          "at": [-107.5811, 34.8964],
+          "cat": "block",
+          "type": "place",
+          "date": "1150",
+          "country": "USA",
+          "place": { "en": "Acoma Pueblo, New Mexico, United States", "es": "Pueblo de Acoma, Nuevo México, Estados Unidos" },
+          "text": { "en": "Haak'u, as its people call it, sits on a sandstone rock over 100 metres high. Three long rows of terraced houses all face south, so that in winter each floor gets the sun.", "es": "Haak'u, como la llama su gente, está sobre una roca de arenisca de más de 100 metros. Tres largas filas de casas escalonadas miran al sur, y en invierno el sol llega a cada piso." },
+          "details": { "en": "Every beam, basket of soil and jar of water was carried up a stair cut in the cliff. In January 1599 Spanish soldiers under Juan de Oñate stormed the rock, killed hundreds and enslaved the survivors; people came back and built again. The houses belong to women, and go by custom to the youngest daughter, who must look after them. Some 300 houses stand up there, without electricity or plumbing. About a dozen families stay all year and the rest come up from the valley for the feast days. Modern architects who study solar heating bring their students to see it.", "es": "Cada viga, cada canasto de tierra y cada cántaro de agua subió por una escalera tallada en el acantilado. En enero de 1599, soldados españoles de Juan de Oñate asaltaron la roca, mataron a cientos de personas y esclavizaron a los sobrevivientes; la gente volvió y reconstruyó. Las casas son de las mujeres, y por costumbre pasan a la hija menor, que debe cuidarlas. Allá arriba hay unas 300 casas, sin electricidad ni plomería. Alrededor de una docena de familias se queda todo el año y las demás suben del valle para las fiestas. Arquitectos que estudian la calefacción solar llevan a sus alumnos a verla." },
+          "wiki": { "en": "Acoma Pueblo", "es": "Acoma" }
+        }
+      ]
+    },
+    {
+      "date": "1533",
+      "title": { "en": "Towers of mud, rings of earth", "es": "Torres de barro, anillos de tierra" },
+      "text": { "en": "After a flood in 1532, Shibam in Yemen rebuilt itself in mud brick, seven floors high. In the hills of Fujian, whole clans moved into a single round house, and nobody lived above anybody else.", "es": "Tras una inundación en 1532, Shibam, en Yemen, se rehízo en adobe, con siete pisos de altura. En los cerros de Fujian, clanes enteros vivían en una sola casa redonda, y nadie vivía encima de nadie." },
+      "details": { "en": "These are towers of one family, not of strangers, and height meant safety. In the Hadhramaut valley fertile soil was too precious to build on, floods came down without warning and neighbours could be enemies, so towns stood tight on a rise behind a wall. Animals and grain went on the ground floor, which had no windows. Women had floors of their own; men received guests above. Bridges join some towers high up, so that people could slip across in a siege, and friends still visit that way. In south-east China the Hakka and Minnan families of the hills answered bandits differently, with a thick ring of rammed earth, one gate and hundreds of equal rooms around a court. Both kinds are cool in summer, both need their people to look after them, and both are emptying as the young leave for cities and jobs.", "es": "Son torres de una familia, no de desconocidos, y la altura era seguridad. En el valle de Hadramaut la tierra fértil era demasiado valiosa para construir encima, las crecidas llegaban sin aviso y los vecinos podían ser enemigos, así que los pueblos se apretaban en un alto detrás de una muralla. Los animales y el grano iban en la planta baja, sin ventanas. Las mujeres tenían sus propios pisos; los hombres recibían más arriba. Unos puentes unen algunas torres en lo alto, para escapar en un sitio, y todavía sirven para ir a visitar a los amigos. En el sureste de China, las familias hakka y minnan de los cerros respondieron de otro modo a los bandidos, con un anillo grueso de tierra apisonada, una sola puerta y cientos de cuartos iguales alrededor de un patio. Las dos son frescas en verano, las dos necesitan que su gente las cuide y las dos se vacían a medida que los jóvenes se van a las ciudades." },
+      "camera": { "lon": 81, "lat": 21, "zoom": 1.75 },
+      "places": [
+        {
+          "id": "shibam",
+          "name": { "en": "Shibam", "es": "Shibam" },
+          "at": [48.6267, 15.9269],
+          "cat": "block",
+          "type": "place",
+          "date": "1533",
+          "country": "YEM",
+          "place": { "en": "Hadhramaut, Yemen", "es": "Hadramaut, Yemen" },
+          "text": { "en": "Hundreds of tower houses of mud brick, up to seven or eight storeys tall, stand shoulder to shoulder inside a wall, so close that you can talk from window to window.", "es": "Cientos de casas torre de adobe, de hasta siete u ocho pisos, se aprietan hombro con hombro dentro de una muralla, tan cerca que se puede conversar de ventana a ventana." },
+          "details": { "en": "Walls start about a metre thick and get thinner as they rise, to save weight. A wash of lime, beaten smooth, keeps rain off the roof and the edges. The rest has to be plastered again and again by men on ropes, with mud and straw from the fields. It is a living town, with children, goats and satellite dishes, not a museum. A storm in 2008 flooded it, a bomb went off nearby in 2015, and the war that began in 2014 has cut the money for repairs. UNESCO lists it as in danger. With foreign funds, local builders have been paid to repair houses, which keeps the craft alive as well.", "es": "Los muros empiezan con cerca de un metro de grueso y se afinan al subir, para ahorrar peso. Una lechada de cal, bien pulida, protege de la lluvia el techo y los bordes. Lo demás hay que revocarlo una y otra vez, con barro y paja de los campos, por hombres colgados de cuerdas. Es una ciudad viva, con niños, cabras y antenas, no un museo. Una tormenta la inundó en 2008, una bomba estalló cerca en 2015 y la guerra que empezó en 2014 cortó el dinero de las reparaciones. La UNESCO la tiene en la lista de patrimonio en peligro. Con fondos extranjeros se ha pagado a albañiles del lugar para arreglar casas, y eso mantiene vivo también el oficio." },
+          "how": { "en": "Mud from the wadi is mixed with straw, shaped into wide flat bricks and dried for some days. Masons raise one floor, let it dry, and go on. Palm trunks and wood span the rooms.", "es": "El barro del valle se mezcla con paja, se moldea en ladrillos anchos y chatos y se seca varios días. Los albañiles levantan un piso, lo dejan secar y siguen. Troncos de palma y madera cubren los cuartos." },
+          "facts": [
+            {
+              "label": { "en": "Walls", "es": "Paredes" },
+              "value": { "en": "Mud brick, about 1 m thick at the base, 30 cm at the top", "es": "Adobe, de cerca de 1 m en la base y 30 cm arriba" }
+            },
+            {
+              "label": { "en": "Roof", "es": "Techo" },
+              "value": { "en": "Palm and wood beams, mud, lime plaster", "es": "Vigas de palma y madera, barro y revoque de cal" }
+            },
+            {
+              "label": { "en": "Lasts", "es": "Cuánto dura" },
+              "value": { "en": "Two or three centuries if maintained", "es": "Dos o tres siglos si se mantiene" }
+            },
+            {
+              "label": { "en": "Answer to", "es": "Responde a" },
+              "value": { "en": "Floods, raids and scarce farmland", "es": "Crecidas, ataques y poca tierra de cultivo" }
+            }
+          ],
+          "whs": 192,
+          "wiki": { "en": "Shibam", "es": "Shibam" }
+        },
+        {
+          "id": "sanaa-tower-houses",
+          "name": { "en": "The tower houses of Sana'a", "es": "Las casas torre de Saná" },
+          "at": [44.2148, 15.3557],
+          "cat": "block",
+          "type": "place",
+          "date": "1000",
+          "country": "YEM",
+          "place": { "en": "Old City of Sana'a, Yemen", "es": "Ciudad vieja de Saná, Yemen" },
+          "text": { "en": "Stone at the bottom, baked brick above, white gypsum lace around the windows, and at the very top the mafraj, a room with a view for guests. The toilets were clever too.", "es": "Piedra abajo, ladrillo cocido arriba, encaje de yeso blanco en las ventanas y, en lo más alto, el mafraj, un cuarto con vista para las visitas. Los baños también eran ingeniosos." },
+          "details": { "en": "On each floor a bathroom opened on to a long shaft. Liquids ran off separately down a channel on the outside wall and dried in the sun; solids fell to a small chamber at the bottom, where the dry air did its work. A man came to collect them, and they were burned to heat the public baths, whose ash went to the gardens. When piped water came in the 1970s, flush toilets poured wet waste into a system made to be dry, and walls and cellars began to suffer. Air strikes in 2015 and floods in 2020 brought down some of the old houses.", "es": "En cada piso, el baño daba a un conducto largo. Los líquidos se separaban y corrían por un canal en la pared de afuera, donde se secaban al sol; los sólidos caían a una cámara al pie, y el aire seco hacía su trabajo. Un hombre pasaba a recogerlos, y se quemaban para calentar los baños públicos, cuya ceniza iba a las huertas. Cuando llegó el agua corriente, en la década de 1970, los inodoros echaron desechos mojados en un sistema hecho para estar seco, y muros y sótanos empezaron a sufrir. Bombardeos en 2015 e inundaciones en 2020 derribaron algunas de las casas viejas." },
+          "facts": [
+            {
+              "label": { "en": "Walls", "es": "Paredes" },
+              "value": { "en": "Basalt below, fired brick above, gypsum trim", "es": "Basalto abajo, ladrillo cocido arriba, adornos de yeso" }
+            },
+            {
+              "label": { "en": "Floor", "es": "Piso" },
+              "value": { "en": "Animals and grain below, women and family above, guests at the top", "es": "Animales y grano abajo, mujeres y familia arriba, visitas en lo alto" }
+            },
+            {
+              "label": { "en": "Answer to", "es": "Responde a" },
+              "value": { "en": "Cold mountain nights, little water, dear land", "es": "Noches frías de montaña, poca agua y suelo caro" }
+            }
+          ],
+          "whs": 385,
+          "wiki": { "en": "Old City of Sana'a", "es": "Ciudad vieja de Saná" }
+        },
+        {
+          "id": "chengqilou",
+          "name": { "en": "Chengqilou, the king of tulou", "es": "Chengqilou, el rey de los tulou" },
+          "at": [117.006, 24.663],
+          "cat": "block",
+          "type": "structure",
+          "date": "1709",
+          "country": "CHN",
+          "place": { "en": "Gaobei village, Yongding, Fujian, China", "es": "Aldea de Gaobei, Yongding, Fujian, China" },
+          "text": { "en": "Four rings, one inside another, some 400 rooms: at its fullest about 800 people of the Jiang family lived here. Each household owned a slice from the ground to the roof.", "es": "Cuatro anillos, uno dentro de otro, y unos 400 cuartos: en su mejor época vivían aquí unas 800 personas de la familia Jiang. Cada hogar tenía una tajada, de la planta baja al techo." },
+          "details": { "en": "In the outer ring the kitchen is on the ground floor, the grain store over it, bedrooms on the third and fourth. All the slices are the same size: no grand floor, no attic for the poor. In the middle is the ancestors' hall, for weddings, funerals and rows. The wall, more than a metre thick, is of earth, sand and lime, by tradition mixed with sticky rice and brown sugar and stiffened with bamboo. Thousands of such houses, round and square, stand in Fujian, and 46 are on the World Heritage list. In many only a few old people are left, and the visitors' tickets pay for the roof tiles.", "es": "En el anillo de afuera la cocina está en la planta baja, encima el granero, y los dormitorios en el tercer y cuarto nivel. Todas las tajadas son iguales: no hay piso noble ni desván para pobres. En el centro está la sala de los antepasados, para bodas, funerales y peleas. El muro, de más de un metro de grueso, es de tierra, arena y cal, según la tradición con arroz glutinoso y azúcar morena, y reforzado con bambú. En Fujian hay miles de casas así, redondas y cuadradas, y 46 están en la lista del Patrimonio Mundial. En muchas solo quedan unos pocos ancianos, y las entradas de los visitantes pagan las tejas." },
+          "how": { "en": "Teams rammed damp earth between boards, layer on layer, with bamboo strips laid in like ribs, and let each level dry before the next. Inside, carpenters put up a frame of fir without nails.", "es": "Las cuadrillas apisonaban tierra húmeda entre tablas, capa sobre capa, con tiras de bambú como costillas, y dejaban secar cada nivel. Adentro, los carpinteros armaban una estructura de abeto sin clavos." },
+          "facts": [
+            {
+              "label": { "en": "Walls", "es": "Paredes" },
+              "value": { "en": "Rammed earth, over 1 m thick, no windows low down", "es": "Tierra apisonada, de más de 1 m, sin ventanas abajo" }
+            },
+            {
+              "label": { "en": "Roof", "es": "Techo" },
+              "value": { "en": "Wide tiled eaves that keep rain off the wall", "es": "Aleros anchos de teja que protegen el muro de la lluvia" }
+            },
+            {
+              "label": { "en": "Built by", "es": "Quién la construye" },
+              "value": { "en": "The clan, over several years", "es": "El clan, durante varios años" }
+            },
+            {
+              "label": { "en": "Answer to", "es": "Responde a" },
+              "value": { "en": "Bandits, earthquakes, and many cousins", "es": "Bandidos, terremotos y muchos primos" }
+            }
+          ],
+          "whs": 1113,
+          "wiki": { "en": "Fujian tulou", "es": "Tulou de Fujian" }
+        }
+      ]
+    },
+    {
+      "date": "1617",
+      "title": { "en": "Edinburgh's crowded lands", "es": "Las torres apretadas de Edimburgo" },
+      "text": { "en": "Penned in by its wall and its ridge, Edinburgh grew to ten storeys and more at the back. Judges, fishwives and chimney sweeps shared one stair, sorted by floor. At night, slops flew from the windows.", "es": "Encerrada por su muralla y su loma, Edimburgo llegó a diez pisos o más por el lado de atrás. Jueces, pescaderas y deshollinadores compartían la escalera, cada uno en su piso. De noche volaban las aguas sucias." },
+      "details": { "en": "A tall block was called a 'land', and the space on its common stair was sold flat by flat, one of the earliest places in Europe where people owned a floor in the air. The best rooms were a few flights up, above the stink and below the leaks; the poor had the cellar and the garret. Everyone met on the stair. After ten at night a drum beat, and householders emptied their buckets with a cry of 'gardyloo!', from the French for 'mind the water'. Scavengers cleared the street by seven, except on Sundays, when it stayed. 'Haud yer hand!' called those below. The mixture ended in the 18th century, when the New Town was laid out on open ground across a drained loch. Those with money moved to its wide streets, and the old lands were divided again and again for the poor and for families from the Highlands and Ireland.", "es": "A un edificio alto lo llamaban «land», y los pisos de su escalera común se vendían uno por uno: fue uno de los primeros lugares de Europa donde se podía ser dueño de un piso en el aire. Los mejores cuartos estaban unos tramos más arriba, por encima del hedor y por debajo de las goteras; los pobres tenían el sótano y el desván. Todos se cruzaban en la escalera. Después de las diez de la noche sonaba un tambor y se vaciaban los baldes al grito de «gardyloo!», del francés «cuidado con el agua». Los barrenderos limpiaban antes de las siete, salvo los domingos, cuando todo quedaba ahí. La mezcla terminó en el siglo XVIII, cuando se trazó la Ciudad Nueva en campo abierto, del otro lado de un lago drenado. Los que tenían dinero se mudaron a sus calles anchas, y las torres viejas se dividieron una y otra vez para los pobres y para familias de las Tierras Altas y de Irlanda." },
+      "camera": { "lon": -3.192, "lat": 55.9505, "zoom": 30 },
+      "places": [
+        {
+          "id": "gladstones-land",
+          "name": { "en": "Gladstone's Land", "es": "Gladstone's Land" },
+          "at": [-3.1936, 55.9494],
+          "cat": "block",
+          "type": "structure",
+          "date": "1617",
+          "country": "GBR",
+          "place": { "en": "Lawnmarket, Edinburgh, Scotland", "es": "Lawnmarket, Edimburgo, Escocia" },
+          "text": { "en": "In 1617 the merchant Thomas Gladstone and his wife Bessie Cunningham bought this block, built it out over the street and let the floors: to a minister, a knight, a grocer and others.", "es": "En 1617 el comerciante Thomas Gladstone y su esposa Bessie Cunningham compraron este edificio, lo ampliaron sobre la calle y alquilaron los pisos: a un ministro de la iglesia, un caballero, un almacenero y otros." },
+          "details": { "en": "Six floors on a plot hardly wider than a cart and horse. Shops opened on an arcade at the street. Painted ceilings, with fruit and flowers in bright colours, were found behind later plaster when the block was due to be pulled down in the 1930s, and that saved it. There was no water: 'caddies' carried it up from public wells on their backs, in small casks, and were paid by the climb. A good flat had a box bed built into the wall, a fire, and a servant sleeping on the kitchen floor. The National Trust for Scotland now rents out rooms upstairs, so the building is let by the floor again.", "es": "Seis pisos en un terreno apenas más ancho que un carro con su caballo. Los negocios daban a una galería sobre la calle. Unos techos pintados, con frutas y flores de colores vivos, aparecieron detrás de un revoque posterior cuando el edificio iba a ser demolido en la década de 1930, y eso lo salvó. No había agua: la subían a la espalda, en barrilitos, unos cargadores a los que se pagaba por escalera. Un buen departamento tenía una cama empotrada en la pared, un fuego y una criada que dormía en el piso de la cocina. El National Trust for Scotland alquila ahora cuartos arriba, así que el edificio vuelve a alquilarse por piso." },
+          "whs": 728,
+          "wiki": { "en": "Gladstone's Land", "es": "" }
+        },
+        {
+          "id": "edinburgh-new-town",
+          "name": { "en": "The New Town", "es": "La Ciudad Nueva" },
+          "at": [-3.199, 55.954],
+          "cat": "settlement",
+          "type": "place",
+          "date": "1767",
+          "country": "GBR",
+          "place": { "en": "Edinburgh, Scotland", "es": "Edimburgo, Escocia" },
+          "text": { "en": "James Craig, in his twenties, won a contest with a plan of straight streets and gardens. The better-off left the old stairs, and rich and poor stopped being neighbours.", "es": "James Craig, de veintitantos años, ganó un concurso con un plano de calles rectas y jardines. La gente acomodada dejó las viejas escaleras, y ricos y pobres dejaron de ser vecinos." },
+          "details": { "en": "In the old lands a countess and a tailor nodded to each other every morning. In the New Town a family had a house to itself, with servants below stairs and a back lane for the coal and the horses. By 1783, a bookseller noted, a seller of old furniture was living in the Old Town flat of a former Lord President of the court. It was among the first cities to be sorted this way, by district and not by floor, and it became the pattern of the modern city. Yet Scotland didn't give up the flat: many of the New Town's own terraces were built as handsome tenements from the start.", "es": "En los edificios viejos, una condesa y un sastre se saludaban todas las mañanas. En la Ciudad Nueva la familia tenía una casa para ella sola, con los sirvientes en el subsuelo y un callejón atrás para el carbón y los caballos. En 1783, anotó un librero, una vendedora de muebles viejos vivía en el departamento de un antiguo presidente del tribunal. Fue de las primeras ciudades que se separaron así, por barrio y no por piso, y ese fue el modelo de la ciudad moderna. Pero Escocia no abandonó el departamento: muchas de las propias hileras de la Ciudad Nueva se hicieron desde el principio como elegantes edificios de pisos." },
+          "whs": 728,
+          "wiki": { "en": "New Town, Edinburgh", "es": "Ciudad Nueva de Edimburgo" }
+        },
+        {
+          "id": "paisley-close",
+          "name": { "en": "'Heave awa', I'm no' dead yet'", "es": "«Sigan, que todavía no estoy muerto»" },
+          "at": [-3.185, 55.9508],
+          "cat": "safety",
+          "type": "event",
+          "date": "1861-11-24",
+          "country": "GBR",
+          "place": { "en": "Paisley Close, High Street, Edinburgh, Scotland", "es": "Paisley Close, High Street, Edimburgo, Escocia" },
+          "text": { "en": "In the small hours of 24 November 1861 a 250-year-old block fell on its sleeping tenants. 35 died. As rescuers were giving up, a boy's voice came from the rubble, telling them to keep digging.", "es": "En la madrugada del 24 de noviembre de 1861, un edificio de 250 años cayó sobre sus inquilinos dormidos. Murieron 35. Cuando los rescatistas ya desistían, una voz de niño entre los escombros les pidió que siguieran." },
+          "details": { "en": "Seven storeys had come straight down, leaving wallpaper and hanging clothes on the side walls. The boy, Joseph McIvor, was pulled out alive, and his face and words are carved over the passage. Beams had been rotting for years and shopkeepers had cut away supports. The shock did what reports had not. In 1862 Edinburgh appointed Dr Henry Littlejohn as its first medical officer of health, the first in Scotland; he went up the stairs with a notebook, counted the people in each room, and showed that where they were most crowded they died youngest. Streets were driven through the worst closes a few years later.", "es": "Siete pisos se vinieron abajo de golpe y dejaron en las medianeras el empapelado y la ropa colgada. Al niño, Joseph McIvor, lo sacaron vivo, y su cara y sus palabras están talladas sobre el pasaje. Las vigas llevaban años pudriéndose y los tenderos habían quitado apoyos. El golpe logró lo que no habían logrado los informes. En 1862 Edimburgo nombró al doctor Henry Littlejohn como su primer médico de salud pública, el primero de Escocia; subió las escaleras con una libreta, contó a la gente de cada cuarto y demostró que donde más se apiñaban morían más jóvenes. Pocos años después se abrieron calles a través de los peores pasajes." },
+          "wiki": { "en": "Royal Mile", "es": "Milla Real" }
+        }
+      ]
+    },
+    {
+      "date": "1853",
+      "title": { "en": "Paris, sorted by floor", "es": "París, ordenada por pisos" },
+      "text": { "en": "Haussmann's new boulevards were lined with flats of cream stone. The rich took the second floor, the clerk the fourth, and the maids slept in cells under the zinc roof. Then came the lift.", "es": "Los nuevos bulevares de Haussmann se llenaron de edificios de piedra clara. Los ricos tomaban el segundo piso, el empleado el cuarto, y las criadas dormían en celdas bajo el techo de zinc. Después llegó el ascensor." },
+      "details": { "en": "From 1853 the prefect Georges-Eugène Haussmann, working for Napoleon III, knocked down some 20,000 houses and saw about twice as many go up. Hundreds of thousands of people had to move, most of them poor, and many ended on the bare edges of the city. The new block had rules: cornices in line, balconies on the second and fifth floors, water and gas in the pipes. It also had two staircases, one with carpet, and one at the back for coal, rubbish and servants. The noble floor was the second: high enough to escape the noise and mud, low enough to walk up in a long skirt. A concierge by the door knew everyone's business. For 30 years a cut through a Paris house, with a different class on every landing, was a favourite of cartoonists. The lift turned it over. By 1900 the top floors had light, air and a view, and the penthouse was on its way.", "es": "Desde 1853 el prefecto Georges-Eugène Haussmann, al servicio de Napoleón III, derribó unas 20 000 casas e hizo levantar cerca del doble. Cientos de miles de personas tuvieron que mudarse, casi todas pobres, y muchas terminaron en las orillas peladas de la ciudad. El edificio nuevo tenía reglas: cornisas alineadas, balcones en el segundo y el quinto, agua y gas en los caños. También tenía dos escaleras, una con alfombra y otra atrás, para el carbón, la basura y los sirvientes. El piso noble era el segundo: bastante alto para huir del ruido y el barro, bastante bajo para subir con falda larga. Una portera sabía la vida de todos. Durante 30 años, el corte de una casa de París, con una clase distinta en cada rellano, fue un clásico de los dibujantes. El ascensor lo dio vuelta. En 1900 los últimos pisos ya tenían luz, aire y vista, y el penthouse estaba en camino." },
+      "camera": { "lon": 2.322, "lat": 48.868, "zoom": 30 },
+      "places": [
+        {
+          "id": "haussmann-flats",
+          "name": { "en": "The Haussmann block", "es": "El edificio haussmaniano" },
+          "at": [2.329, 48.8735],
+          "cat": "block",
+          "type": "structure",
+          "date": "1860",
+          "country": "FRA",
+          "place": { "en": "Boulevard Haussmann, Paris, France", "es": "Bulevar Haussmann, París, Francia" },
+          "text": { "en": "Six floors of cut stone with iron balconies, party walls shared with the neighbours and a zinc roof tilted at 45 degrees. Private developers built them fast, on plots the city had cleared.", "es": "Seis pisos de piedra tallada con balcones de hierro, medianeras compartidas y un techo de zinc inclinado a 45 grados. Los hicieron rápido promotores privados, en terrenos que la ciudad había despejado." },
+          "details": { "en": "Behind the façade the plan hardly varies: salon and dining room on the street, bedrooms and kitchen on the court, a corridor so that servants could come and go unseen. Bathrooms were rare; a tin tub was filled by hand. The stone came by barge and by the new railways, and tens of thousands of masons came on foot from the Creuse, in the poor centre of France, slept a dozen to a room in lodging houses, and went home in winter. The blocks have adapted to lifts, bathrooms, offices and dentists. At about 20 metres high they house more people per hectare than most districts of towers.", "es": "Detrás de la fachada el plano casi no cambia: sala y comedor a la calle, dormitorios y cocina al patio, y un pasillo para que los sirvientes fueran y vinieran sin que los vieran. Los baños eran raros; se llenaba a mano una tina de lata. La piedra llegaba en barcaza y en los trenes nuevos, y decenas de miles de albañiles venían a pie de la Creuse, en el centro pobre de Francia, dormían de a doce en un cuarto de pensión y volvían en invierno. Los edificios se han adaptado a ascensores, baños, oficinas y dentistas. Con unos 20 metros de alto, alojan a más gente por hectárea que la mayoría de los barrios de torres." },
+          "how": { "en": "Stone was sawn at the quarry, finished on the façade by carvers, and lifted with hoists. Floors sat on iron beams filled in with plaster and rubble. A block could be up in about two years.", "es": "La piedra se aserraba en la cantera, la terminaban los tallistas en la fachada y se subía con montacargas. Los pisos iban sobre vigas de hierro rellenas de yeso y cascotes. Un edificio podía estar listo en unos dos años." },
+          "facts": [
+            {
+              "label": { "en": "Walls", "es": "Paredes" },
+              "value": { "en": "Limestone front, rubble and brick behind", "es": "Frente de caliza, cascotes y ladrillo atrás" }
+            },
+            {
+              "label": { "en": "Roof", "es": "Techo" },
+              "value": { "en": "Zinc sheets on timber", "es": "Chapas de zinc sobre madera" }
+            },
+            {
+              "label": { "en": "Built by", "es": "Quién la construye" },
+              "value": { "en": "Private developers, with seasonal masons from the Creuse", "es": "Promotores privados, con albañiles de temporada de la Creuse" }
+            }
+          ],
+          "wiki": { "en": "Haussmann's renovation of Paris", "es": "Transformación de París durante el Segundo Imperio" }
+        },
+        {
+          "id": "maids-rooms-paris",
+          "name": { "en": "The maids' rooms", "es": "Los cuartos de las criadas" },
+          "at": [2.309, 48.873],
+          "cat": "home",
+          "type": "structure",
+          "date": "1880",
+          "country": "FRA",
+          "place": { "en": "Paris, France", "es": "París, Francia" },
+          "text": { "en": "On the sixth or seventh floor, up the back stairs, a row of rooms of six to nine square metres: an iron bed, a skylight, one tap and one toilet on the landing. Ice in winter, an oven in July.", "es": "En el sexto o séptimo piso, por la escalera de atrás, una fila de cuartos de seis a nueve metros cuadrados: una cama de hierro, un tragaluz, una canilla y un baño en el pasillo. Hielo en invierno, horno en julio." },
+          "details": { "en": "Many of the maids were girls from Brittany who spoke little French. They were up before the family and climbed to bed after it, and doctors blamed the unheated attics for their tuberculosis. Masters liked having them near; moralists feared what went on up there. When live-in service ended, the rooms filled with students, then with immigrants from Spain, Portugal and Africa. Since 2002 a home let in France must have at least nine square metres or 20 cubic metres of space, so thousands are too small to rent legally. Knocked together, with the lift extended, they make the flats with the best views in Paris.", "es": "Muchas de las criadas eran muchachas de Bretaña que hablaban poco francés. Se levantaban antes que la familia y subían a dormir después, y los médicos culpaban de su tuberculosis a esos desvanes sin calefacción. A los patrones les gustaba tenerlas cerca; los moralistas temían lo que pasaba allá arriba. Cuando se acabó el servicio con cama, los cuartos se llenaron de estudiantes, y después de inmigrantes de España, Portugal y África. Desde 2002, una vivienda en alquiler en Francia debe tener al menos nueve metros cuadrados o 20 metros cúbicos, así que miles son demasiado chicas para alquilarse legalmente. Unidas, con el ascensor prolongado, forman los departamentos con las mejores vistas de París." },
+          "wiki": { "en": "Chambre de bonne", "es": "" }
+        },
+        {
+          "id": "edoux-lift",
+          "name": { "en": "Édoux's ascenseur", "es": "El «ascenseur» de Édoux" },
+          "at": [2.2945, 48.856],
+          "cat": "technique",
+          "type": "invention",
+          "date": "1867",
+          "country": "FRA",
+          "place": { "en": "Champ de Mars, Paris, France", "es": "Campo de Marte, París, Francia" },
+          "text": { "en": "At the Paris exhibition of 1867 Léon Édoux took visitors up on a platform pushed by water pressure, and gave it a name. Blocks of flats soon wanted one, and the social ladder flipped.", "es": "En la exposición de París de 1867, Léon Édoux subía a los visitantes en una plataforma empujada por la presión del agua, y le puso nombre. Pronto los edificios quisieron uno, y la escala social se dio vuelta." },
+          "details": { "en": "Early lifts in blocks of flats were a luxury with manners. They had a velvet bench and a mirror, moved slowly, and often went up only: you were expected to walk down. Servants and delivery boys were sent to the back stairs, and in some buildings in Paris, New York, Buenos Aires or Rio they still use a separate lift. Brazilian cities began to ban that kind of discrimination in the 1990s. A lift out of order shows what it does. For someone in a wheelchair, or an old person on the ninth floor, it is the street door.", "es": "Los primeros ascensores de los edificios de departamentos eran un lujo con modales. Tenían banquito de terciopelo y espejo, iban despacio y muchas veces solo subían: se esperaba que uno bajara a pie. A los sirvientes y repartidores los mandaban a la escalera de atrás, y en algunos edificios de París, Nueva York, Buenos Aires o Río todavía usan un ascensor aparte. Ciudades brasileñas empezaron a prohibir esa discriminación en la década de 1990. Un ascensor descompuesto muestra para qué sirve. Para quien anda en silla de ruedas, o para un anciano del noveno piso, es la puerta de calle." },
+          "wiki": { "en": "Elevator", "es": "Ascensor" }
+        },
+        {
+          "id": "pot-bouille",
+          "name": { "en": "Zola behind the façade", "es": "Zola detrás de la fachada" },
+          "at": [2.3349, 48.869],
+          "cat": "block",
+          "type": "work",
+          "date": "1882",
+          "country": "FRA",
+          "place": { "en": "Rue de Choiseul, Paris, France", "es": "Rue de Choiseul, París, Francia" },
+          "text": { "en": "Émile Zola's novel Pot-Bouille climbs a respectable new block floor by floor. On the main stairs, silence and fake marble; in the kitchen well, the maids shout the truth from window to window.", "es": "La novela Pot-Bouille, de Émile Zola, sube piso por piso un edificio nuevo y respetable. En la escalera principal, silencio y mármol falso; en el patio de las cocinas, las criadas se gritan la verdad." },
+          "by": { "en": "Émile Zola", "es": "Émile Zola" },
+          "wiki": { "en": "Pot-Bouille", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1890",
+      "title": { "en": "Courtyards without sun", "es": "Patios sin sol" },
+      "text": { "en": "Factories drew millions to Glasgow, Berlin and New York, and landlords filled every metre of their plots. A photographer with a flash showed the comfortable half how the other half lived.", "es": "Las fábricas atrajeron a millones de personas a Glasgow, Berlín y Nueva York, y los dueños llenaron cada metro de sus terrenos. Un fotógrafo con flash mostró a la mitad acomodada cómo vivía la otra." },
+      "details": { "en": "The recipe was the same everywhere. Take a deep, narrow plot, build to the street, then build again behind, and again behind that. In Berlin the law asked only that each courtyard be big enough for a fire engine's pump to turn, about 5.3 metres square, so blocks ran five or six yards deep, with less light at every gate. In New York a flat had three rooms in a row and one of them had a window. Families took in lodgers to make the rent; in Vienna and Berlin a worker could hire a bed for the hours when its owner was on shift, and climb into a warm one. One tap on the landing, one privy for 40 people. Tuberculosis and typhoid went from door to door. Yet these stairs were also where people minded each other's children, lent a cup of flour, printed newspapers and organised. The first great victories over landlords were won here, mostly by women.", "es": "La receta era la misma en todas partes. Se toma un terreno angosto y hondo, se construye sobre la calle, y después otra vez atrás, y otra vez atrás de eso. En Berlín la ley solo pedía que en cada patio pudiera girar la bomba de los bomberos, unos 5,3 metros por lado, así que los edificios tenían cinco o seis patios seguidos, con menos luz en cada portón. En Nueva York un departamento eran tres cuartos en fila, y uno tenía ventana. Las familias tomaban pensionistas para llegar al alquiler; en Viena y Berlín un obrero podía alquilar una cama por las horas en que su dueño estaba de turno, y meterse en ella todavía tibia. Una canilla en el rellano, una letrina para 40 personas. La tuberculosis y el tifus iban de puerta en puerta. Pero en esas escaleras la gente también se cuidaba los hijos, se prestaba una taza de harina, imprimía periódicos y se organizaba. Allí se ganaron las primeras grandes victorias contra los dueños, casi siempre por mujeres." },
+      "camera": { "lon": -32, "lat": 50, "zoom": 1.5 },
+      "places": [
+        {
+          "id": "tenement-97-orchard",
+          "name": { "en": "97 Orchard Street", "es": "Orchard Street 97" },
+          "at": [-73.9901, 40.7186],
+          "cat": "block",
+          "type": "structure",
+          "date": "1863",
+          "until": "1935",
+          "country": "USA",
+          "place": { "en": "Lower East Side, New York, United States", "es": "Lower East Side, Nueva York, Estados Unidos" },
+          "text": { "en": "Nearly 7,000 people from over 20 countries lived in this one building between 1863 and 1935, in flats of about 30 square metres. Now it is a museum of their kitchens.", "es": "Casi 7000 personas de más de 20 países vivieron en este edificio entre 1863 y 1935, en departamentos de unos 30 metros cuadrados. Hoy es un museo de sus cocinas." },
+          "details": { "en": "A German tailor, Lukas Glockner, built it with no toilets, no gas and no water indoors. There were privies in the yard, next to the pump. Upstairs a family of six or seven might cook, sew trousers for a contractor, do the washing and sleep in the same front room, because it was the only one with daylight. The landlord later had to add windows in the inner walls, then gas, then two toilets on each floor. In 1935, faced with an order to replace the wooden stairs, he shut the flats instead and kept the shops. Behind the doors, 50 years later, were wallpaper 20 layers deep and the small things people had left behind.", "es": "Un sastre alemán, Lukas Glockner, lo hizo sin baños, sin gas y sin agua adentro. Las letrinas estaban en el patio, al lado de la bomba. Arriba, una familia de seis o siete cocinaba, cosía pantalones para un contratista, lavaba la ropa y dormía en el mismo cuarto del frente, porque era el único con luz. Más tarde el dueño tuvo que abrir ventanas en las paredes de adentro, poner gas y dos baños por piso. En 1935, ante la orden de cambiar la escalera de madera, prefirió cerrar los departamentos y dejar los negocios. Detrás de las puertas, 50 años después, había hasta 20 capas de empapelado y las cosas chicas que la gente había dejado." },
+          "wiki": { "en": "Lower East Side Tenement Museum", "es": "Tenement Museum" }
+        },
+        {
+          "id": "jacob-riis",
+          "name": { "en": "Jacob Riis", "es": "Jacob Riis" },
+          "at": [-73.999, 40.7155],
+          "cat": "person",
+          "type": "person",
+          "date": "1890",
+          "life": ["1849-05-03", "1914-05-26"],
+          "country": "USA",
+          "place": { "en": "Mulberry Bend, New York, United States", "es": "Mulberry Bend, Nueva York, Estados Unidos" },
+          "text": { "en": "A Danish immigrant who had slept in police shelters became a crime reporter, learned to use flash powder and photographed the cellars and alleys. 'How the Other Half Lives' came out in 1890.", "es": "Un inmigrante danés que había dormido en refugios de la policía se hizo cronista policial, aprendió a usar el polvo de magnesio y fotografió sótanos y callejones. «Cómo vive la otra mitad» salió en 1890." },
+          "details": { "en": "He burst in at night with helpers and lit the powder in a frying pan; twice he set a room on fire, and once himself. The faces blink because nobody had asked them. The book sorts people by nation with the prejudices of its time, about Chinese, Italian and Jewish tenants above all, and says little of what they were doing for themselves. But it was read by people with power, among them Theodore Roosevelt, who turned up at Riis's office and left a card: 'I have read your book, and I have come to help.' The worst block, Mulberry Bend, was pulled down for a park.", "es": "Entraba de noche con ayudantes y encendía el polvo en una sartén; dos veces incendió un cuarto y una vez a sí mismo. Las caras parpadean porque nadie les había pedido permiso. El libro clasifica a la gente por nación con los prejuicios de su época, sobre todo hacia chinos, italianos y judíos, y dice poco de lo que ellos hacían por su cuenta. Pero lo leyó gente con poder, entre ella Theodore Roosevelt, que pasó por la oficina de Riis y dejó una tarjeta: «He leído su libro y vengo a ayudar». La peor manzana, Mulberry Bend, fue demolida para hacer un parque." },
+          "wiki": { "en": "Jacob Riis", "es": "Jacob August Riis" }
+        },
+        {
+          "id": "tenement-house-act-1901",
+          "name": { "en": "A window in every room", "es": "Una ventana en cada cuarto" },
+          "at": [-73.985, 40.7225],
+          "cat": "safety",
+          "type": "event",
+          "date": "1901-04-12",
+          "country": "USA",
+          "place": { "en": "New York, United States", "es": "Nueva York, Estados Unidos" },
+          "text": { "en": "New York's law of 1901 demanded a real courtyard, a window in each room, running water, a toilet in every new flat and fire escapes. It was copied across the country.", "es": "La ley de Nueva York de 1901 exigió un patio de verdad, una ventana en cada cuarto, agua corriente, un baño en cada departamento nuevo y escaleras de incendio. Se copió en todo el país." },
+          "details": { "en": "Two-thirds of the city's people, over two million, lived in tenements then. An earlier law, of 1879, had asked for a window on to 'air', and builders obeyed with a shaft less than a metre wide between one house and the next. It carried smells, noise and rubbish, and when fire broke out it worked like a chimney. Lawrence Veiller showed the public a cardboard model of such a block: over 2,700 people, and not one bath. The new law sent inspectors, women among them, knocking at doors. Owners fought it up to the Supreme Court and lost. 'New law' houses still make up a good part of the city.", "es": "Dos tercios de la ciudad, más de dos millones de personas, vivían entonces en esas casas. Una ley anterior, de 1879, había pedido una ventana que diera al «aire», y los constructores cumplieron con un pozo de menos de un metro entre una casa y la otra. Llevaba olores, ruido y basura, y en un incendio funcionaba como chimenea. Lawrence Veiller mostró al público una maqueta de cartón de una de esas manzanas: más de 2700 personas y ningún baño con tina. La ley nueva mandó inspectores, mujeres entre ellos, a tocar puertas. Los dueños pelearon hasta la Corte Suprema y perdieron. Las casas «de la ley nueva» todavía son buena parte de la ciudad." },
+          "wiki": { "en": "New York State Tenement House Act", "es": "" }
+        },
+        {
+          "id": "meyers-hof",
+          "name": { "en": "Meyer's Hof", "es": "El Meyer's Hof" },
+          "at": [13.3825, 52.543],
+          "cat": "block",
+          "type": "structure",
+          "date": "1874",
+          "until": "1972",
+          "country": "DEU",
+          "place": { "en": "Ackerstraße 132, Berlin, Germany", "es": "Ackerstraße 132, Berlín, Alemania" },
+          "text": { "en": "Berlin's most notorious 'rental barracks': six courtyards one behind another, with up to 2,000 tenants, workshops, a bakery and a bathhouse behind a single gate.", "es": "El más famoso de los «cuarteles de alquiler» de Berlín: seis patios, uno detrás de otro, con hasta 2000 inquilinos, talleres, una panadería y una casa de baños detrás de un solo portón." },
+          "details": { "en": "You could tell where someone stood by the number of their yard. The front house had balconies and an officer's widow; the third had a carpenter's shop under the bedrooms; the sixth hardly saw the sky. Children were forbidden to play in the courts, by a notice that every caretaker enforced. The artist Heinrich Zille, who drew this world with love and anger, is quoted as saying that you can kill a person with a dwelling as well as with an axe. Meyer's Hof was bombed in the war and its last part was blown up in 1972. Other Berlin yards of the kind, once hated, are now cafés and very dear flats.", "es": "El número del patio decía quién era cada uno. La casa del frente tenía balcones y la viuda de un oficial; el tercer patio, una carpintería bajo los dormitorios; el sexto casi no veía el cielo. Un cartel prohibía a los niños jugar en los patios, y cada portero lo hacía cumplir. Al artista Heinrich Zille, que dibujó ese mundo con cariño y con rabia, se le atribuye la frase de que se puede matar a una persona con una vivienda igual que con un hacha. Al Meyer's Hof lo bombardearon en la guerra, y la última parte se dinamitó en 1972. Otros patios berlineses del mismo tipo, antes odiados, son hoy cafés y departamentos carísimos." },
+          "wiki": { "en": "Meyer's Hof", "es": "" }
+        },
+        {
+          "id": "mary-barbour",
+          "name": { "en": "Mrs Barbour's Army", "es": "El ejército de la señora Barbour" },
+          "at": [-4.312, 55.862],
+          "cat": "person",
+          "type": "person",
+          "date": "1915",
+          "life": ["1875-02-20", "1958-04-02"],
+          "country": "GBR",
+          "place": { "en": "Govan, Glasgow, Scotland", "es": "Govan, Glasgow, Escocia" },
+          "text": { "en": "When landlords raised rents in wartime, Mary Barbour led the women of Glasgow's tenements in a strike. They met the bailiffs on the stairs with flour, wet washing and rattles.", "es": "Cuando los dueños subieron los alquileres en plena guerra, Mary Barbour encabezó una huelga de las mujeres de Glasgow. Recibían a los alguaciles en la escalera con harina, ropa mojada y matracas." },
+          "details": { "en": "The city was packed with shipyard and munitions workers, their husbands and sons were at the front, and the owners saw a chance. Lookouts rang a bell when the sheriff's officer came and the whole close ran out. By November 1915 some 20,000 households were refusing the increase. When 18 tenants were taken to court, thousands marched and the shipyards threatened to stop. Within weeks Parliament froze rents for the length of the war, the first such law in Britain. Barbour became one of Glasgow's first women councillors. Glasgow's sandstone tenements, three or four floors around a shared green, were mostly solid; it was crowding that made them slums.", "es": "La ciudad estaba repleta de obreros de astilleros y municiones, los maridos y los hijos estaban en el frente, y los dueños vieron la oportunidad. Las vigías tocaban una campana cuando llegaba el alguacil, y salía corriendo toda la escalera. En noviembre de 1915 unos 20 000 hogares se negaban a pagar el aumento. Cuando llevaron a juicio a 18 inquilinos, miles marcharon y los astilleros amenazaron con parar. En pocas semanas el Parlamento congeló los alquileres mientras durara la guerra, la primera ley así en Gran Bretaña. Barbour fue de las primeras concejalas de Glasgow. Los edificios de arenisca de la ciudad, de tres o cuatro pisos alrededor de un patio común, eran casi todos sólidos; lo que los volvió miserables fue el hacinamiento." },
+          "wiki": { "en": "Mary Barbour", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1907",
+      "title": { "en": "One room, one patio", "es": "Un cuarto, un patio" },
+      "text": { "en": "In Latin America's growing cities a family rented one room, and life happened in the courtyard. In 1907 the tenants of Buenos Aires stopped paying, and the women drove out the bailiffs with brooms.", "es": "En las ciudades de América Latina que crecían, una familia alquilaba un cuarto y la vida pasaba en el patio. En 1907 los inquilinos de Buenos Aires dejaron de pagar, y las mujeres echaron a los alguaciles a escobazos." },
+      "details": { "en": "It is called conventillo in Argentina, Uruguay and Chile, vecindad in Mexico, cortiço in Brazil, callejón in Lima, solar in Havana. Often it began as the mansion of a rich family that had fled an epidemic or moved to a smarter district, and was cut up room by room. Doors opened on a long patio with a water tap, a row of washtubs, one or two toilets and lines of washing. A brazier by each door did for a kitchen. People from Naples, Galicia, Odessa and the provinces heard each other's quarrels and songs, and the tango, samba, the slang of Buenos Aires and a good many comedies owe something to those patios. So do cholera and tuberculosis. The rent for one room could take a third of a worker's wage. Cities usually answered by demolishing, not housing, and the people went to the hills or the edge of town.", "es": "Se llama conventillo en Argentina, Uruguay y Chile, vecindad en México, cortiço en Brasil, callejón en Lima, solar en La Habana. Muchas veces empezó como la mansión de una familia rica que había huido de una epidemia o se había mudado a un barrio mejor, y se dividió cuarto por cuarto. Las puertas daban a un patio largo con una canilla, una fila de piletones, uno o dos baños y sogas de ropa. Un brasero junto a cada puerta hacía de cocina. Gente de Nápoles, de Galicia, de Odesa y de las provincias oía las peleas y las canciones ajenas, y a esos patios les deben algo el tango, la samba, el lunfardo y muchas comedias. También el cólera y la tuberculosis. El alquiler de un cuarto podía llevarse un tercio del sueldo de un obrero. Las ciudades solían responder con demoliciones, no con viviendas, y la gente se fue a los cerros o a las orillas." },
+      "camera": { "lon": -70, "lat": -6, "zoom": 1.7 },
+      "places": [
+        {
+          "id": "conventillo-la-boca",
+          "name": { "en": "The conventillo", "es": "El conventillo" },
+          "at": [-58.363, -34.639],
+          "cat": "home",
+          "type": "place",
+          "date": "1880",
+          "country": "ARG",
+          "place": { "en": "La Boca district, Buenos Aires, Argentina", "es": "Barrio de La Boca, Buenos Aires, Argentina" },
+          "text": { "en": "By the port, rows of rooms were built of planks and corrugated iron, raised on piles against floods and painted, the story goes, with what was left over from the ships.", "es": "Junto al puerto, los cuartos se hacían de tablas y chapa, levantados sobre pilotes contra las inundaciones y pintados, según se cuenta, con lo que sobraba de los barcos." },
+          "details": { "en": "When yellow fever killed some 14,000 people in Buenos Aires in 1871, the rich moved north, and their old houses in San Telmo were let by the room to arriving Italians, Spaniards and Jews from the Russian Empire. By the 1880s about a quarter of the city lived this way. An inspector counted one toilet for dozens of people. The rules on the wall forbade children, music, animals and washing out of hours, and everybody broke them. Playwrights turned the patio into a stage: the Genoese grocer, the Galician porter, the laundress and the man who can't pay. In La Boca people still live in wooden conventillos, round the corner from the painted street the tourists see.", "es": "Cuando la fiebre amarilla mató a unas 14 000 personas en Buenos Aires en 1871, los ricos se mudaron al norte, y sus viejas casas de San Telmo se alquilaron por cuarto a italianos, españoles y judíos del Imperio ruso que iban llegando. En la década de 1880 cerca de un cuarto de la ciudad vivía así. Un inspector contó un baño para decenas de personas. El reglamento prohibía los niños, la música, los animales y lavar fuera de hora, y nadie lo cumplía. El sainete hizo del patio un escenario: el almacenero genovés, el portero gallego, la planchadora y el que no puede pagar. En La Boca todavía hay conventillos de madera, a la vuelta de la calle pintada que ven los turistas." },
+          "how": { "en": "Carpenters nailed boards and sheets of ribbed iron to a timber frame on posts. Light, cheap and quick, it let in the cold and the heat, and it burned easily.", "es": "Los carpinteros clavaban tablas y chapa acanalada a un armazón de madera sobre postes. Liviano, barato y rápido, dejaba pasar el frío y el calor, y ardía con facilidad." },
+          "facts": [
+            {
+              "label": { "en": "Walls", "es": "Paredes" },
+              "value": { "en": "Planks and corrugated iron on a wooden frame", "es": "Tablas y chapa ondulada sobre armazón de madera" }
+            },
+            {
+              "label": { "en": "Answer to", "es": "Responde a" },
+              "value": { "en": "Mass immigration and high rents", "es": "La inmigración masiva y los alquileres altos" }
+            }
+          ],
+          "wiki": { "en": "Conventillo", "es": "Conventillo" }
+        },
+        {
+          "id": "tenants-strike-1907",
+          "name": { "en": "The strike of the brooms", "es": "La huelga de las escobas" },
+          "at": [-58.372, -34.62],
+          "cat": "event",
+          "type": "event",
+          "date": "1907-09",
+          "country": "ARG",
+          "place": { "en": "San Telmo district, Buenos Aires, Argentina", "es": "Barrio de San Telmo, Buenos Aires, Argentina" },
+          "text": { "en": "Some 100,000 tenants in about 2,000 conventillos refused to pay a rise. Women and children marched with brooms 'to sweep away the landlords'. Firemen with hoses were sent against them.", "es": "Unos 100 000 inquilinos de cerca de 2000 conventillos se negaron a pagar un aumento. Mujeres y niños marcharon con escobas «para barrer a los caseros». Mandaron contra ellos a los bomberos con mangueras." },
+          "details": { "en": "The men were at work when the bailiffs came, so the women held the doors, with boiling water when they had to. They asked for a cut of 30 per cent, cleaner patios and no evictions for joining in. On 22 October the police fired in San Telmo and killed Miguel Pepe, a young worker of about 15; thousands walked behind his coffin. Anarchist speakers such as Virginia Bolten were deported under a law for expelling troublesome foreigners. Some landlords gave way, most raised the rents again later. The strike spread to Rosario and other cities, and tenants in Santiago, Veracruz and Panama rose in their turn in the 1920s.", "es": "Los hombres estaban trabajando cuando llegaban los alguaciles, así que las mujeres defendían las puertas, con agua hirviendo si hacía falta. Pedían una rebaja del 30 %, patios más limpios y ningún desalojo por participar. El 22 de octubre la policía disparó en San Telmo y mató a Miguel Pepe, un trabajador de unos 15 años; miles de personas siguieron el cajón. A oradoras anarquistas como Virginia Bolten las deportaron con una ley para expulsar a extranjeros molestos. Algunos dueños cedieron; casi todos volvieron a subir los alquileres más tarde. La huelga llegó a Rosario y otras ciudades, y en la década de 1920 se levantaron a su vez los inquilinos de Santiago, Veracruz y Panamá." },
+          "wiki": { "en": "Conventillo", "es": "Huelga de inquilinos de 1907" }
+        },
+        {
+          "id": "cabeca-de-porco",
+          "name": { "en": "The fall of the 'Pig's Head'", "es": "La caída de «Cabeza de Cerdo»" },
+          "at": [-43.191, -22.904],
+          "cat": "home",
+          "type": "event",
+          "date": "1893-01-26",
+          "country": "BRA",
+          "place": { "en": "Rio de Janeiro, Brazil", "es": "Río de Janeiro, Brasil" },
+          "text": { "en": "Rio's biggest cortiço, home to perhaps 2,000 people, was torn down in a night on the mayor's orders. Some of those evicted carried planks up the hill behind and built again.", "es": "El mayor cortiço de Río, donde vivían quizá 2000 personas, fue derribado en una noche por orden del alcalde. Algunos de los desalojados subieron tablas al cerro de atrás y volvieron a construir." },
+          "details": { "en": "A plaster pig's head hung over the gate and gave the place its name. Slavery had ended in Brazil only five years before, and many tenants were freed people and their children, who had rooms, laundries and stables there. The city called it a nest of fever and vice. Workmen with axes started on the roofs at night while families were still inside. The hill was what is now Providência, where veterans of the Canudos war joined them in 1897; it is often called Rio's first favela, a word that came from the soldiers. Clear the cheap rooms in the centre and people don't vanish. They walk uphill.", "es": "Una cabeza de cerdo de yeso colgaba sobre el portón y daba nombre al lugar. La esclavitud había terminado en Brasil apenas cinco años antes, y muchos inquilinos eran libertos y sus hijos, que tenían ahí cuartos, lavaderos y establos. La ciudad lo llamaba un nido de fiebre y vicio. Los obreros empezaron a hachazos por los techos, de noche, con familias todavía adentro. El cerro era el que hoy se llama Providência, donde en 1897 se les sumaron veteranos de la guerra de Canudos; suele llamarse la primera favela de Río, una palabra que trajeron los soldados. Si se quitan los cuartos baratos del centro, la gente no desaparece. Sube al cerro." },
+          "wiki": { "en": "Cortiço", "es": "" }
+        },
+        {
+          "id": "vecindad-tepito",
+          "name": { "en": "The vecindad", "es": "La vecindad" },
+          "at": [-99.13, 19.445],
+          "cat": "home",
+          "type": "place",
+          "date": "1900",
+          "country": "MEX",
+          "place": { "en": "Tepito, Mexico City, Mexico", "es": "Tepito, Ciudad de México, México" },
+          "text": { "en": "Rooms round a long patio with washtubs in the middle. In 1985, after the earthquake, tenants here refused to leave, and won flats of their own on the same ground.", "es": "Cuartos alrededor de un patio largo, con lavaderos al centro. En 1985, después del terremoto, los inquilinos se negaron a irse y consiguieron departamentos propios en el mismo terreno." },
+          "details": { "en": "One vecindad in Tepito, the Casa Blanca, held some 700 people. The anthropologist Oscar Lewis let one of its families speak in 'The Children of Sánchez' (1961), and offended a government that preferred not to hear. Millions of people across Latin America know another vecindad, invented, from the television comedy El Chavo del Ocho. When the quake of 19 September 1985 brought down old houses, the neighbours camped in the street outside, afraid that owners would use the ruins to get rid of them. They marched, and the state expropriated thousands of plots. In about two years over 40,000 homes were rebuilt where people already lived, many of them again round a patio.", "es": "Una vecindad de Tepito, la Casa Blanca, tenía unos 700 habitantes. El antropólogo Oscar Lewis dejó hablar a una de sus familias en «Los hijos de Sánchez» (1961), y ofendió a un gobierno que prefería no oír. Millones de personas de toda América Latina conocen otra vecindad, inventada, la de El Chavo del Ocho. Cuando el terremoto del 19 de septiembre de 1985 derribó casas viejas, los vecinos acamparon en la calle, enfrente, por miedo a que los dueños aprovecharan las ruinas para sacarlos. Marcharon, y el Estado expropió miles de terrenos. En unos dos años se reconstruyeron más de 40 000 viviendas donde la gente ya vivía, muchas otra vez alrededor de un patio." },
+          "facts": [
+            {
+              "label": { "en": "Walls", "es": "Paredes" },
+              "value": { "en": "Adobe, stone or brick; later concrete", "es": "Adobe, piedra o ladrillo; después concreto" }
+            },
+            {
+              "label": { "en": "Built by", "es": "Quién la construye" },
+              "value": { "en": "Convents and rich families first; divided by landlords", "es": "Primero conventos y familias ricas; la dividieron los caseros" }
+            }
+          ],
+          "wiki": { "en": "Vecindad", "es": "Vecindad" }
+        }
+      ]
+    },
+    {
+      "date": "1930-10-12",
+      "title": { "en": "The city becomes a builder", "es": "La ciudad se vuelve constructora" },
+      "text": { "en": "After the First World War, Vienna taxed the rich and built 60,000 flats with laundries, libraries and gardens. In Soviet Russia families were given one room each in other people's flats.", "es": "Después de la Primera Guerra Mundial, Viena cobró impuestos a los ricos y construyó 60 000 departamentos con lavaderos, bibliotecas y jardines. En la Rusia soviética cada familia recibía un cuarto en casa ajena." },
+      "details": { "en": "Who should build for people who can't pay a market rent? In the 19th century the answers were a kind factory owner, a charity, or nobody. In the 1920s cities tried it themselves. Vienna, run by the Social Democrats, taxed villas, servants, race horses and champagne, and charged tenants about 4 per cent of a worker's wage. Amsterdam gave cheap loans to housing associations, and some built palaces of brick. Frankfurt put a tiny, clever fitted kitchen in 10,000 flats. In Bombay the colonial government built concrete barracks for mill workers, one room to a family. The Soviet state took over the big flats of the well-off and shared them out, and its young architects dreamed of houses where cooking and childcare would be done in common. Each of these buildings carries an argument about how much room a person needs, who does the washing, and whether neighbours are a help or a nuisance.", "es": "¿Quién debe construir para quienes no pueden pagar un alquiler de mercado? En el siglo XIX las respuestas eran un patrón bondadoso, una obra de caridad o nadie. En la década de 1920 las ciudades lo intentaron por su cuenta. Viena, gobernada por los socialdemócratas, puso impuestos a las mansiones, los sirvientes, los caballos de carrera y el champán, y cobraba a los inquilinos cerca del 4 % del sueldo de un obrero. Ámsterdam dio préstamos baratos a asociaciones de vivienda, y algunas hicieron palacios de ladrillo. Fráncfort puso una cocina diminuta e ingeniosa en 10 000 departamentos. En Bombay el gobierno colonial hizo barracas de concreto para los obreros textiles, un cuarto por familia. El Estado soviético tomó los departamentos grandes de los acomodados y los repartió, y sus jóvenes arquitectos soñaban con casas donde se cocinara y se criara a los niños en común. Cada edificio lleva adentro una discusión: cuánto lugar necesita una persona, quién lava la ropa y si los vecinos son una ayuda o un fastidio." },
+      "camera": { "lon": 44, "lat": 40, "zoom": 1.7 },
+      "places": [
+        {
+          "id": "karl-marx-hof",
+          "name": { "en": "Karl-Marx-Hof", "es": "Karl-Marx-Hof" },
+          "at": [16.3637, 48.2497],
+          "cat": "block",
+          "type": "structure",
+          "date": "1927",
+          "end": "1930",
+          "country": "AUT",
+          "place": { "en": "Heiligenstadt, Vienna, Austria", "es": "Heiligenstadt, Viena, Austria" },
+          "text": { "en": "A kilometre of red and yellow arches with 1,382 flats, for about 5,000 people. Much of the site was left as garden. In 1934 the army fired artillery at it.", "es": "Un kilómetro de arcos rojos y amarillos con 1382 departamentos, para unas 5000 personas. Buena parte del terreno quedó para jardín. En 1934 el ejército le disparó con artillería." },
+          "details": { "en": "The flats designed by Karl Ehn were small, but each had water and a toilet inside, which most Viennese workers had never known. What they lacked was shared: two laundries with 62 wash places, bathhouses, a library, kindergartens, a dental clinic. In February 1934, when the right-wing government crushed the workers' movement, armed residents held out here for more than two days under shellfire. The city has never sold its council flats. By its own count they house about half a million people, roughly one Viennese in four, and with subsidised cooperatives the share is around half. Waiting lists exist here too, and newcomers to the city find it harder to get in.", "es": "Los departamentos de Karl Ehn eran chicos, pero cada uno tenía agua y baño adentro, algo que casi ningún obrero vienés había conocido. Lo demás se compartía: dos lavaderos con 62 puestos, casas de baños, una biblioteca, jardines de infantes, una clínica dental. En febrero de 1934, cuando el gobierno de derecha aplastó al movimiento obrero, vecinos armados resistieron aquí más de dos días bajo los cañones. La ciudad nunca vendió sus viviendas municipales. Según sus cuentas alojan a cerca de medio millón de personas, más o menos uno de cada cuatro vieneses, y con las cooperativas subsidiadas la proporción llega a cerca de la mitad. También aquí hay listas de espera, y a los recién llegados les cuesta más entrar." },
+          "how": { "en": "Brick walls and concrete floors, laid largely by hand. The city chose methods that needed many workers, because so many were out of a job.", "es": "Muros de ladrillo y losas de concreto, hechos en gran parte a mano. La ciudad eligió métodos que pedían muchos obreros, porque había muchísimos sin trabajo." },
+          "facts": [
+            {
+              "label": { "en": "Built by", "es": "Quién la construye" },
+              "value": { "en": "The city, paid for by a housing tax", "es": "La ciudad, con un impuesto a la vivienda" }
+            },
+            {
+              "label": { "en": "Answer to", "es": "Responde a" },
+              "value": { "en": "Overcrowding and the rents of private landlords", "es": "El hacinamiento y los alquileres de los dueños privados" }
+            }
+          ],
+          "wiki": { "en": "Karl-Marx-Hof", "es": "Karl-Marx-Hof" }
+        },
+        {
+          "id": "het-schip",
+          "name": { "en": "Het Schip, the Ship", "es": "Het Schip, el barco" },
+          "at": [4.8738, 52.3905],
+          "cat": "block",
+          "type": "structure",
+          "date": "1919",
+          "end": "1921",
+          "country": "NLD",
+          "place": { "en": "Spaarndammerbuurt, Amsterdam, Netherlands", "es": "Spaarndammerbuurt, Ámsterdam, Países Bajos" },
+          "text": { "en": "Michel de Klerk gave railway and dock workers' families a block with a tower, waves of brick and doors like sculpture. Nothing was too beautiful for them, its makers felt.", "es": "Michel de Klerk dio a familias de obreros del ferrocarril y del puerto un edificio con torre, olas de ladrillo y puertas como esculturas. Para ellas, pensaban sus autores, nada era demasiado bello." },
+          "details": { "en": "The association Eigen Haard, 'Our Own Hearth', built 102 homes here with a school and a post office, using loans made possible by the Dutch housing law of 1901. That law obliged towns to set standards and plan their growth, and it is still the root of Dutch social housing. There was a price for beauty: windows set rather high, some said so that tenants wouldn't hang out of them, and inspectors who called to see whether the rooms were clean. When De Klerk died in 1923, at 39, a woman who lived in the block wrote to a newspaper that workers had lost the man who made their homes a joy. It is now a museum, with tenants still upstairs.", "es": "La asociación Eigen Haard, «hogar propio», hizo aquí 102 viviendas con una escuela y una oficina de correos, con préstamos que permitía la ley holandesa de vivienda de 1901. Esa ley obligaba a las ciudades a fijar normas y planear su crecimiento, y sigue siendo la raíz de la vivienda social en los Países Bajos. La belleza tenía su precio: ventanas bastante altas, según algunos para que los inquilinos no se asomaran, e inspectoras que pasaban a ver si los cuartos estaban limpios. Cuando De Klerk murió, en 1923, a los 39 años, una vecina del edificio escribió a un periódico que los obreros habían perdido al hombre que hacía de su casa una alegría. Hoy es un museo, con inquilinos todavía arriba." },
+          "wiki": { "en": "Het Schip", "es": "Het Schip" }
+        },
+        {
+          "id": "narkomfin",
+          "name": { "en": "The Narkomfin building", "es": "El edificio Narkomfin" },
+          "at": [37.5812, 55.7571],
+          "cat": "block",
+          "type": "structure",
+          "date": "1930",
+          "country": "RUS",
+          "place": { "en": "Novinsky Boulevard, Moscow, Russia", "es": "Bulevar Novinski, Moscú, Rusia" },
+          "text": { "en": "Moisei Ginzburg and Ignaty Milinis designed flats on two levels, some with hardly a kitchen, since tenants would eat, wash and raise children together. Stalin's years ended the experiment.", "es": "Moiséi Ginzburg e Ignati Milinis diseñaron departamentos en dos niveles, algunos casi sin cocina, porque se comería, se lavaría y se criaría a los niños en común. Los años de Stalin acabaron con el experimento." },
+          "details": { "en": "It was made for officials of the finance ministry, and it was meant as a step, not a leap: families could keep to themselves until they learned to share. The canteen served meals that people mostly carried home. By the mid-1930s the communal house was denounced as a silly fantasy, the open ground floor was filled in, and the minister who had paid for it, Nikolai Milyutin, went on living in the penthouse he had drawn for himself. For decades the building crumbled, admired by architects from abroad. Ginzburg's grandson, also an architect, restored it by 2020. The flats sold at prices no clerk could pay.", "es": "Se hizo para funcionarios del Ministerio de Finanzas, y era un paso, no un salto: las familias podían vivir aparte hasta aprender a compartir. El comedor daba comidas que casi todos se llevaban a casa. A mediados de la década de 1930 la casa comunal ya se denunciaba como una fantasía tonta, se cerró la planta baja abierta, y el ministro que la había pagado, Nikolái Miliutin, siguió viviendo en el ático que se había dibujado. Durante décadas el edificio se fue cayendo, admirado por arquitectos extranjeros. El nieto de Ginzburg, también arquitecto, lo restauró en 2020. Los departamentos se vendieron a precios que ningún empleado podría pagar." },
+          "wiki": { "en": "Narkomfin building", "es": "Edificio Narkomfin" }
+        },
+        {
+          "id": "kommunalka",
+          "name": { "en": "The kommunalka", "es": "La kommunalka" },
+          "at": [30.3609, 59.9311],
+          "cat": "home",
+          "type": "place",
+          "date": "1918",
+          "country": "RUS",
+          "place": { "en": "St Petersburg, Russia", "es": "San Petersburgo, Rusia" },
+          "text": { "en": "One family to a room, one kitchen for all, with a table for each household and a rota for the toilet. Visitors rang once for the Ivanovs, twice for the Petrovs.", "es": "Una familia por cuarto, una cocina para todos, con una mesa por hogar y turnos para el baño. Las visitas tocaban una vez para los Ivánov, dos para los Petrov." },
+          "details": { "en": "After the revolution the big flats of merchants and officials were 'made denser'. It was called justice, and for many who had slept in cellars it was a step up. It was also the state's answer to not building. Each family had its own light bulb and its own meter, because nobody trusted anybody over the bill. Neighbours looked after a child, stole a chop from a pan, or wrote a letter to the police to get another room. Several generations grew up like this, among them the poet Joseph Brodsky, who made a famous essay out of 'a room and a half'. Tens of thousands of communal flats remain in St Petersburg, now mostly for people who can't afford to leave.", "es": "Después de la revolución, los departamentos grandes de comerciantes y funcionarios se «densificaron». Lo llamaban justicia, y para muchos que habían dormido en sótanos fue una mejora. También era la forma que tenía el Estado de no construir. Cada familia tenía su bombita de luz y su medidor, porque nadie confiaba en nadie a la hora de pagar. Los vecinos cuidaban a un niño, robaban una costilla de la sartén o escribían una carta a la policía para quedarse con otro cuarto. Varias generaciones crecieron así, entre ellas el poeta Joseph Brodsky, que hizo un ensayo famoso de «una habitación y media». En San Petersburgo quedan decenas de miles, hoy sobre todo para quienes no pueden pagar otra cosa." },
+          "wiki": { "en": "Communal apartment", "es": "Kommunalka" }
+        },
+        {
+          "id": "mumbai-chawls",
+          "name": { "en": "The chawls of Mumbai", "es": "Los chawls de Bombay" },
+          "at": [72.818, 19.0135],
+          "cat": "block",
+          "type": "structure",
+          "date": "1922",
+          "country": "IND",
+          "place": { "en": "Worli, Mumbai, India", "es": "Worli, Bombay, India" },
+          "text": { "en": "One room of about 15 square metres to a family, opening on a long shared gallery, with toilets at the end. Built for mill hands and policemen, and home to three or four generations since.", "es": "Un cuarto de unos 15 metros cuadrados por familia, abierto a una larga galería común, con los baños al fondo. Se hicieron para obreros textiles y policías, y vivieron ahí tres o cuatro generaciones." },
+          "details": { "en": "The cotton mills of Bombay pulled in men from the Konkan coast, who slept in shifts; wives and children followed when they could. Private landlords put up chawls of timber, and in the 1920s the government's Bombay Development Department added about 200 blocks of concrete. The gallery did the rest. Everyone knew what was for dinner next door, festivals were paid for by the whole floor, and strikes were planned on the stairs. The mills closed after the great strike of 1982, and the land became worth a fortune. The old government chawls are now being replaced: in August 2025 the first families in Worli got keys to flats three times the size, in towers of 40 storeys. Some miss the gallery.", "es": "Las hilanderías de Bombay atrajeron a hombres de la costa de Konkan, que dormían por turnos; las esposas y los hijos llegaban cuando se podía. Los dueños privados hicieron chawls de madera, y en la década de 1920 un organismo del gobierno agregó unos 200 bloques de concreto. La galería hizo el resto. Todos sabían qué se cenaba al lado, las fiestas las pagaba todo el piso y las huelgas se planeaban en la escalera. Las fábricas cerraron después de la gran huelga de 1982, y el terreno pasó a valer una fortuna. Los chawls del gobierno se están reemplazando: en agosto de 2025 las primeras familias de Worli recibieron departamentos tres veces más grandes, en torres de 40 pisos. Hay quien extraña la galería." },
+          "facts": [
+            {
+              "label": { "en": "Walls", "es": "Paredes" },
+              "value": { "en": "Reinforced concrete, one of its first mass uses in the city", "es": "Concreto armado, de los primeros usos en gran escala en la ciudad" }
+            },
+            {
+              "label": { "en": "Answer to", "es": "Responde a" },
+              "value": { "en": "Cotton mills that wanted workers close by", "es": "Hilanderías que querían cerca a sus obreros" }
+            }
+          ],
+          "wiki": { "en": "Chawl", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1952-10-14",
+      "title": { "en": "A village in one block", "es": "Un pueblo en un edificio" },
+      "text": { "en": "In Marseille, Le Corbusier stood a small town on concrete legs, with a shopping street halfway up and a school on the roof. Latin America was already building its own, bigger.", "es": "En Marsella, Le Corbusier puso un pueblo sobre patas de concreto, con una calle de negocios a media altura y una escuela en el techo. América Latina ya estaba haciendo los suyos, y más grandes." },
+      "details": { "en": "The idea was generous: stack the homes, free the ground for trees, and give every worker sun, silence and a view. In war-damaged Europe and in Latin American cities that doubled in 20 years, governments had land, cement and hurry. Mexico City opened the Multifamiliar Alemán in 1949, with shops, a nursery and a swimming pool. Rio's Pedregulho curls round a hill like a ribbon. In Caracas a military government moved people from hillside shacks into rows of 15-storey blocks. How did it go? It depended less on the drawings than on what came after: whether the lifts were mended, whether rents paid for a caretaker, whether anyone asked the tenants. Tlatelolco, Mexico's biggest estate, lost its 15-storey Nuevo León block in the earthquake of 1985, with hundreds of dead, after residents had warned about it for years.", "es": "La idea era generosa: apilar las casas, dejar libre el suelo para árboles y dar a cada trabajador sol, silencio y vista. En la Europa dañada por la guerra y en ciudades latinoamericanas que se duplicaban en 20 años, los gobiernos tenían terreno, cemento y apuro. La Ciudad de México inauguró en 1949 el Multifamiliar Alemán, con negocios, guardería y pileta. El Pedregulho de Río rodea un cerro como una cinta. En Caracas un gobierno militar pasó a la gente de los ranchos de los cerros a filas de bloques de 15 pisos. ¿Cómo salió? Dependió menos de los planos que de lo que vino después: si se arreglaban los ascensores, si la renta alcanzaba para un portero, si alguien preguntaba a los vecinos. Tlatelolco, el mayor conjunto de México, perdió en el terremoto de 1985 su edificio Nuevo León, de 15 pisos, con cientos de muertos, después de años de avisos de los habitantes." },
+      "camera": { "lon": -44, "lat": 18, "zoom": 1.25 },
+      "places": [
+        {
+          "id": "unite-dhabitation",
+          "name": { "en": "Unité d'Habitation", "es": "Unité d'Habitation" },
+          "at": [5.3963, 43.2613],
+          "cat": "block",
+          "type": "structure",
+          "date": "1947",
+          "end": "1952",
+          "country": "FRA",
+          "place": { "en": "Marseille, France", "es": "Marsella, Francia" },
+          "text": { "en": "337 flats of 23 types slot together like bottles in a rack, two floors each, running through from the sea side to the mountain side. Locals called it 'the madman's house'.", "es": "337 departamentos de 23 tipos encajan como botellas en un botellero, de dos pisos cada uno, y atraviesan el edificio del lado del mar al de la montaña. En la ciudad lo llamaban «la casa del loco»." },
+          "details": { "en": "It was a state experiment for families bombed out of their homes, and it broke nearly every building rule in France, by special permission. Measurements came from the Modulor, a scale based on a man 1.83 metres tall with an arm raised, so the rooms are narrow and the ceilings low. Charlotte Perriand worked on the kitchens, which open on the living room so that whoever cooks isn't shut away. The street of shops on the seventh floor struggled, as people went on buying in the real street. The roof, with its paddling pool, nursery and running track, never did. Today flats go to teachers, doctors and architects, and there is a small hotel for the curious.", "es": "Fue un experimento del Estado para familias que habían perdido la casa en los bombardeos, y rompió casi todas las normas de construcción de Francia, con permiso especial. Las medidas salieron del Modulor, una escala basada en un hombre de 1,83 metros con el brazo en alto, y por eso los cuartos son angostos y los techos bajos. Charlotte Perriand trabajó en las cocinas, que se abren a la sala para que quien cocina no quede encerrado. A la calle de negocios del séptimo piso le costó, porque la gente siguió comprando en la calle de verdad. A la terraza, con su piletita, su jardín de infantes y su pista de correr, nunca. Hoy hay maestros, médicos, arquitectos y un hotelito para curiosos." },
+          "by": { "en": "Le Corbusier", "es": "Le Corbusier" },
+          "how": { "en": "A cage of reinforced concrete was cast on site on huge hollow legs, which hide the pipes. Each flat was slotted in on lead pads, so that sound wouldn't pass from one to the next.", "es": "Se volcó en el lugar un armazón de concreto sobre enormes patas huecas, que esconden los caños. Cada departamento se encajó sobre apoyos de plomo, para que el ruido no pasara al de al lado." },
+          "whs": 1321,
+          "wiki": { "en": "Unité d'habitation", "es": "Unité d'Habitation" }
+        },
+        {
+          "id": "multifamiliar-aleman",
+          "name": { "en": "Multifamiliar Miguel Alemán", "es": "Multifamiliar Miguel Alemán" },
+          "at": [-99.1757, 19.3728],
+          "cat": "block",
+          "type": "structure",
+          "date": "1949",
+          "country": "MEX",
+          "place": { "en": "Mexico City, Mexico", "es": "Ciudad de México, México" },
+          "text": { "en": "Mario Pani put 1,080 flats for civil servants in zigzag blocks of 13 floors, and covered only about a quarter of the plot. The rest was lawns, a pool, a clinic and a nursery.", "es": "Mario Pani puso 1080 departamentos para empleados públicos en bloques en zigzag de 13 pisos, y ocupó solo cerca de un cuarto del terreno. El resto fue pasto, una alberca, una clínica y una guardería." },
+          "details": { "en": "The client had asked for 200 little houses. Pani came back with five times as many homes on the same land, and was given two years. Lifts stopped at every third floor, to save money, so that most people went up or down one flight. At first families from low houses with patios were nervous of the height, and someone is always said to have brought hens. More than 70 years and two great earthquakes later it is still standing and still full. Tenants could buy after the 1980s, and pay for repairs together. It is easy to see from the trees who won: they are now taller than the lower blocks.", "es": "El cliente había pedido 200 casitas. Pani volvió con cinco veces más viviendas en el mismo terreno, y le dieron dos años. Los ascensores paraban cada tres pisos, para ahorrar, así que casi todos subían o bajaban un tramo. Al principio, las familias que venían de casas bajas con patio le tenían miedo a la altura, y siempre se cuenta que alguien llevó gallinas. Más de 70 años y dos grandes terremotos después, sigue en pie y sigue lleno. Desde la década de 1980 los inquilinos pudieron comprar, y pagan juntos las reparaciones. Los árboles muestran quién ganó: ya son más altos que los bloques bajos." },
+          "by": { "en": "Mario Pani", "es": "Mario Pani" },
+          "wiki": { "en": "Centro Urbano Presidente Alemán", "es": "Centro Urbano Presidente Alemán" }
+        },
+        {
+          "id": "pedregulho",
+          "name": { "en": "Pedregulho", "es": "Pedregulho" },
+          "at": [-43.229, -22.894],
+          "cat": "block",
+          "type": "structure",
+          "date": "1947",
+          "country": "BRA",
+          "place": { "en": "São Cristóvão, Rio de Janeiro, Brazil", "es": "São Cristóvão, Río de Janeiro, Brasil" },
+          "text": { "en": "A curve of 260 metres and 272 flats on a steep hill. You walk in by a bridge on the middle floor, so nobody climbs more than a few flights and no lift was needed.", "es": "Una curva de 260 metros y 272 departamentos en una ladera empinada. Se entra por un puente en el piso del medio: nadie sube más que unos tramos y no hizo falta ascensor." },
+          "details": { "en": "The city's housing department was run by Carmen Portinho, one of Brazil's first women engineers and a campaigner for women's votes, and the design was by Affonso Eduardo Reidy. She had seen public housing in England at the end of the war. The laundry was her battle: machines on site, so that women would stop scrubbing clothes in the flat or by the road. Tenants were municipal workers, and social workers were sent to teach them how to live there, which many found insulting. Upkeep stopped, water failed, and for decades it stood in rags. Residents organised, and by 2015 the state had restored the main block.", "es": "El departamento de vivienda de la ciudad lo dirigía Carmen Portinho, una de las primeras ingenieras de Brasil y militante del voto femenino, y el diseño fue de Affonso Eduardo Reidy. Ella había visto la vivienda pública de Inglaterra al final de la guerra. El lavadero fue su batalla: máquinas en el lugar, para que las mujeres dejaran de refregar ropa en el departamento o junto al camino. Los inquilinos eran trabajadores municipales, y les mandaron asistentes sociales a enseñarles a vivir ahí, algo que a muchos les pareció un insulto. Se dejó de mantener, faltó el agua y durante décadas estuvo en ruinas. Los vecinos se organizaron, y hacia 2015 el Estado había restaurado el bloque principal." },
+          "by": { "en": "Affonso Eduardo Reidy and Carmen Portinho", "es": "Affonso Eduardo Reidy y Carmen Portinho" },
+          "wiki": { "en": "Conjunto Pedregulho", "es": "" }
+        },
+        {
+          "id": "23-de-enero",
+          "name": { "en": "23 de Enero", "es": "23 de Enero" },
+          "at": [-66.933, 10.509],
+          "cat": "block",
+          "type": "place",
+          "date": "1955",
+          "country": "VEN",
+          "place": { "en": "Caracas, Venezuela", "es": "Caracas, Venezuela" },
+          "text": { "en": "The dictator Pérez Jiménez had some 9,000 flats built in three years, to clear the hills of shacks. When he fell, on 23 January 1958, families rushed in and took the empty ones.", "es": "El dictador Pérez Jiménez mandó hacer unos 9000 departamentos en tres años, para limpiar los cerros de ranchos. Cuando cayó, el 23 de enero de 1958, muchas familias entraron y ocuparon los vacíos." },
+          "details": { "en": "Carlos Raúl Villanueva and his team set coloured slabs of 15 floors in rows across the slopes above the presidential palace. The estate took the date of the dictator's fall as its name. New shacks soon filled the lawns between the blocks, so that today the two kinds of city, the planned and the self-built, are woven together, and share the same water shortages. It has been a stronghold of the left ever since, with murals, community radio and armed groups that the police stay away from. From one window you may see a mural of Christ with a rifle, a grandmother's geraniums and the best view in Caracas.", "es": "Carlos Raúl Villanueva y su equipo pusieron filas de bloques de colores de 15 pisos en las laderas, encima del palacio presidencial. El conjunto tomó por nombre la fecha de la caída del dictador. Los ranchos nuevos llenaron pronto los jardines entre los bloques, y hoy las dos ciudades, la planeada y la autoconstruida, están trenzadas y comparten la misma falta de agua. Desde entonces es un bastión de la izquierda, con murales, radio comunitaria y grupos armados a los que la policía no se acerca. Desde una ventana se puede ver un mural de Cristo con un fusil, los geranios de una abuela y la mejor vista de Caracas." },
+          "by": { "en": "Carlos Raúl Villanueva", "es": "Carlos Raúl Villanueva" },
+          "wiki": { "en": "23 de Enero", "es": "23 de Enero (Caracas)" }
+        }
+      ]
+    },
+    {
+      "date": "1953-12-25",
+      "title": { "en": "After the fire, the state builds", "es": "Después del fuego, construye el Estado" },
+      "text": { "en": "On Christmas night 1953 a fire at Shek Kip Mei left some 53,000 people homeless in Hong Kong. Its government began to build blocks of tiny rooms. Eight years later Singapore had its own fire, and its own plan.", "es": "La noche de Navidad de 1953, un incendio en Shek Kip Mei dejó sin casa a unas 53 000 personas en Hong Kong. El gobierno empezó a hacer edificios de cuartos diminutos. Ocho años después Singapur tuvo su fuego y su plan." },
+      "details": { "en": "Both were British-run ports full of people who had fled war, revolution and hunger, living in huts of planks, tin and tar paper. Officials had long said that housing them would only attract more. Fire changed the sum. It also freed the land, and some people have always wondered at that, though no proof of arson has been found in either case. Hong Kong's first blocks were hard: 11 square metres for five adults, a tap and a latrine down the balcony, children doing homework by the lift-less stairs. But they stood, and typhoons didn't blow them away. Singapore, self-governing since 1959, went further. Its Housing and Development Board, set up in 1960, built 54,000 flats in five years, and from 1964 sold them to tenants. Flats became the way a nation was made, with rules about who lives next to whom.", "es": "Las dos eran puertos bajo gobierno británico, llenos de gente que había huido de la guerra, la revolución y el hambre, y que vivía en chozas de tablas, lata y cartón alquitranado. Los funcionarios repetían que darles casa solo atraería a más. El fuego cambió la cuenta. También despejó el terreno, y siempre hubo quien sospechara, aunque en ninguno de los dos casos se ha probado que fuera provocado. Los primeros bloques de Hong Kong eran duros: 11 metros cuadrados para cinco adultos, una canilla y una letrina al fondo del balcón, niños haciendo la tarea en la escalera. Pero aguantaban, y los tifones no se los llevaban. Singapur, con gobierno propio desde 1959, fue más lejos. Su junta de vivienda, creada en 1960, hizo 54 000 departamentos en cinco años, y desde 1964 se los vendió a los inquilinos. Los departamentos fueron la forma de hacer una nación, con reglas sobre quién vive al lado de quién." },
+      "camera": { "lon": 109.5, "lat": 12.2, "zoom": 4.4 },
+      "places": [
+        {
+          "id": "shek-kip-mei-fire",
+          "name": { "en": "The Shek Kip Mei fire", "es": "El incendio de Shek Kip Mei" },
+          "at": [114.168, 22.332],
+          "cat": "safety",
+          "type": "event",
+          "date": "1953-12-25",
+          "country": "CHN",
+          "place": { "en": "Kowloon, Hong Kong", "es": "Kowloon, Hong Kong" },
+          "text": { "en": "A lamp or stove in a workshop making rubber shoes is thought to have started it. The huts burned all night. Only a few people died, but tens of thousands lost all they had.", "es": "Se cree que empezó con una lámpara o un hornillo en un taller de zapatos de goma. Las chozas ardieron toda la noche. Murieron pocas personas, pero decenas de miles perdieron todo." },
+          "details": { "en": "Families slept under the arcades of Kowloon's streets for weeks, fed by relief kitchens. The first two-storey emergency rows were up in under two months, and then came six- and seven-storey concrete blocks shaped like an H, with the washrooms in the crossbar. One of them, Mei Ho House of 1954, still stands and is a youth hostel, where former residents guide visitors. They remember flying kites and holding classes on the roof, and frying dinner on the balcony with everyone else on the floor, so that a child who smelled something better simply ate next door. Today nearly half of Hong Kong's people live in public housing, rented or bought.", "es": "Durante semanas las familias durmieron bajo las galerías de las calles de Kowloon, con comida de las ollas de socorro. Las primeras filas de emergencia, de dos pisos, estuvieron listas en menos de dos meses, y después vinieron bloques de concreto de seis y siete pisos en forma de H, con los baños en el travesaño. Uno, Mei Ho House, de 1954, sigue en pie y es un albergue juvenil, donde antiguos vecinos guían a los visitantes. Recuerdan los barriletes y las clases en la azotea, y la cena frita en el balcón junto a todo el piso: el niño que olía algo mejor comía al lado. Hoy cerca de la mitad de los habitantes de Hong Kong vive en vivienda pública, alquilada o comprada." },
+          "wiki": { "en": "Shek Kip Mei Estate", "es": "" }
+        },
+        {
+          "id": "kowloon-walled-city",
+          "name": { "en": "Kowloon Walled City", "es": "La Ciudad Amurallada de Kowloon" },
+          "at": [114.1903, 22.3321],
+          "cat": "block",
+          "type": "place",
+          "date": "1987",
+          "until": "1994",
+          "country": "CHN",
+          "place": { "en": "Kowloon, Hong Kong", "es": "Kowloon, Hong Kong" },
+          "text": { "en": "About 33,000 people on a plot the size of three football pitches, in some 300 towers that leaned on each other. It was built with no architects and stopped at 14 floors, under the flight path.", "es": "Unas 33 000 personas en un terreno de tres canchas de fútbol, en unas 300 torres apoyadas unas en otras. Se hizo sin arquitectos y paró en 14 pisos, porque los aviones pasaban justo encima." },
+          "details": { "en": "An old Chinese fort had been left out of the British lease, so for decades neither government quite ruled it. Refugees filled the gap. Lanes at the bottom were a metre wide, dripping from a web of pipes and never lit by the sun, and people crossed the district by the roofs. There were gangs, opium and unlicensed dentists; there were also hundreds of small factories, schools, temples and old people's clubs. The post was delivered. Residents drew water from their own wells and paid the neighbour who ran the pump. It was cleared from 1987, with compensation that many thought too low, and by April 1994 it was gone. A garden covers the site.", "es": "Un viejo fuerte chino había quedado fuera del arriendo británico, y durante décadas ningún gobierno mandó del todo ahí. Los refugiados llenaron el hueco. Los callejones de abajo tenían un metro de ancho, goteaban de una maraña de caños y nunca veían el sol, y la gente cruzaba el barrio por las azoteas. Había pandillas, opio y dentistas sin licencia; también cientos de fábricas chicas, escuelas, templos y clubes de ancianos. El correo llegaba. El agua salía de pozos propios, y se le pagaba al vecino que manejaba la bomba. Se empezó a desalojar en 1987, con indemnizaciones que muchos juzgaron bajas, y en abril de 1994 ya no existía. Hoy es un jardín." },
+          "how": { "en": "One small builder would add a block on a plot of a few metres, sharing a wall or a stair with the one beside it. Concrete was carried up by hand. Wires and pipes were run from house to house later.", "es": "Un pequeño constructor levantaba un bloque en un terreno de pocos metros y compartía pared o escalera con el de al lado. El concreto se subía a mano. Los cables y los caños se tendían después, de casa en casa." },
+          "facts": [
+            {
+              "label": { "en": "Built by", "es": "Quién la construye" },
+              "value": { "en": "Small builders, floor on floor, with no plans filed", "es": "Pequeños constructores, piso sobre piso, sin planos presentados" }
+            },
+            {
+              "label": { "en": "Answer to", "es": "Responde a" },
+              "value": { "en": "A city with no cheap rooms, and a gap in the law", "es": "Una ciudad sin cuartos baratos y un hueco en la ley" }
+            }
+          ],
+          "wiki": { "en": "Kowloon Walled City", "es": "Ciudad amurallada de Kowloon" }
+        },
+        {
+          "id": "bukit-ho-swee-fire",
+          "name": { "en": "The Bukit Ho Swee fire", "es": "El incendio de Bukit Ho Swee" },
+          "at": [103.829, 1.288],
+          "cat": "safety",
+          "type": "event",
+          "date": "1961-05-25",
+          "country": "SGP",
+          "place": { "en": "Bukit Ho Swee, Singapore", "es": "Bukit Ho Swee, Singapur" },
+          "text": { "en": "On a holiday afternoon fire ran through a village of wood and palm-leaf houses. Four people died and about 16,000 lost their homes. Within a year the first new flats were ready on the ashes.", "es": "Una tarde de feriado el fuego corrió por una aldea de casas de madera y hojas de palma. Murieron cuatro personas y unas 16 000 perdieron su casa. En un año estaban listos, sobre las cenizas, los primeros departamentos." },
+          "details": { "en": "A kampong was poor, crowded and often flooded, and its people grew vegetables, kept pigs and left their doors open. Flats offered a tap, a toilet and electric light, and took away the pigs and the vegetable patch. Those who moved tell both stories. Some old people were afraid of the height; some grocers went out of business. One woman remembers that the first thing she did was turn the tap on and off. The official account made the fire into the birth of modern Singapore. The historian Loh Kah Seng, who grew up in a flat on the site, has collected the other memories, rumours included.", "es": "Un kampong era pobre, apretado y se inundaba, y su gente cultivaba verduras, criaba cerdos y dejaba la puerta abierta. Los departamentos ofrecían canilla, baño y luz eléctrica, y quitaban los cerdos y la huerta. Los que se mudaron cuentan las dos historias. A algunos ancianos les daba miedo la altura; algunos almaceneros quebraron. La versión oficial hizo del incendio el nacimiento del Singapur moderno. El historiador Loh Kah Seng, que creció en un departamento de ese mismo lugar, ha juntado los otros recuerdos, incluidos los rumores." },
+          "wiki": { "en": "Bukit Ho Swee Fire", "es": "" }
+        },
+        {
+          "id": "singapore-hdb",
+          "name": { "en": "Singapore's HDB flats", "es": "Los departamentos HDB de Singapur" },
+          "at": [103.849, 1.334],
+          "cat": "block",
+          "type": "place",
+          "date": "1960",
+          "country": "SGP",
+          "place": { "en": "Toa Payoh, Singapore", "es": "Toa Payoh, Singapur" },
+          "text": { "en": "About three in four residents live in a flat built by the state (75.7 per cent in the year to March 2026), and most own theirs, on a 99-year lease. The open ground floor is kept for weddings and funerals.", "es": "Cerca de tres de cada cuatro residentes viven en un departamento hecho por el Estado (75,7 % en el año hasta marzo de 2026), y casi todos son dueños, por 99 años. La planta baja, abierta, es para bodas y velorios." },
+          "details": { "en": "People pay with their compulsory pension savings, and grants help those with less. Almost all land belongs to the state, which could buy it cheaply under a law of 1966, and that is the part other countries find hardest to copy. Since 1989 each block has a limit for Chinese, Malay and Indian households, so that no estate becomes the quarter of one group; it also makes some flats harder to sell. Unmarried people have to wait until they are 35 to buy. The migrant workers who build the towers sleep in dormitories, many to a room. And as leases run down, owners are asking what a flat will be worth in its last years.", "es": "Se paga con los ahorros obligatorios para la jubilación, y hay ayudas para quien tiene menos. Casi toda la tierra es del Estado, que pudo comprarla barata con una ley de 1966, y eso es lo que a otros países más les cuesta copiar. Desde 1989 cada edificio tiene un cupo de hogares chinos, malayos e indios, para que ningún conjunto sea el barrio de un solo grupo; también hace que algunos departamentos sean más difíciles de vender. Las personas solteras tienen que esperar hasta los 35 años para comprar. Los migrantes que levantan las torres duermen en dormitorios, muchos por cuarto. Y a medida que los plazos se agotan, los dueños se preguntan cuánto valdrá un departamento en sus últimos años." },
+          "how": { "en": "Whole bathrooms, walls and floors come from factories, some of them in Malaysia, and are stacked by crane. Most of the building workers are migrants, many from India and Bangladesh.", "es": "Baños, paredes y losas enteras llegan de fábricas, algunas de Malasia, y se apilan con grúa. Casi todos los obreros son migrantes, muchos de India y Bangladés." },
+          "facts": [
+            {
+              "label": { "en": "Walls", "es": "Paredes" },
+              "value": { "en": "Concrete, more and more in ready-made rooms", "es": "Concreto, cada vez más en cuartos ya hechos" }
+            },
+            {
+              "label": { "en": "Lasts", "es": "Cuánto dura" },
+              "value": { "en": "Leases of 99 years", "es": "Contratos de 99 años" }
+            },
+            {
+              "label": { "en": "Answer to", "es": "Responde a" },
+              "value": { "en": "Fire-prone huts, scarce land, a new nation", "es": "Chozas que ardían, poca tierra, una nación nueva" }
+            }
+          ],
+          "wiki": { "en": "Public housing in Singapore", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1957-07-31",
+      "title": { "en": "Panels from the factory", "es": "Paneles de fábrica" },
+      "text": { "en": "On 31 July 1957 the Soviet government promised every family a flat of its own. Plants cast whole walls, windows included, and cranes stacked them. The same blocks rose from Berlin to Vladivostok.", "es": "El 31 de julio de 1957 el gobierno soviético prometió a cada familia su departamento. Las fábricas moldeaban paredes enteras y las grúas las apilaban. De Berlín a Vladivostok, los mismos bloques." },
+      "details": { "en": "A panel leaves the mould with its wiring in place, goes on a lorry, is hung from a crane, welded at the corners and sealed with tar. A block of five floors could stand in a few weeks. Five was the limit, because above that the rules required a lift. Kitchens were of five or six square metres, ceilings 2.5, and you could hear your neighbour sneeze. People wept with joy all the same: a door to close, a bath, no more queue for the stove. Tens of millions moved. The system was exported to Mongolia, Cuba, Vietnam and Chile. Capitalist countries did it too, with French and Danish patents, and Japan's housing corporation, founded in 1955, taught a nation that slept and ate on the same mats to have a kitchen with a table. The joke of a Soviet film of 1975, 'The Irony of Fate', is that a drunk man lands in the wrong city, goes to his own street name and number, and his key fits.", "es": "El panel sale del molde con los cables puestos, va en camión, cuelga de una grúa, se suelda en las esquinas y se sella con brea. Un bloque de cinco pisos podía estar en pie en pocas semanas. Cinco era el límite, porque más arriba las normas exigían ascensor. Las cocinas tenían cinco o seis metros cuadrados, los techos, 2,5 de alto, y se oía estornudar al vecino. Igual la gente lloraba de alegría: una puerta que cerrar, una bañera, se acabó la cola para la hornalla. Se mudaron decenas de millones. El sistema se exportó a Mongolia, Cuba, Vietnam y Chile. Los países capitalistas también lo usaron, con patentes francesas y danesas, y la corporación de vivienda de Japón, fundada en 1955, enseñó a tener cocina con mesa a un país que dormía y comía sobre las mismas esteras. El chiste de una película soviética de 1975, «La ironía del destino», es que un borracho aparece en otra ciudad, va a su misma calle y número, y su llave abre." },
+      "camera": { "lon": 82, "lat": 46, "zoom": 1.35 },
+      "control": {
+        "panels": [
+          "RUS",
+          "UKR",
+          "BLR",
+          "MDA",
+          "EST",
+          "LVA",
+          "LTU",
+          "GEO",
+          "ARM",
+          "AZE",
+          "KAZ",
+          "UZB",
+          "TKM",
+          "KGZ",
+          "TJK",
+          "POL",
+          "CZE",
+          "SVK",
+          "HUN",
+          "ROU",
+          "BGR",
+          {
+            "a1": "DEU",
+            "names": ["Berlin", "Brandenburg", "Mecklenburg-Western Pomerania", "Saxony", "Saxony-Anhalt", "Thuringia"]
+          }
+        ]
+      },
+      "places": [
+        {
+          "id": "khrushchyovka",
+          "name": { "en": "The khrushchyovka", "es": "La jruschovka" },
+          "at": [37.579, 55.685],
+          "cat": "block",
+          "type": "structure",
+          "date": "1957",
+          "country": "RUS",
+          "place": { "en": "Novye Cheryomushki, Moscow, Russia", "es": "Nóvye Cheriómushki, Moscú, Rusia" },
+          "text": { "en": "Named after Nikita Khrushchev, tested in this district and repeated by the thousand. It was meant to last 25 years, until communism arrived. Millions still live in one.", "es": "Lleva el nombre de Nikita Jruschov, se probó en este barrio y se repitió por miles. Tenía que durar 25 años, hasta que llegara el comunismo. Millones de personas todavía viven en una." },
+          "details": { "en": "The engineer Vitaly Lagutenko took out whatever cost money: thick walls, high ceilings, ornament, corridors. A cold cupboard under the kitchen window stood in for a fridge. Trees planted by the first tenants have grown over the roofs, and the yards between, with benches, swings and grandmothers on watch, are what people say they would miss. In 2017 Moscow announced that it would pull down some 5,000 of these blocks and move about a million people into towers nearby. Thousands protested, many of them owners who feared losing their street, their trees or their say. The work is going on.", "es": "El ingeniero Vitali Lagutenko quitó todo lo que costaba dinero: muros gruesos, techos altos, adornos, pasillos. Un armario frío bajo la ventana de la cocina hacía de refrigerador. Los árboles que plantaron los primeros vecinos ya pasan los techos, y los patios, con bancos, hamacas y abuelas de guardia, son lo que la gente dice que extrañaría. En 2017 Moscú anunció que demolería unos 5000 de estos edificios y mudaría a cerca de un millón de personas a torres cercanas. Miles de personas protestaron, muchas de ellas dueñas que temían perder su calle, sus árboles o su voto. La obra sigue." },
+          "how": { "en": "Panels were cast flat in steel moulds and cured with steam, then brought by lorry. A crane and a small team set them in order and welded them, sometimes round the clock.", "es": "Los paneles se moldeaban acostados en moldes de acero y se curaban con vapor, y luego iban en camión. Una grúa y una cuadrilla chica los ponían en orden y los soldaban, a veces día y noche." },
+          "facts": [
+            {
+              "label": { "en": "Walls", "es": "Paredes" },
+              "value": { "en": "Concrete panels or brick", "es": "Paneles de concreto o ladrillo" }
+            },
+            {
+              "label": { "en": "Floor", "es": "Piso" },
+              "value": { "en": "Rooms of 2.5 m height, kitchen of 5-6 m²", "es": "Cuartos de 2,5 m de alto, cocina de 5 a 6 m²" }
+            },
+            {
+              "label": { "en": "Lasts", "es": "Cuánto dura" },
+              "value": { "en": "Planned for 25 to 50 years; many are over 60", "es": "Pensada para 25 a 50 años; muchas pasan de los 60" }
+            }
+          ],
+          "wiki": { "en": "Khrushchyovka", "es": "Jrushchovka" }
+        },
+        {
+          "id": "marzahn-plattenbau",
+          "name": { "en": "Marzahn and the Plattenbau", "es": "Marzahn y el Plattenbau" },
+          "at": [13.545, 52.546],
+          "cat": "block",
+          "type": "place",
+          "date": "1977",
+          "country": "DEU",
+          "place": { "en": "Marzahn, Berlin, Germany", "es": "Marzahn, Berlín, Alemania" },
+          "text": { "en": "East Germany's biggest estate: central heating, hot water and a balcony for doctors and bricklayers alike. After 1990 those who could left, and some towers were cut down by several floors.", "es": "El mayor conjunto de Alemania Oriental: calefacción central, agua caliente y balcón para médicos y albañiles por igual. Después de 1990 se fueron los que podían, y a algunas torres les cortaron varios pisos." },
+          "details": { "en": "In 1980 people queued for years for a flat here and left behind coal stoves and toilets on the stairs. Everyone knew the plan by heart, for the model called WBS 70 was used from the Baltic to Thuringia, and a friend's bathroom was exactly where yours was. After the Wall fell, factories closed, families moved west, and 'Platte' became an insult. In Marzahn cranes took off the upper storeys of some 11-floor blocks, panel by panel, and turned the rest into low houses with terraces. Then Berlin filled up again. The estate has insulated walls, trams, parks, and neighbours from Vietnam, Russia and Syria.", "es": "En 1980 se esperaba años por un departamento aquí, y se dejaban atrás las estufas de carbón y los baños en la escalera. Todos sabían el plano de memoria, porque el modelo WBS 70 se usó del Báltico a Turingia, y el baño de un amigo estaba justo donde el tuyo. Cuando cayó el Muro cerraron fábricas, hubo familias que se fueron al oeste y «Platte» se volvió un insulto. En Marzahn unas grúas quitaron los pisos altos de algunos bloques de 11 plantas, panel por panel, y convirtieron el resto en casas bajas con terrazas. Después Berlín se volvió a llenar. El barrio tiene muros aislados, tranvías, parques y vecinos de Vietnam, Rusia y Siria." },
+          "wiki": { "en": "Marzahn", "es": "Marzahn" }
+        },
+        {
+          "id": "tokiwadaira-danchi",
+          "name": { "en": "The danchi of Tokiwadaira", "es": "El danchi de Tokiwadaira" },
+          "at": [139.944, 35.801],
+          "cat": "block",
+          "type": "place",
+          "date": "1960",
+          "country": "JPN",
+          "place": { "en": "Matsudo, Chiba, Japan", "es": "Matsudo, Chiba, Japón" },
+          "text": { "en": "In 1960 young couples won these flats by lottery: a steel sink, a flush toilet, a table to eat at. Now over half the residents are old, and they have organised so that nobody dies alone.", "es": "En 1960 parejas jóvenes ganaban estos departamentos por sorteo: fregadero de acero, inodoro, una mesa para comer. Hoy más de la mitad son ancianos, y se organizaron para que nadie muera solo." },
+          "details": { "en": "The Japan Housing Corporation had a simple formula, 2DK: two rooms and a dining kitchen, so that parents and children slept apart and nobody ate where they slept. A crown prince came to look at one. The 'danchi tribe', as magazines called them, bought the first television sets and washing machines in the street. Their children left. In 2001 a man was found in his flat here who had been dead for three years; his rent and bills had gone on being paid by the bank. The residents' association opened a telephone line, a café and a round of daily greetings, and its 'zero lonely deaths' campaign was copied across Japan.", "es": "La Corporación de Vivienda de Japón tenía una fórmula simple, 2DK: dos cuartos y una cocina comedor, para que padres e hijos durmieran aparte y nadie comiera donde dormía. Un príncipe heredero fue a ver uno. La «tribu del danchi», como la llamaban las revistas, compró los primeros televisores y lavarropas de la cuadra. Los hijos se fueron. En 2001 hallaron en un departamento de aquí a un hombre que llevaba tres años muerto; el banco había seguido pagando su alquiler y sus cuentas. La asociación de vecinos abrió una línea de teléfono, un café y una ronda de saludos diarios, y su campaña de «cero muertes en soledad» se copió en todo Japón." },
+          "wiki": { "en": "Danchi", "es": "Danchi" }
+        }
+      ]
+    },
+    {
+      "date": "1961",
+      "title": { "en": "Who owns the ninth floor?", "es": "¿De quién es el noveno piso?" },
+      "text": { "en": "You can fence a field, but how do you own a box of air above someone else's? Around 1950 countries began to write it down: the flat is yours, the stairs, roof and drains belong to everyone.", "es": "Un campo se cerca, pero ¿cómo se es dueño de una caja de aire encima de la de otro? Hacia 1950 varios países empezaron a escribirlo: el departamento es tuyo; la escalera, el techo y los desagües son de todos." },
+      "details": { "en": "Older cities had managed. Edinburgh sold floors, Cairo sold 24ths of a house, Rennes in France had written customs. But the usual rule in Roman law was that whoever owns the ground owns what stands on it, so a tower had one landlord and everyone else paid rent. Brazil passed a decree on flats in 1928, Chile a law in 1937, and Argentina its law of horizontal property in 1948. Puerto Rico's statute of 1958 gave the United States the condominium. New South Wales followed in 1961 with 'strata title', copied from Singapore to British Columbia. The effect was huge. People of modest means could own a home in the middle of a city, and builders could sell a tower before it was finished. It also made every block into a tiny republic, with a parliament, taxes, and a man on the third floor who objects to everything. The hard part is paying for repairs nobody can see.", "es": "Las ciudades viejas se habían arreglado. Edimburgo vendía pisos, El Cairo vendía veinticuatroavos de una casa, Rennes, en Francia, tenía costumbres escritas. Pero la regla del derecho romano era que el dueño del suelo es dueño de lo que hay encima, así que una torre tenía un solo propietario y los demás pagaban alquiler. Brasil dictó un decreto en 1928, Chile una ley en 1937 y Argentina su ley de propiedad horizontal en 1948. La norma de Puerto Rico de 1958 dio a Estados Unidos el condominio. Nueva Gales del Sur siguió en 1961 con el «strata title», copiado de Singapur a Columbia Británica. El efecto fue enorme. Gente de medios modestos pudo ser dueña de su casa en medio de la ciudad, y los constructores pudieron vender una torre antes de terminarla. También convirtió cada edificio en una república diminuta, con parlamento, impuestos y un señor del tercero que se opone a todo. Lo difícil es pagar las reparaciones que nadie ve." },
+      "camera": { "lon": -133, "lat": -8, "zoom": 1.0 },
+      "control": { "panels": null },
+      "places": [
+        {
+          "id": "propiedad-horizontal",
+          "name": { "en": "Horizontal property", "es": "La propiedad horizontal" },
+          "at": [-58.3816, -34.6037],
+          "cat": "block",
+          "type": "event",
+          "date": "1948-09-30",
+          "country": "ARG",
+          "place": { "en": "Buenos Aires, Argentina", "es": "Buenos Aires, Argentina" },
+          "text": { "en": "Law 13.512, passed under Perón, let tenants buy the flat they lived in. A frozen rent and a loan did the rest, and the middle class of Buenos Aires went up in lifts.", "es": "La ley 13.512, aprobada con Perón, permitió a los inquilinos comprar el departamento donde vivían. Un alquiler congelado y un crédito hicieron el resto, y la clase media de Buenos Aires subió en ascensor." },
+          "details": { "en": "Owners whose rents had been frozen since 1943 were glad to sell, floor by floor. The law created two figures every Argentine knows: the consorcio, all the owners together, and the 'expensas', the monthly bill for the caretaker, the lift and the water pump. The meeting of owners, with its shouting about damp, dogs and who pays for the façade, is a national theatre. Brazil's síndico, Chile's gastos comunes and Mexico's condominio are cousins. Caretakers, often from the provinces or from Paraguay, live in a small flat on the ground floor or the roof, and know more about the building than its deeds do.", "es": "Los dueños, con alquileres congelados desde 1943, estaban contentos de vender, piso por piso. La ley creó dos figuras que todo argentino conoce: el consorcio, que son todos los propietarios juntos, y las expensas, la cuenta mensual del portero, el ascensor y la bomba de agua. La reunión de consorcio, con gritos por la humedad, los perros y quién paga la fachada, es un teatro nacional. El síndico de Brasil, los gastos comunes de Chile y el condominio de México son primos. Los porteros, muchas veces llegados de las provincias o de Paraguay, viven en un departamento chico en la planta baja o en la azotea, y saben más del edificio que las escrituras." },
+          "wiki": { "en": "Condominium", "es": "Propiedad horizontal" }
+        },
+        {
+          "id": "strata-title",
+          "name": { "en": "Strata title", "es": "El «strata title»" },
+          "at": [151.2127, -33.867],
+          "cat": "block",
+          "type": "event",
+          "date": "1961",
+          "country": "AUS",
+          "place": { "en": "Sydney, Australia", "es": "Sídney, Australia" },
+          "text": { "en": "Before this law of New South Wales, buying a flat meant buying shares in a company, and banks wouldn't lend on that. Developers pushed for a real deed to a layer of space, and got it.", "es": "Antes de esta ley de Nueva Gales del Sur, comprar un departamento era comprar acciones de una empresa, y los bancos no prestaban para eso. Las constructoras pidieron una escritura para una capa de espacio, y la lograron." },
+          "details": { "en": "A strata plan is a drawing of a building cut into numbered lots, like a cake. Each lot gets its own certificate, and the walls, pipes and garden go to a body made up of all the owners. The model was taken up by Singapore, Malaysia, New Zealand, Indonesia, the Philippines and South Africa. In a country that thought of itself as a house on a quarter-acre with a lawn, it was a quiet revolution. In 2018 and 2019, residents of the new Opal and Mascot towers had to leave in a hurry when cracks appeared, and found out who pays when the builder won't.", "es": "Un plano de «strata» es el dibujo de un edificio cortado en lotes numerados, como una torta. Cada lote tiene su título, y las paredes, los caños y el jardín son de un cuerpo formado por todos los dueños. El modelo lo tomaron Singapur, Malasia, Nueva Zelanda, Indonesia, Filipinas y Sudáfrica. En un país que se imaginaba a sí mismo como una casa con jardín, fue una revolución callada. En 2018 y 2019, los vecinos de las torres nuevas Opal y Mascot tuvieron que salir a las apuradas cuando aparecieron grietas, y descubrieron quién paga cuando el constructor no quiere." },
+          "wiki": { "en": "Strata title", "es": "" }
+        },
+        {
+          "id": "surfside-collapse",
+          "name": { "en": "Surfside, a repair put off", "es": "Surfside, un arreglo postergado" },
+          "at": [-80.1209, 25.8727],
+          "cat": "safety",
+          "type": "event",
+          "date": "2021-06-24",
+          "country": "USA",
+          "place": { "en": "Surfside, Florida, United States", "es": "Surfside, Florida, Estados Unidos" },
+          "text": { "en": "At 1:22 in the morning half of a 12-storey seaside block fell and killed 98 people. An engineer had warned of cracked concrete in 2018. The owners had spent three years arguing over the bill.", "es": "A la 1:22 de la madrugada cayó medio edificio de 12 pisos junto al mar y mató a 98 personas. Un ingeniero había avisado en 2018 del concreto agrietado. Los dueños llevaban tres años discutiendo la cuenta." },
+          "details": { "en": "Champlain Towers South was built in 1981. The pool deck drained badly, and salt water worked its way to the steel for 40 years. Federal investigators have found that parts of the deck and its columns were weak from the start. The repairs came to about 15 million dollars, 80,000 or more for each flat, and many owners were pensioners. Board members resigned, others pleaded; the work was about to begin. The dead included families from Venezuela, Argentina, Paraguay, Colombia and Cuba, as well as many from the local Jewish community. Florida now obliges older towers to be inspected and to save for repairs, and some owners have had to sell because they can't pay.", "es": "Champlain Towers South se hizo en 1981. La terraza de la pileta desaguaba mal, y el agua salada fue llegando al acero durante 40 años. Los investigadores federales hallaron que partes de esa losa y sus columnas eran débiles desde el principio. El arreglo costaba unos 15 millones de dólares, 80 000 o más por departamento, y muchos dueños eran jubilados. Hubo miembros de la junta que renunciaron y otros que rogaron; la obra estaba por empezar. Entre los muertos había familias de Venezuela, Argentina, Paraguay, Colombia y Cuba, y muchas de la comunidad judía del lugar. Florida obliga ahora a revisar las torres viejas y a ahorrar para reparaciones, y algunos dueños han tenido que vender porque no pueden pagar." },
+          "wiki": { "en": "Surfside condominium collapse", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1972-03-16",
+      "title": { "en": "Blown up, or lived in", "es": "Dinamitados o habitados" },
+      "text": { "en": "In 1972 St Louis dynamited its proudest housing estate, 18 years after it opened. Critics blamed the architecture. The same kind of block, looked after, was doing well elsewhere.", "es": "En 1972 San Luis dinamitó su conjunto de viviendas más orgulloso, 18 años después de inaugurarlo. Los críticos culparon a la arquitectura. Edificios parecidos, bien cuidados, andaban bien en otras partes." },
+      "details": { "en": "The film of Pruitt-Igoe falling became the picture of an age: modern towers equal misery. It is a neat story and mostly wrong, or at least half told. Towers need lifts, boilers and staff, and those need steady money. Where the state paid, or the tenants were well off, high blocks stayed pleasant, from Singapore to São Paulo and the lakefront of Chicago. Where poor families were sent to live apart from work, shops and other people, with a landlord who had no funds, the lift broke and stayed broken. Brasília shows another side. Its blocks stand six floors high among trees, and are loved and dear, while those who poured their concrete were moved to towns up to 30 km away. A building can't be judged without asking who was allowed in, who was kept out, and who paid the electrician.", "es": "La película de Pruitt-Igoe cayendo se volvió la imagen de una época: torres modernas, igual a miseria. Es una historia redonda y casi toda falsa, o por lo menos contada a medias. Las torres necesitan ascensores, calderas y personal, y eso pide dinero constante. Donde pagó el Estado, o los vecinos tenían con qué, los edificios altos siguieron siendo agradables, de Singapur a São Paulo y la costa del lago en Chicago. Donde mandaron a familias pobres a vivir lejos del trabajo, los negocios y los demás, con un dueño sin fondos, el ascensor se rompió y siguió roto. Brasilia muestra otra cara. Sus bloques de seis pisos entre árboles son queridos y caros, y a quienes volcaron el concreto los mudaron a pueblos a 30 km. No se puede juzgar un edificio sin preguntar a quién dejaron entrar, a quién dejaron afuera y quién le pagaba al electricista." },
+      "camera": { "lon": -34, "lat": 1, "zoom": 1.1 },
+      "places": [
+        {
+          "id": "pruitt-igoe",
+          "name": { "en": "Pruitt-Igoe", "es": "Pruitt-Igoe" },
+          "at": [-90.209, 38.642],
+          "cat": "block",
+          "type": "structure",
+          "date": "1954",
+          "until": "1976",
+          "country": "USA",
+          "place": { "en": "St Louis, Missouri, United States", "es": "San Luis, Misuri, Estados Unidos" },
+          "text": { "en": "33 blocks of 11 floors, 2,870 flats, by the architect Minoru Yamasaki. First tenants called theirs 'a poor man's penthouse'. By 1972 most stood empty, and the demolition began.", "es": "33 bloques de 11 pisos y 2870 departamentos, del arquitecto Minoru Yamasaki. Para los primeros vecinos era «el penthouse del pobre». En 1972 casi todos estaban vacíos y empezó la demolición." },
+          "details": { "en": "Many things went wrong together. It was planned as two estates, Pruitt for Black families and Igoe for white ones; when segregation was ruled illegal, white families stayed away. St Louis was losing its people to suburbs that new motorways and home loans had opened, mostly to whites. Washington had paid for the building but not the upkeep, which was to come from rents, and rents came from people without work. To save money the lifts had been built to stop only at every third floor; now they broke down and pipes froze. Welfare rules barred fathers from living at home. Tenants ran patrols and in 1969 a rent strike, and won. It was late. Most of the site is still scrub and trees.", "es": "Fallaron muchas cosas a la vez. Se planeó como dos conjuntos, Pruitt para familias negras e Igoe para blancas; cuando la segregación se declaró ilegal, las blancas no fueron. San Luis perdía a su gente, que se iba a suburbios abiertos por autopistas y créditos, casi solo para blancos. Washington pagó la construcción pero no el mantenimiento, que debía salir de las rentas de gente sin trabajo. Por ahorro, los ascensores se habían hecho para parar cada tres pisos; ahora se rompían, y se congelaban los caños. Las reglas de la ayuda social impedían que los padres vivieran en casa. Los vecinos hicieron rondas y, en 1969, una huelga de alquileres, y la ganaron. Era tarde. Casi todo el terreno sigue siendo monte." },
+          "wiki": { "en": "Pruitt–Igoe", "es": "Pruitt-Igoe" }
+        },
+        {
+          "id": "brasilia-superquadra",
+          "name": { "en": "Brasília's superquadras", "es": "Las supercuadras de Brasilia" },
+          "at": [-47.91, -15.8146],
+          "cat": "block",
+          "type": "place",
+          "date": "1960",
+          "country": "BRA",
+          "place": { "en": "Asa Sul, Brasília, Brazil", "es": "Asa Sul, Brasilia, Brasil" },
+          "text": { "en": "Eleven or so blocks of six floors on stilts, ringed by trees, with a school, a chapel and shops within a walk. The ground beneath the buildings belongs to everybody, so children cross it freely.", "es": "Unos once bloques de seis pisos sobre pilotes, rodeados de árboles, con escuela, capilla y negocios a pocos pasos. El suelo debajo de los edificios es de todos, y los niños lo cruzan libremente." },
+          "details": { "en": "Lúcio Costa's rule was that a mother should be able to call her child in from the window: hence six floors and no more. He hoped that a minister and his driver would live in the same square. They did for a moment. Then prices rose, and the building workers, the candangos, mostly from the poor north-east, were pushed out to satellite towns such as Ceilândia, whose name comes from the initials of a campaign to remove squatters. More than half a century later the trees are splendid, the flats cost a fortune, and the buses at dawn bring in the people who clean them.", "es": "La regla de Lúcio Costa era que una madre pudiera llamar a su hijo desde la ventana: por eso seis pisos y ni uno más. Esperaba que un ministro y su chofer vivieran en la misma cuadra. Pasó por un momento. Después subieron los precios, y los obreros de la construcción, los candangos, casi todos del nordeste pobre, fueron empujados a ciudades satélite como Ceilândia, cuyo nombre viene de las siglas de una campaña para erradicar ocupantes. Más de medio siglo después los árboles son espléndidos, los departamentos valen una fortuna y los colectivos del alba traen a la gente que los limpia." },
+          "by": { "en": "Lúcio Costa and Oscar Niemeyer", "es": "Lúcio Costa y Oscar Niemeyer" },
+          "whs": 445,
+          "wiki": { "en": "Superquadra", "es": "" }
+        },
+        {
+          "id": "kpd-chile",
+          "name": { "en": "The Soviet panel plant in Chile", "es": "La fábrica soviética de paneles en Chile" },
+          "at": [-71.406, -33.049],
+          "cat": "block",
+          "type": "structure",
+          "date": "1972",
+          "country": "CHL",
+          "place": { "en": "El Belloto, Quilpué, central Chile", "es": "El Belloto, Quilpué, centro de Chile" },
+          "text": { "en": "After the earthquake of 1971 the USSR gave Chile a factory for concrete flats. Salvador Allende signed his name in the first wet panel. After the coup the navy took over, and covered it up.", "es": "Tras el terremoto de 1971, la URSS regaló a Chile una fábrica de departamentos de concreto. Salvador Allende firmó en el primer panel fresco. Tras el golpe, la Armada se hizo cargo y lo tapó." },
+          "details": { "en": "The plant was called KPD, from the Russian for 'large-panel building'. Its workers, men and women, learned from Soviet technicians through interpreters, and turned out four-storey blocks that still stand in Quilpué, Viña del Mar and Santiago. Under the dictatorship it went on for some years with new managers and no mention of where the machines had come from. The signed panel was turned into an altar with a Virgin Mary. It was found again decades later, and shown at the Venice architecture biennale of 2014, where Chile's pavilion told the story of how the same slab of concrete had served two opposite ideas of a country.", "es": "La planta se llamaba KPD, de las palabras rusas para «construcción de paneles grandes». Sus trabajadores, hombres y mujeres, aprendieron de técnicos soviéticos con intérpretes, e hicieron edificios de cuatro pisos que siguen en pie en Quilpué, Viña del Mar y Santiago. Con la dictadura siguió algunos años, con otros jefes y ninguna mención de dónde venían las máquinas. Al panel firmado lo convirtieron en altar, con una Virgen. Se redescubrió décadas después y se mostró en la bienal de arquitectura de Venecia de 2014, donde el pabellón de Chile contó cómo la misma losa de concreto había servido a dos ideas opuestas de país." },
+          "wiki": { "en": "Large-panel-system building", "es": "" }
+        },
+        {
+          "id": "ponte-city",
+          "name": { "en": "Ponte City", "es": "Ponte City" },
+          "at": [28.0571, -26.1906],
+          "cat": "block",
+          "type": "structure",
+          "date": "1975",
+          "country": "ZAF",
+          "place": { "en": "Hillbrow, Johannesburg, South Africa", "es": "Hillbrow, Johannesburgo, Sudáfrica" },
+          "text": { "en": "A round tower of 54 floors with a hollow core, built for white tenants under apartheid. When they fled the centre it was left to rot, with rubbish piled several floors deep in the middle.", "es": "Una torre redonda de 54 pisos y hueca por dentro, hecha para inquilinos blancos durante el apartheid. Cuando ellos huyeron del centro la dejaron pudrirse, con basura de varios pisos de alto en el medio." },
+          "details": { "en": "The law gave Hillbrow to whites, and flats here had carpets, saunas and, on the roof plan, separate small rooms for Black servants. In the 1980s people of colour began to move in all the same, landlords took their money and stopped the repairs, and the banks refused loans. By the 1990s Ponte was famous for gangs and suicides, and somebody proposed turning it into a prison. Meanwhile it was the first address in the city for people from Congo, Nigeria and Zimbabwe, who shared rooms, prayed, sold phone cards and brought up children. The owners cleaned it out from the 2000s. Teachers, security guards and students rent there now, and a youth project on the ground floor gives tours.", "es": "La ley reservaba Hillbrow a los blancos, y los departamentos tenían alfombra, sauna y, en el plano de la azotea, cuartitos aparte para sirvientes negros. En la década de 1980 empezaron a mudarse igual personas negras, mestizas e indias; los dueños les cobraban y dejaban de reparar, y los bancos negaban préstamos. En la década de 1990 Ponte era famosa por las pandillas y los suicidios, y alguien propuso hacer ahí una cárcel. Mientras tanto era la primera dirección en la ciudad de gente del Congo, Nigeria y Zimbabue, que compartía cuartos, rezaba, vendía tarjetas de teléfono y criaba hijos. Los dueños la limpiaron desde los años 2000. Hoy alquilan ahí maestros, guardias y estudiantes, y un proyecto juvenil de la planta baja ofrece visitas." },
+          "size": { "en": "173 m, 54 floors", "es": "173 m, 54 pisos" },
+          "wiki": { "en": "Ponte Tower", "es": "Ponte City Apartments" }
+        }
+      ]
+    },
+    {
+      "date": "2017-06-14",
+      "title": { "en": "Three fires, three warnings", "es": "Tres incendios, tres avisos" },
+      "text": { "en": "Grenfell Tower in London, 72 dead. A seized block in Johannesburg, 76. Wang Fuk Court in Hong Kong, 168. In each, there had been warnings that something was wrong.", "es": "La torre Grenfell de Londres, 72 muertos. Un edificio tomado en Johannesburgo, 76. Wang Fuk Court en Hong Kong, 168. En los tres hubo avisos previos de que algo andaba mal." },
+      "details": { "en": "A concrete flat is a good fire box. If the door shuts and the walls hold, a blaze in one home should burn out there, which is why people in towers are often told to stay put. That promise fails when someone adds fuel. At Grenfell it was the new skin, put on to insulate the block and improve its looks for the neighbours. In Hong Kong it was netting and foam boards for a repair that had dragged on for more than a year. In Johannesburg it was plywood partitions, a locked gate, and nothing to fight the fire with. The people inside were cleaners, carers, cab drivers, asylum seekers, pensioners, small children, and domestic workers from Indonesia and the Philippines. Reports in all three cities said the same thing in different words: the risks were known, the rules existed, and those with the power to act had not acted.", "es": "Un departamento de concreto es una buena caja contra el fuego. Si la puerta cierra y las paredes aguantan, un incendio en una casa debería apagarse ahí, y por eso en las torres suele decirse a la gente que no salga. Esa promesa falla cuando alguien agrega combustible. En Grenfell fue la piel nueva, puesta para aislar el edificio y para que los vecinos de enfrente lo vieran mejor. En Hong Kong fueron redes y placas de espuma de un arreglo que llevaba más de un año. En Johannesburgo, tabiques de madera, un portón con candado y nada con qué apagar el fuego. Adentro había gente de limpieza, cuidadoras, taxistas, solicitantes de asilo, jubilados, niños chicos y trabajadoras domésticas de Indonesia y Filipinas. Los informes de las tres ciudades dijeron lo mismo con otras palabras: los riesgos se conocían, las normas existían y quienes podían actuar no habían actuado." },
+      "camera": { "lon": 55, "lat": 16, "zoom": 1.1 },
+      "places": [
+        {
+          "id": "grenfell-tower",
+          "name": { "en": "Grenfell Tower", "es": "La torre Grenfell" },
+          "at": [-0.2163, 51.514],
+          "cat": "safety",
+          "type": "event",
+          "date": "2017-06-14",
+          "country": "GBR",
+          "place": { "en": "North Kensington, London, England", "es": "North Kensington, Londres, Inglaterra" },
+          "text": { "en": "A fridge caught fire on the fourth floor. Flames reached the new cladding, made with plastic that burned like petrol, and climbed 19 floors in under half an hour. 72 people died.", "es": "Se incendió un refrigerador en el cuarto piso. Las llamas llegaron al revestimiento nuevo, con un plástico que ardía como gasolina, y subieron 19 pisos en menos de media hora. Murieron 72 personas." },
+          "details": { "en": "Residents had written on a blog the year before that only a catastrophe would show how their landlord behaved. The tower belonged to one of London's richest boroughs. The public inquiry's final report, of September 2024, found that every death could have been avoided, and blamed decades of failure by governments, dishonest companies that sold the panels and insulation, and a council that treated its tenants with indifference. Thousands of other buildings turned out to have dangerous walls, and leaseholders woke up to flats they could neither sell nor sleep in. A criminal investigation goes on. In 2025 the government decided to take the tower down.", "es": "Los vecinos habían escrito en un blog, el año anterior, que solo una catástrofe mostraría cómo actuaba el dueño. La torre era de uno de los distritos más ricos de Londres. El informe final de la investigación pública, de septiembre de 2024, concluyó que todas las muertes se podían evitar, y culpó a décadas de fallas de los gobiernos, a empresas deshonestas que vendieron los paneles y el aislante, y a un municipio que trataba a sus inquilinos con indiferencia. Resultó que miles de otros edificios tenían muros peligrosos, y sus dueños se encontraron con departamentos que no podían vender ni habitar tranquilos. Sigue abierta una investigación penal. En 2025 el gobierno decidió desmontar la torre." },
+          "wiki": { "en": "Grenfell Tower fire", "es": "Incendio de la Torre Grenfell" }
+        },
+        {
+          "id": "usindiso-fire",
+          "name": { "en": "The Usindiso building", "es": "El edificio Usindiso" },
+          "at": [28.049, -26.209],
+          "cat": "safety",
+          "type": "event",
+          "date": "2023-08-31",
+          "country": "ZAF",
+          "place": { "en": "Marshalltown, Johannesburg, South Africa", "es": "Marshalltown, Johannesburgo, Sudáfrica" },
+          "text": { "en": "The city owned it, gangs collected the rent, and hundreds lived between boards and curtains. Under apartheid this was the office where Black people had to queue for the passes that ruled their lives.", "es": "Era de la ciudad, las pandillas cobraban el alquiler y cientos de personas vivían entre tablas y cortinas. Durante el apartheid fue la oficina donde los negros hacían cola por los pases que regían su vida." },
+          "details": { "en": "Later it had been a shelter for women, until the money ran out. When the fire broke out at night, one exit was locked, and people jumped from the windows with their children. At least 76 died, many of them migrants from Malawi, Tanzania and Zimbabwe. A judge's commission in 2024 held the city responsible for having abandoned its own building. There are said to be nearly 200 such 'hijacked' buildings in the centre, a few streets from good offices. Their tenants are often described as criminals. Most are street sellers, waiters and cleaners who can't find any other room they can reach on foot.", "es": "Después había sido un refugio para mujeres, hasta que se acabó el dinero. Cuando empezó el fuego, de noche, una salida estaba con candado, y la gente saltó por las ventanas con sus hijos. Murieron al menos 76 personas, muchas de ellas migrantes de Malaui, Tanzania y Zimbabue. En 2024 una comisión judicial responsabilizó a la ciudad por haber abandonado su propio edificio. Se dice que en el centro hay cerca de 200 edificios «secuestrados» como ese, a pocas calles de buenas oficinas. A sus inquilinos se los suele llamar delincuentes. Casi todos son vendedores ambulantes, meseros y personal de limpieza que no encuentran otro cuarto al que se llegue a pie." },
+          "wiki": { "en": "2023 Johannesburg building fire", "es": "" }
+        },
+        {
+          "id": "wang-fuk-court-fire",
+          "name": { "en": "Wang Fuk Court", "es": "Wang Fuk Court" },
+          "at": [114.1745, 22.449],
+          "cat": "safety",
+          "type": "event",
+          "date": "2025-11-26",
+          "country": "CHN",
+          "place": { "en": "Tai Po, New Territories, Hong Kong", "es": "Tai Po, Nuevos Territorios, Hong Kong" },
+          "text": { "en": "Eight towers of 1983, all wrapped at once in scaffolding for repairs. On 26 November 2025 fire took seven of them. 168 people died and nearly 5,000 lost their homes.", "es": "Ocho torres de 1983, todas envueltas a la vez en andamios por reparaciones. El 26 de noviembre de 2025 el fuego tomó siete. Murieron 168 personas y casi 5000 perdieron su casa." },
+          "details": { "en": "They were flats of the city's home ownership scheme, bought by drivers, nurses and clerks, and a large share of the residents were elderly. Some had complained about the netting, the foam boards that had covered their windows for 15 months, the workers' cigarettes and the price of the job. A judge-led committee reported in October 2026. It named the lit cigarette and the 'human failures' around it: netting that was not fire-retardant and forged papers for it, alarms and hoses out of action, stair windows removed. It condemned the contractor and the consultant, and said that four government bodies had relied on trust in place of checks. Among the dead was a firefighter, Ho Wai-ho.", "es": "Eran departamentos del plan de vivienda en propiedad de la ciudad, comprados por choferes, enfermeras y empleados, y buena parte de los vecinos eran ancianos. Algunos se habían quejado de las redes, de las placas de espuma que taparon sus ventanas 15 meses, de los cigarrillos de los obreros y del precio de la obra. Un comité dirigido por un juez entregó su informe en octubre de 2026. Señaló el cigarrillo encendido y las «fallas humanas» que lo rodearon: redes que no eran ignífugas y papeles falsos, alarmas y mangueras fuera de servicio, ventanas de la escalera quitadas. Condenó al contratista y al consultor, y dijo que cuatro organismos del gobierno habían confiado en vez de controlar. Entre los muertos hubo un bombero, Ho Wai-ho." },
+          "wiki": { "en": "Wang Fuk Court fire", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "2026",
+      "title": { "en": "Who can afford the stairs now?", "es": "¿Quién puede pagar la escalera hoy?" },
+      "text": { "en": "Nearly half of the people in the European Union live in flats, and so do most South Koreans. Some flats are bank deposits with nobody in them, and others hold a family in eight square metres.", "es": "Casi la mitad de los habitantes de la Unión Europea vive en departamentos, y también la mayoría de los surcoreanos. Algunos son ahorros vacíos; en otros vive una familia en ocho metros cuadrados." },
+      "details": { "en": "Living stacked is no longer a sign of being poor or rich; it is simply how cities are. Eurostat's figures for 2024 put Spain first in the EU, with 65 per cent of people in flats, ahead of Latvia and Malta, while in Ireland it is one in ten. It can be the greenest way to live, since a flat shares its walls, its heat and its bus stop. Whether it is a good way depends on thin things: the thickness of the floor, a lift that works, a bench outside, neighbours who know your name. And on the rent. Between 2010 and 2024 EU house prices rose by more than half. From Lisbon to Lagos the same quarrels are heard: about empty flats, holiday lets, landlords that are funds and not people, and what a city owes to those who clean it. Rome's tenants, on the first of July, would follow every word.", "es": "Vivir apilados ya no es señal de ser pobre ni rico; es simplemente como son las ciudades. Las cifras de Eurostat de 2024 ponen a España primera en la UE, con un 65 % de la gente en departamentos, delante de Letonia y Malta; en Irlanda es una de cada diez personas. Puede ser la forma más ecológica de vivir, porque un departamento comparte las paredes, el calor y la parada del colectivo. Que sea buena depende de cosas finas: el grosor del piso, un ascensor que ande, un banco afuera, vecinos que sepan tu nombre. Y del alquiler. Entre 2010 y 2024 los precios de la vivienda en la UE subieron más de la mitad. De Lisboa a Lagos se oyen las mismas peleas: por departamentos vacíos, por alquileres turísticos, por caseros que son fondos y no personas, y por lo que una ciudad les debe a quienes la limpian. Los inquilinos de Roma, un primero de julio, entenderían cada palabra." },
+      "camera": { "lon": 66, "lat": 27, "zoom": 1.0 },
+      "control": { "flats": ["ESP", "LVA", "CHE", "MLT", "EST", "LTU", "GRC", "DEU", "ITA", "CZE", "KOR", "SGP"] },
+      "places": [
+        {
+          "id": "seoul-apateu",
+          "name": { "en": "Korea's republic of apartments", "es": "Corea, la república de los departamentos" },
+          "at": [127.085, 37.513],
+          "cat": "block",
+          "type": "place",
+          "date": "2025",
+          "country": "KOR",
+          "place": { "en": "Jamsil, Seoul, South Korea", "es": "Jamsil, Seúl, Corea del Sur" },
+          "text": { "en": "In 1975 most Koreans lived in low houses. By the census of 2025, 65.8 per cent of all homes were 'apateu', in towers with a brand name and a number painted on the side.", "es": "En 1975 casi todos los coreanos vivían en casas bajas. En el censo de 2025, el 65,8 % de todas las viviendas eran «apateu», en torres con nombre de marca y un número pintado en el costado." },
+          "details": { "en": "In Europe towers were often built for the poor; in Korea they were sold to the middle class, and became the dream itself. The floor is warm, a descendant of the old ondol. Down below there are playgrounds, gyms and a guard who knows the parcels. The brand matters: residents have voted to change a block's name to raise its price. Many households rent by jeonse, handing over a deposit worth half the flat or more, in place of a monthly rent, to be returned when they leave. When prices dipped in 2022 and 2023, thousands of landlords couldn't return it, and some young tenants, cheated of their savings, took their own lives. The law has been tightened since.", "es": "En Europa muchas torres se hicieron para los pobres; en Corea se vendieron a la clase media y se volvieron el sueño mismo. El piso es tibio, heredero del viejo ondol. Abajo hay juegos, gimnasios y un guardia que conoce los paquetes. La marca importa: ha habido vecinos que votaron cambiarle el nombre al edificio para que subiera de precio. Muchos hogares alquilan por «jeonse»: entregan un depósito de la mitad del valor o más, en lugar de renta mensual, que se devuelve al irse. Cuando los precios bajaron, en 2022 y 2023, miles de dueños no pudieron devolverlo, y algunos inquilinos jóvenes, estafados en sus ahorros, se quitaron la vida. Desde entonces se endureció la ley." },
+          "facts": [
+            {
+              "label": { "en": "Walls", "es": "Paredes" },
+              "value": { "en": "Reinforced concrete, often rebuilt after only 30 or 40 years", "es": "Concreto armado, a menudo rehecho a los 30 o 40 años" }
+            },
+            {
+              "label": { "en": "Floor", "es": "Piso" },
+              "value": { "en": "Heated from below, as in the old houses", "es": "Con calefacción por debajo, como en las casas antiguas" }
+            },
+            {
+              "label": { "en": "Answer to", "es": "Responde a" },
+              "value": { "en": "A country that moved to the city in one generation", "es": "Un país que se mudó a la ciudad en una generación" }
+            }
+          ],
+          "wiki": { "en": "Apartments in South Korea", "es": "" }
+        },
+        {
+          "id": "hong-kong-subdivided-flats",
+          "name": { "en": "A flat cut into five", "es": "Un departamento cortado en cinco" },
+          "at": [114.162, 22.33],
+          "cat": "home",
+          "type": "place",
+          "date": "2026",
+          "country": "CHN",
+          "place": { "en": "Sham Shui Po district, Hong Kong", "es": "Distrito de Sham Shui Po, Hong Kong" },
+          "text": { "en": "The census of 2021 counted 108,200 subdivided units in Hong Kong. A law in force since March 2026 asks for at least 8 square metres, a ceiling of 2.3 metres and a toilet of one's own.", "es": "El censo de 2021 contó 108 200 unidades subdivididas en Hong Kong. Una ley en vigor desde marzo de 2026 pide al menos 8 metros cuadrados, un techo de 2,3 metros y baño propio." },
+          "details": { "en": "In a common arrangement the toilet stands beside the stove, the bed is also the desk and the wardrobe, and the walls are board. Per square metre it costs more than a smart flat, because the poor can't buy in bulk. Below that come 'coffin homes' and wire cages, bunks rented by the bed. Landlords have until February 2027 to register, and letting an unregistered unit becomes an offence on 1 March 2027. Tenants' groups agree with the aim and dread the effect: if thousands of rooms close, where do those who sleep in them go? The government points to public flats and temporary housing on the way.", "es": "Es común que el inodoro esté al lado de la cocina, que la cama sea también escritorio y ropero, y que las paredes sean tablas. Por metro cuadrado cuesta más que un departamento elegante, porque el pobre no puede comprar al por mayor. Más abajo están las «casas ataúd» y las jaulas de alambre, literas que se alquilan por cama. Los dueños tienen hasta febrero de 2027 para registrarse, y alquilar una unidad sin registro será delito desde el 1 de marzo de 2027. Los grupos de inquilinos apoyan el fin y temen el efecto: si se cierran miles de cuartos, ¿adónde irán quienes duermen ahí? El gobierno señala los departamentos públicos y las viviendas temporales en camino." },
+          "wiki": { "en": "Subdivided flat", "es": "" }
+        },
+        {
+          "id": "china-unfinished-towers",
+          "name": { "en": "China's unfinished towers", "es": "Las torres sin terminar de China" },
+          "at": [113.65, 34.76],
+          "cat": "block",
+          "type": "event",
+          "date": "2022-07",
+          "country": "CHN",
+          "place": { "en": "Zhengzhou, Henan, China", "es": "Zhengzhou, Henan, China" },
+          "text": { "en": "Families had paid for flats before they were built, and the builders ran out of money. In 2022 buyers in dozens of cities stopped paying their loans. Some moved into bare concrete shells.", "es": "Las familias habían pagado los departamentos antes de que existieran, y las constructoras se fundieron. En 2022 compradores de decenas de ciudades dejaron de pagar sus créditos. Algunos se mudaron a cascos de concreto." },
+          "details": { "en": "In the shells there was no lift, no gas and no running water: people carried buckets up 15 floors, lit candles and hung a curtain for a door. A flat had become what a Chinese family needed before a son could marry, and the best place it knew to keep savings, often those of two sets of grandparents. In the good years the country finished millions of homes a year. When credit was tightened in 2020 the chain broke, and the giant Evergrande was ordered into liquidation in January 2024. The state has since lent money to finish stalled blocks. At the other end of the scale, millions of finished flats stand empty, waiting for people or for a better price.", "es": "En los cascos no había ascensor, gas ni agua corriente: la gente subía baldes 15 pisos, prendía velas y colgaba una cortina como puerta. Un departamento se había vuelto lo que una familia china necesitaba para que se casara un hijo, y el mejor lugar que conocía para guardar los ahorros, a menudo los de cuatro abuelos. En los años buenos el país terminaba millones de viviendas al año. Cuando se cortó el crédito, en 2020, se rompió la cadena, y en enero de 2024 se ordenó liquidar al gigante Evergrande. Desde entonces el Estado presta dinero para terminar obras paradas. En la otra punta, millones de departamentos terminados están vacíos, a la espera de gente o de un precio mejor." },
+          "wiki": { "en": "Chinese property sector crisis (2020–present)", "es": "" }
+        },
+        {
+          "id": "nairobi-pipeline",
+          "name": { "en": "Nairobi's tenement towers", "es": "Las torres de alquiler de Nairobi" },
+          "at": [36.896, -1.319],
+          "cat": "block",
+          "type": "place",
+          "date": "2010",
+          "country": "KEN",
+          "place": { "en": "Pipeline, Embakasi, Nairobi, Kenya", "es": "Pipeline, Embakasi, Nairobi, Kenia" },
+          "text": { "en": "Eight floors and more of single rooms, each about ten square metres, along dark corridors, with a shared tap and toilet. Private owners built them, mostly without permits, for people who work nearby.", "es": "Ocho pisos y más de cuartos sueltos, de unos diez metros cuadrados, sobre pasillos oscuros, con canilla y baño compartidos. Los hicieron dueños privados, casi siempre sin permiso, para quienes trabajan cerca." },
+          "details": { "en": "Pipeline is named after the water main it stands beside, and water is what it often lacks. Towers rise so close that at noon the street is in shade. It is a step up from a tin shack in Mukuru, over the road: a door that locks, a light, an address. Rent is paid by mobile phone, and a caretaker switches off the power of those who are late. The planner Marie Huchzermeyer has compared these blocks with old Berlin and New York, and found them denser. Collapses are frequent. So are first jobs, shops and churches. Here is where a good part of the world's flats are being built now, without architects or officials.", "es": "Pipeline lleva el nombre del gran caño de agua que tiene al lado, y agua es lo que suele faltar. Las torres están tan juntas que al mediodía la calle está en sombra. Es un paso adelante frente a una choza de lata en Mukuru, del otro lado de la ruta: una puerta que cierra, una luz, una dirección. El alquiler se paga por celular, y un encargado corta la luz a quien se atrasa. La urbanista Marie Huchzermeyer comparó estos edificios con los del viejo Berlín y Nueva York, y los halló más densos. Los derrumbes son frecuentes. También los primeros empleos, los negocios y las iglesias. Así se hace hoy buena parte de los departamentos del mundo, sin arquitectos ni funcionarios." },
+          "how": { "en": "Day labourers cast columns and slabs with small mixers and wooden props, then fill in with stone blocks dressed by hand. The lower floors are often let before the upper ones exist.", "es": "Los jornaleros vuelcan columnas y losas con mezcladoras chicas y puntales de madera, y rellenan con bloques de piedra labrados a mano. Muchas veces los pisos de abajo se alquilan antes de que existan los de arriba." },
+          "facts": [
+            {
+              "label": { "en": "Walls", "es": "Paredes" },
+              "value": { "en": "Concrete frame and quarry-stone blocks", "es": "Estructura de concreto y bloques de cantera" }
+            },
+            {
+              "label": { "en": "Built by", "es": "Quién la construye" },
+              "value": { "en": "Private landlords, floor by floor as rent comes in", "es": "Dueños privados, piso por piso según entra el alquiler" }
+            },
+            {
+              "label": { "en": "Answer to", "es": "Responde a" },
+              "value": { "en": "Jobs in the city and no public housing to speak of", "es": "Trabajo en la ciudad y casi ninguna vivienda pública" }
+            }
+          ],
+          "wiki": { "en": "Embakasi", "es": "" }
+        },
+        {
+          "id": "barcelona-holiday-flats",
+          "name": { "en": "The suitcase on the stairs", "es": "La valija en la escalera" },
+          "at": [2.1734, 41.3851],
+          "cat": "block",
+          "type": "event",
+          "date": "2024-06-21",
+          "country": "ESP",
+          "place": { "en": "Barcelona, Spain", "es": "Barcelona, España" },
+          "text": { "en": "Barcelona's mayor said in June 2024 that the city would renew none of its 10,101 licences for tourist flats when they run out in November 2028, to give homes back to residents.", "es": "El alcalde de Barcelona anunció en junio de 2024 que la ciudad no renovará ninguna de sus 10 101 licencias de departamentos turísticos cuando venzan en noviembre de 2028, para devolverlos a los vecinos." },
+          "details": { "en": "Anyone on an old staircase knows the sound of wheels at two in the morning. A flat let by the night earns far more than one let by the year, so in the centre whole blocks have lost their families, and with them the butcher and the school. Owners say that they are blamed for a shortage they didn't cause, and that too little has been built. In 2024 and 2025 tens of thousands of people marched over rents in Spanish cities, and the law was challenged in the courts. Lisbon, Paris, Florence, New York and Mexico City are having the same argument, with other rules.", "es": "Quien vive en una escalera vieja conoce el ruido de las rueditas a las dos de la mañana. Un departamento alquilado por noche rinde mucho más que uno alquilado por año, y en el centro hay edificios enteros que perdieron a sus familias, y con ellas al carnicero y la escuela. Los dueños dicen que se los culpa de una escasez que no causaron, y que se construyó demasiado poco. En 2024 y 2025 decenas de miles de personas marcharon por los alquileres en ciudades españolas, y la norma se discutió en los tribunales. Lisboa, París, Florencia, Nueva York y la Ciudad de México tienen la misma discusión, con otras reglas." },
+          "wiki": { "en": "Barcelona", "es": "Barcelona" }
+        }
+      ]
+    }
+  ],
+  "outcome": { "en": "People have lived on top of each other for more than 2,000 years, and the arguments have hardly changed: light, water, noise, stairs, fire, rent. Lifts and concrete turned the building upside down and made towers of homes possible. Laws on windows, courtyards and escapes were written after disasters, usually because tenants made a noise. The blocks that aged well are seldom the cleverest. They are the ones where somebody was paid to mend the lift, and where the people inside had a say.", "es": "Hace más de 2000 años que la gente vive una encima de otra, y las discusiones casi no cambiaron: la luz, el agua, el ruido, la escalera, el fuego, el alquiler. El ascensor y el concreto dieron vuelta el edificio e hicieron posibles las torres de viviendas. Las leyes sobre ventanas, patios y salidas se escribieron después de desastres, casi siempre porque los inquilinos hicieron ruido. Los edificios que envejecieron bien rara vez son los más ingeniosos. Son aquellos donde se pagaba a alguien para arreglar el ascensor y donde los de adentro podían opinar." },
+  "sources": [
+    {
+      "title": "Livy, History of Rome 21.62 (Perseus Digital Library, Tufts University)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0144%3Abook%3D21%3Achapter%3D62"
+    },
+    {
+      "title": "Plutarch's Lives, Volume 3: Life of Crassus, trans. G. Long (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/14140"
+    },
+    {
+      "title": "Gregory S. Aldrete, Daily Life in the Roman City (Greenwood, 2004)",
+      "url": "https://openlibrary.org/works/OL2011769W"
+    },
+    {
+      "title": "Nasir-i Khusraw's Book of Travels (Safarnama), trans. W. M. Thackston (2001)",
+      "url": "https://openlibrary.org/works/OL1073835W"
+    },
+    {
+      "title": "Cambridge University Library: Taylor-Schechter Genizah Research Unit",
+      "url": "https://www.lib.cam.ac.uk/collections/departments/taylor-schechter-genizah-research-unit"
+    },
+    { "title": "UNESCO World Heritage Centre: Taos Pueblo", "url": "https://whc.unesco.org/en/list/492" },
+    {
+      "title": "UNESCO World Heritage Centre: Old Walled City of Shibam",
+      "url": "https://whc.unesco.org/en/list/192"
+    },
+    {
+      "title": "National Geographic: Shibam, Yemen's mud skyscrapers",
+      "url": "https://www.nationalgeographic.com/travel/destinations/asia/yemen/shibam-mud-skyscraper-yemen/"
+    },
+    { "title": "UNESCO World Heritage Centre: Fujian Tulou", "url": "https://whc.unesco.org/en/list/1113" },
+    {
+      "title": "National Trust for Scotland: Gladstone's Land",
+      "url": "https://www.nts.org.uk/visit/places/gladstones-land"
+    },
+    {
+      "title": "Tenement Museum, New York: 97 Orchard Street",
+      "url": "https://www.tenement.org/explore/97-orchard-street/"
+    },
+    {
+      "title": "Jacob A. Riis, How the Other Half Lives (1890; Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/45502"
+    },
+    { "title": "Das Rote Wien: Karl-Marx-Hof", "url": "https://www.dasrotewien.at/seite/karl-marx-hof" },
+    {
+      "title": "Wiener Wohnen: Municipal housing in Vienna",
+      "url": "https://www.wienerwohnen.at/dam/jcr:5168c464-cbe2-47bf-a8b5-51ef7d42ae0e/WW10720-Wiener-Gemeindebau-WEB-english.pdf"
+    },
+    {
+      "title": "Leisure and Cultural Services Department, Hong Kong: Kowloon Walled City Park, history",
+      "url": "https://www.lcsd.gov.hk/en/parks/kwcp/historical.html"
+    },
+    {
+      "title": "Housing and Development Board, Singapore: Key Statistics 2025/2026",
+      "url": "https://www.hdb.gov.sg/-/media/hdb-pulse/reports/annual-reports-and-financial-statements/HDB-KeyStats-2026.pdf"
+    },
+    {
+      "title": "The Pruitt-Igoe Myth, documentary by Chad Freidrichs (2011)",
+      "url": "http://www.pruitt-igoe.com/"
+    },
+    {
+      "title": "Grenfell Tower Inquiry: Phase 2 report (September 2024)",
+      "url": "https://www.grenfelltowerinquiry.org.uk/phase-2-report"
+    },
+    {
+      "title": "The Star: Final report on the Tai Po blaze (October 2026)",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/23/incisive-final-report-on-the-deadly-tai-po-blaze-singles-out-four-government-bodies"
+    },
+    {
+      "title": "The Standard, Hong Kong: Inquiry condemns contractor and consultant (October 2026)",
+      "url": "https://www.thestandard.com.hk/news/article/346956/Independent-inquiry-condemns-contractor-and-consultant-over-deadly-Wang-Fuk-Court-fire"
+    },
+    {
+      "title": "Hong Kong Government: Basic Housing Units Ordinance to come into effect on March 1, 2026",
+      "url": "https://www.info.gov.hk/gia/general/202510/03/P2025100200765.htm"
+    },
+    {
+      "title": "Community Legal Information Centre, Hong Kong: Regulation of basic housing units",
+      "url": "https://clic.org.hk/en/topics/landlord_tenant/subdividedFlats/regulation_of_basic_housing_units"
+    },
+    {
+      "title": "Eurostat: Housing in Europe, 2025 edition",
+      "url": "https://ec.europa.eu/eurostat/web/interactive-publications/housing-2025"
+    },
+    {
+      "title": "The Korea Times: Population and housing census 2025 (July 2026)",
+      "url": "https://www.koreatimes.co.kr/southkorea/20260728/s-koreas-population-slightly-up-in-2025-on-immigration-census"
+    },
+    {
+      "title": "Marie Huchzermeyer, Tenement Cities: From 19th Century Berlin to 21st Century Nairobi (Africa World Press, 2011)",
+      "url": "https://openlibrary.org/works/OL15947255W"
+    }
+  ]
+}

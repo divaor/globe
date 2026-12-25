@@ -1,10 +1,12 @@
 // Curated settings for the country-facts filters (icons, palettes, categories, colours), shared by
 // the Filters panel (layers/packs/facts.ts) and Compare two filters (compare/compare.ts).
 import { SEQUENTIAL } from '../engine/colors';
-import type { CategoryId } from './types';
+import type { CategoryId, I18nText } from './types';
 
 export interface Curated {
   icon?: string; cat?: CategoryId; palette?: string[]; scale?: 'log' | 'linear' | 'quantile' | 'sqrt'; colors?: Record<string, string>; order?: string[]; skip?: boolean; keywords?: string;
+  /** What the number means, when its name is not enough (shown under the filter's name). */
+  desc?: I18nText;
   /** Categories listed in the legend before "+N more" (default 14). */
   maxLegend?: number;
 }
@@ -14,6 +16,19 @@ export const CURATED: Record<string, Curated> = {
   life_expectancy: { icon: '❤️', palette: P.rdylgn }, fertility_rate: { icon: '👶', palette: P.purples }, urban_pct: { icon: '🌆', palette: P.blues },
   literacy_pct: { icon: '📚', palette: P.ylgnbu }, obesity_pct: { icon: '🍔', palette: P.oranges }, alcohol_litres: { icon: '🍷', palette: P.purples },
   tobacco_pct: { icon: '🚬', palette: P.reds }, internet_users_pct: { icon: '🌐', palette: P.ylgnbu }, mobile_per_100: { icon: '📱', palette: P.blues },
+  // Water, toilets and cooking (v0.94.0): the WHO/UNICEF definitions in plain words.
+  water_safe_pct: { icon: '🚰', palette: P.blues, keywords: 'safely managed drinking water tap clean access agua potable segura canilla grifo llave acceso saneamiento',
+    desc: { en: 'Share of people with safe drinking water at home, there when they need it and free of germs and harmful chemicals. Many countries do not measure it.', es: 'Parte de las personas con agua potable segura en casa, disponible cuando la necesitan y sin gérmenes ni químicos dañinos. Muchos países no la miden.' } },
+  water_basic_pct: { icon: '🪣', palette: P.blues, keywords: 'drinking water basic service well tap fetch carry access agua potable básica pozo acarrear acceso',
+    desc: { en: 'Share of people with a protected source of water (a tap, a covered well, a rain tank) no more than 30 minutes away, there and back, with the queue.', es: 'Parte de las personas con una fuente de agua protegida (un grifo, un pozo cubierto, un tanque de lluvia) a no más de 30 minutos, ida y vuelta, con la fila incluida.' } },
+  toilet_safe_pct: { icon: '🚽', palette: P.ylgnbu, keywords: 'safely managed sanitation toilet sewage sewer treated baño inodoro cloaca saneamiento seguro aguas negras tratadas',
+    desc: { en: 'Share of people with a toilet of their own whose waste is treated or buried safely. Many countries do not measure it.', es: 'Parte de las personas con un baño propio cuyos desechos se tratan o se entierran de forma segura. Muchos países no lo miden.' } },
+  toilet_basic_pct: { icon: '🚻', palette: P.ylgnbu, keywords: 'basic sanitation toilet latrine access baño letrina inodoro saneamiento básico acceso',
+    desc: { en: 'Share of people with a clean toilet they do not share with other homes, wherever its waste goes afterwards.', es: 'Parte de las personas con un baño higiénico que no comparten con otras casas, vaya a donde vaya después lo que sale de él.' } },
+  no_toilet_pct: { icon: '🌾', palette: P.oranges, keywords: 'open defecation no toilet sanitation defecación al aire libre sin baño saneamiento',
+    desc: { en: 'Share of people who have no toilet and must go in fields, bushes, on beaches or in water (open defecation).', es: 'Parte de las personas que no tienen baño y deben hacer sus necesidades en campos, matorrales, playas o en el agua (defecación al aire libre).' } },
+  clean_cooking_pct: { icon: '🍳', palette: P.ylgnbu, keywords: 'clean cooking stove smoke firewood charcoal gas biogas household air pollution cocina limpia leña carbón humo estufa garrafa gas',
+    desc: { en: 'Share of people who cook mostly with electricity, gas, biogas or alcohol, and not with wood, charcoal, dung, coal or kerosene, whose smoke harms the lungs.', es: 'Parte de las personas que cocinan sobre todo con electricidad, gas, biogás o alcohol, y no con leña, carbón, estiércol o queroseno, cuyo humo daña los pulmones.' } },
   hdi: { icon: '📈', palette: P.rdylgn }, happiness: { icon: '😊', palette: P.spectral.slice().reverse() },
   gdp_ppp_per_capita: { icon: '💵', palette: P.viridis }, gini: { icon: '⚖️', palette: P.ylorrd }, unemployment_pct: { icon: '🧑‍💼', palette: P.oranges },
   gdp_usd: { icon: '🏦', palette: P.cividis }, gdp_per_capita: { icon: '💰', palette: P.viridis, keywords: 'rich poor wealth riqueza' },

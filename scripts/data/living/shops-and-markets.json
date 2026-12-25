@@ -1,0 +1,1384 @@
+{
+  "id": "shops-and-markets",
+  "name": { "en": "Shops and markets", "es": "Tiendas y mercados" },
+  "icon": "🛒",
+  "era": "modern",
+  "region": { "en": "Markets of the world", "es": "Mercados del mundo" },
+  "start": "-7000",
+  "end": "2026",
+  "summary": { "en": "Shell money and cacao beans, bazaars, fairs, floating markets, co-ops, department stores, supermarkets, queues and phone money: how people have bought and sold, who minded the stall, who cheated and who was kept out.", "es": "Conchas y granos de cacao como dinero, bazares, ferias, mercados flotantes, cooperativas, grandes tiendas, supermercados, filas y dinero en el teléfono: cómo se ha comprado y vendido, quién atendía el puesto, quién hacía trampa y a quién dejaban afuera." },
+  "camera": { "lon": 30, "lat": 25, "zoom": 1.2 },
+  "sides": [
+    { "id": "donkeys", "name": {"en": "Caravans from Assur", "es": "Caravanas de Assur"}, "color": "#8e5a2b" },
+    { "id": "inca", "name": {"en": "Inca Empire, about 1530", "es": "Imperio inca, hacia 1530"}, "color": "#d4a017" },
+    { "id": "ussr", "name": {"en": "Soviet Union: state shops", "es": "Unión Soviética: tiendas del Estado"}, "color": "#c0392b" },
+    { "id": "mpesa", "name": {"en": "Where M-Pesa works (2025)", "es": "Donde funciona M-Pesa (2025)"}, "color": "#16a085" }
+  ],
+  "steps": [
+    {
+      "date": "-7000",
+      "title": { "en": "Before there were shops", "es": "Antes de que hubiera tiendas" },
+      "text": { "en": "Useful things travelled long before money. Black volcanic glass went hundreds of kilometres from hand to hand. Whether people really bartered a cow for pots, as the old story says, is much in doubt.", "es": "Las cosas útiles viajaron mucho antes que el dinero. El vidrio volcánico negro iba de mano en mano cientos de kilómetros. Que la gente cambiara de verdad una vaca por ollas, como dice el viejo cuento, está muy en duda." },
+      "details": { "en": "Nobody was there to write a receipt, so archaeologists follow the stones. Obsidian from each volcano has its own chemical fingerprint, and it turns up far from home: in Kenya some 300,000 years ago, in Turkish and Syrian villages 9,000 years ago. How it changed hands is guesswork: a gift to a cousin, a bride's present, a long walk to the source. Economists since Adam Smith have told a tidy tale in which neighbours swapped goods, found it clumsy and invented money. Anthropologists went looking for a village that lived like that and did not find one. Among people who know each other, it was usual to give now and be owed later; barter was for strangers and enemies, or for times when money broke down. Shell money tells a similar story. On New Britain it is still given at weddings and shared out at funerals, and it pays for vegetables too.", "es": "Nadie dejó un recibo, así que los arqueólogos siguen las piedras. La obsidiana de cada volcán tiene su propia huella química, y aparece muy lejos de su origen: en Kenia hace unos 300 000 años, en aldeas de Turquía y Siria hace 9000. Cómo cambiaba de manos es una conjetura: un regalo a un primo, un presente de boda, una larga caminata hasta la fuente. Desde Adam Smith, los economistas contaron una historia prolija: los vecinos trocaban cosas, era incómodo e inventaron el dinero. Los antropólogos buscaron una aldea que viviera así y no la encontraron. Entre conocidos, lo común era dar ahora y que te debieran; el trueque era para extraños y enemigos, o para cuando el dinero fallaba. El dinero de conchas cuenta algo parecido. En Nueva Bretaña todavía se entrega en las bodas y se reparte en los funerales, y también paga verduras." },
+      "camera": { "lon": 96, "lat": 36, "zoom": 1 },
+      "places": [
+        {
+          "id": "olorgesailie-obsidian",
+          "name": { "en": "Black stone from far away", "es": "Piedra negra de muy lejos" },
+          "at": [36.4457, -1.5783],
+          "cat": "shop",
+          "icon": "🪨",
+          "type": "site",
+          "date": "-320000",
+          "place": { "en": "Olorgesailie, Kenya", "es": "Olorgesailie, Kenia" },
+          "country": "KEN",
+          "text": { "en": "Obsidian brought from 25 to 50 km away and more, some 300,000 years ago, beside lumps of colouring earth. It may be the oldest sign of people exchanging things with other groups.", "es": "Obsidiana traída desde 25 a 50 km y más, hace unos 300 000 años, junto a trozos de tierra para dar color. Quizás es la señal más antigua de personas que intercambiaban cosas con otros grupos." },
+          "wiki": { "en": "Olorgesailie", "es": "" }
+        },
+        {
+          "id": "catalhoyuk-obsidian",
+          "name": { "en": "The obsidian of Çatalhöyük", "es": "La obsidiana de Çatalhöyük" },
+          "at": [32.8283, 37.6675],
+          "cat": "shop",
+          "icon": "🪞",
+          "type": "goods",
+          "date": "-7000",
+          "place": { "en": "Çatalhöyük, Türkiye", "es": "Çatalhöyük, Turquía" },
+          "country": "TUR",
+          "text": { "en": "This crowded village used glassy stone from volcanoes about 190 km away for blades and mirrors, and buried bags of it under the floor. There was no market, no street and no shop that we know of.", "es": "Esta aldea apretada usaba piedra vítrea de volcanes a unos 190 km para hacer cuchillas y espejos, y enterraba bolsas de ella bajo el piso. No había mercado, calle ni tienda, que sepamos." },
+          "details": { "en": "Anatolian obsidian is found as far as Jericho, more than 800 km off, in smaller amounts the farther one goes: just what would happen if each village kept some and passed the rest along. Shells came the other way, from the Mediterranean and the Red Sea. At Çatalhöyük nearly every house made its own tools, bread and bricks, so there was little to buy from a neighbour. What people did owe each other, for help with a harvest or a roof, left no trace at all.", "es": "La obsidiana de Anatolia aparece hasta en Jericó, a más de 800 km, en menor cantidad cuanto más lejos: justo lo que pasaría si cada aldea guardara un poco y pasara el resto. En sentido contrario llegaban conchas del Mediterráneo y del mar Rojo. En Çatalhöyük, casi cada casa hacía sus herramientas, su pan y sus ladrillos, así que había poco que comprarle al vecino. Lo que la gente sí se debía, por ayudar en una cosecha o con un techo, no dejó ningún rastro." },
+          "facts": [
+            {
+              "label": { "en": "Used for", "es": "Se usa para" },
+              "value": { "en": "Blades, mirrors, gifts", "es": "Cuchillas, espejos, regalos" }
+            }
+          ],
+          "whs": 1405,
+          "wiki": { "en": "Çatalhöyük", "es": "Çatalhöyük" }
+        },
+        {
+          "id": "barter-doubt",
+          "name": { "en": "The barter story, and its doubters", "es": "El cuento del trueque y sus críticos" },
+          "at": [-3.159, 56.111],
+          "cat": "shop",
+          "icon": "❓",
+          "type": "work",
+          "date": "1776",
+          "place": { "en": "Kirkcaldy, Scotland", "es": "Kirkcaldy, Escocia" },
+          "country": "GBR",
+          "text": { "en": "Adam Smith wrote here that money was born from the bother of swapping. In 1985 the anthropologist Caroline Humphrey answered that no pure barter economy had ever been described.", "es": "Adam Smith escribió aquí que el dinero nació de lo incómodo que era el trueque. En 1985, la antropóloga Caroline Humphrey respondió que nunca se había descrito una economía de puro trueque." },
+          "details": { "en": "David Graeber made the argument famous in 2011: in the oldest written records, from Mesopotamia, people ran up tabs for beer and grain and settled at harvest, and only later did coins come along, partly to pay soldiers. Others reply that he goes too far, since trade between strangers leaves few records, and that weighed silver did serve as money very early. Barter does appear when money fails: in prison camps, in Argentina's trueque clubs of 2001 and 2002, in crises everywhere. The question is open; the tidy village fair of the textbooks is not history.", "es": "David Graeber hizo famoso el argumento en 2011: en los escritos más antiguos, los de Mesopotamia, la gente se anotaba deudas de cerveza y grano y pagaba en la cosecha, y las monedas llegaron después, en parte para pagar soldados. Otros responden que exagera, porque el comercio entre extraños deja pocos registros, y que la plata pesada sirvió de dinero muy temprano. El trueque sí aparece cuando falla el dinero: en campos de prisioneros, en los clubes de trueque de la Argentina de 2001 y 2002, en crisis de todas partes. La cuestión sigue abierta; la prolija feria de aldea de los manuales no es historia." },
+          "wiki": { "en": "Barter", "es": "Trueque" }
+        },
+        {
+          "id": "tolai-shell-money",
+          "name": { "en": "Tabu, the shell money of the Tolai", "es": "Tabu, el dinero de conchas de los tolai" },
+          "at": [152.17, -4.27],
+          "cat": "shop",
+          "icon": "🐚",
+          "type": "goods",
+          "date": "1800",
+          "place": { "en": "Rabaul, New Britain, Papua New Guinea", "es": "Rabaul, Nueva Bretaña, Papúa Nueva Guinea" },
+          "country": "PNG",
+          "text": { "en": "Small shells threaded on strips of rattan and measured by the arm span. The Tolai people use them today at markets, weddings and court cases, beside the national currency, the kina.", "es": "Conchas pequeñas ensartadas en tiras de ratán y medidas por brazadas. Los tolai las usan hoy en mercados, bodas y juicios, junto a la moneda nacional, el kina." },
+          "details": { "en": "Great wheels of tabu are kept for a lifetime. At the owner's funeral they are cut open and shared among the mourners: a person's standing is shown by what is given away, not by what is left. Shops and local governments in East New Britain have accepted it for goods, school fees and taxes. Cowrie shells played a like part from China to West Africa, where European slave traders shipped them in by the ton and paid for people with them. The Tolai kept theirs through German, Australian and Japanese rule.", "es": "Grandes ruedas de tabu se guardan toda la vida. En el funeral de su dueño se abren y se reparten entre los dolientes: el prestigio se ve en lo que se da, no en lo que queda. En Nueva Bretaña del Este, tiendas y gobiernos locales lo han aceptado por mercancías, matrículas escolares e impuestos. Los cauris cumplieron un papel parecido desde China hasta África occidental, adonde los traficantes europeos de esclavos los llevaban por toneladas para pagar personas con ellos. Los tolai conservaron el suyo bajo el dominio alemán, australiano y japonés." },
+          "facts": [
+            { "label": {"en": "Made of", "es": "Hecho de"}, "value": {"en": "Nassa shells on rattan", "es": "Conchas de nassa sobre ratán"} },
+            {
+              "label": { "en": "Used for", "es": "Se usa para" },
+              "value": { "en": "Weddings, funerals, fines, vegetables", "es": "Bodas, funerales, multas, verduras" }
+            }
+          ],
+          "wiki": { "en": "Tolai people", "es": "Tolai" },
+          "how": { "en": "Small shells, today mostly brought from other islands, are bleached, their backs broken off, and pushed one by one on to strips of cane. A fathom holds some 300 or more; a great wheel, many thousands.", "es": "Conchas pequeñas, hoy traídas casi todas de otras islas, se blanquean, se les rompe el dorso y se ensartan una por una en tiras de caña. Una braza lleva unas 300 o más; una rueda grande, muchos miles." }
+        }
+      ]
+    },
+    {
+      "date": "-1890",
+      "title": { "en": "Weights, letters and bad copper", "es": "Pesas, cartas y cobre malo" },
+      "text": { "en": "Four thousand years ago merchants already had scales, contracts, credit and angry customers. Women in Assur wove cloth for export and wrote to their husbands about the prices they had got for it.", "es": "Hace cuatro mil años, los comerciantes ya tenían balanzas, contratos, crédito y clientes furiosos. En Assur, las mujeres tejían para exportar y escribían a sus maridos sobre el precio que habían conseguido." },
+      "details": { "en": "Clay does not burn, so the letters of ordinary traders survive by the thousand. In central Turkey diggers found the quarter of the merchants from Assur, some 1,000 km away, with their account books, lawsuits, marriage troubles and tips on smuggling. Caravans of black donkeys took about six weeks, loaded with tin and fine woollens, and came back with silver and gold. There were no coins: silver was cut and weighed on a scale, and cheating with stones was a sin in every religion of the region. The cities of the Indus had solved that with cubes of polished stone that hardly differ from Harappa to the coast. A letter from Ur shows that some things never change. A customer called Nanni had received poor copper and a rude answer, and he said so at length, in wet clay.", "es": "La arcilla no se quema, y por eso las cartas de comerciantes comunes se conservan por miles. En el centro de Turquía se halló el barrio de los mercaderes de Assur, a unos 1000 km de su ciudad, con sus cuentas, juicios, problemas de matrimonio y consejos para el contrabando. Las caravanas de burros negros tardaban unas seis semanas, cargadas de estaño y lanas finas, y volvían con plata y oro. No había monedas: la plata se cortaba y se pesaba, y engañar con las pesas era pecado en todas las religiones de la región. Las ciudades del Indo lo habían resuelto con cubos de piedra pulida que casi no varían de Harappa a la costa. Una carta de Ur muestra que hay cosas que no cambian. Un cliente llamado Nanni había recibido cobre malo y una respuesta grosera, y lo dijo largo y tendido, en barro fresco." },
+      "camera": { "lon": 50, "lat": 33, "zoom": 2.6 },
+      "moves": [
+        {
+          "side": "donkeys",
+          "path": [[43.26, 35.46], [41.6, 36.3], [39.3, 37.1], [37.6, 38.1], [35.64, 38.85]],
+          "by": "land",
+          "label": { "en": "Donkey caravans from Assur, six weeks", "es": "Caravanas de burros desde Assur, seis semanas" }
+        }
+      ],
+      "places": [
+        {
+          "id": "kanesh",
+          "name": { "en": "The merchants of Kanesh", "es": "Los mercaderes de Kanesh" },
+          "at": [35.6355, 38.851],
+          "cat": "shop",
+          "icon": "✉️",
+          "type": "site",
+          "date": "-1890",
+          "place": { "en": "Kültepe, near Kayseri, Türkiye", "es": "Kültepe, cerca de Kayseri, Turquía" },
+          "country": "TUR",
+          "text": { "en": "More than 20,000 clay tablets from a colony of Assyrian traders: letters, loans and shares in caravans. They are among the oldest private business papers in the world.", "es": "Más de 20 000 tablillas de barro de una colonia de mercaderes asirios: cartas, préstamos y acciones en caravanas. Están entre los papeles de negocios privados más antiguos del mundo." },
+          "details": { "en": "Families in Assur put money into a joint fund for years and shared the profit. The women who stayed at home ran workshops: Lamassi sent cloth by every caravan, complained that her husband did not pay her enough, and asked for wool, since it was dear in the city. Taram-Kubi wrote that the house was empty and the harvest bad. Some traders took a second wife in Anatolia, which the contracts allowed as long as the two did not live in the same town. Letters were wrapped in a clay envelope, sealed, and broken open by the receiver.", "es": "Las familias de Assur ponían dinero en un fondo común por años y se repartían la ganancia. Las mujeres que se quedaban dirigían talleres: Lamassi mandaba telas con cada caravana, se quejaba de que su marido no le pagaba lo suficiente y pedía lana, que en la ciudad era cara. Taram-Kubi escribió que la casa estaba vacía y la cosecha había sido mala. Algunos mercaderes tomaban una segunda esposa en Anatolia, y los contratos lo permitían siempre que no vivieran las dos en la misma ciudad. Las cartas iban en un sobre de barro sellado, que rompía quien las recibía." },
+          "how": { "en": "Each donkey carried about 75 kilos: two side bags of tin or some 25 folded cloths, sealed, with loose tin on top for tolls and inns.", "es": "Cada burro llevaba unos 75 kilos: dos alforjas de estaño o unas 25 telas dobladas, selladas, con algo de estaño suelto encima para peajes y posadas." },
+          "facts": [
+            {
+              "label": { "en": "Used for", "es": "Se usa para" },
+              "value": { "en": "Tin and cloth out, silver and gold back", "es": "Ida con estaño y telas, vuelta con plata y oro" }
+            },
+            {
+              "label": { "en": "Made by", "es": "Quién lo hace" },
+              "value": { "en": "Merchants, donkey drivers, women weavers", "es": "Mercaderes, arrieros, tejedoras" }
+            }
+          ],
+          "wiki": { "en": "Kültepe", "es": "Kültepe" }
+        },
+        {
+          "id": "ea-nasir",
+          "name": { "en": "The complaint to Ea-nasir", "es": "La queja contra Ea-nasir" },
+          "at": [46.1031, 30.9626],
+          "cat": "shop",
+          "icon": "😠",
+          "type": "work",
+          "date": "-1750",
+          "place": { "en": "Ur, Iraq", "es": "Ur, Irak" },
+          "country": "IRQ",
+          "text": { "en": "Nanni writes that the copper was bad, that his messenger was treated with contempt, and that from now on he will choose the ingots himself. Often called the oldest known customer complaint.", "es": "Nanni escribe que el cobre era malo, que despreciaron a su mensajero y que de ahora en adelante elegirá él mismo los lingotes. Suele llamarse la queja de cliente más antigua que se conoce." },
+          "details": { "en": "The tablet fits in a hand and is written on both sides. It was found by Leonard Woolley's team in a house that was probably Ea-nasir's own, with letters from other unhappy buyers. He bought copper in Dilmun, today's Bahrain, where metal from Oman changed hands, and sold it to the palace and to private people. Perhaps business went badly: at some point part of his house was given up to the neighbours. The tablet is in the British Museum, and since about 2015 he has been famous again, as a joke on the internet.", "es": "La tablilla cabe en una mano y está escrita por los dos lados. La encontró el equipo de Leonard Woolley en una casa que probablemente era del propio Ea-nasir, junto a cartas de otros compradores descontentos. Compraba cobre en Dilmún, hoy Baréin, donde cambiaba de manos el metal de Omán, y lo vendía al palacio y a particulares. Quizás el negocio anduvo mal: en algún momento, parte de su casa pasó a los vecinos. La tablilla está en el Museo Británico, y desde 2015, más o menos, él volvió a ser famoso, como chiste de internet." },
+          "whs": 1481,
+          "wiki": { "en": "Complaint tablet to Ea-nāṣir", "es": "Tablilla de queja a Ea-nasir" }
+        },
+        {
+          "id": "indus-weights",
+          "name": { "en": "The weights of the Indus", "es": "Las pesas del Indo" },
+          "at": [68.1389, 27.3292],
+          "cat": "shop",
+          "icon": "⚖️",
+          "type": "invention",
+          "date": "-2400",
+          "place": { "en": "Mohenjo-daro, Pakistan", "es": "Mohenjo-Daro, Pakistán" },
+          "country": "PAK",
+          "text": { "en": "Small cubes of polished chert, each double the last. They match across cities more than a thousand kilometres apart, and many turned up near gates, where goods were perhaps weighed for tax.", "es": "Pequeños cubos de sílex pulido, cada uno el doble del anterior. Coinciden en ciudades a más de mil kilómetros de distancia, y muchos aparecieron junto a las puertas, donde quizás se pesaba para cobrar impuestos." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "Banded chert, sawn and polished", "es": "Sílex veteado, aserrado y pulido" }
+            },
+            {
+              "label": { "en": "Used for", "es": "Se usa para" },
+              "value": { "en": "Fair weighing in trade and tax", "es": "Pesar con justicia en el comercio y los impuestos" }
+            }
+          ],
+          "whs": 138,
+          "wiki": { "en": "Indus Valley Civilisation", "es": "Cultura del valle del Indo" },
+          "how": { "en": "Hard banded stone was sawn into cubes, ground and polished until it balanced against a master weight. The small ones double from step to step: 1, 2, 4, 8, 16, 32, 64.", "es": "Se aserraba piedra dura veteada en cubos y se la desgastaba y pulía hasta que igualara a una pesa patrón. Las pequeñas se duplican de una a otra: 1, 2, 4, 8, 16, 32, 64." }
+        }
+      ]
+    },
+    {
+      "date": "-375",
+      "title": { "en": "The agora and the forum", "es": "El ágora y el foro" },
+      "text": { "en": "In Athens you could buy figs, fish, perfume, a slave or a lawsuit in one square, watched by inspectors with official measures. A public slave sat at the bankers' tables to test every doubtful coin.", "es": "En Atenas se compraba en una misma plaza higos, pescado, perfume, un esclavo o un pleito, ante inspectores con medidas oficiales. Un esclavo público probaba, junto a los banqueros, cada moneda dudosa." },
+      "details": { "en": "The agora was market, law court, town hall and gossip shop at once, and philosophers walked among the baskets. Each trade had its corner; to say where you had been, you named the goods: 'at the fish', 'at the green cheese'. Free women of good family were expected to send a slave or a husband to shop, while poorer women sold bread, ribbons and vegetables, and foreigners paid a tax to have a stall. Ten men chosen by lot checked quality and measures, and bronze and clay standards were kept in public buildings. Rome's great cities had rows of small shops open to the street, a counter in front and the family sleeping on a shelf above. The tall brick curve beside Trajan's Forum was long called the first shopping centre. Archaeologists now think that much of it was offices, a good reminder that ruins do not come with labels.", "es": "El ágora era mercado, tribunal, municipio y lugar de chismes a la vez, y los filósofos caminaban entre las canastas. Cada rubro tenía su rincón; para decir dónde había estado uno, nombraba la mercancía: «en el pescado», «en el queso fresco». Se esperaba que las mujeres libres de buena familia mandaran a comprar a un esclavo o al marido, mientras las más pobres vendían pan, cintas y verduras, y los extranjeros pagaban un impuesto por su puesto. Diez hombres elegidos por sorteo controlaban la calidad y las medidas, y en edificios públicos se guardaban patrones de bronce y arcilla. Las grandes ciudades de Roma tenían hileras de pequeñas tiendas abiertas a la calle, con un mostrador adelante y la familia durmiendo en un altillo. A la gran curva de ladrillo junto al Foro de Trajano se la llamó mucho tiempo el primer centro comercial. Hoy los arqueólogos creen que buena parte eran oficinas: las ruinas no vienen con etiqueta." },
+      "camera": { "lon": 18, "lat": 39.5, "zoom": 6 },
+      "places": [
+        {
+          "id": "athenian-agora",
+          "name": { "en": "The Agora of Athens", "es": "El ágora de Atenas" },
+          "at": [23.7225, 37.9747],
+          "cat": "shop",
+          "icon": "🏛️",
+          "type": "place",
+          "date": "-450",
+          "place": { "en": "Athens, Greece", "es": "Atenas, Grecia" },
+          "country": "GRC",
+          "text": { "en": "The square where Athens bought, voted and argued. Stalls of reed and cloth stood between public buildings; measures stamped by the state have been dug up, along with false-bottomed ones.", "es": "La plaza donde Atenas compraba, votaba y discutía. Los puestos de caña y tela se levantaban entre edificios públicos; se han desenterrado medidas selladas por el Estado, y también otras tramposas." },
+          "details": { "en": "A comic poet joked that you could find everything there for sale together: figs, witnesses, grapes, pears, honey, chickpeas, lawsuits, irises, laws. Near the corner stood the workshop of Simon the shoemaker, whose hobnails and a cup with his name were found, and where Socrates is said to have come to talk. The seller of fish had a bad name for drowsy fish and high prices; a law forbade him, it seems, to sprinkle his stock with water to make it look fresh.", "es": "Un poeta cómico bromeaba con que allí se vendía todo junto: higos, testigos, uvas, peras, miel, garbanzos, pleitos, lirios, leyes. Cerca de la esquina estaba el taller de Simón el zapatero, del que se hallaron tachuelas y una copa con su nombre, y adonde, según cuentan, iba Sócrates a conversar. Los pescaderos tenían mala fama por el pescado pasado y los precios altos; parece que una ley les prohibía rociarlo con agua para que pareciera fresco." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "Stalls of reeds, cloth and wood", "es": "Puestos de caña, tela y madera" }
+            },
+            {
+              "label": { "en": "Used for", "es": "Se usa para" },
+              "value": { "en": "Shopping, voting, justice, talk", "es": "Compras, votos, justicia y charla" }
+            }
+          ],
+          "wiki": { "en": "Ancient Agora of Athens", "es": "Ágora de Atenas" }
+        },
+        {
+          "id": "athenian-coin-tester",
+          "name": { "en": "The coin tester", "es": "El probador de monedas" },
+          "at": [23.7238, 37.975],
+          "cat": "person",
+          "icon": "🪙",
+          "type": "person",
+          "date": "-375",
+          "place": { "en": "Athens, Greece", "es": "Atenas, Grecia" },
+          "country": "GRC",
+          "text": { "en": "A law of 375 BC, found carved on marble in 1970, placed a public slave among the money-changers. Good silver had to be accepted by every seller; false coins he cut through on the spot.", "es": "Una ley del 375 a. C., hallada en 1970 tallada en mármol, puso a un esclavo público entre los cambistas. Todo vendedor debía aceptar la plata buena; las monedas falsas las cortaba allí mismo." },
+          "details": { "en": "He was called the dokimastes, the approver. If he did not sit at his place, or did not test by the rules, the law ordered fifty lashes. We do not know the name of any of them. A second one worked down at the port of Piraeus for the ship-owners and merchants. His job shows how much a market rests on trust that somebody has to keep up, and that Athens gave this delicate task, and the whip, to a man it owned.", "es": "Se llamaba dokimastés, el que aprueba. Si no estaba en su puesto, o no probaba según las reglas, la ley mandaba darle cincuenta azotes. No conocemos el nombre de ninguno. Un segundo trabajaba en el puerto del Pireo, para armadores y mercaderes. Su oficio muestra cuánto depende un mercado de una confianza que alguien tiene que sostener, y que Atenas le dio esa tarea delicada, y el látigo, a un hombre que era de su propiedad." },
+          "wiki": { "en": "Ancient Greek coinage", "es": "Moneda de la Antigua Grecia" }
+        },
+        {
+          "id": "trajans-market",
+          "name": { "en": "Trajan's Market", "es": "El Mercado de Trajano" },
+          "at": [12.4862, 41.8956],
+          "cat": "shop",
+          "icon": "🏬",
+          "type": "structure",
+          "date": "110",
+          "place": { "en": "Rome, Italy", "es": "Roma, Italia" },
+          "country": "ITA",
+          "text": { "en": "A hillside of brick halls with some 150 rooms over several levels, built about AD 110. Tall doorways look like shops; how many sold goods and how many were state offices is argued over.", "es": "Una ladera de salas de ladrillo con unas 150 habitaciones en varios niveles, de hacia el 110 d. C. Sus puertas altas parecen tiendas; se discute cuántas vendían algo y cuántas eran oficinas del Estado." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "Brick-faced concrete, travertine doorframes", "es": "Concreto con ladrillo, marcos de travertino" }
+            }
+          ],
+          "whs": 91,
+          "wiki": { "en": "Trajan's Market", "es": "Mercado de Trajano" }
+        }
+      ]
+    },
+    {
+      "date": "1100",
+      "title": { "en": "Fairs, loaves and shops open all night", "es": "Ferias, panes y tiendas de noche" },
+      "text": { "en": "Song China let its merchants out of the walled markets. In Kaifeng people ate and shopped past midnight. In Europe, great fairs came and went with the calendar, and a baker who cheated paid dearly.", "es": "La China de los Song dejó salir a los comerciantes de los mercados amurallados. En Kaifeng se comía y compraba hasta pasada la medianoche. En Europa, las grandes ferias iban y venían con el calendario." },
+      "details": { "en": "Under the Tang dynasty, buying and selling had been allowed only in fenced markets that opened at noon to the beat of a drum and shut before sunset. By 1100 the rule was dead. Kaifeng, home to about a million people, had shops along every street, tea houses, cooked food brought to the door, and night markets that closed around the third watch and opened again before dawn. Paper money helped. Elsewhere, shopping still waited for the day: the weekly market of a town, the Monday market of Djenné on its river island, or the yearly fair, when merchants from Flanders and Italy met in Champagne under the count's protection. For daily bread, people depended on the honesty of a neighbour. Towns fixed the weight of a penny loaf, checked it, and dragged a cheating baker through the streets with the loaf hung from his neck.", "es": "Con la dinastía Tang solo se podía comprar y vender en mercados cercados, que abrían al mediodía al son de un tambor y cerraban antes del ocaso. Hacia 1100, esa regla había muerto. Kaifeng, con cerca de un millón de habitantes, tenía tiendas en todas las calles, casas de té, comida preparada que se llevaba a la puerta y mercados nocturnos que cerraban hacia la tercera vigilia y reabrían antes del amanecer. Ayudó el papel moneda. En otras partes, comprar todavía esperaba su día: el mercado semanal del pueblo, el de los lunes en Djenné, en su isla del río, o la feria anual, cuando mercaderes de Flandes e Italia se encontraban en Champaña bajo la protección del conde. Para el pan de cada día se dependía de la honradez del vecino. Las ciudades fijaban el peso del pan de un penique, lo controlaban y paseaban por las calles al panadero tramposo con el pan colgado del cuello." },
+      "camera": { "lon": 50, "lat": 36, "zoom": 1.15 },
+      "places": [
+        {
+          "id": "kaifeng-night-markets",
+          "name": { "en": "The night markets of Kaifeng", "es": "Los mercados nocturnos de Kaifeng" },
+          "at": [114.3476, 34.7972],
+          "cat": "shop",
+          "icon": "🏮",
+          "type": "place",
+          "date": "1100",
+          "place": { "en": "Kaifeng, China", "es": "Kaifeng, China" },
+          "country": "CHN",
+          "text": { "en": "In the Song capital, stalls sold roast meats, iced sweets, lung soup and combs by lamplight until after midnight. A man who had fled the city remembered every street in a book of 1147.", "es": "En la capital de los Song se vendían carnes asadas, dulces helados, sopa de bofe y peines a la luz de las lámparas hasta pasada la medianoche. Un hombre que huyó de la ciudad lo recordó calle por calle en 1147." },
+          "details": { "en": "Meng Yuanlao wrote The Eastern Capital: A Dream of Splendour after the Jurchen took Kaifeng in 1127. He lists waiters who called out dozens of orders from memory and were scolded for a single mistake, and restaurants that sent food out so that rich families hardly cooked. Zhang Zeduan's long painted scroll, Along the River During the Qingming Festival, shows such streets: a pharmacy, a wine shop with a bamboo tower for a sign, camels in the gate, a barber, a fortune teller. The snack stalls of Kaifeng's night market are busy again today.", "es": "Meng Yuanlao escribió Sueños del esplendor de la capital del Este después de que los yurchen tomaran Kaifeng en 1127. Enumera a camareros que gritaban de memoria decenas de pedidos y a los que retaban por un solo error, y restaurantes que mandaban comida a las casas, de modo que los ricos casi no cocinaban. El largo rollo pintado de Zhang Zeduan, A lo largo del río durante el festival Qingming, muestra calles así: una farmacia, una taberna con una torre de bambú como cartel, camellos en la puerta, un barbero, un adivino. Hoy los puestos de comida del mercado nocturno de Kaifeng vuelven a estar llenos." },
+          "facts": [
+            {
+              "label": { "en": "Used for", "es": "Se usa para" },
+              "value": { "en": "Snacks, clothes, medicine, games", "es": "Comida, ropa, remedios, juegos" }
+            }
+          ],
+          "wiki": { "en": "Kaifeng", "es": "Kaifeng" }
+        },
+        {
+          "id": "champagne-fairs",
+          "name": { "en": "The fairs of Champagne", "es": "Las ferias de Champaña" },
+          "at": [3.2989, 48.5597],
+          "cat": "shop",
+          "icon": "🎪",
+          "type": "event",
+          "date": "1180",
+          "place": { "en": "Provins, France", "es": "Provins, Francia" },
+          "country": "FRA",
+          "text": { "en": "Six fairs a year moved among four towns, each lasting weeks. Cloth from Flanders met spices and silk from Italy, and debts were carried from one fair to the next on slips of parchment.", "es": "Seis ferias al año pasaban por cuatro ciudades, y cada una duraba semanas. Los paños de Flandes se encontraban con las especias y sedas de Italia, y las deudas pasaban de una feria a otra en tiras de pergamino." },
+          "details": { "en": "The counts of Champagne grew rich by being trustworthy. Their guards protected travellers, their courts judged quickly, and a merchant who did not pay in Provins could see his whole home town shut out. First came the days for cloth, then for leather, then for goods sold by weight, and at the end the settling of accounts at the bankers' benches, from which we have 'bank'. By about 1300 Italian ships sailed straight to Bruges, wars closed roads, and the fairs faded. In Provins the vaulted cellars where bales were stored can still be visited.", "es": "Los condes de Champaña se enriquecieron por ser de fiar. Sus guardias protegían a los viajeros, sus tribunales juzgaban rápido, y si un mercader no pagaba en Provins podían dejar afuera a toda su ciudad. Primero venían los días del paño, después los del cuero, luego los de lo que se vende por peso, y al final el arreglo de cuentas en los bancos de los cambistas, de donde viene la palabra «banco». Hacia 1300, los barcos italianos iban directo a Brujas, las guerras cerraban caminos y las ferias se apagaron. En Provins todavía se visitan los sótanos abovedados donde se guardaban los fardos." },
+          "whs": 873,
+          "wiki": { "en": "Champagne fairs", "es": "Ferias de Champaña" }
+        },
+        {
+          "id": "bakers-pillory",
+          "name": { "en": "The baker who stole dough", "es": "El panadero que robaba masa" },
+          "at": [-0.0935, 51.5137],
+          "cat": "shop",
+          "icon": "🥖",
+          "type": "event",
+          "date": "1327",
+          "place": { "en": "Cheapside, London, England", "es": "Cheapside, Londres, Inglaterra" },
+          "country": "GBR",
+          "text": { "en": "Londoners took their own dough to be baked. In 1327 John Brid was caught with a little trapdoor in his table, through which a hidden helper pulled bits off each loaf. He stood in the pillory.", "es": "Los londinenses llevaban su propia masa a hornear. En 1327 descubrieron que John Brid tenía en la mesa una trampilla por donde un ayudante escondido sacaba trozos de cada pan. Terminó en la picota." },
+          "details": { "en": "An English law of the 1260s tied the weight of a loaf to the price of wheat: when grain was dear, the penny loaf shrank. Bakers feared the fines so much that some gave thirteen for twelve, which may be where the 'baker's dozen' comes from. Similar cheats and similar punishments are known all over: thumbs on scales, stones in the grain sack, watered milk. In Ottoman towns a market inspector could nail a lying shopkeeper's ear to his door. The consumer inspector with a sealed set of weights is one of the oldest jobs still going.", "es": "Una ley inglesa de la década de 1260 ataba el peso del pan al precio del trigo: si el grano estaba caro, el pan de un penique se achicaba. Los panaderos temían tanto las multas que algunos daban trece por doce, y quizás de ahí viene la expresión inglesa «docena de panadero». Trampas y castigos parecidos hubo en todas partes: el pulgar en la balanza, piedras en la bolsa de grano, leche aguada. En las ciudades otomanas, un inspector podía clavar a la puerta la oreja del tendero mentiroso. El inspector con su juego de pesas selladas es uno de los oficios más antiguos que siguen vivos." },
+          "facts": [
+            {
+              "label": { "en": "Cost", "es": "Costo" },
+              "value": { "en": "A penny loaf whose weight followed the price of wheat", "es": "Un penique, con un peso que seguía el precio del trigo" }
+            }
+          ],
+          "wiki": { "en": "Assize of Bread and Ale", "es": "" }
+        },
+        {
+          "id": "djenne-monday-market",
+          "name": { "en": "Djenné's Monday market", "es": "El mercado de los lunes de Djenné" },
+          "at": [-4.555, 13.9064],
+          "cat": "shop",
+          "icon": "🧅",
+          "type": "place",
+          "date": "1200",
+          "place": { "en": "Djenné, Mali", "es": "Djenné, Malí" },
+          "country": "MLI",
+          "text": { "en": "Once salt from the Sahara was traded here for gold from the forest. Each Monday women still arrive by cart, on foot and by canoe with onions, dried fish, cloth and pots, below the great mud mosque.", "es": "Aquí se cambiaba la sal del Sahara por el oro del bosque. Cada lunes llegan todavía mujeres en carro, a pie y en canoa con cebollas, pescado seco, telas y ollas, junto a la gran mezquita de barro." },
+          "facts": [
+            {
+              "label": { "en": "Made by", "es": "Quién lo hace" },
+              "value": { "en": "Mostly women, from villages all around", "es": "Sobre todo mujeres de las aldeas vecinas" }
+            }
+          ],
+          "whs": 116,
+          "wiki": { "en": "Djenné", "es": "Djenné" }
+        }
+      ]
+    },
+    {
+      "date": "1461",
+      "title": { "en": "Streets with a roof", "es": "Calles con techo" },
+      "text": { "en": "The bazaar is a town of shops under vaults: a street for each craft, a mosque, baths, inns for caravans and gates locked at night. Istanbul's began with Mehmed II, to pay for a mosque.", "es": "El bazar es una ciudad de tiendas bajo bóvedas: una calle para cada oficio, mezquita, baños, posadas para caravanas y puertas que se cierran de noche. El de Estambul nació con Mehmed II, para mantener una mezquita." },
+      "details": { "en": "Roofs of brick kept out sun, rain and thieves. Goods were laid out by kind, with books and perfume near the mosque and the smelly trades of dyers and tanners far away, so a buyer could compare ten coppersmiths in ten steps. The rent often went to a pious foundation that ran a school, a soup kitchen or a hospital. An inspector, the muhtasib, walked the lanes with weights and a stick. Prices were a conversation, with tea, and still are: haggling takes time but suits people who will meet again next week. Bazaars were also a power. When the merchants of Tabriz or Tehran pulled down their shutters, governments shook, in 1906 and again in 1978. War can undo in a night what took centuries: in 2012 fire ran through the covered streets of Aleppo, and its traders are rebuilding them vault by vault.", "es": "Los techos de ladrillo protegían del sol, la lluvia y los ladrones. La mercancía se agrupaba por clase, con libros y perfumes cerca de la mezquita y los oficios malolientes de tintoreros y curtidores lejos, así que se podían comparar diez caldereros en diez pasos. El alquiler solía ir a una fundación piadosa que mantenía una escuela, un comedor o un hospital. Un inspector, el muhtasib, recorría los pasillos con pesas y un bastón. El precio era una conversación, con té, y todavía lo es: regatear lleva tiempo, pero sirve entre gente que se verá otra vez la semana próxima. Los bazares también eran un poder. Cuando los mercaderes de Tabriz o Teherán bajaban las cortinas, temblaban los gobiernos, en 1906 y otra vez en 1978. La guerra deshace en una noche lo que llevó siglos: en 2012, el fuego recorrió las calles cubiertas de Alepo, y sus comerciantes las reconstruyen bóveda por bóveda." },
+      "camera": { "lon": 37, "lat": 36, "zoom": 3.8 },
+      "places": [
+        {
+          "id": "grand-bazaar",
+          "name": { "en": "The Grand Bazaar", "es": "El Gran Bazar" },
+          "at": [28.968, 41.0107],
+          "cat": "shop",
+          "icon": "🏺",
+          "type": "structure",
+          "date": "1461",
+          "place": { "en": "Istanbul, Türkiye", "es": "Estambul, Turquía" },
+          "country": "TUR",
+          "text": { "en": "Begun about 1455 as a vault for cloth and jewels, it grew into some 60 covered streets and thousands of shops. The rents helped to keep up Hagia Sophia.", "es": "Empezó hacia 1455 como una bóveda para telas y joyas, y creció hasta unas 60 calles cubiertas y miles de tiendas. Los alquileres ayudaban a mantener Santa Sofía." },
+          "details": { "en": "Until the 1800s there were no shop windows and no signs. The merchant sat cross-legged on a wide bench with his goods in cupboards behind him, and the customer sat down beside him; to call out to buyers was bad manners. Families kept money in the old stone hall, guarded at night, long before banks. Fires and earthquakes, the worst in 1894, have knocked it about, and it has been patched every time. Jewellers, carpet dealers and leather sellers work there today, with porters who race through with trays of tea.", "es": "Hasta el siglo XIX no hubo vidrieras ni carteles. El mercader se sentaba con las piernas cruzadas en un banco ancho, con la mercancía en armarios detrás, y el cliente se sentaba a su lado; llamar a gritos era de mala educación. Las familias guardaban dinero en la vieja sala de piedra, vigilada de noche, mucho antes de que hubiera bancos. Incendios y terremotos, el peor en 1894, lo golpearon, y siempre lo han remendado. Hoy trabajan allí joyeros y vendedores de alfombras y cuero, y mozos que pasan corriendo con bandejas de té." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "Brick vaults and stone halls", "es": "Bóvedas de ladrillo y salas de piedra" }
+            },
+            {
+              "label": { "en": "Lasts", "es": "Cuánto dura" },
+              "value": { "en": "Over 560 years, with many repairs", "es": "Más de 560 años, con muchos arreglos" }
+            }
+          ],
+          "whs": 356,
+          "wiki": { "en": "Grand Bazaar, Istanbul", "es": "Gran Bazar de Estambul" }
+        },
+        {
+          "id": "tabriz-bazaar",
+          "name": { "en": "The bazaar of Tabriz", "es": "El bazar de Tabriz" },
+          "at": [46.2923, 38.0808],
+          "cat": "shop",
+          "icon": "🧶",
+          "type": "structure",
+          "date": "1300",
+          "place": { "en": "Tabriz, Iran", "es": "Tabriz, Irán" },
+          "country": "IRN",
+          "text": { "en": "One of the largest covered markets in the world, on the Silk Road since the Middle Ages: domed lanes, caravan inns, schools and a hall hung with carpets. It is still the city's shopping centre.", "es": "Uno de los mayores mercados cubiertos del mundo, en la Ruta de la Seda desde la Edad Media: calles con cúpulas, posadas de caravanas, escuelas y una sala llena de alfombras. Allí sigue comprando la ciudad." },
+          "facts": [
+            { "label": {"en": "Made of", "es": "Hecho de"}, "value": {"en": "Brick domes and vaults", "es": "Cúpulas y bóvedas de ladrillo"} }
+          ],
+          "whs": 1346,
+          "wiki": { "en": "Bazaar of Tabriz", "es": "Bazar de Tabriz" }
+        },
+        {
+          "id": "aleppo-souk",
+          "name": { "en": "The souk of Aleppo", "es": "El zoco de Alepo" },
+          "at": [37.157, 36.199],
+          "cat": "shop",
+          "icon": "🧼",
+          "type": "structure",
+          "date": "1400",
+          "place": { "en": "Aleppo, Syria", "es": "Alepo, Siria" },
+          "country": "SYR",
+          "text": { "en": "Some 13 km of covered lanes that smelled of soap, cumin and sheepskin. Much of it burned in September 2012, when the war reached the old city. Shops have reopened street by street since.", "es": "Unos 13 km de calles cubiertas que olían a jabón, comino y piel de oveja. Gran parte ardió en septiembre de 2012, cuando la guerra llegó a la ciudad vieja. Desde entonces reabre calle por calle." },
+          "details": { "en": "In the 1500s Venetian, French and English merchants had their consuls in its khans, and Shakespeare's witch in Macbeth names a sailor gone to Aleppo. Soldiers and rebels fought from vault to vault; wooden shutters and bales of cloth burned for days. Families who had held the same shop for generations scattered to Gaziantep, Cairo and Berlin. One restored section reopened in 2019 with its stone cleaned and new roof lights. The earthquake of February 2023 brought down more walls. Without its sellers, people of Aleppo say, a repaired vault is only a tunnel.", "es": "En el siglo XVI, mercaderes venecianos, franceses e ingleses tenían a sus cónsules en los khanes, y una bruja de Macbeth nombra a un marino que fue a Alepo. Soldados y rebeldes pelearon de bóveda en bóveda; las cortinas de madera y los fardos de tela ardieron durante días. Familias que tenían la misma tienda desde hacía generaciones se dispersaron a Gaziantep, El Cairo y Berlín. Un tramo restaurado reabrió en 2019, con la piedra limpia y tragaluces nuevos. El terremoto de febrero de 2023 derribó más muros. Sin sus vendedores, dicen en Alepo, una bóveda reparada es solo un túnel." },
+          "whs": 21,
+          "wiki": { "en": "Al-Madina Souq", "es": "Zoco de Alepo" }
+        },
+        {
+          "id": "muhtasib",
+          "name": { "en": "The market inspector", "es": "El inspector del mercado" },
+          "at": [31.2627, 30.046],
+          "cat": "person",
+          "icon": "⚖️",
+          "type": "person",
+          "date": "1300",
+          "place": { "en": "Cairo, Egypt", "es": "El Cairo, Egipto" },
+          "country": "EGY",
+          "text": { "en": "The muhtasib checked weights, prices, milk, bread and manners. A manual tells bakers to cover the mouth, tie a band on the brow against sweat and have a boy keep off the flies.", "es": "El muhtasib controlaba pesas, precios, leche, pan y modales. Un manual manda a los panaderos taparse la boca, ponerse una banda en la frente contra el sudor y tener un muchacho que espante las moscas." },
+          "details": { "en": "The advice comes from al-Shayzari, a Syrian of the 1100s, and was copied by later writers in Egypt. His book reads like a list of every trick ever tried: chalk in flour, old meat pushed between fresh pieces, saffron bulked out with threads of chicken. Cheats were led through the market on a donkey, facing backwards, with a bell. Tradition says that the caliph Umar gave the task in Medina to a woman, al-Shifa bint Abdullah, who could read and write. Christian Spain kept the job, and its Arabic name, as the almotacén.", "es": "Los consejos son de al-Shayzari, un sirio del siglo XII, y los copiaron autores posteriores en Egipto. Su libro parece la lista de todas las trampas posibles: tiza en la harina, carne vieja metida entre la fresca, azafrán estirado con hebras de pollo. A los tramposos los paseaban por el mercado en burro, mirando hacia atrás, con una campanilla. La tradición cuenta que el califa Umar dio la tarea en Medina a una mujer, al-Shifa bint Abdullah, que sabía leer y escribir. La España cristiana conservó el oficio y su nombre árabe: el almotacén." },
+          "whs": 89,
+          "wiki": { "en": "Muhtasib", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1519-11",
+      "title": { "en": "The great market of Tlatelolco", "es": "El gran mercado de Tlatelolco" },
+      "text": { "en": "In November 1519 Spanish soldiers stood amazed in a market bigger than any they knew. Cortés wrote of 60,000 people a day, a place for every product, and judges who sat ready to settle quarrels.", "es": "En noviembre de 1519, los soldados españoles se asombraron ante un mercado mayor que todos los que conocían. Cortés habló de 60 000 personas por día, un lugar para cada producto y jueces listos para resolver pleitos." },
+      "details": { "en": "Bernal Díaz, a foot soldier, gave up trying to list it all: gold, feathers, cloth, slaves, jaguar skins, beans, turkeys, honey, pots, paper, timber, medicines, even canoes full of human dung for tanning hides. He admired the order more than the wealth. Things were sold by number and by measure, not by weight, and a man caught with a false measure had it broken. Small change was cacao beans, and larger sums were lengths of cotton cloth. Most sellers were women with their own produce on a mat. Every town had its market day, in Nahuatl tianquiztli, and the word and the habit are alive in Mexico's tianguis. The Andes had another answer. The Inca state gathered cloth, maize and dried potatoes as labour tax and filled thousands of storehouses, and large markets seem to have been rare there, though historians still argue how rare.", "es": "Bernal Díaz, soldado de a pie, se rindió antes de terminar la lista: oro, plumas, telas, esclavos, pieles de jaguar, frijoles, guajolotes, miel, ollas, papel, madera, remedios, y hasta canoas con excremento humano para curtir cueros. Le admiró más el orden que la riqueza. Se vendía por cantidad y por medida, no por peso, y a quien tenía una medida falsa se la rompían. El cambio chico eran granos de cacao, y las sumas mayores, mantas de algodón. La mayoría de quienes vendían eran mujeres, con lo suyo sobre un petate. Cada pueblo tenía su día de mercado, tianquiztli en náhuatl, y la palabra y la costumbre viven en los tianguis de México. Los Andes tenían otra respuesta. El Estado inca reunía telas, maíz y chuño como impuesto en trabajo y llenaba miles de depósitos; los grandes mercados parecen haber sido raros allí, aunque los historiadores todavía discuten cuánto." },
+      "camera": { "lon": -84, "lat": 3, "zoom": 2 },
+      "control": { "inca": {"hist": "Inca Empire", "year": 1530} },
+      "places": [
+        {
+          "id": "tlatelolco-market",
+          "name": { "en": "The market of Tlatelolco", "es": "El mercado de Tlatelolco" },
+          "at": [-99.1373, 19.4511],
+          "cat": "shop",
+          "icon": "🌽",
+          "type": "place",
+          "date": "1519-11",
+          "place": { "en": "Tlatelolco, Mexico City", "es": "Tlatelolco, Ciudad de México" },
+          "country": "MEX",
+          "text": { "en": "The twin city of Tenochtitlan held the largest market of the Americas, with porticoes, a court of judges and inspectors. Goods came in by canoe and on porters' backs from both oceans.", "es": "La ciudad gemela de Tenochtitlan tenía el mayor mercado de América, con portales, un tribunal de jueces e inspectores. Todo llegaba en canoa y a espaldas de cargadores desde los dos océanos." },
+          "details": { "en": "Díaz said that the noise could be heard more than a league away, and that comrades who had been in Rome and Constantinople had never seen a square so well arranged. The long-distance merchants, the pochteca, lived in their own quarter, had their own courts and gods, and spied for the ruler on the way; they came home at night and hid their wealth so as not to stir envy. In 1521 the last defenders of the city fell here. A colonial church, the ruins and modern flats now share the ground, called the Plaza of the Three Cultures.", "es": "Díaz contó que el ruido se oía a más de una legua, y que compañeros que habían estado en Roma y Constantinopla nunca habían visto una plaza tan bien ordenada. Los mercaderes de larga distancia, los pochtecas, vivían en su propio barrio, tenían sus tribunales y dioses, y espiaban para el gobernante por el camino; volvían de noche y escondían su riqueza para no despertar envidia. En 1521 cayeron aquí los últimos defensores de la ciudad. Hoy comparten el suelo las ruinas, una iglesia colonial y departamentos modernos: es la Plaza de las Tres Culturas." },
+          "facts": [
+            {
+              "label": { "en": "Used for", "es": "Se usa para" },
+              "value": { "en": "Daily market, a larger one every fifth day", "es": "Mercado diario, y uno mayor cada cinco días" }
+            },
+            {
+              "label": { "en": "Made by", "es": "Quién lo hace" },
+              "value": { "en": "Mostly women; pochteca for far goods", "es": "Sobre todo mujeres; pochtecas para lo lejano" }
+            }
+          ],
+          "wiki": { "en": "Tlatelolco (altepetl)", "es": "Tlatelolco" }
+        },
+        {
+          "id": "cacao-money",
+          "name": { "en": "Paying in cacao", "es": "Pagar con cacao" },
+          "at": [-98.238, 19.319],
+          "cat": "shop",
+          "icon": "🍫",
+          "type": "goods",
+          "date": "1545",
+          "place": { "en": "Tlaxcala, Mexico", "es": "Tlaxcala, México" },
+          "country": "MEX",
+          "text": { "en": "A price list of 1545 from Tlaxcala: a large tomato, one cacao bean; a fresh avocado, three; a turkey hen, a hundred. Cheats filled empty husks with dough or bits of avocado stone.", "es": "Una lista de precios de 1545, de Tlaxcala: un tomate grande, un grano de cacao; un aguacate fresco, tres; una guajolota, cien. Los tramposos rellenaban cáscaras vacías con masa o trozos de hueso de aguacate." },
+          "details": { "en": "A money that can be drunk has its limits: it rots, so nobody can hoard it for long. Sahagún's Nahua informants described the good cacao seller and the bad one, who swelled the beans in hot ash or water and made false ones of wax and amaranth dough. Under Spanish rule the beans stayed in use as small change, at so many to the silver real, and in some markets of Central America people still paid with them in the 1800s.", "es": "Un dinero que se puede beber tiene sus límites: se pudre, y nadie lo atesora por mucho tiempo. Los informantes nahuas de Sahagún describieron al buen vendedor de cacao y al malo, que hinchaba los granos con ceniza caliente o agua y hacía otros falsos con cera y masa de amaranto. Bajo el dominio español, los granos siguieron como cambio chico, a tantos por real de plata, y en algunos mercados de Centroamérica todavía se pagaba con ellos en el siglo XIX." },
+          "facts": [
+            {
+              "label": { "en": "Used for", "es": "Se usa para" },
+              "value": { "en": "Small change, and chocolate", "es": "Cambio chico, y chocolate" }
+            }
+          ],
+          "wiki": { "en": "Cocoa bean", "es": "Grano de cacao" },
+          "how": { "en": "Beans were fermented and dried in the hot lowlands, carried up in packs by porters, and counted in twenties, in four hundreds and in bags of eight thousand.", "es": "Los granos se fermentaban y secaban en las tierras bajas y calientes, subían a espaldas de cargadores y se contaban de a veinte, de a cuatrocientos y en costales de ocho mil." }
+        },
+        {
+          "id": "tlacolula-tianguis",
+          "name": { "en": "The Sunday market of Tlacolula", "es": "El mercado de los domingos de Tlacolula" },
+          "at": [-96.479, 16.954],
+          "cat": "shop",
+          "icon": "🌶️",
+          "type": "place",
+          "date": "1500",
+          "place": { "en": "Tlacolula, Oaxaca, Mexico", "es": "Tlacolula, Oaxaca, México" },
+          "country": "MEX",
+          "text": { "en": "One of Mexico's oldest weekly markets. Zapotec women from the hills sell chillies, live turkeys, mezcal, clay griddles and flowers under a roof of tarpaulins, and some still swap instead of paying.", "es": "Uno de los mercados semanales más antiguos de México. Mujeres zapotecas de los cerros venden chiles, guajolotes vivos, mezcal, comales y flores bajo un techo de lonas, y algunas todavía truecan en vez de pagar." },
+          "details": { "en": "A tianguis goes up before dawn and is gone by night, so that a square is a market on one day and a football pitch on the next. Sellers belong to a union or group that deals with the town hall and gives each her metres. In the cities the same word covers street markets for vegetables, second-hand tools and pirated films. Studies in Mexico find that vegetables there are often cheaper and fresher than in the supermarket. A pilón, a little extra on top, is the proper way to end a purchase; in Louisiana the same thing, with a word that came from Quechua by way of Spanish, is a lagniappe.", "es": "Un tianguis se levanta antes del amanecer y a la noche ya no está: la plaza es mercado un día y cancha de fútbol al siguiente. Las vendedoras pertenecen a un gremio o grupo que trata con el municipio y reparte los metros. En las ciudades, la misma palabra vale para mercados callejeros de verduras, herramientas usadas o películas piratas. Hay estudios en México que muestran que allí la verdura suele ser más barata y fresca que en el supermercado. Un pilón, un poquito de más, es la forma correcta de cerrar una compra; en otros países se llama yapa, ñapa o vendaje." },
+          "facts": [
+            { "label": {"en": "Made of", "es": "Hecho de"}, "value": {"en": "Poles, ropes and tarpaulins", "es": "Palos, sogas y lonas"} },
+            {
+              "label": { "en": "Lasts", "es": "Cuánto dura" },
+              "value": { "en": "One day a week, for centuries", "es": "Un día por semana, desde hace siglos" }
+            }
+          ],
+          "wiki": { "en": "Tianguis", "es": "Tianguis" }
+        },
+        {
+          "id": "cotapachi-qollqas",
+          "name": { "en": "The storehouses of Cotapachi", "es": "Los depósitos de Cotapachi" },
+          "at": [-66.27, -17.43],
+          "cat": "shop",
+          "icon": "🏚️",
+          "type": "site",
+          "date": "1500",
+          "place": { "en": "Near Cochabamba, Bolivia", "es": "Cerca de Cochabamba, Bolivia" },
+          "country": "BOL",
+          "text": { "en": "About 2,400 round stone stores stood in rows on this hill, filled with maize for the Inca's army. An empire of ten million or so ran on shared work and stores more than on buying and selling.", "es": "En esta colina había en hileras unos 2400 depósitos redondos, llenos de maíz para el ejército del Inca. Un imperio de unos diez millones de personas vivía más del trabajo común y los depósitos que del comercio." },
+          "details": { "en": "Knotted cords, the khipu, kept the accounts. The builders set the stores on windy slopes with gravel drains under the floor, so grain and freeze-dried potato lasted for years. The Spanish army lived off such stores for a long time after the conquest. Exchange did exist: families swapped highland wool and salt for lowland maize and coca with kin at other heights, and the lords of Chincha on the coast had merchants who sailed. Village women today still trade by the handful at barter fairs in Peru and Bolivia.", "es": "Los khipus, cordeles con nudos, llevaban las cuentas. Los depósitos se ponían en laderas con viento, con desagües de grava bajo el piso, y así el grano y el chuño duraban años. El ejército español vivió de ellos mucho tiempo después de la conquista. El intercambio sí existía: las familias cambiaban lana y sal de la altura por maíz y coca de tierras bajas con parientes de otros pisos, y los señores de Chincha, en la costa, tenían mercaderes que navegaban. Hoy, en el Perú y Bolivia, las campesinas todavía cambian a puñados en las ferias de trueque." },
+          "facts": [
+            { "label": {"en": "Made of", "es": "Hecho de"}, "value": {"en": "Fieldstone, clay and thatch", "es": "Piedra, barro y paja"} },
+            {
+              "label": { "en": "Used for", "es": "Se usa para" },
+              "value": { "en": "Army food, feasts, bad years", "es": "Comida del ejército, fiestas, años malos" }
+            }
+          ],
+          "wiki": { "en": "Qullqa", "es": "Colca" },
+          "how": { "en": "Villagers built and filled the stores in their turn of labour, the mit'a. Air passed under the floor and through gaps near the roof, and officials noted on knotted cords what came in and went out.", "es": "Los pueblos construían y llenaban los depósitos en su turno de trabajo, la mita. El aire pasaba bajo el piso y por aberturas junto al techo, y los funcionarios anotaban en cordeles con nudos lo que entraba y salía." }
+        }
+      ]
+    },
+    {
+      "date": "1673",
+      "title": { "en": "One price, and the shop that walks", "es": "Un precio fijo, y la tienda que camina" },
+      "text": { "en": "In Edo in 1673 a cloth shop began to sell for cash, at marked prices, to anyone who walked in. For most people, though, the shop still came to them: on a pedlar's back or in a canoe.", "es": "En Edo, en 1673, una tienda de telas empezó a vender al contado, con precio marcado, a cualquiera que entrara. Para casi todos, sin embargo, la tienda todavía iba a la casa: en la espalda de un buhonero o en una canoa." },
+      "details": { "en": "Merchants had called on the great houses with rolls of silk, showed them, haggled, and waited half a year to be paid. Mitsui Takatoshi turned it round: come to me, pay now, pay the same as everybody, and buy as little as you like. Bigger sales at a smaller profit made up the difference. Europe came to fixed prices by several roads; Quakers in England thought it a lie to ask more than you would take. Pedlars, meanwhile, reached where no shop could live. In Korea they had a brotherhood with rules on helping the sick and burying the dead. In the Americas many were newcomers, Jewish, Syrian, Lebanese, Chinese and Italian, walking from farm to farm with needles, cloth, holy pictures and news. In southern Borneo women still paddle to one another at sunrise and trade bananas for fish. Farm families often bought on trust and paid at harvest.", "es": "Los mercaderes iban a las casas ricas con rollos de seda, los mostraban, regateaban y esperaban medio año para cobrar. Mitsui Takatoshi lo dio vuelta: venga usted, pague ahora, pague lo mismo que todos y compre tan poco como quiera. Vender más ganando menos compensaba la diferencia. Europa llegó al precio fijo por varios caminos; los cuáqueros de Inglaterra creían que era mentir pedir más de lo que uno aceptaría. Mientras tanto, los buhoneros llegaban adonde ninguna tienda podía vivir. En Corea tenían una hermandad con reglas para cuidar a los enfermos y enterrar a los muertos. En América, muchos eran recién llegados, judíos, sirios, libaneses, chinos e italianos, que iban de finca en finca con agujas, telas, estampitas y noticias. En el sur de Borneo, las mujeres todavía reman unas hacia otras al amanecer y cambian plátanos por pescado. Las familias campesinas solían comprar fiado y pagar en la cosecha." },
+      "camera": { "lon": 125, "lat": 20, "zoom": 2 },
+      "control": { "inca": null },
+      "places": [
+        {
+          "id": "echigoya",
+          "name": { "en": "Echigoya", "es": "Echigoya" },
+          "at": [139.774, 35.6855],
+          "cat": "shop",
+          "icon": "👘",
+          "type": "institution",
+          "date": "1673",
+          "place": { "en": "Nihonbashi, Tokyo, Japan", "es": "Nihonbashi, Tokio, Japón" },
+          "country": "JPN",
+          "text": { "en": "Mitsui Takatoshi's kimono shop: cash only, no mark-up for a lord or a maid, cloth cut to any length. In the rain it lent out umbrellas with its sign. It grew into the store Mitsukoshi.", "es": "La tienda de kimonos de Mitsui Takatoshi: solo al contado, el mismo precio para un señor o una criada, tela cortada a cualquier medida. Cuando llovía prestaba paraguas con su emblema. De ella nació la tienda Mitsukoshi." },
+          "details": { "en": "Takatoshi was 51 when he opened it with his sons, after years of looking after his mother Shuho, a pawnbroker and sake seller whose thrift he admired. Each clerk handled one kind of cloth and knew it perfectly, and seamstresses in the back could finish a garment while the customer waited. Rivals were furious, broke off dealings and, it is said, threw filth at the door. By the 1700s it served over a thousand customers on a good day, and a money-changing branch became the Mitsui bank. In 1904 it declared itself Japan's first department store.", "es": "Takatoshi tenía 51 años cuando la abrió con sus hijos, después de años de cuidar a su madre, Shuho, prestamista y vendedora de sake cuyo ahorro admiraba. Cada empleado manejaba un solo tipo de tela y la conocía a la perfección, y las costureras del fondo podían terminar una prenda mientras el cliente esperaba. Los rivales, furiosos, rompieron tratos y, según cuentan, tiraron suciedad en la puerta. En el siglo XVIII atendía a más de mil clientes en un buen día, y su casa de cambio se convirtió en el banco Mitsui. En 1904 se declaró la primera tienda por departamentos de Japón." },
+          "facts": [
+            {
+              "label": { "en": "Cost", "es": "Costo" },
+              "value": { "en": "One marked price for everybody, in cash", "es": "Un precio marcado para todos, al contado" }
+            },
+            {
+              "label": { "en": "Made by", "es": "Quién lo hace" },
+              "value": { "en": "Specialised clerks and seamstresses", "es": "Empleados especializados y costureras" }
+            }
+          ],
+          "wiki": { "en": "Mitsukoshi", "es": "Mitsukoshi" }
+        },
+        {
+          "id": "bobusang",
+          "name": { "en": "The pack pedlars of Korea", "es": "Los buhoneros de Corea" },
+          "at": [126.67, 36.69],
+          "cat": "person",
+          "icon": "🎒",
+          "type": "person",
+          "date": "1700",
+          "place": { "en": "Yesan, South Korea", "es": "Yesan, Corea del Sur" },
+          "country": "KOR",
+          "text": { "en": "Bobusang walked from one five-day market to the next, with cloth and jewellery in a bundle or pots and salt on a wooden frame. Their brotherhood had passes, elected heads and strict manners.", "es": "Los bobusang iban a pie de un mercado de cinco días al siguiente, con telas y joyas en un atado, u ollas y sal en un armazón de madera. Su hermandad tenía pases, jefes elegidos y modales estrictos." },
+          "details": { "en": "Rules carved on their badges forbade lying, bullying and stealing; a member who found a colleague ill on the road had to care for him. The state used them as messengers and porters in war and, in 1898, as a mob to break up meetings of reformers in Seoul. The five-day markets they lived by, held on dates ending in, say, 2 and 7, still turn up in hundreds of Korean towns, where grandmothers sell sesame leaves from a mat next to a shop with everything.", "es": "Las reglas grabadas en sus insignias prohibían mentir, abusar y robar; quien encontrara enfermo a un compañero en el camino debía cuidarlo. El Estado los usó como mensajeros y cargadores en la guerra y, en 1898, como fuerza de choque contra las reuniones de los reformistas en Seúl. Los mercados de cinco días de los que vivían, en fechas terminadas, por ejemplo, en 2 y 7, siguen apareciendo en cientos de pueblos coreanos, donde las abuelas venden hojas de sésamo sobre una estera al lado de una tienda que lo tiene todo." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "A wooden back frame, the jige, and wrapping cloths", "es": "Un armazón de madera, el jige, y telas para envolver" }
+            }
+          ],
+          "wiki": { "en": "Bobusang", "es": "" }
+        },
+        {
+          "id": "toyama-medicine",
+          "name": { "en": "Toyama's medicine boxes", "es": "Las cajas de remedios de Toyama" },
+          "at": [137.2137, 36.6953],
+          "cat": "shop",
+          "icon": "💊",
+          "type": "goods",
+          "date": "1690",
+          "place": { "en": "Toyama, Japan", "es": "Toyama, Japón" },
+          "country": "JPN",
+          "text": { "en": "Pedlars from Toyama left a full box of medicines in each house and came back months later to refill it, charging only for what had been used. The rule was 'use first, pay later', and it goes on today.", "es": "Los vendedores de Toyama dejaban en cada casa una caja llena de remedios y volvían meses después a reponerla, cobrando solo lo usado. La regla era «primero use, después pague», y sigue viva hoy." },
+          "details": { "en": "Each man had his own round, perhaps hundreds of families, written in a ledger with the births, illnesses and habits of every house; the ledger itself could be sold or inherited like a shop. They gave children paper balloons and brought the news. The best-known remedy, hangontan, was a pill for stomach trouble with bear gall and herbs. The lord of the domain protected the business because it paid well. A few travelling sellers still work, now with a van and a tablet, and the idea has come back in offices, as a box of snacks with a money slot.", "es": "Cada uno tenía su recorrido, a veces cientos de familias, anotado en un libro con los nacimientos, enfermedades y costumbres de cada casa; el libro mismo podía venderse o heredarse como una tienda. Regalaban globos de papel a los niños y traían noticias. El remedio más famoso, el hangontan, era una píldora para el estómago con bilis de oso y hierbas. El señor de la región protegía el negocio porque daba buen dinero. Todavía trabajan algunos vendedores, ahora con camioneta y tableta, y la idea volvió a las oficinas, como una caja de golosinas con ranura para monedas." },
+          "facts": [
+            {
+              "label": { "en": "Used for", "es": "Se usa para" },
+              "value": { "en": "Stomach pills, plasters, cough powder", "es": "Píldoras, emplastos, polvos para la tos" }
+            },
+            {
+              "label": { "en": "Cost", "es": "Costo" },
+              "value": { "en": "Only what the family had used", "es": "Solo lo que la familia había usado" }
+            }
+          ],
+          "wiki": { "en": "Toyama Prefecture", "es": "Prefectura de Toyama" }
+        },
+        {
+          "id": "lok-baintan",
+          "name": { "en": "The floating market of Lok Baintan", "es": "El mercado flotante de Lok Baintan" },
+          "at": [114.67, -3.285],
+          "cat": "shop",
+          "icon": "🛶",
+          "type": "place",
+          "date": "1600",
+          "place": { "en": "Near Banjarmasin, Borneo, Indonesia", "es": "Cerca de Banjarmasin, Borneo, Indonesia" },
+          "country": "IDN",
+          "text": { "en": "At sunrise dozens of Banjar women in wide palm hats meet mid-river in narrow boats. They sell fruit, vegetables and cakes, or swap them with one another. By nine the river is empty.", "es": "Al amanecer, decenas de mujeres banjar con anchos sombreros de palma se encuentran en medio del río en botes angostos. Venden fruta, verdura y pasteles, o los truecan entre ellas. A las nueve, el río está vacío." },
+          "details": { "en": "They paddle from their own gardens up the side streams, hold on to each other's boats and drift down together with the tide. The river markets of Borneo, Bangkok and the Mekong began because water was the only road. Tarmac is what ends them. At Cái Răng in Vietnam, where sellers hang a pineapple or a pumpkin from a tall pole to show what is aboard, there are fewer boats each year. Some markets now live off visitors with cameras. The women of Lok Baintan smile for them, and go on trading.", "es": "Reman desde sus propias huertas por los arroyos, se agarran de los botes vecinos y bajan juntas con la marea. Los mercados de río de Borneo, Bangkok y el Mekong nacieron porque el agua era el único camino. Lo que los termina es el asfalto. En Cái Răng, en Vietnam, donde cuelgan una piña o un zapallo de un palo alto para mostrar qué hay a bordo, cada año quedan menos botes. Algunos mercados viven ahora de visitantes con cámara. Las mujeres de Lok Baintan les sonríen y siguen vendiendo." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "Narrow wooden boats, the jukung", "es": "Botes angostos de madera, los jukung" }
+            },
+            { "label": {"en": "Made by", "es": "Quién lo hace"}, "value": {"en": "Women farmers", "es": "Campesinas"} }
+          ],
+          "wiki": { "en": "Floating market", "es": "Mercado flotante" }
+        }
+      ]
+    },
+    {
+      "date": "1844-12-21",
+      "title": { "en": "Whose shop is it?", "es": "¿De quién es la tienda?" },
+      "text": { "en": "Factory towns had shops that sold on credit, short weight and flour mixed with chalk. In Rochdale, England, customers opened their own. Elsewhere the boss owned the shop, and even the money.", "es": "En los pueblos fabriles había tiendas que fiaban, robaban en el peso y mezclaban la harina con tiza. En Rochdale, Inglaterra, los clientes abrieron la suya. En otros lugares, la tienda y hasta el dinero eran del patrón." },
+      "details": { "en": "A few dozen weavers and other workers in Rochdale saved a pound each, some at twopence a week, and on 21 December 1844 took down the shutters at 31 Toad Lane. The stock was so small that boys jeered. The rules were what mattered: honest weight, cash only, one vote for each member however rich, women included, and the profit shared out by how much one had bought. The company shop turned all of that upside down. From Mexican haciendas and mills to Chilean nitrate towns, Brazilian rubber camps and American coal valleys, workers were paid in tokens or tickets good only at the owner's counter, at the owner's prices, and debt tied families to the place. The Hudson's Bay Company in Canada traded with Cree and other hunters by its own unit, the beaver skin. Co-operatives of all kinds count about a billion members today, says their international alliance.", "es": "Unas decenas de tejedores y otros obreros de Rochdale ahorraron una libra cada uno, algunos a dos peniques por semana, y el 21 de diciembre de 1844 abrieron las persianas del 31 de Toad Lane. Había tan poca mercancía que los muchachos se burlaron. Lo importante eran las reglas: peso honrado, solo al contado, un voto por socio por rico que fuera, también las mujeres, y la ganancia repartida según lo que cada uno hubiera comprado. La tienda de la empresa daba vuelta todo eso. De las haciendas y fábricas mexicanas a las salitreras chilenas, los cauchales de Brasil y los valles del carbón de Estados Unidos, se pagaba con fichas o vales que solo servían en el mostrador del dueño, a precios del dueño, y la deuda ataba a las familias. La Compañía de la Bahía de Hudson, en Canadá, comerciaba con cazadores cree y de otros pueblos con su propia unidad, la piel de castor. Hoy las cooperativas de todo tipo suman unos mil millones de socios, según su alianza internacional." },
+      "camera": { "lon": -62, "lat": 18, "zoom": 1.1 },
+      "places": [
+        {
+          "id": "rochdale-pioneers",
+          "name": { "en": "The Rochdale Pioneers", "es": "Los pioneros de Rochdale" },
+          "at": [-2.1561, 53.619],
+          "cat": "shop",
+          "icon": "🤝",
+          "type": "institution",
+          "date": "1844-12-21",
+          "place": { "en": "31 Toad Lane, Rochdale, England", "es": "31 de Toad Lane, Rochdale, Inglaterra" },
+          "country": "GBR",
+          "text": { "en": "Butter, sugar, flour, oatmeal and a few candles, sold at honest weight by the customers to themselves. At the end of the quarter each got back a share of the profit, the 'divi'.", "es": "Mantequilla, azúcar, harina, avena y unas velas, vendidas con peso justo por los clientes a sí mismos. Al final del trimestre, cada uno recibía su parte de la ganancia: el dividendo." },
+          "details": { "en": "They were not the first co-operative, but the first whose rules others could copy, and copy they did: within ten years there were hundreds in Britain. Some of the savings paid for a reading room above the shop, with newspapers and a globe. For a working mother the dividend was often the only money she could put by, for boots or a doctor. Eliza Brierley joined in her own name in 1846, when the law still gave a married woman's property to her husband. The building is now a museum.", "es": "No fue la primera cooperativa, pero sí la primera cuyas reglas otros pudieron copiar, y las copiaron: en diez años había cientos en Gran Bretaña. Parte del ahorro pagó una sala de lectura encima de la tienda, con diarios y un globo terráqueo. Para una madre obrera, el dividendo era muchas veces el único dinero que podía apartar, para botas o para el médico. Eliza Brierley entró con su propio nombre en 1846, cuando la ley todavía le daba al marido los bienes de la mujer casada. El edificio es hoy un museo." },
+          "facts": [
+            {
+              "label": { "en": "Made by", "es": "Quién lo hace" },
+              "value": { "en": "Weavers, a shoemaker, a joiner, a cabinet-maker", "es": "Tejedores, un zapatero, carpinteros" }
+            },
+            { "label": {"en": "Cost", "es": "Costo"}, "value": {"en": "One pound to join", "es": "Una libra para ser socio"} }
+          ],
+          "wiki": { "en": "Rochdale Society of Equitable Pioneers", "es": "Pioneros de Rochdale" }
+        },
+        {
+          "id": "rio-blanco-tienda-de-raya",
+          "name": { "en": "The company shop at Río Blanco", "es": "La tienda de raya de Río Blanco" },
+          "at": [-97.148, 18.83],
+          "cat": "shop",
+          "icon": "🔥",
+          "type": "event",
+          "date": "1907-01-07",
+          "place": { "en": "Río Blanco, Veracruz, Mexico", "es": "Río Blanco, Veracruz, México" },
+          "country": "MEX",
+          "text": { "en": "Mill hands locked out of a cotton factory asked the company shop for food on trust and were refused. They burned it down. Soldiers shot dozens of them, perhaps far more.", "es": "Obreros de una fábrica textil, dejados sin trabajo, pidieron comida fiada en la tienda de la empresa y se la negaron. La quemaron. Los soldados mataron a decenas, quizás a muchos más." },
+          "details": { "en": "The 'raya' was the line that marked wages paid, often in goods. Women such as Lucrecia Toriz and Isabel Díaz de Pensamiento, who stood in front of the mill gates and of the troops, are still remembered in the town. Estimates of the dead run from about fifty to several hundred; nobody was allowed to count. The strike is told as one of the first tremors of the Mexican Revolution, and the constitution of 1917 ruled that wages must be paid in legal money, never in vouchers, and that no one could be made to buy at a given shop.", "es": "La raya era la marca del salario pagado, muchas veces en mercancía. A mujeres como Lucrecia Toriz e Isabel Díaz de Pensamiento, que se pararon frente a los portones de la fábrica y frente a la tropa, todavía se las recuerda en el pueblo. Los cálculos de muertos van de unos cincuenta a varios cientos; no se permitió contarlos. La huelga se cuenta como uno de los primeros temblores de la Revolución Mexicana, y la Constitución de 1917 mandó pagar el salario en moneda legal, nunca en vales, y que nadie fuera obligado a comprar en una tienda determinada." },
+          "facts": [
+            {
+              "label": { "en": "Used for", "es": "Se usa para" },
+              "value": { "en": "Food and cloth, taken off the wages", "es": "Comida y tela, descontadas del salario" }
+            }
+          ],
+          "wiki": { "en": "Río Blanco strike", "es": "Huelga de Río Blanco" }
+        },
+        {
+          "id": "humberstone-tokens",
+          "name": { "en": "The tokens of the nitrate towns", "es": "Las fichas de las salitreras" },
+          "at": [-69.794, -20.206],
+          "cat": "shop",
+          "icon": "🪙",
+          "type": "goods",
+          "date": "1890",
+          "place": { "en": "Humberstone, Atacama Desert, Chile", "es": "Humberstone, desierto de Atacama, Chile" },
+          "country": "CHL",
+          "text": { "en": "Each saltpetre works in the desert paid in tokens of its own, good only at its own store, the pulpería. To change them into real money elsewhere cost workers part of their pay.", "es": "Cada oficina salitrera pagaba en el desierto con sus propias fichas, que solo valían en su almacén, la pulpería. Cambiarlas por dinero de verdad en otro lugar costaba parte del sueldo." },
+          "details": { "en": "Men and women from Chile, Peru, Bolivia and beyond lived in rows of tin and pine houses far from any other shop. Being paid in tokens changed at full value was among the demands of the thousands who walked down to Iquique in December 1907; the army fired on them in the school of Santa María and killed hundreds or more. Tokens were outlawed in the 1920s. Humberstone has been empty since 1960, with its store, theatre and iron swimming pool still standing, and former residents come back every November to fill it with music.", "es": "Hombres y mujeres de Chile, el Perú, Bolivia y más lejos vivían en hileras de casas de calamina y pino, lejos de cualquier otra tienda. Que las fichas se cambiaran a su valor completo estaba entre los pedidos de los miles que bajaron a Iquique en diciembre de 1907; el ejército disparó contra ellos en la escuela Santa María y mató a cientos o más. Las fichas se prohibieron en la década de 1920. Humberstone está vacía desde 1960, con su pulpería, su teatro y su piscina de hierro en pie, y cada noviembre los antiguos habitantes vuelven para llenarla de música." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "Stamped brass, or ebonite in colours", "es": "Latón estampado, o ebonita de colores" }
+            },
+            {
+              "label": { "en": "Used for", "es": "Se usa para" },
+              "value": { "en": "Bread, meat, tea and cloth at one store", "es": "Pan, carne, té y tela en un solo almacén" }
+            }
+          ],
+          "whs": 1178,
+          "wiki": { "en": "Humberstone and Santa Laura Saltpeter Works", "es": "Oficinas salitreras de Humberstone y Santa Laura" }
+        },
+        {
+          "id": "york-factory",
+          "name": { "en": "York Factory and the beaver skin", "es": "York Factory y la piel de castor" },
+          "at": [-92.305, 57.003],
+          "cat": "shop",
+          "icon": "🦫",
+          "type": "place",
+          "date": "1821",
+          "place": { "en": "York Factory, Manitoba, Canada", "es": "York Factory, Manitoba, Canadá" },
+          "country": "CAN",
+          "text": { "en": "At its posts the Hudson's Bay Company priced everything in 'made beaver', one good winter skin. Cree traders brought the furs, knew the prices of rivals and complained of thin cloth.", "es": "En sus puestos, la Compañía de la Bahía de Hudson ponía los precios en «castor hecho»: una buena piel de invierno. Los cree traían las pieles, conocían los precios de la competencia y protestaban si la tela era mala." },
+          "details": { "en": "The king of England granted the company its charter in 1670, and with it a third of today's Canada, without asking the people who lived there. Trade began with speeches, tobacco and gifts, since for the Cree an exchange was also an alliance. Guns, kettles and wool blankets came one way, millions of skins the other, along with smallpox, and later debt. Women, many of them Cree, dressed the furs and made the snowshoes that kept the posts alive. The company turned into department stores; the last of them closed on 1 June 2025, after 355 years.", "es": "El rey de Inglaterra le dio a la compañía su carta en 1670, y con ella un tercio de lo que hoy es Canadá, sin preguntar a quienes vivían allí. El trato empezaba con discursos, tabaco y regalos, porque para los cree un intercambio era también una alianza. En un sentido iban fusiles, ollas y mantas de lana; en el otro, millones de pieles, y también viajaron la viruela y, más tarde, las deudas. Mujeres, muchas de ellas cree, curtían las pieles y hacían las raquetas de nieve que mantenían vivos los puestos. La compañía se volvió una cadena de grandes tiendas; las últimas cerraron el 1 de junio de 2025, después de 355 años." },
+          "facts": [
+            {
+              "label": { "en": "Used for", "es": "Se usa para" },
+              "value": { "en": "Guns, kettles, blankets, beads for furs", "es": "Fusiles, ollas, mantas y cuentas por pieles" }
+            }
+          ],
+          "wiki": { "en": "York Factory", "es": "York Factory" }
+        }
+      ]
+    },
+    {
+      "date": "1869",
+      "title": { "en": "Palaces of shopping", "es": "Palacios para comprar" },
+      "text": { "en": "Glass, gaslight, fixed prices, free entry and the right to bring things back: the department store made shopping an outing. For women it was a rare public place of their own; for shopgirls, 13 hours on their feet.", "es": "Vidrio, luz de gas, precios fijos, entrada libre y derecho a devolver: la gran tienda hizo de comprar un paseo. Para las señoras fue un raro lugar público propio; para las empleadas, 13 horas de pie." },
+      "details": { "en": "Paris first had covered passages, lit by gas, where one could look at windows without mud or carriages. From 1852 Aristide and Marguerite Boucicaut turned the Bon Marché into something new, with sales, posters, a catalogue, a reading room for bored husbands and a building raised for the purpose from 1869. Émile Zola took notes there for a novel in which the big store devours the little shops around it. The model went round the world and was changed on the way: Mitsukoshi in Tokyo, Gath & Chaves in Buenos Aires, Sincere and Wing On in Shanghai, founded by Cantonese merchants who had learned the trade selling fruit in Sydney. Ladies could spend the day in town, eat and use a clean toilet without an escort. Behind the counter young women lived in dormitories, paid fines for lateness or for sitting down, and began to organise.", "es": "París tuvo primero pasajes cubiertos, con luz de gas, donde se podían mirar vidrieras sin barro ni carruajes. Desde 1852, Aristide y Marguerite Boucicaut hicieron del Bon Marché algo nuevo: liquidaciones, carteles, catálogo, sala de lectura para maridos aburridos y un edificio levantado para eso desde 1869. Émile Zola tomó allí notas para una novela en la que la gran tienda devora a las pequeñas de alrededor. El modelo dio la vuelta al mundo y cambió por el camino: Mitsukoshi en Tokio, Gath & Chaves en Buenos Aires, Sincere y Wing On en Shanghái, fundadas por comerciantes cantoneses que habían aprendido el oficio vendiendo fruta en Sídney. Las señoras podían pasar el día en el centro, comer y usar un baño limpio sin acompañante. Detrás del mostrador, las jóvenes vivían en dormitorios, pagaban multas por llegar tarde o por sentarse, y empezaron a organizarse." },
+      "camera": { "lon": 55, "lat": 48, "zoom": 1.3 },
+      "places": [
+        {
+          "id": "paris-passages",
+          "name": { "en": "The passages of Paris", "es": "Los pasajes de París" },
+          "at": [2.3417, 48.871],
+          "cat": "shop",
+          "icon": "🏮",
+          "type": "structure",
+          "date": "1800",
+          "place": { "en": "Passage des Panoramas, Paris, France", "es": "Pasaje de los Panoramas, París, Francia" },
+          "country": "FRA",
+          "text": { "en": "Private lanes roofed with glass, cut through blocks of houses. The Panoramas opened about 1800 and was lit by gas in 1817, before the streets. Some twenty are left out of more than a hundred.", "es": "Calles privadas con techo de vidrio, abiertas entre las casas. El de los Panoramas abrió hacia 1800 y tuvo luz de gas en 1817, antes que las calles. Quedan unos veinte de más de cien." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "Iron, glass, marble floors", "es": "Hierro, vidrio, pisos de mármol" }
+            }
+          ],
+          "wiki": { "en": "Passage des Panoramas", "es": "Pasaje de los Panoramas" }
+        },
+        {
+          "id": "bon-marche",
+          "name": { "en": "Au Bon Marché", "es": "Au Bon Marché" },
+          "at": [2.3247, 48.851],
+          "cat": "shop",
+          "icon": "🏬",
+          "type": "institution",
+          "date": "1869",
+          "place": { "en": "Paris, France", "es": "París, Francia" },
+          "country": "FRA",
+          "text": { "en": "By the 1880s some 3,000 people worked here. Marguerite Boucicaut, who had herded geese and never been taught much, ran it as a widow and left much of her fortune to the staff and to a hospital.", "es": "Hacia 1880 y tantos trabajaban aquí unas 3000 personas. Marguerite Boucicaut, que de niña cuidaba gansos y casi no tuvo escuela, la dirigió de viuda y dejó buena parte de su fortuna al personal y a un hospital." },
+          "details": { "en": "Goods bore a ticket, could be touched without buying and could be returned. That sounds plain now; then it was a revolution, and it took the skill of haggling away from customer and clerk. Balloons, picture cards and a glass of syrup drew in children. White sales filled the dead month of January. Assistants earned a commission and could be dismissed without notice for a rude word; in return there were free meals, a doctor, evening lessons and, from 1876, a savings fund. A new kind of theft appeared among ladies who could well afford to pay, and doctors gave it a name: kleptomania.", "es": "La mercancía llevaba etiqueta, se podía tocar sin comprar y se podía devolver. Hoy suena normal; entonces fue una revolución, y les quitó al cliente y al vendedor el arte de regatear. Globos, estampas y un vaso de jarabe atraían a los niños. Las ventas de ropa blanca llenaban el muerto mes de enero. Los empleados ganaban comisión y podían ser despedidos sin aviso por una mala palabra; a cambio había comida gratis, médico, clases nocturnas y, desde 1876, un fondo de ahorro. Apareció un robo nuevo, el de señoras que podían pagar de sobra, y los médicos le pusieron nombre: cleptomanía." },
+          "facts": [
+            {
+              "label": { "en": "Used for", "es": "Se usa para" },
+              "value": { "en": "Cloth, linen, furniture, a day out", "es": "Telas, ropa blanca, muebles, un paseo" }
+            },
+            {
+              "label": { "en": "Made by", "es": "Quién lo hace" },
+              "value": { "en": "About 3,000 staff in the 1880s", "es": "Unos 3000 empleados en la década de 1880" }
+            }
+          ],
+          "wiki": { "en": "Le Bon Marché", "es": "Le Bon Marché" }
+        },
+        {
+          "id": "margaret-bondfield",
+          "name": { "en": "The shopgirl who took notes", "es": "La empleada que tomaba notas" },
+          "at": [-0.1415, 51.5154],
+          "cat": "person",
+          "icon": "📓",
+          "type": "person",
+          "date": "1896",
+          "life": ["1873-03-17", "1953-06-16"],
+          "place": { "en": "London, England", "es": "Londres, Inglaterra" },
+          "country": "GBR",
+          "text": { "en": "Margaret Bondfield started behind a counter at 14. From 1896 she took jobs in shops in secret to report on 80-hour weeks, bad food and locked dormitories. In 1929 she was Britain's first woman in cabinet.", "es": "Margaret Bondfield empezó detrás de un mostrador a los 14 años. Desde 1896 trabajó en tiendas en secreto para denunciar semanas de 80 horas, mala comida y dormitorios con llave. En 1929 fue la primera mujer del gabinete." },
+          "details": { "en": "Hundreds of thousands of assistants 'lived in': they slept several to a room above the shop, and board was taken out of their pay. She wrote her notes by candle after the others were asleep, under the name of Grace Dare. A law of 1899 at last obliged shops to provide seats, one for every three women, though many were scolded for using them. The union that she helped to build won shorter hours, a half-day off, and the end of living-in. Shop work is still among the most common jobs in the world for women, and among the lowest paid.", "es": "Cientos de miles de empleados vivían en la tienda: dormían varios por cuarto en los pisos de arriba, y la pensión se descontaba del sueldo. Ella escribía sus notas a la luz de una vela, cuando las demás dormían, con el nombre de Grace Dare. Una ley de 1899 obligó por fin a poner asientos, uno por cada tres mujeres, aunque a muchas las retaban si los usaban. El sindicato que ayudó a levantar consiguió menos horas, medio día libre y el fin del dormitorio obligatorio. Atender una tienda sigue siendo uno de los trabajos más comunes de las mujeres en el mundo, y de los peor pagados." },
+          "wiki": { "en": "Margaret Bondfield", "es": "Margaret Bondfield" }
+        },
+        {
+          "id": "wing-on",
+          "name": { "en": "Wing On, Nanjing Road", "es": "Wing On, en la calle Nanjing" },
+          "at": [121.474, 31.237],
+          "cat": "shop",
+          "icon": "🌃",
+          "type": "institution",
+          "date": "1918-09-05",
+          "place": { "en": "Shanghai, China", "es": "Shanghái, China" },
+          "country": "CHN",
+          "text": { "en": "The Kwok brothers sold bananas in Sydney, saw how big stores worked there and built their own in Hong Kong and Shanghai, with fixed prices, a hotel, a roof garden and opera under the stars.", "es": "Los hermanos Kwok vendían bananas en Sídney, vieron cómo funcionaban allí las grandes tiendas e hicieron las suyas en Hong Kong y Shanghái, con precios fijos, hotel, jardín en la azotea y ópera bajo las estrellas." },
+          "details": { "en": "Four such stores, all founded by Chinese families back from Australia, faced one another on Nanjing Road by the 1930s, each with taller towers and more neon than the last. Sincere, the first, had caused a stir in Hong Kong in 1900 by putting women behind the counter; crowds came to stare. People went to ride the lift and the escalator, buy one handkerchief and cool down. The stores called on shoppers to buy Chinese goods, and joined boycotts of foreign ones. After 1949 they passed to the state, and Shanghai's building is today a department store again.", "es": "En los años treinta, cuatro tiendas así, todas de familias chinas vueltas de Australia, se miraban cara a cara en la calle Nanjing, cada una con más torres y más neón que la anterior. Sincere, la primera, había causado revuelo en Hong Kong en 1900 al poner mujeres detrás del mostrador; la multitud iba a mirarlas. La gente iba a subir en ascensor y escalera mecánica, comprar un pañuelo y refrescarse. Las tiendas llamaban a comprar productos chinos y se sumaron a boicots contra los extranjeros. Después de 1949 pasaron al Estado, y el edificio de Shanghái es hoy otra vez una gran tienda." },
+          "wiki": { "en": "Wing On", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1893",
+      "title": { "en": "The shop in the post", "es": "La tienda por correo" },
+      "text": { "en": "Railways and cheap post brought the shop window to the farm. A Welsh draper began in 1861; Chicago's Sears printed a book of everything. Black customers in the US South could order without being humiliated.", "es": "El tren y el correo barato llevaron la vidriera al campo. Un pañero galés empezó en 1861; Sears, de Chicago, imprimió un libro con todo. En el sur de EE. UU., los clientes negros podían pedir sin que los humillaran." },
+      "details": { "en": "For a family two days from town the catalogue was the big city, school reader and, in the end, toilet paper. Montgomery Ward had started in 1872 with a single sheet. Sears, Roebuck, named so in 1893, sold watches, ploughs, violins, corsets and, from 1908, whole houses that came by rail as numbered planks. Village shopkeepers hated it and organised bonfires of catalogues. In the segregated South the reasons went deeper. At the local store a Black customer had to wait until every white one was served, might be refused the better cloth, and was often tied by debt to a landlord who owned the counter. An order form did not ask for colour. Some storekeepers and postmasters would not sell them stamps, so the catalogue explained how to hand the order straight to the mail carrier. The post was a shop where one could not be made to stand at the back.", "es": "Para una familia a dos días del pueblo, el catálogo era la gran ciudad, el libro de lectura y, al final, papel higiénico. Montgomery Ward había empezado en 1872 con una sola hoja. Sears, Roebuck, con ese nombre desde 1893, vendía relojes, arados, violines, corsés y, desde 1908, casas enteras que llegaban en tren como tablas numeradas. Los tenderos de pueblo lo odiaban y organizaban fogatas de catálogos. En el Sur segregado, las razones eran más hondas. En la tienda local, un cliente negro debía esperar a que atendieran a todos los blancos, podían negarle la tela mejor y muchas veces estaba atado por deudas a un patrón dueño del mostrador. El formulario no preguntaba el color. Algunos tenderos y jefes de correo no les vendían sellos, así que el catálogo explicaba cómo darle el pedido directamente al cartero. El correo era una tienda donde nadie podía mandarlos al fondo." },
+      "camera": { "lon": -45, "lat": 50, "zoom": 2 },
+      "places": [
+        {
+          "id": "pryce-jones",
+          "name": { "en": "Pryce-Jones's flannel by post", "es": "La franela de Pryce-Jones por correo" },
+          "at": [-3.315, 52.513],
+          "cat": "shop",
+          "icon": "📮",
+          "type": "institution",
+          "date": "1861",
+          "place": { "en": "Newtown, Wales", "es": "Newtown, Gales" },
+          "country": "GBR",
+          "text": { "en": "Pryce Pryce-Jones sent out leaflets, and flannel went back by train to customers from Florence Nightingale to Queen Victoria. It is often called the first big mail-order business.", "es": "Pryce Pryce-Jones mandaba folletos, y la franela salía en tren hacia clientas como Florence Nightingale o la reina Victoria. Suele llamarse el primer gran negocio de venta por correo." },
+          "details": { "en": "His Royal Welsh Warehouse of 1879 stood right beside the railway station and had its own post office. By then he had more than 100,000 customers. In 1876 he patented a rug with a sewn-in air pillow, the Euklisia, an early sleeping bag; the Russian army ordered tens of thousands. The weavers of Newtown itself did less well: the town's hand-made flannel could not match the steam mills of northern England, and much of what went out as Welsh was in time made elsewhere.", "es": "Su Royal Welsh Warehouse, de 1879, estaba pegado a la estación de tren y tenía correo propio. Para entonces tenía más de 100 000 clientes. En 1876 patentó una manta con almohada de aire cosida, la Euklisia, uno de los primeros sacos de dormir; el ejército ruso pidió decenas de miles. A los tejedores de Newtown les fue peor: la franela hecha a mano no podía competir con las fábricas de vapor del norte de Inglaterra, y mucho de lo que salía como galés terminó haciéndose en otra parte." },
+          "facts": [
+            {
+              "label": { "en": "Used for", "es": "Se usa para" },
+              "value": { "en": "Flannel, shawls, blankets, dresses", "es": "Franela, chales, mantas, vestidos" }
+            }
+          ],
+          "wiki": { "en": "Pryce Pryce-Jones", "es": "" }
+        },
+        {
+          "id": "sears-catalogue",
+          "name": { "en": "The Sears catalogue", "es": "El catálogo de Sears" },
+          "at": [-87.636, 41.869],
+          "cat": "shop",
+          "icon": "📖",
+          "type": "work",
+          "date": "1893",
+          "place": { "en": "Chicago, USA", "es": "Chicago, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "A thousand pages and more, free by post, from thimbles to whole houses. Clerks in a vast Chicago plant filled tens of thousands of orders a day by a timetable that Henry Ford is said to have studied.", "es": "Más de mil páginas, gratis por correo, de dedales a casas enteras. En una planta enorme de Chicago se armaban decenas de miles de pedidos por día, con un horario que, según dicen, estudió Henry Ford." },
+          "details": { "en": "Rival storekeepers in the South spread the lie that Sears was a Black man, to frighten off white customers, and the firm printed his photograph. Blues musicians of the Mississippi Delta bought their first guitars from the book, for a few dollars. Julius Rosenwald, who led the company, joined Booker T. Washington in helping to build some 5,000 schools for Black children; the communities themselves gave land, labour and much of the money. The big catalogue ended in 1993, a year or two before the web began to sell books.", "es": "Tenderos rivales del Sur difundieron la mentira de que Sears era un hombre negro, para espantar a los clientes blancos, y la empresa publicó su retrato. Músicos de blues del delta del Misisipi compraron allí su primera guitarra, por unos dólares. Julius Rosenwald, que dirigía la empresa, ayudó con Booker T. Washington a construir unas 5000 escuelas para niños negros; las propias comunidades pusieron terreno, trabajo y buena parte del dinero. El gran catálogo terminó en 1993, uno o dos años antes de que la web empezara a vender libros." },
+          "how": { "en": "Orders ran on belts and chutes to a room for each kind of goods, and every item had to reach the packing floor within its fifteen minutes. Women opened the letters by machine, thousands an hour.", "es": "Los pedidos corrían por cintas y toboganes hasta una sala para cada clase de mercancía, y cada artículo debía llegar al piso de embalaje en su cuarto de hora. Las mujeres abrían las cartas a máquina, miles por hora." },
+          "facts": [
+            {
+              "label": { "en": "Used for", "es": "Se usa para" },
+              "value": { "en": "Ordering, reading, cutting out paper dolls", "es": "Pedir, leer, recortar muñecas de papel" }
+            },
+            { "label": {"en": "Cost", "es": "Costo"}, "value": {"en": "Free to the customer", "es": "Gratis para el cliente"} }
+          ],
+          "wiki": { "en": "Sears", "es": "Sears" }
+        },
+        {
+          "id": "eatons-catalogue",
+          "name": { "en": "Eaton's, the prairie wish book", "es": "Eaton's, el libro de los deseos" },
+          "at": [-79.3806, 43.6544],
+          "cat": "shop",
+          "icon": "🏒",
+          "type": "work",
+          "date": "1884",
+          "place": { "en": "Toronto, Canada", "es": "Toronto, Canadá" },
+          "country": "CAN",
+          "text": { "en": "From 1884 Canadian families ordered boots, seed and wedding dresses from Eaton's. Old copies became shin pads for hockey, dolls, wall insulation, and English lessons for newcomers from Ukraine.", "es": "Desde 1884, las familias de Canadá pedían a Eaton's botas, semillas y vestidos de novia. Los viejos servían de canilleras de hockey, de muñecas, de aislante y de libro de inglés para los recién llegados de Ucrania." },
+          "facts": [
+            {
+              "label": { "en": "Lasts", "es": "Cuánto dura" },
+              "value": { "en": "The catalogue ran for 92 years, to 1976", "es": "El catálogo duró 92 años, hasta 1976" }
+            }
+          ],
+          "wiki": { "en": "Eaton's", "es": "Eaton's" }
+        }
+      ]
+    },
+    {
+      "date": "1916-09-06",
+      "title": { "en": "Serve yourself", "es": "Sírvase usted mismo" },
+      "text": { "en": "Until then a clerk fetched, weighed and wrapped every order. In Memphis, Clarence Saunders gave shoppers a basket and let them take things from the shelf. Prices fell, and so did the number of clerks.", "es": "Hasta entonces, un empleado buscaba, pesaba y envolvía cada pedido. En Memphis, Clarence Saunders dio una canasta a los clientes y los dejó tomar las cosas del estante. Bajaron los precios, y también los empleados." },
+      "details": { "en": "Work moved from the clerk to the customer, who was not paid for it but was told it was freedom. Once nobody stood by to recommend the flour, the packet had to do it, so brands, colours and advertising took over; loose biscuits in a barrel gave way to boxes. Shoppers bought more, since nobody watched and everything was in reach. The trolley of 1937 let them buy more than they could carry, and the car and refrigerator let them do it once a week. Self-service crossed the Atlantic after the war, and reached Latin America and Asia in the 1950s. In Switzerland Gottlieb Duttweiler had cut prices in another way, with lorries that went from village to village. Yet in much of the world the shop is still a counter in somebody's front room, open late, that sells one egg, one cigarette or a spoonful of oil, and writes down what you owe until Friday.", "es": "El trabajo pasó del empleado al cliente, a quien no le pagaban por eso, pero le decían que era libertad. Como ya nadie recomendaba la harina, tenía que hacerlo el paquete: ganaron las marcas, los colores y la publicidad, y las galletas sueltas del barril dieron paso a las cajas. La gente compraba más, porque nadie miraba y todo estaba a mano. El carrito de 1937 permitió llevar más de lo que se puede cargar, y el auto y la heladera, hacerlo una vez por semana. El autoservicio cruzó el Atlántico después de la guerra y llegó a América Latina y Asia en los años cincuenta. En Suiza, Gottlieb Duttweiler había bajado los precios de otra manera, con camiones que iban de pueblo en pueblo. Pero en buena parte del mundo la tienda sigue siendo un mostrador en la casa de alguien, abierto hasta tarde, que vende un huevo, un cigarrillo o una cucharada de aceite, y anota lo que uno debe hasta el viernes." },
+      "camera": { "lon": -45, "lat": 45, "zoom": 1.6 },
+      "places": [
+        {
+          "id": "piggly-wiggly",
+          "name": { "en": "Piggly Wiggly", "es": "Piggly Wiggly" },
+          "at": [-90.051, 35.144],
+          "cat": "shop",
+          "icon": "🐷",
+          "type": "invention",
+          "date": "1916-09-06",
+          "place": { "en": "79 Jefferson Avenue, Memphis, USA", "es": "79 de Jefferson Avenue, Memphis, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "The first self-service grocery to catch on. A turnstile, one winding path past every shelf, a price on every article, and tills at the exit: the plan of nearly all supermarkets since.", "es": "El primer almacén de autoservicio que tuvo éxito. Un molinete, un solo camino que pasa por todos los estantes, precio en cada artículo y cajas a la salida: el plano de casi todos los supermercados desde entonces." },
+          "details": { "en": "Asked why he had chosen so odd a name, Saunders is said to have answered: so people will ask. He patented the layout, licensed it, and had over 1,200 shops within seven years, before he lost the company in a fight on the stock exchange. A pink marble mansion that he never lived in is now a museum with a copy of the shop. He went on to open one where goods fell down chutes behind glass when the customer turned a key, the Keedoozle, a robot store that kept breaking down.", "es": "Cuando le preguntaban por qué había elegido un nombre tan raro, cuentan que Saunders respondía: para que la gente pregunte. Patentó el plano, lo licenció y tuvo más de 1200 tiendas en siete años, antes de perder la empresa en una pelea de bolsa. Una mansión de mármol rosado en la que nunca vivió es hoy un museo con una copia de la tienda. Después abrió otra donde los productos caían por toboganes detrás de un vidrio cuando el cliente giraba una llave, la Keedoozle, una tienda robot que se descomponía a cada rato." },
+          "facts": [
+            {
+              "label": { "en": "Used for", "es": "Se usa para" },
+              "value": { "en": "Groceries without a clerk", "es": "Comestibles sin empleado" }
+            },
+            {
+              "label": { "en": "Made by", "es": "Quién lo hace" },
+              "value": { "en": "Shoppers, who now did the fetching", "es": "El cliente, que ahora buscaba todo" }
+            }
+          ],
+          "wiki": { "en": "Piggly Wiggly", "es": "Piggly Wiggly" }
+        },
+        {
+          "id": "shopping-trolley",
+          "name": { "en": "The shopping trolley", "es": "El carrito de supermercado" },
+          "at": [-97.5164, 35.4676],
+          "cat": "shop",
+          "icon": "🛒",
+          "type": "invention",
+          "date": "1937-06-04",
+          "place": { "en": "Oklahoma City, USA", "es": "Oklahoma City, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Sylvan Goldman saw that people stopped buying when the basket got heavy, and put two on a folding chair with wheels. Nobody wanted one, so he hired people to push them round the shop.", "es": "Sylvan Goldman notó que la gente dejaba de comprar cuando pesaba la canasta, y puso dos sobre una silla plegable con ruedas. Nadie lo quería, así que contrató gente para que los empujara por la tienda." },
+          "details": { "en": "Young men thought that it made them look weak, and young women had pushed enough prams. A decade later Orla Watson of Kansas City made carts that slide into one another when the back flap swings up, and the long rows outside supermarkets began. Their baskets have grown ever since, and tests show that people fill what they are given. Trolleys also end up in canals, serve as barbecues and carry the belongings of people without a home. A coin in the lock, used in Europe since the 1980s, brings most of them back.", "es": "Los hombres jóvenes creían que los hacía parecer débiles, y las mujeres jóvenes ya habían empujado bastantes cochecitos. Una década después, Orla Watson, de Kansas City, hizo carros que entran uno dentro de otro al levantarse la tapa de atrás, y empezaron las largas filas frente a los supermercados. Desde entonces son cada vez más grandes, y las pruebas muestran que la gente llena lo que le dan. También terminan en canales, sirven de parrilla y llevan las cosas de quienes no tienen casa. La moneda en el candado, usada en Europa desde los años ochenta, trae de vuelta a casi todos." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "Folding metal frame, two wire baskets", "es": "Marco plegable de metal, dos canastas de alambre" }
+            },
+            {
+              "label": { "en": "Lasts", "es": "Cuánto dura" },
+              "value": { "en": "Today's steel ones, ten years or so", "es": "Los de acero de hoy, unos diez años" }
+            }
+          ],
+          "wiki": { "en": "Shopping cart", "es": "Carro de supermercado" }
+        },
+        {
+          "id": "migros-vans",
+          "name": { "en": "Migros's travelling shops", "es": "Las tiendas rodantes de Migros" },
+          "at": [8.5417, 47.3769],
+          "cat": "shop",
+          "icon": "🚚",
+          "type": "invention",
+          "date": "1925-08-25",
+          "place": { "en": "Zürich, Switzerland", "es": "Zúrich, Suiza" },
+          "country": "CHE",
+          "text": { "en": "Five Ford lorries set out with six goods: coffee, rice, sugar, pasta, coconut fat and soap, far below shop prices. Shopkeepers and big brands boycotted Gottlieb Duttweiler; housewives queued.", "es": "Cinco camiones Ford salieron con seis productos: café, arroz, azúcar, fideos, grasa de coco y jabón, muy baratos. Los tenderos y las grandes marcas boicotearon a Gottlieb Duttweiler; las amas de casa hacían fila." },
+          "details": { "en": "Farmers barred the road to some of his lorries, and several cantons taxed or banned them. When makers refused to supply him he set up factories of his own and gave the products cheeky names. In 1941 he turned the business over to its customers as a co-operative. It sells no alcohol or tobacco in its supermarkets: its members voted by a wide margin in 2022 to keep it that way. The last sales van stopped in 2007, just as other countries began to worry about villages without a shop.", "es": "Hubo campesinos que cerraron el paso a sus camiones, y varios cantones los gravaron o prohibieron. Cuando los fabricantes no quisieron venderle, montó fábricas propias y puso nombres burlones a los productos. En 1941 entregó el negocio a sus clientes como cooperativa. En sus supermercados no se vende alcohol ni tabaco: los socios votaron por amplia mayoría en 2022 que siguiera así. El último camión de venta paró en 2007, justo cuando otros países empezaban a preocuparse por los pueblos sin tienda." },
+          "wiki": { "en": "Migros", "es": "Migros" }
+        }
+      ]
+    },
+    {
+      "date": "1929-11",
+      "title": { "en": "The women who keep the market", "es": "Las mujeres que sostienen el mercado" },
+      "text": { "en": "From Dakar to Port-au-Prince, food moves because women buy, carry, haggle and lend. In 1929, when the British seemed about to tax the women of south-eastern Nigeria, they rose, and the empire had to back down.", "es": "De Dakar a Puerto Príncipe, la comida se mueve porque hay mujeres que compran, cargan, regatean y prestan. En 1929, las del sureste de Nigeria se alzaron ante un posible impuesto británico, y el imperio cedió." },
+      "details": { "en": "In much of West Africa a wife has long had her own purse, and trade is how she fills it. A market is governed as well as busy: each product has its leader, who settles quarrels, sets terms with the lorry drivers, organises burials and speaks to the town hall. Credit runs along these lines, by word of mouth, to people whom no bank would look at. Rulers have needed these women, and blamed them. Colonial officers called them idle gossips; soldiers in Ghana in 1979 flogged traders and blew up the Makola market in Accra for keeping prices high in a year when there was simply little to sell. Haiti's Madan Sara tie farm and city together over roads held by armed men. In Ghana, 83% of market traders and street vendors were women, by a count published in 2024. A bad day means no money; a sick day, the same.", "es": "En buena parte de África occidental, la esposa tiene desde hace mucho su propia bolsa, y la llena con el comercio. Un mercado, además de ruidoso, tiene gobierno: cada producto tiene su jefa, que resuelve pleitos, acuerda con los camioneros, organiza entierros y habla con el municipio. Por esas líneas corre el crédito, de palabra, para gente a la que ningún banco miraría. Los gobernantes han necesitado a estas mujeres, y les han echado la culpa. Los funcionarios coloniales las llamaban chismosas; en 1979, soldados de Ghana azotaron a vendedoras y dinamitaron el mercado Makola, en Acra, por los precios altos de un año en que simplemente había poco que vender. Las Madan Sara de Haití unen campo y ciudad por caminos en manos de hombres armados. En Ghana, el 83 % de quienes venden en mercados y calles eran mujeres, según un recuento publicado en 2024. Un mal día es un día sin dinero; un día de enfermedad, también." },
+      "camera": { "lon": -28, "lat": 12, "zoom": 1.3 },
+      "places": [
+        {
+          "id": "aba-womens-war",
+          "name": { "en": "The Women's War of 1929", "es": "La guerra de las mujeres de 1929" },
+          "at": [7.3667, 5.1167],
+          "cat": "event",
+          "icon": "🌿",
+          "type": "event",
+          "date": "1929-11",
+          "place": { "en": "Aba and Oloko, Nigeria", "es": "Aba y Oloko, Nigeria" },
+          "country": "NGA",
+          "text": { "en": "When a clerk came to count Nwanyeruwa's goats and people for tax, she asked if his widowed mother had been counted. Tens of thousands of Igbo and Ibibio women marched. Troops killed about fifty.", "es": "Cuando un empleado quiso contar las cabras y la gente de Nwanyeruwa para un impuesto, ella preguntó si habían contado a su madre viuda. Marcharon decenas de miles de mujeres igbo e ibibio. La tropa mató a unas cincuenta." },
+          "details": { "en": "Palm oil fetched less and less at the trading companies' stores, while school fees and cloth cost more. News went from market to market with palm leaves passed by hand. The women used an old way of shaming a man, called 'sitting on' him: they sang and danced round the chief's house day and night until he gave in. They took the caps off appointed chiefs, looted European stores, let prisoners go and pulled down native courts, but they killed nobody. An inquiry heard them speak at length. The tax on women was dropped and the hated system of chiefs was changed.", "es": "El aceite de palma valía cada vez menos en los almacenes de las compañías, mientras la escuela y las telas costaban más. La noticia fue de mercado en mercado con hojas de palma que pasaban de mano en mano. Las mujeres usaron una vieja forma de avergonzar a un hombre, «sentarse sobre» él: cantaban y bailaban día y noche alrededor de la casa del jefe hasta que cedía. Les quitaron el gorro a jefes nombrados por los británicos, saquearon almacenes europeos, soltaron presos y derribaron tribunales, pero no mataron a nadie. Una comisión las escuchó largamente. El impuesto a las mujeres se abandonó, y el odiado sistema de jefes cambió." },
+          "facts": [
+            {
+              "label": { "en": "Made by", "es": "Quién lo hace" },
+              "value": { "en": "Igbo, Ibibio, Andoni and other women", "es": "Mujeres igbo, ibibio, andoni y otras" }
+            },
+            { "label": {"en": "Lasts", "es": "Cuánto dura"}, "value": {"en": "About two months", "es": "Unos dos meses"} }
+          ],
+          "wiki": { "en": "Women's War", "es": "Guerra de las mujeres" }
+        },
+        {
+          "id": "kumasi-market-queens",
+          "name": { "en": "The market queens of Kumasi", "es": "Las reinas del mercado de Kumasi" },
+          "at": [-1.619, 6.698],
+          "cat": "person",
+          "icon": "👑",
+          "type": "person",
+          "date": "1950",
+          "place": { "en": "Kejetia, Kumasi, Ghana", "es": "Kejetia, Kumasi, Ghana" },
+          "country": "GHA",
+          "text": { "en": "One of West Africa's largest markets has a queen for yams, one for tomatoes, one for onions, chosen by the traders. The yam queen judges disputes and sees that a sick seller is helped.", "es": "Uno de los mayores mercados de África occidental tiene una reina del ñame, otra del tomate, otra de la cebolla, elegidas por las vendedoras. La del ñame juzga los pleitos y cuida que se ayude a la que enferma." },
+          "details": { "en": "The title in Twi is ohemma, as for the queen mother of the Asante. The anthropologist Gracia Clark, who sat with traders for years, called her book Onions Are My Husband, from a joke that she heard: it was the onions that fed the seller and her children. A new covered hall for thousands of stalls opened in stages after 2018; many older traders say that rents are high and customers fewer. Some people blame the queens for keeping tomatoes dear; studies find their power smaller than their fame.", "es": "El título en twi es ohemma, como el de la reina madre de los asante. La antropóloga Gracia Clark, que pasó años sentada con las vendedoras, tituló su libro Las cebollas son mi marido, por una broma que oyó: eran las cebollas las que daban de comer a la vendedora y a sus hijos. Una nueva nave techada con miles de puestos se abrió por etapas después de 2018; muchas de las más antiguas dicen que el alquiler es alto y los clientes, menos. Hay quien culpa a las reinas de que el tomate esté caro; los estudios hallan que su poder es menor que su fama." },
+          "facts": [
+            {
+              "label": { "en": "Used for", "es": "Se usa para" },
+              "value": { "en": "Fair dealing, credit, funerals", "es": "Trato justo, crédito, funerales" }
+            }
+          ],
+          "wiki": { "en": "Kejetia Market", "es": "" }
+        },
+        {
+          "id": "nana-benz",
+          "name": { "en": "The Nana Benz of Lomé", "es": "Las Nana Benz de Lomé" },
+          "at": [1.2255, 6.127],
+          "cat": "person",
+          "icon": "🚘",
+          "type": "person",
+          "date": "1965",
+          "place": { "en": "Lomé, Togo", "es": "Lomé, Togo" },
+          "country": "TGO",
+          "text": { "en": "In the 1960s and 1970s about a score of women held the trade in Dutch wax prints for half of West Africa. They named the patterns, grew rich and drove Mercedes-Benz cars, which gave them their name.", "es": "En los años sesenta y setenta, unas veinte mujeres manejaban el comercio de telas estampadas holandesas en media África occidental. Bautizaban los diseños, se hicieron ricas y andaban en Mercedes-Benz: de ahí su nombre." },
+          "details": { "en": "They started with a tray on the head and knew what customers in Abidjan or Kinshasa would like better than the factory in Holland did. A cloth sold when it had a story: 'My husband's eye', 'If you go out, I go out'. It is said that the government borrowed their cars for state visits. The devaluation of the CFA franc in 1994 doubled the price of imports, and cheap copies from China took most of the trade. Their daughters and granddaughters, some called Nanettes, now fly to China themselves to have cloth printed.", "es": "Empezaron con una bandeja en la cabeza y sabían mejor que la fábrica de Holanda qué gustaría en Abiyán o Kinsasa. Una tela se vendía si tenía cuento: «El ojo de mi marido», «Si tú sales, yo salgo». Dicen que el gobierno les pedía prestados los autos para las visitas de Estado. La devaluación del franco CFA en 1994 duplicó el precio de lo importado, y las copias baratas de China se quedaron con casi todo. Sus hijas y nietas, algunas llamadas Nanettes, viajan ahora ellas mismas a China para mandar a estampar." },
+          "wiki": { "en": "Nana Benz", "es": "Nana Benz" }
+        },
+        {
+          "id": "madan-sara",
+          "name": { "en": "Madan Sara", "es": "Las Madan Sara" },
+          "at": [-72.345, 18.552],
+          "cat": "person",
+          "icon": "🐦",
+          "type": "person",
+          "date": "1950",
+          "place": { "en": "Croix-des-Bossales, Port-au-Prince, Haiti", "es": "Croix-des-Bossales, Puerto Príncipe, Haití" },
+          "country": "HTI",
+          "text": { "en": "Haiti's travelling traders share their name with a noisy, busy bird. They buy from the farms, ride on top of the sacks to the city, sell, and send the children to school with the profit.", "es": "Las comerciantes viajeras de Haití comparten nombre con un pájaro ruidoso e incansable. Compran en el campo, viajan a la ciudad sobre los sacos, venden, y con la ganancia mandan a los hijos a la escuela." },
+          "details": { "en": "The square where many of them work was, under French rule, the place where newly landed Africans were sold. No bank serves these women; they borrow at very high interest and carry their money on them, which makes them easy prey. Markets have been set on fire again and again. Since 2021 armed groups holding the main roads have taken tolls, goods and worse, and many Madan Sara have had to stop, or go by boat and mountain path. When they cannot travel, the farmer's plantains rot and the city goes hungry.", "es": "La plaza donde trabajan muchas de ellas era, bajo dominio francés, el lugar donde se vendía a los africanos recién desembarcados. Ningún banco las atiende; piden prestado a intereses altísimos y llevan el dinero encima, lo que las vuelve presa fácil. Han quemado los mercados una y otra vez. Desde 2021, los grupos armados que dominan las carreteras principales les quitan peajes, mercancía y cosas peores, y muchas han tenido que parar, o ir en barco y por sendas de montaña. Cuando no pueden viajar, los plátanos del campesino se pudren y la ciudad pasa hambre." },
+          "facts": [
+            {
+              "label": { "en": "Made by", "es": "Quién lo hace" },
+              "value": { "en": "Women traders, in thousands", "es": "Mujeres comerciantes, por miles" }
+            }
+          ],
+          "wiki": { "en": "Madan Sara", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1956-10-08",
+      "title": { "en": "Under one roof, with parking", "es": "Bajo un techo, con estacionamiento" },
+      "text": { "en": "In 1956 the first fully enclosed, air-conditioned shopping centre opened outside Minneapolis. City shops lost customers. And who might sit down to eat in a shop had to be fought for, stool by stool.", "es": "En 1956 abrió cerca de Minneapolis el primer centro comercial totalmente cerrado y climatizado. Las tiendas del centro perdieron clientes. Y quién podía sentarse a comer en una tienda hubo que pelearlo, banco por banco." },
+      "details": { "en": "Victor Gruen, a refugee from Vienna, dreamed of giving lonely suburbs a town square with trees, music, a clinic and flats around it. What got built was the shops and the car park. It spread to every continent: São Paulo, Johannesburg, Manila and Dubai now have some of the largest. A mall looks like a street but has an owner, who can send people away. In Brazil in 2013 and 2014, when teenagers from the poor edges of São Paulo met in malls by the hundred to walk about and flirt, some owners got court orders and guards to keep them out. In the American South the line had been drawn by law and habit: a Black customer could spend money at any counter except the one with stools. The mall has also aged. In the United States hundreds stand half empty or have become warehouses, clinics and schools, some of them for the online shops that emptied them.", "es": "Victor Gruen, refugiado de Viena, soñaba con dar a los suburbios solitarios una plaza de pueblo, con árboles, música, clínica y viviendas alrededor. Lo que se construyó fueron las tiendas y el estacionamiento. Se difundió por todos los continentes: São Paulo, Johannesburgo, Manila y Dubái tienen hoy algunos de los mayores. Un centro comercial parece una calle, pero tiene dueño, que puede echar a la gente. En Brasil, en 2013 y 2014, cuando adolescentes de la periferia pobre de São Paulo se juntaban por cientos en los centros comerciales a pasear y coquetear, algunos dueños consiguieron órdenes judiciales y guardias para dejarlos afuera. En el sur de Estados Unidos, la línea la marcaban la ley y la costumbre: un cliente negro podía gastar en cualquier mostrador, menos en el que tenía bancos. Los centros comerciales también envejecen. En Estados Unidos, cientos están medio vacíos o son depósitos, clínicas y escuelas, algunos para las tiendas en línea que los vaciaron." },
+      "camera": { "lon": -45, "lat": 48, "zoom": 2 },
+      "places": [
+        {
+          "id": "southdale",
+          "name": { "en": "Southdale Center", "es": "Southdale Center" },
+          "at": [-93.323, 44.879],
+          "cat": "shop",
+          "icon": "🏬",
+          "type": "structure",
+          "date": "1956-10-08",
+          "place": { "en": "Edina, Minnesota, USA", "es": "Edina, Minnesota, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Always spring inside, said the advertisements, in a state of blizzards and heatwaves: a garden court with a goldfish pond, 72 shops on two levels, and parking for 5,200 cars.", "es": "Adentro siempre es primavera, decía la publicidad, en un estado de ventiscas y olas de calor: un patio con jardín y estanque de peces, 72 tiendas en dos pisos y lugar para 5200 autos." },
+          "details": { "en": "Gruen turned the building inwards: blank walls to the road, and all the light and life round a court, so that two rival department stores drew customers past each other's doors. The architect Frank Lloyd Wright came to see it and grumbled that it had all the evils of the village street and none of its charm. Gruen himself went back to Vienna in 1968, found a big shopping centre going up beside the old city, and disowned the malls that had been built after his. Sales designers still speak of the 'Gruen effect', the moment when a visitor forgets what they came for.", "es": "Gruen volvió el edificio hacia adentro: muros ciegos a la carretera, y toda la luz y la vida alrededor de un patio, para que dos grandes tiendas rivales se llevaran clientes una a la puerta de la otra. El arquitecto Frank Lloyd Wright fue a verlo y gruñó que tenía todos los males de la calle de pueblo y ninguno de sus encantos. El propio Gruen volvió a Viena en 1968, encontró que levantaban un gran centro comercial junto a la ciudad vieja y renegó de los que se habían construido después del suyo. Los diseñadores todavía hablan del «efecto Gruen»: el momento en que el visitante olvida a qué había venido." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "Steel, concrete, skylights, one huge heat pump", "es": "Acero, concreto, claraboyas, una enorme bomba de calor" }
+            },
+            { "label": {"en": "Cost", "es": "Costo"}, "value": {"en": "20 million dollars in 1956", "es": "20 millones de dólares en 1956"} }
+          ],
+          "wiki": { "en": "Southdale Center", "es": "Southdale Center" }
+        },
+        {
+          "id": "greensboro-sit-in",
+          "name": { "en": "Four coffees at Woolworth's", "es": "Cuatro cafés en Woolworth" },
+          "at": [-79.791, 36.072],
+          "cat": "event",
+          "icon": "☕",
+          "type": "event",
+          "date": "1960-02-01",
+          "place": { "en": "Greensboro, North Carolina, USA", "es": "Greensboro, Carolina del Norte, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Four Black students bought toothpaste, kept the receipts, sat down at the lunch counter and asked for coffee. They were refused, and stayed. Within two months sit-ins had reached over fifty cities.", "es": "Cuatro estudiantes negros compraron pasta de dientes, guardaron el recibo, se sentaron en la barra y pidieron café. Se lo negaron, y se quedaron. En dos meses, las sentadas habían llegado a más de cincuenta ciudades." },
+          "details": { "en": "They were Ezell Blair Jr, later Jibreel Khazan, Franklin McCain, Joseph McNeil and David Richmond, all 17 or 18. Next day there were more than twenty, and by the end of the week hundreds, many of them women from Bennett College, doing homework in shifts while others jeered and blew smoke at them. Clara Luper and a group of children had done the same in Oklahoma City in 1958. After months of lost sales the store gave way on 25 July. The first Black people served were its own kitchen staff. The counter is now part of a museum.", "es": "Eran Ezell Blair Jr., después Jibreel Khazan, Franklin McCain, Joseph McNeil y David Richmond, de 17 o 18 años. Al día siguiente eran más de veinte, y al final de la semana, cientos, muchas de ellas mujeres del Bennett College, que hacían la tarea por turnos mientras otros se burlaban y les echaban humo. Clara Luper y un grupo de niños habían hecho lo mismo en Oklahoma City en 1958. Tras meses de ventas perdidas, la tienda cedió el 25 de julio. Los primeros negros a los que se atendió fueron sus propios empleados de cocina. La barra es hoy parte de un museo." },
+          "wiki": { "en": "Greensboro sit-ins", "es": "Sentadas de Greensboro" }
+        },
+        {
+          "id": "carrefour-hypermarket",
+          "name": { "en": "Everything under one sign", "es": "Todo bajo un mismo cartel" },
+          "at": [2.329, 48.638],
+          "cat": "shop",
+          "icon": "🅿️",
+          "type": "institution",
+          "date": "1963-06-15",
+          "place": { "en": "Sainte-Geneviève-des-Bois, near Paris, France", "es": "Sainte-Geneviève-des-Bois, cerca de París, Francia" },
+          "country": "FRA",
+          "text": { "en": "Carrefour put food, clothes, tools and cheap petrol in one hall of 2,500 square metres with 400 parking places. Belgium had tried it two years before. The word hypermarket followed.", "es": "Carrefour juntó comida, ropa, herramientas y gasolina barata en una nave de 2500 metros cuadrados con 400 lugares para autos. Bélgica lo había probado dos años antes. Después vino la palabra hipermercado." },
+          "details": { "en": "On the first Saturday thousands of families came, and trolleys ran out. The giant shed on the ring road became the French weekend, and then a big export: Carrefour opened in Brazil in 1975 and in Argentina in 1982. Small shops shut, and from 1973 a law gave local boards a say over new ones. Farmers complain that four or five chains buying for a whole country set the price of milk. In French towns today the busiest place is often once more the open-air market, two mornings a week.", "es": "El primer sábado llegaron miles de familias y se acabaron los carritos. El gran galpón junto a la circunvalación se volvió el fin de semana francés, y después una exportación: Carrefour abrió en Brasil en 1975 y en Argentina en 1982. Cerraron tiendas pequeñas, y desde 1973 una ley dio a comisiones locales la palabra sobre las nuevas. Los agricultores se quejan de que cuatro o cinco cadenas que compran para todo un país fijan el precio de la leche. Hoy, en muchas ciudades francesas, el lugar más animado vuelve a ser el mercado al aire libre, dos mañanas por semana." },
+          "facts": [
+            { "label": {"en": "Used for", "es": "Se usa para"}, "value": {"en": "The weekly shop by car", "es": "La compra semanal en auto"} }
+          ],
+          "wiki": { "en": "Hypermarket", "es": "Hipermercado" }
+        }
+      ]
+    },
+    {
+      "date": "1974-06-26",
+      "title": { "en": "Beep, queue, always open", "es": "Bip, fila, siempre abierto" },
+      "text": { "en": "Three ways to shop in the 1970s: a till in Ohio read the first barcode, on chewing gum; Tokyo got a corner shop that never shut; and in the Soviet Union people queued first and then asked what for.", "es": "Tres maneras de comprar en los años setenta: una caja de Ohio leyó el primer código de barras, en unos chicles; Tokio tuvo una tienda que no cerraba, y en la Unión Soviética se hacía fila antes de preguntar para qué." },
+      "details": { "en": "The barcode did more than speed up the queue. The shop now knew at every moment what had been sold, so it could order less, keep less and tell the factory what to make. Japan's convenience stores took that furthest: each little shop, with no storeroom to speak of, is supplied several times a day from what its tills report. In the planned economies the information ran the other way. A plan made in an office said how many shoes of what size a town should have, prices were kept low, and the shelves showed the result. People spent hours in line, traded places, wrote numbers on their hands and got by through friends. Women did most of the standing, after a day's work. Private plots and farmers' markets filled the gaps. Cuba's ration book, begun in 1962 to share out scarcity fairly, still existed in the mid-2020s, though it covered only a small part of the month.", "es": "El código de barras hizo más que acelerar la fila. La tienda sabía en todo momento qué se había vendido, y podía pedir menos, guardar menos y decirle a la fábrica qué hacer. Las tiendas de conveniencia de Japón llevaron eso más lejos: cada localito, casi sin depósito, se repone varias veces al día según lo que informan sus cajas. En las economías planificadas, la información iba al revés. Un plan hecho en una oficina decía cuántos zapatos de qué número tocaban a una ciudad, los precios se mantenían bajos, y los estantes mostraban el resultado. La gente pasaba horas en la fila, cambiaba turnos, se anotaba números en la mano y se arreglaba con amigos. Casi siempre esperaban las mujeres, después de trabajar. Las huertas privadas y los mercados campesinos tapaban los huecos. La libreta de Cuba, creada en 1962 para repartir con justicia lo escaso, todavía existía a mediados de la década de 2020, aunque cubría solo una pequeña parte del mes." },
+      "camera": { "lon": -110, "lat": 75, "zoom": 1 },
+      "control": { "ussr": {"hist": "USSR", "year": 1960} },
+      "places": [
+        {
+          "id": "first-barcode",
+          "name": { "en": "The first barcode", "es": "El primer código de barras" },
+          "at": [-84.2033, 40.0395],
+          "cat": "shop",
+          "icon": "🔖",
+          "type": "invention",
+          "date": "1974-06-26",
+          "place": { "en": "Troy, Ohio, USA", "es": "Troy, Ohio, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "At 8.01 in the morning Sharon Buchanan slid a pack of Juicy Fruit gum over the scanner at Marsh's supermarket. It rang up 67 cents. A pack is now in a museum in Washington.", "es": "A las 8.01 de la mañana, Sharon Buchanan pasó un paquete de chicles Juicy Fruit por el lector del supermercado Marsh. La caja marcó 67 centavos. Un paquete está hoy en un museo de Washington." },
+          "details": { "en": "The idea was 25 years older. N. Joseph Woodland, who had learned Morse code as a boy scout, sat on a beach in Florida in 1949, pulled his fingers through the sand and saw that dots and dashes could be drawn out into thick and thin lines. It had to wait for lasers and small computers; George Laurer at IBM gave the code its present form. Unions feared for jobs and shoppers for the vanished price tag, and some people for their souls. Billions of codes are scanned every day, and square ones that open a web page are taking their place on the packet.", "es": "La idea tenía 25 años. N. Joseph Woodland, que había aprendido el código Morse de niño explorador, estaba en una playa de Florida en 1949, pasó los dedos por la arena y vio que puntos y rayas podían estirarse en líneas gruesas y finas. Hubo que esperar los láseres y las computadoras pequeñas; George Laurer, de IBM, le dio al código su forma actual. Los sindicatos temían por los empleos; los clientes, por la etiqueta de precio desaparecida, y algunos, por su alma. Cada día se leen miles de millones de códigos, y en los paquetes van ocupando su lugar los cuadrados, que abren una página web." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "59 black and white bars and spaces", "es": "59 barras y espacios, blancos y negros" }
+            },
+            {
+              "label": { "en": "Used for", "es": "Se usa para" },
+              "value": { "en": "Prices, stock, ordering", "es": "Precios, existencias, pedidos" }
+            }
+          ],
+          "wiki": { "en": "Universal Product Code", "es": "Código universal de producto" },
+          "how": { "en": "A laser sweeps the packet; dark bars soak up the light and white ones throw it back. The till turns the pattern into twelve digits and looks up name and price: the packet itself does not hold them.", "es": "Un láser barre el paquete; las barras oscuras absorben la luz y las blancas la devuelven. La caja convierte el dibujo en doce cifras y busca el nombre y el precio, que no están en el paquete." }
+        },
+        {
+          "id": "konbini",
+          "name": { "en": "The konbini", "es": "El konbini" },
+          "at": [139.796, 35.654],
+          "cat": "shop",
+          "icon": "🍙",
+          "type": "institution",
+          "date": "1974-05-15",
+          "place": { "en": "Toyosu, Tokyo, Japan", "es": "Toyosu, Tokio, Japón" },
+          "country": "JPN",
+          "text": { "en": "Kenji Yamamoto, 24, turned the family's liquor shop into Tokyo's first 7-Eleven. Japan now has some 55,000 convenience stores: rice balls, bill payments, parcels, tickets, a clean toilet, at any hour.", "es": "Kenji Yamamoto, de 24 años, convirtió la licorería de la familia en el primer 7-Eleven de Tokio. Japón tiene hoy unas 55 000 tiendas así: bolas de arroz, pago de cuentas, paquetes, entradas y baño limpio, a toda hora." },
+          "details": { "en": "The American chain had begun by selling ice. In Japan the konbini became part of the town's safety net: after earthquakes the shops are asked to stay open and hand out water, and for many old people the clerk is the only person they speak to that day. The price is paid behind the counter. Owners work very long weeks to stay open all night, and one near Osaka who shut in the small hours in 2019, for want of staff, lost his contract; since then the chains have allowed shorter hours. Students from Nepal and Vietnam now work many of the night shifts.", "es": "La cadena estadounidense había empezado vendiendo hielo. En Japón, el konbini se volvió parte de la red de seguridad del barrio: tras un terremoto se les pide seguir abiertos y repartir agua, y para muchos ancianos el empleado es la única persona con quien hablan en el día. El precio se paga detrás del mostrador. Los dueños trabajan semanas larguísimas para abrir toda la noche, y uno de cerca de Osaka que cerró de madrugada en 2019, por falta de personal, perdió el contrato; desde entonces las cadenas permiten horarios más cortos. Estudiantes de Nepal y Vietnam cubren hoy muchos turnos de noche." },
+          "facts": [
+            {
+              "label": { "en": "Used for", "es": "Se usa para" },
+              "value": { "en": "Food, bills, parcels, copies, cash", "es": "Comida, cuentas, paquetes, copias, efectivo" }
+            },
+            {
+              "label": { "en": "Made by", "es": "Quién lo hace" },
+              "value": { "en": "Franchise owners and part-time staff", "es": "Dueños de franquicias y empleados por horas" }
+            }
+          ],
+          "wiki": { "en": "Convenience store", "es": "Tienda de conveniencia" }
+        },
+        {
+          "id": "soviet-queue",
+          "name": { "en": "The Soviet queue", "es": "La fila soviética" },
+          "at": [37.6213, 55.7547],
+          "cat": "shop",
+          "icon": "🧍",
+          "type": "culture",
+          "date": "1975",
+          "place": { "en": "GUM, Moscow, Russia", "es": "GUM, Moscú, Rusia" },
+          "country": "RUS",
+          "text": { "en": "GUM's glass arcades on Red Square were the showcase; behind them stood the queue. People carried a string bag called avoska, a 'just in case', since one never knew what would turn up.", "es": "Las galerías de vidrio del GUM, en la Plaza Roja, eran la vidriera; detrás estaba la fila. La gente llevaba siempre una bolsa de red, la avoska, un «por si acaso», porque nunca se sabía qué iba a aparecer." },
+          "details": { "en": "To buy a piece of cheese one queued three times: to choose, to pay, and to collect with the receipt. Better goods went through closed shops for officials, or 'under the counter' to friends of the assistant; the word for getting things by connections was blat. Jokes were the one thing always in stock. The system also kept bread cheap, and older people remember that nobody slept in the street. When prices were freed in January 1992 the shelves filled up almost at once, and the savings of a lifetime no longer bought what was on them.", "es": "Para comprar un pedazo de queso había que hacer tres filas: para elegir, para pagar y para retirar con el recibo. Lo mejor iba a tiendas cerradas para funcionarios, o «por debajo del mostrador» a los amigos de la vendedora; conseguir cosas por contactos se llamaba blat. Los chistes eran lo único que nunca faltaba. El sistema también mantenía barato el pan, y los mayores recuerdan que nadie dormía en la calle. Cuando se liberaron los precios, en enero de 1992, los estantes se llenaron casi enseguida, y los ahorros de toda una vida ya no alcanzaban para comprar lo que había en ellos." },
+          "wiki": { "en": "GUM (department store)", "es": "Grandes almacenes GUM" }
+        },
+        {
+          "id": "cuba-libreta",
+          "name": { "en": "Cuba's ration book", "es": "La libreta de Cuba" },
+          "at": [-82.3666, 23.1136],
+          "cat": "shop",
+          "icon": "📒",
+          "type": "goods",
+          "date": "1962",
+          "place": { "en": "Havana, Cuba", "es": "La Habana, Cuba" },
+          "country": "CUB",
+          "text": { "en": "Since 1962 each household has had a libreta that gives rice, beans, sugar and more at very low prices from the corner bodega. In the 2020s it came late, with less and less in it.", "es": "Desde 1962, cada hogar tiene una libreta que da arroz, frijoles, azúcar y otras cosas a precio muy bajo en la bodega del barrio. En la década de 2020 llega tarde y trae cada vez menos." },
+          "facts": [
+            {
+              "label": { "en": "Used for", "es": "Se usa para" },
+              "value": { "en": "Rice, beans, sugar, milk for small children", "es": "Arroz, frijoles, azúcar, leche para los niños pequeños" }
+            }
+          ],
+          "wiki": { "en": "Rationing in Cuba", "es": "Libreta de abastecimiento" }
+        }
+      ]
+    },
+    {
+      "date": "2007-03-06",
+      "title": { "en": "The shop in your pocket", "es": "La tienda en el bolsillo" },
+      "text": { "en": "Kenya learned to pay by text message in 2007, years before most rich countries paid by phone. Villages in China began to sell to the whole nation. And the shop assistant turned into a warehouse picker.", "es": "Kenia aprendió a pagar por mensaje de texto en 2007, años antes que casi todos los países ricos. Aldeas chinas empezaron a vender a todo el país. Y el vendedor de tienda pasó a trabajar en un depósito." },
+      "details": { "en": "Each region found its own door. In East Africa people had phones but no bank, so airtime became money. Plastic cards had ruled the rich world since the 1950s; India and Brazil jumped over them with free instant payments that work at a coconut stall from a printed square. In Latin America Mercado Libre, begun in Buenos Aires in 1999, had to build its own payments and post. China buys about half of everything sold online on Earth. By one estimate, a fifth of the world's retail trade was online in 2025. What the buyer sees is a button. Behind it are halls as large as twenty football pitches, where people walk many kilometres a shift and a screen counts the seconds, and riders paid by the parcel. A paperless payment also leaves a trail: of what one buys, where and when, for whoever keeps the machine.", "es": "Cada región encontró su puerta. En África oriental, la gente tenía teléfono, pero no banco, y el saldo se volvió dinero. Las tarjetas de plástico mandaban en el mundo rico desde los años cincuenta; la India y Brasil las saltaron con pagos instantáneos y gratuitos que funcionan en un puesto de cocos con un cuadradito impreso. En América Latina, Mercado Libre, nacido en Buenos Aires en 1999, tuvo que armar sus propios pagos y su propio correo. China compra cerca de la mitad de todo lo que se vende en línea en la Tierra. Según una estimación, en 2025 era en línea una quinta parte del comercio minorista mundial. Lo que ve el comprador es un botón. Detrás hay naves grandes como veinte canchas de fútbol, donde se caminan muchos kilómetros por turno y una pantalla cuenta los segundos, y repartidores pagados por paquete. Un pago sin papel también deja huella: qué compra uno, dónde y cuándo, para quien tenga la máquina." },
+      "camera": { "lon": 25, "lat": 42, "zoom": 1 },
+      "control": { "ussr": null, "mpesa": ["KEN", "TZA", "MOZ", "COD", "LSO", "ETH"] },
+      "places": [
+        {
+          "id": "m-pesa",
+          "name": { "en": "M-Pesa", "es": "M-Pesa" },
+          "at": [36.8219, -1.2921],
+          "cat": "shop",
+          "icon": "📱",
+          "type": "invention",
+          "date": "2007-03-06",
+          "place": { "en": "Nairobi, Kenya", "es": "Nairobi, Kenia" },
+          "country": "KEN",
+          "text": { "en": "Hand cash to a corner agent, and it becomes a text message that you can send home to the village. 'Pesa' is Swahili for money. Within a few years most adults in Kenya were using it.", "es": "Se le da el efectivo a un agente de la esquina, y se vuelve un mensaje de texto que se puede mandar a la aldea. Pesa es dinero en suajili. En pocos años lo usaba la mayoría de los adultos de Kenia." },
+          "details": { "en": "It began as a pilot for paying back small loans, but users did something else: they sent money to one another. Before, a worker in town gave an envelope to a bus driver and hoped. One study reckoned that it lifted about 2% of Kenyan homes out of extreme poverty, above all those headed by women, though others doubt that it was so much. It has a darker side as well: fees that weigh on the poor, and betting and instant loans on the same phone. Across the world over two trillion dollars moved through mobile money in 2025, says the industry's association, most users being in Africa.", "es": "Empezó como prueba para devolver pequeños préstamos, pero la gente hizo otra cosa: mandarse dinero. Antes, quien trabajaba en la ciudad le daba un sobre al chofer del autobús y cruzaba los dedos. Un estudio calculó que sacó de la pobreza extrema a cerca del 2 % de los hogares de Kenia, sobre todo a los encabezados por mujeres, aunque otros dudan de que fuera tanto. También tiene un lado oscuro: comisiones que pesan sobre los pobres, y apuestas y préstamos al instante en el mismo teléfono. En 2025 pasaron por el dinero móvil del mundo más de dos billones de dólares, según la asociación del sector, con la mayoría de los usuarios en África." },
+          "facts": [
+            {
+              "label": { "en": "Used for", "es": "Se usa para" },
+              "value": { "en": "Wages, school fees, vegetables, bus fares", "es": "Sueldos, matrículas, verduras, pasajes" }
+            },
+            {
+              "label": { "en": "Made by", "es": "Quién lo hace" },
+              "value": { "en": "Hundreds of thousands of small agents", "es": "Cientos de miles de pequeños agentes" }
+            }
+          ],
+          "wiki": { "en": "M-Pesa", "es": "M-Pesa" },
+          "how": { "en": "The agent takes the cash and sends its value to the customer's phone; a secret number and a text message do the rest, on the simplest handset. At the other end, another agent pays out notes.", "es": "El agente recibe el efectivo y manda su valor al teléfono del cliente; una clave y un mensaje de texto hacen el resto, en el aparato más sencillo. En la otra punta, otro agente entrega los billetes." }
+        },
+        {
+          "id": "taobao-village",
+          "name": { "en": "Dongfeng, a Taobao village", "es": "Dongfeng, una aldea de Taobao" },
+          "at": [118.05, 33.88],
+          "cat": "shop",
+          "icon": "📦",
+          "type": "place",
+          "date": "2006",
+          "place": { "en": "Shaji, Jiangsu, China", "es": "Shaji, Jiangsu, China" },
+          "country": "CHN",
+          "text": { "en": "Sun Han, back from the city without a job, copied simple shelves and sold them on Taobao. His neighbours did the same, and a village that recycled plastic became a furniture town.", "es": "Sun Han, de vuelta de la ciudad sin trabajo, copió unas repisas sencillas y las vendió en Taobao. Sus vecinos hicieron lo mismo, y una aldea que reciclaba plástico se volvió un pueblo de muebles." },
+          "details": { "en": "By 2022 Alibaba's researchers had counted over 7,700 such villages, each living from one thing: guitars, fancy dress, flowers, coffins for Japan. Grandparents pack, daughters-in-law answer customers until midnight, young people come home from the coast. The other side is that everybody sells the same at lower and lower prices, sawdust is in the air, and the platform makes the rules and takes its cut. On 11 November, Singles' Day, the lorries wait in line. Many sellers now spend the evening talking to a camera, in live sales that can go on for six hours.", "es": "Hacia 2022, los investigadores de Alibaba habían contado más de 7700 aldeas así, cada una dedicada a una cosa: guitarras, disfraces, flores, ataúdes para Japón. Los abuelos empacan, las nueras contestan a los clientes hasta la medianoche, los jóvenes vuelven de la costa. La otra cara es que todos venden lo mismo cada vez más barato, hay aserrín en el aire, y la plataforma pone las reglas y cobra su parte. El 11 de noviembre, el Día del Soltero, los camiones hacen fila. Muchos vendedores pasan ahora la noche hablándole a una cámara, en ventas en vivo que pueden durar seis horas." },
+          "facts": [
+            {
+              "label": { "en": "Made of", "es": "Hecho de" },
+              "value": { "en": "Flat-pack shelves of pine and board", "es": "Repisas para armar, de pino y tablero" }
+            },
+            { "label": {"en": "Made by", "es": "Quién lo hace"}, "value": {"en": "Village families", "es": "Familias de la aldea"} }
+          ],
+          "wiki": { "en": "Taobao village", "es": "" }
+        },
+        {
+          "id": "upi-qr-code",
+          "name": { "en": "A square on the vegetable cart", "es": "Un cuadradito en el carro de verduras" },
+          "at": [72.8777, 19.076],
+          "cat": "shop",
+          "icon": "🔳",
+          "type": "invention",
+          "date": "2016-04-11",
+          "place": { "en": "Mumbai, India", "es": "Bombay, India" },
+          "country": "IND",
+          "text": { "en": "India's public payment system, UPI, moves money from phone to phone at once and free. A small speaker on the cart calls out the sum. In October 2026 it carried over 25 billion payments.", "es": "El sistema público de pagos de la India, UPI, pasa dinero de teléfono a teléfono al instante y gratis. Un parlante en el carro anuncia la suma. En octubre de 2026 hizo más de 25 000 millones de pagos." },
+          "details": { "en": "A tea seller needs no card machine: a printed code costs nothing and the voice box tells her, over the noise, that she has been paid. The sudden withdrawal of large banknotes in November 2016 pushed people to it, after weeks of queues and hardship. Two foreign-owned apps, PhonePe and Google Pay, handle most of the payments, and fraud by false requests is common. Brazil's Pix, run by the central bank since 2020, did the same there within two years: street sellers and even people asking for alms show a code. Whoever has no smartphone is left on the outside.", "es": "Una vendedora de té no necesita máquina de tarjetas: el código impreso no cuesta nada, y la voz le avisa, por encima del ruido, que le pagaron. El retiro repentino de los billetes grandes, en noviembre de 2016, empujó a la gente hacia él, después de semanas de filas y penurias. Dos aplicaciones de dueños extranjeros, PhonePe y Google Pay, manejan la mayoría de los pagos, y son comunes los fraudes con pedidos falsos. El Pix de Brasil, del banco central y vigente desde 2020, logró lo mismo allí en dos años: vendedores callejeros y hasta quienes piden limosna muestran un código. Quien no tiene teléfono inteligente queda afuera." },
+          "facts": [
+            {
+              "label": { "en": "Cost", "es": "Costo" },
+              "value": { "en": "Free for buyer and small seller", "es": "Gratis para comprador y pequeño vendedor" }
+            }
+          ],
+          "wiki": { "en": "Unified Payments Interface", "es": "" }
+        },
+        {
+          "id": "amazon-jfk8",
+          "name": { "en": "The warehouse that voted", "es": "El depósito que votó" },
+          "at": [-74.187, 40.619],
+          "cat": "shop",
+          "icon": "🗳️",
+          "type": "event",
+          "date": "2022-04-01",
+          "place": { "en": "Staten Island, New York, USA", "es": "Staten Island, Nueva York, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Workers at an Amazon warehouse of some 8,000 people voted for a union, the first at the company in the US. Chris Smalls had been dismissed in 2020 after a protest over Covid safety.", "es": "Los trabajadores de un depósito de Amazon con unas 8000 personas votaron tener sindicato, el primero de la empresa en Estados Unidos. A Chris Smalls lo habían despedido en 2020 tras una protesta por el covid." },
+          "details": { "en": "Smalls, Derrick Palmer and others had set up a tent at the bus stop, with food, music and bonfires, and won by 2,654 votes to 2,131. The company contested the result for years. In April 2026 the US labour board ordered it to negotiate, and by the middle of that year there was still no contract. In 2024 the union joined the Teamsters. Pickers there may handle hundreds of items an hour; injury rates in Amazon's US warehouses have been above the average of the trade in most years, by the company's own reports to the government, which it says are improving. More than a million robots now work beside its people.", "es": "Smalls, Derrick Palmer y otros habían puesto una carpa en la parada del autobús, con comida, música y fogatas, y ganaron por 2654 votos a 2131. La empresa impugnó el resultado durante años. En abril de 2026 la junta laboral de Estados Unidos le ordenó negociar, y a mediados de ese año todavía no había convenio. En 2024, el sindicato se unió a los Teamsters. Allí, una persona puede manejar cientos de artículos por hora; en la mayoría de los años, los depósitos de Amazon en Estados Unidos han tenido más lesiones que el promedio del rubro, según los datos que la propia empresa entrega al gobierno y que, dice, están mejorando. Más de un millón de robots trabajan hoy junto a su gente." },
+          "wiki": { "en": "Amazon Labor Union", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "2026",
+      "title": { "en": "The street is still a shop", "es": "La calle sigue siendo una tienda" },
+      "text": { "en": "After thousands of years, tens of millions of people still sell from a mat, a cart or a tray. In some countries they win rights and a place; in others the police still come and take the scales.", "es": "Después de miles de años, decenas de millones de personas todavía venden sobre una manta, un carro o una bandeja. En algunos países ganan derechos y un lugar; en otros, la policía todavía les quita la balanza." },
+      "details": { "en": "The figures are larger than people think. India alone has some 16.5 million street vendors and market traders, by a study of 2024 that covered twelve countries; in Dakar they made up about half of all people at work, and in nine of the twelve most street vendors were women. They feed the city cheaply, close to home, in the amounts that people can afford that day. They also pay for it in fines, bribes, rain and hours without a toilet. Laws in India and court rulings from Colombia to South Africa say that a city may order its pavements but not simply sweep people off them. Meanwhile the big stores are the ones that are closing. Village shops are bought by the villagers, as in Rochdale. A market does what a screen cannot: one can smell the melon, argue about it, be told how the seller's daughter did in her exams, and come away with a little extra.", "es": "Las cifras son mayores de lo que se cree. Solo la India tiene unos 16,5 millones de vendedores de calle y de mercado, según un estudio de 2024 sobre doce países; en Dakar eran cerca de la mitad de toda la gente que trabaja, y en nueve de los doce la mayoría de quienes venden en la calle eran mujeres. Dan de comer a la ciudad barato, cerca de casa y en la cantidad que cada uno puede pagar ese día. También lo pagan con multas, coimas, lluvia y horas sin baño. Leyes de la India y fallos de tribunales, de Colombia a Sudáfrica, dicen que una ciudad puede ordenar sus veredas, pero no barrer sin más a la gente. Mientras tanto, las que cierran son las grandes tiendas. Hay pueblos que compran su propia tienda, como en Rochdale. Un mercado hace lo que una pantalla no puede: oler el melón, discutirlo, enterarse de cómo le fue a la hija de la vendedora en los exámenes y llevarse un poquito de más." },
+      "camera": { "lon": 0, "lat": 6, "zoom": 1 },
+      "control": { "mpesa": null },
+      "places": [
+        {
+          "id": "mohamed-bouazizi",
+          "name": { "en": "Mohamed Bouazizi's cart", "es": "El carro de Mohamed Bouazizi" },
+          "at": [9.4849, 35.0382],
+          "cat": "person",
+          "icon": "🍎",
+          "type": "person",
+          "date": "2010-12-17",
+          "life": ["1984-03-29", "2011-01-04"],
+          "place": { "en": "Sidi Bouzid, Tunisia", "es": "Sidi Bouzid, Túnez" },
+          "country": "TUN",
+          "text": { "en": "He sold fruit to keep his mother, brothers and sisters. On 17 December 2010 inspectors took his scales once more, and nobody would hear his complaint. His desperate protest set off the Arab Spring.", "es": "Vendía fruta para mantener a su madre y sus hermanos. El 17 de diciembre de 2010, los inspectores le quitaron otra vez la balanza y nadie quiso oír su queja. Su protesta desesperada encendió la Primavera Árabe." },
+          "details": { "en": "He was 26 and had worked since he was a child. He set himself on fire outside the governor's office and died on 4 January 2011; ten days later President Ben Ali, in power for 23 years, fled the country. Whether an inspector had slapped him is disputed, and she was cleared in court. What nobody disputed was the rest: the fines, the bribes, the shrug. An economist who asked the families of other traders who had done the same across the region heard the same wish again and again: to be left to buy and sell in peace.", "es": "Tenía 26 años y trabajaba desde niño. Se prendió fuego frente a la oficina del gobernador y murió el 4 de enero de 2011; diez días después, el presidente Ben Ali, con 23 años en el poder, huyó del país. Se discute si una inspectora le había dado una bofetada, y la justicia la absolvió. Lo que nadie discutió fue lo demás: las multas, las coimas, el encogerse de hombros. Un economista que habló con las familias de otros comerciantes que habían hecho lo mismo en la región oyó una y otra vez el mismo deseo: que los dejaran comprar y vender en paz." },
+          "wiki": { "en": "Mohamed Bouazizi", "es": "Mohamed Bouazizi" }
+        },
+        {
+          "id": "india-street-vendors-act",
+          "name": { "en": "A law for street vendors", "es": "Una ley para vendedores callejeros" },
+          "at": [72.589, 23.0236],
+          "cat": "shop",
+          "icon": "📜",
+          "type": "work",
+          "date": "2014",
+          "place": { "en": "Manek Chowk, Ahmedabad, India", "es": "Manek Chowk, Ahmedabad, India" },
+          "country": "IND",
+          "text": { "en": "After decades of pressure by vendors and by SEWA, the union of self-employed women, India's Act of 2014 gave them certificates, a say on town committees, and protection from sudden eviction.", "es": "Tras décadas de presión de los vendedores y de SEWA, el sindicato de mujeres que trabajan por su cuenta, la ley india de 2014 les dio certificados, voz en comités municipales y protección contra el desalojo repentino." },
+          "details": { "en": "SEWA was begun in Ahmedabad in 1972 by Ela Bhatt with head-loaders and women who sold old clothes. In the 1980s it went to the Supreme Court for the vegetable sellers of Manek Chowk, a square that is a market for jewellers by day and for food by night. In law, vendors must hold 40% of the seats on each town's committee, a third of them women. In practice many cities have been slow, and evictions go on with bulldozers. The vendors know the text by now, and hold it up when the van arrives.", "es": "SEWA nació en Ahmedabad en 1972, con Ela Bhatt, cargadoras y mujeres que vendían ropa vieja. En los años ochenta fue a la Corte Suprema por las verduleras de Manek Chowk, una plaza que de día es mercado de joyeros y de noche, de comida. Según la ley, los vendedores deben tener el 40 % de los puestos en el comité de cada ciudad, y un tercio de ellos, mujeres. En la práctica, muchas ciudades han ido despacio, y los desalojos siguen, con topadoras. Los vendedores ya conocen el texto, y lo levantan en alto cuando llega el camión." },
+          "facts": [
+            {
+              "label": { "en": "Made by", "es": "Quién lo hace" },
+              "value": { "en": "Vendors' unions, over some forty years", "es": "Sindicatos de vendedores, en unos cuarenta años" }
+            }
+          ],
+          "wiki": { "en": "Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act, 2014", "es": "" }
+        },
+        {
+          "id": "feria-16-de-julio",
+          "name": { "en": "The 16 de Julio fair", "es": "La Feria 16 de Julio" },
+          "at": [-68.172, -16.493],
+          "cat": "shop",
+          "icon": "🧺",
+          "type": "place",
+          "date": "1970",
+          "place": { "en": "El Alto, Bolivia", "es": "El Alto, Bolivia" },
+          "country": "BOL",
+          "text": { "en": "On Thursdays and Sundays the streets of El Alto fill with thousands of stalls: cars, llamas' wool, used trousers, tools, phones, herbs. It is among the largest street markets in Latin America.", "es": "Los jueves y domingos, las calles de El Alto se llenan de miles de puestos: autos, lana de llama, pantalones usados, herramientas, teléfonos, hierbas. Es uno de los mayores mercados callejeros de América Latina." },
+          "details": { "en": "Aymara families run it through associations: each stall holder pays dues, sweeps her metres, marches when called and keeps her place only by turning up. The skill is old. For centuries highland people here have moved goods between the ice and the valleys, by llama once and by lorry and cargo container now, some buying straight from factories in China. Many sellers are known as caseras, and the buyer, too, is a casera or casero: the word is for two people who expect to see each other again. From the red line of the cable car you can look down on the whole of it.", "es": "La llevan familias aymaras por medio de asociaciones: cada puestera paga su cuota, barre sus metros, marcha cuando la llaman y conserva el lugar solo si aparece. El saber es antiguo. Durante siglos, la gente del altiplano ha movido mercancías entre el hielo y los valles, antes en llama y ahora en camión y contenedor, y algunos compran directamente a fábricas de China. A la vendedora le dicen casera, y ella llama casera o casero al cliente: la palabra es para dos personas que esperan volver a verse. Desde la línea roja del teleférico se la ve entera." },
+          "facts": [
+            {
+              "label": { "en": "Used for", "es": "Se usa para" },
+              "value": { "en": "Anything, new, old or for parts", "es": "Cualquier cosa, nueva, vieja o para repuesto" }
+            },
+            {
+              "label": { "en": "Made by", "es": "Quién lo hace" },
+              "value": { "en": "Mostly Aymara families in associations", "es": "Sobre todo familias aymaras en asociaciones" }
+            }
+          ],
+          "wiki": { "en": "El Alto", "es": "El Alto" }
+        },
+        {
+          "id": "community-village-shop",
+          "name": { "en": "The village that bought its shop", "es": "El pueblo que compró su tienda" },
+          "at": [-1.764, 52.012],
+          "cat": "shop",
+          "icon": "🏡",
+          "type": "institution",
+          "date": "2008",
+          "place": { "en": "Blockley, England", "es": "Blockley, Inglaterra" },
+          "country": "GBR",
+          "text": { "en": "Rather than live without a shop, people in Blockley raised the money and opened their own. Some 400 villages in Britain have done the same, with a few paid staff and many volunteers.", "es": "Para no quedarse sin tienda, los vecinos de Blockley juntaron el dinero y abrieron la suya. Unos 400 pueblos británicos han hecho lo mismo, con unos pocos empleados y muchos voluntarios." },
+          "wiki": { "en": "Community shop", "es": "" }
+        }
+      ]
+    }
+  ],
+  "outcome": { "en": "Shops have moved from the mat to the vault, the palace, the shed and the telephone, and each time somebody promised an end to cheating, queues and closing time. The old needs stayed the same: a fair weight, a price one can trust, a little credit, and a person to complain to. That is why the market on the square, with its noise and its regulars, has outlived nearly everything that was going to replace it.", "es": "La tienda pasó de la estera a la bóveda, al palacio, al galpón y al teléfono, y cada vez alguien prometió el fin de las trampas, las filas y la hora de cierre. Las necesidades de siempre siguieron iguales: un peso justo, un precio en el que se pueda confiar, un poco de crédito y alguien a quien reclamarle. Por eso el mercado de la plaza, con su ruido y sus clientes de siempre, ha sobrevivido a casi todo lo que iba a reemplazarlo." },
+  "sources": [
+    {
+      "title": "A. Brooks et al.: Long-distance stone transport and pigment use in the earliest Middle Stone Age (Science, 2018)",
+      "url": "https://doi.org/10.1126/science.aao2646"
+    },
+    { "title": "C. Humphrey: Barter and Economic Disintegration (Man, 1985)", "url": "https://doi.org/10.2307/2802221" },
+    { "title": "UNESCO: Neolithic Site of Çatalhöyük", "url": "https://whc.unesco.org/en/list/1405" },
+    {
+      "title": "UNESCO Memory of the World: The Old Assyrian Merchant Archives of Kültepe",
+      "url": "https://www.unesco.org/en/memory-world"
+    },
+    {
+      "title": "British Museum: tablet with the complaint to Ea-nasir (1953,0411.71)",
+      "url": "https://www.britishmuseum.org/collection/object/W_1953-0411-71"
+    },
+    { "title": "American School of Classical Studies at Athens: Athenian Agora Excavations", "url": "https://agora.ascsa.net/" },
+    { "title": "UNESCO: Provins, Town of Medieval Fairs", "url": "https://whc.unesco.org/en/list/873" },
+    { "title": "UNESCO: Tabriz Historic Bazaar Complex", "url": "https://whc.unesco.org/en/list/1346" },
+    { "title": "UNESCO: Ancient City of Aleppo", "url": "https://whc.unesco.org/en/list/21" },
+    {
+      "title": "Bernal Díaz del Castillo: Memoirs, chapter XCII (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/files/32474/32474-h/32474-h.htm"
+    },
+    { "title": "Mitsui Group: the history of Mitsui and Echigoya", "url": "https://www.mitsui.com/jp/en/company/outline/history/" },
+    { "title": "UNESCO: Humberstone and Santa Laura Saltpeter Works", "url": "https://whc.unesco.org/en/list/1178" },
+    { "title": "International Cooperative Alliance: Facts and figures", "url": "https://ica.coop/en/cooperatives/facts-and-figures" },
+    { "title": "M. B. Miller: The Bon Marché (Princeton University Press)", "url": "https://press.princeton.edu/" },
+    { "title": "G. Clark: Onions Are My Husband (University of Chicago Press)", "url": "https://press.uchicago.edu/" },
+    { "title": "International Civil Rights Center and Museum, Greensboro", "url": "https://www.sitinmovement.org/" },
+    { "title": "GS1: the history of the barcode", "url": "https://www.gs1.org/about/history" },
+    {
+      "title": "T. Suri, W. Jack: The long-run poverty and gender impacts of mobile money (Science, 2016)",
+      "url": "https://doi.org/10.1126/science.aah5309"
+    },
+    {
+      "title": "GSMA: Mobile money accounted for 2 trillion dollars in transactions in 2025 (2026)",
+      "url": "https://www.gsma.com/newsroom/press-release/mobile-money-accounted-for-2-trillion-in-transactions-in-2025-doubling-since-2021-as-active-accounts-continue-to-grow/"
+    },
+    {
+      "title": "eMarketer: Ecommerce to account for more than 20% of worldwide retail sales (2025)",
+      "url": "https://www.emarketer.com/content/ecommerce-account-more-than-20--of-worldwide-retail-sales-despite-slowdown"
+    },
+    {
+      "title": "WIEGO Statistical Brief 40: Street vendors and market traders in 12 countries (2024)",
+      "url": "https://www.wiego.org/research-library-publications/street-vendors-and-market-traders-in-12-countries-a-statistical-profile-wiego-statistical-brief-no-40/"
+    },
+    { "title": "Plunkett UK: community-owned shops", "url": "https://plunkett.co.uk/" }
+  ]
+}

@@ -1152,7 +1152,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   await page.waitForTimeout(1500);
   const opened = await page.evaluate(() => ({ mode: window.atlas.app.mode, card: !!document.querySelector('.country-card:not([hidden])') }));
   // Any collection the Where quiz draws from.
-  check(['eras', 'food', 'structures', 'people', 'life', 'games', 'sports', 'breeds', 'journeys', 'beliefs', 'writing', 'plagues', 'disasters', 'music', 'art', 'inventions', 'heritage'].includes(opened.mode) && opened.card, `"See it in the story" opens the story at the item (${opened.mode})`);
+  check(['eras', 'food', 'structures', 'living', 'people', 'life', 'games', 'sports', 'breeds', 'journeys', 'beliefs', 'writing', 'plagues', 'disasters', 'music', 'art', 'inventions', 'heritage'].includes(opened.mode) && opened.card, `"See it in the story" opens the story at the item (${opened.mode})`);
   // A city tour: Hagia Sophia (Great structures), then the siege of 717 (Wars), both over Istanbul.
   await menu('Guided tours');
   await page.evaluate(() => document.querySelector('[data-tour="Istanbul through time"]').click());
@@ -2310,7 +2310,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   }
   await page.evaluate(() => window.atlas.play.pin.next());
   const pd = await info('pin');
-  check(pinPanel.packs === 16 && pinPanel.back && !pinMap.names && pinMap.game && pinMap.card && tapped.pin && r1.results?.[0]?.km < 400 && /\d+ km/.test(pinCard) && pd.done && pd.done.score > 20000 && pd.done.stars === 3 && pd.done.badges.includes('play-sharp'),
+  check(pinPanel.packs === 17 && pinPanel.back && !pinMap.names && pinMap.game && pinMap.card && tapped.pin && r1.results?.[0]?.km < 400 && /\d+ km/.test(pinCard) && pd.done && pd.done.score > 20000 && pd.done.stars === 3 && pd.done.badges.includes('play-sharp'),
     `Pin it: ${pinPanel.packs} packs; names hidden; a tap on ${p0.place[0]} lands ${Math.round(r1.results?.[0]?.km)} km off; five rounds ${pd.done?.score} ${'★'.repeat(pd.done?.stars ?? 0)}; badges ${pd.done?.badges.join(', ')}`);
   await page.evaluate(() => window.atlas.play.pin.start({ pack: 'heritage', hard: true }));
   await page.waitForTimeout(600);
@@ -11828,6 +11828,198 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     `en español: ${es.map((x) => x?.label).join(', ')}; auf Deutsch: ${de.map((x) => x?.label).join(', ')} (${deText.slice(0, 120)})`);
   check(!errors.length, `no page errors in the search for filters, stories and former countries${errors.length ? ': ' + errors.join(' | ') : ''}`);
   await ctx.close();
+}
+
+// 98. Homes, streets and daily life (v0.92.0, twenty stories since v0.93.0), on a phone. Its tile in Time travel lists every story, each with a line on
+// what it tells; "Drains, sewers and toilets" opens at its first step, moves to the Indus drains, and a marker opens its card.
+// The last step colours the countries where people still go without. The tour "Under the city" starts at Mohenjo-daro. The
+// search finds a story by an everyday word and a step by its subject. In Spanish the names and texts are Spanish.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=0,30,1.4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const picker = async (name) => {
+    await page.tap('[data-dock="explore"]'); await wait(250); await page.tap('.menu [data-menu="time"]'); await wait(300);
+    await F((name) => [...document.querySelectorAll('.mode-card')].find((c) => c.textContent.includes(name))?.click(), name);
+    await page.waitForSelector('.war-card', { timeout: 15000 }).catch(() => {});
+  };
+  const state = () => F(() => { const m = window.atlas.time.stories.living; return { mode: window.atlas.app.mode, story: m.story?.id ?? '', step: m.i ?? m.step, bar: document.querySelector('.warbar .wb-title')?.textContent ?? '', items: m.c?.items?.length ?? 0 }; });
+
+  await picker('Homes, streets and daily life');
+  const list = await F(() => ({ cards: [...document.querySelectorAll('.war-card')].map((c) => [c.dataset.war, c.innerText.replace(/\s+/g, ' ').length]), intro: document.querySelector('.war-list')?.innerText.slice(0, 200) ?? '' }));
+  const idx = await F(() => fetch('data/living/index.json').then((r) => r.json()).then((j) => (j.conflicts ?? j.stories).map((s) => s.id)));
+  const FIRST = ['houses-through-time', 'homes-of-the-world', 'what-we-build-with', 'living-in-the-sky', 'streets-and-roads', 'the-shape-of-cities', 'water-to-every-home', 'drains-and-toilets',
+    'rubbish', 'light-at-night', 'warm-and-cool', 'kitchens-and-keeping-food', 'washing-and-bathing', 'beds-and-furniture', 'what-we-wear', 'getting-around-town', 'shops-and-markets', 'childhood-and-school', 'fire-and-safety', 'farewell-to-the-dead'];
+  const missing = FIRST.filter((id) => !list.cards.some((c) => c[0] === id));
+  check(!missing.length && list.cards.length === idx.length && list.cards.every((c) => c[1] > 60), `Homes, streets and daily life: ${list.cards.length} stories, each with what it tells${missing.length ? ` (missing ${missing.join(', ')})` : ''}`);
+
+  await F(() => document.querySelector('.war-card[data-war="drains-and-toilets"]')?.click());
+  await page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {});
+  await wait(1500);
+  const s0 = await state();
+  await F(() => { const m = window.atlas.time.stories.living; m.pause(); m.go(1, { user: true }); });
+  await wait(2500);
+  const s1 = await state();
+  const at = await F(() => { const m = window.atlas.time.stories.living, it = m.c.items.find((x) => x.id === 'mohenjo-daro-drains'); return window.atlas.app.renderer.view.project(it.at[0], it.at[1]); });
+  if (at) await page.touchscreen.tap(at[0], at[1]);
+  await wait(900);
+  const card = await F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  check(s0.mode === 'living' && s0.story === 'drains-and-toilets' && s0.items > 40 && s1.bar !== s0.bar && /Mohenjo-daro/.test(card), `its first step "${s0.bar}", then "${s1.bar}", and a marker's card: ${card.slice(0, 110)}`);
+  await F(() => { const m = window.atlas.time.stories.living; window.atlas.shell.card.hide(); m.go(m.c.steps.length - 1, { user: true }); });
+  await wait(2500);
+  const last = await F(() => { const m = window.atlas.time.stories.living, st = m.c.steps.at(-1); return { bar: document.querySelector('.warbar .wb-title')?.textContent ?? '', areas: Object.values(st.control ?? {}).flat().length, legend: document.querySelector('.legend, .war-legend, .wb-legend')?.innerText ?? '' }; });
+  check(/toilet/i.test(last.bar) && last.areas > 0, `the last step, today: "${last.bar}", with its countries coloured`);
+  await F(() => document.querySelector('.warbar .wb-exit')?.click());
+  await wait(1200);
+
+  // The tour.
+  await F(() => window.atlas.learn.openTours());
+  const hasTour = await page.waitForSelector('[data-tour="Under the city"]', { timeout: 8000, state: 'attached' }).then(() => true).catch(() => false);
+  if (hasTour) await F(() => document.querySelector('[data-tour="Under the city"]').click());
+  await page.waitForSelector('.learn-card:not([hidden]) .tour-tools', { timeout: 30000 }).catch(() => {});
+  await wait(3500);
+  const tour = await F(() => { const v = window.atlas.app.renderer.view; return { mode: window.atlas.app.mode, lon: v.lon, lat: v.lat, n: document.querySelector('.learn-card .tour-tools')?.textContent ?? '', bar: document.querySelector('.wb-title')?.textContent ?? '' }; });
+  check(hasTour && tour.mode === 'living' && Math.abs(tour.lon - 68.14) < 0.5 && Math.abs(tour.lat - 27.33) < 0.5 && /1\/10/.test(tour.n), `the tour "Under the city" starts at Mohenjo-daro (${tour.bar})`);
+  await F(() => document.querySelector('.learn-card [aria-label="Close"]')?.click());
+  await wait(800);
+
+  // v0.93.0: the tour of a day starts in London's East End, and "Saying goodbye to the dead" opens a step and its card.
+  await F(() => window.atlas.learn.openTours());
+  const hasDay = await page.waitForSelector('[data-tour="An ordinary day"]', { timeout: 8000, state: 'attached' }).then(() => true).catch(() => false);
+  if (hasDay) await F(() => document.querySelector('[data-tour="An ordinary day"]').click());
+  await page.waitForSelector('.learn-card:not([hidden]) .tour-tools', { timeout: 30000 }).catch(() => {});
+  await wait(3500);
+  const day = await F(() => { const v = window.atlas.app.renderer.view; return { mode: window.atlas.app.mode, lon: v.lon, lat: v.lat, n: document.querySelector('.learn-card .tour-tools')?.textContent ?? '', bar: document.querySelector('.wb-title')?.textContent ?? '' }; });
+  check(hasDay && day.mode === 'living' && Math.abs(day.lon + 0.03) < 0.5 && Math.abs(day.lat - 51.51) < 0.5 && /1\/10/.test(day.n), `the tour "An ordinary day" starts in the East End of London (${day.bar})`);
+  await F(() => document.querySelector('.learn-card [aria-label="Close"]')?.click());
+  await wait(800);
+  await F(() => window.atlas.time.stories.living.open('farewell-to-the-dead', 9));
+  await wait(3500);
+  const dead = await F(() => { const m = window.atlas.time.stories.living, it = m.c?.items.find((x) => x.id === 'mixquic'); return { story: m.story?.id ?? '', bar: document.querySelector('.warbar .wb-title')?.textContent ?? '', at: it ? window.atlas.app.renderer.view.project(it.at[0], it.at[1]) : null }; });
+  if (dead.at) await page.touchscreen.tap(dead.at[0], dead.at[1]);
+  await wait(900);
+  const deadCard = await F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  check(/dead/i.test(dead.bar) && /Mixquic|P\u00e1tzcuaro|Mexico/.test(deadCard), `"${dead.bar}" and a marker's card: ${deadCard.slice(0, 100)}`);
+  await F(() => { window.atlas.shell.card.hide(); document.querySelector('.warbar .wb-exit')?.click(); });
+  await wait(1000);
+
+  // The search: a story by an everyday word, a step by its subject.
+  const find = async (text) => {
+    await F(() => { if (!window.atlas.shell.search.isOpen) window.atlas.shell.search.open(); });
+    await page.waitForFunction(() => { const s = window.atlas.shell.search; return s.places && s.loading.size === 0; }, null, { timeout: 60000 }).catch(() => {});
+    await page.fill('.search-field', text); await wait(300);
+    return F(() => [...document.querySelectorAll('.search-results .search-item')].map((b) => b.innerText.replace(/\s+/g, ' ').trim()).filter(Boolean).slice(0, 4));
+  };
+  const f1 = await find('sewers'), f2 = await find('qanat'), f3 = await find('drive on the left'), f4 = await find('apartment buildings');
+  const g1 = await find('hammock'), g2 = await find('first supermarket'), g3 = await find('Great Fire of London'), g4 = await find('funerals');
+  check(/hammock/i.test(g1.join('|')) && /first supermarket/i.test(g2.join('|')) && /Great Fire of London/.test(g3.join('|')) && /Saying goodbye to the dead/.test(g4.join('|')), `the search: "hammock" → ${g1[0]}; "first supermarket" → ${g2[0]}; "Great Fire of London" → ${g3[0]}; "funerals" → ${g4[0]}`);
+  check(/Drains, sewers and toilets/.test(f1.join('|')) && /[Qq]anat/.test(f2.join('|')) && /drive on the left/.test(f3.join('|')) && f4.length > 0, `the search: "sewers" → ${f1[0]}; "qanat" → ${f2[0]}; "drive on the left" → ${f3[0]}; "apartment buildings" → ${f4[0]}`);
+  check(!errors.length, `no page errors in Homes, streets and daily life${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+  const es = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=0,30,1.4&lang=es');
+  await es.page.evaluate(() => window.atlas.time.stories.living.open('drains-and-toilets', 0));
+  await es.page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {});
+  await es.page.waitForTimeout(1500);
+  const esBar = await es.page.evaluate(() => ({ title: document.querySelector('.warbar .wb-title')?.textContent ?? '', text: document.querySelector('.warbar')?.innerText.replace(/\s+/g, ' ').slice(0, 220) ?? '' }));
+  check(/desagües/i.test(esBar.text) && !es.errors.length, `en español: ${esBar.title}`);
+  await es.ctx.close();
+}
+
+// 99. Homes of the world and the services of a home (v0.94.0), on a phone. The list of Homes, streets and daily life has a
+// button for the map of homes: its legend counts them by material; the ger's card says what it is made of, who builds it
+// and what it answers, lights up its countries and opens its story, whose card leads back to the map; a problem and a past
+// date leave fewer homes; the search finds one by another name. The water, toilets and cooking figures say what they
+// mean, with their year. The quizzes Where is this home from? and What was this home built for?, Pin it's homes pack,
+// and the names in Spanish.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=0,30,1.4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const goTo = async (lon, lat, z) => { await F(([lon, lat, z]) => { const r = window.atlas.app.renderer; r.view.flyTo({ lon, lat, zoom: z }, 0); r.requestRender(); }, [lon, lat, z]); await wait(1200); };
+  const tapDot = async (id) => { const sp = await F((id) => { const l = window.atlas.app.instance('homes'), p = l?.state.crowd?.placed.find((d) => d.it.id === id), rect = window.atlas.app.renderer.canvasRect(); return p && { x: rect.left + p.x, y: rect.top + p.y }; }, id); if (sp) await page.touchscreen.tap(sp.x, sp.y); return !!sp; };
+  const card = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  const closeCard = () => F(() => window.atlas.shell.card.hide());
+  const ready = (id, ms = 30000) => page.waitForFunction((id) => { const l = window.atlas.app.instance(id); return l?.ready || l?.error; }, id, { timeout: ms }).catch(() => {});
+  const legend = (id) => F((id) => { const l = window.atlas.app.instance(id); return l ? { error: l.error ?? l.state.error ?? null, ...l.def.legend(l) } : null; }, id);
+  const count = (lg) => Number(/^(\d+)/.exec(lg?.title ?? '')?.[1] ?? 0);
+
+  await page.tap('[data-dock="explore"]'); await wait(250); await page.tap('.menu [data-menu="time"]'); await wait(300);
+  await F(() => [...document.querySelectorAll('.mode-card')].find((c) => /Homes, streets and daily life/.test(c.textContent))?.click());
+  await page.waitForSelector('.war-card', { timeout: 15000 }).catch(() => {});
+  const buttons = await F(() => [...document.querySelectorAll('.war-list [data-filter]')].map((b) => b.dataset.filter));
+  await F(() => document.querySelector('[data-filter="homes"]')?.click());
+  await ready('homes');
+  await wait(800);
+  const homes = await F(() => fetch('data/homes/homes.json').then((r) => r.json()).then((j) => j.homes));
+  const l0 = await legend('homes');
+  check(buttons.join() === 'homes,fact-water_safe_pct,fact-toilet_safe_pct,fact-clean_cooking_pct' && !l0?.error && /^\d+ kinds of home$/.test(l0?.title ?? '') && count(l0) === homes.length && homes.length >= 280 && l0.items.length >= 9,
+    `Homes of the world: ${l0?.title}; ${l0?.items.map((i) => i.label).join(', ')}`);
+  const ger = homes.find((x) => x.id === 'ger');
+  await goTo(ger.at[0], ger.at[1], 6);
+  await tapDot('ger');
+  await wait(800);
+  const c1 = await card();
+  check(/Ger/.test(c1) && ['Whose home', 'Known since', 'Walls', 'Roof', 'Its answer to', 'Built in', 'How it is built:', 'Living in it:', 'Now:'].every((x) => c1.includes(x)) && /Mongolia/.test(c1) && /Open its story/.test(c1), `the ger's card: ${c1.slice(0, 260)}…`);
+  await F(() => [...document.querySelectorAll('.country-card:not([hidden]) button')].find((b) => /Open its story/.test(b.textContent))?.click());
+  await page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {});
+  await wait(2500);
+  const st = await F(() => { const m = window.atlas.time.stories.living, it = m.c?.items.find((x) => x.id === 'ger'); return { mode: window.atlas.app.mode, story: m.story?.id ?? '', bar: document.querySelector('.warbar .wb-title')?.textContent ?? '', at: it ? window.atlas.app.renderer.view.project(it.at[0], it.at[1]) : null }; });
+  if (st.at) await page.touchscreen.tap(st.at[0], st.at[1]);
+  await wait(900);
+  const c2 = await card();
+  await F(() => [...document.querySelectorAll('.country-card:not([hidden]) button')].find((b) => /On the Homes of the world map/.test(b.textContent))?.click());
+  await wait(3000);
+  const back = await F(() => ({ mode: window.atlas.app.mode, sel: window.atlas.app.instance('homes')?.state.sel ?? null }));
+  check(st.mode === 'living' && st.story === 'homes-of-the-world' && /On the Homes of the world map/.test(c2) && back.mode !== 'living' && back.sel === 'ger', `its story ("${st.bar}") and back to the map from its card there (${back.sel})`);
+  await closeCard();
+  await F(() => window.atlas.app.setOption('homes', 'answers', 'quake'));
+  await wait(500);
+  const l1 = await legend('homes');
+  await F(() => { window.atlas.app.setOption('homes', 'answers', 'all'); window.atlas.then.set(1500); });
+  await wait(1200);
+  const l2 = await legend('homes');
+  await F(() => window.atlas.then.set(null));
+  await wait(600);
+  const quake = homes.filter((x) => x.a.includes('quake')).length;
+  check(count(l1) === quake && quake > 15 && / by 1500$/.test(l2?.title ?? '') && count(l2) > 60 && count(l2) < homes.length, `for earthquakes ${count(l1)}; at 1500 ${l2?.title}`);
+  await F(() => { if (!window.atlas.shell.search.isOpen) window.atlas.shell.search.open(); });
+  await page.waitForFunction(() => { const s = window.atlas.shell.search; return s.places && s.loading.size === 0; }, null, { timeout: 60000 }).catch(() => {});
+  const find = async (text) => { await page.fill('.search-field', text); await wait(400); return F(() => [...document.querySelectorAll('.search-results .search-item')].map((b) => b.innerText.replace(/\s+/g, ' ').trim()).filter(Boolean).slice(0, 5)); };
+  const f1 = await find('yurt'), f2 = await find('traditional houses'), f3 = await find('drinking water');
+  check(/Ger\b/.test(f1.join('|')) && /Homes of the world/.test(f2.join('|')) && /[Ss]afe drinking water/.test(f3.join('|')), `the search: "yurt" → ${f1.slice(0, 2).join(' / ')}; "traditional houses" → ${f2[0]}; "drinking water" → ${f3[0]}`);
+  await F(() => { window.atlas.shell.search.close?.(); window.atlas.app.deactivate('homes'); });
+
+  // The six figures: each says what it means, with its year and countries.
+  const facts = [];
+  for (const k of ['water_safe_pct', 'water_basic_pct', 'toilet_safe_pct', 'toilet_basic_pct', 'no_toilet_pct', 'clean_cooking_pct']) {
+    await F((id) => window.atlas.app.activate(id), `fact-${k}`);
+    await ready(`fact-${k}`);
+    facts.push(await F((id) => { const l = window.atlas.app.instance(id); return l ? [l.def.name.en, l.def.desc.en, l.error ?? ''] : ['', '', 'none']; }, `fact-${k}`));
+    await F((id) => window.atlas.app.deactivate(id), `fact-${k}`);
+  }
+  check(facts.every(([n, d, e]) => n && /^Share of people .*\(20\d\d\)$/.test(d) && !e), `water, toilets and cooking: ${facts.map((x) => x[0]).join(', ')}`);
+
+  for (const kind of ['homefrom', 'homewhy']) {
+    await F((k) => window.atlas.learn.startQuiz(k, 'world'), kind);
+    await page.waitForSelector('.learn-card:not([hidden]) .quiz-opt', { timeout: 30000 }).catch(() => {});
+    const q = await F(() => ({ head: document.querySelector('.learn-card .tool-head')?.textContent ?? '', q: document.querySelector('.learn-card .quiz-q')?.textContent ?? '', item: document.querySelector('.learn-card .quiz-item')?.textContent ?? '', opts: [...document.querySelectorAll('.learn-card .quiz-opt')].map((b) => b.textContent) }));
+    await F(() => document.querySelector('.learn-card .quiz-opt')?.click());
+    await wait(400);
+    const fb = await F(() => document.querySelector('.learn-card .quiz-fb')?.textContent ?? '');
+    check(/1\/10/.test(q.head) && q.opts.length === 4 && new Set(q.opts).size === 4 && !!q.item && fb.length > 40, `quiz "${kind}": ${q.q} ${q.item} (${q.opts.join(' / ')}) → ${fb.slice(0, 90)}`);
+    await F(() => window.atlas.learn.stopQuiz?.());
+    await wait(300);
+  }
+  const pins = await F(() => fetch('data/play/pins.json').then((r) => r.json()).then((j) => (j.packs ?? j).homes?.length ?? 0));
+  check(pins >= 250, `Pin it has ${pins} homes`);
+  check(!errors.length, `no page errors in Homes of the world${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+  const es = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political,homes&c=103,47,5&lang=es');
+  await es.page.waitForFunction(() => window.atlas.app.instance('homes')?.ready, null, { timeout: 30000 }).catch(() => {});
+  await es.page.waitForTimeout(800);
+  const esl = await es.page.evaluate(() => { const l = window.atlas.app.instance('homes'); return l?.def.legend(l); });
+  check(/tipos de casa$/.test(esl?.title ?? '') && esl.items.some((i) => /^Madera/.test(i.label)) && !es.errors.length, `en español: ${esl?.title}, ${esl?.items.slice(0, 3).map((i) => i.label).join(', ')}`);
+  await es.ctx.close();
 }
 
 await browser.close();

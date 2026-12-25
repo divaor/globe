@@ -7,6 +7,7 @@ The time-travel collections share the story format of Wars and conquests:
 | Eras and ideas | `scripts/data/eras/` | where a movement happened: its cities, people, works, inventions and how the ideas spread |
 | Food through time | `scripts/data/food/` | where crops and animals were tamed, how foods travelled, where dishes were born |
 | Great structures | `scripts/data/structures/` | where and when great structures were built, by whom, why and how |
+| Homes, streets and daily life | `scripts/data/living/` | how ordinary things are made and used, then and now, all over the world: homes, building materials, flats, streets, city plans, water, drains and toilets; rubbish, light, heat, kitchens, washing, beds, clothes, transport, shops, school, fire and burial (see [Homes, streets and daily life](#homes-streets-and-daily-life) below) |
 | Peoples and civilizations | `scripts/data/people/` | human origins and migrations, and where civilizations rose and fell, with their capitals, works and what remains |
 | Life through time | `scripts/data/life/` | the story of life on the drifting continents: first life, fossils, extinctions, dinosaurs, mammals, the Ice Age, tamed animals, species then and now (see [Life through time](#life-through-time) below) |
 | Games of the world | `scripts/data/games/` | every Summer and Winter Olympics and every men's and women's World Cup, with the countries that took part, medals, champions and boycotts; the Tour de France and the great marathons (see [Games of the world](#games-of-the-world) below) |
@@ -136,6 +137,10 @@ across all of them.
   images: glasses, telescopes, microscopes, cameras, film), energy (power and energy), computing, home (everyday
   things), medicine, weapons (gunpowder and weapons), inventor (inventors), lab (workshops and labs), event (turning
   points).
+- **Homes, streets and daily life:** home, material (building materials), technique (ways of building), block (flats and
+  towers), settlement (towns and city plans), street, transport (getting around), water (water supply), drain (drains,
+  sewers and toilets), waste (rubbish), light, heat (warm and cool), kitchen, wash (washing and bathing), sleep (beds and
+  furniture), clothes, shop, school (childhood and school), safety (fire and safety), death (burying the dead), person, event.
 - **World Heritage:** monument (monuments and temples), city (historic towns), archaeology (ruins and archaeological
   sites), landscape (cultural landscapes), nature (natural sites), wildlife, threat (threats and damage: war, fire,
   floods, tourism, mining), rescue (rescue and rebuilding), person (people), institution (UNESCO and its partners:
@@ -570,6 +575,22 @@ before, and how they spread from one country to the next.
   Hedy Lamarr). Say "is credited with" when the sources do, and "perhaps" or "by tradition" for old claims.
 - **Items**: inventions, inventors, workshops and labs (Menlo Park, Bell Labs, CERN), patents and first
   demonstrations (events), and where an invention changed lives.
+
+## Homes, streets and daily life
+
+Folder `scripts/data/living/`, since v0.92.0. The heroes are ordinary things: a wall, a roof, a paving stone, a well, a
+drain. Great monuments belong in Great structures, and a single gadget in Inventions; here a story follows one part of
+daily life through time and around the world.
+
+- **Say how it was made:** `how` (materials, tools, who did the work, how long it took). On homes and kinds of building, the
+  same `facts` on every card, when known: "Walls", "Roof", "Floor", "Built by", "Lasts", "Answer to" (the cold, heat, wind,
+  floods, earthquakes or moving it solves); on streets "Surface", "Underneath", "Width".
+- **The whole world at once:** several answers to the same problem at the same time, on every inhabited continent. Living
+  peoples in the present tense, with the name they use for their house. Never "primitive"; a house still built is not ancient.
+- **Who did the work and who paid:** enslaved builders, brick-kiln children, the castes made to clean latrines, the women who
+  carry water, the neighbourhoods cleared for a boulevard or a motorway.
+- **Today is part of every story:** its last steps say how it is done now in different countries and who still lacks it, with
+  the year and source of every figure (WHO/UNICEF for water and toilets, UN-Habitat for housing).
 
 ## World Heritage
 
