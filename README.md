@@ -851,7 +851,8 @@ A backup made as Atlas Globe still opens.
     bargaining), clothes (hats, bare shoulders, hair, face veils, topless beaches), love and marriage (arranged marriages,
     cousins, several wives, living together, divorce, marrying before 18, marrying a foreigner), women, children and gender
     (same-sex couples, other genders, women who decide for themselves, children who work, smacking), and belief, power and
-    the law (saying you don't believe, mocking those in power, cannabis, and since v0.99.0 owning a gun).
+    the law (saying you don't believe, mocking those in power, cannabis, and since v0.99.0 owning a gun, with what each
+    country's law says since v0.99.1).
   - On the map (the filter **Customs of the world**, Culture): one subject at a time, from usual to against the law; stripes
     where the law forbids it but it is common or tolerated. A tap on a country says what people do there.
   - A page for every country, from the panel, the Customs button on its card or the travel guide's Customs tab: what to know
