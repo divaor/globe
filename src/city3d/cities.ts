@@ -13,10 +13,10 @@ export interface City3DDef {
   name: () => string;
   /** The part of the city that is modelled. */
   area: () => string;
-  /** The model: data/<file>.json (the plan) and data/<file>.bin (the meshes); of a city with a ground plan only (`bare`), none. */
+  /** The model: data/<file>.json (the plan) and data/<file>.bin (the meshes); of a city still being built (`bare`), the town's own. */
   file: string;
-  /** Only its ground plan so far (Phase 6): the walls cut off low, seen from the air; no light of its own, nobody in its streets,
-   * no walking about. */
+  /** Still being built (Phase 6): one file with the town, one with its rooms and one map for walkers, their light in their meshes;
+   * nobody in its streets yet, no sound, one day of the year. */
   bare?: boolean;
   /** Where the camera starts: the point looked at (x east, y north) and how far from it, east, up and south; how far that point may
    * go (west, south, east, north), and how far off the camera. Left out: as for Pompeii. */
@@ -104,7 +104,7 @@ export const CITIES_3D: City3DDef[] = [{
 }, {
   id: 'ostia',
   name: () => L('Ostia', 'Ostia'),
-  area: () => L('Rome’s port, with its blocks of flats, warehouses, temples and theatre, seen from the air. Walking through it comes next.', 'El puerto de Roma, con sus bloques de viviendas, almacenes, templos y teatro, visto desde el aire. Recorrerlo a pie llegará después.'),
+  area: () => L('Rome’s port, with its blocks of flats, warehouses, temples and theatre, to fly over or walk through. Its people and ships come next.', 'El puerto de Roma, con sus bloques de viviendas, almacenes, templos y teatro, para sobrevolarlo o recorrerlo a pie. Su gente y sus barcos llegarán después.'),
   file: 'city3d/ostia/city', town: 'city3d/ostia/city', bare: true,
   lat: 41.754074, lon: 12.288301,
   // Our choice of a time, for no one day is known: the theatre had just been enlarged, and most of the famous blocks stood.
@@ -112,6 +112,25 @@ export const CITIES_3D: City3DDef[] = [{
   then: () => L('about AD 200', 'hacia el 200 d. C.'),
   // From the south, over the sea: the town, the river's bend behind it.
   start: { at: [20, 0], off: [-420, 620, 820] }, reach: [-4600, -1300, 1600, 4200], farthest: 5200,
+  stands: {
+    forum: { at: [12, -14], look: [-25, 43], up: 0.08 }, // the square, the Capitolium at its end
+    capitolium: { at: [-17.9, 33.8], look: [3, 8] }, // its porch: the forum below
+    theatre: { at: [246.4, 179.3], look: [254.7, 214.4], up: -0.18 }, // among the seats: the stage
+    corporations: { at: [267.7, 247.6], look: [237.2, 299.3], up: -0.1 }, // the double walk with its mosaics
+    neptune: { at: [322, 290], look: [345, 262] }, // the yard for exercise
+    horrea: { at: [85.1, 128.6], look: [95, 165] }, hortensius: { at: [352, 150], look: [368, 120] }, // their yards
+    diana: { at: [38.4, 92], look: [40.1, 99], up: 0.02 }, // the yard: the three arches
+    bar: { at: [20, 59.4], look: [15.6, 61.3], up: -0.1 }, // before the counter
+    epagathiana: { at: [-104.3, 29.7], look: [-115.7, 33.5] }, // its yard
+    mithras: { at: [184.5, 184.3], look: [180.6, 191], up: -0.12 }, // between the benches: the seven arches
+    forumbaths: { at: [90.6, -30.4], look: [105.8, -11], up: 0.1 }, // the cold room
+    gardens: { at: [-299.6, -249], look: [-280, -230] },
+    palace: { at: [-508, -9], look: [-522, -14] }, // the end of the street that leads to it
+    mill: { at: [69, 122], look: [59, 114] }, // its front on the Via dei Molini
+    hercules: { at: [-151.5, -36], look: [-166, -29.5], up: 0.06 }, // the ground before it
+    romana: { at: [645, 380], look: [617, 367], up: 0.05 }, // outside the gate
+    marina: { at: [-229, -318], look: [-245, -360] }, tiber: { at: [545, 474], look: [600, 860] }, // the quay
+  },
 }];
 
 /** The tours' names (their stories are in tour-texts.ts, which comes with the 3D view). */
@@ -128,7 +147,7 @@ export class Cities3D {
     shell.onBack(() => { if (!this.view) return false; this.close(); return true; }, () => !!this.view);
     // The search: "Pompeii 3D", "walk through Pompeii", "Roman town in 3D".
     shell.search.extra.push((_q, score) => CITIES_3D.flatMap((c) => {
-      const words = [L('{0} in 3D', '{0} en 3D', c.name()), ...(c.bare ? [] : [L('Walk through {0}', 'Recorrer {0}', c.name())]), L('A Roman town in 3D', 'Una ciudad romana en 3D')];
+      const words = [L('{0} in 3D', '{0} en 3D', c.name()), L('Walk through {0}', 'Recorrer {0}', c.name()), L('A Roman town in 3D', 'Una ciudad romana en 3D')];
       const s = Math.max(...words.map(score));
       if (s <= 0) return [];
       return [{ kind: 'place' as const, lon: c.lon, lat: c.lat, label: L('{0} in 3D', '{0} en 3D', c.name()), sub: c.area(), icon: '🏛️', score: s + 8, tag: `🏛️ ${L('3D (preview)', '3D (avance)')}`, pick: () => void this.open(c.id) }];

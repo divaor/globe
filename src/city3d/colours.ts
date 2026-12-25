@@ -1170,6 +1170,9 @@ const colour34 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 }, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
+/** The dark of a room seen through its door from the street. */
+const colour36 = /*@__PURE__*/ Fn( () => vec3( .028, .022, .017 ), { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
+
 const colour35 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	const uv = vTuv;
@@ -1232,4 +1235,5 @@ export const COLOURS: Record<number, { then: any; now: any }> = {
   33: { then: colour33, now: colour33 },
   34: { then: colour34, now: colour34 },
   35: { then: colour35, now: colour35 },
+  36: { then: colour36, now: colour36 },
 };

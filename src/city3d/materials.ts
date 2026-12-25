@@ -28,7 +28,9 @@ export const MATS = ['plaster-out', 'plaster-in', 'ruin', 'roof', 'paving', 'sid
   // Phase 4, step 3: the painted room of the Villa of the Mysteries; the villas' floors.
   'frieze', 'mosaic',
   // Phase 5, step 2: the front of the water's house by the Vesuvius Gate.
-  'brick'] as const;
+  'brick',
+  // Phase 6, step 3 (Ostia): what stands in an open doorway till the room behind it is there, or while it is far off.
+  'dark'] as const;
 
 /** How sure we are, as colours for the "How sure are we?" view: survives, excavated and recorded, like other
  * buildings of the time, imagined. */

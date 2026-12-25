@@ -1311,7 +1311,7 @@ earlier builds, which had one date.
 
 **Not done:** downloading the city ahead for offline use. The apps carry all of it but four dates' light.
 
-## Phase 6: Ostia (steps 1 and 2, the ground plan and the buildings, are built)
+## Phase 6: Ostia (steps 1 to 3, the ground plan, the buildings and the street level, are built)
 
 **Decided** (2026-12-24): the second city is Ostia, Rome's port. Most of what was made for Pompeii carries over, and it brings
 what Pompeii hasn't got: brick apartment blocks of several storeys, big warehouses, a river front. Herculaneum would have
@@ -1401,7 +1401,7 @@ Some of this was only seen in search summaries, so look again before building on
 **Not in step 1:** storeys, roofs, rooms and trees; the lighthouse at Portus (only told in a card); the ground's real heights (the whole plain is
 drawn nearly flat; the laser survey isn't downloaded).
 
-### Step 2: the buildings (built 2026-12-24)
+### Step 2: the buildings (built 2026-12-24, on the website since then: PR #161)
 
 **What one sees.** About AD 200 the whole town stands within its wall, seen from the air: some 1,700 buildings with storeys, windows, roofs, yards
 and gardens. By hand, from what the excavators found: the Capitolium, the forum with its walks, the basilica, the curia, the temple of Roma and
@@ -1428,6 +1428,41 @@ Not tried on a phone.
 
 **Not in step 2:** walking, rooms and shops; people, ships, sound and lamps; a built quay at the water's edge (the bank is grass); the quarter
 across the river; trees along the roads; the lighthouse at Portus.
+
+### Step 3: streets, shops, rooms and walking (built 2026-12-24)
+
+**What one sees.** Walk works in Ostia, about AD 200 and today, and in Compare: along all the streets, out of the gates, down to the beach, along the
+river, and through 1,988 rooms behind open doors: 1,183 shops and bars (food, pots, oil, cloth, workshops), 529 stairs to the flats, the offices, stores and
+latrines. The streets have kerbs, pavements and basins; the river has a quay of beaten earth with a stone landing, bollards and cranes; the yards and gardens have
+grown trees, today the pines OpenStreetMap maps. Go to has 21 places and sets a walker down in 19 of them.
+
+**The places to go into,** by hand (`places.mjs`): the bar on the Via di Diana, the yard and ground floor of the House of Diana, the Warehouse of Epagathus, the
+theatre (its passages, two stairs to the seats, the stage), the Square of the Guilds with its 61 offices, the Forum Baths, the shrine of Mithras with the seven
+spheres. Their facts are from [ostia-antica.org](https://www.ostia-antica.org/): the [bar](https://www.ostia-antica.org/regio1/2/2-5.htm), the
+[House of Diana](https://www.ostia-antica.org/regio1/3/3-3.htm), [Epagathus](https://www.ostia-antica.org/regio1/8/8-3.htm), the
+[theatre](https://www.ostia-antica.org/regio2/7/7-2.htm), the [baths](https://www.ostia-antica.org/regio1/12/12-6.htm), the
+[shrine](https://www.ostia-antica.org/regio2/8/8-6.htm), the [Temple of Hercules](https://www.ostia-antica.org/regio1/15/15-5.htm).
+
+**The mosaics** (`mosaics.mjs`) are the app's own drawings after what is told of the real ones, not copies, and their cards say so. In office 2 most
+scholars read a guild of furriers, *corpus pellion(um)*; one older reading had another trade.
+
+**Known and made up.** What a shop sold is made up nearly everywhere: only its doorway on the street is known, and not always that. So are the
+quay's look, where most basins stood, the way in to the Temple of Hercules and the small square before the "Imperial Palace". The cards say it,
+room by room (`room-texts.mjs`, five languages, 53 kinds of rooms).
+
+**How it is made.** `rooms.mjs` draws a room behind each open door into a file of its own, loaded once the town is on the screen (a dark
+plane stands in the doorway until then and from afar); `quay.mjs` the river's bank and the basins; `plants.mjs` the trees; `walk.mjs` the walkers' map, with
+the core it now shares with Pompeii's (`../walkable.mjs`: Pompeii's maps came out the same to the byte). 742,000 triangles in the town and as
+many again in the rooms near by; 18 MB in all, which the phone apps read when Ostia is first opened. The list has `format` 3.
+
+**Speed,** on the desktop, once all views are prepared (45 s on the full tier, 8 s on the light one): 7 to 12 ms a frame on the full tier, 2 to 5 ms
+on the light tier. Not tried on a phone.
+
+**Mended on the way.** In step 2 the covered walks of the Square of the Guilds and of the Baths of Neptune were open on the wrong side. A tap on a
+room's wall now gives the room's card, on a counter's top its card and a walk up to it.
+
+**Not in step 3:** people, ships, carts, sound and lamps (the next step); the upper floors and what is up the stairs; the hot baths' pools to step into; the
+theatre's fourth stair, behind a fountain the map has; today's theatre, whose rebuilt seats OpenStreetMap doesn't map; the quarter across the river.
 
 ## Data and permission
 
