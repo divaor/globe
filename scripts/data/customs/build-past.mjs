@@ -16,7 +16,7 @@ let errors = 0, warnings = 0;
 const err = (w, m) => { errors++; console.error(`✗ ${w}: ${m}`); };
 const warn = (w, m) => { warnings++; if (lint) console.warn(`! ${w}: ${m}`); };
 const now = read(path.join(HERE, 'subjects.json')).subjects, mine = read(path.join(SRC, 'subjects.json'));
-const LEFT_OUT = ['cannabis', 'paper', 'tip'], subjects = [...now.filter((s) => !LEFT_OUT.includes(s.id)), ...mine.subjects], byId = new Map(subjects.map((s) => [s.id, s]));
+const LEFT_OUT = ['cannabis', 'gun', 'paper', 'tip'], subjects = [...now.filter((s) => !LEFT_OUT.includes(s.id)), ...mine.subjects], byId = new Map(subjects.map((s) => [s.id, s]));
 const profiles = new Map(fs.readdirSync(path.join(ROOT, 'scripts/data/lifepast/past')).filter((f) => f.endsWith('.json')).flatMap((f) => { const d = read(path.join(ROOT, 'scripts/data/lifepast/past', f)); return (Array.isArray(d) ? d : d.profiles ?? Object.values(d).find(Array.isArray) ?? []).map((p) => [p.id, p]); }));
 
 function text(w, v, max, what, stop = true) {

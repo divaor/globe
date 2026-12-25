@@ -846,12 +846,12 @@ A backup made as Atlas Globe still opens.
     people, at the Time machine's date. Followers before about 1850 are estimates, and the panel says how sure they are.
 - **Customs of the world (Explore → Customs of the world, v0.95.0):** what is usual, accepted, frowned upon or against
   the law today, country by country.
-  - 33 subjects in six themes, for 201 countries: at home and at the table (shoes indoors, eating with your hand, the left
+  - 34 subjects in six themes, for 201 countries: at home and at the table (shoes indoors, eating with your hand, the left
     hand, alcohol, pork, dogs, toilet paper), meeting people (greetings, kisses, handshakes between men and women, tips,
     bargaining), clothes (hats, bare shoulders, hair, face veils, topless beaches), love and marriage (arranged marriages,
     cousins, several wives, living together, divorce, marrying before 18, marrying a foreigner), women, children and gender
     (same-sex couples, other genders, women who decide for themselves, children who work, smacking), and belief, power and
-    the law (saying you don't believe, mocking those in power, cannabis).
+    the law (saying you don't believe, mocking those in power, cannabis, and since v0.99.0 owning a gun).
   - On the map (the filter **Customs of the world**, Culture): one subject at a time, from usual to against the law; stripes
     where the law forbids it but it is common or tolerated. A tap on a country says what people do there.
   - A page for every country, from the panel, the Customs button on its card or the travel guide's Customs tab: what to know

@@ -94,4 +94,7 @@ export const SUBJECTS: Subject[] = [
   { id: 'cannabis', theme: 'belief', icon: '🌿', name: { en: 'Smoking cannabis', es: 'Fumar cannabis' },
     what: { en: 'An adult smoking cannabis at home, not as medicine.', es: 'Un adulto que fuma cannabis en su casa, no como medicina.' },
     levels: { u: { en: 'Legal and on sale', es: 'Legal y a la venta' }, a: { en: 'Allowed or not punished, but not sold freely', es: 'Permitido o sin castigo, pero no se vende libremente' }, f: { en: 'Against the law, with a fine', es: 'Prohibido, con una multa' }, x: { en: 'Against the law, with prison possible', es: 'Prohibido, con posible cárcel' } } },
+  { id: 'gun', theme: 'belief', icon: '🎯', name: { en: 'Owning a gun', es: 'Tener un arma de fuego' },
+    what: { en: 'An adult who is not in the police or the army owning a gun, to hunt, for sport or for protection.', es: 'Un adulto que no es policía ni militar y tiene un arma de fuego, para cazar, por deporte o para protegerse.' },
+    levels: { u: { en: 'Allowed, and many people have one', es: 'Permitido, y mucha gente tiene arma' }, a: { en: 'Allowed with a permit, and some people have one', es: 'Permitido con licencia, y algunas personas tienen arma' }, f: { en: 'Only with a permit, and few people have one', es: 'Solo con licencia, y pocas personas tienen arma' }, x: { en: 'Against the law for almost everyone', es: 'Prohibido para casi todos' } } },
 ];

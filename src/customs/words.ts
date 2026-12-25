@@ -35,4 +35,5 @@ export const WORDS: Record<string, string> = {
   faith: 'atheism|atheists|apostasy|blasphemy|leaving a religion|ateísmo|ateos|apostasía|blasfemia|apostasia|blasfêmia|athéisme|blasphème|Atheismus|Gotteslästerung',
   ruler: 'lèse-majesté|insulting the king|insulting the president|satire|free speech|lesa majestad|insultar al rey|sátira|libertad de expresión|lesa-majestade|liberté d’expression|Majestätsbeleidigung|Meinungsfreiheit',
   cannabis: 'cannabis|marijuana|weed|marihuana|maconha|hierba|Hanf|legal weed|cannabis légal|legalización',
+  gun: 'guns|gun laws|gun control|firearms|weapons|right to bear arms|rifles|armas|tenencia de armas|control de armas|armas de fogo|porte de armas|armes à feu|port d’arme|permis de port d’arme|Waffen|Waffenrecht|Waffenschein|Waffenbesitz',
 };
