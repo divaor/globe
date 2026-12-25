@@ -24,6 +24,7 @@ import compiled_politics as CP     # noqa: E402
 import compiled_symbols as CS      # noqa: E402
 import factbook as fb              # noqa: E402
 import religion as REL             # noqa: E402
+import services                    # noqa: E402
 
 SRC = os.path.abspath(sys.argv[1])
 OUT = os.path.abspath(sys.argv[2]) if len(sys.argv) > 2 else os.path.normpath(
@@ -1469,6 +1470,7 @@ countries = {
     'fields': FIELDS,
     'data': data,
 }
+countries = services.merge(countries)   # water, toilets and cooking (services.py), after the phones
 os.makedirs(OUT, exist_ok=True)
 with open(os.path.join(OUT, 'countries.json'), 'w', encoding='utf-8') as fh:
     json.dump(countries, fh, ensure_ascii=False, separators=(',', ':'))

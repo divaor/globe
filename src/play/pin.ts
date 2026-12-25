@@ -16,7 +16,7 @@ import { saveRun, loadRun, endRun } from './runs';
 import { recordGame, dayKey, type Badge } from '../learn/progress';
 import { L, type PlayHost, type HostGame } from './host';
 
-export type Pack = 'mixed' | 'capitals' | 'heritage' | 'structures' | 'battles' | 'dishes' | 'inventions' | 'museums' | 'masterpieces' | 'animals' | 'trees' | 'sports' | 'dogs' | 'horses' | 'farm' | 'pets';
+export type Pack = 'mixed' | 'capitals' | 'heritage' | 'structures' | 'battles' | 'dishes' | 'inventions' | 'museums' | 'masterpieces' | 'animals' | 'trees' | 'sports' | 'dogs' | 'horses' | 'farm' | 'pets' | 'homes';
 export const PACKS: [Pack, { en: string; es: string }][] = [
   ['mixed', { en: 'A bit of everything', es: 'Un poco de todo' }], ['capitals', { en: 'Capitals', es: 'Capitales' }],
   ['heritage', { en: 'World Heritage', es: 'Patrimonio de la Humanidad' }], ['structures', { en: 'Great structures', es: 'Grandes construcciones' }],
@@ -30,6 +30,7 @@ export const PACKS: [Pack, { en: string; es: string }][] = [
   ['horses', { en: 'Horses, donkeys, camels and llamas: where each breed began', es: 'Caballos, burros, camellos y llamas: dónde empezó cada raza' }],
   ['farm', { en: 'Farm animals: where each breed began', es: 'Animales de granja: dónde empezó cada raza' }],
   ['pets', { en: 'Pets: where each breed began', es: 'Mascotas: dónde empezó cada raza' }],
+  ['homes', { en: 'Homes of the world', es: 'Casas del mundo' }],
 ];
 /** [name, nombre, lon, lat, icon, note, nota] */
 type Place = [string, string, number, number, string, string, string];

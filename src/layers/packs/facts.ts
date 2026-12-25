@@ -12,6 +12,9 @@ import type { App } from '../../app/app';
 import type { Shell } from '../../ui/shell';
 import type { CategoryId, I18nText, InfoRow, LayerDef, LayerHit, LayerInstance, RenderCtx } from '../types';
 
+/** Of the figures that say what they mean (water, toilets, cooking: factsCurated.ts). */
+const LATEST = { en: 'The latest figure of each country, from 2019 on; most are of the year shown.', es: 'El dato más reciente de cada país, desde 2019; la mayoría son del año indicado.' };
+
 interface Field {
   label_en: string; label_es: string; group: string; type: 'number' | 'category' | 'list' | 'boolean' | 'text';
   unit?: string; unit_es?: string; year?: number; scale?: 'linear' | 'log'; higherIs?: 'good' | 'bad' | 'neutral';
@@ -63,9 +66,9 @@ function fieldLayerDef(key: string, f: Field): LayerDef | null {
     id: `fact-${key}`, category: c.cat ?? GROUP_CAT[f.group] ?? 'fun', icon: c.icon ?? '📊',
     name: { en: f.label_en, es: f.label_es },
     // In a language read from files the description is written when it is shown, from the translated name and unit.
-    desc: { get en() { return fileLang() ? `${nm(f.label_en)}${f.year ? ` (${f.year})` : ''}${f.unit ? ` · ${nm(f.unit)}` : ''}` : `${f.label_en}${f.year ? ` (${f.year})` : ''}.${f.unit ? ` In ${f.unit}.` : ''}`; }, es: `${f.label_es}${f.year ? ` (${f.year})` : ''}.${f.unit_es ?? f.unit ? ` En ${f.unit_es ?? f.unit}.` : ''}` },
+    desc: c.desc ? { get en() { return `${nm(c.desc!.en)}${f.year ? ` (${f.year})` : ''}`; }, es: `${c.desc.es}${f.year ? ` (${f.year})` : ''}` } : { get en() { return fileLang() ? `${nm(f.label_en)}${f.year ? ` (${f.year})` : ''}${f.unit ? ` · ${nm(f.unit)}` : ''}` : `${f.label_en}${f.year ? ` (${f.year})` : ''}.${f.unit ? ` In ${f.unit}.` : ''}`; }, es: `${f.label_es}${f.year ? ` (${f.year})` : ''}.${f.unit_es ?? f.unit ? ` En ${f.unit_es ?? f.unit}.` : ''}` },
     keywords: `${key.replace(/_/g, ' ')} ${c.keywords ?? ''}`, credit: credit(f),
-    note: f.note ? { en: f.note, es: f.note } : undefined,
+    note: c.desc ? LATEST : f.note ? { en: f.note, es: f.note } : undefined,
   };
   if (f.type === 'number') {
     const unit = { en: f.unit ?? '', es: f.unit_es ?? f.unit ?? '' };

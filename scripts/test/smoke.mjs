@@ -2310,7 +2310,7 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   }
   await page.evaluate(() => window.atlas.play.pin.next());
   const pd = await info('pin');
-  check(pinPanel.packs === 16 && pinPanel.back && !pinMap.names && pinMap.game && pinMap.card && tapped.pin && r1.results?.[0]?.km < 400 && /\d+ km/.test(pinCard) && pd.done && pd.done.score > 20000 && pd.done.stars === 3 && pd.done.badges.includes('play-sharp'),
+  check(pinPanel.packs === 17 && pinPanel.back && !pinMap.names && pinMap.game && pinMap.card && tapped.pin && r1.results?.[0]?.km < 400 && /\d+ km/.test(pinCard) && pd.done && pd.done.score > 20000 && pd.done.stars === 3 && pd.done.badges.includes('play-sharp'),
     `Pin it: ${pinPanel.packs} packs; names hidden; a tap on ${p0.place[0]} lands ${Math.round(r1.results?.[0]?.km)} km off; five rounds ${pd.done?.score} ${'★'.repeat(pd.done?.stars ?? 0)}; badges ${pd.done?.badges.join(', ')}`);
   await page.evaluate(() => window.atlas.play.pin.start({ pack: 'heritage', hard: true }));
   await page.waitForTimeout(600);
@@ -11907,6 +11907,103 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await es.page.waitForTimeout(1500);
   const esBar = await es.page.evaluate(() => ({ title: document.querySelector('.warbar .wb-title')?.textContent ?? '', text: document.querySelector('.warbar')?.innerText.replace(/\s+/g, ' ').slice(0, 220) ?? '' }));
   check(/desagües/i.test(esBar.text) && !es.errors.length, `en español: ${esBar.title}`);
+  await es.ctx.close();
+}
+
+// 99. Homes of the world and the services of a home (v0.94.0), on a phone. The list of Homes, streets and daily life has a
+// button for the map of homes: its legend counts them by material; the ger's card says what it is made of, who builds it
+// and what it answers, lights up its countries and opens its story, whose card leads back to the map; a problem and a past
+// date leave fewer homes; the search finds one by another name. The water, toilets and cooking figures say what they
+// mean, with their year. The quizzes Where is this home from? and What was this home built for?, Pin it's homes pack,
+// and the names in Spanish.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=0,30,1.4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const goTo = async (lon, lat, z) => { await F(([lon, lat, z]) => { const r = window.atlas.app.renderer; r.view.flyTo({ lon, lat, zoom: z }, 0); r.requestRender(); }, [lon, lat, z]); await wait(1200); };
+  const tapDot = async (id) => { const sp = await F((id) => { const l = window.atlas.app.instance('homes'), p = l?.state.crowd?.placed.find((d) => d.it.id === id), rect = window.atlas.app.renderer.canvasRect(); return p && { x: rect.left + p.x, y: rect.top + p.y }; }, id); if (sp) await page.touchscreen.tap(sp.x, sp.y); return !!sp; };
+  const card = () => F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  const closeCard = () => F(() => window.atlas.shell.card.hide());
+  const ready = (id, ms = 30000) => page.waitForFunction((id) => { const l = window.atlas.app.instance(id); return l?.ready || l?.error; }, id, { timeout: ms }).catch(() => {});
+  const legend = (id) => F((id) => { const l = window.atlas.app.instance(id); return l ? { error: l.error ?? l.state.error ?? null, ...l.def.legend(l) } : null; }, id);
+  const count = (lg) => Number(/^(\d+)/.exec(lg?.title ?? '')?.[1] ?? 0);
+
+  await page.tap('[data-dock="explore"]'); await wait(250); await page.tap('.menu [data-menu="time"]'); await wait(300);
+  await F(() => [...document.querySelectorAll('.mode-card')].find((c) => /Homes, streets and daily life/.test(c.textContent))?.click());
+  await page.waitForSelector('.war-card', { timeout: 15000 }).catch(() => {});
+  const buttons = await F(() => [...document.querySelectorAll('.war-list [data-filter]')].map((b) => b.dataset.filter));
+  await F(() => document.querySelector('[data-filter="homes"]')?.click());
+  await ready('homes');
+  await wait(800);
+  const homes = await F(() => fetch('data/homes/homes.json').then((r) => r.json()).then((j) => j.homes));
+  const l0 = await legend('homes');
+  check(buttons.join() === 'homes,fact-water_safe_pct,fact-toilet_safe_pct,fact-clean_cooking_pct' && !l0?.error && /^\d+ kinds of home$/.test(l0?.title ?? '') && count(l0) === homes.length && homes.length >= 280 && l0.items.length >= 9,
+    `Homes of the world: ${l0?.title}; ${l0?.items.map((i) => i.label).join(', ')}`);
+  const ger = homes.find((x) => x.id === 'ger');
+  await goTo(ger.at[0], ger.at[1], 6);
+  await tapDot('ger');
+  await wait(800);
+  const c1 = await card();
+  check(/Ger/.test(c1) && ['Whose home', 'Known since', 'Walls', 'Roof', 'Its answer to', 'Built in', 'How it is built:', 'Living in it:', 'Now:'].every((x) => c1.includes(x)) && /Mongolia/.test(c1) && /Open its story/.test(c1), `the ger's card: ${c1.slice(0, 260)}…`);
+  await F(() => [...document.querySelectorAll('.country-card:not([hidden]) button')].find((b) => /Open its story/.test(b.textContent))?.click());
+  await page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {});
+  await wait(2500);
+  const st = await F(() => { const m = window.atlas.time.stories.living, it = m.c?.items.find((x) => x.id === 'ger'); return { mode: window.atlas.app.mode, story: m.story?.id ?? '', bar: document.querySelector('.warbar .wb-title')?.textContent ?? '', at: it ? window.atlas.app.renderer.view.project(it.at[0], it.at[1]) : null }; });
+  if (st.at) await page.touchscreen.tap(st.at[0], st.at[1]);
+  await wait(900);
+  const c2 = await card();
+  await F(() => [...document.querySelectorAll('.country-card:not([hidden]) button')].find((b) => /On the Homes of the world map/.test(b.textContent))?.click());
+  await wait(3000);
+  const back = await F(() => ({ mode: window.atlas.app.mode, sel: window.atlas.app.instance('homes')?.state.sel ?? null }));
+  check(st.mode === 'living' && st.story === 'homes-of-the-world' && /On the Homes of the world map/.test(c2) && back.mode !== 'living' && back.sel === 'ger', `its story ("${st.bar}") and back to the map from its card there (${back.sel})`);
+  await closeCard();
+  await F(() => window.atlas.app.setOption('homes', 'answers', 'quake'));
+  await wait(500);
+  const l1 = await legend('homes');
+  await F(() => { window.atlas.app.setOption('homes', 'answers', 'all'); window.atlas.then.set(1500); });
+  await wait(1200);
+  const l2 = await legend('homes');
+  await F(() => window.atlas.then.set(null));
+  await wait(600);
+  const quake = homes.filter((x) => x.a.includes('quake')).length;
+  check(count(l1) === quake && quake > 15 && / by 1500$/.test(l2?.title ?? '') && count(l2) > 60 && count(l2) < homes.length, `for earthquakes ${count(l1)}; at 1500 ${l2?.title}`);
+  await F(() => { if (!window.atlas.shell.search.isOpen) window.atlas.shell.search.open(); });
+  await page.waitForFunction(() => { const s = window.atlas.shell.search; return s.places && s.loading.size === 0; }, null, { timeout: 60000 }).catch(() => {});
+  const find = async (text) => { await page.fill('.search-field', text); await wait(400); return F(() => [...document.querySelectorAll('.search-results .search-item')].map((b) => b.innerText.replace(/\s+/g, ' ').trim()).filter(Boolean).slice(0, 5)); };
+  const f1 = await find('yurt'), f2 = await find('traditional houses'), f3 = await find('drinking water');
+  check(/Ger\b/.test(f1.join('|')) && /Homes of the world/.test(f2.join('|')) && /[Ss]afe drinking water/.test(f3.join('|')), `the search: "yurt" → ${f1.slice(0, 2).join(' / ')}; "traditional houses" → ${f2[0]}; "drinking water" → ${f3[0]}`);
+  await F(() => { window.atlas.shell.search.close?.(); window.atlas.app.deactivate('homes'); });
+
+  // The six figures: each says what it means, with its year and countries.
+  const facts = [];
+  for (const k of ['water_safe_pct', 'water_basic_pct', 'toilet_safe_pct', 'toilet_basic_pct', 'no_toilet_pct', 'clean_cooking_pct']) {
+    await F((id) => window.atlas.app.activate(id), `fact-${k}`);
+    await ready(`fact-${k}`);
+    facts.push(await F((id) => { const l = window.atlas.app.instance(id); return l ? [l.def.name.en, l.def.desc.en, l.error ?? ''] : ['', '', 'none']; }, `fact-${k}`));
+    await F((id) => window.atlas.app.deactivate(id), `fact-${k}`);
+  }
+  check(facts.every(([n, d, e]) => n && /^Share of people .*\(20\d\d\)$/.test(d) && !e), `water, toilets and cooking: ${facts.map((x) => x[0]).join(', ')}`);
+
+  for (const kind of ['homefrom', 'homewhy']) {
+    await F((k) => window.atlas.learn.startQuiz(k, 'world'), kind);
+    await page.waitForSelector('.learn-card:not([hidden]) .quiz-opt', { timeout: 30000 }).catch(() => {});
+    const q = await F(() => ({ head: document.querySelector('.learn-card .tool-head')?.textContent ?? '', q: document.querySelector('.learn-card .quiz-q')?.textContent ?? '', item: document.querySelector('.learn-card .quiz-item')?.textContent ?? '', opts: [...document.querySelectorAll('.learn-card .quiz-opt')].map((b) => b.textContent) }));
+    await F(() => document.querySelector('.learn-card .quiz-opt')?.click());
+    await wait(400);
+    const fb = await F(() => document.querySelector('.learn-card .quiz-fb')?.textContent ?? '');
+    check(/1\/10/.test(q.head) && q.opts.length === 4 && new Set(q.opts).size === 4 && !!q.item && fb.length > 40, `quiz "${kind}": ${q.q} ${q.item} (${q.opts.join(' / ')}) → ${fb.slice(0, 90)}`);
+    await F(() => window.atlas.learn.stopQuiz?.());
+    await wait(300);
+  }
+  const pins = await F(() => fetch('data/play/pins.json').then((r) => r.json()).then((j) => (j.packs ?? j).homes?.length ?? 0));
+  check(pins >= 250, `Pin it has ${pins} homes`);
+  check(!errors.length, `no page errors in Homes of the world${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+  const es = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political,homes&c=103,47,5&lang=es');
+  await es.page.waitForFunction(() => window.atlas.app.instance('homes')?.ready, null, { timeout: 30000 }).catch(() => {});
+  await es.page.waitForTimeout(800);
+  const esl = await es.page.evaluate(() => { const l = window.atlas.app.instance('homes'); return l?.def.legend(l); });
+  check(/tipos de casa$/.test(esl?.title ?? '') && esl.items.some((i) => /^Madera/.test(i.label)) && !es.errors.length, `en español: ${esl?.title}, ${esl?.items.slice(0, 3).map((i) => i.label).join(', ')}`);
   await es.ctx.close();
 }
 

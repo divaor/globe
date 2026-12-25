@@ -71,6 +71,11 @@ packs.dogs = read('breeds-atlas/dog.json').breeds.filter((b) => b.wp >= 12 && b.
   packs.pets = [['cat', '🐈'], ['smallpet', '🐇'], ['bird', '🕊️'], ['fish', '🐟']].flatMap(([a, e]) => read(`breeds-atlas/${a}.json`).breeds.filter((b) => b.wp >= petMin[a] && b.s !== 'lost').map((b) => [b, pet[b.t] ?? e]))
     .map(([b, e]) => { const w = when(b); return place(b.n, b.at, e, [`${b.p[0]}, ${w[0]}`, `${b.p[1]}, ${w[1]}`]); });
 }
+// Homes of the world (v0.94.0): each kind of home still lived in, where it is typical, with whose it is and the place.
+{
+  const icon = { earth: '🟤', wood: '🪵', plant: '🌿', stone: '🪨', brick: '🧱', tent: '⛺', dug: '🕳️', snow: '❄️', concrete: '🏗️' };
+  packs.homes = read('homes/homes.json').homes.filter((h) => h.s !== 'past').map((h) => place(h.n, h.at, icon[h.m] ?? '🏡', [`${h.pe[0]}: ${h.p[0]}`, `${h.pe[1]}: ${h.p[1]}`]));
+}
 // Masterpieces (v0.27.0): the art guide's best-known works where they hang, with the museum and its city.
 {
   const a = read('artguide/collections.json'), g = read('guide/index.json');
