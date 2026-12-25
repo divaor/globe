@@ -49,11 +49,15 @@ if (args.has('--compat-0.58')) {
 }
 const achievements = buildAchievements(P);
 // Optional words left empty (a note with nothing to say) are dropped: the format refuses empty text.
+const PROSE = new Set(['text', 'details', 'summary', 'note', 'desc', 'q', 'caption', 'explain']);
 const OPTIONAL = new Set(['note', 'details', 'desc', 'summary', 'caption', 'quote', 'label', 'text']);
 const prune = (x) => {
   if (Array.isArray(x)) { x.forEach(prune); return; }
   if (!x || typeof x !== 'object') return;
-  for (const [k, v] of Object.entries(x)) { if (OPTIONAL.has(k) && typeof v === 'string' && !v.trim()) delete x[k]; else prune(v); }
+  for (const [k, v] of Object.entries(x)) {
+    if (typeof v === 'string' && PROSE.has(k)) x[k] = v.replace(/(?<!\.)([.!?])\.(?!\.)/g, '$1').replace(/ {2,}/g, ' ').trim();   // "Athens.." from joined sentences
+    if (OPTIONAL.has(k) && typeof x[k] === 'string' && !x[k].trim()) delete x[k]; else prune(v);
+  }
 };
 
 const version = JSON.parse(fs.readFileSync(path.join(HERE, 'version.json'), 'utf8')).version;
