@@ -54,6 +54,7 @@ import { DeepSea } from './ocean/deep';
 import { SkyAbove } from './air/sky';
 import { RocksBelow } from './geology/rocks';
 import { Religions } from './religions/panel';
+import { Customs } from './customs/panel';
 import { Legacies } from './legacy/legacy';
 import { shouldWelcome, showWelcome } from './ui/welcome';
 import { backGesture } from './ui/backnav';
@@ -116,6 +117,8 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   // Religions through history (v0.88.0): the world by religion at the Time machine's date, with a slider of its own.
   const religions = new Religions(app, shell, then, (id) => void time.stories.beliefs.open(id).catch(() => {}));
   then.quiet = () => app.ambient.on || religions.isOpen;
+  // Customs of the world (v0.95.0): what is usual, frowned upon or against the law, country by country.
+  const customs = new Customs(app, shell);
   // An asteroid passing close (v0.61.0): Tonight's sky closes and the space view shows the flyby round the Earth.
   tonight.onFlyby = (a) => around.flyby(a);
   // From the space view round the Earth (v0.62.0): all the asteroids passing close, in Tonight's sky.
@@ -229,6 +232,7 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   // Art and architecture (v0.27.0): its trails, and the guide's Art and Buildings tabs.
   const art = new ArtGuide(app, shell, guide);
   guide.art = art;
+  guide.customs = customs;
   // Lives on the map (v0.28.0): its list of lives, two lives side by side, and its links to the guides.
   const lives = new Lives(app, shell, time.stories.lives, guide, art);
   guide.lives = lives;
@@ -294,7 +298,7 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   attachLearn(addons, { app, shell, space, around, sky, orrery, time, today, learn, play });
   void addons.init();
   if (shared.get('addon')) setTimeout(() => void addonsPanel.fromLink(shared.get('addon')!), 600);
-  const atlas = { app, shell, time, then, tools, learn, personal, compare, terrain, terrain3d, city3d, space, orrery, sky, tonight, seasons, around, galaxy, elements, myData, addons, hop, play, guide, art, lives, wild, plants, inside, deep, air, rocks, religions, legacy, master, fill, onmap, today, reminders, i18n: { L, t, tx, nm }, outside: { fetch: outside, inatLoad, clientName } };
+  const atlas = { app, shell, time, then, customs, tools, learn, personal, compare, terrain, terrain3d, city3d, space, orrery, sky, tonight, seasons, around, galaxy, elements, myData, addons, hop, play, guide, art, lives, wild, plants, inside, deep, air, rocks, religions, legacy, master, fill, onmap, today, reminders, i18n: { L, t, tx, nm }, outside: { fetch: outside, inatLoad, clientName } };
   await Promise.all(Object.values(packs).map(async (load) => {
     try {
       const mod = (await load()) as { default?: (app: App, shell: Shell) => void | Promise<void> };
@@ -369,6 +373,9 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   // Religions through history: #religion=1, or a religion's page (#religion=islam).
   const rel = shared.get('religion');
   if (rel != null) setTimeout(() => void religions.open(/^[a-z-]{2,}$/.test(rel) ? rel : undefined), 450);
+  // Customs of the world: #customs=1, or a country's page (#customs=JPN).
+  const cus = shared.get('customs');
+  if (cus != null) setTimeout(() => void customs.open(/^[A-Z]{3}$/.test(cus) ? cus : undefined), 450);
   const skyAt = shared.get('sky'), galAt = shared.get('galaxy'), elAt = shared.get('element');
   if (skyAt != null) setTimeout(() => sky.open(skyAt && skyAt !== '1' ? { frame: 'celestial', target: skyAt } : {}), 400);
   else if (galAt != null) setTimeout(() => void galaxy.open(galAt && galAt !== '1' ? galAt : undefined), 400);

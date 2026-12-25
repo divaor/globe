@@ -727,7 +727,7 @@ html.mode-time.mode-story .zoombar { bottom: calc(var(--wb-h, 200px) + 96px + va
   .sheet-grip { display: block; width: 44px; height: 5px; border-radius: var(--r-xs); background: var(--line-strong); background-clip: content-box; padding: 8px 40px 6px; margin: 0 auto; box-sizing: content-box; cursor: ns-resize; touch-action: none; }
   .sheet-head { touch-action: none; }
   /* Panels that sit over the globe start lower, so the globe shows above them (the reader can drag them taller). */
-  .sheet[data-sheet='inside'], .sheet[data-sheet='deep'], .sheet[data-sheet='legacy'], .sheet[data-sheet='seasons'], .sheet[data-sheet='religions'] { height: 56vh; }
+  .sheet[data-sheet='inside'], .sheet[data-sheet='deep'], .sheet[data-sheet='legacy'], .sheet[data-sheet='seasons'], .sheet[data-sheet='religions'], .sheet[data-sheet='customs'] { height: 56vh; }
   /* The height the reader dragged it to (the grip), kept for each panel. */
   .sheet.sized { height: var(--sheet-h); max-height: none; }
   .country-card { left: 8px; right: 8px; top: auto; bottom: calc(80px + var(--safe-b)); width: auto; max-height: 52vh; z-index: 3; }
@@ -2336,3 +2336,22 @@ button.rel-row { cursor: pointer; }
   .c3d-touring .c3d-side { top: calc(122px + var(--safe-t)); }
   .c3d-split:not([hidden]) ~ .c3d-head .c3d-pre { display: none; }
 }
+/* Customs of the world (v0.95.0) */
+.customs { display: flex; flex-direction: column; gap: var(--sp-2); }
+.customs p { margin: 0; line-height: 1.5; }
+.customs-title { margin: 0; font-size: var(--fs-xl); font-weight: var(--fw-bold); }
+.customs-list { display: flex; flex-direction: column; gap: 6px; }
+.customs-row { display: flex; align-items: flex-start; gap: 10px; width: 100%; padding: 9px 11px; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--chip); color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.customs-row > svg { flex: none; margin-top: 2px; color: var(--muted); }
+.customs-ic { flex: none; width: 24px; text-align: center; font-size: var(--fs-lg); line-height: 1.25; }
+.customs-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.customs-name { font-weight: var(--fw-semi); }
+.customs-level { display: flex; align-items: center; gap: 7px; font-size: var(--fs-sm); }
+.customs-level i { flex: none; width: 12px; height: 12px; border-radius: var(--r-xs); box-shadow: 0 0 0 1px var(--line); }
+.customs-note { font-size: var(--fs-sm); line-height: 1.45; color: var(--muted); }
+.customs-know { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.customs-know li { display: flex; gap: 10px; line-height: 1.45; }
+.customs-kind { font-size: var(--fs-xs); font-weight: 750; color: var(--muted); }
+.customs-know-law .customs-kind { color: var(--danger); }
+.customs-src summary { cursor: pointer; font-size: var(--fs-sm); font-weight: var(--fw-semi); padding: 4px 0; }
+.customs-src ul { margin: 6px 0 0; padding-left: 18px; }

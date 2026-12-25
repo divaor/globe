@@ -5,7 +5,7 @@ import {
   Luggage, Palette, PawPrint, Pickaxe, Waves, MonitorPlay, History, Orbit, Earth, CircleHelp, Compass, CalendarDays,
   Zap, Medal, Route, PaintBucket, MapPinned, Crosshair, Wind, Ruler, Scale, Scaling, ChartScatter, Upload, ImageDown, Monitor, Smartphone,
   Link, Settings, Info, Layers, Layers2, Globe, CalendarCheck, Telescope, GraduationCap, Gamepad2, Wrench, Share2, Bell, Sparkles,
-  BookHeart, Map as MapIcon, Mountain, Search, HardDriveDownload, Maximize, Landmark, Hourglass, MoonStar, Heart, Puzzle, Shapes,
+  BookHeart, HandHeart, Map as MapIcon, Mountain, Search, HardDriveDownload, Maximize, Landmark, Hourglass, MoonStar, Heart, Puzzle, Shapes,
   type IconNode,
 } from 'lucide';
 import { h, icon } from './dom';
@@ -39,6 +39,7 @@ export const FEATURES: Record<string, Feature> = {
   inside: { icon: Pickaxe, hue: 'explore' },
   deep: { icon: Waves, hue: 'explore' },
   air: { icon: Wind, hue: 'explore' },
+  customs: { icon: HandHeart, hue: 'explore' },
   ambient: { icon: MonitorPlay, hue: 'explore' },
   legacy: { icon: Landmark, hue: 'time' },
   deeptime: { icon: Hourglass, hue: 'time' },

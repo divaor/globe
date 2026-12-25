@@ -1,0 +1,558 @@
+{
+ "region": {"en": "Southern and Eastern Europe", "es": "Europa del sur y del este"},
+ "countries": {
+  "ALB": {
+   "v": {"shoes": "f", "hand": "f", "left": "a", "dog": "a", "paper": "u", "greeting": ["shake"], "kiss": "u", "mixed": "u", "affection": "a", "tip": "a", "haggle": "a", "hat": "f", "shoulders": "a", "beach": "f", "arranged": "f~"},
+   "notes": {
+    "shoes": {"en": "Shoes come off at the door, and the host brings slippers. Some hosts tell guests to keep them on; most guests take them off all the same.", "es": "Los zapatos se quitan en la puerta, y el anfitrión trae pantuflas. Algunos dicen que te los dejes; la mayoría de las visitas se los quita igual."},
+    "paper": {"en": "Old pipes block easily: use the bin beside the toilet when there is one. New hotels often allow flushing.", "es": "Las cañerías viejas se tapan con facilidad: usa el cesto junto al inodoro si lo hay. En hoteles nuevos suele poder tirarse al inodoro."},
+    "greeting": {"en": "A firm handshake, starting with the oldest person, and a question about the family.", "es": "Un apretón de manos firme, empezando por la persona mayor, y una pregunta por la familia."},
+    "tip": {"en": "People round up small bills. On a bigger one, about 10% is common.", "es": "Las cuentas pequeñas se redondean. En una más grande, es común dejar cerca del 10 %."},
+    "beach": {"en": "Seen now and then on tourist beaches in the south. Near families many people mind.", "es": "Se ve de vez en cuando en playas turísticas del sur. Cerca de familias, a mucha gente le molesta."},
+    "arranged": {"en": "Rare in Tirana and the cities. In some rural areas, above all in the north, families have more say in whom a daughter or a son marries.", "es": "Raro en Tirana y en las ciudades. En algunas zonas rurales, sobre todo del norte, la familia influye más en con quién se casa una hija o un hijo."}
+   },
+   "know": [
+    {"k": "law", "icon": "🌿", "en": "Drugs, cannabis included, bring long sentences: 5 to 10 years for possession and up to 15 for dealing.", "es": "Las drogas, incluido el cannabis, se castigan con condenas largas: de 5 a 10 años por tenerlas y hasta 15 por venderlas."},
+    {"k": "law", "icon": "🚬", "en": "Smoking has been banned in cafés, restaurants and other indoor public places since 2007, but the ban is seldom applied and ashtrays are common.", "es": "Desde 2007 está prohibido fumar en cafés, restaurantes y otros lugares públicos cerrados, pero la norma casi no se aplica y es común ver ceniceros."},
+    {"k": "dont", "icon": "🙂", "en": "Don't trust a nod. Many people wobble the head from side to side for yes and tilt it upwards for no. Listen for po, yes, and jo, no.", "es": "No te fíes de un gesto con la cabeza. Mucha gente la mueve de lado a lado para decir que sí y la echa hacia arriba para decir que no. Fíjate en po, sí, y jo, no."},
+    {"k": "do", "icon": "☕", "en": "Coffee is how people meet, and the one who invites pays. Accept a cup, and offer to pay for the next one.", "es": "La gente se reúne a tomar café, y paga quien invita. Acepta una taza y ofrécete a pagar la próxima."},
+    {"k": "odd", "icon": "🤝", "en": "Besa, a word of honour, binds the one who gives it. In the Second World War families invoked it when they hid Jewish refugees in their homes.", "es": "La besa, la palabra de honor, obliga a quien la da. En la Segunda Guerra Mundial, muchas familias la invocaron al esconder en sus casas a refugiados judíos."},
+    {"k": "odd", "icon": "🚶", "en": "Before dinner whole towns go out for the xhiro, an evening stroll along the main street, which is often closed to cars.", "es": "Antes de cenar, ciudades enteras salen al xhiro, un paseo por la calle principal, que a menudo se cierra a los autos."}
+   ],
+   "varies": {"en": "Muslims, Orthodox Christians, Catholics and Bektashi live side by side, and families often share each other's feasts. In mountain villages dress and visits are more formal than in Tirana or on the coast.", "es": "Musulmanes, ortodoxos, católicos y bektashíes viven lado a lado, y las familias suelen compartir las fiestas de los demás. En los pueblos de montaña, la ropa y las visitas son más formales que en Tirana o en la costa."}
+  },
+  "AND": {
+   "v": {"shoes": "a", "hand": "f", "left": "a", "dog": "u", "paper": "f", "greeting": ["shake"], "kiss": "u", "mixed": "u", "affection": "u", "tip": "a", "haggle": "f", "hat": "f", "shoulders": "u", "arranged": "f"},
+   "notes": {
+    "shoes": {"en": "Keeping them on is common. After skiing or walking in snow, take them off at the door.", "es": "Es común dejárselos puestos. Después de esquiar o caminar por la nieve, quítatelos en la puerta."},
+    "kiss": {"en": "Two kisses are usual between friends, women with women and women with men. Men shake hands or hug.", "es": "Entre amigos se acostumbran dos besos, entre mujeres y entre mujeres y hombres. Los hombres se dan la mano o un abrazo."},
+    "tip": {"en": "Service is often on the bill. If it is not, people leave some change or up to 10%.", "es": "El servicio suele estar en la cuenta. Si no está, la gente deja algo de cambio o hasta el 10 %."},
+    "haggle": {"en": "Prices are fixed, low taxes included: compare shops rather than ask for a discount.", "es": "Los precios son fijos y ya reflejan los impuestos bajos: compara tiendas en vez de pedir rebaja."}
+   },
+   "know": [
+    {"k": "law", "icon": "🍺", "en": "Drinking alcohol in the street is against the law.", "es": "Beber alcohol en la calle va contra la ley."},
+    {"k": "law", "icon": "🛃", "en": "Tobacco, alcohol and other goods are cheap, but there are limits on what you may take out. French and Spanish customs officers check cars at the border and fine.", "es": "El tabaco, el alcohol y otros productos son baratos, pero hay límites para sacarlos. Las aduanas de Francia y España revisan los autos en la frontera y multan."},
+    {"k": "law", "icon": "⚖️", "en": "Abortion is a crime in every case. At the end of 2026 parliament was looking at a bill to stop punishing the women; it would not make abortion legal.", "es": "El aborto es delito en todos los casos. A fines de 2026, el Parlamento estudiaba un proyecto para dejar de castigar a las mujeres, sin legalizarlo."},
+    {"k": "do", "icon": "🗣️", "en": "Say Bon dia. Catalan is the only official language, though nearly everyone also speaks Spanish, and many French or Portuguese.", "es": "Di Bon dia. El catalán es la única lengua oficial, aunque casi todos hablan también español, y muchos francés o portugués."},
+    {"k": "odd", "icon": "🤴", "en": "Two foreigners are heads of state together: the president of France and the bishop of Urgell, in Spain. It has been so, in one form or another, since 1278.", "es": "Dos extranjeros comparten la jefatura del Estado: quien preside Francia y el obispo de Urgell, en España. Es así, de una u otra forma, desde 1278."},
+    {"k": "odd", "icon": "🏔️", "en": "There is no airport, no railway and no army. Everyone arrives by road, and snow can close the French side.", "es": "No hay aeropuerto, ni tren, ni ejército. Todos llegan por carretera, y la nieve puede cerrar el lado francés."}
+   ],
+   "varies": {"en": "Fewer than half the residents are Andorran citizens; many others come from Spain, Portugal and France, and customs mix. In the ski season visitors outnumber the people who live here many times over.", "es": "Menos de la mitad de los residentes son ciudadanos andorranos; muchos otros vienen de España, Portugal y Francia, y las costumbres se mezclan. En la temporada de esquí hay muchos más visitantes que habitantes."}
+  },
+  "BIH": {
+   "v": {"shoes": "f", "hand": "f", "left": "a", "dog": "a", "paper": "a", "greeting": ["shake"], "kiss": "u", "mixed": "u", "affection": "a", "tip": "a", "haggle": "a", "hat": "f", "shoulders": "u", "arranged": "f"},
+   "notes": {
+    "shoes": {"en": "Shoes always come off, in homes and in many hostels. The host brings slippers.", "es": "Los zapatos se quitan siempre, en las casas y en muchos hostales. El anfitrión trae pantuflas."},
+    "greeting": {"en": "Stand up to shake hands, begin with the oldest person, and don't do it across the doorstep.", "es": "Ponte de pie para dar la mano, empieza por la persona mayor y no lo hagas a través del umbral."},
+    "kiss": {"en": "Friends kiss twice, or three times where the Serbian custom is followed.", "es": "Los amigos se dan dos besos, o tres donde se sigue la costumbre serbia."},
+    "mixed": {"en": "Usual. Some religious Muslims prefer not to touch someone of the other sex: wait for the hand, or greet with words.", "es": "Habitual. Algunos musulmanes practicantes prefieren no tocar a alguien del otro sexo: espera la mano, o saluda con palabras."},
+    "tip": {"en": "Small change, or a little more after a good meal. Nobody expects a fixed share.", "es": "Unas monedas, o algo más después de una buena comida. Nadie espera un porcentaje fijo."}
+   },
+   "know": [
+    {"k": "law", "icon": "🪪", "en": "Always carry your passport or a photo ID: the police and hotels can ask for it.", "es": "Lleva siempre el pasaporte o un documento con foto: la policía y los hoteles pueden pedirlo."},
+    {"k": "law", "icon": "🕊️", "en": "Since 2021 denying the genocide and other war crimes has been a crime, with up to five years in prison. The leaders of Republika Srpska reject that law.", "es": "Desde 2021, negar el genocidio y otros crímenes de guerra es delito, con hasta cinco años de prisión. Los dirigentes de la República Srpska rechazan esa ley."},
+    {"k": "dont", "icon": "💣", "en": "Keep to roads and marked paths in the hills. In January 2026 mines were suspected in about 1.5% of the country, behind red signs with a skull.", "es": "En los montes, no salgas de caminos y senderos señalados. En enero de 2026 se sospechaba que había minas en cerca del 1,5 % del país, tras letreros rojos con una calavera."},
+    {"k": "dont", "icon": "🤐", "en": "Don't open a conversation with the war of the 1990s, or guess which side someone was on. Many will tell you about it in their own time.", "es": "No empieces una charla por la guerra de los años noventa, ni adivines de qué lado estuvo alguien. Muchos te lo contarán cuando quieran."},
+    {"k": "do", "icon": "☕", "en": "Accept the coffee. It comes in a copper pot with a sugar cube, and is drunk slowly, for an hour or more. Rushing off is impolite.", "es": "Acepta el café. Llega en una jarrita de cobre con un terrón de azúcar y se toma despacio, durante una hora o más. Irse de prisa es descortés."},
+    {"k": "odd", "icon": "🗳️", "en": "Three presidents share the office, a Bosniak, a Croat and a Serb, and take turns in the chair every eight months.", "es": "Tres presidentes comparten el cargo, un bosníaco, un croata y un serbio, y se turnan al frente cada ocho meses."}
+   ],
+   "varies": {"en": "Bosniaks, Serbs and Croats keep different feasts: Bajram, Orthodox Christmas on 7 January and Catholic Christmas. In the south people say that they live in Herzegovina, not Bosnia.", "es": "Bosníacos, serbios y croatas celebran fiestas distintas: el Bajram, la Navidad ortodoxa el 7 de enero y la católica. En el sur, la gente dice que vive en Herzegovina, no en Bosnia."}
+  },
+  "ESP": {
+   "v": {"shoes": "u", "hand": "f", "left": "a", "dog": "u", "paper": "f", "greeting": ["kiss", "shake"], "kiss": "u", "mixed": "u", "affection": "u", "tip": "a", "haggle": "a", "hat": "f", "shoulders": "u", "beach": "a", "arranged": "f"},
+   "notes": {
+    "shoes": {"en": "Guests keep them on, and taking them off without being asked can surprise the host.", "es": "Las visitas se los dejan puestos, y quitárselos sin que te lo pidan puede sorprender al anfitrión."},
+    "greeting": {"en": "Two kisses between women and between a woman and a man, even at a first meeting among friends. Men, and everyone at work, shake hands.", "es": "Dos besos entre mujeres y entre una mujer y un hombre, aunque recién se conozcan entre amigos. Los hombres, y todos en el trabajo, se dan la mano."},
+    "tip": {"en": "Some coins for a coffee or a set lunch, 5 to 10% after a good dinner. Fewer than half usually tip.", "es": "Unas monedas por un café o un menú del día, del 5 al 10 % tras una buena cena. Menos de la mitad suele dejar propina."},
+    "haggle": {"en": "At flea markets such as the Rastro in Madrid, yes. At food markets and in shops prices are fixed.", "es": "En mercados de pulgas como el Rastro de Madrid, sí. En los mercados de alimentos y en las tiendas los precios son fijos."},
+    "beach": {"en": "Legal and common: in a 2019 survey almost half of women under 50 said that they had done it.", "es": "Es legal y común: en una encuesta de 2019, casi la mitad de las mujeres menores de 50 años dijo haberlo hecho."}
+   },
+   "know": [
+    {"k": "law", "icon": "🪪", "en": "You must identify yourself if the police ask, and they can take you to the station until they know who you are. Hotels record every guest's document.", "es": "Debes identificarte si la policía lo pide, y puede llevarte a la comisaría hasta saber quién eres. Los hoteles registran el documento de cada huésped."},
+    {"k": "law", "icon": "🩱", "en": "Many coastal cities fine people for walking in swimwear or bare-chested away from the beach: 120 to 300 euros in Barcelona, 300 to 750 in Málaga.", "es": "Muchas ciudades costeras multan a quien anda en traje de baño o con el torso desnudo lejos de la playa: de 120 a 300 euros en Barcelona, de 300 a 750 en Málaga."},
+    {"k": "law", "icon": "🍺", "en": "Drinking in the street is banned in many towns. In parts of Magaluf, Playa de Palma and Sant Antoni, shops may not sell alcohol from 9.30 pm to 8 am.", "es": "Beber en la calle está prohibido en muchas ciudades. En zonas de Magaluf, Playa de Palma y Sant Antoni, las tiendas no pueden vender alcohol de 21:30 a 8 h."},
+    {"k": "do", "icon": "🍽️", "en": "Lunch is from about 2 pm and dinner from 9 pm. Many kitchens close in between, but bars serve small dishes all day.", "es": "Se almuerza desde las 14 h y se cena desde las 21 h. Muchas cocinas cierran entre medio, pero los bares sirven tapas todo el día."},
+    {"k": "odd", "icon": "🍇", "en": "At midnight on New Year's Eve people eat twelve grapes, one with each stroke of the clock, for luck in each month.", "es": "A la medianoche de Año Nuevo se comen doce uvas, una con cada campanada, para tener suerte en cada mes."},
+    {"k": "odd", "icon": "📛", "en": "Everyone has two surnames, one from each parent, and women keep theirs when they marry. The couple choose which goes first for the children.", "es": "Todos llevan dos apellidos, uno de cada progenitor, y las mujeres conservan los suyos al casarse. La pareja elige cuál va primero en los hijos."}
+   ],
+   "varies": {"en": "Catalan, Basque and Galician are official in their regions, and a greeting in them is welcome. In the Basque Country people eat earlier than in Madrid or Andalusia; the Canary Islands run one hour behind.", "es": "El catalán, el euskera y el gallego son oficiales en sus regiones, y se agradece un saludo en ellos. En el País Vasco se come antes que en Madrid o Andalucía; en Canarias es una hora menos."}
+  },
+  "GRC": {
+   "v": {"shoes": "a", "hand": "f", "left": "a", "dog": "a", "paper": "u", "greeting": ["shake"], "kiss": "u", "mixed": "u", "affection": "a", "tip": "a", "haggle": "a", "hat": "f", "shoulders": "u", "beach": "a", "arranged": "f"},
+   "notes": {
+    "shoes": {"en": "Many hosts tell guests to keep their shoes on. In some homes, above all with small children, they come off. Ask at the door.", "es": "Muchos anfitriones dicen a las visitas que no se los quiten. En algunas casas, sobre todo con niños pequeños, quedan afuera. Pregunta en la puerta."},
+    "paper": {"en": "Pipes are narrow, so paper goes in the bin beside the toilet, in hotels and restaurants too. A sign often says so.", "es": "Las cañerías son angostas, así que el papel va al cesto junto al inodoro, también en hoteles y restaurantes. Suele haber un letrero."},
+    "kiss": {"en": "Two kisses among friends and family, men included.", "es": "Dos besos entre amigos y familiares, también entre hombres."},
+    "tip": {"en": "Service is in the price. People round up or leave 5 to 10% in cash on the table.", "es": "El servicio está en el precio. La gente redondea o deja del 5 al 10 % en efectivo sobre la mesa."},
+    "beach": {"en": "Common and accepted on most beaches, less so in front of a village or a church. Nude bathing is kept to certain beaches.", "es": "Es común y se acepta en la mayoría de las playas, menos frente a un pueblo o una iglesia. El nudismo se limita a ciertas playas."}
+   },
+   "know": [
+    {"k": "law", "icon": "📷", "en": "Photographing military bases, ships, aircraft or vehicles is illegal, and people have been tried for it. Take care near the borders and on the eastern islands.", "es": "Fotografiar bases, barcos, aviones o vehículos militares es ilegal, y ha habido juicios por ello. Ten cuidado cerca de las fronteras y en las islas del este."},
+    {"k": "law", "icon": "🏛️", "en": "Taking a stone or a piece of pottery from an ancient site is a crime. High heels are not allowed at some of them, because they damage the marble.", "es": "Llevarse una piedra o un trozo de cerámica de un sitio antiguo es delito. En algunos no se permiten los tacones, porque dañan el mármol."},
+    {"k": "law", "icon": "⛺", "en": "Camping outside official campsites, on a beach or in a parked camper van, is banned, with a fine of 300 euros a person.", "es": "Acampar fuera de los campings oficiales, en una playa o en una casa rodante estacionada, está prohibido, con una multa de 300 euros por persona."},
+    {"k": "dont", "icon": "🖐️", "en": "Don't hold up an open palm with the fingers spread towards someone: the moutza is an insult. Show a number or say stop with the palm facing you.", "es": "No muestres a nadie la palma abierta con los dedos separados: la moutza es un insulto. Para indicar un número, pon la palma hacia ti."},
+    {"k": "do", "icon": "🙂", "en": "Nai means yes, though it sounds like no, and a short upward tilt of the head means no.", "es": "Nai quiere decir sí, aunque suene a no, y un gesto corto de la cabeza hacia arriba quiere decir no."},
+    {"k": "odd", "icon": "🎂", "en": "Many people celebrate their name day, the feast of the saint they are named after, more than their birthday. They are the ones who offer the sweets.", "es": "Mucha gente celebra el día de su santo más que su cumpleaños. Quien festeja es quien ofrece los dulces."}
+   ],
+   "varies": {"en": "In Thrace, in the north-east, a Muslim minority has its own schools and feasts. On Mount Athos, a community of monks, women may not enter. On small islands shops close for hours in the afternoon.", "es": "En Tracia, al noreste, una minoría musulmana tiene sus propias escuelas y fiestas. En el monte Athos, una comunidad de monjes, no pueden entrar mujeres. En las islas pequeñas, las tiendas cierran varias horas por la tarde."}
+  },
+  "HRV": {
+   "v": {"shoes": "f", "hand": "f", "left": "a", "dog": "u", "paper": "f", "greeting": ["shake"], "kiss": "u", "mixed": "u", "affection": "a", "tip": "a", "haggle": "a", "hat": "f", "shoulders": "u", "beach": "a", "arranged": "f"},
+   "notes": {
+    "shoes": {"en": "Shoes come off in the hall. A host who says \"keep them on\" may only be polite, so see whether anyone in the house wears theirs.", "es": "Los zapatos se quitan en la entrada. Si te dicen «déjatelos», puede ser solo por cortesía: fíjate si en la casa alguien los lleva."},
+    "kiss": {"en": "Two kisses among friends and family. With new people, a handshake and your name.", "es": "Dos besos entre amigos y familiares. Con gente nueva, la mano y tu nombre."},
+    "tip": {"en": "Round up in a café, leave up to 10% in a restaurant. Card machines seldom offer it, so keep some cash.", "es": "Redondea en un café y deja hasta el 10 % en un restaurante. Pocas veces se puede sumar en la tarjeta: lleva efectivo."},
+    "shoulders": {"en": "Usual in summer. Swimwear and bare chests away from the beach bring a fine in Split, Dubrovnik and other towns.", "es": "Habitual en verano. Andar en traje de baño o con el torso desnudo lejos de la playa cuesta una multa en Split, Dubrovnik y otras ciudades."},
+    "beach": {"en": "Accepted on most beaches. The coast has had nudist beaches since the 1930s, and has nudist campsites too, marked FKK.", "es": "Se acepta en la mayoría de las playas. La costa tiene playas nudistas desde los años treinta, y también campings, señalados con FKK."}
+   },
+   "know": [
+    {"k": "law", "icon": "💶", "en": "Split, Dubrovnik and other towns fine you on the spot for drinking in the street, walking in swimwear, sleeping outdoors or climbing on monuments.", "es": "Split, Dubrovnik y otras ciudades multan en el acto por beber en la calle, andar en traje de baño, dormir al aire libre o treparse a los monumentos."},
+    {"k": "law", "icon": "🪪", "en": "Carry your passport. Insulting a police officer, fighting or shouting in the street can cost up to 4000 euros.", "es": "Lleva el pasaporte. Insultar a un policía, pelear o gritar en la calle puede costar hasta 4000 euros."},
+    {"k": "law", "icon": "🚫", "en": "Symbols and salutes of the Ustasha regime of the 1940s, such as Za dom spremni, have brought fines. You may hear or see them at some concerts and matches.", "es": "Los símbolos y saludos del régimen ustacha de los años cuarenta, como Za dom spremni, han traído multas. Aun así, aparecen en algunos conciertos y partidos."},
+    {"k": "dont", "icon": "💣", "en": "In 2026 the country declared that all known minefields had been cleared, after 31 years. In the old war zones keep to the paths all the same, and never touch old ammunition.", "es": "En 2026 el país declaró limpios todos los campos minados conocidos, después de 31 años. En las antiguas zonas de guerra, no salgas de los senderos ni toques municiones viejas."},
+    {"k": "do", "icon": "☕", "en": "An invitation for coffee is an invitation to talk, often for an hour or two. Nobody takes it away in a hurry.", "es": "Que te inviten a un café es que te inviten a conversar, a menudo una hora o dos. Nadie se lo lleva de prisa."},
+    {"k": "odd", "icon": "🛒", "en": "Shops may open on only 16 Sundays a year, chosen by each shop, mostly in the tourist season. Bakeries, kiosks and petrol stations have other rules.", "es": "Las tiendas solo pueden abrir 16 domingos al año, que elige cada una, casi siempre en temporada turística. Las panaderías, quioscos y gasolineras tienen otras reglas."}
+   ],
+   "varies": {"en": "Istria is officially bilingual, Croatian and Italian. On the coast life moves outdoors after dark in summer, while Zagreb and Slavonia keep earlier hours and a table closer to that of Central Europe.", "es": "Istria es oficialmente bilingüe, en croata e italiano. En la costa, la vida del verano pasa a la calle al anochecer, mientras que en Zagreb y Eslavonia los horarios son más tempranos y la mesa se parece más a la de Europa central."}
+  },
+  "ITA": {
+   "v": {"shoes": "u", "hand": "f", "left": "a", "dog": "u", "paper": "f", "greeting": ["shake", "kiss"], "kiss": "u", "mixed": "u", "affection": "u", "tip": "a", "haggle": "a", "hat": "f", "shoulders": "u", "beach": "a", "arranged": "f"},
+   "notes": {
+    "shoes": {"en": "Guests usually keep them on, and some hosts find it odd when they don't. In the Alps shoes come off more often.", "es": "Las visitas suelen dejárselos puestos, y a algunos anfitriones les extraña que se los quiten. En los Alpes es más común quitárselos."},
+    "kiss": {"en": "Two kisses, often starting with the left cheek, among friends and family. In much of the south men do it too.", "es": "Dos besos, a menudo empezando por la mejilla izquierda, entre amigos y familiares. En buena parte del sur, también entre hombres."},
+    "tip": {"en": "Not expected: about one in four usually leaves one. The coperto on the bill, 1 to 4 euros a person, is for bread and the table.", "es": "No se espera: cerca de uno de cada cuatro suele dejarla. El coperto de la cuenta, de 1 a 4 euros por persona, es por el pan y la mesa."},
+    "haggle": {"en": "At flea markets and with some craft sellers, more in the south. Never at the greengrocer's stall or in a shop.", "es": "En los mercados de pulgas y con algunos artesanos, más en el sur. Nunca en el puesto de verduras ni en una tienda."},
+    "shoulders": {"en": "Usual in the street. To enter a church, women and men need covered shoulders and knees; a scarf will do.", "es": "Habitual en la calle. Para entrar en una iglesia, mujeres y hombres deben cubrirse los hombros y las rodillas; basta un pañuelo grande."}
+   },
+   "know": [
+    {"k": "law", "icon": "🏛️", "en": "Many cities fine people for sitting on monument steps, eating beside churches or stepping into a fountain. Swimming in the canals of Venice is banned too.", "es": "Muchas ciudades multan por sentarse en las escalinatas de los monumentos, comer junto a las iglesias o meterse en una fuente. Nadar en los canales de Venecia también está prohibido."},
+    {"k": "law", "icon": "👜", "en": "Buying from an unlicensed street seller is illegal, and a fake bag can cost the buyer 100 to 7000 euros.", "es": "Comprarle a un vendedor callejero sin licencia es ilegal, y un bolso falso puede costarle al comprador de 100 a 7000 euros."},
+    {"k": "law", "icon": "🐚", "en": "Taking sand, shells or pebbles from a beach is illegal, and airports in Sardinia look for them in luggage.", "es": "Llevarse arena, conchas o piedritas de la playa es ilegal, y en los aeropuertos de Cerdeña las buscan en el equipaje."},
+    {"k": "law", "icon": "🎫", "en": "Stamp a paper ticket before you board a train or as you get on a bus. Day visitors to Venice pay a fee of 5 to 10 euros on some 60 days from April to July.", "es": "Valida el boleto de papel antes de subir al tren o al entrar en el autobús. Quien va a Venecia por el día paga de 5 a 10 euros en unas 60 fechas, de abril a julio."},
+    {"k": "do", "icon": "☕", "en": "Coffee is drunk standing at the bar; a table costs more. Cappuccino is for the morning: after a meal, people order an espresso.", "es": "El café se toma de pie en la barra; en la mesa cuesta más. El capuchino es para la mañana: después de comer se pide un espresso."},
+    {"k": "odd", "icon": "🚿", "en": "Every home must have a bidet in at least one bathroom, by a rule of 1975. Many people miss it when they travel.", "es": "Toda vivienda debe tener un bidé en al menos un baño, por una norma de 1975. Muchos lo extrañan cuando viajan."}
+   ],
+   "varies": {"en": "In South Tyrol most people speak German, eat dinner at seven and take their shoes off. From Rome to Sicily dinner is later, shops close in the early afternoon and the feast of the patron saint fills the streets.", "es": "En el Tirol del Sur la mayoría habla alemán, cena a las siete y se quita los zapatos. De Roma a Sicilia se cena más tarde, las tiendas cierran después del mediodía y la fiesta del santo patrono llena las calles."}
+  },
+  "MKD": {
+   "v": {"shoes": "f", "hand": "f", "left": "a", "dog": "a", "paper": "u", "greeting": ["shake"], "kiss": "u", "mixed": "u", "affection": "a", "tip": "a", "haggle": "a", "hat": "f", "shoulders": "u", "arranged": "f"},
+   "notes": {
+    "shoes": {"en": "Take your shoes off before you step inside. The host will bring slippers.", "es": "Quítate los zapatos antes de entrar. El anfitrión te traerá pantuflas."},
+    "paper": {"en": "Many pipes were not built for paper. If there is a bin beside the toilet, that is where it goes.", "es": "Muchas cañerías no se hicieron para el papel. Si hay un cesto junto al inodoro, va ahí."},
+    "kiss": {"en": "Close friends and relatives kiss two or three times, changing cheeks. Others shake hands.", "es": "Los buenos amigos y parientes se dan dos o tres besos, cambiando de mejilla. Los demás se dan la mano."},
+    "mixed": {"en": "Usual. Some religious Muslims prefer not to touch: greet with words and let them offer a hand.", "es": "Habitual. Algunos musulmanes practicantes prefieren no tocarse: saluda con palabras y deja que ofrezcan la mano."},
+    "tip": {"en": "Not needed, and welcome: people round up the bill.", "es": "No hace falta, y se agradece: la gente redondea la cuenta."}
+   },
+   "know": [
+    {"k": "law", "icon": "📷", "en": "Photographing military sites, or government buildings considered sensitive, is illegal.", "es": "Fotografiar instalaciones militares, o edificios del gobierno considerados sensibles, es ilegal."},
+    {"k": "law", "icon": "🌿", "en": "Drugs, cannabis included, bring long prison sentences and heavy fines.", "es": "Las drogas, incluido el cannabis, se castigan con largas penas de prisión y multas altas."},
+    {"k": "dont", "icon": "🗺️", "en": "Take care with the name. The country has been North Macedonia since 2019, after a deal with Greece, and people call themselves and their language Macedonian.", "es": "Cuidado con el nombre. El país se llama Macedonia del Norte desde 2019, tras un acuerdo con Grecia, y la gente se llama a sí misma y a su idioma macedonios."},
+    {"k": "do", "icon": "🥂", "en": "Wait for the host to make the first toast with rakija or wine. Say Na zdravje and look at each person.", "es": "Espera a que el anfitrión haga el primer brindis, con rakija o vino. Di Na zdravje y mira a cada persona."},
+    {"k": "do", "icon": "💐", "en": "Bring flowers, sweets or coffee when you visit, and keep the number of flowers odd.", "es": "Lleva flores, dulces o café cuando vayas de visita, y que las flores sean impares."},
+    {"k": "odd", "icon": "🌬️", "en": "Many people avoid the promaja, a draught between two open windows, because they say that it makes you ill. Ask before you open the second one.", "es": "Mucha gente evita la promaja, la corriente entre dos ventanas abiertas, porque dice que enferma. Pregunta antes de abrir la segunda."}
+   ],
+   "varies": {"en": "About one resident in four is Albanian, mostly in Tetovo, Gostivar and Struga, where signs are in two languages and Muslim feasts set the calendar. Orthodox families celebrate Christmas on 7 January.", "es": "Cerca de uno de cada cuatro residentes es albanés, sobre todo en Tetovo, Gostivar y Struga, donde los letreros están en dos idiomas y las fiestas musulmanas marcan el año. Las familias ortodoxas celebran la Navidad el 7 de enero."}
+  },
+  "MLT": {
+   "v": {"shoes": "a", "hand": "f", "left": "a", "dog": "u", "greeting": ["shake"], "kiss": "a", "mixed": "u", "affection": "a", "tip": "a", "haggle": "f", "hat": "f", "shoulders": "u", "beach": "xa", "arranged": "f"},
+   "notes": {
+    "shoes": {"en": "Most guests keep them on. If your host's are by the door, do the same.", "es": "La mayoría de las visitas se los deja puestos. Si los de tu anfitrión están en la puerta, haz lo mismo."},
+    "tip": {"en": "If service is not on the bill, 5 to 10% is welcome.", "es": "Si el servicio no está en la cuenta, se agradece del 5 al 10 %."},
+    "hat": {"en": "Men take their hat or cap off in a home and in church.", "es": "Los hombres se quitan el sombrero o la gorra en una casa y en la iglesia."},
+    "shoulders": {"en": "Common in summer. Churches ask women and men to cover shoulders and knees, and lend a shawl at the door of the big ones.", "es": "Común en verano. Las iglesias piden a mujeres y hombres cubrirse los hombros y las rodillas, y las grandes prestan un chal en la puerta."},
+    "beach": {"en": "Treated as illegal, like nudity in public. Fines are rare, and on crowded beaches people will ask you to cover up.", "es": "Se considera ilegal, como la desnudez en público. Las multas son raras, y en las playas concurridas te pedirán que te cubras."}
+   },
+   "know": [
+    {"k": "law", "icon": "💶", "en": "Since summer 2026 visitors who break a rule pay the fine on the spot, 50 euros or more. If you refuse a large one, you can be sent out of the country.", "es": "Desde el verano de 2026, los visitantes que cometen una infracción pagan la multa en el acto, de 50 euros o más. Si te niegas a pagar una alta, pueden expulsarte del país."},
+    {"k": "law", "icon": "🌿", "en": "Residents may grow and use cannabis at home. Visitors may not, and smoking it in public is an offence for everyone.", "es": "Los residentes pueden cultivar y consumir cannabis en casa. Los visitantes no, y fumarlo en público es una infracción para todos."},
+    {"k": "law", "icon": "⚖️", "en": "Abortion is a crime, except since 2023 when a woman's life is in immediate danger. Groups on both sides campaign on it.", "es": "El aborto es delito, salvo, desde 2023, cuando la vida de la mujer corre peligro inmediato. Hay campañas de grupos a favor y en contra."},
+    {"k": "dont", "icon": "🦆", "en": "In spring and autumn people hunt birds with shotguns in the countryside. Areas are rarely marked: keep to roads and paths.", "es": "En primavera y otoño se cazan aves con escopeta en el campo. Las zonas casi nunca están señaladas: no salgas de caminos y senderos."},
+    {"k": "do", "icon": "🚗", "en": "Drive on the left, and look right first when you cross the street.", "es": "Se conduce por la izquierda: al cruzar la calle, mira primero a la derecha."},
+    {"k": "odd", "icon": "🎇", "en": "From May to September every village holds a festa for its patron saint, with brass bands, street food and fireworks, some of them loud ones at eight in the morning.", "es": "De mayo a septiembre, cada pueblo celebra la festa de su santo patrono, con bandas, comida en la calle y fuegos artificiales, algunos muy ruidosos y a las ocho de la mañana."}
+   ],
+   "varies": {"en": "Gozo is quieter and more rural than Malta. More than one resident in four is a foreigner, mostly around Sliema and St Julian's, where English is heard more than Maltese.", "es": "Gozo es más tranquila y rural que Malta. Más de uno de cada cuatro residentes es extranjero, sobre todo en Sliema y St Julian's, donde se oye más el inglés que el maltés."}
+  },
+  "MNE": {
+   "v": {"shoes": "f", "hand": "f", "left": "a", "dog": "a", "paper": "a", "greeting": ["shake"], "kiss": "u", "mixed": "u", "affection": "a", "tip": "a", "haggle": "a", "hat": "f", "shoulders": "u", "beach": "a", "arranged": "f"},
+   "notes": {
+    "paper": {"en": "In older houses and cafés the paper goes in the bin beside the toilet. New buildings on the coast can take it.", "es": "En casas y cafés antiguos el papel va al cesto junto al inodoro. Los edificios nuevos de la costa lo admiten."},
+    "greeting": {"en": "A firm handshake with everyone present, standing up.", "es": "Un apretón de manos firme con todos los presentes, de pie."},
+    "tip": {"en": "More common than it was: small change in a café, up to 10% in a smart restaurant.", "es": "Más común que antes: unas monedas en un café, hasta el 10 % en un restaurante elegante."},
+    "shoulders": {"en": "Usual on the coast and in Podgorica. At Ostrog and other monasteries, cover shoulders and knees; some lend a wrap.", "es": "Habitual en la costa y en Podgorica. En Ostrog y otros monasterios, cúbrete los hombros y las rodillas; algunos prestan una tela."},
+    "beach": {"en": "Accepted on most beaches. Ada Bojana, in the far south, has been a nudist island since the 1970s.", "es": "Se acepta en la mayoría de las playas. Ada Bojana, en el extremo sur, es una isla nudista desde los años setenta."}
+   },
+   "know": [
+    {"k": "law", "icon": "🪪", "en": "Carry a passport or a photo driving licence: you can be fined without one.", "es": "Lleva el pasaporte o una licencia de conducir con foto: sin documento te pueden multar."},
+    {"k": "law", "icon": "📝", "en": "Visitors must be registered with the police or the tourist office within 24 hours. Hotels do it; in a private home, ask your host.", "es": "Los visitantes deben registrarse ante la policía o la oficina de turismo dentro de las 24 horas. Los hoteles lo hacen; en una casa particular, pregúntale a tu anfitrión."},
+    {"k": "law", "icon": "📷", "en": "Photographing police or military buildings, vehicles or staff is illegal and can lead to arrest.", "es": "Fotografiar edificios, vehículos o personal de la policía o del ejército es ilegal y puede llevar a un arresto."},
+    {"k": "law", "icon": "🚬", "en": "Smoking has been banned in enclosed public places since 2019, though many cafés ignore it.", "es": "Está prohibido fumar en lugares públicos cerrados desde 2019, aunque muchos cafés no lo cumplen."},
+    {"k": "do", "icon": "🥃", "en": "If a host offers coffee or rakija, accept at least a sip and say Živjeli. The host pours, not the guest.", "es": "Si el anfitrión ofrece café o rakija, acepta al menos un sorbo y di Živjeli. Sirve el anfitrión, no la visita."},
+    {"k": "odd", "icon": "🔥", "en": "On 6 January, Orthodox Christmas Eve, people gather outside churches to burn the badnjak, young oak branches.", "es": "El 6 de enero, víspera de la Navidad ortodoxa, la gente se reúne frente a las iglesias para quemar el badnjak, ramas jóvenes de roble."}
+   ],
+   "varies": {"en": "Around Ulcinj most people are Albanian, and in Rožaje and Plav most are Bosniak or Muslim: there you will find mosques, other feasts and other food. In the mountains of the north customs are more formal than in the resorts.", "es": "En los alrededores de Ulcinj la mayoría es albanesa, y en Rožaje y Plav, bosníaca o musulmana: allí verás mezquitas, otras fiestas y otra comida. En las montañas del norte las costumbres son más formales que en la costa turística."}
+  },
+  "PRT": {
+   "v": {"shoes": "u", "hand": "f", "left": "a", "dog": "u", "paper": "a", "greeting": ["shake", "kiss"], "kiss": "u", "mixed": "u", "affection": "u", "tip": "a", "haggle": "a", "hat": "f", "shoulders": "u", "beach": "a", "arranged": "f"},
+   "notes": {
+    "shoes": {"en": "Guests keep them on. Take them off only if the host does, or offers slippers.", "es": "Las visitas se los dejan puestos. Quítatelos solo si el anfitrión lo hace o te ofrece pantuflas."},
+    "greeting": {"en": "A handshake with new people and at work. Among friends of friends, two kisses, beijinhos, starting with the right cheek.", "es": "La mano con gente nueva y en el trabajo. Entre amigos de amigos, dos besos, beijinhos, empezando por la mejilla derecha."},
+    "kiss": {"en": "Two kisses between women, and between women and men. Men shake hands or hug, and kiss only within the family.", "es": "Dos besos entre mujeres, y entre mujeres y hombres. Los hombres se dan la mano o un abrazo, y se besan solo en familia."},
+    "tip": {"en": "Not expected. Some coins or 5 to 10% after a good dinner are welcome.", "es": "No se espera. Se agradecen unas monedas o del 5 al 10 % después de una buena cena."},
+    "beach": {"en": "Legal and accepted on most beaches, less common in front of family resorts. Some beaches are officially nudist.", "es": "Es legal y se acepta en la mayoría de las playas; es menos común frente a los hoteles familiares. Algunas playas son nudistas oficiales."}
+   },
+   "know": [
+    {"k": "law", "icon": "🧕", "en": "Since 23 September 2026 covering your face in public has been banned, with fines of up to 3000 euros.", "es": "Desde el 23 de septiembre de 2026 está prohibido cubrirse la cara en público, con multas de hasta 3000 euros."},
+    {"k": "law", "icon": "🩱", "en": "In Albufeira walking in swimwear away from the beach costs 300 to 1500 euros, by a code of conduct in force since 2025.", "es": "En Albufeira, andar en traje de baño lejos de la playa cuesta de 300 a 1500 euros, según un código de conducta vigente desde 2025."},
+    {"k": "law", "icon": "🔊", "en": "A loud speaker on the beach can bring a fine from 200 euros, and the police may take it away.", "es": "Un parlante a todo volumen en la playa puede traer una multa desde 200 euros, y la policía puede quitártelo."},
+    {"k": "law", "icon": "💊", "en": "Since 2001 having a small amount of drugs for yourself has not been a crime, but it is illegal: the police take it and send you before a panel. Selling means prison.", "es": "Desde 2001, tener una pequeña cantidad de droga para uso propio no es delito, pero sí es ilegal: la policía la quita y te manda ante una comisión. Vender lleva a prisión."},
+    {"k": "do", "icon": "🫒", "en": "The bread, olives and cheese that come before you order, the couvert, are not free. Say no, and send them back untouched, if you don't want to pay.", "es": "El pan, las aceitunas y el queso que llegan antes de pedir, el couvert, no son gratis. Si no quieres pagarlos, di que no y devuélvelos sin tocar."},
+    {"k": "odd", "icon": "🐟", "en": "Dried salt cod is the dish of Christmas Eve and of any day: people say that there is a recipe for every day of the year.", "es": "El bacalao seco y salado es el plato de Nochebuena y de cualquier día: se dice que hay una receta para cada día del año."}
+   ],
+   "varies": {"en": "Lunch and dinner are earlier than in Spain, about 1 pm and 8 pm. In the north and on the Azores religious feasts and processions weigh more; Lisbon and the Algarve have many foreign residents, and English goes far.", "es": "Se almuerza y se cena antes que en España, hacia las 13 y las 20 h. En el norte y en las Azores pesan más las fiestas religiosas y las procesiones; en Lisboa y el Algarve viven muchos extranjeros, y el inglés ayuda mucho."}
+  },
+  "SMR": {
+   "v": {"shoes": "a", "hand": "f", "left": "a", "dog": "u", "paper": "f", "greeting": ["shake"], "kiss": "u", "mixed": "u", "affection": "a", "tip": "a", "haggle": "f", "hat": "f", "shoulders": "u", "arranged": "f"},
+   "notes": {
+    "greeting": {"en": "A handshake and Buongiorno. Salve is a safe hello at any hour.", "es": "Un apretón de manos y Buongiorno. Salve sirve como saludo a cualquier hora."},
+    "kiss": {"en": "Two kisses among friends and family, as in the Italian region around it.", "es": "Dos besos entre amigos y familiares, como en la región italiana que lo rodea."},
+    "tip": {"en": "Not expected. The bill may include a cover charge, the coperto.", "es": "No se espera. La cuenta puede incluir el cubierto, el coperto."},
+    "haggle": {"en": "Prices are fixed, in the souvenir and perfume shops of the old town too.", "es": "Los precios son fijos, también en las tiendas de recuerdos y perfumes del centro histórico."}
+   },
+   "know": [
+    {"k": "law", "icon": "🌿", "en": "Drugs are not tolerated: a conviction means prison or a heavy fine.", "es": "No se toleran las drogas: una condena significa prisión o una multa alta."},
+    {"k": "law", "icon": "📝", "en": "There is no border check with Italy, but anyone who stays more than 30 days needs a permit.", "es": "No hay control en la frontera con Italia, pero quien se queda más de 30 días necesita un permiso."},
+    {"k": "do", "icon": "🚠", "en": "Leave the car in one of the numbered car parks, or take the cable car from Borgo Maggiore: the old town is closed to most traffic.", "es": "Deja el auto en uno de los estacionamientos numerados, o toma el teleférico desde Borgo Maggiore: el centro histórico está cerrado a casi todos los vehículos."},
+    {"k": "odd", "icon": "🛂", "en": "The tourist office puts a San Marino stamp in your passport, for a small fee. It is a souvenir, not a visa.", "es": "La oficina de turismo pone un sello de San Marino en tu pasaporte por una pequeña suma. Es un recuerdo, no una visa."},
+    {"k": "odd", "icon": "👥", "en": "Two heads of state, the Captains Regent, serve for only six months. New ones take office on 1 April and 1 October, in a ceremony open to the public.", "es": "Dos jefes de Estado, los Capitanes Regentes, gobiernan solo seis meses. Los nuevos asumen el 1 de abril y el 1 de octubre, en una ceremonia abierta al público."}
+   ],
+   "varies": {"en": "About 34,000 people live here, most of them Sammarinese and the rest mainly Italian. Daily life is close to that of Romagna, across the border, but the republic has its own parliament, laws and stamps, and its national day is 3 September.", "es": "Viven aquí unas 34 000 personas, la mayoría sanmarinenses, y el resto casi todas italianas. La vida diaria se parece a la de la vecina Romaña, pero la república tiene su Parlamento, sus leyes y sus sellos postales, y su fiesta nacional es el 3 de septiembre."}
+  },
+  "SRB": {
+   "v": {"shoes": "f", "hand": "f", "left": "a", "dog": "u", "paper": "a", "greeting": ["shake"], "kiss": "u", "mixed": "u", "affection": "a", "tip": "a", "haggle": "a", "hat": "f", "shoulders": "u", "arranged": "f"},
+   "notes": {
+    "shoes": {"en": "Shoes come off at the door and guests get slippers, so wear socks without holes.", "es": "Los zapatos se quitan en la puerta y a las visitas se les dan pantuflas. Ve con medias sin agujeros."},
+    "greeting": {"en": "Shake hands with each person and say your name. Leaving someone out can offend.", "es": "Da la mano a cada persona y di tu nombre. Saltarse a alguien puede ofender."},
+    "kiss": {"en": "Three kisses on alternate cheeks for family, friends and feast days, men included.", "es": "Tres besos en mejillas alternas para la familia, los amigos y las fiestas, también entre hombres."},
+    "tip": {"en": "Round up or add about 10% for good service. In a simple café a few coins are enough.", "es": "Redondea o suma cerca del 10 % por un buen servicio. En un café sencillo bastan unas monedas."}
+   },
+   "know": [
+    {"k": "law", "icon": "📝", "en": "Foreigners must be registered with the police within 24 hours. Hotels do it; in a private home your host has to.", "es": "Los extranjeros deben registrarse ante la policía dentro de las 24 horas. Los hoteles lo hacen; en una casa particular, le toca al anfitrión."},
+    {"k": "law", "icon": "🪪", "en": "You must always carry your passport, or an identity card if you live here.", "es": "Debes llevar siempre el pasaporte, o el documento de identidad si vives aquí."},
+    {"k": "law", "icon": "📷", "en": "Photographing police or military buildings, vehicles or staff can lead to arrest.", "es": "Fotografiar edificios, vehículos o personal de la policía o del ejército puede llevar a un arresto."},
+    {"k": "dont", "icon": "🗺️", "en": "Don't bring up Kosovo or the wars of the 1990s in passing: Serbia does not recognise Kosovo as a state, and nearly every family has its own story.", "es": "No menciones a la ligera Kosovo ni las guerras de los años noventa: Serbia no reconoce a Kosovo como Estado, y casi cada familia tiene su propia historia."},
+    {"k": "do", "icon": "🕯️", "en": "To be asked to a slava, the feast of a family's patron saint, is an honour. Bring wine or flowers, taste the boiled wheat and say Srećna slava.", "es": "Que te inviten a una slava, la fiesta del santo patrono de una familia, es un honor. Lleva vino o flores, prueba el trigo cocido y di Srećna slava."},
+    {"k": "do", "icon": "🥃", "en": "Look people in the eye when you toast with rakija, and sip it. If you don't want more, leave the glass full.", "es": "Mira a los ojos al brindar con rakija y tómala a sorbos. Si no quieres más, deja el vaso lleno."},
+    {"k": "odd", "icon": "📅", "en": "Orthodox Christmas falls on 7 January, so New Year comes first: presents and decorated trees belong to 31 December.", "es": "La Navidad ortodoxa cae el 7 de enero, así que el Año Nuevo llega antes: los regalos y el árbol son del 31 de diciembre."}
+   ],
+   "varies": {"en": "Vojvodina, in the north, has six official languages, among them Hungarian, Slovak and Romanian, and some towns celebrate Christmas twice. In Novi Pazar and the south-west many people are Bosniak and keep Muslim feasts.", "es": "Voivodina, en el norte, tiene seis lenguas oficiales, entre ellas el húngaro, el eslovaco y el rumano, y algunos pueblos celebran dos Navidades. En Novi Pazar y el suroeste mucha gente es bosníaca y guarda las fiestas musulmanas."}
+  },
+  "SVN": {
+   "v": {"shoes": "f", "hand": "f", "left": "a", "dog": "u", "paper": "f", "greeting": ["shake"], "kiss": "a", "mixed": "u", "affection": "a", "tip": "a", "haggle": "f", "hat": "f", "shoulders": "u", "beach": "a", "arranged": "f"},
+   "notes": {
+    "shoes": {"en": "Shoes come off at the door and guests get copati, house slippers. Many homes keep a whole row of them.", "es": "Los zapatos se quitan en la puerta y a las visitas se les dan copati, pantuflas de casa. Muchos hogares tienen toda una fila."},
+    "greeting": {"en": "A handshake and Dober dan. Use the formal vi until someone suggests ti.", "es": "Un apretón de manos y Dober dan. Usa el formal vi hasta que alguien proponga el ti."},
+    "kiss": {"en": "Good friends may kiss twice, but many people would rather shake hands or hug.", "es": "Los buenos amigos pueden darse dos besos, pero mucha gente prefiere la mano o un abrazo."},
+    "tip": {"en": "Not required. People round up the bill, or leave up to 10% if they are very pleased.", "es": "No es obligatoria. La gente redondea la cuenta, o deja hasta el 10 % si quedó muy contenta."},
+    "beach": {"en": "Accepted on the short coast and by the rivers. A few beaches near Izola and Strunjan are used by nudists.", "es": "Se acepta en la corta costa y junto a los ríos. Algunas playas cerca de Izola y Strunjan las usan los nudistas."}
+   },
+   "know": [
+    {"k": "law", "icon": "🪪", "en": "Carry a copy of your passport: not being able to show who you are can cost 50 to 200 euros.", "es": "Lleva una copia del pasaporte: no poder demostrar quién eres puede costar de 50 a 200 euros."},
+    {"k": "law", "icon": "🚶", "en": "Cross only at the crossings and on green. Fines are high, and the police can keep your documents until you pay.", "es": "Cruza solo por los pasos peatonales y con luz verde. Las multas son altas, y la policía puede retener tus documentos hasta que pagues."},
+    {"k": "law", "icon": "⚕️", "en": "In November 2025, 53% of voters rejected a law on assisted dying that parliament had passed that summer.", "es": "En noviembre de 2025, el 53 % de los votantes rechazó una ley de muerte asistida que el Parlamento había aprobado ese verano."},
+    {"k": "do", "icon": "🚨", "en": "Don't worry if sirens sound at noon on the first Saturday of the month: it is a test. At any other time, follow what people around you do.", "es": "No te asustes si suenan sirenas al mediodía del primer sábado del mes: es una prueba. En cualquier otro momento, haz lo que haga la gente a tu alrededor."},
+    {"k": "odd", "icon": "📖", "en": "8 February, the day the poet France Prešeren died, is a public holiday. Many museums are free, and his verses are read in the street.", "es": "El 8 de febrero, día en que murió el poeta France Prešeren, es feriado. Muchos museos son gratis, y se leen sus versos en la calle."},
+    {"k": "odd", "icon": "⛰️", "en": "They say that every Slovene should climb Triglav, the highest mountain, once. First-timers get a playful tap with a rope at the top.", "es": "Dicen que todo esloveno debe subir una vez al Triglav, la montaña más alta. A quien llega por primera vez le dan en la cumbre un golpecito con una cuerda, en broma."}
+   ],
+   "varies": {"en": "On the coast, around Koper and Piran, Italian is official too and dinner is later; in Prekmurje, in the north-east, Hungarian is. In Ptuj, at carnival, the kurenti in sheepskins and bells drive out the winter.", "es": "En la costa, cerca de Koper y Piran, el italiano también es oficial y se cena más tarde; en Prekmurje, al noreste, lo es el húngaro. En el carnaval de Ptuj, los kurenti, con pieles y cencerros, espantan el invierno."}
+  },
+  "VAT": {
+   "v": {"hand": "f", "left": "a", "paper": "f", "greeting": ["shake"], "kiss": "a", "mixed": "u", "affection": "f", "haggle": "f", "hat": "f", "shoulders": "f"},
+   "notes": {
+    "greeting": {"en": "A handshake. If you meet the pope, a handshake or a small bow is enough; some Catholics kiss his ring.", "es": "Un apretón de manos. Si saludas al papa, basta la mano o una pequeña inclinación; algunos católicos le besan el anillo."},
+    "affection": {"en": "In front of a basilica or a chapel people keep to holding hands. Guards may ask a couple to stop.", "es": "Frente a una basílica o una capilla, la gente se limita a tomarse de la mano. Los guardias pueden pedir a una pareja que pare."},
+    "hat": {"en": "Men take off hats and caps in Saint Peter's and the chapels. The Vatican Museums ask everyone to do the same.", "es": "Los hombres se quitan sombreros y gorras en San Pedro y en las capillas. Los Museos Vaticanos se lo piden a todos."},
+    "shoulders": {"en": "Bare shoulders, shorts and short skirts are turned away at the basilica and the museums, for women and men.", "es": "Con hombros descubiertos, shorts o faldas cortas no se entra en la basílica ni en los museos, seas mujer u hombre."}
+   },
+   "know": [
+    {"k": "law", "icon": "🚧", "en": "Entering a closed area by force, by trickery or with a drone has been punished since December 2024 with six months to several years in prison and up to 25,000 euros.", "es": "Entrar en una zona cerrada por la fuerza, con engaños o con un dron se castiga desde diciembre de 2024 con seis meses a varios años de prisión y hasta 25 000 euros."},
+    {"k": "law", "icon": "🪪", "en": "Nobody is born a citizen. Citizenship comes with an office or a job for the Holy See, or with the family of someone who has one, and ends with it.", "es": "Nadie nace ciudadano. La ciudadanía viene con un cargo o un trabajo para la Santa Sede, o con la familia de quien lo tiene, y termina con él."},
+    {"k": "dont", "icon": "📷", "en": "Don't photograph or film in the Sistine Chapel, and don't talk there: guards ask for silence again and again.", "es": "No saques fotos ni grabes en la Capilla Sixtina, y no hables: los guardias piden silencio una y otra vez."},
+    {"k": "do", "icon": "🧣", "en": "Carry a scarf or a light shawl, even in August, to cover shoulders or knees at the entrance.", "es": "Lleva un pañuelo grande o un chal ligero, incluso en agosto, para cubrirte los hombros o las rodillas en la entrada."},
+    {"k": "odd", "icon": "🚭", "en": "Since 2018 the Vatican no longer sells cigarettes to its staff: Pope Francis said that the Holy See could not profit from something that harms health.", "es": "Desde 2018 el Vaticano ya no vende cigarrillos a su personal: el papa Francisco dijo que la Santa Sede no podía ganar dinero con algo que daña la salud."}
+   ],
+   "varies": {"en": "Only a few hundred people live here, most of them clergy and Swiss Guards, and most workers live in Rome. Outside the walls the customs are those of Italy; inside, those of a church and a workplace.", "es": "Aquí viven solo unos cientos de personas, la mayoría clérigos y guardias suizos, y casi todos los trabajadores viven en Roma. Fuera de los muros, las costumbres son las de Italia; dentro, las de una iglesia y un lugar de trabajo."}
+  },
+  "XKX": {
+   "v": {"shoes": "f", "hand": "f", "left": "a", "dog": "a", "paper": "a", "greeting": ["shake"], "kiss": "u", "mixed": "u", "affection": "a", "tip": "a", "haggle": "a", "hat": "f", "shoulders": "u", "arranged": "f~"},
+   "notes": {
+    "shoes": {"en": "Shoes come off at the door. The host or a child of the house often lines them up for you, facing out.", "es": "Los zapatos se quitan en la puerta. El anfitrión, o un niño de la casa, a menudo te los acomoda mirando hacia afuera."},
+    "greeting": {"en": "A handshake with everyone, the oldest first, and questions about your health and your family.", "es": "Un apretón de manos con todos, empezando por los mayores, y preguntas por tu salud y tu familia."},
+    "mixed": {"en": "Usual in the cities. In villages and religious homes, a man waits for a woman to offer her hand.", "es": "Habitual en las ciudades. En los pueblos y en casas religiosas, el hombre espera a que la mujer le dé la mano."},
+    "tip": {"en": "Rounding up is enough in a café; 5 to 10% in a restaurant is generous.", "es": "En un café basta con redondear; en un restaurante, del 5 al 10 % es generoso."},
+    "arranged": {"en": "Most couples in the cities choose for themselves. In some rural families relatives suggest someone, and the two decide.", "es": "En las ciudades, la mayoría de las parejas se elige por su cuenta. En algunas familias rurales, los parientes proponen a alguien y los dos deciden."}
+   },
+   "know": [
+    {"k": "law", "icon": "🪪", "en": "Carry your passport. Photographing police or military sites, or the vehicles of the NATO-led force, can bring trouble.", "es": "Lleva el pasaporte. Fotografiar instalaciones de la policía o del ejército, o vehículos de la fuerza dirigida por la OTAN, puede traer problemas."},
+    {"k": "law", "icon": "🚗", "en": "The European green card for car insurance is not valid here: drivers buy a local policy at the border.", "es": "La carta verde europea del seguro del auto no vale aquí: los conductores compran una póliza local en la frontera."},
+    {"k": "dont", "icon": "🗺️", "en": "Mind the words. Most people see Kosovo as an independent state since 2008, and most Serbs as a part of Serbia. Place names have an Albanian and a Serbian form.", "es": "Cuida las palabras. La mayoría ve a Kosovo como un Estado independiente desde 2008, y la mayoría de los serbios, como parte de Serbia. Los lugares tienen un nombre albanés y otro serbio."},
+    {"k": "dont", "icon": "💣", "en": "In remote areas and near old front lines keep to roads and well-used paths: some mines and bombs of 1999 have not been found.", "es": "En zonas apartadas y cerca de los antiguos frentes, no salgas de caminos muy usados: quedan minas y bombas de 1999 sin encontrar."},
+    {"k": "do", "icon": "☕", "en": "Accept a coffee, and don't fight too long over the bill: the one who invites pays. Cafés are full at all hours, and the macchiato is a point of pride.", "es": "Acepta un café y no discutas mucho por la cuenta: paga quien invita. Los cafés están llenos a toda hora, y el macchiato es motivo de orgullo."},
+    {"k": "odd", "icon": "💒", "en": "In July and August relatives come home from Germany and Switzerland, and wedding convoys with flags and horns fill the roads.", "es": "En julio y agosto vuelven los parientes desde Alemania y Suiza, y las caravanas de boda, con banderas y bocinas, llenan las carreteras."}
+   ],
+   "varies": {"en": "More than nine in ten people are Albanian, mostly Muslim, and many are not observant. In the north and in towns such as Gračanica most are Serbs: they keep Orthodox feasts and use Serbian.", "es": "Más de nueve de cada diez personas son albanesas, en su mayoría musulmanas, y muchas no son practicantes. En el norte y en localidades como Gračanica la mayoría es serbia: celebra las fiestas ortodoxas y habla serbio."}
+  },
+  "BGR": {
+   "v": {"shoes": "f", "hand": "f", "left": "a", "dog": "u", "paper": "u", "greeting": ["shake"], "kiss": "a", "mixed": "u", "affection": "a", "tip": "a", "haggle": "a", "hat": "f", "shoulders": "u", "beach": "a", "arranged": "f"},
+   "notes": {
+    "shoes": {"en": "Shoes come off at the door and guests get slippers.", "es": "Los zapatos se quitan en la puerta y a las visitas se les dan pantuflas."},
+    "paper": {"en": "A bin stands beside the toilet in most places, and paper goes there: many pipes are narrow. Newer hotels differ.", "es": "En la mayoría de los lugares hay un cesto junto al inodoro y el papel va ahí: muchas cañerías son angostas. En hoteles nuevos puede ser distinto."},
+    "greeting": {"en": "A handshake, with title and surname until you are asked to use first names.", "es": "Un apretón de manos, con título y apellido hasta que te propongan usar el nombre de pila."},
+    "kiss": {"en": "Women friends and relatives may kiss on the cheek. Men mostly shake hands or hug.", "es": "Entre amigas y parientes puede haber un beso en la mejilla. Los hombres suelen darse la mano o un abrazo."},
+    "tip": {"en": "About 10% is well received in a restaurant, and nobody demands it.", "es": "En un restaurante se recibe bien cerca del 10 %, y nadie lo exige."}
+   },
+   "know": [
+    {"k": "law", "icon": "🧕", "en": "Covering your face in public places has been banned since 2016, and it can bring a fine.", "es": "Está prohibido cubrirse la cara en lugares públicos desde 2016, y puede costar una multa."},
+    {"k": "law", "icon": "🪪", "en": "Carry an identity document. A printed copy of the photo page of your passport is accepted.", "es": "Lleva un documento de identidad. Se acepta una copia impresa de la página del pasaporte con la foto."},
+    {"k": "law", "icon": "🏫", "en": "Since August 2024 a law bans what it calls propaganda of non-traditional sexual orientation in schools. Teachers and human rights groups oppose it.", "es": "Desde agosto de 2024, una ley prohíbe en las escuelas lo que llama propaganda de orientaciones sexuales no tradicionales. Docentes y grupos de derechos humanos se oponen."},
+    {"k": "dont", "icon": "🙂", "en": "Don't rely on the head: many people shake it for yes and nod for no, and some reverse it for foreigners. Listen for da, yes, and ne, no.", "es": "No te guíes por la cabeza: muchos la mueven de lado a lado para decir sí y asienten para decir no, y algunos lo invierten con los extranjeros. Escucha da, sí, y ne, no."},
+    {"k": "do", "icon": "💐", "en": "Bring an odd number of flowers. Even numbers are for funerals.", "es": "Lleva un número impar de flores. Los números pares son para los funerales."},
+    {"k": "odd", "icon": "🧶", "en": "On 1 March people give each other martenitsi, small red and white threads. They wear them until they see a stork or a tree in blossom, then tie them to a branch.", "es": "El 1 de marzo la gente se regala martenitsi, hilos rojos y blancos. Los lleva hasta ver una cigüeña o un árbol en flor, y luego los ata a una rama."},
+    {"k": "odd", "icon": "💶", "en": "The euro replaced the lev on 1 January 2026.", "es": "El euro reemplazó al lev el 1 de enero de 2026."}
+   ],
+   "varies": {"en": "Around Kardzhali and in parts of the north-east many people speak Turkish and keep Muslim feasts. In the Rhodope mountains hosts expect you to eat and stay longer than in Sofia.", "es": "Cerca de Kardzhali y en partes del noreste mucha gente habla turco y guarda las fiestas musulmanas. En los montes Ródope, los anfitriones esperan que comas y te quedes más tiempo que en Sofía."}
+  },
+  "BLR": {
+   "v": {"shoes": "f", "hand": "f", "left": "a", "dog": "u", "paper": "a", "greeting": ["shake"], "kiss": "a", "mixed": "a", "affection": "a", "tip": "a", "haggle": "a", "hat": "f", "shoulders": "u", "arranged": "f"},
+   "notes": {
+    "shoes": {"en": "Shoes come off at the door, and slippers are waiting.", "es": "Los zapatos se quitan en la puerta, donde esperan las pantuflas."},
+    "greeting": {"en": "Men shake hands, never across a doorstep and without gloves. Women often just say hello.", "es": "Los hombres se dan la mano, nunca a través del umbral y sin guantes. Las mujeres a menudo solo saludan."},
+    "mixed": {"en": "At work, yes. Elsewhere a man usually waits for a woman to offer her hand, and a nod is enough.", "es": "En el trabajo, sí. En otros lugares el hombre suele esperar a que la mujer le dé la mano, y basta un gesto de la cabeza."},
+    "tip": {"en": "Not expected. About 5 to 10% in cash is welcome if you were pleased.", "es": "No se espera. Si quedaste contento, se agradece del 5 al 10 % en efectivo."}
+   },
+   "know": [
+    {"k": "law", "icon": "📱", "en": "The police and border guards may ask you to unlock your phone. Following, storing or sharing media listed as extremist, such as BBC Russian or Radio Free Europe, is an offence, and people are jailed for it.", "es": "La policía y la guardia fronteriza pueden pedirte que desbloquees el celular. Seguir, guardar o compartir medios declarados extremistas, como la BBC en ruso o Radio Europa Libre, es una infracción, y hay gente presa por ello."},
+    {"k": "law", "icon": "🏳️", "en": "The white, red and white flag of the 2020 protests is treated as extremist. People have been fined or held for a sticker, a cap or an old photo.", "es": "La bandera blanca, roja y blanca de las protestas de 2020 se trata como extremista. Hay personas multadas o detenidas por una calcomanía, una gorra o una foto vieja."},
+    {"k": "law", "icon": "🏳️‍🌈", "en": "A law signed in April 2026 punishes what it calls propaganda of homosexuality, gender change or a life without children, with fines. Human rights groups condemn it.", "es": "Una ley firmada en abril de 2026 castiga con multas lo que llama propaganda de la homosexualidad, del cambio de género o de una vida sin hijos. Grupos de derechos humanos la condenan."},
+    {"k": "law", "icon": "📝", "en": "Anyone who stays more than ten days must be registered. Hotels do it; in a private home, do it online or at the migration office.", "es": "Quien se queda más de diez días debe registrarse. Los hoteles lo hacen; en una casa particular, hazlo por internet o en la oficina de migración."},
+    {"k": "law", "icon": "🚶", "en": "Crossing the street outside a crossing or on red brings a fine.", "es": "Cruzar fuera del paso peatonal o con el semáforo en rojo cuesta una multa."},
+    {"k": "do", "icon": "💵", "en": "Bring euros or dollars in cash: most foreign bank cards do not work.", "es": "Lleva euros o dólares en efectivo: la mayoría de las tarjetas extranjeras no funciona."},
+    {"k": "odd", "icon": "🎁", "en": "New Year is the big family night, with a tree and presents. Christmas is a public holiday twice, on 25 December and on 7 January.", "es": "Año Nuevo es la gran noche en familia, con árbol y regalos. La Navidad es feriado dos veces: el 25 de diciembre y el 7 de enero."}
+   ],
+   "varies": {"en": "Most people speak Russian day to day; Belarusian is heard more in villages and in cultural life. In the west, around Grodno, there are many Catholics, some of them Polish speakers, and their feasts fall on other dates.", "es": "La mayoría habla ruso en la vida diaria; el bielorruso se oye más en los pueblos y en la cultura. En el oeste, cerca de Grodno, hay muchos católicos, algunos de habla polaca, y sus fiestas caen en otras fechas."}
+  },
+  "CZE": {
+   "v": {"shoes": "f", "hand": "f", "left": "a", "dog": "u", "paper": "f", "greeting": ["shake"], "kiss": "a", "mixed": "u", "affection": "a", "tip": "u", "haggle": "f", "hat": "f", "shoulders": "u", "beach": "a", "arranged": "f"},
+   "notes": {
+    "shoes": {"en": "Shoes come off at the door, and hosts lend slippers. Children change their shoes at school too.", "es": "Los zapatos se quitan en la puerta, y los anfitriones prestan pantuflas. Los niños también se cambian el calzado en la escuela."},
+    "dog": {"en": "Four homes in ten have a dog, and dogs go into pubs, shops and trains. In city transport they often need a muzzle.", "es": "Cuatro de cada diez hogares tienen perro, y los perros entran en cervecerías, tiendas y trenes. En el transporte urbano suelen necesitar bozal."},
+    "greeting": {"en": "A handshake with eye contact and Dobrý den. People also say it as they enter a shop or a lift.", "es": "Un apretón de manos mirando a los ojos y Dobrý den. También se dice al entrar en una tienda o un ascensor."},
+    "tip": {"en": "Around 10%, told to the waiter as you pay. In a simple pub people round up.", "es": "Cerca del 10 %, que se le dice al mesero al pagar. En una cervecería sencilla se redondea."},
+    "beach": {"en": "Accepted at lakes and at many swimming pools, though some pools forbid it: read the rules at the entrance.", "es": "Se acepta en los lagos y en muchas piscinas, aunque algunas lo prohíben: lee las reglas en la entrada."}
+   },
+   "know": [
+    {"k": "law", "icon": "🪪", "en": "You must be able to show an identity document. The police usually accept a scan of your passport if you have done nothing wrong.", "es": "Debes poder mostrar un documento de identidad. La policía suele aceptar una copia digital del pasaporte si no cometiste ninguna falta."},
+    {"k": "law", "icon": "🌿", "en": "Since January 2026 people aged 21 or more may grow three cannabis plants, keep 100 grams at home and carry 25. Selling it is a crime.", "es": "Desde enero de 2026, quienes tienen 21 años o más pueden cultivar tres plantas de cannabis, guardar 100 gramos en casa y llevar 25. Venderlo es delito."},
+    {"k": "law", "icon": "🚫", "en": "Since January 2026 promoting communism that sets out to suppress people's rights is a crime, as promoting Nazism is: up to five years in prison.", "es": "Desde enero de 2026, promover un comunismo que busque suprimir los derechos de las personas es delito, igual que promover el nazismo: hasta cinco años de prisión."},
+    {"k": "law", "icon": "🍻", "en": "Many bars in the centre of Prague turn stag parties away. Someone very drunk can be taken to a sobering-up station, and pays for the night.", "es": "Muchos bares del centro de Praga no admiten despedidas de soltero. A quien está muy ebrio pueden llevarlo a un centro para que se le pase, y la noche la paga él."},
+    {"k": "do", "icon": "🍺", "en": "For a toast, look each person in the eyes and say Na zdraví. The waiter marks each beer on a slip of paper: don't lose it or write on it.", "es": "Al brindar, mira a los ojos a cada persona y di Na zdraví. El mesero anota cada cerveza en un papelito: no lo pierdas ni escribas en él."},
+    {"k": "odd", "icon": "🐟", "en": "Before Christmas carp are sold alive from tubs in the street, for fried fish and potato salad on 24 December. Some people keep a scale in their wallet for luck.", "es": "Antes de Navidad se venden carpas vivas en tinas en la calle, para comer pescado frito con ensalada de papas el 24. Hay quien guarda una escama en la billetera para la suerte."}
+   ],
+   "varies": {"en": "In Moravia, in the east, people drink wine as much as beer, go to church more and keep folk dress for village feasts. In Bohemia few people go to church, and the pub is the meeting place.", "es": "En Moravia, en el este, se bebe tanto vino como cerveza, se va más a la iglesia y se usa el traje tradicional en las fiestas de los pueblos. En Bohemia poca gente va a la iglesia, y el lugar de encuentro es la cervecería."}
+  },
+  "HUN": {
+   "v": {"shoes": "f", "hand": "f", "left": "a", "dog": "u", "paper": "f", "greeting": ["shake"], "kiss": "u", "mixed": "u", "affection": "a", "tip": "u", "haggle": "f", "hat": "f", "shoulders": "u", "beach": "a", "arranged": "f"},
+   "notes": {
+    "shoes": {"en": "Shoes come off at the door in most homes. Some hosts say \"don't bother\": look at what they wear themselves.", "es": "En la mayoría de las casas los zapatos se quitan en la puerta. Algunos dicen «no hace falta»: mira qué llevan ellos."},
+    "dog": {"en": "Half of all homes have a dog. In villages many live in the yard, in cities indoors.", "es": "La mitad de los hogares tiene perro. En los pueblos muchos viven en el patio; en las ciudades, adentro."},
+    "greeting": {"en": "A handshake. Children and some men greet older women with Csókolom, \"I kiss your hand\", in words only.", "es": "Un apretón de manos. Los niños y algunos hombres saludan a las mujeres mayores con Csókolom, «le beso la mano», solo de palabra."},
+    "kiss": {"en": "Two kisses, one on each cheek, among friends and relatives. Men shake hands unless they are close.", "es": "Dos besos, uno en cada mejilla, entre amigos y parientes. Los hombres se dan la mano, salvo que sean muy cercanos."},
+    "tip": {"en": "About 10% is expected, unless the bill already has a service charge. Hand it over or say the total.", "es": "Se espera cerca del 10 %, salvo que la cuenta ya traiga el servicio. Entrégala en la mano o di el total."}
+   },
+   "know": [
+    {"k": "law", "icon": "🪪", "en": "Carry your passport or identity card itself: the police do not accept a copy.", "es": "Lleva el pasaporte o el documento original: la policía no acepta una copia."},
+    {"k": "law", "icon": "🚗", "en": "Driving after any alcohol at all is illegal.", "es": "Conducir después de haber bebido cualquier cantidad de alcohol es ilegal."},
+    {"k": "law", "icon": "🌿", "en": "Drugs are treated severely, cannabis included, and the rules were tightened in 2025.", "es": "Las drogas se castigan con severidad, incluido el cannabis, y las normas se endurecieron en 2025."},
+    {"k": "dont", "icon": "💶", "en": "Don't say thank you as you hand over the money: the waiter will understand that the change is a tip. Say it when you get the change.", "es": "No digas gracias al entregar el dinero: el mesero entenderá que el cambio es propina. Dilo cuando te den el vuelto."},
+    {"k": "do", "icon": "🍺", "en": "With wine or pálinka, clink and say Egészségedre. With beer some people don't: a story tells that Austrian officers clinked beer in 1849, as Hungarian generals were put to death.", "es": "Con vino o pálinka se choca la copa y se dice Egészségedre. Con cerveza algunos no lo hacen: se cuenta que oficiales austríacos brindaron con ella en 1849, al ejecutar a generales húngaros."},
+    {"k": "odd", "icon": "📛", "en": "The surname comes first: Bartók Béla, not Béla Bartók. On forms, check which name goes where.", "es": "El apellido va primero: Bartók Béla, no Béla Bartók. En los formularios, fíjate dónde va cada nombre."},
+    {"k": "odd", "icon": "💦", "en": "On Easter Monday boys and men sprinkle girls and women with water or perfume, recite a verse and get a painted egg. Not every woman enjoys it.", "es": "El Lunes de Pascua, niños y hombres rocían a niñas y mujeres con agua o perfume, recitan un verso y reciben un huevo pintado. No a todas les gusta."}
+   ],
+   "varies": {"en": "Budapest is more relaxed about dress, couples and same-sex couples than small towns. In villages people greet everyone they pass, and visitors are expected to do the same.", "es": "En Budapest hay más libertad en la ropa y para las parejas, también del mismo sexo, que en las ciudades pequeñas. En los pueblos se saluda a todo el que pasa, y se espera lo mismo de los visitantes."}
+  },
+  "MDA": {
+   "v": {"shoes": "f", "hand": "f", "left": "a", "dog": "a", "paper": "u", "greeting": ["shake"], "kiss": "a", "mixed": "a", "affection": "a", "tip": "a", "haggle": "a", "hat": "f", "shoulders": "u", "arranged": "f"},
+   "notes": {
+    "shoes": {"en": "Shoes come off at the door, and refusing the slippers can worry your host: floors are cold.", "es": "Los zapatos se quitan en la puerta, y si rechazas las pantuflas tu anfitrión puede preocuparse: el suelo está frío."},
+    "paper": {"en": "Paper goes in the bin beside the toilet in most older buildings, cafés and offices.", "es": "El papel va al cesto junto al inodoro en la mayoría de los edificios antiguos, cafés y oficinas."},
+    "mixed": {"en": "Usual at work. Among neighbours and in villages men shake hands with men and greet women with words, unless a woman offers her hand.", "es": "Habitual en el trabajo. Entre vecinos y en los pueblos, los hombres se dan la mano y saludan a las mujeres con palabras, salvo que ellas la ofrezcan."},
+    "tip": {"en": "Not required; 5 to 10% in a restaurant in Chișinău is welcome.", "es": "No es obligatoria; en un restaurante de Chișinău se agradece del 5 al 10 %."}
+   },
+   "know": [
+    {"k": "law", "icon": "🪪", "en": "Carry a copy of your passport: the police may check who you are in the street.", "es": "Lleva una copia del pasaporte: la policía puede verificar tu identidad en la calle."},
+    {"k": "law", "icon": "📷", "en": "Don't photograph military or government buildings, airports or power stations: you can be questioned and told to delete the pictures.", "es": "No fotografíes edificios militares o del gobierno, aeropuertos ni centrales eléctricas: te pueden interrogar y hacer borrar las fotos."},
+    {"k": "law", "icon": "🖼️", "en": "Taking a work of art or an antique out of the country needs a permit. Without it customs can seize it and charge you.", "es": "Sacar del país una obra de arte o una antigüedad exige un permiso. Sin él, la aduana puede quitártela y denunciarte."},
+    {"k": "dont", "icon": "🚧", "en": "Transnistria, along the Dniester, is run by its own authorities, with checkpoints and its own money. Foreign cards do not work there, and many governments advise against going.", "es": "Transnistria, junto al Dniéster, tiene sus propias autoridades, puestos de control y moneda. Allí no funcionan las tarjetas extranjeras, y muchos gobiernos aconsejan no ir."},
+    {"k": "do", "icon": "🍷", "en": "Many families make their own wine and will pour you a glass. Taste it, wait for the toast, and explain if you don't drink.", "es": "Muchas familias hacen su propio vino y te servirán un vaso. Pruébalo, espera el brindis y, si no bebes, explícalo."},
+    {"k": "odd", "icon": "🥚", "en": "A week after Orthodox Easter families meet at the cemetery for the Easter of the Blessed. They eat beside the graves and give food and gifts in memory of the dead.", "es": "Una semana después de la Pascua ortodoxa, las familias se reúnen en el cementerio para la Pascua de los Bienaventurados. Comen junto a las tumbas y regalan comida en memoria de los muertos."}
+   ],
+   "varies": {"en": "Romanian is the state language and many people also speak Russian. In Gagauzia, in the south, people speak Gagauz, a Turkic language, and are mostly Orthodox. Some families keep Christmas on 25 December, others on 7 January.", "es": "El rumano es la lengua del Estado y mucha gente habla también ruso. En Gagauzia, en el sur, se habla gagauzo, una lengua túrquica, y la mayoría es ortodoxa. Unas familias celebran la Navidad el 25 de diciembre y otras el 7 de enero."}
+  },
+  "POL": {
+   "v": {"shoes": "f", "hand": "f", "left": "a", "dog": "u", "paper": "f", "greeting": ["shake"], "kiss": "a", "mixed": "u", "affection": "a", "tip": "u", "haggle": "f", "hat": "f", "shoulders": "u", "beach": "f", "arranged": "f"},
+   "notes": {
+    "shoes": {"en": "In one survey 82% said that they take them off in someone's home. Offer to, even if the host says that you needn't.", "es": "En una encuesta, el 82 % dijo que se los quita en casa ajena. Ofrécelo, aunque el anfitrión diga que no hace falta."},
+    "greeting": {"en": "A handshake with eye contact, not across the doorway. A man usually waits for a woman to offer her hand.", "es": "Un apretón de manos mirando a los ojos, no a través de la puerta. El hombre suele esperar a que la mujer ofrezca la mano."},
+    "kiss": {"en": "Among good friends and relatives, one kiss or three. Some older men kiss a woman's hand.", "es": "Entre buenos amigos y parientes, un beso o tres. Algunos hombres mayores besan la mano de las mujeres."},
+    "tip": {"en": "About 10% in a restaurant. Say \"thank you\" only when you have your change: said earlier, it means keep it.", "es": "Cerca del 10 % en un restaurante. Di «gracias» solo cuando tengas el vuelto: si lo dices antes, significa que se lo queden."},
+    "beach": {"en": "No law names it, but women have been fined for it and have fought the fines in court. On a crowded beach many people mind.", "es": "Ninguna ley lo menciona, pero hubo mujeres multadas que llevaron la multa a los tribunales. En una playa llena, a mucha gente le molesta."}
+   },
+   "know": [
+    {"k": "law", "icon": "🍺", "en": "Drinking alcohol in streets and parks is illegal. Someone very drunk may be taken to a clinic until sober, and has to pay for the stay.", "es": "Beber alcohol en calles y parques es ilegal. A quien está muy ebrio pueden llevarlo a un centro hasta que se le pase, y debe pagar la estadía."},
+    {"k": "law", "icon": "📷", "en": "Since April 2025 some 25,000 bridges, ports and military sites with a no-photo sign may not be photographed. The fine reaches 20,000 zlotys, and you can be held for up to 30 days.", "es": "Desde abril de 2025 no se pueden fotografiar unos 25 000 puentes, puertos y sitios militares con un letrero que lo prohíbe. La multa llega a 20 000 eslotis, con hasta 30 días de arresto."},
+    {"k": "law", "icon": "⛪", "en": "Offending religious feelings, by insulting an object or a place of worship in public, is a crime with up to two years in prison. Artists and singers have been tried for it.", "es": "Ofender los sentimientos religiosos, insultando en público un objeto o un lugar de culto, es delito, con hasta dos años de prisión. Ha habido juicios a artistas y cantantes."},
+    {"k": "law", "icon": "🛒", "en": "Large shops are closed on most Sundays, by law. Petrol stations, bakeries and shops run by their owner may open.", "es": "Por ley, las tiendas grandes cierran la mayoría de los domingos. Pueden abrir las gasolineras, las panaderías y las tiendas que atiende su dueño."},
+    {"k": "do", "icon": "💐", "en": "Bring an odd number of flowers when you visit, and unwrap them before you hand them over. Avoid chrysanthemums: they are for graves.", "es": "Lleva un número impar de flores cuando vayas de visita, y quítales el papel antes de darlas. Evita los crisantemos: son para las tumbas."},
+    {"k": "odd", "icon": "🎄", "en": "On Christmas Eve families break a thin wafer together, eat twelve dishes without meat and leave a place at the table for an unexpected guest.", "es": "En Nochebuena, las familias parten juntas una oblea fina, comen doce platos sin carne y dejan un lugar en la mesa para una visita inesperada."}
+   ],
+   "varies": {"en": "In the east and south people go to church more and Sundays are quieter than in Warsaw, Wrocław or Gdańsk. In Silesia many speak Silesian; in the Tatra mountains, the górale keep their own dress, music and speech.", "es": "En el este y el sur se va más a la iglesia y los domingos son más tranquilos que en Varsovia, Wrocław o Gdańsk. En Silesia muchos hablan silesio; en los montes Tatra, los górale conservan su traje, su música y su habla."}
+  },
+  "ROU": {
+   "v": {"shoes": "f", "hand": "f", "left": "a", "dog": "u", "paper": "u", "greeting": ["shake"], "kiss": "u", "mixed": "u", "affection": "a", "tip": "u", "haggle": "a", "hat": "f", "shoulders": "u", "beach": "a", "arranged": "f"},
+   "notes": {
+    "shoes": {"en": "Shoes come off at the door unless the host insists. Slippers are usually offered.", "es": "Los zapatos se quitan en la puerta, salvo que el anfitrión insista en lo contrario. Suelen ofrecerte pantuflas."},
+    "paper": {"en": "In many homes, guest houses and cafés paper goes in the bin beside the toilet. New buildings differ.", "es": "En muchas casas, hosterías y cafés el papel va al cesto junto al inodoro. En los edificios nuevos puede ser distinto."},
+    "greeting": {"en": "A handshake. Some older men kiss a woman's hand, and Sărut mâna, \"I kiss your hand\", is a polite greeting to older women.", "es": "Un apretón de manos. Algunos hombres mayores besan la mano de las mujeres, y Sărut mâna, «le beso la mano», es un saludo cortés a las señoras."},
+    "kiss": {"en": "Two kisses, one on each cheek, among friends and relatives.", "es": "Dos besos, uno en cada mejilla, entre amigos y parientes."},
+    "tip": {"en": "About 10%. Since 2023 the tip is printed on the receipt, and you choose between nothing and 15%.", "es": "Cerca del 10 %. Desde 2023 la propina figura en el recibo, y tú eliges entre nada y el 15 %."},
+    "beach": {"en": "Seen on the Black Sea coast, most of all at Vama Veche, which also has nudists. At inland pools and rivers it draws looks.", "es": "Se ve en la costa del mar Negro, sobre todo en Vama Veche, donde también hay nudistas. En piscinas y ríos del interior atrae miradas."}
+   },
+   "know": [
+    {"k": "law", "icon": "🐻", "en": "Feeding a bear, or stopping the car to do it, costs 10,000 to 30,000 lei since November 2025. Bears on the mountain roads have killed people.", "es": "Darle de comer a un oso, o detener el auto para hacerlo, cuesta de 10 000 a 30 000 lei desde noviembre de 2025. Los osos de las carreteras de montaña han matado a personas."},
+    {"k": "law", "icon": "🚫", "en": "Showing fascist and Legionary symbols is a crime. A law of December 2025 raised the penalties, up to ten years for running such a group.", "es": "Mostrar símbolos fascistas y legionarios es delito. Una ley de diciembre de 2025 aumentó las penas, hasta diez años por dirigir un grupo así."},
+    {"k": "law", "icon": "🚗", "en": "Don't drink at all if you drive, and buy the road vignette online before you leave the city: cameras check it.", "es": "No bebas nada si vas a conducir, y compra la viñeta de carretera por internet antes de salir de la ciudad: hay cámaras que la revisan."},
+    {"k": "do", "icon": "🍽️", "en": "Taste everything and try to finish your plate, above all when the food is home-made. Afterwards thank the cook with Sărut mâna pentru masă.", "es": "Prueba de todo y trata de terminar el plato, sobre todo si la comida es casera. Al final, agradécele a quien cocinó con Sărut mâna pentru masă."},
+    {"k": "do", "icon": "💐", "en": "Bring flowers in an odd number, or something sweet, when you visit a home.", "es": "Lleva flores en número impar, o algo dulce, cuando visites una casa."},
+    {"k": "odd", "icon": "🌸", "en": "On 1 March men and women give a mărțișor, a small charm on a red and white cord. It opens a week of flowers that ends with Women's Day on 8 March.", "es": "El 1 de marzo se regala un mărțișor, un pequeño amuleto con un cordón rojo y blanco. Abre una semana de flores que termina el 8 de marzo, Día de la Mujer."}
+   ],
+   "varies": {"en": "In Harghita, Covasna and parts of Transylvania many people speak Hungarian and follow Hungarian customs at Easter. In the villages of Maramureș people wear traditional dress to church on Sunday.", "es": "En Harghita, Covasna y partes de Transilvania mucha gente habla húngaro y sigue costumbres húngaras en Pascua. En los pueblos de Maramureș se va a la iglesia el domingo con el traje tradicional."}
+  },
+  "RUS": {
+   "v": {"shoes": "f", "hand": "f", "left": "a", "dog": "u", "paper": "a", "greeting": ["shake", "words"], "kiss": "a", "mixed": "a", "affection": "a~", "tip": "a", "haggle": "a", "hat": "f", "shoulders": "u~", "arranged": "f~"},
+   "notes": {
+    "shoes": {"en": "Shoes come off at the door, and guests get slippers called tapochki.", "es": "Los zapatos se quitan en la puerta, y a las visitas se les dan pantuflas, los tapochki."},
+    "greeting": {"en": "Men shake hands each time they meet, without gloves and never across a doorstep. Women usually greet with words.", "es": "Los hombres se dan la mano cada vez que se ven, sin guantes y nunca a través del umbral. Las mujeres suelen saludar con palabras."},
+    "mixed": {"en": "Common at work. Elsewhere a man waits for a woman to offer her hand; if she doesn't, a nod is polite.", "es": "Común en el trabajo. En otros lugares el hombre espera a que la mujer ofrezca la mano; si no lo hace, un gesto de la cabeza es cortés."},
+    "affection": {"en": "Accepted in the big cities. In Chechnya, Ingushetia and Dagestan even a married couple avoids it, and people may step in.", "es": "Se acepta en las grandes ciudades. En Chechenia, Ingusetia y Daguestán hasta los matrimonios lo evitan, y alguien puede intervenir."},
+    "tip": {"en": "Not expected in ordinary places; 5 to 10% in smart restaurants.", "es": "No se espera en los lugares comunes; del 5 al 10 % en restaurantes elegantes."},
+    "shoulders": {"en": "Usual in most cities in summer. In Chechnya, Ingushetia and Dagestan it is frowned upon: cover arms and knees.", "es": "Habitual en verano en la mayoría de las ciudades. En Chechenia, Ingusetia y Daguestán está mal visto: cúbrete los brazos y las rodillas."},
+    "arranged": {"en": "Rare in most of the country. In parts of the North Caucasus parents often choose or must agree.", "es": "Raro en casi todo el país. En partes del Cáucaso Norte, los padres a menudo eligen o deben dar su acuerdo."}
+   },
+   "know": [
+    {"k": "law", "icon": "🤐", "en": "Criticising the war in Ukraine or the army, also in an old post online, can bring a fine or years in prison. It applies to foreigners too.", "es": "Criticar la guerra en Ucrania o al ejército, incluso en una publicación vieja en internet, puede traer una multa o años de prisión. También se aplica a los extranjeros."},
+    {"k": "law", "icon": "🏳️‍🌈", "en": "The \"international LGBT movement\" has been banned as extremist since 2024. A rainbow flag or a post can mean a fine, days in jail or, if repeated, prison.", "es": "El «movimiento LGBT internacional» está prohibido por extremista desde 2024. Una bandera arcoíris o una publicación puede traer multa, días de arresto o, si se repite, prisión."},
+    {"k": "law", "icon": "📱", "en": "Facebook, Instagram, X and WhatsApp are blocked. Since September 2025 searching on purpose for \"extremist\" material has brought a fine, and a foreign SIM card may have no data or messages.", "es": "Facebook, Instagram, X y WhatsApp están bloqueados. Desde septiembre de 2025 se multa a quien busca a propósito material «extremista», y un chip extranjero puede quedarse sin datos ni mensajes."},
+    {"k": "law", "icon": "🪪", "en": "Always carry your passport, and register if you stay more than seven working days. Many governments advise their citizens not to travel here.", "es": "Lleva siempre el pasaporte, y regístrate si te quedas más de siete días hábiles. Muchos gobiernos aconsejan a sus ciudadanos no viajar aquí."},
+    {"k": "dont", "icon": "💐", "en": "Don't bring an even number of flowers, which are for the dead, and don't pass anything across a doorstep.", "es": "No lleves un número par de flores, que son para los muertos, ni pases nada a través del umbral."},
+    {"k": "do", "icon": "⛪", "en": "In an Orthodox church women cover their head and shoulders, and men take off their hat and wear long trousers.", "es": "En una iglesia ortodoxa, las mujeres se cubren la cabeza y los hombros, y los hombres se quitan el sombrero y llevan pantalón largo."},
+    {"k": "odd", "icon": "🧳", "en": "Before a long journey everyone in the house sits down for a minute in silence, then gets up and leaves.", "es": "Antes de un viaje largo, todos en la casa se sientan un minuto en silencio, y luego se levantan y salen."}
+   ],
+   "varies": {"en": "The country has over 190 peoples. In Tatarstan and Bashkortostan Muslim feasts are public holidays; in Buryatia, Tuva and Kalmykia many are Buddhist; in the North Caucasus dress, alcohol and contact between men and women follow other rules.", "es": "En el país viven más de 190 pueblos. En Tartaristán y Baskortostán las fiestas musulmanas son feriado; en Buriatia, Tuvá y Kalmukia muchos son budistas; en el Cáucaso Norte, la ropa, el alcohol y el trato entre hombres y mujeres siguen otras reglas."}
+  },
+  "SVK": {
+   "v": {"shoes": "f", "hand": "f", "left": "a", "dog": "u", "paper": "f", "greeting": ["shake"], "kiss": "a", "mixed": "u", "affection": "a", "tip": "a", "haggle": "f", "hat": "f", "shoulders": "u", "arranged": "f"},
+   "notes": {
+    "shoes": {"en": "Take them off at the door even when the host tells you not to: it is said out of politeness.", "es": "Quítatelos en la puerta aunque el anfitrión te diga que no: lo dice por cortesía."},
+    "greeting": {"en": "A handshake and Dobrý deň. Ahoj is only for friends, and older people are not called by first name.", "es": "Un apretón de manos y Dobrý deň. Ahoj es solo para los amigos, y a las personas mayores no se las llama por el nombre de pila."},
+    "kiss": {"en": "Relatives and close friends may kiss on both cheeks, above all at feasts and birthdays.", "es": "Los parientes y los buenos amigos pueden darse un beso en cada mejilla, sobre todo en fiestas y cumpleaños."},
+    "tip": {"en": "People round up to the next euro or two; about 10% is generous after a good meal.", "es": "La gente redondea uno o dos euros; cerca del 10 % es generoso después de una buena comida."}
+   },
+   "know": [
+    {"k": "law", "icon": "🪪", "en": "Always carry your passport or identity card. Not showing one to the police can cost up to 1600 euros.", "es": "Lleva siempre el pasaporte o el documento de identidad. No mostrarlo a la policía puede costar hasta 1600 euros."},
+    {"k": "law", "icon": "🍺", "en": "Drinking in the street is banned in the Old Town of Bratislava: 33 euros. Noise between 10 pm and 6 am brings the police.", "es": "Beber en la calle está prohibido en el casco antiguo de Bratislava: 33 euros. El ruido entre las 22 y las 6 h atrae a la policía."},
+    {"k": "law", "icon": "⚖️", "en": "Since November 2025 the constitution recognises only two sexes and limits adoption to married couples, with few exceptions. Human rights groups criticise the change.", "es": "Desde noviembre de 2025 la Constitución reconoce solo dos sexos y limita la adopción a los matrimonios, con pocas excepciones. Grupos de derechos humanos critican el cambio."},
+    {"k": "law", "icon": "🛴", "en": "Since January 2026 bicycles, scooters and skates may go no faster than 6 kilometres an hour on pavements.", "es": "Desde enero de 2026, las bicicletas, los monopatines y los patines no pueden pasar de 6 kilómetros por hora en las aceras."},
+    {"k": "do", "icon": "🍽️", "en": "Say Dobrú chuť before you eat and Na zdravie before you drink. If you are invited to a meal, bring wine or chocolates.", "es": "Di Dobrú chuť antes de comer y Na zdravie antes de beber. Si te invitan a comer, lleva vino o chocolates."},
+    {"k": "odd", "icon": "💦", "en": "On Easter Monday men and boys pour water on women they know and tap them with willow twigs, for health, and get eggs or a drink. Some women stay away that day.", "es": "El Lunes de Pascua, hombres y niños echan agua a las mujeres que conocen y les dan golpecitos con varas de sauce, para la salud, y reciben huevos o un trago. Algunas mujeres prefieren no estar ese día."}
+   ],
+   "varies": {"en": "In the south many towns speak Hungarian as well as Slovak. In the east there are Rusyn villages with wooden churches, where some families celebrate Christmas on 7 January.", "es": "En el sur, en muchas localidades se habla húngaro además de eslovaco. En el este hay pueblos rusinos con iglesias de madera, donde algunas familias celebran la Navidad el 7 de enero."}
+  },
+  "UKR": {
+   "v": {"shoes": "f", "hand": "f", "left": "a", "dog": "u", "paper": "a", "greeting": ["shake", "words"], "kiss": "a", "mixed": "a", "affection": "a", "tip": "u", "haggle": "a", "hat": "f", "shoulders": "u", "arranged": "f"},
+   "notes": {
+    "shoes": {"en": "Shoes come off at the door, and guests get slippers.", "es": "Los zapatos se quitan en la puerta, y a las visitas se les dan pantuflas."},
+    "greeting": {"en": "Men shake hands without gloves and not across a doorstep. Women greet with words, a hand or, among friends, a hug.", "es": "Los hombres se dan la mano, sin guantes y no a través del umbral. Las mujeres saludan con palabras, con la mano o, entre amigas, con un abrazo."},
+    "kiss": {"en": "Women friends may kiss on the cheek. Men do not; they shake hands or hug.", "es": "Las amigas pueden darse un beso en la mejilla. Los hombres no: se dan la mano o un abrazo."},
+    "mixed": {"en": "Common at work and among the young. An older man may wait for a woman to offer her hand.", "es": "Común en el trabajo y entre los jóvenes. Un hombre mayor puede esperar a que la mujer ofrezca la mano."},
+    "tip": {"en": "About 10% in a restaurant. You can often add it when you pay by phone.", "es": "Cerca del 10 % en un restaurante. A menudo se puede sumar al pagar con el celular."}
+   },
+   "know": [
+    {"k": "law", "icon": "🚨", "en": "The country is at war and under martial law. Curfews at night differ by region: be indoors, carry your passport, and go to a shelter when the alarm sounds.", "es": "El país está en guerra y bajo ley marcial. Hay toques de queda nocturnos según la región: quédate bajo techo, lleva el pasaporte y ve a un refugio cuando suene la alarma."},
+    {"k": "law", "icon": "📷", "en": "Don't film or post soldiers, checkpoints, air defence or the site of a strike. It can help an attack, and it is punished with prison.", "es": "No filmes ni publiques soldados, puestos de control, defensas aéreas ni el lugar de un ataque. Puede ayudar a otro ataque, y se castiga con prisión."},
+    {"k": "law", "icon": "🛂", "en": "Ukrainian men aged 23 to 60, also those with a second passport, cannot leave the country under martial law, with some exceptions.", "es": "Los hombres ucranianos de 23 a 60 años, también los que tienen otro pasaporte, no pueden salir del país durante la ley marcial, con algunas excepciones."},
+    {"k": "law", "icon": "🚭", "en": "Smoking and drinking alcohol are banned at bus stops, in parks, underpasses and other public places. Drivers may not drink at all.", "es": "Está prohibido fumar y beber alcohol en paradas, parques, pasos subterráneos y otros lugares públicos. Quien conduce no puede beber nada."},
+    {"k": "do", "icon": "🕯️", "en": "At nine each morning the country keeps a minute's silence for those killed in the war, set by law in 2026. In Kyiv the traffic lights turn red. Stop and stand still.", "es": "A las nueve de cada mañana el país guarda un minuto de silencio por los muertos de la guerra, fijado por ley en 2026. En Kiev los semáforos se ponen en rojo. Detente y guarda silencio."},
+    {"k": "do", "icon": "💐", "en": "Give flowers in odd numbers. Even numbers are for the dead, and you will see them at the many war graves.", "es": "Regala flores en número impar. Los pares son para los muertos, y los verás en las muchas tumbas de la guerra."},
+    {"k": "odd", "icon": "👕", "en": "On the third Thursday of May people go to work and school in a vyshyvanka, an embroidered shirt whose pattern can tell the region it comes from.", "es": "El tercer jueves de mayo la gente va al trabajo y a la escuela con una vyshyvanka, una camisa bordada cuyo dibujo puede revelar de qué región viene."}
+   ],
+   "varies": {"en": "The west is more religious and speaks mostly Ukrainian; in the east and south many grew up with Russian, and more and more switch to Ukrainian. Most families now keep Christmas on 25 December. In occupied areas Russia imposes its own rules.", "es": "El oeste es más religioso y habla sobre todo ucraniano; en el este y el sur muchos crecieron con el ruso, y cada vez más pasan al ucraniano. La mayoría celebra ahora la Navidad el 25 de diciembre. En las zonas ocupadas, Rusia impone sus normas."}
+  },
+  "CYP": {
+   "v": {"shoes": "a", "hand": "f", "left": "a", "dog": "a", "paper": "u", "greeting": ["shake"], "kiss": "u", "mixed": "u", "affection": "a", "tip": "u", "haggle": "a", "hat": "f", "shoulders": "u", "beach": "a", "arranged": "f"},
+   "notes": {
+    "paper": {"en": "Old pipes are narrow, so paper goes in the bin beside the toilet. Some new buildings can take it: look for a sign.", "es": "Las cañerías viejas son angostas, así que el papel va al cesto junto al inodoro. Algunos edificios nuevos lo admiten: busca un letrero."},
+    "greeting": {"en": "A handshake and a smile, the older people first. Some religious Muslims prefer not to touch someone of the other sex.", "es": "Un apretón de manos y una sonrisa, primero a los mayores. Algunos musulmanes practicantes prefieren no tocar a alguien del otro sexo."},
+    "kiss": {"en": "Close friends embrace and kiss on the cheek, less so two men, who pat each other's arm or back.", "es": "Los buenos amigos se abrazan y se besan en la mejilla; menos entre dos hombres, que se dan una palmada en el brazo o la espalda."},
+    "tip": {"en": "Restaurants often add 10% for service. If yours does not, leave about that much.", "es": "Los restaurantes suelen sumar un 10 % por el servicio. Si el tuyo no lo hace, deja más o menos eso."},
+    "hat": {"en": "Men take their hat off when they enter a home or a church.", "es": "Los hombres se quitan el sombrero al entrar en una casa o en una iglesia."},
+    "beach": {"en": "Common in resorts such as Ayia Napa. On family beaches it is frowned upon, and full nudity is illegal.", "es": "Es común en zonas turísticas como Ayia Napa. En las playas familiares está mal visto, y el desnudo completo es ilegal."}
+   },
+   "know": [
+    {"k": "law", "icon": "🏠", "en": "Buying or selling property in the north that belongs to displaced Greek Cypriots is a crime in the Republic. Estate agents and developers have been jailed for it since 2025.", "es": "Comprar o vender en el norte propiedades de grecochipriotas desplazados es delito en la República. Desde 2025 hay agentes y constructores presos por ello."},
+    {"k": "law", "icon": "🛂", "en": "The island has been divided since 1974. You can cross at the official points with your passport. Car insurance from one side is not valid on the other, and there are limits on goods.", "es": "La isla está dividida desde 1974. Puedes cruzar por los pasos oficiales con el pasaporte. El seguro del auto de un lado no vale en el otro, y hay límites para las compras."},
+    {"k": "law", "icon": "📷", "en": "Don't photograph soldiers, military posts or the buffer zone: signs with a crossed-out camera mark the places.", "es": "No fotografíes soldados, puestos militares ni la zona de separación: hay letreros con una cámara tachada."},
+    {"k": "law", "icon": "🎈", "en": "Drugs are not tolerated at all, and that includes laughing gas.", "es": "No se tolera ninguna droga, y eso incluye el gas de la risa."},
+    {"k": "do", "icon": "☕", "en": "Order coffee by its sugar: sketos is without, metrios medium and glykos sweet. In the south ask for Cyprus coffee, in the north for Turkish coffee.", "es": "Pide el café según el azúcar: sketos es sin, metrios medio y glykos dulce. En el sur se pide café chipriota; en el norte, café turco."},
+    {"k": "odd", "icon": "🚗", "en": "Traffic keeps to the left, and the plugs are British too: both date from the time when the island was a British colony, until 1960.", "es": "Se conduce por la izquierda y los enchufes son británicos: ambas cosas vienen de cuando la isla fue colonia británica, hasta 1960."}
+   ],
+   "varies": {"en": "In the south most people are Greek Cypriots and Orthodox; in the north most are Turkish Cypriots, or came from Turkey, and are Muslim, many of them not observant. Prices, money, holidays and shop signs differ on each side.", "es": "En el sur la mayoría es grecochipriota y ortodoxa; en el norte, turcochipriota o llegada de Turquía, y musulmana, en muchos casos poco practicante. Los precios, la moneda, los feriados y los letreros cambian de un lado al otro."}
+  }
+ },
+ "sources": [
+  "GOV.UK foreign travel advice, the 'safety and security' and 'laws and cultural differences' pages of all these countries except the Vatican (read December 2026)",
+  "SBS Cultural Atlas: greetings and etiquette pages for Bosnia and Herzegovina, Croatia, Cyprus, Greece, Hungary, Italy, Malta, North Macedonia, Poland, Portugal, Romania, Russia, Serbia, Spain and Ukraine",
+  "Rough Guides: culture and etiquette pages for Albania, Bosnia-Herzegovina, Bulgaria, Cyprus, Hungary, Montenegro, Russia, Slovakia, Slovenia and others",
+  "Preply: How does etiquette differ around Europe? (survey in 27 countries: shoes, cheek kisses)",
+  "YouGov 2023: tipping in Europe and the United States",
+  "FEDIAF Facts and Figures 2026: share of households with a dog, 2024 data",
+  "Ifop 2019: topless sunbathing in Europe",
+  "The World Factbook: travel facts for Andorra, Montenegro and others",
+  "EWTN News, Pillar Catholic and DH/Belga, October and November 2026: abortion bill in Andorra",
+  "Landinfo: marriage customs in Albania",
+  "Anti-Personnel Mine Ban Convention: Bosnia and Herzegovina, Article 7 report 2026; Croatia, completion of mine clearance, March 2026",
+  "Croatia Week: Sunday trading rules since July 2023; Columbia Global Freedom of Expression: rulings on the salute Za dom spremni",
+  "RIT Kosovo and the US International Trade Administration: customs and etiquette in Kosovo; Albania Spirit: customs in Albania",
+  "The Olive Press, Idealista and The Local Spain, 2023 to 2026: fines for swimwear in Spanish streets",
+  "Euronews, 2025 and 2026: beach rules in Europe, beach speakers in Portugal; Euronews and The Local Italy: Venice day fee, fines for fake goods",
+  "Diário de Notícias and DNotícias, September 2026: Portuguese law on covering the face",
+  "GreekReporter: fines for free camping under law 5170/2025",
+  "Government of Malta and MaltaToday, 2026: on-the-spot fines for non-residents; GuideMeMalta: topless sunbathing",
+  "Amnesty International and Associated Press, 2023: abortion law in Malta",
+  "Ministry of Foreign Affairs of Serbia: registration of foreigners",
+  "Slovenia.si and In Your Pocket: visiting a Slovenian home; Al Jazeera and Euronews, November 2025: referendum on assisted dying",
+  "Vatican Museums: visitor rules; EWTN News and Catholic News Agency, January 2025: penalties for illegal entry; Holy See Press Office, 9 November 2017: end of cigarette sales",
+  "Library of Congress, In Custodia Legis: citizenship of Vatican City",
+  "Foreign ministry of San Marino (esteri.sm) and World Travel Guide: length of stay, passport stamp, Captains Regent",
+  "European Central Bank: euro in Bulgaria from 1 January 2026; Jurist and Global Voices, 2024: Bulgarian law on schools",
+  "Human Rights Watch and Reform.news, 2026: law on 'propaganda' in Belarus; Euroradio, 2026: arrests of visitors in Belarus",
+  "Expats.cz and Radio Prague, 2026: cannabis rules and the ban on promoting communism; Expats.cz: nudity at Czech pools",
+  "Your Europe (European Union): road rules and safety in Hungary; CMS Law, 2025: Hungarian drug laws",
+  "Notes from Poland, April 2025: photography ban at 25 000 sites",
+  "Romania Insider: tips on the receipt (law 376/2022), law on Legionary symbols; Agerpres and Radio Romania International, November 2025: fines for feeding bears",
+  "European Union Agency for Asylum and Human Rights Watch: Russian laws on 'extremist' content and the ban on the 'LGBT movement'",
+  "The Moscow Times: how to shake hands in Russia",
+  "PBS, Euronews and STVR, 2025: constitutional amendment in Slovakia; The Brussels Times, 2025: speed limit on pavements; SME Spectacular Slovakia: tips for restaurants",
+  "Verkhovna Rada, Censor.net and Ukrainska Pravda, 2026: minute of silence, martial law",
+  "Cyprus Mail, 2025 and 2026: property cases; nudity rules on beaches",
+  "Toilet Guru, World Nomads and TNT Magazine: where toilet paper goes in the bin"
+ ]
+}
