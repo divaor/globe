@@ -24,13 +24,15 @@ import { Plants } from './plants';
 import { Crops } from './crops';
 import { loadFrieze } from './frieze';
 import { cardOf, type Crop } from './fields';
+import { ostiaBeast } from './ostia-cards';
+import type { Berth } from './ostia-work';
 import type { Port } from './work';
 import { DATES, USUAL, dayHour, townHour, type DateId } from './seasons';
 import { cityFile } from './files';
 import { landscapeOf } from './landscapes';
 import { fieldsMap, scenery, type Land } from './scenery';
 import { Clouds } from './clouds';
-import { TownLight, VertexLight, type Time } from './townlight';
+import { TownLight, VertexLight, type Lamp, type Time } from './townlight';
 import { Day, type Soul } from './day';
 import type { Animals } from './animals';
 import { beastCard } from './beast-cards';
@@ -88,6 +90,10 @@ export interface Town {
    * the sky's light on the meshes' vertices starts in their file. */
   note?: T5; walls?: XY[][]; light?: number; /** which app can draw it (FORMAT) */ format?: number;
   shops?: Shop[]; mills?: Mill[]; stones?: Door[]; doors?: Door[];
+  /** Of Ostia, for its people (Phase 6, step 4): the great houses' street doors, openings that only have their boards, the lamps
+   * and the picture of their light (townlight.ts, Lit), the ships and the landing they lie at (ostia-work.ts). */
+  great?: Door[]; boards?: Shop[]; lamps?: Lamp[]; ground?: { file: string; at: XY; size: XY; cell: number };
+  ships?: Berth[]; landing?: number; bank?: XY[][]; ferries?: Door[]; cranes?: [number, number, number, number][];
   meshes: MeshIdx[]; bin: string;
   /** The insides of the houses to walk into (v0.85.0): a file of their own, loaded once the town is on the screen. */
   inside?: { meshes: MeshIdx[]; bin: string; /** where their share of the sky's light starts in the file (Ostia) */ light?: number };
@@ -96,7 +102,7 @@ export interface Town {
   /** The houses to walk into (v0.85.0): each in its own frame (o on its front, f inwards, l along it), the place it is
    * (h), its street doors and its rooms as [kind (an index in rooms), d0, d1, q0, q1, 1 if OpenStreetMap maps it]. */
   rooms?: string[];
-  houses?: { h?: string; o: XY; f: XY; l: XY; doors: XY[]; r: number[][] }[];
+  houses?: { h?: string; o: XY; f: XY; l: XY; doors?: XY[]; r: number[][] }[];
   /** What can be climbed about the older time (stairs, seats, the tops of high bases): outlines, x east, y north. */
   climb?: XY[][];
   /** What grows there, of a city that is still growing (its name changes with it). */
@@ -135,7 +141,7 @@ export const t5 = (t: T5 | undefined) => {
 };
 /** The newest kind of file this version of the app can draw (`format` in scripts/data/city3d/ostia/build-plan.mjs): the phone apps
  * read a growing city from the website, which may be ahead of them. */
-const FORMAT = 3, NEWER = 'newer';
+const FORMAT = 4, NEWER = 'newer';
 /** The detailed part of a city that has none. */
 const NO_PLAN: Plan = { origin: [0, 0], angle: 0, half: 0, floor: 0, streets: [], crossings: [], places: [], kinds: {}, shops: [], gardens: [], blocks: [], meshes: [], bin: '' };
 /** "about AD 200" at the start of a line. */
@@ -371,7 +377,7 @@ export class City3DView {
       h('div', { class: 'c3d-split-line' }), h('div', { class: 'c3d-split-knob' }, '⇆'), thenLabel, nowLabel);
     const close = h('button', { type: 'button', class: 'icon-btn c3d-close', 'aria-label': L('Close the 3D view', 'Cerrar la vista 3D') }, icon(X, 20));
     close.addEventListener('click', () => this.close());
-    this.soundEl = h('button', { type: 'button', class: 'icon-btn c3d-sound', hidden: !!def.bare || !hasSound() }) as HTMLButtonElement;
+    this.soundEl = h('button', { type: 'button', class: 'icon-btn c3d-sound', hidden: !hasSound() }) as HTMLButtonElement;
     this.soundEl.addEventListener('click', () => this.sound.toggle());
     this.showSound();
     const epochSeg = this.epochSeg = segmented<Epoch>('then', [{ value: 'then', label: first(def.then()) }, { value: 'now', label: L('Today', 'Hoy') }, { value: 'compare', label: L('Compare', 'Comparar') }], (v) => this.setEpoch(v));
@@ -470,7 +476,7 @@ export class City3DView {
         list,
         // (A city that is still growing has its meshes under a new name each time: its list says which.)
         this.def.bare ? list.then((t) => { if ((t!.format ?? 0) > FORMAT) throw new Error(NEWER); return bin(this.folder + t!.bin); }) : this.def.town ? bin(`${this.def.town}.bin`) : Promise.resolve(null),
-        this.def.bare ? TownLight.none(this.folder, renderer) : TownLight.load(this.folder, renderer, loadBin, this.info.hour),
+        this.def.bare ? list.then(async (t) => TownLight.none(this.folder, renderer, t?.ground && t.lamps ? { ...t.ground, lamps: t.lamps, picture: await bin(this.folder + t.ground.file).catch(() => null) } : undefined)) : TownLight.load(this.folder, renderer, loadBin, this.info.hour),
         // (Without them the town ends at its walls.)
         Promise.all((this.def.outside ?? []).map((f) => get<Outside>(f).catch(() => null))).then((l) => l.filter((o) => o !== null)),
         // The scanned surfaces, small ones first; without them the town is drawn plain.
@@ -583,16 +589,16 @@ export class City3DView {
     this.info.state = 'ready';
     this.status.textContent = '';
     this.night = new Night(light, this.clouds, this.sun, townLight, this.scene, THEN);
+    this.shutters = new Shutters([...plan.shops, ...(town?.shops ?? []), ...(town?.boards ?? [])], plan.floor, this.scans, townLight, THEN);
+    this.scene.add(this.shutters.mesh);
+    const people = await import('./people').catch(() => null);
+    if (people && !this.closed) void people.addPeople(this);
     if (this.def.bare) {
       this.loop(); void this.fields();
       await Promise.all([this.loadWalkMap(), town?.inside ? this.loadInside(this.def.file, town.inside) : null, town?.plants ? this.grow() : null, ...this.maps]);
       if (!this.closed) this.readyAhead();
       return;
     }
-    this.shutters = new Shutters([...plan.shops, ...(town?.shops ?? [])], plan.floor, this.scans, townLight, THEN);
-    this.scene.add(this.shutters.mesh);
-    const people = await import('./people').catch(() => null);
-    if (people && !this.closed) void people.addPeople(this);
     this.loop();
     if (town) void this.plant();
     void townLight.today(this.info.hour, light.sun <= 0, this.clock);
@@ -899,12 +905,14 @@ export class City3DView {
     }
   }
 
+  /** When today's site closes. */
+  get closes() { return this.def.bare ? 19 : closesAt(this.info.date); }
   /** What the town is doing at this hour, in a few words (day.ts has the reasons). */
   private doing() {
-    if (this.def.bare) return '';
     const h = this.info.hour, { rise, set } = this.sun, R = (roman: number) => rise + ((set - rise) * roman) / 12;
     // Today the ruins are a site to visit: 9 to 17 from 15 October to 15 March, 9 to 19 the rest of the year.
-    if (this.info.epoch === 'now' && closesAt(this.info.date) === 19) return h >= 9 && h < 19 ? L('The site is open to visitors, from 9:00 to 19:00', 'El sitio está abierto a las visitas, de 9:00 a 19:00') : L('The site is closed: nobody about', 'El sitio está cerrado: no hay nadie');
+    if (this.info.epoch === 'now' && this.def.bare) return h >= 9 && h < 19 ? L('By day the ruins are open to visitors', 'De día, las ruinas están abiertas a las visitas') : L('The ruins are closed: nobody about', 'Las ruinas están cerradas: no hay nadie');
+    if (this.info.epoch === 'now' && this.closes === 19) return h >= 9 && h < 19 ? L('The site is open to visitors, from 9:00 to 19:00', 'El sitio está abierto a las visitas, de 9:00 a 19:00') : L('The site is closed: nobody about', 'El sitio está cerrado: no hay nadie');
     if (this.info.epoch !== 'now' && (this.inFields || this.toFields > 0)) return this.farming();
     if (this.info.epoch === 'now') return h >= 9 && h < 17 ? L('The site is open to visitors, from 9:00 to 17:00', 'El sitio está abierto a las visitas, de 9:00 a 17:00') : L('The site is closed: nobody about', 'El sitio está cerrado: no hay nadie');
     if (h < rise - 1) return L('Night: only the bakers are at work', 'Noche: solo trabajan los panaderos');
@@ -1028,6 +1036,8 @@ export class City3DView {
         if (seen) open = Math.min(Math.log2(DAYLIGHT) - s / n, 3.6);
       }
       if (n) ev = Math.max(0, open, Math.min((Math.log2(DAYLIGHT) - s / n) * 0.85, 2.8));
+      // (Rooms whose light is worked out by their distance from the door are never as dark as those the rays are followed in.)
+      if (this.def.bare && this.clock > this.sun.rise && this.clock < this.sun.set) ev *= 1.9;
       if (this.dim && Math.hypot(pos.x - this.dim.at.x, pos.z - this.dim.at.z) < 4) ev += this.dim.ev;
       if (this.light) this.light.nearAir.value = 2 ** -this.evEye;
     } else if (this.light) this.light.nearAir.value = 1;
@@ -1813,7 +1823,7 @@ export class City3DView {
     // Someone, unless the animal is nearer.
     const one = epoch === 'then' ? this.folk.then?.hit(ray, Math.min(hit?.distance ?? 120, 120)) : null;
     if (one && !(beast && Math.hypot(beast.x - ray.origin.x, beast.z - ray.origin.z) < one.d - 0.4)) { this.personCard(one.who); return; }
-    if (beast) { this.renderCard({ ...beastCard(beast.card), sub: [] }, epoch); return; }
+    if (beast) { this.renderCard({ ...beastCard(beast.card), ...(this.def.bare ? ostiaBeast(beast.card) : {}), sub: [] }, epoch); return; }
     if (open) {
       // The open land, or the water: on foot, there; from the air, what it is.
       const p: XY = [open.x, -open.z], wet = open.y < this.land![epoch].sea + 0.02;
@@ -1841,12 +1851,12 @@ export class City3DView {
   /** The card of someone in the street, with a way to follow them. */
   private personCard(who: Who) {
     const soul = this.crowd?.soul(who);
-    if (!soul) { if (who.part) this.renderCard(folkCard(who.part, statusOf(who.part, Math.round(who.look[0] * 997 + who.look[8] * 991)))); return; }
+    if (!soul) { if (who.part) this.renderCard(folkCard(who.part, statusOf(who.part, Math.round(who.look[0] * 997 + who.look[8] * 991)), undefined, '', this.def.bare)); return; }
     // (One of the four: their own story.)
     if (soul.life) { if (this.following?.soul !== soul) this.followPerson(soul); return; }
     const { i, on } = Day.at(soul, this.clock), b = h('button', { type: 'button', class: 'c3d-out c3d-follow' }, icon(Footprints, 16), L('Follow', 'Seguir'));
     b.addEventListener('click', () => this.followPerson(soul));
-    this.renderCard(folkCard(soul.role, soul.status, soul, nowLine(soul.stays[i], on >= 0)), 'then', this.following?.soul === soul ? undefined : b);
+    this.renderCard(folkCard(soul.role, soul.status, soul, nowLine(soul.stays[i], on >= 0), this.def.bare), 'then', this.following?.soul === soul ? undefined : b);
   }
 
   /** The card of what is at a plan point: a known place (a house, the baths, a bakery), else the shop or workshop
@@ -2212,7 +2222,7 @@ export class City3DView {
     // (The line below the clock, as one goes out at a gate or over the wall, or comes in.)
     if (this.info.frames % 40 === 0) {
       const f = this.focus(), out = f.dist < 700 && this.outside(f.x, f.z);
-      if (out !== this.inFields) { this.inFields = out; this.toFields = 0; this.showClock(); }
+      if (!this.def.bare && out !== this.inFields) { this.inFields = out; this.toFields = 0; this.showClock(); }
     }
     this.tick(dt);
     if (this.shutters && this.info.epoch !== 'now') { const f = this.focus(); if (this.shutters.update(this.clock, f.x, f.z)) this.placeShadow(true); }

@@ -4,6 +4,7 @@
 import { L } from '../app/i18n';
 import type { Soul, Stay } from './day';
 import type { Status } from './lives';
+import { ostiaAbout } from './ostia-cards';
 import type { Role } from './roles';
 
 export function statusName(s: Status): string {
@@ -62,6 +63,10 @@ export function roleName(r: Role, s?: Soul): string {
     case 'gardener': return L('In the vegetable garden', 'En la huerta');
     case 'steward': return L('The farm’s steward', 'El capataz de la granja');
     case 'farmhand': return L('At work on the farm', 'Trabajando en la granja');
+    // In Ostia (ostia-work.ts).
+    case 'merchant': return L('A merchant', 'Un comerciante');
+    case 'bather': return L('At the baths', 'En las termas');
+    case 'fireman': return L('A fireman', 'Un bombero');
     case 'life': return '';
   }
 }
@@ -157,7 +162,7 @@ function about(r: Role): [string, string] {
       L('In the Villa of the Mysteries a seal was found with the name of Lucius Istacidius Zosimus, a freedman who may have run it.', 'En la Villa de los Misterios se halló un sello con el nombre de Lucio Istacidio Zósimo, un liberto que quizá la administraba.')];
     case 'farmhand': return [L('There is always something to do: sweep the yard, draw water, see to the jars.', 'Siempre hay algo que hacer: barrer el patio, sacar agua, cuidar las tinajas.'),
       L('In 2021 a room of 16 m² was found in a villa north of Pompeii, with three beds, a chest and stored jars: probably where enslaved people slept.', 'En 2021 se halló en una villa al norte de Pompeya un cuarto de 16 m² con tres camas, un arcón y ánforas guardadas: probablemente dormían allí personas esclavizadas.')];
-    case 'life': return ['', ''];
+    case 'merchant': case 'bather': case 'fireman': case 'life': return ['', ''];
   }
 }
 
@@ -179,9 +184,9 @@ export function nowLine(st: Stay, walking: boolean): string {
   }
 }
 
-/** The card of someone in the street. */
-export function folkCard(role: Role, status: Status, soul?: Soul, now = ''): { name: string; sub: string[]; text: string; today: string; note: string } {
-  const [text, found] = about(role);
+/** The card of someone in the street; `ostia`: with what has been found there. */
+export function folkCard(role: Role, status: Status, soul?: Soul, now = '', ostia = false): { name: string; sub: string[]; text: string; today: string; note: string } {
+  const all = about(role), own = ostia ? ostiaAbout(role) : [null, null], [text, found] = [own[0] ?? all[0], own[1] ?? all[1]];
   return {
     name: roleName(role, soul), sub: [statusName(status), now].filter(Boolean), text: [text, statusText(status)].filter(Boolean).join(' '), today: found,
     note: L('An invented person. Looks did not tell the enslaved from the free: the Senate once thought of giving slaves a dress of their own, Seneca writes, until it saw the danger that they might start counting the free.', 'Una persona inventada. El aspecto no distinguía a los esclavos de los libres: el Senado pensó una vez en darles un traje propio, cuenta Séneca, hasta que vio el peligro de que se pusieran a contar a los libres.'),

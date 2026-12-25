@@ -47,6 +47,8 @@ export interface TownPlan {
   /** The four whose day can be followed (lives.ts). */
   lives?: LifePlan[];
   rise: number; set: number;
+  /** How full its streets are against Pompeii's; left out: as its doors are to Pompeii's. */
+  full?: number;
 }
 
 type Rand = () => number;
@@ -328,7 +330,7 @@ export class Day {
     this.known();
     const { r, H } = this, some = <T>(a: T[]) => a[Math.floor(r() * a.length)], mix = (o: [string, number][]) => { let x = r() * o.reduce((s, q) => s + q[1], 0); for (const [k, w] of o) if ((x -= w) <= 0) return k; return o[0][0]; };
     const about = (h: number, by: number) => h + (r() - 0.5) * 2 * by;
-    const town = this.plan.doors.length / 1900; // (part of a town has part of its people)
+    const town = this.plan.full ?? this.plan.doors.length / 1900; // (part of a town has part of its people)
     const times = function* (n: number, f: (i: number) => void): Generator<void> { for (let i = 0; i < Math.round(n * Math.min(1, town)); i++) { f(i); if (i % 20 === 19) yield; } };
 
     // Those who keep the shops: behind the counter from the boards coming down to their going up.

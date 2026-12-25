@@ -29,8 +29,8 @@ const LANGS = ['en', 'es', 'pt', 'fr', 'de'], five = (t) => !!t && LANGS.every((
 
 // ---- the files
 const zipped = fs.readFileSync(path.join(DIR, T.bin)), bin = gunzipSync(zipped), bins = fs.readdirSync(DIR).filter((f) => f.endsWith('.bin'));
-const named = [T.bin, T.inside?.bin, T.walk, T.plants];
-check(T.format === 3 && bins.length === 4 && named.every((f) => /^(city|rooms|walk|plants)-[0-9a-f]{8}\.bin$/.test(f) && bins.includes(f)), `four files, each with the mark of what is in it (${named.join(', ')}), of a kind the app can draw`);
+const named = [T.bin, T.inside?.bin, T.walk, T.plants, T.ground?.file];
+check(T.format === 4 && bins.length === 5 && named.every((f) => /^(city|rooms|walk|plants|ground)-[0-9a-f]{8}\.bin$/.test(f) && bins.includes(f)), `five files, each with the mark of what is in it (${named.join(', ')}), of a kind the app can draw`);
 let points = 0, tris = 0, bad = 0;
 const top = { then: 0, now: 0 }, reach = [1e9, -1e9, 1e9, -1e9];
 // How high what stands about AD 200 is, on each square metre round the town; how much roof there is; surfaces that face the wrong way.
@@ -77,7 +77,7 @@ const cap = O.outlines.find((o) => o.id === 'w143735478').rings[0], at = places.
 check(inRing(at, cap) && Math.hypot(at[0], at[1]) < 60 && at[1] > places.forum.at[1] && Math.abs(T.origin[0] - 12.2883) < 1e-3 && Math.abs(T.origin[1] - 41.754) < 1e-3, 'the Capitolium stands north of the forum, where OpenStreetMap has it');
 check(T.ring.length === S.GROUND.length + 1 && S.GROUND.every(([x, z], i) => T.ring[i][0] === x && T.ring[i][1] === -z) && T.walls.flat().length === S.WALLS.length, 'the town’s ground and its wall are those of the land around it: the plan is up to date');
 check(T.streets.length > 40 && T.streets.some((s) => s.name === 'Decumano Massimo') && T.dug.length > 0, `${T.streets.length} streets by name, among them the Decumanus Maximus`);
-const inTown = T.places.filter((p) => p.kind !== 'land' && p.kind !== 'tomb' && p.kind !== 'later' && !inRing(p.at, T.ring));
+const inTown = T.places.filter((p) => p.kind !== 'land' && p.kind !== 'tomb' && p.kind !== 'later' && !['ship', 'barge', 'boat'].includes(p.kind) && !inRing(p.at, T.ring));
 check(inTown.length < T.places.length * 0.12, `the buildings lie inside the town’s ground, but ${inTown.length} beyond its edge`);
 
 // ---- the buildings about AD 200

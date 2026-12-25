@@ -32,7 +32,7 @@ export function heights(parts) {
   }
   return map;
 }
-const hAt = (map, x, y) => { const i = Math.floor(x - X0), j = Math.floor(y - Y0); return i < 0 || j < 0 || i >= W || j >= H ? -1 : map[j * W + i]; };
+export const hAt = (map, x, y) => { const i = Math.floor(x - X0), j = Math.floor(y - Y0); return i < 0 || j < 0 || i >= W || j >= H ? -1 : map[j * W + i]; };
 
 /** The share of the sky's light at a plan point (x, y, h) facing n = [east, north, up]. */
 export function share(map, x, y, h, n) {

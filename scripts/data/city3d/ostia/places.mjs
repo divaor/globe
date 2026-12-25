@@ -135,6 +135,7 @@ export function drawPlaces(M, B, R, X) {
     m(4.45, 10.9, 0.75, 2.2, 0, 0.85, 'counter'); for (const y of [10.3, 11.4]) { put('pot', P(4.42, y), 0.85, 90, GUESS, 1.3); lathe(I, 'bronze', T, P(4.42, y + 0.4), 0.85, [[0.16, 0], [0.19, 0.09], [0.17, 0.09], [0.001, 0.02]], 10, [90, 2, GUESS, 0]); }
     lathe(I, 'jar', T, P(1.15, 11.2), 0, [[0.52, 0], [0.56, 0.1], [0.42, 0.12], [0.38, -0.2], [0.001, -0.2]].map(([a, b]) => [a, b + 0.02]), 14, [120, 2, RECORDED, 0]); for (let j = 0; j < 4; j++) put('amphora', P(0.75 + j * 0.36, 8.3), LEVEL, 40 + 30 * j);
     table(P(11.6, 9.6), P.ang); table(P(13.4, 11.9), P.ang + 0.1); bench(P(14.3, 9.9), 0.42, 2.6, P.ang, 'counter');
+    R.life?.shop(S[2], [X1 - 7.5 - 1.45, X1 - 7.5 + 1.45, 3.05], 0.55, 'bar', P(6.1, 12.5));
     // Benches beside its doors, on the pavement.
     for (const [x, w] of [[4.98, 1.7], [10.02, 1.7]]) bench(P(x, Y1 + 0.24), w, 0.42, P.ang, 'stone', 0.45, RECORDED);
     // The yard.

@@ -23,9 +23,10 @@ import { builder } from './houses.mjs';
 import { layOut } from './layout.mjs';
 import { finder } from './plots.mjs';
 import { plantsFile } from './plants.mjs';
+import { groundLight, lampList, ledger } from './life.mjs';
 import { drawBasins, drawQuay } from './quay.mjs';
 import { roomer } from './rooms.mjs';
-import { heights, highest, indoors, lightOf } from './skylight.mjs';
+import { hAt, heights, highest, indoors, lightOf } from './skylight.mjs';
 
 const O = JSON.parse(readFileSync('scripts/data/city3d/ostia/osm-ostia.json', 'utf8')), OUT = 'public/data/city3d/ostia';
 const { hash, inMP, inRing, mpArea, ringArea } = geom;
@@ -108,7 +109,7 @@ const lay200 = layOut({ O, tools: { union, diff, inter, bufferLine }, streets, o
 const taken = union(road, squares, named), lots = diff(dug, taken), bare = diff(SITE, union(dug, taken));
 
 // ================================================================== the meshes
-const TILE = 200, grid = { x0: -900, y0: -700, w: TILE, h: TILE }, M = new Meshes(grid), I = new Meshes(grid), box0 = [-900, -700, 900, 700], rooms = roomer(I, builder(I));
+const TILE = 200, grid = { x0: -900, y0: -700, w: TILE, h: TILE }, M = new Meshes(grid), I = new Meshes(grid), box0 = [-900, -700, 900, 700], life = ledger(), rooms = roomer(I, builder(I), life);
 /** A floor cut into the tiles: the file counts in centimetres from each tile's middle. */
 function lay(mp, h, mat, layer, e) {
   for (let x = box0[0]; x < box0[2]; x += TILE) for (let y = box0[1]; y < box0[3]; y += TILE) {
@@ -215,7 +216,7 @@ for (const l of thick) for (let i = 1; i < l.pts.length; i++) {
   }
 }
 // About AD 200, the buildings.
-const B = builder(M);
+const B = builder(M, life);
 const { climb } = drawFamous(M, B, rooms);
 const filled = fillTown(M, B, lay200, { streets, squares: squares200, taken: hand, kindOf, rooms });
 const river = (() => { const r = up(GROUND), i = r.findIndex(([x, y]) => x === -600 && y === 40), j = r.findIndex(([x, y]) => x === 562 && y === 479); return r.slice(i, j + 1); })();
@@ -293,6 +294,8 @@ for (const p of PLACES) {
 }
 // The bank of the river, and the basins in the streets: ours, each with a card of its own.
 places.push({ id: 'bank', kind: 'quay', name: KINDS.quay.name, at: mid(quay.deck[0][0]).map(r2), poly: [...quay.deck, ...quay.low, ...diff(lay200.quay, road)].map((p) => round(p[0])), epoch: 'then' });
+/** The ships at the landing, each under its own outline. */
+quay.ships.forEach((s, i) => { const u = [Math.cos(s.ang), Math.sin(s.ang)], v = [-u[1], u[0]], a = s.L * 0.54, b = s.B / 2 + 0.3; places.push({ id: `ship${i}`, kind: s.kind, name: KINDS[s.kind].name, at: s.at.map(r2), poly: [round([[-a, -b * 0.5], [-a * 0.7, -b], [a * 0.7, -b], [a, -b * 0.4], [a, b * 0.4], [a * 0.7, b], [-a * 0.7, b], [-a, b * 0.5], [-a, -b * 0.5]].map(([x, y]) => [s.at[0] + u[0] * x + v[0] * y, s.at[1] + u[1] * x + v[1] * y]))], epoch: 'then' }); });
 basins.forEach((c, i) => places.push({ id: `basin${i}`, kind: 'basin', name: BASIN.name, at: c.map(r2), poly: [disc([...c, 1.3])], epoch: 'then' }));
 for (const [name, text] of Object.entries(STREETS)) {
   const s = streets.find((q) => q.name === name), l = s.lines.reduce((a, b) => (len(b) > len(a) ? b : a)), at = l[Math.floor(l.length / 2)];
@@ -324,6 +327,17 @@ const inParts = [...I.parts.values()].flat().filter((p) => p.n), t0 = performanc
 const insideSky = Buffer.concat(inLight.map((own) => { const v = Uint8Array.from(own, (s) => Math.round(127 * Math.sqrt(Math.min(1, s)))); return Buffer.from(v.map((b, i) => (b - (i > 3 ? v[i - 4] : 0)) & 255)); }));
 const inFile = save('rooms', inside.buf, insideSky);
 console.log(`rooms: ${inFile.kB} kB, ${inside.index.length} meshes, vertices ${inside.index.reduce((s, m) => s + m.n, 0)}, triangles ${inside.index.reduce((s, m) => s + m.ni / 3, 0)}; light in ${((performance.now() - t0) / 1e3).toFixed(0)} s`);
+// Where people walk: along the pavements, or in the narrow streets a little to one side; from which edge to which.
+// (Our own lanes only as far as their ground was laid: what stands in their way cuts them.)
+const laid = (l) => {
+  const runs = [[]];
+  for (let i = 1; i < l.line.length; i++) { const [a, b] = [l.line[i - 1], l.line[i]], n = Math.max(1, Math.round(Math.hypot(b[0] - a[0], b[1] - a[1]))); for (let k = i > 1 ? 1 : 0; k <= n; k++) { const p = [a[0] + ((b[0] - a[0]) * k) / n, a[1] + ((b[1] - a[1]) * k) / n]; if (inMP(p, l.mp) || inMP(p, road) || inMP(p, squares)) runs.at(-1).push({ p, end: k === n || !k }); else if (runs.at(-1).length) runs.push([]); } }
+  return runs.filter((r) => r.length > 6).map((r) => r.filter((q, i) => q.end || !i || i === r.length - 1).map((q) => q.p));
+};
+const tracks = [...streets.flatMap((s) => s.lines.map((line) => ({ c: s.c, line }))), ...lanes.flatMap((l) => laid(l).map((line) => ({ c: l.c, line })))].map(({ c, line }) => ({ w: r2(pavement(c) ? c - pavement(c) + 0.3 : c * 0.55), line: line.map((p) => p.map(r1)) }));
+// The light near the ground: the sky's, and the lamps'.
+const t1 = performance.now(), BOX = [-660, -550, 760, 500], glow = groundLight(BOX, map, hAt, [...parts, ...inParts], life.lamps), glowFile = save('ground', glow.bytes);
+console.log(`life: ${life.shops.length} shops (${['bar', 'bakery', 'workshop', 'shop'].map((k) => `${life.shops.filter((s) => s.kind === k).length} ${k}`).join(', ')}), ${life.boards.length} more with boards, ${life.doors.length} doors, ${life.great.length} great houses, ${life.mills.length} mills, ${life.lamps.length} lamps, ${quay.ships.length} ships (${quay.ships.map((s) => s.kind).join(' ')}); light on the ground ${glowFile.kB} kB in ${((performance.now() - t1) / 1e3).toFixed(0)} s`);
 // What grows, in and round the town.
 const plants = plantsFile(O, { trees: M.trees, open: (x, y) => inMP([x, y], bare), town: shut(up(GROUND)) }), plantFile = save('plants', plants.file);
 console.log(`plants: ${plants.then} about AD 200, ${plants.now} today; ${plantFile.kB} kB`);
@@ -335,8 +349,11 @@ const french = (k, v) => (k === 'fr' && typeof v === 'string' ? v.replace(/ ([:;
 writeFileSync(`${OUT}/city.json`, JSON.stringify({
   about: 'Ostia, about AD 200 and today; made by scripts/data/city3d/ostia/build-plan.mjs. The walls, streets, outlines and names © OpenStreetMap contributors, ODbL 1.0; the coast, river and harbours traced from Salomon and others, PLoS ONE 2016, 11(9), e0162587 (CC BY 4.0).',
   origin: O.origin, floor: 0, bounds: [-640, -545, 735, 482], ring: round(RING), walls: [round(up(WALLS))], note: NOTE,
-  streets: streets.map((s) => ({ name: s.name, cls: s.c > 3.2 ? 'main' : 'street', c: s.c, lines: s.lines.map((l) => l.map((p) => p.map(r1))) })),
-  walks: [], places, kinds: { ...KINDS, basin: BASIN, ...Object.fromEntries(roomKinds.map((k) => [`room-${k}`, ROOMS[k]])) }, labels, spots, dug: dug.map((p) => round(p[0])), meshes: index, bin, light: buf.byteLength, inside: { meshes: inside.index, bin: inFile.file, light: inside.buf.byteLength }, rooms: roomKinds, houses, climb: climb.map(round), plants: plantFile.file, format: 3,
+  streets: streets.map((s) => ({ name: s.name, cls: s.c >= 3 || ['Via dei Molini', 'Semita dei Cippi'].includes(s.name) ? 'main' : 'street', c: s.c, lines: s.lines.map((l) => l.map((p) => p.map(r1))) })),
+  walks: tracks, doors: life.doors, great: life.great, shops: life.shops, boards: life.boards, mills: life.mills,
+  ground: { file: glowFile.file, at: glow.at, size: glow.size, cell: glow.cell }, lamps: lampList(life.lamps),
+  ships: quay.ships.map((s) => ({ kind: s.kind, load: s.load, at: s.at.map(r2), ang: Math.round(s.ang * 1e4) / 1e4, L: r2(s.L), B: r2(s.B), n: s.n.map((v) => Math.round(v * 1e4) / 1e4), d: s.d.map((v) => Math.round(v * 1e4) / 1e4), edge: r2(s.edge), deck: r2(s.deck), rail: r2(s.rail), plank: r2(s.plank) })), landing: quay.level, bank: quay.bank.map((l) => l.map((p) => p.map(r1))), ferries: quay.ferries.map(([x, y, a]) => [r1(x), r1(y), r2(a)]), cranes: quay.cranes.map((c) => c.map(r1)),
+  places, kinds: { ...KINDS, basin: BASIN, ...Object.fromEntries(roomKinds.map((k) => [`room-${k}`, ROOMS[k]])) }, labels, spots, dug: dug.map((p) => round(p[0])), meshes: index, bin, light: buf.byteLength, inside: { meshes: inside.index, bin: inFile.file, light: inside.buf.byteLength }, rooms: roomKinds, houses, climb: climb.map(round), plants: plantFile.file, format: 4,
 }, french) + '\n');
 const by = {};
 for (const m of index) by[m.mat] = (by[m.mat] ?? 0) + m.ni / 3;
