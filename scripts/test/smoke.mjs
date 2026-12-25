@@ -11228,8 +11228,9 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await page.context().close();
 }
 
-// 92b. Ostia in 3D (Phase 6, step 1), on a phone: Ostia's card has "See its ground plan in 3D". About AD 200 the Tiber's old bend and the
-// sea lie where today there are fields; a tap on the Capitolium gives its card, bare ground says it isn't mapped. There is nobody
+// 92b. Ostia in 3D (Phase 6, steps 1 and 2), on a phone: Ostia's card has "See it from the air in 3D". About AD 200 the Tiber's old bend
+// and the sea lie where today there are fields; a tap on the Capitolium gives its card, a house and a lane where nothing is mapped say that
+// they are made up, the Round Temple that it wasn't there yet; the ground there today says it isn't mapped. There is nobody
 // to follow and nowhere to walk yet, so those buttons aren't there. Compare shows both times; back closes it; the search finds it.
 {
   const { page, errors } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=12.288,41.754,8&lang=en');
@@ -11246,16 +11247,16 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     const v = window.atlas.city3d.view, i = v.info, text = () => document.querySelector('.c3d-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '', card = (at, t, mat) => { v.showCard(at, t, mat); const s = text(); v.hideCard(); return s; };
     const wet = (t, x, y) => v.land[t].at(x, -y) < v.land[t].sea;
     const out = { state: i.state, error: i.error, title: document.querySelector('.c3d-title strong')?.textContent, meshes: i.meshes, triangles: i.triangles, people: i.people, buttons: [...document.querySelectorAll('.c3d .seg-btn')].filter((b) => b.offsetParent).map((b) => b.textContent).join(), spots: document.querySelectorAll('.c3d-goto option').length,
-      capitolium: card([-25.5, 43.1], 'then', 'brick'), bare: card([350, -120], 'then', 'meadow'), river: card([-700, 1200], 'then', 'water'), lagoon: [wet('then', 2000, 1200), wet('now', 2000, 1200)] };
+      capitolium: card([-25.5, 43.1], 'then', 'brick'), bare: card([150, 330], 'now', 'meadow'), house: card([330, 20], 'then', 'brick'), lane: card([330, 20], 'then', 'paving'), round: card([-37, -55], 'then', 'slabs'), river: card([-700, 1200], 'then', 'water'), lagoon: [wet('then', 2000, 1200), wet('now', 2000, 1200)] };
     v.setEpoch('compare');
     await new Promise((r) => setTimeout(r, 800));
     out.compare = i.epoch;
     return out;
   });
-  check(/See its ground plan in 3D \(preview\)/.test(btn) && o.state === 'ready' && /Ostia, about AD 200/.test(o.title) && o.meshes > 200 && o.triangles > 100000 && o.people === 0 && o.buttons === 'About AD 200,Today,Compare' && o.spots > 10 && o.compare === 'compare',
-    `Ostia's ground plan opens from its card ("${btn}"): ${o.title}, ${o.meshes} meshes, ${Math.round(o.triangles)} triangles; ${o.buttons} ${o.error}`);
-  check(/^Capitolium Temple/.test(o.capitolium) && /^Not mapped/.test(o.bare) && /^The Tiber/.test(o.river) && o.lagoon.join() === 'true,false',
-    `its cards: "${o.capitolium.slice(0, 60)}…", "${o.bare.slice(0, 50)}…", "${o.river.slice(0, 40)}…"; the lagoon was water and is land (${o.lagoon.join()})`);
+  check(/See it from the air in 3D \(preview\)/.test(btn) && o.state === 'ready' && /Ostia, about AD 200/.test(o.title) && o.meshes > 200 && o.triangles > 300000 && o.people === 0 && o.buttons === 'About AD 200,Today,Compare' && o.spots > 10 && o.compare === 'compare',
+    `Ostia opens from its card ("${btn}"): ${o.title}, ${o.meshes} meshes, ${Math.round(o.triangles)} triangles; ${o.buttons} ${o.error}`);
+  check(/^Capitolium Temple/.test(o.capitolium) && /^Not mapped/.test(o.bare) && /^Imagined building/.test(o.house) && /^Imagined lane/.test(o.lane) && /^Round Temple Built after AD 200/.test(o.round) && /^The Tiber/.test(o.river) && o.lagoon.join() === 'true,false',
+    `its cards: "${o.capitolium.slice(0, 60)}…", "${o.bare.slice(0, 50)}…", "${o.house.slice(0, 40)}…", "${o.lane.slice(0, 40)}…", "${o.round.slice(0, 40)}…", "${o.river.slice(0, 40)}…"; the lagoon was water and is land (${o.lagoon.join()})`);
   await F(() => window.atlas.shell.back());
   await page.waitForTimeout(500);
   const shut = await F(() => !window.atlas.city3d.isOpen && !document.querySelector('.c3d')), hits = await F(() => window.atlas.shell.search.extra.flatMap((f) => f('ostia 3d', (s) => (/Ostia in 3D/i.test(s) ? 80 : 0))).map((h) => h.label));
