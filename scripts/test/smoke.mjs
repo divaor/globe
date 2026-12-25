@@ -12137,7 +12137,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await page.selectOption('.customs-me [data-customs="home"]', 'MEX'); await wait(300);
   const m0 = await F(() => ({ info: window.atlas.customs.info, saved: JSON.parse(localStorage.getItem('atlas-globe:customs-me') ?? '{}'), own: document.querySelectorAll('.customs-me [data-own]').length, about: document.querySelectorAll('.customs-me [data-about]').length,
     most: [...document.querySelectorAll('[data-near="most"] [data-iso]')].map((b) => b.dataset.iso), least: [...document.querySelectorAll('[data-near="least"] [data-iso]')].map((b) => b.dataset.iso) }));
-  check(m0.info.me && m0.info.home === 'MEX' && m0.saved.home === 'MEX' && m0.own >= 26 && m0.about === 9 && m0.most.length === 8 && m0.least.length === 8 && !m0.most.some((c) => m0.least.includes(c)),
+  check(m0.info.me && m0.info.home === 'MEX' && m0.saved.home === 'MEX' && m0.own >= 26 && m0.about === 10 && m0.most.length === 8 && m0.least.length === 8 && !m0.most.some((c) => m0.least.includes(c)),
     `What's normal to me, from Mexico: ${m0.own} answers; least surprising ${m0.most.slice(0, 4).join(', ')}, most ${m0.least.slice(0, 4).join(', ')}`);
 
   // Japan's page: the comparison, before every subject.
