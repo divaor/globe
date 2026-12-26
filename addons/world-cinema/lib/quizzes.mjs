@@ -139,9 +139,11 @@ export function buildQuizzes(D, K, lessons, log) {
     return choice(`When does “${f.title}” (made in ${f.year}) take place, in the story?`, century(y), shuffle(uniq([-300, -200, -100, 100, 200, 300].map((d) => century(y + d || 1)).filter((x) => x !== century(y))), r), base);
   }));
   push({ id: 'made-when', group: 'Time', name: 'When was it made?', icon: '📅', desc: 'The year each film came out', music: music.mixed }, lv(1).map((f) => ({ type: 'year', q: `When did “${f.title}” (${f.by}) come out?`, year: f.year, item: f.id, note: about(f) })));
-  const orders = (pool, val, q, n, gap, show) => { const out = [], seen = new Set(); for (let i = 0; i < n * 2 && out.length < n; i++) { const xs = shuffle(pool, r).filter((f, k, a) => a.findIndex((g) => Math.abs(val(g) - val(f)) < gap) === k).slice(0, 4); if (xs.length < 4) break; const key = xs.map((f) => f.id).sort().join('|'); if (seen.has(key)) continue; seen.add(key); out.push({ type: 'order', q, low: 'Earliest', high: 'Latest', things: xs.map((f) => ({ text: show(f), value: val(f) })), note: xs.slice().sort((a, b) => val(a) - val(b)).map((f) => `${f.title}: ${fmtYear(val(f))}`).join(' · ') }); } return out; };
-  push({ id: 'made-order', group: 'Time', name: 'Which came first?', icon: '⏳', desc: 'Four films in the order they were made', music: music.mixed }, orders(lv(1), (f) => f.year, 'Put them in the order they came out, earliest first.', 150, 1, (f) => f.title));
-  push({ id: 'set-order', group: 'Time', name: 'History in order', icon: '🏺', desc: 'Four films in the order of the time they are SET in', music: music.epic }, orders(timed.filter((f) => f.level <= 2), (f) => f.setting.from, 'Put them in order of the time they are SET in (the story’s time), earliest first.', 200, 12, label));
+  const times = new Map(); for (const f of films) times.set(f.title, (times.get(f.title) ?? 0) + 1);
+  const only = (f) => (times.get(f.title) === 1 ? f.title : label(f));   // the year only to tell films of one title apart
+  const orders = (pool, val, q, n, gap, show) => { const out = [], seen = new Set(); for (let i = 0; i < n * 2 && out.length < n; i++) { const xs = shuffle(pool, r).filter((f, k, a) => a.findIndex((g) => Math.abs(val(g) - val(f)) < gap) === k).slice(0, 4); if (xs.length < 4) break; const key = xs.map((f) => f.id).sort().join('|'); if (seen.has(key)) continue; seen.add(key); out.push({ type: 'order', q, low: 'Earliest', high: 'Latest', things: xs.map((f) => ({ text: show(f), value: val(f) })), note: cap(xs.slice().sort((a, b) => val(a) - val(b)).map((f, i) => `${i + 1}. ${f.title}: ${f.setting?.place ? `set in ${f.setting.place}` : `made in ${D.cname(f.countries[0])}`}`).join(' · '), 300) }); } return out; };
+  push({ id: 'made-order', group: 'Time', name: 'Which came first?', icon: '⏳', desc: 'Four films in the order they were made', music: music.mixed }, orders(lv(1), (f) => f.year, 'Put them in the order they came out, earliest first.', 150, 1, only));
+  push({ id: 'set-order', group: 'Time', name: 'History in order', icon: '🏺', desc: 'Four films in the order of the time they are SET in', music: music.epic }, orders(timed.filter((f) => f.level <= 2), (f) => f.setting.from, 'Put them in order of the time they are SET in (the story’s time), earliest first.', 200, 12, only));
   push({ id: 'films-era', group: 'Time', name: 'Films in their age', icon: '🕰️', desc: 'Silent, studio, new wave, digital: which age of cinema?', music: music.mixed, generate: [{ ask: 'era', from: { cat: 'film' }, prompt: 'Which age of cinema is “{name}” from?', count: 7 }, { ask: 'order', from: { cat: 'film', tags: ['level-1'] }, prompt: 'Put them in the order they came out, earliest first.', count: 3 }] });
 
   // ======== True or invented ========
@@ -226,11 +228,27 @@ export function buildQuizzes(D, K, lessons, log) {
     const d = directors.find((x) => x.id === id); if (d) return d.birthAt ? { at: d.birthAt, label: `${d.name}: born in ${d.birthplace}`, icon: '🎬' } : null;
     return spotAt(id);
   };
+  // A term leads to a film that shows it; a hand-written question to the film or director it names, or else to the page of
+  // its lesson that tells the answer; films put in order to all their places, joined in the right order.
+  const termPlace = new Map(D.learning.terms.filter((t) => t?.id).map((t) => [`term-${slug(t.id)}`, (t.examples ?? []).map((e) => e?.film).concat(t.film ?? []).filter((id) => filmById.get(id)?.at).map(placeAfter).find(Boolean) ?? null]));
+  const said = [...films.filter((f) => f.at && (f.title.length >= 8 || / /.test(f.title))).map((f) => [f.title, f.id]), ...directors.filter((d) => d.birthAt && / /.test(d.name)).map((d) => [d.name, d.id])].sort((a, b) => b[0].length - a[0].length);
+  const named = (x) => { const t = [x.q, x.answer, x.note].filter((v) => typeof v === 'string').join(' · '); const hit = said.find(([n]) => { const i = t.indexOf(n); return i >= 0 && !/[\p{L}\d]/u.test(t[i - 1] ?? ' ') && !/[\p{L}\d]/u.test(t[i + n.length] ?? ' '); }); return hit ? placeAfter(hit[1]) : null; };
+  const long = (t) => new Set(fold(t).split(' ').filter((w) => w.length > 4));
+  const lessonStops = new Map(lessons.map((l) => [`lq-${l.id}`, l.stops.map((st) => ({ st, words: long(`${st.title} ${st.text}`) }))]));
+  const page = (z, x) => { const stops = lessonStops.get(z.id); if (!stops) return null; const ws = [...long([x.q, x.answer, x.note].join(' '))]; const best = stops.map((o) => [ws.filter((w) => o.words.has(w)).length, o.st]).sort((a, b) => b[0] - a[0])[0]; return best?.[0] ? { at: best[1].at, label: best[1].pins?.[0]?.label ?? best[1].title, icon: best[1].icon } : null; };
+  const byLabel = new Map(films.map((f) => [only(f), f]));
+  const several = (x) => {
+    const fs = [...x.things].sort((a, b) => a.value - b.value).map((t) => byLabel.get(t.text)).filter((f) => f?.at); if (fs.length < 3) return null;
+    const v = fs.reduce((o, f) => { const [a, b] = f.at.map((d) => (d * Math.PI) / 180); return [o[0] + Math.cos(b) * Math.cos(a), o[1] + Math.cos(b) * Math.sin(a), o[2] + Math.sin(b)]; }, [0, 0, 0]), flat = Math.hypot(v[0], v[1]);
+    const at = [Math.atan2(v[1], v[0]), Math.atan2(v[2], flat)].map((d) => Math.round((d * 1800) / Math.PI) / 10), far = Math.max(...fs.map((f) => km(at, f.at)));
+    return { at, zoom: Math.max(2.2, Math.min(6, 1 + Math.log2(5000 / far))), pins: fs.map((f, i) => ({ at: f.at, label: cap(`${i + 1}. ${f.title}`, 48) })), route: fs.map((f) => f.at) };
+  };
   let placed = 0, total = 0;
   for (const z of quizzes) for (const x of z.questions ?? []) {
     total++; if (x.after) { placed++; continue; }
     const journey = x.type === 'clues' && x.clues.filter((c) => c.at).length >= 2; if (journey) { placed++; continue; }   // the app shows its whole route
-    const p = x.item ? placeAfter(x.item) : null; if (!p) continue;
+    if (x.type === 'order') { const a = several(x); if (a) { x.after = a; placed++; continue; } }
+    const p = (x.item ? placeAfter(x.item) ?? termPlace.get(x.item) : null) ?? named(x) ?? page(z, x); if (!p) continue;
     x.after = { at: p.at, zoom: x.type === 'tap' ? 6 : 5, pins: [{ at: p.at, label: cap(p.label, 60), icon: p.icon }] }; placed++;
   }
 

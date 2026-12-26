@@ -795,7 +795,7 @@
    },
    {
     "title": "Seven against forty",
-    "text": "Farmers hire masterless samurai for three bowls of rice a day. Akira Kurosawa wrote a biography for each villager and filmed the last battle in icy rain. Hollywood turned it into a western, others into science fiction.",
+    "text": "Farmers who can offer nothing but rice hire masterless samurai. Akira Kurosawa wrote a biography for each villager and filmed the last battle in icy rain. Hollywood turned it into a western, others into science fiction.",
     "place": "Izu Peninsula",
     "at": [
      138.95,
@@ -824,8 +824,8 @@
     "film": "my-neighbor-totoro-1988"
    },
    {
-    "title": "The well",
-    "text": "A video tape kills whoever watches it, seven days later. Hideo Nakata needed little blood: a figure with wet hair climbs out of a well, then out of the television. A new wave of horror films spread from here.",
+    "title": "The cursed tape",
+    "text": "A video tape kills whoever watches it, seven days later. Hideo Nakata needed little blood: a figure with wet hair climbs out of a well, then out of the television. The trail leads to the volcanic island of Ōshima. A new wave of horror films spread from here.",
     "place": "Izu Ōshima",
     "at": [
      139.395,
@@ -984,7 +984,7 @@
    },
    {
     "title": "The hall of mirrors",
-    "text": "A prince loves a dancer, and his father, the emperor Akbar, will not have it. For one song a palace of mirrors was built in a Bombay studio. K. Asif worked on his film for more than a decade, through money troubles, a partition and a change of cast.",
+    "text": "A prince loves a dancer, and his father, the emperor Akbar, will not have it. For one song a palace of mirrors was built in a Bombay studio. K. Asif worked on his film for more than a decade, through money troubles, the partition of India and a change of cast.",
     "place": "Agra",
     "at": [
      78.0081,
@@ -1096,7 +1096,7 @@
    },
    {
     "type": "choice",
-    "q": "In which European country do the lovers of Dilwale Dulhania Le Jayenge meet?",
+    "q": "In which country do the lovers of Dilwale Dulhania Le Jayenge grow close on their journey?",
     "answer": "Switzerland",
     "wrong": [
      "Italy",
@@ -1149,11 +1149,11 @@
   "icon": "🐉",
   "group": "world",
   "level": 2,
-  "desc": "Three cinemas, one written language, and a century of departures.",
+  "desc": "Three cinemas, many languages, and a century of departures.",
   "pages": [
    {
     "title": "The goddess",
-    "text": "In the 1930s Shanghai was the Hollywood of the East. Ruan Lingyu plays a mother who sells herself at night so that her son can go to school. She was the greatest star of Chinese silent film. A year later she took her own life, at 24, and huge crowds followed her coffin.",
+    "text": "In the 1930s Shanghai was the Hollywood of the East. Ruan Lingyu plays a mother who sells herself at night so that her son can go to school. She was the greatest star of Chinese silent film. A few months later she took her own life, at 24, and huge crowds followed her coffin.",
     "place": "Shanghai",
     "at": [
      121.4737,
@@ -1327,6 +1327,383 @@
      {
       "text": "Still Life",
       "value": 2006
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-korea",
+  "name": "Korea",
+  "icon": "🥢",
+  "group": "world",
+  "level": 2,
+  "desc": "From cut scripts to four Oscars in one night: how Seoul became a capital of film.",
+  "pages": [
+   {
+    "title": "Silence and scissors",
+    "text": "The film companies of Seoul used to have their offices in Chungmuro street. After the war there was a rich time around 1960, then came decades in which military governments cut scripts, scenes and songs. In 1996 the constitutional court declared this censorship illegal. It was as if someone had opened a window.",
+    "place": "Chungmuro, Seoul",
+    "at": [
+     126.995,
+     37.561
+    ]
+   },
+   {
+    "title": "A festival by the sea",
+    "text": "In September 1996 the port of Busan held its first film festival, and far more people came than there were seats. Today it is the most important meeting place of Asian film. Students, directors and fishmongers sit side by side in the tents on the beach.",
+    "place": "Busan",
+    "at": [
+     129.127,
+     35.171
+    ]
+   },
+   {
+    "title": "A photograph for later",
+    "text": "A photographer who will soon die falls quietly in love with a traffic warden. There is no farewell speech. The small photo shop in Gunsan was built for the film and is now a place that lovers visit. Korean melodrama can also whisper.",
+    "place": "Gunsan",
+    "at": [
+     126.711,
+     35.987
+    ],
+    "film": "christmas-in-august-1998"
+   },
+   {
+    "title": "Between the lines",
+    "text": "Soldiers from the North and the South become friends at night, on the most dangerous border in the world. Park Chan-wook had to have the border post rebuilt, since nobody may film there. It opened in the year of the first summit between the two leaders and broke records.",
+    "place": "Panmunjom",
+    "at": [
+     126.677,
+     37.956
+    ],
+    "film": "joint-security-area-2000"
+   },
+   {
+    "title": "The face in the dark",
+    "text": "Two policemen hunt a murderer in the 1980s with their fists and with superstition, and fail. At the end one of them looks straight into the camera, because the director thought that the murderer might be sitting in the cinema. In 2019 the real man was identified, in prison.",
+    "place": "Hwaseong",
+    "at": [
+     126.831,
+     37.199
+    ],
+    "film": "memories-of-murder-2003"
+   },
+   {
+    "title": "The river bites back",
+    "text": "A monster crawls out of the Han, and a family of failures fights for its smallest member. Bong Joon-ho shows it in full daylight after a quarter of an hour. The beginning recalls a real case, in which formaldehyde from an American base ended up in the drains.",
+    "place": "Han River, Seoul",
+    "at": [
+     126.935,
+     37.527
+    ],
+    "film": "the-host-2006"
+   },
+   {
+    "title": "A cellar and a villa",
+    "text": "Rich and poor live only a few stairs apart. When it rains, the villa has a fine view and the cellar has the water. The comedy turns into a tragedy without our noticing where. In 2020 it won four Oscars, among them, as the first film not in English, the one for best picture.",
+    "place": "Seoul",
+    "at": [
+     126.964,
+     37.595
+    ],
+    "film": "parasite-2019"
+   },
+   {
+    "title": "The mountain and the sea",
+    "text": "A policeman falls for the widow of a man who fell from a rock. Park Chan-wook, known for revenge and blood, tells it almost without either. The telephone translates what she cannot say in Korean. Korean film can now do anything it likes.",
+    "place": "Busan",
+    "at": [
+     129.0756,
+     35.1796
+    ],
+    "film": "decision-to-leave-2022"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "choice",
+    "q": "In which city is Korea's great film festival held?",
+    "answer": "Busan",
+    "wrong": [
+     "Daegu",
+     "Incheon",
+     "Jeju"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "What did the constitutional court abolish in 1996?",
+    "answer": "Film censorship",
+    "wrong": [
+     "Cinema tickets",
+     "Foreign films",
+     "The film schools"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "Where do the soldiers of Joint Security Area meet?",
+    "answer": "On the border between North and South Korea",
+    "wrong": [
+     "On an island off Japan",
+     "In a barracks in Vietnam",
+     "On a ship"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "Why does the policeman look into the camera at the end of Memories of Murder?",
+    "answer": "The director imagined that the murderer might be watching",
+    "wrong": [
+     "The actor made a mistake",
+     "He is saying goodbye to his wife",
+     "He sees a ghost"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "From where does the monster in The Host come?",
+    "answer": "The Han River",
+    "wrong": [
+     "A volcano",
+     "Outer space",
+     "A coal mine"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "Who directed Parasite?",
+    "answer": "Bong Joon-ho",
+    "wrong": [
+     "Park Chan-wook",
+     "Lee Chang-dong",
+     "Kim Ki-duk"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "How many Oscars did Parasite win in 2020?",
+    "answer": "Four",
+    "wrong": [
+     "One",
+     "Seven",
+     "Eleven"
+    ]
+   },
+   {
+    "type": "truefalse",
+    "q": "The real case behind Memories of Murder was solved before the film was made.",
+    "answer": false,
+    "note": "The film is from 2003; the man was identified in 2019."
+   },
+   {
+    "type": "order",
+    "q": "Put these films in order.",
+    "things": [
+     {
+      "text": "Christmas in August",
+      "value": 1998
+     },
+     {
+      "text": "Memories of Murder",
+      "value": 2003
+     },
+     {
+      "text": "The Host",
+      "value": 2006
+     },
+     {
+      "text": "Parasite",
+      "value": 2019
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-iran",
+  "name": "Iran",
+  "icon": "🫖",
+  "group": "world",
+  "level": 2,
+  "desc": "A cow, a notebook, a goldfish and a divorce: great questions in small stories.",
+  "pages": [
+   {
+    "title": "The man who became a cow",
+    "text": "A villager's only cow dies, and he takes her place in the stable. Dariush Mehrjui's film showed a poverty that the Shah's officials did not want to see. After the revolution of 1979 many films were forbidden, but Ayatollah Khomeini is said to have praised this one. It may have saved Iranian cinema.",
+    "place": "Near Qazvin",
+    "at": [
+     50.0,
+     36.27
+    ],
+    "film": "the-cow-1969"
+   },
+   {
+    "title": "The path like a zigzag",
+    "text": "A schoolboy runs from village to village with a notebook that is not his. The adults do not listen to him. Abbas Kiarostami had the winding path on the hill made specially for the film. It appears again in two later films, after an earthquake had destroyed the region.",
+    "place": "Koker, Gilan",
+    "at": [
+     49.53,
+     36.87
+    ],
+    "film": "where-is-the-friend-s-house-1987"
+   },
+   {
+    "title": "The impostor",
+    "text": "A poor man pretended to be a famous film director, and a family believed him. Kiarostami read of it in a magazine, filmed the trial and asked everybody to play themselves. What is acted and what is real? The accused says that he loves art because it speaks of his suffering.",
+    "place": "Tehran",
+    "at": [
+     51.389,
+     35.6892
+    ],
+    "film": "close-up-1990"
+   },
+   {
+    "title": "Forbidden to leave the shop",
+    "text": "It is New Year, and a small girl wants a fat goldfish, but the banknote has fallen through a grating. Jafar Panahi makes a thriller out of eighty minutes. The strangers who help her come from every corner of the country. Later he was forbidden to film, and filmed nevertheless, even in a taxi.",
+    "place": "Tehran",
+    "at": [
+     51.4,
+     35.7
+    ],
+    "film": "the-white-balloon-1995"
+   },
+   {
+    "title": "The carpets speak",
+    "text": "Nomads of southern Iran weave their lives into woollen carpets. Mohsen Makhmalbaf lets a girl step out of the pattern and tell her love story in blue, yellow and red. Not all Iranian films are grey and dusty.",
+    "place": "Fars province",
+    "at": [
+     52.0,
+     30.0
+    ],
+    "film": "gabbeh-1996"
+   },
+   {
+    "title": "A pair of shoes",
+    "text": "A boy loses his sister's shoes, and because the parents have no money, the two share one pair and run. In the race at the end he wants to come third, since the third prize is a pair of trainers. Majid Majidi's film was the first from Iran to be nominated for the Oscar.",
+    "place": "South Tehran",
+    "at": [
+     51.42,
+     35.66
+    ],
+    "film": "children-of-heaven-1997"
+   },
+   {
+    "title": "The last hill",
+    "text": "A man drives up and down looking for someone who will throw earth on him when he is dead. A soldier, a student of religion and an old man answer in different ways. The old man speaks of the taste of mulberries. The film shared the Palme d'Or.",
+    "place": "Hills near Tehran",
+    "at": [
+     51.6,
+     35.8
+    ],
+    "film": "taste-of-cherry-1997"
+   },
+   {
+    "title": "The stairs of the court",
+    "text": "A couple wants to separate, a father has dementia, a carer has fallen on the stairs. Asghar Farhadi gives everybody good reasons and shows us everything except one moment. The film won the Golden Bear and an Oscar. In 2024 Mohammad Rasoulof had to flee on foot over the mountains after filming in secret.",
+    "place": "Tehran",
+    "at": [
+     51.41,
+     35.75
+    ],
+    "film": "a-separation-2011"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "choice",
+    "q": "What does the villager believe himself to be in The Cow?",
+    "answer": "His own cow",
+    "wrong": [
+     "A king",
+     "A bird",
+     "A ghost"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "What does the boy in Where Is the Friend's House? carry?",
+    "answer": "A classmate's notebook",
+    "wrong": [
+     "A letter to a judge",
+     "A white balloon",
+     "A pair of shoes"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "What is unusual about the cast of Close-Up?",
+    "answer": "The people of the real case play themselves",
+    "wrong": [
+     "All the parts are played by children",
+     "One actor plays everybody",
+     "Nobody speaks"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "What does the girl in The White Balloon want to buy?",
+    "answer": "A goldfish",
+    "wrong": [
+     "A balloon",
+     "A carpet",
+     "A doll"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "Why does the boy in Children of Heaven want to come third?",
+    "answer": "The third prize is a pair of shoes",
+    "wrong": [
+     "He is afraid of the winner",
+     "The first prize is a goat",
+     "His teacher has ordered it"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "Who made Taste of Cherry?",
+    "answer": "Abbas Kiarostami",
+    "wrong": [
+     "Majid Majidi",
+     "Asghar Farhadi",
+     "Dariush Mehrjui"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "Which Iranian film won an Oscar in 2012?",
+    "answer": "A Separation",
+    "wrong": [
+     "Close-Up",
+     "Gabbeh",
+     "The Circle"
+    ]
+   },
+   {
+    "type": "truefalse",
+    "q": "Jafar Panahi went on making films although he had been forbidden to.",
+    "answer": true
+   },
+   {
+    "type": "order",
+    "q": "Put these films in order.",
+    "things": [
+     {
+      "text": "The Cow",
+      "value": 1969
+     },
+     {
+      "text": "Where Is the Friend's House?",
+      "value": 1987
+     },
+     {
+      "text": "Taste of Cherry",
+      "value": 1997
+     },
+     {
+      "text": "A Separation",
+      "value": 2011
      }
     ]
    }

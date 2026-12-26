@@ -20,7 +20,7 @@ export function buildLessons(D, K, log) {
     for (const pg of l.pages) {
       if (!pg?.title || !pg.text) continue;
       const f = D.filmById.get(pg.film), at = okLonLat(pg.at) ? round4(pg.at) : f?.at ?? stops[stops.length - 1]?.at ?? [10, 40];
-      stops.push({ title: cap(pg.title, 80), text: cap(pg.text, 900), at, zoom: Math.min(16, Math.max(2, pg.zoom ?? 6)), icon: l.icon ?? '🎓', ...(f ? { item: f.id } : pg.term && K.itemIds.has(`term-${slug(pg.term)}`) ? { item: `term-${slug(pg.term)}` } : {}), ...(f?.sound.length ? { sound: f.sound[0].clip } : {}) });
+      stops.push({ title: cap(pg.title, 80), text: cap(pg.text, 900), at, zoom: Math.min(16, Math.max(2, pg.zoom ?? 6)), icon: l.icon ?? '🎓', pins: [{ at, label: cap(pg.place ?? pg.title, 48), icon: l.icon ?? '🎓' }], ...(f ? { item: f.id } : pg.term && K.itemIds.has(`term-${slug(pg.term)}`) ? { item: `term-${slug(pg.term)}` } : {}), ...(f?.sound.length ? { sound: f.sound[0].clip } : {}) });
     }
     if (stops.length) out.push({ id: l.id.startsWith('lesson') ? slug(l.id) : `lesson-${slug(l.id)}`, name: cap(l.name, 60), icon: l.icon ?? '🎓', groupName: GROUPS[l.group] ?? 'More lessons', level: l.level ?? 1, desc: cap(l.desc ?? '', 140), stops, musicList: era ? music.era[era] : music.mixed, quiz: l.quiz ?? [] });
   }
@@ -139,7 +139,7 @@ export function buildStories(D, K, log) {
     for (const st of s.steps) {
       const date = cleanDate(st.date); if (!date || !st.title) continue;
       const out = { date, title: cap(st.title, 80), text: cap(st.text ?? '', 650) }; if (st.details) out.details = cap(st.details, 1600);
-      if (okLonLat(st.at)) { out.at = round4(st.at); out.zoom = Math.min(200, Math.max(1, st.zoom ?? 16)); }
+      if (okLonLat(st.at)) { out.at = round4(st.at); const was = [...steps].reverse().find((x) => x.at); out.zoom = Math.min(was && km(was.at, out.at) < 60 ? 120 : 24, Math.max(1, st.zoom ?? 16)); }   // close only from one place to the next in a city; else its coasts and borders in sight
       const areas = {}; for (const [sid, v] of Object.entries(st.areas ?? {})) { const id = slug(sid); if (!ids.has(id)) continue; const xs = (Array.isArray(v) ? v : [v]).map((x) => (typeof x === 'string' ? D.iso(x) : x?.circle && okLonLat(x.circle.at) ? { circle: { at: round4(x.circle.at), km: Math.min(2000, Math.max(1, x.circle.km ?? 100)) } } : null)).filter(Boolean); if (xs.length) areas[id] = xs; }
       if (Object.keys(areas).length) out.areas = areas; else if (out.at) out.areas = { [sides[0].id]: { circle: { at: out.at, km: 50 } } };
       const moves = (st.moves ?? []).map((m) => ({ ...(ids.has(slug(m.side ?? '')) ? { side: slug(m.side) } : { side: sides[0].id }), path: (m.path ?? []).filter(okLonLat).map(round4), by: ['land', 'sea', 'air'].includes(m.by) ? m.by : 'land', ...(m.label ? { label: cap(m.label, 50) } : {}) })).filter((m) => m.path.length >= 2); if (moves.length) out.moves = moves;

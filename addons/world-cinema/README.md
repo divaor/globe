@@ -59,13 +59,15 @@ Mundora's `public/data/music` items. It checks the pack with `scripts/addons/che
 | `data/places/`, `data/stories/` | places to visit, film cities, days of cinema; Time travel stories |
 | `brief/` | the schema and rules the writers worked from |
 | `tools/check-films.mjs` | checks the films: points inside their countries, vocabularies, clues that give the answer away |
+| `tools/check-directors.mjs` | checks the directors: birthplaces inside their countries, lives in order and within their dates |
+| `tools/check-points.mjs` | compares the points of everything that names a place, and checks places against borders and the app's cities |
 | `lib/` | the builders: data, catalogue and music, quizzes, lessons, tours and stories, games |
 
 ## Limits
 
 - The texts and the filming places were written by AI agents, mostly from memory, told to leave out anything uncertain;
   no person has reviewed them. The points were checked against country borders, against each other and against the
-  app's cities; that does not prove that a scene was shot there. Check a fact before relying on it.
+  app's cities, and the hand-written questions were read through a second time by an AI; that does not prove that a scene was shot there. Check a fact before relying on it.
 - English only.
 - Invented places stand at the real place they are modelled on, or have no point; films set in space or fantasy worlds
   have no map journey.

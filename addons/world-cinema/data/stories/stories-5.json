@@ -1,0 +1,4168 @@
+[
+ {
+  "id": "story-shoot-third-man",
+  "group": "Shoots",
+  "name": "Filming The Third Man",
+  "icon": "🎻",
+  "summary": "Vienna in the autumn of 1948: ruins, four armies, a star who keeps running away, a man with a zither and the best sewers in the world.",
+  "sides": [
+   {
+    "id": "crew",
+    "name": "The film crew",
+    "color": "#e67700"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1948-02",
+    "title": "Lunch with a policeman",
+    "text": "Graham Greene comes to Vienna for the producer Alexander Korda with one sentence about a dead man seen in the street. On his last days a British officer tells him of the sewer police and of a trade in thinned penicillin. He has his story.",
+    "place": "Vienna",
+    "at": [
+     16.3738,
+     48.2082
+    ],
+    "zoom": 16,
+    "films": [
+     "the-third-man-1949"
+    ]
+   },
+   {
+    "date": "1948-10",
+    "title": "Three crews, day and night",
+    "text": "Carol Reed films with one crew by day, one by night and one below ground, and sleeps very little. The streets are hosed with water so that the lamps shine on the stones. Rubble is everywhere and costs nothing.",
+    "place": "Vienna",
+    "at": [
+     16.3738,
+     48.2082
+    ],
+    "zoom": 120,
+    "films": [
+     "the-third-man-1949"
+    ]
+   },
+   {
+    "date": "1948-10",
+    "title": "A zither at a party",
+    "text": "At a welcome evening in a wine tavern Reed hears Anton Karas play. He takes him to London later, puts him up in his own house and lets him play to the pictures for weeks. No other instrument is used in the film.",
+    "place": "Sievering, Vienna",
+    "at": [
+     16.322,
+     48.253
+    ],
+    "zoom": 120,
+    "films": [
+     "the-third-man-1949"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        16.3738,
+        48.2082
+       ],
+       [
+        16.322,
+        48.253
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1948-11",
+    "title": "Where is Orson Welles?",
+    "text": "The star is somewhere in Italy, trying to raise money for a film of his own, and does not come. Reed uses doubles: the big shadow on the wall is an assistant in a padded coat. When Welles arrives he spends a short time in the sewers and finds them disgusting.",
+    "place": "Vienna sewers",
+    "at": [
+     16.365,
+     48.2
+    ],
+    "zoom": 120,
+    "films": [
+     "the-third-man-1949"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        16.322,
+        48.253
+       ],
+       [
+        16.365,
+        48.2
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1948-11",
+    "title": "Little dots",
+    "text": "On the giant wheel of the Prater, back in use for a year, Harry Lime asks what a few dots down there are worth. Only the views are made here; the cabin stands in a studio. Welles adds a joke about peace and cuckoo clocks.",
+    "place": "Prater, Vienna",
+    "at": [
+     16.3959,
+     48.2166
+    ],
+    "zoom": 120,
+    "films": [
+     "the-third-man-1949"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        16.365,
+        48.2
+       ],
+       [
+        16.3959,
+        48.2166
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1948-12",
+    "title": "The long avenue",
+    "text": "The dead man is buried twice in the film, both times in the Central Cemetery, where the crew works among bare trees. In the last shot Alida Valli walks towards the camera for more than a minute and passes without a look. The American producer David O. Selznick would have liked a happy ending.",
+    "place": "Central Cemetery, Vienna",
+    "at": [
+     16.44,
+     48.15
+    ],
+    "zoom": 120,
+    "films": [
+     "the-third-man-1949"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        16.3959,
+        48.2166
+       ],
+       [
+        16.44,
+        48.15
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1949-01",
+    "title": "Sewers in Surrey",
+    "text": "At Shepperton the end of the chase is filmed in a copy of the canals, with cleaner water. The fingers that reach through the grating into the street are those of the director himself, filmed in Vienna.",
+    "place": "Shepperton Studios",
+    "at": [
+     -0.464,
+     51.406
+    ],
+    "zoom": 120,
+    "films": [
+     "the-third-man-1949"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        16.44,
+        48.15
+       ],
+       [
+        -0.464,
+        51.406
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1949-09",
+    "title": "First prize, and a hit song",
+    "text": "The film wins at Cannes, and the zither tune sells in the hundred thousands. Visitors still go down into the sewers of Vienna on guided tours, and one cinema in the city shows the film every week.",
+    "place": "Cannes",
+    "at": [
+     7.0174,
+     43.5513
+    ],
+    "zoom": 40,
+    "films": [
+     "the-third-man-1949"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -0.464,
+        51.406
+       ],
+       [
+        7.0174,
+        43.5513
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-shoot-star-wars",
+  "group": "Shoots",
+  "name": "Filming Star Wars",
+  "icon": "🌅",
+  "summary": "From a rainstorm on a Tunisian salt lake to a warehouse in Los Angeles: the shoot of 1976 that everyone except its director expected to fail.",
+  "sides": [
+   {
+    "id": "crew",
+    "name": "The film crew",
+    "color": "#e67700"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1975",
+    "title": "A model of a ruin",
+    "text": "The painter Ralph McQuarrie has drawn robots in a desert, and the studio, which does not understand the script, likes the pictures. The designer John Barry looks for the desert. He finds in Tunisia people who live in holes and granaries like honeycombs.",
+    "place": "San Anselmo, California",
+    "at": [
+     -122.568,
+     37.98
+    ],
+    "zoom": 16,
+    "films": [
+     "star-wars-1977"
+    ]
+   },
+   {
+    "date": "1976-03-22",
+    "title": "First shot",
+    "text": "On the Chott el Djerid George Lucas films the sale of two robots. R2-D2 falls over, the other can hardly walk in his golden shell, and the radio control picks up local broadcasts. The next day comes the heaviest rain for years.",
+    "place": "Chott el Djerid, Nefta",
+    "at": [
+     7.779,
+     33.8428
+    ],
+    "zoom": 40,
+    "films": [
+     "star-wars-1977"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -122.568,
+        37.98
+       ],
+       [
+        7.779,
+        33.8428
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1976-03",
+    "title": "A hotel for a home",
+    "text": "At Matmata the family eats blue milk in the courtyard of the Hotel Sidi Driss. The crew stays in the next village and quarrels about breakfast. Alec Guinness is polite to everyone, which helps a great deal.",
+    "place": "Matmata",
+    "at": [
+     9.967,
+     33.5427
+    ],
+    "zoom": 120,
+    "films": [
+     "star-wars-1977"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        7.779,
+        33.8428
+       ],
+       [
+        9.967,
+        33.5427
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1976-04-02",
+    "title": "Djerba is a pirates' harbour",
+    "text": "A small white building at Ajim becomes the front of the cantina of Mos Eisley, and a mosque by the sea is Obi-Wan's hut. After about two weeks the unit flies to London. Lucas has not got everything that he wanted.",
+    "place": "Ajim, Djerba",
+    "at": [
+     10.744,
+     33.722
+    ],
+    "zoom": 40,
+    "films": [
+     "star-wars-1977"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        9.967,
+        33.5427
+       ],
+       [
+        10.744,
+        33.722
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1976-04",
+    "title": "Eight stages at Elstree",
+    "text": "The British crew stops at half past five sharp for tea or home, and calls the big hairy one the dog. The Millennium Falcon is built full size and is too heavy to move, so the sets are built round it. Harrison Ford tells the director that one can type this stuff but not say it.",
+    "place": "Elstree Studios",
+    "at": [
+     -0.2766,
+     51.6578
+    ],
+    "zoom": 120,
+    "films": [
+     "star-wars-1977"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        10.744,
+        33.722
+       ],
+       [
+        -0.2766,
+        51.6578
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1976-08",
+    "title": "Nothing works in Van Nuys",
+    "text": "The young model makers have spent half of the money, and only a few usable shots exist. Lucas is taken to hospital with pains in the chest. They work through the nights in a warehouse without cooling; the camera guided by a computer begins to pay off.",
+    "place": "Van Nuys, Los Angeles",
+    "at": [
+     -118.48,
+     34.211
+    ],
+    "zoom": 120,
+    "films": [
+     "star-wars-1977"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -0.2766,
+        51.6578
+       ],
+       [
+        -118.48,
+        34.211
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1977",
+    "title": "Pyramids in the jungle",
+    "text": "When the main shoot is long over, a small team climbs a temple at Tikal in Guatemala and films the forest with the other pyramids. It becomes the base of the rebels, and one of the crew stands as a guard in a plastic basket. The tourist office had put up a poster that Lucas had seen in London.",
+    "place": "Tikal",
+    "at": [
+     -89.6237,
+     17.222
+    ],
+    "zoom": 40,
+    "films": [
+     "star-wars-1977"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -118.48,
+        34.211
+       ],
+       [
+        -89.6237,
+        17.222
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1977-01",
+    "title": "Death Valley helps out",
+    "text": "What Tunisia did not give is taken nearer home, with a dune or two and a lookout over a dry valley. An elephant named Mardji in a shaggy costume plays the animal of the Sand People. Mark Hamill cannot come: he has had a car accident.",
+    "place": "Death Valley",
+    "at": [
+     -116.825,
+     36.42
+    ],
+    "zoom": 40,
+    "films": [
+     "star-wars-1977"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -89.6237,
+        17.222
+       ],
+       [
+        -116.825,
+        36.42
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1977-03",
+    "title": "A London orchestra",
+    "text": "John Williams records the music with the London Symphony Orchestra in eight sessions or so at Denham. Everyone else uses synthesizers, and Lucas wants Wagner and Hollywood of 1940. He says it is the only part of the film that came out better than he had hoped.",
+    "place": "Denham",
+    "at": [
+     -0.497,
+     51.576
+    ],
+    "zoom": 120,
+    "films": [
+     "star-wars-1977"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -116.825,
+        36.42
+       ],
+       [
+        -0.497,
+        51.576
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1977-05-25",
+    "title": "A Wednesday in May",
+    "text": "The film starts in a few dozen cinemas. George Lucas, who is still mixing a version of the sound, sees a crowd on Hollywood Boulevard and wonders what is going on. Then he goes to Hawaii, where he talks to Steven Spielberg on the beach about an archaeologist.",
+    "place": "Los Angeles",
+    "at": [
+     -118.341,
+     34.1021
+    ],
+    "zoom": 40,
+    "films": [
+     "star-wars-1977"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -0.497,
+        51.576
+       ],
+       [
+        -118.341,
+        34.1021
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-shoot-raiders",
+  "group": "Shoots",
+  "name": "Filming Raiders of the Lost Ark",
+  "icon": "🐍",
+  "summary": "Seventy-three days in 1980, from a French submarine harbour to Tunisia and Hawaii: how Spielberg made a globe-trotting film faster and cheaper than planned.",
+  "sides": [
+   {
+    "id": "crew",
+    "name": "The film crew",
+    "color": "#e67700"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1977-05",
+    "title": "A sandcastle",
+    "text": "While Star Wars opens, George Lucas hides on Hawaii and tells Steven Spielberg of a treasure hunter named after his dog. Spielberg would like to make a James Bond film. This is better, says Lucas.",
+    "place": "Hawaii",
+    "at": [
+     -155.83,
+     19.99
+    ],
+    "zoom": 16,
+    "films": [
+     "raiders-of-the-lost-ark-1981"
+    ]
+   },
+   {
+    "date": "1980-06-23",
+    "title": "A submarine by the hour",
+    "text": "Shooting starts at La Rochelle in the huge pens built by the German navy. The submarine has been made for Das Boot and is rented, on the condition that it does not go out in rough sea. The crew has 85 days and wants to need fewer.",
+    "place": "La Rochelle",
+    "at": [
+     -1.221,
+     46.159
+    ],
+    "zoom": 120,
+    "films": [
+     "raiders-of-the-lost-ark-1981",
+     "das-boot-1981"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -155.83,
+        19.99
+       ],
+       [
+        -1.221,
+        46.159
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1980-07",
+    "title": "Seven thousand snakes",
+    "text": "At Elstree the Well of Souls is first filled with a couple of thousand snakes, and Spielberg can still see the floor. Thousands more are fetched from the Netherlands. Some of the bare feet in the picture belong to an animal handler; a pane of glass is between Ford and the cobra.",
+    "place": "Elstree Studios",
+    "at": [
+     -0.2766,
+     51.6578
+    ],
+    "zoom": 120,
+    "films": [
+     "raiders-of-the-lost-ark-1981"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -1.221,
+        46.159
+       ],
+       [
+        -0.2766,
+        51.6578
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1980-07",
+    "title": "The rolling stone",
+    "text": "The boulder of the first scene is made of fibreglass, wood and plaster and still weighs more than a hundred kilos. Ford outruns it ten times. Spielberg called himself an idiot afterwards for having let him.",
+    "place": "Elstree Studios",
+    "at": [
+     -0.2766,
+     51.6578
+    ],
+    "zoom": 120,
+    "films": [
+     "raiders-of-the-lost-ark-1981"
+    ]
+   },
+   {
+    "date": "1980-08",
+    "title": "Digging for the Ark",
+    "text": "The buried city of Tanis is laid out in the desert near Nefta and Tozeur, at more than 40 degrees. A flying wing turns in circles, and its wheel rolls over Ford's leg. About 150 people are ill; Spielberg stays well on tinned food brought from England.",
+    "place": "Nefta, Tunisia",
+    "at": [
+     7.88,
+     33.87
+    ],
+    "zoom": 40,
+    "films": [
+     "raiders-of-the-lost-ark-1981"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -0.2766,
+        51.6578
+       ],
+       [
+        7.88,
+        33.87
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1980-09",
+    "title": "One shot instead of a duel",
+    "text": "In Kairouan a long fight between sword and whip is planned. Ford has dysentery, cannot be far from his caravan and asks whether he may not just shoot the man. It gets the biggest laugh of the film.",
+    "place": "Kairouan",
+    "at": [
+     10.104,
+     35.678
+    ],
+    "zoom": 120,
+    "films": [
+     "raiders-of-the-lost-ark-1981"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        7.88,
+        33.87
+       ],
+       [
+        10.104,
+        35.678
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1980-09",
+    "title": "The canyon of the Ark",
+    "text": "In Sidi Bouhlel, where a small robot had been captured four years earlier, Indiana Jones aims a rocket at the chest and cannot fire. A fly walks into the mouth of the villain, and the actor goes on talking. The crew leaves Tunisia earlier than planned.",
+    "place": "Sidi Bouhlel",
+    "at": [
+     8.282,
+     34.033
+    ],
+    "zoom": 40,
+    "films": [
+     "raiders-of-the-lost-ark-1981"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        10.104,
+        35.678
+       ],
+       [
+        8.282,
+        34.033
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1980-10",
+    "title": "Peru in Hawaii",
+    "text": "On Kauai the hero loses the golden idol, runs from arrows and swings to a plane over a green river. The island plays Peru. The mountain that fades out of the Paramount sign is Kalalea.",
+    "place": "Kauai",
+    "at": [
+     -159.375,
+     21.95
+    ],
+    "zoom": 40,
+    "films": [
+     "raiders-of-the-lost-ark-1981"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        8.282,
+        34.033
+       ],
+       [
+        -159.375,
+        21.95
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1980-10",
+    "title": "University and city hall",
+    "text": "The classroom is at a music college in Stockton, California, and the steps at the end are those of the city hall of San Francisco. The hall full of crates is mostly a painting on glass that took three months. The shoot ends twelve days early.",
+    "place": "San Francisco City Hall",
+    "at": [
+     -122.4193,
+     37.7793
+    ],
+    "zoom": 120,
+    "films": [
+     "raiders-of-the-lost-ark-1981"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -159.375,
+        21.95
+       ],
+       [
+        -122.4193,
+        37.7793
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1981-06-12",
+    "title": "A summer of whips",
+    "text": "The film becomes the greatest success of the year. Three boys in Mississippi start to copy it shot by shot and need seven years. In 1989 the hat, the whip and Sean Connery go on the road together.",
+    "place": "Los Angeles",
+    "at": [
+     -118.341,
+     34.1021
+    ],
+    "zoom": 40,
+    "films": [
+     "raiders-of-the-lost-ark-1981",
+     "indiana-jones-and-the-last-crusade-1989"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -122.4193,
+        37.7793
+       ],
+       [
+        -118.341,
+        34.1021
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-shoot-apocalypse-now",
+  "group": "Shoots",
+  "name": "Filming Apocalypse Now",
+  "icon": "🚁",
+  "summary": "Sixteen weeks were planned, and it took 238 days: Francis Ford Coppola in the Philippines, with a typhoon, a heart attack, borrowed helicopters and no ending.",
+  "sides": [
+   {
+    "id": "crew",
+    "name": "The film crew",
+    "color": "#e67700"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1976-03-20",
+    "title": "Leaving San Francisco",
+    "text": "Francis Ford Coppola, rich and famous through The Godfather, puts his house and vineyard at risk for a film that John Milius wrote after Heart of Darkness by Joseph Conrad. He takes wife, children, cook and projector with him. It is to be done by summer.",
+    "place": "San Francisco",
+    "at": [
+     -122.4194,
+     37.7749
+    ],
+    "zoom": 16,
+    "films": [
+     "apocalypse-now-1979"
+    ]
+   },
+   {
+    "date": "1976-04",
+    "title": "The wrong captain",
+    "text": "After about two weeks Coppola looks at the pictures of Harvey Keitel and sends him home. Martin Sheen takes over the part of Captain Willard. He has come for a few weeks and will stay for more than a year.",
+    "place": "Manila",
+    "at": [
+     120.9842,
+     14.5995
+    ],
+    "zoom": 40,
+    "films": [
+     "apocalypse-now-1979"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -122.4194,
+        37.7749
+       ],
+       [
+        -157.9,
+        21.3
+       ],
+       [
+        144.8,
+        13.5
+       ],
+       [
+        120.9842,
+        14.5995
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1976-05",
+    "title": "Charlie's Point",
+    "text": "At Baler a village is attacked from the air to the sound of Wagner. The pilots of President Marcos change every day, know nothing of the rehearsal and at times fly off to fight real rebels in the south. Robert Duvall does not flinch when smoke bombs go off beside him.",
+    "place": "Baler",
+    "at": [
+     121.57,
+     15.76
+    ],
+    "zoom": 40,
+    "films": [
+     "apocalypse-now-1979"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        120.9842,
+        14.5995
+       ],
+       [
+        121.57,
+        15.76
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1976-05-19",
+    "title": "Typhoon Olga",
+    "text": "For days it rains without stopping, and the sets at Iba are blown away. The crew sits in the hotel, cooks spaghetti and quarrels. Work stops for some six weeks, and Coppola flies home and mortgages what is left.",
+    "place": "Iba, Zambales",
+    "at": [
+     119.978,
+     15.327
+    ],
+    "zoom": 40,
+    "films": [
+     "apocalypse-now-1979"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        121.57,
+        15.76
+       ],
+       [
+        119.978,
+        15.327
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1976-08",
+    "title": "The bunnies land",
+    "text": "Three playmates arrive by helicopter at a depot full of soldiers, and the crowd goes wild. The stage lights stand on the river near Pagsanjan. It ends with men hanging from the skids as the machine takes off.",
+    "place": "Pagsanjan river",
+    "at": [
+     121.46,
+     14.27
+    ],
+    "zoom": 40,
+    "films": [
+     "apocalypse-now-1979"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        119.978,
+        15.327
+       ],
+       [
+        121.46,
+        14.27
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1976-08",
+    "title": "A drunken birthday",
+    "text": "Martin Sheen, alone in front of a mirror on his 36th birthday, has been drinking, as he later said himself, breaks the glass with his hand and will not let the camera stop. It becomes the start of the film. The wound is real, too.",
+    "place": "Manila",
+    "at": [
+     120.9842,
+     14.5995
+    ],
+    "zoom": 120,
+    "films": [
+     "apocalypse-now-1979"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        121.46,
+        14.27
+       ],
+       [
+        120.9842,
+        14.5995
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1976-09",
+    "title": "Marlon Brando",
+    "text": "He gets a million dollars a week for three weeks, arrives enormously fat, and has not read the book. For days he and Coppola only talk. In the end he is dressed in black and filmed in half-darkness, with words he makes up himself.",
+    "place": "Pagsanjan",
+    "at": [
+     121.46,
+     14.27
+    ],
+    "zoom": 40,
+    "films": [
+     "apocalypse-now-1979"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        120.9842,
+        14.5995
+       ],
+       [
+        121.46,
+        14.27
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1976-09",
+    "title": "A temple with real people",
+    "text": "Kurtz's temple was built by seven hundred workers from blocks of dried mud. The people of his kingdom are 264 Ifugao from the rice terraces in the north. They hold a feast and kill a water buffalo in their own way, and Coppola puts it into the end.",
+    "place": "Pagsanjan",
+    "at": [
+     121.46,
+     14.27
+    ],
+    "zoom": 120,
+    "films": [
+     "apocalypse-now-1979"
+    ]
+   },
+   {
+    "date": "1977-03-05",
+    "title": "A heart attack on the road",
+    "text": "Sheen crawls out of his cabin at night and to the road to find help; a priest gives him the last rites. The backers in America are told that it is only the heat. Sheen's brother stands in for shots from behind, and after six weeks he is back.",
+    "place": "Pagsanjan",
+    "at": [
+     121.46,
+     14.27
+    ],
+    "zoom": 40,
+    "films": [
+     "apocalypse-now-1979"
+    ]
+   },
+   {
+    "date": "1977-05-21",
+    "title": "Day 238",
+    "text": "The last clapper falls. There are more than a million feet of film and no end. The director's wife Eleanor has filmed and recorded everything, down to his darkest doubts, and it will become a famous documentary.",
+    "place": "Manila",
+    "at": [
+     120.9842,
+     14.5995
+    ],
+    "zoom": 40,
+    "films": [
+     "apocalypse-now-1979"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        121.46,
+        14.27
+       ],
+       [
+        120.9842,
+        14.5995
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1979-05-19",
+    "title": "Work in progress",
+    "text": "In Cannes Coppola shows an unfinished version and says that his film is not about Vietnam, it is Vietnam. It shares the Golden Palm with The Tin Drum. It took two years to cut, and he has made two more versions since.",
+    "place": "Cannes",
+    "at": [
+     7.0174,
+     43.5513
+    ],
+    "zoom": 40,
+    "films": [
+     "apocalypse-now-1979",
+     "the-tin-drum-1979"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        120.9842,
+        14.5995
+       ],
+       [
+        7.0174,
+        43.5513
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-shoot-fitzcarraldo",
+  "group": "Shoots",
+  "name": "Filming Fitzcarraldo",
+  "icon": "🚢",
+  "summary": "A steamship of three hundred tons goes over a hill in the Peruvian jungle without a trick. Four years of border war, plane crashes, two lost stars and Klaus Kinski.",
+  "sides": [
+   {
+    "id": "crew",
+    "name": "The film crew",
+    "color": "#e67700"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1979",
+    "title": "Trouble on the Marañón",
+    "text": "Werner Herzog begins to build a camp near the border with Ecuador. The Aguaruna, who have heard wild rumours and want to rule their own land, surround it, and in December they burn it down. Nobody is hurt, and he has to look elsewhere.",
+    "place": "Wawaim, Marañón river",
+    "at": [
+     -78.25,
+     -4.65
+    ],
+    "zoom": 40,
+    "films": [
+     "fitzcarraldo-1982"
+    ]
+   },
+   {
+    "date": "1981-01",
+    "title": "Jason Robards and Mick Jagger",
+    "text": "In Iquitos filming begins with an American star as Fitzcarraldo and the singer of the Rolling Stones as his simple-minded helper. After five weeks and forty per cent of the film Robards falls ill with dysentery, and his doctor forbids him to come back. Jagger has a tour.",
+    "place": "Iquitos",
+    "at": [
+     -73.243,
+     -3.749
+    ],
+    "zoom": 40,
+    "films": [
+     "fitzcarraldo-1982"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -78.25,
+        -4.65
+       ],
+       [
+        -75.6,
+        -5.0
+       ],
+       [
+        -73.243,
+        -3.749
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1981-02",
+    "title": "I live my life or I end it",
+    "text": "Herzog goes to Munich to beg the backers not to give up. They ask whether he still has the strength. If he left this plan he would be a man without dreams, he answers, and he cuts Jagger's part out for want of anyone as good.",
+    "place": "Munich",
+    "at": [
+     11.582,
+     48.1351
+    ],
+    "zoom": 40,
+    "films": [
+     "fitzcarraldo-1982"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -73.243,
+        -3.749
+       ],
+       [
+        11.582,
+        48.1351
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1981-04",
+    "title": "Opera in Manaus",
+    "text": "It starts again, with Klaus Kinski, in the opera house of the rubber barons. The hero has rowed for two days to hear Caruso and has blood on his hands. Claudia Cardinale smiles the doorkeeper away.",
+    "place": "Teatro Amazonas, Manaus",
+    "at": [
+     -60.0233,
+     -3.1303
+    ],
+    "zoom": 120,
+    "films": [
+     "fitzcarraldo-1982"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        11.582,
+        48.1351
+       ],
+       [
+        -9.1,
+        38.7
+       ],
+       [
+        -60.0233,
+        -3.1303
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1981-05",
+    "title": "A house on stilts",
+    "text": "In Iquitos the ice factory, the gramophone and the hut in the water are filmed among people of the harbour quarter of Belén. An old steamer found in Colombia has been made fit to float; a second one of the same shape is on its way to the mountain.",
+    "place": "Belén, Iquitos",
+    "at": [
+     -73.243,
+     -3.76
+    ],
+    "zoom": 120,
+    "films": [
+     "fitzcarraldo-1982"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -60.0233,
+        -3.1303
+       ],
+       [
+        -68.0,
+        -4.0
+       ],
+       [
+        -73.243,
+        -3.76
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1981-06",
+    "title": "The Camisea",
+    "text": "Far to the south a camp for hundreds of people stands between two rivers that nearly touch. Machiguenga and Campa men work for about twice the usual wage and ask for a title to their land. The nearest hospital is an air journey away.",
+    "place": "Camisea river",
+    "at": [
+     -72.95,
+     -11.75
+    ],
+    "zoom": 40,
+    "films": [
+     "fitzcarraldo-1982"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -73.243,
+        -3.76
+       ],
+       [
+        -73.6,
+        -4.5
+       ],
+       [
+        -75.0,
+        -7.5
+       ],
+       [
+        -73.8,
+        -10.7
+       ],
+       [
+        -72.95,
+        -11.75
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1981-07",
+    "title": "Forty degrees",
+    "text": "A Brazilian engineer has laid out a slope of twenty degrees, and Herzog wants forty, because it looks better. The engineer leaves. A tractor clears the forest, and the rain turns the hill to soap.",
+    "place": "Camisea river",
+    "at": [
+     -72.95,
+     -11.75
+    ],
+    "zoom": 120,
+    "films": [
+     "fitzcarraldo-1982"
+    ]
+   },
+   {
+    "date": "1981-08",
+    "title": "An offer",
+    "text": "Kinski screams at everyone for hours about cold soup. The chiefs, who speak softly, ask Herzog whether they should kill him for him. He thanks them and says that he still needs the man for filming.",
+    "place": "Camisea river",
+    "at": [
+     -72.95,
+     -11.75
+    ],
+    "zoom": 120,
+    "films": [
+     "fitzcarraldo-1982"
+    ]
+   },
+   {
+    "date": "1981-11",
+    "title": "The ship climbs",
+    "text": "With pulleys, hundreds of men and a bulldozer the steamer moves up the slope, some metres a day, and stands at last on the ridge above the trees. On the way a cable snaps with a crack like a gun. It is the picture for which all this was done.",
+    "place": "Camisea river",
+    "at": [
+     -72.95,
+     -11.75
+    ],
+    "zoom": 120,
+    "films": [
+     "fitzcarraldo-1982"
+    ]
+   },
+   {
+    "date": "1981-11",
+    "title": "Down the Pongo",
+    "text": "For the end of the story a second ship has been let loose in the rapids of the Pongo de Mainique with people and cameras on board, and has struck the rocks left and right. The cameraman Thomas Mauch split his hand open and was sewn up without anything for the pain. The ship came through.",
+    "place": "Pongo de Mainique",
+    "at": [
+     -72.83,
+     -12.26
+    ],
+    "zoom": 40,
+    "films": [
+     "fitzcarraldo-1982"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -72.95,
+        -11.75
+       ],
+       [
+        -72.83,
+        -12.26
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1982-05",
+    "title": "A prize for the dreamer",
+    "text": "Cannes gives Herzog the prize for direction. The film Les Blank made of the shoot, Burden of Dreams, is almost as famous. His own diary was published only after twenty years, since he could not bear to read it.",
+    "place": "Cannes",
+    "at": [
+     7.0174,
+     43.5513
+    ],
+    "zoom": 40,
+    "films": [
+     "fitzcarraldo-1982"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -72.83,
+        -12.26
+       ],
+       [
+        7.0174,
+        43.5513
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-shoot-gandhi",
+  "group": "Shoots",
+  "name": "Filming Gandhi",
+  "icon": "🕊️",
+  "summary": "Richard Attenborough needed twenty years to make Gandhi. Then, in 1980 and 1981, he crossed India in six months and gathered the largest crowd ever filmed.",
+  "sides": [
+   {
+    "id": "crew",
+    "name": "The film crew",
+    "color": "#e67700"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1962",
+    "title": "A telephone call",
+    "text": "Motilal Kothari, an Indian civil servant in London, asks the actor Richard Attenborough to make a film about Gandhi, and gives him a book. He reads a sentence about humiliation on a pavement in South Africa and cannot let go. He has never directed anything.",
+    "place": "London",
+    "at": [
+     -0.1276,
+     51.5072
+    ],
+    "zoom": 16,
+    "films": [
+     "gandhi-1982"
+    ]
+   },
+   {
+    "date": "1963",
+    "title": "Nehru's advice",
+    "text": "The prime minister, who had walked beside Gandhi for thirty years, receives the visitor in Delhi and hands him over to his daughter Indira. Do not make a god of him, he says; he was too great for that. Then Nehru dies, and the money with him.",
+    "place": "New Delhi",
+    "at": [
+     77.199,
+     28.603
+    ],
+    "zoom": 120,
+    "films": [
+     "gandhi-1982"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -0.1276,
+        51.5072
+       ],
+       [
+        77.199,
+        28.603
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1980-11-26",
+    "title": "Porbandar to Delhi",
+    "text": "Shooting starts near Delhi. A third of the cost comes from the Indian government, which causes protest in the newspapers. Ben Kingsley, whose father's family came from Gujarat, has lost weight and learnt to spin cotton by hand.",
+    "place": "New Delhi",
+    "at": [
+     77.209,
+     28.6139
+    ],
+    "zoom": 40,
+    "films": [
+     "gandhi-1982"
+    ]
+   },
+   {
+    "date": "1981-01-31",
+    "title": "Three hundred thousand",
+    "text": "On the 33rd anniversary of the funeral a wax figure lies on the gun carriage, and the city has been asked by handbill to come. Eleven crews film from half past eight in the morning. It is over before lunch, and gives two minutes in the film.",
+    "place": "Rajpath, New Delhi",
+    "at": [
+     77.215,
+     28.6135
+    ],
+    "zoom": 120,
+    "films": [
+     "gandhi-1982"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        77.209,
+        28.6139
+       ],
+       [
+        77.215,
+        28.6135
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1981-02",
+    "title": "The train of a barrister in a loincloth",
+    "text": "Gandhi travels third class to get to know his country, and so does the film, with old steam engines on side lines in Rajasthan. Kingsley sits on the roof of a carriage among the poor. The young man in a stiff collar is gone.",
+    "place": "Udaipur, Rajasthan",
+    "at": [
+     73.69,
+     24.58
+    ],
+    "zoom": 40,
+    "films": [
+     "gandhi-1982"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        77.215,
+        28.6135
+       ],
+       [
+        73.69,
+        24.58
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1981-03",
+    "title": "Salt",
+    "text": "In 1930 Gandhi walked almost 400 kilometres to the beach of Dandi to pick up a handful of salt, against a British law. The film repeats the march with a growing crowd behind Kingsley. At the salt works that follow, line after line of men goes forward and is beaten down.",
+    "place": "Dandi, Gujarat",
+    "at": [
+     72.8,
+     20.89
+    ],
+    "zoom": 40,
+    "films": [
+     "gandhi-1982"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        73.69,
+        24.58
+       ],
+       [
+        72.8,
+        20.89
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1981-04",
+    "title": "Bombay",
+    "text": "At the harbour, beside the great arch of the Gateway of India, Gandhi comes home from South Africa in 1915 in the clothes of a poor man. An official welcome with a brass band is meant for somebody else. The heat is rising, and the unit has worked for months without a long break.",
+    "place": "Mumbai",
+    "at": [
+     72.8347,
+     18.922
+    ],
+    "zoom": 120,
+    "films": [
+     "gandhi-1982"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        72.8,
+        20.89
+       ],
+       [
+        72.8347,
+        18.922
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1981-05-10",
+    "title": "The last day",
+    "text": "After some 21 weeks the unit packs up. The London scenes are done at Staines and in Kingsley Hall in the East End, where Gandhi had really stayed in 1931.",
+    "place": "Kingsley Hall, London",
+    "at": [
+     -0.023,
+     51.527
+    ],
+    "zoom": 120,
+    "films": [
+     "gandhi-1982"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        72.8347,
+        18.922
+       ],
+       [
+        -0.023,
+        51.527
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1982-11-30",
+    "title": "Delhi first",
+    "text": "The world premiere is held in New Delhi, with the London one two days later. In April 1983 the film wins eight Oscars, among them those for the costumes, the first ever for an Indian, Bhanu Athaiya. It had taken Attenborough twenty years.",
+    "place": "New Delhi",
+    "at": [
+     77.209,
+     28.6139
+    ],
+    "zoom": 40,
+    "films": [
+     "gandhi-1982"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -0.023,
+        51.527
+       ],
+       [
+        77.209,
+        28.6139
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-shoot-last-emperor",
+  "group": "Shoots",
+  "name": "Filming The Last Emperor",
+  "icon": "👑",
+  "summary": "In 1986 China opened the Forbidden City to an Italian director. Nineteen thousand extras, two thousand shaved heads, and sets in Rome for all that could not be filmed there.",
+  "sides": [
+   {
+    "id": "crew",
+    "name": "The film crew",
+    "color": "#e67700"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1984",
+    "title": "Two proposals in Beijing",
+    "text": "Bernardo Bertolucci offers the Chinese a novel by André Malraux or the life of Pu Yi, who came to the throne at not quite three and ended as a gardener. They choose the gardener. The producer Jeremy Thomas finds the money without a big studio.",
+    "place": "Beijing",
+    "at": [
+     116.4074,
+     39.9042
+    ],
+    "zoom": 16,
+    "films": [
+     "the-last-emperor-1987"
+    ]
+   },
+   {
+    "date": "1986-08",
+    "title": "Behind the red walls",
+    "text": "Filming starts in Beijing, and the Forbidden City is closed in parts for the crew, for the first time for a western feature. No vehicle may drive in, so the lamps are carried. When Queen Elizabeth II visits in October, she is said to have been led past the film, and not the other way round.",
+    "place": "Forbidden City",
+    "at": [
+     116.3972,
+     39.9169
+    ],
+    "zoom": 120,
+    "films": [
+     "the-last-emperor-1987"
+    ]
+   },
+   {
+    "date": "1986-09",
+    "title": "Two thousand pigtails",
+    "text": "Soldiers of the People's Army are to be the courtiers. Their heads have to be shaved in front and the pigtails stuck on by hairdressers from Rome working in a row. Nineteen thousand extras are used in all.",
+    "place": "Forbidden City",
+    "at": [
+     116.3972,
+     39.9169
+    ],
+    "zoom": 120,
+    "films": [
+     "the-last-emperor-1987"
+    ]
+   },
+   {
+    "date": "1986-10",
+    "title": "Colours of a life",
+    "text": "Vittorio Storaro gives each age its light: red for birth, orange for the warm palace, yellow, then green when the boy learns to ask from his Scottish tutor. Peter O'Toole, who plays the tutor, rides a bicycle through the courts. The prison is almost without any colour.",
+    "place": "Beijing",
+    "at": [
+     116.39,
+     39.92
+    ],
+    "zoom": 40,
+    "films": [
+     "the-last-emperor-1987"
+    ]
+   },
+   {
+    "date": "1986-11",
+    "title": "The puppet palace",
+    "text": "The unit moves to Changchun in the cold north-east, where the Japanese made Pu Yi emperor of Manchukuo. His real residence there is used, grey and small. He signs everything that is put before him.",
+    "place": "Changchun",
+    "at": [
+     125.344,
+     43.904
+    ],
+    "zoom": 40,
+    "films": [
+     "the-last-emperor-1987"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        116.39,
+        39.92
+       ],
+       [
+        125.344,
+        43.904
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1986-11",
+    "title": "Dalian",
+    "text": "The port on the Yellow Sea stands in for others, with its squares built by Russians and Japanese. Joan Chen eats a bouquet of orchids in the ballroom to swallow her tears. She was born in Shanghai and had already been a star in China at eighteen.",
+    "place": "Dalian",
+    "at": [
+     121.6147,
+     38.914
+    ],
+    "zoom": 40,
+    "films": [
+     "the-last-emperor-1987"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        125.344,
+        43.904
+       ],
+       [
+        121.6147,
+        38.914
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1987-01",
+    "title": "The palace in Rome",
+    "text": "What cannot be filmed in China is built at Cinecittà, with silk and lacquer. Three composers, Ryuichi Sakamoto, David Byrne and Cong Su, write the music. Sakamoto, who also plays a Japanese officer, has two weeks for his part.",
+    "place": "Cinecittà, Rome",
+    "at": [
+     12.5742,
+     41.8514
+    ],
+    "zoom": 120,
+    "films": [
+     "the-last-emperor-1987"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        121.6147,
+        38.914
+       ],
+       [
+        12.5742,
+        41.8514
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1988-04-11",
+    "title": "Nine out of nine",
+    "text": "The film has been nominated for nine Oscars and wins them all. Bertolucci calls Hollywood the Big Nipple in his speech of thanks. In Beijing the palace has never been so open to a camera since.",
+    "place": "Los Angeles",
+    "at": [
+     -118.281,
+     34.023
+    ],
+    "zoom": 40,
+    "films": [
+     "the-last-emperor-1987"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        12.5742,
+        41.8514
+       ],
+       [
+        -118.281,
+        34.023
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-shoot-titanic",
+  "group": "Shoots",
+  "name": "Filming Titanic",
+  "icon": "🛳️",
+  "summary": "Twelve dives to a real wreck, a studio built on a Mexican beach, and a ship ten per cent too short: how James Cameron sank the Titanic again.",
+  "sides": [
+   {
+    "id": "crew",
+    "name": "The film crew",
+    "color": "#e67700"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1995-09",
+    "title": "Four kilometres down",
+    "text": "James Cameron goes down twelve times in Russian submarines to the wreck itself, with a camera made by his brother that can stand the pressure. He spends more hours on the ship than its passengers had. The first pictures of the film are real.",
+    "place": "Wreck of the Titanic",
+    "at": [
+     -49.9469,
+     41.7325
+    ],
+    "zoom": 16,
+    "films": [
+     "titanic-1997"
+    ]
+   },
+   {
+    "date": "1996-07-31",
+    "title": "Halifax",
+    "text": "The modern story is filmed first, on board the research ship in Nova Scotia, near the graveyards of the victims. On the last night somebody puts a drug into the clam chowder, and more than fifty people are taken to hospital, laughing and weeping. It has never been found out who did it.",
+    "place": "Halifax",
+    "at": [
+     -63.5752,
+     44.6488
+    ],
+    "zoom": 40,
+    "films": [
+     "titanic-1997"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -49.9469,
+        41.7325
+       ],
+       [
+        -63.5752,
+        44.6488
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1996-09-18",
+    "title": "Half a ship at Rosarito",
+    "text": "South of Tijuana Fox has built a studio with a tank of 64 million litres looking out to sea. In it stands the starboard side of the Titanic, nearly full size, on jacks. For the departure from Southampton, where the ship lay the other way round, all writing is made in mirror image and the film reversed.",
+    "place": "Rosarito, Mexico",
+    "at": [
+     -117.056,
+     32.304
+    ],
+    "zoom": 40,
+    "films": [
+     "titanic-1997"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -63.5752,
+        44.6488
+       ],
+       [
+        -117.056,
+        32.304
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1996-11",
+    "title": "A first-class staircase",
+    "text": "The rooms are copied from the plans, and the carpet comes from the firm that had made the original one. The great staircase stands in a tank of its own. When 340,000 litres of water rush in, it is torn from its base, and nobody has to act fright.",
+    "place": "Rosarito, Mexico",
+    "at": [
+     -117.056,
+     32.304
+    ],
+    "zoom": 120,
+    "films": [
+     "titanic-1997"
+    ]
+   },
+   {
+    "date": "1996-12",
+    "title": "Cold breath in warm water",
+    "text": "Hundreds of extras float at night among dummies in a tank that is less than a metre deep in places. The frost in the hair is a powder, the breath is added by computer. The actors spend whole nights in the water.",
+    "place": "Rosarito, Mexico",
+    "at": [
+     -117.056,
+     32.304
+    ],
+    "zoom": 120,
+    "films": [
+     "titanic-1997"
+    ]
+   },
+   {
+    "date": "1997-02",
+    "title": "The stern goes up",
+    "text": "The rear part of the ship is tilted until it stands upright, and stuntmen slide and fall a dozen storeys on to padded rails. Some break bones. The union sends an inspector, and he finds the safety to be in order.",
+    "place": "Rosarito, Mexico",
+    "at": [
+     -117.056,
+     32.304
+    ],
+    "zoom": 120,
+    "films": [
+     "titanic-1997"
+    ]
+   },
+   {
+    "date": "1997-03-23",
+    "title": "160 days",
+    "text": "The shoot ends weeks behind plan. With 200 million dollars it is the most expensive film made so far, and Cameron gives back his share. The summer opening is put off, and the newspapers sharpen their pencils.",
+    "place": "Rosarito, Mexico",
+    "at": [
+     -117.056,
+     32.304
+    ],
+    "zoom": 40,
+    "films": [
+     "titanic-1997"
+    ]
+   },
+   {
+    "date": "1997-11-01",
+    "title": "Tokyo first",
+    "text": "The world premiere is held at the festival in Tokyo. In December it opens in the United States and stays at the top of the list for fifteen weeks. Some girls go every weekend.",
+    "place": "Tokyo",
+    "at": [
+     139.7671,
+     35.6812
+    ],
+    "zoom": 40,
+    "films": [
+     "titanic-1997"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -117.056,
+        32.304
+       ],
+       [
+        139.7671,
+        35.6812
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1998-03-23",
+    "title": "King of the world",
+    "text": "Eleven Oscars, as many as Ben-Hur had. It is the first film to earn a billion dollars. Cameron goes back to the sea with cameras, and then to a moon named Pandora.",
+    "place": "Los Angeles",
+    "at": [
+     -118.281,
+     34.023
+    ],
+    "zoom": 40,
+    "films": [
+     "titanic-1997",
+     "avatar-2009"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        139.7671,
+        35.6812
+       ],
+       [
+        -118.281,
+        34.023
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-shoot-gladiator",
+  "group": "Shoots",
+  "name": "Filming Gladiator",
+  "icon": "🗡️",
+  "summary": "A script that was never finished, a forest that had to go anyway, a third of a Colosseum in Malta and a star who died in a pub: Ridley Scott's Rome of 1999.",
+  "sides": [
+   {
+    "id": "crew",
+    "name": "The film crew",
+    "color": "#e67700"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1998",
+    "title": "A picture of a thumb",
+    "text": "Ridley Scott is shown a painting by Jean-Léon Gérôme in which a gladiator waits for the turn of a thumb, and says yes at once. The script has barely forty good pages. Scott storyboards nearly the whole film himself.",
+    "place": "Los Angeles",
+    "at": [
+     -118.2437,
+     34.0522
+    ],
+    "zoom": 16,
+    "films": [
+     "gladiator-2000"
+    ]
+   },
+   {
+    "date": "1999-02",
+    "title": "Germania is in Surrey",
+    "text": "The first battle is filmed at Bourne Wood near Farnham, where the forestry office wants part of the trees cleared. Scott offers to burn them down. Some 16,000 burning arrows fly, and it rains or snows as needed.",
+    "place": "Bourne Wood, Farnham",
+    "at": [
+     -0.787,
+     51.192
+    ],
+    "zoom": 120,
+    "films": [
+     "gladiator-2000"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -118.2437,
+        34.0522
+       ],
+       [
+        -0.787,
+        51.192
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1999-03",
+    "title": "The slave market",
+    "text": "At Aït Benhaddou in Morocco thirty thousand mud bricks make an arena for the province. Russell Crowe will break a few bones in the course of the shoot. The mud village behind it has played Jerusalem, Mecca and Sodom before.",
+    "place": "Aït Benhaddou",
+    "at": [
+     -7.1318,
+     31.0472
+    ],
+    "zoom": 40,
+    "films": [
+     "gladiator-2000"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -0.787,
+        51.192
+       ],
+       [
+        -7.1318,
+        31.0472
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1999-04",
+    "title": "A slice of Rome",
+    "text": "In Fort Ricasoli on Malta the first storey and a bit of the Colosseum rise 16 metres high, over a third of the circle, built of plaster and plywood in a few months. The old fort itself plays barracks and gates. The rest, up to the sun sails, is added in London by computer.",
+    "place": "Fort Ricasoli",
+    "at": [
+     14.527,
+     35.898
+    ],
+    "zoom": 120,
+    "films": [
+     "gladiator-2000"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -7.1318,
+        31.0472
+       ],
+       [
+        14.527,
+        35.898
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1999-04",
+    "title": "Tigers from below",
+    "text": "Real tigers jump through trapdoors, held by keepers with chains, a few metres from Crowe. Two thousand people sit in the rows, and another 33,000 exist only as figures. The dust is real and gets into every camera.",
+    "place": "Fort Ricasoli",
+    "at": [
+     14.527,
+     35.898
+    ],
+    "zoom": 120,
+    "films": [
+     "gladiator-2000"
+    ]
+   },
+   {
+    "date": "1999-05-02",
+    "title": "Oliver Reed",
+    "text": "On a free Sunday the actor challenges sailors of a British ship to arm wrestling in a Valletta pub, drinks a great deal and dies of a heart attack. He is Proximo, and his last scenes are missing. His face is put on a double with a computer for about two minutes, one of the first times.",
+    "place": "Valletta",
+    "at": [
+     14.512,
+     35.899
+    ],
+    "zoom": 120,
+    "films": [
+     "gladiator-2000"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        14.527,
+        35.898
+       ],
+       [
+        14.512,
+        35.899
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1999-05",
+    "title": "Wheat in Tuscany",
+    "text": "The road of white dust, the cypresses and the hand in the corn are filmed below Pienza. The hand is not Crowe's but that of a stand-in. It was a late idea, and holds the whole film together.",
+    "place": "Val d'Orcia",
+    "at": [
+     11.678,
+     43.072
+    ],
+    "zoom": 40,
+    "films": [
+     "gladiator-2000"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        14.512,
+        35.899
+       ],
+       [
+        11.678,
+        43.072
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2000-05-01",
+    "title": "Rome is in fashion again",
+    "text": "For more than thirty years nobody had dared to make a Roman epic. The film opens in May 2000 and wins five Oscars, for best picture and for Crowe among them. Troy, Alexander and 300 follow at a trot.",
+    "place": "Los Angeles",
+    "at": [
+     -118.341,
+     34.1021
+    ],
+    "zoom": 40,
+    "films": [
+     "gladiator-2000",
+     "troy-2004",
+     "300-2006"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        11.678,
+        43.072
+       ],
+       [
+        -118.341,
+        34.1021
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-shoot-lotr",
+  "group": "Shoots",
+  "name": "Filming The Lord of the Rings",
+  "icon": "💍",
+  "summary": "Three films at once, 274 days, more than 150 places on two islands: how New Zealand became Middle-earth between 1998 and 2003.",
+  "sides": [
+   {
+    "id": "crew",
+    "name": "The film crew",
+    "color": "#e67700"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1998-08",
+    "title": "One film, or two, or three",
+    "text": "Peter Jackson shows a sample to New Line Cinema, the last company on his list. The boss asks why anyone should want to see two films when there are three books. It is one of the most surprising sentences ever spoken in Hollywood.",
+    "place": "Los Angeles",
+    "at": [
+     -118.382,
+     34.083
+    ],
+    "zoom": 16,
+    "films": [
+     "the-lord-of-the-rings-the-fellowship-of-the-ring-2001",
+     "the-lord-of-the-rings-the-return-of-the-king-2003"
+    ]
+   },
+   {
+    "date": "1999-03",
+    "title": "Gardens for hobbits",
+    "text": "On a sheep farm at Matamata soldiers build a road and dig holes. Vegetables and hedges are planted months ahead so that they will have grown together. The oak above Bag End is cut into pieces, brought here and given a quarter of a million artificial leaves.",
+    "place": "Matamata",
+    "at": [
+     175.6826,
+     -37.8721
+    ],
+    "zoom": 40,
+    "films": [
+     "the-lord-of-the-rings-the-fellowship-of-the-ring-2001",
+     "the-lord-of-the-rings-the-return-of-the-king-2003"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -118.382,
+        34.083
+       ],
+       [
+        175.6826,
+        -37.8721
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1999-10-11",
+    "title": "Run, off the road",
+    "text": "The first day is on Mount Victoria in the middle of Wellington: four hobbits hide under a root from a black rider. After it nobody will be home for fifteen months. At times seven units are filming in different valleys, and Jackson watches them by satellite.",
+    "place": "Mount Victoria, Wellington",
+    "at": [
+     174.794,
+     -41.296
+    ],
+    "zoom": 120,
+    "films": [
+     "the-lord-of-the-rings-the-fellowship-of-the-ring-2001",
+     "the-lord-of-the-rings-the-return-of-the-king-2003"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        175.6826,
+        -37.8721
+       ],
+       [
+        174.794,
+        -41.296
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1999-11",
+    "title": "A flood at Queenstown",
+    "text": "Heavy rain washes away roads and a set in the south, and the plan is turned upside down. The horses of the Black Riders wait near Arrowtown for the ford where a river rises on order. The actor Sean Bean, who does not like helicopters, climbs to a set in the mountains in full costume.",
+    "place": "Arrowtown",
+    "at": [
+     168.829,
+     -44.939
+    ],
+    "zoom": 40,
+    "films": [
+     "the-lord-of-the-rings-the-fellowship-of-the-ring-2001",
+     "the-lord-of-the-rings-the-return-of-the-king-2003"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        174.794,
+        -41.296
+       ],
+       [
+        168.829,
+        -44.939
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2000-02",
+    "title": "Rivendell",
+    "text": "In Kaitoke park, an hour from the capital, the house of Elrond is set among ferns and tall trees and taken down again to the last nail. A sign on the path shows today where the elf Legolas had his picture taken.",
+    "place": "Kaitoke Regional Park",
+    "at": [
+     175.19,
+     -41.058
+    ],
+    "zoom": 120,
+    "films": [
+     "the-lord-of-the-rings-the-fellowship-of-the-ring-2001",
+     "the-lord-of-the-rings-the-return-of-the-king-2003"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        168.829,
+        -44.939
+       ],
+       [
+        175.19,
+        -41.058
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2000",
+    "title": "Edoras",
+    "text": "On Mount Sunday, a lonely hill in a wide valley of the South Island, the golden hall of Rohan is built in eleven months in a wind that carries off helmets. It is filmed for a few days. Afterwards the hill is given back as it had been.",
+    "place": "Mount Sunday, Canterbury",
+    "at": [
+     170.871,
+     -43.548
+    ],
+    "zoom": 40,
+    "films": [
+     "the-lord-of-the-rings-the-fellowship-of-the-ring-2001",
+     "the-lord-of-the-rings-the-return-of-the-king-2003"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        175.19,
+        -41.058
+       ],
+       [
+        170.871,
+        -43.548
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2000-04",
+    "title": "Helm's Deep",
+    "text": "In a quarry beside a motorway in Hutt valley a fortress is besieged for almost four months of nights, in artificial rain. The extras print T-shirts that say that they have survived it. In the breaks people sleep on cardboard in armour.",
+    "place": "Dry Creek Quarry, Hutt Valley",
+    "at": [
+     174.927,
+     -41.17
+    ],
+    "zoom": 120,
+    "films": [
+     "the-lord-of-the-rings-the-fellowship-of-the-ring-2001",
+     "the-lord-of-the-rings-the-return-of-the-king-2003"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        170.871,
+        -43.548
+       ],
+       [
+        174.927,
+        -41.17
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2000",
+    "title": "Mordor",
+    "text": "On the slopes of Ruapehu soldiers of the New Zealand army play orcs. The ground is black lava, and many of the soldiers fall on it, since the masks let them see very little. Mount Doom is partly the volcano Ngauruhoe, filmed from a respectful distance.",
+    "place": "Tongariro National Park",
+    "at": [
+     175.55,
+     -39.23
+    ],
+    "zoom": 40,
+    "films": [
+     "the-lord-of-the-rings-the-fellowship-of-the-ring-2001",
+     "the-lord-of-the-rings-the-return-of-the-king-2003"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        174.927,
+        -41.17
+       ],
+       [
+        175.55,
+        -39.23
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2000-12-22",
+    "title": "Day 274",
+    "text": "The main shoot ends in Wellington. Nine actors get a tattoo with the number nine in elvish, one of them through a stand-in. Every year until 2003 they come back for new scenes; the last one was done after the third film had won its Oscars, for the pleasure of it.",
+    "place": "Wellington",
+    "at": [
+     174.7762,
+     -41.2866
+    ],
+    "zoom": 40,
+    "films": [
+     "the-lord-of-the-rings-the-fellowship-of-the-ring-2001",
+     "the-lord-of-the-rings-the-return-of-the-king-2003"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        175.55,
+        -39.23
+       ],
+       [
+        174.7762,
+        -41.2866
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2001-12-10",
+    "title": "London",
+    "text": "The Fellowship of the Ring has its premiere in Leicester Square. New Zealand appoints a minister for the films, and its airline paints hobbits on its aircraft. More tourists come than sheep farmers would have believed.",
+    "place": "London",
+    "at": [
+     -0.13,
+     51.5104
+    ],
+    "zoom": 40,
+    "films": [
+     "the-lord-of-the-rings-the-fellowship-of-the-ring-2001",
+     "the-lord-of-the-rings-the-return-of-the-king-2003"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        174.7762,
+        -41.2866
+       ],
+       [
+        -0.13,
+        51.5104
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2003-12-01",
+    "title": "A hundred thousand in Courtenay Place",
+    "text": "The last premiere of the trilogy is at home. Some hundred thousand people stand along the red carpet in a city of fewer than two hundred thousand. Three months later The Return of the King wins eleven Oscars out of eleven nominations.",
+    "place": "Wellington",
+    "at": [
+     174.785,
+     -41.2935
+    ],
+    "zoom": 120,
+    "films": [
+     "the-lord-of-the-rings-the-return-of-the-king-2003"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -0.13,
+        51.5104
+       ],
+       [
+        174.785,
+        -41.2935
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-shoot-fury-road",
+  "group": "Shoots",
+  "name": "Filming Mad Max: Fury Road",
+  "icon": "🔥",
+  "summary": "Seventeen years from an idea on an aeroplane to an explosion in Namibia: a film drawn before it was written, and a desert that burst into flower.",
+  "sides": [
+   {
+    "id": "crew",
+    "name": "The film crew",
+    "color": "#e67700"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1998",
+    "title": "An idea at a crossing",
+    "text": "George Miller, a doctor who had made the first Mad Max with friends in Melbourne in 1977, thinks while crossing a road in Los Angeles of a chase that never stops. The freight will be people. He draws it instead of writing it, in about 3,500 pictures.",
+    "place": "Los Angeles",
+    "at": [
+     -118.2437,
+     34.0522
+    ],
+    "zoom": 16,
+    "films": [
+     "mad-max-1979",
+     "mad-max-fury-road-2015"
+    ]
+   },
+   {
+    "date": "2003",
+    "title": "Everything ready, and a war",
+    "text": "In Namibia the first version, with Mel Gibson, is a few weeks from the start. Then the Iraq war begins, the American dollar falls, and the budget with it. Insurance and shipping are out of reach.",
+    "place": "Swakopmund",
+    "at": [
+     14.527,
+     -22.678
+    ],
+    "zoom": 40,
+    "films": [
+     "mad-max-fury-road-2015"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -118.2437,
+        34.0522
+       ],
+       [
+        14.527,
+        -22.678
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2009",
+    "title": "Casting again",
+    "text": "Tom Hardy, who was a baby when the first film was shot, and Charlize Theron, who grew up on a farm in South Africa, are chosen. The women's part in the story has grown until it is the heart of it. Garages in Australia build monsters out of old cars.",
+    "place": "Sydney",
+    "at": [
+     151.2093,
+     -33.8688
+    ],
+    "zoom": 40,
+    "films": [
+     "mad-max-fury-road-2015"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        14.527,
+        -22.678
+       ],
+       [
+        151.2093,
+        -33.8688
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2011",
+    "title": "Flowers in the red desert",
+    "text": "The film is to be shot at Broken Hill, where Mad Max 2 was made. It rains more than for fifteen years. The desert turns green, pelicans arrive and frogs croak, and the end of the world looks like a garden.",
+    "place": "Broken Hill",
+    "at": [
+     141.466,
+     -31.958
+    ],
+    "zoom": 40,
+    "films": [
+     "mad-max-fury-road-2015"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        151.2093,
+        -33.8688
+       ],
+       [
+        141.466,
+        -31.958
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2012-04",
+    "title": "One hundred and fifty vehicles by ship",
+    "text": "Trucks, spiked cars and a wagon with drums and a guitarist go to Namibia. The rule is that things that can be done are done: cars really roll over, and men really swing on poles. Many of the performers come from the circus.",
+    "place": "Walvis Bay",
+    "at": [
+     14.505,
+     -22.95
+    ],
+    "zoom": 40,
+    "films": [
+     "mad-max-fury-road-2015"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        141.466,
+        -31.958
+       ],
+       [
+        145.0,
+        -39.5
+       ],
+       [
+        115.0,
+        -36.0
+       ],
+       [
+        60.0,
+        -36.0
+       ],
+       [
+        20.0,
+        -36.0
+       ],
+       [
+        14.505,
+        -22.95
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "2012-07",
+    "title": "Cold, sand and quarrels",
+    "text": "For months the crew drives up and down the same plain between fog and sun. Actors do not know what they are in, for there is no script to read. In Cannes Tom Hardy will apologise to Miller in front of the press for not having understood sooner.",
+    "place": "Namib Desert",
+    "at": [
+     14.7,
+     -22.75
+    ],
+    "zoom": 40,
+    "films": [
+     "mad-max-fury-road-2015"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        14.505,
+        -22.95
+       ],
+       [
+        14.7,
+        -22.75
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "2012-12",
+    "title": "A boss comes to visit",
+    "text": "Warner Bros. sends a man who says that the cameras stop on a certain day, whatever is finished. The beginning and the end, in the rock citadel, are still missing. Miller packs up with about 400 hours of film.",
+    "place": "Swakopmund",
+    "at": [
+     14.527,
+     -22.678
+    ],
+    "zoom": 40,
+    "films": [
+     "mad-max-fury-road-2015"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        14.7,
+        -22.75
+       ],
+       [
+        14.527,
+        -22.678
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "2013-11",
+    "title": "The citadel",
+    "text": "A year later the missing scenes may be shot, at lakes outside Sydney. In a house in the city Margaret Sixel, the director's wife, who had never cut an action film, brings order into the heap for three years. There are about 2,700 cuts in two hours.",
+    "place": "Penrith, near Sydney",
+    "at": [
+     150.69,
+     -33.72
+    ],
+    "zoom": 40,
+    "films": [
+     "mad-max-fury-road-2015"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        14.527,
+        -22.678
+       ],
+       [
+        150.69,
+        -33.72
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2015-05-14",
+    "title": "Witnessed",
+    "text": "Cannes shows the film out of competition and claps in the middle of scenes. It wins six Oscars, more than any other film of its year, one of them for Sixel. Miller was seventy.",
+    "place": "Cannes",
+    "at": [
+     7.0174,
+     43.5513
+    ],
+    "zoom": 40,
+    "films": [
+     "mad-max-fury-road-2015"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        150.69,
+        -33.72
+       ],
+       [
+        7.0174,
+        43.5513
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-shoot-revenant",
+  "group": "Shoots",
+  "name": "Filming The Revenant",
+  "icon": "🐻",
+  "summary": "Only daylight, in the order of the story, in the cold of Alberta: nine months of shooting that had to run after the snow to the far end of South America.",
+  "sides": [
+   {
+    "id": "crew",
+    "name": "The film crew",
+    "color": "#e67700"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "2010-08",
+    "title": "A producer waits for his director",
+    "text": "Alejandro González Iñárritu has the story of the trapper Hugh Glass in hand but no money yet, and makes other films first, among them Birdman. The cameraman Emmanuel Lubezki and he agree on two rules: no lamps, and long shots without a cut.",
+    "place": "Los Angeles",
+    "at": [
+     -118.2437,
+     34.0522
+    ],
+    "zoom": 16,
+    "films": [
+     "birdman-2014",
+     "the-revenant-2015"
+    ]
+   },
+   {
+    "date": "2014-10",
+    "title": "Ninety minutes a day",
+    "text": "Filming starts in the valleys near Calgary. The crew rehearses the whole day and films when the sun stands low, for an hour and a half or so. A battle by the river is prepared like a ballet for weeks.",
+    "place": "Morley, Bow Valley",
+    "at": [
+     -114.85,
+     51.17
+    ],
+    "zoom": 40,
+    "films": [
+     "the-revenant-2015"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -118.2437,
+        34.0522
+       ],
+       [
+        -114.85,
+        51.17
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2014-11",
+    "title": "Raw liver",
+    "text": "In Kananaskis Leonardo DiCaprio wades in icy rivers, sleeps in the skin of an animal and bites into a real bison liver. He gets five hours of make-up for his wounds. He says afterwards that thirty or forty scenes were the hardest things he had ever done.",
+    "place": "Kananaskis Country",
+    "at": [
+     -114.95,
+     50.9
+    ],
+    "zoom": 40,
+    "films": [
+     "the-revenant-2015"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -114.85,
+        51.17
+       ],
+       [
+        -114.95,
+        50.9
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "2014-12",
+    "title": "The bear",
+    "text": "The attack is filmed in a forest near Squamish in British Columbia, where the trees drip with moss. The bear is a stuntman in blue called Glenn Ennis; cables throw DiCaprio about, and the animal is put in by computer. There is no music, only breath.",
+    "place": "Squamish",
+    "at": [
+     -123.1558,
+     49.7016
+    ],
+    "zoom": 40,
+    "films": [
+     "the-revenant-2015"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -114.95,
+        50.9
+       ],
+       [
+        -123.1558,
+        49.7016
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2015-01",
+    "title": "Some leave",
+    "text": "It is thirty degrees below zero, and cameras and people freeze. Several of the crew walk out or are dismissed and speak of a living hell. The director answers that a film about survival cannot be made in front of a green cloth with coffee.",
+    "place": "Kananaskis Country",
+    "at": [
+     -114.95,
+     50.9
+    ],
+    "zoom": 40,
+    "films": [
+     "the-revenant-2015"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -123.1558,
+        49.7016
+       ],
+       [
+        -114.95,
+        50.9
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2015-02",
+    "title": "An avalanche on time",
+    "text": "In Fortress Mountain a slope is blasted from a helicopter so that snow comes down behind the actor at the right second. There is one attempt. It works.",
+    "place": "Fortress Mountain",
+    "at": [
+     -115.202,
+     50.828
+    ],
+    "zoom": 120,
+    "films": [
+     "the-revenant-2015"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -114.95,
+        50.9
+       ],
+       [
+        -115.202,
+        50.828
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "2015-03",
+    "title": "The snow goes",
+    "text": "A warm wind, the chinook, takes away in hours what lay for weeks. Lorries bring snow from higher up, but the winter is over. The budget has gone from 60 to 135 million dollars.",
+    "place": "Calgary",
+    "at": [
+     -114.0719,
+     51.0447
+    ],
+    "zoom": 40,
+    "films": [
+     "the-revenant-2015"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -115.202,
+        50.828
+       ],
+       [
+        -114.0719,
+        51.0447
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "2015-08",
+    "title": "Winter in August",
+    "text": "For the last fight the whole company flies to Tierra del Fuego, where it is winter now. By the river Olivia near Ushuaia there is snow enough. The final scene is done in a few days after months of waiting.",
+    "place": "Ushuaia",
+    "at": [
+     -68.3,
+     -54.8
+    ],
+    "zoom": 40,
+    "films": [
+     "the-revenant-2015"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -114.0719,
+        51.0447
+       ],
+       [
+        -79.5,
+        9.0
+       ],
+       [
+        -70.7,
+        -33.4
+       ],
+       [
+        -68.3,
+        -54.8
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2016-02-28",
+    "title": "The sixth time",
+    "text": "DiCaprio wins his first Oscar, after four nominations as an actor and one as a producer, and speaks of the snow they had to look for. Iñárritu is best director for the second year running, Lubezki best cameraman for the third.",
+    "place": "Los Angeles",
+    "at": [
+     -118.3406,
+     34.1028
+    ],
+    "zoom": 40,
+    "films": [
+     "the-revenant-2015"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -68.3,
+        -54.8
+       ],
+       [
+        -70.7,
+        -33.4
+       ],
+       [
+        -79.5,
+        9.0
+       ],
+       [
+        -118.3406,
+        34.1028
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-bond-around-the-world",
+  "group": "Shoots",
+  "name": "James Bond around the world",
+  "icon": "🍸",
+  "summary": "Sixty years of filming in the best places: Jamaica, Istanbul, the Furka Pass, a Japanese volcano, the pyramids, Lake Como, a dead island and the caves of Matera.",
+  "sides": [
+   {
+    "id": "bond",
+    "name": "The 007 unit",
+    "color": "#212529"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1962-01-16",
+    "title": "Jamaica",
+    "text": "The first shot of the series is taken at Kingston airport. Ian Fleming, who writes the novels at his house Goldeneye on the north coast, comes to watch, and Ursula Andress walks out of the sea at a place now called James Bond Beach by many, though the true one is Laughing Waters near Ocho Rios.",
+    "place": "Ocho Rios",
+    "at": [
+     -77.14,
+     18.425
+    ],
+    "zoom": 40,
+    "films": [
+     "dr-no-1962"
+    ]
+   },
+   {
+    "date": "1963-04",
+    "title": "Istanbul",
+    "text": "For From Russia with Love the unit films Hagia Sophia, the Grand Bazaar and the cistern below the city. Pedro Armendáriz, who plays the friendly head of station, is dying of cancer and works to leave his family money. The boat chase has to be moved to Scotland.",
+    "place": "Istanbul",
+    "at": [
+     28.9779,
+     41.0084
+    ],
+    "zoom": 40,
+    "films": [
+     "from-russia-with-love-1963"
+    ],
+    "moves": [
+     {
+      "side": "bond",
+      "path": [
+       [
+        -77.14,
+        18.425
+       ],
+       [
+        28.9779,
+        41.0084
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1964-07",
+    "title": "The Furka Pass",
+    "text": "An Aston Martin with a few extras follows a golden Rolls-Royce over the Alps in Goldfinger. The village of Andermatt puts up the crew. Fort Knox, which let nobody in, is built at Pinewood to the taste of its designer, with gold up to the ceiling.",
+    "place": "Furka Pass",
+    "at": [
+     8.415,
+     46.5727
+    ],
+    "zoom": 40,
+    "films": [
+     "goldfinger-1964"
+    ],
+    "moves": [
+     {
+      "side": "bond",
+      "path": [
+       [
+        28.9779,
+        41.0084
+       ],
+       [
+        8.415,
+        46.5727
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1966-07",
+    "title": "A volcano in Japan",
+    "text": "While looking for places from a helicopter the producers find no castle by the sea but a row of extinct craters in Kyushu, and the villain gets one for a home. The inside costs a million dollars at Pinewood. In the fishing village of Akime a stone recalls the shoot.",
+    "place": "Mount Shinmoe, Kirishima",
+    "at": [
+     130.883,
+     31.912
+    ],
+    "zoom": 40,
+    "films": [
+     "you-only-live-twice-1967"
+    ],
+    "moves": [
+     {
+      "side": "bond",
+      "path": [
+       [
+        8.415,
+        46.5727
+       ],
+       [
+        130.883,
+        31.912
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1976-10",
+    "title": "The pyramids",
+    "text": "In The Spy Who Loved Me a giant with steel teeth follows Bond through Giza, Karnak and old Cairo. The producer Cubby Broccoli cooks pasta for the whole crew in the desert when the food lorry breaks down. The first jump, with a flag parachute, was made in the Canadian Arctic.",
+    "place": "Giza",
+    "at": [
+     31.1342,
+     29.9792
+    ],
+    "zoom": 40,
+    "films": [
+     "the-spy-who-loved-me-1977"
+    ],
+    "moves": [
+     {
+      "side": "bond",
+      "path": [
+       [
+        130.883,
+        31.912
+       ],
+       [
+        31.1342,
+        29.9792
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2006-02",
+    "title": "Bohemia plays Montenegro",
+    "text": "Daniel Craig, whom the newspapers do not want, starts Casino Royale in Prague. The great poker game takes place in a spa hotel in Karlovy Vary. The film also goes back to the Bahamas, where Bond had been in the 1960s.",
+    "place": "Karlovy Vary",
+    "at": [
+     12.8785,
+     50.2196
+    ],
+    "zoom": 40,
+    "films": [
+     "casino-royale-2006"
+    ],
+    "moves": [
+     {
+      "side": "bond",
+      "path": [
+       [
+        31.1342,
+        29.9792
+       ],
+       [
+        12.8785,
+        50.2196
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2006-05",
+    "title": "Lake Como",
+    "text": "After the torture Bond recovers in the garden of Villa del Balbianello. The film ends a little farther north at another villa, where he gives his name for the first time as we know it. Boats of visitors have circled the headland ever since.",
+    "place": "Lenno",
+    "at": [
+     9.2028,
+     45.9652
+    ],
+    "zoom": 40,
+    "films": [
+     "casino-royale-2006"
+    ],
+    "moves": [
+     {
+      "side": "bond",
+      "path": [
+       [
+        12.8785,
+        50.2196
+       ],
+       [
+        9.2028,
+        45.9652
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2012-04",
+    "title": "Istanbul once more",
+    "text": "Skyfall opens with motorcycles on the roofs of the bazaar and a digger on a train. The train then crosses a high railway bridge in the province of Adana, far to the south. The city has now been in three of the films.",
+    "place": "Istanbul",
+    "at": [
+     28.968,
+     41.0107
+    ],
+    "zoom": 40,
+    "films": [
+     "skyfall-2012"
+    ],
+    "moves": [
+     {
+      "side": "bond",
+      "path": [
+       [
+        9.2028,
+        45.9652
+       ],
+       [
+        28.968,
+        41.0107
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2012",
+    "title": "The dead island",
+    "text": "The villain lives on an island of empty concrete blocks. Its model is Hashima off Nagasaki, seen from the sea; the actors walked through streets built at Pinewood. The town, once full of miners, has been left to the typhoons since 1974.",
+    "place": "Hashima",
+    "at": [
+     129.7385,
+     32.6277
+    ],
+    "zoom": 40,
+    "films": [
+     "skyfall-2012"
+    ],
+    "moves": [
+     {
+      "side": "bond",
+      "path": [
+       [
+        28.968,
+        41.0107
+       ],
+       [
+        129.7385,
+        32.6277
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2015-03",
+    "title": "Mexico City",
+    "text": "Spectre begins with one long take through a parade of skeletons, over the roofs and into a square, with 1,500 extras. The parade is an invention of the film. The city made it real in the year after.",
+    "place": "Zócalo, Mexico City",
+    "at": [
+     -99.1332,
+     19.4326
+    ],
+    "zoom": 120,
+    "films": [
+     "spectre-2015"
+    ],
+    "moves": [
+     {
+      "side": "bond",
+      "path": [
+       [
+        129.7385,
+        32.6277
+       ],
+       [
+        -99.1332,
+        19.4326
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2019-04",
+    "title": "Back to Jamaica",
+    "text": "At the start of No Time to Die Bond lives as a pensioner by the sea at Port Antonio. The crew is presented to the press at Goldeneye, Fleming's house. Then the pandemic keeps the finished film on the shelf for a year and a half.",
+    "place": "Port Antonio",
+    "at": [
+     -76.449,
+     18.176
+    ],
+    "zoom": 40,
+    "films": [
+     "no-time-to-die-2021"
+    ],
+    "moves": [
+     {
+      "side": "bond",
+      "path": [
+       [
+        -99.1332,
+        19.4326
+       ],
+       [
+        -76.449,
+        18.176
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2019-09",
+    "title": "Matera",
+    "text": "A silver Aston Martin turns on the spot in a small square and fires through its headlamps. To keep the tyres from sliding, sticky cola is sprayed on the smooth stones of the old streets. A motorcycle flies over a wall by the cathedral.",
+    "place": "Matera",
+    "at": [
+     16.611,
+     40.6664
+    ],
+    "zoom": 120,
+    "films": [
+     "no-time-to-die-2021"
+    ],
+    "moves": [
+     {
+      "side": "bond",
+      "path": [
+       [
+        -76.449,
+        18.176
+       ],
+       [
+        16.611,
+        40.6664
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2021-09-28",
+    "title": "London",
+    "text": "The film has its premiere at the Royal Albert Hall in front of doctors and nurses as guests of honour. Craig says goodbye after five films in fifteen years.",
+    "place": "Royal Albert Hall, London",
+    "at": [
+     -0.1773,
+     51.501
+    ],
+    "zoom": 120,
+    "films": [
+     "no-time-to-die-2021"
+    ],
+    "moves": [
+     {
+      "side": "bond",
+      "path": [
+       [
+        16.611,
+        40.6664
+       ],
+       [
+        -0.1773,
+        51.501
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-mission-impossible-world",
+  "group": "Shoots",
+  "name": "Mission: Impossible around the world",
+  "icon": "🧗",
+  "summary": "Three shoots and one man who does it himself: Tom Cruise under the roof of a vault, on the tallest tower on Earth and off a cliff in Norway.",
+  "sides": [
+   {
+    "id": "imf",
+    "name": "The Mission team",
+    "color": "#c92a2a"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1995-03",
+    "title": "Prague by night",
+    "text": "Brian De Palma begins the series on the Charles Bridge in the fog, where the whole team seems to die. Few American films had come to the city since the end of Communism. The prices of the town went up at once, the producers complained.",
+    "place": "Charles Bridge, Prague",
+    "at": [
+     14.4114,
+     50.0865
+    ],
+    "zoom": 120,
+    "films": [
+     "mission-impossible-1996"
+    ]
+   },
+   {
+    "date": "1995-04",
+    "title": "A drop of sweat",
+    "text": "The break-in at the CIA is filmed at Pinewood in white silence. Cruise hits his head on the floor again and again, until he puts British coins in his shoes for balance. The headquarters in Langley was filmed only from outside.",
+    "place": "Pinewood Studios",
+    "at": [
+     -0.5347,
+     51.5486
+    ],
+    "zoom": 120,
+    "films": [
+     "mission-impossible-1996"
+    ],
+    "moves": [
+     {
+      "side": "imf",
+      "path": [
+       [
+        14.4114,
+        50.0865
+       ],
+       [
+        -0.5347,
+        51.5486
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2010-10",
+    "title": "A film with four or five cities",
+    "text": "Brad Bird, who had until then made only animated films such as Ratatouille, directs Ghost Protocol. Prague castle and squares play the Kremlin, which is blown up by computer. A few shots are really from Red Square.",
+    "place": "Prague",
+    "at": [
+     14.4009,
+     50.0909
+    ],
+    "zoom": 40,
+    "films": [
+     "mission-impossible-ghost-protocol-2011",
+     "ratatouille-2007"
+    ],
+    "moves": [
+     {
+      "side": "imf",
+      "path": [
+       [
+        -0.5347,
+        51.5486
+       ],
+       [
+        14.4009,
+        50.0909
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2010-11",
+    "title": "The tallest tower",
+    "text": "In Dubai windows are taken out near the 120th floor of the Burj Khalifa, and Cruise runs along the glass on a wire as thin as a pencil. When everyone else has gone he sits down on the very top for a photograph. The insurers are said to have been changed for it.",
+    "place": "Burj Khalifa",
+    "at": [
+     55.2744,
+     25.1972
+    ],
+    "zoom": 120,
+    "films": [
+     "mission-impossible-ghost-protocol-2011"
+    ],
+    "moves": [
+     {
+      "side": "imf",
+      "path": [
+       [
+        14.4009,
+        50.0909
+       ],
+       [
+        55.2744,
+        25.1972
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2010-12",
+    "title": "Vancouver is Mumbai",
+    "text": "The party of the Indian millionaire, the car park with moving platforms and the inside of the hotel are made in Canada. Only the street scenes of the end are from India. Nearly every place in the film is another one.",
+    "place": "Vancouver",
+    "at": [
+     -123.1207,
+     49.2827
+    ],
+    "zoom": 40,
+    "films": [
+     "mission-impossible-ghost-protocol-2011"
+    ],
+    "moves": [
+     {
+      "side": "imf",
+      "path": [
+       [
+        55.2744,
+        25.1972
+       ],
+       [
+        180.0,
+        55.0
+       ],
+       [
+        -123.1207,
+        49.2827
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2017-04",
+    "title": "Against the traffic in Paris",
+    "text": "In Fallout Cruise rides a motorcycle the wrong way round the Arc de Triomphe with seventy stunt cars, early on a Sunday, and without a helmet. A bridge over the Seine and the roof of the Grand Palais are closed for him too. Paris had seldom given so much away.",
+    "place": "Arc de Triomphe, Paris",
+    "at": [
+     2.295,
+     48.8738
+    ],
+    "zoom": 120,
+    "films": [
+     "mission-impossible-fallout-2018"
+    ],
+    "moves": [
+     {
+      "side": "imf",
+      "path": [
+       [
+        -123.1207,
+        49.2827
+       ],
+       [
+        2.295,
+        48.8738
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2017-08-13",
+    "title": "A broken ankle",
+    "text": "In London he jumps from a scaffold to a roof near Blackfriars, breaks his ankle on the wall, pulls himself up and limps past the camera, because the take would be ruined otherwise. It is in the film. The shoot stops for about seven weeks.",
+    "place": "Blackfriars, London",
+    "at": [
+     -0.104,
+     51.511
+    ],
+    "zoom": 120,
+    "films": [
+     "mission-impossible-fallout-2018"
+    ],
+    "moves": [
+     {
+      "side": "imf",
+      "path": [
+       [
+        2.295,
+        48.8738
+       ],
+       [
+        -0.104,
+        51.511
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2017-10",
+    "title": "Kashmir is in New Zealand",
+    "text": "The chase with two helicopters is flown over the glaciers and lakes near Queenstown. Cruise has learnt to fly for it and does a dive in spirals that professionals warned him about. India had not given permission in time.",
+    "place": "Queenstown",
+    "at": [
+     168.6626,
+     -45.0312
+    ],
+    "zoom": 40,
+    "films": [
+     "mission-impossible-fallout-2018"
+    ],
+    "moves": [
+     {
+      "side": "imf",
+      "path": [
+       [
+        -0.104,
+        51.511
+       ],
+       [
+        168.6626,
+        -45.0312
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2017-11",
+    "title": "Preikestolen",
+    "text": "The end hangs on a cliff 604 metres above the Lysefjord. The rock is closed to walkers for days, and the crew flies up every morning in the dark. Norway pays a share of the bill, and gets it back in visitors.",
+    "place": "Preikestolen",
+    "at": [
+     6.1904,
+     58.9864
+    ],
+    "zoom": 40,
+    "films": [
+     "mission-impossible-fallout-2018"
+    ],
+    "moves": [
+     {
+      "side": "imf",
+      "path": [
+       [
+        168.6626,
+        -45.0312
+       ],
+       [
+        6.1904,
+        58.9864
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2018-02",
+    "title": "Out of the aeroplane",
+    "text": "For one jump of less than three minutes on screen Cruise leaps from a transport plane at 7,600 metres more than a hundred times, over Abu Dhabi. The light is right for a few minutes a day. The cameraman flies backwards before him with the lens on his head.",
+    "place": "Abu Dhabi",
+    "at": [
+     54.3773,
+     24.4539
+    ],
+    "zoom": 40,
+    "films": [
+     "mission-impossible-fallout-2018"
+    ],
+    "moves": [
+     {
+      "side": "imf",
+      "path": [
+       [
+        6.1904,
+        58.9864
+       ],
+       [
+        54.3773,
+        24.4539
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-shoot-out-of-africa",
+  "group": "Shoots",
+  "name": "Filming Out of Africa",
+  "icon": "🦁",
+  "summary": "Half a year in Kenya in 1985: a farm that had to be found again, lions from California, a yellow biplane and a pack of real memories.",
+  "sides": [
+   {
+    "id": "crew",
+    "name": "The film crew",
+    "color": "#e67700"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1931",
+    "title": "The farm is sold",
+    "text": "The Danish baroness Karen Blixen has to give up her coffee farm at the foot of the Ngong Hills. She writes about it at home in Denmark, and Orson Welles, David Lean and Nicolas Roeg will all want to film the book. None finds the story in it.",
+    "place": "Karen, Nairobi",
+    "at": [
+     36.7124,
+     -1.352
+    ],
+    "zoom": 40,
+    "films": [
+     "out-of-africa-1985"
+    ]
+   },
+   {
+    "date": "1985-01",
+    "title": "A house nearby",
+    "text": "Sydney Pollack finds the real farmhouse in use by a college and too much changed. He takes another one of hers a few kilometres away, lays out a garden and a coffee field and puts up an old railway station and a street of Nairobi of 1914. A hundred workers need months.",
+    "place": "Mbagathi, Nairobi",
+    "at": [
+     36.68,
+     -1.37
+    ],
+    "zoom": 120,
+    "films": [
+     "out-of-africa-1985"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        36.7124,
+        -1.352
+       ],
+       [
+        36.68,
+        -1.37
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1985-02",
+    "title": "A baroness with an accent",
+    "text": "Meryl Streep has listened to recordings of Blixen, and speaks like her. Robert Redford is told after one day to forget the English accent of Denys Finch Hatton. A few old people who had worked on the farm come to watch.",
+    "place": "Ngong Hills",
+    "at": [
+     36.64,
+     -1.4
+    ],
+    "zoom": 40,
+    "films": [
+     "out-of-africa-1985"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        36.68,
+        -1.37
+       ],
+       [
+        36.64,
+        -1.4
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1985-03",
+    "title": "Lions on a plane",
+    "text": "Kenya does not allow wild animals to be used, so trained lions come from California. One of them comes nearer to Streep than agreed, since someone has left off the rope. Her cry is not acting.",
+    "place": "Maasai Mara",
+    "at": [
+     35.14,
+     -1.49
+    ],
+    "zoom": 40,
+    "films": [
+     "out-of-africa-1985"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        36.64,
+        -1.4
+       ],
+       [
+        35.14,
+        -1.49
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1985-04",
+    "title": "A shampoo by the river",
+    "text": "On safari Finch Hatton washes Karen's hair and speaks a poem. The make-up man Roy Helland had to teach Redford how it is done. A few hippos are in the way; they are more dangerous than lions, and everybody knows.",
+    "place": "Mara River",
+    "at": [
+     35.03,
+     -1.54
+    ],
+    "zoom": 120,
+    "films": [
+     "out-of-africa-1985"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        35.14,
+        -1.49
+       ],
+       [
+        35.03,
+        -1.54
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1985-05",
+    "title": "The flight",
+    "text": "A Gipsy Moth of 1929 flies over the Rift Valley, waterfalls and a lake pink with flamingos while John Barry's strings rise. There is hardly a word. Many people decide during these minutes to see Africa once in their lives.",
+    "place": "Lake Nakuru",
+    "at": [
+     36.09,
+     -0.36
+    ],
+    "zoom": 40,
+    "films": [
+     "out-of-africa-1985"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        35.03,
+        -1.54
+       ],
+       [
+        36.09,
+        -0.36
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1985-05",
+    "title": "A coast near Mombasa",
+    "text": "For a night the couple lands on a beach of the Indian Ocean. The real Finch Hatton had a house at Takaungu, north of Mombasa. In May 1931 he took off from Voi and crashed.",
+    "place": "Takaungu, near Kilifi",
+    "at": [
+     39.856,
+     -3.685
+    ],
+    "zoom": 40,
+    "films": [
+     "out-of-africa-1985"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        36.09,
+        -0.36
+       ],
+       [
+        39.856,
+        -3.685
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1986-03-24",
+    "title": "Seven Oscars",
+    "text": "The film wins the prizes for best picture, for direction and for music. The Danish government had already given the old house to Kenya at independence, and now it is opened as a museum. Safaris to Kenya are booked out for years.",
+    "place": "Los Angeles",
+    "at": [
+     -118.249,
+     34.057
+    ],
+    "zoom": 40,
+    "films": [
+     "out-of-africa-1985"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        39.856,
+        -3.685
+       ],
+       [
+        -118.249,
+        34.057
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ }
+]
