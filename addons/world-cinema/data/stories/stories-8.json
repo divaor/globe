@@ -1,0 +1,4834 @@
+[
+ {
+  "id": "story-north-by-northwest",
+  "group": "Journeys",
+  "name": "North by Northwest: a man who does not exist",
+  "icon": "✈️",
+  "summary": "An advertising man is taken for a spy and chased from Madison Avenue to the noses of four presidents. The route of Alfred Hitchcock's most cheerful nightmare.",
+  "sides": [
+   {
+    "id": "roger",
+    "name": "Roger Thornhill",
+    "color": "#343a40"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1958",
+    "title": "Madison Avenue",
+    "text": "Roger Thornhill dictates letters while walking and pushes his way into other people's taxis. Hitchcock himself misses a bus in the first minutes. Cary Grant was 54 and had to be talked into the part.",
+    "place": "New York City",
+    "at": [
+     -73.975,
+     40.76
+    ],
+    "zoom": 120,
+    "films": [
+     "north-by-northwest-1959"
+    ]
+   },
+   {
+    "date": "1958",
+    "title": "The wrong hand in the Oak Bar",
+    "text": "In the Plaza Hotel a boy calls for a Mr. Kaplan just as Thornhill raises his hand. Two gentlemen take him out at gunpoint. Grant lived in the hotel for part of the shoot and had only to take the lift.",
+    "place": "Plaza Hotel, New York",
+    "at": [
+     -73.9745,
+     40.7646
+    ],
+    "zoom": 120,
+    "films": [
+     "north-by-northwest-1959"
+    ],
+    "moves": [
+     {
+      "side": "roger",
+      "path": [
+       [
+        -73.975,
+        40.76
+       ],
+       [
+        -73.9745,
+        40.7646
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1958",
+    "title": "Bourbon on the coast road",
+    "text": "In a country house on Long Island he is filled with a bottle of whisky and put into a car above the sea. He survives, and nobody believes him, least of all his mother. The mansion is at Old Westbury.",
+    "place": "Glen Cove, Long Island",
+    "at": [
+     -73.633,
+     40.865
+    ],
+    "zoom": 40,
+    "films": [
+     "north-by-northwest-1959"
+    ],
+    "moves": [
+     {
+      "side": "roger",
+      "path": [
+       [
+        -73.9745,
+        40.7646
+       ],
+       [
+        -73.633,
+        40.865
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1958",
+    "title": "A knife at the United Nations",
+    "text": "A diplomat falls into his arms with a knife in his back, and a photographer presses the button. The UN did not allow filming. Hitchcock had Grant walk up the steps while a camera was hidden in a van.",
+    "place": "United Nations, New York",
+    "at": [
+     -73.968,
+     40.7489
+    ],
+    "zoom": 120,
+    "films": [
+     "north-by-northwest-1959"
+    ],
+    "moves": [
+     {
+      "side": "roger",
+      "path": [
+       [
+        -73.633,
+        40.865
+       ],
+       [
+        -73.968,
+        40.7489
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1958",
+    "title": "The 20th Century Limited",
+    "text": "Without a ticket he slips on to the night train to Chicago. A blonde named Eve Kendall hides him in the upper bed and has, it seems, been waiting for him. It was the best train in the country.",
+    "place": "Grand Central, New York",
+    "at": [
+     -73.9772,
+     40.7527
+    ],
+    "zoom": 120,
+    "films": [
+     "north-by-northwest-1959"
+    ],
+    "moves": [
+     {
+      "side": "roger",
+      "path": [
+       [
+        -73.968,
+        40.7489
+       ],
+       [
+        -73.9772,
+        40.7527
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1958",
+    "title": "Chicago",
+    "text": "He leaves the station dressed as a porter, with her luggage. She telephones somebody and gives him directions to a meeting. One porter after the other is turned round by the police.",
+    "place": "LaSalle Street Station, Chicago",
+    "at": [
+     -87.6322,
+     41.8755
+    ],
+    "zoom": 120,
+    "films": [
+     "north-by-northwest-1959"
+    ],
+    "moves": [
+     {
+      "side": "roger",
+      "path": [
+       [
+        -73.9772,
+        40.7527
+       ],
+       [
+        -73.75,
+        42.65
+       ],
+       [
+        -78.88,
+        42.89
+       ],
+       [
+        -81.69,
+        41.5
+       ],
+       [
+        -87.6322,
+        41.8755
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1958",
+    "title": "A bus stop among fields",
+    "text": "A flat road, a dusty field and no one there: that aeroplane is dusting crops where there are no crops. Hitchcock wanted to frighten somebody in broad daylight without a corner to hide in. The road is not in Indiana but near Wasco in California.",
+    "place": "Prairie Stop, Indiana",
+    "at": [
+     -86.9,
+     41.2
+    ],
+    "zoom": 40,
+    "films": [
+     "north-by-northwest-1959"
+    ],
+    "moves": [
+     {
+      "side": "roger",
+      "path": [
+       [
+        -87.6322,
+        41.8755
+       ],
+       [
+        -86.9,
+        41.2
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1958",
+    "title": "An auction",
+    "text": "Caught between villains at every door, he bids nonsense until the police have to take him away. Thirteen dollars for that piece is his offer. The chase needs more wit than muscle.",
+    "place": "Chicago",
+    "at": [
+     -87.624,
+     41.89
+    ],
+    "zoom": 120,
+    "films": [
+     "north-by-northwest-1959"
+    ],
+    "moves": [
+     {
+      "side": "roger",
+      "path": [
+       [
+        -86.9,
+        41.2
+       ],
+       [
+        -87.624,
+        41.89
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1958",
+    "title": "A shot in the cafeteria",
+    "text": "At Mount Rushmore Eve shoots him in front of the visitors, with blanks. One boy in the background puts his fingers in his ears before the bang. The house of the villain next to the mountain never existed; it is a set and a painting.",
+    "place": "Mount Rushmore",
+    "at": [
+     -103.4591,
+     43.8791
+    ],
+    "zoom": 40,
+    "films": [
+     "north-by-northwest-1959"
+    ],
+    "moves": [
+     {
+      "side": "roger",
+      "path": [
+       [
+        -87.624,
+        41.89
+       ],
+       [
+        -103.4591,
+        43.8791
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1958",
+    "title": "On the presidents",
+    "text": "They climb down between Washington and Jefferson with a statue full of microfilm. The park had not allowed any violence on the real faces, so they were built in the studio. Then a hand pulls her up, straight into a sleeping car, and the train goes into a tunnel.",
+    "place": "Mount Rushmore",
+    "at": [
+     -103.4591,
+     43.8791
+    ],
+    "zoom": 120,
+    "films": [
+     "north-by-northwest-1959"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-nineteen-seventeen",
+  "group": "Journeys",
+  "name": "1917: a message through no man's land",
+  "icon": "✉️",
+  "summary": "Two young soldiers must cross the front and stop an attack by dawn. The day and the order are invented, the German retreat was real; the film was shot from Salisbury Plain to the river Tees.",
+  "sides": [
+   {
+    "id": "schofield",
+    "name": "Schofield and Blake",
+    "color": "#5c7c2f"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1917-04-06",
+    "title": "A tree in the sun",
+    "text": "Lance Corporals Blake and Schofield are woken under a tree. Blake's elder brother is with a battalion that will run into a trap tomorrow morning, and the telephone lines are cut. General Erinmore gives them the order to stop it.",
+    "place": "British front south of Arras",
+    "at": [
+     2.77,
+     50.17
+    ],
+    "zoom": 40,
+    "films": [
+     "1917-2019"
+    ]
+   },
+   {
+    "date": "1917-04-06",
+    "title": "The trench",
+    "text": "They push through more than a kilometre of trenches that were dug for the film on Salisbury Plain. Each step had been paced out before a spade was used, because the camera follows them seemingly without a cut. A lieutenant with a flask lets them over the top.",
+    "place": "British front south of Arras",
+    "at": [
+     2.78,
+     50.172
+    ],
+    "zoom": 120,
+    "films": [
+     "1917-2019"
+    ],
+    "moves": [
+     {
+      "side": "schofield",
+      "path": [
+       [
+        2.77,
+        50.17
+       ],
+       [
+        2.78,
+        50.172
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1917-04-06",
+    "title": "No man's land",
+    "text": "Dead horses, craters, wire: the enemy has gone. In the winter of 1917 the Germans had really drawn back up to forty kilometres to a stronger line and laid waste to everything in between. In their dugout a wire is stretched for the first visitor.",
+    "place": "Old German line",
+    "at": [
+     2.8,
+     50.175
+    ],
+    "zoom": 120,
+    "films": [
+     "1917-2019"
+    ],
+    "moves": [
+     {
+      "side": "schofield",
+      "path": [
+       [
+        2.78,
+        50.172
+       ],
+       [
+        2.8,
+        50.175
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1917-04-06",
+    "title": "Cherry trees",
+    "text": "They have all been cut down on a farm, though they are in bloom. A German plane is shot down and comes sliding at them, and pity costs Blake his life. The director Sam Mendes had grown up with the stories of his grandfather, a messenger at the front.",
+    "place": "Farm west of Écoust",
+    "at": [
+     2.84,
+     50.178
+    ],
+    "zoom": 120,
+    "films": [
+     "1917-2019"
+    ],
+    "moves": [
+     {
+      "side": "schofield",
+      "path": [
+       [
+        2.8,
+        50.175
+       ],
+       [
+        2.84,
+        50.178
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1917-04-06",
+    "title": "A lift",
+    "text": "Schofield is given a ride by a column of lorries whose wheels stick in the mud. Sikh and Scottish soldiers sit side by side. He says nothing about what has happened an hour ago.",
+    "place": "Road to Écoust",
+    "at": [
+     2.88,
+     50.18
+    ],
+    "zoom": 120,
+    "films": [
+     "1917-2019"
+    ],
+    "moves": [
+     {
+      "side": "schofield",
+      "path": [
+       [
+        2.84,
+        50.178
+       ],
+       [
+        2.88,
+        50.18
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1917-04-06",
+    "title": "The burning town",
+    "text": "He wakes at night in Écoust-Saint-Mein, and flares send the shadows of the ruins running round. In a cellar he meets a young woman with a child that is not hers. The ruins were a set at Shepperton lit by a tower of lamps five storeys high.",
+    "place": "Écoust-Saint-Mein",
+    "at": [
+     2.908,
+     50.181
+    ],
+    "zoom": 120,
+    "films": [
+     "1917-2019"
+    ],
+    "moves": [
+     {
+      "side": "schofield",
+      "path": [
+       [
+        2.88,
+        50.18
+       ],
+       [
+        2.908,
+        50.181
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1917-04-07",
+    "title": "The river",
+    "text": "He jumps, is carried through rapids and climbs out over the dead at a dam of trees. There is no such wild river in this part of France; the scenes were filmed on the Tees in the north of England. In the wood a soldier is singing.",
+    "place": "Near Croisilles",
+    "at": [
+     2.89,
+     50.195
+    ],
+    "zoom": 120,
+    "films": [
+     "1917-2019"
+    ],
+    "moves": [
+     {
+      "side": "schofield",
+      "path": [
+       [
+        2.908,
+        50.181
+       ],
+       [
+        2.89,
+        50.195
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1917-04-07",
+    "title": "Across the attack",
+    "text": "The trench is blocked, so he runs along in front of it while the first wave goes over the top. Two extras ran into George MacKay by accident, and he got up and ran on. The colonel reads the order, and stops, for today.",
+    "place": "Croisilles",
+    "at": [
+     2.879,
+     50.199
+    ],
+    "zoom": 120,
+    "films": [
+     "1917-2019"
+    ],
+    "moves": [
+     {
+      "side": "schofield",
+      "path": [
+       [
+        2.89,
+        50.195
+       ],
+       [
+        2.879,
+        50.199
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "2020-02-09",
+    "title": "Three Oscars",
+    "text": "Roger Deakins wins his second Oscar for the camera. The longest single take lasts about nine minutes, and the cuts are hidden in dark doorways and behind backs. The film is dedicated to Alfred Mendes, who told the stories.",
+    "place": "Los Angeles",
+    "at": [
+     -118.3406,
+     34.1028
+    ],
+    "zoom": 40,
+    "films": [
+     "1917-2019"
+    ],
+    "moves": [
+     {
+      "side": "schofield",
+      "path": [
+       [
+        2.879,
+        50.199
+       ],
+       [
+        -118.3406,
+        34.1028
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-saving-private-ryan",
+  "group": "Journeys",
+  "name": "Saving Private Ryan: one man in Normandy",
+  "icon": "🪖",
+  "summary": "Three brothers are dead, and the fourth has landed somewhere behind the lines. Eight soldiers go to look for him, from Omaha Beach to a bridge that is on no map.",
+  "sides": [
+   {
+    "id": "miller",
+    "name": "Captain Miller's men",
+    "color": "#5c7c2f"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1944-06-06",
+    "title": "Dog Green",
+    "text": "At half past six the ramps go down at Vierville, and most of the first company is dead or wounded in minutes. The film stays among the men for nearly half an hour. Veterans said that only the smell was missing; it was shot in Ireland.",
+    "place": "Omaha Beach, Vierville",
+    "at": [
+     -0.905,
+     49.379
+    ],
+    "zoom": 40,
+    "films": [
+     "saving-private-ryan-1998"
+    ]
+   },
+   {
+    "date": "1944-06-07",
+    "title": "Three telegrams",
+    "text": "A typist in the War Department notices the same name on three letters. General Marshall reads out a letter that Lincoln is said to have written to a mother of five fallen sons. Then he gives the order to bring the last one home.",
+    "place": "Washington, D.C.",
+    "at": [
+     -77.0369,
+     38.9072
+    ],
+    "zoom": 40,
+    "films": [
+     "saving-private-ryan-1998"
+    ]
+   },
+   {
+    "date": "1944-06-07",
+    "title": "A farm in Iowa",
+    "text": "Mrs. Ryan sees a car with a priest come up the road and sinks down on the porch. No word is spoken. The model were the four Niland brothers from the state of New York, one of whom, thought dead, came back from a Japanese camp.",
+    "place": "Iowa",
+    "at": [
+     -93.5,
+     41.6
+    ],
+    "zoom": 40,
+    "films": [
+     "saving-private-ryan-1998"
+    ]
+   },
+   {
+    "date": "1944-06-08",
+    "title": "Off the beach",
+    "text": "Captain Miller, whose hand shakes, takes seven men inland. They do not see why eight lives should be risked for one. Nobody knows what he did before the war, and there is a bet on it.",
+    "place": "Above Omaha Beach",
+    "at": [
+     -0.92,
+     49.36
+    ],
+    "zoom": 120,
+    "films": [
+     "saving-private-ryan-1998"
+    ],
+    "moves": [
+     {
+      "side": "miller",
+      "path": [
+       [
+        -0.905,
+        49.379
+       ],
+       [
+        -0.92,
+        49.36
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1944-06-08",
+    "title": "Neuville-au-Plain",
+    "text": "In the rain a sniper shoots Caparzo, who wanted to help a child. They find a James Ryan, and it is the wrong one. The village was built on an old aircraft field north of London.",
+    "place": "Neuville-au-Plain",
+    "at": [
+     -1.328,
+     49.429
+    ],
+    "zoom": 40,
+    "films": [
+     "saving-private-ryan-1998"
+    ],
+    "moves": [
+     {
+      "side": "miller",
+      "path": [
+       [
+        -0.92,
+        49.36
+       ],
+       [
+        -1.12,
+        49.33
+       ],
+       [
+        -1.24,
+        49.31
+       ],
+       [
+        -1.328,
+        49.429
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1944-06-09",
+    "title": "A thousand labels",
+    "text": "At a crashed glider men look through a sack of identity tags as if they were playing cards, while paratroopers pass and watch. Someone has heard of Ryan by chance. He is guarding a bridge over the Merderet.",
+    "place": "Near Sainte-Mère-Église",
+    "at": [
+     -1.317,
+     49.408
+    ],
+    "zoom": 40,
+    "films": [
+     "saving-private-ryan-1998"
+    ],
+    "moves": [
+     {
+      "side": "miller",
+      "path": [
+       [
+        -1.328,
+        49.429
+       ],
+       [
+        -1.317,
+        49.408
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1944-06-10",
+    "title": "The radar station",
+    "text": "Miller attacks a machine gun that they could have passed. The medic Wade dies, and a prisoner is let go. The captain ends the quarrel by telling them that he is a schoolteacher.",
+    "place": "Cotentin",
+    "at": [
+     -1.36,
+     49.38
+    ],
+    "zoom": 40,
+    "films": [
+     "saving-private-ryan-1998"
+    ],
+    "moves": [
+     {
+      "side": "miller",
+      "path": [
+       [
+        -1.317,
+        49.408
+       ],
+       [
+        -1.36,
+        49.38
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1944-06-13",
+    "title": "Ramelle",
+    "text": "Ryan will not leave the only brothers he has left. With sticky bombs made out of socks they hold the bridge against tanks. The town is invented, but at La Fière nearby paratroopers really held a bridge over the Merderet for days.",
+    "place": "Merderet river",
+    "at": [
+     -1.364,
+     49.401
+    ],
+    "zoom": 40,
+    "films": [
+     "saving-private-ryan-1998"
+    ],
+    "moves": [
+     {
+      "side": "miller",
+      "path": [
+       [
+        -1.36,
+        49.38
+       ],
+       [
+        -1.364,
+        49.401
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1998",
+    "title": "Earn this",
+    "text": "An old man walks among white crosses at Colleville and asks his wife whether he has led a good life. Over nine thousand Americans lie here above the beach. Two of the real Niland brothers are buried side by side.",
+    "place": "Normandy American Cemetery",
+    "at": [
+     -0.857,
+     49.36
+    ],
+    "zoom": 120,
+    "films": [
+     "saving-private-ryan-1998"
+    ],
+    "moves": [
+     {
+      "side": "miller",
+      "path": [
+       [
+        -1.364,
+        49.401
+       ],
+       [
+        -0.857,
+        49.36
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-y-tu-mama-tambien",
+  "group": "Journeys",
+  "name": "Y tu mamá también: the way to Heaven's Mouth",
+  "icon": "🏖️",
+  "summary": "Two boys from Mexico City invent a beach to impress a woman from Spain, and then have to drive there. A summer of 1999, with a second story in every car window.",
+  "sides": [
+   {
+    "id": "car",
+    "name": "Julio, Tenoch and Luisa",
+    "color": "#0c8599"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1999",
+    "title": "A summer with nothing to do",
+    "text": "Tenoch is a politician's son and Julio comes from an ordinary flat; both have just left school, and their girlfriends are in Italy. A voice tells us things that they do not notice, such as a dead worker on the motorway. The director Alfonso Cuarón had come home from Hollywood for this film.",
+    "place": "Mexico City",
+    "at": [
+     -99.1332,
+     19.4326
+    ],
+    "zoom": 40,
+    "films": [
+     "y-tu-mama-tambien-2001"
+    ]
+   },
+   {
+    "date": "1999",
+    "title": "A wedding with the president",
+    "text": "At a party with more bodyguards than guests they meet Luisa, the Spanish wife of a cousin. They tell her of a secret beach, Boca del Cielo, Heaven's Mouth. It does not exist, as far as they know.",
+    "place": "Mexico City",
+    "at": [
+     -99.25,
+     19.33
+    ],
+    "zoom": 120,
+    "films": [
+     "y-tu-mama-tambien-2001"
+    ],
+    "moves": [
+     {
+      "side": "car",
+      "path": [
+       [
+        -99.1332,
+        19.4326
+       ],
+       [
+        -99.25,
+        19.33
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1999",
+    "title": "She says yes",
+    "text": "Luisa has had a visit to a doctor and a call from her husband, and wants to come along. They borrow a car and ask a friend for some beach or other. The road leads towards Puebla below the volcanoes.",
+    "place": "Puebla",
+    "at": [
+     -98.2063,
+     19.0414
+    ],
+    "zoom": 40,
+    "films": [
+     "y-tu-mama-tambien-2001"
+    ],
+    "moves": [
+     {
+      "side": "car",
+      "path": [
+       [
+        -99.25,
+        19.33
+       ],
+       [
+        -98.2063,
+        19.0414
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1999",
+    "title": "What the window shows",
+    "text": "Police stop farmers beside the road, and a wedding party with a decorated queen asks for money. The three talk only about themselves. The camera of Emmanuel Lubezki looks away from them whenever something else is going on.",
+    "place": "Mixteca, on the way to Oaxaca",
+    "at": [
+     -97.55,
+     18.05
+    ],
+    "zoom": 40,
+    "films": [
+     "y-tu-mama-tambien-2001"
+    ],
+    "moves": [
+     {
+      "side": "car",
+      "path": [
+       [
+        -98.2063,
+        19.0414
+       ],
+       [
+        -97.55,
+        18.05
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1999",
+    "title": "Tepelmeme",
+    "text": "Tenoch is silent when they pass the village his nanny came from; she had left it at thirteen to look for work. He had called her mother until he was four. He tells nobody.",
+    "place": "Tepelmeme Villa de Morelos",
+    "at": [
+     -97.37,
+     17.87
+    ],
+    "zoom": 40,
+    "films": [
+     "y-tu-mama-tambien-2001"
+    ],
+    "moves": [
+     {
+      "side": "car",
+      "path": [
+       [
+        -97.55,
+        18.05
+       ],
+       [
+        -97.37,
+        17.87
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1999",
+    "title": "A quarrel",
+    "text": "In cheap motels the friendship breaks over things that both had kept secret. Luisa has had enough and makes her own rules for the journey. From now on she chooses the music, the food and the beds, and nobody may argue.",
+    "place": "Oaxaca",
+    "at": [
+     -96.7266,
+     17.0732
+    ],
+    "zoom": 40,
+    "films": [
+     "y-tu-mama-tambien-2001"
+    ],
+    "moves": [
+     {
+      "side": "car",
+      "path": [
+       [
+        -97.37,
+        17.87
+       ],
+       [
+        -96.7266,
+        17.0732
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1999",
+    "title": "Heaven's Mouth",
+    "text": "They sleep in the car and wake beside a beach without a footprint. A fisherman and his family take them out in the boat. Asked for the name of the bay he answers: Boca del Cielo.",
+    "place": "Bay of Cacaluta, Huatulco",
+    "at": [
+     -96.164,
+     15.723
+    ],
+    "zoom": 40,
+    "films": [
+     "y-tu-mama-tambien-2001"
+    ],
+    "moves": [
+     {
+      "side": "car",
+      "path": [
+       [
+        -96.7266,
+        17.0732
+       ],
+       [
+        -96.164,
+        15.723
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1999",
+    "title": "The fisherman's future",
+    "text": "The voice tells that a hotel will be built here, and that he will have to work in it as a cleaner. The bay in the film is still a national park today. Luisa stays by the sea.",
+    "place": "Bay of Cacaluta, Huatulco",
+    "at": [
+     -96.164,
+     15.723
+    ],
+    "zoom": 120,
+    "films": [
+     "y-tu-mama-tambien-2001"
+    ]
+   },
+   {
+    "date": "2000-07",
+    "title": "A coffee",
+    "text": "A year later the ruling party loses an election for the first time in 71 years. Julio and Tenoch meet by chance and drink a coffee. They learn that Luisa had known that she was dying, and never see each other again.",
+    "place": "Mexico City",
+    "at": [
+     -99.1332,
+     19.4326
+    ],
+    "zoom": 40,
+    "films": [
+     "y-tu-mama-tambien-2001"
+    ],
+    "moves": [
+     {
+      "side": "car",
+      "path": [
+       [
+        -96.164,
+        15.723
+       ],
+       [
+        -99.1332,
+        19.4326
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-priscilla-route",
+  "group": "Journeys",
+  "name": "Priscilla: a bus across the red heart",
+  "icon": "🚌",
+  "summary": "Two drag queens and a transgender woman drive an old bus from Sydney to Alice Springs, in feathers and high heels, through towns that have never seen anything like it.",
+  "sides": [
+   {
+    "id": "bus",
+    "name": "Priscilla",
+    "color": "#d6336c"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1994",
+    "title": "Sydney",
+    "text": "Tick, who performs as Mitzi, has an offer for four weeks in a hotel in the middle of the country. He does not say who runs it. The show at the start was filmed in the Imperial Hotel in Erskineville, still a place of pilgrimage.",
+    "place": "Erskineville, Sydney",
+    "at": [
+     151.186,
+     -33.9
+    ],
+    "zoom": 120,
+    "films": [
+     "the-adventures-of-priscilla-queen-of-the-desert-1994"
+    ]
+   },
+   {
+    "date": "1994",
+    "title": "A bus named Priscilla",
+    "text": "Bernadette has just buried a friend and wants to get away; young Adam buys the bus. They christen it with a bottle on a street in the city. The real vehicle, a Japanese one of 1976, was lost for years and found in Queensland.",
+    "place": "Sydney",
+    "at": [
+     151.2093,
+     -33.8688
+    ],
+    "zoom": 40,
+    "films": [
+     "the-adventures-of-priscilla-queen-of-the-desert-1994"
+    ],
+    "moves": [
+     {
+      "side": "bus",
+      "path": [
+       [
+        151.186,
+        -33.9
+       ],
+       [
+        151.2093,
+        -33.8688
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1994",
+    "title": "Broken Hill",
+    "text": "They walk through the mining town in full dress and win over the bar in a drinking match. In the morning an ugly word is painted on the bus. In the Palace Hotel the walls are covered with painted waterfalls, and guests can sleep in the film's room.",
+    "place": "Broken Hill",
+    "at": [
+     141.467,
+     -31.957
+    ],
+    "zoom": 40,
+    "films": [
+     "the-adventures-of-priscilla-queen-of-the-desert-1994"
+    ],
+    "moves": [
+     {
+      "side": "bus",
+      "path": [
+       [
+        151.2093,
+        -33.8688
+       ],
+       [
+        148.6,
+        -32.25
+       ],
+       [
+        141.467,
+        -31.957
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1994",
+    "title": "Off the main road",
+    "text": "A short cut ends in the desert with a broken engine. Adam paints the bus lavender. Aboriginal people invite them to their fire, and one of them puts on a dress and dances to I Will Survive.",
+    "place": "Desert west of Broken Hill",
+    "at": [
+     140.2,
+     -31.0
+    ],
+    "zoom": 40,
+    "films": [
+     "the-adventures-of-priscilla-queen-of-the-desert-1994"
+    ],
+    "moves": [
+     {
+      "side": "bus",
+      "path": [
+       [
+        141.467,
+        -31.957
+       ],
+       [
+        140.2,
+        -31.0
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1994",
+    "title": "A silver shoe on the roof",
+    "text": "In a huge high heel on top of the driving bus Adam sings opera without a voice, with metres of silver cloth behind him in the wind. The costumes cost next to nothing, and one dress was made of rubber sandals. They won an Oscar.",
+    "place": "Stuart Highway, South Australia",
+    "at": [
+     135.5,
+     -30.5
+    ],
+    "zoom": 40,
+    "films": [
+     "the-adventures-of-priscilla-queen-of-the-desert-1994"
+    ],
+    "moves": [
+     {
+      "side": "bus",
+      "path": [
+       [
+        140.2,
+        -31.0
+       ],
+       [
+        135.5,
+        -30.5
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1994",
+    "title": "Coober Pedy",
+    "text": "People live below ground in the opal town because of the heat. Adam goes out alone in the evening and is nearly beaten to death, and Bernadette saves him with one well-aimed kick. Terence Stamp played her with great dignity.",
+    "place": "Coober Pedy",
+    "at": [
+     134.755,
+     -29.013
+    ],
+    "zoom": 40,
+    "films": [
+     "the-adventures-of-priscilla-queen-of-the-desert-1994"
+    ],
+    "moves": [
+     {
+      "side": "bus",
+      "path": [
+       [
+        135.5,
+        -30.5
+       ],
+       [
+        134.755,
+        -29.013
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1994",
+    "title": "Alice Springs",
+    "text": "The hotel belongs to Tick's wife, and his son is waiting there. The boy has long known what his father does and thinks it is fine. On the stage they dance as emus, lizards and flowers.",
+    "place": "Alice Springs",
+    "at": [
+     133.8807,
+     -23.698
+    ],
+    "zoom": 40,
+    "films": [
+     "the-adventures-of-priscilla-queen-of-the-desert-1994"
+    ],
+    "moves": [
+     {
+      "side": "bus",
+      "path": [
+       [
+        134.755,
+        -29.013
+       ],
+       [
+        133.8807,
+        -23.698
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1994",
+    "title": "On top of Kings Canyon",
+    "text": "They had promised it to themselves: up on the cliff of Kings Canyon in feathers and headdresses. Uluru had been planned, and was refused because it is sacred. Then one stays, and two go home.",
+    "place": "Kings Canyon",
+    "at": [
+     131.49,
+     -24.25
+    ],
+    "zoom": 40,
+    "films": [
+     "the-adventures-of-priscilla-queen-of-the-desert-1994"
+    ],
+    "moves": [
+     {
+      "side": "bus",
+      "path": [
+       [
+        133.8807,
+        -23.698
+       ],
+       [
+        131.49,
+        -24.25
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1994-09",
+    "title": "Sydney again",
+    "text": "The film is a hit from Cannes to London. In 2000 a bus with a shoe rolls through the stadium at the end of the Olympic Games. Since 2006 the bus has gone on tour as a musical.",
+    "place": "Sydney",
+    "at": [
+     151.2093,
+     -33.8688
+    ],
+    "zoom": 40,
+    "films": [
+     "the-adventures-of-priscilla-queen-of-the-desert-1994"
+    ],
+    "moves": [
+     {
+      "side": "bus",
+      "path": [
+       [
+        131.49,
+        -24.25
+       ],
+       [
+        133.88,
+        -23.7
+       ],
+       [
+        138.6,
+        -34.93
+       ],
+       [
+        151.2093,
+        -33.8688
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-lion-journey",
+  "group": "Journeys",
+  "name": "Lion: finding home from space",
+  "icon": "🛰️",
+  "summary": "A five-year-old falls asleep in an empty train and wakes up in another world. Twenty-five years later he looks for his village on satellite pictures. A true story.",
+  "sides": [
+   {
+    "id": "saroo",
+    "name": "Saroo",
+    "color": "#e67700"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1986",
+    "title": "A station at night",
+    "text": "Saroo goes with his big brother Guddu to look for coins and coal at the station of Burhanpur. Wait here, says Guddu. The boy falls asleep on a bench, then in a carriage.",
+    "place": "Burhanpur",
+    "at": [
+     76.23,
+     21.31
+    ],
+    "zoom": 40,
+    "films": [
+     "lion-2016"
+    ]
+   },
+   {
+    "date": "1986",
+    "title": "Two days in a locked train",
+    "text": "The doors do not open, and through the bars strange stations go by. When he is let out he is some 1,500 kilometres from home. He gives the name of his village wrongly, so nobody knows it.",
+    "place": "Howrah Station, Kolkata",
+    "at": [
+     88.3426,
+     22.5839
+    ],
+    "zoom": 40,
+    "films": [
+     "lion-2016"
+    ],
+    "moves": [
+     {
+      "side": "saroo",
+      "path": [
+       [
+        76.23,
+        21.31
+       ],
+       [
+        79.09,
+        21.15
+       ],
+       [
+        83.98,
+        21.47
+       ],
+       [
+        88.3426,
+        22.5839
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1986",
+    "title": "On the bridge",
+    "text": "He lives for weeks among the people under the great bridge over the Hooghly, and escapes from someone who seems too friendly. He speaks Hindi, and here they speak Bengali. Sunny Pawar, who plays him, was picked from about two thousand children.",
+    "place": "Howrah Bridge",
+    "at": [
+     88.3468,
+     22.5851
+    ],
+    "zoom": 120,
+    "films": [
+     "lion-2016"
+    ],
+    "moves": [
+     {
+      "side": "saroo",
+      "path": [
+       [
+        88.3426,
+        22.5839
+       ],
+       [
+        88.3468,
+        22.5851
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1987",
+    "title": "The home",
+    "text": "A young man takes him to the police, and an advertisement with his photograph brings no answer. In a children's home he learns to eat with knife and fork. Then a couple in Australia writes that they would like to be his parents.",
+    "place": "Kolkata",
+    "at": [
+     88.3639,
+     22.5726
+    ],
+    "zoom": 120,
+    "films": [
+     "lion-2016"
+    ],
+    "moves": [
+     {
+      "side": "saroo",
+      "path": [
+       [
+        88.3468,
+        22.5851
+       ],
+       [
+        88.3639,
+        22.5726
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1987-09-25",
+    "title": "Hobart",
+    "text": "He arrives in Tasmania and sees a refrigerator for the first time. Sue and John Brierley hang a map of India on the wall of his room. Nicole Kidman, who plays Sue, met the real one before the shoot.",
+    "place": "Hobart",
+    "at": [
+     147.3272,
+     -42.8821
+    ],
+    "zoom": 40,
+    "films": [
+     "lion-2016"
+    ],
+    "moves": [
+     {
+      "side": "saroo",
+      "path": [
+       [
+        88.3639,
+        22.5726
+       ],
+       [
+        103.8,
+        1.35
+       ],
+       [
+        144.96,
+        -37.81
+       ],
+       [
+        147.3272,
+        -42.8821
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2008",
+    "title": "A smell in a kitchen",
+    "text": "As a student Saroo tastes a sweet at a party that he had longed for as a child. Someone tells him that one can see every railway line on Google Earth. In the film this is in Melbourne; the real Saroo was studying in Canberra when he first got to know Indians.",
+    "place": "Melbourne",
+    "at": [
+     144.9631,
+     -37.8136
+    ],
+    "zoom": 40,
+    "films": [
+     "lion-2016"
+    ],
+    "moves": [
+     {
+      "side": "saroo",
+      "path": [
+       [
+        147.3272,
+        -42.8821
+       ],
+       [
+        144.9631,
+        -37.8136
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2011-03",
+    "title": "Speed times time",
+    "text": "He works out how far a train could have gone in that time and draws a circle round Calcutta. Night after night he follows the lines outwards. One night he sees a water tower, a bridge and a ring road that he knows.",
+    "place": "Hobart",
+    "at": [
+     147.3272,
+     -42.8821
+    ],
+    "zoom": 40,
+    "films": [
+     "lion-2016"
+    ],
+    "moves": [
+     {
+      "side": "saroo",
+      "path": [
+       [
+        144.9631,
+        -37.8136
+       ],
+       [
+        147.3272,
+        -42.8821
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2012-02",
+    "title": "Ganesh Talai",
+    "text": "In a quarter of Khandwa he shows his childhood photograph, and people fetch a woman. She had never moved far away, in case he came back. Guddu had died on the railway in the night when they lost each other.",
+    "place": "Khandwa",
+    "at": [
+     76.352,
+     21.83
+    ],
+    "zoom": 40,
+    "films": [
+     "lion-2016"
+    ],
+    "moves": [
+     {
+      "side": "saroo",
+      "path": [
+       [
+        147.3272,
+        -42.8821
+       ],
+       [
+        103.8,
+        1.35
+       ],
+       [
+        77.1,
+        28.6
+       ],
+       [
+        76.352,
+        21.83
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "2016-09-10",
+    "title": "Toronto",
+    "text": "The film is shown for the first time, and at the end the real mothers embrace each other. He had said even his own name wrongly: it was Sheru, which means lion. The film was nominated for six Oscars.",
+    "place": "Toronto",
+    "at": [
+     -79.3832,
+     43.6532
+    ],
+    "zoom": 40,
+    "films": [
+     "lion-2016"
+    ],
+    "moves": [
+     {
+      "side": "saroo",
+      "path": [
+       [
+        76.352,
+        21.83
+       ],
+       [
+        -79.3832,
+        43.6532
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-forrest-gump",
+  "group": "Journeys",
+  "name": "Forrest Gump runs through history",
+  "icon": "🏃",
+  "summary": "From a bus stop in Savannah a man with a box of chocolates tells how he met three presidents, played ping-pong in China and once ran across America and back, and back again.",
+  "sides": [
+   {
+    "id": "forrest",
+    "name": "Forrest Gump",
+    "color": "#1c7ed6"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1956",
+    "title": "Greenbow, Alabama",
+    "text": "A boy with splints on his legs shows a young guest how he dances; the guest is called Elvis. Jenny calls run, Forrest, run, and the iron flies off. The town is made up, and the house stood on a plantation in South Carolina.",
+    "place": "Greenbow, Alabama (invented)",
+    "at": [
+     -87.5,
+     32.3
+    ],
+    "zoom": 40,
+    "films": [
+     "forrest-gump-1994"
+    ]
+   },
+   {
+    "date": "1963-06-11",
+    "title": "The door of the university",
+    "text": "In Tuscaloosa Governor Wallace blocks the way of two black students. Forrest, who is there because he can run with a football, hands one of them a book that she has dropped. The computer put Tom Hanks into the newsreel.",
+    "place": "Tuscaloosa, Alabama",
+    "at": [
+     -87.545,
+     33.209
+    ],
+    "zoom": 40,
+    "films": [
+     "forrest-gump-1994"
+    ],
+    "moves": [
+     {
+      "side": "forrest",
+      "path": [
+       [
+        -87.5,
+        32.3
+       ],
+       [
+        -87.545,
+        33.209
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1967",
+    "title": "The rain in Vietnam",
+    "text": "He gets to know everything about shrimps from his friend Bubba. In an attack he carries one man after the other out of the forest. The jungle was an island near Beaufort in South Carolina.",
+    "place": "Mekong Delta",
+    "at": [
+     106.3,
+     10.2
+    ],
+    "zoom": 40,
+    "films": [
+     "forrest-gump-1994"
+    ],
+    "moves": [
+     {
+      "side": "forrest",
+      "path": [
+       [
+        -87.545,
+        33.209
+       ],
+       [
+        -122.4,
+        37.8
+       ],
+       [
+        -157.9,
+        21.3
+       ],
+       [
+        144.8,
+        13.5
+       ],
+       [
+        106.3,
+        10.2
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1967-10-21",
+    "title": "A speech without sound",
+    "text": "At the Reflecting Pool someone pulls the plug just when he tells a huge crowd about the war. Jenny runs through the water to him. The crowd consists of some 1,500 people, moved about again and again and copied.",
+    "place": "Lincoln Memorial, Washington, D.C.",
+    "at": [
+     -77.0478,
+     38.8893
+    ],
+    "zoom": 120,
+    "films": [
+     "forrest-gump-1994"
+    ],
+    "moves": [
+     {
+      "side": "forrest",
+      "path": [
+       [
+        106.3,
+        10.2
+       ],
+       [
+        139.7,
+        35.7
+       ],
+       [
+        -150.0,
+        61.2
+       ],
+       [
+        -77.0478,
+        38.8893
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1971-04",
+    "title": "Ping-pong in Beijing",
+    "text": "He is sent with the American team to China, the first in a million years, as he puts it. Table tennis did in fact open the door between the two countries in that month. The balls in the film were added later.",
+    "place": "Beijing",
+    "at": [
+     116.4074,
+     39.9042
+    ],
+    "zoom": 40,
+    "films": [
+     "forrest-gump-1994"
+    ],
+    "moves": [
+     {
+      "side": "forrest",
+      "path": [
+       [
+        -77.0478,
+        38.8893
+       ],
+       [
+        -150.0,
+        61.2
+       ],
+       [
+        139.7,
+        35.7
+       ],
+       [
+        116.4074,
+        39.9042
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1972-06-17",
+    "title": "A noise in the Watergate",
+    "text": "President Nixon recommends a better hotel to him. At night Forrest sees torches in the building opposite and telephones about a fuse box. So, he thinks, he has put an end to a presidency.",
+    "place": "Watergate, Washington, D.C.",
+    "at": [
+     -77.0552,
+     38.8996
+    ],
+    "zoom": 120,
+    "films": [
+     "forrest-gump-1994"
+    ],
+    "moves": [
+     {
+      "side": "forrest",
+      "path": [
+       [
+        116.4074,
+        39.9042
+       ],
+       [
+        139.7,
+        35.7
+       ],
+       [
+        -150.0,
+        61.2
+       ],
+       [
+        -77.0552,
+        38.8996
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1974-09",
+    "title": "Shrimps",
+    "text": "At Bayou La Batre he keeps the promise that he gave Bubba, and catches old shoes. Then the hurricane Carmen sinks every other boat. Lieutenant Dan puts the money into some kind of fruit company.",
+    "place": "Bayou La Batre, Alabama",
+    "at": [
+     -88.248,
+     30.404
+    ],
+    "zoom": 40,
+    "films": [
+     "forrest-gump-1994"
+    ],
+    "moves": [
+     {
+      "side": "forrest",
+      "path": [
+       [
+        -77.0552,
+        38.8996
+       ],
+       [
+        -88.248,
+        30.404
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1976",
+    "title": "From sea to sea",
+    "text": "One day he feels like running, to the end of the road, the county, Alabama and, since he had gone that far, the ocean. At Santa Monica he turns round. In the wide shots Tom Hanks's brother Jim did much of the running.",
+    "place": "Santa Monica Pier",
+    "at": [
+     -118.497,
+     34.009
+    ],
+    "zoom": 40,
+    "films": [
+     "forrest-gump-1994"
+    ],
+    "moves": [
+     {
+      "side": "forrest",
+      "path": [
+       [
+        -88.248,
+        30.404
+       ],
+       [
+        -90.07,
+        32.3
+       ],
+       [
+        -96.8,
+        32.78
+       ],
+       [
+        -106.49,
+        31.76
+       ],
+       [
+        -112.07,
+        33.45
+       ],
+       [
+        -118.497,
+        34.009
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1977",
+    "title": "A lighthouse in Maine",
+    "text": "He turns at the Atlantic as well, and a crowd begins to run behind him. A man needs a slogan for a car sticker, another a picture for a T-shirt. He gives them both without noticing.",
+    "place": "Marshall Point, Maine",
+    "at": [
+     -69.261,
+     43.917
+    ],
+    "zoom": 40,
+    "films": [
+     "forrest-gump-1994"
+    ],
+    "moves": [
+     {
+      "side": "forrest",
+      "path": [
+       [
+        -118.497,
+        34.009
+       ],
+       [
+        -104.99,
+        39.74
+       ],
+       [
+        -87.63,
+        41.88
+       ],
+       [
+        -69.261,
+        43.917
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1979",
+    "title": "Tired",
+    "text": "After three years, two months, fourteen days and sixteen hours he stands still on a straight road before the buttes and says that he wants to go home. The spot has a sign today. Cars have to brake for people taking the picture.",
+    "place": "US 163, Utah",
+    "at": [
+     -109.999,
+     37.101
+    ],
+    "zoom": 40,
+    "films": [
+     "forrest-gump-1994"
+    ],
+    "moves": [
+     {
+      "side": "forrest",
+      "path": [
+       [
+        -69.261,
+        43.917
+       ],
+       [
+        -93.27,
+        44.98
+       ],
+       [
+        -100.78,
+        46.81
+       ],
+       [
+        -108.5,
+        45.78
+       ],
+       [
+        -109.999,
+        37.101
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1981",
+    "title": "A bench in Savannah",
+    "text": "He has missed several buses and has learnt that the street he is looking for is only a few blocks away. Jenny has a surprise for him, who can already read. The bench was a prop and now stands in the museum of the town.",
+    "place": "Chippewa Square, Savannah",
+    "at": [
+     -81.0935,
+     32.0757
+    ],
+    "zoom": 120,
+    "films": [
+     "forrest-gump-1994"
+    ],
+    "moves": [
+     {
+      "side": "forrest",
+      "path": [
+       [
+        -109.999,
+        37.101
+       ],
+       [
+        -98.5,
+        34.0
+       ],
+       [
+        -87.5,
+        32.3
+       ],
+       [
+        -81.0935,
+        32.0757
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-sin-nombre-route",
+  "group": "Journeys",
+  "name": "Sin Nombre: on the roof of the train",
+  "icon": "🚂",
+  "summary": "A girl from Honduras and a boy from a gang meet on top of a goods train through Mexico. The way of the migrants, which the director had travelled himself before he wrote a line.",
+  "sides": [
+   {
+    "id": "sayra",
+    "name": "Sayra",
+    "color": "#2b8a3e"
+   },
+   {
+    "id": "casper",
+    "name": "Casper",
+    "color": "#c92a2a"
+   }
+  ],
+  "steps": [
+   {
+    "date": "2008",
+    "title": "Tegucigalpa",
+    "text": "Sayra's father has been sent back from the United States and wants to take her along on his second try. He has a new family in New Jersey, whom she has never met. She learns a telephone number by heart.",
+    "place": "Tegucigalpa",
+    "at": [
+     -87.2068,
+     14.0723
+    ],
+    "zoom": 40,
+    "films": [
+     "sin-nombre-2009"
+    ]
+   },
+   {
+    "date": "2008",
+    "title": "Tapachula",
+    "text": "Just over the border of Mexico young men belong to a gang with tattoos on their faces. Willy, called Casper, brings in a boy of twelve, who is beaten for thirteen seconds as a welcome. Casper has a secret: a girlfriend.",
+    "place": "Tapachula",
+    "at": [
+     -92.26,
+     14.908
+    ],
+    "zoom": 40,
+    "films": [
+     "sin-nombre-2009"
+    ],
+    "moves": [
+     {
+      "side": "sayra",
+      "path": [
+       [
+        -87.21,
+        14.07
+       ],
+       [
+        -89.19,
+        13.69
+       ],
+       [
+        -90.51,
+        14.63
+       ],
+       [
+        -92.26,
+        14.91
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "2008",
+    "title": "A railway yard",
+    "text": "Hundreds of people sit between the tracks for days and wait. When the train starts, everybody runs at once and pulls the others up. The migrants call these trains the Beast.",
+    "place": "Railway yard, Chiapas",
+    "at": [
+     -92.45,
+     15.15
+    ],
+    "zoom": 40,
+    "films": [
+     "sin-nombre-2009"
+    ],
+    "moves": [
+     {
+      "side": "sayra",
+      "path": [
+       [
+        -92.26,
+        14.91
+       ],
+       [
+        -92.45,
+        15.15
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "2008",
+    "title": "A robbery in the rain",
+    "text": "The gang climbs on to the roof to take the little that people have. When its leader goes for Sayra, Casper kills him with a machete, for more than one reason. From now on a thousand men with telephones are looking for him.",
+    "place": "Coast of Chiapas",
+    "at": [
+     -93.2,
+     15.7
+    ],
+    "zoom": 40,
+    "films": [
+     "sin-nombre-2009"
+    ],
+    "moves": [
+     {
+      "side": "sayra",
+      "path": [
+       [
+        -92.45,
+        15.15
+       ],
+       [
+        -93.2,
+        15.7
+       ]
+      ],
+      "by": "land"
+     },
+     {
+      "side": "casper",
+      "path": [
+       [
+        -92.26,
+        14.91
+       ],
+       [
+        -93.2,
+        15.7
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "2008",
+    "title": "Oranges and stones",
+    "text": "In one place people throw fruit up to the travellers, and in the next one children throw stones. The director Cary Joji Fukunaga had made the journey on such trains, and once heard shots a few carriages away. He took down what the others told him.",
+    "place": "Veracruz",
+    "at": [
+     -95.0,
+     17.8
+    ],
+    "zoom": 40,
+    "films": [
+     "sin-nombre-2009"
+    ],
+    "moves": [
+     {
+      "side": "sayra",
+      "path": [
+       [
+        -93.2,
+        15.7
+       ],
+       [
+        -94.2,
+        16.3
+       ],
+       [
+        -95.0,
+        17.8
+       ]
+      ],
+      "by": "land"
+     },
+     {
+      "side": "casper",
+      "path": [
+       [
+        -93.2,
+        15.7
+       ],
+       [
+        -94.2,
+        16.3
+       ],
+       [
+        -95.0,
+        17.8
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "2008",
+    "title": "She gets off too",
+    "text": "Casper leaves the train at night so as not to bring danger on the others. Sayra climbs down after him, without telling her father. They go on hidden in a car transporter.",
+    "place": "Orizaba, Veracruz",
+    "at": [
+     -97.1,
+     18.85
+    ],
+    "zoom": 40,
+    "films": [
+     "sin-nombre-2009"
+    ],
+    "moves": [
+     {
+      "side": "sayra",
+      "path": [
+       [
+        -95.0,
+        17.8
+       ],
+       [
+        -97.1,
+        18.85
+       ]
+      ],
+      "by": "land"
+     },
+     {
+      "side": "casper",
+      "path": [
+       [
+        -95.0,
+        17.8
+       ],
+       [
+        -97.1,
+        18.85
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "2008",
+    "title": "A photograph of the river",
+    "text": "At a shelter Sayra hears what has happened to her father on the train. All that remains is the telephone number. Casper sells a camera with the pictures of his girlfriend, to pay the man at the river.",
+    "place": "North-eastern Mexico",
+    "at": [
+     -99.15,
+     23.74
+    ],
+    "zoom": 40,
+    "films": [
+     "sin-nombre-2009"
+    ],
+    "moves": [
+     {
+      "side": "sayra",
+      "path": [
+       [
+        -97.1,
+        18.85
+       ],
+       [
+        -99.13,
+        19.43
+       ],
+       [
+        -99.15,
+        23.74
+       ]
+      ],
+      "by": "land"
+     },
+     {
+      "side": "casper",
+      "path": [
+       [
+        -97.1,
+        18.85
+       ],
+       [
+        -99.13,
+        19.43
+       ],
+       [
+        -99.15,
+        23.74
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "2008",
+    "title": "The Río Bravo",
+    "text": "On an inner tube only one can cross at a time. She is in the middle of the water when the boy of twelve comes down the bank with a pistol, to prove himself. She makes the call on the other side.",
+    "place": "Reynosa",
+    "at": [
+     -98.29,
+     26.1
+    ],
+    "zoom": 40,
+    "films": [
+     "sin-nombre-2009"
+    ],
+    "moves": [
+     {
+      "side": "sayra",
+      "path": [
+       [
+        -99.15,
+        23.74
+       ],
+       [
+        -98.29,
+        26.1
+       ]
+      ],
+      "by": "land"
+     },
+     {
+      "side": "casper",
+      "path": [
+       [
+        -99.15,
+        23.74
+       ],
+       [
+        -98.29,
+        26.1
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "2009-01",
+    "title": "Sundance",
+    "text": "The first film by Fukunaga wins the prizes for direction and for the camera. Mexican actors had worked beside people from the railway yards. The trains go on running, and the stories have changed little.",
+    "place": "Park City",
+    "at": [
+     -111.498,
+     40.6461
+    ],
+    "zoom": 40,
+    "films": [
+     "sin-nombre-2009"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-barry-lyndon-route",
+  "group": "Journeys",
+  "name": "Barry Lyndon: a rogue's way through Europe",
+  "icon": "🕯️",
+  "summary": "An Irish country boy becomes a soldier for two kings, a spy, a gambler and a lord, and loses everything again. Stanley Kubrick lit his 18th century with candles.",
+  "sides": [
+   {
+    "id": "barry",
+    "name": "Redmond Barry",
+    "color": "#9c36b5"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1756",
+    "title": "A duel in Ireland",
+    "text": "Redmond Barry is in love with his cousin and shoots at the English officer who is to marry her. He has to flee. Hills, clouds and a ruined castle were found in Waterford and Tipperary, and look as if Gainsborough had arranged them.",
+    "place": "County Waterford",
+    "at": [
+     -7.6,
+     52.25
+    ],
+    "zoom": 40,
+    "films": [
+     "barry-lyndon-1975"
+    ]
+   },
+   {
+    "date": "1756",
+    "title": "Robbed",
+    "text": "On the way to Dublin a very polite highwayman takes his horse and twenty guineas. Without a penny he enlists in the army of King George. A fist fight with a big comrade makes him popular.",
+    "place": "On the road to Dublin",
+    "at": [
+     -6.8,
+     52.9
+    ],
+    "zoom": 40,
+    "films": [
+     "barry-lyndon-1975"
+    ],
+    "moves": [
+     {
+      "side": "barry",
+      "path": [
+       [
+        -7.6,
+        52.25
+       ],
+       [
+        -6.8,
+        52.9
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1759-08-01",
+    "title": "Minden",
+    "text": "English red walks in a line towards French white, and drops, and walks on. The narrator says that the battle is not in any history book, though the war is. The battle of Minden, in which the novel by Thackeray puts him, was a British victory.",
+    "place": "Minden",
+    "at": [
+     8.917,
+     52.289
+    ],
+    "zoom": 40,
+    "films": [
+     "barry-lyndon-1975"
+    ],
+    "moves": [
+     {
+      "side": "barry",
+      "path": [
+       [
+        -6.8,
+        52.9
+       ],
+       [
+        -6.25,
+        52.25
+       ],
+       [
+        -3.75,
+        49.75
+       ],
+       [
+        1.25,
+        50.75
+       ],
+       [
+        4.75,
+        53.75
+       ],
+       [
+        8.25,
+        53.75
+       ],
+       [
+        8.917,
+        52.289
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1760",
+    "title": "A borrowed uniform",
+    "text": "He steals an officer's coat and papers from two men in a river and rides away. For a few days he is a gentleman and is looked after by a young German woman. Then a Prussian captain asks him one question too many.",
+    "place": "Hesse",
+    "at": [
+     9.4797,
+     51.3127
+    ],
+    "zoom": 40,
+    "films": [
+     "barry-lyndon-1975"
+    ],
+    "moves": [
+     {
+      "side": "barry",
+      "path": [
+       [
+        8.917,
+        52.289
+       ],
+       [
+        9.4797,
+        51.3127
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1763",
+    "title": "Berlin",
+    "text": "After years of beatings in the Prussian army he saves his captain and is made a police spy. He is to watch an Irish chevalier with an eye patch who lives by cards, and throws himself into his arms. Potsdam and Ludwigsburg lent their palaces.",
+    "place": "Berlin",
+    "at": [
+     13.405,
+     52.52
+    ],
+    "zoom": 40,
+    "films": [
+     "barry-lyndon-1975"
+    ],
+    "moves": [
+     {
+      "side": "barry",
+      "path": [
+       [
+        9.4797,
+        51.3127
+       ],
+       [
+        13.405,
+        52.52
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1767",
+    "title": "The tables of Europe",
+    "text": "The two go from court to court, one holds the bank and the other fights those who do not pay. At Spa he sees Lady Lyndon. For scenes with nothing but candles Kubrick used lenses that had been made for NASA.",
+    "place": "Spa",
+    "at": [
+     5.866,
+     50.492
+    ],
+    "zoom": 40,
+    "films": [
+     "barry-lyndon-1975"
+    ],
+    "moves": [
+     {
+      "side": "barry",
+      "path": [
+       [
+        13.405,
+        52.52
+       ],
+       [
+        13.74,
+        51.05
+       ],
+       [
+        8.68,
+        50.11
+       ],
+       [
+        5.866,
+        50.492
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1773-06-15",
+    "title": "A wedding in England",
+    "text": "A year after the death of her husband the richest widow in the country becomes his wife, and he blows smoke in her face in the coach. Castle Hackton is put together from several houses, among them Castle Howard and Wilton. His stepson hates him from the first day.",
+    "place": "Castle Howard, Yorkshire",
+    "at": [
+     -0.906,
+     54.121
+    ],
+    "zoom": 40,
+    "films": [
+     "barry-lyndon-1975"
+    ],
+    "moves": [
+     {
+      "side": "barry",
+      "path": [
+       [
+        5.866,
+        50.492
+       ],
+       [
+        4.35,
+        50.85
+       ],
+       [
+        1.85,
+        50.95
+       ],
+       [
+        -0.13,
+        51.5
+       ],
+       [
+        -0.906,
+        54.121
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1780",
+    "title": "A small coffin",
+    "text": "He spends a fortune on a title he never gets. The only person he loves is his little son Bryan, who falls from a horse that was to be his birthday present. A sheep cart from the parties carries the coffin.",
+    "place": "Castle Howard, Yorkshire",
+    "at": [
+     -0.906,
+     54.121
+    ],
+    "zoom": 120,
+    "films": [
+     "barry-lyndon-1975"
+    ]
+   },
+   {
+    "date": "1785",
+    "title": "The barn",
+    "text": "The stepson asks for satisfaction, and Barry fires into the ground. The other does not. He loses a leg, his house and his name, and gets a yearly sum on condition that he leaves England for good.",
+    "place": "Wiltshire",
+    "at": [
+     -1.88,
+     51.08
+    ],
+    "zoom": 40,
+    "films": [
+     "barry-lyndon-1975"
+    ],
+    "moves": [
+     {
+      "side": "barry",
+      "path": [
+       [
+        -0.906,
+        54.121
+       ],
+       [
+        -1.88,
+        51.08
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1789-12",
+    "title": "A signature",
+    "text": "Lady Lyndon signs the bill for his pension and stops for a moment. The date on the paper is December 1789, and the world of all these people is over. Good or bad, handsome or ugly, rich or poor, they are all equal now, says the last title.",
+    "place": "England",
+    "at": [
+     -0.906,
+     54.121
+    ],
+    "zoom": 40,
+    "films": [
+     "barry-lyndon-1975"
+    ],
+    "moves": [
+     {
+      "side": "barry",
+      "path": [
+       [
+        -1.88,
+        51.08
+       ],
+       [
+        -0.906,
+        54.121
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-man-who-would-be-king",
+  "group": "Journeys",
+  "name": "The Man Who Would Be King",
+  "icon": "👑",
+  "summary": "Two discharged sergeants of the British army set out to become kings of Kafiristan, a land that no European had seen since Alexander. After a story by Rudyard Kipling.",
+  "sides": [
+   {
+    "id": "kings",
+    "name": "Danny and Peachy",
+    "color": "#b08900"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1880",
+    "title": "A watch with a sign",
+    "text": "In a crowded station a man steals a newspaperman's watch, sees the emblem of the Freemasons on it and gives it back. The robbed man is Kipling himself, played by Christopher Plummer. Peachy asks him to take a message to a friend.",
+    "place": "Lahore",
+    "at": [
+     74.3436,
+     31.5497
+    ],
+    "zoom": 40,
+    "films": [
+     "the-man-who-would-be-king-1975"
+    ]
+   },
+   {
+    "date": "1880",
+    "title": "Marwar Junction",
+    "text": "On a railway platform in the desert Kipling finds a man with a red beard and speaks the words. Daniel Dravot has a plan. India is not big enough for such as we, he says.",
+    "place": "Marwar Junction",
+    "at": [
+     73.608,
+     25.725
+    ],
+    "zoom": 40,
+    "films": [
+     "the-man-who-would-be-king-1975"
+    ],
+    "moves": [
+     {
+      "side": "kings",
+      "path": [
+       [
+        74.3436,
+        31.5497
+       ],
+       [
+        73.608,
+        25.725
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1880",
+    "title": "A contract at midnight",
+    "text": "In the newspaper office the two sign that they will become kings and until then touch no drink and no women. They ask for maps. Twenty rifles are to do the rest.",
+    "place": "Lahore",
+    "at": [
+     74.3436,
+     31.5497
+    ],
+    "zoom": 120,
+    "films": [
+     "the-man-who-would-be-king-1975"
+    ],
+    "moves": [
+     {
+      "side": "kings",
+      "path": [
+       [
+        73.608,
+        25.725
+       ],
+       [
+        74.3436,
+        31.5497
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1880",
+    "title": "The Khyber Pass",
+    "text": "As a mad priest and his servant they go through the pass with a caravan, the rifles under toys on a camel. Sean Connery dances and Michael Caine explains. John Huston had wanted to make the film with Clark Gable and Humphrey Bogart twenty years earlier.",
+    "place": "Khyber Pass",
+    "at": [
+     71.094,
+     34.093
+    ],
+    "zoom": 40,
+    "films": [
+     "the-man-who-would-be-king-1975"
+    ],
+    "moves": [
+     {
+      "side": "kings",
+      "path": [
+       [
+        74.3436,
+        31.5497
+       ],
+       [
+        71.094,
+        34.093
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1880-12",
+    "title": "The Hindu Kush",
+    "text": "In the snow they lose animals and nearly their toes. When a gorge cannot be crossed they laugh so loudly at old stories that an avalanche makes them a bridge. The mountains were the Atlas in Morocco, with some pictures from the Alps.",
+    "place": "Hindu Kush",
+    "at": [
+     70.8,
+     35.6
+    ],
+    "zoom": 40,
+    "films": [
+     "the-man-who-would-be-king-1975"
+    ],
+    "moves": [
+     {
+      "side": "kings",
+      "path": [
+       [
+        71.094,
+        34.093
+       ],
+       [
+        70.8,
+        35.6
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1881",
+    "title": "Er-Heb",
+    "text": "A Gurkha who has survived an earlier expedition translates for them. They drill the men of one village until they can beat the next. Danny is hit by an arrow in his cartridge belt, does not bleed, and is a god.",
+    "place": "Kafiristan, now Nuristan",
+    "at": [
+     70.7,
+     35.3
+    ],
+    "zoom": 40,
+    "films": [
+     "the-man-who-would-be-king-1975"
+    ],
+    "moves": [
+     {
+      "side": "kings",
+      "path": [
+       [
+        70.8,
+        35.6
+       ],
+       [
+        70.7,
+        35.3
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1881",
+    "title": "Sikandergul",
+    "text": "The high priests want to test the god with a knife and find the sign of the Freemasons round his neck, the same as on Alexander's stone. The treasure is his. The oldest priest was played by a man from Morocco said to be more than a hundred, who had never seen a film.",
+    "place": "Kafiristan, now Nuristan",
+    "at": [
+     70.9,
+     35.5
+    ],
+    "zoom": 40,
+    "films": [
+     "the-man-who-would-be-king-1975"
+    ],
+    "moves": [
+     {
+      "side": "kings",
+      "path": [
+       [
+        70.7,
+        35.3
+       ],
+       [
+        70.9,
+        35.5
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1882",
+    "title": "A bite",
+    "text": "Peachy wants to leave with the gold when the snow melts. Danny wants a queen and builds a rope bridge. The bride, afraid of a god, bites him in the cheek, and everyone sees the blood.",
+    "place": "Kafiristan, now Nuristan",
+    "at": [
+     70.9,
+     35.5
+    ],
+    "zoom": 120,
+    "films": [
+     "the-man-who-would-be-king-1975"
+    ]
+   },
+   {
+    "date": "1884",
+    "title": "A head in a bag",
+    "text": "A beggar with crooked hands comes into the newspaper office and tells the story. He puts something with a golden crown on the table. In 1896 the emir of Afghanistan conquered the country, and it has been called Nuristan, land of light, ever since.",
+    "place": "Lahore",
+    "at": [
+     74.3436,
+     31.5497
+    ],
+    "zoom": 40,
+    "films": [
+     "the-man-who-would-be-king-1975"
+    ],
+    "moves": [
+     {
+      "side": "kings",
+      "path": [
+       [
+        70.9,
+        35.5
+       ],
+       [
+        74.3436,
+        31.5497
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-it-happened-one-night",
+  "group": "Journeys",
+  "name": "It Happened One Night: the bus to New York",
+  "icon": "🚌",
+  "summary": "A rich girl jumps off a yacht in Miami, and an unemployed reporter sits next to her on the night bus. The trip that invented the romantic comedy.",
+  "sides": [
+   {
+    "id": "bus",
+    "name": "Ellie and Peter",
+    "color": "#0ca678"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1934",
+    "title": "A dive in Miami",
+    "text": "Ellie Andrews has married a pilot whom her father cannot stand, and the father keeps her on his yacht. She jumps overboard and swims. Claudette Colbert took the part only for a double fee and a holiday afterwards.",
+    "place": "Miami",
+    "at": [
+     -80.1918,
+     25.7617
+    ],
+    "zoom": 40,
+    "films": [
+     "it-happened-one-night-1934"
+    ]
+   },
+   {
+    "date": "1934",
+    "title": "The last seat",
+    "text": "On the night bus there is one free place, beside Peter Warne, who has just been dismissed by telephone. She has never bought a ticket in her life. In the first hours somebody steals her bag.",
+    "place": "Miami",
+    "at": [
+     -80.195,
+     25.775
+    ],
+    "zoom": 120,
+    "films": [
+     "it-happened-one-night-1934"
+    ],
+    "moves": [
+     {
+      "side": "bus",
+      "path": [
+       [
+        -80.1918,
+        25.7617
+       ],
+       [
+        -80.195,
+        25.775
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1934",
+    "title": "Jacksonville",
+    "text": "She thinks that the bus will wait for her while she has breakfast at a hotel. It does not. Peter has waited, with the newspaper in which her father offers ten thousand dollars for her.",
+    "place": "Jacksonville",
+    "at": [
+     -81.6557,
+     30.3322
+    ],
+    "zoom": 40,
+    "films": [
+     "it-happened-one-night-1934"
+    ],
+    "moves": [
+     {
+      "side": "bus",
+      "path": [
+       [
+        -80.195,
+        25.775
+       ],
+       [
+        -81.6557,
+        30.3322
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1934",
+    "title": "The walls of Jericho",
+    "text": "A bridge has been washed away, and they have to share a cabin at a camp for motorists. He hangs a blanket on a line between the beds. When he took off his shirt there was no vest under it, and it is said that vests sold badly for a year.",
+    "place": "Georgia",
+    "at": [
+     -81.7,
+     31.6
+    ],
+    "zoom": 40,
+    "films": [
+     "it-happened-one-night-1934"
+    ],
+    "moves": [
+     {
+      "side": "bus",
+      "path": [
+       [
+        -81.6557,
+        30.3322
+       ],
+       [
+        -81.7,
+        31.6
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1934",
+    "title": "A song on the bus",
+    "text": "Everybody sings about the daring young man on the flying trapeze, until the driver sings too and ends in a ditch. Peter shows a man who has recognised her how a gangster talks. Then they take to the fields.",
+    "place": "South Carolina",
+    "at": [
+     -80.9,
+     33.4
+    ],
+    "zoom": 40,
+    "films": [
+     "it-happened-one-night-1934"
+    ],
+    "moves": [
+     {
+      "side": "bus",
+      "path": [
+       [
+        -81.7,
+        31.6
+       ],
+       [
+        -80.9,
+        33.4
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1934",
+    "title": "A thumb and a leg",
+    "text": "Peter explains three ways to stop a car, and none of them works. She lifts her skirt a little, and the first one brakes. The scene was filmed near Los Angeles, like almost everything in the film.",
+    "place": "North Carolina",
+    "at": [
+     -78.9,
+     35.05
+    ],
+    "zoom": 40,
+    "films": [
+     "it-happened-one-night-1934"
+    ],
+    "moves": [
+     {
+      "side": "bus",
+      "path": [
+       [
+        -80.9,
+        33.4
+       ],
+       [
+        -78.9,
+        35.05
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1934",
+    "title": "Three hours from New York",
+    "text": "In the last cabin she looks round the blanket. He drives off at night to sell the story, so that he will have some money when he asks her. She wakes alone and misunderstands it.",
+    "place": "Near Philadelphia",
+    "at": [
+     -75.1652,
+     39.9526
+    ],
+    "zoom": 40,
+    "films": [
+     "it-happened-one-night-1934"
+    ],
+    "moves": [
+     {
+      "side": "bus",
+      "path": [
+       [
+        -78.9,
+        35.05
+       ],
+       [
+        -77.44,
+        37.54
+       ],
+       [
+        -76.61,
+        39.29
+       ],
+       [
+        -75.1652,
+        39.9526
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1934",
+    "title": "Down the lawn",
+    "text": "At the wedding the bridegroom lands in an autogyro, and the bride runs away across the grass in her veil, sent off by her own father. Peter had wanted only his expenses from him: 39 dollars and 60 cents. At last a toy trumpet is blown, and a blanket falls.",
+    "place": "New York",
+    "at": [
+     -73.7,
+     40.83
+    ],
+    "zoom": 40,
+    "films": [
+     "it-happened-one-night-1934"
+    ],
+    "moves": [
+     {
+      "side": "bus",
+      "path": [
+       [
+        -75.1652,
+        39.9526
+       ],
+       [
+        -73.7,
+        40.83
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1935-02-27",
+    "title": "Five out of five",
+    "text": "The film, which neither star had wanted to make, wins the Oscars for best picture, direction, script, actor and actress. Claudette Colbert is fetched from the station, where she was about to take a train. No film did it again for forty years.",
+    "place": "Biltmore Hotel, Los Angeles",
+    "at": [
+     -118.254,
+     34.05
+    ],
+    "zoom": 40,
+    "films": [
+     "it-happened-one-night-1934"
+    ],
+    "moves": [
+     {
+      "side": "bus",
+      "path": [
+       [
+        -73.7,
+        40.83
+       ],
+       [
+        -87.63,
+        41.88
+       ],
+       [
+        -118.254,
+        34.05
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-the-general-chase",
+  "group": "Journeys",
+  "name": "The General: the great locomotive chase",
+  "icon": "🚂",
+  "summary": "On 12 April 1862 Union soldiers in plain clothes stole a train in Georgia, and its conductor ran after them. Buster Keaton made his masterpiece of it, with the other side as hero.",
+  "sides": [
+   {
+    "id": "north",
+    "name": "Andrews's raiders",
+    "color": "#1c7ed6"
+   },
+   {
+    "id": "south",
+    "name": "The pursuers",
+    "color": "#868e96"
+   }
+  ],
+  "steps": [
+   {
+    "date": "1862-04-11",
+    "title": "Marietta",
+    "text": "James Andrews, a smuggler and spy, gathers about twenty men in a hotel by the station. They want to steal a train and burn the bridges to Chattanooga, so that no help can come when the Union army attacks the town. It is raining.",
+    "place": "Marietta, Georgia",
+    "at": [
+     -84.5499,
+     33.9526
+    ],
+    "zoom": 40,
+    "films": [
+     "the-general-1926"
+    ]
+   },
+   {
+    "date": "1862-04-12",
+    "title": "Twenty minutes for breakfast",
+    "text": "At Big Shanty crew and passengers go to the eating house. In front of a whole camp of soldiers the men uncouple three goods wagons and the locomotive General, and steam away. Nobody shoots.",
+    "place": "Big Shanty, now Kennesaw",
+    "at": [
+     -84.6155,
+     34.0234
+    ],
+    "zoom": 120,
+    "films": [
+     "the-general-1926"
+    ],
+    "moves": [
+     {
+      "side": "north",
+      "path": [
+       [
+        -84.55,
+        33.953
+       ],
+       [
+        -84.616,
+        34.023
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1862-04-12",
+    "title": "A conductor on foot",
+    "text": "William Fuller and two others run after the train, to the laughter of the soldiers. Then they find a handcar and push it along with poles. In the film Keaton does it alone, and loves the engine nearly as much as his Annabelle.",
+    "place": "Moon's Station",
+    "at": [
+     -84.64,
+     34.05
+    ],
+    "zoom": 120,
+    "films": [
+     "the-general-1926"
+    ],
+    "moves": [
+     {
+      "side": "south",
+      "path": [
+       [
+        -84.616,
+        34.023
+       ],
+       [
+        -84.64,
+        34.05
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1862-04-12",
+    "title": "Kingston",
+    "text": "The raiders have to let oncoming trains pass and lose more than an hour. Andrews says that he is bringing powder to General Beauregard. A few minutes after they have left, Fuller is there on a borrowed engine.",
+    "place": "Kingston, Georgia",
+    "at": [
+     -84.944,
+     34.234
+    ],
+    "zoom": 40,
+    "films": [
+     "the-general-1926"
+    ],
+    "moves": [
+     {
+      "side": "north",
+      "path": [
+       [
+        -84.616,
+        34.023
+       ],
+       [
+        -84.8,
+        34.17
+       ],
+       [
+        -84.944,
+        34.234
+       ]
+      ],
+      "by": "land"
+     },
+     {
+      "side": "south",
+      "path": [
+       [
+        -84.64,
+        34.05
+       ],
+       [
+        -84.8,
+        34.17
+       ],
+       [
+        -84.944,
+        34.234
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1862-04-12",
+    "title": "Backwards at full speed",
+    "text": "South of Adairsville Fuller stops the engine Texas, which is coming towards him, leaves its wagons on a siding and drives it on in reverse. The raiders throw sleepers on the track. Keaton knocks one off with another while sitting on the front of the engine, with no trick.",
+    "place": "Adairsville, Georgia",
+    "at": [
+     -84.934,
+     34.369
+    ],
+    "zoom": 40,
+    "films": [
+     "the-general-1926"
+    ],
+    "moves": [
+     {
+      "side": "north",
+      "path": [
+       [
+        -84.944,
+        34.234
+       ],
+       [
+        -84.934,
+        34.369
+       ]
+      ],
+      "by": "land"
+     },
+     {
+      "side": "south",
+      "path": [
+       [
+        -84.944,
+        34.234
+       ],
+       [
+        -84.934,
+        34.369
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1862-04-12",
+    "title": "A bridge too wet to burn",
+    "text": "At the Oostanaula they leave a burning wagon in the covered bridge at Resaca. The wood is soaked, and the Texas pushes the wagon out. There is no time to take on water or wood.",
+    "place": "Resaca, Georgia",
+    "at": [
+     -84.943,
+     34.578
+    ],
+    "zoom": 40,
+    "films": [
+     "the-general-1926"
+    ],
+    "moves": [
+     {
+      "side": "north",
+      "path": [
+       [
+        -84.934,
+        34.369
+       ],
+       [
+        -84.95,
+        34.5
+       ],
+       [
+        -84.943,
+        34.578
+       ]
+      ],
+      "by": "land"
+     },
+     {
+      "side": "south",
+      "path": [
+       [
+        -84.934,
+        34.369
+       ],
+       [
+        -84.95,
+        34.5
+       ],
+       [
+        -84.943,
+        34.578
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1862-04-12",
+    "title": "Out of steam",
+    "text": "North of Ringgold, about 140 kilometres from the start, the General dies on the track. The men run into the woods and are all caught. Andrews and seven others are hanged; the first Medals of Honor went to some of the rest.",
+    "place": "Ringgold, Georgia",
+    "at": [
+     -85.09,
+     34.93
+    ],
+    "zoom": 40,
+    "films": [
+     "the-general-1926"
+    ],
+    "moves": [
+     {
+      "side": "north",
+      "path": [
+       [
+        -84.943,
+        34.578
+       ],
+       [
+        -84.97,
+        34.77
+       ],
+       [
+        -85.09,
+        34.93
+       ]
+      ],
+      "by": "land"
+     },
+     {
+      "side": "south",
+      "path": [
+       [
+        -84.943,
+        34.578
+       ],
+       [
+        -84.97,
+        34.77
+       ],
+       [
+        -85.09,
+        34.93
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1926-07-23",
+    "title": "A real bridge falls",
+    "text": "Keaton films in Oregon because the right old tracks are there. At Cottage Grove he sends a real locomotive over a burning bridge into the river, in front of thousands of spectators. It is the most expensive single shot of the silent film, and the wreck lay there until the war.",
+    "place": "Row River, Cottage Grove, Oregon",
+    "at": [
+     -122.84,
+     43.73
+    ],
+    "zoom": 40,
+    "films": [
+     "the-general-1926"
+    ]
+   },
+   {
+    "date": "1926-12-31",
+    "title": "Tokyo sees it first",
+    "text": "The world premiere is in Japan, on New Year's Eve. The critics at home find it dull, and Keaton loses his freedom as a producer. He thought it his best film all his life, and today nearly everyone agrees.",
+    "place": "Tokyo",
+    "at": [
+     139.7671,
+     35.6812
+    ],
+    "zoom": 40,
+    "films": [
+     "the-general-1926"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-mutiny-bounty",
+  "group": "Journeys",
+  "name": "Mutiny on the Bounty",
+  "icon": "⛵",
+  "summary": "Breadfruit, a hot-tempered captain and an island where nobody wanted to leave. The real voyage of 1787 to 1792, and what Clark Gable and Charles Laughton made of it.",
+  "sides": [
+   {
+    "id": "bounty",
+    "name": "The Bounty and Fletcher Christian",
+    "color": "#c92a2a"
+   },
+   {
+    "id": "bligh",
+    "name": "William Bligh in the open boat",
+    "color": "#1971c2"
+   }
+  ],
+  "steps": [
+   {
+    "date": "1787-12-23",
+    "title": "Spithead",
+    "text": "The small ship is to bring breadfruit plants from Tahiti to the West Indies as cheap food for slaves. Lieutenant William Bligh, 33, has sailed with Captain Cook. In the film of 1935 Charles Laughton makes him a monster; in the log he flogs less than many others.",
+    "place": "Spithead",
+    "at": [
+     -1.13,
+     50.76
+    ],
+    "zoom": 40,
+    "films": [
+     "mutiny-on-the-bounty-1935"
+    ]
+   },
+   {
+    "date": "1788-04",
+    "title": "Cape Horn",
+    "text": "For weeks the Bounty fights against storms from the west. Then Bligh turns round and takes the long way past Africa. He has made Fletcher Christian his second in command on the way.",
+    "place": "Off Cape Horn",
+    "at": [
+     -68.0,
+     -57.5
+    ],
+    "zoom": 16,
+    "films": [
+     "mutiny-on-the-bounty-1935"
+    ],
+    "moves": [
+     {
+      "side": "bounty",
+      "path": [
+       [
+        -1.13,
+        50.76
+       ],
+       [
+        -6,
+        48.5
+       ],
+       [
+        -16.6,
+        28.4
+       ],
+       [
+        -27,
+        0
+       ],
+       [
+        -45,
+        -28
+       ],
+       [
+        -63,
+        -52
+       ],
+       [
+        -68,
+        -57.5
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1788-10-26",
+    "title": "Tahiti",
+    "text": "They anchor in Matavai Bay after ten months. They stay for more than five, since the young plants must first take root, and many of the men find a girlfriend. The film sent a crew to Tahiti for the background, while the stars worked on Catalina Island.",
+    "place": "Matavai Bay, Tahiti",
+    "at": [
+     -149.49,
+     -17.5
+    ],
+    "zoom": 40,
+    "films": [
+     "mutiny-on-the-bounty-1935"
+    ],
+    "moves": [
+     {
+      "side": "bounty",
+      "path": [
+       [
+        -68,
+        -57.5
+       ],
+       [
+        -30,
+        -48
+       ],
+       [
+        18.4,
+        -34.6
+       ],
+       [
+        60,
+        -40
+       ],
+       [
+        110,
+        -42
+       ],
+       [
+        147.4,
+        -43.6
+       ],
+       [
+        170,
+        -49
+       ],
+       [
+        -160,
+        -40
+       ],
+       [
+        -149.49,
+        -17.5
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1789-04-28",
+    "title": "Mutiny",
+    "text": "Before sunrise near Tofua Christian ties up the captain, who has called him a thief over some coconuts. Eighteen men go with Bligh into a boat seven metres long. The breadfruit is thrown overboard.",
+    "place": "Off Tofua, Tonga",
+    "at": [
+     -174.8,
+     -19.8
+    ],
+    "zoom": 40,
+    "films": [
+     "mutiny-on-the-bounty-1935"
+    ],
+    "moves": [
+     {
+      "side": "bounty",
+      "path": [
+       [
+        -149.49,
+        -17.5
+       ],
+       [
+        -159.8,
+        -18.9
+       ],
+       [
+        -169.9,
+        -19.0
+       ],
+       [
+        -174.8,
+        -19.8
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1789-06-14",
+    "title": "Kupang",
+    "text": "Without a map Bligh brings the overloaded boat 6,700 kilometres to Timor in 47 days, with an ounce of bread per meal. One man has been killed on the first island. It is one of the great feats of the sea, and the film gives him his due for it.",
+    "place": "Kupang, Timor",
+    "at": [
+     123.58,
+     -10.16
+    ],
+    "zoom": 16,
+    "films": [
+     "mutiny-on-the-bounty-1935"
+    ],
+    "moves": [
+     {
+      "side": "bligh",
+      "path": [
+       [
+        -174.8,
+        -19.8
+       ],
+       [
+        178.0,
+        -17.3
+       ],
+       [
+        167.5,
+        -13.6
+       ],
+       [
+        144.0,
+        -12.6
+       ],
+       [
+        142.2,
+        -10.6
+       ],
+       [
+        131,
+        -10.2
+       ],
+       [
+        123.58,
+        -10.16
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1789-09",
+    "title": "Tubuai and back",
+    "text": "The mutineers try to settle on Tubuai and fight with the islanders. They go back to Tahiti, where sixteen want to stay. Christian sails off by night with eight men, some Tahitian men, women and a baby.",
+    "place": "Tahiti",
+    "at": [
+     -149.49,
+     -17.5
+    ],
+    "zoom": 40,
+    "films": [
+     "mutiny-on-the-bounty-1935"
+    ],
+    "moves": [
+     {
+      "side": "bounty",
+      "path": [
+       [
+        -174.8,
+        -19.8
+       ],
+       [
+        -165,
+        -24
+       ],
+       [
+        -149.48,
+        -23.37
+       ],
+       [
+        -149.49,
+        -17.5
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1790-01-23",
+    "title": "Pitcairn",
+    "text": "The island is marked in the wrong place on the maps, and so it is just right. They burn the ship. When an American sealer calls in 1808 one mutineer is left alive, with a Bible, among women and children; their descendants still live there.",
+    "place": "Pitcairn Island",
+    "at": [
+     -130.1016,
+     -25.066
+    ],
+    "zoom": 40,
+    "films": [
+     "mutiny-on-the-bounty-1935"
+    ],
+    "moves": [
+     {
+      "side": "bounty",
+      "path": [
+       [
+        -149.49,
+        -17.5
+       ],
+       [
+        -160,
+        -21.2
+       ],
+       [
+        -175,
+        -21
+       ],
+       [
+        -160,
+        -28
+       ],
+       [
+        -140,
+        -27
+       ],
+       [
+        -130.1,
+        -25.07
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1792-10-29",
+    "title": "Three ropes in Portsmouth",
+    "text": "A navy ship has fetched the men who had stayed on Tahiti, and lost four of them in irons when it struck a reef. Ten come before the court and three are hanged. Bligh is at sea again and does bring the breadfruit; the slaves do not like it.",
+    "place": "Portsmouth",
+    "at": [
+     -1.11,
+     50.8
+    ],
+    "zoom": 40,
+    "films": [
+     "mutiny-on-the-bounty-1935"
+    ]
+   },
+   {
+    "date": "1935-11-08",
+    "title": "New York",
+    "text": "The film wins the Oscar for best picture and no other. All three leading men had been nominated for the same prize, and so an Oscar for supporting actors was introduced the next year. Marlon Brando fell in love with Tahiti on the version of 1962.",
+    "place": "New York City",
+    "at": [
+     -73.985,
+     40.76
+    ],
+    "zoom": 40,
+    "films": [
+     "mutiny-on-the-bounty-1935"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-nomadland-route",
+  "group": "Journeys",
+  "name": "Nomadland: a year in a van",
+  "icon": "🚐",
+  "summary": "When the factory closes, the town closes too. Fern moves into her van and drives from job to job across the American West, among people who really live like that.",
+  "sides": [
+   {
+    "id": "fern",
+    "name": "Fern",
+    "color": "#e8590c"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "2011-01",
+    "title": "Empire, Nevada",
+    "text": "The gypsum works shuts after 88 years, and the postcode of the village is given up within months. Fern, a widow, puts her things into a storage room and her father's old plates into a van. Frances McDormand lived in one herself for some weeks of the shoot.",
+    "place": "Empire, Nevada",
+    "at": [
+     -119.342,
+     40.575
+    ],
+    "zoom": 40,
+    "films": [
+     "nomadland-2020"
+    ]
+   },
+   {
+    "date": "2011-12",
+    "title": "The Christmas rush",
+    "text": "For the season she packs parcels in a warehouse, which pays for the place on the camp site. Her neighbour Linda May, who shows her how it is done, is playing herself. The film grew out of a book of reports by Jessica Bruder.",
+    "place": "Fernley, Nevada",
+    "at": [
+     -119.251,
+     39.608
+    ],
+    "zoom": 40,
+    "films": [
+     "nomadland-2020"
+    ],
+    "moves": [
+     {
+      "side": "fern",
+      "path": [
+       [
+        -119.342,
+        40.575
+       ],
+       [
+        -119.251,
+        39.608
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "2012-01",
+    "title": "Quartzsite",
+    "text": "In the desert of Arizona Bob Wells invites people who live in vans to learn from each other: how to park unseen, how to repair a wheel. He is real, too. He says that there is no final goodbye, only see you down the road.",
+    "place": "Quartzsite, Arizona",
+    "at": [
+     -114.23,
+     33.664
+    ],
+    "zoom": 40,
+    "films": [
+     "nomadland-2020"
+    ],
+    "moves": [
+     {
+      "side": "fern",
+      "path": [
+       [
+        -119.251,
+        39.608
+       ],
+       [
+        -115.14,
+        36.17
+       ],
+       [
+        -114.23,
+        33.664
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "2012-02",
+    "title": "Swankie",
+    "text": "A woman of over seventy with a painted van teaches Fern to help herself, and tells of the swallows that she once saw from a kayak. She was so convincing that people were worried about her. In real life she was well, and was invited to the Oscars.",
+    "place": "Quartzsite, Arizona",
+    "at": [
+     -114.23,
+     33.664
+    ],
+    "zoom": 120,
+    "films": [
+     "nomadland-2020"
+    ]
+   },
+   {
+    "date": "2012-05",
+    "title": "Badlands",
+    "text": "As a camp host Fern cleans toilets and shows visitors the way through a landscape of clay towers. Chloé Zhao had already filmed two features in this region, with riders and Lakota from the reservation. Many of the pictures were taken in the short light around sunset.",
+    "place": "Badlands National Park",
+    "at": [
+     -102.339,
+     43.855
+    ],
+    "zoom": 40,
+    "films": [
+     "nomadland-2020"
+    ],
+    "moves": [
+     {
+      "side": "fern",
+      "path": [
+       [
+        -114.23,
+        33.664
+       ],
+       [
+        -111.89,
+        40.76
+       ],
+       [
+        -106.31,
+        42.87
+       ],
+       [
+        -102.339,
+        43.855
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "2012-07",
+    "title": "Wall Drug",
+    "text": "In the kitchen of a giant drugstore that has advertised with free iced water since 1931 she fries burgers with a friend named Dave. He would like more. His son comes to fetch him home.",
+    "place": "Wall, South Dakota",
+    "at": [
+     -102.241,
+     43.993
+    ],
+    "zoom": 40,
+    "films": [
+     "nomadland-2020"
+    ],
+    "moves": [
+     {
+      "side": "fern",
+      "path": [
+       [
+        -102.339,
+        43.855
+       ],
+       [
+        -102.241,
+        43.993
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "2012-10",
+    "title": "Beets",
+    "text": "In Nebraska lorries tip mountains of sugar beet day and night. It is cold, dirty and paid by the hour. Van dwellers of seventy do this for a few weeks every autumn.",
+    "place": "Scottsbluff, Nebraska",
+    "at": [
+     -103.667,
+     41.866
+    ],
+    "zoom": 40,
+    "films": [
+     "nomadland-2020"
+    ],
+    "moves": [
+     {
+      "side": "fern",
+      "path": [
+       [
+        -102.241,
+        43.993
+       ],
+       [
+        -103.667,
+        41.866
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "2012-11",
+    "title": "The ocean",
+    "text": "She visits Dave and his grandchild in a warm house in northern California and cannot sleep in the bed. In the morning she stands on the cliffs in the wind. Then she drives on.",
+    "place": "Point Arena, California",
+    "at": [
+     -123.706,
+     38.911
+    ],
+    "zoom": 40,
+    "films": [
+     "nomadland-2020"
+    ],
+    "moves": [
+     {
+      "side": "fern",
+      "path": [
+       [
+        -103.667,
+        41.866
+       ],
+       [
+        -111.89,
+        40.76
+       ],
+       [
+        -119.81,
+        39.53
+       ],
+       [
+        -123.706,
+        38.911
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "2012-12",
+    "title": "Empire once more",
+    "text": "She walks through the dusty hall and through her empty house, behind which nothing stands between her and the mountains. In April 2021 the film won three Oscars. Zhao was the second woman, and the first who was not white, to win for direction.",
+    "place": "Empire, Nevada",
+    "at": [
+     -119.342,
+     40.575
+    ],
+    "zoom": 40,
+    "films": [
+     "nomadland-2020"
+    ],
+    "moves": [
+     {
+      "side": "fern",
+      "path": [
+       [
+        -123.706,
+        38.911
+       ],
+       [
+        -119.342,
+        40.575
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-finding-nemo-route",
+  "group": "Journeys",
+  "name": "Finding Nemo: down the East Australian Current",
+  "icon": "🐠",
+  "summary": "A clownfish afraid of everything looks for his son, from the Great Barrier Reef to a dentist's aquarium in Sydney. The current in the film is real, and so are the seagulls.",
+  "sides": [
+   {
+    "id": "marlin",
+    "name": "Marlin and Dory",
+    "color": "#f76707"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "2003",
+    "title": "An anemone on the reef",
+    "text": "Marlin has lost his wife and hundreds of eggs, and guards the only son that is left. The makers at Pixar learnt to dive and took courses about fish. A clownfish would in truth change into a female after such a loss, which they left out.",
+    "place": "Great Barrier Reef",
+    "at": [
+     146.2,
+     -16.9
+    ],
+    "zoom": 40,
+    "films": [
+     "finding-nemo-2003"
+    ]
+   },
+   {
+    "date": "2003",
+    "title": "The boat",
+    "text": "At the edge of the deep Nemo wants to show his courage and is caught by a diver. The white boat is gone within seconds. Marlin meets a blue fish named Dory, who forgets everything but can read.",
+    "place": "Off Cairns",
+    "at": [
+     146.4,
+     -16.7
+    ],
+    "zoom": 120,
+    "films": [
+     "finding-nemo-2003"
+    ],
+    "moves": [
+     {
+      "side": "marlin",
+      "path": [
+       [
+        146.2,
+        -16.9
+       ],
+       [
+        146.4,
+        -16.7
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "2003",
+    "title": "Fish are friends",
+    "text": "Three sharks hold a meeting in a sunken submarine and have sworn not to eat fish. A drop of blood is enough to test the oath. The mines around it look like those of the last war.",
+    "place": "Coral Sea",
+    "at": [
+     147.6,
+     -17.5
+    ],
+    "zoom": 40,
+    "films": [
+     "finding-nemo-2003"
+    ],
+    "moves": [
+     {
+      "side": "marlin",
+      "path": [
+       [
+        146.4,
+        -16.7
+       ],
+       [
+        147.6,
+        -17.5
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "2003",
+    "title": "P. Sherman, 42 Wallaby Way",
+    "text": "In a black trench Dory reads the address on a diving mask by the light of an anglerfish. She can keep it in her mind, for once. There is no Wallaby Way in Sydney, though many have looked for it.",
+    "place": "Coral Sea",
+    "at": [
+     149.3,
+     -19.0
+    ],
+    "zoom": 40,
+    "films": [
+     "finding-nemo-2003"
+    ],
+    "moves": [
+     {
+      "side": "marlin",
+      "path": [
+       [
+        147.6,
+        -17.5
+       ],
+       [
+        149.3,
+        -19.0
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "2003",
+    "title": "Jellyfish",
+    "text": "They bounce through a pink forest of jellyfish and wake up on the back of a turtle. Crush is 150 years old and speaks like a surfer. His voice is that of the director, Andrew Stanton, recorded lying on a sofa.",
+    "place": "Edge of the reef",
+    "at": [
+     152.6,
+     -22.5
+    ],
+    "zoom": 40,
+    "films": [
+     "finding-nemo-2003"
+    ],
+    "moves": [
+     {
+      "side": "marlin",
+      "path": [
+       [
+        149.3,
+        -19.0
+       ],
+       [
+        152.6,
+        -22.5
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "2003",
+    "title": "The motorway of the sea",
+    "text": "The East Australian Current carries warm water southwards along the coast, at up to seven kilometres an hour. Tropical fish really do drift with it as far as Sydney, and most die in the winter. In the film it is a slide.",
+    "place": "East Australian Current",
+    "at": [
+     153.9,
+     -27.5
+    ],
+    "zoom": 40,
+    "films": [
+     "finding-nemo-2003"
+    ],
+    "moves": [
+     {
+      "side": "marlin",
+      "path": [
+       [
+        152.6,
+        -22.5
+       ],
+       [
+        153.75,
+        -25.25
+       ],
+       [
+        153.75,
+        -27.25
+       ],
+       [
+        153.9,
+        -27.5
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "2003",
+    "title": "Mine, mine, mine",
+    "text": "They leave the current, get into a whale and are blown out in the harbour in front of the bridge. The gulls have one word only. A pelican named Nigel has heard of the brave father from everybody.",
+    "place": "Sydney Harbour",
+    "at": [
+     151.23,
+     -33.85
+    ],
+    "zoom": 40,
+    "films": [
+     "finding-nemo-2003"
+    ],
+    "moves": [
+     {
+      "side": "marlin",
+      "path": [
+       [
+        153.9,
+        -27.5
+       ],
+       [
+        153.2,
+        -31.5
+       ],
+       [
+        151.23,
+        -33.85
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "2003",
+    "title": "All drains lead to the ocean",
+    "text": "In a surgery with a view of the harbour Nemo plays dead and gets away through the basin. Real children tried to free their fish in the same way, and firms for sewage had to warn them. Then father and son meet.",
+    "place": "Sydney",
+    "at": [
+     151.211,
+     -33.86
+    ],
+    "zoom": 120,
+    "films": [
+     "finding-nemo-2003"
+    ],
+    "moves": [
+     {
+      "side": "marlin",
+      "path": [
+       [
+        151.23,
+        -33.85
+       ],
+       [
+        151.211,
+        -33.86
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "2003",
+    "title": "Home",
+    "text": "The sleepy boy of the beginning goes off to school, and this time his father calls: go and have an adventure. The film won the Oscar for animation. Tourists wanted to see clownfish, and many bought one, which was not the idea at all.",
+    "place": "Great Barrier Reef",
+    "at": [
+     146.2,
+     -16.9
+    ],
+    "zoom": 40,
+    "films": [
+     "finding-nemo-2003"
+    ],
+    "moves": [
+     {
+      "side": "marlin",
+      "path": [
+       [
+        151.211,
+        -33.86
+       ],
+       [
+        153.5,
+        -31.0
+       ],
+       [
+        153.5,
+        -25.0
+       ],
+       [
+        146.2,
+        -16.9
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-life-of-pi",
+  "group": "Journeys",
+  "name": "Life of Pi: 227 days with a tiger",
+  "icon": "🐅",
+  "summary": "A zoo sets sail for Canada, and the ship sinks. A boy of sixteen drifts across the Pacific in a lifeboat with a Bengal tiger named Richard Parker. Or was it quite different?",
+  "sides": [
+   {
+    "id": "pi",
+    "name": "Pi Patel",
+    "color": "#0b7285"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1970",
+    "title": "A zoo in Pondicherry",
+    "text": "Pi is named after a swimming pool in Paris and collects religions as others collect stamps. His father shows him what a tiger does with a goat. Ang Lee filmed in the real old French town and its botanical garden.",
+    "place": "Puducherry",
+    "at": [
+     79.83,
+     11.934
+    ],
+    "zoom": 40,
+    "films": [
+     "life-of-pi-2012"
+    ]
+   },
+   {
+    "date": "1976",
+    "title": "Tea hills",
+    "text": "On holiday in Munnar the boy drinks the holy water in a church on a bet, and is moved by the story he hears there. He now has three faiths and thanks each for the others. The scenes were filmed at the place itself.",
+    "place": "Munnar",
+    "at": [
+     77.06,
+     10.089
+    ],
+    "zoom": 40,
+    "films": [
+     "life-of-pi-2012"
+    ],
+    "moves": [
+     {
+      "side": "pi",
+      "path": [
+       [
+        79.83,
+        11.934
+       ],
+       [
+        77.06,
+        10.089
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1977-06-21",
+    "title": "On board the Tsimtsum",
+    "text": "The family leaves India with the animals, to be sold in America. The Japanese freighter puts in at Manila. The French cook on board gives them nothing without meat, and is played by Gérard Depardieu.",
+    "place": "Chennai",
+    "at": [
+     80.3,
+     13.1
+    ],
+    "zoom": 40,
+    "films": [
+     "life-of-pi-2012"
+    ],
+    "moves": [
+     {
+      "side": "pi",
+      "path": [
+       [
+        77.06,
+        10.089
+       ],
+       [
+        80.3,
+        13.1
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1977-07-02",
+    "title": "The storm",
+    "text": "Over the deepest trench of the world the ship goes down at night. Pi finds himself in a boat with a zebra, a hyena, an orang-utan and a tiger. Within days only two are left.",
+    "place": "Mariana Trench",
+    "at": [
+     142.2,
+     14.5
+    ],
+    "zoom": 16,
+    "films": [
+     "life-of-pi-2012"
+    ],
+    "moves": [
+     {
+      "side": "pi",
+      "path": [
+       [
+        80.3,
+        13.1
+       ],
+       [
+        92.0,
+        6.2
+       ],
+       [
+        98.0,
+        5.5
+       ],
+       [
+        103.9,
+        1.2
+       ],
+       [
+        112.0,
+        9.0
+       ],
+       [
+        119.5,
+        14.5
+       ],
+       [
+        121.5,
+        19.5
+       ],
+       [
+        142.2,
+        14.5
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1977-08",
+    "title": "Rules for two",
+    "text": "He builds a raft beside the boat and marks out his ground with a whistle and seasickness. The tiger is almost always made by computer; for a few shots of swimming a real one was used. Each hair had to be calculated wet.",
+    "place": "Pacific Ocean",
+    "at": [
+     165.0,
+     12.0
+    ],
+    "zoom": 16,
+    "films": [
+     "life-of-pi-2012"
+    ],
+    "moves": [
+     {
+      "side": "pi",
+      "path": [
+       [
+        142.2,
+        14.5
+       ],
+       [
+        165.0,
+        12.0
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1977-10",
+    "title": "The sea at night",
+    "text": "A whale leaps out of a glowing sea and takes the food with it, and on another day flying fish rain into the boat. The sea was a tank with a wave machine on a disused airport in Taichung in Taiwan. The boy Suraj Sharma had not been able to swim before.",
+    "place": "Pacific Ocean",
+    "at": [
+     -170.0,
+     13.0
+    ],
+    "zoom": 16,
+    "films": [
+     "life-of-pi-2012"
+    ],
+    "moves": [
+     {
+      "side": "pi",
+      "path": [
+       [
+        165.0,
+        12.0
+       ],
+       [
+        -170.0,
+        13.0
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1978-01",
+    "title": "An island that eats",
+    "text": "They land on a floating wood of algae full of meerkats, sweet by day and acid by night. In a fruit lies a tooth. The trees were filmed in Taiwan, among great banyans at Kenting.",
+    "place": "Pacific Ocean",
+    "at": [
+     -130.0,
+     16.0
+    ],
+    "zoom": 16,
+    "films": [
+     "life-of-pi-2012"
+    ],
+    "moves": [
+     {
+      "side": "pi",
+      "path": [
+       [
+        -170.0,
+        13.0
+       ],
+       [
+        -130.0,
+        16.0
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1978-02-14",
+    "title": "Mexico",
+    "text": "The boat touches the beach at Tomatlán. The tiger jumps down, stops at the edge of the forest and does not look back. Pi weeps more about it than about the whole voyage.",
+    "place": "Tomatlán, Jalisco",
+    "at": [
+     -105.5,
+     19.9
+    ],
+    "zoom": 40,
+    "films": [
+     "life-of-pi-2012"
+    ],
+    "moves": [
+     {
+      "side": "pi",
+      "path": [
+       [
+        -130.0,
+        16.0
+       ],
+       [
+        -105.5,
+        19.9
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1978-02-19",
+    "title": "Two stories",
+    "text": "Two gentlemen from the Japanese shipping company do not believe a word. So he tells it again with four people in place of the animals. Which do you prefer? In the report they write of the tiger.",
+    "place": "Tomatlán, Jalisco",
+    "at": [
+     -105.37,
+     19.93
+    ],
+    "zoom": 120,
+    "films": [
+     "life-of-pi-2012"
+    ],
+    "moves": [
+     {
+      "side": "pi",
+      "path": [
+       [
+        -105.5,
+        19.9
+       ],
+       [
+        -105.37,
+        19.93
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "2013-02-24",
+    "title": "An Oscar for the sea",
+    "text": "Ang Lee wins his second Oscar for direction, and the film wins those for camera, music and effects. The firm that had made the tiger went bankrupt in the same month. Its people stood in protest outside the hall.",
+    "place": "Los Angeles",
+    "at": [
+     -118.3406,
+     34.1028
+    ],
+    "zoom": 40,
+    "films": [
+     "life-of-pi-2012"
+    ],
+    "moves": [
+     {
+      "side": "pi",
+      "path": [
+       [
+        -105.37,
+        19.93
+       ],
+       [
+        -118.3406,
+        34.1028
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -9,7 +9,9 @@ this address (updates come by themselves):
 It needs Mundora 0.101.0 or later (clue-by-clue questions). For Mundora 0.100, `release/world-cinema-mundora-0.100.zip`
 shows a question's clues and its route all at once.
 
-**In numbers (@V@):** @N@.
+**In numbers (1.0.0):** 1,422 films, 835 directors, 124 quizzes with 27,544 questions, 34 lessons, 324 other tours,
+407 Time travel stories (129 directors' lives), 335 film terms, 52 Fill the map sets, 17 decks, 25 filters, 77
+achievements and 4 dailies.
 
 ## What is in it
 
@@ -61,13 +63,15 @@ Mundora's `public/data/music` items. It checks the pack with `scripts/addons/che
 | `tools/check-films.mjs` | checks the films: points inside their countries, vocabularies, clues that give the answer away |
 | `tools/check-directors.mjs` | checks the directors: birthplaces inside their countries, lives in order and within their dates |
 | `tools/check-points.mjs` | compares the points of everything that names a place, and checks places against borders and the app's cities |
+| `ENGINE-NOTES.md` | what the app gained for this pack, its limits, and what to add next |
 | `lib/` | the builders: data, catalogue and music, quizzes, lessons, tours and stories, games |
 
 ## Limits
 
-- The texts and the filming places were written by AI agents, mostly from memory, told to leave out anything uncertain;
-  no person has reviewed them. The points were checked against country borders, against each other and against the
-  app's cities, and the hand-written questions were read through a second time by an AI; that does not prove that a scene was shot there. Check a fact before relying on it.
+- The texts and the filming places were written by AI agents, mostly from memory, told to leave out anything
+  uncertain; no person has reviewed them. The points were checked against country borders, against each other and
+  against the app's cities, and the hand-written questions were read through a second time by an AI; that does not
+  prove that a scene was shot there. Check a fact before relying on it.
 - English only.
 - Invented places stand at the real place they are modelled on, or have no point; films set in space or fantasy worlds
   have no map journey.
