@@ -1,0 +1,2303 @@
+[
+ {
+  "id": "story-shoot-nanook",
+  "group": "Shoots",
+  "name": "Filming Nanook of the North",
+  "icon": "🐟",
+  "summary": "A prospector with a camera, a hunter who understood the joke, and a winter on Hudson Bay in 1920: how the first famous documentary was made, and staged.",
+  "sides": [
+   {
+    "id": "crew",
+    "name": "The film crew",
+    "color": "#e67700"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1913",
+    "title": "A gift of a camera",
+    "text": "Robert Flaherty looks for iron ore in northern Canada for a railway owner, who tells him to take a film camera along. He learns to use it in three weeks. The people he meets on the ice begin to interest him more than the ore.",
+    "place": "Toronto",
+    "at": [
+     -79.3832,
+     43.6532
+    ],
+    "zoom": 16,
+    "films": [
+     "nanook-of-the-north-1922"
+    ]
+   },
+   {
+    "date": "1916",
+    "title": "Thirty thousand feet on fire",
+    "text": "In a Toronto room Flaherty drops a cigarette on his film, and years of negatives burn before his eyes. He nearly dies himself. Later he is almost glad: the pictures had been a mere row of scenes, and next time he will follow one family.",
+    "place": "Toronto",
+    "at": [
+     -79.3832,
+     43.6532
+    ],
+    "zoom": 120,
+    "films": [
+     "nanook-of-the-north-1922"
+    ]
+   },
+   {
+    "date": "1920-06",
+    "title": "A fur company pays",
+    "text": "The French fur traders Revillon Frères put up the money, for the sake of advertising. Flaherty travels from the railway by canoe down the rivers to James Bay, and by schooner up the coast. He carries two cameras, a developing kit and a projector.",
+    "place": "Moosonee",
+    "at": [
+     -80.64,
+     51.274
+    ],
+    "zoom": 40,
+    "films": [
+     "nanook-of-the-north-1922"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -79.3832,
+        43.6532
+       ],
+       [
+        -81.0,
+        46.5
+       ],
+       [
+        -81.3,
+        49.0
+       ],
+       [
+        -80.64,
+        51.274
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1920-08-15",
+    "title": "Port Harrison",
+    "text": "The ship lands at a trading post on the east coast of Hudson Bay, today called Inukjuak. A hunter named Allakariallak becomes Nanook, the bear. The two women shown as his family are not his wives, one was Flaherty's own companion.",
+    "place": "Inukjuak",
+    "at": [
+     -78.1,
+     58.455
+    ],
+    "zoom": 40,
+    "films": [
+     "nanook-of-the-north-1922"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -80.64,
+        51.274
+       ],
+       [
+        -79.5,
+        53.5
+       ],
+       [
+        -78.6,
+        56.5
+       ],
+       [
+        -78.1,
+        58.455
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1920-09",
+    "title": "The walrus hunt",
+    "text": "The hunters have had guns for years, but Allakariallak agrees to take a walrus with the harpoon as in his grandfather's day. The animal pulls the men towards the sea, they shout for the gun, and Flaherty goes on turning. That evening he shows them the rushes, and everybody runs to help on the screen.",
+    "place": "Off Inukjuak",
+    "at": [
+     -78.8,
+     58.7
+    ],
+    "zoom": 40,
+    "films": [
+     "nanook-of-the-north-1922"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -78.1,
+        58.455
+       ],
+       [
+        -78.8,
+        58.7
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1920-12",
+    "title": "Half an igloo",
+    "text": "No igloo is big enough for the camera, and no lamp bright enough. So the men build a huge one and cut away half of it. The family undresses and goes to sleep in the open air, at thirty degrees below zero.",
+    "place": "Inukjuak",
+    "at": [
+     -78.1,
+     58.455
+    ],
+    "zoom": 120,
+    "films": [
+     "nanook-of-the-north-1922"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -78.8,
+        58.7
+       ],
+       [
+        -78.1,
+        58.455
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1921-02",
+    "title": "A bear that was not there",
+    "text": "Flaherty and Allakariallak go north with dogs to find a she-bear in her den. In eight weeks and close to a thousand kilometres they see none; the dogs starve, and they burn film to boil tea. They come home with nothing but their lives.",
+    "place": "Cape Smith",
+    "at": [
+     -78.4,
+     60.75
+    ],
+    "zoom": 40,
+    "films": [
+     "nanook-of-the-north-1922"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -78.1,
+        58.455
+       ],
+       [
+        -78.4,
+        60.75
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1922-06-11",
+    "title": "Broadway in the snow",
+    "text": "Five distributors have refused the film. Then it opens in New York in a hot June and runs all over the world; ice creams are named after the hero. Allakariallak dies about two years later, of hunger as Flaherty wrote, more probably of tuberculosis.",
+    "place": "New York City",
+    "at": [
+     -73.984,
+     40.761
+    ],
+    "zoom": 40,
+    "films": [
+     "nanook-of-the-north-1922"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -78.4,
+        60.75
+       ],
+       [
+        -78.0,
+        62.3
+       ],
+       [
+        -64.5,
+        61.0
+       ],
+       [
+        -55.0,
+        50.0
+       ],
+       [
+        -65.0,
+        41.5
+       ],
+       [
+        -73.984,
+        40.761
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-shoot-african-queen",
+  "group": "Shoots",
+  "name": "Filming The African Queen",
+  "icon": "🚤",
+  "summary": "In 1951 John Huston took Katharine Hepburn and Humphrey Bogart up a black river in the Congo. Ants, a sunken boat and dysentery, and an elephant that got away.",
+  "sides": [
+   {
+    "id": "crew",
+    "name": "The film crew",
+    "color": "#e67700"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1951-04",
+    "title": "Everybody against it",
+    "text": "The producer Sam Spiegel hardly has the money, and Hollywood advises a studio tank. John Huston insists on Africa, partly because he hopes to shoot an elephant. Hepburn, Bogart and his wife Lauren Bacall gather in London.",
+    "place": "London",
+    "at": [
+     -0.1276,
+     51.5072
+    ],
+    "zoom": 16,
+    "films": [
+     "the-african-queen-1951"
+    ]
+   },
+   {
+    "date": "1951-05",
+    "title": "Stanleyville",
+    "text": "The company flies to the Belgian Congo and meets in the town on the great bend of the river. Hepburn has packed evening gowns and a full-length mirror, which breaks on the way; she uses the larger half.",
+    "place": "Kisangani",
+    "at": [
+     25.191,
+     0.515
+    ],
+    "zoom": 40,
+    "films": [
+     "the-african-queen-1951"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -0.1276,
+        51.5072
+       ],
+       [
+        14.0,
+        36.0
+       ],
+       [
+        15.3,
+        12.1
+       ],
+       [
+        25.191,
+        0.515
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1951-05",
+    "title": "A camp of bamboo",
+    "text": "Eighty-five local workers build huts of palm leaves at Biondo on the Ruiki, a side river as dark as tea. There is a bar, a dining hall and showers from a bucket. Huston goes hunting before breakfast.",
+    "place": "Ruiki river",
+    "at": [
+     25.47,
+     0.2
+    ],
+    "zoom": 40,
+    "films": [
+     "the-african-queen-1951"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        25.191,
+        0.515
+       ],
+       [
+        25.47,
+        0.2
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1951-06",
+    "title": "A raft train",
+    "text": "The old steam launch pulls four rafts: one with a copy of its own deck for the camera, one with lights, one with the generator, and one with a privy and mirror for Hepburn. The last proves too much for the engine and is cut loose.",
+    "place": "Ruiki river",
+    "at": [
+     25.47,
+     0.2
+    ],
+    "zoom": 120,
+    "films": [
+     "the-african-queen-1951"
+    ]
+   },
+   {
+    "date": "1951-06",
+    "title": "The boat goes down",
+    "text": "A guard watches the African Queen all night, as told, and watches it sink. It takes five days to pull it up by hand. Later soldier ants march through the camp and drive everyone from bed.",
+    "place": "Ruiki river",
+    "at": [
+     25.47,
+     0.2
+    ],
+    "zoom": 120,
+    "films": [
+     "the-african-queen-1951"
+    ]
+   },
+   {
+    "date": "1951-07",
+    "title": "To the Nile",
+    "text": "The work moves to Uganda, to the river below Murchison Falls, where crocodiles lie in rows on the banks. The company lives on a paddle steamer. Bogart, who hates it all, complains about everything but the whisky.",
+    "place": "Murchison Falls",
+    "at": [
+     31.684,
+     2.278
+    ],
+    "zoom": 40,
+    "films": [
+     "the-african-queen-1951"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        25.47,
+        0.2
+       ],
+       [
+        28.5,
+        1.0
+       ],
+       [
+        30.2,
+        1.4
+       ],
+       [
+        31.684,
+        2.278
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1951-07",
+    "title": "The water",
+    "text": "Almost everybody falls ill from the drinking water, and Hepburn plays the hymn scene with a bucket beside the organ. Only Huston and Bogart stay well. Their explanation is that they never touched water.",
+    "place": "Butiaba, Lake Albert",
+    "at": [
+     31.328,
+     1.821
+    ],
+    "zoom": 40,
+    "films": [
+     "the-african-queen-1951"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        31.684,
+        2.278
+       ],
+       [
+        31.328,
+        1.821
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1951-08",
+    "title": "Leeches from London",
+    "text": "No one gets into a river with real parasites, so the swimming and the reeds are done in a tank at Isleworth. Bogart refuses live leeches; one is put on the chest of their breeder, and the rest are rubber. The rapids are partly models.",
+    "place": "Isleworth, London",
+    "at": [
+     -0.33,
+     51.475
+    ],
+    "zoom": 120,
+    "films": [
+     "the-african-queen-1951"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        31.328,
+        1.821
+       ],
+       [
+        32.6,
+        15.6
+       ],
+       [
+        14.0,
+        36.0
+       ],
+       [
+        -0.33,
+        51.475
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1952-03-20",
+    "title": "One Oscar for a drunk with a boat",
+    "text": "Humphrey Bogart, thirty years in the business, wins the only Oscar of his life. The launch is still afloat and carries tourists at Key Largo in Florida. Hepburn wrote a book about the shoot; the subtitle says that she almost lost her mind.",
+    "place": "Los Angeles",
+    "at": [
+     -118.339,
+     34.101
+    ],
+    "zoom": 40,
+    "films": [
+     "the-african-queen-1951",
+     "key-largo-1948"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -0.33,
+        51.475
+       ],
+       [
+        -118.339,
+        34.101
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-shoot-river-kwai",
+  "group": "Shoots",
+  "name": "Filming The Bridge on the River Kwai",
+  "icon": "🌉",
+  "summary": "A French novel, two blacklisted writers, a perfectionist and forty-eight elephants: eight months in the jungle of Ceylon in 1956 and 1957 for one great explosion.",
+  "sides": [
+   {
+    "id": "crew",
+    "name": "The film crew",
+    "color": "#e67700"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1952",
+    "title": "A novel from memory",
+    "text": "Pierre Boulle, who had been a planter in Malaya and a prisoner of the French Vichy forces in Indochina, invents a British colonel too proud to see that he is helping the enemy. He had never seen the bridge. The river in his book is not even the one that was crossed.",
+    "place": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "zoom": 16,
+    "films": [
+     "the-bridge-on-the-river-kwai-1957"
+    ]
+   },
+   {
+    "date": "1955",
+    "title": "Writers without a name",
+    "text": "Sam Spiegel buys the rights. The script is by Carl Foreman and Michael Wilson, two Americans who cannot work at home because of their politics and live in Europe. The Oscar will go to Boulle, who does not write English; it is put right only in 1984.",
+    "place": "London",
+    "at": [
+     -0.1276,
+     51.5072
+    ],
+    "zoom": 40,
+    "films": [
+     "the-bridge-on-the-river-kwai-1957"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        2.3522,
+        48.8566
+       ],
+       [
+        -0.1276,
+        51.5072
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1956-01",
+    "title": "Looking for a river",
+    "text": "David Lean travels to Thailand and finds the real place flat and dull. In Ceylon, a British colony until a few years before, he sees the gorge of the Kelani at Kitulgala. There is a rest house, too.",
+    "place": "Kitulgala",
+    "at": [
+     80.408,
+     6.989
+    ],
+    "zoom": 40,
+    "films": [
+     "the-bridge-on-the-river-kwai-1957"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -0.1276,
+        51.5072
+       ],
+       [
+        32.5,
+        30.0
+       ],
+       [
+        67.0,
+        24.9
+       ],
+       [
+        100.5,
+        13.75
+       ],
+       [
+        80.408,
+        6.989
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1956-04",
+    "title": "Building the bridge",
+    "text": "A Danish engineering firm plans it, some five hundred workers and dozens of elephants put it up. It is 130 metres long and 27 high, all of timber, and cost a large part of the budget. The elephants take a bath every four hours, whether the crew likes it or not.",
+    "place": "Kitulgala",
+    "at": [
+     80.408,
+     6.989
+    ],
+    "zoom": 120,
+    "films": [
+     "the-bridge-on-the-river-kwai-1957"
+    ]
+   },
+   {
+    "date": "1956-11",
+    "title": "The camp",
+    "text": "Shooting starts at a quarry near Mahara outside Colombo, where the prison camp stands. The thin prisoners are partly Ceylonese in make-up, for there are not enough Europeans. The men whistle an old march whose real words are too rude to be sung.",
+    "place": "Mahara, Colombo",
+    "at": [
+     79.93,
+     7.01
+    ],
+    "zoom": 120,
+    "films": [
+     "the-bridge-on-the-river-kwai-1957"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        80.408,
+        6.989
+       ],
+       [
+        79.93,
+        7.01
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1956-12",
+    "title": "A quarrel in the heat",
+    "text": "Alec Guinness wants to give the colonel some humour, and Lean wants him to be a bore. They fight almost every day. Guinness thinks of his son, ill with polio, for the stiff walk out of the punishment hut, and it becomes the best thing he ever did.",
+    "place": "Mahara, Colombo",
+    "at": [
+     79.93,
+     7.01
+    ],
+    "zoom": 120,
+    "films": [
+     "the-bridge-on-the-river-kwai-1957"
+    ]
+   },
+   {
+    "date": "1957-02",
+    "title": "Waterfalls and leeches",
+    "text": "The commandos led by William Holden march through forests in the south-west of the island. An assistant director is killed in a car accident on the winding road, and others are hurt. Lean almost drowns when a current pulls him under.",
+    "place": "Hill country, Ceylon",
+    "at": [
+     80.55,
+     6.95
+    ],
+    "zoom": 40,
+    "films": [
+     "the-bridge-on-the-river-kwai-1957"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        79.93,
+        7.01
+       ],
+       [
+        80.55,
+        6.95
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1957-03-11",
+    "title": "The engine comes too early",
+    "text": "A train bought from an Indian maharaja's line steams on to the bridge, but one cameraman has not given his sign that he is safe. Lean does not press the button, and the train runs on into a generator. Everything has to be lifted back overnight.",
+    "place": "Kitulgala",
+    "at": [
+     80.408,
+     6.989
+    ],
+    "zoom": 120,
+    "films": [
+     "the-bridge-on-the-river-kwai-1957"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        80.55,
+        6.95
+       ],
+       [
+        80.408,
+        6.989
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1957-03-12",
+    "title": "One take",
+    "text": "This time all the lamps are lit. The bridge folds, the engine falls, the government's guests applaud. The films are sent home on different planes, and a box lies forgotten in the sun at Cairo airport for a week without harm.",
+    "place": "Kitulgala",
+    "at": [
+     80.408,
+     6.989
+    ],
+    "zoom": 120,
+    "films": [
+     "the-bridge-on-the-river-kwai-1957"
+    ]
+   },
+   {
+    "date": "1958-03-26",
+    "title": "Seven Oscars",
+    "text": "The film is the most successful of its year and wins seven Oscars, among them those for best picture, for Lean and for Guinness. In Thailand visitors ask to see a river Kwai, and one is given the name. Lean starts to look for a desert.",
+    "place": "Los Angeles",
+    "at": [
+     -118.329,
+     34.102
+    ],
+    "zoom": 40,
+    "films": [
+     "the-bridge-on-the-river-kwai-1957",
+     "lawrence-of-arabia-1962"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        80.408,
+        6.989
+       ],
+       [
+        32.5,
+        30.0
+       ],
+       [
+        -0.1,
+        51.5
+       ],
+       [
+        -118.329,
+        34.102
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-shoot-cleopatra",
+  "group": "Shoots",
+  "name": "Filming Cleopatra",
+  "icon": "🐍",
+  "summary": "The most expensive film of its time took three years, two countries, two directors and four husbands in the newspapers, and almost closed Twentieth Century Fox.",
+  "sides": [
+   {
+    "id": "crew",
+    "name": "The film crew",
+    "color": "#e67700"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1959-10",
+    "title": "A million dollars",
+    "text": "Twentieth Century Fox wants to dust off an old silent script for two million dollars. Elizabeth Taylor asks for one million as a joke and is given it, the largest fee ever paid. The producer Walter Wanger prepares sets on the backlot in Los Angeles.",
+    "place": "Los Angeles",
+    "at": [
+     -118.413,
+     34.052
+    ],
+    "zoom": 16,
+    "films": [
+     "cleopatra-1963"
+    ]
+   },
+   {
+    "date": "1960-09",
+    "title": "Alexandria on the Thames",
+    "text": "Because of a British subsidy eight acres of Egyptian palace are built at Pinewood. It rains, palm trees are flown in from Nice for fresh leaves, and breath smokes in the cold desert air. Taylor falls ill, and the insurers grow nervous.",
+    "place": "Pinewood Studios",
+    "at": [
+     -0.5347,
+     51.5486
+    ],
+    "zoom": 120,
+    "films": [
+     "cleopatra-1963"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -118.413,
+        34.052
+       ],
+       [
+        -0.5347,
+        51.5486
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1961-01",
+    "title": "Sixteen months, ten minutes",
+    "text": "The director Rouben Mamoulian gives up. There are about ten usable minutes for seven million dollars. Joseph L. Mankiewicz takes over and throws all of it away.",
+    "place": "Pinewood Studios",
+    "at": [
+     -0.5347,
+     51.5486
+    ],
+    "zoom": 120,
+    "films": [
+     "cleopatra-1963"
+    ]
+   },
+   {
+    "date": "1961-03-04",
+    "title": "The queen nearly dies",
+    "text": "Taylor is taken from the Dorchester Hotel with pneumonia, and surgeons cut open her windpipe; some papers print that she is dead. The scar can be seen in the film. The set at Pinewood is pulled down and partly used for a comedy.",
+    "place": "London",
+    "at": [
+     -0.154,
+     51.508
+    ],
+    "zoom": 120,
+    "films": [
+     "cleopatra-1963"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -0.5347,
+        51.5486
+       ],
+       [
+        -0.154,
+        51.508
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1961-09",
+    "title": "Everything again in Rome",
+    "text": "At Cinecittà a Forum is built that is larger than the real one, because the real one did not look impressive enough. Mankiewicz writes by night and directs by day, with injections to keep him going. Costumes, swords and lunch boxes vanish by the hundred.",
+    "place": "Cinecittà, Rome",
+    "at": [
+     12.5742,
+     41.8514
+    ],
+    "zoom": 120,
+    "films": [
+     "cleopatra-1963"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -0.154,
+        51.508
+       ],
+       [
+        12.5742,
+        41.8514
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1961-10",
+    "title": "Alexandria on a private beach",
+    "text": "At Torre Astura near Anzio the palace of the Ptolemies rises on a beach rented from a prince. Mines left from the war have to be cleared first. NATO guns practise next door and spoil the sound.",
+    "place": "Torre Astura",
+    "at": [
+     12.765,
+     41.408
+    ],
+    "zoom": 40,
+    "films": [
+     "cleopatra-1963"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        12.5742,
+        41.8514
+       ],
+       [
+        12.765,
+        41.408
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1962-01-22",
+    "title": "Antony meets Cleopatra",
+    "text": "Richard Burton comes to the set with a hangover, and she holds his coffee cup for him. Within weeks the affair of the two married stars is on every front page. A Vatican newspaper speaks of erotic vagrancy.",
+    "place": "Cinecittà, Rome",
+    "at": [
+     12.5742,
+     41.8514
+    ],
+    "zoom": 120,
+    "films": [
+     "cleopatra-1963"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        12.765,
+        41.408
+       ],
+       [
+        12.5742,
+        41.8514
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1962-05",
+    "title": "The entry into Rome",
+    "text": "Six thousand extras, dancers with smoke and doves, and a sphinx drawn by three hundred men pass under the arch. The crowd is supposed to call for Cleopatra and calls for Liz instead. A first try in the autumn had been given up for lack of sun.",
+    "place": "Cinecittà, Rome",
+    "at": [
+     12.5742,
+     41.8514
+    ],
+    "zoom": 120,
+    "films": [
+     "cleopatra-1963"
+    ]
+   },
+   {
+    "date": "1962-06",
+    "title": "Actium at Ischia",
+    "text": "The sea battle is fought off the island of Ischia with real galleys. The famous photographs of Taylor and Burton kissing on a boat are taken here from the rocks. The studio in America has a new boss coming, and the money is stopped.",
+    "place": "Ischia",
+    "at": [
+     13.95,
+     40.73
+    ],
+    "zoom": 40,
+    "films": [
+     "cleopatra-1963"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        12.5742,
+        41.8514
+       ],
+       [
+        12.5,
+        41.3
+       ],
+       [
+        13.95,
+        40.73
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1962-07",
+    "title": "The barge comes to Egypt",
+    "text": "Taylor had been refused a visa because she supported Israel, and now is allowed after all. The last scenes with her are done on the golden barge. The battlefields wait near Alexandria, with soldiers of the Egyptian army.",
+    "place": "Alexandria, Egypt",
+    "at": [
+     29.75,
+     31.1
+    ],
+    "zoom": 40,
+    "films": [
+     "cleopatra-1963"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        13.95,
+        40.73
+       ],
+       [
+        16.0,
+        36.5
+       ],
+       [
+        29.75,
+        31.1
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1963-03",
+    "title": "Pharsalus once more",
+    "text": "Darryl Zanuck, back in power, dismisses Mankiewicz, finds the film without battles and calls him back. They shoot some more in the hot dust of Almería. A six-hour version in two parts is refused.",
+    "place": "Almería, Spain",
+    "at": [
+     -2.4637,
+     36.834
+    ],
+    "zoom": 40,
+    "films": [
+     "cleopatra-1963"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        29.75,
+        31.1
+       ],
+       [
+        -2.4637,
+        36.834
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1963-06-12",
+    "title": "Four hours",
+    "text": "Ten thousand people stand outside the Rivoli in New York. The film earns more than any other of the year and still loses money, having cost 44 million dollars. Fox sells its backlot, which is now the district of Century City. Taylor says that she felt sick when she saw it.",
+    "place": "New York City",
+    "at": [
+     -73.985,
+     40.761
+    ],
+    "zoom": 40,
+    "films": [
+     "cleopatra-1963"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -2.4637,
+        36.834
+       ],
+       [
+        -73.985,
+        40.761
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-shoot-lawrence",
+  "group": "Shoots",
+  "name": "Filming Lawrence of Arabia",
+  "icon": "🐪",
+  "summary": "Two years in Jordan, Spain, Morocco and England: David Lean's crew lived in the desert without water, crossed the Mediterranean and built Aqaba on a Spanish beach.",
+  "sides": [
+   {
+    "id": "crew",
+    "name": "The film crew",
+    "color": "#e67700"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1960-11",
+    "title": "Permission from a king",
+    "text": "The producer Sam Spiegel meets young King Hussein in Amman; the grandfather of the king had ridden with Lawrence. The army's Bedouin and camels may take part, for a price. David Lean drives through the south of the country and hardly wants to leave.",
+    "place": "Amman",
+    "at": [
+     35.9284,
+     31.9454
+    ],
+    "zoom": 40,
+    "films": [
+     "lawrence-of-arabia-1962"
+    ]
+   },
+   {
+    "date": "1961-05-15",
+    "title": "The first shot",
+    "text": "At Jebel Tubeiq near the Saudi border, 240 kilometres from the nearest water, the crew films Lawrence and his guide on their camels. Every drop comes by lorry. Peter O'Toole pads his saddle with foam rubber from Beirut, and the Bedouin soon do the same.",
+    "place": "Jebel Tubeiq",
+    "at": [
+     37.3,
+     29.3
+    ],
+    "zoom": 40,
+    "films": [
+     "lawrence-of-arabia-1962"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        35.9284,
+        31.9454
+       ],
+       [
+        37.3,
+        29.3
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1961-06",
+    "title": "A mirage",
+    "text": "On the white mud flat of Al Jafr Omar Sharif rides out of shimmering air until he fills the screen. The cameraman Freddie Young has brought a special long lens for it. A single line painted in the dust leads the eye without being noticed.",
+    "place": "Al Jafr",
+    "at": [
+     36.2,
+     30.3
+    ],
+    "zoom": 40,
+    "films": [
+     "lawrence-of-arabia-1962"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        37.3,
+        29.3
+       ],
+       [
+        36.2,
+        30.3
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1961-07",
+    "title": "Wadi Rum",
+    "text": "The company camps among cliffs that Lawrence himself had called vast and echoing. When a line of camels leaves a wrong footprint in the sand, brooms and hours are needed. Lean is so happy that Spiegel fears he will never come home.",
+    "place": "Wadi Rum",
+    "at": [
+     35.4197,
+     29.5765
+    ],
+    "zoom": 40,
+    "films": [
+     "lawrence-of-arabia-1962"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        36.2,
+        30.3
+       ],
+       [
+        35.4197,
+        29.5765
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1961-09",
+    "title": "Out of the desert",
+    "text": "After five months Spiegel stops the Jordanian shoot; the costs are high and half the crew is ill. Lean, in his caravan, has to be talked into going. The script for the second half is still being written by Robert Bolt.",
+    "place": "Aqaba",
+    "at": [
+     35.0063,
+     29.5321
+    ],
+    "zoom": 40,
+    "films": [
+     "lawrence-of-arabia-1962"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        35.4197,
+        29.5765
+       ],
+       [
+        35.0063,
+        29.5321
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1961-12",
+    "title": "Seville is Cairo",
+    "text": "The headquarters is the Plaza de España, the officers' club a former palace, the town hall of Damascus the old casino of the exhibition. O'Toole and Sharif learn about Spanish nights. The arrival of a boy in rags at the bar takes days.",
+    "place": "Seville",
+    "at": [
+     -5.9869,
+     37.3772
+    ],
+    "zoom": 120,
+    "films": [
+     "lawrence-of-arabia-1962"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        35.0063,
+        29.5321
+       ],
+       [
+        32.5,
+        31.3
+       ],
+       [
+        16.0,
+        36.0
+       ],
+       [
+        -5.6,
+        36.0
+       ],
+       [
+        -5.9869,
+        37.3772
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1962-03",
+    "title": "Aqaba on the beach",
+    "text": "In a dry river bed at Carboneras three hundred false houses and a camp are built, and 450 horses and 150 camels charge past them to the sea in one long shot. The guns that point the wrong way are made of wood.",
+    "place": "Carboneras",
+    "at": [
+     -1.896,
+     36.997
+    ],
+    "zoom": 40,
+    "films": [
+     "lawrence-of-arabia-1962"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -5.9869,
+        37.3772
+       ],
+       [
+        -1.896,
+        36.997
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1962-04",
+    "title": "A train in the dunes",
+    "text": "At Cabo de Gata two and a half kilometres of track are laid to blow up a train. O'Toole walks along the roof of the carriage against the sun. The sand has been planted so well with grass since then that the dunes are hard to find.",
+    "place": "Cabo de Gata",
+    "at": [
+     -2.19,
+     36.74
+    ],
+    "zoom": 40,
+    "films": [
+     "lawrence-of-arabia-1962"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -1.896,
+        36.997
+       ],
+       [
+        -2.19,
+        36.74
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1962-07",
+    "title": "Blood near Ouarzazate",
+    "text": "The massacre of Tafas is filmed in Morocco with soldiers of the king's army, who are unwilling in the heat and shoot, it is said, near the crew. It is the last large scene. The unit has worked in four countries.",
+    "place": "Ouarzazate",
+    "at": [
+     -6.8936,
+     30.9189
+    ],
+    "zoom": 40,
+    "films": [
+     "lawrence-of-arabia-1962"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -2.19,
+        36.74
+       ],
+       [
+        -5.6,
+        35.9
+       ],
+       [
+        -6.8936,
+        30.9189
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1962-09",
+    "title": "A motorcycle in Surrey",
+    "text": "Lawrence's death on his motorcycle, the first scene of the film, is among the last to be made, on a road at Chobham. O'Toole rides on a trailer, and the coupling breaks. A piece of rope saves him.",
+    "place": "Chobham, Surrey",
+    "at": [
+     -0.604,
+     51.348
+    ],
+    "zoom": 120,
+    "films": [
+     "lawrence-of-arabia-1962"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -6.8936,
+        30.9189
+       ],
+       [
+        -0.604,
+        51.348
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1962-12-10",
+    "title": "A queen waits four hours",
+    "text": "The film is finished just in time for the royal premiere in London and lasts 222 minutes, without a single speaking part for a woman. It wins seven Oscars. Steven Spielberg says that it made him want to be a director.",
+    "place": "Leicester Square, London",
+    "at": [
+     -0.13,
+     51.5104
+    ],
+    "zoom": 120,
+    "films": [
+     "lawrence-of-arabia-1962"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -0.604,
+        51.348
+       ],
+       [
+        -0.13,
+        51.5104
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-shoot-doctor-zhivago",
+  "group": "Shoots",
+  "name": "Filming Doctor Zhivago",
+  "icon": "❄️",
+  "summary": "Russia was forbidden, so David Lean built Moscow in a suburb of Madrid, planted daffodils near Soria and waited for snow that did not come. The rest is Finland and wax.",
+  "sides": [
+   {
+    "id": "crew",
+    "name": "The film crew",
+    "color": "#e67700"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1957-11",
+    "title": "A book leaves Russia",
+    "text": "Boris Pasternak's novel is smuggled to Milan and printed there. He wins the Nobel Prize the next year and is forced to refuse it. The producer Carlo Ponti buys the rights and thinks of his wife Sophia Loren as Lara.",
+    "place": "Milan",
+    "at": [
+     9.19,
+     45.4642
+    ],
+    "zoom": 16,
+    "films": [
+     "doctor-zhivago-1965"
+    ]
+   },
+   {
+    "date": "1964-08",
+    "title": "Half a mile of Moscow",
+    "text": "Lean does not get into the Soviet Union and does not want to. In Canillas, on the edge of Madrid, a street with shops, trams, a church and a view of the Kremlin is built over eighteen months. Some neighbours furnish their homes from it afterwards.",
+    "place": "Canillas, Madrid",
+    "at": [
+     -3.64,
+     40.464
+    ],
+    "zoom": 120,
+    "films": [
+     "doctor-zhivago-1965"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        9.19,
+        45.4642
+       ],
+       [
+        -3.64,
+        40.464
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1964-12-28",
+    "title": "The first day",
+    "text": "Shooting begins in cold sun. Omar Sharif has his hair pulled back and his eyes taped to look less Egyptian, and his own son plays Zhivago as a boy. Julie Christie is hardly known.",
+    "place": "Canillas, Madrid",
+    "at": [
+     -3.64,
+     40.464
+    ],
+    "zoom": 120,
+    "films": [
+     "doctor-zhivago-1965"
+    ]
+   },
+   {
+    "date": "1965-01",
+    "title": "The Internationale at night",
+    "text": "For the attack of the dragoons a crowd of Spanish extras sings the hymn of the workers at three in the morning. The police come to see what is going on in Franco's capital. Some people nearby thought that the dictator had fallen, and opened a bottle.",
+    "place": "Canillas, Madrid",
+    "at": [
+     -3.64,
+     40.464
+    ],
+    "zoom": 120,
+    "films": [
+     "doctor-zhivago-1965"
+    ]
+   },
+   {
+    "date": "1965-02",
+    "title": "No snow in Soria",
+    "text": "The highest and coldest province of Spain has its mildest winter for fifty years. Marble dust from a quarry is spread over the fields with white plastic below. Lorries bring a little real snow from the mountains.",
+    "place": "Soria",
+    "at": [
+     -2.464,
+     41.764
+    ],
+    "zoom": 40,
+    "films": [
+     "doctor-zhivago-1965"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -3.64,
+        40.464
+       ],
+       [
+        -2.464,
+        41.764
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1965-03",
+    "title": "A palace of ice",
+    "text": "The house at Varykino stands near Candilichera. Its frozen rooms are made with hot wax, thrown on in the right second and cooled with water, then sprinkled with mica. The actors sweat in furs.",
+    "place": "Candilichera",
+    "at": [
+     -2.2,
+     41.72
+    ],
+    "zoom": 120,
+    "films": [
+     "doctor-zhivago-1965"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -2.464,
+        41.764
+       ],
+       [
+        -2.2,
+        41.72
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1965-03",
+    "title": "Finland, near the border",
+    "text": "Real cold is found at Joensuu, a short way from the Soviet Union. The partisans ride over a frozen lake, and refugees push through a snowstorm. A train goes through snow by night, with sparks.",
+    "place": "Joensuu, Finland",
+    "at": [
+     29.7636,
+     62.601
+    ],
+    "zoom": 40,
+    "films": [
+     "doctor-zhivago-1965"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -2.2,
+        41.72
+       ],
+       [
+        29.7636,
+        62.601
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1965-05",
+    "title": "Four thousand daffodils",
+    "text": "For the spring after the terrible winter thousands of bulbs from the Netherlands have been planted near Soria. The mild weather brings them out too soon, so they are dug up, kept in a cool store and planted again.",
+    "place": "Soria",
+    "at": [
+     -2.464,
+     41.764
+    ],
+    "zoom": 40,
+    "films": [
+     "doctor-zhivago-1965"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        29.7636,
+        62.601
+       ],
+       [
+        -2.464,
+        41.764
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1965-06",
+    "title": "A dam on the Duero",
+    "text": "The story's frame, in which a general looks for a lost girl, ends at a huge dam with a rainbow. It is the Aldeadávila dam on the border with Portugal. The rainbow happened to be there.",
+    "place": "Aldeadávila de la Ribera",
+    "at": [
+     -6.685,
+     41.212
+    ],
+    "zoom": 40,
+    "films": [
+     "doctor-zhivago-1965"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -2.464,
+        41.764
+       ],
+       [
+        -6.685,
+        41.212
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1965-12-22",
+    "title": "Cold critics, warm cinemas",
+    "text": "The film opens in New York. The reviews are so bad that Lean says he will never make another. Then the tune with the balalaikas does its work, and it becomes one of the most successful films ever. Russia sees it in 1994.",
+    "place": "New York City",
+    "at": [
+     -73.978,
+     40.76
+    ],
+    "zoom": 40,
+    "films": [
+     "doctor-zhivago-1965"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -6.685,
+        41.212
+       ],
+       [
+        -73.978,
+        40.76
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-shoot-leone",
+  "group": "Shoots",
+  "name": "Sergio Leone's Spanish West",
+  "icon": "🌵",
+  "summary": "Four westerns in five years: from a cheap copy of a samurai film near Madrid to a harmonica in Monument Valley, across the plains and deserts of Spain.",
+  "sides": [
+   {
+    "id": "crew",
+    "name": "The film crew",
+    "color": "#e67700"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1963",
+    "title": "A samurai at the cinema",
+    "text": "In Rome Sergio Leone sees Kurosawa's Yojimbo and at once wants to turn it into a western. He forgets to ask for the rights, and will pay dearly. An American television actor named Clint Eastwood comes for 15,000 dollars and brings his own black jeans.",
+    "place": "Rome",
+    "at": [
+     12.4964,
+     41.9028
+    ],
+    "zoom": 16,
+    "films": [
+     "yojimbo-1961",
+     "a-fistful-of-dollars-1964"
+    ]
+   },
+   {
+    "date": "1964-04",
+    "title": "San Miguel",
+    "text": "A Fistful of Dollars is made in a run-down western street at Hoyo de Manzanares, north of Madrid, built for a film about Zorro. The director speaks no English and Eastwood no Italian. Leone plays every part for him, with the hat.",
+    "place": "Hoyo de Manzanares",
+    "at": [
+     -3.906,
+     40.63
+    ],
+    "zoom": 120,
+    "films": [
+     "a-fistful-of-dollars-1964"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        12.4964,
+        41.9028
+       ],
+       [
+        -3.906,
+        40.63
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1964-05",
+    "title": "Down to the desert",
+    "text": "The outdoor scenes are found near Almería, where rivers have no water and villages no paint. At San José and Los Albaricoques the farmhouses are white cubes. The next film will use the threshing floor for its last duel.",
+    "place": "Los Albaricoques",
+    "at": [
+     -2.12,
+     36.85
+    ],
+    "zoom": 40,
+    "films": [
+     "a-fistful-of-dollars-1964",
+     "for-a-few-dollars-more-1965"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -3.906,
+        40.63
+       ],
+       [
+        -2.12,
+        36.85
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1965-05",
+    "title": "El Paso gets a bank",
+    "text": "For the second film there is money for a real town in the desert of Tabernas, with a bank like a fortress. Lee Van Cleef had given up acting and was painting pictures when the offer came. The bad men are partly Spanish Gypsies.",
+    "place": "Tabernas",
+    "at": [
+     -2.436,
+     37.027
+    ],
+    "zoom": 40,
+    "films": [
+     "for-a-few-dollars-more-1965"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -2.12,
+        36.85
+       ],
+       [
+        -2.436,
+        37.027
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1966-06",
+    "title": "The bridge goes up too soon",
+    "text": "On the river Arlanza near Burgos hundreds of Spanish soldiers fight the American Civil War. A misunderstood word sends the bridge into the air with no camera running. The captain who had pressed the button is ashamed, and his men build it again.",
+    "place": "Hortigüela, Burgos",
+    "at": [
+     -3.43,
+     42.04
+    ],
+    "zoom": 40,
+    "films": [
+     "the-good-the-bad-and-the-ugly-1966"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -2.436,
+        37.027
+       ],
+       [
+        -3.43,
+        42.04
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1966-07",
+    "title": "The ecstasy of gold",
+    "text": "Two hundred and fifty soldiers need two days for a cemetery of some five thousand graves. Eli Wallach runs round and round in it while the camera spins, and nobody has told the dog that crosses his path. The music is written before the scene, which was rare.",
+    "place": "Sad Hill Cemetery",
+    "at": [
+     -3.4086,
+     41.9903
+    ],
+    "zoom": 120,
+    "films": [
+     "the-good-the-bad-and-the-ugly-1966"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -3.43,
+        42.04
+       ],
+       [
+        -3.4086,
+        41.9903
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1968-04",
+    "title": "Three men wait for a train",
+    "text": "Near La Calahorra, below the Sierra Nevada, Leone lets a windmill squeak for minutes. He had wanted his three old heroes to be shot here in the first scene, but Eastwood declined. One of the gunmen takes his own life during the shoot.",
+    "place": "La Calahorra",
+    "at": [
+     -3.057,
+     37.199
+    ],
+    "zoom": 40,
+    "films": [
+     "once-upon-a-time-in-the-west-1968"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -3.4086,
+        41.9903
+       ],
+       [
+        -3.057,
+        37.199
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1968-05",
+    "title": "A farm at Tabernas",
+    "text": "The red earth around the house of the McBains was brought to match Monument Valley. Henry Fonda arrives with a moustache and brown contact lenses and is told to take them off: Leone wants the blue eyes of a good man when he shoots a child.",
+    "place": "Tabernas",
+    "at": [
+     -2.4,
+     37.05
+    ],
+    "zoom": 40,
+    "films": [
+     "once-upon-a-time-in-the-west-1968"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -3.057,
+        37.199
+       ],
+       [
+        -2.4,
+        37.05
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1968-07",
+    "title": "John Ford's valley",
+    "text": "For a few days the crew works in the real place, where the carriage of Claudia Cardinale rolls between the buttes. The arch of the hanged man is built in brick not far away, near Mexican Hat, and still stands in pieces. The boy from Rome has arrived.",
+    "place": "Monument Valley",
+    "at": [
+     -110.0985,
+     36.983
+    ],
+    "zoom": 40,
+    "films": [
+     "once-upon-a-time-in-the-west-1968"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -2.4,
+        37.05
+       ],
+       [
+        -110.0985,
+        36.983
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1968-12-21",
+    "title": "Rome does not understand",
+    "text": "Italy finds the film slow; in America it is cut and fails. In Paris it runs for years, and young people buy long coats. Directors from Scorsese to Tarantino will call it a school.",
+    "place": "Rome",
+    "at": [
+     12.4964,
+     41.9028
+    ],
+    "zoom": 40,
+    "films": [
+     "once-upon-a-time-in-the-west-1968"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -110.0985,
+        36.983
+       ],
+       [
+        12.4964,
+        41.9028
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-shoot-aguirre",
+  "group": "Shoots",
+  "name": "Filming Aguirre, the Wrath of God",
+  "icon": "🐒",
+  "summary": "Five weeks on rafts in Peru in 1972 with a stolen camera, one madman in front of it and another behind it. Werner Herzog's first journey into the jungle.",
+  "sides": [
+   {
+    "id": "crew",
+    "name": "The film crew",
+    "color": "#e67700"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1971",
+    "title": "A script on a football bus",
+    "text": "Werner Herzog reads half a page about the conquistador Lope de Aguirre and writes the script in two and a half days, mostly on a bus full of drunken football players. One of them is sick over some pages, which he throws out of the window. The whole film may cost 370,000 dollars.",
+    "place": "Munich",
+    "at": [
+     11.582,
+     48.1351
+    ],
+    "zoom": 16,
+    "films": [
+     "aguirre-the-wrath-of-god-1972"
+    ]
+   },
+   {
+    "date": "1972-01",
+    "title": "Klaus Kinski says yes",
+    "text": "The actor has just broken off a tour as a raving Jesus. At night he rings Herzog, who needs a while to understand that the screams mean enthusiasm. The company of actors and monkeys flies to Lima, the camera, borrowed for ever from a Munich film school, with it.",
+    "place": "Lima",
+    "at": [
+     -77.0428,
+     -12.0464
+    ],
+    "zoom": 40,
+    "films": [
+     "aguirre-the-wrath-of-god-1972"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        11.582,
+        48.1351
+       ],
+       [
+        -77.0428,
+        -12.0464
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1972-01",
+    "title": "A stairway in the clouds",
+    "text": "For the first shot some 450 people, pigs, llamas and a cannon come down the steep steps of Huayna Picchu above Machu Picchu. The morning is foggy; then the clouds part for a few minutes. Kinski wants a close-up, and Herzog wants the mountain.",
+    "place": "Huayna Picchu",
+    "at": [
+     -72.547,
+     -13.156
+    ],
+    "zoom": 40,
+    "films": [
+     "aguirre-the-wrath-of-god-1972"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -77.0428,
+        -12.0464
+       ],
+       [
+        -72.547,
+        -13.156
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1972-01",
+    "title": "The gorge of the Urubamba",
+    "text": "The rafts, built by local people, are the real thing, and so are the rapids. The actors are tied on with cords that the film does not show. A raft caught in an eddy goes round and round, and gets into the story.",
+    "place": "Urubamba river",
+    "at": [
+     -72.65,
+     -12.9
+    ],
+    "zoom": 40,
+    "films": [
+     "aguirre-the-wrath-of-god-1972"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -72.547,
+        -13.156
+       ],
+       [
+        -72.65,
+        -12.9
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1972-02",
+    "title": "The Huallaga",
+    "text": "The crew lives on rafts that float a bend behind the one being filmed. Food is short, and Herzog sells his boots and his watch for fish. When the river rises by metres and floods the camp, he writes the flood into the film.",
+    "place": "Huallaga river",
+    "at": [
+     -76.35,
+     -6.4
+    ],
+    "zoom": 40,
+    "films": [
+     "aguirre-the-wrath-of-god-1972"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -72.65,
+        -12.9
+       ],
+       [
+        -76.35,
+        -6.4
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1972-02",
+    "title": "The gun",
+    "text": "Kinski, disturbed by the noise of a hut, fires into it and takes off the tip of an extra's finger. When he starts to leave the shoot for good, Herzog tells him quietly that he has a rifle with nine bullets, eight for him and one for himself. They finish the film.",
+    "place": "Huallaga river",
+    "at": [
+     -76.05,
+     -5.6
+    ],
+    "zoom": 40,
+    "films": [
+     "aguirre-the-wrath-of-god-1972"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -76.35,
+        -6.4
+       ],
+       [
+        -76.05,
+        -5.6
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1972-03",
+    "title": "Four hundred monkeys",
+    "text": "On the Nanay near Iquitos a raft drifts with dead men and the last conqueror, who will found a new race with his daughter. The monkeys have been sold twice by the dealer, and Herzog frees them at the airport by saying that he is a vet and has to vaccinate them.",
+    "place": "Nanay river, Iquitos",
+    "at": [
+     -73.35,
+     -3.77
+    ],
+    "zoom": 40,
+    "films": [
+     "aguirre-the-wrath-of-god-1972"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -76.05,
+        -5.6
+       ],
+       [
+        -75.6,
+        -5.0
+       ],
+       [
+        -74.0,
+        -4.4
+       ],
+       [
+        -73.35,
+        -3.77
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1972-12-29",
+    "title": "A cult begins in Paris",
+    "text": "German television shows the film on the same day as the cinemas, and few buy a ticket. In Paris it runs for more than a year. Francis Ford Coppola says that it has influenced Apocalypse Now.",
+    "place": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "zoom": 40,
+    "films": [
+     "aguirre-the-wrath-of-god-1972",
+     "apocalypse-now-1979"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -73.35,
+        -3.77
+       ],
+       [
+        2.3522,
+        48.8566
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ }
+]

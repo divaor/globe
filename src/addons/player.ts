@@ -76,12 +76,17 @@ export class AddonPlayer {
 
   get busy() { return !!this.quiz || !!this.tour; }
 
-  /** The map centres below the card. */
+  /** The map centres below the card and, on a phone, above the dock and its chips (v0.101.0), as in the app's own
+   *  lessons; Time travel's bars set the bottom themselves. */
   private inset() {
     const v = this.p.app.renderer.view;
     if (!this.busy || this.card.hidden) return;
     const r = this.card.getBoundingClientRect();
     v.insetTop = r.height ? Math.round(r.bottom + 8) : 0;
+    if (!this.p.app.mode) {
+      const tops = matchMedia('(max-width: 720px)').matches ? ['.dock', '.chips', '.legend'].map((x) => document.querySelector<HTMLElement>(x)?.getBoundingClientRect()).filter((b): b is DOMRect => !!b && b.height > 0).map((b) => b.top) : [];
+      v.insetBottom = tops.length ? Math.max(0, Math.round(window.innerHeight - Math.min(...tops) + 6)) : 0;
+    }
     this.p.app.renderer.requestRender();
   }
 
@@ -101,6 +106,7 @@ export class AddonPlayer {
     this.card.hidden = true;
     this.card.classList.remove('peek');
     this.p.app.renderer.view.insetTop = 0;
+    if (!this.p.app.mode) this.p.app.renderer.view.insetBottom = 0;
     this.p.view.clear();
     stopClip();
     await this.p.view.end();
@@ -195,6 +201,7 @@ export class AddonPlayer {
     // Map names come back between questions; a tap question hides them.
     if (q.labels) { r.settings.labels = { ...q.labels }; q.labels = null; }
     if (cur.view) await this.p.view.show(q.live, cur.view, { quiz: true, ms: 1400 });
+    else if (cur.clues) { await this.p.view.show(q.live, { world: cur.world }, { quiz: true }); if (this.quiz === q) this.showClues(q); }
     else if (cur.kind === 'tap' && cur.tap) {
       const w = cur.tap.world;
       if (w !== 'earth') {
@@ -263,10 +270,11 @@ export class AddonPlayer {
     add(this.card, h('div', { class: 'quiz-q' }, cur.q));
     if (cur.subject && !cur.q.includes(cur.subject.replace(/^\S+\s/, ''))) add(this.card, h('div', { class: 'quiz-item' }, cur.subject));
     // The quiz's music waits while a question with its own sounds is unanswered (v0.59.0).
-    soundtrack.hold(!q.answered && !!(cur.audio || cur.sounds));
+    soundtrack.hold(!q.answered && !!(cur.audio || cur.sounds || cur.clues?.some((c) => c.audio)));
     for (const el of this.media(q.live, cur.img, cur.audio, !q.answered && q.i >= 0)) this.card.append(el);
     if (cur.quote) add(this.card, h('blockquote', { class: 'addon-quote' }, cur.quote));
     if (cur.text) add(this.card, h('p', { class: 'small' }, cur.text));
+    if (cur.clues) this.renderClues(cur, q.answered);
     if (cur.kind === 'choice' && cur.sounds) this.renderListen(cur, q.answered);
     else if (cur.kind === 'choice') {
       const opts = h('div', { class: 'quiz-opts' });
@@ -296,6 +304,33 @@ export class AddonPlayer {
       actions.append(this.nextBtn());
       this.card.append(actions);
     }
+  }
+
+  /** The clues on show (v0.101.0): the newest in full, the earlier ones small, and a button for another. */
+  private renderClues(cur: RQ, answered: boolean) {
+    const q = this.quiz!, all = cur.clues!, seen = answered ? all.length : cur.seen ?? 1;
+    const list = h('ol', { class: `addon-clues${answered ? ' done' : ''}`, 'data-addon-clues': `${seen}/${all.length}` });
+    all.slice(0, seen).forEach((c, i) => {
+      const newest = !answered && i === seen - 1;
+      const words = answered && c.label && !c.text.includes(c.label) ? `${c.label}${c.text ? ` · ${c.text}` : ''}` : c.text || (c.at ? L('This place on the map', 'Este lugar del mapa') : '');
+      const li = h('li', { class: newest ? 'new' : '' }, h('span', { class: 'addon-clue-n' }, String(i + 1)), h('span', null, words));
+      list.append(li);
+      if (newest) for (const el of this.media(q.live, c.img, c.audio, cur.heard !== seen)) list.append(el);
+    });
+    cur.heard = seen;
+    this.card.append(list);
+    if (answered || seen >= all.length) return;
+    const more = h('button', { type: 'button', class: 'pill sm', 'data-addon-clue': '' }, `🔎 ${L('Another clue ({0} left)', 'Otra pista (quedan {0})', all.length - seen)}`);
+    more.addEventListener('click', () => { if (q.answered) return; cur.seen = seen + 1; stopClip(200); this.render(); this.showClues(q); });
+    this.card.append(h('div', { class: 'tool-actions' }, more));
+  }
+
+  /** The places of the clues on show, on the map: numbered, and with their names once answered. */
+  private showClues(q: QuizRun) {
+    const cur = q.qs[q.i], all = cur.clues ?? [];
+    const pts = all.slice(0, q.answered ? all.length : cur.seen ?? 1).map((c, i) => ({ at: c.at, label: q.answered && c.label ? `${i + 1}. ${c.label}` : String(i + 1) })).filter((p): p is { at: LonLat; label: string } => !!p.at);
+    // Once the card has its new height, so the places fit in what it leaves free.
+    requestAnimationFrame(() => { if (this.quiz !== q || q.qs[q.i] !== cur) return; this.inset(); void this.p.view.clues(q.live, cur.world ?? 'earth', pts, { route: cur.route }); });
   }
 
   /** A listening question (v0.59.0): each answer is a sound with its own player, named A, B, C… until answered. */
@@ -356,6 +391,7 @@ export class AddonPlayer {
     q.fb = { ok, text };
     stopClip(300);
     if (cur.after) void this.p.view.show(q.live, cur.after, { ms: 1400 });
+    else if (cur.clues) this.showClues(q);
     this.render();
   }
 
@@ -365,7 +401,8 @@ export class AddonPlayer {
     const cur = q.qs[q.i];
     cur.given = o;
     const ok = o === cur.answer;
-    this.scored(ok, ok ? L('Correct!', '¡Correcto!') : L('It is: {0}.', 'Es: {0}.', cur.answer));
+    const n = cur.clues?.length ?? 0;
+    this.scored(ok, ok ? `${L('Correct!', '¡Correcto!')}${n ? ` ${L('With {0} of {1} clues.', 'Con {0} de {1} pistas.', cur.seen ?? 1, n)}` : ''}` : L('It is: {0}.', 'Es: {0}.', cur.answer));
   }
 
   private answerTap(g: LonLat | null) {
@@ -440,7 +477,7 @@ export class AddonPlayer {
       main = h('button', { type: 'button', class: 'pill primary', 'data-addon-again': '' }, icon(RotateCcw, 16), L('Play again', 'Jugar otra vez'));
       main.addEventListener('click', () => void this.startQuiz(q.live, q.quiz!.id));
     }
-    const rows = q.qs.map((x) => ({ mark: (x.ok ? 'ok' : 'miss') as 'ok' | 'miss', name: x.subject ?? x.q, detail: x.kind === 'choice' ? (x.ok ? x.answer : `${x.answer} · ${L('you said', 'dijiste')}: ${x.given}`) : x.kind === 'tap' ? `${x.tap?.label ?? ''}${x.km != null ? ` · ${L('{0} km away', 'a {0} km', fmtNumber(x.km))}` : ''}` : x.given }));
+    const rows = q.qs.map((x) => ({ mark: (x.ok ? 'ok' : 'miss') as 'ok' | 'miss', name: x.subject ?? x.q, detail: x.kind === 'choice' ? (x.ok ? `${x.answer}${x.clues ? ` · 🔎 ${x.seen ?? 1}/${x.clues.length}` : ''}` : `${x.answer} · ${L('you said', 'dijiste')}: ${x.given}`) : x.kind === 'tap' ? `${x.tap?.label ?? ''}${x.km != null ? ` · ${L('{0} km away', 'a {0} km', fmtNumber(x.km))}` : ''}` : x.given }));
     const headline = q.score >= n * 0.9 ? L('Superb! 🏆', '¡Excelente! 🏆') : q.score >= n * 0.6 ? L('Great job! 🌍', '¡Muy bien! 🌍') : L('Keep exploring! 🧭', '¡Sigue explorando! 🧭');
     add(this.card, resultCard({ stars: quizStars(q.score, n), score: `${q.score}`, unit: `/ ${n}`, headline: q.daily ? marks : headline,
       sub: q.daily ? L('A new challenge tomorrow', 'Mañana hay un reto nuevo') : (q as QuizRun & { newBest?: boolean }).newBest ? L('New personal best!', '¡Nuevo récord personal!') : undefined,

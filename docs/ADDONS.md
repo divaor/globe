@@ -509,6 +509,20 @@ Values must all differ. A thing may have an `img` (a small picture on its button
 ```
 `answer` and each of the 1–3 `wrong` are `{ "text": Text, "audio": media }`.
 
+**clues** (v0.101.0): clue by clue. 2–10 clues show one at a time, in their order; the reader answers whenever they know, or taps "Another clue". For "Guess the film by its journey", "Which traveller is this?", "Whose life is this?".
+```json
+{ "type": "clues", "q": "Which film makes this journey?",
+  "clues": [ { "text": "1916: a lieutenant leaves his map room", "at": [31.2357, 30.0444], "label": "Cairo" },
+             { "text": "The guns point the wrong way, to the sea", "at": [35.0063, 29.5321], "label": "Aqaba" },
+             { "text": "1918: a council falls apart in the city hall", "place": "damascus" } ],
+  "answer": "Lawrence of Arabia", "wrong": ["Casablanca", "The English Patient", "Theeb"] }
+```
+- A clue needs at least one of `text`, `at` or `place`, `img`, `audio`.
+- Clues with a place get numbered pins, joined by a line in their order (`"route": false`: pins only), and the camera keeps them in sight. The pins' names (`label`, or the place's name) show only after the answer; then the whole journey shows, unless the question has an `after`.
+- `world` puts them on another world. The map keeps its own names (countries, cities): don't count on a place staying secret.
+- It counts as one point however many clues were seen; the answer and the result say how many it took ("With 2 of 5 clues").
+- Put the hardest clue first, and don't name the answer in a clue.
+
 ### "Guess the music", "Which constellation is this?", "Which world is this?"
 These are choice questions with a sound or a view:
 ```json

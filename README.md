@@ -177,6 +177,13 @@ A backup made as Atlas Globe still opens.
   - **A tour's quiz** (`quiz`): its last stop offers "Test yourself".
   - **The add-on kit** is built from the repository: `node scripts/addons/kit.mjs` writes the guide, the ids, the schema,
     the standalone checker, the sample and the verified recordings, and zips them.
+- **Add-ons: clue by clue (v0.101.0):** made for the world-cinema pack (`addons/world-cinema`), for any pack.
+  - **Clue-by-clue questions** (`"type": "clues"`): two to ten clues shown one at a time, each with an optional place,
+    picture or sound. The places so far are numbered on the map and joined by a line, so a film, a life or a voyage is
+    guessed from its journey; the answer says how many clues it took and shows the whole route with its names.
+  - **The map between the card and the bar:** on a phone, an add-on's quizzes and tours now centre the map above the
+    dock and its chips too, as the app's own lessons do.
+  - **Pin names stay on the screen:** beside the pin on the side with room, a long one on two lines.
 - **v0.59.1 (a fix from the phone test):** a quiz question's clip that starts by itself now shows as playing. Its
   player was made before it was on the page and stopped listening at the first change, so it showed ▶ and 0:00
   while the clip played, and the first tap paused it; it now keeps listening until the next frame.

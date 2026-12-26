@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 9599,
+ "count": 9602,
  "messages": [
   {
    "en": " (below sea level)",
@@ -2325,8 +2325,8 @@
    "en": "A new challenge tomorrow",
    "es": "Mañana hay un reto nuevo",
    "where": [
-    "src/addons/player.ts:183",
-    "src/addons/player.ts:446",
+    "src/addons/player.ts:189",
+    "src/addons/player.ts:483",
     "src/learn/learn.ts:2428"
    ]
   },
@@ -5810,6 +5810,13 @@
    ]
   },
   {
+   "en": "Another clue ({0} left)",
+   "es": "Otra pista (quedan {0})",
+   "where": [
+    "src/addons/player.ts:323"
+   ]
+  },
+  {
    "en": "Another country",
    "es": "Otro país",
    "where": [
@@ -7570,7 +7577,7 @@
    "en": "Back to the quiz",
    "es": "Volver al concurso",
    "where": [
-    "src/addons/player.ts:215",
+    "src/addons/player.ts:222",
     "src/learn/learn.ts:2096"
    ]
   },
@@ -12389,9 +12396,9 @@
    "en": "Correct!",
    "es": "¡Correcto!",
    "where": [
-    "src/addons/player.ts:368",
-    "src/addons/player.ts:396",
-    "src/addons/player.ts:407"
+    "src/addons/player.ts:405",
+    "src/addons/player.ts:433",
+    "src/addons/player.ts:444"
    ]
   },
   {
@@ -14540,7 +14547,7 @@
    "en": "Done",
    "es": "Hecho",
    "where": [
-    "src/addons/player.ts:174",
+    "src/addons/player.ts:180",
     "src/fill/fill.ts:997",
     "src/fill/states.ts:554",
     "src/learn/learn.ts:587",
@@ -15185,7 +15192,7 @@
    "en": "Earliest",
    "es": "Más antiguo",
    "where": [
-    "src/addons/player.ts:114"
+    "src/addons/player.ts:120"
    ]
   },
   {
@@ -16872,7 +16879,7 @@
    "en": "False",
    "es": "Falso",
    "where": [
-    "src/addons/player.ts:113"
+    "src/addons/player.ts:119"
    ]
   },
   {
@@ -20367,7 +20374,7 @@
    "en": "Great job! 🌍",
    "es": "¡Muy bien! 🌍",
    "where": [
-    "src/addons/player.ts:444",
+    "src/addons/player.ts:481",
     "src/learn/learn.ts:2398"
    ]
   },
@@ -21376,7 +21383,7 @@
    "en": "Hide the text",
    "es": "Ocultar el texto",
    "where": [
-    "src/addons/player.ts:612",
+    "src/addons/player.ts:649",
     "src/learn/learn.ts:3030"
    ]
   },
@@ -25059,7 +25066,7 @@
    "en": "It is: {0}.",
    "es": "Es: {0}.",
    "where": [
-    "src/addons/player.ts:368"
+    "src/addons/player.ts:405"
    ]
   },
   {
@@ -25958,7 +25965,7 @@
    "en": "Keep exploring! 🧭",
    "es": "¡Sigue explorando! 🧭",
    "where": [
-    "src/addons/player.ts:444",
+    "src/addons/player.ts:481",
     "src/learn/learn.ts:2398"
    ]
   },
@@ -26804,7 +26811,7 @@
    "en": "Latest",
    "es": "Más reciente",
    "where": [
-    "src/addons/player.ts:114"
+    "src/addons/player.ts:120"
    ]
   },
   {
@@ -27618,9 +27625,9 @@
    "en": "Listen",
    "es": "Escuchar",
    "where": [
-    "src/addons/player.ts:239",
-    "src/addons/player.ts:240",
-    "src/addons/player.ts:313",
+    "src/addons/player.ts:246",
+    "src/addons/player.ts:247",
+    "src/addons/player.ts:348",
     "src/fill/fill.ts:381",
     "src/ui/audio.ts:203"
    ]
@@ -29128,7 +29135,7 @@
    "en": "Map",
    "es": "Mapa",
    "where": [
-    "src/addons/player.ts:217",
+    "src/addons/player.ts:224",
     "src/compare/compare.ts:342",
     "src/learn/learn.ts:2098",
     "src/play/host.ts:158",
@@ -30658,8 +30665,8 @@
    "en": "More about it",
    "es": "Más sobre esto",
    "where": [
-    "src/addons/player.ts:292",
-    "src/addons/player.ts:624"
+    "src/addons/player.ts:300",
+    "src/addons/player.ts:661"
    ]
   },
   {
@@ -31213,16 +31220,16 @@
    "en": "Music off",
    "es": "Apagar la música",
    "where": [
-    "src/addons/player.ts:225",
-    "src/addons/player.ts:606"
+    "src/addons/player.ts:232",
+    "src/addons/player.ts:643"
    ]
   },
   {
    "en": "Music on",
    "es": "Encender la música",
    "where": [
-    "src/addons/player.ts:225",
-    "src/addons/player.ts:606"
+    "src/addons/player.ts:232",
+    "src/addons/player.ts:643"
    ]
   },
   {
@@ -32264,7 +32271,7 @@
    "en": "New personal best!",
    "es": "¡Nuevo récord personal!",
    "where": [
-    "src/addons/player.ts:446",
+    "src/addons/player.ts:483",
     "src/learn/learn.ts:2409"
    ]
   },
@@ -32308,8 +32315,8 @@
    "en": "Next",
    "es": "Siguiente",
    "where": [
-    "src/addons/player.ts:345",
-    "src/addons/player.ts:588",
+    "src/addons/player.ts:380",
+    "src/addons/player.ts:625",
     "src/deeptime/deeptime.ts:1200",
     "src/fill/fill.ts:560",
     "src/fill/states.ts:327"
@@ -32555,7 +32562,7 @@
    "en": "No answer",
    "es": "Sin respuesta",
    "where": [
-    "src/addons/player.ts:394"
+    "src/addons/player.ts:431"
    ]
   },
   {
@@ -33715,7 +33722,7 @@
    "en": "Not there.",
    "es": "No es ahí.",
    "where": [
-    "src/addons/player.ts:396"
+    "src/addons/player.ts:433"
    ]
   },
   {
@@ -36593,7 +36600,7 @@
    "en": "Pause",
    "es": "Pausa",
    "where": [
-    "src/addons/player.ts:590",
+    "src/addons/player.ts:627",
     "src/learn/learn.ts:3024",
     "src/master/master.ts:920",
     "src/religions/page.ts:175",
@@ -37739,7 +37746,7 @@
    "en": "Play again",
    "es": "Jugar otra vez",
    "where": [
-    "src/addons/player.ts:440",
+    "src/addons/player.ts:477",
     "src/fill/fill.ts:742",
     "src/learn/learn.ts:2402",
     "src/master/master.ts:956",
@@ -38326,7 +38333,7 @@
    "en": "Previous",
    "es": "Anterior",
    "where": [
-    "src/addons/player.ts:587"
+    "src/addons/player.ts:624"
    ]
   },
   {
@@ -38563,7 +38570,7 @@
    "en": "Put them in order of time, earliest first.",
    "es": "Ordénalos en el tiempo, del más antiguo al más reciente.",
    "where": [
-    "src/addons/player.ts:125"
+    "src/addons/player.ts:131"
    ]
   },
   {
@@ -38647,7 +38654,7 @@
    "en": "Question",
    "es": "Pregunta",
    "where": [
-    "src/addons/player.ts:255",
+    "src/addons/player.ts:262",
     "src/learn/learn.ts:2131"
    ]
   },
@@ -38655,7 +38662,7 @@
    "en": "Quiz",
    "es": "Concurso",
    "where": [
-    "src/addons/player.ts:217",
+    "src/addons/player.ts:224",
     "src/learn/learn.ts:369",
     "src/learn/learn.ts:574",
     "src/learn/learn.ts:2098"
@@ -38947,7 +38954,7 @@
    "en": "Read aloud",
    "es": "Leer en voz alta",
    "where": [
-    "src/addons/player.ts:597",
+    "src/addons/player.ts:634",
     "src/city3d/tour.ts:59",
     "src/deeptime/deeptime.ts:1202",
     "src/learn/learn.ts:3039",
@@ -39593,7 +39600,7 @@
    "en": "Result",
    "es": "Resultado",
    "where": [
-    "src/addons/player.ts:429",
+    "src/addons/player.ts:466",
     "src/app/i18n.ts:205",
     "src/app/i18n.ts:321",
     "src/learn/learn.ts:2400",
@@ -41575,7 +41582,7 @@
    "en": "See result",
    "es": "Ver resultado",
    "where": [
-    "src/addons/player.ts:345",
+    "src/addons/player.ts:380",
     "src/learn/learn.ts:2107"
    ]
   },
@@ -41620,7 +41627,7 @@
    "en": "See the map",
    "es": "Ver el mapa",
    "where": [
-    "src/addons/player.ts:215",
+    "src/addons/player.ts:222",
     "src/compare/compare.ts:340",
     "src/learn/learn.ts:2096",
     "src/play/host.ts:156"
@@ -41991,8 +41998,8 @@
    "es": "Compartir",
    "where": [
     "src/addons/panel.ts:253",
-    "src/addons/player.ts:181",
-    "src/addons/player.ts:437",
+    "src/addons/player.ts:187",
+    "src/addons/player.ts:474",
     "src/fill/fill.ts:717",
     "src/fill/fill.ts:743"
    ]
@@ -42439,7 +42446,7 @@
    "en": "Show me",
    "es": "Muéstramelo",
    "where": [
-    "src/addons/player.ts:282",
+    "src/addons/player.ts:290",
     "src/fill/fill.ts:569",
     "src/fill/states.ts:336",
     "src/learn/learn.ts:929",
@@ -42545,7 +42552,7 @@
    "en": "Show the text",
    "es": "Mostrar el texto",
    "where": [
-    "src/addons/player.ts:612",
+    "src/addons/player.ts:649",
     "src/learn/learn.ts:3030"
    ]
   },
@@ -44350,7 +44357,7 @@
    "en": "Start again",
    "es": "Empezar de nuevo",
    "where": [
-    "src/addons/player.ts:590",
+    "src/addons/player.ts:627",
     "src/learn/learn.ts:3024"
    ]
   },
@@ -44661,7 +44668,7 @@
    "en": "Stop reading aloud",
    "es": "Dejar de leer en voz alta",
    "where": [
-    "src/addons/player.ts:597",
+    "src/addons/player.ts:634",
     "src/city3d/tour.ts:59",
     "src/learn/learn.ts:3039",
     "src/modes/stories.ts:1863"
@@ -45120,7 +45127,7 @@
    "en": "Superb! 🏆",
    "es": "¡Excelente! 🏆",
    "where": [
-    "src/addons/player.ts:444"
+    "src/addons/player.ts:481"
    ]
   },
   {
@@ -45792,7 +45799,7 @@
    "en": "Tap the country on the map.",
    "es": "Toca el país en el mapa.",
    "where": [
-    "src/addons/player.ts:284",
+    "src/addons/player.ts:292",
     "src/master/extra.ts:343",
     "src/master/packs.ts:251"
    ]
@@ -45873,7 +45880,7 @@
    "en": "Tap the place on the map.",
    "es": "Toca el lugar en el mapa.",
    "where": [
-    "src/addons/player.ts:284"
+    "src/addons/player.ts:292"
    ]
   },
   {
@@ -46293,7 +46300,7 @@
    "en": "Test yourself",
    "es": "Ponte a prueba",
    "where": [
-    "src/addons/player.ts:631",
+    "src/addons/player.ts:668",
     "src/legacy/legacy.ts:318"
    ]
   },
@@ -51498,7 +51505,7 @@
    "en": "The order: {0}.",
    "es": "El orden: {0}.",
    "where": [
-    "src/addons/player.ts:407"
+    "src/addons/player.ts:444"
    ]
   },
   {
@@ -53568,7 +53575,7 @@
    "en": "This challenge has no questions to ask.",
    "es": "Este reto no tiene preguntas para hacer.",
    "where": [
-    "src/addons/player.ts:155"
+    "src/addons/player.ts:161"
    ]
   },
   {
@@ -53833,6 +53840,13 @@
    ]
   },
   {
+   "en": "This place on the map",
+   "es": "Este lugar del mapa",
+   "where": [
+    "src/addons/player.ts:315"
+   ]
+  },
+  {
    "en": "This place, then",
    "es": "Este lugar, entonces",
    "where": [
@@ -53850,7 +53864,7 @@
    "en": "This quiz has no questions to ask.",
    "es": "Este concurso no tiene preguntas para hacer.",
    "where": [
-    "src/addons/player.ts:140"
+    "src/addons/player.ts:146"
    ]
   },
   {
@@ -55352,7 +55366,7 @@
    "en": "True",
    "es": "Verdadero",
    "where": [
-    "src/addons/player.ts:113"
+    "src/addons/player.ts:119"
    ]
   },
   {
@@ -57646,7 +57660,7 @@
    "en": "What are you hearing?",
    "es": "¿Qué estás oyendo?",
    "where": [
-    "src/addons/player.ts:118",
+    "src/addons/player.ts:124",
     "src/learn/learn.ts:504",
     "src/learn/learn.ts:2000"
    ]
@@ -57812,7 +57826,7 @@
    "en": "What is this?",
    "es": "¿Qué es esto?",
    "where": [
-    "src/addons/player.ts:118",
+    "src/addons/player.ts:124",
     "src/master/packs.ts:77"
    ]
   },
@@ -57878,14 +57892,14 @@
    "en": "What kind is what you are hearing?",
    "es": "¿De qué tipo es lo que estás escuchando?",
    "where": [
-    "src/addons/player.ts:120"
+    "src/addons/player.ts:126"
    ]
   },
   {
    "en": "What kind is “{name}”?",
    "es": "¿De qué tipo es «{name}»?",
    "where": [
-    "src/addons/player.ts:120"
+    "src/addons/player.ts:126"
    ]
   },
   {
@@ -58287,14 +58301,14 @@
    "en": "When is what you are hearing from?",
    "es": "¿De cuándo es lo que estás escuchando?",
    "where": [
-    "src/addons/player.ts:123"
+    "src/addons/player.ts:129"
    ]
   },
   {
    "en": "When is “{name}” from?",
    "es": "¿De cuándo es «{name}»?",
    "where": [
-    "src/addons/player.ts:123"
+    "src/addons/player.ts:129"
    ]
   },
   {
@@ -58978,7 +58992,7 @@
    "en": "Where is “{name}”? Tap it on the map.",
    "es": "¿Dónde está «{name}»? Tócalo en el mapa.",
    "where": [
-    "src/addons/player.ts:124"
+    "src/addons/player.ts:130"
    ]
   },
   {
@@ -59776,7 +59790,7 @@
    "en": "Which country is what you are hearing from?",
    "es": "¿De qué país es lo que estás escuchando?",
    "where": [
-    "src/addons/player.ts:122"
+    "src/addons/player.ts:128"
    ]
   },
   {
@@ -59790,7 +59804,7 @@
    "en": "Which country is “{name}” from?",
    "es": "¿De qué país es «{name}»?",
    "where": [
-    "src/addons/player.ts:122"
+    "src/addons/player.ts:128"
    ]
   },
   {
@@ -59853,7 +59867,7 @@
    "en": "Which era is what you are hearing from?",
    "es": "¿De qué época es lo que estás escuchando?",
    "where": [
-    "src/addons/player.ts:121"
+    "src/addons/player.ts:127"
    ]
   },
   {
@@ -59867,7 +59881,7 @@
    "en": "Which era is “{name}” from?",
    "es": "¿De qué época es «{name}»?",
    "where": [
-    "src/addons/player.ts:121"
+    "src/addons/player.ts:127"
    ]
   },
   {
@@ -59946,7 +59960,7 @@
    "en": "Which has more {fact}?",
    "es": "¿Cuál tiene más {fact}?",
    "where": [
-    "src/addons/player.ts:126"
+    "src/addons/player.ts:132"
    ]
   },
   {
@@ -60144,7 +60158,7 @@
    "en": "Which one is it?",
    "es": "¿Cuál es?",
    "where": [
-    "src/addons/player.ts:118"
+    "src/addons/player.ts:124"
    ]
   },
   {
@@ -60438,7 +60452,7 @@
    "en": "Who made what you are hearing?",
    "es": "¿Quién hizo lo que estás escuchando?",
    "where": [
-    "src/addons/player.ts:119"
+    "src/addons/player.ts:125"
    ]
   },
   {
@@ -60452,7 +60466,7 @@
    "en": "Who made “{name}”?",
    "es": "¿Quién hizo «{name}»?",
    "where": [
-    "src/addons/player.ts:119"
+    "src/addons/player.ts:125"
    ]
   },
   {
@@ -61069,6 +61083,13 @@
    "es": "Con diminutas lentes que él mismo fabricaba, el comerciante de telas Anton van Leeuwenhoek vio «animalitos» en gotas de agua: la primera mirada a la vida unicelular.",
    "where": [
     "src/learn/tours.ts:643"
+   ]
+  },
+  {
+   "en": "With {0} of {1} clues.",
+   "es": "Con {0} de {1} pistas.",
+   "where": [
+    "src/addons/player.ts:405"
    ]
   },
   {
@@ -61766,7 +61787,7 @@
    "en": "You were {0} km away.",
    "es": "Estabas a {0} km.",
    "where": [
-    "src/addons/player.ts:396"
+    "src/addons/player.ts:433"
    ]
   },
   {
@@ -62227,7 +62248,7 @@
    "en": "Done",
    "es": "Terminar",
    "where": [
-    "src/addons/player.ts:432",
+    "src/addons/player.ts:469",
     "src/learn/learn.ts:2404",
     "src/learn/learn.ts:2420",
     "src/seasons/panel.ts:237"
@@ -65495,7 +65516,7 @@
    "en": "Play",
    "es": "Reproducir",
    "where": [
-    "src/addons/player.ts:590",
+    "src/addons/player.ts:627",
     "src/learn/learn.ts:3024",
     "src/religions/panel.ts:136",
     "src/space/around.ts:1263",
@@ -65785,7 +65806,7 @@
    "en": "you said",
    "es": "dijiste",
    "where": [
-    "src/addons/player.ts:443"
+    "src/addons/player.ts:480"
    ]
   },
   {
@@ -66171,7 +66192,7 @@
    "where": [
     "src/addons/cards.ts:18",
     "src/addons/filters.ts:60",
-    "src/addons/player.ts:112",
+    "src/addons/player.ts:118",
     "src/artguide/data.ts:64",
     "src/green/data.ts:140"
    ]
@@ -66980,9 +67001,9 @@
    "en": "{0} km away",
    "es": "a {0} km",
    "where": [
-    "src/addons/player.ts:394",
-    "src/addons/player.ts:396",
-    "src/addons/player.ts:443",
+    "src/addons/player.ts:431",
+    "src/addons/player.ts:433",
+    "src/addons/player.ts:480",
     "src/deeptime/deeptime.ts:676",
     "src/learn/learn.ts:2061"
    ]
@@ -67562,7 +67583,7 @@
    "en": "{0} questions, new every day",
    "es": "{0} preguntas, nuevas cada día",
    "where": [
-    "src/addons/player.ts:174"
+    "src/addons/player.ts:180"
    ]
   },
   {

@@ -200,7 +200,18 @@ export interface SoundChoice { text: Text; audio: MediaRef }
  * Baroque?", "Which one is by Haydn?"). `answer` is the right one, `wrong` the others (1 to 3).
  */
 export interface ListenQuestion extends QuestionBase { type: 'listen'; answer: SoundChoice; wrong: SoundChoice[] }
-export type Question = ChoiceQuestion | TrueFalseQuestion | TapQuestion | YearQuestion | OrderQuestion | ListenQuestion;
+/**
+ * One clue of a clue-by-clue question: words, a picture, a sound and/or a place on the map. The place gets a numbered
+ * pin; its `label` (or the named place's name) shows only after the answer.
+ */
+export interface Clue { text?: Text; at?: LonLat; place?: string; label?: Text; img?: MediaRef; audio?: MediaRef }
+/**
+ * Clue by clue (v0.101.0): 2 to 10 clues shown one at a time, in their order; the reader answers whenever they know
+ * ("Guess the film by its journey"). Clues with a place are joined on the map by a line, a journey drawn as it goes
+ * (`route: false`: pins only). `world`: where the places are (default the quiz's, or the Earth).
+ */
+export interface CluesQuestion extends QuestionBase { type: 'clues'; clues: Clue[]; answer: Text; wrong: Text[]; route?: boolean; world?: WorldId }
+export type Question = ChoiceQuestion | TrueFalseQuestion | TapQuestion | YearQuestion | OrderQuestion | ListenQuestion | CluesQuestion;
 
 /** A quiz in Learn → Quiz (marked Custom): its own questions, questions made from items, or both. */
 export interface Quiz {

@@ -106,6 +106,7 @@ Where the guide says \`node scripts/addons/check.mjs\`, use \`node mundora-check
 
 New in v0.59.0: background \`music\` on quizzes, daily challenges, Fill the map sets and decks; \`"type": "listen"\` questions
 (compare 2–4 sounds); \`group\` headings; a tour's \`quiz\`. Packs that use them need Mundora 0.59.0 or later.
+New in v0.101.0: \`"type": "clues"\` questions (clue by clue, with a journey on the map).
 
 ## How to deliver a pack
 
