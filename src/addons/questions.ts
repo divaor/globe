@@ -14,6 +14,8 @@ export interface RQ {
   options?: string[]; answer?: string;
   /** Listen (v0.59.0): each answer's sound; the answers are named A, B, C… until the question is answered. */
   sounds?: Record<string, MediaRef>;
+  /** Clue by clue (v0.101.0): the clues in order, how many are on show, and where their places are. */
+  clues?: { text: string; at?: LonLat; label: string; img?: MediaRef; audio?: MediaRef }[]; seen?: number; heard?: number; world?: WorldId; route?: boolean;
   /** Tap: where (on which world), how near counts, or a country. */
   tap?: { at?: LonLat; world: WorldId; km: number; country?: string; label: string };
   /** Order: the things in the order shown; `low` and `high` name the ends. */
@@ -108,6 +110,15 @@ function fromQuestion(pack: Pack, x: Question, quiz: Quiz | null, w: Words, rand
     for (const c of all) sounds[w.tr(c.text)] = c.audio;
     const answer = w.tr(l.answer.text);
     return { ...base, kind: 'choice', options: shuffle(Object.keys(sounds), rand), answer, sounds };
+  }
+  if (type === 'clues') {
+    const c = x as Extract<Question, { type: 'clues' }>;
+    const answer = w.tr(c.answer);
+    const clues = c.clues.map((k) => {
+      const pl = k.place ? pack.places?.find((p) => p.id === k.place) : null;
+      return { text: k.text ? w.tr(k.text) : '', at: k.at ?? pl?.at, label: k.label ? w.tr(k.label) : pl ? w.tr(pl.name) : '', img: k.img, audio: k.audio };
+    });
+    return { ...base, kind: 'choice', options: shuffle([answer, ...c.wrong.map((t) => w.tr(t))], rand), answer, clues, seen: 1, route: c.route !== false, world: (c.world ?? quiz?.world ?? 'earth') as WorldId };
   }
   if (type === 'truefalse') {
     const t = x as Extract<Question, { type: 'truefalse' }>;

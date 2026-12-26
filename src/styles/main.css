@@ -2289,6 +2289,11 @@ button.rel-row { cursor: pointer; }
 .fold-body > .sec-title:first-child { margin-top: 4px; }
 @media (prefers-reduced-motion: reduce) { .fold-chev { transition: none; } }
 /* A listening question (v0.59.0): each answer a sound with its player. */
+.addon-clues { list-style: none; margin: var(--sp-2) 0 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.addon-clues > li { display: flex; align-items: flex-start; gap: var(--sp-2); font-size: 0.86em; opacity: 0.8; }
+.addon-clues.done { max-height: 6.4em; overflow-y: auto; }
+.addon-clues > li.new { font-size: 1em; font-weight: 600; opacity: 1; }
+.addon-clue-n { flex: 0 0 auto; min-width: 20px; height: 20px; border-radius: var(--r-pill); display: inline-flex; align-items: center; justify-content: center; font-size: var(--fs-xs); font-weight: 700; background: var(--accent, #4dabf7); color: #fff; }
 .addon-listen { display: flex; flex-direction: column; gap: var(--sp-2); margin-top: var(--sp-2); }
 .addon-listen-row { display: flex; align-items: center; gap: var(--sp-2); }
 .addon-listen-row > .quiz-opt { flex: 0 0 auto; min-width: 44px; justify-content: center; }
