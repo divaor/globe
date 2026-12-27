@@ -31,7 +31,7 @@ export interface City3DDef {
   lat: number; lon: number;
   /** Where a walker stands who goes to a place in the Go to list, and what they look at: plan metres, x east and y
    * north. In a place without one they stand as near its middle as they can. */
-  stands?: Record<string, { at: [number, number]; look: [number, number]; /** how far up from level (radians) */ up?: number }>;
+  stands?: Record<string, { at: [number, number]; look: [number, number]; /** how far up from level (radians) */ up?: number; /** upstairs: how high the floor there is */ floor?: number }>;
   /** Open squares where people walk across and stand about: along the middle from one end to the other, and how far to
    * each side it is clear; `ways`: how one comes in from the streets round it; `school`: where a teacher has his class,
    * under the colonnade. */
@@ -138,6 +138,8 @@ export const CITIES_3D: City3DDef[] = [{
     neptune: { at: [322, 290], look: [345, 262] }, // the yard for exercise
     horrea: { at: [85.1, 128.6], look: [95, 165] }, hortensius: { at: [352, 150], look: [368, 120] }, // their yards
     diana: { at: [38.4, 92], look: [40.1, 99], up: 0.02 }, // the yard: the three arches
+    'diana-top': { at: [50.5, 93.4], look: [52.5, 91.5], up: -0.06, floor: 12.2 }, // the poor room on the top floor, to its window over the street
+    volte: { at: [-211.8, -229.1], look: [-210.7, -231.7], up: 0.42 }, // the room with the painted vault
     bar: { at: [20, 59.4], look: [15.6, 61.3], up: -0.1 }, // before the counter
     epagathiana: { at: [-104.3, 29.7], look: [-115.7, 33.5] }, // its yard
     mithras: { at: [184.5, 184.3], look: [180.6, 191], up: -0.12 }, // between the benches: the seven arches

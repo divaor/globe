@@ -105,6 +105,12 @@ export interface Town {
   houses?: { h?: string; o: XY; f: XY; l: XY; doors?: XY[]; r: number[][] }[];
   /** What can be climbed about the older time (stairs, seats, the tops of high bases): outlines, x east, y north. */
   climb?: XY[][];
+  /** Upstairs, where one can go there (Ostia): the rooms, as in houses, each with its floor's and its ceiling's height; the houses'
+   * floors, with the outlines of the stairs from each to the next (and how high these go) and the two places, on the last steps
+   * and past them, where a way goes on from one floor's map to the next one's; and those maps' file. */
+  upper?: NonNullable<Town['houses']>;
+  floors?: { host: string; ring: XY[]; floors: { h: number; stairs?: [XY[], number][]; up?: [XY, XY] }[] }[];
+  upstairs?: string;
   /** What grows there, of a city that is still growing (its name changes with it). */
   plants?: string;
 }
@@ -336,6 +342,8 @@ export class City3DView {
   /** Where one can walk (walkmap.ts): null until it has loaded, or without its file. */
   walkMap: WalkMap | null = null;
   private walkMapAsked: Promise<void> | null = null;
+  /** The houses with floors to climb to: each with its floors' maps (the ground's is the town's). */
+  private storeys: { ring: XY[]; floors: NonNullable<Town['floors']>[number]['floors']; maps: WalkMap[] }[] = [];
   /** The trees and shrubs (plants.ts): null until they have loaded; until then, or without their file, the simple ones of the
    * town's meshes stand. */
   private plants: Plants | null = null;
@@ -1012,6 +1020,7 @@ export class City3DView {
     // The other time's walls may stand where the walker does: to the nearest place clear of them then.
     const { pos, yaw } = this.walk;
     this.walk.way = []; this.walk.goal = null; this.walk.after = null;
+    if (this.info.view === 'walk' && this.storeyAt([pos.x, pos.z], pos.y)) return;
     if (this.info.view === 'walk' && this.outside(pos.x, pos.z)) { this.stand([pos.x, pos.z], yaw); return; }
     if (this.info.view === 'walk' && this.walkMap?.holds([pos.x, pos.z])) {
       if (!this.walkMap.near(this.time, [pos.x, pos.z], 0.8)) this.stand([pos.x, pos.z], yaw);
@@ -1038,7 +1047,7 @@ export class City3DView {
         // Today's ruins have no roofs: where the map is black, it is of the ground under a floor of marble or a podium.
         if (a === null || (time === 'now' && a < 0.02)) continue;
         s += Math.log2(a + 0.012); n++;
-        seen &&= d < 1 || !!this.walkMap?.clear(time, here, q);
+        seen &&= d < 1 || !!(this.storeyAt(here, pos.y)?.map ?? this.walkMap)?.clear(time, here, q);
         if (seen) open = Math.min(Math.log2(DAYLIGHT) - s / n, 3.6);
       }
       if (n) ev = Math.max(0, open, Math.min((Math.log2(DAYLIGHT) - s / n) * 0.85, 2.8));
@@ -1190,14 +1199,21 @@ export class City3DView {
     this.halt();
     const p = this.def.stands?.[spot.id] ?? this.town?.spots.find((s) => s.id === spot.id)?.stand;
     if (!p) return this.stand([spot.at[0], -spot.at[1]], null);
-    this.stand([p.at[0], -p.at[1]], Math.atan2(p.at[0] - p.look[0], p.look[1] - p.at[1]));
-    const up = this.def.stands?.[spot.id]?.up;
+    const own = this.def.stands?.[spot.id], up = own?.up;
+    this.stand([p.at[0], -p.at[1]], Math.atan2(p.at[0] - p.look[0], p.look[1] - p.at[1]), own?.floor);
     if (this.def.bare && up !== undefined) this.walk.pitch = up;
   }
 
   /** Puts the walker on the ground nearest to a place, looking a way (null: along the longest view); on the nearest
-   * street where the map doesn't say, or has nothing near. */
-  private stand(p: Spot, yaw: number | null) {
+   * street where the map doesn't say, or has nothing near; upstairs, on the floor of that height. */
+  private stand(p: Spot, yaw: number | null, floor?: number) {
+    const above = floor === undefined ? null : this.storeyAt(p, floor), spot = above?.map.near(this.time, p, 3);
+    if (above && spot) {
+      this.walk.pos.set(spot[0], Math.max(this.groundAt(...spot, this.time, floor! + 1) ?? floor!, floor! - 0.3), spot[1]);
+      Object.assign(this.walk, { yaw: yaw ?? this.longestView(spot), pitch: -0.04, goal: null, way: [], look: null, after: null });
+      this.landed = true;
+      return;
+    }
     if (this.outside(...p)) {
       // Where a finer map reaches (the villas, the road of tombs), at the nearest place clear of the walls.
       const fine = this.near.find((m) => m.holds(p))?.near(this.time, p, 12);
@@ -1224,7 +1240,7 @@ export class City3DView {
         const { x, z } = w.pos;
         void this.loadWalkMap().then(() => {
           if (!this.walkMap || this.closed || this.info.view !== 'walk' || w.pos.x !== x || w.pos.z !== z) return;
-          this.stand(p, yaw);
+          this.stand(p, yaw, floor);
           this.walk.fly?.from.copy(w.pos);
         });
       }
@@ -1241,6 +1257,9 @@ export class City3DView {
    * of the streets, else the lowest above. */
   private footing(x: number, z: number) {
     if (this.time === 'then' && this.town?.climb?.some((r) => inRing([x, -z], r))) return this.groundAt(x, z, this.time, 30) ?? 0;
+    // (On the stairs of a house with floors to climb to, not in the hollow under them.)
+    const flight = this.time === 'then' && this.storeys.flatMap((h) => h.floors[0].stairs!).find(([r]) => inRing([x, -z], r));
+    if (flight) return this.groundAt(x, z, 'then', flight[1] + 0.05) ?? 0;
     const low = this.groundAt(x, z, this.time, 1.6);
     if (low !== null) return low;
     let y = 30, g: number | null = null;
@@ -1297,15 +1316,23 @@ export class City3DView {
   private get time(): 'then' | 'now' { return this.info.epoch === 'now' ? 'now' : 'then'; }
 
   private loadWalkMap() {
-    return (this.walkMapAsked ??= cityBin(this.folder + (this.town?.walk ?? 'walk.bin')).then((b) => { this.walkMap = WalkMap.read(b); })
+    return (this.walkMapAsked ??= Promise.all([cityBin(this.folder + (this.town?.walk ?? 'walk.bin')), this.town?.upstairs ? cityBin(this.folder + this.town.upstairs).catch(() => null) : null]).then(([b, up]) => { if (up) this.readStoreys(up); this.walkMap = WalkMap.read(b); })
       .catch(() => { /* without it: straight ahead, as far as the first wall */ }));
   }
 
   /** Walks to a place on the ground: round the corners and through the doors where the map knows the way, else straight
    * ahead as far as the first wall. */
-  walkTo(x: number, z: number) {
+  walkTo(x: number, z: number, y = 0) {
     const w = this.walk, from: Spot = [w.pos.x, w.pos.z];
     w.after = null;
+    // Up or down the stairs, all the way to the next floor, and wherever else is on another floor than the street's.
+    const [to0, y0] = this.landingOf([x, z], y);
+    if (this.storeyAt(from, w.pos.y) || this.storeyAt(to0, y0)) {
+      w.goal = null;
+      this.follow(this.byStairs(from, w.pos.y, to0, y0) ?? []);
+      return;
+    }
+    [x, z] = to0;
     if (this.walkMap && this.reach === OUT && (this.outside(...from) || this.outside(x, z))) {
       w.goal = null;
       const through = this.through(from, [x, z]);
@@ -1317,6 +1344,61 @@ export class City3DView {
     const way = to ? this.walkMap!.way(this.time, from, [to]) : null;
     w.goal = way ? null : new THREE.Vector3(x, 0, z);
     this.follow(way ?? []);
+  }
+
+  /** The floors' maps, as walk.mjs writes them: one house after the other, from the first floor up. */
+  private readStoreys(buf: ArrayBuffer) {
+    const maps = WalkMap.readAll(buf);
+    this.storeys = (this.town!.floors ?? []).map(({ ring, floors }) => ({ ring, floors, maps: maps.splice(0, floors.length - 1) }));
+  }
+  /** Which floor above the ground a place at a height is on, if any: the house, the floor (1 the first) and its map. Someone on the
+   * stairs is still on the floor below, up to the last steps. */
+  private storeyAt([x, z]: Spot, y: number) {
+    if (this.time !== 'then' || y < 2) return null;
+    const house = this.storeys.find((s) => inRing([x, -z], s.ring));
+    if (!house) return null;
+    let k = house.floors.length - 1;
+    while (k > 0 && house.floors[k].h > y + 0.3) k--;
+    return k ? { house, k, map: house.maps[k - 1] } : null;
+  }
+  /** Where a tap on some stairs leads: to the floor they go up to, or, seen from above, to the one they come from. */
+  private landingOf(p: Spot, y: number): [Spot, number] {
+    if (this.time === 'then') for (const { ring, floors } of this.storeys) if (inRing([p[0], -p[1]], ring)) {
+      // (Under the stairs, where the map means the steps overhead: as far as the way in.)
+      const under = ([x, z]: Spot) => floors[0].stairs!.some(([r]) => inRing([x, -z], r));
+      if (y < 0.5 && under(p) && (this.groundAt(...p, 'then', floors[1].h + 0.5) ?? y) > y + 0.6) {
+        const { pos } = this.walk, d = Math.hypot(pos.x - p[0], pos.z - p[1]) || 1, q: Spot = [...p];
+        for (let s = 0; s < d && (under(q) || !this.walkMap?.near('then', q, 0)); s += 0.1) { q[0] += ((pos.x - p[0]) / d) * 0.1; q[1] += ((pos.z - p[1]) / d) * 0.1; }
+        return [q, y];
+      }
+      for (const [k, f] of floors.entries()) {
+        if (!f.up || y < f.h + 0.12 || y > floors[k + 1].h - 0.05 || !f.stairs!.some(([r, top]) => y < top && inRing([p[0], -p[1]], r))) continue;
+        if (y > this.walk.pos.y + 0.1) return [[f.up[1][0], -f.up[1][1]], floors[k + 1].h];
+        if (k) return [[floors[k - 1].up![1][0], -floors[k - 1].up![1][1]], f.h];
+        // At the foot of the first flight, just inside the door.
+        const [a, b, , d] = f.stairs![0][0], L = Math.hypot(d[0] - a[0], d[1] - a[1]);
+        return [[(a[0] + b[0]) / 2 + ((d[0] - a[0]) * 0.3) / L, -((a[1] + b[1]) / 2 + ((d[1] - a[1]) * 0.3) / L)], 0];
+      }
+    }
+    return [p, y];
+  }
+  /** The way on foot from one floor to another, or about one of them: from map to map, by the stairs. */
+  private byStairs(from: Spot, y0: number, to: Spot | null, y1: number): Spot[] | null {
+    const { time } = this, a = this.storeyAt(from, y0), b = to && this.storeyAt(to, y1), same = a?.house === b?.house, out: Spot[] = [];
+    let here = from;
+    const go = (map: WalkMap, goals: Spot[]) => {
+      const on = map.near(time, here, 1.2), ends = goals.map((g) => map.near(time, g, 2, on)).filter((g) => g !== null), way = ends.length ? map.way(time, here, ends) : null;
+      if (way) { out.push(...way); here = way[way.length - 1]; }
+      return !!way;
+    };
+    const link = (h: NonNullable<typeof a>['house'], k: number): [Spot, Spot] => { const [p, q] = h.floors[k].up!; return [[p[0], -p[1]], [q[0], -q[1]]]; };
+    if (a) for (let k = a.k; k > (same ? Math.min(a.k, b!.k) : 0); k--) { const [foot, head] = link(a.house, k - 1); if (!go(a.house.maps[k - 1], [head])) return null; out.push(foot); here = foot; }
+    if (b) for (let k = a && same ? a.k : 0; k < b.k; k++) { const [foot, head] = link(b.house, k); if (!go(k ? b.house.maps[k - 1] : this.walkMap!, [foot])) return null; out.push(head); here = head; }
+    const last = b ? b.map : this.walkMap!;
+    // (No goal: to the street.)
+    if (to) return go(last, [to]) ? out : null;
+    for (const reach of [40, 120]) if (go(last, this.streetSpots(reach).filter((q) => last.near(time, q, 0)))) return out;
+    return null;
   }
 
   /** The town's gates: a place inside each and one before it. */
@@ -1360,7 +1442,7 @@ export class City3DView {
     return (this.country[time] = WalkMap.country(time, [w, h], [X, Z], cell, (i, j) => i > 0 && j > 0 && i < w - 1 && j < h - 1 && !shut[j * w + i]));
   }
   /** The finer map of a place, inside the walls or out. */
-  private mapAt(p: Spot) { return this.near.find((m) => m.holds(p)) ?? (this.outside(...p) ? null : this.walkMap); }
+  private mapAt(p: Spot) { return this.storeyAt(p, this.walk.pos.y)?.map ?? this.near.find((m) => m.holds(p)) ?? (this.outside(...p) ? null : this.walkMap); }
   /** The way over the open land from one place outside the walls to another: on the finer maps where they reach, across the
    * country between. */
   private across(from: Spot, to: Spot): Spot[] | null {
@@ -1458,6 +1540,10 @@ export class City3DView {
     const { pos } = this.walk, map = this.mapAt([pos.x, pos.z]);
     this.hideCard();
     this.walk.goal = null; this.walk.after = null;
+    if (this.storeyAt([pos.x, pos.z], pos.y)) {
+      const way = this.byStairs([pos.x, pos.z], pos.y, null, 0);
+      if (way) { this.follow(way); this.walk.look = this.alongStreet(way[way.length - 1]); return; }
+    }
     for (const reach of [40, 120]) {
       const way = map?.way(this.time, [pos.x, pos.z], this.streetSpots(reach).filter((q) => map.near(this.time, q, 0)));
       if (!way) continue;
@@ -1616,11 +1702,11 @@ export class City3DView {
       if (this.controls) this.controls.enabled = false;
     };
     if (s.stand) {
-      const { at, look, up = 0 } = s.stand;
+      const { at, look, up = 0, floor } = s.stand;
       this.dim = s.dim ? { at: new THREE.Vector3(at[0], this.walk.pos.y, -at[1]), ev: s.dim } : null;
       const yaw = Math.atan2(at[0] - look[0], look[1] - at[1]), to: Spot = [at[0], -at[1]], from: Spot = [this.walk.pos.x, this.walk.pos.z], tilt = up - below(68);
       if (foot && !still() && Math.hypot(to[0] - from[0], to[1] - from[1]) < ON_FOOT) {
-        const out = this.outside(...from) || this.outside(...to), way = out ? (this.outside(...from) && this.outside(...to) ? this.across(from, to) : null) : this.walkMap!.way(this.time, from, [this.walkMap!.near(this.time, to, 1) ?? to]);
+        const out = this.outside(...from) || this.outside(...to), stairs = !!this.storeyAt(from, this.walk.pos.y) || (floor !== undefined && !!this.storeyAt(to, floor)), way = stairs ? this.byStairs(from, this.walk.pos.y, to, floor ?? 0) : out ? (this.outside(...from) && this.outside(...to) ? this.across(from, to) : null) : this.walkMap!.way(this.time, from, [this.walkMap!.near(this.time, to, 1) ?? to]);
         const long = way?.reduce((l, q, i) => l + Math.hypot(q[0] - (way[i - 1] ?? from)[0], q[1] - (way[i - 1] ?? from)[1]), 0) ?? Infinity;
         if (way && long < ON_FOOT) {
           this.follow(way);
@@ -1630,7 +1716,7 @@ export class City3DView {
         }
       }
       this.press(this.viewSeg, 1);
-      this.stand(to, yaw);
+      this.stand(to, yaw, floor);
       this.landed = false;
       const end = this.walk.pos.clone();
       this.walk.pitch = tilt;
@@ -1846,18 +1932,21 @@ export class City3DView {
     const mat = (hit.object as THREE.Mesh).userData.mat as string;
     const n = hit.face ? hit.face.normal.clone().transformDirection(hit.object.matrixWorld) : new THREE.Vector3(0, 1, 0);
     if (this.following && GROUND_MATS.has(mat)) { this.hideCard(); return; }
-    if (this.info.view === 'walk' && GROUND_MATS.has(mat) && n.y > 0.7 && mat !== 'kerb') {
-      this.walkTo(hit.point.x, hit.point.z);
+    // (Of stairs to another floor one sees mostly the steps' fronts, from below: these count too.)
+    const front = this.info.view === 'walk' && mat === 'slabs' && n.y <= 0.7 && this.landingOf([hit.point.x, hit.point.z], hit.point.y + 0.13)[1] !== hit.point.y + 0.13;
+    if (front || (this.info.view === 'walk' && GROUND_MATS.has(mat) && n.y > 0.7 && mat !== 'kerb')) {
+      this.walkTo(hit.point.x, hit.point.z, hit.point.y + (front ? 0.13 : 0));
       this.hideCard();
       // (In a room of Ostia, a counter's or a bench's top also says what it is.)
-      if (!this.def.bare || !(hit.object as THREE.Mesh).userData.square || hit.point.y - this.walk.pos.y < 0.45) return;
+      if (front || !this.def.bare || !(hit.object as THREE.Mesh).userData.square || hit.point.y - this.walk.pos.y < 0.45 || this.landingOf([hit.point.x, hit.point.z], hit.point.y)[1] !== hit.point.y) return;
     }
     // A wall's face: the building is on the far side of it; in the rooms of Ostia, the room is on the near side.
     const deep = this.def.bare && (hit.object as THREE.Mesh).userData.square && mat !== 'dark' ? -0.3 : 0.3, p: XY = [hit.point.x - n.x * deep, -(hit.point.z - n.z * deep)];
     const ext = hit.face && (hit.object as THREE.Mesh).geometry.getAttribute('ext');
     this.tapped = ext ? Math.min(3, ext.getZ(hit.face!.a)) : null;
+    this.tappedAt = hit.point.y;
     this.showCard(p, epoch, mat);
-    this.tapped = null;
+    this.tapped = null; this.tappedAt = 0;
   }
 
   /** The card of someone in the street, with a way to follow them. */
@@ -1910,6 +1999,8 @@ export class City3DView {
   }
   /** How sure we are of the surface tapped just now: one of the four. */
   private tapped: number | null = null;
+  /** How high up the tap was. */
+  private tappedAt = 0;
 
   private renderCard(c: { name: string; sub: string[]; text: string; today: string; note: string; /** of a building: what was tapped has a colour of its own */ built?: boolean }, epoch: 'then' | 'now' = 'then', more?: HTMLElement) {
     const sure = c.built && this.tapped !== null ? this.tapped : -1;
@@ -1955,7 +2046,7 @@ export class City3DView {
     const matKind = own ? '' : mat === 'notice' ? 'notice' : mat === 'fresco' ? 'shrine' : mat === 'stone' && town.kinds.stones && streetD(p) < 2.2 ? 'stones' : '';
     // Inside a house to walk into (v0.85.0): the room, in AD 79 (not its roof, nor its walls to the street).
     if (!matKind && epoch === 'then' && !OUTSIDE_MATS.has(mat) && !STREET_MATS.has(mat)) {
-      const room = this.roomAt(p);
+      const room = this.roomAt(p, this.tappedAt);
       if (room) {
         const k = town.kinds[`room-${room.kind}`];
         const host = room.house.h ? town.places.find((q) => q.id === room.house.h && t5(q.name) !== t5(k?.name)) : undefined;
@@ -2008,20 +2099,22 @@ export class City3DView {
     this.renderCard({ name, sub: [place?.addr ?? '', sub], text, today, note, built: !(town.note && kind === 'buried') }, epoch);
   }
 
-  /** The room of a house to walk into at a plan point (the smallest that holds it), if any. */
-  roomAt(p: XY): { kind: string; house: NonNullable<Town['houses']>[number]; mapped: boolean } | null {
+  /** The room of a house to walk into at a plan point (the smallest that holds it), if any; over the ground floor of the houses with
+   * floors to climb to, the one at that height. */
+  roomAt(p: XY, y = 0): { kind: string; house: NonNullable<Town['houses']>[number]; mapped: boolean } | null {
     const town = this.town;
     if (!town?.houses || !town.rooms) return null;
     let best: { kind: string; house: NonNullable<Town['houses']>[number]; mapped: boolean } | null = null, area = Infinity;
-    for (const hs of town.houses) {
+    const above = !!town.floors?.some((f) => y > f.floors[1].h - 0.2 && inRing(p, f.ring));
+    for (const hs of above ? town.upper ?? [] : town.houses) {
       const dx = p[0] - hs.o[0], dy = p[1] - hs.o[1];
       if (Math.abs(dx) > 140 || Math.abs(dy) > 140) continue;
       const d = dx * hs.f[0] + dy * hs.f[1], q = dx * hs.l[0] + dy * hs.l[1];
       for (const r of hs.r) {
-        if (d < r[1] || d > r[2] || q < r[3] || q > r[4]) continue;
+        if (d < r[1] || d > r[2] || q < r[3] || q > r[4] || (above && (y < r[5] - 0.1 || y > r[6] + 0.1))) continue;
         // The smallest room that holds the point; the gardens (drawn by their outline's box) give way to rooms.
         const kind = town.rooms[r[0]], a = (r[2] - r[1]) * (r[4] - r[3]) * (kind === 'peristyle' || kind === 'garden' ? 4 : 1);
-        if (a < area) { area = a; best = { kind, house: hs, mapped: r[5] === 1 }; }
+        if (a < area) { area = a; best = { kind, house: hs, mapped: !above && r[5] === 1 }; }
       }
     }
     return best;
@@ -2072,6 +2165,13 @@ export class City3DView {
 
   /** At the end of a way, or at its goal: on, if there is more to it. */
   private arrived() { const { after } = this.walk; this.walk.after = null; after?.(); }
+
+  /** Whether the ground there is a storey further down: on the stairs and upstairs two floors may meet with a crack between them,
+   * and whoever set foot right there fell through it. */
+  private drops(x: number, z: number, g: number | null) {
+    const y = this.walk.pos.y;
+    return y > 0.7 && (g === null || g < y - 0.6) && this.time === 'then' && this.storeys.some((s) => inRing([x, -z], s.ring));
+  }
 
   private stepWalk(dt: number) {
     const w = this.walk, epoch = this.time;
@@ -2132,7 +2232,10 @@ export class City3DView {
       if (block) { w.goal = null; w.after = null; }
       else {
         const nx = w.pos.x + move.x, nz = w.pos.z + move.z;
-        const g = this.groundAt(nx, nz, epoch, w.pos.y + 1.5), land = this.land?.[epoch];
+        let g = this.groundAt(nx, nz, epoch, w.pos.y + 1.5);
+        const land = this.land?.[epoch];
+        // Over a crack in a floor upstairs, but not down a stairwell.
+        if (this.drops(nx, nz, g)) g = this.drops(nx, nz, this.groundAt(nx + (move.x / L_) * 0.06, nz + (move.z / L_) * 0.06, epoch, w.pos.y + 1.5)) ? null : w.pos.y;
         // Not up or down a cliff.
         const steep = !!land && this.outside(nx, nz) && Math.abs(land.at(nx, nz) - land.at(w.pos.x, w.pos.z)) > L_ && g === land.at(nx, nz);
         if (g !== null && g - w.pos.y < 0.45 && !steep) w.pos.set(nx, g, nz);
@@ -2140,7 +2243,7 @@ export class City3DView {
       }
     } else {
       const g = this.groundAt(w.pos.x, w.pos.z, epoch, w.pos.y + 1.5);
-      if (g !== null) w.pos.y = g;
+      if (g !== null && !this.drops(w.pos.x, w.pos.z, g)) w.pos.y = g;
     }
     this.camera.position.set(w.pos.x, w.pos.y + EYE, w.pos.z);
     this.camera.rotation.set(w.pitch, w.yaw, 0, 'YXZ');

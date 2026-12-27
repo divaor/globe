@@ -29,8 +29,8 @@ const LANGS = ['en', 'es', 'pt', 'fr', 'de'], five = (t) => !!t && LANGS.every((
 
 // ---- the files
 const zipped = fs.readFileSync(path.join(DIR, T.bin)), bin = gunzipSync(zipped), bins = fs.readdirSync(DIR).filter((f) => f.endsWith('.bin'));
-const named = [T.bin, T.inside?.bin, T.walk, T.plants, T.ground?.file];
-check(T.format === 4 && bins.length === 5 && named.every((f) => /^(city|rooms|walk|plants|ground)-[0-9a-f]{8}\.bin$/.test(f) && bins.includes(f)), `five files, each with the mark of what is in it (${named.join(', ')}), of a kind the app can draw`);
+const named = [T.bin, T.inside?.bin, T.walk, T.upstairs, T.plants, T.ground?.file];
+check(T.format === 4 && bins.length === 6 && named.every((f) => /^(city|rooms|walk|floors|plants|ground)-[0-9a-f]{8}\.bin$/.test(f) && bins.includes(f)), `six files, each with the mark of what is in it (${named.join(', ')}), of a kind the app can draw`);
 let points = 0, tris = 0, bad = 0;
 const top = { then: 0, now: 0 }, reach = [1e9, -1e9, 1e9, -1e9];
 // How high what stands about AD 200 is, on each square metre round the town; how much roof there is; surfaces that face the wrong way.
@@ -71,7 +71,7 @@ check(top.then > 19 && top.then < 23.5 && top.now < 21 && reach.every((v) => Mat
 
 // ---- the plan
 const places = Object.fromEntries(T.places.map((p) => [p.id, p]));
-const NAMED = ['forum', 'capitolium', 'theatre', 'corporations', 'neptune', 'vigiles', 'horrea', 'diana', 'epagathiana', 'gardens', 'forumbaths', 'roma', 'basilica', 'curia', 'round', 'four', 'hercules', 'hortensius', 'cartilius', 'romana', 'marina', 'laurentina', 'tiber', 'river', 'river-now', 'riverport', 'trajan', 'claudius', 'island', 'lagoon', 'beach', 'sea', 'north'];
+const NAMED = ['forum', 'capitolium', 'theatre', 'corporations', 'neptune', 'vigiles', 'horrea', 'diana', 'epagathiana', 'gardens', 'volte', 'forumbaths', 'roma', 'basilica', 'curia', 'round', 'four', 'hercules', 'hortensius', 'cartilius', 'romana', 'marina', 'laurentina', 'tiber', 'river', 'river-now', 'riverport', 'trajan', 'claudius', 'island', 'lagoon', 'beach', 'sea', 'north'];
 check(NAMED.every((id) => places[id]?.poly?.length), `${NAMED.length} places looked for have their outline (missing: ${NAMED.filter((id) => !places[id]).join(', ') || 'none'})`);
 const cap = O.outlines.find((o) => o.id === 'w143735478').rings[0], at = places.capitolium.at;
 check(inRing(at, cap) && Math.hypot(at[0], at[1]) < 60 && at[1] > places.forum.at[1] && Math.abs(T.origin[0] - 12.2883) < 1e-3 && Math.abs(T.origin[1] - 41.754) < 1e-3, 'the Capitolium stands north of the forum, where OpenStreetMap has it');
@@ -96,7 +96,7 @@ check(wrongWay < tris * 1e-4, `every surface faces the way it is lit from (${wro
 }
 {
   // As high as the excavators and others reckon: the temples', the theatre's and the flats' tops (m).
-  const TOPS = { capitolium: [19.5, 23], theatre: [14, 18.5], gardens: [16.5, 19.8], epagathiana: [12, 20], roma: [15, 19], vigiles: [11, 17], neptune: [10, 19], horrea: [8, 14.5], hortensius: [6, 11], hercules: [9, 15], four: [5, 10], laurentines: [2, 8] };
+  const TOPS = { capitolium: [19.5, 23], theatre: [14, 18.5], gardens: [16.5, 19.8], volte: [14.5, 19], epagathiana: [12, 20], roma: [15, 19], vigiles: [11, 17], neptune: [10, 19], horrea: [8, 14.5], hortensius: [6, 11], hercules: [9, 15], four: [5, 10], laurentines: [2, 8] };
   const tops = Object.entries(TOPS).map(([id, [a, b]]) => { const h = places[id] ? tallest(places[id].poly[0]) : 0; return [id, h, h >= a && h <= b]; });
   check(tops.every((t) => t[2]), `as high as is thought: ${tops.map(([id, h, ok]) => `${ok ? '' : 'NOT '}${id} ${h.toFixed(1)}`).join(', ')} m`);
   check(places.round?.epoch === 'now' && places['round-then']?.kind === 'later' && tallest(disc(places['round-then'].at, 7)) < 1 && inRing(places['round-then'].at, places['round-then'].poly[0]) && T.labels.filter((l) => l.text.en === 'Round Temple').every((l) => l.epoch === 'now'), 'the Round Temple is not there yet: an open square, and its name shows only today');
@@ -132,7 +132,7 @@ check(!wrong.length, `water and land where the two maps have them, at ${SEEN.len
   let wrong = 0;
   for (const m of T.inside.meshes) for (const i of new Uint16Array(inner.buffer, inner.byteOffset + m.idx, m.ni)) if (i >= m.n) wrong++;
   check(!wrong && inner.length === T.inside.light + T.inside.meshes.reduce((s, m) => s + m.n * (m.layer === 'both' ? 2 : 1), 0) && n(/^shop-/) > 900 && n(/^stairs$/) > 400 && n(/^office/) === 61, `${rooms.length} rooms to walk into: ${n(/^shop-/)} shops and bars, ${n(/^stairs$/)} stairs to the flats, the ${n(/^office/)} offices of the guilds`);
-  const HOSTS = ['bar', 'diana', 'epagathiana', 'mithras', 'forumbaths', 'theatre', 'corporations'], cards = [...new Set(rooms.map((r) => `room-${r.kind}`)), 'basin'].filter((k) => !T.kinds[k] || !['name', 'text', 'today', 'note'].every((f) => five(T.kinds[k][f])));
+  const HOSTS = ['bar', 'diana', 'volte', 'epagathiana', 'mithras', 'forumbaths', 'theatre', 'corporations'], cards = [...T.rooms.map((k) => `room-${k}`), 'basin'].filter((k) => !T.kinds[k] || !['name', 'text', 'today', 'note'].every((f) => five(T.kinds[k][f])));
   check(!cards.length && HOSTS.every((h) => rooms.some((r) => r.host === h)) && rooms.every((r) => !r.host || places[r.host]), `a card in five languages for each of the ${T.rooms.length} kinds of rooms (not: ${cards.join(', ') || 'none'}), and rooms in all ${HOSTS.length} places to go into`);
 
   const { WalkMap } = await load('src/city3d/walkmap.ts'), raw = gunzipSync(fs.readFileSync(path.join(DIR, T.walk)));
@@ -141,9 +141,34 @@ check(!wrong.length, `water and land where the two maps have them, at ${SEEN.len
   const DRY = /^(baths-in|baths-cold|way|theatre-stairs)$/, out = rooms.filter((r) => !DRY.test(r.kind) && !walks.near('then', s(r.at), 2.5, walks.near('then', [10, 5], 3)));
   check(out.length < rooms.length * 0.02, `the streets lead into ${rooms.length - out.length} of the ${rooms.length} rooms (not: ${[...new Set(out.map((r) => r.kind))].join(', ') || 'none'})`);
   // (The app's own list, read from its text: the module itself needs a page to run in.)
-  const list = fs.readFileSync(path.join(ROOT, 'src/city3d/cities.ts'), 'utf8').replace(/\r/g, ''), of = list.slice(list.indexOf("id: 'ostia'")), spots = Object.fromEntries([...of.slice(of.indexOf('stands: {'), of.indexOf('\n  },', of.indexOf('stands: {'))).matchAll(/(\w+): \{ at: \[([-\d.]+), ([-\d.]+)\]/g)].map((m) => [m[1], { at: [+m[2], +m[3]] }])), from = walks.near('then', [12, 14], 2), ids = Object.keys(spots);
-  const cut = ids.filter((id) => { const to = walks.near('then', s(spots[id].at), 0.5); return !to || !walks.fromStreet('then', to); });
+  const list = fs.readFileSync(path.join(ROOT, 'src/city3d/cities.ts'), 'utf8').replace(/\r/g, ''), of = list.slice(list.indexOf("id: 'ostia'")), spots = Object.fromEntries([...of.slice(of.indexOf('stands: {'), of.indexOf('\n  },', of.indexOf('stands: {'))).matchAll(/'?([\w-]+)'?: \{ at: \[([-\d.]+), ([-\d.]+)\][^}]*?(?:floor: ([\d.]+) )?\}/g)].map((m) => [m[1], { at: [+m[2], +m[3]], floor: +(m[4] ?? 0) }])), from = walks.near('then', [12, 14], 2), ids = Object.keys(spots);
+  const cut = ids.filter((id) => !spots[id].floor).filter((id) => { const to = walks.near('then', s(spots[id].at), 0.5); return !to || !walks.fromStreet('then', to); });
   check(from && ids.length >= 18 && !cut.length && T.spots.filter((p) => !spots[p.id]).every((p) => /^(trajan|claudius)$/.test(p.id)), `the ${ids.length} places to be set down at in Walk are all on ground the streets lead to (not: ${cut.join(', ') || 'none'})`);
+  {
+    // Upstairs in two houses: a map for every floor, on it all its rooms, and the stairs from floor to floor.
+    const up = gunzipSync(fs.readFileSync(path.join(DIR, T.upstairs))), maps = WalkMap.readAll(up.buffer.slice(up.byteOffset, up.byteOffset + up.length)), missing = [], steps = [];
+    let floors = 0, seen = 0;
+    for (const f of T.floors) {
+      const own = [walks, ...maps.splice(0, f.floors.length - 1)], street = walks.near('then', s(f.floors[0].up[0]), 0.3);
+      if (!street || !walks.fromStreet('then', street)) missing.push(`${f.host}: its stairs from the street`);
+      f.floors.forEach((l, k) => {
+        if (k) { floors++; if (own[k].near('now', s(f.floors[k - 1].up[1]), 30)) missing.push(`${f.host} ${k}: nothing today`); }
+        if (!l.up) return;
+        // One goes on from the last steps of one floor's map on to the next one's, a metre further; and the steps are no higher than a step.
+        const [a, b] = l.up, from = k ? own[k].near('then', s(f.floors[k - 1].up[1]), 0.3) : street, foot = own[k].near('then', s(a), 0.3), head = own[k + 1]?.near('then', s(b), 0.3);
+        if (!foot || !head || Math.hypot(a[0] - b[0], a[1] - b[1]) > 1.4 || (k && !own[k].way('then', from, [foot]))) missing.push(`${f.host} ${k}: up to the next`);
+        steps.push(f.floors[k + 1].h - l.h);
+      });
+      for (const q of T.upper.filter((u) => u.h === f.host)) for (const r of q.r) {
+        const d = (r[1] + r[2]) / 2, l = (r[3] + r[4]) / 2, at = [q.o[0] + q.f[0] * d + q.l[0] * l, q.o[1] + q.f[1] * d + q.l[1] * l], k = f.floors.findIndex((x) => Math.abs(x.h - r[5]) < 0.1), in0 = k > 0 && own[k].near('then', s(f.floors[k - 1].up[1]), 0.3);
+        seen++;
+        if (!in0 || r[6] - r[5] < 2.4 || !own[k].near('then', s(at), 1.6, in0)) missing.push(`${T.rooms[r[0]]} at ${r[5]} m`);
+      }
+    }
+    check(T.floors.map((f) => f.host).join() === 'diana,volte' && !maps.length && floors === 4 && seen >= 25 && !missing.length, `upstairs in two houses, ${floors} floors and ${seen} rooms, all within reach of their stairs (not: ${missing.join('; ') || 'none'}), the floors ${steps.map((h) => h.toFixed(1)).join(', ')} m apart`);
+    const high = ids.filter((id) => spots[id].floor), lands = high.filter((id) => T.upper.some((q) => q.r.some((r) => { const p = [spots[id].at[0] - q.o[0], spots[id].at[1] - q.o[1]], d = p[0] * q.f[0] + p[1] * q.f[1], l = p[0] * q.l[0] + p[1] * q.l[1]; return d > r[1] && d < r[2] && l > r[3] && l < r[4] && Math.abs(r[5] - spots[id].floor) < 0.05; })));
+    check(high.join() === 'diana-top' && lands.length === 1, 'the place to go to under the roof of the House of Diana lies in a room there');
+  }
   const shut = T.streets.flatMap((st) => st.lines.flatMap((l) => l.slice(1).flatMap((b, i) => { const a = l[i], k = Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / 10); return Array.from({ length: k }, (_, j) => [a[0] + ((b[0] - a[0]) * (j + 0.5)) / k, a[1] + ((b[1] - a[1]) * (j + 0.5)) / k]); }))).filter((p) => Math.abs(p[0]) < 640 && Math.abs(p[1]) < 500), lost = shut.filter((p) => !walks.near('then', s(p), 1.5));
   check(shut.length > 200 && lost.length < shut.length * 0.03, `one can walk along the streets: at ${shut.length - lost.length} of ${shut.length} places about AD 200`);
   check(['romana', 'marina', 'laurentina'].filter((id) => places[id]).every((id) => walks.near('then', s(places[id].at), 4)) && ['quay', 'basin'].every((k) => T.places.some((p) => p.kind === k && p.epoch === 'then' && five(p.name))), 'the gates are open, and the river’s bank and the basins in the streets have their cards');
@@ -157,7 +182,7 @@ const bare = T.places.filter((p) => !(p.text || T.kinds[p.kind]?.text) || !(p.to
 check(!texts.length && !bare.length && five(T.note), `${T.places.length} cards in five languages, each saying what it was, what is left and how we know (not: ${[...texts, ...bare].slice(0, 8).join(', ') || 'none'})`);
 check(Object.values(T.kinds).every((k) => five(k.name)) && ['street', 'wall', 'lot', 'buried', 'imagined', 'lane', 'quay', 'later'].every((k) => five(T.kinds[k]?.text) && five(T.kinds[k].today)), `${Object.keys(T.kinds).length} kinds of buildings named in five languages, and what is told of a street, the wall, an unnamed building, bare ground and what is made up`);
 check(['tiber', 'river', 'riverport', 'trajan', 'claudius', 'lagoon', 'beach', 'sea'].every((id) => /2016/.test(places[id].note?.en ?? '') && /estimate/.test(places[id].note.en)), 'the cards of the coast, river and harbours name the study and call its coast an estimate');
-check(T.labels.length > 25 && T.labels.every((l) => five(l.text)) && T.spots.length > 10 && T.spots.every((s) => five(s.name) && places[s.id]), `${T.labels.length} names on the map and ${T.spots.length} places to go to`);
+check(T.labels.length > 25 && T.labels.every((l) => five(l.text)) && T.spots.length > 10 && T.spots.every((s) => five(s.name) && places[s.id.replace(/-top$/, '')]), `${T.labels.length} names on the map and ${T.spots.length} places to go to`);
 
 console.log(failed ? `${failed} failed` : 'Ostia checks passed');
 process.exit(failed ? 1 : 0);

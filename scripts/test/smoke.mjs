@@ -11275,6 +11275,16 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     v.walkTo(at[0], -at[1]);
     const end = v.walk.way.at(-1);
     out.end = end ? Math.hypot(end[0] - at[0], end[1] + at[1]) : 99;
+    // Up the stairs of the House of Diana, from the bar across the street to the room under the roof, and out again.
+    const top = v.def.stands['diana-top'], still = async () => { for (let k = 0; k < 160 && v.walk.way.length; k++) await new Promise((r) => setTimeout(r, 250)); await new Promise((r) => setTimeout(r, 300)); };
+    v.standAt(spot('bar'));
+    v.walkTo(top.at[0], -top.at[1], top.floor);
+    await still();
+    v.tappedAt = top.floor + 0.2;
+    out.up = [v.walk.pos.y, Math.hypot(v.walk.pos.x - top.at[0], v.walk.pos.z + top.at[1]), card(top.at, 'then', 'mosaic')];
+    v.walkOut();
+    await still();
+    out.down = v.walk.pos.y;
     for (let k = 0; k < 240 && !(i.people && v.animals); k++) await new Promise((r) => setTimeout(r, 250));
     out.people = i.people; out.trips = v.animals?.road.trips.length ?? 0; out.moored = [v.town.ships.length, v.town.lamps.length]; out.sound = !v.soundEl.hidden;
     const porter = v.folk.then?.people.find((p) => p.part === 'docker');
@@ -11305,6 +11315,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(/^Capitolium Temple/.test(o.capitolium) && /^Not mapped/.test(o.bare) && /^Imagined building/.test(o.house) && /^Imagined lane/.test(o.lane) && /^Round Temple Built after AD 200/.test(o.round) && /^The Tiber/.test(o.river) && o.lagoon.join() === 'true,false',
     `its cards: "${o.capitolium.slice(0, 60)}…", "${o.bare.slice(0, 50)}…", "${o.house.slice(0, 40)}…", "${o.lane.slice(0, 40)}…", "${o.round.slice(0, 40)}…", "${o.river.slice(0, 40)}…"; the lagoon was water and is land (${o.lagoon.join()})`);
   check(o.off < 0.6 && o.end < 1 && /^Counter room Part of: Bar on the Via di Diana/.test(o.room) && /Street About AD 200/.test(o.kerb), `on foot: before the counter (${o.off.toFixed(2)} m off), and a way there from the forum (${o.end.toFixed(2)} m off); "${o.room.slice(0, 50)}…", "${o.kerb.slice(0, 40)}…"`);
+  check(Math.abs(o.up[0] - 12.2) < 0.1 && o.up[1] < 0.6 && /^Room under the roof Part of: House of Diana/.test(o.up[2]) && Math.abs(o.down) < 0.5, `up the stairs of the House of Diana to ${o.up[0].toFixed(1)} m ("${o.up[2].slice(0, 50)}…"), and down to the street (${o.down.toFixed(1)} m)`);
   check(o.people > 150 && o.trips > 300 && o.moored[0] > 20 && o.moored[1] > 400 && o.sound && /Isis|river boat being loaded/.test(o.porter), `its life: ${o.people} people drawn, ${o.trips} trips by cart and pack animal, ${o.moored.join(' ships and ')} lamps; "${o.porter.slice(0, 60)}…"`);
   check(o.noon === 0 && o.lit >= 2, `after dark ${o.lit} lanterns light the fireman's way, and by day ${o.noon}`);
   check(/Felix/.test(o.follow) && /Cornelia Chreste/.test(o.follow) && /Saturninus/.test(o.follow) && /Vitalis/.test(o.follow) && /^Cornelia Chreste/.test(o.life) && /A goose for Saturninus/.test(o.life) && /A day in Rome’s port/.test(o.tours) && /A quiz about it/.test(o.tours) && /^quay: The quay on the Tiber/.test(o.tour),

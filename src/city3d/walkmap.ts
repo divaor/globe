@@ -27,6 +27,17 @@ export class WalkMap {
     return new WalkMap({ then: [then, thenIn], now: [now, nowIn] }, w, h, x0 / 100, z0 / 100, cell / 100, stride);
   }
 
+  /** Several maps, one after the other in a file: the floors upstairs (Ostia). */
+  static readAll(buf: ArrayBuffer): WalkMap[] {
+    const out: WalkMap[] = [];
+    for (let at = 0; at < buf.byteLength; ) {
+      const [, w, h] = new Int32Array(buf.slice(at, at + 24)), n = 32 + 4 * Math.ceil(w / 8) * h;
+      out.push(WalkMap.read(buf.slice(at, at + n)));
+      at += n;
+    }
+    return out;
+  }
+
   /** A coarse map of open country, one time's: `n` squares each way of `cell` metres from (x0, z0), as `free` says. */
   static country(time: Time, n: [number, number], [x0, z0]: Spot, cell: number, free: (i: number, j: number) => boolean): WalkMap {
     const [w, h] = n, stride = Math.ceil(w / 8), bits = new Uint8Array(stride * h), none = new Uint8Array(stride * h);

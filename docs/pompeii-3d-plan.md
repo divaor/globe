@@ -1552,6 +1552,49 @@ From a phone: the fireman's way to the bar was too dark, and a man in the bar's 
 
 `scripts/test/ostia-life.mjs` checks who has a lantern and when, and that nobody stands on what is beside them. **Speed,** on the desktop: the same with and without the lanterns' light (the bar 7.5 ms a frame, the mill 9.9, the night round 7.1). Not tried on a phone.
 
+### After step 5: upstairs in two houses (checked 2026-12-26, built 2026-12-27)
+
+**Before.** 531 stairs behind street doors, all placed by rule: OpenStreetMap maps no stairs and no floors. Only their first two steps could be climbed.
+
+**What the finds say.** Hardly any upper floor is left ([houses in Ostia](https://ostia-antica.org/dict/topics/houses/houses-intro.htm)). The best evidence:
+
+| Building | Stairs | Above the ground floor |
+|---|---|---|
+| [House of the Painted Vaults](https://www.ostia-antica.org/regio3/5/5-1.htm) (about 120 to 128) | Travertine, from the street at the north-east corner; a brick altar in a niche of the landing; on to a second upper floor | A corridor with rooms on both sides, like the floor below; a short corridor to a bathroom, a kitchen with its counter and a latrine that drained to the kitchen below; brick floors in a herringbone. Generally taken for a lodging house |
+| [House of Diana](https://www.ostia-antica.org/regio1/3/3-3.htm) (about 150) | Travertine, at the south-east corner: a first flight of 16 steps, 5 left of the second; another from the Via dei Balconi | Walls about 1 m high: a hall, a room with a latrine or kitchen over the ground floor's latrine, small painted rooms, a corridor with niches for statues, a narrow balcony. The ground floor's walls, 0.9 to 1 m thick, carried more floors |
+| [Garden Houses](https://www.ostia-antica.org/regio3/9/9.htm) (from about 125) | Inner ones to the first floor, outer ones further up | Lead pipes and drains upstairs in the middle blocks, so probably latrines; four floors worked out from walls 60 cm thick |
+
+**Life upstairs.** The night watch had to tell every tenant to keep water in the flat ([Digest 1.15.3.4](https://ostia-antica.org/dict/topics/caserma/digesta.htm)). Several tenants could share one flat round a middle room, the *medianum*
+(Digest 9.3.5.2, quoted on the page on houses). Martial tells that he lived three high flights up (1.117). Furniture was found upstairs only at Herculaneum, in the
+[Casa a Graticcio](https://pompeiiinpictures.com/herculaneum/Ins%203/Herculaneum%203%2014.htm): beds, wall cupboards, a small marble table, a cupboard that was also the household shrine. No page read gives sizes, storey heights, or tells of window glass at Ostia.
+
+**Built.**
+
+1. **The House of Diana, from the street to a room under the roof.** The stairs at the south-east corner, 16 steps and 9 to the first floor. There, after the finds: the hall with its large
+   bricks and two rooms north of it (herringbone), the corridor with three niches, the long room with three doors, the corner room with two windows just above the floor, small painted rooms to
+   the west, a kitchen or lavatory over the drain, the narrow balcony. Two floors further up, closed off, and then one poor room to let, imagined and marked so, with a view down the street and over the roofs.
+2. **The House of the Painted Vaults, both floors.** The made-up shops are gone. On the ground floor: the corridor through the middle, a saloon with five windows, the bar at the north-west corner,
+   the room with the painted vault, a bathroom, a kitchen, a store under the stairs. Upstairs, by its own stairs with the altar on the landing: a corridor, seven rooms for guests, a bathroom,
+   a kitchen and a latrine. The order of the rooms on the east side isn't told on the page, so it is a guess. A later cistern is left out, and so are the erotic scenes of one room.
+3. **The other stairs** stay as they are, and nothing changes in Today.
+
+What is ours, and said on the cards: every size, the storeys' heights, the colours, the drawing and order of the pictures on the vault, the statues, the tubs, and all the furniture (after the Casa a Graticcio).
+
+**How it works.**
+
+- `upstairs.mjs` draws both houses. Their rooms are in the rooms' file, each with its floor's and its ceiling's height; `city.json` lists them under `upper`, and under `floors` where one goes from floor to floor.
+- `walk.mjs` makes one more map for each upper floor (20 cm squares, 1.7 KB for all four), in `floors-<mark>.bin`. A way goes from map to map by the stairs. Where a landing ends over the steps
+  below, the map is shut: at first a way led straight across and the walker went down instead of up.
+- Tapping a flight, on a step or on its front, goes to the next floor up, or down when seen from above. "Back to the street" and the cards work on every floor. In Today a walker upstairs is set down on the ground.
+- Two floors may meet with a crack of a centimetre between them. A walker whose frame ended right there fell through, so in these two houses nobody drops more than a step at once.
+- The pieces of a room's wall now overlap by a centimetre, in all of Ostia's rooms: against the sky a hair of daylight showed between them.
+
+**Checked in the page** (a headless browser on the desktop): up and down both houses by tapping, from the street to the top room and back, on both tiers and with WebGL 2; no step higher than 26 cm. Frame times are as on the live site
+(about 15 to 16 ms before the House of Diana at 1600 × 900, full tier; 12 to 24 ms upstairs). A phone downloads 0.3 MB more. Not tried on a phone. Seen on the way, and the same on the live site: the first look at a new part of the town can stand
+still for up to 3 seconds in a fresh browser.
+
+**Not there yet:** nobody lives upstairs; the Garden Houses' upper floors. Neighbours 7 to 60 m off hide the sea there, and the walls seen from them are blank in the app; those walls should get windows some time when the files are made again.
+
 ## Data and permission
 
 - **OpenStreetMap** (© OpenStreetMap contributors, ODbL 1.0) is the source of the plan: walls, buildings with their
