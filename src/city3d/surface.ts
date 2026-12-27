@@ -249,7 +249,7 @@ const MAKE: Record<string, Make> = {
     return { c: paint.mul(t.g.mul(t.g).mul(0.9).add(0.1)), r: float(0.9), at: g.solid, s: t.s.mul(1.8) };
   },
   sand: simple('earth', { at: ground, rough: [0.95, 1], grain: 0.7, slope: 0.8 }),
-  slabs: simple('rock', { at: ground, rough: [0.5, 0.75], grain: 0.4, slope: 0.22 }),
+  slabs: simple('rock', { at: solid, rough: [0.5, 0.75], grain: 0.4, slope: 0.22 }),
   marble: simple('marble', { at: solid, rough: [0.16, 0.42], grain: 0.8 }),
   stone: simple('rock', { rough: [0.72, 0.92], slope: 0.8, dirt: 0.25 }),
   mill: simple('rock', { rough: [0.68, 0.9], times: 0.7 }),

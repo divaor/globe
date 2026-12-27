@@ -82,7 +82,8 @@ export function builder(M, life = null) {
   /** A house's front on a street. o: {n: storeys, mat, tone (brick's), seed, sure, base (the ground floor's own), kind: 'main' |
    * 'lane' | 'court', arcade: how deep the walk behind its piers is, balcony, eave, sparse, pass: ways through it {s0, s1, h1},
    * inside: {shop, stairs}: makes the room behind an opening if there is space for one (fill.mjs), only: just these openings on the
-   * ground floor}. */
+   * ground floor, row: where the windows of the floors above are, win(f, c): what is special about one of them: {fill, lo, hi: from and
+   * to how high over its floor}, step: whether one can step out onto the balcony}. */
   function front(F, o) {
     const { L } = F, { n, mat, seed, eave } = o, tone = mat === 'brick' ? o.tone ?? 0 : 0, e0 = [seed, 0, o.base ?? o.sure, tone], e1 = [seed, 0, o.sure, tone], r = (k) => at(F.P(L / 2), k), G = o.ground ?? GROUND_H;
     const { m, w, C } = bays(L, o.kind), pass = o.pass ?? [], free = (a, b) => !pass.some((g) => a < g.s1 + 0.25 && b > g.s0 - 0.25);
@@ -118,17 +119,18 @@ export function builder(M, life = null) {
       if (high.length) band(F, mat, split, top0, high, e0);
     }
     // The floors above: windows two to a bay, their sills in line; a ledge at each floor.
-    const per = o.sparse ? 1 : w > 3.9 ? 2 : 1, N = m * per, ww = (L - 0.9) / N;
+    const row = o.row ?? rowOf(L, o.kind, o.sparse);
     const bal = o.balcony && n > 2 && L > 9;
     for (let f = 1; f < n; f++) {
       const h = G + (f - 1) * FLOOR_H, hT = f === n - 1 ? eave : h + FLOOR_H, l = [], tall = bal && f === 1;
-      for (let k = 0; k < N; k++) { const c = 0.45 + ww * (k + 0.5), x = at(F.P(c), 10 + f); if (x < 0.06) continue; l.push({ s0: c - 0.52, s1: c + 0.52, h0: h + (tall ? 0.12 : 0.95), h1: h + 2.45, r: 0.28, fill: x < 0.55 ? 'boards' : 'dark' }); }
+      for (const c of row) { const x = at(F.P(c), 10 + f), own = o.win?.(f, c); if (x < 0.06 && !own) continue; l.push({ s0: c - 0.52, s1: c + 0.52, h0: h + (own?.lo ?? (tall ? 0.12 : 0.95)), h1: h + (own?.hi ?? 2.45), r: 0.28, fill: own?.fill ?? (x < 0.55 ? 'boards' : 'dark') }); }
       band(F, mat, h, hT, l, e1);
       if (o.kind !== 'court' && !tall && !o.sparse) ledge(F, mat, 0, L, h - 0.1, h + 0.1, 0.11, [seed, 0, o.sure, tone ? Math.max(1, tone - 25) : 0]);
       if (tall) {
         // A balcony along it, on vaults or beams, a parapet of boards.
         const d = 1.15, eb = [seed, 0, o.sure, tone], ew = [seed, 0, o.sure, 0];
         ledge(F, mat, 0.2, L - 0.2, h - 0.35, h + 0.1, d, eb);
+        if (o.step) level(F, 'slabs', 0.2, L - 0.2, 0, d - 0.09, h + 0.11, [seed, 2, o.sure, 0]);
         flat(F, 'wood', 0.2, L - 0.2, h + 0.1, h + 1, ew, d - 0.03);
         q('wood', [[...F.P(0.2, d - 0.09), h + 0.1], [...F.P(L - 0.2, d - 0.09), h + 0.1], [...F.P(L - 0.2, d - 0.09), h + 1], [...F.P(0.2, d - 0.09), h + 1]], [-F.n[0], -F.n[1], 0], [[0, 0], [L, 0], [L, 0.9], [0, 0.9]], ew);
         for (const [s, sg] of [[0.2, -1], [L - 0.2, 1]]) q('wood', [[...F.P(s, 0), h - 0.35], [...F.P(s, d - 0.03), h - 0.35], [...F.P(s, d - 0.03), h + 1], [...F.P(s, 0), h + 1]], [F.d[0] * sg, F.d[1] * sg, 0], [[0, 0], [d, 0], [d, 1.35], [0, 1.35]], ew);
@@ -238,6 +240,8 @@ export function builder(M, life = null) {
 
 /** A front's bays: how many, how wide, the middle of each. */
 export function bays(L, kind) { const m = Math.max(1, Math.round((L - 0.9) / (kind === 'court' ? 3.6 : 4.7))), w = (L - 0.9) / m; return { m, w, C: (k) => 0.45 + w * (k + 0.5) }; }
+/** Where the windows of the floors above are: two to a bay, or one. */
+export function rowOf(L, kind, sparse) { const { m, w } = bays(L, kind), N = m * (sparse ? 1 : w > 3.9 ? 2 : 1), ww = (L - 0.9) / N; return Array.from({ length: N }, (_, k) => 0.45 + ww * (k + 0.5)); }
 /** A convex ring moved in by `d` on every side, or by d[i] on the side i (empty when nothing is left). */
 export function shrink(ring, d) {
   let r = open(ring);

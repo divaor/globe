@@ -284,6 +284,7 @@ for (const p of PLACES) {
   // (The river runs elsewhere today.)
   if (p.id === 'river') { places.at(-1).epoch = 'then'; places.push({ ...places.at(-1), id: 'river-now', epoch: 'now', poly: WATER.rivernow }); }
   if (p.go) spots.push({ id: p.id, name: p.name, at, dist: p.go });
+  if (p.top) spots.push({ id: `${p.id}-top`, name: p.top, at, dist: p.go });
   // (Before it, on another ground, there was perhaps a square.)
   if (p.id === 'round') { places.at(-1).epoch = 'now'; places.push({ ...places.at(-1), id: 'round-then', epoch: 'then', poly: [round(footprint('west'))], at: mid(footprint('west')).map(r2) }); }
   if (!p.far) continue;
@@ -342,8 +343,11 @@ console.log(`life: ${life.shops.length} shops (${['bar', 'bakery', 'workshop', '
 const plants = plantsFile(O, { trees: M.trees, open: (x, y) => inMP([x, y], bare), town: shut(up(GROUND)) }), plantFile = save('plants', plants.file);
 console.log(`plants: ${plants.then} about AD 200, ${plants.now} today; ${plantFile.kB} kB`);
 // What a tap in one of them says: as Pompeii's houses have it, each a frame with its rooms.
-const roomKinds = [...new Set(rooms.known.map((r) => r.kind))].sort(), c2 = (v) => Math.round(v * 100) / 100;
-const houses = rooms.known.map((k) => ({ ...(k.host ? { h: k.host } : {}), o: k.o.map(c2), f: k.f.map((v) => Math.round(v * 1e4) / 1e4), l: k.l.map((v) => Math.round(v * 1e4) / 1e4), r: [[roomKinds.indexOf(k.kind), ...k.box.map(c2)]] }));
+const roomKinds = [...new Set([...rooms.known, ...rooms.above].map((r) => r.kind))].sort(), c2 = (v) => Math.round(v * 100) / 100;
+const asHouse = (k) => ({ ...(k.host ? { h: k.host } : {}), o: k.o.map(c2), f: k.f.map((v) => Math.round(v * 1e4) / 1e4), l: k.l.map((v) => Math.round(v * 1e4) / 1e4), r: [[roomKinds.indexOf(k.kind), ...k.box.map(c2)]] }), houses = rooms.known.map(asHouse);
+/** Upstairs (upstairs.mjs): the rooms there, each with how high its floor and its ceiling are; the houses' floors, for the walkers:
+ * under which stairs the ground goes how high, and where one steps from one floor's map (walk.mjs) to the next one's. */
+const upper = rooms.above.map(asHouse), floors = rooms.wells.map((w) => ({ host: w.host, ring: round(shut(w.ring)), floors: w.floors.map((f) => ({ h: c2(f.h), ...(f.up ? { stairs: f.stairs.map(([r, h]) => [r.map((p) => p.map(c2)), c2(h)]), up: f.up.map((p) => p.map(c2)) } : {}) })) }));
 /** French has a space that never breaks before : ; ? ! and inside « ». */
 const french = (k, v) => (k === 'fr' && typeof v === 'string' ? v.replace(/ ([:;?!»])/g, '\u00a0$1').replace(/« /g, '«\u00a0') : v);
 writeFileSync(`${OUT}/city.json`, JSON.stringify({
@@ -353,7 +357,7 @@ writeFileSync(`${OUT}/city.json`, JSON.stringify({
   walks: tracks, doors: life.doors, great: life.great, shops: life.shops, boards: life.boards, mills: life.mills,
   ground: { file: glowFile.file, at: glow.at, size: glow.size, cell: glow.cell }, lamps: lampList(life.lamps),
   ships: quay.ships.map((s) => ({ kind: s.kind, load: s.load, at: s.at.map(r2), ang: Math.round(s.ang * 1e4) / 1e4, L: r2(s.L), B: r2(s.B), n: s.n.map((v) => Math.round(v * 1e4) / 1e4), d: s.d.map((v) => Math.round(v * 1e4) / 1e4), edge: r2(s.edge), deck: r2(s.deck), rail: r2(s.rail), plank: r2(s.plank) })), landing: quay.level, bank: quay.bank.map((l) => l.map((p) => p.map(r1))), ferries: quay.ferries.map(([x, y, a]) => [r1(x), r1(y), r2(a)]), cranes: quay.cranes.map((c) => c.map(r1)),
-  places, kinds: { ...KINDS, basin: BASIN, ...Object.fromEntries(roomKinds.map((k) => [`room-${k}`, ROOMS[k]])) }, labels, spots, dug: dug.map((p) => round(p[0])), meshes: index, bin, light: buf.byteLength, inside: { meshes: inside.index, bin: inFile.file, light: inside.buf.byteLength }, rooms: roomKinds, houses, climb: climb.map(round), plants: plantFile.file, format: 4,
+  places, kinds: { ...KINDS, basin: BASIN, ...Object.fromEntries(roomKinds.map((k) => [`room-${k}`, ROOMS[k]])) }, labels, spots, dug: dug.map((p) => round(p[0])), meshes: index, bin, light: buf.byteLength, inside: { meshes: inside.index, bin: inFile.file, light: inside.buf.byteLength }, rooms: roomKinds, houses, upper, floors, climb: climb.map(round), plants: plantFile.file, format: 4,
 }, french) + '\n');
 const by = {};
 for (const m of index) by[m.mat] = (by[m.mat] ?? 0) + m.ni / 3;

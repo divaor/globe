@@ -16,23 +16,27 @@ const NONE = -99;
  * land: the open ground's height, outside the walls (there every square has a ground to stand on, and the streets are its own);
  * wet: how high the water stands over it, in each time; floor: the ground where there is none; rooms: the houses to walk into, to
  * count those that can be; climb: outlines (x east, y north) inside which, about the older time, the highest ground is meant: seats,
- * stairs, the tops of high bases; solid: whether upright faces of what can be walked on (marble walls, basins) stop a walker too. */
-export function walkable({ name, sets, box: [bx0, bz0, bx1, bz1], streets, print: made, land = null, wet = null, floor = 0, rooms = null, cell: CELL = 0.2, climb = [], solid = false }) {
+ * stairs, the tops of high bases; lids: [outline, from, to]: inside it, about the older time, the highest ground between those two
+ * heights is meant, the later in the list the stronger; only: nothing else counts, and today there is nothing (one floor of a house
+ * upstairs); raw: the map as it is, not gzipped; solid: whether upright faces of what can be walked on (marble walls, basins) stop a walker too. */
+export function walkable({ name, sets, box: [bx0, bz0, bx1, bz1], streets, print: made, land = null, wet = null, floor = 0, rooms = null, cell: CELL = 0.2, climb = [], solid = false, lids = [], only = false, raw = false }) {
 const x0 = Math.floor(bx0), z0 = Math.floor(bz0);
 const w = Math.ceil((bx1 - x0) / CELL), h = Math.ceil((bz1 - z0) / CELL);
 const col = (x) => Math.floor((x - x0) / CELL), row = (z) => Math.floor((z - z0) / CELL);
 
 /** The squares inside those outlines. */
-const high = new Uint8Array(climb.length ? w * h : 0);
-for (const r of climb) {
+const high = new Uint8Array(climb.length ? w * h : 0), lid = new Uint8Array(lids.length ? w * h : 0);
+const inside = (r, on, mark) => {
   const xs = r.map((p) => p[0]), zs = r.map((p) => -p[1]);
   for (let j = Math.max(0, row(Math.min(...zs))); j <= Math.min(h - 1, row(Math.max(...zs))); j++) {
     const z = z0 + (j + 0.5) * CELL, cut = [];
     for (let k = 0; k < r.length; k++) { const a = k, b = (k + 1) % r.length; if ((zs[a] > z) !== (zs[b] > z)) cut.push(xs[a] + ((z - zs[a]) * (xs[b] - xs[a])) / (zs[b] - zs[a])); }
     cut.sort((a, b) => a - b);
-    for (let c = 0; c + 1 < cut.length; c += 2) for (let i = Math.max(0, col(cut[c] + CELL / 2)); i < w && x0 + (i + 0.5) * CELL < cut[c + 1]; i++) high[j * w + i] = 1;
+    for (let c = 0; c + 1 < cut.length; c += 2) for (let i = Math.max(0, col(cut[c] + CELL / 2)); i < w && x0 + (i + 0.5) * CELL < cut[c + 1]; i++) on[j * w + i] = mark;
   }
-}
+};
+for (const r of climb) inside(r, high, 1);
+lids.forEach((l, k) => inside(l[0], lid, k + 1));
 
 /** Every triangle of an epoch: its corners (x, y, z in metres, one after the other) and whether it is ground. */
 function triangles(epoch, each) {
@@ -62,6 +66,9 @@ function reachable(epoch) {
       const y = t[1] + u * (t[4] - t[1]) + v * (t[7] - t[1]), k = j * w + i, was = g[k];
       if (y > top[k]) top[k] = y;
       if (!ground) continue;
+      const under = epoch === 'then' && lid[k] ? lids[lid[k] - 1] : null;
+      if (under) { if (y >= under[1] && y <= under[2] && y > was) g[k] = y; continue; }
+      if (only) continue;
       if (epoch === 'then' && high[k]) { if (y > was) g[k] = y; continue; }
       if (y < 1.6 ? was > 1.6 || y > was : was === NONE || (was > 1.6 && y < was)) g[k] = y;
     }
@@ -102,8 +109,9 @@ function reachable(epoch) {
       }
     }
   });
-  // (Outside the walls, terraces stand over open ground: nothing leads straight up or down such an edge.)
-  if (land) { const edge = []; for (let j = 0; j < h - 1; j++) for (let i = 0; i < w - 1; i++) { const k = j * w + i; for (const o of [k + 1, k + w]) if (Math.abs(g[k] - g[o]) > STEP) edge.push(k, o); } for (const k of edge) shut[k] = 1; }
+  // (Outside the walls, terraces stand over open ground, and upstairs a landing ends over the steps below: nothing leads straight up or
+  // down such an edge.)
+  if (land || only) { const edge = []; for (let j = 0; j < h - 1; j++) for (let i = 0; i < w - 1; i++) { const k = j * w + i; for (const o of [k + 1, k + w]) if (Math.abs(g[k] - g[o]) > STEP) edge.push(k, o); } for (const k of edge) shut[k] = 1; }
   // From every street's middle, on and on.
   const seen = new Uint8Array(w * h), next = new Int32Array(w * h);
   let n = 0;
@@ -164,6 +172,7 @@ EPOCHS.forEach((epoch, e) => {
   }
   console.log(`${name}, ${epoch}: ${(n * CELL * CELL / 1e4).toFixed(1)} ha within reach of the streets, ${(inCourts * CELL * CELL / 1e4).toFixed(1)} ha in ${courts} courts and gardens walled in`);
 });
+if (raw) return out;
 const gz = gzipSync(out, { level: 9 });
 gz[9] = 3; // the same bytes from every system
 console.log(`${name}: ${w} × ${h} squares of ${CELL * 100} cm, ${(gz.length / 1024).toFixed(0)} KB`);

@@ -193,7 +193,8 @@ const colour1 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 	const face = vExt.y;
 	const uv = vTuv;
 	const xz = vWPos.xz;
-	const y = vWPos.y;
+	// (Upstairs, in Ostia: the floor's height, in decimetres.)
+	const y = vWPos.y.sub( select( vExt.w.greaterThan( 1.5 ), vExt.w.mul( .1 ), 0. ) );
 	const far = smoothstep( 25., 140., distance( camPos, vWPos ) );
 	const c = vec3( .8 ).toVar();
 
@@ -878,7 +879,8 @@ const colour26 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 	// The forum's paving: slabs of travertine in rows.
 
-	const g = xz.div( vec2( 1.6, .9 ) ).toVar();
+	// (Of a step's front, by the 1 in w: one stone after the other along it.)
+	const g = select( vExt.w.greaterThan( .5 ), vec2( uv.x.div( 1.6 ).add( floor( uv.y.mul( 5. ).add( .5 ) ).mul( .37 ) ), .5 ), xz.div( vec2( 1.6, .9 ) ) ).toVar();
 	g.x.addAssign( mod( floor( g.y ), 2. ).mul( .5 ) );
 	const id = floor( g );
 	const f = fract( g );
@@ -1061,10 +1063,10 @@ const colour32 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 	const far = smoothstep( 25., 140., distance( camPos, vWPos ) );
 	const c = vec3( .8 ).toVar();
 
-	// What the baskets held, heaped: apples, pomegranates, figs, onions, olives or eggs; or a loaf (6), scored into eight.
+	// What the baskets held, heaped: apples, pomegranates, figs, onions, olives or eggs; or a loaf (6), scored into eight; painted leaves (7).
 
 	const k = int( vExt.w.add( .5 ) );
-	const b = select( k.equal( 0 ), vec3( .66, .18, .08 ), select( k.equal( 1 ), vec3( .62, .14, .1 ), select( k.equal( 2 ), vec3( .3, .15, .26 ), select( k.equal( 3 ), vec3( .74, .52, .3 ), select( k.equal( 4 ), vec3( .2, .22, .12 ), select( k.equal( 5 ), vec3( .9, .86, .76 ), vec3( .72, .46, .22 ) ) ) ) ) ) );
+	const b = select( k.equal( 0 ), vec3( .66, .18, .08 ), select( k.equal( 1 ), vec3( .62, .14, .1 ), select( k.equal( 2 ), vec3( .3, .15, .26 ), select( k.equal( 3 ), vec3( .74, .52, .3 ), select( k.equal( 4 ), vec3( .2, .22, .12 ), select( k.equal( 5 ), vec3( .9, .86, .76 ), select( k.equal( 7 ), vec3( .36, .47, .24 ), vec3( .72, .46, .22 ) ) ) ) ) ) ) );
 
 	If( k.equal( 6 ), () => {
 
@@ -1165,6 +1167,27 @@ const colour34 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 	const black = vec3( .15, .14, .14 );
 	c.assign( select( seed.lessThan( .25 ), white, select( seed.lessThan( .5 ), black, select( seed.lessThan( .75 ), mix( vec3( .6, .34, .26 ), white, chips.mul( .85 ) ), mix( white, black, lozenge ) ) ) ) );
 	c.mulAssign( mix( .97, add( .84, mul( .24, stone ) ), near.mul( select( seed.greaterThan( .5 ).and( seed.lessThan( .75 ) ), .3, 1. ) ) ) );
+
+	// Ostia's houses, by the number in w: small bricks on edge laid in a herringbone (1), large bricks (2), plain mortar (3).
+	If( vExt.w.greaterThan( .5 ), () => {
+
+		const p = uv.div( .03 );
+		const id = floor( p );
+		const f = fract( p );
+		const d = mod( id.x.sub( id.y ), 8. );
+		const flat = d.lessThan( 3.5 );
+		const brick = select( flat, vec2( id.x.sub( d ), id.y ), vec2( id.x.add( .5 ), id.y.sub( sub( 7., d ) ) ) );
+		const across = select( flat, f.y, f.x );
+		const along = select( flat, d.add( f.x ), sub( 7., d ).add( f.y ) );
+		const joint = max( sub( 1., smoothstep( .05, .15, min( across, sub( 1., across ) ) ) ), sub( 1., smoothstep( .05, .15, min( along, sub( 4., along ) ) ) ) );
+		const spike = mix( mix( vec3( .66, .38, .25 ), vec3( .76, .53, .34 ), h12( brick ) ), vec3( .62, .55, .46 ), joint.mul( .75 ) );
+		const q2 = uv.div( .58 );
+		const id2 = floor( q2 );
+		const e2 = abs( fract( q2 ).sub( .5 ) );
+		const big = mix( mix( vec3( .64, .37, .26 ), vec3( .74, .48, .34 ), h12( id2 ) ), vec3( .62, .55, .47 ), smoothstep( .483, .492, max( e2.x, e2.y ) ) );
+		c.assign( select( vExt.w.lessThan( 1.5 ), mix( vec3( .69, .46, .31 ), spike, near ), select( vExt.w.lessThan( 2.5 ), big, vec3( .6, .52, .45 ) ) ) );
+
+	} );
 
 	return srgb( clamp( c, 0., 1. ) );
 
