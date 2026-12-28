@@ -851,6 +851,20 @@ A backup made as Atlas Globe still opens.
     historians say.
   - Also a filter, **Religions through time** (People): the main religion, the main branch, or one religion's part of the
     people, at the Time machine's date. Followers before about 1850 are estimates, and the panel says how sure they are.
+- **Myths and legends (Filters → Culture → Myths and legends, v0.103.0):** 280 stories from every part of the world,
+  each where it is set or was told: how the world began, great floods, heroes, monsters, tricksters, lost cities, how
+  peoples and cities began, ghosts, and love and loss.
+  - The ring of a story's sign has the colour of what lies behind it: something that happened, somebody who lived or a real
+    place; something people saw; an idea; an invention by somebody we know of; or nobody knows. A paler ring means that the
+    link is debated.
+  - A card tells the story, what it meant, what really happened and how sure that is, how old it may be and what is left of
+    it today, with its sources. It keeps apart when the story is set, when it was first written down and how long it may
+    have been told. The stories of living faiths are called sacred stories, with what they mean to those who believe them
+    beside what historians know; Indigenous stories are ones their peoples have shared, told under their names.
+  - *The same idea elsewhere* leads from a story to other peoples' that share it: the flood, stolen fire, twins, the king
+    who will return... Options pick a theme, what lies behind the stories, or one of the 26 ideas on its own.
+  - At a past date the map has the stories known by then: a whole ring if already written down, a broken one if only told.
+  - Countries' cards name their stories, and the search finds a story by any of its names.
 - **Customs of the world (Explore → Customs of the world, v0.95.0):** what is usual, accepted, frowned upon or against
   the law today, country by country.
   - 34 subjects in six themes, for 201 countries: at home and at the table (shoes indoors, eating with your hand, the left
@@ -1927,6 +1941,10 @@ country's or region's people followed what, at the dates when it changed, writte
 censuses; 2010 and 2020 are the Pew Research Center's figures (through Our World in Data, CC BY 4.0). Followers are those parts
 times the people living there then (`then/population.json`: HYDE, Gapminder and the UN), with China and India scaled to the
 Maddison Project Database 2023 (CC BY 4.0). The pages are written by hand from the works each one lists.
+
+**Myths and legends** (`scripts/data/legends/build-legends.mjs` builds `public/data/legends/`, v0.103.0; the format and the
+rules are in `scripts/data/legends/README.md`): written for this app, one file per part of the world, from the old texts,
+collections of oral tradition, museums and studies named on each card. `npm run test:legends` checks them.
 
 **Customs of the world** (`scripts/data/customs/build-customs.mjs` builds `public/data/customs/` and `src/customs/subjects.ts`,
 v0.95.0; the format, the levels and the rules of writing in `scripts/data/customs/README.md`; its `--check` is in `npm run

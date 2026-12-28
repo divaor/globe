@@ -1,0 +1,53 @@
+// Checks Myths and legends (v0.103.0) with Node, on the real stories: every theme, everything that can lie behind a story and
+// every shared idea has enough of them; "The same idea elsewhere" on a card (src/layers/legends-data.ts, kin) names other
+// peoples' stories only, each once; the countries' cards file agrees with the stories; and the filter's choices are the
+// words the data uses.
+// Usage: node scripts/test/legends.mjs [--thin]   (--thin lists the ideas and themes with the fewest stories)
+import path from 'node:path';
+import fs from 'node:fs';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+const { rolldown } = await import('rolldown');
+const bundle = await rolldown({ input: path.join(ROOT, 'src/layers/legends-data.ts'), platform: 'neutral', logLevel: 'silent' });
+const { output } = await bundle.generate({ format: 'esm' });
+const G = await import(`data:text/javascript;base64,${Buffer.from(output[0].code).toString('base64')}`);
+const J = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
+
+let failed = 0;
+const check = (ok, msg) => { console.log(`${ok ? 'ok  ' : 'FAIL'} ${msg}`); if (!ok) failed++; };
+const all = J('public/data/legends/legends.json').legends, homes = J('public/data/legends/countries.json');
+const tally = (choices, of) => choices.map((c) => [c.value, all.filter((l) => of(l, c.value)).length]).sort((a, b) => a[1] - b[1]);
+
+const themes = tally(G.LEGEND_KINDS, (l, v) => l.k === v), behind = tally(G.LEGEND_BEHIND, (l, v) => l.b === v), ideas = tally(G.LEGEND_MOTIFS, (l, v) => l.m.includes(v));
+if (process.argv.includes('--thin')) for (const t of [themes, behind, ideas]) console.log(t.map(([v, n]) => `${v} ${n}`).join(', '));
+check(all.length >= 250, `${all.length} stories, at home in ${Object.keys(homes.c).length} countries`);
+check(themes[0][1] >= 8, `each theme has at least ${themes[0][1]} (${themes[0][0]})`);
+// Few stories have a source that nobody can guess at, and the cards say so rather than fill a number.
+check(behind[0][1] >= 5, `each answer to "What lies behind it" has at least ${behind[0][1]} (${behind[0][0]})`);
+check(ideas[0][1] >= 3, `each shared idea has at least ${ideas[0][1]} (${ideas[0][0]})`);
+const known = (list) => new Set(list.map((c) => c.value));
+const K = known(G.LEGEND_KINDS), B = known(G.LEGEND_BEHIND), M = known(G.LEGEND_MOTIFS);
+const strange = all.filter((l) => !K.has(l.k) || !B.has(l.b) || l.m.some((m) => !M.has(m)) || (l.s && !G.SURE[l.s]));
+check(!strange.length, `the filter knows every word the stories use${strange.length ? `: not in ${strange.map((l) => l.id).join(', ')}` : ''}`);
+
+// The same idea elsewhere.
+const bad = [], lonely = [];
+for (const l of all) {
+  const k = G.kin(l, all);
+  if (k.length > 6 || new Set(k.map((x) => x.l.id)).size !== k.length || k.some((x) => x.l === l || !l.m.includes(x.idea) || !x.l.m.includes(x.idea) || x.l.c.some((c) => l.c.includes(c)))) bad.push(l.id);
+  if (l.m.length && !k.length) lonely.push(l.id);
+}
+check(!bad.length, `"The same idea elsewhere" names other peoples' stories only, each once${bad.length ? `: wrong for ${bad.join(', ')}` : ''}`);
+check(lonely.length <= all.length * 0.02, `${all.filter((l) => l.m.length).length} stories share an idea; ${lonely.length} of them find no other people that does${lonely.length ? ` (${lonely.join(', ')})` : ''}`);
+
+// The countries' cards.
+const wrong = Object.entries(homes.c).filter(([c, list]) => !list.length || list.some((i) => !all[i].c.includes(c)));
+check(homes.n.length === all.length && homes.n.every((n, i) => n.length === 6 && n[1] === all[i].n[0]) && !wrong.length, `the countries' cards list the stories at home there (Greece: ${homes.c.GRC?.slice(0, 3).map((i) => homes.n[i][1]).join(', ')})`);
+// The year slider: something to see, and more with time.
+const by = (y) => [all.filter((l) => l.y <= y).length, all.filter((l) => l.y > y && l.t != null && l.t <= y).length];
+const steps = [-2000, -500, 500, 1500, 1900].map((y) => [y, ...by(y)]);
+check(steps.every(([, w], i) => !i || w > steps[i - 1][1]) && steps[0][1] >= 2 && steps[3][2] >= 40, `at a past date, written down and told aloud: ${steps.map(([y, w, t]) => `${y}: ${w} + ${t}`).join('; ')}`);
+
+console.log(failed ? `\n${failed} check(s) failed` : '\nall checks passed');
+process.exit(failed ? 1 : 0);
