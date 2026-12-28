@@ -4,6 +4,7 @@
 // filter "Languages through time" (layer.ts), at the Time machine's date: while the panel is open its slider takes the place
 // of the Time machine's bar.
 import { ChevronLeft, ChevronRight, MessagesSquare, Pause, Play } from 'lucide';
+import { geoDistance } from 'd3-geo';
 import type { App } from '../app/app';
 import type { Shell } from '../ui/shell';
 import type { TimeMachine } from '../then/machine';
@@ -12,9 +13,10 @@ import { h, icon, segmented, englishNote, add } from '../ui/dom';
 import { areaChart, pair, type Areas, type Scale } from '../ui/areas';
 import { L, Lc, tx } from '../app/i18n';
 import { loadJSON } from '../data/store';
+import { spread } from '../data/spread';
 import { dateText, dateTitle } from '../then/filters';
 import { searchTongues } from './search';
-import { LAYER, hooks, middle, pickedOf, tapZone, tonguesLayer, viewOf } from './layer';
+import { LAYER, areaOf, hooks, middle, pickedOf, tapZone, tonguesLayer, viewOf } from './layer';
 import { article, type Article } from './page';
 import { family, familyTree, type Tree } from './tree';
 import {
@@ -28,6 +30,8 @@ const STEP = 10, LEAP = 20, TICK = 260;
 /** The dates a place's chart is drawn at. */
 const YEARS = Array.from({ length: Math.floor((LAST - FIRST) / 20) + 1 }, (_, i) => FIRST + i * 20);
 const SCALE: Scale = { years: YEARS, ticks: [FIRST, LAST, 1000, 1, 1500, 500], last: LAST };
+/** How far apart two places are, in degrees. */
+const apart = (a: [number, number], b: [number, number]) => (geoDistance(a, b) * 180) / Math.PI;
 interface Moment { y: number; at: [number, number]; zoom?: number; view?: View; icon: string; t: T2; x: T2 }
 /** What a place spoke at the date: `update` moves it to a new one. */
 interface PlaceView { id: string; parts: () => HTMLElement[]; update: () => void }
@@ -171,11 +175,8 @@ export class Tongues {
     // At a date when it was spoken: the one shown, or the middle of its life.
     else if (now < a || (b != null && now > b)) this.date(b != null ? Math.round((a + b) / 20) * 10 : Math.min(LAST, a + 100));
     this.render();
-    // Where most of its speakers were.
-    let best: string | null = null, top = 0;
-    for (const z of zones()) { const v = byLanguage(homeAt(z.id, yearNow()))[id] ?? 0; if (v > top) { top = v; best = z.id; } }
-    if (!best) best = zones().find((z) => [...stepAt(z.id, 'court', yearNow()), ...stepAt(z.id, 'written', yearNow())].map(rolled).includes(id))?.id ?? null;
-    if (best) this.fly(middle(best), 3.8);
+    const r = this.reach(id);
+    if (r) this.fly([r.lon, r.lat], this.closer(r.span * 1.15, 2.6));
   }
 
   private render() {
@@ -305,6 +306,15 @@ export class Tongues {
   }
 
   // ---- A place ---------------------------------------------------------------------------------------------------------
+
+  /** Where a language is at the date: the places where a good part speak it at home, or some do, or only courts and writers. */
+  private reach(id: string) {
+    const y = yearNow(), said = zones().map((z) => [z.id, byLanguage(homeAt(z.id, y))[id] ?? 0] as const), at = (min: number) => said.filter(([, v]) => v >= min).map(([z]) => z);
+    const list = [at(20), at(2), zones().filter((z) => [...stepAt(z.id, 'court', y), ...stepAt(z.id, 'written', y)].map(rolled).includes(id)).map((z) => z.id)].find((l) => l.length) ?? [];
+    return spread(list.map((z) => { const m = middle(z); return { lon: m[0], lat: m[1], area: areaOf(z) }; }));
+  }
+  /** The zoom that shows so many degrees, no wider than `least` and never so close that the neighbours are lost. */
+  private closer(span: number, least: number) { const v = this.app.renderer.view; return Math.max(least, Math.min(9, v.fitZoom(span, span, 0.9))); }
 
   private setPlace(id: string) {
     this.place = id;
@@ -471,7 +481,7 @@ export class Tongues {
     loadPage(id).then((p) => {
       if (this.lang !== id || !el.isConnected) return;
       const a = this.article = article(p, {
-        go: (s) => { this.stop(); if (s.view) this.setView(s.view); this.date(s.y); this.fly(s.at, s.zoom ?? 4.6); },
+        go: (s) => { this.stop(); if (s.view) this.setView(s.view); this.date(s.y); const r = this.reach(id); this.fly(s.at, this.closer(r ? 2 * apart(s.at, [r.lon, r.lat]) + r.span : 180, s.zoom ?? 4.6)); },
         date: (y) => { this.stop(); this.date(y); },
       });
       intro.className = ''; intro.textContent = tx(p.intro);
