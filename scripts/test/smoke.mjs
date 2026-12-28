@@ -11357,11 +11357,11 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await page.tap('[data-game-open="where"]');
   await page.waitForTimeout(1800);
   const panel = await F(() => ({ chips: [...document.querySelectorAll('[data-fill="where"] [data-where]')].map((b) => b.dataset.where).join(), on: document.querySelector('[data-fill="where"] .chip.on')?.dataset.where, level: [...document.querySelectorAll('[data-fill="level"] .seg-btn')].map((b) => b.textContent + (b.classList.contains('on') ? '*' : '')).join('/'), desc: document.querySelector('[data-fill="level-desc"]')?.textContent ?? '' }));
-  check(/Where is it from\?/.test(tile) && panel.chips === 'breeds,art,books,music,people,inventions,buildings,dishes,legends,mixed' && panel.on === 'mixed' && panel.level === 'Easy*/Hard' && /best-known/.test(panel.desc),
+  check(/Where is it from\?/.test(tile) && panel.chips === 'breeds,art,books,music,people,inventions,buildings,dishes,legends,creatures,mixed' && panel.on === 'mixed' && panel.level === 'Easy*/Hard' && /best-known/.test(panel.desc),
     `Where is it from? from the Map games list: ${panel.chips}, ${panel.on} on, ${panel.level} ("${panel.desc}")`);
   // Each category's map counts its own countries, and Hard only those with something less known.
   const counts = {};
-  for (const c of ['breeds', 'art', 'books', 'music', 'people', 'inventions', 'buildings', 'dishes', 'legends', 'mixed']) {
+  for (const c of ['breeds', 'art', 'books', 'music', 'people', 'inventions', 'buildings', 'dishes', 'legends', 'creatures', 'mixed']) {
     await page.tap(`[data-where="${c}"]`);
     await page.waitForTimeout(700);
     counts[c] = +((await text('[data-fill="world"]')).match(/of (\d+)/)?.[1] ?? 0);
@@ -11370,8 +11370,8 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await page.waitForTimeout(500);
   counts.hard = +((await text('[data-fill="world"]')).match(/of (\d+)/)?.[1] ?? 0);
   const hardDesc = await text('[data-fill="level-desc"]');
-  const lists = ['art', 'books', 'music', 'inventions', 'buildings', 'dishes', 'legends'];
-  const WHERE_MIN = { art: 55, books: 110, music: 120, inventions: 50, buildings: 170, dishes: 130, legends: 80 };
+  const lists = ['art', 'books', 'music', 'inventions', 'buildings', 'dishes', 'legends', 'creatures'];
+  const WHERE_MIN = { art: 55, books: 110, music: 120, inventions: 50, buildings: 170, dishes: 130, legends: 80, creatures: 55 };
   check(counts.breeds >= 90 && counts.people >= 180 && lists.every((c) => counts[c] >= WHERE_MIN[c]) && counts.mixed >= Math.max(...Object.values(counts).slice(0, 9)) && counts.hard > 100 && counts.hard < counts.mixed && /less known/.test(hardDesc),
     `countries in each map: ${Object.entries(counts).map(([k, v]) => `${k} ${v}`).join(', ')} ("${hardDesc}")`);
   // Animal breeds in Central America, Easy: Mexico's is the Chihuahua.
@@ -12493,7 +12493,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await page.locator('.country-card [data-legends="country"]').click().catch(() => {}); await wait(1500);
   check(/Myths and legends .+ and \d+ more/.test(gr) && await F(() => window.atlas.app.isActive('legends')), `Greece's card: ${/Myths and legends .{0,90}/.exec(gr)?.[0]}…; its button turns the filter on`);
   const got = []; for (const [q, w] of [['Bigfoot', /Sasquatch|Bigfoot/], ['King Arthur', /Arthur/], ['La Llorona', /Llorona/], ['Atlantis', /Atlantis/]]) got.push([q, (await find(q)).slice(0, 3).join(' | '), w]);
-  check(got.every(([, r, w]) => w.test(r) && /Myths and legends/.test(r)), `the search: ${got.map(([q, r]) => `"${q}" → ${r.slice(0, 70)}`).join('; ')}`);
+  check(got.every(([q, r, w]) => w.test(r) && (/Bigfoot|Llorona/.test(q) ? /Folk creatures/ : /Myths and legends/).test(r)), `the search: ${got.map(([q, r]) => `"${q}" → ${r.slice(0, 70)}`).join('; ')}`);
   check(!errors.length, `no page errors in Myths and legends${errors.length ? ': ' + errors.join(' | ') : ''}`);
   await ctx.close();
 
@@ -12509,8 +12509,8 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   }
 }
 
-// 106. The big stories of the myths and legends (v0.104.0), on a phone. Their tile in Time travel lists the ten stories and
-// leads to the map of single legends; a legend's card there opens the big story at the step that tells it, with that item's
+// 106. The big stories of the myths and legends (v0.104.0), on a phone. Their tile in Time travel lists the twelve stories (two about folk creatures, v0.106.0)
+// and leads to the map of single legends; a legend's card there opens the big story at the step that tells it, with that item's
 // card; a story opens at its first step and ends today. The search finds a story and a famous subject told inside one. In
 // Spanish the names and texts are Spanish.
 {
@@ -12520,8 +12520,8 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await page.tap('[data-dock="explore"]'); await wait(250); await page.tap('.menu [data-menu="time"]'); await wait(300);
   await F(() => [...document.querySelectorAll('.mode-card')].find((c) => c.textContent.includes('Myths and legends'))?.click());
   await page.waitForSelector('.war-card', { timeout: 15000 }).catch(() => {});
-  const TEN = ['the-great-flood', 'how-the-world-began', 'here-be-dragons', 'tricksters', 'the-land-of-the-dead', 'lands-that-never-were', 'when-legends-remember', 'king-arthur', 'vampires-and-dracula', 'from-sea-serpents-to-bigfoot'];
-  const cards = await F(() => [...document.querySelectorAll('.war-card')].map((c) => [c.dataset.war, c.innerText.replace(/\s+/g, ' ').length])), missing = TEN.filter((id) => !cards.some((c) => c[0] === id));
+  const TWELVE = ['the-parade-of-the-yokai', 'the-little-people', 'the-great-flood', 'how-the-world-began', 'here-be-dragons', 'tricksters', 'the-land-of-the-dead', 'lands-that-never-were', 'when-legends-remember', 'king-arthur', 'vampires-and-dracula', 'from-sea-serpents-to-bigfoot'];
+  const cards = await F(() => [...document.querySelectorAll('.war-card')].map((c) => [c.dataset.war, c.innerText.replace(/\s+/g, ' ').length])), missing = TWELVE.filter((id) => !cards.some((c) => c[0] === id));
   check(!missing.length && cards.every((c) => c[1] > 60), `Myths and legends: ${cards.length} stories, each with what it tells${missing.length ? ` (missing ${missing.join(', ')})` : ''}`);
   await F(() => document.querySelector('.story-browse-all[data-filter="legends"]')?.click());
   await page.waitForFunction(() => window.atlas.app.instance('legends')?.ready, null, { timeout: 30000 }).catch(() => {});
@@ -12530,8 +12530,8 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   // From a legend's card to the big story that tells it, at its step and with its card open.
   const all = await F(async () => (await (await fetch('data/legends/legends.json')).json()).legends.map((l) => ({ id: l.id, name: l.n[0] })));
   for (const [id, story, word] of [['bridge-of-the-gods', 'when-legends-remember', /The mountain in the river/], ['anansi', 'tricksters', /Ananse at home/], ['yeti', 'from-sea-serpents-to-bigfoot', /The scalp that went to London/]]) {
-    await F((n) => { const a = window.atlas.app, l = a.instance('legends'), it = l.def.search((x) => (x === n ? 100 : 0), l, 'en')[0]; it.open({ card: (...x) => window.atlas.shell.card.showCustom(...x) }); }, all.find((l) => l.id === id).name);
-    await wait(700);
+    await F((id) => window.atlas.app.emit('open-legend', id), id);
+    await page.waitForFunction((n) => document.querySelector('.country-card:not([hidden])')?.innerText.includes(n), all.find((l) => l.id === id).name, { timeout: 15000 }).catch(() => {}); await wait(700);
     await F(() => [...document.querySelectorAll('.country-card:not([hidden]) button, .country-card:not([hidden]) a')].find((b) => b.textContent.trim() === 'Open its story')?.click());
     await page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {}); await wait(2200);
     const m = await F(M);
@@ -12598,10 +12598,11 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(rows.length === 10 && rows.every(([e, n]) => e && n && !n.includes(e)), `the ten claims at the end, each with its picture: ${rows.slice(0, 2).map((r) => r.join(' ')).join('; ')}`);
   const chips = await F(() => [...document.querySelectorAll('[data-claim-story]')].map((b) => [b.dataset.claimStory, b.textContent]));
   await F(() => document.querySelector('[data-claim-story]')?.click());
-  await page.waitForFunction(() => document.querySelector('.warbar') || window.atlas.app.isActive('legends'), null, { timeout: 20000 }).catch(() => {}); await wait(1200);
+  // (A folk creature opens its card on the Folk creatures map, a single legend on that of the legends.)
+  await page.waitForFunction(() => document.querySelector('.warbar') || document.querySelector('.country-card:not([hidden]) .legend-parts'), null, { timeout: 20000 }).catch(() => {}); await wait(1200);
   const opened = await F(() => [window.atlas.app.mode, window.atlas.time.stories.myths.story?.id ?? null, document.querySelector('.warbar .wb-title')?.textContent ?? '', !!document.querySelector('.learn-card:not([hidden])')]);
-  check(chips.length >= 3 && (opened[0] === 'myths' || await F(() => window.atlas.app.isActive('legends'))) && !opened[3], `the end links to ${chips.length} stories (${chips.map((c) => c[1]).join(', ')}); one opens: ${opened.slice(0, 3).join(', ')}`);
-  await F(() => document.querySelector('.warbar .wb-exit')?.click()); await wait(700);
+  check(chips.length >= 3 && (opened[0] === 'myths' || await F(() => (window.atlas.app.isActive('legends') || window.atlas.app.isActive('creatures')) && !!document.querySelector('.country-card:not([hidden]) .legend-parts'))) && !opened[3], `the end links to ${chips.length} stories (${chips.map((c) => c[1]).join(', ')}); one opens: ${opened.slice(0, 3).join(', ')}`);
+  await F(() => { document.querySelector('.warbar .wb-exit')?.click(); window.atlas.app.deactivate('creatures'); }); await wait(700);
   // A legend that has no big story opens its card on the map.
   await F(() => window.atlas.app.emit('open-legend', 'lady-godiva')); await wait(2500);
   const godiva = await F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
@@ -12637,6 +12638,98 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const esq = await es.page.evaluate(() => [document.querySelector('.learn-card .quiz-q')?.textContent, document.querySelector('.learn-card .quiz-item')?.textContent, [...document.querySelectorAll('.learn-card .quiz-opt')].map((b) => b.textContent).join('/')]);
   check(/¿Real, leyenda o un poco de las dos\?/.test(esq[0] ?? '') && /Leyenda/.test(esq[2]) && !es.errors.length, `en español: ${esq.join(' ')}`);
   await es.ctx.close();
+}
+
+// 108. Folk creatures (v0.106.0), on a phone. The filter, turned on from the search, has every being on the map; a tap on the
+// aluxes opens their card: what they look like, their story, how to keep them happy, what lies behind them, others like them
+// elsewhere, whose buttons go there, and their big story. One sort leaves only those; at a past date only those known by then;
+// a country's card names its creatures; the search finds each once; with both filters on, each is drawn once. The game Where
+// is it from? asks creatures, with what each looks like as the clue. In Spanish and in German.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=20,30,1.6&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg), wait = (ms) => page.waitForTimeout(ms);
+  const all = (await F(() => fetch('data/legends/legends.json').then((r) => r.json()))).legends, beings = all.filter((x) => x.cr);
+  const cardText = () => F(() => (document.querySelector('.country-card:not([hidden])')?.innerText ?? '').replace(/\s+/g, ' '));
+  const find = async (text) => {
+    await F(() => { if (!window.atlas.shell.search.isOpen) window.atlas.shell.search.open(); });
+    await page.waitForFunction(() => { const s = window.atlas.shell.search; return s.places && s.loading.size === 0; }, null, { timeout: 60000 }).catch(() => {});
+    await page.fill('.search-field', text); await wait(400);
+    return F(() => [...document.querySelectorAll('.search-results .search-item')].map((b) => b.innerText.replace(/\s+/g, ' ').trim()).filter(Boolean));
+  };
+  const f0 = await find('mythical creatures');
+  await F(() => [...document.querySelectorAll('.search-results .search-item')].find((b) => /Folk creatures/.test(b.innerText))?.click());
+  await page.waitForFunction(() => window.atlas.app.instance('creatures')?.ready, null, { timeout: 30000 }).catch(() => {});
+  await F(() => window.atlas.shell.search.close?.()); await wait(1200);
+  const title = (id = 'creatures') => F((id) => { const l = window.atlas.app.instance(id), g = l?.def.legend(l, 'en'); return g ? `${g.title} | ${g.items.map((i) => i.label).join('; ')}` : ''; }, id);
+  const t0 = await title();
+  check(/Folk creatures/.test(f0.slice(0, 3).join('|')) && t0.startsWith(`${beings.length} creatures`) && beings.length >= 180, `found as "mythical creatures" and turned on: ${t0}`);
+
+  const tap = async (id, zoom = 6) => {
+    const l = all.find((x) => x.id === id);
+    await F(({ at, zoom }) => { const a = window.atlas.app, v = a.renderer.view; Object.assign(v, { lon: at[0], lat: at[1], zoom }); a.renderer.requestRender(); }, { at: l.at, zoom });
+    await wait(900);
+    await F((at) => { const p = window.atlas.app.renderer.view.project(at[0], at[1]); window.atlas.app.emit('tap', p[0], p[1]); }, l.at);
+    await page.waitForFunction((n) => document.querySelector('.country-card:not([hidden]) .legend-parts') && document.querySelector('.country-card').innerText.includes(n), l.n[0], { timeout: 8000 }).catch(() => {});
+    return cardText();
+  };
+  const alux = all.find((x) => x.id === 'aluxes'), c1 = await tap('aluxes');
+  check(c1.includes(alux.n[0]) && /Little people and house spirits/.test(c1) && ['What it looks like', 'The story', 'To keep it away, or happy', 'What it meant', 'What lies behind it', 'Today', 'Sources:', 'Oldest record'].every((w) => c1.toLowerCase().includes(w.toLowerCase())) && !/What really happened/i.test(c1),
+    `the aluxes: ${c1.slice(0, 200)}…`);
+  const like = await F(() => [...document.querySelectorAll('.country-card [data-legend]')].map((b) => [b.dataset.legend, b.textContent])), other = all.find((x) => x.id === like[0]?.[0]);
+  if (other) { await page.locator(`.country-card [data-legend="${other.id}"]`).click(); await wait(2500); }
+  const c2 = await cardText(), at2 = await F(() => { const v = window.atlas.app.renderer.view; return [v.lon, v.lat]; });
+  check(like.length >= 3 && other?.cr === 'little' && c2.includes(other.n[0]) && Math.abs(at2[1] - other.at[1]) < 12, `others like them elsewhere: ${like.map((x) => x[1]).join(', ')}; the button goes there (${c2.slice(0, 60)}…)`);
+  await tap('tengu');
+  await F(() => [...document.querySelectorAll('.country-card:not([hidden]) button, .country-card:not([hidden]) a')].find((b) => b.textContent.trim() === 'Open its story')?.click());
+  await page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {}); await wait(2000);
+  const story = await F(() => [window.atlas.time.stories.myths.story?.id, document.querySelector('.warbar .wb-title')?.textContent ?? '']);
+  check(story[0] === 'the-parade-of-the-yokai' && !!story[1], `the tengu's card opens its big story: ${story.join(', ')}`);
+  await F(() => document.querySelector('.warbar .wb-exit')?.click()); await wait(900);
+  await F(() => window.atlas.app.activate('creatures')); await wait(500);
+
+  // The options, a past date, and both filters at once.
+  const only = async (o) => { await F((o) => { for (const k of ['sort', 'behind']) window.atlas.app.setOption('creatures', k, o[k] ?? 'all'); }, o); await wait(300); return Number(/^(\d+)/.exec(await title())?.[1] ?? 0); };
+  const nW = await only({ sort: 'water' }), nT = await only({ behind: 'seen' });
+  check(nW === beings.filter((l) => l.cr === 'water').length && nW >= 15 && nT === beings.filter((l) => l.b === 'seen').length && nT > 0, `the options: ${nW} in rivers, lakes and the sea, ${nT} from something people saw`);
+  await only({});
+  await F(() => window.atlas.then.set(1500)); await wait(2500);
+  const t5 = await title(), want5 = beings.filter((l) => l.y <= 1500 || (l.t != null && l.t <= 1500)).length;
+  check(t5.startsWith(`${want5} creatures known by 1500`) && want5 < beings.length, `in 1500: ${t5.slice(0, 120)}`);
+  await F(() => window.atlas.then.set(null)); await wait(900);
+  await F(() => window.atlas.app.activate('legends')); await page.waitForFunction(() => window.atlas.app.instance('legends')?.ready, null, { timeout: 20000 }).catch(() => {}); await wait(900);
+  const both = [Number(/^(\d+)/.exec(await title('legends'))?.[1]), Number(/^(\d+)/.exec(await title())?.[1])];
+  check(both[0] + both[1] === all.length, `with both filters on, each story is drawn once: ${both[0]} stories and ${both[1]} creatures of ${all.length}`);
+  await F(() => { window.atlas.app.deactivate('legends'); window.atlas.app.deactivate('creatures'); window.atlas.app.select('JPN'); });
+  await page.waitForFunction(() => /Folk creatures/.test(document.querySelector('.country-card:not([hidden])')?.innerText ?? ''), null, { timeout: 15000 }).catch(() => {});
+  const jp = await cardText();
+  await page.locator('.country-card [data-legends="creatures"]').click().catch(() => {}); await wait(1500);
+  check(/Folk creatures .+ and \d+ more/.test(jp) && await F(() => window.atlas.app.isActive('creatures')), `Japan's card: ${/Folk creatures .{0,80}/.exec(jp)?.[0]}…; its button turns the filter on`);
+  const got = []; for (const [q, w] of [['alux', /[Aa]lux/], ['leprechaun', /Leprechaun/], ['tengu', /Tengu/], ['bogeyman', /Folk creatures/], ['Nessie', /Loch Ness/]]) got.push([q, (await find(q)).slice(0, 5), w]);
+  check(got.every(([, r, w]) => r.some((x) => w.test(x) && /Folk creatures/.test(x))) && got[4][1].filter((x) => /Loch Ness Monster|Nessie/.test(x) && /Folk creatures|Myths and legends/.test(x) && !/In the story/.test(x)).length === 1, `the search: ${got.map(([q, r]) => `"${q}" → ${r[0]?.slice(0, 60)}`).join('; ')}`);
+  await F(() => { window.atlas.shell.search.close?.(); window.atlas.shell.card.hide(); window.atlas.app.deactivate('creatures'); });
+
+  // Where is it from? (Ireland's best known, with what it looks like as the clue after a miss.)
+  await F(() => window.atlas.fill.start({ cat: 'creatures:easy', scope: 'world' })); await wait(2600);
+  const info = () => F(() => window.atlas.fill.info);
+  let i = await info();
+  for (let k = 0; k < 120 && i.cur && i.cur.id !== 'IRL'; k++) { await F(() => { const f = window.atlas.fill; f.answer(f.info.cur.id); f.next(); }); await wait(100); i = await info(); }
+  const ask = await F(() => [document.querySelector('[data-fill="prompt"]')?.textContent ?? '', document.querySelector('[data-fill="item"]')?.textContent ?? '']);
+  await F(() => window.atlas.fill.answer('LUX')); await wait(250);
+  const clue = await F(() => document.querySelector('[data-fill="clues"]')?.textContent ?? '');
+  await F(() => window.atlas.fill.answer('IRL')); await wait(300);
+  const lep = all.find((x) => x.id === 'leprechaun');
+  check(i.cur?.id === 'IRL' && ask[0] === 'Where is this creature from?' && ask[1].includes(lep.n[0]) && clue.includes(lep.lo[0].slice(0, 40)), `Where is it from?: "${ask[0]}" ${ask[1]}; after a miss: ${clue.slice(0, 110)}`);
+  await F(() => window.atlas.fill.stop());
+  check(!errors.length, `no page errors in Folk creatures${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+  for (const [lg, i, w] of [['es', 1, [/Criaturas del folclore/, /Cómo es/i, /Para alejarla o tenerla contenta/i]], ['de', 4, [/Fabelwesen/, /Wie es aussieht/i, /Wie man es fernhält/i]]]) {
+    const x = await open({ ...devices['Pixel 7'] }, `#p=globe&l=creatures,political&c=-89,20,3&lang=${lg}`);
+    await x.page.waitForFunction(() => window.atlas.app.instance('creatures')?.ready, null, { timeout: 30000 }).catch(() => {});
+    await x.page.evaluate(() => window.atlas.app.emit('open-legend', 'aluxes')); await x.page.waitForTimeout(2500);
+    const t = await x.page.evaluate(() => (document.querySelector('.country-card:not([hidden])')?.innerText ?? '').replace(/\s+/g, ' '));
+    check(t.includes(alux.n[i]) && w.every((r) => r.test(t)) && !x.errors.length, `${lg}, from a link: ${t.slice(0, 110)}…${x.errors.length ? ` errors: ${x.errors.join(' | ')}` : ''}`);
+    await x.ctx.close();
+  }
 }
 
 await browser.close();

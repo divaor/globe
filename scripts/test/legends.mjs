@@ -57,6 +57,18 @@ for (const l of all) {
 check(!bad.length, `"The same idea elsewhere" names other peoples' stories only, each once${bad.length ? `: wrong for ${bad.join(', ')}` : ''}`);
 check(lonely.length <= all.length * 0.02, `${all.filter((l) => l.m.length).length} stories share an idea; ${lonely.length} of them find no other people that does${lonely.length ? ` (${lonely.join(', ')})` : ''}`);
 
+// The folk creatures (v0.106.0): each sort has enough of them, each says what it looks like and how it was kept away or happy, and
+// none is part of a living faith; "Others like it elsewhere" names the same sort at other peoples; the countries' file has them.
+const beings = all.filter((l) => l.cr), sorts = G.CREATURE_KINDS.map((k) => [k.value, beings.filter((l) => l.cr === k.value).length]).sort((a, b) => a[1] - b[1]);
+if (process.argv.includes('--thin')) console.log(sorts.map(([v, n]) => `${v} ${n}`).join(', '));
+check(beings.length >= 180 && sorts[0][1] >= 5 && sorts.reduce((n, [, c]) => n + c, 0) === beings.length, `${beings.length} folk creatures at home in ${Object.keys(homes.f).length} countries, each sort with at least ${sorts[0][1]} (${sorts[0][0]})`);
+const partial = beings.filter((l) => l.sa || !l.lo?.[0] || !l.lo[1] || !l.wa?.[0] || !l.wa[1]);
+check(!partial.length, `each says what it looks like and how to keep it away or happy, and none is sacred${partial.length ? `: not ${partial.map((l) => l.id).join(', ')}` : ''}`);
+const mixed = beings.filter((l) => { const k = G.kinCreatures(l, all); return k.length < 2 || k.length > 6 || new Set(k).size !== k.length || k.some((o) => o === l || o.cr !== l.cr || o.c.some((c) => l.c.includes(c))); });
+check(!mixed.length, `"Others like it elsewhere" names the same sort of being among other peoples${mixed.length ? `: wrong for ${mixed.map((l) => l.id).join(', ')}` : ''}`);
+const lost = Object.entries(homes.f).filter(([c, list]) => !list.length || list.some((i) => !all[i].cr || !all[i].c.includes(c)));
+check(!lost.length && beings.every((l) => l.c.every((c) => homes.f[c]?.includes(all.indexOf(l)))), `the countries' cards list the creatures at home there (Japan: ${homes.f.JPN?.slice(0, 3).map((i) => homes.n[i][1]).join(', ')})`);
+
 // The countries' cards.
 const wrong = Object.entries(homes.c).filter(([c, list]) => !list.length || list.some((i) => !all[i].c.includes(c)));
 check(homes.n.length === all.length && homes.n.every((n, i) => n.length === 6 && n[1] === all[i].n[0]) && !wrong.length, `the countries' cards list the stories at home there (Greece: ${homes.c.GRC?.slice(0, 3).map((i) => homes.n[i][1]).join(', ')})`);

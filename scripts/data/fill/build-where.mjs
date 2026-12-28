@@ -223,28 +223,31 @@ const find = (lon, lat) => {
   }
 }
 
-// ---- Myths and legends: the stories of the map, ranked by hand
-{
+// ---- Myths and legends, and folk creatures: the stories of the map, ranked by hand
+for (const cat of ['legends', 'creatures']) {
   const L = new Map(J('public/data/legends/legends.json').legends.map((l) => [l.id, l]));
   const items = [], seen = new Set();
   /** Its first sentences, up to about 100 letters: what the story is about, said once it is answered. */
   const start = (s) => { let t = ''; for (const x of s.split(/(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡"«'\u2018])/)) { if (t && t.length >= 60) break; t += (t ? ' ' : '') + x; } return t; };
-  for (const [c, ids] of Object.entries(J('scripts/data/fill/where/legends.json').countries)) {
-    if (!inDeck.has(c)) { problems.push(`legends: unknown country ${c}`); continue; }
-    if (!ids.length) problems.push(`legends: ${c} has none`);
+  for (const [c, ids] of Object.entries(J(`scripts/data/fill/where/${cat}.json`).countries)) {
+    if (!inDeck.has(c)) { problems.push(`${cat}: unknown country ${c}`); continue; }
+    if (!ids.length) problems.push(`${cat}: ${c} has none`);
     for (const id of ids) {
       const l = L.get(id);
-      if (!l) { problems.push(`legends: ${c}: no story "${id}"`); continue; }
-      if (seen.has(id)) problems.push(`legends: "${id}" is given twice`);
+      if (!l) { problems.push(`${cat}: ${c}: no story "${id}"`); continue; }
+      if (cat === 'creatures' && !l.cr) problems.push(`creatures: "${id}" is not a folk creature`);
+      if (seen.has(id)) problems.push(`${cat}: "${id}" is given twice`);
       seen.add(id);
-      if (!l.c.includes(c)) problems.push(`legends: "${id}" is not told in ${c} (${l.c.join(', ')})`);
+      if (!l.c.includes(c)) problems.push(`${cat}: "${id}" is not told in ${c} (${l.c.join(', ')})`);
       const n = names(l.n[0], l.n[1], { pt: l.n[2], fr: l.n[3], de: l.n[4] });
       const al = l.c.filter((x) => x !== c && inDeck.has(x));
-      const it = { c, id, k: l.sa ? 'sacred' : l.k, e: l.i, n, y: l.y, no: { en: `${l.pe[0]}. ${start(l.st[0])}`, es: `${l.pe[1]}. ${start(l.st[1])}` }, ...(al.length ? { al } : {}) };
-      if (safe(c, it)) items.push(it); else problems.push(`legends: ${c}: the name of "${id}" gives its country away`);
+      const it = { c, id, k: cat === 'creatures' ? l.cr : l.sa ? 'sacred' : l.k, e: l.i, n, y: l.y, no: { en: `${l.pe[0]}. ${start(l.st[0])}`, es: `${l.pe[1]}. ${start(l.st[1])}` }, ...(al.length ? { al } : {}) };
+      // What it looks like is the clue, unless it names the country.
+      if (cat === 'creatures' && !l.lo.some((s) => givesAway(c, s, giveaways(c)))) it.lo = { en: l.lo[0], es: l.lo[1] };
+      if (safe(c, it)) items.push(it); else problems.push(`${cat}: ${c}: the name of "${id}" gives its country away`);
     }
   }
-  out.legends = rank(items);
+  out[cat] = rank(items);
 }
 
 // ---- Written out
@@ -258,6 +261,7 @@ const ABOUT = {
   buildings: 'Famous buildings, by where they stand; chosen and written by hand; pictures from Wikimedia Commons through the art guide (Wikidata, CC0)',
   dishes: 'Dishes, by the country they come from; chosen and written by hand',
   legends: 'Myths and legends, by the country whose people tell them; stories of the Myths and legends map (public/data/legends), chosen and ranked by hand; al: other countries that tell the story too',
+  creatures: 'Folk creatures, by the country whose people tell of them; from the Folk creatures map (public/data/legends), chosen and ranked by hand; lo: what each looks like; al: other countries that tell of it too',
 };
 let stale = 0;
 const lines = [];

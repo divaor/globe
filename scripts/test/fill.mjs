@@ -142,6 +142,8 @@ check(JSON.stringify(d1) === JSON.stringify(d2) && ['countries', 'capitals', 'fl
   // The legends (v0.105.0): the other countries that tell a story are on the map, and are not the one asked.
   const odd = data.legends.filter((x) => (x.al ?? []).some((c) => c === x.c || !ids.has(c)) || !x.e || x.y == null);
   check(!odd.length && data.legends.filter((x) => x.al).length >= 40, `${data.legends.filter((x) => x.al).length} legends are told in other countries too${odd.length ? `; wrong: ${odd.map((x) => x.id).join(', ')}` : ''}`);
+  const strange = data.creatures.filter((x) => (x.al ?? []).some((c) => c === x.c || !ids.has(c)) || !x.e || x.y == null);
+  check(!strange.length && data.creatures.filter((x) => x.lo).length >= data.creatures.length * 0.6, `${data.creatures.length} folk creatures, ${data.creatures.filter((x) => x.lo).length} with what they look like as the clue${strange.length ? `; wrong: ${strange.map((x) => x.id).join(', ')}` : ''}`);
   const first = (l, c) => data[l].find((x) => x.c === c && x.r === 1)?.n.en;
   check(first('breeds', 'MEX') === 'Chihuahua' && first('people', 'DEU') === 'Albert Einstein' && !data.people.some((x) => /Hitler|Stalin|Pol Pot/.test(x.n.en)),
     `the best known: the Chihuahua for Mexico, Albert Einstein for Germany; no dictators or mass murderers among the people`);

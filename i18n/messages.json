@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 9799,
+ "count": 9821,
  "messages": [
   {
    "en": " (below sea level)",
@@ -1117,7 +1117,7 @@
    "en": "A bit of everything",
    "es": "Un poco de todo",
    "where": [
-    "src/fill/where-text.ts:18",
+    "src/fill/where-text.ts:20",
     "src/play/pin.ts:21"
    ]
   },
@@ -1447,7 +1447,7 @@
    "en": "A cross of two kinds of animal",
    "es": "Un cruce de dos clases de animal",
    "where": [
-    "src/fill/where-text.ts:50"
+    "src/fill/where-text.ts:53"
    ]
   },
   {
@@ -1587,7 +1587,7 @@
    "en": "A drowned city or land",
    "es": "Una ciudad o tierra hundida",
    "where": [
-    "src/layers/legends-data.ts:70"
+    "src/layers/legends-data.ts:84"
    ]
   },
   {
@@ -1736,7 +1736,7 @@
    "en": "A flood or the end of a world",
    "es": "Un diluvio o el fin de un mundo",
    "where": [
-    "src/fill/where-text.ts:91"
+    "src/fill/where-text.ts:94"
    ]
   },
   {
@@ -1806,7 +1806,7 @@
    "en": "A ghost or spirit",
    "es": "Un fantasma o espíritu",
    "where": [
-    "src/fill/where-text.ts:94"
+    "src/fill/where-text.ts:97"
    ]
   },
   {
@@ -1876,7 +1876,7 @@
    "en": "A great flood",
    "es": "Un gran diluvio",
    "where": [
-    "src/layers/legends-data.ts:47"
+    "src/layers/legends-data.ts:61"
    ]
   },
   {
@@ -1981,7 +1981,7 @@
    "en": "A hero’s story",
    "es": "Historia de héroes",
    "where": [
-    "src/fill/where-text.ts:91"
+    "src/fill/where-text.ts:94"
    ]
   },
   {
@@ -2058,7 +2058,7 @@
    "en": "A journey to the land of the dead",
    "es": "Un viaje al país de los muertos",
    "where": [
-    "src/layers/legends-data.ts:58"
+    "src/layers/legends-data.ts:72"
    ]
   },
   {
@@ -2107,7 +2107,7 @@
    "en": "A life for a wall, a town or a harvest",
    "es": "Una vida por un muro, un pueblo o una cosecha",
    "where": [
-    "src/layers/legends-data.ts:69"
+    "src/layers/legends-data.ts:83"
    ]
   },
   {
@@ -2163,7 +2163,7 @@
    "en": "A lost city or land",
    "es": "Una ciudad o una tierra perdida",
    "where": [
-    "src/fill/where-text.ts:93"
+    "src/fill/where-text.ts:96"
    ]
   },
   {
@@ -2317,7 +2317,7 @@
    "en": "A monster or strange beast",
    "es": "Un monstruo o una bestia extraña",
    "where": [
-    "src/fill/where-text.ts:92"
+    "src/fill/where-text.ts:95"
    ]
   },
   {
@@ -2790,7 +2790,7 @@
    "en": "A real place",
    "es": "Un lugar real",
    "where": [
-    "src/layers/legends-data.ts:33"
+    "src/layers/legends-data.ts:47"
    ]
   },
   {
@@ -2916,14 +2916,14 @@
    "en": "A sacred story",
    "es": "Una historia sagrada",
    "where": [
-    "src/fill/where-text.ts:95"
+    "src/fill/where-text.ts:98"
    ]
   },
   {
    "en": "A sacred story of {0}",
    "es": "Una historia sagrada: {0}",
    "where": [
-    "src/layers/packs/legends.ts:98"
+    "src/layers/packs/legends.ts:109"
    ]
   },
   {
@@ -3373,7 +3373,7 @@
    "en": "A trickster’s tale",
    "es": "Cuento de un embaucador",
    "where": [
-    "src/fill/where-text.ts:92"
+    "src/fill/where-text.ts:95"
    ]
   },
   {
@@ -3569,7 +3569,7 @@
    "en": "A world made from a body",
    "es": "Un mundo hecho de un cuerpo",
    "where": [
-    "src/layers/legends-data.ts:49"
+    "src/layers/legends-data.ts:63"
    ]
   },
   {
@@ -5439,7 +5439,7 @@
    "en": "Alpaca breed",
    "es": "Raza de alpaca",
    "where": [
-    "src/fill/where-text.ts:50"
+    "src/fill/where-text.ts:53"
    ]
   },
   {
@@ -5474,7 +5474,7 @@
    "en": "Already written down",
    "es": "Ya estaba escrita",
    "where": [
-    "src/layers/packs/legends.ts:76"
+    "src/layers/packs/legends.ts:84"
    ]
   },
   {
@@ -5682,7 +5682,7 @@
    "en": "An animal ancestor",
    "es": "Un antepasado animal",
    "where": [
-    "src/layers/legends-data.ts:51"
+    "src/layers/legends-data.ts:65"
    ]
   },
   {
@@ -5766,7 +5766,7 @@
    "en": "An idea, not an event",
    "es": "Una idea, no un hecho",
    "where": [
-    "src/layers/legends-data.ts:35"
+    "src/layers/legends-data.ts:49"
    ]
   },
   {
@@ -5951,7 +5951,7 @@
    "en": "Animal breeds",
    "es": "Razas de animales",
    "where": [
-    "src/fill/where-text.ts:9"
+    "src/fill/where-text.ts:10"
    ]
   },
   {
@@ -6694,7 +6694,7 @@
     "src/artguide/artguide.ts:36",
     "src/artguide/artguide.ts:141",
     "src/artguide/artguide.ts:157",
-    "src/fill/where-text.ts:70",
+    "src/fill/where-text.ts:73",
     "src/lives/born.ts:33"
    ]
   },
@@ -7172,7 +7172,7 @@
    "en": "At home in",
    "es": "Es propia de",
    "where": [
-    "src/layers/packs/legends.ts:77"
+    "src/layers/packs/legends.ts:85"
    ]
   },
   {
@@ -9009,7 +9009,7 @@
    "en": "Bird breed",
    "es": "Raza de ave",
    "where": [
-    "src/fill/where-text.ts:48"
+    "src/fill/where-text.ts:51"
    ]
   },
   {
@@ -9074,6 +9074,13 @@
    ]
   },
   {
+   "en": "Blood drinkers and terrors of the night",
+   "es": "Bebedores de sangre y terrores de la noche",
+   "where": [
+    "src/layers/legends-data.ts:34"
+   ]
+  },
+  {
    "en": "Blossoms frame temples, canals and wooden streets, usually peaking in the first days of April. People gather under the trees to watch them, a custom called hanami.",
    "es": "Las flores enmarcan templos, canales y calles de madera, y suelen llegar al máximo a principios de abril. La gente se reúne bajo los árboles para contemplarlas, una costumbre llamada hanami.",
    "where": [
@@ -9134,7 +9141,7 @@
    "en": "Books",
    "es": "Libros",
    "where": [
-    "src/fill/where-text.ts:11"
+    "src/fill/where-text.ts:12"
    ]
   },
   {
@@ -9513,7 +9520,7 @@
    "en": "Bread",
    "es": "Pan",
    "where": [
-    "src/fill/where-text.ts:86"
+    "src/fill/where-text.ts:89"
    ]
   },
   {
@@ -9615,8 +9622,8 @@
    ]
   },
   {
-   "en": "Breeds, paintings, books, music, famous people, inventions, buildings and dishes: tap the country each one comes from.",
-   "es": "Razas, pinturas, libros, música, personas famosas, inventos, edificios y platos: toca el país de donde viene cada uno.",
+   "en": "Breeds, paintings, books, music, famous people, inventions, buildings, dishes, legends and folk creatures: tap the country each one comes from.",
+   "es": "Razas, pinturas, libros, música, personas famosas, inventos, edificios, platos, leyendas y criaturas del folclore: toca el país de donde viene cada uno.",
    "where": [
     "src/fill/fill.ts:940"
    ]
@@ -9632,7 +9639,7 @@
    "en": "Bridge",
    "es": "Puente",
    "where": [
-    "src/fill/where-text.ts:78"
+    "src/fill/where-text.ts:81"
    ]
   },
   {
@@ -9732,7 +9739,7 @@
    "en": "Broken ring: told aloud, not yet written down ({0})",
    "es": "Anillo cortado: se contaban, todavía sin escribir ({0})",
    "where": [
-    "src/layers/packs/legends.ts:165"
+    "src/layers/packs/legends.ts:166"
    ]
   },
   {
@@ -9867,7 +9874,7 @@
    "en": "Buffalo breed",
    "es": "Raza de búfalo",
    "where": [
-    "src/fill/where-text.ts:44"
+    "src/fill/where-text.ts:47"
    ]
   },
   {
@@ -10216,14 +10223,14 @@
    "es": "De {0}",
    "where": [
     "src/addons/cards.ts:40",
-    "src/fill/where-text.ts:122"
+    "src/fill/where-text.ts:128"
    ]
   },
   {
    "en": "By {0}, {1}",
    "es": "De {0}, {1}",
    "where": [
-    "src/fill/where-text.ts:122"
+    "src/fill/where-text.ts:128"
    ]
   },
   {
@@ -10387,7 +10394,7 @@
    "en": "Camel breed",
    "es": "Raza de camello",
    "where": [
-    "src/fill/where-text.ts:49"
+    "src/fill/where-text.ts:52"
    ]
   },
   {
@@ -10472,7 +10479,7 @@
    "en": "Canary breed",
    "es": "Raza de canario",
    "where": [
-    "src/fill/where-text.ts:47"
+    "src/fill/where-text.ts:50"
    ]
   },
   {
@@ -10712,7 +10719,7 @@
    "en": "Carving",
    "es": "Talla",
    "where": [
-    "src/fill/where-text.ts:57"
+    "src/fill/where-text.ts:60"
    ]
   },
   {
@@ -10733,7 +10740,7 @@
    "en": "Castle",
    "es": "Castillo",
    "where": [
-    "src/fill/where-text.ts:77"
+    "src/fill/where-text.ts:80"
    ]
   },
   {
@@ -10747,7 +10754,7 @@
    "en": "Cat breed",
    "es": "Raza de gato",
    "where": [
-    "src/fill/where-text.ts:43"
+    "src/fill/where-text.ts:46"
    ]
   },
   {
@@ -10761,7 +10768,7 @@
    "en": "Cat breeds: where each began",
    "es": "Razas de gatos: dónde empezó cada una",
    "where": [
-    "src/modes/stories.ts:613"
+    "src/modes/stories.ts:616"
    ]
   },
   {
@@ -10785,7 +10792,7 @@
    "en": "Cathedral",
    "es": "Catedral",
    "where": [
-    "src/fill/where-text.ts:76"
+    "src/fill/where-text.ts:79"
    ]
   },
   {
@@ -10820,7 +10827,7 @@
    "en": "Cattle breed",
    "es": "Raza de ganado",
    "where": [
-    "src/fill/where-text.ts:44"
+    "src/fill/where-text.ts:47"
    ]
   },
   {
@@ -10834,7 +10841,7 @@
    "en": "Cattle breeds: where each began",
    "es": "Razas de ganado vacuno: dónde empezó cada una",
    "where": [
-    "src/modes/stories.ts:610"
+    "src/modes/stories.ts:613"
    ]
   },
   {
@@ -11234,7 +11241,7 @@
    "en": "Cheese",
    "es": "Queso",
    "where": [
-    "src/fill/where-text.ts:86"
+    "src/fill/where-text.ts:89"
    ]
   },
   {
@@ -11276,7 +11283,7 @@
    "en": "Chicken breed",
    "es": "Raza de gallina",
    "where": [
-    "src/fill/where-text.ts:46"
+    "src/fill/where-text.ts:49"
    ]
   },
   {
@@ -11318,7 +11325,7 @@
    "en": "Children’s book",
    "es": "Libro infantil",
    "where": [
-    "src/fill/where-text.ts:61"
+    "src/fill/where-text.ts:64"
    ]
   },
   {
@@ -11488,7 +11495,7 @@
    "en": "Church",
    "es": "Iglesia",
    "where": [
-    "src/fill/where-text.ts:76"
+    "src/fill/where-text.ts:79"
    ]
   },
   {
@@ -11764,7 +11771,7 @@
    "en": "Close and go back to the list",
    "es": "Cerrar y volver a la lista",
    "where": [
-    "src/modes/stories.ts:1731"
+    "src/modes/stories.ts:1734"
    ]
   },
   {
@@ -12226,7 +12233,7 @@
    "en": "Comic",
    "es": "Historieta",
    "where": [
-    "src/fill/where-text.ts:62"
+    "src/fill/where-text.ts:65"
    ]
   },
   {
@@ -13171,7 +13178,7 @@
    "en": "Creation story",
    "es": "Relato de la creación",
    "where": [
-    "src/fill/where-text.ts:90"
+    "src/fill/where-text.ts:93"
    ]
   },
   {
@@ -13755,7 +13762,7 @@
    "en": "Dam",
    "es": "Presa",
    "where": [
-    "src/fill/where-text.ts:80"
+    "src/fill/where-text.ts:83"
    ]
   },
   {
@@ -13769,7 +13776,7 @@
    "en": "Dance",
    "es": "Baile",
    "where": [
-    "src/fill/where-text.ts:65"
+    "src/fill/where-text.ts:68"
    ]
   },
   {
@@ -14381,7 +14388,7 @@
    "en": "Dessert",
    "es": "Postre",
    "where": [
-    "src/fill/where-text.ts:85"
+    "src/fill/where-text.ts:88"
    ]
   },
   {
@@ -14662,7 +14669,7 @@
    "en": "Discovery",
    "es": "Descubrimiento",
    "where": [
-    "src/fill/where-text.ts:74"
+    "src/fill/where-text.ts:77"
    ]
   },
   {
@@ -14676,7 +14683,7 @@
    "en": "Dish",
    "es": "Plato",
    "where": [
-    "src/fill/where-text.ts:85"
+    "src/fill/where-text.ts:88"
    ]
   },
   {
@@ -14690,7 +14697,7 @@
    "en": "Dishes",
    "es": "Platos",
    "where": [
-    "src/fill/where-text.ts:16",
+    "src/fill/where-text.ts:17",
     "src/play/pin.ts:23"
    ]
   },
@@ -14778,7 +14785,7 @@
    "en": "Dog breed",
    "es": "Raza de perro",
    "where": [
-    "src/fill/where-text.ts:43"
+    "src/fill/where-text.ts:46"
    ]
   },
   {
@@ -14792,7 +14799,7 @@
    "en": "Dog breeds: where each began",
    "es": "Razas de perros: dónde empezó cada una",
    "where": [
-    "src/modes/stories.ts:607",
+    "src/modes/stories.ts:610",
     "src/play/pin.ts:29"
    ]
   },
@@ -14896,7 +14903,7 @@
    "en": "Donkey breed",
    "es": "Raza de burro",
    "where": [
-    "src/fill/where-text.ts:48"
+    "src/fill/where-text.ts:51"
    ]
   },
   {
@@ -14938,7 +14945,7 @@
    "en": "Donkeys, camels, llamas and reindeer: their breeds",
    "es": "Burros, camellos, llamas y renos: sus razas",
    "where": [
-    "src/modes/stories.ts:609"
+    "src/modes/stories.ts:612"
    ]
   },
   {
@@ -15091,10 +15098,17 @@
    ]
   },
   {
+   "en": "Dragons and fabulous beasts",
+   "es": "Dragones y bestias fabulosas",
+   "where": [
+    "src/layers/legends-data.ts:37"
+   ]
+  },
+  {
    "en": "Dragons and great serpents",
    "es": "Dragones y grandes serpientes",
    "where": [
-    "src/layers/legends-data.ts:60"
+    "src/layers/legends-data.ts:74"
    ]
   },
   {
@@ -15136,7 +15150,7 @@
    "en": "Drink",
    "es": "Bebida",
    "where": [
-    "src/fill/where-text.ts:87"
+    "src/fill/where-text.ts:90"
    ]
   },
   {
@@ -15235,7 +15249,7 @@
    "en": "Duck breed",
    "es": "Raza de pato",
    "where": [
-    "src/fill/where-text.ts:46"
+    "src/fill/where-text.ts:49"
    ]
   },
   {
@@ -15372,7 +15386,7 @@
    "en": "Each country’s best-known one",
    "es": "Lo más conocido de cada país",
    "where": [
-    "src/fill/where-text.ts:22"
+    "src/fill/where-text.ts:24"
    ]
   },
   {
@@ -15463,7 +15477,7 @@
    "en": "Each where it is set or was told, ringed in the colour of what lies behind it. Tap one for the story and what it meant.",
    "es": "Cada una donde ocurre o donde se contaba, con el anillo del color de lo que hay detrás. Toca una para leer la historia y qué significaba.",
    "where": [
-    "src/layers/packs/legends.ts:172"
+    "src/layers/packs/legends.ts:175"
    ]
   },
   {
@@ -15485,6 +15499,13 @@
    "es": "Cada una donde tomó forma; cuanto más grande, más conocida. Toca una para ver su ficha: de dónde viene, para qué se crió y cómo cambió.",
    "where": [
     "src/layers/packs/breeds.ts:170"
+   ]
+  },
+  {
+   "en": "Each where it was told of, ringed in the colour of what lies behind it. Tap one for what it looks like, its story and how to keep it away.",
+   "es": "Cada una donde se contaba de ella, con el anillo del color de lo que hay detrás. Toca una para ver cómo es, su historia y cómo alejarla.",
+   "where": [
+    "src/layers/packs/legends.ts:174"
    ]
   },
   {
@@ -15770,7 +15791,7 @@
    "en": "Easy",
    "es": "Fácil",
    "where": [
-    "src/fill/where-text.ts:20",
+    "src/fill/where-text.ts:22",
     "src/play/hop.ts:33",
     "src/sky/scope-views.ts:48"
    ]
@@ -16310,7 +16331,7 @@
    "en": "Epic",
    "es": "Epopeya",
    "where": [
-    "src/fill/where-text.ts:60"
+    "src/fill/where-text.ts:63"
    ]
   },
   {
@@ -16494,7 +16515,7 @@
    "en": "Essay",
    "es": "Ensayo",
    "where": [
-    "src/fill/where-text.ts:62"
+    "src/fill/where-text.ts:65"
    ]
   },
   {
@@ -17026,7 +17047,7 @@
    "en": "Exploration",
    "es": "Exploración",
    "where": [
-    "src/fill/where-text.ts:71"
+    "src/fill/where-text.ts:74"
    ]
   },
   {
@@ -17245,7 +17266,7 @@
    "en": "Famous buildings",
    "es": "Edificios famosos",
    "where": [
-    "src/fill/where-text.ts:15"
+    "src/fill/where-text.ts:16"
    ]
   },
   {
@@ -17273,7 +17294,7 @@
    "en": "Famous people",
    "es": "Personas famosas",
    "where": [
-    "src/fill/where-text.ts:13"
+    "src/fill/where-text.ts:14"
    ]
   },
   {
@@ -17520,7 +17541,7 @@
    "en": "Ferret breed",
    "es": "Raza de hurón",
    "where": [
-    "src/fill/where-text.ts:52"
+    "src/fill/where-text.ts:55"
    ]
   },
   {
@@ -17807,7 +17828,7 @@
    "en": "Film and stage",
    "es": "Cine y teatro",
    "where": [
-    "src/fill/where-text.ts:70",
+    "src/fill/where-text.ts:73",
     "src/lives/born.ts:35"
    ]
   },
@@ -17978,14 +17999,14 @@
    "en": "Finished in {0}",
    "es": "Terminado en {0}",
    "where": [
-    "src/fill/where-text.ts:123"
+    "src/fill/where-text.ts:129"
    ]
   },
   {
    "en": "Fire or light stolen",
    "es": "El fuego o la luz robados",
    "where": [
-    "src/layers/legends-data.ts:53"
+    "src/layers/legends-data.ts:67"
    ]
   },
   {
@@ -18149,7 +18170,7 @@
    "en": "Fish breed",
    "es": "Variedad de pez",
    "where": [
-    "src/fill/where-text.ts:47"
+    "src/fill/where-text.ts:50"
    ]
   },
   {
@@ -18327,7 +18348,7 @@
    "en": "Floods and the end of the world",
    "es": "Diluvios y el fin del mundo",
    "where": [
-    "src/layers/legends-data.ts:18"
+    "src/layers/legends-data.ts:19"
    ]
   },
   {
@@ -18458,10 +18479,25 @@
    ]
   },
   {
+   "en": "Folk creatures",
+   "es": "Criaturas del folclore",
+   "where": [
+    "src/fill/where-text.ts:19",
+    "src/layers/packs/legends.ts:217"
+   ]
+  },
+  {
+   "en": "Folk creatures on the map",
+   "es": "Criaturas del folclore en el mapa",
+   "where": [
+    "src/modes/stories.ts:600"
+   ]
+  },
+  {
    "en": "Folk tales",
    "es": "Cuentos populares",
    "where": [
-    "src/fill/where-text.ts:61"
+    "src/fill/where-text.ts:64"
    ]
   },
   {
@@ -18846,7 +18882,7 @@
    "en": "Fortress",
    "es": "Fortaleza",
    "where": [
-    "src/fill/where-text.ts:77"
+    "src/fill/where-text.ts:80"
    ]
   },
   {
@@ -19102,7 +19138,7 @@
    "en": "Fresco",
    "es": "Fresco",
    "where": [
-    "src/fill/where-text.ts:56"
+    "src/fill/where-text.ts:59"
    ]
   },
   {
@@ -19984,7 +20020,7 @@
    "en": "Gate",
    "es": "Puerta",
    "where": [
-    "src/fill/where-text.ts:82"
+    "src/fill/where-text.ts:85"
    ]
   },
   {
@@ -20140,7 +20176,7 @@
    "en": "Ghosts and spirits",
    "es": "Fantasmas y espíritus",
    "where": [
-    "src/layers/legends-data.ts:24"
+    "src/layers/legends-data.ts:25"
    ]
   },
   {
@@ -20161,7 +20197,7 @@
    "en": "Giants",
    "es": "Gigantes",
    "where": [
-    "src/layers/legends-data.ts:62"
+    "src/layers/legends-data.ts:76"
    ]
   },
   {
@@ -20169,6 +20205,13 @@
    "es": "Gigantes y ancianos: los grandes árboles",
    "where": [
     "src/learn/tours.ts:1188"
+   ]
+  },
+  {
+   "en": "Giants and ogres",
+   "es": "Gigantes y ogros",
+   "where": [
+    "src/layers/legends-data.ts:36"
    ]
   },
   {
@@ -20404,7 +20447,7 @@
    "en": "Goat breed",
    "es": "Raza de cabra",
    "where": [
-    "src/fill/where-text.ts:45"
+    "src/fill/where-text.ts:48"
    ]
   },
   {
@@ -20531,7 +20574,7 @@
    "es": "Peces dorados, koi y peces de criadero",
    "where": [
     "src/layers/packs/breeds.ts:263",
-    "src/modes/stories.ts:616"
+    "src/modes/stories.ts:619"
    ]
   },
   {
@@ -20616,7 +20659,7 @@
    "en": "Goose breed",
    "es": "Raza de ganso",
    "where": [
-    "src/fill/where-text.ts:46"
+    "src/fill/where-text.ts:49"
    ]
   },
   {
@@ -21089,7 +21132,7 @@
    "en": "Guinea pig breed",
    "es": "Raza de cobayo",
    "where": [
-    "src/fill/where-text.ts:51"
+    "src/fill/where-text.ts:54"
    ]
   },
   {
@@ -21337,7 +21380,7 @@
    "en": "Hard",
    "es": "Difícil",
    "where": [
-    "src/fill/where-text.ts:20",
+    "src/fill/where-text.ts:22",
     "src/master/master.ts:773",
     "src/play/hop.ts:33",
     "src/sky/scope-views.ts:48"
@@ -21775,7 +21818,7 @@
    "en": "Heroes and quests",
    "es": "Héroes y hazañas",
    "where": [
-    "src/layers/legends-data.ts:19"
+    "src/layers/legends-data.ts:20"
    ]
   },
   {
@@ -22293,7 +22336,7 @@
    "en": "Horse breed",
    "es": "Raza de caballo",
    "where": [
-    "src/fill/where-text.ts:43"
+    "src/fill/where-text.ts:46"
    ]
   },
   {
@@ -22307,7 +22350,7 @@
    "en": "Horse breeds: where each began",
    "es": "Razas de caballos: dónde empezó cada una",
    "where": [
-    "src/modes/stories.ts:608"
+    "src/modes/stories.ts:611"
    ]
   },
   {
@@ -22434,7 +22477,7 @@
    "en": "House",
    "es": "Casa",
    "where": [
-    "src/fill/where-text.ts:81"
+    "src/fill/where-text.ts:84"
    ]
   },
   {
@@ -22463,8 +22506,8 @@
    "en": "How a people or a city began",
    "es": "Cómo nació un pueblo o una ciudad",
    "where": [
-    "src/fill/where-text.ts:93",
-    "src/layers/legends-data.ts:23"
+    "src/fill/where-text.ts:96",
+    "src/layers/legends-data.ts:24"
    ]
   },
   {
@@ -22745,7 +22788,7 @@
    "en": "How old is it?",
    "es": "¿Qué tan antigua es?",
    "where": [
-    "src/layers/packs/legends.ts:84"
+    "src/layers/packs/legends.ts:95"
    ]
   },
   {
@@ -22848,7 +22891,7 @@
    "en": "How the world and people began",
    "es": "Cómo empezaron el mundo y la gente",
    "where": [
-    "src/layers/legends-data.ts:16"
+    "src/layers/legends-data.ts:17"
    ]
   },
   {
@@ -24086,6 +24129,13 @@
    ]
   },
   {
+   "en": "In rivers, lakes and the sea",
+   "es": "De los ríos, los lagos y el mar",
+   "where": [
+    "src/layers/legends-data.ts:32"
+   ]
+  },
+  {
    "en": "In several bakeries here the mills of dark lava and the places for the kneading machines are still there.",
    "es": "En varias panaderías de aquí siguen los molinos de lava oscura y los lugares de las máquinas de amasar.",
    "where": [
@@ -25093,7 +25143,7 @@
    "en": "Instrument",
    "es": "Instrumento",
    "where": [
-    "src/fill/where-text.ts:66"
+    "src/fill/where-text.ts:69"
    ]
   },
   {
@@ -25186,7 +25236,7 @@
    "en": "Invention",
    "es": "Invento",
    "where": [
-    "src/fill/where-text.ts:74"
+    "src/fill/where-text.ts:77"
    ]
   },
   {
@@ -25204,7 +25254,7 @@
    "en": "Inventions and discoveries",
    "es": "Inventos y descubrimientos",
    "where": [
-    "src/fill/where-text.ts:14"
+    "src/fill/where-text.ts:15"
    ]
   },
   {
@@ -26546,6 +26596,13 @@
    ]
   },
   {
+   "en": "Keepers of the forest, the mountain and the mine",
+   "es": "Guardianes del bosque, la montaña y la mina",
+   "where": [
+    "src/layers/legends-data.ts:31"
+   ]
+  },
+  {
    "en": "Keeping a bar",
    "es": "A cargo de una taberna",
    "where": [
@@ -26686,7 +26743,7 @@
    "en": "Kind of music",
    "es": "Género musical",
    "where": [
-    "src/fill/where-text.ts:65"
+    "src/fill/where-text.ts:68"
    ]
   },
   {
@@ -27128,7 +27185,7 @@
    "en": "Lands of gold and plenty",
    "es": "Tierras de oro y abundancia",
    "where": [
-    "src/layers/legends-data.ts:71"
+    "src/layers/legends-data.ts:85"
    ]
   },
   {
@@ -27719,6 +27776,13 @@
    ]
   },
   {
+   "en": "Legends of our own time",
+   "es": "Leyendas de nuestro tiempo",
+   "where": [
+    "src/layers/legends-data.ts:39"
+   ]
+  },
+  {
    "en": "Leipzig, 1723",
    "es": "Leipzig, 1723",
    "where": [
@@ -27856,7 +27920,7 @@
    "en": "Library",
    "es": "Biblioteca",
    "where": [
-    "src/fill/where-text.ts:81"
+    "src/fill/where-text.ts:84"
    ]
   },
   {
@@ -28269,7 +28333,7 @@
    "en": "Literature",
    "es": "Literatura",
    "where": [
-    "src/fill/where-text.ts:69"
+    "src/fill/where-text.ts:72"
    ]
   },
   {
@@ -28291,6 +28355,13 @@
    "es": "Casi ninguna relación",
    "where": [
     "src/learn/learn.ts:2717"
+   ]
+  },
+  {
+   "en": "Little people and house spirits",
+   "es": "Gente pequeña y espíritus de la casa",
+   "where": [
+    "src/layers/legends-data.ts:30"
    ]
   },
   {
@@ -28450,7 +28521,7 @@
    "en": "Llama breed",
    "es": "Raza de llama",
    "where": [
-    "src/fill/where-text.ts:49"
+    "src/fill/where-text.ts:52"
    ]
   },
   {
@@ -28922,7 +28993,7 @@
    "en": "Lost cities and lands",
    "es": "Ciudades y tierras perdidas",
    "where": [
-    "src/layers/legends-data.ts:22"
+    "src/layers/legends-data.ts:23"
    ]
   },
   {
@@ -28964,8 +29035,8 @@
    "en": "Love and loss",
    "es": "Amor y pérdida",
    "where": [
-    "src/fill/where-text.ts:94",
-    "src/layers/legends-data.ts:25"
+    "src/fill/where-text.ts:97",
+    "src/layers/legends-data.ts:26"
    ]
   },
   {
@@ -28979,7 +29050,7 @@
    "en": "Lovers kept apart",
    "es": "Amantes separados",
    "where": [
-    "src/layers/legends-data.ts:67"
+    "src/layers/legends-data.ts:81"
    ]
   },
   {
@@ -29289,7 +29360,7 @@
    "en": "Made up by somebody we know of",
    "es": "Inventado por alguien que conocemos",
    "where": [
-    "src/layers/legends-data.ts:36"
+    "src/layers/legends-data.ts:50"
    ]
   },
   {
@@ -29913,7 +29984,7 @@
    "en": "Market",
    "es": "Mercado",
    "where": [
-    "src/fill/where-text.ts:82"
+    "src/fill/where-text.ts:85"
    ]
   },
   {
@@ -30211,7 +30282,7 @@
    "en": "Mausoleum",
    "es": "Mausoleo",
    "where": [
-    "src/fill/where-text.ts:78"
+    "src/fill/where-text.ts:81"
    ]
   },
   {
@@ -30514,7 +30585,7 @@
    "en": "Memoir",
    "es": "Memorias",
    "where": [
-    "src/fill/where-text.ts:62"
+    "src/fill/where-text.ts:65"
    ]
   },
   {
@@ -31077,7 +31148,7 @@
    "en": "Monastery",
    "es": "Monasterio",
    "where": [
-    "src/fill/where-text.ts:80"
+    "src/fill/where-text.ts:83"
    ]
   },
   {
@@ -31133,7 +31204,7 @@
    "en": "Monsters and strange beasts",
    "es": "Monstruos y bestias extrañas",
    "where": [
-    "src/layers/legends-data.ts:20"
+    "src/layers/legends-data.ts:21"
    ]
   },
   {
@@ -31235,7 +31306,7 @@
    "en": "Monument",
    "es": "Monumento",
    "where": [
-    "src/fill/where-text.ts:78"
+    "src/fill/where-text.ts:81"
    ]
   },
   {
@@ -31389,7 +31460,7 @@
    "en": "Mosaic",
    "es": "Mosaico",
    "where": [
-    "src/fill/where-text.ts:56"
+    "src/fill/where-text.ts:59"
    ]
   },
   {
@@ -31403,7 +31474,7 @@
    "en": "Mosque",
    "es": "Mezquita",
    "where": [
-    "src/fill/where-text.ts:76"
+    "src/fill/where-text.ts:79"
    ]
   },
   {
@@ -31761,7 +31832,7 @@
    "en": "Mural",
    "es": "Mural",
    "where": [
-    "src/fill/where-text.ts:55"
+    "src/fill/where-text.ts:58"
    ]
   },
   {
@@ -31782,7 +31853,7 @@
    "en": "Museum",
    "es": "Museo",
    "where": [
-    "src/fill/where-text.ts:81",
+    "src/fill/where-text.ts:84",
     "src/guide/export.ts:18"
    ]
   },
@@ -31822,8 +31893,8 @@
    "en": "Music",
    "es": "Música",
    "where": [
-    "src/fill/where-text.ts:12",
-    "src/fill/where-text.ts:70",
+    "src/fill/where-text.ts:13",
+    "src/fill/where-text.ts:73",
     "src/lives/born.ts:34"
    ]
   },
@@ -31884,7 +31955,7 @@
    "en": "Musical work",
    "es": "Obra musical",
    "where": [
-    "src/fill/where-text.ts:66"
+    "src/fill/where-text.ts:69"
    ]
   },
   {
@@ -31994,8 +32065,8 @@
    "es": "Mitos y leyendas",
    "where": [
     "src/app/i18n.ts:228",
-    "src/fill/where-text.ts:17",
-    "src/layers/packs/legends.ts:118",
+    "src/fill/where-text.ts:18",
+    "src/layers/packs/legends.ts:201",
     "src/learn/learn.ts:2929",
     "src/modes/stories.ts:205"
    ]
@@ -32004,7 +32075,7 @@
    "en": "Myths and legends on the map",
    "es": "Mitos y leyendas en el mapa",
    "where": [
-    "src/modes/stories.ts:595"
+    "src/modes/stories.ts:600"
    ]
   },
   {
@@ -32894,7 +32965,7 @@
     "src/green/cards.ts:64",
     "src/guide/guide.ts:157",
     "src/legacy/legacy.ts:205",
-    "src/modes/stories.ts:849"
+    "src/modes/stories.ts:852"
    ]
   },
   {
@@ -33584,7 +33655,7 @@
    "en": "No trace of it yet",
    "es": "Todavía no hay rastro de ella",
    "where": [
-    "src/layers/packs/legends.ts:76"
+    "src/layers/packs/legends.ts:84"
    ]
   },
   {
@@ -33661,7 +33732,7 @@
    "en": "Nobody knows",
    "es": "Nadie lo sabe",
    "where": [
-    "src/layers/legends-data.ts:37"
+    "src/layers/legends-data.ts:51"
    ]
   },
   {
@@ -34646,7 +34717,7 @@
    "en": "Novel",
    "es": "Novela",
    "where": [
-    "src/fill/where-text.ts:60"
+    "src/fill/where-text.ts:63"
    ]
   },
   {
@@ -34694,7 +34765,7 @@
    "es": "Hoy en",
    "where": [
     "src/artguide/cards.ts:54",
-    "src/modes/stories.ts:1657"
+    "src/modes/stories.ts:1660"
    ]
   },
   {
@@ -34997,7 +35068,7 @@
    "en": "Old town",
    "es": "Casco antiguo",
    "where": [
-    "src/fill/where-text.ts:82"
+    "src/fill/where-text.ts:85"
    ]
   },
   {
@@ -35025,14 +35096,14 @@
    "en": "Oldest record",
    "es": "Registro más antiguo",
    "where": [
-    "src/layers/packs/legends.ts:73"
+    "src/layers/packs/legends.ts:81"
    ]
   },
   {
    "en": "Oldest record: {0}",
    "es": "Registro más antiguo: {0}",
    "where": [
-    "src/fill/where-text.ts:119"
+    "src/fill/where-text.ts:125"
    ]
   },
   {
@@ -35759,7 +35830,7 @@
    "en": "One idea, many peoples",
    "es": "Una idea, muchos pueblos",
    "where": [
-    "src/layers/packs/legends.ts:126"
+    "src/layers/packs/legends.ts:209"
    ]
   },
   {
@@ -36262,7 +36333,7 @@
    "en": "Opera",
    "es": "Ópera",
    "where": [
-    "src/fill/where-text.ts:66"
+    "src/fill/where-text.ts:69"
    ]
   },
   {
@@ -36475,6 +36546,13 @@
    "es": "Otros",
    "where": [
     "src/lives/born.ts:39"
+   ]
+  },
+  {
+   "en": "Others like it elsewhere",
+   "es": "Otras parecidas en otros lugares",
+   "where": [
+    "src/layers/packs/legends.ts:97"
    ]
   },
   {
@@ -36938,7 +37016,7 @@
    "en": "Painting",
    "es": "Pintura",
    "where": [
-    "src/fill/where-text.ts:55"
+    "src/fill/where-text.ts:58"
    ]
   },
   {
@@ -36959,7 +37037,7 @@
    "en": "Paintings and art",
    "es": "Pinturas y arte",
    "where": [
-    "src/fill/where-text.ts:10"
+    "src/fill/where-text.ts:11"
    ]
   },
   {
@@ -36973,7 +37051,7 @@
    "en": "Palace",
    "es": "Palacio",
    "where": [
-    "src/fill/where-text.ts:77"
+    "src/fill/where-text.ts:80"
    ]
   },
   {
@@ -37022,7 +37100,7 @@
    "en": "Paler ring: the link is debated ({0})",
    "es": "Anillo más pálido: el vínculo está en discusión ({0})",
    "where": [
-    "src/layers/packs/legends.ts:168"
+    "src/layers/packs/legends.ts:169"
    ]
   },
   {
@@ -37524,7 +37602,7 @@
    "en": "People made of clay, maize or wood",
    "es": "Gente hecha de barro, maíz o madera",
    "where": [
-    "src/layers/legends-data.ts:50"
+    "src/layers/legends-data.ts:64"
    ]
   },
   {
@@ -38106,7 +38184,7 @@
    "en": "Pig breed",
    "es": "Raza de cerdo",
    "where": [
-    "src/fill/where-text.ts:45"
+    "src/fill/where-text.ts:48"
    ]
   },
   {
@@ -38120,14 +38198,14 @@
    "en": "Pigeon breed",
    "es": "Raza de paloma",
    "where": [
-    "src/fill/where-text.ts:48"
+    "src/fill/where-text.ts:51"
    ]
   },
   {
    "en": "Pigeons, canaries and cage birds: their breeds",
    "es": "Palomas, canarios y aves de jaula: sus razas",
    "where": [
-    "src/modes/stories.ts:615"
+    "src/modes/stories.ts:618"
    ]
   },
   {
@@ -38141,7 +38219,7 @@
    "en": "Pigs and poultry: their breeds",
    "es": "Cerdos y aves de corral: sus razas",
    "where": [
-    "src/modes/stories.ts:612"
+    "src/modes/stories.ts:615"
    ]
   },
   {
@@ -38720,7 +38798,7 @@
    "en": "Poetry",
    "es": "Poesía",
    "where": [
-    "src/fill/where-text.ts:60"
+    "src/fill/where-text.ts:63"
    ]
   },
   {
@@ -38827,7 +38905,7 @@
    "en": "Politics and public life",
    "es": "Política y vida pública",
    "where": [
-    "src/fill/where-text.ts:69"
+    "src/fill/where-text.ts:72"
    ]
   },
   {
@@ -39388,7 +39466,7 @@
    "en": "Pyramid",
    "es": "Pirámide",
    "where": [
-    "src/fill/where-text.ts:80"
+    "src/fill/where-text.ts:83"
    ]
   },
   {
@@ -39483,7 +39561,7 @@
    "en": "Rabbit breed",
    "es": "Raza de conejo",
    "where": [
-    "src/fill/where-text.ts:51"
+    "src/fill/where-text.ts:54"
    ]
   },
   {
@@ -39497,7 +39575,7 @@
    "en": "Rabbits, guinea pigs and small pets: their breeds",
    "es": "Conejos, cuyes y mascotas pequeñas: sus razas",
    "where": [
-    "src/modes/stories.ts:614"
+    "src/modes/stories.ts:617"
    ]
   },
   {
@@ -39741,7 +39819,7 @@
     "src/city3d/tour.ts:59",
     "src/deeptime/deeptime.ts:1202",
     "src/learn/learn.ts:3072",
-    "src/modes/stories.ts:1870"
+    "src/modes/stories.ts:1873"
    ]
   },
   {
@@ -39783,7 +39861,7 @@
    "en": "Read more about it",
    "es": "Más información",
    "where": [
-    "src/modes/stories.ts:1653"
+    "src/modes/stories.ts:1656"
    ]
   },
   {
@@ -40047,7 +40125,7 @@
    "en": "Reindeer breed",
    "es": "Raza de reno",
    "where": [
-    "src/fill/where-text.ts:49"
+    "src/fill/where-text.ts:52"
    ]
   },
   {
@@ -40846,7 +40924,7 @@
    "en": "Rodent breed",
    "es": "Raza de roedor",
    "where": [
-    "src/fill/where-text.ts:51"
+    "src/fill/where-text.ts:54"
    ]
   },
   {
@@ -41109,7 +41187,7 @@
    "en": "Ruins",
    "es": "Ruinas",
    "where": [
-    "src/fill/where-text.ts:79",
+    "src/fill/where-text.ts:82",
     "src/layers/packs/ancient.ts:56",
     "src/then/cities.ts:131",
     "src/then/cities.ts:246"
@@ -41339,7 +41417,7 @@
    "en": "Salad",
    "es": "Ensalada",
    "where": [
-    "src/fill/where-text.ts:87"
+    "src/fill/where-text.ts:90"
    ]
   },
   {
@@ -41619,7 +41697,7 @@
    "en": "Sauce",
    "es": "Salsa",
    "where": [
-    "src/fill/where-text.ts:86"
+    "src/fill/where-text.ts:89"
    ]
   },
   {
@@ -41887,7 +41965,7 @@
    "en": "Science",
    "es": "Ciencia",
    "where": [
-    "src/fill/where-text.ts:69"
+    "src/fill/where-text.ts:72"
    ]
   },
   {
@@ -41970,7 +42048,7 @@
    "es": "Escultura",
    "where": [
     "src/artguide/data.ts:90",
-    "src/fill/where-text.ts:55"
+    "src/fill/where-text.ts:58"
    ]
   },
   {
@@ -43062,14 +43140,14 @@
    "en": "Sheep and goats: their breeds",
    "es": "Ovejas y cabras: sus razas",
    "where": [
-    "src/modes/stories.ts:611"
+    "src/modes/stories.ts:614"
    ]
   },
   {
    "en": "Sheep breed",
    "es": "Raza de oveja",
    "where": [
-    "src/fill/where-text.ts:45"
+    "src/fill/where-text.ts:48"
    ]
   },
   {
@@ -43226,7 +43304,7 @@
    "en": "Short stories",
    "es": "Cuentos",
    "where": [
-    "src/fill/where-text.ts:61"
+    "src/fill/where-text.ts:64"
    ]
   },
   {
@@ -43953,7 +44031,7 @@
    "en": "Skyscraper",
    "es": "Rascacielos",
    "where": [
-    "src/fill/where-text.ts:79"
+    "src/fill/where-text.ts:82"
    ]
   },
   {
@@ -44087,7 +44165,7 @@
    "en": "Snack",
    "es": "Bocado",
    "where": [
-    "src/fill/where-text.ts:86"
+    "src/fill/where-text.ts:89"
    ]
   },
   {
@@ -44433,7 +44511,7 @@
    "en": "Somebody who lived",
    "es": "Alguien que vivió",
    "where": [
-    "src/layers/legends-data.ts:32"
+    "src/layers/legends-data.ts:46"
    ]
   },
   {
@@ -44468,7 +44546,7 @@
    "en": "Something less known, for the countries that have one",
    "es": "Algo menos conocido, en los países que lo tienen",
    "where": [
-    "src/fill/where-text.ts:23"
+    "src/fill/where-text.ts:25"
    ]
   },
   {
@@ -44482,14 +44560,14 @@
    "en": "Something people saw",
    "es": "Algo que la gente vio",
    "where": [
-    "src/layers/legends-data.ts:34"
+    "src/layers/legends-data.ts:48"
    ]
   },
   {
    "en": "Something that happened",
    "es": "Algo que pasó",
    "where": [
-    "src/layers/legends-data.ts:31"
+    "src/layers/legends-data.ts:45"
    ]
   },
   {
@@ -44517,7 +44595,7 @@
    "en": "Song",
    "es": "Canción",
    "where": [
-    "src/fill/where-text.ts:65"
+    "src/fill/where-text.ts:68"
    ]
   },
   {
@@ -44559,7 +44637,7 @@
    "en": "Soup",
    "es": "Sopa",
    "where": [
-    "src/fill/where-text.ts:85"
+    "src/fill/where-text.ts:88"
    ]
   },
   {
@@ -44598,7 +44676,7 @@
    "en": "Sources: {0}",
    "es": "Fuentes: {0}",
    "where": [
-    "src/layers/packs/legends.ts:92"
+    "src/layers/packs/legends.ts:103"
    ]
   },
   {
@@ -44921,7 +44999,7 @@
    "en": "Spirits of the water",
    "es": "Espíritus del agua",
    "where": [
-    "src/layers/legends-data.ts:65"
+    "src/layers/legends-data.ts:79"
    ]
   },
   {
@@ -44949,7 +45027,7 @@
    "en": "Sport",
    "es": "Deporte",
    "where": [
-    "src/fill/where-text.ts:71",
+    "src/fill/where-text.ts:74",
     "src/layers/packs/heritage.ts:590",
     "src/layers/packs/heritage.ts:715",
     "src/layers/packs/sports.ts:160",
@@ -45047,7 +45125,7 @@
    "en": "Square",
    "es": "Plaza",
    "where": [
-    "src/fill/where-text.ts:81"
+    "src/fill/where-text.ts:84"
    ]
   },
   {
@@ -45125,7 +45203,7 @@
    "en": "Stadium",
    "es": "Estadio",
    "where": [
-    "src/fill/where-text.ts:79"
+    "src/fill/where-text.ts:82"
    ]
   },
   {
@@ -45374,14 +45452,14 @@
    "en": "Station",
    "es": "Estación",
    "where": [
-    "src/fill/where-text.ts:82"
+    "src/fill/where-text.ts:85"
    ]
   },
   {
    "en": "Statue",
    "es": "Estatua",
    "where": [
-    "src/fill/where-text.ts:78"
+    "src/fill/where-text.ts:81"
    ]
   },
   {
@@ -45459,7 +45537,7 @@
    "en": "Stew",
    "es": "Guiso",
    "where": [
-    "src/fill/where-text.ts:85"
+    "src/fill/where-text.ts:88"
    ]
   },
   {
@@ -45582,7 +45660,7 @@
     "src/addons/player.ts:634",
     "src/city3d/tour.ts:59",
     "src/learn/learn.ts:3072",
-    "src/modes/stories.ts:1870"
+    "src/modes/stories.ts:1873"
    ]
   },
   {
@@ -45618,7 +45696,7 @@
    "en": "Stories of the stars",
    "es": "Historias de las estrellas",
    "where": [
-    "src/layers/legends-data.ts:55"
+    "src/layers/legends-data.ts:69"
    ]
   },
   {
@@ -46894,7 +46972,7 @@
    "en": "Tapestry",
    "es": "Tapiz",
    "where": [
-    "src/fill/where-text.ts:57"
+    "src/fill/where-text.ts:60"
    ]
   },
   {
@@ -47099,7 +47177,7 @@
    "en": "Temple",
    "es": "Templo",
    "where": [
-    "src/fill/where-text.ts:77"
+    "src/fill/where-text.ts:80"
    ]
   },
   {
@@ -49331,7 +49409,7 @@
    "en": "The Sun lost, found or caught",
    "es": "El Sol perdido, hallado o atrapado",
    "where": [
-    "src/layers/legends-data.ts:54"
+    "src/layers/legends-data.ts:68"
    ]
   },
   {
@@ -49813,6 +49891,13 @@
    ]
   },
   {
+   "en": "The beings people have met at the well, on the mountain and under the bed: the yokai of Japan, the aluxes of the Maya, leprechauns, trolls, the domovoi behind the stove. What each looks like, its story, how people kept it away or kept it happy, and what lies behind it. Pick a sort, such as little people or spirits of the water, to see it around the world.",
+   "es": "Los seres que la gente ha encontrado junto al pozo, en la montaña y debajo de la cama: los yōkai de Japón, los aluxes de los mayas, los leprechauns, los troles, el domovói detrás de la estufa. Cómo es cada uno, su historia, cómo lo alejaban o lo tenían contento y qué hay detrás. Elige un tipo, como la gente pequeña o los espíritus del agua, para verlo por todo el mundo.",
+   "where": [
+    "src/layers/packs/legends.ts:218"
+   ]
+  },
+  {
    "en": "The best detail is along the terminator, the line between day and night, where shadows are long. Tonight it crosses:",
    "es": "El mejor detalle está a lo largo del terminador, la línea entre el día y la noche, donde las sombras son largas. Esta noche cruza:",
    "where": [
@@ -50147,7 +50232,7 @@
    "where": [
     "src/artguide/cards.ts:60",
     "src/artguide/cards.ts:76",
-    "src/modes/stories.ts:1658"
+    "src/modes/stories.ts:1661"
    ]
   },
   {
@@ -50330,6 +50415,13 @@
    "es": "Los cráteres formados y las minas abiertas hasta entonces",
    "where": [
     "src/layers/packs/inside.ts:494"
+   ]
+  },
+  {
+   "en": "The creatures known by then: whole rings are already written down, broken ones only told aloud",
+   "es": "Las criaturas conocidas hasta entonces: las de anillo entero ya estaban escritas; las de anillo cortado solo se contaban",
+   "where": [
+    "src/layers/packs/legends.ts:221"
    ]
   },
   {
@@ -50617,7 +50709,7 @@
    "en": "The end of the world",
    "es": "El fin del mundo",
    "where": [
-    "src/layers/legends-data.ts:48"
+    "src/layers/legends-data.ts:62"
    ]
   },
   {
@@ -51508,7 +51600,7 @@
    "en": "The hero who kills the monster",
    "es": "El héroe que mata al monstruo",
    "where": [
-    "src/layers/legends-data.ts:61"
+    "src/layers/legends-data.ts:75"
    ]
   },
   {
@@ -51656,7 +51748,7 @@
    "en": "The king who will return",
    "es": "El rey que volverá",
    "where": [
-    "src/layers/legends-data.ts:72"
+    "src/layers/legends-data.ts:86"
    ]
   },
   {
@@ -52530,7 +52622,7 @@
    "en": "The one who makes thunder",
    "es": "Quien hace el trueno",
    "where": [
-    "src/layers/legends-data.ts:56"
+    "src/layers/legends-data.ts:70"
    ]
   },
   {
@@ -52897,6 +52989,13 @@
    ]
   },
   {
+   "en": "The restless dead",
+   "es": "Muertos sin descanso",
+   "where": [
+    "src/layers/legends-data.ts:35"
+   ]
+  },
+  {
    "en": "The right places are on the map, in green.",
    "es": "Los lugares correctos están en el mapa, en verde.",
    "where": [
@@ -53019,7 +53118,7 @@
    "en": "The same idea elsewhere",
    "es": "La misma idea en otros lugares",
    "where": [
-    "src/layers/packs/legends.ts:86"
+    "src/layers/packs/legends.ts:97"
    ]
   },
   {
@@ -53518,7 +53617,7 @@
    "en": "The stories known by then: whole rings are already written down, broken ones only told aloud",
    "es": "Las historias conocidas hasta entonces: las de anillo entero ya estaban escritas; las de anillo cortado solo se contaban",
    "where": [
-    "src/layers/packs/legends.ts:122"
+    "src/layers/packs/legends.ts:205"
    ]
   },
   {
@@ -53532,7 +53631,7 @@
    "en": "The stories people tell about how the world began, great floods, heroes, monsters, tricksters and lost cities. Where each is from, since when it is known, what it meant and what really lies behind it: an earthquake, somebody who lived, or a good invention. Pick one idea, such as stolen fire, to see all the peoples who tell it, or go back in time to see which were already written down.",
    "es": "Las historias que cuenta la gente sobre cómo empezó el mundo, grandes diluvios, héroes, monstruos, embaucadores y ciudades perdidas. De dónde es cada una, desde cuándo se conoce, qué significaba y qué hay de verdad detrás: un terremoto, alguien que vivió o un buen invento. Elige una idea, como el fuego robado, para ver todos los pueblos que la cuentan, o retrocede en el tiempo para ver cuáles ya estaban escritas.",
    "where": [
-    "src/layers/packs/legends.ts:119"
+    "src/layers/packs/legends.ts:202"
    ]
   },
   {
@@ -53546,7 +53645,7 @@
    "en": "The story",
    "es": "La historia",
    "where": [
-    "src/layers/packs/legends.ts:80"
+    "src/layers/packs/legends.ts:90"
    ]
   },
   {
@@ -53854,7 +53953,7 @@
    "en": "The trickster",
    "es": "El embaucador",
    "where": [
-    "src/layers/legends-data.ts:59"
+    "src/layers/legends-data.ts:73"
    ]
   },
   {
@@ -54094,7 +54193,7 @@
    "en": "The wild man of the woods",
    "es": "El hombre salvaje del bosque",
    "where": [
-    "src/layers/legends-data.ts:63"
+    "src/layers/legends-data.ts:77"
    ]
   },
   {
@@ -54130,7 +54229,7 @@
    "en": "The woman who weeps",
    "es": "La mujer que llora",
    "where": [
-    "src/layers/legends-data.ts:66"
+    "src/layers/legends-data.ts:80"
    ]
   },
   {
@@ -54349,7 +54448,7 @@
    "en": "Theatre",
    "es": "Teatro",
    "where": [
-    "src/fill/where-text.ts:79"
+    "src/fill/where-text.ts:82"
    ]
   },
   {
@@ -54406,7 +54505,7 @@
    "es": "Tema",
    "where": [
     "src/app/i18n.ts:48",
-    "src/layers/packs/legends.ts:124"
+    "src/layers/packs/legends.ts:207"
    ]
   },
   {
@@ -55228,7 +55327,8 @@
    "en": "Those who change shape",
    "es": "Los que cambian de forma",
    "where": [
-    "src/layers/legends-data.ts:64"
+    "src/layers/legends-data.ts:33",
+    "src/layers/legends-data.ts:78"
    ]
   },
   {
@@ -55242,7 +55342,7 @@
    "en": "Thought and religion",
    "es": "Pensamiento y religión",
    "where": [
-    "src/fill/where-text.ts:71",
+    "src/fill/where-text.ts:74",
     "src/lives/born.ts:37"
    ]
   },
@@ -55697,6 +55797,13 @@
    ]
   },
   {
+   "en": "To keep it away, or happy",
+   "es": "Para alejarla o tenerla contenta",
+   "where": [
+    "src/layers/packs/legends.ts:91"
+   ]
+  },
+  {
    "en": "To keep the grain dry",
    "es": "Para que el grano no se humedeciera",
    "where": [
@@ -55812,7 +55919,7 @@
    "en": "To those who believe it",
    "es": "Para quienes creen en ella",
    "where": [
-    "src/layers/packs/legends.ts:82"
+    "src/layers/packs/legends.ts:93"
    ]
   },
   {
@@ -56040,7 +56147,14 @@
    "en": "Told aloud, not yet written down",
    "es": "Se contaba de viva voz, todavía sin escribir",
    "where": [
-    "src/layers/packs/legends.ts:76"
+    "src/layers/packs/legends.ts:84"
+   ]
+  },
+  {
+   "en": "Told to frighten children",
+   "es": "Para asustar a los niños",
+   "where": [
+    "src/layers/legends-data.ts:38"
    ]
   },
   {
@@ -56299,7 +56413,7 @@
    "en": "Tower",
    "es": "Torre",
    "where": [
-    "src/fill/where-text.ts:76"
+    "src/fill/where-text.ts:79"
    ]
   },
   {
@@ -56428,7 +56542,7 @@
    "en": "Tricksters",
    "es": "Embaucadores",
    "where": [
-    "src/layers/legends-data.ts:21"
+    "src/layers/legends-data.ts:22"
    ]
   },
   {
@@ -56721,7 +56835,7 @@
    "en": "Turkey breed",
    "es": "Raza de pavo",
    "where": [
-    "src/fill/where-text.ts:47"
+    "src/fill/where-text.ts:50"
    ]
   },
   {
@@ -56835,7 +56949,7 @@
    "en": "Turned to stone",
    "es": "Convertidos en piedra",
    "where": [
-    "src/layers/legends-data.ts:68"
+    "src/layers/legends-data.ts:82"
    ]
   },
   {
@@ -56929,7 +57043,7 @@
    "en": "Twins",
    "es": "Gemelos",
    "where": [
-    "src/layers/legends-data.ts:52"
+    "src/layers/legends-data.ts:66"
    ]
   },
   {
@@ -58339,7 +58453,7 @@
    "en": "Wall",
    "es": "Muralla",
    "where": [
-    "src/fill/where-text.ts:80"
+    "src/fill/where-text.ts:83"
    ]
   },
   {
@@ -59054,7 +59168,7 @@
    "en": "What historians know",
    "es": "Lo que saben los historiadores",
    "where": [
-    "src/layers/packs/legends.ts:83"
+    "src/layers/packs/legends.ts:94"
    ]
   },
   {
@@ -59160,10 +59274,17 @@
    ]
   },
   {
+   "en": "What it looks like",
+   "es": "Cómo es",
+   "where": [
+    "src/layers/packs/legends.ts:89"
+   ]
+  },
+  {
    "en": "What it meant",
    "es": "Qué significaba",
    "where": [
-    "src/layers/packs/legends.ts:81"
+    "src/layers/packs/legends.ts:92"
    ]
   },
   {
@@ -59228,8 +59349,10 @@
    "en": "What lies behind it",
    "es": "Qué hay detrás",
    "where": [
-    "src/layers/packs/legends.ts:74",
-    "src/layers/packs/legends.ts:125"
+    "src/layers/packs/legends.ts:82",
+    "src/layers/packs/legends.ts:94",
+    "src/layers/packs/legends.ts:208",
+    "src/layers/packs/legends.ts:224"
    ]
   },
   {
@@ -59325,7 +59448,7 @@
    "en": "What really happened?",
    "es": "¿Qué pasó de verdad?",
    "where": [
-    "src/layers/packs/legends.ts:83"
+    "src/layers/packs/legends.ts:94"
    ]
   },
   {
@@ -59333,6 +59456,13 @@
    "es": "Lo que queda",
    "where": [
     "src/learn/tours.ts:362"
+   ]
+  },
+  {
+   "en": "What sort of being",
+   "es": "Qué tipo de ser",
+   "where": [
+    "src/layers/packs/legends.ts:223"
    ]
   },
   {
@@ -59652,7 +59782,7 @@
    "en": "When it happens",
    "es": "Cuándo ocurre",
    "where": [
-    "src/layers/packs/legends.ts:72"
+    "src/layers/packs/legends.ts:80"
    ]
   },
   {
@@ -59834,7 +59964,7 @@
    "es": "Dónde se domesticaron los animales",
    "where": [
     "src/layers/packs/breeds.ts:312",
-    "src/modes/stories.ts:616"
+    "src/modes/stories.ts:619"
    ]
   },
   {
@@ -59975,7 +60105,7 @@
    "en": "Where does this breed come from?",
    "es": "¿De dónde es esta raza?",
    "where": [
-    "src/fill/where-text.ts:28"
+    "src/fill/where-text.ts:30"
    ]
   },
   {
@@ -60224,7 +60354,7 @@
    "en": "Where is this book from?",
    "es": "¿De dónde es este libro?",
    "where": [
-    "src/fill/where-text.ts:30"
+    "src/fill/where-text.ts:32"
    ]
   },
   {
@@ -60243,10 +60373,17 @@
    ]
   },
   {
+   "en": "Where is this creature from?",
+   "es": "¿De dónde es esta criatura?",
+   "where": [
+    "src/fill/where-text.ts:39"
+   ]
+  },
+  {
    "en": "Where is this dish from?",
    "es": "¿De dónde es este plato?",
    "where": [
-    "src/fill/where-text.ts:35"
+    "src/fill/where-text.ts:37"
    ]
   },
   {
@@ -60274,7 +60411,7 @@
    "en": "Where is this music from?",
    "es": "¿De dónde es esta música?",
    "where": [
-    "src/fill/where-text.ts:31"
+    "src/fill/where-text.ts:33"
    ]
   },
   {
@@ -60288,14 +60425,14 @@
    "en": "Where is this story from?",
    "es": "¿De dónde es esta historia?",
    "where": [
-    "src/fill/where-text.ts:36"
+    "src/fill/where-text.ts:38"
    ]
   },
   {
    "en": "Where is this work of art from?",
    "es": "¿De dónde es esta obra de arte?",
    "where": [
-    "src/fill/where-text.ts:29"
+    "src/fill/where-text.ts:31"
    ]
   },
   {
@@ -60748,7 +60885,7 @@
    "en": "Where was this invented or discovered?",
    "es": "¿Dónde se inventó o se descubrió?",
    "where": [
-    "src/fill/where-text.ts:33"
+    "src/fill/where-text.ts:35"
    ]
   },
   {
@@ -60769,7 +60906,7 @@
    "en": "Where was this person born?",
    "es": "¿Dónde nació esta persona?",
    "where": [
-    "src/fill/where-text.ts:32"
+    "src/fill/where-text.ts:34"
    ]
   },
   {
@@ -61096,7 +61233,7 @@
    "en": "Which country is this in?",
    "es": "¿En qué país está?",
    "where": [
-    "src/fill/where-text.ts:34"
+    "src/fill/where-text.ts:36"
    ]
   },
   {
@@ -61859,7 +61996,7 @@
    "en": "Who tells it",
    "es": "Quién la cuenta",
    "where": [
-    "src/layers/packs/legends.ts:71"
+    "src/layers/packs/legends.ts:79"
    ]
   },
   {
@@ -62066,7 +62203,7 @@
    "en": "Why people die",
    "es": "Por qué morimos",
    "where": [
-    "src/layers/legends-data.ts:57"
+    "src/layers/legends-data.ts:71"
    ]
   },
   {
@@ -62087,8 +62224,8 @@
    "en": "Why the world is as it is",
    "es": "Por qué el mundo es como es",
    "where": [
-    "src/fill/where-text.ts:90",
-    "src/layers/legends-data.ts:17"
+    "src/fill/where-text.ts:93",
+    "src/layers/legends-data.ts:18"
    ]
   },
   {
@@ -62941,7 +63078,7 @@
    "en": "Yak breed",
    "es": "Raza de yak",
    "where": [
-    "src/fill/where-text.ts:44"
+    "src/fill/where-text.ts:47"
    ]
   },
   {
@@ -63803,7 +63940,7 @@
    "en": "Print",
    "es": "Grabado",
    "where": [
-    "src/fill/where-text.ts:56"
+    "src/fill/where-text.ts:59"
    ]
   },
   {
@@ -63823,7 +63960,7 @@
    "en": "Play",
    "es": "Obra de teatro",
    "where": [
-    "src/fill/where-text.ts:60"
+    "src/fill/where-text.ts:63"
    ]
   },
   {
@@ -64471,7 +64608,7 @@
    "en": "born {0}",
    "es": "nació en {0}",
    "where": [
-    "src/fill/where-text.ts:113",
+    "src/fill/where-text.ts:117",
     "src/religions/page.ts:33"
    ]
   },
@@ -64538,7 +64675,7 @@
    "es": "h. ",
    "where": [
     "src/lives/lives.ts:25",
-    "src/modes/stories.ts:1957"
+    "src/modes/stories.ts:1960"
    ]
   },
   {
@@ -64580,7 +64717,7 @@
    "en": "certain",
    "es": "seguro",
    "where": [
-    "src/layers/legends-data.ts:41"
+    "src/layers/legends-data.ts:55"
    ]
   },
   {
@@ -64804,7 +64941,7 @@
    "en": "debated",
    "es": "en discusión",
    "where": [
-    "src/layers/legends-data.ts:43"
+    "src/layers/legends-data.ts:57"
    ]
   },
   {
@@ -64980,6 +65117,13 @@
    "es": "primer cultivo",
    "where": [
     "src/layers/packs/green.ts:885"
+   ]
+  },
+  {
+   "en": "folk creatures",
+   "es": "criaturas",
+   "where": [
+    "src/layers/packs/legends.ts:226"
    ]
   },
   {
@@ -65698,7 +65842,7 @@
    "en": "legends",
    "es": "leyendas",
    "where": [
-    "src/layers/packs/legends.ts:181"
+    "src/layers/packs/legends.ts:211"
    ]
   },
   {
@@ -65728,7 +65872,7 @@
    "en": "likely",
    "es": "probable",
    "where": [
-    "src/layers/legends-data.ts:42"
+    "src/layers/legends-data.ts:56"
    ]
   },
   {
@@ -67128,7 +67272,7 @@
    "en": "Born in {0}",
    "es": "Nació en {0}",
    "where": [
-    "src/fill/where-text.ts:132"
+    "src/fill/where-text.ts:138"
    ]
   },
   {
@@ -67296,6 +67440,20 @@
    ]
   },
   {
+   "en": "{0, plural, one {# creature} other {# creatures}}",
+   "es": "{0, plural, one {# criatura} other {# criaturas}}",
+   "where": [
+    "src/layers/packs/legends.ts:172"
+   ]
+  },
+  {
+   "en": "{0, plural, one {# creature} other {# creatures}} known by {1}",
+   "es": "{0, plural, one {# criatura conocida} other {# criaturas conocidas}} hasta {1}",
+   "where": [
+    "src/layers/packs/legends.ts:172"
+   ]
+  },
+  {
    "en": "{0, plural, one {# culture} other {# cultures}} of the past",
    "es": "{0, plural, one {# cultura} other {# culturas}} del pasado",
    "where": [
@@ -67455,14 +67613,14 @@
    "where": [
     "src/addons/panel.ts:22",
     "src/addons/stories.ts:282",
-    "src/layers/packs/legends.ts:171"
+    "src/layers/packs/legends.ts:173"
    ]
   },
   {
    "en": "{0, plural, one {# story} other {# stories}} known by {1}",
    "es": "{0, plural, one {# historia conocida} other {# historias conocidas}} hasta {1}",
    "where": [
-    "src/layers/packs/legends.ts:171"
+    "src/layers/packs/legends.ts:173"
    ]
   },
   {
@@ -67683,7 +67841,7 @@
    "es": "{0} y {1} más",
    "where": [
     "src/green/cards.ts:70",
-    "src/layers/packs/legends.ts:210",
+    "src/layers/packs/legends.ts:244",
     "src/layers/packs/regional.ts:165",
     "src/search/past.ts:63",
     "src/wild/cards.ts:64"

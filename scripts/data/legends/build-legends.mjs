@@ -18,11 +18,13 @@ const check = process.argv.includes('--check'), lint = process.argv.includes('--
 const only = process.argv.includes('--only') ? process.argv[process.argv.indexOf('--only') + 1] : null;
 const KIND = ['creation', 'nature', 'flood', 'hero', 'monster', 'trickster', 'place', 'founding', 'ghost', 'love'];
 const MOTIFS = ['flood', 'body', 'clay', 'fire', 'serpent', 'trickster', 'twins', 'underworld', 'ancestor', 'shape', 'water', 'drowned', 'sleeper', 'giants', 'wildman', 'stars', 'thunder', 'end', 'lovers', 'weeping', 'gold', 'sun', 'death', 'slayer', 'stone', 'sacrifice'];
+/** What sort of being a folk creature is (v0.106.0). */
+const CREATURE = ['little', 'wild', 'water', 'shape', 'night', 'dead', 'giant', 'beast', 'child', 'modern'];
 const BEHIND = ['event', 'person', 'place', 'seen', 'idea', 'invented', 'unknown'];
 const SURE = ['certain', 'likely', 'debated'];
 const LANGS = ['en', 'es', 'pt', 'fr', 'de'];
-const LIMIT = { story: 580, means: 360, behind: 520, today: 340, firstIn: 170, people: 80, place: 90, set: 90 };
-const FIELDS = new Set(['id', 'name', 'aka', 'icon', 'kind', 'motifs', 'at', 'place', 'country', 'countries', 'people', 'set', 'first', 'firstIn', 'told', 'story', 'means', 'behind', 'today', 'sacred', 'wiki', 'src']);
+const LIMIT = { story: 580, means: 360, behind: 520, today: 340, firstIn: 170, people: 80, place: 90, set: 90, looks: 210, ward: 250 };
+const FIELDS = new Set(['id', 'name', 'aka', 'icon', 'kind', 'motifs', 'at', 'place', 'country', 'countries', 'people', 'set', 'first', 'firstIn', 'told', 'story', 'means', 'behind', 'today', 'sacred', 'wiki', 'src', 'creature', 'looks', 'ward']);
 const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const T = (v) => v && typeof v === 'object' && typeof v.en === 'string' && typeof v.es === 'string' && v.en.trim() && v.es.trim();
 const read = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8'));
@@ -58,6 +60,11 @@ for (const file of fs.readdirSync(SRC).filter((f) => f.endsWith('.json') && (!on
     if (!l.icon || [...new Intl.Segmenter().segment(l.icon)].length !== 1) err(w, 'icon: one emoji');
     if (!KIND.includes(l.kind)) err(w, `kind: one of ${KIND.join(', ')}`);
     if (!Array.isArray(l.motifs) || l.motifs.length > 3 || l.motifs.some((m) => !MOTIFS.includes(m)) || new Set(l.motifs).size !== l.motifs.length) err(w, `motifs: 0 to 3 of ${MOTIFS.join(', ')}`);
+    if (l.creature != null) {
+      if (!CREATURE.includes(l.creature)) err(w, `creature: one of ${CREATURE.join(', ')}`);
+      for (const k of ['looks', 'ward']) if (!T(l[k])) err(w, `${k}: a creature needs { en, es }`);
+      if (l.sacred) err(w, 'creature: a being of a living faith is not a folk creature');
+    } else if (l.looks || l.ward) err(w, 'looks and ward: only for a creature');
     const b = l.behind ?? {};
     if (!BEHIND.includes(b.kind)) err(w, `behind.kind: one of ${BEHIND.join(', ')}`);
     if (['idea', 'unknown'].includes(b.kind) ? b.sure != null : !SURE.includes(b.sure)) err(w, `behind.sure: one of ${SURE.join(', ')}, and none for "idea" and "unknown"`);
@@ -83,13 +90,13 @@ for (const file of fs.readdirSync(SRC).filter((f) => f.endsWith('.json') && (!on
       if (countries.has(l.country)) { const km = kmFrom(countries.get(l.country), l.at); if (km > 60) err(w, `at: ${Math.round(km)} km from ${l.country}`); else if (km > 15) warn(w, `at: ${Math.round(km)} km off the coast or border of ${l.country}`); }
       const spot = l.at.map((v) => v.toFixed(1)).join(','); if (spots.has(spot)) warn(w, `at: the same place as ${spots.get(spot)}`); spots.set(spot, l.id);
     }
-    for (const g of ['en', 'es']) for (const [k, v] of [['story', l.story], ['means', l.means], ['behind', l.behind], ['today', l.today], ['told.how', l.told?.how], ['sacred.faith', l.sacred?.faith]]) if (v?.[g] && !/[.!?»)'"]$/.test(v[g].trim())) err(w, `${k}.${g}: ends without a full stop`);
-    for (const g of ['en', 'es']) for (const k of ['story', 'means', 'behind', 'today']) if (/[‘’“”]/.test(l[k]?.[g] ?? '')) err(w, `${k}.${g}: straight quotes and apostrophes, not curly ones`);
+    for (const g of ['en', 'es']) for (const [k, v] of [['story', l.story], ['means', l.means], ['behind', l.behind], ['today', l.today], ['told.how', l.told?.how], ['sacred.faith', l.sacred?.faith], ['looks', l.looks], ['ward', l.ward]]) if (v?.[g] && !/[.!?»)'"]$/.test(v[g].trim())) err(w, `${k}.${g}: ends without a full stop`);
+    for (const g of ['en', 'es']) for (const k of ['story', 'means', 'behind', 'today', 'looks', 'ward']) if (/[‘’“”]/.test(l[k]?.[g] ?? '')) err(w, `${k}.${g}: straight quotes and apostrophes, not curly ones`);
     if (errors) continue;
     const two = (v) => [v.en.trim(), v.es.trim()];
     legends.push({ id: l.id, n: LANGS.map((g) => l.name[g].trim()), i: l.icon, k: l.kind, m: l.motifs, at: l.at.map((v) => Math.round(v * 1e4) / 1e4), c: l.countries,
       p: two(l.place), pe: two(l.people), se: two(l.set), y: l.first, fi: two(l.firstIn), ...(l.told ? { t: l.told.year, th: two(l.told.how) } : {}),
-      st: two(l.story), me: two(l.means), b: b.kind, ...(b.sure ? { s: b.sure } : {}), bt: two(b), td: two(l.today), ...(l.sacred ? { sa: [two(l.sacred.to), two(l.sacred.faith)] } : {}),
+      st: two(l.story), me: two(l.means), b: b.kind, ...(b.sure ? { s: b.sure } : {}), bt: two(b), td: two(l.today), ...(l.creature ? { cr: l.creature, lo: two(l.looks), wa: two(l.ward) } : {}), ...(l.sacred ? { sa: [two(l.sacred.to), two(l.sacred.faith)] } : {}),
       w: [l.wiki.en, l.wiki.es], ...(l.aka && (l.aka.en.length || l.aka.es.length) ? { a: [l.aka.en, l.aka.es] } : {}), src: l.src });
   }
 }
@@ -99,8 +106,11 @@ const text = JSON.stringify({ legends });
 // By country, the stories of few countries first (a country's own before those of half a continent).
 const byCountry = {};
 legends.forEach((l, i) => { for (const c of l.c) (byCountry[c] ??= []).push(i); });
-for (const list of Object.values(byCountry)) list.sort((a, b) => legends[a].c.length - legends[b].c.length || legends[a].y - legends[b].y);
-const homes = JSON.stringify({ n: legends.map((l) => [l.i, ...l.n]), c: Object.fromEntries(Object.entries(byCountry).sort(([a], [b]) => (a < b ? -1 : 1))) });
+for (const list of Object.values(byCountry)) list.sort((a, b) => !!legends[a].cr - !!legends[b].cr || legends[a].c.length - legends[b].c.length || legends[a].y - legends[b].y);
+// The folk creatures among them, for a line of their own.
+const beings = Object.fromEntries(Object.entries(byCountry).map(([c, list]) => [c, list.filter((i) => legends[i].cr)]).filter(([, list]) => list.length));
+const sorted = (o) => Object.fromEntries(Object.entries(o).sort(([a], [b]) => (a < b ? -1 : 1)));
+const homes = JSON.stringify({ n: legends.map((l) => [l.i, ...l.n]), c: sorted(byCountry), f: sorted(beings) });
 // The quiz Real, legend or a bit of both? (Learn, v0.105.0): its claims, each with the name of the story's step or the legend that tells it.
 const claims = [];
 if (!only) {
@@ -134,4 +144,4 @@ if (check || only) {
   if (!only) for (const [f, t] of [[OUT, text], [HOMES, homes], [QUIZ, quiz]]) if (!fs.existsSync(f) || fs.readFileSync(f, 'utf8') !== t) { console.error(`${path.relative(ROOT, f)} is not up to date: run node scripts/data/legends/build-legends.mjs`); process.exit(1); }
 } else { fs.mkdirSync(path.dirname(OUT), { recursive: true }); fs.writeFileSync(OUT, text); fs.writeFileSync(HOMES, homes); fs.writeFileSync(QUIZ, quiz); }
 console.log(`ok: ${legends.length} legends at home in ${new Set(legends.flatMap((h) => h.c)).size} countries, ${legends.filter((h) => h.sa).length} sacred to somebody today; ${warnings} warnings${lint ? '' : ' (--lint lists them)'}`);
-console.log(`   themes: ${count('k', KIND)}\n   shared ideas: ${count('m', MOTIFS)}\n   behind them: ${count('b', BEHIND)}; ${count('s', SURE)}`);
+console.log(`   themes: ${count('k', KIND)}\n   shared ideas: ${count('m', MOTIFS)}\n   behind them: ${count('b', BEHIND)}; ${count('s', SURE)}\n   creatures: ${legends.filter((l) => l.cr).length} (${count('cr', CREATURE)})`);
