@@ -37,7 +37,7 @@ export function searchTongues(app: App, score: (name: string) => number): Hit[] 
     const own = Math.max(...Object.values(w.n).map((x) => score(x as string))), form = w.w ? Math.max(...w.w.map(score)) - 8 : 0, s = Math.max(own, form);
     if (s < 70) continue;
     out.push({
-      kind: 'place', lon, lat, label: tx(w.n as T2), icon: w.i, score: s - 12, tag: `🗣️ ${L('Languages through time', 'Las lenguas en el tiempo')}`,
+      kind: 'place', lon, lat, label: 'pt' in w.n ? t5(w.n) : tx(w.n), icon: w.i, score: s - 12, tag: `🗣️ ${L('Languages through time', 'Las lenguas en el tiempo')}`,
       sub: w.w ? L('The word’s journey: {0} → {1}', 'El viaje de la palabra: {0} → {1}', w.w[0], w.w[w.w.length - 1]) : L('The same text through the ages', 'El mismo texto a través de los siglos'),
       pick: () => hooks.open(w.id),
     });

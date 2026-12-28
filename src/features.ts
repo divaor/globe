@@ -237,6 +237,7 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   guide.art = art;
   guide.customs = customs;
   customs.quiz = (kind) => learn.startCustomsQuiz(kind);
+  tongues.quiz = () => learn.startWordQuiz();
   customsHook.open = (page) => void customs.open(page);
   // Lives on the map (v0.28.0): its list of lives, two lives side by side, and its links to the guides.
   const lives = new Lives(app, shell, time.stories.lives, guide, art);

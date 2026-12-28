@@ -194,6 +194,9 @@ export function loadTrips(): Promise<void> {
   }, (e) => { wordsLoad = null; throw e; }));
 }
 export const allTrips = () => trips;
+export const allGifts = () => gifts;
+/** What a code is kin to, for a fair question: its branch; a language from outside this map stands by itself. */
+export const kinOf = (c: string): string => (BRANCH.has(c) || BEYOND.has(c) ? c : branchOf(c));
 export const tripOf = (id: string) => trips.find((t) => t.id === id) ?? null;
 export const allTexts = () => texts;
 export const textOf = (id: string) => texts.find((t) => t.id === id) ?? null;

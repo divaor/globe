@@ -60,6 +60,9 @@ export class Tongues {
       home: id && ready() ? ranked(byLanguage(homeAt(id, y))) : null, court: id && ready() ? stepAt(id, 'court', y) : null, written: id && ready() ? stepAt(id, 'written', y) : null };
   }
 
+  /** Starts the words quiz (features.ts). */
+  quiz: (() => void) | null = null;
+
   constructor(private app: App, private shell: Shell, private then: TimeMachine) {
     app.register([tonguesLayer]);
     hooks.open = (l) => void this.open(l);
@@ -220,7 +223,7 @@ export class Tongues {
   private leaveWord() { if (this.word) this.stop(); this.word = this.wordAt = null; setShow(null); }
   private get wordHost(): WordHost {
     return {
-      open: (id) => this.setWord(id), back: () => { this.leaveWord(); this.tab = 'words'; if (yearNow() < FIRST) this.date(FIRST); this.render(); }, stop: () => this.stop(), date: (y) => this.date(y), lang: (id) => this.setLang(id),
+      open: (id) => this.setWord(id), back: () => { this.leaveWord(); this.tab = 'words'; if (yearNow() < FIRST) this.date(FIRST); this.render(); }, stop: () => this.stop(), date: (y) => this.date(y), lang: (id) => this.setLang(id), quiz: () => { this.close(); this.quiz?.(); },
       fly: (at, span) => { const v = this.app.renderer.view; this.fly(at, Math.max(1.3, v.fitZoom(span * 0.8, span * 0.5, 0.9))); },
     };
   }

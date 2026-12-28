@@ -11,7 +11,7 @@ import { allTexts, allTrips, anyColor, anyName, cameFrom, given, taken, t5, trip
 
 /** A journey's or a text's id, as links write it: "word:sugar", "text:our-father". */
 export type WordId = `word:${string}` | `text:${string}`;
-export interface WordHost { open(id: WordId): void; back(): void; date(y: number): void; fly(at: [number, number], span: number): void; stop(): void; lang(id: string): void }
+export interface WordHost { open(id: WordId): void; back(): void; date(y: number): void; fly(at: [number, number], span: number): void; stop(): void; lang(id: string): void; quiz(): void }
 export interface WordPage { el: HTMLElement; id: WordId; first: number; steps: Stepper; count: number; update: (y: number) => void; whole: () => void }
 
 const swatch = (c: string) => h('i', { class: 'rel-sw', style: `background: ${anyColor(c)}` });
@@ -36,7 +36,9 @@ export function wordsTab(host: WordHost): HTMLElement {
   add(el, englishNote());
   const any = h('button', { type: 'button', class: 'pill sm primary', 'data-tng': 'any-word' }, `🎲 ${L('Any word', 'Una palabra al azar')}`);
   any.addEventListener('click', () => { const t = allTrips(); host.open(`word:${t[Math.floor(Math.random() * t.length)].id}`); });
-  el.append(h('div', { class: 'chip-row' }, any),
+  const play = h('button', { type: 'button', class: 'pill sm', 'data-tng': 'word-quiz' }, `🧳 ${L('Where did this word come from?', '¿De dónde vino esta palabra?')}`);
+  play.addEventListener('click', () => host.quiz());
+  el.append(h('div', { class: 'chip-row' }, any, play),
     h('div', { class: 'sec-title' }, L('One word, many daughters', 'Una palabra, muchas hijas')), h('p', { class: 'muted small' }, L('The same old word, as each language ended up saying it.', 'La misma palabra antigua, como terminó diciéndola cada lengua.')), list('heir'),
     h('div', { class: 'sec-title' }, L('Words that changed hands', 'Palabras que pasaron de mano en mano')), h('p', { class: 'muted small' }, L('Carried by traders, armies, cooks and books from one language to the next.', 'Las llevaron de una lengua a otra comerciantes, ejércitos, cocineros y libros.')), list('loan'),
     h('div', { class: 'sec-title' }, L('One text through the ages', 'Un texto a través de los siglos')),
