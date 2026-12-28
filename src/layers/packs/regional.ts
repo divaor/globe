@@ -12,7 +12,7 @@ import type { MultiLineString } from 'geojson';
 import { loadJSON, shapesFrom, chunkLines, type Shape, type Line } from '../../data/store';
 import { spread } from '../../data/spread';
 import { oklch } from '../../engine/colors';
-import { lang, L, tx, nm, appLocale, fileLang, fmtCompactLong, fmtNumber, Lc, wikiSearch } from '../../app/i18n';
+import { lang, L, tx, nm, fileLang, langName, fmtCompactLong, fmtNumber, Lc, wikiSearch } from '../../app/i18n';
 import { LC } from '../context';
 import type { App } from '../../app/app';
 import type { InfoRow, LayerDef, LayerHit, LegendItem, RenderCtx } from '../types';
@@ -40,14 +40,7 @@ let anchors: { code: string; lon: number; lat: number; area: number }[] = [];
 const areaOf = new Map<string, number>(); // language -> area shown (legend order)
 
 const pickOf = (inst: { options: Record<string, string | boolean> }) => (inst.options.pick ? new Set(String(inst.options.pick).split(',')) : null);
-const nameOf = (code: string) => {
-  const n = D.languages[code] ?? names[code];
-  if (!n) return code;
-  const s = tx(n);
-  // In a language read from files, the phone's own name for one that has no translation of ours.
-  if (!fileLang() || s !== n.en || code === 'fil') return s;
-  try { const own = new Intl.DisplayNames([appLocale()], { type: 'language', fallback: 'none' }).of(code); return own ? own.charAt(0).toLocaleUpperCase(appLocale()) + own.slice(1) : s; } catch { return s; }
-};
+const nameOf = (code: string) => langName(code, D.languages[code] ?? names[code]);
 /** The one language the map shows, when the search asked for it (not a playlist's several). */
 const oneOf = (inst: { options: Record<string, string | boolean> }) => { const p = pickOf(inst); return p?.size === 1 ? [...p][0] : null; };
 const colours = new Map<string, string>();

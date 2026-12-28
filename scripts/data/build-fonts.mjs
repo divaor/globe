@@ -115,6 +115,8 @@ function collect() {
       try { walk(JSON.parse(fs.readFileSync(path.join(d, f), 'utf8')), `${dir}/${f}`); } catch { /* not a story */ }
     }
   }
+  // What countries call themselves, on the map and on every card (v0.102.0): all of it must have a font.
+  for (const [id, l] of Object.entries(JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/data/ownnames/names.json'), 'utf8')).names)) for (const e of l) texts.push([e.name, `ownnames ${id}`, true]);
   // The Writing systems filter shows a letter of each script in its legend.
   try {
     const c = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data/attributes/countries.json'), 'utf8'));

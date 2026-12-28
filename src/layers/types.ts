@@ -193,6 +193,13 @@ export interface LayerDef {
   legend?(inst: LayerInstance, lang: Lang): Legend | null;
   /** Short value shown under a country's name on the map (the top filter that has one is used). */
   valueLabel?(countryId: string, inst: LayerInstance): string | null;
+  /**
+   * Names each country its own way (v0.102.0), in place of the map's name for it: its text and a smaller second line;
+   * null: that country gets no name. Drawn as written, in any script, also when the map's country names are off.
+   */
+  countryName?(countryId: string, inst: LayerInstance): { text: string; sub?: string } | null;
+  /** With `countryName`: the map's other names (cities, regions, islands, seas) are left out. */
+  onlyCountryNames?(inst: LayerInstance): boolean;
   info?(countryId: string, inst: LayerInstance, lang: Lang): InfoRow[] | null;
   pick?(lon: number, lat: number, inst: LayerInstance, lang: Lang): InfoRow[] | null;
   /**
