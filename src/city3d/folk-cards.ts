@@ -10,7 +10,7 @@ import type { Role } from './roles';
 export function statusName(s: Status): string {
   return s === 'enslaved' ? L('Enslaved', 'En esclavitud') : s === 'freed' ? L('Once enslaved, now free', 'Antes en esclavitud, ahora libre') : L('Born free', 'Libre de nacimiento');
 }
-function statusText(s: Status): string {
+export function statusText(s: Status): string {
   return s === 'enslaved' ? L('By law this person is someone’s property, to be sold, lent or set free.', 'Según la ley, esta persona es propiedad de alguien, que puede venderla, prestarla o liberarla.')
     : s === 'freed' ? L('The town’s offices stay closed to the freed, but not to their children born free.', 'Los cargos de la ciudad siguen vedados a los libertos, pero no a sus hijos nacidos libres.') : '';
 }
@@ -67,7 +67,8 @@ export function roleName(r: Role, s?: Soul): string {
     case 'merchant': return L('A merchant', 'Un comerciante');
     case 'bather': return L('At the baths', 'En las termas');
     case 'fireman': return L('A fireman', 'Un bombero');
-    case 'life': return '';
+    // (Those upstairs have cards of their own: tenant-cards.ts.)
+    case 'tenant': case 'life': return '';
   }
 }
 
@@ -162,7 +163,7 @@ function about(r: Role): [string, string] {
       L('In the Villa of the Mysteries a seal was found with the name of Lucius Istacidius Zosimus, a freedman who may have run it.', 'En la Villa de los Misterios se halló un sello con el nombre de Lucio Istacidio Zósimo, un liberto que quizá la administraba.')];
     case 'farmhand': return [L('There is always something to do: sweep the yard, draw water, see to the jars.', 'Siempre hay algo que hacer: barrer el patio, sacar agua, cuidar las tinajas.'),
       L('In 2021 a room of 16 m² was found in a villa north of Pompeii, with three beds, a chest and stored jars: probably where enslaved people slept.', 'En 2021 se halló en una villa al norte de Pompeya un cuarto de 16 m² con tres camas, un arcón y ánforas guardadas: probablemente dormían allí personas esclavizadas.')];
-    case 'merchant': case 'bather': case 'fireman': case 'life': return ['', ''];
+    case 'merchant': case 'bather': case 'fireman': case 'tenant': case 'life': return ['', ''];
   }
 }
 

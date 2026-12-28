@@ -1892,11 +1892,14 @@ sure are we?" shows in colours, and what each kind of building rests on. `ahead.
 looked at, so that the picture doesn't stand still when they are first asked for. The Herculaneum Gate and the water tower are built by
 `scripts/data/city3d/pompeii/gate.mjs`.
 **Ostia in 3D** (Phase 6 of `docs/pompeii-3d-plan.md`; `scripts/data/city3d/ostia/`): the town about AD 200 and today, to fly over and walk
-through, with the river, the coast and the harbours; nobody in it yet. `extract.mjs` keeps what OpenStreetMap maps, `build-plan.mjs` makes the town
+through, with the river, the coast and the harbours, its people and ships. `extract.mjs` keeps what OpenStreetMap maps, `build-plan.mjs` makes the town
 and its rooms (half a minute), `walk.mjs` then works out where one can walk (run it after every `build-plan.mjs`), and `land.mjs` paints the
 country round it (run all three after a change to `src/city3d/site-ostia.ts`, which has the coast and the river). `src/city3d/landscapes.ts` says
 what the land and water of each city are, and `files.ts` where its files come from: the phone apps leave Ostia out (`lean.mjs`) and read it from
 the website the first time it is opened. `npm run test:ostia` checks it (part of `npm run check:data`).
+Its people come from the same code as Pompeii's: `life.mjs` has the opening hours and lamps, `ostia-work.ts` who works where, `ostia-lives.ts`,
+`ostia-tour.ts` and `ostia-quiz.ts` those to follow, the tour and the quiz (`npm run test:ostia-tour`). Two houses can be climbed: `upstairs.mjs` draws
+their floors, and `tenants.ts` says who lives there and what each does from midnight to midnight (`npm run test:ostia-tenants`).
 
 **Today's cities at past dates** (`scripts/data/cities/build-modern.mjs` builds `public/data/cities/modern.json`,
 v0.69.0; the format in `scripts/data/cities/modern/README.md`): the cities of `modern-pick.mjs` (the app's cities of

@@ -1,6 +1,6 @@
 // Who is at work in Ostia besides those of the streets and shops (Phase 6, step 4, docs/pompeii-3d-plan.md): porters between the
 // ships on the Tiber and the landing, clerks and sailors, boatmen on the river, merchants before the offices of the Square of the
-// Guilds, people resting in the baths, the firemen in their barracks and on their rounds by night. As outside Pompeii's walls
+// Guilds, people resting in the baths, the firemen in their barracks and on their rounds by night, and the people upstairs (tenants.ts). As outside Pompeii's walls
 // (work.ts) all of it goes by the clock alone; country.ts gives bodies to those near the camera. Nothing of three.js here:
 // scripts/test/ostia-life.mjs tries it on the town's own files.
 //
@@ -10,6 +10,7 @@
 import type { Clip } from './gait';
 import type { WorkRole } from './roles';
 import { chance } from './site';
+import { tenantScenes } from './tenants';
 import { facing, type Burden, type Gang, type Hand, type Prop, type Spot } from './work';
 
 /** A ship at the landing, as scripts/data/city3d/ostia/quay.mjs has it, in plan metres: which way it points, how long and broad it
@@ -95,5 +96,7 @@ export function ostiaScenes(town: OstiaPlan): Gang[] {
     // (The two of a pair side by side: the same way, a step to each side.)
     out.push({ key: `watch${k}`, at: l[Math.floor(l.length / 2)], r: L / 2 + 6, level: 0, hands: Array.from({ length: pairs * 2 }, (_, i) => hand('fireman', 'stand', (i >> 1) % 2 ? l : [...l].reverse(), { how: 'road', every: 30, speed: 0.82, aside: i % 2 ? 1.6 : 2.4, phase: (i >> 1) * (L / 0.82 + 30) / pairs, hours: [[20.2, 24], [0, 4.4]] }, ['worker', 'porter'])) });
   });
+  // ---- Those who live upstairs, and the lodging house's guests.
+  out.push(...tenantScenes());
   return out;
 }

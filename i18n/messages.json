@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 9602,
+ "count": 9656,
  "messages": [
   {
    "en": " (below sea level)",
@@ -388,21 +388,21 @@
    "en": "15 April",
    "es": "15 de abril",
    "where": [
-    "src/city3d/viewer.ts:736"
+    "src/city3d/viewer.ts:737"
    ]
   },
   {
    "en": "15 January",
    "es": "15 de enero",
    "where": [
-    "src/city3d/viewer.ts:736"
+    "src/city3d/viewer.ts:737"
    ]
   },
   {
    "en": "15 October",
    "es": "15 de octubre",
    "where": [
-    "src/city3d/viewer.ts:736"
+    "src/city3d/viewer.ts:737"
    ]
   },
   {
@@ -561,7 +561,7 @@
    "en": "25 September",
    "es": "25 de septiembre",
    "where": [
-    "src/city3d/viewer.ts:736"
+    "src/city3d/viewer.ts:737"
    ]
   },
   {
@@ -717,7 +717,7 @@
    "en": "5 July",
    "es": "5 de julio",
    "where": [
-    "src/city3d/viewer.ts:736"
+    "src/city3d/viewer.ts:737"
    ]
   },
   {
@@ -960,6 +960,13 @@
    ]
   },
   {
+   "en": "A Greek trader",
+   "es": "Un comerciante griego",
+   "where": [
+    "src/city3d/tenant-cards.ts:47"
+   ]
+  },
+  {
    "en": "A Kōhaku koi named S Legend sold for 203 million yen, about 1.8 million dollars. Meanwhile goldfish dumped by their owners grow huge in rivers and lakes around the world.",
    "es": "Un koi kōhaku llamado S Legend se vendió por 203 millones de yenes, cerca de 1,8 millones de dólares. Mientras tanto, los peces dorados que sus dueños tiran crecen enormes en ríos y lagos de todo el mundo.",
    "where": [
@@ -998,7 +1005,7 @@
    "en": "A Roman handbook gives 27 May to 14 September as the safe time to sail, and has the sea closed from 11 November to 10 March.",
    "es": "Un manual romano da como época segura para navegar del 27 de mayo al 14 de septiembre, y el mar cerrado del 11 de noviembre al 10 de marzo.",
    "where": [
-    "src/city3d/folk-cards.ts:126"
+    "src/city3d/folk-cards.ts:127"
    ]
   },
   {
@@ -1132,7 +1139,7 @@
    "en": "A boat some 9 m long was found on the ancient beach of Herculaneum.",
    "es": "En la antigua playa de Herculano se halló una barca de unos 9 m de largo.",
    "where": [
-    "src/city3d/folk-cards.ts:128"
+    "src/city3d/folk-cards.ts:129"
    ]
   },
   {
@@ -1785,7 +1792,7 @@
    "en": "A glass bottle in the museum in Naples still holds olive oil from the time of the eruption.",
    "es": "Una botella de vidrio del museo de Nápoles conserva todavía aceite de oliva de la época de la erupción.",
    "where": [
-    "src/city3d/folk-cards.ts:154"
+    "src/city3d/folk-cards.ts:155"
    ]
   },
   {
@@ -2058,14 +2065,21 @@
    "en": "A list scratched on a wall in Pompeii gives the market days of the towns around. Pompeii’s own was Saturday.",
    "es": "Una lista grabada en una pared de Pompeya da los días de mercado de las ciudades vecinas. El de Pompeya era el sábado.",
    "where": [
-    "src/city3d/folk-cards.ts:132"
+    "src/city3d/folk-cards.ts:133"
    ]
   },
   {
    "en": "A loaf found at Herculaneum still bears its stamp: “Of Celer, slave of Quintus Granius Verus”.",
    "es": "Un pan hallado en Herculano aún lleva su sello: «De Celer, esclavo de Quinto Granio Vero».",
    "where": [
-    "src/city3d/folk-cards.ts:80"
+    "src/city3d/folk-cards.ts:81"
+   ]
+  },
+  {
+   "en": "A lodger who keeps accounts",
+   "es": "Un inquilino que lleva cuentas",
+   "where": [
+    "src/city3d/tenant-cards.ts:34"
    ]
   },
   {
@@ -2383,7 +2397,7 @@
    "en": "A painting from the house of Julia Felix shows such a class, and a boy being beaten.",
    "es": "Una pintura de la casa de Julia Félix muestra una clase así, y a un niño al que azotan.",
    "where": [
-    "src/city3d/folk-cards.ts:102"
+    "src/city3d/folk-cards.ts:103"
    ]
   },
   {
@@ -2643,7 +2657,7 @@
    "en": "A quiz about it",
    "es": "Un concurso sobre ella",
    "where": [
-    "src/city3d/viewer.ts:1633"
+    "src/city3d/viewer.ts:1635"
    ]
   },
   {
@@ -2777,6 +2791,14 @@
    "es": "Un saco para el Gran Almacén",
    "where": [
     "src/city3d/ostia-life-texts.ts:13"
+   ]
+  },
+  {
+   "en": "A sailor between two voyages",
+   "es": "Un marinero entre dos viajes",
+   "where": [
+    "src/city3d/tenant-cards.ts:50",
+    "src/city3d/tenant-cards.ts:53"
    ]
   },
   {
@@ -3198,6 +3220,13 @@
    "es": "Un viaje de la guía por tres continentes",
    "where": [
     "src/learn/progress.ts:133"
+   ]
+  },
+  {
+   "en": "A traveller waiting for the wind",
+   "es": "Una viajera que espera el viento",
+   "where": [
+    "src/city3d/tenant-cards.ts:56"
    ]
   },
   {
@@ -5256,7 +5285,7 @@
    "en": "Alphabets scratched into the walls have been found all over the town.",
    "es": "Por toda la ciudad se han hallado abecedarios arañados en las paredes.",
    "where": [
-    "src/city3d/folk-cards.ts:104"
+    "src/city3d/folk-cards.ts:105"
    ]
   },
   {
@@ -5562,7 +5591,14 @@
    "en": "An invented person. Looks did not tell the enslaved from the free: the Senate once thought of giving slaves a dress of their own, Seneca writes, until it saw the danger that they might start counting the free.",
    "es": "Una persona inventada. El aspecto no distinguía a los esclavos de los libres: el Senado pensó una vez en darles un traje propio, cuenta Séneca, hasta que vio el peligro de que se pusieran a contar a los libres.",
    "where": [
-    "src/city3d/folk-cards.ts:192"
+    "src/city3d/folk-cards.ts:193"
+   ]
+  },
+  {
+   "en": "An invented person. The house is real; who lived in it, and where each of them slept, is not known.",
+   "es": "Una persona inventada. La casa es real; quién vivía en ella y dónde dormía cada cual, no se sabe.",
+   "where": [
+    "src/city3d/tenant-cards.ts:88"
    ]
   },
   {
@@ -6688,6 +6724,13 @@
    ]
   },
   {
+   "en": "Asleep",
+   "es": "Durmiendo",
+   "where": [
+    "src/city3d/tenant-cards.ts:67"
+   ]
+  },
+  {
    "en": "Assam and Tripura",
    "es": "Assam y Tripura",
    "where": [
@@ -7035,6 +7078,13 @@
    ]
   },
   {
+   "en": "At the altar",
+   "es": "Ante el altar",
+   "where": [
+    "src/city3d/tenant-cards.ts:78"
+   ]
+  },
+  {
    "en": "At the baths",
    "es": "En las termas",
    "where": [
@@ -7087,7 +7137,7 @@
    "en": "At the farm of Villa Regina the juice went into eighteen jars sunk into the ground of the yard.",
    "es": "En la granja de Villa Regina, el mosto iba a dieciocho tinajas hundidas en el suelo del patio.",
    "where": [
-    "src/city3d/folk-cards.ts:148"
+    "src/city3d/folk-cards.ts:149"
    ]
   },
   {
@@ -7150,7 +7200,7 @@
    "en": "At work",
    "es": "Trabajando",
    "where": [
-    "src/city3d/folk-cards.ts:174"
+    "src/city3d/folk-cards.ts:175"
    ]
   },
   {
@@ -7585,7 +7635,7 @@
    "en": "Back to the street",
    "es": "Volver a la calle",
    "where": [
-    "src/city3d/viewer.ts:416"
+    "src/city3d/viewer.ts:417"
    ]
   },
   {
@@ -7704,7 +7754,7 @@
    "en": "Bakers had bread ready before sunrise, and somebody in each house was sent for it.",
    "es": "Las panaderías tenían pan antes del amanecer, y en cada casa mandaban a alguien por él.",
    "where": [
-    "src/city3d/folk-cards.ts:81"
+    "src/city3d/folk-cards.ts:82"
    ]
   },
   {
@@ -8133,7 +8183,7 @@
    "en": "Behind the reapers the stalks are bound into sheaves and set up to dry.",
    "es": "Detrás de los segadores, los tallos se atan en gavillas y se dejan secar de pie.",
    "where": [
-    "src/city3d/folk-cards.ts:143"
+    "src/city3d/folk-cards.ts:144"
    ]
   },
   {
@@ -8771,6 +8821,13 @@
    ]
   },
   {
+   "en": "Births do not wait for daylight. Last night somebody came for her in the dark, and she sleeps until late in the morning.",
+   "es": "Los partos no esperan a que sea de día. Anoche vinieron a buscarla a oscuras, y duerme hasta bien entrada la mañana.",
+   "where": [
+    "src/city3d/tenant-cards.ts:38"
+   ]
+  },
+  {
    "en": "Black Sea",
    "es": "Mar Negro",
    "where": [
@@ -9402,7 +9459,7 @@
    "en": "Brings wine, grain or bread on the animal’s back, also where no cart gets through.",
    "es": "Trae vino, grano o pan a lomos del animal, también por donde no pasa un carro.",
    "where": [
-    "src/city3d/folk-cards.ts:119"
+    "src/city3d/folk-cards.ts:120"
    ]
   },
   {
@@ -9629,7 +9686,7 @@
    "en": "Building, hauling, making things. The earthquake some years before had left plenty to mend.",
    "es": "Construye, carga, fabrica. El terremoto de unos años antes había dejado mucho que reparar.",
    "where": [
-    "src/city3d/folk-cards.ts:83"
+    "src/city3d/folk-cards.ts:84"
    ]
   },
   {
@@ -9822,7 +9879,7 @@
    "en": "By day the ruins are open to visitors",
    "es": "De día, las ruinas están abiertas a las visitas",
    "where": [
-    "src/city3d/viewer.ts:928"
+    "src/city3d/viewer.ts:929"
    ]
   },
   {
@@ -9844,6 +9901,13 @@
    "es": "Por tierra",
    "where": [
     "src/play/tour.ts:26"
+   ]
+  },
+  {
+   "en": "By law innkeepers had to answer for what guests entrusted to them, as did the masters of ships and of stables.",
+   "es": "Por ley, los posaderos respondían de lo que les confiaban los huéspedes, igual que los patrones de barco y los dueños de establos.",
+   "where": [
+    "src/city3d/tenant-cards.ts:43"
    ]
   },
   {
@@ -10354,14 +10418,14 @@
    "en": "Carries jars and sacks between ship and quay, one at a time, over the plank.",
    "es": "Lleva ánforas y sacos entre el barco y el muelle, de uno en uno, por la pasarela.",
    "where": [
-    "src/city3d/folk-cards.ts:121"
+    "src/city3d/folk-cards.ts:122"
    ]
   },
   {
    "en": "Carries wine, grain and wood from the gates to the shops.",
    "es": "Lleva vino, grano y leña desde las puertas hasta las tiendas.",
    "where": [
-    "src/city3d/folk-cards.ts:85"
+    "src/city3d/folk-cards.ts:86"
    ]
   },
   {
@@ -11037,7 +11101,7 @@
    "en": "Children’s drawings in charcoal, of gladiators and animals, were found low on a wall here.",
    "es": "En la parte baja de una pared se hallaron dibujos infantiles al carbón, de gladiadores y animales.",
    "where": [
-    "src/city3d/folk-cards.ts:108"
+    "src/city3d/folk-cards.ts:109"
    ]
   },
   {
@@ -11317,7 +11381,7 @@
    "en": "Class starts at sunrise and goes on till near noon.",
    "es": "La clase empieza al salir el sol y dura casi hasta el mediodía.",
    "where": [
-    "src/city3d/folk-cards.ts:103"
+    "src/city3d/folk-cards.ts:104"
    ]
   },
   {
@@ -11459,7 +11523,7 @@
    "es": "Cerrar",
    "where": [
     "src/app/i18n.ts:82",
-    "src/city3d/viewer.ts:2007",
+    "src/city3d/viewer.ts:2015",
     "src/guide/guide.ts:355",
     "src/guide/guide.ts:355",
     "src/space/around.ts:1191"
@@ -11483,7 +11547,7 @@
    "en": "Close the 3D view",
    "es": "Cerrar la vista 3D",
    "where": [
-    "src/city3d/viewer.ts:390",
+    "src/city3d/viewer.ts:391",
     "src/ui/terrain3d.ts:158"
    ]
   },
@@ -11875,28 +11939,28 @@
    "en": "Columella has the corn hoed in winter, and weeded before it flowers.",
    "es": "Columela manda cavar el cereal en invierno y escardarlo antes de que florezca.",
    "where": [
-    "src/city3d/folk-cards.ts:140"
+    "src/city3d/folk-cards.ts:141"
    ]
   },
   {
    "en": "Columella names the gardens of Stabiae and Vesuvius, and those in the marsh by Pompeii’s salt works.",
    "es": "Columela nombra las huertas de Estabia y del Vesubio, y las del pantano junto a las salinas de Pompeya.",
    "where": [
-    "src/city3d/folk-cards.ts:160"
+    "src/city3d/folk-cards.ts:161"
    ]
   },
   {
    "en": "Columella wants the bunches cut with small knives, not torn off by hand.",
    "es": "Columela quiere que los racimos se corten con cuchillos pequeños y no se arranquen a mano.",
    "where": [
-    "src/city3d/folk-cards.ts:146"
+    "src/city3d/folk-cards.ts:147"
    ]
   },
   {
    "en": "Columella’s rules for him: never stop in the middle of a furrow, use the voice more than the whip, and let the oxen rest at the turn.",
    "es": "Las reglas de Columela para él: no parar nunca a mitad de surco, usar más la voz que el látigo y dejar descansar a los bueyes en la vuelta.",
    "where": [
-    "src/city3d/folk-cards.ts:155"
+    "src/city3d/folk-cards.ts:156"
    ]
   },
   {
@@ -12011,7 +12075,7 @@
    "es": "Comparar",
    "where": [
     "src/app/i18n.ts:126",
-    "src/city3d/viewer.ts:395",
+    "src/city3d/viewer.ts:396",
     "src/customs/me-layer.ts:42",
     "src/tools/tools.ts:52",
     "src/tools/tools.ts:150"
@@ -12232,6 +12296,13 @@
    "es": "Solo continentes",
    "where": [
     "src/deeptime/deeptime.ts:376"
+   ]
+  },
+  {
+   "en": "Cooking",
+   "es": "Cocinando",
+   "where": [
+    "src/city3d/tenant-cards.ts:70"
    ]
   },
   {
@@ -12911,7 +12982,7 @@
    "en": "Crews waited in port for a cargo, or for the wind.",
    "es": "Las tripulaciones esperaban en el puerto una carga, o el viento.",
    "where": [
-    "src/city3d/folk-cards.ts:125"
+    "src/city3d/folk-cards.ts:126"
    ]
   },
   {
@@ -13257,7 +13328,7 @@
    "en": "Cuts back the wood of last year. In the early morning it is too cold for that: the work starts when the Sun is well up.",
    "es": "Corta la madera del año pasado. A primera hora hace demasiado frío: el trabajo empieza con el Sol ya alto.",
    "where": [
-    "src/city3d/folk-cards.ts:135"
+    "src/city3d/folk-cards.ts:136"
    ]
   },
   {
@@ -13565,7 +13636,7 @@
    "en": "Dark: only the bars are still open",
    "es": "De noche: solo siguen abiertas las tabernas",
    "where": [
-    "src/city3d/viewer.ts:940"
+    "src/city3d/viewer.ts:941"
    ]
   },
   {
@@ -13666,7 +13737,7 @@
    "en": "Day of the year",
    "es": "Día del año",
    "where": [
-    "src/city3d/viewer.ts:421",
+    "src/city3d/viewer.ts:422",
     "src/seasons/panel.ts:184"
    ]
   },
@@ -14252,7 +14323,7 @@
    "en": "Digs, plants and waters the beds, all year round.",
    "es": "Cava, planta y riega los bancales, todo el año.",
    "where": [
-    "src/city3d/folk-cards.ts:159"
+    "src/city3d/folk-cards.ts:160"
    ]
   },
   {
@@ -14266,7 +14337,7 @@
    "en": "Dinner time, and the last errands of the day",
    "es": "Hora de cenar y últimos recados del día",
    "where": [
-    "src/city3d/viewer.ts:938"
+    "src/city3d/viewer.ts:939"
    ]
   },
   {
@@ -14764,7 +14835,7 @@
    "en": "Drag to move · two fingers or right-drag to turn · pinch or scroll to zoom · tap a building to read about it",
    "es": "Arrastra para moverte · dos dedos o botón derecho para girar · pellizca o usa la rueda para acercar · toca un edificio para saber qué era",
    "where": [
-    "src/city3d/viewer.ts:1824"
+    "src/city3d/viewer.ts:1826"
    ]
   },
   {
@@ -15465,6 +15536,13 @@
    "where": [
     "src/guide/guide.ts:49",
     "src/guide/guide.ts:745"
+   ]
+  },
+  {
+   "en": "Eating",
+   "es": "Comiendo",
+   "where": [
+    "src/city3d/tenant-cards.ts:69"
    ]
   },
   {
@@ -16221,7 +16299,7 @@
    "en": "Eumachia, a priestess, paid for one of the largest buildings on the forum. The fullers set up her statue there.",
    "es": "Eumaquia, una sacerdotisa, pagó uno de los mayores edificios del foro. Los bataneros pusieron allí su estatua.",
    "where": [
-    "src/city3d/folk-cards.ts:98"
+    "src/city3d/folk-cards.ts:99"
    ]
   },
   {
@@ -16886,7 +16964,7 @@
    "en": "Families came to their dead with flowers, food and wine.",
    "es": "Las familias visitaban a sus muertos con flores, comida y vino.",
    "where": [
-    "src/city3d/folk-cards.ts:133"
+    "src/city3d/folk-cards.ts:134"
    ]
   },
   {
@@ -17226,7 +17304,7 @@
    "en": "Few people lived to such an age.",
    "es": "Poca gente llegaba a esta edad.",
    "where": [
-    "src/city3d/folk-cards.ts:91"
+    "src/city3d/folk-cards.ts:92"
    ]
   },
   {
@@ -17306,7 +17384,7 @@
    "en": "Figs, walnuts, almonds and dates, turned to charcoal, were found in the town.",
    "es": "En la ciudad se hallaron higos, nueces, almendras y dátiles carbonizados.",
    "where": [
-    "src/city3d/folk-cards.ts:152"
+    "src/city3d/folk-cards.ts:153"
    ]
   },
   {
@@ -17463,7 +17541,7 @@
    "en": "Filling a jug",
    "es": "Llenando un cántaro",
    "where": [
-    "src/city3d/folk-cards.ts:183"
+    "src/city3d/folk-cards.ts:184"
    ]
   },
   {
@@ -17719,7 +17797,7 @@
    "en": "First light: warm bread, and the first shutters come down",
    "es": "Primera luz: pan caliente y las primeras tiendas que abren",
    "where": [
-    "src/city3d/viewer.ts:933"
+    "src/city3d/viewer.ts:934"
    ]
   },
   {
@@ -17769,7 +17847,7 @@
    "en": "First the grapes are trodden. What is left then goes under the press.",
    "es": "Primero se pisa la uva. Lo que queda va después a la prensa.",
    "where": [
-    "src/city3d/folk-cards.ts:149"
+    "src/city3d/folk-cards.ts:150"
    ]
   },
   {
@@ -17812,7 +17890,7 @@
    "en": "Fish hooks, net weights and needles for mending nets were found in the towns round Vesuvius.",
    "es": "En las ciudades del entorno del Vesubio se hallaron anzuelos, pesas de red y agujas para remendarlas.",
    "where": [
-    "src/city3d/folk-cards.ts:130"
+    "src/city3d/folk-cards.ts:131"
    ]
   },
   {
@@ -18074,7 +18152,7 @@
    "en": "Fly",
    "es": "Volar",
    "where": [
-    "src/city3d/viewer.ts:396"
+    "src/city3d/viewer.ts:397"
    ]
   },
   {
@@ -18117,7 +18195,7 @@
    "en": "Follow",
    "es": "Seguir",
    "where": [
-    "src/city3d/viewer.ts:1958",
+    "src/city3d/viewer.ts:1966",
     "src/space/tour.ts:186"
    ]
   },
@@ -18160,7 +18238,7 @@
    "en": "Follow someone through their day",
    "es": "Seguir a alguien durante su día",
    "where": [
-    "src/city3d/viewer.ts:408"
+    "src/city3d/viewer.ts:409"
    ]
   },
   {
@@ -18224,14 +18302,14 @@
    "en": "Following someone",
    "es": "Siguiendo a alguien",
    "where": [
-    "src/city3d/follow.ts:57"
+    "src/city3d/follow.ts:61"
    ]
   },
   {
    "en": "Follow…",
    "es": "Seguir a…",
    "where": [
-    "src/city3d/viewer.ts:1817"
+    "src/city3d/viewer.ts:1819"
    ]
   },
   {
@@ -18415,7 +18493,7 @@
    "en": "For the grape harvest farms took on extra hands: free people, paid for the job.",
    "es": "Para la vendimia, las granjas contrataban más manos: gente libre, pagada por ese trabajo.",
    "where": [
-    "src/city3d/folk-cards.ts:145"
+    "src/city3d/folk-cards.ts:146"
    ]
   },
   {
@@ -19253,7 +19331,7 @@
    "en": "Fruit was sold fresh in town, or dried for the winter.",
    "es": "La fruta se vendía fresca en la ciudad, o se secaba para el invierno.",
    "where": [
-    "src/city3d/folk-cards.ts:151"
+    "src/city3d/folk-cards.ts:152"
    ]
   },
   {
@@ -19974,7 +20052,7 @@
    "en": "Go to a place",
    "es": "Ir a un lugar",
    "where": [
-    "src/city3d/viewer.ts:398"
+    "src/city3d/viewer.ts:399"
    ]
   },
   {
@@ -20004,7 +20082,7 @@
    "en": "Go to…",
    "es": "Ir a…",
    "where": [
-    "src/city3d/viewer.ts:562"
+    "src/city3d/viewer.ts:563"
    ]
   },
   {
@@ -20266,7 +20344,7 @@
    "en": "Grain came by sea and from the farms around, and was sold and measured by the forum.",
    "es": "El grano llegaba por mar y de las granjas de los alrededores, y se vendía y se medía junto al foro.",
    "where": [
-    "src/city3d/folk-cards.ts:113"
+    "src/city3d/folk-cards.ts:114"
    ]
   },
   {
@@ -20675,11 +20753,18 @@
    ]
   },
   {
+   "en": "Guests scratched all sorts of things into the walls downstairs: tally marks, wheels, a gladiator.",
+   "es": "Los huéspedes grabaron de todo en las paredes de abajo: rayas de cuentas, ruedas, un gladiador.",
+   "where": [
+    "src/city3d/tenant-cards.ts:55"
+   ]
+  },
+  {
    "en": "Guided tours",
    "es": "Visitas guiadas",
    "where": [
     "src/addons/panel.ts:221",
-    "src/city3d/viewer.ts:414",
+    "src/city3d/viewer.ts:415",
     "src/learn/learn.ts:370",
     "src/learn/learn.ts:2919",
     "src/learn/progress.ts:385"
@@ -21056,10 +21141,17 @@
    ]
   },
   {
+   "en": "He carries sacks and jars at the river, for a day’s pay. Home is one room, up all the stairs. There are two beds for four people, so he and the girl sleep on the floor.",
+   "es": "Lleva sacos y ánforas en el río, por un jornal. Su casa es un solo cuarto, en lo más alto de la escalera. Hay dos camas para cuatro personas, así que él y la niña duermen en el suelo.",
+   "where": [
+    "src/city3d/tenant-cards.ts:16"
+   ]
+  },
+  {
    "en": "He pushes the mill round with the donkey, for hours, and sees to the grain and the flour.",
    "es": "Empuja el molino con el burro, durante horas, y se ocupa del grano y de la harina.",
    "where": [
-    "src/city3d/folk-cards.ts:117"
+    "src/city3d/folk-cards.ts:118"
    ]
   },
   {
@@ -21077,17 +21169,38 @@
    ]
   },
   {
+   "en": "He was once enslaved; now he runs this house for travellers. He greets the guests at the door, does the accounts, and sits down with them at dinner.",
+   "es": "Fue esclavo; ahora lleva esta casa para viajeros. Recibe a los huéspedes en la puerta, hace las cuentas y se sienta con ellos a cenar.",
+   "where": [
+    "src/city3d/tenant-cards.ts:42"
+   ]
+  },
+  {
+   "en": "He was set free some years ago, and stayed with the ship. He is ahead at dice this morning, and will probably lose it all again tonight.",
+   "es": "Lo liberaron hace unos años, y se quedó en el barco. Esta mañana va ganando a los dados; esta noche, probablemente, volverá a perderlo todo.",
+   "where": [
+    "src/city3d/tenant-cards.ts:54"
+   ]
+  },
+  {
    "en": "He watches the street door: who comes in, who waits, who is sent away.",
    "es": "Vigila la puerta de la calle: quién entra, quién espera, a quién se despide.",
    "where": [
-    "src/city3d/folk-cards.ts:115"
+    "src/city3d/folk-cards.ts:116"
    ]
   },
   {
    "en": "He whispers the name of everyone they meet, so that the candidate can greet them as a friend.",
    "es": "Le susurra el nombre de cada persona que encuentran, para que el candidato la salude como a un amigo.",
    "where": [
-    "src/city3d/folk-cards.ts:109"
+    "src/city3d/folk-cards.ts:110"
+   ]
+  },
+  {
+   "en": "He writes down other people’s grain and money all day, and in the evening he goes on by lamplight. The room at the corner costs more, but it has two windows on the street.",
+   "es": "Pasa el día anotando el grano y el dinero de otros, y por la noche sigue a la luz de la lámpara. El cuarto de la esquina cuesta más, pero tiene dos ventanas a la calle.",
+   "where": [
+    "src/city3d/tenant-cards.ts:35"
    ]
   },
   {
@@ -21298,7 +21411,7 @@
    "en": "Here from the boards coming down to their going up. Many shops belonged to the big house behind them and were run by its enslaved or freed people.",
    "es": "Está aquí desde que se quitan las tablas hasta que se ponen. Muchas tiendas eran de la casa grande de detrás, y las llevaban sus esclavos o libertos.",
    "where": [
-    "src/city3d/folk-cards.ts:77"
+    "src/city3d/folk-cards.ts:78"
    ]
   },
   {
@@ -21598,6 +21711,13 @@
    ]
   },
   {
+   "en": "His ship lies at the quay until it has a cargo. He shares the room with a shipmate, sleeps late and goes out in the evening.",
+   "es": "Su barco espera carga en el muelle. Comparte el cuarto con un compañero de a bordo, se levanta tarde y sale de noche.",
+   "where": [
+    "src/city3d/tenant-cards.ts:51"
+   ]
+  },
+  {
    "en": "Historical borders",
    "es": "Fronteras históricas",
    "where": [
@@ -21714,7 +21834,7 @@
    "en": "Holds the stalks in the left hand and cuts them half way up with the right. One person cuts about a quarter of a hectare a day.",
    "es": "Sujeta los tallos con la mano izquierda y los corta a media altura con la derecha. Una persona siega alrededor de un cuarto de hectárea al día.",
    "where": [
-    "src/city3d/folk-cards.ts:141"
+    "src/city3d/folk-cards.ts:142"
    ]
   },
   {
@@ -22366,7 +22486,7 @@
    "en": "How sure are we?",
    "es": "¿Qué tan seguros estamos?",
    "where": [
-    "src/city3d/viewer.ts:424"
+    "src/city3d/viewer.ts:425"
    ]
   },
   {
@@ -22877,6 +22997,20 @@
    ]
   },
   {
+   "en": "If a new building next door took a tenant’s light away, he might give up the lease: so a Roman lawyer decided.",
+   "es": "Si una construcción nueva al lado le quitaba la luz a un inquilino, este podía dejar el alquiler: así lo decidió un jurista romano.",
+   "where": [
+    "src/city3d/tenant-cards.ts:36"
+   ]
+  },
+  {
+   "en": "If something thrown from a window did harm, those who lived there paid double the damage. If it killed a free person, they paid fifty gold pieces.",
+   "es": "Si algo arrojado por una ventana causaba daños, quienes vivían allí pagaban el doble. Si mataba a una persona libre, pagaban cincuenta monedas de oro.",
+   "where": [
+    "src/city3d/tenant-cards.ts:23"
+   ]
+  },
+  {
    "en": "Igbo land, 1958",
    "es": "Tierra igbo, 1958",
    "where": [
@@ -22971,7 +23105,7 @@
    "en": "Imagined: in the part still buried, a fountain stands at the crossings, spaced as they are in the excavated part.",
    "es": "Imaginada: en la parte todavía enterrada hay una fuente en los cruces, separadas como en la parte excavada.",
    "where": [
-    "src/city3d/viewer.ts:2090"
+    "src/city3d/viewer.ts:2098"
    ]
   },
   {
@@ -23181,7 +23315,7 @@
    "en": "In 2021 a room of 16 m² was found in a villa north of Pompeii, with three beds, a chest and stored jars: probably where enslaved people slept.",
    "es": "En 2021 se halló en una villa al norte de Pompeya un cuarto de 16 m² con tres camas, un arcón y ánforas guardadas: probablemente dormían allí personas esclavizadas.",
    "where": [
-    "src/city3d/folk-cards.ts:164"
+    "src/city3d/folk-cards.ts:165"
    ]
   },
   {
@@ -23251,7 +23385,7 @@
    "en": "In Campania, where the soil is light, donkeys pulled the plough too, writes Varro.",
    "es": "En Campania, donde la tierra es ligera, también tiraban del arado los burros, escribe Varrón.",
    "where": [
-    "src/city3d/folk-cards.ts:156"
+    "src/city3d/folk-cards.ts:157"
    ]
   },
   {
@@ -23374,6 +23508,13 @@
    ]
   },
   {
+   "en": "In Ostia until his goods are sold. Each morning he stops at the little altar on the stairs before he goes to the port.",
+   "es": "Se queda en Ostia hasta vender su mercancía. Cada mañana se detiene ante el pequeño altar de la escalera antes de ir al puerto.",
+   "where": [
+    "src/city3d/tenant-cards.ts:48"
+   ]
+  },
+  {
    "en": "In Real Madrid’s stadium, 90,089 fans saw Italy beat West Germany 3–1 on 11 July 1982. Spain hosted the Cup as a young democracy: Franco had died in 1975.",
    "es": "En el estadio del Real Madrid, 90 089 aficionados vieron a Italia vencer 3-1 a Alemania Occidental el 11 de julio de 1982. España organizó el Mundial como una democracia joven: Franco había muerto en 1975.",
    "where": [
@@ -23447,7 +23588,7 @@
    "en": "In a bakery dug in 2023 the only way out from the mills led through the owner’s house, and the few windows were barred: the people who worked there were not free to go.",
    "es": "En una panadería excavada en 2023, la única salida desde los molinos pasaba por la casa del dueño, y las pocas ventanas tenían rejas: quienes trabajaban allí no podían irse.",
    "where": [
-    "src/city3d/folk-cards.ts:118"
+    "src/city3d/folk-cards.ts:119"
    ]
   },
   {
@@ -23500,6 +23641,13 @@
    ]
   },
   {
+   "en": "In another house here with rooms for travellers, a Greek trader wrote on the wall and asked Hermes, the god of trade, for a good profit.",
+   "es": "En otra casa de aquí con cuartos para viajeros, un comerciante griego escribió en la pared y pidió a Hermes, el dios del comercio, una buena ganancia.",
+   "where": [
+    "src/city3d/tenant-cards.ts:49"
+   ]
+  },
+  {
    "en": "In between",
    "es": "En medio",
    "where": [
@@ -23534,7 +23682,7 @@
    "en": "In from the country with a pair of mules, and out again when the cart is empty.",
    "es": "Viene del campo con un par de mulas y vuelve cuando el carro está vacío.",
    "where": [
-    "src/city3d/folk-cards.ts:120"
+    "src/city3d/folk-cards.ts:121"
    ]
   },
   {
@@ -23548,7 +23696,7 @@
    "en": "In one bakery 81 loaves were still in the oven when the town was buried.",
    "es": "En una panadería, 81 panes seguían en el horno cuando la ciudad quedó sepultada.",
    "where": [
-    "src/city3d/folk-cards.ts:82"
+    "src/city3d/folk-cards.ts:83"
    ]
   },
   {
@@ -23744,7 +23892,7 @@
    "en": "In the Villa of the Mysteries a seal was found with the name of Lucius Istacidius Zosimus, a freedman who may have run it.",
    "es": "En la Villa de los Misterios se halló un sello con el nombre de Lucio Istacidio Zósimo, un liberto que quizá la administraba.",
    "where": [
-    "src/city3d/folk-cards.ts:162"
+    "src/city3d/folk-cards.ts:163"
    ]
   },
   {
@@ -23815,42 +23963,42 @@
    "en": "In the fields: nobody, it is dark",
    "es": "En los campos: nadie, es de noche",
    "where": [
-    "src/city3d/viewer.ts:912"
+    "src/city3d/viewer.ts:913"
    ]
   },
   {
    "en": "In the fields: the grape harvest",
    "es": "En los campos: la vendimia",
    "where": [
-    "src/city3d/viewer.ts:917"
+    "src/city3d/viewer.ts:918"
    ]
   },
   {
    "en": "In the fields: the last grapes are in, and the oxen plough",
    "es": "En los campos: se recoge la última uva y los bueyes aran",
    "where": [
-    "src/city3d/viewer.ts:918"
+    "src/city3d/viewer.ts:919"
    ]
   },
   {
    "en": "In the fields: the wheat is being cut",
    "es": "En los campos: se siega el trigo",
    "where": [
-    "src/city3d/viewer.ts:916"
+    "src/city3d/viewer.ts:917"
    ]
   },
   {
    "en": "In the fields: vines are pruned, and the last olives picked",
    "es": "En los campos: se podan las vides y se recogen las últimas aceitunas",
    "where": [
-    "src/city3d/viewer.ts:914"
+    "src/city3d/viewer.ts:915"
    ]
   },
   {
    "en": "In the fields: vines in new leaf, apples in flower, the first ploughing",
    "es": "En los campos: brotan las vides, florecen los manzanos y empieza a ararse",
    "where": [
-    "src/city3d/viewer.ts:915"
+    "src/city3d/viewer.ts:916"
    ]
   },
   {
@@ -23886,7 +24034,7 @@
    "es": "En el gran terremoto anterior a la erupción murió un rebaño de 600 ovejas en la comarca de Pompeya, escribe Séneca.",
    "where": [
     "src/city3d/beast-cards.ts:47",
-    "src/city3d/folk-cards.ts:158"
+    "src/city3d/folk-cards.ts:159"
    ]
   },
   {
@@ -24414,7 +24562,7 @@
    "en": "Indoors",
    "es": "Dentro",
    "where": [
-    "src/city3d/folk-cards.ts:173"
+    "src/city3d/folk-cards.ts:174"
    ]
   },
   {
@@ -24631,7 +24779,7 @@
    "en": "Into town with something to sell, or on the way home again.",
    "es": "Va a la ciudad con algo que vender, o ya de vuelta a casa.",
    "where": [
-    "src/city3d/folk-cards.ts:131"
+    "src/city3d/folk-cards.ts:132"
    ]
   },
   {
@@ -24731,7 +24879,7 @@
    "en": "Iron hoes of several shapes were found on the farms round Vesuvius.",
    "es": "En las granjas del entorno del Vesubio se hallaron azadas de hierro de varias formas.",
    "where": [
-    "src/city3d/folk-cards.ts:138"
+    "src/city3d/folk-cards.ts:139"
    ]
   },
   {
@@ -25396,15 +25544,15 @@
    "en": "Its outline is from the excavations, as OpenStreetMap maps them; its walls, roofs and columns are drawn in simple forms.",
    "es": "Su contorno viene de las excavaciones, tal como las recoge OpenStreetMap; sus muros, tejados y columnas están dibujados en formas simples.",
    "where": [
-    "src/city3d/viewer.ts:2095"
+    "src/city3d/viewer.ts:2103"
    ]
   },
   {
    "en": "Its outline is from the excavations, as OpenStreetMap maps them; the rooms, roofs and upper floors are reconstructed.",
    "es": "Su contorno viene de las excavaciones, tal como las recoge OpenStreetMap; las habitaciones, los tejados y los pisos altos están reconstruidos.",
    "where": [
-    "src/city3d/viewer.ts:1988",
-    "src/city3d/viewer.ts:2096"
+    "src/city3d/viewer.ts:1996",
+    "src/city3d/viewer.ts:2104"
    ]
   },
   {
@@ -25846,6 +25994,13 @@
    "es": "Solo mis filtros",
    "where": [
     "src/ui/playlists.ts:290"
+   ]
+  },
+  {
+   "en": "Juvenal lists what a poor man named Cordus had in such a room: a bed too short for him, six little jugs, and an old chest of Greek books gnawed by mice.",
+   "es": "Juvenal enumera lo que tenía en un cuarto así un pobre llamado Cordo: una cama demasiado corta, seis jarritas y un viejo baúl de libros griegos roídos por los ratones.",
+   "where": [
+    "src/city3d/tenant-cards.ts:26"
    ]
   },
   {
@@ -26780,7 +26935,7 @@
    "en": "Late: the last customers go home",
    "es": "Tarde: los últimos clientes vuelven a casa",
    "where": [
-    "src/city3d/viewer.ts:941"
+    "src/city3d/viewer.ts:942"
    ]
   },
   {
@@ -27685,7 +27840,7 @@
    "en": "Listening",
    "es": "Escuchando",
    "where": [
-    "src/city3d/folk-cards.ts:177"
+    "src/city3d/folk-cards.ts:178"
    ]
   },
   {
@@ -27937,7 +28092,7 @@
    "en": "Loading the town…",
    "es": "Cargando la ciudad…",
    "where": [
-    "src/city3d/viewer.ts:371"
+    "src/city3d/viewer.ts:372"
    ]
   },
   {
@@ -28247,7 +28402,14 @@
    "en": "Looking at what there is",
    "es": "Mirando lo que hay",
    "where": [
-    "src/city3d/folk-cards.ts:175"
+    "src/city3d/folk-cards.ts:176"
+   ]
+  },
+  {
+   "en": "Looking out of the window",
+   "es": "Mirando por la ventana",
+   "where": [
+    "src/city3d/tenant-cards.ts:73"
    ]
   },
   {
@@ -29940,6 +30102,13 @@
    ]
   },
   {
+   "en": "Mending clothes",
+   "es": "Zurciendo ropa",
+   "where": [
+    "src/city3d/tenant-cards.ts:71"
+   ]
+  },
+  {
    "en": "Mending nets",
    "es": "Remendando redes",
    "where": [
@@ -31015,7 +31184,7 @@
    "en": "Move the line between the two times",
    "es": "Mueve la línea entre las dos épocas",
    "where": [
-    "src/city3d/viewer.ts:388"
+    "src/city3d/viewer.ts:389"
    ]
   },
   {
@@ -32108,7 +32277,7 @@
    "en": "Nets were hung on poles to dry, and mended on the beach.",
    "es": "Las redes se colgaban de unos postes para secarlas y se remendaban en la playa.",
    "where": [
-    "src/city3d/folk-cards.ts:129"
+    "src/city3d/folk-cards.ts:130"
    ]
   },
   {
@@ -32442,7 +32611,7 @@
    "en": "Night: only the bakers are at work",
    "es": "Noche: solo trabajan los panaderos",
    "where": [
-    "src/city3d/viewer.ts:932"
+    "src/city3d/viewer.ts:933"
    ]
   },
   {
@@ -33810,7 +33979,7 @@
    "en": "Notes down every jar and sack that crosses the plank, on a tablet covered with wax.",
    "es": "Anota cada ánfora y cada saco que cruza la pasarela, en una tablilla cubierta de cera.",
    "where": [
-    "src/city3d/folk-cards.ts:123"
+    "src/city3d/folk-cards.ts:124"
    ]
   },
   {
@@ -34618,7 +34787,7 @@
    "en": "On a relief from Portus porters file past three men who seem to be writing the cargo down.",
    "es": "En un relieve de Portus, los cargadores desfilan ante tres hombres que parecen anotar la carga.",
    "where": [
-    "src/city3d/folk-cards.ts:124"
+    "src/city3d/folk-cards.ts:125"
    ]
   },
   {
@@ -34632,7 +34801,8 @@
    "en": "On a tomb between Ostia and Portus a relief shows a birth. Scribonia Attice, probably the midwife in it, built the tomb for herself and her husband, a surgeon.",
    "es": "En una tumba entre Ostia y Portus, un relieve muestra un parto. Escribonia Ática, probablemente la partera que se ve en él, construyó la tumba para ella y su marido, cirujano.",
    "where": [
-    "src/city3d/ostia-cards.ts:26"
+    "src/city3d/ostia-cards.ts:26",
+    "src/city3d/tenant-cards.ts:39"
    ]
   },
   {
@@ -34879,6 +35049,13 @@
    ]
   },
   {
+   "en": "On the walls downstairs somebody wrote the date 20 June, somebody else a Greek alphabet, and a third “Vitalis has been here”.",
+   "es": "En las paredes de abajo alguien escribió la fecha 20 de junio; otro, un alfabeto griego, y un tercero, «aquí estuvo Vital».",
+   "where": [
+    "src/city3d/tenant-cards.ts:58"
+   ]
+  },
+  {
    "en": "On the walls of Ramesses III’s temple, pairs of men fence with sticks before the king, their hands behind guards and their heads padded.",
    "es": "En los muros del templo de Ramsés III, parejas de hombres combaten con palos ante el rey, con las manos protegidas por guardas y la cabeza acolchada.",
    "where": [
@@ -34889,21 +35066,22 @@
    "en": "On the way",
    "es": "En camino",
    "where": [
-    "src/city3d/folk-cards.ts:171"
+    "src/city3d/folk-cards.ts:172",
+    "src/city3d/tenant-cards.ts:65"
    ]
   },
   {
    "en": "On the way home with the bread",
    "es": "De camino a casa con el pan",
    "where": [
-    "src/city3d/folk-cards.ts:171"
+    "src/city3d/folk-cards.ts:172"
    ]
   },
   {
    "en": "On the way indoors",
    "es": "De camino a casa",
    "where": [
-    "src/city3d/folk-cards.ts:171"
+    "src/city3d/folk-cards.ts:172"
    ]
   },
   {
@@ -34914,10 +35092,18 @@
    ]
   },
   {
+   "en": "On the way out",
+   "es": "De salida",
+   "where": [
+    "src/city3d/tenant-cards.ts:65"
+   ]
+  },
+  {
    "en": "On the way with a water jug",
    "es": "En camino con un cántaro de agua",
    "where": [
-    "src/city3d/folk-cards.ts:171"
+    "src/city3d/folk-cards.ts:172",
+    "src/city3d/tenant-cards.ts:65"
    ]
   },
   {
@@ -34957,6 +35143,13 @@
    "es": "En esta página",
    "where": [
     "src/religions/page.ts:160"
+   ]
+  },
+  {
+   "en": "Once enslaved, and a porter himself until his back gave out. The stairs are too much for him now. He minds the embers and the girl, and watches the street from above.",
+   "es": "Fue esclavo, y también cargador, hasta que la espalda no le dio más. Ahora las escaleras son demasiado para él. Cuida las brasas y a la niña, y mira la calle desde arriba.",
+   "where": [
+    "src/city3d/tenant-cards.ts:22"
    ]
   },
   {
@@ -35061,15 +35254,15 @@
    "en": "One of the painted election notices is from the mule drivers.",
    "es": "Uno de los avisos electorales pintados es de los muleros.",
    "where": [
-    "src/city3d/folk-cards.ts:119",
-    "src/city3d/folk-cards.ts:120"
+    "src/city3d/folk-cards.ts:120",
+    "src/city3d/folk-cards.ts:121"
    ]
   },
   {
    "en": "One of the painted election notices is from the sack carriers.",
    "es": "Uno de los avisos electorales pintados es de los cargadores de sacos.",
    "where": [
-    "src/city3d/folk-cards.ts:86"
+    "src/city3d/folk-cards.ts:87"
    ]
   },
   {
@@ -35244,7 +35437,7 @@
    "en": "Only citizens might wear the toga. It was heavy and hot, and kept for occasions such as calling on one’s patron at dawn.",
    "es": "Solo los ciudadanos podían llevar toga. Pesaba y daba calor, y se reservaba para ocasiones como la visita al patrono al amanecer.",
    "where": [
-    "src/city3d/folk-cards.ts:87"
+    "src/city3d/folk-cards.ts:88"
    ]
   },
   {
@@ -35917,7 +36110,7 @@
    "en": "Out on his own affairs: a notice to read, a friend to meet, something to buy.",
    "es": "Ocupado en sus asuntos: un aviso que leer, un amigo que ver, algo que comprar.",
    "where": [
-    "src/city3d/folk-cards.ts:89"
+    "src/city3d/folk-cards.ts:90"
    ]
   },
   {
@@ -36184,7 +36377,7 @@
    "en": "Painted beside one bar are the names of women who probably worked there, asking for votes: Aegle, Maria, Zmyrina.",
    "es": "Junto a una taberna están pintados los nombres de mujeres que probablemente trabajaban allí, pidiendo el voto: Aegle, María, Esmirina.",
    "where": [
-    "src/city3d/folk-cards.ts:96"
+    "src/city3d/folk-cards.ts:97"
    ]
   },
   {
@@ -36535,8 +36728,8 @@
    "en": "Part of: {0}",
    "es": "Parte de: {0}",
    "where": [
-    "src/city3d/viewer.ts:1985",
-    "src/city3d/viewer.ts:2054"
+    "src/city3d/viewer.ts:1993",
+    "src/city3d/viewer.ts:2062"
    ]
   },
   {
@@ -36749,7 +36942,7 @@
    "en": "People here wrote on the walls: thousands of greetings, prices, jokes and insults have been read.",
    "es": "Aquí la gente escribía en las paredes: se han leído miles de saludos, precios, chistes e insultos.",
    "where": [
-    "src/city3d/folk-cards.ts:90"
+    "src/city3d/folk-cards.ts:91"
    ]
   },
   {
@@ -37857,21 +38050,29 @@
    "en": "Playing ball",
    "es": "Jugando a la pelota",
    "where": [
-    "src/city3d/folk-cards.ts:179"
+    "src/city3d/folk-cards.ts:180"
+   ]
+  },
+  {
+   "en": "Playing dice",
+   "es": "Jugando a los dados",
+   "where": [
+    "src/city3d/tenant-cards.ts:76"
    ]
   },
   {
    "en": "Playing tag",
    "es": "Jugando a perseguirse",
    "where": [
-    "src/city3d/folk-cards.ts:180"
+    "src/city3d/folk-cards.ts:181"
    ]
   },
   {
    "en": "Playing with nuts",
    "es": "Jugando con nueces",
    "where": [
-    "src/city3d/folk-cards.ts:178"
+    "src/city3d/folk-cards.ts:179",
+    "src/city3d/tenant-cards.ts:76"
    ]
   },
   {
@@ -38326,7 +38527,7 @@
    "en": "Preview",
    "es": "Avance",
    "where": [
-    "src/city3d/viewer.ts:427"
+    "src/city3d/viewer.ts:428"
    ]
   },
   {
@@ -38466,7 +38667,7 @@
    "en": "Pruning knives were found on the farms round Vesuvius.",
    "es": "En las granjas del entorno del Vesubio se hallaron podaderas.",
    "where": [
-    "src/city3d/folk-cards.ts:136"
+    "src/city3d/folk-cards.ts:137"
    ]
   },
   {
@@ -38487,7 +38688,7 @@
    "en": "Pulls the weeds out of the green wheat by hand.",
    "es": "Arranca a mano las malas hierbas del trigo verde.",
    "where": [
-    "src/city3d/folk-cards.ts:139"
+    "src/city3d/folk-cards.ts:140"
    ]
   },
   {
@@ -39035,7 +39236,7 @@
    "en": "Reading, writing and sums in the open air, for small fees. Many teachers had been enslaved, or still were.",
    "es": "Lectura, escritura y cuentas al aire libre, por poco dinero. Muchos maestros habían sido esclavos, o lo eran todavía.",
    "where": [
-    "src/city3d/folk-cards.ts:101"
+    "src/city3d/folk-cards.ts:102"
    ]
   },
   {
@@ -39542,7 +39743,7 @@
    "en": "Repairs were found half done all over the town, with heaps of lime and tools beside them.",
    "es": "Por toda la ciudad se hallaron obras a medio hacer, con montones de cal y herramientas al lado.",
    "where": [
-    "src/city3d/folk-cards.ts:84"
+    "src/city3d/folk-cards.ts:85"
    ]
   },
   {
@@ -39594,6 +39795,13 @@
    "where": [
     "src/layers/packs/facts.ts:285",
     "src/layers/packs/facts.ts:501"
+   ]
+  },
+  {
+   "en": "Resting",
+   "es": "Descansando",
+   "where": [
+    "src/city3d/tenant-cards.ts:68"
    ]
   },
   {
@@ -40052,10 +40260,17 @@
    ]
   },
   {
+   "en": "Roman lawyers discuss just such a case: a man rented a whole house for thirty gold pieces and let its rooms for forty.",
+   "es": "Los juristas romanos discuten un caso así: un hombre alquiló una casa entera por treinta monedas de oro y subarrendó los cuartos por cuarenta.",
+   "where": [
+    "src/city3d/tenant-cards.ts:30"
+   ]
+  },
+  {
    "en": "Roman reliefs and mosaics show men treading grapes side by side in a trough.",
    "es": "Relieves y mosaicos romanos muestran a hombres pisando la uva codo con codo en una pila.",
    "where": [
-    "src/city3d/folk-cards.ts:150"
+    "src/city3d/folk-cards.ts:151"
    ]
   },
   {
@@ -40239,7 +40454,7 @@
    "en": "Rows people, ropes and small loads between the ships and the quay.",
    "es": "Lleva a remo personas, cabos y pequeñas cargas entre los barcos y el muelle.",
    "where": [
-    "src/city3d/folk-cards.ts:127"
+    "src/city3d/folk-cards.ts:128"
    ]
   },
   {
@@ -40365,7 +40580,7 @@
    "en": "Runs the farm for an owner who lives in town: shares out the work and keeps the accounts.",
    "es": "Lleva la granja para un dueño que vive en la ciudad: reparte el trabajo y hace las cuentas.",
    "where": [
-    "src/city3d/folk-cards.ts:161"
+    "src/city3d/folk-cards.ts:162"
    ]
   },
   {
@@ -41026,7 +41241,7 @@
    "en": "Scenes painted in one bar show two men quarrelling over dice; the landlord tells them to fight outside.",
    "es": "Unas escenas pintadas en una taberna muestran a dos hombres que riñen por los dados; el tabernero les dice que se peleen fuera.",
    "where": [
-    "src/city3d/folk-cards.ts:100"
+    "src/city3d/folk-cards.ts:101"
    ]
   },
   {
@@ -41701,6 +41916,13 @@
    ]
   },
   {
+   "en": "Seeing to the guests",
+   "es": "Atendiendo a los huéspedes",
+   "where": [
+    "src/city3d/tenant-cards.ts:79"
+   ]
+  },
+  {
    "en": "Seen",
    "es": "Observado",
    "where": [
@@ -41809,7 +42031,7 @@
    "en": "Sent with a message, or for oil for the lamp. Work began early for most children.",
    "es": "Con un mensaje, o por aceite para la lámpara. Para la mayoría de los niños el trabajo empezaba pronto.",
    "where": [
-    "src/city3d/folk-cards.ts:105"
+    "src/city3d/folk-cards.ts:106"
    ]
   },
   {
@@ -41941,7 +42163,7 @@
    "en": "Several times a day, for a household without water of its own. In the big houses it was probably above all the enslaved who were sent.",
    "es": "Varias veces al día, para una casa sin agua propia. En las casas grandes probablemente mandaban sobre todo a los esclavizados.",
    "where": [
-    "src/city3d/folk-cards.ts:93"
+    "src/city3d/folk-cards.ts:94"
    ]
   },
   {
@@ -42142,10 +42364,24 @@
    ]
   },
   {
+   "en": "She cooks, sweeps, washes and fetches water from before sunrise until after dark, for the woman who lets the rooms. She sleeps on a mat in a room at the back.",
+   "es": "Cocina, barre, lava y trae agua desde antes del amanecer hasta que oscurece, para la mujer que alquila los cuartos. Duerme en una estera, en un cuarto del fondo.",
+   "where": [
+    "src/city3d/tenant-cards.ts:32"
+   ]
+  },
+  {
    "en": "She did, in her lifetime",
    "es": "Ella misma, en vida",
    "where": [
     "src/city3d/quiz.ts:32"
+   ]
+  },
+  {
+   "en": "She fetches the water: down to the street, to the fountain, and up all the stairs again with a full jug, several times a day. In between she plays with nuts.",
+   "es": "Va por el agua: baja a la calle, llega a la fuente y sube otra vez toda la escalera con el cántaro lleno, varias veces al día. Entre viaje y viaje juega con nueces.",
+   "where": [
+    "src/city3d/tenant-cards.ts:25"
    ]
   },
   {
@@ -42163,10 +42399,38 @@
    ]
   },
   {
+   "en": "She has a place on a ship to Africa, to her daughter. It sails when the wind turns; until then she mends her travelling clothes and looks out of the window.",
+   "es": "Tiene un lugar en un barco que va a África, adonde vive su hija. Zarpará cuando cambie el viento; mientras tanto, ella remienda la ropa del viaje y mira por la ventana.",
+   "where": [
+    "src/city3d/tenant-cards.ts:57"
+   ]
+  },
+  {
    "en": "She is sent for the bread. It is a long way there and back, and on the way nobody tells her what to do.",
    "es": "La mandan por el pan. El camino es largo, de ida y de vuelta, y por el camino nadie le dice lo que tiene que hacer.",
    "where": [
     "src/city3d/life-texts.ts:45"
+   ]
+  },
+  {
+   "en": "She mends other people’s clothes at the window, while there is light. There is no kitchen up here: she cooks on a pan of embers, or buys the food hot.",
+   "es": "Zurce la ropa de otros junto a la ventana, mientras hay luz. Aquí arriba no hay cocina: guisa en un brasero o compra la comida caliente.",
+   "where": [
+    "src/city3d/tenant-cards.ts:19"
+   ]
+  },
+  {
+   "en": "She rents the whole floor from its owner and lets the rooms one by one, for more than they cost her. She was once enslaved herself; now an enslaved woman works for her.",
+   "es": "Alquila el piso entero a su dueño y subarrienda los cuartos uno por uno, por más de lo que le cuestan. Ella misma fue esclava; ahora una mujer esclavizada trabaja para ella.",
+   "where": [
+    "src/city3d/tenant-cards.ts:29"
+   ]
+  },
+  {
+   "en": "She sweeps the rooms, carries the water upstairs and cooks for the guests. At night she lies down on a mat by the hearth.",
+   "es": "Barre los cuartos, sube el agua y cocina para los huéspedes. De noche se acuesta en una estera junto al fogón.",
+   "where": [
+    "src/city3d/tenant-cards.ts:45"
    ]
   },
   {
@@ -42201,7 +42465,7 @@
    "en": "Sheep gave wool, milk and cheese, and dung for the fields.",
    "es": "Las ovejas daban lana, leche y queso, y estiércol para los campos.",
    "where": [
-    "src/city3d/folk-cards.ts:157"
+    "src/city3d/folk-cards.ts:158"
    ]
   },
   {
@@ -43425,7 +43689,7 @@
    "en": "Some 2,500 painted election notices have been found in the town.",
    "es": "En la ciudad se han hallado unos 2500 avisos electorales pintados.",
    "where": [
-    "src/city3d/folk-cards.ts:112"
+    "src/city3d/folk-cards.ts:113"
    ]
   },
   {
@@ -43467,7 +43731,7 @@
    "en": "Some big houses have a small room beside the street door, which was probably his.",
    "es": "Algunas casas grandes tienen un cuartito junto a la puerta de la calle, que probablemente era el suyo.",
    "where": [
-    "src/city3d/folk-cards.ts:116"
+    "src/city3d/folk-cards.ts:117"
    ]
   },
   {
@@ -43495,7 +43759,7 @@
    "en": "Some of the tombs have a pipe that leads down to the urn, for the wine poured out for the dead.",
    "es": "Algunas tumbas tienen un tubo que baja hasta la urna, para el vino que se vertía por los muertos.",
    "where": [
-    "src/city3d/folk-cards.ts:134"
+    "src/city3d/folk-cards.ts:135"
    ]
   },
   {
@@ -44243,7 +44507,8 @@
    "en": "Standing about",
    "es": "De pie, sin prisa",
    "where": [
-    "src/city3d/folk-cards.ts:183"
+    "src/city3d/folk-cards.ts:184",
+    "src/city3d/tenant-cards.ts:80"
    ]
   },
   {
@@ -44618,7 +44883,7 @@
    "en": "Stone benches still stand beside the doors of some big houses; callers may have waited there.",
    "es": "Junto a las puertas de algunas casas grandes quedan bancos de piedra; quizá allí esperaban las visitas.",
    "where": [
-    "src/city3d/folk-cards.ts:88"
+    "src/city3d/folk-cards.ts:89"
    ]
   },
   {
@@ -44654,7 +44919,7 @@
    "en": "Stop following",
    "es": "Dejar de seguir",
    "where": [
-    "src/city3d/follow.ts:59"
+    "src/city3d/follow.ts:63"
    ]
   },
   {
@@ -45208,7 +45473,8 @@
    "en": "Sweeping",
    "es": "Barriendo",
    "where": [
-    "src/city3d/folk-cards.ts:181"
+    "src/city3d/folk-cards.ts:182",
+    "src/city3d/tenant-cards.ts:72"
    ]
   },
   {
@@ -45331,7 +45597,7 @@
    "en": "Takes the full baskets to where the grapes are trodden.",
    "es": "Lleva las cestas llenas a donde se pisa la uva.",
    "where": [
-    "src/city3d/folk-cards.ts:147"
+    "src/city3d/folk-cards.ts:148"
    ]
   },
   {
@@ -45352,7 +45618,8 @@
    "en": "Talking",
    "es": "Conversando",
    "where": [
-    "src/city3d/folk-cards.ts:176"
+    "src/city3d/folk-cards.ts:177",
+    "src/city3d/tenant-cards.ts:75"
    ]
   },
   {
@@ -45429,7 +45696,7 @@
    "en": "Tap a colour to see it alone. Tap a wall to read how we know.",
    "es": "Toca un color para verlo solo. Toca un muro para leer cómo lo sabemos.",
    "where": [
-    "src/city3d/viewer.ts:1998"
+    "src/city3d/viewer.ts:2006"
    ]
   },
   {
@@ -45829,7 +46096,7 @@
    "en": "Tap the ground to walk there · drag to look around · tap a building to read about it",
    "es": "Toca el suelo para caminar hasta allí · arrastra para mirar alrededor · toca un edificio para saber qué era",
    "where": [
-    "src/city3d/viewer.ts:1823"
+    "src/city3d/viewer.ts:1825"
    ]
   },
   {
@@ -48190,7 +48457,7 @@
    "en": "The Romans had a word for this work: nomenclator.",
    "es": "Los romanos tenían una palabra para este trabajo: nomenclator.",
    "where": [
-    "src/city3d/folk-cards.ts:110"
+    "src/city3d/folk-cards.ts:111"
    ]
   },
   {
@@ -49043,7 +49310,7 @@
    "en": "The busiest hours: shopping, work, and talk in the forum",
    "es": "Las horas de más movimiento: compras, trabajo y charla en el foro",
    "where": [
-    "src/city3d/viewer.ts:935"
+    "src/city3d/viewer.ts:936"
    ]
   },
   {
@@ -50137,6 +50404,13 @@
    ]
   },
   {
+   "en": "The floors below are already on fire, and whoever lives under the roof tiles, where the doves nest, knows nothing of it: so the poet Juvenal wrote in Rome some ninety years earlier.",
+   "es": "Los pisos de abajo ya arden, y quien vive bajo las tejas, donde anidan las palomas, no se ha enterado: así lo escribió en Roma el poeta Juvenal unos noventa años antes.",
+   "where": [
+    "src/city3d/tenant-cards.ts:17"
+   ]
+  },
+  {
    "en": "The flying man, 1891",
    "es": "El hombre volador, 1891",
    "where": [
@@ -50238,7 +50512,7 @@
    "en": "The garden is from the excavations, as OpenStreetMap maps it; the rooms round it are laid out by rule.",
    "es": "El jardín viene de las excavaciones, tal como lo recoge OpenStreetMap; las salas de alrededor están dispuestas según la regla.",
    "where": [
-    "src/city3d/viewer.ts:2056"
+    "src/city3d/viewer.ts:2064"
    ]
   },
   {
@@ -50246,6 +50520,13 @@
    "es": "Los jardines fundados hasta entonces",
    "where": [
     "src/layers/packs/green.ts:328"
+   ]
+  },
+  {
+   "en": "The girl from under the roof",
+   "es": "La niña del último piso",
+   "where": [
+    "src/city3d/tenant-cards.ts:24"
    ]
   },
   {
@@ -50316,6 +50597,13 @@
    "es": "La ruta del grano, 404 a. C.",
    "where": [
     "src/learn/tours.ts:201"
+   ]
+  },
+  {
+   "en": "The grandfather",
+   "es": "El abuelo",
+   "where": [
+    "src/city3d/tenant-cards.ts:21"
    ]
   },
   {
@@ -50614,6 +50902,13 @@
    ]
   },
   {
+   "en": "The innkeeper",
+   "es": "El posadero",
+   "where": [
+    "src/city3d/tenant-cards.ts:41"
+   ]
+  },
+  {
    "en": "The instrument reads sunlight scattered by the air, so it cannot measure where the Sun is too low, as in the polar night.",
    "es": "El instrumento lee la luz del Sol dispersada por el aire, así que no puede medir donde el Sol está demasiado bajo, como en la noche polar.",
    "where": [
@@ -50764,7 +51059,7 @@
    "en": "The last olives of the season. Those picked by hand are better than those beaten off the tree, says Varro.",
    "es": "Las últimas aceitunas de la temporada. Las recogidas a mano son mejores que las que se varean, dice Varrón.",
    "where": [
-    "src/city3d/folk-cards.ts:153"
+    "src/city3d/folk-cards.ts:154"
    ]
   },
   {
@@ -50915,7 +51210,7 @@
    "en": "The long dress over her tunic is the stola, which showed a married citizen.",
    "es": "El vestido largo sobre la túnica es la estola, que distinguía a la ciudadana casada.",
    "where": [
-    "src/city3d/folk-cards.ts:97"
+    "src/city3d/folk-cards.ts:98"
    ]
   },
   {
@@ -51007,6 +51302,20 @@
    "es": "Los polos magnéticos se desplazan a medida que fluye el hierro fundido del núcleo externo.",
    "where": [
     "src/layers/packs/inside.ts:350"
+   ]
+  },
+  {
+   "en": "The maid of the lodging house",
+   "es": "La criada de la casa de huéspedes",
+   "where": [
+    "src/city3d/tenant-cards.ts:44"
+   ]
+  },
+  {
+   "en": "The maid on the first floor",
+   "es": "La criada del primer piso",
+   "where": [
+    "src/city3d/tenant-cards.ts:31"
    ]
   },
   {
@@ -51158,6 +51467,13 @@
    ]
   },
   {
+   "en": "The mender, mother of the family",
+   "es": "La zurcidora, madre de la familia",
+   "where": [
+    "src/city3d/tenant-cards.ts:18"
+   ]
+  },
+  {
    "en": "The microprocessor, 1971",
    "es": "El microprocesador, 1971",
    "where": [
@@ -51169,6 +51485,13 @@
    "es": "La corteza media",
    "where": [
     "src/geology/data.ts:86"
+   ]
+  },
+  {
+   "en": "The midwife",
+   "es": "La partera",
+   "where": [
+    "src/city3d/tenant-cards.ts:37"
    ]
   },
   {
@@ -51196,7 +51519,7 @@
    "en": "The more people went about with a candidate, the more he seemed to matter.",
    "es": "Cuanta más gente acompañaba a un candidato, más importante parecía.",
    "where": [
-    "src/city3d/folk-cards.ts:111"
+    "src/city3d/folk-cards.ts:112"
    ]
   },
   {
@@ -51322,7 +51645,7 @@
    "en": "The next stop",
    "es": "La parada siguiente",
    "where": [
-    "src/city3d/follow.ts:55"
+    "src/city3d/follow.ts:59"
    ]
   },
   {
@@ -51697,6 +52020,13 @@
    ]
   },
   {
+   "en": "The poet Martial mocks a family put out in the street on 1 July, owing two years’ rent. They carry all they have: a bed with three legs, a table with two, a lamp, a cracked chamber pot.",
+   "es": "El poeta Marcial se burla de una familia a la que echan a la calle un 1 de julio porque debe dos años de alquiler. Se lleva todo lo que tiene: una cama de tres patas, una mesa de dos, una lámpara, un orinal roto.",
+   "where": [
+    "src/city3d/tenant-cards.ts:20"
+   ]
+  },
+  {
    "en": "The pointers",
    "es": "Los punteros",
    "where": [
@@ -51715,6 +52045,13 @@
    "es": "La Roma de los papas, 1508",
    "where": [
     "src/learn/tours.ts:136"
+   ]
+  },
+  {
+   "en": "The porter from under the roof",
+   "es": "El cargador del último piso",
+   "where": [
+    "src/city3d/tenant-cards.ts:15"
    ]
   },
   {
@@ -51896,7 +52233,7 @@
    "en": "The rooms are laid out the way Roman houses usually were: the atrium behind the street door, bedrooms round it, the tablinum facing the door, a garden behind. Where they were in this house exactly is reconstructed.",
    "es": "Las salas están dispuestas como solían estarlo las casas romanas: el atrio tras la puerta de la calle, los dormitorios alrededor, el tablinum frente a la puerta y un jardín detrás. Dónde estaban exactamente en esta casa está reconstruido.",
    "where": [
-    "src/city3d/viewer.ts:2057"
+    "src/city3d/viewer.ts:2065"
    ]
   },
   {
@@ -51910,7 +52247,7 @@
    "en": "The ruins are closed: nobody about",
    "es": "Las ruinas están cerradas: no hay nadie",
    "where": [
-    "src/city3d/viewer.ts:928"
+    "src/city3d/viewer.ts:929"
    ]
   },
   {
@@ -52164,7 +52501,7 @@
    "en": "The shops open; people call on their patrons",
    "es": "Abren las tiendas; la gente visita a sus patronos",
    "where": [
-    "src/city3d/viewer.ts:934"
+    "src/city3d/viewer.ts:935"
    ]
   },
   {
@@ -52199,7 +52536,7 @@
    "en": "The shutters go up; people head home",
    "es": "Cierran las tiendas; la gente vuelve a casa",
    "where": [
-    "src/city3d/viewer.ts:939"
+    "src/city3d/viewer.ts:940"
    ]
   },
   {
@@ -52213,22 +52550,22 @@
    "en": "The site is closed: nobody about",
    "es": "El sitio está cerrado: no hay nadie",
    "where": [
-    "src/city3d/viewer.ts:929",
-    "src/city3d/viewer.ts:931"
+    "src/city3d/viewer.ts:930",
+    "src/city3d/viewer.ts:932"
    ]
   },
   {
    "en": "The site is open to visitors, from 9:00 to 17:00",
    "es": "El sitio está abierto a las visitas, de 9:00 a 17:00",
    "where": [
-    "src/city3d/viewer.ts:931"
+    "src/city3d/viewer.ts:932"
    ]
   },
   {
    "en": "The site is open to visitors, from 9:00 to 19:00",
    "es": "El sitio está abierto a las visitas, de 9:00 a 19:00",
    "where": [
-    "src/city3d/viewer.ts:929"
+    "src/city3d/viewer.ts:930"
    ]
   },
   {
@@ -52256,7 +52593,7 @@
    "en": "The skeletons found here show that some did grow old.",
    "es": "Los esqueletos hallados aquí muestran que algunos llegaban a viejos.",
    "where": [
-    "src/city3d/folk-cards.ts:92"
+    "src/city3d/folk-cards.ts:93"
    ]
   },
   {
@@ -52331,7 +52668,7 @@
    "en": "The sound could not be loaded",
    "es": "No se pudo cargar el sonido",
    "where": [
-    "src/city3d/viewer.ts:1578"
+    "src/city3d/viewer.ts:1580"
    ]
   },
   {
@@ -52387,21 +52724,21 @@
    "en": "The stone of the fountains is worn hollow where people leaned on it to fill their jugs.",
    "es": "La piedra de las fuentes está gastada donde la gente se apoyaba para llenar los cántaros.",
    "where": [
-    "src/city3d/folk-cards.ts:94"
+    "src/city3d/folk-cards.ts:95"
    ]
   },
   {
    "en": "The stone table with the town’s official measures stood in a niche by the forum. It is now in the museum in Naples.",
    "es": "La mesa de piedra con las medidas oficiales de la ciudad estaba en un nicho junto al foro. Hoy está en el museo de Nápoles.",
    "where": [
-    "src/city3d/folk-cards.ts:114"
+    "src/city3d/folk-cards.ts:115"
    ]
   },
   {
    "en": "The stop before",
    "es": "La parada anterior",
    "where": [
-    "src/city3d/follow.ts:54",
+    "src/city3d/follow.ts:58",
     "src/city3d/tour.ts:29"
    ]
   },
@@ -52640,7 +52977,7 @@
    "en": "The town could not be loaded; check the connection and try again.",
    "es": "No se pudo cargar la ciudad; revisa la conexión y vuelve a intentarlo.",
    "where": [
-    "src/city3d/viewer.ts:482"
+    "src/city3d/viewer.ts:483"
    ]
   },
   {
@@ -52834,6 +53171,13 @@
    ]
   },
   {
+   "en": "The walls of this floor still stand about a metre high. They show a corridor, a kitchen and small rooms with painted walls. Who lived here, nobody wrote down.",
+   "es": "Los muros de este piso aún se conservan hasta cerca de un metro. Muestran un pasillo, una cocina y cuartos pequeños de paredes pintadas. Quién vivía aquí, nadie lo escribió.",
+   "where": [
+    "src/city3d/tenant-cards.ts:33"
+   ]
+  },
+  {
    "en": "The walls of this tavern’s back room showed its own customers: drinking, playing dice, unloading a cart of wine.",
    "es": "Las paredes de la trastienda de esta taberna mostraban a sus propios clientes: bebiendo, jugando a los dados, descargando un carro de vino.",
    "where": [
@@ -52844,7 +53188,7 @@
    "en": "The wall’s line is from OpenStreetMap; its height, towers and battlements follow what survives of it.",
    "es": "El trazado de la muralla viene de OpenStreetMap; su altura, sus torres y sus almenas siguen lo que se conserva de ella.",
    "where": [
-    "src/city3d/viewer.ts:2092"
+    "src/city3d/viewer.ts:2100"
    ]
   },
   {
@@ -52858,7 +53202,7 @@
    "en": "The wax tablets of the banker Caecilius Iucundus name well over a hundred people who did business here. Some had once been enslaved, and some still were.",
    "es": "Las tablillas de cera del banquero Cecilio Jocundo nombran a más de cien personas que hacían negocios aquí. Algunas habían sido esclavas, y otras lo eran todavía.",
    "where": [
-    "src/city3d/folk-cards.ts:78"
+    "src/city3d/folk-cards.ts:79"
    ]
   },
   {
@@ -52966,6 +53310,13 @@
    "es": "El carro del vino",
    "where": [
     "src/city3d/beast-cards.ts:15"
+   ]
+  },
+  {
+   "en": "The woman who lets the rooms",
+   "es": "La mujer que alquila los cuartos",
+   "where": [
+    "src/city3d/tenant-cards.ts:28"
    ]
   },
   {
@@ -53265,7 +53616,7 @@
    "en": "Then animals trod out the grain on a round floor. One of these was found at the farm of Villa Regina.",
    "es": "Después los animales trillaban el grano en una era redonda. En la granja de Villa Regina se halló una.",
    "where": [
-    "src/city3d/folk-cards.ts:144"
+    "src/city3d/folk-cards.ts:145"
    ]
   },
   {
@@ -53314,7 +53665,7 @@
    "en": "There is always something to do: sweep the yard, draw water, see to the jars.",
    "es": "Siempre hay algo que hacer: barrer el patio, sacar agua, cuidar las tinajas.",
    "where": [
-    "src/city3d/folk-cards.ts:163"
+    "src/city3d/folk-cards.ts:164"
    ]
   },
   {
@@ -53582,7 +53933,7 @@
    "en": "This city needs a newer version of the app: update it, or open the website.",
    "es": "Esta ciudad necesita una versión más nueva de la app: actualízala o abre el sitio web.",
    "where": [
-    "src/city3d/viewer.ts:482"
+    "src/city3d/viewer.ts:483"
    ]
   },
   {
@@ -53603,7 +53954,7 @@
    "en": "This device cannot draw 3D (WebGL 2 is needed).",
    "es": "Este dispositivo no puede dibujar en 3D (hace falta WebGL 2).",
    "where": [
-    "src/city3d/viewer.ts:466",
+    "src/city3d/viewer.ts:467",
     "src/ui/terrain3d.ts:178"
    ]
   },
@@ -54308,7 +54659,7 @@
    "en": "Time of day",
    "es": "Hora del día",
    "where": [
-    "src/city3d/viewer.ts:418"
+    "src/city3d/viewer.ts:419"
    ]
   },
   {
@@ -54648,9 +54999,9 @@
    "where": [
     "src/app/i18n.ts:282",
     "src/app/i18n.ts:350",
-    "src/city3d/viewer.ts:387",
-    "src/city3d/viewer.ts:395",
-    "src/city3d/viewer.ts:2013"
+    "src/city3d/viewer.ts:388",
+    "src/city3d/viewer.ts:396",
+    "src/city3d/viewer.ts:2021"
    ]
   },
   {
@@ -55077,7 +55428,7 @@
    "en": "Tours…",
    "es": "Visitas…",
    "where": [
-    "src/city3d/viewer.ts:1631"
+    "src/city3d/viewer.ts:1633"
    ]
   },
   {
@@ -55091,7 +55442,7 @@
    "en": "Towards noon: a bite to eat, then a rest indoors",
    "es": "Hacia el mediodía: algo de comer y un descanso en casa",
    "where": [
-    "src/city3d/viewer.ts:936"
+    "src/city3d/viewer.ts:937"
    ]
   },
   {
@@ -55181,10 +55532,17 @@
    ]
   },
   {
+   "en": "Travellers drew ships on the walls of another house here that took in guests.",
+   "es": "Unos viajeros dibujaron barcos en las paredes de otra casa de aquí que recibía huéspedes.",
+   "where": [
+    "src/city3d/tenant-cards.ts:52"
+   ]
+  },
+  {
    "en": "Treading cloth",
    "es": "Pisar la tela",
    "where": [
-    "src/city3d/folk-cards.ts:182",
+    "src/city3d/folk-cards.ts:183",
     "src/city3d/life-texts.ts:28"
    ]
   },
@@ -55592,14 +55950,14 @@
    "en": "Turn the sound off",
    "es": "Quitar el sonido",
    "where": [
-    "src/city3d/viewer.ts:1578"
+    "src/city3d/viewer.ts:1580"
    ]
   },
   {
    "en": "Turn the sound on",
    "es": "Poner el sonido",
    "where": [
-    "src/city3d/viewer.ts:1578"
+    "src/city3d/viewer.ts:1580"
    ]
   },
   {
@@ -55620,7 +55978,7 @@
    "en": "Turns the earth over with a hoe, to loosen it and to keep the weeds down.",
    "es": "Remueve la tierra con una azada, para soltarla y quitar las malas hierbas.",
    "where": [
-    "src/city3d/folk-cards.ts:137"
+    "src/city3d/folk-cards.ts:138"
    ]
   },
   {
@@ -55749,7 +56107,7 @@
    "en": "Two election notices painted in Pompeii are from the sack carriers. How the work was done is shown on harbour reliefs from Portus, near Rome, over a century later.",
    "es": "Dos avisos electorales pintados en Pompeya son de los cargadores de sacos. Cómo se hacía el trabajo se ve en unos relieves portuarios de Portus, cerca de Roma, más de un siglo posteriores.",
    "where": [
-    "src/city3d/folk-cards.ts:122"
+    "src/city3d/folk-cards.ts:123"
    ]
   },
   {
@@ -56280,7 +56638,7 @@
    "en": "Until somebody calls.",
    "es": "Hasta que alguien llame.",
    "where": [
-    "src/city3d/folk-cards.ts:107"
+    "src/city3d/folk-cards.ts:108"
    ]
   },
   {
@@ -56336,7 +56694,7 @@
    "en": "Up since the middle of the night to grind, knead and bake.",
    "es": "En pie desde medianoche para moler, amasar y hornear.",
    "where": [
-    "src/city3d/folk-cards.ts:79"
+    "src/city3d/folk-cards.ts:80"
    ]
   },
   {
@@ -56393,6 +56751,13 @@
    "es": "Arriba",
    "where": [
     "src/city3d/ostia-life-texts.ts:35"
+   ]
+  },
+  {
+   "en": "Upstairs the rooms open one by one off a corridor, and each could be locked. That is why many think that this house was a hotel, and not a cheap one.",
+   "es": "Arriba, los cuartos dan uno por uno a un pasillo, y cada uno podía cerrarse con llave. Por eso muchos creen que esta casa era un hotel, y no de los baratos.",
+   "where": [
+    "src/city3d/tenant-cards.ts:46"
    ]
   },
   {
@@ -56605,7 +56970,7 @@
    "en": "Varro, a century earlier, describes three ways of reaping. This one was the custom round Rome.",
    "es": "Varrón, un siglo antes, describe tres maneras de segar. Esta era la costumbre en torno a Roma.",
    "where": [
-    "src/city3d/folk-cards.ts:142"
+    "src/city3d/folk-cards.ts:143"
    ]
   },
   {
@@ -57061,7 +57426,7 @@
    "en": "Walk",
    "es": "Caminar",
    "where": [
-    "src/city3d/viewer.ts:396"
+    "src/city3d/viewer.ts:397"
    ]
   },
   {
@@ -57188,7 +57553,7 @@
    "en": "Warm wine, dice and talk after the day’s work.",
    "es": "Vino caliente, dados y charla después del trabajo.",
    "where": [
-    "src/city3d/folk-cards.ts:99"
+    "src/city3d/folk-cards.ts:100"
    ]
   },
   {
@@ -57253,6 +57618,13 @@
    "es": "Recibió la influencia de esta",
    "where": [
     "src/religions/page.ts:149"
+   ]
+  },
+  {
+   "en": "Washing up",
+   "es": "Lavando los platos",
+   "where": [
+    "src/city3d/tenant-cards.ts:77"
    ]
   },
   {
@@ -58163,6 +58535,13 @@
    ]
   },
   {
+   "en": "What we know",
+   "es": "Lo que sabemos",
+   "where": [
+    "src/city3d/viewer.ts:2021"
+   ]
+  },
+  {
    "en": "What were the big stones across Pompeii’s streets for?",
    "es": "¿Para qué servían las piedras grandes que cruzan las calles de Pompeya?",
    "where": [
@@ -58208,7 +58587,7 @@
    "en": "What you tapped",
    "es": "Lo que tocaste",
    "where": [
-    "src/city3d/viewer.ts:2016"
+    "src/city3d/viewer.ts:2024"
    ]
   },
   {
@@ -58801,8 +59180,8 @@
    "en": "Where exactly its walls and rooms were is reconstructed from other buildings of the time.",
    "es": "Dónde estaban exactamente sus paredes y habitaciones está reconstruido a partir de otros edificios de la época.",
    "where": [
-    "src/city3d/viewer.ts:1989",
-    "src/city3d/viewer.ts:2097"
+    "src/city3d/viewer.ts:1997",
+    "src/city3d/viewer.ts:2105"
    ]
   },
   {
@@ -59043,7 +59422,7 @@
    "en": "Where it stands is from OpenStreetMap; its form follows the town’s other fountains.",
    "es": "Dónde está viene de OpenStreetMap; su forma sigue la de las demás fuentes de la ciudad.",
    "where": [
-    "src/city3d/viewer.ts:2090"
+    "src/city3d/viewer.ts:2098"
    ]
   },
   {
@@ -60624,7 +61003,7 @@
    "en": "Whoever was born to an enslaved mother was enslaved from birth; there was a word for it, verna.",
    "es": "Quien nacía de una madre esclavizada era esclavo desde que nacía; había una palabra para ello, verna.",
    "where": [
-    "src/city3d/folk-cards.ts:106"
+    "src/city3d/folk-cards.ts:107"
    ]
   },
   {
@@ -61202,7 +61581,7 @@
    "en": "Women here ran bars, wove for a living and lent money. They backed candidates by name, though they could not vote.",
    "es": "Aquí las mujeres llevaban tabernas, tejían para ganarse la vida y prestaban dinero. Apoyaban a candidatos con su nombre, aunque no podían votar.",
    "where": [
-    "src/city3d/folk-cards.ts:95"
+    "src/city3d/folk-cards.ts:96"
    ]
   },
   {
@@ -61307,7 +61686,7 @@
    "en": "Work is over: the baths fill, and children play",
    "es": "Termina el trabajo: se llenan las termas y juegan los niños",
    "where": [
-    "src/city3d/viewer.ts:937"
+    "src/city3d/viewer.ts:938"
    ]
   },
   {
@@ -61492,6 +61871,13 @@
    "es": "Escritores",
    "where": [
     "src/lives/born.ts:32"
+   ]
+  },
+  {
+   "en": "Writing",
+   "es": "Escribiendo",
+   "where": [
+    "src/city3d/tenant-cards.ts:74"
    ]
   },
   {
@@ -66847,7 +67233,7 @@
     "src/city3d/cities.ts:172",
     "src/city3d/cities.ts:175",
     "src/city3d/cities.ts:183",
-    "src/city3d/viewer.ts:425"
+    "src/city3d/viewer.ts:426"
    ]
   },
   {
@@ -67830,7 +68216,7 @@
    "en": "{0} today",
    "es": "{0} hoy",
    "where": [
-    "src/city3d/viewer.ts:1014",
+    "src/city3d/viewer.ts:1015",
     "src/religions/panel.ts:410"
    ]
   },
@@ -67996,28 +68382,28 @@
    "en": "{0} · Roman hour {1} of 12",
    "es": "{0} · hora romana {1} de 12",
    "where": [
-    "src/city3d/viewer.ts:899"
+    "src/city3d/viewer.ts:900"
    ]
   },
   {
    "en": "{0} · after sunset",
    "es": "{0} · después de la puesta del sol",
    "where": [
-    "src/city3d/viewer.ts:900"
+    "src/city3d/viewer.ts:901"
    ]
   },
   {
    "en": "{0} · an invented person",
    "es": "{0} · persona inventada",
    "where": [
-    "src/city3d/follow.ts:58"
+    "src/city3d/follow.ts:62"
    ]
   },
   {
    "en": "{0} · before sunrise",
    "es": "{0} · antes de la salida del sol",
    "where": [
-    "src/city3d/viewer.ts:900"
+    "src/city3d/viewer.ts:901"
    ]
   },
   {
@@ -68116,14 +68502,14 @@
    "en": "{0}, {1}",
    "es": "{0}, {1}",
    "where": [
-    "src/city3d/viewer.ts:903"
+    "src/city3d/viewer.ts:904"
    ]
   },
   {
    "en": "{0}, {1} and today",
    "es": "{0}, {1} y hoy",
    "where": [
-    "src/city3d/viewer.ts:1014"
+    "src/city3d/viewer.ts:1015"
    ]
   },
   {
@@ -68144,9 +68530,9 @@
    "en": "{0}:",
    "es": "{0}:",
    "where": [
-    "src/city3d/viewer.ts:2012",
-    "src/city3d/viewer.ts:2013",
-    "src/city3d/viewer.ts:2016"
+    "src/city3d/viewer.ts:2020",
+    "src/city3d/viewer.ts:2021",
+    "src/city3d/viewer.ts:2024"
    ]
   },
   {
