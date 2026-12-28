@@ -204,7 +204,7 @@ function life(view: City3DView, folk: Folk, A: Animals, day: Day): (dt: number) 
     b.at = tail();
     return { d, b, i: -1, lane: null as Lane | null };
   });
-  const walkTo = (d: Dog, i: number) => new Lane(dogWay(day.net, d, d.stays[i - 1], d.stays[i]), floor);
+  const walkTo = (d: Dog, i: number) => new Lane(dogWay(day.net, d, d.stays[i - 1], d.stays[i], day.plan.basins), floor);
   const roam = (dt: number, hour: number, x: number, z: number, R: number, you: { x: number; z: number } | null, now: boolean) => {
     for (const t of pets) {
       const { d, b } = t, { i, on } = dogAt(d, hour), st = d.stays[i];
