@@ -1659,6 +1659,21 @@ dots first, and the rest only where those disagree; only the light that moved dr
 
 **Not perfect:** still only the three nearest lights at once, and people and furniture throw no shade from them.
 
+### No white flashes (built 2026-12-27)
+
+A jump from day to night could turn the whole view white, for seconds where frames are slow, as they are just after a town has opened. The eye opens several hundred times further at night, so whatever still holds the day's light is far too bright. Three
+faults, all older than the walls above:
+
+- **The clouds** (`clouds.ts`). Their picture of the whole sky is drawn a strip a frame, so the day's clouds stood in the night sky for 8 to 16 frames, some 6,000 times too bright, and the glow spread them over everything. On every device, and at any time:
+  at 60 frames a second it was a quarter of a second. Now each round is drawn in the light of one hour, and shown as bright as that light has become since. Once settled, the sky is the same as before, dot for dot.
+- **The lamps' picture** (`townlight.ts`). Until it had been fetched, the Sun's light thrown back by the walls was shown with the lamps' strength, and the whole street glowed orange: half a second here, longer on a slow connection, and for good if it could
+  not be read. Now there is none until the right one is there, and the other way round in the morning.
+- **The shadows on the light tier** (`ahead.ts`). While today's ruins and Compare are made ready, a step could use up the redraw that was due for the people walking, and the shadows were those of a few things only: rooms and streets lay in full sunlight for a
+  frame or two: 16 times in Ostia's first 18 seconds, 44 times in Pompeii's first 24. Now the redraw waits for the frame's own picture, and the step for the shadows' own programs has a camera of its own (three.js draws a light's shadows once a frame for each camera).
+
+**Checked in the page**, every frame's brightness measured: Pompeii on both tiers and Ostia, night and day by turns, the clock dragged through dusk, and the lamps' picture held back for 3.5 s. No white, no blinks. Not tried on a phone.
+`scripts/test/flash.mjs` checks all three with a renderer that only notes what it is asked for; it fails with any of the three put back.
+
 ## Data and permission
 
 - **OpenStreetMap** (© OpenStreetMap contributors, ODbL 1.0) is the source of the plan: walls, buildings with their
@@ -1738,6 +1753,7 @@ dots first, and the rest only where those disagree; only the light that moved dr
 | `scripts/data/city3d/hours.mjs`, `src/city3d/shops.ts`, `night.ts` | When each shop opens and closes; the shops' boards; the stars, the Moon and the lamps |
 | `src/city3d/lanterns.ts` | The lanterns people carry after dark, and which of them light the street |
 | `src/city3d/lampshade.ts`, `rays.ts`, `scripts/test/lampshade.mjs` | What walls stop of the light of lanterns and of the lamps upstairs; how the walls near a place are found; the check |
+| `scripts/test/flash.mjs` | The check that no hour's light is shown with another's brightness: clouds, lamps, shadows |
 | `src/city3d/beast-day.ts`, `animals.ts` | The animals and carts: their trips and their day; those near you, on their way |
 | `src/city3d/lives.ts`, `life-texts.ts`, `follow.ts` | The four people to follow: their stops, their stories, the camera and the panel |
 | `src/city3d/tour-stops.ts`, `tour-texts.ts`, `tour.ts` | The guided tours: their stops, what is told there, the panel (Phase 5) |
