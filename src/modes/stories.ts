@@ -1742,11 +1742,11 @@ export class StoryMode {
     this.measureBar();
   }
 
-  /** Flies to something of the story by its English name, an item or a battle of this step, and opens its card. */
+  /** Flies to something of the story, an item (by its English name or its id) or a battle of this step, and opens its card. */
   showNamed(name: string) {
     const c = this.c, st = c?.steps[this.step];
     if (!c || !st) return;
-    const it = c.items?.find((x) => x.name.en === name);
+    const it = c.items?.find((x) => x.name.en === name || x.id === name);
     if (it) { this.focusItem(it); return; }
     const b = st.battles?.find((x) => x.name.en === name);
     if (!b) return;
