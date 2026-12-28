@@ -1,5 +1,5 @@
-// Languages through time (v0.108.0): what people spoke at home in each zone of Europe and North Africa's coast at any date
-// from 500 BC, what the court spoke, what was written, and who lived there (public/data/tongues/, written from historians'
+// Languages through time (v0.108.0): what people spoke at home in each zone of Europe and North Africa's coast, and of the
+// Americas (v0.111.0), at any date from 500 BC, what the court spoke, what was written, and who lived there (public/data/tongues/, written from historians'
 // estimates; scripts/data/tongues/). The filter (layer.ts) and the section (panel.ts) both read from here.
 import { geoContains } from 'd3-geo';
 import type { Topology } from 'topojson-specification';
@@ -15,7 +15,9 @@ export interface Dialect { id: string; of: string; name: T5 }
 /** Per cent of a zone's people by language (or dialect) at a date; `x`: nobody lived there yet. */
 export type Mix = Record<string, number>;
 export interface Zone { id: string; set: string; name: T2; home: [number, Mix][]; court: [number, string[]][]; written: [number, string[]][] }
-interface Index { branches: Branch[]; langs: Lang[]; dialects: Dialect[]; zones: Zone[] }
+/** A part of the world the map tells, with the box its places are in: each has its own files, loaded one after another. */
+export interface Part { id: string; box: [number, number, number, number] }
+interface Index { branches: Branch[]; langs: Lang[]; dialects: Dialect[]; parts: Part[] }
 /** How a language said the twelve words at a stage, and a line somebody wrote in it. */
 export interface Said {
   /** `now`: the words are today's, the only ones known, though the language is older. */
@@ -41,25 +43,46 @@ export const LAST = 2020;
 
 let kin: Family | null = null;
 const pages = new Map<string, Promise<LangPage>>();
-let index: Index | null = null, words: Words | null = null, shapes: Shape<{ id: string }>[] = [];
+let index: Index | null = null, words: Words | null = null, shapes: Shape<{ id: string }>[] = [], told: Zone[] = [];
+const PART_OF = new Map<string, string>(), partLoads = new Map<string, Promise<void>>();
+/** Called when another part of the world is in. */
+export const grown: { then: () => void } = { then: () => {} };
 const who: Record<string, [number, T2][]> = {}, notes = new Map<string, Promise<void>>();
 let loading: Promise<void> | null = null;
 const BRANCH = new Map<string, Branch>(), LANG = new Map<string, Lang>(), DIALECT = new Map<string, Dialect>(), ZONE = new Map<string, Zone>(), SHAPE = new Map<string, Shape<{ id: string }>>();
 
-export function loadTongues(): Promise<void> {
-  return (loading ??= Promise.all([loadJSON<Index>('tongues/index.json'), loadJSON<Topology>('tongues/zones.json'), loadJSON<Words>('tongues/words.json'), loadJSON<Family>('tongues/tree.json')]).then(([i, z, w, t]) => {
+function loadPart(id: string): Promise<void> {
+  let p = partLoads.get(id);
+  if (!p) partLoads.set(id, p = Promise.all([loadJSON<{ zones: Zone[] }>(`tongues/map-${id}.json`), loadJSON<Topology>(`tongues/zones-${id}.json`)]).then(([m, z]) => {
+    for (const x of m.zones) { ZONE.set(x.id, x); PART_OF.set(x.id, id); }
+    const more = shapesFrom<{ id: string }>(z, 'zones', (x) => x.id);
+    for (const s of more) SHAPE.set(s.id, s);
+    told = [...told, ...m.zones]; shapes = [...shapes, ...more];
+    grown.then(); LC.notify?.(); LC.requestRender();
+  }, (e) => { partLoads.delete(id); throw e; }));
+  return p;
+}
+/** The languages and the part of the world in view; the other parts follow (or are waited for, with `all`: a place or a language may be in any). */
+export async function loadTongues(all = false): Promise<void> {
+  await (loading ??= Promise.all([loadJSON<Index>('tongues/index.json'), loadJSON<Words>('tongues/words.json'), loadJSON<Family>('tongues/tree.json')]).then(([i, w, t]) => {
     kin = t;
     for (const b of i.branches) BRANCH.set(b.id, b);
     for (const l of i.langs) LANG.set(l.id, l);
     for (const d of i.dialects) DIALECT.set(d.id, d);
-    for (const x of i.zones) ZONE.set(x.id, x);
-    shapes = shapesFrom<{ id: string }>(z, 'zones', (x) => x.id);
-    for (const s of shapes) SHAPE.set(s.id, s);
-    index = i; words = w;
-    LC.notify?.(); LC.requestRender();
+    words = w; index = i;
   }, (e) => { loading = null; throw e; }));
+  await loadPart(partInView());
+  const rest = Promise.all(parts().map((p) => loadPart(p.id)));
+  if (all) await rest; else rest.catch(() => { /* asked for again the next time */ });
 }
-export const ready = () => !!index;
+export const parts = (): Part[] => index?.parts ?? [];
+export const partOfZone = (id: string): string => PART_OF.get(id) ?? 'europe';
+export const partName = (id: string): string => (id === 'americas' ? L('The Americas', 'América') : L('Europe', 'Europa'));
+const within = (b: Part['box'], x: number, y: number) => x > b[0] && x < b[2] && y > b[1] && y < b[3];
+export const partAt = (lon: number, lat: number): string | null => parts().find((p) => within(p.box, lon, lat))?.id ?? null;
+/** The part of the world the map is looking at; Europe from anywhere else. */
+export function partInView(): string { const c = window.atlas?.app.renderer.view.center(); return (c && partAt(c[0], c[1])) ?? 'europe'; }
+export const ready = () => !!index && told.length > 0;
 /** Who lived in each zone: the longest texts, loaded when a place is first asked for. */
 export function loadNotes(id: string): Promise<void> {
   const set = ZONE.get(id)?.set ?? '';
@@ -77,7 +100,7 @@ export function loadPage(id: string): Promise<LangPage> {
 }
 
 export const t5 = (n: T5 | undefined): string => (n ? n[lang() as keyof T5] ?? n.en : '');
-export const zones = (): Zone[] => index?.zones ?? [];
+export const zones = (): Zone[] => told;
 export const zone = (id: string) => ZONE.get(id) ?? null;
 export const zoneName = (id: string) => tx(ZONE.get(id)?.name);
 export const zoneShapes = () => shapes;
@@ -161,10 +184,11 @@ export function saidAt(c: string, y: number): Said | null {
 export const saidIn = (c: string): Said[] => words?.said[rolled(c)] ?? [];
 
 /** Every language spoken at home somewhere at a date, with the number of zones where it was the main one and where it was heard. */
-export function heardAt(y: number, view: View): Map<string, { main: number; all: number }> {
+export function heardAt(y: number, view: View, part?: string): Map<string, { main: number; all: number }> {
   const out = new Map<string, { main: number; all: number }>();
   const add = (c: string, main: boolean) => { const o = out.get(c) ?? { main: 0, all: 0 }; o.all++; if (main) o.main++; out.set(c, o); };
   for (const z of zones()) {
+    if (part && partOfZone(z.id) !== part) continue;
     if (view === 'home') { const m = homeAt(z.id, y); if (lived(m)) ranked(byLanguage(m)).forEach(([c, v], i) => { if (v >= 2) add(c, i === 0); }); }
     else [...new Set(stepAt(z.id, view, y).map(rolled))].forEach((c, i) => add(c, i === 0));
   }

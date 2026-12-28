@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 // Languages through time: checks langs.json, zones/*.json and words/*.json (README.md) and writes public/data/tongues/:
-// index.json (languages, zones and their three timelines), who.json (the notes), words.json and zones.json (the shapes).
+// index.json (the languages), map-<part>.json (its zones and their three timelines), zones-<part>.json (their shapes),
+// who-<set>.json (the notes), words.json, pages/ and tree.json.
 //
-//   node scripts/data/tongues/build-tongues.mjs                       build (--shapes: the shapes too)
+//   node scripts/data/tongues/build-tongues.mjs                       build (--shapes: the shapes too; --shapes americas: that part's)
 //   node scripts/data/tongues/build-tongues.mjs --check               check, and that what is published is up to date
 //   node scripts/data/tongues/build-tongues.mjs --set iberia          check one zone file (or several, with commas; --at 1200 prints it at a date)
 //   node scripts/data/tongues/build-tongues.mjs --set iberia --out DIR  build only that set, shapes too, into DIR (to look at it)
@@ -293,12 +294,12 @@ function fine() {
   return out;
 }
 /** Every zone as GeoJSON: whole provinces, and the pieces of the cut ones. */
-function geojson(from) {
+function geojson(from, list = zones) {
   const parts = [], of = new Map(), coarse = [];
-  for (const z of zones) for (const a of z.adm) { const [k, c] = a.split('@'); if (!adm.has(k)) continue; if (c) { const l = of.get(k) ?? []; l.push([z.set, c]); of.set(k, l); } }
+  for (const z of list) for (const a of z.adm) { const [k, c] = a.split('@'); if (!adm.has(k)) continue; if (c) { const l = of.get(k) ?? []; l.push([z.set, c]); of.set(k, l); } }
   const coords = (k) => { const n = from?.get(k); if (n) return n; if (from) coarse.push(k); return adm.get(k).filter((g) => g.type).flatMap((g) => { const f = feature(topo, g).geometry; return f.type === 'Polygon' ? [f.coordinates] : f.coordinates; }); };
   const ringOf = (s, c) => { const r = cuts.get(`${s}/${c}`); return [[...r, r[0]]]; };
-  for (const z of zones) for (const a of z.adm) {
+  for (const z of list) for (const a of z.adm) {
     const [k, c] = a.split('@');
     if (!adm.has(k)) continue;
     let m = coords(k);
@@ -313,15 +314,15 @@ function geojson(from) {
   if (coarse.length) console.log(`${coarse.length} provinces in the app's coarser shapes: ${coarse.slice(0, 40).join(', ')}`);
   return { type: 'FeatureCollection', features: parts };
 }
-async function shapes() {
+async function shapes(list = zones) {
   const { default: mapshaper } = await import('mapshaper');
   const { rewindTopology } = await import('../winding.mjs');
-  const res = await mapshaper.applyCommands(`-i in.json snap -simplify ${arg('--keep') ?? '30%'} keep-shapes -dissolve id -clean -o out.json format=topojson quantization=60000`, { 'in.json': JSON.stringify(geojson(fine())) });
+  const res = await mapshaper.applyCommands(`-i in.json snap -simplify ${arg('--keep') ?? '30%'} keep-shapes -dissolve id -clean -o out.json format=topojson quantization=60000`, { 'in.json': JSON.stringify(geojson(fine(), list)) });
   const out = JSON.parse(Object.values(res)[0].toString());
   out.objects = { zones: out.objects[Object.keys(out.objects)[0]] };
   rewindTopology(out);
   const got = new Set(out.objects.zones.geometries.map((x) => x.properties.id));
-  for (const z of zones) if (!got.has(z.id)) err(`${z.id} has no shape`);
+  for (const z of list) if (!got.has(z.id)) err(`${z.id} has no shape`);
   return JSON.stringify(out);
 }
 if (ONE && !errors.length) geojson(); // the cuts leave something
@@ -333,8 +334,12 @@ const done = () => {
 };
 done();
 const pack = (st) => st.map(([y, m]) => [y, m]);
+const packed = (z) => ({ id: z.id, set: z.set, name: z.name, ...(z.at ? { at: z.at } : {}), home: pack(z.home), court: pack(z.court), written: pack(z.written) });
+const parts = Object.keys(WORLDS).filter((w) => zones.some((z) => worldOf(z.set) === w)), zonesOf = (w) => zones.filter((z) => worldOf(z.set) === w);
 const files = {
-  'index.json': JSON.stringify({ about: 'Languages through time (scripts/data/tongues): the languages, and each zone with what was spoken at home (per cent, changing in a straight line between dates), at court and in writing (from each date on).', branches: langs.branches, langs: langs.langs, dialects: langs.dialects, zones: zones.map((z) => ({ id: z.id, set: z.set, name: z.name, ...(z.at ? { at: z.at } : {}), home: pack(z.home), court: pack(z.court), written: pack(z.written) })) }),
+  // One set to look at (--set … --out DIR) keeps its zones in index.json and zones.json; the app's zones are in a file for each part of the world.
+  'index.json': JSON.stringify({ about: 'Languages through time (scripts/data/tongues): the languages, and the parts of the world told (map-<part>.json: each zone with what was spoken at home, in per cent, changing in a straight line between dates, at court and in writing, from each date on; zones-<part>.json: its shape).', branches: langs.branches, langs: langs.langs, dialects: langs.dialects, ...(ONE ? { zones: zones.map(packed) } : { parts: parts.map((w) => ({ id: w, box: WORLDS[w].box })) }) }),
+  ...(ONE ? {} : Object.fromEntries(parts.map((w) => [`map-${w}.json`, JSON.stringify({ zones: zonesOf(w).map(packed) })]))),
   // The notes are the biggest part: one file for each set, read when a place of it is tapped.
   ...Object.fromEntries([...new Set(zones.map((z) => z.set))].map((s) => [`who-${s}.json`, JSON.stringify(Object.fromEntries(zones.filter((z) => z.set === s).map((z) => [z.id, z.who.map((n) => [n.y, n.t])])))])),
   // What the search needs before the section is opened.
@@ -348,12 +353,19 @@ const say = `ok: ${zones.length} zones in ${sets.length} sets, ${zones.reduce((n
 if ((ONE && !arg('--out')) || WORDS) { console.log(say); process.exit(0); }
 if (CHECK) {
   for (const [f, t] of Object.entries(files)) if (!fs.existsSync(path.join(OUT, f)) || fs.readFileSync(path.join(OUT, f), 'utf8') !== t) err(`${f} is not up to date: run node scripts/data/tongues/build-tongues.mjs`);
-  const s = path.join(OUT, 'zones.json');
-  if (!fs.existsSync(s)) err('zones.json missing: run with --shapes'); else { const got = new Set(read(s).objects.zones.geometries.map((x) => x.properties.id)); for (const z of zones) if (!got.has(z.id)) err(`${z.id} has no shape: run with --shapes`); }
+  for (const w of parts) {
+    const f = `zones-${w}.json`, s = path.join(OUT, f);
+    if (!fs.existsSync(s)) { err(`${f} missing: run with --shapes`); continue; }
+    const got = new Set(read(s).objects.zones.geometries.map((x) => x.properties.id)), want = new Set(zonesOf(w).map((z) => z.id));
+    for (const z of want) if (!got.has(z)) err(`${z} has no shape: run with --shapes`);
+    for (const z of got) if (!want.has(z)) err(`${f} has a shape for ${z}, which isn't a zone any more: run with --shapes`);
+  }
   done(); console.log(say); process.exit(0);
 }
 fs.mkdirSync(path.join(OUT, 'pages'), { recursive: true });
 for (const [f, t] of Object.entries(files)) fs.writeFileSync(path.join(OUT, f), t);
-if (args.includes('--shapes') || !fs.existsSync(path.join(OUT, 'zones.json'))) { const t = await shapes(); done(); fs.writeFileSync(path.join(OUT, 'zones.json'), t); }
+const shapeFiles = ONE ? [['zones.json', zones]] : parts.map((w) => [`zones-${w}.json`, zonesOf(w)]);
+const ofPart = arg('--shapes'), again = (f) => args.includes('--shapes') && (!ofPart || ofPart.startsWith('--') || f === `zones-${ofPart}.json`);
+for (const [f, list] of shapeFiles) if (again(f) || !fs.existsSync(path.join(OUT, f))) { const t = await shapes(list); done(); fs.writeFileSync(path.join(OUT, f), t); }
 console.log(say);
-console.log(Object.keys(files).concat('zones.json').map((f) => `${f} ${(fs.statSync(path.join(OUT, f)).size / 1024).toFixed(0)} KB`).join(', '));
+console.log(Object.keys(files).filter((f) => !f.startsWith('pages/')).concat(shapeFiles.map(([f]) => f)).map((f) => `${f} ${(fs.statSync(path.join(OUT, f)).size / 1024).toFixed(0)} KB`).join(', '));

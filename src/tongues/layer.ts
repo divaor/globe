@@ -2,7 +2,7 @@
 // language, striped with a second one that a quarter or more spoke), at court or in writing; one language's part of the
 // people; and, over the map, the languages' names or one everyday word as each place said it.
 import { geoArea, geoCentroid, geoContains } from 'd3-geo';
-import type { Geometry, Polygon } from 'geojson';
+import type { Geometry, MultiPolygon, Polygon } from 'geojson';
 import { L } from '../app/i18n';
 import { LC } from '../layers/context';
 import { stripes } from '../layers/stripes';
@@ -10,7 +10,7 @@ import { dateText } from '../then/filters';
 import { bboxOf, fixWinding, type Shape } from '../data/store';
 import type { LayerDef, LayerInstance, Legend, LegendItem, RenderCtx } from '../layers/types';
 import {
-  FIRST, branchColor, branchName, branchOf, byBranch, byLanguage, dialectIn, heardAt, homeAt, langColor, langName, lifeOf, lived, loadTongues, percent, ranked, ready, rolled, saidAt, shapeOf, stepAt, wordList, yearNow, zoneAt, zones, zoneShapes, type View,
+  FIRST, branchColor, branchName, branchOf, byBranch, byLanguage, dialectIn, heardAt, homeAt, langColor, langName, lifeOf, lived, loadTongues, parts, percent, ranked, ready, rolled, saidAt, shapeOf, stepAt, wordList, yearNow, zoneAt, zones, zoneShapes, type View,
 } from './data';
 
 import { drawShow, showLabels, showLegend, shown, tapShow, tripCells } from './trip-map';
@@ -41,7 +41,7 @@ let cache: { key: string; cells: Map<string, Cell> } = { key: '', cells: new Map
 const ALSO = 25;
 
 export function cellsAt(y: number, view: View, only: string | null, branches: boolean): Map<string, Cell> {
-  const key = `${y}|${view}|${only}|${branches}`;
+  const key = `${y}|${view}|${only}|${branches}|${zones().length}`;
   if (cache.key === key) return cache.cells;
   const cells = new Map<string, Cell>();
   for (const z of zones()) {
@@ -81,21 +81,27 @@ const nameOf = (c: string, inst: LayerInstance, y: number) => (byBranches(inst) 
 type Any = { feature: unknown; bbox: Shape['bbox'] };
 const areas = new Map<string, number>();
 export const areaOf = (id: string) => { let a = areas.get(id); if (a == null) areas.set(id, (a = geoArea(shapeOf(id)!.feature as never))); return a; };
-/** The part of the globe the zones are in: a country's land beyond it (French Guiana, Svalbard) stays as it was. */
-const FRAME = (() => {
-  const [w, s, e, n] = [-32, 18, 45, 72.5], ring: [number, number][] = [];
-  for (let x = w; x <= e; x += 3.5) ring.push([x, n]);
-  for (let y = n; y >= s; y -= 5.45) ring.push([e, y]);
-  for (let x = e; x >= w; x -= 3.5) ring.push([x, s]);
-  ring.push([w, n]);
-  const g = { type: 'Polygon', coordinates: [ring] } as Polygon;
-  fixWinding(g);
-  return g;
-})();
+/** The parts of the globe the zones are in: a country's land beyond them (Svalbard, Réunion) stays as it was. */
+let frames: { n: number; g: MultiPolygon } | null = null;
+function frame(): MultiPolygon {
+  if (frames?.n === parts().length) return frames.g;
+  const coordinates = parts().map(({ box: [w, s, e, n] }) => {
+    const ring: [number, number][] = [], X = Math.ceil((e - w) / 3.5), Y = Math.ceil((n - s) / 5.5);
+    for (let i = 0; i < X; i++) ring.push([w + ((e - w) * i) / X, n]);
+    for (let i = 0; i < Y; i++) ring.push([e, n - ((n - s) * i) / Y]);
+    for (let i = 0; i < X; i++) ring.push([e - ((e - w) * i) / X, s]);
+    for (let i = 0; i <= Y; i++) ring.push([w, s + ((n - s) * i) / Y]);
+    const g = { type: 'Polygon', coordinates: [ring] } as Polygon;
+    fixWinding(g);
+    return g.coordinates;
+  });
+  return (frames = { n: parts().length, g: { type: 'MultiPolygon', coordinates } }).g;
+}
 /** The countries whose every zone is here, with their largest one: painted first, so no sliver shows at the coast. */
 const WHOLE: Record<string, string> = {};
+let counted = 0;
 function wholes(): Record<string, string> {
-  if (!Object.keys(WHOLE).length) for (const z of zones()) {
+  if (counted !== zones().length && (counted = zones().length)) for (const z of zones()) {
     const c = COUNTRY[z.id.slice(0, 2)];
     if (c && (!WHOLE[c] || areaOf(z.id) > areaOf(WHOLE[c]))) WHOLE[c] = z.id;
   }
@@ -104,6 +110,8 @@ function wholes(): Record<string, string> {
 const COUNTRY: Record<string, string> = {
   es: 'ESP', pt: 'PRT', ad: 'AND', fr: 'FRA', be: 'BEL', lu: 'LUX', nl: 'NLD', it: 'ITA', mt: 'MLT', tn: 'TUN', dz: 'DZA', ly: 'LBY', ma: 'MAR', de: 'DEU', at: 'AUT', ch: 'CHE', li: 'LIE', cz: 'CZE',
   dk: 'DNK', se: 'SWE', no: 'NOR', is: 'ISL', fo: 'FRO', fi: 'FIN', ee: 'EST', lv: 'LVA', lt: 'LTU', gb: 'GBR', ie: 'IRL', im: 'IMN', pl: 'POL', sk: 'SVK', hu: 'HUN', ro: 'ROU', md: 'MDA', si: 'SVN', hr: 'HRV', ba: 'BIH', rs: 'SRB', me: 'MNE', xk: 'XKX', mk: 'MKD', al: 'ALB', gr: 'GRC', bg: 'BGR',
+  us: 'USA', bm: 'BMU', ca: 'CAN', gl: 'GRL', pm: 'SPM', mx: 'MEX', gt: 'GTM', bz: 'BLZ', hn: 'HND', sv: 'SLV', ni: 'NIC', cr: 'CRI', pa: 'PAN', cu: 'CUB', do: 'DOM', ht: 'HTI', jm: 'JAM', pr: 'PRI', tt: 'TTO', bs: 'BHS', bb: 'BRB', lc: 'LCA',
+  vc: 'VCT', gd: 'GRD', ag: 'ATG', dm: 'DMA', kn: 'KNA', aw: 'ABW', cw: 'CUW', gy: 'GUY', sr: 'SUR', co: 'COL', ve: 'VEN', ec: 'ECU', pe: 'PER', bo: 'BOL', br: 'BRA', cl: 'CHL', ar: 'ARG', py: 'PRY', uy: 'URY', fk: 'FLK',
 };
 
 function drawFill(rc: RenderCtx, inst: LayerInstance) {
@@ -115,7 +123,7 @@ function drawFill(rc: RenderCtx, inst: LayerInstance) {
   const put = <T,>(m: Map<string, T[]>, k: string, v: T) => { const a = m.get(k); if (a) a.push(v); else m.set(k, [v]); };
   rc.fillCountries(rc.level.byId.keys(), BEYOND);
   ctx.save();
-  ctx.beginPath(); path(FRAME as never); ctx.clip();
+  ctx.beginPath(); path(frame() as never); ctx.clip();
   for (const [c, id] of Object.entries(wholes())) put(under, colorOf(cells.get(id)!, inst), c);
   for (const [c, ids] of under) rc.fillCountries(ids, c);
   ctx.restore();
