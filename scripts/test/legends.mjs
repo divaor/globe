@@ -26,6 +26,11 @@ check(themes[0][1] >= 8, `each theme has at least ${themes[0][1]} (${themes[0][0
 // Few stories have a source that nobody can guess at, and the cards say so rather than fill a number.
 check(behind[0][1] >= 5, `each answer to "What lies behind it" has at least ${behind[0][1]} (${behind[0][0]})`);
 check(ideas[0][1] >= 3, `each shared idea has at least ${ideas[0][1]} (${ideas[0][0]})`);
+// The card's "Open its story" (v0.104.0): each legend, story, step and item exists.
+const bigCode = await (await rolldown({ input: path.join(ROOT, 'src/layers/legends-stories.ts'), platform: 'neutral', logLevel: 'silent' })).generate({ format: 'esm' });
+const { LEGEND_STORIES } = await import(`data:text/javascript;base64,${Buffer.from(bigCode.output[0].code).toString('base64')}`);
+const astray = [...LEGEND_STORIES].filter(([id, b]) => !all.some((l) => l.id === id) || !(J(`scripts/data/myths/${b.story}.json`).steps[b.step]?.places ?? []).some((p) => p.id === b.item));
+check(!astray.length, `${LEGEND_STORIES.size} stories of the map open the big story that tells them${astray.length ? `, but not ${astray.map(([id, b]) => `${id} (${b.story} ${b.step} ${b.item})`).join(', ')}` : ''}`);
 const known = (list) => new Set(list.map((c) => c.value));
 const K = known(G.LEGEND_KINDS), B = known(G.LEGEND_BEHIND), M = known(G.LEGEND_MOTIFS);
 const strange = all.filter((l) => !K.has(l.k) || !B.has(l.b) || l.m.some((m) => !M.has(m)) || (l.s && !G.SURE[l.s]));

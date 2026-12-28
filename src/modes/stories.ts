@@ -188,10 +188,10 @@ export interface CollectionItem extends Omit<Item, 'first'> {
 }
 
 /** The collections of stories. */
-export type StoryKind = 'wars' | 'eras' | 'food' | 'structures' | 'living' | 'society' | 'people' | 'life' | 'games' | 'sports' | 'breeds' | 'journeys' | 'beliefs' | 'writing' | 'plagues' | 'disasters' | 'music' | 'books' | 'art' | 'inventions' | 'heritage' | 'space' | 'lives';
+export type StoryKind = 'wars' | 'eras' | 'food' | 'structures' | 'living' | 'society' | 'myths' | 'people' | 'life' | 'games' | 'sports' | 'breeds' | 'journeys' | 'beliefs' | 'writing' | 'plagues' | 'disasters' | 'music' | 'books' | 'art' | 'inventions' | 'heritage' | 'space' | 'lives';
 /** A collection's icon and name (for lists outside Time travel, such as the travel guide's History here). */
 export const storyKind = (k: StoryKind) => ({ icon: KINDS[k].icon, name: KINDS[k].name });
-export const STORY_KINDS: StoryKind[] = ['wars', 'eras', 'food', 'structures', 'living', 'society', 'people', 'life', 'games', 'sports', 'breeds', 'journeys', 'beliefs', 'writing', 'plagues', 'disasters', 'music', 'books', 'art', 'inventions', 'heritage', 'space', 'lives'];
+export const STORY_KINDS: StoryKind[] = ['wars', 'eras', 'food', 'structures', 'living', 'society', 'myths', 'people', 'life', 'games', 'sports', 'breeds', 'journeys', 'beliefs', 'writing', 'plagues', 'disasters', 'music', 'books', 'art', 'inventions', 'heritage', 'space', 'lives'];
 /** The collections, with the add-ons' Custom stories (v0.58.0): not in STORY_KINDS, its stories come from a StorySource. */
 export type CollectionKind = StoryKind | 'addons';
 /** `paleo`: its old steps are drawn on the continents of their age. `worlds`: its steps may happen on another world. */
@@ -202,6 +202,7 @@ const KINDS: Record<CollectionKind, { dir: string; hash: string; icon: string; n
   structures: { dir: 'structures', hash: 'structures', icon: '🏛️', name: { en: 'Great structures', es: 'Grandes construcciones' } },
   living: { dir: 'living', hash: 'living', icon: '🏘️', name: { en: 'Homes, streets and daily life', es: 'Casas, calles y vida diaria' } },
   society: { dir: 'society', hash: 'society', icon: '🤝', name: { en: 'Customs and society', es: 'Costumbres y sociedad' } },
+  myths: { dir: 'myths', hash: 'myths', icon: '🐉', name: { en: 'Myths and legends', es: 'Mitos y leyendas' } },
   people: { dir: 'people', hash: 'people', icon: '🏺', name: { en: 'Peoples and civilizations', es: 'Pueblos y civilizaciones' } },
   life: { dir: 'life', hash: 'life', icon: '🦕', name: { en: 'Life through time', es: 'La vida en el tiempo' }, paleo: true },
   games: { dir: 'games', hash: 'games', icon: '🏅', name: { en: 'Games of the world', es: 'Juegos del mundo' } },
@@ -588,6 +589,12 @@ export class StoryMode {
         return b;
       };
       wrap.append(h('div', { class: 'chip-row' }, link('', '🤝', L('Customs of the world today', 'Las costumbres del mundo hoy')), link('past', '⏳', L('Customs of the past', 'Costumbres del pasado')), link('me', '🧭', L('What’s normal to me', 'Lo que es normal para mí'))));
+    }
+    // Myths and legends (v0.104.0): the map of single myths, legends and sacred stories (v0.103.0).
+    if (this.kind === 'myths') {
+      const b = h('button', { type: 'button', class: 'pill story-browse-all', 'data-filter': 'legends' }, `🐉 ${L('Myths and legends on the map', 'Mitos y leyendas en el mapa')}`);
+      b.addEventListener('click', () => { this.shell.sheet.close(); void this.app.activate('legends'); });
+      wrap.append(h('div', { class: 'chip-row' }, b));
     }
     // Animals we tamed and bred (v0.77.0; horses and pack animals v0.78.0; farm animals v0.79.0; pets v0.80.0): the breeds
     // where each took shape, and the stories' places, on the map.
@@ -1735,11 +1742,11 @@ export class StoryMode {
     this.measureBar();
   }
 
-  /** Flies to something of the story by its English name, an item or a battle of this step, and opens its card. */
+  /** Flies to something of the story, an item (by its English name or its id) or a battle of this step, and opens its card. */
   showNamed(name: string) {
     const c = this.c, st = c?.steps[this.step];
     if (!c || !st) return;
-    const it = c.items?.find((x) => x.name.en === name);
+    const it = c.items?.find((x) => x.name.en === name || x.id === name);
     if (it) { this.focusItem(it); return; }
     const b = st.battles?.find((x) => x.name.en === name);
     if (!b) return;

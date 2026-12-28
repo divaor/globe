@@ -1,0 +1,1049 @@
+{
+  "id": "tricksters",
+  "name": { "en": "Tricksters", "es": "Embaucadores" },
+  "icon": "🦊",
+  "era": "contemporary",
+  "region": { "en": "The whole world", "es": "Todo el mundo" },
+  "start": "-1750",
+  "end": "2026",
+  "summary": { "en": "Fox, spider, raven, hare, mullah and monkey: how small, hungry liars made people laugh and think, crossed oceans with the enslaved, were mistaken for the Devil, and why some of them are holy to people today.", "es": "Zorro, araña, cuervo, liebre, mulá y mono: cómo unos mentirosos pequeños y hambrientos hicieron reír y pensar, cruzaron océanos con los esclavizados, fueron tomados por el diablo, y por qué algunos son sagrados hoy." },
+  "camera": { "lon": 10, "lat": 25, "zoom": 1.1 },
+  "sides": [
+    {
+      "id": "nasreddin",
+      "name": { "en": "The seven countries that listed Nasreddin's stories with UNESCO (2022)", "es": "Los siete países que inscribieron los cuentos de Nasreddín en la UNESCO (2022)" },
+      "color": "#d4a017"
+    },
+    {
+      "id": "anansi",
+      "name": { "en": "Some of the lands where the spider's tales are told", "es": "Algunas tierras donde se cuentan los cuentos de la araña" },
+      "color": "#c0392b"
+    },
+    { "id": "hare", "name": { "en": "How the hare crossed the Atlantic", "es": "Cómo cruzó la liebre el Atlántico" }, "color": "#7d6608" }
+  ],
+  "steps": [
+    {
+      "date": "-1750",
+      "title": { "en": "Enki whispers to a wall", "es": "Enki le susurra a una pared" },
+      "text": { "en": "A trickster wins by wit where he can't win by force. One of the oldest we know is a great god, Enki of Eridu, who kept his oath to the other gods and broke it in the same breath.", "es": "Un embaucador gana con ingenio donde no puede ganar por la fuerza. Uno de los más antiguos que conocemos es un gran dios, Enki de Eridu, que cumplió su juramento a los otros dioses y lo rompió con el mismo aliento." },
+      "details": { "en": "He is hungry, funny and hard to kill. He lies, steals, dresses up as somebody else, falls into his own traps, and in passing gives people fire, light, food or stories. Tellers on every continent have someone like him, a fox, a spider, a raven, a hare, a mullah, a monkey. 'Trickster' is a scholar's word, not theirs, and it throws together very different company: some are jokes, some are ancestors, and some are holy beings whom people pray to today. This story keeps them apart where they should be kept apart. Many of the tales came to paper through missionaries, soldiers and collectors, who chose, cleaned up and sometimes misunderstood. So at every stop we ask who told it, who wrote it down, and what the tellers themselves say about it. In Mesopotamia the answer to the second question is easy: schoolboys, on clay.", "es": "Tiene hambre, hace reír y cuesta matarlo. Miente, roba, se disfraza de otro, cae en sus propias trampas y, de paso, le da a la gente el fuego, la luz, la comida o los cuentos. En todos los continentes los narradores tienen a alguien así: un zorro, una araña, un cuervo, una liebre, un mulá, un mono. «Embaucador», o trickster, es palabra de estudiosos, no de ellos, y junta a gente muy distinta: unos son chistes, otros antepasados, y otros seres sagrados a quienes hoy se reza. Esta historia los separa donde hay que separarlos. Muchos relatos llegaron al papel por misioneros, soldados y recopiladores, que elegían, limpiaban y a veces entendían mal. Por eso en cada parada preguntamos quién lo contó, quién lo escribió y qué dicen los propios narradores. En Mesopotamia la segunda respuesta es fácil: niños de escuela, sobre barro." },
+      "camera": { "lon": 38.5, "lat": 30, "zoom": 4.4 },
+      "places": [
+        {
+          "id": "inanna-and-enki",
+          "name": { "en": "Enki drinks and gives it all away", "es": "Enki bebe y lo regala todo" },
+          "icon": "🍺",
+          "date": "-1750",
+          "at": [45.233, 32.127],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Nippur, Iraq", "es": "Nippur, Irak" },
+          "country": "IRQ",
+          "text": { "en": "The clever god is outwitted: Inanna gets him drunk, and he hands her the powers of civilisation one by one. Kingship, justice, music and carpentry are on the list, and so is deceit.", "es": "El dios astuto cae en la trampa: Inanna lo emborracha y él le entrega uno por uno los poderes de la civilización. Están la realeza, la justicia, la música, la carpintería y también el engaño." },
+          "details": { "en": "When the beer wears off he looks round his house and asks his servant where everything has gone. You gave it to your daughter, says the servant, again and again. Enki sends monsters after her boat at one stop after another, but she reaches her city, Uruk, with the whole cargo. The Sumerian poem is known from tablets of about 1750 BC, copied by pupils in Nippur. It was perhaps told to explain why Uruk had grown greater than old Eridu. The list is startlingly honest: the arts of city life arrive in the same boat as lies and the plundering of towns.", "es": "Cuando se le pasa la cerveza, mira su casa y pregunta a su sirviente adónde fue todo. Se lo diste a tu hija, contesta el sirviente, una y otra vez. Enki manda monstruos tras el barco de ella en una parada tras otra, pero Inanna llega a su ciudad, Uruk, con toda la carga. El poema sumerio se conoce por tablillas de hacia 1750 a. C., copiadas por alumnos en Nippur. Quizá se contaba para explicar por qué Uruk había crecido más que la vieja Eridu. La lista es de una honestidad sorprendente: las artes de la ciudad llegan en el mismo barco que la mentira y el saqueo de pueblos." },
+          "wiki": { "en": "Enki", "es": "Enki" }
+        },
+        {
+          "id": "atrahasis-tablets",
+          "name": { "en": "The secret told to a reed wall", "es": "El secreto contado a una pared de cañas" },
+          "icon": "📜",
+          "date": "-1635",
+          "at": [44.2522, 33.0592],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Probably Sippar, Iraq", "es": "Probablemente Sippar, Irak" },
+          "country": "IRQ",
+          "text": { "en": "The gods swore not to warn anyone of the flood. So Enki spoke to the wall of a reed house, and the man behind it, Atrahasis, heard every word and built a boat.", "es": "Los dioses juraron no avisar a nadie del diluvio. Así que Enki le habló a la pared de una casa de cañas, y el hombre que estaba detrás, Atrahasis, oyó todo y construyó un barco." },
+          "wiki": { "en": "Atra-Hasis", "es": "Atrahasis" }
+        },
+        {
+          "id": "isis-tricks-set",
+          "name": { "en": "Isis and the honest answer", "es": "Isis y la respuesta honesta" },
+          "icon": "⚖️",
+          "date": "-1145",
+          "at": [32.6014, 25.7286],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Deir el-Medina, Egypt (papyrus in Dublin)", "es": "Deir el-Medina, Egipto (papiro en Dublín)" },
+          "country": "EGY",
+          "text": { "en": "A stranger, she says, wants to take my son's cattle. Outrageous, says Set, who is trying to take the throne from her son Horus. The pretty young widow turns into a bird: you have judged yourself.", "es": "Un extraño, dice ella, quiere quitarle el ganado a mi hijo. ¡Qué vergüenza!, dice Set, que quiere quitarle el trono al hijo de ella, Horus. La bella viuda se vuelve ave: te has condenado tú mismo." },
+          "details": { "en": "The gods had barred Isis from the island where the court was sitting, so she came as an old woman and bribed the ferryman with a gold ring. The papyrus that tells it belonged to a family of scribes in the village of the men who cut the royal tombs, and it was probably read aloud for laughs. Its gods bicker, sulk and cheat like neighbours in a lawsuit. The same people prayed to them with all their heart. Laughing and praying were not opposites, and we will meet that again.", "es": "Los dioses habían prohibido a Isis entrar en la isla del tribunal, así que llegó como anciana y sobornó al barquero con un anillo de oro. El papiro que lo cuenta era de una familia de escribas de la aldea de quienes excavaban las tumbas reales, y es probable que se leyera en voz alta para reír. Sus dioses discuten, se enojan y hacen trampa como vecinos en un pleito. La misma gente les rezaba de todo corazón. Reír y rezar no eran cosas opuestas, y eso lo volveremos a encontrar." },
+          "wiki": { "en": "The Contendings of Horus and Seth", "es": "" },
+          "whs": 87
+        }
+      ]
+    },
+    {
+      "date": "-520",
+      "title": { "en": "A thief on his first day", "es": "Ladrón desde el primer día" },
+      "text": { "en": "Born at dawn, a musician by noon, a cattle thief by night: baby Hermes needed one day to become the Greek god of roads, messengers, traders and thieves. His father could only laugh.", "es": "Nació al amanecer, al mediodía era músico y de noche robaba vacas: al bebé Hermes le bastó un día para ser el dios griego de los caminos, los mensajeros, los comerciantes y los ladrones. Su padre solo pudo reír." },
+      "details": { "en": "Greece had tricksters to spare. There was Prometheus, who cheated Zeus at the first sacrifice and stole fire for mankind, and paid with his liver. There was Odysseus, whose grandfather Autolycus had learned stealing and slippery oaths from Hermes himself. Hermes is the happy one. He is caught, lies with a straight face, wriggles in his nappies and then buys his way out with a gift nobody had seen before, the lyre. Trade, the Greeks saw, is not so far from theft: in both, something passes from hand to hand and one of the two may feel cheated. The same god led travellers over borders and the dead down to the underworld. Lewis Hyde, who wrote a well-known book on tricksters, noticed that they all live there, at the door, the crossroads and the market, where the rules of two places meet.", "es": "A Grecia le sobraban embaucadores. Estaba Prometeo, que engañó a Zeus en el primer sacrificio, robó el fuego para la gente y lo pagó con el hígado. Estaba Odiseo, cuyo abuelo Autólico había aprendido del propio Hermes a robar y a jurar con trampa. Hermes es el alegre. Lo atrapan, miente sin pestañear, se retuerce en los pañales y luego compra su perdón con un regalo que nadie había visto: la lira. El comercio, veían los griegos, no está tan lejos del robo: en los dos algo pasa de mano en mano, y uno de los dos puede sentirse engañado. El mismo dios guiaba a los viajeros por las fronteras y a los muertos hacia el otro mundo. Lewis Hyde, autor de un libro conocido sobre los embaucadores, notó que todos viven ahí, en la puerta, el cruce de caminos y el mercado, donde se juntan las reglas de dos lugares." },
+      "camera": { "lon": 18, "lat": 39.5, "zoom": 6 },
+      "places": [
+        {
+          "id": "hymn-to-hermes",
+          "name": { "en": "The Hymn to Hermes", "es": "El himno a Hermes" },
+          "icon": "🐢",
+          "date": "-520",
+          "at": [22.3955, 37.94],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Mount Kyllini, Greece", "es": "Monte Cilene, Grecia" },
+          "country": "GRC",
+          "text": { "en": "In a cave on this mountain the newborn made a lyre from a tortoise, then drove off fifty of Apollo's cows, walking them backwards so that their tracks seemed to lead into the field.", "es": "En una cueva de este monte, el recién nacido hizo una lira con una tortuga y luego se llevó cincuenta vacas de Apolo, caminando hacia atrás para que las huellas parecieran entrar al prado." },
+          "details": { "en": "He tied brushwood to his own feet, roasted two cows, didn't eat although the smell was torture, and slipped home through the keyhole. 'I was born yesterday,' he told Apollo, 'and my feet are tender.' Zeus roared with laughter and ordered him to show where the herd was. The hymn, sung perhaps at a festival, is the longest joke we have from early Greece, and it is also a prayer: it ends by greeting the god and promising to remember him in another song.", "es": "Se ató ramas a los pies, asó dos vacas, no comió aunque el olor era un tormento y entró a casa por el ojo de la cerradura. «Nací ayer», le dijo a Apolo, «y tengo los pies tiernos». Zeus soltó una carcajada y le ordenó mostrar dónde estaba el ganado. El himno, que quizá se cantaba en una fiesta, es el chiste más largo que nos queda de la Grecia antigua, y también es una oración: termina saludando al dios y prometiendo recordarlo en otro canto." },
+          "quote": {
+            "text": "ἠῷος γεγονὼς μέσῳ ἤματι ἐγκιθάριζεν, ἑσπέριος βοῦς κλέψεν ἑκηβόλου Ἀπόλλωνος",
+            "lang": "grc",
+            "latin": "ēōios gegonōs mesōi ēmati enkitharizen, hesperios bous klepsen hekēbolou Apollōnos",
+            "means": { "en": "Born at dawn, at midday he played the lyre, and in the evening he stole the cattle of far-shooting Apollo", "es": "Nacido al alba, al mediodía tocaba la lira, y al anochecer robó las vacas de Apolo, el que hiere de lejos" },
+            "from": { "en": "Homeric Hymn to Hermes, 17-18", "es": "Himno homérico a Hermes, 17-18" },
+            "free": true
+          },
+          "wiki": { "en": "Homeric Hymns", "es": "Himnos homéricos" }
+        },
+        {
+          "id": "hydria-baby-hermes",
+          "name": { "en": "The innocent in the cradle", "es": "El inocente en la cuna" },
+          "icon": "🐄",
+          "date": "-525",
+          "at": [12.1, 42.0],
+          "cat": "art",
+          "type": "work",
+          "place": { "en": "Cerveteri, Italy (now in the Louvre)", "es": "Cerveteri, Italia (hoy en el Louvre)" },
+          "country": "ITA",
+          "text": { "en": "On this bright water jar the grown-ups argue over a baby wrapped in a blanket. The stolen cows stand behind him in the cave. The potter was a Greek working for Etruscan buyers in Italy.", "es": "En este jarro de agua de colores vivos, los adultos discuten junto a un bebé envuelto en una manta. Las vacas robadas están detrás, en la cueva. El alfarero era un griego que trabajaba para etruscos." },
+          "wiki": { "en": "Caeretan hydria", "es": "Hidria ceretana" }
+        },
+        {
+          "id": "herms-of-athens",
+          "name": { "en": "The night the herms lost their faces", "es": "La noche en que los hermes perdieron la cara" },
+          "icon": "🗿",
+          "date": "-415",
+          "at": [23.7228, 37.9762],
+          "cat": "sacred",
+          "type": "event",
+          "place": { "en": "Agora of Athens, Greece", "es": "Ágora de Atenas, Grecia" },
+          "country": "GRC",
+          "text": { "en": "Stone posts with the head of Hermes, and his private parts, guarded Athenian doors. One night in 415 BC, just before a great fleet sailed, someone smashed them all over the city. Nobody laughed.", "es": "Unos postes de piedra con la cabeza de Hermes, y sus genitales, cuidaban las puertas de Atenas. Una noche de 415 a. C., antes de zarpar una gran flota, alguien los rompió por toda la ciudad. Nadie se rió." },
+          "details": { "en": "Was it a drunken prank or a plot against democracy? Men informed on one another, some were put to death, and the general Alcibiades, accused of mocking holy rites, went over to the enemy. The fleet was lost in Sicily two years later. People had insulted the god of journeys on the eve of a journey. A joker god is still a god, and a city may enjoy hymns about his thefts and be terrified when his image is touched.", "es": "¿Fue una broma de borrachos o un complot contra la democracia? Unos denunciaron a otros, hubo ejecuciones, y el general Alcibíades, acusado de burlarse de ritos sagrados, se pasó al enemigo. La flota se perdió en Sicilia dos años después. Habían insultado al dios de los viajes la víspera de un viaje. Un dios bromista no deja de ser un dios, y una ciudad puede disfrutar himnos sobre sus robos y aterrarse cuando alguien toca su imagen." },
+          "wiki": { "en": "Herm (sculpture)", "es": "Herma" }
+        }
+      ]
+    },
+    {
+      "date": "1000",
+      "title": { "en": "Loki at everybody's table", "es": "Loki en la mesa de todos" },
+      "text": { "en": "Loki finds the gods their treasures and brings them their ruin. He can be a fly, a salmon, a mare who bears a foal. No sign of worship has been found, yet people carved his face, lips sewn shut.", "es": "Loki les consigue a los dioses sus tesoros y les trae la ruina. Puede ser mosca, salmón o una yegua que pare un potro. No hay huella de que le rindieran culto, pero la gente talló su cara, con los labios cosidos." },
+      "details": { "en": "Almost all we know of Loki was written down in Iceland in the 1200s, some two centuries after the island became Christian. That is a problem for anyone who wants to know what pagans thought of him. The learned chief Snorri Sturluson, who gathered the tales in about 1220 as a handbook for poets, calls him handsome, evil and very sly. Was he always so bad, or did he pick up some of the Devil's habits from the priests? The earlier stones and poems help a little. They show him in trouble, and show him bound, but a stone cannot tell us whether people hissed or laughed. What the tales agree on is his place: he is not quite one of the gods, a giant's son who mixed blood with Odin and sits at their table. They need him, and they never forget that he is a guest.", "es": "Casi todo lo que sabemos de Loki se escribió en Islandia en el siglo XIII, unos dos siglos después de que la isla se hiciera cristiana. Es un problema para quien quiera saber qué pensaban de él los paganos. El sabio jefe Snorri Sturluson, que reunió los relatos hacia 1220 como manual para poetas, lo llama hermoso, malvado y muy astuto. ¿Fue siempre tan malo o tomó de los curas algunas mañas del diablo? Las piedras y poemas anteriores ayudan un poco. Lo muestran en apuros y lo muestran atado, pero una piedra no nos dice si la gente silbaba o se reía. En lo que coinciden los relatos es en su lugar: no es del todo uno de los dioses, sino hijo de un gigante que mezcló su sangre con Odín y se sienta a su mesa. Lo necesitan, y nunca olvidan que es un invitado." },
+      "camera": { "lon": -4, "lat": 60.5, "zoom": 4.3 },
+      "places": [
+        {
+          "id": "gosforth-cross",
+          "name": { "en": "Bound beneath the serpent", "es": "Atado bajo la serpiente" },
+          "icon": "✝️",
+          "date": "940",
+          "at": [-3.4331, 54.4198],
+          "cat": "art",
+          "type": "work",
+          "place": { "en": "Gosforth, Cumbria, England", "es": "Gosforth, Cumbria, Inglaterra" },
+          "country": "GBR",
+          "text": { "en": "On a Christian cross over four metres tall, a woman holds a bowl over a bound man to catch a snake's venom. It must be Sigyn and Loki, told here three centuries before Iceland wrote it down.", "es": "En una cruz cristiana de más de cuatro metros, una mujer sostiene un cuenco sobre un hombre atado para recoger el veneno de una serpiente. Deben de ser Sigyn y Loki, tres siglos antes de que Islandia lo escribiera." },
+          "details": { "en": "When the bowl is full she has to turn away and empty it; the venom drips on his face, and his writhing makes the earth quake. On another side of the same shaft is Christ crucified. Were the Norse settlers of Cumbria comparing the end of their old world with the beginning of the new one, or simply carving the best stories they had? The cross still stands in the churchyard, in the rain. A copy stands at Aspatria, further north.", "es": "Cuando el cuenco se llena, ella tiene que apartarse a vaciarlo; el veneno le gotea a él en la cara, y sus sacudidas hacen temblar la tierra. En otra cara del mismo fuste está Cristo crucificado. ¿Comparaban los colonos nórdicos de Cumbria el fin de su viejo mundo con el comienzo del nuevo, o tallaban simplemente sus mejores historias? La cruz sigue en pie en el cementerio de la iglesia, bajo la lluvia. Más al norte, en Aspatria, hay una copia." },
+          "wiki": { "en": "Gosforth Cross", "es": "" }
+        },
+        {
+          "id": "snaptun-stone",
+          "name": { "en": "The lips sewn shut", "es": "Los labios cosidos" },
+          "icon": "🔥",
+          "date": "1000",
+          "at": [10.05, 55.82],
+          "cat": "art",
+          "type": "work",
+          "place": { "en": "Snaptun, Denmark", "es": "Snaptun, Dinamarca" },
+          "country": "DNK",
+          "text": { "en": "A soapstone for shielding the bellows of a forge, found on a beach in 1950. The face on it has a curled moustache and scars across the lips: Loki, whose mouth the dwarfs stitched up after a bet.", "es": "Una piedra para proteger el fuelle de una fragua, hallada en una playa en 1950. La cara tiene bigote rizado y cicatrices en los labios: Loki, a quien los enanos le cosieron la boca por una apuesta." },
+          "wiki": { "en": "Snaptun Stone", "es": "" }
+        },
+        {
+          "id": "lokasenna",
+          "name": { "en": "Loki tells the truth", "es": "Loki dice la verdad" },
+          "icon": "📖",
+          "date": "1270",
+          "at": [-21.9396, 64.1412],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Reykjavík, Iceland", "es": "Reikiavik, Islandia" },
+          "country": "ISL",
+          "text": { "en": "In a poem in the Codex Regius, Loki walks into a feast to which he is not welcome and insults every god in turn: coward, adulterer, traitor. The trouble is that much of it is true.", "es": "En un poema del Codex Regius, Loki entra a un banquete donde no es bienvenido e insulta a cada dios por turno: cobarde, adúltero, traidor. El problema es que mucho de eso es cierto." },
+          "details": { "en": "The small, plain book was copied about 1270 and holds most of the old poems on gods and heroes that we have. An Icelandic bishop sent it to the king of Denmark in the 1600s, and in 1971 it came home on a warship; thousands stood on the quay in Reykjavík to meet it. Scholars disagree about the poem. Some read it as a Christian's mockery of dead gods, others as an old kind of game that only people sure of their gods could play. Either way, only Thor can shut him up, by threatening to break every bone in his body.", "es": "El libro, pequeño y sencillo, se copió hacia 1270 y contiene la mayoría de los poemas antiguos sobre dioses y héroes que tenemos. Un obispo islandés lo mandó al rey de Dinamarca en el siglo XVII, y en 1971 volvió en un barco de guerra; miles de personas lo esperaban en el muelle de Reikiavik. Los estudiosos no se ponen de acuerdo sobre el poema. Unos lo leen como la burla de un cristiano a dioses muertos; otros, como un juego antiguo que solo podía jugar gente segura de sus dioses. En todo caso, solo Thor logra callarlo, con la amenaza de romperle todos los huesos." },
+          "wiki": { "en": "Lokasenna", "es": "Lokasenna" }
+        }
+      ]
+    },
+    {
+      "date": "1175",
+      "title": { "en": "Two kinds of fox", "es": "Dos clases de zorro" },
+      "text": { "en": "In France the fox was a crooked baron who made his name the word for his kind. In Japan he was more often she: a wife who vanishes when the dog barks, or the white messenger of a god.", "es": "En Francia, el zorro fue un barón tramposo que le dio su nombre a toda la especie. En Japón era más bien ella: una esposa que desaparece cuando ladra el perro, o la mensajera blanca de un dios." },
+      "details": { "en": "Foxes live at the edge of the village, come at dusk and are hard to catch, so it is no wonder that peoples who never met made them clever. But they made them clever in different ways. Europe's Reynard talks like a lawyer. The poems about him laugh at lords, monks and judges, and the audience was partly those same people. Japan's kitsune, whose oldest cousins are in Chinese books, changes shape, and what is at stake is love, or madness, or the rice harvest. Shinto shrines to Inari, of which there are thousands, have pairs of stone foxes at the gate. Worshippers are careful to say that the fox is not the deity but the deity's messenger. To them it belongs to a living faith, and only the tales told at the fireside, of foxes who turn leaves into money, are there for the fun of it.", "es": "Los zorros viven al borde de la aldea, llegan al anochecer y cuesta atraparlos, así que no es raro que pueblos que nunca se conocieron los hicieran astutos. Pero los hicieron astutos de distinta manera. El Renart de Europa habla como un abogado. Sus poemas se ríen de señores, monjes y jueces, y parte del público eran ellos mismos. El kitsune de Japón, cuyos primos más antiguos están en libros chinos, cambia de forma, y lo que está en juego es el amor, la locura o la cosecha de arroz. Los santuarios sintoístas de Inari, que son miles, tienen parejas de zorros de piedra en la entrada. Los fieles aclaran que el zorro no es la deidad, sino su mensajero. Para ellos es parte de una fe viva, y solo los cuentos junto al fuego, de zorros que convierten hojas en dinero, están ahí para divertirse." },
+      "camera": { "lon": 80, "lat": 52, "zoom": 1.2 },
+      "places": [
+        {
+          "id": "fox-wife",
+          "name": { "en": "Come and sleep", "es": "Ven a dormir" },
+          "icon": "🦊",
+          "date": "822",
+          "at": [135.7843, 34.6683],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Yakushi-ji temple, Nara, Japan", "es": "Templo Yakushi-ji, Nara, Japón" },
+          "country": "JPN",
+          "text": { "en": "The monk Kyōkai tells of a man whose wife turned out to be a fox. He went on loving her: come and sleep, he said, 'kitsu ne', and so, says the tale, foxes got their name, kitsune.", "es": "El monje Kyōkai cuenta de un hombre cuya esposa resultó ser una zorra. Él la siguió queriendo: ven a dormir, le decía, «kitsu ne», y así, dice el relato, los zorros recibieron su nombre, kitsune." },
+          "details": { "en": "The puppy of the house had known from the start, and one day it frightened her into her true shape. They had a son, who was very strong, ran like a bird and founded a family. It is the oldest fox-wife story in Japanese books, put together about 822 in the Nihon ryōiki, a collection of Buddhist wonders. The pun is a joke rather than history; nobody is sure where the word comes from. In later plays the fox mother leaves a poem on the paper door, holding the brush in her teeth.", "es": "El cachorro de la casa lo supo desde el principio, y un día la asustó tanto que ella tomó su verdadera forma. Tenían un hijo, muy fuerte, que corría como un pájaro y fundó una familia. Es el relato de esposa zorra más antiguo de los libros japoneses, recogido hacia 822 en el Nihon ryōiki, una colección de prodigios budistas. El juego de palabras es un chiste más que historia; nadie está seguro de dónde viene la palabra. En obras de teatro posteriores, la madre zorra deja un poema en la puerta de papel, con el pincel entre los dientes." },
+          "wiki": { "en": "Kitsune", "es": "Kitsune" },
+          "whs": 870
+        },
+        {
+          "id": "fushimi-inari",
+          "name": { "en": "The messengers of Inari", "es": "Los mensajeros de Inari" },
+          "icon": "⛩️",
+          "date": "711",
+          "at": [135.7727, 34.9671],
+          "cat": "sacred",
+          "type": "place",
+          "place": { "en": "Fushimi Inari Taisha, Kyoto, Japan", "es": "Fushimi Inari Taisha, Kioto, Japón" },
+          "country": "JPN",
+          "text": { "en": "By tradition the shrine was founded in 711. Its stone foxes hold a key, a jewel, a scroll or a sheaf of rice, and worshippers bring fried tofu, said to be the foxes' favourite food.", "es": "Según la tradición, el santuario se fundó en 711. Sus zorros de piedra llevan una llave, una joya, un rollo o una gavilla de arroz, y los fieles traen tofu frito, que dicen que es su comida favorita." },
+          "wiki": { "en": "Fushimi Inari-taisha", "es": "Fushimi Inari-taisha" }
+        },
+        {
+          "id": "killing-stone",
+          "name": { "en": "The Killing Stone splits", "es": "La Piedra Asesina se parte" },
+          "icon": "🪨",
+          "date": "2022",
+          "at": [140.0003, 37.1008],
+          "cat": "earth",
+          "type": "place",
+          "place": { "en": "Nasu, Tochigi, Japan", "es": "Nasu, Tochigi, Japón" },
+          "country": "JPN",
+          "text": { "en": "Lady Tamamo, beloved of an emperor, was really a nine-tailed fox; hunted down, she became this stone, which kills all who come near. In March 2022 it was found broken in two.", "es": "La dama Tamamo, amada por un emperador, era en realidad un zorro de nueve colas; al darle caza se volvió esta piedra, que mata a quien se acerca. En marzo de 2022 apareció partida en dos." },
+          "details": { "en": "The tale is known from the Middle Ages, as a picture scroll and a Noh play. The killing part is true: gases rise here from the hot ground, and when the poet Bashō came in 1689 he saw bees and butterflies lying so thick that the sand was hidden. As for 2022, local people said that cracks had been seen for years and that rainwater had probably frozen inside. That did not stop newspapers all over the world from announcing that a demon was loose. Priests held a ceremony at the stone, to be on the safe side.", "es": "El relato se conoce desde la Edad Media, en un rollo pintado y una obra de teatro noh. Lo de matar es cierto: del suelo caliente salen gases, y cuando el poeta Bashō vino en 1689 vio tantas abejas y mariposas muertas que no se veía la arena. En cuanto a 2022, la gente del lugar dijo que las grietas se veían desde hacía años y que quizá se había congelado dentro el agua de lluvia. Eso no impidió que diarios de todo el mundo anunciaran que un demonio andaba suelto. Unos sacerdotes hicieron una ceremonia junto a la piedra, por si acaso." },
+          "wiki": { "en": "Sessho-seki", "es": "Sessho-seki" }
+        },
+        {
+          "id": "roman-de-renart",
+          "name": { "en": "The Romance of Renart", "es": "El Roman de Renart" },
+          "icon": "🐓",
+          "date": "1175",
+          "at": [2.3522, 48.8566],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Northern France", "es": "Norte de Francia" },
+          "country": "FRA",
+          "text": { "en": "French for a fox used to be goupil. Then, from about 1175, a string of comic poems told of one named Renart, who cheats the wolf, the bear and the king, and now every French fox is a renard.", "es": "Antes, en francés, el zorro se llamaba goupil. Luego, desde hacia 1175, una serie de poemas cómicos habló de uno llamado Renart, que engaña al lobo, al oso y al rey, y hoy todo zorro francés es un renard." },
+          "wiki": { "en": "Reynard the Fox", "es": "Roman de Renart" }
+        },
+        {
+          "id": "reynard-ghent",
+          "name": { "en": "Reynard in Flanders", "es": "Reynaert en Flandes" },
+          "icon": "🦊",
+          "date": "1250",
+          "at": [3.725, 51.0536],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Around Ghent, Belgium", "es": "Cerca de Gante, Bélgica" },
+          "country": "BEL",
+          "text": { "en": "The best of the fox poems is in Dutch, by a certain Willem. Called to court for his crimes, Reynaert talks his way off the gallows with a tale of treasure, using nothing but the king's greed.", "es": "El mejor de los poemas del zorro está en neerlandés y es de un tal Willem. Citado al tribunal por sus crímenes, Reynaert se libra de la horca con un cuento de un tesoro, sin más arma que la codicia del rey." },
+          "details": { "en": "Printers carried him everywhere: William Caxton put him into English in 1481, and Goethe into German hexameters in 1794, thinking of the French Revolution. A story about outwitting the powerful can also be turned on the weak. In the late 1930s a Dutch-speaking Nazi, Robert van Genechten, wrote a sequel in which the Jews are strange beasts who ruin the animals' land, and in 1943, under the occupation, it became a cartoon film. Belgian and Dutch readers have since taken the old fox back; statues of him stand along a road through the villages that the poem names.", "es": "Los impresores lo llevaron a todas partes: William Caxton lo pasó al inglés en 1481, y Goethe a hexámetros alemanes en 1794, pensando en la Revolución francesa. Un cuento de burlar a los poderosos también puede volverse contra los débiles. A fines de los años treinta, un nazi de lengua neerlandesa, Robert van Genechten, escribió una continuación en que los judíos son bestias extrañas que arruinan la tierra de los animales, y en 1943, bajo la ocupación, se hizo de ella una película de dibujos. Los lectores belgas y neerlandeses han recuperado al viejo zorro; hay estatuas suyas en una ruta por las aldeas que nombra el poema." },
+          "wiki": { "en": "Van den vos Reynaerde", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1480",
+      "title": { "en": "The wise fool on his donkey", "es": "El sabio tonto en su burro" },
+      "text": { "en": "From Sicily to Kazakhstan people laugh at the same little man: Nasreddin, Juha, Giufà. He is a teacher or an idiot, or both, and his jokes have crossed more borders than any army.", "es": "De Sicilia a Kazajistán la gente se ríe del mismo hombrecito: Nasreddín, Yuha, Giufà. Es maestro o idiota, o las dos cosas, y sus chistes han cruzado más fronteras que cualquier ejército." },
+      "details": { "en": "Here we can watch jokes migrate. Arabic books told anecdotes of a simpleton named Juha from the 800s on. When Turkish tellers gathered around their own Hodja Nasreddin, a preacher in a big turban, the two drew each other's stories like magnets, and by the 1800s Arab printers were putting both names on one title page. Persians call him Mulla Nasruddin, Uzbeks Afandi, Kazakhs Qozhanasyr, Bosnians Nasrudin Hodža; Jews who had been driven out of Spain told of Djohá in Istanbul and Salonica. In Sicily, once ruled by Arabs, he lost his turban and became Giufà, the village boy who takes every order at its word. Sufi teachers use the jokes too, as small lessons that work a second time when you have stopped laughing. In 2022 seven countries had them listed together by UNESCO.", "es": "Aquí podemos ver migrar los chistes. Los libros árabes contaban anécdotas de un simple llamado Yuha desde el siglo IX. Cuando los narradores turcos se juntaron en torno a su propio Hodja Nasreddín, un predicador de gran turbante, los dos se atrajeron los cuentos como imanes, y en el siglo XIX los impresores árabes ya ponían los dos nombres en una misma portada. Los persas lo llaman Mulá Nasrudín; los uzbekos, Afandi; los kazajos, Qozhanasyr; los bosnios, Nasrudin Hodža; los judíos expulsados de España contaban de Djohá en Estambul y Salónica. En Sicilia, que tuvo gobernantes árabes, perdió el turbante y fue Giufà, el muchacho de aldea que cumple toda orden al pie de la letra. Los maestros sufíes también usan los chistes, como lecciones pequeñas que funcionan otra vez cuando uno ha dejado de reír. En 2022 siete países los inscribieron juntos en la UNESCO." },
+      "camera": { "lon": 43, "lat": 40, "zoom": 2.2 },
+      "control": { "nasreddin": ["TUR", "AZE", "KAZ", "KGZ", "TJK", "TKM", "UZB"] },
+      "places": [
+        {
+          "id": "nasreddin-tomb",
+          "name": { "en": "A tomb with a lock and no walls", "es": "Una tumba con candado y sin paredes" },
+          "icon": "🔒",
+          "date": "1480",
+          "at": [31.42, 38.355],
+          "cat": "trickster",
+          "type": "place",
+          "place": { "en": "Akşehir, Turkey", "es": "Akşehir, Turquía" },
+          "country": "TUR",
+          "text": { "en": "Nasreddin's tomb has a gate with a huge padlock, and open air on the other sides. The oldest stories of him that we can date were written about 1480, two centuries after the year he is said to have died.", "es": "La tumba de Nasreddín tiene una puerta con un candado enorme, y aire libre a los demás lados. Las historias más antiguas que podemos fechar se escribieron hacia 1480, dos siglos después del año en que se dice que murió." },
+          "details": { "en": "Whether there was a real Hodja is debated; no document that scholars agree on names him. It has not mattered much. On the day of the festival in July somebody plays him on a donkey, sitting backwards: he is not facing the wrong way, he explains, the donkey is. In another tale a man in rags is ignored at a banquet, goes home, returns in a fur coat and is given the best seat. He pushes the sleeve into the soup: eat, my coat, eat; it was you they invited. You can still hear it told in Istanbul, Tehran and Tashkent, of the same man under different names.", "es": "Se discute si hubo un Hodja de verdad; ningún documento en que los estudiosos coincidan lo nombra. No ha importado mucho. En el festival de julio alguien lo representa montado en un burro, sentado al revés: no soy yo el que mira al lado equivocado, explica, es el burro. En otro cuento, a un hombre en harapos no le hacen caso en un banquete; va a casa, vuelve con abrigo de piel y le dan el mejor asiento. Mete la manga en la sopa: come, abrigo, come; el invitado eras tú. Todavía se oye en Estambul, Teherán y Taskent, del mismo hombre con distinto nombre." },
+          "wiki": { "en": "Nasreddin", "es": "Nasreddin" }
+        },
+        {
+          "id": "juha-baghdad",
+          "name": { "en": "The Book of Juha's anecdotes", "es": "El libro de las anécdotas de Yuha" },
+          "icon": "📚",
+          "date": "987",
+          "at": [44.39, 33.34],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Baghdad, Iraq", "es": "Bagdad, Irak" },
+          "country": "IRQ",
+          "text": { "en": "A Baghdad bookseller, Ibn al-Nadim, finished a catalogue of all the books in Arabic he knew in 987-988. Among them is one of Juha's funny stories, author unknown. No copy of it is left.", "es": "Un librero de Bagdad, Ibn al-Nadim, terminó en 987-988 un catálogo de todos los libros en árabe que conocía. Entre ellos hay uno de historias graciosas de Yuha, sin autor. No queda ninguna copia." },
+          "wiki": { "en": "Al-Fihrist", "es": "Kitab al-Fihrist" }
+        },
+        {
+          "id": "giufa",
+          "name": { "en": "Giufà pulls the door", "es": "Giufà y la puerta" },
+          "icon": "🚪",
+          "date": "1875",
+          "at": [13.3615, 38.1157],
+          "cat": "trickster",
+          "type": "work",
+          "place": { "en": "Palermo, Sicily, Italy", "es": "Palermo, Sicilia, Italia" },
+          "country": "ITA",
+          "text": { "en": "Pull the door behind you when you go out, says his mother. So Giufà lifts it off its hinges and drags it to church. The doctor Giuseppe Pitrè took down his tales from the people of Palermo.", "es": "Cuando salgas, tira de la puerta, le dice su madre. Así que Giufà la saca de los goznes y la arrastra a la iglesia. El médico Giuseppe Pitrè anotó sus cuentos entre la gente de Palermo." },
+          "wiki": { "en": "Giufà", "es": "" }
+        },
+        {
+          "id": "molla-nasraddin-magazine",
+          "name": { "en": "Molla Nasraddin, a magazine that bit", "es": "Molla Nasraddin, una revista que mordía" },
+          "icon": "🗞️",
+          "date": "1906",
+          "at": [44.8015, 41.6938],
+          "cat": "art",
+          "type": "work",
+          "place": { "en": "Tbilisi, Georgia", "es": "Tiflis, Georgia" },
+          "country": "GEO",
+          "text": { "en": "From 1906 the Azerbaijani writer Jalil Mammadguluzadeh let the old joker comment on the news in colour cartoons. Tsars, clerics, husbands and colonial powers all got their turn, and it was often banned.", "es": "Desde 1906, el escritor azerbaiyano Yalil Mammadguluzadeh dejó que el viejo bromista comentara las noticias en caricaturas a color. Zares, clérigos, maridos y colonizadores recibieron lo suyo, y a menudo la prohibían." },
+          "wiki": { "en": "Molla Nasraddin (magazine)", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1511",
+      "title": { "en": "Rogues who obey to the letter", "es": "Pícaros que te toman la palabra" },
+      "text": { "en": "Till Eulenspiegel does exactly what his masters say, and ruins them. Pedro Urdemales sells a pot that boils without a fire. Both are poor, both are travelling, and both crossed languages and seas.", "es": "Till Eulenspiegel hace justo lo que le mandan sus amos, y los arruina. Pedro Urdemales vende una olla que hierve sin fuego. Los dos son pobres, los dos andan de viaje y los dos cruzaron idiomas y mares." },
+      "details": { "en": "These are tricksters without any magic, for an age of wages, inns and landlords. Bake owls and monkeys, for all I care, says a master baker in a temper, and next morning there they are, on the shelf. When a servant obeys to the letter, who can punish him? In Spain the name of Pedro de Urdemalas, 'Pedro who weaves evil', was a proverb before Cervantes put him on the stage as a man of many trades who ends up an actor. In Portugal he was Pedro Malasartes, 'of the bad arts'. Settlers took him to the Americas, where he met foremen, big landowners, priests and the Devil, and cheated them all, from Texas and New Mexico to Chile and Brazil. He is greedy, and he can be cruel. People told of him on winter nights in the servants' quarters, and the listeners knew very well whose side they were on.", "es": "Son embaucadores sin magia, para una época de sueldos, posadas y patrones. Por mí, hornea búhos y monos, dice un panadero enojado, y a la mañana siguiente ahí están, en el estante. Si un sirviente obedece al pie de la letra, ¿quién puede castigarlo? En España, Pedro de Urdemalas, el que urde males, era ya un refrán antes de que Cervantes lo subiera al escenario como hombre de muchos oficios que acaba de actor. En Portugal era Pedro Malasartes, el de las malas artes. Los colonos lo llevaron a América, donde se topó con capataces, hacendados, curas y el diablo, y los engañó a todos, desde Texas y Nuevo México hasta Chile y Brasil. Es codicioso y puede ser cruel. De él se contaba en noches de invierno en los cuartos de los peones, y los que oían sabían muy bien de qué lado estaban." },
+      "camera": { "lon": -32, "lat": 8, "zoom": 1.25 },
+      "control": { "nasreddin": null },
+      "places": [
+        {
+          "id": "ulenspiegel-strasbourg",
+          "name": { "en": "The book of Till Eulenspiegel", "es": "El libro de Till Eulenspiegel" },
+          "icon": "🦉",
+          "date": "1511",
+          "at": [7.7521, 48.5734],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Strasbourg, France", "es": "Estrasburgo, Francia" },
+          "country": "FRA",
+          "text": { "en": "Johannes Grüninger printed some hundred pranks of a peasant's son from Brunswick country in 1510 or 1511, without an author's name. On the title page of 1515 he holds up an owl and a mirror.", "es": "Johannes Grüninger imprimió en 1510 o 1511 un centenar de bromas de un hijo de campesinos de la región de Brunswick, sin nombre de autor. En la portada de 1515 levanta un búho y un espejo." },
+          "details": { "en": "Owl and mirror spell his name in German, but in the Low German of his home it can also mean 'wipe my backside', which is closer to the spirit of the book. Many scholars think that Hermann Bote, a customs clerk in Brunswick, wrote it, though the proof, a pattern in the first letters of the chapters, is disputed. English, French, Dutch and Polish versions followed. French took the word espiègle, 'mischievous', from his name. In 1867 the Belgian Charles De Coster turned him into a freedom fighter against Spain, and Richard Strauss put his pranks into music in 1895.", "es": "Búho y espejo forman su nombre en alemán, pero en el bajo alemán de su tierra también puede significar «límpiame el trasero», que se acerca más al espíritu del libro. Muchos estudiosos creen que lo escribió Hermann Bote, un aduanero de Brunswick, aunque la prueba, un patrón en las primeras letras de los capítulos, se discute. Siguieron versiones en inglés, francés, neerlandés y polaco. El francés sacó de su nombre la palabra espiègle, «travieso». En 1867 el belga Charles De Coster hizo de él un luchador por la libertad contra España, y Richard Strauss puso música a sus bromas en 1895." },
+          "wiki": { "en": "Till Eulenspiegel", "es": "Till Eulenspiegel" }
+        },
+        {
+          "id": "ulenspiegel-moelln",
+          "name": { "en": "Buried standing up", "es": "Enterrado de pie" },
+          "icon": "🪦",
+          "date": "1350",
+          "at": [10.6907, 53.6269],
+          "cat": "trickster",
+          "type": "place",
+          "place": { "en": "Mölln, Germany", "es": "Mölln, Alemania" },
+          "country": "DEU",
+          "text": { "en": "The book has him die here in 1350, a plague year. A rope broke, the coffin landed on its foot, and they left him upright: he was odd in life, let him be odd in death. The town shows his gravestone.", "es": "El libro lo hace morir aquí en 1350, año de peste. Una cuerda se rompió, el ataúd cayó de pie y así lo dejaron: fue raro en vida, que lo sea en la muerte. La ciudad muestra su lápida." },
+          "wiki": { "en": "Mölln, Schleswig-Holstein", "es": "Mölln" }
+        },
+        {
+          "id": "urdemalas-cervantes",
+          "name": { "en": "Cervantes gives Pedro a play", "es": "Cervantes le da a Pedro una comedia" },
+          "icon": "🎭",
+          "date": "1615",
+          "at": [-3.7001, 40.4146],
+          "cat": "stage",
+          "type": "work",
+          "by": { "en": "Miguel de Cervantes, playwright", "es": "Miguel de Cervantes, dramaturgo" },
+          "place": { "en": "Madrid, Spain", "es": "Madrid, España" },
+          "country": "ESP",
+          "text": { "en": "In Pedro de Urdemalas, printed in 1615, the rogue has been a ship's boy, a servant and a blind man's guide. He joins some Roma travellers, then a theatre troupe, where he can be anyone at all.", "es": "En Pedro de Urdemalas, impresa en 1615, el pícaro ha sido grumete, criado y guía de ciego. Se une a unos gitanos y luego a una compañía de teatro, donde puede ser cualquiera." },
+          "wiki": { "en": "Pedro Urdemales", "es": "Pedro de Urdemalas" }
+        },
+        {
+          "id": "urdemales-chile",
+          "name": { "en": "Pedro Urdemales of Chile", "es": "Pedro Urdemales de Chile" },
+          "icon": "🍲",
+          "date": "1925",
+          "at": [-70.6483, -33.4569],
+          "cat": "trickster",
+          "type": "work",
+          "place": { "en": "Santiago, Chile", "es": "Santiago, Chile" },
+          "country": "CHL",
+          "text": { "en": "Ramón Laval printed the tales he had heard from Chilean country people: the pot that cooks by itself, the money tree, the pigs' tails stuck in a bog so that the owner will think his herd has sunk.", "es": "Ramón Laval publicó los cuentos que oyó a gente del campo chileno: la ollita que cocina sola, el árbol de la plata, las colas de chancho clavadas en un pantano para que el dueño crea que se hundió la piara." },
+          "details": { "en": "The pot is only just off the fire when a rich gentleman rides by; the tree has coins stuck on with wax. Folklorists know the same tricks from Germany, Russia, Turkey and Puerto Rico, told of other names, so Pedro is less a man than a peg on which to hang good stories. In Chile and Argentina he is often a farm hand who has not been paid. In Guatemala and Mexico he is Pedro Urdemales or Pedro de Ordimales, and some tell how he slipped into heaven, or was turned to stone at its door but keeps his eyes open.", "es": "La olla acaba de salir del fuego cuando pasa un caballero rico; el árbol tiene las monedas pegadas con cera. Los folcloristas conocen las mismas trampas en Alemania, Rusia, Turquía y Puerto Rico, con otros nombres, así que Pedro es menos un hombre que una percha donde colgar buenos cuentos. En Chile y Argentina suele ser un peón al que no le han pagado. En Guatemala y México es Pedro Urdemales o Pedro de Ordimales, y algunos cuentan que se coló en el cielo, o que lo hicieron piedra en la puerta, pero con los ojos abiertos." },
+          "wiki": { "en": "Pedro Urdemales", "es": "Pedro de Urdemalas" }
+        }
+      ]
+    },
+    {
+      "date": "1592",
+      "title": { "en": "The monkey who fought Heaven", "es": "El mono que peleó contra el Cielo" },
+      "text": { "en": "He steals the peaches of eternal life, crosses out his own death and calls himself Equal to Heaven. Then he is made to walk to India beside a monk, and learns, very slowly, to behave.", "es": "Roba los duraznos de la vida eterna, borra su propia muerte y se llama Igual al Cielo. Después lo obligan a caminar hasta la India junto a un monje, y aprende, muy despacio, a portarse bien." },
+      "details": { "en": "The monk was real: Xuanzang walked to India and back between about 629 and 645. The monkey joined him in stories some five hundred years later, and we can watch him grow. In a short tale printed in Hangzhou he is a polite scholar in white who knows the way. On a cave wall near the desert he is a hairy groom who holds the horse. In the great novel of 1592 he has taken the book over, and the first seven of its hundred chapters are his alone. Where did he come from? Hanuman, whom Hindus revere as the devoted helper of Rama, has been suggested, and so have Chinese tales of white apes and a river demon with an ape's face; the matter is not settled. Unlike most tricksters he changes. The gold band round his head tightens when the monk says a prayer, and in the last chapter it is gone, because he no longer needs it.", "es": "El monje fue real: Xuanzang caminó a la India y volvió entre 629, más o menos, y 645. El mono se le unió en los relatos unos quinientos años después, y podemos verlo crecer. En un cuento corto impreso en Hangzhou es un letrado cortés vestido de blanco que conoce el camino. En la pared de una cueva junto al desierto es un mozo peludo que sostiene el caballo. En la gran novela de 1592 se ha adueñado del libro, y los primeros siete de sus cien capítulos son solo suyos. ¿De dónde salió? Se ha propuesto a Hanuman, a quien los hindúes veneran como fiel ayudante de Rama, y también cuentos chinos de simios blancos y un demonio de río con cara de mono; no está resuelto. A diferencia de casi todos los embaucadores, él cambia. El aro de oro le aprieta la cabeza cuando el monje reza, y en el último capítulo ya no está, porque no lo necesita." },
+      "camera": { "lon": 108, "lat": 32.5, "zoom": 3.6 },
+      "places": [
+        {
+          "id": "yulin-monkey",
+          "name": { "en": "A monkey by the horse", "es": "Un mono junto al caballo" },
+          "icon": "🐒",
+          "date": "1200",
+          "at": [95.9306, 40.0589],
+          "cat": "art",
+          "type": "site",
+          "place": { "en": "Yulin Caves, Gansu, China", "es": "Cuevas de Yulin, Gansu, China" },
+          "country": "CHN",
+          "text": { "en": "In the corner of a wall painting of a holy scene, a monk prays at the edge of a river. Behind him wait a white horse and a companion with a monkey's face: the oldest pictures of the pair are here.", "es": "En la esquina de una pintura mural de una escena sagrada, un monje reza a la orilla de un río. Detrás esperan un caballo blanco y un compañero con cara de mono: aquí están las imágenes más antiguas de la pareja." },
+          "wiki": { "en": "Yulin Caves", "es": "" }
+        },
+        {
+          "id": "quanzhou-monkey",
+          "name": { "en": "The monkey with a sword", "es": "El mono con espada" },
+          "icon": "🗡️",
+          "date": "1237",
+          "at": [118.5836, 24.9181],
+          "cat": "art",
+          "type": "work",
+          "place": { "en": "Kaiyuan Temple, Quanzhou, China", "es": "Templo Kaiyuan, Quanzhou, China" },
+          "country": "CHN",
+          "text": { "en": "On a stone pagoda of 1237 stands a monkey-faced guard in a tunic, with a sword, a gold band on his head and a small monk floating above his shoulder. The gourd and scrolls at his belt are for the road.", "es": "En una pagoda de piedra de 1237 hay un guardián con cara de mono, túnica, espada, un aro en la cabeza y un monje pequeño que flota sobre su hombro. La calabaza y los rollos del cinturón son para el camino." },
+          "details": { "en": "Quanzhou was then one of the busiest ports in the world, with Hindu, Muslim, Christian and Daoist buildings beside the Buddhist ones, and some scholars have looked here for the place where Hanuman met the Chinese monkey. It is a good guess without a document. The province of Fujian already had monkey spirits of its own, some of them wicked, and people prayed to them for protection. Temples to the Great Sage Equal to Heaven are still busy there and in Taiwan, Hong Kong and Singapore, and his birthday is kept after the Mid-Autumn Festival.", "es": "Quanzhou era entonces uno de los puertos más activos del mundo, con edificios hindúes, musulmanes, cristianos y daoístas junto a los budistas, y algunos estudiosos han buscado aquí el sitio donde Hanuman conoció al mono chino. Es una buena suposición sin documento. La provincia de Fujian ya tenía espíritus mono propios, algunos malvados, y la gente les pedía protección. Los templos del Gran Sabio Igual al Cielo siguen llenos allí y en Taiwán, Hong Kong y Singapur, y su cumpleaños se celebra después de la Fiesta del Medio Otoño." },
+          "wiki": { "en": "Kaiyuan Temple (Quanzhou)", "es": "" },
+          "whs": 1561
+        },
+        {
+          "id": "journey-to-the-west-1592",
+          "name": { "en": "The Journey to the West", "es": "Viaje al Oeste" },
+          "icon": "📕",
+          "date": "1592",
+          "at": [118.79, 32.05],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Nanjing, China", "es": "Nankín, China" },
+          "country": "CHN",
+          "text": { "en": "The oldest complete printing we have, in a hundred chapters, came out of a Nanjing shop in 1592 with no author's name. Readers now credit Wu Cheng'en, a minor official with a taste for jokes.", "es": "La edición completa más antigua que tenemos, en cien capítulos, salió de una imprenta de Nankín en 1592 sin nombre de autor. Hoy se atribuye a Wu Cheng'en, un funcionario menor aficionado a las bromas." },
+          "details": { "en": "Heaven in the book is a palace full of clerks. They give the monkey the lowest post they have, keeper of the horses, and hope that he won't notice. He notices. The Buddha then bets that the monkey cannot jump out of his hand. He somersaults to the end of the world, writes his name on a pillar there and, being who he is, urinates at the foot of it. The pillar was a finger. In the 20th century Mao Zedong praised him as a rebel; children's cartoons made him a hero; and each generation in China has had to decide whether the ending is a victory or a surrender.", "es": "En el libro, el Cielo es un palacio lleno de oficinistas. Le dan al mono el puesto más bajo, cuidador de caballos, y esperan que no se dé cuenta. Se da cuenta. El Buda le apuesta entonces que no puede saltar fuera de su mano. El mono da volteretas hasta el fin del mundo, escribe su nombre en un pilar y, siendo quien es, orina al pie. El pilar era un dedo. En el siglo XX, Mao Zedong lo elogió como rebelde; los dibujos animados lo hicieron héroe, y cada generación en China ha tenido que decidir si el final es una victoria o una rendición." },
+          "wiki": { "en": "Journey to the West", "es": "Viaje al Oeste" }
+        }
+      ]
+    },
+    {
+      "date": "1608",
+      "title": { "en": "The foxes of the Andes", "es": "Los zorros de los Andes" },
+      "text": { "en": "In a Quechua book from the mountains above Lima, two foxes meet at midnight, one from the coast below and one from the heights. A poor man pretends to sleep, and their gossip makes his fortune.", "es": "En un libro en quechua de las montañas sobre Lima, dos zorros se encuentran a medianoche, uno de la costa y otro de las alturas. Un hombre pobre se hace el dormido, y el chisme de ellos le cambia la suerte." },
+      "details": { "en": "The Andean fox, atuq, is a great walker and a great loser. In the tales told today from Ecuador to Bolivia he is tricked by the guinea pig, the skunk and the mouse, and his most famous journey is to a feast in the sky. The condor takes him up, he eats like a pig, and coming down on a rope he insults some parrots, who bite it through. He falls, shouting to people to spread out blankets, and bursts, and from his belly come maize, potatoes and quinoa. So the food that the gods kept for themselves reached the earth by way of a glutton. Older foxes were more than comic. For the people of the coast and mountains before the Spanish they were go-betweens of the upper and the lower world, and Spanish writers say that a fox was honoured at the great shrine of Pachacamac.", "es": "El zorro andino, atuq, es gran caminante y gran perdedor. En los cuentos que se cuentan hoy de Ecuador a Bolivia lo engañan el cuy, el zorrino y el ratón, y su viaje más famoso es a una fiesta en el cielo. El cóndor lo sube, él come sin medida y, al bajar por una soga, insulta a unos loros, que la cortan a picotazos. Cae gritando que tiendan frazadas, y revienta, y de su panza salen maíz, papas y quinua. Así, la comida que los dioses guardaban para sí llegó a la tierra gracias a un glotón. Los zorros antiguos eran más que cómicos. Para la gente de la costa y la sierra antes de los españoles eran mensajeros entre el mundo de arriba y el de abajo, y los cronistas españoles dicen que en el gran santuario de Pachacamac se honraba a una zorra." },
+      "camera": { "lon": -75.2, "lat": -11.4, "zoom": 8.5 },
+      "places": [
+        {
+          "id": "huarochiri-foxes",
+          "name": { "en": "The Huarochirí Manuscript", "es": "El Manuscrito de Huarochirí" },
+          "icon": "📜",
+          "date": "1608",
+          "at": [-76.39, -12.02],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "San Damián, Huarochirí, Peru (now in Madrid)", "es": "San Damián, Huarochirí, Perú (hoy en Madrid)" },
+          "country": "PER",
+          "text": { "en": "About 1608 people of this province told their sacred stories in Quechua, and somebody, probably one of them, wrote them down. The fox from above explains why a proud lord is sick; the beggar who overhears it cures him.", "es": "Hacia 1608, gente de esta provincia contó sus relatos sagrados en quechua, y alguien, quizá uno de ellos, los escribió. El zorro de arriba explica por qué está enfermo un señor orgulloso; el mendigo que lo oye lo cura." },
+          "details": { "en": "It is the only book of its kind: the religion of an Andean people in an Andean language, by people who had grown up with it. The reason it exists is bitter. The priest Francisco de Ávila wanted to know which shrines to look for, and he burned holy things and took ancestors' mummies to Lima for destruction. The beggar, Huatyacuri, was a son of the mountain god Paria Caca, and the book treats the matter as history, not as a fable. The manuscript is in the National Library of Spain. Schools in Peru now read it in Spanish and in Quechua.", "es": "Es el único libro de su tipo: la religión de un pueblo andino en una lengua andina, por gente que había crecido con ella. La razón de que exista es amarga. El sacerdote Francisco de Ávila quería saber qué santuarios buscar; quemó objetos sagrados y llevó a Lima momias de antepasados para destruirlas. El mendigo, Huatyacuri, era hijo del dios de la montaña Paria Caca, y el libro trata el asunto como historia, no como fábula. El manuscrito está en la Biblioteca Nacional de España. Hoy se lee en escuelas del Perú, en español y en quechua." },
+          "wiki": { "en": "Huarochirí Manuscript", "es": "Manuscrito de Huarochirí" }
+        },
+        {
+          "id": "atuq-milky-way",
+          "name": { "en": "The fox in the Milky Way", "es": "El zorro en la Vía Láctea" },
+          "icon": "🌌",
+          "date": "1981",
+          "at": [-72.11, -13.3],
+          "cat": "earth",
+          "type": "site",
+          "place": { "en": "Misminay, near Cusco, Peru", "es": "Misminay, cerca del Cusco, Perú" },
+          "country": "PER",
+          "text": { "en": "Farmers here showed Gary Urton animals made not of stars but of the dark patches between them: a llama, a toad, a partridge and a fox. The sun crosses the fox in December, when cubs are born.", "es": "Los campesinos de aquí le mostraron a Gary Urton animales hechos no de estrellas, sino de las manchas oscuras entre ellas: llama, sapo, perdiz y un zorro. El sol lo cruza en diciembre, cuando nacen los zorritos." },
+          "wiki": { "en": "Inca mythology", "es": "Mitología incaica" }
+        },
+        {
+          "id": "arguedas-foxes",
+          "name": { "en": "The foxes come down to Chimbote", "es": "Los zorros bajan a Chimbote" },
+          "icon": "✍️",
+          "date": "1971",
+          "at": [-78.5936, -9.0745],
+          "cat": "text",
+          "type": "work",
+          "by": { "en": "José María Arguedas, novelist", "es": "José María Arguedas, novelista" },
+          "place": { "en": "Chimbote, Peru", "es": "Chimbote, Perú" },
+          "country": "PER",
+          "text": { "en": "José María Arguedas had put the old book into Spanish in 1966. In his last novel, printed after he took his own life, the two foxes comment on a fishing port swollen with migrants from the mountains.", "es": "José María Arguedas había puesto el viejo libro en español en 1966. En su última novela, publicada después de que se quitó la vida, los dos zorros comentan un puerto pesquero lleno de migrantes de la sierra." },
+          "wiki": { "en": "The Fox From Up Above and the Fox From Down Below", "es": "El zorro de arriba y el zorro de abajo" }
+        }
+      ]
+    },
+    {
+      "date": "1650",
+      "title": { "en": "Eshu is not the Devil", "es": "Eshu no es el diablo" },
+      "text": { "en": "Eshu is an orisha, a holy being of the Yoruba, honoured today in Nigeria, Benin, Brazil and Cuba. He carries every prayer and tests every heart. Missionaries made his name the word for Satan.", "es": "Eshu es un orisha, un ser sagrado de los yoruba, honrado hoy en Nigeria, Benín, Brasil y Cuba. Lleva cada plegaria y pone a prueba cada corazón. Los misioneros hicieron de su nombre la palabra para Satanás." },
+      "details": { "en": "Those who follow the orishas say that nothing moves without Eshu. He stands at the crossroads, at the door and in the market; he takes the offerings to the other world and brings back the answers; so he is greeted and fed first, before anyone else. He is a trickster in a serious sense: he shows people what they have not seen. In a well-known story he walks between the fields of two friends in a cap that is one colour on the left and another on the right. They quarrel over what each saw, until he comes back and shows them that both were right and neither had asked. A praise line says that he killed a bird yesterday with a stone he threw today. He punishes, and he can be feared, but Yoruba religion has no great enemy of God, so he can't be one. The Fon of Benin know him as Legba, and with that name he also crossed to Haiti.", "es": "Quienes siguen a los orishas dicen que nada se mueve sin Eshu. Está en el cruce de caminos, en la puerta y en el mercado; lleva las ofrendas al otro mundo y trae las respuestas; por eso se lo saluda y se le da de comer primero, antes que a nadie. Es embaucador en un sentido serio: muestra a la gente lo que no ha visto. En un relato conocido camina entre los campos de dos amigos con un gorro de un color a la izquierda y otro a la derecha. Ellos se pelean por lo que vio cada uno, hasta que vuelve y les muestra que los dos tenían razón y ninguno había preguntado. Una alabanza dice que mató ayer un pájaro con una piedra que tiró hoy. Castiga, y se le puede temer, pero la religión yoruba no tiene un gran enemigo de Dios, así que él no puede serlo. Los fon de Benín lo conocen como Legba, y con ese nombre cruzó también a Haití." },
+      "camera": { "lon": -12, "lat": -1, "zoom": 1.8 },
+      "places": [
+        {
+          "id": "ulm-ifa-board",
+          "name": { "en": "The oldest divination board", "es": "La tabla de adivinación más antigua" },
+          "icon": "🪵",
+          "date": "1650",
+          "at": [2.153, 6.665],
+          "cat": "sacred",
+          "type": "work",
+          "place": { "en": "Allada, Benin (now in the Museum Ulm, Germany)", "es": "Allada, Benín (hoy en el Museo de Ulm, Alemania)" },
+          "country": "BEN",
+          "text": { "en": "Priests of Ifá, the oracle, read marks drawn in powder on carved boards. This one reached Germany before 1659 and is the oldest known. On most boards one face looks at the diviner: Eshu's.", "es": "Los sacerdotes de Ifá, el oráculo, leen marcas trazadas en polvo sobre tablas talladas. Esta llegó a Alemania antes de 1659 y es la más antigua conocida. En casi todas, una cara mira al adivino: la de Eshu." },
+          "details": { "en": "Christoph Weickmann, a merchant of Ulm who never left Europe, collected the wonders of the world through agents. His catalogue calls the board an offering table of the king of Allada, which was a powerful state on the coast of what is now Benin. Its rim is crowded with people, animals and tools. How it was obtained is not recorded; the same coast was then selling captives to European ships. Ifá is no museum piece: its poems, thousands of them, are still learned by heart by priests in West Africa, Cuba, Brazil and the United States, and UNESCO has honoured the tradition since 2005.", "es": "Christoph Weickmann, un comerciante de Ulm que nunca salió de Europa, reunía maravillas del mundo por medio de agentes. Su catálogo llama a la tabla mesa de ofrendas del rey de Allada, entonces un Estado poderoso de la costa del actual Benín. El borde está lleno de personas, animales y herramientas. No consta cómo se obtuvo; la misma costa vendía entonces cautivos a barcos europeos. Ifá no es pieza de museo: sus poemas, que son miles, los aprenden de memoria todavía sacerdotes de África occidental, Cuba, Brasil y Estados Unidos, y la UNESCO reconoce la tradición desde 2005." },
+          "wiki": { "en": "Opon Ifá", "es": "" }
+        },
+        {
+          "id": "crowther-vocabulary",
+          "name": { "en": "Samuel Ajayi Crowther's dictionary", "es": "El diccionario de Samuel Ajayi Crowther" },
+          "icon": "📖",
+          "date": "1852",
+          "at": [3.3478, 7.1475],
+          "cat": "person",
+          "type": "person",
+          "life": ["1809", "1891-12-31"],
+          "place": { "en": "Abeokuta, Nigeria", "es": "Abeokuta, Nigeria" },
+          "country": "NGA",
+          "text": { "en": "Enslaved at about 12, freed at sea, later the first African bishop of his Church, he gave written Yoruba its shape. His dictionary explains Eshu as 'devil; Satan', and his Bible kept the word.", "es": "Esclavizado hacia los 12 años, liberado en el mar y más tarde primer obispo africano de su Iglesia, dio forma al yoruba escrito. Su diccionario explica Eshu como «diablo; Satanás», y su Biblia mantuvo la palabra." },
+          "details": { "en": "He was a careful scholar who loved Yoruba proverbs, and he printed one beside the word: since Eshu is not kind by nature, his house is built in the street. The shrine did stand outdoors, by the gate, but for a different reason, say his worshippers: a messenger must be where people pass. The choice had long effects. Children learned in church that a holy being of their grandparents was the enemy of God, and Muslims used a word with the same sting. Crowther translated much else with respect; this one word is what many Yoruba now ask to have back.", "es": "Era un estudioso cuidadoso que amaba los proverbios yoruba, y junto a la palabra imprimió uno: como Eshu no es amable por naturaleza, su casa se hace en la calle. El altar estaba en efecto afuera, junto a la entrada, pero por otra razón, dicen sus fieles: un mensajero debe estar donde pasa la gente. La elección tuvo efectos largos. Los niños aprendieron en la iglesia que un ser sagrado de sus abuelos era el enemigo de Dios, y entre los musulmanes la palabra tomó el mismo filo. Crowther tradujo muchas otras cosas con respeto; esta sola palabra es la que muchos yoruba piden hoy que les devuelvan." },
+          "wiki": { "en": "Samuel Ajayi Crowther", "es": "Samuel Ajayi Crowther" }
+        },
+        {
+          "id": "exu-casa-branca",
+          "name": { "en": "Exu eats first in Bahia", "es": "En Bahía, Exu come primero" },
+          "icon": "🕯️",
+          "date": "1830",
+          "at": [-38.4997, -12.9979],
+          "cat": "sacred",
+          "type": "place",
+          "place": { "en": "Casa Branca temple, Salvador, Brazil", "es": "Templo Casa Branca, Salvador, Brasil" },
+          "country": "BRA",
+          "text": { "en": "Africans brought here as slaves kept their orishas alive. In the houses of Candomblé, of which this is among the oldest, a rite begins with food for Exu, so that he will open the way for the others.", "es": "Los africanos traídos aquí como esclavos mantuvieron vivos a sus orishas. En las casas de candomblé, y esta es de las más antiguas, el rito empieza con comida para Exu, para que abra el camino a los demás." },
+          "details": { "en": "For a long time the police raided such houses and carried off the drums and sacred objects. In 1984 Casa Branca became the first Afro-Brazilian temple protected as national heritage. The old slander has not gone: some preachers still call Exu the Devil, and in recent years temples in several Brazilian cities have been attacked and burned. Members answer in the courts, in the street and in song. In Umbanda, a younger Brazilian religion, exus are something else again, spirits of the dead who work at the crossroads.", "es": "Durante mucho tiempo la policía allanaba esas casas y se llevaba los tambores y los objetos sagrados. En 1984, Casa Branca fue el primer templo afrobrasileño protegido como patrimonio nacional. La vieja calumnia no se ha ido: algunos predicadores siguen llamando diablo a Exu, y en los últimos años han atacado y quemado templos en varias ciudades brasileñas. Los fieles responden en los tribunales, en la calle y con cantos. En la umbanda, una religión brasileña más joven, los exus son otra cosa: espíritus de muertos que trabajan en los cruces de caminos." },
+          "wiki": { "en": "Ilê Axé Iyá Nassô Oká", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1755",
+      "title": { "en": "Raven on both shores", "es": "El Cuervo en las dos orillas" },
+      "text": { "en": "From Kamchatka round to British Columbia, Raven shapes the world and makes a fool of himself while doing it. The peoples on the two sides of the Bering Sea speak languages with no known kinship.", "es": "De Kamchatka a la Columbia Británica, el Cuervo le da forma al mundo y hace el ridículo mientras tanto. Los pueblos de los dos lados del mar de Bering hablan lenguas sin parentesco conocido." },
+      "details": { "en": "So did the tales cross? Many scholars think that the raven stories of the two shores are related and very old, since they share whole episodes and not just a bird. Nobody can put a date on it, and ravens, which steal, hide food and play tricks on dogs, live all round the north. Among Tlingit, Haida and Tsimshian people Raven is much more than a character in a book. Half of the Haida and half of the Tlingit are Ravens by birth, through their mothers. Certain songs, crests and tellings belong to certain clans, and need their consent. We therefore mention only what their own artists and writers have chosen to publish, and leave the telling to them. Collectors of the past were less polite, and museums are full of what they carried off; some of it has been going home.", "es": "¿Cruzaron entonces los relatos? Muchos estudiosos piensan que las historias del cuervo de las dos orillas están emparentadas y son muy antiguas, porque comparten episodios enteros y no solo un ave. Nadie puede ponerles fecha, y los cuervos, que roban, esconden comida y les juegan bromas a los perros, viven en todo el norte. Entre los tlingit, los haida y los tsimshian, el Cuervo es mucho más que un personaje de libro. La mitad de los haida y la mitad de los tlingit son Cuervos de nacimiento, por línea materna. Ciertos cantos, emblemas y versiones pertenecen a ciertos clanes y necesitan su permiso. Por eso mencionamos solo lo que sus propios artistas y escritores han decidido publicar, y les dejamos a ellos el relato. Los coleccionistas de antes fueron menos corteses, y los museos están llenos de lo que se llevaron; una parte ha ido volviendo a casa." },
+      "camera": { "lon": -160, "lat": 56, "zoom": 2 },
+      "places": [
+        {
+          "id": "kutkh-kamchatka",
+          "name": { "en": "Kutkh of Kamchatka", "es": "Kutkh de Kamchatka" },
+          "icon": "🌋",
+          "date": "1755",
+          "at": [158.65, 53.02],
+          "cat": "trickster",
+          "type": "work",
+          "place": { "en": "Kamchatka, Russia", "es": "Kamchatka, Rusia" },
+          "country": "RUS",
+          "text": { "en": "The Russian explorer Stepan Krasheninnikov printed in 1755 what Itelmen people told him: the raven Kutkh made their land, and rather badly. Who else would put in so many steep mountains?", "es": "El explorador ruso Stepan Krasheninnikov publicó en 1755 lo que le contaron los itelmenos: el cuervo Kutkh hizo su tierra, y bastante mal. ¿Quién más habría puesto tantas montañas empinadas?" },
+          "details": { "en": "He and the naturalist Georg Steller, who lived there in the 1740s, were shocked at how freely people joked about their maker. They swore at him when a river ran too fast, and told of his quarrels with his clever wife. The visitors took it for a lack of religion. It may have been closer to family feeling. Cossacks, smallpox and forced labour had already killed a large part of the people. A few thousand Itelmen live there today; few still speak the language, but dance groups play Kutkh, and an autumn thanksgiving, Alkhalalalai, is held again.", "es": "A él y al naturalista Georg Steller, que vivió allí en la década de 1740, les escandalizó la libertad con que la gente bromeaba sobre su hacedor. Lo insultaban cuando un río corría demasiado rápido y contaban sus peleas con su esposa, más lista que él. Los visitantes creyeron que era falta de religión. Quizá se parecía más al cariño de familia. Los cosacos, la viruela y el trabajo forzado ya habían matado a buena parte del pueblo. Hoy viven allí unos pocos miles de itelmenos; pocos hablan todavía la lengua, pero hay grupos de danza que representan a Kutkh, y se celebra de nuevo una fiesta de gracias en otoño, el Alkhalalalai." },
+          "wiki": { "en": "Kutkh", "es": "Kutkh" }
+        },
+        {
+          "id": "raven-first-men",
+          "name": { "en": "The Raven and the First Men", "es": "El Cuervo y los primeros hombres" },
+          "icon": "🪵",
+          "date": "1980",
+          "at": [-123.2596, 49.2694],
+          "cat": "art",
+          "type": "work",
+          "by": { "en": "Bill Reid (Haida)", "es": "Bill Reid (haida)" },
+          "place": { "en": "Museum of Anthropology, Vancouver, Canada", "es": "Museo de Antropología, Vancouver, Canadá" },
+          "country": "CAN",
+          "text": { "en": "The Haida artist Bill Reid carved, with others, a huge cedar Raven perched on a clamshell. Little men peep out, unsure if they want to be born. Raven, bored and curious, coaxes them on to the beach.", "es": "El artista haida Bill Reid talló, con otros, un enorme Cuervo de cedro posado en una almeja. Unos hombrecitos se asoman, sin saber si quieren nacer. El Cuervo, aburrido y curioso, los convence de salir a la playa." },
+          "wiki": { "en": "The Raven and the First Men", "es": "" }
+        },
+        {
+          "id": "raven-box-of-daylight",
+          "name": { "en": "Raven in glass", "es": "El Cuervo en vidrio" },
+          "icon": "💡",
+          "date": "2018",
+          "at": [-122.4339, 47.2456],
+          "cat": "art",
+          "type": "work",
+          "place": { "en": "Museum of Glass, Tacoma, United States", "es": "Museo del Vidrio, Tacoma, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "The Tlingit artist Preston Singletary told how Raven brought daylight in glass sculptures, with music and recorded storytellers. The show went on to the Smithsonian in Washington in 2022.", "es": "El artista tlingit Preston Singletary contó cómo el Cuervo trajo la luz del día en esculturas de vidrio, con música y narradores grabados. La muestra llegó al Smithsonian, en Washington, en 2022." },
+          "details": { "en": "He worked from the research of Walter Porter, a Tlingit historian and storyteller who died in 2013, with Miranda Belarde-Lewis, who is Zuni and Tlingit, as curator. Visitors walked from the dark into the light. Raven is white at the start; how he turned black is part of the tale. Glass blowing is not an old craft on that coast; the designs in it, flowing lines and ovals once carved in cedar, are. The museum in Tacoma stressed that the objects of the Tlingit have always told stories, and the histories of families. A tale about light kept in a box suits glass very well.", "es": "Trabajó con la investigación de Walter Porter, historiador y narrador tlingit muerto en 2013, y con Miranda Belarde-Lewis, zuni y tlingit, como curadora. El público caminaba de la oscuridad a la luz. El Cuervo es blanco al principio; cómo se volvió negro es parte del relato. El vidrio soplado no es un oficio antiguo de esa costa; sus diseños, líneas fluidas y óvalos que antes se tallaban en cedro, sí. El museo de Tacoma subrayó que los objetos tlingit siempre han contado relatos, y la historia de las familias. Un cuento sobre la luz guardada en una caja le va muy bien al vidrio." },
+          "wiki": { "en": "Preston Singletary", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1816",
+      "title": { "en": "Anansi crosses the ocean", "es": "Anansi cruza el océano" },
+      "text": { "en": "Kwaku Ananse the spider, who bought all stories from the Sky God, crossed the Atlantic in the memory of enslaved Akan people. In Jamaica the weak one who outwits the strong meant something new.", "es": "Kwaku Ananse, la araña, que le compró todos los cuentos al dios del cielo, cruzó el Atlántico en la memoria de los akan esclavizados. En Jamaica, el débil que burla al fuerte significó algo nuevo." },
+      "details": { "en": "At home among the Akan of Ghana, Ananse belongs to the evening. The teller first says that none of it is really meant, and with that safe-conduct everyone may laugh at chiefs and even at the Sky God. In R. S. Rattray's collection of 1930, taken down in Twi, a tale ends: this story of mine, if it be sweet or if it be not sweet, take some elsewhere, and let some come back to me. A great deal went elsewhere, though not as gifts. British ships alone carried hundreds of thousands of people from the Gold Coast, and spider tales took root in Jamaica, Suriname, Curaçao and the smaller islands, wherever Akan people were many. There Anansi has a lisp, a fiddle and debts. He beats Tiger, but he also cheats his wife and children. People have argued ever since whether he is a hero of survival or a bad example. He would say both.", "es": "En su tierra, entre los akan de Ghana, Ananse pertenece a la noche. El narrador dice primero que nada de eso va en serio, y con ese salvoconducto todos pueden reírse de los jefes y hasta del dios del cielo. En la colección de R. S. Rattray de 1930, anotada en twi, un cuento termina: este cuento mío, sea dulce o no sea dulce, llévense un poco a otra parte y que un poco vuelva a mí. Mucho se fue a otra parte, aunque no como regalo. Solo los barcos británicos llevaron a cientos de miles de personas de la Costa de Oro, y los cuentos de la araña echaron raíces en Jamaica, Surinam, Curazao e islas menores, donde había muchos akan. Allí Anansi cecea, toca el violín y tiene deudas. Vence al Tigre, pero también engaña a su mujer y a sus hijos. Desde entonces se discute si es un héroe de la supervivencia o un mal ejemplo. Él diría que las dos cosas." },
+      "camera": { "lon": -39, "lat": 9, "zoom": 1.6 },
+      "control": { "anansi": ["GHA", "CIV", "JAM", "SUR", "CUW", "ABW", "BRB", "ATG", "GRD", "VCT", "TTO"] },
+      "moves": [
+        {
+          "side": "anansi",
+          "path": [[-1.6, 5], [-14, 3], [-35, 9], [-58, 13.5], [-76, 17.6]],
+          "label": { "en": "Enslaved Akan people, 1600s-1800s", "es": "Akan esclavizados, siglos XVII a XIX" }
+        }
+      ],
+      "places": [
+        {
+          "id": "anansi",
+          "name": { "en": "Ananse at home", "es": "Ananse en casa" },
+          "icon": "🕷️",
+          "date": "1704",
+          "at": [-1.6244, 6.6885],
+          "cat": "trickster",
+          "type": "place",
+          "place": { "en": "Asante country, Kumasi, Ghana", "es": "Región asante, Kumasi, Ghana" },
+          "country": "GHA",
+          "text": { "en": "The Dutch trader Willem Bosman wrote in 1704 that many on this coast said a great spider, Ananse, made the first people. Ghanaians still call a tale of any kind anansesem, spider talk.", "es": "El comerciante holandés Willem Bosman escribió en 1704 que muchos en esta costa decían que una gran araña, Ananse, hizo a la primera gente. En Ghana, todo cuento se llama todavía anansesem, cosas de la araña." },
+          "details": { "en": "In one tale he gathers all the wisdom in the world into a pot, to keep it for himself, and tries to climb a tree with the pot tied on his belly. His little son calls up: wouldn't it be easier on your back? So there was some wisdom left outside the pot. In a rage he drops it, it breaks, and everybody runs to take a share. Gold-weights and the carved staffs of royal spokesmen show the spider in his web: no one goes to the house of Ananse, says a proverb, to teach him wisdom.", "es": "En un cuento junta toda la sabiduría del mundo en una olla, para guardársela, e intenta subir a un árbol con la olla atada a la panza. Su hijo pequeño le grita: ¿no sería más fácil en la espalda? Así que había quedado algo de sabiduría fuera de la olla. Furioso, la suelta, se rompe, y todos corren a llevarse una parte. Las pesas para el oro y los bastones tallados de los voceros reales muestran a la araña en su tela: nadie va a casa de Ananse, dice un proverbio, a enseñarle sabiduría." },
+          "wiki": { "en": "Anansi", "es": "Anansi" }
+        },
+        {
+          "id": "lewis-nancy-stories",
+          "name": { "en": "'Nancy stories' on a sugar estate", "es": "«Nancy stories» en un ingenio de azúcar" },
+          "icon": "✒️",
+          "date": "1816",
+          "at": [-78.15, 18.24],
+          "cat": "text",
+          "type": "place",
+          "place": { "en": "Westmoreland, Jamaica", "es": "Westmoreland, Jamaica" },
+          "country": "JAM",
+          "text": { "en": "Matthew Lewis, author of a famous horror novel, who had inherited two estates with hundreds of enslaved people, noted in his Jamaican diary how fond they were of 'Nancy stories', half told, half sung.", "es": "Matthew Lewis, autor de una famosa novela de terror, heredó dos haciendas con cientos de personas esclavizadas. En su diario de Jamaica anotó cuánto les gustaban las «Nancy stories», contadas y cantadas." },
+          "details": { "en": "His Journal of a West India Proprietor, printed in 1834 after he had died at sea of yellow fever, holds some of the earliest written down on the island. The owner thought them quaint. The tellers may have had reasons for smiling: a small, hungry creature gets the better of a large, stupid one who thinks that he owns everything. The stories were also plain company, told at wakes over nine nights for the dead. Nobody wrote the names of those who told them. In 1907 Walter Jekyll printed some fifty, with the tunes.", "es": "Su Journal of a West India Proprietor, publicado en 1834, después de que murió en el mar de fiebre amarilla, guarda algunas de las primeras escritas en la isla. Al dueño le parecían pintorescas. Quienes las contaban quizá tenían sus motivos para sonreír: una criatura pequeña y hambrienta le gana a una grande y tonta que cree ser dueña de todo. Los cuentos eran también simple compañía, en los velorios de nueve noches por los muertos. Nadie escribió los nombres de quienes los contaban. En 1907, Walter Jekyll publicó unos cincuenta, con sus melodías." },
+          "wiki": { "en": "Matthew Gregory Lewis", "es": "Matthew Lewis" }
+        },
+        {
+          "id": "miss-lou-anancy",
+          "name": { "en": "Miss Lou and Anancy", "es": "Miss Lou y Anancy" },
+          "icon": "🎙️",
+          "date": "1979",
+          "at": [-76.7936, 17.9714],
+          "cat": "person",
+          "type": "person",
+          "life": ["1919-09-07", "2006-07-26"],
+          "place": { "en": "Kingston, Jamaica", "es": "Kingston, Jamaica" },
+          "country": "JAM",
+          "text": { "en": "Louise Bennett told Anancy on stage, radio and TV in Jamaican speech, when schools treated it as bad English. Her book of 1979 keeps the old ending: 'Jack Mandora, me no choose none.'", "es": "Louise Bennett contaba a Anancy en el teatro, la radio y la televisión en habla jamaicana, cuando la escuela la tenía por mal inglés. Su libro de 1979 guarda el viejo final: «Jack Mandora, me no choose none»." },
+          "details": { "en": "The words are addressed to the doorkeeper of heaven, and mean: don't blame me for what is in this story, I didn't pick it. Bennett, born in 1919 and known to all as Miss Lou, had studied drama in London and collected folklore for years. She thought that a language good enough for stories, jokes and prayers was good enough. Some Jamaicans have asked that Anancy be kept out of classrooms, since he lies and gets away with it. Others answer that this is what the last line is for.", "es": "Las palabras van dirigidas al portero del cielo y significan: no me culpes por lo que dice este cuento, no lo elegí yo. Bennett, nacida en 1919 y conocida por todos como Miss Lou, había estudiado teatro en Londres y recogió folclor durante años. Pensaba que una lengua buena para cuentos, chistes y oraciones era buena, y punto. Algunos jamaicanos han pedido que Anancy no entre en las aulas, porque miente y se sale con la suya. Otros contestan que para eso está la última frase." },
+          "wiki": { "en": "Louise Bennett-Coverley", "es": "Louise Bennett-Coverley" }
+        }
+      ]
+    },
+    {
+      "date": "1849",
+      "title": { "en": "Māui, ancestor and rascal", "es": "Māui, antepasado y travieso" },
+      "text": { "en": "Across the Pacific, from Tonga to Hawaii and New Zealand, Māui slowed the sun, stole fire and fished up islands. For many Polynesian peoples he is no cartoon: he is family.", "es": "Por todo el Pacífico, de Tonga a Hawái y Nueva Zelanda, Māui frenó al sol, robó el fuego y pescó islas. Para muchos pueblos polinesios no es un dibujo animado: es de la familia." },
+      "details": { "en": "He is the last-born, thrown away as a baby, who comes home and has to prove that he belongs. In Māori tellings he hides in his brothers' canoe, baits a hook made from his grandmother's jawbone with blood from his own nose, and pulls up a fish so big that it is the North Island. His brothers can't wait to carve it, and that is why the land is so rough. His last trick is on Hine-nui-te-pō, the great lady of the night, to end death itself, and he fails; so people die. Since such tales are told in much the same way on islands thousands of kilometres apart, Polynesian sailors must have carried them along as they settled the ocean, more than 700 years ago. That makes Māui one of the few tricksters whose journey can be followed by archaeology, by language and by canoe.", "es": "Es el menor, tirado de bebé, que vuelve a casa y tiene que probar que es de allí. En los relatos maoríes se esconde en la canoa de sus hermanos, ceba un anzuelo hecho con la quijada de su abuela con sangre de su propia nariz y saca un pez tan grande que es la isla Norte. Sus hermanos no aguantan sin cortarlo, y por eso la tierra es tan quebrada. Su último truco es contra Hine-nui-te-pō, la gran señora de la noche, para acabar con la muerte misma, y fracasa; por eso la gente muere. Como estos relatos se cuentan casi igual en islas a miles de kilómetros, los navegantes polinesios debieron de llevarlos consigo al poblar el océano, hace más de 700 años. Eso hace de Māui uno de los pocos embaucadores cuyo viaje se puede seguir por la arqueología, por la lengua y en canoa." },
+      "camera": { "lon": -172, "lat": -12, "zoom": 1.45 },
+      "control": { "anansi": null },
+      "places": [
+        {
+          "id": "cook-aeheinomouwe",
+          "name": { "en": "Māui on Captain Cook's map", "es": "Māui en el mapa del capitán Cook" },
+          "icon": "🗺️",
+          "date": "1770",
+          "at": [174.24, -41.1],
+          "cat": "land",
+          "type": "work",
+          "place": { "en": "Queen Charlotte Sound / Tōtaranui, New Zealand", "es": "Queen Charlotte Sound / Tōtaranui, Nueva Zelanda" },
+          "country": "NZL",
+          "text": { "en": "In 1770 people here told James Cook the names of the two islands. For the northern one he wrote 'Aeheino mouwe', probably 'he hī nō Māui', a thing fished up by Māui: an early trace of the tale on paper.", "es": "En 1770, la gente de aquí le dijo a James Cook los nombres de las dos islas. Para la del norte escribió «Aeheino mouwe», quizá «he hī nō Māui», algo pescado por Māui: un rastro temprano del relato en papel." },
+          "details": { "en": "Cook had with him Tupaia, a priest and navigator from Raiatea in the Society Islands, who could talk with Māori because the languages are so close; without him the names would have been noise. In 2013 the New Zealand government made Te Ika-a-Māui, the fish of Māui, an official name beside North Island. Look at the map with the south at the top, as the story does: the head of the fish is at Wellington, the harbour is one of its eyes, and the tail runs out to the far north.", "es": "Cook llevaba a bordo a Tupaia, sacerdote y navegante de Raiatea, en las islas de la Sociedad, que podía hablar con los maoríes porque las lenguas son muy cercanas; sin él, los nombres habrían sido ruido. En 2013 el gobierno de Nueva Zelanda hizo oficial Te Ika-a-Māui, el pez de Māui, junto a isla Norte. Mira el mapa con el sur arriba, como el relato: la cabeza del pez está en Wellington, el puerto es uno de sus ojos, y la cola se alarga hasta el extremo norte." },
+          "wiki": { "en": "North Island", "es": "Isla Norte" }
+        },
+        {
+          "id": "te-rangikaheke",
+          "name": { "en": "Te Rangikāheke writes it down", "es": "Te Rangikāheke lo escribe" },
+          "icon": "✍️",
+          "date": "1849",
+          "at": [176.2497, -38.1368],
+          "cat": "person",
+          "type": "person",
+          "life": ["1815", "1896"],
+          "place": { "en": "Rotorua, New Zealand", "es": "Rotorua, Nueva Zelanda" },
+          "country": "NZL",
+          "text": { "en": "This scholar of Ngāti Rangiwewehi filled hundreds of pages for Governor George Grey from 1849. His Māui is the best known of all, but Grey's books did not tell readers who had written it.", "es": "Este sabio de Ngāti Rangiwewehi llenó cientos de páginas para el gobernador George Grey desde 1849. Su Māui es el más conocido de todos, pero los libros de Grey no decían a los lectores quién lo había escrito." },
+          "details": { "en": "Grey printed the Māori text in 1854 and an English version, Polynesian Mythology, in 1855. He trimmed, joined and tidied, and generations of schoolbooks copied him. The manuscripts, well over 600 pages by this one man, are kept in Auckland, and Māori scholars have gone back to them to hear the original voice. He writes as a relative: Māui left descendants in Hawaiki and in Aotearoa. Other tribes tell it differently, as he knew, and each telling belongs to its own people.", "es": "Grey imprimió el texto maorí en 1854 y una versión inglesa, Polynesian Mythology, en 1855. Recortó, unió y pulió, y generaciones de libros escolares lo copiaron. Los manuscritos, bastante más de 600 páginas de este solo hombre, se guardan en Auckland, y estudiosos maoríes han vuelto a ellos para oír la voz original. Escribe como pariente: Māui dejó descendientes en Hawaiki y en Aotearoa. Otras tribus lo cuentan de otro modo, como él sabía, y cada versión es de su propia gente." },
+          "wiki": { "en": "Te Rangikāheke", "es": "" }
+        },
+        {
+          "id": "haleakala-maui",
+          "name": { "en": "The House of the Sun", "es": "La Casa del Sol" },
+          "icon": "☀️",
+          "date": "1889",
+          "at": [-156.1733, 20.7204],
+          "cat": "sacred",
+          "type": "place",
+          "place": { "en": "Haleakalā, Maui, Hawaii, United States", "es": "Haleakalā, Maui, Hawái, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "On this volcano, Hawaiians tell, Māui roped the sun's legs so that his mother's bark cloth had time to dry. The Kumulipo, a sacred chant printed by King Kalākaua in 1889, counts the deed among his labours.", "es": "En este volcán, cuentan los hawaianos, Māui enlazó las piernas del sol para que la tela de su madre alcanzara a secarse. El Kumulipo, canto sagrado que publicó el rey Kalākaua en 1889, lo cuenta entre sus trabajos." },
+          "wiki": { "en": "Haleakalā", "es": "Haleakala" }
+        },
+        {
+          "id": "moana-reo-maori",
+          "name": { "en": "Moana speaks Māori", "es": "Moana habla maorí" },
+          "icon": "🎬",
+          "date": "2017",
+          "at": [174.7633, -36.8485],
+          "cat": "stage",
+          "type": "work",
+          "place": { "en": "Auckland, New Zealand", "es": "Auckland, Nueva Zelanda" },
+          "country": "NZL",
+          "text": { "en": "Disney's Moana made Māui a singing giant in 2016. Many Polynesians loved it; others were hurt to see an ancestor drawn as a bulky clown. In 2017 a version in te reo Māori filled cinemas for free.", "es": "En 2016, Moana, de Disney, hizo de Māui un gigante cantor. A muchos polinesios les encantó; a otros les dolió ver a un antepasado hecho un payaso corpulento. En 2017, una versión en maorí se dio gratis en los cines." },
+          "wiki": { "en": "Moana (2016 film)", "es": "Moana (película de 2016)" }
+        }
+      ]
+    },
+    {
+      "date": "1880",
+      "title": { "en": "The hare with many homes", "es": "La liebre de muchas casas" },
+      "text": { "en": "Africa's hare cheats lions; the rabbit of the Cherokee cheats wolves. In the American South they met, and Br'er Rabbit was born. Later a grey cousin moved to Hollywood and asked for a carrot.", "es": "La liebre de África engaña leones; el conejo de los cherokees engaña lobos. En el sur de Estados Unidos se encontraron, y nació el Hermano Conejo. Más tarde, un primo gris se mudó a Hollywood y pidió una zanahoria." },
+      "details": { "en": "All over the savannas, from Senegal to Tanzania, the clever one is the hare: no horns, no claws, big ears and a quick mouth. People carried off as slaves took him with them. When Joel Chandler Harris, a white journalist, printed the tales that he had heard as a printer's boy from enslaved people on a plantation, he put them into the mouth of a contented old servant, and made the Old South look like a cosy place. The tales themselves say otherwise: they are about hunger, fear and getting away. Who gave what is still sorted out. Florence Baer went through Harris's books and traced 140 tales to Africa, 27 to Europe and 5 to Native American tellers. The most famous, the doll of tar that holds whoever hits it, is told in West Africa, by the Cherokee and in old India, and there is no agreement on its road.", "es": "En todas las sabanas, de Senegal a Tanzania, la lista es la liebre: sin cuernos, sin garras, con orejas grandes y boca rápida. La gente llevada como esclava se la llevó consigo. Cuando Joel Chandler Harris, un periodista blanco, publicó los cuentos que de aprendiz de imprenta había oído a gente esclavizada en una plantación, los puso en boca de un viejo sirviente contento, e hizo que el Viejo Sur pareciera un lugar acogedor. Los cuentos dicen otra cosa: hablan de hambre, de miedo y de escapar. Todavía se averigua quién puso qué. Florence Baer revisó los libros de Harris y halló 140 relatos de origen africano, 27 europeos y 5 de narradores indígenas. El más famoso, el muñeco de brea que atrapa a quien le pega, se cuenta en África occidental, entre los cherokees y en la India antigua, y no hay acuerdo sobre su camino." },
+      "camera": { "lon": -40, "lat": 18, "zoom": 1 },
+      "moves": [
+        {
+          "side": "hare",
+          "path": [[-16, 14.5], [-35, 20], [-60, 27], [-81, 32]],
+          "label": { "en": "The hare, carried by enslaved Africans", "es": "La liebre, llevada por africanos esclavizados" }
+        }
+      ],
+      "places": [
+        {
+          "id": "sungura-zanzibar",
+          "name": { "en": "Sungura of Zanzibar", "es": "Sungura de Zanzíbar" },
+          "icon": "🐇",
+          "date": "1870",
+          "at": [39.189, -6.1622],
+          "cat": "trickster",
+          "type": "work",
+          "place": { "en": "Zanzibar, Tanzania", "es": "Zanzíbar, Tanzania" },
+          "country": "TZA",
+          "text": { "en": "Why is the hare thought so clever? Look at one, a friend told the missionary Edward Steere: it's always moving its mouth, as though it had something to say about everything.", "es": "¿Por qué se cree tan lista a la liebre? Mira una, le dijo un amigo al misionero Edward Steere: siempre está moviendo la boca, como si tuviera algo que decir sobre todo." },
+          "details": { "en": "Steere's Swahili Tales of 1870, told by people of the town, shows how stories change passports in a port. In the first one the hare lures a donkey back to a sick lion that had already mauled it, and then eats the heart himself: a donkey has no heart, he tells the lion, or it would never have come back. In India's Panchatantra, more than a thousand years older, the jackal does exactly the same. The plot came over the sea on the monsoon; the hare, who was already at home, took the leading part.", "es": "Los Swahili Tales de Steere, de 1870, contados por gente de la ciudad, muestran cómo cambian de pasaporte los relatos en un puerto. En el primero, la liebre atrae de vuelta a un burro hasta un león enfermo que ya lo había herido, y luego se come ella el corazón: los burros no tienen corazón, le dice al león, si no, este nunca habría vuelto. En el Panchatantra de la India, más de mil años anterior, el chacal hace exactamente lo mismo. La trama llegó por mar con el monzón; la liebre, que ya era de la casa, se quedó con el papel principal." },
+          "wiki": { "en": "Swahili literature", "es": "Literatura suajili" }
+        },
+        {
+          "id": "leuk-the-hare",
+          "name": { "en": "Leuk the hare goes to school", "es": "Leuk, la liebre, va a la escuela" },
+          "icon": "📘",
+          "date": "1953",
+          "at": [-17.4467, 14.6928],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Dakar, Senegal", "es": "Dakar, Senegal" },
+          "country": "SEN",
+          "text": { "en": "Léopold Sédar Senghor, later Senegal's first president, and Abdoulaye Sadji turned the Wolof tales of Leuk into a French reader in 1953, so that children could learn to read with their own hare.", "es": "Léopold Sédar Senghor, luego primer presidente de Senegal, y Abdoulaye Sadji hicieron en 1953 un libro de lectura en francés con los cuentos wólof de Leuk, para que los niños aprendieran a leer con su propia liebre." },
+          "wiki": { "en": "Léopold Sédar Senghor", "es": "Léopold Sédar Senghor" }
+        },
+        {
+          "id": "jistu-cherokee",
+          "name": { "en": "Jistu, the rabbit of the Cherokee", "es": "Jistu, el conejo de los cherokees" },
+          "icon": "🐰",
+          "date": "1845",
+          "at": [-94.97, 35.9154],
+          "cat": "trickster",
+          "type": "work",
+          "place": { "en": "Tahlequah, Oklahoma, United States", "es": "Tahlequah, Oklahoma, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "The Cherokee Advocate, the nation's own newspaper, printed the rabbit and the tar wolf in 1845, 35 years before Uncle Remus. The Cherokee had been driven here from the south-east six years earlier.", "es": "El Cherokee Advocate, diario de la propia nación, publicó el cuento del conejo y el lobo de brea en 1845, 35 años antes del Tío Remus. A los cherokees los habían expulsado hasta aquí desde el sudeste seis años antes." },
+          "wiki": { "en": "Cherokee Phoenix", "es": "Cherokee Phoenix" }
+        },
+        {
+          "id": "brer-rabbit",
+          "name": { "en": "Br'er Rabbit and his tellers", "es": "El Hermano Conejo y sus narradores" },
+          "icon": "🌿",
+          "date": "1880",
+          "at": [-83.3885, 33.3268],
+          "cat": "trickster",
+          "type": "work",
+          "place": { "en": "Eatonton, Georgia, United States", "es": "Eatonton, Georgia, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Harris wrote what he had heard from George Terrell and other enslaved people on Turnwold plantation, near here. Their Rabbit begs not to be thrown in the briar patch, which is where he was born.", "es": "Harris escribió lo que había oído a George Terrell y a otras personas esclavizadas en la plantación Turnwold, cerca de aquí. Su Conejo ruega que no lo echen a las zarzas, que es donde nació." },
+          "details": { "en": "Alice Walker, who grew up in the same small town, said in 1981 that Harris had stolen a good part of her heritage by making her feel ashamed of it. Disney's film of the tales, Song of the South (1946), was so sweet about plantation life that the company has kept it locked away for decades. The rabbit has outlived both. Black writers and storytellers such as Zora Neale Hurston, Julius Lester and Virginia Hamilton took him back from Uncle Remus and told him in voices of their own.", "es": "Alice Walker, que creció en el mismo pueblo, dijo en 1981 que Harris le había robado buena parte de su herencia al hacer que se avergonzara de ella. La película de Disney sobre los cuentos, Canción del sur (1946), era tan dulce con la vida en las plantaciones que la compañía la tiene guardada desde hace décadas. El conejo ha sobrevivido a los dos. Escritores y narradores negros como Zora Neale Hurston, Julius Lester y Virginia Hamilton se lo quitaron al Tío Remus y lo contaron con voz propia." },
+          "wiki": { "en": "Br'er Rabbit", "es": "El Hermano Conejo y El Hermano Zorro" }
+        },
+        {
+          "id": "bugs-bunny",
+          "name": { "en": "What's up, Doc?", "es": "¿Qué hay de nuevo, viejo?" },
+          "icon": "🥕",
+          "date": "1940",
+          "at": [-118.3365, 34.0983],
+          "cat": "stage",
+          "type": "work",
+          "place": { "en": "Hollywood, Los Angeles, United States", "es": "Hollywood, Los Ángeles, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "In A Wild Hare, of 27 July 1940, a rabbit meets a hunter's gun with a carrot and a kiss. Bugs Bunny dresses up, lies and never starts the fight: an old hare with a Brooklyn accent.", "es": "En A Wild Hare, del 27 de julio de 1940, un conejo responde a la escopeta de un cazador con una zanahoria y un beso. Bugs Bunny se disfraza, miente y nunca empieza la pelea: una vieja liebre con acento de Brooklyn." },
+          "wiki": { "en": "Bugs Bunny", "es": "Bugs Bunny" }
+        }
+      ]
+    },
+    {
+      "date": "1933",
+      "title": { "en": "Coyote in his people's words", "es": "Coyote en palabras de su gente" },
+      "text": { "en": "In the west of North America Coyote gets the world ready for people, and trips over his own tail. From the 1930s Native writers put him on paper themselves, in their own languages and on their own terms.", "es": "En el oeste de América del Norte, Coyote prepara el mundo para la gente y tropieza con su propia cola. Desde los años treinta, autores indígenas lo llevaron ellos mismos al papel, en sus lenguas y a su manera." },
+      "details": { "en": "Dozens of nations, from the Plateau to the deserts of Mexico, tell of Coyote, and they don't tell the same things. In many of them his stories belong to the winter, and to telling aloud: it isn't right to pull them out in summer or without someone who has the right to tell them. So we do not retell one here. We point to three books whose authors chose to share them. For a century anthropologists had been writing such tales down, often with real care, but the footnotes went to the professor, and the jokes, which were half of it, were put into Latin or left out. Archie Phinney, who had studied with Franz Boas, noticed what else was lost. Read out mechanically, he wrote to Boas, a story is a cold corpse: the humour lives in the teller's voice, and in listeners who already know Coyote.", "es": "Decenas de naciones, de la Meseta a los desiertos de México, cuentan de Coyote, y no cuentan lo mismo. En muchas, sus historias son del invierno y de la voz: no está bien sacarlas en verano ni sin alguien que tenga derecho a contarlas. Por eso aquí no contamos ninguna. Señalamos tres libros cuyos autores decidieron compartirlas. Durante un siglo los antropólogos habían anotado estos relatos, muchas veces con verdadero cuidado, pero el mérito era del profesor, y los chistes, que eran la mitad, se ponían en latín o se quitaban. Archie Phinney, que había estudiado con Franz Boas, notó qué más se perdía. Leído mecánicamente, le escribió a Boas, un relato es un cadáver frío: el humor vive en la voz de quien lo cuenta, y en oyentes que ya conocen a Coyote." },
+      "camera": { "lon": -118.6, "lat": 47.8, "zoom": 10 },
+      "places": [
+        {
+          "id": "mourning-dove-coyote",
+          "name": { "en": "Mourning Dove's Coyote Stories", "es": "Los cuentos de Coyote de Mourning Dove" },
+          "icon": "🕊️",
+          "date": "1933",
+          "at": [-118.98, 48.1665],
+          "cat": "text",
+          "type": "work",
+          "by": { "en": "Mourning Dove (Christine Quintasket)", "es": "Mourning Dove (Christine Quintasket), escritora syilx" },
+          "place": { "en": "Colville Reservation, Washington, United States", "es": "Reserva Colville, Washington, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Christine Quintasket, who wrote as Mourning Dove, picked fruit by day and typed at night in a tent. Her Coyote Stories of 1933 is among the first such books by a Native woman.", "es": "Christine Quintasket, que firmaba Mourning Dove, cosechaba fruta de día y escribía a máquina de noche en una carpa. Sus Coyote Stories, de 1933, están entre los primeros libros así de una mujer indígena." },
+          "details": { "en": "She had also written one of the first novels by a Native American woman, Cogewea (1927). Her white editors wanted Coyote for children, so they cut what was rude, bloody or sad, and she let much of it go in order to get the book out. In her preface she remembers by name the old people who told the tales when she was small. Scholars have since set her drafts beside the printed pages. She was Syilx, or Okanagan, with kin among the Sinixt, and died in 1936.", "es": "También había escrito una de las primeras novelas de una mujer indígena de Estados Unidos, Cogewea (1927). Sus editores blancos querían un Coyote para niños, así que quitaron lo grosero, lo sangriento y lo triste, y ella cedió en mucho para que el libro saliera. En el prólogo recuerda por su nombre a los viejos que contaban los relatos cuando era chica. Desde entonces los estudiosos han comparado sus borradores con las páginas impresas. Era syilx, u okanagan, con parientes entre los sinixt, y murió en 1936." },
+          "wiki": { "en": "Mourning Dove (author)", "es": "" }
+        },
+        {
+          "id": "phinney-nez-perce-texts",
+          "name": { "en": "Archie Phinney and his mother", "es": "Archie Phinney y su madre" },
+          "icon": "👩‍👦",
+          "date": "1934",
+          "at": [-116.8049, 46.4049],
+          "cat": "text",
+          "type": "work",
+          "by": { "en": "Archie Phinney and Wayílatpu", "es": "Archie Phinney y Wayílatpu" },
+          "place": { "en": "Lapwai, Idaho, United States", "es": "Lapwai, Idaho, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "In the winter of 1929-30 Wayílatpu told her son the stories in Nimipuutímt, the language of the Nez Perce. He printed them in 1934 word for word, with English under every line.", "es": "En el invierno de 1929-1930, Wayílatpu le contó a su hijo los relatos en nimipuutímt, la lengua de los nez percé. Él los publicó en 1934 palabra por palabra, con el inglés debajo de cada línea." },
+          "details": { "en": "She spoke no English, and the book is hers as much as his. He finished it far away, in Leningrad, where he was working at a museum of anthropology, and later went home to fight for the land and rights of his people. Among the stories is that of the monster whose heart lies as a hill beside the Clearwater River at Kamiah, the place from which the Nimíipuu, as they call themselves, say that they come. The tribe now uses the texts to teach its language, which few people still speak from childhood.", "es": "Ella no hablaba inglés, y el libro es tan suyo como de él. Él lo terminó lejos, en Leningrado, donde trabajaba en un museo de antropología, y más tarde volvió a pelear por la tierra y los derechos de su pueblo. Entre los relatos está el del monstruo cuyo corazón es una colina junto al río Clearwater, en Kamiah, el lugar del que los nimíipuu, como se llaman a sí mismos, dicen venir. La tribu usa hoy los textos para enseñar su lengua, que poca gente habla ya desde la infancia." },
+          "wiki": { "en": "Archie Phinney", "es": "" }
+        },
+        {
+          "id": "harry-robinson-coyote",
+          "name": { "en": "Coyote and the king of England", "es": "Coyote y el rey de Inglaterra" },
+          "icon": "📜",
+          "date": "1989",
+          "at": [-120.077, 49.356],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Hedley, British Columbia, Canada", "es": "Hedley, Columbia Británica, Canadá" },
+          "country": "CAN",
+          "text": { "en": "Harry Robinson, an old Syilx rancher, told Wendy Wickwire stories in English; the books began in 1989. In one, Coyote goes to see the king and insists on a written law for white people and Indians.", "es": "Harry Robinson, un viejo ranchero syilx, le contó relatos en inglés a Wendy Wickwire; los libros empezaron en 1989. En uno, Coyote va a ver al rey y exige una ley escrita para blancos e indígenas." }
+        }
+      ]
+    },
+    {
+      "date": "1956",
+      "title": { "en": "The professors call him 'Trickster'", "es": "Los profesores lo llaman «trickster»" },
+      "text": { "en": "In 1956 a thin book made Trickster famous, with an essay by Carl Jung. It also printed sacred winter stories of the Ho-Chunk that not everyone thought should be printed.", "es": "En 1956, un libro delgado hizo famoso al embaucador con el nombre inglés de Trickster y un ensayo de Carl Jung. También publicó relatos sagrados de invierno de los ho-chunk que no todos creían que debieran publicarse." },
+      "details": { "en": "Scholars had been puzzled for a long time. How can the one who gives people the sun also lose his own trousers? In 1898 Franz Boas suggested that he helps others only by accident, while looking after himself. Paul Radin saw in him an old, half-formed picture of mankind before it knew right from wrong; Jung, a shadow in everybody's mind. Later readers have been less sure that there is one Trickster at all. Lewis Hyde likes him as the spirit of whatever breaks a rule and so makes something new. Indigenous critics answer that Raven, Coyote and Nanabush are not one type with many costumes; they are particular persons who belong to particular lands. Put like that, 'trickster' is a handy word for a shelf of books, and a poor one for a neighbour's ancestor. We use it here with that warning on the label.", "es": "Los estudiosos llevaban mucho tiempo perplejos. ¿Cómo puede el que da el sol a la gente perder también los pantalones? En 1898, Franz Boas propuso que ayuda a los demás solo por accidente, mientras se ocupa de sí mismo. Paul Radin vio en él una imagen antigua y a medio hacer de la humanidad, antes de que distinguiera el bien del mal; Jung, una sombra en la mente de todos. Lectores posteriores están menos seguros de que haya un solo embaucador. A Lewis Hyde le gusta como espíritu de lo que rompe una regla y así hace algo nuevo. Críticos indígenas responden que Cuervo, Coyote y Nanabush no son un tipo con muchos disfraces; son personas concretas de tierras concretas. Dicho así, es una palabra cómoda para un estante de libros y mala para el antepasado de un vecino. Aquí la usamos con esa advertencia en la etiqueta." },
+      "camera": { "lon": -88.5, "lat": 42.8, "zoom": 7 },
+      "places": [
+        {
+          "id": "radin-trickster",
+          "name": { "en": "Radin's The Trickster", "es": "The Trickster, de Radin" },
+          "icon": "📙",
+          "date": "1956",
+          "at": [-96.4722, 42.2372],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Winnebago, Nebraska, United States", "es": "Winnebago, Nebraska, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Paul Radin got the Ho-Chunk stories in 1912 from Sam Blowsnake, who had them from an older man; the book does not name him. By custom they are holy, and told only with snow on the ground.", "es": "Paul Radin recibió los relatos ho-chunk en 1912 de Sam Blowsnake, que los tenía de un hombre mayor; el libro no lo nombra. Por costumbre son sagrados y solo se cuentan con nieve en el suelo." },
+          "details": { "en": "Blowsnake had joined a newer faith, the Native American Church, and may have felt free of the old rules; he wrote in a syllabary, and an interpreter put it into English. Radin admired the stories and said openly how he had come by them. Readers around the world have loved them. That does not settle who had the right to give them away. The Ho-Chunk live in Wisconsin and Nebraska, teach their language, and still tell winter stories in winter. So we give no episodes here.", "es": "Blowsnake se había unido a una fe más nueva, la Iglesia Nativa Americana, y quizá se sentía libre de las viejas reglas; escribía en un silabario, y un intérprete lo pasó al inglés. Radin admiraba los relatos y dijo abiertamente cómo los había conseguido. Lectores de todo el mundo los han querido. Eso no decide quién tenía derecho a darlos. Los ho-chunk viven en Wisconsin y Nebraska, enseñan su lengua y todavía cuentan los relatos de invierno en invierno. Por eso aquí no damos episodios." },
+          "wiki": { "en": "Paul Radin", "es": "Paul Radin" }
+        },
+        {
+          "id": "troubling-tricksters",
+          "name": { "en": "Troubling Tricksters", "es": "Troubling Tricksters" },
+          "icon": "❓",
+          "date": "2010",
+          "at": [-80.5276, 43.4735],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Wilfrid Laurier University Press, Waterloo, Canada", "es": "Editorial de la Universidad Wilfrid Laurier, Waterloo, Canadá" },
+          "country": "CAN",
+          "text": { "en": "Edited by the Cree and Métis scholar Deanna Reder with Linda Morra, this book asks why critics love a trickster in general, and seldom ask the Anishinaabeg about Nanabush or the Cree about Wesakecak.", "es": "La estudiosa cree y metis Deanna Reder, con Linda Morra, pregunta aquí por qué los críticos aman al embaucador en general y casi nunca consultan a los anishinaabeg sobre Nanabush ni a los cree sobre Wesakecak." }
+        }
+      ]
+    },
+    {
+      "date": "2024",
+      "title": { "en": "Still hungry, still at large", "es": "Con hambre y todavía suelto" },
+      "text": { "en": "He has more work than ever. Loki had his own series, the Monkey King sold ten million games in three days, and in Nigeria people use Christmas Eve to say that Eshu is not Satan.", "es": "Tiene más trabajo que nunca. Loki tuvo su propia serie, el Rey Mono vendió diez millones de juegos en tres días, y en Nigeria hay quienes usan la Nochebuena para decir que Eshu no es Satanás." },
+      "details": { "en": "Why does he last? He is hungry, as listeners often were. He is funny, which lets a teller say what is dangerous. And he is close to holy things, because someone has to carry messages, open doors and ask the rude question. Science has added a little: folklorists have mapped which animal plays the part where, and the fox, the hare, the raven, the coyote and the spider each have their own large territory. It has not found a first trickster from whom the others descend, and there is no reason why there should be one. The arguments of today are about manners. Who may tell a sacred story? Who gets paid when an ancestor becomes a toy? And what do we call the liar who is not in a story at all but on the telephone, asking for your bank details? The old tellers had an answer to that one: he is never as clever as he thinks.", "es": "¿Por qué dura? Tiene hambre, como muchas veces la tenían sus oyentes. Es gracioso, y eso permite al narrador decir lo peligroso. Y está cerca de lo sagrado, porque alguien tiene que llevar mensajes, abrir puertas y hacer la pregunta grosera. La ciencia ha agregado un poco: los folcloristas han puesto en mapas qué animal hace el papel en cada lugar, y el zorro, la liebre, el cuervo, el coyote y la araña tienen cada uno su gran territorio. No ha encontrado un primer embaucador del que desciendan los demás, ni hay razón para que lo haya. Las discusiones de hoy son de modales. ¿Quién puede contar un relato sagrado? ¿A quién se le paga cuando un antepasado se vuelve juguete? ¿Y cómo llamar al mentiroso que no está en un cuento sino en el teléfono, pidiendo los datos de tu banco? Los viejos narradores tenían respuesta para eso: nunca es tan listo como cree." },
+      "camera": { "lon": 39, "lat": 8, "zoom": 1 },
+      "places": [
+        {
+          "id": "black-myth-wukong",
+          "name": { "en": "Black Myth: Wukong", "es": "Black Myth: Wukong" },
+          "icon": "🎮",
+          "date": "2024",
+          "at": [120.1551, 30.2741],
+          "cat": "stage",
+          "type": "work",
+          "place": { "en": "Hangzhou, China", "es": "Hangzhou, China" },
+          "country": "CHN",
+          "text": { "en": "This Chinese game, out on 20 August 2024, sold ten million copies in three days. Its makers scanned real temples for the scenery, and fans then travelled to Shanxi province to see them.", "es": "Este juego chino, que salió el 20 de agosto de 2024, vendió diez millones de copias en tres días. Sus creadores escanearon templos reales para el escenario, y los fans viajaron luego a la provincia de Shanxi a verlos." },
+          "wiki": { "en": "Black Myth: Wukong", "es": "Black Myth: Wukong" }
+        },
+        {
+          "id": "esu-is-not-satan",
+          "name": { "en": "Eshu's day in Osogbo", "es": "El día de Eshu en Osogbo" },
+          "icon": "✊",
+          "date": "2024",
+          "at": [4.56, 7.77],
+          "cat": "sacred",
+          "type": "event",
+          "place": { "en": "Osogbo, Nigeria", "es": "Osogbo, Nigeria" },
+          "country": "NGA",
+          "text": { "en": "Since 2014 followers of Yoruba religion have used 24 December to explain, online and in the streets, that Eshu is not the Devil. In 2024 they walked through Osogbo, singing his praises.", "es": "Desde 2014, seguidores de la religión yoruba usan el 24 de diciembre para explicar, en internet y en la calle, que Eshu no es el diablo. En 2024 recorrieron Osogbo cantando sus alabanzas." },
+          "details": { "en": "The Ifá priest Ifayemi Elebuibon said on that occasion that Eshu stands for discipline and justice. Akanbi Ifadola Afofun, an Ifá priest in Lagos, told Global Voices that he is something like the police of the cosmic order, and fights no higher power. Some preachers, he said, have stopped using the name for the Devil, but misconceptions cannot be changed in a day. The same day was marked in Mexico, Spain and the United States, where many follow the orishas. Osogbo is the city of Osun, and her sacred grove there is a World Heritage site.", "es": "El sacerdote de Ifá Ifayemi Elebuibon dijo en esa ocasión que Eshu representa la disciplina y la justicia. Akanbi Ifadola Afofun, sacerdote de Ifá en Lagos, le dijo a Global Voices que es algo así como la policía del orden cósmico y no pelea con ningún poder superior. Algunos predicadores, dijo, han dejado de usar el nombre para el diablo, pero los malentendidos no se cambian en un día. El mismo día se recordó en México, España y Estados Unidos, donde mucha gente sigue a los orishas. Osogbo es la ciudad de Osun, y el bosque sagrado de ella es Patrimonio Mundial." },
+          "wiki": { "en": "Eshu", "es": "Eshu" }
+        },
+        {
+          "id": "exu-carnival-2022",
+          "name": { "en": "Exu wins the Carnival", "es": "Exu gana el Carnaval" },
+          "icon": "🎉",
+          "date": "2022",
+          "at": [-43.1967, -22.9114],
+          "cat": "stage",
+          "type": "event",
+          "place": { "en": "Sambadrome, Rio de Janeiro, Brazil", "es": "Sambódromo, Río de Janeiro, Brasil" },
+          "country": "BRA",
+          "text": { "en": "The samba school Grande Rio had never won. In April 2022 it paraded with a song of praise to Exu, against the prejudice that makes him a demon, and took the title.", "es": "La escuela de samba Grande Rio nunca había ganado. En abril de 2022 desfiló con un canto de alabanza a Exu, contra el prejuicio que lo vuelve demonio, y se llevó el título." },
+          "wiki": { "en": "Acadêmicos do Grande Rio", "es": "" }
+        },
+        {
+          "id": "saci-day",
+          "name": { "en": "Saci's day against Halloween", "es": "El día del Saci frente a Halloween" },
+          "icon": "🌪️",
+          "date": "2004",
+          "at": [-45.3097, -23.2217],
+          "cat": "trickster",
+          "type": "event",
+          "place": { "en": "São Luiz do Paraitinga, São Paulo, Brazil", "es": "São Luiz do Paraitinga, São Paulo, Brasil" },
+          "country": "BRA",
+          "text": { "en": "Saci, a one-legged boy with a red cap and a pipe, sours the milk, knots horses' manes and travels in dust devils. Since 2004 the state of São Paulo has kept 31 October as his day.", "es": "El Saci, un muchacho de una sola pierna con gorro rojo y pipa, agria la leche, anuda las crines y viaja en remolinos de polvo. Desde 2004, el estado de São Paulo celebra su día el 31 de octubre." },
+          "details": { "en": "Catch his whirlwind in a sieve, take his cap, and he has to obey you. His name comes from Tupi, his skin and pipe from Africans in slavery, his cap perhaps from the goblins of Portugal. In 1917 the writer Monteiro Lobato asked newspaper readers what they knew of him and made a book of the answers. Lobato's own children's stories are read today with an argument, because of the racist way they speak of Black characters. The people of this small town, who say they are observers of Sacis, prefer him to imported pumpkins.", "es": "Atrapa su remolino con un cedazo, quítale el gorro y tendrá que obedecerte. Su nombre viene del tupí; su piel y su pipa, de los africanos esclavizados; el gorro, quizá de los duendes de Portugal. En 1917, el escritor Monteiro Lobato preguntó a los lectores de un diario qué sabían de él e hizo un libro con las respuestas. Los cuentos infantiles del propio Lobato se leen hoy con discusión, por la manera racista en que hablan de los personajes negros. La gente de este pueblo, que se dice observadora de sacis, lo prefiere a las calabazas importadas." },
+          "wiki": { "en": "Saci (folklore)", "es": "Sací" }
+        }
+      ]
+    }
+  ],
+  "outcome": { "en": "People on every continent tell of someone small, clever and badly behaved, and nothing shows that they all had him from one source. Some of the journeys are certain, though: the spider went to Jamaica in slave ships, the monkey walked to India on paper, and one joker in a turban wandered from Baghdad to Sicily and Tashkent. Scholars put the whole crowd on one shelf and wrote 'Trickster' on it. Those who live with Eshu, Raven, Coyote or Māui ask us to read the names one by one.", "es": "En todos los continentes se cuenta de alguien pequeño, listo y mal portado, y nada muestra que todos lo hayan recibido de una sola fuente. Pero algunos viajes son seguros: la araña fue a Jamaica en barcos de esclavos, el mono caminó a la India en el papel y un bromista de turbante anduvo de Bagdad a Sicilia y Taskent. Los estudiosos pusieron a toda la banda en un estante y escribieron «trickster». Quienes viven con Eshu, el Cuervo, Coyote o Māui nos piden leer los nombres uno por uno." },
+  "sources": [
+    {
+      "title": "Inana and Enki, translated in the Electronic Text Corpus of Sumerian Literature, University of Oxford",
+      "url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.3.1"
+    },
+    {
+      "title": "Lewis Hyde, Trickster Makes This World: Mischief, Myth, and Art (Farrar, Straus and Giroux, 1998)",
+      "url": "https://search.worldcat.org/search?q=Trickster+Makes+This+World+Hyde"
+    },
+    {
+      "title": "Martin L. West, Homeric Hymns, Homeric Apocrypha, Lives of Homer (Loeb Classical Library, 2003)",
+      "url": "https://search.worldcat.org/search?q=West+Homeric+Hymns+Homeric+Apocrypha+Loeb"
+    },
+    {
+      "title": "John Lindow, Norse Mythology: A Guide to the Gods, Heroes, Rituals, and Beliefs (Oxford University Press, 2001)",
+      "url": "https://search.worldcat.org/search?q=Norse+Mythology+Lindow"
+    },
+    {
+      "title": "Karen Smyers, The Fox and the Jewel: Shared and Private Meanings in Contemporary Japanese Inari Worship (University of Hawaii Press, 1999)",
+      "url": "https://search.worldcat.org/search?q=The+Fox+and+the+Jewel+Smyers"
+    },
+    {
+      "title": "André Bouwman and Bart Besamusca (eds), Of Reynaert the Fox (Amsterdam University Press, 2009)",
+      "url": "https://search.worldcat.org/search?q=Of+Reynaert+the+Fox+Bouwman+Besamusca"
+    },
+    {
+      "title": "UNESCO: Telling tradition of Nasreddin Hodja, Molla Nesreddin, Molla Ependi, Apendi, Afendi, Kozhanasyr and Nasriddin Afandi anecdotes (2022)",
+      "url": "https://ich.unesco.org/en/RL/telling-tradition-of-nasreddin-hodja-molla-nesreddin-molla-ependi-apendi-afendi-kozhanasyr-nasriddin-afandi-anecdotes-01705"
+    },
+    {
+      "title": "Ramón Laval, Cuentos de Pedro Urdemales (Santiago, 1925)",
+      "url": "https://search.worldcat.org/search?q=Cuentos+de+Pedro+Urdemales+Laval"
+    },
+    {
+      "title": "Glen Dudbridge, The Hsi-yu chi: A Study of Antecedents to the Sixteenth-Century Chinese Novel (Cambridge University Press, 1970)",
+      "url": "https://search.worldcat.org/search?q=The+Hsi-yu+chi+Dudbridge"
+    },
+    {
+      "title": "Frank Salomon and George Urioste, The Huarochirí Manuscript (University of Texas Press, 1991)",
+      "url": "https://search.worldcat.org/search?q=The+Huarochiri+Manuscript+Salomon+Urioste"
+    },
+    {
+      "title": "Gary Urton, At the Crossroads of the Earth and the Sky: An Andean Cosmology (University of Texas Press, 1981)",
+      "url": "https://search.worldcat.org/search?q=At+the+Crossroads+of+the+Earth+and+the+Sky+Urton"
+    },
+    { "title": "Museum Ulm: Ifá board, inventory AB 1486 (museum-digital)", "url": "https://bawue.museum-digital.de/object/2776" },
+    {
+      "title": "Samuel Crowther, A Vocabulary of the Yoruba Language (Seeleys, London, 1852)",
+      "url": "https://search.worldcat.org/search?q=Crowther+Vocabulary+of+the+Yoruba+Language"
+    },
+    {
+      "title": "Global Voices: Esu is not Satan: A Yoruba campaign against religious discrimination (7 January 2025)",
+      "url": "https://globalvoices.org/2025/01/07/esu-is-not-satan-a-yoruba-campaign-against-religious-discrimination/"
+    },
+    {
+      "title": "Museum of Glass, Tacoma: Preston Singletary, Raven and the Box of Daylight (2018)",
+      "url": "https://www.museumofglass.org/raven-box-of-daylight"
+    },
+    {
+      "title": "Bill Reid and Robert Bringhurst, The Raven Steals the Light (Douglas & McIntyre, 1984)",
+      "url": "https://search.worldcat.org/search?q=The+Raven+Steals+the+Light+Reid+Bringhurst"
+    },
+    { "title": "R. S. Rattray, Akan-Ashanti Folk-Tales (Clarendon Press, 1930)", "url": "https://archive.org/details/akanashantifolkt0000ratt" },
+    {
+      "title": "Emily Zobel Marshall, Anansi's Journey: A Story of Jamaican Cultural Resistance (University of the West Indies Press, 2012)",
+      "url": "https://search.worldcat.org/search?q=Anansis+Journey+Zobel+Marshall"
+    },
+    {
+      "title": "Jenifer Curnow, Wiremu Maihi Te Rangikāheke, c. 1815-1896, Kōtare (Victoria University of Wellington)",
+      "url": "https://ojs.victoria.ac.nz/kotare/article/view/658"
+    },
+    {
+      "title": "Edward Steere, Swahili Tales, as Told by Natives of Zanzibar (Bell & Daldy, 1870)",
+      "url": "https://search.worldcat.org/search?q=Swahili+Tales+Steere"
+    },
+    {
+      "title": "Florence Baer, Sources and Analogues of the Uncle Remus Tales (Academia Scientiarum Fennica, 1980)",
+      "url": "https://search.worldcat.org/search?q=Sources+and+Analogues+of+the+Uncle+Remus+Tales"
+    },
+    {
+      "title": "Archie Phinney, Nez Percé Texts (Columbia University Press, 1934)",
+      "url": "https://search.worldcat.org/search?q=Nez+Perce+Texts+Phinney"
+    },
+    {
+      "title": "Mourning Dove, Coyote Stories (Caxton, 1933; new edition by Jay Miller, University of Nebraska Press, 1990)",
+      "url": "https://search.worldcat.org/search?q=Coyote+Stories+Mourning+Dove"
+    },
+    {
+      "title": "Deanna Reder and Linda M. Morra (eds), Troubling Tricksters: Revisioning Critical Conversations (Wilfrid Laurier University Press, 2010)",
+      "url": "https://search.worldcat.org/search?q=Troubling+Tricksters+Reder+Morra"
+    },
+    {
+      "title": "São Paulo State Assembly: Law 11,669 of 13 January 2004, the Day of the Saci",
+      "url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2004/lei-11669-13.01.2004.html"
+    }
+  ]
+}

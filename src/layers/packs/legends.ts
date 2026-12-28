@@ -19,6 +19,7 @@ import { crowdOf, type Placed } from '../crowd';
 import { begunBy, dateText, happeningAt, thenKey, thenPlace, thenYear } from '../../then/filters';
 import { pick2 } from '../breeds-data';
 import { kin, LEGEND_BEHIND, LEGEND_KINDS, LEGEND_MOTIFS, SURE, type Choice, type Legend } from '../legends-data';
+import { LEGEND_STORIES } from '../legends-stories';
 import { summary, wikiHref, tx2, NEW_RING, inventionSize, INVENTIONS_APART } from './heritage';
 
 let APP: App | null = null;
@@ -90,7 +91,9 @@ function openCard(l: Legend, ui: Pick<LayerTapUi, 'card'>, inst: LayerInstance) 
         }))) : null,
       el('p', { class: 'legend-src' }, L('Sources: {0}', 'Fuentes: {0}', l.src.join(' · '))),
     );
-    const links: { label: string; href?: string }[] = [];
+    const links: { label: string; href?: string; onClick?: () => void }[] = [];
+    const big = LEGEND_STORIES.get(l.id);
+    if (big) links.push({ label: L('Open its story', 'Abrir su historia'), onClick: () => { window.atlas?.shell?.card.hide(); APP?.emit('open-story', 'myths', big.story, big.step, undefined, big.item); } });
     if (l.w[0] || l.w[1]) links.push({ label: 'Wikipedia', href: wikiHref({ en: l.w[0], es: l.w[1] }) });
     show(l.i, nameOf(l), [l.sa ? L('A sacred story of {0}', 'Una historia sagrada: {0}', pick2(l.sa[0])) : `${k.icon} ${tx2(k.label)}`, tx2(def.name)].join(' · '), rows, links, [], image, extra);
   });

@@ -9,6 +9,7 @@ The time-travel collections share the story format of Wars and conquests:
 | Great structures | `scripts/data/structures/` | where and when great structures were built, by whom, why and how |
 | Homes, streets and daily life | `scripts/data/living/` | how ordinary things are made and used, then and now, all over the world: homes, building materials, flats, streets, city plans, water, drains and toilets; rubbish, light, heat, kitchens, washing, beds, clothes, transport, shops, school, fire and burial (see [Homes, streets and daily life](#homes-streets-and-daily-life) below) |
 | Customs and society | `scripts/data/society/` | how people have lived together and how the rules changed: marriage, love and gender, greetings, table manners, hats and veils, women's lives, children at work, slavery, castes and ranks, strangers, taboos and offerings (see [Customs and society](#customs-and-society) below) |
+| Myths and legends | `scripts/data/myths/` | how the great tales were born, travelled and changed: floods, creation, dragons, tricksters, the land of the dead, legends that may remember a real event, King Arthur, vampires, lands that never were, monsters (see [Myths and legends](#myths-and-legends) below) |
 | Peoples and civilizations | `scripts/data/people/` | human origins and migrations, and where civilizations rose and fell, with their capitals, works and what remains |
 | Life through time | `scripts/data/life/` | the story of life on the drifting continents: first life, fossils, extinctions, dinosaurs, mammals, the Ice Age, tamed animals, species then and now (see [Life through time](#life-through-time) below) |
 | Games of the world | `scripts/data/games/` | every Summer and Winter Olympics and every men's and women's World Cup, with the countries that took part, medals, champions and boycotts; the Tour de France and the great marathons (see [Games of the world](#games-of-the-world) below) |
@@ -616,6 +617,20 @@ in `scripts/data/customs/past/`: a story must not contradict them, and they are 
 - **Colours take no side:** on a map of laws or habits, those of the customs map: usual `#1f6fb2`, accepted `#8ecae6`, frowned
   upon `#f7a23b`, against the law `#c22f2f`.
 - **Not asked in the quizzes:** items of the categories `slavery`, `offering` and `childhood`.
+
+## Myths and legends
+
+Folder `scripts/data/myths/`, since v0.104.0. A story follows one tale or one idea through time: who told it, when it was first
+written down, how it travelled and changed, what may lie behind it and what people have done with it. The map of single myths and
+legends is in `scripts/data/legends/`: a story must not contradict it, and it is the first place to look for facts.
+
+- **Three dates, never mixed:** when a tale is set, when it was first written down or painted, and how old it may be. Steps go by
+  the date of a version or a find, not by the date the tale is set in. "The oldest" is "the oldest known".
+- **The same idea is not a common origin.** Say what is known to have travelled, what is argued and by whom, and what may be chance.
+- **Say how sure we are** of a real event behind a tale. Favourite explanations that scholars reject are told as such.
+- **Living religions:** their stories are sacred stories, not myths: what the text says, what believers hold and what historians
+  know, side by side. **Indigenous stories** only as their peoples have published or openly shared them, named by their own name.
+- **Uses and harms:** claims to land and power, panics, racism, hoaxes, and tourism.
 
 ## World Heritage
 

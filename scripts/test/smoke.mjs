@@ -12509,6 +12509,70 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   }
 }
 
+// 106. The big stories of the myths and legends (v0.104.0), on a phone. Their tile in Time travel lists the ten stories and
+// leads to the map of single legends; a legend's card there opens the big story at the step that tells it, with that item's
+// card; a story opens at its first step and ends today. The search finds a story and a famous subject told inside one. In
+// Spanish the names and texts are Spanish.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=0,30,1.4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg), wait = (ms) => page.waitForTimeout(ms);
+  const M = () => { const m = window.atlas.time.stories.myths; return { mode: window.atlas.app.mode, story: m.story?.id, step: m.step ?? m.i ?? null, bar: document.querySelector('.warbar .wb-title')?.textContent ?? '', card: document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '' }; };
+  await page.tap('[data-dock="explore"]'); await wait(250); await page.tap('.menu [data-menu="time"]'); await wait(300);
+  await F(() => [...document.querySelectorAll('.mode-card')].find((c) => c.textContent.includes('Myths and legends'))?.click());
+  await page.waitForSelector('.war-card', { timeout: 15000 }).catch(() => {});
+  const TEN = ['the-great-flood', 'how-the-world-began', 'here-be-dragons', 'tricksters', 'the-land-of-the-dead', 'lands-that-never-were', 'when-legends-remember', 'king-arthur', 'vampires-and-dracula', 'from-sea-serpents-to-bigfoot'];
+  const cards = await F(() => [...document.querySelectorAll('.war-card')].map((c) => [c.dataset.war, c.innerText.replace(/\s+/g, ' ').length])), missing = TEN.filter((id) => !cards.some((c) => c[0] === id));
+  check(!missing.length && cards.every((c) => c[1] > 60), `Myths and legends: ${cards.length} stories, each with what it tells${missing.length ? ` (missing ${missing.join(', ')})` : ''}`);
+  await F(() => document.querySelector('.story-browse-all[data-filter="legends"]')?.click());
+  await page.waitForFunction(() => window.atlas.app.instance('legends')?.ready, null, { timeout: 30000 }).catch(() => {});
+  check(await F(() => window.atlas.app.isActive('legends') && !document.querySelector('.sheet:not([hidden]) .war-card')), 'from the stories to the map of single legends');
+
+  // From a legend's card to the big story that tells it, at its step and with its card open.
+  const all = await F(async () => (await (await fetch('data/legends/legends.json')).json()).legends.map((l) => ({ id: l.id, name: l.n[0] })));
+  for (const [id, story, word] of [['bridge-of-the-gods', 'when-legends-remember', /The mountain in the river/], ['anansi', 'tricksters', /Ananse at home/], ['yeti', 'from-sea-serpents-to-bigfoot', /The scalp that went to London/]]) {
+    await F((n) => { const a = window.atlas.app, l = a.instance('legends'), it = l.def.search((x) => (x === n ? 100 : 0), l, 'en')[0]; it.open({ card: (...x) => window.atlas.shell.card.showCustom(...x) }); }, all.find((l) => l.id === id).name);
+    await wait(700);
+    await F(() => [...document.querySelectorAll('.country-card:not([hidden]) button, .country-card:not([hidden]) a')].find((b) => b.textContent.trim() === 'Open its story')?.click());
+    await page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {}); await wait(2200);
+    const m = await F(M);
+    check(m.mode === 'myths' && m.story === story && !!m.bar && word.test(m.card), `${id}: "Open its story" → ${m.story}, "${m.bar}"; card: ${m.card.slice(0, 80)}`);
+    await F(() => document.querySelector('.warbar .wb-exit')?.click()); await wait(900);
+    await F(() => window.atlas.app.activate('legends')); await wait(400);
+  }
+
+  // A story from its first step to today, with a marker's card.
+  await F(() => window.atlas.time.stories.myths.open('the-great-flood', 0));
+  await page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {}); await wait(1500);
+  await F(() => { const m = window.atlas.time.stories.myths; m.pause(); m.go(1, { user: true }); }); await wait(2500);
+  const it = await F(() => { const m = window.atlas.time.stories.myths, r = window.atlas.app.renderer.canvasRect(), v = window.atlas.app.renderer.view, bar = document.querySelector('.warbar').getBoundingClientRect();
+    for (const k of m.c.steps[1].show ?? []) { const x = m.c.items[k], p = x && v.project(x.at[0], x.at[1]); if (p && p[0] > 20 && p[0] < r.width - 20 && p[1] > 90 && p[1] < bar.top - r.top - 20) return { name: x.name.en, at: [r.left + p[0], r.top + p[1]] }; } return null; });
+  if (it) await page.touchscreen.tap(it.at[0], it.at[1]);
+  await wait(900);
+  const card = (await F(M)).card;
+  check(!!it && card.length > 80, `a marker's card (${it?.name}): ${card.slice(0, 100)}`);
+  await F(() => { const m = window.atlas.time.stories.myths; window.atlas.shell.card.hide(); m.go(m.c.steps.length - 1, { user: true }); }); await wait(1500);
+  const last = await F(() => { const st = window.atlas.time.stories.myths.c.steps.at(-1); return [st.date, document.querySelector('.warbar .wb-title')?.textContent ?? '']; });
+  check(/^20[12]\d/.test(String(last[0])), `the last step is today: "${last[1]}" (${last[0]})`);
+  await F(() => document.querySelector('.warbar .wb-exit')?.click()); await wait(1000);
+
+  const find = async (text) => {
+    await F(() => { if (!window.atlas.shell.search.isOpen) window.atlas.shell.search.open(); });
+    await page.waitForFunction(() => { const s = window.atlas.shell.search; return s.places && s.loading.size === 0; }, null, { timeout: 60000 }).catch(() => {});
+    await page.fill('.search-field', text); await wait(300);
+    return F(() => [...document.querySelectorAll('.search-results .search-item')].map((b) => b.innerText.replace(/\s+/g, ' ').trim()).filter(Boolean).slice(0, 5));
+  };
+  const found = []; for (const [w, r] of [['Holy Grail', /Grail/], ['Black Sea deluge', /Black Sea/], ['Shangri-La', /Shangri/], ['cryptozoology', /Bigfoot/], ['Vlad Tepes', /Vlad/]]) found.push([w, await find(w), r]);
+  check(found.every(([, l, r]) => l.some((x) => r.test(x) && /Myths and legends/.test(x))), `the search: ${found.map(([w, l]) => `"${w}" → ${l[0]}`).join('; ')}`);
+  check(!errors.length, `no page errors in the big stories${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+  const es = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=0,30,1.4&lang=es');
+  await es.page.evaluate(() => window.atlas.time.stories.myths.open('vampires-and-dracula', 0));
+  await es.page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {}); await es.page.waitForTimeout(1500);
+  const esBar = await es.page.evaluate(() => { const m = window.atlas.time.stories.myths, st = m.c.steps[0]; return { title: document.querySelector('.warbar .wb-title')?.textContent ?? '', want: st.title.es, same: st.title.es === st.title.en }; });
+  check(esBar.title.includes(esBar.want) && !esBar.same && !es.errors.length, `en español: ${esBar.title}`);
+  await es.ctx.close();
+}
+
 await browser.close();
 console.log(failures.length ? `\n${failures.length} check(s) failed` : '\nall checks passed');
 process.exit(failures.length ? 1 : 0);

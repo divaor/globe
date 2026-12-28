@@ -1,0 +1,1001 @@
+{
+  "id": "when-legends-remember",
+  "name": { "en": "When legends remember", "es": "Cuando las leyendas recuerdan" },
+  "icon": "🌋",
+  "era": "contemporary",
+  "region": { "en": "The whole world", "es": "Todo el mundo" },
+  "start": "-700",
+  "end": "2026",
+  "summary": { "en": "A drowned city, a mountain that fell in, a grave on a forbidden island: tales that may hold something that really happened. For each one, what has been shown, what is likely, and who disagrees.", "es": "Una ciudad ahogada, una montaña que se hundió, una tumba en una isla prohibida: relatos que quizá guardan algo que pasó de verdad. En cada caso, qué se ha demostrado, qué es probable y quién no está de acuerdo." },
+  "camera": { "lon": -160, "lat": 20, "zoom": 1.1 },
+  "sides": [
+    { "id": "cascadia", "name": { "en": "The coast shaken in 1700", "es": "La costa sacudida en 1700" }, "color": "#c0392b" },
+    { "id": "drowned", "name": { "en": "Land drowned since the Ice Age (rough)", "es": "Tierra ahogada desde la Edad de Hielo (aproximada)" }, "color": "#2e6f9e" }
+  ],
+  "steps": [
+    {
+      "date": "-700",
+      "title": { "en": "A city in a poem", "es": "Una ciudad en un poema" },
+      "text": { "en": "Homer sang of a war at Troy some 500 years after it could have happened. The city was real, and a few of his verses are very old. The war as he tells it has never been shown.", "es": "Homero cantó una guerra en Troya unos 500 años después de cuando pudo ocurrir. La ciudad fue real y algunos versos son muy antiguos. La guerra, tal como él la cuenta, nunca se ha demostrado." },
+      "details": { "en": "People tell stories for many reasons, and keeping a record is only one of them. Yet now and then a tale does hold something that happened: a wave, an eruption, a chief's grave. This story follows the best cases, and some famous bad ones, with the same three questions each time. Did the event happen? Geologists and archaeologists can often say. Was the tale there before the scholars came? Tellers learn from visitors too. And is the link between tale and event shown, or only pleasing? Troy taught everyone to be careful. Heinrich Schliemann dug there from 1870 to find Homer's war, and cut straight through the layers of that age to a town a thousand years older. Since then Hittite tablets have given the city a name, a king and some trouble with Greeks from over the sea. No tablet mentions Helen, ten years or a wooden horse.", "es": "La gente cuenta historias por muchas razones, y guardar un registro es solo una de ellas. Aun así, de vez en cuando un relato conserva algo que pasó: una ola, una erupción, la tumba de un jefe. Esta historia sigue los mejores casos, y algunos malos muy famosos, siempre con las mismas tres preguntas. ¿Ocurrió el suceso? Geólogos y arqueólogos suelen poder decirlo. ¿Existía el relato antes de que llegaran los estudiosos? Quienes cuentan también aprenden de las visitas. Y el lazo entre relato y suceso, ¿está demostrado o solo nos gusta? Troya enseñó a todos a tener cuidado. Heinrich Schliemann excavó allí desde 1870 para encontrar la guerra de Homero, y atravesó las capas de esa época hasta una ciudad mil años más vieja. Después, las tablillas hititas le han dado a la ciudad un nombre, un rey y problemas con unos griegos del otro lado del mar. Ninguna menciona a Helena, ni diez años, ni un caballo de madera." },
+      "camera": { "lon": 29.2, "lat": 39, "zoom": 6.5 },
+      "places": [
+        {
+          "id": "troy-hisarlik",
+          "name": { "en": "The burnt city on the hill", "es": "La ciudad quemada de la colina" },
+          "icon": "🏰",
+          "date": "-1180",
+          "at": [26.2389, 39.9575],
+          "cat": "find",
+          "type": "site",
+          "place": { "en": "Hisarlık (Troy), Turkey", "es": "Hisarlık (Troya), Turquía" },
+          "country": "TUR",
+          "text": { "en": "A strong Bronze Age city with sloping stone walls stood here, with a lower town around it. It burned about 1180 BC, perhaps in a war. Who burned it, nobody knows.", "es": "Aquí hubo una ciudad fuerte de la Edad del Bronce, con murallas inclinadas y una ciudad baja alrededor. Se quemó hacia 1180 a. C., quizá en una guerra. Nadie sabe quién la quemó." },
+          "details": { "en": "Nine cities lie on top of one another in this mound. The one that was rich when Greek palaces were rich, called Troy VI, was wrecked about 1300 BC, many think by an earthquake. The next was poorer and more crowded, with big jars sunk into the floors, and it ended in fire. Sling stones and a few arrowheads lay about, and some bones without a grave. That fits a siege, though not one of ten years, and not a fleet of a thousand ships. Scholars still divide into three camps: one war, several small ones that singers melted together, or none.", "es": "En este montículo hay nueve ciudades, una encima de otra. La que era rica cuando eran ricos los palacios griegos, llamada Troya VI, quedó destruida hacia 1300 a. C.; muchos creen que por un terremoto. La siguiente fue más pobre y apretada, con grandes tinajas hundidas en los pisos, y terminó en un incendio. Había piedras de honda, algunas puntas de flecha y huesos sin tumba. Eso cuadra con un asedio, aunque no con uno de diez años ni con mil barcos. Los estudiosos siguen divididos en tres bandos: una guerra, varias pequeñas que los cantores fundieron en una, o ninguna." },
+          "wiki": { "en": "Troy", "es": "Troya" },
+          "whs": 849
+        },
+        {
+          "id": "hittite-wilusa",
+          "name": { "en": "Wilusa on a clay tablet", "es": "Wilusa en una tablilla de barro" },
+          "icon": "🧱",
+          "date": "-1280",
+          "at": [34.6153, 40.0197],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Hattusa, Turkey", "es": "Hattusa, Turquía" },
+          "country": "TUR",
+          "text": { "en": "About 1280 BC a Hittite king made a treaty with Alaksandu, ruler of Wilusa. The place is very probably Homer's Ilios. And Homer's Paris has a second name: Alexandros.", "es": "Hacia 1280 a. C. un rey hitita hizo un tratado con Alaksandu, señor de Wilusa. El lugar es muy probablemente la Ilión de Homero. Y el Paris de Homero tiene un segundo nombre: Alejandro." },
+          "details": { "en": "The archives of the Hittite capital were dug up from 1906. Besides the treaty, letters speak of a quarrel over Wilusa with the king of Ahhiyawa, probably a Mycenaean Greek land, and of a troublemaker who raids the coast and sails away. So Greeks and Hittites did get in each other's way near Troy in the century before it burned. Here the wish to find more begins. Alaksandu was a loyal ally of the Hittites, not a prince who stole a queen, and the likeness of the names may be an accident of memory, or no more than that Alexandros was a name people used. The tablets give the poem a place on the map. They don't give it a plot.", "es": "Los archivos de la capital hitita se desenterraron desde 1906. Además del tratado, unas cartas hablan de una disputa por Wilusa con el rey de Ahhiyawa, probablemente un país griego micénico, y de un agitador que saquea la costa y se va en barco. Así que griegos e hititas sí se estorbaron cerca de Troya en el siglo anterior al incendio. Ahí empiezan las ganas de encontrar más. Alaksandu era un aliado leal de los hititas, no un príncipe que robó a una reina, y el parecido de los nombres puede ser un accidente de la memoria, o solo que Alejandro era un nombre corriente. Las tablillas le dan al poema un lugar en el mapa. No le dan un argumento." },
+          "wiki": { "en": "Alaksandu", "es": "Alaksandu" },
+          "whs": 377
+        },
+        {
+          "id": "boars-tusk-helmet",
+          "name": { "en": "A helmet the singers remembered", "es": "Un casco que los cantores recordaban" },
+          "icon": "🪖",
+          "date": "-1300",
+          "at": [23.7325, 37.9891],
+          "cat": "art",
+          "type": "work",
+          "place": { "en": "National Archaeological Museum, Athens, Greece (from Mycenae)", "es": "Museo Arqueológico Nacional, Atenas, Grecia (de Micenas)" },
+          "country": "GRC",
+          "text": { "en": "Homer describes a leather cap covered with rows of boars' teeth. Nobody had worn one for centuries. Then diggers found the plates in Mycenaean graves: the song had kept a picture of something lost.", "es": "Homero describe un gorro de cuero cubierto de hileras de dientes de jabalí. Hacía siglos que nadie lo usaba. Luego aparecieron las placas en tumbas micénicas: el canto guardaba la imagen de algo perdido." },
+          "details": { "en": "It is in book 10 of the Iliad, where Odysseus borrows the helmet for a raid by night. One helmet took the tusks of dozens of animals, so it was a treasure, and Homer tells how it passed from hand to hand, stolen, given and inherited. Perhaps the verses were handed down with the old song. Perhaps somebody had seen such a thing in an opened tomb. Either way it is the best proof that oral poetry can carry a true detail across four or five hundred years, right in the middle of gods, talking horses and invented speeches. A true helmet doesn't make the rest true.", "es": "Está en el canto 10 de la Ilíada, donde Odiseo pide prestado el casco para una incursión nocturna. Cada casco llevaba colmillos de decenas de animales, así que era un tesoro, y Homero cuenta cómo pasó de mano en mano, robado, regalado y heredado. Quizá los versos bajaron con el canto antiguo. Quizá alguien había visto uno en una tumba abierta. En los dos casos es la mejor prueba de que la poesía oral puede llevar un detalle verdadero a través de cuatro o cinco siglos, en medio de dioses, caballos que hablan y discursos inventados. Un casco verdadero no hace verdadero lo demás." },
+          "wiki": { "en": "Boar's tusk helmet", "es": "Casco de colmillos de jabalí" }
+        }
+      ]
+    },
+    {
+      "date": "-500",
+      "title": { "en": "Fire on the cities of the plain", "es": "Fuego sobre las ciudades de la llanura" },
+      "text": { "en": "Genesis tells how God destroyed Sodom with sulphur and fire. No ruin has been shown to be Sodom. In 2021 a paper said that a meteor had done it; in 2025 the journal withdrew the paper.", "es": "El Génesis cuenta que Dios destruyó Sodoma con azufre y fuego. Ninguna ruina ha resultado ser Sodoma. En 2021 un estudio dijo que fue un meteoro; en 2025 la revista lo retiró." },
+      "details": { "en": "This account is holy to Jews, Christians and Muslims. They read in it a judgement on cruelty, a duty to guests and a warning; in the Quran Lut is a prophet whose people would not listen. Prophets of the 8th century BC already speak of Sodom as something everybody knows. Genesis as we have it was put together about the 6th or 5th century BC. Historians can say less than most documentaries do. The land itself speaks: pillars of salt, lumps of sulphur, tar that floats up from the bottom of the Dead Sea, and a fault that shakes the whole valley. Ruined towns lie along the shore. But a ruin doesn't tell its name, and a burnt layer proves little, since most ancient towns burned at some time. Believers do not need a crater for their faith. The case of 2021 shows how strong the wish for one is.", "es": "Este relato es sagrado para judíos, cristianos y musulmanes. Leen en él un juicio contra la crueldad, un deber con los huéspedes y una advertencia; en el Corán, Lut es un profeta al que su pueblo no quiso oír. Los profetas del siglo VIII a. C. ya hablan de Sodoma como de algo que todos conocen. El Génesis, tal como lo tenemos, se compuso hacia los siglos VI o V a. C. Los historiadores pueden decir menos que la mayoría de los documentales. La tierra misma habla: columnas de sal, trozos de azufre, alquitrán que sube del fondo del mar Muerto y una falla que sacude todo el valle. En la orilla hay ciudades en ruinas. Pero una ruina no dice su nombre, y una capa quemada prueba poco, porque casi todas las ciudades antiguas ardieron alguna vez. Quienes creen no necesitan un cráter para su fe. El caso de 2021 muestra cuánto se desea encontrar uno." },
+      "camera": { "lon": 35.65, "lat": 31.42, "zoom": 22 },
+      "places": [
+        {
+          "id": "lots-cave",
+          "name": { "en": "Lot's Cave", "es": "La cueva de Lot" },
+          "icon": "⛪",
+          "date": "600",
+          "at": [35.4944, 31.0439],
+          "cat": "sacred",
+          "type": "site",
+          "place": { "en": "Deir 'Ain 'Abata, near Safi, Jordan", "es": "Deir Ain Abata, cerca de Safi, Jordania" },
+          "country": "JOR",
+          "text": { "en": "Above the south end of the Dead Sea, monks built a church round a cave where Lot and his daughters were said to have sheltered. Pilgrims came; later, Muslims also left their prayers on its walls.", "es": "Al sur del mar Muerto, unos monjes levantaron una iglesia en torno a una cueva donde se decía que se refugiaron Lot y sus hijas. Llegaron peregrinos, y más tarde también musulmanes dejaron allí sus oraciones." },
+          "details": { "en": "The mosaic map of Madaba, made in the 6th century, marks a church of Saint Lot here, and in the 1980s archaeologists found it, with Greek inscriptions calling on Lot. Inside the cave people had left things long before the monks, from the Bronze Age on. That shows how old the visits are. It doesn't show what the first visitors believed, or that anybody hid here from a fire. A story and a place can grow together: a strange shore asks for an explanation, and a famous story needs somewhere to be visited. The mosaics are now in a museum below the hill, at the lowest place on Earth.", "es": "El mapa de mosaico de Madaba, del siglo VI, marca aquí una iglesia de San Lot, y en los años ochenta los arqueólogos la encontraron, con inscripciones griegas que invocan a Lot. Dentro de la cueva la gente había dejado cosas mucho antes de los monjes, desde la Edad del Bronce. Eso muestra lo antiguas que son las visitas. No muestra qué creían los primeros visitantes, ni que alguien se escondiera aquí de un incendio. Un relato y un lugar pueden crecer juntos: una orilla extraña pide una explicación, y una historia famosa necesita un sitio que visitar. Los mosaicos están hoy en un museo al pie de la colina, en el lugar más bajo de la Tierra." },
+          "wiki": { "en": "Monastery of St Lot", "es": "" }
+        },
+        {
+          "id": "bab-edh-dhra",
+          "name": { "en": "The town with the great cemetery", "es": "La ciudad del gran cementerio" },
+          "icon": "🪦",
+          "date": "-2300",
+          "at": [35.5342, 31.2536],
+          "cat": "find",
+          "type": "site",
+          "place": { "en": "Bab edh-Dhra, Jordan", "es": "Bab edh-Dhra, Jordania" },
+          "country": "JOR",
+          "text": { "en": "A walled town by the Dead Sea that ended in ruins in the third millennium BC. Since the 1970s some have proposed it, and its neighbour Numeira, as Sodom and Gomorrah. Its age is the difficulty.", "es": "Una ciudad amurallada junto al mar Muerto que acabó en ruinas en el tercer milenio a. C. Desde los años setenta algunos la proponen, junto con su vecina Numeira, como Sodoma y Gomorra. El problema es su edad." },
+          "details": { "en": "Thousands of people were buried beside the town over many centuries, in shafts and brick houses for the dead. When diggers saw its fallen walls and the ash at Numeira, the Bible came to mind at once. Could a shore of ruins have kept a memory of its end? It could. But the two towns seem to have fallen at different times, and some 1,500 years lie between them and the first prophets who name Sodom. It is also possible that later herders saw the ruins, as we do, and asked the same question. A story may start from ruins without remembering what made them.", "es": "Durante muchos siglos se enterró a miles de personas junto a la ciudad, en pozos y en casas de ladrillo para los muertos. Cuando los excavadores vieron los muros caídos y la ceniza de Numeira, enseguida pensaron en la Biblia. ¿Pudo una orilla de ruinas guardar el recuerdo de su final? Pudo. Pero las dos ciudades parecen haber caído en momentos distintos, y unos 1500 años las separan de los primeros profetas que nombran Sodoma. También es posible que pastores posteriores vieran las ruinas, como nosotros, y se hicieran la misma pregunta. Un relato puede nacer de unas ruinas sin recordar qué las causó." },
+          "wiki": { "en": "Bab edh-Dhra", "es": "Bab edh-Dhra" }
+        },
+        {
+          "id": "tall-el-hammam-paper",
+          "name": { "en": "The meteor that was taken back", "es": "El meteoro que fue retirado" },
+          "icon": "☄️",
+          "date": "2021-09-20",
+          "at": [35.6735, 31.8402],
+          "cat": "hoax",
+          "type": "event",
+          "place": { "en": "Tall el-Hammam, Jordan", "es": "Tall el-Hammam, Jordania" },
+          "country": "JOR",
+          "text": { "en": "In 2021 a team wrote in Scientific Reports that an exploding meteor had flattened this town about 1650 BC, and that Sodom might be its memory. In April 2025 the journal retracted the paper.", "es": "En 2021 un equipo escribió en Scientific Reports que un meteoro había arrasado esta ciudad hacia 1650 a. C. y que Sodoma podía ser su recuerdo. En abril de 2025 la revista retiró el artículo." },
+          "details": { "en": "The news went round the world: melted pottery, broken bones, salt blown over the fields. Other scientists looked closer. They answered that ordinary fires and kilns can melt clay, that the signs of a blast had been misread, and that some pictures had been retouched. The editors concluded that the data did not support the claim. The authors disagree, and in 2025 they published a longer version in another journal, one devoted to impacts. So the matter stands: a big ruined town of the Bronze Age, a fire that needs explaining, and a meteor that few specialists outside the team accept.", "es": "La noticia dio la vuelta al mundo: cerámica fundida, huesos rotos, sal arrojada sobre los campos. Otros científicos miraron más de cerca. Respondieron que un incendio o un horno corriente pueden fundir la arcilla, que las señales de una explosión estaban mal leídas y que algunas fotos se habían retocado. Los editores concluyeron que los datos no sostenían la afirmación. Los autores no están de acuerdo, y en 2025 publicaron una versión más larga en otra revista, dedicada a los impactos. Así está el asunto: una gran ciudad arruinada de la Edad del Bronce, un incendio por explicar y un meteoro que pocos especialistas de fuera del equipo aceptan." },
+          "wiki": { "en": "Tell el-Hammam", "es": "Tell el-Hammam" }
+        }
+      ]
+    },
+    {
+      "date": "-373",
+      "title": { "en": "The sea takes Helike", "es": "El mar se lleva Hélice" },
+      "text": { "en": "One winter night in 373 BC an earthquake and the sea swallowed the Greek city of Helike. Nobody doubted that it had happened. What was lost was the place, until ruins came up in 2001.", "es": "Una noche de invierno de 373 a. C., un terremoto y el mar se tragaron la ciudad griega de Hélice. Nadie dudó de que hubiera pasado. Lo que se perdió fue el lugar, hasta que en 2001 aparecieron ruinas." },
+      "details": { "en": "Here we can watch a legend being made around a real disaster. Heracleides, who was alive at the time, wrote that the city stood twelve stadia from the sea, about two kilometres, that everything vanished in one night, and that two thousand men sent to help could not bring out the dead. He also gave the reason: Poseidon was angry, because the people of Helike had refused Greeks from Ionia a statue of the god. Later writers added that mice, snakes and beetles had left the town five days before. In 2001 archaeologists found walls of the right age under the plain, buried in the mud of a vanished lagoon: the sea had come in, and the land had since grown over it. Because Plato wrote about Atlantis a few years later, many think of Helike when they read him. That is possible. It is not in any text.", "es": "Aquí podemos ver cómo se forma una leyenda alrededor de un desastre real. Heraclides, que vivía entonces, escribió que la ciudad estaba a doce estadios del mar, unos dos kilómetros, que todo desapareció en una noche y que dos mil hombres enviados a ayudar no pudieron recuperar a los muertos. También dio la causa: Poseidón estaba enojado, porque la gente de Hélice había negado a los griegos de Jonia una estatua del dios. Autores posteriores añadieron que ratones, serpientes y escarabajos se habían ido cinco días antes. En 2001 los arqueólogos hallaron muros de esa época bajo la llanura, enterrados en el lodo de una laguna desaparecida: el mar había entrado y la tierra creció después encima. Como Platón escribió sobre la Atlántida pocos años más tarde, muchos piensan en Hélice al leerlo. Es posible. Ningún texto lo dice." },
+      "camera": { "lon": 23.9, "lat": 37.3, "zoom": 10 },
+      "places": [
+        {
+          "id": "helike",
+          "name": { "en": "The drowned city of Helike", "es": "La ciudad hundida de Hélice" },
+          "icon": "🌊",
+          "date": "-373",
+          "at": [22.1333, 38.2167],
+          "cat": "flood",
+          "type": "site",
+          "place": { "en": "Rizomylos, near Aigio, Greece", "es": "Rizómilos, cerca de Eyio, Grecia" },
+          "country": "GRC",
+          "text": { "en": "Head of the league of Achaean cities, with a famous temple of Poseidon. Searchers looked for it under the gulf for decades. It turned out to lie under vineyards and orange trees, on dry land.", "es": "Era cabeza de la liga de ciudades aqueas y tenía un famoso templo de Poseidón. Durante décadas la buscaron bajo el golfo. Resultó que estaba bajo viñas y naranjos, en tierra firme." },
+          "details": { "en": "The clue was one Greek word. The ancient writers say the city sank into a 'poros', which everyone took for the open gulf. Dora Katzonopoulou and Steven Soter wondered whether it could mean a lagoon, and started drilling the coastal plain in the 1990s. The cores brought up pottery; in 2001 trenches showed buildings of the 4th century BC, knocked down and covered by lagoon mud with shells in it. Below lay a much older town of about 2400 BC, which seems to have met the same end. The ground here is a delta on top of active faults: when they slip, it shakes, sinks and slides.", "es": "La pista fue una palabra griega. Los autores antiguos dicen que la ciudad se hundió en un «poros», que todos entendían como el golfo abierto. Dora Katzonopoulou y Steven Soter se preguntaron si podía ser una laguna, y en los años noventa empezaron a perforar la llanura costera. Las muestras sacaron cerámica; en 2001 las zanjas mostraron edificios del siglo IV a. C., derribados y cubiertos por lodo de laguna con conchas. Debajo había una ciudad mucho más antigua, de hacia 2400 a. C., que parece haber acabado igual. El suelo es aquí un delta sobre fallas activas: cuando se mueven, tiembla, se hunde y se desliza." },
+          "wiki": { "en": "Helike", "es": "Hélice (ciudad)" }
+        },
+        {
+          "id": "poseidon-under-the-strait",
+          "name": { "en": "A god standing under the water", "es": "Un dios de pie bajo el agua" },
+          "icon": "🔱",
+          "date": "-230",
+          "at": [22.0833, 38.2519],
+          "cat": "text",
+          "type": "event",
+          "place": { "en": "Aigio, Greece", "es": "Eyio, Grecia" },
+          "country": "GRC",
+          "text": { "en": "Some 140 years after the disaster the scholar Eratosthenes came to see the place. Ferrymen told him of a bronze Poseidon still upright on the bottom, holding a sea horse and tearing fishing nets.", "es": "Unos 140 años después del desastre, el sabio Eratóstenes fue a ver el lugar. Los barqueros le hablaron de un Poseidón de bronce todavía de pie en el fondo, con un caballito de mar en la mano, que rompía las redes." },
+          "details": { "en": "Eratosthenes was the man who measured the size of the Earth, and he wrote down what he heard; Strabo copied it. It may be true, for walls could be seen in the shallow water for a long time, and Pausanias still speaks of them about AD 170. It is also a perfect story: the god who sank the city stands there on guard. Statues are heavy, bronze is valuable, and no one has found this one. Five generations were enough for a city to become a warning.", "es": "Eratóstenes es quien midió el tamaño de la Tierra, y anotó lo que oyó; Estrabón lo copió. Puede ser cierto, porque durante mucho tiempo se vieron muros en el agua baja, y Pausanias todavía los menciona hacia 170 d. C. También es un relato perfecto: el dios que hundió la ciudad se queda allí de guardia. Las estatuas pesan, el bronce vale dinero y nadie ha encontrado esta. Cinco generaciones bastaron para que una ciudad se volviera una advertencia." },
+          "wiki": { "en": "Eratosthenes", "es": "Eratóstenes" }
+        },
+        {
+          "id": "thera",
+          "name": { "en": "Thera, and what it did not make", "es": "Tera, y lo que no creó" },
+          "icon": "🌋",
+          "date": "-1600",
+          "at": [25.3958, 36.4042],
+          "cat": "earth",
+          "type": "event",
+          "place": { "en": "Santorini, Greece", "es": "Santorini, Grecia" },
+          "country": "GRC",
+          "text": { "en": "About 1600 BC this island blew apart and buried the town of Akrotiri. It has been called the source of Atlantis, of the plagues of Egypt and of the parting of the sea. None of that has been shown.", "es": "Hacia 1600 a. C. esta isla voló en pedazos y enterró la ciudad de Akrotiri. La han llamado origen de la Atlántida, de las plagas de Egipto y de la apertura del mar. Nada de eso se ha demostrado." },
+          "details": { "en": "It was one of the great eruptions of the last 5,000 years, so people expect it to have left a legend. The trouble is dates and distance. Plato puts Atlantis outside the Pillars of Heracles, 9,000 years before Solon, and tells of a sinking, not an eruption. The Bible names no volcano, and for Jews, Christians and Muslims the crossing of the sea is an act of God that needs no ash cloud. No Greek story says plainly that an island exploded. This may be the real lesson: a disaster can be enormous and leave no tale that we can recognise.", "es": "Fue una de las grandes erupciones de los últimos 5000 años, y por eso se espera que haya dejado una leyenda. El problema son las fechas y las distancias. Platón pone la Atlántida más allá de las Columnas de Heracles, 9000 años antes de Solón, y cuenta un hundimiento, no una erupción. La Biblia no nombra ningún volcán, y para judíos, cristianos y musulmanes el paso del mar es un acto de Dios que no necesita ceniza. Ningún relato griego dice claramente que explotó una isla. Quizá esa sea la lección: un desastre puede ser enorme y no dejar ningún relato que sepamos reconocer." },
+          "wiki": { "en": "Minoan eruption", "es": "Erupción minoica" }
+        }
+      ]
+    },
+    {
+      "date": "220",
+      "title": { "en": "Giants in the smoke", "es": "Gigantes en el humo" },
+      "text": { "en": "Cassius Dio wrote that huge men were seen on Vesuvius before it buried Pompeii in 79, and that many took the smoke for the giants rising again. He wrote it some 140 years later.", "es": "Dion Casio escribió que se vieron hombres enormes en el Vesubio antes de que enterrara Pompeya en 79, y que muchos creyeron que el humo eran los gigantes que volvían a alzarse. Lo escribió unos 140 años después." },
+      "details": { "en": "Greeks who settled in southern Italy and Sicily found land that smoked and shook, and already had a story to fit: the gods had beaten the giants and thrown mountains on top of them. So Typhon went under Etna, and the wounded giants under the plain west of Vesuvius. This is not the memory of one eruption. It is a way to understand a kind of place, and it worked the other way round too: people who grew up with giants under the ground saw giants in the cloud. Did the story warn anyone? It seems not. Vesuvius had been quiet for centuries, and few knew what it was. Half a century before the disaster, Strabo had looked at the rocks on top and written that they seemed eaten by fire, and that the mountain must once have burned. He put it in the past.", "es": "Los griegos que se instalaron en el sur de Italia y en Sicilia hallaron una tierra que humeaba y temblaba, y ya tenían un relato a la medida: los dioses habían vencido a los gigantes y les habían echado montañas encima. Así, Tifón quedó bajo el Etna, y los gigantes heridos, bajo la llanura al oeste del Vesubio. No es el recuerdo de una erupción. Es una manera de entender un tipo de lugar, y también funcionó al revés: quienes crecieron con gigantes bajo el suelo vieron gigantes en la nube. ¿Advirtió a alguien el relato? Parece que no. El Vesubio llevaba siglos tranquilo y pocos sabían qué era. Medio siglo antes del desastre, Estrabón había mirado las rocas de la cima y escrito que parecían comidas por el fuego, y que la montaña debió de arder alguna vez. Lo puso en pasado." },
+      "camera": { "lon": 14.8, "lat": 39.3, "zoom": 9.5 },
+      "places": [
+        {
+          "id": "vesuvius-giants",
+          "name": { "en": "The giants of Vesuvius", "es": "Los gigantes del Vesubio" },
+          "icon": "🌋",
+          "date": "79",
+          "at": [14.4264, 40.8214],
+          "cat": "earth",
+          "type": "event",
+          "place": { "en": "Mount Vesuvius, Italy", "es": "Monte Vesubio, Italia" },
+          "country": "ITA",
+          "text": { "en": "In Dio's history giants walk by day and night over the mountain and through the towns before the eruption. Pliny the Younger, who was there at 17, saw no giants. He saw a cloud like a pine tree.", "es": "En la historia de Dion, los gigantes caminan de día y de noche por la montaña y las ciudades antes de la erupción. Plinio el Joven, que estuvo allí con 17 años, no vio gigantes. Vio una nube como un pino." },
+          "details": { "en": "The two accounts show what time does to a disaster. Pliny's letters, written about 25 years later for the historian Tacitus, give the hour, the wind, the falling pumice and the pillows people tied on their heads. He too tells of a panic: many thought that there were no gods left and that the last night of the world had come. Dio, born in Asia Minor in the next century, worked from books. He has the giants, trumpets in the air, and the people of Pompeii buried while they sat in the theatre, which the excavations have not confirmed. Both are sources; only one is a witness.", "es": "Los dos relatos muestran lo que el tiempo le hace a un desastre. Las cartas de Plinio, escritas unos 25 años después para el historiador Tácito, dan la hora, el viento, la piedra pómez que caía y las almohadas que la gente se ataba a la cabeza. También él habla de pánico: muchos creían que ya no había dioses y que había llegado la última noche del mundo. Dion, nacido en Asia Menor en el siglo siguiente, trabajó con libros. Tiene los gigantes, trompetas en el aire y a la gente de Pompeya enterrada mientras estaba en el teatro, algo que las excavaciones no han confirmado. Los dos son fuentes; solo uno es testigo." },
+          "wiki": { "en": "Eruption of Mount Vesuvius in 79 AD", "es": "Erupción del Vesubio en 79" },
+          "whs": 829
+        },
+        {
+          "id": "typhon-under-etna",
+          "name": { "en": "The monster under Etna", "es": "El monstruo bajo el Etna" },
+          "icon": "🐍",
+          "date": "-470",
+          "at": [14.9934, 37.751],
+          "cat": "dragon",
+          "type": "work",
+          "place": { "en": "Mount Etna, Sicily, Italy", "es": "Monte Etna, Sicilia, Italia" },
+          "country": "ITA",
+          "text": { "en": "In 470 BC the poet Pindar sang of Typhon, pinned under Etna and spitting rivers of fire by day and night. The volcano had erupted a few years before: the old monster got a new address.", "es": "En 470 a. C. el poeta Píndaro cantó a Tifón, clavado bajo el Etna y escupiendo ríos de fuego de día y de noche. El volcán había hecho erupción pocos años antes: el viejo monstruo cambió de domicilio." },
+          "details": { "en": "Here the order of events is unusually clear. The tale of a storm god who beats a serpent was old, and known to the Hittites and at Ugarit in Syria. Homer places Typhon 'among the Arimoi', wherever that was. Then Etna erupted, in 479 or 475 BC, and a poet who had been in Sicily made it the monster's bed. So the lines do hold a real eruption, seen or heard of, down to the rocks rolling into the sea. But they hold it because the poem was written at once. Had it only been told, nobody could now say which of Etna's hundreds of eruptions was meant.", "es": "Aquí el orden de los hechos es muy claro, cosa rara. El relato de un dios de la tormenta que vence a una serpiente era viejo, y lo conocían los hititas y la gente de Ugarit, en Siria. Homero pone a Tifón «entre los arimos», donde fuera que estuvieran. Luego el Etna hizo erupción, en 479 o 475 a. C., y un poeta que había estado en Sicilia lo convirtió en cama del monstruo. Así que los versos sí guardan una erupción real, vista u oída, hasta las rocas que ruedan al mar. Pero la guardan porque el poema se escribió enseguida. Si solo se hubiera contado, hoy nadie podría decir de cuál de los cientos de erupciones del Etna se trata." },
+          "wiki": { "en": "Typhon", "es": "Tifón (mitología)" },
+          "whs": 1427
+        },
+        {
+          "id": "phlegraean-fields",
+          "name": { "en": "The wounds of the giants", "es": "Las heridas de los gigantes" },
+          "icon": "♨️",
+          "date": "20",
+          "at": [14.139, 40.827],
+          "cat": "earth",
+          "type": "place",
+          "place": { "en": "Phlegraean Fields, Pozzuoli, Italy", "es": "Campos Flégreos, Pozzuoli, Italia" },
+          "country": "ITA",
+          "text": { "en": "Strabo wrote that some believed the hot springs here flowed from the wounds of giants struck by thunderbolts. The whole plain is a sunken volcano, and the ground still rises and falls.", "es": "Estrabón escribió que algunos creían que las aguas calientes de aquí manaban de las heridas de gigantes golpeados por rayos. Toda la llanura es un volcán hundido, y el suelo todavía sube y baja." },
+          "details": { "en": "Strabo gives a second reason as well, a dry one: the land was so good that it was worth fighting for, and hence the tale of a battle. He was asking the question of this whole story two thousand years ago. The volcano's greatest eruption was some 40,000 years ago, and the last, in 1538, made a small new mountain in a week. Since 2005 the ground at Pozzuoli has been rising again, with thousands of small earthquakes, and hundreds of thousands of people live on top.", "es": "Estrabón da también una segunda razón, más seca: la tierra era tan buena que valía la pena pelear por ella, y de ahí el cuento de una batalla. Hace dos mil años ya se hacía la pregunta de toda esta historia. La mayor erupción de este volcán fue hace unos 40 000 años, y la última, en 1538, hizo en una semana una montañita nueva. Desde 2005 el suelo de Pozzuoli vuelve a subir, con miles de temblores pequeños, y encima viven cientos de miles de personas." },
+          "wiki": { "en": "Phlegraean Fields", "es": "Campos Flégreos" }
+        }
+      ]
+    },
+    {
+      "date": "1844",
+      "title": { "en": "The dam on the great river", "es": "La represa del gran río" },
+      "text": { "en": "A book of 1844 reports what people on the Columbia said: these rapids are young, and the river was once dammed. Geologists later found the landslide. In 2022 they dated it: between 1421 and 1455.", "es": "Un libro de 1844 recoge lo que decía la gente del Columbia: estos rápidos son jóvenes y el río estuvo una vez represado. Los geólogos hallaron luego el derrumbe. En 2022 lo fecharon: entre 1421 y 1455." },
+      "details": { "en": "This is one of the best cases. The Klickitat, Wasco, Wishram, Yakama and other peoples of the river tell of a crossing on dry land and of its fall. The slide is there, more than ten square kilometres of broken mountain, and so were the trees it drowned. Three of them, compared ring by ring, died in the same year. The river people had said it first, about 400 years after the event, to visitors who knew no geology. What is likely: that their talk of a dam goes back to that time. What is not known: what shook the mountain loose. An older idea, that the great earthquake of 1700 did it, no longer fits the date. And the soaring arch of rock over the water? The old tellings hardly mention it. It comes from a novel of 1890. You don't need an arch: for a while, people could walk over the dam.", "es": "Es uno de los mejores casos. Los klickitat, wasco, wishram, yakama y otros pueblos del río cuentan de un paso en seco y de su caída. El derrumbe está ahí, más de diez kilómetros cuadrados de montaña rota, y también estaban los árboles que ahogó. Tres de ellos, comparados anillo por anillo, murieron el mismo año. La gente del río lo había dicho primero, unos 400 años después del suceso, a visitantes que no sabían geología. Lo probable: que hablar de una represa venga de aquel tiempo. Lo que no se sabe: qué desprendió la montaña. Una idea anterior, que fue el gran terremoto de 1700, ya no cuadra con la fecha. ¿Y el gran arco de roca sobre el agua? Los relatos antiguos casi no lo mencionan. Viene de una novela de 1890. No hace falta un arco: por un tiempo se pudo caminar sobre la represa." },
+      "camera": { "lon": -121.55, "lat": 45.68, "zoom": 26 },
+      "places": [
+        {
+          "id": "bonneville-landslide",
+          "name": { "en": "The mountain in the river", "es": "La montaña en el río" },
+          "icon": "⛰️",
+          "date": "1440",
+          "at": [-121.92, 45.68],
+          "cat": "earth",
+          "type": "event",
+          "place": { "en": "Cascade Locks and North Bonneville, United States", "es": "Cascade Locks y North Bonneville, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "The side of Table Mountain slid into the Columbia, dammed it and drowned the forest upstream. When the water broke through, it left the Cascades, rapids that every canoe had to be carried past.", "es": "La ladera de Table Mountain cayó al Columbia, lo represó y ahogó el bosque río arriba. Cuando el agua se abrió paso, dejó las Cascadas, unos rápidos que obligaban a cargar las canoas por tierra." },
+          "details": { "en": "How high the dam stood and how long it held are still argued: weeks, months or years. The date used to wander over several centuries, and one estimate close to 1700 tempted people to join two stories into one. In 2022 a team led by Nathaniel Reynolds counted the rings of three drowned trees kept from before the dams of our time, and checked them with radiocarbon. All three had died in one year, between 1421 and 1455. The rapids themselves can't be visited: the lake behind Bonneville Dam covered them in 1938.", "es": "Todavía se discute qué altura tuvo la represa y cuánto aguantó: semanas, meses o años. La fecha solía pasearse por varios siglos, y un cálculo cercano a 1700 tentó a unir dos historias en una. En 2022 un equipo dirigido por Nathaniel Reynolds contó los anillos de tres árboles ahogados, guardados desde antes de las represas actuales, y los comprobó con radiocarbono. Los tres habían muerto en un mismo año, entre 1421 y 1455. Los rápidos ya no se pueden visitar: el lago de la represa Bonneville los cubrió en 1938." },
+          "wiki": { "en": "Bridge of the Gods (land bridge)", "es": "" }
+        },
+        {
+          "id": "drowned-forest-columbia",
+          "name": { "en": "Trees standing in the river", "es": "Árboles de pie en el río" },
+          "icon": "🌲",
+          "date": "1806-04-14",
+          "at": [-121.49, 45.705],
+          "cat": "find",
+          "type": "event",
+          "place": { "en": "Columbia River above the Cascades, United States", "es": "Río Columbia, aguas arriba de las Cascadas, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Meriwether Lewis saw the trunks of big pines standing upright in nine metres of water. He guessed that rocks had blocked the river, and was right. He thought it had happened within 20 years.", "es": "Meriwether Lewis vio troncos de grandes pinos de pie en nueve metros de agua. Supuso que unas rocas habían cerrado el río, y acertó. Creyó que había ocurrido en los últimos 20 años." },
+          "wiki": { "en": "Lewis and Clark Expedition", "es": "Expedición de Lewis y Clark" },
+          "quote": {
+            "text": "...nor can I account for this phenomenon except it be that the passage of the river through the narrow pass at the rapids has been obstructed by the rocks which have fallen from the hills into that channel within the last 20 years",
+            "lang": "en",
+            "means": { "en": "...nor can I explain this unless rocks fell from the hills and blocked the river at the rapids within the last 20 years", "es": "...ni puedo explicar este fenómeno, a no ser que el paso del río por la angostura de los rápidos haya quedado obstruido por las rocas caídas de los cerros a ese canal en los últimos 20 años" },
+            "from": { "en": "Meriwether Lewis, journal, 14 April 1806", "es": "Meriwether Lewis, diario, 14 de abril de 1806" },
+            "free": true
+          }
+        },
+        {
+          "id": "bridge-of-the-gods-novel",
+          "name": { "en": "The arch that came from a novel", "es": "El arco que salió de una novela" },
+          "icon": "📖",
+          "date": "1890",
+          "at": [-121.295, 45.695],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Lyle and Hood River, United States", "es": "Lyle y Hood River, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Frederic Balch, a young minister who had listened to river people, wrote The Bridge of the Gods, a romance with a great stone arch. It became so popular that many took his version for the ancient one.", "es": "Frederic Balch, un joven pastor que había escuchado a la gente del río, escribió The Bridge of the Gods, una novela con un gran arco de piedra. Se hizo tan popular que muchos tomaron su versión por la antigua." },
+          "details": { "en": "Tellings differ. In one, two mountains, husband and wife, quarrel; in another Coyote is at work; in the best known today two brothers fight for the lovely Loowit, Mount St Helens, until the bridge breaks. In 1952 the folklorist Ella Clark followed the printed versions back and showed how white writers had polished the romance and raised the arch higher and higher. George Aguilar, a Kiksht elder of the Warm Springs Reservation, set down his people's side in a book of 2005. The lesson is a general one: before asking what a legend remembers, ask who wrote down this version, and when.", "es": "Las versiones varían. En una riñen dos montañas, marido y mujer; en otra anda metido Coyote; en la más conocida hoy, dos hermanos pelean por la bella Loowit, el monte Santa Helena, hasta que el puente se rompe. En 1952 la folclorista Ella Clark siguió hacia atrás las versiones impresas y mostró cómo los escritores blancos habían pulido el romance y levantado el arco cada vez más. George Aguilar, anciano kiksht de la reserva de Warm Springs, contó el lado de su pueblo en un libro de 2005. La lección es general: antes de preguntar qué recuerda una leyenda, hay que preguntar quién escribió esta versión, y cuándo." },
+          "wiki": { "en": "Bridge of the Gods (land bridge)", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1855-11-11",
+      "title": { "en": "The clerk and the catfish", "es": "El escribano y el bagre" },
+      "text": { "en": "In 1700 a Japanese village headman noted a tsunami with no earthquake before it, and wondered. In 1855, when an earthquake broke Edo, printers sold pictures of the giant catfish that had done it.", "es": "En 1700 el jefe de una aldea japonesa anotó un tsunami sin terremoto previo, y se extrañó. En 1855, cuando un terremoto destrozó Edo, los impresores vendieron estampas del bagre gigante culpable." },
+      "details": { "en": "One country, two ways to remember. The first is a record: a date, an hour, what the water did, what was lost. It is dull and precious, and for almost 300 years nobody knew what it meant. The second is a joke with the dead still warm. More than 200 catfish prints are known from the weeks after the Edo earthquake of 11 November 1855. In some, townspeople beat the fish; in others it does good, shaking gold out of the rich for carpenters and plasterers. Nobody would learn from them where the ground had broken. They tell us instead what people felt, whom they envied, whom they blamed. A legend may be a poor instrument for measuring an earthquake and an excellent one for measuring a city. The catfish was older than 1855: Hideyoshi mentions it in a letter of 1592. The disaster only made it famous.", "es": "Un país, dos maneras de recordar. La primera es un registro: una fecha, una hora, lo que hizo el agua, lo que se perdió. Es aburrido y valioso, y durante casi 300 años nadie supo qué significaba. La segunda es un chiste con los muertos aún tibios. Se conocen más de 200 estampas de bagres de las semanas que siguieron al terremoto de Edo, el 11 de noviembre de 1855. En unas la gente le pega al pez; en otras hace el bien y les saca oro a los ricos para carpinteros y albañiles. Nadie aprendería con ellas dónde se rompió el suelo. Nos dicen en cambio qué sentía la gente, a quién envidiaba, a quién culpaba. Una leyenda puede ser un mal instrumento para medir un terremoto y uno excelente para medir una ciudad. El bagre era anterior a 1855: Hideyoshi lo menciona en una carta de 1592. El desastre solo lo hizo famoso." },
+      "camera": { "lon": 140.2, "lat": 37.2, "zoom": 9 },
+      "places": [
+        {
+          "id": "miho-headman",
+          "name": { "en": "A wave without a cause", "es": "Una ola sin causa" },
+          "icon": "📜",
+          "date": "1700-01-28",
+          "at": [138.5236, 34.9936],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Miho, Shizuoka, Japan", "es": "Miho, Shizuoka, Japón" },
+          "country": "JPN",
+          "text": { "en": "The headman of Miho counted several swells running in like high tides. He knew the word tsunami, and knew that one follows an earthquake. Nobody had felt any, so he hardly dared to use it.", "es": "El jefe de Miho contó varias crecidas que entraban como mareas altas. Conocía la palabra tsunami y sabía que llega después de un terremoto. Nadie había sentido ninguno, así que apenas se atrevió a usarla." },
+          "details": { "en": "He sent the old people and the children up to the shrine on the highest ground, and wrote it all down so that later generations would know. His puzzle was a good one. The earthquake had struck on the other side of the Pacific, about ten hours earlier, on a coast from which no letter would come for another century. In the 1990s the seismologist Kenji Satake and his colleagues put this page next to others from Kuwagasaki, Otsuchi, Nakaminato and Tanabe, worked back across the ocean, and gave the earthquake a date and an hour. The two halves of the story had waited for each other for almost 300 years.", "es": "Mandó a los viejos y a los niños al santuario, en el punto más alto, y lo escribió todo para que lo supieran los que vinieran después. Su duda era buena. El terremoto había sido al otro lado del Pacífico, unas diez horas antes, en una costa de la que no llegaría ninguna carta hasta un siglo después. En los años noventa el sismólogo Kenji Satake y sus colegas pusieron esta página junto a otras de Kuwagasaki, Otsuchi, Nakaminato y Tanabe, hicieron el cálculo hacia atrás por el océano y dieron fecha y hora al terremoto. Las dos mitades de la historia se habían esperado casi 300 años." },
+          "wiki": { "en": "1700 Cascadia earthquake", "es": "Terremoto de Cascadia de 1700" }
+        },
+        {
+          "id": "kuwagasaki-1700",
+          "name": { "en": "Midnight at Kuwagasaki", "es": "Medianoche en Kuwagasaki" },
+          "icon": "🔥",
+          "date": "1700-01-27",
+          "at": [141.975, 39.652],
+          "cat": "flood",
+          "type": "event",
+          "place": { "en": "Kuwagasaki, Miyako, Japan", "es": "Kuwagasaki, Miyako, Japón" },
+          "country": "JPN",
+          "text": { "en": "The same wave reached this fishing village at midnight. It wrecked 13 houses, and a fire took 20 more. The villagers had run up the hills, and all were saved. The officials sent rice.", "es": "La misma ola llegó a medianoche a esta aldea de pescadores. Destrozó 13 casas, y un incendio acabó con otras 20. La gente había corrido a los cerros y se salvó toda. Las autoridades mandaron arroz." },
+          "wiki": { "en": "Miyako, Iwate", "es": "Miyako (Iwate)" }
+        },
+        {
+          "id": "namazu-e",
+          "name": { "en": "The catfish prints", "es": "Las estampas del bagre" },
+          "icon": "🐟",
+          "date": "1855-11-13",
+          "at": [139.7745, 35.6839],
+          "cat": "art",
+          "type": "work",
+          "place": { "en": "Edo (Tokyo), Japan; many in the National Diet Library", "es": "Edo (Tokio), Japón; muchas en la Biblioteca Nacional de la Dieta" },
+          "country": "JPN",
+          "text": { "en": "Within days of the earthquake, cheap colour prints without a publisher's name were on sale. The god who should hold the catfish still was away, they explained, and had left somebody lazy in charge.", "es": "A los pocos días del terremoto ya se vendían estampas baratas en color, sin nombre de editor. El dios que debía sujetar al bagre estaba de viaje, explicaban, y había dejado en su lugar a un perezoso." },
+          "details": { "en": "Some 7,000 to 10,000 people are thought to have died, many of them in the fires. The prints were news, prayer, comedy and talisman in one; people pasted some on their ceilings against the next shock. The government had them banned after about two months, partly because the pictures of carpenters drinking with the catfish said a little too much about who had grown rich. Later scientists asked the fish itself: from the 1970s to the 1990s a fisheries station in Tokyo watched real catfish for signs of coming earthquakes, and found nothing that could be relied on.", "es": "Se cree que murieron entre 7000 y 10 000 personas, muchas en los incendios. Las estampas eran a la vez noticia, oración, comedia y amuleto; algunas se pegaban en el techo contra el próximo temblor. El gobierno las prohibió a los dos meses, más o menos, en parte porque las escenas de carpinteros que beben con el bagre decían demasiado sobre quién se había hecho rico. Más tarde la ciencia le preguntó al propio pez: de los años setenta a los noventa, una estación de pesca de Tokio observó bagres de verdad en busca de señales de terremotos, y no halló nada en lo que se pudiera confiar." },
+          "wiki": { "en": "Namazu", "es": "Namazu" }
+        },
+        {
+          "id": "kaname-ishi",
+          "name": { "en": "The stone on its head", "es": "La piedra sobre su cabeza" },
+          "icon": "🪨",
+          "date": "1662",
+          "at": [140.6314, 35.9689],
+          "cat": "sacred",
+          "type": "place",
+          "place": { "en": "Kashima Shrine, Ibaraki, Japan", "es": "Santuario de Kashima, Ibaraki, Japón" },
+          "country": "JPN",
+          "text": { "en": "At Kashima a small round stone sticks out of the forest floor. It is said to be the tip of a great pillar with which the god of the shrine pins down the head of the beast that shakes the land.", "es": "En Kashima asoma del suelo del bosque una pequeña piedra redonda. Se dice que es la punta de un gran pilar con el que el dios del santuario sujeta la cabeza de la bestia que sacude la tierra." },
+          "details": { "en": "The shrine is a living Shinto place of worship, and visitors bow to the stone as they pass. A lord of the 17th century is said to have had men dig for seven days without reaching its foot. On older maps and prints the beast is a dragon that lies all the way round Japan; the catfish took over little by little. A book on the Kyoto earthquake of 1662 already takes its title from this stone.", "es": "El santuario es un lugar vivo del culto sintoísta, y quienes pasan se inclinan ante la piedra. Se cuenta que un señor del siglo XVII hizo cavar siete días sin llegar a la base. En mapas y estampas más antiguos la bestia es un dragón que rodea todo Japón; el bagre lo fue reemplazando poco a poco. Un libro sobre el terremoto de Kioto de 1662 ya lleva en el título el nombre de esta piedra." },
+          "wiki": { "en": "Kashima Shrine", "es": "Santuario Kashima" }
+        }
+      ]
+    },
+    {
+      "date": "1864",
+      "title": { "en": "What the coast remembers", "es": "Lo que recuerda la costa" },
+      "text": { "en": "From Vancouver Island to California, peoples of the coast tell of nights when the ground shook and the sea came in. In 1864 a Makah leader told one such story to a man who wrote it in his diary.", "es": "De la isla de Vancouver a California, los pueblos de la costa cuentan de noches en que la tierra tembló y entró el mar. En 1864 un líder makah le contó una a un hombre que la anotó en su diario." },
+      "details": { "en": "For a long time scientists thought that this coast had no great earthquakes. Then in 1987 the geologist Brian Atwater described marshes that had dropped below the tide in a moment, under a sheet of sand. The trees, the Japanese records and the shape of the seabed all agreed in the end: about nine in the evening of 26 January 1700, a fault 1,000 kilometres long broke. That is shown. The peoples of the coast had been saying for generations that such things happen here. In 2005 geologists and Native scholars worked out dates for nine stories that hold a clue, such as a grandparent who knew a survivor, and all of them can fit the years around 1700. That is likely. Whether every tale of Thunderbird and Whale means that one night is not shown: this fault has broken many times.", "es": "Durante mucho tiempo los científicos creyeron que en esta costa no había grandes terremotos. En 1987 el geólogo Brian Atwater describió marismas que habían bajado de golpe por debajo de la marea, bajo una capa de arena. Los árboles, los registros japoneses y la forma del fondo marino coincidieron al fin: hacia las nueve de la noche del 26 de enero de 1700 se rompió una falla de 1000 kilómetros. Eso está demostrado. Los pueblos de la costa llevaban generaciones diciendo que aquí pasan esas cosas. En 2005 geólogos y estudiosos indígenas calcularon fechas para nueve relatos que dan una pista, como un abuelo que conoció a un sobreviviente, y todos pueden cuadrar con los años cercanos a 1700. Eso es probable. Que todo relato del Pájaro del Trueno y la Ballena hable de esa noche no está demostrado: esta falla se ha roto muchas veces." },
+      "camera": { "lon": -124.5, "lat": 47.95, "zoom": 14 },
+      "control": {
+        "cascadia": {
+          "land": [[-128.6, 50.6], [-125.6, 50.2], [-124.4, 49.0], [-123.9, 48.4], [-123.3, 47.6], [-123.4, 46.0], [-123.6, 44.0], [-123.7, 42.0], [-123.6, 40.2], [-125.2, 40.2], [-125.4, 43.0], [-125.2, 46.0], [-125.8, 48.2], [-128.6, 49.8]]
+        }
+      },
+      "places": [
+        {
+          "id": "neah-bay-flood",
+          "name": { "en": "Billy Balch's flood", "es": "La inundación de Billy Balch" },
+          "icon": "🛶",
+          "date": "1864-01-12",
+          "at": [-124.6253, 48.3681],
+          "cat": "flood",
+          "type": "event",
+          "place": { "en": "Neah Bay, Washington, United States", "es": "Neah Bay, Washington, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Billy Balch (Yelakub), a Makah leader, said that at 'a not very remote period' the sea left Neah Bay dry, then rose without waves over the land. Canoes came down in the trees, and many died.", "es": "Billy Balch (Yelakub), líder makah, dijo que en una época «no muy remota» el mar dejó seca Neah Bay y luego subió sin olas sobre la tierra. Las canoas quedaron en los árboles y murió mucha gente." },
+          "details": { "en": "The listener was James Swan, a teacher, who filled notebooks on rainy days. He had no doubt that it was true, and looked at the low prairie behind the bay to see how the water had gone through. Balch did not mention shaking, and he had the sea gone for four days, which no tsunami does. So the story is not a report, and it may join more than one flood. Still, a sea that draws back and then drowns the land, in a time that people thought recent, is just what a tsunami would leave in the memory of a town. The Makah museum stands in the same village today.", "es": "Quien escuchaba era James Swan, un maestro que llenaba cuadernos en los días de lluvia. No dudó de que fuera cierto, y miró la pradera baja detrás de la bahía para ver por dónde había pasado el agua. Balch no habló de temblor, y en su relato el mar se fue cuatro días, cosa que ningún tsunami hace. Así que no es un informe, y puede juntar más de una inundación. Aun así, un mar que se retira y luego ahoga la tierra, en un tiempo que se creía reciente, es justo lo que un tsunami dejaría en la memoria de un pueblo. El museo makah está hoy en la misma aldea." },
+          "wiki": { "en": "Neah Bay, Washington", "es": "Neah Bay (Washington)" }
+        },
+        {
+          "id": "pachena-bay",
+          "name": { "en": "The village that was going to sleep", "es": "La aldea que se iba a dormir" },
+          "icon": "🏘️",
+          "date": "1700",
+          "at": [-125.12, 48.79],
+          "cat": "flood",
+          "type": "site",
+          "place": { "en": "Anacla, Pachena Bay, Vancouver Island, Canada", "es": "Anacla, bahía Pachena, isla de Vancouver, Canadá" },
+          "country": "CAN",
+          "text": { "en": "The Huu-ay-aht tell it plainly. People had just gone to bed when the earth shook and the longhouses sank into the sand. Then the sea came. A village on high ground was spared.", "es": "Los huu-ay-aht lo cuentan sin rodeos. La gente acababa de acostarse cuando tembló la tierra y las casas largas se hundieron en la arena. Luego vino el mar. Se salvó una aldea que estaba en alto." },
+          "details": { "en": "Chief Louis Clamhouse told it in 1964, a generation before any scientist spoke of a great earthquake here. The details are the ones an engineer would ask for: night, shaking that lasted, ground turned soft, a wave soon after, and who lived. Of more than 600 people at Anacla, it is said, one survived; seven villages were lost. No bird and no whale is needed. This is history told aloud, with a place and names, and it matches the night of 1700 in every point that can be checked. The Huu-ay-aht built their new government house high above the bay. After the Japanese earthquake of 2011, some 70 people went up there to wait out the warning.", "es": "El jefe Louis Clamhouse lo contó en 1964, una generación antes de que algún científico hablara de un gran terremoto aquí. Los detalles son los que pediría un ingeniero: de noche, un temblor que duró, suelo que se ablanda, una ola poco después y quién quedó vivo. De más de 600 personas en Anacla, se dice, sobrevivió una; se perdieron siete aldeas. No hacen falta ni pájaro ni ballena. Es historia contada en voz alta, con lugar y nombres, y coincide con la noche de 1700 en todo lo que se puede comprobar. Los huu-ay-aht construyeron su nueva casa de gobierno muy por encima de la bahía. Tras el terremoto japonés de 2011, unas 70 personas subieron allí a esperar que pasara la alerta." },
+          "wiki": { "en": "Huu-ay-aht First Nations", "es": "" }
+        },
+        {
+          "id": "thunderbird-and-whale",
+          "name": { "en": "Thunderbird and Whale", "es": "El Pájaro del Trueno y la Ballena" },
+          "icon": "🐋",
+          "date": "1933",
+          "at": [-124.6369, 47.9075],
+          "cat": "earth",
+          "type": "work",
+          "place": { "en": "La Push, Washington, United States", "es": "La Push, Washington, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Quileute and Hoh elders told of a fight in which Thunderbird dropped the great whale again and again: the ground shook, trees fell and the sea rose. Does it mean 1700? It may. It is not proven.", "es": "Ancianos quileutes y hoh contaron una pelea en la que el Pájaro del Trueno soltaba una y otra vez a la gran ballena: la tierra temblaba, caían árboles y subía el mar. ¿Habla de 1700? Puede ser. No está probado." },
+          "details": { "en": "The pair belong to many peoples of this coast, as crests, dances and songs that certain families own and decide when to show. Carvings of them are older than 1700, so that night can't have invented them. What the seismologist Ruth Ludwin and her Native co-authors proposed in 2005 is more careful: that people who lived through shaking and flood, more than once, spoke of it with the great beings they already had. A story like this isn't a date. It may be a frame in which every new disaster finds its place.", "es": "La pareja pertenece a muchos pueblos de esta costa, en emblemas, danzas y cantos que son propiedad de ciertas familias, que deciden cuándo mostrarlos. Hay tallas suyas anteriores a 1700, así que aquella noche no pudo inventarlos. Lo que propusieron en 2005 la sismóloga Ruth Ludwin y sus coautores indígenas es más prudente: que quienes vivieron temblores e inundaciones, más de una vez, hablaron de ello con los grandes seres que ya tenían. Un relato así no es una fecha. Puede ser un marco en el que cada nuevo desastre encuentra su lugar." },
+          "wiki": { "en": "Thunderbird (mythology)", "es": "Pájaro del trueno" }
+        },
+        {
+          "id": "copalis-ghost-forest",
+          "name": { "en": "The ghost forest", "es": "El bosque fantasma" },
+          "icon": "🌲",
+          "date": "1700",
+          "at": [-124.169, 47.124],
+          "cat": "find",
+          "type": "site",
+          "place": { "en": "Copalis River, Washington, United States", "es": "Río Copalis, Washington, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Grey trunks of red cedar stand dead in a salt marsh. Their roots died after the summer of 1699 and before the spring of 1700: the ground had dropped, and the tide came in to stay.", "es": "Unos troncos grises de cedro rojo están muertos en una marisma salada. Sus raíces murieron después del verano de 1699 y antes de la primavera de 1700: el suelo había bajado y la marea llegó para quedarse." },
+          "details": { "en": "Western red cedar rots very slowly, so the dead trees are still there after more than 320 years. In the 1990s David Yamaguchi and his colleagues matched the rings of their roots with those of living cedars nearby. The last ring was the one of 1699. That closed the window to a few months, and the Japanese wave of January 1700 falls right inside it. A story, a tree and a clerk's page: three witnesses who never met.", "es": "El cedro rojo se pudre muy despacio, y por eso los árboles muertos siguen ahí después de más de 320 años. En los años noventa David Yamaguchi y sus colegas compararon los anillos de sus raíces con los de cedros vivos cercanos. El último anillo era el de 1699. Eso dejó una ventana de unos pocos meses, y la ola japonesa de enero de 1700 cae justo dentro. Un relato, un árbol y la página de un escribano: tres testigos que nunca se conocieron." },
+          "wiki": { "en": "Ghost forest", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1890",
+      "title": { "en": "The mountain that fell in", "es": "La montaña que se hundió" },
+      "text": { "en": "The Klamath Tribes tell how the mountain over Llao, chief of the world below, fell in. Their Giiwas is Crater Lake, born when a volcano collapsed about 7,700 years ago. Is that a memory?", "es": "Las Tribus Klamath cuentan cómo la montaña se hundió sobre Llao, jefe del mundo de abajo. Su Giiwas es el lago del Cráter, nacido al hundirse un volcán hace unos 7700 años. ¿Es un recuerdo?" },
+      "details": { "en": "What is shown: Mount Mazama threw out its insides and fell in on itself, in one of the greatest eruptions since the Ice Age, and people lived near enough to see it. What is told: Llao of the world below and Skell of the world above fought with fire and red-hot rock, and the mountain came down over Llao. The first Llao story was printed in 1890, as Chief Allen David had told it. The Klamath Tribes hold that their ancestors saw the eruption and passed it on. Many geologists find that believable. Others answer that 300 generations is very long, that nobody can check the road between, and that a people who live beside a burnt, hollow mountain full of water could also have read the land itself. Both sides agree on one thing: the people were here when it happened, and are here still.", "es": "Lo demostrado: el monte Mazama arrojó sus entrañas y se hundió sobre sí mismo, en una de las mayores erupciones desde la Edad de Hielo, y había gente viviendo lo bastante cerca para verlo. Lo contado: Llao, del mundo de abajo, y Skell, del mundo de arriba, pelearon con fuego y rocas al rojo, y la montaña cayó sobre Llao. El primer relato de Llao se imprimió en 1890, como lo había contado el jefe Allen David. Las Tribus Klamath sostienen que sus antepasados vieron la erupción y lo transmitieron. Muchos geólogos lo creen posible. Otros responden que 300 generaciones son muchas, que nadie puede comprobar el camino intermedio y que un pueblo que vive junto a una montaña quemada, hueca y llena de agua también pudo leer la tierra misma. Los dos lados coinciden en algo: la gente estaba aquí cuando ocurrió, y aquí sigue." },
+      "camera": { "lon": -121.6, "lat": 43.05, "zoom": 20 },
+      "control": { "cascadia": null },
+      "places": [
+        {
+          "id": "giiwas-crater-lake",
+          "name": { "en": "Giiwas, Crater Lake", "es": "Giiwas, el lago del Cráter" },
+          "icon": "🌋",
+          "date": "-5700",
+          "at": [-122.109, 42.9446],
+          "cat": "sacred",
+          "type": "place",
+          "place": { "en": "Crater Lake, Oregon, United States", "es": "Lago del Cráter, Oregón, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Rain and snow filled the hole that the eruption left, and made the deepest lake in the United States. To the Klamath and Modoc it is a sacred place of great power, where people still go to seek help.", "es": "La lluvia y la nieve llenaron el hueco que dejó la erupción e hicieron el lago más profundo de Estados Unidos. Para los klamath y los modoc es un lugar sagrado de gran poder, donde aún se va a pedir ayuda." },
+          "details": { "en": "The ash fell over a large part of western North America, and archaeologists use it like a line drawn under a page: whatever lies beneath it is older than 7,700 years. The lake is 594 metres deep, and no river runs in or out. In 1954 the United States ended its recognition of the Klamath Tribes, and their reservation was sold; since 1986 they are recognised again, and they hold gatherings at the lake. What people do there on their own is for them to tell.", "es": "La ceniza cayó sobre buena parte del oeste de América del Norte, y los arqueólogos la usan como una raya trazada bajo una página: lo que está debajo tiene más de 7700 años. El lago tiene 594 metros de profundidad, y ningún río entra ni sale. En 1954 Estados Unidos dejó de reconocer a las Tribus Klamath y su reserva se vendió; desde 1986 están reconocidas de nuevo y se reúnen en el lago. Lo que cada quien hace allí le toca contarlo a su gente." },
+          "wiki": { "en": "Crater Lake", "es": "Lago del Cráter" }
+        },
+        {
+          "id": "lalek-and-colvig",
+          "name": { "en": "A story written down three times", "es": "Un relato escrito tres veces" },
+          "icon": "✍️",
+          "date": "1865",
+          "at": [-121.996, 42.7043],
+          "cat": "text",
+          "type": "event",
+          "place": { "en": "Fort Klamath, Oregon, United States", "es": "Fort Klamath, Oregón, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "The version with a war of fire comes from William Colvig, a young soldier who said that old Chief Lalek told it to him in 1865. He lost his notes in a river and wrote the tale from memory years later.", "es": "La versión con la guerra de fuego viene de William Colvig, un joven soldado que dijo haberla oído del viejo jefe Lalek en 1865. Perdió sus notas en un río y escribió el relato de memoria años después." },
+          "details": { "en": "He wrote it down again between 1892 and 1921. By then geologists had explained the lake: in 1902 Joseph Diller showed that the mountain had fallen in. It is Colvig's version, with rivers of fire and the mountain falling in, that is quoted most as proof of a memory 7,700 years old. That does not make it false. Chief Lalek may well have said just that. But a chain is as strong as its last link, and here it is a man remembering, late in life, what an old man had said when he was twenty. Other Klamath tellings have Llao cut to pieces, and his head is the island in the lake.", "es": "La escribió de nuevo entre 1892 y 1921. Para entonces los geólogos ya habían explicado el lago: en 1902 Joseph Diller mostró que la montaña se había hundido. Es la versión de Colvig, con ríos de fuego y la montaña que se derrumba, la que más se cita como prueba de un recuerdo de 7700 años. Eso no la vuelve falsa. Bien pudo decirlo así el jefe Lalek. Pero una cadena vale lo que su último eslabón, y aquí es un hombre mayor que recuerda lo que un anciano dijo cuando él tenía veinte años. En otras versiones klamath a Llao lo cortan en pedazos, y su cabeza es la isla del lago." },
+          "wiki": { "en": "Fort Klamath, Oregon", "es": "" }
+        },
+        {
+          "id": "fort-rock-sandals",
+          "name": { "en": "Sandals under the ash", "es": "Sandalias bajo la ceniza" },
+          "icon": "👡",
+          "date": "-8400",
+          "at": [-121.07, 43.375],
+          "cat": "find",
+          "type": "site",
+          "place": { "en": "Fort Rock Cave, Oregon, United States", "es": "Cueva de Fort Rock, Oregón, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "In 1938 Luther Cressman found dozens of sandals of sagebrush bark beneath the ash of Mazama. They settle one question: people were living about 100 kilometres from the volcano long before it blew.", "es": "En 1938 Luther Cressman halló decenas de sandalias de corteza de artemisa bajo la ceniza del Mazama. Resuelven una pregunta: había gente a unos 100 kilómetros del volcán mucho antes de que estallara." },
+          "wiki": { "en": "Fort Rock Cave", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1921",
+      "title": { "en": "Holes from the sky", "es": "Agujeros del cielo" },
+      "text": { "en": "Three places where the sky really did fall, with a tale at each. At one, no human being was yet alive. At another the tale is about a wedding. At the third, people knew that the iron had come from above.", "es": "Tres lugares donde el cielo sí cayó, cada uno con su relato. En uno aún no existía ningún ser humano. En otro, el relato es de una boda. En el tercero, la gente sabía que el hierro venía de arriba." },
+      "details": { "en": "A crater is a good test, because the event is certain and can be dated. The test gives three different answers. At Bosumtwi, in Ghana, the lake is 1.07 million years old, far older than our species: the Asante story holds deep feeling and good fishing rules, but no memory of the fall. At Kaali, in Estonia, people did live near when the iron came down, but the tale told there, of a brother and sister who married and sank, is told of dozens of other lakes. In the Argentine Chaco, peoples said in colonial times that the iron had come from the sky, while learned Europe still laughed at the idea of falling stones. That they had seen it fall doesn't follow. A hole in the ground can start a story at any time, not only on the day it was made.", "es": "Un cráter es una buena prueba, porque el suceso es seguro y se puede fechar. La prueba da tres respuestas distintas. En Bosumtwi, en Ghana, el lago tiene 1,07 millones de años, mucho más que nuestra especie: el relato asante guarda hondo sentimiento y buenas reglas de pesca, pero ningún recuerdo de la caída. En Kaali, en Estonia, sí vivía gente cerca cuando cayó el hierro, pero el relato de allí, el de un hermano y una hermana que se casaron y se hundieron, se cuenta de decenas de lagos más. En el Chaco argentino, los pueblos decían en tiempos coloniales que el hierro había venido del cielo, cuando la Europa culta aún se reía de las piedras que caen. De ahí no se sigue que la hubieran visto caer. Un agujero en el suelo puede dar origen a un relato en cualquier momento, no solo el día en que se hizo." },
+      "camera": { "lon": -20, "lat": 14, "zoom": 1.2 },
+      "places": [
+        {
+          "id": "lake-bosumtwi",
+          "name": { "en": "The lake of farewells", "es": "El lago de los adioses" },
+          "icon": "🎣",
+          "date": "1921",
+          "at": [-1.41, 6.5],
+          "cat": "sacred",
+          "type": "place",
+          "place": { "en": "Lake Bosumtwi, Ashanti, Ghana", "es": "Lago Bosumtwi, Ashanti, Ghana" },
+          "country": "GHA",
+          "text": { "en": "The Asante say that the lake belongs to Twe, who feeds the people around it, and that souls come here to take their leave. In 1921 R. S. Rattray wrote it down. The hole is from a meteorite.", "es": "Los asante dicen que el lago es de Twe, que da de comer a la gente de sus orillas, y que las almas vienen aquí a despedirse. En 1921 lo escribió R. S. Rattray. El hueco es de un meteorito." },
+          "details": { "en": "Rattray thought that the round lake was an old volcano. In the 1960s minerals that only a huge shock can make showed what it was. No one saw it, and no Asante story says that anyone did: they tell of a hunter who found it, led by an antelope. What the stories do remember is the lake since then. It has no way out, so its level climbs and falls and has drowned villages, and when deep water turns over it stinks and fish die. Then people said that the lake had fired his gunpowder.", "es": "Rattray creyó que el lago redondo era un viejo volcán. En los años sesenta, unos minerales que solo puede crear un choque enorme mostraron lo que era. Nadie lo vio, y ningún relato asante dice que alguien lo viera: cuentan de un cazador que lo encontró, guiado por un antílope. Lo que los relatos sí recuerdan es el lago desde entonces. No tiene salida, así que su nivel sube y baja y ha ahogado aldeas, y cuando el agua profunda se revuelve apesta y mueren peces. Entonces se decía que el lago había disparado su pólvora." },
+          "wiki": { "en": "Lake Bosumtwi", "es": "Lago Bosumtwi" }
+        },
+        {
+          "id": "kaali-crater",
+          "name": { "en": "The wedding under the lake", "es": "La boda bajo el lago" },
+          "icon": "💍",
+          "date": "-1500",
+          "at": [22.6694, 58.3728],
+          "cat": "earth",
+          "type": "site",
+          "place": { "en": "Kaali, Saaremaa island, Estonia", "es": "Kaali, isla de Saaremaa, Estonia" },
+          "country": "EST",
+          "text": { "en": "An iron meteorite made this round pit, probably about 1500 BC, near where people lived. The tale of the place, sent in by a reader in 1896, is about a sinful wedding that sank into the ground.", "es": "Un meteorito de hierro hizo este pozo redondo, probablemente hacia 1500 a. C., cerca de gente. El relato del lugar, enviado por un lector en 1896, trata de una boda pecadora que se hundió en la tierra." },
+          "details": { "en": "Many Estonians prefer another reading. In 1976 the writer Lennart Meri, later president, heard the fall in old island songs of fire, whirling stones and burning lakes. It is a lovely idea, and people who saw such a thing can hardly have kept quiet about it. But the songs give no place and no date, and the archives hold 73 texts of the drowned wedding, most of them from lakes that no meteorite made. A wall and the bones of animals show that the pit was a place of offerings. Of what was said there, nothing is left.", "es": "Muchos estonios prefieren otra lectura. En 1976 el escritor Lennart Meri, más tarde presidente, oyó la caída en viejos cantos de la isla sobre fuego, piedras que giran y lagos en llamas. Es una idea hermosa, y quien viera algo así difícilmente se quedaría callado. Pero los cantos no dan lugar ni fecha, y los archivos guardan 73 textos de la boda hundida, la mayoría de lagos que no hizo ningún meteorito. Un muro y huesos de animales muestran que en el pozo se hacían ofrendas. De lo que allí se decía no queda nada." },
+          "wiki": { "en": "Kaali crater", "es": "Cráter de Kaali" }
+        },
+        {
+          "id": "campo-del-cielo",
+          "name": { "en": "Iron that fell from heaven", "es": "Hierro que cayó del cielo" },
+          "icon": "☄️",
+          "date": "1576",
+          "at": [-61.7, -27.63],
+          "cat": "earth",
+          "type": "site",
+          "place": { "en": "Campo del Cielo, Chaco province, Argentina", "es": "Campo del Cielo, provincia del Chaco, Argentina" },
+          "country": "ARG",
+          "text": { "en": "Some 4,000 years ago a mass of iron broke up over the Chaco. Spaniards came for the metal in 1576 and later wrote down a native name for the land: field of the sky. For the Moqoit these irons are stars.", "es": "Hace unos 4000 años una masa de hierro se rompió sobre el Chaco. Los españoles fueron por el metal en 1576 y luego anotaron un nombre nativo del lugar: campo del cielo. Para los moqoit, son estrellas." },
+          "details": { "en": "The anthropologist and astronomer Alejandro López has worked with Moqoit communities since 1999. They say that these are fallen stars, a piece of the powerful beings of the sky, dangerous to handle and a sign of luck, and that a star shows itself to the person it is meant for. Is that a memory of the fall? Perhaps; people were living in the Chaco. But irons in a land without stones ask for an explanation, and falling stars can be seen any night. López and his colleagues warn against easy claims. What is certain is that the peoples of the Chaco knew that iron falls from the sky long before European astronomers accepted it, about 1800.", "es": "El antropólogo y astrónomo Alejandro López trabaja con comunidades moqoit desde 1999. Ellas dicen que son estrellas caídas, una parte de los seres poderosos del cielo, peligrosas de tocar y señal de suerte, y que la estrella se muestra a la persona a la que está destinada. ¿Es un recuerdo de la caída? Quizá; en el Chaco vivía gente. Pero unos hierros en una tierra sin piedras piden explicación, y estrellas fugaces se ven cualquier noche. López y sus colegas advierten contra las afirmaciones fáciles. Lo seguro es que los pueblos del Chaco sabían que del cielo cae hierro mucho antes de que lo aceptaran los astrónomos europeos, hacia 1800." },
+          "wiki": { "en": "Campo del Cielo", "es": "Campo del Cielo" }
+        }
+      ]
+    },
+    {
+      "date": "1967",
+      "title": { "en": "The grave on the forbidden island", "es": "La tumba de la isla prohibida" },
+      "text": { "en": "People of Lelepa in Vanuatu knew where the great chief Roi Mata lay, and that many had gone into the ground with him. In 1967 an archaeologist dug where they said. It was all there.", "es": "La gente de Lelepa, en Vanuatu, sabía dónde yacía el gran jefe Roi Mata, y que muchos habían ido con él bajo tierra. En 1967 un arqueólogo excavó donde le dijeron. Todo estaba allí." },
+      "details": { "en": "Roi Mata is remembered as the man who ended a long war on the island of Efate, by giving every person a totem that made kin of enemies. The tale says that he fell ill at a feast and died in a cave on Lelepa (in other islands, that his brother shot him), that he was buried on little Artok, and that nobody might live there afterwards. The Frenchman José Garanger was led to the headstones and dug with a crew of villagers. An old man lay in the middle, with one tooth left, and around him and above him more than 50 others. The grave is dated to about 1600: nearly four centuries without a written word. This is the strongest kind of proof there is, because the story spoke first and the spade came after. The dead were left where they lay. The place is World Heritage, and Lelepa people look after it.", "es": "A Roi Mata se lo recuerda como el hombre que terminó una larga guerra en la isla de Efate, dando a cada persona un tótem que volvía parientes a los enemigos. El relato dice que enfermó en un banquete y murió en una cueva de Lelepa (en otras islas, que lo flechó su hermano), que lo enterraron en la pequeña Artok y que después nadie podía vivir allí. Al francés José Garanger lo llevaron hasta las piedras, y cavó con un equipo de la aldea. En el centro yacía un anciano con un solo diente, y a su alrededor y encima, más de 50 personas. La tumba se fecha hacia 1600: casi cuatro siglos sin una palabra escrita. Es la prueba más fuerte que existe, porque el relato habló primero y la pala vino después. Los muertos se quedaron donde estaban. El lugar es Patrimonio Mundial, y lo cuida la gente de Lelepa." },
+      "camera": { "lon": 168.4, "lat": -17.25, "zoom": 20 },
+      "places": [
+        {
+          "id": "roi-mata-grave",
+          "name": { "en": "Roi Mata and his people", "es": "Roi Mata y los suyos" },
+          "icon": "🪦",
+          "date": "1600",
+          "at": [168.155, -17.636],
+          "cat": "find",
+          "type": "site",
+          "place": { "en": "Artok (Eretok), Vanuatu", "es": "Artok (Eretok), Vanuatu" },
+          "country": "VUT",
+          "text": { "en": "Between 51 and 54 people were found with the chief, some of them couples, the women turned towards the men. They wore whale teeth and shell beads. Tradition says there were 300.", "es": "Con el jefe se hallaron entre 51 y 54 personas, algunas en parejas, con las mujeres vueltas hacia los hombres. Llevaban dientes de ballena y cuentas de concha. La tradición dice que fueron 300." },
+          "details": { "en": "Some went on the day of his burial, others at a great feast some time later. The tale says that they chose it, and some may have been given strong kava first. A young woman at the chief's feet, whose knees seem to have been tied, tells of something else. Only part of the ground has been opened, so the number could be higher. The story isn't right in every detail that can be measured, and more than one man may have borne the title Roi Mata. On the points that matter, who, where, how, and with whom, it was right.", "es": "Unos fueron el día de su entierro; otros, en una gran fiesta, tiempo después. El relato dice que lo eligieron, y quizá a algunos les dieron antes kava fuerte. Una joven a los pies del jefe, con las rodillas que parecen haber estado atadas, habla de otra cosa. Solo se ha abierto una parte del terreno, así que el número podría ser mayor. El relato no acierta en todo lo que se puede medir, y más de un hombre pudo llevar el título de Roi Mata. En lo que importa, quién, dónde, cómo y con quiénes, acertó." },
+          "wiki": { "en": "Roi Mata", "es": "Roi Mata" },
+          "whs": 1280
+        },
+        {
+          "id": "kuwae",
+          "name": { "en": "The island that broke", "es": "La isla que se rompió" },
+          "icon": "🌋",
+          "date": "1452",
+          "at": [168.54, -16.83],
+          "cat": "earth",
+          "type": "event",
+          "place": { "en": "Kuwae, between Epi and Tongoa, Vanuatu", "es": "Kuwae, entre Epi y Tongoa, Vanuatu" },
+          "country": "VUT",
+          "text": { "en": "Epi, Tongoa and the small Shepherd Islands were once one land, Kuwae, their people say, until it blew apart. A sunken crater 12 kilometres long lies between them, from an eruption in the 1400s.", "es": "Epi, Tongoa y las pequeñas islas Shepherd fueron una sola tierra, Kuwae, dice su gente, hasta que estalló. Entre ellas hay un cráter hundido de 12 kilómetros, de una erupción del siglo XV." },
+          "details": { "en": "The eruption is certain: metres of ash cover the villages of that time. Its size is argued. Ice at both poles keeps the sulphur of an enormous eruption in the 1450s, and Kuwae has long been blamed. Some volcanologists answered in 2007 that they could not find enough rock for that; a new team, in 2023, described metres of pumice from a very tall column. The question is open. The tale of how the island was destroyed is public and shared by all these islands. The tales of how each group came back are private property, and the linguist Sandrine Bessis, who recorded them, left them out of her thesis for that reason.", "es": "La erupción es segura: metros de ceniza y piedra pómez cubren las aldeas de entonces. Su tamaño se discute. El hielo de los dos polos guarda el azufre de una erupción enorme de la década de 1450, y desde hace tiempo se culpa a Kuwae. En 2007 unos vulcanólogos respondieron que no encontraban roca suficiente para eso; en 2023 otro equipo describió metros de pómez caída de una columna altísima. La cuestión sigue abierta. El relato de cómo se destruyó la isla es público y lo comparten todas estas islas. Los relatos de cómo volvió cada grupo son propiedad privada, y la lingüista Sandrine Bessis, que los grabó, los dejó fuera de su tesis por esa razón." },
+          "wiki": { "en": "Kuwae", "es": "Kuwae" }
+        },
+        {
+          "id": "survivor-of-kuwae",
+          "name": { "en": "The grave of the survivor", "es": "La tumba del sobreviviente" },
+          "icon": "🔎",
+          "date": "1500",
+          "at": [168.55, -16.9],
+          "cat": "find",
+          "type": "site",
+          "place": { "en": "Tongoa, Vanuatu", "es": "Tongoa, Vanuatu" },
+          "country": "VUT",
+          "text": { "en": "Tradition says that one young man lived through the end of Kuwae and later led people back. On Tongoa Garanger dug at the grave people called his, only 'to be obliging', he wrote. He found a chief.", "es": "La tradición dice que un joven sobrevivió al final de Kuwae y más tarde llevó a la gente de vuelta. En Tongoa, Garanger excavó la tumba que le atribuían, solo «por complacer», escribió. Halló a un jefe." },
+          "details": { "en": "His name is given as Matanauretong; the chief whose grave it was held to be bore the title Ti Tongoa Liseiriki. Tradition had even said which ornaments he wore on his arms, and there they were: bracelets of pigs' tusks. Up to five people lay with him, and the grave dates from between about 1450 and 1550. That is as near as archaeology comes to a named person in a legend. It doesn't show that he was the only survivor, and other islands put other leaders first: land rights still rest on who came back when. In these islands the story is not a curiosity from the past. It is a title deed.", "es": "Se da su nombre como Matanauretong; el jefe a quien se atribuía la tumba llevaba el título de Ti Tongoa Liseiriki. La tradición había dicho incluso qué adornos llevaba en los brazos, y ahí estaban: brazaletes de colmillo de cerdo. Con él yacían hasta cinco personas, y la tumba es de entre 1450 y 1550, más o menos. Es lo más cerca que llega la arqueología de una persona con nombre en una leyenda. No demuestra que fuera el único sobreviviente, y otras islas ponen primero a otros jefes: los derechos sobre la tierra dependen todavía de quién volvió y cuándo. En estas islas el relato no es una curiosidad del pasado. Es una escritura de propiedad." },
+          "wiki": { "en": "Tongoa", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1989",
+      "title": { "en": "A name for the search", "es": "Un nombre para la búsqueda" },
+      "text": { "en": "In 1968 the geologist Dorothy Vitaliano gave this kind of detective work a name: geomythology. In 1989 an anthropologist used it to ask whether Cameroon's tales of killer lakes were memories.", "es": "En 1968 la geóloga Dorothy Vitaliano dio nombre a este trabajo de detective: geomitología. En 1989 una antropóloga se preguntó con él si los relatos de lagos asesinos de Camerún eran recuerdos." },
+      "details": { "en": "The question is much older than the name. About 300 BC the Greek writer Euhemerus said that the gods had been kings whose deeds had grown in the telling, and since then somebody has always been turning legends back into facts. That is easy to do badly. Take any tale, drop what is impossible, keep what is left and call it history: with this method Cinderella proves that there was a shoe. In 1915 the anthropologist Robert Lowie had enough and threw out all oral tradition as evidence. Vitaliano looked for a middle road. A legend may remember an event, or explain a landscape, or be a story about something else that happens to have a volcano in it, and you have to show which. Good cases need a dated event, an old version of the tale, and details that nobody could have guessed from the landscape.", "es": "La pregunta es mucho más vieja que el nombre. Hacia 300 a. C. el griego Evémero dijo que los dioses habían sido reyes cuyas hazañas crecieron al contarse, y desde entonces siempre hay alguien que convierte leyendas en hechos. Es fácil hacerlo mal. Se toma un relato, se quita lo imposible, se guarda lo que queda y se le llama historia: con ese método, Cenicienta prueba que hubo un zapato. En 1915 el antropólogo Robert Lowie se hartó y descartó como prueba toda la tradición oral. Vitaliano buscó un camino intermedio. Una leyenda puede recordar un suceso, o explicar un paisaje, o ser un relato sobre otra cosa en el que por casualidad hay un volcán, y hay que mostrar cuál es el caso. Los buenos casos necesitan un suceso fechado, una versión antigua del relato y detalles que nadie habría adivinado mirando el paisaje." },
+      "camera": { "lon": -28, "lat": 26, "zoom": 1.2 },
+      "places": [
+        {
+          "id": "euhemerus",
+          "name": { "en": "Gods who had been kings", "es": "Dioses que habían sido reyes" },
+          "icon": "👑",
+          "date": "-300",
+          "at": [22.5247, 40.7603],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Pella, Macedonia, Greece", "es": "Pela, Macedonia, Grecia" },
+          "country": "GRC",
+          "text": { "en": "Euhemerus, at the court of King Cassander, wrote of an island where a golden pillar told how Zeus had been a mortal king. The island was his invention. The idea is still called euhemerism.", "es": "Evémero, en la corte del rey Casandro, escribió sobre una isla donde un pilar de oro contaba que Zeus había sido un rey mortal. La isla la inventó él. La idea todavía se llama evemerismo." },
+          "wiki": { "en": "Euhemerus", "es": "Evémero" }
+        },
+        {
+          "id": "robert-lowie",
+          "name": { "en": "The man who believed none of it", "es": "El hombre que no creía nada" },
+          "icon": "🙅",
+          "date": "1915",
+          "life": ["1883", "1957"],
+          "at": [-73.974, 40.7813],
+          "cat": "person",
+          "type": "person",
+          "place": { "en": "American Museum of Natural History, New York, United States", "es": "Museo Americano de Historia Natural, Nueva York, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Robert Lowie had spent years listening to Crow and Shoshone elders, and he loved their stories. As proof of what had happened, he wrote, they were worth nothing. Some of his colleagues protested.", "es": "Robert Lowie había pasado años escuchando a ancianos crow y shoshones, y amaba sus relatos. Como prueba de lo ocurrido, escribió, no valían nada. Algunos colegas protestaron." },
+          "details": { "en": "He was answering colleagues who took migration tales at their word. His rule was too hard: Roi Mata's grave, Kīlauea and Franklin's ships have since shown tales that were right on points no one could have guessed. But his question still stands in every one of these cases: how do you know, apart from the tale? The historian David Henige put it in 2009 in the title of an article on claims of memories thousands of years old: impossible to disprove, yet impossible to believe.", "es": "Respondía a colegas que tomaban al pie de la letra los relatos de migraciones. Su regla era demasiado dura: la tumba de Roi Mata, el Kīlauea y los barcos de Franklin han mostrado después relatos que acertaban en puntos que nadie habría adivinado. Pero su pregunta sigue en pie en cada uno de estos casos: ¿cómo lo sabe usted, aparte del relato? El historiador David Henige la puso en 2009 en el título de un artículo sobre supuestos recuerdos de miles de años: imposible de refutar, y aun así imposible de creer." },
+          "wiki": { "en": "Robert Lowie", "es": "Robert Lowie" },
+          "quote": {
+            "text": "I cannot attach to oral traditions any historical value whatsoever under any conditions whatsoever.",
+            "lang": "en",
+            "means": { "en": "I give oral traditions no value as history, ever.", "es": "No puedo atribuir a las tradiciones orales ningún valor histórico, en ninguna circunstancia." },
+            "from": { "en": "Robert Lowie, American Anthropologist, 1915", "es": "Robert Lowie, en la revista American Anthropologist, 1915" },
+            "free": true
+          }
+        },
+        {
+          "id": "dorothy-vitaliano",
+          "name": { "en": "Dorothy Vitaliano", "es": "Dorothy Vitaliano" },
+          "icon": "🔍",
+          "date": "1968",
+          "at": [-86.5264, 39.1653],
+          "cat": "person",
+          "type": "person",
+          "place": { "en": "Bloomington, Indiana, United States", "es": "Bloomington, Indiana, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "A geologist who translated Russian papers for the US Geological Survey, she coined the word geomythology in 1968 and in 1973 wrote its first big book, Legends of the Earth.", "es": "Geóloga que traducía artículos rusos para el Servicio Geológico de Estados Unidos, acuñó la palabra geomitología en 1968 y en 1973 escribió su primer gran libro, Legends of the Earth." },
+          "details": { "en": "Her first example was Atlantis. She took a link with the eruption of Thera more seriously than most scholars do today, but had no patience with sunken continents. Her book goes round the world in search of drowned lands, footprints of giants and bridges of the gods, and for each it asks first whether people might simply have looked at the rocks. The Geological Society of London gave the field a whole volume in 2007, and she wrote the opening chapter.", "es": "Su primer ejemplo fue la Atlántida. Tomó más en serio que la mayoría de los estudiosos de hoy un lazo con la erupción de Tera, pero no tenía paciencia con los continentes hundidos. Su libro da la vuelta al mundo en busca de tierras hundidas, huellas de gigantes y puentes de los dioses, y en cada caso pregunta primero si la gente no habrá mirado simplemente las rocas. En 2007 la Sociedad Geológica de Londres dedicó un volumen entero a este campo, y ella escribió el primer capítulo." },
+          "wiki": { "en": "Geomythology", "es": "" }
+        },
+        {
+          "id": "lake-nyos",
+          "name": { "en": "The lake that breathed out", "es": "El lago que exhaló" },
+          "icon": "☠️",
+          "date": "1986-08-21",
+          "at": [10.2989, 6.4381],
+          "cat": "earth",
+          "type": "event",
+          "place": { "en": "Lake Nyos, Cameroon", "es": "Lago Nyos, Camerún" },
+          "country": "CMR",
+          "text": { "en": "One night in 1986 this quiet lake let out a cloud of carbon dioxide that killed about 1,700 people. Scientists had hardly known that a lake could do that. Were they the only ones?", "es": "Una noche de 1986 este lago tranquilo soltó una nube de dióxido de carbono que mató a unas 1700 personas. La ciencia apenas sabía que un lago pudiera hacer eso. ¿Era la única que no lo sabía?" },
+          "details": { "en": "Gas from old volcanoes seeps into the bottom water and stays there under pressure, as in a corked bottle, until something shakes it. Two years earlier Lake Monoun, nearby, had killed 37 people. The anthropologist Eugenia Shanklin went through eighty years of collected stories and found lakes that explode, sink, move or drown the neighbours, written down long before 1986. Some peoples of these hills also build near lakes only on high ground, which is just where the heavy gas doesn't reach. Since 2001 pipes have let the gas out of Nyos little by little.", "es": "El gas de viejos volcanes se filtra al agua del fondo y se queda allí a presión, como en una botella con corcho, hasta que algo la sacude. Dos años antes, el cercano lago Monoun había matado a 37 personas. La antropóloga Eugenia Shanklin revisó ochenta años de relatos recogidos y halló lagos que explotan, se hunden, se mudan o ahogan a los vecinos, anotados mucho antes de 1986. Además, algunos pueblos de estas colinas solo construyen junto a los lagos en terreno alto, justo donde no llega ese gas pesado. Desde 2001 unos tubos sacan poco a poco el gas del Nyos." },
+          "wiki": { "en": "Lake Nyos disaster", "es": "Catástrofe del lago Nyos" }
+        },
+        {
+          "id": "kom-lake-story",
+          "name": { "en": "The king who became a lake", "es": "El rey que se volvió lago" },
+          "icon": "🐍",
+          "date": "1967",
+          "at": [10.27, 6.28],
+          "cat": "earth",
+          "type": "work",
+          "place": { "en": "Laikom, Cameroon", "es": "Laikom, Camerún" },
+          "country": "CMR",
+          "text": { "en": "The Kom tell how their king hanged himself and became a lake full of fish. When his enemies came to catch them, the lake turned over and buried them. An old outburst? It could be. Nobody has dated one.", "es": "Los kom cuentan que su rey se ahorcó y se volvió un lago lleno de peces. Cuando sus enemigos fueron a pescarlos, el lago se volcó y los sepultó. ¿Un estallido antiguo? Puede ser. Nadie ha fechado ninguno." },
+          "details": { "en": "It is the story of how the Kom came to Laikom, led by the track of a python that was their king, and it was in print in 1967, long before the disaster. Counting back the kings puts it somewhere in the 1700s. Shanklin asked the question in 1989 and left it open. The tale is also about trust between neighbours, about who inherits, and about why the Kom eat no snakes; for all that, no gas is needed. It stands exactly in the middle of this story's scale: possible, sensible, not shown.", "es": "Es el relato de cómo llegaron los kom a Laikom, guiados por el rastro de una pitón que era su rey, y estaba impreso en 1967, mucho antes del desastre. Contando los reyes hacia atrás cae en algún punto del siglo XVIII. Shanklin hizo la pregunta en 1989 y la dejó abierta. El relato habla también de la confianza entre vecinos, de quién hereda y de por qué los kom no comen serpientes; para todo eso no hace falta ningún gas. Está justo en el medio de la escala de esta historia: posible, sensato, no demostrado." },
+          "wiki": { "en": "Kom people", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "2004-12-26",
+      "title": { "en": "A lullaby against the wave", "es": "Una canción de cuna contra la ola" },
+      "text": { "en": "On Simeulue a tsunami of 1907 had become a song: if the ground shakes hard and the sea goes out, run for the hills. In 2004 the island had minutes. Of some 70,000 people, seven died.", "es": "En Simeulue, un tsunami de 1907 se había vuelto canción: si la tierra tiembla fuerte y el mar se va, corre a los cerros. En 2004 la isla tuvo minutos. De unas 70 000 personas murieron siete." },
+      "details": { "en": "Smong is the word for it in Devayan, one of the island's languages, and nandong are the songs that carry it, sung to children, at work and at weddings. There is nothing uncertain here. The wave of 1907 is on record, the song was there before the scientists, and in 2004 everyone asked by Brian McAdoo's team knew what to do. No siren would have been in time: at Langi the water came less than ten minutes after the shaking stopped, more than ten metres high. Geologists had long asked whether legends could tell them about the past. Here the arrow points the other way, towards the living. It worked, too, because it was young: three or four generations, one island, one clear instruction. A tale does not need to be ancient to be priceless.", "es": "Smong es la palabra en devayan, una de las lenguas de la isla, y nandong son los cantos que la llevan, para los niños, en el trabajo y en las bodas. Aquí no hay nada dudoso. La ola de 1907 está registrada, la canción existía antes que los científicos, y en 2004 todos los entrevistados por el equipo de Brian McAdoo sabían qué hacer. Ninguna sirena habría llegado a tiempo: en Langi el agua llegó menos de diez minutos después de terminar el temblor, con más de diez metros de altura. Los geólogos llevaban tiempo preguntando si las leyendas podían hablarles del pasado. Aquí la flecha apunta al otro lado, hacia los vivos. Y funcionó también porque era joven: tres o cuatro generaciones, una isla, una instrucción clara. Un relato no tiene que ser antiguo para no tener precio." },
+      "camera": { "lon": 96.9, "lat": 5.9, "zoom": 7 },
+      "places": [
+        {
+          "id": "simeulue",
+          "name": { "en": "Simeulue and the smong", "es": "Simeulue y el smong" },
+          "icon": "🎶",
+          "date": "2004-12-26",
+          "at": [96.09, 2.63],
+          "cat": "flood",
+          "type": "event",
+          "place": { "en": "Simeulue, Indonesia", "es": "Simeulue, Indonesia" },
+          "country": "IDN",
+          "text": { "en": "The island nearest the centre of the earthquake of 2004. Everyone ran uphill as soon as the shaking ended, carrying the old and the small. Whole villages were washed away, almost empty.", "es": "La isla más cercana al centro del terremoto de 2004. Todos corrieron cuesta arriba en cuanto acabó el temblor, cargando a los viejos y a los pequeños. El mar se llevó aldeas enteras, casi vacías." },
+          "details": { "en": "The tsunami of 1907 killed perhaps more than half of the islanders. People who had lived through it told how the sea went out, how some ran down to pick up the stranded fish, and how it came back. That last detail is the heart of the lesson, for it is what kills people who have never heard it. In March 2005 a second great earthquake struck, almost under the island. Everybody ran again. Counting both, seven people on Simeulue died in the waves, while on the coast of Aceh opposite the dead of 2004 numbered well over 100,000.", "es": "El tsunami de 1907 mató quizá a más de la mitad de los isleños. Quienes lo vivieron contaron cómo se fue el mar, cómo algunos bajaron a recoger los peces varados y cómo volvió. Ese último detalle es el corazón de la lección, porque es lo que mata a quien nunca lo ha oído. En marzo de 2005 hubo un segundo gran terremoto, casi debajo de la isla. Todos corrieron otra vez. Sumando los dos, en Simeulue murieron siete personas por las olas, mientras que en la costa de Aceh, enfrente, los muertos de 2004 pasaron con mucho de 100 000." },
+          "wiki": { "en": "Simeulue", "es": "Isla de Simeulue" }
+        },
+        {
+          "id": "jantang",
+          "name": { "en": "The coast without a song", "es": "La costa sin canción" },
+          "icon": "🌊",
+          "date": "2004-12-26",
+          "at": [95.25, 5.28],
+          "cat": "flood",
+          "type": "event",
+          "place": { "en": "Jantang, Aceh, Indonesia", "es": "Jantang, Aceh, Indonesia" },
+          "country": "IDN",
+          "text": { "en": "On the mainland the same earthquake was felt just as hard, but no story told people what follows. At Jantang the sea rose higher than houses, and very many died. The difference was not courage.", "es": "En tierra firme el mismo terremoto se sintió igual de fuerte, pero ningún relato decía qué viene después. En Jantang el mar subió más alto que las casas, y murió muchísima gente. La diferencia no fue el valor." },
+          "wiki": { "en": "2004 Indian Ocean earthquake and tsunami", "es": "Terremoto y tsunami del océano Índico de 2004" }
+        },
+        {
+          "id": "moken",
+          "name": { "en": "The wave that eats people", "es": "La ola que come gente" },
+          "icon": "⛵",
+          "date": "2004-12-26",
+          "at": [97.8667, 9.4167],
+          "cat": "flood",
+          "type": "event",
+          "place": { "en": "Surin Islands, Thailand", "es": "Islas Surin, Tailandia" },
+          "country": "THA",
+          "text": { "en": "The Moken, sea nomads of the Andaman coast, know a wave called laboon. When the sea fell strangely, the old people saw what it meant. The village went up the hill, and visitors were called to follow.", "es": "Los moken, nómadas del mar de la costa de Andamán, conocen una ola llamada laboon. Cuando el mar bajó de forma extraña, los viejos entendieron. La aldea subió al cerro y llamó a los visitantes." },
+          "details": { "en": "In their telling the wave is sent by the spirits of the ancestors, angry and hungry, to wash the world clean, and then things begin again. A believer in spirits and an oceanographer would have done the same thing on that beach. No written record says when the Moken last met such a wave, though sand layers on the island of Phra Thong, not far away, show one between about 1300 and 1450. After 2004 they were praised all over the world. Many were still without citizenship, and fishing in the islands' national park is mostly closed to them.", "es": "En su relato la ola la mandan los espíritus de los antepasados, enojados y hambrientos, para dejar limpio el mundo, y después todo vuelve a empezar. Quien cree en espíritus y quien estudia el océano habrían hecho lo mismo en esa playa. Ningún documento dice cuándo vieron los moken una ola así por última vez, aunque unas capas de arena en la isla de Phra Thong, no muy lejos, muestran una de entre 1300 y 1450, más o menos. Después de 2004 los elogiaron en todo el mundo. Muchos seguían sin ciudadanía, y pescar en el parque nacional de las islas les está vedado casi del todo." },
+          "wiki": { "en": "Moken", "es": "Pueblo moken" }
+        }
+      ]
+    },
+    {
+      "date": "2008",
+      "title": { "en": "What the chants knew", "es": "Lo que sabían los cantos" },
+      "text": { "en": "Hawaiian chants tell how Pele burned a forest and her sister Hiʻiaka dug a great pit. In 2008 the geologist Don Swanson admitted that his science could have learned from them a century sooner.", "es": "Los cantos hawaianos cuentan que Pele quemó un bosque y su hermana Hiʻiaka cavó un gran pozo. En 2008 el geólogo Don Swanson admitió que su ciencia pudo aprenderlo de ellos un siglo antes." },
+      "details": { "en": "Geologists had long taught that the great crater of Kīlauea formed in 1790. Fieldwork in the 1990s and 2000s showed something else: around 1470 a lava flow that had lasted some 60 years came to an end, and about 1500 the summit fell in. First the forest, then the pit. That is the order in the chants. It is also what Hawaiians told the missionary William Ellis in 1823, when he asked. What is shown: the two events, and their order. What is likely: that the chants hold them, as Swanson argues. What is disputed: the age of the chants, which some think much older, brought from other islands with older fires. Pele is not a figure of the past. Many Hawaiians honour her at the volcano today, and for them the chants are first of all prayers and family history, not data.", "es": "Los geólogos enseñaron por mucho tiempo que el gran cráter del Kīlauea se formó en 1790. El trabajo de campo de los años noventa y dos mil mostró otra cosa: hacia 1470 terminó una colada de lava que había durado unos 60 años, y hacia 1500 se hundió la cima. Primero el bosque, después el pozo. Ese es el orden de los cantos. Y es lo que los hawaianos dijeron al misionero William Ellis en 1823, cuando preguntó. Lo demostrado: los dos sucesos y su orden. Lo probable: que los cantos los guarden, como sostiene Swanson. Lo discutido: la edad de los cantos, que algunos creen mucho mayor, traídos de otras islas con fuegos más viejos. Pele no es una figura del pasado. Muchos hawaianos la honran hoy en el volcán, y para ellos los cantos son ante todo oración e historia familiar, no datos." },
+      "camera": { "lon": -155.13, "lat": 19.55, "zoom": 30 },
+      "places": [
+        {
+          "id": "kilauea-pele",
+          "name": { "en": "Hiʻiaka digs at the summit", "es": "Hiʻiaka cava en la cima" },
+          "icon": "🌋",
+          "date": "1500",
+          "at": [-155.287, 19.4213],
+          "cat": "sacred",
+          "type": "place",
+          "place": { "en": "Kīlauea, Hawaii, United States", "es": "Kīlauea, Hawái, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Pele had killed the man her sister had brought her, and thrown him into the pit. Hiʻiaka dug for him so fast that rocks flew, until she was warned: dig deeper, and water will put out the fires.", "es": "Pele había matado al hombre que le trajo su hermana y lo había arrojado al pozo. Hiʻiaka cavó tan rápido para sacarlo que volaban rocas, hasta que le advirtieron: más hondo, el agua apagará el fuego." },
+          "details": { "en": "The warning struck Swanson. Groundwater really does lie under the volcano, more than 500 metres below the floor of the crater, and explosions come when heat and water meet; for 300 years after the collapse Kīlauea was often explosive. In 1790 one such blast killed a party of warriors and their families, and footprints of that age are still in the ash. The collapse of 2018, when the floor dropped half a kilometre in three months, let everyone see what the sisters' quarrel had looked like. The volcano has gone on erupting, on and off, and people still bring chants to its rim.", "es": "La advertencia le llamó la atención a Swanson. De verdad hay agua subterránea bajo el volcán, a más de 500 metros del piso del cráter, y las explosiones llegan cuando se juntan calor y agua; en los 300 años que siguieron al hundimiento, el Kīlauea fue a menudo explosivo. En 1790 una de esas explosiones mató a un grupo de guerreros con sus familias, y en la ceniza quedan huellas de pies de la época. El hundimiento de 2018, cuando el piso bajó medio kilómetro en tres meses, dejó ver a todos cómo pudo ser la pelea de las hermanas. El volcán ha seguido activo, con pausas, y la gente aún lleva cantos a su borde." },
+          "wiki": { "en": "Kīlauea", "es": "Kīlauea" },
+          "whs": 409
+        },
+        {
+          "id": "ailaau-flow",
+          "name": { "en": "The forest that burned", "es": "El bosque que ardió" },
+          "icon": "🔥",
+          "date": "1410",
+          "at": [-154.98, 19.55],
+          "cat": "earth",
+          "type": "event",
+          "place": { "en": "Puna, Hawaii, United States", "es": "Puna, Hawái, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Pele had promised to spare her sister's beloved forest in Puna, and set it alight when Hiʻiaka was late. A lava flow of the 1400s did cover almost the whole north side of Kīlauea, down to the sea.", "es": "Pele había prometido respetar el bosque de Puna que amaba su hermana, y lo incendió cuando Hiʻiaka tardó. Una colada del siglo XV sí cubrió casi todo el lado norte del Kīlauea, hasta el mar." },
+          "details": { "en": "Geologists call it the ʻAilāʻau flow, after the older fire god whom Pele drove out in another tale; his name means forest eater. It ran for about 60 years, from a vent beside today's Nāhuku lava tube, and it is one of the two greatest events on the volcano since people came. For those who lived in Puna it took timber, birds, gardens and houses. No one could have forgotten it quickly. Lava came through Puna again in 2018 and took more than 700 homes, and many people there spoke of Pele taking back her land.", "es": "Los geólogos la llaman colada de ʻAilāʻau, por el dios del fuego más antiguo al que Pele expulsó en otro relato; su nombre significa comedor de bosques. Corrió durante unos 60 años desde una boca junto al actual tubo de lava Nāhuku, y es uno de los dos mayores sucesos del volcán desde que hay gente. A quienes vivían en Puna les quitó madera, aves, huertos y casas. Nadie pudo olvidarla pronto. La lava volvió a Puna en 2018 y se llevó más de 700 casas, y muchos allí decían que Pele recuperaba su tierra." },
+          "wiki": { "en": "Puna, Hawaii", "es": "" }
+        },
+        {
+          "id": "ellis-1823",
+          "name": { "en": "What the missionary was told", "es": "Lo que le contaron al misionero" },
+          "icon": "📔",
+          "date": "1823",
+          "at": [-155.0818, 19.7297],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Hilo and Kīlauea, Hawaii, United States", "es": "Hilo y Kīlauea, Hawái, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "William Ellis asked how old the crater was. His hosts said that it had been sunk like that for many kings' reigns. He printed the answer. Geologists read it for 150 years without believing it.", "es": "William Ellis preguntó qué edad tenía el cráter. Sus anfitriones dijeron que llevaba así hundido muchos reinados. Él publicó la respuesta. Los geólogos la leyeron 150 años sin creerla." },
+          "wiki": { "en": "William Ellis (British missionary)", "es": "" },
+          "quote": {
+            "text": "...in earlier ages it used to boil up, overflow its banks, and inundate the adjacent country; but that, for many kings' reigns past, it had kept below the level of the surrounding plain, continually extending its surface and increasing its depth, and occasionally throwing up, with violent explosion, huge rocks or red-hot stones.",
+            "lang": "en",
+            "means": { "en": "Long ago the lava used to overflow. For many reigns now it has stayed below the plain, growing wider and deeper and sometimes throwing out great rocks.", "es": "...en épocas antiguas hervía, se desbordaba e inundaba el país vecino; pero desde hacía muchos reinados se mantenía por debajo de la llanura, cada vez más ancho y más hondo, y a veces lanzaba, con violenta explosión, rocas enormes o piedras al rojo." },
+            "from": { "en": "William Ellis, journal of a tour through Hawaii in 1823", "es": "William Ellis, diario de un viaje por Hawái en 1823" },
+            "free": true
+          }
+        }
+      ]
+    },
+    {
+      "date": "2014-09",
+      "title": { "en": "The ships were where they said", "es": "Los barcos estaban donde dijeron" },
+      "text": { "en": "Sir John Franklin's two ships vanished in the Arctic in the 1840s. Inuit said where one of them had sunk. Outsiders took well over a century to look there properly. In 2014, there it was.", "es": "Los dos barcos de sir John Franklin desaparecieron en el Ártico en la década de 1840. Los inuit dijeron dónde se había hundido uno. Los de afuera tardaron mucho más de un siglo en buscar bien ahí. En 2014, allí estaba." },
+      "details": { "en": "All 129 men died. In 1854 the surveyor John Rae brought home what Inuit had told him, including that the last of the men had eaten their dead. London was furious; Charles Dickens wrote that no one should trust the word of 'savages'. Cut marks on the bones have since shown that they had told the truth. Searchers who listened, such as Charles Hall in 1869, were given names, dates and a map. The memory was kept by naming who had told whom, and by the names of places. It isn't the only case of its kind. In 1960 Helge Ingstad, reading the Icelandic sagas as directions, went to Newfoundland, and a fisherman, George Decker, showed him the mounds of a Norse camp; a tree felled there was cut in 1021. Some tales are maps. The trouble is to know which.", "es": "Murieron los 129 hombres. En 1854 el explorador John Rae llevó a casa lo que le habían contado los inuit, incluso que los últimos se habían comido a sus muertos. Londres se enfureció; Charles Dickens escribió que nadie debía fiarse de la palabra de «salvajes». Las marcas de cortes en los huesos han mostrado después que decían la verdad. Los que escucharon, como Charles Hall en 1869, recibieron nombres, fechas y un mapa. La memoria se guardaba diciendo quién se lo contó a quién, y en los nombres de los lugares. No es el único caso. En 1960 Helge Ingstad, que leyó las sagas islandesas como instrucciones, fue a Terranova, y un pescador, George Decker, le mostró los montículos de un campamento nórdico; allí hay madera de un árbol talado en 1021. Algunos relatos son mapas. Lo difícil es saber cuáles." },
+      "camera": { "lon": -97.4, "lat": 68.65, "zoom": 15 },
+      "places": [
+        {
+          "id": "inukpujijuk-map",
+          "name": { "en": "The map drawn from memory", "es": "El mapa dibujado de memoria" },
+          "icon": "🗺️",
+          "date": "1869",
+          "at": [-97.9, 69.05],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "King William Island, Nunavut, Canada", "es": "Isla del Rey Guillermo, Nunavut, Canadá" },
+          "country": "CAN",
+          "text": { "en": "Inukpujijuk marked for Charles Hall where a ship had gone down near O'Reilly Island, and drew his own chart of the coast. In 2014 the wreck was found north-east of that island.", "es": "Inukpujijuk le señaló a Charles Hall dónde se había hundido un barco cerca de la isla O'Reilly, y dibujó su propia carta de la costa. En 2014 el naufragio se halló al noreste de esa isla." },
+          "details": { "en": "Hall could ask because two Inuit, Taqulittuq and Ipiivik, travelled with him and put his questions into Inuktitut. He learned that the ship had been seen afloat in the ice one spring with nobody on board but one dead man, and that people had gone aboard and taken wood and iron before it sank. They called the district Ugjulik, the place of bearded seals. Hall never went there. His notes lay in print for more than a century, and in 1992 David Woodman's book put all the testimony side by side and asked why nobody was using it.", "es": "Hall pudo preguntar porque dos inuit, Taqulittuq e Ipiivik, viajaban con él y pasaban sus preguntas al inuktitut. Supo que el barco se había visto a flote en el hielo una primavera, sin nadie a bordo salvo un muerto, y que la gente había subido y sacado madera y hierro antes de que se hundiera. Llamaban a la zona Ugjulik, el lugar de las focas barbudas. Hall nunca fue. Sus notas estuvieron impresas más de un siglo, y en 1992 el libro de David Woodman puso juntos todos los testimonios y preguntó por qué nadie los usaba." },
+          "wiki": { "en": "Charles Francis Hall", "es": "Charles Francis Hall" }
+        },
+        {
+          "id": "hms-erebus-wreck",
+          "name": { "en": "HMS Erebus", "es": "El HMS Erebus" },
+          "icon": "⚓",
+          "date": "2014-09-02",
+          "at": [-98.75, 68.23],
+          "cat": "find",
+          "type": "ship",
+          "place": { "en": "Off the Adelaide Peninsula, Nunavut, Canada", "es": "Frente a la península Adelaide, Nunavut, Canadá" },
+          "country": "CAN",
+          "text": { "en": "Found in 11 metres of water after six summers of sonar. The last clue was a piece of ship's iron that somebody long ago had set aside on an island. Inuit guardians now watch over the wreck.", "es": "Lo hallaron a 11 metros de profundidad tras seis veranos de sonar. La última pista fue un hierro de barco que alguien había guardado hacía mucho en una isla. Hoy lo vigilan guardianes inuit." },
+          "wiki": { "en": "HMS Erebus (1826)", "es": "HMS Erebus (1826)" }
+        },
+        {
+          "id": "hms-terror-wreck",
+          "name": { "en": "HMS Terror", "es": "El HMS Terror" },
+          "icon": "⚓",
+          "date": "2016-09-03",
+          "at": [-98.95, 68.89],
+          "cat": "find",
+          "type": "ship",
+          "place": { "en": "Terror Bay, King William Island, Nunavut, Canada", "es": "Bahía Terror, isla del Rey Guillermo, Nunavut, Canadá" },
+          "country": "CAN",
+          "text": { "en": "Sammy Kogvik of Gjoa Haven told searchers that he had once seen a piece of wood like a mast sticking out of the ice in Terror Bay. They changed course, and the ship lay there, almost whole.", "es": "Sammy Kogvik, de Gjoa Haven, contó a los buscadores que una vez había visto un madero como un mástil que salía del hielo en la bahía Terror. Cambiaron de rumbo, y ahí estaba el barco, casi entero." },
+          "wiki": { "en": "HMS Terror (1813)", "es": "HMS Terror (1813)" }
+        },
+        {
+          "id": "louie-kamookak",
+          "name": { "en": "Louie Kamookak", "es": "Louie Kamookak" },
+          "icon": "🧭",
+          "date": "2014",
+          "life": ["1959", "2018"],
+          "at": [-95.8764, 68.6256],
+          "cat": "person",
+          "type": "person",
+          "place": { "en": "Gjoa Haven (Uqsuqtuuq), Nunavut, Canada", "es": "Gjoa Haven (Uqsuqtuuq), Nunavut, Canadá" },
+          "country": "CAN",
+          "text": { "en": "As a boy he heard his great-grandmother tell of finding strange things on a shore: a knife, musket balls, a chain. He spent more than 30 years asking elders, and led the searchers to the right sea.", "es": "De niño oyó a su bisabuela contar que halló cosas extrañas en una orilla: un cuchillo, balas de mosquete, una cadena. Pasó más de 30 años preguntando a los ancianos, y guio a los buscadores al mar correcto." },
+          "details": { "en": "A teacher in Gjoa Haven, he wrote down stories and hundreds of place names, and checked one against another, as any historian does. Every Inuit place name, he said, has a story behind it. He told the archaeologists which waters belonged to which name, so that words in a book of 1869 could be laid over a modern chart. He died in 2018, still looking for Franklin's grave. The wrecks are now the first national historic site in Nunavut run together with Inuit.", "es": "Maestro en Gjoa Haven, anotó relatos y cientos de nombres de lugares, y comparó unos con otros, como hace cualquier historiador. Cada nombre inuit, decía, tiene detrás una historia. Les dijo a los arqueólogos qué aguas correspondían a cada nombre, y así las palabras de un libro de 1869 se pudieron poner sobre una carta moderna. Murió en 2018, todavía buscando la tumba de Franklin. Los naufragios son hoy el primer sitio histórico nacional de Nunavut administrado junto con los inuit." },
+          "wiki": { "en": "Franklin's lost expedition", "es": "Expedición perdida de Franklin" }
+        }
+      ]
+    },
+    {
+      "date": "2020-02",
+      "title": { "en": "How long can a tale last?", "es": "¿Cuánto puede durar un relato?" },
+      "text": { "en": "Aboriginal stories of drowned coasts and burning mountains may be 7,000 years old, or far older. If so, no people on Earth has kept a memory longer. Some scholars doubt it can be shown.", "es": "Relatos aborígenes de costas ahogadas y montañas en llamas pueden tener 7000 años, o muchos más. Si es así, ningún pueblo de la Tierra ha guardado un recuerdo tan largo. Hay quien duda de que se pueda demostrar." },
+      "details": { "en": "In 2015 the geographer Patrick Nunn and the linguist Nick Reid collected stories from 21 places around the coast of Australia, written down since the first colonial years. All say that the sea came in over land; none says that it went out. The sea did rise here, and stopped about 7,000 years ago, so they argue that the stories are at least that old. In 2020 volcanoes in Gunditjmara country were dated to some 37,000 years. Now the other side. Peter Hiscock answers that Aboriginal religion has kept changing, so old scenery may hold young stories. People may find shells on a hill or drowned trees and draw the conclusion themselves. And nobody can test the thousands of years in between. What favours the claim are the rules: in many Aboriginal communities a story has owners, and relatives whose duty is to check that it is told right.", "es": "En 2015 el geógrafo Patrick Nunn y el lingüista Nick Reid reunieron relatos de 21 lugares de la costa de Australia, anotados desde los primeros años de la colonia. Todos dicen que el mar entró sobre la tierra; ninguno, que se retiró. Aquí el mar sí subió, y se detuvo hace unos 7000 años; por eso sostienen que los relatos tienen al menos esa edad. En 2020 se fecharon unos volcanes del país gunditjmara: unos 37 000 años. Ahora, el otro lado. Peter Hiscock responde que la religión aborigen no ha dejado de cambiar, así que un paisaje viejo puede tener relatos jóvenes. La gente puede hallar conchas en un cerro o árboles ahogados y sacar la conclusión sola. Y nadie puede poner a prueba los miles de años intermedios. A favor están las reglas: en muchas comunidades aborígenes un relato tiene dueños, y parientes cuyo deber es vigilar que se cuente bien." },
+      "camera": { "lon": 140, "lat": -29.5, "zoom": 3.3 },
+      "control": {
+        "drowned": [
+          { "minus": [{ "poly": [[143.4, -38.7], [144.8, -37.8], [146.4, -38.5], [147.8, -37.8], [149.0, -37.9], [148.9, -40.0], [148.6, -41.4], [146.5, -41.4], [144.5, -41.2], [143.6, -40.3]] }, "AUS"] },
+          { "minus": [{ "poly": [[135.8, -34.9], [136.6, -33.6], [137.6, -32.4], [138.2, -33.0], [138.0, -34.2], [138.6, -34.5], [138.6, -35.8], [137.6, -36.1], [136.3, -36.1]] }, "AUS"] },
+          { "minus": [{ "poly": [[145.0, -14.6], [145.6, -14.9], [146.1, -16.6], [147.2, -18.2], [148.6, -19.3], [148.2, -20.3], [146.2, -19.2], [145.8, -17.0], [145.2, -15.6]] }, "AUS"] }
+        ]
+      },
+      "places": [
+        {
+          "id": "budj-bim",
+          "name": { "en": "Budj Bim, High Head", "es": "Budj Bim, Cabeza Alta" },
+          "icon": "🌋",
+          "date": "-34900",
+          "at": [141.92, -38.06],
+          "cat": "sacred",
+          "type": "place",
+          "place": { "en": "Budj Bim (Mount Eccles), Victoria, Australia", "es": "Budj Bim (monte Eccles), Victoria, Australia" },
+          "country": "AUS",
+          "text": { "en": "The Gunditjmara tell that an ancestral being showed himself here in the land: the hill is his forehead, the lava stones his teeth. In 2020 the volcano was dated to about 37,000 years ago.", "es": "Los gunditjmara cuentan que aquí un ser ancestral se mostró en la tierra: el cerro es su frente y las piedras de lava, sus dientes. En 2020 se fechó el volcán en unos 37 000 años." },
+          "details": { "en": "Under ash of the same age at Tower Hill, nearby, lay a stone axe, so somebody could have watched a mountain grow out of the plain. Erin Matchan and her team wrote with care: if the story does refer to the eruption, it would be among the oldest told anywhere. Newspapers left out the 'if'. For the Gunditjmara the matter isn't one of record-keeping. Budj Bim is their ancestor, and the lava he left is their home: along it they built channels to trap eels, more than 6,000 years ago. In 2019 it became World Heritage, the first site in Australia listed only for its Aboriginal culture.", "es": "Bajo ceniza de la misma edad, en la cercana Tower Hill, había un hacha de piedra, así que alguien pudo ver crecer una montaña en la llanura. Erin Matchan y su equipo escribieron con cuidado: si el relato se refiere a la erupción, estaría entre los más antiguos del mundo. Los diarios omitieron el «si». Para los gunditjmara no se trata de llevar un registro. Budj Bim es su antepasado, y la lava que dejó es su hogar: junto a ella hicieron canales para atrapar anguilas, hace más de 6000 años. En 2019 entró en el Patrimonio Mundial, el primer sitio de Australia inscrito solo por su cultura aborigen." },
+          "wiki": { "en": "Budj Bim", "es": "" },
+          "whs": 1577
+        },
+        {
+          "id": "henbury-craters",
+          "name": { "en": "Sun walk fire devil rock", "es": "Un demonio de fuego venido del sol" },
+          "icon": "🔥",
+          "date": "1931",
+          "at": [133.148, -24.572],
+          "cat": "earth",
+          "type": "site",
+          "place": { "en": "Henbury, Northern Territory, Australia", "es": "Henbury, Territorio del Norte, Australia" },
+          "country": "AUS",
+          "text": { "en": "In 1931 an old Aboriginal man would not camp within two miles of these craters. A fire devil, he said, had run down from the sun and made its home there. The iron fell roughly 4,000 years ago.", "es": "En 1931 un anciano aborigen no quiso acampar a menos de tres kilómetros de estos cráteres. Un demonio de fuego, dijo, había bajado del sol y vivía allí. El hierro cayó hace unos 4000 años." },
+          "details": { "en": "He told the prospector James Mitchell that nobody should drink the water in the big craters, or the devil would fill him with iron, and that his own grandfather had seen the fire devil. Newspapers printed it, while others claimed that local people had no story about the place at all. In 2013 the astronomer Duane Hamacher and John Goldsmith gathered every scrap. They think that this may be a living memory of the fall, and say what speaks against it: the words come through prospectors and reporters, the craters were already the talk of the district, and white men may have told the man about falling iron first. It is a serious maybe.", "es": "Le dijo al buscador de minas James Mitchell que nadie debía beber el agua de los cráteres grandes, o el demonio lo llenaría de hierro, y que su propio abuelo lo había visto. Los diarios lo publicaron, mientras otros afirmaban que la gente del lugar no tenía ningún relato sobre el sitio. En 2013 el astrónomo Duane Hamacher y John Goldsmith reunieron cada pedazo. Creen que puede ser un recuerdo vivo de la caída, y dicen lo que hay en contra: las palabras nos llegan por buscadores y periodistas, en la zona ya se hablaba de los cráteres y quizá unos blancos le contaron antes al hombre lo del hierro. Es un quizá serio." },
+          "wiki": { "en": "Henbury Meteorites Conservation Reserve", "es": "" }
+        },
+        {
+          "id": "lake-eacham",
+          "name": { "en": "The lake that swallowed the camp", "es": "El lago que se tragó el campamento" },
+          "icon": "🌈",
+          "date": "1964",
+          "at": [145.6275, -17.2845],
+          "cat": "earth",
+          "type": "place",
+          "place": { "en": "Lake Eacham (Yidyam), Queensland, Australia", "es": "Lago Eacham (Yidyam), Queensland, Australia" },
+          "country": "AUS",
+          "text": { "en": "Two young men broke a rule and the Rainbow Serpent was angry. The sky went red, the ground cracked, and water filled the hole. This lake was made by a volcanic blast some 9,000 years ago.", "es": "Dos jóvenes rompieron una regla y la Serpiente Arcoíris se enojó. El cielo se puso rojo, la tierra se abrió y el agua llenó el hueco. Este lago lo hizo una explosión volcánica hace unos 9000 años." },
+          "details": { "en": "George Watson told it to the linguist R. M. W. Dixon in the 1960s, and added something odd: when it happened, there was no rainforest here, only open scrub. Dixon thought nothing of it, since thick forest stood all round the lake. Then pollen from the mud of these crater lakes showed that the rainforest had come in only about 7,600 years ago. It is a detail that no one can read from the landscape, and so it is one of the best arguments there is for a very long memory. One good detail is still one detail. The Ngadjon-jii people have made the story public themselves.", "es": "George Watson se lo contó al lingüista R. M. W. Dixon en los años sesenta, y añadió algo raro: cuando ocurrió no había selva, solo monte abierto. Dixon no le dio importancia, porque alrededor del lago había selva espesa. Después, el polen del lodo de estos lagos de cráter mostró que la selva había llegado hace solo unos 7600 años. Es un detalle que nadie puede leer en el paisaje, y por eso es uno de los mejores argumentos que hay a favor de una memoria muy larga. Un buen detalle sigue siendo un solo detalle. El pueblo ngadjon-jii ha hecho público el relato por su cuenta." },
+          "wiki": { "en": "Lake Eacham", "es": "" },
+          "whs": 486
+        },
+        {
+          "id": "spencer-gulf-guuranda",
+          "name": { "en": "When the gulf was marsh", "es": "Cuando el golfo era pantano" },
+          "icon": "🦘",
+          "date": "1930",
+          "at": [137.55, -34.4],
+          "cat": "flood",
+          "type": "work",
+          "place": { "en": "Spencer Gulf and Guuranda (Yorke Peninsula), South Australia", "es": "Golfo Spencer y Guuranda (península de Yorke), Australia Meridional" },
+          "country": "AUS",
+          "text": { "en": "The Narungga told of a time when Spencer Gulf was low land with lagoons full of birds, until the sea broke in. It did flood: the outer part some 12,000 years ago, the middle more than 9,000.", "es": "Los narungga contaban de un tiempo en que el golfo Spencer era tierra baja con lagunas llenas de aves, hasta que entró el mar. Sí se inundó: la boca hace unos 12 000 años, el centro hace más de 9000." },
+          "wiki": { "en": "Spencer Gulf", "es": "Golfo de Spencer" }
+        },
+        {
+          "id": "lutruwita-land-bridge",
+          "name": { "en": "The road from the north", "es": "El camino del norte" },
+          "icon": "⭐",
+          "date": "1831",
+          "at": [147.6, -41.1],
+          "cat": "flood",
+          "type": "work",
+          "place": { "en": "Lutruwita (Tasmania), Australia", "es": "Lutruwita (Tasmania), Australia" },
+          "country": "AUS",
+          "text": { "en": "In the 1830s Palawa people said that their ancestors had walked here from the far north before the sea closed behind them. The land bridge to Tasmania drowned more than 12,000 years ago.", "es": "En la década de 1830, gente palawa contó que sus antepasados habían llegado caminando desde muy al norte, antes de que el mar se cerrara tras ellos. El puente de tierra se hundió hace más de 12 000 años." },
+          "details": { "en": "George Augustus Robinson wrote it in his journals while he was persuading the last free families to give themselves up, after years of war and murder. An elder also laid spears on the sand to show a bright star standing near the south pole of the sky, where none is now. In 2023 Duane Hamacher and Palawa and other colleagues argued that the star was Canopus, as it stood some 14,000 years ago. It is a bold idea and rests on one sketch made by a man who did not understand it. Palawa families live in Tasmania today, and tell these stories themselves.", "es": "George Augustus Robinson lo escribió en sus diarios mientras convencía a las últimas familias libres de entregarse, tras años de guerra y asesinatos. Un anciano puso además lanzas en la arena para mostrar una estrella brillante cerca del polo sur del cielo, donde hoy no hay ninguna. En 2023 Duane Hamacher y colegas, algunos de ellos palawa, sostuvieron que era Canopus, como estaba hace unos 14 000 años. Es una idea audaz y se apoya en un solo dibujo de un hombre que no lo entendía. Las familias palawa viven hoy en Tasmania y cuentan ellas mismas estos relatos." },
+          "wiki": { "en": "Bass Strait", "es": "Estrecho de Bass" }
+        }
+      ]
+    },
+    {
+      "date": "2026",
+      "title": { "en": "What the living do with it", "es": "Lo que hacen con ello los vivos" },
+      "text": { "en": "Today such stories decide where a school is built, what children act out in class, and what is carved on a stone above a beach. Whether they are records or not, they are being used.", "es": "Hoy estos relatos deciden dónde se construye una escuela, qué representan los niños en clase y qué se graba en una piedra sobre una playa. Sean registros o no, se usan." },
+      "details": { "en": "So, do legends remember? Sometimes. The cases in this story sort themselves by one thing more than any other: the length of the road. Up to four or five hundred years, with owners who care, a tale can be right about a grave, a flood or a ship in ways that surprise everyone. Over thousands of years it may still be right, but nobody can show it, and honest people disagree. And a disaster often leaves no tale at all, or lends its fire to an old one. Something has changed, though. A century ago scholars asked Indigenous peoples for their stories and then decided what they were worth. Now more of the peoples themselves ask the questions, sign the papers and keep what is private. The best of these stories were never meant as data. They were meant for whoever is standing on the beach when the ground begins to shake.", "es": "Entonces, ¿recuerdan las leyendas? A veces. Los casos de esta historia se ordenan sobre todo por una cosa: lo largo del camino. Hasta cuatro o cinco siglos, con dueños que lo cuidan, un relato puede acertar sobre una tumba, una inundación o un barco de un modo que sorprende a todos. A lo largo de milenios quizá siga acertando, pero nadie puede demostrarlo, y hay gente honesta en los dos lados. Y muchas veces un desastre no deja ningún relato, o le presta su fuego a uno viejo. Algo ha cambiado, sin embargo. Hace un siglo los estudiosos pedían sus relatos a los pueblos indígenas y luego decidían cuánto valían. Ahora son cada vez más los propios pueblos quienes hacen las preguntas, firman los artículos y guardan lo que es privado. Los mejores de estos relatos nunca fueron datos. Eran para quien esté en la playa cuando empiece a temblar la tierra." },
+      "camera": { "lon": 168, "lat": 28, "zoom": 1 },
+      "control": { "drowned": null },
+      "places": [
+        {
+          "id": "quileute-school",
+          "name": { "en": "A school on higher ground", "es": "Una escuela en terreno alto" },
+          "icon": "🏫",
+          "date": "2022",
+          "at": [-124.6, 47.89],
+          "cat": "event",
+          "type": "institution",
+          "place": { "en": "La Push, Washington, United States", "es": "La Push, Washington, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "The Quileute, who tell of Thunderbird and Whale, moved their school out of the reach of tsunamis in 2022. Old people's rooms, offices and homes are to follow, if the money comes.", "es": "Los quileutes, que cuentan del Pájaro del Trueno y la Ballena, sacaron en 2022 su escuela del alcance de los tsunamis. Deben seguir el centro de ancianos, las oficinas y las casas, si llega el dinero." },
+          "details": { "en": "Their reservation was drawn in 1889 as one square mile of beach and river mouth, the lowest part of a far larger homeland. The next great Cascadia earthquake would leave them less than ten minutes. In 2012 the United States returned some land uphill, out of Olympic National Park, after the tribe had asked for decades. Nobody needed a legend to know the danger, for the geologists had measured it by then. But when the tribe explains why it is moving, it speaks of both.", "es": "Su reserva se trazó en 1889 como una milla cuadrada de playa y desembocadura, la parte más baja de un territorio mucho mayor. El próximo gran terremoto de Cascadia les dejaría menos de diez minutos. En 2012 Estados Unidos les devolvió terreno cuesta arriba, del Parque Nacional Olympic, después de décadas de pedirlo. Nadie necesitaba una leyenda para conocer el peligro, porque los geólogos ya lo habían medido. Pero cuando la tribu explica por qué se muda, habla de las dos cosas." },
+          "wiki": { "en": "Quileute", "es": "Quileute" }
+        },
+        {
+          "id": "smong-drama-class",
+          "name": { "en": "The wave as a school play", "es": "La ola como obra de teatro escolar" },
+          "icon": "🎭",
+          "date": "2026",
+          "at": [95.83, 2.73],
+          "cat": "stage",
+          "type": "event",
+          "place": { "en": "Salang, Simeulue, Indonesia", "es": "Salang, Simeulue, Indonesia" },
+          "country": "IDN",
+          "text": { "en": "In a study published in 2026, twenty pupils of a coastal school acted out the smong. They were born after 2004. The song is taught on purpose now, so that it need not wait for the next wave.", "es": "En un estudio publicado en 2026, veinte alumnos de una escuela costera representaron el smong. Nacieron después de 2004. Ahora la canción se enseña a propósito, para que no tenga que esperar la próxima ola." },
+          "wiki": { "en": "Simeulue", "es": "Isla de Simeulue" }
+        },
+        {
+          "id": "aneyoshi-stone",
+          "name": { "en": "The stone above the village", "es": "La piedra sobre la aldea" },
+          "icon": "🪨",
+          "date": "1933",
+          "at": [142.0295, 39.5362],
+          "cat": "flood",
+          "type": "structure",
+          "place": { "en": "Aneyoshi, Miyako, Japan", "es": "Aneyoshi, Miyako, Japón" },
+          "country": "JPN",
+          "text": { "en": "'Do not build any homes below this point', it says. It was set up after the wave of 1933. In 2011 the sea stopped some way below the stone, and every house in the hamlet stood above it.", "es": "«No construyan casas por debajo de este punto», dice. La pusieron después de la ola de 1933. En 2011 el mar se detuvo un poco más abajo de la piedra, y todas las casas del caserío estaban arriba." },
+          "details": { "en": "Hundreds of such stones stand along this coast, some of them centuries old. Most were passed every day and not read. After the waves of 1896 and 1933 people in many places first moved uphill and then, over a generation or two, came back down to their boats. A stone lasts longer than a song, but it can't make anybody listen. Even in Aneyoshi the lesson was not whole: a mother and her three children, caught on the road in 2011, did not come home.", "es": "Hay cientos de piedras así en esta costa, algunas de hace siglos. Por la mayoría se pasaba a diario sin leerlas. Después de las olas de 1896 y 1933, en muchos lugares la gente primero se mudó cuesta arriba y luego, en una o dos generaciones, volvió a bajar hacia sus barcos. Una piedra dura más que una canción, pero no puede obligar a nadie a escuchar. Ni siquiera en Aneyoshi bastó del todo: una madre y sus tres hijos, sorprendidos en el camino en 2011, no volvieron a casa." },
+          "wiki": { "en": "Tsunami stone", "es": "" }
+        }
+      ]
+    }
+  ],
+  "outcome": { "en": "A tale and an event can be tied together only now and then, and it takes an old version of the tale, a date for the event and a detail that nobody could have guessed. Roi Mata's grave, the night of 1700 and Franklin's ships pass that test; Atlantis, Sodom's meteor and most lost cities do not; Crater Lake and the drowned coasts of Australia are argued over in good faith. The search has also changed the searchers: stories once collected as curiosities are now heard as testimony, with owners, and some have saved lives.", "es": "Un relato y un suceso solo se pueden unir de vez en cuando, y hacen falta una versión antigua del relato, una fecha para el suceso y un detalle que nadie habría adivinado. La tumba de Roi Mata, la noche de 1700 y los barcos de Franklin pasan la prueba; la Atlántida, el meteoro de Sodoma y la mayoría de las ciudades perdidas, no; el lago del Cráter y las costas ahogadas de Australia se discuten de buena fe. La búsqueda también ha cambiado a quienes buscan: relatos que antes se coleccionaban como curiosidades hoy se escuchan como testimonio, con dueños, y algunos han salvado vidas." },
+  "sources": [
+    { "title": "Eric H. Cline, The Trojan War: A Very Short Introduction (2013)", "url": "https://global.oup.com/academic/product/the-trojan-war-a-very-short-introduction-9780199760275" },
+    { "title": "Scientific Reports, Retraction Note: A Tunguska sized airburst destroyed Tall el-Hammam (2025)", "url": "https://doi.org/10.1038/s41598-025-99265-5" },
+    { "title": "Strabo, Geography, book 8.7 (Helike) and book 5.4 (Vesuvius and the giants)", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/8G*.html" },
+    { "title": "Cassius Dio, Roman History, book 66 (the eruption of Vesuvius)", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/66*.html" },
+    { "title": "Meriwether Lewis, journal, 14 April 1806 (Journals of the Lewis and Clark Expedition, University of Nebraska)", "url": "https://lewisandclarkjournals.unl.edu/item/lc.jrn.1806-04-14" },
+    { "title": "Nathaniel Reynolds, Jim O'Connor, Patrick Pringle and others, Age of the late Holocene Bonneville landslide, Quaternary Research (2022)", "url": "https://doi.org/10.1017/qua.2022.7" },
+    { "title": "Brian F. Atwater, Satoko Musumi-Rokkaku, Kenji Satake and others, The Orphan Tsunami of 1700, USGS Professional Paper 1707 (2005)", "url": "https://pubs.usgs.gov/pp/pp1707/" },
+    {
+      "title": "Ruth Ludwin, Robert Dennis, Deborah Carver and others, Dating the 1700 Cascadia Earthquake: Great Coastal Earthquakes in Native Stories, Seismological Research Letters (2005)",
+      "url": "https://doi.org/10.1785/gssrl.76.2.140"
+    },
+    { "title": "US Geological Survey, M 9.0 The 1700 Cascadia Earthquake (with the oral history of Pachena Bay)", "url": "https://earthquake.usgs.gov/earthquakes/eventpage/official17000127050000000/impact" },
+    { "title": "Gregory Smits, Shaking Up Japan: Edo Society and the 1855 Catfish Picture Prints, Journal of Social History (2006)", "url": "https://doi.org/10.1353/jsh.2006.0057" },
+    { "title": "Barbara Alatorre in Lee Juillerat, Legendary Crater Lake, Klamath Life (2015); Douglas Deur, In the Footprints of Gmukamps (2008)", "url": "https://klamathtribes.org/history/" },
+    { "title": "Duane W. Hamacher and John Goldsmith, Aboriginal Oral Traditions of Australian Impact Craters, Journal of Astronomical History and Heritage (2013)", "url": "https://arxiv.org/abs/1306.0278" },
+    { "title": "CONICET, Del cielo a la tierra (Alejandro López on the Moqoit and Campo del Cielo)", "url": "https://www.conicet.gov.ar/del-cielo-a-la-tierra/" },
+    { "title": "Anna Losiak and others, Dating a small impact crater: An age of Kaali crater (Estonia), Meteoritics & Planetary Science (2016)", "url": "https://doi.org/10.1111/maps.12616" },
+    { "title": "Republic of Vanuatu, Chief Roi Mata's Domain: nomination for the World Heritage List (2007)", "url": "https://whc.unesco.org/uploads/nominations/1280.pdf" },
+    {
+      "title": "Alexandre François and Sandrine Bessis, La mémoire orale du peuple de Kuwae, Journal de la Société des Océanistes (2025)",
+      "url": "https://marama.huma-num.fr/data/Francois_Bessis_2025_Memoire-orale-Kuwae_JSO_160-161.pdf"
+    },
+    { "title": "Dorothy B. Vitaliano, Geomythology, Journal of the Folklore Institute (1968); Legends of the Earth (1973)", "url": "https://doi.org/10.2307/3813842" },
+    { "title": "Eugenia Shanklin, Exploding lakes in myth and reality: an African case study, Geological Society, London, Special Publications 273 (2007)", "url": "https://doi.org/10.1144/gsl.sp.2007.273.01.14" },
+    { "title": "Brian G. McAdoo and others, Smong: How an Oral History Saved Thousands on Indonesia's Simeulue Island, Earthquake Spectra (2006)", "url": "https://doi.org/10.1193/1.2204966" },
+    { "title": "Daska Aziz and others, Tsunami disaster resilience through dramatisation of local wisdom: Nandong Smong, Jàmbá (2026)", "url": "https://doi.org/10.4102/jamba.v18i1.1978" },
+    { "title": "Donald A. Swanson, Hawaiian oral tradition describes 400 years of volcanic activity at Kīlauea, Journal of Volcanology and Geothermal Research (2008)", "url": "https://doi.org/10.1016/j.jvolgeores.2008.01.033" },
+    { "title": "Parks Canada, Inuit traditional knowledge and the wrecks of HMS Erebus and HMS Terror", "url": "https://www.parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/inuit/qaujimajatuqangit" },
+    { "title": "Patrick D. Nunn and Nicholas J. Reid, Aboriginal Memories of Inundation of the Australian Coast, Australian Geographer (2016)", "url": "https://doi.org/10.1080/00049182.2015.1077539" },
+    { "title": "Erin Matchan and others, Early human occupation of southeastern Australia, Geology (2020)", "url": "https://doi.org/10.1130/G47166.1" },
+    { "title": "Peter Hiscock, Mysticism and reality in Aboriginal myth, Religion, Brain & Behavior (2019)", "url": "https://doi.org/10.1080/2153599X.2019.1678515" },
+    { "title": "David Henige, Impossible to Disprove Yet Impossible to Believe, History in Africa (2009)", "url": "https://doi.org/10.1353/hia.2010.0014" }
+  ]
+}
