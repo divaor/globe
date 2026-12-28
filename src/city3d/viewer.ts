@@ -50,6 +50,7 @@ import type { Folk, Who } from './folk';
 import { WalkMap, type Spot } from './walkmap';
 import { inRing } from './site';
 import { Shutters } from './shops';
+import { LampShade } from './lampshade';
 import { Night } from './night';
 import type { City3DDef } from './cities';
 
@@ -202,6 +203,8 @@ const LAMP: [number, number, number] = [0.0125, 0.0068, 0.0027];
 const LANTERN = 0.8;
 /** How much further the eye opens in a narrow street at night with no lamp near (stops). */
 const STREET_EYE = 0.9;
+/** And upstairs, where no lamp shines in. */
+const UNLIT_EYE = 0.7;
 
 /** Three's renderer draws the city (Look 1, docs/pompeii-3d-plan.md) on WebGPU where the device has it, else on
  * WebGL 2; ?r3d=gl2 in the address, or city3d.renderer = gl2 in localStorage, keeps it on WebGL 2, to check that. */
@@ -602,6 +605,7 @@ export class City3DView {
     this.info.state = 'ready';
     this.status.textContent = '';
     this.night = new Night(light, this.clouds, this.sun, townLight, this.scene, THEN);
+    this.lampShade = new LampShade(renderer, townLight, () => this.meshes.filter((m) => m.layers.isEnabled(THEN)));
     this.shutters = new Shutters([...plan.shops, ...(town?.shops ?? []), ...(town?.boards ?? [])], plan.floor, this.scans, townLight, THEN);
     this.scene.add(this.shutters.mesh);
     const people = await import('./people').catch(() => null);
@@ -756,6 +760,7 @@ export class City3DView {
       if (o.meshes.some((m) => m.mat === 'frieze')) void loadFrieze(dataUrl(`${this.folder}frieze.jpg`), this.renderer!.getMaxAnisotropy()).then(() => { if (!this.closed) this.placeShadow(true); }).catch(() => { /* the walls stay red */ });
       this.near.push(...maps.map((b) => WalkMap.read(b)));
       this.info.outside = this.outskirts.length;
+      this.lampShade?.again();
       delete this.country.then; delete this.country.now;
       this.placeShadow(true);
     } catch { /* the land there stays empty */ }
@@ -774,6 +779,7 @@ export class City3DView {
         for (const m of this.meshes.slice(0, n)) if (m.userData.mat === 'dark') m.userData.square = at(m);
         this.thinned.x = NaN;
         this.info.meshes = this.meshes.length; this.info.bytes += buf.byteLength; this.info.inside = 'ready';
+        this.lampShade?.again();
         this.placeShadow(true);
         return;
       }
@@ -784,6 +790,7 @@ export class City3DView {
       this.info.bytes += buf.byteLength;
       this.sunLight.shadow.needsUpdate = true;
       this.info.inside = 'ready';
+      this.lampShade?.again();
     } catch {
       // The town is whole without them: its houses stay shut.
       this.info.inside = 'error';
@@ -1060,6 +1067,8 @@ export class City3DView {
       if (n && this.night && this.light && this.light.night.value > 0) {
         const lamps = time === 'then' ? this.night.near(pos.x, pos.z, this.clock) : 0, narrow = Math.max(0, Math.min(1, (-0.6 - s / n) / 1.6));
         ev += (ev / (1 + 3 * lamps) + STREET_EYE * narrow * Math.max(0, 1 - 1.5 * lamps) - Math.min(0.25, 0.2 * lamps) - ev) * this.light.night.value;
+        // (Upstairs, in a passage or a room that no lamp shines into, further still.)
+        if (this.storeyAt(here, pos.y)) ev += UNLIT_EYE * Math.max(0, 1 - 4 * lamps) * this.light.night.value;
       }
       if (this.dim && Math.hypot(pos.x - this.dim.at.x, pos.z - this.dim.at.z) < 4) ev += this.dim.ev;
       if (this.light) this.light.nearAir.value = 2 ** -this.evEye;
@@ -2278,6 +2287,8 @@ export class City3DView {
 
   /** The stars, the Moon and the lamps (night.ts). */
   night: Night | null = null;
+  /** What stops the light of the lanterns and of the lamps upstairs. */
+  lampShade: LampShade | null = null;
   /** AD 79's shops, boarded up while they are closed (shops.ts). */
   shutters: Shutters | null = null;
   /** AD 79's people and their day (day.ts). */
@@ -2358,6 +2369,7 @@ export class City3DView {
     this.night?.frame(now / 1000, this.renderer.toneMappingExposure);
     if (this.plants?.update(now / 1000, this.camera.position, this.sunDir, this.info.epoch, this.tier === 'light')) this.crops?.pick(this.info.epoch, this.camera.position, this.plants.u.mid.value);
     this.adapt(dt);
+    if (this.info.epoch !== 'now') this.lampShade?.update(this.camera.position, this.tier === 'light');
     // The full tier works the Sun's light in the streets' air out with its shadows (beams.ts); Compare is drawn plain.
     if (this.light) {
       const finished = this.shade && this.info.epoch !== 'compare';
@@ -2441,6 +2453,7 @@ export class City3DView {
     this.sunLight.shadow.map?.dispose();
     this.light?.dispose();
     this.townLight?.dispose();
+    this.lampShade?.dispose();
     this.clouds?.dispose();
     this.shutters?.dispose();
     this.night?.dispose();

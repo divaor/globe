@@ -11307,6 +11307,8 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     v.followPerson(round); v.setClock(round.stays.find((s) => s.stop === 'oven').from + 0.02);
     for (let k = 0; k < 40 && lit() < 2; k++) await new Promise((r) => setTimeout(r, 250));
     out.lit = lit();
+    for (let k = 0; k < 40 && !v.lampShade.info.triangles[0]; k++) await new Promise((r) => setTimeout(r, 250));
+    out.shade = v.lampShade.info.triangles[0] ?? 0;
     v.setHour(9.5);
     v.startTour('port'); v.touring.to(1);
     for (let k = 0; k < 80 && v.info.moving; k++) await new Promise((r) => setTimeout(r, 250));
@@ -11323,7 +11325,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(/^12\.\d The grandfather Once enslaved, now free (Looking out of the window|Resting|On the way) About AD 200: .* What we know: /.test(o.elder), `somebody lives up there ("${o.elder.slice(0, 80)}…")`);
   check(Math.abs(o.up[0] - 12.2) < 0.1 && o.up[1] < 0.6 && /^Room under the roof Part of: House of Diana/.test(o.up[2]) && Math.abs(o.down) < 0.5, `up the stairs of the House of Diana to ${o.up[0].toFixed(1)} m ("${o.up[2].slice(0, 50)}…"), and down to the street (${o.down.toFixed(1)} m)`);
   check(o.people > 150 && o.trips > 300 && o.moored[0] > 20 && o.moored[1] > 400 && o.sound && /Isis|river boat being loaded/.test(o.porter), `its life: ${o.people} people drawn, ${o.trips} trips by cart and pack animal, ${o.moored.join(' ships and ')} lamps; "${o.porter.slice(0, 60)}…"`);
-  check(o.noon === 0 && o.lit >= 2, `after dark ${o.lit} lanterns light the fireman's way, and by day ${o.noon}`);
+  check(o.noon === 0 && o.lit >= 2 && o.shade > 100, `after dark ${o.lit} lanterns light the fireman's way, ${o.shade} triangles of wall round the first, and by day ${o.noon}`);
   check(/Felix/.test(o.follow) && /Cornelia Chreste/.test(o.follow) && /Saturninus/.test(o.follow) && /Vitalis/.test(o.follow) && /^Cornelia Chreste/.test(o.life) && /A goose for Saturninus/.test(o.life) && /A day in Rome’s port/.test(o.tours) && /A quiz about it/.test(o.tours) && /^quay: The quay on the Tiber/.test(o.tour),
     `its people to follow: ${o.follow}: "${o.life.slice(0, 90)}…"; its tour: ${o.tours}: "${o.tour.slice(0, 60)}…"`);
   await F(() => window.atlas.shell.back());

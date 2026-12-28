@@ -1546,7 +1546,7 @@ From a phone: the fireman's way to the bar was too dark, and a man in the bar's 
 - **Lanterns** (`lanterns.ts`, in both cities). The streets had no lights of their own, so whoever went out at night carried a light or had one carried. Bronze lanterns, a round base and a lid with an oil lamp between
   them and chains to hold it by, were [found at Herculaneum and Pompeii](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/SMIGRA*/Laterna.html); their panes were of horn or bladder. From about 20 minutes after sunset the four to follow, those with them and whoever is
   followed have one, and half of the others who are out (that half is a guess). It hangs from the right hand of whoever walks or stands, and is set down beside whoever talks.
-  Up to 48 are drawn. The three nearest light the street, first of all that of whoever is followed: worked out for each point as it is drawn, without shadows, so their light goes through walls.
+  Up to 48 are drawn. The three nearest light the street, first of all that of whoever is followed: worked out for each point as it is drawn, without shadows, so their light went through walls (until [2026-12-27](#walls-stop-the-lamplight-built-2026-12-27)).
 - **The eye at night** opens up to 0.9 of a stop further in a narrow street with no lamp near, and less far beside lamps.
 - **Feet on the ground.** The ground's height was looked up at the middle of a 35 cm square. In the bar's doorway that lay on top of the counter's end, 46 cm up. It is now looked up right where somebody is.
 
@@ -1628,7 +1628,36 @@ Fifteen people live in the two houses, each with a day from midnight to midnight
 **Checked in the page** (a headless browser on the desktop, both tiers): all fifteen at their hours, a tap on each, the lamps, and Saturninus followed up and down the stairs. Frame times at 1600 × 900: 7 to 13 ms on the full tier, 2 to 4 ms on the light one.
 Not tried on a phone. `scripts/test/ostia-tenants.mjs` checks that every day hangs together, that the ways keep to the floors, that nobody walks through anybody, that there is light after dark, and the cards.
 
-**Not perfect:** a lamp's light goes through walls, and only the three nearest lamps and lanterns light a room.
+**Not perfect:** only the three nearest lamps and lanterns light a room. (A lamp's light also went through walls; see the next section.)
+
+### Walls stop the lamplight (built 2026-12-27)
+
+The lamps by the doors stand still, so their light is worked out ahead of time, walls and all. Lanterns move, and the lamps upstairs burn at hours of their own, so theirs is worked out as the picture is drawn, and it went through walls and
+floors: a lamp on the first floor lit the room next door, the one above and the street.
+
+- **How** (`lampshade.ts`, in both cities, both tiers and both renderers). Each of the three lights that light the town at once has a small picture of how near the first wall is in every direction: six sides of a cube, 128 dots each, side by side.
+  A point is lit if nothing nearer is in its way. Up to nine dots are read about it, compared along the surface it lies on, which gives soft edges and no false shade on flat walls.
+- **What stops light:** walls, floors, roofs, doors and big boards. Furniture, jars, trees and people don't: the lamps' own stands and tables threw harsh black shade over the whole room.
+- **What it costs.** The town's triangles within 10.6 m of a light (some 800 to 8,600) are gathered when it has moved 1.6 m, one light a frame; a light's part of the picture is drawn again only when it has moved, on the light tier at most every other frame.
+- **Street lamps** no longer light floors and rooms upstairs in Ostia: their light, kept for one height above the street, had leaked in along the front walls (`below` in `townlight.ts`).
+- **The eye** no longer counts lamps behind a wall, and opens a little further upstairs where no lamp shines in: passages there are really dark now.
+
+**Speed,** on the desktop at 1600 × 900, this version's build against the one before it, turn about, once the town had settled. Middle values in ms a frame:
+
+| | Before | With the walls |
+|---|---|---|
+| Full tier: hall upstairs, street, street at noon | 6.4, 7.9, 8.9 | 6.6, 8.3, 9.1 |
+| Light tier: the same | 2.0, 2.6, 2.9 | 2.0, 2.5, 2.9 |
+| Light tier with WebGL 2: Pompeii's crossroads | 3.1 to 3.3 | 3.3 to 3.6 |
+
+One start of the browser differs from the next by as much. Within one, lanterns lit or put out, standing or walking make no difference, at 3840 × 2160 either. Not tried on a phone.
+
+Switching the shade off in the page is no fair comparison, as the look-up stays: against the real version before, the first try cost up to 0.9 ms, by day too. What helped: the list of lights once a frame and not once an object; four of the nine
+dots first, and the rest only where those disagree; only the light that moved drawn again; and the triangles not marked `DynamicDrawUsage`, with which three.js sends them to the graphics card at every draw (0.95 ms a redraw, now 0.17).
+
+`scripts/test/lampshade.mjs` checks on the towns' own walls that no lamp shines through a floor or a ceiling, that whoever sits up after dark has a lamp in sight, and that a lantern before a door in Pompeii lights only part of what is round it.
+
+**Not perfect:** still only the three nearest lights at once, and people and furniture throw no shade from them.
 
 ## Data and permission
 
@@ -1708,6 +1737,7 @@ Not tried on a phone. `scripts/test/ostia-tenants.mjs` checks that every day han
 | `src/city3d/people.ts`, `walkers.ts`, `wear.ts`, `folk.ts`, `folk-look.ts`, `gait.ts` | Today's visitors; what all walkers share; what everyone wears; who is drawn, near to far; how they are drawn; how they move |
 | `scripts/data/city3d/hours.mjs`, `src/city3d/shops.ts`, `night.ts` | When each shop opens and closes; the shops' boards; the stars, the Moon and the lamps |
 | `src/city3d/lanterns.ts` | The lanterns people carry after dark, and which of them light the street |
+| `src/city3d/lampshade.ts`, `rays.ts`, `scripts/test/lampshade.mjs` | What walls stop of the light of lanterns and of the lamps upstairs; how the walls near a place are found; the check |
 | `src/city3d/beast-day.ts`, `animals.ts` | The animals and carts: their trips and their day; those near you, on their way |
 | `src/city3d/lives.ts`, `life-texts.ts`, `follow.ts` | The four people to follow: their stops, their stories, the camera and the panel |
 | `src/city3d/tour-stops.ts`, `tour-texts.ts`, `tour.ts` | The guided tours: their stops, what is told there, the panel (Phase 5) |
