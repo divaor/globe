@@ -4,12 +4,13 @@
 // lagoon, hoes and baskets, jars and sacks on the shoulder. In Ostia they are those of the river and the public places (ostia-work.ts).
 import type { Beast } from './beasts';
 import type { Folk, RGB, Who } from './folk';
+import type { Fixed } from './lanterns';
 import { ostiaScenes } from './ostia-work';
 import type { DateId } from './seasons';
 import { Tools } from './tools';
 import type { City3DView } from './viewer';
 import { pick, rng, turnTo } from './walkers';
-import { wearThen } from './wear';
+import { wearLife, wearThen } from './wear';
 import { MAN, PACE, SHARE, atWork, beastAt, fieldsNear, gangAt, handAt, scenes, teamAt, type Gang, type Hand, type Now } from './work';
 
 /** How many bodies there are, on the full and the light tier. */
@@ -25,6 +26,8 @@ const FLEECES: RGB[] = [[0.36, 0.32, 0.25], [0.4, 0.36, 0.285], [0.33, 0.285, 0.
 interface Body { who: Who; hand: Hand | null; gang: Gang | null; now: Now; /** no longer wanted: on the way out */ gone: boolean }
 
 export function countryOf79(view: City3DView, folk: Folk): (dt: number) => void {
+  // The lamps indoors, for the lanterns' light (lanterns.ts): each the same one from one moment to the next.
+  const lamps = new Map<object, Fixed>();
   const bodies: Body[] = Array.from({ length: BODIES.full }, () => {
     const r = rng(3), who = folk.add('worker', wearThen(r, 'worker'), 1, 0);
     who.on = false; who.here = 0;
@@ -78,7 +81,7 @@ export function countryOf79(view: City3DView, folk: Folk): (dt: number) => void 
   const gather = (hour: number, t: number) => {
     const p = view.focus(), light = view.tier === 'light', most = BODIES[light ? 'light' : 'full'], R = p.dist ? Math.max(90, Math.min(240, p.dist * 0.55)) : light ? 105 : 150;
     if (date !== view.info.date) { date = view.info.date; fixed = view.def.bare ? ostiaScenes(view.town!) : scenes(date, view.port); fields = new Map(); }
-    const near = fixed.filter((g) => Math.hypot(g.at[0] - p.x, g.at[1] - p.z) < R + g.r);
+    const near = fixed.filter((g) => Math.hypot(g.at[0] - p.x, g.at[1] - p.z) < Math.min(R, g.near ?? R) + g.r && (!g.near || p.dist < 2 * g.near));
     // (The fields are this date's once its crops stand in them.)
     if (!view.def.bare && view.info.grown === date) for (const f of fieldsNear(p.x, p.z, R + 60)) {
       let g = fields.get(f.key);
@@ -97,9 +100,11 @@ export function countryOf79(view: City3DView, folk: Folk): (dt: number) => void 
       const b = spare.pop();
       if (!b) break;
       const r = rng(h.id * 7919 + 13), w = b.who, kid = h.kind === 'boy' || h.kind === 'girl';
-      folk.dress(w, h.kind, wearThen(r, h.kind), kid ? 1.02 + r() * 0.18 : 0.95 + r() * 0.1);
+      // (One of those who can be followed looks in their room as they do in the street: crowd.ts.)
+      const soul = h.day?.life && view.day?.lives.find((s) => s.life!.id === h.day!.life), life = soul && soul.life;
+      if (life) folk.dress(w, life.kind, wearLife(rng(soul.id * 7919 + 11), life.kind, life.wear), life.scale); else folk.dress(w, h.kind, wearThen(r, h.kind), kid ? 1.02 + r() * 0.18 : 0.95 + r() * 0.1);
       b.hand = h; b.gang = g; b.gone = false; of.set(h.id, b);
-      w.part = h.role; w.on = true; w.here = 0; w.lod = 2; w.fade = 0; w.at = r(); w.clip = h.clip; w.y = NaN;
+      w.part = h.role; w.own = h.day; w.act = undefined; w.on = true; w.here = 0; w.lod = 2; w.fade = 0; w.at = r(); w.clip = h.clip; w.y = NaN;
     }
   };
 
@@ -108,6 +113,7 @@ export function countryOf79(view: City3DView, folk: Folk): (dt: number) => void 
     looks = jumped ? 60 : 7;
     if ((due -= dt) <= 0 || jumped || date !== view.info.date) { due = AGAIN; seen = view.hourSet; gather(hour, t); }
     tools.begin();
+    if (view.night) view.night.lanterns.indoors.length = 0;
     for (const b of bodies) {
       const { who: w, hand: h, gang: g } = b;
       if (!h || !g) continue;
@@ -121,6 +127,8 @@ export function countryOf79(view: City3DView, folk: Folk): (dt: number) => void 
       } else if (g.boat) {
         const o = tools.boat(g.boat, t);
         x = o.x - Math.sin(o.yaw) * 0.12; z = o.z - Math.cos(o.yaw) * 0.12; yaw = o.yaw + Math.PI; y = o.y - 0.13; clip = 'scull';
+      } else if (h.day) {
+        clip = now.clip!; y = now.y!; w.act = now.act;
       } else {
         if (go > 0) clip = now.laden ? 'carry' : 'walk'; else if (now.laden) clip = 'bear';
         y = now.y ?? ground(g, x, z);
@@ -134,13 +142,18 @@ export function countryOf79(view: City3DView, folk: Folk): (dt: number) => void 
       const here = b.gone ? 0 : now.here;
       w.here = jumped ? here : w.here < here ? Math.min(here, w.here + dt / 0.6) : Math.max(here, w.here - dt / 0.5);
       if (w.here <= 0.5) continue;
-      tools.of(w, h, now.laden, clip);
+      tools.of(w, h, now.laden, clip, now.act);
+      // (Whoever goes about the house has a lantern after dark; Saturninus keeps his by him, as there is no lamp in his room.)
+      if (h.day && !now.laden && (go > 0 || (h.day.life && clip !== 'lie'))) view.night?.lanterns.indoors.push(w);
       if (h.stool) tools.stool(w);
     }
     // ---- The oxen, the flocks and what stands about.
+    const lit = view.night?.lanterns.fixed;
+    if (lit) lit.length = 0;
     const beasts = view.animals?.beasts;
     for (const g of live) {
-      for (const p of g.props ?? []) tools.prop(p);
+      for (const p of g.props ?? []) if (!p.hours || atWork(p.hours, hour)) tools.prop(p);
+      for (const l of g.lamps ?? []) if (lit && atWork(l.hours, hour)) { let o = lamps.get(l); if (!o) lamps.set(l, (o = { here: 1, x: l.at[0], z: l.at[1], y: l.at[2] })); lit.push(o); }
       if (g.boat && atWork(g.boat.hours, hour)) tools.launch(g.boat, t);
       if (!beasts || (!g.team && !g.flock)) continue;
       const list = beastsOf(g)!, here = atWork((g.team ?? g.flock)!.hours, hour) ? 1 : 0, { team, flock } = g;

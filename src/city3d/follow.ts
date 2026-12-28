@@ -10,6 +10,7 @@ import { placeOf } from './crowd';
 import type { Soul } from './day';
 import { nowLine, roleName, statusName } from './folk-cards';
 import { lifeText } from './life-texts';
+import { roomOf } from './tenants';
 import type { City3DView } from './viewer';
 
 /** How long before someone gets to a stop the arrows take you along (s). */
@@ -46,9 +47,12 @@ export class Follow {
   private readonly on: HTMLButtonElement;
   /** The stays that are told about, in order. */
   private readonly told: number[];
+  /** Their room upstairs, for those who have one: where they are in it. */
+  private readonly flat: ReturnType<typeof roomOf>;
 
   constructor(private readonly view: City3DView, readonly soul: Soul, stop: () => void) {
     const life = soul.life && lifeText(soul.life.id);
+    this.flat = soul.life ? roomOf(soul.life.id) : null;
     this.told = soul.stays.flatMap((s, i) => (i && (!soul.life || s.stop) ? [i] : []));
     const button = (label: string, i: typeof X, f: () => void, cls = 'icon-btn') => { const b = h('button', { type: 'button', class: cls, 'aria-label': label, title: label }, icon(i, 18)) as HTMLButtonElement; b.addEventListener('click', f); return b; };
     this.back = button(L('The stop before', 'La parada anterior'), ChevronLeft, () => this.go(-1));
@@ -78,8 +82,8 @@ export class Follow {
 
   /** They are somewhere else all at once: so is the camera, before the people are given their places. */
   land() {
-    const p = placeOf(this.view.day!, this.soul, this.view.clock), at = this.view.onFoot;
-    at.set(p.x, at.y, p.z);
+    const p = this.where(), at = this.view.onFoot;
+    at.set(p.x, p.y ?? at.y, p.z);
     this.landed = true; this.turned = 0; this.at = -1; this.pinned = null; this.looked = 0;
     this.view.moved();
   }
@@ -88,9 +92,12 @@ export class Follow {
   drag(dx: number, dy: number) { this.touched = 0; this.turned = turn(this.turned + dx); this.pitch = Math.max(-1.1, Math.min(0.35, this.pitch + dy)); }
   zoom(k: number) { this.far = Math.max(1.7, Math.min(12, this.far * k)); }
 
+  /** In their room, while their day has them indoors there. */
+  private upstairs(i: number, hour: number) { return this.soul.stays[i].do === 'in' ? this.flat?.(hour) ?? null : null; }
   /** Where someone is now: their body's own place, else where their day has them. */
   private where() {
-    const p = placeOf(this.view.day!, this.soul, this.view.clock), w = this.view.crowd?.body(this.soul), st = this.soul.stays[p.i];
+    const p = placeOf(this.view.day!, this.soul, this.view.clock), w = this.view.crowd?.body(this.soul), st = this.soul.stays[p.i], r = this.upstairs(p.i, this.view.clock);
+    if (r) return { x: r.x, y: r.y, z: r.z, yaw: r.yaw!, i: p.i, walking: r.go > 0, indoors: false, tall: r.clip === 'lie' ? 0.35 : r.clip === 'sit' || r.clip === 'eat' || r.clip === 'write' ? 1.15 : 1.5 };
     // (Someone with a body may still be a step behind the clock, held up by a cart.)
     return w ? { x: w.x, y: w.y, z: w.z, yaw: w.yaw, i: p.i, walking: w.clip === 'walk' || w.clip === 'carry' || w.clip === 'hold', indoors: false, tall: 1.5 * w.scale }
       : { x: p.x, y: null, z: p.z, yaw: p.yaw, i: p.i, walking: p.walking, indoors: !p.walking && st.do === 'in', tall: 1.5 };
@@ -116,7 +123,7 @@ export class Follow {
     return best;
   }
   /** Where they will be in so many seconds. */
-  private soon(t: number) { const p = placeOf(this.view.day!, this.soul, this.view.clock + t / 3600); return new THREE.Vector3(p.x, this.head.y, p.z); }
+  private soon(t: number) { const hour = this.view.clock + t / 3600, d = placeOf(this.view.day!, this.soul, hour), p = this.upstairs(d.i, hour) ?? d; return new THREE.Vector3(p.x, this.head.y, p.z); }
   /** The clearest way round them, wherever they face, for when something is in the way: near the one it has rather, and clear
    *  over their next steps as well, as they are often just going through a door. */
   private clearest(yaw: number, walking: boolean) {

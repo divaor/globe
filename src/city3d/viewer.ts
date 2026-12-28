@@ -37,6 +37,7 @@ import { Day, type Soul } from './day';
 import type { Animals } from './animals';
 import { beastCard } from './beast-cards';
 import { folkCard, nowLine } from './folk-cards';
+import { tenantCard } from './tenant-cards';
 import { Follow } from './follow';
 import { Tour } from './tour';
 import { tourName } from './cities';
@@ -1052,7 +1053,8 @@ export class City3DView {
       }
       if (n) ev = Math.max(0, open, Math.min((Math.log2(DAYLIGHT) - s / n) * 0.85, 2.8));
       // (Rooms whose light is worked out by their distance from the door are never as dark as those the rays are followed in.)
-      if (this.def.bare && this.clock > this.sun.rise && this.clock < this.sun.set) ev *= 1.9;
+      // (Little by little after sunrise, and back before sunset.)
+      if (this.def.bare) ev *= 1 + 0.9 * Math.max(0, Math.min(1, (this.clock - this.sun.rise) / 1.2, (this.sun.set - this.clock) / 1.2));
       // After dark: a street without a lamp is a little less black than it was, the narrower the more; and by lamps and lanterns the
       // eye need not open up as far.
       if (n && this.night && this.light && this.light.night.value > 0) {
@@ -1952,6 +1954,12 @@ export class City3DView {
   /** The card of someone in the street, with a way to follow them. */
   private personCard(who: Who) {
     const soul = this.crowd?.soul(who);
+    if (!soul && who.own) {
+      // (Upstairs in Ostia: Saturninus in his room has his story, the others their cards.)
+      const life = who.own.life && this.day?.lives.find((s) => s.life!.id === who.own!.life);
+      if (life) { if (this.following?.soul !== life) this.followPerson(life); } else this.renderCard(tenantCard(who.own.id, who.act, who.clip === 'walk' || who.clip === 'carry'));
+      return;
+    }
     if (!soul) { if (who.part) this.renderCard(folkCard(who.part, statusOf(who.part, Math.round(who.look[0] * 997 + who.look[8] * 991)), undefined, '', this.def.bare)); return; }
     // (One of the four: their own story.)
     if (soul.life) { if (this.following?.soul !== soul) this.followPerson(soul); return; }
@@ -2002,7 +2010,7 @@ export class City3DView {
   /** How high up the tap was. */
   private tappedAt = 0;
 
-  private renderCard(c: { name: string; sub: string[]; text: string; today: string; note: string; /** of a building: what was tapped has a colour of its own */ built?: boolean }, epoch: 'then' | 'now' = 'then', more?: HTMLElement) {
+  private renderCard(c: { name: string; sub: string[]; text: string; today: string; note: string; /** the second half tells of laws and books, not of what can be seen today */ known?: boolean; /** of a building: what was tapped has a colour of its own */ built?: boolean }, epoch: 'then' | 'now' = 'then', more?: HTMLElement) {
     const sure = c.built && this.tapped !== null ? this.tapped : -1;
     const x = h('button', { type: 'button', class: 'icon-btn c3d-card-x', 'aria-label': L('Close', 'Cerrar') }, icon(X, 18));
     x.addEventListener('click', () => this.hideCard());
@@ -2010,7 +2018,7 @@ export class City3DView {
       h('div', { class: 'c3d-card-head' }, h('div', null, h('h3', null, c.name), ...c.sub.filter(Boolean).map((t) => h('div', { class: 'muted small' }, t))), x),
       // "AD 79:" and "Today:" (French puts a space before the colon).
       h('p', { class: epoch === 'then' ? 'c3d-now' : '' }, h('strong', null, `${L('{0}:', '{0}:', first(this.def.then()))} `), c.text),
-      h('p', { class: epoch === 'now' ? 'c3d-now' : '' }, h('strong', null, `${L('{0}:', '{0}:', L('Today', 'Hoy'))} `), c.today),
+      h('p', { class: epoch === 'now' ? 'c3d-now' : '' }, h('strong', null, `${L('{0}:', '{0}:', c.known ? L('What we know', 'Lo que sabemos') : L('Today', 'Hoy'))} `), c.today),
       ...(more ? [h('p', { class: 'c3d-now' }, more)] : []));
     // How we know: at the end, or first of all where that is what is being asked.
     const known = [...(sure >= 0 ? [h('p', { class: 'small c3d-sure' }, h('i', { style: { background: SURE_COLOURS[sure] } }), h('strong', null, `${L('{0}:', '{0}:', L('What you tapped', 'Lo que tocaste'))} `), sureClasses()[sure][0])] : []),

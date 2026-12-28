@@ -278,7 +278,8 @@ export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) =
       if (!hasLantern(s, s.stays[b.i], !!b.lane, mine)) continue;
       all.carry(folk, b.who, mine, dt, f.x, f.z, (x, z, from) => view.groundAt(x, z, 'then', from));
     }
-    all.end(dt);
+    if (f) for (const w of all.indoors) all.carry(folk, w, !!star?.life && star.life.id === w.own?.life, dt, f.x, f.z, (x, z, from) => view.groundAt(x, z, 'then', from));
+    all.end(dt, view.camera.position);
   };
 
   jump(view.clock);

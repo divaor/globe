@@ -12,6 +12,8 @@ const QUAY: XY = [241.6, 375.2], EDGE: XY = [239, 396], SHIP: XY = [230.5, 404.9
 /** The Great Warehouse: the lane it opens on, and the way round its corner into the yard. */
 const STORE = { at: [56, 140.4] as XY, way: [[67.2, 150.4], [72, 150.4]] as XY[], stand: [84.2, 130.1] as XY, look: [93, 146] as XY };
 const POULTRY: XY = [-241.9, -48.56];
+// The street door of the stairs in the House of Diana (its room upstairs is tenants.ts's).
+const STAIRS: XY = [55.6, 91.6];
 /** The firemen's gate, and their yard. */
 const BARRACKS: XY = [338, 337.6];
 
@@ -60,18 +62,18 @@ export const OSTIA_LIVES: LifePlan[] = [
     { role: 'doorman', kind: 'old', status: 'enslaved', from: [-280.1, -116.9], off: [0.1, 1.05], do: 'listen', stops: ['patron', 'patron'] },
   ] },
   // The man who sees to a shipowner's business: free, from Sullecthum in the province of Africa.
-  { id: 'shipper', kind: 'citizen', status: 'free', speed: 1.05, scale: 1, wear: { cloth: [0.36, 0.45, 0.52], stripes: false }, home: [45.6, 87], stops: [
+  { id: 'shipper', kind: 'citizen', status: 'free', speed: 1.05, scale: 1, wear: { cloth: [0.36, 0.45, 0.52], stripes: false }, home: STAIRS, stops: [
     { id: 'ship', at: QUAY, stand: [235.6, 393.9], look: SHIP, past: true, do: 'look', from: 5.5, till: 6.3 },
     { id: 'office', at: [258.4, 247.6], way: [[227.2, 302]], stand: [227.2, 314.2], look: [229, 315.3], do: 'talk', from: 7, till: 8.2 },
     { id: 'theatre', at: [270, 162.8], way: [[261.2, 172.4]], stand: [252, 184], look: [240, 172], past: true, do: 'look', from: 8.4, till: 8.6 },
     { id: 'measure', at: [-268, -48], look: [-272, -40], past: true, do: 'look', from: 8.95, till: 9.25 },
     { id: 'goose', at: POULTRY, stand: [-240.9, -49.6], look: [-240.6, -46.2], do: 'talk', from: 9.35, till: 9.55 },
     { id: 'forum', at: [4, 2], by: 'group', do: 'talk', from: 9.9, till: 11 },
-    { id: 'rest', at: [45.6, 87], do: 'in', from: 11.1, till: 14.7 },
+    { id: 'rest', at: STAIRS, do: 'in', from: 11.1, till: 14.7 },
     { id: 'baths', at: [316, 297.2], way: [[318, 294.8]], stand: [322, 290], look: [336, 268], past: true, do: 'look', from: 15, till: 16.2 },
     { id: 'wind', at: QUAY, stand: [235.6, 393.9], look: SHIP, past: true, do: 'look', from: 16.6, till: 17.4 },
     { id: 'supper', at: [46.4, 86], way: [[40.8, 92.4]], stand: [38.4, 92], look: [40.1, 99], do: 'talk', from: 17.9, till: 20.4 },
-    { id: 'night', at: [45.6, 87], do: 'in', from: 20.45, till: 24 },
+    { id: 'night', at: STAIRS, do: 'in', from: 20.45, till: 24 },
   ], company: [
     { role: 'clerk', kind: 'worker', status: 'enslaved', off: [0.1, 1.15], do: 'listen', stops: ['office', 'office'] },
     { role: 'friend', kind: 'citizen', status: 'free', off: [0.2, 1.1], do: 'listen', stops: ['supper', 'supper'] },

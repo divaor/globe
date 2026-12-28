@@ -1593,7 +1593,42 @@ What is ours, and said on the cards: every size, the storeys' heights, the colou
 (about 15 to 16 ms before the House of Diana at 1600 × 900, full tier; 12 to 24 ms upstairs). A phone downloads 0.3 MB more. Not tried on a phone. Seen on the way, and the same on the live site: the first look at a new part of the town can stand
 still for up to 3 seconds in a fresh browser.
 
-**Not there yet:** nobody lives upstairs; the Garden Houses' upper floors. Neighbours 7 to 60 m off hide the sea there, and the walls seen from them are blank in the app; those walls should get windows some time when the files are made again.
+**Not there yet:** the Garden Houses' upper floors. Neighbours 7 to 60 m off hide the sea there, and the walls seen from them are blank in the app; those walls should get windows some time when the files are made again.
+
+### Who lives upstairs (built 2026-12-27)
+
+Fifteen people live in the two houses, each with a day from midnight to midnight. They and their days are invented, and every card says so; what the cards tell of laws, poets and finds is not.
+
+| Where | Who |
+|---|---|
+| House of Diana, under the roof | A porter, his wife who mends clothes, her father (once enslaved) and a girl who fetches the water |
+| House of Diana, first floor | The woman who rents the floor and lets its rooms, the enslaved woman who works for her, a clerk, a midwife, and Saturninus, one of the four to follow, who now has his room here |
+| House of the Painted Vaults | The innkeeper, the enslaved woman who works there, a Greek trader, two sailors, a woman waiting for a ship to Africa |
+
+**What is known, and where from.**
+
+- Under the roof: [Juvenal's third satire](https://www.poetryintranslation.com/PITBR/Latin/JuvenalSatires3.php) on the fire that the top floor hears of last, and on what a poor man named Cordus owned;
+  [Martial 12.32](https://www.tertullian.org/fathers/martial_epigrams_book12.htm) on a family put out on 1 July.
+- Renting: the Digest on a house rented whole and let room by room, and on a neighbour's building that takes the light ([19.2](https://droitromain.univ-grenoble-alpes.fr/Anglica/D19_Scott.htm)); on what is thrown
+  from windows ([9.3](https://droitromain.univ-grenoble-alpes.fr/Anglica/D9_Scott.htm)); on what innkeepers answer for ([4.9](https://droitromain.univ-grenoble-alpes.fr/Anglica/D4_Scott.htm)).
+- Guests: the [scratched walls of the House of the Painted Vaults](https://ostia-antica.org/graffiti/regio3/casa-delle-volte-dipinte/casa-delle-volte-dipinte.htm), and the Greek trader's prayer to Hermes and the ships in the
+  [House of the Aurighi](https://ostia-antica.org/graffiti/regio3/caseggiato-degli-aurighi-apartment/caseggiato-degli-aurighi-apartment.htm).
+- The midwife: the relief of [tomb 100 on the Isola Sacra](https://www.romanports.org/en/isola-sacra-tombs/tomb-100-0.html).
+
+**How it works.**
+
+- `tenants.ts` holds the places in each house (beds, seats, the hearth, the windows), the ways between them and everyone's day as a list of "until this hour, here, doing this". It finds the way from place to place, up and down the stairs.
+  Whoever goes out leaves by the street door and is back at the given hour.
+- They are drawn only for a walker within 40 m, with the farm and harbour people's code (`country.ts`). New in `gait.ts` and `tools.ts`: lying down, eating and writing; blankets, mats, brooms, water jugs, mending and bread.
+- After dark lamps burn where people sit, and whoever goes about the house carries a lantern.
+- Saturninus's room was on the ground floor by rule; following him, the camera now goes up the stairs with him.
+- Rooms no longer brighten all at once at sunrise, but over a little more than an hour.
+- No file of the town changed: this is code only.
+
+**Checked in the page** (a headless browser on the desktop, both tiers): all fifteen at their hours, a tap on each, the lamps, and Saturninus followed up and down the stairs. Frame times at 1600 × 900: 7 to 13 ms on the full tier, 2 to 4 ms on the light one.
+Not tried on a phone. `scripts/test/ostia-tenants.mjs` checks that every day hangs together, that the ways keep to the floors, that nobody walks through anybody, that there is light after dark, and the cards.
+
+**Not perfect:** a lamp's light goes through walls, and only the three nearest lamps and lanterns light a room.
 
 ## Data and permission
 
@@ -1690,6 +1725,7 @@ still for up to 3 seconds in a fresh browser.
 | `scripts/data/city3d/walk.mjs`, `src/city3d/walkmap.ts` | Where one can walk, worked out from the meshes (after the two builds), and the app's search for the way; its files are `walk.bin` and, outside the walls, `walk-tombs.bin`, `walk-misteri.bin` and `walk-farm.bin` |
 | `scripts/data/city3d/light.mjs`, `src/city3d/townlight.ts` | The town's light worked out ahead of time (after the two builds), and the app's look-up of it; its files are `light.*`, `sky-*`, `sun-*` and `lamps-*` beside the meshes |
 | `scripts/data/city3d/ostia/life.mjs`, `scripts/data/city3d/ships.mjs`, `src/city3d/ostia-work.ts`, `ostia-cards.ts`, `scripts/test/ostia-life.mjs` | Ostia's life (Phase 6, step 4): opening hours, lamps and their light; the ships of both harbours; who works where; what a tap tells; its checks |
+| `src/city3d/tenants.ts`, `tenant-cards.ts`, `scripts/test/ostia-tenants.mjs` | Who lives upstairs in Ostia's two houses: their places and their days, what a tap tells, their checks |
 | `src/city3d/ostia-lives.ts`, `ostia-life-texts.ts`, `ostia-tour.ts`, `ostia-tour-texts.ts`, `ostia-quiz.ts`, `scripts/test/ostia-tour.mjs` | Ostia's people to follow, its tour and its quiz (Phase 6, step 5), and their checks |
 | `src/city3d/plants.ts`, `grow.ts`, `leaves.ts` | The trees and shrubs: which version of each is drawn, how they are grown, how they are drawn |
 | `scripts/data/city3d/pompeii/build-port.mjs`, `port-texts.mjs` | What stands outside the walls, and its cards (Phase 4); its files are `port.json` and `port.bin` |

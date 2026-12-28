@@ -9,12 +9,13 @@ import { BONES, CLIPS, MIDDLE, START, bake, type Clip, type Manner } from './gai
 import type { Scans } from './scans';
 import type { Time, TownLight } from './townlight';
 import type { WorkRole } from './roles';
+import type { Act, Tenant } from './work';
 
 export type RGB = [number, number, number];
 /** What someone wears, in linear light: their first cloth and second, skin, hair, a border or stripes, shoes and belt. */
 export interface Look { cloth: RGB; cloth2: RGB; skin: RGB; hair: RGB; trim: RGB; leather: RGB; /** the tunic's stripes */ stripes?: boolean }
 /** One person: where, which way (0: facing +z), what they are doing. */
-export interface Who { /** 0 (not there) to 1: coming and going at a door */ here: number; kind: number; x: number; y: number; z: number; yaw: number; scale: number; look: Float32Array; clip: Clip; /** how far through it, 0 to 1 */ at: number; was: Clip; wasAt: number; /** 1 to 0 while changing from one to the other */ fade: number; lod: number; on: boolean; /** what they do with the animals (animals.ts), who have no day of their own */ part?: 'miller' | 'leader' | 'driver' | WorkRole }
+export interface Who { /** 0 (not there) to 1: coming and going at a door */ here: number; kind: number; x: number; y: number; z: number; yaw: number; scale: number; look: Float32Array; clip: Clip; /** how far through it, 0 to 1 */ at: number; was: Clip; wasAt: number; /** 1 to 0 while changing from one to the other */ fade: number; lod: number; on: boolean; /** what they do with the animals (animals.ts), who have no day of their own */ part?: 'miller' | 'leader' | 'driver' | WorkRole; /** someone with a whole day indoors (tenants.ts), and what they are at */ own?: Tenant; act?: Act }
 
 interface File { bones: string[]; people: { name: string; height: number; child: boolean; joints: number[][]; lods: { v: number; i: number; at: number[] }[] }[] }
 
@@ -177,12 +178,23 @@ export class Folk {
   }
   private readonly scale = new THREE.Vector3();
 
+  private readonly lain = new THREE.Vector3();
+
   /** Whoever a ray (a tap) meets first, nearer than `far`: a post a little wider than they are, wider still far off. */
   hit(ray: THREE.Ray, far: number): { who: Who; d: number } | null {
     let best: { who: Who; d: number } | null = null;
     const o = ray.origin, r = ray.direction, a = r.x * r.x + r.z * r.z;
     for (const w of this.people) {
       if (!w.on || w.here < 0.5) continue;
+      if (w.clip === 'lie') {
+        // Lying in bed: from the head, behind the middle, to the feet.
+        for (let k = -2; k <= 2; k++) {
+          this.lain.set(w.x + Math.sin(w.yaw) * k * 0.37 * w.scale, w.y + 0.16, w.z + Math.cos(w.yaw) * k * 0.37 * w.scale);
+          const t = this.lain.clone().sub(o).dot(r) - 0.15;
+          if (t > 0.2 && t < (best?.d ?? far) && ray.distanceToPoint(this.lain) < 0.27) best = { who: w, d: t };
+        }
+        continue;
+      }
       const x = w.x - o.x, z = w.z - o.z, t = a > 1e-6 ? (x * r.x + z * r.z) / a : 0;
       if (t <= 0.3 || t > (best?.d ?? far)) continue;
       const wide = 0.27 + t * 0.006, y = o.y + r.y * t - w.y;

@@ -11242,7 +11242,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
 // and the sea lie where today there are fields; a tap on the Capitolium gives its card, a house and a lane where nothing is mapped say that
 // they are made up, the Round Temple that it wasn't there yet; the ground there today says it isn't mapped. People are in its streets, porters at its ships, carts on their way; a porter's card
 // tells what was found here, and there is a button for the sound. In Walk, Go to sets one down before the bar's counter, in a room with a card of its own, and
-// the streets lead from the forum to there. Follow… has four people of Ostia's own, and the poultry seller is at her counter at her hour; Tours… has the
+// the streets lead from the forum to there. Up the stairs of the House of Diana the grandfather is in his room. Follow… has four people of Ostia's own, and the poultry seller is at her counter at her hour; Tours… has the
 // day in Rome's port, whose second stop is the quay. Compare shows both times; back closes it; the search finds it.
 {
   const { page, errors } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=12.288,41.754,8&lang=en');
@@ -11282,6 +11282,11 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     await still();
     v.tappedAt = top.floor + 0.2;
     out.up = [v.walk.pos.y, Math.hypot(v.walk.pos.x - top.at[0], v.walk.pos.z + top.at[1]), card(top.at, 'then', 'mosaic')];
+    // Who lives there: the grandfather by the window.
+    v.setClock(9.5);
+    let elder; for (let k = 0; k < 80 && !(elder = v.folk.then?.people.find((p) => p.own?.id === 'elder' && p.on)); k++) await new Promise((r) => setTimeout(r, 250));
+    out.elder = elder ? (v.personCard(elder), `${elder.y.toFixed(1)} ${text()}`) : 'none';
+    v.hideCard();
     v.walkOut();
     await still();
     out.down = v.walk.pos.y;
@@ -11315,6 +11320,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(/^Capitolium Temple/.test(o.capitolium) && /^Not mapped/.test(o.bare) && /^Imagined building/.test(o.house) && /^Imagined lane/.test(o.lane) && /^Round Temple Built after AD 200/.test(o.round) && /^The Tiber/.test(o.river) && o.lagoon.join() === 'true,false',
     `its cards: "${o.capitolium.slice(0, 60)}…", "${o.bare.slice(0, 50)}…", "${o.house.slice(0, 40)}…", "${o.lane.slice(0, 40)}…", "${o.round.slice(0, 40)}…", "${o.river.slice(0, 40)}…"; the lagoon was water and is land (${o.lagoon.join()})`);
   check(o.off < 0.6 && o.end < 1 && /^Counter room Part of: Bar on the Via di Diana/.test(o.room) && /Street About AD 200/.test(o.kerb), `on foot: before the counter (${o.off.toFixed(2)} m off), and a way there from the forum (${o.end.toFixed(2)} m off); "${o.room.slice(0, 50)}…", "${o.kerb.slice(0, 40)}…"`);
+  check(/^12\.\d The grandfather Once enslaved, now free (Looking out of the window|Resting|On the way) About AD 200: .* What we know: /.test(o.elder), `somebody lives up there ("${o.elder.slice(0, 80)}…")`);
   check(Math.abs(o.up[0] - 12.2) < 0.1 && o.up[1] < 0.6 && /^Room under the roof Part of: House of Diana/.test(o.up[2]) && Math.abs(o.down) < 0.5, `up the stairs of the House of Diana to ${o.up[0].toFixed(1)} m ("${o.up[2].slice(0, 50)}…"), and down to the street (${o.down.toFixed(1)} m)`);
   check(o.people > 150 && o.trips > 300 && o.moored[0] > 20 && o.moored[1] > 400 && o.sound && /Isis|river boat being loaded/.test(o.porter), `its life: ${o.people} people drawn, ${o.trips} trips by cart and pack animal, ${o.moored.join(' ships and ')} lamps; "${o.porter.slice(0, 60)}…"`);
   check(o.noon === 0 && o.lit >= 2, `after dark ${o.lit} lanterns light the fireman's way, and by day ${o.noon}`);

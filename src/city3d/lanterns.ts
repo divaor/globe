@@ -23,7 +23,9 @@ const HANGS = new Set<Clip>(['walk', 'stand']);
  * ahead of them it is set down. */
 const DROP = 0.35, RIM = 0.18, FLAME = 0.085, SIDE = 0.36, AHEAD = 0.2;
 
-interface Lit { who: Who; x: number; y: number; z: number; /** how near, for who comes first */ d: number }
+/** A lamp that stands in a room upstairs, where someone sits by it (country.ts). */
+export interface Fixed { here: number; x: number; y: number; z: number }
+interface Lit { who: Who | Fixed; x: number; y: number; z: number; /** how near, for who comes first */ d: number }
 
 /** Shapes as one, without their pictures' corners. */
 function joined(list: THREE.BufferGeometry[]): THREE.BufferGeometry {
@@ -42,8 +44,12 @@ export class Lanterns {
   private readonly body: THREE.InstancedMesh; private readonly handle: THREE.InstancedMesh; private readonly horn: THREE.InstancedMesh;
   private readonly bright = uniform(1);
   private readonly list: Lit[] = [];
+  /** The lamps indoors that burn just now: their flames are drawn, and they light what is about them, as the lanterns do. */
+  readonly fixed: Fixed[] = [];
+  /** Those indoors who go about with one: on the stairs and from room to room (country.ts). */
+  readonly indoors: Who[] = [];
   /** Which of them light the street, and how far each is lit up (0 to 1). */
-  private readonly slots: { who: Who | null; much: number }[];
+  private readonly slots: { who: Who | Fixed | null; much: number }[];
   /** How far each is set down (0: in the hand, 1: on the ground). */
   private readonly down = new Map<Who, number>();
   /** What it is set down on, there: a kerb may run between it and them. */
@@ -108,14 +114,16 @@ export class Lanterns {
     this.list.push({ who: w, x: a.x, y: a.y + FLAME, z: a.z, d: first ? -100 : Math.hypot(a.x - x, a.z - z) });
   }
 
-  end(dt: number) {
+  /** `from`: where one looks from; a lamp on another floor is as good as far off. */
+  end(dt: number, from: THREE.Vector3) {
     const { list, body, handle, horn, flames, slots, town } = this, n = body.count;
+    for (const l of this.fixed) if (list.length < MOST) list.push({ who: l, x: l.x, y: l.y, z: l.z, d: Math.hypot(l.x - from.x, l.z - from.z) + 9 * Math.max(0, Math.abs(l.y - from.y) - 1.6) });
     handle.count = horn.count = n;
     for (const o of [body, handle, horn]) { o.visible = n > 0; if (n) o.instanceMatrix.needsUpdate = true; }
     const g = flames.geometry as THREE.InstancedBufferGeometry, at = g.getAttribute('fAt') as THREE.InstancedBufferAttribute;
-    list.forEach((l, i) => at.setXYZW(i, l.x, l.y, l.z, (l.who.look[0] * 7.31) % 1));
-    g.instanceCount = n; flames.visible = n > 0;
-    if (n) at.needsUpdate = true;
+    list.forEach((l, i) => at.setXYZW(i, l.x, l.y, l.z, ('look' in l.who ? l.who.look[0] * 7.31 : Math.abs(l.x) * 0.37) % 1));
+    g.instanceCount = list.length; flames.visible = list.length > 0;
+    if (list.length) at.needsUpdate = true;
     // The nearest few light the street; one that does already keeps at it until another is well nearer. Nothing goes on or off at once.
     const mine = new Set(slots.map((q) => q.who)), near = (l: Lit) => l.d - (mine.has(l.who) ? 4 : 0);
     const best = list.filter((l) => l.d < FAR).sort((p, q) => near(p) - near(q)).slice(0, slots.length), want = new Set(best.map((l) => l.who));

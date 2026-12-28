@@ -18,21 +18,34 @@ import { reaped, type DateId } from './seasons';
 
 export type Spot = [number, number];
 /** What somebody holds; and what they carry on the shoulder. */
-export type Tool = 'hoe' | 'sickle' | 'knife' | 'staff' | 'rod' | 'tablet';
-export type Burden = 'amphora' | 'sack' | 'grapes' | 'sheaf';
+export type Tool = 'hoe' | 'sickle' | 'knife' | 'staff' | 'rod' | 'tablet' | 'broom';
+export type Burden = 'amphora' | 'sack' | 'grapes' | 'sheaf' | 'jug';
 type Hours = [number, number][];
 
 /** Somebody at work. `how`: they stay at a place; go from one place to the next, so long at each, and back again; go to and fro
  * between two ends, laden one way; or come along a road and are gone. */
 export interface Hand {
-  id: number; role: WorkRole; kind: string; clip: Clip; how: 'stay' | 'steps' | 'round' | 'road'; p: Spot[];
+  id: number; role: WorkRole; kind: string; clip: Clip; how: 'stay' | 'steps' | 'round' | 'road' | 'day'; p: Spot[];
   /** which way they face at work (null: the way they went) */ yaw: number | null; /** m/s */ speed: number;
   /** seconds at each place, or at each end, or till the next comes along */ every: number; phase: number;
   /** the hours they are there, as the town counts them (seasons.ts) */ hours: Hours;
   tool?: Tool; burden?: Burden; /** laden on the way back, not out */ home?: boolean; /** a basket stands beside them */ basket?: boolean; /** what they sit on is this high (m) */ stool?: number;
   /** how high the ground is at each place over the group's own level (null: where the land or a floor is) */ high?: (number | null)[];
   /** keeps this far to the right of the line, once past its first few places */ aside?: number;
+  /** a whole day indoors, one thing after the other (how: 'day'; tenants.ts) */ day?: Tenant;
 }
+/** What somebody is at indoors, as their card tells it (folk-cards.ts). */
+export type Say = 'asleep' | 'rest' | 'eat' | 'cook' | 'sew' | 'sweep' | 'window' | 'write' | 'talk' | 'play' | 'wash' | 'pray' | 'stand' | 'guests' | 'out';
+/** A place with its height: x, z, y. */
+export type High = [number, number, number];
+/** One thing in a day indoors: the way there from the last (up and down the stairs too), and what they do there till they go on to the
+ * next. */
+export interface Act {
+  /** when they leave the last place (s after midnight) */ from: number; way: High[];
+  /** where they then are, if that is a step off the way's end: on a bed, on a stool */ at: High; yaw: number; clip: Clip; say: Say; tool?: Tool; /** carried on the way there */ burden?: Burden;
+  /** in the street, or further off: not to be seen */ out?: boolean;
+}
+export interface Tenant { id: string; house: string; acts: Act[]; /** one of the lives that can be followed (lives.ts), in their room */ life?: string }
 /** Two oxen, the plough and the man behind it, up and down a strip of field. */
 export interface Team { at: Spot; /** along the furrows */ dir: Spot; /** half a furrow (m) */ half: number; laps: number; hours: Hours; phase: number; seed: number }
 /** Animals at grass: sheep, or oxen let out. */
@@ -40,9 +53,9 @@ export interface Flock { at: Spot; dir: Spot; n: number; kind: 'ewe' | 'ox'; hou
 /** A boat with a man at the oars, round and round. */
 export interface Boat { round: Spot[]; speed: number; phase: number; hours: Hours; id: number; /** the water's height, if not the bay's of AD 79 */ y?: number }
 /** Things that only stand there: planks from ship to quay ([from, to] with their heights), a trough for treading. */
-export interface Prop { what: 'plank' | 'vat' | 'baskets'; a: Spot; b: Spot; ha: number; hb: number }
+export interface Prop { what: 'plank' | 'vat' | 'baskets' | 'stool' | 'mat'; a: Spot; b: Spot; ha: number; hb: number; /** there only then */ hours?: Hours }
 /** Those who work together: near enough to each other to be shown or not as one. */
-export interface Gang { key: string; at: Spot; r: number; hands: Hand[]; team?: Team; flock?: Flock; boat?: Boat; props?: Prop[]; /** on built ground: looked up in the meshes, from this height (m) */ level?: number }
+export interface Gang { key: string; at: Spot; r: number; hands: Hand[]; team?: Team; flock?: Flock; boat?: Boat; props?: Prop[]; /** on built ground: looked up in the meshes, from this height (m) */ level?: number; /** indoors: seen only from this near (m) */ near?: number; /** their lamps: x, z, the flame's height, the hours they burn */ lamps?: { at: High; hours: Hours }[] }
 
 const TAU = Math.PI * 2;
 const dist = (a: Spot, b: Spot) => Math.hypot(b[0] - a[0], b[1] - a[1]);
@@ -53,10 +66,11 @@ const lines = new WeakMap<Spot[], number[]>();
 function along(p: Spot[]) { let c = lines.get(p); if (!c) { c = [0]; for (let i = 1; i < p.length; i++) c.push(c[i - 1] + dist(p[i - 1], p[i])); lines.set(p, c); } return c; }
 
 /** Where somebody is `t` seconds after midnight. */
-export interface Now { x: number; z: number; /** null: wherever the ground is */ y: number | null; yaw: number | null; /** going, at so many m/s */ go: number; laden: boolean; here: number }
+export interface Now { x: number; z: number; /** null: wherever the ground is */ y: number | null; yaw: number | null; /** going, at so many m/s */ go: number; laden: boolean; here: number; /** of a day indoors: what they are at or on their way to, and how they move */ act?: Act; clip?: Clip }
 export function handAt(h: Hand, t: number, out: Now = { x: 0, z: 0, y: null, yaw: null, go: 0, laden: false, here: 1 }): Now {
   const { p } = h, high = h.high ?? [], u = t + h.phase;
   const place = (i: number) => { out.x = p[i][0]; out.z = p[i][1]; out.y = high[i] ?? null; out.go = 0; };
+  if (h.day) return dayAt(h.day.acts, h.speed, t, out);
   out.here = 1; out.laden = false; out.yaw = h.yaw;
   if (h.how === 'stay' || p.length < 2) { place(0); return out; }
   if (h.how === 'steps') {
@@ -87,6 +101,37 @@ export function handAt(h: Hand, t: number, out: Now = { x: 0, z: 0, y: null, yaw
   out.y = ya !== null && yb !== null ? ya + (yb - ya) * f : null;
   out.go = h.speed; out.yaw = Math.atan2(dx * dir, dz * dir);
   if (h.burden === undefined) out.laden = false;
+  return out;
+}
+/** How long it takes to sit or lie down, or to get up again (s); how much further a metre up or down the stairs is than one on the flat. */
+const SETTLE = 1.1, CLIMB = 1.7;
+const far = (a: High, b: High) => Math.hypot(b[0] - a[0], b[1] - a[1], b[2] - a[2]), effort = (a: High, b: High) => Math.hypot(b[0] - a[0], b[1] - a[1], (b[2] - a[2]) * CLIMB);
+const settling = (a: High, b: High) => (far(a, b) > 0.05 ? SETTLE : 0);
+/** How long the way to something takes, with getting up from the last and sitting down (s). */
+export const wayTakes = (last: Act, a: Pick<Act, 'way' | 'at'>, speed: number) => settling(last.at, a.way[0]) + a.way.reduce((n, p, i) => n + (i ? effort(a.way[i - 1], p) : 0), 0) / speed + settling(a.way[a.way.length - 1], a.at);
+/** Where somebody is in a day indoors, `t` seconds after midnight. */
+export function dayAt(acts: Act[], speed: number, t: number, out: Now): Now {
+  let i = acts.length - 1;
+  while (i > 0 && acts[i].from > t) i--;
+  const a = acts[i], last = acts[i ? i - 1 : acts.length - 1], { way } = a, end = way[way.length - 1], put = (p: High, q: High, f: number) => { out.x = p[0] + (q[0] - p[0]) * f; out.z = p[1] + (q[1] - p[1]) * f; out.y = p[2] + (q[2] - p[2]) * f; };
+  let s = t - a.from;
+  out.here = 1; out.go = 0; out.laden = false; out.yaw = a.yaw; out.act = a; out.clip = a.clip;
+  // The first thing of the day goes on from the last of the day before.
+  if (i) {
+    const up = settling(last.at, way[0]);
+    if (s < up) { put(last.at, way[0], smooth(0, up, s)); out.yaw = last.yaw; out.clip = 'stand'; return out; }
+    s = (s - up) * speed;
+    for (let k = 1; k < way.length; k++) {
+      const p = way[k - 1], q = way[k], l = effort(p, q);
+      if (s < l) { put(p, q, s / l); out.yaw = Math.atan2(q[0] - p[0], q[1] - p[1]); out.go = speed; out.laden = !!a.burden; out.clip = out.laden ? 'carry' : 'walk'; return out; }
+      s -= l;
+    }
+    s /= speed;
+    const down = settling(end, a.at);
+    if (s < down) { put(end, a.at, smooth(0, down, s)); return out; }
+  }
+  put(a.at, a.at, 0);
+  if (a.out) out.here = 0;
   return out;
 }
 /** Whether it is the time of day for it. */
