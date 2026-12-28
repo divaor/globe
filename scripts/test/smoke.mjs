@@ -11357,11 +11357,11 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await page.tap('[data-game-open="where"]');
   await page.waitForTimeout(1800);
   const panel = await F(() => ({ chips: [...document.querySelectorAll('[data-fill="where"] [data-where]')].map((b) => b.dataset.where).join(), on: document.querySelector('[data-fill="where"] .chip.on')?.dataset.where, level: [...document.querySelectorAll('[data-fill="level"] .seg-btn')].map((b) => b.textContent + (b.classList.contains('on') ? '*' : '')).join('/'), desc: document.querySelector('[data-fill="level-desc"]')?.textContent ?? '' }));
-  check(/Where is it from\?/.test(tile) && panel.chips === 'breeds,art,books,music,people,inventions,buildings,dishes,legends,creatures,mixed' && panel.on === 'mixed' && panel.level === 'Easy*/Hard' && /best-known/.test(panel.desc),
+  check(/Where is it from\?/.test(tile) && panel.chips === 'breeds,art,books,music,people,inventions,buildings,dishes,legends,creatures,tales,mixed' && panel.on === 'mixed' && panel.level === 'Easy*/Hard' && /best-known/.test(panel.desc),
     `Where is it from? from the Map games list: ${panel.chips}, ${panel.on} on, ${panel.level} ("${panel.desc}")`);
   // Each category's map counts its own countries, and Hard only those with something less known.
   const counts = {};
-  for (const c of ['breeds', 'art', 'books', 'music', 'people', 'inventions', 'buildings', 'dishes', 'legends', 'creatures', 'mixed']) {
+  for (const c of ['breeds', 'art', 'books', 'music', 'people', 'inventions', 'buildings', 'dishes', 'legends', 'creatures', 'tales', 'mixed']) {
     await page.tap(`[data-where="${c}"]`);
     await page.waitForTimeout(700);
     counts[c] = +((await text('[data-fill="world"]')).match(/of (\d+)/)?.[1] ?? 0);
@@ -11370,8 +11370,8 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await page.waitForTimeout(500);
   counts.hard = +((await text('[data-fill="world"]')).match(/of (\d+)/)?.[1] ?? 0);
   const hardDesc = await text('[data-fill="level-desc"]');
-  const lists = ['art', 'books', 'music', 'inventions', 'buildings', 'dishes', 'legends', 'creatures'];
-  const WHERE_MIN = { art: 55, books: 110, music: 120, inventions: 50, buildings: 170, dishes: 130, legends: 80, creatures: 55 };
+  const lists = ['art', 'books', 'music', 'inventions', 'buildings', 'dishes', 'legends', 'creatures', 'tales'];
+  const WHERE_MIN = { art: 55, books: 110, music: 120, inventions: 50, buildings: 170, dishes: 130, legends: 80, creatures: 55, tales: 35 };
   check(counts.breeds >= 90 && counts.people >= 180 && lists.every((c) => counts[c] >= WHERE_MIN[c]) && counts.mixed >= Math.max(...Object.values(counts).slice(0, 9)) && counts.hard > 100 && counts.hard < counts.mixed && /less known/.test(hardDesc),
     `countries in each map: ${Object.entries(counts).map(([k, v]) => `${k} ${v}`).join(', ')} ("${hardDesc}")`);
   // Animal breeds in Central America, Easy: Mexico's is the Chihuahua.
@@ -12728,6 +12728,92 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     await x.page.evaluate(() => window.atlas.app.emit('open-legend', 'aluxes')); await x.page.waitForTimeout(2500);
     const t = await x.page.evaluate(() => (document.querySelector('.country-card:not([hidden])')?.innerText ?? '').replace(/\s+/g, ' '));
     check(t.includes(alux.n[i]) && w.every((r) => r.test(t)) && !x.errors.length, `${lg}, from a link: ${t.slice(0, 110)}…${x.errors.length ? ` errors: ${x.errors.join(' | ')}` : ''}`);
+    await x.ctx.close();
+  }
+}
+
+// 109. Fairy and folk tales (v0.107.0), on a phone. The filter, turned on from the search, has every tale on the map; a tap on
+// Cinderella opens her card: the tale, what other tellings had, what it was for and its journey, whose versions are numbered
+// on the globe with lines only from the one each comes from; a version's button goes there; "Follow its journey" goes from one
+// to the next; a tap on a number shows that version. An idea leaves only the tales that share it; at a past date only those
+// told by then, and a card only the versions written by then. A country's card, the search and Where is it from? have them.
+// In Spanish and in German.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=20,30,1.6&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg), wait = (ms) => page.waitForTimeout(ms);
+  const all = (await F(() => fetch('data/tales/tales.json').then((r) => r.json()))).tales, cin = all.find((x) => x.id === 'cinderella');
+  const cardText = () => F(() => (document.querySelector('.country-card:not([hidden])')?.innerText ?? '').replace(/\s+/g, ' '));
+  const find = async (text) => {
+    await F(() => { if (!window.atlas.shell.search.isOpen) window.atlas.shell.search.open(); });
+    await page.waitForFunction(() => { const s = window.atlas.shell.search; return s.places && s.loading.size === 0; }, null, { timeout: 60000 }).catch(() => {});
+    await page.fill('.search-field', text); await wait(400);
+    return F(() => [...document.querySelectorAll('.search-results .search-item')].map((b) => b.innerText.replace(/\s+/g, ' ').trim()).filter(Boolean));
+  };
+  const f0 = await find('fairy tales');
+  await F(() => [...document.querySelectorAll('.search-results .search-item')].find((b) => /Fairy and folk tales/.test(b.innerText))?.click());
+  await page.waitForFunction(() => window.atlas.app.instance('tales')?.ready, null, { timeout: 30000 }).catch(() => {});
+  await F(() => window.atlas.shell.search.close?.()); await wait(1200);
+  const title = () => F(() => { const l = window.atlas.app.instance('tales'), g = l?.def.legend(l, 'en'); return g ? `${g.title} | ${g.items.map((i) => i.label).join('; ')}` : ''; });
+  const t0 = await title();
+  check(/Fairy and folk tales/.test(f0.slice(0, 3).join('|')) && t0.startsWith(`${all.length} tales`) && all.length >= 80 && /before the year 1000 \(\d+\)/.test(t0), `found as "fairy tales" and turned on: ${t0}`);
+
+  // Cinderella: her card and her journey.
+  await F((at) => { const a = window.atlas.app, v = a.renderer.view; Object.assign(v, { lon: at[0], lat: at[1], zoom: 6 }); a.renderer.requestRender(); }, cin.at); await wait(900);
+  await F((at) => { const p = window.atlas.app.renderer.view.project(at[0], at[1]); window.atlas.app.emit('tap', p[0], p[1]); }, cin.at);
+  await page.waitForFunction(() => document.querySelector('.country-card:not([hidden]) .tale-journey'), null, { timeout: 8000 }).catch(() => {});
+  const c1 = await cardText(), rows = await F(() => [...document.querySelectorAll('.tale-version')].map((b) => b.innerText.replace(/\s+/g, ' ')));
+  const said = cin.v.map((v, i) => v.f == null ? null : [i, v.s === 'known' ? `From version ${v.f + 1}` : `Perhaps from version ${v.f + 1}`]).filter(Boolean);
+  check(c1.includes('Cinderella') && ['The tale', 'In other tellings', 'What it was for', 'Today', 'Sources:', 'Oldest record'].every((w) => c1.toLowerCase().includes(w.toLowerCase())) && rows.length === cin.v.length && said.every(([i, w]) => rows[i].includes(w)) && rows.every((x, i) => cin.v[i].f != null || !/version \d/.test(x)),
+    `Cinderella's card and her ${rows.length} versions: ${rows.map((x) => x.slice(0, 40)).join(' | ')}`);
+  await F(() => document.querySelectorAll('.tale-version')[0].click()); await wait(2600);
+  const v0 = await F(() => { const v = window.atlas.app.renderer.view; return [v.lon, v.lat, document.querySelectorAll('.tale-version.on').length, window.atlas.app.instance('tales').state.step]; });
+  check(Math.abs(v0[0] - cin.v[0].at[0]) < 12 && Math.abs(v0[1] - cin.v[0].at[1]) < 25 && v0[2] === 1 && v0[3] === 0, `its first version's button goes there: ${cin.v[0].p[0]} (${v0.slice(0, 2).map((x) => x.toFixed(1)).join(', ')})`);
+  await F(() => document.querySelector('[data-tale="follow"]').click());
+  const seen = new Set(); for (let k = 0; k < 9; k++) { seen.add(await F(() => window.atlas.app.instance('tales').state.step)); await wait(900); }
+  check(seen.has(0) && seen.has(1) && seen.size >= 2, `"Follow its journey" goes from one version to the next (${[...seen].join(', ')})`);
+  await F(() => window.atlas.app.emit('open-tale', 'cinderella')); await wait(2600);
+  const spot = await F(() => window.atlas.app.instance('tales').state.spots?.at(-1) ?? null);
+  if (spot) await F((p) => window.atlas.app.emit('tap', p[0], p[1]), spot); await wait(700);
+  check(await F(() => window.atlas.app.instance('tales').state.step) === cin.v.length - 1, `a tap on the last number shows that version (${await F(() => document.querySelector('.tale-version.on')?.innerText.replace(/\s+/g, ' ').slice(0, 60) ?? 'none')})`);
+
+  // The options, and a past date with the card open.
+  await F(() => window.atlas.shell.card.hide());
+  const only = async (o) => { await F((o) => { for (const k of ['kind', 'idea']) window.atlas.app.setOption('tales', k, o[k] ?? 'all'); }, o); await wait(300); return Number(/^(\d+)/.exec(await title())?.[1] ?? 0); };
+  const nK = await only({ kind: 'animal' }), nI = await only({ idea: 'stepmother' });
+  check(nK === all.filter((t) => t.k === 'animal').length && nI === all.filter((t) => t.m.includes('stepmother')).length && nI >= 3, `the options: ${nK} with animals that talk, ${nI} with an unloved child`);
+  await only({});
+  await F(() => window.atlas.app.emit('open-tale', 'cinderella')); await wait(1500);
+  await F(() => window.atlas.then.set(1700)); await wait(2500);
+  const t7 = await title(), want = all.filter((t) => t.y <= 1700 || (t.t != null && t.t <= 1700)).length, n7 = await F(() => document.querySelectorAll('.tale-version').length);
+  check(t7.startsWith(`${want} tales told by 1700`) && n7 === cin.v.filter((v) => v.y <= 1700).length && n7 < cin.v.length, `in 1700: ${t7.slice(0, 100)}; Cinderella has ${n7} of her ${cin.v.length} versions`);
+  await F(() => window.atlas.then.set(null)); await wait(900);
+  await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('tales'); window.atlas.app.select('JPN'); });
+  await page.waitForFunction(() => /Fairy and folk tales/.test(document.querySelector('.country-card:not([hidden])')?.innerText ?? ''), null, { timeout: 15000 }).catch(() => {});
+  const jp = await cardText();
+  await page.locator('.country-card [data-legends="tales"]').click().catch(() => {}); await wait(1500);
+  check(/Fairy and folk tales .+/.test(jp) && await F(() => window.atlas.app.isActive('tales')), `Japan's card: ${/Fairy and folk tales .{0,80}/.exec(jp)?.[0]}…; its button turns the filter on`);
+  const got = []; for (const [q, w] of [['Momotaro', /Momotar/], ['Aschenputtel', /Cinderella/], ['Little Red Riding Hood', /Red Riding Hood/], ['Aladdin', /Aladdin/]]) got.push([q, (await find(q)).slice(0, 4), w]);
+  check(got.every(([, r, w]) => r.some((x) => w.test(x) && /Fairy and folk tales/.test(x))), `the search: ${got.map(([q, r]) => `"${q}" → ${r[0]?.slice(0, 60)}`).join('; ')}`);
+  await F(() => { window.atlas.shell.search.close?.(); window.atlas.shell.card.hide(); window.atlas.app.deactivate('tales'); });
+
+  await F(() => window.atlas.fill.start({ cat: 'tales:easy', scope: 'world' })); await wait(2600);
+  const info = () => F(() => window.atlas.fill.info);
+  let i = await info();
+  for (let k = 0; k < 120 && i.cur && i.cur.id !== 'JPN'; k++) { await F(() => { const f = window.atlas.fill; f.answer(f.info.cur.id); f.next(); }); await wait(100); i = await info(); }
+  const ask = await F(() => [document.querySelector('[data-fill="prompt"]')?.textContent ?? '', document.querySelector('[data-fill="item"]')?.textContent ?? '']);
+  await F(() => window.atlas.fill.answer('LUX')); await wait(250);
+  const clue = await F(() => document.querySelector('[data-fill="clues"]')?.textContent ?? '');
+  await F(() => window.atlas.fill.answer('JPN')); await wait(300);
+  check(i.cur?.id === 'JPN' && ask[0] === 'Where is this tale from?' && /Momotar/.test(ask[1]) && /Oldest record: \d/.test(clue), `Where is it from?: "${ask[0]}" ${ask[1]}; after a miss: ${clue}`);
+  await F(() => window.atlas.fill.stop());
+  check(!errors.length, `no page errors in Fairy and folk tales${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+  for (const [lg, i, w] of [['es', 1, [/Cuentos de hadas y populares/, /El viaje del cuento/i, /En otras versiones/i]], ['de', 4, [/Märchen und Volkserzählungen/, /Die Reise des Märchens/i, /In anderen Fassungen/i]]]) {
+    const x = await open({ ...devices['Pixel 7'] }, `#p=globe&l=tales,political&c=2,48,3&lang=${lg}`);
+    await x.page.waitForFunction(() => window.atlas.app.instance('tales')?.ready, null, { timeout: 30000 }).catch(() => {});
+    await x.page.evaluate(() => window.atlas.app.emit('open-tale', 'cinderella')); await x.page.waitForTimeout(2500);
+    const t = await x.page.evaluate(() => (document.querySelector('.country-card:not([hidden])')?.innerText ?? '').replace(/\s+/g, ' '));
+    check(t.includes(cin.n[i]) && w.every((r) => r.test(t)) && !x.errors.length, `${lg}, from a link: ${t.slice(0, 110)}…${x.errors.length ? ` errors: ${x.errors.join(' | ')}` : ''}`);
     await x.ctx.close();
   }
 }

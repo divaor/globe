@@ -4,6 +4,7 @@
 import { L, Lc, lang, nm, tx } from '../app/i18n';
 import { yearText } from '../artguide/data';
 import { CREATURE_KINDS } from '../layers/legends-data';
+import { TALE_KINDS } from '../layers/tales-data';
 import type { WCat, WItem, WLevel, WList } from './where-logic';
 
 export const WCAT_TEXT: Record<WCat, { icon: string; name: () => string }> = {
@@ -17,6 +18,7 @@ export const WCAT_TEXT: Record<WCat, { icon: string; name: () => string }> = {
   dishes: { icon: '🍲', name: () => L('Dishes', 'Platos') },
   legends: { icon: '🐉', name: () => L('Myths and legends', 'Mitos y leyendas') },
   creatures: { icon: '👹', name: () => L('Folk creatures', 'Criaturas del folclore') },
+  tales: { icon: '📖', name: () => L('Fairy and folk tales', 'Cuentos de hadas y populares') },
   mixed: { icon: '🎲', name: () => L('A bit of everything', 'Un poco de todo') },
 };
 export const levelName = (l: WLevel) => (l === 'easy' ? L('Easy', 'Fácil') : L('Hard', 'Difícil'));
@@ -37,6 +39,7 @@ export function wherePrompt(cat: WList): string {
     case 'dishes': return L('Where is this dish from?', '¿De dónde es este plato?');
     case 'legends': return L('Where is this story from?', '¿De dónde es esta historia?');
     case 'creatures': return L('Where is this creature from?', '¿De dónde es esta criatura?');
+    case 'tales': return L('Where is this tale from?', '¿De dónde es este cuento?');
   }
 }
 
@@ -98,6 +101,7 @@ const KIND: Record<WList, Record<string, [string, () => string]>> = {
     sacred: ['🕯️', () => L('A sacred story', 'Una historia sagrada')],
   },
   creatures: Object.fromEntries(CREATURE_KINDS.map((k) => [k.value, [k.icon, () => tx(k.label)]])),
+  tales: Object.fromEntries(TALE_KINDS.map((k) => [k.value, [k.icon, () => tx(k.label)]])),
 };
 const kindOf = (it: WItem) => KIND[it.cat ?? 'art']?.[it.k];
 export const kindIcon = (it: WItem) => it.e ?? kindOf(it)?.[0] ?? WCAT_TEXT[it.cat ?? 'mixed'].icon;
@@ -122,7 +126,7 @@ export function whereClues(it: WItem): string[] {
   if (it.cat === 'people') { const y = lifeYears(it); return y ? [y] : []; }
   // A creature: what it looks like (in English and Spanish, like the app's other notes), or else its oldest record.
   if (it.cat === 'creatures' && it.lo) return [tx(it.lo)];
-  if (it.cat === 'legends' || it.cat === 'creatures') return it.y != null ? [L('Oldest record: {0}', 'Registro más antiguo: {0}', yearText(it.y))] : [];
+  if (it.cat === 'legends' || it.cat === 'creatures' || it.cat === 'tales') return it.y != null ? [L('Oldest record: {0}', 'Registro más antiguo: {0}', yearText(it.y))] : [];
   const out: string[] = [];
   const when = it.y != null && it.cat !== 'breeds' ? yearText(it.y) : '';
   if (it.by) out.push(when ? L('By {0}, {1}', 'De {0}, {1}', it.by, when) : L('By {0}', 'De {0}', it.by));

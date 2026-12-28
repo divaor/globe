@@ -708,6 +708,13 @@ html.mode-time.mode-story .zoombar { bottom: calc(var(--wb-h, 200px) + 96px + va
 .legend-part p { margin: 0; font-size: var(--fs-sm); line-height: 1.5; }
 .legend-part .chip-row { margin-top: 4px; }
 .legend-src { margin: 0; font-size: var(--fs-xs); line-height: 1.4; color: var(--muted); }
+/* A tale's journey (v0.107.0): its written versions, numbered as on the globe. */
+.tale-list { display: flex; flex-direction: column; gap: 6px; margin: 6px 0; }
+.tale-version { display: flex; gap: 8px; align-items: flex-start; width: 100%; padding: 8px; border: 1px solid var(--line); border-radius: var(--r-md); background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.tale-version.on { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.tale-n { flex: none; display: grid; place-items: center; width: 22px; height: 22px; border-radius: var(--r-pill); color: #fff; font-size: var(--fs-xs); font-weight: 800; }
+.tale-v { display: flex; flex-direction: column; gap: 2px; min-width: 0; font-size: var(--fs-sm); line-height: 1.4; }
+.tale-v i { font-size: var(--fs-xs); color: var(--muted); }
 /* A point and its other side (v0.70.0): the point's coordinates in every way of writing them, copied with a tap. */
 .pt-formats { display: flex; flex-direction: column; gap: 2px; margin: 8px 0 2px; }
 .pt-format { display: grid; grid-template-columns: minmax(96px, 0.8fr) 1.4fr auto; gap: 8px; align-items: center; width: 100%; padding: 6px 8px; border: 0; border-radius: var(--r-sm); background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }

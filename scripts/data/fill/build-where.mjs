@@ -223,9 +223,9 @@ const find = (lon, lat) => {
   }
 }
 
-// ---- Myths and legends, and folk creatures: the stories of the map, ranked by hand
-for (const cat of ['legends', 'creatures']) {
-  const L = new Map(J('public/data/legends/legends.json').legends.map((l) => [l.id, l]));
+// ---- Myths and legends, folk creatures, and fairy and folk tales: the stories of the maps, ranked by hand
+for (const cat of ['legends', 'creatures', 'tales']) {
+  const L = new Map((cat === 'tales' ? J('public/data/tales/tales.json').tales : J('public/data/legends/legends.json').legends).map((l) => [l.id, l]));
   const items = [], seen = new Set();
   /** Its first sentences, up to about 100 letters: what the story is about, said once it is answered. */
   const start = (s) => { let t = ''; for (const x of s.split(/(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡"«'\u2018])/)) { if (t && t.length >= 60) break; t += (t ? ' ' : '') + x; } return t; };
@@ -262,6 +262,7 @@ const ABOUT = {
   dishes: 'Dishes, by the country they come from; chosen and written by hand',
   legends: 'Myths and legends, by the country whose people tell them; stories of the Myths and legends map (public/data/legends), chosen and ranked by hand; al: other countries that tell the story too',
   creatures: 'Folk creatures, by the country whose people tell of them; from the Folk creatures map (public/data/legends), chosen and ranked by hand; lo: what each looks like; al: other countries that tell of it too',
+  tales: 'Fairy and folk tales, by the country whose telling made each known; from the Fairy and folk tales map (public/data/tales), chosen and ranked by hand; al: other countries where it is at home too',
 };
 let stale = 0;
 const lines = [];
