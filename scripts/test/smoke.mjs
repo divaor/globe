@@ -12832,6 +12832,96 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   }
 }
 
+// 110. Languages through time (v0.108.0), on a phone. Explore → Languages through time opens over Europe; the date moves the
+// map, the languages heard, the moment told and a place's box: what was spoken at home, at court and in writing, who lived
+// there and the words heard. The three views; a word on the map instead of the names; a moment to visit; the play button; a
+// language's page, its ages and its table of words. The filter alone and its card, which follows the year; a year before the
+// map starts; the search; links; in Spanish and in German.
+{
+  const { page, ctx, errors } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=20,25,1.2&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const info = () => F(() => JSON.parse(JSON.stringify(window.atlas.tongues.info)));
+  const text = (sel) => F((sel) => (document.querySelector(sel)?.innerText ?? '').replace(/\s+/g, ' ').trim(), sel);
+  const click = (sel) => F((sel) => document.querySelector(sel)?.click(), sel);
+  const when = async (y) => { await F((y) => window.atlas.app.setWhen(y), y); await wait(350); };
+  const legend = () => F(() => { const i = window.atlas.app.instance('tongues'), l = i.def.legend(i); return `${l.title} ${(l.items ?? []).map((x) => x.label).join(', ')} ${l.note ?? ''}`; });
+  const tap = (at) => F((at) => { const p = window.atlas.app.renderer.view.project(at[0], at[1]); window.atlas.app.emit('tap', p[0], p[1]); }, at);
+  const fly = async (at, zoom) => { await F(([at, zoom]) => window.atlas.app.renderer.view.flyTo({ lon: at[0], lat: at[1], zoom }, 1), [at, zoom]); await wait(500); };
+  const find = async (text) => {
+    await F(() => { if (!window.atlas.shell.search.isOpen) window.atlas.shell.search.open(); });
+    await page.waitForFunction(() => { const s = window.atlas.shell.search; return s.places && s.loading.size === 0; }, null, { timeout: 60000 }).catch(() => {});
+    await page.fill('.search-field', text); await wait(400);
+    return F(() => [...document.querySelectorAll('.search-results .search-item')].map((b) => b.innerText.replace(/\s+/g, ' ').trim()).filter(Boolean));
+  };
+
+  await F(() => window.atlas.tongues.open());
+  await page.waitForFunction(() => document.querySelector('[data-tng="heard"] [data-lang]'), null, { timeout: 30000 }).catch(() => {});
+  await wait(1800);
+  const v0 = await F(() => { const v = window.atlas.app.renderer.view; return [v.center(), v.zoom]; }), i0 = await info();
+  check(i0.open && i0.year === 1200 && v0[1] > 2.6 && Math.abs(v0[0][0] - 8) < 12 && await F(() => window.atlas.app.isActive('tongues')), `Languages through time opens over Europe in ${i0.year} (${v0[0].map((x) => x.toFixed(0)).join(', ')}, zoom ${v0[1].toFixed(1)})`);
+
+  // Kent in 1150: English at home, French at court, Latin on parchment; then the other dates.
+  await fly([0.7, 51.2], 6); await when(1150); await tap([0.8, 51.2]); await wait(1500);
+  const p1 = await info(), box1 = await text('[data-tng="place"]');
+  check(p1.place && p1.home[0][0] === 'english' && p1.home[0][1] > 85 && p1.court.includes('anglo-norman') && p1.written.includes('latin'), `a tap on Kent in 1150: ${p1.home[0][0]} ${Math.round(p1.home[0][1])}% at home; court ${p1.court}; written ${p1.written}`);
+  check(['At home', 'At court', 'In writing', 'Who lived here', 'What you would have heard: Middle English', 'At home through the ages'].every((w) => box1.toLowerCase().includes(w.toLowerCase())), `its box: ${box1.slice(0, 170)}…`);
+  const seen = {};
+  for (const y of [-300, 300, 700, 1500]) { await when(y); seen[y] = { l: (await info()).home[0][0], who: await text('[data-tng="who"]'), said: (await text('[data-tng="said"]')).slice(0, 60) }; }
+  check(seen[-300].l === 'brittonic' && seen[700].l === 'english' && new Set(Object.values(seen).map((s) => s.who)).size === 4, `the box follows the year: ${Object.entries(seen).map(([y, s]) => `${y} ${s.l} (${s.said})`).join('; ')}`);
+
+  // The map's three views, and one word on the map.
+  await when(1150);
+  const l1 = await legend(); await F(() => window.atlas.app.setOption('tongues', 'view', 'court')); await wait(300); const l2 = await legend();
+  await F(() => window.atlas.app.setOption('tongues', 'view', 'written')); await wait(300); const l3 = await legend();
+  check(new Set([l1, l2, l3]).size === 3, `three maps of 1150: ${[l1, l2, l3].map((x) => x.slice(0, 60)).join(' | ')}`);
+  await F(() => window.atlas.app.setOption('tongues', 'view', 'home')); await wait(200);
+  await click('[data-tng-word="night"]'); await wait(500);
+  check(await F(() => window.atlas.app.instance('tongues').options.word === 'night' && document.querySelector('[data-tng-word="night"]').classList.contains('on')), 'the word "night" is written on the map instead of the names');
+  await click('[data-tng-word=""]'); await wait(200);
+
+  // A moment to visit, and playing the centuries.
+  const n = await F(() => document.querySelectorAll('[data-moment]').length);
+  await click('[data-moment="842"]'); await wait(1900);
+  const m = await info(), told = await text('[data-tng="now"]');
+  check(n >= 20 && m.year === 842 && /842/.test(told), `${n} moments; the one of 842: ${told.slice(0, 110)}…`);
+  await click('[data-tng="play"]'); await wait(1600);
+  const a = await info(); await click('[data-tng="play"]'); await wait(200); const b = await info(); await wait(700); const c = await info();
+  check(a.playing && a.year > 842 && !b.playing && c.year === b.year, `play goes on from 842 (${a.year}) and stops at ${c.year}`);
+
+  // A language's page: its ages, its words in a table, the map with that language alone.
+  await F(() => window.atlas.tongues.open('spanish@1200')); await wait(2300);
+  const s1 = await info(), pg = await text('.tongues'), v1 = await F(() => window.atlas.app.renderer.view.center());
+  check(s1.lang === 'spanish' && s1.year === 1200 && /Old Spanish/.test(pg) && /noche/.test(pg) && await F(() => document.querySelectorAll('[data-tng="table"] thead th').length >= 3) && Math.abs(v1[0] + 4) < 6 && Math.abs(v1[1] - 41) < 8,
+    `Spanish in 1200, over ${v1.map((x) => x.toFixed(0)).join(', ')}: ${pg.slice(0, 130)}…`);
+  const w1 = await text('[data-tng="where"]'); await when(1000); const w2 = await text('[data-tng="where"]');
+  check(w1 !== w2 && /At home in \d+ zones?/i.test(w1), `its places follow the year: ${w1} → ${w2}`);
+  await click('[data-tng="back"]'); await wait(300);
+  await F(() => [...document.querySelectorAll('.tongues .segmented button, .tongues .seg button')].find((x) => /The languages/.test(x.textContent))?.click()); await wait(400);
+  const nl = await F(() => document.querySelectorAll('.tng-lang[data-lang]').length);
+  check(nl > 100, `the list has ${nl} languages`);
+
+  // The filter alone: a tap opens a card that follows the year; land that is not told; a year before the map starts.
+  await F(() => window.atlas.shell.sheet.close()); await wait(600);
+  await F(() => window.atlas.then.set(500)); await fly([-3, 40.3], 5); await tap([-2, 39.85]); await wait(1500);
+  const k1 = await text('.country-card'); await F(() => window.atlas.then.set(1700)); await wait(700); const k2 = await text('.country-card');
+  check(/Spoken Latin 9/.test(k1) && /Spanish 100%/.test(k2), `a card in New Castile in 500 and in 1700: ${k1.slice(0, 80)}… → ${k2.slice(0, 80)}…`);
+  await F(() => window.atlas.then.set(-2000)); await wait(700);
+  const k3 = await legend(); check(/500 BC/.test(k3), `in 2000 BC the map says where it starts: ${k3.slice(0, 120)}`);
+  await F(() => { window.atlas.then.set(null); window.atlas.shell.card.hide(); window.atlas.app.deactivate('tongues'); });
+  const got = []; for (const [q, w] of [['Languages through time', /Languages through time/], ['Old English', /Old English/], ['Occitan', /Occitan/], ['Gothic', /Gothic/]]) got.push([q, (await find(q)).slice(0, 4), w]);
+  check(got.every(([, r, w]) => r.some((x) => w.test(x))), `the search: ${got.map(([q, r]) => `"${q}" → ${r[0]?.slice(0, 60)}`).join('; ')}`);
+  check(!errors.length, `no page errors in Languages through time${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+  for (const [lg, w] of [['es', [/Las lenguas en el tiempo/, /En casa/i, /Inglés medio/, /Quién vivía aquí/i]], ['de', [/Zu Hause/i, /Mittelenglisch/]]]) {
+    const x = await open({ ...devices['Pixel 7'] }, `#p=globe&l=political&c=2,48,3&lang=${lg}&languages=in:${p1.place}@1150`);
+    await x.page.waitForFunction(() => document.querySelector('[data-tng="home"]'), null, { timeout: 30000 }).catch(() => {}); await x.page.waitForTimeout(900);
+    const t = await x.page.evaluate(() => (document.querySelector('.sheet:not([hidden])')?.innerText ?? '').replace(/\s+/g, ' '));
+    check(w.every((r) => r.test(t)) && !x.errors.length, `${lg}, from a link to Kent in 1150: ${t.slice(0, 60)}… ${/(🏠.{0,60})/u.exec(t.slice(60))?.[1] ?? ''}${x.errors.length ? ` errors: ${x.errors.join(' | ')}` : ''}`);
+    await x.ctx.close();
+  }
+}
+
 await browser.close();
 console.log(failures.length ? `\n${failures.length} check(s) failed` : '\nall checks passed');
 process.exit(failures.length ? 1 : 0);

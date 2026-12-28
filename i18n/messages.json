@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 9877,
+ "count": 9954,
  "messages": [
   {
    "en": " (below sea level)",
@@ -332,7 +332,7 @@
    "en": "1066, 500 BC, 21,000 years ago, 66 Ma…",
    "es": "1066, 500 a. C., hace 21 000 años, 66 Ma…",
    "where": [
-    "src/then/machine.ts:766"
+    "src/then/machine.ts:767"
    ]
   },
   {
@@ -1732,6 +1732,13 @@
    ]
   },
   {
+   "en": "A fish",
+   "es": "Un pez",
+   "where": [
+    "src/tongues/layer.ts:255"
+   ]
+  },
+  {
    "en": "A fish back from the dead, a pope who was a woman, an island on every map...: which are real, which are legends, and which are both?",
    "es": "Un pez que volvió de la extinción, una papisa, una isla que estaba en todos los mapas...: ¿qué es real, qué es leyenda y qué es las dos cosas?",
    "where": [
@@ -2495,7 +2502,7 @@
    "en": "A new region to fill in today",
    "es": "Una nueva región para colorear hoy",
    "where": [
-    "src/features.ts:213"
+    "src/features.ts:216"
    ]
   },
   {
@@ -3211,7 +3218,7 @@
    "en": "A state or people of the time",
    "es": "Un estado o pueblo de la época",
    "where": [
-    "src/then/machine.ts:804"
+    "src/then/machine.ts:805"
    ]
   },
   {
@@ -3601,6 +3608,13 @@
    ]
   },
   {
+   "en": "A word, as each place said it",
+   "es": "Una palabra, como la decía cada lugar",
+   "where": [
+    "src/tongues/layer.ts:240"
+   ]
+  },
+  {
    "en": "A workman",
    "es": "Un trabajador",
    "where": [
@@ -3625,7 +3639,7 @@
    "en": "A year from 1900 to {0}",
    "es": "Un año de 1900 a {0}",
    "where": [
-    "src/then/machine.ts:955"
+    "src/then/machine.ts:956"
    ]
   },
   {
@@ -4056,7 +4070,7 @@
    "en": "About today's",
    "es": "Casi como hoy",
    "where": [
-    "src/then/machine.ts:884"
+    "src/then/machine.ts:885"
    ]
   },
   {
@@ -4418,8 +4432,8 @@
    "es": "Complementos",
    "where": [
     "src/addons/panel.ts:69",
-    "src/features.ts:288",
-    "src/features.ts:289",
+    "src/features.ts:291",
+    "src/features.ts:292",
     "src/ui/filters.ts:19"
    ]
   },
@@ -5120,6 +5134,13 @@
    ]
   },
   {
+   "en": "All languages",
+   "es": "Todas las lenguas",
+   "where": [
+    "src/tongues/panel.ts:425"
+   ]
+  },
+  {
    "en": "All night",
    "es": "Toda la noche",
    "where": [
@@ -5144,7 +5165,7 @@
    "en": "All of time since the Big Bang in one year: where today falls",
    "es": "Todo el tiempo desde el Big Bang en un año: dónde cae hoy",
    "where": [
-    "src/features.ts:265"
+    "src/features.ts:268"
    ]
   },
   {
@@ -7176,6 +7197,14 @@
    ]
   },
   {
+   "en": "At court",
+   "es": "En la corte",
+   "where": [
+    "src/tongues/panel.ts:204",
+    "src/tongues/panel.ts:351"
+   ]
+  },
+  {
    "en": "At dawn, people line up at Rio Vermelho, in Salvador, to give flowers, perfume and mirrors to Iemanjá, orisha of the sea.",
    "es": "Al amanecer, la gente hace fila en Rio Vermelho, en Salvador, para ofrecer flores, perfumes y espejos a Yemanyá, orisha del mar.",
    "where": [
@@ -7204,6 +7233,14 @@
    ]
   },
   {
+   "en": "At home",
+   "es": "En casa",
+   "where": [
+    "src/tongues/panel.ts:204",
+    "src/tongues/panel.ts:344"
+   ]
+  },
+  {
    "en": "At home and at the table",
    "es": "En casa y en la mesa",
    "where": [
@@ -7222,6 +7259,13 @@
    "es": "Es propia de",
    "where": [
     "src/layers/packs/legends.ts:85"
+   ]
+  },
+  {
+   "en": "At home through the ages",
+   "es": "En casa a través de los siglos",
+   "where": [
+    "src/tongues/panel.ts:319"
    ]
   },
   {
@@ -7698,7 +7742,7 @@
    "es": "Temperatura media",
    "where": [
     "src/deeptime/deeptime.ts:670",
-    "src/then/machine.ts:899"
+    "src/then/machine.ts:900"
    ]
   },
   {
@@ -7909,10 +7953,10 @@
    "en": "Back to today",
    "es": "Volver a hoy",
    "where": [
-    "src/then/machine.ts:606",
-    "src/then/machine.ts:606",
-    "src/then/machine.ts:657",
-    "src/then/machine.ts:657"
+    "src/then/machine.ts:607",
+    "src/then/machine.ts:607",
+    "src/then/machine.ts:658",
+    "src/then/machine.ts:658"
    ]
   },
   {
@@ -7927,7 +7971,7 @@
    "es": "Volver a {0}",
    "where": [
     "src/guide/guide.ts:346",
-    "src/then/machine.ts:857"
+    "src/then/machine.ts:858"
    ]
   },
   {
@@ -9275,9 +9319,9 @@
    "es": "Fronteras de {0}",
    "where": [
     "src/play/whenguess.ts:164",
-    "src/then/machine.ts:574",
-    "src/then/machine.ts:801",
-    "src/then/machine.ts:839"
+    "src/then/machine.ts:575",
+    "src/then/machine.ts:802",
+    "src/then/machine.ts:840"
    ]
   },
   {
@@ -9667,7 +9711,7 @@
    "en": "Breeds, paintings, books, dishes and more: tap the country each one comes from",
    "es": "Razas, pinturas, libros, platos y más: toca el país de donde viene cada uno",
    "where": [
-    "src/features.ts:148"
+    "src/features.ts:151"
    ]
   },
   {
@@ -10308,8 +10352,8 @@
    "en": "CO₂ in the air",
    "es": "CO₂ en el aire",
    "where": [
-    "src/then/machine.ts:882",
-    "src/then/machine.ts:898"
+    "src/then/machine.ts:883",
+    "src/then/machine.ts:899"
    ]
   },
   {
@@ -10323,7 +10367,7 @@
    "en": "CO₂ {0} ppm",
    "es": "CO₂ {0} ppm",
    "where": [
-    "src/then/machine.ts:909"
+    "src/then/machine.ts:910"
    ]
   },
   {
@@ -12177,7 +12221,7 @@
    "en": "Colour in the world, country by country",
    "es": "Colorea el mundo, país por país",
    "where": [
-    "src/features.ts:147"
+    "src/features.ts:150"
    ]
   },
   {
@@ -12665,7 +12709,7 @@
    "where": [
     "src/play/hop.ts:391",
     "src/play/pin.ts:208",
-    "src/then/machine.ts:975"
+    "src/then/machine.ts:976"
    ]
   },
   {
@@ -13112,8 +13156,8 @@
    "en": "Country of the day",
    "es": "País del día",
    "where": [
-    "src/features.ts:177",
-    "src/features.ts:216",
+    "src/features.ts:180",
+    "src/features.ts:219",
     "src/fill/states.ts:313",
     "src/fill/states.ts:553"
    ]
@@ -13757,8 +13801,8 @@
    "en": "Daily challenge",
    "es": "Reto del día",
    "where": [
-    "src/features.ts:201",
-    "src/features.ts:203",
+    "src/features.ts:204",
+    "src/features.ts:206",
     "src/learn/learn.ts:589",
     "src/learn/learn.ts:612",
     "src/learn/learn.ts:614"
@@ -13989,7 +14033,8 @@
    "where": [
     "src/app/i18n.ts:204",
     "src/religions/panel.ts:228",
-    "src/space/orrery.ts:98"
+    "src/space/orrery.ts:98",
+    "src/tongues/panel.ts:198"
    ]
   },
   {
@@ -14128,6 +14173,13 @@
    "es": "Deslumbrante",
    "where": [
     "src/sky/tonight.ts:71"
+   ]
+  },
+  {
+   "en": "Dead languages",
+   "es": "Lenguas muertas",
+   "where": [
+    "src/tongues/panel.ts:65"
    ]
   },
   {
@@ -14538,6 +14590,13 @@
    "es": "Probable rocío: tapa el telescopio cuando pares y mantén cubiertos el buscador y los oculares.",
    "where": [
     "src/sky/scope-extras.ts:264"
+   ]
+  },
+  {
+   "en": "Dialects",
+   "es": "Dialectos",
+   "where": [
+    "src/tongues/panel.ts:65"
    ]
   },
   {
@@ -15123,7 +15182,7 @@
    "en": "Drag back in time, or step through the important dates",
    "es": "Arrastra hacia el pasado o recorre las fechas importantes",
    "where": [
-    "src/then/machine.ts:832"
+    "src/then/machine.ts:833"
    ]
   },
   {
@@ -15285,7 +15344,7 @@
    "en": "Dry land, under the sea today ({0} m deep)",
    "es": "Tierra firme, hoy bajo el mar ({0} m de profundidad)",
    "where": [
-    "src/then/machine.ts:584"
+    "src/then/machine.ts:585"
    ]
   },
   {
@@ -15489,6 +15548,13 @@
    ]
   },
   {
+   "en": "Each language",
+   "es": "Cada lengua",
+   "where": [
+    "src/tongues/layer.ts:235"
+   ]
+  },
+  {
    "en": "Each page tells how a religion began, what it teaches, its sacred books and who wrote them, its people, its branches, and how it grew on the map.",
    "es": "Cada página cuenta cómo empezó una religión, qué enseña, sus libros sagrados y quién los escribió, sus personas, sus ramas y cómo creció en el mapa.",
    "where": [
@@ -15599,15 +15665,16 @@
    "where": [
     "src/guide/guide.ts:264",
     "src/guide/guide.ts:491",
-    "src/religions/panel.ts:250"
+    "src/religions/panel.ts:250",
+    "src/tongues/panel.ts:201"
    ]
   },
   {
    "en": "Earlier stop",
    "es": "Parada anterior",
    "where": [
-    "src/then/machine.ts:639",
-    "src/then/machine.ts:639"
+    "src/then/machine.ts:640",
+    "src/then/machine.ts:640"
    ]
   },
   {
@@ -16096,7 +16163,7 @@
    "en": "Eight questions, the same for everyone today",
    "es": "Ocho preguntas, las mismas para todos hoy",
    "where": [
-    "src/features.ts:203",
+    "src/features.ts:206",
     "src/learn/learn.ts:592",
     "src/learn/learn.ts:613"
    ]
@@ -16625,6 +16692,13 @@
    ]
   },
   {
+   "en": "Estimates by zone. Languages never had sharp borders. Tap a place for its history.",
+   "es": "Estimaciones por zona. Las lenguas nunca tuvieron fronteras nítidas. Toca un lugar para ver su historia.",
+   "where": [
+    "src/tongues/layer.ts:208"
+   ]
+  },
+  {
    "en": "Estimates from: {0}",
    "es": "Estimaciones de: {0}",
    "where": [
@@ -17136,6 +17210,13 @@
    ]
   },
   {
+   "en": "Explore its languages",
+   "es": "Explorar sus lenguas",
+   "where": [
+    "src/tongues/panel.ts:402"
+   ]
+  },
+  {
    "en": "Explore the Moon",
    "es": "Explorar la Luna",
    "where": [
@@ -17346,6 +17427,13 @@
    "where": [
     "src/layers/packs/geology.ts:221",
     "src/layers/packs/regional.ts:172"
+   ]
+  },
+  {
+   "en": "Family of languages",
+   "es": "Familia de lenguas",
+   "where": [
+    "src/tongues/layer.ts:236"
    ]
   },
   {
@@ -17835,7 +17923,7 @@
    "es": "Llena el mapa",
    "where": [
     "src/addons/panel.ts:223",
-    "src/features.ts:147",
+    "src/features.ts:150",
     "src/fill/fill.ts:143",
     "src/fill/fill.ts:833",
     "src/fill/fill.ts:1022"
@@ -17856,7 +17944,7 @@
    "en": "Fill the map: the region of the day",
    "es": "Llena el mapa: la región del día",
    "where": [
-    "src/features.ts:213"
+    "src/features.ts:216"
    ]
   },
   {
@@ -17885,7 +17973,7 @@
    "en": "Fill the states: the country of the day",
    "es": "Llena los estados: el país del día",
    "where": [
-    "src/features.ts:218"
+    "src/features.ts:221"
    ]
   },
   {
@@ -18093,6 +18181,13 @@
    "es": "Terminado en {0}",
    "where": [
     "src/fill/where-text.ts:133"
+   ]
+  },
+  {
+   "en": "Fire",
+   "es": "Fuego",
+   "where": [
+    "src/tongues/layer.ts:253"
    ]
   },
   {
@@ -18968,7 +19063,7 @@
    "en": "Forget my year",
    "es": "Olvidar mi año",
    "where": [
-    "src/then/machine.ts:980"
+    "src/then/machine.ts:981"
    ]
   },
   {
@@ -20728,6 +20823,13 @@
    ]
   },
   {
+   "en": "Good",
+   "es": "Bueno",
+   "where": [
+    "src/tongues/layer.ts:255"
+   ]
+  },
+  {
    "en": "Good day to you",
    "es": "Buenos días",
    "where": [
@@ -21482,6 +21584,13 @@
    ]
   },
   {
+   "en": "Hand",
+   "es": "Mano",
+   "where": [
+    "src/tongues/layer.ts:254"
+   ]
+  },
+  {
    "en": "Handball",
    "es": "Handball",
    "where": [
@@ -21547,6 +21656,13 @@
    "es": "Casi sin cambios",
    "where": [
     "src/seasons/layer.ts:220"
+   ]
+  },
+  {
+   "en": "Hardly anyone",
+   "es": "Casi nadie",
+   "where": [
+    "src/tongues/layer.ts:193"
    ]
   },
   {
@@ -21694,6 +21810,13 @@
    "es": "Montones de lana",
    "where": [
     "src/city3d/quiz.ts:26"
+   ]
+  },
+  {
+   "en": "Heart",
+   "es": "Corazón",
+   "where": [
+    "src/tongues/layer.ts:254"
    ]
   },
   {
@@ -21967,8 +22090,8 @@
    "en": "Hide the bar (the date stays)",
    "es": "Ocultar la barra (la fecha se mantiene)",
    "where": [
-    "src/then/machine.ts:655",
-    "src/then/machine.ts:655"
+    "src/then/machine.ts:656",
+    "src/then/machine.ts:656"
    ]
   },
   {
@@ -22244,6 +22367,13 @@
    "es": "¡Maestro de la historia! 🏆",
    "where": [
     "src/learn/learn.ts:2412"
+   ]
+  },
+  {
+   "en": "History of languages",
+   "es": "Historia de las lenguas",
+   "where": [
+    "src/tongues/panel.ts:65"
    ]
   },
   {
@@ -22605,7 +22735,8 @@
    "en": "House",
    "es": "Casa",
    "where": [
-    "src/fill/where-text.ts:87"
+    "src/fill/where-text.ts:87",
+    "src/tongues/layer.ts:255"
    ]
   },
   {
@@ -22815,6 +22946,13 @@
    ]
   },
   {
+   "en": "How it sounded: {0}",
+   "es": "Cómo sonaba: {0}",
+   "where": [
+    "src/tongues/panel.ts:444"
+   ]
+  },
+  {
    "en": "How it travelled",
    "es": "Cómo viajó",
    "where": [
@@ -23002,6 +23140,13 @@
    "es": "¿Qué tan seguros estamos?",
    "where": [
     "src/city3d/viewer.ts:434"
+   ]
+  },
+  {
+   "en": "How sure is this map?",
+   "es": "¿Qué tan seguro es este mapa?",
+   "where": [
+    "src/tongues/panel.ts:247"
    ]
   },
   {
@@ -23477,15 +23622,15 @@
    "en": "Ice sheet",
    "es": "Capa de hielo",
    "where": [
-    "src/then/machine.ts:806",
-    "src/then/machine.ts:812"
+    "src/then/machine.ts:807",
+    "src/then/machine.ts:813"
    ]
   },
   {
    "en": "Ice sheets",
    "es": "Capas de hielo",
    "where": [
-    "src/then/machine.ts:885"
+    "src/then/machine.ts:886"
    ]
   },
   {
@@ -24939,6 +25084,14 @@
    ]
   },
   {
+   "en": "In writing",
+   "es": "Por escrito",
+   "where": [
+    "src/tongues/panel.ts:204",
+    "src/tongues/panel.ts:351"
+   ]
+  },
+  {
    "en": "In years of unusual rain, the Atacama, the driest desert on Earth, bursts into fuchsia, purple and yellow flowers.",
    "es": "En años de lluvias poco comunes, el Atacama, el desierto más seco de la Tierra, se cubre de flores fucsias, moradas y amarillas.",
    "where": [
@@ -25616,7 +25769,9 @@
    "where": [
     "src/customs/panel.ts:104",
     "src/customs/panel.ts:213",
-    "src/religions/panel.ts:97"
+    "src/religions/panel.ts:97",
+    "src/tongues/panel.ts:111",
+    "src/tongues/panel.ts:336"
    ]
   },
   {
@@ -26062,6 +26217,13 @@
    ]
   },
   {
+   "en": "Its forms on this map",
+   "es": "Sus formas en este mapa",
+   "where": [
+    "src/tongues/panel.ts:452"
+   ]
+  },
+  {
    "en": "Its height through the night",
    "es": "Su altura durante la noche",
    "where": [
@@ -26260,6 +26422,13 @@
    "es": "Sus muros miden hasta un metro de grosor",
    "where": [
     "src/city3d/ostia-quiz.ts:33"
+   ]
+  },
+  {
+   "en": "Its whole history, step by step",
+   "es": "Toda su historia, paso a paso",
+   "where": [
+    "src/tongues/panel.ts:375"
    ]
   },
   {
@@ -27263,7 +27432,7 @@
    "en": "Land",
    "es": "Tierra",
    "where": [
-    "src/then/machine.ts:813"
+    "src/then/machine.ts:814"
    ]
   },
   {
@@ -27348,7 +27517,7 @@
    "en": "Lands of other humans",
    "es": "Tierras de otros humanos",
    "where": [
-    "src/then/machine.ts:814"
+    "src/then/machine.ts:815"
    ]
   },
   {
@@ -27416,10 +27585,24 @@
    ]
   },
   {
+   "en": "Languages at this date",
+   "es": "Lenguas en esta fecha",
+   "where": [
+    "src/tongues/panel.ts:232"
+   ]
+  },
+  {
    "en": "Languages by region, not by country: Catalan, Basque, Cantonese, Maya, Quechua, Kurdish, Tamil, Javanese and many more, where they are spoken.",
    "es": "Lenguas por región, no por país: catalán, euskera, cantonés, maya, quechua, kurdo, tamil, javanés y muchas más, donde se hablan.",
    "where": [
     "src/layers/packs/regional.ts:188"
+   ]
+  },
+  {
+   "en": "Languages never had sharp borders: one village understood the next, all the way from Lisbon to Naples. The zones are made of today’s provinces, cut where a well-known language line ran.",
+   "es": "Las lenguas nunca tuvieron fronteras nítidas: un pueblo entendía al siguiente, desde Lisboa hasta Nápoles. Las zonas están hechas de las provincias de hoy, cortadas donde pasaba una línea lingüística conocida.",
+   "where": [
+    "src/tongues/panel.ts:249"
    ]
   },
   {
@@ -27434,6 +27617,24 @@
    "es": "Lenguas que renacen",
    "where": [
     "src/learn/tours.ts:631"
+   ]
+  },
+  {
+   "en": "Languages through time",
+   "es": "Las lenguas en el tiempo",
+   "where": [
+    "src/tongues/layer.ts:185",
+    "src/tongues/layer.ts:223",
+    "src/tongues/panel.ts:56",
+    "src/tongues/panel.ts:60",
+    "src/tongues/panel.ts:64"
+   ]
+  },
+  {
+   "en": "Languages, {0}",
+   "es": "Lenguas, {0}",
+   "where": [
+    "src/tongues/panel.ts:401"
    ]
   },
   {
@@ -27571,15 +27772,16 @@
    "where": [
     "src/guide/guide.ts:264",
     "src/guide/guide.ts:491",
-    "src/religions/panel.ts:250"
+    "src/religions/panel.ts:250",
+    "src/tongues/panel.ts:201"
    ]
   },
   {
    "en": "Later stop",
    "es": "Parada siguiente",
    "where": [
-    "src/then/machine.ts:640",
-    "src/then/machine.ts:640"
+    "src/then/machine.ts:641",
+    "src/then/machine.ts:641"
    ]
   },
   {
@@ -27878,7 +28080,7 @@
    "en": "Legacy of the day",
    "es": "Legado del día",
    "where": [
-    "src/features.ts:273"
+    "src/features.ts:276"
    ]
   },
   {
@@ -27957,7 +28159,7 @@
    "en": "Length of a day",
    "es": "Duración de un día",
    "where": [
-    "src/then/machine.ts:901"
+    "src/then/machine.ts:902"
    ]
   },
   {
@@ -29993,8 +30195,8 @@
    "en": "Map games",
    "es": "Juegos en el mapa",
    "where": [
-    "src/features.ts:226",
-    "src/features.ts:228",
+    "src/features.ts:229",
+    "src/features.ts:231",
     "src/learn/progress.ts:379",
     "src/play/hop.ts:88",
     "src/play/menu.ts:86"
@@ -30334,8 +30536,8 @@
    "es": "Domina el mundo",
    "where": [
     "src/addons/panel.ts:224",
-    "src/features.ts:163",
     "src/features.ts:166",
+    "src/features.ts:169",
     "src/fill/fill.ts:920",
     "src/learn/learn.ts:600"
    ]
@@ -31118,6 +31320,13 @@
    ]
   },
   {
+   "en": "Milk",
+   "es": "Leche",
+   "where": [
+    "src/tongues/layer.ts:254"
+   ]
+  },
+  {
    "en": "Milk or beef, fine wool or long wool, eggs or the table: which kind is each cattle, sheep or chicken breed?",
    "es": "Leche o carne, lana fina o lana larga, huevos o carne: ¿de qué tipo es cada raza de vaca, oveja o gallina?",
    "where": [
@@ -31312,6 +31521,13 @@
    "es": "Molibdeno",
    "where": [
     "src/geology/data.ts:221"
+   ]
+  },
+  {
+   "en": "Moments to visit",
+   "es": "Momentos para visitar",
+   "where": [
+    "src/tongues/panel.ts:233"
    ]
   },
   {
@@ -31787,6 +32003,13 @@
    "es": "Mosul",
    "where": [
     "src/learn/tours.ts:881"
+   ]
+  },
+  {
+   "en": "Mother",
+   "es": "Madre",
+   "where": [
+    "src/tongues/layer.ts:253"
    ]
   },
   {
@@ -32398,6 +32621,13 @@
    ]
   },
   {
+   "en": "Names of the countries and kingdoms too",
+   "es": "También los nombres de los países y reinos",
+   "where": [
+    "src/tongues/layer.ts:242"
+   ]
+  },
+  {
    "en": "Names on the cut",
    "es": "Nombres en el corte",
    "where": [
@@ -32408,6 +32638,7 @@
    "en": "Names on the map",
    "es": "Nombres en el mapa",
    "where": [
+    "src/tongues/layer.ts:238",
     "src/ui/playlists.ts:265"
    ]
   },
@@ -33113,7 +33344,7 @@
    "en": "New achievement",
    "es": "Nuevo logro",
    "where": [
-    "src/features.ts:287"
+    "src/features.ts:290"
    ]
   },
   {
@@ -33305,7 +33536,8 @@
    "en": "Night",
    "es": "Noche",
    "where": [
-    "src/sky/tonight.ts:538"
+    "src/sky/tonight.ts:538",
+    "src/tongues/layer.ts:253"
    ]
   },
   {
@@ -33544,6 +33776,13 @@
    ]
   },
   {
+   "en": "No court we know of",
+   "es": "Sin corte conocida",
+   "where": [
+    "src/tongues/layer.ts:203"
+   ]
+  },
+  {
    "en": "No darker skies on land within 150 km by this estimate.",
    "es": "Según esta estimación, no hay cielos más oscuros en tierra a menos de 150 km.",
    "where": [
@@ -33668,7 +33907,14 @@
    "en": "No one knows where the land was this long ago",
    "es": "Nadie sabe dónde estaba la tierra hace tanto tiempo",
    "where": [
-    "src/then/machine.ts:565"
+    "src/then/machine.ts:566"
+   ]
+  },
+  {
+   "en": "No one went to bed speaking Latin and woke up speaking Spanish. The map changes the name around 750, but people only noticed that their speech and the Latin of the books had become two languages between about 800 and 1200.",
+   "es": "Nadie se acostó hablando latín y se despertó hablando español. El mapa cambia el nombre hacia 750, pero la gente solo notó que su habla y el latín de los libros ya eran dos lenguas entre 800 y 1200, más o menos.",
+   "where": [
+    "src/tongues/panel.ts:250"
    ]
   },
   {
@@ -33804,7 +34050,7 @@
    "en": "No state or people on the map",
    "es": "Sin estado ni pueblo en el mapa",
    "where": [
-    "src/then/machine.ts:805"
+    "src/then/machine.ts:806"
    ]
   },
   {
@@ -33843,6 +34089,13 @@
    ]
   },
   {
+   "en": "No words of it are left that we can show.",
+   "es": "No quedan palabras suyas que podamos mostrar.",
+   "where": [
+    "src/tongues/panel.ts:444"
+   ]
+  },
+  {
    "en": "No world body with member nations",
    "es": "Sin un organismo mundial con países miembros",
    "where": [
@@ -33854,6 +34107,13 @@
    "es": "Ya nadie",
    "where": [
     "src/religions/page.ts:184"
+   ]
+  },
+  {
+   "en": "Nobody asked people what they spoke at home before about 1850. For earlier dates the shares are estimates made for Mundora from what historians of the languages conclude, out of place names, inscriptions, laws and letters. They give the shape of the story, not exact counts.",
+   "es": "Nadie preguntaba a la gente qué hablaba en casa antes de 1850, más o menos. Para fechas anteriores, las partes son estimaciones hechas para Mundora a partir de lo que concluyen los historiadores de las lenguas, con nombres de lugares, inscripciones, leyes y cartas. Dan la forma de la historia, no cifras exactas.",
+   "where": [
+    "src/tongues/panel.ts:248"
    ]
   },
   {
@@ -33923,14 +34183,16 @@
    "en": "Nobody lived here yet, as far as is known.",
    "es": "Que se sepa, aquí todavía no vivía nadie.",
    "where": [
-    "src/religions/panel.ts:350"
+    "src/religions/panel.ts:350",
+    "src/tongues/panel.ts:341"
    ]
   },
   {
    "en": "Nobody lived there yet",
    "es": "Todavía no vivía nadie",
    "where": [
-    "src/religions/layer.ts:192"
+    "src/religions/layer.ts:192",
+    "src/tongues/layer.ts:204"
    ]
   },
   {
@@ -34470,6 +34732,13 @@
    ]
   },
   {
+   "en": "Not found in any text: worked out by linguists.",
+   "es": "No aparecen en ningún texto: las dedujeron los lingüistas.",
+   "where": [
+    "src/tongues/panel.ts:362"
+   ]
+  },
+  {
    "en": "Not founded yet: it began {0}",
    "es": "Aún no fundada: comenzó {0}",
    "where": [
@@ -34567,6 +34836,13 @@
    "es": "Ahora no",
    "where": [
     "src/today/reminders.ts:299"
+   ]
+  },
+  {
+   "en": "Not on this map yet",
+   "es": "Todavía no está en este mapa",
+   "where": [
+    "src/tongues/layer.ts:205"
    ]
   },
   {
@@ -34835,6 +35111,20 @@
    ]
   },
   {
+   "en": "Nothing that we know of",
+   "es": "Nada, que se sepa",
+   "where": [
+    "src/tongues/panel.ts:342"
+   ]
+  },
+  {
+   "en": "Nothing that we know of.",
+   "es": "Nada, que se sepa.",
+   "where": [
+    "src/tongues/panel.ts:285"
+   ]
+  },
+  {
    "en": "Nothing this far back: the oldest is from {0}. Move the date forward to see it.",
    "es": "Nada de una fecha tan lejana: lo más antiguo es de {0}. Adelanta la fecha para verlo.",
    "where": [
@@ -34860,6 +35150,13 @@
    "es": "Nada con ese nombre.",
    "where": [
     "src/sky/scope-views.ts:146"
+   ]
+  },
+  {
+   "en": "Nothing written that we know of",
+   "es": "Nada escrito, que se sepa",
+   "where": [
+    "src/tongues/layer.ts:203"
    ]
   },
   {
@@ -35915,7 +36212,7 @@
    "es": "Tal día como hoy",
    "where": [
     "src/addons/learn.ts:140",
-    "src/features.ts:194",
+    "src/features.ts:197",
     "src/learn/learn.ts:374",
     "src/learn/learn.ts:3241"
    ]
@@ -36044,6 +36341,13 @@
    "es": "Es de un destacamento de Roma, que venía por cuatro meses. De día hacían ejercicios y descansaban; de noche recorrían las calles en busca de incendios.",
    "where": [
     "src/city3d/ostia-cards.ts:44"
+   ]
+  },
+  {
+   "en": "One of several",
+   "es": "Una de varias",
+   "where": [
+    "src/tongues/layer.ts:191"
    ]
   },
   {
@@ -36443,7 +36747,7 @@
    "en": "Open Deep time here",
    "es": "Abrir el tiempo profundo aquí",
    "where": [
-    "src/then/machine.ts:932"
+    "src/then/machine.ts:933"
    ]
   },
   {
@@ -36681,6 +36985,13 @@
    ]
   },
   {
+   "en": "Other languages",
+   "es": "Otras lenguas",
+   "where": [
+    "src/tongues/panel.ts:371"
+   ]
+  },
+  {
    "en": "Other name",
    "es": "Otro nombre",
    "where": [
@@ -36708,7 +37019,7 @@
    "en": "Other religions",
    "es": "Otras religiones",
    "where": [
-    "src/religions/chart.ts:67",
+    "src/religions/chart.ts:17",
     "src/religions/names.ts:40"
    ]
   },
@@ -37108,7 +37419,7 @@
    "en": "Oxygen in the air",
    "es": "Oxígeno en el aire",
    "where": [
-    "src/then/machine.ts:897"
+    "src/then/machine.ts:898"
    ]
   },
   {
@@ -37745,7 +38056,7 @@
     "src/guide/guide.ts:50",
     "src/layers/packs/heritage.ts:554",
     "src/then/lifepast.ts:275",
-    "src/then/machine.ts:967"
+    "src/then/machine.ts:968"
    ]
   },
   {
@@ -37780,7 +38091,7 @@
    "en": "People in the world",
    "es": "Personas en el mundo",
    "where": [
-    "src/then/machine.ts:881"
+    "src/then/machine.ts:882"
    ]
   },
   {
@@ -38873,8 +39184,8 @@
    "en": "Play through the stops",
    "es": "Recorrer las paradas",
    "where": [
-    "src/then/machine.ts:641",
-    "src/then/machine.ts:856"
+    "src/then/machine.ts:642",
+    "src/then/machine.ts:857"
    ]
   },
   {
@@ -39083,7 +39394,7 @@
    "en": "Pole star",
    "es": "Estrella polar",
    "where": [
-    "src/then/machine.ts:892"
+    "src/then/machine.ts:893"
    ]
   },
   {
@@ -39596,9 +39907,9 @@
    "en": "Put it on the map",
    "es": "Ponlo en el mapa",
    "where": [
-    "src/features.ts:149",
-    "src/features.ts:182",
-    "src/features.ts:221",
+    "src/features.ts:152",
+    "src/features.ts:185",
+    "src/features.ts:224",
     "src/onmap/onmap.ts:82",
     "src/onmap/onmap.ts:382"
    ]
@@ -39615,7 +39926,7 @@
    "en": "Put it on the map: today",
    "es": "Ponlo en el mapa: hoy",
    "where": [
-    "src/features.ts:223",
+    "src/features.ts:226",
     "src/onmap/onmap.ts:649"
    ]
   },
@@ -40278,8 +40589,8 @@
    "en": "Region of the day",
    "es": "Región del día",
    "where": [
-    "src/features.ts:171",
-    "src/features.ts:211",
+    "src/features.ts:174",
+    "src/features.ts:214",
     "src/fill/fill.ts:539",
     "src/fill/fill.ts:1005"
    ]
@@ -40476,42 +40787,42 @@
    "en": "Remind me of Put it on the map’s puzzle",
    "es": "Recuérdame el reto de Ponlo en el mapa",
    "where": [
-    "src/features.ts:222"
+    "src/features.ts:225"
    ]
   },
   {
    "en": "Remind me of the Daily challenge",
    "es": "Recuérdame el Reto del día",
    "where": [
-    "src/features.ts:202"
+    "src/features.ts:205"
    ]
   },
   {
    "en": "Remind me of the country of the day",
    "es": "Recuérdame el país del día",
    "where": [
-    "src/features.ts:217"
+    "src/features.ts:220"
    ]
   },
   {
    "en": "Remind me of the map games’ puzzles",
    "es": "Recuérdame los retos de los juegos en el mapa",
    "where": [
-    "src/features.ts:227"
+    "src/features.ts:230"
    ]
   },
   {
    "en": "Remind me of the region of the day",
    "es": "Recuérdame la región del día",
    "where": [
-    "src/features.ts:212"
+    "src/features.ts:215"
    ]
   },
   {
    "en": "Remind me to practise {0}",
    "es": "Recuérdame practicar {0}",
    "where": [
-    "src/features.ts:207"
+    "src/features.ts:210"
    ]
   },
   {
@@ -40527,7 +40838,7 @@
    "en": "Reminders",
    "es": "Recordatorios",
    "where": [
-    "src/features.ts:199",
+    "src/features.ts:202",
     "src/today/reminders.ts:375"
    ]
   },
@@ -42255,16 +42566,16 @@
    "es": "Mar",
    "where": [
     "src/search/places.ts:25",
-    "src/then/machine.ts:565",
-    "src/then/machine.ts:585",
-    "src/then/machine.ts:590"
+    "src/then/machine.ts:566",
+    "src/then/machine.ts:586",
+    "src/then/machine.ts:591"
    ]
   },
   {
    "en": "Sea as today",
    "es": "Mar como hoy",
    "where": [
-    "src/then/machine.ts:841"
+    "src/then/machine.ts:842"
    ]
   },
   {
@@ -42316,15 +42627,15 @@
    "where": [
     "src/deeptime/deeptime.ts:677",
     "src/layers/packs/ocean.ts:167",
-    "src/then/machine.ts:587"
+    "src/then/machine.ts:588"
    ]
   },
   {
    "en": "Sea level against today",
    "es": "Nivel del mar respecto de hoy",
    "where": [
-    "src/then/machine.ts:884",
-    "src/then/machine.ts:900"
+    "src/then/machine.ts:885",
+    "src/then/machine.ts:901"
    ]
   },
   {
@@ -42389,14 +42700,14 @@
    "en": "Sea {0} m higher",
    "es": "Mar {0} m más alto",
    "where": [
-    "src/then/machine.ts:841"
+    "src/then/machine.ts:842"
    ]
   },
   {
    "en": "Sea {0} m lower",
    "es": "Mar {0} m más bajo",
    "where": [
-    "src/then/machine.ts:841"
+    "src/then/machine.ts:842"
    ]
   },
   {
@@ -42629,7 +42940,7 @@
    "en": "See it",
    "es": "Verlo",
    "where": [
-    "src/then/machine.ts:952"
+    "src/then/machine.ts:953"
    ]
   },
   {
@@ -42671,7 +42982,8 @@
     "src/addons/cards.ts:67",
     "src/customs/me.ts:93",
     "src/customs/panel.ts:254",
-    "src/learn/learn.ts:2755"
+    "src/learn/learn.ts:2755",
+    "src/tongues/panel.ts:272"
    ]
   },
   {
@@ -42962,7 +43274,7 @@
    "en": "Set a date on the bar to see the world then.",
    "es": "Elige una fecha en la barra para ver el mundo de entonces.",
    "where": [
-    "src/then/machine.ts:912"
+    "src/then/machine.ts:913"
    ]
   },
   {
@@ -43563,7 +43875,8 @@
    "en": "Show all languages",
    "es": "Mostrar todas las lenguas",
    "where": [
-    "src/layers/packs/regional.ts:274"
+    "src/layers/packs/regional.ts:274",
+    "src/tongues/layer.ts:194"
    ]
   },
   {
@@ -43677,6 +43990,13 @@
    "es": "Mostrar los cuadros por segundo (qué tan rápido se dibuja el mapa)",
    "where": [
     "src/ui/settings.ts:88"
+   ]
+  },
+  {
+   "en": "Show the languages’ names, or one word as each place said it.",
+   "es": "Muestra los nombres de las lenguas o una palabra como la decía cada lugar.",
+   "where": [
+    "src/tongues/panel.ts:231"
    ]
   },
   {
@@ -44021,14 +44341,14 @@
    "en": "Since then:",
    "es": "Desde entonces:",
    "where": [
-    "src/then/machine.ts:916"
+    "src/then/machine.ts:917"
    ]
   },
   {
    "en": "Since you were born:",
    "es": "Desde que naciste:",
    "where": [
-    "src/then/machine.ts:916"
+    "src/then/machine.ts:917"
    ]
   },
   {
@@ -44113,21 +44433,21 @@
    "en": "Six places in {0} to put on the map",
    "es": "Seis lugares de {0} para poner en el mapa",
    "where": [
-    "src/features.ts:223"
+    "src/features.ts:226"
    ]
   },
   {
    "en": "Six places of a country to put on the map, Wordle style",
    "es": "Seis lugares de un país para poner en el mapa, al estilo Wordle",
    "where": [
-    "src/features.ts:149"
+    "src/features.ts:152"
    ]
   },
   {
    "en": "Six places to put on the map",
    "es": "Seis lugares para poner en el mapa",
    "where": [
-    "src/features.ts:223"
+    "src/features.ts:226"
    ]
   },
   {
@@ -44738,7 +45058,7 @@
    "en": "Something from the past that we still use today",
    "es": "Algo del pasado que todavía usamos hoy",
    "where": [
-    "src/features.ts:273"
+    "src/features.ts:276"
    ]
   },
   {
@@ -44882,7 +45202,7 @@
    "en": "Sources: Our World in Data (HYDE, Gapminder, UN), NOAA ice cores and Mauna Loa, HadCRUT5, Kaufman et al. 2020, Spratt and Lisiecki 2016.",
    "es": "Fuentes: Our World in Data (HYDE, Gapminder, ONU), núcleos de hielo y Mauna Loa de la NOAA, HadCRUT5, Kaufman et al. 2020, Spratt y Lisiecki 2016.",
    "where": [
-    "src/then/machine.ts:939"
+    "src/then/machine.ts:940"
    ]
   },
   {
@@ -45228,6 +45548,41 @@
    "es": "Separa 10 estrellas dobles",
    "where": [
     "src/learn/progress.ts:161"
+   ]
+  },
+  {
+   "en": "Spoken at court",
+   "es": "Hablado en la corte",
+   "where": [
+    "src/tongues/layer.ts:231"
+   ]
+  },
+  {
+   "en": "Spoken at court, {0}",
+   "es": "Hablado en la corte, {0}",
+   "where": [
+    "src/tongues/layer.ts:182"
+   ]
+  },
+  {
+   "en": "Spoken at home",
+   "es": "Hablado en casa",
+   "where": [
+    "src/tongues/layer.ts:230"
+   ]
+  },
+  {
+   "en": "Spoken at home, {0}",
+   "es": "Hablado en casa, {0}",
+   "where": [
+    "src/tongues/layer.ts:182"
+   ]
+  },
+  {
+   "en": "Spoken until {0}: where, and how it sounded",
+   "es": "Se habló hasta {0}: dónde y cómo sonaba",
+   "where": [
+    "src/tongues/search.ts:27"
    ]
   },
   {
@@ -46048,10 +46403,24 @@
    ]
   },
   {
+   "en": "Stripes: a second one",
+   "es": "Rayas: una segunda",
+   "where": [
+    "src/tongues/layer.ts:202"
+   ]
+  },
+  {
    "en": "Stripes: a second one, followed by a quarter or more",
    "es": "Rayas: una segunda, seguida por una cuarta parte o más",
    "where": [
     "src/religions/layer.ts:191"
+   ]
+  },
+  {
+   "en": "Stripes: a second one, spoken by a quarter or more",
+   "es": "Rayas: una segunda, hablada por una cuarta parte o más",
+   "where": [
+    "src/tongues/layer.ts:202"
    ]
   },
   {
@@ -46217,7 +46586,8 @@
    "es": "Sol",
    "where": [
     "src/sky/sky.ts:568",
-    "src/sky/tonight.ts:590"
+    "src/sky/tonight.ts:590",
+    "src/tongues/layer.ts:254"
    ]
   },
   {
@@ -46716,6 +47086,13 @@
    ]
   },
   {
+   "en": "Tap a language to see where it was spoken at any date, how it sounded in each of its ages, and which words changed.",
+   "es": "Toca una lengua para ver dónde se hablaba en cualquier fecha, cómo sonaba en cada una de sus épocas y qué palabras cambiaron.",
+   "where": [
+    "src/tongues/panel.ts:411"
+   ]
+  },
+  {
    "en": "Tap a neighbour of the last country.",
    "es": "Toca un vecino del último país.",
    "where": [
@@ -46738,17 +47115,24 @@
    ]
   },
   {
+   "en": "Tap a place for the history of its languages.",
+   "es": "Toca un lugar para ver la historia de sus lenguas.",
+   "where": [
+    "src/tongues/layer.ts:208"
+   ]
+  },
+  {
    "en": "Tap a place for what it was like then.",
    "es": "Toca un lugar para ver cómo era entonces.",
    "where": [
-    "src/then/machine.ts:819"
+    "src/then/machine.ts:820"
    ]
   },
   {
    "en": "Tap a place for who held it. Old borders are approximate.",
    "es": "Toca un lugar para ver quién lo tenía. Las fronteras antiguas son aproximadas.",
    "where": [
-    "src/then/machine.ts:802"
+    "src/then/machine.ts:803"
    ]
   },
   {
@@ -46777,6 +47161,13 @@
    "es": "Toca un lugar del mapa o busca unas coordenadas.",
    "where": [
     "src/tools/point.ts:203"
+   ]
+  },
+  {
+   "en": "Tap a place on the map: who lived there, what they spoke, and the words you would have heard.",
+   "es": "Toca un lugar del mapa: quién vivía allí, qué hablaba y las palabras que habrías oído.",
+   "where": [
+    "src/tongues/panel.ts:305"
    ]
   },
   {
@@ -47370,7 +47761,7 @@
    "en": "Temperature against 1850–1900",
    "es": "Temperatura respecto de 1850–1900",
    "where": [
-    "src/then/machine.ts:883"
+    "src/then/machine.ts:884"
    ]
   },
   {
@@ -47569,7 +47960,7 @@
    "en": "That is not a date I can read. Try 1066, 500 BC, 21,000 years ago or 66 Ma.",
    "es": "No entiendo esa fecha. Prueba con 1066, 500 a. C., hace 21 000 años o 66 Ma.",
    "where": [
-    "src/then/machine.ts:773"
+    "src/then/machine.ts:774"
    ]
   },
   {
@@ -50593,7 +50984,7 @@
    "en": "The continents where they were then, with their seas. Tap the land for what lived there; Deep time tells the whole story.",
    "es": "Los continentes donde estaban entonces, con sus mares. Toca la tierra para ver qué vivía allí; Tiempo profundo cuenta toda la historia.",
    "where": [
-    "src/then/machine.ts:797"
+    "src/then/machine.ts:798"
    ]
   },
   {
@@ -52029,6 +52420,34 @@
    ]
   },
   {
+   "en": "The languages",
+   "es": "Las lenguas",
+   "where": [
+    "src/tongues/panel.ts:177"
+   ]
+  },
+  {
+   "en": "The languages of the date",
+   "es": "Las lenguas de la fecha",
+   "where": [
+    "src/tongues/layer.ts:227"
+   ]
+  },
+  {
+   "en": "The languages of {0} through time",
+   "es": "Las lenguas de {0} a lo largo del tiempo",
+   "where": [
+    "src/tongues/panel.ts:371"
+   ]
+  },
+  {
+   "en": "The languages’ names",
+   "es": "Los nombres de las lenguas",
+   "where": [
+    "src/tongues/layer.ts:239"
+   ]
+  },
+  {
    "en": "The largest body in the asteroid belt is a dwarf planet. The bright spots in Occator crater are salts left by brine from below.",
    "es": "El mayor cuerpo del cinturón de asteroides es un planeta enano. Las manchas brillantes del cráter Occator son sales que dejó la salmuera que subió de dentro.",
    "where": [
@@ -52401,6 +52820,13 @@
    "es": "La lengua principal allí",
    "where": [
     "src/layers/packs/regional.ts:271"
+   ]
+  },
+  {
+   "en": "The main one",
+   "es": "La principal",
+   "where": [
+    "src/tongues/layer.ts:191"
    ]
   },
   {
@@ -53385,6 +53811,13 @@
    ]
   },
   {
+   "en": "The same words through the ages",
+   "es": "Las mismas palabras a través de los siglos",
+   "where": [
+    "src/tongues/panel.ts:451"
+   ]
+  },
+  {
    "en": "The sample could not be loaded; check your connection.",
    "es": "No se pudo cargar el ejemplo; revisa tu conexión.",
    "where": [
@@ -53495,7 +53928,7 @@
    "en": "The sea was {0} m lower: the land past the dashed line was dry.",
    "es": "El mar estaba {0} m más bajo: la tierra más allá de la línea discontinua estaba seca.",
    "where": [
-    "src/then/machine.ts:818"
+    "src/then/machine.ts:819"
    ]
   },
   {
@@ -53772,14 +54205,14 @@
    "en": "The sky that night",
    "es": "El cielo esa noche",
    "where": [
-    "src/then/machine.ts:927"
+    "src/then/machine.ts:928"
    ]
   },
   {
    "en": "The sky that night: the Moon and the planets where they were, the stars turned by the slow wobble of the Earth’s axis (their own drift over the centuries is not shown).",
    "es": "El cielo esa noche: la Luna y los planetas donde estaban, las estrellas giradas por el lento bamboleo del eje de la Tierra (no se muestra su propia deriva a lo largo de los siglos).",
    "where": [
-    "src/then/machine.ts:937"
+    "src/then/machine.ts:938"
    ]
   },
   {
@@ -54604,30 +55037,30 @@
    "en": "The world in {0}, the year you were born",
    "es": "El mundo en {0}, el año en que naciste",
    "where": [
-    "src/then/machine.ts:940"
+    "src/then/machine.ts:941"
    ]
   },
   {
    "en": "The world the year I was born, {0}",
    "es": "El mundo el año en que nací, {0}",
    "where": [
-    "src/then/machine.ts:964"
+    "src/then/machine.ts:965"
    ]
   },
   {
    "en": "The world then",
    "es": "El mundo entonces",
    "where": [
-    "src/then/machine.ts:648",
-    "src/then/machine.ts:648",
-    "src/then/machine.ts:996"
+    "src/then/machine.ts:649",
+    "src/then/machine.ts:649",
+    "src/then/machine.ts:997"
    ]
   },
   {
    "en": "The world today",
    "es": "El mundo hoy",
    "where": [
-    "src/then/machine.ts:940"
+    "src/then/machine.ts:941"
    ]
   },
   {
@@ -54641,14 +55074,14 @@
    "en": "The world when you were born",
    "es": "El mundo cuando naciste",
    "where": [
-    "src/then/machine.ts:961"
+    "src/then/machine.ts:962"
    ]
   },
   {
    "en": "The world: {0}",
    "es": "El mundo: {0}",
    "where": [
-    "src/then/machine.ts:940"
+    "src/then/machine.ts:941"
    ]
   },
   {
@@ -54718,7 +55151,7 @@
    "en": "The year you were born",
    "es": "El año en que naciste",
    "where": [
-    "src/then/machine.ts:950"
+    "src/then/machine.ts:951"
    ]
   },
   {
@@ -54828,21 +55261,21 @@
     "src/then/cities.ts:177",
     "src/then/cities.ts:206",
     "src/then/cities.ts:207",
-    "src/then/machine.ts:561"
+    "src/then/machine.ts:562"
    ]
   },
   {
    "en": "Then and now: see today",
    "es": "Antes y ahora: ver hoy",
    "where": [
-    "src/then/machine.ts:857"
+    "src/then/machine.ts:858"
    ]
   },
   {
    "en": "Then and now: ⇄ goes back to {0}",
    "es": "Antes y ahora: ⇄ vuelve a {0}",
    "where": [
-    "src/then/machine.ts:831"
+    "src/then/machine.ts:832"
    ]
   },
   {
@@ -54955,6 +55388,13 @@
    "es": "Estas son las respuestas habituales en {0}. Cambia las que no sean las tuyas; se quedan en este dispositivo.",
    "where": [
     "src/customs/me.ts:109"
+   ]
+  },
+  {
+   "en": "These are the words as they are said now: nobody wrote down how they sounded then.",
+   "es": "Estas son las palabras como se dicen ahora: nadie anotó cómo sonaban entonces.",
+   "where": [
+    "src/tongues/panel.ts:361"
    ]
   },
   {
@@ -55402,6 +55842,20 @@
    ]
   },
   {
+   "en": "This map starts in 500 BC.",
+   "es": "Este mapa empieza en 500 a. C.",
+   "where": [
+    "src/tongues/panel.ts:271"
+   ]
+  },
+  {
+   "en": "This map starts in 500 BC: before then hardly anyone in Europe wrote down what they spoke.",
+   "es": "Este mapa empieza en 500 a. C.: antes, casi nadie en Europa escribió lo que hablaba.",
+   "where": [
+    "src/tongues/layer.ts:188"
+   ]
+  },
+  {
    "en": "This month",
    "es": "Este mes",
    "where": [
@@ -55441,7 +55895,7 @@
    "en": "This place, then",
    "es": "Este lugar, entonces",
    "where": [
-    "src/then/machine.ts:592"
+    "src/then/machine.ts:593"
    ]
   },
   {
@@ -55680,6 +56134,13 @@
    ]
   },
   {
+   "en": "Three",
+   "es": "Tres",
+   "where": [
+    "src/tongues/layer.ts:255"
+   ]
+  },
+  {
    "en": "Three continents",
    "es": "Tres continentes",
    "where": [
@@ -55760,7 +56221,8 @@
    "en": "Through time",
    "es": "En el tiempo",
    "where": [
-    "src/religions/panel.ts:209"
+    "src/religions/panel.ts:209",
+    "src/tongues/panel.ts:177"
    ]
   },
   {
@@ -55892,15 +56354,15 @@
    "en": "Time machine",
    "es": "Máquina del tiempo",
    "where": [
-    "src/then/machine.ts:660",
-    "src/then/machine.ts:673"
+    "src/then/machine.ts:661",
+    "src/then/machine.ts:674"
    ]
   },
   {
    "en": "Time machine: the whole Earth at a date",
    "es": "Máquina del tiempo: toda la Tierra en una fecha",
    "where": [
-    "src/then/machine.ts:601"
+    "src/then/machine.ts:602"
    ]
   },
   {
@@ -56270,7 +56732,7 @@
    "en": "Today in deep time",
    "es": "Hoy en el tiempo profundo",
    "where": [
-    "src/features.ts:265"
+    "src/features.ts:268"
    ]
   },
   {
@@ -56319,7 +56781,7 @@
    "en": "Today's coast",
    "es": "La costa de hoy",
    "where": [
-    "src/then/machine.ts:815"
+    "src/then/machine.ts:816"
    ]
   },
   {
@@ -56354,7 +56816,7 @@
    "en": "Today’s borders",
    "es": "Las fronteras de hoy",
    "where": [
-    "src/then/machine.ts:788"
+    "src/then/machine.ts:789"
    ]
   },
   {
@@ -56396,7 +56858,7 @@
    "en": "Today’s goal: {0} of {1} answers",
    "es": "Meta de hoy: {0} de {1} respuestas",
    "where": [
-    "src/features.ts:164"
+    "src/features.ts:167"
    ]
   },
   {
@@ -56532,7 +56994,7 @@
    "es": "El cielo de esta noche",
    "where": [
     "src/air/sky.ts:75",
-    "src/features.ts:269",
+    "src/features.ts:272",
     "src/sky/sky.ts:364",
     "src/sky/tonight.ts:115",
     "src/sky/tonight.ts:122"
@@ -57512,9 +57974,9 @@
    "en": "Type a date",
    "es": "Escribir una fecha",
    "where": [
-    "src/then/machine.ts:653",
-    "src/then/machine.ts:653",
-    "src/then/machine.ts:766"
+    "src/then/machine.ts:654",
+    "src/then/machine.ts:654",
+    "src/then/machine.ts:767"
    ]
   },
   {
@@ -57848,7 +58310,7 @@
    "en": "Under the ice sheet",
    "es": "Bajo la capa de hielo",
    "where": [
-    "src/then/machine.ts:581"
+    "src/then/machine.ts:582"
    ]
   },
   {
@@ -57918,7 +58380,8 @@
    "en": "Under {0}%",
    "es": "Menos del {0} %",
    "where": [
-    "src/religions/layer.ts:180"
+    "src/religions/layer.ts:180",
+    "src/tongues/layer.ts:190"
    ]
   },
   {
@@ -58921,7 +59384,7 @@
    "en": "Warming",
    "es": "Calentamiento",
    "where": [
-    "src/then/machine.ts:969"
+    "src/then/machine.ts:970"
    ]
   },
   {
@@ -59006,7 +59469,7 @@
    "en": "Watch the borders change from here",
    "es": "Ver cambiar las fronteras desde aquí",
    "where": [
-    "src/then/machine.ts:921"
+    "src/then/machine.ts:922"
    ]
   },
   {
@@ -59028,6 +59491,13 @@
    "es": "Ir a ver una ejecución",
    "where": [
     "src/customs/past-subjects.ts:22"
+   ]
+  },
+  {
+   "en": "Water",
+   "es": "Agua",
+   "where": [
+    "src/tongues/layer.ts:253"
    ]
   },
   {
@@ -59495,7 +59965,7 @@
    "en": "What happened on this day: events, births and deaths",
    "es": "Lo que pasó un día como hoy: hechos, nacimientos y muertes",
    "where": [
-    "src/features.ts:194"
+    "src/features.ts:197"
    ]
   },
   {
@@ -59723,7 +60193,7 @@
    "where": [
     "src/deeptime/deeptime.ts:365",
     "src/deeptime/deeptime.ts:1067",
-    "src/then/machine.ts:826"
+    "src/then/machine.ts:827"
    ]
   },
   {
@@ -59776,6 +60246,20 @@
    "es": "Qué se hace",
    "where": [
     "src/customs/layer.ts:59"
+   ]
+  },
+  {
+   "en": "What people spoke at any date: at home, at court and in writing",
+   "es": "Lo que se hablaba en cualquier fecha: en casa, en la corte y por escrito",
+   "where": [
+    "src/tongues/panel.ts:67"
+   ]
+  },
+  {
+   "en": "What people spoke in Europe and on North Africa’s coast at any date from 500 BC to today: at home, at court and in writing. Latin turning into Spanish, French, Italian and Romanian, the Germanic languages on the move, and the ones that vanished. Go back in time, or tap a place.",
+   "es": "Lo que la gente hablaba en Europa y en la costa del norte de África en cualquier fecha, desde 500 a. C. hasta hoy: en casa, en la corte y por escrito. El latín que se vuelve español, francés, italiano y rumano, las lenguas germánicas en movimiento y las que desaparecieron. Vuelve atrás en el tiempo o toca un lugar.",
+   "where": [
+    "src/tongues/layer.ts:224"
    ]
   },
   {
@@ -60001,6 +60485,13 @@
    "es": "Lo que tocaste",
    "where": [
     "src/city3d/viewer.ts:2098"
+   ]
+  },
+  {
+   "en": "What you would have heard: {0}",
+   "es": "Lo que habrías oído: {0}",
+   "where": [
+    "src/tongues/panel.ts:332"
    ]
   },
   {
@@ -60651,7 +61142,7 @@
    "en": "Where is it from?",
    "es": "¿De dónde es?",
    "where": [
-    "src/features.ts:148",
+    "src/features.ts:151",
     "src/fill/fill.ts:939",
     "src/learn/learn.ts:487"
    ]
@@ -60906,6 +61397,13 @@
    "es": "Aquí aún no consta dónde se hizo ni cómo llegó al museo.",
    "where": [
     "src/artguide/journeys.ts:146"
+   ]
+  },
+  {
+   "en": "Where it was spoken at any date, and how it changed",
+   "es": "Dónde se hablaba en cualquier fecha y cómo cambió",
+   "where": [
+    "src/tongues/search.ts:27"
    ]
   },
   {
@@ -62243,7 +62741,8 @@
    "en": "Who lived here",
    "es": "Quién vivía aquí",
    "where": [
-    "src/then/machine.ts:578"
+    "src/then/machine.ts:579",
+    "src/tongues/panel.ts:331"
    ]
   },
   {
@@ -63132,6 +63631,13 @@
    ]
   },
   {
+   "en": "Words with a star (*) were never found in a text: linguists worked them out by comparing the languages that came after.",
+   "es": "Las palabras con asterisco (*) nunca se encontraron en un texto: los lingüistas las dedujeron al comparar las lenguas que vinieron después.",
+   "where": [
+    "src/tongues/panel.ts:251"
+   ]
+  },
+  {
    "en": "Words, without touching",
    "es": "Palabras, sin contacto",
    "where": [
@@ -63374,6 +63880,13 @@
    ]
   },
   {
+   "en": "Written",
+   "es": "Escrito",
+   "where": [
+    "src/tongues/layer.ts:232"
+   ]
+  },
+  {
    "en": "Written down before the year 1000",
    "es": "Escrito antes del año 1000",
    "where": [
@@ -63399,6 +63912,13 @@
    "es": "Escrito para esta app a partir de los libros de abajo. Lo habitual se conoce por leyes, cartas, tumbas, imágenes y viajeros, que casi siempre escribieron sobre los ricos, los hombres y las ciudades. Las cifras son órdenes de magnitud.",
    "where": [
     "src/customs/past-page.ts:164"
+   ]
+  },
+  {
+   "en": "Written, {0}",
+   "es": "Escrito, {0}",
+   "where": [
+    "src/tongues/layer.ts:182"
    ]
   },
   {
@@ -63505,7 +64025,7 @@
    "es": "Año",
    "where": [
     "src/mydata/mydata.ts:155",
-    "src/then/machine.ts:950",
+    "src/then/machine.ts:951",
     "src/ui/legend.ts:150"
    ]
   },
@@ -63911,7 +64431,7 @@
    "en": "Your year stays on this device.",
    "es": "Tu año se queda en este dispositivo.",
    "where": [
-    "src/then/machine.ts:982"
+    "src/then/machine.ts:983"
    ]
   },
   {
@@ -64306,7 +64826,7 @@
    "en": "about {0}",
    "es": "unos {0}",
    "where": [
-    "src/religions/data.ts:196",
+    "src/religions/data.ts:195",
     "src/then/population.ts:25"
    ]
   },
@@ -64806,10 +65326,18 @@
    ]
   },
   {
+   "en": "around {0}",
+   "es": "hacia {0}",
+   "where": [
+    "src/tongues/panel.ts:331"
+   ]
+  },
+  {
    "en": "at first",
    "es": "al principio",
    "where": [
-    "src/religions/panel.ts:372"
+    "src/religions/panel.ts:372",
+    "src/tongues/panel.ts:447"
    ]
   },
   {
@@ -64905,6 +65433,13 @@
    "es": "bahía",
    "where": [
     "src/sky/scope-extras.ts:145"
+   ]
+  },
+  {
+   "en": "before {0}",
+   "es": "antes de {0}",
+   "where": [
+    "src/tongues/panel.ts:407"
    ]
   },
   {
@@ -65194,7 +65729,7 @@
    "en": "{0} people",
    "es": "{0} personas",
    "where": [
-    "src/religions/data.ts:201"
+    "src/religions/data.ts:200"
    ]
   },
   {
@@ -65475,7 +66010,7 @@
    "en": "fewer than a thousand",
    "es": "menos de mil",
    "where": [
-    "src/religions/data.ts:194"
+    "src/religions/data.ts:193"
    ]
   },
   {
@@ -65573,7 +66108,16 @@
    "es": "desde {0}",
    "where": [
     "src/religions/panel.ts:372",
+    "src/tongues/panel.ts:331",
+    "src/tongues/panel.ts:447",
     "src/ui/filters.ts:43"
+   ]
+  },
+  {
+   "en": "from {0} to today",
+   "es": "desde {0} hasta hoy",
+   "where": [
+    "src/tongues/panel.ts:408"
    ]
   },
   {
@@ -66404,7 +66948,7 @@
    "en": "{0} people",
    "es": "{0} de personas",
    "where": [
-    "src/religions/data.ts:201"
+    "src/religions/data.ts:200"
    ]
   },
   {
@@ -67432,7 +67976,7 @@
     "src/learn/learn.ts:3057",
     "src/religions/panel.ts:136",
     "src/space/around.ts:1263",
-    "src/ui/legend.ts:145"
+    "src/tongues/panel.ts:149"
    ]
   },
   {
@@ -67536,7 +68080,8 @@
    "en": "under {0}%",
    "es": "menos del {0} %",
    "where": [
-    "src/religions/data.ts:203"
+    "src/religions/data.ts:202",
+    "src/tongues/data.ts:156"
    ]
   },
   {
@@ -67773,6 +68318,13 @@
    "es": "zoológicos",
    "where": [
     "src/layers/packs/wild.ts:352"
+   ]
+  },
+  {
+   "en": "{0, plural, =0 {at home nowhere} one {at home in # zone} other {at home in # zones}}",
+   "es": "{0, plural, =0 {en casa, en ningún lugar} one {en casa en # zona} other {en casa en # zonas}}",
+   "where": [
+    "src/tongues/panel.ts:437"
    ]
   },
   {
@@ -68086,10 +68638,24 @@
    ]
   },
   {
+   "en": "{0, plural, one {at court in #} other {at court in #}}",
+   "es": "{0, plural, one {en la corte en #} other {en la corte en #}}",
+   "where": [
+    "src/tongues/panel.ts:438"
+   ]
+  },
+  {
    "en": "{0, plural, one {used in # country} other {used in # countries}}",
    "es": "{0, plural, one {se usa en # país} other {se usa en # países}}",
    "where": [
     "src/legacy/legacy.ts:253"
+   ]
+  },
+  {
+   "en": "{0, plural, one {written in #} other {written in #}}",
+   "es": "{0, plural, one {escrita en #} other {escrita en #}}",
+   "where": [
+    "src/tongues/panel.ts:439"
    ]
   },
   {
@@ -68124,7 +68690,7 @@
    "en": "{0} (today)",
    "es": "{0} (hoy)",
    "where": [
-    "src/then/machine.ts:467"
+    "src/then/machine.ts:468"
    ]
   },
   {
@@ -68333,7 +68899,7 @@
    "en": "{0} billion",
    "es": "{0} mil millones",
    "where": [
-    "src/then/machine.ts:875"
+    "src/then/machine.ts:876"
    ]
   },
   {
@@ -69046,7 +69612,7 @@
    "en": "{0} m against today",
    "es": "{0} m respecto de hoy",
    "where": [
-    "src/then/machine.ts:587"
+    "src/then/machine.ts:588"
    ]
   },
   {
@@ -69123,7 +69689,7 @@
    "en": "{0} million",
    "es": "{0} millones",
    "where": [
-    "src/then/machine.ts:875"
+    "src/then/machine.ts:876"
    ]
   },
   {
@@ -69525,14 +70091,14 @@
    "en": "{0} polities as of {1}",
    "es": "{0} entidades políticas en {1}",
    "where": [
-    "src/then/machine.ts:889"
+    "src/then/machine.ts:890"
    ]
   },
   {
    "en": "{0} puzzles today: {1}…",
    "es": "{0} retos hoy: {1}…",
    "where": [
-    "src/features.ts:228"
+    "src/features.ts:231"
    ]
   },
   {
@@ -69716,7 +70282,7 @@
    "en": "{0} times as many people",
    "es": "{0} veces más personas",
    "where": [
-    "src/then/machine.ts:908"
+    "src/then/machine.ts:909"
    ]
   },
   {
@@ -69744,7 +70310,7 @@
    "en": "{0} to review",
    "es": "{0} por repasar",
    "where": [
-    "src/features.ts:164"
+    "src/features.ts:167"
    ]
   },
   {
@@ -69938,14 +70504,14 @@
    "en": "{0} °C cooler",
    "es": "{0} °C más frío",
    "where": [
-    "src/then/machine.ts:910"
+    "src/then/machine.ts:911"
    ]
   },
   {
    "en": "{0} °C warmer",
    "es": "{0} °C más cálido",
    "where": [
-    "src/then/machine.ts:910"
+    "src/then/machine.ts:911"
    ]
   },
   {
@@ -69994,7 +70560,8 @@
    "en": "{0}%",
    "es": "{0} %",
    "where": [
-    "src/religions/data.ts:203"
+    "src/religions/data.ts:202",
+    "src/tongues/data.ts:156"
    ]
   },
   {
@@ -70030,7 +70597,8 @@
    "en": "{0}% or more",
    "es": "{0} % o más",
    "where": [
-    "src/religions/layer.ts:180"
+    "src/religions/layer.ts:180",
+    "src/tongues/layer.ts:190"
    ]
   },
   {
@@ -70351,7 +70919,8 @@
    "en": "{0}–{1}%",
    "es": "{0}–{1} %",
    "where": [
-    "src/religions/layer.ts:180"
+    "src/religions/layer.ts:180",
+    "src/tongues/layer.ts:190"
    ]
   },
   {

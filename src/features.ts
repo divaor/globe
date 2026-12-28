@@ -54,6 +54,7 @@ import { DeepSea } from './ocean/deep';
 import { SkyAbove } from './air/sky';
 import { RocksBelow } from './geology/rocks';
 import { Religions } from './religions/panel';
+import { Tongues } from './tongues/panel';
 import { Customs } from './customs/panel';
 import { Legacies } from './legacy/legacy';
 import { shouldWelcome, showWelcome } from './ui/welcome';
@@ -116,7 +117,9 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   then.blocked = () => !!play.host.current || learn.busy || (app.ambient.on && !shell.ambient.dated);
   // Religions through history (v0.88.0): the world by religion at the Time machine's date, with a slider of its own.
   const religions = new Religions(app, shell, then, (id) => void time.stories.beliefs.open(id).catch(() => {}));
-  then.quiet = () => app.ambient.on || religions.isOpen;
+  // Languages through time (v0.108.0): what people spoke at the Time machine's date, with a slider of its own.
+  const tongues = new Tongues(app, shell, then);
+  then.quiet = () => app.ambient.on || religions.isOpen || tongues.isOpen;
   // Customs of the world (v0.95.0): what is usual, frowned upon or against the law, country by country.
   const customs = new Customs(app, shell);
   // An asteroid passing close (v0.61.0): Tonight's sky closes and the space view shows the flyby round the Earth.
@@ -300,7 +303,7 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   attachLearn(addons, { app, shell, space, around, sky, orrery, time, today, learn, play });
   void addons.init();
   if (shared.get('addon')) setTimeout(() => void addonsPanel.fromLink(shared.get('addon')!), 600);
-  const atlas = { app, shell, time, then, customs, tools, learn, personal, compare, terrain, terrain3d, city3d, space, orrery, sky, tonight, seasons, around, galaxy, elements, myData, addons, hop, play, guide, art, lives, wild, plants, inside, deep, air, rocks, religions, legacy, master, fill, onmap, today, reminders, i18n: { L, t, tx, nm }, outside: { fetch: outside, inatLoad, clientName } };
+  const atlas = { app, shell, time, then, customs, tools, learn, personal, compare, terrain, terrain3d, city3d, space, orrery, sky, tonight, seasons, around, galaxy, elements, myData, addons, hop, play, guide, art, lives, wild, plants, inside, deep, air, rocks, religions, tongues, legacy, master, fill, onmap, today, reminders, i18n: { L, t, tx, nm }, outside: { fetch: outside, inatLoad, clientName } };
   await Promise.all(Object.values(packs).map(async (load) => {
     try {
       const mod = (await load()) as { default?: (app: App, shell: Shell) => void | Promise<void> };
@@ -375,6 +378,9 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   // Religions through history: #religion=1, or a religion's page (#religion=islam).
   const rel = shared.get('religion');
   if (rel != null) setTimeout(() => void religions.open(/^[a-z-]{2,}$/.test(rel) ? rel : undefined), 450);
+  // Languages through time: #languages=1, a language (#languages=english, #languages=english@1100) or a place (#languages=in:gb-kent@900).
+  const tng = shared.get('languages');
+  if (tng != null) setTimeout(() => void tongues.open(/^(in:)?[a-z-]{2,}(@-?\d{1,4})?$/.test(tng) ? tng : undefined), 450);
   // Customs of the world: #customs=1, a country's page (#customs=JPN), What's normal to me (#customs=me), Customs of the past (#customs=past, #customs=past:athens).
   const cus = shared.get('customs');
   if (cus != null) setTimeout(() => void customs.open(/^([A-Z]{3}|me|past(:[a-z0-9-]+)?)$/.test(cus) ? cus : undefined), 450);

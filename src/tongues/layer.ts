@@ -1,0 +1,257 @@
+// The filter "Languages through time" (v0.108.0): what each zone spoke at the Time machine's date: at home (the main
+// language, striped with a second one that a quarter or more spoke), at court or in writing; one language's part of the
+// people; and, over the map, the languages' names or one everyday word as each place said it.
+import { geoArea, geoCentroid, geoContains } from 'd3-geo';
+import type { Geometry, Polygon } from 'geojson';
+import { L } from '../app/i18n';
+import { LC } from '../layers/context';
+import { stripes } from '../layers/stripes';
+import { dateText } from '../then/filters';
+import { bboxOf, fixWinding, type Shape } from '../data/store';
+import type { LayerDef, LayerInstance, Legend, LegendItem, RenderCtx } from '../layers/types';
+import {
+  FIRST, branchColor, branchName, branchOf, byBranch, byLanguage, dialectIn, heardAt, homeAt, langColor, langName, lived, loadTongues, percent, ranked, ready, rolled, saidAt, shapeOf, stepAt, wordList, yearNow, zoneAt, zones, zoneShapes, type View,
+} from './data';
+
+export const LAYER = 'tongues';
+/** What the section adds to the filter (panel.ts). */
+export const hooks: { open: (lang?: string) => void; place: (id: string) => void; mark: () => string | null } = { open: () => {}, place: () => {}, mark: () => null };
+
+export const viewOf = (inst: LayerInstance): View => (['court', 'written'].includes(String(inst.options.view)) ? (inst.options.view as View) : 'home');
+/** The one language the map shows, when a page or the search asked for it. */
+export const onlyOf = (inst: LayerInstance): string | null => (inst.options.pick ? String(inst.options.pick) : null);
+const byBranches = (inst: LayerInstance) => inst.options.by === 'branch' && !onlyOf(inst);
+const wordOf = (inst: LayerInstance) => { const w = String(inst.options.word ?? ''); return wordList().some((x) => x.id === w) ? w : null; };
+
+// ---- What each zone shows at a date --------------------------------------------------------------------------------
+/** The main one, a second one worth stripes, and how many spoke the main one (-1: nobody lived there; -2: nothing known or written). */
+interface Cell { c: string; also: string | null; v: number }
+let cache: { key: string; cells: Map<string, Cell> } = { key: '', cells: new Map() };
+/** A second language shows as stripes from this part of the people. */
+const ALSO = 25;
+
+export function cellsAt(y: number, view: View, only: string | null, branches: boolean): Map<string, Cell> {
+  const key = `${y}|${view}|${only}|${branches}`;
+  if (cache.key === key) return cache.cells;
+  const cells = new Map<string, Cell>();
+  for (const z of zones()) {
+    const m = homeAt(z.id, y);
+    if (!lived(m)) { cells.set(z.id, { c: '', also: null, v: -1 }); continue; }
+    if (view === 'home') {
+      if (only) { const v = byLanguage(m)[only] ?? 0; cells.set(z.id, { c: v >= 1 ? only : '', also: null, v: v >= 1 ? v : 0 }); continue; }
+      const r = ranked(branches ? byBranch(m) : byLanguage(m));
+      cells.set(z.id, { c: r[0][0], also: r[1] && r[1][1] >= ALSO ? r[1][0] : null, v: r[0][1] });
+      continue;
+    }
+    const l = [...new Set(stepAt(z.id, view, y).map((c) => (branches ? branchOf(c) : rolled(c))))];
+    if (only) { const i = l.indexOf(only); cells.set(z.id, { c: i < 0 ? '' : only, also: null, v: i < 0 ? 0 : i ? 40 : 100 }); continue; }
+    cells.set(z.id, l.length ? { c: l[0], also: l[1] ?? null, v: 100 } : { c: '', also: null, v: -2 });
+  }
+  cache = { key, cells };
+  return cells;
+}
+export const cellsOf = (inst: LayerInstance, y: number) => cellsAt(y, viewOf(inst), onlyOf(inst), byBranches(inst));
+
+// ---- Colours --------------------------------------------------------------------------------------------------------
+const rgb = (hex: string) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+const mixed = (a: string, b: string, t: number) => { const x = rgb(a), y = rgb(b); return `#${x.map((v, i) => Math.round(v + (y[i] - v) * t).toString(16).padStart(2, '0')).join('')}`; };
+const STEPS = [1, 10, 30, 60, 85];
+/** One language's part of the people: its own colour, from pale to full. */
+function shareColor(c: string, v: number): string {
+  const i = STEPS.filter((s) => v >= s).length;
+  return mixed('#f3efe6', langColor(c), [0.1, 0.24, 0.42, 0.62, 0.82, 1][i]);
+}
+const NONE = '#c9c6bf', EMPTY = '#ece9e1', SILENT = '#d9d4c8';
+/** Land this map doesn't tell yet. */
+const BEYOND = '#8a8f98';
+const colorOf = (x: Cell, inst: LayerInstance) => (x.v === -1 ? EMPTY : x.v === -2 ? SILENT : !x.c ? NONE : onlyOf(inst) ? shareColor(x.c, x.v) : byBranches(inst) ? branchColor(x.c) : langColor(x.c));
+const nameOf = (c: string, inst: LayerInstance, y: number) => (byBranches(inst) ? branchName(c) : langName(c, y, viewOf(inst) === 'home'));
+
+// ---- Drawing --------------------------------------------------------------------------------------------------------
+type Any = { feature: unknown; bbox: Shape['bbox'] };
+const areas = new Map<string, number>();
+const areaOf = (id: string) => { let a = areas.get(id); if (a == null) areas.set(id, (a = geoArea(shapeOf(id)!.feature as never))); return a; };
+/** The part of the globe the zones are in: a country's land beyond it (French Guiana, Svalbard) stays as it was. */
+const FRAME = (() => {
+  const [w, s, e, n] = [-32, 18, 45, 72.5], ring: [number, number][] = [];
+  for (let x = w; x <= e; x += 3.5) ring.push([x, n]);
+  for (let y = n; y >= s; y -= 5.45) ring.push([e, y]);
+  for (let x = e; x >= w; x -= 3.5) ring.push([x, s]);
+  ring.push([w, n]);
+  const g = { type: 'Polygon', coordinates: [ring] } as Polygon;
+  fixWinding(g);
+  return g;
+})();
+/** The countries whose every zone is here, with their largest one: painted first, so no sliver shows at the coast. */
+const WHOLE: Record<string, string> = {};
+function wholes(): Record<string, string> {
+  if (!Object.keys(WHOLE).length) for (const z of zones()) {
+    const c = COUNTRY[z.id.slice(0, 2)];
+    if (c && (!WHOLE[c] || areaOf(z.id) > areaOf(WHOLE[c]))) WHOLE[c] = z.id;
+  }
+  return WHOLE;
+}
+const COUNTRY: Record<string, string> = {
+  es: 'ESP', pt: 'PRT', ad: 'AND', fr: 'FRA', be: 'BEL', lu: 'LUX', nl: 'NLD', it: 'ITA', mt: 'MLT', tn: 'TUN', dz: 'DZA', ly: 'LBY', ma: 'MAR', de: 'DEU', at: 'AUT', ch: 'CHE', li: 'LIE', cz: 'CZE',
+  dk: 'DNK', se: 'SWE', no: 'NOR', is: 'ISL', fo: 'FRO', fi: 'FIN', ee: 'EST', lv: 'LVA', lt: 'LTU', gb: 'GBR', ie: 'IRL', im: 'IMN', pl: 'POL', sk: 'SVK', hu: 'HUN', ro: 'ROU', md: 'MDA', si: 'SVN', hr: 'HRV', ba: 'BIH', rs: 'SRB', me: 'MNE', xk: 'XKX', mk: 'MKD', al: 'ALB', gr: 'GRC', bg: 'BGR',
+};
+
+function drawFill(rc: RenderCtx, inst: LayerInstance) {
+  const y = yearNow(rc.when);
+  if (!ready() || y < FIRST) return;
+  const cells = cellsOf(inst, y), { ctx, path } = rc, parts = new Map<string, Any[]>(), also = new Map<string, Any[]>(), under = new Map<string, string[]>();
+  const put = <T,>(m: Map<string, T[]>, k: string, v: T) => { const a = m.get(k); if (a) a.push(v); else m.set(k, [v]); };
+  rc.fillCountries(rc.level.byId.keys(), BEYOND);
+  ctx.save();
+  ctx.beginPath(); path(FRAME as never); ctx.clip();
+  for (const [c, id] of Object.entries(wholes())) put(under, colorOf(cells.get(id)!, inst), c);
+  for (const [c, ids] of under) rc.fillCountries(ids, c);
+  ctx.restore();
+  for (const s of rc.visibleShapes(zoneShapes())) {
+    const x = cells.get(s.id);
+    if (!x) continue;
+    put(parts, colorOf(x, inst), s);
+    if (x.also) put(also, byBranches(inst) ? branchColor(x.also) : langColor(x.also), s);
+  }
+  const fill = (list: Any[], style: string | CanvasPattern) => { ctx.beginPath(); for (const s of list) path(s.feature as never); ctx.fillStyle = style; ctx.fill(); };
+  for (const [c, list] of parts) fill(list, c);
+  const scale = ctx.getTransform().a || 1;
+  for (const [c, list] of also) { const p = stripes(ctx, c, scale); if (p) fill(list, p); }
+}
+
+/** The zone the section or the card tells about. */
+function drawOverlay(rc: RenderCtx) {
+  const id = hooks.mark(), s = id ? shapeOf(id) : null;
+  if (!s || yearNow(rc.when) < FIRST) return;
+  const { ctx, path } = rc;
+  for (const [w, c] of [[4.5, 'rgba(10,16,30,0.7)'], [2, '#ffd43b']] as const) { ctx.beginPath(); path(s.feature as never); ctx.lineWidth = w; ctx.lineJoin = 'round'; ctx.strokeStyle = c; ctx.stroke(); }
+}
+
+function labels(rc: RenderCtx, inst: LayerInstance) {
+  const y = yearNow(rc.when);
+  if (!ready() || y < FIRST) return;
+  const cells = cellsOf(inst, y), only = onlyOf(inst), word = byBranches(inst) ? null : wordOf(inst), k = rc.view.pxPerRadian;
+  const spots: { id: string; text: string; sub?: string; x: number; y: number; px: number }[] = [];
+  for (const [id, x] of cells) {
+    if (!x.c || !shapeOf(id)) continue;
+    const px = Math.sqrt(areaOf(id)) * k;
+    if (px < 6) continue;
+    let text = '', sub: string | undefined;
+    if (word) {
+      const said = saidAt(x.c, y);
+      if (!said?.w[word]) continue;
+      text = `${said.now && y < 1700 ? '≈ ' : ''}${said.w[word]}`;
+      if (said.lat?.[word]) sub = said.lat[word];
+    } else if (only) text = percent(x.v);
+    else {
+      // Close by, the dialect's own name.
+      const d = viewOf(inst) === 'home' && !byBranches(inst) && rc.webZoom >= 4.6 ? dialectIn(homeAt(id, y), x.c) : null;
+      text = d ? langName(d) : nameOf(x.c, inst, y);
+    }
+    const at = middle(id), p = rc.project(at[0], at[1]);
+    if (p) spots.push({ id, text, sub, x: p[0], y: p[1], px });
+  }
+  spots.sort((a, b) => b.px - a.px);
+  // One name for the neighbours that share it, as big as they are together, in the biggest one's place.
+  const done: { text: string; sub?: string; x: number; y: number; px: number }[] = [], apart = word ? 95 : 150;
+  for (const s of spots) {
+    const near = only ? undefined : done.find((d) => d.text === s.text && Math.hypot(d.x - s.x, d.y - s.y) < apart);
+    if (near) near.px = Math.hypot(near.px, s.px);
+    else done.push({ text: s.text, sub: s.sub, x: s.x, y: s.y, px: s.px });
+  }
+  for (const s of done) {
+    if (s.px < 26 || (s.px < 40 && !word && s.text.length * 5.6 > s.px * 3)) continue;
+    rc.labels.add({ text: s.text, sub: s.sub, x: s.x, y: s.y, priority: 640 + Math.min(200, s.px), size: Math.max(10, Math.min(word ? 15 : 13, 9 + s.px / 60)), weight: 700, color: rc.theme.label, halo: rc.theme.labelHalo });
+  }
+}
+const middles = new Map<string, [number, number]>();
+/** A zone's own middle: the centre of its biggest piece's box where it lands on it, or the piece's centroid. */
+export function middle(id: string): [number, number] {
+  let m = middles.get(id);
+  if (m) return m;
+  const g = (shapeOf(id)!.feature as unknown as { geometry: Geometry }).geometry;
+  const pieces = (g.type === 'MultiPolygon' ? g.coordinates : g.type === 'Polygon' ? [g.coordinates] : []).map((coordinates) => ({ type: 'Polygon', coordinates }) as Polygon);
+  const big = pieces.reduce((a, b) => (geoArea(b) > geoArea(a) ? b : a)), c = geoCentroid(big), b = bboxOf(big);
+  m = geoContains(big, c) ? c : [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2];
+  middles.set(id, m);
+  return m;
+}
+
+// ---- The legend -----------------------------------------------------------------------------------------------------
+export const viewTitle = (v: View, when: string): string =>
+  v === 'court' ? L('Spoken at court, {0}', 'Hablado en la corte, {0}', when) : v === 'written' ? L('Written, {0}', 'Escrito, {0}', when) : L('Spoken at home, {0}', 'Hablado en casa, {0}', when);
+
+function legend(inst: LayerInstance): Legend {
+  const y = yearNow(), when = dateText(LC.when()), title = L('Languages through time', 'Las lenguas en el tiempo'), view = viewOf(inst), only = onlyOf(inst);
+  const open = { icon: '🗣️', label: title, primary: true, onClick: () => hooks.open(only ?? undefined) };
+  if (!ready()) return { kind: 'html', html: '', title, note: L('Loading…', 'Cargando…') };
+  if (y < FIRST) return { kind: 'html', html: '', title, note: L('This map starts in 500 BC: before then hardly anyone in Europe wrote down what they spoke.', 'Este mapa empieza en 500 a. C.: antes, casi nadie en Europa escribió lo que hablaba.') };
+  if (only) {
+    const names = [L('Under {0}%', 'Menos del {0} %', STEPS[1]), ...STEPS.slice(1).map((s, i, a) => (i === a.length - 1 ? L('{0}% or more', '{0} % o más', s) : L('{0}–{1}%', '{0}–{1} %', s, a[i + 1])))];
+    const items: LegendItem[] = view === 'home' ? names.map((label, i) => ({ color: shareColor(only, STEPS[i]), label })) : [{ color: shareColor(only, 100), label: L('The main one', 'La principal') }, { color: shareColor(only, 40), label: L('One of several', 'Una de varias') }];
+    return {
+      kind: 'categories', title: `${langName(only, y)} · ${viewTitle(view, when)}`, items: [...items, { color: NONE, label: L('Hardly anyone', 'Casi nadie') }],
+      actions: [open, { icon: '🗺️', label: L('Show all languages', 'Mostrar todas las lenguas'), onClick: () => window.atlas?.app.setOption(LAYER, 'pick', '') }],
+    };
+  }
+  const by = byBranches(inst), cells = [...cellsOf(inst, y).values()];
+  let codes: string[];
+  if (by) codes = [...new Set(cells.flatMap((x) => [x.c, x.also ?? '']).filter(Boolean))];
+  else codes = [...heardAt(y, view)].filter(([, n]) => n.main).sort((a, b) => b[1].main - a[1].main).map(([c]) => c);
+  const items: LegendItem[] = codes.slice(0, 16).map((c) => ({ color: by ? branchColor(c) : langColor(c), label: nameOf(c, inst, y) }));
+  if (cells.some((x) => x.also)) items.push({ color: '#9aa4b2', shape: 'hatch', label: view === 'home' ? L('Stripes: a second one, spoken by a quarter or more', 'Rayas: una segunda, hablada por una cuarta parte o más') : L('Stripes: a second one', 'Rayas: una segunda') });
+  if (cells.some((x) => x.v === -2)) items.push({ color: SILENT, label: view === 'court' ? L('No court we know of', 'Sin corte conocida') : L('Nothing written that we know of', 'Nada escrito, que se sepa') });
+  if (cells.some((x) => x.v === -1)) items.push({ color: EMPTY, label: L('Nobody lived there yet', 'Todavía no vivía nadie') });
+  items.push({ color: BEYOND, label: L('Not on this map yet', 'Todavía no está en este mapa') });
+  return {
+    kind: 'categories', title: viewTitle(view, when), items,
+    note: y < 1850 && view === 'home' ? L('Estimates by zone. Languages never had sharp borders. Tap a place for its history.', 'Estimaciones por zona. Las lenguas nunca tuvieron fronteras nítidas. Toca un lugar para ver su historia.') : L('Tap a place for the history of its languages.', 'Toca un lugar para ver la historia de sus lenguas.'),
+    actions: [open],
+  };
+}
+
+/** A tap on the map: the zone there. */
+export function tapZone(lon: number, lat: number): boolean {
+  if (!ready() || yearNow() < FIRST) return false;
+  const id = zoneAt(lon, lat);
+  if (id) hooks.place(id);
+  return !!id;
+}
+
+export const tonguesLayer: LayerDef = {
+  id: LAYER, category: 'people', icon: '🗣️', kind: 'fill', defaultOpacity: 0.94,
+  name: { en: 'Languages through time', es: 'Las lenguas en el tiempo' },
+  desc: { en: 'What people spoke in Europe and on North Africa’s coast at any date from 500 BC to today: at home, at court and in writing. Latin turning into Spanish, French, Italian and Romanian, the Germanic languages on the move, and the ones that vanished. Go back in time, or tap a place.', es: 'Lo que la gente hablaba en Europa y en la costa del norte de África en cualquier fecha, desde 500 a. C. hasta hoy: en casa, en la corte y por escrito. El latín que se vuelve español, francés, italiano y rumano, las lenguas germánicas en movimiento y las que desaparecieron. Vuelve atrás en el tiempo o toca un lugar.' },
+  keywords: 'language languages latin romance germanic celtic slavic old english old norse french spanish german italian dialect dialects history of languages linguistics extinct dead languages court gothic gaulish lengua lenguas idioma idiomas latín romances germánicas dialecto dialectos historia de las lenguas lingüística extintas muertas corte',
+  credit: 'Written for Mundora from the work of historians of the languages; zones from Natural Earth’s provinces (public domain)',
+  then: { what: { en: 'The languages of the date', es: 'Las lenguas de la fecha' }, from: FIRST },
+  options: [
+    { id: 'view', label: { en: 'Show', es: 'Mostrar' }, type: 'select', default: 'home', choices: [
+      { value: 'home', icon: '🏠', label: { en: 'Spoken at home', es: 'Hablado en casa' } },
+      { value: 'court', icon: '👑', label: { en: 'Spoken at court', es: 'Hablado en la corte' } },
+      { value: 'written', icon: '🖋️', label: { en: 'Written', es: 'Escrito' } },
+    ] },
+    { id: 'by', label: { en: 'Colour by', es: 'Colorear por' }, type: 'select', default: 'lang', choices: [
+      { value: 'lang', label: { en: 'Each language', es: 'Cada lengua' } },
+      { value: 'branch', label: { en: 'Family of languages', es: 'Familia de lenguas' } },
+    ] },
+    { id: 'word', label: { en: 'Names on the map', es: 'Nombres en el mapa' }, type: 'select', default: '', choices: [
+      { value: '', icon: '🔤', label: { en: 'The languages’ names', es: 'Los nombres de las lenguas' } },
+      ...WORDS().map((w) => ({ value: w.v, icon: w.i, label: w.l, group: { en: 'A word, as each place said it', es: 'Una palabra, como la decía cada lugar' } })),
+    ] },
+    { id: 'states', label: { en: 'Names of the countries and kingdoms too', es: 'También los nombres de los países y reinos' }, type: 'toggle', default: false },
+  ],
+  quietNames: (inst) => inst.options.states !== true,
+  async load() { await loadTongues(); },
+  onOptionsChanged() { LC.requestRender(); },
+  onWhen() { LC.requestRender(); },
+  drawFill, drawOverlay, labels, legend,
+  tap: (lon, lat, _inst, ui) => !window.atlas?.then.hasCityAt(ui.x, ui.y) && tapZone(lon, lat),
+};
+function WORDS() {
+  return [
+    { v: 'mother', i: '👩', l: { en: 'Mother', es: 'Madre' } }, { v: 'water', i: '💧', l: { en: 'Water', es: 'Agua' } }, { v: 'fire', i: '🔥', l: { en: 'Fire', es: 'Fuego' } }, { v: 'night', i: '🌙', l: { en: 'Night', es: 'Noche' } },
+    { v: 'sun', i: '☀️', l: { en: 'Sun', es: 'Sol' } }, { v: 'hand', i: '✋', l: { en: 'Hand', es: 'Mano' } }, { v: 'heart', i: '❤️', l: { en: 'Heart', es: 'Corazón' } }, { v: 'milk', i: '🥛', l: { en: 'Milk', es: 'Leche' } },
+    { v: 'fish', i: '🐟', l: { en: 'A fish', es: 'Un pez' } }, { v: 'house', i: '🏠', l: { en: 'House', es: 'Casa' } }, { v: 'three', i: '3️⃣', l: { en: 'Three', es: 'Tres' } }, { v: 'good', i: '👍', l: { en: 'Good', es: 'Bueno' } },
+  ];
+}

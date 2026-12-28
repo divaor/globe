@@ -1,0 +1,283 @@
+#!/usr/bin/env node
+// Languages through time: checks langs.json, zones/*.json and words/*.json (README.md) and writes public/data/tongues/:
+// index.json (languages, zones and their three timelines), who.json (the notes), words.json and zones.json (the shapes).
+//
+//   node scripts/data/tongues/build-tongues.mjs                       build (--shapes: the shapes too)
+//   node scripts/data/tongues/build-tongues.mjs --check               check, and that what is published is up to date
+//   node scripts/data/tongues/build-tongues.mjs --set iberia          check one zone file (or several, with commas; --at 1200 prints it at a date)
+//   node scripts/data/tongues/build-tongues.mjs --set iberia --out DIR  build only that set, shapes too, into DIR (to look at it)
+//   node scripts/data/tongues/build-tongues.mjs --words               check words/*.json only
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { feature } from 'topojson-client';
+import polygonClipping from 'polygon-clipping';
+
+const HERE = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(HERE, '../../..');
+const args = process.argv.slice(2);
+const arg = (n) => (args.includes(n) ? args[args.indexOf(n) + 1] : null);
+const OUT = arg('--out') ? path.resolve(arg('--out')) : path.join(ROOT, 'public/data/tongues');
+const CHECK = args.includes('--check'), ONE = arg('--set'), AT = arg('--at'), WORDS = args.includes('--words');
+const read = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
+const errors = [], warnings = [];
+const err = (m) => errors.push(m), warn = (m) => warnings.push(m);
+const FIRST = -500, LAST = 2020;
+
+/** The countries each set covers, whole (the Atlantic islands included, the far territories not). */
+export const SETS = {
+  iberia: ['ESP', 'PRT', 'AND', 'GIB'],
+  'france-low': ['FRA', 'BEL', 'LUX', 'NLD', 'MCO', 'JEY', 'GGY'],
+  'italy-africa': ['ITA', 'SMR', 'VAT', 'MLT', 'TUN', 'DZA', 'LBY', 'MAR'],
+  'germany-alps': ['DEU', 'AUT', 'CHE', 'LIE', 'CZE'],
+  north: ['DNK', 'SWE', 'NOR', 'ISL', 'FRO', 'FIN', 'ALA', 'EST', 'LVA', 'LTU', 'RUS:Kaliningrad'],
+  'britain-ireland': ['GBR', 'IRL', 'IMN'],
+  'east-balkans': ['POL', 'SVK', 'HUN', 'ROU', 'MDA', 'SVN', 'HRV', 'BIH', 'SRB', 'MNE', 'XKX', 'MKD', 'ALB', 'GRC', 'BGR'],
+};
+const BOX = [-32, 18, 45, 72.5];
+
+// ---- Languages -----------------------------------------------------------------------------------------------------
+const G5 = ['en', 'es', 'pt', 'fr', 'de'];
+const langs = read(path.join(HERE, 'langs.json'));
+const BR = new Map(langs.branches.map((b) => [b.id, b])), LANG = new Map(langs.langs.map((l) => [l.id, l])), DIA = new Map(langs.dialects.map((d) => [d.id, d]));
+const five = (w, n) => { for (const g of G5) if (!n?.[g]) err(`${w}: no name in ${g}`); };
+for (const b of langs.branches) five(`branch ${b.id}`, b.name);
+for (const l of langs.langs) {
+  five(l.id, l.name);
+  if (!BR.has(l.branch)) err(`${l.id}: no branch ${l.branch}`);
+  if (!/^#[0-9a-f]{6}$/.test(l.color)) err(`${l.id}: colour`);
+  let p = -Infinity; for (const s of l.stages ?? []) { five(`${l.id} ${s.y}`, s.name); if (s.y <= p) err(`${l.id}: stages out of order`); p = s.y; }
+}
+for (const d of langs.dialects) { five(d.id, d.name); if (!LANG.has(d.of)) err(`${d.id}: no language ${d.of}`); if (LANG.has(d.id)) err(`${d.id}: a language and a dialect`); }
+const langOf = (c) => LANG.get(DIA.get(c)?.of ?? c);
+
+// ---- Timelines -----------------------------------------------------------------------------------------------------
+/** "-500 celtiberian60 latin*; 100 latin*" → [[-500, {celtiberian: 60, latin: 40}], …] */
+function homeOf(w, text) {
+  const out = []; let prev = -Infinity;
+  for (const part of String(text ?? '').split(';').map((s) => s.trim()).filter(Boolean)) {
+    const [ys, ...rest] = part.split(/\s+/), y = Number(ys);
+    if (!Number.isInteger(y)) { err(`${w}: "${part}" doesn't start with a year`); continue; }
+    if (y <= prev) err(`${w}: ${y} comes after ${prev}`); prev = y;
+    if (rest.length === 1 && rest[0] === 'x') { out.push([y, { x: 100 }]); continue; }
+    const m = {}; let star = null, sum = 0;
+    for (const c of rest) {
+      const r = /^([a-z][a-z-]*?)(\*|\d+(?:\.\d+)?)$/.exec(c);
+      if (!r) { err(`${w}: ${y}: can't read "${c}"`); continue; }
+      const l = langOf(r[1]);
+      if (!l) { err(`${w}: ${y}: no language "${r[1]}"`); continue; }
+      if (y < l.from - 1 || (l.to != null && y > l.to)) err(`${w}: ${y}: ${r[1]} is told from ${l.from}${l.to != null ? ` to ${l.to}` : ''}`);
+      if (r[1] in m) err(`${w}: ${y}: ${r[1]} twice`);
+      if (r[2] === '*') { if (star) err(`${w}: ${y}: two *`); star = r[1]; m[star] = 0; } else { m[r[1]] = Number(r[2]); sum += Number(r[2]); }
+    }
+    if (star) { m[star] = Math.round((100 - sum) * 10) / 10; if (m[star] <= 0) err(`${w}: ${y}: nothing left for ${star}`); } else if (Math.abs(sum - 100) > 0.05) err(`${w}: ${y}: adds up to ${sum}`);
+    if (Object.keys(m).length > 5) err(`${w}: ${y}: more than 5 languages`);
+    out.push([y, m]);
+  }
+  ends(w, out);
+  // A language must not be there at the end of a straight line before it was born, nor after it was gone.
+  for (let i = 1; i < out.length; i++) {
+    const [a, A] = out[i - 1], [b, B] = out[i];
+    for (const c of Object.keys(B)) { const l = langOf(c); if (l && !(c in A) && a < l.from - 40 && b - a > 60 && B[c] > 5) warn(`${w}: ${c} grows from ${a}, but it is told from ${l.from}: write a date near ${l.from}`); }
+    for (const c of Object.keys(A)) { const l = langOf(c); if (l?.to != null && !(c in B) && b > l.to + 60 && A[c] > 5) warn(`${w}: ${c} fades until ${b}, but it is told until ${l.to}: write a date near ${l.to}`); }
+  }
+  return out;
+}
+const ends = (w, out) => { if (out[0]?.[0] !== FIRST) err(`${w}: starts at ${out[0]?.[0]}, not ${FIRST}`); if (out.at(-1)?.[0] !== LAST) err(`${w}: ends at ${out.at(-1)?.[0]}, not ${LAST}`); };
+/** "-133 latin; 480 latin gothic; 700 -" → [[-133, ['latin']], …] */
+function stepsOf(w, text) {
+  const out = []; let prev = -Infinity;
+  for (const part of String(text ?? '').split(';').map((s) => s.trim()).filter(Boolean)) {
+    const [ys, ...rest] = part.split(/\s+/), y = Number(ys);
+    if (!Number.isInteger(y)) { err(`${w}: "${part}" doesn't start with a year`); continue; }
+    if (y <= prev) err(`${w}: ${y} comes after ${prev}`); prev = y;
+    const l = rest.filter((c) => c !== '-');
+    if (!rest.length) err(`${w}: ${y}: nothing after the year (- for none)`);
+    if (l.length > 3) err(`${w}: ${y}: more than 3`);
+    if (new Set(l).size !== l.length) err(`${w}: ${y}: one twice`);
+    for (const c of l) { const g = langOf(c); if (!g) err(`${w}: ${y}: no language "${c}"`); else if (y < g.from - 1) err(`${w}: ${y}: ${c} is told from ${g.from}`); }
+    out.push([y, l]);
+  }
+  ends(w, out);
+  return out;
+}
+
+// ---- Zones ---------------------------------------------------------------------------------------------------------
+const topo = read(path.join(ROOT, 'public/data/base/admin1.json'));
+const adm = new Map(); // "ESP:Burgos" → geometries (some provinces come in several)
+for (const g of topo.objects.admin1.geometries) {
+  const p = g.properties;
+  if (!p.n || p.lx < BOX[0] || p.lx > BOX[2] || p.ly < BOX[1] || p.ly > BOX[3]) continue;
+  const k = `${p.a}:${p.n}`; if (!adm.has(k)) adm.set(k, []); adm.get(k).push(g);
+}
+const names = fs.existsSync(path.join(HERE, 'zones')) ? fs.readdirSync(path.join(HERE, 'zones')).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)).sort() : [];
+const sets = ONE ? ONE.split(',') : names;
+const zones = [], cuts = new Map(), seen = new Set();
+const tidy = (w, s) => {
+  if (/[—]/.test(s)) err(`${w}: an em dash`);
+  if (/[’‘“”]/.test(s)) err(`${w}: curly quotes (straight ones here)`);
+  if (/\b(BCE|CE)\b/.test(s)) err(`${w}: BCE or CE`);
+  if (/\s{2,}|^\s|\s$/.test(s)) err(`${w}: stray spaces`);
+};
+const text2 = (w, t, en, es) => {
+  for (const [g, max] of [['en', en], ['es', es]]) { const s = t?.[g]; if (!s) { err(`${w}: no ${g}`); continue; } if (s.length > max) err(`${w}: ${g} has ${s.length} characters, the most is ${max}`); tidy(`${w} ${g}`, s); }
+};
+if (!WORDS) for (const s of sets) {
+  if (!SETS[s]) { err(`no set called ${s} (${Object.keys(SETS).join(', ')})`); continue; }
+  const d = read(path.join(HERE, 'zones', `${s}.json`));
+  for (const [n, ring] of Object.entries(d.cuts ?? {})) { if (!Array.isArray(ring) || ring.length < 3 || ring.some((p) => p.length !== 2)) err(`${s}: cut ${n} isn't a polygon`); cuts.set(`${s}/${n}`, ring); }
+  const mine = new Set([...adm.keys()].filter((k) => SETS[s].includes(k.slice(0, 3)) || SETS[s].includes(k)));
+  const whole = new Set(), cutUsed = new Map();
+  for (const z of d.zones) {
+    const w = `${s}: ${z.id}`;
+    if (!/^[a-z]{2}-[a-z0-9-]+$/.test(z.id ?? '')) err(`${w}: id`);
+    if (seen.has(z.id)) err(`${w}: twice`); seen.add(z.id);
+    text2(`${w} name`, z.name, 44, 50);
+    if (!z.adm?.length) err(`${w}: no adm`);
+    for (const a of z.adm ?? []) {
+      const [k, c] = a.split('@');
+      if (!adm.has(k)) { err(`${w}: no province ${k}`); continue; }
+      if (!mine.has(k)) err(`${w}: ${k} isn't in the set`);
+      if (c) { if (!cuts.has(`${s}/${c}`)) err(`${w}: no cut ${c}`); const l = cutUsed.get(k) ?? []; if (l.includes(c)) err(`${w}: ${a} is in two zones`); l.push(c); cutUsed.set(k, l); } else { if (whole.has(k)) err(`${w}: ${k} is in two zones`); whole.add(k); }
+    }
+    const home = homeOf(`${w} home`, z.home), court = stepsOf(`${w} court`, z.court), written = stepsOf(`${w} written`, z.written);
+    const who = z.who ?? []; let p = -Infinity;
+    if (who.length < 4 || who.length > 9) err(`${w}: ${who.length} notes in who (4 to 9)`);
+    who.forEach((n, i) => { if (!Number.isInteger(n.y) || n.y < p) err(`${w}: who ${i}: year out of order`); p = n.y; text2(`${w} who ${n.y}`, n.t, 190, 230); });
+    zones.push({ id: z.id, set: s, name: z.name, adm: z.adm ?? [], at: z.at, home, court, written, who });
+  }
+  for (const k of mine) if (!whole.has(k) && !cutUsed.has(k)) err(`${s}: ${k} is in no zone`);
+  if (d.zones.length < 20) warn(`${s}: only ${d.zones.length} zones`);
+}
+
+// ---- Words ---------------------------------------------------------------------------------------------------------
+const WDIR = path.join(HERE, 'words');
+const wfiles = fs.existsSync(WDIR) && !ONE ? fs.readdirSync(WDIR).filter((f) => f.endsWith('.json')).sort() : [];
+const words = wfiles.length ? { words: langs.words, said: {} } : null;
+if (words) {
+  const W = new Set(langs.words.map((x) => x.id));
+  for (const x of langs.words) five(`word ${x.id}`, x.name);
+  for (const f of wfiles) for (const [c, l] of Object.entries(read(path.join(WDIR, f)))) { if (words.said[c]) err(`words: ${c} is in two files`); words.said[c] = l; }
+  for (const [c, list] of Object.entries(words.said)) {
+    const l = LANG.get(c); if (!l) { err(`words: no language ${c}`); continue; }
+    let p = -Infinity;
+    for (const s of list) {
+      const w = `words ${c} ${s.y}`;
+      if (!Number.isInteger(s.y) || s.y <= p) err(`${w}: out of order`); p = s.y;
+      if (!['attested', 'rebuilt'].includes(s.sure)) err(`${w}: sure`);
+      if (s.now != null && s.now !== true) err(`${w}: now is true or left out`);
+      for (const [k, v] of Object.entries(s.w ?? {})) { if (!W.has(k)) err(`${w}: no word ${k}`); if (typeof v !== 'string' || !v || v.length > 40) err(`${w}: ${k}`); }
+      if (Object.keys(s.w ?? {}).length < 3 && !s.line && !s.note) err(`${w}: hardly anything`);
+      for (const k of Object.keys({ ...(s.lat ?? {}), ...(s.say ?? {}) })) if (!s.w?.[k]) err(`${w}: ${k} said, not written`);
+      if (s.line) { if (!s.line.text || s.line.text.length > 140) err(`${w}: line`); text2(`${w} line means`, s.line.means, 180, 215); text2(`${w} line from`, s.line.from, 110, 130); }
+      if (s.note) text2(`${w} note`, s.note, 200, 240);
+    }
+    const st = l.stages?.map((x) => x.y) ?? [];
+    if (st.length && list.length < st.length) warn(`words ${c}: ${list.length} of ${st.length} stages`);
+  }
+  for (const l of langs.langs) if (!words.said[l.id] && l.id !== 'unknown') warn(`words: nothing for ${l.id}`);
+}
+
+// ---- Moments -------------------------------------------------------------------------------------------------------
+const moments = fs.existsSync(path.join(HERE, 'moments.json')) ? read(path.join(HERE, 'moments.json')).moments : [];
+moments.forEach((m, i) => {
+  const w = `moment ${m.y}`;
+  if (!Number.isInteger(m.y) || m.y < FIRST || m.y > LAST || (i && m.y <= moments[i - 1].y)) err(`${w}: out of order`);
+  if (!(m.at?.length === 2 && m.at[0] > BOX[0] && m.at[0] < BOX[2] && m.at[1] > BOX[1] && m.at[1] < BOX[3])) err(`${w}: at`);
+  if (m.view && !['home', 'court', 'written'].includes(m.view)) err(`${w}: view`);
+  if (!m.icon) err(`${w}: icon`);
+  text2(`${w} t`, m.t, 60, 72); text2(`${w} x`, m.x, 330, 400);
+});
+
+// ---- A date in the terminal ----------------------------------------------------------------------------------------
+const mixAt = (home, y) => {
+  let i = home.findIndex((h) => h[0] > y); if (i < 0) return home.at(-1)[1]; if (i === 0) return home[0][1];
+  const [a, A] = home[i - 1], [b, B] = home[i], t = (y - a) / (b - a), o = {};
+  if (A.x) return A;
+  for (const k of new Set([...Object.keys(A), ...Object.keys(B)])) { const v = (A[k] ?? 0) + ((B[k] ?? 0) - (A[k] ?? 0)) * t; if (v > 0.5) o[k] = Math.round(v); }
+  return o;
+};
+const stepAt = (st, y) => { let r = st[0]?.[1] ?? []; for (const [d, l] of st) if (d <= y) r = l; return r; };
+if (AT != null && !errors.length) for (const z of zones) console.log(`${z.id.padEnd(26)} ${Object.entries(mixAt(z.home, +AT)).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ${v}`).join(', ')}  | court: ${stepAt(z.court, +AT).join(', ') || '-'} | written: ${stepAt(z.written, +AT).join(', ') || '-'}`);
+
+// ---- Shapes --------------------------------------------------------------------------------------------------------
+// The app's own provinces are drawn with few points. The zones are cut from Natural Earth's own (the file build-base.mjs
+// --download leaves in .cache/ne), found by the same names; a province it doesn't have keeps the app's shape.
+const NE = path.join(ROOT, '.cache/ne/ne_10m_admin_1_states_provinces.geojson');
+function fine() {
+  if (!fs.existsSync(NE)) { console.log(`no ${path.relative(ROOT, NE)} (node scripts/data/build-base.mjs --download): the app's coarser provinces are used`); return new Map(); }
+  const out = new Map(), str = (v) => (typeof v === 'string' ? v.trim() : ''), iso = { SAH: 'ESH', KOS: 'XKX', ALD: 'ALA', PSX: 'PSE', SDS: 'SSD' };
+  for (const f of read(NE).features) {
+    const p = f.properties, c = iso[p.adm0_a3] ?? p.adm0_a3, k = [`${c}:${str(p.name_en)}`, `${c}:${str(p.name)}`].find((x) => adm.has(x)) ?? `${c}:${str(p.name_en) || str(p.name)}`;
+    if (!(p.longitude > BOX[0] && p.longitude < BOX[2] && p.latitude > BOX[1] && p.latitude < BOX[3])) continue;
+    if (!out.has(k)) out.set(k, []); out.get(k).push(...(f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates));
+  }
+  // Morocco's regions were redrawn: where most of a country's are not there, all of it keeps the app's shapes, so that no gap is left.
+  const used = [...new Set(zones.flatMap((z) => z.adm.map((a) => a.split('@')[0])))], by = new Map();
+  for (const k of used) { const c = k.slice(0, 3), n = by.get(c) ?? [0, 0]; n[0]++; if (!out.has(k)) n[1]++; by.set(c, n); }
+  for (const [c, [all, not]] of by) if (not * 2 > all) for (const k of used) if (k.startsWith(`${c}:`)) out.delete(k);
+  return out;
+}
+/** Every zone as GeoJSON: whole provinces, and the pieces of the cut ones. */
+function geojson(from) {
+  const parts = [], of = new Map(), coarse = [];
+  for (const z of zones) for (const a of z.adm) { const [k, c] = a.split('@'); if (!adm.has(k)) continue; if (c) { const l = of.get(k) ?? []; l.push([z.set, c]); of.set(k, l); } }
+  const coords = (k) => { const n = from?.get(k); if (n) return n; if (from) coarse.push(k); return adm.get(k).filter((g) => g.type).flatMap((g) => { const f = feature(topo, g).geometry; return f.type === 'Polygon' ? [f.coordinates] : f.coordinates; }); };
+  const ringOf = (s, c) => { const r = cuts.get(`${s}/${c}`); return [[...r, r[0]]]; };
+  for (const z of zones) for (const a of z.adm) {
+    const [k, c] = a.split('@');
+    if (!adm.has(k)) continue;
+    let m = coords(k);
+    if (c) {
+      // Where two cuts overlap, the first one named keeps the piece.
+      m = polygonClipping.intersection(m, ringOf(z.set, c));
+      const list = of.get(k); for (const [s, o] of list.slice(0, list.findIndex((x) => x[1] === c))) if (m.length) m = polygonClipping.difference(m, ringOf(s, o));
+    } else for (const [s, o] of of.get(k) ?? []) if (m.length) m = polygonClipping.difference(m, ringOf(s, o));
+    if (!m.length) { if (c) err(`${z.id}: nothing is left of ${a}`); continue; } // the Vatican has no shape in the app's provinces
+    parts.push({ type: 'Feature', properties: { id: z.id }, geometry: { type: 'MultiPolygon', coordinates: m } });
+  }
+  if (coarse.length) console.log(`${coarse.length} provinces in the app's coarser shapes: ${coarse.slice(0, 40).join(', ')}`);
+  return { type: 'FeatureCollection', features: parts };
+}
+async function shapes() {
+  const { default: mapshaper } = await import('mapshaper');
+  const { rewindTopology } = await import('../winding.mjs');
+  const res = await mapshaper.applyCommands(`-i in.json snap -simplify ${arg('--keep') ?? '30%'} keep-shapes -dissolve id -clean -o out.json format=topojson quantization=60000`, { 'in.json': JSON.stringify(geojson(fine())) });
+  const out = JSON.parse(Object.values(res)[0].toString());
+  out.objects = { zones: out.objects[Object.keys(out.objects)[0]] };
+  rewindTopology(out);
+  const got = new Set(out.objects.zones.geometries.map((x) => x.properties.id));
+  for (const z of zones) if (!got.has(z.id)) err(`${z.id} has no shape`);
+  return JSON.stringify(out);
+}
+if (ONE && !errors.length) geojson(); // the cuts leave something
+
+// ---- Out -----------------------------------------------------------------------------------------------------------
+const done = () => {
+  if (args.includes('--lint')) for (const w of warnings) console.log(`! ${w}`);
+  if (errors.length) { for (const e of errors) console.log(`✗ ${e}`); console.log(`${errors.length} errors`); process.exit(1); }
+};
+done();
+const pack = (st) => st.map(([y, m]) => [y, m]);
+const files = {
+  'index.json': JSON.stringify({ about: 'Languages through time (scripts/data/tongues): the languages, and each zone with what was spoken at home (per cent, changing in a straight line between dates), at court and in writing (from each date on).', branches: langs.branches, langs: langs.langs, dialects: langs.dialects, zones: zones.map((z) => ({ id: z.id, set: z.set, name: z.name, ...(z.at ? { at: z.at } : {}), home: pack(z.home), court: pack(z.court), written: pack(z.written) })) }),
+  // The notes are the biggest part: one file for each set, read when a place of it is tapped.
+  ...Object.fromEntries([...new Set(zones.map((z) => z.set))].map((s) => [`who-${s}.json`, JSON.stringify(Object.fromEntries(zones.filter((z) => z.set === s).map((z) => [z.id, z.who.map((n) => [n.y, n.t])])))])),
+  // What the search needs before the section is opened.
+  'names.json': JSON.stringify(langs.langs.map((l) => ({ id: l.id, from: l.from, ...(l.to != null ? { to: l.to } : {}), n: l.name, ...(l.stages ? { stages: l.stages.map((x) => ({ y: x.y, n: x.name })) } : {}) }))),
+  'moments.json': JSON.stringify(moments),
+  ...(words ? { 'words.json': JSON.stringify(words) } : {}),
+};
+const say = `ok: ${zones.length} zones in ${sets.length} sets, ${zones.reduce((n, z) => n + z.who.length, 0)} notes, ${words ? Object.keys(words.said).length : 0} languages with words; ${warnings.length} warnings (--lint lists them)`;
+if ((ONE && !arg('--out')) || WORDS) { console.log(say); process.exit(0); }
+if (CHECK) {
+  for (const [f, t] of Object.entries(files)) if (!fs.existsSync(path.join(OUT, f)) || fs.readFileSync(path.join(OUT, f), 'utf8') !== t) err(`${f} is not up to date: run node scripts/data/tongues/build-tongues.mjs`);
+  const s = path.join(OUT, 'zones.json');
+  if (!fs.existsSync(s)) err('zones.json missing: run with --shapes'); else { const got = new Set(read(s).objects.zones.geometries.map((x) => x.properties.id)); for (const z of zones) if (!got.has(z.id)) err(`${z.id} has no shape: run with --shapes`); }
+  done(); console.log(say); process.exit(0);
+}
+fs.mkdirSync(OUT, { recursive: true });
+for (const [f, t] of Object.entries(files)) fs.writeFileSync(path.join(OUT, f), t);
+if (args.includes('--shapes') || !fs.existsSync(path.join(OUT, 'zones.json'))) { const t = await shapes(); done(); fs.writeFileSync(path.join(OUT, 'zones.json'), t); }
+console.log(say);
+console.log(Object.keys(files).concat('zones.json').map((f) => `${f} ${(fs.statSync(path.join(OUT, f)).size / 1024).toFixed(0)} KB`).join(', '));

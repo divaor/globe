@@ -1044,6 +1044,9 @@ export class Renderer {
     bg.beginPath(); bg.arc(x, y, R * 1.25, 0, Math.PI * 2); bg.fill();
   }
 
+  /** A filter on the map has names of its own there, in place of the countries' and islands'. */
+  quiet() { return this.layerLabels && this.layers.some((l) => l.ready && l.def.quietNames?.(l)); }
+
   private baseLabels(rc: RenderCtx) {
     const { view, theme: th, labels } = rc;
     const wz = view.webZoom;
@@ -1052,7 +1055,7 @@ export class Renderer {
     // A filter that names the countries its own way (what they call themselves), in place of the map's names.
     const namer = this.layerLabels ? [...this.layers].reverse().find((l) => l.ready && l.def.countryName) : undefined;
     const alone = !!namer?.def.onlyCountryNames?.(namer);
-    if (set.countries || namer) {
+    if ((set.countries && !this.quiet()) || namer) {
       // The top filter's value for each country goes under its name (fertility "4.5", "Spanish"...).
       const valueLayer = set.values ? [...this.layers].reverse().find((l) => l.ready && !l.def.hidden && l.def.valueLabel) : undefined;
       for (const s of rc.visibleShapes(rc.level.countries)) {
@@ -1148,7 +1151,7 @@ export class Renderer {
    */
   islandLabels(rc: RenderCtx) {
     const set = this.settings.labels;
-    if (!set.countries || set.islands === false || !this.islands.length || this.worldStyle) return;
+    if (!set.countries || set.islands === false || !this.islands.length || this.worldStyle || this.quiet()) return;
     const { view, theme: th, labels } = rc;
     const wz = view.webZoom;
     for (const i of this.islands) {

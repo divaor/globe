@@ -200,6 +200,8 @@ export interface LayerDef {
   countryName?(countryId: string, inst: LayerInstance): { text: string; sub?: string } | null;
   /** With `countryName`: the map's other names (cities, regions, islands, seas) are left out. */
   onlyCountryNames?(inst: LayerInstance): boolean;
+  /** The names of the countries, and of the states of a past date, are left out: the filter has names of its own there (v0.108.0). */
+  quietNames?(inst: LayerInstance): boolean;
   info?(countryId: string, inst: LayerInstance, lang: Lang): InfoRow[] | null;
   pick?(lon: number, lat: number, inst: LayerInstance, lang: Lang): InfoRow[] | null;
   /**

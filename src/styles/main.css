@@ -2417,3 +2417,30 @@ button.rel-row { cursor: pointer; }
 .customs-bar i { display: block; height: 100%; border-radius: var(--r-xs); background: #7048e8; }
 .customs-role-in { display: flex; flex-direction: column; gap: 6px; padding: 0 11px 11px 45px; font-size: var(--fs-sm); }
 .customs-unfree { color: var(--danger); font-weight: var(--fw-semi); font-size: var(--fs-sm); }
+
+/* Languages through time (v0.108.0): what the religions' section doesn't have. */
+.tng-now { padding: 10px 12px; border-radius: var(--r-md); border: 1px solid var(--line); background: var(--chip); line-height: 1.5; }
+.tng-now p { margin: 4px 0 8px; }
+.tng-sub { font-size: var(--fs-xs); font-weight: 750; color: var(--muted); margin-top: 6px; }
+.tng-spoke, .tng-who, .tng-said { display: flex; flex-direction: column; gap: 6px; }
+.tng-who p { line-height: 1.5; }
+.tng-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 4px 14px; }
+.tng-line { margin: 0; padding: 8px 12px; border-left: 3px solid var(--accent); display: flex; flex-direction: column; gap: 3px; line-height: 1.45; }
+.tng-line-t { font-size: var(--fs-md); font-weight: var(--fw-semi); font-style: italic; }
+.tng-line-t.plain { font-style: normal; }
+.tng-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px 10px; }
+.tng-grid > div { display: flex; flex-direction: column; min-width: 0; overflow-wrap: anywhere; }
+.tng-grid small { font-weight: 400; color: var(--muted); }
+.tng-branch { display: flex; flex-direction: column; gap: 4px; margin-bottom: 8px; }
+.tng-branch-n { display: inline-flex; align-items: center; color: var(--muted); }
+.tng-moments { display: flex; flex-direction: column; }
+.tng-note { display: grid; grid-template-columns: minmax(0, 5.5em) 1fr; gap: 10px; width: 100%; padding: 8px 6px; border: 0; border-bottom: 1px solid var(--line); background: none; color: inherit; font: inherit; font-size: var(--fs-sm); line-height: 1.45; text-align: left; cursor: pointer; }
+.tng-note.on { background: var(--chip); border-radius: var(--r-xs); }
+.tng-langs { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+.tng-lang { display: flex; flex-direction: column; gap: 2px; padding: 8px 10px; border: 1px solid var(--line); border-left: 5px solid var(--rel); border-radius: var(--r-md); background: var(--chip); color: inherit; font: inherit; font-size: var(--fs-sm); text-align: left; cursor: pointer; }
+.tng-title { display: flex; align-items: center; font-size: var(--fs-xl); }
+.tng-scroll { overflow-x: auto; }
+.tng-table { border-collapse: collapse; font-size: var(--fs-sm); }
+.tng-table th, .tng-table td { padding: 5px 12px 5px 0; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
+.tng-table tbody th { color: var(--muted); font-weight: 400; }
+.tng-table td { font-weight: var(--fw-semi); }

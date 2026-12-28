@@ -97,7 +97,7 @@ export class SearchBox {
     if (this.asked || this.provider()) return;
     this.asked = true;
     try {
-      const [a, p, f, w, st, o] = await Promise.all([import('../search/aliases'), import('../search/places'), import('../search/filters'), import('../search/past'), import('../search/stories'), import('../layers/packs/ownnames')]);
+      const [a, p, f, w, st, o] = await Promise.all([import('../search/aliases'), import('../search/places'), import('../search/filters'), import('../search/past'), import('../search/stories'), import('../layers/packs/ownnames'), import('../tongues/search').then((m) => m.loadTongueNames()).catch(() => {})]);
       const shell = window.atlas!.shell;
       this.aliases = a.findAliases;
       this.filters = (q, s, k) => f.searchFilters(this.app, shell, q, s, k?.filter);
