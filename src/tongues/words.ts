@@ -70,7 +70,7 @@ export function wordPage(it: Trip | OldText, host: WordHost, bar: HTMLElement[])
   const follow = (i: number) => setShow(trip ? { trip, step: i } : { text: text!, step: i });
   const go = (x: { y: number; at: [number, number] }, i: number) => { host.stop(); follow(i); host.date(x.y); host.fly(x.at, 24); };
   const steps = trip
-    ? stepper<Stop>({ title: L('Its journey', 'Su viaje'), every: L('Every stop', 'Todas las paradas'), items: trip.stops, y: (s) => s.y, line: (s) => h('span', null, h('b', null, word(s.w)), ` · ${anyName(s.lang, s.y)}`), body: (_, i) => said(trip, i), go })
+    ? stepper<Stop>({ title: L('Its journey', 'Su recorrido'), every: L('Every stop', 'Todas las paradas'), items: trip.stops, y: (s) => s.y, line: (s) => h('span', null, h('b', null, word(s.w)), ` · ${anyName(s.lang, s.y)}`), body: (_, i) => said(trip, i), go })
     : stepper<TextVersion>({ title: L('Its versions', 'Sus versiones'), every: L('Every version', 'Todas las versiones'), items: text!.versions, y: (v) => v.y, line: (v) => h('span', null, h('b', null, v.name ? t5(v.name) : anyName(v.lang, v.y)), `: ${v.text.length > 60 ? `${v.text.slice(0, 58)}…` : v.text}`), body: (v) => version(v), go });
   const back = h('button', { type: 'button', class: 'pill sm', 'data-tng': 'back' }, icon(ChevronLeft, 15), L('All words', 'Todas las palabras'));
   back.addEventListener('click', () => host.back());
