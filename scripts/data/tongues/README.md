@@ -1,0 +1,96 @@
+# Languages through time
+
+What people spoke in each part of Europe at any date from 500 BC to today, what their rulers' court spoke, what was written
+there, and who lived there. The first region told is Europe and the old Roman shore of Africa, for the Romance and the
+Germanic languages and everything they replaced, met or lived beside.
+
+| Part | What it holds |
+|---|---|
+| `langs.json` | the languages: branch, colour, dates, the names of their stages (Old English, Middle English…), and dialects |
+| `zones/<set>.json` | the zones of the map and the history of each: home, court, written, who |
+| `words/*.json` | twelve everyday words and a line of real text in each language and stage |
+
+`node scripts/data/tongues/build-tongues.mjs` checks all of it and writes `public/data/tongues/`. `--check` only checks.
+`--set <name>` checks one zone file (with `--out DIR` it also builds that set alone, shapes too, into DIR). `--at <year> [--set <name>]` prints every zone at a date. `--shapes` makes the shapes again.
+
+## The zones
+
+A zone is an area that shared one language history: finer where languages met or changed (Alsace, Lower Brittany, Aran), wider
+where they didn't. It is made of whole provinces of `public/data/base/admin1.json`, and cut where a language border ran through one.
+
+```
+{ "cuts": { "benrath-north": [[6.0, 51.3], [8.0, 51.4], …] },
+  "zones": [ {
+    "id": "es-old-castile", "name": { "en": "Old Castile", "es": "Castilla la Vieja" },
+    "adm": ["ESP:Burgos", "ESP:Segovia", "DEU:Lower Saxony@benrath-north"],
+    "home": "-500 celtiberian*; -50 celtiberian60 latin*; 100 latin*; 750 spanish*; 2020 spanish*",
+    "court": "-500 -; -133 latin; 480 latin gothic; 711 arabic latin; 850 latin; 1230 spanish; 2020 spanish",
+    "written": "-500 -; -100 latin celtiberian; 200 latin; 1230 spanish latin; 1650 spanish; 2020 spanish",
+    "who": [ { "y": -500, "t": { "en": "…", "es": "…" } }, … ] } ] }
+```
+
+- `id`: lower case, country code first. `name`: a historical or natural region people know, not a list of provinces.
+- `adm`: `CTRY:Name` exactly as in admin1.json. `CTRY:Name@cut`: only the part of that province inside the polygon `cut` of
+  this file (`cuts`, longitude and latitude, not closed, not crossing itself). `CTRY:Name` alone: the province, or what is left of
+  it after the cuts. Every province of the set's countries belongs to exactly one zone (each cut piece too).
+- `home`: **what ordinary people spoke at home**, as per cents. `code` + number, `code*` = what is left to 100. Between two dates
+  the shares change in a straight line; for a quick change write two dates close together. First date -500, last 2020.
+  `x` = nobody lived there yet. A code may be a dialect of langs.json (`norman` counts as French).
+  Only codes of langs.json, and only within their dates (`from`, `to`). At most 5 codes a date; leave out what is under 2%.
+- `court`: **what those who ruled the place spoke among themselves**: the king and his court wherever they sat, the lords, the
+  city council, today the government. Up to 3 codes, the main one first, `-` when there was none or nobody knows. It holds
+  until the next date (no gradual change).
+- `written`: **what was written there** (laws, letters, prayers, books, inscriptions), the most used first, up to 3, `-` when nothing.
+  A sacred or learned language counts (Latin long after nobody spoke it).
+- `who`: who lived there and what happened to the languages: 4 to 9 notes in order of date, `t` at most 190 characters in English
+  and 230 in Spanish. The first at -500 (or when people came). Each says something a curious reader will remember: who came, who
+  stayed, who learned whose language and why, a law, a school, a shipwreck of a language, a word they left behind.
+
+## How to judge the shares
+
+They are estimates, and the app says so. Censuses from about 1850; before that, place names, inscriptions, laws, church and court
+records and what historians of the language conclude. Choose the middle of today's scholarship, not the boldest claim.
+
+- Languages change slowly. A conquest rarely changes what peasants speak within a lifetime: Gaulish took some 400 to 500 years to
+  go; the Franks, Goths and Lombards were a few per cent among Latin speakers; Norman lords never made English peasants speak French.
+- **When does Latin become Romance?** Nobody noticed a day. Here the change of name is around 750 (`from` in langs.json), written as
+  two dates close together (`740 latin*; 760 spanish*`), and the app explains it.
+- A state language in schools and armies does not mean people spoke it at home: most Italians spoke their regional language at home
+  until after 1950, and half of France spoke something other than French in 1790.
+- People driven out, killed or resettled are part of the history (Germans of the east, Jews and their Yiddish and Ladino,
+  Moriscos). Say what happened in plain words.
+- Today (2020): what people speak at home now, with the regional languages at the numbers surveys give. Immigrants' languages only
+  where they are above 5% in the zone and in langs.json.
+
+## Tone
+
+Plain, warm, exact, for a curious reader of any age and from any of these places.
+
+- No language is better, purer, older or more advanced than another, none is "corrupt" Latin or "just a dialect". Regional languages
+  are languages (Neapolitan, Low German, Occitan…). Where people disagree about a name or whether two are one language (Valencian and
+  Catalan, Croatian and Serbian, Galician and Portuguese, Moldovan and Romanian, Macedonian and Bulgarian), be neutral: use the names of
+  langs.json, and if you must mention the dispute, give both sides in a phrase.
+- "By tradition…", "probably…", "historians think…" where that is the case. No invented detail, no doubtful etymology told as fact.
+- British English, straight apostrophes (') and double quotes for words and quotations ("..."). Latin American Spanish ("ustedes",
+  "computadora"; never "vosotros", "coger"). No em dashes. Short sentences.
+- Dates in texts: "300 BC", "AD 98" (AD only below 200), "the 5th century"; Spanish "300 a. C.", "98 d. C.", "el siglo V".
+  Thousands: "50,000" and "50 000". Never BCE or CE.
+
+## Words
+
+`words/<file>.json`: `{ "<language code>": [ stage, … ] }`. The twelve words are in `langs.json` (mother, water, fire, night, sun, hand,
+heart, milk, fish, house, three, good). One entry per stage of the language in langs.json (or one, when it has no stages), oldest first:
+
+```
+{ "y": 430, "w": { "water": "wæter", "mother": "mōdor", … }, "sure": "attested",
+  "say"?: { "water": "WAT-er" },
+  "line": { "text": "Fæder ūre, þū þe eart on heofonum", "means": { "en": "…", "es": "…" }, "from": { "en": "The Lord's Prayer, about 1000", "es": "…" } },
+  "note"?: { "en": "…", "es": "…" } }
+```
+
+- `w`: the twelve words as the language itself wrote or writes them (in its own script for Greek, Russian, Hebrew, Arabic…, with
+  `lat`: the same words in Latin letters). A word nobody recorded is left out, never made up.
+- `now`: `true` where the words are today's (or the only ones ever noted), though the language is centuries older: the app says so at older dates.
+- `sure`: `attested` (found in texts) or `rebuilt` (worked out by linguists from its daughters or from names; such forms start with *).
+- `line`: a real line somebody wrote, at most 140 characters, with its source and date. Left out where there is none.
+- `note`: at most 200 characters: what is striking about the language or how we know it.

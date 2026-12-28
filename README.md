@@ -851,6 +851,23 @@ A backup made as Atlas Globe still opens.
     historians say.
   - Also a filter, **Religions through time** (People): the main religion, the main branch, or one religion's part of the
     people, at the Time machine's date. Followers before about 1850 are estimates, and the panel says how sure they are.
+- **Languages through time (Explore → Languages through time, v0.108.0):** what people spoke in western and central Europe,
+  the Balkans and on the North African coast at any date from 500 BC to today, to explore freely.
+  - Three maps of the same date: what people spoke **at home**, what the king and his **court** spoke, and what was
+    **written**. In the England of 1150 that is English, French and Latin. Land where a quarter or more spoke another language
+    is striped. The map is made of 417 zones, today's provinces cut where a well-known language line ran.
+  - Tap a place: its languages then and their shares, the forms of a language spoken there (Kentish, Andalusi Arabic, Balearic
+    Catalan…), who lived there, a line somebody really wrote and twelve everyday words as they were said, its languages through
+    the centuries on a chart, and its whole history step by step: each step takes the map to its date.
+  - On the map, one word (night, water, mother…) as each place said it can stand instead of the languages' names.
+  - 27 moments to visit, from the oldest Latin to the Welsh road signs, tell what was going on around the date shown; play goes
+    through the centuries.
+  - The languages: 115, living and dead, each with the years it was spoken, its ages (Old, Middle and today's English), its
+    words side by side through them and its forms. The map shows that language alone.
+  - Also a filter, **Languages through time** (People), that follows the Time machine's date, and the search finds each language
+    by name, by the name of an old form or by its everyday name. Texts are in English and Spanish.
+  - Shares from before the first censuses (about 1850) are estimates, and the panel says so. Words that linguists worked out
+    carry a star; where only today's words are known, it says so.
 - **Myths and legends (Filters → Culture → Myths and legends, v0.103.0):** 433 stories from every part of the world,
   each where it is set or was told: how the world began, great floods, heroes, monsters, tricksters, lost cities, how
   peoples and cities began, ghosts, and love and loss.
@@ -1986,6 +2003,12 @@ country's or region's people followed what, at the dates when it changed, writte
 censuses; 2010 and 2020 are the Pew Research Center's figures (through Our World in Data, CC BY 4.0). Followers are those parts
 times the people living there then (`then/population.json`: HYDE, Gapminder and the UN), with China and India scaled to the
 Maddison Project Database 2023 (CC BY 4.0). The pages are written by hand from the works each one lists.
+
+**Languages through time** (`scripts/data/tongues/build-tongues.mjs` builds `public/data/tongues/`, v0.108.0; the format, the
+rules and how the zones are cut are in `scripts/data/tongues/README.md`; its `--check` is in `npm run check:data`): which part of
+each zone's people spoke what at home, what its court spoke and what was written, at the dates when it changed, written by hand from
+histories of the languages, inscriptions, place names and, from about 1850, censuses. The shapes are cut from Natural Earth's
+provinces (public domain). Before the censuses the shares are estimates.
 
 **Myths and legends** (`scripts/data/legends/build-legends.mjs` builds `public/data/legends/`, v0.103.0; the format and the
 rules are in `scripts/data/legends/README.md`): written for this app, one file per part of the world, from the old texts,

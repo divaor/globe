@@ -404,7 +404,8 @@ export class TimeMachine {
       return;
     }
     const map = this.map();
-    if (map) this.time.history.paintLabels(rc, map, { italic: this.age !== 'history' });
+    // A filter with names of its own (the languages of the date) takes their place.
+    if (map && !this.app.renderer.quiet()) this.time.history.paintLabels(rc, map, { italic: this.age !== 'history' });
     this.todayNames(rc);
     // Island names at past dates too (v0.76.0): Sardinia was Sardinia at 8,000 BC.
     this.app.renderer.islandLabels(rc);

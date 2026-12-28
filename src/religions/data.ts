@@ -6,13 +6,12 @@ import { geoContains } from 'd3-geo';
 import type { Topology } from 'topojson-specification';
 import { loadJSON, shapesFrom, type Shape } from '../data/store';
 import { populationIn, type PopThen } from '../then/world';
-import { L, Lc, fmtCompactLong, fmtNumber, lang, nm, tx } from '../app/i18n';
+import { L, Lc, fmtCompactLong, fmtNumber, nm, tx } from '../app/i18n';
 import { dateText } from '../then/filters';
 import { LC } from '../layers/context';
 import { UNITS, type T2 } from './names';
 
-/** "In 1300: Hinduism". i18n: by hand (French puts a non-breaking space before the colon) */
-export const pair = (a: string, b: string) => `${a}${lang() === 'fr' ? '\u00a0: ' : ': '}${b}`;
+export { pair } from '../ui/areas';
 /** Two dates: "2800–2200 BC", "1200 BC – 100", "750–1300". */
 export function spanText(a: number, b: number): string {
   if (a < 0 && b < 0) return `${-a}–${dateText(b)}`;
