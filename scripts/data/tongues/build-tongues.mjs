@@ -25,7 +25,13 @@ const errors = [], warnings = [];
 const err = (m) => errors.push(m), warn = (m) => warnings.push(m);
 const FIRST = -500, LAST = 2020;
 
-/** The countries each set covers, whole (the Atlantic islands included, the far territories not). */
+/** The parts of the world told, each in files of its own that the app loads one by one: the box its places are in, and its sets. */
+export const WORLDS = {
+  europe: { box: [-32, 18, 45, 72.5], sets: ['iberia', 'france-low', 'italy-africa', 'germany-alps', 'north', 'britain-ireland', 'east-balkans'] },
+  americas: { box: [-180, -57, -10, 84], sets: ['us-east', 'us-west', 'canada-arctic', 'mexico-central', 'caribbean', 'andes', 'brazil', 'south-cone'] },
+};
+/** The countries each set covers, whole (the Atlantic islands included, the far territories not); "USA:Texas" is one province. */
+const US_WEST = ['Alaska', 'Hawaii', 'Washington', 'Oregon', 'California', 'Nevada', 'Idaho', 'Montana', 'Wyoming', 'Utah', 'Colorado', 'Arizona', 'New Mexico', 'Texas', 'Oklahoma', 'Kansas', 'Nebraska', 'South Dakota', 'North Dakota'].map((s) => `USA:${s}`);
 export const SETS = {
   iberia: ['ESP', 'PRT', 'AND', 'GIB'],
   'france-low': ['FRA', 'BEL', 'LUX', 'NLD', 'MCO', 'JEY', 'GGY'],
@@ -34,8 +40,19 @@ export const SETS = {
   north: ['DNK', 'SWE', 'NOR', 'ISL', 'FRO', 'FIN', 'ALA', 'EST', 'LVA', 'LTU', 'RUS:Kaliningrad'],
   'britain-ireland': ['GBR', 'IRL', 'IMN'],
   'east-balkans': ['POL', 'SVK', 'HUN', 'ROU', 'MDA', 'SVN', 'HRV', 'BIH', 'SRB', 'MNE', 'XKX', 'MKD', 'ALB', 'GRC', 'BGR'],
+  'us-west': US_WEST,
+  'us-east': ['USA', 'BMU'],
+  'canada-arctic': ['CAN', 'GRL', 'SPM'],
+  'mexico-central': ['MEX', 'GTM', 'BLZ', 'HND', 'SLV', 'NIC', 'CRI', 'PAN'],
+  caribbean: ['CUB', 'DOM', 'HTI', 'JAM', 'PRI', 'TTO', 'BHS', 'BRB', 'LCA', 'VCT', 'GRD', 'ATG', 'DMA', 'KNA', 'ABW', 'CUW', 'SXM', 'MAF', 'BLM', 'BES', 'VGB', 'VIR', 'AIA', 'MSR', 'CYM', 'TCA', 'GUY', 'SUR', 'FRA', 'NLD'],
+  andes: ['COL', 'VEN', 'ECU', 'PER', 'BOL'],
+  brazil: ['BRA'],
+  'south-cone': ['CHL', 'ARG', 'PRY', 'URY', 'FLK'],
 };
-const BOX = [-32, 18, 45, 72.5];
+/** Sets that take a country's provinces but the ones another set names. */
+const BUT = { 'us-east': US_WEST };
+const worldOf = (s) => Object.keys(WORLDS).find((w) => WORLDS[w].sets.includes(s));
+const inside = (b, x, y) => x > b[0] && x < b[2] && y > b[1] && y < b[3];
 
 // ---- Languages -----------------------------------------------------------------------------------------------------
 const G5 = ['en', 'es', 'pt', 'fr', 'de'];
@@ -105,11 +122,13 @@ function stepsOf(w, text) {
 
 // ---- Zones ---------------------------------------------------------------------------------------------------------
 const topo = read(path.join(ROOT, 'public/data/base/admin1.json'));
+const where = new Map(); // "ESP:Burgos" → the parts of the world whose box it is in
 const adm = new Map(); // "ESP:Burgos" → geometries (some provinces come in several)
 for (const g of topo.objects.admin1.geometries) {
   const p = g.properties;
-  if (!p.n || p.lx < BOX[0] || p.lx > BOX[2] || p.ly < BOX[1] || p.ly > BOX[3]) continue;
-  const k = `${p.a}:${p.n}`; if (!adm.has(k)) adm.set(k, []); adm.get(k).push(g);
+  const w = p.n ? Object.keys(WORLDS).filter((x) => inside(WORLDS[x].box, p.lx, p.ly)) : [];
+  if (!w.length) continue;
+  const k = `${p.a}:${p.n}`; if (!adm.has(k)) { adm.set(k, []); where.set(k, w); } adm.get(k).push(g);
 }
 const names = fs.existsSync(path.join(HERE, 'zones')) ? fs.readdirSync(path.join(HERE, 'zones')).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)).sort() : [];
 const sets = ONE ? ONE.split(',') : names;
@@ -129,7 +148,7 @@ if (!WORDS) for (const s of sets) {
   if (!SETS[s]) { err(`no set called ${s} (${Object.keys(SETS).join(', ')})`); continue; }
   const d = read(path.join(HERE, 'zones', `${s}.json`));
   for (const [n, ring] of Object.entries(d.cuts ?? {})) { if (!Array.isArray(ring) || ring.length < 3 || ring.some((p) => p.length !== 2)) err(`${s}: cut ${n} isn't a polygon`); cuts.set(`${s}/${n}`, ring); }
-  const mine = new Set([...adm.keys()].filter((k) => SETS[s].includes(k.slice(0, 3)) || SETS[s].includes(k)));
+  const mine = new Set([...adm.keys()].filter((k) => where.get(k).includes(worldOf(s)) && (SETS[s].includes(k.slice(0, 3)) || SETS[s].includes(k)) && !BUT[s]?.includes(k)));
   const whole = new Set(), cutUsed = new Map();
   for (const z of d.zones) {
     const w = `${s}: ${z.id}`;
@@ -181,12 +200,14 @@ if (words) {
   for (const l of langs.langs) if (!words.said[l.id] && l.id !== 'unknown') warn(`words: nothing for ${l.id}`);
 }
 
+const inBox = (at) => at?.length === 2 && Object.values(WORLDS).some((w) => inside(w.box, at[0], at[1]));
+
 // ---- Moments -------------------------------------------------------------------------------------------------------
 const moments = fs.existsSync(path.join(HERE, 'moments.json')) ? read(path.join(HERE, 'moments.json')).moments : [];
 moments.forEach((m, i) => {
   const w = `moment ${m.y}`;
   if (!Number.isInteger(m.y) || m.y < FIRST || m.y > LAST || (i && m.y <= moments[i - 1].y)) err(`${w}: out of order`);
-  if (!(m.at?.length === 2 && m.at[0] > BOX[0] && m.at[0] < BOX[2] && m.at[1] > BOX[1] && m.at[1] < BOX[3])) err(`${w}: at`);
+  if (!inBox(m.at)) err(`${w}: at`);
   if (m.view && !['home', 'court', 'written'].includes(m.view)) err(`${w}: view`);
   if (!m.icon) err(`${w}: icon`);
   text2(`${w} t`, m.t, 60, 72); text2(`${w} x`, m.x, 330, 400);
@@ -195,7 +216,6 @@ moments.forEach((m, i) => {
 // ---- Pages of the languages, and the tree ---------------------------------------------------------------------------
 const PDIR = path.join(HERE, 'pages'), ONEPAGE = arg('--page');
 const pages = new Map((fs.existsSync(PDIR) && !ONE && !WORDS ? fs.readdirSync(PDIR) : []).filter((f) => f.endsWith('.json') && (!ONEPAGE || ONEPAGE.split(',').includes(f.slice(0, -5)))).sort().map((f) => [f.slice(0, -5), read(path.join(PDIR, f))]));
-const inBox = (at) => at?.length === 2 && at[0] > BOX[0] && at[0] < BOX[2] && at[1] > BOX[1] && at[1] < BOX[3];
 for (const [id, p] of pages) {
   const l = LANG.get(id), w = `page ${id}`;
   if (!l) { err(`${w}: no such language`); continue; }
@@ -263,7 +283,7 @@ function fine() {
   const out = new Map(), str = (v) => (typeof v === 'string' ? v.trim() : ''), iso = { SAH: 'ESH', KOS: 'XKX', ALD: 'ALA', PSX: 'PSE', SDS: 'SSD' };
   for (const f of read(NE).features) {
     const p = f.properties, c = iso[p.adm0_a3] ?? p.adm0_a3, k = [`${c}:${str(p.name_en)}`, `${c}:${str(p.name)}`].find((x) => adm.has(x)) ?? `${c}:${str(p.name_en) || str(p.name)}`;
-    if (!(p.longitude > BOX[0] && p.longitude < BOX[2] && p.latitude > BOX[1] && p.latitude < BOX[3])) continue;
+    if (!Object.values(WORLDS).some((w) => inside(w.box, p.longitude, p.latitude))) continue;
     if (!out.has(k)) out.set(k, []); out.get(k).push(...(f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates));
   }
   // Morocco's regions were redrawn: where most of a country's are not there, all of it keeps the app's shapes, so that no gap is left.
