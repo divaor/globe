@@ -11,6 +11,8 @@
 //    for atrocities, terror or dictatorship;
 //  - art, books, music, inventions, buildings, dishes: written by hand (where/<list>.json, checked by
 //    where/check.mjs); works and buildings the art guide knows (public/data/artguide, Wikidata CC0) get its picture.
+//  - legends (v0.105.0): the stories of the Myths and legends map (public/data/legends), chosen and ranked by hand for
+//    each country (where/legends.json); the other countries that tell a story too are kept with it (al).
 // Anything whose name names its country (its name, its people's, its capital: where/demonyms.json) is left out.
 // Writes public/data/fill/where-<category>.json; --check compares them with what it would write.
 // Usage: node scripts/data/fill/build-where.mjs [--check]
@@ -221,6 +223,30 @@ const find = (lon, lat) => {
   }
 }
 
+// ---- Myths and legends: the stories of the map, ranked by hand
+{
+  const L = new Map(J('public/data/legends/legends.json').legends.map((l) => [l.id, l]));
+  const items = [], seen = new Set();
+  /** Its first sentences, up to about 100 letters: what the story is about, said once it is answered. */
+  const start = (s) => { let t = ''; for (const x of s.split(/(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡"«'\u2018])/)) { if (t && t.length >= 60) break; t += (t ? ' ' : '') + x; } return t; };
+  for (const [c, ids] of Object.entries(J('scripts/data/fill/where/legends.json').countries)) {
+    if (!inDeck.has(c)) { problems.push(`legends: unknown country ${c}`); continue; }
+    if (!ids.length) problems.push(`legends: ${c} has none`);
+    for (const id of ids) {
+      const l = L.get(id);
+      if (!l) { problems.push(`legends: ${c}: no story "${id}"`); continue; }
+      if (seen.has(id)) problems.push(`legends: "${id}" is given twice`);
+      seen.add(id);
+      if (!l.c.includes(c)) problems.push(`legends: "${id}" is not told in ${c} (${l.c.join(', ')})`);
+      const n = names(l.n[0], l.n[1], { pt: l.n[2], fr: l.n[3], de: l.n[4] });
+      const al = l.c.filter((x) => x !== c && inDeck.has(x));
+      const it = { c, id, k: l.sa ? 'sacred' : l.k, e: l.i, n, y: l.y, no: { en: `${l.pe[0]}. ${start(l.st[0])}`, es: `${l.pe[1]}. ${start(l.st[1])}` }, ...(al.length ? { al } : {}) };
+      if (safe(c, it)) items.push(it); else problems.push(`legends: ${c}: the name of "${id}" gives its country away`);
+    }
+  }
+  out.legends = rank(items);
+}
+
 // ---- Written out
 const ABOUT = {
   breeds: 'Breeds from the breed atlases (breed clubs, kennel clubs and Wikidata), ranked within each country by how many Wikipedias write about them',
@@ -231,6 +257,7 @@ const ABOUT = {
   inventions: 'Inventions and discoveries, by the country where they were made; chosen and written by hand',
   buildings: 'Famous buildings, by where they stand; chosen and written by hand; pictures from Wikimedia Commons through the art guide (Wikidata, CC0)',
   dishes: 'Dishes, by the country they come from; chosen and written by hand',
+  legends: 'Myths and legends, by the country whose people tell them; stories of the Myths and legends map (public/data/legends), chosen and ranked by hand; al: other countries that tell the story too',
 };
 let stale = 0;
 const lines = [];

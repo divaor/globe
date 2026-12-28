@@ -11337,7 +11337,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
 }
 
 // 93. Where is it from? (v0.86.0), on a phone. The Map games list has it as a game of its own: it opens Fill the map at
-// its nine categories, A bit of everything in Easy. Each category's map holds only the countries that have one. Animal
+// its ten categories, A bit of everything in Easy. Each category's map holds only the countries that have one. Animal
 // breeds in Central America: Mexico's best known is the Chihuahua, with its picture and its kind; a miss gives the
 // neighbours, the right answer its stars (kept in the map of its own), what the breed is for and the picture's credit.
 // Famous people in Hard: someone less known than Germany's best known; the years after a miss, where they were born once
@@ -11357,11 +11357,11 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await page.tap('[data-game-open="where"]');
   await page.waitForTimeout(1800);
   const panel = await F(() => ({ chips: [...document.querySelectorAll('[data-fill="where"] [data-where]')].map((b) => b.dataset.where).join(), on: document.querySelector('[data-fill="where"] .chip.on')?.dataset.where, level: [...document.querySelectorAll('[data-fill="level"] .seg-btn')].map((b) => b.textContent + (b.classList.contains('on') ? '*' : '')).join('/'), desc: document.querySelector('[data-fill="level-desc"]')?.textContent ?? '' }));
-  check(/Where is it from\?/.test(tile) && panel.chips === 'breeds,art,books,music,people,inventions,buildings,dishes,mixed' && panel.on === 'mixed' && panel.level === 'Easy*/Hard' && /best-known/.test(panel.desc),
+  check(/Where is it from\?/.test(tile) && panel.chips === 'breeds,art,books,music,people,inventions,buildings,dishes,legends,mixed' && panel.on === 'mixed' && panel.level === 'Easy*/Hard' && /best-known/.test(panel.desc),
     `Where is it from? from the Map games list: ${panel.chips}, ${panel.on} on, ${panel.level} ("${panel.desc}")`);
   // Each category's map counts its own countries, and Hard only those with something less known.
   const counts = {};
-  for (const c of ['breeds', 'art', 'books', 'music', 'people', 'inventions', 'buildings', 'dishes', 'mixed']) {
+  for (const c of ['breeds', 'art', 'books', 'music', 'people', 'inventions', 'buildings', 'dishes', 'legends', 'mixed']) {
     await page.tap(`[data-where="${c}"]`);
     await page.waitForTimeout(700);
     counts[c] = +((await text('[data-fill="world"]')).match(/of (\d+)/)?.[1] ?? 0);
@@ -11370,9 +11370,9 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await page.waitForTimeout(500);
   counts.hard = +((await text('[data-fill="world"]')).match(/of (\d+)/)?.[1] ?? 0);
   const hardDesc = await text('[data-fill="level-desc"]');
-  const lists = ['art', 'books', 'music', 'inventions', 'buildings', 'dishes'];
-  const WHERE_MIN = { art: 55, books: 110, music: 120, inventions: 50, buildings: 170, dishes: 130 };
-  check(counts.breeds >= 90 && counts.people >= 180 && lists.every((c) => counts[c] >= WHERE_MIN[c]) && counts.mixed >= Math.max(...Object.values(counts).slice(0, 8)) && counts.hard > 100 && counts.hard < counts.mixed && /less known/.test(hardDesc),
+  const lists = ['art', 'books', 'music', 'inventions', 'buildings', 'dishes', 'legends'];
+  const WHERE_MIN = { art: 55, books: 110, music: 120, inventions: 50, buildings: 170, dishes: 130, legends: 80 };
+  check(counts.breeds >= 90 && counts.people >= 180 && lists.every((c) => counts[c] >= WHERE_MIN[c]) && counts.mixed >= Math.max(...Object.values(counts).slice(0, 9)) && counts.hard > 100 && counts.hard < counts.mixed && /less known/.test(hardDesc),
     `countries in each map: ${Object.entries(counts).map(([k, v]) => `${k} ${v}`).join(', ')} ("${hardDesc}")`);
   // Animal breeds in Central America, Easy: Mexico's is the Chihuahua.
   await F(() => window.atlas.fill.start({ cat: 'breeds:easy', scope: 'r:Central America' }));
@@ -12570,6 +12570,72 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await es.page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {}); await es.page.waitForTimeout(1500);
   const esBar = await es.page.evaluate(() => { const m = window.atlas.time.stories.myths, st = m.c.steps[0]; return { title: document.querySelector('.warbar .wb-title')?.textContent ?? '', want: st.title.es, same: st.title.es === st.title.en }; });
   check(esBar.title.includes(esBar.want) && !esBar.same && !es.errors.length, `en español: ${esBar.title}`);
+  await es.ctx.close();
+}
+
+// 107. The games of the myths and legends (v0.105.0), on a phone. The quiz Real, legend or a bit of both?: ten claims with the
+// same three answers, what is known about each once answered, and at the end the stories behind them, one of which opens.
+// Where is it from? asks legends: a country that tells the story too is not a miss, another one is, and the oldest record is
+// the clue. The two tours are listed, and one starts. In Spanish.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=0,30,1.4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg), wait = (ms) => page.waitForTimeout(ms);
+  const text = (sel) => F((sel) => document.querySelector(sel)?.textContent ?? '', sel);
+  await F(() => window.atlas.learn.startQuiz('claims', 'world'));
+  await page.waitForSelector('.learn-card:not([hidden]) .quiz-opt', { timeout: 30000 }).catch(() => {});
+  const seen = [];
+  for (let k = 0; k < 10; k++) {
+    const q = await F(() => ({ q: document.querySelector('.learn-card .quiz-q')?.textContent ?? '', item: document.querySelector('.learn-card .quiz-item')?.textContent ?? '', opts: [...document.querySelectorAll('.learn-card .quiz-opt')].map((b) => b.textContent).join('/') }));
+    await F((k) => document.querySelectorAll('.learn-card .quiz-opt')[k % 3]?.click(), k); await wait(250);
+    seen.push({ ...q, fb: await text('.learn-card .quiz-fb') });
+    if (k === 9) break;
+    await F(() => [...document.querySelectorAll('.learn-card .tool-actions button')].at(-1)?.click()); await wait(250);
+  }
+  check(seen.length === 10 && new Set(seen.map((s) => s.item)).size === 10 && seen.every((s) => s.q === 'Real, legend or a bit of both?' && /Real\/.*Legend\/.*A bit of both$/.test(s.opts) && s.item.length > 20 && s.fb.length > 60),
+    `the quiz: ${seen[0].item} (${seen[0].opts}) → ${seen[0].fb.slice(0, 120)}`);
+  await F(() => [...document.querySelectorAll('.learn-card .tool-actions button')].at(-1)?.click()); await wait(900);
+  const rows = await F(() => [...document.querySelectorAll('.quiz-sum-row')].map((b) => [b.querySelector('.quiz-thumb')?.textContent ?? '', b.querySelector('.quiz-sum-name')?.textContent ?? '']));
+  check(rows.length === 10 && rows.every(([e, n]) => e && n && !n.includes(e)), `the ten claims at the end, each with its picture: ${rows.slice(0, 2).map((r) => r.join(' ')).join('; ')}`);
+  const chips = await F(() => [...document.querySelectorAll('[data-claim-story]')].map((b) => [b.dataset.claimStory, b.textContent]));
+  await F(() => document.querySelector('[data-claim-story]')?.click());
+  await page.waitForFunction(() => document.querySelector('.warbar') || window.atlas.app.isActive('legends'), null, { timeout: 20000 }).catch(() => {}); await wait(1200);
+  const opened = await F(() => [window.atlas.app.mode, window.atlas.time.stories.myths.story?.id ?? null, document.querySelector('.warbar .wb-title')?.textContent ?? '', !!document.querySelector('.learn-card:not([hidden])')]);
+  check(chips.length >= 3 && (opened[0] === 'myths' || await F(() => window.atlas.app.isActive('legends'))) && !opened[3], `the end links to ${chips.length} stories (${chips.map((c) => c[1]).join(', ')}); one opens: ${opened.slice(0, 3).join(', ')}`);
+  await F(() => document.querySelector('.warbar .wb-exit')?.click()); await wait(700);
+  // A legend that has no big story opens its card on the map.
+  await F(() => window.atlas.app.emit('open-legend', 'lady-godiva')); await wait(2500);
+  const godiva = await F(() => document.querySelector('.country-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  check(/Lady Godiva/.test(godiva), `a single legend opens on the map: ${godiva.slice(0, 80)}`);
+  await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('legends'); });
+
+  // (Mexico's best known, La Llorona: told in Honduras too, which has no question of its own; not in Cuba.)
+  await F(() => window.atlas.fill.start({ cat: 'legends:easy', scope: 'r:Central America' })); await wait(2600);
+  const info = () => F(() => window.atlas.fill.info), card = () => F(() => document.querySelector('[data-fill="item"]')?.parentElement?.innerText.replace(/\s+/g, ' ') ?? '');
+  let i = await info();
+  for (let k = 0; k < 12 && i.cur?.id !== 'MEX'; k++) { await F(() => { const f = window.atlas.fill; f.answer(f.info.cur.id); f.next(); }); await wait(150); i = await info(); }
+  const prompt = await text('[data-fill="prompt"]'), item = await text('[data-fill="item"]');
+  await F(() => window.atlas.fill.answer('HND')); await wait(200);
+  const too = await card(), tries = await text('.fill-tries'), calm = await F(() => !document.querySelector('[data-fill="miss"]')?.classList.contains('bad'));
+  await F(() => window.atlas.fill.answer('CUB')); await wait(200);
+  const clue = await text('[data-fill="clues"]'), tries2 = await text('.fill-tries');
+  await F(() => window.atlas.fill.answer('MEX')); await wait(300);
+  const after = await F(() => [document.querySelector('[data-fill="feedback"]')?.textContent ?? '', JSON.parse(localStorage.getItem('atlas-globe:fill')).maps['legends:easy']?.MEX]);
+  check(i.cur?.id === 'MEX' && prompt === 'Where is this story from?' && /La Llorona/.test(item) && /They tell it in Honduras too/.test(too) && calm && !/○/.test(tries) && /Oldest record: 1577/.test(clue) && (tries2.match(/○/g) ?? []).length === 1 && after[1] === 2,
+    `Where is it from?: "${prompt}" ${item}; Honduras tells it too (${tries}); Cuba is a miss (${tries2}, ${clue}); then "${after[0]}", ${after[1]} stars; card: ${too.slice(0, 160)}`);
+  await F(() => window.atlas.fill.stop()); await wait(300);
+
+  await F(() => window.atlas.learn.openTours()); await wait(600);
+  const tours = await F(() => [...document.querySelectorAll('.sheet:not([hidden]) .mode-card')].map((b) => b.textContent).filter((t) => /What the legends remembered|Monsters of the world/.test(t)));
+  await F(() => [...document.querySelectorAll('.sheet:not([hidden]) .mode-card')].find((b) => /Monsters of the world/.test(b.textContent))?.click()); await wait(2500);
+  const stop = await F(() => document.querySelector('.learn-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '');
+  check(tours.length === 2 && /dragon of Babylon/.test(stop), `the tours: ${tours.length} listed; the first stop: ${stop.slice(0, 110)}`);
+  check(!errors.length, `no page errors in the games of the myths${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+  const es = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=0,30,1.4&lang=es');
+  await es.page.evaluate(() => window.atlas.learn.startQuiz('claims', 'world'));
+  await es.page.waitForSelector('.learn-card:not([hidden]) .quiz-opt', { timeout: 30000 }).catch(() => {});
+  const esq = await es.page.evaluate(() => [document.querySelector('.learn-card .quiz-q')?.textContent, document.querySelector('.learn-card .quiz-item')?.textContent, [...document.querySelectorAll('.learn-card .quiz-opt')].map((b) => b.textContent).join('/')]);
+  check(/¿Real, leyenda o un poco de las dos\?/.test(esq[0] ?? '') && /Leyenda/.test(esq[2]) && !es.errors.length, `en español: ${esq.join(' ')}`);
   await es.ctx.close();
 }
 

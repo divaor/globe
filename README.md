@@ -866,6 +866,11 @@ A backup made as Atlas Globe still opens.
   - At a past date the map has the stories known by then: a whole ring if already written down, a broken one if only told.
   - Countries' cards name their stories, and the search finds a story by any of its names.
   - A card opens the big story that tells the same tale (Time travel → Myths and legends, v0.104.0), where there is one.
+  - **Real, legend or a bit of both?** (Learn → Quiz, v0.105.0): 75 claims to judge, ten at a time: a fish back from the
+    dead, a pope who was a woman, an island on every map. Each answer says what is known and shows the place, and the end
+    of the quiz links to the stories behind them. The sacred stories of living faiths are never asked.
+  - **Where is it from?** has a Myths and legends category (v0.105.0), and there are two guided tours: What the legends
+    remembered and Monsters of the world (10 stops each).
 - **Customs of the world (Explore → Customs of the world, v0.95.0):** what is usual, accepted, frowned upon or against
   the law today, country by country.
   - 34 subjects in six themes, for 201 countries: at home and at the table (shoes indoors, eating with your hand, the left
@@ -1410,7 +1415,8 @@ A backup made as Atlas Globe still opens.
 - **Where is it from?** (Play → Map games → Where is it from?, or in Fill the map's panel, v0.86.0): fill the map with
   things that come from each country: **animal breeds** (the breed atlases' dogs, cats, horses, cattle, sheep, birds…),
   **paintings and art**, **books**, **music** (kinds of music, dances, songs, operas, instruments), **famous people**
-  (where they were born), **inventions and discoveries**, **famous buildings**, **dishes**, or **a bit of everything**.
+  (where they were born), **inventions and discoveries**, **famous buildings**, **dishes**, **myths and legends**
+  (v0.105.0; other countries that tell the same story are no miss), or **a bit of everything**.
   The card shows the thing asked: its picture when there is one, its name and its kind ("Dog breed", "Novel",
   "Cathedral"). A miss brings its clues (who made it and when, what it is like, a person's years), then the neighbours
   and the circle as in Fill the map; the answer says more about it, with the picture's credit. **Easy** asks each

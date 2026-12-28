@@ -79,7 +79,8 @@ interface Session {
   /** The countries filled in this session (the region of the day keeps its own, apart from the saved map). */
   got: Map<string, number>;
   cur: Cur | null; ans: Answer | null;
-  flash: { id: string; at: number } | null; note: string;
+  /** The country just tapped, coloured for a moment: red, or amber (`soft`) where the tap was no mistake. */
+  flash: { id: string; at: number; soft?: true } | null; note: string;
   stats: { stars: number; firsts: number; asked: number; shown: string[] };
   done: boolean; fold: boolean; timer: number; r: () => number;
   /** "Try the ones shown again": these count as empty in this session until answered (their orange stays saved). */
@@ -410,12 +411,20 @@ export class FillMap implements HostGame {
     if (!right && !s.pk && this.filled(id) != null && s.ids.includes(id)) {
       // Already coloured in: no harm done.
       s.note = L('{0} is already filled in.', '{0} ya tiene color.', this.name(id));
-      s.flash = { id, at: performance.now() };
+      s.flash = { id, at: performance.now(), soft: true };
       this.render();
       this.app.renderer.requestRender();
       return;
     }
     if (right) { this.fillIn(id, starsFor(cur.misses), cur.misses === 0); return; }
+    if (cur.w?.al?.includes(id)) {
+      // A legend at home in several countries: this one tells it too, so the tap is not a miss.
+      s.note = L('They tell it in {0} too. Which other country?', 'En {0} también la cuentan. ¿En qué otro país?', this.name(id));
+      s.flash = { id, at: performance.now(), soft: true };
+      this.render();
+      this.app.renderer.requestRender();
+      return;
+    }
     cur.misses++;
     this.keep();
     s.flash = { id, at: performance.now() };
@@ -562,7 +571,7 @@ export class FillMap implements HostGame {
       card.append(h('div', { class: 'hop-actions' }, next));
       return;
     }
-    if (s.note) card.append(h('div', { class: 'quiz-fb bad', 'data-fill': 'miss' }, s.note));
+    if (s.note) card.append(h('div', { class: `quiz-fb${s.flash?.soft ? '' : ' bad'}`, 'data-fill': 'miss' }, s.note));
     const hint = this.hint(cur);
     if (hint) card.append(h('div', { class: 'tool-hint fill-hint', 'data-fill': 'hint' }, `💡 ${hint}`));
     const tries = h('span', { class: 'fill-tries' }, `${L('Tries', 'Intentos')}: ${'●'.repeat(TRIES - cur.misses)}${'○'.repeat(cur.misses)}`);
@@ -759,12 +768,12 @@ export class FillMap implements HostGame {
     for (const id of s.ids) { const f = this.filled(id); if (f == null) empty.push(id); else if (f === 0) shown.push(id); }
     rc.fillCountries(empty, dark ? '#3a4250' : '#cfd4da');
     if (shown.length) rc.fillCountries(shown, 'rgba(242,153,74,0.8)');
-    // A wrong tap: red for a moment.
+    // A wrong tap: red for a moment (amber where it was no mistake).
     if (s.flash && now - s.flash.at < 1600) {
-      rc.fillCountry(s.flash.id, 'rgba(235,87,87,0.75)');
+      rc.fillCountry(s.flash.id, s.flash.soft ? 'rgba(242,190,74,0.75)' : 'rgba(235,87,87,0.75)');
       const m = this.app.data.meta[s.flash.id];
       const p = m && rc.project(m.lx, m.ly);
-      if (p) rc.labels.add({ text: this.name(s.flash.id), x: p[0], y: p[1], priority: 3500, size: 13, weight: 800, color: '#fff', halo: 'rgba(120,0,0,0.9)' });
+      if (p) rc.labels.add({ text: this.name(s.flash.id), x: p[0], y: p[1], priority: 3500, size: 13, weight: 800, color: '#fff', halo: s.flash.soft ? 'rgba(90,58,0,0.9)' : 'rgba(120,0,0,0.9)' });
       requestAnimationFrame(() => this.app.renderer.requestRender());
     }
     // Just found: a green outline.
