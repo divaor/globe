@@ -114,12 +114,12 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   // The Time machine (v0.65.0): one date for the whole Earth, under the filters that are on; a game, a quiz or tour,
   // or the screensaver show today's map (but Guess the date's hidden date, and the Through time playlist's dates, v0.67.0).
   const then = new TimeMachine(app, shell, time);
-  then.blocked = () => !!play.host.current || learn.busy || (app.ambient.on && !shell.ambient.dated);
+  then.blocked = () => !!play.host.current || (learn.busy && !learn.dated) || (app.ambient.on && !shell.ambient.dated);
   // Religions through history (v0.88.0): the world by religion at the Time machine's date, with a slider of its own.
   const religions = new Religions(app, shell, then, (id) => void time.stories.beliefs.open(id).catch(() => {}));
   // Languages through time (v0.108.0): what people spoke at the Time machine's date, with a slider of its own.
   const tongues = new Tongues(app, shell, then);
-  then.quiet = () => app.ambient.on || religions.isOpen || tongues.isOpen;
+  then.quiet = () => app.ambient.on || religions.isOpen || tongues.isOpen || learn.dated;
   // Customs of the world (v0.95.0): what is usual, frowned upon or against the law, country by country.
   const customs = new Customs(app, shell);
   // An asteroid passing close (v0.61.0): Tonight's sky closes and the space view shows the flyby round the Earth.
@@ -237,6 +237,7 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   guide.art = art;
   guide.customs = customs;
   customs.quiz = (kind) => learn.startCustomsQuiz(kind);
+  tongues.quiz = () => learn.startWordQuiz();
   customsHook.open = (page) => void customs.open(page);
   // Lives on the map (v0.28.0): its list of lives, two lives side by side, and its links to the guides.
   const lives = new Lives(app, shell, time.stories.lives, guide, art);
@@ -378,9 +379,9 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   // Religions through history: #religion=1, or a religion's page (#religion=islam).
   const rel = shared.get('religion');
   if (rel != null) setTimeout(() => void religions.open(/^[a-z-]{2,}$/.test(rel) ? rel : undefined), 450);
-  // Languages through time: #languages=1, a language (#languages=english, #languages=english@1100) a place (#languages=in:gb-kent@900) or the family tree (#languages=tree:germanic).
+  // Languages through time: #languages=1, a language (#languages=english, #languages=english@1100) a place (#languages=in:gb-kent@900) the family tree (#languages=tree:germanic), a word's journey (#languages=word:sugar) or a text (#languages=text:our-father).
   const tng = shared.get('languages');
-  if (tng != null) setTimeout(() => void tongues.open(/^(in:|tree:)?[a-z-]{2,}(@-?\d{1,4})?$/.test(tng) ? tng : undefined), 450);
+  if (tng != null) setTimeout(() => void tongues.open(/^(in:|tree:|word:|text:)?[a-z0-9-]{2,}(@-?\d{1,4})?$/.test(tng) ? tng : undefined), 450);
   // Customs of the world: #customs=1, a country's page (#customs=JPN), What's normal to me (#customs=me), Customs of the past (#customs=past, #customs=past:athens).
   const cus = shared.get('customs');
   if (cus != null) setTimeout(() => void customs.open(/^([A-Z]{3}|me|past(:[a-z0-9-]+)?)$/.test(cus) ? cus : undefined), 450);

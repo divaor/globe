@@ -202,6 +202,8 @@ export interface LayerDef {
   onlyCountryNames?(inst: LayerInstance): boolean;
   /** The names of the countries, and of the states of a past date, are left out: the filter has names of its own there (v0.108.0). */
   quietNames?(inst: LayerInstance): boolean;
+  /** The cities' and every other name of the map are left out too: only the filter's own (a word followed over the globe, v0.110.0). */
+  onlyOwnNames?(inst: LayerInstance): boolean;
   info?(countryId: string, inst: LayerInstance, lang: Lang): InfoRow[] | null;
   pick?(lon: number, lat: number, inst: LayerInstance, lang: Lang): InfoRow[] | null;
   /**

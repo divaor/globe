@@ -18,13 +18,16 @@ import { dateText, dateTitle } from '../then/filters';
 import { searchTongues } from './search';
 import { LAYER, areaOf, hooks, middle, pickedOf, tapZone, tonguesLayer, viewOf } from './layer';
 import { article, type Article } from './page';
+import { lineOf } from './steps';
 import { family, familyTree, type Tree } from './tree';
+import { setShow } from './trip-map';
+import { borrowed, wordPage, wordsTab, type WordHost, type WordId, type WordPage } from './words';
 import {
-  FIRST, LAST, branches, byLanguage, dialectIn, heardAt, homeAt, isDialect, langColor, langName, hasPage, language, languages, branchName, branchColor, lifeOf, lived, loadNotes, loadPage, loadTongues, notesOf, percent, ranked, ready, rolled, saidAt, saidIn, stepAt, t5, wordList, yearNow, zone, zoneName, zones, type Said, type T2, type View,
+  FIRST, LAST, branches, byLanguage, dialectIn, heardAt, homeAt, isDialect, langColor, langName, hasPage, language, languages, branchName, branchColor, lifeOf, lived, loadNotes, loadPage, loadTongues, loadTrips, textOf, tripOf, notesOf, percent, ranked, ready, rolled, saidAt, saidIn, stepAt, t5, wordList, yearNow, zone, zoneName, zones, type Said, type T2, type View,
 } from './data';
 
 const SHEET = 'tongues';
-type Tab = 'time' | 'langs' | 'tree';
+type Tab = 'time' | 'langs' | 'tree' | 'words';
 /** Years between two steps of the slider, and of the player. */
 const STEP = 10, LEAP = 20, TICK = 260;
 /** The dates a place's chart is drawn at. */
@@ -40,6 +43,9 @@ export class Tongues {
   private body: HTMLElement | null = null;
   private tab: Tab = 'time';
   private lang: string | null = null;
+  /** The word's journey or the old text being read. */
+  private word: WordId | null = null;
+  private wordAt: WordPage | null = null;
   private place: string | null = null;
   /** Which half of the family tree is shown. */
   private half = 'italic';
@@ -54,14 +60,18 @@ export class Tongues {
   /** Tests read this. */
   get info() {
     const y = yearNow(), id = this.place;
-    return { open: this.isOpen, tab: this.tab, lang: this.lang, step: this.article?.step() ?? null, place: id, playing: !!this.timer, year: y, card: this.card?.handle.shown ? this.card.view.id : null,
+    return { open: this.isOpen, tab: this.tab, lang: this.lang, word: this.word, step: this.wordAt?.steps.step() ?? this.article?.step() ?? null, place: id, playing: !!this.timer, year: y, card: this.card?.handle.shown ? this.card.view.id : null,
       home: id && ready() ? ranked(byLanguage(homeAt(id, y))) : null, court: id && ready() ? stepAt(id, 'court', y) : null, written: id && ready() ? stepAt(id, 'written', y) : null };
   }
+
+  /** Starts the words quiz (features.ts). */
+  quiz: (() => void) | null = null;
 
   constructor(private app: App, private shell: Shell, private then: TimeMachine) {
     app.register([tonguesLayer]);
     hooks.open = (l) => void this.open(l);
     hooks.place = (id) => { if (this.isOpen) this.setPlace(id); else this.showCard(id); };
+    hooks.step = (i) => this.wordAt?.steps.go(i);
     hooks.mark = () => (this.isOpen ? this.place : this.card?.handle.shown ? this.card.view.id : null);
     shell.addMenu({ id: SHEET, icon: MessagesSquare, label: () => L('Languages through time', 'Las lenguas en el tiempo'), order: 11.6, group: 'explore', onClick: () => void this.open() });
     // While the panel is open a tap on the map is a place to look at.
@@ -93,6 +103,7 @@ export class Tongues {
     const body = h('div', { class: 'tongues religions' });
     this.body = body;
     this.lang = null;
+    this.leaveWord();
     // The panel has its own slider: the Time machine's bar steps aside, and comes back with the date when it closes.
     this.then.close();
     this.shell.openPanel(SHEET, L('Languages through time', 'Las lenguas en el tiempo'), body, () => {
@@ -100,6 +111,7 @@ export class Tongues {
       this.body = null;
       this.stop();
       this.inset(false);
+      this.leaveWord();
       if (this.app.isActive(LAYER) && this.shownLang()) this.option('pick', '');
       if (this.app.when != null && !this.app.mode) this.then.open();
       this.app.emit('legend');
@@ -112,6 +124,7 @@ export class Tongues {
       if (!this.app.isActive(LAYER)) await this.app.activate(LAYER);
       if (this.body !== body) return;
       const [id, y] = (what ?? '').split('@');
+      if (id.startsWith('word:') || id.startsWith('text:')) { await loadTrips(); if (this.body !== body) return; this.tab = 'words'; if (tripOf(id.slice(5)) || textOf(id.slice(5))) { this.setWord(id as WordId, y ? Number(y) : undefined); return; } }
       if (id.startsWith('tree:')) { this.tab = 'tree'; this.half = id.slice(5) === 'germanic' ? 'germanic' : 'italic'; this.option('pick', ''); if (y) this.date(Number(y)); else if (this.app.when != null && this.app.when < FIRST) this.date(FIRST); this.render(); return; }
       if (id.startsWith('in:') && zone(id.slice(3))) { this.place = id.slice(3); if (y) this.date(Number(y)); this.render(); this.fly(middle(this.place), 5); return; }
       if (id && language(rolled(id))) this.setLang(rolled(id), y ? Number(y) : undefined);
@@ -144,11 +157,13 @@ export class Tongues {
 
   // ---- The date --------------------------------------------------------------------------------------------------------
 
-  private date(y: number | null) { this.app.setWhen(y == null || y >= LAST ? null : Math.max(FIRST, y)); }
+  /** A word's journey may begin before the map of the languages does. */
+  private date(y: number | null) { this.app.setWhen(y == null || y >= LAST ? null : this.word ? y : Math.max(FIRST, y)); }
   private stop() { if (this.timer) { clearInterval(this.timer); this.timer = 0; this.playLook(); } }
   /** Plays from the date shown to today; from the start (a language's own first date) when it is today already. */
   private play() {
     if (this.timer) { this.stop(); return; }
+    if (this.wordAt) { this.playWord(this.wordAt); return; }
     let y = this.app.when == null ? (this.lang ? lifeOf(this.lang)[0] : FIRST) : yearNow();
     this.date(y);
     this.timer = window.setInterval(() => {
@@ -159,6 +174,22 @@ export class Tongues {
     }, TICK);
     this.playLook();
   }
+  /** From the first stop to the last, a few seconds at each; then all of it. */
+  private playWord(w: WordPage) {
+    let i = w.steps.step() >= w.count - 1 ? 0 : w.steps.step() + 1;
+    const next = () => {
+      if (this.wordAt !== w) { this.stop(); return; }
+      if (document.hidden) return;
+      const id = this.timer;
+      this.timer = 0;
+      if (i >= w.count) { clearInterval(id); w.whole(); this.playLook(); return; }
+      w.steps.go(i++);
+      this.timer = id;
+      this.playLook();
+    };
+    this.timer = window.setInterval(next, 3000);
+    next();
+  }
   private playLook() {
     const on = !!this.timer;
     this.ui.play?.replaceChildren(icon(on ? Pause : Play, 15), on ? L('Pause', 'Pausa') : Lc('to play a recording or an animation', 'Play', 'Reproducir'));
@@ -167,6 +198,7 @@ export class Tongues {
   // ---- What the panel shows --------------------------------------------------------------------------------------------
 
   private setLang(id: string, y?: number) {
+    this.leaveWord();
     this.stop();
     this.lang = id;
     this.option('pick', id);
@@ -179,16 +211,36 @@ export class Tongues {
     if (r) this.fly([r.lon, r.lat], this.closer(r.span * 1.15, 2.6));
   }
 
+  /** Opens a word's journey or a text through the ages: all of it on the map, or as far as a date. */
+  private setWord(id: WordId, y?: number) {
+    this.stop();
+    this.word = id;
+    this.lang = null;
+    this.place = null;
+    this.option('pick', ''); this.option('view', 'home');
+    this.render();
+    if (y != null) { this.date(y); this.wordAt?.update(y); } else this.wordAt?.whole();
+  }
+  private leaveWord() { if (this.word) this.stop(); this.word = this.wordAt = null; setShow(null); }
+  private get wordHost(): WordHost {
+    return {
+      open: (id) => this.setWord(id), back: () => { this.leaveWord(); this.tab = 'words'; if (yearNow() < FIRST) this.date(FIRST); this.render(); }, stop: () => this.stop(), date: (y) => this.date(y), lang: (id) => this.setLang(id), quiz: () => { this.close(); this.quiz?.(); },
+      fly: (at, span) => { const v = this.app.renderer.view; this.fly(at, Math.max(1.3, v.fitZoom(span * 0.8, span * 0.5, 0.9))); },
+    };
+  }
+
   private render() {
     const body = this.body;
     if (!body || !ready()) return;
     this.ui = {};
-    this.article = this.kin = null;
+    this.article = this.kin = this.wordAt = null;
     const bar = this.dateBar();
-    if (this.lang) body.replaceChildren(this.langPage(this.lang, bar));
+    const it = this.word ? (this.word.startsWith('word:') ? tripOf : textOf)(this.word.slice(5)) : null;
+    if (it) { this.wordAt = wordPage(it, this.wordHost, bar); body.replaceChildren(this.wordAt.el); }
+    else if (this.lang) body.replaceChildren(this.langPage(this.lang, bar));
     else {
-      const tabs = segmented<Tab>(this.tab, [{ value: 'time', label: L('Through time', 'En el tiempo') }, { value: 'langs', label: L('The languages', 'Las lenguas') }, { value: 'tree', label: L('Family tree', 'Árbol familiar') }], (v) => { this.tab = v; this.render(); });
-      body.replaceChildren(tabs, this.tab === 'time' ? this.timeTab(bar) : this.tab === 'tree' ? this.treeTab(bar) : this.langsTab());
+      const tabs = segmented<Tab>(this.tab, [{ value: 'time', label: L('Through time', 'En el tiempo') }, { value: 'langs', label: L('The languages', 'Las lenguas') }, { value: 'tree', label: L('Family tree', 'Árbol familiar') }, { value: 'words', label: L('Words', 'Palabras') }], (v) => { this.tab = v; this.render(); });
+      body.replaceChildren(tabs, this.tab === 'time' ? this.timeTab(bar) : this.tab === 'tree' ? this.treeTab(bar) : this.tab === 'words' ? this.wordsSlot() : this.langsTab());
     }
     if (body.parentElement) body.parentElement.scrollTop = 0;
     this.playLook();
@@ -273,6 +325,7 @@ export class Tongues {
     u.page?.();
     this.article?.update(y);
     this.kin?.update(y);
+    this.wordAt?.update(y);
     if (u.now) this.nowText(u.now, y);
     if (u.heard) this.heardList(u.heard, y);
     this.placeBox();
@@ -378,7 +431,7 @@ export class Tongues {
   /** The twelve words of a language at a stage, and a line of it. */
   private saidBox(st: Said): HTMLElement[] {
     const out: HTMLElement[] = [];
-    if (st.line) out.push(h('blockquote', { class: 'tng-line' }, h('span', { class: `tng-line-t${/[\p{Script=Latin}\p{Script=Greek}\p{Script=Cyrillic}]/u.test(st.line.text) ? '' : ' plain'}`, lang: 'und', dir: 'auto' }, st.line.text), st.line.lat ? h('span', { class: 'muted small' }, st.line.lat) : null, h('span', null, `“${tx(st.line.means)}”`), h('span', { class: 'muted small' }, tx(st.line.from))));
+    if (st.line) out.push(h('blockquote', { class: 'tng-line' }, lineOf(st.line.text), st.line.lat ? h('span', { class: 'muted small' }, st.line.lat) : null, h('span', null, `“${tx(st.line.means)}”`), h('span', { class: 'muted small' }, tx(st.line.from))));
     const w = wordList().filter((x) => st.w[x.id]);
     if (w.length) out.push(h('div', { class: 'tng-grid' }, ...w.map((x) => h('div', null, h('b', null, st.w[x.id], st.lat?.[x.id] ? h('small', null, ` ${st.lat[x.id]}`) : null), h('span', { class: 'muted small' }, t5(x.name))))));
     if (st.note) out.push(h('p', { class: 'muted small' }, tx(st.note)));
@@ -474,6 +527,10 @@ export class Tongues {
     if (stages.length > 1) words.push(h('div', { class: 'sec-title' }, L('The same words through the ages', 'Las mismas palabras a través de los siglos')), this.wordTable(id, stages));
     const map = h('div', null, ...bar, this.views(), where);
     add(map, ages);
+    // What it took from others and gave them, once the file is here.
+    const lent = h('div', { class: 'tng-article', 'data-tng': 'lent' });
+    words.push(lent);
+    loadTrips().then(() => lent.replaceChildren(...borrowed(id, this.wordHost)), () => {});
     if (!hasPage(id)) { el.append(this.kinOf(id), map, ...words, ...forms); return el; }
     // The page's own texts come from its file; the map and the words are here meanwhile.
     const intro = h('p', { class: 'muted' }, L('Loading…', 'Cargando…')), slot = h('div', { hidden: true }), rest = h('div', { class: 'tng-article' }, ...words);
@@ -507,6 +564,11 @@ export class Tongues {
 
   // ---- The family tree -------------------------------------------------------------------------------------------------
 
+  private wordsSlot(): HTMLElement {
+    const el = h('div', null, h('p', { class: 'muted' }, L('Loading…', 'Cargando…')));
+    loadTrips().then(() => { if (el.isConnected || !this.body) el.replaceChildren(wordsTab(this.wordHost)); }, () => el.replaceChildren(h('p', null, L('It could not load. Check the connection and try again.', 'No se pudo cargar. Revisa la conexión e inténtalo de nuevo.'))));
+    return el;
+  }
   private treeTab(bar: HTMLElement[]): HTMLElement {
     const slot = h('div'), draw = () => { this.kin = familyTree(this.half, (id) => this.setLang(id)); slot.replaceChildren(this.kin.el); this.kin.update(yearNow()); };
     const half = segmented<string>(this.half, [{ value: 'italic', label: L('Romance', 'Romances') }, { value: 'germanic', label: L('Germanic', 'Germánicas') }], (v) => { this.half = v; draw(); });
