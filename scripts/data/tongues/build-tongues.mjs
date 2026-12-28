@@ -119,6 +119,8 @@ const tidy = (w, s) => {
   if (/[’‘“”]/.test(s)) err(`${w}: curly quotes (straight ones here)`);
   if (/\b(BCE|CE)\b/.test(s)) err(`${w}: BCE or CE`);
   if (/\s{2,}|^\s|\s$/.test(s)) err(`${w}: stray spaces`);
+  if (/(?<![\p{L}\d])'(?:[^'"]|(?<=\p{L})'(?=\p{L}))+'(?![\p{L}\d])/u.test(s) && !/line|means/.test(w)) err(`${w}: words quoted with single marks (double ones here)`);
+  if (/ es$/.test(w) && /\d%|(?<![\d.])\d{1,3}\.\d{1,2}(?![\d.])/.test(s)) err(`${w}: Spanish numbers go 11,7 %`);
 };
 const text2 = (w, t, en, es) => {
   for (const [g, max] of [['en', en], ['es', es]]) { const s = t?.[g]; if (!s) { err(`${w}: no ${g}`); continue; } if (s.length > max) err(`${w}: ${g} has ${s.length} characters, the most is ${max}`); tidy(`${w} ${g}`, s); }
@@ -199,7 +201,7 @@ for (const [id, p] of pages) {
   if (!l) { err(`${w}: no such language`); continue; }
   for (const [k, en, es] of [['intro', 260, 310], ['before', 450, 540], ['began', 550, 660], ['court', 450, 540], ['today', 330, 400]]) text2(`${w} ${k}`, p[k], en, es);
   const range = (k, a, b) => { const n = p[k]?.length ?? 0; if (n < a || n > b) err(`${w}: ${n} ${k}, ${a} to ${b}`); return p[k] ?? []; };
-  range('changes', l.to != null && l.to < 700 ? 0 : 2, 6).forEach((c, i) => { if (!c.a || !c.b || c.a.length > 40 || c.b.length > 40) err(`${w} change ${i}: a, b`); text2(`${w} change ${i}`, c.x, 160, 190); });
+  range('changes', l.to != null && l.to < 700 ? 0 : 2, 6).forEach((c, i) => { if (!c.a || !c.b || c.a.length > 40 || c.b.length > 40) err(`${w} change ${i}: a, b`); if (/[()]/.test(c.a + c.b)) err(`${w} change ${i}: a note in brackets goes in an or bn, in both languages`); for (const k of ['an', 'bn']) if (c[k]) text2(`${w} change ${i} ${k}`, c[k], 30, 30); text2(`${w} change ${i}`, c.x, 160, 190); });
   let prev = -Infinity;
   range('steps', 4, 14).forEach((s) => {
     const v = `${w} step ${s.y}`;

@@ -111,12 +111,12 @@ heart, milk, fish, house, three, good). One entry per stage of the language in l
   "before": T,           450 (540): what people spoke there before, who they were, and what is left of it in the language
   "began": T,            550 (660): how it began: who spoke it first, when people noticed it was another language, what was new in it
   "court": T,            450 (540): what kings, courts, laws and churches spoke and wrote, and when (or whether) this became theirs
-  "changes": [ { "a": "noctem", "b": "noche", "x": T } ],   2 to 6: an old form, its form here, and the rule in plain words, 160 (190)
+  "changes": [ { "a": "noctem", "b": "noche", "x": T } ],   2 to 6: an old form, its form here, and the rule in plain words, 160 (190); "an" and "bn" (T, 30) say what a form means or where it is from, never in brackets inside "a" or "b"
   "steps": [ { "y": 1085, "at": [-4.02, 39.86], "zoom"?: 5, "view"?: "court", "icon": "🏰", "t": T, "x": T } ],
   "works": [ { "y": 1200, "t": T, "by"?: T, "x": T, "line"?: { "text": "…", "means": T } } ],
   "dialects": [ { "n": T, "x": T } ],   0 to 8: name 50, what is special about it 170 (200)
   "today": T,            330 (400): who speaks it now, how many (with the year and who counted), what its standing is
-  "sources": [ "Author, Title, year or publisher" ] }       3 to 8, really used
+  "sources": [ "Author, Title, year or publisher" ] }       3 to 8: what it rests on, or where to read more; each must exist as cited
 ```
 
 - `steps`: its journey, in order: 8 to 14 for the big languages, 4 to 8 for the others. Each moves the map to that year and place

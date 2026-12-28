@@ -80,7 +80,7 @@ const nameOf = (c: string, inst: LayerInstance, y: number) => (byBranches(inst) 
 // ---- Drawing --------------------------------------------------------------------------------------------------------
 type Any = { feature: unknown; bbox: Shape['bbox'] };
 const areas = new Map<string, number>();
-const areaOf = (id: string) => { let a = areas.get(id); if (a == null) areas.set(id, (a = geoArea(shapeOf(id)!.feature as never))); return a; };
+export const areaOf = (id: string) => { let a = areas.get(id); if (a == null) areas.set(id, (a = geoArea(shapeOf(id)!.feature as never))); return a; };
 /** The part of the globe the zones are in: a country's land beyond it (French Guiana, Svalbard) stays as it was. */
 const FRAME = (() => {
   const [w, s, e, n] = [-32, 18, 45, 72.5], ring: [number, number][] = [];
