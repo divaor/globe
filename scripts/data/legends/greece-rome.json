@@ -1,0 +1,939 @@
+{
+  "region": { "en": "Greece and Rome", "es": "Grecia y Roma" },
+  "legends": [
+    {
+      "id": "prometheus-steals-fire",
+      "icon": "🔥",
+      "kind": "trickster",
+      "motifs": ["fire", "trickster"],
+      "name": { "en": "Prometheus Steals Fire", "es": "Prometeo roba el fuego", "pt": "Prometeu rouba o fogo", "fr": "Prométhée vole le feu", "de": "Prometheus stiehlt das Feuer" },
+      "aka": { "en": ["Prometheus Bound", "Promētheus"], "es": ["Prometeo encadenado", "Promētheus"] },
+      "at": [43.6, 42.78],
+      "place": { "en": "The Caucasus mountains, Georgia", "es": "Las montañas del Cáucaso, Georgia" },
+      "country": "GEO",
+      "countries": ["GEO", "GRC"],
+      "people": { "en": "Greeks", "es": "Los griegos" },
+      "set": { "en": "When gods and mortals still ate together", "es": "Cuando dioses y mortales aún comían juntos" },
+      "first": -700,
+      "firstIn": { "en": "Hesiod's Theogony and Works and Days, about 700 BC", "es": "La Teogonía y Los trabajos y los días de Hesíodo, hacia 700 a. C." },
+      "story": {
+        "en": "When gods and mortals met to share out an ox, the Titan Prometheus hid the meat in the stomach and wrapped the bare bones in shining fat. Zeus took the fat, found the bones and in his anger kept fire away from people. Prometheus stole it back, a spark hidden in a hollow fennel stalk. Zeus had him chained to a rock, where an eagle ate his liver every day and every night it grew again, until Heracles came and shot the eagle.",
+        "es": "Cuando dioses y mortales se reunieron para repartirse un buey, el titán Prometeo escondió la carne en el estómago y envolvió los huesos pelados en grasa brillante. Zeus eligió la grasa, encontró los huesos y, furioso, dejó a la gente sin fuego. Prometeo lo robó: llevó una chispa escondida en un tallo hueco de hinojo. Zeus lo hizo encadenar a una roca, donde un águila le comía el hígado cada día y cada noche le volvía a crecer, hasta que llegó Heracles y mató al águila de un flechazo."
+      },
+      "means": {
+        "en": "It explained why Greeks burned the bones and fat of a sacrificed animal for the gods and ate the meat themselves, and why life is hard work. Fire stood for every craft: in Athens, the city of potters and smiths, runners carried torches in a race from his altar.",
+        "es": "Explicaba por qué los griegos quemaban para los dioses los huesos y la grasa del animal sacrificado y se comían la carne, y por qué la vida es trabajo duro. El fuego representaba todos los oficios: en Atenas, ciudad de alfareros y herreros, se corría una carrera de antorchas desde su altar."
+      },
+      "behind": {
+        "kind": "idea",
+        "en": "There is no event behind it. Hesiod does not say where the rock was; Greek tragedy put it in the Caucasus, at the edge of the known world, in the 5th century BC. Peoples there tell of chained giants of their own, such as Amirani in Georgia, but those tales were written down much later, so nobody can say which way the story travelled. A clever god who helps people behind the chief god's back is older still: Enki, or Ea, in Mesopotamia.",
+        "es": "No hay ningún hecho detrás. Hesíodo no dice dónde estaba la roca; la tragedia griega la puso en el Cáucaso, al borde del mundo conocido, en el siglo V a. C. Los pueblos de allí hablan de sus propios gigantes encadenados, como Amirani en Georgia, pero esos relatos se escribieron mucho después y nadie sabe en qué dirección viajó la historia. Un dios astuto que ayuda a la gente a espaldas del dios supremo es aún más antiguo: Enki, o Ea, en Mesopotamia."
+      },
+      "today": {
+        "en": "He became the hero of all who defy power to help others. Mary Shelley called Frankenstein \"The Modern Prometheus\" in 1818, and a gilded Prometheus has hung over the ice rink of Rockefeller Center, New York, since 1934.",
+        "es": "Se volvió el héroe de quienes desafían al poder para ayudar a otros. Mary Shelley llamó a su Frankenstein \"el moderno Prometeo\" en 1818, y un Prometeo dorado preside la pista de hielo del Rockefeller Center de Nueva York desde 1934."
+      },
+      "wiki": { "en": "Prometheus", "es": "Prometeo" },
+      "src": ["Hesiod, Theogony and Works and Days, translated by M. L. West (1988)", "Georges Charachidzé, Prométhée ou le Caucase (1986)", "M. L. West, The East Face of Helicon (1997)"]
+    },
+    {
+      "id": "pandora",
+      "icon": "🏺",
+      "kind": "creation",
+      "motifs": ["clay"],
+      "name": { "en": "Pandora's Box", "es": "La caja de Pandora", "pt": "A caixa de Pandora", "fr": "La boîte de Pandore", "de": "Die Büchse der Pandora" },
+      "aka": { "en": ["Pandora's Jar", "Pandōra"], "es": ["La jarra de Pandora", "Pandōra"] },
+      "at": [23.07, 38.33],
+      "place": { "en": "Ascra in Boeotia, the village of Hesiod", "es": "Ascra, en Beocia, la aldea de Hesíodo" },
+      "country": "GRC",
+      "countries": ["GRC"],
+      "people": { "en": "Greeks", "es": "Los griegos" },
+      "set": { "en": "When there were only men on earth", "es": "Cuando en la tierra solo había hombres" },
+      "first": -700,
+      "firstIn": { "en": "Hesiod's Theogony and Works and Days, about 700 BC", "es": "La Teogonía y Los trabajos y los días de Hesíodo, hacia 700 a. C." },
+      "story": {
+        "en": "To make people pay for the stolen fire, Zeus had Hephaestus shape a woman out of earth and water. Athena dressed her, Aphrodite gave her charm and Hermes a lying tongue, and they called her Pandora, \"all gifts\". Epimetheus had been warned by his brother Prometheus never to accept a present from Zeus, but he took her in. She lifted the lid of a great jar, and out flew hard work, sickness and every other trouble. Only Hope stayed inside, under the rim.",
+        "es": "Para cobrarse el fuego robado, Zeus mandó a Hefesto modelar una mujer con tierra y agua. Atenea la vistió, Afrodita le dio encanto y Hermes una lengua mentirosa, y la llamaron Pandora, \"todos los dones\". A Epimeteo le había advertido su hermano Prometeo que nunca aceptara un regalo de Zeus, pero él la recibió en su casa. Ella levantó la tapa de una gran tinaja, y de allí salieron volando el trabajo, las enfermedades y todos los males. Solo la Esperanza se quedó dentro, bajo el borde."
+      },
+      "means": {
+        "en": "For Hesiod, a farmer and poet, it explained why people must work, fall ill and grow old, and why nobody escapes the will of Zeus. It also laid the blame on women: all of them, he says, descend from her. That use of the story lasted a very long time.",
+        "es": "A Hesíodo, campesino y poeta, le servía para explicar por qué hay que trabajar, enfermarse y envejecer, y por qué nadie escapa a la voluntad de Zeus. También les echaba la culpa a las mujeres: todas, dice, descienden de ella. Ese uso del relato duró muchísimo tiempo."
+      },
+      "behind": {
+        "kind": "idea",
+        "en": "No event: it is an explanation. The box is a mistake. Hesiod wrote pithos, a clay storage jar that can be as tall as a person, like those dug up all over Greece. In 1508 Erasmus of Rotterdam retold the tale in Latin with a pyxis, a small box, and the box stayed. Why Hope is kept in a jar of evils has been argued over since antiquity. That Pandora was first an earth goddess who gave all things is a guess, based on her name and a few vases.",
+        "es": "Ningún hecho: es una explicación. La caja es un error. Hesíodo escribió pithos, una tinaja de barro que puede ser tan alta como una persona, como las que se desentierran en toda Grecia. En 1508 Erasmo de Róterdam contó el relato en latín con una pyxis, una cajita, y la caja se quedó. Por qué la Esperanza está en una tinaja de males se discute desde la Antigüedad. Que Pandora fuera antes una diosa de la tierra que todo lo da es una conjetura, basada en su nombre y en unos pocos vasos."
+      },
+      "today": {
+        "en": "\"To open Pandora's box\" is said in many languages for starting trouble that can't be stopped; the leaked Pandora Papers of 2021 took her name. A Greek vase of about 450 BC in the Ashmolean Museum, Oxford, shows her rising out of the ground in front of Epimetheus.",
+        "es": "\"Abrir la caja de Pandora\" se dice en muchos idiomas cuando se desata un problema que ya no se puede parar; los Papeles de Pandora, filtrados en 2021, tomaron su nombre. Un vaso griego de hacia 450 a. C., en el Museo Ashmolean de Oxford, la muestra saliendo de la tierra ante Epimeteo."
+      },
+      "wiki": { "en": "Pandora", "es": "Pandora" },
+      "src": ["Hesiod, Works and Days, translated by M. L. West (1988)", "Dora and Erwin Panofsky, Pandora's Box: The Changing Aspects of a Mythical Symbol (1956)"]
+    },
+    {
+      "id": "deucalions-flood",
+      "icon": "🌊",
+      "kind": "flood",
+      "motifs": ["flood"],
+      "name": { "en": "Deucalion's Flood", "es": "El diluvio de Deucalión", "pt": "O dilúvio de Deucalião", "fr": "Le déluge de Deucalion", "de": "Die Deukalionische Flut" },
+      "aka": { "en": ["Deucalion and Pyrrha"], "es": ["Deucalión y Pirra"] },
+      "at": [22.62, 38.54],
+      "place": { "en": "Mount Parnassus", "es": "El monte Parnaso" },
+      "country": "GRC",
+      "countries": ["GRC"],
+      "people": { "en": "Greeks", "es": "Los griegos" },
+      "set": { "en": "Before the Greeks had their name", "es": "Antes de que los griegos tuvieran su nombre" },
+      "first": -466,
+      "firstIn": { "en": "Pindar's ninth Olympian ode, for a wrestler from Opus, about 466 BC", "es": "La novena Olímpica de Píndaro, para un luchador de Opunte, hacia 466 a. C." },
+      "told": { "year": -550, "how": { "en": "The Catalogue of Women, a poem of the 6th century BC under Hesiod's name, already gives Deucalion a people gathered from the earth. Only scraps survive, and they do not mention the flood.", "es": "El Catálogo de las mujeres, poema del siglo VI a. C. atribuido a Hesíodo, ya da a Deucalión un pueblo recogido de la tierra. Solo quedan fragmentos, y no mencionan el diluvio." } },
+      "story": {
+        "en": "Zeus saw how cruel people had become and sent rain and sea over the land. Everyone drowned except Deucalion, the son of Prometheus, and his wife Pyrrha, whose little boat ran aground on Mount Parnassus. Alone in a silent world, they asked the oracle of Themis what to do. They were to throw the bones of their great mother behind them. They were horrified, and then they understood: the mother is the earth, and her bones are the stones. His stones became men and hers women.",
+        "es": "Zeus vio lo cruel que se había vuelto la gente y lanzó la lluvia y el mar sobre la tierra. Todos se ahogaron menos Deucalión, hijo de Prometeo, y su esposa Pirra, cuya barquita encalló en el monte Parnaso. Solos en un mundo en silencio, preguntaron al oráculo de Temis qué hacer. Debían arrojar a sus espaldas los huesos de su gran madre. Se horrorizaron, y luego entendieron: la madre es la tierra y sus huesos son las piedras. Las de él se volvieron hombres y las de ella, mujeres."
+      },
+      "means": {
+        "en": "Greeks traced their family tree to him: his son Hellen gave the Hellenes their name. It also played with two words that sound alike, laas for stone and laos for people, and said that this is why we are hard and made for work.",
+        "es": "Los griegos hacían partir de él su árbol genealógico: su hijo Helén dio nombre a los helenos. También jugaba con dos palabras parecidas, laas, piedra, y laós, pueblo, y decía que por eso somos duros y estamos hechos para el trabajo."
+      },
+      "behind": {
+        "kind": "idea",
+        "en": "No flood over all of Greece has been found. Aristotle already thought of a local one, round Dodona and the river Achelous, after a winter of extreme rain. Most scholars see here the great flood of Mesopotamia, which Greeks heard of from the Near East: there too one man and his wife survive in a boat that lands on a mountain. The eruption of Thera and its waves have been suggested, but nothing in the story points to a volcano.",
+        "es": "No se ha hallado ninguna inundación que cubriera toda Grecia. Aristóteles ya pensaba en una local, cerca de Dodona y del río Aqueloo, tras un invierno de lluvias extremas. La mayoría de los estudiosos ve aquí el gran diluvio de Mesopotamia, que los griegos conocieron por Oriente: también allí un hombre y su mujer se salvan en un barco que se posa en una montaña. Se ha propuesto la erupción de Tera y sus olas, pero nada en el relato apunta a un volcán."
+      },
+      "today": {
+        "en": "The Parian Marble, a Greek chronicle carved in the 3rd century BC and now partly in Oxford, dates the flood to what we would call 1528 BC. In the 2nd century AD Pausanias was shown the crack where the last water ran off, by the temple of Olympian Zeus in Athens.",
+        "es": "El Mármol de Paros, una crónica griega tallada en el siglo III a. C. y hoy en parte en Oxford, fecha el diluvio en lo que sería 1528 a. C. En el siglo II d. C. a Pausanias le enseñaron la grieta por donde se fue la última agua, junto al templo de Zeus Olímpico de Atenas."
+      },
+      "wiki": { "en": "Deucalion", "es": "Deucalión" },
+      "src": ["Ovid, Metamorphoses, book 1 (about AD 8)", "Aristotle, Meteorology, book 1.14 (about 340 BC)", "M. L. West, The East Face of Helicon (1997)"]
+    },
+    {
+      "id": "persephone",
+      "icon": "🌾",
+      "kind": "nature",
+      "motifs": ["underworld"],
+      "name": { "en": "The Abduction of Persephone", "es": "El rapto de Perséfone", "pt": "O rapto de Perséfone", "fr": "L'enlèvement de Perséphone", "de": "Der Raub der Persephone" },
+      "aka": { "en": ["Demeter and Persephone", "Kore", "Proserpina"], "es": ["Deméter y Perséfone", "Core", "Proserpina"] },
+      "at": [23.538, 38.042],
+      "place": { "en": "Eleusis, west of Athens", "es": "Eleusis, al oeste de Atenas" },
+      "country": "GRC",
+      "countries": ["GRC", "ITA"],
+      "people": { "en": "Greeks", "es": "Los griegos" },
+      "set": { "en": "When crops grew all year round", "es": "Cuando se cosechaba todo el año" },
+      "first": -700,
+      "firstIn": { "en": "Hesiod's Theogony, in three lines; told in full in the Homeric Hymn to Demeter, about 600 BC", "es": "La Teogonía de Hesíodo, en tres versos; entera, en el Himno homérico a Deméter, hacia 600 a. C." },
+      "story": {
+        "en": "Persephone was picking flowers when the ground opened and Hades carried her off in his chariot to be queen of the dead. Her mother Demeter, goddess of grain, searched for nine days with torches, then sat grieving at Eleusis and let nothing grow. People starved and the gods got no offerings, so Zeus gave in. But Hades had made Persephone eat a pomegranate seed, and whoever eats below must go back. She spends a third of each year with him and the rest with her mother.",
+        "es": "Perséfone recogía flores cuando la tierra se abrió y Hades se la llevó en su carro para hacerla reina de los muertos. Su madre Deméter, diosa del grano, la buscó nueve días con antorchas; luego se sentó a llorarla en Eleusis y no dejó crecer nada. La gente moría de hambre y los dioses se quedaban sin ofrendas, así que Zeus cedió. Pero Hades le había hecho comer a Perséfone un grano de granada, y quien come allá abajo tiene que volver. Pasa un tercio del año con él y el resto con su madre."
+      },
+      "means": {
+        "en": "When she comes back, the fields flower. At Eleusis the story stood behind the Mysteries, open to women and men, free or slave, who knew Greek and had not killed anyone. They went home with a better hope for what comes after death, and a duty of silence about what they had seen.",
+        "es": "Cuando ella vuelve, florecen los campos. En Eleusis el relato estaba detrás de los Misterios, abiertos a mujeres y hombres, libres o esclavos, que supieran griego y no hubieran matado a nadie. Volvían a casa con una esperanza mejor para después de la muerte y el deber de callar lo que habían visto."
+      },
+      "behind": {
+        "kind": "idea",
+        "en": "It explains a real yearly pattern, but which one is disputed: her months below may be winter, or the parched Greek summer, when the seed grain lay stored in jars underground. Eleusis is no guess: digs found its hall for thousands of initiates, in use until Christian emperors forbade the old cults at the end of the 4th century AD. What was shown there is unknown. That their barley drink held ergot, a fungus that brings visions, is an idea of 1978, never proved.",
+        "es": "Explica un ciclo real del año, pero se discute cuál: sus meses bajo tierra pueden ser el invierno, o el reseco verano griego, cuando el grano de siembra se guardaba en tinajas enterradas. Eleusis es seguro: se ha excavado su sala para miles de iniciados, en uso hasta que los emperadores cristianos prohibieron los viejos cultos a fines del siglo IV d. C. No se sabe qué se mostraba allí. Que su bebida de cebada tuviera cornezuelo, un hongo que da visiones, es una idea de 1978 nunca probada."
+      },
+      "today": {
+        "en": "The sanctuary and its museum are in Elefsina, now an industrial port and in 2023 a European Capital of Culture. The great marble relief of Demeter and Persephone with a boy, of about 440 BC, is in the National Archaeological Museum in Athens.",
+        "es": "El santuario y su museo están en Elefsina, hoy un puerto industrial y en 2023 Capital Europea de la Cultura. El gran relieve de mármol de Deméter y Perséfone con un muchacho, de hacia 440 a. C., está en el Museo Arqueológico Nacional de Atenas."
+      },
+      "wiki": { "en": "Persephone", "es": "Perséfone" },
+      "src": ["The Homeric Hymn to Demeter, edited by Helene P. Foley (1994)", "Walter Burkert, Ancient Mystery Cults (1987)"]
+    },
+    {
+      "id": "theseus-and-the-minotaur",
+      "icon": "🐂",
+      "kind": "hero",
+      "motifs": ["slayer"],
+      "name": { "en": "Theseus and the Minotaur", "es": "Teseo y el Minotauro", "pt": "Teseu e o Minotauro", "fr": "Thésée et le Minotaure", "de": "Theseus und der Minotaurus" },
+      "aka": { "en": ["The Labyrinth", "Ariadne's thread"], "es": ["El Laberinto", "El hilo de Ariadna"] },
+      "at": [25.163, 35.298],
+      "place": { "en": "Knossos, Crete", "es": "Cnosos, Creta" },
+      "country": "GRC",
+      "countries": ["GRC"],
+      "people": { "en": "Greeks, above all Athenians", "es": "Los griegos, sobre todo los atenienses" },
+      "set": { "en": "When King Minos ruled the sea", "es": "Cuando el rey Minos dominaba el mar" },
+      "first": -700,
+      "firstIn": { "en": "Homer's Odyssey names Theseus, Ariadne and Minos; pots of the 7th century BC show the Minotaur killed", "es": "La Odisea de Homero nombra a Teseo, Ariadna y Minos; vasijas del siglo VII a. C. muestran la muerte del Minotauro" },
+      "story": {
+        "en": "Athens had to send seven youths and seven girls to King Minos of Crete, who shut them in the Labyrinth with the Minotaur, half man and half bull. Theseus, the king's son, went as one of them. Minos's daughter Ariadne loved him and gave him a ball of thread. He tied it at the door, killed the beast and followed the thread out. He sailed off with her but left her on Naxos, and forgot to change his black sail for a white one. His father saw it and threw himself into the sea.",
+        "es": "Atenas tenía que enviar siete muchachos y siete muchachas al rey Minos de Creta, que los encerraba en el Laberinto con el Minotauro, mitad hombre y mitad toro. Teseo, el hijo del rey, fue como uno de ellos. Ariadna, hija de Minos, se enamoró de él y le dio un ovillo de hilo. Teseo lo ató a la puerta, mató a la bestia y salió siguiendo el hilo. Se fue con ella, pero la dejó en Naxos, y olvidó cambiar la vela negra por una blanca. Su padre la vio y se arrojó al mar."
+      },
+      "means": {
+        "en": "Athens told it as the story of how it freed itself from a stronger power, above all once it had a navy and an empire of its own. Theseus became its model king, and the city kept mending the old ship he was said to have sailed in.",
+        "es": "Atenas lo contaba como la historia de cómo se libró de un poder más fuerte, sobre todo cuando ya tenía flota e imperio propios. Teseo se volvió su rey modelo, y la ciudad reparaba una y otra vez el viejo barco en que, según decían, había navegado."
+      },
+      "behind": {
+        "kind": "place",
+        "sure": "debated",
+        "en": "Crete was a sea power long before Athens, and people there really leapt over bulls: frescoes show it. Arthur Evans, who dug the palace of Knossos from 1900, saw the Labyrinth in its hundreds of rooms. That is his reading, not a proof. A clay tablet from there records honey for \"the Lady of the Labyrinth\", so the word goes back to the Bronze Age, but it may have meant a shrine or a cave. Of a tribute of young Athenians there is no trace.",
+        "es": "Creta fue una potencia del mar mucho antes que Atenas, y allí de verdad saltaban sobre toros: lo muestran los frescos. Arthur Evans, que excavó el palacio de Cnosos desde 1900, vio el Laberinto en sus cientos de habitaciones. Es su lectura, no una prueba. Una tablilla de allí anota miel para \"la Señora del Laberinto\": la palabra viene de la Edad del Bronce, pero pudo ser un santuario o una cueva. Del tributo de jóvenes atenienses no hay rastro."
+      },
+      "today": {
+        "en": "Knossos, partly rebuilt in concrete by Evans, became World Heritage in 2025 with five other Minoan palace sites. Philosophers still ask about the ship of Theseus: if every plank has been replaced, is it the same ship?",
+        "es": "Cnosos, en parte reconstruido en concreto por Evans, es Patrimonio Mundial desde 2025 junto con otros cinco centros palaciales minoicos. Los filósofos aún preguntan por el barco de Teseo: si se han cambiado todas las tablas, ¿sigue siendo el mismo?"
+      },
+      "wiki": { "en": "Minotaur", "es": "Minotauro" },
+      "src": ["Plutarch, Life of Theseus (about AD 100)", "Timothy Gantz, Early Greek Myth: A Guide to Literary and Artistic Sources (1993)", "Nanno Marinatos, Sir Arthur Evans and Minoan Crete (2015)"]
+    },
+    {
+      "id": "icarus",
+      "icon": "🪶",
+      "kind": "hero",
+      "motifs": [],
+      "name": { "en": "The Fall of Icarus", "es": "La caída de Ícaro", "pt": "A queda de Ícaro", "fr": "La chute d'Icare", "de": "Der Sturz des Ikarus" },
+      "aka": { "en": ["Daedalus and Icarus"], "es": ["Dédalo e Ícaro"] },
+      "at": [26.15, 37.6],
+      "place": { "en": "Icaria, in the Aegean Sea", "es": "Icaria, en el mar Egeo" },
+      "country": "GRC",
+      "countries": ["GRC", "ITA"],
+      "people": { "en": "Greeks", "es": "Los griegos" },
+      "set": { "en": "When King Minos ruled the sea", "es": "Cuando el rey Minos dominaba el mar" },
+      "first": -560,
+      "firstIn": { "en": "A piece of a painted vase from the Acropolis of Athens with his name on it, about 560 BC", "es": "Un trozo de vaso pintado de la Acrópolis de Atenas que lleva su nombre, hacia 560 a. C." },
+      "story": {
+        "en": "The craftsman Daedalus had built the Labyrinth, and King Minos would not let him leave Crete. So he made wings of feathers and wax for himself and his son Icarus. He told the boy to keep to the middle: too low, and the sea would soak the feathers; too high, and the sun would melt the wax. At first Icarus followed him. Then the joy of flying took him and he climbed. The wax ran, the feathers came away and he fell. His father saw feathers on the waves, and buried him on the nearest island.",
+        "es": "El artesano Dédalo había construido el Laberinto, y el rey Minos no lo dejaba salir de Creta. Entonces hizo alas de plumas y cera para él y para su hijo Ícaro. Le dijo que volara por el medio: muy abajo, el mar mojaría las plumas; muy arriba, el sol derretiría la cera. Al principio Ícaro lo siguió. Luego la alegría de volar lo arrastró y subió. La cera se fundió, las plumas se soltaron y cayó. Su padre vio plumas en las olas y lo enterró en la isla más cercana."
+      },
+      "means": {
+        "en": "It taught the young to keep to the middle way and to listen to those who know more, a favourite piece of Greek advice. It also gave a reason for the names of the island of Icaria and of the sea around it.",
+        "es": "Enseñaba a los jóvenes a ir por el camino del medio y a escuchar a los que saben más, un consejo muy griego. También daba una razón para el nombre de la isla de Icaria y del mar que la rodea."
+      },
+      "behind": {
+        "kind": "idea",
+        "en": "Nobody flew. The tale may have grown out of the name: Homer mentions the Icarian Sea, but no Icarus. Ancient readers already wanted something more sober: Pausanias wrote that Daedalus had invented the sail, and that Icarus, a poor helmsman, capsized. Daedalus himself may be older than the tale: a clay tablet from Knossos, of about the 14th century BC, sends oil to a place called Daidaleion, perhaps his shrine.",
+        "es": "Nadie voló. El relato pudo nacer del nombre: Homero menciona el mar Icario, pero a ningún Ícaro. Ya los lectores antiguos querían algo más sensato: Pausanias escribió que Dédalo había inventado la vela y que Ícaro, mal timonel, volcó. Dédalo puede ser más antiguo que el relato: una tablilla de Cnosos, de hacia el siglo XIV a. C., envía aceite a un lugar llamado Daidaleion, quizá su santuario."
+      },
+      "today": {
+        "en": "On 23 April 1988 the cyclist Kanellos Kanellopoulos pedalled the light aircraft Daedalus from Crete to just off Santorini, about 115 km. And the wax would have been safe: the higher you fly, the colder it gets. Bruegel's Fall of Icarus, or an old copy of it, is in Brussels.",
+        "es": "El 23 de abril de 1988 el ciclista Kanellos Kanellopoulos llevó a pedales el avión ligero Daedalus desde Creta casi hasta Santorini, unos 115 km. Y la cera habría aguantado: cuanto más alto se vuela, más frío hace. La caída de Ícaro de Bruegel, o una copia antigua, está en Bruselas."
+      },
+      "wiki": { "en": "Icarus", "es": "Ícaro" },
+      "src": ["Ovid, Metamorphoses, book 8 (about AD 8)", "Pausanias, Description of Greece, book 9.11 (about AD 170)", "J. D. Beazley, Icarus, Journal of Hellenic Studies 47 (1927)"]
+    },
+    {
+      "id": "medusa",
+      "icon": "🐍",
+      "kind": "monster",
+      "motifs": ["stone", "slayer"],
+      "name": { "en": "Perseus and Medusa", "es": "Perseo y Medusa", "pt": "Perseu e Medusa", "fr": "Persée et Méduse", "de": "Perseus und Medusa" },
+      "aka": { "en": ["The Gorgon", "Gorgons"], "es": ["La Gorgona", "Las Gorgonas"] },
+      "at": [24.49, 37.15],
+      "place": { "en": "Seriphos, in the Cyclades", "es": "Serifos, en las Cícladas" },
+      "country": "GRC",
+      "countries": ["GRC"],
+      "people": { "en": "Greeks", "es": "Los griegos" },
+      "set": { "en": "Three generations before Heracles", "es": "Tres generaciones antes de Heracles" },
+      "first": -700,
+      "firstIn": { "en": "Hesiod's Theogony; the first pictures of the killing are of about 670 BC", "es": "La Teogonía de Hesíodo; las primeras imágenes de su muerte son de hacia 670 a. C." },
+      "story": {
+        "en": "King Polydectes of Seriphos wanted Perseus's mother, so he sent the young man off for a prize nobody could bring: the head of Medusa, who had snakes for hair and a look that turned people to stone. Athena and Hermes helped him to winged sandals, a cap that hid him and a curved blade. While she slept he looked only at her reflection in his shield and cut off her head; the winged horse Pegasus sprang from her neck. Back home he held it up, and the king and his guests became rocks.",
+        "es": "El rey Polidectes de Serifos quería a la madre de Perseo, así que mandó al joven por un premio que nadie podía traer: la cabeza de Medusa, que tenía serpientes por cabello y una mirada que volvía piedra a la gente. Atenea y Hermes le consiguieron sandalias aladas, un gorro que lo ocultaba y una hoja curva. Mientras ella dormía, Perseo miró solo su reflejo en el escudo y le cortó la cabeza; del cuello brotó el caballo alado Pegaso. Al volver la alzó, y el rey y sus invitados se volvieron rocas."
+      },
+      "means": {
+        "en": "Her face protected people: Greeks put it on temples, shields, ovens and cups to stare evil away. The story also joked about the bare rocks of Seriphos. In Ovid's version, 700 years later, she is a girl raped by the sea god in Athena's temple and then punished for it by the goddess.",
+        "es": "Su rostro protegía: los griegos lo ponían en templos, escudos, hornos y copas para espantar el mal con la mirada. El relato también bromeaba con las rocas peladas de Serifos. En la versión de Ovidio, 700 años posterior, es una muchacha violada por el dios del mar en el templo de Atenea y castigada por la diosa."
+      },
+      "behind": {
+        "kind": "idea",
+        "en": "No event and no animal is known behind her. The face may be older than the tale: Homer knows the Gorgon only as a terrible head, on shields and among the dead. Some scholars compare the demon Humbaba of Mesopotamia, whose head the hero Gilgamesh cuts off and whose face was hung up for protection. Early artists had not agreed on her looks: on a jar of about 670 BC in the Louvre, Perseus turns his eyes from a Medusa with the body of a horse.",
+        "es": "No se conoce ningún hecho ni animal detrás de ella. El rostro puede ser más antiguo que el relato: Homero solo conoce a la Gorgona como una cabeza terrible, en escudos y entre los muertos. Algunos estudiosos la comparan con el demonio Humbaba de Mesopotamia, a quien el héroe Gilgamesh corta la cabeza y cuya cara se colgaba como protección. Su aspecto tardó en fijarse: en una vasija de hacia 670 a. C., en el Louvre, Perseo aparta la vista de una Medusa con cuerpo de caballo."
+      },
+      "today": {
+        "en": "In 2020 Luciano Garbati's statue of a Medusa holding the head of Perseus stood opposite the criminal court in New York, as an answer to Ovid. The most famous old one, almost 3 m tall and carved about 580 BC, is in the Archaeological Museum of Corfu.",
+        "es": "En 2020 la estatua de Luciano Garbati, una Medusa con la cabeza de Perseo en la mano, estuvo frente al tribunal penal de Nueva York como respuesta a Ovidio. La antigua más famosa, de casi 3 m de alto y tallada hacia 580 a. C., está en el Museo Arqueológico de Corfú."
+      },
+      "wiki": { "en": "Medusa", "es": "Medusa (mitología)" },
+      "src": ["Apollodorus, The Library, book 2 (1st or 2nd century AD)", "Timothy Gantz, Early Greek Myth: A Guide to Literary and Artistic Sources (1993)", "Stephen R. Wilk, Medusa: Solving the Mystery of the Gorgon (2000)"]
+    },
+    {
+      "id": "labours-of-heracles",
+      "icon": "🦁",
+      "kind": "hero",
+      "motifs": ["slayer", "serpent", "underworld"],
+      "name": { "en": "The Labours of Heracles", "es": "Los doce trabajos de Heracles", "pt": "Os doze trabalhos de Hércules", "fr": "Les douze travaux d'Héraclès", "de": "Die zwölf Arbeiten des Herakles" },
+      "aka": { "en": ["The Twelve Labours of Hercules", "Hēraklēs"], "es": ["Los trabajos de Hércules", "Hēraklēs"] },
+      "at": [22.8, 37.6],
+      "place": { "en": "Tiryns, in the Argolid", "es": "Tirinto, en la Argólida" },
+      "country": "GRC",
+      "countries": ["GRC", "ITA"],
+      "people": { "en": "Greeks, and Romans as Hercules", "es": "Los griegos, y los romanos como Hércules" },
+      "set": { "en": "One generation before the Trojan War", "es": "Una generación antes de la guerra de Troya" },
+      "first": -700,
+      "firstIn": { "en": "Homer's Iliad mentions his labours and the hound of Hades, about 700 BC", "es": "La Ilíada de Homero menciona sus trabajos y al perro de Hades, hacia 700 a. C." },
+      "told": { "year": -1300, "how": { "en": "Martin P. Nilsson argued in 1932 that he goes back to the Mycenaean age, because the tales belong to its great centres, Tiryns among them. Many think the figure is that old, but no text of the time names him.", "es": "Martin P. Nilsson sostuvo en 1932 que viene de la época micénica, porque los relatos pertenecen a sus grandes centros, como Tirinto. Muchos creen que la figura es así de antigua, pero ningún texto de entonces lo nombra." } },
+      "story": {
+        "en": "Hera hated Heracles, the son Zeus had with a mortal woman, and sent him a madness in which he killed his own children. To be cleansed he had to serve King Eurystheus of Tiryns, who set him tasks no one could survive: to strangle the lion of Nemea, burn the necks of the many-headed Hydra, wash out the stables of Augeas in a day by turning two rivers through them. At last he dragged the dog Cerberus up from the land of the dead, and the king hid in a jar.",
+        "es": "Hera odiaba a Heracles, el hijo que Zeus tuvo con una mortal, y le mandó una locura en la que mató a sus propios hijos. Para purificarse tuvo que servir al rey Euristeo de Tirinto, que le puso tareas a las que nadie sobreviviría: estrangular al león de Nemea, quemar los cuellos de la Hidra de muchas cabezas, limpiar en un día los establos de Augías desviando dos ríos. Al final sacó a rastras al perro Cerbero del país de los muertos, y el rey se escondió en una tinaja."
+      },
+      "means": {
+        "en": "He cleared the world of monsters and showed what effort can do; athletes, soldiers and travellers prayed to him, a mortal who had become a god. Kings of Sparta and Macedon called him their ancestor, and that gave them a claim to rule.",
+        "es": "Limpió el mundo de monstruos y mostró lo que puede el esfuerzo; atletas, soldados y viajeros le rezaban, porque era un mortal que llegó a ser dios. Los reyes de Esparta y de Macedonia lo llamaban su antepasado, y eso les daba derecho a gobernar."
+      },
+      "behind": {
+        "kind": "seen",
+        "sure": "debated",
+        "en": "Some beasts may be memories. Lions did live in Greece: their bones have turned up at Bronze Age sites, Tiryns among them, and Herodotus says lions attacked the camels of Xerxes in the north in 480 BC. The many-headed snake came from elsewhere: heroes kill one on Mesopotamian seals over 4,000 years old. The number of twelve was fixed late, perhaps by the temple of Zeus at Olympia, about 460 BC. That a real man stands behind Heracles nobody can show.",
+        "es": "Algunas bestias pueden ser recuerdos. En Grecia hubo leones: sus huesos han aparecido en sitios de la Edad del Bronce, entre ellos Tirinto, y Heródoto dice que atacaron a los camellos de Jerjes en el norte en 480 a. C. La serpiente de muchas cabezas vino de fuera: hay héroes que matan una en sellos mesopotámicos de más de 4000 años. El número doce se fijó tarde, quizá con el templo de Zeus en Olimpia, hacia 460 a. C. Que hubiera un hombre real detrás, nadie puede mostrarlo."
+      },
+      "today": {
+        "en": "Rome made him Hercules, and cinema has not let him rest: Disney's version is from 1997. The twelve labours carved for the temple of Zeus are in the museum at Olympia, and Tiryns, whose walls Greeks thought only Cyclopes could have built, is open to visitors.",
+        "es": "Roma lo hizo Hércules, y el cine no lo deja descansar: la versión de Disney es de 1997. Los doce trabajos tallados para el templo de Zeus están en el museo de Olimpia, y se puede visitar Tirinto, cuyos muros, según los griegos, solo pudieron levantar los Cíclopes."
+      },
+      "wiki": { "en": "Labours of Hercules", "es": "Doce trabajos de Heracles" },
+      "src": ["Apollodorus, The Library, book 2 (1st or 2nd century AD)", "Emma Stafford, Herakles (2012)", "Martin P. Nilsson, The Mycenaean Origin of Greek Mythology (1932)"]
+    },
+    {
+      "id": "golden-fleece",
+      "icon": "🐏",
+      "kind": "hero",
+      "motifs": ["gold", "serpent"],
+      "name": { "en": "Jason and the Golden Fleece", "es": "Jasón y el vellocino de oro", "pt": "Jasão e o Velocino de Ouro", "fr": "Jason et la Toison d'or", "de": "Iason und das Goldene Vlies" },
+      "aka": { "en": ["The Argonauts", "Jason and Medea", "Argonautica"], "es": ["Los argonautas", "Jasón y Medea", "Argonáuticas"] },
+      "at": [42.5, 42.085],
+      "place": { "en": "Colchis (Vani, in western Georgia)", "es": "La Cólquide (Vani, en el oeste de Georgia)" },
+      "country": "GEO",
+      "countries": ["GEO", "GRC"],
+      "people": { "en": "Greeks; Georgians today tell it as theirs too", "es": "Los griegos; hoy los georgianos también lo cuentan como suyo" },
+      "set": { "en": "One generation before the Trojan War", "es": "Una generación antes de la guerra de Troya" },
+      "first": -700,
+      "firstIn": { "en": "Homer's Odyssey names the Argo and Jason; the oldest full poem is by Apollonius of Rhodes, about 250 BC", "es": "La Odisea de Homero nombra la Argo y a Jasón; el poema entero más antiguo es de Apolonio de Rodas, hacia 250 a. C." },
+      "told": { "year": -800, "how": { "en": "The Odyssey calls the Argo a ship that everybody knows about, so songs of her voyage must be older than Homer's poem. How much older, and where they sent her, is unknown.", "es": "La Odisea llama a la Argo una nave que todos conocen, así que los cantos sobre su viaje deben ser anteriores al poema de Homero. Cuánto, y adónde la enviaban, no se sabe." } },
+      "story": {
+        "en": "To win back his father's throne, Jason had to bring the fleece of a golden ram from Colchis, at the far end of the Black Sea. He sailed in the Argo with the best heroes of Greece. King Aeetes told him to yoke bulls that breathed fire and to sow a dragon's teeth, from which armed men sprang up. The king's daughter Medea, who loved Jason and knew magic, brought him through it, put the dragon that guarded the fleece to sleep and fled with him. Years later he left her, and she took a terrible revenge.",
+        "es": "Para recuperar el trono de su padre, Jasón debía traer el vellón de un carnero de oro desde la Cólquide, al fondo del mar Negro. Zarpó en la Argo con los mejores héroes de Grecia. El rey Eetes le mandó uncir toros que echaban fuego y sembrar dientes de dragón, de los que brotaban hombres armados. Medea, la hija del rey, que lo amaba y sabía de magia, lo ayudó en todo, durmió al dragón que guardaba el vellocino y huyó con él. Años después él la dejó, y su venganza fue terrible."
+      },
+      "means": {
+        "en": "Greeks were founding towns round the Black Sea from the 7th century BC, and the story gave them heroes who had been there first. In Euripides' play of 431 BC Medea is also the foreign woman a Greek uses and then throws away.",
+        "es": "Desde el siglo VII a. C. los griegos fundaban ciudades alrededor del mar Negro, y el relato les daba héroes que habían llegado antes. En la obra de Eurípides, de 431 a. C., Medea es además la extranjera a la que un griego usa y luego abandona."
+      },
+      "behind": {
+        "kind": "seen",
+        "sure": "debated",
+        "en": "Colchis is real: western Georgia, where graves at Vani hold splendid gold of the 5th and 4th centuries BC. Strabo, 2,000 years ago, reported that people there caught gold from mountain streams in fleeces, and that the tale came from this. Sheepskins were long used so in the rivers of Svaneti, and a Georgian study of 2014 defended the idea. It is an old and good guess, not a proof: in the oldest versions the fleece has nothing to do with rivers, and no voyage has been shown.",
+        "es": "La Cólquide es real: el oeste de Georgia, donde las tumbas de Vani guardaban oro espléndido de los siglos V y IV a. C. Estrabón, hace 2000 años, contó que allí recogían el oro de los torrentes con vellones y que de eso salió el relato. En los ríos de Svanetia se usaron así pieles de oveja, y un estudio georgiano de 2014 defendió la idea. Es una vieja y buena conjetura, no una prueba: en las versiones más antiguas el vellocino no tiene que ver con ríos, y no consta ningún viaje."
+      },
+      "today": {
+        "en": "In 1984 Tim Severin and a crew of rowers took a copy of an ancient galley from Greece to Georgia. In Batumi a statue of Medea has held up the fleece since 2007. The gold of Colchis is in the museums of Vani and Tbilisi.",
+        "es": "En 1984 Tim Severin y un equipo de remeros llevaron una copia de galera antigua de Grecia a Georgia. En Batumi una estatua de Medea sostiene en alto el vellocino desde 2007. El oro de la Cólquide está en los museos de Vani y Tiflis."
+      },
+      "wiki": { "en": "Golden Fleece", "es": "Vellocino de oro" },
+      "src": ["Apollonius of Rhodes, Argonautica (about 250 BC)", "Strabo, Geography, book 11.2.19 (about AD 20)", "David Braund, Georgia in Antiquity (1994)", "Avtandil Okrostsvaridze et al., on the gold sands of Colchis, Quaternary International (2014)"]
+    },
+    {
+      "id": "oedipus-and-the-sphinx",
+      "icon": "🧩",
+      "kind": "hero",
+      "motifs": ["slayer"],
+      "name": { "en": "Oedipus and the Sphinx", "es": "Edipo y la Esfinge", "pt": "Édipo e a Esfinge", "fr": "Œdipe et le Sphinx", "de": "Ödipus und die Sphinx" },
+      "aka": { "en": ["Oedipus Rex", "Oedipus the King", "Oidipous"], "es": ["Edipo rey", "Oidipous"] },
+      "at": [23.318, 38.32],
+      "place": { "en": "Thebes, in Boeotia", "es": "Tebas, en Beocia" },
+      "country": "GRC",
+      "countries": ["GRC"],
+      "people": { "en": "Greeks", "es": "Los griegos" },
+      "set": { "en": "Two generations before the Trojan War", "es": "Dos generaciones antes de la guerra de Troya" },
+      "first": -700,
+      "firstIn": { "en": "Homer's Odyssey tells of Oedipus and his mother; Hesiod's Theogony of the monster that ruined Thebes", "es": "La Odisea de Homero habla de Edipo y su madre; la Teogonía de Hesíodo, del monstruo que arruinó Tebas" },
+      "story": {
+        "en": "An oracle said that the son of King Laius of Thebes would kill his father and marry his mother, so the baby was left on a mountain to die. A shepherd saved him. Grown up, Oedipus killed a stranger in a quarrel on the road. At Thebes the Sphinx was eating all who failed her riddle: what goes on four feet, then two, then three? Man, he said: he crawls, walks and leans on a stick. She leapt to her death, and he won the crown and the widowed queen. Years later he learned who he was, and put out his eyes.",
+        "es": "Un oráculo dijo que el hijo del rey Layo de Tebas mataría a su padre y se casaría con su madre, y al bebé lo dejaron morir en un monte. Un pastor lo salvó. Ya hombre, Edipo mató a un desconocido en una pelea de camino. En Tebas la Esfinge devoraba a quien fallaba su acertijo: ¿qué anda en cuatro pies, luego en dos y luego en tres? El hombre, dijo él: gatea, camina y se apoya en un bastón. Ella se arrojó al vacío, y él ganó la corona y a la reina viuda. Años después supo quién era y se arrancó los ojos."
+      },
+      "means": {
+        "en": "It asked how much of our life is ours to choose: every step taken to escape the oracle made it come true. Sophocles put it on stage about 429 BC, when Athens itself was suffering a plague like the one that opens his play.",
+        "es": "Preguntaba cuánto de nuestra vida elegimos: cada paso dado para escapar del oráculo lo hizo cumplirse. Sófocles lo llevó a escena hacia 429 a. C., cuando la propia Atenas sufría una peste como la que abre su obra."
+      },
+      "behind": {
+        "kind": "idea",
+        "en": "Thebes was a real power of the Bronze Age, with a palace that burned and clay tablets in early Greek, but nothing there names Oedipus. The child left to die who grows up to fulfil the prophecy is a folk tale known in many countries. The Sphinx came from Egypt by way of the Near East, where she got wings and became female. Homer tells neither riddle nor blinding: in his poems Oedipus goes on ruling after his mother hangs herself. The version we know is the work of the poets of Athens.",
+        "es": "Tebas fue una potencia real de la Edad del Bronce, con un palacio que ardió y tablillas en griego antiguo, pero nada allí nombra a Edipo. El niño abandonado que crece y cumple la profecía es un cuento popular de muchos países. La Esfinge vino de Egipto a través de Oriente, donde ganó alas y se volvió mujer. Homero no cuenta el acertijo ni la ceguera: en sus poemas Edipo sigue reinando después de que su madre se ahorca. La versión que conocemos es obra de los poetas de Atenas."
+      },
+      "today": {
+        "en": "Sigmund Freud built a theory on him in 1900 and called it the Oedipus complex in 1910. The best-known picture of the two, on a cup of about 470 BC, is in the Vatican Museums; parts of the old palace lie under the streets of modern Thebes.",
+        "es": "Sigmund Freud basó en él una teoría en 1900 y la llamó complejo de Edipo en 1910. La imagen más conocida de los dos, en una copa de hacia 470 a. C., está en los Museos Vaticanos; restos del palacio yacen bajo las calles de la Tebas moderna."
+      },
+      "wiki": { "en": "Oedipus", "es": "Edipo" },
+      "src": ["Sophocles, Oedipus the King (about 429 BC)", "Lowell Edmunds, Oedipus (2006)", "Timothy Gantz, Early Greek Myth: A Guide to Literary and Artistic Sources (1993)"]
+    },
+    {
+      "id": "trojan-war",
+      "icon": "🐴",
+      "kind": "hero",
+      "motifs": [],
+      "name": { "en": "The Trojan War", "es": "La guerra de Troya", "pt": "A Guerra de Troia", "fr": "La guerre de Troie", "de": "Der Trojanische Krieg" },
+      "aka": { "en": ["The Trojan Horse", "The Iliad", "Achilles and Hector"], "es": ["El caballo de Troya", "La Ilíada", "Aquiles y Héctor"] },
+      "at": [26.239, 39.957],
+      "place": { "en": "Troy (Hisarlık), near Çanakkale", "es": "Troya (Hisarlık), cerca de Çanakkale" },
+      "country": "TUR",
+      "countries": ["TUR", "GRC"],
+      "people": { "en": "Greeks", "es": "Los griegos" },
+      "set": { "en": "About 1184 BC, by one ancient reckoning", "es": "Hacia 1184 a. C., según un cálculo antiguo" },
+      "first": -700,
+      "firstIn": { "en": "Homer's Iliad, about 700 BC", "es": "La Ilíada de Homero, hacia 700 a. C." },
+      "told": { "year": -1200, "how": { "en": "Some verses describe things centuries older than Homer, such as a helmet of boar's tusks, so many scholars think that singers handed parts of the tale down from the Bronze Age. How much of it is unknown.", "es": "Algunos versos describen cosas siglos más antiguas que Homero, como un casco de colmillos de jabalí; por eso muchos creen que los cantores transmitieron partes del relato desde la Edad del Bronce. Cuánto, no se sabe." } },
+      "story": {
+        "en": "Paris, a prince of Troy, carried off Helen, the wife of Menelaus of Sparta. A thousand Greek ships came to fetch her back, and the siege lasted ten years. Achilles, the best of the Greeks, quarrelled with his commander and left the fight, until Hector killed his friend Patroclus. He killed Hector and dragged him behind his chariot, and old King Priam came by night to beg for his son's body. Troy fell to a trick: Greeks hidden in a wooden horse opened the gates, and the city burned.",
+        "es": "Paris, príncipe de Troya, se llevó a Helena, la esposa de Menelao de Esparta. Mil naves griegas fueron a buscarla, y el sitio duró diez años. Aquiles, el mejor de los griegos, se peleó con su jefe y dejó el combate, hasta que Héctor mató a su amigo Patroclo. Entonces mató a Héctor y lo arrastró tras su carro, y el viejo rey Príamo fue de noche a rogarle por el cuerpo de su hijo. Troya cayó por un engaño: griegos ocultos en un caballo de madera abrieron las puertas, y la ciudad ardió."
+      },
+      "means": {
+        "en": "It was the first great thing all Greeks had done together, and a school of courage, anger and mercy: boys learned Homer by heart. Later powers used it too. Alexander honoured the tomb of Achilles at Troy in 334 BC, on his way to attack Persia.",
+        "es": "Era la primera gran hazaña común de los griegos y una escuela de valor, ira y compasión: los muchachos aprendían a Homero de memoria. También la usaron otros poderes: Alejandro honró la tumba de Aquiles en Troya en 334 a. C., camino de atacar Persia."
+      },
+      "behind": {
+        "kind": "event",
+        "sure": "debated",
+        "en": "Hisarlık is almost certainly Homer's Troy, a strong Bronze Age city. Hittite tablets very probably mean it when they speak of Wilusa (in old Greek, Wilios), its ruler Alaksandu and trouble over it with Ahhiyawa, probably the Mycenaean Greeks. The city burned about 1180 BC, perhaps in a war. But no text says who did it, and none names Helen or a ten-year siege; Homer sang some 500 years later. Scholars still differ between one war, several small ones and none.",
+        "es": "Hisarlık es casi con certeza la Troya de Homero, una ciudad fuerte de la Edad del Bronce. Las tablillas hititas muy probablemente hablan de ella como Wilusa (en griego antiguo, Wilios), con un rey Alaksandu y disputas con Ahhiyawa, quizá los griegos micénicos. Ardió hacia 1180 a. C., tal vez en una guerra. Pero ningún texto dice quién lo hizo ni nombra a Helena o un sitio de diez años; Homero cantó unos 500 años después. Se discute si hubo una guerra, varias pequeñas o ninguna."
+      },
+      "today": {
+        "en": "Heinrich Schliemann, shown the mound by Frank Calvert, dug it from 1870. The gold he called Priam's Treasure is a thousand years too old for that king and has been in Moscow since 1945. Troy is World Heritage since 1998, with a museum opened in 2018.",
+        "es": "Heinrich Schliemann, a quien Frank Calvert le mostró la colina, la excavó desde 1870. El oro que llamó Tesoro de Príamo es mil años demasiado viejo para ese rey y está en Moscú desde 1945. Troya es Patrimonio Mundial desde 1998, con un museo abierto en 2018."
+      },
+      "wiki": { "en": "Trojan War", "es": "Guerra de Troya" },
+      "src": ["Homer, Iliad (about 700 BC)", "Eric H. Cline, The Trojan War: A Very Short Introduction (2013)", "Trevor Bryce, The Trojans and their Neighbours (2006)"]
+    },
+    {
+      "id": "odysseus",
+      "icon": "⛵",
+      "kind": "hero",
+      "motifs": ["underworld", "giants"],
+      "name": { "en": "The Wanderings of Odysseus", "es": "Los viajes de Odiseo", "pt": "As viagens de Ulisses", "fr": "Le voyage d'Ulysse", "de": "Die Irrfahrten des Odysseus" },
+      "aka": { "en": ["The Odyssey", "Ulysses", "Penelope"], "es": ["La Odisea", "Ulises", "Penélope"] },
+      "at": [20.664, 38.44],
+      "place": { "en": "Ithaca, Ionian Islands", "es": "Ítaca, islas Jónicas" },
+      "country": "GRC",
+      "countries": ["GRC", "ITA"],
+      "people": { "en": "Greeks", "es": "Los griegos" },
+      "set": { "en": "The ten years after the fall of Troy", "es": "Los diez años tras la caída de Troya" },
+      "first": -700,
+      "firstIn": { "en": "Homer's Odyssey, about 700 BC", "es": "La Odisea de Homero, hacia 700 a. C." },
+      "story": {
+        "en": "The war was over, and Odysseus only wanted to go home to Ithaca. Because he had blinded the sea god's son, it took him ten years. Circe turned his men into pigs. He questioned the dead. Tied to the mast, he heard the Sirens sing and lived. He lost every ship and friend, and the nymph Calypso kept him for seven years. He came home dressed as a beggar, and his old dog knew him. Suitors were eating up his house and pressing his wife Penelope. He strung the great bow no one else could bend, and killed them all.",
+        "es": "La guerra había terminado y Odiseo solo quería volver a Ítaca. Como había cegado al hijo del dios del mar, tardó diez años. Circe convirtió a sus hombres en cerdos. Interrogó a los muertos. Atado al mástil, oyó cantar a las sirenas y vivió. Perdió naves y amigos, y la ninfa Calipso lo retuvo siete años. Llegó a casa vestido de mendigo, y su viejo perro lo reconoció. Los pretendientes devoraban su hacienda y acosaban a su esposa Penélope. Tensó el gran arco que nadie más podía doblar y los mató a todos."
+      },
+      "means": {
+        "en": "It praised brains and patience over strength, and taught the sacred rule of the stranger at the door: feed the guest first, and ask his name afterwards. Those who break it in the story, the Cyclops and the suitors, are punished.",
+        "es": "Elogiaba el ingenio y la paciencia por encima de la fuerza, y enseñaba la regla sagrada del extraño que llama a la puerta: primero se le da de comer y después se le pregunta el nombre. Quienes la rompen en el relato, el cíclope y los pretendientes, reciben su castigo."
+      },
+      "behind": {
+        "kind": "place",
+        "sure": "likely",
+        "en": "Ithaca is real, and ancient Greeks took it for Homer's, though his description fits it badly and some look on Cephalonia or Lefkada instead. The islanders honoured Odysseus: a cave at Polis Bay held bronze tripods of the 9th and 8th centuries BC and a later piece of clay with a vow to him, and in 2025 archaeologists announced that they had identified his sanctuary nearby. That proves a cult, not a man. The stops on his voyage have been mapped many times, never with proof.",
+        "es": "Ítaca es real, y los antiguos griegos la tenían por la de Homero, aunque su descripción encaja mal y hay quien la busca en Cefalonia o Léucade. Los isleños honraban a Odiseo: una cueva de la bahía de Polis guardaba trípodes de bronce de los siglos IX y VIII a. C. y un trozo de barro posterior con un voto a él, y en 2025 se anunció que su santuario se había identificado allí cerca. Eso prueba un culto, no a un hombre. Las paradas de su viaje se han puesto muchas veces en mapas, nunca con pruebas."
+      },
+      "today": {
+        "en": "Eratosthenes joked, over 2,200 years ago, that we shall find where Odysseus wandered when we find the cobbler who sewed up the bag of winds. James Joyce moved the voyage to one day in Dublin in Ulysses (1922), and Christopher Nolan's film of the Odyssey came out in 2026.",
+        "es": "Eratóstenes bromeó, hace más de 2200 años, con que sabremos por dónde anduvo Odiseo cuando demos con el zapatero que cosió el odre de los vientos. James Joyce llevó el viaje a un solo día de Dublín en su Ulises (1922), y la película de Christopher Nolan sobre la Odisea se estrenó en 2026."
+      },
+      "wiki": { "en": "Odysseus", "es": "Odiseo" },
+      "src": ["Homer, Odyssey (about 700 BC)", "Strabo, Geography, book 1.2.15 (about AD 20)", "Irad Malkin, The Returns of Odysseus: Colonization and Ethnicity (1998)"]
+    },
+    {
+      "id": "cyclops",
+      "icon": "👁️",
+      "kind": "monster",
+      "motifs": ["giants"],
+      "name": { "en": "Polyphemus the Cyclops", "es": "El cíclope Polifemo", "pt": "O ciclope Polifemo", "fr": "Le cyclope Polyphème", "de": "Der Kyklop Polyphem" },
+      "aka": { "en": ["Cyclopes", "Nobody"], "es": ["Los cíclopes", "Nadie"] },
+      "at": [15.165, 37.562],
+      "place": { "en": "Aci Trezza, on the coast below Etna, Sicily", "es": "Aci Trezza, en la costa al pie del Etna, Sicilia" },
+      "country": "ITA",
+      "countries": ["ITA", "GRC"],
+      "people": { "en": "Greeks", "es": "Los griegos" },
+      "set": { "en": "On the way home from Troy", "es": "En el regreso de Troya" },
+      "first": -700,
+      "firstIn": { "en": "Homer's Odyssey, book 9, about 700 BC", "es": "La Odisea de Homero, canto 9, hacia 700 a. C." },
+      "story": {
+        "en": "Odysseus and twelve of his men went into a cave in the land of the Cyclopes, one-eyed giants who kept sheep. Polyphemus rolled a huge stone across the door and ate the men two at a time. Odysseus gave him strong wine and said that his name was Nobody. When the giant slept, they drove a burning stake into his eye. \"Nobody is killing me!\" he roared, and his neighbours went back to bed. In the morning the men got out past his hands, clinging under the bellies of the sheep.",
+        "es": "Odiseo y doce de sus hombres entraron en una cueva en la tierra de los cíclopes, gigantes de un solo ojo que criaban ovejas. Polifemo cerró la puerta con una roca enorme y se los fue comiendo de dos en dos. Odiseo le dio vino fuerte y le dijo que se llamaba Nadie. Cuando el gigante se durmió, le clavaron en el ojo una estaca ardiente. \"¡Nadie me mata!\", rugió, y sus vecinos volvieron a acostarse. Por la mañana escaparon de sus manos agarrados al vientre de las ovejas."
+      },
+      "means": {
+        "en": "The Cyclopes have no ships, no laws, no meetings and no respect for a guest: all that a Greek town was proud of, turned upside down. It was told in the years when Greeks were settling overseas, among peoples they did not know.",
+        "es": "Los cíclopes no tienen barcos, ni leyes, ni asambleas, ni respeto por el huésped: todo aquello de lo que una ciudad griega estaba orgullosa, al revés. Se contaba en los años en que los griegos se instalaban en ultramar, entre pueblos que no conocían."
+      },
+      "behind": {
+        "kind": "seen",
+        "sure": "debated",
+        "en": "That elephants lie behind it is an idea of the palaeontologist Othenio Abel, from 1914. The skulls of extinct dwarf elephants found in Sicilian caves have one big hole in front, for the trunk, that looks like an eye. It could be so, but no ancient writer mentions such skulls, and Homer never says where the Cyclopes lived. A shepherd giant blinded by a prisoner who slips out among the sheep is also a folk tale from the Pyrenees to Central Asia, perhaps older than Homer.",
+        "es": "Que detrás haya elefantes es una idea del paleontólogo Othenio Abel, de 1914. Los cráneos de elefantes enanos extintos hallados en cuevas de Sicilia tienen delante un gran hueco, el de la trompa, que parece un ojo. Podría ser, pero ningún autor antiguo menciona esos cráneos, y Homero nunca dice dónde vivían los cíclopes. El gigante pastor cegado por un preso que escapa entre las ovejas es además un cuento popular desde los Pirineos hasta Asia central, quizá más viejo que Homero."
+      },
+      "today": {
+        "en": "Greeks in Sicily soon placed him under Etna. The black sea stacks off Aci Trezza are shown as the rocks he hurled after the ship, and the archaeological museum of Syracuse explains the island's dwarf elephants, some barely a metre high.",
+        "es": "Los griegos de Sicilia pronto lo situaron al pie del Etna. Los peñascos negros frente a Aci Trezza se muestran como las rocas que lanzó contra la nave, y el museo arqueológico de Siracusa explica los elefantes enanos de la isla, algunos de apenas un metro de alto."
+      },
+      "wiki": { "en": "Polyphemus", "es": "Polifemo" },
+      "src": ["Homer, Odyssey, book 9 (about 700 BC)", "Othenio Abel, Die Tiere der Vorwelt (1914)", "Adrienne Mayor, The First Fossil Hunters (2000)"]
+    },
+    {
+      "id": "orpheus-and-eurydice",
+      "icon": "🎶",
+      "kind": "love",
+      "motifs": ["underworld", "lovers"],
+      "name": { "en": "Orpheus and Eurydice", "es": "Orfeo y Eurídice", "pt": "Orfeu e Eurídice", "fr": "Orphée et Eurydice", "de": "Orpheus und Eurydike" },
+      "aka": { "en": ["Orpheus in the Underworld"], "es": ["Orfeo en los infiernos"] },
+      "at": [24.38, 41.61],
+      "place": { "en": "The Rhodope mountains, ancient Thrace", "es": "Los montes Ródope, la antigua Tracia" },
+      "country": "BGR",
+      "countries": ["BGR", "GRC", "ITA"],
+      "people": { "en": "Greeks and Romans, about a singer of Thrace", "es": "Griegos y romanos, sobre un cantor de Tracia" },
+      "set": { "en": "In the days of the Argonauts", "es": "En tiempos de los argonautas" },
+      "first": -438,
+      "firstIn": { "en": "Euripides' play Alcestis, 438 BC, where a husband wishes for his voice to win back his wife", "es": "La tragedia Alcestis de Eurípides, de 438 a. C.: un marido desea su voz para recuperar a su esposa" },
+      "told": { "year": -560, "how": { "en": "A stone relief at Delphi of about 560 BC already shows Orpheus, with his name, as a singer on the Argo. Whether the tale of his wife was told by then, nobody knows.", "es": "Un relieve de piedra en Delfos, de hacia 560 a. C., ya muestra a Orfeo, con su nombre, como cantor de la nave Argo. Nadie sabe si entonces ya se contaba lo de su esposa." } },
+      "story": {
+        "en": "When Orpheus sang, trees leaned in and wild animals lay down. His bride Eurydice trod on a snake and died. He went down alive to the land of the dead and sang until Hades and Persephone gave her back, on one condition: he must not look round until both were in the light. Almost at the top he could hear no steps behind him. He turned, and saw her slip away for ever. After that he would love no other woman, and the maenads of Thrace tore him apart. His head floated down the river, still singing.",
+        "es": "Cuando Orfeo cantaba, los árboles se inclinaban y las fieras se echaban a oír. Su novia Eurídice pisó una serpiente y murió. Él bajó vivo al país de los muertos y cantó hasta que Hades y Perséfone se la devolvieron, con una condición: no mirar atrás hasta que ambos salieran a la luz. Casi arriba, no oía pasos tras él. Se volvió, y la vio desvanecerse para siempre. Ya no quiso a otra mujer, y las ménades de Tracia lo despedazaron. Su cabeza bajó flotando por el río, aún cantando."
+      },
+      "means": {
+        "en": "Even the greatest art cannot bring back the dead. For the people called Orphics he was more than a singer: he had been below and come back, and the poems under his name taught the soul how to reach a better place there.",
+        "es": "Ni el arte más grande devuelve a los muertos. Para los llamados órficos era más que un cantor: había estado allá abajo y vuelto, y los poemas que llevaban su nombre enseñaban al alma cómo llegar a un lugar mejor."
+      },
+      "behind": {
+        "kind": "idea",
+        "en": "No sign of a real Orpheus has been found, though most Greeks believed in one, older than Homer. What did exist is a religious current in his name. Thin gold sheets from graves in Italy, Crete and Thessaly tell the dead which way to go, and the burnt scroll of Derveni, from about 340 BC and the oldest surviving book of Europe, explains a poem of his. A journey to fetch back the dead, lost by breaking one rule, is also told in Japan and by many peoples of North America.",
+        "es": "No se ha hallado rastro de un Orfeo real, aunque casi todos los griegos creían en él, como anterior a Homero. Lo que sí existió fue una corriente religiosa con su nombre. Láminas de oro de tumbas de Italia, Creta y Tesalia indican el camino a los muertos, y el rollo quemado de Derveni, de hacia 340 a. C., el libro más antiguo que queda en Europa, explica un poema suyo. El viaje en busca de un muerto, perdido por romper una regla, se cuenta también en Japón y entre muchos pueblos de Norteamérica."
+      },
+      "today": {
+        "en": "Opera began with him: Peri's Euridice (1600) and Monteverdi's Orfeo (1607). In the Rhodope mountains guides show the Devil's Throat cave, near Trigrad, as his way down; ancient poets put it at Cape Tainaron, at the southern tip of mainland Greece.",
+        "es": "La ópera empezó con él: Euridice de Peri (1600) y Orfeo de Monteverdi (1607). En los montes Ródope los guías enseñan la cueva Garganta del Diablo, cerca de Trigrad, como su entrada; los poetas antiguos la ponían en el cabo Ténaro, en el extremo sur de la Grecia continental."
+      },
+      "wiki": { "en": "Orpheus and Eurydice", "es": "Orfeo" },
+      "src": ["Virgil, Georgics, book 4 (29 BC)", "Ovid, Metamorphoses, books 10 and 11 (about AD 8)", "Radcliffe G. Edmonds III, Redefining Ancient Orphism (2013)"]
+    },
+    {
+      "id": "atlantis",
+      "icon": "🏛️",
+      "kind": "place",
+      "motifs": ["drowned"],
+      "name": { "en": "Atlantis", "es": "La Atlántida", "pt": "Atlântida", "fr": "L'Atlantide", "de": "Atlantis" },
+      "aka": { "en": ["The lost continent", "The lost island"], "es": ["El continente perdido", "La isla perdida"] },
+      "at": [-6.4, 36.5],
+      "place": { "en": "Beyond the Pillars of Heracles, off Cádiz", "es": "Más allá de las Columnas de Heracles, frente a Cádiz" },
+      "country": "ESP",
+      "countries": ["ESP", "GRC"],
+      "people": { "en": "Plato of Athens", "es": "Platón de Atenas" },
+      "set": { "en": "9,000 years before Solon, about 9600 BC", "es": "9000 años antes de Solón, hacia 9600 a. C." },
+      "first": -360,
+      "firstIn": { "en": "Plato's dialogues Timaeus and Critias, about 360 BC", "es": "Los diálogos Timeo y Critias de Platón, hacia 360 a. C." },
+      "story": {
+        "en": "Priests of Egypt, says Plato, told Solon of an island beyond the Pillars of Heracles, larger than Libya and Asia together. Descendants of Poseidon ruled it from a city of ringed canals, with a temple covered in silver and gold. At first they were wise. Then they grew greedy and marched against Europe and Asia, and Athens, small and well governed, stopped them alone. Then came earthquakes and floods, and in one terrible day and night Atlantis sank beneath the sea.",
+        "es": "Unos sacerdotes de Egipto, dice Platón, le hablaron a Solón de una isla más allá de las Columnas de Heracles, mayor que Libia y Asia juntas. Descendientes de Poseidón la gobernaban desde una ciudad de canales en anillo, con un templo cubierto de plata y oro. Al principio fueron sabios. Luego se volvieron codiciosos y marcharon contra Europa y Asia, y Atenas, pequeña y bien gobernada, los detuvo sola. Entonces hubo terremotos e inundaciones, y en un día y una noche terribles la Atlántida se hundió en el mar."
+      },
+      "means": {
+        "en": "Plato wrote it to show his ideal state in action. The Athens of the story is the just city he had described, and Atlantis the rich sea power brought down by its pride. His readers could think of Persia, and of the naval empire that Athens itself had lost.",
+        "es": "Platón lo escribió para mostrar en acción su Estado ideal. La Atenas del relato es la ciudad justa que había descrito, y la Atlántida, la potencia naval rica a la que pierde su soberbia. Sus lectores podían pensar en Persia, y en el imperio marítimo que la propia Atenas había perdido."
+      },
+      "behind": {
+        "kind": "invented",
+        "sure": "certain",
+        "en": "It starts with Plato. No earlier Greek and no Egyptian text mentions it, every later account goes back to his, and no continent lies sunk in the Atlantic. Nearly all classicists read it as his invention. He may have borrowed from real disasters, such as Helike, a Greek city swallowed by the sea in 373 BC. Since 1909 some have pointed to Minoan Crete and the eruption of Thera, about 1600 BC, but the place, the size and the date are all wrong, and nothing shows that Plato knew of them.",
+        "es": "Empieza con Platón. Ningún griego anterior ni texto egipcio la menciona, todo relato posterior sale del suyo y en el Atlántico no hay ningún continente hundido. Casi todos los especialistas la leen como invención suya. Pudo inspirarse en desastres reales, como el de Hélice, ciudad griega tragada por el mar en 373 a. C. Desde 1909 algunos señalan a la Creta minoica y la erupción de Tera, hacia 1600 a. C., pero ni lugar, ni tamaño, ni fecha encajan, y nada indica que Platón lo supiera."
+      },
+      "today": {
+        "en": "In 1882 Ignatius Donnelly made it the mother of all civilisations, and people have \"found\" it from Bolivia to Antarctica since. The idea did harm: it denied Egyptians and Maya their own achievements, and Nazi writers made it the home of an \"Aryan\" race.",
+        "es": "En 1882 Ignatius Donnelly la hizo madre de todas las civilizaciones, y desde entonces la han \"encontrado\" de Bolivia a la Antártida. La idea hizo daño: les negaba a egipcios y mayas sus propios logros, y autores nazis la volvieron cuna de una raza \"aria\"."
+      },
+      "wiki": { "en": "Atlantis", "es": "Atlántida" },
+      "src": ["Plato, Timaeus and Critias (about 360 BC)", "Pierre Vidal-Naquet, The Atlantis Story: A Short History of Plato's Myth (2007)", "Christopher Gill, Plato's Atlantis Story: Text, Translation and Commentary (2017)"]
+    },
+    {
+      "id": "amazons",
+      "icon": "🏹",
+      "kind": "hero",
+      "motifs": [],
+      "name": { "en": "The Amazons", "es": "Las amazonas", "pt": "As amazonas", "fr": "Les Amazones", "de": "Die Amazonen" },
+      "aka": { "en": ["Penthesilea", "Hippolyta"], "es": ["Pentesilea", "Hipólita"] },
+      "at": [36.97, 41.21],
+      "place": { "en": "The river Thermodon (Terme), Black Sea coast", "es": "El río Termodonte (Terme), costa del mar Negro" },
+      "country": "TUR",
+      "countries": ["TUR", "GRC"],
+      "people": { "en": "Greeks", "es": "Los griegos" },
+      "set": { "en": "Up to the last year of the Trojan War", "es": "Hasta el último año de la guerra de Troya" },
+      "first": -700,
+      "firstIn": { "en": "Homer's Iliad names them twice; Penthesilea came in the Aethiopis, a lost poem of the 7th century BC", "es": "La Ilíada de Homero las nombra dos veces; Pentesilea salía en la Etiópida, poema perdido del siglo VII a. C." },
+      "story": {
+        "en": "At the mouth of the Thermodon, on the Black Sea, lived a people of women who rode, hunted and made war, and had no need of husbands. Heracles fought them for the belt of their queen Hippolyta, and in return they besieged Athens itself. When Troy had lost Hector, their queen Penthesilea came with her riders to save it. She drove the Greeks back to their ships, until Achilles ran her through with his spear. Then he took off her helmet, saw her face, and loved her too late.",
+        "es": "En la boca del Termodonte, a orillas del mar Negro, vivía un pueblo de mujeres que montaban, cazaban y hacían la guerra, y no necesitaban maridos. Heracles peleó con ellas por el cinturón de su reina Hipólita, y ellas en respuesta sitiaron la propia Atenas. Cuando Troya perdió a Héctor, la reina Pentesilea llegó con sus jinetes a salvarla. Empujó a los griegos hasta sus naves, hasta que Aquiles la atravesó con su lanza. Entonces le quitó el casco, vio su rostro y la amó demasiado tarde."
+      },
+      "means": {
+        "en": "For Athenian men they were the world upside down, fought and put back in order: their defeat was carved on the Parthenon. They were also admired, always as brave as the men they fought, and cities such as Smyrna and Ephesus were proud to call them their founders.",
+        "es": "Para los hombres de Atenas eran el mundo al revés, combatido y vuelto a su orden: su derrota se talló en el Partenón. También se las admiraba, siempre tan valientes como sus rivales, y ciudades como Esmirna y Éfeso se enorgullecían de tenerlas por fundadoras."
+      },
+      "behind": {
+        "kind": "person",
+        "sure": "debated",
+        "en": "Women who rode and fought are no fable. From the Don to the Altai, women of the Scythians and their neighbours were buried with bows and spears, by one count one in three. Herodotus already tied the Amazons to these peoples. Whether they gave rise to the story is argued: Greeks were already telling it when they had barely reached the Black Sea, and no people of women alone has been found, not even on the Thermodon. That they cut off a breast is only a false explanation of their name.",
+        "es": "Mujeres que montaban y peleaban sí hubo. Del Don al Altái, a mujeres de los escitas y sus vecinos se las enterró con arcos y lanzas; según un recuento, a una de cada tres. Heródoto ya unía a las amazonas con esos pueblos. Si de ellas nació el relato se discute: los griegos ya lo contaban cuando apenas habían llegado al mar Negro, y nunca se ha hallado un pueblo solo de mujeres, ni siquiera en el Termodonte. Que se cortaran un pecho es solo una falsa explicación de su nombre."
+      },
+      "today": {
+        "en": "Spaniards who fought women on a great river in 1542 gave it their name, the Amazon. Wonder Woman, created in 1941, is one of them. In 2019 a Russian team reported a grave near Voronezh with four Scythian women, among weapons and horse gear, the youngest 12 or 13 years old.",
+        "es": "En 1542 unos españoles que pelearon contra mujeres en un gran río le dieron su nombre, el Amazonas. La Mujer Maravilla, creada en 1941, es una de ellas. En 2019 un equipo ruso dio a conocer cerca de Vorónezh una tumba con cuatro mujeres escitas, entre armas y arreos, la más joven de 12 o 13 años."
+      },
+      "wiki": { "en": "Amazons", "es": "Amazonas (mitología)" },
+      "src": ["Herodotus, Histories, book 4.110-117 (about 430 BC)", "Adrienne Mayor, The Amazons: Lives and Legends of Warrior Women across the Ancient World (2014)", "Josine H. Blok, The Early Amazons (1995)"]
+    },
+    {
+      "id": "midas",
+      "icon": "🪙",
+      "kind": "nature",
+      "motifs": ["gold"],
+      "name": { "en": "King Midas and the Golden Touch", "es": "El rey Midas", "pt": "O rei Midas", "fr": "Le roi Midas", "de": "König Midas" },
+      "aka": { "en": ["The Midas touch", "Mita of Mushki"], "es": ["El toque de Midas", "Mita de Mushki"] },
+      "at": [31.98, 39.652],
+      "place": { "en": "Gordion (Yassıhöyük), west of Ankara", "es": "Gordion (Yassıhöyük), al oeste de Ankara" },
+      "country": "TUR",
+      "countries": ["TUR", "GRC"],
+      "people": { "en": "Greeks and Romans, about a king of the Phrygians", "es": "Griegos y romanos, sobre un rey de los frigios" },
+      "set": { "en": "When gods still visited kings", "es": "Cuando los dioses aún visitaban a los reyes" },
+      "first": -330,
+      "firstIn": { "en": "Aristotle's Politics, about 330 BC; Ovid tells it in full, about AD 8", "es": "La Política de Aristóteles, hacia 330 a. C.; Ovidio lo cuenta entero, hacia 8 d. C." },
+      "told": { "year": -640, "how": { "en": "Tyrtaeus, a poet of Sparta in the 7th century BC, already used Midas as a byword for riches. Whether he knew of the golden touch we cannot tell.", "es": "Tirteo, poeta de Esparta en el siglo VII a. C., ya usaba a Midas como ejemplo de riqueza. No se puede saber si conocía lo del toque de oro." } },
+      "story": {
+        "en": "King Midas of Phrygia had been kind to old Silenus, the drunken friend of Dionysus, and the god offered him a wish. He asked that all he touched should turn to gold. A twig, a stone, an apple: all gold! Then bread went hard between his teeth, and wine ran like molten metal. Starving, he begged the god to take back the gift and was told to wash in the river Pactolus. The gold passed from his body into the water, and the sand of that river has glittered ever since.",
+        "es": "El rey Midas de Frigia había sido amable con el viejo Sileno, el amigo borracho de Dioniso, y el dios le concedió un deseo. Pidió que todo lo que tocara se volviera oro. Una rama, una piedra, una manzana: ¡todo oro! Luego el pan se le endureció entre los dientes y el vino le corrió como metal fundido. Muerto de hambre, rogó al dios que le quitara el don, y este lo mandó a lavarse en el río Pactolo. El oro pasó de su cuerpo al agua, y desde entonces brilla la arena de ese río."
+      },
+      "means": {
+        "en": "A joke with a point: nobody can eat wealth. Aristotle used it to argue that money is only worth something because people agree that it is. It also explained the gold in the sand of the Pactolus, which had made the kings of Lydia rich.",
+        "es": "Una broma con filo: la riqueza no se come. Aristóteles la usó para sostener que el dinero solo vale porque la gente lo acuerda. También explicaba el oro de la arena del Pactolo, que había hecho ricos a los reyes de Lidia."
+      },
+      "behind": {
+        "kind": "person",
+        "sure": "certain",
+        "en": "Midas was a real king; the touch is only a story, first known some 400 years after him. Assyrian records of 717 to 709 BC call him Mita of Mushki, first an enemy of Sargon II, then at peace with him. The great mound at his capital, Gordion, was long called his, but its timbers were felled about 740 BC, too early for him: the dead man was probably his father or another king before him. He lay among bronze, fine wood and cloth, with no gold at all. The Pactolus did carry gold.",
+        "es": "Midas fue un rey real; el toque es solo un relato, conocido unos 400 años después de él. Textos asirios de 717 a 709 a. C. lo llaman Mita de Mushki, primero enemigo de Sargón II y luego en paz con él. El gran túmulo de Gordion, su capital, se llamó suyo, pero su madera se cortó hacia 740 a. C., demasiado pronto: el muerto era quizá su padre u otro rey anterior. Yacía entre bronce, madera fina y telas, sin nada de oro. El Pactolo sí llevaba oro."
+      },
+      "today": {
+        "en": "\"The Midas touch\" is now said as praise, which misses the point. At Yassıhöyük you can walk into the great mound to its log chamber, one of the oldest wooden buildings still standing. Gordion has been World Heritage since 2023.",
+        "es": "Hoy \"tener el toque de Midas\" es un elogio, justo lo contrario de lo que enseña el relato. En Yassıhöyük se entra en el gran túmulo hasta su cámara de troncos, una de las construcciones de madera más antiguas aún en pie. Gordion es Patrimonio Mundial desde 2023."
+      },
+      "wiki": { "en": "Midas", "es": "Midas" },
+      "src": ["Ovid, Metamorphoses, book 11 (about AD 8)", "Lynn E. Roller, The Legend of Midas, Classical Antiquity 2 (1983)", "C. Brian Rose (ed.), The Archaeology of Phrygian Gordion, Royal City of Midas (2012)"]
+    },
+    {
+      "id": "python-of-delphi",
+      "icon": "🔮",
+      "kind": "monster",
+      "motifs": ["serpent", "slayer"],
+      "name": { "en": "Apollo and the Python of Delphi", "es": "Apolo y la serpiente Pitón", "pt": "Apolo e a serpente Píton", "fr": "Apollon et le serpent Python", "de": "Apollon und die Schlange Python" },
+      "aka": { "en": ["The Oracle of Delphi", "The Pythia"], "es": ["El oráculo de Delfos", "La Pitia"] },
+      "at": [22.501, 38.482],
+      "place": { "en": "Delphi, below Mount Parnassus", "es": "Delfos, al pie del Parnaso" },
+      "country": "GRC",
+      "countries": ["GRC"],
+      "people": { "en": "Greeks", "es": "Los griegos" },
+      "set": { "en": "When Apollo was newly born", "es": "Cuando Apolo acababa de nacer" },
+      "first": -590,
+      "firstIn": { "en": "The Homeric Hymn to Apollo, about 590 BC, where the serpent is female and has no name", "es": "El Himno homérico a Apolo, hacia 590 a. C., donde la serpiente es hembra y no tiene nombre" },
+      "story": {
+        "en": "Apollo went looking for a place where he could speak to mankind, and chose a hollow under Mount Parnassus. By its spring lived a huge serpent that killed people and flocks. He shot it and left it to rot in the sun; pythein is the Greek for rotting, so the place was called Pytho. But blood had been spilt, and even a god had to serve and be cleansed for it. Then he came back as master of Delphi, where a woman, the Pythia, sat on a tripod and gave his answers.",
+        "es": "Apolo buscaba un lugar desde donde hablar a la humanidad y eligió una hondonada al pie del Parnaso. Junto al manantial vivía una serpiente enorme que mataba gente y rebaños. La mató a flechazos y la dejó pudrirse al sol; pudrirse en griego es pythein, y por eso el lugar se llamó Pito. Pero se había derramado sangre, y hasta un dios tenía que servir y purificarse por ello. Luego volvió como señor de Delfos, donde una mujer, la Pitia, daba sus respuestas sentada en un trípode."
+      },
+      "means": {
+        "en": "It told how order took over a wild place, and that every killing must be atoned for: every eight years a boy at Delphi acted the god's part and went away to be cleansed. Cities asked the oracle about wars, laws and where to found new towns.",
+        "es": "Contaba cómo el orden se adueñó de un lugar salvaje, y que toda muerte debe expiarse: cada ocho años un muchacho de Delfos hacía el papel del dios y se marchaba a purificarse. Las ciudades consultaban al oráculo sobre guerras, leyes y dónde fundar otras nuevas."
+      },
+      "behind": {
+        "kind": "seen",
+        "sure": "debated",
+        "en": "The oracle is certain; what moved the Pythia is not. Plutarch, a priest there, wrote of a sweet-smelling breath from the ground. French diggers found no chasm and the idea was dropped, until in 2001 geologists reported crossing faults and traces of ethylene, a gas that can cause trance. Studies of 2006 and 2007 answered that ethylene in such amounts is not credible and that the old texts had been misread. So \"she was drugged by gas\" is not proved. Nor has any older serpent cult been found.",
+        "es": "El oráculo es seguro; qué movía a la Pitia, no. Plutarco, sacerdote allí, habló de un aliento dulce que salía del suelo. Los excavadores franceses no hallaron ninguna grieta y la idea se abandonó, hasta que en 2001 unos geólogos señalaron fallas cruzadas y rastros de etileno, un gas que puede dar trance. Estudios de 2006 y 2007 respondieron que tanto etileno no es creíble y que se leyeron mal los textos. Que \"la drogaba un gas\" no está probado. Tampoco hay rastro de un culto anterior a la serpiente."
+      },
+      "today": {
+        "en": "Delphi has been World Heritage since 1987. The bronze column of three twined snakes set up there after the victory over Persia at Plataea, 479 BC, now stands without its heads in the old hippodrome of Istanbul. Pythons, the snakes, are named after the serpent.",
+        "es": "Delfos es Patrimonio Mundial desde 1987. La columna de bronce de tres serpientes enroscadas que se alzó allí tras vencer a Persia en Platea, en 479 a. C., está hoy, sin cabezas, en el antiguo hipódromo de Estambul. Las serpientes pitón llevan su nombre."
+      },
+      "wiki": { "en": "Python (mythology)", "es": "Pitón (mitología)" },
+      "src": ["The Homeric Hymn to Apollo (about 590 BC)", "J. Z. de Boer, J. R. Hale and J. Chanton, on the Delphic oracle, Geology 29 (2001)", "G. Etiope et al., The geological links of the ancient Delphic Oracle, Geology 34 (2006)", "J. Foster and D. Lehoux, The Delphic Oracle and the ethylene-intoxication hypothesis, Clinical Toxicology 45 (2007)"]
+    },
+    {
+      "id": "typhon-under-etna",
+      "icon": "🌋",
+      "kind": "nature",
+      "motifs": ["giants", "thunder", "serpent"],
+      "name": { "en": "Typhon under Etna", "es": "Tifón bajo el Etna", "pt": "Tifão sob o Etna", "fr": "Typhon sous l'Etna", "de": "Typhon unter dem Ätna" },
+      "aka": { "en": ["Typhoeus", "Zeus and Typhon", "Enceladus"], "es": ["Tifeo", "Zeus y Tifón", "Encélado"] },
+      "at": [15, 37.75],
+      "place": { "en": "Mount Etna, Sicily", "es": "El monte Etna, Sicilia" },
+      "country": "ITA",
+      "countries": ["ITA", "GRC"],
+      "people": { "en": "Greeks, above all those of Sicily", "es": "Los griegos, sobre todo los de Sicilia" },
+      "set": { "en": "When Zeus had just become king of the gods", "es": "Cuando Zeus acababa de hacerse rey de los dioses" },
+      "first": -700,
+      "firstIn": { "en": "Hesiod's Theogony, about 700 BC; Pindar puts him under Etna in 470 BC", "es": "La Teogonía de Hesíodo, hacia 700 a. C.; Píndaro lo pone bajo el Etna en 470 a. C." },
+      "story": {
+        "en": "Earth was angry that Zeus had beaten her children, the Titans, and bore one last son: Typhon, with a hundred snake heads that spat fire and roared with the voices of every animal. He would have ruled the world. Zeus met him alone, thunderbolt against flame, until the sea boiled and the land melted like tin. He burned off all the heads, threw the monster down and set Etna on top of him. Typhon lies there still, and when he turns on his bed of rock, rivers of fire run down to the sea.",
+        "es": "La Tierra estaba furiosa porque Zeus había vencido a sus hijos, los titanes, y parió un último hijo: Tifón, con cien cabezas de serpiente que escupían fuego y rugían con las voces de todos los animales. Habría gobernado el mundo. Zeus lo enfrentó solo, rayo contra llama, hasta que el mar hirvió y la tierra se fundió como estaño. Le quemó todas las cabezas, lo derribó y le puso el Etna encima. Tifón sigue allí, y cuando se revuelve en su lecho de roca bajan al mar ríos de fuego."
+      },
+      "means": {
+        "en": "Zeus rules because he beat disorder, and disorder is not dead, only held down. Pindar sang it for Hieron, the ruler of Syracuse, who had just founded a city at the foot of the volcano; a king who holds down chaos was a flattering picture.",
+        "es": "Zeus gobierna porque venció al desorden, y el desorden no ha muerto, solo está sujeto. Píndaro lo cantó para Hierón, señor de Siracusa, que acababa de fundar una ciudad al pie del volcán; un rey que sujeta el caos era una imagen halagadora."
+      },
+      "behind": {
+        "kind": "event",
+        "sure": "likely",
+        "en": "Etna erupted in 479 or 475 BC. Pindar, who had been in Sicily, wrote a few years later of streams of fire and rocks rolling into the sea with a crash; it is one of the oldest descriptions of an eruption. So the volcano explains why Typhon lies there. The monster himself is older and from elsewhere: Hesiod does not clearly name Etna, Homer lays him \"among the Arimoi\", and Hittites and the people of Ugarit in Syria told much earlier of a storm god who fights a serpent.",
+        "es": "El Etna entró en erupción en 479 o 475 a. C. Píndaro, que había estado en Sicilia, escribió pocos años después de torrentes de fuego y rocas que ruedan con estruendo al mar; es una de las descripciones más antiguas de una erupción. El volcán explica por qué Tifón está allí. El monstruo es más antiguo y de otra parte: Hesíodo no nombra con claridad el Etna, Homero lo sitúa \"entre los árimos\", y los hititas y Ugarit, en Siria, ya tenían un dios de la tormenta que lucha con una serpiente."
+      },
+      "today": {
+        "en": "Roman poets often gave the place under Etna to another giant, Enceladus. The volcano still erupts most years and has been World Heritage since 2013. The English word typhoon was shaped by Typhon's name, mixed with Arabic and Chinese words for a storm.",
+        "es": "Los poetas romanos daban a menudo el lugar bajo el Etna a otro gigante, Encélado. El volcán sigue en erupción casi todos los años y es Patrimonio Mundial desde 2013. En la palabra tifón, la tormenta, se cruzaron su nombre y voces árabes y chinas."
+      },
+      "wiki": { "en": "Typhon", "es": "Tifón (mitología)" },
+      "src": ["Hesiod, Theogony, translated by M. L. West (1988)", "Pindar, first Pythian ode (470 BC)", "Thucydides, History of the Peloponnesian War, book 3.116 (about 400 BC)", "M. L. West, The East Face of Helicon (1997)"]
+    },
+    {
+      "id": "romulus-and-remus",
+      "icon": "🐺",
+      "kind": "founding",
+      "motifs": ["twins"],
+      "name": { "en": "Romulus and Remus", "es": "Rómulo y Remo", "pt": "Rômulo e Remo", "fr": "Romulus et Rémus", "de": "Romulus und Remus" },
+      "aka": { "en": ["The founding of Rome", "The she-wolf"], "es": ["La fundación de Roma", "La loba capitolina"] },
+      "at": [12.4857, 41.8892],
+      "place": { "en": "The Palatine Hill, Rome", "es": "El monte Palatino, Roma" },
+      "country": "ITA",
+      "countries": ["ITA"],
+      "people": { "en": "Romans", "es": "Los romanos" },
+      "set": { "en": "21 April 753 BC, by Roman reckoning", "es": "El 21 de abril de 753 a. C., según los romanos" },
+      "first": -269,
+      "firstIn": { "en": "A Roman silver coin with the wolf and the twins, about 269 BC", "es": "Una moneda romana de plata con la loba y los gemelos, hacia 269 a. C." },
+      "told": { "year": -340, "how": { "en": "An Etruscan mirror of about 340 BC shows a wild beast suckling two babies. Many see the twins in it, others different gods. Livy says that a statue of them with the wolf was set up in 296 BC.", "es": "Un espejo etrusco de hacia 340 a. C. muestra a una fiera que amamanta a dos bebés. Muchos ven allí a los gemelos; otros, a otros dioses. Livio dice que en 296 a. C. se alzó una estatua de ellos con la loba." } },
+      "story": {
+        "en": "The king of Alba Longa had his niece's newborn twins, the sons of Mars, thrown into the Tiber. Their basket ran aground by a fig tree, and a she-wolf suckled them until a shepherd took them in. Grown up, they killed the king and set out to found a city of their own, but they could not agree on the hill, nor on whose omens counted. Romulus ploughed his boundary round the Palatine. Remus jumped over the low wall to mock it, and was killed for it. The city took his brother's name.",
+        "es": "El rey de Alba Longa hizo arrojar al Tíber a los gemelos recién nacidos de su sobrina, hijos de Marte. La cesta encalló junto a una higuera, y una loba los amamantó hasta que un pastor los recogió. Ya hombres, mataron al rey y salieron a fundar su propia ciudad, pero no se ponían de acuerdo en la colina ni en qué presagios valían. Rómulo trazó con el arado su límite alrededor del Palatino. Remo saltó el muro bajo para burlarse, y eso le costó la vida. La ciudad tomó el nombre de su hermano."
+      },
+      "means": {
+        "en": "Few peoples begin their history with a murder. Romans later read it as the curse behind their civil wars. The wolf, the animal of Mars, promised victory, and the furrow showed that a city's boundary is sacred and not to be crossed in arms.",
+        "es": "Pocos pueblos empiezan su historia con un asesinato. Más tarde los romanos vieron en él la maldición de sus guerras civiles. La loba, animal de Marte, prometía la victoria, y el surco mostraba que el límite de una ciudad es sagrado y no se cruza con armas."
+      },
+      "behind": {
+        "kind": "place",
+        "sure": "debated",
+        "en": "The Palatine was lived on well before 753 BC, a date worked out by scholars in the 1st century BC: holes for the posts of Iron Age huts can still be seen in the rock. In 1988 Andrea Carandini's team found an 8th-century wall below the hill and saw Romulus behind it; many colleagues accept the wall but not the founder. His name was most likely made from that of the city. That an animal saves a child who will be king was also told of Cyrus of Persia.",
+        "es": "En el Palatino se vivía mucho antes de 753 a. C., fecha calculada por eruditos del siglo I a. C.: aún se ven en la roca los agujeros de los postes de cabañas de la Edad del Hierro. En 1988 el equipo de Andrea Carandini halló al pie del monte un muro del siglo VIII y vio detrás a Rómulo; muchos colegas aceptan el muro, no al fundador. Lo más probable es que su nombre saliera del de la ciudad. Que un animal salve a un niño que será rey se contaba también de Ciro de Persia."
+      },
+      "today": {
+        "en": "Rome keeps its birthday on 21 April. The bronze Capitoline Wolf, long believed to be Etruscan, may be medieval: radiocarbon points to the 11th or 12th century, though this is disputed, and the twins were added in the 15th.",
+        "es": "Roma celebra su cumpleaños el 21 de abril. La loba capitolina de bronce, tenida mucho tiempo por etrusca, quizá sea medieval: el radiocarbono apunta al siglo XI o XII, aunque se discute, y los gemelos se añadieron en el XV."
+      },
+      "wiki": { "en": "Romulus and Remus", "es": "Rómulo y Remo" },
+      "src": ["Livy, History of Rome, book 1 (about 25 BC)", "T. J. Cornell, The Beginnings of Rome (1995)", "T. P. Wiseman, Remus: A Roman Myth (1995)", "Andrea Carandini, Rome: Day One (2011)"]
+    },
+    {
+      "id": "aeneas",
+      "icon": "🛡️",
+      "kind": "founding",
+      "motifs": ["underworld"],
+      "name": { "en": "The Flight of Aeneas", "es": "Eneas, de Troya a Italia", "pt": "A fuga de Eneias", "fr": "La fuite d'Énée", "de": "Die Flucht des Aeneas" },
+      "aka": { "en": ["The Aeneid", "Aineias"], "es": ["La Eneida", "Aineias"] },
+      "at": [12.48, 41.663],
+      "place": { "en": "Lavinium (Pratica di Mare), south of Rome", "es": "Lavinio (Pratica di Mare), al sur de Roma" },
+      "country": "ITA",
+      "countries": ["ITA", "TUR"],
+      "people": { "en": "Romans, from a hero of the Greeks", "es": "Los romanos, a partir de un héroe de los griegos" },
+      "set": { "en": "After the fall of Troy", "es": "Tras la caída de Troya" },
+      "first": -700,
+      "firstIn": { "en": "Homer's Iliad: a god saves him, for he is to rule the Trojans to come; Italy enters the tale by the 5th century BC", "es": "La Ilíada de Homero: un dios lo salva porque reinará sobre los troyanos; Italia entra en el relato hacia el siglo V a. C." },
+      "story": {
+        "en": "On the night Troy burned, Aeneas, the son of Venus, carried his old father out on his shoulders and led his little boy by the hand. His wife was lost in the dark. For years he wandered with the last of the Trojans. He loved Dido of Carthage and left her, because the gods had other plans. He went down among the dead, where his father showed him the Romans still to be born. In Italy he won a war, married Lavinia, the king's daughter, and founded Lavinium, mother city of Rome.",
+        "es": "La noche en que ardió Troya, Eneas, hijo de Venus, sacó a su anciano padre sobre los hombros y a su niño de la mano. Su esposa se perdió en la oscuridad. Durante años vagó con los últimos troyanos. Amó a Dido de Cartago y la dejó, porque los dioses tenían otros planes. Bajó entre los muertos, donde su padre le mostró a los romanos que aún no habían nacido. En Italia ganó una guerra, se casó con Lavinia, la hija del rey, y fundó Lavinio, ciudad madre de Roma."
+      },
+      "means": {
+        "en": "It gave Rome a past as old as that of the Greeks, and gave the family of Caesar and Augustus a goddess as ancestor. Virgil's Aeneas also taught pietas: duty to gods, parents and children before one's own wishes, whatever it costs.",
+        "es": "Le daba a Roma un pasado tan antiguo como el de los griegos, y a la familia de César y Augusto, una diosa como antepasada. El Eneas de Virgilio enseñaba además la pietas: el deber con los dioses, los padres y los hijos antes que los propios deseos, cueste lo que cueste."
+      },
+      "behind": {
+        "kind": "idea",
+        "en": "No trace of Trojans has been found in Italy, and digs show Rome growing out of villages of Latins. Greeks liked to give foreign peoples a founder out of Homer, and Romans later took this one as their own. At Lavinium the grave of a chieftain of the 7th century BC was made into a shrine in the 4th; many take it for the tomb of Aeneas that Dionysius of Halicarnassus described. The shrine is real, but who first lay there is unknown, and some doubt that it was his.",
+        "es": "En Italia no se ha hallado rastro de troyanos, y las excavaciones muestran una Roma que creció a partir de aldeas de latinos. A los griegos les gustaba dar a otros pueblos un fundador sacado de Homero, y los romanos hicieron suyo a este. En Lavinio, la tumba de un jefe del siglo VII a. C. se convirtió en santuario en el IV; muchos la toman por la tumba de Eneas que describió Dionisio de Halicarnaso. El santuario es real, pero no se sabe quién yacía allí, y hay quien duda de que fuera el suyo."
+      },
+      "today": {
+        "en": "Virgil was still working on the Aeneid when he died in 19 BC and is said to have wanted it burned; schools have taught it ever since. Bernini's marble of the flight from Troy (1619) is in the Galleria Borghese in Rome, and finds from Lavinium are in the museum of Pratica di Mare.",
+        "es": "Virgilio aún corregía la Eneida cuando murió en 19 a. C. y, según cuentan, quiso que la quemaran; las escuelas la enseñan desde entonces. El mármol de Bernini con la huida de Troya (1619) está en la Galería Borghese de Roma, y los hallazgos de Lavinio, en el museo de Pratica di Mare."
+      },
+      "wiki": { "en": "Aeneas", "es": "Eneas" },
+      "src": ["Virgil, Aeneid (19 BC)", "Dionysius of Halicarnassus, Roman Antiquities, book 1 (7 BC)", "Erich S. Gruen, Culture and National Identity in Republican Rome (1992)"]
+    },
+    {
+      "id": "dido",
+      "icon": "👑",
+      "kind": "founding",
+      "motifs": ["sacrifice"],
+      "name": { "en": "Dido and the Ox Hide", "es": "Dido y la piel de buey", "pt": "Dido e a pele de boi", "fr": "Didon et la peau de bœuf", "de": "Dido und die Kuhhaut" },
+      "aka": { "en": ["Elissa", "Alyssa", "The founding of Carthage"], "es": ["Elisa", "Elissa", "La fundación de Cartago"] },
+      "at": [10.323, 36.853],
+      "place": { "en": "Byrsa Hill, Carthage", "es": "La colina de Birsa, Cartago" },
+      "country": "TUN",
+      "countries": ["TUN", "LBN"],
+      "people": { "en": "Greeks and Romans, after stories of Carthage", "es": "Griegos y romanos, a partir de relatos de Cartago" },
+      "set": { "en": "814 BC, by ancient reckoning", "es": "814 a. C., según los antiguos" },
+      "first": -280,
+      "firstIn": { "en": "Timaeus of Tauromenium, a Greek historian of Sicily, about 280 BC, in a later summary", "es": "Timeo de Tauromenio, historiador griego de Sicilia, hacia 280 a. C., en un resumen posterior" },
+      "story": {
+        "en": "Pygmalion, king of Tyre, murdered his sister's husband for his gold. She, Elissa, slipped away by night with the treasure and her friends. On the coast of Africa the local people would sell her only as much land as an ox hide covers. She had the hide cut into thin strips and laid them round a whole hill. Her city grew, and King Iarbas threatened war unless she married him. She had sworn to stay true to her dead husband. She built a pyre, climbed it and took her own life.",
+        "es": "Pigmalión, rey de Tiro, asesinó al marido de su hermana por su oro. Ella, Elisa, huyó de noche con el tesoro y sus amigos. En la costa de África la gente del lugar solo quiso venderle la tierra que cubriera una piel de buey. Ella hizo cortar la piel en tiras finas y rodeó con ellas una colina entera. Su ciudad creció, y el rey Yarbas amenazó con la guerra si no se casaba con él. Ella había jurado fidelidad a su marido muerto. Levantó una pira, subió y se quitó la vida."
+      },
+      "means": {
+        "en": "Here a woman is clever enough to found a city and keeps her word at the price of her life; Carthage is said to have honoured her as a goddess. Virgil made her die for love of Aeneas instead, and curse his people: that explained the three wars with Rome.",
+        "es": "Aquí una mujer tiene astucia para fundar una ciudad y cumple su palabra a costa de la vida; se dice que Cartago la honró como diosa. Virgilio la hizo morir, en cambio, por amor a Eneas y maldecir a su pueblo: eso explicaba las tres guerras con Roma."
+      },
+      "behind": {
+        "kind": "event",
+        "sure": "likely",
+        "en": "Settlers from Tyre did found Carthage. The old date of 814 BC long looked too early, but radiocarbon from the deepest layers now points to the last decades of the 9th century BC, though from few samples. A king Pygmalion stands in a list of Tyre's rulers copied by Josephus. Elissa herself is known only from Greek and Roman authors, 500 years later and more, and no stone from Carthage tells her story. The ox hide is a Greek pun: byrsa means hide, but the hill's name was probably Phoenician.",
+        "es": "Colonos de Tiro sí fundaron Cartago. La vieja fecha de 814 a. C. pareció largo tiempo demasiado temprana, pero el radiocarbono de las capas más hondas apunta hoy a las últimas décadas del siglo IX a. C., aunque con pocas muestras. Un rey Pigmalión figura en una lista de reyes de Tiro copiada por Josefo. A Elisa solo la conocemos por autores griegos y romanos, 500 años posteriores o más. La piel es un juego de palabras griego: byrsa significa cuero, pero el nombre de la colina sería fenicio."
+      },
+      "today": {
+        "en": "In Tunisia she is Elissa or Alissa, a common first name, and her portrait has been on a 10-dinar note. Purcell's opera Dido and Aeneas dates from about 1689. Byrsa Hill, with the remains of Punic houses, is in Carthage, a suburb of Tunis; World Heritage since 1979.",
+        "es": "En Túnez es Elissa o Alissa, un nombre de pila corriente, y su retrato ha salido en un billete de 10 dinares. La ópera Dido y Eneas de Purcell es de hacia 1689. La colina de Birsa, con restos de casas púnicas, está en Cartago, suburbio de Túnez; Patrimonio Mundial desde 1979."
+      },
+      "wiki": { "en": "Dido", "es": "Dido" },
+      "src": ["Justin, Epitome of Pompeius Trogus, book 18 (2nd or 3rd century AD)", "Virgil, Aeneid, books 1 and 4 (19 BC)", "Roald Docter et al., New Radiocarbon Dates from Carthage: Bridging the Gap between History and Archaeology? (2008)", "Richard Miles, Carthage Must Be Destroyed (2010)"]
+    },
+    {
+      "id": "phaethon",
+      "icon": "☀️",
+      "kind": "nature",
+      "motifs": ["sun"],
+      "name": { "en": "Phaethon and the Chariot of the Sun", "es": "Faetón y el carro del Sol", "pt": "Faetonte e o carro do Sol", "fr": "Phaéton et le char du Soleil", "de": "Phaethon und der Sonnenwagen" },
+      "aka": { "en": ["Phaeton", "Daughters of the Sun"], "es": ["Faetonte", "Las hijas del Sol"] },
+      "at": [12.35, 44.95],
+      "place": { "en": "The river Eridanus (mouth of the Po)", "es": "El río Erídano (desembocadura del Po)" },
+      "country": "ITA",
+      "countries": ["ITA", "GRC"],
+      "people": { "en": "Greeks and Romans", "es": "Griegos y romanos" },
+      "set": { "en": "When Africa was still green", "es": "Cuando África aún era verde" },
+      "first": -460,
+      "firstIn": { "en": "Scraps of Aeschylus' lost play Daughters of the Sun, before 456 BC; Ovid tells it in full, about AD 8", "es": "Restos de Las hijas del Sol, obra perdida de Esquilo, antes de 456 a. C.; Ovidio lo cuenta entero hacia 8 d. C." },
+      "story": {
+        "en": "Phaethon's friends laughed when he said that the Sun was his father. So he went to the Sun's palace, and his father swore to give him any proof he asked for. The boy asked to drive the chariot of the Sun for one day. His father begged him to choose something else. The horses felt the weak hand and bolted: they climbed till the earth froze and dived till forests burned and Libya turned to desert. Zeus struck him down, and he fell in flames into the Eridanus. His sisters wept there until they became poplars and their tears amber.",
+        "es": "Los amigos de Faetón se rieron cuando dijo que su padre era el Sol. Fue entonces al palacio del Sol, y su padre juró darle la prueba que pidiera. El muchacho pidió conducir un día el carro del Sol. Su padre le rogó que eligiera otra cosa. Los caballos notaron la mano débil y se desbocaron: subieron hasta que la tierra se heló y bajaron hasta que ardieron los bosques y Libia se hizo desierto. Zeus lo fulminó, y cayó en llamas al Erídano. Sus hermanas lloraron allí hasta volverse álamos, y sus lágrimas, ámbar."
+      },
+      "means": {
+        "en": "It explained the deserts of Africa and the amber that Greeks bought at the head of the Adriatic, and why the sun must keep to its road. Like the story of Icarus, it warned the young, and fathers who promise too much.",
+        "es": "Explicaba los desiertos de África, el ámbar que los griegos compraban al fondo del Adriático y por qué el Sol no debe salirse de su camino. Como la historia de Ícaro, era una advertencia para los jóvenes, y para los padres que prometen demasiado."
+      },
+      "behind": {
+        "kind": "idea",
+        "en": "In Plato an Egyptian priest already says that this is really about bodies in the sky that leave their path and burn the earth. In 2010 a German team proposed a meteorite in Bavaria, the \"Chiemgau impact\", but the geologists of the Bavarian state see only hollows left by Ice Age ice, and few others accept it. The amber is the solid part: it came from the Baltic, and people near the mouth of the Po worked and traded it before 1000 BC. Herodotus doubted that the Eridanus existed at all.",
+        "es": "En Platón un sacerdote egipcio ya dice que en realidad se trata de cuerpos del cielo que se desvían y queman la tierra. En 2010 un equipo alemán propuso un meteorito en Baviera, el \"impacto de Chiemgau\", pero los geólogos del estado bávaro solo ven hoyos dejados por el hielo glaciar, y pocos más lo aceptan. El ámbar es lo sólido: venía del Báltico, y cerca de la desembocadura del Po se trabajaba y se vendía antes de 1000 a. C. Heródoto dudaba de que el Erídano existiera."
+      },
+      "today": {
+        "en": "An asteroid found in 1983 that passes very close to the sun is called Phaethon; the dust it sheds gives the Geminid shooting stars every December. The Eridanus is still in the sky as a long, winding constellation.",
+        "es": "Un asteroide descubierto en 1983 que pasa muy cerca del Sol se llama Faetón; el polvo que suelta da cada diciembre la lluvia de estrellas de las Gemínidas. El Erídano sigue en el cielo, como una constelación larga y sinuosa."
+      },
+      "wiki": { "en": "Phaethon", "es": "Faetón" },
+      "src": ["Ovid, Metamorphoses, books 1 and 2 (about AD 8)", "Plato, Timaeus 22c (about 360 BC)", "Euripides, Phaethon, edited by James Diggle (1970)", "Barbara Rappenglück et al., The fall of Phaethon, Antiquity 84 (2010)"]
+    },
+    {
+      "id": "griffin",
+      "icon": "🦅",
+      "kind": "monster",
+      "motifs": ["gold"],
+      "name": { "en": "The Griffins that Guard the Gold", "es": "Los grifos que guardan el oro", "pt": "Os grifos que guardam o ouro", "fr": "Les griffons gardiens de l'or", "de": "Die Greife, Hüter des Goldes" },
+      "aka": { "en": ["Gryphon", "Arimaspians"], "es": ["Grifo", "Los arimaspos"] },
+      "at": [86.4, 49.36],
+      "place": { "en": "The Altai, where many look for the story (Berel)", "es": "El Altái, donde muchos sitúan el relato (Berel)" },
+      "country": "KAZ",
+      "countries": ["KAZ", "GRC"],
+      "people": { "en": "Greeks, from tales of the Issedones and Scythians", "es": "Los griegos, por relatos de isedones y escitas" },
+      "set": { "en": "At the edge of the known world", "es": "En el borde del mundo conocido" },
+      "first": -430,
+      "firstIn": { "en": "Herodotus' Histories, about 430 BC, who had it from a poem by Aristeas", "es": "Las Historias de Heródoto, hacia 430 a. C., que lo tomó de un poema de Aristeas" },
+      "told": { "year": -600, "how": { "en": "Herodotus names his source: Aristeas of Proconnesus, who wrote a poem about his journey to the Issedones in the 7th or 6th century BC. The poem is lost and its date is argued over.", "es": "Heródoto nombra su fuente: Aristeas de Proconeso, que escribió un poema sobre su viaje al país de los isedones en el siglo VII o VI a. C. El poema se perdió y su fecha se discute." } },
+      "story": {
+        "en": "Aristeas went north, further than any Greek, until he came to the Issedones, and they told him what lay beyond. Past them lived the Arimaspians, who have one eye each and are rich in horses. Past those the ground is full of gold, and griffins watch over it: beasts with the body of a lion and the beak and wings of an eagle. The Arimaspians ride up to steal the gold, and the griffins fight them for it. Behind the griffins there is only a happy people by the sea, whom nobody has ever seen.",
+        "es": "Aristeas fue al norte, más lejos que ningún griego, hasta llegar a los isedones, y ellos le contaron lo que había después. Más allá vivían los arimaspos, que tienen un solo ojo y muchos caballos. Tras ellos la tierra está llena de oro, y lo vigilan los grifos: fieras con cuerpo de león y pico y alas de águila. Los arimaspos llegan a caballo a robar el oro, y los grifos pelean con ellos para impedirlo. Detrás de los grifos solo queda un pueblo feliz junto al mar, al que nadie ha visto nunca."
+      },
+      "means": {
+        "en": "It said where the gold of the steppe came from, and why it was so dear: it reached the Greeks through many hands, each with a tale to tell. As a guardian the griffin also kept watch on temples, tombs and helmets.",
+        "es": "Decía de dónde venía el oro de la estepa y por qué era tan caro: llegaba a los griegos pasando por muchas manos, cada una con su cuento. Como guardián, el grifo vigilaba también templos, tumbas y cascos."
+      },
+      "behind": {
+        "kind": "idea",
+        "en": "The beast is far older than the tale: Egypt and the Near East drew griffins from the 4th millennium BC, and Greeks took them up in the 8th century BC. Adrienne Mayor proposed that gold seekers had seen skeletons of Protoceratops, a beaked dinosaur of the Gobi. It is often repeated as fact, but a study of 2024 by Mark Witton and Richard Hing found nothing to support it: the fossils lie hundreds of km from the old gold sites, and no ancient text describes them. A lion plus an eagle is enough.",
+        "es": "La bestia es mucho más antigua que el relato: en Egipto y Oriente hay grifos desde el IV milenio a. C., y los griegos los adoptaron en el siglo VIII a. C. Adrienne Mayor propuso que unos buscadores de oro vieron esqueletos de Protoceratops, un dinosaurio con pico del Gobi. Suele repetirse como un hecho, pero en 2024 Mark Witton y Richard Hing no hallaron nada que lo apoye: los fósiles están a cientos de km del oro antiguo y ningún texto antiguo los describe. Basta un león más un águila."
+      },
+      "today": {
+        "en": "The gold of the Altai is real, and its horsemen of the 4th and 3rd centuries BC loved griffins: carved ones covered in gold leaf came out of the frozen graves of Berel, in Kazakhstan. In Europe the griffin went on into churches, coats of arms and, since 1865, Alice in Wonderland.",
+        "es": "El oro del Altái es real, y a sus jinetes de los siglos IV y III a. C. les encantaban los grifos: de las tumbas heladas de Berel, en Kazajistán, salieron algunos tallados y cubiertos de pan de oro. En Europa el grifo pasó a iglesias, escudos y, desde 1865, a Alicia en el país de las maravillas."
+      },
+      "wiki": { "en": "Griffin", "es": "Grifo" },
+      "src": ["Herodotus, Histories, books 3.116 and 4.13-27 (about 430 BC)", "J. D. P. Bolton, Aristeas of Proconnesus (1962)", "Adrienne Mayor, The First Fossil Hunters (2000)", "Mark P. Witton and Richard A. Hing, Did the horned dinosaur Protoceratops inspire the griffin?, Interdisciplinary Science Reviews (2024)"]
+    },
+    {
+      "id": "hero-and-leander",
+      "icon": "🏊",
+      "kind": "love",
+      "motifs": ["lovers"],
+      "name": { "en": "Hero and Leander", "es": "Hero y Leandro", "pt": "Hero e Leandro", "fr": "Héro et Léandre", "de": "Hero und Leander" },
+      "aka": { "en": ["Leandros"], "es": ["Leandros"] },
+      "at": [26.41, 40.21],
+      "place": { "en": "Sestos, on the Dardanelles", "es": "Sesto, en los Dardanelos" },
+      "country": "TUR",
+      "countries": ["TUR", "GRC"],
+      "people": { "en": "Greeks and Romans", "es": "Griegos y romanos" },
+      "set": { "en": "One summer and the winter after it", "es": "Un verano y el invierno siguiente" },
+      "first": -29,
+      "firstIn": { "en": "Virgil's Georgics, 29 BC, without their names; Ovid soon gives them", "es": "Las Geórgicas de Virgilio, de 29 a. C., sin sus nombres; Ovidio los da poco después" },
+      "told": { "year": -200, "how": { "en": "Virgil expects his readers to know it, and Ovid and the later Greek poet Musaeus agree on much, so scholars suppose a lost Greek poem behind them, from the 3rd to 1st century BC.", "es": "Virgilio da por hecho que sus lectores lo conocen, y Ovidio y Museo, poeta griego posterior, coinciden en mucho; por eso se supone detrás un poema griego perdido, del siglo III al I a. C." } },
+      "story": {
+        "en": "Hero, a priestess of Aphrodite, lived in a tower at Sestos, on the European shore of the strait. Leander lived across the water in Abydos. Her parents would never have him, so every night she lit a lamp and he swam to it through the current. Summer passed, and they could not bear to wait for spring. One winter night the wind blew out the lamp. He lost his way among the waves. At dawn she saw his body on the rocks below, and threw herself down beside him.",
+        "es": "Hero, sacerdotisa de Afrodita, vivía en una torre en Sesto, en la orilla europea del estrecho. Leandro vivía al otro lado, en Abido. Los padres de ella jamás lo aceptarían, así que cada noche ella encendía una lámpara y él nadaba hacia la luz contra la corriente. Pasó el verano, y no soportaron esperar a la primavera. Una noche de invierno el viento apagó la lámpara, y él se perdió entre las olas. Al amanecer ella vio su cuerpo en las rocas, al pie de la torre, y se arrojó junto a él."
+      },
+      "means": {
+        "en": "Virgil set it beside the frenzy of animals in spring, as an example of a love that sees the danger and goes in all the same. For the people of the strait it was also the story of a landmark, the tower near Sestos that bore Hero's name.",
+        "es": "Virgilio lo puso junto al frenesí de los animales en primavera, como ejemplo de un amor que ve el peligro y se lanza igual. Para la gente del estrecho era también la historia de un lugar conocido: la torre cercana a Sesto que llevaba el nombre de Hero."
+      },
+      "behind": {
+        "kind": "place",
+        "sure": "certain",
+        "en": "The two towns were real, and so was the tower: the geographer Strabo mentions it about 2,000 years ago. Whether it gave rise to the tale or was named after it is not known, and nothing shows that the lovers lived. The swim can be done. The strait is little more than 1 km wide at its narrowest, but the current carries a swimmer much further. Byron tried it to find out, and crossed on 3 May 1810 in an hour and ten minutes. He wondered how much strength Leander had left for love.",
+        "es": "Las dos ciudades eran reales, y también la torre: el geógrafo Estrabón la menciona hace unos 2000 años. No se sabe si de ella nació el relato o si recibió el nombre por él, y nada muestra que los amantes existieran. A nado sí se puede cruzar. El estrecho mide poco más de 1 km en su parte más angosta, pero la corriente arrastra mucho más lejos. Byron quiso comprobarlo y lo cruzó el 3 de mayo de 1810 en una hora y diez minutos. Se preguntó cuánta fuerza le quedaría a Leandro para el amor."
+      },
+      "today": {
+        "en": "Every year on 30 August hundreds of swimmers cross the strait at Çanakkale while shipping is stopped. Christopher Marlowe's poem came out in 1598. The so-called Leander's Tower in Istanbul has nothing to do with him: it stands in another strait, the Bosphorus.",
+        "es": "Cada 30 de agosto cientos de nadadores cruzan el estrecho en Çanakkale mientras se detiene el paso de barcos. El poema de Christopher Marlowe salió en 1598. La llamada Torre de Leandro, en Estambul, no tiene que ver con él: está en otro estrecho, el Bósforo."
+      },
+      "wiki": { "en": "Hero and Leander", "es": "Hero y Leandro" },
+      "src": ["Musaeus, Hero and Leander, edited by Thomas Gelzer (1975)", "Ovid, Heroides 18 and 19 (about AD 8)", "Strabo, Geography, book 13.1.22 (about AD 20)"]
+    },
+    {
+      "id": "scylla-and-charybdis",
+      "icon": "🌀",
+      "kind": "monster",
+      "motifs": ["water"],
+      "name": { "en": "Scylla and Charybdis", "es": "Escila y Caribdis", "pt": "Cila e Caríbdis", "fr": "Charybde et Scylla", "de": "Skylla und Charybdis" },
+      "aka": { "en": ["The Strait of Messina", "Skylla"], "es": ["El estrecho de Mesina", "Skylla"] },
+      "at": [15.713, 38.257],
+      "place": { "en": "Scilla, on the Strait of Messina", "es": "Scilla, en el estrecho de Mesina" },
+      "country": "ITA",
+      "countries": ["ITA", "GRC"],
+      "people": { "en": "Greeks, and Romans after them", "es": "Los griegos, y tras ellos los romanos" },
+      "set": { "en": "On the way home from Troy", "es": "En el regreso de Troya" },
+      "first": -700,
+      "firstIn": { "en": "Homer's Odyssey, book 12, about 700 BC", "es": "La Odisea de Homero, canto 12, hacia 700 a. C." },
+      "story": {
+        "en": "Circe had warned Odysseus: the strait has two sides, and each has its monster. Under the low rock Charybdis sucks down the sea three times a day and throws it up again, and no ship comes out of that. In a cave high in the other cliff lives Scylla, who has six heads on long necks and takes a man with each. Better to lose six than all. He steered close to Scylla and told his crew nothing. While they stared at the whirlpool she snatched six of them, and they called his name as she lifted them up.",
+        "es": "Circe se lo había advertido a Odiseo: el estrecho tiene dos lados, y en cada uno hay un monstruo. Bajo la roca baja, Caribdis se traga el mar tres veces al día y lo vuelve a vomitar, y de allí no sale ningún barco. En una cueva alta del otro acantilado vive Escila, de seis cabezas y cuellos largos, que se lleva un hombre con cada una. Mejor perder seis que a todos. Pasó cerca de Escila sin decir nada a su gente. Mientras miraban el remolino, ella atrapó a seis, que gritaban su nombre al subir por el aire."
+      },
+      "means": {
+        "en": "Some choices have no good side, and whoever commands must still choose and live with it. For sailors to the new Greek towns of Italy and Sicily it was also plain advice about a dangerous passage: hold to the cliff and row.",
+        "es": "Hay decisiones que no tienen lado bueno, y quien manda debe decidir igual y vivir con ello. Para los marinos que iban a las nuevas ciudades griegas de Italia y Sicilia era también un consejo claro sobre un paso peligroso: pegarse al acantilado y remar."
+      },
+      "behind": {
+        "kind": "seen",
+        "sure": "likely",
+        "en": "Homer gives no map, but by the 5th century BC Greeks agreed on the Strait of Messina: Thucydides says that this is Charybdis. The whirlpools there are real. The tides of two seas run against each other through a gap 3 km wide and turn several times a day, which raises eddies and strong upwellings. They can spin a small boat, not swallow a ship. For Scylla there is only her high rock; that she was a giant squid or a reef is guesswork.",
+        "es": "Homero no da ningún mapa, pero en el siglo V a. C. los griegos ya coincidían en el estrecho de Mesina: Tucídides dice que esa es Caribdis. Los remolinos de allí son reales. Las mareas de dos mares chocan en un paso de 3 km de ancho y cambian varias veces al día, lo que levanta torbellinos y fuertes corrientes de abajo arriba. Pueden hacer girar una barca, no tragarse un barco. Para Escila solo hay su alta roca; que fuera un calamar gigante o un arrecife es pura conjetura."
+      },
+      "today": {
+        "en": "\"Between Scylla and Charybdis\" is said of a choice between two evils. The town of Scilla, with a castle on the rock, stands at the north end of the strait, where swordfish are still hunted from boats with a tall lookout mast.",
+        "es": "\"Estar entre Escila y Caribdis\" se dice cuando hay que elegir entre dos males. El pueblo de Scilla, con un castillo sobre la roca, está en el extremo norte del estrecho, donde aún se pesca el pez espada desde barcos con un alto mástil de vigía."
+      },
+      "wiki": { "en": "Scylla", "es": "Escila" },
+      "src": ["Homer, Odyssey, book 12 (about 700 BC)", "Thucydides, History of the Peloponnesian War, book 4.24 (about 400 BC)", "Werner Alpers and Ettore Salusti, Scylla and Charybdis observed from space, Journal of Geophysical Research 88 (1983)"]
+    }
+  ]
+}
