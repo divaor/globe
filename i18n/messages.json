@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 9665,
+ "count": 9737,
  "messages": [
   {
    "en": " (below sea level)",
@@ -1570,6 +1570,13 @@
    ]
   },
   {
+   "en": "A drowned city or land",
+   "es": "Una ciudad o tierra hundida",
+   "where": [
+    "src/layers/legends-data.ts:70"
+   ]
+  },
+  {
    "en": "A dwarf planet in the Kuiper Belt. Its bright \"heart\" holds Sputnik Planitia, a vast plain of nitrogen ice that slowly churns.",
    "es": "Un planeta enano del cinturón de Kuiper. Su «corazón» brillante guarda Sputnik Planitia, una inmensa llanura de hielo de nitrógeno que se remueve despacio.",
    "where": [
@@ -1831,6 +1838,13 @@
    ]
   },
   {
+   "en": "A great flood",
+   "es": "Un gran diluvio",
+   "where": [
+    "src/layers/legends-data.ts:47"
+   ]
+  },
+  {
    "en": "A grey-green glow with shape: lanes, brighter knots and dark gaps. A UHC filter shows more.",
    "es": "Un brillo gris verdoso con forma: franjas, nudos más brillantes y huecos oscuros. Un filtro UHC muestra más.",
    "where": [
@@ -1992,6 +2006,13 @@
    ]
   },
   {
+   "en": "A journey to the land of the dead",
+   "es": "Un viaje al país de los muertos",
+   "where": [
+    "src/layers/legends-data.ts:58"
+   ]
+  },
+  {
    "en": "A kind of life, where its fossils were found",
    "es": "Una forma de vida, donde se hallaron sus fósiles",
    "where": [
@@ -2031,6 +2052,13 @@
    "es": "Un legado de 20 civilizaciones distintas",
    "where": [
     "src/learn/progress.ts:142"
+   ]
+  },
+  {
+   "en": "A life for a wall, a town or a harvest",
+   "es": "Una vida por un muro, un pueblo o una cosecha",
+   "where": [
+    "src/layers/legends-data.ts:69"
    ]
   },
   {
@@ -2675,6 +2703,13 @@
    ]
   },
   {
+   "en": "A real place",
+   "es": "Un lugar real",
+   "where": [
+    "src/layers/legends-data.ts:33"
+   ]
+  },
+  {
    "en": "A relief in King Nyuserre’s sun temple shows the oldest known beekeeping: workers blowing smoke into stacked clay hives and sealing honey into jars.",
    "es": "Un relieve del templo solar del rey Niuserra muestra la apicultura más antigua que se conoce: trabajadores que echan humo en colmenas de barro apiladas y guardan la miel en jarras.",
    "where": [
@@ -2791,6 +2826,13 @@
    "es": "Un saco para el Gran Almacén",
    "where": [
     "src/city3d/ostia-life-texts.ts:13"
+   ]
+  },
+  {
+   "en": "A sacred story of {0}",
+   "es": "Una historia sagrada: {0}",
+   "where": [
+    "src/layers/packs/legends.ts:95"
    ]
   },
   {
@@ -3402,6 +3444,13 @@
    "es": "Un trabajador",
    "where": [
     "src/city3d/folk-cards.ts:23"
+   ]
+  },
+  {
+   "en": "A world made from a body",
+   "es": "Un mundo hecho de un cuerpo",
+   "where": [
+    "src/layers/legends-data.ts:49"
    ]
   },
   {
@@ -5303,6 +5352,13 @@
    ]
   },
   {
+   "en": "Already written down",
+   "es": "Ya estaba escrita",
+   "where": [
+    "src/layers/packs/legends.ts:75"
+   ]
+  },
+  {
    "en": "Also spoken in: {0}",
    "es": "También se habla en: {0}",
    "where": [
@@ -5504,6 +5560,13 @@
    ]
   },
   {
+   "en": "An animal ancestor",
+   "es": "Un antepasado animal",
+   "where": [
+    "src/layers/legends-data.ts:51"
+   ]
+  },
+  {
    "en": "An animal of the sea: does it live in the sunlit zone, the twilight, the midnight zone, the abyss or the trenches?",
    "es": "Un animal del mar: ¿vive en la zona iluminada, la penumbra, la zona de medianoche, el abismo o las fosas?",
    "where": [
@@ -5578,6 +5641,13 @@
    "es": "Un gigante helado envuelto en nubes de un azul verdoso, inclinado de costado.",
    "where": [
     "src/space/worlds.ts:155"
+   ]
+  },
+  {
+   "en": "An idea, not an event",
+   "es": "Una idea, no un hecho",
+   "where": [
+    "src/layers/legends-data.ts:35"
    ]
   },
   {
@@ -6970,6 +7040,13 @@
    "es": "¡En casa en todas partes! 🏡",
    "where": [
     "src/learn/learn.ts:2397"
+   ]
+  },
+  {
+   "en": "At home in",
+   "es": "Es propia de",
+   "where": [
+    "src/layers/packs/legends.ts:76"
    ]
   },
   {
@@ -9516,6 +9593,13 @@
    "es": "Broad Street, Londres, 1854",
    "where": [
     "src/learn/tours.ts:646"
+   ]
+  },
+  {
+   "en": "Broken ring: told aloud, not yet written down ({0})",
+   "es": "Anillo cortado: se contaban, todavía sin escribir ({0})",
+   "where": [
+    "src/layers/packs/legends.ts:162"
    ]
   },
   {
@@ -14867,6 +14951,13 @@
    ]
   },
   {
+   "en": "Dragons and great serpents",
+   "es": "Dragones y grandes serpientes",
+   "where": [
+    "src/layers/legends-data.ts:60"
+   ]
+  },
+  {
    "en": "Drain the oceans",
    "es": "Vaciar los océanos",
    "where": [
@@ -15226,6 +15317,13 @@
    "es": "Cada casilla se llena con la parte de ese elemento del sistema solar que hizo cada proceso, según Jennifer A. Johnson (2019). Toca un elemento.",
    "where": [
     "src/sky/elements.ts:158"
+   ]
+  },
+  {
+   "en": "Each where it is set or was told, ringed in the colour of what lies behind it. Tap one for the story and what it meant.",
+   "es": "Cada una donde ocurre o donde se contaba, con el anillo del color de lo que hay detrás. Toca una para leer la historia y qué significaba.",
+   "where": [
+    "src/layers/packs/legends.ts:169"
    ]
   },
   {
@@ -17744,6 +17842,13 @@
    ]
   },
   {
+   "en": "Fire or light stolen",
+   "es": "El fuego o la luz robados",
+   "where": [
+    "src/layers/legends-data.ts:53"
+   ]
+  },
+  {
    "en": "First",
    "es": "Primero",
    "where": [
@@ -18076,6 +18181,13 @@
    "es": "Pastizales y sabanas inundables",
    "where": [
     "src/green/data.ts:154"
+   ]
+  },
+  {
+   "en": "Floods and the end of the world",
+   "es": "Diluvios y el fin del mundo",
+   "where": [
+    "src/layers/legends-data.ts:18"
    ]
   },
   {
@@ -19878,6 +19990,13 @@
    ]
   },
   {
+   "en": "Ghosts and spirits",
+   "es": "Fantasmas y espíritus",
+   "where": [
+    "src/layers/legends-data.ts:24"
+   ]
+  },
+  {
    "en": "Giant logs turned to coloured quartz, 225 million years old.",
    "es": "Troncos gigantes convertidos en cuarzo de colores, de 225 millones de años.",
    "where": [
@@ -19889,6 +20008,13 @@
    "es": "Gran cuenca anillada",
    "where": [
     "src/space/worlds.ts:232"
+   ]
+  },
+  {
+   "en": "Giants",
+   "es": "Gigantes",
+   "where": [
+    "src/layers/legends-data.ts:62"
    ]
   },
   {
@@ -21492,6 +21618,13 @@
    ]
   },
   {
+   "en": "Heroes and quests",
+   "es": "Héroes y hazañas",
+   "where": [
+    "src/layers/legends-data.ts:19"
+   ]
+  },
+  {
    "en": "Hertfordshire, 1813",
    "es": "Hertfordshire, 1813",
    "where": [
@@ -22166,6 +22299,13 @@
    ]
   },
   {
+   "en": "How a people or a city began",
+   "es": "Cómo nació un pueblo o una ciudad",
+   "where": [
+    "src/layers/legends-data.ts:23"
+   ]
+  },
+  {
    "en": "How bright the night sky is overhead, from a city’s centre to a truly dark sky: where to go to see the stars.",
    "es": "Qué tan brillante es el cielo nocturno sobre tu cabeza, del centro de una ciudad a un cielo muy oscuro: adónde ir para ver las estrellas.",
    "where": [
@@ -22440,6 +22580,13 @@
    ]
   },
   {
+   "en": "How old is it?",
+   "es": "¿Qué tan antigua es?",
+   "where": [
+    "src/layers/packs/legends.ts:83"
+   ]
+  },
+  {
    "en": "How people build their homes, everywhere: gers, stilt houses, mud towers, igloos, cave homes, longhouses and today’s blocks and suburbs. What each is made of, who builds it, how it is lived in, and the cold, heat, floods or earthquakes it answers.",
    "es": "Cómo construye la gente sus casas en todas partes: gers, palafitos, torres de barro, iglús, casas cueva, casas comunales y los edificios y suburbios de hoy. De qué está hecha cada una, quién la construye, cómo se vive en ella y a qué frío, calor, inundación o terremoto responde.",
    "where": [
@@ -22526,6 +22673,13 @@
     "src/seasons/panel.ts:47",
     "src/seasons/panel.ts:51",
     "src/seasons/panel.ts:64"
+   ]
+  },
+  {
+   "en": "How the world and people began",
+   "es": "Cómo empezaron el mundo y la gente",
+   "where": [
+    "src/layers/legends-data.ts:16"
    ]
   },
   {
@@ -26760,6 +26914,13 @@
    ]
   },
   {
+   "en": "Lands of gold and plenty",
+   "es": "Tierras de oro y abundancia",
+   "where": [
+    "src/layers/legends-data.ts:71"
+   ]
+  },
+  {
    "en": "Lands of other humans",
    "es": "Tierras de otros humanos",
    "where": [
@@ -28539,6 +28700,13 @@
    ]
   },
   {
+   "en": "Lost cities and lands",
+   "es": "Ciudades y tierras perdidas",
+   "where": [
+    "src/layers/legends-data.ts:22"
+   ]
+  },
+  {
    "en": "Lost, not yet found",
    "es": "Perdida, aún sin encontrar",
    "where": [
@@ -28574,10 +28742,24 @@
    ]
   },
   {
+   "en": "Love and loss",
+   "es": "Amor y pérdida",
+   "where": [
+    "src/layers/legends-data.ts:25"
+   ]
+  },
+  {
    "en": "Love and marriage",
    "es": "Amor y matrimonio",
    "where": [
     "src/customs/subjects.ts:16"
+   ]
+  },
+  {
+   "en": "Lovers kept apart",
+   "es": "Amantes separados",
+   "where": [
+    "src/layers/legends-data.ts:67"
    ]
   },
   {
@@ -28881,6 +29063,13 @@
    "es": "Hechas o halladas aquí",
    "where": [
     "src/layers/packs/artmap.ts:158"
+   ]
+  },
+  {
+   "en": "Made up by somebody we know of",
+   "es": "Inventado por alguien que conocemos",
+   "where": [
+    "src/layers/legends-data.ts:36"
    ]
   },
   {
@@ -30721,6 +30910,13 @@
    ]
   },
   {
+   "en": "Monsters and strange beasts",
+   "es": "Monstruos y bestias extrañas",
+   "where": [
+    "src/layers/legends-data.ts:20"
+   ]
+  },
+  {
    "en": "Montane grasslands and shrublands",
    "es": "Pastizales y matorrales de montaña",
    "where": [
@@ -31564,6 +31760,13 @@
    "es": "Religiones de misterios: Isis, Mitra, Eleusis",
    "where": [
     "src/religions/names.ts:98"
+   ]
+  },
+  {
+   "en": "Myths and legends",
+   "es": "Mitos y leyendas",
+   "where": [
+    "src/layers/packs/legends.ts:115"
    ]
   },
   {
@@ -33140,6 +33343,13 @@
    ]
   },
   {
+   "en": "No trace of it yet",
+   "es": "Todavía no hay rastro de ella",
+   "where": [
+    "src/layers/packs/legends.ts:75"
+   ]
+  },
+  {
    "en": "No trace of the gardens has been found. Some historians think they were really in Nineveh, built by the Assyrian king Sennacherib.",
    "es": "No se ha encontrado rastro de los jardines. Algunos historiadores creen que estaban en realidad en Nínive y que los construyó el rey asirio Senaquerib.",
    "where": [
@@ -33200,6 +33410,13 @@
    "es": "Nadie sabía cubrir un espacio de más de 40 metros. Brunelleschi levantó la cúpula como dos cáscaras, con ladrillos en espiga y sin cimbra de madera que la sostuviera.",
    "where": [
     "src/learn/tours.ts:366"
+   ]
+  },
+  {
+   "en": "Nobody knows",
+   "es": "Nadie lo sabe",
+   "where": [
+    "src/layers/legends-data.ts:37"
    ]
   },
   {
@@ -34560,6 +34777,13 @@
    ]
   },
   {
+   "en": "Oldest record",
+   "es": "Registro más antiguo",
+   "where": [
+    "src/layers/packs/legends.ts:72"
+   ]
+  },
+  {
    "en": "Olduvai Gorge, Tanzania",
    "es": "Garganta de Olduvai, Tanzania",
    "where": [
@@ -35256,6 +35480,13 @@
    "es": "Una sola casa que ocupa una manzana entera: unos 3 000 metros cuadrados. En la acera, ante la puerta, hay un saludo: HAVE. Un pequeño fauno de bronce bailaba aquí, en el atrio, y más adentro había una imagen de Alejandro Magno en plena batalla, hecha con más de un millón de piedrecitas. Los dos están hoy en el museo de Nápoles.",
    "where": [
     "src/city3d/tour-texts.ts:34"
+   ]
+  },
+  {
+   "en": "One idea, many peoples",
+   "es": "Una idea, muchos pueblos",
+   "where": [
+    "src/layers/packs/legends.ts:123"
    ]
   },
   {
@@ -36508,6 +36739,13 @@
    ]
   },
   {
+   "en": "Paler ring: the link is debated ({0})",
+   "es": "Anillo más pálido: el vínculo está en discusión ({0})",
+   "where": [
+    "src/layers/packs/legends.ts:165"
+   ]
+  },
+  {
    "en": "Palladium",
    "es": "Paladio",
    "where": [
@@ -37000,6 +37238,13 @@
    "es": "La gente que vivía entonces dentro de las fronteras de cada país de hoy. Antes de 1800 son estimaciones de un modelo (HYDE), no censos.",
    "where": [
     "src/then/population.ts:32"
+   ]
+  },
+  {
+   "en": "People made of clay, maize or wood",
+   "es": "Gente hecha de barro, maíz o madera",
+   "where": [
+    "src/layers/legends-data.ts:50"
    ]
   },
   {
@@ -43862,6 +44107,13 @@
    ]
   },
   {
+   "en": "Somebody who lived",
+   "es": "Alguien que vivió",
+   "where": [
+    "src/layers/legends-data.ts:32"
+   ]
+  },
+  {
    "en": "Someone will buy the ash",
    "es": "Alguien comprará la ceniza",
    "where": [
@@ -43901,6 +44153,20 @@
    "es": "Algo nuevo cada día",
    "where": [
     "src/ui/welcome.ts:65"
+   ]
+  },
+  {
+   "en": "Something people saw",
+   "es": "Algo que la gente vio",
+   "where": [
+    "src/layers/legends-data.ts:34"
+   ]
+  },
+  {
+   "en": "Something that happened",
+   "es": "Algo que pasó",
+   "where": [
+    "src/layers/legends-data.ts:31"
    ]
   },
   {
@@ -44003,6 +44269,13 @@
    "es": "Fuentes: Our World in Data (HYDE, Gapminder, ONU), núcleos de hielo y Mauna Loa de la NOAA, HadCRUT5, Kaufman et al. 2020, Spratt y Lisiecki 2016.",
    "where": [
     "src/then/machine.ts:939"
+   ]
+  },
+  {
+   "en": "Sources: {0}",
+   "es": "Fuentes: {0}",
+   "where": [
+    "src/layers/packs/legends.ts:91"
    ]
   },
   {
@@ -44319,6 +44592,13 @@
    "es": "Galaxia espiral",
    "where": [
     "src/sky/scope-data.ts:104"
+   ]
+  },
+  {
+   "en": "Spirits of the water",
+   "es": "Espíritus del agua",
+   "where": [
+    "src/layers/legends-data.ts:65"
    ]
   },
   {
@@ -45009,6 +45289,13 @@
    "es": "Historias de tus complementos: {0}",
    "where": [
     "src/addons/stories.ts:342"
+   ]
+  },
+  {
+   "en": "Stories of the stars",
+   "es": "Historias de las estrellas",
+   "where": [
+    "src/layers/legends-data.ts:55"
    ]
   },
   {
@@ -48704,6 +48991,13 @@
    ]
   },
   {
+   "en": "The Sun lost, found or caught",
+   "es": "El Sol perdido, hallado o atrapado",
+   "where": [
+    "src/layers/legends-data.ts:54"
+   ]
+  },
+  {
    "en": "The Sun will form here",
    "es": "Aquí se formará el Sol",
    "where": [
@@ -49969,6 +50263,13 @@
    ]
   },
   {
+   "en": "The end of the world",
+   "es": "El fin del mundo",
+   "where": [
+    "src/layers/legends-data.ts:48"
+   ]
+  },
+  {
    "en": "The equinoxes: day and night alike",
    "es": "Los equinoccios: día y noche iguales",
    "where": [
@@ -50846,6 +51147,13 @@
    ]
   },
   {
+   "en": "The hero who kills the monster",
+   "es": "El héroe que mata al monstruo",
+   "where": [
+    "src/layers/legends-data.ts:61"
+   ]
+  },
+  {
    "en": "The highest bird ever recorded: one hit an airliner at 11,300 m over Côte d’Ivoire in 1973.",
    "es": "El ave más alta registrada: una chocó con un avión a 11 300 m sobre Costa de Marfil en 1973.",
    "where": [
@@ -50984,6 +51292,13 @@
    "es": "El Mundial de la dictadura, 1978",
    "where": [
     "src/learn/tours.ts:334"
+   ]
+  },
+  {
+   "en": "The king who will return",
+   "es": "El rey que volverá",
+   "where": [
+    "src/layers/legends-data.ts:72"
    ]
   },
   {
@@ -51847,6 +52162,13 @@
    ]
   },
   {
+   "en": "The one who makes thunder",
+   "es": "Quien hace el trueno",
+   "where": [
+    "src/layers/legends-data.ts:56"
+   ]
+  },
+  {
    "en": "The only moon with a thick atmosphere, and the only other world with seas on its surface: of liquid methane. Kraken Mare is the largest.",
    "es": "La única luna con una atmósfera espesa y el único otro mundo con mares en la superficie: de metano líquido. Kraken Mare es el mayor.",
    "where": [
@@ -52312,6 +52634,13 @@
    "es": "La misma cuadrícula: no cambia con el tiempo",
    "where": [
     "src/layers/packs/coords.ts:117"
+   ]
+  },
+  {
+   "en": "The same idea elsewhere",
+   "es": "La misma idea en otros lugares",
+   "where": [
+    "src/layers/packs/legends.ts:85"
    ]
   },
   {
@@ -52786,6 +53115,13 @@
    ]
   },
   {
+   "en": "The stories known by then: whole rings are already written down, broken ones only told aloud",
+   "es": "Las historias conocidas hasta entonces: las de anillo entero ya estaban escritas; las de anillo cortado solo se contaban",
+   "where": [
+    "src/layers/packs/legends.ts:119"
+   ]
+  },
+  {
    "en": "The stories need a connection the first time.",
    "es": "Las historias necesitan conexión la primera vez.",
    "where": [
@@ -52793,10 +53129,24 @@
    ]
   },
   {
+   "en": "The stories people tell about how the world began, great floods, heroes, monsters, tricksters and lost cities. Where each is from, since when it is known, what it meant and what really lies behind it: an earthquake, somebody who lived, or a good invention. Pick one idea, such as stolen fire, to see all the peoples who tell it, or go back in time to see which were already written down.",
+   "es": "Las historias que cuenta la gente sobre cómo empezó el mundo, grandes diluvios, héroes, monstruos, embaucadores y ciudades perdidas. De dónde es cada una, desde cuándo se conoce, qué significaba y qué hay de verdad detrás: un terremoto, alguien que vivió o un buen invento. Elige una idea, como el fuego robado, para ver todos los pueblos que la cuentan, o retrocede en el tiempo para ver cuáles ya estaban escritas.",
+   "where": [
+    "src/layers/packs/legends.ts:116"
+   ]
+  },
+  {
    "en": "The stories tell nothing of this day yet.",
    "es": "Las historias aún no cuentan nada de este día.",
    "where": [
     "src/learn/learn.ts:3225"
+   ]
+  },
+  {
+   "en": "The story",
+   "es": "La historia",
+   "where": [
+    "src/layers/packs/legends.ts:79"
    ]
   },
   {
@@ -53101,6 +53451,13 @@
    ]
   },
   {
+   "en": "The trickster",
+   "es": "El embaucador",
+   "where": [
+    "src/layers/legends-data.ts:59"
+   ]
+  },
+  {
    "en": "The tropopause, about {0} up at this latitude: 17 km over the Equator, 9 km over the poles.",
    "es": "La tropopausa, a unos {0} a esta latitud: 17 km sobre el ecuador, 9 km sobre los polos.",
    "where": [
@@ -53334,6 +53691,13 @@
    ]
   },
   {
+   "en": "The wild man of the woods",
+   "es": "El hombre salvaje del bosque",
+   "where": [
+    "src/layers/legends-data.ts:63"
+   ]
+  },
+  {
    "en": "The wind",
    "es": "El viento",
    "where": [
@@ -53360,6 +53724,13 @@
    "es": "La mujer que alquila los cuartos",
    "where": [
     "src/city3d/tenant-cards.ts:28"
+   ]
+  },
+  {
+   "en": "The woman who weeps",
+   "es": "La mujer que llora",
+   "where": [
+    "src/layers/legends-data.ts:66"
    ]
   },
   {
@@ -53627,7 +53998,8 @@
    "en": "Theme",
    "es": "Tema",
    "where": [
-    "src/app/i18n.ts:48"
+    "src/app/i18n.ts:48",
+    "src/layers/packs/legends.ts:121"
    ]
   },
   {
@@ -54439,6 +54811,13 @@
    ]
   },
   {
+   "en": "Those who change shape",
+   "es": "Los que cambian de forma",
+   "where": [
+    "src/layers/legends-data.ts:64"
+   ]
+  },
+  {
    "en": "Those who owe him something, or hope to, come to greet him. He wants to be aedile, one of the two men who look after the streets, the markets and the public buildings. For that he must be a citizen, born free, and at least 25.",
    "es": "Los que le deben algo, o esperan deberle, vienen a saludarlo. Quiere ser edil, uno de los dos hombres que cuidan de las calles, los mercados y los edificios públicos. Para eso hay que ser ciudadano, nacido libre y tener al menos 25 años.",
    "where": [
@@ -55016,6 +55395,13 @@
    ]
   },
   {
+   "en": "To those who believe it",
+   "es": "Para quienes creen en ella",
+   "where": [
+    "src/layers/packs/legends.ts:81"
+   ]
+  },
+  {
    "en": "To tie up animals",
    "es": "Para atar a los animales",
    "where": [
@@ -55234,6 +55620,13 @@
    "es": "El salón de las crecidas de Tokio",
    "where": [
     "src/learn/tours.ts:754"
+   ]
+  },
+  {
+   "en": "Told aloud, not yet written down",
+   "es": "Se contaba de viva voz, todavía sin escribir",
+   "where": [
+    "src/layers/packs/legends.ts:75"
    ]
   },
   {
@@ -55615,6 +56008,13 @@
    "es": "Triásico",
    "where": [
     "src/geology/data.ts:186"
+   ]
+  },
+  {
+   "en": "Tricksters",
+   "es": "Embaucadores",
+   "where": [
+    "src/layers/legends-data.ts:21"
    ]
   },
   {
@@ -56011,6 +56411,13 @@
    ]
   },
   {
+   "en": "Turned to stone",
+   "es": "Convertidos en piedra",
+   "where": [
+    "src/layers/legends-data.ts:68"
+   ]
+  },
+  {
    "en": "Turned upside down, as your {0} shows it.",
    "es": "Girada de cabeza, como la muestra tu {0}.",
    "where": [
@@ -56095,6 +56502,13 @@
    "es": "Crepúsculo: solo se ve si es brillante",
    "where": [
     "src/layers/packs/air.ts:273"
+   ]
+  },
+  {
+   "en": "Twins",
+   "es": "Gemelos",
+   "where": [
+    "src/layers/legends-data.ts:52"
    ]
   },
   {
@@ -58209,6 +58623,13 @@
    ]
   },
   {
+   "en": "What historians know",
+   "es": "Lo que saben los historiadores",
+   "where": [
+    "src/layers/packs/legends.ts:82"
+   ]
+  },
+  {
    "en": "What historians say",
    "es": "Lo que dicen los historiadores",
    "where": [
@@ -58311,6 +58732,13 @@
    ]
   },
   {
+   "en": "What it meant",
+   "es": "Qué significaba",
+   "where": [
+    "src/layers/packs/legends.ts:80"
+   ]
+  },
+  {
    "en": "What it teaches",
    "es": "Qué enseña",
    "where": [
@@ -58366,6 +58794,14 @@
    "es": "¿Qué lleva al altar en el suelo de un santuario de Mitra?",
    "where": [
     "src/city3d/ostia-quiz.ts:53"
+   ]
+  },
+  {
+   "en": "What lies behind it",
+   "es": "Qué hay detrás",
+   "where": [
+    "src/layers/packs/legends.ts:73",
+    "src/layers/packs/legends.ts:122"
    ]
   },
   {
@@ -58455,6 +58891,13 @@
    "es": "¿Qué tira del carro de Neptuno en el gran mosaico de sus termas?",
    "where": [
     "src/city3d/ostia-quiz.ts:50"
+   ]
+  },
+  {
+   "en": "What really happened?",
+   "es": "¿Qué pasó de verdad?",
+   "where": [
+    "src/layers/packs/legends.ts:82"
    ]
   },
   {
@@ -58768,6 +59211,13 @@
    "es": "Cuándo florece: {0}",
    "where": [
     "src/green/finder.ts:187"
+   ]
+  },
+  {
+   "en": "When it happens",
+   "es": "Cuándo ocurre",
+   "where": [
+    "src/layers/packs/legends.ts:71"
    ]
   },
   {
@@ -60964,6 +61414,13 @@
    ]
   },
   {
+   "en": "Who tells it",
+   "es": "Quién la cuenta",
+   "where": [
+    "src/layers/packs/legends.ts:70"
+   ]
+  },
+  {
    "en": "Who turned the millstones in the bakeries?",
    "es": "¿Quién hacía girar las piedras de moler en las panaderías?",
    "where": [
@@ -61164,6 +61621,13 @@
    ]
   },
   {
+   "en": "Why people die",
+   "es": "Por qué morimos",
+   "where": [
+    "src/layers/legends-data.ts:57"
+   ]
+  },
+  {
    "en": "Why the sky is blue",
    "es": "Por qué el cielo es azul",
    "where": [
@@ -61175,6 +61639,13 @@
    "es": "Por qué los trópicos casi no cambian",
    "where": [
     "src/seasons/steps.ts:64"
+   ]
+  },
+  {
+   "en": "Why the world is as it is",
+   "es": "Por qué el mundo es como es",
+   "where": [
+    "src/layers/legends-data.ts:17"
    ]
   },
   {
@@ -63663,6 +64134,13 @@
    ]
   },
   {
+   "en": "certain",
+   "es": "seguro",
+   "where": [
+    "src/layers/legends-data.ts:41"
+   ]
+  },
+  {
    "en": "chain of craters",
    "es": "cadena de cráteres",
    "where": [
@@ -63877,6 +64355,13 @@
    "es": "muertos hasta ahora",
    "where": [
     "src/app/i18n.ts:213"
+   ]
+  },
+  {
+   "en": "debated",
+   "es": "en discusión",
+   "where": [
+    "src/layers/legends-data.ts:43"
    ]
   },
   {
@@ -64767,6 +65252,13 @@
    ]
   },
   {
+   "en": "legends",
+   "es": "leyendas",
+   "where": [
+    "src/layers/packs/legends.ts:178"
+   ]
+  },
+  {
    "en": "less",
    "es": "menos",
    "where": [
@@ -64787,6 +65279,13 @@
     "src/sky/galaxy.ts:38",
     "src/sky/sky.ts:909",
     "src/sky/sky.ts:928"
+   ]
+  },
+  {
+   "en": "likely",
+   "es": "probable",
+   "where": [
+    "src/layers/legends-data.ts:42"
    ]
   },
   {
@@ -66512,7 +67011,15 @@
    "es": "{0, plural, one {# historia} other {# historias}}",
    "where": [
     "src/addons/panel.ts:22",
-    "src/addons/stories.ts:282"
+    "src/addons/stories.ts:282",
+    "src/layers/packs/legends.ts:168"
+   ]
+  },
+  {
+   "en": "{0, plural, one {# story} other {# stories}} known by {1}",
+   "es": "{0, plural, one {# historia conocida} other {# historias conocidas}} hasta {1}",
+   "where": [
+    "src/layers/packs/legends.ts:168"
    ]
   },
   {
@@ -66733,6 +67240,7 @@
    "es": "{0} y {1} más",
    "where": [
     "src/green/cards.ts:70",
+    "src/layers/packs/legends.ts:205",
     "src/layers/packs/regional.ts:165",
     "src/search/past.ts:63",
     "src/wild/cards.ts:64"

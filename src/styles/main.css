@@ -702,6 +702,12 @@ html.mode-time.mode-story .zoombar { bottom: calc(var(--wb-h, 200px) + 96px + va
 .war-battle .card-note { margin: 6px 0 0; }
 .war-events, .war-sources { padding-left: 18px; margin: 4px 0 10px; line-height: 1.5; font-size: var(--fs-md); }
 .card-note { margin: 8px 2px 0; font-size: var(--fs-sm); line-height: 1.45; color: var(--muted); }
+/* A myth or legend (v0.103.0): the story, what it meant, what lies behind it, each under its own heading. */
+.legend-parts { display: flex; flex-direction: column; gap: 10px; margin: 10px 2px 0; }
+.legend-part h4 { margin: 0 0 2px; font-size: var(--fs-sm); font-weight: 800; }
+.legend-part p { margin: 0; font-size: var(--fs-sm); line-height: 1.5; }
+.legend-part .chip-row { margin-top: 4px; }
+.legend-src { margin: 0; font-size: var(--fs-xs); line-height: 1.4; color: var(--muted); }
 /* A point and its other side (v0.70.0): the point's coordinates in every way of writing them, copied with a tap. */
 .pt-formats { display: flex; flex-direction: column; gap: 2px; margin: 8px 0 2px; }
 .pt-format { display: grid; grid-template-columns: minmax(96px, 0.8fr) 1.4fr auto; gap: 8px; align-items: center; width: 100%; padding: 6px 8px; border: 0; border-radius: var(--r-sm); background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
