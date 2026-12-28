@@ -672,3 +672,13 @@ export function flagEmoji(a2: string | null | undefined): string {
   if (!a2 || a2.length !== 2) return '🏳️';
   return String.fromCodePoint(...[...a2.toUpperCase()].map((c) => 0x1f1e6 + c.charCodeAt(0) - 65));
 }
+
+/** A language's name by its code: ours, or in a language read from files the phone's own for one with no translation of ours. */
+export function langName(code: string, n: { en: string; es: string } | undefined): string {
+  if (!n) return code;
+  const s = tx(n);
+  if (!fileLang()) return s;
+  const cap = (x: string) => x.charAt(0).toLocaleUpperCase(appLocale()) + x.slice(1);
+  if (s !== n.en || code === 'fil') return cap(s);
+  try { return cap(new Intl.DisplayNames([appLocale()], { type: 'language', fallback: 'none' }).of(code) ?? s); } catch { return s; }
+}

@@ -978,6 +978,10 @@ A backup made as Atlas Globe still opens.
 - **Filter stack:** turn on several filters, set opacity and order; each has a legend (tap an entry to highlight
   its countries) and values in the country card. Filters include:
   - Political: time zones with live clocks, alliances (EU, NATO, G20, BRICS…), government, independence…
+  - What countries call themselves: each country by its own name, in its own language and script (Deutschland, Suomi, 日本,
+    مصر), with its names in its other languages or how it is read underneath; cities, seas and regions are put away
+    unless you ask for them. Every country's card has the same line, *Its own name*, with the languages, and the search
+    finds a country by it.
   - People: population, density glow, life expectancy, median age, languages (main / family / branch), writing
     systems (the script of each country's main language, with a letter of each), religion…
   - Climate & weather: Köppen climate zones, temperature, rainfall, sea temperature, animated winds.
@@ -2030,6 +2034,12 @@ domain): 3,168 deposits with their commodities and how they formed. Read live: M
 its unit at a point (CC BY 4.0), and GBIF's fossil specimen map tiles and occurrence counts (each dataset under its own
 CC licence). The famous rocks and fossil sites, the families' texts and the deposit kinds were written for the app
 from geological surveys, museums and papers.
+
+**What countries call themselves** (`scripts/data/ownnames/build-ownnames.mjs` builds
+`public/data/attributes/own-names.json`): 337 names of 240 countries and territories in 136 languages, written by hand from
+the UNGEGN List of Country Names (United Nations, 2017), Unicode CLDR and the factfiles of the UK's Permanent Committee on
+Geographical Names (PCGN, Open Government Licence), with the names that changed since. The format and the order of the names
+are in `scripts/data/ownnames/README.md`.
 
 **Fill the map's clues** (`scripts/data/fill/build-clues.mjs` builds `public/data/fill/clues.json` from the app's own
 data): national animals, flowers or trees, dishes, main exports, languages, highest and lowest points (from the country

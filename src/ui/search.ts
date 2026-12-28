@@ -97,11 +97,11 @@ export class SearchBox {
     if (this.asked || this.provider()) return;
     this.asked = true;
     try {
-      const [a, p, f, w, st] = await Promise.all([import('../search/aliases'), import('../search/places'), import('../search/filters'), import('../search/past'), import('../search/stories')]);
+      const [a, p, f, w, st, o] = await Promise.all([import('../search/aliases'), import('../search/places'), import('../search/filters'), import('../search/past'), import('../search/stories'), import('../layers/packs/ownnames')]);
       const shell = window.atlas!.shell;
       this.aliases = a.findAliases;
       this.filters = (q, s, k) => f.searchFilters(this.app, shell, q, s, k?.filter);
-      await Promise.all([p.loadPlaces(), w.loadPast(), st.loadStories()]);
+      await Promise.all([p.loadPlaces(), w.loadPast(), st.loadStories(), o.loadOwnNames().then(() => a.setOwnNames(o.ownNamesForSearch()), () => {})]);
       this.places = (q, s, mt) => p.searchPlaces(this.app, shell, q, s, mt);
       this.extra.push((q, s) => w.searchPast(this.app, shell, q, s), (q, s) => st.searchStories(this.app, q, s));
       this.refresh();

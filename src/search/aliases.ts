@@ -159,6 +159,7 @@ const FILTERS: Record<string, string> = {
   'fact-renewables_share_elec': 'Renewable energy|Renewables|Solar power|Wind power|Green energy|Energía renovable|Energías renovables|Energía solar|Energía eólica|Energia renovável|Énergies renouvelables|Énergie solaire|Erneuerbare Energien|Solarenergie|Windkraft|Ökostrom', 'fact-energy_per_capita': 'Energy|Energy consumption|Energía|Energia|Énergie|Energie|Energieverbrauch',
   'fact-airports': 'Airport|Aeropuerto|Aéroports|Flughäfen|Flughafen', 'fact-railways_km': 'Trains|Railways|Railroads|Trenes|Ferrocarriles|Vías de tren|Trens|Ferrovias|Chemins de fer|Züge|Eisenbahn', 'fact-space_agency': 'Space agencies|Agencias espaciales|Agences spatiales|Raumfahrtagenturen', 'fact-space_launch_site': 'Rocket launch|Spaceports|Rocket launch sites|Lanzamiento de cohetes|Cosmódromos|Lançamento de foguetes|Lancement de fusées|Raketenstart|Weltraumbahnhof',
   'fact-height_male_cm': 'Tallest people|Average height|Height|Estatura|Altura promedio|Personas más altas|Altura média|Taille moyenne|Körpergröße|Durchschnittsgröße', 'fact-height_female_cm': 'Average height of women', 'fact-calling_zone': 'Phone codes|Country codes|Dialling codes|Dialing codes|Area codes|Prefijos telefónicos|Códigos telefónicos|Lada internacional|Códigos de país|Indicatifs téléphoniques|Vorwahl|Ländervorwahlen|Telefonvorwahl',
+  'own-names': 'Endonyms|Endonym|Native names|Country names in their own language|Own names|Local names|Endónimos|Nombres nativos|Nombres locales|Nombres de los países en su idioma|Endônimos|Nomes nativos|Nomes locais|Endonymes|Noms locaux|Eigenbezeichnungen|Eigennamen|Endonyme',
   'fact-paper_size': 'A4|Letter size|Tamaño carta|Papierformat|Format du papier', 'fact-driving_side': 'Drive on the left|Drive on the right|Left-hand traffic|Which side of the road|Conducir por la izquierda|Conducir por la derecha|Manejar por la izquierda|Mão inglesa|Conduite à gauche|Linksverkehr|Rechtsverkehr', 'fact-speed_unit': 'Speed limits|Miles per hour|Km/h|mph|Millas por hora',
   'fact-world_cup_titles': 'World Cup|World Cup winners|Football World Cup|Soccer World Cup|Copa del Mundo|Mundial de fútbol|Mundial|Campeones del mundo|Copa do Mundo|Coupe du monde|Weltmeisterschaft|Fußball-WM|Weltmeister', 'fact-womens_world_cup_titles': 'Women’s World Cup|Copa Mundial Femenina|Copa do Mundo Feminina|Coupe du monde féminine|Frauen-WM', 'fact-olympic_medals': 'Olympics|Olympic Games|Olympic medal table|Medals|Olimpiadas|Juegos Olímpicos|Medallero|Olimpíadas|Jogos Olímpicos|Quadro de medalhas|Jeux olympiques|Médailles|Olympische Spiele|Olympia|Medaillenspiegel', 'fact-olympic_golds': 'Gold medals|Medallas de oro|Medalhas de ouro|Médailles d’or|Goldmedaillen',
   'fact-mains_voltage': 'Voltage|Volts|110 or 220|110 volts|220 volts|230 volts|Voltaje|110 o 220|Voltagem|Tension électrique|Netzspannung|Stromspannung',
@@ -167,6 +168,10 @@ const FILTERS: Record<string, string> = {
 export type AliasKind = 'country' | 'city' | 'lang' | 'money' | 'org' | 'name' | 'filter';
 export interface AliasHit { score: number; name: string; how: 'same' | 'old' | 'part' }
 export const ALIASES: Record<AliasKind, Record<string, string>> = { country: COUNTRIES, city: CITIES, lang: LANGUAGES, money: MONEY, org: GROUPS, name: NAMES, filter: FILTERS };
+
+/** What each country calls itself, in its own script and as it is read (v0.102.0, layers/packs/ownnames.ts): given once loaded. */
+let ownNames: Record<string, string[]> = {};
+export function setOwnNames(names: Record<string, string[]>) { ownNames = names; }
 
 /** Another name against what was typed. Short ones (UK, LA, the EU) only whole; none from the middle of a name. */
 export function aliasScore(name: string, q: string, score: (n: string) => number): number {
@@ -194,6 +199,10 @@ export function findAliases(raw: string, score: (n: string) => number = matcher(
         if (s && s > (m.get(target)?.score ?? 0)) m.set(target, { score: s, name, how });
       }
     }
+  }
+  for (const [id, names] of Object.entries(ownNames)) for (const name of names) {
+    const s = aliasScore(name, raw, score);
+    if (s && s > (found.country.get(id)?.score ?? 0)) found.country.set(id, { score: s, name, how: 'same' });
   }
   return found;
 }

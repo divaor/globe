@@ -1106,6 +1106,35 @@
           "url": "https://cldr.unicode.org/"
         },
         {
+          "id": "ungegn-country-names",
+          "name": "UNGEGN List of Country Names",
+          "by": "United Nations Group of Experts on Geographical Names",
+          "what": {
+            "en": "What each country calls itself, in its own languages and scripts, and how it is read.",
+            "es": "Cómo se llama cada país a sí mismo, en sus propios idiomas y escrituras, y cómo se lee.",
+            "pt": "Como cada país chama a si mesmo, em seus próprios idiomas e escritas, e como se lê.",
+            "fr": "Comment chaque pays s’appelle lui-même, dans ses langues et ses écritures, et comment cela se lit.",
+            "de": "Wie jedes Land sich selbst nennt, in seinen eigenen Sprachen und Schriften, und wie man es liest."
+          },
+          "licence": "Cited as a source",
+          "url": "https://unstats.un.org/unsd/geoinfo/ungegn/"
+        },
+        {
+          "id": "pcgn-factfiles",
+          "name": "Toponymic factfiles",
+          "by": "UK Permanent Committee on Geographical Names",
+          "what": {
+            "en": "Names of some countries in their other official languages, such as South Africa and Algeria.",
+            "es": "Los nombres de algunos países en sus otros idiomas oficiales, como Sudáfrica y Argelia.",
+            "pt": "Os nomes de alguns países em seus outros idiomas oficiais, como África do Sul e Argélia.",
+            "fr": "Les noms de certains pays dans leurs autres langues officielles, comme l’Afrique du Sud et l’Algérie.",
+            "de": "Namen einiger Länder in ihren weiteren Amtssprachen, etwa Südafrika und Algerien."
+          },
+          "licence": "OGL v3.0",
+          "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+          "url": "https://www.gov.uk/government/publications/toponymic-factfiles"
+        },
+        {
           "id": "wikisource",
           "name": "Wikisource",
           "by": "Wikisource’s volunteers",

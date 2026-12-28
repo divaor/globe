@@ -82,6 +82,18 @@ const read = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data', f)
     '"u", "ny" and "la p" are nobody\'s short name; "Holland" is not New Holland; "constantin" is on its way to Istanbul');
 }
 
+// What countries call themselves (v0.102.0): every name finds its country, in its own script and as it is read.
+{
+  const { setOwnNames, findAliases: find } = await bundled('src/search/aliases.ts');
+  const D = read('attributes/own-names.json').names, plain = (n) => n.replace(/[\u064b-\u0652]/g, '');
+  setOwnNames(Object.fromEntries(Object.entries(D).map(([id, l]) => [id, l.flatMap(([n, , r]) => [plain(n), ...(r?.split(', ') ?? [])])])));
+  const all = Object.entries(D).flatMap(([id, l]) => l.flatMap(([n, , r]) => [plain(n), ...(r?.split(', ') ?? [])].map((q) => [q, id])));
+  const lost = all.filter(([q, id]) => find(q).country.get(id)?.score !== 100);
+  check(!lost.length && all.length > 400, `${all.length} own names and readings, each finds its country${lost.length ? ': not ' + lost.slice(0, 12).map((x) => x.join(' ')).join(', ') : ''}`);
+  const begun = [['suom', 'FIN'], ['sakart', 'GEO'], ['Hrvat', 'HRV'], ['росс', 'RUS'], ['ประเทศ', 'THA'], ['日本', 'JPN'], ['مصر', 'EGY'], ['Aotea', 'NZL'], ['Shqip', 'ALB']].filter(([q, id]) => !find(q).country.has(id));
+  check(!begun.length, `found from their first letters: suom, sakart, Hrvat, росс, ประเทศ, 日本, مصر, Aotea, Shqip${begun.length ? ' — not ' + begun.map((x) => x.join(' ')).join(', ') : ''}`);
+}
+
 // The stories, their famous subjects and the countries that no longer exist (v0.90.0): each found by all its names.
 {
   const { stories, topics, items } = read('search/stories.json'), past = read('search/past.json').rows;

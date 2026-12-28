@@ -267,3 +267,14 @@ tables next to it (`rl_europe.py`, `rl_asia.py`, `rl_africa.py`, `rl_americas.py
   language: much of Africa, Iran, Turkey, Myanmar and Tanzania. These are the least certain.
 * Codes are ISO 639-3; `nah` (Nahuatl) and `ber` are collective codes. "zho" is shown as
   "Chinese (Mandarin)". Licence: CC BY-SA 4.0 (Wikipedia-derived compilation).
+
+## own-names.json: what each country calls itself (v0.102.0)
+
+Built by `scripts/data/ownnames/build-ownnames.mjs` from `scripts/data/ownnames/names.json`, written by hand from:
+
+- **UNGEGN List of Country Names** (United Nations Group of Experts on Geographical Names, E/CONF.105/13/CRP.13, 2017):
+  the short name each country gives itself, in its official languages and scripts, with its romanised form.
+- **Unicode CLDR** (Unicode License v3): the names in the same languages, to check the list against, and most territories.
+- **Toponymic factfiles of the UK's Permanent Committee on Geographical Names** (PCGN, Open Government Licence v3.0):
+  South Africa, Algeria, Ethiopia, Djibouti and the Pacific.
+- News reports for names that changed after 2017 (eSwatini, Naoero).

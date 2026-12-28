@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 9656,
+ "count": 9665,
  "messages": [
   {
    "en": " (below sea level)",
@@ -703,7 +703,7 @@
    "en": "46 alliances and organisations, from the UN, NATO and the EU to BRICS, OPEC, ASEAN, the African Union, Mercosur and the Commonwealth. Pick one, or compare two.",
    "es": "46 alianzas y organizaciones, de la ONU, la OTAN y la UE a los BRICS, la OPEP, la ASEAN, la Unión Africana, Mercosur y la Commonwealth. Elige una o compara dos.",
    "where": [
-    "src/layers/packs/facts.ts:494"
+    "src/layers/packs/facts.ts:498"
    ]
   },
   {
@@ -5117,7 +5117,7 @@
    "en": "Alliances and organisations",
    "es": "Alianzas y organizaciones",
    "where": [
-    "src/layers/packs/facts.ts:493"
+    "src/layers/packs/facts.ts:497"
    ]
   },
   {
@@ -6907,6 +6907,13 @@
    "es": "En una fecha pasada solo se ven los cráteres de impacto formados hasta entonces y las minas abiertas hasta entonces: las cuevas, los géiseres y las aguas termales no tienen fechas aquí.",
    "where": [
     "src/layers/packs/inside.ts:531"
+   ]
+  },
+  {
+   "en": "At a past date the map keeps the names of that time.",
+   "es": "En una fecha pasada, el mapa conserva los nombres de esa época.",
+   "where": [
+    "src/layers/packs/ownnames.ts:89"
    ]
   },
   {
@@ -9275,7 +9282,7 @@
    "en": "Branch",
    "es": "Rama",
    "where": [
-    "src/layers/packs/facts.ts:114"
+    "src/layers/packs/facts.ts:115"
    ]
   },
   {
@@ -10013,7 +10020,7 @@
    "en": "C (Europlug) fits most E, F, J, K and L sockets too.",
    "es": "El C (europeo) también entra en la mayoría de tomas E, F, J, K y L.",
    "where": [
-    "src/layers/packs/facts.ts:250"
+    "src/layers/packs/facts.ts:251"
    ]
   },
   {
@@ -11290,6 +11297,13 @@
    ]
   },
   {
+   "en": "Cities and seas too",
+   "es": "También ciudades y mares",
+   "where": [
+    "src/layers/packs/ownnames.ts:69"
+   ]
+  },
+  {
    "en": "Cities in {0}",
    "es": "Ciudades en {0}",
    "where": [
@@ -11889,7 +11903,7 @@
    "en": "Colour: the language most people speak at home in each region; stripes: another regional language widely spoken there. Tap a region to see its languages.",
    "es": "Color: la lengua que más se habla en casa en cada región; rayas: otra lengua regional muy hablada. Toca una región para ver sus lenguas.",
    "where": [
-    "src/layers/packs/regional.ts:289"
+    "src/layers/packs/regional.ts:282"
    ]
   },
   {
@@ -11903,7 +11917,7 @@
    "en": "Colours",
    "es": "Colores",
    "where": [
-    "src/layers/packs/facts.ts:426",
+    "src/layers/packs/facts.ts:427",
     "src/mydata/panel.ts:129"
    ]
   },
@@ -12102,7 +12116,7 @@
    "en": "Compare with",
    "es": "Comparar con",
    "where": [
-    "src/layers/packs/facts.ts:168"
+    "src/layers/packs/facts.ts:169"
    ]
   },
   {
@@ -12749,7 +12763,7 @@
     "src/app/i18n.ts:52",
     "src/fill/fill.ts:51",
     "src/layers/packs/heritage.ts:348",
-    "src/layers/packs/regional.ts:175",
+    "src/layers/packs/regional.ts:168",
     "src/master/master.ts:48"
    ]
   },
@@ -15103,10 +15117,17 @@
    ]
   },
   {
+   "en": "Each country by its own name, in its own language and script: Deutschland, Suomi, 日本, مصر. Tap one for all its names and how they’re read.",
+   "es": "Cada país con su propio nombre, en su idioma y su escritura: Deutschland, Suomi, 日本, مصر. Toca uno para ver todos sus nombres y cómo se leen.",
+   "where": [
+    "src/layers/packs/ownnames.ts:57"
+   ]
+  },
+  {
    "en": "Each country striped with its national colours.",
    "es": "Cada país a rayas con sus colores nacionales.",
    "where": [
-    "src/layers/packs/facts.ts:408"
+    "src/layers/packs/facts.ts:409"
    ]
   },
   {
@@ -15768,7 +15789,7 @@
    "en": "Electricity",
    "es": "Electricidad",
    "where": [
-    "src/layers/packs/facts.ts:457"
+    "src/layers/packs/facts.ts:460"
    ]
   },
   {
@@ -16474,7 +16495,7 @@
    "en": "Every combination",
    "es": "Todas las combinaciones",
    "where": [
-    "src/layers/packs/facts.ts:230"
+    "src/layers/packs/facts.ts:231"
    ]
   },
   {
@@ -16537,7 +16558,7 @@
    "en": "Every country painted with its own flag.",
    "es": "Cada país pintado con su propia bandera.",
    "where": [
-    "src/layers/packs/facts.ts:378"
+    "src/layers/packs/facts.ts:379"
    ]
   },
   {
@@ -16972,7 +16993,7 @@
    "es": "Familia",
    "where": [
     "src/layers/packs/geology.ts:221",
-    "src/layers/packs/regional.ts:179"
+    "src/layers/packs/regional.ts:172"
    ]
   },
   {
@@ -17768,7 +17789,7 @@
    "en": "First language of",
    "es": "Lengua materna de",
    "where": [
-    "src/layers/packs/regional.ts:174"
+    "src/layers/packs/regional.ts:167"
    ]
   },
   {
@@ -18012,7 +18033,7 @@
    "en": "Flags on the map",
    "es": "Banderas en el mapa",
    "where": [
-    "src/layers/packs/facts.ts:377"
+    "src/layers/packs/facts.ts:378"
    ]
   },
   {
@@ -21592,7 +21613,7 @@
    "es": "Punto más alto",
    "where": [
     "src/fill/fill.ts:93",
-    "src/layers/packs/facts.ts:451",
+    "src/layers/packs/facts.ts:454",
     "src/tools/tools.ts:192"
    ]
   },
@@ -22346,6 +22367,13 @@
    "es": "Cómo se vivía",
    "where": [
     "src/religions/page.ts:83"
+   ]
+  },
+  {
+   "en": "How it’s read",
+   "es": "Cómo se lee",
+   "where": [
+    "src/layers/packs/ownnames.ts:66"
    ]
   },
   {
@@ -25541,6 +25569,13 @@
    ]
   },
   {
+   "en": "Its other names",
+   "es": "Sus otros nombres",
+   "where": [
+    "src/layers/packs/ownnames.ts:65"
+   ]
+  },
+  {
    "en": "Its outline is from the excavations, as OpenStreetMap maps them; its walls, roofs and columns are drawn in simple forms.",
    "es": "Su contorno viene de las excavaciones, tal como las recoge OpenStreetMap; sus muros, tejados y columnas están dibujados en formas simples.",
    "where": [
@@ -25574,6 +25609,13 @@
    "es": "Su contorno viene de las excavaciones. Lo que hay en el mostrador y ante la puerta es imaginado.",
    "where": [
     "src/city3d/sure.ts:23"
+   ]
+  },
+  {
+   "en": "Its own name",
+   "es": "Su propio nombre",
+   "where": [
+    "src/layers/packs/ownnames.ts:35"
    ]
   },
   {
@@ -26736,9 +26778,9 @@
    "es": "Idioma",
    "where": [
     "src/app/i18n.ts:47",
-    "src/layers/packs/facts.ts:120",
-    "src/layers/packs/regional.ts:334",
-    "src/layers/packs/regional.ts:337",
+    "src/layers/packs/facts.ts:121",
+    "src/layers/packs/regional.ts:327",
+    "src/layers/packs/regional.ts:330",
     "src/ui/welcome.ts:37"
    ]
   },
@@ -26753,7 +26795,7 @@
    "en": "Language family",
    "es": "Familia lingüística",
    "where": [
-    "src/layers/packs/facts.ts:113"
+    "src/layers/packs/facts.ts:114"
    ]
   },
   {
@@ -26767,7 +26809,7 @@
    "en": "Language of each region",
    "es": "Lengua de cada región",
    "where": [
-    "src/layers/packs/regional.ts:288"
+    "src/layers/packs/regional.ts:281"
    ]
   },
   {
@@ -26777,7 +26819,7 @@
     "src/app/i18n.ts:89",
     "src/fill/fill.ts:57",
     "src/guide/guide.ts:608",
-    "src/layers/packs/facts.ts:107",
+    "src/layers/packs/facts.ts:108",
     "src/layers/packs/lifepast.ts:198"
    ]
   },
@@ -26785,14 +26827,14 @@
    "en": "Languages (most spoken first)",
    "es": "Lenguas (la más hablada primero)",
    "where": [
-    "src/layers/packs/regional.ts:299"
+    "src/layers/packs/regional.ts:292"
    ]
   },
   {
    "en": "Languages by region, not by country: Catalan, Basque, Cantonese, Maya, Quechua, Kurdish, Tamil, Javanese and many more, where they are spoken.",
    "es": "Lenguas por región, no por país: catalán, euskera, cantonés, maya, quechua, kurdo, tamil, javanés y muchas más, donde se hablan.",
    "where": [
-    "src/layers/packs/regional.ts:195"
+    "src/layers/packs/regional.ts:188"
    ]
   },
   {
@@ -29001,15 +29043,15 @@
    "en": "Main language",
    "es": "Lengua principal",
    "where": [
-    "src/layers/packs/facts.ts:112",
-    "src/layers/packs/regional.ts:304"
+    "src/layers/packs/facts.ts:113",
+    "src/layers/packs/regional.ts:297"
    ]
   },
   {
    "en": "Main language, language families and branches of every country.",
    "es": "Lengua principal, familias y ramas lingüísticas de cada país.",
    "where": [
-    "src/layers/packs/facts.ts:108"
+    "src/layers/packs/facts.ts:109"
    ]
   },
   {
@@ -30028,7 +30070,7 @@
    "en": "Member of",
    "es": "Miembro de",
    "where": [
-    "src/layers/packs/facts.ts:495"
+    "src/layers/packs/facts.ts:499"
    ]
   },
   {
@@ -31797,14 +31839,14 @@
    "en": "National animals",
    "es": "Animales nacionales",
    "where": [
-    "src/layers/packs/facts.ts:327"
+    "src/layers/packs/facts.ts:328"
    ]
   },
   {
    "en": "National colours",
    "es": "Colores nacionales",
    "where": [
-    "src/layers/packs/facts.ts:407"
+    "src/layers/packs/facts.ts:408"
    ]
   },
   {
@@ -31894,14 +31936,14 @@
    "en": "Natural resources",
    "es": "Recursos naturales",
    "where": [
-    "src/layers/packs/facts.ts:501"
+    "src/layers/packs/facts.ts:505"
    ]
   },
   {
    "en": "Natural resources: top producers",
    "es": "Recursos naturales: mayores productores",
    "where": [
-    "src/layers/packs/facts.ts:281"
+    "src/layers/packs/facts.ts:282"
    ]
   },
   {
@@ -32689,7 +32731,7 @@
    "es": "No",
    "where": [
     "src/compare/model.ts:101",
-    "src/layers/packs/facts.ts:88"
+    "src/layers/packs/facts.ts:89"
    ]
   },
   {
@@ -33227,8 +33269,8 @@
    "en": "None",
    "es": "Ninguna",
    "where": [
-    "src/layers/packs/facts.ts:202",
-    "src/layers/packs/regional.ts:311"
+    "src/layers/packs/facts.ts:203",
+    "src/layers/packs/regional.ts:304"
    ]
   },
   {
@@ -33964,8 +34006,8 @@
     "src/app/i18n.ts:209",
     "src/guide/export.ts:45",
     "src/guide/export.ts:128",
-    "src/layers/packs/regional.ts:300",
-    "src/layers/packs/regional.ts:313"
+    "src/layers/packs/regional.ts:293",
+    "src/layers/packs/regional.ts:306"
    ]
   },
   {
@@ -34001,7 +34043,8 @@
    "es": "Nada",
    "where": [
     "src/customs/me-layer.ts:53",
-    "src/layers/packs/facts.ts:169"
+    "src/layers/packs/facts.ts:170",
+    "src/layers/packs/ownnames.ts:67"
    ]
   },
   {
@@ -34413,7 +34456,7 @@
    "en": "Official or spoken there, but not the main language",
    "es": "Oficial o hablada allí, pero no la principal",
    "where": [
-    "src/layers/packs/regional.ts:279"
+    "src/layers/packs/regional.ts:272"
    ]
   },
   {
@@ -35764,7 +35807,7 @@
    "en": "Organisation",
    "es": "Organización",
    "where": [
-    "src/layers/packs/facts.ts:495"
+    "src/layers/packs/facts.ts:499"
    ]
   },
   {
@@ -35853,7 +35896,7 @@
    "es": "Otras combinaciones",
    "where": [
     "src/compare/compare.ts:182",
-    "src/layers/packs/facts.ts:245"
+    "src/layers/packs/facts.ts:246"
    ]
   },
   {
@@ -35867,7 +35910,7 @@
    "en": "Other name",
    "es": "Otro nombre",
    "where": [
-    "src/layers/packs/regional.ts:173",
+    "src/layers/packs/regional.ts:166",
     "src/search/places.ts:65",
     "src/search/places.ts:87"
    ]
@@ -37256,7 +37299,7 @@
    "en": "Pick a natural resource and see every country that has it, or compare two.",
    "es": "Elige un recurso natural y mira todos los países que lo tienen, o compara dos.",
    "where": [
-    "src/layers/packs/facts.ts:500"
+    "src/layers/packs/facts.ts:504"
    ]
   },
   {
@@ -38100,7 +38143,7 @@
    "en": "Plug types",
    "es": "Tipos de enchufe",
    "where": [
-    "src/layers/packs/facts.ts:225"
+    "src/layers/packs/facts.ts:226"
    ]
   },
   {
@@ -38108,7 +38151,7 @@
    "es": "Enchufes",
    "where": [
     "src/guide/guide.ts:612",
-    "src/layers/packs/facts.ts:264"
+    "src/layers/packs/facts.ts:265"
    ]
   },
   {
@@ -39387,7 +39430,7 @@
    "es": "Región",
    "where": [
     "src/app/i18n.ts:88",
-    "src/layers/packs/regional.ts:298",
+    "src/layers/packs/regional.ts:291",
     "src/learn/learn.ts:568",
     "src/master/master.ts:1260",
     "src/mydata/mydata.ts:264"
@@ -39414,15 +39457,15 @@
    "en": "Regional languages",
    "es": "Lenguas regionales",
    "where": [
-    "src/layers/packs/regional.ts:194",
-    "src/layers/packs/regional.ts:311"
+    "src/layers/packs/regional.ts:187",
+    "src/layers/packs/regional.ts:304"
    ]
   },
   {
    "en": "Regions",
    "es": "Regiones",
    "where": [
-    "src/layers/packs/regional.ts:177"
+    "src/layers/packs/regional.ts:170"
    ]
   },
   {
@@ -39793,8 +39836,8 @@
    "en": "Resource",
    "es": "Recurso",
    "where": [
-    "src/layers/packs/facts.ts:285",
-    "src/layers/packs/facts.ts:501"
+    "src/layers/packs/facts.ts:286",
+    "src/layers/packs/facts.ts:505"
    ]
   },
   {
@@ -42287,7 +42330,7 @@
    "en": "Share of world production",
    "es": "Parte de la producción mundial",
    "where": [
-    "src/layers/packs/facts.ts:287"
+    "src/layers/packs/facts.ts:288"
    ]
   },
   {
@@ -42675,7 +42718,7 @@
    "en": "Show all languages",
    "es": "Mostrar todas las lenguas",
    "where": [
-    "src/layers/packs/regional.ts:281"
+    "src/layers/packs/regional.ts:274"
    ]
   },
   {
@@ -45106,7 +45149,7 @@
    "en": "Stripes: another language widely spoken there",
    "es": "Rayas: otra lengua muy hablada allí",
    "where": [
-    "src/layers/packs/regional.ts:286"
+    "src/layers/packs/regional.ts:279"
    ]
   },
   {
@@ -51080,7 +51123,7 @@
    "en": "The latest figure of each country, from 2019 on; most are of the year shown.",
    "es": "El dato más reciente de cada país, desde 2019; la mayoría son del año indicado.",
    "where": [
-    "src/layers/packs/facts.ts:16"
+    "src/layers/packs/facts.ts:17"
    ]
   },
   {
@@ -51329,7 +51372,7 @@
    "en": "The main language there",
    "es": "La lengua principal allí",
    "where": [
-    "src/layers/packs/regional.ts:278"
+    "src/layers/packs/regional.ts:271"
    ]
   },
   {
@@ -51589,7 +51632,7 @@
    "en": "The national animal of each country, shown with its emoji.",
    "es": "El animal nacional de cada país, con su emoji.",
    "where": [
-    "src/layers/packs/facts.ts:328"
+    "src/layers/packs/facts.ts:329"
    ]
   },
   {
@@ -55343,7 +55386,7 @@
    "en": "Top producers",
    "es": "Mayores productores",
    "where": [
-    "src/layers/packs/facts.ts:315"
+    "src/layers/packs/facts.ts:316"
    ]
   },
   {
@@ -56439,6 +56482,13 @@
    "es": "Bajo un cielo muy oscuro",
    "where": [
     "src/sky/scope-yoursky.ts:380"
+   ]
+  },
+  {
+   "en": "Under each name",
+   "es": "Debajo de cada nombre",
+   "where": [
+    "src/layers/packs/ownnames.ts:64"
    ]
   },
   {
@@ -58052,6 +58102,13 @@
    ]
   },
   {
+   "en": "What countries call themselves",
+   "es": "Cómo se llaman los países a sí mismos",
+   "where": [
+    "src/layers/packs/ownnames.ts:56"
+   ]
+  },
+  {
    "en": "What did Pliny the Elder write about Pompeii’s wine?",
    "es": "¿Qué escribió Plinio el Viejo sobre el vino de Pompeya?",
    "where": [
@@ -59224,7 +59281,7 @@
    "en": "Where is it found?",
    "es": "¿Dónde se encuentra?",
    "where": [
-    "src/layers/packs/facts.ts:499"
+    "src/layers/packs/facts.ts:503"
    ]
   },
   {
@@ -60573,7 +60630,7 @@
    "en": "Which plugs and sockets each country uses (types A to O): what adapter to pack.",
    "es": "Qué enchufes y tomas usa cada país (tipos A a O): qué adaptador llevar.",
    "where": [
-    "src/layers/packs/facts.ts:226"
+    "src/layers/packs/facts.ts:227"
    ]
   },
   {
@@ -60896,7 +60953,7 @@
    "en": "Who produces the world’s oil, gas, coal, gold, lithium, cobalt, rare earths, diamonds and more.",
    "es": "Quién produce el petróleo, gas, carbón, oro, litio, cobalto, tierras raras, diamantes y más del mundo.",
    "where": [
-    "src/layers/packs/facts.ts:282"
+    "src/layers/packs/facts.ts:283"
    ]
   },
   {
@@ -62052,7 +62109,7 @@
    "where": [
     "src/compare/model.ts:101",
     "src/deeptime/deeptime.ts:679",
-    "src/layers/packs/facts.ts:88",
+    "src/layers/packs/facts.ts:89",
     "src/layers/packs/sports.ts:140",
     "src/wild/cards.ts:90"
    ]
@@ -63111,7 +63168,7 @@
    "en": "about {0} people",
    "es": "unos {0} de personas",
    "where": [
-    "src/layers/packs/regional.ts:174"
+    "src/layers/packs/regional.ts:167"
    ]
   },
   {
@@ -63970,7 +64027,7 @@
    "en": "about {0} people",
    "es": "unas {0} personas",
    "where": [
-    "src/layers/packs/regional.ts:174"
+    "src/layers/packs/regional.ts:167"
    ]
   },
   {
@@ -64683,7 +64740,7 @@
    "en": "languages",
    "es": "lenguas",
    "where": [
-    "src/layers/packs/regional.ts:318"
+    "src/layers/packs/regional.ts:311"
    ]
   },
   {
@@ -65299,7 +65356,7 @@
    "en": "plugs",
    "es": "enchufes",
    "where": [
-    "src/layers/packs/facts.ts:457"
+    "src/layers/packs/facts.ts:460"
    ]
   },
   {
@@ -66003,7 +66060,7 @@
    "es": "tipo",
    "where": [
     "src/guide/guide.ts:612",
-    "src/layers/packs/facts.ts:264"
+    "src/layers/packs/facts.ts:265"
    ]
   },
   {
@@ -66185,7 +66242,7 @@
    "es": "años",
    "where": [
     "src/compare/compare.ts:264",
-    "src/layers/packs/facts.ts:447"
+    "src/layers/packs/facts.ts:450"
    ]
   },
   {
@@ -66282,8 +66339,8 @@
    "es": "{0, plural, one {# país} other {# países}}",
    "where": [
     "src/addons/filters.ts:372",
-    "src/layers/packs/facts.ts:56",
-    "src/layers/packs/regional.ts:334",
+    "src/layers/packs/facts.ts:57",
+    "src/layers/packs/regional.ts:327",
     "src/legacy/legacy.ts:419",
     "src/mydata/mydata.ts:374"
    ]
@@ -66292,7 +66349,7 @@
    "en": "{0, plural, one {# country} other {# countries}} on the map",
    "es": "{0, plural, one {# país} other {# países}} en el mapa",
    "where": [
-    "src/layers/packs/facts.ts:194",
+    "src/layers/packs/facts.ts:195",
     "src/ui/search.ts:248"
    ]
   },
@@ -66676,7 +66733,7 @@
    "es": "{0} y {1} más",
    "where": [
     "src/green/cards.ts:70",
-    "src/layers/packs/regional.ts:172",
+    "src/layers/packs/regional.ts:165",
     "src/search/past.ts:63",
     "src/wild/cards.ts:64"
    ]
@@ -66962,6 +67019,13 @@
    "where": [
     "src/addons/panel.ts:223",
     "src/play/chain.ts:121"
+   ]
+  },
+  {
+   "en": "{0} countries and territories, {1} languages. A few places nobody lives in have no name of their own.",
+   "es": "{0} países y territorios, {1} idiomas. Unos pocos lugares donde no vive nadie no tienen nombre propio.",
+   "where": [
+    "src/layers/packs/ownnames.ts:88"
    ]
   },
   {
@@ -68618,7 +68682,7 @@
    "en": "{0}: where it is spoken",
    "es": "{0}: dónde se habla",
    "where": [
-    "src/layers/packs/regional.ts:280"
+    "src/layers/packs/regional.ts:273"
    ]
   },
   {
@@ -69252,14 +69316,14 @@
    "en": "🇪🇺 Europe",
    "es": "🇪🇺 Europa",
    "where": [
-    "src/layers/packs/facts.ts:486"
+    "src/layers/packs/facts.ts:490"
    ]
   },
   {
    "en": "🌍 Africa",
    "es": "🌍 África",
    "where": [
-    "src/layers/packs/facts.ts:488"
+    "src/layers/packs/facts.ts:492"
    ]
   },
   {
@@ -69280,14 +69344,14 @@
    "en": "🌎 Americas",
    "es": "🌎 América",
    "where": [
-    "src/layers/packs/facts.ts:487"
+    "src/layers/packs/facts.ts:491"
    ]
   },
   {
    "en": "🌏 Asia and Pacific",
    "es": "🌏 Asia y Pacífico",
    "where": [
-    "src/layers/packs/facts.ts:490"
+    "src/layers/packs/facts.ts:494"
    ]
   },
   {
@@ -69301,7 +69365,7 @@
    "en": "🌐 Worldwide",
    "es": "🌐 Mundiales",
    "where": [
-    "src/layers/packs/facts.ts:483"
+    "src/layers/packs/facts.ts:487"
    ]
   },
   {
@@ -69315,7 +69379,7 @@
    "en": "🏔️ Eurasia",
    "es": "🏔️ Eurasia",
    "where": [
-    "src/layers/packs/facts.ts:491"
+    "src/layers/packs/facts.ts:495"
    ]
   },
   {
@@ -69329,7 +69393,7 @@
    "en": "💼 Economic clubs",
    "es": "💼 Clubes económicos",
    "where": [
-    "src/layers/packs/facts.ts:484"
+    "src/layers/packs/facts.ts:488"
    ]
   },
   {
@@ -69435,7 +69499,7 @@
    "en": "🕌 Middle East",
    "es": "🕌 Oriente Medio",
    "where": [
-    "src/layers/packs/facts.ts:489"
+    "src/layers/packs/facts.ts:493"
    ]
   },
   {
@@ -69449,7 +69513,7 @@
    "en": "🛡️ Military and security",
    "es": "🛡️ Militares y de seguridad",
    "where": [
-    "src/layers/packs/facts.ts:485"
+    "src/layers/packs/facts.ts:489"
    ]
   },
   {

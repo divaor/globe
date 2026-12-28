@@ -12362,6 +12362,65 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await es.ctx.close();
 }
 
+// 104. What countries call themselves (v0.102.0), on a phone. The filter, turned on from the search, shows each country by
+// its own name and nothing else: no capitals, cities, regions or seas; underneath, its other names or how it is read; the
+// cities come back when asked for, and the usual names when it is put away. A country's card says its own names with their
+// languages, with the filter or without it; the search finds a country by its own name; and the same in Portuguese.
+{
+  const { page, errors, ctx } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=20,30,2.6&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const drawn = () => F(() => window.atlas.app.renderer.labels.drawn.map((d) => d.text));
+  const own = await F(() => fetch('data/attributes/own-names.json').then((r) => r.json()));
+  const firsts = new Set(Object.values(own.names).map((l) => l[0][0]));
+  const find = async (text) => {
+    await F(() => { if (!window.atlas.shell.search.isOpen) window.atlas.shell.search.open(); });
+    await page.waitForFunction(() => { const s = window.atlas.shell.search; return s.places && s.loading.size === 0; }, null, { timeout: 60000 }).catch(() => {});
+    await page.fill('.search-field', text); await wait(400);
+    return F(() => [...document.querySelectorAll('.search-results .search-item')].map((b) => b.innerText.replace(/\s+/g, ' ').trim()).filter(Boolean));
+  };
+  await wait(1500);
+  const before = await drawn();
+
+  const f0 = await find('endonyms');
+  await F(() => [...document.querySelectorAll('.search-results .search-item')].find((b) => /What countries call themselves/.test(b.innerText))?.click());
+  await page.waitForFunction(() => window.atlas.app.instance('own-names')?.ready, null, { timeout: 20000 }).catch(() => {});
+  await F(() => window.atlas.shell.search.close?.());
+  const see = async (options) => { await F((o) => { const a = window.atlas.app, l = a.instance('own-names'); Object.assign(l.options, o); const v = a.renderer.view; Object.assign(v, { lon: 20, lat: 30, zoom: 2.6 }); a.renderer.requestRender(); }, options ?? {}); await wait(1500); await F(() => window.atlas.app.renderer.requestRender()); await wait(500); return drawn(); };
+  const on = await see(), strange = on.filter((n) => !firsts.has(n));
+  check(/What countries call themselves/.test(f0.slice(0, 3).join('|')) && on.length >= 20 && !strange.length && on.includes('Türkiye') && on.includes('السعودية') && before.includes('TURKEY') && !before.includes('Türkiye'),
+    `found as "endonyms" and turned on: ${on.length} own names and nothing else (${on.slice(0, 10).join(', ')}…)${strange.length ? `; not own names: ${strange.slice(0, 6).join(', ')}` : ''}`);
+  const subs = async (o) => { await see(o); return F(() => { const l = window.atlas.app.instance('own-names'); return Object.fromEntries(['EGY', 'CHE', 'GEO', 'JPN', 'FRA'].map((id) => [id, l.def.countryName(id, l)])); }); };
+  const s1 = await subs({ under: 'read' }), s2 = await subs({ under: 'none' }), s3 = await subs({ under: 'others' });
+  check(s1.EGY.sub === 'Misr' && s1.GEO.sub === 'Sakartvelo' && /Nihon/.test(s1.JPN.sub) && !s1.FRA.sub && !Object.values(s2).some((x) => x.sub) && /Suisse/.test(s3.CHE.sub) && s3.CHE.text === 'Schweiz',
+    `under each name: how it is read (${s1.EGY.sub}, ${s1.GEO.sub}, ${s1.JPN.sub}), nothing, or its other names (${s3.CHE.text}: ${s3.CHE.sub})`);
+  const all = await see({ rest: true }), back = await see({ rest: false });
+  check(all.some((n) => !firsts.has(n)) && back.every((n) => firsts.has(n)), `cities and seas when asked for (${all.filter((n) => !firsts.has(n)).slice(0, 4).join(', ')}), and away again`);
+
+  // The card, with the filter and without it.
+  const row = async (id) => { await F((id) => window.atlas.app.select(id), id); await page.waitForFunction(() => /Its own name/.test(document.querySelector('.country-card:not([hidden])')?.innerText ?? ''), null, { timeout: 15000 }).catch(() => {});
+    return F(() => (document.querySelector('.country-card:not([hidden])')?.innerText ?? '').replace(/\s+/g, ' ')); };
+  const c1 = await row('CHE');
+  await F(() => window.atlas.app.deactivate('own-names')); await wait(1500);
+  const after = await drawn(), c2 = await row('IND'), c3 = await row('GEO');
+  check(/Its own name Schweiz \(German\) · Suisse \(French\) · Svizzera \(Italian\)/.test(c1) && /Its own name भारत, Bharat \(Hindi\) · India \(English\)/.test(c2) && /საქართველო, Sakartvelo/.test(c3), `the card's line: ${[c1, c2, c3].map((c) => c.match(/Its own name .{0,60}/)?.[0]).join(' | ')}`);
+  check(!after.includes('Türkiye') && after.includes('TURKEY'), `put away, the usual names are back: ${after.slice(0, 5).join(', ')}`);
+  const none = await F(async () => { const m = Object.keys(await fetch('data/base/countries-meta.json').then((r) => r.json())), o = await fetch('data/attributes/own-names.json').then((r) => r.json()); return m.filter((id) => !o.names[id]); });
+  check(none.length <= 14 && !none.some((id) => id === 'VAT' || id === 'TWN' || id === 'PSE'), `every country has the line; without a name only ${none.join(', ')}`);
+
+  const got = []; for (const [q, w] of [['日本', /^(\S+ )?Japan/], ['Suomi', /Finland/], ['sakartvelo', /Georgia/], ['Misr', /Egypt/], ['Hrvatska', /Croatia/]]) got.push([q, (await find(q))[0] ?? '', w]);
+  check(got.every(([, r, w]) => w.test(r)), `the search: ${got.map(([q, r]) => `"${q}" → ${r}`).join('; ')}`);
+  check(!errors.length, `no page errors with own names${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+
+  const pt = await open({ ...devices['Pixel 7'] }, '#p=globe&l=own-names,political&c=20,30,2.6&lang=pt');
+  await pt.page.waitForFunction(() => window.atlas.app.instance('own-names')?.ready, null, { timeout: 20000 }).catch(() => {});
+  await pt.page.evaluate(() => window.atlas.app.select('ZAF')); await pt.page.waitForTimeout(1500);
+  const p1 = await pt.page.evaluate(() => ({ title: [...document.querySelectorAll('.chip, .legend')].map((e) => e.textContent).find((t) => /países chamam/.test(t)) ?? '', names: window.atlas.app.renderer.labels.drawn.map((d) => d.text), card: (document.querySelector('.country-card:not([hidden])')?.innerText ?? '').replace(/\s+/g, ' ') }));
+  check(/Como os países chamam a si mesmos/.test(p1.title) && p1.names.includes('Türkiye') && /Seu próprio nome South Africa \(Inglês/.test(p1.card) && /Suid-Afrika \(Africâner\)/.test(p1.card) && !pt.errors.length, `em português, desde um link: ${p1.title.slice(0, 50)}; ${p1.card.match(/Seu próprio nome .{0,120}/)?.[0]}`);
+  await pt.ctx.close();
+}
+
 await browser.close();
 console.log(failures.length ? `\n${failures.length} check(s) failed` : '\nall checks passed');
 process.exit(failures.length ? 1 : 0);
