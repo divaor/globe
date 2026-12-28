@@ -9,11 +9,22 @@
  * little further on and is mixed into the rounds before, which evens out the few points looked up on each. On the full
  * tier the clouds drift, and the picture is drawn over and over; on the light tier a few times for each hour, and then
  * it stands still.
+ *
+ * A new hour's picture is there only 8 to 16 frames later, and the eye opens at once: the day's clouds, a thousand times
+ * too bright for the night, made the whole view white until then, for seconds where frames are slow. So a round is
+ * drawn in the light of one hour, and shown as bright as that light has become since (`since`).
  */
 import * as THREE from 'three';
 import { Fn, If, Loop, atan, clamp, dot, exp, float, interleavedGradientNoise, length, max, mix, normalize, renderGroup, screenCoordinate, smoothstep, sqrt, texture, texture3D, uniform, uv, vec2, vec3, vec4 } from 'three/tsl';
 import { NodeMaterial, QuadMesh, type Node, type WebGPURenderer } from 'three/webgpu';
 import { phase, type PhotoLight } from './look';
+
+/** Of the Sun's light, the share a cloud throws towards the eye, about, seen from the side (the sum in `skyMat`); of the sky's
+ * light round it, about all. */
+const SUNLIT = 0.15;
+/** How bright an hour's light makes the clouds, about: red, green and blue. */
+export const cloudsIn = (sky: THREE.Vector3, sun: THREE.Vector3, out: THREE.Vector3) => out.copy(sky).addScaledVector(sun, SUNLIT).max(LEAST);
+const LEAST = new THREE.Vector3(1e-7, 1e-7, 1e-7);
 
 const BASE = 2100, TOP = 3300, THICK = 0.01;
 /** The noise: 64 cells a side, 8 lumps across, three sizes of them; the clouds' own lumps are 850 m, their fields 6 km. */
@@ -68,6 +79,13 @@ export class Clouds {
   readonly cover = uniform(0.5);
   /** How bright, against what the light on them says. */
   readonly gain = uniform(1);
+  /** The light the round under way is drawn in: where the Sun is, its light, and the sky's. */
+  private readonly sun = uniform(new THREE.Vector3(0, 1, 0));
+  private readonly sunlight = uniform(new THREE.Vector3());
+  private readonly skylight = uniform(new THREE.Vector3());
+  /** How bright that light makes them, for the picture shown and the one being drawn; and the hour's light against the first. */
+  private lit: [THREE.Vector3, THREE.Vector3] = [new THREE.Vector3(1, 1, 1), new THREE.Vector3(1, 1, 1)];
+  private readonly since = uniform(new THREE.Vector3(1, 1, 1)).setGroup(renderGroup);
   private readonly drift = uniform(new THREE.Vector2());
   /** The hour's Sun, for the shadows on the ground: how far the light runs sideways as it falls a metre. */
   private readonly slant = uniform(new THREE.Vector2()).setGroup(renderGroup);
@@ -103,13 +121,11 @@ export class Clouds {
     this.before = texture(this.skies[0].texture);
     this.ground = new THREE.RenderTarget(512, 512, { ...opts, format: THREE.RedFormat, type: THREE.UnsignedByteType });
     const steps = small ? 22 : 32;
-    // Uniforms of these pictures' own: the light's are in the frame's group, which a picture drawn between frames reads
-    // as they are too.
-    const sun = light.sunDir;
+    const { sun } = this;
 
     // How thick the cloud is at a point (metres east, up, south): 0 to 1, as the look target's rule.
     const read = (p: Node<'vec3'>) => texture3D(this.noise, p, 0).r.sub(0.5).div(SPREAD);
-    const density = (p: Node<'vec3'>, fine: boolean) => {
+    const density = (p: Node<'vec3'>, fine: boolean, sun: Node<'vec3'>) => {
       const q = p.sub(vec3(this.drift.x, 0, this.drift.y)).mul(vec3(1, 1.6, 1));
       const h = p.y.sub(BASE).div(TOP - BASE);
       const field = read(q.div(FIELD * LUMPS).add(0.37));
@@ -135,15 +151,15 @@ export class Clouds {
       const jitter = interleavedGradientNoise(screenCoordinate.xy).add(this.round.mul(0.618034)).fract();
       const through = float(1).toVar(), glow = vec3(0).toVar();
       const cos = dot(dir, sun);
-      const sky = light.hazeColour, sunlight = light.sunHaze;
+      const { skylight: sky, sunlight } = this;
       Loop(steps, ({ i }) => {
         If(through.greaterThan(0.02), () => {
           const p = dir.mul(t0.add(float(i).add(jitter).mul(step))).toVar();
-          const d = density(p, true).toVar();
+          const d = density(p, true, sun).toVar();
           If(d.greaterThan(0.004), () => {
             // The cloud between here and the Sun.
             const tau = float(0).toVar();
-            for (const [at, len] of [[40, 80], [150, 140], [360, 280], [750, 500]]) tau.addAssign(density(p.add(sun.mul(at)), false).mul(THICK * len));
+            for (const [at, len] of [[40, 80], [150, 140], [360, 280], [750, 500]]) tau.addAssign(density(p.add(sun.mul(at)), false, sun).mul(THICK * len));
             // Light scattered many times comes through as if the cloud were thinner, and from more ways (three terms).
             const e = exp(tau.negate()).mul(phase(0.55, cos)).add(exp(tau.mul(-0.4)).mul(phase(0.3, cos)).mul(0.6)).add(exp(tau.mul(-0.12)).mul(1.3 / (4 * Math.PI)));
             const h = p.y.sub(BASE).div(TOP - BASE);
@@ -163,10 +179,11 @@ export class Clouds {
     const groundMat = new NodeMaterial();
     groundMat.depthTest = groundMat.depthWrite = false;
     groundMat.fragmentNode = Fn(() => {
-      const q = uv().sub(0.5).mul(REACH * 2), tau = float(0).toVar(), K = 8, up = (TOP - BASE) / K, s = sun.xz.div(max(sun.y, 0.1));
+      // (The hour's own Sun, as `slant`: this picture is drawn in one go.)
+      const sun = light.sunDir, q = uv().sub(0.5).mul(REACH * 2), tau = float(0).toVar(), K = 8, up = (TOP - BASE) / K, s = sun.xz.div(max(sun.y, 0.1));
       Loop(K, ({ i }) => {
         const y = float(i).add(0.5).mul(up).add(BASE);
-        tau.addAssign(density(vec3(q.x.add(s.x.mul(y)), y, q.y.add(s.y.mul(y))), false).mul(THICK * up));
+        tau.addAssign(density(vec3(q.x.add(s.x.mul(y)), y, q.y.add(s.y.mul(y))), false, sun).mul(THICK * up));
       });
       return vec4(exp(tau.mul(-0.5)), 0, 0, 1);
     })();
@@ -177,7 +194,7 @@ export class Clouds {
   seen(dir: Node<'vec3'>): Node<'vec4'> {
     const d = normalize(dir), y = max(d.y, 0);
     const s = this.shown.sample(vec2(atan(d.z, d.x).div(Math.PI * 2).fract(), sqrt(y))) as unknown as Node<'vec4'>;
-    return vec4(s.rgb.mul(this.gain), s.a);
+    return vec4(s.rgb.mul(this.since).mul(this.gain), s.a);
   }
 
   /** How much of its light the open ground at a point keeps under the clouds. */
@@ -200,7 +217,11 @@ export class Clouds {
   update(dt: number, moving: boolean) {
     if (moving) this.drift.value.addScaledVector(WIND, dt);
     if (!moving && !this.due) return;
-    const r = this.renderer, was = r.getRenderTarget(), clear = r.autoClear, [now, next] = this.skies, w = next.width / STRIPS;
+    const r = this.renderer, was = r.getRenderTarget(), clear = r.autoClear, [now, next] = this.skies, w = next.width / STRIPS, l = this.light;
+    if (this.strip === 0) {
+      this.sun.value.copy(l.sunDir.value); this.sunlight.value.copy(l.sunHaze.value); this.skylight.value.copy(l.hazeColour.value);
+      cloudsIn(this.skylight.value, this.sunlight.value, this.lit[1]);
+    }
     r.autoClear = false;
     this.weight.value = Math.max(1 / (this.rounds + 1), NEWEST);
     this.before.value = now.texture;
@@ -213,6 +234,7 @@ export class Clouds {
     }
     if (this.strip === 0) {
       this.skies = [next, now];
+      this.lit.reverse();
       this.shown.value = next.texture;
       this.rounds = this.again ? 0 : this.rounds + 1;
       this.again = false;
@@ -221,6 +243,7 @@ export class Clouds {
       this.groundQuad.render(r);
     }
     this.fresh = false;
+    cloudsIn(l.hazeColour.value, l.sunHaze.value, this.since.value).divide(this.lit[0]);
     r.setRenderTarget(was);
     r.autoClear = clear;
   }
