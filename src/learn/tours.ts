@@ -2,6 +2,7 @@
 import type { SkyShow } from '../sky/sky';
 import type { ProjectionId } from '../engine/projections';
 import type { StoryKind } from '../modes/stories';
+import type { TonguesStop } from '../tongues/tour';
 
 export interface TourStep {
   title_en: string; title_es: string; en: string; es: string; icon?: string; fly?: [number, number, number]; projection?: ProjectionId; stack?: string[]; mode?: string;
@@ -23,6 +24,8 @@ export interface TourStep {
   wild?: string;
   /** Green planet (v0.31.0): a plant of Plants of the world (its id) whose range the map shows at this stop. */
   green?: string;
+  /** Languages through time (v0.110.0): its map at a date, or a word's journey as far as that date. */
+  tongues?: TonguesStop;
   /** Inside the Earth (v0.32.0): the globe cut open at this stop, peeled down to a layer, one layer outlined. */
   cut?: { peel?: number; focus?: 'crust' | 'upper-mantle' | 'transition-zone' | 'lower-mantle' | 'outer-core' | 'inner-core' };
 }

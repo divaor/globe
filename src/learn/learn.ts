@@ -34,6 +34,7 @@ import { ORIGINS, originName, mainOrigin, type Elements, type Element } from '..
 import { Borders, type BorderData } from '../play/route';
 import { loadWild, cellAt, cellCenter, livesIn, type WildData, type Animal } from '../wild/data';
 import { drawAnimalRange, rangeKm, focusAnimal } from '../layers/packs/wild';
+import { showTongues, leaveTongues } from '../tongues/tour';
 import { BREED_GROUPS, breedWhen, groupOf, loadAtlas, pick2, type Breed } from '../layers/breeds-data';
 import { loadGreen, loadCalendar, monthName as greenMonth, tt, type GreenData, type Plant, type Spectacle } from '../green/data';
 import { drawPlantRange, plantRangeKm, focusPlant } from '../layers/packs/green';
@@ -2996,6 +2997,8 @@ export class Learn {
     // The full-screen views (solar system, sky, galaxy, elements) close at any stop that isn't theirs.
     const done = () => { this.renderTour(); if (this.tour === tr && tr.i === tr.steps.length - 1) this.badgeToast(recordTour(tr.name)); };
     if (!s.orrery && !s.sky && !s.galaxy && !s.elements) this.space?.closeOverlays();
+    // Languages through time: today again, with no word on the map, at any stop that isn't one of its own.
+    if (!s.tongues) leaveTongues(this.app);
     if (s.sky && this.sky) {
       if (this.space?.active) await this.space.exit();
       if (this.app.mode) await this.time.modes.find((m) => m.id === this.app.mode)?.exit();
@@ -3045,6 +3048,8 @@ export class Learn {
       // Green planet: one plant's range at this stop, or every plant again.
       if (s.green || this.app.isActive('plants')) await focusPlant(s.green ?? null);
     }
+    // Languages through time: its map at a date, or a word's journey as far as then.
+    if (s.tongues) { try { await showTongues(this.app, s.tongues); } catch { /* offline */ } }
     // Inside the Earth: the globe cut open at this stop (centred where it flies to), or closed again.
     if (s.cut) this.inside?.showCut({ ...s.cut, lon: s.fly?.[0] });
     else this.inside?.hideCut();
@@ -3217,6 +3222,7 @@ export class Learn {
     // A tour that went beyond the Earth comes back to it.
     if (this.tour.steps.some((x) => x.world || x.orrery || x.sky || x.galaxy || x.elements)) { this.space?.closeOverlays(); if (this.space?.active) void this.space.exit(); }
     this.tour = null;
+    leaveTongues(this.app);
     this.inside?.hideCut();
     keepAwake('tour', false);
     this.card.hidden = true;
