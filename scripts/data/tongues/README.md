@@ -126,5 +126,7 @@ heart, milk, fish, house, three, good). One entry per stage of the language in l
 - `works`: the writings that mattered for the language: first texts, the book that made its standard, a Bible, a law, a grammar, a
   dictionary, songs. 3 to 8 (1 to 4 for the small ones), `t` 70 (85), `by` 50 (60), `x` 230 (280). `line`: a real line in the original
   spelling, at most 140 characters, only when you are sure of it, with `means` 180 (215).
-- `tree.json`: `{ "id", "of", "y", "sure"? }`: a language or a group (`name` in five languages), what it grew out of and about when they
-  parted. Groups that scholars dispute have `"sure": false` and a `note`.
+
+`tree.json`: `groups` (sisters shown together: `id`, `branch`, `name` in five languages, `langs` in the order they are drawn, `note`: what holds
+them together or what is disputed, 220 (250)) and `of` (what each language grew out of, at its own `from` date). Every language of a branch
+that has a group is in exactly one.

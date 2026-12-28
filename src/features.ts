@@ -378,9 +378,9 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   // Religions through history: #religion=1, or a religion's page (#religion=islam).
   const rel = shared.get('religion');
   if (rel != null) setTimeout(() => void religions.open(/^[a-z-]{2,}$/.test(rel) ? rel : undefined), 450);
-  // Languages through time: #languages=1, a language (#languages=english, #languages=english@1100) or a place (#languages=in:gb-kent@900).
+  // Languages through time: #languages=1, a language (#languages=english, #languages=english@1100) a place (#languages=in:gb-kent@900) or the family tree (#languages=tree:germanic).
   const tng = shared.get('languages');
-  if (tng != null) setTimeout(() => void tongues.open(/^(in:)?[a-z-]{2,}(@-?\d{1,4})?$/.test(tng) ? tng : undefined), 450);
+  if (tng != null) setTimeout(() => void tongues.open(/^(in:|tree:)?[a-z-]{2,}(@-?\d{1,4})?$/.test(tng) ? tng : undefined), 450);
   // Customs of the world: #customs=1, a country's page (#customs=JPN), What's normal to me (#customs=me), Customs of the past (#customs=past, #customs=past:athens).
   const cus = shared.get('customs');
   if (cus != null) setTimeout(() => void customs.open(/^([A-Z]{3}|me|past(:[a-z0-9-]+)?)$/.test(cus) ? cus : undefined), 450);

@@ -10,7 +10,7 @@ import { dateText } from '../then/filters';
 import { bboxOf, fixWinding, type Shape } from '../data/store';
 import type { LayerDef, LayerInstance, Legend, LegendItem, RenderCtx } from '../layers/types';
 import {
-  FIRST, branchColor, branchName, branchOf, byBranch, byLanguage, dialectIn, heardAt, homeAt, langColor, langName, lived, loadTongues, percent, ranked, ready, rolled, saidAt, shapeOf, stepAt, wordList, yearNow, zoneAt, zones, zoneShapes, type View,
+  FIRST, branchColor, branchName, branchOf, byBranch, byLanguage, dialectIn, heardAt, homeAt, langColor, langName, lifeOf, lived, loadTongues, percent, ranked, ready, rolled, saidAt, shapeOf, stepAt, wordList, yearNow, zoneAt, zones, zoneShapes, type View,
 } from './data';
 
 export const LAYER = 'tongues';
@@ -18,8 +18,16 @@ export const LAYER = 'tongues';
 export const hooks: { open: (lang?: string) => void; place: (id: string) => void; mark: () => string | null } = { open: () => {}, place: () => {}, mark: () => null };
 
 export const viewOf = (inst: LayerInstance): View => (['court', 'written'].includes(String(inst.options.view)) ? (inst.options.view as View) : 'home');
-/** The one language the map shows, when a page or the search asked for it. */
-export const onlyOf = (inst: LayerInstance): string | null => (inst.options.pick ? String(inst.options.pick) : null);
+/** The language a page or the search asked for. */
+export const pickedOf = (inst: LayerInstance): string | null => (inst.options.pick ? String(inst.options.pick) : null);
+/** The one language the map shows: the one asked for, while it lived. Before it was born, and at home once nobody spoke it
+ * any more, the map shows what people spoke instead. */
+export const onlyOf = (inst: LayerInstance): string | null => {
+  const id = pickedOf(inst);
+  if (!id) return null;
+  const [a, b] = lifeOf(id), y = yearNow();
+  return y < a || (b != null && y > b && viewOf(inst) === 'home') ? null : id;
+};
 const byBranches = (inst: LayerInstance) => inst.options.by === 'branch' && !onlyOf(inst);
 const wordOf = (inst: LayerInstance) => { const w = String(inst.options.word ?? ''); return wordList().some((x) => x.id === w) ? w : null; };
 

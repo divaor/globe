@@ -223,6 +223,17 @@ for (const [id, p] of pages) {
   for (const k of Object.keys(p)) if (!['intro', 'before', 'began', 'court', 'changes', 'steps', 'works', 'dialects', 'today', 'sources'].includes(k)) err(`${w}: ${k}?`);
   const raw = JSON.stringify(p); if (/[—–]/.test(raw)) warn(`${w}: a long dash`);
 }
+// The family tree: groups of sisters, and what each language grew out of.
+const tree = !ONE && !WORDS && fs.existsSync(path.join(HERE, 'tree.json')) ? read(path.join(HERE, 'tree.json')) : null;
+if (tree) {
+  const seen = new Set();
+  for (const g of tree.groups) {
+    five(`tree ${g.id}`, g.name); if (g.note) text2(`tree ${g.id} note`, g.note, 220, 250); if (!BR.has(g.branch)) err(`tree ${g.id}: no branch ${g.branch}`);
+    for (const c of g.langs) { if (LANG.get(c)?.branch !== g.branch) err(`tree ${g.id}: ${c}?`); if (seen.has(c)) err(`tree: ${c} twice`); seen.add(c); }
+  }
+  for (const b of new Set(tree.groups.map((g) => g.branch))) for (const l of langs.langs) if (l.branch === b && !seen.has(l.id)) err(`tree: ${l.id} is missing`);
+  for (const [c, p] of Object.entries(tree.of)) { const a = LANG.get(c), b = LANG.get(p); if (!a || !b) err(`tree: ${c} of ${p}?`); else if (a.from < b.from || (b.to != null && a.from > b.to)) err(`tree: ${c} (${a.from}) can't have grown out of ${p} (${b.from} to ${b.to ?? 'today'})`); }
+}
 if (ONEPAGE) {
   for (const x of ONEPAGE.split(',')) if (!pages.has(x)) err(`no pages/${x}.json`);
   for (const w of warnings.filter((x) => x.startsWith('page '))) console.log(`! ${w}`);
@@ -308,6 +319,7 @@ const files = {
   'names.json': JSON.stringify(langs.langs.map((l) => ({ id: l.id, from: l.from, ...(l.to != null ? { to: l.to } : {}), n: l.name, ...(l.stages ? { stages: l.stages.map((x) => ({ y: x.y, n: x.name })) } : {}) }))),
   'moments.json': JSON.stringify(moments),
   ...(words ? { 'words.json': JSON.stringify(words) } : {}),
+  ...(tree ? { 'tree.json': JSON.stringify({ ...tree, pages: [...pages.keys()] }) } : {}),
   ...Object.fromEntries([...pages].map(([id, p]) => [`pages/${id}.json`, JSON.stringify(p)])),
 };
 const say = `ok: ${zones.length} zones in ${sets.length} sets, ${zones.reduce((n, z) => n + z.who.length, 0)} notes, ${words ? Object.keys(words.said).length : 0} languages with words; ${warnings.length} warnings (--lint lists them)`;
