@@ -297,7 +297,7 @@ for (const p of PLACES) {
 places.push({ id: 'bank', kind: 'quay', name: KINDS.quay.name, at: mid(quay.deck[0][0]).map(r2), poly: [...quay.deck, ...quay.low, ...diff(lay200.quay, road)].map((p) => round(p[0])), epoch: 'then' });
 /** The ships at the landing, each under its own outline. */
 quay.ships.forEach((s, i) => { const u = [Math.cos(s.ang), Math.sin(s.ang)], v = [-u[1], u[0]], a = s.L * 0.54, b = s.B / 2 + 0.3; places.push({ id: `ship${i}`, kind: s.kind, name: KINDS[s.kind].name, at: s.at.map(r2), poly: [round([[-a, -b * 0.5], [-a * 0.7, -b], [a * 0.7, -b], [a, -b * 0.4], [a, b * 0.4], [a * 0.7, b], [-a * 0.7, b], [-a, b * 0.5], [-a, -b * 0.5]].map(([x, y]) => [s.at[0] + u[0] * x + v[0] * y, s.at[1] + u[1] * x + v[1] * y]))], epoch: 'then' }); });
-basins.forEach((c, i) => places.push({ id: `basin${i}`, kind: 'basin', name: BASIN.name, at: c.map(r2), poly: [disc([...c, 1.3])], epoch: 'then' }));
+basins.forEach(({ at: c, box }, i) => places.push({ id: `basin${i}`, kind: 'basin', name: BASIN.name, at: c.map(r2), poly: [disc([...c, 1.3])], box: box.map((p) => p.map(r2)), epoch: 'then' }));
 for (const [name, text] of Object.entries(STREETS)) {
   const s = streets.find((q) => q.name === name), l = s.lines.reduce((a, b) => (len(b) > len(a) ? b : a)), at = l[Math.floor(l.length / 2)];
   labels.push({ text, at: at.map(r2), h: 3, far: 620 });

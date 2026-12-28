@@ -1674,6 +1674,23 @@ faults, all older than the walls above:
 **Checked in the page**, every frame's brightness measured: Pompeii on both tiers and Ostia, night and day by turns, the clock dragged through dusk, and the lamps' picture held back for 3.5 s. No white, no blinks. Not tried on a phone.
 `scripts/test/flash.mjs` checks all three with a renderer that only notes what it is asked for; it fails with any of the three put back.
 
+### Round the fountains, up the stairs, a lamp of one's own (built 2026-12-28)
+
+Three things Diego found in Ostia on a phone; two of them were in Pompeii too.
+
+- **People walked through the fountains.** Their ways follow the middle of the pavements, where the basins stand: 24 of Ostia's 27 fountains and 21 of Pompeii's 22 were walked through, and whoever came for water came through the stone. Now every way goes round
+  them (`detour.ts`): from a few steps before to a few steps after, by the shorter side, and not between the basin and the house behind it unless there is no other way. Those who draw water stand before the basin, a shop's customers beside one that stands before
+  the shop, and whoever is pushed aside in a crowd is not pushed into it. The dogs and Pompeii's visitors of today do the same; carts and pack animals already did. Ostia's plan file (`city.json`) now has each basin's box on the ground (`box`, the street's side first); no other file changed.
+- **The stairs were hard to find.** Both houses have them behind a street door of their own, as the real ones had, but "Go to" ends in the yard or in a room. In such a house, and up to 14 m from it, a button now leads up the stairs a floor at a time, and from the top
+  floor down; the street door has a sign when one is near. At the top of a flight one looks to where there is the most room, not at the wall.
+- **Passages were nearly black after dark**, since walls stop the lamplight. Under a roof with no lamp near, the walker now has a small lamp of their own (`Lanterns.own`, `ownLamp` in `viewer.ts`): its light only, no flame to be seen. It comes on in the
+  24 minutes after sunset, is weaker with a wall close ahead and the wider the eye is open, and stays out in the streets, by other lamps and while following someone. The passage behind the yard of the House of Diana at 20:15: mean brightness 4 of 255 before, 30 now. It takes one of the three lights that shine at once.
+
+**Checked in the page** at a phone's size, on both tiers: people watched at eight basins in both cities, none in the stone; both houses climbed with the button alone. Frame times with the lamp and without were the same on this computer (2.7 ms on the light tier, about 8 ms on the full one). Not tried on a phone.
+`scripts/test/detour.mjs` checks everybody's ways in both towns against the basins.
+
+**Not perfect:** in some places the pavements in the towns' data run along a house wall or just inside it, and people walk half in the wall there: about 2% of all steps in Ostia, 1% in Pompeii. That is older than this.
+
 ## Data and permission
 
 - **OpenStreetMap** (© OpenStreetMap contributors, ODbL 1.0) is the source of the plan: walls, buildings with their
@@ -1753,6 +1770,7 @@ faults, all older than the walls above:
 | `scripts/data/city3d/hours.mjs`, `src/city3d/shops.ts`, `night.ts` | When each shop opens and closes; the shops' boards; the stars, the Moon and the lamps |
 | `src/city3d/lanterns.ts` | The lanterns people carry after dark, and which of them light the street |
 | `src/city3d/lampshade.ts`, `rays.ts`, `scripts/test/lampshade.mjs` | What walls stop of the light of lanterns and of the lamps upstairs; how the walls near a place are found; the check |
+| `src/city3d/detour.ts`, `scripts/test/detour.mjs` | The way round fountains and basins, for people and dogs; its check |
 | `scripts/test/flash.mjs` | The check that no hour's light is shown with another's brightness: clouds, lamps, shadows |
 | `src/city3d/beast-day.ts`, `animals.ts` | The animals and carts: their trips and their day; those near you, on their way |
 | `src/city3d/lives.ts`, `life-texts.ts`, `follow.ts` | The four people to follow: their stops, their stories, the camera and the panel |

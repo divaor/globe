@@ -10,6 +10,7 @@
 // where there was one set for both, men from the eighth hour on (the rules of the baths at Vipasca, CIL II 5181). A frieze
 // from the house of Julia Felix, probably of Pompeii's forum, shows people buying, selling and reading a notice, and a
 // schoolboy being punished: hence the class under the colonnade. Shops: scripts/data/city3d/hours.mjs. Who does what when is made up within that.
+import { atBasin, beside, round, type Block } from './detour';
 import type { LifePlan, LifeStop, Status } from './lives';
 import { statusOf, type Role } from './roles';
 import { Streets, type On, type Spot, type Street } from './streets';
@@ -49,6 +50,8 @@ export interface TownPlan {
   /** The baths' doors, and how many of ten go to each. */
   baths: { at: [number, number]; share: number }[];
   fountains: [number, number][];
+  /** Their basins, to walk round (detour.ts). */
+  basins?: Block[];
   gates: [number, number][];
   square: { from: [number, number]; to: [number, number]; half: number; /** under its colonnade: the school */ school?: [number, number]; /** kept clear: [x, y] */ clear: [number, number][] } | null;
   /** The four whose day can be followed (lives.ts). */
@@ -136,7 +139,9 @@ export class Day {
       const on = this.net.by([f[0], -f[1]], 7);
       if (!on) continue;
       // Beside its basin, on the street's side, and to the left and right of there.
-      const c: Spot = [f[0], -f[1]], m = this.net.point(on), L = d2(c, m), ux = L > 0.4 ? (m[0] - c[0]) / L : 1, uz = L > 0.4 ? (m[1] - c[1]) / L : 0;
+      const c: Spot = [f[0], -f[1]], k = plan.basins?.find((b) => d2(b.c, c) < 0.5);
+      if (k) { this.wells.push([-0.85, 0, 0.85].map((s) => ({ on, ...atBasin(k, s, 0.5), do: 'stand' as Do, busy: [] }))); continue; }
+      const m = this.net.point(on), L = d2(c, m), ux = L > 0.4 ? (m[0] - c[0]) / L : 1, uz = L > 0.4 ? (m[1] - c[1]) / L : 0;
       this.wells.push([-0.9, 0, 0.9].map((s) => { const p: Spot = [c[0] + ux * 1.35 - uz * s, c[1] + uz * 1.35 + ux * s]; return { on, p, yaw: Math.atan2(c[0] - p[0], c[1] - p[1]), do: 'stand' as Do, busy: [] }; }));
     }
     for (const s of plan.shops) {
@@ -146,7 +151,7 @@ export class Day {
       const nx = Math.cos(s.face), nz = -Math.sin(s.face), back = s.kind === 'bar' ? 2.9 : 2.6, n = s.kind === 'bar' ? 4 : s.w > 2.6 ? 3 : 2;
       // Customers stand along the opening; (nx, nz) points in, (-nz, nx) along the front.
       const slots: Slot[] = Array.from({ length: n }, (_, i) => {
-        const a = ((i + 0.5) / n - 0.5) * Math.min(s.w - 0.4, n * 0.95), p: Spot = [q.p[0] - nz * a, q.p[1] + nx * a];
+        const a = ((i + 0.5) / n - 0.5) * Math.min(s.w - 0.4, n * 0.95), at: Spot = [q.p[0] - nz * a, q.p[1] + nx * a], p = beside(at, plan.basins ?? []) ?? at; // (a basin before the shop)
         return { on: q.on, p, yaw: q.yaw + (r() - 0.5) * 0.5, do: (s.kind === 'bar' ? ['stand', 'talk', 'listen', 'stand'] : ['look', 'look', 'stand'])[i % 4] as Do, busy: [] };
       });
       // Two of a bar's customers talk to each other.
@@ -468,6 +473,6 @@ export class Day {
     const out = [...(a.path ? [...a.path].reverse() : []), ...(a.via ? [a.via] : [])], into = [...(b.via ? [b.via] : []), ...(b.path ?? [])];
     if ((s.life || s.with) && a.on.e === b.on.e && Math.abs(a.on.s - b.on.s) < 0.01) return a.via && b.via ? [a.p, b.p] : [a.p, ...(a.via ? out : into), b.p];
     const line = this.net.walk(a.on, b.on, s.aside, s.cross);
-    return [a.p, ...out, ...line, ...into, b.p];
+    return round([a.p, ...out, ...line, ...into, b.p], this.plan.basins ?? []);
   }
 }

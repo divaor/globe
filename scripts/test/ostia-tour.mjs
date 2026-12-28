@@ -19,7 +19,7 @@ async function load(file) {
   fs.writeFileSync(out, output[0].code);
   return import(`file://${out.replace(/\\/g, '/')}?${Date.now()}`);
 }
-const [{ OSTIA_LIVES }, { lifeText }, { POMPEII_LIVES }, { OSTIA_TOURS }, { stopText }, { POMPEII_TOURS }, { ostiaQuestions }, { WalkMap }, { Day }, { SunDay }, { ostiaScenes }] = await Promise.all(['ostia-lives', 'life-texts', 'lives', 'ostia-tour', 'tour-texts', 'tour-stops', 'ostia-quiz', 'walkmap', 'day', 'sun', 'ostia-work'].map(load));
+const [{ OSTIA_LIVES }, { lifeText }, { POMPEII_LIVES }, { OSTIA_TOURS }, { stopText }, { POMPEII_TOURS }, { ostiaQuestions }, { WalkMap }, { Day }, { SunDay }, { ostiaScenes }, { basins }] = await Promise.all(['ostia-lives', 'life-texts', 'lives', 'ostia-tour', 'tour-texts', 'tour-stops', 'ostia-quiz', 'walkmap', 'day', 'sun', 'ostia-work', 'detour'].map(load));
 let failed = 0;
 const check = (ok, msg) => { console.log(`${ok ? 'ok  ' : 'FAIL'} ${msg}`); if (!ok) failed++; };
 const but = (l) => (l.length ? `, but for ${l.slice(0, 8).join(', ')}` : '');
@@ -29,7 +29,7 @@ const walk = WalkMap.read(file(fs.readdirSync(DIR).find((f) => /^walk-/.test(f))
 // The city's own places are read from cities.ts as text: it brings the app with it.
 const src = fs.readFileSync(path.join(ROOT, 'src/city3d/cities.ts'), 'utf8'), def = src.slice(src.indexOf("  id: 'ostia'")), lit = (k, close) => eval(`(${def.match(new RegExp(`\\n  ${k}: ([\\[{][\\s\\S]*?${close}),\\n`))[1]})`);
 const sq = lit('squares', '\\n  \\}\\]')[0], stands = lit('stands', '\\n  \\}'), sun = new SunDay(41.754074, 12.288301, 200, 7, 5);
-const D = new Day({ streets: [...C.walks, ...sq.ways.map((line) => ({ w: 0.5, line }))], doors: [...C.doors, ...C.great], great: C.great, shops: C.shops, baths: lit('baths', '\\]'), fountains: C.places.filter((p) => p.kind === 'fountain' || p.kind === 'basin').map((p) => p.at),
+const D = new Day({ streets: [...C.walks, ...sq.ways.map((line) => ({ w: 0.5, line }))], doors: [...C.doors, ...C.great], great: C.great, shops: C.shops, baths: lit('baths', '\\]'), fountains: C.places.filter((p) => p.kind === 'fountain' || p.kind === 'basin').map((p) => p.at), basins: basins(C.places),
   gates: C.places.filter((p) => p.kind === 'gate').map((p) => p.at), square: { from: sq.from, to: sq.to, half: sq.half, school: sq.school, clear: Object.values(stands).map((s) => s.at) }, lives: OSTIA_LIVES, rise: sun.rise, set: sun.set, full: +def.match(/\n  full: ([\d.]+)/)[1] }).make();
 const clock = (h) => `${Math.floor(h)}:${String(Math.floor((h % 1) * 60)).padStart(2, '0')}`, words = (t) => t.split(/\s+/).length;
 /** What is wrong with the words of a stop, if anything. */
