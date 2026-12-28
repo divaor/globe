@@ -18,7 +18,7 @@ async function load(file) {
   fs.writeFileSync(out, output[0].code);
   return import(`file://${out.replace(/\\/g, '/')}?${Date.now()}`);
 }
-const [{ Day }, { SunDay }, { POMPEII_LIVES, STALL }, { WalkMap }] = await Promise.all(['day', 'sun', 'lives', 'walkmap'].map((f) => load(`src/city3d/${f}.ts`)));
+const [{ Day }, { SunDay }, { POMPEII_LIVES, STALL }, { WalkMap }, { basins }] = await Promise.all(['day', 'sun', 'lives', 'walkmap', 'detour'].map((f) => load(`src/city3d/${f}.ts`)));
 const data = path.join(ROOT, 'public/data/city3d/pompeii'), json = (f) => JSON.parse(fs.readFileSync(path.join(data, f), 'utf8'));
 let failed = 0;
 const check = (ok, msg) => { console.log(`${ok ? 'ok  ' : 'FAIL'} ${msg}`); if (!ok) failed++; };
@@ -34,7 +34,7 @@ const domus = C.houses.flatMap((h) => h.doors.map((d) => ({ at: [d[0], d[1], Mat
 const D = new Day({
   streets: [...C.walks, ...sq.ways.map((line) => ({ w: 0.5, line }))], doors: [...C.doors, ...X.doors, ...domus.map((d) => d.at)],
   great: domus.filter((d) => d.size).sort((p, q) => q.size - p.size).slice(0, 24).map((d) => d.at), shops: [...C.shops, ...X.shops], baths: lit('baths'),
-  fountains: C.places.filter((p) => p.kind === 'fountain').map((p) => p.at), gates: C.places.filter((p) => p.kind === 'gate').map((p) => p.at),
+  fountains: C.places.filter((p) => p.kind === 'fountain').map((p) => p.at), basins: basins(C.places), gates: C.places.filter((p) => p.kind === 'gate').map((p) => p.at),
   square: { from: sq.from, to: sq.to, half: sq.half, school: sq.school, clear: [] }, lives: POMPEII_LIVES, rise: sun.rise, set: sun.set,
 }).make();
 const clock = (h) => `${Math.floor(h)}:${String(Math.floor((h % 1) * 60)).padStart(2, '0')}`, dist = (p, q) => Math.hypot(p[0] - q[0], p[1] - q[1]);

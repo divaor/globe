@@ -6,6 +6,7 @@ import { addAnimals } from './animals';
 import { countryOf79 } from './country';
 import { townOf79, townsDay } from './crowd';
 import { SPEED } from './day';
+import { basins, beside, clearOf, type Block } from './detour';
 import { Folk, type Look, type Who } from './folk';
 import type { Clip } from './gait';
 import { THEN, NOW, PEOPLE, loadBin, type City3DView, type XY } from './viewer';
@@ -98,7 +99,7 @@ function walker(folk: Folk, r: Rand, kind: string, look: Look, lane: Lane): Walk
 }
 
 /** Everyone who walks, a step further. */
-function step(folk: Folk, ws: Walker[], r: Rand, dt: number, ground: Feet) {
+function step(folk: Folk, ws: Walker[], r: Rand, dt: number, ground: Feet, stones: readonly Block[]) {
   ground.frame();
   const you = ground.you();
   for (const w of ws) {
@@ -136,6 +137,9 @@ function step(folk: Folk, ws: Walker[], r: Rand, dt: number, ground: Feet) {
         x -= q.dz * by; z += q.dx * by;
       }
     }
+    // (Not into a fountain's stone.)
+    const clear = o.lod < 2 ? beside([x, z], stones) : null;
+    if (clear) [x, z] = clear;
     o.x = x; o.z = z;
     const y = ground.at(o, w.lane.y, q.dx * w.dir, q.dz * w.dir);
     o.y = dt > 0 && Math.abs(y - o.y) < 1 ? o.y + (y - o.y) * Math.min(1, dt * 9) : y;
@@ -173,7 +177,7 @@ function visitors(view: City3DView, folk: Folk, r: Rand): (dt: number) => void {
   if (X.walks.length) for (let k = 0; k < 10; k++) { const [n, l] = one(); ws.push(walker(folk, r, n, l, X.any(r))); }
   if (Q.any) for (let k = 0; k < 14; k++) { const [n, l] = one(); ws.push(walker(folk, r, n, l, Q.way())); }
   const town = around(view, folk, r, 45, () => one()), all = [...ws, ...town.ws], alone = all.filter((w) => !w.group && !leads.includes(w));
-  const ground = feet(view, 'now');
+  const ground = feet(view, 'now'), stones = basins(view.town?.places ?? [], true);
   let seen = view.hourSet, first = true;
   /** Those who are there at this hour: at once when the slider jumps, else coming and going one by one. */
   const open = (dt: number) => {
@@ -185,14 +189,14 @@ function visitors(view: City3DView, folk: Folk, r: Rand): (dt: number) => void {
       o.on = o.here > 0;
     }
   };
-  step(folk, all, r, 0, ground);
+  step(folk, all, r, 0, ground, stones);
   return (dt) => {
     open(dt);
     town.gather();
     for (const l of leads) if (l.stop <= 0 && r() < dt / 14) { l.stop = 9 + r() * 12; folk.doing(l.who, 'talk'); }
     for (const l of leads) if (l.stop > 0) turnTo(l.who, Math.atan2(-l.lane.at(l.s).dx * l.dir, -l.lane.at(l.s).dz * l.dir), dt);
     for (const w of alone) if (w.stop <= 0 && w.pace >= 1 && r() < dt / 40) { w.stop = 4 + r() * 8; folk.doing(w.who, pick(r, ['photo', 'stand', 'photo'] as Clip[])); }
-    step(folk, all, r, dt, ground);
+    step(folk, all, r, dt, ground, stones);
   };
 }
 
@@ -202,10 +206,10 @@ function around(view: City3DView, folk: Folk, r: Rand, n: number, one: () => rea
   const town = view.town;
   if (!town?.walks?.length) return { ws: [], gather: () => { /* no one */ } };
   const inDug = (p: XY) => town.dug.some((ring) => { let inside = false; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) { const [xi, yi] = ring[i], [xj, yj] = ring[j]; if ((yi > p[1]) !== (yj > p[1]) && p[0] < ((xj - xi) * (p[1] - yi)) / (yj - yi) + xi) inside = !inside; } return inside; });
-  const lanes: Lane[] = [];
+  const lanes: Lane[] = [], stones = basins(town.places, true);
   for (const w of town.walks) {
     if (w.line.length < 2 || !inDug(w.line[Math.floor(w.line.length / 2)])) continue;
-    for (const d of [w.w, -w.w]) { const ln = new Lane(offset(w.line, d), town.floor); if (ln.len > 6) lanes.push(ln); }
+    for (const d of [w.w, -w.w]) { const ln = new Lane(clearOf(offset(w.line, d), stones), town.floor); if (ln.len > 6) lanes.push(ln); }
   }
   if (!lanes.length) return { ws: [], gather: () => { /* no one */ } };
   // Places to start from, every 7 metres along every lane, by 40-metre cells.

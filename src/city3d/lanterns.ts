@@ -48,6 +48,9 @@ export class Lanterns {
   readonly fixed: Fixed[] = [];
   /** Those indoors who go about with one: on the stairs and from room to room (country.ts). */
   readonly indoors: Who[] = [];
+  /** The small lamp of whoever walks here, for passages and rooms where no other burns (viewer.ts, `ownLamp`): its light alone, its
+   * flame isn't shown. `here`: how far it is lit up. */
+  readonly own: Fixed = { here: 0, x: 0, y: 0, z: 0 };
   /** Which of them light the street, and how far each is lit up (0 to 1). */
   private readonly slots: { who: Who | Fixed | null; much: number }[];
   /** How far each is set down (0: in the hand, 1: on the ground). */
@@ -84,8 +87,8 @@ export class Lanterns {
 
   /** How far the eye is opened up. */
   frame(exposure: number) { this.bright.value = Math.max(exposure, 1e-3); }
-  /** How much of their light reaches a place, as `Night.near` counts it. */
-  near(x: number, z: number) { return this.town.lanterns.reduce((n, l) => n + (l.value.w * l.open) / ((l.value.x - x) ** 2 + (l.value.z - z) ** 2 + 1), 0); }
+  /** How much of their light reaches a place, as `Night.near` counts it: not the walker's own. */
+  near(x: number, z: number) { return this.town.lanterns.reduce((n, l, i) => this.slots[i].who === this.own ? n : n + (l.value.w * l.open) / ((l.value.x - x) ** 2 + (l.value.z - z) ** 2 + 1), 0); }
   begin() { this.list.length = 0; this.body.count = 0; }
 
   /** One for somebody out after dark. `first`: whoever is followed, and who goes with them; (x, z): where one looks from; `under`:
@@ -124,6 +127,8 @@ export class Lanterns {
     list.forEach((l, i) => at.setXYZW(i, l.x, l.y, l.z, ('look' in l.who ? l.who.look[0] * 7.31 : Math.abs(l.x) * 0.37) % 1));
     g.instanceCount = list.length; flames.visible = list.length > 0;
     if (list.length) at.needsUpdate = true;
+    const { own } = this;
+    if (own.here > 0) list.push({ who: own, x: own.x, y: own.y, z: own.z, d: -50 });
     // The nearest few light the street; one that does already keeps at it until another is well nearer. Nothing goes on or off at once.
     const mine = new Set(slots.map((q) => q.who)), near = (l: Lit) => l.d - (mine.has(l.who) ? 4 : 0);
     const best = list.filter((l) => l.d < FAR).sort((p, q) => near(p) - near(q)).slice(0, slots.length), want = new Set(best.map((l) => l.who));

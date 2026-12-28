@@ -5,6 +5,7 @@
 import * as THREE from 'three';
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 import { MeshStandardNodeMaterial } from 'three/webgpu';
+import { basins, beside } from './detour';
 import { Day, hasLantern, lanternTime, playerAt, type Do, type Game, type Load, type Soul, type Stay } from './day';
 import type { Folk, Who } from './folk';
 import type { Clip } from './gait';
@@ -46,7 +47,7 @@ export async function townsDay(view: City3DView): Promise<Day> {
     great: town?.great ?? domus.filter((d) => d.size).sort((a, b) => b.size - a.size).slice(0, 24).map((d) => d.at),
     shops: [...(town?.shops ?? []), ...plan.shops],
     baths: town ? def.baths ?? [] : [],
-    fountains: (town?.places ?? []).filter((p) => p.kind === 'fountain' || p.kind === 'basin').map((p) => p.at),
+    fountains: (town?.places ?? []).filter((p) => p.kind === 'fountain' || p.kind === 'basin').map((p) => p.at), basins: basins(town?.places ?? []),
     gates: (town?.places ?? []).filter((p) => p.kind === 'gate').map((p) => p.at),
     square: sq && town ? { from: sq.from, to: sq.to, half: sq.half, school: sq.school, clear: Object.values(def.stands ?? {}).map((s) => s.at) } : null,
     lives: town ? def.lives : undefined, rise: view.usual.rise, set: view.usual.set, full: def.full,
@@ -65,7 +66,7 @@ export function placeOf(day: Day, s: Soul, hour: number): { x: number; z: number
 }
 
 export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) => void {
-  const r = rng(1979), bodies: Body[] = [], by = new Map<Soul, Body>(), spare: Body[] = [], floor = view.plan!.floor;
+  const r = rng(1979), bodies: Body[] = [], by = new Map<Soul, Body>(), spare: Body[] = [], floor = view.plan!.floor, stones = day.plan.basins ?? [];
   for (let i = 0; i < BODIES.full; i++) {
     const who = folk.add('worker', wearThen(r, 'worker'), 1, r());
     who.on = false; who.here = 0;
@@ -214,6 +215,9 @@ export function townOf79(view: City3DView, folk: Folk, day: Day): (dt: number) =
       const ex = you.x - x, ez = you.z - z, along = Math.abs(ex * q.dx + ez * q.dz), side = ez * q.dx - ex * q.dz;
       if (along < 3.2 && Math.abs(side) < 0.95) { const k = (side > 0 ? -1 : 1) * (0.95 - Math.abs(side)) * Math.min(1, (3.2 - along) / 2); x -= q.dz * k; z += q.dx * k; }
     }
+    // (Not into a basin's stone, whoever comes.)
+    const clear = w.lod < 2 ? beside([x, z], stones) : null;
+    if (clear) [x, z] = clear;
     w.x = x; w.z = z;
     const y = ground.at(w, floor, q.dx, q.dz);
     w.y = dt > 0 && Math.abs(y - w.y) < 1 ? w.y + (y - w.y) * Math.min(1, dt * 9) : y;
