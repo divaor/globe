@@ -245,7 +245,7 @@ function convert(app: App, addons: Addons, lv: Live, s: Story): Made {
       id: `${lv.id}.${s.id}`, name: T(s.name), icon: s.icon ?? p.icon ?? '🧩', era: KIND, region: T(p.name), summary: T(s.summary),
       start: s.start, end: s.end, t0: timeOf(s.start), t1: timeOf(s.end), camera, sides, outcome: T(null),
       sources: p.homepage ? [{ title: p.author ? `${name} (${p.author})` : name, url: p.homepage }] : [],
-      steps, kind: KIND, items: items.length ? items : undefined, cats,
+      steps, kind: KIND, items: items.length ? items : undefined, cats, trail: s.trail === true ? true : undefined,
     },
     areas,
   };

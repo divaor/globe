@@ -64,7 +64,7 @@ export interface Place {
   id: string; name: Text; at: LonLat;
   /** The world it is on (default the Earth). */
   world?: WorldId;
-  /** How close the camera comes (1 the whole globe, 4 a country, 8 a city, 12 a street; worlds up to about 30). */
+  /** How close the camera comes, 0.5 to 400: on a phone 1 is the whole globe, 4 a continent, 16 a country, 40 a region, 400 a city (v0.100.0; 40 before). */
   zoom?: number;
   icon?: string; text?: Text; img?: MediaRef;
 }
@@ -200,7 +200,18 @@ export interface SoundChoice { text: Text; audio: MediaRef }
  * Baroque?", "Which one is by Haydn?"). `answer` is the right one, `wrong` the others (1 to 3).
  */
 export interface ListenQuestion extends QuestionBase { type: 'listen'; answer: SoundChoice; wrong: SoundChoice[] }
-export type Question = ChoiceQuestion | TrueFalseQuestion | TapQuestion | YearQuestion | OrderQuestion | ListenQuestion;
+/**
+ * One clue of a clue-by-clue question: words, a picture, a sound and/or a place on the map. The place gets a numbered
+ * pin; its `label` (or the named place's name) shows only after the answer.
+ */
+export interface Clue { text?: Text; at?: LonLat; place?: string; label?: Text; img?: MediaRef; audio?: MediaRef }
+/**
+ * Clue by clue (v0.101.0): 2 to 10 clues shown one at a time, in their order; the reader answers whenever they know
+ * ("Guess the film by its journey"). Clues with a place are joined on the map by a line, a journey drawn as it goes
+ * (`route: false`: pins only). `world`: where the places are (default the quiz's, or the Earth).
+ */
+export interface CluesQuestion extends QuestionBase { type: 'clues'; clues: Clue[]; answer: Text; wrong: Text[]; route?: boolean; world?: WorldId }
+export type Question = ChoiceQuestion | TrueFalseQuestion | TapQuestion | YearQuestion | OrderQuestion | ListenQuestion | CluesQuestion;
 
 /** A quiz in Learn → Quiz (marked Custom): its own questions, questions made from items, or both. */
 export interface Quiz {
@@ -359,6 +370,8 @@ export interface Story {
   steps: StoryStep[];
   /** A heading it is listed under, among the pack's others (v0.59.0): "Lessons: forms", "Biographies". */
   group?: Text;
+  /** Keep the moves of earlier steps on the map, a journey's route so far (v0.100.0); otherwise each fades at the next step. */
+  trail?: boolean;
 }
 
 // ---- Filters --------------------------------------------------------------------------------------

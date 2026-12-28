@@ -1,0 +1,3312 @@
+[
+ {
+  "id": "lesson-era-antiquity",
+  "name": "Antiquity: the first literatures",
+  "icon": "🏛️",
+  "group": "eras",
+  "level": 1,
+  "desc": "From the clay tablets of Sumer to Homer, the Greek theatre, Virgil, the Ramayana and Confucius.",
+  "pages": [
+   {
+    "title": "The first author",
+    "text": "Around 2300 BC Enheduanna, daughter of King Sargon of Akkad, served as high priestess of the moon god Nanna at Ur. She composed hymns to the goddess Inanna in Sumerian. She is the earliest author in the world known by name.",
+    "place": "Ur",
+    "at": [
+     46.1031,
+     30.9626
+    ],
+    "zoom": 6,
+    "example": {
+     "author": "enheduanna",
+     "title": "The Exaltation of Inanna",
+     "note": "A hymn in which the priestess speaks in her own voice, asking Inanna to restore her after she was driven from her temple."
+    }
+   },
+   {
+    "title": "Gilgamesh, king of Uruk",
+    "text": "The Epic of Gilgamesh follows a proud king of Uruk, his friendship with the wild man Enkidu and, after Enkidu's death, his search for immortality. Its best-known version was found on clay tablets in the library of Ashurbanipal at Nineveh. In 1872 George Smith recognised on the eleventh tablet a flood story like Noah's.",
+    "place": "Uruk",
+    "at": [
+     45.6361,
+     31.3242
+    ],
+    "zoom": 6,
+    "example": {
+     "author": "anon",
+     "title": "Epic of Gilgamesh",
+     "note": "Gilgamesh learns from Utnapishtim, survivor of the flood, that immortality belongs to the gods; he returns to Uruk and its walls."
+    }
+   },
+   {
+    "title": "Egypt's tales and wisdom",
+    "text": "Ancient Egypt left stories, love songs, hymns and books of instruction written on papyrus. The Story of Sinuhe, about an official who flees Egypt and longs to be buried at home, was a school classic for centuries. The Book of the Dead gave spells for the journey through the afterlife.",
+    "place": "Thebes (Luxor)",
+    "at": [
+     32.6396,
+     25.6872
+    ],
+    "zoom": 6,
+    "example": {
+     "author": "anon",
+     "title": "The Story of Sinuhe",
+     "note": "Composed in the Middle Kingdom, around 1900 BC, it was copied by Egyptian schoolboys for centuries."
+    }
+   },
+   {
+    "title": "The song of Troy",
+    "text": "The Iliad and the Odyssey, attributed to Homer, were composed in Greek hexameters around the 8th century BC, the climax of a long oral tradition. The Iliad tells of the wrath of Achilles in the tenth year of the Trojan War; the Odyssey tells of Odysseus's ten-year voyage home. Greeks learned to read and think with them.",
+    "place": "Troy (Hisarlik)",
+    "at": [
+     26.2389,
+     39.9575
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "homer",
+     "title": "Iliad",
+     "quote": {
+      "original": "μῆνιν ἄειδε θεὰ Πηληϊάδεω Ἀχιλῆος",
+      "english": "Sing, goddess, the wrath of Achilles, son of Peleus",
+      "translator": "pack"
+     },
+     "note": "The first line names the theme of the whole poem: wrath."
+    },
+    "term": "epic"
+   },
+   {
+    "title": "The theatre of Dionysus",
+    "text": "Tragedy and comedy were born at the festivals of Dionysus in Athens in the 5th century BC. Aeschylus, Sophocles and Euripides competed with sets of tragedies, and Aristophanes mocked the city's leaders in comedy. Aristotle's Poetics later analysed tragedy and named its effect catharsis.",
+    "place": "Athens, Theatre of Dionysus",
+    "at": [
+     23.7276,
+     37.9703
+    ],
+    "zoom": 9,
+    "example": {
+     "author": "sophocles",
+     "title": "Oedipus the King",
+     "note": "Oedipus investigates a crime and discovers he is the criminal: Aristotle's model of a reversal joined to a recognition."
+    },
+    "term": "tragedy"
+   },
+   {
+    "title": "The Hebrew Bible",
+    "text": "The Hebrew Bible gathers laws, histories, prophecies, proverbs, psalms and stories written over many centuries. Its narratives, from Genesis to the Book of Ruth, and the poetry of the Psalms and the Song of Songs shaped the literature of Judaism, Christianity and Islam. The King James Version of 1611 became a model of English prose.",
+    "place": "Jerusalem",
+    "at": [
+     35.2137,
+     31.7683
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "anon",
+     "title": "Genesis",
+     "quote": {
+      "original": "בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ",
+      "english": "In the beginning God created the heaven and the earth.",
+      "translator": "King James Version (1611)"
+     }
+    }
+   },
+   {
+    "title": "The library of Alexandria",
+    "text": "After Alexander's conquests, the Ptolemies built a great library and research centre at Alexandria. Scholars edited Homer, Callimachus wrote short learned poems, Theocritus invented the pastoral idyll, and Apollonius of Rhodes retold the voyage of the Argonauts. The Hebrew Bible was translated into Greek there as the Septuagint.",
+    "place": "Alexandria",
+    "at": [
+     29.9092,
+     31.2089
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "apollonius",
+     "title": "Argonautica",
+     "note": "Its portrait of Medea's love for Jason influenced Virgil's Dido."
+    }
+   },
+   {
+    "title": "Rome's golden age",
+    "text": "Under Augustus, Latin poetry reached its height. Virgil's Aeneid gave Rome a founding epic, Horace perfected the ode and Ovid's Metamorphoses retold Greek myths of transformation. Latin would remain the language of European learning for more than a thousand years.",
+    "place": "Rome",
+    "at": [
+     12.4964,
+     41.9028
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "virgil",
+     "title": "Aeneid",
+     "quote": {
+      "original": "Arma virumque cano, Troiae qui primus ab oris",
+      "english": "I sing of arms and the man who first from the shores of Troy",
+      "translator": "pack"
+     },
+     "note": "The opening announces both halves of the poem: the wanderings (the man) and the wars (arms)."
+    }
+   },
+   {
+    "title": "Vālmīki's first verse",
+    "text": "India's two great Sanskrit epics, the Ramayana and the Mahabharata, took shape over centuries in the last millennium BC and the first centuries AD. Tradition says that Vālmīki, seeing a hunter kill one of a pair of loving cranes, cried out in grief and invented the shloka metre. The Ramayana tells of Prince Rama of Ayodhya, his exile and the rescue of his wife Sita.",
+    "place": "Ayodhya",
+    "at": [
+     82.1998,
+     26.7922
+    ],
+    "zoom": 6,
+    "example": {
+     "author": "valmiki",
+     "title": "Ramayana",
+     "quote": {
+      "original": "मा निषाद प्रतिष्ठां त्वमगमः शाश्वतीः समाः",
+      "english": "O hunter, may you find no rest for endless years",
+      "translator": "pack"
+     },
+     "note": "The curse Vālmīki spoke over the dead crane, the first shloka."
+    },
+    "term": "shloka"
+   },
+   {
+    "title": "The sayings of the Master",
+    "text": "In Lu, around 500 BC, Confucius taught that a good society grows from virtue, ritual and learning. His disciples recorded his sayings in the Analects, and tradition credited him with editing the Classic of Poetry, the oldest anthology of Chinese verse. These books were the core of Chinese education for two thousand years.",
+    "place": "Qufu",
+    "at": [
+     116.9865,
+     35.5965
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "confucius",
+     "title": "Analects",
+     "quote": {
+      "original": "學而時習之，不亦說乎",
+      "english": "To learn and to practise it at the right time, is that not a pleasure?",
+      "translator": "pack"
+     },
+     "note": "The first saying of the Analects."
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "quiz": "lesson-era-antiquity",
+    "level": 1,
+    "type": "choice",
+    "q": "Who is the earliest author known by name?",
+    "answer": "Enheduanna",
+    "wrong": [
+     "Homer",
+     "Sappho",
+     "Confucius"
+    ],
+    "note": "A priestess of Ur around 2300 BC, daughter of Sargon of Akkad."
+   },
+   {
+    "quiz": "lesson-era-antiquity",
+    "level": 1,
+    "type": "choice",
+    "q": "Which city did Gilgamesh rule?",
+    "answer": "Uruk",
+    "wrong": [
+     "Babylon",
+     "Nineveh",
+     "Ur"
+    ]
+   },
+   {
+    "quiz": "lesson-era-antiquity",
+    "level": 2,
+    "type": "choice",
+    "q": "In which ancient library were the best-known tablets of Gilgamesh found?",
+    "answer": "Ashurbanipal's library at Nineveh",
+    "wrong": [
+     "The Library of Alexandria",
+     "The library of Pergamon",
+     "The temple library of Ur"
+    ]
+   },
+   {
+    "quiz": "lesson-era-antiquity",
+    "level": 1,
+    "type": "choice",
+    "q": "What is the subject of the first word of the Iliad?",
+    "answer": "Wrath",
+    "wrong": [
+     "Arms",
+     "A man",
+     "The sea"
+    ],
+    "note": "Menin, the wrath of Achilles."
+   },
+   {
+    "quiz": "lesson-era-antiquity",
+    "level": 1,
+    "type": "choice",
+    "q": "At which festivals was Greek tragedy performed in Athens?",
+    "answer": "The festivals of Dionysus",
+    "wrong": [
+     "The Olympic Games",
+     "The festivals of Athena",
+     "The Eleusinian Mysteries"
+    ]
+   },
+   {
+    "quiz": "lesson-era-antiquity",
+    "level": 2,
+    "type": "choice",
+    "q": "Which work by Aristotle analyses tragedy?",
+    "answer": "Poetics",
+    "wrong": [
+     "Rhetoric",
+     "Politics",
+     "Republic"
+    ]
+   },
+   {
+    "quiz": "lesson-era-antiquity",
+    "level": 2,
+    "type": "choice",
+    "q": "Who invented the pastoral idyll in Hellenistic times?",
+    "answer": "Theocritus",
+    "wrong": [
+     "Callimachus",
+     "Apollonius of Rhodes",
+     "Pindar"
+    ]
+   },
+   {
+    "quiz": "lesson-era-antiquity",
+    "level": 1,
+    "type": "choice",
+    "q": "Whose epic begins 'Arma virumque cano'?",
+    "answer": "Virgil",
+    "wrong": [
+     "Ovid",
+     "Horace",
+     "Lucretius"
+    ]
+   },
+   {
+    "quiz": "lesson-era-antiquity",
+    "level": 2,
+    "type": "choice",
+    "q": "According to legend, what moved Vālmīki to invent the shloka?",
+    "answer": "A hunter killing one of a pair of cranes",
+    "wrong": [
+     "The death of his son",
+     "A dream of Rama",
+     "The sound of a river"
+    ]
+   },
+   {
+    "quiz": "lesson-era-antiquity",
+    "level": 1,
+    "type": "choice",
+    "q": "Which prince is the hero of the Ramayana?",
+    "answer": "Rama",
+    "wrong": [
+     "Arjuna",
+     "Krishna",
+     "Yudhishthira"
+    ]
+   },
+   {
+    "quiz": "lesson-era-antiquity",
+    "level": 2,
+    "type": "choice",
+    "q": "Which book collects the sayings of Confucius?",
+    "answer": "The Analects",
+    "wrong": [
+     "The Classic of Poetry",
+     "The Zhuangzi",
+     "The Book of Changes"
+    ]
+   },
+   {
+    "quiz": "lesson-era-antiquity",
+    "level": 2,
+    "type": "truefalse",
+    "q": "The Septuagint is the Greek translation of the Hebrew Bible made in Alexandria.",
+    "answer": true
+   },
+   {
+    "quiz": "lesson-era-antiquity",
+    "level": 2,
+    "type": "order",
+    "q": "Put these works in order of composition, oldest first.",
+    "things": [
+     {
+      "text": "Epic of Gilgamesh",
+      "value": 1
+     },
+     {
+      "text": "Iliad",
+      "value": 2
+     },
+     {
+      "text": "Oedipus the King",
+      "value": 3
+     },
+     {
+      "text": "Aeneid",
+      "value": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-era-middle-ages",
+  "name": "The Middle Ages: faith, courts and roads",
+  "icon": "🏰",
+  "group": "eras",
+  "level": 1,
+  "desc": "From Baghdad and Chang'an to Heian Kyoto, Iceland, Dante's Florence, Konya and Chaucer's road.",
+  "pages": [
+   {
+    "title": "The House of Wisdom",
+    "text": "In Abbasid Baghdad, scholars translated Greek, Persian and Indian works into Arabic, and paper spread from China. Poets like Abu Nuwas sang of wine and love at the court of Harun al-Rashid, who later became a character of the Thousand and One Nights. Arabic became a language of science, philosophy and poetry from Spain to Central Asia.",
+    "place": "Baghdad",
+    "at": [
+     44.3661,
+     33.3152
+    ],
+    "zoom": 6,
+    "example": {
+     "author": "abu-nuwas",
+     "title": "Diwan",
+     "note": "His wine poems mock the old convention of weeping over desert campsites."
+    }
+   },
+   {
+    "title": "The poets of the Tang",
+    "text": "Under the Tang dynasty (618–907), with its capital at Chang'an, Chinese poetry reached its classical height. Li Bai sang of wine, the moon and freedom; Du Fu wrote of war and suffering; Wang Wei painted landscapes in words. Poetry was part of the civil service examinations.",
+    "place": "Chang'an (Xi'an)",
+    "at": [
+     108.9398,
+     34.3416
+    ],
+    "zoom": 6,
+    "example": {
+     "author": "li-bai",
+     "title": "Quiet Night Thoughts",
+     "quote": {
+      "original": "床前明月光，疑是地上霜。举头望明月，低头思故乡。",
+      "english": "Before my bed the bright moonlight; I take it for frost on the ground. I raise my head to gaze at the bright moon; I lower my head and think of home.",
+      "translator": "pack"
+     }
+    }
+   },
+   {
+    "title": "Ladies of the Heian court",
+    "text": "Around the year 1000, women of the Japanese court at Heian-kyo wrote in the new kana script. Murasaki Shikibu wrote The Tale of Genji, often called the first novel, and Sei Shōnagon wrote The Pillow Book. Men still wrote mainly in Chinese, so the vernacular became the women's literature.",
+    "place": "Kyoto",
+    "at": [
+     135.7681,
+     35.0116
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "murasaki",
+     "title": "The Tale of Genji",
+     "quote": {
+      "original": "いづれの御時にか、女御、更衣あまたさぶらひたまひける中に",
+      "english": "In whose reign was it? Among the many consorts and ladies who served",
+      "translator": "pack"
+     },
+     "note": "The opening of Genji leaves the reign vague, as in a tale."
+    }
+   },
+   {
+    "title": "The Book of Kings",
+    "text": "Ferdowsi of Tus spent some thirty years composing the Shahnameh, finished in 1010, about 50,000 couplets on the kings and heroes of Iran from creation to the Arab conquest. He wrote in Persian with very few Arabic words. The tragic hero Rostam and his son Sohrab became part of every Persian childhood.",
+    "place": "Tus",
+    "at": [
+     59.51,
+     36.48
+    ],
+    "zoom": 6,
+    "example": {
+     "author": "ferdowsi",
+     "title": "Shahnameh",
+     "quote": {
+      "original": "بسی رنج بردم در این سال سی / عجم زنده کردم بدین پارسی",
+      "english": "Much hardship I suffered these thirty years; I brought the Persians back to life with this Persian.",
+      "translator": "pack"
+     }
+    }
+   },
+   {
+    "title": "Sagas of Iceland",
+    "text": "In 13th-century Iceland, writers recorded the sagas, prose stories of the first settlers' feuds, voyages and laws. At Reykholt the chieftain Snorri Sturluson wrote the Prose Edda, a handbook of Norse myth and poetry, and Heimskringla, the history of the kings of Norway. Without Iceland, most Norse mythology would be lost.",
+    "place": "Reykholt",
+    "at": [
+     -21.293,
+     64.665
+    ],
+    "zoom": 6,
+    "example": {
+     "author": "snorri",
+     "title": "Prose Edda",
+     "note": "It tells of Odin, Thor and Loki and of Ragnarok, the end of the gods, as a guide for poets."
+    }
+   },
+   {
+    "title": "The pass of Roncesvalles",
+    "text": "The Song of Roland, the oldest great French epic, turns a minor defeat of Charlemagne's rearguard in 778 into a holy war. Roland, too proud to sound his horn for help, dies with his companions in the pass. Chansons de geste like it were sung by jongleurs to pilgrims and knights.",
+    "place": "Roncesvalles",
+    "at": [
+     -1.3197,
+     43.0092
+    ],
+    "zoom": 8,
+    "example": {
+     "author": "anon",
+     "title": "The Song of Roland",
+     "quote": {
+      "original": "Carles li reis, nostre emperere magnes",
+      "english": "Charles the king, our great emperor",
+      "translator": "pack"
+     },
+     "note": "The opening line of the Oxford manuscript."
+    }
+   },
+   {
+    "title": "Romances of the Round Table",
+    "text": "At the court of Marie de Champagne in Troyes, Chrétien de Troyes wrote verse romances about the knights of King Arthur in the 1170s and 1180s. He gave us Lancelot's love for Queen Guinevere and the first story of the Grail, Perceval. The romance put love and adventure at the centre of fiction.",
+    "place": "Troyes",
+    "at": [
+     4.0744,
+     48.2973
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "chretien",
+     "title": "Perceval, the Story of the Grail",
+     "note": "Left unfinished, it launched the Grail legend across Europe."
+    },
+    "term": "chivalric-romance"
+   },
+   {
+    "title": "The journey of Dante",
+    "text": "Exiled from Florence in 1302, Dante Alighieri wrote the Divine Comedy, a journey through Hell, Purgatory and Paradise in terza rima. He wrote it in the Tuscan vernacular, not Latin, and helped make it the Italian language. Virgil guides him through the first two realms and Beatrice through the third.",
+    "place": "Florence",
+    "at": [
+     11.2558,
+     43.7696
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "dante",
+     "title": "Divine Comedy",
+     "quote": {
+      "original": "Nel mezzo del cammin di nostra vita / mi ritrovai per una selva oscura",
+      "english": "Midway along the journey of our life I found myself in a dark wood",
+      "translator": "pack"
+     }
+    },
+    "term": "terza-rima"
+   },
+   {
+    "title": "The reed of Konya",
+    "text": "Jalal al-Din Rumi, born in Balkh, settled in Konya in Anatolia, where his meeting with the wandering dervish Shams of Tabriz turned him into a poet. His Masnavi, some 25,000 couplets of stories and teaching, begins with a reed flute lamenting its separation from the reed bed. His followers founded the Mevlevi order of whirling dervishes.",
+    "place": "Konya",
+    "at": [
+     32.4846,
+     37.8746
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "rumi",
+     "title": "Masnavi",
+     "quote": {
+      "original": "بشنو این نی چون شکایت می‌کند / از جدایی‌ها حکایت می‌کند",
+      "english": "Listen to this reed, how it complains, telling a tale of separations.",
+      "translator": "pack"
+     }
+    }
+   },
+   {
+    "title": "The road to Canterbury",
+    "text": "Geoffrey Chaucer's Canterbury Tales (from about 1387) gathers pilgrims of every class at the Tabard Inn in Southwark for a storytelling contest on the road to the shrine of Thomas Becket. Knight, Miller, Wife of Bath and Pardoner each tell a tale that reveals themselves. Chaucer made English a literary language.",
+    "place": "Canterbury",
+    "at": [
+     1.0789,
+     51.2802
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "chaucer",
+     "title": "The Canterbury Tales",
+     "quote": {
+      "original": "Whan that Aprill with his shoures soote / The droghte of March hath perced to the roote",
+      "english": "",
+      "translator": ""
+     },
+     "note": "The General Prologue opens with spring, the season of pilgrimage."
+    }
+   },
+   {
+    "title": "Sundiata of Mali",
+    "text": "In West Africa, griots preserved in song the life of Sundiata Keita, who founded the Mali Empire in the 13th century. The epic tells of a crippled boy who rises, goes into exile and defeats the sorcerer-king Sumanguru. Medieval literature was oral as well as written.",
+    "place": "Niani",
+    "at": [
+     -8.3833,
+     11.3833
+    ],
+    "zoom": 6,
+    "example": {
+     "author": "anon",
+     "title": "Epic of Sundiata",
+     "note": "Still performed by griots, with the kora, in Mali, Guinea and Senegal."
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "quiz": "lesson-era-middle-ages",
+    "level": 1,
+    "type": "choice",
+    "q": "Which court lady wrote The Tale of Genji?",
+    "answer": "Murasaki Shikibu",
+    "wrong": [
+     "Sei Shōnagon",
+     "Ono no Komachi",
+     "Izumi Shikibu"
+    ]
+   },
+   {
+    "quiz": "lesson-era-middle-ages",
+    "level": 1,
+    "type": "choice",
+    "q": "In which language did Dante write the Divine Comedy?",
+    "answer": "Tuscan Italian",
+    "wrong": [
+     "Latin",
+     "Provençal",
+     "Sicilian"
+    ]
+   },
+   {
+    "quiz": "lesson-era-middle-ages",
+    "level": 2,
+    "type": "choice",
+    "q": "Which verse form did Dante invent for the Divine Comedy?",
+    "answer": "Terza rima",
+    "wrong": [
+     "Ottava rima",
+     "The sonnet",
+     "Blank verse"
+    ]
+   },
+   {
+    "quiz": "lesson-era-middle-ages",
+    "level": 1,
+    "type": "choice",
+    "q": "Who guides Dante through Hell and Purgatory?",
+    "answer": "Virgil",
+    "wrong": [
+     "Beatrice",
+     "Homer",
+     "Saint Bernard"
+    ]
+   },
+   {
+    "quiz": "lesson-era-middle-ages",
+    "level": 1,
+    "type": "choice",
+    "q": "Which Persian epic did Ferdowsi complete in 1010?",
+    "answer": "The Shahnameh",
+    "wrong": [
+     "The Masnavi",
+     "The Gulistan",
+     "The Conference of the Birds"
+    ]
+   },
+   {
+    "quiz": "lesson-era-middle-ages",
+    "level": 2,
+    "type": "choice",
+    "q": "Where did Snorri Sturluson write the Prose Edda?",
+    "answer": "Reykholt, Iceland",
+    "wrong": [
+     "Trondheim, Norway",
+     "Uppsala, Sweden",
+     "Lund, Denmark"
+    ]
+   },
+   {
+    "quiz": "lesson-era-middle-ages",
+    "level": 1,
+    "type": "choice",
+    "q": "Where are Chaucer's pilgrims going?",
+    "answer": "Canterbury",
+    "wrong": [
+     "Rome",
+     "Santiago de Compostela",
+     "Walsingham"
+    ]
+   },
+   {
+    "quiz": "lesson-era-middle-ages",
+    "level": 2,
+    "type": "choice",
+    "q": "Whose court at Troyes did Chrétien de Troyes serve?",
+    "answer": "Marie de Champagne",
+    "wrong": [
+     "Eleanor of Aquitaine",
+     "Blanche of Castile",
+     "Matilda of England"
+    ]
+   },
+   {
+    "quiz": "lesson-era-middle-ages",
+    "level": 2,
+    "type": "choice",
+    "q": "Which instrument opens Rumi's Masnavi?",
+    "answer": "A reed flute",
+    "wrong": [
+     "A lute",
+     "A drum",
+     "A harp"
+    ]
+   },
+   {
+    "quiz": "lesson-era-middle-ages",
+    "level": 2,
+    "type": "choice",
+    "q": "In which city did Rumi settle and die?",
+    "answer": "Konya",
+    "wrong": [
+     "Balkh",
+     "Tabriz",
+     "Baghdad"
+    ]
+   },
+   {
+    "quiz": "lesson-era-middle-ages",
+    "level": 1,
+    "type": "choice",
+    "q": "Who is the hero of the Mande epic of Mali?",
+    "answer": "Sundiata Keita",
+    "wrong": [
+     "Mansa Musa",
+     "Askia Muhammad",
+     "Sumanguru"
+    ]
+   },
+   {
+    "quiz": "lesson-era-middle-ages",
+    "level": 2,
+    "type": "truefalse",
+    "q": "The Song of Roland is based on a battle of 778 at Roncesvalles.",
+    "answer": true
+   },
+   {
+    "quiz": "lesson-era-middle-ages",
+    "level": 1,
+    "type": "truefalse",
+    "q": "Li Bai and Du Fu were poets of the Tang dynasty.",
+    "answer": true
+   },
+   {
+    "quiz": "lesson-era-middle-ages",
+    "level": 2,
+    "type": "order",
+    "q": "Order these medieval works, oldest first.",
+    "things": [
+     {
+      "text": "The Tale of Genji",
+      "value": 1008
+     },
+     {
+      "text": "The Song of Roland (Oxford manuscript)",
+      "value": 1100
+     },
+     {
+      "text": "The Masnavi",
+      "value": 1260
+     },
+     {
+      "text": "The Canterbury Tales",
+      "value": 1387
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-era-renaissance",
+  "name": "The Renaissance: rebirth and discovery",
+  "icon": "🌹",
+  "group": "eras",
+  "level": 1,
+  "desc": "Humanism, printing and new worlds: Petrarch, Boccaccio, Erasmus, Montaigne, Camões, Nezahualcoyotl, Shakespeare and Cervantes.",
+  "pages": [
+   {
+    "title": "Petrarch and Laura",
+    "text": "Petrarch said he first saw Laura in a church in Avignon on Good Friday 1327 and spent much of his life at the Vaucluse spring nearby. His Canzoniere, 366 poems in Italian, made the sonnet Europe's love poem. As a scholar he hunted for lost Latin manuscripts, and he is called the father of humanism.",
+    "place": "Fontaine-de-Vaucluse",
+    "at": [
+     5.129,
+     43.922
+    ],
+    "zoom": 8,
+    "example": {
+     "author": "petrarch",
+     "title": "Canzoniere",
+     "quote": {
+      "original": "Voi ch'ascoltate in rime sparse il suono",
+      "english": "You who hear in scattered rhymes the sound",
+      "translator": "pack"
+     },
+     "note": "The first sonnet of the Canzoniere."
+    },
+    "term": "sonnet"
+   },
+   {
+    "title": "Ten storytellers",
+    "text": "Boccaccio's Decameron begins with the Black Death of 1348 in Florence: seven young women and three young men meet in the church of Santa Maria Novella and flee to the hills. There they tell ten stories a day for ten days. Its witty, worldly tales became a source for Chaucer, Shakespeare and many others.",
+    "place": "Florence, Santa Maria Novella",
+    "at": [
+     11.2494,
+     43.7745
+    ],
+    "zoom": 9,
+    "example": {
+     "author": "boccaccio",
+     "title": "Decameron",
+     "note": "One hundred tales of love, trickery and fortune, framed by the plague."
+    },
+    "term": "frame-narrative"
+   },
+   {
+    "title": "The printing press",
+    "text": "Around 1450 Johannes Gutenberg began printing with movable metal type in Mainz, and his Bible appeared about 1455. Within fifty years presses ran in more than two hundred European towns. Books became cheaper and more numerous, spreading humanism and, soon, the Reformation.",
+    "place": "Mainz",
+    "at": [
+     8.2473,
+     49.9929
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "anon",
+     "title": "Gutenberg Bible",
+     "note": "The 42-line Bible, the first major book printed in Europe with movable type."
+    }
+   },
+   {
+    "title": "The prince of humanists",
+    "text": "Desiderius Erasmus of Rotterdam worked with the printer Froben in Basel, publishing editions of the Church Fathers and the Greek New Testament in 1516. His Praise of Folly mocked monks, theologians and princes. He corresponded with scholars across Europe, the first international celebrity of the printed book.",
+    "place": "Basel",
+    "at": [
+     7.5886,
+     47.5596
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "erasmus",
+     "title": "The Praise of Folly",
+     "note": "Written in 1509 at Thomas More's house in London; its Latin title, Moriae Encomium, puns on More's name."
+    }
+   },
+   {
+    "title": "A diplomat in exile",
+    "text": "Dismissed and tortured after the Medici returned to Florence, Niccolò Machiavelli retired to his farm near San Casciano and wrote The Prince in 1513. In the evenings, he wrote, he put on courtly robes to converse with the ancients. His frank advice on power made his name a byword.",
+    "place": "Sant'Andrea in Percussina",
+    "at": [
+     11.214,
+     43.67
+    ],
+    "zoom": 9,
+    "example": {
+     "author": "machiavelli",
+     "title": "The Prince",
+     "note": "It argues that a ruler must learn to be able not to be good when necessary."
+    }
+   },
+   {
+    "title": "Orlando's madness",
+    "text": "At the court of the Este dukes in Ferrara, Ludovico Ariosto published Orlando Furioso in 1516, a vast, ironic romance of knights, sorceresses and a hippogriff. Orlando goes mad for love of Angelica, and his lost wits are found on the moon. Torquato Tasso later wrote his crusade epic Jerusalem Delivered at the same court.",
+    "place": "Ferrara",
+    "at": [
+     11.6198,
+     44.8381
+    ],
+    "zoom": 8,
+    "example": {
+     "author": "ariosto",
+     "title": "Orlando Furioso",
+     "note": "Written in ottava rima, it continues Boiardo's Orlando Innamorato."
+    },
+    "term": "ottava-rima"
+   },
+   {
+    "title": "Montaigne's tower",
+    "text": "In 1571 Michel de Montaigne retired to the tower of his chateau near Bordeaux, where Latin and Greek sayings were painted on the beams. There he wrote the Essays, published in 1580, testing his judgment on every subject. Asking 'What do I know?', he invented a new way of writing about oneself.",
+    "place": "Bordeaux",
+    "at": [
+     -0.5792,
+     44.8378
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "montaigne",
+     "title": "Essays",
+     "note": "His motto 'Que sais-je?' became the emblem of his scepticism."
+    },
+    "term": "essay"
+   },
+   {
+    "title": "The poet of the Lusiads",
+    "text": "Luís de Camões served as a soldier in Morocco, India and Macau before publishing The Lusiads in 1572. The epic celebrates Vasco da Gama's voyage to India, and the whole history of Portugal. Legend says he saved the manuscript by swimming from a shipwreck off the Mekong.",
+    "place": "Lisbon",
+    "at": [
+     -9.1393,
+     38.7223
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "camoes",
+     "title": "The Lusiads",
+     "quote": {
+      "original": "As armas e os barões assinalados",
+      "english": "The arms and the illustrious barons",
+      "translator": "pack"
+     },
+     "note": "An echo of Virgil's opening, 'Arma virumque cano'."
+    },
+    "term": "epic"
+   },
+   {
+    "title": "The poet king of Texcoco",
+    "text": "In 15th-century Mexico, Nezahualcoyotl, ruler of Texcoco, was celebrated as a poet and builder. Nahuatl songs attributed to him meditate on the brevity of life and the beauty of flowers and song. They were recorded after the Spanish conquest in manuscript collections such as the Cantares mexicanos.",
+    "place": "Texcoco",
+    "at": [
+     -98.8833,
+     19.5167
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "nezahualcoyotl",
+     "title": "Songs",
+     "note": "In Nahuatl poetry, 'flower and song' is a phrase meaning poetry itself."
+    }
+   },
+   {
+    "title": "The Peony Pavilion",
+    "text": "In Ming China, Tang Xianzu finished The Peony Pavilion in 1598, a long kunqu opera in which a girl dies of love for a man she met in a dream and returns to life. It became the most loved love story of the Chinese stage. A few years earlier, in 1592, the novel Journey to the West had been printed in Nanjing.",
+    "place": "Linchuan, Jiangxi",
+    "at": [
+     116.358,
+     27.949
+    ],
+    "zoom": 6,
+    "example": {
+     "author": "tang-xianzu",
+     "title": "The Peony Pavilion",
+     "note": "Du Liniang dreams of the scholar Liu Mengmei in a garden, pines away and is brought back to life by love."
+    }
+   },
+   {
+    "title": "Shakespeare's Globe",
+    "text": "In 1599 Shakespeare's company built the Globe on the south bank of the Thames, and there Julius Caesar, Hamlet, Othello and King Lear were played. Elizabethan London had permanent public theatres, and playwrights like Marlowe and Jonson. Shakespeare's language added thousands of phrases to English.",
+    "place": "London, Bankside",
+    "at": [
+     -0.0972,
+     51.5081
+    ],
+    "zoom": 9,
+    "example": {
+     "author": "shakespeare",
+     "title": "Hamlet",
+     "quote": {
+      "original": "To be, or not to be, that is the question",
+      "english": "",
+      "translator": ""
+     },
+     "note": "The soliloquy is in blank verse, unrhymed iambic pentameter."
+    },
+    "term": "blank-verse"
+   },
+   {
+    "title": "A knight of La Mancha",
+    "text": "Miguel de Cervantes, born in Alcalá de Henares in 1547, fought at Lepanto, was a captive in Algiers for five years and became a tax collector. In 1605 he published the first part of Don Quixote, about a country gentleman who reads so many chivalric romances that he becomes a knight. It is often called the first modern novel.",
+    "place": "Alcalá de Henares",
+    "at": [
+     -3.364,
+     40.482
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "cervantes",
+     "title": "Don Quixote",
+     "quote": {
+      "original": "En un lugar de la Mancha, de cuyo nombre no quiero acordarme",
+      "english": "In a village of La Mancha, whose name I do not care to remember",
+      "translator": "pack"
+     }
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "quiz": "lesson-era-renaissance",
+    "level": 1,
+    "type": "choice",
+    "q": "Which poet made the sonnet Europe's love poem with poems to Laura?",
+    "answer": "Petrarch",
+    "wrong": [
+     "Dante",
+     "Boccaccio",
+     "Ronsard"
+    ]
+   },
+   {
+    "quiz": "lesson-era-renaissance",
+    "level": 1,
+    "type": "choice",
+    "q": "What event frames the Decameron?",
+    "answer": "The Black Death of 1348",
+    "wrong": [
+     "The fall of Constantinople",
+     "A shipwreck",
+     "A royal wedding"
+    ]
+   },
+   {
+    "quiz": "lesson-era-renaissance",
+    "level": 2,
+    "type": "choice",
+    "q": "How many tales does the Decameron contain?",
+    "answer": "One hundred",
+    "wrong": [
+     "Ten",
+     "Twenty-four",
+     "One thousand and one"
+    ]
+   },
+   {
+    "quiz": "lesson-era-renaissance",
+    "level": 1,
+    "type": "choice",
+    "q": "In which city did Gutenberg print his Bible?",
+    "answer": "Mainz",
+    "wrong": [
+     "Strasbourg",
+     "Venice",
+     "Nuremberg"
+    ]
+   },
+   {
+    "quiz": "lesson-era-renaissance",
+    "level": 2,
+    "type": "choice",
+    "q": "Who wrote The Praise of Folly?",
+    "answer": "Erasmus",
+    "wrong": [
+     "Thomas More",
+     "Rabelais",
+     "Sebastian Brant"
+    ]
+   },
+   {
+    "quiz": "lesson-era-renaissance",
+    "level": 1,
+    "type": "choice",
+    "q": "Where did Machiavelli write The Prince?",
+    "answer": "On his farm near San Casciano, outside Florence",
+    "wrong": [
+     "In a Roman prison",
+     "At the Medici court",
+     "In exile in Venice"
+    ]
+   },
+   {
+    "quiz": "lesson-era-renaissance",
+    "level": 2,
+    "type": "choice",
+    "q": "In Orlando Furioso, where are Orlando's lost wits found?",
+    "answer": "On the moon",
+    "wrong": [
+     "In a cave",
+     "At the bottom of the sea",
+     "In Paradise"
+    ]
+   },
+   {
+    "quiz": "lesson-era-renaissance",
+    "level": 1,
+    "type": "choice",
+    "q": "What did Montaigne call his books?",
+    "answer": "Essays",
+    "wrong": [
+     "Confessions",
+     "Meditations",
+     "Thoughts"
+    ]
+   },
+   {
+    "quiz": "lesson-era-renaissance",
+    "level": 1,
+    "type": "choice",
+    "q": "Which voyage does The Lusiads celebrate?",
+    "answer": "Vasco da Gama's voyage to India",
+    "wrong": [
+     "Magellan's circumnavigation",
+     "Columbus's first voyage",
+     "Cabral's voyage to Brazil"
+    ]
+   },
+   {
+    "quiz": "lesson-era-renaissance",
+    "level": 2,
+    "type": "choice",
+    "q": "Which Nahuatl ruler was celebrated as a poet?",
+    "answer": "Nezahualcoyotl",
+    "wrong": [
+     "Moctezuma II",
+     "Cuauhtémoc",
+     "Itzcoatl"
+    ]
+   },
+   {
+    "quiz": "lesson-era-renaissance",
+    "level": 2,
+    "type": "choice",
+    "q": "Who wrote The Peony Pavilion?",
+    "answer": "Tang Xianzu",
+    "wrong": [
+     "Luo Guanzhong",
+     "Cao Xueqin",
+     "Wu Chengen"
+    ]
+   },
+   {
+    "quiz": "lesson-era-renaissance",
+    "level": 2,
+    "type": "choice",
+    "q": "Where was Cervantes held captive for five years?",
+    "answer": "Algiers",
+    "wrong": [
+     "Tunis",
+     "Constantinople",
+     "Oran"
+    ]
+   },
+   {
+    "quiz": "lesson-era-renaissance",
+    "level": 1,
+    "type": "truefalse",
+    "q": "Shakespeare's Globe stood on the south bank of the Thames.",
+    "answer": true
+   },
+   {
+    "quiz": "lesson-era-renaissance",
+    "level": 2,
+    "type": "order",
+    "q": "Order these Renaissance works, earliest first.",
+    "things": [
+     {
+      "text": "Decameron",
+      "value": 1353
+     },
+     {
+      "text": "The Prince (written)",
+      "value": 1513
+     },
+     {
+      "text": "The Lusiads",
+      "value": 1572
+     },
+     {
+      "text": "Don Quixote, Part One",
+      "value": 1605
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-era-enlightenment",
+  "name": "Baroque and Enlightenment",
+  "icon": "💡",
+  "group": "eras",
+  "level": 2,
+  "desc": "From the Baroque to the age of reason: Bunyan, Racine, Milton, Sor Juana, Bashō, Defoe, Diderot, Voltaire, Rousseau and Cao Xueqin.",
+  "pages": [
+   {
+    "title": "The pilgrim in Bedford jail",
+    "text": "John Bunyan, a tinker and Baptist preacher, spent twelve years in Bedford jail after 1660 for preaching without a licence. The Pilgrim's Progress (1678), the allegorical journey of Christian from the City of Destruction to the Celestial City, begins with a dreamer sleeping in a 'den', which Bunyan glossed as the jail. It became one of the most widely read books in English.",
+    "place": "Bedford",
+    "at": [
+     -0.4667,
+     52.135
+    ],
+    "zoom": 9,
+    "example": {
+     "author": "bunyan",
+     "title": "The Pilgrim's Progress",
+     "note": "Its places include the Slough of Despond, Vanity Fair and Doubting Castle."
+    },
+    "term": "allegory"
+   },
+   {
+    "title": "The age of Louis XIV",
+    "text": "In 17th-century France, Corneille, Racine and Molière wrote for the court of Louis XIV and the Paris public. Tragedy obeyed strict rules: five acts, alexandrine verse, and the unities of time, place and action. In 1680 the king merged rival companies into the Comédie-Française.",
+    "place": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "racine",
+     "title": "Phèdre",
+     "quote": {
+      "original": "C'est Vénus tout entière à sa proie attachée",
+      "english": "It is Venus wholly fastened on her prey",
+      "translator": "pack"
+     },
+     "note": "Phèdre describes her passion for her stepson as a goddess devouring her."
+    },
+    "term": "alexandrine"
+   },
+   {
+    "title": "Paradise lost",
+    "text": "John Milton, blind and in danger after the restoration of the monarchy in 1660, dictated Paradise Lost, published in 1667. In blank verse, the epic tells of Satan's rebellion and the fall of Adam and Eve. Milton said he wrote to justify the ways of God to men.",
+    "place": "London",
+    "at": [
+     -0.1276,
+     51.5072
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "milton",
+     "title": "Paradise Lost",
+     "quote": {
+      "original": "Of Man's first disobedience, and the fruit / Of that forbidden tree",
+      "english": "",
+      "translator": ""
+     },
+     "note": "The opening, like Homer's and Virgil's, announces the theme before invoking the Muse."
+    }
+   },
+   {
+    "title": "The Tenth Muse",
+    "text": "In colonial Mexico City, the nun Sor Juana Inés de la Cruz wrote poems, plays and a defence of women's right to learning, her Reply to Sor Filotea (1691). She was called the Tenth Muse. Her verses still taunt men who blame women for faults they cause.",
+    "place": "Mexico City",
+    "at": [
+     -99.1332,
+     19.4326
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "sor-juana",
+     "title": "Foolish Men",
+     "quote": {
+      "original": "Hombres necios que acusáis / a la mujer sin razón",
+      "english": "Foolish men who accuse women without reason",
+      "translator": "pack"
+     }
+    }
+   },
+   {
+    "title": "A hut by the river",
+    "text": "In 1680 the poet Matsuo Bashō moved to a hut in Fukagawa, on the edge of Edo, where a disciple planted a banana tree. From it he took his pen name and made the hokku, later called haiku, a serious art. In the same Genroku age, Saikaku wrote stories of the merchant class in Osaka and Chikamatsu wrote for the puppet theatre.",
+    "place": "Edo, Fukagawa",
+    "at": [
+     139.796,
+     35.682
+    ],
+    "zoom": 8,
+    "example": {
+     "author": "basho",
+     "title": "The old pond",
+     "quote": {
+      "original": "古池や蛙飛び込む水の音",
+      "english": "The old pond; a frog jumps in, the sound of water.",
+      "translator": "pack"
+     },
+     "note": "Composed in 1686: stillness, a sudden movement and a sound."
+    },
+    "term": "haiku"
+   },
+   {
+    "title": "The island of Crusoe",
+    "text": "In 1709 the sailor Alexander Selkirk was rescued after four years alone on Más a Tierra, off Chile. Daniel Defoe's Robinson Crusoe (1719), whose hero lives 28 years on an island near the Orinoco, may draw on such stories. With Defoe, Swift and Richardson, the English novel took off.",
+    "place": "Robinson Crusoe Island",
+    "at": [
+     -78.8333,
+     -33.6333
+    ],
+    "zoom": 6,
+    "example": {
+     "author": "defoe",
+     "title": "Robinson Crusoe",
+     "note": "Told by Crusoe himself, as if it were a true memoir; the island was renamed Robinson Crusoe Island in 1966."
+    }
+   },
+   {
+    "title": "The Encyclopédie",
+    "text": "From 1751 Denis Diderot and Jean d'Alembert edited the Encyclopédie, a dictionary of the sciences, arts and trades meant to change the common way of thinking. Its contributors included Voltaire, Rousseau and Montesquieu. It was banned more than once, but its 28 volumes were completed in 1772.",
+    "place": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "diderot",
+     "title": "Encyclopédie",
+     "note": "Its plates showed the tools and workshops of every craft."
+    }
+   },
+   {
+    "title": "The patriarch of Ferney",
+    "text": "Voltaire lived from 1759 at Ferney, just inside France near the Swiss border, where he could flee either country. From there he campaigned against intolerance, defending the memory of the Protestant Jean Calas. His tale Candide (1759) ridiculed the philosophy that all is for the best.",
+    "place": "Ferney",
+    "at": [
+     6.1075,
+     46.2559
+    ],
+    "zoom": 9,
+    "example": {
+     "author": "voltaire",
+     "title": "Candide",
+     "quote": {
+      "original": "Il faut cultiver notre jardin",
+      "english": "We must cultivate our garden",
+      "translator": "pack"
+     },
+     "note": "Candide's last words, after all his misfortunes."
+    }
+   },
+   {
+    "title": "Born free",
+    "text": "Jean-Jacques Rousseau, who signed himself 'citizen of Geneva', published The Social Contract and Émile in 1762; both were condemned. His novel Julie and his Confessions taught readers to value feeling, nature and sincerity. He prepared the way for Romanticism and the French Revolution.",
+    "place": "Geneva",
+    "at": [
+     6.1432,
+     46.2044
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "rousseau",
+     "title": "The Social Contract",
+     "quote": {
+      "original": "L'homme est né libre, et partout il est dans les fers",
+      "english": "Man is born free, and everywhere he is in chains",
+      "translator": "pack"
+     }
+    }
+   },
+   {
+    "title": "Dream of the Red Chamber",
+    "text": "In mid-18th-century Beijing, Cao Xueqin, whose family had fallen from wealth, wrote The Story of the Stone, later called Dream of the Red Chamber. It follows Jia Baoyu and his cousins Lin Daiyu and Xue Baochai in the gardens of a great family in decline. It circulated in manuscript until it was printed in 1791.",
+    "place": "Beijing",
+    "at": [
+     116.4074,
+     39.9042
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "cao-xueqin",
+     "title": "Dream of the Red Chamber",
+     "note": "More than four hundred characters; Redology is the study of the novel."
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "quiz": "lesson-era-enlightenment",
+    "level": 2,
+    "type": "choice",
+    "q": "Why was John Bunyan jailed in Bedford?",
+    "answer": "For preaching without a licence",
+    "wrong": [
+     "For debt",
+     "For writing a satire on the king",
+     "For fighting a duel"
+    ]
+   },
+   {
+    "quiz": "lesson-era-enlightenment",
+    "level": 2,
+    "type": "choice",
+    "q": "Which verse line is used in French classical tragedy?",
+    "answer": "The alexandrine",
+    "wrong": [
+     "The hendecasyllable",
+     "Blank verse",
+     "The hexameter"
+    ]
+   },
+   {
+    "quiz": "lesson-era-enlightenment",
+    "level": 2,
+    "type": "choice",
+    "q": "In what year did Louis XIV found the Comédie-Française?",
+    "answer": "1680",
+    "wrong": [
+     "1635",
+     "1715",
+     "1789"
+    ]
+   },
+   {
+    "quiz": "lesson-era-enlightenment",
+    "level": 1,
+    "type": "choice",
+    "q": "What did Milton set out to 'justify' in Paradise Lost?",
+    "answer": "The ways of God to men",
+    "wrong": [
+     "The English Republic",
+     "The laws of nature",
+     "The king's power"
+    ]
+   },
+   {
+    "quiz": "lesson-era-enlightenment",
+    "level": 1,
+    "type": "choice",
+    "q": "Who was called the Tenth Muse of colonial Mexico?",
+    "answer": "Sor Juana Inés de la Cruz",
+    "wrong": [
+     "Teresa of Ávila",
+     "Gabriela Mistral",
+     "Mirabai"
+    ]
+   },
+   {
+    "quiz": "lesson-era-enlightenment",
+    "level": 2,
+    "type": "choice",
+    "q": "From what did Bashō take his pen name?",
+    "answer": "A banana plant",
+    "wrong": [
+     "A mountain",
+     "A river",
+     "A temple"
+    ]
+   },
+   {
+    "quiz": "lesson-era-enlightenment",
+    "level": 1,
+    "type": "choice",
+    "q": "Which sailor's story may lie behind Robinson Crusoe?",
+    "answer": "Alexander Selkirk",
+    "wrong": [
+     "Francis Drake",
+     "Lemuel Gulliver",
+     "William Dampier"
+    ]
+   },
+   {
+    "quiz": "lesson-era-enlightenment",
+    "level": 1,
+    "type": "choice",
+    "q": "Which work did Diderot and d'Alembert edit?",
+    "answer": "The Encyclopédie",
+    "wrong": [
+     "The Dictionary of the French Academy",
+     "The Spectator",
+     "The Social Contract"
+    ]
+   },
+   {
+    "quiz": "lesson-era-enlightenment",
+    "level": 1,
+    "type": "choice",
+    "q": "Where did Voltaire live from 1759?",
+    "answer": "Ferney",
+    "wrong": [
+     "Geneva",
+     "Potsdam",
+     "London"
+    ]
+   },
+   {
+    "quiz": "lesson-era-enlightenment",
+    "level": 1,
+    "type": "choice",
+    "q": "Whose book begins 'Man is born free, and everywhere he is in chains'?",
+    "answer": "Rousseau",
+    "wrong": [
+     "Voltaire",
+     "Montesquieu",
+     "Diderot"
+    ]
+   },
+   {
+    "quiz": "lesson-era-enlightenment",
+    "level": 2,
+    "type": "choice",
+    "q": "In which year was Dream of the Red Chamber first printed?",
+    "answer": "1791",
+    "wrong": [
+     "1644",
+     "1754",
+     "1850"
+    ]
+   },
+   {
+    "quiz": "lesson-era-enlightenment",
+    "level": 2,
+    "type": "truefalse",
+    "q": "Racine, Corneille and Molière wrote for the age of Louis XIV.",
+    "answer": true
+   },
+   {
+    "quiz": "lesson-era-enlightenment",
+    "level": 2,
+    "type": "order",
+    "q": "Order these works, earliest first.",
+    "things": [
+     {
+      "text": "Paradise Lost",
+      "value": 1667
+     },
+     {
+      "text": "The Pilgrim's Progress",
+      "value": 1678
+     },
+     {
+      "text": "Robinson Crusoe",
+      "value": 1719
+     },
+     {
+      "text": "Candide",
+      "value": 1759
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-era-romanticism",
+  "name": "Romanticism: feeling, nature and nations",
+  "icon": "🌄",
+  "group": "eras",
+  "level": 1,
+  "desc": "From Werther and the Jena circle to the Lakes, Rome, Missolonghi, Hernani, Pushkin, Leopardi, Petőfi and Concord.",
+  "pages": [
+   {
+    "title": "Goethe's Weimar",
+    "text": "Goethe's novel The Sorrows of Young Werther (1774), about a young man who kills himself for love, swept Europe. Goethe settled in Weimar, where with Schiller he created German classicism. He worked on Faust, the scholar who wagers his soul with Mephistopheles, for some sixty years.",
+    "place": "Weimar",
+    "at": [
+     11.3235,
+     50.9795
+    ],
+    "zoom": 8,
+    "example": {
+     "author": "goethe",
+     "title": "Faust",
+     "quote": {
+      "original": "Zwei Seelen wohnen, ach! in meiner Brust",
+      "english": "Two souls, alas, dwell in my breast",
+      "translator": "pack"
+     },
+     "note": "Faust feels torn between earthly desire and the longing for something higher."
+    }
+   },
+   {
+    "title": "The blue flower",
+    "text": "In the 1790s at Jena, the brothers August Wilhelm and Friedrich Schlegel, Novalis, Tieck and the philosophers Fichte and Schelling formed the circle of early Romanticism. Their journal, the Athenaeum (1798–1800), called for a poetry of infinite longing. Novalis's blue flower became its symbol.",
+    "place": "Jena",
+    "at": [
+     11.5892,
+     50.9271
+    ],
+    "zoom": 8,
+    "example": {
+     "author": "novalis",
+     "title": "Heinrich von Ofterdingen",
+     "note": "The hero dreams of a blue flower and sets off in search of it and of poetry itself."
+    }
+   },
+   {
+    "title": "Lyrical Ballads",
+    "text": "In 1798 Wordsworth and Coleridge published Lyrical Ballads, poems in the language of ordinary people, including The Rime of the Ancient Mariner. In its 1800 preface Wordsworth defined poetry as the spontaneous overflow of powerful feelings. From 1799 he lived at Dove Cottage in Grasmere, among the lakes that his poetry made famous.",
+    "place": "Grasmere, Dove Cottage",
+    "at": [
+     -3.0244,
+     54.4597
+    ],
+    "zoom": 9,
+    "example": {
+     "author": "wordsworth",
+     "title": "I Wandered Lonely as a Cloud",
+     "quote": {
+      "original": "I wandered lonely as a cloud / That floats on high o'er vales and hills",
+      "english": "",
+      "translator": ""
+     },
+     "note": "Inspired by daffodils seen by Ullswater with his sister Dorothy in 1802."
+    }
+   },
+   {
+    "title": "Tales of the people",
+    "text": "Romantics looked for the soul of nations in folk songs and tales. In Kassel, the brothers Jacob and Wilhelm Grimm collected stories from storytellers such as Dorothea Viehmann and published Children's and Household Tales in 1812. Across Europe, collectors followed their example.",
+    "place": "Kassel",
+    "at": [
+     9.4797,
+     51.3127
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "grimm",
+     "title": "Children's and Household Tales",
+     "note": "Its tales include Snow White, Hansel and Gretel and Rapunzel."
+    },
+    "term": "fairy-tale"
+   },
+   {
+    "title": "Beauty is truth",
+    "text": "John Keats wrote his great odes in 1819 and died of tuberculosis in a room beside the Spanish Steps in Rome in 1821, aged 25. Shelley, who mourned him in Adonais, drowned off the Italian coast the next year. Both are buried in Rome's Protestant Cemetery.",
+    "place": "Rome, Spanish Steps",
+    "at": [
+     12.4823,
+     41.9059
+    ],
+    "zoom": 9,
+    "example": {
+     "author": "keats",
+     "title": "Ode on a Grecian Urn",
+     "quote": {
+      "original": "Beauty is truth, truth beauty",
+      "english": "",
+      "translator": ""
+     },
+     "note": "The urn's message ends the ode."
+    }
+   },
+   {
+    "title": "Byron at Missolonghi",
+    "text": "Lord Byron's Childe Harold's Pilgrimage (1812) made him famous overnight, and his gloomy, rebellious heroes created the Byronic hero. He went to fight for Greek independence and died of fever at Missolonghi in 1824. Romanticism linked poetry with freedom and the struggles of nations.",
+    "place": "Missolonghi",
+    "at": [
+     21.4241,
+     38.3687
+    ],
+    "zoom": 8,
+    "example": {
+     "author": "byron",
+     "title": "She Walks in Beauty",
+     "quote": {
+      "original": "She walks in beauty, like the night / Of cloudless climes and starry skies",
+      "english": "",
+      "translator": ""
+     }
+    }
+   },
+   {
+    "title": "The battle of Hernani",
+    "text": "On 25 February 1830, the premiere of Victor Hugo's verse drama Hernani at the Comédie-Française turned into a battle between young Romantics in red waistcoats and classical traditionalists. The play broke the rules of French tragedy. Romanticism had conquered the French stage.",
+    "place": "Paris, Comédie-Française",
+    "at": [
+     2.3363,
+     48.8634
+    ],
+    "zoom": 9,
+    "example": {
+     "author": "hugo",
+     "title": "Hernani",
+     "note": "Théophile Gautier wore a famous red waistcoat to the premiere."
+    }
+   },
+   {
+    "title": "Pushkin's Petersburg",
+    "text": "Alexander Pushkin created modern Russian literature with his novel in verse Eugene Onegin, his drama Boris Godunov and The Bronze Horseman, about the flood of 1824 in St Petersburg. He was killed in a duel in 1837. Lermontov's poem on his death made Lermontov famous and sent him into exile in the Caucasus.",
+    "place": "St Petersburg",
+    "at": [
+     30.3351,
+     59.9343
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "pushkin",
+     "title": "Eugene Onegin",
+     "quote": {
+      "original": "Мой дядя самых честных правил",
+      "english": "My uncle, a man of the most honest principles",
+      "translator": "pack"
+     },
+     "note": "The first line of the novel in verse."
+    }
+   },
+   {
+    "title": "The infinite",
+    "text": "Giacomo Leopardi grew up in his father's huge library in Recanati, in the Marche. His short poem The Infinite (1819) imagines endless spaces beyond a hedge on a hill. His pessimistic, musical poems make him the greatest Italian poet after Dante for many readers.",
+    "place": "Recanati",
+    "at": [
+     13.5486,
+     43.4036
+    ],
+    "zoom": 8,
+    "example": {
+     "author": "leopardi",
+     "title": "The Infinite",
+     "quote": {
+      "original": "Sempre caro mi fu quest'ermo colle",
+      "english": "Always dear to me was this lonely hill",
+      "translator": "pack"
+     }
+    }
+   },
+   {
+    "title": "The National Song",
+    "text": "On 15 March 1848, the young poet Sándor Petőfi recited his National Song in Pest as the Hungarian revolution began. Romantic poets were often national heroes: Mickiewicz in Poland, Petőfi in Hungary. Petőfi disappeared in battle in 1849, aged 26.",
+    "place": "Budapest, National Museum",
+    "at": [
+     19.061,
+     47.491
+    ],
+    "zoom": 9,
+    "example": {
+     "author": "petofi",
+     "title": "National Song",
+     "quote": {
+      "original": "Talpra magyar, hí a haza!",
+      "english": "Rise up, Hungarians, the homeland calls!",
+      "translator": "pack"
+     }
+    }
+   },
+   {
+    "title": "The American Renaissance",
+    "text": "In Concord, Ralph Waldo Emerson's essay Nature (1836) launched Transcendentalism, and Thoreau built his cabin at Walden Pond. Within a few years Hawthorne, Melville, Poe and Whitman were writing. American literature found its own voice.",
+    "place": "Concord, Massachusetts",
+    "at": [
+     -71.3489,
+     42.4604
+    ],
+    "zoom": 8,
+    "example": {
+     "author": "emerson",
+     "title": "Self-Reliance",
+     "quote": {
+      "original": "Trust thyself: every heart vibrates to that iron string.",
+      "english": "",
+      "translator": ""
+     }
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "quiz": "lesson-era-romanticism",
+    "level": 1,
+    "type": "choice",
+    "q": "Which novel by Goethe swept Europe in 1774?",
+    "answer": "The Sorrows of Young Werther",
+    "wrong": [
+     "Wilhelm Meister's Apprenticeship",
+     "Elective Affinities",
+     "Faust"
+    ]
+   },
+   {
+    "quiz": "lesson-era-romanticism",
+    "level": 2,
+    "type": "choice",
+    "q": "What was the symbol of German Romanticism, from Novalis?",
+    "answer": "The blue flower",
+    "wrong": [
+     "The red rose",
+     "The nightingale",
+     "The white lily"
+    ]
+   },
+   {
+    "quiz": "lesson-era-romanticism",
+    "level": 1,
+    "type": "choice",
+    "q": "Which collection did Wordsworth and Coleridge publish in 1798?",
+    "answer": "Lyrical Ballads",
+    "wrong": [
+     "Songs of Innocence",
+     "Poems, Chiefly in the Scottish Dialect",
+     "The Prelude"
+    ]
+   },
+   {
+    "quiz": "lesson-era-romanticism",
+    "level": 2,
+    "type": "choice",
+    "q": "How did Wordsworth define poetry in the 1800 preface?",
+    "answer": "The spontaneous overflow of powerful feelings",
+    "wrong": [
+     "The best words in the best order",
+     "Emotion recollected in sorrow",
+     "A speaking picture"
+    ]
+   },
+   {
+    "quiz": "lesson-era-romanticism",
+    "level": 1,
+    "type": "choice",
+    "q": "Where did Keats die in 1821?",
+    "answer": "Rome",
+    "wrong": [
+     "London",
+     "Naples",
+     "Pisa"
+    ]
+   },
+   {
+    "quiz": "lesson-era-romanticism",
+    "level": 1,
+    "type": "choice",
+    "q": "Where did Byron die in 1824?",
+    "answer": "Missolonghi",
+    "wrong": [
+     "Athens",
+     "Venice",
+     "Ravenna"
+    ]
+   },
+   {
+    "quiz": "lesson-era-romanticism",
+    "level": 2,
+    "type": "choice",
+    "q": "Which play caused a 'battle' at its premiere in 1830?",
+    "answer": "Hernani",
+    "wrong": [
+     "Ruy Blas",
+     "Cromwell",
+     "Chatterton"
+    ]
+   },
+   {
+    "quiz": "lesson-era-romanticism",
+    "level": 1,
+    "type": "choice",
+    "q": "Who wrote Eugene Onegin?",
+    "answer": "Pushkin",
+    "wrong": [
+     "Lermontov",
+     "Gogol",
+     "Turgenev"
+    ]
+   },
+   {
+    "quiz": "lesson-era-romanticism",
+    "level": 2,
+    "type": "choice",
+    "q": "In which town did Leopardi grow up?",
+    "answer": "Recanati",
+    "wrong": [
+     "Florence",
+     "Naples",
+     "Bologna"
+    ]
+   },
+   {
+    "quiz": "lesson-era-romanticism",
+    "level": 2,
+    "type": "choice",
+    "q": "Which poet recited the National Song in Pest in March 1848?",
+    "answer": "Sándor Petőfi",
+    "wrong": [
+     "Adam Mickiewicz",
+     "Mihai Eminescu",
+     "János Arany"
+    ]
+   },
+   {
+    "quiz": "lesson-era-romanticism",
+    "level": 2,
+    "type": "choice",
+    "q": "In which town did Emerson's Transcendentalism begin?",
+    "answer": "Concord, Massachusetts",
+    "wrong": [
+     "Boston",
+     "New York",
+     "Hartford"
+    ]
+   },
+   {
+    "quiz": "lesson-era-romanticism",
+    "level": 2,
+    "type": "choice",
+    "q": "Where did the Grimms gather many of their tales?",
+    "answer": "Kassel",
+    "wrong": [
+     "Berlin",
+     "Heidelberg",
+     "Munich"
+    ]
+   },
+   {
+    "quiz": "lesson-era-romanticism",
+    "level": 1,
+    "type": "truefalse",
+    "q": "Keats and Shelley are both buried in Rome.",
+    "answer": true
+   },
+   {
+    "quiz": "lesson-era-romanticism",
+    "level": 2,
+    "type": "order",
+    "q": "Order these Romantic events, earliest first.",
+    "things": [
+     {
+      "text": "Werther",
+      "value": 1774
+     },
+     {
+      "text": "Lyrical Ballads",
+      "value": 1798
+     },
+     {
+      "text": "Grimms' Tales",
+      "value": 1812
+     },
+     {
+      "text": "Battle of Hernani",
+      "value": 1830
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-era-realism",
+  "name": "Realism and Naturalism",
+  "icon": "🏙️",
+  "group": "eras",
+  "level": 1,
+  "desc": "The novel holds up a mirror to society: Balzac, Flaubert, Dickens, Tolstoy, Dostoevsky, Zola, Ibsen, Machado, Verga, Chekhov and Twain.",
+  "pages": [
+   {
+    "title": "The Human Comedy",
+    "text": "Honoré de Balzac planned The Human Comedy, some ninety novels and stories that portray all of French society, with characters returning from book to book. In Père Goriot (1835), the young Rastignac learns the laws of Paris money and ambition. He wrote through the night, fuelled by coffee.",
+    "place": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "balzac",
+     "title": "Père Goriot",
+     "note": "At the end Rastignac looks down on Paris from the Père Lachaise cemetery and challenges it: 'It's between the two of us now!'"
+    }
+   },
+   {
+    "title": "Emma Bovary's Normandy",
+    "text": "Gustave Flaubert spent five years on Madame Bovary, about a doctor's wife in Normandy who seeks the passions of novels in adultery and debt. Its serialisation in 1856 led to a trial for offence to public morals, and an acquittal in 1857. Flaubert's search for the exact word set a standard for the novel.",
+    "place": "Rouen",
+    "at": [
+     1.0993,
+     49.4432
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "flaubert",
+     "title": "Madame Bovary",
+     "note": "Yonville, the village of the novel, is imaginary, and Emma meets her lover in Rouen cathedral and a closed carriage."
+    }
+   },
+   {
+    "title": "Dickens's London",
+    "text": "Charles Dickens published his novels in monthly or weekly parts, read aloud in homes across Britain and America. Oliver Twist, Bleak House and Little Dorrit attacked workhouses, courts and debtors' prisons. A Tale of Two Cities (1859) moves between London and revolutionary Paris.",
+    "place": "London",
+    "at": [
+     -0.1276,
+     51.5072
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "dickens",
+     "title": "A Tale of Two Cities",
+     "quote": {
+      "original": "It was the best of times, it was the worst of times",
+      "english": "",
+      "translator": ""
+     },
+     "note": "Antithesis piled up in a long opening sentence."
+    }
+   },
+   {
+    "title": "Yasnaya Polyana",
+    "text": "On his estate south of Moscow, Leo Tolstoy wrote War and Peace (1865–1869) and Anna Karenina (1875–1877). War and Peace follows families through Napoleon's invasion of Russia; Anna Karenina sets a fatal love affair against Levin's search for meaning. He is buried in the woods there, in a grave without a cross.",
+    "place": "Yasnaya Polyana",
+    "at": [
+     37.525,
+     54.075
+    ],
+    "zoom": 8,
+    "example": {
+     "author": "tolstoy",
+     "title": "Anna Karenina",
+     "quote": {
+      "original": "Все счастливые семьи похожи друг на друга, каждая несчастливая семья несчастлива по-своему.",
+      "english": "Happy families are all alike; every unhappy family is unhappy in its own way.",
+      "translator": "Constance Garnett (1901)"
+     }
+    }
+   },
+   {
+    "title": "Raskolnikov's city",
+    "text": "Fyodor Dostoevsky, who had faced a mock execution and four years of Siberian prison camp, set Crime and Punishment (1866) in the poor streets around the Haymarket of St Petersburg. A student murders a pawnbroker to prove he is extraordinary, and is tormented by conscience. Dostoevsky's novels are dramas of ideas.",
+    "place": "St Petersburg, Haymarket",
+    "at": [
+     30.317,
+     59.927
+    ],
+    "zoom": 9,
+    "example": {
+     "author": "dostoevsky",
+     "title": "Crime and Punishment",
+     "note": "Raskolnikov's route to the pawnbroker's house can still be walked, about 730 steps by his count."
+    }
+   },
+   {
+    "title": "Zola at Médan",
+    "text": "Émile Zola wrote the Rougon-Macquart, twenty novels about the natural and social history of a family under the Second Empire, studying heredity and environment like a scientist. In his house at Médan he gathered young writers, including Maupassant, for Les Soirées de Médan (1880). This was naturalism.",
+    "place": "Médan",
+    "at": [
+     1.99,
+     48.955
+    ],
+    "zoom": 9,
+    "example": {
+     "author": "zola",
+     "title": "Germinal",
+     "note": "A miners' strike in northern France; Zola went down a mine at Anzin to research it."
+    }
+   },
+   {
+    "title": "A Doll's House",
+    "text": "Henrik Ibsen's A Doll's House premiered at the Royal Theatre in Copenhagen in 1879. Nora leaves her husband and children, slamming the door, to become a human being. Ibsen brought realism to the stage with prose dialogue and social problems.",
+    "place": "Copenhagen, Royal Theatre",
+    "at": [
+     12.586,
+     55.6795
+    ],
+    "zoom": 9,
+    "example": {
+     "author": "ibsen",
+     "title": "A Doll's House",
+     "note": "The door Nora slams at the end was said to be heard across Europe."
+    }
+   },
+   {
+    "title": "Machado's Rio",
+    "text": "Joaquim Maria Machado de Assis, the grandson of freed slaves, rose to become Brazil's greatest novelist and first president of its Academy of Letters. The Posthumous Memoirs of Brás Cubas (1881) is narrated by a dead man, and Dom Casmurro (1899) by a jealous husband. His irony was decades ahead of its time.",
+    "place": "Rio de Janeiro",
+    "at": [
+     -43.1729,
+     -22.9068
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "machado-de-assis",
+     "title": "Dom Casmurro",
+     "note": "Did Capitu betray her husband? The narrator cannot be trusted, and readers still argue."
+    }
+   },
+   {
+    "title": "The fishermen of Aci Trezza",
+    "text": "Giovanni Verga's The House by the Medlar Tree (1881) follows a family of Sicilian fishermen ruined by the loss of a boat and its cargo. Italian verismo, like French naturalism, gave voice to the poor. Verga let the villagers' speech and proverbs tell the story.",
+    "place": "Aci Trezza",
+    "at": [
+     15.16,
+     37.564
+    ],
+    "zoom": 9,
+    "example": {
+     "author": "verga",
+     "title": "The House by the Medlar Tree",
+     "note": "The family is the Malavoglia, and the boat is called the Provvidenza."
+    }
+   },
+   {
+    "title": "The Moscow Art Theatre",
+    "text": "Anton Chekhov's The Seagull failed in St Petersburg in 1896 but triumphed at Stanislavsky's new Moscow Art Theatre in 1898. Chekhov's plays and stories show ordinary lives, missed chances and unspoken feelings. The seagull became the theatre's emblem.",
+    "place": "Moscow",
+    "at": [
+     37.61,
+     55.76
+    ],
+    "zoom": 8,
+    "example": {
+     "author": "chekhov",
+     "title": "The Seagull",
+     "note": "Chekhov called it a comedy, though it ends with a suicide."
+    }
+   },
+   {
+    "title": "The great river",
+    "text": "Mark Twain grew up in Hannibal on the Mississippi, the model of St Petersburg in Tom Sawyer. Adventures of Huckleberry Finn (1884) is told in the vernacular voice of a boy who flees down the river on a raft with Jim, who has escaped slavery. Hemingway said all modern American literature comes from it.",
+    "place": "Hannibal, Missouri",
+    "at": [
+     -91.3585,
+     39.7084
+    ],
+    "zoom": 8,
+    "example": {
+     "author": "twain",
+     "title": "Adventures of Huckleberry Finn",
+     "note": "Huck decides he will go to hell rather than betray Jim."
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "quiz": "lesson-era-realism",
+    "level": 1,
+    "type": "choice",
+    "q": "What did Balzac call his cycle of novels?",
+    "answer": "The Human Comedy",
+    "wrong": [
+     "The Rougon-Macquart",
+     "In Search of Lost Time",
+     "The Divine Comedy"
+    ]
+   },
+   {
+    "quiz": "lesson-era-realism",
+    "level": 1,
+    "type": "choice",
+    "q": "Why was Flaubert put on trial in 1857?",
+    "answer": "For offence to public morals in Madame Bovary",
+    "wrong": [
+     "For libel",
+     "For insulting the emperor",
+     "For plagiarism"
+    ]
+   },
+   {
+    "quiz": "lesson-era-realism",
+    "level": 1,
+    "type": "choice",
+    "q": "Which novel begins 'It was the best of times, it was the worst of times'?",
+    "answer": "A Tale of Two Cities",
+    "wrong": [
+     "Bleak House",
+     "Great Expectations",
+     "Oliver Twist"
+    ]
+   },
+   {
+    "quiz": "lesson-era-realism",
+    "level": 1,
+    "type": "choice",
+    "q": "On which estate did Tolstoy write War and Peace?",
+    "answer": "Yasnaya Polyana",
+    "wrong": [
+     "Melikhovo",
+     "Spasskoye",
+     "Tarkhany"
+    ]
+   },
+   {
+    "quiz": "lesson-era-realism",
+    "level": 2,
+    "type": "choice",
+    "q": "Which experience did Dostoevsky survive in 1849?",
+    "answer": "A mock execution",
+    "wrong": [
+     "A shipwreck",
+     "A duel",
+     "A cholera epidemic"
+    ]
+   },
+   {
+    "quiz": "lesson-era-realism",
+    "level": 2,
+    "type": "choice",
+    "q": "What is Zola's 20-novel cycle called?",
+    "answer": "The Rougon-Macquart",
+    "wrong": [
+     "The Human Comedy",
+     "The Thibaults",
+     "Les Misérables"
+    ]
+   },
+   {
+    "quiz": "lesson-era-realism",
+    "level": 2,
+    "type": "choice",
+    "q": "Where did A Doll's House premiere?",
+    "answer": "Copenhagen",
+    "wrong": [
+     "Oslo",
+     "Stockholm",
+     "Berlin"
+    ]
+   },
+   {
+    "quiz": "lesson-era-realism",
+    "level": 2,
+    "type": "choice",
+    "q": "Who narrates The Posthumous Memoirs of Brás Cubas?",
+    "answer": "A dead man",
+    "wrong": [
+     "A dog",
+     "A slave",
+     "A child"
+    ]
+   },
+   {
+    "quiz": "lesson-era-realism",
+    "level": 2,
+    "type": "choice",
+    "q": "Which Italian movement did Verga lead?",
+    "answer": "Verismo",
+    "wrong": [
+     "Futurism",
+     "Hermeticism",
+     "Neorealism"
+    ]
+   },
+   {
+    "quiz": "lesson-era-realism",
+    "level": 1,
+    "type": "choice",
+    "q": "Which theatre made Chekhov's Seagull a success?",
+    "answer": "The Moscow Art Theatre",
+    "wrong": [
+     "The Bolshoi",
+     "The Alexandrinsky Theatre",
+     "The Maly Theatre"
+    ]
+   },
+   {
+    "quiz": "lesson-era-realism",
+    "level": 1,
+    "type": "choice",
+    "q": "In which town did Mark Twain grow up?",
+    "answer": "Hannibal, Missouri",
+    "wrong": [
+     "Hartford, Connecticut",
+     "St Louis, Missouri",
+     "Elmira, New York"
+    ]
+   },
+   {
+    "quiz": "lesson-era-realism",
+    "level": 2,
+    "type": "truefalse",
+    "q": "Les Soirées de Médan was a collection of stories by Zola and young naturalists, including Maupassant.",
+    "answer": true
+   },
+   {
+    "quiz": "lesson-era-realism",
+    "level": 2,
+    "type": "order",
+    "q": "Order these novels, earliest first.",
+    "things": [
+     {
+      "text": "Père Goriot",
+      "value": 1835
+     },
+     {
+      "text": "Madame Bovary",
+      "value": 1857
+     },
+     {
+      "text": "Crime and Punishment",
+      "value": 1866
+     },
+     {
+      "text": "Huckleberry Finn",
+      "value": 1884
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-era-modernism",
+  "name": "Modernism: breaking the mould",
+  "icon": "🌀",
+  "group": "eras",
+  "level": 2,
+  "desc": "Kafka, Proust, Joyce, Woolf, Pessoa, Harlem, Lu Xun, Akutagawa, Faulkner, Lorca and the poets under Stalin.",
+  "pages": [
+   {
+    "title": "Kafka's Prague",
+    "text": "Franz Kafka, a German-speaking Jewish insurance official in Prague, wrote stories and novels of guilt, bureaucracy and transformation. The Metamorphosis (1915) begins with a man who wakes as a giant insect; The Trial follows a man arrested for a crime no one names. He asked his friend Max Brod to burn his manuscripts, and Brod published them.",
+    "place": "Prague",
+    "at": [
+     14.4378,
+     50.0755
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "kafka",
+     "title": "The Metamorphosis",
+     "quote": {
+      "original": "Als Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich in seinem Bett zu einem ungeheueren Ungeziefer verwandelt.",
+      "english": "When Gregor Samsa woke one morning from troubled dreams, he found himself changed in his bed into a monstrous vermin.",
+      "translator": "pack"
+     }
+    }
+   },
+   {
+    "title": "Combray",
+    "text": "Marcel Proust spent his childhood holidays in Illiers, which became Combray in In Search of Lost Time; the town later added the name to its own. In the novel, a madeleine dipped in tea brings back the whole of childhood. The seven volumes appeared from 1913 to 1927.",
+    "place": "Illiers-Combray",
+    "at": [
+     1.245,
+     48.299
+    ],
+    "zoom": 8,
+    "example": {
+     "author": "proust",
+     "title": "Swann's Way",
+     "quote": {
+      "original": "Longtemps, je me suis couché de bonne heure.",
+      "english": "For a long time I went to bed early.",
+      "translator": "pack"
+     }
+    }
+   },
+   {
+    "title": "Bloomsday",
+    "text": "James Joyce's Ulysses (1922) follows Leopold Bloom through Dublin on one day, 16 June 1904, each episode echoing the Odyssey. It opens at a Martello tower in Sandycove, where Joyce had briefly lived. Its stream of consciousness and parodies of style changed the novel.",
+    "place": "Sandycove, Martello Tower",
+    "at": [
+     -6.114,
+     53.2885
+    ],
+    "zoom": 10,
+    "example": {
+     "author": "joyce",
+     "title": "Ulysses",
+     "quote": {
+      "original": "Stately, plump Buck Mulligan came from the stairhead, bearing a bowl of lather on which a mirror and a razor lay crossed.",
+      "english": "",
+      "translator": ""
+     }
+    },
+    "term": "stream-of-consciousness"
+   },
+   {
+    "title": "Bloomsbury",
+    "text": "Virginia Woolf, at the centre of the Bloomsbury Group, wanted fiction to capture the flow of consciousness. Mrs Dalloway (1925) follows a London hostess through one June day in 1923. Woolf and her husband Leonard printed books by hand at their Hogarth Press.",
+    "place": "London, Bloomsbury",
+    "at": [
+     -0.126,
+     51.522
+    ],
+    "zoom": 9,
+    "example": {
+     "author": "woolf",
+     "title": "Mrs Dalloway",
+     "quote": {
+      "original": "Mrs Dalloway said she would buy the flowers herself.",
+      "english": "",
+      "translator": ""
+     }
+    }
+   },
+   {
+    "title": "A trunk of heteronyms",
+    "text": "Fernando Pessoa published little in his lifetime, but after his death in 1935 a trunk was found with more than 25,000 papers. He wrote as dozens of heteronyms, invented poets with their own biographies and styles: Alberto Caeiro, Ricardo Reis, Álvaro de Campos. In 1915 he helped launch Portuguese modernism with the magazine Orpheu.",
+    "place": "Lisbon",
+    "at": [
+     -9.1393,
+     38.7223
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "pessoa",
+     "title": "The Book of Disquiet",
+     "note": "A diary of fragments attributed to the assistant bookkeeper Bernardo Soares, published only in 1982."
+    }
+   },
+   {
+    "title": "Harlem",
+    "text": "In the 1920s, Harlem became the capital of Black America and of the Harlem Renaissance. Langston Hughes brought blues and jazz rhythms into poetry, Zora Neale Hurston collected folklore, and Alain Locke's anthology The New Negro (1925) gave the movement its manifesto.",
+    "place": "Harlem, New York",
+    "at": [
+     -73.9465,
+     40.8116
+    ],
+    "zoom": 9,
+    "example": {
+     "author": "langston-hughes",
+     "title": "The Negro Speaks of Rivers",
+     "quote": {
+      "original": "I've known rivers ancient as the world and older than the flow of human blood in human veins.",
+      "english": "",
+      "translator": ""
+     },
+     "note": "Written when Hughes was seventeen, on a train crossing the Mississippi."
+    }
+   },
+   {
+    "title": "A Madman's Diary",
+    "text": "In 1918 Lu Xun published A Madman's Diary in the magazine New Youth, the first major story in modern vernacular Chinese. Its narrator believes that everyone around him is a cannibal and finds the words 'eat people' between the lines of the classics. The May Fourth Movement of 1919 made the vernacular the language of new literature.",
+    "place": "Beijing",
+    "at": [
+     116.4074,
+     39.9042
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "lu-xun",
+     "title": "A Madman's Diary",
+     "note": "It ends with the cry 'Save the children...'."
+    }
+   },
+   {
+    "title": "Rashōmon",
+    "text": "In Tokyo in 1915, the young Ryūnosuke Akutagawa published Rashōmon, a story set at the ruined southern gate of old Kyoto. He rewrote old Japanese tales with modern psychology. Japan's top literary prize for new writers, the Akutagawa Prize, bears his name.",
+    "place": "Kyoto, Rashōmon gate site",
+    "at": [
+     135.742,
+     34.981
+    ],
+    "zoom": 9,
+    "example": {
+     "author": "akutagawa",
+     "title": "In a Grove",
+     "note": "A killing told by contradictory witnesses: Kurosawa's film Rashōmon combined it with Rashōmon."
+    }
+   },
+   {
+    "title": "Yoknapatawpha",
+    "text": "William Faulkner invented Yoknapatawpha County, modelled on the country around Oxford, Mississippi, where he lived at Rowan Oak. The Sound and the Fury (1929) tells the fall of the Compson family in four parts, the first narrated by Benjy, a mentally disabled man. Faulkner brought modernist technique to the history of the American South.",
+    "place": "Oxford, Mississippi",
+    "at": [
+     -89.5192,
+     34.3665
+    ],
+    "zoom": 9,
+    "example": {
+     "author": "faulkner",
+     "title": "The Sound and the Fury",
+     "note": "Its title comes from Macbeth: life is a tale told by an idiot, full of sound and fury."
+    }
+   },
+   {
+    "title": "Green, how I want you green",
+    "text": "Federico García Lorca, from near Granada, joined Andalusian folk song and avant-garde imagery in his Gypsy Ballads (1928). He was one of the Generation of '27, poets who honoured Góngora on the tricentenary of his death. In 1936, at the start of the Civil War, he was shot near Granada by Nationalists.",
+    "place": "Granada",
+    "at": [
+     -3.5986,
+     37.1773
+    ],
+    "zoom": 8,
+    "example": {
+     "author": "lorca",
+     "title": "Gypsy Ballads",
+     "quote": {
+      "original": "Verde que te quiero verde.",
+      "english": "Green, how I want you green.",
+      "translator": "pack"
+     },
+     "note": "The refrain of the Sleepwalking Ballad."
+    }
+   },
+   {
+    "title": "Poets under Stalin",
+    "text": "In the Soviet Union, socialist realism became compulsory in 1934. Osip Mandelstam was arrested that year for an epigram about Stalin and died in a transit camp in 1938. Bulgakov wrote The Master and Margarita for the drawer, and Akhmatova's Requiem was memorised by friends rather than written down.",
+    "place": "Moscow",
+    "at": [
+     37.6173,
+     55.7558
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "mandelstam",
+     "title": "The Stalin Epigram",
+     "note": "Mandelstam read it to a small circle of friends in 1933; within months he was arrested."
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "quiz": "lesson-era-modernism",
+    "level": 1,
+    "type": "choice",
+    "q": "Who wrote The Metamorphosis?",
+    "answer": "Franz Kafka",
+    "wrong": [
+     "Robert Musil",
+     "Thomas Mann",
+     "Stefan Zweig"
+    ]
+   },
+   {
+    "quiz": "lesson-era-modernism",
+    "level": 1,
+    "type": "choice",
+    "q": "Which food brings back the narrator's childhood in Proust?",
+    "answer": "A madeleine dipped in tea",
+    "wrong": [
+     "A croissant",
+     "A cup of chocolate",
+     "A slice of brioche"
+    ]
+   },
+   {
+    "quiz": "lesson-era-modernism",
+    "level": 1,
+    "type": "choice",
+    "q": "On what date is Ulysses set?",
+    "answer": "16 June 1904",
+    "wrong": [
+     "1 May 1916",
+     "24 April 1916",
+     "2 February 1922"
+    ]
+   },
+   {
+    "quiz": "lesson-era-modernism",
+    "level": 2,
+    "type": "choice",
+    "q": "Where does Ulysses begin?",
+    "answer": "A Martello tower at Sandycove",
+    "wrong": [
+     "Trinity College",
+     "Eccles Street",
+     "The Ormond Hotel"
+    ]
+   },
+   {
+    "quiz": "lesson-era-modernism",
+    "level": 1,
+    "type": "choice",
+    "q": "Which group of artists and writers was Virginia Woolf part of?",
+    "answer": "The Bloomsbury Group",
+    "wrong": [
+     "The Inklings",
+     "The Pre-Raphaelites",
+     "The Lost Generation"
+    ]
+   },
+   {
+    "quiz": "lesson-era-modernism",
+    "level": 2,
+    "type": "choice",
+    "q": "What did Pessoa call the invented poets he wrote as?",
+    "answer": "Heteronyms",
+    "wrong": [
+     "Pseudonyms",
+     "Avatars",
+     "Personae"
+    ]
+   },
+   {
+    "quiz": "lesson-era-modernism",
+    "level": 1,
+    "type": "choice",
+    "q": "In which neighbourhood did the Harlem Renaissance flourish?",
+    "answer": "Harlem, New York",
+    "wrong": [
+     "Chicago's South Side",
+     "New Orleans",
+     "Washington, D.C."
+    ]
+   },
+   {
+    "quiz": "lesson-era-modernism",
+    "level": 2,
+    "type": "choice",
+    "q": "Which story began modern Chinese vernacular fiction in 1918?",
+    "answer": "A Madman's Diary",
+    "wrong": [
+     "The True Story of Ah Q",
+     "Rickshaw Boy",
+     "Family"
+    ]
+   },
+   {
+    "quiz": "lesson-era-modernism",
+    "level": 2,
+    "type": "choice",
+    "q": "Which prize is named after a Japanese writer of the 1910s and 1920s?",
+    "answer": "The Akutagawa Prize",
+    "wrong": [
+     "The Kawabata Prize",
+     "The Sōseki Prize",
+     "The Mishima Prize"
+    ]
+   },
+   {
+    "quiz": "lesson-era-modernism",
+    "level": 1,
+    "type": "choice",
+    "q": "What is Faulkner's imaginary county called?",
+    "answer": "Yoknapatawpha",
+    "wrong": [
+     "Macondo",
+     "Wessex",
+     "Winesburg"
+    ]
+   },
+   {
+    "quiz": "lesson-era-modernism",
+    "level": 2,
+    "type": "choice",
+    "q": "Which poet was arrested in 1934 for an epigram about Stalin?",
+    "answer": "Osip Mandelstam",
+    "wrong": [
+     "Boris Pasternak",
+     "Vladimir Mayakovsky",
+     "Sergei Yesenin"
+    ]
+   },
+   {
+    "quiz": "lesson-era-modernism",
+    "level": 1,
+    "type": "truefalse",
+    "q": "Lorca was killed near Granada at the start of the Spanish Civil War.",
+    "answer": true
+   },
+   {
+    "quiz": "lesson-era-modernism",
+    "level": 2,
+    "type": "order",
+    "q": "Order these modernist works, earliest first.",
+    "things": [
+     {
+      "text": "A Madman's Diary",
+      "value": 1918
+     },
+     {
+      "text": "Ulysses",
+      "value": 1922
+     },
+     {
+      "text": "Mrs Dalloway",
+      "value": 1925
+     },
+     {
+      "text": "The Sound and the Fury",
+      "value": 1929
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-era-postwar",
+  "name": "After the war: witness, absurdity and new voices",
+  "icon": "🕊️",
+  "group": "eras",
+  "level": 2,
+  "desc": "Existentialism, the absurd, witness literature, postcolonial voices, the Latin American Boom and the first Nobels for Asia and the Arab world.",
+  "pages": [
+   {
+    "title": "Existentialists at the café",
+    "text": "After the Liberation, Jean-Paul Sartre and Simone de Beauvoir wrote at the Café de Flore in Saint-Germain-des-Prés. Existentialism held that existence comes before essence: we are condemned to be free and must create our own values. Beauvoir's The Second Sex (1949) founded modern feminist thought.",
+    "place": "Paris, Café de Flore",
+    "at": [
+     2.3326,
+     48.854
+    ],
+    "zoom": 11,
+    "example": {
+     "author": "beauvoir",
+     "title": "The Second Sex",
+     "quote": {
+      "original": "On ne naît pas femme : on le devient.",
+      "english": "One is not born, but becomes, a woman.",
+      "translator": "pack"
+     }
+    }
+   },
+   {
+    "title": "Waiting for Godot",
+    "text": "On 5 January 1953, Samuel Beckett's Waiting for Godot opened at the small Théâtre de Babylone in Paris. Two tramps wait by a tree for someone who never comes. The critic Martin Esslin later grouped Beckett, Ionesco and others as the theatre of the absurd.",
+    "place": "Paris, Théâtre de Babylone",
+    "at": [
+     2.329,
+     48.851
+    ],
+    "zoom": 10,
+    "example": {
+     "author": "beckett",
+     "title": "Waiting for Godot",
+     "quote": {
+      "original": "Nothing to be done.",
+      "english": "",
+      "translator": ""
+     },
+     "note": "Estragon's first line, about his boot, is also the theme of the play."
+    },
+    "term": "theatre-of-the-absurd"
+   },
+   {
+    "title": "If this is a man",
+    "text": "Primo Levi, a chemist from Turin, was deported to Auschwitz in 1944 and survived. In If This Is a Man (1947) he described the camp with the precision of a scientist. Witness literature became one of the great tasks of postwar writing.",
+    "place": "Turin",
+    "at": [
+     7.6869,
+     45.0703
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "primo-levi",
+     "title": "If This Is a Man",
+     "note": "First published by a small Turin publisher after Einaudi turned it down."
+    }
+   },
+   {
+    "title": "The Tin Drum",
+    "text": "Günter Grass's The Tin Drum (1959) is narrated by Oskar Matzerath, who stops growing at three and drums his way through Nazi-era Danzig. Grass belonged to the Group 47 of German writers who rebuilt the language after Nazism. He received the Nobel Prize in 1999.",
+    "place": "Gdańsk",
+    "at": [
+     18.6466,
+     54.352
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "grass",
+     "title": "The Tin Drum",
+     "note": "Oskar's scream can shatter glass."
+    }
+   },
+   {
+    "title": "Things fall apart",
+    "text": "Chinua Achebe, born in the Igbo town of Ogidi, published Things Fall Apart in London in 1958. It tells of the proud wrestler Okonkwo and the coming of British colonial rule and missionaries. It became the most read African novel and a founding work of postcolonial literature.",
+    "place": "Ogidi",
+    "at": [
+     6.87,
+     6.15
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "achebe",
+     "title": "Things Fall Apart",
+     "quote": {
+      "original": "Okonkwo was well known throughout the nine villages and even beyond.",
+      "english": "",
+      "translator": ""
+     },
+     "note": "Its title comes from Yeats's poem The Second Coming."
+    }
+   },
+   {
+    "title": "The Library of Babel",
+    "text": "Jorge Luis Borges, director of Argentina's National Library from 1955, imagined in Ficciones (1944) a universe made of a library, labyrinths and infinite books. His short, erudite fictions influenced writers around the world. Translations into French and English in the 1950s and 1960s made him famous.",
+    "place": "Buenos Aires",
+    "at": [
+     -58.3816,
+     -34.6037
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "borges",
+     "title": "The Library of Babel",
+     "quote": {
+      "original": "El universo (que otros llaman la Biblioteca)",
+      "english": "The universe (which others call the Library)",
+      "translator": "pack"
+     }
+    }
+   },
+   {
+    "title": "Macondo",
+    "text": "Gabriel García Márquez, born in Aracataca, Colombia, made it the model of Macondo in One Hundred Years of Solitude (1967), the saga of seven generations of the Buendía family. Its success made the Latin American Boom a world event. It is a classic of magical realism.",
+    "place": "Aracataca",
+    "at": [
+     -74.1906,
+     10.591
+    ],
+    "zoom": 8,
+    "example": {
+     "author": "garcia-marquez",
+     "title": "One Hundred Years of Solitude",
+     "quote": {
+      "original": "Muchos años después, frente al pelotón de fusilamiento, el coronel Aureliano Buendía había de recordar",
+      "english": "Many years later, facing the firing squad, Colonel Aureliano Buendía was to remember",
+      "translator": "pack"
+     }
+    },
+    "term": "magical-realism"
+   },
+   {
+    "title": "Invisible Man",
+    "text": "Ralph Ellison's Invisible Man (1952) follows a nameless Black narrator from the South to Harlem, where no one truly sees him. James Baldwin's essays and novels examined race, religion and sexuality. Their work prepared the literature of the civil rights era.",
+    "place": "Harlem, New York",
+    "at": [
+     -73.9465,
+     40.8116
+    ],
+    "zoom": 9,
+    "example": {
+     "author": "ellison",
+     "title": "Invisible Man",
+     "quote": {
+      "original": "I am an invisible man.",
+      "english": "",
+      "translator": ""
+     },
+     "note": "The narrator lives in a basement lit by 1,369 light bulbs."
+    }
+   },
+   {
+    "title": "Doctor Zhivago",
+    "text": "Boris Pasternak wrote Doctor Zhivago at his dacha in Peredelkino, the writers' village near Moscow. Rejected in the Soviet Union, it was first published in Italian in Milan in 1957. Awarded the Nobel Prize in 1958, Pasternak was forced to decline it.",
+    "place": "Peredelkino",
+    "at": [
+     37.35,
+     55.65
+    ],
+    "zoom": 9,
+    "example": {
+     "author": "pasternak",
+     "title": "Doctor Zhivago",
+     "note": "The novel ends with the poems of Yuri Zhivago."
+    }
+   },
+   {
+    "title": "Snow country",
+    "text": "Yasunari Kawabata set Snow Country (1937–1948) in a hot-spring town in the mountains of Niigata, reached by a long railway tunnel. In 1968 he became the first Japanese writer to receive the Nobel Prize. His spare, lyrical prose drew on haiku and the old court literature.",
+    "place": "Yuzawa",
+    "at": [
+     138.809,
+     36.933
+    ],
+    "zoom": 8,
+    "example": {
+     "author": "kawabata",
+     "title": "Snow Country",
+     "quote": {
+      "original": "国境の長いトンネルを抜けると雪国であった。",
+      "english": "Through the long tunnel at the border lay the snow country.",
+      "translator": "pack"
+     }
+    }
+   },
+   {
+    "title": "Cairo's alleys",
+    "text": "Naguib Mahfouz, born in the old Cairo district of Gamaliya, wrote the Cairo Trilogy (1956–1957), named after streets of the old city, about a merchant's family between the two world wars. In 1988 he became the first Arab writer to receive the Nobel Prize. In 1994 he survived an assassination attempt.",
+    "place": "Cairo, Gamaliya",
+    "at": [
+     31.26,
+     30.05
+    ],
+    "zoom": 9,
+    "example": {
+     "author": "mahfouz",
+     "title": "Palace Walk",
+     "note": "The patriarch Ahmad Abd al-Jawad is a tyrant at home and a pleasure-seeker outside it."
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "quiz": "lesson-era-postwar",
+    "level": 1,
+    "type": "choice",
+    "q": "Which café is linked with Sartre and Beauvoir?",
+    "answer": "Café de Flore",
+    "wrong": [
+     "Café de la Paix",
+     "La Coupole",
+     "Le Procope"
+    ]
+   },
+   {
+    "quiz": "lesson-era-postwar",
+    "level": 1,
+    "type": "choice",
+    "q": "Where did Waiting for Godot premiere in 1953?",
+    "answer": "Théâtre de Babylone, Paris",
+    "wrong": [
+     "Royal Court, London",
+     "Abbey Theatre, Dublin",
+     "Odéon, Paris"
+    ]
+   },
+   {
+    "quiz": "lesson-era-postwar",
+    "level": 2,
+    "type": "choice",
+    "q": "Who wrote If This Is a Man?",
+    "answer": "Primo Levi",
+    "wrong": [
+     "Elie Wiesel",
+     "Paul Celan",
+     "Imre Kertész"
+    ]
+   },
+   {
+    "quiz": "lesson-era-postwar",
+    "level": 1,
+    "type": "choice",
+    "q": "In which city is The Tin Drum mainly set?",
+    "answer": "Danzig (Gdańsk)",
+    "wrong": [
+     "Berlin",
+     "Hamburg",
+     "Munich"
+    ]
+   },
+   {
+    "quiz": "lesson-era-postwar",
+    "level": 1,
+    "type": "choice",
+    "q": "Who is the hero of Things Fall Apart?",
+    "answer": "Okonkwo",
+    "wrong": [
+     "Ezeulu",
+     "Obi",
+     "Nwoye"
+    ]
+   },
+   {
+    "quiz": "lesson-era-postwar",
+    "level": 2,
+    "type": "choice",
+    "q": "Which poem gave Achebe the title Things Fall Apart?",
+    "answer": "Yeats's The Second Coming",
+    "wrong": [
+     "Eliot's The Waste Land",
+     "Shelley's Ozymandias",
+     "Kipling's If"
+    ]
+   },
+   {
+    "quiz": "lesson-era-postwar",
+    "level": 2,
+    "type": "choice",
+    "q": "What position did Borges hold from 1955?",
+    "answer": "Director of the National Library",
+    "wrong": [
+     "Ambassador to France",
+     "Minister of Culture",
+     "Rector of the university"
+    ]
+   },
+   {
+    "quiz": "lesson-era-postwar",
+    "level": 1,
+    "type": "choice",
+    "q": "Which town was the model for Macondo?",
+    "answer": "Aracataca",
+    "wrong": [
+     "Cartagena",
+     "Barranquilla",
+     "Sucre"
+    ]
+   },
+   {
+    "quiz": "lesson-era-postwar",
+    "level": 2,
+    "type": "choice",
+    "q": "Where was Doctor Zhivago first published?",
+    "answer": "Milan",
+    "wrong": [
+     "Paris",
+     "New York",
+     "London"
+    ]
+   },
+   {
+    "quiz": "lesson-era-postwar",
+    "level": 1,
+    "type": "choice",
+    "q": "Who was the first Japanese Nobel laureate in literature?",
+    "answer": "Yasunari Kawabata",
+    "wrong": [
+     "Yukio Mishima",
+     "Kenzaburō Ōe",
+     "Jun'ichirō Tanizaki"
+    ]
+   },
+   {
+    "quiz": "lesson-era-postwar",
+    "level": 1,
+    "type": "choice",
+    "q": "Who was the first Arab writer to win the Nobel Prize in Literature?",
+    "answer": "Naguib Mahfouz",
+    "wrong": [
+     "Taha Hussein",
+     "Tayeb Salih",
+     "Mahmoud Darwish"
+    ]
+   },
+   {
+    "quiz": "lesson-era-postwar",
+    "level": 2,
+    "type": "truefalse",
+    "q": "Invisible Man was written by James Baldwin.",
+    "answer": false,
+    "note": "It was written by Ralph Ellison (1952)."
+   },
+   {
+    "quiz": "lesson-era-postwar",
+    "level": 2,
+    "type": "order",
+    "q": "Order these postwar books, earliest first.",
+    "things": [
+     {
+      "text": "Ficciones",
+      "value": 1944
+     },
+     {
+      "text": "The Second Sex",
+      "value": 1949
+     },
+     {
+      "text": "Things Fall Apart",
+      "value": 1958
+     },
+     {
+      "text": "One Hundred Years of Solitude",
+      "value": 1967
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-era-contemporary",
+  "name": "Contemporary literature: a world republic of letters",
+  "icon": "🌐",
+  "group": "eras",
+  "level": 2,
+  "desc": "Since 1980 literature has gone global: Rushdie, Eco, Kundera, Morrison, Walcott, Coetzee, Saramago, Ōe, Darwish, Pamuk and Vargas Llosa.",
+  "pages": [
+   {
+    "title": "Midnight's children",
+    "text": "Salman Rushdie's Midnight's Children (1981), whose narrator is born in Bombay at the stroke of India's independence, won the Booker Prize. In 1989 Iran's Ayatollah Khomeini issued a fatwa against Rushdie for The Satanic Verses, and he spent years in hiding. Writers from former colonies were transforming the English novel.",
+    "place": "Mumbai",
+    "at": [
+     72.8777,
+     19.076
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "rushdie",
+     "title": "Midnight's Children",
+     "note": "Saleem Sinai is one of 1,001 children born in the first hour of independence, all with magical gifts."
+    }
+   },
+   {
+    "title": "The name of the rose",
+    "text": "Umberto Eco, a professor of semiotics at Bologna, published The Name of the Rose in 1980, a murder mystery in a medieval Italian abbey. Learned, playful and full of quotations, it sold millions. It became a model of the postmodern novel.",
+    "place": "Bologna",
+    "at": [
+     11.3426,
+     44.4949
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "eco",
+     "title": "The Name of the Rose",
+     "note": "The detective, William of Baskerville, is named after Ockham and The Hound of the Baskervilles."
+    }
+   },
+   {
+    "title": "The unbearable lightness",
+    "text": "Milan Kundera, who left communist Czechoslovakia for France in 1975, set The Unbearable Lightness of Being (1984) around the Prague Spring and the Soviet invasion of 1968. His novels mix stories with essays on memory, kitsch and history. Writers from central Europe brought the experience of dictatorship to world literature.",
+    "place": "Prague",
+    "at": [
+     14.4378,
+     50.0755
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "kundera",
+     "title": "The Unbearable Lightness of Being",
+     "note": "It begins with Nietzsche's idea of eternal return."
+    }
+   },
+   {
+    "title": "Beloved",
+    "text": "Toni Morrison's Beloved (1987), inspired by the story of Margaret Garner, who escaped slavery to Ohio in 1856, tells of a house haunted by a murdered child. Morrison received the Nobel Prize in 1993, the first African American writer to do so. American literature was retelling its history from new points of view.",
+    "place": "Cincinnati",
+    "at": [
+     -84.512,
+     39.1031
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "morrison",
+     "title": "Beloved",
+     "note": "Its address, 124 Bluestone Road, is on the outskirts of Cincinnati."
+    }
+   },
+   {
+    "title": "Omeros",
+    "text": "Derek Walcott, from Saint Lucia, retold Homer among Caribbean fishermen in his epic poem Omeros (1990), in which Achille and Hector fight over Helen. He received the Nobel Prize in 1992. The Caribbean, mixing African, European and Asian roots, became a centre of world poetry.",
+    "place": "Castries, Saint Lucia",
+    "at": [
+     -60.9875,
+     14.0101
+    ],
+    "zoom": 9,
+    "example": {
+     "author": "walcott",
+     "title": "Omeros",
+     "note": "Omeros is the Greek name of Homer."
+    }
+   },
+   {
+    "title": "After apartheid",
+    "text": "South African literature, which had long fought apartheid, faced its aftermath. Nadine Gordimer received the Nobel Prize in 1991, the year apartheid laws were repealed. J. M. Coetzee's Disgrace (1999) follows a disgraced Cape Town professor in the new South Africa; Coetzee received the Nobel in 2003.",
+    "place": "Cape Town",
+    "at": [
+     18.4241,
+     -33.9249
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "coetzee",
+     "title": "Disgrace",
+     "note": "It won the Booker Prize, making Coetzee the first writer to win it twice."
+    }
+   },
+   {
+    "title": "Blindness",
+    "text": "José Saramago, who trained as a mechanic, published his best-known novels after the age of sixty. In Blindness (1995) an epidemic of white blindness strikes a nameless city. In 1998 he became the first writer in Portuguese to receive the Nobel Prize.",
+    "place": "Lisbon",
+    "at": [
+     -9.1393,
+     38.7223
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "saramago",
+     "title": "Blindness",
+     "note": "Characters have no names, only descriptions like 'the doctor's wife'."
+    }
+   },
+   {
+    "title": "Ōe and the Hiroshima notes",
+    "text": "Kenzaburō Ōe, born in a forest village on Shikoku, wrote Hiroshima Notes (1965) and novels shaped by his son Hikari, born with a brain condition. He received the Nobel Prize in 1994. Japanese literature after the bomb was a literature of responsibility.",
+    "place": "Hiroshima",
+    "at": [
+     132.4553,
+     34.3853
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "oe",
+     "title": "A Personal Matter",
+     "note": "A young father must decide whether to let his brain-damaged son die."
+    }
+   },
+   {
+    "title": "On this earth",
+    "text": "Mahmoud Darwish, born in the Galilee in 1941, became the national poet of the Palestinians, his life shaped by exile in Beirut, Paris and Ramallah. His poems speak of land, loss and love. He is buried in Ramallah.",
+    "place": "Ramallah",
+    "at": [
+     35.2042,
+     31.9038
+    ],
+    "zoom": 8,
+    "example": {
+     "author": "darwish",
+     "title": "On This Earth",
+     "quote": {
+      "original": "على هذه الأرض ما يستحق الحياة",
+      "english": "On this earth there is what makes life worth living",
+      "translator": "pack"
+     }
+    }
+   },
+   {
+    "title": "The museum of innocence",
+    "text": "Orhan Pamuk has spent almost all his life in Istanbul, the subject of his memoir Istanbul (2003). In 2006 he became the first Turkish Nobel laureate. In 2012 he opened in the Çukurcuma district a real museum of the objects described in his novel The Museum of Innocence.",
+    "place": "Istanbul, Çukurcuma",
+    "at": [
+     28.978,
+     41.031
+    ],
+    "zoom": 10,
+    "example": {
+     "author": "pamuk",
+     "title": "My Name Is Red",
+     "note": "A murder among Ottoman miniaturists in 1591, told by many narrators, including a corpse, a coin and the colour red."
+    }
+   },
+   {
+    "title": "Arequipa to Stockholm",
+    "text": "Mario Vargas Llosa, born in Arequipa in 1936, was a star of the Boom with The Time of the Hero (1963) and Conversation in the Cathedral. He later wrote The Feast of the Goat (2000), about the Dominican dictator Trujillo. He received the Nobel Prize in 2010.",
+    "place": "Arequipa",
+    "at": [
+     -71.5375,
+     -16.409
+    ],
+    "zoom": 7,
+    "example": {
+     "author": "vargas-llosa",
+     "title": "The Feast of the Goat",
+     "note": "The novel alternates the dictator's last day with the return of a woman he wronged."
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "quiz": "lesson-era-contemporary",
+    "level": 1,
+    "type": "choice",
+    "q": "Who wrote Midnight's Children?",
+    "answer": "Salman Rushdie",
+    "wrong": [
+     "V. S. Naipaul",
+     "Vikram Seth",
+     "Arundhati Roy"
+    ]
+   },
+   {
+    "quiz": "lesson-era-contemporary",
+    "level": 2,
+    "type": "choice",
+    "q": "In which year was the fatwa against Rushdie issued?",
+    "answer": "1989",
+    "wrong": [
+     "1981",
+     "1985",
+     "1993"
+    ]
+   },
+   {
+    "quiz": "lesson-era-contemporary",
+    "level": 1,
+    "type": "choice",
+    "q": "Where is The Name of the Rose set?",
+    "answer": "A medieval Italian abbey",
+    "wrong": [
+     "A Venetian palace",
+     "A Roman catacomb",
+     "A Sicilian castle"
+    ]
+   },
+   {
+    "quiz": "lesson-era-contemporary",
+    "level": 2,
+    "type": "choice",
+    "q": "Which events form the background of The Unbearable Lightness of Being?",
+    "answer": "The Prague Spring and the Soviet invasion of 1968",
+    "wrong": [
+     "The Velvet Revolution",
+     "The Munich Agreement",
+     "The Hungarian uprising"
+    ]
+   },
+   {
+    "quiz": "lesson-era-contemporary",
+    "level": 1,
+    "type": "choice",
+    "q": "Who was the first African American writer to win the Nobel Prize in Literature?",
+    "answer": "Toni Morrison",
+    "wrong": [
+     "James Baldwin",
+     "Maya Angelou",
+     "Ralph Ellison"
+    ]
+   },
+   {
+    "quiz": "lesson-era-contemporary",
+    "level": 2,
+    "type": "choice",
+    "q": "Which island was Derek Walcott from?",
+    "answer": "Saint Lucia",
+    "wrong": [
+     "Trinidad",
+     "Jamaica",
+     "Barbados"
+    ]
+   },
+   {
+    "quiz": "lesson-era-contemporary",
+    "level": 2,
+    "type": "choice",
+    "q": "Which South African writer won the Booker Prize twice?",
+    "answer": "J. M. Coetzee",
+    "wrong": [
+     "Nadine Gordimer",
+     "André Brink",
+     "Damon Galgut"
+    ]
+   },
+   {
+    "quiz": "lesson-era-contemporary",
+    "level": 1,
+    "type": "choice",
+    "q": "Who was the first writer in Portuguese to receive the Nobel Prize?",
+    "answer": "José Saramago",
+    "wrong": [
+     "Fernando Pessoa",
+     "Jorge Amado",
+     "António Lobo Antunes"
+    ]
+   },
+   {
+    "quiz": "lesson-era-contemporary",
+    "level": 2,
+    "type": "choice",
+    "q": "In which year did Kenzaburō Ōe receive the Nobel Prize?",
+    "answer": "1994",
+    "wrong": [
+     "1968",
+     "1987",
+     "2000"
+    ]
+   },
+   {
+    "quiz": "lesson-era-contemporary",
+    "level": 2,
+    "type": "choice",
+    "q": "Where is Mahmoud Darwish buried?",
+    "answer": "Ramallah",
+    "wrong": [
+     "Beirut",
+     "Haifa",
+     "Amman"
+    ]
+   },
+   {
+    "quiz": "lesson-era-contemporary",
+    "level": 1,
+    "type": "choice",
+    "q": "In which city did Orhan Pamuk open a real Museum of Innocence?",
+    "answer": "Istanbul",
+    "wrong": [
+     "Ankara",
+     "Izmir",
+     "Kars"
+    ]
+   },
+   {
+    "quiz": "lesson-era-contemporary",
+    "level": 2,
+    "type": "choice",
+    "q": "In which Peruvian city was Vargas Llosa born?",
+    "answer": "Arequipa",
+    "wrong": [
+     "Lima",
+     "Cusco",
+     "Piura"
+    ]
+   },
+   {
+    "quiz": "lesson-era-contemporary",
+    "level": 2,
+    "type": "order",
+    "q": "Order these Nobel prizes, earliest first.",
+    "things": [
+     {
+      "text": "Nadine Gordimer",
+      "value": 1991
+     },
+     {
+      "text": "Toni Morrison",
+      "value": 1993
+     },
+     {
+      "text": "José Saramago",
+      "value": 1998
+     },
+     {
+      "text": "Orhan Pamuk",
+      "value": 2006
+     }
+    ]
+   }
+  ]
+ }
+]

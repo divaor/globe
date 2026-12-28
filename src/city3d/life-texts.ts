@@ -1,6 +1,7 @@
 // What is told about the four people to follow (lives.ts; Phase 3, step 4, docs/pompeii-3d-plan.md, where the sources are).
 // They are invented; what is said of the town, its finds and its laws is not.
 import { L } from '../app/i18n';
+import { ostiaLifeText } from './ostia-life-texts';
 
 export interface LifeText { name: string; who: string; stops: Record<string, { title: string; text: string }> }
 
@@ -66,5 +67,5 @@ export function lifeText(id: string): LifeText | undefined {
       },
     };
   }
-  return undefined;
+  return ostiaLifeText(id);
 }

@@ -1,0 +1,3380 @@
+[
+ {
+  "id": "story-raiders-route",
+  "group": "Journeys",
+  "name": "Indiana Jones and the Lost Ark: the red line",
+  "icon": "🗺️",
+  "summary": "The most copied map in the cinema: a red line creeps across it, and an aeroplane hums. The journey of 1936 with the places of the story and where they were really filmed.",
+  "sides": [
+   {
+    "id": "indy",
+    "name": "Indiana Jones",
+    "color": "#e03131"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1936",
+    "title": "A golden idol in Peru",
+    "text": "Doctor Jones passes spiders, arrows and an abyss and is robbed at the exit by his rival Belloq. The jungle is on the Hawaiian island of Kauai. The temple with the rolling stone stood in a studio near London.",
+    "place": "Peruvian Amazon",
+    "at": [
+     -72.5,
+     -9.5
+    ],
+    "zoom": 16,
+    "films": [
+     "raiders-of-the-lost-ark-1981"
+    ]
+   },
+   {
+    "date": "1936",
+    "title": "Back in the lecture room",
+    "text": "In Connecticut the adventurer is a teacher with a bow tie, and a student has written a message on her eyelids. Two men from army intelligence report that the Nazis are digging in Egypt. The college is really in Stockton, California.",
+    "place": "Connecticut",
+    "at": [
+     -72.67,
+     41.6
+    ],
+    "zoom": 40,
+    "films": [
+     "raiders-of-the-lost-ark-1981"
+    ],
+    "moves": [
+     {
+      "side": "indy",
+      "path": [
+       [
+        -72.5,
+        -9.5
+       ],
+       [
+        -77.0,
+        -12.0
+       ],
+       [
+        -79.5,
+        9.0
+       ],
+       [
+        -80.2,
+        25.8
+       ],
+       [
+        -72.67,
+        41.6
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1936",
+    "title": "The clipper",
+    "text": "In San Francisco Bay he boards a flying boat and pulls his hat down over his face. A man across the aisle lifts his magazine. The red line starts to run over the Pacific.",
+    "place": "San Francisco Bay",
+    "at": [
+     -122.37,
+     37.82
+    ],
+    "zoom": 40,
+    "films": [
+     "raiders-of-the-lost-ark-1981"
+    ],
+    "moves": [
+     {
+      "side": "indy",
+      "path": [
+       [
+        -72.67,
+        41.6
+       ],
+       [
+        -122.37,
+        37.82
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1936",
+    "title": "A bar in Nepal",
+    "text": "Marion Ravenwood drinks a mountain of a man under the table. She has the bronze disc that shows the way to the Ark, and has not forgiven Jones. An hour later the bar is on fire.",
+    "place": "Nepal",
+    "at": [
+     85.324,
+     27.7172
+    ],
+    "zoom": 40,
+    "films": [
+     "raiders-of-the-lost-ark-1981"
+    ],
+    "moves": [
+     {
+      "side": "indy",
+      "path": [
+       [
+        -122.37,
+        37.82
+       ],
+       [
+        -157.9,
+        21.3
+       ],
+       [
+        -177.4,
+        28.2
+       ],
+       [
+        166.6,
+        19.3
+       ],
+       [
+        144.8,
+        13.5
+       ],
+       [
+        121.0,
+        14.6
+       ],
+       [
+        88.4,
+        22.6
+       ],
+       [
+        85.324,
+        27.7172
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1936",
+    "title": "Cairo",
+    "text": "His friend Sallah knows the best diggers and the best roofs. In the bazaar there is a chase among baskets, and a swordsman meets a pistol. For all this the streets of Kairouan in Tunisia had to lose their television aerials for a day.",
+    "place": "Cairo",
+    "at": [
+     31.2357,
+     30.0444
+    ],
+    "zoom": 40,
+    "films": [
+     "raiders-of-the-lost-ark-1981"
+    ],
+    "moves": [
+     {
+      "side": "indy",
+      "path": [
+       [
+        85.324,
+        27.7172
+       ],
+       [
+        67.0,
+        24.9
+       ],
+       [
+        44.4,
+        33.3
+       ],
+       [
+        31.2357,
+        30.0444
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1936",
+    "title": "Tanis",
+    "text": "At a certain hour the sun falls through the staff on to the model of a buried city. Below lies the Well of Souls, and why did it have to be snakes? The real Tanis, in the Nile delta, was never swallowed by the sand; its royal tombs were found in 1939.",
+    "place": "Tanis",
+    "at": [
+     31.88,
+     30.977
+    ],
+    "zoom": 40,
+    "films": [
+     "raiders-of-the-lost-ark-1981"
+    ],
+    "moves": [
+     {
+      "side": "indy",
+      "path": [
+       [
+        31.2357,
+        30.0444
+       ],
+       [
+        31.88,
+        30.977
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1936",
+    "title": "On board the Bantu Wind",
+    "text": "A pirate ship takes the Ark northwards, until a German submarine stops it. The boat had been built for the film Das Boot and rented for some days at La Rochelle. Jones travels on the outside.",
+    "place": "Eastern Mediterranean",
+    "at": [
+     28.5,
+     33.5
+    ],
+    "zoom": 40,
+    "films": [
+     "raiders-of-the-lost-ark-1981",
+     "das-boot-1981"
+    ],
+    "moves": [
+     {
+      "side": "indy",
+      "path": [
+       [
+        31.88,
+        30.977
+       ],
+       [
+        32.25,
+        31.25
+       ],
+       [
+        29.25,
+        33.75
+       ],
+       [
+        28.75,
+        33.75
+       ],
+       [
+        28.5,
+        33.5
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1936",
+    "title": "An island in the Aegean",
+    "text": "Shut your eyes, Marion. When the chest is opened light and fire come out, and faces melt. The melting head was made of wax and gelatine under hot lamps and shown at high speed.",
+    "place": "Aegean Sea",
+    "at": [
+     25.5,
+     36.8
+    ],
+    "zoom": 40,
+    "films": [
+     "raiders-of-the-lost-ark-1981"
+    ],
+    "moves": [
+     {
+      "side": "indy",
+      "path": [
+       [
+        28.5,
+        33.5
+       ],
+       [
+        25.5,
+        36.8
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1936",
+    "title": "Washington",
+    "text": "Top people are studying it, say the gentlemen. A workman pushes a crate into a hall with thousands of others. Most of that hall is a painting on glass.",
+    "place": "Washington, D.C.",
+    "at": [
+     -77.0369,
+     38.9072
+    ],
+    "zoom": 40,
+    "films": [
+     "raiders-of-the-lost-ark-1981"
+    ],
+    "moves": [
+     {
+      "side": "indy",
+      "path": [
+       [
+        25.5,
+        36.8
+       ],
+       [
+        20.0,
+        35.5
+       ],
+       [
+        8.0,
+        37.8
+       ],
+       [
+        -5.6,
+        36.0
+       ],
+       [
+        -30.0,
+        38.0
+       ],
+       [
+        -74.0,
+        37.0
+       ],
+       [
+        -76.0,
+        36.95
+       ],
+       [
+        -77.0369,
+        38.9072
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-last-crusade-route",
+  "group": "Journeys",
+  "name": "Indiana Jones and the Last Crusade",
+  "icon": "🏆",
+  "summary": "A father, a son and a cup, from a train full of circus animals in Utah to the rock city of Petra in 1938. Again a red line runs over the map.",
+  "sides": [
+   {
+    "id": "indy",
+    "name": "The two Doctors Jones",
+    "color": "#c2410c"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1912",
+    "title": "A Boy Scout in Utah",
+    "text": "Young Indiana Jones takes a golden cross from grave robbers, flees over a circus train and gets his whip, his scar and his fear of snakes in ten minutes. River Phoenix plays him. The arch at the start is in Arches National Park.",
+    "place": "Arches National Park",
+    "at": [
+     -109.536,
+     38.689
+    ],
+    "zoom": 40,
+    "films": [
+     "indiana-jones-and-the-last-crusade-1989"
+    ]
+   },
+   {
+    "date": "1938",
+    "title": "Off the coast of Portugal",
+    "text": "Twenty-six years later he gets the cross back in a storm at sea. This belongs in a museum, he says, as he had said as a boy. The ship blows up behind him.",
+    "place": "Atlantic off Portugal",
+    "at": [
+     -10.5,
+     39.0
+    ],
+    "zoom": 40,
+    "films": [
+     "indiana-jones-and-the-last-crusade-1989"
+    ],
+    "moves": [
+     {
+      "side": "indy",
+      "path": [
+       [
+        -109.536,
+        38.689
+       ],
+       [
+        -74.0,
+        40.0
+       ],
+       [
+        -40.0,
+        41.0
+       ],
+       [
+        -10.5,
+        39.0
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1938",
+    "title": "A collector in New York",
+    "text": "Walter Donovan shows him half of a stone tablet about the Holy Grail. The man who was looking for the other half has vanished in Venice. It is Indy's own father, with whom he has not talked for years.",
+    "place": "New York City",
+    "at": [
+     -73.97,
+     40.77
+    ],
+    "zoom": 40,
+    "films": [
+     "indiana-jones-and-the-last-crusade-1989"
+    ],
+    "moves": [
+     {
+      "side": "indy",
+      "path": [
+       [
+        -10.5,
+        39.0
+       ],
+       [
+        -40.0,
+        40.0
+       ],
+       [
+        -73.97,
+        40.77
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1938",
+    "title": "Venice",
+    "text": "Under a library that was once a church lie rats, petroleum and the grave of a knight. The front of the library is the church of San Barnaba. The boat chase between two ships was made at Tilbury near London.",
+    "place": "San Barnaba, Venice",
+    "at": [
+     12.327,
+     45.433
+    ],
+    "zoom": 40,
+    "films": [
+     "indiana-jones-and-the-last-crusade-1989"
+    ],
+    "moves": [
+     {
+      "side": "indy",
+      "path": [
+       [
+        -73.97,
+        40.77
+       ],
+       [
+        -53.0,
+        47.0
+       ],
+       [
+        -9.1,
+        38.7
+       ],
+       [
+        12.327,
+        45.433
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1938",
+    "title": "Castle Brunwald",
+    "text": "In a castle on the border of Austria and Germany Henry Jones hits his son with a vase and is sorry about the vase. Sean Connery was only twelve years older than Harrison Ford. The castle on the screen is Bürresheim in the Eifel, made larger.",
+    "place": "Austrian–German border",
+    "at": [
+     12.9,
+     47.65
+    ],
+    "zoom": 40,
+    "films": [
+     "indiana-jones-and-the-last-crusade-1989"
+    ],
+    "moves": [
+     {
+      "side": "indy",
+      "path": [
+       [
+        12.327,
+        45.433
+       ],
+       [
+        12.9,
+        47.65
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1938",
+    "title": "Berlin",
+    "text": "They need the diary back, in the middle of a burning of books. In the crowd Indy stands suddenly in front of Hitler, who signs it. The scene was shot in front of Stowe School in England, and many of the uniforms were real ones from the time.",
+    "place": "Berlin",
+    "at": [
+     13.394,
+     52.5164
+    ],
+    "zoom": 40,
+    "films": [
+     "indiana-jones-and-the-last-crusade-1989"
+    ],
+    "moves": [
+     {
+      "side": "indy",
+      "path": [
+       [
+        12.9,
+        47.65
+       ],
+       [
+        13.394,
+        52.5164
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1938",
+    "title": "No ticket",
+    "text": "They fly off in an airship, and Indy throws the man who asks for tickets out of the window. When it turns round they leave by the small aeroplane underneath. The father shoots down their own tail. An umbrella and a flock of seagulls win the battle on the beach.",
+    "place": "Over the eastern Alps",
+    "at": [
+     14.5,
+     47.5
+    ],
+    "zoom": 40,
+    "films": [
+     "indiana-jones-and-the-last-crusade-1989"
+    ],
+    "moves": [
+     {
+      "side": "indy",
+      "path": [
+       [
+        13.394,
+        52.5164
+       ],
+       [
+        14.5,
+        47.5
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1938",
+    "title": "Hatay",
+    "text": "The republic of Hatay with its sultan is an invention, but a state of Hatay did exist for some months in 1938 and 1939 before it joined Turkey. A tank chase ends at a cliff. It was filmed in the hills of Almería.",
+    "place": "İskenderun, Hatay",
+    "at": [
+     36.173,
+     36.587
+    ],
+    "zoom": 40,
+    "films": [
+     "indiana-jones-and-the-last-crusade-1989"
+    ],
+    "moves": [
+     {
+      "side": "indy",
+      "path": [
+       [
+        14.5,
+        47.5
+       ],
+       [
+        21.0,
+        42.0
+       ],
+       [
+        36.173,
+        36.587
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1938",
+    "title": "The canyon of the crescent moon",
+    "text": "Three tests, a knight of seven hundred years and a table full of cups. The treasury of Petra, cut into the rock by the Nabataeans, plays the temple, and is in truth a tomb with one plain room. Before the film a few thousand people came to see it in a year, and now it is up to a million.",
+    "place": "Petra",
+    "at": [
+     35.4513,
+     30.3222
+    ],
+    "zoom": 120,
+    "films": [
+     "indiana-jones-and-the-last-crusade-1989"
+    ],
+    "moves": [
+     {
+      "side": "indy",
+      "path": [
+       [
+        36.173,
+        36.587
+       ],
+       [
+        36.3,
+        33.5
+       ],
+       [
+        35.93,
+        31.95
+       ],
+       [
+        35.4513,
+        30.3222
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-great-escape-routes",
+  "group": "Journeys",
+  "name": "The Great Escape: seventy-six men, three lucky",
+  "icon": "🚇",
+  "summary": "In March 1944 Allied airmen crept through a tunnel out of a German camp in Silesia. The film gives them a motorcycle. Here are the real ways of the men, and the invented ones.",
+  "sides": [
+   {
+    "id": "camp",
+    "name": "The tunnel and the fifty",
+    "color": "#495057"
+   },
+   {
+    "id": "north",
+    "name": "The two Norwegians",
+    "color": "#1971c2"
+   },
+   {
+    "id": "west",
+    "name": "The Dutchman",
+    "color": "#2f9e44"
+   },
+   {
+    "id": "film",
+    "name": "The film",
+    "color": "#e8590c"
+   }
+  ],
+  "steps": [
+   {
+    "date": "1943-04",
+    "title": "Tom, Dick and Harry",
+    "text": "In a pine wood near Sagan the German air force has built a camp on yellow sand that shows up every digger. Roger Bushell plans three tunnels at once and wants to get two hundred men out. The sand is carried away in long bags inside the trousers.",
+    "place": "Stalag Luft III, Żagań",
+    "at": [
+     15.308,
+     51.599
+    ],
+    "zoom": 120,
+    "films": [
+     "the-great-escape-1963"
+    ]
+   },
+   {
+    "date": "1944-03-24",
+    "title": "Too short",
+    "text": "On a moonless night Harry is opened, and the exit is several metres in front of the trees. All the same 76 men get out, one at a time by a signal on a rope, before a guard almost steps on the 77th. The tunnel is over a hundred metres long and has rails and electric light.",
+    "place": "Stalag Luft III, Żagań",
+    "at": [
+     15.308,
+     51.599
+    ],
+    "zoom": 120,
+    "films": [
+     "the-great-escape-1963"
+    ]
+   },
+   {
+    "date": "1944-03-26",
+    "title": "Bushell is caught",
+    "text": "The leader has come as far as Saarbrücken, close to France, with a comrade by train. Two days later both are shot by the Gestapo at the roadside. In the film a slip in English betrays the pair; there are several versions of what really happened.",
+    "place": "Saarbrücken",
+    "at": [
+     6.9969,
+     49.2402
+    ],
+    "zoom": 40,
+    "films": [
+     "the-great-escape-1963"
+    ],
+    "moves": [
+     {
+      "side": "camp",
+      "path": [
+       [
+        15.31,
+        51.6
+       ],
+       [
+        17.04,
+        51.1
+       ],
+       [
+        13.74,
+        51.05
+       ],
+       [
+        8.68,
+        50.11
+       ],
+       [
+        7.0,
+        49.24
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1944-03-29",
+    "title": "By ship to Sweden",
+    "text": "Per Bergsland and Jens Müller, two Norwegians, take the train to Stettin and are hidden by Swedish sailors. In less than a week they are free. In the film the two who row to a harbour are an Englishman and a Pole.",
+    "place": "Gothenburg",
+    "at": [
+     11.9746,
+     57.7089
+    ],
+    "zoom": 40,
+    "films": [
+     "the-great-escape-1963"
+    ],
+    "moves": [
+     {
+      "side": "north",
+      "path": [
+       [
+        15.31,
+        51.6
+       ],
+       [
+        14.51,
+        52.35
+       ],
+       [
+        14.55,
+        53.43
+       ]
+      ],
+      "by": "land"
+     },
+     {
+      "side": "north",
+      "path": [
+       [
+        14.55,
+        53.43
+       ],
+       [
+        14.3,
+        53.95
+       ],
+       [
+        14.2,
+        54.8
+       ],
+       [
+        12.9,
+        55.3
+       ],
+       [
+        12.6,
+        56.1
+       ],
+       [
+        11.97,
+        57.7
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1944-03",
+    "title": "The motorcycle",
+    "text": "Steve McQueen, who would not play without a motorcycle, races along the Bavarian Alps and jumps over a fence towards Switzerland. The great jump was made by his friend Bud Ekins near Füssen. No prisoner tried anything of the kind.",
+    "place": "Füssen",
+    "at": [
+     10.7,
+     47.57
+    ],
+    "zoom": 40,
+    "films": [
+     "the-great-escape-1963"
+    ],
+    "moves": [
+     {
+      "side": "film",
+      "path": [
+       [
+        15.31,
+        51.6
+       ],
+       [
+        12.4,
+        49.0
+       ],
+       [
+        10.7,
+        47.57
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1944-04",
+    "title": "The fifty",
+    "text": "Hitler wants all of them shot; in the end fifty are, in small groups, in lonely places. The rest are sent back to camps. The film is dedicated to the fifty, and after the war British investigators brought many of the murderers to court.",
+    "place": "Żagań",
+    "at": [
+     15.315,
+     51.61
+    ],
+    "zoom": 40,
+    "films": [
+     "the-great-escape-1963"
+    ]
+   },
+   {
+    "date": "1944-07-08",
+    "title": "Four months on the way",
+    "text": "Bram van der Stok, a Dutch pilot, goes home by train as if he belonged there, hides in the Netherlands and Belgium, and crosses the Pyrenees with a guide. From Gibraltar he is flown to England. Of the three he is the one most like the man whom James Coburn plays, as an Australian on a bicycle.",
+    "place": "Gibraltar",
+    "at": [
+     -5.3536,
+     36.1408
+    ],
+    "zoom": 40,
+    "films": [
+     "the-great-escape-1963"
+    ],
+    "moves": [
+     {
+      "side": "west",
+      "path": [
+       [
+        15.31,
+        51.6
+       ],
+       [
+        17.04,
+        51.1
+       ],
+       [
+        13.74,
+        51.05
+       ],
+       [
+        8.8,
+        51.7
+       ],
+       [
+        5.12,
+        52.09
+       ],
+       [
+        4.35,
+        50.85
+       ],
+       [
+        2.35,
+        48.86
+       ],
+       [
+        1.44,
+        43.6
+       ],
+       [
+        0.8,
+        42.7
+       ],
+       [
+        -3.7,
+        40.42
+       ],
+       [
+        -5.35,
+        36.14
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1963-06-20",
+    "title": "London",
+    "text": "The film opens with a march that every football crowd can whistle. It was shot at a camp built in a wood near Munich, for a studio does not have enough trees. Some Germans in the cast had been prisoners of war themselves, in America and Russia.",
+    "place": "London",
+    "at": [
+     -0.1276,
+     51.5072
+    ],
+    "zoom": 40,
+    "films": [
+     "the-great-escape-1963"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-casablanca-trail",
+  "group": "Journeys",
+  "name": "Casablanca: the refugees' road",
+  "icon": "🛂",
+  "summary": "Paris, Marseille, Oran, Casablanca, Lisbon: the way described at the start of the film was real, and many people in front of the camera had taken one like it.",
+  "sides": [
+   {
+    "id": "rick",
+    "name": "Rick Blaine",
+    "color": "#1971c2"
+   },
+   {
+    "id": "refugees",
+    "name": "The refugees",
+    "color": "#e67700"
+   }
+  ],
+  "steps": [
+   {
+    "date": "1935",
+    "title": "Guns for Ethiopia",
+    "text": "What brought a man like Rick to Casablanca? The police chief has a file on him: in 1935 he ran guns to Ethiopia, which Italy was about to attack. He was well paid for it, says Rick.",
+    "place": "Addis Ababa",
+    "at": [
+     38.7469,
+     9.03
+    ],
+    "zoom": 40,
+    "films": [
+     "casablanca-1942"
+    ]
+   },
+   {
+    "date": "1936",
+    "title": "Spain",
+    "text": "A year later he fought against Franco in Spain, on the losing side once more. The American censors did not object to it, although veterans of that war were watched by the police at home. A man who sticks his neck out for nobody has done it twice.",
+    "place": "Madrid",
+    "at": [
+     -3.7038,
+     40.4168
+    ],
+    "zoom": 40,
+    "films": [
+     "casablanca-1942"
+    ],
+    "moves": [
+     {
+      "side": "rick",
+      "path": [
+       [
+        43.1,
+        11.6
+       ],
+       [
+        43.3,
+        12.6
+       ],
+       [
+        33.9,
+        27
+       ],
+       [
+        32.5,
+        31.3
+       ],
+       [
+        15,
+        36
+       ],
+       [
+        2.2,
+        41.3
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1940-06-14",
+    "title": "The Germans enter Paris",
+    "text": "The Germans wore grey, and she wore blue. Rick waits in the rain at the Gare de Lyon for Ilsa, who does not come. Two million people have left the city in a few days.",
+    "place": "Paris",
+    "at": [
+     2.373,
+     48.8443
+    ],
+    "zoom": 40,
+    "films": [
+     "casablanca-1942"
+    ],
+    "moves": [
+     {
+      "side": "rick",
+      "path": [
+       [
+        -3.7,
+        40.4
+       ],
+       [
+        1.44,
+        43.6
+       ],
+       [
+        2.37,
+        48.84
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1940-07",
+    "title": "Marseille",
+    "text": "All those who fear the Germans crowd into the port in the south: Jews, writers, Communists, soldiers. They need a visa to enter, one to pass through, and one to leave, and each is valid only as long as the others. The American Varian Fry helps two thousand people here.",
+    "place": "Marseille",
+    "at": [
+     5.3698,
+     43.2965
+    ],
+    "zoom": 40,
+    "films": [
+     "casablanca-1942"
+    ],
+    "moves": [
+     {
+      "side": "refugees",
+      "path": [
+       [
+        2.35,
+        48.86
+       ],
+       [
+        4.84,
+        45.76
+       ],
+       [
+        5.37,
+        43.3
+       ]
+      ],
+      "by": "land"
+     },
+     {
+      "side": "rick",
+      "path": [
+       [
+        2.37,
+        48.84
+       ],
+       [
+        4.84,
+        45.76
+       ],
+       [
+        5.37,
+        43.3
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1940-08",
+    "title": "Across the sea to Oran",
+    "text": "The narrator's finger moves over the Mediterranean on the map. Algeria is French, and France's new government at Vichy is Germany's obedient friend. From here people go on by train, by car or on foot.",
+    "place": "Oran",
+    "at": [
+     -0.6331,
+     35.6971
+    ],
+    "zoom": 40,
+    "films": [
+     "casablanca-1942"
+    ],
+    "moves": [
+     {
+      "side": "refugees",
+      "path": [
+       [
+        5.37,
+        43.3
+       ],
+       [
+        3.5,
+        40.5
+       ],
+       [
+        -0.63,
+        35.7
+       ]
+      ],
+      "by": "sea"
+     },
+     {
+      "side": "rick",
+      "path": [
+       [
+        5.37,
+        43.3
+       ],
+       [
+        3.8,
+        40.4
+       ],
+       [
+        -0.63,
+        35.7
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1941-12",
+    "title": "Everybody comes to Rick's",
+    "text": "In Casablanca they wait, and wait, and wait. A Bulgarian couple tries its luck at roulette, a professor from Leipzig learns to ask the time in English. Letters of transit that nobody could cancel are an invention of the authors.",
+    "place": "Casablanca",
+    "at": [
+     -7.5898,
+     33.5731
+    ],
+    "zoom": 40,
+    "films": [
+     "casablanca-1942"
+    ],
+    "moves": [
+     {
+      "side": "refugees",
+      "path": [
+       [
+        -0.63,
+        35.7
+       ],
+       [
+        -1.9,
+        34.68
+       ],
+       [
+        -5.0,
+        34.03
+       ],
+       [
+        -7.59,
+        33.57
+       ]
+      ],
+      "by": "land"
+     },
+     {
+      "side": "rick",
+      "path": [
+       [
+        -0.63,
+        35.7
+       ],
+       [
+        -5.0,
+        34.03
+       ],
+       [
+        -7.59,
+        33.57
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1941-12",
+    "title": "The plane to Lisbon",
+    "text": "Neutral Portugal is the last open door of Europe, with ships and flying boats to New York. Ilsa and Victor Laszlo take the machine that everyone in the city looks up at each evening. On the airfield it was a model made smaller, with small people around it.",
+    "place": "Lisbon",
+    "at": [
+     -9.1393,
+     38.7223
+    ],
+    "zoom": 40,
+    "films": [
+     "casablanca-1942"
+    ],
+    "moves": [
+     {
+      "side": "refugees",
+      "path": [
+       [
+        -7.59,
+        33.57
+       ],
+       [
+        -9.14,
+        38.72
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1941-12",
+    "title": "A beautiful friendship",
+    "text": "Rick and Captain Renault walk off into the fog towards Brazzaville, where the Free French of General de Gaulle have a capital. It is nearly five thousand kilometres away. The last line was added weeks after the shoot was over.",
+    "place": "Brazzaville",
+    "at": [
+     15.2832,
+     -4.2634
+    ],
+    "zoom": 16,
+    "films": [
+     "casablanca-1942"
+    ],
+    "moves": [
+     {
+      "side": "rick",
+      "path": [
+       [
+        -7.59,
+        33.57
+       ],
+       [
+        -17.4,
+        14.7
+       ],
+       [
+        15.28,
+        -4.26
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1942-08-03",
+    "title": "The refugees in the studio",
+    "text": "The film was shot in Burbank from May to August 1942. Of the actors with a name in the titles only three were born in the United States. S. Z. Sakall, the head waiter, lost sisters in the camps, and Conrad Veidt, who hated the Nazis, had to play one.",
+    "place": "Warner Bros., Burbank",
+    "at": [
+     -118.338,
+     34.148
+    ],
+    "zoom": 40,
+    "films": [
+     "casablanca-1942"
+    ],
+    "moves": [
+     {
+      "side": "refugees",
+      "path": [
+       [
+        -9.14,
+        38.72
+       ],
+       [
+        -40,
+        40
+       ],
+       [
+        -74,
+        40.6
+       ]
+      ],
+      "by": "sea"
+     },
+     {
+      "side": "refugees",
+      "path": [
+       [
+        -74,
+        40.71
+       ],
+       [
+        -87.63,
+        41.88
+       ],
+       [
+        -118.34,
+        34.15
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-zhivago-story",
+  "group": "Journeys",
+  "name": "Doctor Zhivago: a life across Russia",
+  "icon": "🌻",
+  "summary": "Yuri Zhivago wants to heal people, write poems and love, and is born into the wrong thirty years. The way of his story through Russia, from Moscow to the Urals and back.",
+  "sides": [
+   {
+    "id": "yuri",
+    "name": "Yuri Zhivago",
+    "color": "#1864ab"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1913",
+    "title": "Moscow",
+    "text": "Soldiers on horseback ride into a peaceful march in the snow, and the young doctor sees it from a balcony. At a Christmas party a girl named Lara shoots at a powerful man. The film gives few dates; the year is that of the last great winter before the war.",
+    "place": "Moscow",
+    "at": [
+     37.6173,
+     55.7558
+    ],
+    "zoom": 40,
+    "films": [
+     "doctor-zhivago-1965"
+    ]
+   },
+   {
+    "date": "1916",
+    "title": "The front",
+    "text": "In the third winter of the war whole regiments go home without orders. On a road two columns meet, the fresh and the fleeing, and officers are killed. Yuri and Lara work as doctor and nurse in a village hospital for months.",
+    "place": "Galicia",
+    "at": [
+     25.0,
+     49.5
+    ],
+    "zoom": 40,
+    "films": [
+     "doctor-zhivago-1965"
+    ],
+    "moves": [
+     {
+      "side": "yuri",
+      "path": [
+       [
+        37.6173,
+        55.7558
+       ],
+       [
+        30.52,
+        50.45
+       ],
+       [
+        25.0,
+        49.5
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1917",
+    "title": "A house with thirteen families",
+    "text": "Yuri comes home to Moscow and finds committees in the drawing room. There is typhus in the city, and one must not say so. He steals wood from a fence and meets a half-brother he had never known, who is a policeman of the Revolution.",
+    "place": "Moscow",
+    "at": [
+     37.6173,
+     55.7558
+    ],
+    "zoom": 40,
+    "films": [
+     "doctor-zhivago-1965"
+    ],
+    "moves": [
+     {
+      "side": "yuri",
+      "path": [
+       [
+        25.0,
+        49.5
+       ],
+       [
+        37.6173,
+        55.7558
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1919",
+    "title": "Eleven days in a goods wagon",
+    "text": "The family leaves for an old estate in the Urals with the help of the brother, in a wagon full of straw. A prisoner in chains, played by Klaus Kinski, calls himself the only free man on the train. The ride was filmed in Spain and Finland.",
+    "place": "On the way to the Urals",
+    "at": [
+     49.67,
+     58.6
+    ],
+    "zoom": 40,
+    "films": [
+     "doctor-zhivago-1965"
+    ],
+    "moves": [
+     {
+      "side": "yuri",
+      "path": [
+       [
+        37.6173,
+        55.7558
+       ],
+       [
+        49.67,
+        58.6
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1919",
+    "title": "Strelnikov",
+    "text": "An armoured train painted red stands in a wood. Its commander, feared in the whole region, had been a shy student in Moscow and is Lara's husband. The personal life is dead in Russia, he tells Yuri.",
+    "place": "West of the Urals",
+    "at": [
+     54.5,
+     58.2
+    ],
+    "zoom": 40,
+    "films": [
+     "doctor-zhivago-1965"
+    ],
+    "moves": [
+     {
+      "side": "yuri",
+      "path": [
+       [
+        49.67,
+        58.6
+       ],
+       [
+        54.5,
+        58.2
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1920",
+    "title": "Varykino and Yuriatin",
+    "text": "They plant potatoes at a cottage beside the locked manor. In the library of the town Yuri meets Lara again. Boris Pasternak took the town from Perm, whose library still shows visitors a reading room.",
+    "place": "Perm",
+    "at": [
+     56.2502,
+     58.0105
+    ],
+    "zoom": 40,
+    "films": [
+     "doctor-zhivago-1965"
+    ],
+    "moves": [
+     {
+      "side": "yuri",
+      "path": [
+       [
+        54.5,
+        58.2
+       ],
+       [
+        56.2502,
+        58.0105
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1921",
+    "title": "With the partisans",
+    "text": "Red horsemen seize the doctor on his way home, for they need one. For more than a year he rides with them through forests and over frozen lakes, and sees boys shot down in a cornfield. One night he turns his horse.",
+    "place": "Forests of the Urals",
+    "at": [
+     59.5,
+     57.2
+    ],
+    "zoom": 40,
+    "films": [
+     "doctor-zhivago-1965"
+    ],
+    "moves": [
+     {
+      "side": "yuri",
+      "path": [
+       [
+        56.2502,
+        58.0105
+       ],
+       [
+        59.5,
+        57.2
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1922",
+    "title": "The ice palace",
+    "text": "His family has been sent out of the country. In the frozen rooms of the big house he lives with Lara for a short time and writes the poems that bear her name. The wolves howl outside, and she leaves by sledge.",
+    "place": "Varykino, near Perm",
+    "at": [
+     56.8,
+     58.2
+    ],
+    "zoom": 40,
+    "films": [
+     "doctor-zhivago-1965"
+    ],
+    "moves": [
+     {
+      "side": "yuri",
+      "path": [
+       [
+        59.5,
+        57.2
+       ],
+       [
+        56.8,
+        58.2
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1929",
+    "title": "A tram in Moscow",
+    "text": "He sees her, or a woman like her, from a tram, gets off and falls in the street. His books are forbidden, yet people whom nobody knew come to his funeral. Lara vanishes one day, probably in a camp.",
+    "place": "Moscow",
+    "at": [
+     37.6173,
+     55.7558
+    ],
+    "zoom": 40,
+    "films": [
+     "doctor-zhivago-1965"
+    ],
+    "moves": [
+     {
+      "side": "yuri",
+      "path": [
+       [
+        56.8,
+        58.2
+       ],
+       [
+        37.6173,
+        55.7558
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-pianist-warsaw",
+  "group": "Journeys",
+  "name": "The Pianist: a man hidden in Warsaw",
+  "icon": "🎹",
+  "summary": "Władysław Szpilman played Chopin on the radio when the bombs fell, and Chopin again when it came back on the air. His six years were all spent within a few kilometres.",
+  "sides": [
+   {
+    "id": "szpilman",
+    "name": "Władysław Szpilman",
+    "color": "#343a40"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1939-09-23",
+    "title": "The last concert",
+    "text": "Szpilman, 27, plays a nocturne by Chopin live in the studio of Polish Radio while shells hit the city. Then the power fails, and the station is silent for six years. The film begins with this.",
+    "place": "Polish Radio, Zielna Street",
+    "at": [
+     21.0048,
+     52.236
+    ],
+    "zoom": 120,
+    "films": [
+     "the-pianist-2002"
+    ]
+   },
+   {
+    "date": "1940-11-16",
+    "title": "The wall",
+    "text": "The Germans close the ghetto: about 400,000 people are locked in on a few square kilometres. The Szpilmans live in Sliska Street, inside. At a crossing Jews have to wait, and are made to dance by the guards.",
+    "place": "Śliska Street",
+    "at": [
+     20.999,
+     52.232
+    ],
+    "zoom": 120,
+    "films": [
+     "the-pianist-2002"
+    ],
+    "moves": [
+     {
+      "side": "szpilman",
+      "path": [
+       [
+        21.0048,
+        52.236
+       ],
+       [
+        20.999,
+        52.232
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1941",
+    "title": "Café music",
+    "text": "He plays in cafés, one of them the Sztuka in Leszno Street, where smugglers and the last rich people eat cake. At the door children lie on the pavement. Roman Polański, who directed the film, had been a child in the ghetto of Kraków.",
+    "place": "Leszno Street",
+    "at": [
+     20.996,
+     52.244
+    ],
+    "zoom": 120,
+    "films": [
+     "the-pianist-2002"
+    ],
+    "moves": [
+     {
+      "side": "szpilman",
+      "path": [
+       [
+        20.999,
+        52.232
+       ],
+       [
+        20.996,
+        52.244
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1942-08-16",
+    "title": "Umschlagplatz",
+    "text": "The family shares one caramel cut into six pieces. A Jewish policeman who knows him pulls Władysław out of the row, and parents, brother and sisters go into the wagons to Treblinka. He never sees them again.",
+    "place": "Umschlagplatz",
+    "at": [
+     20.989,
+     52.2523
+    ],
+    "zoom": 120,
+    "films": [
+     "the-pianist-2002"
+    ],
+    "moves": [
+     {
+      "side": "szpilman",
+      "path": [
+       [
+        20.996,
+        52.244
+       ],
+       [
+        20.989,
+        52.2523
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1943-02-13",
+    "title": "Over the wall",
+    "text": "He works on building sites and smuggles weapons in sacks of beans. Then he walks out of the ghetto with a column of workers and into the flat of friends from the radio. From now on he has to live without a sound.",
+    "place": "Ghetto wall, Warsaw",
+    "at": [
+     21.003,
+     52.238
+    ],
+    "zoom": 120,
+    "films": [
+     "the-pianist-2002"
+    ],
+    "moves": [
+     {
+      "side": "szpilman",
+      "path": [
+       [
+        20.989,
+        52.2523
+       ],
+       [
+        21.003,
+        52.238
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1943-04-19",
+    "title": "The uprising across the street",
+    "text": "From a window by the wall he watches the fighters of the ghetto hold out against tanks for weeks. In the flat there is a piano, and he must not touch it. In the film his fingers play in the air above the keys.",
+    "place": "Beside the ghetto wall",
+    "at": [
+     20.997,
+     52.245
+    ],
+    "zoom": 120,
+    "films": [
+     "the-pianist-2002"
+    ],
+    "moves": [
+     {
+      "side": "szpilman",
+      "path": [
+       [
+        21.003,
+        52.238
+       ],
+       [
+        20.997,
+        52.245
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1944-08-01",
+    "title": "The whole city rises",
+    "text": "In a house in Aleja Niepodległości opposite a hospital full of Germans he sees the Warsaw Rising begin below. After 63 days it is lost, the people are driven out and the empty streets are burnt one by one. He stays, almost alone in a city.",
+    "place": "Aleja Niepodległości",
+    "at": [
+     21.006,
+     52.213
+    ],
+    "zoom": 120,
+    "films": [
+     "the-pianist-2002"
+    ],
+    "moves": [
+     {
+      "side": "szpilman",
+      "path": [
+       [
+        20.997,
+        52.245
+       ],
+       [
+        21.006,
+        52.213
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1944-11",
+    "title": "A captain listens",
+    "text": "In an abandoned villa he is looking for food with a tin in his hand when a German officer stands before him: what do you do? I am a pianist. Captain Wilm Hosenfeld brings him bread and a coat, and tells no one.",
+    "place": "Aleja Niepodległości 223",
+    "at": [
+     21.0062,
+     52.2136
+    ],
+    "zoom": 120,
+    "films": [
+     "the-pianist-2002"
+    ]
+   },
+   {
+    "date": "1945-01-17",
+    "title": "Do not shoot",
+    "text": "The Red Army comes, and the man in the German coat is nearly shot by his liberators. He asks later after the officer and learns the name too late. Hosenfeld died in a Soviet camp in 1952; in 2008 Yad Vashem honoured him.",
+    "place": "Warsaw",
+    "at": [
+     21.0122,
+     52.2297
+    ],
+    "zoom": 120,
+    "films": [
+     "the-pianist-2002"
+    ],
+    "moves": [
+     {
+      "side": "szpilman",
+      "path": [
+       [
+        21.0062,
+        52.2136
+       ],
+       [
+        21.0122,
+        52.2297
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1945",
+    "title": "On the air again",
+    "text": "When Polish Radio starts again, Szpilman plays the same piece. He writes his book in the same year and lives in Warsaw until 2000. The ruins in the film are a barracks in eastern Germany that was going to be pulled down.",
+    "place": "Warsaw",
+    "at": [
+     21.031,
+     52.252
+    ],
+    "zoom": 120,
+    "films": [
+     "the-pianist-2002"
+    ],
+    "moves": [
+     {
+      "side": "szpilman",
+      "path": [
+       [
+        21.0122,
+        52.2297
+       ],
+       [
+        21.031,
+        52.252
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-apollo-13-story",
+  "group": "Journeys",
+  "name": "Apollo 13: six days in April",
+  "icon": "🌙",
+  "summary": "Three men on the way to the Moon, an explosion, and a whole planet that waits. The places on Earth where the story was decided, hour by hour.",
+  "sides": [
+   {
+    "id": "crew",
+    "name": "The crew and its helpers",
+    "color": "#4263eb"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1970-04-11",
+    "title": "Lift-off at 13:13",
+    "text": "At Cape Kennedy James Lovell, Fred Haise and Jack Swigert start for the third landing on the Moon. Swigert has joined only days before, because Ken Mattingly might get the German measles. He never got them.",
+    "place": "Kennedy Space Center",
+    "at": [
+     -80.6041,
+     28.6083
+    ],
+    "zoom": 40,
+    "films": [
+     "apollo-13-1995"
+    ]
+   },
+   {
+    "date": "1970-04-13",
+    "title": "A programme nobody watches",
+    "text": "The crew sends a cheerful broadcast from space, and none of the American networks carries it. Marilyn Lovell watches it in a room at mission control. Nine minutes after the end a tank explodes.",
+    "place": "Mission Control, Houston",
+    "at": [
+     -95.093,
+     29.558
+    ],
+    "zoom": 120,
+    "films": [
+     "apollo-13-1995"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -80.6041,
+        28.6083
+       ],
+       [
+        -95.093,
+        29.558
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1970-04-13",
+    "title": "We've had a problem",
+    "text": "Oxygen is streaming out into the dark. Flight director Gene Kranz cancels the landing. The words in the film, Houston, we have a problem, are slightly shorter than the true ones; and failure is not an option was written by the screenwriters.",
+    "place": "Mission Control, Houston",
+    "at": [
+     -95.093,
+     29.558
+    ],
+    "zoom": 120,
+    "films": [
+     "apollo-13-1995"
+    ]
+   },
+   {
+    "date": "1970-04-14",
+    "title": "A lifeboat from Long Island",
+    "text": "The three men move into the lunar module, made for two people and two days. Its builders at Grumman work through the night to stretch power and water to four. Later they sent the makers of the other ship a joke bill for towing.",
+    "place": "Grumman, Bethpage",
+    "at": [
+     -73.496,
+     40.751
+    ],
+    "zoom": 40,
+    "films": [
+     "apollo-13-1995"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -95.093,
+        29.558
+       ],
+       [
+        -73.496,
+        40.751
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1970-04-14",
+    "title": "Listening in New South Wales",
+    "text": "Behind the Moon there is silence for 25 minutes. The weak signal of the module needs a large ear, so the radio telescope at Parkes in Australia is brought in within hours. The dish had already helped with the pictures of the first landing.",
+    "place": "Parkes Observatory",
+    "at": [
+     148.2635,
+     -32.9984
+    ],
+    "zoom": 40,
+    "films": [
+     "apollo-13-1995"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -73.496,
+        40.751
+       ],
+       [
+        -157.9,
+        21.3
+       ],
+       [
+        180.0,
+        -5.0
+       ],
+       [
+        148.2635,
+        -32.9984
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1970-04-15",
+    "title": "A square peg in a round hole",
+    "text": "The air is going bad, for the filters of one ship do not fit the other. Engineers in Houston build an adapter from bags, tape, a suit hose and cardboard and read the instructions up. In the film a box of odds and ends is tipped out on a table.",
+    "place": "Johnson Space Center, Houston",
+    "at": [
+     -95.089,
+     29.56
+    ],
+    "zoom": 120,
+    "films": [
+     "apollo-13-1995"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        148.2635,
+        -32.9984
+       ],
+       [
+        180.0,
+        -5.0
+       ],
+       [
+        -157.9,
+        21.3
+       ],
+       [
+        -95.089,
+        29.56
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1970-04-17",
+    "title": "South of Samoa",
+    "text": "After a night of reading out long lists in the cold the command module is alive again. The radio stays silent longer than expected in the heat of re-entry. Then three parachutes hang over the Pacific, a few kilometres from the ship.",
+    "place": "Pacific Ocean, splashdown",
+    "at": [
+     -165.3617,
+     -21.64
+    ],
+    "zoom": 16,
+    "films": [
+     "apollo-13-1995"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -95.089,
+        29.56
+       ],
+       [
+        -157.9,
+        21.3
+       ],
+       [
+        -165.3617,
+        -21.64
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1970-04-18",
+    "title": "Honolulu",
+    "text": "President Nixon meets the crew with their families in Hawaii. Lovell has flown to the Moon twice and never set foot on it. In the film he plays the captain of the ship that picks up Tom Hanks, and shakes his hand.",
+    "place": "Honolulu",
+    "at": [
+     -157.94,
+     21.33
+    ],
+    "zoom": 40,
+    "films": [
+     "apollo-13-1995"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -165.3617,
+        -21.64
+       ],
+       [
+        -170.7,
+        -14.3
+       ],
+       [
+        -157.94,
+        21.33
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1994-12",
+    "title": "Twenty-three seconds at a time",
+    "text": "For the film Ron Howard rents NASA's training plane, which dives so steeply that everyone inside floats. The actors make some six hundred of these dives. It is the first feature film for which a set was built in one.",
+    "place": "Ellington Field, Houston",
+    "at": [
+     -95.159,
+     29.607
+    ],
+    "zoom": 40,
+    "films": [
+     "apollo-13-1995"
+    ],
+    "moves": [
+     {
+      "side": "crew",
+      "path": [
+       [
+        -157.94,
+        21.33
+       ],
+       [
+        -95.159,
+        29.607
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-kon-tiki-voyage",
+  "group": "Journeys",
+  "name": "Kon-Tiki: 101 days on a raft",
+  "icon": "🌊",
+  "summary": "In 1947 six men drifted from Peru to Polynesia on nine balsa logs, to prove that it could have been done. Thor Heyerdahl filmed it himself, and won an Oscar.",
+  "sides": [
+   {
+    "id": "raft",
+    "name": "The Kon-Tiki",
+    "color": "#0b7285"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1937",
+    "title": "An idea on Fatu Hiva",
+    "text": "The young zoologist Thor Heyerdahl lives with his wife in a hut on an island of the Marquesas. The waves and clouds always come from the east. An old man tells him of the god Tiki, who brought the people over the sea.",
+    "place": "Fatu Hiva",
+    "at": [
+     -138.65,
+     -10.49
+    ],
+    "zoom": 40,
+    "films": [
+     "kon-tiki-2012"
+    ]
+   },
+   {
+    "date": "1946",
+    "title": "Nobody in New York believes it",
+    "text": "Professors will not even read his paper. Go and sail from Peru on a balsa raft yourself, one tells him. Heyerdahl, who had nearly drowned as a boy and hardly swims, takes it as good advice.",
+    "place": "New York City",
+    "at": [
+     -74.006,
+     40.7128
+    ],
+    "zoom": 40,
+    "films": [
+     "kon-tiki-2012"
+    ],
+    "moves": [
+     {
+      "side": "raft",
+      "path": [
+       [
+        -138.65,
+        -10.49
+       ],
+       [
+        -79.7,
+        7.0
+       ],
+       [
+        -79.9,
+        9.4
+       ],
+       [
+        -75.0,
+        25.0
+       ],
+       [
+        -74.006,
+        40.7128
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1947-01",
+    "title": "Trees from Ecuador",
+    "text": "The great balsa trees stand in the forest near Quevedo, and it is the rainy season. Nine are felled, named and floated down the river to Guayaquil. They have to be full of sap, which will keep the salt water out, as it turns out.",
+    "place": "Quevedo",
+    "at": [
+     -79.463,
+     -1.028
+    ],
+    "zoom": 40,
+    "films": [
+     "kon-tiki-2012"
+    ],
+    "moves": [
+     {
+      "side": "raft",
+      "path": [
+       [
+        -74.006,
+        40.7128
+       ],
+       [
+        -79.463,
+        -1.028
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1947-04-28",
+    "title": "Callao",
+    "text": "The raft has been built in the naval harbour of Peru without a nail, wire or bolt. Experts knock on the wood and take leave of the crew. A tug pulls it eighty kilometres out, and on board are five Norwegians, a Swede and a green parrot.",
+    "place": "Callao",
+    "at": [
+     -77.15,
+     -12.06
+    ],
+    "zoom": 40,
+    "films": [
+     "kon-tiki-2012"
+    ],
+    "moves": [
+     {
+      "side": "raft",
+      "path": [
+       [
+        -79.463,
+        -1.028
+       ],
+       [
+        -79.9,
+        -2.5
+       ],
+       [
+        -81.75,
+        -4.25
+       ],
+       [
+        -80.25,
+        -9.25
+       ],
+       [
+        -77.25,
+        -12.25
+       ],
+       [
+        -77.15,
+        -12.06
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1947-05",
+    "title": "The Humboldt Current",
+    "text": "In the first nights the waves throw the steering oar about, and two men have to hold it. Then the raft rides like a duck. Fish fly on deck and only need to be put into the pan.",
+    "place": "Humboldt Current",
+    "at": [
+     -85.0,
+     -10.5
+    ],
+    "zoom": 16,
+    "films": [
+     "kon-tiki-2012"
+    ],
+    "moves": [
+     {
+      "side": "raft",
+      "path": [
+       [
+        -77.15,
+        -12.06
+       ],
+       [
+        -85.0,
+        -10.5
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1947-05-24",
+    "title": "The largest fish in the world",
+    "text": "A whale shark as long as a bus swims under the raft for an hour, until one of the men loses his nerve and throws a harpoon. In the film it is made by computer. The six had a small sea laboratory, a radio and a film camera with them.",
+    "place": "Pacific Ocean",
+    "at": [
+     -95.0,
+     -7.0
+    ],
+    "zoom": 16,
+    "films": [
+     "kon-tiki-2012"
+    ],
+    "moves": [
+     {
+      "side": "raft",
+      "path": [
+       [
+        -85.0,
+        -10.5
+       ],
+       [
+        -95.0,
+        -7.0
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1947-07-21",
+    "title": "Man overboard",
+    "text": "Herman Watzinger falls into the sea in a rising storm, and the raft cannot stop or turn. Knut Haugland, a hero of the Norwegian resistance, jumps after him with a line. The film of 2012 makes Watzinger a stout and fearful man, and people who had known him protested.",
+    "place": "Pacific Ocean",
+    "at": [
+     -130.0,
+     -9.5
+    ],
+    "zoom": 16,
+    "films": [
+     "kon-tiki-2012"
+    ],
+    "moves": [
+     {
+      "side": "raft",
+      "path": [
+       [
+        -95.0,
+        -7.0
+       ],
+       [
+        -130.0,
+        -9.5
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1947-07-30",
+    "title": "A smell of land",
+    "text": "They pass Puka-Puka so near that they can see the palms, and the current carries them on. For a day the men steer and paddle in vain at Angatau, where people come out in canoes. An island cannot simply be landed on.",
+    "place": "Puka-Puka",
+    "at": [
+     -138.82,
+     -14.82
+    ],
+    "zoom": 40,
+    "films": [
+     "kon-tiki-2012"
+    ],
+    "moves": [
+     {
+      "side": "raft",
+      "path": [
+       [
+        -130.0,
+        -9.5
+       ],
+       [
+        -138.82,
+        -14.82
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1947-08-07",
+    "title": "On the reef of Raroia",
+    "text": "After 101 days and nearly 7,000 kilometres the raft is thrown on the coral, and mast and hut break. All six wade to a small island without people. Heyerdahl puts a coconut in the ground.",
+    "place": "Raroia",
+    "at": [
+     -142.42,
+     -16.09
+    ],
+    "zoom": 40,
+    "films": [
+     "kon-tiki-2012"
+    ],
+    "moves": [
+     {
+      "side": "raft",
+      "path": [
+       [
+        -138.82,
+        -14.82
+       ],
+       [
+        -142.42,
+        -16.09
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   },
+   {
+    "date": "1952-03-20",
+    "title": "An Oscar for a wobbling camera",
+    "text": "The film from the raft wins the Oscar for the best documentary. The theory has fared less well: the Polynesians came mostly from the west, though some South American blood was found in 2020. The raft stands in Oslo.",
+    "place": "Kon-Tiki Museum, Oslo",
+    "at": [
+     10.698,
+     59.9035
+    ],
+    "zoom": 40,
+    "films": [
+     "kon-tiki-2012"
+    ],
+    "moves": [
+     {
+      "side": "raft",
+      "path": [
+       [
+        -142.42,
+        -16.09
+       ],
+       [
+        -79.75,
+        7.25
+       ],
+       [
+        -79.25,
+        8.75
+       ],
+       [
+        -79.75,
+        9.25
+       ],
+       [
+        -73.75,
+        19.75
+       ],
+       [
+        -25.25,
+        58.75
+       ],
+       [
+        4.75,
+        58.75
+       ],
+       [
+        7.25,
+        57.75
+       ],
+       [
+        9.75,
+        58.25
+       ],
+       [
+        10.75,
+        59.25
+       ],
+       [
+        10.698,
+        59.9035
+       ]
+      ],
+      "by": "sea"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-straight-story",
+  "group": "Journeys",
+  "name": "The Straight Story: 386 kilometres by lawnmower",
+  "icon": "🚜",
+  "summary": "Alvin Straight was 73, could not see well enough to drive and wanted to make up with his brother. David Lynch filmed the true journey of 1994 along the true road.",
+  "sides": [
+   {
+    "id": "alvin",
+    "name": "Alvin Straight",
+    "color": "#5c940d"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1994-06",
+    "title": "Laurens, Iowa",
+    "text": "Alvin needs two sticks to walk and has no driving licence. A call comes that his brother Lyle has had a stroke; the two have not spoken for ten years. He builds a trailer with a bed and hitches it to his mower.",
+    "place": "Laurens, Iowa",
+    "at": [
+     -94.852,
+     42.847
+    ],
+    "zoom": 40,
+    "films": [
+     "the-straight-story-1999"
+    ]
+   },
+   {
+    "date": "1994-07",
+    "title": "A short first try",
+    "text": "The old mower dies after a few miles. In the film he shoots it, and buys a John Deere of 1966 from the dealer. Eight kilometres an hour is its top speed.",
+    "place": "Laurens, Iowa",
+    "at": [
+     -94.852,
+     42.847
+    ],
+    "zoom": 120,
+    "films": [
+     "the-straight-story-1999"
+    ]
+   },
+   {
+    "date": "1994-07",
+    "title": "West Bend",
+    "text": "He passes the Grotto of the Redemption, a hill of caves that a priest had covered with precious stones over more than forty years. A runaway girl sits by his fire. A bundle of sticks does not break, he tells her: that is family.",
+    "place": "West Bend, Iowa",
+    "at": [
+     -94.445,
+     42.961
+    ],
+    "zoom": 40,
+    "films": [
+     "the-straight-story-1999"
+    ],
+    "moves": [
+     {
+      "side": "alvin",
+      "path": [
+       [
+        -94.852,
+        42.847
+       ],
+       [
+        -94.445,
+        42.961
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1994-07",
+    "title": "Cyclists",
+    "text": "A whole race rushes by him like a flock of birds and camps with him at night. What is the worst thing about being old, asks a boy. Remembering when you were young, says Alvin.",
+    "place": "Northern Iowa",
+    "at": [
+     -93.2,
+     43.05
+    ],
+    "zoom": 40,
+    "films": [
+     "the-straight-story-1999"
+    ],
+    "moves": [
+     {
+      "side": "alvin",
+      "path": [
+       [
+        -94.445,
+        42.961
+       ],
+       [
+        -93.2,
+        43.05
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1994-07",
+    "title": "A steep hill in Clermont",
+    "text": "On the way down the belt breaks, and the trailer pushes. He stops at last with a shaking leg, before a burning house on which the firemen are practising. He camps for weeks in a garden and will take no lift.",
+    "place": "Clermont, Iowa",
+    "at": [
+     -91.654,
+     43.003
+    ],
+    "zoom": 40,
+    "films": [
+     "the-straight-story-1999"
+    ],
+    "moves": [
+     {
+      "side": "alvin",
+      "path": [
+       [
+        -93.2,
+        43.05
+       ],
+       [
+        -91.654,
+        43.003
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1994-08",
+    "title": "Two old soldiers",
+    "text": "In a bar another man of his age talks about the war in France, and Alvin tells what he has told nobody. Richard Farnsworth, who played him, was a former stuntman of nearly eighty and gravely ill. He was nominated for an Oscar.",
+    "place": "West Union, Iowa",
+    "at": [
+     -91.808,
+     42.963
+    ],
+    "zoom": 40,
+    "films": [
+     "the-straight-story-1999"
+    ],
+    "moves": [
+     {
+      "side": "alvin",
+      "path": [
+       [
+        -91.654,
+        43.003
+       ],
+       [
+        -91.808,
+        42.963
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1994-08",
+    "title": "The Mississippi",
+    "text": "He crosses the great river on the high steel bridge. On the other side is Wisconsin, green and hilly. The camera flies slowly and has never been so patient in a film by Lynch.",
+    "place": "Lansing, Iowa",
+    "at": [
+     -91.216,
+     43.361
+    ],
+    "zoom": 40,
+    "films": [
+     "the-straight-story-1999"
+    ],
+    "moves": [
+     {
+      "side": "alvin",
+      "path": [
+       [
+        -91.808,
+        42.963
+       ],
+       [
+        -91.216,
+        43.361
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1994-08-15",
+    "title": "Mount Zion",
+    "text": "After six weeks he reaches the hut of his brother. Did you ride that thing all the way out here to see me? Then the two sit on the porch and look at the stars.",
+    "place": "Mount Zion, Wisconsin",
+    "at": [
+     -90.74,
+     43.19
+    ],
+    "zoom": 40,
+    "films": [
+     "the-straight-story-1999"
+    ],
+    "moves": [
+     {
+      "side": "alvin",
+      "path": [
+       [
+        -91.216,
+        43.361
+       ],
+       [
+        -90.74,
+        43.19
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1999-05-21",
+    "title": "Cannes",
+    "text": "Lynch shows the film, his calmest, which Disney brings to the cinemas. The real Alvin had died in 1996. A lawnmower of the same kind drove behind his coffin.",
+    "place": "Cannes",
+    "at": [
+     7.0174,
+     43.5513
+    ],
+    "zoom": 40,
+    "films": [
+     "the-straight-story-1999"
+    ],
+    "moves": [
+     {
+      "side": "alvin",
+      "path": [
+       [
+        -90.74,
+        43.19
+       ],
+       [
+        7.0174,
+        43.5513
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-rain-man-route",
+  "group": "Journeys",
+  "name": "Rain Man: across America without flying",
+  "icon": "🎰",
+  "summary": "A car dealer from Los Angeles discovers a brother in Cincinnati, and the brother will not get into an aeroplane. The way of a Buick from 1949 back to the west.",
+  "sides": [
+   {
+    "id": "brothers",
+    "name": "Charlie and Raymond",
+    "color": "#e67700"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1988",
+    "title": "A call in Los Angeles",
+    "text": "Charlie Babbitt imports sports cars and is short of money when he hears that his father has died. They had not spoken for years. He inherits the rose bushes and a car, and somebody else three million dollars.",
+    "place": "Los Angeles",
+    "at": [
+     -118.2437,
+     34.0522
+    ],
+    "zoom": 16,
+    "films": [
+     "rain-man-1988"
+    ]
+   },
+   {
+    "date": "1988",
+    "title": "Walbrook",
+    "text": "The home near Cincinnati is for people who need quiet, and there lives a brother of whom nobody had told him. Raymond knows every number and every date and must have his maple syrup before the pancakes. The building is a convent in Kentucky.",
+    "place": "Melbourne, Kentucky",
+    "at": [
+     -84.368,
+     39.031
+    ],
+    "zoom": 40,
+    "films": [
+     "rain-man-1988"
+    ],
+    "moves": [
+     {
+      "side": "brothers",
+      "path": [
+       [
+        -118.2437,
+        34.0522
+       ],
+       [
+        -84.368,
+        39.031
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   },
+   {
+    "date": "1988",
+    "title": "Cincinnati",
+    "text": "Charlie takes Raymond away as a kind of hostage. In the hotel the fish fingers have to be eight. The Buick Roadmaster crosses the old suspension bridge over the Ohio, made by the builder of the Brooklyn Bridge.",
+    "place": "Roebling Bridge, Cincinnati",
+    "at": [
+     -84.5096,
+     39.0922
+    ],
+    "zoom": 120,
+    "films": [
+     "rain-man-1988"
+    ],
+    "moves": [
+     {
+      "side": "brothers",
+      "path": [
+       [
+        -84.368,
+        39.031
+       ],
+       [
+        -84.5096,
+        39.0922
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1988",
+    "title": "Qantas never crashed",
+    "text": "At the airport Raymond lists the accidents of every airline and starts to scream. So they have to drive. Several airlines cut this scene out when they showed the film on board; Qantas did not.",
+    "place": "Cincinnati Airport",
+    "at": [
+     -84.6678,
+     39.0488
+    ],
+    "zoom": 120,
+    "films": [
+     "rain-man-1988"
+    ],
+    "moves": [
+     {
+      "side": "brothers",
+      "path": [
+       [
+        -84.5096,
+        39.0922
+       ],
+       [
+        -84.6678,
+        39.0488
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1988",
+    "title": "The motorway is dangerous, too",
+    "text": "After seeing an accident Raymond will only use country roads. When it rains he does not go out at all, and they lose a day in a motel. In three hours they could have been in Los Angeles, says Charlie.",
+    "place": "Missouri",
+    "at": [
+     -93.2923,
+     37.209
+    ],
+    "zoom": 40,
+    "films": [
+     "rain-man-1988"
+    ],
+    "moves": [
+     {
+      "side": "brothers",
+      "path": [
+       [
+        -84.6678,
+        39.0488
+       ],
+       [
+        -90.2,
+        38.63
+       ],
+       [
+        -93.2923,
+        37.209
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1988",
+    "title": "Oklahoma",
+    "text": "In a small town a doctor asks Raymond for the root of a number with four digits and gets it to the last decimal. In a phone box in the prairie things get very narrow. The waiting room and the shop are at Guthrie and Cogar.",
+    "place": "Guthrie, Oklahoma",
+    "at": [
+     -97.425,
+     35.878
+    ],
+    "zoom": 40,
+    "films": [
+     "rain-man-1988"
+    ],
+    "moves": [
+     {
+      "side": "brothers",
+      "path": [
+       [
+        -93.2923,
+        37.209
+       ],
+       [
+        -97.425,
+        35.878
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1988",
+    "title": "The first dance",
+    "text": "In a motel bathroom the hot tap brings back a memory: Rain Man was real. The brothers look at an old photograph. The writer Barry Morrow had got to know Kim Peek, a man in Salt Lake City who had whole libraries in his head.",
+    "place": "Amarillo, Texas",
+    "at": [
+     -101.8313,
+     35.222
+    ],
+    "zoom": 40,
+    "films": [
+     "rain-man-1988"
+    ],
+    "moves": [
+     {
+      "side": "brothers",
+      "path": [
+       [
+        -97.425,
+        35.878
+       ],
+       [
+        -101.8313,
+        35.222
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1988",
+    "title": "Las Vegas",
+    "text": "He can count cards through six packs. In matching suits the two come down the escalator at Caesars Palace and win what Charlie owes. The casino asks them politely to leave.",
+    "place": "Las Vegas",
+    "at": [
+     -115.1745,
+     36.1162
+    ],
+    "zoom": 40,
+    "films": [
+     "rain-man-1988"
+    ],
+    "moves": [
+     {
+      "side": "brothers",
+      "path": [
+       [
+        -101.8313,
+        35.222
+       ],
+       [
+        -106.65,
+        35.08
+       ],
+       [
+        -111.65,
+        35.2
+       ],
+       [
+        -115.1745,
+        36.1162
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1988",
+    "title": "A train to Cincinnati",
+    "text": "A doctor asks Raymond what he wants, and he wants both. Charlie buttons him up and lets him go. Kim Peek carried the Oscar of the writer about with him for years and let thousands of people hold it.",
+    "place": "Los Angeles",
+    "at": [
+     -118.2365,
+     34.056
+    ],
+    "zoom": 40,
+    "films": [
+     "rain-man-1988"
+    ],
+    "moves": [
+     {
+      "side": "brothers",
+      "path": [
+       [
+        -115.1745,
+        36.1162
+       ],
+       [
+        -118.2365,
+        34.056
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-grapes-of-wrath",
+  "group": "Journeys",
+  "name": "The Grapes of Wrath: the Joads on Route 66",
+  "icon": "🚚",
+  "summary": "A family that has lost its farm loads everything on an old truck and drives to California, where there is said to be work. John Ford filmed it months after the book came out.",
+  "sides": [
+   {
+    "id": "joads",
+    "name": "The Joad family",
+    "color": "#a61e4d"
+   }
+  ],
+  "trail": true,
+  "steps": [
+   {
+    "date": "1936",
+    "title": "Dust",
+    "text": "Tom Joad comes home from prison and finds the farm empty. A drought and a bank have taken the land, and a tractor pushes the houses over, driven by a neighbour's son. Some have already gone, and one has gone out of his mind.",
+    "place": "Sallisaw, Oklahoma",
+    "at": [
+     -94.7874,
+     35.4604
+    ],
+    "zoom": 40,
+    "films": [
+     "the-grapes-of-wrath-1940"
+    ]
+   },
+   {
+    "date": "1936",
+    "title": "Twelve people on a truck",
+    "text": "They have a handbill: 800 pickers wanted in California. In the last night Ma Joad burns her letters and holds old earrings to her ears. Jane Darwell won an Oscar for the part.",
+    "place": "Sallisaw, Oklahoma",
+    "at": [
+     -94.7874,
+     35.4604
+    ],
+    "zoom": 120,
+    "films": [
+     "the-grapes-of-wrath-1940"
+    ]
+   },
+   {
+    "date": "1936",
+    "title": "Grandpa",
+    "text": "He wanted to stay and dies on the first day. They bury him beside the road with a note in a glass, so that nobody will think he was killed. Funerals cost money.",
+    "place": "Oklahoma",
+    "at": [
+     -97.5164,
+     35.4676
+    ],
+    "zoom": 40,
+    "films": [
+     "the-grapes-of-wrath-1940"
+    ],
+    "moves": [
+     {
+      "side": "joads",
+      "path": [
+       [
+        -94.7874,
+        35.4604
+       ],
+       [
+        -97.5164,
+        35.4676
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1936",
+    "title": "Bread for ten cents",
+    "text": "At a roadside café in New Mexico Pa asks for a loaf for ten cents. The cook lets him have it, and the waitress sells the children sweets worth ten cents for one. The lorry drivers leave a large tip.",
+    "place": "Santa Rosa, New Mexico",
+    "at": [
+     -104.683,
+     34.939
+    ],
+    "zoom": 40,
+    "films": [
+     "the-grapes-of-wrath-1940"
+    ],
+    "moves": [
+     {
+      "side": "joads",
+      "path": [
+       [
+        -97.5164,
+        35.4676
+       ],
+       [
+        -101.83,
+        35.2
+       ],
+       [
+        -104.683,
+        34.939
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1936",
+    "title": "The river",
+    "text": "Behind the bridge over the Colorado is California. The men bathe in the river, and a man coming back tells them that his children have died of hunger there. A small crew with doubles filmed this on the real road.",
+    "place": "Needles, California",
+    "at": [
+     -114.614,
+     34.848
+    ],
+    "zoom": 40,
+    "films": [
+     "the-grapes-of-wrath-1940"
+    ],
+    "moves": [
+     {
+      "side": "joads",
+      "path": [
+       [
+        -104.683,
+        34.939
+       ],
+       [
+        -106.65,
+        35.08
+       ],
+       [
+        -111.65,
+        35.2
+       ],
+       [
+        -114.614,
+        34.848
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1936",
+    "title": "The desert by night",
+    "text": "They cross the Mojave in the dark because of the heat. Ma lies in the back beside Grandma and says nothing until they are over: Grandma has been dead for hours. In the morning they look down on orange groves.",
+    "place": "Tehachapi",
+    "at": [
+     -118.449,
+     35.132
+    ],
+    "zoom": 40,
+    "films": [
+     "the-grapes-of-wrath-1940"
+    ],
+    "moves": [
+     {
+      "side": "joads",
+      "path": [
+       [
+        -114.614,
+        34.848
+       ],
+       [
+        -118.449,
+        35.132
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1936",
+    "title": "Hooverville",
+    "text": "In the first camp hungry children stand round the pot. There are far more people than jobs, and that is what the handbills were for. The camera drives through between the huts as if it were sitting on the truck.",
+    "place": "Bakersfield",
+    "at": [
+     -119.0187,
+     35.3733
+    ],
+    "zoom": 40,
+    "films": [
+     "the-grapes-of-wrath-1940"
+    ],
+    "moves": [
+     {
+      "side": "joads",
+      "path": [
+       [
+        -118.449,
+        35.132
+       ],
+       [
+        -119.0187,
+        35.3733
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1936",
+    "title": "A tap and a dance",
+    "text": "The government camp has showers, a committee and a dance on Saturday, and no police. It was filmed at the real one, near Arvin, called Weedpatch. Some of its old buildings have been kept.",
+    "place": "Weedpatch Camp, Arvin",
+    "at": [
+     -118.917,
+     35.214
+    ],
+    "zoom": 40,
+    "films": [
+     "the-grapes-of-wrath-1940"
+    ],
+    "moves": [
+     {
+      "side": "joads",
+      "path": [
+       [
+        -119.0187,
+        35.3733
+       ],
+       [
+        -118.917,
+        35.214
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1936",
+    "title": "Wherever there's a fight",
+    "text": "Tom has killed a man who had killed his friend and must go away. He will be there in the dark, he says to his mother, wherever hungry people fight to eat. Henry Fonda had signed a long contract with the studio for this part.",
+    "place": "San Joaquin Valley",
+    "at": [
+     -119.7871,
+     36.7378
+    ],
+    "zoom": 40,
+    "films": [
+     "the-grapes-of-wrath-1940"
+    ],
+    "moves": [
+     {
+      "side": "joads",
+      "path": [
+       [
+        -118.917,
+        35.214
+       ],
+       [
+        -119.7871,
+        36.7378
+       ]
+      ],
+      "by": "land"
+     }
+    ]
+   },
+   {
+    "date": "1940-01-24",
+    "title": "New York",
+    "text": "The film opens, less than a year after John Steinbeck's novel. In Oklahoma politicians call it a lie, and in Kern County in California the book is banned from the libraries. Ford gets the Oscar for direction.",
+    "place": "New York City",
+    "at": [
+     -74.006,
+     40.7128
+    ],
+    "zoom": 40,
+    "films": [
+     "the-grapes-of-wrath-1940"
+    ],
+    "moves": [
+     {
+      "side": "joads",
+      "path": [
+       [
+        -119.7871,
+        36.7378
+       ],
+       [
+        -74.006,
+        40.7128
+       ]
+      ],
+      "by": "air"
+     }
+    ]
+   }
+  ]
+ }
+]

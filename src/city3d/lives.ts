@@ -15,6 +15,8 @@ export interface LifeStop {
   at: XY;
   /** Where they stand, if not right there, and what they look at. */
   stand?: XY; look?: XY;
+  /** The way in from the door to there, corner by corner: through a gate into a yard. */
+  way?: XY[];
   /** Or: a free place at the bar, the bakery, the fountain, the group of people or the children's game nearest to
    * `at`. */
   by?: 'bar' | 'bakery' | 'well' | 'group' | 'game';

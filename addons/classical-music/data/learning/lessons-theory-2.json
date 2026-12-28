@@ -1,0 +1,3198 @@
+[
+ {
+  "id": "lesson-keys",
+  "name": "Keys and key signatures",
+  "icon": "🔑",
+  "group": "theory",
+  "level": 2,
+  "desc": "What a key is, how key signatures work, why minor needs a leading note and why composers chose the keys they did.",
+  "music": [
+   {
+    "composer": "bach",
+    "work": "Prelude and Fugue in C major (Well-Tempered Clavier, Book 1)",
+    "catalog": "BWV 846"
+   },
+   {
+    "composer": "mozart",
+    "work": "Eine kleine Nachtmusik",
+    "catalog": "K. 525",
+    "movement": 1
+   },
+   {
+    "composer": "chopin",
+    "work": "Préludes",
+    "catalog": "Op. 28"
+   }
+  ],
+  "pages": [
+   {
+    "title": "Home and away",
+    "text": "A key is a family of notes and chords centred on a home note, the tonic. Tonal music leaves home and returns, and our ears feel the pull back. At Köthen in 1722 Bach finished the first book of The Well-Tempered Clavier, which visits every major and minor key in turn, starting with C major.",
+    "place": "Köthen",
+    "at": [
+     11.9706,
+     51.7517
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "bach",
+     "work": "Prelude and Fugue in C major (Well-Tempered Clavier, Book 1)",
+     "catalog": "BWV 846",
+     "movement": 1,
+     "listen": "C major, the home key with no sharps or flats."
+    },
+    "term": "tonality"
+   },
+   {
+    "title": "The major scale",
+    "text": "A major scale follows the pattern tone, tone, semitone, tone, tone, tone, semitone. In 1547 the Swiss theorist Glarean, publishing in Basel, gave this old pattern a place among the modes as the Ionian. Start the same pattern on any note and you get a new major key.",
+    "place": "Basel",
+    "at": [
+     7.5886,
+     47.5596
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "scale-major",
+     "listen": "Listen for the two semitones: between the third and fourth notes and the seventh and eighth."
+    },
+    "term": "ionian"
+   },
+   {
+    "title": "Keys with sharps",
+    "text": "To keep the major pattern on G, F must be raised to F-sharp: G major has one sharp. Each step up a fifth adds a sharp, in the order F, C, G, D, A, E, B. Mozart's Eine kleine Nachtmusik, written in Vienna in 1787, is in G major.",
+    "place": "Vienna",
+    "at": [
+     16.3725,
+     48.2083
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "mozart",
+     "work": "Eine kleine Nachtmusik",
+     "catalog": "K. 525",
+     "movement": 1,
+     "listen": "G major, one sharp."
+    },
+    "term": "key-g-major"
+   },
+   {
+    "title": "Keys with flats",
+    "text": "Going down by fifths adds flats, in the order B, E, A, D, G, C, F. Beethoven's 'Eroica' Symphony is in E-flat major, three flats, a key that suits the horns. It was first played privately in 1804 at the palace of its patron Prince Lobkowitz in Vienna.",
+    "place": "Palais Lobkowitz, Vienna",
+    "at": [
+     16.3682,
+     48.2059
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "beethoven",
+     "work": "Symphony No. 3 in E-flat major, 'Eroica'",
+     "catalog": "Op. 55",
+     "movement": 1,
+     "listen": "E-flat major, three flats."
+    },
+    "term": "key-e-flat-major"
+   },
+   {
+    "title": "The minor keys",
+    "text": "The natural minor scale lowers the third, sixth and seventh degrees of the major. To make a strong cadence, minor keys usually raise the seventh again to create a leading note, giving the harmonic minor. The seventeen-year-old Mozart wrote his Symphony No. 25 in G minor in Salzburg in 1773.",
+    "place": "Salzburg",
+    "at": [
+     13.055,
+     47.8095
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "mozart",
+     "work": "Symphony No. 25 in G minor",
+     "catalog": "K. 183",
+     "movement": 1,
+     "listen": "G minor, two flats: agitated and dark."
+    },
+    "term": "key-g-minor"
+   },
+   {
+    "title": "Relative keys share a signature",
+    "text": "Every key signature serves two keys: a major key and its relative minor, a minor third lower. C minor and E-flat major both have three flats. Beethoven's Fifth Symphony, premiered at the Theater an der Wien in 1808, moves from its C minor first theme to a second theme in E-flat major.",
+    "place": "Theater an der Wien, Vienna",
+    "at": [
+     16.3633,
+     48.1997
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "beethoven",
+     "work": "Symphony No. 5 in C minor",
+     "catalog": "Op. 67",
+     "movement": 1,
+     "listen": "C minor; the horn call soon leads to E-flat major."
+    },
+    "term": "relative-key"
+   },
+   {
+    "title": "The character of keys",
+    "text": "Eighteenth-century writers believed each key had its own character. While imprisoned in the fortress of Hohenasperg in the 1780s, the poet and musician Christian Schubart wrote descriptions of all the keys: D major was the key of triumph and hallelujahs, F minor of deep mourning, E-flat major of love and devotion.",
+    "place": "Hohenasperg",
+    "at": [
+     9.1404,
+     48.9081
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "handel",
+     "work": "Messiah",
+     "catalog": "HWV 56",
+     "movement": "Hallelujah",
+     "listen": "D major, Schubart's key of triumph and hallelujahs."
+    },
+    "term": "key-d-major"
+   },
+   {
+    "title": "Why trumpets love D",
+    "text": "Practical reasons shaped key choices. Baroque trumpets had no valves and were often built in D, so festive music with trumpets and drums was written in D major. Bach's Christmas Oratorio, first heard in Leipzig in 1734, rings out in D.",
+    "place": "Leipzig",
+    "at": [
+     12.3731,
+     51.3397
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "bach",
+     "work": "Christmas Oratorio",
+     "catalog": "BWV 248",
+     "movement": 1,
+     "listen": "Timpani and then trumpets in D major."
+    },
+    "term": "harmonic-series"
+   },
+   {
+    "title": "Black keys and enharmonic twins",
+    "text": "Some keys can be spelled two ways: F-sharp major (six sharps) sounds the same as G-flat major (six flats) on a modern piano. Chopin, in Paris, loved these keys under the hand: his 'Black Key' Étude in G-flat major keeps the right hand on the black keys.",
+    "place": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "chopin",
+     "work": "Étude in G-flat major, 'Black Key'",
+     "catalog": "Op. 10 No. 5",
+     "listen": "G-flat major: the right hand plays only black keys."
+    },
+    "term": "enharmonic"
+   }
+  ],
+  "quiz": [
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "What is the home note of a key called?",
+    "answer": "The tonic",
+    "wrong": [
+     "The dominant",
+     "The leading note",
+     "The final"
+    ],
+    "term": "tonic"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "What is the pattern of a major scale?",
+    "answer": "Tone, tone, semitone, tone, tone, tone, semitone",
+    "wrong": [
+     "Tone, semitone, tone, tone, semitone, tone, tone",
+     "All tones",
+     "All semitones"
+    ],
+    "term": "ionian"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "In which order are sharps added?",
+    "answer": "F, C, G, D, A, E, B",
+    "wrong": [
+     "B, E, A, D, G, C, F",
+     "C, D, E, F, G, A, B",
+     "G, D, A, E, B, F, C"
+    ],
+    "term": "key-signature"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "In which order are flats added?",
+    "answer": "B, E, A, D, G, C, F",
+    "wrong": [
+     "F, C, G, D, A, E, B",
+     "A, B, C, D, E, F, G",
+     "E, A, D, G, C, F, B"
+    ],
+    "term": "key-signature"
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "How many sharps does G major have?",
+    "answer": "One",
+    "wrong": [
+     "Two",
+     "None",
+     "Three"
+    ],
+    "term": "key-g-major"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "How many flats does E-flat major have?",
+    "answer": "Three",
+    "wrong": [
+     "Two",
+     "Four",
+     "One"
+    ],
+    "term": "key-e-flat-major"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Which key is the relative major of C minor?",
+    "answer": "E-flat major",
+    "wrong": [
+     "C major",
+     "G major",
+     "A-flat major"
+    ],
+    "term": "relative-key"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "What does the harmonic minor raise?",
+    "answer": "The seventh degree",
+    "wrong": [
+     "The third degree",
+     "The sixth degree only",
+     "The second degree"
+    ],
+    "term": "harmonic-minor"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Who wrote descriptions of the character of every key while imprisoned at Hohenasperg?",
+    "answer": "Christian Schubart",
+    "wrong": [
+     "Johann Mattheson",
+     "Johann Joachim Quantz",
+     "Carl Philipp Emanuel Bach"
+    ],
+    "term": "key-d-major"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Why did Baroque festive music with trumpets favour D major?",
+    "answer": "Valveless trumpets were often built in D",
+    "wrong": [
+     "D major was the only tuned key",
+     "Kings preferred D",
+     "Organs could play only in D"
+    ],
+    "term": "harmonic-series"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Which key is the enharmonic twin of F-sharp major?",
+    "answer": "G-flat major",
+    "wrong": [
+     "G major",
+     "F major",
+     "E major"
+    ],
+    "term": "enharmonic"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "In which key is Mozart's Symphony No. 25, K. 183?",
+    "answer": "G minor",
+    "wrong": [
+     "D minor",
+     "C minor",
+     "G major"
+    ],
+    "term": "key-g-minor"
+   }
+  ]
+ },
+ {
+  "id": "lesson-circle-of-fifths",
+  "name": "The circle of fifths and relative keys",
+  "icon": "⭕",
+  "group": "theory",
+  "level": 2,
+  "desc": "From Pythagoras's perfect fifth to the circle of keys, relative and parallel keys and Chopin's tour of all 24.",
+  "music": [
+   {
+    "composer": "vivaldi",
+    "work": "Violin Concerto in E major, 'Spring' (The Four Seasons)",
+    "catalog": "RV 269"
+   },
+   {
+    "composer": "bach",
+    "work": "Brandenburg Concerto No. 3 in G major",
+    "catalog": "BWV 1048"
+   },
+   {
+    "synth": "circle-of-fifths"
+   }
+  ],
+  "pages": [
+   {
+    "title": "The perfect fifth",
+    "text": "The fifth, with a frequency ratio of 3:2, is the most consonant interval after the octave. Tradition credits Pythagoras, who founded his school at Croton in southern Italy, with discovering the simple ratios of the octave, fifth and fourth.",
+    "place": "Crotone",
+    "at": [
+     17.1278,
+     39.0808
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "interval-perfect-5th",
+     "listen": "Two notes a perfect fifth apart: open and stable."
+    },
+    "term": "pythagorean-tuning"
+   },
+   {
+    "title": "Drawing the circle",
+    "text": "Keys a fifth apart share all but one note, so they are close neighbours. Johann David Heinichen, Kapellmeister in Dresden, published a 'musical circle' of keys in 1728; an even earlier circle appears in Nikolai Diletsky's treatise of 1679. Today's circle of fifths puts C at the top.",
+    "place": "Dresden",
+    "at": [
+     13.7373,
+     51.0504
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "circle-of-fifths",
+     "listen": "Chords travelling round the circle."
+    },
+    "term": "circle-of-fifths"
+   },
+   {
+    "title": "Clockwise: adding sharps",
+    "text": "Moving clockwise by rising fifths adds one sharp each step: C, G, D, A, E, B, F-sharp. Bach's Brandenburg Concertos, dedicated in 1721 to the Margrave of Brandenburg in Berlin, include two in G major, one sharp.",
+    "place": "Berlin",
+    "at": [
+     13.405,
+     52.52
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "bach",
+     "work": "Brandenburg Concerto No. 3 in G major",
+     "catalog": "BWV 1048",
+     "movement": 1,
+     "listen": "G major: one sharp."
+    },
+    "term": "key-signature"
+   },
+   {
+    "title": "Anticlockwise: adding flats",
+    "text": "Moving anticlockwise by falling fifths adds one flat each step: C, F, B-flat, E-flat, A-flat, D-flat, G-flat. Beethoven's 'Pastoral' Symphony, inspired by the countryside around Heiligenstadt near Vienna, is in F major, one flat.",
+    "place": "Heiligenstadt, Vienna",
+    "at": [
+     16.3533,
+     48.2569
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "beethoven",
+     "work": "Symphony No. 6 in F major, 'Pastoral'",
+     "catalog": "Op. 68",
+     "movement": 1,
+     "listen": "F major: one flat."
+    },
+    "term": "key-f-major"
+   },
+   {
+    "title": "Closing the circle",
+    "text": "At the bottom of the circle, F-sharp major and G-flat major are spelled differently but sound the same on a modern keyboard, so the line of fifths closes into a circle. In 1838–39, staying at Valldemossa on Majorca, Chopin completed his 24 Préludes, which travel round the circle with each major key followed by its relative minor: C major, A minor, G major, E minor and so on.",
+    "place": "Valldemossa, Majorca",
+    "at": [
+     2.6223,
+     39.7106
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "chopin",
+     "work": "Prelude in E minor",
+     "catalog": "Op. 28 No. 4",
+     "listen": "The fourth prelude, in E minor, the relative of G major."
+    },
+    "term": "prelude"
+   },
+   {
+    "title": "Relative keys",
+    "text": "Each major key shares its signature with a minor key a minor third below: its relative minor. Minor-key sonata movements usually move to the relative major. In Mozart's Symphony No. 40, written in Vienna in 1788, the G minor first theme gives way to a second theme in B-flat major.",
+    "place": "Vienna",
+    "at": [
+     16.3725,
+     48.2083
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "mozart",
+     "work": "Symphony No. 40 in G minor",
+     "catalog": "K. 550",
+     "movement": 1,
+     "listen": "G minor, two flats, like its relative B-flat major."
+    },
+    "term": "relative-key"
+   },
+   {
+    "title": "A journey through keys",
+    "text": "Neighbours on the circle make smooth modulations; distant keys sound remote. At Eszterháza in 1772 Haydn wrote his 'Farewell' Symphony in the rare key of F-sharp minor, far round the circle, and ended it in F-sharp major as the players left the stage one by one.",
+    "place": "Eszterháza (Fertőd)",
+    "at": [
+     16.8708,
+     47.6189
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "haydn",
+     "work": "Symphony No. 45 in F-sharp minor, 'Farewell'",
+     "catalog": "Hob. I:45",
+     "movement": 1,
+     "listen": "F-sharp minor: three sharps, an unusual key for the time."
+    },
+    "term": "modulation"
+   },
+   {
+    "title": "Sequences around the circle",
+    "text": "Baroque composers drove their music forward with chords whose roots fall by fifths, repeating a pattern down the circle. Vivaldi in Venice spun such sequences in countless concertos, published from 1711 in Amsterdam.",
+    "place": "Venice",
+    "at": [
+     12.3155,
+     45.4408
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "sequence",
+     "listen": "A pattern repeated step by step, following the circle of fifths."
+    },
+    "term": "sequence"
+   },
+   {
+    "title": "Parallel keys",
+    "text": "Parallel keys share a tonic but not a signature: C major and C minor. Richard Strauss's Also sprach Zarathustra, which he conducted at its premiere in Frankfurt in 1896, opens with a trumpet call harmonised first in C major, then in C minor.",
+    "place": "Frankfurt",
+    "at": [
+     8.6821,
+     50.1109
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "r-strauss",
+     "work": "Also sprach Zarathustra",
+     "catalog": "Op. 30",
+     "listen": "Listen for the switch from major to minor and back."
+    },
+    "term": "parallel-key"
+   }
+  ],
+  "quiz": [
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "What is the frequency ratio of a perfect fifth?",
+    "answer": "3:2",
+    "wrong": [
+     "2:1",
+     "4:3",
+     "5:4"
+    ],
+    "term": "pythagorean-tuning"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Moving clockwise round the circle of fifths adds what?",
+    "answer": "One sharp each step",
+    "wrong": [
+     "One flat each step",
+     "Two sharps each step",
+     "A semitone each step"
+    ],
+    "term": "circle-of-fifths"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Which key comes after G major, clockwise?",
+    "answer": "D major",
+    "wrong": [
+     "C major",
+     "A major",
+     "F major"
+    ],
+    "term": "circle-of-fifths"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Which key comes after F major, anticlockwise?",
+    "answer": "B-flat major",
+    "wrong": [
+     "C major",
+     "E-flat major",
+     "D minor"
+    ],
+    "term": "circle-of-fifths"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Which two keys meet at the bottom of the circle as enharmonic twins?",
+    "answer": "F-sharp major and G-flat major",
+    "wrong": [
+     "C major and A minor",
+     "B major and C-flat minor",
+     "D major and E-flat major"
+    ],
+    "term": "enharmonic"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Who published a 'musical circle' of keys in Dresden in 1728?",
+    "answer": "Johann David Heinichen",
+    "wrong": [
+     "Johann Mattheson",
+     "Andreas Werckmeister",
+     "Johann Joseph Fux"
+    ],
+    "term": "circle-of-fifths"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "In what order do Chopin's 24 Préludes Op. 28 run?",
+    "answer": "Round the circle of fifths, each major key followed by its relative minor",
+    "wrong": [
+     "Up the chromatic scale",
+     "All majors, then all minors",
+     "In random order"
+    ],
+    "term": "prelude"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "What is the relative minor of B-flat major?",
+    "answer": "G minor",
+    "wrong": [
+     "B-flat minor",
+     "D minor",
+     "C minor"
+    ],
+    "term": "relative-key"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "What do parallel keys share?",
+    "answer": "The same tonic",
+    "wrong": [
+     "The same key signature",
+     "The same dominant",
+     "Nothing"
+    ],
+    "term": "parallel-key"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "In which key did Haydn write the 'Farewell' Symphony?",
+    "answer": "F-sharp minor",
+    "wrong": [
+     "F minor",
+     "G minor",
+     "B minor"
+    ],
+    "term": "key-f-sharp-minor"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Which work opens with a trumpet call in C major, then C minor?",
+    "answer": "Strauss's Also sprach Zarathustra",
+    "wrong": [
+     "Beethoven's Fifth",
+     "Haydn's Creation",
+     "Mahler's Fifth"
+    ],
+    "term": "parallel-key"
+   },
+   {
+    "level": 2,
+    "type": "order",
+    "q": "Put these keys in order going clockwise round the circle from C.",
+    "things": [
+     {
+      "text": "G major",
+      "value": 1
+     },
+     {
+      "text": "D major",
+      "value": 2
+     },
+     {
+      "text": "A major",
+      "value": 3
+     },
+     {
+      "text": "E major",
+      "value": 4
+     }
+    ],
+    "term": "circle-of-fifths"
+   }
+  ]
+ },
+ {
+  "id": "lesson-modes",
+  "name": "Major, minor and the church modes",
+  "icon": "🌗",
+  "group": "theory",
+  "level": 2,
+  "desc": "Dorian to Locrian: the scales of chant and Renaissance polyphony, and their afterlife in folk music, Debussy, Vaughan Williams, Bartók and film.",
+  "music": [
+   {
+    "composer": "vaughan-williams",
+    "work": "Fantasia on a Theme by Thomas Tallis"
+   },
+   {
+    "composer": "beethoven",
+    "work": "String Quartet No. 15 in A minor",
+    "catalog": "Op. 132",
+    "movement": 3
+   },
+   {
+    "synth": "gregorian-modes"
+   }
+  ],
+  "pages": [
+   {
+    "title": "Two colours: major and minor",
+    "text": "Most music since about 1650 uses two scales, major and minor; play the same tune in both and the mood changes at once. Schubert, in Vienna, made the shift from major to minor one of his most moving effects. But for a thousand years before, music used a richer palette: the modes.",
+    "place": "Vienna",
+    "at": [
+     16.3725,
+     48.2083
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "major-vs-minor",
+     "listen": "The same tune in C major, then C minor."
+    },
+    "term": "tonality"
+   },
+   {
+    "title": "The eight church modes",
+    "text": "Around 800, as Charlemagne's court at Aachen promoted a unified chant across his empire, theorists began sorting chants into eight modes, each defined by its final, its reciting tone and its range. The modes were named, inaccurately, after ancient Greek scales: Dorian, Phrygian, Lydian, Mixolydian and their lower 'hypo-' partners.",
+    "place": "Aachen",
+    "at": [
+     6.0839,
+     50.7753
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "modes-compared",
+     "listen": "Seven modes on the same tonic, one after another."
+    },
+    "term": "plagal-modes"
+   },
+   {
+    "title": "Dorian",
+    "text": "The Dorian mode is the white-note scale from D to D: like a minor scale with a bright, raised sixth. It was mode 1 of chant and is common in British folk songs such as 'Scarborough Fair'. Chant in the modes is still sung at Solesmes Abbey, centre of the nineteenth-century chant revival.",
+    "place": "Solesmes Abbey",
+    "at": [
+     -0.2994,
+     47.8522
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "gregorian-modes",
+     "listen": "The first melody is Dorian."
+    },
+    "term": "dorian"
+   },
+   {
+    "title": "Phrygian",
+    "text": "The Phrygian mode runs from E to E: a minor colour with a dark semitone just above the final. The hymn 'Pange lingua' is Phrygian, and Josquin des Prez, who spent his last years at Condé-sur-l'Escaut, built his late Missa Pange lingua on it.",
+    "place": "Condé-sur-l'Escaut",
+    "at": [
+     3.5886,
+     50.4547
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "josquin",
+     "work": "Missa Pange lingua",
+     "movement": 1,
+     "listen": "Kyrie: voices imitate the opening of the Phrygian hymn."
+    },
+    "term": "phrygian"
+   },
+   {
+    "title": "Modes in Renaissance polyphony",
+    "text": "Renaissance composers such as Palestrina, singer and choirmaster in Rome, wrote within the modal system: the final governs the main cadences, and each mode has its characteristic melodic turns. Musica ficta, unwritten sharps and flats added by singers, softened some modal edges toward major and minor.",
+    "place": "Sistine Chapel, Rome",
+    "at": [
+     12.4545,
+     41.9029
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "palestrina",
+     "work": "Missa Papae Marcelli",
+     "movement": 1,
+     "listen": "Kyrie: modal polyphony of the Roman school."
+    },
+    "term": "final"
+   },
+   {
+    "title": "Ionian and Aeolian join",
+    "text": "In his Dodecachordon, printed in Basel in 1547, Glarean expanded the system to twelve modes, adding the Aeolian (A to A, our natural minor) and the Ionian (C to C, our major). Within a century these two had pushed the others aside, becoming the minor and major keys.",
+    "place": "Basel",
+    "at": [
+     7.5886,
+     47.5596
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "mode-aeolian",
+     "listen": "The Aeolian mode: the natural minor scale."
+    },
+    "term": "aeolian"
+   },
+   {
+    "title": "Lydian: a holy song of thanks",
+    "text": "The Lydian mode, F to F, is a major scale with a raised fourth, bright and floating. In Vienna in 1825, after recovering from a serious illness, Beethoven wrote the slow movement of his String Quartet Op. 132 as a 'holy song of thanksgiving to the Deity, in the Lydian mode'.",
+    "place": "Vienna",
+    "at": [
+     16.3725,
+     48.2083
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "beethoven",
+     "work": "String Quartet No. 15 in A minor",
+     "catalog": "Op. 132",
+     "movement": 3,
+     "listen": "A slow, hymn-like chorale on F without B-flat: the Lydian mode."
+    },
+    "term": "lydian"
+   },
+   {
+    "title": "Modes in folk music",
+    "text": "Folk songs kept the modes alive. In the early twentieth century Béla Bartók and Zoltán Kodály travelled from Budapest to record thousands of Hungarian, Romanian and Slovak songs, full of Dorian, Mixolydian and pentatonic melodies, and their own music absorbed these sounds. The Mixolydian, a major scale with a flattened seventh, also colours Celtic tunes.",
+    "place": "Budapest",
+    "at": [
+     19.0402,
+     47.4979
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "mode-mixolydian",
+     "listen": "The Mixolydian mode: major with a lowered seventh."
+    },
+    "term": "mixolydian"
+   },
+   {
+    "title": "Debussy beyond major and minor",
+    "text": "In Paris around 1900, Debussy escaped the pull of major and minor with modes, pentatonic and whole-tone scales and parallel chords. In 'Voiles', from his first book of Préludes (1910), a whole-tone scale removes any sense of a tonic, leaving the music to float.",
+    "place": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "debussy",
+     "work": "Préludes, Book 1: Voiles",
+     "catalog": "L. 117",
+     "movement": 2,
+     "listen": "Floating whole-tone thirds with no home note."
+    },
+    "term": "whole-tone-scale"
+   },
+   {
+    "title": "Vaughan Williams and Tallis's tune",
+    "text": "In Gloucester Cathedral in 1910 Vaughan Williams conducted the premiere of his Fantasia on a Theme by Thomas Tallis, built on a Phrygian psalm tune Tallis wrote in 1567. Its antique modal harmony, for string orchestra and string quartet, became a symbol of English music.",
+    "place": "Gloucester Cathedral",
+    "at": [
+     -2.2467,
+     51.8675
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "vaughan-williams",
+     "work": "Fantasia on a Theme by Thomas Tallis",
+     "listen": "Hints of Tallis's Phrygian tune in plucked and bowed strings."
+    },
+    "term": "church-modes"
+   },
+   {
+    "title": "Modes in film",
+    "text": "Film composers in Hollywood use modal colours as shorthand: the raised fourth of the Lydian for wonder and flight, the dark second of the Phrygian or the unstable Locrian for menace. The Locrian, B to B, has a diminished fifth above its final and was long considered unusable.",
+    "place": "Los Angeles",
+    "at": [
+     -118.2437,
+     34.0522
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "mode-locrian",
+     "listen": "The Locrian: unstable, without a firm tonic triad."
+    },
+    "term": "locrian"
+   },
+   {
+    "title": "Messiaen's modes",
+    "text": "In 1941, as a prisoner of war in Stalag VIII-A near Görlitz, Olivier Messiaen premiered his Quartet for the End of Time. Its harmony draws on his 'modes of limited transposition', symmetrical scales such as the whole-tone and octatonic that repeat after only a few transpositions.",
+    "place": "Görlitz",
+    "at": [
+     14.9872,
+     51.1526
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "messiaen",
+     "work": "Quartet for the End of Time",
+     "movement": 1,
+     "listen": "Liturgie de cristal: clarinet birdsong over shimmering modal chords."
+    },
+    "term": "modes-of-limited-transposition"
+   }
+  ],
+  "quiz": [
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "How many modes were in the medieval church-mode system?",
+    "answer": "Eight",
+    "wrong": [
+     "Seven",
+     "Twelve",
+     "Four"
+    ],
+    "term": "church-modes"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "On which white note does the Dorian mode start?",
+    "answer": "D",
+    "wrong": [
+     "C",
+     "E",
+     "G"
+    ],
+    "term": "dorian"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Which mode is a minor scale with a lowered second?",
+    "answer": "Phrygian",
+    "wrong": [
+     "Dorian",
+     "Aeolian",
+     "Lydian"
+    ],
+    "term": "phrygian"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Which mode is a major scale with a raised fourth?",
+    "answer": "Lydian",
+    "wrong": [
+     "Mixolydian",
+     "Ionian",
+     "Dorian"
+    ],
+    "term": "lydian"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Which mode is a major scale with a lowered seventh?",
+    "answer": "Mixolydian",
+    "wrong": [
+     "Lydian",
+     "Ionian",
+     "Aeolian"
+    ],
+    "term": "mixolydian"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Who added the Aeolian and Ionian modes in 1547?",
+    "answer": "Glarean",
+    "wrong": [
+     "Guido of Arezzo",
+     "Zarlino",
+     "Josquin"
+    ],
+    "term": "church-modes"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "In which mode did Beethoven write the slow movement of his Quartet Op. 132?",
+    "answer": "Lydian",
+    "wrong": [
+     "Dorian",
+     "Phrygian",
+     "Locrian"
+    ],
+    "term": "lydian"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "On a tune in which mode is Vaughan Williams's Tallis Fantasia based?",
+    "answer": "Phrygian",
+    "wrong": [
+     "Dorian",
+     "Lydian",
+     "Ionian"
+    ],
+    "term": "phrygian"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Where did the Tallis Fantasia have its premiere in 1910?",
+    "answer": "Gloucester Cathedral",
+    "wrong": [
+     "Westminster Abbey",
+     "St Paul's Cathedral",
+     "King's College, Cambridge"
+    ],
+    "term": "church-modes"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Why was the Locrian mode long considered unusable?",
+    "answer": "Its tonic triad is diminished",
+    "wrong": [
+     "It has no semitones",
+     "It has only five notes",
+     "It was forbidden by the Pope"
+    ],
+    "term": "locrian"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Where did Messiaen premiere his Quartet for the End of Time?",
+    "answer": "In a prisoner-of-war camp near Görlitz",
+    "wrong": [
+     "At the Paris Conservatoire",
+     "At Darmstadt",
+     "In Notre-Dame, Paris"
+    ],
+    "term": "modes-of-limited-transposition"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Which two composers collected thousands of folk songs in the early twentieth century?",
+    "answer": "Bartók and Kodály",
+    "wrong": [
+     "Debussy and Ravel",
+     "Brahms and Dvořák",
+     "Holst and Elgar"
+    ],
+    "term": "nationalism"
+   },
+   {
+    "level": 3,
+    "type": "order",
+    "q": "Put these modes in order from brightest to darkest.",
+    "things": [
+     {
+      "text": "Lydian",
+      "value": 1
+     },
+     {
+      "text": "Mixolydian",
+      "value": 2
+     },
+     {
+      "text": "Dorian",
+      "value": 3
+     },
+     {
+      "text": "Locrian",
+      "value": 4
+     }
+    ],
+    "term": "church-modes"
+   }
+  ]
+ },
+ {
+  "id": "lesson-cadences",
+  "name": "Cadences in depth",
+  "icon": "🛑",
+  "group": "theory",
+  "level": 2,
+  "desc": "Medieval and Renaissance closes, perfect, imperfect, interrupted and plagal cadences, the Picardy third, the Phrygian cadence and cadences avoided.",
+  "music": [
+   {
+    "composer": "bach",
+    "work": "St Matthew Passion",
+    "catalog": "BWV 244"
+   },
+   {
+    "composer": "handel",
+    "work": "Messiah",
+    "catalog": "HWV 56"
+   },
+   {
+    "synth": "cadence-perfect"
+   }
+  ],
+  "pages": [
+   {
+    "title": "Medieval closes",
+    "text": "Medieval polyphony had its own cadences: voices moving outward or inward by step onto an open fifth or octave, often with two raised leading notes. Machaut's Mass, from Reims in the fourteenth century, closes its sections on bare fifths and octaves, without thirds.",
+    "place": "Reims Cathedral",
+    "at": [
+     4.034,
+     49.2539
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "machaut",
+     "work": "Messe de Nostre Dame",
+     "movement": 1,
+     "listen": "Listen for phrases ending on open fifths and octaves."
+    },
+    "term": "cadence"
+   },
+   {
+    "title": "The suspension cadence",
+    "text": "Renaissance composers such as Palestrina in Rome shaped their cadences around a suspension: a note held over the beat, clashing, then resolving down by step as the bass moves to the final. This ornamented close passed into Baroque and Classical harmony.",
+    "place": "Rome",
+    "at": [
+     12.4964,
+     41.9028
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "suspension",
+     "listen": "Suspensions resolving down by step."
+    },
+    "term": "suspension"
+   },
+   {
+    "title": "The perfect cadence",
+    "text": "The perfect (authentic) cadence, V to I, is the strongest close: the leading note rises to the tonic and the bass falls a fifth. In Leipzig, where he was Thomaskantor from 1723 to 1750, Bach ended the lines of his chorales with perfect and other cadences, like punctuation.",
+    "place": "Thomaskirche, Leipzig",
+    "at": [
+     12.3725,
+     51.3389
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "cadence-perfect",
+     "listen": "Dominant to tonic: a full close."
+    },
+    "term": "perfect-cadence"
+   },
+   {
+    "title": "The imperfect cadence",
+    "text": "An imperfect (half) cadence stops on the dominant, leaving the phrase open. Viennese Classical themes typically pair a phrase ending on a half cadence with one ending on a perfect cadence: question and answer.",
+    "place": "Vienna",
+    "at": [
+     16.3725,
+     48.2083
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "cadence-imperfect",
+     "listen": "The phrase stops on the dominant: unfinished."
+    },
+    "term": "imperfect-cadence"
+   },
+   {
+    "title": "The interrupted cadence",
+    "text": "In an interrupted (deceptive) cadence, the dominant moves not to the tonic but to another chord, usually the submediant. Near the start of the Prelude to Tristan und Isolde, premiered at the Court Theatre in Munich in 1865, Wagner uses a deceptive cadence to deny the expected arrival.",
+    "place": "Nationaltheater, Munich",
+    "at": [
+     11.5797,
+     48.1396
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "cadence-interrupted",
+     "listen": "V moves to vi instead of I."
+    },
+    "term": "interrupted-cadence"
+   },
+   {
+    "title": "The plagal 'Amen'",
+    "text": "The plagal cadence moves from IV to I, without a leading note; it is the 'Amen' at the end of hymns. Handel's 'Hallelujah' chorus, from Messiah, first performed in Dublin in 1742, ends with a broad plagal cadence on the final 'Hallelujah'.",
+    "place": "Dublin",
+    "at": [
+     -6.2603,
+     53.3498
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "cadence-plagal",
+     "listen": "IV to I: Amen."
+    },
+    "term": "plagal-cadence"
+   },
+   {
+    "title": "The Picardy third",
+    "text": "Composers from the Renaissance to Bach often ended minor-key pieces on a major chord, because the major third sounded more final. Jean-Jacques Rousseau named it 'tierce de Picardie' in his dictionary of music, published in Paris in 1768.",
+    "place": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "cadence-picardy",
+     "listen": "A minor phrase ending on a major chord."
+    },
+    "term": "picardy-third"
+   },
+   {
+    "title": "The Phrygian cadence",
+    "text": "The Phrygian cadence is a minor-key half cadence with the bass falling a semitone, iv6 to V. In Bach's Brandenburg Concerto No. 3, dedicated to the Margrave of Brandenburg in Berlin in 1721, the entire slow movement consists of just two chords forming this cadence.",
+    "place": "Berlin",
+    "at": [
+     13.405,
+     52.52
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "bach",
+     "work": "Brandenburg Concerto No. 3 in G major",
+     "catalog": "BWV 1048",
+     "movement": 2,
+     "listen": "Adagio: two chords, a Phrygian cadence."
+    },
+    "term": "phrygian-cadence"
+   },
+   {
+    "title": "The cadence and the cadenza",
+    "text": "In the Classical concerto the orchestra halts on a second-inversion tonic chord, the cadential six-four, and the soloist plays a cadenza before the final trill and cadence. Beethoven's 'Emperor' Concerto, first heard publicly at the Gewandhaus in Leipzig in 1811, begins with three such cadenza-like flourishes.",
+    "place": "Gewandhaus, Leipzig",
+    "at": [
+     12.3731,
+     51.3397
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "beethoven",
+     "work": "Piano Concerto No. 5 in E-flat major, 'Emperor'",
+     "catalog": "Op. 73",
+     "movement": 1,
+     "listen": "Each orchestral chord launches a piano flourish."
+    },
+    "term": "cadenza"
+   },
+   {
+    "title": "Avoiding the cadence",
+    "text": "Wagner composed the second act of Tristan und Isolde in Venice in 1858–59. His music builds longing by withholding full cadences: phrases resolve deceptively or dissolve into new chromatic harmony, and the final resolution comes only at the end of the opera.",
+    "place": "Venice",
+    "at": [
+     12.3155,
+     45.4408
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "wagner",
+     "work": "Tristan und Isolde",
+     "catalog": "WWV 90",
+     "movement": "Prelude",
+     "listen": "Phrases rise and break off without resolving."
+    },
+    "term": "tristan-chord"
+   }
+  ],
+  "quiz": [
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "Which cadence is V–I?",
+    "answer": "Perfect cadence",
+    "wrong": [
+     "Plagal cadence",
+     "Imperfect cadence",
+     "Interrupted cadence"
+    ],
+    "term": "perfect-cadence"
+   },
+   {
+    "level": 1,
+    "type": "choice",
+    "q": "Which cadence is IV–I?",
+    "answer": "Plagal cadence",
+    "wrong": [
+     "Perfect cadence",
+     "Phrygian cadence",
+     "Interrupted cadence"
+    ],
+    "term": "plagal-cadence"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Which cadence ends on the dominant?",
+    "answer": "Imperfect cadence",
+    "wrong": [
+     "Perfect cadence",
+     "Plagal cadence",
+     "Picardy third"
+    ],
+    "term": "imperfect-cadence"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Where does an interrupted cadence usually go instead of the tonic?",
+    "answer": "To the submediant (vi)",
+    "wrong": [
+     "To the subdominant (IV)",
+     "To the dominant (V)",
+     "To the supertonic (ii)"
+    ],
+    "term": "interrupted-cadence"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "What is a Picardy third?",
+    "answer": "A major chord ending a minor-key piece",
+    "wrong": [
+     "A third added to a fifth",
+     "A cadence in Picardy",
+     "A minor chord ending a major piece"
+    ],
+    "term": "picardy-third"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Who first named the 'tierce de Picardie' in print, in 1768?",
+    "answer": "Jean-Jacques Rousseau",
+    "wrong": [
+     "Jean-Philippe Rameau",
+     "Marin Mersenne",
+     "François Couperin"
+    ],
+    "term": "picardy-third"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "In a Phrygian cadence, how does the bass move?",
+    "answer": "Down a semitone to the dominant",
+    "wrong": [
+     "Up a fifth to the tonic",
+     "Down a fifth to the tonic",
+     "Up a semitone to the tonic"
+    ],
+    "term": "phrygian-cadence"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Which slow movement consists of just two chords forming a Phrygian cadence?",
+    "answer": "Bach's Brandenburg Concerto No. 3",
+    "wrong": [
+     "Vivaldi's 'Spring'",
+     "Handel's Water Music",
+     "Corelli's 'Christmas Concerto'"
+    ],
+    "term": "phrygian-cadence"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "On which chord does the orchestra pause before a Classical cadenza?",
+    "answer": "The cadential six-four",
+    "wrong": [
+     "The Neapolitan sixth",
+     "The diminished seventh",
+     "The subdominant"
+    ],
+    "term": "cadenza"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "How do medieval cadences such as Machaut's usually end?",
+    "answer": "On open fifths and octaves",
+    "wrong": [
+     "On major triads",
+     "On dominant sevenths",
+     "On minor triads"
+    ],
+    "term": "cadence"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Which chorus from Messiah ends with a plagal cadence?",
+    "answer": "Hallelujah",
+    "wrong": [
+     "For unto us a child is born",
+     "And the glory of the Lord",
+     "Worthy is the Lamb"
+    ],
+    "term": "plagal-cadence"
+   },
+   {
+    "level": 2,
+    "type": "truefalse",
+    "q": "Wagner's Tristan und Isolde builds tension by avoiding full cadences.",
+    "answer": true,
+    "term": "tristan-chord"
+   }
+  ]
+ },
+ {
+  "id": "lesson-chromatic-harmony",
+  "name": "Chromatic harmony",
+  "icon": "🌈",
+  "group": "theory",
+  "level": 3,
+  "desc": "The Neapolitan sixth, augmented sixths, diminished sevenths, enharmonic tricks and the Tristan chord.",
+  "music": [
+   {
+    "composer": "wagner",
+    "work": "Tristan und Isolde",
+    "catalog": "WWV 90",
+    "movement": "Prelude"
+   },
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 14 in C-sharp minor, 'Moonlight'",
+    "catalog": "Op. 27 No. 2",
+    "movement": 1
+   },
+   {
+    "composer": "chopin",
+    "work": "Ballade No. 1 in G minor",
+    "catalog": "Op. 23"
+   }
+  ],
+  "pages": [
+   {
+    "title": "A prince's strange chords",
+    "text": "Chromatic notes come from outside the key. Around 1600 Carlo Gesualdo, prince of Venosa, wrote madrigals of shocking chromaticism in his castle at Gesualdo, where his sixth book was printed in 1611. 'Moro, lasso' opens with chords sliding between unrelated harmonies.",
+    "place": "Gesualdo",
+    "at": [
+     15.0667,
+     40.9333
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "gesualdo",
+     "work": "Moro, lasso, al mio duolo",
+     "listen": "Chromatic chords for the words 'I die, alas, in my grief'."
+    },
+    "term": "chromaticism"
+   },
+   {
+    "title": "The lament bass",
+    "text": "A bass line descending chromatically through a fourth became the Baroque symbol of grief. Purcell's Dido and Aeneas, performed at a girls' school in Chelsea in 1689, ends with Dido's lament over such a ground bass.",
+    "place": "Chelsea, London",
+    "at": [
+     -0.1687,
+     51.4875
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "purcell",
+     "work": "Dido and Aeneas",
+     "catalog": "Z. 626",
+     "movement": "When I am laid in earth",
+     "listen": "The chromatic ground bass descends before Dido sings."
+    },
+    "term": "ground-bass"
+   },
+   {
+    "title": "The diminished seventh",
+    "text": "The diminished seventh chord stacks three minor thirds and divides the octave into four equal parts. Baroque composers used it for terror and drama. The Toccata and Fugue in D minor attributed to Bach, probably from his early years such as those at Arnstadt, piles one up from the bass in its opening bars.",
+    "place": "Arnstadt",
+    "at": [
+     10.9461,
+     50.8343
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "bach",
+     "work": "Toccata and Fugue in D minor",
+     "catalog": "BWV 565",
+     "movement": 1,
+     "listen": "After the opening run, a diminished seventh builds up from the bottom."
+    },
+    "term": "diminished-seventh"
+   },
+   {
+    "title": "The Neapolitan sixth",
+    "text": "The Neapolitan sixth is a major chord on the lowered second degree, usually in first inversion; in C minor it is D-flat major. It is named after the Neapolitan opera composers of the late seventeenth and early eighteenth centuries, such as Alessandro Scarlatti, who used it often for pathos.",
+    "place": "Naples",
+    "at": [
+     14.2681,
+     40.8518
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "chord-neapolitan",
+     "listen": "N6, then V, then i in C minor."
+    },
+    "term": "neapolitan-sixth"
+   },
+   {
+    "title": "The Moonlight's dark turn",
+    "text": "In the third bar of the 'Moonlight' Sonata, published in Vienna in 1802, Beethoven's harmony darkens to the Neapolitan chord, D major in the key of C-sharp minor, set in first inversion. His 'Appassionata' repeats its opening phrase a semitone higher, in the Neapolitan region.",
+    "place": "Vienna",
+    "at": [
+     16.3725,
+     48.2083
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "beethoven",
+     "work": "Piano Sonata No. 14 in C-sharp minor, 'Moonlight'",
+     "catalog": "Op. 27 No. 2",
+     "movement": 1,
+     "listen": "Listen to the third bar, where the harmony darkens."
+    },
+    "term": "chord-inversion"
+   },
+   {
+    "title": "Augmented sixths",
+    "text": "Augmented sixth chords place the lowered sixth degree and the raised fourth so that they expand outward to an octave on the dominant. The three types, Italian, French and German, have traditional names with no real geographical meaning. Viennese composers from Haydn to Schubert used them to approach dominants dramatically.",
+    "place": "Vienna",
+    "at": [
+     16.3725,
+     48.2083
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "chord-augmented-6th",
+     "listen": "Italian, French and German sixths, each resolving to V."
+    },
+    "term": "augmented-sixth"
+   },
+   {
+    "title": "Enharmonic magic",
+    "text": "Because the diminished seventh is symmetrical, it can be respelled and resolved into many keys; a German sixth sounds identical to a dominant seventh. Weber's Der Freischütz, premiered in Berlin in 1821, uses diminished sevenths to conjure the terrors of the Wolf's Glen.",
+    "place": "Konzerthaus (Schauspielhaus), Berlin",
+    "at": [
+     13.3918,
+     52.5136
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "modulation-enharmonic",
+     "listen": "A diminished seventh respelled to reach a new key."
+    },
+    "term": "enharmonic"
+   },
+   {
+    "title": "The Tristan chord",
+    "text": "On 10 June 1865 at the Court Theatre in Munich, Hans von Bülow conducted the premiere of Wagner's Tristan und Isolde. Its Prelude's second bar presents the Tristan chord, F, B, D-sharp, G-sharp, which moves to a dominant seventh that never resolves: an emblem of endless longing and a turning point in harmony.",
+    "place": "Nationaltheater, Munich",
+    "at": [
+     11.5797,
+     48.1396
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "wagner",
+     "work": "Tristan und Isolde",
+     "catalog": "WWV 90",
+     "movement": "Prelude",
+     "listen": "The cellos rise and the famous chord sounds in the woodwinds."
+    },
+    "term": "tristan-chord"
+   },
+   {
+    "title": "Late Liszt's uncertainty",
+    "text": "In Weimar and Rome in the 1880s the aging Liszt wrote short piano pieces such as 'Nuages gris' that float on augmented triads and unresolved chords, almost abandoning a key. They point toward Debussy and atonality.",
+    "place": "Weimar",
+    "at": [
+     11.3235,
+     50.9795
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "chord-augmented",
+     "listen": "An augmented triad: symmetrical and unresolved."
+    },
+    "term": "chromaticism"
+   },
+   {
+    "title": "Beyond chromaticism",
+    "text": "Strauss's operas Salome (1905) and Elektra (1909), premiered at the Dresden Court Opera, pushed chromatic harmony to breaking point. By 1908–09 Schoenberg in Vienna had crossed into atonality, where dissonances no longer need to resolve.",
+    "place": "Semperoper, Dresden",
+    "at": [
+     13.7353,
+     51.0544
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "atonality",
+     "listen": "Where chromaticism led: a free atonal phrase."
+    },
+    "term": "atonality"
+   }
+  ],
+  "quiz": [
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "What is a Neapolitan sixth?",
+    "answer": "A major chord on the flattened second degree, usually in first inversion",
+    "wrong": [
+     "A chord on the sixth degree",
+     "A sixth chord in Naples style with no third",
+     "A minor chord on the leading note"
+    ],
+    "term": "neapolitan-sixth"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "In C minor, the Neapolitan chord is built on which note?",
+    "answer": "D-flat",
+    "wrong": [
+     "D",
+     "A-flat",
+     "B-flat"
+    ],
+    "term": "neapolitan-sixth"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "In which bar of the 'Moonlight' Sonata does the Neapolitan chord appear?",
+    "answer": "The third bar",
+    "wrong": [
+     "The first bar",
+     "The last bar",
+     "Bar 32"
+    ],
+    "term": "neapolitan-sixth"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "How does an augmented sixth resolve?",
+    "answer": "Outward to an octave on the dominant",
+    "wrong": [
+     "Inward to a unison",
+     "Down to the subdominant",
+     "Up to the tonic"
+    ],
+    "term": "augmented-sixth"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Which augmented sixth chord sounds like a dominant seventh?",
+    "answer": "German",
+    "wrong": [
+     "Italian",
+     "French",
+     "Neapolitan"
+    ],
+    "term": "augmented-sixth"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "How is a diminished seventh chord built?",
+    "answer": "From three stacked minor thirds",
+    "wrong": [
+     "From three major thirds",
+     "From fourths",
+     "From a triad plus a major seventh"
+    ],
+    "term": "diminished-seventh"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Which Baroque bass figure symbolised grief?",
+    "answer": "A chromatic descending fourth",
+    "wrong": [
+     "A rising arpeggio",
+     "A dotted march",
+     "A pedal point"
+    ],
+    "term": "ground-bass"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Which prince composed shockingly chromatic madrigals around 1600?",
+    "answer": "Carlo Gesualdo",
+    "wrong": [
+     "Claudio Monteverdi",
+     "Luca Marenzio",
+     "Orlande de Lassus"
+    ],
+    "term": "chromaticism"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Which notes make up the Tristan chord?",
+    "answer": "F, B, D-sharp, G-sharp",
+    "wrong": [
+     "C, E, G, B",
+     "D, F, A, C",
+     "E, G-sharp, B, D"
+    ],
+    "term": "tristan-chord"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Where and when did Tristan und Isolde premiere?",
+    "answer": "Munich, 1865",
+    "wrong": [
+     "Bayreuth, 1876",
+     "Dresden, 1843",
+     "Vienna, 1860"
+    ],
+    "term": "tristan-chord"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Which opera uses diminished sevenths for the Wolf's Glen scene?",
+    "answer": "Weber's Der Freischütz",
+    "wrong": [
+     "Mozart's Don Giovanni",
+     "Wagner's Lohengrin",
+     "Beethoven's Fidelio"
+    ],
+    "term": "diminished-seventh"
+   },
+   {
+    "level": 3,
+    "type": "truefalse",
+    "q": "The names Italian, French and German sixth reflect where each chord was invented.",
+    "answer": false,
+    "note": "They are traditional labels with no real historical basis.",
+    "term": "augmented-sixth"
+   }
+  ]
+ },
+ {
+  "id": "lesson-modulation",
+  "name": "Modulation: how music changes key",
+  "icon": "🔀",
+  "group": "theory",
+  "level": 3,
+  "desc": "Pivot chords, tonicization, sequences, sudden shifts and enharmonic modulation, from Haydn to Mahler.",
+  "music": [
+   {
+    "composer": "schubert",
+    "work": "String Quintet in C major",
+    "catalog": "D. 956"
+   },
+   {
+    "composer": "mozart",
+    "work": "Symphony No. 41 in C major, 'Jupiter'",
+    "catalog": "K. 551"
+   },
+   {
+    "synth": "modulation-dominant"
+   }
+  ],
+  "pages": [
+   {
+    "title": "Why change key?",
+    "text": "Modulation, moving from one key to another, gives tonal music its sense of journey. In sonata form the exposition moves to a second key and the recapitulation brings everything home. Haydn, working for the Esterházy princes, explored this drama in over a hundred symphonies.",
+    "place": "Eisenstadt",
+    "at": [
+     16.52,
+     47.8456
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "form-sonata",
+     "start": 0,
+     "end": 33,
+     "listen": "The exposition moves from C major to G major."
+    },
+    "term": "modulation"
+   },
+   {
+    "title": "The pivot chord",
+    "text": "The smoothest modulation uses a pivot chord that belongs to both keys. A minor is vi in C major and ii in G major, so a phrase can pass through it and continue in G. Classical composers in Vienna used such common-chord modulations to reach the dominant.",
+    "place": "Vienna",
+    "at": [
+     16.3725,
+     48.2083
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "modulation-dominant",
+     "listen": "From C major to G major through a pivot chord."
+    },
+    "term": "pivot-chord"
+   },
+   {
+    "title": "To the relative minor",
+    "text": "Closely related keys share most of their notes: the dominant, the subdominant and the relative major or minor. Moving from C major to A minor needs only one new note, G-sharp. Mozart, who grew up in Salzburg, moved between relative keys with effortless grace.",
+    "place": "Salzburg",
+    "at": [
+     13.055,
+     47.8095
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "modulation-relative",
+     "listen": "C major turning to A minor."
+    },
+    "term": "relative-key"
+   },
+   {
+    "title": "Tonicization",
+    "text": "A chord can be made to sound briefly like a tonic by preceding it with its own dominant, without truly changing key. Beethoven's First Symphony, premiered at the Burgtheater in Vienna in 1800, startled listeners by beginning with a chord that pulls toward F major instead of the home key, C.",
+    "place": "Vienna",
+    "at": [
+     16.3725,
+     48.2083
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "beethoven",
+     "work": "Symphony No. 1 in C major",
+     "catalog": "Op. 21",
+     "movement": 1,
+     "listen": "The opening chords lean away from C before home is established."
+    },
+    "term": "tonicization"
+   },
+   {
+    "title": "Modulating by sequence",
+    "text": "A pattern repeated a step or a fifth higher or lower can lead step by step into a new key. Vivaldi in Venice used sequences constantly to move between the ritornellos of his concertos, each in a new key.",
+    "place": "Venice",
+    "at": [
+     12.3155,
+     45.4408
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "sequence",
+     "listen": "A sequence descending by fifths."
+    },
+    "term": "sequence"
+   },
+   {
+    "title": "A symphony that travels",
+    "text": "At Eszterháza in 1772 Haydn's 'Farewell' Symphony set out in F-sharp minor, a key rarely used at the time, and ended in F-sharp major. In the finale the musicians left one by one, a hint to their prince that it was time to go home.",
+    "place": "Eszterháza (Fertőd)",
+    "at": [
+     16.8708,
+     47.6189
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "haydn",
+     "work": "Symphony No. 45 in F-sharp minor, 'Farewell'",
+     "catalog": "Hob. I:45",
+     "movement": 1,
+     "listen": "The stormy F-sharp minor opening."
+    },
+    "term": "key-f-sharp-minor"
+   },
+   {
+    "title": "Sudden shifts",
+    "text": "Not every modulation is smooth. Schubert, born in the Himmelpfortgrund suburb of Vienna, loved sudden shifts to keys a third or a semitone away, which can feel like a change of light. A direct shift up a semitone was later a favourite way to lift a final verse.",
+    "place": "Himmelpfortgrund, Vienna",
+    "at": [
+     16.3497,
+     48.2236
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "modulation-abrupt",
+     "listen": "A sudden shift up a semitone."
+    },
+    "term": "transposition"
+   },
+   {
+    "title": "Enharmonic modulation",
+    "text": "A diminished seventh chord can be respelled to belong to several keys, and a German sixth can be reheard as a dominant seventh. Romantic composers such as Schumann and Mendelssohn in Leipzig used these enharmonic pivots to reach distant keys in a moment.",
+    "place": "Leipzig",
+    "at": [
+     12.3731,
+     51.3397
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "modulation-enharmonic",
+     "listen": "Through a diminished seventh to a distant key."
+    },
+    "term": "enharmonic"
+   },
+   {
+    "title": "A modulating overture",
+    "text": "Mendelssohn sketched the opening of his Hebrides Overture after visiting the Hebrides in 1829, and the island of Staffa, with its famous Fingal's Cave, inspired its title. The brooding theme is heard in B minor and immediately again in its relative, D major, like waves rising and falling.",
+    "place": "Staffa, Hebrides",
+    "at": [
+     -6.3375,
+     56.435
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "mendelssohn",
+     "work": "The Hebrides (Fingal's Cave)",
+     "catalog": "Op. 26",
+     "listen": "The theme in B minor, then in D major."
+    },
+    "term": "relative-key"
+   },
+   {
+    "title": "Ending in a different key",
+    "text": "Some later composers let a work end in a different key from its start, a 'progressive tonality'. Mahler's Fifth Symphony, premiered in Cologne in 1904, begins with a funeral march in C-sharp minor and ends in triumph in D major.",
+    "place": "Cologne",
+    "at": [
+     6.9603,
+     50.9375
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "mahler",
+     "work": "Symphony No. 5",
+     "movement": 1,
+     "listen": "The trumpet's funeral fanfare in C-sharp minor."
+    },
+    "term": "tonality"
+   }
+  ],
+  "quiz": [
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "What is modulation?",
+    "answer": "Changing from one key to another",
+    "wrong": [
+     "Changing tempo",
+     "Changing instrument",
+     "Changing dynamics"
+    ],
+    "term": "modulation"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "What is a pivot chord?",
+    "answer": "A chord belonging to both the old and the new key",
+    "wrong": [
+     "The loudest chord",
+     "The first chord of a piece",
+     "A chord played over a pedal"
+    ],
+    "term": "pivot-chord"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "A minor is vi in C major. What is it in G major?",
+    "answer": "ii",
+    "wrong": [
+     "iii",
+     "IV",
+     "vi"
+    ],
+    "term": "pivot-chord"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "How many new notes are needed to move from C major to A minor (harmonic)?",
+    "answer": "One, G-sharp",
+    "wrong": [
+     "None at all",
+     "Two, F-sharp and G-sharp",
+     "Three"
+    ],
+    "term": "relative-key"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "What is tonicization?",
+    "answer": "Making a chord sound briefly like a tonic without truly changing key",
+    "wrong": [
+     "Changing key permanently",
+     "Ending on the tonic",
+     "Tuning to the tonic"
+    ],
+    "term": "tonicization"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Which symphony begins with a chord that pulls toward F major instead of the home key, C?",
+    "answer": "Beethoven's First",
+    "wrong": [
+     "Mozart's Jupiter",
+     "Haydn's Surprise",
+     "Schubert's Great"
+    ],
+    "term": "tonicization"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "In which key does Haydn's 'Farewell' Symphony end?",
+    "answer": "F-sharp major",
+    "wrong": [
+     "F-sharp minor",
+     "A major",
+     "C major"
+    ],
+    "term": "key-f-sharp-minor"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Which chord is most often respelled in enharmonic modulation?",
+    "answer": "The diminished seventh",
+    "wrong": [
+     "The major triad",
+     "The Neapolitan sixth",
+     "The perfect fifth"
+    ],
+    "term": "enharmonic"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "In which two keys is the opening theme of the Hebrides Overture heard?",
+    "answer": "B minor, then D major",
+    "wrong": [
+     "C major, then G major",
+     "E minor, then E major",
+     "D minor, then F major"
+    ],
+    "term": "relative-key"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Mahler's Fifth Symphony begins in C-sharp minor. In which key does it end?",
+    "answer": "D major",
+    "wrong": [
+     "C-sharp major",
+     "C-sharp minor",
+     "E major"
+    ],
+    "term": "tonality"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Which modulation sounds most abrupt?",
+    "answer": "A direct shift up a semitone with no preparation",
+    "wrong": [
+     "A move to the dominant via a pivot chord",
+     "A move to the relative minor",
+     "A cadence in the tonic"
+    ],
+    "term": "modulation"
+   },
+   {
+    "level": 2,
+    "type": "truefalse",
+    "q": "In sonata form, the recapitulation keeps the second subject in the tonic.",
+    "answer": true,
+    "term": "recapitulation"
+   }
+  ]
+ },
+ {
+  "id": "lesson-counterpoint-fugue",
+  "name": "Counterpoint and fugue technique",
+  "icon": "🧩",
+  "group": "theory",
+  "level": 3,
+  "desc": "Species counterpoint, canon, and the anatomy of a fugue: subject, answer, countersubject, episode, stretto, inversion and augmentation.",
+  "music": [
+   {
+    "composer": "bach",
+    "work": "The Art of Fugue",
+    "catalog": "BWV 1080"
+   },
+   {
+    "composer": "bach",
+    "work": "Prelude and Fugue in C minor (Well-Tempered Clavier, Book 1)",
+    "catalog": "BWV 847"
+   },
+   {
+    "synth": "form-fugue"
+   }
+  ],
+  "pages": [
+   {
+    "title": "Note against note",
+    "text": "Counterpoint is the craft of combining independent lines. In Vienna in 1725 Johann Joseph Fux, court composer to the emperor, published Gradus ad Parnassum, which teaches counterpoint in 'species', from note against note to florid lines. Haydn, Mozart and Beethoven all studied it.",
+    "place": "Vienna",
+    "at": [
+     16.3725,
+     48.2083
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "counterpoint",
+     "listen": "Two independent lines."
+    },
+    "term": "counterpoint"
+   },
+   {
+    "title": "Canon: the strictest imitation",
+    "text": "In a canon a melody is followed exactly by other voices entering later. 'Sumer is icumen in', copied around 1250 in a manuscript from Reading Abbey, is a six-voice canon over a repeating bass, one of the earliest surviving.",
+    "place": "Reading Abbey",
+    "at": [
+     -0.965,
+     51.456
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "canon",
+     "listen": "A round in three voices."
+    },
+    "term": "canon"
+   },
+   {
+    "title": "The subject",
+    "text": "A fugue grows from a single theme, the subject, heard first alone. In 1705 the young Bach walked from Arnstadt to Lübeck to hear the great organist Dieterich Buxtehude, whose organ works fed his own fugal writing. His 'Little' Fugue in G minor presents a classic, singing subject.",
+    "place": "Marienkirche, Lübeck",
+    "at": [
+     10.6847,
+     53.8678
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "bach",
+     "work": "Fugue in G minor, 'Little'",
+     "catalog": "BWV 578",
+     "listen": "The subject alone, then the answer."
+    },
+    "term": "subject"
+   },
+   {
+    "title": "The answer",
+    "text": "The second voice answers the subject a fifth higher, in the dominant. A real answer transposes it exactly; a tonal answer adjusts an interval so that the music stays in the home key. Bach, court organist at Weimar from 1708 to 1717, wrote many of his organ fugues there.",
+    "place": "Weimar",
+    "at": [
+     11.3235,
+     50.9795
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "form-fugue",
+     "start": 5,
+     "end": 10,
+     "listen": "The answer enters at 0:05."
+    },
+    "term": "answer"
+   },
+   {
+    "title": "The countersubject",
+    "text": "While the second voice states the answer, the first continues with a counter-melody. If it returns regularly with the subject, it is a countersubject, written in invertible counterpoint so that it works above or below. The C minor fugue of the Well-Tempered Clavier, finished at Köthen in 1722, has two.",
+    "place": "Köthen",
+    "at": [
+     11.9706,
+     51.7517
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "bach",
+     "work": "Prelude and Fugue in C minor (Well-Tempered Clavier, Book 1)",
+     "catalog": "BWV 847",
+     "movement": 2,
+     "listen": "Fugue: the subject alone in the middle voice, then the answer above."
+    },
+    "term": "countersubject"
+   },
+   {
+    "title": "Episodes",
+    "text": "Between entries of the subject come episodes, passages built from fragments of the subject or countersubject, usually in sequence, that lead to new keys. In 1720 Bach improvised on a chorale for the aged organist Reincken at St Catherine's Church in Hamburg, a famous display of contrapuntal invention.",
+    "place": "St Catherine's Church, Hamburg",
+    "at": [
+     9.9942,
+     53.5456
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "form-fugue",
+     "start": 15,
+     "end": 21,
+     "listen": "An episode at 0:15 develops fragments in sequence."
+    },
+    "term": "episode"
+   },
+   {
+    "title": "Stretto",
+    "text": "In a stretto, entries of the subject overlap, each voice entering before the previous one has finished: the climax of many fugues. In Leipzig, Bach used stretto with dazzling skill in his later fugues.",
+    "place": "Thomaskirche, Leipzig",
+    "at": [
+     12.3725,
+     51.3389
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "form-fugue",
+     "start": 27,
+     "end": 33,
+     "listen": "At 0:27 the entries crowd together in stretto."
+    },
+    "term": "stretto"
+   },
+   {
+    "title": "Inversion",
+    "text": "A subject can be turned upside down, every rising interval falling. In 1747 at Sanssouci, Frederick the Great gave Bach a theme; the Musical Offering that followed contains canons in inversion and a crab canon, as well as a six-voice ricercar.",
+    "place": "Sanssouci, Potsdam",
+    "at": [
+     13.0383,
+     52.4043
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "inversion",
+     "listen": "A motif and its inversion."
+    },
+    "term": "inversion"
+   },
+   {
+    "title": "Augmentation and diminution",
+    "text": "A subject can be stretched into longer notes or compressed into shorter ones. In The Art of Fugue, left unfinished at his death in Leipzig in 1750, Bach combines one subject in normal, inverted, augmented and diminished forms, a summary of contrapuntal art.",
+    "place": "Leipzig",
+    "at": [
+     12.3731,
+     51.3397
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "augmentation",
+     "listen": "The motif in longer note values."
+    },
+    "term": "augmentation"
+   },
+   {
+    "title": "Mozart discovers Bach",
+    "text": "In Vienna in 1782, at the Sunday gatherings of Baron Gottfried van Swieten, Mozart studied Bach's fugues and began writing his own. The finale of his Jupiter Symphony (1788) opens with a simple four-note motif that, in the coda, is combined with four other themes in invertible counterpoint.",
+    "place": "Vienna",
+    "at": [
+     16.3725,
+     48.2083
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "mozart",
+     "work": "Symphony No. 41 in C major, 'Jupiter'",
+     "catalog": "K. 551",
+     "movement": 4,
+     "listen": "The four-note motif C–D–F–E opens the finale."
+    },
+    "term": "fugue"
+   },
+   {
+    "title": "Beethoven's Great Fugue",
+    "text": "Beethoven's late music is full of fugue. The Grosse Fuge, written in Vienna in 1825 as the original finale of his String Quartet Op. 130 and later published separately, is so violent and dissonant that early listeners found it incomprehensible.",
+    "place": "Vienna",
+    "at": [
+     16.3725,
+     48.2083
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "beethoven",
+     "work": "Grosse Fuge",
+     "catalog": "Op. 133",
+     "listen": "The opening 'Overtura' hurls out the fugue subject in several guises."
+    },
+    "term": "fugue"
+   },
+   {
+    "title": "Fugue in the twentieth century",
+    "text": "In 1937 in Basel, Paul Sacher's chamber orchestra premiered Bartók's Music for Strings, Percussion and Celesta, It opens with a slow, chromatic fugue in which each entry rises or falls a fifth further from the start. The movement swells to a climax and then sinks back to where it began.",
+    "place": "Basel",
+    "at": [
+     7.5886,
+     47.5596
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "bartok",
+     "work": "Music for Strings, Percussion and Celesta",
+     "catalog": "Sz. 106",
+     "movement": 1,
+     "listen": "Muted violas begin the chromatic fugue subject."
+    },
+    "term": "fugue"
+   }
+  ],
+  "quiz": [
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "What is the main theme of a fugue called?",
+    "answer": "The subject",
+    "wrong": [
+     "The answer",
+     "The episode",
+     "The countersubject"
+    ],
+    "term": "subject"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "At what interval does the answer usually enter?",
+    "answer": "A fifth above (the dominant)",
+    "wrong": [
+     "An octave above",
+     "A third above",
+     "A semitone above"
+    ],
+    "term": "answer"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "What is the difference between a real and a tonal answer?",
+    "answer": "A tonal answer adjusts intervals to stay in the key",
+    "wrong": [
+     "A real answer is played louder",
+     "A tonal answer is in the minor",
+     "There is no difference"
+    ],
+    "term": "answer"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "What is a countersubject?",
+    "answer": "A counter-melody that regularly accompanies the subject",
+    "wrong": [
+     "A second fugue",
+     "The final entry",
+     "A free episode"
+    ],
+    "term": "countersubject"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "What happens in a fugal episode?",
+    "answer": "Fragments are developed, usually in sequence, leading to new keys",
+    "wrong": [
+     "The subject is heard alone",
+     "The fugue ends",
+     "All voices stop"
+    ],
+    "term": "episode"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "What is stretto?",
+    "answer": "Overlapping entries of the subject",
+    "wrong": [
+     "A slow introduction",
+     "The subject in longer notes",
+     "A section without the subject"
+    ],
+    "term": "stretto"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Who wrote the counterpoint treatise Gradus ad Parnassum (1725)?",
+    "answer": "Johann Joseph Fux",
+    "wrong": [
+     "Johann Mattheson",
+     "Jean-Philippe Rameau",
+     "Gioseffo Zarlino"
+    ],
+    "term": "counterpoint"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Which medieval English piece is a six-voice canon?",
+    "answer": "Sumer is icumen in",
+    "wrong": [
+     "Greensleeves",
+     "Ave maris stella",
+     "Dies irae"
+    ],
+    "term": "canon"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Which organist did Bach walk to Lübeck to hear in 1705?",
+    "answer": "Dieterich Buxtehude",
+    "wrong": [
+     "Johann Pachelbel",
+     "Georg Böhm",
+     "Johann Adam Reincken"
+    ],
+    "term": "fugue"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Which unfinished work summarises Bach's contrapuntal art?",
+    "answer": "The Art of Fugue",
+    "wrong": [
+     "The Goldberg Variations",
+     "The Brandenburg Concertos",
+     "The Italian Concerto"
+    ],
+    "term": "fugue"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "What four-note motif opens the finale of Mozart's Jupiter Symphony?",
+    "answer": "C–D–F–E",
+    "wrong": [
+     "G–G–G–E-flat",
+     "B-A-C-H",
+     "D–E-flat–C–B"
+    ],
+    "term": "counterpoint"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Which Beethoven work was the original finale of his Quartet Op. 130?",
+    "answer": "The Grosse Fuge",
+    "wrong": [
+     "The Hammerklavier fugue",
+     "The Diabelli Variations",
+     "The Missa solemnis"
+    ],
+    "term": "fugue"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Which Bartók work opens with a chromatic fugue for muted violas?",
+    "answer": "Music for Strings, Percussion and Celesta",
+    "wrong": [
+     "Concerto for Orchestra",
+     "Allegro barbaro",
+     "Romanian Folk Dances"
+    ],
+    "term": "fugue"
+   },
+   {
+    "level": 2,
+    "type": "order",
+    "q": "Put these events of a fugue in their usual order.",
+    "things": [
+     {
+      "text": "Subject alone",
+      "value": 1
+     },
+     {
+      "text": "Answer",
+      "value": 2
+     },
+     {
+      "text": "Episode",
+      "value": 3
+     },
+     {
+      "text": "Stretto",
+      "value": 4
+     }
+    ],
+    "term": "fugue"
+   }
+  ]
+ },
+ {
+  "id": "lesson-20th-century-techniques",
+  "name": "Twentieth-century techniques",
+  "icon": "🧪",
+  "group": "theory",
+  "level": 3,
+  "desc": "Whole-tone, octatonic, polytonality, atonality, twelve-tone, serialism, musique concrète, aleatory, clusters, minimalism and spectralism.",
+  "music": [
+   {
+    "composer": "debussy",
+    "work": "Prélude à l'après-midi d'un faune",
+    "catalog": "L. 86"
+   },
+   {
+    "composer": "stravinsky",
+    "work": "The Rite of Spring"
+   },
+   {
+    "composer": "reich",
+    "work": "Music for 18 Musicians"
+   },
+   {
+    "composer": "part",
+    "work": "Spiegel im Spiegel"
+   }
+  ],
+  "pages": [
+   {
+    "title": "The whole-tone scale",
+    "text": "The whole-tone scale has six notes a whole step apart and no semitones, so it has no natural tonic. In Paris, Debussy built 'Voiles' (1910) almost entirely on it, creating music that floats like sails on a windless sea.",
+    "place": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "debussy",
+     "work": "Préludes, Book 1: Voiles",
+     "catalog": "L. 117",
+     "movement": 2,
+     "listen": "Parallel whole-tone thirds drift downward."
+    },
+    "term": "whole-tone-scale"
+   },
+   {
+    "title": "The octatonic scale",
+    "text": "The octatonic scale alternates semitones and whole tones. Rimsky-Korsakov used it so often in St Petersburg that Russians called it his scale, and his pupil Stravinsky drew on it in Petrushka and The Rite of Spring.",
+    "place": "St Petersburg",
+    "at": [
+     30.3351,
+     59.9343
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "scale-octatonic",
+     "listen": "Eight notes alternating semitones and tones."
+    },
+    "term": "octatonic-scale"
+   },
+   {
+    "title": "Polytonality: the Rite of Spring",
+    "text": "At the Théâtre des Champs-Élysées in Paris on 29 May 1913, The Rite of Spring set chords from different keys against each other. In 'The Augurs of Spring' a stamping chord combines an E-flat dominant seventh with an F-flat (E) major triad, two keys at once.",
+    "place": "Théâtre des Champs-Élysées, Paris",
+    "at": [
+     2.302,
+     48.866
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "stravinsky",
+     "work": "The Rite of Spring",
+     "movement": "The Augurs of Spring",
+     "listen": "The stamping polychord, accented irregularly."
+    },
+    "term": "polytonality"
+   },
+   {
+    "title": "Atonality",
+    "text": "In Vienna in 1908–09 Arnold Schoenberg abandoned tonality altogether, writing music with no key centre in which dissonances no longer need to resolve. Pierrot lunaire (1912), with its half-spoken Sprechstimme, became the classic of this expressionist atonal style.",
+    "place": "Vienna",
+    "at": [
+     16.3725,
+     48.2083
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "schoenberg",
+     "work": "Pierrot lunaire",
+     "catalog": "Op. 21",
+     "movement": 1,
+     "listen": "Atonal instrumental lines and Sprechstimme."
+    },
+    "term": "atonality"
+   },
+   {
+    "title": "The twelve-tone method",
+    "text": "In his house in Mödling near Vienna, Schoenberg developed in the early 1920s a method of composing with all twelve notes in a fixed order, the row, and its inversion, retrograde and retrograde inversion. His Suite for Piano Op. 25 is one of the first fully twelve-tone works.",
+    "place": "Mödling",
+    "at": [
+     16.2867,
+     48.0856
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "twelve-tone-row",
+     "listen": "A row in prime, inversion, retrograde and retrograde inversion."
+    },
+    "term": "twelve-tone-row"
+   },
+   {
+    "title": "Serialism at Darmstadt",
+    "text": "After the war, the summer courses at Darmstadt became the centre of the avant-garde. There in 1949 Messiaen wrote Mode de valeurs et d'intensités, which fixed durations, dynamics and attacks as well as pitches; Boulez and Stockhausen followed with total serialism, taking Webern's spare, symmetrical style as their model.",
+    "place": "Darmstadt",
+    "at": [
+     8.6512,
+     49.8728
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "webern",
+     "work": "Symphony",
+     "catalog": "Op. 21",
+     "movement": 1,
+     "listen": "Isolated notes passed between instruments, built on a symmetrical row."
+    },
+    "term": "serialism"
+   },
+   {
+    "title": "Music from recorded sound",
+    "text": "In 1948 at the French radio studio in Paris, the engineer Pierre Schaeffer created musique concrète, composing with recorded sounds. His Étude aux chemins de fer is built from railway noises. Soon afterward the radio studio in Cologne pioneered electronic music made from synthesised tones.",
+    "place": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "schaeffer",
+     "work": "Étude aux chemins de fer",
+     "listen": "Recorded trains, whistles and wheels edited into rhythm."
+    },
+    "term": "musique-concrete"
+   },
+   {
+    "title": "Chance",
+    "text": "John Cage used the I Ching to make compositional choices in Music of Changes (1951) and opened music to all sounds with 4′33″, first performed at Woodstock, New York, in 1952. Lutosławski in Poland later used 'limited aleatory', letting players move freely within set limits.",
+    "place": "Woodstock, New York",
+    "at": [
+     -74.1182,
+     42.0409
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "cage",
+     "work": "4′33″",
+     "listen": "The performer plays nothing: the sounds around you are the piece."
+    },
+    "term": "aleatory"
+   },
+   {
+    "title": "Clusters and sound masses",
+    "text": "Composers of the 1960s built music from dense clusters of adjacent pitches. Ligeti's Atmosphères, premiered at Donaueschingen in 1961, and Penderecki's Threnody to the Victims of Hiroshima replaced melody with shimmering or screaming masses of sound.",
+    "place": "Donaueschingen",
+    "at": [
+     8.4936,
+     47.9533
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "ligeti",
+     "work": "Atmosphères",
+     "listen": "A vast, soft cluster spread across the orchestra."
+    },
+    "term": "cluster"
+   },
+   {
+    "title": "Minimalism",
+    "text": "In November 1964 at the San Francisco Tape Music Center, Terry Riley's In C was first performed: musicians move at their own pace through 53 short patterns over a steady pulse on C. With Reich and Glass, minimalism brought back pulse, repetition and consonance.",
+    "place": "San Francisco",
+    "at": [
+     -122.4194,
+     37.7749
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "riley",
+     "work": "In C",
+     "listen": "A pulsing high C, with short patterns entering one by one."
+    },
+    "term": "minimalism"
+   },
+   {
+    "title": "Spectralism",
+    "text": "In Paris in the 1970s Gérard Grisey and Tristan Murail began composing from the acoustic spectrum of sounds. Grisey's Partiels (1975) analyses a low trombone E and has the ensemble play its overtones, so that harmony and timbre become one.",
+    "place": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "grisey",
+     "work": "Partiels",
+     "listen": "A low trombone E blooms into its overtones in the ensemble."
+    },
+    "term": "spectralism"
+   },
+   {
+    "title": "Tintinnabuli",
+    "text": "In Tallinn in 1976 Arvo Pärt found a new voice after years of silence: 'tintinnabuli', in which one voice moves stepwise while another sounds the notes of a triad, like bells. Spiegel im Spiegel (1978) is its gentlest example.",
+    "place": "Tallinn",
+    "at": [
+     24.7536,
+     59.437
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "part",
+     "work": "Spiegel im Spiegel",
+     "listen": "A slow violin line over the piano's quietly repeated triads."
+    },
+    "term": "minimalism"
+   }
+  ],
+  "quiz": [
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "How many notes does the whole-tone scale have?",
+    "answer": "Six",
+    "wrong": [
+     "Five",
+     "Seven",
+     "Eight"
+    ],
+    "term": "whole-tone-scale"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Which Debussy prelude is built almost entirely on the whole-tone scale?",
+    "answer": "Voiles",
+    "wrong": [
+     "La cathédrale engloutie",
+     "Clair de lune",
+     "La fille aux cheveux de lin"
+    ],
+    "term": "whole-tone-scale"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "What pattern does the octatonic scale follow?",
+    "answer": "Alternating semitones and whole tones",
+    "wrong": [
+     "All whole tones",
+     "All semitones",
+     "Five notes without semitones"
+    ],
+    "term": "octatonic-scale"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Where and when did The Rite of Spring premiere?",
+    "answer": "Paris, 1913",
+    "wrong": [
+     "St Petersburg, 1911",
+     "Vienna, 1908",
+     "London, 1913"
+    ],
+    "term": "polytonality"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Who abandoned tonality in Vienna in 1908–09?",
+    "answer": "Arnold Schoenberg",
+    "wrong": [
+     "Gustav Mahler",
+     "Richard Strauss",
+     "Béla Bartók"
+    ],
+    "term": "atonality"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Which is one of the first fully twelve-tone works?",
+    "answer": "Schoenberg's Suite for Piano Op. 25",
+    "wrong": [
+     "Debussy's Préludes",
+     "Stravinsky's Petrushka",
+     "Berg's Wozzeck"
+    ],
+    "term": "twelve-tone-row"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Which work, written at Darmstadt in 1949, inspired total serialism?",
+    "answer": "Messiaen's Mode de valeurs et d'intensités",
+    "wrong": [
+     "Boulez's Le marteau sans maître",
+     "Cage's 4′33″",
+     "Ligeti's Atmosphères"
+    ],
+    "term": "serialism"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Who created musique concrète in Paris in 1948?",
+    "answer": "Pierre Schaeffer",
+    "wrong": [
+     "Pierre Boulez",
+     "Edgard Varèse",
+     "Olivier Messiaen"
+    ],
+    "term": "musique-concrete"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "What did Cage use to make chance decisions in Music of Changes?",
+    "answer": "The I Ching",
+    "wrong": [
+     "Dice",
+     "A computer",
+     "Coin-operated machines"
+    ],
+    "term": "aleatory"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "How many patterns make up Terry Riley's In C?",
+    "answer": "53",
+    "wrong": [
+     "12",
+     "24",
+     "100"
+    ],
+    "term": "minimalism"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "What does Grisey's Partiels analyse and orchestrate?",
+    "answer": "The overtones of a low trombone E",
+    "wrong": [
+     "A Bach chorale",
+     "A recorded train",
+     "A Javanese gamelan"
+    ],
+    "term": "spectralism"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "What is Arvo Pärt's bell-like technique called?",
+    "answer": "Tintinnabuli",
+    "wrong": [
+     "Klangfarbenmelodie",
+     "Micropolyphony",
+     "Phasing"
+    ],
+    "term": "minimalism"
+   },
+   {
+    "level": 3,
+    "type": "order",
+    "q": "Put these landmarks in chronological order.",
+    "things": [
+     {
+      "text": "The Rite of Spring",
+      "value": 1913
+     },
+     {
+      "text": "Schoenberg's Suite Op. 25",
+      "value": 1923
+     },
+     {
+      "text": "Schaeffer's Étude aux chemins de fer",
+      "value": 1948
+     },
+     {
+      "text": "Riley's In C",
+      "value": 1964
+     }
+    ],
+    "term": "atonality"
+   }
+  ]
+ },
+ {
+  "id": "lesson-temperament-tuning",
+  "name": "Temperament and tuning",
+  "icon": "🎚️",
+  "group": "theory",
+  "level": 3,
+  "desc": "Pythagorean, mean-tone, well and equal temperament, Bach's Well-Tempered Clavier, A = 415 and 440, and historically informed performance.",
+  "music": [
+   {
+    "composer": "bach",
+    "work": "Prelude and Fugue in C major (Well-Tempered Clavier, Book 1)",
+    "catalog": "BWV 846"
+   },
+   {
+    "composer": "bach",
+    "work": "Goldberg Variations",
+    "catalog": "BWV 988"
+   },
+   {
+    "synth": "scale-chromatic"
+   }
+  ],
+  "pages": [
+   {
+    "title": "Pythagoras and pure fifths",
+    "text": "Tuning is about how far apart notes really are. Ancient tradition credits Pythagoras, teaching at Croton, with discovering that the octave, fifth and fourth correspond to string-length ratios of 2:1, 3:2 and 4:3. Pythagorean tuning builds the scale entirely from pure fifths.",
+    "place": "Crotone",
+    "at": [
+     17.1278,
+     39.0808
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "interval-perfect-5th",
+     "listen": "A pure-sounding fifth, the basis of Pythagorean tuning."
+    },
+    "term": "pythagorean-tuning"
+   },
+   {
+    "title": "The comma problem",
+    "text": "Twelve pure fifths overshoot seven octaves by a small interval, the Pythagorean comma, about a quarter of a semitone, so no tuning can make every interval pure. Pythagorean tuning suited medieval music built on fifths and fourths, like the organum of Notre-Dame, but its major thirds are harsh.",
+    "place": "Notre-Dame, Paris",
+    "at": [
+     2.3499,
+     48.853
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "organum",
+     "listen": "Music built on pure fifths and fourths."
+    },
+    "term": "consonance"
+   },
+   {
+    "title": "Pure thirds: just intonation",
+    "text": "As thirds became central to harmony, theorists sought pure 5:4 major thirds. Gioseffo Zarlino, choirmaster of St Mark's in Venice, championed just intonation in 1558. Pure intervals ring beautifully, but a fixed keyboard tuned justly in one key is out of tune in others.",
+    "place": "St Mark's Basilica, Venice",
+    "at": [
+     12.3397,
+     45.4345
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "interval-major-3rd",
+     "listen": "A major third: in just intonation it would be narrower and smoother."
+    },
+    "term": "just-intonation"
+   },
+   {
+    "title": "Mean-tone temperament",
+    "text": "Renaissance and early Baroque keyboards used mean-tone temperament, which narrows the fifths so that most major thirds are pure. Michael Praetorius, Kapellmeister at Wolfenbüttel, described it as standard in 1619. Its triads are sweet, but remote keys hit a howling 'wolf' fifth, and G-sharp and A-flat are different notes; some organs had split keys for both.",
+    "place": "Wolfenbüttel",
+    "at": [
+     10.537,
+     52.1622
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "cadence-perfect",
+     "listen": "A cadence like this sounds especially sweet in mean-tone."
+    },
+    "term": "mean-tone"
+   },
+   {
+    "title": "Well temperament",
+    "text": "Andreas Werckmeister, later organist at Halberstadt, published temperaments in 1691 that spread the comma unevenly so that every key was usable, each with its own colour. Keys near C stayed sweet; remote keys sounded tense and vivid.",
+    "place": "Halberstadt",
+    "at": [
+     11.0453,
+     51.8958
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "circle-of-fifths",
+     "listen": "In a well temperament the whole circle of keys becomes playable."
+    },
+    "term": "well-temperament"
+   },
+   {
+    "title": "The Well-Tempered Clavier",
+    "text": "At Köthen in 1722 Bach completed the first book of The Well-Tempered Clavier, preludes and fugues in all 24 major and minor keys, demonstrating that a well-tempered keyboard could play in every key. A second book followed in Leipzig around 1742. Which temperament Bach used is still debated.",
+    "place": "Köthen",
+    "at": [
+     11.9706,
+     51.7517
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "bach",
+     "work": "Prelude and Fugue in C major (Well-Tempered Clavier, Book 1)",
+     "catalog": "BWV 846",
+     "movement": 1,
+     "listen": "The prelude that opens the cycle of 24 keys."
+    },
+    "term": "prelude"
+   },
+   {
+    "title": "Equal temperament",
+    "text": "Equal temperament divides the octave into twelve identical semitones, so every key sounds the same apart from pitch. In Ming China, the prince Zhu Zaiyu calculated it precisely in 1584; in Europe Simon Stevin and Marin Mersenne worked it out soon after, but pianos were generally tuned this way only in the nineteenth century.",
+    "place": "Beijing",
+    "at": [
+     116.4074,
+     39.9042
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "scale-chromatic",
+     "listen": "Twelve equal semitones."
+    },
+    "term": "equal-temperament"
+   },
+   {
+    "title": "How high is A?",
+    "text": "Pitch varied enormously from city to city: organs, orchestras and opera houses all had their own standards. In 1859 a French government commission in Paris fixed the 'diapason normal' at A = 435 Hz.",
+    "place": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "inst-oboe",
+     "listen": "The oboe gives the A to which orchestras tune."
+    },
+    "term": "concert-pitch"
+   },
+   {
+    "title": "A = 440",
+    "text": "An international conference in London in 1939 recommended A = 440 Hz as standard concert pitch, later confirmed as an international standard. Many orchestras today tune slightly higher, around 442 or 443 Hz, for brilliance.",
+    "place": "London",
+    "at": [
+     -0.1276,
+     51.5072
+    ],
+    "zoom": 5,
+    "example": {
+     "synth": "orchestra-families",
+     "listen": "A modern orchestra, tuned to A = 440 Hz or a little higher."
+    },
+    "term": "concert-pitch"
+   },
+   {
+    "title": "A = 415 and historically informed performance",
+    "text": "From the 1950s, ensembles such as Nikolaus Harnoncourt's Concentus Musicus Wien, founded in 1953, played Baroque music on period instruments, often at A = 415 Hz, about a semitone below modern pitch, and in historical temperaments. Pioneers such as Arnold Dolmetsch, whose early-music festival began at Haslemere in 1925, had prepared the way.",
+    "place": "Vienna",
+    "at": [
+     16.3725,
+     48.2083
+    ],
+    "zoom": 5,
+    "example": {
+     "composer": "bach",
+     "work": "Brandenburg Concerto No. 3 in G major",
+     "catalog": "BWV 1048",
+     "movement": 1,
+     "listen": "Period-instrument groups play this at around A = 415."
+    },
+    "term": "historically-informed-performance"
+   }
+  ],
+  "quiz": [
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Which ratio corresponds to the octave?",
+    "answer": "2:1",
+    "wrong": [
+     "3:2",
+     "4:3",
+     "5:4"
+    ],
+    "term": "pythagorean-tuning"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "What is the Pythagorean comma?",
+    "answer": "The amount by which twelve pure fifths overshoot seven octaves",
+    "wrong": [
+     "The gap between two keys",
+     "A mark in the score",
+     "An ornament"
+    ],
+    "term": "pythagorean-tuning"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Which interval does mean-tone temperament make pure?",
+    "answer": "Most major thirds",
+    "wrong": [
+     "All fifths",
+     "All octaves and fifths",
+     "None"
+    ],
+    "term": "mean-tone"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "What is the 'wolf' in mean-tone temperament?",
+    "answer": "A badly out-of-tune fifth in remote keys",
+    "wrong": [
+     "A low organ stop",
+     "A wind instrument",
+     "A fast passage"
+    ],
+    "term": "mean-tone"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Who published well temperaments in 1691?",
+    "answer": "Andreas Werckmeister",
+    "wrong": [
+     "Michael Praetorius",
+     "Marin Mersenne",
+     "Gioseffo Zarlino"
+    ],
+    "term": "well-temperament"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "How many keys does each book of The Well-Tempered Clavier cover?",
+    "answer": "All 24 major and minor keys",
+    "wrong": [
+     "12 major keys",
+     "8 modes",
+     "7 white-note keys"
+    ],
+    "term": "well-temperament"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Who calculated equal temperament precisely in Ming China in 1584?",
+    "answer": "Zhu Zaiyu",
+    "wrong": [
+     "Confucius",
+     "Matteo Ricci",
+     "Kangxi"
+    ],
+    "term": "equal-temperament"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "In equal temperament, how many equal semitones make an octave?",
+    "answer": "Twelve",
+    "wrong": [
+     "Seven",
+     "Eight",
+     "Twenty-four"
+    ],
+    "term": "equal-temperament"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Which pitch did France fix as standard in 1859?",
+    "answer": "A = 435 Hz",
+    "wrong": [
+     "A = 440 Hz",
+     "A = 415 Hz",
+     "A = 432 Hz"
+    ],
+    "term": "concert-pitch"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "Which pitch was recommended as standard in London in 1939?",
+    "answer": "A = 440 Hz",
+    "wrong": [
+     "A = 435 Hz",
+     "A = 415 Hz",
+     "A = 450 Hz"
+    ],
+    "term": "concert-pitch"
+   },
+   {
+    "level": 2,
+    "type": "choice",
+    "q": "At which pitch do period-instrument groups often play Baroque music?",
+    "answer": "A = 415 Hz",
+    "wrong": [
+     "A = 440 Hz",
+     "A = 466 Hz",
+     "A = 392 Hz"
+    ],
+    "term": "concert-pitch"
+   },
+   {
+    "level": 3,
+    "type": "choice",
+    "q": "Who founded the Concentus Musicus Wien in 1953?",
+    "answer": "Nikolaus Harnoncourt",
+    "wrong": [
+     "Gustav Leonhardt",
+     "Arnold Dolmetsch",
+     "Frans Brüggen"
+    ],
+    "term": "historically-informed-performance"
+   },
+   {
+    "level": 3,
+    "type": "order",
+    "q": "Put these tuning milestones in order.",
+    "things": [
+     {
+      "text": "Werckmeister's temperaments",
+      "value": 1691
+     },
+     {
+      "text": "Bach's Well-Tempered Clavier, Book 1",
+      "value": 1722
+     },
+     {
+      "text": "French diapason normal",
+      "value": 1859
+     },
+     {
+      "text": "A = 440 conference",
+      "value": 1939
+     }
+    ],
+    "term": "well-temperament"
+   }
+  ]
+ }
+]

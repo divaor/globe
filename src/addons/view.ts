@@ -1,7 +1,7 @@
 // Add-ons (v0.58.0): shows a pack's view (format.ts View): a place on the Earth or another world with filters,
 // shaded countries, pins and a route; the solar system from above or around a world in 3D; the night sky; the
 // galaxy; a step of a pack's story. Tours' stops and quizzes' questions are views.
-import { geoInterpolate } from 'd3-geo';
+import { geoCentroid, geoDistance, geoInterpolate } from 'd3-geo';
 import type { App } from '../app/app';
 import type { Space } from '../space/space';
 import type { Around } from '../space/around';
@@ -9,6 +9,7 @@ import type { Sky } from '../sky/sky';
 import type { TimeTravel } from '../modes';
 import type { RenderCtx } from '../layers/types';
 import { loadJSON } from '../data/store';
+import type { Box } from '../engine/labels';
 import type { Addons, Live } from './addons';
 import { SPEED_IDS, type LonLat, type View, type WorldId } from './format';
 import { ptx } from './text';
@@ -38,6 +39,18 @@ async function starHip(name: string): Promise<string | null> {
 }
 
 const jdOf = (date: string) => { const [y, m, d] = date.split('-').map(Number); return Date.UTC(y, (m || 1) - 1, d || 1) / 86400000 + 2440587.5; };
+
+/** A pin's name, cut in two at the space nearest its middle (after a colon or a comma if there is one near) when long. */
+function twoLines(label: string): [string, string?] {
+  if (label.length <= 26) return [label];
+  const mid = label.length / 2;
+  let best = -1, cost = Infinity;
+  for (let i = label.indexOf(' '); i > 0; i = label.indexOf(' ', i + 1)) {
+    const c = Math.abs(i - mid) - (/[:,·]/.test(label[i - 1]) ? 8 : 0);
+    if (c < cost) { cost = c; best = i; }
+  }
+  return best > 0 ? [label.slice(0, best), label.slice(best + 1)] : [label];
+}
 
 export class ViewShow {
   private deco: Deco | null = null;
@@ -164,6 +177,21 @@ export class ViewShow {
     this.deco = { world, highlight: v.highlight ?? [], color: v.color ?? live.pack.color ?? '#be4bdb', pins, route };
   }
 
+  /**
+   * The places of a clue-by-clue question so far (v0.101.0): numbered pins (with names once answered), the line between
+   * them, and the camera where all of them are in sight; when they are too far apart for that, on the newest.
+   */
+  async clues(live: Live, world: WorldId, pts: { at: LonLat; label: string }[], o: { route?: boolean; ms?: number } = {}) {
+    if (!pts.length) return;
+    const ats = pts.map((p) => p.at), last = ats[ats.length - 1];
+    const mid = ats.length > 1 ? geoCentroid({ type: 'MultiPoint', coordinates: ats }) as LonLat : last;
+    const far = Math.max(...ats.map((p) => geoDistance(mid, p)));
+    const wide = far > 1.2 || !Number.isFinite(mid[0]), deg = (far * 360) / Math.PI;
+    // All of them in the free part of the map, with room for their names; one place alone, with its country around it.
+    const zoom = wide ? 1 : ats.length === 1 ? 5 : Math.max(1, Math.min(400, this.h.app.renderer.view.fitZoom(deg, deg, 0.72)));
+    await this.show(live, { world, at: wide ? last : mid, zoom, pins: pts, route: o.route !== false && ats.length > 1 ? ats : undefined }, { quiz: true, ms: o.ms ?? 1400 });
+  }
+
   /** A pin of a quiz (the place asked, a tap, the answer), drawn with the view's. */
   pins: { at: LonLat; label: string; color: string }[] = [];
   line: [LonLat, LonLat] | null = null;
@@ -173,6 +201,8 @@ export class ViewShow {
     const d = this.deco;
     const here = this.world();
     const { ctx } = rc;
+    // The names keep off every pin, not only their own.
+    this.boxes = [...(d && d.world === here ? d.pins : []), ...(here === this.pinWorld ? this.pins : [])].map((x) => rc.project(x.at[0], x.at[1])).filter((x): x is [number, number] => !!x).map((x) => [x[0] - 11, x[1] - 11, x[0] + 11, x[1] + 11]);
     if (d && d.world === here) {
       if (d.highlight.length && here === 'earth') rc.fillCountries(d.highlight, `${d.color}88`);
       if (d.route.length >= 2) {
@@ -209,6 +239,7 @@ export class ViewShow {
   pinWorld: WorldId = 'earth';
   lineWorld: WorldId = 'earth';
 
+  private boxes: Box[] = [];
   private pin(rc: RenderCtx, at: LonLat, label: string, color: string, emoji?: string) {
     const p = rc.project(at[0], at[1]);
     if (!p) return;
@@ -220,6 +251,8 @@ export class ViewShow {
       ctx.beginPath(); ctx.arc(p[0], p[1], 8, 0, Math.PI * 2); ctx.fillStyle = color; ctx.fill();
       ctx.lineWidth = 3; ctx.strokeStyle = '#fff'; ctx.stroke();
     }
-    if (label) rc.labels.add({ text: label, x: p[0] + 13, y: p[1], align: 'left', priority: 3000, size: 13, weight: 800, color: '#fff', halo: 'rgba(0,0,0,0.85)' });
+    // Beside the pin on the side with room, a long name on two lines (v0.101.0: it ran off a phone's screen).
+    const [text, sub] = twoLines(label);
+    if (text) rc.labels.add({ text, ...(sub ? { sub, subSize: 13, subColor: '#fff' } : {}), x: p[0], y: p[1], gap: 13, avoid: this.boxes, own: this.boxes.find((b) => b[0] === p[0] - 11 && b[1] === p[1] - 11), priority: 3000, size: 13, weight: 800, color: '#fff', halo: 'rgba(0,0,0,0.85)' });
   }
 }

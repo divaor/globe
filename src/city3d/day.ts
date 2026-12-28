@@ -16,11 +16,18 @@ import { Streets, type On, type Spot, type Street } from './streets';
 
 /** What someone does while they stay: out of sight, or as one sees them. */
 export type Do = 'in' | 'counter' | 'look' | 'stand' | 'talk' | 'listen' | 'nuts' | 'ball' | 'tag' | 'tread' | 'sweep';
-/** What someone carries on their way: a jug on the shoulder, a loaf or folded cloth in their arms. */
-export type Load = 'jug' | 'bread' | 'cloth';
-export interface Stay { on: On; p: Spot; yaw: number; do: Do; from: number; till: number; /** by way of here: a shop's door */ via?: Spot; /** children's games: which, and whose turn */ game?: number; turn?: number; /** carried on the way here */ with?: Load; /** by a fountain: what they carry stands on its rim */ rim?: boolean; /** a stop of one of the lives to follow (lives.ts); seen from behind them */ stop?: string; past?: boolean }
+/** What someone carries on their way: a jug, a sack or a wine jar on the shoulder, a loaf or folded cloth in their arms. */
+export type Load = 'jug' | 'bread' | 'cloth' | 'sack' | 'amphora';
+export interface Stay { on: On; p: Spot; yaw: number; do: Do; from: number; till: number; /** by way of here: a shop's door */ via?: Spot; /** and from there in, corner by corner */ path?: Spot[]; /** children's games: which, and whose turn */ game?: number; turn?: number; /** carried on the way here */ with?: Load; /** by a fountain: what they carry stands on its rim */ rim?: boolean; /** a stop of one of the lives to follow (lives.ts); seen from behind them */ stop?: string; past?: boolean }
 export interface Soul { id: number; kind: string; /** what their day is about, and what they are in the town's eyes (roles.ts) */ role: Role; status: Status; /** m/s */ speed: number; aside: number; cross: number; stays: Stay[];
   /** one of the four to follow (lives.ts), or with one of them */ life?: LifePlan; with?: Soul; /** the kind of shop they keep */ shop?: string }
+/** Lanterns after dark: so many of those out in the streets carry one, from so long after sunset until so long before sunrise (hours). */
+const LANTERN = { share: 0.5, dusk: 0.3 };
+export const lanternTime = (hour: number, rise: number, set: number) => hour > set + LANTERN.dusk || hour < rise - LANTERN.dusk;
+/** Whether someone has a lantern with them then, at a stay (or on their way to it): the four and their company always, and whoever
+ * is being followed; not who is at work behind a counter, or has something else to carry. */
+export const hasLantern = (s: Soul, st: Stay, onWay: boolean, followed = false) =>
+  !st.with && st.game === undefined && (onWay || st.do !== 'counter') && (followed || !!s.life || !!s.with || (s.id * 0.618034) % 1 < LANTERN.share);
 export interface Game { p: Spot; on: On; yaw: number; do: 'nuts' | 'ball' | 'tag'; players: number }
 /** Where a player stands: round the nuts; at the corners of a long triangle for the ball, for the road is narrow between
  * its pavements; close together before a chase. */
@@ -57,7 +64,7 @@ const d2 = (a: Spot, b: Spot) => Math.hypot(a[0] - b[0], a[1] - b[1]);
 /** Facing in at a door, as the figures turn (0: +z, south). */
 const yawIn = (face: number) => Math.atan2(Math.cos(face), -Math.sin(face));
 
-interface Place { on: On; p: Spot; yaw: number; via?: Spot }
+interface Place { on: On; p: Spot; yaw: number; via?: Spot; path?: Spot[] }
 /** Somewhere one person fits, and when it is taken. */
 interface Slot extends Place { do: Do; busy: [number, number][] }
 interface Shopfront extends Place { shop: Shop; behind: Spot; slots: Slot[] }
@@ -268,7 +275,7 @@ export class Day {
         const lag = -c.off[1] / plan.speed / 3600;
         s.stays.slice(a, b + 1).forEach((t, i) => {
           const sin = Math.sin(t.yaw), cos = Math.cos(t.yaw), p: Spot = [t.p[0] + cos * c.off[0] + sin * c.off[1], t.p[1] - sin * c.off[0] + cos * c.off[1]];
-          const stay: Stay = { on: t.on, p, yaw: t.do === 'talk' && c.role === 'names' ? t.yaw : Math.atan2(t.p[0] - p[0], t.p[1] - p[1]) + (t.do === 'look' ? 0.9 : 0), do: c.do, from: t.from + lag, till: Math.min(23.9, t.till + lag), ...(t.via ? { via: t.via } : {}) };
+          const stay: Stay = { on: t.on, p, yaw: t.do === 'talk' && c.role === 'names' ? t.yaw : Math.atan2(t.p[0] - p[0], t.p[1] - p[1]) + (t.do === 'look' ? 0.9 : 0), do: c.do, from: t.from + lag, till: Math.min(23.9, t.till + lag), ...(t.via ? { via: t.via } : {}), ...(t.path ? { path: t.path } : {}) };
           if (!i) w.stays[0].till = Math.max(0, stay.from - this.long(w, stay) / w.speed / 3600);
           w.stays.push(stay);
           // (Nobody else takes that place.)
@@ -303,7 +310,7 @@ export class Day {
     const door = this.door(q.at);
     if (!door) return null;
     const p: Spot = q.stand ? [q.stand[0], -q.stand[1]] : door.p, look: Spot | null = q.look ? [q.look[0], -q.look[1]] : null, was = s.stays[s.stays.length - 1];
-    return { on: door.on, p, yaw: look ? Math.atan2(look[0] - p[0], look[1] - p[1]) : q.do === 'in' ? door.yaw : was.yaw, ...(d2(p, door.p) > 0.6 ? { via: door.p } : {}), do: q.do };
+    return { on: door.on, p, yaw: look ? Math.atan2(look[0] - p[0], look[1] - p[1]) : q.do === 'in' ? door.yaw : was.yaw, ...(d2(p, door.p) > 0.6 ? { via: door.p } : {}), ...(q.way ? { path: q.way.map(([x, y]): Spot => [x, -y]) } : {}), do: q.do };
   }
   /** How long the way to a stay is, from the one before it (m). */
   private long(s: Soul, to: Stay) {
@@ -458,8 +465,9 @@ export class Day {
   way(s: Soul, i: number): Spot[] {
     const a = s.stays[i - 1], b = s.stays[i];
     // (Within one house, or before its door, straight there.)
-    if ((s.life || s.with) && a.on.e === b.on.e && Math.abs(a.on.s - b.on.s) < 0.01) return a.via && b.via ? [a.p, b.p] : [a.p, ...(a.via ? [a.via] : b.via ? [b.via] : []), b.p];
+    const out = [...(a.path ? [...a.path].reverse() : []), ...(a.via ? [a.via] : [])], into = [...(b.via ? [b.via] : []), ...(b.path ?? [])];
+    if ((s.life || s.with) && a.on.e === b.on.e && Math.abs(a.on.s - b.on.s) < 0.01) return a.via && b.via ? [a.p, b.p] : [a.p, ...(a.via ? out : into), b.p];
     const line = this.net.walk(a.on, b.on, s.aside, s.cross);
-    return [a.p, ...(a.via ? [a.via] : []), ...line, ...(b.via ? [b.via] : []), b.p];
+    return [a.p, ...out, ...line, ...into, b.p];
   }
 }

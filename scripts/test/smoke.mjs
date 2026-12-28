@@ -6846,7 +6846,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     `"Who gave us this?": ${q0?.n} questions, "${q0?.item}" from ${q0?.opts?.join('/')} → "${q1.fb}", pinned at ${q1.pin?.lon},${q1.pin?.lat}`);
   await F(() => window.atlas.learn.stopQuiz?.());
   // How well do you know Pompeii? (Phase 5 of the 3D town): the answer's reason, and a way to go and see it.
-  await F(() => window.atlas.learn.startPompeiiQuiz());
+  await F(() => window.atlas.learn.startTownQuiz('pompeii'));
   await page.waitForFunction(() => window.atlas.learn.quiz?.kind === 'pompeii', null, { timeout: 15000 }).catch(() => {});
   await page.waitForTimeout(800);
   const p0 = await F(() => { const q = window.atlas.learn.quiz; return q && { n: q.qs.length, asked: document.querySelector('.quiz-q')?.textContent ?? '', note: q.qs[0].sea.note, buttons: document.querySelectorAll('.quiz-opts button').length }; });
@@ -6854,6 +6854,16 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await page.waitForTimeout(800);
   const p1 = await F(() => ({ fb: document.querySelector('.quiz-fb')?.textContent ?? '', see: [...document.querySelectorAll('.tool-actions button')].some((b) => b.textContent === 'See it in 3D') }));
   check(p0?.n === 10 && p0.buttons === 4 && /\?$/.test(p0.asked) && /Correct|The answer:/.test(p1.fb) && p1.fb.includes(p0.note) && p1.see, `"How well do you know Pompeii?": "${p0?.asked}" → "${p1.fb}"${p1.see ? ', with a way to go and see' : ''}`);
+  await F(() => window.atlas.learn.stopQuiz?.());
+  // The same about Ostia (Phase 6, step 5): its questions all lead to places in Ostia.
+  await F(() => window.atlas.learn.startTownQuiz('ostia'));
+  await page.waitForFunction(() => window.atlas.learn.quiz?.kind === 'ostia', null, { timeout: 15000 }).catch(() => {});
+  await page.waitForTimeout(800);
+  const o0 = await F(() => { const q = window.atlas.learn.quiz; return q && { n: q.qs.length, asked: document.querySelector('.quiz-q')?.textContent ?? '', city: q.qs.every((x) => x.town.city === 'ostia'), buttons: document.querySelectorAll('.quiz-opts button').length }; });
+  await page.click('.quiz-opts button');
+  await page.waitForTimeout(800);
+  const o1 = await F(() => [...document.querySelectorAll('.tool-actions button')].some((b) => b.textContent === 'See it in 3D'));
+  check(o0?.n === 10 && o0.buttons === 4 && /\?$/.test(o0.asked) && o0.city && o1, `"How well do you know Ostia?": "${o0?.asked}"${o1 ? ', with a way to go and see' : ''}`);
   await F(() => window.atlas.learn.stopQuiz?.());
   // Today: the legacy of the day.
   await F(() => window.atlas.today.openPanel());
@@ -11228,12 +11238,12 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await page.context().close();
 }
 
-// 92b. Ostia in 3D (Phase 6, steps 1 to 4), on a phone: Ostia's card has "Walk through it in 3D". About AD 200 the Tiber's old bend
+// 92b. Ostia in 3D (Phase 6, steps 1 to 5), on a phone: Ostia's card has "Walk through it in 3D". About AD 200 the Tiber's old bend
 // and the sea lie where today there are fields; a tap on the Capitolium gives its card, a house and a lane where nothing is mapped say that
-// they are made up, the Round Temple that it wasn't there yet; the ground there today says it isn't mapped. There is nobody
-// to follow by name yet, so that button isn't there. People are in its streets, porters at its ships, carts on their way; a porter's card
+// they are made up, the Round Temple that it wasn't there yet; the ground there today says it isn't mapped. People are in its streets, porters at its ships, carts on their way; a porter's card
 // tells what was found here, and there is a button for the sound. In Walk, Go to sets one down before the bar's counter, in a room with a card of its own, and
-// the streets lead from the forum to there. Compare shows both times; back closes it; the search finds it.
+// the streets lead from the forum to there. Up the stairs of the House of Diana the grandfather is in his room. Follow… has four people of Ostia's own, and the poultry seller is at her counter at her hour; Tours… has the
+// day in Rome's port, whose second stop is the quay. Compare shows both times; back closes it; the search finds it.
 {
   const { page, errors } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=12.288,41.754,8&lang=en');
   const F = (fn, arg) => page.evaluate(fn, arg);
@@ -11265,11 +11275,43 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     v.walkTo(at[0], -at[1]);
     const end = v.walk.way.at(-1);
     out.end = end ? Math.hypot(end[0] - at[0], end[1] + at[1]) : 99;
+    // Up the stairs of the House of Diana, from the bar across the street to the room under the roof, and out again.
+    const top = v.def.stands['diana-top'], still = async () => { for (let k = 0; k < 160 && v.walk.way.length; k++) await new Promise((r) => setTimeout(r, 250)); await new Promise((r) => setTimeout(r, 300)); };
+    v.standAt(spot('bar'));
+    v.walkTo(top.at[0], -top.at[1], top.floor);
+    await still();
+    v.tappedAt = top.floor + 0.2;
+    out.up = [v.walk.pos.y, Math.hypot(v.walk.pos.x - top.at[0], v.walk.pos.z + top.at[1]), card(top.at, 'then', 'mosaic')];
+    // Who lives there: the grandfather by the window.
+    v.setClock(9.5);
+    let elder; for (let k = 0; k < 80 && !(elder = v.folk.then?.people.find((p) => p.own?.id === 'elder' && p.on)); k++) await new Promise((r) => setTimeout(r, 250));
+    out.elder = elder ? (v.personCard(elder), `${elder.y.toFixed(1)} ${text()}`) : 'none';
+    v.hideCard();
+    v.walkOut();
+    await still();
+    out.down = v.walk.pos.y;
     for (let k = 0; k < 240 && !(i.people && v.animals); k++) await new Promise((r) => setTimeout(r, 250));
     out.people = i.people; out.trips = v.animals?.road.trips.length ?? 0; out.moored = [v.town.ships.length, v.town.lamps.length]; out.sound = !v.soundEl.hidden;
     const porter = v.folk.then?.people.find((p) => p.part === 'docker');
     out.porter = porter ? (v.personCard(porter), text()) : 'none';
     v.hideCard();
+    for (let k = 0; k < 120 && (v.tourEl.hidden || v.followEl.hidden); k++) await new Promise((r) => setTimeout(r, 250));
+    const list = (el) => el.hidden ? '' : [...el.options].slice(1).map((e) => e.textContent).join();
+    out.follow = list(v.followEl); out.tours = list(v.tourEl);
+    v.followPerson(v.day.lives.find((s) => s.life.id === 'poultry')); v.setHour(9.5);
+    await new Promise((r) => setTimeout(r, 1500));
+    out.life = document.querySelector('.c3d-life')?.innerText.replace(/\s+/g, ' ') ?? '';
+    // After dark: the fireman's round, by the light of his lantern and his comrade's.
+    const lit = () => v.townLight.lanterns.filter((l) => l.value.w > 0.5).length * (v.townLight.lantern.value.x > 0 ? 1 : 0), round = v.day.lives.find((s) => s.life.id === 'fireman');
+    out.noon = lit();
+    v.followPerson(round); v.setClock(round.stays.find((s) => s.stop === 'oven').from + 0.02);
+    for (let k = 0; k < 40 && lit() < 2; k++) await new Promise((r) => setTimeout(r, 250));
+    out.lit = lit();
+    v.setHour(9.5);
+    v.startTour('port'); v.touring.to(1);
+    for (let k = 0; k < 80 && v.info.moving; k++) await new Promise((r) => setTimeout(r, 250));
+    out.tour = `${v.info.stop}: ${document.querySelector('.c3d-tour')?.innerText.replace(/\s+/g, ' ') ?? ''}`;
+    v.endTour();
     v.setView('fly');
     return out;
   });
@@ -11278,7 +11320,12 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(/^Capitolium Temple/.test(o.capitolium) && /^Not mapped/.test(o.bare) && /^Imagined building/.test(o.house) && /^Imagined lane/.test(o.lane) && /^Round Temple Built after AD 200/.test(o.round) && /^The Tiber/.test(o.river) && o.lagoon.join() === 'true,false',
     `its cards: "${o.capitolium.slice(0, 60)}…", "${o.bare.slice(0, 50)}…", "${o.house.slice(0, 40)}…", "${o.lane.slice(0, 40)}…", "${o.round.slice(0, 40)}…", "${o.river.slice(0, 40)}…"; the lagoon was water and is land (${o.lagoon.join()})`);
   check(o.off < 0.6 && o.end < 1 && /^Counter room Part of: Bar on the Via di Diana/.test(o.room) && /Street About AD 200/.test(o.kerb), `on foot: before the counter (${o.off.toFixed(2)} m off), and a way there from the forum (${o.end.toFixed(2)} m off); "${o.room.slice(0, 50)}…", "${o.kerb.slice(0, 40)}…"`);
+  check(/^12\.\d The grandfather Once enslaved, now free (Looking out of the window|Resting|On the way) About AD 200: .* What we know: /.test(o.elder), `somebody lives up there ("${o.elder.slice(0, 80)}…")`);
+  check(Math.abs(o.up[0] - 12.2) < 0.1 && o.up[1] < 0.6 && /^Room under the roof Part of: House of Diana/.test(o.up[2]) && Math.abs(o.down) < 0.5, `up the stairs of the House of Diana to ${o.up[0].toFixed(1)} m ("${o.up[2].slice(0, 50)}…"), and down to the street (${o.down.toFixed(1)} m)`);
   check(o.people > 150 && o.trips > 300 && o.moored[0] > 20 && o.moored[1] > 400 && o.sound && /Isis|river boat being loaded/.test(o.porter), `its life: ${o.people} people drawn, ${o.trips} trips by cart and pack animal, ${o.moored.join(' ships and ')} lamps; "${o.porter.slice(0, 60)}…"`);
+  check(o.noon === 0 && o.lit >= 2, `after dark ${o.lit} lanterns light the fireman's way, and by day ${o.noon}`);
+  check(/Felix/.test(o.follow) && /Cornelia Chreste/.test(o.follow) && /Saturninus/.test(o.follow) && /Vitalis/.test(o.follow) && /^Cornelia Chreste/.test(o.life) && /A goose for Saturninus/.test(o.life) && /A day in Rome’s port/.test(o.tours) && /A quiz about it/.test(o.tours) && /^quay: The quay on the Tiber/.test(o.tour),
+    `its people to follow: ${o.follow}: "${o.life.slice(0, 90)}…"; its tour: ${o.tours}: "${o.tour.slice(0, 60)}…"`);
   await F(() => window.atlas.shell.back());
   await page.waitForTimeout(500);
   const shut = await F(() => !window.atlas.city3d.isOpen && !document.querySelector('.c3d')), hits = await F(() => window.atlas.shell.search.extra.flatMap((f) => f('ostia 3d', (s) => (/Ostia in 3D/i.test(s) ? 80 : 0))).map((h) => h.label));

@@ -1,0 +1,1928 @@
+[
+ {
+  "id": "piano",
+  "name": "Piano",
+  "family": "keyboard",
+  "invented": "1700",
+  "inventedApprox": true,
+  "inventor": "Bartolomeo Cristofori",
+  "place": "Florence",
+  "at": [
+   11.2558,
+   43.7696
+  ],
+  "eras": [
+   "classical",
+   "romantic",
+   "modern",
+   "postwar",
+   "contemporary"
+  ],
+  "text": "A keyboard instrument whose strings are struck by felt-covered hammers, so that the player can play soft or loud by touch alone; invented in Florence around 1700, it became the central instrument of Western music.",
+  "details": "Bartolomeo Cristofori, keeper of instruments to Prince Ferdinando de' Medici, built a 'harpsichord with soft and loud' (gravicembalo col piano e forte) around 1700, with hammers and an escapement that lets each hammer fall back from the string. Three of his pianos survive, the earliest dated 1720. Gottfried Silbermann built pianos in Saxony that J. S. Bach tried in the 1730s and 1740s. By the 1770s the piano was displacing the harpsichord, and Mozart's and Beethoven's concertos and sonatas were written for the lighter instruments now called fortepianos. In the 19th century iron frames, heavier strings, Sébastien Érard's double-escapement action (1821), which allowed fast repeated notes, and Steinway's cross-stringing turned it into the powerful concert grand of Liszt and Chopin. The piano became the instrument of the home, of the virtuoso recital and of the composer's workshop, and in the 20th century Debussy, Bartók, Cage with his prepared piano and Ligeti found new sounds in it.",
+  "works": [
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 29 'Hammerklavier'",
+    "catalog": "Op. 106"
+   },
+   {
+    "composer": "chopin",
+    "work": "Ballade No. 1 in G minor",
+    "catalog": "Op. 23"
+   },
+   {
+    "composer": "liszt",
+    "work": "Piano Sonata in B minor",
+    "catalog": "S. 178"
+   },
+   {
+    "composer": "debussy",
+    "work": "Préludes, Book 1"
+   }
+  ],
+  "synth": "inst-piano",
+  "wiki": "Piano"
+ },
+ {
+  "id": "fortepiano",
+  "name": "Fortepiano",
+  "family": "keyboard",
+  "place": "Augsburg",
+  "at": [
+   10.8978,
+   48.3705
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ],
+  "text": "The lighter, wooden-framed piano of the late 18th and early 19th centuries, the instrument for which Haydn, Mozart, Beethoven and Schubert wrote their keyboard music.",
+  "details": "Compared with a modern grand, the fortepiano has a wooden frame, thinner strings, small leather-covered hammers and a light touch; its tone is clear and quick to fade, and its registers have distinct colors, so textures that sound thick on a modern piano become transparent. In Augsburg Johann Andreas Stein perfected the light action later called Viennese, and in 1777 Mozart wrote enthusiastically to his father about Stein's instruments and their even escapement. Mozart later owned a fortepiano by Anton Walter of Vienna, which is preserved in Salzburg. Beethoven received pianos from Érard of Paris (1803) and Broadwood of London (1818) and in his last years used one by Conrad Graf. Knee levers and later pedals lifted the dampers, and Viennese pianos often had extra stops such as the moderator, a strip of cloth between hammers and strings. Since the mid-20th century historical performers have revived the fortepiano to recover the sound world of the classical era.",
+  "works": [
+   {
+    "composer": "haydn",
+    "work": "Piano Sonata No. 62 in E-flat major",
+    "catalog": "Hob. XVI:52"
+   },
+   {
+    "composer": "mozart",
+    "work": "Piano Concerto No. 20 in D minor",
+    "catalog": "K. 466"
+   },
+   {
+    "composer": "mozart",
+    "work": "Piano Sonata No. 11 in A major",
+    "catalog": "K. 331"
+   },
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 8 'Pathétique'",
+    "catalog": "Op. 13"
+   }
+  ],
+  "wiki": "Fortepiano"
+ },
+ {
+  "id": "harpsichord",
+  "name": "Harpsichord",
+  "family": "keyboard",
+  "place": "Antwerp",
+  "at": [
+   4.4025,
+   51.2194
+  ],
+  "eras": [
+   "renaissance",
+   "baroque",
+   "modern"
+  ],
+  "text": "A keyboard instrument whose strings are plucked by quills or plectra, the principal keyboard of the Renaissance and Baroque and the heart of the continuo group.",
+  "details": "The earliest known reference to a harpsichord-like instrument, the clavicembalum, dates from 1397, and by the 16th century Italian, Flemish and French schools of building had developed. The Ruckers family of Antwerp built the most admired instruments of the late 16th and 17th centuries, often with two keyboards, and French makers later enlarged them. Pressing a key raises a jack whose plectrum plucks the string; because the force of the touch hardly changes the loudness, players shape expression through articulation, ornaments, timing and changes of register. The harpsichord took part in almost all baroque ensemble music as a basso continuo instrument and inspired a vast solo repertoire, from the English virginalists to François Couperin's ordres, Bach's Goldberg Variations and Domenico Scarlatti's 555 sonatas. Displaced by the piano around 1800, it was revived in the 20th century by Wanda Landowska, for whom Falla and Poulenc wrote concertos, and it is now central to historically informed performance.",
+  "works": [
+   {
+    "composer": "bach",
+    "work": "Goldberg Variations",
+    "catalog": "BWV 988"
+   },
+   {
+    "composer": "bach",
+    "work": "Italian Concerto",
+    "catalog": "BWV 971"
+   },
+   {
+    "composer": "couperin",
+    "work": "Les barricades mystérieuses"
+   },
+   {
+    "composer": "d-scarlatti",
+    "work": "Keyboard Sonata in E major",
+    "catalog": "K. 380"
+   },
+   {
+    "composer": "falla",
+    "work": "Harpsichord Concerto"
+   }
+  ],
+  "synth": "inst-harpsichord",
+  "wiki": "Harpsichord"
+ },
+ {
+  "id": "clavichord",
+  "name": "Clavichord",
+  "family": "keyboard",
+  "place": "Hamburg",
+  "at": [
+   9.9937,
+   53.5511
+  ],
+  "eras": [
+   "renaissance",
+   "baroque",
+   "classical"
+  ],
+  "text": "The quietest of keyboard instruments, in which brass tangents strike the strings and stay in contact with them, letting the player shape and even vibrate each note; it was C. P. E. Bach's favorite instrument.",
+  "details": "The clavichord appears in written sources from the early 15th century. When a key is pressed, a small brass blade, the tangent, strikes a pair of strings and remains pressed against them, both making the sound and fixing its pitch; the player can therefore vary the loudness by touch and produce a vibrato, called Bebung, by rocking the finger on the key. Its sound is so soft that it served mainly as a domestic and practice instrument, for organists and students. In 18th-century Germany it became the instrument of intimate expression in the empfindsam style: Carl Philipp Emanuel Bach, who worked in Hamburg from 1768, wrote that a keyboard player could best be judged on the clavichord, and Hamburg builders such as the Hass family made large, richly decorated examples. Mozart's own clavichord survives in Salzburg. The instrument fell out of use in the 19th century and was revived by early-music makers in the 20th.",
+  "works": [
+   {
+    "composer": "cpe-bach",
+    "work": "Free Fantasia in F-sharp minor",
+    "catalog": "Wq 67"
+   }
+  ],
+  "wiki": "Clavichord"
+ },
+ {
+  "id": "organ",
+  "name": "Organ",
+  "family": "keyboard",
+  "inventor": "Ctesibius of Alexandria",
+  "place": "Alexandria",
+  "at": [
+   29.9187,
+   31.2001
+  ],
+  "eras": [
+   "medieval",
+   "renaissance",
+   "baroque",
+   "classical",
+   "romantic",
+   "modern",
+   "postwar",
+   "contemporary"
+  ],
+  "text": "The 'king of instruments', a keyboard that sends wind through ranks of pipes; descended from the ancient water organ, it has been the voice of Western church music for a thousand years.",
+  "details": "The Greek engineer Ctesibius of Alexandria built the hydraulis, a water-regulated organ, in the 3rd century BC, and organs sounded in Roman arenas and at the Byzantine court; an organ sent from Byzantium to the Frankish king Pepin in 757 brought the instrument back to the West, where it entered churches. Each stop controls a rank of pipes with its own color, and several keyboards plus a pedalboard allow independent lines, which made the organ ideal for counterpoint. By the 17th century national schools had formed: the North German organs of Arp Schnitger, the French classical organ of Couperin and de Grigny, the Italian organ of Frescobaldi. Bach's preludes, fugues and chorale preludes crown its baroque repertoire. In the 19th century Aristide Cavaillé-Coll's symphonic organs inspired Franck, Widor and Vierne, and in the 20th Messiaen created a mystical new language for it. Saint-Saëns's Organ Symphony brings it into the orchestra.",
+  "works": [
+   {
+    "composer": "bach",
+    "work": "Toccata and Fugue in D minor",
+    "catalog": "BWV 565"
+   },
+   {
+    "composer": "bach",
+    "work": "Passacaglia and Fugue in C minor",
+    "catalog": "BWV 582"
+   },
+   {
+    "composer": "widor",
+    "work": "Organ Symphony No. 5",
+    "catalog": "Op. 42 No. 1"
+   },
+   {
+    "composer": "messiaen",
+    "work": "La Nativité du Seigneur"
+   },
+   {
+    "composer": "saint-saens",
+    "work": "Symphony No. 3 'Organ'",
+    "catalog": "Op. 78"
+   }
+  ],
+  "synth": "inst-organ",
+  "wiki": "Pipe organ"
+ },
+ {
+  "id": "violin",
+  "name": "Violin",
+  "family": "strings",
+  "place": "Cremona",
+  "at": [
+   10.0227,
+   45.1335
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic",
+   "modern",
+   "postwar",
+   "contemporary"
+  ],
+  "text": "The highest member of the violin family, born in northern Italy in the 16th century; agile, brilliant and singing, it leads the orchestra and has the richest solo repertoire of any string instrument.",
+  "details": "The violin appeared in northern Italy in the early 16th century, and Andrea Amati of Cremona made the earliest surviving examples, establishing the shape it still has; his descendants, Antonio Stradivari and the Guarneri family brought the craft to its peak in the late 17th and early 18th centuries. At first a dance and ensemble instrument, the violin became a solo voice in the 17th century: Biber, Corelli and Vivaldi wrote sonatas and concertos for it, and Bach's sonatas and partitas for unaccompanied violin explored polyphony on four strings. In the late 18th century the modern bow perfected by François Tourte, with its inward curve and greater tension, allowed longer and more powerful strokes, and necks were lengthened and strings tightened for larger halls. Paganini's virtuosity transformed technique, and the great concertos of Beethoven, Mendelssohn, Brahms and Tchaikovsky followed. In the orchestra the violins, divided into firsts and seconds, carry most of the melodies.",
+  "works": [
+   {
+    "composer": "bach",
+    "work": "Partita No. 2 in D minor",
+    "catalog": "BWV 1004"
+   },
+   {
+    "composer": "vivaldi",
+    "work": "The Four Seasons",
+    "catalog": "Op. 8 Nos. 1–4"
+   },
+   {
+    "composer": "paganini",
+    "work": "24 Caprices",
+    "catalog": "Op. 1"
+   },
+   {
+    "composer": "beethoven",
+    "work": "Violin Concerto in D major",
+    "catalog": "Op. 61"
+   },
+   {
+    "composer": "mendelssohn",
+    "work": "Violin Concerto in E minor",
+    "catalog": "Op. 64"
+   }
+  ],
+  "synth": "inst-violin",
+  "wiki": "Violin"
+ },
+ {
+  "id": "viola",
+  "name": "Viola",
+  "family": "strings",
+  "place": "Cremona",
+  "at": [
+   10.0227,
+   45.1335
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic",
+   "modern",
+   "postwar",
+   "contemporary"
+  ],
+  "text": "The alto of the violin family, a fifth lower than the violin, whose darker, veiled tone fills the middle of the string texture; long overlooked, it found champions in Mozart, Berlioz and the 20th century.",
+  "details": "The viola is tuned C–G–D–A, a fifth below the violin, and is read mainly in the alto clef. Because its body is small for its pitch, its tone is husky and melancholy rather than brilliant, and for a long time it was given modest inner parts. Andrea Amati and his successors built violas alongside violins. Mozart, who liked to play the viola in string quartets, gave it an equal partnership with the violin in his Sinfonia concertante, and Berlioz wrote Harold en Italie after a request from Paganini, with the viola as a wandering, melancholy hero. In the 20th century virtuosos such as Lionel Tertis and William Primrose inspired a new repertoire, including Bartók's Viola Concerto, left unfinished at his death in 1945, while Paul Hindemith, himself a violist, wrote sonatas and the concerto Der Schwanendreher. In the orchestra the violas supply inner harmony and occasional poignant solos.",
+  "works": [
+   {
+    "composer": "mozart",
+    "work": "Sinfonia Concertante for Violin and Viola",
+    "catalog": "K. 364"
+   },
+   {
+    "composer": "berlioz",
+    "work": "Harold en Italie",
+    "catalog": "Op. 16"
+   },
+   {
+    "composer": "bartok",
+    "work": "Viola Concerto",
+    "catalog": "Sz. 120"
+   },
+   {
+    "composer": "hindemith",
+    "work": "Der Schwanendreher"
+   }
+  ],
+  "synth": "inst-viola",
+  "wiki": "Viola"
+ },
+ {
+  "id": "cello",
+  "name": "Cello",
+  "family": "strings",
+  "place": "Bologna",
+  "at": [
+   11.3426,
+   44.4949
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic",
+   "modern",
+   "postwar",
+   "contemporary"
+  ],
+  "text": "The bass and tenor voice of the violin family, played between the knees, whose warm, singing tone has made it a favorite solo instrument since Bach's suites.",
+  "details": "The violoncello developed in 16th-century Italy as a bass violin. In Bologna in the later 17th century, gut strings wound with metal wire allowed a smaller instrument with a clear low register, and composers there, such as Domenico Gabrielli, wrote some of the first solo pieces for it. Bach's six suites for unaccompanied cello, from around 1720, explored its range and implied polyphony, although they were seldom played in public until Pablo Casals championed them in the 20th century. Luigi Boccherini, himself a virtuoso, wrote concertos and quintets with brilliant high cello parts, and Haydn's two concertos remain central. The endpin, adopted in the 19th century, gave the instrument stability and power. The Romantic era brought concertos by Schumann, Saint-Saëns and Dvořák, and the 20th century added works by Elgar, Shostakovich and Britten, the last two written for Mstislav Rostropovich. In the orchestra the cellos play bass lines and many expressive melodies.",
+  "works": [
+   {
+    "composer": "bach",
+    "work": "Cello Suites",
+    "catalog": "BWV 1007–1012"
+   },
+   {
+    "composer": "haydn",
+    "work": "Cello Concerto No. 1 in C major",
+    "catalog": "Hob. VIIb:1"
+   },
+   {
+    "composer": "dvorak",
+    "work": "Cello Concerto in B minor",
+    "catalog": "Op. 104"
+   },
+   {
+    "composer": "elgar",
+    "work": "Cello Concerto in E minor",
+    "catalog": "Op. 85"
+   },
+   {
+    "composer": "saint-saens",
+    "work": "The Carnival of the Animals"
+   }
+  ],
+  "synth": "inst-cello",
+  "wiki": "Cello"
+ },
+ {
+  "id": "double-bass",
+  "name": "Double bass",
+  "family": "strings",
+  "place": "Vienna",
+  "at": [
+   16.3725,
+   48.2083
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic",
+   "modern",
+   "postwar",
+   "contemporary"
+  ],
+  "text": "The largest and lowest string instrument of the orchestra, which often doubles the cellos an octave below and provides the foundation of the ensemble; it descends from both the viol and violin families.",
+  "details": "The double bass keeps features of the viol, such as sloping shoulders and tuning in fourths, and many players still use the German bow, held underhand like a viol bow. In 18th-century Vienna the five-string violone tuned in thirds and fourths inspired concertos by Dittersdorf and Vanhal and the obbligato part in Mozart's concert aria Per questa bella mano. Beethoven gave the basses independent and often fiendish passages, such as the recitative in the finale of the Ninth Symphony, and the Italian virtuoso Giovanni Bottesini became known as 'the Paganini of the double bass'. Schubert's Trout Quintet replaces the second violin with a double bass. Composers have used its sound for humor and shadow: the elephant in Saint-Saëns's The Carnival of the Animals, and the solo that plays 'Frère Jacques' in a minor key at the start of the funeral march in Mahler's First Symphony. It is also the backbone of jazz.",
+  "works": [
+   {
+    "composer": "mozart",
+    "work": "Per questa bella mano",
+    "catalog": "K. 612"
+   },
+   {
+    "composer": "schubert",
+    "work": "Piano Quintet in A major 'Trout'",
+    "catalog": "D. 667"
+   },
+   {
+    "composer": "saint-saens",
+    "work": "The Carnival of the Animals"
+   },
+   {
+    "composer": "mahler",
+    "work": "Symphony No. 1"
+   }
+  ],
+  "synth": "inst-double-bass",
+  "wiki": "Double bass"
+ },
+ {
+  "id": "viol",
+  "name": "Viol (viola da gamba)",
+  "family": "strings",
+  "invented": "1490",
+  "inventedApprox": true,
+  "place": "Valencia",
+  "at": [
+   -0.3763,
+   39.4699
+  ],
+  "eras": [
+   "renaissance",
+   "baroque"
+  ],
+  "text": "The viola da gamba family of fretted, bowed instruments held on or between the legs, the aristocratic string family of the Renaissance and Baroque, with a soft, resonant tone.",
+  "details": "The viol appeared in the Kingdom of Aragon in the late 15th century, when players began bowing the vihuela, and it soon spread to Italy and the rest of Europe. Viols have six or seven strings tuned mainly in fourths, gut frets tied around the neck and a bow held underhand. In England the consort of viols, a family of different sizes playing together, was the leading chamber ensemble from the late 16th century, with fantasias and In Nomines by Byrd, Gibbons and Purcell and Dowland's Lachrimae (1604). In France the bass viol became a virtuoso solo instrument in the hands of Marin Marais, who published five books of pieces, and Antoine Forqueray, and Bach wrote three sonatas for viola da gamba and harpsichord and gave it moving solos in his passions. The viol gave way to the cello in the later 18th century and was revived in the 20th century by early-music players such as August Wenzinger and Jordi Savall.",
+  "works": [
+   {
+    "composer": "dowland",
+    "work": "Lachrimae, or Seaven Teares"
+   },
+   {
+    "composer": "marais",
+    "work": "Pièces de viole"
+   },
+   {
+    "composer": "bach",
+    "work": "Sonatas for Viola da Gamba and Harpsichord",
+    "catalog": "BWV 1027–1029"
+   },
+   {
+    "composer": "bach",
+    "work": "St Matthew Passion",
+    "catalog": "BWV 244"
+   }
+  ],
+  "wiki": "Viol"
+ },
+ {
+  "id": "lute",
+  "name": "Lute",
+  "family": "plucked",
+  "place": "Córdoba",
+  "at": [
+   -4.7794,
+   37.8882
+  ],
+  "eras": [
+   "medieval",
+   "renaissance",
+   "baroque"
+  ],
+  "text": "A pear-shaped plucked instrument with a bent-back pegbox, descended from the Arabic oud; in the Renaissance it was the most popular instrument in Europe for solo music and song.",
+  "details": "The oud reached Europe through Moorish Spain and Sicily in the Middle Ages, and the word lute comes from the Arabic al-'ud, 'the wood'. Early lutes were played with a plectrum, but in the late 15th century players began plucking with the fingertips, which made polyphonic music possible. The lute, with paired strings called courses, tuned mostly in fourths, became the universal instrument of the 16th century, for solo fantasias and dances, for accompanying song and in ensembles. Its music was written in tablature, which shows where to place the fingers rather than which pitches to play. Francesco da Milano in Italy, John Dowland in England and many others wrote for it, and Dowland's lute songs, such as Flow, my tears, are among the finest of their kind. In the 17th and 18th centuries the baroque lute, with extra bass strings and a new tuning, flourished in France and Germany; Silvius Leopold Weiss of Dresden was its greatest virtuoso, and Bach wrote several works for the instrument.",
+  "works": [
+   {
+    "composer": "dowland",
+    "work": "Flow, my tears"
+   },
+   {
+    "composer": "weiss",
+    "work": "Tombeau sur la mort de M. Comte de Logy"
+   },
+   {
+    "composer": "bach",
+    "work": "Lute Suite in E minor",
+    "catalog": "BWV 996"
+   }
+  ],
+  "wiki": "Lute"
+ },
+ {
+  "id": "theorbo",
+  "name": "Theorbo",
+  "family": "plucked",
+  "place": "Florence",
+  "at": [
+   11.2558,
+   43.7696
+  ],
+  "eras": [
+   "baroque"
+  ],
+  "text": "A large lute with a very long neck carrying extra bass strings, developed in Italy in the late 16th century to accompany the new solo singing of early opera.",
+  "details": "When the Florentine Camerata and the first opera composers called for a solo voice supported by chords over a bass line, players needed an instrument with deep, resonant bass notes. Around the 1580s Italian lutenists added long, unstopped bass strings on an extended neck to a large lute, creating the chitarrone or theorbo; because the longest stopped strings could not be tuned so high, its top strings were usually tuned down an octave, the so-called re-entrant tuning. It quickly became a key instrument of the basso continuo, and the score of Monteverdi's L'Orfeo (1607) calls for chitarroni. Giovanni Girolamo Kapsberger, a German-Italian virtuoso working in Rome, published books of solo music for it, including the hypnotic Toccata arpeggiata, and Robert de Visée played it for Louis XIV. Theorbos remained in continuo groups well into the 18th century and are now central to baroque performances.",
+  "works": [
+   {
+    "composer": "monteverdi",
+    "work": "L'Orfeo",
+    "catalog": "SV 318"
+   },
+   {
+    "composer": "kapsberger",
+    "work": "Toccata arpeggiata"
+   }
+  ],
+  "wiki": "Theorbo"
+ },
+ {
+  "id": "guitar",
+  "name": "Classical guitar",
+  "family": "plucked",
+  "place": "Seville",
+  "at": [
+   -5.9845,
+   37.3891
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic",
+   "modern",
+   "postwar"
+  ],
+  "text": "The six-string plucked instrument with a waisted body and flat back, whose modern classical form was established by the Spanish maker Antonio de Torres in the mid-19th century.",
+  "details": "Guitars with four and then five courses were popular in Renaissance and Baroque Spain, Italy and France, where Gaspar Sanz, Francesco Corbetta and Robert de Visée wrote music for the strummed and plucked five-course guitar. Around 1800 six single strings became standard, and virtuosos such as Fernando Sor, Mauro Giuliani and Matteo Carcassi made it a fashionable concert instrument in Paris, Vienna and London. Working in Seville and later Almería in the mid-19th century, Antonio de Torres enlarged the body and refined the fan bracing beneath the soundboard, giving the instrument the volume and tone of the modern classical guitar. Francisco Tárrega developed its technique and transcribed music by Bach and others, and in the 20th century Andrés Segovia championed a new repertoire, from Villa-Lobos's études and Ponce's sonatas to works by Rodrigo. The Concierto de Aranjuez (1939) became the best-known work for guitar and orchestra.",
+  "works": [
+   {
+    "composer": "sor",
+    "work": "Variations on a Theme of Mozart",
+    "catalog": "Op. 9"
+   },
+   {
+    "composer": "tarrega",
+    "work": "Recuerdos de la Alhambra"
+   },
+   {
+    "composer": "rodrigo",
+    "work": "Concierto de Aranjuez"
+   },
+   {
+    "composer": "villa-lobos",
+    "work": "Twelve Études for guitar"
+   }
+  ],
+  "synth": "inst-guitar",
+  "wiki": "Classical guitar"
+ },
+ {
+  "id": "vihuela",
+  "name": "Vihuela",
+  "family": "plucked",
+  "place": "Valencia",
+  "at": [
+   -0.3763,
+   39.4699
+  ],
+  "eras": [
+   "renaissance"
+  ],
+  "text": "A Spanish Renaissance plucked instrument shaped like a guitar but tuned like a lute, for which the first printed books of instrumental music in Spain were written.",
+  "details": "In 15th- and 16th-century Spain the vihuela de mano took the place that the lute held elsewhere in Europe. It had six courses of paired gut strings tuned like a lute, but a flat back and waisted body like a guitar. Between 1536 and 1576 seven printed books of vihuela music appeared, beginning with Luis de Milán's El Maestro, published in Valencia in 1536, which contains fantasias, pavanes and songs and is one of the earliest collections to give performance instructions such as tempo indications. Luis de Narváez's book of 1538 includes some of the earliest printed sets of variations, called diferencias, and Alonso Mudarra's Tres libros (1546) contain a fantasia imitating the harp playing of a court musician named Ludovico. The vihuela faded in the late 16th century as the five-course guitar took over. Only a few original instruments survive, but its repertoire is a treasure for modern guitarists and lutenists.",
+  "works": [
+   {
+    "composer": "milan",
+    "work": "El Maestro"
+   },
+   {
+    "composer": "mudarra",
+    "work": "Fantasía que contrahaze la harpa en la manera de Ludovico"
+   }
+  ],
+  "wiki": "Vihuela"
+ },
+ {
+  "id": "mandolin",
+  "name": "Mandolin",
+  "family": "plucked",
+  "place": "Naples",
+  "at": [
+   14.2681,
+   40.8518
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic",
+   "modern"
+  ],
+  "text": "A small plucked instrument with paired metal strings tuned like a violin and played with a plectrum; the Neapolitan mandolin of the 18th century gave it its classic form and its shimmering tremolo.",
+  "details": "Small lutes called mandolinos existed in 17th-century Italy, but the modern mandolin took shape in Naples in the mid-18th century, with a deep, bowl-shaped back, four pairs of metal strings tuned G–D–A–E like a violin, and a plectrum. The Vinaccia family of Naples became its most famous makers. Vivaldi wrote a concerto for one mandolin and another for two, and the instrument was fashionable in Paris in the 1760s and 1770s. Mozart gave Don Giovanni a mandolin to accompany his serenade Deh, vieni alla finestra, and Beethoven wrote short pieces for mandolin and keyboard for Countess Josephine Clary. Because its sound dies away quickly, players sustain long notes with a rapid tremolo. In the 20th century Mahler used it in his Seventh Symphony and Das Lied von der Erde, Schoenberg in his Serenade Op. 24 and Webern in his Five Pieces for Orchestra Op. 10, prizing its delicate, metallic color.",
+  "works": [
+   {
+    "composer": "vivaldi",
+    "work": "Mandolin Concerto in C major",
+    "catalog": "RV 425"
+   },
+   {
+    "composer": "vivaldi",
+    "work": "Concerto for Two Mandolins in G major",
+    "catalog": "RV 532"
+   },
+   {
+    "composer": "mozart",
+    "work": "Don Giovanni",
+    "catalog": "K. 527"
+   },
+   {
+    "composer": "mahler",
+    "work": "Symphony No. 7"
+   }
+  ],
+  "wiki": "Mandolin"
+ },
+ {
+  "id": "harp",
+  "name": "Harp",
+  "family": "plucked",
+  "invented": "1810",
+  "inventor": "Sébastien Érard",
+  "place": "London",
+  "at": [
+   -0.1276,
+   51.5072
+  ],
+  "eras": [
+   "medieval",
+   "renaissance",
+   "baroque",
+   "classical",
+   "romantic",
+   "modern",
+   "postwar",
+   "contemporary"
+  ],
+  "text": "One of the oldest instruments, whose modern concert form, the double-action pedal harp patented by Sébastien Érard in 1810, can play in every key; its glissandos and arpeggios are a signature of Romantic and Impressionist music.",
+  "details": "Harps are depicted in ancient Mesopotamia and Egypt, and medieval Irish and Welsh harpers were famous. Because a harp's strings are tuned to a single scale, chromatic music was difficult: Renaissance and Baroque players used double and triple harps with extra rows of strings, and around 1720 makers in Bavaria introduced single-action pedals that could raise each note by a semitone. In 1810 Sébastien Érard, working in London, patented the double-action mechanism, in which seven pedals each raise all the strings of one note name by one or two semitones, making every key available. Earlier, Handel had written a harp concerto, and Mozart composed his Concerto for Flute and Harp for a French duke and his daughter. The harp became a regular member of the 19th-century orchestra, from Berlioz's Symphonie fantastique to Tchaikovsky's ballets, and French composers explored its colors: Debussy's Danses sacrée et profane were commissioned by the rival firm Pleyel to promote its chromatic harp, and Ravel's Introduction and Allegro by Érard.",
+  "works": [
+   {
+    "composer": "handel",
+    "work": "Harp Concerto in B-flat major",
+    "catalog": "Op. 4 No. 6"
+   },
+   {
+    "composer": "mozart",
+    "work": "Concerto for Flute and Harp",
+    "catalog": "K. 299"
+   },
+   {
+    "composer": "debussy",
+    "work": "Danses sacrée et profane"
+   },
+   {
+    "composer": "ravel",
+    "work": "Introduction and Allegro"
+   }
+  ],
+  "synth": "inst-harp",
+  "wiki": "Harp"
+ },
+ {
+  "id": "flute",
+  "name": "Flute",
+  "family": "woodwind",
+  "invented": "1847",
+  "inventor": "Theobald Boehm",
+  "place": "Munich",
+  "at": [
+   11.582,
+   48.1351
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic",
+   "modern",
+   "postwar",
+   "contemporary"
+  ],
+  "text": "A woodwind instrument played by blowing across a hole, whose modern metal form with a key system was perfected by Theobald Boehm in Munich in 1847.",
+  "details": "Flutes are among the oldest instruments: bone flutes tens of thousands of years old have been found in caves in south-western Germany. The Renaissance transverse flute was a simple cylindrical tube; in the late 17th century French makers made a conical flute in several joints with one key, the baroque flute or traverso, for which Bach, Handel, Telemann and Quantz wrote sonatas and concertos, and Frederick the Great was a devoted player. More keys were added in the classical era. The Munich flautist and goldsmith Theobald Boehm redesigned the instrument, first with a conical bore and ring keys in 1832 and then, in 1847, with a cylindrical metal tube, large tone holes and a key system that lets each hole sit in its acoustically correct place; this Boehm flute is the modern standard. Debussy's Syrinx and the opening solo of his Prélude à l'après-midi d'un faune show off its sensuous low register, and orchestras use it for bright melodies, birdsong and pastoral color.",
+  "works": [
+   {
+    "composer": "bach",
+    "work": "Orchestral Suite No. 2 in B minor",
+    "catalog": "BWV 1067"
+   },
+   {
+    "composer": "mozart",
+    "work": "Flute Concerto No. 1 in G major",
+    "catalog": "K. 313"
+   },
+   {
+    "composer": "debussy",
+    "work": "Syrinx"
+   },
+   {
+    "composer": "debussy",
+    "work": "Prélude à l'après-midi d'un faune"
+   }
+  ],
+  "synth": "inst-flute",
+  "wiki": "Western concert flute"
+ },
+ {
+  "id": "piccolo",
+  "name": "Piccolo",
+  "family": "woodwind",
+  "place": "Vienna",
+  "at": [
+   16.3725,
+   48.2083
+  ],
+  "eras": [
+   "classical",
+   "romantic",
+   "modern",
+   "postwar"
+  ],
+  "text": "The little flute, sounding an octave higher than the ordinary flute, the highest instrument of the orchestra, used for brilliance, military color and piercing climaxes.",
+  "details": "Small transverse flutes were used in military bands and in 18th-century operas, where Rameau, Gluck and Mozart called for them in storms, battles and Turkish scenes; Mozart's Die Entführung aus dem Serail uses one in its 'Janissary' music. Beethoven brought the piccolo into the symphony orchestra in the triumphant finale of his Fifth Symphony, first performed in Vienna in 1808, and used it again for the storm of the Sixth. The modern piccolo, usually built with Theobald Boehm's key system, is written an octave below its sounding pitch to avoid ledger lines. Composers have used it for whistling brilliance, as in the famous obbligato of Sousa's march The Stars and Stripes Forever, for grotesque effects in Shostakovich, and for delicate sparkle in Tchaikovsky's Nutcracker. Vivaldi's concertos for flautino, a small recorder, are often played on the piccolo today.",
+  "works": [
+   {
+    "composer": "mozart",
+    "work": "Die Entführung aus dem Serail",
+    "catalog": "K. 384"
+   },
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 5 in C minor",
+    "catalog": "Op. 67"
+   },
+   {
+    "composer": "vivaldi",
+    "work": "Concerto in C major for flautino",
+    "catalog": "RV 443"
+   }
+  ],
+  "synth": "inst-piccolo",
+  "wiki": "Piccolo"
+ },
+ {
+  "id": "recorder",
+  "name": "Recorder",
+  "family": "woodwind",
+  "place": "Paris",
+  "at": [
+   2.3522,
+   48.8566
+  ],
+  "eras": [
+   "medieval",
+   "renaissance",
+   "baroque",
+   "modern"
+  ],
+  "text": "An end-blown duct flute with seven finger holes and a thumb hole, played in families of different sizes in the Renaissance and as a sweet-toned solo instrument in the Baroque.",
+  "details": "Recorders appear in the 14th century; one of the oldest surviving instruments was excavated at a medieval castle site near Dordrecht in the Netherlands. In the 16th century they were made in whole families, from small trebles to great basses, and played in consorts, and Henry VIII owned dozens. In the later 17th century the Hotteterre family and other makers at the French court redesigned the recorder in three joints with a narrower, conical bore, producing the sweeter and more flexible baroque recorder, the flûte douce. Handel, Telemann and Vivaldi wrote sonatas and concertos for it, and Bach used pairs of recorders in his cantatas and in the Fourth Brandenburg Concerto. Overtaken by the transverse flute in the mid-18th century, it was revived in the 20th century by Arnold Dolmetsch and became both a school instrument and, in the hands of players such as Frans Brüggen, a virtuoso concert instrument again.",
+  "works": [
+   {
+    "composer": "bach",
+    "work": "Brandenburg Concerto No. 4 in G major",
+    "catalog": "BWV 1049"
+   },
+   {
+    "composer": "handel",
+    "work": "Recorder Sonata in F major",
+    "catalog": "HWV 369"
+   },
+   {
+    "composer": "telemann",
+    "work": "Concerto for Recorder and Viola da Gamba in A minor",
+    "catalog": "TWV 52:a1"
+   }
+  ],
+  "synth": "inst-recorder",
+  "wiki": "Recorder (musical instrument)"
+ },
+ {
+  "id": "baroque-oboe",
+  "name": "Baroque oboe (hautbois)",
+  "family": "woodwind",
+  "place": "Paris",
+  "at": [
+   2.3522,
+   48.8566
+  ],
+  "eras": [
+   "baroque"
+  ],
+  "text": "The double-reed hautbois created at the French court in the mid-17th century from the loud shawm, a sweeter, more flexible instrument that became a leading solo and orchestral voice of the Baroque.",
+  "details": "Shawms were loud outdoor instruments. In the mid-17th century French court musicians, probably including members of the Hotteterre and Philidor families, made a new hautbois in three joints with a narrower bore and a reed held between the lips instead of inside a cap, which allowed soft playing and expressive nuance. Lully used oboes in his ballets and operas, and French players carried the new instrument to England, Germany and Italy. Purcell, Handel, Telemann and Vivaldi wrote for it, Tomaso Albinoni was the first Italian to publish oboe concertos, and Alessandro Marcello's concerto in D minor became famous after Bach transcribed it for harpsichord. Bach gave the oboe and its relatives, the oboe d'amore and oboe da caccia, some of his most beautiful obbligato parts in cantatas and passions. With two or three keys and a mellow tone, it is played today in historically informed performances.",
+  "works": [
+   {
+    "composer": "albinoni",
+    "work": "Oboe Concerto in D minor",
+    "catalog": "Op. 9 No. 2"
+   },
+   {
+    "composer": "a-marcello",
+    "work": "Oboe Concerto in D minor"
+   },
+   {
+    "composer": "bach",
+    "work": "Brandenburg Concerto No. 1 in F major",
+    "catalog": "BWV 1046"
+   }
+  ],
+  "wiki": "Baroque oboe"
+ },
+ {
+  "id": "oboe",
+  "name": "Oboe",
+  "family": "woodwind",
+  "place": "Paris",
+  "at": [
+   2.3522,
+   48.8566
+  ],
+  "eras": [
+   "classical",
+   "romantic",
+   "modern",
+   "postwar",
+   "contemporary"
+  ],
+  "text": "The modern double-reed woodwind with a penetrating, plaintive tone, which gives the orchestra its tuning A and is prized for lyrical solos.",
+  "details": "In the 19th century French makers, above all the Triébert family, added keys and refined the bore, and the Conservatoire system they developed around 1880 became the modern standard. The oboe's narrow conical bore and double reed, which players make themselves from cane, give it a focused, expressive tone that cuts through an orchestra, which is why the orchestra traditionally tunes to its A. Mozart wrote his Oboe Concerto in 1777 and an oboe quartet for the virtuoso Friedrich Ramm. Romantic composers gave it pastoral and melancholy solos, from the slow movement of Brahms's Violin Concerto to the second movement of Tchaikovsky's Fourth Symphony. Richard Strauss's Oboe Concerto (1945) was suggested by an American soldier, the oboist John de Lancie, and Ravel opened Le tombeau de Couperin with a rippling oboe line. Its lower relative, the cor anglais, sings the famous slow melody of Dvořák's New World Symphony.",
+  "works": [
+   {
+    "composer": "mozart",
+    "work": "Oboe Concerto in C major",
+    "catalog": "K. 314"
+   },
+   {
+    "composer": "mozart",
+    "work": "Oboe Quartet in F major",
+    "catalog": "K. 370"
+   },
+   {
+    "composer": "r-strauss",
+    "work": "Oboe Concerto in D major"
+   },
+   {
+    "composer": "tchaikovsky",
+    "work": "Symphony No. 4 in F minor",
+    "catalog": "Op. 36"
+   }
+  ],
+  "synth": "inst-oboe",
+  "wiki": "Oboe"
+ },
+ {
+  "id": "clarinet",
+  "name": "Clarinet",
+  "family": "woodwind",
+  "invented": "1700",
+  "inventedApprox": true,
+  "inventor": "Johann Christoph Denner",
+  "place": "Nuremberg",
+  "at": [
+   11.0767,
+   49.4521
+  ],
+  "eras": [
+   "classical",
+   "romantic",
+   "modern",
+   "postwar",
+   "contemporary"
+  ],
+  "text": "A single-reed woodwind with a cylindrical bore, developed in Nuremberg around 1700, whose warm low register and agile, singing upper range won it a place in the orchestra in the classical era.",
+  "details": "Around 1700 the Nuremberg instrument maker Johann Christoph Denner is credited with improving the chalumeau, a simple single-reed instrument, by adding a register key that opened a higher range, creating the clarinet. Because its cylindrical bore overblows at the twelfth rather than the octave, it has distinct registers: the dark, low chalumeau register, the clear clarion and the brilliant top. Mozart, who admired the clarinets of the Mannheim orchestra, wrote his Clarinet Quintet and Clarinet Concerto for his friend Anton Stadler; the concerto was conceived for Stadler's basset clarinet with extra low notes. Carl Maria von Weber wrote two concertos for Heinrich Baermann, and Brahms, coming out of retirement, composed four late chamber works for Richard Mühlfeld. The Boehm-system clarinet, developed by Hyacinthe Klosé and Louis-Auguste Buffet around 1840, made it more agile. In the 20th century it became a voice of jazz and klezmer, and Messiaen wrote the solo Abyss of the Birds in a prison camp.",
+  "works": [
+   {
+    "composer": "mozart",
+    "work": "Clarinet Quintet in A major",
+    "catalog": "K. 581"
+   },
+   {
+    "composer": "mozart",
+    "work": "Clarinet Concerto in A major",
+    "catalog": "K. 622"
+   },
+   {
+    "composer": "weber",
+    "work": "Clarinet Concerto No. 1 in F minor",
+    "catalog": "Op. 73"
+   },
+   {
+    "composer": "brahms",
+    "work": "Clarinet Quintet in B minor",
+    "catalog": "Op. 115"
+   },
+   {
+    "composer": "messiaen",
+    "work": "Quartet for the End of Time"
+   }
+  ],
+  "synth": "inst-clarinet",
+  "wiki": "Clarinet"
+ },
+ {
+  "id": "basset-horn",
+  "name": "Basset horn",
+  "family": "woodwind",
+  "invented": "1760",
+  "inventedApprox": true,
+  "place": "Passau",
+  "at": [
+   13.4319,
+   48.5667
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ],
+  "text": "A tenor member of the clarinet family with a narrow bore and extended low range, whose veiled, dark tone Mozart used in his Requiem, his Masonic music and his serenade for thirteen winds.",
+  "details": "The basset horn appeared around 1760 in southern Germany, probably made by the Mayrhofer brothers of Passau. Early instruments were curved like a sickle or bent at an angle and had a box in which the bore folded back on itself, extending the range down to the C below the clarinet's lowest note. Its narrow bore gives a soft, melancholy sound quite different from the ordinary clarinet. Mozart, through his friends the clarinettists Anton and Johann Stadler, came to love it: he used basset horns in the Gran Partita, in the Masonic Funeral Music, in Die Zauberflöte and in an aria of La clemenza di Tito, and, with bassoons, as the only woodwinds in his Requiem, giving that work its dark color. The instrument fell out of fashion in the 19th century, although Mendelssohn wrote two Konzertstücke for clarinet and basset horn, and Richard Strauss revived it in Elektra and in his late wind sonatinas.",
+  "works": [
+   {
+    "composer": "mozart",
+    "work": "Requiem in D minor",
+    "catalog": "K. 626"
+   },
+   {
+    "composer": "mozart",
+    "work": "Serenade No. 10 'Gran Partita'",
+    "catalog": "K. 361"
+   },
+   {
+    "composer": "mendelssohn",
+    "work": "Konzertstück No. 1 in F minor",
+    "catalog": "Op. 113"
+   }
+  ],
+  "wiki": "Basset horn"
+ },
+ {
+  "id": "bassoon",
+  "name": "Bassoon",
+  "family": "woodwind",
+  "place": "Wiesbaden-Biebrich",
+  "at": [
+   8.2316,
+   50.045
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic",
+   "modern",
+   "postwar",
+   "contemporary"
+  ],
+  "text": "The bass of the woodwind section, a double-reed instrument with a conical tube more than two and a half metres long folded in two, able to sound both noble and comic.",
+  "details": "The bassoon developed in the 17th century from the dulcian, a one-piece Renaissance bass reed instrument, when makers built it in separate joints. In the Baroque it reinforced the bass line, and Vivaldi wrote some 39 concertos for it. Mozart composed his Bassoon Concerto at eighteen, and Haydn and Beethoven used it for wit and tenderness. In the 19th century the instrument split into two traditions: the French Buffet system, with a reedy, vocal tone, and the German system developed by Carl Almenräder and the firm of Johann Adam Heckel in Biebrich, now part of Wiesbaden, which became the standard in most orchestras. Composers love its character: the grandfather in Prokofiev's Peter and the Wolf, the bewitched broomsticks in Dukas's The Sorcerer's Apprentice, and the eerie high solo that opens Stravinsky's The Rite of Spring. Its larger relative, the contrabassoon, sounds an octave lower.",
+  "works": [
+   {
+    "composer": "vivaldi",
+    "work": "Bassoon Concerto in E minor",
+    "catalog": "RV 484"
+   },
+   {
+    "composer": "mozart",
+    "work": "Bassoon Concerto in B-flat major",
+    "catalog": "K. 191"
+   },
+   {
+    "composer": "dukas",
+    "work": "The Sorcerer's Apprentice"
+   },
+   {
+    "composer": "stravinsky",
+    "work": "The Rite of Spring"
+   }
+  ],
+  "synth": "inst-bassoon",
+  "wiki": "Bassoon"
+ },
+ {
+  "id": "saxophone",
+  "name": "Saxophone",
+  "family": "woodwind",
+  "invented": "1846",
+  "inventor": "Adolphe Sax",
+  "place": "Paris",
+  "at": [
+   2.3522,
+   48.8566
+  ],
+  "eras": [
+   "romantic",
+   "modern",
+   "postwar",
+   "contemporary"
+  ],
+  "text": "A single-reed instrument with a conical metal body, patented in Paris in 1846 by the Belgian instrument maker Adolphe Sax; best known in jazz, it has also found a place in classical music.",
+  "details": "Adolphe Sax, born in Dinant in Belgium and working in Paris from 1842, designed the saxophone to combine the agility of woodwinds with the power of brass, and patented a family of saxophones in 1846. French military bands adopted it, and Berlioz praised its tone. In the orchestra it has appeared mostly as a guest soloist: Bizet gave the alto saxophone a melancholy tune in his music for L'Arlésienne (1872), Ravel included solos for soprano and tenor saxophones in Boléro and a famous alto solo in his orchestration of Mussorgsky's Pictures at an Exhibition, and Prokofiev, Rachmaninoff and Berg used it for its sensuous color. The American saxophonist Elise Hall commissioned Debussy's Rhapsody, and Glazunov's Concerto (1934) and Ibert's Concertino da camera became core repertoire. In the 20th century the saxophone became the emblematic sound of jazz.",
+  "works": [
+   {
+    "composer": "bizet",
+    "work": "L'Arlésienne"
+   },
+   {
+    "composer": "ravel",
+    "work": "Boléro"
+   },
+   {
+    "composer": "glazunov",
+    "work": "Saxophone Concerto in E-flat major",
+    "catalog": "Op. 109"
+   },
+   {
+    "composer": "debussy",
+    "work": "Rhapsody for Alto Saxophone and Orchestra"
+   }
+  ],
+  "wiki": "Saxophone"
+ },
+ {
+  "id": "natural-horn",
+  "name": "Natural horn",
+  "family": "brass",
+  "place": "Dresden",
+  "at": [
+   13.7373,
+   51.0504
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ],
+  "text": "The valveless horn of the 17th to early 19th centuries, a coiled brass tube that can play only the notes of the harmonic series, extended by crooks and by the player's hand in the bell.",
+  "details": "The hunting horn, a hoop of brass used for signals in the chase, entered the orchestra around 1700, and its outdoor associations made it a symbol of nature and the hunt. A natural horn can sound only the notes of one harmonic series, so players inserted crooks, extra lengths of tubing, to change key. In Dresden around the middle of the 18th century the horn player Anton Joseph Hampel developed hand-stopping, partly closing the bell with the right hand to bend notes and fill the gaps between harmonics, so that the horn could play melodies, with subtle changes of color between open and stopped notes. Bach used two horns in the First Brandenburg Concerto, Haydn wrote spectacular parts for the Esterházy players, and Mozart composed his horn concertos for his friend Joseph Leutgeb, teasing him with jokes written into the score. Beethoven's Horn Sonata was written for the virtuoso Giovanni Punto, and Brahms still preferred the natural horn's sound when he wrote his Horn Trio.",
+  "works": [
+   {
+    "composer": "bach",
+    "work": "Brandenburg Concerto No. 1 in F major",
+    "catalog": "BWV 1046"
+   },
+   {
+    "composer": "haydn",
+    "work": "Symphony No. 31 'Hornsignal'",
+    "catalog": "Hob. I:31"
+   },
+   {
+    "composer": "mozart",
+    "work": "Horn Concerto No. 4 in E-flat major",
+    "catalog": "K. 495"
+   },
+   {
+    "composer": "beethoven",
+    "work": "Horn Sonata in F major",
+    "catalog": "Op. 17"
+   },
+   {
+    "composer": "brahms",
+    "work": "Horn Trio in E-flat major",
+    "catalog": "Op. 40"
+   }
+  ],
+  "wiki": "Natural horn"
+ },
+ {
+  "id": "horn",
+  "name": "Horn (valve horn)",
+  "family": "brass",
+  "invented": "1818",
+  "inventor": "Heinrich Stölzel and Friedrich Blühmel",
+  "place": "Berlin",
+  "at": [
+   13.405,
+   52.52
+  ],
+  "eras": [
+   "romantic",
+   "modern",
+   "postwar",
+   "contemporary"
+  ],
+  "text": "The modern valve horn, often called the French horn, whose valves, patented in Prussia in 1818, made it fully chromatic; its noble, mellow tone blends with both brass and woodwinds.",
+  "details": "Heinrich Stölzel and Friedrich Blühmel patented a valve for brass instruments in Prussia in 1818, and within a few decades valve horns were common, though many players and composers clung to the colors of the natural horn. The horn's long, narrow, mostly conical tube is coiled into a circle and ends in a wide bell pointing backwards; it is played with a funnel-shaped mouthpiece, and the right hand stays in the bell to adjust tone and pitch. The double horn in F and B-flat, introduced by the German maker Fritz Kruspe in the late 19th century, became the standard. Schumann's Konzertstück for four horns (1849) was one of the first major works to exploit the valve horn. Wagner wrote heroic horn calls, including Siegfried's, Richard Strauss, the son of a horn player, wrote two concertos and the horn theme of Till Eulenspiegel, and Tchaikovsky's Fifth Symphony has a celebrated slow solo.",
+  "works": [
+   {
+    "composer": "schumann",
+    "work": "Konzertstück for Four Horns",
+    "catalog": "Op. 86"
+   },
+   {
+    "composer": "wagner",
+    "work": "Siegfried"
+   },
+   {
+    "composer": "r-strauss",
+    "work": "Horn Concerto No. 1 in E-flat major",
+    "catalog": "Op. 11"
+   },
+   {
+    "composer": "tchaikovsky",
+    "work": "Symphony No. 5 in E minor",
+    "catalog": "Op. 64"
+   }
+  ],
+  "synth": "inst-horn",
+  "wiki": "French horn"
+ },
+ {
+  "id": "natural-trumpet",
+  "name": "Natural trumpet",
+  "family": "brass",
+  "place": "Nuremberg",
+  "at": [
+   11.0767,
+   49.4521
+  ],
+  "eras": [
+   "renaissance",
+   "baroque"
+  ],
+  "text": "The valveless trumpet of the Baroque, a long brass tube that plays the notes of the harmonic series, whose high clarino register brought festive splendor to courts and churches.",
+  "details": "Trumpets were instruments of power, used by princes, armies and towns, and trumpeters were organized in guilds with strict privileges. The natural trumpet can produce only the harmonic series of its tube, so melodies are possible only in the high register where the harmonics lie close together; this clarino playing demanded great skill. Nuremberg, where families such as the Haas and Ehe made instruments, was the most famous center of brass making in the 17th and 18th centuries. The trumpet sonatas of Bologna, Purcell's ceremonial odes and Handel's Messiah, with the aria The trumpet shall sound, exploit its brilliance, and Bach wrote dazzlingly high parts in his Second Brandenburg Concerto and in Leipzig cantatas for the town trumpeter Gottfried Reiche. As clarino skills faded in the later 18th century, trumpet parts became simpler, until valves transformed the instrument in the 19th century. Natural trumpets, often with added vent holes, are used today in baroque performances.",
+  "works": [
+   {
+    "composer": "bach",
+    "work": "Brandenburg Concerto No. 2 in F major",
+    "catalog": "BWV 1047"
+   },
+   {
+    "composer": "handel",
+    "work": "Messiah",
+    "catalog": "HWV 56"
+   },
+   {
+    "composer": "purcell",
+    "work": "Come, ye sons of art",
+    "catalog": "Z. 323"
+   },
+   {
+    "composer": "torelli",
+    "work": "Sonata in D major for trumpet and strings"
+   }
+  ],
+  "wiki": "Natural trumpet"
+ },
+ {
+  "id": "trumpet",
+  "name": "Trumpet",
+  "family": "brass",
+  "place": "Vienna",
+  "at": [
+   16.3725,
+   48.2083
+  ],
+  "eras": [
+   "classical",
+   "romantic",
+   "modern",
+   "postwar",
+   "contemporary"
+  ],
+  "text": "The modern valved trumpet, the highest brass instrument of the orchestra, brilliant and penetrating; Haydn's and Hummel's concertos were written for an earlier keyed trumpet developed in Vienna.",
+  "details": "In the 1790s the Viennese court trumpeter Anton Weidinger developed a trumpet with keys, like a woodwind, that could play chromatic melodies in its middle register; Haydn wrote his Trumpet Concerto (1796) and Johann Nepomuk Hummel his concerto (1803) for him. Valves, invented in Prussia around 1818, soon made the keyed trumpet obsolete, and by the later 19th century the valved trumpet in B-flat or C was standard, while French composers often wrote for the cornet as well. The trumpet's largely cylindrical bore and cup mouthpiece give it a bright, ringing sound used for fanfares, climaxes and calls, from the offstage call in Beethoven's Leonore Overture No. 3 to the solo that opens Mahler's Fifth Symphony. Ives's The Unanswered Question sets a trumpet's repeated question against quiet strings and frantic flutes. Small piccolo trumpets now let players perform Bach's high baroque parts.",
+  "works": [
+   {
+    "composer": "haydn",
+    "work": "Trumpet Concerto in E-flat major",
+    "catalog": "Hob. VIIe:1"
+   },
+   {
+    "composer": "hummel",
+    "work": "Trumpet Concerto"
+   },
+   {
+    "composer": "mahler",
+    "work": "Symphony No. 5"
+   },
+   {
+    "composer": "ives",
+    "work": "The Unanswered Question"
+   }
+  ],
+  "synth": "inst-trumpet",
+  "wiki": "Trumpet"
+ },
+ {
+  "id": "cornett",
+  "name": "Cornett",
+  "family": "brass",
+  "place": "Venice",
+  "at": [
+   12.3155,
+   45.4408
+  ],
+  "eras": [
+   "renaissance",
+   "baroque"
+  ],
+  "text": "A Renaissance wind instrument of curved wood covered in leather, with finger holes and a small cup mouthpiece, prized for imitating the human voice; it was the virtuoso treble of 16th- and 17th-century music.",
+  "details": "The cornett (cornetto) combines a brass player's lip vibration in a small mouthpiece with the finger holes of a woodwind, and its sound was praised as the closest of all instruments to the human voice. It flourished from the late 15th to the late 17th century, often paired with sackbuts to double or replace choir voices in church and to play civic music. Venice was a great center of cornett playing: Giovanni Bassano, cornettist at St Mark's, published books of ornamentation, and Giovanni Gabrieli's canzonas and sonatas, such as the Sonata pian' e forte for cornett, viola and trombones, were written for the basilica's virtuosos. Monteverdi used cornetts in L'Orfeo and his Vespers of 1610, and Schütz and other German composers wrote for them. The instrument declined in the 18th century as the violin and oboe took over its role, and it has been revived by early-music players since the mid-20th century.",
+  "works": [
+   {
+    "composer": "g-gabrieli",
+    "work": "Sonata pian' e forte"
+   },
+   {
+    "composer": "monteverdi",
+    "work": "Vespro della Beata Vergine",
+    "catalog": "SV 206"
+   },
+   {
+    "composer": "monteverdi",
+    "work": "L'Orfeo",
+    "catalog": "SV 318"
+   }
+  ],
+  "wiki": "Cornett"
+ },
+ {
+  "id": "sackbut",
+  "name": "Sackbut",
+  "family": "brass",
+  "place": "Nuremberg",
+  "at": [
+   11.0767,
+   49.4521
+  ],
+  "eras": [
+   "renaissance",
+   "baroque"
+  ],
+  "text": "The Renaissance and Baroque trombone, with a narrower bore and smaller bell than its modern descendant, a mellow slide instrument that blended with voices and cornetts.",
+  "details": "The slide trombone developed in the 15th century from the slide trumpet, probably in the Burgundian lands, and was known in English as the sackbut, from old French words meaning 'pull' and 'push'. Its slide gives a fully chromatic range, so it could play any part, and its soft, round tone blended well with voices. Nuremberg makers, especially the Neuschel family in the 16th century, were famous across Europe. Sackbuts doubled the lower voices of church choirs, played in town bands with cornetts and shawms, and took part in Venetian polychoral music such as Giovanni Gabrieli's sonatas. In the theatre they were associated with the underworld and the supernatural, as in the Hades scenes of Monteverdi's L'Orfeo, an association that lasted into Mozart's Don Giovanni and Requiem. Instruments from the 16th and 17th centuries survive, and modern copies are played in early-music ensembles.",
+  "works": [
+   {
+    "composer": "g-gabrieli",
+    "work": "Sonata pian' e forte"
+   },
+   {
+    "composer": "monteverdi",
+    "work": "L'Orfeo",
+    "catalog": "SV 318"
+   }
+  ],
+  "wiki": "Sackbut"
+ },
+ {
+  "id": "trombone",
+  "name": "Trombone",
+  "family": "brass",
+  "place": "Vienna",
+  "at": [
+   16.3725,
+   48.2083
+  ],
+  "eras": [
+   "classical",
+   "romantic",
+   "modern",
+   "postwar",
+   "contemporary"
+  ],
+  "text": "The brass instrument with a telescopic slide, whose solemn chords long belonged to church and opera; Beethoven brought it into the symphony in 1808.",
+  "details": "The trombone has been played continuously since the days of the Renaissance sackbut, but in the 18th century it was used mainly in church music, doubling choral voices, and in opera for solemn or supernatural scenes, such as the underworld in Gluck's Orfeo, the Commendatore's return in Mozart's Don Giovanni and the Tuba mirum solo of Mozart's Requiem. Beethoven introduced three trombones into the symphony in the triumphant finale of his Fifth Symphony, first performed in Vienna in 1808, and used them again in the Sixth and Ninth. Schubert, Berlioz, Wagner and Bruckner made the trombone choir a pillar of the Romantic orchestra, capable of chorale-like solemnity and overwhelming power. The modern instrument has a wider bore and bell than the sackbut, and tenor trombones often have a valve attachment that lowers the pitch. Ravel's Boléro contains a famous high solo, and in jazz its glissandos and growls became a trademark.",
+  "works": [
+   {
+    "composer": "mozart",
+    "work": "Requiem in D minor",
+    "catalog": "K. 626"
+   },
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 5 in C minor",
+    "catalog": "Op. 67"
+   },
+   {
+    "composer": "ravel",
+    "work": "Boléro"
+   }
+  ],
+  "synth": "inst-trombone",
+  "wiki": "Trombone"
+ },
+ {
+  "id": "serpent",
+  "name": "Serpent",
+  "family": "brass",
+  "invented": "1590",
+  "inventedApprox": true,
+  "inventor": "Edme Guillaume",
+  "place": "Auxerre",
+  "at": [
+   3.5674,
+   47.7986
+  ],
+  "eras": [
+   "renaissance",
+   "baroque",
+   "classical",
+   "romantic"
+  ],
+  "text": "A snake-shaped bass wind instrument of wood covered in leather, with finger holes and a cup mouthpiece, traditionally said to have been invented around 1590 by a canon of Auxerre to support plainchant.",
+  "details": "According to an 18th-century account, the serpent was invented around 1590 by Edme Guillaume, a canon at Auxerre in Burgundy, to accompany and support the singing of plainchant, and for two centuries it was a familiar sound in French churches. Like the cornett, to which it is related, it combines a lip-vibrated cup mouthpiece with finger holes, here on a long, S-shaped wooden tube. Its tone is soft and woody, and its intonation notoriously uneven. In the late 18th century it moved into military bands, especially in France and England, and upright versions were developed. Composers used it in the early Romantic orchestra as a bass to the brass, Mendelssohn in his overture Calm Sea and Prosperous Voyage and Wagner in Rienzi among them. The ophicleide and then the tuba replaced it by the mid-19th century, but early-music players have revived it.",
+  "works": [
+   {
+    "composer": "mendelssohn",
+    "work": "Calm Sea and Prosperous Voyage",
+    "catalog": "Op. 27"
+   }
+  ],
+  "wiki": "Serpent (instrument)"
+ },
+ {
+  "id": "ophicleide",
+  "name": "Ophicleide",
+  "family": "brass",
+  "invented": "1821",
+  "inventor": "Jean Hilaire Asté (Halary)",
+  "place": "Paris",
+  "at": [
+   2.3522,
+   48.8566
+  ],
+  "eras": [
+   "romantic"
+  ],
+  "text": "A keyed bass brass instrument patented in Paris in 1821, the bass of the early Romantic orchestra and band before the tuba took its place.",
+  "details": "The ophicleide, whose name means 'keyed serpent', was patented in 1821 by the Paris instrument maker Jean Hilaire Asté, known as Halary, as a bass to the keyed bugle. It has a conical metal tube folded back on itself, a cup mouthpiece and large keys covering tone holes, a little like a giant saxophone in shape. Louder and more reliable than the serpent, it was quickly adopted in French orchestras and military bands. Berlioz used it in the Symphonie fantastique for the Dies irae chant in the witches' sabbath, Mendelssohn included it in his overture to A Midsummer Night's Dream, and it appeared in operas by Meyerbeer and the young Wagner. By the later 19th century the valved tuba had replaced it almost everywhere, though it lasted longer in some bands in Italy and Spain. Performances on period instruments have brought back its rough, characterful voice.",
+  "works": [
+   {
+    "composer": "berlioz",
+    "work": "Symphonie fantastique",
+    "catalog": "Op. 14"
+   },
+   {
+    "composer": "mendelssohn",
+    "work": "A Midsummer Night's Dream Overture",
+    "catalog": "Op. 21"
+   }
+  ],
+  "wiki": "Ophicleide"
+ },
+ {
+  "id": "tuba",
+  "name": "Tuba",
+  "family": "brass",
+  "invented": "1835",
+  "inventor": "Wilhelm Wieprecht and Johann Gottfried Moritz",
+  "place": "Berlin",
+  "at": [
+   13.405,
+   52.52
+  ],
+  "eras": [
+   "romantic",
+   "modern",
+   "postwar",
+   "contemporary"
+  ],
+  "text": "The largest and lowest brass instrument of the orchestra, patented in Berlin in 1835, whose deep, round tone anchors the brass section.",
+  "details": "In 1835 the Prussian bandmaster Wilhelm Wieprecht and the instrument maker Johann Gottfried Moritz patented a bass tuba in F with five valves, building on the new valve technology. Over the following decades tubas of various sizes replaced the serpent and ophicleide in orchestras and bands. Its wide conical bore and large cup mouthpiece give a warm, powerful bass, and despite its size the tuba can be surprisingly agile. Wagner, who had a contrabass tuba built for the Ring, made it essential to the late Romantic orchestra, and Berlioz's ophicleide parts are now normally played on it. Ravel gave it a famous high solo depicting a lumbering ox-cart in his orchestration of Bydło from Mussorgsky's Pictures at an Exhibition, and Ralph Vaughan Williams wrote one of the first major tuba concertos in 1954. The sousaphone, wrapped around the player's body, is its marching-band cousin.",
+  "works": [
+   {
+    "composer": "wagner",
+    "work": "Der Ring des Nibelungen"
+   },
+   {
+    "composer": "mussorgsky",
+    "work": "Pictures at an Exhibition"
+   },
+   {
+    "composer": "vaughan-williams",
+    "work": "Tuba Concerto in F minor"
+   }
+  ],
+  "synth": "inst-tuba",
+  "wiki": "Tuba"
+ },
+ {
+  "id": "wagner-tuba",
+  "name": "Wagner tuba",
+  "family": "brass",
+  "inventor": "Richard Wagner",
+  "place": "Bayreuth",
+  "at": [
+   11.5783,
+   49.9456
+  ],
+  "eras": [
+   "romantic",
+   "modern"
+  ],
+  "text": "A brass instrument created for Wagner's Ring cycle to bridge the horns and trombones, played by horn players and known for its solemn, veiled tone.",
+  "details": "Wagner wanted a darker, more solemn sound than the horn for the Valhalla motive and other passages of Der Ring des Nibelungen, and had instruments made to his specifications in tenor and bass sizes, played with horn mouthpieces by members of the horn section; they are first heard in Das Rheingold. The Wagner tuba has a narrow conical bore, an oval shape and an upward-pointing bell, and is fingered with the left hand on rotary valves like a horn. Bruckner, a devoted Wagnerian, used a quartet of them in his last three symphonies, most famously in the Adagio of the Seventh, where they intone a funeral lament written after he learned of Wagner's death in 1883. Richard Strauss used them in Elektra, Die Frau ohne Schatten and An Alpine Symphony, and Stravinsky's The Rite of Spring calls for two tenor tubas usually played on Wagner tubas.",
+  "works": [
+   {
+    "composer": "wagner",
+    "work": "Der Ring des Nibelungen"
+   },
+   {
+    "composer": "bruckner",
+    "work": "Symphony No. 7 in E major",
+    "catalog": "WAB 107"
+   },
+   {
+    "composer": "r-strauss",
+    "work": "An Alpine Symphony",
+    "catalog": "Op. 64"
+   }
+  ],
+  "wiki": "Wagner tuba"
+ },
+ {
+  "id": "timpani",
+  "name": "Timpani",
+  "family": "percussion",
+  "place": "Dresden",
+  "at": [
+   13.7373,
+   51.0504
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic",
+   "modern",
+   "postwar",
+   "contemporary"
+  ],
+  "text": "Kettledrums of copper bowls covered with skin, tuned to definite pitches, which since the Baroque have given the orchestra its rhythmic foundation and its thunder.",
+  "details": "Kettledrums came to Europe from the Middle East in the Middle Ages and were played on horseback with trumpets in cavalry and court ceremonies; like trumpeters, timpanists belonged to privileged guilds. In the Baroque, a pair of timpani tuned to the tonic and dominant joined the trumpets in festive music, as in Bach's Christmas Oratorio, which opens with the drums alone. Haydn began his Symphony No. 103 with a drumroll, and Beethoven freed the timpani from their fixed role, opening his Violin Concerto with four soft drum strokes and tuning them in octaves in the scherzo of the Ninth Symphony. Berlioz wrote for four timpanists to imitate distant thunder in the Symphonie fantastique. Tuning by hand screws was slow; machine timpani appeared in the 19th century, and pedal timpani developed in Dresden in the 1880s allowed quick changes of pitch and even glissandos, which Bartók exploited in his Music for Strings, Percussion and Celesta.",
+  "works": [
+   {
+    "composer": "bach",
+    "work": "Christmas Oratorio",
+    "catalog": "BWV 248"
+   },
+   {
+    "composer": "haydn",
+    "work": "Symphony No. 103 'Drumroll'",
+    "catalog": "Hob. I:103"
+   },
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 9 in D minor",
+    "catalog": "Op. 125"
+   },
+   {
+    "composer": "berlioz",
+    "work": "Symphonie fantastique",
+    "catalog": "Op. 14"
+   },
+   {
+    "composer": "bartok",
+    "work": "Music for Strings, Percussion and Celesta",
+    "catalog": "Sz. 106"
+   }
+  ],
+  "synth": "inst-timpani",
+  "wiki": "Timpani"
+ },
+ {
+  "id": "celesta",
+  "name": "Celesta",
+  "family": "keyboard",
+  "invented": "1886",
+  "inventor": "Auguste Mustel",
+  "place": "Paris",
+  "at": [
+   2.3522,
+   48.8566
+  ],
+  "eras": [
+   "romantic",
+   "modern",
+   "postwar"
+  ],
+  "text": "A keyboard instrument in which hammers strike steel plates over wooden resonators, patented in Paris in 1886; its bell-like, ethereal sound is forever linked with the Sugar Plum Fairy.",
+  "details": "Auguste Mustel, a Paris harmonium maker, patented the celesta in 1886, developing an earlier instrument made by his father Victor. Felt hammers strike metal bars suspended over resonating boxes, producing a soft, sweet, chiming tone. Tchaikovsky discovered it in Paris in 1891 and had one sent to Russia, asking his publisher to keep it secret so that no rival would use it first; it made its most famous appearance in the Dance of the Sugar Plum Fairy in The Nutcracker (1892). Composers soon used it for magic and mystery: Mahler in his Sixth Symphony and Das Lied von der Erde, Richard Strauss for the presentation of the silver rose in Der Rosenkavalier, Holst for the distant mysteries of Neptune in The Planets, and Bartók in his Music for Strings, Percussion and Celesta. It is also heard in jazz and film music.",
+  "works": [
+   {
+    "composer": "tchaikovsky",
+    "work": "The Nutcracker",
+    "catalog": "Op. 71"
+   },
+   {
+    "composer": "bartok",
+    "work": "Music for Strings, Percussion and Celesta",
+    "catalog": "Sz. 106"
+   },
+   {
+    "composer": "holst",
+    "work": "The Planets",
+    "catalog": "Op. 32"
+   }
+  ],
+  "synth": "inst-celesta",
+  "wiki": "Celesta"
+ },
+ {
+  "id": "glockenspiel",
+  "name": "Glockenspiel",
+  "family": "percussion",
+  "place": "Vienna",
+  "at": [
+   16.3725,
+   48.2083
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic",
+   "modern",
+   "postwar"
+  ],
+  "text": "A set of tuned steel bars struck with hard mallets, producing bright, bell-like tones; a keyboard version gave Papageno his magic bells in The Magic Flute.",
+  "details": "The name means 'play of bells', and early glockenspiels were sets of small bells, later replaced by metal bars. Handel used a carillon, a keyboard instrument with bells, in his oratorio Saul (1739), and Mozart wrote for a keyboard glockenspiel, which he called strumento d'acciaio (steel instrument), for Papageno's magic bells in Die Zauberflöte, first performed in Vienna in 1791. In the 19th century orchestral glockenspiels with bars struck by mallets became common, and composers used them for sparkle and enchantment: Wagner in the Magic Fire Music of Die Walküre, Tchaikovsky in his ballets and Dukas in The Sorcerer's Apprentice. Its sound carries over a full orchestra, and its part is written two octaves below the sounding pitch. The glockenspiel is also a staple of marching bands and of school music, where Carl Orff's educational instruments made it familiar to generations of children.",
+  "works": [
+   {
+    "composer": "handel",
+    "work": "Saul",
+    "catalog": "HWV 53"
+   },
+   {
+    "composer": "mozart",
+    "work": "Die Zauberflöte",
+    "catalog": "K. 620"
+   },
+   {
+    "composer": "dukas",
+    "work": "The Sorcerer's Apprentice"
+   }
+  ],
+  "synth": "inst-glockenspiel",
+  "wiki": "Glockenspiel"
+ },
+ {
+  "id": "ondes-martenot",
+  "name": "Ondes Martenot",
+  "family": "electronic",
+  "invented": "1928",
+  "inventor": "Maurice Martenot",
+  "place": "Paris",
+  "at": [
+   2.3522,
+   48.8566
+  ],
+  "eras": [
+   "modern",
+   "postwar",
+   "contemporary"
+  ],
+  "text": "One of the first electronic instruments, presented in Paris in 1928 by Maurice Martenot, with a keyboard and a ring on a ribbon for gliding pitches; its eerie, singing voice is central to Messiaen's Turangalîla-Symphonie.",
+  "details": "Maurice Martenot, a cellist who had worked as a radio telegraphist in the First World War, was fascinated by the pure tones of vacuum-tube oscillators and designed an instrument that could be played expressively; it was first presented in Paris in 1928. The player either uses a keyboard, which can be rocked sideways for vibrato, or slides a ring attached to a ribbon to produce continuous glissandos, while the left hand controls volume and timbre with a pressure-sensitive key and switches. Special loudspeakers, including one with resonating strings and a gong-like metal diffuser, give it distinctive colors. French composers adopted it eagerly: Honegger used it in Jeanne d'Arc au bûcher, Varèse in the revised version of Ecuatorial, and André Jolivet wrote a concerto for it. Olivier Messiaen, whose sister-in-law Jeanne Loriod became its leading virtuoso, gave it prominent roles in the Trois petites liturgies and the Turangalîla-Symphonie. Film composers and rock musicians have also used it.",
+  "works": [
+   {
+    "composer": "messiaen",
+    "work": "Turangalîla-Symphonie"
+   },
+   {
+    "composer": "messiaen",
+    "work": "Trois petites liturgies de la Présence Divine"
+   },
+   {
+    "composer": "honegger",
+    "work": "Jeanne d'Arc au bûcher"
+   }
+  ],
+  "wiki": "Ondes Martenot"
+ },
+ {
+  "id": "theremin",
+  "name": "Theremin",
+  "family": "electronic",
+  "invented": "1920",
+  "inventedApprox": true,
+  "inventor": "Leon Theremin",
+  "place": "St Petersburg",
+  "at": [
+   30.3351,
+   59.9343
+  ],
+  "eras": [
+   "modern",
+   "postwar"
+  ],
+  "text": "An electronic instrument played without being touched, invented in Petrograd around 1920 by Leon Theremin: the player's hands move near two antennas to control pitch and volume, producing a wailing, voice-like tone.",
+  "details": "The Russian physicist Lev Termen, known in the West as Leon Theremin, discovered while working on proximity sensors that a human hand could change the pitch of an electronic oscillator, and built the instrument named after him around 1920; Lenin himself tried it in 1922. A vertical antenna controls pitch and a horizontal loop controls volume, so the player shapes melodies in the air, which demands an exceptional ear because there are no fixed notes. Theremin toured Europe and settled in the United States, where RCA manufactured the instrument from 1929 and the virtuoso Clara Rockmore made it a concert instrument. Edgard Varèse's Ecuatorial (1934) originally called for two theremins with fingerboards, and Bohuslav Martinů wrote a Fantasia for theremin with oboe, string quartet and piano in 1944. Its eerie sound became famous in Hollywood thrillers and science-fiction films of the 1940s and 1950s and later in rock music.",
+  "works": [
+   {
+    "composer": "varese",
+    "work": "Ecuatorial"
+   },
+   {
+    "composer": "martinu",
+    "work": "Fantasia for theremin, oboe, string quartet and piano"
+   }
+  ],
+  "wiki": "Theremin"
+ },
+ {
+  "id": "synthesizer",
+  "name": "Synthesizer",
+  "family": "electronic",
+  "invented": "1964",
+  "inventor": "Robert Moog",
+  "place": "Trumansburg, New York",
+  "at": [
+   -76.6672,
+   42.5426
+  ],
+  "eras": [
+   "postwar",
+   "contemporary"
+  ],
+  "text": "An electronic instrument that generates and shapes sound with oscillators, filters and envelopes; Robert Moog's voltage-controlled modular synthesizer of 1964 brought it from the laboratory to musicians.",
+  "details": "Early electronic music was assembled on tape or with laboratory equipment such as the room-sized RCA Mark II Synthesizer, installed at Columbia University in 1957, on which Milton Babbitt realized works such as Ensembles for Synthesizer. In 1964 Robert Moog, working in Trumansburg, New York, introduced modular synthesizers in which oscillators, filters and amplifiers were controlled by voltage, so that a keyboard or other controller could play them; at the same time Don Buchla was building synthesizers in San Francisco. Wendy Carlos's album Switched-On Bach (1968), Bach played on a Moog, became a bestseller and made the synthesizer famous. Smaller, cheaper instruments such as the Minimoog of 1970 carried it into rock and pop, and digital synthesizers and computers followed in the 1980s. Composers from Stockhausen to Philip Glass and the spectralists have used synthesized and computer-generated sound in concert music.",
+  "works": [
+   {
+    "composer": "babbitt",
+    "work": "Ensembles for Synthesizer"
+   }
+  ],
+  "wiki": "Synthesizer"
+ },
+ {
+  "id": "soprano",
+  "name": "Soprano",
+  "family": "voice",
+  "place": "Vienna",
+  "at": [
+   16.3725,
+   48.2083
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic",
+   "modern",
+   "postwar",
+   "contemporary"
+  ],
+  "text": "The highest female voice, from about middle C to the C two octaves above and beyond, the voice of most operatic heroines, from Mozart's Queen of the Night to Puccini's Mimì.",
+  "details": "The word comes from the Italian sopra, 'above'. In church music the top line was long sung by boys or, in Italy, by castrati, while women's voices took over in opera from the 17th century and in most choral music later. Sopranos are classified by weight and agility: the coloratura soprano, with brilliant runs and staccato high notes, such as Mozart's Queen of the Night, who climbs to a high F in both her arias in Die Zauberflöte, first sung in Vienna in 1791; the lyric soprano of Pamina or Puccini's Mimì; and the dramatic soprano of Wagner's Brünnhilde and Strauss's Elektra. The bel canto operas of Bellini and Donizetti, such as Norma and Lucia di Lammermoor, demand both power and agility, and Richard Strauss's Four Last Songs are a farewell to the voice he loved. Famous sopranos range from Jenny Lind and Adelina Patti in the 19th century to Maria Callas, Joan Sutherland and Leontyne Price in the 20th.",
+  "works": [
+   {
+    "composer": "mozart",
+    "work": "Die Zauberflöte",
+    "catalog": "K. 620"
+   },
+   {
+    "composer": "bellini",
+    "work": "Norma"
+   },
+   {
+    "composer": "puccini",
+    "work": "La bohème"
+   },
+   {
+    "composer": "r-strauss",
+    "work": "Four Last Songs"
+   }
+  ],
+  "wiki": "Soprano"
+ },
+ {
+  "id": "mezzo-soprano",
+  "name": "Mezzo-soprano",
+  "family": "voice",
+  "place": "Paris",
+  "at": [
+   2.3522,
+   48.8566
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic",
+   "modern",
+   "postwar",
+   "contemporary"
+  ],
+  "text": "The middle female voice, between soprano and contralto, with a rich, darker color; the voice of Carmen, of Rossini's comic heroines and of many 'trouser roles' of young men.",
+  "details": "Mezzo means 'half' or 'middle' in Italian. The mezzo-soprano typically sings from about the A below middle C to the A two octaves above, with a warmer lower range than a soprano. In baroque opera many heroic roles written for castrati are now sung by mezzos, and Rossini wrote brilliant coloratura roles for low female voices, such as Rosina in Il barbiere di Siviglia and Angelina in La Cenerentola. Mozart's Cherubino and Strauss's Octavian in Der Rosenkavalier are 'trouser roles', young men sung by women. Bizet's Carmen, first performed at the Opéra-Comique in Paris in 1875, is the most famous mezzo role of all, and Verdi's Azucena, Amneris and Eboli and Saint-Saëns's Dalila are among the great dramatic parts. Berlioz and Mahler wrote orchestral songs that suit the voice, and Luciano Berio composed his Sequenza III for the virtuoso mezzo Cathy Berberian, his wife.",
+  "works": [
+   {
+    "composer": "bizet",
+    "work": "Carmen"
+   },
+   {
+    "composer": "rossini",
+    "work": "La Cenerentola"
+   },
+   {
+    "composer": "r-strauss",
+    "work": "Der Rosenkavalier"
+   },
+   {
+    "composer": "berio",
+    "work": "Sequenza III"
+   }
+  ],
+  "wiki": "Mezzo-soprano"
+ },
+ {
+  "id": "contralto",
+  "name": "Contralto (alto)",
+  "family": "voice",
+  "place": "Jena",
+  "at": [
+   11.5892,
+   50.9271
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic",
+   "modern",
+   "postwar"
+  ],
+  "text": "The lowest female voice, deep and rich, rarer than the soprano; in choirs the alto part is sung by contraltos and mezzos, and in earlier times by boys, male altos and castrati.",
+  "details": "Contralto comes from the Italian contra-alto, the part sung against the high voice. True contraltos sing down to about the F below middle C, and their dark, full sound carries great emotional weight. Handel wrote for contralto soloists in his oratorios, notably the aria He was despised in Messiah. Brahms's Alto Rhapsody, a setting of Goethe for contralto, male chorus and orchestra, was first sung in Jena in 1870 by Pauline Viardot. Mahler used the voice in his Second, Third and Eighth Symphonies and in Das Lied von der Erde, whose final song, Der Abschied, is one of the summits of the repertoire, and Elgar wrote Sea Pictures for the contralto Clara Butt. In opera, contraltos often play older women, seers and mothers, such as Erda in Wagner's Ring and the fortune-teller Ulrica in Verdi's Un ballo in maschera. Kathleen Ferrier and Marian Anderson were among the most beloved contraltos of the 20th century.",
+  "works": [
+   {
+    "composer": "handel",
+    "work": "Messiah",
+    "catalog": "HWV 56"
+   },
+   {
+    "composer": "brahms",
+    "work": "Alto Rhapsody",
+    "catalog": "Op. 53"
+   },
+   {
+    "composer": "mahler",
+    "work": "Das Lied von der Erde"
+   },
+   {
+    "composer": "elgar",
+    "work": "Sea Pictures",
+    "catalog": "Op. 37"
+   }
+  ],
+  "wiki": "Contralto"
+ },
+ {
+  "id": "countertenor",
+  "name": "Countertenor",
+  "family": "voice",
+  "place": "Aldeburgh",
+  "at": [
+   1.602,
+   52.1527
+  ],
+  "eras": [
+   "baroque",
+   "postwar",
+   "contemporary"
+  ],
+  "text": "A male voice singing in the alto or mezzo range, mainly in falsetto; revived in the 20th century by Alfred Deller, it is now heard in baroque opera roles once written for castrati.",
+  "details": "Men singing high parts in a light head voice have long been part of English church music, where the alto line of cathedral choirs is still often sung by male altos, and Henry Purcell, who may have sung countertenor himself, wrote solos and duets for such singers. After the castrati disappeared, the high male voice was largely forgotten in opera until Alfred Deller, a lay clerk at Canterbury Cathedral, astonished audiences from the 1940s with Purcell and lute songs. Benjamin Britten wrote the role of Oberon in A Midsummer Night's Dream (1960) for him, first performed at the Aldeburgh Festival. Since the 1970s the early-music revival has produced generations of virtuoso countertenors who sing roles composed for castrati in the operas of Handel and Vivaldi, as well as alto parts in Bach's cantatas and passions, and composers such as Philip Glass, in the title role of Akhnaten, have written new parts for the voice.",
+  "works": [
+   {
+    "composer": "purcell",
+    "work": "Come, ye sons of art",
+    "catalog": "Z. 323"
+   },
+   {
+    "composer": "handel",
+    "work": "Giulio Cesare",
+    "catalog": "HWV 17"
+   },
+   {
+    "composer": "britten",
+    "work": "A Midsummer Night's Dream",
+    "catalog": "Op. 64"
+   },
+   {
+    "composer": "glass",
+    "work": "Akhnaten"
+   }
+  ],
+  "wiki": "Countertenor"
+ },
+ {
+  "id": "tenor",
+  "name": "Tenor",
+  "family": "voice",
+  "place": "Paris",
+  "at": [
+   2.3392,
+   48.8733
+  ],
+  "eras": [
+   "medieval",
+   "renaissance",
+   "baroque",
+   "classical",
+   "romantic",
+   "modern",
+   "postwar",
+   "contemporary"
+  ],
+  "text": "The highest common male voice, the hero and lover of most Romantic operas; its ringing top notes, above all the high C sung in full chest voice, have been the ultimate test of operatic glamour since the 1830s.",
+  "details": "The name comes from the Latin tenere, 'to hold', because in medieval polyphony the tenor held the chant melody. In 18th-century opera tenors often played kings and older men while castrati sang the young heroes, but in the 19th century the tenor became the romantic lead. A turning point came in 1837 at the Paris Opéra, when Gilbert Duprez sang the high C of Rossini's Guillaume Tell in full chest voice instead of the lighter head voice of earlier tenors; Rossini compared the sound to the squawk of a capon having its throat cut. Tenors range from the light lyric tenor of Rossini and Donizetti to the spinto of Verdi and Puccini and the heroic Heldentenor of Wagner's Siegfried and Tristan. Schubert's song cycles are often sung by tenors, and Britten wrote many roles, including Peter Grimes, for Peter Pears. Enrico Caruso's recordings made the tenor a global star, a tradition continued by Luciano Pavarotti and Plácido Domingo.",
+  "works": [
+   {
+    "composer": "schubert",
+    "work": "Die schöne Müllerin",
+    "catalog": "D. 795"
+   },
+   {
+    "composer": "wagner",
+    "work": "Tristan und Isolde"
+   },
+   {
+    "composer": "puccini",
+    "work": "La bohème"
+   },
+   {
+    "composer": "britten",
+    "work": "Peter Grimes",
+    "catalog": "Op. 33"
+   }
+  ],
+  "wiki": "Tenor"
+ },
+ {
+  "id": "baritone",
+  "name": "Baritone",
+  "family": "voice",
+  "place": "Venice",
+  "at": [
+   12.3337,
+   45.4336
+  ],
+  "eras": [
+   "classical",
+   "romantic",
+   "modern",
+   "postwar",
+   "contemporary"
+  ],
+  "text": "The most common male voice, between tenor and bass; Verdi made it the voice of fathers, rivals and tragic outsiders such as Rigoletto, and it is the classic voice of German Lieder.",
+  "details": "The baritone emerged as a distinct category in the early 19th century, as composers began to separate the high bass from the low bass. In comic opera it is the voice of schemers and clever servants, such as Rossini's Figaro, whose Largo al factotum is one of the most famous arias ever written, and Mozart's Don Giovanni and Count Almaviva are now usually sung by baritones. Verdi wrote for a higher, more dramatic baritone than anyone before him, in roles such as Nabucco, Rigoletto (first sung at La Fenice in Venice in 1851), Germont and Iago, and the 'Verdi baritone' became a voice type of its own. In Wagner's operas the deeper bass-baritones sing Wotan and Hans Sachs. The Lieder of Schubert, Schumann, Brahms and Mahler have been closely associated with baritones since the 20th century, above all Dietrich Fischer-Dieskau, for whom Britten wrote the baritone part of his War Requiem.",
+  "works": [
+   {
+    "composer": "rossini",
+    "work": "Il barbiere di Siviglia"
+   },
+   {
+    "composer": "verdi",
+    "work": "Rigoletto"
+   },
+   {
+    "composer": "schubert",
+    "work": "Winterreise",
+    "catalog": "D. 911"
+   },
+   {
+    "composer": "britten",
+    "work": "War Requiem",
+    "catalog": "Op. 66"
+   }
+  ],
+  "wiki": "Baritone"
+ },
+ {
+  "id": "bass-voice",
+  "name": "Bass",
+  "family": "voice",
+  "place": "St Petersburg",
+  "at": [
+   30.2961,
+   59.9256
+  ],
+  "eras": [
+   "medieval",
+   "renaissance",
+   "baroque",
+   "classical",
+   "romantic",
+   "modern",
+   "postwar",
+   "contemporary"
+  ],
+  "text": "The lowest male voice, solemn or comic, the voice of kings, priests, villains and buffoons; Russian basses, with their resonant low notes, are legendary.",
+  "details": "In polyphony the bassus was the lowest part, and the voice has always provided the foundation of the choir. In opera, basses play figures of authority and age, such as Sarastro in Mozart's Die Zauberflöte, who descends to a low F, and King Philip in Verdi's Don Carlos, and villains such as Mephistopheles in Gounod's Faust. The basso buffo is the comic bass of Italian opera, like Dr Bartolo in Rossini's Il barbiere di Siviglia or Leporello with his catalogue aria in Don Giovanni. Russian music, rooted in Orthodox church choirs with their profound low voices, gave the voice its most famous role: Mussorgsky's Boris Godunov, first staged at the Mariinsky Theatre in St Petersburg in 1874 and identified in the 20th century with Feodor Chaliapin. Handel, Bach and Haydn wrote powerful bass arias in their oratorios and cantatas, and Rachmaninoff's All-Night Vigil asks the basses to sink to a low B-flat.",
+  "works": [
+   {
+    "composer": "mozart",
+    "work": "Die Zauberflöte",
+    "catalog": "K. 620"
+   },
+   {
+    "composer": "verdi",
+    "work": "Don Carlos"
+   },
+   {
+    "composer": "mussorgsky",
+    "work": "Boris Godunov"
+   },
+   {
+    "composer": "rachmaninoff",
+    "work": "All-Night Vigil",
+    "catalog": "Op. 37"
+   }
+  ],
+  "wiki": "Bass (voice type)"
+ },
+ {
+  "id": "castrato",
+  "name": "Castrato",
+  "family": "voice",
+  "place": "Naples",
+  "at": [
+   14.2681,
+   40.8518
+  ],
+  "eras": [
+   "renaissance",
+   "baroque",
+   "classical"
+  ],
+  "text": "A male singer castrated before puberty to preserve a high voice, combining a boy's range with an adult's lungs; the castrati were the superstars of baroque opera.",
+  "details": "Castrati sang in Italian church choirs from the mid-16th century, partly because women were not allowed to sing in church, and the papal choir employed them into the early 20th century. Boys, often from poor families, were trained in the conservatories of Naples and elsewhere, and the best became the highest-paid performers in Europe. In opera seria the heroic leading roles were written for castrati, such as Nicolini, Handel's first Rinaldo, and Senesino, his Giulio Cesare, and their brilliant improvised ornaments in da capo arias thrilled audiences. Farinelli, trained in Naples by Nicola Porpora, was the most famous of all; he left the stage to sing nightly for King Philip V of Spain. Gluck wrote Orfeo for the castrato Gaetano Guadagni, and Mozart wrote the motet Exsultate, jubilate for Venanzio Rauzzini. By the 19th century the practice was condemned, and opera turned to other voices. Alessandro Moreschi, the last castrato of the Sistine Chapel, made recordings in 1902 and 1904.",
+  "works": [
+   {
+    "composer": "handel",
+    "work": "Rinaldo",
+    "catalog": "HWV 7"
+   },
+   {
+    "composer": "handel",
+    "work": "Giulio Cesare",
+    "catalog": "HWV 17"
+   },
+   {
+    "composer": "gluck",
+    "work": "Orfeo ed Euridice"
+   },
+   {
+    "composer": "mozart",
+    "work": "Exsultate, jubilate",
+    "catalog": "K. 165"
+   }
+  ],
+  "wiki": "Castrato"
+ }
+]

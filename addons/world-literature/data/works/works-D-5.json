@@ -1,0 +1,1994 @@
+[
+ {
+  "id": "voltaire--candide",
+  "author": "voltaire",
+  "title": "Candide, or Optimism",
+  "original": "Candide, ou l'Optimisme",
+  "language": "French",
+  "year": "1759",
+  "published": {
+   "place": "Geneva",
+   "at": [
+    6.1432,
+    46.2044
+   ]
+  },
+  "genre": "satire",
+  "forms": [
+   "prose",
+   "satire",
+   "picaresque-structure"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "enlightenment"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Westphalia, the castle of Thunder-ten-tronckh, and the whole world",
+   "at": [
+    8.0,
+    51.9
+   ],
+   "country": "DEU",
+   "from": "1755",
+   "to": "1759",
+   "approx": true,
+   "text": "Voltaire's own world of 1755-1759, from an imaginary baron's castle in Westphalia to the Lisbon earthquake, South America, Paris, Portsmouth, Venice and Constantinople."
+  },
+  "places": [
+   {
+    "name": "Lisbon",
+    "at": [
+     -9.1393,
+     38.7223
+    ],
+    "role": "Candide survives the earthquake of 1 November 1755 and is flogged at an auto-da-fé"
+   },
+   {
+    "name": "Jesuit missions of Paraguay",
+    "at": [
+     -55.7,
+     -27.1
+    ],
+    "role": "He finds Cunégonde's brother as a Jesuit colonel and stabs him"
+   },
+   {
+    "name": "Eldorado (in the mountains of Peru)",
+    "at": [
+     -73.0,
+     -11.0
+    ],
+    "role": "A utopian kingdom where gold is pebbles and there are no priests or prisons"
+   },
+   {
+    "name": "Surinam",
+    "at": [
+     -55.2038,
+     5.852
+    ],
+    "role": "A mutilated slave tells him: 'It is at this price that you eat sugar in Europe'"
+   },
+   {
+    "name": "Portsmouth",
+    "at": [
+     -1.088,
+     50.8198
+    ],
+    "role": "He watches the execution of an admiral 'to encourage the others'"
+   },
+   {
+    "name": "Venice",
+    "at": [
+     12.3155,
+     45.4408
+    ],
+    "role": "At Carnival he dines with six dethroned kings and visits the bored senator Pococurante"
+   }
+  ],
+  "plot": "Candide, a naive young man raised in a Westphalian castle by the philosopher Pangloss, who teaches that all is for the best in the best of all possible worlds, is kicked out for kissing the baron's daughter Cunégonde. He is press-ganged into an army, survives the Lisbon earthquake and the Inquisition, flees to South America, finds the perfect kingdom of Eldorado and loses its riches, and travels through France, England and Venice, meeting suffering everywhere. Reunited near Constantinople with the now ugly Cunégonde and the battered Pangloss, he settles on a small farm and concludes that 'we must cultivate our garden'.",
+  "why": "Voltaire's masterpiece, a whirlwind satire of optimism, war, religion and colonialism, and the most read work of the French Enlightenment.",
+  "details": "Written after the Lisbon earthquake of 1755 and during the Seven Years' War, Candide was published anonymously in Geneva in January 1759 as 'translated from the German of Doctor Ralph'. It was condemned and burned, and sold out at once. Its target is the optimism of Leibniz and Pope, embodied in Pangloss. Real events run through it: the earthquake and auto-da-fé, the Jesuit state in Paraguay, sugar slavery in Surinam and the execution of Admiral Byng at Portsmouth in 1757. Leonard Bernstein made it a comic operetta (1956).",
+  "firstLine": {
+   "original": "Il y avait en Westphalie, dans le château de M. le baron de Thunder-ten-tronckh, un jeune garçon à qui la nature avait donné les mœurs les plus douces.",
+   "english": "There lived in Westphalia, in the castle of the Baron of Thunder-ten-tronckh, a young boy to whom nature had given the gentlest manners.",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "Cela est bien dit, répondit Candide, mais il faut cultiver notre jardin.",
+   "english": "That is well said, replied Candide, but we must cultivate our garden.",
+   "translator": "pack",
+   "speaker": "candide"
+  },
+  "characters": [
+   {
+    "id": "candide",
+    "name": "Candide",
+    "role": "protagonist",
+    "text": "A gentle, credulous young man who learns from suffering."
+   },
+   {
+    "id": "pangloss",
+    "name": "Pangloss",
+    "role": "philosopher",
+    "text": "His tutor, who believes everything is for the best, whatever happens."
+   },
+   {
+    "id": "cunegonde",
+    "name": "Cunégonde",
+    "role": "beloved",
+    "text": "The baron's daughter, raped, sold and enslaved, who ends ugly and bad-tempered."
+   },
+   {
+    "id": "cacambo",
+    "name": "Cacambo",
+    "role": "servant",
+    "text": "Candide's resourceful valet, a quarter Spanish, born in Tucumán."
+   },
+   {
+    "id": "martin",
+    "name": "Martin",
+    "role": "pessimist",
+    "text": "A disillusioned scholar who believes the world is ruled by evil."
+   },
+   {
+    "id": "old-woman",
+    "name": "The Old Woman",
+    "role": "companion",
+    "text": "Cunégonde's servant, daughter of a pope, whose story outdoes everyone's misfortunes."
+   }
+  ],
+  "journey": [
+   {
+    "place": "Westphalia",
+    "at": [
+     8.0,
+     51.9
+    ],
+    "text": "Kicked out of the castle for kissing Cunégonde behind a screen."
+   },
+   {
+    "place": "Holland",
+    "at": [
+     4.6,
+     52.2
+    ],
+    "text": "Helped by the good Anabaptist Jacques, he finds Pangloss ravaged by the pox."
+   },
+   {
+    "place": "Lisbon",
+    "at": [
+     -9.1393,
+     38.7223
+    ],
+    "text": "Earthquake, shipwreck and the Inquisition: Pangloss is hanged and Candide finds Cunégonde."
+   },
+   {
+    "place": "Cádiz",
+    "at": [
+     -6.2886,
+     36.5271
+    ],
+    "text": "He sails with Cunégonde and the Old Woman for the New World."
+   },
+   {
+    "place": "Buenos Aires",
+    "at": [
+     -58.3816,
+     -34.6037
+    ],
+    "text": "The governor takes Cunégonde and Candide must flee."
+   },
+   {
+    "place": "Jesuit missions of Paraguay",
+    "at": [
+     -55.7,
+     -27.1
+    ],
+    "text": "He kills the Baron, Cunégonde's brother, now a Jesuit colonel."
+   },
+   {
+    "place": "Eldorado",
+    "at": [
+     -73.0,
+     -11.0
+    ],
+    "text": "The perfect country, which he leaves with sheep loaded with gold."
+   },
+   {
+    "place": "Surinam",
+    "at": [
+     -55.2038,
+     5.852
+    ],
+    "text": "He meets the mutilated slave, renounces optimism and is robbed."
+   },
+   {
+    "place": "Bordeaux",
+    "at": [
+     -0.5792,
+     44.8378
+    ],
+    "text": "Back in Europe with the pessimist Martin."
+   },
+   {
+    "place": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "text": "Swindled by society and tricksters."
+   },
+   {
+    "place": "Portsmouth",
+    "at": [
+     -1.088,
+     50.8198
+    ],
+    "text": "The execution of Admiral Byng."
+   },
+   {
+    "place": "Venice",
+    "at": [
+     12.3155,
+     45.4408
+    ],
+    "text": "Paquette, Brother Giroflée, Pococurante and the six kings."
+   },
+   {
+    "place": "Constantinople",
+    "at": [
+     28.9784,
+     41.0082
+    ],
+    "text": "He ransoms Pangloss, the Baron and the now ugly Cunégonde and buys a small farm."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "operetta",
+    "composer": "bernstein",
+    "title": "Candide"
+   }
+  ],
+  "themes": [
+   "optimism",
+   "evil",
+   "war",
+   "religion",
+   "utopia",
+   "colonialism"
+  ],
+  "wiki": "Candide"
+ },
+ {
+  "id": "voltaire--zadig",
+  "author": "voltaire",
+  "title": "Zadig, or Destiny",
+  "original": "Zadig ou la Destinée",
+  "language": "French",
+  "year": "1747",
+  "genre": "novella",
+  "forms": [
+   "prose",
+   "satire"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "enlightenment"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Babylon",
+   "at": [
+    44.4209,
+    32.5364
+   ],
+   "country": "IRQ",
+   "text": "An oriental Babylon of legend under King Moabdar, a mirror of the France of Louis XV."
+  },
+  "plot": "Zadig, a wise and virtuous young man of Babylon, is constantly undone by fortune: his deductions about the queen's lost dog and the king's runaway horse, which he has never seen, get him arrested; he rises to be prime minister, falls in love with Queen Astarté and must flee; he is sold as a slave in Arabia, and finally wins Astarté and the throne in a tournament and a contest of riddles. An angel disguised as a hermit teaches him that apparent evils serve a hidden providence.",
+  "why": "The first of Voltaire's philosophical tales; Zadig's reasoning from small clues made him an ancestor of the fictional detective.",
+  "details": "First published as Memnon in 1747 and then as Zadig, the tale borrows the oriental frame made fashionable by the Thousand and One Nights. Its ironic picture of court life reflects Voltaire's own disappointments at Versailles. Nineteenth-century scientists such as Thomas Huxley spoke of 'Zadig's method' for reconstructing the past from clues.",
+  "characters": [
+   {
+    "id": "zadig",
+    "name": "Zadig",
+    "role": "protagonist",
+    "text": "A wise young Babylonian persecuted by fortune."
+   },
+   {
+    "id": "astarte",
+    "name": "Astarté",
+    "role": "queen",
+    "text": "The queen of Babylon, whom Zadig loves."
+   },
+   {
+    "id": "jesrad",
+    "name": "Jesrad",
+    "role": "angel",
+    "text": "An angel disguised as a hermit who explains destiny."
+   }
+  ],
+  "themes": [
+   "destiny",
+   "providence",
+   "reason",
+   "the court"
+  ],
+  "wiki": "Zadig"
+ },
+ {
+  "id": "voltaire--micromegas",
+  "author": "voltaire",
+  "title": "Micromégas",
+  "original": "Micromégas",
+  "language": "French",
+  "year": "1752",
+  "genre": "science-fiction",
+  "forms": [
+   "prose",
+   "satire"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "enlightenment"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "The Baltic Sea (Gulf of Bothnia)",
+   "at": [
+    21.0,
+    63.0
+   ],
+   "from": "1737",
+   "to": "1737",
+   "text": "The northern Baltic in July 1737, where two space travellers meet a ship of philosophers returning from the Arctic Circle."
+  },
+  "places": [
+   {
+    "name": "Tornio, Lapland",
+    "at": [
+     24.147,
+     65.8481
+    ],
+    "role": "Maupertuis's expedition measured the shape of the Earth here in 1736-1737; its philosophers are the ones the giants meet"
+   }
+  ],
+  "plot": "Micromégas, a giant eight leagues tall from a planet of the star Sirius, banished for a book on insects, travels through space with the secretary of the Academy of Saturn, a 'dwarf' only a thousand fathoms high. Landing on Earth, they find a ship of philosophers returning from the Arctic Circle and, with a diamond for a microscope, talk with these mites, who quarrel over Aristotle, Descartes and Leibniz. A theologian's claim that the whole universe was made for man makes the giants laugh.",
+  "why": "One of the first science-fiction stories, a lesson in relativity and humility inspired by Newton.",
+  "details": "Voltaire drew on Swift's Gulliver and on the science of his day: the giants travel by gravity and sunbeams, and the Saturnian is a caricature of Fontenelle, the popular astronomer of the Académie des sciences. The philosophers' ship comes from the real expedition of Maupertuis, sent to Lapland to prove Newton right about the flattening of the Earth at the poles.",
+  "characters": [
+   {
+    "id": "micromegas",
+    "name": "Micromégas",
+    "role": "traveller",
+    "text": "A giant philosopher from Sirius."
+   },
+   {
+    "id": "saturnian",
+    "name": "The Saturnian",
+    "role": "companion",
+    "text": "Secretary of the Academy of Saturn, a mere thousand fathoms tall."
+   }
+  ],
+  "themes": [
+   "relativity",
+   "humility",
+   "science",
+   "space travel"
+  ],
+  "wiki": "Micromégas"
+ },
+ {
+  "id": "voltaire--the-ingenu",
+  "author": "voltaire",
+  "title": "The Huron, or Pupil of Nature",
+  "original": "L'Ingénu",
+  "language": "French",
+  "year": "1767",
+  "genre": "novella",
+  "forms": [
+   "prose",
+   "satire"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "enlightenment"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Lower Brittany, near Saint-Malo",
+   "at": [
+    -2.0257,
+    48.6493
+   ],
+   "country": "FRA",
+   "from": "1689",
+   "to": "1690",
+   "approx": true,
+   "text": "The priory of Our Lady of the Mountain near Saint-Malo, Versailles and Paris in 1689, under Louis XIV."
+  },
+  "places": [
+   {
+    "name": "The Bastille, Paris",
+    "at": [
+     2.3692,
+     48.8532
+    ],
+    "role": "The Ingénu is imprisoned here by lettre de cachet with the Jansenist Gordon"
+   },
+   {
+    "name": "Versailles",
+    "at": [
+     2.1204,
+     48.8049
+    ],
+    "role": "He goes to court to claim a reward and is arrested"
+   }
+  ],
+  "plot": "A young Huron from Canada lands in Lower Brittany in 1689 and turns out to be the long-lost nephew of the local prior. His natural good sense clashes with French customs, religion and law: baptised and in love with his godmother Mademoiselle de Saint-Yves, he goes to Versailles to claim a reward for repelling an English raid and is thrown into the Bastille. There the old Jansenist Gordon teaches him to read and think, while Mademoiselle de Saint-Yves gives herself to a minister's agent to free him, and dies of shame.",
+  "why": "Voltaire's most moving tale, a satire of Louis XIV's France seen through the eyes of a 'noble savage'.",
+  "details": "The tale attacks arbitrary imprisonment, the persecution of the Huguenots after the revocation of the Edict of Nantes in 1685, and the corruption of ministers. It mixes comedy, as when the Huron insists on being baptised in a river like the people in the Gospel, with a tragic ending unusual in Voltaire.",
+  "firstLine": {
+   "original": "Un jour saint Dunstan, Irlandais de nation et saint de profession, partit d'Irlande sur une petite montagne qui vogua vers les côtes de France, et arriva par cette voiture à la baie de Saint-Malo.",
+   "english": "One day Saint Dunstan, Irish by nation and saint by profession, left Ireland on a little mountain which sailed towards the coasts of France and arrived by this conveyance in the bay of Saint-Malo.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "ingenu",
+    "name": "The Ingénu (Hercule de Kerkabon)",
+    "role": "protagonist",
+    "text": "A Huron of French descent who judges France with natural reason."
+   },
+   {
+    "id": "mlle-de-saint-yves",
+    "name": "Mademoiselle de Saint-Yves",
+    "role": "heroine",
+    "text": "The young woman he loves, who sacrifices herself for him."
+   },
+   {
+    "id": "gordon",
+    "name": "Gordon",
+    "role": "mentor",
+    "text": "An old Jansenist prisoner in the Bastille."
+   }
+  ],
+  "themes": [
+   "nature and civilisation",
+   "injustice",
+   "religion",
+   "love"
+  ],
+  "wiki": "L'Ingénu"
+ },
+ {
+  "id": "voltaire--letters-on-the-english",
+  "author": "voltaire",
+  "title": "Letters Concerning the English Nation",
+  "original": "Lettres philosophiques (Lettres anglaises)",
+  "language": "French",
+  "year": "1733",
+  "yearEnd": "1734",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "letters",
+  "forms": [
+   "prose",
+   "epistolary"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "enlightenment"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ],
+   "country": "GBR",
+   "from": "1726",
+   "to": "1728",
+   "text": "England as Voltaire saw it during his exile of 1726-1728."
+  },
+  "places": [
+   {
+    "name": "Westminster Abbey",
+    "at": [
+     -0.1273,
+     51.4994
+    ],
+    "role": "Voltaire saw Newton's funeral here in 1727 and marvelled that England buried a scientist like a king"
+   },
+   {
+    "name": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "role": "The Parlement condemned the French edition to be burned in 1734"
+   }
+  ],
+  "plot": "Twenty-five letters praise England: its tolerance of many religions, from the Quakers to the Anglicans, its Parliament and liberty, its respect for merchants, smallpox inoculation, the philosophy of Bacon and Locke, the science of Newton and the poetry of Shakespeare, Pope and Swift. A final letter attacks Pascal's Pensées. France, never named as the target, appears in every comparison.",
+  "why": "Later called 'the first bomb thrown at the Ancien Régime', the book introduced Newton and Locke to France and launched the French Enlightenment.",
+  "details": "The book appeared first in English in London (1733) and in French in 1734, when the Parlement of Paris had it burned and a warrant was issued for Voltaire's arrest, which sent him to Cirey with Émilie du Châtelet. His remark that an Englishman, as a free man, goes to heaven by whatever road he pleases sums up its theme.",
+  "quote": {
+   "original": "Un Anglais, comme homme libre, va au Ciel par le chemin qui lui plaît.",
+   "english": "An Englishman, as a free man, goes to heaven by whatever road he pleases.",
+   "translator": "pack"
+  },
+  "themes": [
+   "liberty",
+   "tolerance",
+   "science",
+   "England"
+  ],
+  "wiki": "Letters on the English"
+ },
+ {
+  "id": "voltaire--philosophical-dictionary",
+  "author": "voltaire",
+  "title": "Philosophical Dictionary",
+  "original": "Dictionnaire philosophique portatif",
+  "language": "French",
+  "year": "1764",
+  "published": {
+   "place": "Geneva",
+   "at": [
+    6.1432,
+    46.2044
+   ]
+  },
+  "genre": "philosophy",
+  "forms": [
+   "prose",
+   "satire"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "enlightenment"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Ferney",
+   "at": [
+    6.108,
+    46.2557
+   ],
+   "country": "FRA",
+   "from": "1764",
+   "to": "1764",
+   "text": "Written at Ferney, on the French border near Geneva, in the 1760s."
+  },
+  "places": [
+   {
+    "name": "Abbeville",
+    "at": [
+     1.8333,
+     50.1053
+    ],
+    "role": "A copy was burned with the body of the young Chevalier de La Barre, executed for blasphemy in 1766"
+   }
+  ],
+  "plot": "A pocket dictionary of short, witty articles in alphabetical order, from 'Abraham' to 'Virtue', attacking superstition, fanaticism, persecution and the literal reading of the Bible, and defending tolerance and a natural religion of one God and simple morality.",
+  "why": "Voltaire's portable weapon against 'l'infâme', fanaticism and the abuses of the Church.",
+  "details": "Published anonymously in 1764 and expanded in later editions, it was burned in Geneva, the Netherlands and Paris, and Voltaire denied writing it. The execution of La Barre at Abbeville, with the book thrown on his pyre, horrified Voltaire and fed his campaigns for justice.",
+  "themes": [
+   "religion",
+   "fanaticism",
+   "tolerance",
+   "reason"
+  ],
+  "wiki": "Dictionnaire philosophique"
+ },
+ {
+  "id": "voltaire--treatise-on-tolerance",
+  "author": "voltaire",
+  "title": "Treatise on Tolerance",
+  "original": "Traité sur la tolérance",
+  "language": "French",
+  "year": "1763",
+  "published": {
+   "place": "Geneva",
+   "at": [
+    6.1432,
+    46.2044
+   ]
+  },
+  "genre": "essays",
+  "forms": [
+   "prose"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "enlightenment"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Toulouse",
+   "at": [
+    1.4442,
+    43.6047
+   ],
+   "country": "FRA",
+   "from": "1761",
+   "to": "1763",
+   "text": "Toulouse in 1761-1762, during the trial and execution of the Protestant merchant Jean Calas."
+  },
+  "places": [
+   {
+    "name": "Toulouse",
+    "at": [
+     1.4442,
+     43.6047
+    ],
+    "role": "Jean Calas was broken on the wheel here on 10 March 1762"
+   },
+   {
+    "name": "Ferney",
+    "at": [
+     6.108,
+     46.2557
+    ],
+    "role": "Where Voltaire ran his campaign to clear Calas's name"
+   }
+  ],
+  "plot": "Voltaire tells the story of Jean Calas, a Protestant merchant of Toulouse wrongly convicted of murdering his son, who had in fact killed himself, to stop him converting to Catholicism, and executed. He then argues for religious toleration from history, reason and the Gospels, ending with a prayer to the God of all men.",
+  "why": "The classic plea for religious tolerance; after the attacks in Paris in 2015 it became a bestseller again in France.",
+  "details": "Voltaire took up the Calas family's cause from Ferney, wrote letters, pamphlets and this treatise, and obtained the dead man's rehabilitation in 1765. The affair made him the champion of victims of judicial and religious injustice. It argues from the history of the Greeks, the Romans and the early Christians that persecution has never been necessary to religion or to the state.",
+  "themes": [
+   "tolerance",
+   "justice",
+   "religion"
+  ],
+  "wiki": "Treatise on Tolerance"
+ },
+ {
+  "id": "voltaire--zaire",
+  "author": "voltaire",
+  "title": "Zaïre",
+  "original": "Zaïre",
+  "language": "French",
+  "year": "1732",
+  "published": {
+   "place": "Paris",
+   "at": [
+    2.3522,
+    48.8566
+   ]
+  },
+  "genre": "tragedy",
+  "forms": [
+   "verse",
+   "alexandrine",
+   "five-acts"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "enlightenment"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Jerusalem, the sultan's seraglio",
+   "at": [
+    35.2137,
+    31.7683
+   ],
+   "country": "ISR",
+   "text": "The seraglio of the sultan Orosmane in Jerusalem at the time of the Crusades."
+  },
+  "plot": "Zaïre, a Christian captive raised as a Muslim in the sultan's seraglio, is about to marry the noble sultan Orosmane, who loves her. She discovers that the old crusader prisoner Lusignan is her father and the knight Nérestan her brother, and promises to be baptised. Orosmane intercepts a letter arranging a secret meeting with Nérestan, believes her unfaithful, stabs her, and kills himself when he learns the truth.",
+  "why": "Voltaire's most successful tragedy, a story of jealousy inspired by Shakespeare's Othello.",
+  "details": "Voltaire had discovered Shakespeare in England and brought something of his passion to the French stage, while keeping the alexandrine and the rules. The play was a triumph in 1732 and was translated across Europe; Bellini's opera Zaira (1829) is based on it. Voltaire wrote it in a few weeks; the title role was created by the actress Jeanne Gaussin.",
+  "characters": [
+   {
+    "id": "zaire",
+    "name": "Zaïre",
+    "role": "heroine",
+    "text": "A captive torn between her love and her Christian family."
+   },
+   {
+    "id": "orosmane",
+    "name": "Orosmane",
+    "role": "sultan",
+    "text": "The generous, jealous sultan of Jerusalem."
+   },
+   {
+    "id": "lusignan",
+    "name": "Lusignan",
+    "role": "father",
+    "text": "An old crusader prince, Zaïre's father."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "opera",
+    "composer": "bellini",
+    "title": "Zaira"
+   }
+  ],
+  "themes": [
+   "jealousy",
+   "religion",
+   "love"
+  ],
+  "wiki": "Zaïre"
+ },
+ {
+  "id": "voltaire--semiramis",
+  "author": "voltaire",
+  "title": "Semiramis",
+  "original": "Sémiramis",
+  "language": "French",
+  "year": "1748",
+  "published": {
+   "place": "Paris",
+   "at": [
+    2.3522,
+    48.8566
+   ]
+  },
+  "genre": "tragedy",
+  "forms": [
+   "verse",
+   "alexandrine",
+   "five-acts"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "enlightenment"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Babylon",
+   "at": [
+    44.4209,
+    32.5364
+   ],
+   "country": "IRQ",
+   "text": "The palace and tomb of King Ninus in legendary Babylon."
+  },
+  "plot": "Queen Sémiramis of Babylon, who with her lover Assur murdered her husband Ninus years before, is haunted by remorse and by the ghost of the king. She falls in love with the young warrior Arsace, who turns out to be her own son Ninias, believed dead. The ghost demands vengeance; in the darkness of Ninus's tomb Arsace strikes at Assur and kills his mother instead.",
+  "why": "Voltaire's attempt to bring a Shakespearean ghost onto the French stage; it became the source of Rossini's Semiramide.",
+  "details": "The ghost scene was hampered at the premiere by spectators sitting on the stage, a custom Voltaire campaigned against and which ended in 1759. Rossini's Semiramide (Venice, 1823) follows the play closely. It opened at the Comédie-Française in August 1748, and Voltaire published it with a dissertation on ancient and modern tragedy.",
+  "characters": [
+   {
+    "id": "semiramis",
+    "name": "Sémiramis",
+    "role": "queen",
+    "text": "The guilty, magnificent queen of Babylon."
+   },
+   {
+    "id": "arsace",
+    "name": "Arsace (Ninias)",
+    "role": "hero",
+    "text": "The young warrior who is her lost son."
+   },
+   {
+    "id": "assur",
+    "name": "Assur",
+    "role": "villain",
+    "text": "Her accomplice in the murder of Ninus."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "opera",
+    "composer": "rossini",
+    "title": "Semiramide"
+   }
+  ],
+  "themes": [
+   "guilt",
+   "revenge",
+   "fate"
+  ],
+  "wiki": "Sémiramis (play)"
+ },
+ {
+  "id": "voltaire--tancred",
+  "author": "voltaire",
+  "title": "Tancred",
+  "original": "Tancrède",
+  "language": "French",
+  "year": "1760",
+  "published": {
+   "place": "Paris",
+   "at": [
+    2.3522,
+    48.8566
+   ]
+  },
+  "genre": "tragedy",
+  "forms": [
+   "verse",
+   "alexandrine",
+   "five-acts"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "enlightenment"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Syracuse, Sicily",
+   "at": [
+    15.2866,
+    37.0755
+   ],
+   "country": "ITA",
+   "from": "1005",
+   "to": "1005",
+   "text": "Syracuse in 1005, a Christian city threatened by Saracens and torn by feuds."
+  },
+  "plot": "In Syracuse, Aménaïde loves the exiled knight Tancrède, but her father Argire promises her to the powerful Orbassan. A letter she writes to Tancrède is intercepted and thought to be addressed to the Saracen enemy, and she is condemned to death. Tancrède returns in disguise, fights as her champion although he believes her guilty, defeats the Saracens and dies of his wounds, learning too late that she was faithful.",
+  "why": "A chivalric tragedy that inspired Rossini's first great opera seria, Tancredi (1813).",
+  "details": "Voltaire wrote it at Ferney and broke with tradition by using crossed rhymes instead of rhymed couplets of alexandrines. Rossini's Tancredi, composed at twenty for Venice, made him famous across Italy; for Ferrara he even tried Voltaire's tragic ending. It opened at the Comédie-Française in September 1760, with Mademoiselle Clairon as Aménaïde and Lekain as Tancrède, and was one of the last great successes of Voltaire's theatre.",
+  "characters": [
+   {
+    "id": "tancrede",
+    "name": "Tancrède",
+    "role": "hero",
+    "text": "An exiled knight who fights for the woman he thinks betrayed him."
+   },
+   {
+    "id": "amenaide",
+    "name": "Aménaïde",
+    "role": "heroine",
+    "text": "Falsely accused of treason."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "opera",
+    "composer": "rossini",
+    "title": "Tancredi"
+   }
+  ],
+  "themes": [
+   "honour",
+   "chivalry",
+   "misunderstanding"
+  ],
+  "wiki": "Tancrède"
+ },
+ {
+  "id": "voltaire--the-age-of-louis-xiv",
+  "author": "voltaire",
+  "title": "The Age of Louis XIV",
+  "original": "Le Siècle de Louis XIV",
+  "language": "French",
+  "year": "1751",
+  "published": {
+   "place": "Berlin",
+   "at": [
+    13.405,
+    52.52
+   ]
+  },
+  "genre": "history",
+  "forms": [
+   "prose"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "enlightenment"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Versailles",
+   "at": [
+    2.1204,
+    48.8049
+   ],
+   "country": "FRA",
+   "from": "1643",
+   "to": "1715",
+   "text": "France and Europe in the reign of Louis XIV, 1643-1715."
+  },
+  "plot": "A history of France under Louis XIV that treats not only wars and politics but the arts, sciences, commerce, religion and manners of a whole 'age', which Voltaire ranked with those of Pericles, Augustus and the Medici as the happiest in history.",
+  "why": "A founding work of modern cultural history, written to show the progress of the human mind rather than the deeds of kings alone.",
+  "details": "Voltaire worked on it for nearly twenty years and published it in Berlin while living at the court of Frederick the Great. Its chapters on the arts, on the Jansenist quarrels and on the Chinese rites controversy show his new idea of history as the history of civilisation.",
+  "themes": [
+   "history",
+   "civilisation",
+   "Louis XIV"
+  ],
+  "wiki": "The Age of Louis XIV"
+ },
+ {
+  "id": "voltaire--poem-on-the-lisbon-disaster",
+  "author": "voltaire",
+  "title": "Poem on the Lisbon Disaster",
+  "original": "Poème sur le désastre de Lisbonne",
+  "language": "French",
+  "year": "1756",
+  "published": {
+   "place": "Geneva",
+   "at": [
+    6.1432,
+    46.2044
+   ]
+  },
+  "genre": "long-poem",
+  "forms": [
+   "verse",
+   "alexandrine"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "enlightenment"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Lisbon",
+   "at": [
+    -9.1393,
+    38.7223
+   ],
+   "country": "PRT",
+   "from": "1755",
+   "to": "1755",
+   "text": "Lisbon after the earthquake, tsunami and fire of All Saints' Day, 1 November 1755."
+  },
+  "plot": "Voltaire challenges the optimists who say that 'all is well' to come and look at the ruins and the bodies of Lisbon, and asks why innocent children were crushed in their mothers' arms while Paris and London dance. He finds no answer in philosophy and ends with a fragile hope.",
+  "why": "The poem that turned a natural disaster into a crisis of Enlightenment optimism, and led to Rousseau's reply and to Candide.",
+  "details": "The earthquake killed tens of thousands and shocked all Europe. Voltaire's poem attacked the philosophy of Leibniz and Pope; Rousseau answered in his Letter on Providence (1756), arguing that men, who built tall houses crowded together, were to blame, and the quarrel helped to bring about Candide three years later.",
+  "firstLine": {
+   "original": "Ô malheureux mortels ! ô terre déplorable !",
+   "english": "O unhappy mortals! O pitiful earth!",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "Philosophes trompés qui criez : « Tout est bien », accourez, contemplez ces ruines affreuses,",
+   "english": "Deluded philosophers who cry 'All is well', come running, behold these dreadful ruins,",
+   "translator": "pack"
+  },
+  "themes": [
+   "evil",
+   "providence",
+   "disaster",
+   "optimism"
+  ],
+  "wiki": "Poème sur le désastre de Lisbonne"
+ },
+ {
+  "id": "montesquieu--persian-letters",
+  "author": "montesquieu",
+  "title": "Persian Letters",
+  "original": "Lettres persanes",
+  "language": "French",
+  "year": "1721",
+  "published": {
+   "place": "Amsterdam",
+   "at": [
+    4.9041,
+    52.3676
+   ]
+  },
+  "genre": "epistolary-novel",
+  "forms": [
+   "prose",
+   "epistolary",
+   "multiple-narrators",
+   "satire"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "enlightenment"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Paris",
+   "at": [
+    2.3522,
+    48.8566
+   ],
+   "country": "FRA",
+   "from": "1711",
+   "to": "1720",
+   "text": "Paris at the end of Louis XIV's reign and under the Regency, 1712-1720, seen by Persian visitors, and Usbek's harem in Isfahan."
+  },
+  "places": [
+   {
+    "name": "Isfahan",
+    "at": [
+     51.668,
+     32.6546
+    ],
+    "role": "Usbek's seraglio, where his wives rebel in his absence"
+   }
+  ],
+  "plot": "Two Persian noblemen, Usbek and Rica, travel from Isfahan to Paris and for nine years write letters home and to each other, describing with mock astonishment the king, the Pope, fashion, cafés, the Academy and the financial madness of the Regency. Meanwhile Usbek's harem in Isfahan, ruled by eunuchs on his orders from afar, falls into disorder, and the book ends with the rebellion and suicide of his favourite wife Roxane, who tells him she has always been free.",
+  "why": "A bestselling satire that looked at France through foreign eyes, created a model for social criticism and opened the age of the Enlightenment.",
+  "details": "Published anonymously in Amsterdam under a false imprint, it was an immediate success, with its mixture of exotic harem intrigue and satire. When Rica appears in a Paris café, everyone asks how one can possibly be Persian. The Persians' outsider view lets Montesquieu question absolutism, religion and customs, and the harem story becomes a parable of despotism and its collapse.",
+  "quote": {
+   "original": "J'ai pu vivre dans la servitude, mais j'ai toujours été libre : j'ai réformé tes lois sur celles de la nature, et mon esprit s'est toujours tenu dans l'indépendance.",
+   "english": "I may have lived in servitude, but I have always been free: I reformed your laws by those of nature, and my mind has always kept its independence.",
+   "translator": "pack",
+   "speaker": "roxane"
+  },
+  "characters": [
+   {
+    "id": "usbek",
+    "name": "Usbek",
+    "role": "traveller",
+    "text": "A Persian nobleman, enlightened in Paris and a tyrant at home."
+   },
+   {
+    "id": "rica",
+    "name": "Rica",
+    "role": "traveller",
+    "text": "His young, witty companion, the sharpest observer of Paris."
+   },
+   {
+    "id": "roxane",
+    "name": "Roxane",
+    "role": "wife",
+    "text": "Usbek's favourite wife, who deceives and defies him.",
+    "at": [
+     51.668,
+     32.6546
+    ]
+   },
+   {
+    "id": "chief-eunuch",
+    "name": "The Chief Black Eunuch",
+    "role": "guardian",
+    "text": "Keeper of the harem."
+   }
+  ],
+  "journey": [
+   {
+    "place": "Isfahan",
+    "at": [
+     51.668,
+     32.6546
+    ],
+    "text": "Usbek and Rica leave the Persian capital in 1711."
+   },
+   {
+    "place": "Qom",
+    "at": [
+     50.8764,
+     34.6416
+    ],
+    "text": "The first letter is written at the shrine city."
+   },
+   {
+    "place": "Erzurum",
+    "at": [
+     41.2769,
+     39.9043
+    ],
+    "text": "Through the Ottoman lands of eastern Anatolia."
+   },
+   {
+    "place": "Smyrna (Izmir)",
+    "at": [
+     27.1428,
+     38.4237
+    ],
+    "text": "They take ship for Europe."
+   },
+   {
+    "place": "Livorno",
+    "at": [
+     10.3103,
+     43.5485
+    ],
+    "text": "Their first sight of a Christian city."
+   },
+   {
+    "place": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "text": "They arrive in 1712 and stay for years."
+   }
+  ],
+  "themes": [
+   "despotism",
+   "otherness",
+   "freedom",
+   "satire"
+  ],
+  "wiki": "Persian Letters"
+ },
+ {
+  "id": "montesquieu--the-spirit-of-the-laws",
+  "author": "montesquieu",
+  "title": "The Spirit of the Laws",
+  "original": "De l'esprit des lois",
+  "language": "French",
+  "year": "1748",
+  "published": {
+   "place": "Geneva",
+   "at": [
+    6.1432,
+    46.2044
+   ]
+  },
+  "genre": "philosophy",
+  "forms": [
+   "prose"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "enlightenment"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Château de La Brède, near Bordeaux",
+   "at": [
+    -0.5372,
+    44.68
+   ],
+   "country": "FRA",
+   "from": "1728",
+   "to": "1748",
+   "approx": true,
+   "text": "Written over some twenty years at Montesquieu's castle of La Brède and in Paris; its subject is the laws of all peoples and ages."
+  },
+  "places": [
+   {
+    "name": "London",
+    "at": [
+     -0.1276,
+     51.5072
+    ],
+    "role": "Montesquieu observed the English constitution here in 1729-1731, the model for his separation of powers"
+   },
+   {
+    "name": "Geneva",
+    "at": [
+     6.1432,
+     46.2044
+    ],
+    "role": "Published here, anonymously, in 1748"
+   }
+  ],
+  "plot": "A vast comparative study of laws and governments across the world. Montesquieu distinguishes republics, monarchies and despotisms and the principle that moves each (virtue, honour, fear), studies the influence of climate, soil, religion and commerce on laws, and, drawing on the English constitution, argues that liberty needs the separation of legislative, executive and judicial powers so that power checks power.",
+  "why": "One of the founding books of political science, whose theory of the separation of powers shaped the Constitution of the United States.",
+  "details": "It was put on the Catholic Index in 1751 but read everywhere: Catherine the Great borrowed from it for her instructions for a new law code, and the authors of the Federalist Papers cited 'the celebrated Montesquieu'. Its theory of climate, which links hot countries to despotism, has been much criticised.",
+  "quote": {
+   "original": "Pour qu'on ne puisse abuser du pouvoir, il faut que, par la disposition des choses, le pouvoir arrête le pouvoir.",
+   "english": "So that power cannot be abused, things must be so arranged that power checks power.",
+   "translator": "pack"
+  },
+  "themes": [
+   "law",
+   "liberty",
+   "separation of powers",
+   "climate"
+  ],
+  "wiki": "The Spirit of the Laws"
+ },
+ {
+  "id": "montesquieu--considerations-on-the-romans",
+  "author": "montesquieu",
+  "title": "Considerations on the Causes of the Greatness of the Romans and their Decline",
+  "original": "Considérations sur les causes de la grandeur des Romains et de leur décadence",
+  "language": "French",
+  "year": "1734",
+  "published": {
+   "place": "Amsterdam",
+   "at": [
+    4.9041,
+    52.3676
+   ]
+  },
+  "genre": "history",
+  "forms": [
+   "prose"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "enlightenment"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Rome",
+   "at": [
+    12.4964,
+    41.9028
+   ],
+   "country": "ITA",
+   "from": "-0753",
+   "to": "1453",
+   "approx": true,
+   "text": "Rome from its foundation to the fall of Constantinople."
+  },
+  "plot": "An essay that explains the rise and fall of Rome by general causes, its institutions, its civic virtue and constant wars, and then the corruption, civil wars and despotism brought by the size of its empire, rather than by chance or providence.",
+  "why": "A forerunner of philosophical history and of Gibbon's Decline and Fall.",
+  "details": "Written after Montesquieu's travels in Italy, it was a first sketch of the method of The Spirit of the Laws: to find the causes that shape the destinies of peoples. Montesquieu argues that the very conquests that made Rome great destroyed its republic, because an immense empire could not be governed by the institutions of a city.",
+  "themes": [
+   "Rome",
+   "decline",
+   "history",
+   "causes"
+  ],
+  "wiki": "Considerations on the Causes of the Greatness of the Romans and their Decline"
+ },
+ {
+  "id": "rousseau--discourse-on-the-arts-and-sciences",
+  "author": "rousseau",
+  "title": "Discourse on the Arts and Sciences",
+  "original": "Discours sur les sciences et les arts",
+  "language": "French",
+  "year": "1750",
+  "genre": "philosophy",
+  "forms": [
+   "prose"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "enlightenment"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "The road to Vincennes",
+   "at": [
+    2.435,
+    48.8428
+   ],
+   "country": "FRA",
+   "from": "1749",
+   "to": "1750",
+   "text": "The road from Paris to the castle of Vincennes in 1749, where Rousseau had his 'illumination', and the Academy of Dijon."
+  },
+  "places": [
+   {
+    "name": "Château de Vincennes",
+    "at": [
+     2.435,
+     48.8428
+    ],
+    "role": "Walking here to visit the imprisoned Diderot in 1749, Rousseau read the prize question and had his 'illumination'"
+   },
+   {
+    "name": "Dijon",
+    "at": [
+     5.0415,
+     47.322
+    ],
+    "role": "Its academy awarded him the prize in 1750"
+   }
+  ],
+  "plot": "Answering the Academy of Dijon's question whether the revival of the sciences and arts had helped to purify morals, Rousseau argued the opposite: that progress in learning and refinement had corrupted virtue, as in Athens, Rome and modern Europe, while simple, frugal Sparta stayed virtuous.",
+  "why": "The prize essay that made Rousseau famous overnight and announced his lifelong critique of civilisation.",
+  "details": "Rousseau later wrote that reading the question on the road to Vincennes made him see 'another universe' and become another man. The paradox, from a friend of the Encyclopedists, caused a storm of replies. Rousseau signed it 'a citizen of Geneva' and took as its epigraph a line of Ovid: 'Here I am the barbarian, because they do not understand me.'",
+  "themes": [
+   "civilisation",
+   "virtue",
+   "progress"
+  ],
+  "wiki": "Discourse on the Arts and Sciences"
+ },
+ {
+  "id": "rousseau--the-village-soothsayer",
+  "author": "rousseau",
+  "title": "The Village Soothsayer",
+  "original": "Le Devin du village",
+  "language": "French",
+  "year": "1752",
+  "published": {
+   "place": "Paris",
+   "at": [
+    2.3522,
+    48.8566
+   ]
+  },
+  "genre": "other",
+  "forms": [
+   "verse"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "enlightenment"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "A French village (premiered at Fontainebleau)",
+   "at": [
+    2.7016,
+    48.4047
+   ],
+   "country": "FRA",
+   "from": "1752",
+   "to": "1752",
+   "text": "An idealised French village; the opera was first performed before Louis XV at the château of Fontainebleau on 18 October 1752."
+  },
+  "places": [
+   {
+    "name": "Palais-Royal, Paris (Opéra)",
+    "at": [
+     2.3371,
+     48.8634
+    ],
+    "role": "Staged at the Paris Opéra in 1753, during the Querelle des Bouffons"
+   }
+  ],
+  "plot": "The shepherdess Colette fears that her lover Colin has abandoned her for the lady of the manor. The village soothsayer tells her to feign indifference and persuades Colin that she has a new suitor, and the lovers are reunited amid village songs and dances.",
+  "why": "Rousseau's one-act opera, words and music both his own, a court success that became a manifesto for simple, Italian-style melody.",
+  "details": "Rousseau, who earned his living copying music, wrote it in a few weeks. Louis XV was so charmed, Rousseau recalls in the Confessions, that he went about singing one of its airs all day, out of tune; Rousseau avoided the audience at which he would have been offered a pension. The opera was performed in Paris for decades, and a parody of it became the libretto of the twelve-year-old Mozart's Bastien und Bastienne.",
+  "characters": [
+   {
+    "id": "colette",
+    "name": "Colette",
+    "role": "shepherdess",
+    "text": "A village girl who fears she has lost her lover."
+   },
+   {
+    "id": "colin",
+    "name": "Colin",
+    "role": "shepherd",
+    "text": "Her lover, tempted by the lady of the manor."
+   },
+   {
+    "id": "devin",
+    "name": "The Soothsayer",
+    "role": "go-between",
+    "text": "A wise old man who reconciles them."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "opera",
+    "composer": "rousseau",
+    "title": "Le Devin du village"
+   },
+   {
+    "kind": "opera",
+    "composer": "mozart",
+    "title": "Bastien und Bastienne",
+    "catalog": "K. 50"
+   }
+  ],
+  "themes": [
+   "love",
+   "simplicity",
+   "music"
+  ],
+  "wiki": "Le devin du village"
+ },
+ {
+  "id": "rousseau--letter-on-french-music",
+  "author": "rousseau",
+  "title": "Letter on French Music",
+  "original": "Lettre sur la musique française",
+  "language": "French",
+  "year": "1753",
+  "published": {
+   "place": "Paris",
+   "at": [
+    2.3522,
+    48.8566
+   ]
+  },
+  "genre": "essays",
+  "forms": [
+   "prose"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "enlightenment"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Paris, the Opéra",
+   "at": [
+    2.3371,
+    48.8634
+   ],
+   "country": "FRA",
+   "from": "1752",
+   "to": "1754",
+   "text": "Paris during the Querelle des Bouffons of 1752-1754."
+  },
+  "plot": "In the quarrel set off by an Italian troupe's performances of Pergolesi's La serva padrona at the Paris Opéra, Rousseau argued that the French language was unsuited to music and that French opera, from Lully to Rameau, could never equal Italian melody.",
+  "why": "The most provocative text of the Querelle des Bouffons, the great quarrel between French and Italian music.",
+  "details": "Its conclusion, that the French have no music and cannot have any, or that if they ever do it will be so much the worse for them, caused an uproar, and Rousseau said that musicians of the Opéra plotted against him. The quarrel pitted the 'King's corner' of French music against the 'Queen's corner' of Italian music, with Rousseau, Diderot and Grimm on the Italian side.",
+  "themes": [
+   "music",
+   "language",
+   "opera"
+  ],
+  "wiki": "Querelle des Bouffons"
+ },
+ {
+  "id": "rousseau--discourse-on-inequality",
+  "author": "rousseau",
+  "title": "Discourse on Inequality",
+  "original": "Discours sur l'origine et les fondements de l'inégalité parmi les hommes",
+  "language": "French",
+  "year": "1755",
+  "published": {
+   "place": "Amsterdam",
+   "at": [
+    4.9041,
+    52.3676
+   ]
+  },
+  "genre": "philosophy",
+  "forms": [
+   "prose"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "enlightenment"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "The 'state of nature' (pinned to the forest of Saint-Germain)",
+   "at": [
+    2.07,
+    48.93
+   ],
+   "country": "FRA",
+   "text": "Rousseau imagines the first humans in a state of nature; he says he worked out the Discourse while walking in the forest of Saint-Germain in 1753, and the pack pins it there."
+  },
+  "places": [
+   {
+    "name": "Geneva",
+    "at": [
+     6.1432,
+     46.2044
+    ],
+    "role": "He dedicated the Discourse to the Republic of Geneva"
+   }
+  ],
+  "plot": "Answering another question of the Academy of Dijon, Rousseau imagines natural man as a solitary, healthy, peaceful animal moved by self-preservation and pity, and traces how the invention of property, then society and the state, created inequality, vanity, competition and servitude.",
+  "why": "One of the most influential works of social theory, a founding text of modern thinking about inequality and property.",
+  "details": "It did not win the prize, but its famous opening of the second part, on the first man who fenced off a piece of land and said 'this is mine', became a slogan for later revolutionaries and socialists. Voltaire thanked Rousseau for his 'book against the human race', joking that it made one want to walk on all fours.",
+  "quote": {
+   "original": "Le premier qui, ayant enclos un terrain, s'avisa de dire : Ceci est à moi, et trouva des gens assez simples pour le croire, fut le vrai fondateur de la société civile.",
+   "english": "The first man who, having fenced in a piece of land, thought of saying 'This is mine' and found people simple enough to believe him, was the true founder of civil society.",
+   "translator": "pack"
+  },
+  "themes": [
+   "inequality",
+   "property",
+   "nature",
+   "society"
+  ],
+  "wiki": "Discourse on Inequality"
+ },
+ {
+  "id": "rousseau--julie-or-the-new-heloise",
+  "author": "rousseau",
+  "title": "Julie, or the New Heloise",
+  "original": "Julie, ou la Nouvelle Héloïse",
+  "language": "French",
+  "year": "1761",
+  "published": {
+   "place": "Amsterdam",
+   "at": [
+    4.9041,
+    52.3676
+   ]
+  },
+  "genre": "epistolary-novel",
+  "forms": [
+   "prose",
+   "epistolary",
+   "multiple-narrators"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "enlightenment",
+   "sentimentalism"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Clarens, on Lake Geneva",
+   "at": [
+    6.8933,
+    46.4381
+   ],
+   "country": "CHE",
+   "text": "Vevey and Clarens on the shore of Lake Geneva at the foot of the Alps, in the Vaud of Rousseau's youth, with letters from the Valais and Paris."
+  },
+  "places": [
+   {
+    "name": "Vevey",
+    "at": [
+     6.8433,
+     46.4628
+    ],
+    "role": "Julie's home town, 'a little town at the foot of the Alps'"
+   },
+   {
+    "name": "Meillerie",
+    "at": [
+     6.7214,
+     46.4072
+    ],
+    "role": "On the rocks of the Savoy shore Saint-Preux carves Julie's name and years later revisits them with her"
+   },
+   {
+    "name": "Château de Chillon",
+    "at": [
+     6.9275,
+     46.4142
+    ],
+    "role": "Near the castle Julie plunges into the lake to save her child, the cause of her death"
+   },
+   {
+    "name": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "role": "Saint-Preux's letters satirise Parisian society"
+   }
+  ],
+  "plot": "Julie d'Étange, daughter of a baron of Vaud, and her tutor Saint-Preux fall passionately in love and become lovers; her father scorns his humble birth and marries her to the older, rational Monsieur de Wolmar. Years later Wolmar, who knows everything, invites Saint-Preux, back from a voyage around the world, to live with them at Clarens in a model household of virtue. Julie dies after saving her child from the lake, confessing in a last letter that she never stopped loving Saint-Preux.",
+  "why": "The bestselling novel of the century, which made Lake Geneva a place of pilgrimage and opened the age of romantic sensibility.",
+  "details": "The title recalls the medieval lovers Héloïse and Abelard. Readers wept over the letters, and booksellers were said to rent the volumes by the day and even by the hour. Its descriptions of the Alps and the lake taught Europe to love mountain landscapes, and in 1816 Byron and Shelley sailed round Lake Geneva with the book in hand, visiting Meillerie and Clarens.",
+  "firstLine": {
+   "original": "Il faut vous fuir, mademoiselle, je le sens bien :",
+   "english": "I must flee from you, mademoiselle, I feel it well:",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "julie",
+    "name": "Julie d'Étange",
+    "role": "heroine",
+    "text": "A passionate young woman who becomes a model wife and mother."
+   },
+   {
+    "id": "saint-preux",
+    "name": "Saint-Preux",
+    "role": "lover",
+    "text": "Her tutor, a sensitive young man of humble birth."
+   },
+   {
+    "id": "claire",
+    "name": "Claire d'Orbe",
+    "role": "cousin",
+    "text": "Julie's devoted cousin and confidante."
+   },
+   {
+    "id": "wolmar",
+    "name": "Monsieur de Wolmar",
+    "role": "husband",
+    "text": "Julie's wise, cold husband, an unbeliever."
+   },
+   {
+    "id": "lord-edward",
+    "name": "Lord Edward Bomston",
+    "role": "friend",
+    "text": "Saint-Preux's generous English friend."
+   }
+  ],
+  "themes": [
+   "passion and virtue",
+   "nature",
+   "the Alps",
+   "marriage"
+  ],
+  "wiki": "Julie, or the New Heloise"
+ },
+ {
+  "id": "rousseau--the-social-contract",
+  "author": "rousseau",
+  "title": "The Social Contract",
+  "original": "Du contrat social, ou Principes du droit politique",
+  "language": "French",
+  "year": "1762",
+  "published": {
+   "place": "Amsterdam",
+   "at": [
+    4.9041,
+    52.3676
+   ]
+  },
+  "genre": "philosophy",
+  "forms": [
+   "prose"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "enlightenment"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Geneva",
+   "at": [
+    6.1432,
+    46.2044
+   ],
+   "country": "CHE",
+   "text": "A treatise without a story, signed by 'a citizen of Geneva', the small republic that was Rousseau's political model; the pack pins it there."
+  },
+  "places": [
+   {
+    "name": "Amsterdam",
+    "at": [
+     4.9041,
+     52.3676
+    ],
+    "role": "Published by Marc-Michel Rey in April 1762"
+   },
+   {
+    "name": "Geneva",
+    "at": [
+     6.1432,
+     46.2044
+    ],
+    "role": "The city's council had the book burned in June 1762"
+   }
+  ],
+  "plot": "Rousseau asks how people can unite in society and still remain free, and answers with a contract by which each gives himself wholly to the community and obeys the 'general will', the sovereign people, which alone may make laws; governments are only its agents. He studies forms of government and ends with a civil religion.",
+  "why": "One of the most influential books of political philosophy, a bible of the French Revolution and of modern ideas of popular sovereignty.",
+  "details": "It was banned in France and burned in Geneva the same year as Emile. During the Revolution Robespierre and the Jacobins revered it, and Rousseau's remains were moved to the Panthéon in 1794. Its idea that the people as a whole are sovereign has been read both as the foundation of democracy and as a danger to individual liberty.",
+  "quote": {
+   "original": "L'homme est né libre, et partout il est dans les fers.",
+   "english": "Man is born free, and everywhere he is in chains.",
+   "translator": "pack"
+  },
+  "themes": [
+   "sovereignty",
+   "freedom",
+   "the general will",
+   "democracy"
+  ],
+  "wiki": "The Social Contract"
+ },
+ {
+  "id": "rousseau--emile",
+  "author": "rousseau",
+  "title": "Emile, or On Education",
+  "original": "Émile, ou De l'éducation",
+  "language": "French",
+  "year": "1762",
+  "genre": "philosophy",
+  "forms": [
+   "prose"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "enlightenment"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "The countryside (pinned to Montmorency)",
+   "at": [
+    2.3219,
+    48.9883
+   ],
+   "country": "FRA",
+   "text": "An imaginary education in the French countryside; Rousseau wrote the book at Montmorency, where the pack pins it."
+  },
+  "places": [
+   {
+    "name": "Turin",
+    "at": [
+     7.6869,
+     45.0703
+    ],
+    "role": "In the 'Profession of Faith of the Savoyard Vicar', a priest explains natural religion on a hill above the Po at dawn"
+   },
+   {
+    "name": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "role": "The Parlement condemned the book in June 1762 and ordered Rousseau's arrest"
+   }
+  ],
+  "plot": "A treatise in the form of a novel follows the imaginary pupil Emile from birth to marriage, educated by his tutor in the country according to nature: freedom of movement, learning by experience, no books before twelve except Robinson Crusoe, a manual trade, and religion only in adolescence. The last book describes Sophie, the wife meant for him.",
+  "why": "The book that founded modern child-centred education, and caused Rousseau's flight from France.",
+  "details": "The 'Profession of Faith of the Savoyard Vicar' in Book IV, with its religion of conscience without revelation, outraged both Catholics and Protestants, and the book was burned in Paris and Geneva. Its ideas shaped Pestalozzi, Froebel and modern pedagogy, while its view of women's education, in Book V, was attacked by Mary Wollstonecraft.",
+  "firstLine": {
+   "original": "Tout est bien sortant des mains de l'Auteur des choses, tout dégénère entre les mains de l'homme.",
+   "english": "Everything is good as it leaves the hands of the Author of things; everything degenerates in the hands of man.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "emile",
+    "name": "Emile",
+    "role": "pupil",
+    "text": "The imaginary child raised according to nature."
+   },
+   {
+    "id": "tutor",
+    "name": "The tutor",
+    "role": "narrator",
+    "text": "Jean-Jacques, his guide."
+   },
+   {
+    "id": "sophie",
+    "name": "Sophie",
+    "role": "future wife",
+    "text": "The young woman educated to be Emile's companion."
+   }
+  ],
+  "themes": [
+   "education",
+   "nature",
+   "religion",
+   "childhood"
+  ],
+  "wiki": "Emile, or On Education"
+ },
+ {
+  "id": "rousseau--confessions",
+  "author": "rousseau",
+  "title": "Confessions",
+  "original": "Les Confessions",
+  "language": "French",
+  "year": "1782",
+  "yearEnd": "1789",
+  "published": {
+   "place": "Geneva",
+   "at": [
+    6.1432,
+    46.2044
+   ]
+  },
+  "genre": "autobiography",
+  "forms": [
+   "prose",
+   "first-person"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "enlightenment"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Geneva",
+   "at": [
+    6.1432,
+    46.2044
+   ],
+   "country": "CHE",
+   "from": "1712",
+   "to": "1765",
+   "text": "Rousseau's life from his birth in Geneva in 1712 to 1765, from Savoy and Turin to Venice, Paris and Switzerland."
+  },
+  "places": [
+   {
+    "name": "Annecy",
+    "at": [
+     6.1294,
+     45.8992
+    ],
+    "role": "He meets Madame de Warens here on Palm Sunday 1728"
+   },
+   {
+    "name": "Les Charmettes, Chambéry",
+    "at": [
+     5.9306,
+     45.5547
+    ],
+    "role": "The country house where he lived his happiest years with Madame de Warens"
+   },
+   {
+    "name": "Venice",
+    "at": [
+     12.3155,
+     45.4408
+    ],
+    "role": "He serves as secretary to the French ambassador in 1743-1744"
+   }
+  ],
+  "plot": "Rousseau tells his life from his birth in Geneva, where his mother died soon after bearing him, to 1765: the spanking by Mademoiselle Lambercier, his flight from Geneva at sixteen, his conversion at Turin and the ribbon he stole and blamed on a servant girl, his years with Madame de Warens at Annecy and Les Charmettes, his life in Paris, the children he left at the foundling hospital, his quarrels with the philosophes and the persecutions that drove him from place to place.",
+  "why": "The founding work of modern autobiography, a self-portrait that tells the shameful as well as the glorious.",
+  "details": "Written between 1765 and 1770, partly in England, the Confessions were published after Rousseau's death, the first part in 1782 and the second in 1789. Rousseau wanted to show a man 'in all the truth of nature' and imagined appearing with his book before the Last Judgement. His frankness about sex, humiliation and guilt, and his belief that childhood shapes the man, influenced all later autobiography.",
+  "firstLine": {
+   "original": "Je forme une entreprise qui n'eut jamais d'exemple et dont l'exécution n'aura point d'imitateur.",
+   "english": "I am undertaking a work which has no precedent and which will have no imitator.",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "Je veux montrer à mes semblables un homme dans toute la vérité de la nature ; et cet homme, ce sera moi.",
+   "english": "I want to show my fellow men a man in all the truth of nature; and that man will be myself.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "jean-jacques",
+    "name": "Jean-Jacques Rousseau",
+    "role": "narrator",
+    "text": "The author, telling his own life with total frankness."
+   },
+   {
+    "id": "madame-de-warens",
+    "name": "Madame de Warens",
+    "role": "protector",
+    "text": "A Swiss convert in Savoy who becomes his 'Maman' and lover.",
+    "at": [
+     6.1294,
+     45.8992
+    ]
+   },
+   {
+    "id": "therese-levasseur",
+    "name": "Thérèse Levasseur",
+    "role": "companion",
+    "text": "A laundress, his lifelong companion and later wife."
+   }
+  ],
+  "journey": [
+   {
+    "place": "Geneva",
+    "at": [
+     6.1432,
+     46.2044
+    ],
+    "text": "Born in 1712; his mother dies days later. At sixteen he finds the city gates shut and leaves."
+   },
+   {
+    "place": "Bossey",
+    "at": [
+     6.169,
+     46.168
+    ],
+    "text": "Childhood with Pastor Lambercier and his sister."
+   },
+   {
+    "place": "Annecy",
+    "at": [
+     6.1294,
+     45.8992
+    ],
+    "text": "He meets Madame de Warens, his protector and later lover."
+   },
+   {
+    "place": "Turin",
+    "at": [
+     7.6869,
+     45.0703
+    ],
+    "text": "He converts to Catholicism, steals a ribbon and lets a servant girl be blamed."
+   },
+   {
+    "place": "Les Charmettes, Chambéry",
+    "at": [
+     5.9306,
+     45.5547
+    ],
+    "text": "Happy years of reading and music with Madame de Warens."
+   },
+   {
+    "place": "Venice",
+    "at": [
+     12.3155,
+     45.4408
+    ],
+    "text": "Secretary to the French ambassador, and passionate about Italian music."
+   },
+   {
+    "place": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "text": "Musician, copyist, Encyclopedist; he leaves his children at the foundling hospital."
+   },
+   {
+    "place": "Montmorency",
+    "at": [
+     2.3219,
+     48.9883
+    ],
+    "text": "The Hermitage and Mont-Louis, where he writes his great works."
+   },
+   {
+    "place": "Môtiers",
+    "at": [
+     6.6111,
+     46.9119
+    ],
+    "text": "Exile in Prussian Neuchâtel after the condemnation of Emile."
+   },
+   {
+    "place": "Île Saint-Pierre",
+    "at": [
+     7.1767,
+     47.0808
+    ],
+    "text": "Weeks of happiness on the island in Lake Biel before a new expulsion."
+   }
+  ],
+  "themes": [
+   "self",
+   "sincerity",
+   "childhood",
+   "persecution"
+  ],
+  "wiki": "Confessions (Rousseau)"
+ },
+ {
+  "id": "rousseau--reveries-of-the-solitary-walker",
+  "author": "rousseau",
+  "title": "Reveries of the Solitary Walker",
+  "original": "Les Rêveries du promeneur solitaire",
+  "language": "French",
+  "year": "1782",
+  "published": {
+   "place": "Geneva",
+   "at": [
+    6.1432,
+    46.2044
+   ]
+  },
+  "genre": "autobiography",
+  "forms": [
+   "prose",
+   "first-person"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "enlightenment"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Paris and its outskirts",
+   "at": [
+    2.3522,
+    48.8566
+   ],
+   "country": "FRA",
+   "from": "1776",
+   "to": "1778",
+   "text": "Rousseau's walks around Paris in 1776-1778, and memories of the Île Saint-Pierre in Lake Biel in 1765."
+  },
+  "places": [
+   {
+    "name": "Île Saint-Pierre, Lake Biel",
+    "at": [
+     7.1767,
+     47.0808
+    ],
+    "role": "Fifth Walk: lying in a drifting boat, he felt the pure 'sentiment of existence'"
+   },
+   {
+    "name": "Ménilmontant",
+    "at": [
+     2.39,
+     48.87
+    ],
+    "role": "Second Walk: on 24 October 1776 he is knocked down by a Great Dane and loses consciousness"
+   },
+   {
+    "name": "Ermenonville",
+    "at": [
+     2.6956,
+     49.1272
+    ],
+    "role": "He died here in July 1778, leaving the tenth walk unfinished"
+   }
+  ],
+  "plot": "Ten meditations written in Rousseau's last two years, on memory, lying, solitude, botany and happiness, by a man who believes the whole world has conspired against him. In the most famous, the Fifth Walk, he recalls the weeks of 1765 on the Île Saint-Pierre, drifting in a boat and listening to the waves, when he was happy simply to exist.",
+  "why": "Rousseau's most serene book, a source of the Romantic love of nature and of the prose poem.",
+  "details": "The manuscript was found after his death and published in 1782 with the first part of the Confessions. Its fragmentary form and lyrical prose influenced Chateaubriand and the French Romantics, and its idea of reverie, a mind drifting with the movement of nature, became a key Romantic experience.",
+  "firstLine": {
+   "original": "Me voici donc seul sur la terre, n'ayant plus de frère, de prochain, d'ami, de société que moi-même.",
+   "english": "So here I am alone on earth, with no brother, neighbour, friend or company but myself.",
+   "translator": "pack"
+  },
+  "themes": [
+   "solitude",
+   "nature",
+   "happiness",
+   "memory"
+  ],
+  "wiki": "Reveries of the Solitary Walker"
+ }
+]

@@ -168,7 +168,7 @@ export function checkPack(raw: unknown, ctx: CheckContext = {}): Checked {
   const places = list('places', MAX.places);
   places.forEach((x, i) => {
     text(x.name, `places[${i}].name`); lonLat(x.at, `places[${i}].at`); world(x.world, `places[${i}].world`);
-    num(x.zoom, `places[${i}].zoom`, 0.5, 40); if (x.text != null) text(x.text, `places[${i}].text`); mediaRef(x.img, `places[${i}].img`, 'img');
+    num(x.zoom, `places[${i}].zoom`, 0.5, 400); if (x.text != null) text(x.text, `places[${i}].text`); mediaRef(x.img, `places[${i}].img`, 'img');
   });
   const placeIds = ids(places);
   const place = (x: unknown, path: string) => { if (x != null && (typeof x !== 'string' || !placeIds.has(x))) err(path, `No place "${String(x)}" in "places".`); };
@@ -247,7 +247,7 @@ export function checkPack(raw: unknown, ctx: CheckContext = {}): Checked {
     if (!isObj(v)) { err(path, 'A view is an object.'); return; }
     world(v.world, `${path}.world`);
     if (v.at != null) lonLat(v.at, `${path}.at`);
-    num(v.zoom, `${path}.zoom`, 0.5, 40); place(v.place, `${path}.place`);
+    num(v.zoom, `${path}.zoom`, 0.5, 400); place(v.place, `${path}.place`);
     if (v.map != null && v.map !== 'photo' && v.map !== 'elev') err(`${path}.map`, '"photo" or "elev".');
     if (v.filters != null && (!Array.isArray(v.filters) || v.filters.some((f) => typeof f !== 'string'))) err(`${path}.filters`, 'A list of filter ids.');
     v.highlight?.forEach((c, k) => country(c, `${path}.highlight[${k}]`));
@@ -342,7 +342,23 @@ export function checkPack(raw: unknown, ctx: CheckContext = {}): Checked {
         const said = [l.answer, ...l.wrong].filter(isObj).map((c) => JSON.stringify(c.text));
         if (new Set(said).size < said.length) err(`${path}.wrong`, 'Each sound needs its own words: two sounds have the same.');
       }
-    } else err(`${path}.type`, `Unknown question type "${String(type)}" (choice, truefalse, tap, year, order or listen).`);
+    } else if (type === 'clues') {
+      const c = q as { clues?: unknown; answer?: unknown; wrong?: unknown; route?: unknown; world?: unknown };
+      text(c.answer, `${path}.answer`); textList(c.wrong, `${path}.wrong`, 1, 5);
+      if (c.route != null && typeof c.route !== 'boolean') err(`${path}.route`, 'true or false.');
+      world(c.world, `${path}.world`);
+      if (!Array.isArray(c.clues) || c.clues.length < 2 || c.clues.length > 10) err(`${path}.clues`, '2 to 10 clues, shown one at a time.');
+      else c.clues.forEach((k, i) => {
+        const kp = `${path}.clues[${i}]`;
+        if (!isObj(k)) { err(kp, 'A clue: {"text": …, "at": [lon, lat]}.'); return; }
+        if (k.text == null && k.at == null && k.place == null && k.img == null && k.audio == null) err(kp, 'A clue needs "text", "at", "place", "img" or "audio".');
+        if (k.text != null) text(k.text, `${kp}.text`);
+        if (k.label != null) text(k.label, `${kp}.label`);
+        if (k.at != null) lonLat(k.at, `${kp}.at`);
+        place(k.place, `${kp}.place`);
+        mediaRef(k.img, `${kp}.img`, 'img'); mediaRef(k.audio, `${kp}.audio`, 'audio');
+      });
+    } else err(`${path}.type`, `Unknown question type "${String(type)}" (choice, truefalse, tap, year, order, listen or clues).`);
   };
   const playlist = (m: unknown, path: string) => { if (m == null) return; if (Array.isArray(m)) m.forEach((x, k) => mediaRef(x, `${path}[${k}]`, 'audio')); else mediaRef(m, path, 'audio'); };
   /** Music and a group (v0.59.0), on quizzes, dailies, fills and decks (tours and stories: a group). */
@@ -468,7 +484,8 @@ export function checkPack(raw: unknown, ctx: CheckContext = {}): Checked {
     text(s.name, `${at}.name`); if (s.summary != null) text(s.summary, `${at}.summary`);
     extras(s, at, false);
     date(s.start, `${at}.start`, true); date(s.end, `${at}.end`, true);
-    if (s.at != null) lonLat(s.at, `${at}.at`); num(s.zoom, `${at}.zoom`, 0.5, 40); world(s.world, `${at}.world`);
+    if (s.at != null) lonLat(s.at, `${at}.at`); num(s.zoom, `${at}.zoom`, 0.5, 400); world(s.world, `${at}.world`);
+    if (s.trail != null && typeof s.trail !== 'boolean') err(`${at}.trail`, 'true or false.');
     const sides = Array.isArray(s.sides) ? s.sides.filter(isObj) : [];
     if (s.sides != null && !Array.isArray(s.sides)) err(`${at}.sides`, 'A list of sides.');
     const sideIds = new Set<string>();
@@ -483,7 +500,7 @@ export function checkPack(raw: unknown, ctx: CheckContext = {}): Checked {
       const y = yearOf(st.date as string);
       if (y != null) { if (y < last) warn(`${sp}.date`, 'Earlier than the step before.'); last = y; }
       text(st.title, `${sp}.title`); text(st.text, `${sp}.text`); if (st.details != null) text(st.details, `${sp}.details`);
-      if (st.at != null) lonLat(st.at, `${sp}.at`); num(st.zoom, `${sp}.zoom`, 0.5, 40); place(st.place, `${sp}.place`); world(st.world, `${sp}.world`);
+      if (st.at != null) lonLat(st.at, `${sp}.at`); num(st.zoom, `${sp}.zoom`, 0.5, 400); place(st.place, `${sp}.place`); world(st.world, `${sp}.world`);
       if (st.areas != null) {
         if (!isObj(st.areas)) err(`${sp}.areas`, 'An object: {"<side id>": area}.');
         else for (const [side, a] of Object.entries(st.areas)) {

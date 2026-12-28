@@ -1,0 +1,1784 @@
+[
+ {
+  "id": "lesson-camera",
+  "name": "The camera's eye",
+  "icon": "🎥",
+  "group": "craft",
+  "level": 1,
+  "desc": "How far, how high, how steady: what the camera does to us before anyone speaks a word.",
+  "pages": [
+   {
+    "title": "Far away",
+    "text": "David Lean's camera waits at a desert well. A black speck trembles on the horizon and slowly becomes a man on a camel. An extreme long shot makes people tiny and lets the place do the talking. Nobody needs to say how large the desert is.",
+    "place": "Wadi Rum, Jordan",
+    "at": [
+     35.4167,
+     29.5833
+    ],
+    "film": "lawrence-of-arabia-1962"
+   },
+   {
+    "title": "As near as a tear",
+    "text": "Carl Theodor Dreyer filmed the trial of Joan of Arc almost entirely in close-ups, without make-up. A face that fills the screen shows thoughts, not only looks. Theatre could never do this, because the last row sees only a small figure.",
+    "place": "Boulogne-Billancourt, near Paris",
+    "at": [
+     2.24,
+     48.835
+    ],
+    "film": "the-passion-of-joan-of-arc-1928"
+   },
+   {
+    "title": "Looking up, looking down",
+    "text": "Orson Welles put his camera near the floor, so that his newspaper king towered under the ceiling. Seen from above, the same person looks small and alone. The angle passes judgement on someone before the story does.",
+    "place": "San Simeon, California",
+    "at": [
+     -121.168,
+     35.685
+    ],
+    "film": "citizen-kane-1941"
+   },
+   {
+    "title": "The crooked frame",
+    "text": "In ruined Vienna in 1949 Carol Reed tilted the camera again and again. Streets lean, doorways slide, and we feel what the visitor from America feels: nothing here is straight. This is called a Dutch angle, although it comes from German films, Deutsch having turned into Dutch.",
+    "place": "Vienna",
+    "at": [
+     16.3725,
+     48.213
+    ],
+    "film": "the-third-man-1949"
+   },
+   {
+    "title": "Someone else's eyes",
+    "text": "A photographer with a broken leg looks out of the window, and we look with him. Hitchcock shows the man, then what he sees, then his face again. In this way a point-of-view shot makes us share his curiosity, and his guilt. The whole courtyard was built in a Hollywood studio.",
+    "place": "Greenwich Village, New York",
+    "at": [
+     -74.006,
+     40.7336
+    ],
+    "film": "rear-window-1954"
+   },
+   {
+    "title": "Turning and travelling",
+    "text": "A pan turns the camera on its spot, like a head. In a tracking shot the whole camera moves, on rails, wheels or legs, and the world opens up. At the cemetery in Leone's western both are combined as a man runs faster and faster among thousands of graves.",
+    "place": "Sad Hill Cemetery, Burgos",
+    "at": [
+     -3.4083,
+     41.9906
+    ],
+    "film": "the-good-the-bad-and-the-ugly-1966"
+   },
+   {
+    "title": "Floating",
+    "text": "In the 1970s the American Garrett Brown built a harness with a sprung arm that swallowed the shake of footsteps. With this Steadicam he followed a boxer up the museum steps in Philadelphia. No rails, no crane: since then the camera can walk with anyone, anywhere.",
+    "place": "Philadelphia",
+    "at": [
+     -75.181,
+     39.9656
+    ],
+    "film": "rocky-1976"
+   },
+   {
+    "title": "The staircase that falls away",
+    "text": "How can a camera show fear of heights? In Vertigo it moves one way while the lens zooms the other. The steps keep their place, and the depth stretches like rubber. The trick, the dolly zoom, has been used for moments of shock ever since.",
+    "place": "San Juan Bautista, California",
+    "at": [
+     -121.5359,
+     36.8451
+    ],
+    "film": "vertigo-1958"
+   },
+   {
+    "title": "Without a cut",
+    "text": "On 23 December 2001 a cameraman carried a digital camera through more than thirty rooms of the Winter Palace, past some two thousand people in costume. The take lasted about 90 minutes and is the entire film. The first attempts broke off after a few minutes; the last one had to work, because the winter light was going.",
+    "place": "Winter Palace, Saint Petersburg",
+    "at": [
+     30.313,
+     59.94
+    ],
+    "film": "russian-ark-2002"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "choice",
+    "q": "Which shot shows people very small in a large landscape?",
+    "answer": "Extreme long shot",
+    "wrong": [
+     "Close-up",
+     "Two-shot",
+     "Insert shot"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "What does a pan do?",
+    "answer": "The camera turns sideways while staying on its spot",
+    "wrong": [
+     "The camera travels along on rails",
+     "The lens makes the picture larger",
+     "The camera rises on a crane"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "Which film tells Joan of Arc's trial almost entirely in close-ups?",
+    "answer": "The Passion of Joan of Arc",
+    "wrong": [
+     "Citizen Kane",
+     "The Third Man",
+     "Russian Ark"
+    ],
+    "note": "Carl Theodor Dreyer shot it in France in 1927."
+   },
+   {
+    "type": "choice",
+    "q": "What is a Dutch angle?",
+    "answer": "A shot with the camera tilted to one side",
+    "wrong": [
+     "A shot from directly above",
+     "A shot from a moving train",
+     "A shot through a doorway"
+    ],
+    "note": "Dutch here comes from Deutsch, German."
+   },
+   {
+    "type": "choice",
+    "q": "Who invented the Steadicam?",
+    "answer": "Garrett Brown",
+    "wrong": [
+     "Gregg Toland",
+     "Saul Bass",
+     "Ben Burtt"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "How is the dolly zoom of Vertigo made?",
+    "answer": "The camera moves one way while the lens zooms the other",
+    "wrong": [
+     "The set is turned upside down",
+     "The film is run backwards",
+     "Two films are laid over each other"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "A low camera looking up usually makes a person seem...",
+    "answer": "powerful",
+    "wrong": [
+     "tiny",
+     "asleep",
+     "invisible"
+    ]
+   },
+   {
+    "type": "truefalse",
+    "q": "Rear Window was filmed in a real courtyard in Greenwich Village.",
+    "answer": false,
+    "note": "The courtyard with its flats was one huge set at Paramount in Hollywood."
+   },
+   {
+    "type": "choice",
+    "q": "How many takes make up the finished film Russian Ark?",
+    "answer": "One",
+    "wrong": [
+     "Three",
+     "Ten",
+     "About a hundred"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "In a point-of-view shot we see...",
+    "answer": "what a character sees",
+    "wrong": [
+     "the director at work",
+     "the whole crew",
+     "the same place years later"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-editing",
+  "name": "The art of the cut",
+  "icon": "✂️",
+  "group": "craft",
+  "level": 1,
+  "desc": "Two pictures side by side say something that neither says alone.",
+  "pages": [
+   {
+    "title": "The face that did not act",
+    "text": "Around 1920 the Soviet teacher Lev Kuleshov is said to have joined one blank face to a bowl of soup, a coffin and a woman. The audience praised the actor for looking hungry, sad and full of longing. The shot was always the same. Meaning appears between the pictures.",
+    "place": "VGIK film school, Moscow",
+    "at": [
+     37.637,
+     55.833
+    ]
+   },
+   {
+    "title": "The steps of Odesa",
+    "text": "Boots, a mother, a pram, broken glasses: Sergei Eisenstein built the massacre on the steps out of more than a hundred short pieces. Time stretches, because we see the terror from every side. No single shot contains the whole horror; the cutting creates it.",
+    "place": "Potemkin Stairs, Odesa",
+    "at": [
+     30.7419,
+     46.4892
+    ],
+    "film": "battleship-potemkin-1925"
+   },
+   {
+    "title": "The rescue",
+    "text": "D. W. Griffith cut from the victim to the rescuer and back, faster each time. Cross-cutting tells us that two things happen at once, and lets us tremble. In Intolerance he did it with four centuries.",
+    "place": "Hollywood",
+    "at": [
+     -118.287,
+     34.098
+    ],
+    "film": "intolerance-1916"
+   },
+   {
+    "title": "The invisible art",
+    "text": "Hollywood wanted cuts that nobody notices. The camera stays on one side of the actors, looks answer looks, and a gesture begun in one shot ends in the next. Watch any talk in Rick's café: you always know who sits where, and you never ask why.",
+    "place": "Burbank, California",
+    "at": [
+     -118.34,
+     34.148
+    ],
+    "film": "casablanca-1942"
+   },
+   {
+    "title": "The jump",
+    "text": "Jean-Luc Godard's first film was too long. Instead of dropping scenes he cut pieces out of the middle of shots, so that a girl's head hops against the streets of Paris. Teachers called it a mistake. Young directors everywhere called it freedom.",
+    "place": "Champs-Élysées, Paris",
+    "at": [
+     2.304,
+     48.87
+    ],
+    "film": "breathless-1960"
+   },
+   {
+    "title": "Three million years in one cut",
+    "text": "An ape throws a bone into the air; a spacecraft floats in its place. A match cut joins two things by their shape and says: this was a tool, and so is that. It may be the longest jump in time that a cut has ever made.",
+    "place": "Borehamwood, England",
+    "at": [
+     -0.271,
+     51.657
+    ],
+    "film": "2001-a-space-odyssey-1968"
+   },
+   {
+    "title": "Baptism and murder",
+    "text": "A godfather promises in church to renounce the devil while his men kill his rivals all over the city. The organ plays over both. Cutting them together makes a judgement that no character speaks aloud.",
+    "place": "Old St. Patrick's, New York",
+    "at": [
+     -73.995,
+     40.7235
+    ],
+    "film": "the-godfather-1972"
+   },
+   {
+    "title": "A marriage in four minutes",
+    "text": "A montage sequence squeezes years into moments: ties, savings jars, a hospital corridor. The opening of Up tells a whole marriage without a word before the house flies off to Venezuela. Film can be faster than any novel.",
+    "place": "Canaima, Venezuela",
+    "at": [
+     -62.535,
+     5.97
+    ],
+    "film": "up-2009"
+   },
+   {
+    "title": "Hidden joins",
+    "text": "Some films hide their cuts instead. In 1917 darkness, doorways and passing walls cover the places where one long shot ends and the next begins. The effect is simple: like the two soldiers, we cannot escape for a second.",
+    "place": "Salisbury Plain",
+    "at": [
+     -1.88,
+     51.22
+    ],
+    "film": "1917-2019"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "choice",
+    "q": "What does the Kuleshov effect show?",
+    "answer": "Viewers read feeling into a face from the shot beside it",
+    "wrong": [
+     "Fast cuts always make people laugh",
+     "Actors need no direction",
+     "Colour changes how loud a sound seems"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "Which film contains the massacre on the steps of Odesa?",
+    "answer": "Battleship Potemkin",
+    "wrong": [
+     "Metropolis",
+     "The General",
+     "Earth"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "Switching between two events in different places is called...",
+    "answer": "cross-cutting",
+    "wrong": [
+     "a dissolve",
+     "a freeze frame",
+     "an iris"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "Which film made the jump cut famous?",
+    "answer": "Breathless",
+    "wrong": [
+     "Casablanca",
+     "Up",
+     "Ben-Hur"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "In 2001: A Space Odyssey, a thrown bone becomes...",
+    "answer": "a spacecraft",
+    "wrong": [
+     "a knife",
+     "a bird",
+     "a tower"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "What is cut together with a baptism in The Godfather?",
+    "answer": "A series of murders",
+    "wrong": [
+     "A wedding dance",
+     "A boxing match",
+     "A train journey"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "What is a montage sequence for?",
+    "answer": "Summing up a long time in a short one",
+    "wrong": [
+     "Showing one moment from a single angle",
+     "Translating the dialogue",
+     "Hiding a camera in the scene"
+    ],
+    "note": "Rocky's training is the classic example."
+   },
+   {
+    "type": "truefalse",
+    "q": "Continuity editing wants the audience to notice every cut.",
+    "answer": false,
+    "note": "Its aim is the opposite: the cuts should disappear."
+   },
+   {
+    "type": "order",
+    "q": "Put these films in the order in which they were made.",
+    "things": [
+     {
+      "text": "Intolerance",
+      "value": 1916
+     },
+     {
+      "text": "Battleship Potemkin",
+      "value": 1925
+     },
+     {
+      "text": "Casablanca",
+      "value": 1942
+     },
+     {
+      "text": "Breathless",
+      "value": 1960
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-light",
+  "name": "Light and colour",
+  "icon": "💡",
+  "group": "craft",
+  "level": 1,
+  "desc": "From painted shadows to candlelight filmed with a lens made for the Moon.",
+  "pages": [
+   {
+    "title": "Shadows made of paint",
+    "text": "Electricity was expensive in Berlin in the winter of 1919 to 1920, and imagination was cheap. The designers of Caligari painted the shadows straight on to the walls and the floor. The world looks as mad as its people. It was the start of a love affair between film and darkness.",
+    "place": "Weissensee, Berlin",
+    "at": [
+     13.464,
+     52.554
+    ],
+    "film": "the-cabinet-of-dr-caligari-1920"
+   },
+   {
+    "title": "Key, fill and back",
+    "text": "Studio cameramen worked with three lights: a strong key light, a weak fill light, and one from behind to draw a bright edge. Move the key high above the face and you get Marlene Dietrich's cheekbones. Take the fill away and half of the face disappears into the night.",
+    "place": "Paramount, Hollywood",
+    "at": [
+     -118.319,
+     34.084
+    ],
+    "film": "shanghai-express-1932"
+   },
+   {
+    "title": "Stripes of guilt",
+    "text": "Film noir liked a room with closed blinds. The light falls in stripes, like prison bars, on people who have not yet been caught. The exiles from Berlin had brought this darkness with them.",
+    "place": "Los Angeles",
+    "at": [
+     -118.324,
+     34.116
+    ],
+    "film": "double-indemnity-1944"
+   },
+   {
+    "title": "The door to colour",
+    "text": "Kansas is brown; then Dorothy opens a door and the screen glows. The Technicolor camera split the light into three strips of film and needed so many lamps that the studio became an oven. The slippers were silver in the book, but red shone better.",
+    "place": "Culver City, California",
+    "at": [
+     -118.3965,
+     34.0211
+    ],
+    "film": "the-wizard-of-oz-1939"
+   },
+   {
+    "title": "Painting with light",
+    "text": "The cameraman Jack Cardiff learned from Vermeer and Rembrandt. He made a convent in the Himalaya glow cold blue and dangerous red, and never left southern England. He won an Oscar for it.",
+    "place": "Pinewood Studios, England",
+    "at": [
+     -0.534,
+     51.548
+    ],
+    "film": "black-narcissus-1947"
+   },
+   {
+    "title": "Twenty minutes a day",
+    "text": "After the sun has gone, the sky keeps glowing for a short time and nothing has a hard shadow. Much of Days of Heaven was filmed in these few minutes, on the prairies of Canada. The crew prepared all day and then ran.",
+    "place": "Southern Alberta",
+    "at": [
+     -112.45,
+     49.3
+    ],
+    "film": "days-of-heaven-1978"
+   },
+   {
+    "title": "By candlelight",
+    "text": "Stanley Kubrick wanted the 18th century to look as it did before electricity. He bought lenses that Zeiss had built for NASA, for photographs of the Moon, and filmed card games by candlelight. The actors had to sit almost still to stay in focus.",
+    "place": "Powerscourt, Ireland",
+    "at": [
+     -6.187,
+     53.185
+    ],
+    "film": "barry-lyndon-1975"
+   },
+   {
+    "title": "One red coat",
+    "text": "In a film without colour a single red coat stands out in the crowd. We follow the little girl because our eyes cannot help it. The colour returns once more, and then we understand.",
+    "place": "Kraków",
+    "at": [
+     19.955,
+     50.047
+    ],
+    "film": "schindler-s-list-1993"
+   },
+   {
+    "title": "Four colours of truth",
+    "text": "Zhang Yimou tells the same story several times in different colours, red, blue, white and green. No title explains it; costume, leaves and water say which version we are in. Colour can do the work of a narrator.",
+    "place": "Jiuzhaigou, China",
+    "at": [
+     103.918,
+     33.26
+    ],
+    "film": "hero-2002"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "choice",
+    "q": "Which three lights make up the basic studio set-up?",
+    "answer": "Key, fill and back light",
+    "wrong": [
+     "Red, green and blue light",
+     "Sun, moon and candle",
+     "Hard, soft and flat light"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "Where are the shadows in The Cabinet of Dr. Caligari?",
+    "answer": "Painted on the sets",
+    "wrong": [
+     "Added by computer",
+     "Drawn on the film strip in ink",
+     "Made by real sunlight"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "What was the lens used for candlelit scenes in Barry Lyndon first built for?",
+    "answer": "NASA's space photography",
+    "wrong": [
+     "Filming under water",
+     "Police cameras",
+     "Portraits of kings"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "What colour is the coat in the black and white Schindler's List?",
+    "answer": "Red",
+    "wrong": [
+     "Blue",
+     "Green",
+     "Yellow"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "The short time after sunset that cinematographers love is called...",
+    "answer": "magic hour",
+    "wrong": [
+     "day for night",
+     "blue screen",
+     "the green flash"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "Which film was shot mostly at that hour, on the prairies of Alberta?",
+    "answer": "Days of Heaven",
+    "wrong": [
+     "Black Narcissus",
+     "Double Indemnity",
+     "Hero"
+    ]
+   },
+   {
+    "type": "truefalse",
+    "q": "Black Narcissus was filmed in the Himalaya.",
+    "answer": false,
+    "note": "It was made at Pinewood Studios and in a garden in Sussex, with painted mountains."
+   },
+   {
+    "type": "choice",
+    "q": "What colour were Dorothy's slippers in the original book?",
+    "answer": "Silver",
+    "wrong": [
+     "Red",
+     "Gold",
+     "Green"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "Which style of film is known for stripes of light through blinds?",
+    "answer": "Film noir",
+    "wrong": [
+     "Musical",
+     "Screwball comedy",
+     "Science fiction"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-sound",
+  "name": "Sound and music",
+  "icon": "🎧",
+  "group": "craft",
+  "level": 1,
+  "desc": "Half of a film goes in through the ears, and most of it is not what you think.",
+  "pages": [
+   {
+    "title": "Silent films were never silent",
+    "text": "A pianist, an organ or a whole orchestra played in the dark while the pictures ran. In Japan a narrator spoke all the parts. When Napoleon opened at the Paris Opera in 1927, Arthur Honegger's music accompanied it live. Only the voices of the actors were missing.",
+    "place": "Paris",
+    "at": [
+     2.3315,
+     48.872
+    ],
+    "film": "napoleon-1927"
+   },
+   {
+    "title": "You ain't heard nothin' yet",
+    "text": "On 6 October 1927 Al Jolson sang from the screen, and then he simply talked. The sound came from a disc beside the projector. Within three years the silent film was dead, and microphones hung in every studio.",
+    "place": "Broadway, New York",
+    "at": [
+     -73.984,
+     40.76
+    ],
+    "film": "the-jazz-singer-1927"
+   },
+   {
+    "title": "The murderer's tune",
+    "text": "Fritz Lang had never made a sound film before M, and he understood it at once. A tune by Grieg, whistled off screen, tells us that the killer is near. A blind balloon seller recognises it. Often we see better with our ears.",
+    "place": "Berlin",
+    "at": [
+     13.405,
+     52.52
+    ],
+    "film": "m-1931"
+   },
+   {
+    "title": "The ape gets a theme",
+    "text": "Max Steiner, who had come from Vienna, wrote more than an hour of music for a puppet. The orchestra climbs the skyscraper with Kong and makes us pity him. Hollywood learned that a score can give a heart to a model.",
+    "place": "Empire State Building, New York",
+    "at": [
+     -73.9857,
+     40.7484
+    ],
+    "film": "king-kong-1933"
+   },
+   {
+    "title": "Footsteps for hire",
+    "text": "On a film set the microphone listens to voices. Everything else is performed again afterwards: footsteps, coats, cups, fights. The craft is named after Jack Foley of Universal. Snow is cornstarch, broken bones are celery.",
+    "place": "Universal City, California",
+    "at": [
+     -118.3534,
+     34.1381
+    ]
+   },
+   {
+    "title": "Two notes",
+    "text": "The mechanical shark kept breaking down, so John Williams became the shark. Two low notes, again and again, faster and faster. When the notes are missing, we know the fin is a joke; we have learned the rule without noticing it.",
+    "place": "Martha's Vineyard, Massachusetts",
+    "at": [
+     -70.513,
+     41.348
+    ],
+    "film": "jaws-1975"
+   },
+   {
+    "title": "Violins like knives",
+    "text": "Hitchcock wanted no music in the shower. Bernard Herrmann wrote some all the same, for strings only, and played it to him. The director changed his mind. Try the scene without sound, and it is almost harmless.",
+    "place": "Universal City, California",
+    "at": [
+     -118.349,
+     34.137
+    ],
+    "film": "psycho-1960"
+   },
+   {
+    "title": "Helicopters in the ceiling",
+    "text": "Walter Murch let the noise of a helicopter turn into the beat of a ceiling fan and back again. For Apocalypse Now he moved sounds round the audience and was credited as sound designer. The jungle that we hear was largely made in California.",
+    "place": "Baler, Philippines",
+    "at": [
+     121.562,
+     15.759
+    ],
+    "film": "apocalypse-now-1979"
+   },
+   {
+    "title": "What the garden wall hides",
+    "text": "A family lives beside the camp of Auschwitz. We see flowers and a paddling pool; we hear furnaces, shots and dogs. The film never shows what is behind the wall. The sound does not let us forget it for a moment.",
+    "place": "Oświęcim, Poland",
+    "at": [
+     19.203,
+     50.028
+    ],
+    "film": "the-zone-of-interest-2023"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "choice",
+    "q": "What is sound called that the characters can hear as well?",
+    "answer": "Diegetic",
+    "wrong": [
+     "Orchestral",
+     "Synthetic",
+     "Mono"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "Which film of 1927 made talking pictures a success?",
+    "answer": "The Jazz Singer",
+    "wrong": [
+     "Napoleon",
+     "Metropolis",
+     "Wings"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "What does a Foley artist do?",
+    "answer": "Performs everyday sounds to match the picture",
+    "wrong": [
+     "Writes the songs",
+     "Dubs actors into other languages",
+     "Builds the microphones"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "Who composed the two-note theme of Jaws?",
+    "answer": "John Williams",
+    "wrong": [
+     "Max Steiner",
+     "Bernard Herrmann",
+     "Philip Glass"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "How do we recognise the murderer in M?",
+    "answer": "By a tune he whistles",
+    "wrong": [
+     "By his red coat",
+     "By his footsteps on snow",
+     "By a radio"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "Which instruments play the music of Psycho?",
+    "answer": "Only strings",
+    "wrong": [
+     "Only drums",
+     "A brass band",
+     "A church organ"
+    ],
+    "note": "Bernard Herrmann chose black and white music for a black and white film."
+   },
+   {
+    "type": "truefalse",
+    "q": "Silent films were normally shown with live music.",
+    "answer": true
+   },
+   {
+    "type": "choice",
+    "q": "Who was credited as sound designer of Apocalypse Now?",
+    "answer": "Walter Murch",
+    "wrong": [
+     "Jack Foley",
+     "Arthur Honegger",
+     "Al Jolson"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "What do we hear, but not see, in The Zone of Interest?",
+    "answer": "The concentration camp behind the wall",
+    "wrong": [
+     "A war at sea",
+     "A concert next door",
+     "A train to Paris"
+    ]
+   },
+   {
+    "type": "order",
+    "q": "From the oldest to the newest: put these films in order.",
+    "things": [
+     {
+      "text": "The Jazz Singer",
+      "value": 1927
+     },
+     {
+      "text": "King Kong",
+      "value": 1933
+     },
+     {
+      "text": "Psycho",
+      "value": 1960
+     },
+     {
+      "text": "Jaws",
+      "value": 1975
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-story",
+  "name": "How films tell stories",
+  "icon": "📖",
+  "group": "craft",
+  "level": 1,
+  "desc": "Beginnings, detours, lies and endings: the tools of the screenwriter.",
+  "pages": [
+   {
+    "title": "The day everything changes",
+    "text": "An advertising man raises his hand in a hotel bar at the wrong moment, and two men take him for somebody else. This is the inciting incident: without it there would be no film. Good stories start with a small push and never let the hero go back.",
+    "place": "Plaza Hotel, New York",
+    "at": [
+     -73.9745,
+     40.7645
+    ],
+    "film": "north-by-northwest-1959"
+   },
+   {
+    "title": "The thing they all want",
+    "text": "People lie, betray and kill for a black statuette. What it is worth hardly matters to us. Hitchcock's word for such a thing was MacGuffin: it moves the characters, while we watch what the wish does to them.",
+    "place": "San Francisco",
+    "at": [
+     -122.4194,
+     37.7749
+    ],
+    "film": "the-maltese-falcon-1941"
+   },
+   {
+    "title": "Told backwards",
+    "text": "A man dies in his castle, and a reporter searches five sets of memories for the truth. Each shows another man. Flashbacks turn a life into a puzzle; the missing piece was lost in the snow of Colorado at the beginning.",
+    "place": "Colorado",
+    "at": [
+     -105.5,
+     39.0
+    ],
+    "film": "citizen-kane-1941"
+   },
+   {
+    "title": "Four truths",
+    "text": "A samurai is dead in a forest. A bandit, the wife, the dead man's ghost and a woodcutter each tell what happened, and the stories cannot all be true. Akira Kurosawa does not solve the case. The word Rashomon now stands for such contradictions in courts and newspapers.",
+    "place": "Nara, Japan",
+    "at": [
+     135.85,
+     34.683
+    ],
+    "film": "rashomon-1950"
+   },
+   {
+    "title": "The bomb under the table",
+    "text": "We see a hand set a clock and hide a bomb in a car. Then the car drives through a crowded town, and for more than three minutes nothing happens. That is suspense: the audience knows more than the people on the screen.",
+    "place": "US–Mexico border",
+    "at": [
+     -117.029,
+     32.543
+    ],
+    "film": "touch-of-evil-1958"
+   },
+   {
+    "title": "Out of order",
+    "text": "Pulp Fiction ends in the middle of its own story. A man we have seen die walks out of a diner, alive. The order of the scenes, not the calendar, makes the meaning: the film closes with a choice, not with a corpse.",
+    "place": "Los Angeles",
+    "at": [
+     -118.2437,
+     34.0522
+    ],
+    "film": "pulp-fiction-1994"
+   },
+   {
+    "title": "Looking at you",
+    "text": "A boy who skips school explains to us how to deceive one's parents. When a character speaks to the audience, the fourth wall falls. It is an old trick from the theatre, and it makes us accomplices.",
+    "place": "Chicago",
+    "at": [
+     -87.6298,
+     41.8781
+    ],
+    "film": "ferris-bueller-s-day-off-1986"
+   },
+   {
+    "title": "The twist",
+    "text": "An astronaut rides along a beach and finds one familiar ruin. Suddenly the whole film means something else. A good twist is prepared long before, so that the second viewing is as interesting as the first.",
+    "place": "Westward Beach, Malibu",
+    "at": [
+     -118.807,
+     34.004
+    ],
+    "film": "planet-of-the-apes-1968"
+   },
+   {
+    "title": "The end that does not end",
+    "text": "A boy runs away from a reform school until he reaches the sea, which he has never seen. He turns to us, and the picture stops. We do not learn what becomes of him. The question goes home with us.",
+    "place": "Normandy coast, France",
+    "at": [
+     -0.025,
+     49.33
+    ],
+    "film": "the-400-blows-1959"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "choice",
+    "q": "What did Hitchcock call an object that everyone wants but that hardly matters to us?",
+    "answer": "A MacGuffin",
+    "wrong": [
+     "A red herring",
+     "A flashback",
+     "A cameo"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "In which film do several witnesses tell contradictory versions of one crime?",
+    "answer": "Rashomon",
+    "wrong": [
+     "North by Northwest",
+     "Planet of the Apes",
+     "The 400 Blows"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "What creates suspense, according to Hitchcock?",
+    "answer": "The audience knows of a danger the characters do not see",
+    "wrong": [
+     "The danger comes without any warning",
+     "The film has no music",
+     "The hero never speaks"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "What is broken when a character speaks to the audience?",
+    "answer": "The fourth wall",
+    "wrong": [
+     "The 180-degree line",
+     "The third act",
+     "The final cut"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "How does The 400 Blows end?",
+    "answer": "With a frozen picture of a boy by the sea",
+    "wrong": [
+     "With a wedding in Paris",
+     "With a trial",
+     "With a long car chase"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "What is a flashback?",
+    "answer": "A scene from an earlier time",
+    "wrong": [
+     "A very bright light",
+     "A quick pan",
+     "A scene repeated by mistake"
+    ]
+   },
+   {
+    "type": "truefalse",
+    "q": "In Pulp Fiction the scenes are not shown in the order in which they happen.",
+    "answer": true
+   },
+   {
+    "type": "choice",
+    "q": "The event that sets a story in motion is called the...",
+    "answer": "inciting incident",
+    "wrong": [
+     "climax",
+     "epilogue",
+     "intermission"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "What did the reporter in Citizen Kane want to find out?",
+    "answer": "Who a dead man really was",
+    "wrong": [
+     "Where a treasure was buried",
+     "Who had stolen a painting",
+     "When the war would end"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-effects",
+  "name": "Tricks and effects",
+  "icon": "✨",
+  "group": "craft",
+  "level": 1,
+  "desc": "Trapdoors, clay apes, mirrors and pixels: how films show what never happened.",
+  "pages": [
+   {
+    "title": "The magician",
+    "text": "Georges Méliès owned a magic theatre before he owned a camera. In his glass studio he stopped the film, changed something and went on, so that people vanished in smoke. His Moon has an eye, and a rocket hits it. He painted, built, played and directed almost everything himself.",
+    "place": "Montreuil, near Paris",
+    "at": [
+     2.443,
+     48.858
+    ],
+    "film": "a-trip-to-the-moon-1902"
+   },
+   {
+    "title": "A city in a mirror",
+    "text": "For Metropolis the cameraman Eugen Schüfftan scratched part of the silver off a mirror. In the glass one saw a small model, through the gap real people far away. Together they made a giant stadium. Everything was finished in the camera itself.",
+    "place": "Babelsberg",
+    "at": [
+     13.1208,
+     52.3873
+    ],
+    "film": "metropolis-1927"
+   },
+   {
+    "title": "Eighteen inches of ape",
+    "text": "King Kong was a doll with rabbit fur over a metal skeleton. Willis O'Brien moved it a little, took one picture, and moved it again, twenty-four times for one second. Where his fingers touched the fur it seems to ripple in the wind.",
+    "place": "Empire State Building, New York",
+    "at": [
+     -73.9857,
+     40.7484
+    ],
+    "film": "king-kong-1933"
+   },
+   {
+    "title": "The man in the suit",
+    "text": "There was no time for dolls in Tokyo in 1954. So an actor sweated in a rubber suit of about 100 kilos and trampled a model of the Ginza, filmed at high speed to make him heavy. Audiences who had seen the real city burn did not laugh.",
+    "place": "Ginza, Tokyo",
+    "at": [
+     139.765,
+     35.672
+    ],
+    "film": "godzilla-1954"
+   },
+   {
+    "title": "The painted world",
+    "text": "Mountains, palaces and abysses can be painted on glass and joined to the filmed scene. Such a matte painting set a convent on the edge of the Himalaya, although the crew never went to India. The last warehouse of Raiders of the Lost Ark is mostly paint as well.",
+    "place": "Horsham, Sussex",
+    "at": [
+     -0.328,
+     51.062
+    ],
+    "film": "black-narcissus-1947"
+   },
+   {
+    "title": "A garage full of spaceships",
+    "text": "For Star Wars George Lucas founded a workshop of his own, Industrial Light & Magic. A camera guided by a computer flew past models that stood still, and could repeat every move exactly. Dozens of layers became one battle.",
+    "place": "Van Nuys, California",
+    "at": [
+     -118.472,
+     34.201
+    ],
+    "film": "star-wars-1977"
+   },
+   {
+    "title": "The dinosaurs breathe",
+    "text": "Steven Spielberg planned to use puppets, until his team showed him a skeleton running in the computer. The film contains only a few minutes of digital animals, mixed with life-size machines. After that summer everything that could be imagined could be shown.",
+    "place": "Kauaʻi, Hawaii",
+    "at": [
+     -159.39,
+     22.07
+    ],
+    "film": "jurassic-park-1993"
+   },
+   {
+    "title": "The man who bends backwards",
+    "text": "A ring of 120 still cameras fired one after another around an actor on wires. The time stands still while the view moves around him. Bullet time was copied so often that it soon became a joke.",
+    "place": "Sydney",
+    "at": [
+     151.207,
+     -33.866
+    ],
+    "film": "the-matrix-1999"
+   },
+   {
+    "title": "For real",
+    "text": "When everything can be made in a computer, real metal is a sensation. George Miller sent some 150 vehicles into the Namib and let performers swing on poles above them. The computer removed cables and added a storm. The best effect is the one we do not look for.",
+    "place": "Namib Desert, Swakopmund",
+    "at": [
+     14.6,
+     -22.8
+    ],
+    "film": "mad-max-fury-road-2015"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "choice",
+    "q": "What was Georges Méliès before he made films?",
+    "answer": "A stage magician",
+    "wrong": [
+     "A sailor",
+     "An astronomer",
+     "A photographer at the front"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "How was King Kong brought to life in 1933?",
+    "answer": "With stop motion",
+    "wrong": [
+     "With a trained gorilla",
+     "With a man on stilts",
+     "With computer graphics"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "How was Godzilla made in 1954?",
+    "answer": "With an actor in a rubber suit",
+    "wrong": [
+     "With drawings on glass",
+     "With a real lizard",
+     "With a giant balloon"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "Which company was founded for the effects of Star Wars?",
+    "answer": "Industrial Light & Magic",
+    "wrong": [
+     "Aardman",
+     "Studio Ghibli",
+     "Pixar"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "How many still cameras were used for bullet time in The Matrix?",
+    "answer": "120",
+    "wrong": [
+     "5",
+     "24",
+     "1,000"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "What is a matte painting?",
+    "answer": "A painted scene combined with real action",
+    "wrong": [
+     "A film poster",
+     "Make-up for monsters",
+     "A coloured film strip"
+    ]
+   },
+   {
+    "type": "truefalse",
+    "q": "All the dinosaurs of Jurassic Park were made by computer.",
+    "answer": false,
+    "note": "Life-size mechanical animals appear in many shots."
+   },
+   {
+    "type": "choice",
+    "q": "Where did Mad Max: Fury Road find its desert?",
+    "answer": "In Namibia",
+    "wrong": [
+     "In Iceland",
+     "In Spain",
+     "In Mexico"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "Which film used a scratched mirror to join actors and models?",
+    "answer": "Metropolis",
+    "wrong": [
+     "The Matrix",
+     "Jaws",
+     "Up"
+    ]
+   },
+   {
+    "type": "order",
+    "q": "Put these milestones of effects in order.",
+    "things": [
+     {
+      "text": "A Trip to the Moon",
+      "value": 1902
+     },
+     {
+      "text": "King Kong",
+      "value": 1933
+     },
+     {
+      "text": "Star Wars",
+      "value": 1977
+     },
+     {
+      "text": "Jurassic Park",
+      "value": 1993
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-acting",
+  "name": "Acting for the camera",
+  "icon": "🎭",
+  "group": "craft",
+  "level": 1,
+  "desc": "From grand gestures to a flicker of the eye.",
+  "pages": [
+   {
+    "title": "The body speaks",
+    "text": "Without words, silent actors spoke with their whole bodies. Buster Keaton did it with a face that never smiled. He ran along a moving locomotive in Oregon, and the fewer signs of fear he showed, the more we laughed and feared for him.",
+    "place": "Cottage Grove, Oregon",
+    "at": [
+     -123.0595,
+     43.7976
+    ],
+    "film": "the-general-1926"
+   },
+   {
+    "title": "The voice arrives",
+    "text": "Sound made some faces old overnight and others immortal. In Babelsberg Marlene Dietrich sat on a barrel, sang without effort and spoke as if she were alone. The film was shot twice, once in German and once in English. Next to the camera, less was more.",
+    "place": "Babelsberg",
+    "at": [
+     13.1208,
+     52.3873
+    ],
+    "film": "the-blue-angel-1930"
+   },
+   {
+    "title": "The Method",
+    "text": "In New York, students of Stanislavski's ideas looked for real feelings in their own memories. Marlon Brando brought the result to the screen in a torn undershirt: he mumbled, scratched and exploded. Beside him Vivien Leigh played in an older, more theatrical way, and the clash fits the story perfectly.",
+    "place": "New Orleans",
+    "at": [
+     -90.065,
+     29.958
+    ],
+    "film": "a-streetcar-named-desire-1951"
+   },
+   {
+    "title": "A father from the factory",
+    "text": "Vittorio De Sica could have had money for his film if a Hollywood star had played the lead. He chose a metalworker named Lamberto Maggiorani instead. The way he walks and holds his hands could not be learned. After the film he lost his job at the factory.",
+    "place": "Rome",
+    "at": [
+     12.4964,
+     41.9028
+    ],
+    "film": "bicycle-thieves-1948"
+   },
+   {
+    "title": "The boy who reads the grown-ups",
+    "text": "For the interview with the psychologist, François Truffaut gave Jean-Pierre Léaud no text. The boy answered as he liked, with grins and little lies, and the camera simply ran. The two made four more films about the same character over the next twenty years.",
+    "place": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "film": "the-400-blows-1959"
+   },
+   {
+    "title": "Three parts, one face",
+    "text": "Peter Sellers plays a British officer, an American president and a German scientist, and changes voice, body and temperature each time. Hidden in one actor there may be a whole cast. Alec Guinness had once played eight members of a single family.",
+    "place": "Shepperton, England",
+    "at": [
+     -0.464,
+     51.407
+    ],
+    "film": "dr-strangelove-1964"
+   },
+   {
+    "title": "A body for the part",
+    "text": "Robert De Niro learned to box, then stopped the shoot, ate his way through Italy and France and came back some 27 kilos heavier. The film shows both bodies of the same man. It started a fashion for transformations that doctors do not recommend.",
+    "place": "The Bronx, New York",
+    "at": [
+     -73.8648,
+     40.8448
+    ],
+    "film": "raging-bull-1980"
+   },
+   {
+    "title": "The man inside Gollum",
+    "text": "Andy Serkis crawled over rocks in a tight suit, and later repeated each scene in a studio full of cameras. A computer turned his movements and looks into Gollum. The skin is digital; the misery in the eyes belongs to an actor.",
+    "place": "Wellington, New Zealand",
+    "at": [
+     174.822,
+     -41.308
+    ],
+    "film": "the-lord-of-the-rings-the-return-of-the-king-2003"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "choice",
+    "q": "What is Buster Keaton's trademark?",
+    "answer": "A face that never smiles",
+    "wrong": [
+     "A small moustache and a cane",
+     "Round glasses and a straw hat",
+     "A very loud voice"
+    ],
+    "note": "The moustache and cane are Chaplin's; the glasses and hat are Harold Lloyd's."
+   },
+   {
+    "type": "choice",
+    "q": "Which style of acting is Marlon Brando linked with?",
+    "answer": "The Method",
+    "wrong": [
+     "Kabuki",
+     "Commedia dell'arte",
+     "Mime"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "What was the main actor of Bicycle Thieves by profession?",
+    "answer": "A factory worker",
+    "wrong": [
+     "A lawyer",
+     "An opera singer",
+     "A policeman"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "How many parts does Peter Sellers play in Dr. Strangelove?",
+    "answer": "Three",
+    "wrong": [
+     "Two",
+     "Five",
+     "Eight"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "For which film did Robert De Niro put on about 27 kilos?",
+    "answer": "Raging Bull",
+    "wrong": [
+     "Taxi Driver",
+     "Goodfellas",
+     "Heat"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "Who played Gollum with the help of motion capture?",
+    "answer": "Andy Serkis",
+    "wrong": [
+     "Ian McKellen",
+     "Jean-Pierre Léaud",
+     "Alec Guinness"
+    ]
+   },
+   {
+    "type": "truefalse",
+    "q": "The Blue Angel was shot in both German and English.",
+    "answer": true
+   },
+   {
+    "type": "choice",
+    "q": "What did Truffaut do for the interview scene in The 400 Blows?",
+    "answer": "He let the boy answer without a script",
+    "wrong": [
+     "He played the boy himself",
+     "He used an adult actor's voice",
+     "He filmed it in one night on a train"
+    ]
+   },
+   {
+    "type": "order",
+    "q": "From the oldest to the newest film: put them in order.",
+    "things": [
+     {
+      "text": "The General",
+      "value": 1926
+     },
+     {
+      "text": "A Streetcar Named Desire",
+      "value": 1951
+     },
+     {
+      "text": "Raging Bull",
+      "value": 1980
+     },
+     {
+      "text": "The Return of the King",
+      "value": 2003
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-making",
+  "name": "How a film is made",
+  "icon": "🎬",
+  "group": "craft",
+  "level": 1,
+  "desc": "From an idea on paper to the first night, with a few hundred people in between.",
+  "pages": [
+   {
+    "title": "Someone has an idea",
+    "text": "First there is a story, a book, a newspaper cutting or one sentence. A screenwriter turns it into scenes; one page is about one minute. Many scripts are bought and never filmed. The writer in Sunset Boulevard knows all about that, and tells us from the bottom of a swimming pool.",
+    "place": "Paramount gate, Hollywood",
+    "at": [
+     -118.319,
+     34.084
+    ],
+    "film": "sunset-boulevard-1950"
+   },
+   {
+    "title": "Someone finds the money",
+    "text": "The producer looks for partners, buys rights, hires the director and worries. Some films need months, some need decades: Richard Attenborough spent about twenty years on Gandhi. When the money is there, people say the film has the green light.",
+    "place": "New Delhi",
+    "at": [
+     77.2295,
+     28.6129
+    ],
+    "film": "gandhi-1982"
+   },
+   {
+    "title": "Drawing before shooting",
+    "text": "Bong Joon-ho draws his films like comic books before he shoots them. The designers build what he has drawn: the rich family's villa and the poor family's street were both sets, the street in a tank that could be flooded. Whatever is solved on paper costs nothing on the day.",
+    "place": "Seoul",
+    "at": [
+     126.978,
+     37.5665
+    ],
+    "film": "parasite-2019"
+   },
+   {
+    "title": "Finding the place",
+    "text": "Location scouts look for places nobody has worn out. In 1998 a team searching from the air saw a sheep farm with one large tree beside a lake. The army helped to build the road. Two years later there were gardens, chimneys and round doors.",
+    "place": "Matamata, New Zealand",
+    "at": [
+     175.683,
+     -37.8721
+    ],
+    "film": "the-lord-of-the-rings-the-fellowship-of-the-ring-2001"
+   },
+   {
+    "title": "Lights, camera",
+    "text": "A shooting day starts early, and most of it is waiting. The gaffer sets the lamps, the script supervisor notes who held which cup, an assistant claps the board. Scenes are filmed out of order, so an actress may have to say farewell before she has met anyone.",
+    "place": "Nice",
+    "at": [
+     7.22,
+     43.67
+    ],
+    "film": "day-for-night-1973"
+   },
+   {
+    "title": "When the plan breaks",
+    "text": "Apocalypse Now was planned for a few months. A typhoon destroyed the sets, the leading actor had a heart attack, and the helicopters were called away to a real war. The shoot lasted more than a year. Not all films recover from such things; this one became a legend.",
+    "place": "Pagsanjan, Philippines",
+    "at": [
+     121.455,
+     14.273
+    ],
+    "film": "apocalypse-now-1979"
+   },
+   {
+    "title": "The cutting room",
+    "text": "Now the editors build the film for the last time. The first version of Star Wars was slow and confusing; three editors, Marcia Lucas among them, made the final battle race. They won an Oscar. Often a film is found, not made, in this room.",
+    "place": "Los Angeles",
+    "at": [
+     -118.353,
+     34.098
+    ],
+    "film": "star-wars-1977"
+   },
+   {
+    "title": "Sound, music, colour",
+    "text": "Footsteps are performed, voices repaired, an orchestra plays in front of a screen, for example at Abbey Road in London. A colourist gives all the shots the same weather. On a large film thousands of people work on effects in several countries.",
+    "place": "London",
+    "at": [
+     -0.175,
+     51.532
+    ]
+   },
+   {
+    "title": "The first night",
+    "text": "At last there is an audience. A festival like Cannes can make an unknown film famous in one evening. A distributor sends it round the world, translated, advertised, sometimes shortened. From now on it belongs to the people who watch it.",
+    "place": "Cannes",
+    "at": [
+     7.0174,
+     43.5513
+    ],
+    "film": "pulp-fiction-1994"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "choice",
+    "q": "How much screen time does one page of a script usually stand for?",
+    "answer": "About one minute",
+    "wrong": [
+     "About ten seconds",
+     "About ten minutes",
+     "About an hour"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "Who brings the money and the people for a film together?",
+    "answer": "The producer",
+    "wrong": [
+     "The gaffer",
+     "The script supervisor",
+     "The extra"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "What does a location scout look for?",
+    "answer": "Places to film",
+    "wrong": [
+     "Young actors",
+     "Mistakes in the script",
+     "Old cameras"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "Who writes down which hand held the cup?",
+    "answer": "The script supervisor",
+    "wrong": [
+     "The composer",
+     "The distributor",
+     "The colourist"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "What is the gaffer in charge of?",
+    "answer": "The lighting",
+    "wrong": [
+     "The costumes",
+     "The music",
+     "The tickets"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "Which shoot was hit by a typhoon and a heart attack?",
+    "answer": "Apocalypse Now",
+    "wrong": [
+     "Parasite",
+     "Gandhi",
+     "Day for Night"
+    ],
+    "note": "Martin Sheen survived and came back after several weeks."
+   },
+   {
+    "type": "truefalse",
+    "q": "Scenes are normally filmed in the order of the story.",
+    "answer": false,
+    "note": "They are filmed in the order that saves time and money."
+   },
+   {
+    "type": "choice",
+    "q": "What was the land of the Hobbiton set before filming?",
+    "answer": "A sheep farm",
+    "wrong": [
+     "An airport",
+     "A vineyard",
+     "A gold mine"
+    ]
+   },
+   {
+    "type": "order",
+    "q": "Put the steps in order.",
+    "things": [
+     {
+      "text": "Writing the script",
+      "value": 1
+     },
+     {
+      "text": "Principal photography",
+      "value": 2
+     },
+     {
+      "text": "Editing the picture",
+      "value": 3
+     },
+     {
+      "text": "Premiere",
+      "value": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lesson-pioneers",
+  "name": "1895–1918: The pioneers",
+  "icon": "🎞️",
+  "group": "history",
+  "level": 1,
+  "desc": "A factory gate, a train, a trip to the Moon: how a fairground toy became an art within twenty years.",
+  "pages": [
+   {
+    "title": "One viewer at a time",
+    "text": "In 1894 people in New York queued to bend over a wooden box. Inside, a loop of film showed a blacksmith, a dancer or a man who sneezes. Thomas Edison's laboratory had built the Kinetoscope, but only one person could watch at once.",
+    "place": "West Orange, New Jersey",
+    "at": [
+     -74.239,
+     40.7987
+    ]
+   },
+   {
+    "title": "The gate opens",
+    "text": "Louis Lumière set up his camera in front of his own factory and let the workers walk out: women in hats, men on bicycles, a dog. The film lasts less than a minute. The same box could film, copy and project, so a whole hall could watch together.",
+    "place": "Lumière factory, Lyon",
+    "at": [
+     4.87,
+     45.7452
+    ],
+    "film": "workers-leaving-the-lumiere-factory-1895"
+   },
+   {
+    "title": "Thirty-three tickets",
+    "text": "On 28 December 1895 the Lumières showed ten short films in the basement of the Grand Café in Paris, for one franc. Only 33 people paid that evening. Within weeks there were queues. This night is usually celebrated as the birthday of cinema.",
+    "place": "Boulevard des Capucines, Paris",
+    "at": [
+     2.33,
+     48.8708
+    ]
+   },
+   {
+    "title": "The train arrives",
+    "text": "A train rolls diagonally towards the camera and people get off. Later it was said that the audience had run away in terror. No report from the time proves it. But the story shows what cinema wanted to be from the start: something that hits you.",
+    "place": "La Ciotat",
+    "at": [
+     5.63,
+     43.187
+    ],
+    "film": "l-arrivee-d-un-train-en-gare-de-la-ciotat-1896"
+   },
+   {
+    "title": "To the Moon",
+    "text": "The magician Georges Méliès filmed trips that nobody had made. His Moon film of 1902 has about thirty scenes, painted sets and chorus girls. American firms copied it without paying, and by 1914 his company was ruined. For a time he sold toys in a Paris station.",
+    "place": "Montreuil, near Paris",
+    "at": [
+     2.443,
+     48.858
+    ],
+    "film": "a-trip-to-the-moon-1902"
+   },
+   {
+    "title": "A chase",
+    "text": "Edwin S. Porter told a robbery in fourteen shots: the telegraph office, the train, the escape, the dance hall, the shoot-out. The film leaps between places and trusts the viewer to follow. Two years later the first nickelodeons made it a favourite.",
+    "place": "South Mountain Reservation, New Jersey",
+    "at": [
+     -74.2885,
+     40.7487
+    ],
+    "film": "the-great-train-robbery-1903"
+   },
+   {
+    "title": "India's first feature",
+    "text": "Dadasaheb Phalke saw a film about the life of Christ in Bombay and thought: why not our gods? He learned the trade in London, mortgaged what he had and showed Raja Harishchandra in 1913. No woman wanted to act in it, so a male cook played the queen.",
+    "place": "Mumbai",
+    "at": [
+     72.8258,
+     18.955
+    ],
+    "film": "raja-harishchandra-1913"
+   },
+   {
+    "title": "Temples and elephants",
+    "text": "Turin was one of the capitals of film before the First World War. Cabiria lasted around three hours, with a volcano, elephants in the Alps and a temple whose mouth eats children. The camera slowly glided on a trolley. D. W. Griffith is said to have studied it closely.",
+    "place": "Turin",
+    "at": [
+     7.6869,
+     45.0703
+    ],
+    "film": "cabiria-1914"
+   },
+   {
+    "title": "Genius and shame",
+    "text": "Griffith's Civil War film of 1915 was a sensation in technique and a disaster in spirit. It showed the Ku Klux Klan as heroes, was used to revive that organisation, and drew protests from Black citizens in many cities. Film history has to look at both sides.",
+    "place": "Los Angeles",
+    "at": [
+     -118.2437,
+     34.0522
+    ],
+    "film": "the-birth-of-a-nation-1915"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "choice",
+    "q": "In which city did the Lumière brothers have their factory?",
+    "answer": "Lyon",
+    "wrong": [
+     "Paris",
+     "Turin",
+     "Brussels"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "When did the first public film show for a paying audience in Paris take place?",
+    "answer": "28 December 1895",
+    "wrong": [
+     "1 January 1900",
+     "14 July 1889",
+     "6 October 1927"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "What could the Lumières' machine do that Edison's Kinetoscope could not?",
+    "answer": "Show a film to a whole audience at once",
+    "wrong": [
+     "Record sound on disc",
+     "Show films in natural colour",
+     "Run films for an hour"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "Who directed A Trip to the Moon?",
+    "answer": "Georges Méliès",
+    "wrong": [
+     "Louis Lumière",
+     "Edwin S. Porter",
+     "Giovanni Pastrone"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "Who made India's first feature film?",
+    "answer": "Dadasaheb Phalke",
+    "wrong": [
+     "Satyajit Ray",
+     "Raj Kapoor",
+     "Himanshu Rai"
+    ]
+   },
+   {
+    "type": "choice",
+    "q": "In which city was Cabiria made?",
+    "answer": "Turin",
+    "wrong": [
+     "Rome",
+     "Naples",
+     "Milan"
+    ]
+   },
+   {
+    "type": "truefalse",
+    "q": "Newspapers of the time prove that the first audiences fled from the Lumières' train.",
+    "answer": false,
+    "note": "Historians have found no evidence; it is most likely a legend."
+   },
+   {
+    "type": "choice",
+    "q": "Why was The Birth of a Nation met with protests?",
+    "answer": "It glorified the Ku Klux Klan",
+    "wrong": [
+     "It mocked the president",
+     "It showed the first kiss",
+     "It was too long"
+    ]
+   },
+   {
+    "type": "order",
+    "q": "Put these films in order.",
+    "things": [
+     {
+      "text": "Workers Leaving the Lumière Factory",
+      "value": 1895
+     },
+     {
+      "text": "A Trip to the Moon",
+      "value": 1902
+     },
+     {
+      "text": "Raja Harishchandra",
+      "value": 1913
+     },
+     {
+      "text": "The Birth of a Nation",
+      "value": 1915
+     }
+    ]
+   }
+  ]
+ }
+]

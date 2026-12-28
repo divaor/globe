@@ -1,0 +1,3373 @@
+[
+ {
+  "id": "murasaki--tale-of-genji",
+  "author": "murasaki",
+  "title": "The Tale of Genji",
+  "original": "源氏物語 (Genji monogatari)",
+  "language": "Classical Japanese",
+  "year": "1008",
+  "yearApprox": true,
+  "genre": "novel",
+  "forms": [
+   "prose",
+   "tanka"
+  ],
+  "era": "middle-ages",
+  "movements": [
+   "heian"
+  ],
+  "level": 1,
+  "published": {
+   "place": "Heian-kyō (Kyoto)",
+   "at": [
+    135.7681,
+    35.0116
+   ]
+  },
+  "setting": {
+   "place": "Heian-kyō (Kyoto), the imperial capital",
+   "at": [
+    135.7681,
+    35.0116
+   ],
+   "country": "JPN",
+   "from": "0900",
+   "to": "0980",
+   "approx": true,
+   "text": "The court of an unnamed reign, set some decades before the author's own time, and the villas, temples and coasts around the capital."
+  },
+  "places": [
+   {
+    "name": "Ishiyama-dera, Ōtsu",
+    "at": [
+     135.9058,
+     34.9603
+    ],
+    "role": "Where, legend says, Murasaki began the tale by moonlight over Lake Biwa"
+   },
+   {
+    "name": "Kitayama (the Northern Hills)",
+    "at": [
+     135.77,
+     35.117
+    ],
+    "role": "Where Genji first glimpses the child Murasaki"
+   },
+   {
+    "name": "Suma",
+    "at": [
+     135.12,
+     34.64
+    ],
+    "role": "Scene of Genji's lonely exile by the sea"
+   },
+   {
+    "name": "Akashi",
+    "at": [
+     134.99,
+     34.65
+    ],
+    "role": "Where he meets the Akashi Lady, mother of a future empress"
+   },
+   {
+    "name": "Sumiyoshi Shrine",
+    "at": [
+     135.4927,
+     34.6125
+    ],
+    "role": "Genji's pilgrimage of thanksgiving"
+   },
+   {
+    "name": "Uji",
+    "at": [
+     135.807,
+     34.8846
+    ],
+    "role": "Setting of the last ten chapters"
+   }
+  ],
+  "plot": "Genji, the dazzling son of an emperor, is made a commoner but rises to the height of power. He pursues love affairs at court: with his father's consort Fujitsubo, who secretly bears his son, a future emperor; with the jealous Lady Rokujō, whose living spirit kills his rivals; and with the girl Murasaki, whom he raises to become his ideal wife. After exile at Suma and a return to glory, his world darkens with Murasaki's death; the last chapters follow his supposed son Kaoru and the tragic Ukifune at Uji.",
+  "why": "Often called the world's first novel; it set the standard of Japanese prose and aesthetics, above all mono no aware, the poignancy of things, for a thousand years.",
+  "details": "Fifty-four chapters written by a lady-in-waiting at the Heian court in the early 11th century; it was already being read in 1008, when a courtier asked in the author's diary whether 'young Murasaki' was present. It contains about 800 waka poems and hundreds of characters followed over some seventy-five years. The 12th-century illustrated handscrolls (Genji monogatari emaki) are national treasures, and translations by Suematsu Kenchō, Arthur Waley, Edward Seidensticker and Royall Tyler brought it to the world.",
+  "firstLine": {
+   "original": "いづれの御時にか、女御、更衣あまたさぶらひたまひけるなかに、いとやむごとなき際にはあらぬが、すぐれて時めきたまふありけり。",
+   "romanized": "Izure no ohon-toki ni ka, nyōgo, kōi amata saburaitamaikeru naka ni, ito yamugotonaki kiwa ni wa aranu ga, sugurete tokimekitamau arikeri.",
+   "english": "In whose reign was it? Among the many Consorts and Intimates serving the Emperor there was one, not of the very highest rank, who enjoyed his exceptional favour.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "hikaru-genji",
+    "name": "Hikaru Genji (the Shining Prince)",
+    "role": "protagonist",
+    "text": "The incomparably handsome and gifted son of an emperor, a lover, statesman and poet.",
+    "at": [
+     135.7681,
+     35.0116
+    ]
+   },
+   {
+    "id": "murasaki-no-ue",
+    "name": "Murasaki (Murasaki no Ue)",
+    "role": "heroine",
+    "text": "Genji's great love, found as a child in the northern hills and raised by him.",
+    "at": [
+     135.77,
+     35.117
+    ]
+   },
+   {
+    "id": "fujitsubo",
+    "name": "Fujitsubo",
+    "role": "consort",
+    "text": "Genji's stepmother and forbidden love, mother of his secret son."
+   },
+   {
+    "id": "lady-rokujo",
+    "name": "Lady Rokujō",
+    "role": "rival",
+    "text": "A proud, refined widow whose jealous spirit possesses and kills other women."
+   },
+   {
+    "id": "kaoru",
+    "name": "Kaoru",
+    "role": "protagonist (Uji chapters)",
+    "text": "Genji's supposed son, a melancholy, fragrant young man haunted by doubts about his birth.",
+    "at": [
+     135.807,
+     34.8846
+    ]
+   },
+   {
+    "id": "ukifune",
+    "name": "Ukifune",
+    "role": "heroine (Uji chapters)",
+    "text": "A young woman torn between Kaoru and Prince Niou, who tries to drown herself in the Uji River."
+   }
+  ],
+  "themes": [
+   "love",
+   "impermanence",
+   "court life",
+   "beauty"
+  ],
+  "wiki": "The Tale of Genji"
+ },
+ {
+  "id": "murasaki--diary",
+  "author": "murasaki",
+  "title": "The Diary of Lady Murasaki",
+  "original": "紫式部日記 (Murasaki Shikibu nikki)",
+  "language": "Classical Japanese",
+  "year": "1010",
+  "yearApprox": true,
+  "genre": "diary",
+  "forms": [
+   "prose",
+   "first-person",
+   "tanka"
+  ],
+  "era": "middle-ages",
+  "movements": [
+   "heian"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Tsuchimikado mansion and the imperial palace, Kyoto",
+   "at": [
+    135.7621,
+    35.0254
+   ],
+   "country": "JPN",
+   "from": "1008",
+   "to": "1010",
+   "approx": false,
+   "text": "The household of the regent Fujiwara no Michinaga and his daughter Empress Shōshi, from autumn 1008 to 1010."
+  },
+  "plot": "The author records the birth of Empress Shōshi's son Prince Atsuhira at her father Michinaga's mansion in 1008 and the court ceremonies that followed, with exact descriptions of robes and rituals. Between the festivities she confides her loneliness and her low opinion of court life, and judges fellow writers.",
+  "why": "A vivid record of the Heian court and of the author of Genji herself, including the famous jabs at her rival Sei Shōnagon.",
+  "details": "The diary shows Murasaki hiding her knowledge of Chinese, which was considered unladylike, though she secretly taught the empress Bai Juyi's poems; she was nicknamed 'Lady Chronicle' after the emperor remarked that she must have read the Japanese histories. She writes that Sei Shōnagon was 'dreadfully conceited' and littered her writing with Chinese characters, and judges the poets Izumi Shikibu and Akazome Emon. A 13th-century illustrated scroll of the diary survives.",
+  "firstLine": {
+   "original": "秋のけはひ入りたつままに、土御門殿のありさま、いはむかたなくをかし。",
+   "romanized": "Aki no kehai iritatsu mama ni, Tsuchimikado-dono no arisama, iwamukata naku okashi.",
+   "english": "As the signs of autumn deepen, the Tsuchimikado mansion looks indescribably beautiful.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "empress-shoshi",
+    "name": "Empress Shōshi",
+    "role": "patron",
+    "text": "Michinaga's daughter, consort of Emperor Ichijō, whom Murasaki served.",
+    "at": [
+     135.7621,
+     35.0254
+    ]
+   },
+   {
+    "id": "fujiwara-no-michinaga",
+    "name": "Fujiwara no Michinaga",
+    "role": "regent",
+    "text": "The most powerful man of the age, Shōshi's father, who teases and courts the author."
+   },
+   {
+    "id": "murasaki",
+    "name": "Murasaki Shikibu",
+    "role": "narrator",
+    "text": "The reserved, observant author, uneasy at court."
+   }
+  ],
+  "themes": [
+   "court life",
+   "solitude",
+   "writing",
+   "women"
+  ]
+ },
+ {
+  "id": "murasaki--suma-and-akashi",
+  "author": "murasaki",
+  "title": "Suma and Akashi (Genji, chapters 12-13)",
+  "original": "須磨・明石 (Suma, Akashi)",
+  "language": "Classical Japanese",
+  "year": "1008",
+  "yearApprox": true,
+  "genre": "novel",
+  "forms": [
+   "prose",
+   "tanka"
+  ],
+  "era": "middle-ages",
+  "movements": [
+   "heian"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Suma Bay, Kobe",
+   "at": [
+    135.12,
+    34.64
+   ],
+   "country": "JPN",
+   "text": "The lonely coast west of the capital where Genji lives in exile in his mid-twenties."
+  },
+  "places": [
+   {
+    "name": "Akashi",
+    "at": [
+     134.99,
+     34.65
+    ],
+    "role": "Where the old Akashi Novice brings Genji to meet his daughter"
+   },
+   {
+    "name": "Heian-kyō (Kyoto)",
+    "at": [
+     135.7681,
+     35.0116
+    ],
+    "role": "The capital he leaves in disgrace and returns to in triumph"
+   }
+  ],
+  "plot": "After his affair with a lady promised to the emperor is discovered, Genji withdraws to the lonely shore of Suma, where he writes poems and paints the sea. A great storm and a dream of his dead father drive him to Akashi, where the eccentric Akashi Novice gives him his daughter; Genji is recalled to the capital, and the Akashi Lady bears a girl who will become empress.",
+  "why": "The turning point of the Genji, and the chapters that made Suma and Akashi poetic places of exile and longing in Japanese culture.",
+  "details": "Murasaki's Suma draws on the real exile there of the poet Ariwara no Yukihira and on Chinese poems of banishment by Bai Juyi. The Noh play 'Matsukaze' and countless paintings return to the Suma coast; at Suma-dera temple, visitors are still shown relics linked with Genji and with the warrior Atsumori.",
+  "characters": [
+   {
+    "id": "hikaru-genji",
+    "name": "Hikaru Genji",
+    "role": "protagonist",
+    "text": "In exile, lonely and ill-at-ease far from the court.",
+    "at": [
+     135.12,
+     34.64
+    ]
+   },
+   {
+    "id": "akashi-lady",
+    "name": "The Akashi Lady",
+    "role": "heroine",
+    "text": "A provincial governor's daughter, proud and accomplished, mother of a future empress.",
+    "at": [
+     134.99,
+     34.65
+    ]
+   },
+   {
+    "id": "akashi-novice",
+    "name": "The Akashi Novice",
+    "role": "father",
+    "text": "A former governor turned lay priest who has prayed for years that his daughter marry nobly."
+   }
+  ],
+  "themes": [
+   "exile",
+   "nature",
+   "fate",
+   "love"
+  ]
+ },
+ {
+  "id": "murasaki--uji-chapters",
+  "author": "murasaki",
+  "title": "The Uji Chapters (Genji, chapters 45-54)",
+  "original": "宇治十帖 (Uji jūjō)",
+  "language": "Classical Japanese",
+  "year": "1010",
+  "yearApprox": true,
+  "genre": "novel",
+  "forms": [
+   "prose",
+   "tanka"
+  ],
+  "era": "middle-ages",
+  "movements": [
+   "heian"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Uji, south of Kyoto",
+   "at": [
+    135.807,
+    34.8846
+   ],
+   "country": "JPN",
+   "text": "The misty river town of Uji, where a retired prince lives with his daughters, a generation after Genji's death."
+  },
+  "places": [
+   {
+    "name": "Uji Bridge",
+    "at": [
+     135.809,
+     34.892
+    ],
+    "role": "The bridge and rushing river that dominate the chapters"
+   },
+   {
+    "name": "Yokawa, Mount Hiei",
+    "at": [
+     135.84,
+     35.08
+    ],
+    "role": "The bishop of Yokawa finds the half-dead Ukifune and makes her a nun"
+   }
+  ],
+  "plot": "Kaoru, thought to be Genji's son, visits a prince at Uji and falls for his daughter Ōigimi, who dies rather than marry. Later he hides the girl Ukifune at Uji, but the passionate Prince Niou seduces her; torn between them, she throws herself toward the Uji River, is rescued by monks and becomes a nun, refusing to see Kaoru again.",
+  "why": "A darker, more modern-feeling coda that many readers consider the most powerful part of the Genji.",
+  "details": "The ten Uji chapters end abruptly, with Kaoru wondering whether another man is hiding Ukifune, an inconclusive ending much debated. The Byōdō-in temple at Uji, built from a Fujiwara villa in 1052, stands near the places of the story, and the Tale of Genji Museum is in Uji today. Scholars have long debated whether Murasaki wrote all of them. Their darker, Buddhist tone, with Ukifune's attempt to drown herself in the Uji River and her taking of vows, sets them apart from the earlier chapters.",
+  "characters": [
+   {
+    "id": "kaoru",
+    "name": "Kaoru",
+    "role": "protagonist",
+    "text": "Serious, religious and indecisive, secretly the son of Genji's wife and another man.",
+    "at": [
+     135.807,
+     34.8846
+    ]
+   },
+   {
+    "id": "niou",
+    "name": "Prince Niou",
+    "role": "rival",
+    "text": "Genji's grandson, impulsive and seductive."
+   },
+   {
+    "id": "ukifune",
+    "name": "Ukifune",
+    "role": "heroine",
+    "text": "A fragile young woman of uncertain status who chooses religion over both lovers.",
+    "at": [
+     135.807,
+     34.8846
+    ]
+   }
+  ],
+  "themes": [
+   "love",
+   "religion",
+   "uncertainty",
+   "despair"
+  ]
+ },
+ {
+  "id": "sei-shonagon--pillow-book",
+  "author": "sei-shonagon",
+  "title": "The Pillow Book",
+  "original": "枕草子 (Makura no sōshi)",
+  "language": "Classical Japanese",
+  "year": "1002",
+  "yearApprox": true,
+  "genre": "essays",
+  "forms": [
+   "prose",
+   "first-person"
+  ],
+  "era": "middle-ages",
+  "movements": [
+   "heian"
+  ],
+  "level": 1,
+  "published": {
+   "place": "Heian-kyō (Kyoto)",
+   "at": [
+    135.7681,
+    35.0116
+   ]
+  },
+  "setting": {
+   "place": "The court of Empress Teishi, Heian-kyō",
+   "at": [
+    135.7621,
+    35.0254
+   ],
+   "country": "JPN",
+   "from": "0993",
+   "to": "1000",
+   "approx": true,
+   "text": "The imperial palace and the empress's household in the 990s, at the height of the Heian court's refinement."
+  },
+  "places": [
+   {
+    "name": "Kiyomizu-dera",
+    "at": [
+     135.785,
+     34.9949
+    ],
+    "role": "A temple she visits on pilgrimage"
+   },
+   {
+    "name": "Fushimi Inari shrine",
+    "at": [
+     135.7727,
+     34.9671
+    ],
+    "role": "She envies women who climb its steep paths easily"
+   },
+   {
+    "name": "Hase-dera",
+    "at": [
+     135.904,
+     34.536
+    ],
+    "role": "Pilgrimage temple in the hills of Yamato"
+   },
+   {
+    "name": "Kamo Shrine (Kamigamo)",
+    "at": [
+     135.7525,
+     35.06
+    ],
+    "role": "The Kamo festival processions she describes"
+   }
+  ],
+  "plot": "Some three hundred sections of lists ('Hateful Things', 'Things That Make the Heart Beat Faster', 'Elegant Things'), short essays and anecdotes of life in the household of Empress Teishi, full of wit, opinions and precise observation of nature and people.",
+  "why": "The founding work of the Japanese zuihitsu ('following the brush') essay, and the most personal, sparkling voice of Heian literature.",
+  "details": "Sei Shōnagon served Empress Teishi from about 993 until the empress's death in 1000; the book was completed in the following years. In a famous episode the empress asks how the snow looks on Xianglu Peak, and Shōnagon answers by rolling up the blinds, alluding to a line by Bai Juyi. The title may come from paper given to the empress, which she said she would use as a 'pillow'. Her rivalry with Murasaki Shikibu is a legend of Japanese letters.",
+  "firstLine": {
+   "original": "春はあけぼの。やうやう白くなりゆく山ぎは、すこしあかりて、紫だちたる雲のほそくたなびきたる。",
+   "romanized": "Haru wa akebono. Yōyō shiroku nariyuku yamagiwa, sukoshi akarite, murasaki dachitaru kumo no hosoku tanabikitaru.",
+   "english": "In spring, the dawn. The edge of the mountains slowly growing white, a little light, and thin purple clouds trailing over them.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "empress-teishi",
+    "name": "Empress Teishi",
+    "role": "patron",
+    "text": "Emperor Ichijō's brilliant, witty consort, whose family fell from power.",
+    "at": [
+     135.7621,
+     35.0254
+    ]
+   },
+   {
+    "id": "sei-shonagon",
+    "name": "Sei Shōnagon",
+    "role": "narrator",
+    "text": "The sharp-tongued, learned lady-in-waiting who records everything."
+   },
+   {
+    "id": "fujiwara-no-korechika",
+    "name": "Fujiwara no Korechika",
+    "role": "minor",
+    "text": "The empress's elegant brother, later exiled."
+   }
+  ],
+  "themes": [
+   "court life",
+   "seasons",
+   "taste",
+   "wit"
+  ],
+  "wiki": "The Pillow Book"
+ },
+ {
+  "id": "sei-shonagon--yo-o-komete",
+  "author": "sei-shonagon",
+  "title": "Though You Try in the Deep of Night (Hyakunin Isshu 62)",
+  "original": "夜をこめて (Yo o komete)",
+  "language": "Classical Japanese",
+  "genre": "lyric-poetry",
+  "forms": [
+   "tanka"
+  ],
+  "era": "middle-ages",
+  "movements": [
+   "heian"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "The Ōsaka barrier, between Kyoto and Ōtsu",
+   "at": [
+    135.854,
+    34.993
+   ],
+   "country": "JPN",
+   "text": "The old checkpoint on Ōsaka hill, whose name sounds like 'meeting hill', invoked in a witty exchange of poems at court."
+  },
+  "places": [
+   {
+    "name": "Hangu Pass, China",
+    "at": [
+     110.87,
+     34.63
+    ],
+    "role": "Where the retainer of Lord Mengchang imitated a cock's crow to open the gate before dawn"
+   }
+  ],
+  "plot": "A courtier, Fujiwara no Yukinari, leaves her early, pretending the cock had crowed. She answers that a false cock-crow may have opened China's Hangu Pass for Lord Mengchang, but the barrier of Ōsaka, 'meeting hill', will never let him through.",
+  "why": "Her poem in the Hyakunin Isshu, a perfect example of Heian wit combining Chinese learning and wordplay.",
+  "details": "The allusion is to the Chinese historian Sima Qian's story of Lord Mengchang, whose follower imitated a cockerel so that the guards opened the Hangu Pass and he escaped at night. The poem is number 62 of Fujiwara no Teika's Hundred Poets anthology, and every karuta player knows it. She wrote it in reply to the courtier Fujiwara no Yukinari, who had left her at night with the excuse that the cock had crowed; the exchange is told in The Pillow Book.",
+  "firstLine": {
+   "original": "夜をこめて鳥のそらねははかるともよに逢坂の関はゆるさじ",
+   "romanized": "Yo o komete / tori no sorane wa / hakaru tomo / yo ni Ōsaka no / seki wa yurusaji",
+   "english": "Though you try to trick it with a false cock's crow deep in the night, the barrier of Ōsaka, 'Meeting Hill', will never let you through.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "fujiwara-no-yukinari",
+    "name": "Fujiwara no Yukinari",
+    "role": "addressee",
+    "text": "A courtier and famous calligrapher who exchanged teasing poems with Sei Shōnagon."
+   }
+  ],
+  "themes": [
+   "wit",
+   "love",
+   "wordplay"
+  ]
+ },
+ {
+  "id": "kenko--essays-in-idleness",
+  "author": "kenko",
+  "title": "Essays in Idleness",
+  "original": "徒然草 (Tsurezuregusa)",
+  "language": "Classical Japanese",
+  "year": "1331",
+  "yearApprox": true,
+  "genre": "essays",
+  "forms": [
+   "prose",
+   "first-person"
+  ],
+  "era": "middle-ages",
+  "level": 2,
+  "published": {
+   "place": "Kyoto",
+   "at": [
+    135.7681,
+    35.0116
+   ]
+  },
+  "setting": {
+   "place": "Kyoto and its outskirts",
+   "at": [
+    135.7681,
+    35.0116
+   ],
+   "country": "JPN",
+   "from": "1330",
+   "to": "1332",
+   "approx": true,
+   "text": "The capital and the temples near Narabigaoka, where the monk Kenkō lived, in the age of the Kamakura shogunate's fall."
+  },
+  "places": [
+   {
+    "name": "Ninna-ji",
+    "at": [
+     135.7139,
+     35.031
+    ],
+    "role": "Temple of the monk in a famous comic anecdote"
+   },
+   {
+    "name": "Iwashimizu Hachiman shrine",
+    "at": [
+     135.6996,
+     34.8794
+    ],
+    "role": "The Ninna-ji monk visits only the minor shrines at its foot and goes home without seeing the main one"
+   },
+   {
+    "name": "Narabigaoka",
+    "at": [
+     135.711,
+     35.023
+    ],
+    "role": "The hills where Kenkō had a hermitage"
+   }
+  ],
+  "plot": "243 short sections of reflections, anecdotes and advice by a Buddhist monk: on impermanence, on the beauty of things incomplete and fading, on manners, old customs, good and bad taste, friendship and death.",
+  "why": "A classic of Japanese prose and thought, the source of the aesthetic that values the imperfect, the fleeting and the suggested.",
+  "details": "Kenkō's most famous section asks whether we should look at cherry blossoms only in full bloom and the moon only when cloudless, and praises longing for what is past or not yet come. A legend says the essays were found pasted on the walls of his hut after his death. From the 17th century the book became a school text and shaped Japanese ideas of taste.",
+  "firstLine": {
+   "original": "つれづれなるままに、日暮らし、硯にむかひて、心にうつりゆくよしなし事を、そこはかとなく書きつくれば、あやしうこそものぐるほしけれ。",
+   "romanized": "Tsurezurenaru mama ni, hikurashi, suzuri ni mukaite, kokoro ni utsuriyuku yoshinashigoto o, sokowakatonaku kakitsukureba, ayashū koso monoguruoshikere.",
+   "english": "With nothing to do, all day long before my inkstone, I jot down at random the trifling thoughts that pass through my mind; how strangely mad it feels.",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "花はさかりに、月はくまなきをのみ見るものかは。",
+   "romanized": "Hana wa sakari ni, tsuki wa kumanaki o nomi miru mono ka wa.",
+   "english": "Are we to look at cherry blossoms only in full bloom, and at the moon only when it is cloudless?",
+   "translator": "pack",
+   "source": "Section 137"
+  },
+  "characters": [
+   {
+    "id": "ninnaji-monk",
+    "name": "The monk of Ninna-ji",
+    "role": "comic figure",
+    "text": "An old monk who goes on pilgrimage to Iwashimizu and misses the shrine itself.",
+    "at": [
+     135.7139,
+     35.031
+    ]
+   }
+  ],
+  "themes": [
+   "impermanence",
+   "aesthetics",
+   "Buddhism",
+   "taste"
+  ],
+  "wiki": "Tsurezuregusa"
+ },
+ {
+  "id": "chomei--hojoki",
+  "author": "chomei",
+  "title": "An Account of My Hut (Hōjōki)",
+  "original": "方丈記 (Hōjōki)",
+  "language": "Classical Japanese",
+  "year": "1212",
+  "genre": "essays",
+  "forms": [
+   "prose",
+   "first-person"
+  ],
+  "era": "middle-ages",
+  "level": 2,
+  "published": {
+   "place": "Hino, south-east of Kyoto",
+   "at": [
+    135.815,
+    34.94
+   ]
+  },
+  "setting": {
+   "place": "A ten-foot-square hut at Hino, near Kyoto",
+   "at": [
+    135.815,
+    34.94
+   ],
+   "country": "JPN",
+   "from": "1177",
+   "to": "1212",
+   "approx": false,
+   "text": "The capital ravaged by fire, whirlwind, famine and earthquake in 1177-1185, and the hermit's hut in the hills of Hino where he writes in 1212."
+  },
+  "places": [
+   {
+    "name": "Heian-kyō (Kyoto)",
+    "at": [
+     135.7681,
+     35.0116
+    ],
+    "role": "The capital destroyed by the great fire of 1177, the famine of 1181-82 and the earthquake of 1185"
+   },
+   {
+    "name": "Fukuhara (Kobe)",
+    "at": [
+     135.17,
+     34.69
+    ],
+    "role": "Where the capital was briefly moved in 1180"
+   },
+   {
+    "name": "Shimogamo Shrine",
+    "at": [
+     135.7727,
+     35.039
+    ],
+    "role": "Where Chōmei's family were hereditary priests"
+   }
+  ],
+  "plot": "The flowing river is never the same water: so are people and their houses. Chōmei describes the disasters he has seen in the capital, then his retreat into ever smaller dwellings, ending in a portable hut ten feet square in the hills, where he lives with his books, his lute and the moon, only to wonder at the end whether even his love of the hut is an attachment.",
+  "why": "One of the great works of Japanese prose and of Buddhist reflection on impermanence; its opening is among the most famous lines in Japanese.",
+  "details": "Kamo no Chōmei, a poet and musician passed over for a hereditary priesthood, became a monk and wrote this short work in 1212. Its accounts of the great fire, the whirlwind, the move of the capital to Fukuhara, the famine and the earthquake are precious eyewitness history. It was a model for later recluse literature, and its title, 'record of a ten-foot-square', comes from the hut's size.",
+  "firstLine": {
+   "original": "ゆく河の流れは絶えずして、しかももとの水にあらず。",
+   "romanized": "Yuku kawa no nagare wa taezu shite, shikamo moto no mizu ni arazu.",
+   "english": "The flowing river never ceases, and yet the water is never the same.",
+   "translator": "pack"
+  },
+  "themes": [
+   "impermanence",
+   "disaster",
+   "reclusion",
+   "Buddhism"
+  ],
+  "wiki": "Hōjōki"
+ },
+ {
+  "id": "zeami--atsumori",
+  "author": "zeami",
+  "title": "Atsumori",
+  "original": "敦盛 (Atsumori)",
+  "language": "Japanese (Muromachi)",
+  "genre": "noh",
+  "forms": [
+   "verse",
+   "prose",
+   "chorus"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "noh-kabuki"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Ichi-no-Tani beach, Suma",
+   "at": [
+    135.105,
+    34.645
+   ],
+   "country": "JPN",
+   "from": "1184",
+   "approx": true,
+   "text": "The shore where the young Taira warrior Atsumori was killed in 1184, revisited years later by his slayer, now a monk."
+  },
+  "plot": "Kumagai Naozane, the warrior who killed the teenage Taira no Atsumori at Ichi-no-Tani and became the monk Rensei, returns to pray for him. He meets reapers playing a flute; one stays behind and reveals himself as Atsumori's ghost, who recounts the Taira downfall, the last night's music in camp and his death, then dances and raises his sword in rage before forgiving his killer, who is now his friend in the Buddhist law.",
+  "why": "A masterpiece of the warrior Noh, transforming an episode of The Tale of the Heike into a meditation on violence, art and forgiveness.",
+  "details": "In the Heike, Kumagai pities the boy but kills him to spare him a crueller death, finds a flute in his sash and renounces the world. Zeami's two-part 'dream play' (mugen noh) shows the ghost in the second half. Suma-dera temple claims Atsumori's flute, and the story was also retold in kabuki and in Oda Nobunaga's favourite kōwaka ballad 'Atsumori'.",
+  "characters": [
+   {
+    "id": "rensei",
+    "name": "Rensei (Kumagai Naozane)",
+    "role": "waki (secondary actor)",
+    "text": "The Minamoto warrior who killed Atsumori and became a monk out of remorse.",
+    "at": [
+     135.105,
+     34.645
+    ]
+   },
+   {
+    "id": "atsumori",
+    "name": "Taira no Atsumori",
+    "role": "shite (main actor)",
+    "text": "The ghost of a gifted young flute player killed in battle.",
+    "at": [
+     135.105,
+     34.645
+    ]
+   }
+  ],
+  "themes": [
+   "war",
+   "remorse",
+   "forgiveness",
+   "music"
+  ]
+ },
+ {
+  "id": "zeami--izutsu",
+  "author": "zeami",
+  "title": "Izutsu (The Well-Curb)",
+  "original": "井筒 (Izutsu)",
+  "language": "Japanese (Muromachi)",
+  "genre": "noh",
+  "forms": [
+   "verse",
+   "prose",
+   "chorus",
+   "intertextuality"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "noh-kabuki"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Ariwara Temple, Isonokami (Tenri), Nara",
+   "at": [
+    135.83,
+    34.6
+   ],
+   "country": "JPN",
+   "text": "The ruined temple said to stand on the site of the poet Ariwara no Narihira's house, on an autumn night."
+  },
+  "plot": "A travelling monk at the Ariwara Temple meets a village woman drawing water for Narihira's grave. She tells the story of two children who played by a well-curb, measured their heights against it and grew up to marry, and reveals that she is the ghost of the wife. Wearing Narihira's robe and cap, she dances and leans over the well, sees her husband's face in her own reflection, and fades at dawn.",
+  "why": "Zeami considered it one of his best plays; it is the purest example of yūgen, mysterious grace, in Noh.",
+  "details": "The play is based on episode 23 of The Tales of Ise, in which childhood sweethearts exchange poems about the well-curb. The climax, where the woman dressed as her husband looks into the well and sees him, is one of the most celebrated moments in Japanese theatre. Zeami's son Motomasa and later dramatists wrote many similar 'woman plays'.",
+  "characters": [
+   {
+    "id": "the-monk",
+    "name": "The travelling monk",
+    "role": "waki (secondary actor)",
+    "text": "A pilgrim who prays at the temple and dreams the ghost's dance."
+   },
+   {
+    "id": "ki-no-aritsune-daughter",
+    "name": "The daughter of Ki no Aritsune (the woman of the well)",
+    "role": "shite (main actor)",
+    "text": "Narihira's wife, whose ghost still longs for him.",
+    "at": [
+     135.83,
+     34.6
+    ]
+   },
+   {
+    "id": "ariwara-no-narihira",
+    "name": "Ariwara no Narihira",
+    "role": "remembered",
+    "text": "The great 9th-century poet and lover of The Tales of Ise."
+   }
+  ],
+  "themes": [
+   "love",
+   "memory",
+   "ghosts",
+   "yūgen"
+  ]
+ },
+ {
+  "id": "zeami--fushikaden",
+  "author": "zeami",
+  "title": "Style and the Flower (Fūshikaden)",
+  "original": "風姿花伝 (Fūshikaden)",
+  "language": "Japanese (Muromachi)",
+  "year": "1400",
+  "yearApprox": true,
+  "genre": "other",
+  "forms": [
+   "prose"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "noh-kabuki"
+  ],
+  "level": 3,
+  "places": [
+   {
+    "name": "Imagumano Shrine, Kyoto",
+    "at": [
+     135.774,
+     34.985
+    ],
+    "role": "Where Zeami's father performed before the young shogun Ashikaga Yoshimitsu in 1374"
+   },
+   {
+    "name": "Kyoto",
+    "at": [
+     135.7681,
+     35.0116
+    ],
+    "role": "The shogun's capital, centre of Zeami's career"
+   }
+  ],
+  "plot": "A secret treatise for Zeami's heirs on how to train a Noh actor from age seven to old age, how to imitate characters (monomane), how to build a programme and above all how to achieve 'the flower' (hana), the quality of fascination that makes an audience marvel.",
+  "why": "The first great work of theatre theory in Japan, often compared to Aristotle's Poetics; it defines yūgen and the 'flower' of performance.",
+  "details": "Written in stages from about 1400 and passed down secretly within the Kanze family, it was published only in 1909. Its sayings are still quoted by artists and business leaders, as is Zeami's maxim from a later treatise, 'never forget the beginner's mind'. Its central idea is hana, the 'flower', the freshness and surprise that a performer must create for the audience at every stage of life; another famous maxim says that 'what is hidden is the flower'.",
+  "quote": {
+   "original": "秘すれば花なり。秘せずは花なるべからず。",
+   "romanized": "Hisureba hana nari. Hisezu wa hana narubekarazu.",
+   "english": "What is hidden is the flower; what is not hidden cannot be the flower.",
+   "translator": "pack"
+  },
+  "themes": [
+   "acting",
+   "beauty",
+   "secrecy",
+   "training"
+  ],
+  "wiki": "Fūshikaden"
+ },
+ {
+  "id": "basho--narrow-road-to-the-deep-north",
+  "author": "basho",
+  "title": "The Narrow Road to the Deep North",
+  "original": "おくのほそ道 (Oku no hosomichi)",
+  "language": "Japanese",
+  "year": "1702",
+  "genre": "travel-diary",
+  "forms": [
+   "prose",
+   "haiku",
+   "first-person"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "haikai"
+  ],
+  "level": 1,
+  "published": {
+   "place": "Kyoto",
+   "at": [
+    135.7681,
+    35.0116
+   ]
+  },
+  "setting": {
+   "place": "Northern Honshu, from Edo to Ōgaki",
+   "at": [
+    140.5,
+    38.0
+   ],
+   "country": "JPN",
+   "from": "1689",
+   "to": "1689",
+   "approx": false,
+   "text": "A walking journey of about 150 days and some 2,400 km through the northern provinces in spring to autumn 1689."
+  },
+  "places": [
+   {
+    "name": "Matsushima",
+    "at": [
+     141.064,
+     38.368
+    ],
+    "role": "The pine-covered islands, one of Japan's Three Views, that leave Bashō almost speechless"
+   },
+   {
+    "name": "Hiraizumi",
+    "at": [
+     141.117,
+     38.989
+    ],
+    "role": "Ruins of the Fujiwara and of Yoshitsune's last stand: 'summer grasses'"
+   },
+   {
+    "name": "Ryūshaku-ji (Yamadera)",
+    "at": [
+     140.437,
+     38.313
+    ],
+    "role": "Mountain temple of the cicada haiku"
+   },
+   {
+    "name": "Kisakata",
+    "at": [
+     139.907,
+     39.205
+    ],
+    "role": "A lagoon of islets he compares to the beauty Xi Shi"
+   },
+   {
+    "name": "Izumozaki, facing Sado",
+    "at": [
+     138.708,
+     37.53
+    ],
+    "role": "'Rough sea: stretching out over Sado, the River of Heaven'"
+   },
+   {
+    "name": "Ōgaki",
+    "at": [
+     136.612,
+     35.359
+    ],
+    "role": "The journey's end"
+   }
+  ],
+  "journey": [
+   {
+    "place": "Fukagawa, Edo",
+    "at": [
+     139.796,
+     35.683
+    ],
+    "text": "Bashō sells his hut and sets out with his disciple Sora in late spring 1689."
+   },
+   {
+    "place": "Senju",
+    "at": [
+     139.804,
+     35.749
+    ],
+    "text": "Friends see them off; tears at the first parting."
+   },
+   {
+    "place": "Nikkō",
+    "at": [
+     139.6,
+     36.758
+    ],
+    "text": "The shrines of the Tokugawa and the green leaves in sunlight."
+   },
+   {
+    "place": "Kurobane",
+    "at": [
+     140.128,
+     36.865
+    ],
+    "text": "A long stay with patrons and visits to temples."
+   },
+   {
+    "place": "Shirakawa barrier",
+    "at": [
+     140.231,
+     37.046
+    ],
+    "text": "The gate to the 'deep north', famed in old poetry."
+   },
+   {
+    "place": "Matsushima",
+    "at": [
+     141.064,
+     38.368
+    ],
+    "text": "Islands too beautiful for a poem."
+   },
+   {
+    "place": "Hiraizumi",
+    "at": [
+     141.117,
+     38.989
+    ],
+    "text": "Summer grasses over warriors' dreams."
+   },
+   {
+    "place": "Ryūshaku-ji (Yamadera)",
+    "at": [
+     140.437,
+     38.313
+    ],
+    "text": "The cicada's voice seeps into the rocks."
+   },
+   {
+    "place": "Mogami River",
+    "at": [
+     140.37,
+     38.6
+    ],
+    "text": "'Gathering the rains of the fifth month, how swift the Mogami River.'"
+   },
+   {
+    "place": "Mount Haguro (Dewa Sanzan)",
+    "at": [
+     139.98,
+     38.7
+    ],
+    "text": "Pilgrimage to the three sacred mountains of Dewa."
+   },
+   {
+    "place": "Kisakata",
+    "at": [
+     139.907,
+     39.205
+    ],
+    "text": "The northernmost point, a lagoon of misty islands."
+   },
+   {
+    "place": "Izumozaki",
+    "at": [
+     138.708,
+     37.53
+    ],
+    "text": "The Milky Way over the sea toward Sado Island."
+   },
+   {
+    "place": "Kanazawa",
+    "at": [
+     136.656,
+     36.561
+    ],
+    "text": "He mourns a young poet who died before his arrival."
+   },
+   {
+    "place": "Yamanaka hot springs",
+    "at": [
+     136.36,
+     36.25
+    ],
+    "text": "Sora falls ill and goes on ahead; another parting."
+   },
+   {
+    "place": "Tsuruga",
+    "at": [
+     136.056,
+     35.645
+    ],
+    "text": "The harvest moon is hidden by rain."
+   },
+   {
+    "place": "Ōgaki",
+    "at": [
+     136.612,
+     35.359
+    ],
+    "text": "Friends gather; he sets off again toward Ise."
+   }
+  ],
+  "plot": "In the spring of 1689 Bashō leaves his hut in Edo with his disciple Sora to walk through the remote north, visiting places famous in poetry and history. In prose and haiku he records shrines, battlefields, landscapes, hosts and partings, and the journey becomes a pilgrimage through time and the art of poetry.",
+  "why": "The most famous work of Japanese literature after the Genji and the model of haibun, prose interwoven with haiku; its route is still walked by pilgrims.",
+  "details": "Bashō polished the text for years after the journey, and it was published in 1702, after his death. The discovery of Sora's travel diary in the 20th century showed that he rearranged and invented events for artistic effect. The opening, on months and days as eternal travellers, echoes Li Bai, and at Hiraizumi Bashō quotes Du Fu's 'The state is shattered; mountains and rivers remain'.",
+  "firstLine": {
+   "original": "月日は百代の過客にして、行かふ年も又旅人也。",
+   "romanized": "Tsukihi wa hakutai no kakaku ni shite, ikikau toshi mo mata tabibito nari.",
+   "english": "The months and days are travellers of a hundred ages, and the years that come and go are also voyagers.",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "荒海や佐渡によこたふ天河",
+   "romanized": "Araumi ya / Sado ni yokotau / Amanogawa",
+   "english": "Rough sea: stretching out over Sado, the River of Heaven.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "basho",
+    "name": "Matsuo Bashō",
+    "role": "narrator",
+    "text": "The poet, aged 45, travelling as a pilgrim in monk's robes.",
+    "at": [
+     139.796,
+     35.683
+    ]
+   },
+   {
+    "id": "sora",
+    "name": "Kawai Sora",
+    "role": "companion",
+    "text": "His disciple and travelling companion, who kept his own diary of the journey."
+   }
+  ],
+  "themes": [
+   "travel",
+   "impermanence",
+   "poetry",
+   "nature"
+  ],
+  "wiki": "Oku no Hosomichi"
+ },
+ {
+  "id": "basho--old-pond",
+  "author": "basho",
+  "title": "The Old Pond",
+  "original": "古池や (Furuike ya)",
+  "language": "Japanese",
+  "year": "1686",
+  "genre": "haiku",
+  "forms": [
+   "haiku"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "haikai"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Bashō's hut at Fukagawa, Edo",
+   "at": [
+    139.796,
+    35.683
+   ],
+   "country": "JPN",
+   "from": "1686",
+   "approx": false,
+   "text": "A pond near the poet's hut on the Sumida River in spring 1686."
+  },
+  "plot": "An old pond; a frog jumps in; the sound of water.",
+  "why": "The most famous haiku ever written, the emblem of Bashō's style and of the whole form.",
+  "details": "Classical poets had praised frogs for their singing; Bashō chose instead the plop of one frog into still water, uniting the timeless (the old pond) and the instant (the sound). A disciple recorded that his pupil Kikaku suggested beginning with 'kerria roses' but Bashō chose 'old pond'. The poem appeared in 1686 and has been translated hundreds of times; many find a Zen moment of awakening in it.",
+  "firstLine": {
+   "original": "古池や蛙飛び込む水の音",
+   "romanized": "Furuike ya / kawazu tobikomu / mizu no oto",
+   "english": "The old pond: a frog jumps in, the sound of water.",
+   "translator": "pack"
+  },
+  "themes": [
+   "nature",
+   "stillness",
+   "the moment",
+   "Zen"
+  ]
+ },
+ {
+  "id": "basho--bleached-bones",
+  "author": "basho",
+  "title": "Journal of Bleached Bones in a Field",
+  "original": "野ざらし紀行 (Nozarashi kikō)",
+  "language": "Japanese",
+  "year": "1685",
+  "genre": "travel-diary",
+  "forms": [
+   "prose",
+   "haiku",
+   "first-person"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "haikai"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "From Edo to Ise, Iga, Yoshino, Nagoya and Kyoto",
+   "at": [
+    136.1316,
+    34.7686
+   ],
+   "country": "JPN",
+   "from": "1684",
+   "to": "1685",
+   "approx": false,
+   "text": "Bashō's first great journey, from autumn 1684 to spring 1685, including a visit to his late mother's home."
+  },
+  "journey": [
+   {
+    "place": "Fukagawa, Edo",
+    "at": [
+     139.796,
+     35.683
+    ],
+    "text": "He sets out in autumn ready to die by the road and leave his bones bleaching in a field."
+   },
+   {
+    "place": "Mount Fuji",
+    "at": [
+     138.7274,
+     35.3606
+    ],
+    "text": "Fuji hidden in misty rain; he meets an abandoned child by the Fuji River."
+   },
+   {
+    "place": "Ise Shrine",
+    "at": [
+     136.725,
+     34.455
+    ],
+    "text": "He visits the great shrine dressed as a monk."
+   },
+   {
+    "place": "Iga-Ueno",
+    "at": [
+     136.1316,
+     34.7686
+    ],
+    "text": "His brother shows him a lock of their dead mother's white hair."
+   },
+   {
+    "place": "Yoshino",
+    "at": [
+     135.86,
+     34.37
+    ],
+    "text": "Mountains of cherry blossoms and the hermitage of the poet Saigyō."
+   },
+   {
+    "place": "Ōgaki",
+    "at": [
+     136.612,
+     35.359
+    ],
+    "text": "With friends, he says he did not die after all."
+   },
+   {
+    "place": "Nagoya",
+    "at": [
+     136.9066,
+     35.1815
+    ],
+    "text": "Linked-verse sessions that produced the anthology 'Winter Days'."
+   },
+   {
+    "place": "Kyoto",
+    "at": [
+     135.7681,
+     35.0116
+    ],
+    "text": "Spring in the capital before the return to Edo."
+   }
+  ],
+  "plot": "Bashō sets out expecting to die on the road, his bones bleaching in the fields. He visits Ise, his home town where his brother shows him their mother's white hair, the cherry mountains of Yoshino and friends in Ōgaki and Nagoya, writing haiku along the way.",
+  "why": "The first of Bashō's travel journals and the beginning of his mature style.",
+  "details": "The title comes from the opening haiku. During this journey Bashō's linked-verse sessions in Nagoya produced 'Fuyu no hi' (Winter Days), considered the first anthology in the new Bashō style. He was accompanied for part of the way by his disciple Chiri. The journey of 1684-1685 took him west from Edo along the Tōkaidō to his home town of Ueno in Iga, where his brother showed him a lock of their late mother's white hair, and on to Yoshino, Kyoto and Nagoya.",
+  "firstLine": {
+   "original": "野ざらしを心に風のしむ身かな",
+   "romanized": "Nozarashi o / kokoro ni kaze no / shimu mi kana",
+   "english": "Bleached bones in a field in my heart: the wind pierces my body.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "basho",
+    "name": "Matsuo Bashō",
+    "role": "narrator",
+    "text": "The poet at forty, setting out on his first great journey."
+   },
+   {
+    "id": "chiri",
+    "name": "Naemura Chiri",
+    "role": "companion",
+    "text": "A disciple who travelled with him for part of the journey."
+   }
+  ],
+  "themes": [
+   "travel",
+   "death",
+   "family",
+   "poetry"
+  ]
+ },
+ {
+  "id": "basho--summer-grasses",
+  "author": "basho",
+  "title": "Summer Grasses (Hiraizumi)",
+  "original": "夏草や (Natsukusa ya)",
+  "language": "Japanese",
+  "year": "1689",
+  "genre": "haiku",
+  "forms": [
+   "haiku"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "haikai"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Hiraizumi, Iwate",
+   "at": [
+    141.117,
+    38.989
+   ],
+   "country": "JPN",
+   "from": "1189",
+   "approx": false,
+   "text": "The ruins of the Fujiwara capital where Minamoto no Yoshitsune died in 1189, visited by Bashō five centuries later."
+  },
+  "places": [
+   {
+    "name": "Takadachi, Hiraizumi",
+    "at": [
+     141.122,
+     38.993
+    ],
+    "role": "The hill where Yoshitsune and Benkei made their last stand"
+   }
+  ],
+  "plot": "Summer grasses: all that remains of warriors' dreams.",
+  "why": "The great haiku of history and transience, written at one of the most poignant sites of Japanese legend.",
+  "details": "In The Narrow Road to the Deep North Bashō climbs to the site of Yoshitsune's last stand, sees the grass over the ruins of the northern Fujiwara, quotes Du Fu's 'The state is shattered; mountains and rivers remain', and weeps. Hiraizumi's temples are now a UNESCO World Heritage Site. The 'warriors' dreams' are those of Yoshitsune and his loyal followers, such as the giant monk Benkei, who died here in 1189.",
+  "firstLine": {
+   "original": "夏草や兵どもが夢の跡",
+   "romanized": "Natsukusa ya / tsuwamonodomo ga / yume no ato",
+   "english": "Summer grasses: all that remains of warriors' dreams.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "minamoto-no-yoshitsune",
+    "name": "Minamoto no Yoshitsune",
+    "role": "remembered hero",
+    "text": "The tragic general of the Genpei War, hunted down by his brother and killed at Hiraizumi.",
+    "at": [
+     141.122,
+     38.993
+    ]
+   },
+   {
+    "id": "basho",
+    "name": "Matsuo Bashō",
+    "role": "speaker",
+    "text": "The poet, who sits on his hat and weeps over the ruins of Hiraizumi.",
+    "at": [
+     141.117,
+     38.989
+    ]
+   }
+  ],
+  "themes": [
+   "transience",
+   "war",
+   "history",
+   "nature"
+  ]
+ },
+ {
+  "id": "basho--cicada-yamadera",
+  "author": "basho",
+  "title": "Stillness: The Cicada at Yamadera",
+  "original": "閑さや (Shizukasa ya)",
+  "language": "Japanese",
+  "year": "1689",
+  "genre": "haiku",
+  "forms": [
+   "haiku"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "haikai"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Ryūshaku-ji (Yamadera), Yamagata",
+   "at": [
+    140.437,
+    38.313
+   ],
+   "country": "JPN",
+   "from": "1689",
+   "approx": false,
+   "text": "A temple of steep rocks and pines, visited at dusk in summer 1689."
+  },
+  "plot": "Stillness: seeping into the rocks, the cicada's voice.",
+  "why": "A celebrated paradox of sound making silence deeper, and one of the best-known haiku of The Narrow Road to the Deep North.",
+  "details": "Bashō climbed the stone steps of the mountain temple on the 27th day of the fifth month. A famous debate between the poet Saitō Mokichi and the critic Komiya Toyotaka argued about which species of cicada he heard. A statue of Bashō and his poem stone stand at the temple today.",
+  "firstLine": {
+   "original": "閑さや岩にしみ入る蝉の声",
+   "romanized": "Shizukasa ya / iwa ni shimiiru / semi no koe",
+   "english": "Stillness: seeping into the rocks, the cicada's voice.",
+   "translator": "pack"
+  },
+  "themes": [
+   "silence",
+   "nature",
+   "the sacred"
+  ]
+ },
+ {
+  "id": "basho--crow-on-a-withered-branch",
+  "author": "basho",
+  "title": "A Crow on a Withered Branch",
+  "original": "枯枝に (Kareeda ni)",
+  "language": "Japanese",
+  "year": "1680",
+  "yearApprox": true,
+  "genre": "haiku",
+  "forms": [
+   "haiku"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "haikai"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Edo",
+   "at": [
+    139.6917,
+    35.6895
+   ],
+   "country": "JPN",
+   "text": "An autumn evening, around the time Bashō moved to his Fukagawa hut."
+  },
+  "plot": "On a withered branch a crow has settled: autumn evening.",
+  "why": "An early masterpiece in which Bashō found his mature voice of loneliness and quiet (sabi).",
+  "details": "The image of a crow on a bare branch at dusk recalls Chinese ink painting, and Bashō himself painted it. Its quiet desolation became a model for the aesthetic of sabi, the beauty of age and solitude. An earlier, longer version of the poem exists, and Bashō trimmed it into its famous form. The phrase 'aki no kure' can mean both 'autumn evening' and 'the end of autumn', an ambiguity much discussed by commentators.",
+  "firstLine": {
+   "original": "枯枝に烏のとまりけり秋の暮",
+   "romanized": "Kareeda ni / karasu no tomarikeri / aki no kure",
+   "english": "On a withered branch a crow has settled: autumn evening.",
+   "translator": "pack"
+  },
+  "themes": [
+   "solitude",
+   "autumn",
+   "sabi"
+  ]
+ },
+ {
+  "id": "basho--sick-on-a-journey",
+  "author": "basho",
+  "title": "Sick on a Journey (Bashō's last poem)",
+  "original": "旅に病んで (Tabi ni yande)",
+  "language": "Japanese",
+  "year": "1694",
+  "genre": "haiku",
+  "forms": [
+   "haiku"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "haikai"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Osaka",
+   "at": [
+    135.5,
+    34.686
+   ],
+   "country": "JPN",
+   "from": "1694",
+   "approx": false,
+   "text": "A rented room in Osaka in autumn 1694, four days before the poet's death."
+  },
+  "plot": "Sick on a journey, my dreams go wandering over withered fields.",
+  "why": "Bashō's last haiku, usually read as his farewell to the world; it sums up a life lived as a journey.",
+  "details": "Bashō fell ill with a stomach complaint in Osaka on his way west and dictated this poem to his disciples. He died a few days later and, as he wished, was buried at Gichū-ji temple in Ōtsu, beside the tomb of the warrior Kiso Yoshinaka. It is traditionally treated as his death poem (jisei), and the image of dreams still wandering over withered fields sums up a life spent on the road.",
+  "firstLine": {
+   "original": "旅に病んで夢は枯野をかけ廻る",
+   "romanized": "Tabi ni yande / yume wa kareno o / kakemeguru",
+   "english": "Sick on a journey, my dreams go wandering over withered fields.",
+   "translator": "pack"
+  },
+  "themes": [
+   "death",
+   "travel",
+   "dreams"
+  ]
+ },
+ {
+  "id": "saikaku--life-of-an-amorous-man",
+  "author": "saikaku",
+  "title": "The Life of an Amorous Man",
+  "original": "好色一代男 (Kōshoku ichidai otoko)",
+  "language": "Japanese",
+  "year": "1682",
+  "genre": "novel",
+  "forms": [
+   "prose",
+   "satire"
+  ],
+  "era": "enlightenment",
+  "level": 2,
+  "published": {
+   "place": "Osaka",
+   "at": [
+    135.5023,
+    34.6937
+   ]
+  },
+  "setting": {
+   "place": "The pleasure quarters of Kyoto, Osaka and Edo",
+   "at": [
+    135.742,
+    34.993
+   ],
+   "country": "JPN",
+   "from": "1600",
+   "to": "1680",
+   "approx": true,
+   "text": "Merchant Japan of the 17th century, from provincial towns to the licensed quarters of the three great cities."
+  },
+  "places": [
+   {
+    "name": "Shimabara, Kyoto",
+    "at": [
+     135.742,
+     34.993
+    ],
+    "role": "Kyoto's licensed pleasure quarter"
+   },
+   {
+    "name": "Shinmachi, Osaka",
+    "at": [
+     135.49,
+     34.675
+    ],
+    "role": "Osaka's pleasure quarter"
+   },
+   {
+    "name": "Yoshiwara, Edo",
+    "at": [
+     139.793,
+     35.722
+    ],
+    "role": "Edo's pleasure quarter"
+   }
+  ],
+  "plot": "In 54 chapters, one for each year from age seven to sixty, the rich merchant's son Yonosuke pursues love with 3,742 women and 725 boys, squanders and inherits fortunes and visits the great courtesans of the three cities. At sixty he sails away with friends on a ship loaded with aphrodisiacs to look for the legendary Island of Women.",
+  "why": "The first ukiyo-zōshi, 'books of the floating world', which founded popular fiction for the merchant class of Edo Japan.",
+  "details": "Saikaku, a prolific haikai poet, wrote it as a playful parody of The Tale of Genji, whose 54 chapters it imitates. Its fast, allusive prose and frank humour made it a best-seller, and it was illustrated, imitated and sequelled. It marks the moment when townsmen, not aristocrats, became the heroes of Japanese literature.",
+  "characters": [
+   {
+    "id": "yonosuke",
+    "name": "Yonosuke",
+    "role": "protagonist",
+    "text": "A merchant's son devoted to love and pleasure from childhood to old age.",
+    "at": [
+     135.742,
+     34.993
+    ]
+   }
+  ],
+  "themes": [
+   "pleasure",
+   "the floating world",
+   "money",
+   "parody"
+  ]
+ },
+ {
+  "id": "saikaku--five-women-who-loved-love",
+  "author": "saikaku",
+  "title": "Five Women Who Loved Love",
+  "original": "好色五人女 (Kōshoku gonin onna)",
+  "language": "Japanese",
+  "year": "1686",
+  "genre": "short-stories",
+  "forms": [
+   "prose"
+  ],
+  "era": "enlightenment",
+  "level": 2,
+  "published": {
+   "place": "Osaka",
+   "at": [
+    135.5023,
+    34.6937
+   ]
+  },
+  "setting": {
+   "place": "Towns across Japan, from Himeji to Edo and Kagoshima",
+   "at": [
+    134.6939,
+    34.8394
+   ],
+   "country": "JPN",
+   "from": "1660",
+   "to": "1686",
+   "approx": true,
+   "text": "Five love stories based on real scandals of the 1660s-1680s among townspeople."
+  },
+  "places": [
+   {
+    "name": "Himeji",
+    "at": [
+     134.6939,
+     34.8394
+    ],
+    "role": "Onatsu and the clerk Seijūrō"
+   },
+   {
+    "name": "Kyoto",
+    "at": [
+     135.7681,
+     35.0116
+    ],
+    "role": "Osan, the calendar-maker's wife, and the clerk Moemon"
+   },
+   {
+    "name": "Edo",
+    "at": [
+     139.6917,
+     35.6895
+    ],
+    "role": "Oshichi, the greengrocer's daughter, who sets a fire to see her lover again"
+   },
+   {
+    "name": "Kagoshima (Satsuma)",
+    "at": [
+     130.5571,
+     31.5966
+    ],
+    "role": "Oman and Gengobei, the only story with a happy ending"
+   }
+  ],
+  "plot": "Five townswomen defy convention for love: Onatsu, whose lover is executed; Osen, the cooper's wife; Osan, who elopes with her husband's clerk and is crucified; Oshichi, who sets fire to her house in Edo in the hope of meeting her lover again and is burned at the stake; and Oman, who disguises herself as a boy to win a man devoted to boys, and ends happily married.",
+  "why": "A sympathetic portrait of women's passion and its cost in a rigid society; the stories became sources for kabuki and puppet plays.",
+  "details": "Saikaku based each tale on recent real events known to his readers through ballads and gossip. Yaoya Oshichi, executed in 1683, became a folk heroine of countless plays and prints. His mixture of realism, humour and compassion made the book a classic of Edo fiction. Published in 1686, four of the five tales end in death or execution, but the last, about the passionate Oman and the man she loves, ends happily.",
+  "characters": [
+   {
+    "id": "oshichi",
+    "name": "Oshichi",
+    "role": "heroine",
+    "text": "The sixteen-year-old greengrocer's daughter of Edo who commits arson for love.",
+    "at": [
+     139.76,
+     35.708
+    ]
+   },
+   {
+    "id": "osan",
+    "name": "Osan",
+    "role": "heroine",
+    "text": "A calendar-maker's wife of Kyoto who becomes the lover of the clerk Moemon."
+   },
+   {
+    "id": "oman",
+    "name": "Oman",
+    "role": "heroine",
+    "text": "A girl of Satsuma who wins the monk Gengobei by disguise."
+   }
+  ],
+  "themes": [
+   "love",
+   "transgression",
+   "women",
+   "punishment"
+  ]
+ },
+ {
+  "id": "saikaku--japanese-family-storehouse",
+  "author": "saikaku",
+  "title": "The Japanese Family Storehouse",
+  "original": "日本永代蔵 (Nippon eitaigura)",
+  "language": "Japanese",
+  "year": "1688",
+  "genre": "short-stories",
+  "forms": [
+   "prose",
+   "satire"
+  ],
+  "era": "enlightenment",
+  "level": 3,
+  "published": {
+   "place": "Osaka",
+   "at": [
+    135.5023,
+    34.6937
+   ]
+  },
+  "setting": {
+   "place": "Osaka, Kyoto, Edo and provincial towns",
+   "at": [
+    135.5023,
+    34.6937
+   ],
+   "country": "JPN",
+   "from": "1650",
+   "to": "1688",
+   "approx": true,
+   "text": "The commercial Japan of the late 17th century, booming with trade and credit."
+  },
+  "places": [
+   {
+    "name": "Nihonbashi, Edo",
+    "at": [
+     139.774,
+     35.686
+    ],
+    "role": "Where the Mitsui family's Echigoya draper's shop sold for cash at fixed prices"
+   }
+  ],
+  "plot": "Thirty stories of townsmen who make and lose fortunes through thrift, ingenuity, luck or folly, offered half-seriously as a guide to getting rich.",
+  "why": "The first major literary work about money and business in Japan, a vivid portrait of the rise of the merchant class.",
+  "details": "Saikaku shows a world in which wealth, not birth, decides a man's worth. One story praises the Mitsui family's innovation of selling cloth for cash at marked prices in Edo, the origin of the later Mitsukoshi department store. The stories are both admiring and ironic about the merchants' worship of money.",
+  "themes": [
+   "money",
+   "commerce",
+   "thrift",
+   "fortune"
+  ]
+ },
+ {
+  "id": "chikamatsu--love-suicides-at-sonezaki",
+  "author": "chikamatsu",
+  "title": "The Love Suicides at Sonezaki",
+  "original": "曾根崎心中 (Sonezaki shinjū)",
+  "language": "Japanese",
+  "year": "1703",
+  "genre": "drama",
+  "forms": [
+   "verse",
+   "prose",
+   "chorus"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "noh-kabuki"
+  ],
+  "level": 1,
+  "published": {
+   "place": "Takemoto-za theatre, Dōtonbori, Osaka",
+   "at": [
+    135.501,
+    34.6687
+   ]
+  },
+  "setting": {
+   "place": "Osaka",
+   "at": [
+    135.5023,
+    34.6937
+   ],
+   "country": "JPN",
+   "from": "1703",
+   "approx": false,
+   "text": "The merchant city of Osaka in spring 1703, a month after a real double suicide."
+  },
+  "places": [
+   {
+    "name": "Ikutama Shrine",
+    "at": [
+     135.515,
+     34.661
+    ],
+    "role": "Where Tokubei learns he has been cheated by his friend Kuheiji"
+   },
+   {
+    "name": "Sonezaki woods (Tsuyu no Tenjin shrine)",
+    "at": [
+     135.5005,
+     34.7015
+    ],
+    "role": "Where the lovers die; the shrine is now known as 'Ohatsu Tenjin'"
+   },
+   {
+    "name": "Dōtonbori, Osaka",
+    "at": [
+     135.501,
+     34.6687
+    ],
+    "role": "The Takemoto-za puppet theatre where the play opened"
+   }
+  ],
+  "plot": "Tokubei, a soy-sauce merchant's clerk, loves the courtesan Ohatsu but is swindled by his friend Kuheiji, who publicly humiliates him as a thief. With no way to clear his name or buy Ohatsu's freedom, the lovers slip out at night and walk to the Sonezaki woods, where they die together, hoping to be united in the next world.",
+  "why": "The first 'domestic' (sewamono) play about ordinary townspeople in Japanese theatre, written for the puppets of bunraku; its success started a fashion for love-suicide dramas.",
+  "details": "Chikamatsu wrote it within weeks of a real double suicide earlier that spring, for the chanter Takemoto Gidayū. Its michiyuki, the lovers' poetic journey to death, is among the most beautiful passages in Japanese. Real suicides imitating such plays led the shogunate to ban them in the 1720s. Little performed for two centuries, it was revived in the 1950s and is now a classic of both bunraku and kabuki.",
+  "firstLine": {
+   "original": "此の世の名残、夜も名残。死に行く身をたとふれば、あだしが原の道の霜。",
+   "romanized": "Kono yo no nagori, yo mo nagori. Shini ni yuku mi o tatoureba, Adashigahara no michi no shimo.",
+   "english": "Farewell to this world, and farewell to the night. Those who go to their death are like the frost on the road to Adashi Plain.",
+   "translator": "pack",
+   "note": "Opening of the lovers' journey (michiyuki)"
+  },
+  "characters": [
+   {
+    "id": "tokubei",
+    "name": "Tokubei",
+    "role": "hero",
+    "text": "A young clerk in a soy-sauce shop, honest and desperate.",
+    "at": [
+     135.5005,
+     34.7015
+    ]
+   },
+   {
+    "id": "ohatsu",
+    "name": "Ohatsu",
+    "role": "heroine",
+    "text": "A courtesan of the Tenmaya house, braver and more resolute than her lover.",
+    "at": [
+     135.5005,
+     34.7015
+    ]
+   },
+   {
+    "id": "kuheiji",
+    "name": "Kuheiji",
+    "role": "villain",
+    "text": "A false friend who borrows Tokubei's money and denies the debt."
+   }
+  ],
+  "themes": [
+   "love",
+   "honour",
+   "money",
+   "death"
+  ],
+  "wiki": "The Love Suicides at Sonezaki"
+ },
+ {
+  "id": "chikamatsu--battles-of-coxinga",
+  "author": "chikamatsu",
+  "title": "The Battles of Coxinga",
+  "original": "国性爺合戦 (Kokusen'ya kassen)",
+  "language": "Japanese",
+  "year": "1715",
+  "genre": "drama",
+  "forms": [
+   "verse",
+   "prose",
+   "chorus"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "noh-kabuki"
+  ],
+  "level": 3,
+  "published": {
+   "place": "Takemoto-za theatre, Osaka",
+   "at": [
+    135.501,
+    34.6687
+   ]
+  },
+  "setting": {
+   "place": "Hirado and Ming China",
+   "at": [
+    118.7969,
+    32.0603
+   ],
+   "country": "CHN",
+   "from": "1644",
+   "to": "1662",
+   "approx": true,
+   "text": "The fall of the Ming dynasty to the Manchus in the mid-17th century, seen through the deeds of a half-Chinese, half-Japanese hero."
+  },
+  "places": [
+   {
+    "name": "Hirado, Nagasaki",
+    "at": [
+     129.55,
+     33.368
+    ],
+    "role": "The hero's birthplace, where his Chinese father lived in exile"
+   },
+   {
+    "name": "Nanjing",
+    "at": [
+     118.7969,
+     32.0603
+    ],
+    "role": "The Ming capital he fights to restore"
+   }
+  ],
+  "plot": "Watōnai, son of a Chinese exile and a Japanese woman, sails from Hirado to China to restore the fallen Ming dynasty. He subdues a tiger in a bamboo forest with a charm from Ise, wins over his half-sister's husband, the general Kanki, after his mother and his half-sister sacrifice themselves, and leads the loyalists to victory.",
+  "why": "Chikamatsu's greatest popular success: it ran for seventeen months, longer than any play before it, and is still performed in kabuki and bunraku.",
+  "details": "Watōnai is based on Zheng Chenggong (Koxinga), a real Ming loyalist born in Hirado in 1624 to a Chinese merchant-pirate and a Japanese mother, who drove the Dutch from Taiwan in 1662. The play mixes spectacle, exotic Chinese costume and Japanese patriotism, showing the Japanese-born hero as the saviour of China.",
+  "characters": [
+   {
+    "id": "watonai",
+    "name": "Watōnai (Coxinga)",
+    "role": "hero",
+    "text": "A bold half-Japanese warrior, based on Zheng Chenggong.",
+    "at": [
+     129.55,
+     33.368
+    ]
+   },
+   {
+    "id": "kinshojo",
+    "name": "Kinshōjo",
+    "role": "half-sister",
+    "text": "Watōnai's Chinese half-sister, wife of General Kanki."
+   },
+   {
+    "id": "kanki",
+    "name": "Kanki",
+    "role": "general",
+    "text": "A Chinese commander who joins the hero after the women's sacrifice."
+   },
+   {
+    "id": "watonai-mother",
+    "name": "Watōnai's mother",
+    "role": "heroine",
+    "text": "A courageous Japanese woman who chooses death to win Kanki's support."
+   }
+  ],
+  "themes": [
+   "loyalty",
+   "heroism",
+   "Japan and China",
+   "sacrifice"
+  ]
+ },
+ {
+  "id": "chikamatsu--love-suicides-at-amijima",
+  "author": "chikamatsu",
+  "title": "The Love Suicides at Amijima",
+  "original": "心中天網島 (Shinjū ten no Amijima)",
+  "language": "Japanese",
+  "year": "1720",
+  "genre": "drama",
+  "forms": [
+   "verse",
+   "prose",
+   "chorus"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "noh-kabuki"
+  ],
+  "level": 2,
+  "published": {
+   "place": "Takemoto-za theatre, Osaka",
+   "at": [
+    135.501,
+    34.6687
+   ]
+  },
+  "setting": {
+   "place": "Osaka",
+   "at": [
+    135.5023,
+    34.6937
+   ],
+   "country": "JPN",
+   "from": "1720",
+   "approx": false,
+   "text": "The Sonezaki pleasure quarter, a paper merchant's shop in Tenma, and the temple at Amijima, in 1720."
+  },
+  "places": [
+   {
+    "name": "Sonezaki, Osaka",
+    "at": [
+     135.5,
+     34.7
+    ],
+    "role": "The teahouse where the courtesan Koharu works"
+   },
+   {
+    "name": "Amijima (Daichō-ji temple)",
+    "at": [
+     135.525,
+     34.697
+    ],
+    "role": "Where the lovers die at dawn"
+   }
+  ],
+  "plot": "Jihei, a paper merchant with a wife and two children, is hopelessly in love with the courtesan Koharu. His wife Osan secretly asks Koharu to give him up; when she learns Koharu has promised to die, Osan sacrifices her own clothes and savings to ransom her. Jihei's father-in-law takes Osan home in anger, and Jihei and Koharu go to Amijima, where they die separately so as not to wrong Osan.",
+  "why": "Considered Chikamatsu's masterpiece, notable for the generosity of the wife, Osan, one of the great heroines of Japanese drama.",
+  "details": "The title puns on 'the net of heaven' (ten no ami) and the place name Amijima. The conflict between giri (social obligation) and ninjō (human feeling) is at its sharpest here. Masahiro Shinoda's film 'Double Suicide' (1969) adapted it with stagehands visible on screen, like puppeteers. First performed at the Takemoto-za puppet theatre in Osaka in 1720, it was based on a real double suicide that had taken place shortly before.",
+  "characters": [
+   {
+    "id": "jihei",
+    "name": "Jihei",
+    "role": "hero",
+    "text": "A weak, loving paper merchant of Tenma.",
+    "at": [
+     135.525,
+     34.697
+    ]
+   },
+   {
+    "id": "koharu",
+    "name": "Koharu",
+    "role": "heroine",
+    "text": "A courtesan of the Kinokuniya, bound to Jihei by a vow of death.",
+    "at": [
+     135.5,
+     34.7
+    ]
+   },
+   {
+    "id": "osan",
+    "name": "Osan",
+    "role": "heroine",
+    "text": "Jihei's wife, who sacrifices everything to save the woman her husband loves."
+   }
+  ],
+  "themes": [
+   "obligation and feeling",
+   "love",
+   "sacrifice",
+   "death"
+  ]
+ },
+ {
+  "id": "buson--spring-sea",
+  "author": "buson",
+  "title": "The Spring Sea",
+  "original": "春の海 (Haru no umi)",
+  "language": "Japanese",
+  "genre": "haiku",
+  "forms": [
+   "haiku"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "haikai"
+  ],
+  "level": 2,
+  "plot": "The spring sea: all day long it rises and falls, rises and falls.",
+  "why": "One of the best-known haiku of the painter-poet Buson, whose repeated sound imitates the slow swell of the waves.",
+  "details": "The onomatopoeic 'notari notari' (gently heaving) makes the whole poem sway like the sea. Buson's haiku are often called pictorial, reflecting his career as a leading painter of the literati (nanga) school. The season word 'haru no umi' (the spring sea) places the poem in spring, and 'hinemosu' (all day long) stretches a single look at the water into a whole day of slow swell.",
+  "firstLine": {
+   "original": "春の海終日のたりのたりかな",
+   "romanized": "Haru no umi / hinemosu notari / notari kana",
+   "english": "The spring sea: all day long it rises and falls, rises and falls.",
+   "translator": "pack"
+  },
+  "themes": [
+   "the sea",
+   "spring",
+   "calm"
+  ]
+ },
+ {
+  "id": "buson--rapeseed-flowers",
+  "author": "buson",
+  "title": "Rapeseed Flowers: The Moon in the East",
+  "original": "菜の花や (Na no hana ya)",
+  "language": "Japanese",
+  "year": "1774",
+  "yearApprox": true,
+  "genre": "haiku",
+  "forms": [
+   "haiku"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "haikai"
+  ],
+  "level": 2,
+  "plot": "Rapeseed flowers: the moon in the east, the sun in the west.",
+  "why": "A painter's haiku that holds a vast spring landscape at sunset in seventeen syllables.",
+  "details": "The yellow fields of rapeseed (na no hana) were a familiar sight around Osaka and Kyoto in Buson's day. The perfect balance of moon and sun echoes a line of Chinese poetry and shows Buson's learning and his eye for composition. With the moon rising in the east and the sun setting in the west over a sea of yellow flowers, it holds a wide spring evening in seventeen syllables.",
+  "firstLine": {
+   "original": "菜の花や月は東に日は西に",
+   "romanized": "Na no hana ya / tsuki wa higashi ni / hi wa nishi ni",
+   "english": "Rapeseed flowers: the moon in the east, the sun in the west.",
+   "translator": "pack"
+  },
+  "themes": [
+   "spring",
+   "landscape",
+   "balance"
+  ]
+ },
+ {
+  "id": "buson--spring-wind-kema-embankment",
+  "author": "buson",
+  "title": "Spring Breeze on the Kema Embankment",
+  "original": "春風馬堤曲 (Shunpū batei kyoku)",
+  "language": "Japanese",
+  "year": "1777",
+  "genre": "long-poem",
+  "forms": [
+   "haiku",
+   "verse",
+   "free-verse"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "haikai"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "The Kema embankment on the Yodo River, Osaka",
+   "at": [
+    135.53,
+    34.713
+   ],
+   "country": "JPN",
+   "from": "1777",
+   "approx": true,
+   "text": "The riverbank path from Osaka to the village of Kema, Buson's birthplace, on the spring servants' holiday."
+  },
+  "plot": "A young servant girl walks home from Osaka along the Kema embankment for the spring holiday to see her mother, picking flowers, crossing streams and remembering childhood, while the poet follows her in eighteen short pieces.",
+  "why": "A unique experiment mixing haiku, Chinese verse and free lines, often read as Buson's nostalgic return to his own lost childhood.",
+  "details": "Buson never went back to Kema after leaving as a young man, and in a letter he linked the poem to his homesickness. Its mixture of forms has made it a favourite of modern poets, who see in it an ancestor of free verse in Japan. Written in 1777, it mixes haiku, Chinese verse and Japanese passages and speaks through a young servant woman going home on holiday from Osaka to her village along the Yodo River.",
+  "characters": [
+   {
+    "id": "the-girl",
+    "name": "The servant girl",
+    "role": "protagonist",
+    "text": "A young woman from Kema returning home on holiday.",
+    "at": [
+     135.53,
+     34.713
+    ]
+   }
+  ],
+  "themes": [
+   "homesickness",
+   "childhood",
+   "spring",
+   "mother"
+  ]
+ },
+ {
+  "id": "issa--year-of-my-life",
+  "author": "issa",
+  "title": "The Year of My Life",
+  "original": "おらが春 (Oraga haru)",
+  "language": "Japanese",
+  "year": "1819",
+  "genre": "diary",
+  "forms": [
+   "prose",
+   "haiku",
+   "first-person"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "haikai"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Kashiwabara, Shinano (Nagano)",
+   "at": [
+    138.224,
+    36.8
+   ],
+   "country": "JPN",
+   "from": "1819",
+   "approx": false,
+   "text": "Issa's home village in the snowy mountains of Shinano during the year 1819."
+  },
+  "plot": "A year in the poet's life told in prose and haiku: New Year, the seasons, village life, the small animals and insects he loves, and the death of his little daughter Sato from smallpox, after which he writes that the world is a world of dew.",
+  "why": "Issa's masterpiece of haibun, where humour and grief meet; its haiku on his daughter's death is among the most moving in Japanese.",
+  "details": "Issa wrote the work in 1819 but it was published only in 1852, long after his death. Its title comes from its opening haiku, which says his happiness is 'about middling'. Born into poverty and plagued by misfortune, Issa wrote some 20,000 haiku full of compassion for the weak, from flies to frogs.",
+  "firstLine": {
+   "original": "目出度さもちう位也おらが春",
+   "romanized": "Medetasa mo / chū kurai nari / oraga haru",
+   "english": "My happiness, too, is about middling: this spring of mine.",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "露の世は露の世ながらさりながら",
+   "romanized": "Tsuyu no yo wa / tsuyu no yo nagara / sari nagara",
+   "english": "This world of dew is a world of dew, and yet, and yet...",
+   "translator": "pack",
+   "note": "On the death of his daughter Sato"
+  },
+  "characters": [
+   {
+    "id": "issa",
+    "name": "Kobayashi Issa",
+    "role": "narrator",
+    "text": "The poet, in his late fifties, living in his home village.",
+    "at": [
+     138.224,
+     36.8
+    ]
+   },
+   {
+    "id": "sato",
+    "name": "Sato",
+    "role": "daughter",
+    "text": "Issa's baby daughter, who died of smallpox in 1819."
+   }
+  ],
+  "themes": [
+   "grief",
+   "seasons",
+   "compassion",
+   "Buddhism"
+  ]
+ },
+ {
+  "id": "issa--skinny-frog",
+  "author": "issa",
+  "title": "Skinny Frog, Don't Give Up",
+  "original": "痩蛙 (Yasegaeru)",
+  "language": "Japanese",
+  "year": "1816",
+  "genre": "haiku",
+  "forms": [
+   "haiku"
+  ],
+  "era": "romanticism",
+  "movements": [
+   "haikai"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Takenotsuka, Musashi (now Adachi, Tokyo)",
+   "at": [
+    139.792,
+    35.794
+   ],
+   "country": "JPN",
+   "from": "1816",
+   "approx": true,
+   "text": "A spring 'frog battle', when male frogs fight over females, watched by the poet."
+  },
+  "plot": "Skinny frog, don't lose! Issa is here.",
+  "why": "The quintessential Issa haiku, humorous and tender, taking the side of the underdog.",
+  "details": "Issa often addressed small creatures directly, as in his famous poem asking people not to swat the fly that wrings its hands and feet. Here he cheers on the weakest frog in a mating fight, identifying with it in his own hard life. Its colloquial cry, 'Issa is here!' (Issa kore ni ari), turns the poet into a ringside supporter of the underdog.",
+  "firstLine": {
+   "original": "痩蛙まけるな一茶是に有",
+   "romanized": "Yasegaeru / makeru na Issa / kore ni ari",
+   "english": "Skinny frog, don't lose! Issa is here.",
+   "translator": "pack"
+  },
+  "themes": [
+   "compassion",
+   "humour",
+   "animals"
+  ]
+ },
+ {
+  "id": "issa--fathers-last-days",
+  "author": "issa",
+  "title": "Journal of My Father's Last Days",
+  "original": "父の終焉日記 (Chichi no shūen nikki)",
+  "language": "Japanese",
+  "year": "1801",
+  "genre": "diary",
+  "forms": [
+   "prose",
+   "haiku",
+   "first-person"
+  ],
+  "era": "enlightenment",
+  "movements": [
+   "haikai"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Kashiwabara, Shinano",
+   "at": [
+    138.224,
+    36.8
+   ],
+   "country": "JPN",
+   "from": "1801",
+   "approx": false,
+   "text": "Issa's family farmhouse in spring 1801."
+  },
+  "plot": "Issa records day by day the illness and death of his father from typhoid, his own care for him, and the hostility of his stepmother and half-brother, with whom he will quarrel for years over the inheritance.",
+  "why": "A pioneering, intensely personal diary in Japanese, a forerunner of modern confessional writing.",
+  "details": "Issa had been sent to Edo at fourteen after conflicts with his stepmother. His father's dying wish that the property be divided between the brothers led to a dispute that kept Issa from settling in his village until 1813. Kept day by day for about a month in 1801, the journal mixes prose and haiku and records the fever, the remedies and the family quarrels at the bedside with unusual frankness.",
+  "characters": [
+   {
+    "id": "issa",
+    "name": "Kobayashi Issa",
+    "role": "narrator",
+    "text": "The poet at 38, nursing his father."
+   },
+   {
+    "id": "issas-father",
+    "name": "Issa's father (Yagobei)",
+    "role": "father",
+    "text": "A farmer dying of typhoid who wants his eldest son to inherit fairly."
+   }
+  ],
+  "themes": [
+   "grief",
+   "family",
+   "inheritance"
+  ]
+ },
+ {
+  "id": "hwang-jini--blue-stream",
+  "author": "hwang-jini",
+  "title": "Blue Stream in the Green Hills",
+  "original": "청산리 벽계수야 (Cheongsan-ri byeokgyesu-ya)",
+  "language": "Korean",
+  "genre": "lyric-poetry",
+  "forms": [
+   "verse"
+  ],
+  "era": "renaissance",
+  "level": 2,
+  "setting": {
+   "place": "Kaesong (Songdo)",
+   "at": [
+    126.5547,
+    37.97
+   ],
+   "country": "PRK",
+   "text": "The old Goryeo capital of Kaesong, by moonlight, in the 16th century."
+  },
+  "plot": "The poet tells the blue stream among the green hills not to boast of rushing away, for once it reaches the sea it cannot return; while the bright moon fills the empty hills, why not rest a while?",
+  "why": "The most famous sijo by Korea's most famous woman poet, a masterpiece of double meaning.",
+  "details": "The poem puns on the name of Byeokgyesu ('blue stream'), a royal clansman who boasted he could resist her charms, and on her own gisaeng name Myeongwol ('bright moon'). Legend says that on hearing it he turned to look at her and fell from his mount. The sijo, a three-line Korean verse form, flourished in the Joseon period.",
+  "firstLine": {
+   "original": "청산리 벽계수야 수이 감을 자랑 마라 / 일도 창해하면 다시 오기 어려우니 / 명월이 만공산하니 쉬어 간들 어떠리",
+   "romanized": "Cheongsan-ri byeokgyesu-ya, sui gameul jarang mara / ildo changhae-hamyeon dasi ogi eoryeouni / myeongwol-i man-gongsan-hani swieo gandeul eotteori",
+   "english": "Blue stream among the green hills, do not boast of flowing away so easily; once you reach the wide sea, it is hard to come back. While the bright moon fills the empty hills, why not rest a while before you go?",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "byeokgyesu",
+    "name": "Byeokgyesu",
+    "role": "addressee",
+    "text": "A royal clansman, Yi Jong-suk, who vowed not to be seduced by Hwang Jini."
+   }
+  ],
+  "themes": [
+   "love",
+   "time",
+   "wit",
+   "wordplay"
+  ]
+ },
+ {
+  "id": "hwang-jini--midwinter-night",
+  "author": "hwang-jini",
+  "title": "I Will Cut the Waist of This Long Midwinter Night",
+  "original": "동짓달 기나긴 밤을 (Dongjitdal ginagin bameul)",
+  "language": "Korean",
+  "genre": "lyric-poetry",
+  "forms": [
+   "verse"
+  ],
+  "era": "renaissance",
+  "level": 2,
+  "setting": {
+   "place": "Kaesong (Songdo)",
+   "at": [
+    126.5547,
+    37.97
+   ],
+   "country": "PRK",
+   "text": "A woman alone on the longest night of winter."
+  },
+  "plot": "She will cut the long midwinter night in half, coil it under her spring-breeze quilt, and on the night her love returns, unroll it fold by fold to make that night longer.",
+  "why": "Considered the finest love sijo in Korean, famous for its startling image of time as something to be cut and stored.",
+  "details": "The poem uses native Korean words of great musicality, such as the reduplicated 'seoriseori' (coiling) and 'gubigubi' (fold upon fold), which were rare in a literature dominated by Chinese. It is studied by every Korean schoolchild. Like all sijo it has three lines, with a turn at the start of the third, here the night of the beloved's return. Its image of storing up time for a lover is one of the most startling in Korean poetry.",
+  "firstLine": {
+   "original": "동짓달 기나긴 밤을 한 허리를 베어 내어 / 춘풍 이불 아래 서리서리 넣었다가 / 어론 님 오신 날 밤이어든 굽이굽이 펴리라",
+   "romanized": "Dongjitdal ginagin bameul han heorireul beeo naeeo / chunpung ibul arae seoriseori neoeotdaga / eoron nim osin nal bamieodeun gubigubi pyeorira",
+   "english": "I will cut the waist of this long, long midwinter night, coil it away under the spring-wind quilt, and on the night my love comes, unroll it fold by fold.",
+   "translator": "pack"
+  },
+  "themes": [
+   "love",
+   "time",
+   "longing",
+   "night"
+  ]
+ },
+ {
+  "id": "anon--kojiki",
+  "author": "anon",
+  "tradition": "Japanese myth and chronicle (compiled by Ō no Yasumaro)",
+  "title": "Kojiki (Records of Ancient Matters)",
+  "original": "古事記 (Kojiki)",
+  "language": "Old Japanese (in Chinese characters)",
+  "year": "0712",
+  "genre": "myth",
+  "forms": [
+   "prose",
+   "verse"
+  ],
+  "era": "middle-ages",
+  "level": 1,
+  "published": {
+   "place": "Heijō-kyō (Nara)",
+   "at": [
+    135.793,
+    34.691
+   ]
+  },
+  "setting": {
+   "place": "The Plain of High Heaven, Izumo, Hyūga and Yamato",
+   "at": [
+    135.8,
+    34.5
+   ],
+   "country": "JPN",
+   "text": "The age of the gods and the legendary emperors, from the creation of the islands to the 7th-century Empress Suiko."
+  },
+  "places": [
+   {
+    "name": "Izumo Taisha",
+    "at": [
+     132.685,
+     35.402
+    ],
+    "role": "Land of Susanoo and Ōkuninushi; the great shrine of Izumo"
+   },
+   {
+    "name": "Takachiho",
+    "at": [
+     131.3,
+     32.71
+    ],
+    "role": "Traditional site where the Sun Goddess's grandson Ninigi descended from heaven"
+   },
+   {
+    "name": "Ise Grand Shrine",
+    "at": [
+     136.725,
+     34.455
+    ],
+    "role": "Shrine of the Sun Goddess Amaterasu"
+   },
+   {
+    "name": "Heijō-kyō (Nara)",
+    "at": [
+     135.793,
+     34.691
+    ],
+    "role": "Capital where the book was presented to Empress Genmei in 712"
+   }
+  ],
+  "plot": "The gods Izanagi and Izanami stir the ocean with a spear and create the islands of Japan; Izanami dies giving birth to fire, and Izanagi flees from her in the underworld. The Sun Goddess Amaterasu hides in a cave and darkens the world until the gods lure her out; her storm-god brother Susanoo slays the eight-headed serpent in Izumo. Her descendants come down to earth, and the book follows the legendary emperors and heroes like Yamato Takeru.",
+  "why": "Japan's oldest surviving book and the sacred source of Shinto mythology.",
+  "details": "Compiled by the courtier Ō no Yasumaro from the recitations of Hieda no Are and presented to Empress Genmei in 712. It is written in Chinese characters used partly for sound, a difficult system that later readers struggled with; the scholar Motoori Norinaga spent over thirty years on his great commentary, the Kojiki-den (completed 1798). Its myths and songs remain central to Japanese culture.",
+  "firstLine": {
+   "original": "天地初めて發けし時、高天原に成れる神の名は、天之御中主神。",
+   "romanized": "Ametsuchi hajimete hirakeshi toki, Takamanohara ni nareru kami no na wa, Amenominakanushi no kami.",
+   "english": "When heaven and earth first opened, the deity who came into being in the Plain of High Heaven was named Amenominakanushi.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "izanagi",
+    "name": "Izanagi",
+    "role": "creator god",
+    "text": "The male deity who, with Izanami, creates the islands and many gods."
+   },
+   {
+    "id": "izanami",
+    "name": "Izanami",
+    "role": "creator goddess",
+    "text": "His wife, who dies and becomes queen of the underworld, Yomi."
+   },
+   {
+    "id": "amaterasu",
+    "name": "Amaterasu",
+    "role": "sun goddess",
+    "text": "Ruler of the Plain of High Heaven and ancestor of the imperial line.",
+    "at": [
+     136.725,
+     34.455
+    ]
+   },
+   {
+    "id": "susanoo",
+    "name": "Susanoo",
+    "role": "storm god",
+    "text": "Amaterasu's unruly brother, slayer of the serpent Yamata no Orochi.",
+    "at": [
+     132.685,
+     35.402
+    ]
+   },
+   {
+    "id": "okuninushi",
+    "name": "Ōkuninushi",
+    "role": "earth god",
+    "text": "Lord of Izumo, hero of the tale of the white hare of Inaba."
+   },
+   {
+    "id": "yamato-takeru",
+    "name": "Yamato Takeru",
+    "role": "hero",
+    "text": "A legendary prince who conquers enemies east and west and dies far from home, turning into a white bird."
+   }
+  ],
+  "themes": [
+   "creation",
+   "gods",
+   "origins",
+   "kingship"
+  ],
+  "wiki": "Kojiki"
+ },
+ {
+  "id": "anon--manyoshu",
+  "author": "anon",
+  "tradition": "Japanese poetry anthology (Nara period)",
+  "title": "Man'yōshū (Collection of Ten Thousand Leaves)",
+  "original": "萬葉集 (Man'yōshū)",
+  "language": "Old Japanese (man'yōgana)",
+  "year": "0759",
+  "yearApprox": true,
+  "genre": "poetry-collection",
+  "forms": [
+   "tanka",
+   "verse"
+  ],
+  "era": "middle-ages",
+  "level": 1,
+  "setting": {
+   "place": "Yamato (Nara and Asuka) and the provinces",
+   "at": [
+    135.82,
+    34.47
+   ],
+   "country": "JPN",
+   "from": "0600",
+   "to": "0759",
+   "approx": true,
+   "text": "Japan of the 7th and 8th centuries, from the courts at Asuka and Nara to the frontier posts of Kyushu and the eastern provinces."
+  },
+  "places": [
+   {
+    "name": "Asuka",
+    "at": [
+     135.82,
+     34.47
+    ],
+    "role": "Early capital whose hills and rivers fill the first poems"
+   },
+   {
+    "name": "Mount Kagu",
+    "at": [
+     135.8222,
+     34.4964
+    ],
+    "role": "Empress Jitō's poem of white robes drying as summer comes"
+   },
+   {
+    "name": "Dazaifu",
+    "at": [
+     130.52,
+     33.513
+    ],
+    "role": "Ōtomo no Tabito's plum-blossom party of 730, source of the era name Reiwa"
+   },
+   {
+    "name": "Inaba (Tottori)",
+    "at": [
+     134.235,
+     35.501
+    ],
+    "role": "Where Ōtomo no Yakamochi wrote the last poem of the collection in 759"
+   }
+  ],
+  "plot": "About 4,500 poems in twenty books, by emperors, courtiers, monks, soldiers, peasants and women, mostly short tanka but also long chōka, on love, seasons, journeys, grief and the beauty of the land.",
+  "why": "The oldest anthology of Japanese poetry and a national treasure of feeling; the era name Reiwa (2019) was taken from it, the first from a Japanese rather than a Chinese source.",
+  "details": "Compiled in the 8th century, probably largely by the poet Ōtomo no Yakamochi, whose poem of New Year 759 closes it. Written in man'yōgana, Chinese characters used for their sounds, it preserves Old Japanese. Among its great poets are Kakinomoto no Hitomaro, Yamabe no Akahito, Yamanoue no Okura and Princess Nukata; it also contains songs of frontier guards (sakimori) and of the eastern provinces.",
+  "firstLine": {
+   "original": "籠もよ み籠持ち 掘串もよ み掘串持ち この岡に 菜摘ます児",
+   "romanized": "Komo yo / miko mochi / fukushi mo yo / mibukushi mochi / kono oka ni / na tsumasu ko",
+   "english": "Basket, with a fine basket; trowel, with a fine trowel: girl gathering herbs on this hill...",
+   "translator": "pack",
+   "note": "Opening poem, attributed to Emperor Yūryaku"
+  },
+  "quote": {
+   "original": "初春令月、氣淑風和",
+   "romanized": "Shoshun reigetsu, ki yoku kaze yawaragu",
+   "english": "It is the fair month of early spring; the air is fine and the wind is gentle.",
+   "translator": "pack",
+   "source": "Preface to the plum-blossom poems, book 5, source of the era name Reiwa"
+  },
+  "themes": [
+   "love",
+   "nature",
+   "grief",
+   "the land"
+  ],
+  "wiki": "Man'yōshū"
+ },
+ {
+  "id": "anon--kokinshu",
+  "author": "anon",
+  "tradition": "Japanese imperial poetry anthology (compiled by Ki no Tsurayuki and others)",
+  "title": "Kokinshū (Collection of Poems Ancient and Modern)",
+  "original": "古今和歌集 (Kokin wakashū)",
+  "language": "Classical Japanese",
+  "year": "0905",
+  "genre": "poetry-collection",
+  "forms": [
+   "tanka"
+  ],
+  "era": "middle-ages",
+  "movements": [
+   "heian"
+  ],
+  "level": 2,
+  "published": {
+   "place": "Heian-kyō (Kyoto)",
+   "at": [
+    135.7681,
+    35.0116
+   ]
+  },
+  "setting": {
+   "place": "Heian-kyō and the seasons of Japan",
+   "at": [
+    135.7681,
+    35.0116
+   ],
+   "country": "JPN",
+   "from": "0800",
+   "to": "0905",
+   "approx": true,
+   "text": "The poetry of the early Heian court, arranged through the seasons and the stages of love."
+  },
+  "places": [
+   {
+    "name": "Heian-kyō (Kyoto)",
+    "at": [
+     135.7681,
+     35.0116
+    ],
+    "role": "The court where Emperor Daigo commissioned the anthology"
+   }
+  ],
+  "plot": "About 1,100 waka poems in twenty books, arranged by theme: spring, summer, autumn, winter, congratulations, partings, travel, love, laments and more, creating a progression of moods.",
+  "why": "The first imperially commissioned poetry anthology of Japan; its Japanese preface is the founding text of Japanese poetics, and the words of the national anthem Kimigayo come from one of its poems.",
+  "details": "Commissioned by Emperor Daigo and compiled by Ki no Tsurayuki, Ki no Tomonori, Ōshikōchi no Mitsune and Mibu no Tadamine. Tsurayuki's kana preface names the 'Six Poetic Immortals', including Ono no Komachi and Ariwara no Narihira. The anthology fixed the vocabulary and seasonal images of Japanese poetry for a thousand years.",
+  "firstLine": {
+   "original": "やまとうたは、人の心を種として、よろづの言の葉とぞなれりける。",
+   "romanized": "Yamato uta wa, hito no kokoro o tane to shite, yorozu no koto no ha to zo narerikeru.",
+   "english": "Japanese poetry takes the human heart as its seed and grows into the countless leaves of words.",
+   "translator": "pack",
+   "source": "Kana preface by Ki no Tsurayuki"
+  },
+  "themes": [
+   "seasons",
+   "love",
+   "poetics"
+  ],
+  "wiki": "Kokin Wakashū"
+ },
+ {
+  "id": "anon--hyakunin-isshu",
+  "author": "anon",
+  "tradition": "Japanese poetry anthology (compiled by Fujiwara no Teika)",
+  "title": "Hyakunin Isshu (One Hundred Poets, One Poem Each)",
+  "original": "小倉百人一首 (Ogura Hyakunin Isshu)",
+  "language": "Classical Japanese",
+  "year": "1235",
+  "yearApprox": true,
+  "genre": "poetry-collection",
+  "forms": [
+   "tanka"
+  ],
+  "era": "middle-ages",
+  "level": 1,
+  "published": {
+   "place": "Ogura, Saga (Kyoto)",
+   "at": [
+    135.678,
+    35.021
+   ]
+  },
+  "setting": {
+   "place": "Mount Ogura, Saga, Kyoto",
+   "at": [
+    135.678,
+    35.021
+   ],
+   "country": "JPN",
+   "from": "0650",
+   "to": "1235",
+   "approx": true,
+   "text": "Fujiwara no Teika's villa at Mount Ogura, and five centuries of court poetry from the 7th to the 13th century."
+  },
+  "places": [
+   {
+    "name": "Tatsuta River",
+    "at": [
+     135.69,
+     34.6
+    ],
+    "role": "Narihira's poem of autumn leaves dyeing the river crimson"
+   },
+   {
+    "name": "Ōmi Jingū, Ōtsu",
+    "at": [
+     135.854,
+     35.028
+    ],
+    "role": "Shrine of Emperor Tenji, author of poem 1; home of the national karuta championships"
+   }
+  ],
+  "plot": "One hundred tanka by one hundred poets, from Emperor Tenji in the 7th century to the 13th century, including Ono no Komachi, Ariwara no Narihira, Murasaki Shikibu and Sei Shōnagon.",
+  "why": "The best-known collection of Japanese poetry, memorized by generations through the New Year card game uta-garuta.",
+  "details": "Traditionally compiled around 1235 by the poet Fujiwara no Teika for the sliding doors of a villa at Ogura. In the Edo period it became a card game in which players race to snatch the card with the second half of a poem as the first half is read; competitive karuta, played at Ōmi Jingū, remains popular, inspired the manga 'Chihayafuru'.",
+  "firstLine": {
+   "original": "秋の田のかりほの庵の苫をあらみわが衣手は露にぬれつつ",
+   "romanized": "Aki no ta no / kariho no io no / toma o arami / waga koromode wa / tsuyu ni nuretsutsu",
+   "english": "In the autumn field, the thatch of the harvest hut is coarse, and my sleeves are wet with dew.",
+   "translator": "pack",
+   "note": "Poem 1, attributed to Emperor Tenji"
+  },
+  "quote": {
+   "original": "ちはやぶる神代もきかず竜田川からくれなゐに水くくるとは",
+   "romanized": "Chihayaburu / kamiyo mo kikazu / Tatsutagawa / karakurenai ni / mizu kukuru to wa",
+   "english": "Not even in the age of the mighty gods was it heard of: the Tatsuta River tie-dyeing its waters in Chinese crimson.",
+   "translator": "pack",
+   "source": "Poem 17, Ariwara no Narihira"
+  },
+  "themes": [
+   "seasons",
+   "love",
+   "games",
+   "anthology"
+  ],
+  "wiki": "Ogura Hyakunin Isshu"
+ },
+ {
+  "id": "anon--tale-of-the-bamboo-cutter",
+  "author": "anon",
+  "tradition": "Japanese monogatari (Heian period)",
+  "title": "The Tale of the Bamboo Cutter",
+  "original": "竹取物語 (Taketori monogatari)",
+  "language": "Classical Japanese",
+  "genre": "fairy-tales",
+  "forms": [
+   "prose",
+   "tanka"
+  ],
+  "era": "middle-ages",
+  "movements": [
+   "heian"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Near the capital, in Yamato (traditional)",
+   "at": [
+    135.74,
+    34.555
+   ],
+   "country": "JPN",
+   "approx": true,
+   "text": "An old bamboo cutter's home near the capital and the imperial court; several towns, among them Kōryō in Nara, claim to be the place."
+  },
+  "places": [
+   {
+    "name": "Mount Fuji",
+    "at": [
+     138.7274,
+     35.3606
+    ],
+    "role": "Where the emperor has the elixir of immortality burned, so that the mountain smokes forever"
+   }
+  ],
+  "plot": "An old bamboo cutter finds a tiny girl inside a glowing stalk of bamboo; she grows into the radiant Princess Kaguya. She sets five noble suitors impossible tasks, such as finding the Buddha's stone begging bowl and a jewel from a dragon's neck, and refuses even the emperor. At last she reveals she comes from the Moon; celestial beings take her home, and she leaves an elixir of immortality that the grieving emperor has burned on the highest mountain, Fuji.",
+  "why": "Called in The Tale of Genji 'the ancestor of all tales', it is the oldest surviving Japanese prose narrative and one of the world's first stories of an alien visitor.",
+  "details": "Composed in the 9th or 10th century by an unknown author with knowledge of Chinese and Buddhist texts. The ending explains the name Fuji as a pun on 'fushi' (immortality) or on the many soldiers (fu-shi) who climbed it. Studio Ghibli's 'The Tale of the Princess Kaguya' (2013) is a celebrated adaptation.",
+  "firstLine": {
+   "original": "今は昔、竹取の翁といふものありけり。",
+   "romanized": "Ima wa mukashi, taketori no okina to iu mono arikeri.",
+   "english": "Now, long ago, there was an old man called the bamboo cutter.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "kaguya-hime",
+    "name": "Princess Kaguya",
+    "role": "heroine",
+    "text": "A girl from the Moon found in a bamboo stalk, the most beautiful woman in the land."
+   },
+   {
+    "id": "taketori-no-okina",
+    "name": "The bamboo cutter",
+    "role": "foster father",
+    "text": "A poor old man who becomes rich from gold he finds in the bamboo."
+   },
+   {
+    "id": "the-emperor",
+    "name": "The Emperor (Mikado)",
+    "role": "suitor",
+    "text": "The ruler who loves Kaguya and burns her elixir on Mount Fuji.",
+    "at": [
+     138.7274,
+     35.3606
+    ]
+   },
+   {
+    "id": "five-suitors",
+    "name": "The five noble suitors",
+    "role": "suitors",
+    "text": "Princes and ministers who fail, cheat or die trying to perform her tasks."
+   }
+  ],
+  "themes": [
+   "the Moon",
+   "immortality",
+   "love",
+   "the otherworld"
+  ],
+  "wiki": "The Tale of the Bamboo Cutter"
+ },
+ {
+  "id": "anon--tales-of-ise",
+  "author": "anon",
+  "tradition": "Japanese uta monogatari (Heian period)",
+  "title": "The Tales of Ise",
+  "original": "伊勢物語 (Ise monogatari)",
+  "language": "Classical Japanese",
+  "genre": "other",
+  "forms": [
+   "prose",
+   "tanka"
+  ],
+  "era": "middle-ages",
+  "movements": [
+   "heian"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Heian-kyō and the road to the east",
+   "at": [
+    135.7681,
+    35.0116
+   ],
+   "country": "JPN",
+   "from": "0850",
+   "to": "0880",
+   "approx": true,
+   "text": "The life of 'a man' identified with the 9th-century poet Ariwara no Narihira, in the capital, at Ise and on a journey to the eastern provinces."
+  },
+  "places": [
+   {
+    "name": "Ise Shrine",
+    "at": [
+     136.725,
+     34.455
+    ],
+    "role": "The man's forbidden meeting with the priestess of Ise"
+   },
+   {
+    "name": "Yatsuhashi (Chiryū)",
+    "at": [
+     137.04,
+     35.02
+    ],
+    "role": "The 'eight bridges' where he composes the iris acrostic poem"
+   }
+  ],
+  "journey": [
+   {
+    "place": "Heian-kyō",
+    "at": [
+     135.7681,
+     35.0116
+    ],
+    "text": "Feeling useless in the capital, the man sets out east with a friend or two."
+   },
+   {
+    "place": "Yatsuhashi, Mikawa",
+    "at": [
+     137.04,
+     35.02
+    ],
+    "text": "Irises at the eight bridges: he writes a poem whose lines begin with the syllables ka-ki-tsu-ba-ta (iris)."
+   },
+   {
+    "place": "Mount Utsu, Suruga",
+    "at": [
+     138.342,
+     34.937
+    ],
+    "text": "A dark, ivy-covered pass where he meets an ascetic and sends a letter home."
+   },
+   {
+    "place": "Mount Fuji",
+    "at": [
+     138.7274,
+     35.3606
+    ],
+    "text": "Snow on the peak at the end of the fifth month."
+   },
+   {
+    "place": "Sumida River",
+    "at": [
+     139.8,
+     35.71
+    ],
+    "text": "He asks the 'capital-bird' whether his love is still alive."
+   }
+  ],
+  "plot": "About 125 short episodes, each built around one or more poems, about 'a man' of the past: his love affairs with an empress-to-be, the priestess of Ise and many others, his journey into exile in the east, his friendships, and finally his death.",
+  "why": "The classic 'poem-tale' and a lasting model of the courtly lover; its episodes inspired Noh plays such as Izutsu and countless paintings.",
+  "details": "Compiled from the late 9th to the 10th century around poems by Ariwara no Narihira. Almost every episode begins 'Long ago there was a man'. Its eastern journey, with the irises of Yatsuhashi and the capital-birds of the Sumida River, created famous poetic places; Tokyo's Kototoi Bridge is named after Narihira's question to the birds.",
+  "firstLine": {
+   "original": "むかし、男、初冠して、奈良の京春日の里に、しるよしして、狩りにいにけり。",
+   "romanized": "Mukashi, otoko, uikōburi shite, Nara no kyō Kasuga no sato ni, shiru yoshi shite, kari ni inikeri.",
+   "english": "Long ago a man, having come of age, went hunting at the village of Kasuga near the old capital of Nara, where he had an estate.",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "唐衣きつつなれにしつましあればはるばるきぬる旅をしぞ思ふ",
+   "romanized": "Karakoromo / kitsutsu nare ni shi / tsuma shi areba / harubaru kinuru / tabi o shi zo omou",
+   "english": "I have a dear wife, familiar as a well-worn robe, and so I think with longing of this journey that has brought me so far.",
+   "translator": "pack",
+   "note": "The iris (kakitsubata) acrostic at Yatsuhashi"
+  },
+  "characters": [
+   {
+    "id": "the-man",
+    "name": "The man (Ariwara no Narihira)",
+    "role": "protagonist",
+    "text": "A handsome, passionate court poet and lover, identified with Narihira.",
+    "at": [
+     135.7681,
+     35.0116
+    ]
+   },
+   {
+    "id": "ise-priestess",
+    "name": "The Ise priestess",
+    "role": "lover",
+    "text": "The imperial princess serving at the Ise shrine, with whom he spends a forbidden night.",
+    "at": [
+     136.725,
+     34.455
+    ]
+   }
+  ],
+  "themes": [
+   "love",
+   "poetry",
+   "travel",
+   "exile"
+  ],
+  "wiki": "The Tales of Ise"
+ },
+ {
+  "id": "anon--tale-of-the-heike",
+  "author": "anon",
+  "tradition": "Japanese war tale (gunki monogatari), recited by blind biwa players",
+  "title": "The Tale of the Heike",
+  "original": "平家物語 (Heike monogatari)",
+  "language": "Japanese (medieval)",
+  "year": "1371",
+  "genre": "epic",
+  "forms": [
+   "prose",
+   "verse"
+  ],
+  "era": "middle-ages",
+  "level": 1,
+  "setting": {
+   "place": "Kyoto and western Japan",
+   "at": [
+    135.7681,
+    35.0116
+   ],
+   "country": "JPN",
+   "from": "1156",
+   "to": "1185",
+   "approx": false,
+   "text": "The rise and fall of the Taira (Heike) clan and the Genpei War against the Minamoto, 1180-1185."
+  },
+  "places": [
+   {
+    "name": "Rokuhara, Kyoto",
+    "at": [
+     135.775,
+     34.995
+    ],
+    "role": "Headquarters of Taira no Kiyomori at the height of Taira power"
+   },
+   {
+    "name": "Fukuhara (Kobe)",
+    "at": [
+     135.17,
+     34.69
+    ],
+    "role": "Kiyomori's short-lived new capital of 1180"
+   },
+   {
+    "name": "Ichi-no-Tani",
+    "at": [
+     135.105,
+     34.645
+    ],
+    "role": "Battle of 1184; Kumagai Naozane kills the young flute player Atsumori"
+   },
+   {
+    "name": "Yashima",
+    "at": [
+     134.1,
+     34.36
+    ],
+    "role": "Nasu no Yoichi shoots a fan off the mast of a Taira ship, 1185"
+   },
+   {
+    "name": "Dan-no-ura",
+    "at": [
+     130.96,
+     33.96
+    ],
+    "role": "Final sea battle of 1185, where the child emperor Antoku drowns"
+   },
+   {
+    "name": "Jakkō-in, Ōhara",
+    "at": [
+     135.834,
+     35.119
+    ],
+    "role": "Where Antoku's mother, Kenreimon'in, ends her days as a nun"
+   }
+  ],
+  "plot": "The proud Taira no Kiyomori raises his clan to supreme power at court, but after his death in 1181 the Minamoto rise against them. Driven from the capital, the Taira are defeated by the brilliant general Minamoto no Yoshitsune at Ichi-no-Tani, Yashima and finally Dan-no-ura, where the child emperor Antoku is drowned in his grandmother's arms. The work ends with his mother, Kenreimon'in, praying for the dead in a mountain convent.",
+  "why": "Japan's great epic, a Buddhist meditation on the impermanence of glory whose stories feed Noh, kabuki, film and manga.",
+  "details": "Formed in the 13th century from tales chanted to the biwa lute by blind monks; the standard text was fixed by the performer Kakuichi in 1371. Its opening bell of the Gion monastery is the most famous passage of medieval Japanese. Lafcadio Hearn's 'Hōichi the Earless' (1904), set at Shimonoseki near Dan-no-ura, tells of a blind biwa player who chants it for the Heike ghosts.",
+  "firstLine": {
+   "original": "祇園精舎の鐘の声、諸行無常の響きあり。沙羅双樹の花の色、盛者必衰の理をあらはす。",
+   "romanized": "Gion shōja no kane no koe, shogyō mujō no hibiki ari. Sharasōju no hana no iro, jōsha hissui no kotowari o arawasu.",
+   "english": "The bell of the Gion monastery echoes the impermanence of all things; the colour of the sal flowers reveals the truth that the mighty must fall.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "taira-no-kiyomori",
+    "name": "Taira no Kiyomori",
+    "role": "patriarch",
+    "text": "The arrogant head of the Taira, who dies of a burning fever.",
+    "at": [
+     135.775,
+     34.995
+    ]
+   },
+   {
+    "id": "minamoto-no-yoshitsune",
+    "name": "Minamoto no Yoshitsune",
+    "role": "hero",
+    "text": "The daring Minamoto general who destroys the Taira, later hunted by his own brother."
+   },
+   {
+    "id": "taira-no-atsumori",
+    "name": "Taira no Atsumori",
+    "role": "young warrior",
+    "text": "A sixteen-year-old killed at Ichi-no-Tani, found with a flute.",
+    "at": [
+     135.105,
+     34.645
+    ]
+   },
+   {
+    "id": "kumagai-naozane",
+    "name": "Kumagai Naozane",
+    "role": "warrior",
+    "text": "Atsumori's slayer, who becomes a monk."
+   },
+   {
+    "id": "emperor-antoku",
+    "name": "Emperor Antoku",
+    "role": "child emperor",
+    "text": "Kiyomori's grandson, drowned at Dan-no-ura at the age of six.",
+    "at": [
+     130.96,
+     33.96
+    ]
+   },
+   {
+    "id": "kenreimonin",
+    "name": "Kenreimon'in",
+    "role": "empress",
+    "text": "Antoku's mother, who survives the battle and lives as a nun.",
+    "at": [
+     135.834,
+     35.119
+    ]
+   }
+  ],
+  "themes": [
+   "impermanence",
+   "war",
+   "pride",
+   "Buddhism"
+  ],
+  "wiki": "The Tale of the Heike"
+ },
+ {
+  "id": "anon--chunhyangjeon",
+  "author": "anon",
+  "tradition": "Korean pansori and classical fiction (Joseon)",
+  "title": "The Tale of Chunhyang",
+  "original": "춘향전 (Chunhyangjeon)",
+  "language": "Korean",
+  "genre": "novel",
+  "forms": [
+   "prose",
+   "verse"
+  ],
+  "era": "enlightenment",
+  "level": 1,
+  "setting": {
+   "place": "Namwon, Jeolla province",
+   "at": [
+    127.39,
+    35.41
+   ],
+   "country": "KOR",
+   "from": "1674",
+   "to": "1720",
+   "approx": true,
+   "text": "The town of Namwon in the reign of King Sukjong of Joseon."
+  },
+  "places": [
+   {
+    "name": "Gwanghallu Pavilion, Namwon",
+    "at": [
+     127.379,
+     35.403
+    ],
+    "role": "Where Mongryong first sees Chunhyang on a swing at the Dano festival"
+   },
+   {
+    "name": "Hanyang (Seoul)",
+    "at": [
+     126.978,
+     37.5665
+    ],
+    "role": "The capital, where Mongryong passes the state examination"
+   }
+  ],
+  "plot": "At the Dano festival Yi Mongryong, the magistrate's son, falls in love with Chunhyang, a courtesan's daughter, and secretly marries her before following his father to the capital. The new magistrate Byeon Hakdo demands that she serve him; she refuses, is beaten and thrown in prison. Mongryong returns disguised as a beggar, revealed at the magistrate's birthday feast as a secret royal inspector, punishes Byeon and frees his faithful wife.",
+  "why": "Korea's best-loved love story, a celebration of fidelity and a protest against corrupt officials; it is one of the five surviving pansori epics.",
+  "details": "It grew from 18th-century pansori, the epic sung storytelling with drum accompaniment, and exists in dozens of written versions. Mongryong's poem at the feast, comparing the officials' wine to the people's blood, is a famous denunciation of oppression. It has been filmed more than twenty times, including Im Kwon-taek's 'Chunhyang' (2000).",
+  "quote": {
+   "original": "金樽美酒千人血 玉盤佳肴萬姓膏",
+   "romanized": "Geumjun miju cheonin hyeol, okban gahyo manseong go",
+   "english": "The fine wine in golden cups is the blood of a thousand people; the delicacies on jade plates are the fat of ten thousand.",
+   "translator": "pack",
+   "speaker": "yi-mongryong"
+  },
+  "characters": [
+   {
+    "id": "chunhyang",
+    "name": "Seong Chunhyang",
+    "role": "heroine",
+    "text": "A courtesan's daughter of Namwon, faithful to her husband even under torture.",
+    "at": [
+     127.39,
+     35.41
+    ]
+   },
+   {
+    "id": "yi-mongryong",
+    "name": "Yi Mongryong",
+    "role": "hero",
+    "text": "The magistrate's son who becomes a secret royal inspector.",
+    "at": [
+     126.978,
+     37.5665
+    ]
+   },
+   {
+    "id": "byeon-hakdo",
+    "name": "Byeon Hakdo",
+    "role": "villain",
+    "text": "The lecherous, corrupt new magistrate."
+   },
+   {
+    "id": "bangja",
+    "name": "Bangja",
+    "role": "servant",
+    "text": "Mongryong's cheeky servant, a comic figure."
+   },
+   {
+    "id": "wolmae",
+    "name": "Wolmae",
+    "role": "mother",
+    "text": "Chunhyang's mother, a retired courtesan."
+   }
+  ],
+  "themes": [
+   "fidelity",
+   "love",
+   "corruption",
+   "class"
+  ],
+  "wiki": "Chunhyangjeon"
+ },
+ {
+  "id": "anon--simcheongjeon",
+  "author": "anon",
+  "tradition": "Korean pansori and classical fiction (Joseon)",
+  "title": "The Tale of Sim Cheong",
+  "original": "심청전 (Simcheongjeon)",
+  "language": "Korean",
+  "genre": "novel",
+  "forms": [
+   "prose",
+   "verse"
+  ],
+  "era": "enlightenment",
+  "level": 2,
+  "setting": {
+   "place": "Hwangju, Hwanghae province",
+   "at": [
+    125.77,
+    38.66
+   ],
+   "country": "PRK",
+   "text": "A village at Hwangju, the sea of Indangsu and the Dragon King's palace beneath the waves."
+  },
+  "plot": "The devoted daughter Sim Cheong cares for her blind father, Sim Hak-gyu, who rashly promises three hundred sacks of rice to a Buddhist temple in the hope of regaining his sight. To pay, she sells herself to sailors as a sacrifice to the sea at Indangsu. The Dragon King, moved, sends her back in a lotus flower; she becomes queen and holds a banquet for all the blind men of the kingdom, where her father, hearing her voice, opens his eyes.",
+  "why": "Korea's great story of filial devotion, one of the five classic pansori, still performed and adapted.",
+  "details": "The tale exists in pansori form as 'Simcheongga' and in many novel versions from the late Joseon period. Its climax, when the father's eyes open at the sound of his daughter's voice, is one of the most moving moments in pansori, and the story has been retold in operas, ballets and the novel by Hwang Sok-yong.",
+  "characters": [
+   {
+    "id": "sim-cheong",
+    "name": "Sim Cheong",
+    "role": "heroine",
+    "text": "A self-sacrificing daughter reborn from a lotus flower.",
+    "at": [
+     125.77,
+     38.66
+    ]
+   },
+   {
+    "id": "sim-hak-gyu",
+    "name": "Sim Hak-gyu",
+    "role": "father",
+    "text": "Her blind, well-meaning but foolish father."
+   },
+   {
+    "id": "dragon-king",
+    "name": "The Dragon King",
+    "role": "deity",
+    "text": "Ruler of the sea who rescues Sim Cheong."
+   }
+  ],
+  "themes": [
+   "filial piety",
+   "sacrifice",
+   "rebirth"
+  ],
+  "wiki": "Sim Cheong"
+ },
+ {
+  "id": "anon--hong-gildong",
+  "author": "anon",
+  "tradition": "Korean classical fiction (traditionally attributed to Heo Gyun)",
+  "title": "The Tale of Hong Gildong",
+  "original": "홍길동전 (Hong Gildong jeon)",
+  "language": "Korean",
+  "genre": "novel",
+  "forms": [
+   "prose"
+  ],
+  "era": "renaissance",
+  "level": 2,
+  "setting": {
+   "place": "Joseon Korea and the island kingdom of Yuldo",
+   "at": [
+    126.978,
+    37.5665
+   ],
+   "country": "KOR",
+   "from": "1418",
+   "to": "1450",
+   "approx": true,
+   "text": "Korea in the reign of King Sejong, as the story says, and a distant island across the sea."
+  },
+  "places": [
+   {
+    "name": "Hanyang (Seoul)",
+    "at": [
+     126.978,
+     37.5665
+    ],
+    "role": "The capital, where Gildong's father is a minister and the king tries to capture him"
+   }
+  ],
+  "plot": "Hong Gildong, gifted son of a minister and a maidservant, may not call his father 'father' or his brother 'brother' because of his illegitimate birth. Escaping an assassination plot, he becomes leader of a band of outlaws, the 'Party to Help the Poor', who rob corrupt officials and use magic to outwit the king's forces. Finally he sails away and founds an ideal kingdom on the island of Yuldo.",
+  "why": "Traditionally regarded as the first novel written in the Korean alphabet, and a bold protest against discrimination; Hong Gildong is a Korean Robin Hood.",
+  "details": "Attributed since the 17th century to the scholar-official Heo Gyun (1569-1618), who was executed for treason, though scholars debate whether the surviving texts are his. Hong Gildong's name is still used on Korean sample forms the way 'John Doe' is in English, and he has been the hero of films, comics and television series.",
+  "characters": [
+   {
+    "id": "hong-gildong",
+    "name": "Hong Gildong",
+    "role": "hero",
+    "text": "An illegitimate son of genius who becomes an outlaw and a king.",
+    "at": [
+     126.978,
+     37.5665
+    ]
+   },
+   {
+    "id": "minister-hong",
+    "name": "Minister Hong",
+    "role": "father",
+    "text": "Gildong's father, a high official."
+   },
+   {
+    "id": "chunseom",
+    "name": "Chunseom",
+    "role": "mother",
+    "text": "Gildong's mother, a maidservant."
+   }
+  ],
+  "themes": [
+   "injustice",
+   "rebellion",
+   "utopia",
+   "class"
+  ],
+  "wiki": "Hong Gildong jeon"
+ }
+]

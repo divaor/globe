@@ -1,0 +1,4140 @@
+[
+ {
+  "id": "cadence",
+  "term": "Cadence",
+  "kind": "harmony",
+  "level": 1,
+  "short": "Harmonic progression that ends a phrase",
+  "text": "A cadence is a chord progression that ends a phrase or section, like punctuation in language.",
+  "details": "Cadences range from the full stop of the perfect cadence (V to I) to the comma of the imperfect cadence (ending on V), the surprise of the interrupted cadence (V to vi) and the 'Amen' of the plagal cadence (IV to I). Medieval and Renaissance music had their own cadence formulas, such as the double leading-note cadence and the Phrygian cadence.",
+  "lang": "Latin cadere: 'to fall'",
+  "examples": [
+   {
+    "synth": "cadence-perfect"
+   },
+   {
+    "synth": "cadence-imperfect"
+   },
+   {
+    "synth": "cadence-interrupted"
+   },
+   {
+    "synth": "cadence-plagal"
+   }
+  ],
+  "related": [
+   "perfect-cadence",
+   "plagal-cadence",
+   "imperfect-cadence",
+   "interrupted-cadence",
+   "phrase"
+  ],
+  "eras": [
+   "renaissance",
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "perfect-cadence",
+  "term": "Perfect cadence",
+  "aka": [
+   "authentic cadence",
+   "full close"
+  ],
+  "kind": "harmony",
+  "level": 1,
+  "short": "Dominant to tonic (V–I): a full close",
+  "text": "A perfect (authentic) cadence moves from the dominant chord to the tonic (V–I), the strongest way to end a phrase.",
+  "details": "When both chords are in root position and the tonic is in the melody, it is a perfect authentic cadence; otherwise imperfect authentic. The leading note rising to the tonic and the bass falling a fifth (or rising a fourth) make it sound final. Classical pieces often end with repeated V–I cadences to drive the point home.",
+  "examples": [
+   {
+    "synth": "cadence-perfect"
+   }
+  ],
+  "related": [
+   "cadence",
+   "dominant",
+   "tonic",
+   "imperfect-cadence"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "plagal-cadence",
+  "term": "Plagal cadence",
+  "aka": [
+   "Amen cadence"
+  ],
+  "kind": "harmony",
+  "level": 1,
+  "short": "Subdominant to tonic (IV–I): the 'Amen' cadence",
+  "text": "A plagal cadence moves from the subdominant to the tonic (IV–I), sounding like the 'Amen' at the end of a hymn.",
+  "details": "Plagal cadences have a soft, settled quality, without the leading note's pull. They often follow a perfect cadence as a coda, as at the end of Handel's 'Hallelujah' chorus.",
+  "lang": "Greek plagios: 'oblique'",
+  "examples": [
+   {
+    "synth": "cadence-plagal"
+   }
+  ],
+  "related": [
+   "cadence",
+   "subdominant",
+   "perfect-cadence"
+  ],
+  "eras": [
+   "baroque",
+   "romantic"
+  ]
+ },
+ {
+  "id": "imperfect-cadence",
+  "term": "Imperfect cadence",
+  "aka": [
+   "half cadence",
+   "half close"
+  ],
+  "kind": "harmony",
+  "level": 1,
+  "short": "Phrase ending on the dominant: a half close",
+  "text": "An imperfect (half) cadence ends a phrase on the dominant chord, sounding open, like a question or a comma.",
+  "details": "Any chord can lead to the dominant, most often I, II or IV. Imperfect cadences end antecedent phrases and often end slow introductions or transitions, leaving the listener waiting. The Phrygian cadence is a special imperfect cadence in minor keys.",
+  "examples": [
+   {
+    "synth": "cadence-imperfect"
+   }
+  ],
+  "related": [
+   "cadence",
+   "period",
+   "phrygian-cadence"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "interrupted-cadence",
+  "term": "Interrupted cadence",
+  "aka": [
+   "deceptive cadence"
+  ],
+  "kind": "harmony",
+  "level": 1,
+  "short": "Dominant moving to an unexpected chord, usually vi",
+  "text": "An interrupted (deceptive) cadence goes from the dominant to an unexpected chord, usually the submediant (V–vi), instead of the tonic.",
+  "details": "The ear expects the tonic and is surprised by the minor chord on the sixth degree. Composers use it to extend a phrase and delay the final cadence. Wagner exploits a deceptive cadence near the start of the Tristan Prelude, and Bach's chorales often use it before the final line.",
+  "examples": [
+   {
+    "synth": "cadence-interrupted"
+   }
+  ],
+  "related": [
+   "cadence",
+   "perfect-cadence",
+   "tristan-chord"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "picardy-third",
+  "term": "Picardy third",
+  "aka": [
+   "tierce de Picardie"
+  ],
+  "kind": "harmony",
+  "level": 2,
+  "short": "Ending a minor-key piece on a major tonic chord",
+  "text": "A Picardy third is the raising of the third in the final chord of a minor-key piece, so it ends on a major chord.",
+  "details": "The practice was standard from the Renaissance to Bach, partly because the major third was considered more consonant and final than the minor. Many of Bach's minor-key preludes, fugues and chorales end with it. The name 'tierce de Picardie' was first used in print by Jean-Jacques Rousseau in his dictionary of 1768; its origin is unclear.",
+  "lang": "French: 'third of Picardy'",
+  "examples": [
+   {
+    "synth": "cadence-picardy"
+   }
+  ],
+  "related": [
+   "cadence",
+   "parallel-key"
+  ],
+  "eras": [
+   "renaissance",
+   "baroque"
+  ]
+ },
+ {
+  "id": "phrygian-cadence",
+  "term": "Phrygian cadence",
+  "kind": "harmony",
+  "level": 3,
+  "short": "Minor-key half cadence with the bass falling a semitone (iv6–V)",
+  "text": "A Phrygian cadence is an imperfect cadence in a minor key, from the first-inversion subdominant to the dominant (iv6–V), with the bass falling a semitone.",
+  "details": "The name recalls the falling semitone at cadences in the Phrygian mode. In the Baroque it often ends a slow movement or slow introduction and leads straight into a fast movement. The 'Adagio' of Bach's Brandenburg Concerto No. 3 consists of just two chords forming a Phrygian cadence, between two fast movements.",
+  "examples": [
+   {
+    "synth": "cadence-phrygian"
+   },
+   {
+    "composer": "bach",
+    "work": "Brandenburg Concerto No. 3 in G major",
+    "catalog": "BWV 1048",
+    "movement": 2,
+    "listen": "Adagio: the whole movement is two chords forming a Phrygian cadence."
+   }
+  ],
+  "related": [
+   "imperfect-cadence",
+   "phrygian"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "modulation",
+  "term": "Modulation",
+  "kind": "harmony",
+  "level": 2,
+  "short": "Changing from one key to another",
+  "text": "Modulation is the process of changing from one key to another within a piece.",
+  "details": "Modulation gives tonal music its sense of journey. Closely related keys (dominant, subdominant, relative minor or major) are reached smoothly via a pivot chord; distant keys may be reached by chromatic or enharmonic means or by abrupt shifts. Sonata form is built on modulation: the exposition moves to a second key, the development wanders, the recapitulation stays home.",
+  "examples": [
+   {
+    "synth": "modulation-dominant",
+    "listen": "C major to G major through a pivot chord."
+   },
+   {
+    "synth": "modulation-relative"
+   },
+   {
+    "synth": "modulation-abrupt"
+   }
+  ],
+  "related": [
+   "pivot-chord",
+   "tonicization",
+   "enharmonic",
+   "sonata-form"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "pivot-chord",
+  "term": "Pivot chord",
+  "aka": [
+   "common chord"
+  ],
+  "kind": "harmony",
+  "level": 2,
+  "short": "Chord shared by two keys, used to modulate",
+  "text": "A pivot chord belongs to both the old and the new key and serves as a hinge in a modulation.",
+  "details": "For example, an A minor chord is vi in C major and ii in G major, so a phrase in C can pass through it and continue in G. This 'common-chord modulation' is the smoothest way to change key. Enharmonic pivot chords, such as the diminished seventh or a German sixth reinterpreted as a dominant seventh, allow jumps to distant keys.",
+  "examples": [
+   {
+    "synth": "modulation-dominant",
+    "listen": "The pivot chord is shared by C and G major."
+   }
+  ],
+  "related": [
+   "modulation",
+   "enharmonic",
+   "diminished-seventh"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "tonicization",
+  "term": "Tonicization",
+  "aka": [
+   "secondary dominant",
+   "applied dominant"
+  ],
+  "kind": "harmony",
+  "level": 3,
+  "short": "Briefly treating a chord as a temporary tonic",
+  "text": "Tonicization makes a chord other than the tonic sound briefly like a tonic, usually by preceding it with its own dominant.",
+  "details": "Using secondary dominants (V of V, V of ii and so on) colours the harmony without establishing a new key; if the new centre is confirmed with a cadence and lasts, it becomes a modulation. Beethoven's First Symphony famously opens with a dominant seventh that tonicizes F major, a deliberately 'wrong' start for a work in C.",
+  "examples": [
+   {
+    "synth": "tonicization"
+   },
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 1 in C major",
+    "catalog": "Op. 21",
+    "movement": 1,
+    "listen": "The slow introduction begins with a chord that pulls away from C major toward F."
+   }
+  ],
+  "related": [
+   "modulation",
+   "dominant",
+   "functional-harmony"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "enharmonic",
+  "term": "Enharmonic",
+  "kind": "harmony",
+  "level": 2,
+  "short": "Same pitch, different spelling (C-sharp = D-flat)",
+  "text": "Enharmonic notes, intervals or keys sound the same in equal temperament but are written differently, like C-sharp and D-flat.",
+  "details": "Enharmonic reinterpretation lets composers modulate to distant keys: a diminished seventh chord can be respelled to resolve in four different keys, and a German augmented sixth sounds identical to a dominant seventh. Schubert and Chopin were masters of enharmonic surprise. In mean-tone and other unequal tunings, enharmonic pairs actually differed in pitch.",
+  "lang": "Greek: 'in harmony'",
+  "examples": [
+   {
+    "synth": "modulation-enharmonic",
+    "listen": "Through a diminished seventh, respelled to reach a distant key."
+   }
+  ],
+  "related": [
+   "modulation",
+   "diminished-seventh",
+   "augmented-sixth",
+   "equal-temperament"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "chromaticism",
+  "term": "Chromaticism",
+  "aka": [
+   "chromatic scale"
+  ],
+  "kind": "harmony",
+  "level": 2,
+  "short": "Use of notes outside the key's scale",
+  "text": "Chromaticism is the use of notes from outside the diatonic scale, including all twelve semitones of the chromatic scale.",
+  "details": "Chromatic notes add colour and tension. The Renaissance madrigalist Gesualdo wrote startlingly chromatic harmonies around 1600; Bach's Chromatic Fantasia and the descending chromatic 'lament bass' expressed grief; Wagner's Tristan pushed chromaticism to the edge of tonality, and Schoenberg crossed it. The chromatic scale consists of all twelve semitones in order.",
+  "lang": "Greek chroma: 'colour'",
+  "examples": [
+   {
+    "synth": "chromaticism"
+   },
+   {
+    "synth": "scale-chromatic"
+   },
+   {
+    "composer": "gesualdo",
+    "work": "Moro, lasso, al mio duolo",
+    "listen": "The opening chords slide chromatically through unrelated harmonies."
+   }
+  ],
+  "related": [
+   "diatonic",
+   "tristan-chord",
+   "atonality"
+  ],
+  "eras": [
+   "renaissance",
+   "romantic"
+  ]
+ },
+ {
+  "id": "diatonic",
+  "term": "Diatonic",
+  "kind": "harmony",
+  "level": 2,
+  "short": "Using only the notes of the key's seven-note scale",
+  "text": "Diatonic music uses only the seven notes of a major or minor scale (or a mode), without chromatic alterations.",
+  "details": "A diatonic scale has five whole tones and two semitones, like the white keys of the piano. Folk songs, hymns and much Classical music are largely diatonic. Twentieth-century composers rediscovered 'pandiatonic' writing, using the white-note collection freely without functional harmony, as in Stravinsky and Copland.",
+  "lang": "Greek: 'through the tones'",
+  "examples": [
+   {
+    "synth": "scale-major"
+   },
+   {
+    "synth": "scale-natural-minor"
+   }
+  ],
+  "related": [
+   "chromaticism",
+   "ionian",
+   "key-signature"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "neapolitan-sixth",
+  "term": "Neapolitan sixth",
+  "aka": [
+   "Neapolitan chord",
+   "N6",
+   "bII6"
+  ],
+  "kind": "harmony",
+  "level": 3,
+  "short": "Major chord on the flattened second degree, usually first inversion",
+  "text": "The Neapolitan sixth is a major chord built on the lowered second degree of the scale (bII), usually in first inversion, leading to the dominant.",
+  "details": "In C minor it is a D-flat major chord with F in the bass. Its dark, poignant sound became associated with seventeenth- and eighteenth-century Neapolitan opera composers, though it was used earlier and elsewhere. The third bar of Beethoven's Moonlight Sonata contains a textbook Neapolitan sixth, and his Appassionata repeats its opening phrase a semitone higher in G-flat, the Neapolitan region.",
+  "examples": [
+   {
+    "synth": "chord-neapolitan",
+    "listen": "N6 – V – i in C minor."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 14 in C-sharp minor, 'Moonlight'",
+    "catalog": "Op. 27 No. 2",
+    "movement": 1,
+    "listen": "In the third bar the harmony darkens to the Neapolitan chord, D major in this key."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 23 in F minor, 'Appassionata'",
+    "catalog": "Op. 57",
+    "movement": 1,
+    "listen": "The quiet opening phrase is repeated a semitone higher, in G-flat major."
+   }
+  ],
+  "related": [
+   "augmented-sixth",
+   "chromaticism",
+   "chord-inversion"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "augmented-sixth",
+  "term": "Augmented sixth chords",
+  "aka": [
+   "Italian sixth",
+   "French sixth",
+   "German sixth",
+   "It6",
+   "Fr6",
+   "Ger6"
+  ],
+  "kind": "harmony",
+  "level": 3,
+  "short": "Chromatic chords whose augmented sixth expands to the dominant octave",
+  "text": "Augmented sixth chords contain the interval of an augmented sixth (lowered sixth degree and raised fourth), which expands outward to an octave on the dominant.",
+  "details": "The three standard types are the Italian (three notes), French (with an added second-degree note, giving a whole-tone sound) and German (with a lowered third degree, sounding like a dominant seventh). The national names are traditional labels, not historical facts. The German sixth, enharmonically identical to a dominant seventh, is a favourite route to distant keys in Schubert, Beethoven and Wagner.",
+  "examples": [
+   {
+    "synth": "chord-augmented-6th",
+    "listen": "Italian, French and German sixths each resolving to V."
+   }
+  ],
+  "related": [
+   "neapolitan-sixth",
+   "enharmonic",
+   "chromaticism"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "diminished-seventh",
+  "term": "Diminished seventh",
+  "aka": [
+   "diminished seventh chord",
+   "dim7"
+  ],
+  "kind": "harmony",
+  "level": 3,
+  "short": "Chord of stacked minor thirds, ambiguous and tense",
+  "text": "The diminished seventh chord is made of three stacked minor thirds, dividing the octave symmetrically into four equal parts.",
+  "details": "Because it is symmetrical, a diminished seventh sounds the same in any inversion and can resolve to eight different keys after enharmonic respelling, making it the great pivot of Romantic modulation. Baroque and Classical composers used it for terror, grief and drama: Bach's Toccata in D minor, Beethoven's Pathétique introduction and Weber's Wolf's Glen scene in Der Freischütz. There are only three different diminished seventh chords.",
+  "examples": [
+   {
+    "synth": "chord-diminished-7th"
+   },
+   {
+    "synth": "modulation-enharmonic",
+    "listen": "A diminished seventh used to change key."
+   },
+   {
+    "composer": "bach",
+    "work": "Toccata and Fugue in D minor",
+    "catalog": "BWV 565",
+    "movement": 1,
+    "listen": "After the opening flourish and run, a diminished seventh chord builds up from the bottom."
+   }
+  ],
+  "related": [
+   "seventh-chord",
+   "enharmonic",
+   "octatonic-scale"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "tristan-chord",
+  "term": "Tristan chord",
+  "aka": [
+   "Tristan-Akkord"
+  ],
+  "kind": "harmony",
+  "level": 3,
+  "short": "Wagner's ambiguous chord F–B–D-sharp–G-sharp opening Tristan und Isolde",
+  "text": "The Tristan chord (F, B, D-sharp, G-sharp) is the ambiguous, unresolved chord heard in the second bar of Wagner's Tristan und Isolde.",
+  "details": "Spelled as a half-diminished seventh, it can be explained in several ways (an altered French sixth, an appoggiatura chord), and theorists have argued about it for 150 years. What matters is its effect: it moves to a dominant seventh that never resolves to the tonic, embodying unfulfilled longing. Composed in 1857–59 and premiered in Munich in 1865, it is often called the starting point of modern harmony; Debussy and Berg quoted it.",
+  "examples": [
+   {
+    "synth": "chord-tristan",
+    "listen": "The Tristan chord and its resolution."
+   },
+   {
+    "composer": "wagner",
+    "work": "Tristan und Isolde",
+    "catalog": "WWV 90",
+    "movement": "Prelude",
+    "listen": "Cellos rise, and the woodwinds enter on the famous chord, which slides but never resolves."
+   }
+  ],
+  "related": [
+   "chromaticism",
+   "resolution",
+   "music-drama"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "circle-of-fifths",
+  "term": "Circle of fifths",
+  "aka": [
+   "cycle of fifths"
+  ],
+  "kind": "harmony",
+  "level": 2,
+  "short": "Keys arranged by fifths, adding one sharp or flat each step",
+  "text": "The circle of fifths arranges the twelve keys so that each is a fifth above the last, adding one sharp (or removing one flat) each step.",
+  "details": "Going clockwise from C: G (1 sharp), D (2), A (3), E (4), B (5), F-sharp (6); anticlockwise: F (1 flat), B-flat, E-flat, A-flat, D-flat, G-flat. Thanks to enharmonic equivalence it closes into a circle. Neighbouring keys are closely related. Early diagrams appear in Nikolai Diletsky's treatise of 1679 and in Heinichen's of 1728. Root progressions by falling fifths drive Baroque sequences.",
+  "examples": [
+   {
+    "synth": "circle-of-fifths",
+    "listen": "Chords moving around the circle."
+   },
+   {
+    "synth": "sequence",
+    "listen": "A sequence descending by fifths."
+   }
+  ],
+  "related": [
+   "key-signature",
+   "relative-key",
+   "sequence",
+   "enharmonic"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "figured-bass",
+  "term": "Figured bass",
+  "aka": [
+   "thoroughbass"
+  ],
+  "kind": "harmony",
+  "level": 2,
+  "short": "Bass line with numbers indicating the harmonies to improvise",
+  "text": "Figured bass is a bass line with numbers and accidentals that tell the keyboard or lute player which chords to improvise above it.",
+  "details": "A '6' under a note means a first-inversion chord, '6/4' a second inversion, '7' a seventh chord; no figure means a root-position triad. The player 'realises' the figures freely. Figured bass was the backbone of Baroque music from about 1600 to 1750 and remained the basis of harmony teaching well into the nineteenth century.",
+  "examples": [
+   {
+    "synth": "basso-continuo",
+    "listen": "Cello and harpsichord realise a figured bass under a violin."
+   }
+  ],
+  "related": [
+   "basso-continuo",
+   "chord-inversion"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "basso-continuo",
+  "term": "Basso continuo",
+  "aka": [
+   "continuo",
+   "continuo group",
+   "thoroughbass"
+  ],
+  "kind": "harmony",
+  "level": 1,
+  "short": "Baroque bass line plus improvised chords, by cello and keyboard",
+  "text": "Basso continuo is the continuous bass part of Baroque music, played by a bass instrument with a chord instrument improvising harmonies from a figured bass.",
+  "details": "The continuo group typically combined a cello, viola da gamba or bassoon on the bass line with a harpsichord, organ, lute or theorbo filling in chords. It appeared around 1600 in the first operas and in Viadana's sacred concertos (1602), and was so universal that the Baroque has been called 'the age of the thoroughbass'. It faded after 1750 as composers wrote out full accompaniments.",
+  "lang": "Italian: 'continuous bass'",
+  "examples": [
+   {
+    "synth": "basso-continuo"
+   },
+   {
+    "composer": "corelli",
+    "work": "Concerto Grosso in G minor, 'Christmas Concerto'",
+    "catalog": "Op. 6 No. 8",
+    "movement": 1,
+    "listen": "Under the strings, the continuo keyboard and bass instruments supply the harmony."
+   }
+  ],
+  "related": [
+   "figured-bass",
+   "trio-sonata",
+   "concerto-grosso"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "functional-harmony",
+  "term": "Functional harmony",
+  "aka": [
+   "Roman numeral analysis",
+   "common-practice harmony"
+  ],
+  "kind": "harmony",
+  "level": 3,
+  "short": "Chords understood by their role: tonic, subdominant, dominant",
+  "text": "Functional harmony explains chords by their role in a key: tonic (rest), subdominant or predominant (departure) and dominant (tension pulling home).",
+  "details": "The idea goes back to Rameau's Treatise on Harmony (1722), which grounded chords in a fundamental bass, and was named by Hugo Riemann in the 1890s. Every chord in a key can be grouped by function, so that ii can substitute for IV and vii for V. Roman numeral analysis (I, IV, V) labels chords according to their scale degree. Common-practice tonality, roughly 1650 to 1900, is built on these functions.",
+  "examples": [
+   {
+    "synth": "cadence-perfect"
+   },
+   {
+    "synth": "circle-of-fifths"
+   }
+  ],
+  "related": [
+   "tonic",
+   "dominant",
+   "subdominant",
+   "tonality"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "parallel-fifths",
+  "term": "Parallel fifths",
+  "aka": [
+   "consecutive fifths",
+   "planing"
+  ],
+  "kind": "harmony",
+  "level": 3,
+  "short": "Two voices moving in parallel perfect fifths",
+  "text": "Parallel (consecutive) fifths occur when two voices a perfect fifth apart both move to another perfect fifth.",
+  "details": "Early organum was sung in parallel fifths and fourths, but from the Renaissance until about 1900 strict counterpoint forbade parallel fifths and octaves because they weaken the independence of the voices. Debussy and the impressionists deliberately used parallel chords (planing) for colour, and the rule became a matter of style rather than law.",
+  "examples": [
+   {
+    "synth": "organum",
+    "listen": "Medieval organum moves in parallel fifths and fourths."
+   },
+   {
+    "synth": "parallel-chords",
+    "listen": "Debussy-style planing of parallel chords."
+   }
+  ],
+  "related": [
+   "voice-leading",
+   "organum",
+   "impressionism"
+  ],
+  "eras": [
+   "medieval",
+   "renaissance",
+   "modern"
+  ]
+ },
+ {
+  "id": "voice-leading",
+  "term": "Voice leading",
+  "aka": [
+   "part writing"
+  ],
+  "kind": "harmony",
+  "level": 2,
+  "short": "How individual parts move from chord to chord",
+  "text": "Voice leading is the way each individual voice moves from one chord to the next.",
+  "details": "Good voice leading keeps common tones, moves by step where possible, resolves dissonances properly, avoids parallel fifths and octaves and prefers contrary motion between bass and melody. It is the meeting point of harmony and counterpoint: a chord progression is really several melodies sounding together. Chopin and Bach are often praised as masters of voice leading.",
+  "examples": [
+   {
+    "synth": "chromaticism",
+    "listen": "A chromatic inner voice moving smoothly between chords."
+   },
+   {
+    "synth": "suspension"
+   }
+  ],
+  "related": [
+   "counterpoint",
+   "parallel-fifths",
+   "resolution"
+  ],
+  "eras": [
+   "renaissance",
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "polytonality",
+  "term": "Polytonality",
+  "aka": [
+   "bitonality",
+   "Petrushka chord"
+  ],
+  "kind": "harmony",
+  "level": 3,
+  "short": "Two or more keys sounding at the same time",
+  "text": "Polytonality is the simultaneous use of two or more keys; with exactly two it is called bitonality.",
+  "details": "The 'Petrushka chord' in Stravinsky's ballet (1911) superimposes C major and F-sharp major arpeggios, a tritone apart. Milhaud made polytonality a system in works such as Saudades do Brasil, and Ives layered bands in different keys. Polytonal passages can be heard as two keys or as a single dissonant sonority, which is why some theorists dispute the concept.",
+  "lang": "Greek: 'many keys'",
+  "examples": [
+   {
+    "synth": "polytonality",
+    "listen": "Two keys at once."
+   },
+   {
+    "synth": "chord-petrushka",
+    "listen": "C major and F-sharp major sounding together."
+   },
+   {
+    "composer": "stravinsky",
+    "work": "Petrushka",
+    "movement": "Second Tableau",
+    "listen": "Two clarinets play arpeggios in C major and F-sharp major at the same time."
+   }
+  ],
+  "related": [
+   "atonality",
+   "neoclassicism"
+  ],
+  "eras": [
+   "modern"
+  ]
+ },
+ {
+  "id": "atonality",
+  "term": "Atonality",
+  "aka": [
+   "pantonality",
+   "free atonality"
+  ],
+  "kind": "harmony",
+  "level": 3,
+  "short": "Music without a tonal centre or key",
+  "text": "Atonality is music that avoids a home key or tonal centre, treating all twelve notes as equal.",
+  "details": "Schoenberg's works of 1908–09, such as the finale of his Second String Quartet and the Three Piano Pieces Op. 11, abandoned tonality; Berg and Webern followed. Schoenberg disliked the word 'atonal' and preferred 'pantonal'. Free atonality lacked an organising system, which led Schoenberg to the twelve-tone method in the early 1920s.",
+  "examples": [
+   {
+    "synth": "atonality"
+   },
+   {
+    "composer": "schoenberg",
+    "work": "Pierrot lunaire",
+    "catalog": "Op. 21",
+    "movement": 1,
+    "listen": "No key centre: the instruments and reciter weave free atonal lines."
+   }
+  ],
+  "related": [
+   "twelve-tone-row",
+   "expressionism",
+   "set-theory"
+  ],
+  "eras": [
+   "modern"
+  ]
+ },
+ {
+  "id": "whole-tone-scale",
+  "term": "Whole-tone scale",
+  "kind": "harmony",
+  "level": 2,
+  "short": "Six-note scale made entirely of whole tones",
+  "text": "The whole-tone scale divides the octave into six equal whole steps, with no semitones, giving a floating, dreamlike, directionless sound.",
+  "details": "Because it is symmetrical, there are only two different whole-tone scales, and every chord in it is an augmented triad or a whole-tone cluster. Glinka used it for the evil magician Chernomor in Ruslan and Lyudmila (1842); Debussy made it famous in 'Voiles'; Messiaen counted it as his first mode of limited transposition.",
+  "examples": [
+   {
+    "synth": "scale-whole-tone"
+   },
+   {
+    "synth": "whole-tone-harmony"
+   },
+   {
+    "composer": "debussy",
+    "work": "Préludes, Book 1: Voiles",
+    "catalog": "L. 117",
+    "movement": 2,
+    "listen": "Descending parallel thirds float on the whole-tone scale."
+   }
+  ],
+  "related": [
+   "octatonic-scale",
+   "impressionism",
+   "modes-of-limited-transposition"
+  ],
+  "eras": [
+   "romantic",
+   "modern"
+  ]
+ },
+ {
+  "id": "octatonic-scale",
+  "term": "Octatonic scale",
+  "aka": [
+   "diminished scale"
+  ],
+  "kind": "harmony",
+  "level": 3,
+  "short": "Eight-note scale alternating semitones and whole tones",
+  "text": "The octatonic scale has eight notes alternating semitones and whole tones, so it contains four minor thirds and two diminished seventh chords.",
+  "details": "Russian composers called it the Rimsky-Korsakov scale, since he used it often; Stravinsky built much of Petrushka and The Rite of Spring on it, and Messiaen called it his second mode of limited transposition. Because it is symmetrical, there are only three different octatonic collections. Bartók and many jazz musicians (the 'diminished scale') also use it.",
+  "lang": "Greek/Latin: 'eight-note'",
+  "examples": [
+   {
+    "synth": "scale-octatonic"
+   }
+  ],
+  "related": [
+   "whole-tone-scale",
+   "diminished-seventh",
+   "modes-of-limited-transposition"
+  ],
+  "eras": [
+   "romantic",
+   "modern"
+  ]
+ },
+ {
+  "id": "pentatonic-scale",
+  "term": "Pentatonic scale",
+  "aka": [
+   "pentatonic"
+  ],
+  "kind": "harmony",
+  "level": 1,
+  "short": "Five-note scale without semitones",
+  "text": "The pentatonic scale has five notes per octave, usually without semitones, like the black keys of the piano.",
+  "details": "Pentatonic melodies are found in folk music worldwide, from Scotland and Hungary to China, Japan and West Africa. Western composers used them for folk or exotic colour: Dvořák in his 'American' works, Debussy in 'Pagodes', Puccini in Madama Butterfly and Turandot. Chopin's 'Black Key' Étude keeps the right hand on the black keys, a pentatonic set.",
+  "lang": "Greek: 'five tones'",
+  "examples": [
+   {
+    "synth": "scale-pentatonic"
+   },
+   {
+    "synth": "pentatonic-melody"
+   },
+   {
+    "composer": "chopin",
+    "work": "Étude in G-flat major, 'Black Key'",
+    "catalog": "Op. 10 No. 5",
+    "listen": "The right hand races over the five black keys only."
+   },
+   {
+    "composer": "dvorak",
+    "work": "String Quartet No. 12 in F major, 'American'",
+    "catalog": "Op. 96",
+    "movement": 1,
+    "listen": "The viola sings a pentatonic tune over shimmering strings."
+   }
+  ],
+  "related": [
+   "whole-tone-scale",
+   "nationalism",
+   "impressionism"
+  ],
+  "eras": [
+   "romantic",
+   "modern"
+  ]
+ },
+ {
+  "id": "quartal-harmony",
+  "term": "Quartal harmony",
+  "aka": [
+   "fourth chords"
+  ],
+  "kind": "harmony",
+  "level": 3,
+  "short": "Chords built from stacked fourths",
+  "text": "Quartal harmony builds chords from fourths instead of thirds, giving an open, modern, unresolved sound.",
+  "details": "Fourths stacked on top of each other avoid the major-minor colour of triads. Schoenberg's First Chamber Symphony (1906) opens with a horn theme and chord in fourths; Scriabin, Hindemith, Bartók and Debussy used fourth chords, and jazz pianists such as McCoy Tyner made them central. Quintal harmony uses stacked fifths.",
+  "lang": "Latin quartus: 'fourth'",
+  "examples": [
+   {
+    "synth": "chord-quartal"
+   },
+   {
+    "composer": "debussy",
+    "work": "Préludes, Book 1: La cathédrale engloutie",
+    "catalog": "L. 117",
+    "movement": 10,
+    "listen": "Bare, bell-like chords of fourths and fifths rise out of silence."
+   }
+  ],
+  "related": [
+   "cluster",
+   "triad"
+  ],
+  "eras": [
+   "modern"
+  ]
+ },
+ {
+  "id": "twelve-tone-row",
+  "term": "Twelve-tone row",
+  "aka": [
+   "tone row",
+   "series",
+   "dodecaphony",
+   "twelve-tone technique"
+  ],
+  "kind": "harmony",
+  "level": 3,
+  "short": "Ordering of all twelve pitches used as a work's basis",
+  "text": "A twelve-tone row is an ordering of all twelve pitch classes, used in a fixed order (and its transformations) as the basis of a composition.",
+  "details": "Schoenberg developed the method in the early 1920s; his Suite for Piano Op. 25 (1921–23) is one of the first fully twelve-tone works. A row has four basic forms, prime, inversion, retrograde and retrograde inversion, each transposable to twelve levels: 48 forms in all. Berg built his Violin Concerto (1935) on a row containing triads, Webern on symmetrical rows. Josef Matthias Hauer developed a separate twelve-tone system at the same time.",
+  "examples": [
+   {
+    "synth": "twelve-tone-row",
+    "listen": "A row in its prime, inversion, retrograde and retrograde-inversion forms."
+   },
+   {
+    "composer": "schoenberg",
+    "work": "Suite for Piano",
+    "catalog": "Op. 25",
+    "movement": 1,
+    "listen": "Präludium: the row is spun out in angular lines from the first note."
+   },
+   {
+    "composer": "berg",
+    "work": "Violin Concerto",
+    "movement": 1,
+    "listen": "Harp and violin open on the open-string fifths that begin Berg's row."
+   }
+  ],
+  "related": [
+   "serialism",
+   "atonality",
+   "inversion",
+   "retrograde",
+   "second-viennese-school"
+  ],
+  "eras": [
+   "modern",
+   "postwar"
+  ]
+ },
+ {
+  "id": "set-theory",
+  "term": "Set theory",
+  "aka": [
+   "pitch-class set theory"
+  ],
+  "kind": "analysis",
+  "level": 3,
+  "short": "Analysing atonal music through pitch-class sets",
+  "text": "Musical set theory analyses atonal music by grouping pitches into pitch-class sets and comparing their interval content.",
+  "details": "Developed by Milton Babbitt and systematised by Allen Forte in The Structure of Atonal Music (1973), it reduces chords and motifs to a 'prime form' with a catalogue name such as 3-11 (the major/minor triad). It reveals the hidden unity of free atonal works by Schoenberg, Berg, Webern, Stravinsky and Bartók, where traditional harmony analysis fails.",
+  "examples": [
+   {
+    "synth": "atonality",
+    "listen": "A free atonal phrase whose pitch cells set theory could label."
+   }
+  ],
+  "related": [
+   "atonality",
+   "twelve-tone-row",
+   "schenkerian-analysis"
+  ],
+  "eras": [
+   "modern",
+   "postwar"
+  ]
+ },
+ {
+  "id": "tritone",
+  "term": "Tritone",
+  "aka": [
+   "augmented fourth",
+   "diminished fifth",
+   "diabolus in musica"
+  ],
+  "kind": "harmony",
+  "level": 2,
+  "short": "Interval of three whole tones; augmented fourth or diminished fifth",
+  "text": "The tritone is the interval of three whole tones, an augmented fourth or diminished fifth, exactly half an octave.",
+  "details": "Medieval theorists avoided it ('mi contra fa'), and later writers dubbed it 'diabolus in musica', the devil in music. In tonal harmony it is the unstable heart of the dominant seventh chord. Composers use it for the devil and death: Saint-Saëns's Danse macabre opens with the solo violin's tritone, and Bernstein built 'Maria' around it.",
+  "lang": "Greek: 'three tones'",
+  "examples": [
+   {
+    "synth": "interval-tritone"
+   },
+   {
+    "composer": "saint-saens",
+    "work": "Danse macabre",
+    "catalog": "Op. 40",
+    "listen": "After twelve strokes of midnight on the harp, Death tunes his violin to a tritone."
+   }
+  ],
+  "related": [
+   "interval",
+   "dominant",
+   "scordatura",
+   "lydian"
+  ],
+  "eras": [
+   "medieval",
+   "romantic"
+  ]
+ },
+ {
+  "id": "harmonic-series",
+  "term": "Harmonic series",
+  "aka": [
+   "overtone series",
+   "partials",
+   "overtones"
+  ],
+  "kind": "harmony",
+  "level": 2,
+  "short": "The overtones naturally present in a musical tone",
+  "text": "The harmonic (overtone) series is the set of higher frequencies, at whole-number multiples of the fundamental, that sound within every musical tone.",
+  "details": "Above a low C the series gives C, G, C, E, G, B-flat (flat), C and onward. The mix of overtones creates an instrument's timbre. Natural horns and trumpets can play only notes of the series, which is why Baroque trumpet parts lie high, where the partials are close together. String harmonics isolate overtones, and spectral composers built harmonies from the series.",
+  "examples": [
+   {
+    "synth": "inst-horn",
+    "listen": "A brass instrument's notes come from the harmonic series."
+   },
+   {
+    "composer": "r-strauss",
+    "work": "Also sprach Zarathustra",
+    "catalog": "Op. 30",
+    "listen": "The trumpets' C–G–C 'nature motif' outlines the first notes of the series."
+   }
+  ],
+  "related": [
+   "harmonics",
+   "spectralism",
+   "just-intonation"
+  ],
+  "eras": [
+   "baroque",
+   "contemporary"
+  ]
+ },
+ {
+  "id": "tonality",
+  "term": "Tonality",
+  "aka": [
+   "key",
+   "tonal music"
+  ],
+  "kind": "tonality",
+  "level": 2,
+  "short": "Organisation of music around a home key",
+  "text": "Tonality is the system of organising music around a central note and chord, the tonic, with major and minor keys.",
+  "details": "Tonality crystallised in the seventeenth century from the Renaissance modes and dominated Western music until about 1900 (the 'common-practice period'). It depends on the hierarchy of tonic, dominant and subdominant and on the pull of the leading note. After Wagner, composers stretched it with chromaticism, and in the twentieth century some abandoned it (atonality), while others found new forms of tonal centre.",
+  "examples": [
+   {
+    "synth": "major-vs-minor"
+   },
+   {
+    "synth": "cadence-perfect"
+   }
+  ],
+  "related": [
+   "tonic",
+   "functional-harmony",
+   "atonality",
+   "church-modes"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "key-signature",
+  "term": "Key signature",
+  "kind": "tonality",
+  "level": 1,
+  "short": "Sharps or flats at the start of each staff",
+  "text": "A key signature is the set of sharps or flats written at the start of each staff, showing which notes are altered throughout and hence the key.",
+  "details": "Sharps are added in the order F, C, G, D, A, E, B and flats in the reverse order B, E, A, D, G, C, F. Each key signature serves two keys: a major key and its relative minor (no sharps or flats: C major or A minor). In major keys with sharps, the last sharp is the leading note; with flats, the second-to-last flat names the key.",
+  "examples": [
+   {
+    "synth": "scale-major",
+    "listen": "C major: no sharps or flats."
+   }
+  ],
+  "related": [
+   "relative-key",
+   "circle-of-fifths"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "relative-key",
+  "term": "Relative key",
+  "aka": [
+   "relative major",
+   "relative minor"
+  ],
+  "kind": "tonality",
+  "level": 1,
+  "short": "Major and minor keys sharing a key signature",
+  "text": "Relative keys are a major and a minor key with the same key signature, such as C major and A minor.",
+  "details": "The relative minor's tonic lies a minor third below the major's. Because they share all their notes, modulating between them is easy and common: minor-key sonata expositions typically move to the relative major for their second subject, as in Beethoven's Fifth Symphony (C minor to E-flat major).",
+  "examples": [
+   {
+    "synth": "modulation-relative",
+    "listen": "C major moving to its relative minor, A minor."
+   }
+  ],
+  "related": [
+   "parallel-key",
+   "key-signature",
+   "modulation"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "parallel-key",
+  "term": "Parallel key",
+  "aka": [
+   "tonic major",
+   "tonic minor"
+  ],
+  "kind": "tonality",
+  "level": 2,
+  "short": "Major and minor keys with the same tonic",
+  "text": "Parallel keys share a tonic but differ in mode, such as C major and C minor.",
+  "details": "Switching to the parallel key changes the mood without changing the home note, an effect called modal mixture. Schubert loved shifting from major to minor and back; the opening of Strauss's Also sprach Zarathustra famously sets its trumpet call first in C major, then C minor. Minor-key works often end in the parallel major, as Beethoven's Fifth does.",
+  "examples": [
+   {
+    "synth": "major-vs-minor",
+    "listen": "The same tune in C major and then C minor."
+   },
+   {
+    "composer": "r-strauss",
+    "work": "Also sprach Zarathustra",
+    "catalog": "Op. 30",
+    "listen": "The trumpet call is harmonised in C major, then in C minor, then major again."
+   }
+  ],
+  "related": [
+   "relative-key",
+   "picardy-third"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "transposition",
+  "term": "Transposition",
+  "kind": "tonality",
+  "level": 2,
+  "short": "Moving music up or down to a different pitch level",
+  "text": "Transposition moves a passage or whole piece to a different pitch level, keeping all its intervals the same.",
+  "details": "Singers transpose songs to suit their range, and many songs by Schubert and others are published in high, medium and low versions. Transposing instruments, such as the clarinet in B-flat or the horn in F, read notes that sound at a different pitch. In twelve-tone music the row is transposed to any of twelve levels.",
+  "lang": "Latin: 'placing across'",
+  "examples": [
+   {
+    "synth": "modulation-abrupt",
+    "listen": "The passage moves up a semitone, a sudden transposition."
+   }
+  ],
+  "related": [
+   "modulation",
+   "transposing-instrument"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "equal-temperament",
+  "term": "Equal temperament",
+  "aka": [
+   "12-TET",
+   "ET"
+  ],
+  "kind": "tonality",
+  "level": 2,
+  "short": "Tuning that divides the octave into twelve equal semitones",
+  "text": "Equal temperament divides the octave into twelve exactly equal semitones, so every key sounds equally in tune (and equally slightly out of tune).",
+  "details": "Each semitone has the ratio of the twelfth root of 2. Fifths are slightly narrow and major thirds noticeably wide compared with pure intervals. Its mathematics was worked out around 1584 by the Chinese prince Zhu Zaiyu and soon after in Europe by Simon Stevin and Marin Mersenne, but it became standard for pianos only in the nineteenth century. It makes free modulation and enharmonic change possible.",
+  "examples": [
+   {
+    "synth": "scale-chromatic",
+    "listen": "Twelve equal semitones."
+   }
+  ],
+  "related": [
+   "well-temperament",
+   "mean-tone",
+   "just-intonation",
+   "enharmonic"
+  ],
+  "eras": [
+   "romantic"
+  ]
+ },
+ {
+  "id": "well-temperament",
+  "term": "Well temperament",
+  "aka": [
+   "Werckmeister temperament",
+   "Kirnberger temperament"
+  ],
+  "kind": "tonality",
+  "level": 3,
+  "short": "Unequal tuning: every key usable, each with its own colour",
+  "text": "A well temperament is an unequal tuning in which all 24 keys are playable, but keys with few sharps or flats sound purer and remote keys more tense.",
+  "details": "Developed in the late seventeenth century by Andreas Werckmeister (1691) and later by Kirnberger, Vallotti and others, well temperaments spread the comma unevenly so there is no unusable 'wolf' interval. Bach's Well-Tempered Clavier (1722 and 1742), with preludes and fugues in all 24 keys, celebrated such tunings; whether Bach intended a particular one is still debated. Key 'characters' described by eighteenth-century writers partly reflect these differences.",
+  "examples": [
+   {
+    "composer": "bach",
+    "work": "Prelude and Fugue in C major (Well-Tempered Clavier, Book 1)",
+    "catalog": "BWV 846",
+    "movement": 1,
+    "listen": "The first of 48 preludes and fugues covering all the keys."
+   }
+  ],
+  "related": [
+   "equal-temperament",
+   "mean-tone",
+   "pythagorean-tuning"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "mean-tone",
+  "term": "Mean-tone temperament",
+  "aka": [
+   "meantone",
+   "quarter-comma mean-tone"
+  ],
+  "kind": "tonality",
+  "level": 3,
+  "short": "Renaissance tuning with pure major thirds and one 'wolf' fifth",
+  "text": "Mean-tone temperament narrows the fifths so that major thirds are pure; it sounds sweet in keys near C but leaves a dissonant 'wolf' fifth in remote keys.",
+  "details": "Quarter-comma mean-tone, described by Pietro Aron in 1523, was the standard keyboard tuning of the Renaissance and much of the Baroque. Its eight pure thirds give triads great sweetness, but G-sharp and A-flat are different pitches, so some instruments had split black keys. Keys with many sharps or flats are unusable, which shaped which keys composers chose.",
+  "examples": [],
+  "related": [
+   "well-temperament",
+   "just-intonation",
+   "pythagorean-tuning",
+   "equal-temperament"
+  ],
+  "eras": [
+   "renaissance",
+   "baroque"
+  ]
+ },
+ {
+  "id": "just-intonation",
+  "term": "Just intonation",
+  "kind": "tonality",
+  "level": 3,
+  "short": "Tuning intervals to pure whole-number ratios",
+  "text": "Just intonation tunes intervals to pure whole-number frequency ratios: 2:1 octave, 3:2 fifth, 5:4 major third.",
+  "details": "Pure intervals ring without beats and give chords great resonance, but a fixed keyboard tuned justly in one key is out of tune in others, because the ratios do not add up evenly. Zarlino championed just intonation in 1558. Unaccompanied choirs, string quartets and brass ensembles naturally drift toward pure intervals, and twentieth-century composers like Harry Partch and La Monte Young built music on it.",
+  "examples": [
+   {
+    "synth": "interval-major-3rd",
+    "listen": "Compare: in just intonation this third would be noticeably narrower and smoother."
+   }
+  ],
+  "related": [
+   "mean-tone",
+   "pythagorean-tuning",
+   "harmonic-series",
+   "equal-temperament"
+  ],
+  "eras": [
+   "renaissance",
+   "postwar"
+  ]
+ },
+ {
+  "id": "pythagorean-tuning",
+  "term": "Pythagorean tuning",
+  "aka": [
+   "Pythagorean comma"
+  ],
+  "kind": "tonality",
+  "level": 3,
+  "short": "Tuning built entirely from pure fifths",
+  "text": "Pythagorean tuning builds the scale from pure 3:2 fifths, giving perfect fifths and fourths but wide, harsh major thirds.",
+  "details": "Attributed to Pythagoras, who according to legend discovered the ratios of consonances, it was the theoretical basis of medieval music, where fifths and fourths were the main consonances. Twelve pure fifths overshoot seven octaves by the Pythagorean comma, about a quarter of a semitone, which is why some fifth must be out of tune. Its bright, wide thirds suit melody but not triadic harmony.",
+  "examples": [
+   {
+    "synth": "organum",
+    "listen": "Music built on fifths and fourths, the pure intervals of Pythagorean tuning."
+   }
+  ],
+  "related": [
+   "mean-tone",
+   "just-intonation",
+   "equal-temperament"
+  ],
+  "eras": [
+   "medieval"
+  ]
+ },
+ {
+  "id": "concert-pitch",
+  "term": "Concert pitch (A = 440 / 415)",
+  "aka": [
+   "A = 440",
+   "A = 415",
+   "standard pitch",
+   "diapason"
+  ],
+  "kind": "tonality",
+  "level": 2,
+  "short": "Standard tuning frequency, usually A = 440 Hz",
+  "text": "Concert pitch is the standard frequency to which instruments tune; today the A above middle C is usually 440 Hz, while Baroque ensembles often use 415 Hz.",
+  "details": "Pitch has varied enormously over history and from city to city. France fixed A at 435 Hz in 1859; an international conference in London in 1939 recommended 440 Hz, later confirmed as an ISO standard. Many orchestras tune slightly higher, around 442–443 Hz. Period-instrument groups use A = 415 for Baroque music, roughly a semitone lower, and about 430 for Classical works.",
+  "examples": [],
+  "related": [
+   "historically-informed-performance",
+   "equal-temperament",
+   "transposing-instrument"
+  ],
+  "eras": [
+   "baroque",
+   "contemporary"
+  ]
+ },
+ {
+  "id": "key-c-major",
+  "term": "C major",
+  "kind": "key",
+  "level": 2,
+  "short": "No sharps or flats; relative minor A minor",
+  "text": "C major has a key signature of no sharps or flats. Its relative minor is A minor and its parallel minor is C minor.",
+  "details": "Scale: C, D, E, F, G, A, B. The 'white-note' key with no sharps or flats. Schubart (around 1784) heard it as completely pure, the key of innocence and simplicity. Because natural trumpets and timpani were often pitched in C, it was also a festive, ceremonial key for Classical composers: Mozart's Jupiter Symphony, Haydn's sunrise in The Creation and Beethoven's First Symphony all shine in C major.",
+  "examples": [
+   {
+    "composer": "mozart",
+    "work": "Symphony No. 41 in C major, 'Jupiter'",
+    "catalog": "K. 551",
+    "movement": 1,
+    "listen": "Bold unison chords answered by a gentle reply."
+   },
+   {
+    "composer": "bach",
+    "work": "Prelude and Fugue in C major (Well-Tempered Clavier, Book 1)",
+    "catalog": "BWV 846",
+    "movement": 1,
+    "listen": "Rippling broken chords, one harmony per bar."
+   },
+   {
+    "composer": "schubert",
+    "work": "Symphony No. 9 in C major, 'Great'",
+    "catalog": "D. 944",
+    "movement": 1,
+    "listen": "Two horns alone play a long, noble melody."
+   },
+   {
+    "composer": "mozart",
+    "work": "Piano Sonata No. 16 in C major",
+    "catalog": "K. 545",
+    "movement": 1,
+    "listen": "A simple tune over an Alberti bass."
+   }
+  ],
+  "related": [
+   "key-a-minor",
+   "key-c-minor",
+   "key-signature",
+   "relative-key",
+   "parallel-key",
+   "circle-of-fifths"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "key-a-minor",
+  "term": "A minor",
+  "kind": "key",
+  "level": 2,
+  "short": "No sharps or flats; relative major C major",
+  "text": "A minor has a key signature of no sharps or flats. Its relative major is C major and its parallel major is A major.",
+  "details": "Scale: A, B, C, D, E, F, G (natural minor; the harmonic minor raises the seventh). The relative minor of C major, also with no sharps or flats. Schubart described it as the key of pious womanliness and tenderness of character. Being easy to play on keyboard and strings, it is common in teaching pieces and in Romantic concertos, from Schumann's and Grieg's piano concertos to Paganini's famous 24th Caprice.",
+  "examples": [
+   {
+    "composer": "grieg",
+    "work": "Piano Concerto in A minor",
+    "catalog": "Op. 16",
+    "movement": 1,
+    "listen": "A timpani roll, then the piano tumbles down the keyboard in octaves."
+   },
+   {
+    "composer": "schumann",
+    "work": "Piano Concerto in A minor",
+    "catalog": "Op. 54",
+    "movement": 1,
+    "listen": "A sharp orchestral chord, cascading piano chords, then a plaintive oboe theme."
+   },
+   {
+    "composer": "bach",
+    "work": "Violin Concerto in A minor",
+    "catalog": "BWV 1041",
+    "movement": 1,
+    "listen": "The orchestra's energetic ritornello theme."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Für Elise",
+    "catalog": "WoO 59",
+    "listen": "The famous rocking figure E–D-sharp–E in the right hand."
+   }
+  ],
+  "related": [
+   "key-c-major",
+   "key-a-major",
+   "key-signature",
+   "relative-key",
+   "parallel-key",
+   "circle-of-fifths"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "key-g-major",
+  "term": "G major",
+  "kind": "key",
+  "level": 2,
+  "short": "1 sharp; relative minor E minor",
+  "text": "G major has a key signature of 1 sharp (F-sharp). Its relative minor is E minor and its parallel minor is G minor.",
+  "details": "Scale: G, A, B, C, D, E, F-sharp. One sharp (F-sharp). Schubart heard in G major everything rustic, idyllic and lyrical, every calm and satisfied passion and every tender gratitude for friendship and faithful love. Bright and resonant on strings (the open G string), it is the key of much cheerful, outdoor music.",
+  "examples": [
+   {
+    "composer": "mozart",
+    "work": "Eine kleine Nachtmusik",
+    "catalog": "K. 525",
+    "movement": 1,
+    "listen": "A crisp rising arpeggio in unison."
+   },
+   {
+    "composer": "bach",
+    "work": "Brandenburg Concerto No. 3 in G major",
+    "catalog": "BWV 1048",
+    "movement": 1,
+    "listen": "Three groups of strings toss a lively motif back and forth."
+   },
+   {
+    "composer": "bach",
+    "work": "Cello Suite No. 1 in G major",
+    "catalog": "BWV 1007",
+    "movement": 1,
+    "listen": "Prelude: flowing broken chords on the solo cello."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Piano Concerto No. 4 in G major",
+    "catalog": "Op. 58",
+    "movement": 1,
+    "listen": "Unusually, the piano begins alone with soft chords."
+   }
+  ],
+  "related": [
+   "key-e-minor",
+   "key-g-minor",
+   "key-signature",
+   "relative-key",
+   "parallel-key",
+   "circle-of-fifths"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "key-e-minor",
+  "term": "E minor",
+  "kind": "key",
+  "level": 2,
+  "short": "1 sharp; relative major G major",
+  "text": "E minor has a key signature of 1 sharp (F-sharp). Its relative major is G major and its parallel major is E major.",
+  "details": "Scale: E, F-sharp, G, A, B, C, D (natural minor; the harmonic minor raises the seventh). One sharp (F-sharp). Schubart heard E minor as a naive, innocent declaration of love, a lament without grumbling, sighs with few tears. Mattheson found it pensive and sad. It became a favourite key of nineteenth-century violin concertos and symphonies.",
+  "examples": [
+   {
+    "composer": "mendelssohn",
+    "work": "Violin Concerto in E minor",
+    "catalog": "Op. 64",
+    "movement": 1,
+    "listen": "The soloist enters almost at once with a yearning melody over murmuring strings."
+   },
+   {
+    "composer": "dvorak",
+    "work": "Symphony No. 9 in E minor, 'From the New World'",
+    "catalog": "Op. 95",
+    "movement": 1,
+    "listen": "A quiet cello phrase in the slow introduction, then sudden loud outbursts."
+   },
+   {
+    "composer": "brahms",
+    "work": "Symphony No. 4 in E minor",
+    "catalog": "Op. 98",
+    "movement": 1,
+    "listen": "The violins sigh in falling thirds and rising sixths."
+   },
+   {
+    "composer": "chopin",
+    "work": "Prelude in E minor",
+    "catalog": "Op. 28 No. 4",
+    "listen": "A simple melody over slowly sinking chromatic chords."
+   }
+  ],
+  "related": [
+   "key-g-major",
+   "key-e-major",
+   "key-signature",
+   "relative-key",
+   "parallel-key",
+   "circle-of-fifths"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "key-d-major",
+  "term": "D major",
+  "kind": "key",
+  "level": 2,
+  "short": "2 sharps; relative minor B minor",
+  "text": "D major has a key signature of 2 sharps (F-sharp, C-sharp). Its relative minor is B minor and its parallel minor is D minor.",
+  "details": "Scale: D, E, F-sharp, G, A, B, C-sharp. Two sharps (F-sharp, C-sharp). For Schubart it was the key of triumph, hallelujahs, war cries and victory; Mattheson called it somewhat shrill and stubborn, suited to noise and joy. Baroque trumpets were often in D, and violins ring brilliantly on their open D and A strings, so festive choral works and many violin concertos are in D.",
+  "examples": [
+   {
+    "composer": "handel",
+    "work": "Messiah",
+    "catalog": "HWV 56",
+    "movement": "Hallelujah",
+    "listen": "Ringing 'Hallelujah' chords with trumpets and drums."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Violin Concerto in D major",
+    "catalog": "Op. 61",
+    "movement": 1,
+    "listen": "Four soft timpani strokes, then a woodwind melody."
+   },
+   {
+    "composer": "brahms",
+    "work": "Violin Concerto in D major",
+    "catalog": "Op. 77",
+    "movement": 1,
+    "listen": "A broad orchestral theme in violas, cellos, bassoons and horns."
+   },
+   {
+    "composer": "tchaikovsky",
+    "work": "Violin Concerto in D major",
+    "catalog": "Op. 35",
+    "movement": 1,
+    "listen": "A gentle orchestral introduction prepares the soloist's entrance."
+   }
+  ],
+  "related": [
+   "key-b-minor",
+   "key-d-minor",
+   "key-signature",
+   "relative-key",
+   "parallel-key",
+   "circle-of-fifths"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "key-b-minor",
+  "term": "B minor",
+  "kind": "key",
+  "level": 2,
+  "short": "2 sharps; relative major D major",
+  "text": "B minor has a key signature of 2 sharps (F-sharp, C-sharp). Its relative major is D major and its parallel major is B major.",
+  "details": "Scale: B, C-sharp, D, E, F-sharp, G, A (natural minor; the harmonic minor raises the seventh). Two sharps (F-sharp, C-sharp). Schubart heard it as the key of patience, calm awaiting of fate and submission to divine will; Mattheson called it bizarre, morose and melancholic. It is the key of several of the most monumental and tragic works in the repertoire.",
+  "examples": [
+   {
+    "composer": "bach",
+    "work": "Mass in B minor",
+    "catalog": "BWV 232",
+    "movement": 1,
+    "listen": "Kyrie: four bars of full choral cry, then a long fugal instrumental introduction."
+   },
+   {
+    "composer": "schubert",
+    "work": "Symphony No. 8 in B minor, 'Unfinished'",
+    "catalog": "D. 759",
+    "movement": 1,
+    "listen": "Cellos and basses alone, pianissimo."
+   },
+   {
+    "composer": "tchaikovsky",
+    "work": "Symphony No. 6 in B minor, 'Pathétique'",
+    "catalog": "Op. 74",
+    "movement": 1,
+    "listen": "A solo bassoon rises out of the darkness of divided double basses."
+   },
+   {
+    "composer": "dvorak",
+    "work": "Cello Concerto in B minor",
+    "catalog": "Op. 104",
+    "movement": 1,
+    "listen": "Clarinets quietly announce the main theme."
+   }
+  ],
+  "related": [
+   "key-d-major",
+   "key-b-major",
+   "key-signature",
+   "relative-key",
+   "parallel-key",
+   "circle-of-fifths"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "key-a-major",
+  "term": "A major",
+  "kind": "key",
+  "level": 2,
+  "short": "3 sharps; relative minor F-sharp minor",
+  "text": "A major has a key signature of 3 sharps (F-sharp, C-sharp, G-sharp). Its relative minor is F-sharp minor and its parallel minor is A minor.",
+  "details": "Scale: A, B, C-sharp, D, E, F-sharp, G-sharp. Three sharps (F-sharp, C-sharp, G-sharp). Schubart heard declarations of innocent love, contentment, hope of seeing the beloved again, youthful cheerfulness and trust in God. Bright on strings, it is also the key of Mozart's clarinet masterpieces, written for the clarinet in A.",
+  "examples": [
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 7 in A major",
+    "catalog": "Op. 92",
+    "movement": 1,
+    "listen": "A loud chord, then oboes and long rising scales in the slow introduction."
+   },
+   {
+    "composer": "mendelssohn",
+    "work": "Symphony No. 4 in A major, 'Italian'",
+    "catalog": "Op. 90",
+    "movement": 1,
+    "listen": "Pulsing woodwinds and a leaping, sunny violin theme."
+   },
+   {
+    "composer": "mozart",
+    "work": "Clarinet Concerto in A major",
+    "catalog": "K. 622",
+    "movement": 1,
+    "listen": "The strings present the gracious main theme before the clarinet enters."
+   },
+   {
+    "composer": "mozart",
+    "work": "Piano Sonata No. 11 in A major",
+    "catalog": "K. 331",
+    "movement": 1,
+    "listen": "A gentle theme in 6/8, the subject of variations."
+   }
+  ],
+  "related": [
+   "key-f-sharp-minor",
+   "key-a-minor",
+   "key-signature",
+   "relative-key",
+   "parallel-key",
+   "circle-of-fifths"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "key-f-sharp-minor",
+  "term": "F-sharp minor",
+  "aka": [
+   "F# minor"
+  ],
+  "kind": "key",
+  "level": 3,
+  "short": "3 sharps; relative major A major",
+  "text": "F-sharp minor has a key signature of 3 sharps (F-sharp, C-sharp, G-sharp). Its relative major is A major and its parallel major is F-sharp major.",
+  "details": "Scale: F-sharp, G-sharp, A, B, C-sharp, D, E (natural minor; the harmonic minor raises the seventh). Three sharps (F-sharp, C-sharp, G-sharp). Schubart called it a gloomy key that tugs at passion like a dog biting a dress, with resentment and discontent as its language. It was rare in the eighteenth century because horns could hardly play in it, which makes Haydn's 'Farewell' Symphony all the more striking.",
+  "examples": [
+   {
+    "composer": "haydn",
+    "work": "Symphony No. 45 in F-sharp minor, 'Farewell'",
+    "catalog": "Hob. I:45",
+    "movement": 1,
+    "listen": "Agitated falling arpeggios in the violins over throbbing repeated notes."
+   },
+   {
+    "composer": "rachmaninoff",
+    "work": "Piano Concerto No. 1 in F-sharp minor",
+    "catalog": "Op. 1",
+    "movement": 1,
+    "listen": "A horn fanfare, then the piano crashes down in double octaves."
+   },
+   {
+    "composer": "mozart",
+    "work": "Piano Concerto No. 23 in A major",
+    "catalog": "K. 488",
+    "movement": 2,
+    "listen": "Adagio: the piano alone sings a sad siciliano in F-sharp minor, Mozart's only movement in this key."
+   }
+  ],
+  "related": [
+   "key-a-major",
+   "key-f-sharp-major",
+   "key-signature",
+   "relative-key",
+   "parallel-key",
+   "circle-of-fifths"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "key-e-major",
+  "term": "E major",
+  "kind": "key",
+  "level": 2,
+  "short": "4 sharps; relative minor C-sharp minor",
+  "text": "E major has a key signature of 4 sharps (F-sharp, C-sharp, G-sharp, D-sharp). Its relative minor is C-sharp minor and its parallel minor is E minor.",
+  "details": "Scale: E, F-sharp, G-sharp, A, B, C-sharp, D-sharp. Four sharps (F-sharp, C-sharp, G-sharp, D-sharp). Schubart heard noisy shouts of joy and laughing pleasure, not yet complete delight; Mattheson, by contrast, linked it to desperate, fatal sadness. On strings it is bright and radiant, as in Vivaldi's 'Spring'.",
+  "examples": [
+   {
+    "composer": "vivaldi",
+    "work": "Violin Concerto in E major, 'Spring' (The Four Seasons)",
+    "catalog": "RV 269",
+    "movement": 1,
+    "listen": "The full orchestra's cheerful ritornello, then birdsong trills."
+   },
+   {
+    "composer": "bach",
+    "work": "Violin Concerto in E major",
+    "catalog": "BWV 1042",
+    "movement": 1,
+    "listen": "Three strong notes outlining the E major chord open the ritornello."
+   },
+   {
+    "composer": "bach",
+    "work": "Partita No. 3 in E major for solo violin",
+    "catalog": "BWV 1006",
+    "movement": 1,
+    "listen": "Preludio: a cascade of brilliant running notes."
+   },
+   {
+    "composer": "chopin",
+    "work": "Étude in E major",
+    "catalog": "Op. 10 No. 3",
+    "listen": "A tender, singing melody."
+   }
+  ],
+  "related": [
+   "key-c-sharp-minor",
+   "key-e-minor",
+   "key-signature",
+   "relative-key",
+   "parallel-key",
+   "circle-of-fifths"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "key-c-sharp-minor",
+  "term": "C-sharp minor",
+  "aka": [
+   "C# minor"
+  ],
+  "kind": "key",
+  "level": 3,
+  "short": "4 sharps; relative major E major",
+  "text": "C-sharp minor has a key signature of 4 sharps (F-sharp, C-sharp, G-sharp, D-sharp). Its relative major is E major and its parallel major is C-sharp major.",
+  "details": "Scale: C-sharp, D-sharp, E, F-sharp, G-sharp, A, B (natural minor; the harmonic minor raises the seventh). Four sharps (F-sharp, C-sharp, G-sharp, D-sharp). Schubart described penitential lamentation and intimate conversation with God, sighs of disappointed friendship and love. From Beethoven onward it became a key of brooding intensity.",
+  "examples": [
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 14 in C-sharp minor, 'Moonlight'",
+    "catalog": "Op. 27 No. 2",
+    "movement": 1,
+    "listen": "Slow triplets under a quiet, dotted melody."
+   },
+   {
+    "composer": "beethoven",
+    "work": "String Quartet No. 14 in C-sharp minor",
+    "catalog": "Op. 131",
+    "movement": 1,
+    "listen": "A slow fugue begins in the first violin alone."
+   },
+   {
+    "composer": "chopin",
+    "work": "Fantaisie-Impromptu in C-sharp minor",
+    "catalog": "Op. 66",
+    "listen": "A sforzando G-sharp, rolling left hand, then racing right-hand runs."
+   },
+   {
+    "composer": "rachmaninoff",
+    "work": "Prelude in C-sharp minor",
+    "catalog": "Op. 3 No. 2",
+    "listen": "Three loud descending notes toll like bells."
+   }
+  ],
+  "related": [
+   "key-e-major",
+   "key-signature",
+   "relative-key",
+   "parallel-key",
+   "circle-of-fifths"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "key-b-major",
+  "term": "B major",
+  "kind": "key",
+  "level": 3,
+  "short": "5 sharps; relative minor G-sharp minor",
+  "text": "B major has a key signature of 5 sharps (F-sharp, C-sharp, G-sharp, D-sharp, A-sharp). Its relative minor is G-sharp minor and its parallel minor is B minor.",
+  "details": "Scale: B, C-sharp, D-sharp, E, F-sharp, G-sharp, A-sharp. Five sharps (F-sharp, C-sharp, G-sharp, D-sharp, A-sharp). Schubart heard it as strongly coloured, announcing wild passions in the most glaring colours: anger, rage, jealousy, fury and despair. Romantic composers used it for radiant transfiguration; Wagner's Tristan und Isolde ends on a B major chord.",
+  "examples": [
+   {
+    "composer": "brahms",
+    "work": "Piano Trio No. 1 in B major",
+    "catalog": "Op. 8",
+    "movement": 1,
+    "listen": "The piano begins a warm melody, soon joined by the cello."
+   },
+   {
+    "composer": "chopin",
+    "work": "Nocturne in B major",
+    "catalog": "Op. 9 No. 3",
+    "listen": "A light, graceful melody over a rocking accompaniment."
+   },
+   {
+    "composer": "bach",
+    "work": "Prelude and Fugue in B major (Well-Tempered Clavier, Book 1)",
+    "catalog": "BWV 868",
+    "movement": 1,
+    "listen": "A gentle, flowing prelude."
+   }
+  ],
+  "related": [
+   "key-g-sharp-minor",
+   "key-b-minor",
+   "key-signature",
+   "relative-key",
+   "parallel-key",
+   "circle-of-fifths"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "key-g-sharp-minor",
+  "term": "G-sharp minor",
+  "aka": [
+   "G# minor",
+   "A-flat minor"
+  ],
+  "kind": "key",
+  "level": 3,
+  "short": "5 sharps; relative major B major",
+  "text": "G-sharp minor has a key signature of 5 sharps (F-sharp, C-sharp, G-sharp, D-sharp, A-sharp). Its relative major is B major and its parallel major is G-sharp major. Its enharmonic equivalent is A-flat minor.",
+  "details": "Scale: G-sharp, A-sharp, B, C-sharp, D-sharp, E, F-sharp (natural minor; the harmonic minor raises the seventh). Five sharps (F-sharp, C-sharp, G-sharp, D-sharp, A-sharp); its enharmonic twin A-flat minor has seven flats. Schubart, writing of A-flat minor, heard a grumbler whose heart is squeezed until it suffocates, wailing lament and difficult struggle. It is rare and mostly found in piano music.",
+  "examples": [
+   {
+    "composer": "liszt",
+    "work": "La campanella (Grandes études de Paganini No. 3)",
+    "catalog": "S. 141 No. 3",
+    "listen": "High repeated notes ring like a little bell."
+   },
+   {
+    "composer": "chopin",
+    "work": "Prelude in G-sharp minor",
+    "catalog": "Op. 28 No. 12",
+    "listen": "A breathless, driving presto."
+   },
+   {
+    "composer": "bach",
+    "work": "Prelude and Fugue in G-sharp minor (Well-Tempered Clavier, Book 1)",
+    "catalog": "BWV 863",
+    "movement": 1,
+    "listen": "A quiet, flowing prelude."
+   }
+  ],
+  "related": [
+   "key-b-major",
+   "key-signature",
+   "relative-key",
+   "parallel-key",
+   "circle-of-fifths"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "key-f-sharp-major",
+  "term": "F-sharp major",
+  "aka": [
+   "F# major",
+   "G-flat major"
+  ],
+  "kind": "key",
+  "level": 3,
+  "short": "6 sharps; relative minor D-sharp minor",
+  "text": "F-sharp major has a key signature of 6 sharps (F-sharp, C-sharp, G-sharp, D-sharp, A-sharp, E-sharp). Its relative minor is D-sharp minor and its parallel minor is F-sharp minor. Its enharmonic equivalent is G-flat major.",
+  "details": "Scale: F-sharp, G-sharp, A-sharp, B, C-sharp, D-sharp, E-sharp. Six sharps; its enharmonic twin G-flat major has six flats. Schubart heard triumph over difficulty, the free sigh of relief when obstacles are overcome. In unequal tunings it was a remote, highly coloured key; Romantic pianists loved its warmth under the hand on the black keys (Schubert's Impromptu D. 899 No. 3 and Chopin's 'Black Key' Étude are in G-flat).",
+  "examples": [
+   {
+    "composer": "chopin",
+    "work": "Barcarolle in F-sharp major",
+    "catalog": "Op. 60",
+    "listen": "Deep octaves, then a rocking boat-song rhythm in the left hand."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 24 in F-sharp major",
+    "catalog": "Op. 78",
+    "movement": 1,
+    "listen": "A short, tender Adagio introduction."
+   },
+   {
+    "composer": "chopin",
+    "work": "Nocturne in F-sharp major",
+    "catalog": "Op. 15 No. 2",
+    "listen": "A delicately ornamented melody."
+   },
+   {
+    "composer": "schubert",
+    "work": "Impromptu in G-flat major",
+    "catalog": "D. 899 No. 3",
+    "listen": "A long, serene melody over flowing triplets, in the enharmonic twin key."
+   }
+  ],
+  "related": [
+   "key-f-sharp-minor",
+   "key-signature",
+   "relative-key",
+   "parallel-key",
+   "circle-of-fifths"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "key-e-flat-minor",
+  "term": "E-flat minor",
+  "aka": [
+   "Eb minor",
+   "D-sharp minor"
+  ],
+  "kind": "key",
+  "level": 3,
+  "short": "6 flats; relative major G-flat major",
+  "text": "E-flat minor has a key signature of 6 flats (B-flat, E-flat, A-flat, D-flat, G-flat, C-flat). Its relative major is G-flat major and its parallel major is E-flat major. Its enharmonic equivalent is D-sharp minor.",
+  "details": "Scale: E-flat, F, G-flat, A-flat, B-flat, C-flat, D-flat (natural minor; the harmonic minor raises the seventh). Six flats; its enharmonic twin D-sharp minor has six sharps. Schubart heard in D-sharp minor the soul's deepest distress, brooding despair and the blackest depression, writing that if ghosts could speak, their speech would approximate this key. It is one of the rarest keys in the repertoire.",
+  "examples": [
+   {
+    "composer": "bach",
+    "work": "Prelude and Fugue in E-flat minor (Well-Tempered Clavier, Book 1)",
+    "catalog": "BWV 853",
+    "movement": 1,
+    "listen": "A solemn, sarabande-like prelude over spread chords; the fugue is written in D-sharp minor."
+   },
+   {
+    "composer": "scriabin",
+    "work": "Étude in D-sharp minor",
+    "catalog": "Op. 8 No. 12",
+    "listen": "Pounding octaves and leaping chords in the enharmonic twin key."
+   },
+   {
+    "composer": "shostakovich",
+    "work": "String Quartet No. 15 in E-flat minor",
+    "catalog": "Op. 144",
+    "movement": 1,
+    "listen": "Elegy: a slow, bleak opening, the instruments entering one by one."
+   }
+  ],
+  "related": [
+   "key-e-flat-major",
+   "key-signature",
+   "relative-key",
+   "parallel-key",
+   "circle-of-fifths"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "key-d-flat-major",
+  "term": "D-flat major",
+  "aka": [
+   "Db major",
+   "C-sharp major"
+  ],
+  "kind": "key",
+  "level": 3,
+  "short": "5 flats; relative minor B-flat minor",
+  "text": "D-flat major has a key signature of 5 flats (B-flat, E-flat, A-flat, D-flat, G-flat). Its relative minor is B-flat minor and its parallel minor is C-sharp minor. Its enharmonic equivalent is C-sharp major.",
+  "details": "Scale: D-flat, E-flat, F, G-flat, A-flat, B-flat, C. Five flats; its enharmonic twin C-sharp major has seven sharps. Schubart called it a leering key that cannot laugh but can smile. Romantic composers found it warm and velvety, especially on the piano, where it lies comfortably on the black keys.",
+  "examples": [
+   {
+    "composer": "debussy",
+    "work": "Suite bergamasque: Clair de lune",
+    "catalog": "L. 75",
+    "movement": 3,
+    "listen": "Soft, floating chords in a gently blurred rhythm."
+   },
+   {
+    "composer": "chopin",
+    "work": "Prelude in D-flat major, 'Raindrop'",
+    "catalog": "Op. 28 No. 15",
+    "listen": "A calm melody over a repeated A-flat like falling raindrops."
+   },
+   {
+    "composer": "chopin",
+    "work": "Waltz in D-flat major, 'Minute'",
+    "catalog": "Op. 64 No. 1",
+    "listen": "A whirling right-hand figure over a waltz bass."
+   },
+   {
+    "composer": "dvorak",
+    "work": "Symphony No. 9 in E minor, 'From the New World'",
+    "catalog": "Op. 95",
+    "movement": 2,
+    "listen": "Largo: after hushed brass chords, the cor anglais sings in D-flat major."
+   }
+  ],
+  "related": [
+   "key-b-flat-minor",
+   "key-c-sharp-minor",
+   "key-signature",
+   "relative-key",
+   "parallel-key",
+   "circle-of-fifths"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "key-b-flat-minor",
+  "term": "B-flat minor",
+  "aka": [
+   "Bb minor"
+  ],
+  "kind": "key",
+  "level": 3,
+  "short": "5 flats; relative major D-flat major",
+  "text": "B-flat minor has a key signature of 5 flats (B-flat, E-flat, A-flat, D-flat, G-flat). Its relative major is D-flat major and its parallel major is B-flat major.",
+  "details": "Scale: B-flat, C, D-flat, E-flat, F, G-flat, A-flat (natural minor; the harmonic minor raises the seventh). Five flats. Schubart described a quaint creature, often dressed in the garment of night, surly and mocking God and the world. It is a dark, heavy key, and the funeral march of Chopin's Second Sonata gave it a lasting association with mourning.",
+  "examples": [
+   {
+    "composer": "chopin",
+    "work": "Piano Sonata No. 2 in B-flat minor",
+    "catalog": "Op. 35",
+    "movement": 1,
+    "listen": "A grave four-bar introduction, then an agitated, breathless theme."
+   },
+   {
+    "composer": "tchaikovsky",
+    "work": "Piano Concerto No. 1 in B-flat minor",
+    "catalog": "Op. 23",
+    "movement": 1,
+    "listen": "A horn call and huge piano chords under the strings' great melody."
+   },
+   {
+    "composer": "barber",
+    "work": "Adagio for Strings",
+    "catalog": "Op. 11",
+    "listen": "A slow, stepwise melody over held chords."
+   },
+   {
+    "composer": "chopin",
+    "work": "Nocturne in B-flat minor",
+    "catalog": "Op. 9 No. 1",
+    "listen": "A melancholy melody over wide-spread arpeggios."
+   }
+  ],
+  "related": [
+   "key-d-flat-major",
+   "key-b-flat-major",
+   "key-signature",
+   "relative-key",
+   "parallel-key",
+   "circle-of-fifths"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "key-a-flat-major",
+  "term": "A-flat major",
+  "aka": [
+   "Ab major"
+  ],
+  "kind": "key",
+  "level": 2,
+  "short": "4 flats; relative minor F minor",
+  "text": "A-flat major has a key signature of 4 flats (B-flat, E-flat, A-flat, D-flat). Its relative minor is F minor and its parallel minor is A-flat minor.",
+  "details": "Scale: A-flat, B-flat, C, D-flat, E-flat, F, G. Four flats. Schubart, surprisingly, called it the key of the grave: death, putrefaction, judgment and eternity. Later composers heard warmth and nobility in it, and it is a favourite key for lyrical slow movements and heroic piano works.",
+  "examples": [
+   {
+    "composer": "chopin",
+    "work": "Polonaise in A-flat major, 'Heroic'",
+    "catalog": "Op. 53",
+    "listen": "A rising chromatic introduction, then the proud polonaise theme."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 31 in A-flat major",
+    "catalog": "Op. 110",
+    "movement": 1,
+    "listen": "A gentle, hymn-like opening marked 'con amabilità'."
+   },
+   {
+    "composer": "liszt",
+    "work": "Liebestraum No. 3",
+    "catalog": "S. 541 No. 3",
+    "listen": "A warm melody in the middle of the texture surrounded by flowing arpeggios."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 8 in C minor, 'Pathétique'",
+    "catalog": "Op. 13",
+    "movement": 2,
+    "listen": "Adagio cantabile: a calm, singing melody in A-flat major."
+   }
+  ],
+  "related": [
+   "key-f-minor",
+   "key-signature",
+   "relative-key",
+   "parallel-key",
+   "circle-of-fifths"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "key-f-minor",
+  "term": "F minor",
+  "kind": "key",
+  "level": 2,
+  "short": "4 flats; relative major A-flat major",
+  "text": "F minor has a key signature of 4 flats (B-flat, E-flat, A-flat, D-flat). Its relative major is A-flat major and its parallel major is F major.",
+  "details": "Scale: F, G, A-flat, B-flat, C, D-flat, E-flat (natural minor; the harmonic minor raises the seventh). Four flats. Schubart heard deep depression, funereal lament and longing for the grave; Mattheson found it mild yet deep and heavy, touched by despair. Composers used it for storms and passion, from Vivaldi's 'Winter' to Beethoven's Appassionata.",
+  "examples": [
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 23 in F minor, 'Appassionata'",
+    "catalog": "Op. 57",
+    "movement": 1,
+    "listen": "A hushed arpeggio in octaves, two hands far apart, then a trill."
+   },
+   {
+    "composer": "vivaldi",
+    "work": "Violin Concerto in F minor, 'Winter' (The Four Seasons)",
+    "catalog": "RV 297",
+    "movement": 1,
+    "listen": "Shivering repeated notes pile up into icy dissonances."
+   },
+   {
+    "composer": "tchaikovsky",
+    "work": "Symphony No. 4 in F minor",
+    "catalog": "Op. 36",
+    "movement": 1,
+    "listen": "A blazing 'fate' fanfare in horns and bassoons."
+   },
+   {
+    "composer": "chopin",
+    "work": "Piano Concerto No. 2 in F minor",
+    "catalog": "Op. 21",
+    "movement": 1,
+    "listen": "A soft, lyrical orchestral introduction."
+   }
+  ],
+  "related": [
+   "key-a-flat-major",
+   "key-f-major",
+   "key-signature",
+   "relative-key",
+   "parallel-key",
+   "circle-of-fifths"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "key-e-flat-major",
+  "term": "E-flat major",
+  "aka": [
+   "Eb major"
+  ],
+  "kind": "key",
+  "level": 2,
+  "short": "3 flats; relative minor C minor",
+  "text": "E-flat major has a key signature of 3 flats (B-flat, E-flat, A-flat). Its relative minor is C minor and its parallel minor is E-flat minor.",
+  "details": "Scale: E-flat, F, G, A-flat, B-flat, C, D. Three flats. Schubart called it the key of love, devotion and intimate conversation with God, its three flats symbolising the Trinity. Horns in E-flat sound rich and heroic, which suits Beethoven's Eroica and Emperor; in Mozart's Magic Flute the three flats and three chords carry Masonic symbolism.",
+  "examples": [
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 3 in E-flat major, 'Eroica'",
+    "catalog": "Op. 55",
+    "movement": 1,
+    "listen": "Two hammer-blow chords, then the cellos' theme."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Piano Concerto No. 5 in E-flat major, 'Emperor'",
+    "catalog": "Op. 73",
+    "movement": 1,
+    "listen": "Three orchestral chords, each followed by a piano flourish."
+   },
+   {
+    "composer": "mozart",
+    "work": "The Magic Flute",
+    "catalog": "K. 620",
+    "movement": "Overture",
+    "listen": "Three solemn chords and a slow introduction, then a quick fugal theme."
+   },
+   {
+    "composer": "haydn",
+    "work": "Symphony No. 103 in E-flat major, 'Drumroll'",
+    "catalog": "Hob. I:103",
+    "movement": 1,
+    "listen": "A timpani roll opens the symphony."
+   }
+  ],
+  "related": [
+   "key-c-minor",
+   "key-e-flat-minor",
+   "key-signature",
+   "relative-key",
+   "parallel-key",
+   "circle-of-fifths"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "key-c-minor",
+  "term": "C minor",
+  "kind": "key",
+  "level": 2,
+  "short": "3 flats; relative major E-flat major",
+  "text": "C minor has a key signature of 3 flats (B-flat, E-flat, A-flat). Its relative major is E-flat major and its parallel major is C major.",
+  "details": "Scale: C, D, E-flat, F, G, A-flat, B-flat (natural minor; the harmonic minor raises the seventh). Three flats. Schubart heard a declaration of love and the lament of unhappy love. For Beethoven, however, C minor was the key of struggle and pathos: the Fifth Symphony, the Pathétique Sonata, the Third Piano Concerto and the Coriolan Overture, so that 'Beethoven's C minor mood' became a byword.",
+  "examples": [
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 5 in C minor",
+    "catalog": "Op. 67",
+    "movement": 1,
+    "listen": "The short-short-short-long motif, fortissimo."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 8 in C minor, 'Pathétique'",
+    "catalog": "Op. 13",
+    "movement": 1,
+    "listen": "A heavy fortepiano chord and dotted rhythms."
+   },
+   {
+    "composer": "mozart",
+    "work": "Piano Concerto No. 24 in C minor",
+    "catalog": "K. 491",
+    "movement": 1,
+    "listen": "A brooding chromatic theme in unison."
+   },
+   {
+    "composer": "rachmaninoff",
+    "work": "Piano Concerto No. 2 in C minor",
+    "catalog": "Op. 18",
+    "movement": 1,
+    "listen": "Tolling piano chords alone, growing louder."
+   }
+  ],
+  "related": [
+   "key-e-flat-major",
+   "key-c-major",
+   "key-signature",
+   "relative-key",
+   "parallel-key",
+   "circle-of-fifths"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "key-b-flat-major",
+  "term": "B-flat major",
+  "aka": [
+   "Bb major"
+  ],
+  "kind": "key",
+  "level": 2,
+  "short": "2 flats; relative minor G minor",
+  "text": "B-flat major has a key signature of 2 flats (B-flat, E-flat). Its relative minor is G minor and its parallel minor is B-flat minor.",
+  "details": "Scale: B-flat, C, D, E-flat, F, G, A. Two flats. Schubart heard cheerful love, a clear conscience, hope and aspiration for a better world. Natural for wind instruments in B-flat, it is a warm, open key used for some of Beethoven's grandest chamber and piano works.",
+  "examples": [
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 29 in B-flat major, 'Hammerklavier'",
+    "catalog": "Op. 106",
+    "movement": 1,
+    "listen": "A huge leaping chord gesture launches the sonata."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Piano Trio in B-flat major, 'Archduke'",
+    "catalog": "Op. 97",
+    "movement": 1,
+    "listen": "The piano opens with a broad, noble theme."
+   },
+   {
+    "composer": "schubert",
+    "work": "Piano Sonata in B-flat major",
+    "catalog": "D. 960",
+    "movement": 1,
+    "listen": "A calm hymn-like theme, then a distant bass trill."
+   },
+   {
+    "composer": "brahms",
+    "work": "Piano Concerto No. 2 in B-flat major",
+    "catalog": "Op. 83",
+    "movement": 1,
+    "listen": "A solo horn calls and the piano answers."
+   }
+  ],
+  "related": [
+   "key-g-minor",
+   "key-b-flat-minor",
+   "key-signature",
+   "relative-key",
+   "parallel-key",
+   "circle-of-fifths"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "key-g-minor",
+  "term": "G minor",
+  "kind": "key",
+  "level": 2,
+  "short": "2 flats; relative major B-flat major",
+  "text": "G minor has a key signature of 2 flats (B-flat, E-flat). Its relative major is B-flat major and its parallel major is G major.",
+  "details": "Scale: G, A, B-flat, C, D, E-flat, F (natural minor; the harmonic minor raises the seventh). Two flats. Schubart heard discontent, uneasiness, worry over a failed plan, gnashing of teeth: resentment and dislike. For Mozart it was a key of restless, private anguish: his Symphonies No. 25 and No. 40, the String Quintet K. 516 and Pamina's lament in The Magic Flute.",
+  "examples": [
+   {
+    "composer": "mozart",
+    "work": "Symphony No. 40 in G minor",
+    "catalog": "K. 550",
+    "movement": 1,
+    "listen": "Murmuring violas, then the violins' sighing theme."
+   },
+   {
+    "composer": "mozart",
+    "work": "Symphony No. 25 in G minor",
+    "catalog": "K. 183",
+    "movement": 1,
+    "listen": "Agitated syncopated strings in unison."
+   },
+   {
+    "composer": "bach",
+    "work": "Fugue in G minor, 'Little'",
+    "catalog": "BWV 578",
+    "listen": "The fugue subject alone on the organ."
+   },
+   {
+    "composer": "bruch",
+    "work": "Violin Concerto No. 1 in G minor",
+    "catalog": "Op. 26",
+    "movement": 1,
+    "listen": "A timpani roll and woodwind chords, then the violin's free solo."
+   }
+  ],
+  "related": [
+   "key-b-flat-major",
+   "key-g-major",
+   "key-signature",
+   "relative-key",
+   "parallel-key",
+   "circle-of-fifths"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "key-f-major",
+  "term": "F major",
+  "kind": "key",
+  "level": 2,
+  "short": "1 flat; relative minor D minor",
+  "text": "F major has a key signature of 1 flat (B-flat). Its relative minor is D minor and its parallel minor is F minor.",
+  "details": "Scale: F, G, A, B-flat, C, D, E. One flat (B-flat). Schubart heard complaisance and calm; Mattheson praised F major as capable of expressing the most beautiful sentiments in the world. With horns in F it has a pastoral glow, as in Beethoven's Pastoral Symphony.",
+  "examples": [
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 6 in F major, 'Pastoral'",
+    "catalog": "Op. 68",
+    "movement": 1,
+    "listen": "A gentle country tune over a drone-like bass."
+   },
+   {
+    "composer": "bach",
+    "work": "Brandenburg Concerto No. 2 in F major",
+    "catalog": "BWV 1047",
+    "movement": 1,
+    "listen": "Trumpet, recorder, oboe and violin over the strings' bustling ritornello."
+   },
+   {
+    "composer": "dvorak",
+    "work": "String Quartet No. 12 in F major, 'American'",
+    "catalog": "Op. 96",
+    "movement": 1,
+    "listen": "The viola sings a pentatonic tune over shimmering strings."
+   },
+   {
+    "composer": "vivaldi",
+    "work": "Violin Concerto in F major, 'Autumn' (The Four Seasons)",
+    "catalog": "RV 293",
+    "movement": 1,
+    "listen": "A rustic dance of the harvest festival."
+   }
+  ],
+  "related": [
+   "key-d-minor",
+   "key-f-minor",
+   "key-signature",
+   "relative-key",
+   "parallel-key",
+   "circle-of-fifths"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "key-d-minor",
+  "term": "D minor",
+  "kind": "key",
+  "level": 2,
+  "short": "1 flat; relative major F major",
+  "text": "D minor has a key signature of 1 flat (B-flat). Its relative major is F major and its parallel major is D major.",
+  "details": "Scale: D, E, F, G, A, B-flat, C (natural minor; the harmonic minor raises the seventh). One flat (B-flat). Schubart heard melancholy womanliness and brooding spleen; Mattheson found it devout, calm and grand. For Mozart it was the key of death and the supernatural: the Requiem, the Commendatore in Don Giovanni and the stormy Piano Concerto No. 20. Beethoven's Ninth begins in D minor.",
+  "examples": [
+   {
+    "composer": "mozart",
+    "work": "Requiem in D minor",
+    "catalog": "K. 626",
+    "movement": 1,
+    "listen": "Introitus: bassoons and basset horns enter in sombre imitation."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 9 in D minor",
+    "catalog": "Op. 125",
+    "movement": 1,
+    "listen": "Bare fifths and tremolo, out of which the theme crashes down."
+   },
+   {
+    "composer": "bach",
+    "work": "Toccata and Fugue in D minor",
+    "catalog": "BWV 565",
+    "movement": 1,
+    "listen": "An ornamented flourish and plunging run on the organ."
+   },
+   {
+    "composer": "bach",
+    "work": "Partita No. 2 in D minor for solo violin",
+    "catalog": "BWV 1004",
+    "movement": 5,
+    "listen": "Chaconne: solemn chords on the solo violin."
+   }
+  ],
+  "related": [
+   "key-f-major",
+   "key-d-major",
+   "key-signature",
+   "relative-key",
+   "parallel-key",
+   "circle-of-fifths"
+  ],
+  "eras": [
+   "baroque",
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "church-modes",
+  "term": "Church modes",
+  "aka": [
+   "ecclesiastical modes",
+   "Gregorian modes",
+   "modes"
+  ],
+  "kind": "mode",
+  "level": 2,
+  "short": "Eight medieval scales defined by final and range",
+  "text": "The church modes are the scale types of medieval and Renaissance music, each defined by its final (home note), its reciting tone and its range.",
+  "details": "Carolingian theorists of the ninth century organised chant into eight modes, numbered 1 to 8 and grouped in pairs: an authentic mode (Dorian, Phrygian, Lydian, Mixolydian) and its plagal partner (Hypodorian and so on) share a final but differ in range. The names were borrowed, inaccurately, from ancient Greek theory. In 1547 the Swiss theorist Glarean added the Aeolian and Ionian modes in his Dodecachordon. From the seventeenth century major and minor keys replaced the modes, which composers later rediscovered for colour.",
+  "examples": [
+   {
+    "synth": "modes-compared",
+    "listen": "The seven modes in turn on the same tonic."
+   },
+   {
+    "synth": "gregorian-modes",
+    "listen": "A chant-like melody in Dorian, then Phrygian."
+   }
+  ],
+  "related": [
+   "dorian",
+   "phrygian",
+   "lydian",
+   "mixolydian",
+   "plagal-modes",
+   "final",
+   "reciting-tone"
+  ],
+  "eras": [
+   "medieval",
+   "renaissance"
+  ]
+ },
+ {
+  "id": "ionian",
+  "term": "Ionian mode",
+  "aka": [
+   "major scale",
+   "major mode"
+  ],
+  "kind": "mode",
+  "level": 2,
+  "short": "The mode on C: identical to the major scale",
+  "text": "The Ionian mode is the white-note scale from C to C, identical to the modern major scale.",
+  "details": "Glarean added the Ionian (and its plagal Hypoionian) to the system in 1547, recognising that many melodies of his time already used it. As tonal harmony developed in the seventeenth century, the Ionian became the major mode, the basis of most Western music since. Its pattern is tone, tone, semitone, tone, tone, tone, semitone.",
+  "lang": "Greek: 'of Ionia'",
+  "examples": [
+   {
+    "synth": "mode-ionian"
+   },
+   {
+    "synth": "scale-major"
+   }
+  ],
+  "related": [
+   "aeolian",
+   "church-modes",
+   "diatonic"
+  ],
+  "eras": [
+   "renaissance",
+   "baroque"
+  ]
+ },
+ {
+  "id": "dorian",
+  "term": "Dorian mode",
+  "aka": [
+   "mode 1"
+  ],
+  "kind": "mode",
+  "level": 2,
+  "short": "Mode on D: minor with a raised sixth",
+  "text": "The Dorian mode is the white-note scale from D to D: like a natural minor scale but with a raised sixth degree.",
+  "details": "Dorian was mode 1 of the chant system, with final D and reciting tone A; the great sequence 'Dies irae' and many hymns are Dorian. Its bright sixth gives a minor that sounds wistful rather than tragic, which is why it is common in British folk songs ('Scarborough Fair', 'What shall we do with the drunken sailor'), in Vaughan Williams and Holst, in Sibelius's Sixth Symphony and in jazz and rock. Baroque pieces in minor keys were sometimes written with one flat fewer in the key signature, a relic of Dorian notation.",
+  "lang": "Greek: 'of the Dorians'",
+  "examples": [
+   {
+    "synth": "mode-dorian"
+   },
+   {
+    "synth": "gregorian-modes",
+    "listen": "The first of the two melodies is in the Dorian mode."
+   },
+   {
+    "composer": "sibelius",
+    "work": "Symphony No. 6",
+    "catalog": "Op. 104",
+    "movement": 1,
+    "listen": "Serene string polyphony on the white notes avoids the B-flat of D minor, giving a Dorian colour."
+   }
+  ],
+  "related": [
+   "aeolian",
+   "church-modes",
+   "plagal-modes"
+  ],
+  "eras": [
+   "medieval",
+   "renaissance",
+   "modern"
+  ]
+ },
+ {
+  "id": "phrygian",
+  "term": "Phrygian mode",
+  "aka": [
+   "mode 3"
+  ],
+  "kind": "mode",
+  "level": 2,
+  "short": "Mode on E: minor with a lowered second",
+  "text": "The Phrygian mode is the white-note scale from E to E: like a natural minor scale but with a lowered, darker second degree.",
+  "details": "Phrygian was mode 3 of the chant system (final E, reciting tone C); the hymn 'Pange lingua' is Phrygian, as is Thomas Tallis's tune that Vaughan Williams used in his Fantasia on a Theme by Thomas Tallis. The semitone above the final gives a sombre, exotic colour and a distinctive cadence falling a semitone onto the final. A variant with a major third, the Phrygian dominant, colours flamenco and much Spanish-inspired music.",
+  "lang": "Greek: 'of Phrygia'",
+  "examples": [
+   {
+    "synth": "mode-phrygian"
+   },
+   {
+    "synth": "gregorian-modes",
+    "listen": "The second of the two melodies is in the Phrygian mode."
+   },
+   {
+    "composer": "vaughan-williams",
+    "work": "Fantasia on a Theme by Thomas Tallis",
+    "listen": "Plucked and bowed strings hint at Tallis's Phrygian tune before it is heard in full."
+   },
+   {
+    "composer": "josquin",
+    "work": "Missa Pange lingua",
+    "movement": 1,
+    "listen": "Kyrie: voices enter in imitation on the opening of the Phrygian hymn 'Pange lingua'."
+   }
+  ],
+  "related": [
+   "phrygian-cadence",
+   "church-modes",
+   "aeolian"
+  ],
+  "eras": [
+   "medieval",
+   "renaissance",
+   "modern"
+  ]
+ },
+ {
+  "id": "lydian",
+  "term": "Lydian mode",
+  "aka": [
+   "mode 5"
+  ],
+  "kind": "mode",
+  "level": 2,
+  "short": "Mode on F: major with a raised fourth",
+  "text": "The Lydian mode is the white-note scale from F to F: like a major scale but with a raised fourth degree.",
+  "details": "Lydian was mode 5 (final F, reciting tone C), though medieval singers often flattened the B, turning it into a major scale. Its augmented fourth gives a bright, floating, slightly unearthly sound. Beethoven wrote the slow movement of his String Quartet Op. 132 as a 'Holy song of thanksgiving of a convalescent to the Deity, in the Lydian mode'. Chopin's mazurkas, Polish folk music, Bernstein's 'Maria' and many film scores use the raised fourth.",
+  "lang": "Greek: 'of Lydia'",
+  "examples": [
+   {
+    "synth": "mode-lydian"
+   },
+   {
+    "composer": "beethoven",
+    "work": "String Quartet No. 15 in A minor",
+    "catalog": "Op. 132",
+    "movement": 3,
+    "listen": "Heiliger Dankgesang: a slow chorale-like hymn in the Lydian mode on F."
+   }
+  ],
+  "related": [
+   "tritone",
+   "church-modes",
+   "ionian"
+  ],
+  "eras": [
+   "medieval",
+   "romantic",
+   "modern"
+  ]
+ },
+ {
+  "id": "mixolydian",
+  "term": "Mixolydian mode",
+  "aka": [
+   "mode 7"
+  ],
+  "kind": "mode",
+  "level": 2,
+  "short": "Mode on G: major with a lowered seventh",
+  "text": "The Mixolydian mode is the white-note scale from G to G: like a major scale but with a lowered seventh degree.",
+  "details": "Mixolydian was mode 7 of the chant system (final G, reciting tone D); many chants of modes 7 and 8 use it. The flattened seventh removes the leading note, giving a relaxed, open, folk-like sound found in Scottish and Irish tunes, bagpipe music, Celtic-inspired classical works and much rock music.",
+  "lang": "Greek: 'mixed Lydian'",
+  "examples": [
+   {
+    "synth": "mode-mixolydian"
+   }
+  ],
+  "related": [
+   "ionian",
+   "dorian",
+   "church-modes"
+  ],
+  "eras": [
+   "medieval",
+   "modern"
+  ]
+ },
+ {
+  "id": "aeolian",
+  "term": "Aeolian mode",
+  "aka": [
+   "natural minor",
+   "mode 9"
+  ],
+  "kind": "mode",
+  "level": 2,
+  "short": "Mode on A: identical to the natural minor scale",
+  "text": "The Aeolian mode is the white-note scale from A to A, identical to the natural minor scale.",
+  "details": "Like the Ionian, the Aeolian was added by Glarean in 1547. It became the basis of the minor key, although tonal minor usually raises the seventh degree (harmonic minor) to create a leading note. Pure Aeolian melodies, without the raised seventh, sound archaic or folk-like.",
+  "lang": "Greek: 'of Aeolia'",
+  "examples": [
+   {
+    "synth": "mode-aeolian"
+   },
+   {
+    "synth": "scale-natural-minor"
+   }
+  ],
+  "related": [
+   "ionian",
+   "harmonic-minor",
+   "melodic-minor",
+   "dorian"
+  ],
+  "eras": [
+   "renaissance",
+   "baroque"
+  ]
+ },
+ {
+  "id": "locrian",
+  "term": "Locrian mode",
+  "kind": "mode",
+  "level": 3,
+  "short": "Mode on B with a diminished fifth: highly unstable",
+  "text": "The Locrian mode is the white-note scale from B to B; its final has a diminished fifth above it, so it cannot form a stable tonic triad.",
+  "details": "Because its tonic chord is diminished, the Locrian was regarded as purely theoretical: Glarean recognised it but rejected it as unusable. It remained almost absent from practice until the twentieth century, when some composers used it for brief colour; heavy metal guitarists also like its dark instability.",
+  "lang": "Greek: 'of Locris'",
+  "examples": [
+   {
+    "synth": "mode-locrian"
+   },
+   {
+    "synth": "modes-compared",
+    "listen": "All seven modes on the same tonic, for comparison."
+   }
+  ],
+  "related": [
+   "phrygian",
+   "church-modes",
+   "tritone"
+  ],
+  "eras": [
+   "modern"
+  ]
+ },
+ {
+  "id": "plagal-modes",
+  "term": "Plagal modes",
+  "aka": [
+   "Hypodorian",
+   "Hypophrygian",
+   "Hypolydian",
+   "Hypomixolydian",
+   "modes 2, 4, 6, 8"
+  ],
+  "kind": "mode",
+  "level": 3,
+  "short": "Modes sharing a final with an authentic mode but lying lower",
+  "text": "The plagal modes (Hypodorian, Hypophrygian, Hypolydian, Hypomixolydian) share their final with an authentic mode but have a range from a fourth below the final to a fifth above.",
+  "details": "Each authentic mode has a plagal partner: Dorian (mode 1) and Hypodorian (mode 2) both end on D, but a Dorian melody ranges roughly from D up to D, while a Hypodorian one ranges from A below to A above, centred on the final. The plagal modes also have different reciting tones: F in Hypodorian, A in Hypophrygian, A in Hypolydian and C in Hypomixolydian. The prefix 'hypo-' means 'below'.",
+  "lang": "Greek plagios: 'oblique'",
+  "examples": [
+   {
+    "synth": "gregorian-modes",
+    "listen": "A chant melody; imagine it centred lower around its final for the plagal form."
+   }
+  ],
+  "related": [
+   "church-modes",
+   "final",
+   "reciting-tone",
+   "plagal-cadence"
+  ],
+  "eras": [
+   "medieval"
+  ]
+ },
+ {
+  "id": "final",
+  "term": "Final",
+  "aka": [
+   "finalis"
+  ],
+  "kind": "mode",
+  "level": 3,
+  "short": "The home note on which a modal melody ends",
+  "text": "The final (finalis) is the note on which a melody in a church mode ends, the modal equivalent of the tonic.",
+  "details": "The four finals of the medieval system are D (Dorian, Hypodorian), E (Phrygian, Hypophrygian), F (Lydian, Hypolydian) and G (Mixolydian, Hypomixolydian); Glarean added A and C. Chants could be transposed, ending on an 'affinal' a fifth higher. Together with the range and the reciting tone, the final defines a mode.",
+  "examples": [
+   {
+    "synth": "gregorian-modes",
+    "listen": "Listen to where each melody comes to rest: on its final."
+   }
+  ],
+  "related": [
+   "tonic",
+   "reciting-tone",
+   "church-modes"
+  ],
+  "eras": [
+   "medieval",
+   "renaissance"
+  ]
+ },
+ {
+  "id": "reciting-tone",
+  "term": "Reciting tone",
+  "aka": [
+   "tenor",
+   "tuba",
+   "repercussio"
+  ],
+  "kind": "mode",
+  "level": 3,
+  "short": "The note on which psalms are chanted in a mode",
+  "text": "The reciting tone (tenor or dominant) is the note on which most of the text is chanted in a psalm tone, the second most important note of a mode.",
+  "details": "In authentic modes it is usually a fifth above the final (A in Dorian, D in Mixolydian), except that B was avoided and replaced by C (Phrygian reciting tone C). In plagal modes it lies a third or so above the final. The word tenor, from Latin tenere (to hold), comes from this held note and later gave its name to the voice that held the chant in polyphony. Monteverdi's Vespers of 1610 opens with a versicle intoned on a reciting tone.",
+  "examples": [
+   {
+    "composer": "monteverdi",
+    "work": "Vespro della Beata Vergine",
+    "catalog": "SV 206",
+    "movement": 1,
+    "listen": "A solo voice intones 'Deus in adjutorium' on one note, and the choir replies chanting on a single chord over brass fanfares."
+   }
+  ],
+  "related": [
+   "final",
+   "church-modes",
+   "plagal-modes"
+  ],
+  "eras": [
+   "medieval",
+   "baroque"
+  ]
+ },
+ {
+  "id": "modes-of-limited-transposition",
+  "term": "Modes of limited transposition",
+  "aka": [
+   "Messiaen modes"
+  ],
+  "kind": "mode",
+  "level": 3,
+  "short": "Messiaen's symmetrical scales with few distinct transpositions",
+  "text": "The modes of limited transposition are seven symmetrical scales defined by Olivier Messiaen that repeat after only a few transpositions.",
+  "details": "Messiaen described them in his Technique de mon langage musical (1944). Mode 1 is the whole-tone scale (only two transpositions), mode 2 the octatonic scale (three); the others have four or six. Their symmetry gives a static, iridescent quality, the 'charm of impossibilities' Messiaen loved, heard throughout works such as the Quartet for the End of Time and the Turangalîla-Symphonie.",
+  "examples": [
+   {
+    "synth": "scale-whole-tone",
+    "listen": "Mode 1."
+   },
+   {
+    "synth": "scale-octatonic",
+    "listen": "Mode 2."
+   },
+   {
+    "composer": "messiaen",
+    "work": "Quartet for the End of Time",
+    "movement": 1,
+    "listen": "Liturgie de cristal: clarinet birdsong over piano chords cycling through Messiaen's modes."
+   }
+  ],
+  "related": [
+   "whole-tone-scale",
+   "octatonic-scale"
+  ],
+  "eras": [
+   "modern",
+   "postwar"
+  ]
+ },
+ {
+  "id": "harmonic-minor",
+  "term": "Harmonic minor",
+  "kind": "mode",
+  "level": 2,
+  "short": "Natural minor with a raised seventh",
+  "text": "The harmonic minor scale is the natural minor with its seventh degree raised, creating a leading note and an augmented second between the sixth and seventh degrees.",
+  "details": "The raised seventh lets the dominant chord be major, so that minor keys can have strong perfect cadences: hence 'harmonic'. The augmented second (in A minor, F to G-sharp) gives an exotic, 'Eastern' flavour that composers exploited for local colour. In practice minor-key music mixes the harmonic, melodic and natural forms.",
+  "examples": [
+   {
+    "synth": "scale-harmonic-minor"
+   }
+  ],
+  "related": [
+   "melodic-minor",
+   "aeolian",
+   "leading-note"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "melodic-minor",
+  "term": "Melodic minor",
+  "aka": [
+   "jazz minor"
+  ],
+  "kind": "mode",
+  "level": 2,
+  "short": "Minor with raised sixth and seventh ascending, natural descending",
+  "text": "The melodic minor scale raises both the sixth and seventh degrees when ascending and uses the natural minor when descending.",
+  "details": "Raising the sixth avoids the awkward augmented second of the harmonic minor, making scales easier to sing; descending, the leading note is not needed, so the natural forms return. In jazz the ascending form is used both ways and is the source of several chord-scales.",
+  "examples": [
+   {
+    "synth": "scale-melodic-minor"
+   }
+  ],
+  "related": [
+   "harmonic-minor",
+   "aeolian",
+   "dorian"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "monophony",
+  "term": "Monophony",
+  "kind": "texture",
+  "level": 1,
+  "short": "A single melodic line without accompaniment",
+  "text": "Monophony is music consisting of a single melodic line, sung or played without harmony or accompaniment.",
+  "details": "Gregorian chant, the songs of the troubadours and trouvères and much folk music are monophonic. Several singers or players can perform monophony together if they sing the same line in unison or octaves. Hildegard of Bingen's twelfth-century chants are among the most celebrated monophonic music.",
+  "lang": "Greek: 'one sound'",
+  "examples": [
+   {
+    "synth": "monophony"
+   },
+   {
+    "composer": "hildegard",
+    "work": "O virtus Sapientiae",
+    "listen": "A single voice traces a soaring, unaccompanied line."
+   }
+  ],
+  "related": [
+   "homophony",
+   "polyphony",
+   "heterophony",
+   "unison"
+  ],
+  "eras": [
+   "medieval"
+  ]
+ },
+ {
+  "id": "homophony",
+  "term": "Homophony",
+  "aka": [
+   "melody and accompaniment",
+   "homorhythm"
+  ],
+  "kind": "texture",
+  "level": 1,
+  "short": "Melody with chordal accompaniment, or voices moving together",
+  "text": "Homophony is a texture in which one melody is supported by chords, or in which all voices move together in the same rhythm.",
+  "details": "Hymns and chorales, where all parts move together in block chords, are homophonic (sometimes called homorhythmic); so is a song with piano accompaniment. Reformation churches and the Council of Trent favoured homophonic writing for clear words. Most Classical and Romantic music is basically homophonic: melody plus accompaniment.",
+  "lang": "Greek: 'same sound'",
+  "examples": [
+   {
+    "synth": "homophony"
+   },
+   {
+    "composer": "tallis",
+    "work": "If ye love me",
+    "listen": "The four voices move together in chords so every word is clear."
+   }
+  ],
+  "related": [
+   "monophony",
+   "polyphony",
+   "chorale"
+  ],
+  "eras": [
+   "renaissance",
+   "classical"
+  ]
+ },
+ {
+  "id": "polyphony",
+  "term": "Polyphony",
+  "aka": [
+   "contrapuntal texture"
+  ],
+  "kind": "texture",
+  "level": 1,
+  "short": "Several independent melodic lines at once",
+  "text": "Polyphony is a texture of two or more independent melodic lines sounding together.",
+  "details": "Western polyphony began with organum around 900 and flowered in the Notre-Dame school, the Ars nova and the great Franco-Flemish and Roman schools of the Renaissance, culminating in Palestrina, Lassus, Victoria and Byrd. Bach's fugues are the Baroque summit. The craft of combining independent lines is called counterpoint.",
+  "lang": "Greek: 'many sounds'",
+  "examples": [
+   {
+    "synth": "polyphony"
+   },
+   {
+    "composer": "palestrina",
+    "work": "Missa Papae Marcelli",
+    "movement": 1,
+    "listen": "Kyrie: the six voices enter one after another, each with its own flowing line."
+   }
+  ],
+  "related": [
+   "counterpoint",
+   "homophony",
+   "imitation"
+  ],
+  "eras": [
+   "medieval",
+   "renaissance",
+   "baroque"
+  ]
+ },
+ {
+  "id": "heterophony",
+  "term": "Heterophony",
+  "kind": "texture",
+  "level": 2,
+  "short": "Simultaneous variants of the same melody",
+  "text": "Heterophony is a texture in which several performers play or sing the same melody at the same time, each with slight variations.",
+  "details": "Heterophony is central to many traditions: Javanese and Balinese gamelan, Arabic and Turkish ensembles, Scottish Gaelic psalm singing and much folk music. Western composers borrowed it consciously in the twentieth century: Britten's church parables, beginning with Curlew River (1964), use heterophony inspired by Japanese Noh theatre and Balinese music.",
+  "lang": "Greek: 'different sound'",
+  "examples": [
+   {
+    "synth": "heterophony"
+   }
+  ],
+  "related": [
+   "monophony",
+   "polyphony"
+  ],
+  "eras": [
+   "modern",
+   "postwar"
+  ]
+ },
+ {
+  "id": "counterpoint",
+  "term": "Counterpoint",
+  "aka": [
+   "contrapuntal",
+   "invertible counterpoint",
+   "double counterpoint"
+  ],
+  "kind": "texture",
+  "level": 2,
+  "short": "The art of combining independent melodic lines",
+  "text": "Counterpoint is the technique of combining two or more independent melodies so that they sound good together.",
+  "details": "The word comes from 'punctus contra punctum', note against note. Rules for consonance, dissonance and voice independence were refined over centuries; Johann Joseph Fux's treatise Gradus ad Parnassum (1725), teaching 'species counterpoint' in the style of Palestrina, trained Haydn, Mozart and Beethoven and is still used. Invertible counterpoint allows lines to swap places, the basis of fugue.",
+  "lang": "Latin: 'point against point'",
+  "examples": [
+   {
+    "synth": "counterpoint",
+    "listen": "Two independent lines."
+   },
+   {
+    "composer": "bach",
+    "work": "Two-Part Invention No. 1 in C major",
+    "catalog": "BWV 772",
+    "listen": "The right hand plays a short motif and the left hand imitates it a bar later."
+   }
+  ],
+  "related": [
+   "polyphony",
+   "imitation",
+   "fugue",
+   "voice-leading"
+  ],
+  "eras": [
+   "renaissance",
+   "baroque"
+  ]
+ },
+ {
+  "id": "imitation",
+  "term": "Imitation",
+  "aka": [
+   "point of imitation"
+  ],
+  "kind": "texture",
+  "level": 1,
+  "short": "One voice repeating a melody just stated by another",
+  "text": "Imitation occurs when one voice repeats, at a different pitch or after a delay, a melody just sung or played by another voice.",
+  "details": "Imitation became the main texture of Renaissance polyphony around 1500: in a 'point of imitation' each voice enters in turn with the same motif. Josquin's motet Ave Maria... virgo serena begins with paired imitative entries. Strict, continuous imitation is canon; organised imitation of a subject is fugue.",
+  "examples": [
+   {
+    "synth": "imitation"
+   },
+   {
+    "composer": "josquin",
+    "work": "Ave Maria... virgo serena",
+    "listen": "Each voice enters in turn with the same rising phrase 'Ave Maria'."
+   }
+  ],
+  "related": [
+   "canon",
+   "fugue",
+   "counterpoint"
+  ],
+  "eras": [
+   "renaissance",
+   "baroque"
+  ]
+ },
+ {
+  "id": "canon",
+  "term": "Canon",
+  "aka": [
+   "round",
+   "rota"
+  ],
+  "kind": "texture",
+  "level": 1,
+  "short": "Strict imitation: a melody followed exactly by other voices",
+  "text": "A canon is a piece in which one voice is followed exactly by one or more others entering later, like a round.",
+  "details": "Canon comes from the Greek for rule: the original 'rule' told singers how to derive the following voices. The English rota 'Sumer is icumen in' (around 1250) is a six-voice canon over a repeated bass. Canons can be at any interval, inverted, augmented or backwards (crab canon). Bach's Goldberg Variations include a canon every third variation; Pachelbel's Canon sets three violins in canon over a ground bass.",
+  "lang": "Greek: 'rule'",
+  "examples": [
+   {
+    "synth": "canon",
+    "listen": "A round in three voices."
+   },
+   {
+    "composer": "pachelbel",
+    "work": "Canon and Gigue in D major",
+    "movement": 1,
+    "listen": "The ground bass starts alone; the violins then enter one after another with the same melody."
+   },
+   {
+    "composer": "mahler",
+    "work": "Symphony No. 1 in D major",
+    "movement": 3,
+    "listen": "A muted solo double bass begins 'Frère Jacques' in minor, and other instruments follow in canon."
+   }
+  ],
+  "related": [
+   "imitation",
+   "fugue",
+   "ground-bass"
+  ],
+  "eras": [
+   "medieval",
+   "baroque"
+  ]
+ },
+ {
+  "id": "fugue",
+  "term": "Fugue",
+  "aka": [
+   "fuga",
+   "fugato"
+  ],
+  "kind": "texture",
+  "level": 2,
+  "short": "Contrapuntal form built on a theme entering in each voice",
+  "text": "A fugue is a contrapuntal composition in which a theme (the subject) is introduced by each voice in turn and then developed through the whole piece.",
+  "details": "A fugue opens with an exposition in which each voice enters with the subject or its answer at the fifth; episodes then modulate, and further entries appear in related keys, often with stretto, inversion or augmentation, before a final return in the tonic. Bach's Well-Tempered Clavier and The Art of Fugue are the classic models; Mozart, Beethoven (Grosse Fuge), Brahms, Bartók and Shostakovich (24 Preludes and Fugues, 1950–51) kept the form alive.",
+  "lang": "Latin fuga: 'flight'",
+  "examples": [
+   {
+    "synth": "form-fugue",
+    "listen": "Subject, answer, third entry, episode, middle entry, stretto, final entry over a pedal."
+   },
+   {
+    "composer": "bach",
+    "work": "Fugue in G minor, 'Little'",
+    "catalog": "BWV 578",
+    "listen": "The subject is heard alone, then answered by a second voice."
+   }
+  ],
+  "related": [
+   "subject",
+   "answer",
+   "countersubject",
+   "episode",
+   "stretto",
+   "fugal-exposition"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "stretto",
+  "term": "Stretto",
+  "kind": "texture",
+  "level": 3,
+  "short": "Overlapping fugal entries, crowding together",
+  "text": "In a fugue, a stretto is a passage where entries of the subject overlap, each voice entering before the previous one has finished.",
+  "details": "Stretto creates intensity and is often saved for the climax near the end of a fugue. Bach's C major fugue in Book 1 of the Well-Tempered Clavier is full of strettos. In Italian opera and orchestral music, 'stretta' or 'stretto' also means a faster concluding section.",
+  "lang": "Italian: 'tight, narrow'",
+  "examples": [
+   {
+    "synth": "form-fugue",
+    "start": 27,
+    "end": 33,
+    "listen": "At 0:27 the entries overlap in stretto."
+   }
+  ],
+  "related": [
+   "fugue",
+   "subject",
+   "imitation"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "subject",
+  "term": "Subject",
+  "aka": [
+   "fugue subject",
+   "dux"
+  ],
+  "kind": "texture",
+  "level": 2,
+  "short": "The main theme of a fugue",
+  "text": "The subject is the main theme of a fugue, stated alone at the start and then entering in every voice.",
+  "details": "A good subject is memorable and suitable for combination: it often has a clear head motif and a running tail. It is answered at the fifth (the answer), and accompanied by a countersubject. The word is also used in sonata form (first subject, second subject) to mean a theme or theme group.",
+  "examples": [
+   {
+    "synth": "form-fugue",
+    "start": 0,
+    "end": 5,
+    "listen": "The subject alone, at the start."
+   },
+   {
+    "composer": "bach",
+    "work": "Prelude and Fugue in C minor (Well-Tempered Clavier, Book 1)",
+    "catalog": "BWV 847",
+    "movement": 2,
+    "listen": "Fugue: the lively subject is played alone in the middle voice."
+   }
+  ],
+  "related": [
+   "fugue",
+   "answer",
+   "countersubject",
+   "first-subject"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "answer",
+  "term": "Answer",
+  "aka": [
+   "real answer",
+   "tonal answer",
+   "comes"
+  ],
+  "kind": "texture",
+  "level": 3,
+  "short": "The subject restated at the fifth by the second fugal voice",
+  "text": "The answer is the second entry in a fugue: the subject transposed up a fifth (or down a fourth), into the dominant.",
+  "details": "A real answer is an exact transposition of the subject. A tonal answer adjusts one or more intervals, typically swapping tonic and dominant notes, so that the answer stays within the home key rather than wandering away. Voices alternate subject and answer through the exposition.",
+  "examples": [
+   {
+    "synth": "form-fugue",
+    "start": 5,
+    "end": 10,
+    "listen": "The answer enters at 0:05."
+   }
+  ],
+  "related": [
+   "subject",
+   "fugue",
+   "countersubject"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "countersubject",
+  "term": "Countersubject",
+  "kind": "texture",
+  "level": 3,
+  "short": "Recurring counter-melody accompanying the fugue subject",
+  "text": "A countersubject is a counter-melody that regularly accompanies the subject or answer in a fugue.",
+  "details": "After stating the subject, the first voice continues with a countersubject while the second voice plays the answer. A countersubject is written in invertible counterpoint so it can appear above or below the subject. Some fugues have two countersubjects; others have none.",
+  "examples": [
+   {
+    "synth": "form-fugue",
+    "start": 5,
+    "end": 10,
+    "listen": "As the answer enters at 0:05, the first voice continues with a counter-melody."
+   }
+  ],
+  "related": [
+   "subject",
+   "answer",
+   "counterpoint"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "episode",
+  "term": "Episode",
+  "kind": "texture",
+  "level": 2,
+  "short": "Passage between main statements, often modulating",
+  "text": "An episode is a passage between statements of the main material: in a fugue, a section without the complete subject; in a rondo or ritornello form, the music between refrains.",
+  "details": "Fugal episodes usually develop fragments of the subject or countersubject in sequence and lead to a new key. In ritornello form, the solo episodes alternate with the orchestral ritornellos; in rondo, the contrasting episodes (B, C) alternate with the refrain.",
+  "lang": "Greek: 'something added'",
+  "examples": [
+   {
+    "synth": "form-fugue",
+    "start": 15,
+    "end": 21,
+    "listen": "An episode at 0:15 develops fragments in sequence."
+   },
+   {
+    "synth": "form-ritornello",
+    "start": 10,
+    "end": 18,
+    "listen": "The solo episode at 0:10 between ritornellos."
+   }
+  ],
+  "related": [
+   "fugue",
+   "ritornello",
+   "rondo",
+   "sequence",
+   "couplet"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "fugal-exposition",
+  "term": "Exposition (fugue)",
+  "kind": "texture",
+  "level": 3,
+  "short": "Opening of a fugue where every voice enters with the subject",
+  "text": "The exposition of a fugue is its opening section, in which each voice enters in turn with the subject or answer.",
+  "details": "In a three-voice fugue the order might be subject (tonic), answer (dominant), subject (tonic), often with a short link (codetta) between entries. The exposition ends when all voices have entered. Some fugues have a counter-exposition, a second round of entries. The fugal exposition should not be confused with the exposition of sonata form.",
+  "examples": [
+   {
+    "synth": "form-fugue",
+    "start": 0,
+    "end": 15,
+    "listen": "The exposition: subject, answer, third entry."
+   },
+   {
+    "composer": "bach",
+    "work": "Prelude and Fugue in C minor (Well-Tempered Clavier, Book 1)",
+    "catalog": "BWV 847",
+    "movement": 2,
+    "listen": "Fugue: three voices enter one by one with the subject."
+   }
+  ],
+  "related": [
+   "fugue",
+   "subject",
+   "answer",
+   "exposition"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "cantus-firmus",
+  "term": "Cantus firmus",
+  "aka": [
+   "fixed song"
+  ],
+  "kind": "texture",
+  "level": 2,
+  "short": "Pre-existing melody used as the basis of a polyphonic work",
+  "text": "A cantus firmus is a pre-existing melody, usually a chant, used as the structural backbone of a polyphonic composition, often in long notes.",
+  "details": "Medieval organum and motets were built on chant cantus firmi in the tenor. Renaissance composers built whole Masses on them, sacred or secular: more than forty Masses use the song 'L'homme armé', by Dufay, Ockeghem, Josquin, Palestrina and others. In Baroque chorale preludes the chorale melody often acts as a cantus firmus.",
+  "lang": "Latin: 'fixed song'",
+  "examples": [
+   {
+    "synth": "cantus-firmus"
+   }
+  ],
+  "related": [
+   "organum",
+   "chorale-prelude",
+   "mass",
+   "isorhythm"
+  ],
+  "eras": [
+   "medieval",
+   "renaissance"
+  ]
+ },
+ {
+  "id": "organum",
+  "term": "Organum",
+  "aka": [
+   "parallel organum",
+   "organum purum"
+  ],
+  "kind": "texture",
+  "level": 2,
+  "short": "Early polyphony adding voices to a chant",
+  "text": "Organum is the earliest form of Western polyphony, in which one or more voices are added to a plainchant melody.",
+  "details": "The treatise Musica enchiriadis (late ninth century) describes parallel organum at the fourth or fifth. By the twelfth century the added voice moved freely in long melismas over sustained chant notes, and at Notre-Dame in Paris Léonin and Pérotin composed organa in rhythmic modes; Pérotin's four-voice Viderunt omnes was probably sung there at Christmas 1198.",
+  "examples": [
+   {
+    "synth": "organum",
+    "listen": "A chant with a parallel voice a fifth or fourth away."
+   },
+   {
+    "composer": "perotin",
+    "work": "Viderunt omnes",
+    "listen": "The chant's first note is held as a long drone while three upper voices dance above it in rhythmic patterns."
+   }
+  ],
+  "related": [
+   "discant",
+   "cantus-firmus",
+   "parallel-fifths",
+   "drone"
+  ],
+  "eras": [
+   "medieval"
+  ]
+ },
+ {
+  "id": "discant",
+  "term": "Discant",
+  "aka": [
+   "discantus"
+  ],
+  "kind": "texture",
+  "level": 3,
+  "short": "Medieval note-against-note polyphony in measured rhythm",
+  "text": "Discant is a style of medieval polyphony in which the voices move together note against note, both in measured rhythm, unlike the sustained-note style of organum.",
+  "details": "In Notre-Dame organum, passages where the chant has many notes per syllable were set in discant, with the tenor also in rhythm; these sections, called clausulae, became detachable and gave rise to the motet. In England, 'discant' also referred to improvised harmony above a chant.",
+  "lang": "Latin: 'singing apart'",
+  "examples": [
+   {
+    "synth": "counterpoint",
+    "listen": "Two lines moving note against note, as in discant."
+   }
+  ],
+  "related": [
+   "organum",
+   "motet",
+   "counterpoint"
+  ],
+  "eras": [
+   "medieval"
+  ]
+ },
+ {
+  "id": "hocket",
+  "term": "Hocket",
+  "aka": [
+   "hoquetus"
+  ],
+  "kind": "texture",
+  "level": 3,
+  "short": "A melody split between voices that alternate notes",
+  "text": "Hocket is a technique in which a melody is divided between two or more voices, each singing or playing single notes or short groups in alternation.",
+  "details": "Hocket flourished in thirteenth- and fourteenth-century polyphony; Machaut's instrumental 'Hoquetus David' is a famous example. Church authorities complained about it as frivolous. The same principle is found in Andean panpipe music, Central African horn ensembles and Balinese gamelan, and in minimalist music.",
+  "lang": "Old French: 'hiccup'",
+  "examples": [
+   {
+    "synth": "hocket"
+   },
+   {
+    "composer": "machaut",
+    "work": "Hoquetus David",
+    "listen": "Two upper voices toss single notes back and forth over the slower tenor."
+   }
+  ],
+  "related": [
+   "polyphony",
+   "klangfarbenmelodie"
+  ],
+  "eras": [
+   "medieval"
+  ]
+ },
+ {
+  "id": "fauxbourdon",
+  "term": "Fauxbourdon",
+  "aka": [
+   "faburden"
+  ],
+  "kind": "texture",
+  "level": 3,
+  "short": "Fifteenth-century chains of parallel six-three chords",
+  "text": "Fauxbourdon is a fifteenth-century technique in which a chant in the top voice is harmonised mainly by parallel sixths and fourths below it, producing chains of first-inversion chords.",
+  "details": "Only two voices were written; the middle voice was improvised a fourth below the top. Dufay used the term around 1430, and the smooth, sweet sound of parallel 6/3 chords became typical of Burgundian hymn and psalm settings. A related English practice was called faburden.",
+  "lang": "French: 'false bass'",
+  "examples": [
+   {
+    "synth": "fauxbourdon"
+   }
+  ],
+  "related": [
+   "organum",
+   "chord-inversion"
+  ],
+  "eras": [
+   "renaissance"
+  ]
+ },
+ {
+  "id": "antiphony",
+  "term": "Antiphony",
+  "aka": [
+   "antiphonal"
+  ],
+  "kind": "texture",
+  "level": 2,
+  "short": "Alternation between two groups of performers",
+  "text": "Antiphony is the alternation of two or more groups of singers or players, answering each other, often from different places.",
+  "details": "Antiphonal psalm singing goes back to early Christian worship. In Venice, the opposed choir lofts of St Mark's Basilica inspired the polychoral style called cori spezzati (divided choirs), developed by Willaert and brought to splendour by Andrea and Giovanni Gabrieli around 1600. Gabrieli's Sonata pian' e forte (1597) sets two instrumental choirs against each other.",
+  "lang": "Greek: 'sounding against'",
+  "examples": [
+   {
+    "synth": "antiphony",
+    "listen": "Two groups answering left and right."
+   },
+   {
+    "composer": "g-gabrieli",
+    "work": "Sonata pian' e forte",
+    "listen": "One brass-and-string choir plays, then the other answers."
+   }
+  ],
+  "related": [
+   "cori-spezzati",
+   "terraced-dynamics"
+  ],
+  "eras": [
+   "renaissance",
+   "baroque"
+  ]
+ },
+ {
+  "id": "cori-spezzati",
+  "term": "Cori spezzati",
+  "aka": [
+   "polychoral style",
+   "polychorality"
+  ],
+  "kind": "texture",
+  "level": 3,
+  "short": "Divided choirs singing from separate places",
+  "text": "Cori spezzati ('split choirs') is the Venetian polychoral style in which two or more choirs, placed apart, alternate and combine.",
+  "details": "Adrian Willaert's psalms for double choir, published in 1550, made the practice famous at St Mark's, Venice, and Andrea and Giovanni Gabrieli expanded it with instruments and up to five groups. The style spread across Europe: Schütz brought it to Germany after studying with Giovanni Gabrieli, and Tallis's forty-part Spem in alium writes for eight five-voice choirs.",
+  "lang": "Italian: 'split choirs'",
+  "examples": [
+   {
+    "synth": "antiphony",
+    "listen": "Two groups answering across space."
+   },
+   {
+    "composer": "tallis",
+    "work": "Spem in alium",
+    "listen": "Single voices enter one by one, the sound spreading from choir to choir."
+   }
+  ],
+  "related": [
+   "antiphony"
+  ],
+  "eras": [
+   "renaissance"
+  ]
+ },
+ {
+  "id": "klangfarbenmelodie",
+  "term": "Klangfarbenmelodie",
+  "aka": [
+   "tone-colour melody"
+  ],
+  "kind": "texture",
+  "level": 3,
+  "short": "Melody of tone colours: a line passed between instruments",
+  "text": "Klangfarbenmelodie ('tone-colour melody') is a technique in which a melodic line or chord is passed between different instruments, so that changing timbre itself becomes melodic.",
+  "details": "Schoenberg coined the term at the end of his Harmonielehre (1911). The third of his Five Orchestral Pieces Op. 16, 'Farben', changes the colour of a slowly shifting chord. Webern made the technique famous, notably in his 1935 orchestration of the six-part Ricercar from Bach's Musical Offering, where the theme is splintered among instruments.",
+  "lang": "German: 'sound-colour melody'",
+  "examples": [
+   {
+    "synth": "klangfarbenmelodie"
+   },
+   {
+    "composer": "schoenberg",
+    "work": "Five Pieces for Orchestra",
+    "catalog": "Op. 16",
+    "movement": 3,
+    "listen": "Farben: a quiet chord changes colour as it passes between instrument groups."
+   }
+  ],
+  "related": [
+   "orchestration",
+   "hocket",
+   "second-viennese-school"
+  ],
+  "eras": [
+   "modern"
+  ]
+ },
+ {
+  "id": "unison",
+  "term": "Unison",
+  "aka": [
+   "all'unisono",
+   "in octaves"
+  ],
+  "kind": "texture",
+  "level": 1,
+  "short": "Everyone performing the same notes together",
+  "text": "Unison means two or more performers playing or singing the same pitch, or the same melody in octaves.",
+  "details": "A unison passage in the middle of harmonised music is a powerful effect: Mozart's Eine kleine Nachtmusik opens with the strings in unison, and Beethoven's Fifth Symphony with strings and clarinets in octaves. Strictly, the same pitch is a unison and the same line an octave apart is 'in octaves', but both are often called unison.",
+  "lang": "Latin: 'one sound'",
+  "examples": [
+   {
+    "synth": "unison-vs-harmony",
+    "listen": "First in unison, then harmonised."
+   },
+   {
+    "composer": "mozart",
+    "work": "Eine kleine Nachtmusik",
+    "catalog": "K. 525",
+    "movement": 1,
+    "listen": "All the strings play the rising opening figure together in octaves."
+   }
+  ],
+  "related": [
+   "monophony",
+   "tutti"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "tutti",
+  "term": "Tutti",
+  "aka": [
+   "ripieno"
+  ],
+  "kind": "texture",
+  "level": 1,
+  "short": "Everyone plays: the full ensemble",
+  "text": "Tutti means the whole ensemble playing together, as opposed to a soloist or small group.",
+  "details": "In a Baroque concerto grosso the tutti (or ripieno) alternates with the concertino of soloists; in a concerto, the orchestral passages without the soloist are called tuttis. In choral scores 'tutti' cancels a 'solo' marking.",
+  "lang": "Italian: 'all'",
+  "examples": [
+   {
+    "synth": "form-ritornello",
+    "start": 0,
+    "end": 10,
+    "listen": "The opening tutti ritornello."
+   },
+   {
+    "composer": "bach",
+    "work": "Brandenburg Concerto No. 3 in G major",
+    "catalog": "BWV 1048",
+    "movement": 1,
+    "listen": "All the strings play the vigorous opening together."
+   }
+  ],
+  "related": [
+   "soli",
+   "ritornello",
+   "concerto-grosso"
+  ],
+  "eras": [
+   "baroque",
+   "classical"
+  ]
+ },
+ {
+  "id": "soli",
+  "term": "Soli",
+  "aka": [
+   "concertino",
+   "solo"
+  ],
+  "kind": "texture",
+  "level": 2,
+  "short": "A small group of soloists, or a section playing apart",
+  "text": "Soli (plural of solo) designates a passage for a small group of solo players, or one section playing on its own, as opposed to tutti.",
+  "details": "In the Baroque concerto grosso, the soli or concertino group (often two violins and cello) contrasts with the full orchestra. In orchestral and big-band scores, 'soli' means a section such as the cellos or saxophones plays a passage as a group, exposed but not as single soloists.",
+  "lang": "Italian: 'alone' (plural)",
+  "examples": [
+   {
+    "synth": "form-ritornello",
+    "start": 10,
+    "end": 18,
+    "listen": "After the tutti, the soloist's episode at 0:10."
+   }
+  ],
+  "related": [
+   "tutti",
+   "concerto-grosso"
+  ],
+  "eras": [
+   "baroque"
+  ]
+ },
+ {
+  "id": "exposition",
+  "term": "Exposition",
+  "kind": "form-part",
+  "level": 1,
+  "short": "First section of sonata form, presenting the themes",
+  "text": "The exposition is the first main section of sonata form, presenting the main themes: the first subject in the tonic and the second in a contrasting key.",
+  "details": "In a major-key movement the exposition moves from the tonic to the dominant; in minor, usually to the relative major. It typically contains a first subject, a transition, a second subject and closing material, and in Classical works it is usually repeated. In concertos there may be a double exposition, first for the orchestra, then with the soloist.",
+  "examples": [
+   {
+    "synth": "form-sonata",
+    "start": 0,
+    "end": 33,
+    "listen": "The exposition: first theme, transition, second theme and closing theme."
+   },
+   {
+    "composer": "mozart",
+    "work": "Piano Sonata No. 16 in C major",
+    "catalog": "K. 545",
+    "movement": 1,
+    "listen": "The first subject in C major opens the exposition."
+   }
+  ],
+  "related": [
+   "development",
+   "recapitulation",
+   "first-subject",
+   "second-subject",
+   "sonata-form"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "development",
+  "term": "Development",
+  "aka": [
+   "Durchführung",
+   "working-out"
+  ],
+  "kind": "form-part",
+  "level": 1,
+  "short": "Middle section of sonata form, working themes through keys",
+  "text": "The development is the central section of sonata form, where themes from the exposition are fragmented, combined and moved through different keys.",
+  "details": "Development sections create instability and drama: motifs are broken up, sequenced, set in counterpoint and pushed through remote keys before the retransition prepares the return home. Beethoven made the development the dramatic heart of the movement, and his Eroica's development is longer than its exposition. 'Development' also means the general process of working out motifs.",
+  "examples": [
+   {
+    "synth": "form-sonata",
+    "start": 33,
+    "end": 58,
+    "listen": "The development begins at 0:33."
+   },
+   {
+    "synth": "motif-development",
+    "listen": "A motif developed: fragmented and transformed."
+   }
+  ],
+  "related": [
+   "exposition",
+   "recapitulation",
+   "retransition",
+   "motif"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "recapitulation",
+  "term": "Recapitulation",
+  "aka": [
+   "reprise"
+  ],
+  "kind": "form-part",
+  "level": 1,
+  "short": "Return of the exposition's themes, now in the tonic",
+  "text": "The recapitulation is the third section of sonata form, in which the themes of the exposition return, the second subject now transposed to the tonic.",
+  "details": "By bringing the second subject home, the recapitulation resolves the tonal conflict set up in the exposition. Composers rarely repeat the exposition literally: the transition is rewritten to stay in the tonic, and surprises are common. The moment of return is a great dramatic event, as in Beethoven's Ninth, where it arrives fortissimo in D major.",
+  "examples": [
+   {
+    "synth": "form-sonata",
+    "start": 58,
+    "end": 82,
+    "listen": "The recapitulation starts at 0:58; the second theme returns in C at 1:12."
+   }
+  ],
+  "related": [
+   "exposition",
+   "development",
+   "false-recapitulation",
+   "coda"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "coda",
+  "term": "Coda",
+  "aka": [
+   "codetta"
+  ],
+  "kind": "form-part",
+  "level": 1,
+  "short": "Concluding section after the main structure",
+  "text": "A coda is a concluding section added after the main structure of a movement has been completed, rounding it off.",
+  "details": "Classical codas could be a few cadential bars; Beethoven turned them into second developments, as in the Eroica and Fifth symphonies. A short closing passage at the end of a section, rather than the whole movement, is a codetta, a term also used for linking passages between fugal entries.",
+  "lang": "Italian: 'tail'",
+  "examples": [
+   {
+    "synth": "form-sonata",
+    "start": 82,
+    "listen": "The coda at 1:22."
+   }
+  ],
+  "related": [
+   "recapitulation",
+   "closing-theme"
+  ],
+  "eras": [
+   "classical",
+   "romantic"
+  ]
+ },
+ {
+  "id": "introduction",
+  "term": "Introduction",
+  "aka": [
+   "slow introduction"
+  ],
+  "kind": "form-part",
+  "level": 1,
+  "short": "Opening passage before the main body, often slow",
+  "text": "An introduction is an opening section that prepares the main body of a movement, often in a slow tempo before a fast movement.",
+  "details": "The slow introduction became a feature of the late Haydn symphonies, Mozart's Prague and Linz symphonies and Beethoven's First, Second, Fourth and Seventh, often building suspense with remote harmonies before the Allegro. Beethoven's Pathétique Sonata brings back material from its Grave introduction during the fast movement.",
+  "examples": [
+   {
+    "composer": "haydn",
+    "work": "Symphony No. 104 in D major, 'London'",
+    "catalog": "Hob. I:104",
+    "movement": 1,
+    "listen": "A solemn Adagio introduction in D minor with fanfare-like unisons."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Piano Sonata No. 8 in C minor, 'Pathétique'",
+    "catalog": "Op. 13",
+    "movement": 1,
+    "listen": "A grave, dramatic slow introduction before the stormy Allegro."
+   }
+  ],
+  "related": [
+   "exposition"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "transition",
+  "term": "Transition",
+  "aka": [
+   "bridge",
+   "bridge passage"
+  ],
+  "kind": "form-part",
+  "level": 2,
+  "short": "Passage linking two themes and usually changing key",
+  "text": "A transition (bridge) is a passage that connects two themes or sections, in sonata form usually modulating from the first to the second key.",
+  "details": "In a Classical exposition the transition often begins like the first theme, gains energy and arrives on the dominant of the new key, followed by a pause that theorists call the medial caesura. It may introduce its own theme. In the recapitulation it is rewritten so that the music stays in the tonic.",
+  "examples": [
+   {
+    "synth": "form-sonata",
+    "start": 10,
+    "end": 17,
+    "listen": "The transition at 0:10 leads from C to G."
+   }
+  ],
+  "related": [
+   "exposition",
+   "modulation",
+   "first-subject",
+   "second-subject"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "first-subject",
+  "term": "First subject",
+  "aka": [
+   "first theme",
+   "primary theme",
+   "first theme group"
+  ],
+  "kind": "form-part",
+  "level": 2,
+  "short": "Main theme or theme group in the tonic",
+  "text": "The first subject (first theme group, primary theme) is the opening theme or group of themes of a sonata-form exposition, in the home key.",
+  "details": "It establishes the key and often the character of the movement: energetic and assertive in many first movements, as in Beethoven's Eroica, or lyrical. It may be a single tune or several related ideas, hence 'theme group'.",
+  "examples": [
+   {
+    "synth": "form-sonata",
+    "start": 0,
+    "end": 10,
+    "listen": "The first theme in C major."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 3 in E-flat major, 'Eroica'",
+    "catalog": "Op. 55",
+    "movement": 1,
+    "listen": "After two chords, the cellos present the first subject, outlining the tonic chord."
+   }
+  ],
+  "related": [
+   "second-subject",
+   "exposition",
+   "theme"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "second-subject",
+  "term": "Second subject",
+  "aka": [
+   "second theme",
+   "secondary theme",
+   "second theme group"
+  ],
+  "kind": "form-part",
+  "level": 2,
+  "short": "Contrasting theme in the new key of the exposition",
+  "text": "The second subject (second theme group) is the contrasting theme or group in the second key of a sonata-form exposition, usually the dominant or relative major.",
+  "details": "Nineteenth-century theorists described second subjects as lyrical 'feminine' contrasts to a 'masculine' first theme, a stereotype that fits many but by no means all examples: Haydn often reused the first theme in the new key (monothematic exposition). In the recapitulation the second subject returns in the tonic.",
+  "examples": [
+   {
+    "synth": "form-sonata",
+    "start": 17,
+    "end": 27,
+    "listen": "The second theme, in G major, at 0:17."
+   }
+  ],
+  "related": [
+   "first-subject",
+   "exposition",
+   "recapitulation"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "closing-theme",
+  "term": "Closing theme",
+  "aka": [
+   "closing section",
+   "closing group"
+  ],
+  "kind": "form-part",
+  "level": 2,
+  "short": "Final theme of the exposition confirming the new key",
+  "text": "The closing theme (closing section) ends the exposition, confirming the new key with cadences after the second subject.",
+  "details": "Closing themes are often short, cadential and energetic, sometimes recalling the first subject. They lead to the exposition repeat or into the development. Theorists also call this zone the closing group.",
+  "examples": [
+   {
+    "synth": "form-sonata",
+    "start": 27,
+    "end": 33,
+    "listen": "The closing theme at 0:27."
+   }
+  ],
+  "related": [
+   "coda",
+   "exposition",
+   "second-subject"
+  ],
+  "eras": [
+   "classical"
+  ]
+ },
+ {
+  "id": "false-recapitulation",
+  "term": "False recapitulation",
+  "kind": "form-part",
+  "level": 3,
+  "short": "Main theme returning early in the wrong key",
+  "text": "A false recapitulation is a return of the first theme during the development, usually in the wrong key, which tricks the listener into expecting the recapitulation.",
+  "details": "Haydn delighted in this kind of wit, and Beethoven and others used it too. The theme typically appears in the subdominant or another key, breaks off, and the development continues before the real recapitulation arrives in the tonic.",
+  "examples": [
+   {
+    "synth": "form-sonata",
+    "start": 47,
+    "end": 58,
+    "listen": "At 0:47 the first theme returns, but in F major: a false recapitulation."
+   }
+  ],
+  "related": [
+   "recapitulation",
+   "development",
+   "retransition"
+  ],
+  "eras": [
+   "classical"
+  ]
+ }
+]

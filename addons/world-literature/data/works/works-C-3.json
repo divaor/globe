@@ -1,0 +1,1674 @@
+[
+ {
+  "id": "chaucer--canterbury-tales",
+  "author": "chaucer",
+  "title": "The Canterbury Tales",
+  "original": "The Canterbury Tales",
+  "language": "Middle English",
+  "year": "1387",
+  "yearApprox": true,
+  "yearEnd": "1400",
+  "published": {
+   "place": "Westminster",
+   "at": [
+    -0.1273,
+    51.4994
+   ]
+  },
+  "genre": "frame-tales",
+  "forms": [
+   "frame-narrative",
+   "heroic-couplet",
+   "verse",
+   "prose"
+  ],
+  "era": "middle-ages",
+  "level": 1,
+  "setting": {
+   "place": "The road from Southwark to Canterbury",
+   "at": [
+    -0.091,
+    51.502
+   ],
+   "country": "GBR",
+   "from": "1387",
+   "approx": true,
+   "text": "An April pilgrimage in the late 14th century from the Tabard Inn in Southwark, across the Thames from London, to the shrine of Saint Thomas Becket at Canterbury."
+  },
+  "journey": [
+   {
+    "place": "Tabard Inn, Southwark",
+    "at": [
+     -0.091,
+     51.502
+    ],
+    "text": "Twenty-nine pilgrims gather; the Host, Harry Bailly, proposes the storytelling contest."
+   },
+   {
+    "place": "Deptford and Greenwich",
+    "at": [
+     -0.0262,
+     51.4826
+    ],
+    "text": "'Lo Depeford, and it is half-wey pryme! Lo Grenewych': the Host hurries the Reeve on."
+   },
+   {
+    "place": "Rochester",
+    "at": [
+     0.505,
+     51.388
+    ],
+    "text": "'Lo, Rouchestre stant heer faste by!' says the Host before the Monk's Tale."
+   },
+   {
+    "place": "Sittingbourne",
+    "at": [
+     0.7333,
+     51.3404
+    ],
+    "text": "The Summoner threatens to tell tales of friars before they reach 'Sidyngborne'."
+   },
+   {
+    "place": "Boughton under Blean",
+    "at": [
+     0.959,
+     51.297
+    ],
+    "text": "A Canon and his Yeoman gallop up to join the company."
+   },
+   {
+    "place": "Harbledown",
+    "at": [
+     1.049,
+     51.283
+    ],
+    "text": "'Bobbe-up-and-doun', the last village before Canterbury, where the Manciple tells his tale."
+   },
+   {
+    "place": "Canterbury Cathedral",
+    "at": [
+     1.083,
+     51.2798
+    ],
+    "text": "The shrine of Thomas Becket, the goal the pilgrims never reach within the book."
+   }
+  ],
+  "plot": "On an April evening twenty-nine pilgrims of every rank meet at the Tabard Inn in Southwark, and the Host proposes that each tell tales on the road to Canterbury and back, the best to win a free supper. Knight, Miller, Reeve, Wife of Bath, Pardoner, Prioress, Nun's Priest and others tell twenty-four tales of chivalry, bawdy trickery, saints' lives and sermons, quarrelling as they ride. The book ends with the Parson's sermon and Chaucer's retraction.",
+  "why": "The founding masterpiece of English poetry, which made the English of London a literary language and painted a whole society in its portraits.",
+  "details": "Chaucer planned about 120 tales and finished 24, which survive in some 80 manuscripts, among them the Ellesmere and Hengwrt. His General Prologue is a gallery of sharply observed types, and the tales match their tellers in style, from courtly romance to fabliau. He helped establish the five-beat rhyming couplet, later called the heroic couplet. William Caxton printed the Tales at Westminster around 1476, one of the first books printed in England. Becket's shrine, the pilgrims' goal, was destroyed in 1538.",
+  "firstLine": {
+   "original": "Whan that Aprill with his shoures soote / The droghte of March hath perced to the roote,",
+   "english": "When April with its sweet showers has pierced the drought of March to the root,",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "He was a verray, parfit gentil knyght.",
+   "english": "He was a true, perfect, noble knight.",
+   "translator": "pack",
+   "speaker": "narrator"
+  },
+  "characters": [
+   {
+    "id": "narrator",
+    "name": "Geoffrey the pilgrim",
+    "role": "narrator",
+    "text": "Chaucer's naive, genial self-portrait."
+   },
+   {
+    "id": "host",
+    "name": "Harry Bailly",
+    "role": "host",
+    "text": "The loud innkeeper of the Tabard, judge of the contest.",
+    "at": [
+     -0.091,
+     51.502
+    ]
+   },
+   {
+    "id": "knight",
+    "name": "The Knight",
+    "role": "pilgrim",
+    "text": "A veteran of crusades from Prussia to Alexandria."
+   },
+   {
+    "id": "wife-of-bath",
+    "name": "The Wife of Bath (Alisoun)",
+    "role": "pilgrim",
+    "text": "A cloth-maker married five times, gap-toothed and well travelled.",
+    "at": [
+     -2.3597,
+     51.3811
+    ]
+   },
+   {
+    "id": "pardoner",
+    "name": "The Pardoner",
+    "role": "pilgrim",
+    "text": "A seller of fake relics and indulgences, fresh from Rome."
+   },
+   {
+    "id": "prioress",
+    "name": "The Prioress (Madame Eglentyne)",
+    "role": "pilgrim",
+    "text": "A dainty nun who speaks the French of Stratford-at-Bow."
+   }
+  ],
+  "themes": [
+   "pilgrimage",
+   "society",
+   "storytelling",
+   "marriage",
+   "hypocrisy"
+  ],
+  "wiki": "The Canterbury Tales"
+ },
+ {
+  "id": "chaucer--knights-tale",
+  "author": "chaucer",
+  "partOf": "chaucer--canterbury-tales",
+  "title": "The Knight's Tale",
+  "original": "The Knightes Tale",
+  "language": "Middle English",
+  "year": "1387",
+  "yearApprox": true,
+  "genre": "chivalric-romance",
+  "forms": [
+   "heroic-couplet",
+   "verse"
+  ],
+  "era": "middle-ages",
+  "movements": [
+   "chivalric-romance",
+   "courtly-love"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Athens under Theseus",
+   "at": [
+    23.7275,
+    37.9838
+   ],
+   "country": "GRC",
+   "text": "Mythical Athens and Thebes, told as a medieval tournament romance."
+  },
+  "plot": "Two Theban cousins, Palamon and Arcite, imprisoned in Athens, see Emelye walking in a garden and fall in love with her, turning from sworn brothers into rivals. Duke Theseus arranges a tournament: Arcite, favoured by Mars, wins but is thrown by his horse and dies, and Palamon, favoured by Venus, marries Emelye.",
+  "why": "The first and grandest of the Tales, a philosophical romance about fortune and providence.",
+  "details": "Chaucer condensed Boccaccio's Teseida and added Boethian reflections on the 'faire cheyne of love' that binds the universe. Shakespeare and John Fletcher dramatised the story as The Two Noble Kinsmen. It opens the series of tales, told by the noblest pilgrim, and stages the rivalry of the Theban cousins Palamon and Arcite for Emelye, decided in a great tournament outside Athens.",
+  "firstLine": {
+   "original": "Whilom, as olde stories tellen us, / Ther was a duc that highte Theseus;",
+   "english": "Once upon a time, as old stories tell us, there was a duke who was called Theseus;",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "palamon",
+    "name": "Palamon",
+    "role": "lover",
+    "text": "A Theban prince who prays to Venus."
+   },
+   {
+    "id": "arcite",
+    "name": "Arcite",
+    "role": "lover",
+    "text": "His cousin, who prays to Mars."
+   },
+   {
+    "id": "emelye",
+    "name": "Emelye",
+    "role": "beloved",
+    "text": "Sister of the Amazon queen Ypolita."
+   }
+  ],
+  "themes": [
+   "love",
+   "rivalry",
+   "fortune",
+   "order"
+  ],
+  "wiki": "The Knight's Tale"
+ },
+ {
+  "id": "chaucer--wife-of-bath",
+  "author": "chaucer",
+  "partOf": "chaucer--canterbury-tales",
+  "title": "The Wife of Bath's Prologue and Tale",
+  "original": "The Wyf of Bathes Prologe and Tale",
+  "language": "Middle English",
+  "year": "1395",
+  "yearApprox": true,
+  "genre": "frame-tales",
+  "forms": [
+   "heroic-couplet",
+   "dramatic-monologue",
+   "first-person"
+  ],
+  "era": "middle-ages",
+  "level": 1,
+  "setting": {
+   "place": "Bath and King Arthur's Britain",
+   "at": [
+    -2.3597,
+    51.3811
+   ],
+   "country": "GBR",
+   "text": "The prologue is the life of a cloth-maker from near Bath; the tale is set 'in th'olde dayes of the Kyng Arthour'."
+  },
+  "places": [
+   {
+    "name": "Bath",
+    "at": [
+     -2.3597,
+     51.3811
+    ],
+    "role": "Alisoun lives 'biside Bathe' and is a skilled cloth-maker"
+   },
+   {
+    "name": "Jerusalem",
+    "at": [
+     35.2137,
+     31.7683
+    ],
+    "role": "She has been on pilgrimage there three times"
+   },
+   {
+    "name": "Rome",
+    "at": [
+     12.4964,
+     41.9028
+    ],
+    "role": "One of her pilgrimages"
+   },
+   {
+    "name": "Boulogne",
+    "at": [
+     1.6145,
+     50.7264
+    ],
+    "role": "Pilgrimage to the image of Our Lady"
+   },
+   {
+    "name": "Santiago de Compostela",
+    "at": [
+     -8.5448,
+     42.8805
+    ],
+    "role": "'In Galice at Seint-Jame'"
+   },
+   {
+    "name": "Cologne",
+    "at": [
+     6.9603,
+     50.9375
+    ],
+    "role": "Shrine of the Three Kings"
+   }
+  ],
+  "plot": "In a long, boisterous prologue Alisoun tells how she managed and outlived five husbands, quoting scripture against the clerics who preach chastity, and how her young fifth husband Jankin read to her from a book of wicked wives until she tore out its pages. In her tale a knight of Arthur's court, condemned for rape, must discover what women most desire; an old hag gives him the answer, sovereignty, in exchange for his hand, and when he leaves the choice to her she becomes young and fair.",
+  "why": "Chaucer's most vivid character, one of the great comic monologues in literature and a sharp debate on marriage and authority.",
+  "details": "The Wife's prologue turns the anti-feminist tradition against itself, and she remains a touchstone for writing about women's voices. Her tale of the 'loathly lady' has analogues in Gower and in the romance of Gawain and Dame Ragnelle. Zadie Smith adapted her as The Wife of Willesden (2021). Alisoun of Bath has had five husbands 'at chirche dore', and her prologue is the longest of all the pilgrims'.",
+  "firstLine": {
+   "original": "Experience, though noon auctoritee / Were in this world, is right ynogh for me / To speke of wo that is in mariage;",
+   "english": "Experience, even if there were no authority in this world, is quite enough for me to speak of the woe that is in marriage;",
+   "translator": "pack",
+   "speaker": "alisoun"
+  },
+  "quote": {
+   "original": "What thyng is it that wommen moost desiren.",
+   "english": "What thing it is that women most desire.",
+   "translator": "pack",
+   "speaker": "queen"
+  },
+  "characters": [
+   {
+    "id": "alisoun",
+    "name": "Alisoun, the Wife of Bath",
+    "role": "narrator",
+    "text": "Bold, worldly and much married.",
+    "at": [
+     -2.3597,
+     51.3811
+    ]
+   },
+   {
+    "id": "jankin",
+    "name": "Jankin",
+    "role": "fifth husband",
+    "text": "A former Oxford clerk twenty years her junior."
+   },
+   {
+    "id": "knight",
+    "name": "The knight",
+    "role": "tale protagonist",
+    "text": "A young knight given a year and a day to save his life."
+   },
+   {
+    "id": "hag",
+    "name": "The loathly lady",
+    "role": "tale heroine",
+    "text": "An old woman who knows the answer and claims him as husband."
+   },
+   {
+    "id": "queen",
+    "name": "Queen Guinevere",
+    "role": "judge",
+    "text": "Sets the knight his riddle."
+   }
+  ],
+  "themes": [
+   "marriage",
+   "experience and authority",
+   "sovereignty",
+   "women"
+  ],
+  "wiki": "The Wife of Bath's Tale"
+ },
+ {
+  "id": "chaucer--pardoners-tale",
+  "author": "chaucer",
+  "partOf": "chaucer--canterbury-tales",
+  "title": "The Pardoner's Tale",
+  "original": "The Pardoners Tale",
+  "language": "Middle English",
+  "year": "1390",
+  "yearApprox": true,
+  "genre": "frame-tales",
+  "forms": [
+   "heroic-couplet",
+   "first-person"
+  ],
+  "era": "middle-ages",
+  "level": 2,
+  "setting": {
+   "place": "Flanders in a time of plague",
+   "at": [
+    3.2,
+    51.0
+   ],
+   "country": "BEL",
+   "text": "A tavern in Flanders while plague is killing thousands."
+  },
+  "plot": "The Pardoner boasts of how he cheats simple folk with fake relics while preaching that greed is the root of all evil. His tale: three drunken rioters set out to kill Death, who has taken their friend; an old man tells them Death waits under an oak, where they find a heap of gold florins. Each plots to keep it all: two stab the third, who has poisoned their wine, and all three die.",
+  "why": "A perfect moral fable told by a self-confessed hypocrite, one of the most brilliantly ironic pieces in English.",
+  "details": "The tale is an exemplum, a sermon story, with roots in Asian and European folklore. The mysterious old man who longs to die but cannot has puzzled readers for centuries. At the end the Pardoner tries to sell his relics to the Host, who answers with a coarse insult, and the Knight must make them kiss and make up.",
+  "firstLine": {
+   "original": "In Flaundres whilom was a compaignye / Of yonge folk that haunteden folye,",
+   "english": "In Flanders there was once a company of young people who gave themselves to folly,",
+   "translator": "pack",
+   "speaker": "pardoner"
+  },
+  "quote": {
+   "original": "Radix malorum est Cupiditas.",
+   "english": "Greed is the root of evils.",
+   "translator": "pack",
+   "speaker": "pardoner"
+  },
+  "characters": [
+   {
+    "id": "pardoner",
+    "name": "The Pardoner",
+    "role": "narrator",
+    "text": "A seller of indulgences who preaches against greed."
+   },
+   {
+    "id": "rioters",
+    "name": "The three rioters",
+    "role": "protagonists",
+    "text": "Young drunkards who swear brotherhood."
+   },
+   {
+    "id": "old-man",
+    "name": "The old man",
+    "role": "mysterious guide",
+    "text": "Wanders the earth knocking on the ground, his mother's gate, to be let in."
+   }
+  ],
+  "themes": [
+   "greed",
+   "death",
+   "hypocrisy"
+  ],
+  "wiki": "The Pardoner's Tale"
+ },
+ {
+  "id": "chaucer--clerks-tale",
+  "author": "chaucer",
+  "partOf": "chaucer--canterbury-tales",
+  "title": "The Clerk's Tale",
+  "original": "The Clerkes Tale of Oxenford",
+  "language": "Middle English",
+  "year": "1390",
+  "yearApprox": true,
+  "genre": "frame-tales",
+  "forms": [
+   "verse"
+  ],
+  "era": "middle-ages",
+  "level": 3,
+  "setting": {
+   "place": "Saluzzo, at the foot of Monte Viso",
+   "at": [
+    7.4925,
+    44.6447
+   ],
+   "country": "ITA",
+   "text": "The marquisate of Saluzzo in Piedmont, below the mountain the Clerk calls Vesulus."
+  },
+  "places": [
+   {
+    "name": "Padua",
+    "at": [
+     11.8768,
+     45.4064
+    ],
+    "role": "The Clerk says he learned the tale there from 'Fraunceys Petrak, the lauriat poete'"
+   },
+   {
+    "name": "Monte Viso",
+    "at": [
+     7.0903,
+     44.6672
+    ],
+    "role": "'Vesulus the colde', source of the Po, described in the opening"
+   }
+  ],
+  "plot": "Walter, marquis of Saluzzo, marries the poor Griselda on condition that she never contradict him, then tests her by taking away her children, pretending to have them killed, and sending her home in her shift to make way for a new bride. She bears everything patiently, and he finally restores her children and her place.",
+  "why": "Chaucer's version of the most retold tale of the Middle Ages, passed from Boccaccio through Petrarch to England.",
+  "details": "Petrarch translated Boccaccio's last Decameron story into Latin in 1373, and Chaucer's Clerk follows him closely, in rhyme royal stanzas. The Clerk then ends with an ironic envoy telling wives not to imitate Griselda, a reply to the Wife of Bath. The marquis Walter tests his humble wife Griselda by taking away her children and pretending to divorce her, and her patience survives everything.",
+  "characters": [
+   {
+    "id": "griselda",
+    "name": "Griselda",
+    "role": "heroine",
+    "text": "A peasant's daughter of boundless patience.",
+    "at": [
+     7.4925,
+     44.6447
+    ]
+   },
+   {
+    "id": "walter",
+    "name": "Walter",
+    "role": "marquis",
+    "text": "Her husband, obsessed with testing her."
+   }
+  ],
+  "themes": [
+   "patience",
+   "obedience",
+   "cruelty"
+  ],
+  "wiki": "The Clerk's Tale"
+ },
+ {
+  "id": "chaucer--nuns-priests-tale",
+  "author": "chaucer",
+  "partOf": "chaucer--canterbury-tales",
+  "title": "The Nun's Priest's Tale",
+  "original": "The Nonnes Preestes Tale",
+  "language": "Middle English",
+  "year": "1392",
+  "yearApprox": true,
+  "genre": "mock-epic",
+  "forms": [
+   "heroic-couplet"
+  ],
+  "era": "middle-ages",
+  "level": 2,
+  "plot": "In a poor widow's yard the splendid cockerel Chauntecleer dreams of a beast that will seize him; his favourite hen Pertelote scoffs at dreams and prescribes laxatives, while he answers with learned examples. The flattering fox Daun Russell asks him to sing with his eyes closed and carries him off, but Chauntecleer tricks the fox into opening his mouth to boast, and flies up a tree.",
+  "why": "A sparkling mock-epic beast fable that parodies learned debate and high style.",
+  "details": "The tale comes from the Reynard tradition. The chase after the fox is compared to the shouts of Jack Straw's rebels in the Peasants' Revolt of 1381, one of Chaucer's rare references to that event. The tale ends with the moral that one should take the fruit and leave the chaff. It is a mock-epic of the learned rooster Chauntecleer and his wife Pertelote.",
+  "characters": [
+   {
+    "id": "chauntecleer",
+    "name": "Chauntecleer",
+    "role": "protagonist",
+    "text": "A proud rooster who crows more truly than any church clock."
+   },
+   {
+    "id": "pertelote",
+    "name": "Pertelote",
+    "role": "hen",
+    "text": "His sensible, sceptical favourite wife."
+   },
+   {
+    "id": "russell",
+    "name": "Daun Russell",
+    "role": "fox",
+    "text": "A flattering red fox."
+   }
+  ],
+  "themes": [
+   "flattery",
+   "dreams",
+   "pride"
+  ],
+  "wiki": "The Nun's Priest's Tale"
+ },
+ {
+  "id": "chaucer--troilus-and-criseyde",
+  "author": "chaucer",
+  "title": "Troilus and Criseyde",
+  "original": "Troilus and Criseyde",
+  "language": "Middle English",
+  "year": "1385",
+  "yearApprox": true,
+  "genre": "long-poem",
+  "forms": [
+   "verse"
+  ],
+  "era": "middle-ages",
+  "movements": [
+   "courtly-love"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Troy during the siege",
+   "at": [
+    26.2389,
+    39.9575
+   ],
+   "country": "TUR",
+   "text": "The besieged city of Troy, during the last years of the war."
+  },
+  "plot": "Prince Troilus, who has mocked lovers, falls in love with the widow Criseyde, and her uncle Pandarus brings them together after long persuasion. When she is exchanged for a Trojan prisoner and sent to her father in the Greek camp, she yields to Diomede, and Troilus, killed by Achilles, laughs from the eighth sphere at the vanity of earthly love.",
+  "why": "Chaucer's most finished poem and the first great psychological love story in English.",
+  "details": "Chaucer expanded Boccaccio's Filostrato into five books of rhyme royal, deepening Criseyde into an ambiguous, sympathetic woman. Shakespeare's Troilus and Cressida drew on it. Its closing stanzas famously send the book out into the world and worry about scribes miscopying it. At the end Chaucer commends it to 'moral Gower' and 'philosophical Strode' for correction, and many critics consider it the finest long poem in English before Spenser.",
+  "quote": {
+   "original": "Go, litel bok, go, litel myn tragedye,",
+   "english": "Go, little book, go, my little tragedy,",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "troilus",
+    "name": "Troilus",
+    "role": "protagonist",
+    "text": "A Trojan prince and warrior."
+   },
+   {
+    "id": "criseyde",
+    "name": "Criseyde",
+    "role": "beloved",
+    "text": "A widow whose father Calchas has defected to the Greeks."
+   },
+   {
+    "id": "pandarus",
+    "name": "Pandarus",
+    "role": "go-between",
+    "text": "Her witty, scheming uncle."
+   }
+  ],
+  "themes": [
+   "love",
+   "fortune",
+   "betrayal"
+  ],
+  "wiki": "Troilus and Criseyde"
+ },
+ {
+  "id": "chaucer--book-of-the-duchess",
+  "author": "chaucer",
+  "title": "The Book of the Duchess",
+  "original": "The Book of the Duchesse",
+  "language": "Middle English",
+  "year": "1368",
+  "yearApprox": true,
+  "genre": "long-poem",
+  "forms": [
+   "verse",
+   "allegory",
+   "first-person"
+  ],
+  "era": "middle-ages",
+  "movements": [
+   "courtly-love"
+  ],
+  "level": 3,
+  "plot": "A sleepless poet reads Ovid's tale of Ceyx and Alcyone and falls asleep. In a dream he joins a hunt and meets a Knight in Black mourning in the forest, who tells him of his perfect lady, 'goode faire White', until he admits the plain truth: she is dead.",
+  "why": "Chaucer's first major poem, an elegy for Blanche of Lancaster, wife of John of Gaunt.",
+  "details": "Written after Blanche's death in 1368 for Chaucer's patron John of Gaunt, the poem adapts French dream visions by Machaut and Froissart. Its tactful, slow approach to grief, with the dreamer seeming not to understand, is the first sign of Chaucer's famous naive narrator. In the dream, the poet meets a knight in black in a forest who mourns his lady 'goode faire White', a pun on the name Blanche.",
+  "themes": [
+   "grief",
+   "dream",
+   "consolation"
+  ],
+  "wiki": "Book of the Duchess",
+  "places": [
+   {
+    "name": "Savoy Palace, London",
+    "at": [
+     -0.1205,
+     51.5103
+    ],
+    "role": "Palace of John of Gaunt, for whom Chaucer wrote the elegy on his wife Blanche"
+   }
+  ]
+ },
+ {
+  "id": "chaucer--parliament-of-fowls",
+  "author": "chaucer",
+  "title": "The Parliament of Fowls",
+  "original": "The Parlement of Foules",
+  "language": "Middle English",
+  "year": "1381",
+  "yearApprox": true,
+  "genre": "long-poem",
+  "forms": [
+   "verse",
+   "allegory",
+   "first-person"
+  ],
+  "era": "middle-ages",
+  "movements": [
+   "courtly-love"
+  ],
+  "level": 2,
+  "plot": "After reading Cicero's Dream of Scipio, the poet dreams that he enters a garden of love and comes to the goddess Nature, before whom all the birds gather on Saint Valentine's day to choose their mates. Three noble eagles court a beautiful female; the lower birds debate noisily, and she asks a year to decide.",
+  "why": "The oldest known text linking Saint Valentine's day with love and choosing a mate.",
+  "details": "The poem may allude to the marriage negotiations of Richard II and Anne of Bohemia. Its comic parliament, with ducks, geese and cuckoos mocking the eagles' courtly speeches, shows Chaucer's delight in clashing voices. In the dream, three eagles court a female eagle before Nature on Saint Valentine's Day, and she asks to wait a year. It contains one of the earliest references to Valentine's Day as a day for lovers.",
+  "firstLine": {
+   "original": "The lyf so short, the craft so long to lerne,",
+   "english": "Life so short, the craft so long to learn,",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "For this was on seynt Valentynes day, / Whan every foul cometh there to chese his make,",
+   "english": "For this was on Saint Valentine's day, when every bird comes there to choose his mate,",
+   "translator": "pack"
+  },
+  "themes": [
+   "love",
+   "nature",
+   "debate"
+  ],
+  "wiki": "Parlement of Foules",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  }
+ },
+ {
+  "id": "christine-de-pizan--city-of-ladies",
+  "author": "christine-de-pizan",
+  "title": "The Book of the City of Ladies",
+  "original": "Le Livre de la Cité des Dames",
+  "language": "Middle French",
+  "year": "1405",
+  "published": {
+   "place": "Paris",
+   "at": [
+    2.3522,
+    48.8566
+   ]
+  },
+  "genre": "other",
+  "forms": [
+   "allegory",
+   "prose",
+   "first-person"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "humanism"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Christine's study in Paris",
+   "at": [
+    2.3522,
+    48.8566
+   ],
+   "country": "FRA",
+   "from": "1405",
+   "to": "1405",
+   "text": "Christine's study in Paris, where three crowned ladies appear to her, and the allegorical city they build."
+  },
+  "places": [
+   {
+    "name": "British Library, London",
+    "at": [
+     -0.1276,
+     51.5299
+    ],
+    "role": "Harley 4431, the 'Book of the Queen', a collection of her works she supervised and gave to Queen Isabeau"
+   }
+  ],
+  "plot": "Reading a misogynist book, Christine despairs of being born a woman, until Lady Reason, Lady Rectitude and Lady Justice appear and tell her to build a city for women of merit. Stone by stone, the city rises from the stories of women warriors and rulers, inventors and scholars, faithful wives and saints, and the Virgin Mary is crowned its queen.",
+  "why": "A founding text of feminist thought, the first book by a European woman to argue systematically for women's dignity and abilities.",
+  "details": "Christine answers Boccaccio's On Famous Women and the anti-feminist Lamentations of Matheolus, rewriting history from women's side: women invented agriculture and the alphabet, ruled kingdoms and led armies. She is the first woman in Europe known to have lived by her pen. Simone de Beauvoir saluted her as the first woman to take up her pen in defence of her sex.",
+  "characters": [
+   {
+    "id": "christine",
+    "name": "Christine",
+    "role": "narrator",
+    "text": "The author herself, a learned widow.",
+    "at": [
+     2.3522,
+     48.8566
+    ]
+   },
+   {
+    "id": "reason",
+    "name": "Lady Reason",
+    "role": "allegory",
+    "text": "Carries a mirror; helps lay the foundations."
+   },
+   {
+    "id": "rectitude",
+    "name": "Lady Rectitude",
+    "role": "allegory",
+    "text": "Carries a ruler; builds the houses."
+   },
+   {
+    "id": "justice",
+    "name": "Lady Justice",
+    "role": "allegory",
+    "text": "Carries a measuring cup; completes the towers."
+   }
+  ],
+  "themes": [
+   "women",
+   "history",
+   "virtue",
+   "learning"
+  ],
+  "wiki": "The Book of the City of Ladies"
+ },
+ {
+  "id": "christine-de-pizan--three-virtues",
+  "author": "christine-de-pizan",
+  "title": "The Treasure of the City of Ladies",
+  "original": "Le Livre des trois vertus",
+  "language": "Middle French",
+  "year": "1405",
+  "published": {
+   "place": "Paris",
+   "at": [
+    2.3522,
+    48.8566
+   ]
+  },
+  "genre": "other",
+  "forms": [
+   "prose",
+   "allegory"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "humanism"
+  ],
+  "level": 3,
+  "plot": "The three Virtues return to give practical advice to women of every rank, from princesses and court ladies to merchants' wives, widows, servants and prostitutes, on running households, handling money, keeping a reputation and living wisely.",
+  "why": "A sequel to the City of Ladies and a remarkable picture of women's lives in late medieval France.",
+  "details": "Dedicated to the young dauphine Margaret of Burgundy, it was widely read and printed in Portuguese translation as early as 1518. Christine's realism about money and politics makes it a valuable social document. Also called The Treasure of the City of Ladies, it gives practical advice to women of every rank, from princesses to the wives of artisans and even prostitutes.",
+  "themes": [
+   "women",
+   "prudence",
+   "society"
+  ],
+  "wiki": "The Treasure of the City of Ladies"
+ },
+ {
+  "id": "christine-de-pizan--ditie-de-jehanne-darc",
+  "author": "christine-de-pizan",
+  "title": "The Tale of Joan of Arc",
+  "original": "Le Ditié de Jehanne d'Arc",
+  "language": "Middle French",
+  "year": "1429",
+  "published": {
+   "place": "Poissy",
+   "at": [
+    2.0436,
+    48.9292
+   ]
+  },
+  "genre": "long-poem",
+  "forms": [
+   "verse"
+  ],
+  "era": "renaissance",
+  "level": 2,
+  "setting": {
+   "place": "France in 1429",
+   "at": [
+    1.9093,
+    47.903
+   ],
+   "country": "FRA",
+   "from": "1429",
+   "to": "1429",
+   "text": "The months of Joan's victories, from the relief of Orléans to the coronation of Charles VII at Reims."
+  },
+  "places": [
+   {
+    "name": "Orléans",
+    "at": [
+     1.9093,
+     47.903
+    ],
+    "role": "Joan lifts the English siege in May 1429"
+   },
+   {
+    "name": "Reims",
+    "at": [
+     4.0317,
+     49.2583
+    ],
+    "role": "Charles VII is crowned on 17 July 1429"
+   },
+   {
+    "name": "Poissy",
+    "at": [
+     2.0436,
+     48.9292
+    ],
+    "role": "The abbey where Christine had retired and wrote the poem, dated 31 July 1429"
+   }
+  ],
+  "plot": "Breaking eleven years of silence in her convent, Christine rejoices that a girl of sixteen has saved France where men failed, compares Joan to Esther, Judith and Deborah, celebrates the coronation of Charles VII and foresees further victories.",
+  "why": "Christine's last work and the first literary celebration of Joan of Arc, written at the height of her triumph.",
+  "details": "In 61 eight-line stanzas Christine presents Joan as proof of everything she had argued about women. She wrote it less than two weeks after the coronation, two years before Joan was burned at Rouen. It is the only poem about Joan written in her lifetime and Christine's last known work. Joan had raised the siege of Orléans that May, and Christine, living in retirement in a convent, broke a long silence to celebrate her.",
+  "firstLine": {
+   "original": "Je, Christine, qui ay plouré / XI ans en abbaye close",
+   "english": "I, Christine, who have wept eleven years in a walled abbey",
+   "translator": "pack",
+   "speaker": "christine"
+  },
+  "characters": [
+   {
+    "id": "christine",
+    "name": "Christine",
+    "role": "narrator",
+    "text": "An old woman in a convent."
+   },
+   {
+    "id": "joan",
+    "name": "Joan of Arc",
+    "role": "heroine",
+    "text": "La Pucelle, the Maid.",
+    "at": [
+     1.9093,
+     47.903
+    ]
+   }
+  ],
+  "themes": [
+   "patriotism",
+   "women",
+   "providence"
+  ],
+  "wiki": "Ditié de Jehanne d'Arc"
+ },
+ {
+  "id": "christine-de-pizan--othea",
+  "author": "christine-de-pizan",
+  "title": "The Letter of Othea to Hector",
+  "original": "L'Epistre Othea",
+  "language": "Middle French",
+  "year": "1400",
+  "yearApprox": true,
+  "published": {
+   "place": "Paris",
+   "at": [
+    2.3522,
+    48.8566
+   ]
+  },
+  "genre": "other",
+  "forms": [
+   "verse",
+   "prose",
+   "allegory"
+  ],
+  "era": "middle-ages",
+  "level": 3,
+  "plot": "The goddess of prudence, Othea, writes a letter of a hundred short lessons to the young Trojan hero Hector, each a verse text about a figure of myth followed by a moral gloss and a spiritual allegory.",
+  "why": "Christine's most copied work, a handbook of mythology and chivalric virtue for princes.",
+  "details": "More than forty manuscripts survive, many lavishly illuminated under her supervision, and it was translated into English several times in the 15th and 16th centuries. Written around 1400, the Epistle of Othea consists of a hundred short texts in which Othea, goddess of prudence, instructs the young Trojan hero Hector, each with a verse, a gloss and an allegory.",
+  "themes": [
+   "mythology",
+   "wisdom",
+   "chivalry"
+  ],
+  "wiki": "Epistre Othea"
+ },
+ {
+  "id": "juan-ruiz--libro-de-buen-amor",
+  "author": "juan-ruiz",
+  "title": "The Book of Good Love",
+  "original": "Libro de buen amor",
+  "language": "Old Spanish",
+  "year": "1330",
+  "yearApprox": true,
+  "yearEnd": "1343",
+  "genre": "long-poem",
+  "forms": [
+   "verse",
+   "first-person"
+  ],
+  "era": "middle-ages",
+  "level": 2,
+  "setting": {
+   "place": "Hita and the Sierra de Guadarrama",
+   "at": [
+    -3.0478,
+    40.8217
+   ],
+   "country": "ESP",
+   "text": "Castile in the 14th century: the town of Hita, Toledo and the mountain passes of the Guadarrama."
+  },
+  "places": [
+   {
+    "name": "Hita",
+    "at": [
+     -3.0478,
+     40.8217
+    ],
+    "role": "The town of which Juan Ruiz was archpriest"
+   },
+   {
+    "name": "Sierra de Guadarrama",
+    "at": [
+     -4.0,
+     40.8
+    ],
+    "role": "The narrator meets four wild mountain girls, the serranas, in its snowy passes"
+   },
+   {
+    "name": "Toledo",
+    "at": [
+     -4.0273,
+     39.8628
+    ],
+    "role": "A manuscript note says the book was written in the prison of Cardinal Gil de Albornoz, archbishop of Toledo"
+   }
+  ],
+  "plot": "In a mock autobiography the Archpriest of Hita tells of his many courtships, mostly failures, helped by the old go-between Trotaconventos; he argues with Don Amor, retells how Don Melón wins Doña Endrina, is manhandled by the serranas of the Guadarrama, and stages a mock-epic war between Don Carnal (Carnival) and Doña Cuaresma (Lent). He claims it all teaches 'good love' of God by showing the mad love of the world.",
+  "why": "The masterpiece of medieval Spanish poetry, a comic, ambiguous and exuberant book whose go-between foreshadows La Celestina.",
+  "details": "About 1,700 stanzas, mostly in cuaderna vía (four fourteen-syllable lines on one rhyme), mixing fables, prayers, songs and parody. Two versions are dated 1330 and 1343. Almost nothing is known of Juan Ruiz beyond the book. Its double meaning is the key: the author tells readers they may understand it well or badly. In parody episodes set in the passes of the Guadarrama mountains the narrator is waylaid by monstrous mountain girls, the serranas.",
+  "characters": [
+   {
+    "id": "archpriest",
+    "name": "The Archpriest",
+    "role": "narrator",
+    "text": "Juan Ruiz himself, or a comic mask of him.",
+    "at": [
+     -3.0478,
+     40.8217
+    ]
+   },
+   {
+    "id": "trotaconventos",
+    "name": "Trotaconventos",
+    "role": "go-between",
+    "text": "An old woman who 'trots through convents' arranging love affairs."
+   },
+   {
+    "id": "don-carnal",
+    "name": "Don Carnal",
+    "role": "allegory",
+    "text": "Carnival, lord of meat and feasting."
+   }
+  ],
+  "themes": [
+   "love",
+   "irony",
+   "carnival",
+   "religion"
+  ],
+  "wiki": "Libro de buen amor"
+ },
+ {
+  "id": "langland--piers-plowman",
+  "author": "langland",
+  "title": "Piers Plowman",
+  "original": "Piers Plowman (The Vision of William concerning Piers the Plowman)",
+  "language": "Middle English",
+  "year": "1377",
+  "yearApprox": true,
+  "genre": "long-poem",
+  "forms": [
+   "alliterative-verse",
+   "allegory",
+   "first-person"
+  ],
+  "era": "middle-ages",
+  "level": 2,
+  "setting": {
+   "place": "The Malvern Hills",
+   "at": [
+    -2.3406,
+    52.1036
+   ],
+   "country": "GBR",
+   "text": "A May morning on the Malvern Hills in Worcestershire, where the dreamer falls asleep by a stream and sees the world as a 'fair field full of folk'."
+  },
+  "places": [
+   {
+    "name": "Malvern Hills",
+    "at": [
+     -2.3406,
+     52.1036
+    ],
+    "role": "Where the first vision begins"
+   },
+   {
+    "name": "Cornhill, London",
+    "at": [
+     -0.087,
+     51.513
+    ],
+    "role": "In the C-text the dreamer says he lives in Cornhill with his wife Kit"
+   },
+   {
+    "name": "Westminster",
+    "at": [
+     -0.1273,
+     51.4994
+    ],
+    "role": "Lady Meed is brought before the king to be married"
+   }
+  ],
+  "plot": "In a series of dreams Will sees a field full of folk between the tower of Truth and the dungeon of Falsehood. Lady Meed, reward and bribery, nearly marries False; the Seven Deadly Sins confess, and the honest ploughman Piers offers to lead everyone to Truth, setting them to work on his half-acre. Seeking Do-well, Do-better and Do-best, Will sees Christ joust in Piers's armour at Jerusalem and harrow Hell, and at the end Conscience sets out again to find Piers.",
+  "why": "The great visionary poem of medieval England and its fiercest satire of greed and corruption in church and state.",
+  "details": "The poem survives in three main versions (A, B and C) in some fifty manuscripts; the author names himself in a pun on 'long Will'. In the Peasants' Revolt of 1381 the rebel priest John Ball's letters told 'Piers Ploughman' to go to his work, making the ploughman a symbol of the common people. It is the summit of the Alliterative Revival.",
+  "firstLine": {
+   "original": "In a somer seson, whan softe was the sonne, / I shoop me into shroudes as I a sheep were,",
+   "english": "In a summer season, when the sun was soft, I dressed myself in rough clothes like a shepherd,",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "will",
+    "name": "Will",
+    "role": "dreamer",
+    "text": "A restless, questioning narrator.",
+    "at": [
+     -2.3406,
+     52.1036
+    ]
+   },
+   {
+    "id": "piers",
+    "name": "Piers the Plowman",
+    "role": "guide",
+    "text": "An honest labourer who becomes a figure of Christ."
+   },
+   {
+    "id": "meed",
+    "name": "Lady Meed",
+    "role": "allegory",
+    "text": "Reward, both fair payment and bribery.",
+    "at": [
+     -0.1273,
+     51.4994
+    ]
+   }
+  ],
+  "themes": [
+   "salvation",
+   "labour",
+   "corruption",
+   "charity"
+  ],
+  "wiki": "Piers Plowman"
+ },
+ {
+  "id": "villon--testament",
+  "author": "villon",
+  "title": "The Testament",
+  "original": "Le Testament",
+  "language": "Middle French",
+  "year": "1461",
+  "published": {
+   "place": "Paris",
+   "at": [
+    2.3522,
+    48.8566
+   ]
+  },
+  "genre": "long-poem",
+  "forms": [
+   "verse",
+   "first-person"
+  ],
+  "era": "renaissance",
+  "level": 2,
+  "setting": {
+   "place": "Paris",
+   "at": [
+    2.3522,
+    48.8566
+   ],
+   "country": "FRA",
+   "from": "1461",
+   "to": "1461",
+   "text": "Paris and Meung-sur-Loire in 1461: just freed from the bishop of Orléans's dungeon, the poet makes a mock will for the friends and enemies of his Parisian life."
+  },
+  "places": [
+   {
+    "name": "Meung-sur-Loire",
+    "at": [
+     1.6981,
+     47.8281
+    ],
+    "role": "Bishop Thibault d'Aussigny held him in a dungeon here in the summer of 1461"
+   },
+   {
+    "name": "Saint-Benoît-le-Bétourné",
+    "at": [
+     2.344,
+     48.85
+    ],
+    "role": "Church in the Latin Quarter of his foster-father, Guillaume de Villon"
+   },
+   {
+    "name": "Cemetery of the Innocents",
+    "at": [
+     2.3484,
+     48.8607
+    ],
+    "role": "Its charnel houses inspire his meditation on death levelling all"
+   }
+  ],
+  "plot": "At thirty, broken by prison and poverty, Villon looks back on his wasted youth, mocks his enemies and leaves absurd bequests to friends, creditors and officials. Among the stanzas he sets ballades: the ladies of bygone times, the lament of the old Belle Heaulmière for her lost beauty, a prayer to Our Lady written for his mother.",
+  "why": "The greatest French poem of the late Middle Ages, which made a criminal student into the first 'poète maudit'.",
+  "details": "Written in 1461–1462, it was first printed by Pierre Levet in Paris in 1489. Villon blends slang, legal jargon and liturgy, and his ballades on death and time are among the most famous poems in French; Dante Gabriel Rossetti coined the English word 'yesteryear' in translating its refrain. Debussy set three of its ballades in 1910.",
+  "firstLine": {
+   "original": "En l'an de mon trentiesme aage, / Que toutes mes hontes j'euz beues,",
+   "english": "In the thirtieth year of my age, when I had drunk down all my shames,",
+   "translator": "pack",
+   "speaker": "villon"
+  },
+  "quote": {
+   "original": "Mais où sont les neiges d'antan?",
+   "english": "But where are the snows of yester-year?",
+   "translator": "Dante Gabriel Rossetti",
+   "speaker": "villon"
+  },
+  "characters": [
+   {
+    "id": "villon",
+    "name": "François Villon",
+    "role": "narrator",
+    "text": "A poor scholar, thief and poet.",
+    "at": [
+     2.3522,
+     48.8566
+    ]
+   },
+   {
+    "id": "guillaume",
+    "name": "Guillaume de Villon",
+    "role": "foster-father",
+    "text": "The chaplain who raised him, 'more than a father'."
+   },
+   {
+    "id": "heaulmiere",
+    "name": "La Belle Heaulmière",
+    "role": "speaker",
+    "text": "An old woman lamenting her vanished beauty."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "song",
+    "composer": "debussy",
+    "title": "Trois ballades de François Villon"
+   }
+  ],
+  "themes": [
+   "death",
+   "time",
+   "poverty",
+   "repentance",
+   "irony"
+  ],
+  "wiki": "Le Testament"
+ },
+ {
+  "id": "villon--lais",
+  "author": "villon",
+  "title": "The Legacy",
+  "original": "Le Lais",
+  "language": "Middle French",
+  "year": "1456",
+  "genre": "long-poem",
+  "forms": [
+   "verse",
+   "first-person"
+  ],
+  "era": "renaissance",
+  "level": 3,
+  "setting": {
+   "place": "Paris at Christmas 1456",
+   "at": [
+    2.3522,
+    48.8566
+   ],
+   "country": "FRA",
+   "from": "1456",
+   "to": "1456",
+   "text": "Paris in winter 1456, as Villon prepares to leave the city."
+  },
+  "plot": "Leaving Paris, supposedly because of a cruel mistress, the young poet makes a list of comic bequests: his sword, his hair-cuttings, a shop sign, the right to a tavern, to people he likes and dislikes, until the bell of the Sorbonne interrupts him.",
+  "why": "Villon's first long poem, a rehearsal for the Testament.",
+  "details": "It was written around the time of the robbery of the Collège de Navarre at Christmas 1456, in which Villon took part, which explains his sudden departure. The poem is also called the Petit Testament. In forty eight-line stanzas Villon jokingly bequeaths worthless or absurd gifts to friends and enemies before leaving Paris. Its last stanzas tell how the poet, writing at night, is interrupted by the bell of the Sorbonne ringing the evening Angelus.",
+  "characters": [
+   {
+    "id": "villon",
+    "name": "François Villon",
+    "role": "narrator",
+    "text": "A young master of arts on the run."
+   }
+  ],
+  "themes": [
+   "parody",
+   "farewell",
+   "Paris"
+  ],
+  "wiki": "Le Lais"
+ },
+ {
+  "id": "villon--ballade-des-pendus",
+  "author": "villon",
+  "title": "The Ballad of the Hanged Men",
+  "original": "Ballade des pendus (L'Épitaphe Villon)",
+  "language": "Middle French",
+  "year": "1463",
+  "yearApprox": true,
+  "genre": "lyric-poetry",
+  "forms": [
+   "verse",
+   "first-person"
+  ],
+  "era": "renaissance",
+  "level": 2,
+  "setting": {
+   "place": "The gibbet of Montfaucon, Paris",
+   "at": [
+    2.37,
+    48.878
+   ],
+   "country": "FRA",
+   "text": "The great gibbet outside Paris, where the bodies of the hanged were left to rot."
+  },
+  "places": [
+   {
+    "name": "Montfaucon",
+    "at": [
+     2.37,
+     48.878
+    ],
+    "role": "The gallows of Paris, where he expected to hang"
+   }
+  ],
+  "plot": "The dead men swinging on the gallows speak to the living: they ask passers-by not to harden their hearts but to pray God to absolve them, as the rain washes them, the sun blackens them and the birds peck out their eyes.",
+  "why": "One of the most famous poems in French, written in the shadow of the gallows.",
+  "details": "Villon was condemned to hang after a brawl in 1462; in January 1463 the Parlement commuted the sentence to ten years' banishment from Paris, after which he disappears. The ballade moves from horror to compassion and a prayer for all. The hanged men speak from the gibbet, and each stanza ends with the refrain 'Mais priez Dieu que tous nous vueille absouldre', 'But pray God that he may absolve us all'.",
+  "firstLine": {
+   "original": "Frères humains, qui après nous vivez, / N'ayez les cuers contre nous endurcis,",
+   "english": "Brother men who live after us, do not harden your hearts against us,",
+   "translator": "pack"
+  },
+  "themes": [
+   "death",
+   "compassion",
+   "justice",
+   "prayer"
+  ],
+  "wiki": "Ballade des pendus"
+ },
+ {
+  "id": "malory--le-morte-darthur",
+  "author": "malory",
+  "title": "Le Morte d'Arthur",
+  "original": "Le Morte Darthur",
+  "language": "Middle English",
+  "year": "1485",
+  "published": {
+   "place": "Westminster",
+   "at": [
+    -0.1273,
+    51.4994
+   ]
+  },
+  "genre": "chivalric-romance",
+  "forms": [
+   "prose"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "chivalric-romance"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Arthurian Britain",
+   "at": [
+    -1.308,
+    51.0632
+   ],
+   "country": "GBR",
+   "text": "Legendary Britain from Uther Pendragon to the death of Arthur; Malory says that Camelot is Winchester, where the point is placed."
+  },
+  "places": [
+   {
+    "name": "Tintagel",
+    "at": [
+     -4.7517,
+     50.6633
+    ],
+    "role": "Arthur is conceived when Uther, disguised by Merlin, comes to Igraine"
+   },
+   {
+    "name": "Winchester",
+    "at": [
+     -1.308,
+     51.0632
+    ],
+    "role": "'Camelot, that is Winchester'; the great Round Table of about 1290 hangs in its castle hall"
+   },
+   {
+    "name": "Salisbury",
+    "at": [
+     -1.7945,
+     51.0688
+    ],
+    "role": "The last battle with Mordred is fought 'upon a down beside Salisbury'"
+   },
+   {
+    "name": "Amesbury",
+    "at": [
+     -1.7786,
+     51.1728
+    ],
+    "role": "Guinevere ends her days as a nun"
+   },
+   {
+    "name": "Glastonbury",
+    "at": [
+     -2.7144,
+     51.1489
+    ],
+    "role": "Arthur's body is brought to a hermitage nearby"
+   },
+   {
+    "name": "Bamburgh",
+    "at": [
+     -1.7099,
+     55.609
+    ],
+    "role": "Joyous Gard, Lancelot's castle: 'some men say it was Alnwick, and some men say it was Bamborough'"
+   }
+  ],
+  "plot": "Arthur, son of Uther Pendragon, draws the sword from the stone, receives Excalibur and gathers the knights of the Round Table. Their adventures, those of Lancelot, Gareth and Tristram, culminate in the quest for the Holy Grail, achieved by Galahad. Then the love of Lancelot and Guinevere is exposed, the fellowship splits, Mordred seizes the throne, and in the last battle Arthur kills Mordred and is borne away to Avalon.",
+  "why": "The classic English telling of the Arthurian legend, source of nearly every later version from Tennyson to T. H. White.",
+  "details": "Malory, a 'knight prisoner', finished his book in the ninth year of Edward IV, 1469–1470, gathering French prose romances and English poems into one tragic history. William Caxton printed it in 1485 and gave it its title. In 1934 Walter Oakeshott found an earlier manuscript in the library of Winchester College, showing how Caxton had edited it. Its plain, grave prose made the fall of the Round Table one of the great tragedies in English.",
+  "firstLine": {
+   "original": "It befell in the days of Uther Pendragon, when he was king of all England, and so reigned, that there was a mighty duke in Cornwall that held war against him long time."
+  },
+  "quote": {
+   "original": "Hic iacet Arthurus, Rex quondam Rexque futurus.",
+   "english": "Here lies Arthur, the once and future king.",
+   "translator": "pack"
+  },
+  "characters": [
+   {
+    "id": "arthur",
+    "name": "King Arthur",
+    "role": "king",
+    "text": "The once and future king.",
+    "at": [
+     -1.308,
+     51.0632
+    ]
+   },
+   {
+    "id": "lancelot",
+    "name": "Sir Lancelot",
+    "role": "knight",
+    "text": "The best knight in the world, torn between Arthur and Guinevere.",
+    "at": [
+     -1.7099,
+     55.609
+    ]
+   },
+   {
+    "id": "guinevere",
+    "name": "Queen Guinevere",
+    "role": "queen",
+    "text": "Arthur's wife and Lancelot's beloved.",
+    "at": [
+     -1.7786,
+     51.1728
+    ]
+   },
+   {
+    "id": "merlin",
+    "name": "Merlin",
+    "role": "magician",
+    "text": "Prophet and kingmaker."
+   },
+   {
+    "id": "mordred",
+    "name": "Sir Mordred",
+    "role": "traitor",
+    "text": "Arthur's son by his half-sister, who usurps the throne."
+   },
+   {
+    "id": "galahad",
+    "name": "Sir Galahad",
+    "role": "Grail knight",
+    "text": "Lancelot's son, the pure knight who achieves the Grail."
+   }
+  ],
+  "themes": [
+   "chivalry",
+   "loyalty",
+   "adultery",
+   "fall of a kingdom",
+   "quest"
+  ],
+  "wiki": "Le Morte d'Arthur"
+ },
+ {
+  "id": "jorge-manrique--coplas",
+  "author": "jorge-manrique",
+  "title": "Verses on the Death of His Father",
+  "original": "Coplas por la muerte de su padre",
+  "language": "Spanish",
+  "year": "1476",
+  "yearApprox": true,
+  "genre": "lyric-poetry",
+  "forms": [
+   "verse"
+  ],
+  "era": "renaissance",
+  "level": 2,
+  "places": [
+   {
+    "name": "Ocaña",
+    "at": [
+     -3.4997,
+     39.9575
+    ],
+    "role": "Rodrigo Manrique, Master of the Order of Santiago, dies here in 1476"
+   },
+   {
+    "name": "Uclés",
+    "at": [
+     -2.8622,
+     39.9767
+    ],
+    "role": "Seat of the Order of Santiago, where Rodrigo was buried"
+   }
+  ],
+  "plot": "Forty stanzas move from a meditation on the brevity of life and the vanity of fortune, through a roll call of the great of the poet's own century who have vanished, to the portrait of his father, Rodrigo Manrique, whom Death comes to fetch and who accepts it serenely, surrounded by his family.",
+  "why": "The greatest elegy in the Spanish language, still learned by heart in Spain and Latin America.",
+  "details": "Manrique uses the 'copla de pie quebrado', sestets in which a short line breaks each half, and the stanza has been called the copla manriqueña ever since. Its ubi sunt passage asks where King Juan II, the princes of Aragon and the favourite Álvaro de Luna have gone. Longfellow translated it in 1833. The poet himself was killed in battle three years after his father.",
+  "firstLine": {
+   "original": "Recuerde el alma dormida, / avive el seso y despierte / contemplando / cómo se pasa la vida, / cómo se viene la muerte / tan callando;",
+   "english": "Let the sleeping soul remember, let the mind revive and wake, considering how life goes by, how death comes on so silently;",
+   "translator": "pack"
+  },
+  "quote": {
+   "original": "Nuestras vidas son los ríos / que van a dar en la mar, / que es el morir;",
+   "english": "Our lives are rivers, gliding free / To that unfathomed, boundless sea, / The silent grave!",
+   "translator": "Henry Wadsworth Longfellow"
+  },
+  "characters": [
+   {
+    "id": "rodrigo",
+    "name": "Rodrigo Manrique",
+    "role": "subject",
+    "text": "The poet's father, a great soldier and Master of Santiago.",
+    "at": [
+     -3.4997,
+     39.9575
+    ]
+   },
+   {
+    "id": "death",
+    "name": "Death",
+    "role": "visitor",
+    "text": "Comes courteously to call the Master."
+   }
+  ],
+  "themes": [
+   "death",
+   "time",
+   "fame",
+   "faith"
+  ],
+  "wiki": "Coplas por la muerte de su padre"
+ },
+ {
+  "id": "fernando-de-rojas--la-celestina",
+  "author": "fernando-de-rojas",
+  "title": "La Celestina",
+  "original": "Comedia (Tragicomedia) de Calisto y Melibea",
+  "language": "Spanish",
+  "year": "1499",
+  "yearEnd": "1502",
+  "published": {
+   "place": "Burgos",
+   "at": [
+    -3.7044,
+    42.3439
+   ]
+  },
+  "genre": "tragicomedy",
+  "forms": [
+   "prose"
+  ],
+  "era": "renaissance",
+  "movements": [
+   "humanism"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "A Castilian city, traditionally Salamanca",
+   "at": [
+    -5.6635,
+    40.9701
+   ],
+   "country": "ESP",
+   "text": "An unnamed Castilian city of the late 15th century, with its gardens, brothels and towers; tradition places it in Salamanca, where Rojas studied."
+  },
+  "places": [
+   {
+    "name": "Salamanca",
+    "at": [
+     -5.6683,
+     40.9605
+    ],
+    "role": "The 'Garden of Calisto and Melibea' by the old city wall recalls the story"
+   },
+   {
+    "name": "La Puebla de Montalbán",
+    "at": [
+     -4.3611,
+     39.8722
+    ],
+    "role": "Rojas's birthplace, revealed in the acrostic verses"
+   },
+   {
+    "name": "Talavera de la Reina",
+    "at": [
+     -4.8308,
+     39.96
+    ],
+    "role": "Where Rojas lived as a lawyer and town official until his death"
+   },
+   {
+    "name": "Burgos",
+    "at": [
+     -3.7044,
+     42.3439
+    ],
+    "role": "The earliest known edition, of 1499"
+   }
+  ],
+  "plot": "Calisto, chasing his falcon, enters Melibea's garden and is coldly rejected. His servant Sempronio calls in the old bawd and witch Celestina, who wins Melibea for him with flattery and a bewitched cord. The servants murder Celestina over her fee and are executed; Calisto falls to his death from the ladder of Melibea's garden wall, and she throws herself from a tower before her father Pleberio, whose lament closes the work.",
+  "why": "The greatest work of Spanish literature before Don Quixote, a dramatic novel in dialogue that put the language of the street on the page.",
+  "details": "First printed as a comedy in sixteen acts (1499) and then as a tragicomedy in twenty-one (1502), it is meant to be read rather than staged. Rojas claims he found the first act and wrote the rest in fifteen days of holiday; acrostic verses spell out his name and birthplace. Celestina became so famous that 'celestina' is a Spanish word for a procuress, and Picasso painted her in 1904.",
+  "firstLine": {
+   "original": "En esto veo, Melibea, la grandeza de Dios.",
+   "english": "In this, Melibea, I see the greatness of God.",
+   "translator": "pack",
+   "speaker": "calisto"
+  },
+  "characters": [
+   {
+    "id": "celestina",
+    "name": "Celestina",
+    "role": "go-between",
+    "text": "An old bawd with a scarred face, healer and witch, eloquent and greedy.",
+    "at": [
+     -5.6635,
+     40.9701
+    ]
+   },
+   {
+    "id": "calisto",
+    "name": "Calisto",
+    "role": "lover",
+    "text": "A young nobleman consumed by desire."
+   },
+   {
+    "id": "melibea",
+    "name": "Melibea",
+    "role": "beloved",
+    "text": "A rich young woman who chooses love and death."
+   },
+   {
+    "id": "sempronio",
+    "name": "Sempronio",
+    "role": "servant",
+    "text": "Calisto's scheming servant."
+   },
+   {
+    "id": "parmeno",
+    "name": "Pármeno",
+    "role": "servant",
+    "text": "A once-loyal servant corrupted by Celestina."
+   },
+   {
+    "id": "pleberio",
+    "name": "Pleberio",
+    "role": "father",
+    "text": "Melibea's father, whose lament ends the book."
+   }
+  ],
+  "themes": [
+   "desire",
+   "greed",
+   "fortune",
+   "death"
+  ],
+  "wiki": "La Celestina"
+ }
+]

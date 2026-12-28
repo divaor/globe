@@ -9,6 +9,7 @@ import { MeshBasicNodeMaterial, MeshStandardNodeMaterial } from 'three/webgpu';
 import { attribute, cameraPosition, clamp, cross, dot, exp, float, length, max, mix, normalize, positionGeometry, sin, smoothstep, sqrt, uniform, varying, vec2, vec3, vec4 } from 'three/tsl';
 import { dataUrl } from '../data/store';
 import type { Clouds } from './clouds';
+import { Lanterns, MOST } from './lanterns';
 import type { PhotoLight } from './look';
 import { lightUp } from './materials';
 import type { SunDay } from './sun';
@@ -36,15 +37,18 @@ export class Night {
   private stars: THREE.Mesh | null = null;
   private readonly moon: THREE.Mesh;
   private readonly flames: THREE.Mesh;
+  /** Those that people carry (lanterns.ts). */
+  readonly lanterns: Lanterns;
   private readonly lamps: [number, number, number, number, number][];
   private asked = false;
 
   constructor(private readonly light: PhotoLight, private readonly clouds: Clouds, private sun: SunDay, private readonly town: TownLight, private readonly scene: THREE.Scene, layer: number) {
     this.lamps = town.lamps;
     this.moon = this.makeMoon();
-    this.flames = this.makeFlames(layer);
+    this.flames = this.makeFlames(layer, this.lamps.length);
+    this.lanterns = new Lanterns(town, layer, this.makeFlames(layer, MOST));
     const bodies = this.makeLamps(layer);
-    this.objects.push(this.moon, this.flames, bodies);
+    this.objects.push(this.moon, this.flames, bodies, ...this.lanterns.objects);
     scene.add(...this.objects);
   }
 
@@ -103,10 +107,10 @@ export class Night {
     return mesh;
   }
 
-  private makeFlames(layer: number) {
+  private makeFlames(layer: number, most: number) {
     const g = new THREE.InstancedBufferGeometry(), plane = new THREE.PlaneGeometry(2, 2);
     g.setAttribute('position', plane.getAttribute('position')); g.setIndex(plane.index);
-    g.setAttribute('fAt', new THREE.InstancedBufferAttribute(new Float32Array(Math.max(1, this.lamps.length) * 4), 4));
+    g.setAttribute('fAt', new THREE.InstancedBufferAttribute(new Float32Array(Math.max(1, most) * 4), 4));
     g.instanceCount = 0;
     const m = this.glow(), at = attribute('fAt', 'vec4'), seed = at.w.mul(6.283), t = this.time;
     // A small flame that leans and jumps a little, and its glow in the eye, wider the further off it is.
@@ -176,7 +180,14 @@ export class Night {
     f.needsUpdate = true;
   }
 
-  frame(time: number, exposure: number) { this.time.value = time % 1000; this.exposure.value = Math.max(exposure, 1e-3); }
+  /** How much lamplight there is about a place at an hour (about 1 near one lamp), the lanterns' too. */
+  near(x: number, z: number, hour: number) {
+    let n = this.lanterns.near(x, z);
+    for (const l of this.lamps) if (hour >= l[3] && hour < l[4]) { const d = (l[0] - x) ** 2 + (l[1] - z) ** 2; if (d < 50) n += 4 / (d + 3); }
+    return n;
+  }
+
+  frame(time: number, exposure: number) { this.time.value = time % 1000; this.exposure.value = Math.max(exposure, 1e-3); this.lanterns.frame(exposure); }
 
   dispose() { for (const o of this.objects as THREE.Mesh[]) { o.geometry.dispose(); (o.material as THREE.Material).dispose(); } }
 }

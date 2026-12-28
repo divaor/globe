@@ -18,7 +18,7 @@ const int = (o = {}) => ({ type: 'integer', ...o });
 const d = (description, s) => ({ description, ...s });
 
 const view = {
-  world: ref('World'), at: ref('LonLat'), zoom: num({ minimum: 0.5, maximum: 40 }), place: ref('Id'),
+  world: ref('World'), at: ref('LonLat'), zoom: num({ minimum: 0.5, maximum: 400 }), place: ref('Id'),
   map: { enum: ['photo', 'elev'] },
   filters: d('The app’s filter ids (docs/ADDONS-IDS.md#filters) and this pack’s filter ids.', arr(str())),
   highlight: d('Countries shaded (Earth).', arr(ref('Country'))), color: ref('Color'),
@@ -86,7 +86,7 @@ const schema = {
       { oneOf: [str({ minLength: 1 }), obj({ src: str({ minLength: 1 }), by: str(), license: str(), page: str(), start: num({ minimum: 0 }), end: num({ minimum: 0 }), alt: ref('Text'), title: ref('Text') }, ['src'])] }),
     Category: obj({ id: ref('Id'), name: ref('Text'), icon: str(), color: ref('Color') }, ['id', 'name']),
     Era: obj({ id: ref('Id'), name: ref('Text'), start: num(), end: num(), icon: str(), color: ref('Color'), text: ref('Text') }, ['id', 'name', 'start', 'end']),
-    Place: obj({ id: ref('Id'), name: ref('Text'), at: ref('LonLat'), world: ref('World'), zoom: num({ minimum: 0.5, maximum: 40 }), icon: str(), text: ref('Text'), img: ref('Media') }, ['id', 'name', 'at']),
+    Place: obj({ id: ref('Id'), name: ref('Text'), at: ref('LonLat'), world: ref('World'), zoom: num({ minimum: 0.5, maximum: 400 }), icon: str(), text: ref('Text'), img: ref('Media') }, ['id', 'name', 'at']),
     Item: obj({
       id: ref('Id'), name: ref('Text'), cat: ref('Id'), tags: arr(str()), icon: str(), at: ref('LonLat'), place: ref('Id'), world: ref('World'), country: ref('Country'),
       date: ref('Date'), end: ref('Date'), era: ref('Id'), by: str(), text: ref('Text'), details: ref('Text'), quote: ref('Text'), img: ref('Media'), audio: ref('Media'),
@@ -102,7 +102,9 @@ const schema = {
       obj({ type: { const: 'year' }, ...qbase, year: int(), options: arr(int(), { minItems: 2, maxItems: 6 }) }, ['type', 'q', 'year']),
       obj({ type: { const: 'order' }, ...qbase, things: arr(obj({ text: ref('Text'), value: num(), img: ref('Media') }, ['text', 'value']), { minItems: 3, maxItems: 6 }), low: ref('Text'), high: ref('Text') }, ['type', 'q', 'things']),
       d('Listen and pick (v0.59.0): 2 to 4 sounds named A, B, C, D until the answer.', obj({ type: { const: 'listen' }, ...qbase, answer: ref('SoundChoice'), wrong: arr(ref('SoundChoice'), { minItems: 1, maxItems: 3 }) }, ['type', 'q', 'answer', 'wrong'])),
+      d('Clue by clue (v0.101.0): 2 to 10 clues shown one at a time; the reader answers whenever they know. Clues with a place get numbered pins joined by a line.', obj({ type: { const: 'clues' }, ...qbase, clues: arr(ref('Clue'), { minItems: 2, maxItems: 10 }), answer: ref('Text'), wrong: arr(ref('Text'), { minItems: 1, maxItems: 5 }), route: { type: 'boolean' }, world: ref('World') }, ['type', 'q', 'clues', 'answer', 'wrong'])),
     ] },
+    Clue: d('A clue: words, a picture, a sound and/or a place; `label` names the place after the answer.', obj({ text: ref('Text'), at: ref('LonLat'), place: ref('Id'), label: ref('Text'), img: ref('Media'), audio: ref('Media') })),
     SoundChoice: obj({ text: ref('Text'), audio: ref('Media') }, ['text', 'audio']),
     Quiz: obj({ id: ref('Id'), name: ref('Text'), desc: ref('Text'), icon: str(), music: d('Background music while it is played (v0.59.0).', { oneOf: [ref('Media'), arr(ref('Media'))] }), volume: num({ minimum: 0, maximum: 1 }), group: d('A heading it is listed under (v0.59.0).', ref('Text')), count: int({ minimum: 1, maximum: 100 }), order: { enum: ['shuffle', 'given'] }, questions: arr(ref('Question')), generate: arr(ref('Generate')), world: ref('World') }, ['id', 'name']),
     Fill: obj({ id: ref('Id'), name: ref('Text'), desc: ref('Text'), icon: str(), music: d('Background music while it is played (v0.59.0).', { oneOf: [ref('Media'), arr(ref('Media'))] }), volume: num({ minimum: 0, maximum: 1 }), group: d('A heading it is listed under (v0.59.0).', ref('Text')), prompt: ref('Text'),
@@ -115,7 +117,7 @@ const schema = {
     Tour: obj({ id: ref('Id'), name: ref('Text'), desc: ref('Text'), icon: str(), group: d('A heading it is listed under (v0.59.0).', ref('Text')), music: { oneOf: [ref('Media'), arr(ref('Media'))] }, volume: num({ minimum: 0, maximum: 1 }), quiz: d('A quiz of this pack offered at the last stop (v0.59.0).', ref('Id')), stops: arr(ref('Stop'), { minItems: 1, maxItems: 200 }) }, ['id', 'name', 'stops']),
     AreaShape: obj({ countries: arr(ref('Country')), geojson: { oneOf: [str(), { type: 'object' }] }, circle: obj({ at: ref('LonLat'), km: num({ minimum: 1 }) }, ['at', 'km']), poly: arr(ref('LonLat'), { minItems: 3 }) }),
     Area: area,
-    Story: obj({ id: ref('Id'), name: ref('Text'), summary: ref('Text'), icon: str(), group: d('A heading it is listed under (v0.59.0).', ref('Text')), start: ref('Date'), end: ref('Date'),
+    Story: obj({ id: ref('Id'), name: ref('Text'), summary: ref('Text'), icon: str(), group: d('A heading it is listed under (v0.59.0).', ref('Text')), trail: d('Keep the moves of earlier steps on the map, a journey’s route so far (v0.100.0).', { type: 'boolean' }), start: ref('Date'), end: ref('Date'),
       sides: arr(obj({ id: ref('Id'), name: ref('Text'), color: ref('Color') }, ['id', 'name', 'color'])), at: ref('LonLat'), zoom: num(), world: ref('World'),
       steps: arr(obj({
         date: ref('Date'), title: ref('Text'), text: ref('Text'), details: ref('Text'), at: ref('LonLat'), zoom: num(), place: ref('Id'), world: ref('World'),

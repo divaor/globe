@@ -1,0 +1,731 @@
+[
+ {
+  "quiz": "meter",
+  "level": 1,
+  "type": "choice",
+  "q": "An iamb is…",
+  "answer": "Unstressed + stressed (da-DUM)",
+  "wrong": [
+   "Stressed + unstressed (DUM-da)",
+   "Two unstressed + stressed (da-da-DUM)",
+   "Stressed + two unstressed (DUM-da-da)"
+  ],
+  "term": "iamb"
+ },
+ {
+  "quiz": "meter",
+  "level": 1,
+  "type": "choice",
+  "q": "A trochee is…",
+  "answer": "Stressed + unstressed (DUM-da)",
+  "wrong": [
+   "Unstressed + stressed (da-DUM)",
+   "Two unstressed + stressed (da-da-DUM)",
+   "Stressed + two unstressed (DUM-da-da)"
+  ],
+  "term": "trochee"
+ },
+ {
+  "quiz": "meter",
+  "level": 1,
+  "type": "choice",
+  "q": "An anapest is…",
+  "answer": "Two unstressed + stressed (da-da-DUM)",
+  "wrong": [
+   "Unstressed + stressed (da-DUM)",
+   "Stressed + unstressed (DUM-da)",
+   "Stressed + two unstressed (DUM-da-da)"
+  ],
+  "term": "anapest"
+ },
+ {
+  "quiz": "meter",
+  "level": 1,
+  "type": "choice",
+  "q": "A dactyl is…",
+  "answer": "Stressed + two unstressed (DUM-da-da)",
+  "wrong": [
+   "Unstressed + stressed (da-DUM)",
+   "Stressed + unstressed (DUM-da)",
+   "Two unstressed + stressed (da-da-DUM)"
+  ],
+  "term": "dactyl"
+ },
+ {
+  "quiz": "meter",
+  "level": 1,
+  "type": "choice",
+  "q": "A spondee is…",
+  "answer": "Two stresses (DUM-DUM)",
+  "wrong": [
+   "Unstressed + stressed (da-DUM)",
+   "Stressed + unstressed (DUM-da)",
+   "Two unstressed + stressed (da-da-DUM)"
+  ],
+  "term": "spondee"
+ },
+ {
+  "quiz": "meter",
+  "level": 1,
+  "type": "choice",
+  "q": "How many syllables are in a regular line of iambic pentameter?",
+  "answer": "10",
+  "wrong": [
+   "8",
+   "12",
+   "14"
+  ],
+  "note": "Five iambs.",
+  "term": "iambic-pentameter"
+ },
+ {
+  "quiz": "meter",
+  "level": 1,
+  "type": "choice",
+  "q": "“Shall I compare thee to a summer's day?” is written in…",
+  "answer": "Iambic pentameter",
+  "wrong": [
+   "Trochaic tetrameter",
+   "Dactylic hexameter",
+   "Anapestic tetrameter"
+  ],
+  "note": "Sonnet 18.",
+  "term": "iambic-pentameter"
+ },
+ {
+  "quiz": "meter",
+  "level": 2,
+  "type": "choice",
+  "q": "“Tyger Tyger, burning bright, / In the forests of the night” is in…",
+  "answer": "Trochaic tetrameter, with the last syllable dropped",
+  "wrong": [
+   "Iambic pentameter",
+   "Dactylic hexameter",
+   "Anapestic trimeter"
+  ],
+  "note": "Seven syllables: DUM-da DUM-da DUM-da DUM.",
+  "term": "trochee"
+ },
+ {
+  "quiz": "meter",
+  "level": 2,
+  "type": "choice",
+  "q": "“The Assyrian came down like the wolf on the fold” (Byron) gallops in…",
+  "answer": "Anapestic tetrameter",
+  "wrong": [
+   "Iambic pentameter",
+   "Trochaic tetrameter",
+   "Dactylic hexameter"
+  ],
+  "note": "da-da-DUM ×4.",
+  "term": "anapest"
+ },
+ {
+  "quiz": "meter",
+  "level": 2,
+  "type": "choice",
+  "q": "“Once upon a midnight dreary, while I pondered, weak and weary” (Poe) is in…",
+  "answer": "Trochaic octameter",
+  "wrong": [
+   "Iambic pentameter",
+   "Anapestic tetrameter",
+   "Dactylic hexameter"
+  ],
+  "note": "Eight trochees.",
+  "term": "trochee"
+ },
+ {
+  "quiz": "meter",
+  "level": 1,
+  "type": "choice",
+  "q": "The Iliad, the Odyssey and the Aeneid are composed in…",
+  "answer": "Dactylic hexameter",
+  "wrong": [
+   "Iambic pentameter",
+   "Alexandrines",
+   "Hendecasyllables"
+  ],
+  "term": "dactylic-hexameter"
+ },
+ {
+  "quiz": "meter",
+  "level": 2,
+  "type": "choice",
+  "q": "What is the meter of Virgil's “Arma virumque cano, Troiae qui primus ab oris”?",
+  "answer": "Dactylic hexameter",
+  "wrong": [
+   "Iambic trimeter",
+   "Elegiac couplet",
+   "Sapphic stanza"
+  ],
+  "term": "dactylic-hexameter"
+ },
+ {
+  "quiz": "meter",
+  "level": 2,
+  "type": "choice",
+  "q": "A line of dactylic hexameter followed by a 'pentameter', the meter of Ovid's love poems, is the…",
+  "answer": "Elegiac couplet",
+  "wrong": [
+   "Heroic couplet",
+   "Alexandrine",
+   "Fourteener"
+  ],
+  "term": "elegiac-couplet"
+ },
+ {
+  "quiz": "meter",
+  "level": 1,
+  "type": "choice",
+  "q": "How many syllables does the classical French alexandrine have?",
+  "answer": "12",
+  "wrong": [
+   "10",
+   "11",
+   "14"
+  ],
+  "term": "alexandrine"
+ },
+ {
+  "quiz": "meter",
+  "level": 2,
+  "type": "choice",
+  "q": "Racine and Corneille wrote their tragedies in…",
+  "answer": "Rhyming alexandrine couplets",
+  "wrong": [
+   "Blank verse",
+   "Hendecasyllables",
+   "Free verse"
+  ],
+  "term": "alexandrine"
+ },
+ {
+  "quiz": "meter",
+  "level": 2,
+  "type": "choice",
+  "q": "In the French alexandrine, the central caesura normally falls after syllable…",
+  "answer": "6",
+  "wrong": [
+   "4",
+   "8",
+   "5"
+  ],
+  "note": "It splits the line into two hemistichs.",
+  "term": "alexandrine"
+ },
+ {
+  "quiz": "meter",
+  "level": 1,
+  "type": "choice",
+  "q": "How many syllables does the Italian hendecasyllable have?",
+  "answer": "11",
+  "wrong": [
+   "10",
+   "12",
+   "8"
+  ],
+  "term": "hendecasyllable"
+ },
+ {
+  "quiz": "meter",
+  "level": 1,
+  "type": "choice",
+  "q": "Unrhymed iambic pentameter is called…",
+  "answer": "Blank verse",
+  "wrong": [
+   "Free verse",
+   "Heroic couplets",
+   "Alexandrines"
+  ],
+  "term": "blank-verse"
+ },
+ {
+  "quiz": "meter",
+  "level": 1,
+  "type": "choice",
+  "q": "Rhymed couplets of iambic pentameter are…",
+  "answer": "Heroic couplets",
+  "wrong": [
+   "Blank verse",
+   "Ballad stanzas",
+   "Terza rima"
+  ],
+  "term": "heroic-couplet"
+ },
+ {
+  "quiz": "meter",
+  "level": 1,
+  "type": "choice",
+  "q": "Paradise Lost is written in…",
+  "answer": "Blank verse",
+  "wrong": [
+   "Heroic couplets",
+   "Spenserian stanzas",
+   "Terza rima"
+  ],
+  "term": "blank-verse"
+ },
+ {
+  "quiz": "meter",
+  "level": 1,
+  "type": "choice",
+  "q": "Who made the heroic couplet the dominant English meter of the 18th century?",
+  "answer": "Alexander Pope",
+  "wrong": [
+   "John Milton",
+   "William Blake",
+   "Walt Whitman"
+  ],
+  "term": "heroic-couplet"
+ },
+ {
+  "quiz": "meter",
+  "level": 1,
+  "type": "choice",
+  "q": "Whitman's Leaves of Grass is a landmark of…",
+  "answer": "Free verse",
+  "wrong": [
+   "Blank verse",
+   "Sprung rhythm",
+   "Alexandrines"
+  ],
+  "term": "free-verse"
+ },
+ {
+  "quiz": "meter",
+  "level": 2,
+  "type": "choice",
+  "q": "The ballad stanza alternates lines of…",
+  "answer": "Four and three stresses, rhyming abcb",
+  "wrong": [
+   "Five stresses, rhyming abab",
+   "Six stresses, rhyming aabb",
+   "Three and two stresses, rhyming aaaa"
+  ],
+  "term": "ballad-stanza"
+ },
+ {
+  "quiz": "meter",
+  "level": 2,
+  "type": "choice",
+  "q": "Most of Emily Dickinson's poems use the hymn meter called…",
+  "answer": "Common meter (8 and 6 syllables alternating)",
+  "wrong": [
+   "Iambic pentameter",
+   "Dactylic hexameter",
+   "The alexandrine"
+  ],
+  "term": "ballad-stanza"
+ },
+ {
+  "quiz": "meter",
+  "level": 1,
+  "type": "choice",
+  "q": "A line of four feet is a…",
+  "answer": "Tetrameter",
+  "wrong": [
+   "Trimeter",
+   "Pentameter",
+   "Hexameter"
+  ],
+  "term": "tetrameter"
+ },
+ {
+  "quiz": "meter",
+  "level": 1,
+  "type": "order",
+  "q": "Order these lines from fewest to most feet.",
+  "things": [
+   {
+    "text": "Dimeter",
+    "value": 2
+   },
+   {
+    "text": "Trimeter",
+    "value": 3
+   },
+   {
+    "text": "Tetrameter",
+    "value": 4
+   },
+   {
+    "text": "Pentameter",
+    "value": 5
+   }
+  ],
+  "term": "meter"
+ },
+ {
+  "quiz": "meter",
+  "level": 2,
+  "type": "order",
+  "q": "Order these lines from fewest to most syllables.",
+  "things": [
+   {
+    "text": "English octosyllable",
+    "value": 8
+   },
+   {
+    "text": "Iambic pentameter",
+    "value": 10
+   },
+   {
+    "text": "French alexandrine",
+    "value": 12
+   },
+   {
+    "text": "Fourteener",
+    "value": 14
+   }
+  ],
+  "term": "meter"
+ },
+ {
+  "quiz": "meter",
+  "level": 2,
+  "type": "choice",
+  "q": "Hamlet's “To be, or not to be, that is the question” ends on an extra unstressed eleventh syllable, a…",
+  "answer": "Feminine ending",
+  "wrong": [
+   "Catalexis",
+   "Caesura",
+   "Spondee"
+  ],
+  "term": "feminine-ending"
+ },
+ {
+  "quiz": "meter",
+  "level": 3,
+  "type": "choice",
+  "q": "Dropping the final unstressed syllable of a line, as in “Tyger Tyger, burning bright”, is…",
+  "answer": "Catalexis",
+  "wrong": [
+   "Feminine ending",
+   "Enjambment",
+   "Elision"
+  ],
+  "term": "catalexis"
+ },
+ {
+  "quiz": "meter",
+  "level": 2,
+  "type": "choice",
+  "q": "Greek and Latin meter is based on…",
+  "answer": "Syllable length (long and short)",
+  "wrong": [
+   "Stress",
+   "Tone",
+   "Rhyme"
+  ],
+  "term": "quantitative-verse"
+ },
+ {
+  "quiz": "meter",
+  "level": 2,
+  "type": "choice",
+  "q": "Most traditional English verse counts…",
+  "answer": "Both stresses and syllables",
+  "wrong": [
+   "Only long and short syllables",
+   "Only tones",
+   "Only rhymes"
+  ],
+  "note": "Accentual-syllabic verse.",
+  "term": "meter"
+ },
+ {
+  "quiz": "meter",
+  "level": 2,
+  "type": "choice",
+  "q": "The line of Beowulf has…",
+  "answer": "Four main stresses, two halves linked by alliteration",
+  "wrong": [
+   "Ten syllables in iambs",
+   "Twelve syllables with a central rhyme",
+   "Six dactyls"
+  ],
+  "term": "accentual-verse"
+ },
+ {
+  "quiz": "meter",
+  "level": 3,
+  "type": "choice",
+  "q": "Gerard Manley Hopkins called his meter, which counts only stresses, …",
+  "answer": "Sprung rhythm",
+  "wrong": [
+   "Blank verse",
+   "Free verse",
+   "Syllabics"
+  ],
+  "term": "sprung-rhythm"
+ },
+ {
+  "quiz": "meter",
+  "level": 2,
+  "type": "choice",
+  "q": "A haiku counts…",
+  "answer": "Sound units: 5-7-5",
+  "wrong": [
+   "Stresses: 3-4-3",
+   "Long syllables: 4-6-4",
+   "Rhymes: aba"
+  ],
+  "term": "syllabic-verse"
+ },
+ {
+  "quiz": "meter",
+  "level": 3,
+  "type": "choice",
+  "q": "Classical Chinese regulated verse is patterned by…",
+  "answer": "Level and oblique tones",
+  "wrong": [
+   "Stressed and unstressed syllables",
+   "Long and short syllables",
+   "Alliteration"
+  ],
+  "term": "ping-ze"
+ },
+ {
+  "quiz": "meter",
+  "level": 3,
+  "type": "choice",
+  "q": "Classical Arabic meter ('arud) was codified in the 8th century by…",
+  "answer": "al-Khalil ibn Ahmad",
+  "wrong": [
+   "al-Mutanabbi",
+   "Ibn Khaldun",
+   "al-Jahiz"
+  ],
+  "term": "arud"
+ },
+ {
+  "quiz": "meter",
+  "level": 3,
+  "type": "choice",
+  "q": "How many syllables are in each quarter (pada) of the Sanskrit shloka?",
+  "answer": "8",
+  "wrong": [
+   "5",
+   "7",
+   "11"
+  ],
+  "note": "Four quarters of eight: 32 syllables.",
+  "term": "shloka"
+ },
+ {
+  "quiz": "meter",
+  "level": 2,
+  "type": "choice",
+  "q": "How many syllables are in a fourteener?",
+  "answer": "14",
+  "wrong": [
+   "12",
+   "10",
+   "16"
+  ],
+  "note": "Seven iambic feet.",
+  "term": "fourteener"
+ },
+ {
+  "quiz": "meter",
+  "level": 1,
+  "type": "choice",
+  "q": "Marking the stresses and feet of a line is called…",
+  "answer": "Scansion",
+  "wrong": [
+   "Enjambment",
+   "Elision",
+   "Caesura"
+  ],
+  "term": "scansion"
+ },
+ {
+  "quiz": "meter",
+  "level": 3,
+  "type": "choice",
+  "q": "The Sapphic stanza ends with a short line (a dactyl and a spondee or trochee) called the…",
+  "answer": "Adonic",
+  "wrong": [
+   "Envoi",
+   "Volta",
+   "Refrain"
+  ],
+  "term": "sapphic-stanza"
+ },
+ {
+  "quiz": "meter",
+  "level": 2,
+  "type": "choice",
+  "q": "Tennyson's “Break, break, break, / On thy cold gray stones, O Sea!” opens with stress after stress. A foot of two stresses is a…",
+  "answer": "Spondee",
+  "wrong": [
+   "Iamb",
+   "Anapest",
+   "Dactyl"
+  ],
+  "term": "spondee"
+ },
+ {
+  "quiz": "meter",
+  "level": 2,
+  "type": "truefalse",
+  "q": "Garcilaso de la Vega and Juan Boscán brought the Italian hendecasyllable into Spanish poetry.",
+  "answer": true,
+  "term": "hendecasyllable"
+ },
+ {
+  "quiz": "meter",
+  "level": 2,
+  "type": "choice",
+  "q": "Each stanza of Pushkin's Eugene Onegin has 14 lines of…",
+  "answer": "Iambic tetrameter",
+  "wrong": [
+   "Iambic pentameter",
+   "Dactylic hexameter",
+   "Alexandrines"
+  ],
+  "term": "onegin-stanza"
+ },
+ {
+  "quiz": "meter",
+  "level": 2,
+  "type": "choice",
+  "q": "Which stanza rhymes ababbcbcc and ends with an alexandrine?",
+  "answer": "Spenserian stanza",
+  "wrong": [
+   "Ottava rima",
+   "Rhyme royal",
+   "Terza rima"
+  ],
+  "term": "spenserian-stanza"
+ },
+ {
+  "quiz": "meter",
+  "level": 2,
+  "type": "choice",
+  "q": "Which stanza rhymes abababcc?",
+  "answer": "Ottava rima",
+  "wrong": [
+   "Rhyme royal",
+   "Spenserian stanza",
+   "Ballad stanza"
+  ],
+  "term": "ottava-rima"
+ },
+ {
+  "quiz": "meter",
+  "level": 2,
+  "type": "choice",
+  "q": "Which stanza rhymes ababbcc?",
+  "answer": "Rhyme royal",
+  "wrong": [
+   "Ottava rima",
+   "Spenserian stanza",
+   "Terza rima"
+  ],
+  "term": "rhyme-royal"
+ },
+ {
+  "quiz": "meter",
+  "level": 1,
+  "type": "choice",
+  "q": "Which form rhymes aba bcb cdc…?",
+  "answer": "Terza rima",
+  "wrong": [
+   "Ottava rima",
+   "Rhyme royal",
+   "Heroic couplets"
+  ],
+  "term": "terza-rima"
+ },
+ {
+  "quiz": "meter",
+  "level": 1,
+  "type": "choice",
+  "q": "abab cdcd efef gg is the rhyme scheme of the…",
+  "answer": "Shakespearean sonnet",
+  "wrong": [
+   "Petrarchan sonnet",
+   "Spenserian sonnet",
+   "Villanelle"
+  ],
+  "term": "shakespearean-sonnet"
+ },
+ {
+  "quiz": "meter",
+  "level": 2,
+  "type": "choice",
+  "q": "abbaabba followed by cdecde (or cdcdcd) is the…",
+  "answer": "Petrarchan sonnet",
+  "wrong": [
+   "Shakespearean sonnet",
+   "Spenserian sonnet",
+   "Rubai"
+  ],
+  "term": "petrarchan-sonnet"
+ },
+ {
+  "quiz": "meter",
+  "level": 2,
+  "type": "choice",
+  "q": "abab bcbc cdcd ee is the…",
+  "answer": "Spenserian sonnet",
+  "wrong": [
+   "Shakespearean sonnet",
+   "Petrarchan sonnet",
+   "Onegin stanza"
+  ],
+  "term": "spenserian-sonnet"
+ },
+ {
+  "quiz": "meter",
+  "level": 1,
+  "type": "choice",
+  "q": "A quatrain rhyming aaba is the Persian…",
+  "answer": "Rubai",
+  "wrong": [
+   "Ghazal",
+   "Qasida",
+   "Masnavi"
+  ],
+  "term": "rubai"
+ },
+ {
+  "quiz": "meter",
+  "level": 1,
+  "type": "choice",
+  "q": "A five-line comic poem rhyming aabba is a…",
+  "answer": "Limerick",
+  "wrong": [
+   "Tanka",
+   "Cinquain",
+   "Rondeau"
+  ],
+  "term": "limerick"
+ },
+ {
+  "quiz": "meter",
+  "level": 2,
+  "type": "truefalse",
+  "q": "In the alexandrine, the two halves of the line are called hemistichs.",
+  "answer": true,
+  "term": "alexandrine"
+ },
+ {
+  "quiz": "meter",
+  "level": 1,
+  "type": "truefalse",
+  "q": "Free verse has no regular meter.",
+  "answer": true,
+  "term": "free-verse"
+ },
+ {
+  "quiz": "meter",
+  "level": 2,
+  "type": "truefalse",
+  "q": "Blank verse rhymes in couplets.",
+  "answer": false,
+  "note": "Blank verse is unrhymed.",
+  "term": "blank-verse"
+ }
+]

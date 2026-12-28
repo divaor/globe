@@ -10,6 +10,7 @@ import { FLOOR_H, GRANITE, GROUND_H, GUESS, LIKE, MARBLE, RECORDED, TRAVERTINE, 
 import { LEVEL } from './rooms.mjs';
 import { hull, open, shut } from './plots.mjs';
 import { MOSAICS, arches, figures, meander, picture, plain } from './mosaics.mjs';
+import { DIANA_DARK, DIANA_ROWS, drawUpstairs } from './upstairs.mjs';
 
 const T = 'then';
 export const ccw = (r) => (ringArea(shut(r)) > 0 ? open(r) : open(r).toReversed());
@@ -24,11 +25,11 @@ const unit = (a, b) => { const L = Math.hypot(b[0] - a[0], b[1] - a[1]); return 
 
 // ================================================================== where they stand
 const TOWN_U = [0.8615, 0.5078];
-const BAR = frame([8.38 + 0.5319 * 17, 61.51 - 0.8468 * 17], [0.8468, 0.5319]), DIANA = frame([31.86, 79.25], [0.8661, 0.4998]), EPAG = frame([-110.25, 32.05], [0.8647, 0.5023]), MITH = frame([182.78, 181.93], [0.8657, 0.5006]), BATHS = frame([97.5, -20.5], TOWN_U);
+const BAR = frame([8.38 + 0.5319 * 17, 61.51 - 0.8468 * 17], [0.8468, 0.5319]), DIANA = frame([31.86, 79.25], [0.8661, 0.4998]), EPAG = frame([-110.25, 32.05], [0.8647, 0.5023]), MITH = frame([182.78, 181.93], [0.8657, 0.5006]), BATHS = frame([97.5, -20.5], TOWN_U), VOLTE = frame([-220.29, -229.43], [0.9055, -0.4244].map((v) => v / Math.hypot(0.9055, 0.4244)));
 /** The theatre: the middle of its orchestra; x along the stage to the east, y towards the river. */
 const TH = [254.5, 205], th = frame(TH, TOWN_U), OUT = 40.2, BAYS = 23;
 export const GROUND = {
-  bar: BAR.box(0, 0, 15, 14.4), diana: DIANA.box(0, 0, 29.6, 20), mithras: MITH.box(0, 0, 5.31, 11.81),
+  bar: BAR.box(0, 0, 15, 14.4), diana: DIANA.box(0, 0, 29.6, 20), mithras: MITH.box(0, 0, 5.31, 11.81), volte: VOLTE.box(0, 0, 11.47, 19.02),
   fountainE: [[285.66, 178.9], [290.66, 186.25], [291.92, 185.41], [286.92, 178.05]], fountainW: [[247.03, 153.06], [240.79, 149.27], [239.79, 151.92], [240.23, 154.23], [241.34, 155.61], [242.73, 155.61], [244.59, 155.04]],
   lavatory: [[52, -36], [62, -30], [66, -37], [56, -43]],
 };
@@ -42,6 +43,8 @@ export const OPEN = [
   [[352.6, 322.2], [356.8, 324.6], [341.6, 349.8], [337.4, 347.4]],
   // The sacred ground before the Temple of Hercules, which lies at its west end, and a way to it from the street.
   [[-158.4, -35.3], [-161.9, -22.1], [-154.8, -19.5], [-147.5, -30], [-150.5, -36], [-152.5, -51.5], [-156.5, -51.5]],
+  // Round the House of the Painted Vaults, which stood alone: paved with basalt up to its walls.
+  VOLTE.box(-6.3, -3.4, 13.2, 23.6),
   // Where a street ends at the so-called Imperial Palace: a small square before its shops.
   [[-523, -10], [-521.72, -13.8], [-520.6, -17.1], [-514.6, -15], [-516.9, -7.9]],
 ];
@@ -87,11 +90,11 @@ export function drawPlaces(M, B, R, X) {
   const FLOOR = { mat: 'floor', e: [90, 2, LIKE, 0] }, SLABS = { mat: 'slabs', e: [60, 2, LIKE, 0] }, MARBLES = { mat: 'marble', e: [40, 2, RECORDED, 0] }, CHECK = { mat: 'mosaic', e: [230, 2, LIKE, 0] }, TESS = { mat: 'mosaic', e: [20, 2, RECORDED, 0] };
   const boards = (sure = GUESS) => ({ kind: 'flat', mat: 'wood', e: [90, 2, sure, 0] });
   /** A basin of masonry faced with marble: its rim, the water in it. */
-  function basin(c, w, d, h, ang, sure = RECORDED, full = 0.12, mat = 'marble') {
+  function basin(c, w, d, h, ang, sure = RECORDED, full = 0.12, mat = 'marble', z = 0) {
     const u = [Math.cos(ang), Math.sin(ang)], v = [-u[1], u[0]], P = (x, y) => [c[0] + u[0] * x + v[0] * y, c[1] + u[1] * x + v[1] * y], t = 0.16, e = [seedAt(c), 0, sure, 0];
     I.at(...c);
-    for (const [x, y, a, b] of [[0, -d / 2 + t / 2, w, t], [0, d / 2 - t / 2, w, t], [-w / 2 + t / 2, 0, t, d - 2 * t], [w / 2 - t / 2, 0, t, d - 2 * t]]) box(I, mat, T, P(x, y), 0, a, b, h, ang, e, 'all');
-    quad(I, 'water', T, [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([x, y]) => [...P((x * (w - 2 * t)) / 2, (y * (d - 2 * t)) / 2), h - full]), [0, 0, 1], [[0, 0], [1, 0], [1, 1], [0, 1]], [e[0], 2, sure, 0]);
+    for (const [x, y, a, b] of [[0, -d / 2 + t / 2, w, t], [0, d / 2 - t / 2, w, t], [-w / 2 + t / 2, 0, t, d - 2 * t], [w / 2 - t / 2, 0, t, d - 2 * t]]) box(I, mat, T, P(x, y), z, a, b, h, ang, e, 'all');
+    quad(I, 'water', T, [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([x, y]) => [...P((x * (w - 2 * t)) / 2, (y * (d - 2 * t)) / 2), z + h - full]), [0, 0, 1], [[0, 0], [1, 0], [1, 1], [0, 1]], [e[0], 2, sure, 0]);
   }
   const icol = (p, h0, h, r, stone = MARBLE, sure = LIKE, seg = 10) => { I.at(...p); IB.column(p, h0, h, r, [90, 0, sure, stone], seg); };
   /** Goods in a store room: jars in rows, sacks in heaps, or bales, against the wall across from its door. */
@@ -106,8 +109,8 @@ export function drawPlaces(M, B, R, X) {
     }
   }
   /** A bench of masonry; a table with a stool or two. */
-  const bench = (c, w, d, ang, mat = 'stone', h = 0.45, sure = LIKE) => { I.at(...c); box(I, mat, T, c, 0, w, d, h, ang, [seedAt(c), 0, sure, 0], 'top'); };
-  function table(c, ang, seats = 2) { const u = [Math.cos(ang), Math.sin(ang)], P = (x, y) => [c[0] + u[0] * x - u[1] * y, c[1] + u[1] * x + u[0] * y]; I.at(...c); block('wood', c, 1.1, 0.65, 0.7, 0.06, ang, seedAt(c)); for (const [x, y] of [[-0.45, -0.24], [0.45, -0.24], [0.45, 0.24], [-0.45, 0.24]]) block('wood', P(x, y), 0.07, 0.07, 0, 0.7, ang, 60); for (let k = 0; k < seats; k++) { const p = P(k % 2 ? 0.2 : -0.2, k % 2 ? 0.62 : -0.62); block('wood', p, 0.36, 0.36, 0.38, 0.05, ang, 70); for (const [x, y] of [[-0.13, -0.13], [0.13, -0.13], [0.13, 0.13], [-0.13, 0.13]]) block('wood', [p[0] + u[0] * x - u[1] * y, p[1] + u[1] * x + u[0] * y], 0.05, 0.05, 0, 0.38, ang, 70); } put('pot', P(0.25, 0.08), 0.76, seedAt(c, 3), GUESS, 0.8); }
+  const bench = (c, w, d, ang, mat = 'stone', h = 0.45, sure = LIKE, z = 0) => { I.at(...c); box(I, mat, T, c, z, w, d, h, ang, [seedAt(c), 0, sure, 0], 'top'); };
+  function table(c, ang, seats = 2, z = 0) { const u = [Math.cos(ang), Math.sin(ang)], P = (x, y) => [c[0] + u[0] * x - u[1] * y, c[1] + u[1] * x + u[0] * y]; I.at(...c); block('wood', c, 1.1, 0.65, z + 0.7, 0.06, ang, seedAt(c)); for (const [x, y] of [[-0.45, -0.24], [0.45, -0.24], [0.45, 0.24], [-0.45, 0.24]]) block('wood', P(x, y), 0.07, 0.07, z, 0.7, ang, 60); for (let k = 0; k < seats; k++) { const p = P(k % 2 ? 0.2 : -0.2, k % 2 ? 0.62 : -0.62); block('wood', p, 0.36, 0.36, z + 0.38, 0.05, ang, 70); for (const [x, y] of [[-0.13, -0.13], [0.13, -0.13], [0.13, 0.13], [-0.13, 0.13]]) block('wood', [p[0] + u[0] * x - u[1] * y, p[1] + u[1] * x + u[0] * y], 0.05, 0.05, z, 0.38, ang, 70); } put('pot', P(0.25, 0.08), z + 0.76, seedAt(c, 3), GUESS, 0.8); }
   /** A wall round a yard: both its sides and its top. */
   function yardWall(a, b, h, e, t = 0.4, mat = 'brick') { const F = side(a, b); M.at(...F.P(F.L / 2)); flat(F, mat, 0, F.L, 0, h, e); level(F, mat, 0, F.L, -t, 0, h, [e[0], 2, e[2], e[3]]); const G = side(F.P(F.L, -t), F.P(0, -t)); flat(G, mat, 0, G.L, 0, h, e); }
 
@@ -147,21 +150,20 @@ export function drawPlaces(M, B, R, X) {
 
   // ================================================================== the House of Diana
   {
-    // Shops on its two streets, the way in between them, a court with a fountain, a vaulted walk behind three arches, painted rooms.
+    // Shops on its two streets, the way in between them, at the south-east corner the stairs (upstairs.mjs), a court with a fountain, a vaulted walk behind three arches, painted rooms.
     // The order is the excavators'; the sizes fit its two streets and the blocks round it.
     const P = DIANA, W = 29.6, D = 20, seed = 66, tone = 118, n = 4, eave = GROUND_H + 3 * FLOOR_H + 0.3, host = 'diana', C = P.box(10.6, 7, 19.4, 13.6), look = { n, mat: 'brick', tone, seed, sure: LIKE, base: RECORDED, eave };
     const S = side(P(0, 0), P(W, 0)), Wf = side(P(0, D), P(0, 0)), E = side(P(W, 0), P(W, D)), N = side(P(W, D), P(0, D));
     const doors = [door(P(15.1, 6.7), P.v, 2, 3), ...[12.4, 15, 17.6].map((x) => door(P(x, 13.9), P.v, 2, 3.5, { arch: true })), door(P(19.7, 9), P.u, 1.3, 2.4), door(P(24.65, 10.6), P.u, 1.1, 2.3), door(P(19.7, 15.7), P.u, 1, 2.2)];
-    const open3 = (s0, s1) => ({ s0, s1, h0: 0, h1: 3.05, r: 0.6, fill: 'room' }), south = [[0.6, 4.8], [5.3, 9.5], [10, 13.6], [18.6, 22.8], [23.3, 29]], west = [[D - 11.2, D - 7], [D - 15.9, D - 11.7], [0.6, D - 16.4]], mid = ([a, b]) => [(a + b) / 2 - Math.min(1.7, (b - a) / 2 - 0.3), (a + b) / 2 + Math.min(1.7, (b - a) / 2 - 0.3)];
+    const open3 = (s0, s1) => ({ s0, s1, h0: 0, h1: 3.05, r: 0.6, fill: 'room' }), south = [[0.6, 4.8], [5.3, 9.5], [10, 13.6], [16.6, 20.9], [21.4, 25.6]], west = [[D - 11.2, D - 7], [D - 15.9, D - 11.7], [0.6, D - 16.4]], mid = ([a, b]) => [(a + b) / 2 - Math.min(1.7, (b - a) / 2 - 0.3), (a + b) / 2 + Math.min(1.7, (b - a) / 2 - 0.3)];
     M.at(...P(W / 2, 3));
-    front(S, { ...look, kind: 'main', only: [...south.map((x) => open3(...mid(x))), { s0: 14.1, s1: 16.1, h0: 0, h1: 3, r: 0.6, fill: 'pass', walk: 1 }, { s0: 16.65, s1: 18.05, h0: 0, h1: 2.7, r: 0.6, fill: 'room' }] });
-    front(Wf, { ...look, kind: 'main', balcony: true, only: west.map((x) => open3(...mid(x))) });
+    front(S, { ...look, kind: 'main', only: [...south.map((x) => open3(...mid(x))), { s0: 14.1, s1: 16.1, h0: 0, h1: 3, r: 0.6, fill: 'pass', walk: 1 }, { s0: 26.2, s1: 27.3, h0: 0, h1: 2.7, r: 0.6, fill: 'room', walk: 1 }], row: DIANA_ROWS.south, win: (f, x) => (f === 1 || x > 26 || (f === 3 && x > 20) ? { fill: 'room', ...(f === 1 && x < 5 ? { lo: 0.2, hi: 1.25 } : {}) } : null) });
+    front(Wf, { ...look, kind: 'main', balcony: true, step: true, row: DIANA_ROWS.west, win: (f, s) => (f === 1 && !DIANA_DARK.includes(s) ? { fill: 'room' } : null), only: west.map((x) => open3(...mid(x))) });
     south.forEach((x, k) => R.shop(S, x[0], x[1], [...mid(x), 3.05], 0.6, 5.6, LIKE, { h: 3.4, host, trade: ['food', 'pots', 'cloth', 'oil', 'craft'][k] }));
     west.forEach((x, k) => R.shop(Wf, x[0], x[1], [...mid(x), 3.05], 0.6, 5.2, LIKE, { h: 3.4, host, trade: ['bar', 'pots', 'oil'][k] }));
-    R.stairway(S, 17.35, 0.6, 5.4, LIKE, 3.4);
     R.passage([P(14.1, 0.6), P(16.1, 0.6), P(16.1, 6.7), P(14.1, 6.7)], 3, LIKE, { kind: 'way', host, seed: WHITE });
     for (const F of [E, N]) flat(F, 'brick', 0, F.L, 0, eave, [seed, 0, LIKE, tone]);
-    C.forEach((a, i) => { const F = side(C[(i + 1) % 4], a); front(F, { ...look, kind: 'court', only: holes(F, doors) }); for (const o of holes(F, doors)) if (o.arch) archHead(F, 'brick', o.s0, o.s1, o.h1 - (o.s1 - o.s0) / 2, [seed, 0, LIKE, tone], 0.01, 0.3); });
+    C.forEach((a, i) => { const F = side(C[(i + 1) % 4], a); front(F, { ...look, kind: 'court', only: holes(F, doors), win: (f) => (f === 1 && i < 3 ? { fill: 'room' } : null) }); for (const o of holes(F, doors)) if (o.arch) archHead(F, 'brick', o.s0, o.s1, o.h1 - (o.s1 - o.s0) / 2, [seed, 0, LIKE, tone], 0.01, 0.3); });
     fan(C, 0.04, 'sidewalk', [seed, 2, RECORDED, 0]);
     roof(P.box(0, 0, W, D), { eave, slope: 0.32, court: C, most: 99, e: [seed, 2, LIKE, 0], gable: 'brick', tone });
     chamber(P.box(10.6, 14.2, 19.4, 17.2), { h: 3.6, wall: paint(WHITE, RECORDED), floor: FLOOR, ceil: { kind: 'barrel', rise: 0.9 }, doors, kind: 'diana-walk', host });
@@ -180,6 +182,9 @@ export function drawPlaces(M, B, R, X) {
     const seats = (a, b, inn) => { const F = side(a, b), t = inn; for (let s = 0.45, k = 0; s < F.L - 0.3; s += 0.62, k++) { const c = F.P(s, t * 0.28), z = 0.462; I.at(...c); lathe(I, 'dark', T, c, z, [[0.105, 0], [0.001, 0.001]], 10, [0, 2, RECORDED, 0]); quad(I, 'dark', T, [[...F.P(s - 0.05, t * 0.561), 0.12], [...F.P(s + 0.05, t * 0.561), 0.12], [...F.P(s + 0.05, t * 0.561), 0.45], [...F.P(s - 0.05, t * 0.561), 0.45]], [F.n[0] * t, F.n[1] * t, 0], [[0, 0], [1, 0], [1, 1], [0, 1]], [0, 0, RECORDED, 0]); void k; } const c = F.P(F.L / 2, t * 0.28); I.at(...c); box(I, 'marble', T, c, 0, F.L, 0.56, 0.46, F.ang, [70, 0, RECORDED, 0], 'top'); I.at(...c); quad(I, 'water', T, [[...F.P(0, t * 0.78), LEVEL + 0.011], [...F.P(F.L, t * 0.78), LEVEL + 0.011], [...F.P(F.L, t * 0.92), LEVEL + 0.011], [...F.P(0, t * 0.92), LEVEL + 0.011]], [0, 0, 1], [[0, 0], [1, 0], [1, 1], [0, 1]], [20, 2, RECORDED, 0]); };
     if (from !== 'n') seats(P(x0 + 0.6, y1), P(x1 - 0.02, y1), 1); if (from !== 's') seats(P(x1 - 0.02, y0), P(x0 + 0.6, y0), 1); if (from !== 'e') seats(P(x1, y1 - 0.6), P(x1, y0 + 0.6), 1); if (from !== 'w') seats(P(x0, y0 + 0.6), P(x0, y1 - 0.6), 1);
   }
+
+  // What lies over its shops, and the House of the Painted Vaults.
+  drawUpstairs(M, B, R, { door, holes, onWall, laid, table, bench, basin, frame, DIANA, VOLTE });
 
   // ================================================================== the Warehouse of Epagathus and Epaphroditus
   {

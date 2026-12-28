@@ -1,0 +1,1219 @@
+[
+ {
+  "id": "narrator",
+  "term": "Narrator",
+  "kind": "narration",
+  "level": 1,
+  "short": "The voice that tells the story (not the author)",
+  "text": "The narrator is the teller of a story, who may be a character in it or an unseen voice outside it. The narrator is a creation of the author, not the author.",
+  "details": "Narrators can be dramatised (Ishmael, Huck Finn, Nelly Dean) or nearly invisible; reliable or not; inside the story or outside it. Narrative theory (narratology) classifies them by person (first, third), by knowledge (omniscient, limited) and by level (a narrator inside a frame tale). Oral traditions had professional narrators: the Greek rhapsode, the West African griot, the Arab hakawati, the Japanese biwa-playing monks who chanted the Tale of the Heike.",
+  "examples": [
+   {
+    "author": "melville",
+    "title": "Moby-Dick",
+    "quote": {
+     "original": "Call me Ishmael.",
+     "english": "",
+     "translator": ""
+    },
+    "note": "A narrator who introduces himself, perhaps under a chosen name."
+   }
+  ],
+  "related": [
+   "point-of-view",
+   "first-person",
+   "unreliable-narrator",
+   "narratee"
+  ]
+ },
+ {
+  "id": "point-of-view",
+  "term": "Point of view",
+  "aka": [
+   "POV"
+  ],
+  "kind": "narration",
+  "level": 1,
+  "short": "The perspective from which a story is told",
+  "text": "Point of view is the position from which events are narrated: first person ('I'), second person ('you') or third person ('he', 'she', 'they'), with more or less access to characters' minds.",
+  "details": "Choosing a point of view decides what readers know and when, and how far they trust the telling. Henry James made 'the point of view' central to the art of the novel; later theorists split it into who speaks (voice) and who sees (focalization). Many novels mix points of view: Dickens's Bleak House alternates a present-tense third-person narrator with Esther Summerson's first-person account.",
+  "examples": [
+   {
+    "author": "dickens",
+    "title": "Bleak House",
+    "note": "Two narrators alternate: an omniscient present-tense voice and Esther's first-person past-tense story."
+   }
+  ],
+  "related": [
+   "first-person",
+   "second-person",
+   "third-person-limited",
+   "third-person-omniscient",
+   "focalization"
+  ]
+ },
+ {
+  "id": "first-person",
+  "term": "First-person narration",
+  "kind": "narration",
+  "level": 1,
+  "short": "A story told by an 'I' who takes part in it",
+  "text": "In first-person narration a character tells the story as 'I', either as protagonist (Jane Eyre, Huck Finn) or as witness (Nick Carraway in The Great Gatsby, Dr Watson).",
+  "details": "It gives intimacy and a distinct voice, but limits knowledge to what the narrator saw or heard, and invites the question of reliability. Early novels often presented themselves as true memoirs: Defoe's Robinson Crusoe (1719) begins like an autobiography. A narrator who looks back on his younger self (David Copperfield, Proust's Marcel) creates two 'I's, the experiencing and the narrating self.",
+  "examples": [
+   {
+    "author": "defoe",
+    "title": "Robinson Crusoe",
+    "quote": {
+     "original": "I was born in the year 1632, in the city of York, of a good family, though not of that country,",
+     "english": "",
+     "translator": ""
+    },
+    "note": "A fictional memoir, presented as true."
+   },
+   {
+    "author": "twain",
+    "title": "Adventures of Huckleberry Finn",
+    "quote": {
+     "original": "You don't know about me without you have read a book by the name of The Adventures of Tom Sawyer; but that ain't no matter.",
+     "english": "",
+     "translator": ""
+    },
+    "note": "A boy's vernacular voice."
+   }
+  ],
+  "related": [
+   "narrator",
+   "unreliable-narrator",
+   "point-of-view"
+  ]
+ },
+ {
+  "id": "second-person",
+  "term": "Second-person narration",
+  "kind": "narration",
+  "level": 2,
+  "short": "A story told to 'you', who is also the protagonist",
+  "text": "Second-person narration addresses the protagonist as 'you', making the reader the character.",
+  "details": "It is rare and striking. Michel Butor's La Modification (1957) follows 'vous' on a train from Paris to Rome; Calvino's If on a winter's night a traveler (1979) begins by telling 'you' that you are about to read it; Jay McInerney's Bright Lights, Big City (1984) used it for a New York night. Choose-your-own-adventure books and many poems use it too.",
+  "examples": [
+   {
+    "author": "calvino",
+    "title": "If on a winter's night a traveler",
+    "quote": {
+     "original": "Stai per cominciare a leggere il nuovo romanzo Se una notte d'inverno un viaggiatore di Italo Calvino.",
+     "english": "You are about to begin reading Italo Calvino's new novel, If on a winter's night a traveller.",
+     "translator": "pack"
+    },
+    "note": "The reader is the protagonist."
+   }
+  ],
+  "related": [
+   "point-of-view",
+   "metafiction"
+  ]
+ },
+ {
+  "id": "third-person-limited",
+  "term": "Third-person limited",
+  "aka": [
+   "limited omniscience",
+   "close third person"
+  ],
+  "kind": "narration",
+  "level": 1,
+  "short": "'He/she' narration tied to one character's perceptions",
+  "text": "In third-person limited narration the narrator says 'he' or 'she' but follows one character closely, showing only what that character perceives, thinks and knows.",
+  "details": "Henry James called such a character a 'reflector' or 'central consciousness' (Strether in The Ambassadors). It combines the flexibility of the third person with the intimacy of the first, and often slides into free indirect discourse. Joyce's A Portrait of the Artist as a Young Man opens in the third person but in the language of a small child.",
+  "examples": [
+   {
+    "author": "joyce",
+    "title": "A Portrait of the Artist as a Young Man",
+    "quote": {
+     "original": "Once upon a time and a very good time it was there was a moocow coming down along the road and this moocow that was coming down along the road met a nicens little boy named baby tuckoo...",
+     "english": "",
+     "translator": ""
+    },
+    "note": "Third person ('baby tuckoo'), but filtered through a toddler's words."
+   }
+  ],
+  "related": [
+   "free-indirect-discourse",
+   "focalization",
+   "third-person-omniscient"
+  ]
+ },
+ {
+  "id": "third-person-omniscient",
+  "term": "Third-person omniscient",
+  "aka": [
+   "omniscient narrator",
+   "intrusive narrator"
+  ],
+  "kind": "narration",
+  "level": 1,
+  "short": "An all-knowing narrator who can enter any mind",
+  "text": "An omniscient narrator knows everything about the story world: past and future, events in many places, and the thoughts of all the characters.",
+  "details": "It is the classic voice of the 18th- and 19th-century novel: Fielding's Tom Jones, Tolstoy's War and Peace, George Eliot's Middlemarch. Omniscient narrators often comment, generalise and address the reader (an intrusive narrator); Tolstoy's Anna Karenina opens with a sweeping general truth. Modernists, seeking immediacy, largely abandoned it.",
+  "examples": [
+   {
+    "author": "tolstoy",
+    "title": "Anna Karenina",
+    "quote": {
+     "original": "Все счастливые семьи похожи друг на друга, каждая несчастливая семья несчастлива по-своему.",
+     "english": "Happy families are all alike; every unhappy family is unhappy in its own way.",
+     "translator": "Constance Garnett"
+    },
+    "note": "A narrator confident enough to pronounce on all families."
+   }
+  ],
+  "related": [
+   "third-person-limited",
+   "point-of-view"
+  ]
+ },
+ {
+  "id": "unreliable-narrator",
+  "term": "Unreliable narrator",
+  "kind": "narration",
+  "level": 2,
+  "short": "A narrator whose account we cannot fully trust",
+  "text": "An unreliable narrator misleads the reader, through madness, naivety, self-deception, bias or lies, so that we must read past the words to the truth.",
+  "details": "The critic Wayne Booth named it in The Rhetoric of Fiction (1961). Poe's murderers protest their sanity; Huck Finn is naively unreliable; the governess in Henry James's The Turn of the Screw (1898) may or may not see ghosts; Nabokov's Humbert Humbert seduces readers with style. In Agatha Christie's The Murder of Roger Ackroyd (1926) the narrator turns out to be the murderer.",
+  "examples": [
+   {
+    "author": "poe",
+    "title": "The Tell-Tale Heart",
+    "quote": {
+     "original": "True!—nervous—very, very dreadfully nervous I had been and am; but why will you say that I am mad?",
+     "english": "",
+     "translator": ""
+    },
+    "note": "The protest of sanity betrays the madness."
+   }
+  ],
+  "related": [
+   "first-person",
+   "implied-author",
+   "narrator"
+  ]
+ },
+ {
+  "id": "free-indirect-discourse",
+  "term": "Free indirect discourse",
+  "aka": [
+   "free indirect style",
+   "style indirect libre",
+   "erlebte Rede"
+  ],
+  "kind": "narration",
+  "level": 2,
+  "short": "A character's thoughts in the narrator's voice, without quotation marks",
+  "text": "Free indirect discourse blends a character's thoughts and idiom into third-person narration, without 'she thought' or quotation marks, so the narrator and character seem to speak at once.",
+  "details": "Jane Austen was the first English novelist to use it systematically, letting irony play between narrator and heroine. Flaubert made it the central technique of Madame Bovary (1857), where readers could not always tell Emma's romantic clichés from the narrator's voice; the prosecutor at his trial quoted such passages as if they were Flaubert's own views. Woolf, Joyce and Mann developed it further.",
+  "lang": "French: style indirect libre",
+  "examples": [
+   {
+    "author": "austen",
+    "title": "Emma",
+    "quote": {
+     "original": "It was a wretched business indeed!—Such an overthrow of every thing she had been wishing for!",
+     "english": "",
+     "translator": ""
+    },
+    "note": "Emma's dismay after Mr Elton's proposal, voiced inside the narration."
+   },
+   {
+    "author": "woolf",
+    "title": "Mrs Dalloway",
+    "quote": {
+     "original": "Mrs. Dalloway said she would buy the flowers herself. For Lucy had her work cut out for her.",
+     "english": "",
+     "translator": ""
+    },
+    "note": "The second sentence is Clarissa's thought in the narrator's voice."
+   }
+  ],
+  "related": [
+   "stream-of-consciousness",
+   "third-person-limited",
+   "interior-monologue"
+  ]
+ },
+ {
+  "id": "stream-of-consciousness",
+  "term": "Stream of consciousness",
+  "kind": "narration",
+  "level": 2,
+  "short": "Narration that follows the flow of a mind's thoughts and sensations",
+  "text": "Stream of consciousness tries to render the continuous flow of a character's mind, with its associations, memories and half-formed perceptions, often loosening grammar and punctuation.",
+  "details": "The phrase comes from the psychologist William James (Principles of Psychology, 1890); the novelist May Sinclair applied it in 1918 to Dorothy Richardson's novels. Its great works are Joyce's Ulysses (1922), Woolf's Mrs Dalloway (1925) and To the Lighthouse (1927), and Faulkner's The Sound and the Fury (1929). Molly Bloom's unpunctuated monologue that ends Ulysses is its most famous example.",
+  "examples": [
+   {
+    "author": "joyce",
+    "title": "Ulysses",
+    "quote": {
+     "original": "and yes I said yes I will Yes.",
+     "english": "",
+     "translator": ""
+    },
+    "note": "The last words of Molly Bloom's monologue, eight long unpunctuated sentences."
+   }
+  ],
+  "related": [
+   "interior-monologue",
+   "free-indirect-discourse"
+  ]
+ },
+ {
+  "id": "interior-monologue",
+  "term": "Interior monologue",
+  "kind": "narration",
+  "level": 2,
+  "short": "A character's unspoken thoughts given directly, as if overheard",
+  "text": "Interior monologue presents a character's thoughts directly in the first person, without a narrator's mediation; it is the main technique of stream-of-consciousness writing.",
+  "details": "Édouard Dujardin's Les Lauriers sont coupés (1887), told entirely from inside a young Parisian's head, inspired Joyce; Arthur Schnitzler's Lieutenant Gustl (1900) used it in German. In Ulysses, Stephen Dedalus's thoughts on Sandymount Strand begin in dense philosophical shorthand.",
+  "examples": [
+   {
+    "author": "joyce",
+    "title": "Ulysses",
+    "quote": {
+     "original": "Ineluctable modality of the visible: at least that if no more, thought through my eyes.",
+     "english": "",
+     "translator": ""
+    },
+    "note": "Stephen's thoughts on the strand, without narration."
+   }
+  ],
+  "related": [
+   "stream-of-consciousness",
+   "soliloquy",
+   "free-indirect-discourse"
+  ]
+ },
+ {
+  "id": "frame-narrative",
+  "term": "Frame narrative",
+  "aka": [
+   "frame story",
+   "frame tale"
+  ],
+  "kind": "narration",
+  "level": 1,
+  "short": "A story that encloses one or more other stories",
+  "text": "A frame narrative is an outer story that sets up the telling of inner stories: a group of pilgrims, a storyteller and a listener, a found manuscript.",
+  "details": "The Panchatantra and the Thousand and One Nights, where Scheherazade tells tales to save her life, are ancient frame tales; so are Boccaccio's Decameron (1353), with ten young Florentines fleeing the plague of 1348, and Chaucer's Canterbury Tales. Novels use frames to create distance: Frankenstein is told in Walton's letters, Wuthering Heights by Lockwood and Nelly Dean, Heart of Darkness by an unnamed listener on a boat on the Thames.",
+  "examples": [
+   {
+    "author": "conrad",
+    "title": "Heart of Darkness",
+    "quote": {
+     "original": "'And this also,' said Marlow suddenly, 'has been one of the dark places of the earth.'",
+     "english": "",
+     "translator": ""
+    },
+    "note": "An unnamed narrator on the Thames frames Marlow's tale of the Congo."
+   }
+  ],
+  "related": [
+   "embedded-story",
+   "multiple-narrators"
+  ]
+ },
+ {
+  "id": "embedded-story",
+  "term": "Embedded story",
+  "aka": [
+   "story within a story",
+   "nested narrative"
+  ],
+  "kind": "narration",
+  "level": 2,
+  "short": "A story told inside another story",
+  "text": "An embedded story (story within a story) is told by a character inside the main narrative, sometimes nesting several levels deep.",
+  "details": "The Nights nest tales within tales within tales. Cervantes inserts the novella 'The Curious Impertinent' into Don Quixote as a manuscript read aloud at an inn; Dostoevsky's The Brothers Karamazov contains Ivan's prose poem 'The Grand Inquisitor'. Embedded stories can mirror the main plot (mise en abyme) or counter it.",
+  "examples": [
+   {
+    "author": "dostoevsky",
+    "title": "The Brothers Karamazov",
+    "note": "Ivan tells Alyosha his 'poem' of the Grand Inquisitor, who arrests Christ in 16th-century Seville."
+   },
+   {
+    "author": "cervantes",
+    "title": "Don Quixote",
+    "note": "'The Curious Impertinent' is read aloud at the inn in Part 1."
+   }
+  ],
+  "related": [
+   "frame-narrative",
+   "mise-en-abyme"
+  ]
+ },
+ {
+  "id": "multiple-narrators",
+  "term": "Multiple narrators",
+  "kind": "narration",
+  "level": 2,
+  "short": "A story told in turn by several narrators",
+  "text": "A story with multiple narrators divides the telling among several voices, each with its own view, so that the reader assembles the truth.",
+  "details": "Wilkie Collins's The Moonstone (1868) passes the story of a stolen diamond from narrator to narrator like witnesses in court. Faulkner's As I Lay Dying (1930) has fifteen narrators. Akutagawa's 'In a Grove' (1922) gives seven contradictory testimonies about a killing in a forest near Kyoto, including that of the dead man through a medium; Kurosawa's film Rashomon (1950) was based on it.",
+  "examples": [
+   {
+    "author": "akutagawa",
+    "title": "In a Grove",
+    "note": "Seven testimonies, no final truth."
+   },
+   {
+    "author": "collins",
+    "title": "The Moonstone",
+    "note": "Narrators hand the story on in turn."
+   }
+  ],
+  "related": [
+   "polyphony",
+   "frame-narrative",
+   "point-of-view"
+  ]
+ },
+ {
+  "id": "skaz",
+  "term": "Skaz",
+  "kind": "narration",
+  "level": 3,
+  "short": "Narration imitating a colloquial oral storyteller",
+  "text": "Skaz is a Russian term for narration that imitates the spoken voice of a particular, often uneducated or eccentric, storyteller, with his digressions, slang and verbal tics.",
+  "details": "The Russian Formalist Boris Eikhenbaum analysed it in his essay on how Gogol's 'The Overcoat' is made (1919). Nikolai Leskov's tales, such as 'The Lefthander' (1881) about a Tula gunsmith who shoes a mechanical flea, are classics of skaz, and Mikhail Zoshchenko used it for Soviet satire.",
+  "lang": "Russian skazat', 'to tell'",
+  "examples": [
+   {
+    "author": "leskov",
+    "title": "The Lefthander",
+    "note": "Told in the inventive popular speech of an imagined Tula narrator."
+   },
+   {
+    "author": "gogol",
+    "title": "The Overcoat",
+    "note": "The narrator's rambling, punning voice is as important as the story."
+   }
+  ],
+  "related": [
+   "narrator",
+   "first-person"
+  ]
+ },
+ {
+  "id": "focalization",
+  "term": "Focalization",
+  "kind": "narration",
+  "level": 3,
+  "short": "Whose perception filters the story (who sees, not who speaks)",
+  "text": "Focalization, Gérard Genette's term (1972), distinguishes the perspective through which events are perceived from the voice that narrates them.",
+  "details": "Genette identified zero focalization (an omniscient view), internal focalization (through one or more characters, fixed, variable or multiple) and external focalization (only outward behaviour, as in Hemingway's dialogue). A child's focalization can show an adult world the child does not understand, as in Henry James's What Maisie Knew (1897).",
+  "examples": [
+   {
+    "author": "henry-james",
+    "title": "What Maisie Knew",
+    "note": "Adult divorce and adultery seen through a young girl's partial understanding."
+   }
+  ],
+  "related": [
+   "point-of-view",
+   "third-person-limited",
+   "diegesis"
+  ]
+ },
+ {
+  "id": "narratee",
+  "term": "Narratee",
+  "kind": "narration",
+  "level": 3,
+  "short": "The person the narrator is addressing inside the text",
+  "text": "The narratee is the listener or reader addressed by the narrator within the story, distinct from the real reader.",
+  "details": "Sometimes the narratee is a character (King Shahryar listening to Scheherazade, Marlow's companions on the yawl); sometimes an implied 'reader' addressed directly. Charlotte Brontë's Jane Eyre turns to 'Reader' at crucial moments. The theorist Gerald Prince introduced the term in the 1970s.",
+  "examples": [
+   {
+    "author": "charlotte-bronte",
+    "title": "Jane Eyre",
+    "quote": {
+     "original": "Reader, I married him.",
+     "english": "",
+     "translator": ""
+    },
+    "note": "Jane speaks directly to her narratee."
+   }
+  ],
+  "related": [
+   "narrator",
+   "implied-author"
+  ]
+ },
+ {
+  "id": "implied-author",
+  "term": "Implied author",
+  "kind": "narration",
+  "level": 3,
+  "short": "The author's image and values as the text reveals them",
+  "text": "The implied author is the sense of an author, with values and intentions, that a reader builds from the text itself, as distinct from the real person and from the narrator.",
+  "details": "Wayne Booth introduced the term in The Rhetoric of Fiction (1961) to explain how a work can signal judgements its narrator does not share. In Gulliver's Travels, Gulliver comes to admire the horse-like Houyhnhnms and despise humans; the implied Swift satirises both.",
+  "examples": [
+   {
+    "author": "swift",
+    "title": "Gulliver's Travels",
+    "note": "Gulliver's final misanthropy is itself a target of the implied author's satire."
+   }
+  ],
+  "related": [
+   "unreliable-narrator",
+   "narrator"
+  ]
+ },
+ {
+  "id": "diegesis",
+  "term": "Diegesis",
+  "kind": "narration",
+  "level": 3,
+  "short": "Narration (telling); also the world in which the story happens",
+  "text": "Plato contrasted diegesis (the poet narrating in his own voice) with mimesis (imitating characters' speech). In modern narratology the diegesis is the story world, and narrators are placed at levels: extradiegetic (outside) or intradiegetic (inside), homodiegetic (a character in the story) or heterodiegetic (not).",
+  "details": "Plato's Republic (Book 3) gives the example of Homer, who sometimes narrates and sometimes speaks as Chryses. Gérard Genette's Narrative Discourse (1972) built a system on the term: Scheherazade is an intradiegetic narrator; the narrator of Pride and Prejudice is extradiegetic and heterodiegetic; Ishmael is homodiegetic.",
+  "lang": "Greek diegesis, 'narration'",
+  "examples": [
+   {
+    "author": "plato",
+    "title": "Republic",
+    "note": "Book 3 distinguishes simple narration (diegesis) from imitation (mimesis) in Homer."
+   }
+  ],
+  "related": [
+   "mimesis",
+   "metalepsis",
+   "focalization"
+  ]
+ },
+ {
+  "id": "metalepsis",
+  "term": "Metalepsis",
+  "kind": "narration",
+  "level": 3,
+  "short": "A transgression between narrative levels",
+  "text": "Metalepsis is a jump across levels of a story: a narrator steps into the story, a character addresses the author, or a reader is drawn into the fiction.",
+  "details": "Genette borrowed the rhetorical term for this paradox. In Julio Cortázar's 'Continuity of Parks' (1964) a man reading a novel in his armchair is approached by the novel's assassin. In Unamuno's Mist (Niebla, 1914) the protagonist visits Unamuno to argue for his life, and Pirandello's six characters invade a rehearsal to demand an author.",
+  "examples": [
+   {
+    "author": "unamuno",
+    "title": "Mist",
+    "note": "Augusto Pérez confronts his author in Salamanca."
+   },
+   {
+    "author": "cortazar",
+    "title": "Continuity of Parks",
+    "note": "The fiction a man is reading reaches out to kill him."
+   }
+  ],
+  "related": [
+   "metafiction",
+   "diegesis",
+   "mise-en-abyme"
+  ]
+ },
+ {
+  "id": "metafiction",
+  "term": "Metafiction",
+  "kind": "narration",
+  "level": 2,
+  "short": "Fiction that draws attention to its own fictionality",
+  "text": "Metafiction is fiction about fiction: it exposes its own making, comments on storytelling, addresses the reader about the book, or puts authors and readers into the story.",
+  "details": "It is as old as the novel: in Part 2 of Don Quixote (1615) characters have read Part 1 and complain about a false sequel; Sterne's Tristram Shandy plays with black and marbled pages; Diderot's Jacques the Fatalist teases the reader with choices. In the 20th century Borges, Nabokov, Calvino and the postmodernists made it central.",
+  "examples": [
+   {
+    "author": "diderot",
+    "title": "Jacques the Fatalist",
+    "quote": {
+     "original": "Comment s'étaient-ils rencontrés ? Par hasard, comme tout le monde. Comment s'appelaient-ils ? Que vous importe ?",
+     "english": "How had they met? By chance, like everyone. What were their names? What does it matter to you?",
+     "translator": "pack"
+    },
+    "note": "The narrator refuses the reader's questions."
+   },
+   {
+    "author": "borges",
+    "title": "Tlön, Uqbar, Orbis Tertius",
+    "quote": {
+     "original": "Debo a la conjunción de un espejo y de una enciclopedia el descubrimiento de Uqbar.",
+     "english": "I owe the discovery of Uqbar to the conjunction of a mirror and an encyclopedia.",
+     "translator": "pack"
+    },
+    "note": "A story about a fictional world invading the real one."
+   }
+  ],
+  "related": [
+   "mise-en-abyme",
+   "metalepsis"
+  ]
+ },
+ {
+  "id": "mise-en-abyme",
+  "term": "Mise en abyme",
+  "kind": "narration",
+  "level": 3,
+  "short": "A work reflected in miniature inside itself",
+  "text": "A mise en abyme is a small copy of a work placed inside it: a play within the play that mirrors the plot, a novel about a novelist writing the same novel.",
+  "details": "André Gide borrowed the term in 1893 from heraldry, where a small shield is set in the centre of a larger one. His novel The Counterfeiters (1925) contains the novelist Édouard writing a novel called The Counterfeiters. Hamlet's Mousetrap, which re-enacts the murder of Hamlet's father, is the classic theatrical case.",
+  "lang": "French, 'placed into the abyss'",
+  "examples": [
+   {
+    "author": "gide",
+    "title": "The Counterfeiters",
+    "note": "The novel contains its own namesake, being written."
+   },
+   {
+    "author": "shakespeare",
+    "title": "Hamlet",
+    "note": "The Mousetrap reproduces the crime before the murderer."
+   }
+  ],
+  "related": [
+   "play-within-a-play",
+   "metafiction",
+   "embedded-story"
+  ]
+ },
+ {
+  "id": "polyphony",
+  "term": "Polyphony",
+  "kind": "narration",
+  "level": 3,
+  "short": "Many independent voices in a novel, none overruled by the author",
+  "text": "Polyphony, in Mikhail Bakhtin's sense, is a novel in which characters' voices and worldviews stand as equals, not subordinated to a single authorial truth.",
+  "details": "Bakhtin developed the idea in Problems of Dostoevsky's Art (1929), arguing that Dostoevsky created a new kind of novel: Ivan Karamazov's atheism and Father Zosima's faith are given full, unanswerable force. The opposite is the monologic novel, where the author's voice settles every question.",
+  "lang": "Russian polifoniya (Bakhtin)",
+  "examples": [
+   {
+    "author": "dostoevsky",
+    "title": "The Brothers Karamazov",
+    "note": "Ivan's rebellion and Zosima's teaching confront each other without a final verdict."
+   }
+  ],
+  "related": [
+   "heteroglossia",
+   "multiple-narrators",
+   "chronotope"
+  ]
+ },
+ {
+  "id": "heteroglossia",
+  "term": "Heteroglossia",
+  "kind": "narration",
+  "level": 3,
+  "short": "The mix of social languages and styles within a novel",
+  "text": "Heteroglossia ('different-speech-ness') is Bakhtin's term for the many languages inside one language (of classes, professions, generations, regions, genres) and for the novel's way of orchestrating them.",
+  "details": "In 'Discourse in the Novel' (written 1934–35) Bakhtin argued that the novel, unlike epic or lyric, lives on this variety: parody, stylisation and the clash of idioms. Joyce's Ulysses is a showcase: in the 'Oxen of the Sun' episode the prose passes through imitations of English styles from Anglo-Saxon to modern slang.",
+  "lang": "Russian raznorechie (Bakhtin)",
+  "examples": [
+   {
+    "author": "joyce",
+    "title": "Ulysses",
+    "note": "'Oxen of the Sun' imitates the history of English prose styles."
+   }
+  ],
+  "related": [
+   "polyphony",
+   "skaz"
+  ]
+ },
+ {
+  "id": "chronotope",
+  "term": "Chronotope",
+  "kind": "narration",
+  "level": 3,
+  "short": "The fused time-space of a narrative genre",
+  "text": "The chronotope ('time-space') is Bakhtin's term for the way a genre binds time and place together: the road, the castle, the threshold, the provincial town, the salon.",
+  "details": "In his essay on forms of time and of the chronotope in the novel (1937–38), Bakhtin showed how the Greek romance's adventure-time, the chivalric romance's enchanted forest and the picaresque road each shape what can happen in them. The road of Don Quixote and the Gothic castle of Otranto are classic chronotopes.",
+  "lang": "Greek chronos 'time' + topos 'place'",
+  "examples": [
+   {
+    "author": "cervantes",
+    "title": "Don Quixote",
+    "note": "The road chronotope: chance meetings with every class of Spain."
+   }
+  ],
+  "related": [
+   "polyphony"
+  ]
+ },
+ {
+  "id": "showing-and-telling",
+  "term": "Showing and telling",
+  "kind": "narration",
+  "level": 2,
+  "short": "Dramatising events in scenes versus summarising them",
+  "text": "Showing presents events directly through scene, action and dialogue so readers infer meaning; telling has the narrator summarise or explain.",
+  "details": "Percy Lubbock's The Craft of Fiction (1921), drawing on Henry James, praised showing; Wayne Booth answered in 1961 that all fiction tells, and that telling has its own art. Hemingway's 'Hills Like White Elephants' (1927) shows a couple discussing an operation never named; Fielding and Tolstoy tell with magnificent authority.",
+  "examples": [
+   {
+    "author": "hemingway",
+    "title": "Hills Like White Elephants",
+    "note": "Almost pure dialogue: the subject (an abortion) is never stated."
+   }
+  ],
+  "related": [
+   "point-of-view",
+   "third-person-omniscient"
+  ]
+ },
+ {
+  "id": "plot",
+  "term": "Plot",
+  "kind": "structure",
+  "level": 1,
+  "short": "The arrangement of events in a story, linked by cause",
+  "text": "Plot is the sequence of events in a narrative as the author arranges it, especially in their causal connections.",
+  "details": "Aristotle called plot (mythos) 'the soul of tragedy', more important than character, and asked for a whole with a beginning, middle and end. E. M. Forster distinguished story (events in time) from plot (events linked by causality) with a famous example of a king and queen. The Russian Formalists split the same idea into fabula and syuzhet.",
+  "lang": "Greek mythos",
+  "examples": [
+   {
+    "author": "aristotle",
+    "title": "Poetics",
+    "quote": {
+     "original": "ἀρχὴ μὲν οὖν καὶ οἷον ψυχὴ ὁ μῦθος τῆς τραγῳδίας,",
+     "english": "The Plot, then, is the first principle, and, as it were, the soul of a tragedy:",
+     "translator": "S. H. Butcher"
+    },
+    "note": "Aristotle ranks plot above character."
+   },
+   {
+    "author": "forster",
+    "title": "Aspects of the Novel",
+    "quote": {
+     "original": "The king died, and then the queen died of grief",
+     "english": "",
+     "translator": ""
+    },
+    "note": "Forster's example of a plot: cause has been added to sequence."
+   }
+  ],
+  "related": [
+   "fabula-and-syuzhet",
+   "freytags-pyramid"
+  ]
+ },
+ {
+  "id": "fabula-and-syuzhet",
+  "term": "Fabula and syuzhet",
+  "aka": [
+   "story and discourse"
+  ],
+  "kind": "structure",
+  "level": 3,
+  "short": "The story's events in order, versus their arrangement in the telling",
+  "text": "Fabula is the chronological sequence of events; syuzhet is the order and manner in which the text presents them. A detective novel's syuzhet ends where its fabula begins: with the crime explained.",
+  "details": "The Russian Formalists Viktor Shklovsky and Boris Tomashevsky made the distinction in the 1920s, and Vladimir Propp studied the fabula of folktales. Shklovsky delighted in Sterne's Tristram Shandy, which scrambles its syuzhet so thoroughly that he called it the most typical novel in world literature.",
+  "lang": "Russian fabula, syuzhet",
+  "examples": [
+   {
+    "author": "sterne",
+    "title": "Tristram Shandy",
+    "quote": {
+     "original": "I wish either my father or my mother, or indeed both of them, as they were in duty both equally bound to it, had minded what they were about when they begot me;",
+     "english": "",
+     "translator": ""
+    },
+    "note": "The narrator starts at his conception and digresses endlessly: syuzhet runs riot over fabula."
+   }
+  ],
+  "related": [
+   "plot",
+   "russian-formalism",
+   "flashback"
+  ]
+ },
+ {
+  "id": "exposition",
+  "term": "Exposition",
+  "kind": "structure",
+  "level": 1,
+  "short": "The opening part that sets up characters, situation and background",
+  "text": "Exposition introduces the setting, characters and situation that the reader or audience needs to follow the story.",
+  "details": "Greek tragedies often open with a prologue speech that sets everything out; Shakespeare usually dramatises exposition, as in Hamlet's first scene on the battlements, where nervous sentries prepare for the Ghost. Ibsen perfected 'retrospective' exposition, revealing the past gradually as the action moves forward.",
+  "examples": [
+   {
+    "author": "shakespeare",
+    "title": "Hamlet",
+    "quote": {
+     "original": "Who's there?",
+     "english": "",
+     "translator": ""
+    },
+    "note": "The first line: darkness, fear and a question set the play in motion."
+   }
+  ],
+  "related": [
+   "freytags-pyramid",
+   "rising-action",
+   "in-medias-res"
+  ]
+ },
+ {
+  "id": "rising-action",
+  "term": "Rising action",
+  "kind": "structure",
+  "level": 1,
+  "short": "The series of complications that build tension toward the climax",
+  "text": "Rising action is the part of a plot in which conflicts develop and complications pile up, leading to the climax.",
+  "details": "In Freytag's pyramid it follows the exposition and an 'exciting force' (inciting incident). In Romeo and Juliet the rising action runs from the lovers' meeting through their secret marriage to the street fight in which Mercutio and Tybalt die.",
+  "examples": [
+   {
+    "author": "shakespeare",
+    "title": "Romeo and Juliet",
+    "note": "Meeting, balcony, marriage, the duels: each step raises the stakes."
+   }
+  ],
+  "related": [
+   "freytags-pyramid",
+   "climax",
+   "conflict"
+  ]
+ },
+ {
+  "id": "climax",
+  "term": "Climax",
+  "kind": "structure",
+  "level": 1,
+  "short": "The turning point or moment of highest tension",
+  "text": "The climax is the decisive moment of a plot, the point of greatest tension at which the conflict turns. In rhetoric, 'climax' also means a series of phrases rising in force.",
+  "details": "Freytag placed the climax at the centre of a five-act tragedy (Act 3), with the catastrophe at the end; popular usage often calls the final showdown the climax. In Hamlet the Mousetrap play in Act 3 proves Claudius's guilt and turns the action.",
+  "lang": "Greek klimax, 'ladder'",
+  "examples": [
+   {
+    "author": "shakespeare",
+    "title": "Hamlet",
+    "note": "The Mousetrap scene in Act 3: Claudius rises and calls for lights."
+   }
+  ],
+  "related": [
+   "freytags-pyramid",
+   "peripeteia",
+   "anadiplosis"
+  ]
+ },
+ {
+  "id": "denouement",
+  "term": "Denouement",
+  "kind": "structure",
+  "level": 1,
+  "short": "The final unravelling and resolution of a plot",
+  "text": "The denouement ('untying') is the closing part of a story, after the climax, in which mysteries are explained, conflicts resolved and characters' fates settled.",
+  "details": "Comedies untie their knots in marriages; detective stories in the explanation. Endings can be revised: Dickens changed the end of Great Expectations at the urging of his fellow novelist Bulwer-Lytton, replacing a sad parting with a hopeful reunion of Pip and Estella.",
+  "lang": "French dénouement, 'untying'",
+  "examples": [
+   {
+    "author": "dickens",
+    "title": "Great Expectations",
+    "note": "Dickens rewrote the denouement to let Pip and Estella meet again."
+   }
+  ],
+  "related": [
+   "freytags-pyramid",
+   "climax"
+  ]
+ },
+ {
+  "id": "freytags-pyramid",
+  "term": "Freytag's pyramid",
+  "aka": [
+   "dramatic arc"
+  ],
+  "kind": "structure",
+  "level": 1,
+  "short": "Exposition, rising action, climax, falling action, catastrophe",
+  "text": "Freytag's pyramid is a diagram of dramatic structure in five parts: exposition, rising action, climax, falling action and catastrophe (or denouement).",
+  "details": "The German novelist Gustav Freytag drew it in Die Technik des Dramas (1863), based on Greek tragedy and the five-act plays of Shakespeare. He added three 'moments': the exciting force, the tragic force and the force of final suspense. Teachers still use it, though many modern stories do not fit its symmetry.",
+  "examples": [
+   {
+    "author": "shakespeare",
+    "title": "Romeo and Juliet",
+    "note": "Exposition (the feud), rising action (the lovers marry), climax (Romeo kills Tybalt), falling action (exile, the potion), catastrophe (the tomb)."
+   }
+  ],
+  "related": [
+   "exposition",
+   "rising-action",
+   "climax",
+   "denouement",
+   "five-act-structure"
+  ]
+ },
+ {
+  "id": "conflict",
+  "term": "Conflict",
+  "kind": "structure",
+  "level": 1,
+  "short": "The struggle between opposing forces that drives a plot",
+  "text": "Conflict is the clash that drives a story: between characters, between a person and nature, society or fate, or within a single mind.",
+  "details": "Drama is conflict made visible: the Greek agon was a formal debate between characters. Hegel read Sophocles' Antigone as a collision of two rightful claims, the family's sacred duty to bury the dead and the city's law, each one-sided. Internal conflict drives Hamlet's delay and Raskolnikov's torment.",
+  "examples": [
+   {
+    "author": "sophocles",
+    "title": "Antigone",
+    "note": "Antigone's duty to bury her brother against Creon's decree."
+   }
+  ],
+  "related": [
+   "plot",
+   "protagonist",
+   "antagonist"
+  ]
+ },
+ {
+  "id": "in-medias-res",
+  "term": "In medias res",
+  "kind": "structure",
+  "level": 2,
+  "short": "Starting a story in the middle of the action",
+  "text": "In medias res ('into the middle of things') means beginning a narrative in the middle of events and filling in the past later, often by flashback.",
+  "details": "Horace praised Homer for it in the Ars Poetica (late 1st century BC): the Iliad begins in the tenth year of the Trojan War, the Odyssey with Odysseus held by Calypso near the end of his wanderings, which he later recounts. Horace contrasts this with starting the Trojan War 'from the egg' (ab ovo) of Leda. It became a rule of epic: Virgil and Milton follow it.",
+  "lang": "Latin, 'into the middle of things'",
+  "examples": [
+   {
+    "author": "horace",
+    "title": "Ars Poetica",
+    "quote": {
+     "original": "semper ad eventum festinat et in medias res / non secus ac notas auditorem rapit,",
+     "english": "he always hastens to the outcome and sweeps the listener into the middle of things as if they were already known,",
+     "translator": "pack"
+    },
+    "note": "Horace on Homer's method."
+   }
+  ],
+  "related": [
+   "flashback",
+   "epic",
+   "exposition"
+  ]
+ },
+ {
+  "id": "flashback",
+  "term": "Flashback",
+  "aka": [
+   "analepsis"
+  ],
+  "kind": "structure",
+  "level": 1,
+  "short": "A scene that interrupts the story to show earlier events",
+  "text": "A flashback (in narratology, analepsis) moves back in time to narrate events that happened before the main story's present.",
+  "details": "Epics use embedded flashbacks: in Odyssey 9–12 Odysseus tells the Phaeacian court of the Cyclops, Circe and the Underworld; in Aeneid 2–3 Aeneas tells Dido of the fall of Troy. Modern novels, influenced by film, cut freely through time, and Proust's In Search of Lost Time is built on involuntary memory, set off by a madeleine dipped in tea.",
+  "examples": [
+   {
+    "author": "homer",
+    "title": "Odyssey",
+    "note": "Books 9–12: Odysseus narrates his past wanderings at the court of King Alcinous."
+   },
+   {
+    "author": "proust",
+    "title": "Swann's Way",
+    "note": "The madeleine releases the whole world of Combray."
+   }
+  ],
+  "related": [
+   "flashforward",
+   "in-medias-res",
+   "fabula-and-syuzhet"
+  ]
+ },
+ {
+  "id": "flashforward",
+  "term": "Flashforward",
+  "aka": [
+   "prolepsis"
+  ],
+  "kind": "structure",
+  "level": 2,
+  "short": "A leap ahead to events that will happen later",
+  "text": "A flashforward (prolepsis) tells or hints at what will happen later, before the story reaches it.",
+  "details": "It can create suspense of a special kind, not 'what will happen?' but 'how?'. García Márquez's One Hundred Years of Solitude (1967) opens with a colonel who, many years later, will face a firing squad and remember the afternoon his father took him to see ice. Greek tragic prophecies and Homer's announcements of a hero's death work similarly.",
+  "examples": [
+   {
+    "author": "garcia-marquez",
+    "title": "One Hundred Years of Solitude",
+    "quote": {
+     "original": "Muchos años después, frente al pelotón de fusilamiento, el coronel Aureliano Buendía había de recordar aquella tarde remota",
+     "english": "Many years later, as he faced the firing squad, Colonel Aureliano Buendía was to remember that distant afternoon",
+     "translator": "pack"
+    },
+    "note": "A prolepsis and an analepsis in one opening sentence."
+   }
+  ],
+  "related": [
+   "flashback",
+   "foreshadowing"
+  ]
+ },
+ {
+  "id": "foreshadowing",
+  "term": "Foreshadowing",
+  "kind": "structure",
+  "level": 1,
+  "short": "Hints of what is to come later in the story",
+  "text": "Foreshadowing plants hints, warnings or omens of later events, preparing the reader and building suspense.",
+  "details": "It can be explicit (a prophecy, a prologue) or subtle (an image, a passing remark). Romeo and Juliet's prologue calls the lovers 'star-cross'd' before the play begins; a soothsayer warns Caesar of the Ides of March. Chekhov's principle that a gun shown in Act 1 must go off later makes foreshadowing a duty.",
+  "examples": [
+   {
+    "author": "shakespeare",
+    "title": "Julius Caesar",
+    "quote": {
+     "original": "Beware the ides of March.",
+     "english": "",
+     "translator": ""
+    },
+    "note": "The soothsayer's warning to Caesar."
+   },
+   {
+    "author": "shakespeare",
+    "title": "Romeo and Juliet",
+    "quote": {
+     "original": "A pair of star-cross'd lovers take their life;",
+     "english": "",
+     "translator": ""
+    },
+    "note": "The prologue announces the ending."
+   }
+  ],
+  "related": [
+   "chekhovs-gun",
+   "flashforward"
+  ]
+ },
+ {
+  "id": "chekhovs-gun",
+  "term": "Chekhov's gun",
+  "kind": "structure",
+  "level": 2,
+  "short": "Every detail introduced must later serve the story",
+  "text": "Chekhov's gun is the principle that nothing irrelevant should be introduced: if a gun appears in the first act, it must be fired by the end.",
+  "details": "Anton Chekhov stated versions of the rule in letters to young writers around 1889. His own play The Seagull (1896) follows it: Treplev shoots a seagull in Act 2 and, at the end, shoots himself offstage. The principle now names any planted detail that pays off, and its opposite, a false lead, is a red herring.",
+  "examples": [
+   {
+    "author": "chekhov",
+    "title": "The Seagull",
+    "note": "The gun of Act 2 returns in the offstage shot that ends the play."
+   }
+  ],
+  "related": [
+   "foreshadowing",
+   "red-herring"
+  ]
+ },
+ {
+  "id": "red-herring",
+  "term": "Red herring",
+  "kind": "structure",
+  "level": 1,
+  "short": "A false clue that misleads the reader",
+  "text": "A red herring is a misleading clue or suspect that draws attention away from the truth, especially in detective fiction.",
+  "details": "The phrase comes from the strong-smelling smoked fish, said to have been dragged across a trail to throw dogs off a scent. Golden Age detective novelists (Christie, Sayers) made the fair planting of red herrings an art. In Conan Doyle's The Hound of the Baskervilles (1902) the escaped convict hiding on Dartmoor is a red herring.",
+  "examples": [
+   {
+    "author": "doyle",
+    "title": "The Hound of the Baskervilles",
+    "note": "The lights of the escaped convict Selden on the moor mislead the investigation."
+   }
+  ],
+  "related": [
+   "chekhovs-gun",
+   "macguffin",
+   "detective-fiction"
+  ]
+ },
+ {
+  "id": "macguffin",
+  "term": "MacGuffin",
+  "kind": "structure",
+  "level": 2,
+  "short": "An object the characters chase that matters little in itself",
+  "text": "A MacGuffin is the thing everyone in the story wants (papers, a jewel, a secret) which drives the plot but is itself unimportant to the audience.",
+  "details": "The film director Alfred Hitchcock popularised the word in the 1930s, crediting his screenwriter Angus MacPhail. Literature had MacGuffins long before: the compromising photograph in Conan Doyle's 'A Scandal in Bohemia' (1891), whose contents are never shown, sets the whole plot going.",
+  "examples": [
+   {
+    "author": "doyle",
+    "title": "A Scandal in Bohemia",
+    "note": "The photograph of the King of Bohemia with Irene Adler."
+   }
+  ],
+  "related": [
+   "red-herring",
+   "plot"
+  ]
+ },
+ {
+  "id": "plot-twist",
+  "term": "Plot twist",
+  "kind": "structure",
+  "level": 1,
+  "short": "A sudden, unexpected turn in the story",
+  "text": "A plot twist is an unexpected development that changes the direction or meaning of a story, often revealing that things were not what they seemed.",
+  "details": "O. Henry's stories end on twists; Agatha Christie's The Murder of Roger Ackroyd (1926) caused a scandal when the narrator proved to be the murderer. A good twist is surprising yet, on rereading, prepared. Aristotle's peripeteia (reversal) and anagnorisis (recognition) are its classical ancestors.",
+  "examples": [
+   {
+    "author": "christie",
+    "title": "The Murder of Roger Ackroyd",
+    "note": "The narrator, Dr Sheppard, is revealed as the killer."
+   }
+  ],
+  "related": [
+   "peripeteia",
+   "anagnorisis",
+   "situational-irony"
+  ]
+ },
+ {
+  "id": "cliffhanger",
+  "term": "Cliffhanger",
+  "kind": "structure",
+  "level": 1,
+  "short": "An ending that leaves the outcome in suspense",
+  "text": "A cliffhanger breaks off a story at a moment of danger or suspense, so that the audience must wait for the next part.",
+  "details": "Scheherazade's nightly tales in the Thousand and One Nights stop at dawn at the most exciting point to keep the king from executing her. Serialised Victorian novels ended instalments on suspense. The word is often traced to Thomas Hardy's A Pair of Blue Eyes (1873), serialised in a magazine, in which Henry Knight is left hanging from a cliff at the end of an instalment.",
+  "examples": [
+   {
+    "author": "hardy",
+    "title": "A Pair of Blue Eyes",
+    "note": "Knight clings to a cliff face as the instalment ends."
+   },
+   {
+    "author": "anon",
+    "title": "One Thousand and One Nights",
+    "tradition": "Arabic (with Persian and Indian sources)",
+    "note": "Each night Scheherazade breaks off at dawn."
+   }
+  ],
+  "related": [
+   "serial-novel",
+   "plot"
+  ]
+ },
+ {
+  "id": "epiphany",
+  "term": "Epiphany",
+  "kind": "structure",
+  "level": 2,
+  "short": "A sudden moment of revelation or insight",
+  "text": "An epiphany is a sudden moment in which a character, or the reader, sees the deeper truth of a situation; Joyce used the word for a sudden 'showing forth' of the essence of a thing.",
+  "details": "The word is Greek for 'manifestation' and names the Christian feast of the Magi. Joyce gave it its literary sense in his early drafts (Stephen Hero) and built the stories of Dubliners (1914) around such moments. In 'The Dead', Gabriel Conroy learns of his wife's first love and watches the snow falling all over Ireland.",
+  "lang": "Greek epiphaneia, 'manifestation'",
+  "examples": [
+   {
+    "author": "joyce",
+    "title": "Dubliners (The Dead)",
+    "quote": {
+     "original": "His soul swooned slowly as he heard the snow falling faintly through the universe and faintly falling, like the descent of their last end, upon all the living and the dead.",
+     "english": "",
+     "translator": ""
+    },
+    "note": "Gabriel's epiphany, with chiasmus (falling faintly / faintly falling)."
+   }
+  ],
+  "related": [
+   "anagnorisis",
+   "short-story"
+  ]
+ },
+ {
+  "id": "heros-journey",
+  "term": "Hero's journey",
+  "aka": [
+   "monomyth"
+  ],
+  "kind": "structure",
+  "level": 2,
+  "short": "Departure, initiation and return: Campbell's monomyth",
+  "text": "The hero's journey (monomyth) is the pattern Joseph Campbell found in myths worldwide: the hero leaves the ordinary world, crosses a threshold, faces trials, gains a boon and returns transformed.",
+  "details": "Campbell set it out in The Hero with a Thousand Faces (1949), drawing on Gilgamesh, the Odyssey, the Buddha, Moses and folk tales; Hollywood screenwriters later adopted it. Critics note that it simplifies very different stories and fits male heroes best, but it remains a useful lens.",
+  "examples": [
+   {
+    "author": "homer",
+    "title": "Odyssey",
+    "note": "Departure from Troy, trials at sea and in the Underworld, return to Ithaca in disguise."
+   },
+   {
+    "author": "anon",
+    "title": "Epic of Gilgamesh",
+    "tradition": "Mesopotamian",
+    "note": "Gilgamesh's quest for immortality ends in his return to Uruk."
+   }
+  ],
+  "related": [
+   "archetype",
+   "propps-functions",
+   "epic"
+  ]
+ },
+ {
+  "id": "propps-functions",
+  "term": "Propp's functions",
+  "kind": "structure",
+  "level": 3,
+  "short": "The 31 recurring plot units of the folktale",
+  "text": "Vladimir Propp's Morphology of the Folktale (1928) showed that Russian wonder tales are built from the same 31 functions in a fixed order (absentation, interdiction, violation, villainy, departure, the donor's test, the magical helper, struggle, return, recognition, wedding) and seven character roles.",
+  "details": "Propp analysed one hundred tales from Afanasyev's collection. The roles are villain, donor, helper, princess (and her father), dispatcher, hero and false hero. Translated into English in 1958, the book became a founding text of structuralist narratology. Many Grimm tales fit the pattern.",
+  "examples": [
+   {
+    "author": "grimm",
+    "title": "Children's and Household Tales",
+    "note": "Absentation, interdiction, violation, villainy, the helper and the wedding recur across the Grimms' tales too."
+   }
+  ],
+  "related": [
+   "heros-journey",
+   "fabula-and-syuzhet",
+   "fairy-tale",
+   "russian-formalism"
+  ]
+ },
+ {
+  "id": "motif",
+  "term": "Motif",
+  "aka": [
+   "leitmotif"
+  ],
+  "kind": "structure",
+  "level": 2,
+  "short": "A recurring image, idea or situation in a work or tradition",
+  "text": "A motif is an element (an object, image, phrase or situation) that recurs within a work or across many works: the journey, the double, the forbidden door. A motif tied to a character or idea is a leitmotif.",
+  "details": "Folklorists catalogue tale motifs worldwide (Stith Thompson's Motif-Index). Thomas Mann borrowed Wagner's leitmotif for fiction: in Death in Venice (1912) red-haired, snub-nosed strangers keep appearing as messengers of death. Recurring motifs give a work its inner music.",
+  "examples": [
+   {
+    "author": "thomas-mann",
+    "title": "Death in Venice",
+    "note": "The stranger at the cemetery, the gondolier and the street singer share the same features."
+   }
+  ],
+  "related": [
+   "theme",
+   "symbol"
+  ]
+ },
+ {
+  "id": "theme",
+  "term": "Theme",
+  "kind": "structure",
+  "level": 1,
+  "short": "The central idea or concern a work explores",
+  "text": "A theme is a general idea a work explores (ambition, love and death, the clash of cultures), as distinct from its subject or plot.",
+  "details": "Themes are usually shown, not stated, and a great work holds several in tension. Achebe's Things Fall Apart, opening with Okonkwo's fame across nine villages, explores pride and masculinity, the strength and limits of Igbo tradition, and the destruction brought by colonial rule.",
+  "examples": [
+   {
+    "author": "achebe",
+    "title": "Things Fall Apart",
+    "quote": {
+     "original": "Okonkwo was well known throughout the nine villages and even beyond.",
+     "english": "",
+     "translator": ""
+    },
+    "note": "The first line establishes the theme of reputation and pride."
+   }
+  ],
+  "related": [
+   "motif",
+   "symbol"
+  ]
+ }
+]

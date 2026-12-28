@@ -35,13 +35,14 @@ export function placer(ring, court = null) {
 
 /** I: the rooms' own meshes; B: the builder (houses.mjs) that draws into them; life: where the shops are noted (life.mjs). */
 export function roomer(I, B, life = null) {
-  const { side } = B, known = [];
+  const { side } = B, known = [], above = [];
   const at = (p, k) => hash(p[0], p[1], k), seedAt = (p, k = 5) => Math.floor(at(p, k) * 255), ccw = (r) => (ringArea(shut(r)) > 0 ? r : r.toReversed());
-  /** What a tap on it says: kind `room-<kind>` of the cards; `o`: a corner, `f`, `l`: which way deep and wide. */
-  const record = (kind, ring, host) => {
+  /** What a tap on it says: kind `room-<kind>` of the cards; `o`: a corner, `f`, `l`: which way deep and wide; tall: from and to how
+   * high, of what lies over the ground floor (upstairs.mjs): a list of its own. */
+  const record = (kind, ring, host, tall) => {
     let i = 0, best = 0; ring.forEach((a, k) => { const b = ring[(k + 1) % ring.length], L = Math.hypot(b[0] - a[0], b[1] - a[1]); if (L > best) { best = L; i = k; } });
     const a = ring[i], b = ring[(i + 1) % ring.length], f = [(b[0] - a[0]) / best, (b[1] - a[1]) / best], l = [-f[1], f[0]], d = ring.map((p) => (p[0] - a[0]) * f[0] + (p[1] - a[1]) * f[1]), q = ring.map((p) => (p[0] - a[0]) * l[0] + (p[1] - a[1]) * l[1]);
-    known.push({ kind, o: a, f, l, box: [Math.min(...d), Math.max(...d), Math.min(...q), Math.max(...q)], host });
+    (tall ? above : known).push({ kind, o: a, f, l, box: [Math.min(...d), Math.max(...d), Math.min(...q), Math.max(...q), ...(tall ?? [])], host });
   };
 
   /** A four-cornered surface in squares of about `cell` metres, so that the light can change across it. P: [x, y, h] from the
@@ -78,7 +79,7 @@ export function roomer(I, B, life = null) {
     });
   }
   /** One wall of a room, seen from within, up to `h`, round its openings; above, to where the ceiling meets it. */
-  function inner(F, h, wall, holes, { top, cell = 2, foot = LEVEL, floorMat = 'floor' } = {}) {
+  function inner(F, h, wall, holes, { top, cell = 2, foot = LEVEL, floorMat = 'floor', floorAux = 0 } = {}) {
     const { mat, e } = wall, low = holes.filter((o) => o.h0 < h - 0.1).sort((a, b) => a.s0 - b.s0), high = holes.filter((o) => o.h0 >= h - 0.1);
     // (Under a flat ceiling a little higher than that: no light through the seam.)
     const lo = Math.min(h, ...low.map((o) => o.h0)), hi = Math.max(foot, ...low.map((o) => o.h1)), up = top ? h : h + 0.03;
@@ -86,7 +87,9 @@ export function roomer(I, B, life = null) {
     const dado = wall.dado, f = (s0, s1, h0, h1) => { const a = Math.max(foot, h0), b = Math.min(up, h1); if (!dado || a >= dado.h) upright(F, mat, s0, s1, a, b, e, 0, cell); else { upright(F, dado.mat, s0, s1, a, Math.min(b, dado.h), dado.e, 0, cell); if (b > dado.h) upright(F, mat, s0, s1, dado.h, b, e, 0, cell); } };
     if (!low.length) f(0, F.L, foot, up); else {
       f(0, F.L, foot, lo); f(0, F.L, hi, up);
-      let s = 0; for (const o of low) { f(s, o.s0, lo, hi); f(o.s0, o.s1, lo, o.h0); f(o.s0, o.s1, o.h1, hi); s = Math.max(s, o.s1); } f(s, F.L, lo, hi);
+      // (Its pieces overlap by a centimetre, and reach one into the openings: rounded to whole ones, their corners let a hair of daylight through.)
+      const o1 = 0.01, l1 = lo - o1, h1 = hi + o1;
+      let s = 0; for (const o of low) { if (o.s0 > s) f(Math.max(0, s - o1), Math.min(F.L, o.s0 + o1), l1, h1); f(o.s0, o.s1, l1, o.h0 > foot + 0.05 ? o.h0 + o1 : o.h0); f(o.s0, o.s1, o.h1 - o1, h1); s = Math.max(s, o.s1); } if (F.L > s) f(Math.max(0, s - o1), F.L, l1, h1);
     }
     if (top) {
       // Under a vault: in strips, each as high as the ceiling there.
@@ -102,10 +105,11 @@ export function roomer(I, B, life = null) {
       const j = [e[0], 3, e[2], e[3]], jm = o.jamb ?? mat;
       if (o.r > 0.02) {
         for (const [s, sg] of [[o.s0, 1], [o.s1, -1]]) sheet(jm, [[...F.P(s, 0), Math.max(foot, o.h0)], [...F.P(s, -o.r), Math.max(foot, o.h0)], [...F.P(s, -o.r), o.h1], [...F.P(s, 0), o.h1]], [F.d[0] * sg, F.d[1] * sg, 0], j, { cell: 1.5, uv0: [0, o.h0] });
-        sheet(o.h0 > 0.3 ? jm : floorMat, [F.P(o.s0, 0), F.P(o.s1, 0), F.P(o.s1, -o.r), F.P(o.s0, -o.r)].map((p) => [...p, Math.max(foot, o.h0)]), [0, 0, 1], [e[0], 2, e[2], 0]);
+        sheet(o.h0 > foot + 0.3 ? jm : floorMat, [F.P(o.s0, 0), F.P(o.s1, 0), F.P(o.s1, -o.r), F.P(o.s0, -o.r)].map((p) => [...p, Math.max(foot, o.h0)]), [0, 0, 1], [e[0], 2, e[2], o.h0 > foot + 0.3 ? 0 : floorAux]);
         sheet(jm, [F.P(o.s0, 0), F.P(o.s1, 0), F.P(o.s1, -o.r), F.P(o.s0, -o.r)].map((p) => [...p, o.h1]), [0, 0, -1], j);
       }
       if (o.arch) B.archHead(F, jm, o.s0, o.s1, o.h1 - (o.s1 - o.s0) / 2, j, 0.012, Math.max(0.05, o.r));
+      if (o.fill === 'back') upright(F, jm, o.s0, o.s1, Math.max(foot, o.h0), o.h1, j, -o.r); // (a niche)
       if (o.fill === 'boards') upright(F, 'wood', o.s0, o.s1, Math.max(foot, o.h0), o.h1, [seedAt(F.P(o.s0), 8), 0, e[2], 0], -Math.max(0.03, o.r * 0.6));
       if (o.bars) for (let k = 1; k < o.bars; k++) beam(I, 'wood', T, [...F.P(o.s0 + ((o.s1 - o.s0) * k) / o.bars, -o.r), o.h0], [...F.P(o.s0 + ((o.s1 - o.s0) * k) / o.bars, -o.r), o.h1], 0.09, 0.09, [60, 2, e[2], 0]);
     }
@@ -123,7 +127,7 @@ export function roomer(I, B, life = null) {
     r.forEach((a, i) => {
       const b = r[(i + 1) % r.length], F = side(b, a);
       if (F.L < 0.05 || o.open?.includes(i)) return;
-      inner(F, h, o.walls?.[i] ?? wall, inWall(F, doors, o.reach), { top, cell, foot: lv, floorMat: floor?.mat ?? 'floor' });
+      inner(F, h, o.walls?.[i] ?? wall, inWall(F, doors, o.reach), { top, cell, foot: lv, floorMat: floor?.mat ?? 'floor', floorAux: floor?.e[3] ?? 0 });
     });
     if (floor) { if (r.length === 4) level(floor.mat, r, lv, floor.e, false, cell); else round(r, () => lv, floor.mat, floor.e, false); }
     if (ceil.kind === 'flat') {
@@ -139,7 +143,7 @@ export function roomer(I, B, life = null) {
         quad(I, ceil.mat, T, P, n.map((q) => (q * sg) / l), [[i, j], [i + 1, j], [i + 1, j + 1], [i, j + 1]], ceil.e);
       }
     }
-    if (o.kind) record(o.kind, r, o.host);
+    if (o.kind) record(o.kind, r, o.host, lv > 1 ? [lv, h + (top || ceil.kind === 'dome' ? ceil.rise : 0)] : null);
     return r;
   }
 
@@ -152,7 +156,7 @@ export function roomer(I, B, life = null) {
     const m = [-d[1], d[0]], P = (s, t) => [c[0] + d[0] * s + m[0] * t, c[1] + d[1] * s + m[1] * t];
     for (let k = 0; k < n; k++) {
       const s0 = k * run, s1 = s0 + run, lo = h0 + k * rise, hi = lo + rise;
-      quad(M, mat, T, [[...P(s0, -w / 2), lo], [...P(s0, w / 2), lo], [...P(s0, w / 2), hi], [...P(s0, -w / 2), hi]], [-d[0], -d[1], 0], [[0, lo], [w, lo], [w, hi], [0, hi]], [e[0], 0, e[2], 0]);
+      quad(M, mat, T, [[...P(s0, -w / 2), lo], [...P(s0, w / 2), lo], [...P(s0, w / 2), hi], [...P(s0, -w / 2), hi]], [-d[0], -d[1], 0], [[0, lo], [w, lo], [w, hi], [0, hi]], [e[0], 0, e[2], mat === 'slabs' ? 1 : 0]);
       quad(M, mat, T, [[...P(s0, -w / 2), hi], [...P(s0, w / 2), hi], [...P(s1, w / 2), hi], [...P(s1, -w / 2), hi]], [0, 0, 1], [[0, 0], [w, 0], [w, run], [0, run]], e);
       if (solid) for (const t of [-1, 1]) quad(M, mat, T, [[...P(s0, (t * w) / 2), h0], [...P(s1, (t * w) / 2), h0], [...P(s1, (t * w) / 2), hi], [...P(s0, (t * w) / 2), hi]], [m[0] * t, m[1] * t, 0], [[0, 0], [run, 0], [run, hi], [0, hi]], [e[0], 0, e[2], 0]);
     }
@@ -220,6 +224,6 @@ export function roomer(I, B, life = null) {
     chamber(r, { h, wall: { mat, e: [seed, 1, sure, mat === 'brick' ? 120 : 0] }, floor: { mat: floorMat, e: [seed, 2, sure, 0] }, open, kind, host });
   }
   const p2 = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]) < 0.02;
-  return { B, sheet, upright, level, round, inWall, inner, chamber, record, known, put, shelf, block, steps, climb, shop, bakery, stairway, passage, seedAt, side, I, life };
+  return { B, sheet, upright, level, round, inWall, inner, chamber, record, known, above, wells: [], put, shelf, block, steps, climb, shop, bakery, stairway, passage, seedAt, side, I, life };
 }
 export { GUESS, LIKE };

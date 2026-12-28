@@ -1311,7 +1311,7 @@ earlier builds, which had one date.
 
 **Not done:** downloading the city ahead for offline use. The apps carry all of it but four dates' light.
 
-## Phase 6: Ostia (steps 1 to 4, the ground plan, the buildings, the street level and the people, are built)
+## Phase 6: Ostia (steps 1 to 5 are built: the ground plan, the buildings, the street level, the people, and a tour, a quiz and people to follow)
 
 **Decided** (2026-12-24): the second city is Ostia, Rome's port. Most of what was made for Pompeii carries over, and it brings
 what Pompeii hasn't got: brick apartment blocks of several storeys, big warehouses, a river front. Herculaneum would have
@@ -1464,7 +1464,7 @@ room's wall now gives the room's card, on a counter's top its card and a walk up
 **Not in step 3:** people, ships, carts, sound and lamps (step 4); the upper floors and what is up the stairs; the hot baths' pools to step into; the
 theatre's fourth stair, behind a fountain the map has; today's theatre, whose rebuilt seats OpenStreetMap doesn't map; the quarter across the river.
 
-### Step 4: people, ships, carts, lamps and sound (built 2026-12-24)
+### Step 4: people, ships, carts, lamps and sound (built 2026-12-24, on the website since 2026-12-25: PR #170)
 
 **What one sees.** The town lives through its day, as Pompeii does: some 7,400 people have a home and a day of their own, about 1,000 are out at 9:00, 320 at the rest hour,
 none before midnight. Shops open and close with their boards, 634 lamps hang by doors, bars and bakeries, and what of them burns lights the street round it. 245 carts
@@ -1499,6 +1499,136 @@ phone.
 **Mended on the way.** Rooms are a stop brighter by day once one is inside. Three back lanes that led nowhere are joined to the streets, and our own lanes no longer run through houses.
 
 **Not in step 4:** people to follow by name, a tour, a quiz; guard dogs; the sound of water and oars; anyone up the stairs or in the quarter across the river.
+
+### Step 5: people to follow, a tour and a quiz (built 2026-12-25, on the website since then: PR #173)
+
+**What one sees.** "Follow…" has four people, invented but typical, each with nine to eleven stops from first light to night. Their days cross: the porter unloads the African's
+ship, the African buys a goose from the poultry seller, and at night the fireman finds the porter at the bar.
+
+| Who | What they show |
+|---|---|
+| Felix, a porter | Enslaved and hired out by the day; sacks and jars from the quay to the Great Warehouse and to the warehouse of Epagathus and Epaphroditus |
+| Cornelia Chreste, who sells poultry | Freed, with a shop of her own: her former owner, her daughter born free, her tomb |
+| Saturninus, from Africa | Free but no citizen; sees to a shipowner's business: the office, the forum, a rented room, the wind |
+| Vitalis, a fireman | Freed without full rights, which he gets by serving: drill, baths, the night round |
+
+"Tours…" has **A day in Rome's port**, 12 stops from the air at 8:45 to the lamps at 20:33, and the last one in Compare: where the sea went. **How well do you know Ostia?** asks ten of
+25 questions; "See it in 3D" goes to the place each answer is about. The tour and the quiz are also in the app's own lists. All texts are in five languages.
+
+**What is known, and where from.** Checked for this step:
+
+- **Trade:** the [Square of the Corporations](https://www.ostia-antica.org/regio2/7/7-4.htm) and its offices ([Sullecthum](https://www.ostia-antica.org/piazzale/p-s23.htm), [Carthage](https://www.ostia-antica.org/piazzale/p-s18.htm), [Sabratha](https://www.ostia-antica.org/piazzale/p-s14.htm)), the
+  [Great Warehouse](https://www.ostia-antica.org/regio2/9/9-7.htm), the [grain measurers](https://www.ostia-antica.org/regio1/19/19-1.htm), [cargoes and voyages](https://ostia-antica.org/introduction/cargoes-ships-navigation.htm), [sailing in winter](https://www.romanports.org/en/articles/human-interest/156-winter-shipping.html),
+  a [sailor's letter about the grain ships](https://www.attalus.org/docs/select1/p113.html), the [poultry shop's relief](https://www.ostia-antica.org/museum-ostia/inv-134.htm).
+- **The firemen:** their [barracks](https://ostia-antica.org/regio2/5/5-1.htm), [Claudius's cohort](https://cts.perseids.org/read/latinLit/phi1348/abo015/perseus-eng2/25), the [law on their duties](https://ostia-antica.org/dict/topics/caserma/digesta.htm), [why they were in the harbours](https://www.ostia-antica.org/dict/topics/caserma/harbours.htm), the
+  [citizenship they earned](https://en.wikipedia.org/wiki/Lex_Visellia), the [tired man's graffito](https://www.ostia-antica.org/dict/topics/caserma/graffiti-guardhouse.htm) (from a guardhouse in Rome, decades later).
+- **Enslaved, freed, foreign:** [collars](https://daily.jstor.org/slave-collars-in-ancient-rome/) (mostly of the 300s and 400s, and the story says so), [who worked in the ports](https://cambridge.org/core/journals/annales-histoire-sciences-sociales-english-edition/article/work-statuses-of-slaves-and-freedmen-in-the-great-ports-of-the-roman-world-first-century-bcesecond-century-ce/D54FA70B9F33DA6C34CD2C67A1447FF2),
+  the [estimates of the population](https://ostia-antica.org/dict/topics/population/population-composition.htm), the [edict of 212](https://en.wikipedia.org/wiki/Constitutio_Antoniniana), the [tombs by the Porta Laurentina](https://ostia-antica.org/dict/plnec/plnec.htm).
+- **Places:** the [theatre](https://www.ostia-antica.org/regio2/7/7-2.htm), the [House of Diana](https://www.ostia-antica.org/regio1/3/3-3.htm), the [bar](https://www.ostia-antica.org/regio1/2/2-5.htm), the [bakery](https://www.ostia-antica.org/regio1/3/3-1.htm), the [Seven Spheres](https://www.ostia-antica.org/regio2/8/8-6.htm) and the other [shrines of
+  Mithras](https://www.ostia-antica.org/dict/topics/mithraea/intro.htm), the [Serapeum](https://www.ostia-antica.org/regio3/17/17-4.htm), the [Forum Baths](https://www.ostia-antica.org/regio1/12/12-6.htm), the [Baths of Neptune](https://www.ostia-antica.org/regio2/4/4-2.htm), [how it was dug out](https://ostia-antica.org/dict/topics/excavations/excavations16.htm)
+  and [what became of it](https://ostia-antica.org/introduction/ostia-later.htm).
+
+**Made up.** The four people, their names and their hours. The stories say so, and where historians don't know or don't agree.
+
+**How it is made.** `ostia-lives.ts` and `ostia-life-texts.ts`, `ostia-tour.ts` and `ostia-tour-texts.ts`, `ostia-quiz.ts`; the camera, the panels and the quiz are Pompeii's code, which now asks which city
+it is in. A stop may have a way of its own (`way` in `lives.ts`) where the network of streets doesn't reach. Three places the streets didn't lead to were joined to them: the Square of the
+Guilds, the barracks' gate and the lane by the Capitolium. Sacks and jars are carried on the shoulder. `scripts/test/ostia-tour.mjs` walks the four days on the walking map and
+checks that they meet, that nobody goes through a wall or comes late, and that every stop and question leads somewhere. No new data, no downloads, no new `format`.
+
+**Speed,** on the desktop: as before (forum 7.4 ms a frame, the bar 8.3, the mill 10.7 on the full tier; the live site gave 7.4, 8.0 and 10.6 in the same hour); following someone 7.5 to 10.3. Not tried on a phone.
+
+**Not in step 5:** guard dogs; the sound of water and oars; anyone up the stairs or in the quarter across the river; tours as links.
+
+### After step 5: lanterns, and feet on the ground (built 2026-12-25)
+
+From a phone: the fireman's way to the bar was too dark, and a man in the bar's doorway floated.
+
+- **Lanterns** (`lanterns.ts`, in both cities). The streets had no lights of their own, so whoever went out at night carried a light or had one carried. Bronze lanterns, a round base and a lid with an oil lamp between
+  them and chains to hold it by, were [found at Herculaneum and Pompeii](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/SMIGRA*/Laterna.html); their panes were of horn or bladder. From about 20 minutes after sunset the four to follow, those with them and whoever is
+  followed have one, and half of the others who are out (that half is a guess). It hangs from the right hand of whoever walks or stands, and is set down beside whoever talks.
+  Up to 48 are drawn. The three nearest light the street, first of all that of whoever is followed: worked out for each point as it is drawn, without shadows, so their light goes through walls.
+- **The eye at night** opens up to 0.9 of a stop further in a narrow street with no lamp near, and less far beside lamps.
+- **Feet on the ground.** The ground's height was looked up at the middle of a 35 cm square. In the bar's doorway that lay on top of the counter's end, 46 cm up. It is now looked up right where somebody is.
+
+`scripts/test/ostia-life.mjs` checks who has a lantern and when, and that nobody stands on what is beside them. **Speed,** on the desktop: the same with and without the lanterns' light (the bar 7.5 ms a frame, the mill 9.9, the night round 7.1). Not tried on a phone.
+
+### After step 5: upstairs in two houses (checked 2026-12-26, built 2026-12-27)
+
+**Before.** 531 stairs behind street doors, all placed by rule: OpenStreetMap maps no stairs and no floors. Only their first two steps could be climbed.
+
+**What the finds say.** Hardly any upper floor is left ([houses in Ostia](https://ostia-antica.org/dict/topics/houses/houses-intro.htm)). The best evidence:
+
+| Building | Stairs | Above the ground floor |
+|---|---|---|
+| [House of the Painted Vaults](https://www.ostia-antica.org/regio3/5/5-1.htm) (about 120 to 128) | Travertine, from the street at the north-east corner; a brick altar in a niche of the landing; on to a second upper floor | A corridor with rooms on both sides, like the floor below; a short corridor to a bathroom, a kitchen with its counter and a latrine that drained to the kitchen below; brick floors in a herringbone. Generally taken for a lodging house |
+| [House of Diana](https://www.ostia-antica.org/regio1/3/3-3.htm) (about 150) | Travertine, at the south-east corner: a first flight of 16 steps, 5 left of the second; another from the Via dei Balconi | Walls about 1 m high: a hall, a room with a latrine or kitchen over the ground floor's latrine, small painted rooms, a corridor with niches for statues, a narrow balcony. The ground floor's walls, 0.9 to 1 m thick, carried more floors |
+| [Garden Houses](https://www.ostia-antica.org/regio3/9/9.htm) (from about 125) | Inner ones to the first floor, outer ones further up | Lead pipes and drains upstairs in the middle blocks, so probably latrines; four floors worked out from walls 60 cm thick |
+
+**Life upstairs.** The night watch had to tell every tenant to keep water in the flat ([Digest 1.15.3.4](https://ostia-antica.org/dict/topics/caserma/digesta.htm)). Several tenants could share one flat round a middle room, the *medianum*
+(Digest 9.3.5.2, quoted on the page on houses). Martial tells that he lived three high flights up (1.117). Furniture was found upstairs only at Herculaneum, in the
+[Casa a Graticcio](https://pompeiiinpictures.com/herculaneum/Ins%203/Herculaneum%203%2014.htm): beds, wall cupboards, a small marble table, a cupboard that was also the household shrine. No page read gives sizes, storey heights, or tells of window glass at Ostia.
+
+**Built.**
+
+1. **The House of Diana, from the street to a room under the roof.** The stairs at the south-east corner, 16 steps and 9 to the first floor. There, after the finds: the hall with its large
+   bricks and two rooms north of it (herringbone), the corridor with three niches, the long room with three doors, the corner room with two windows just above the floor, small painted rooms to
+   the west, a kitchen or lavatory over the drain, the narrow balcony. Two floors further up, closed off, and then one poor room to let, imagined and marked so, with a view down the street and over the roofs.
+2. **The House of the Painted Vaults, both floors.** The made-up shops are gone. On the ground floor: the corridor through the middle, a saloon with five windows, the bar at the north-west corner,
+   the room with the painted vault, a bathroom, a kitchen, a store under the stairs. Upstairs, by its own stairs with the altar on the landing: a corridor, seven rooms for guests, a bathroom,
+   a kitchen and a latrine. The order of the rooms on the east side isn't told on the page, so it is a guess. A later cistern is left out, and so are the erotic scenes of one room.
+3. **The other stairs** stay as they are, and nothing changes in Today.
+
+What is ours, and said on the cards: every size, the storeys' heights, the colours, the drawing and order of the pictures on the vault, the statues, the tubs, and all the furniture (after the Casa a Graticcio).
+
+**How it works.**
+
+- `upstairs.mjs` draws both houses. Their rooms are in the rooms' file, each with its floor's and its ceiling's height; `city.json` lists them under `upper`, and under `floors` where one goes from floor to floor.
+- `walk.mjs` makes one more map for each upper floor (20 cm squares, 1.7 KB for all four), in `floors-<mark>.bin`. A way goes from map to map by the stairs. Where a landing ends over the steps
+  below, the map is shut: at first a way led straight across and the walker went down instead of up.
+- Tapping a flight, on a step or on its front, goes to the next floor up, or down when seen from above. "Back to the street" and the cards work on every floor. In Today a walker upstairs is set down on the ground.
+- Two floors may meet with a crack of a centimetre between them. A walker whose frame ended right there fell through, so in these two houses nobody drops more than a step at once.
+- The pieces of a room's wall now overlap by a centimetre, in all of Ostia's rooms: against the sky a hair of daylight showed between them.
+
+**Checked in the page** (a headless browser on the desktop): up and down both houses by tapping, from the street to the top room and back, on both tiers and with WebGL 2; no step higher than 26 cm. Frame times are as on the live site
+(about 15 to 16 ms before the House of Diana at 1600 × 900, full tier; 12 to 24 ms upstairs). A phone downloads 0.3 MB more. Not tried on a phone. Seen on the way, and the same on the live site: the first look at a new part of the town can stand
+still for up to 3 seconds in a fresh browser.
+
+**Not there yet:** the Garden Houses' upper floors. Neighbours 7 to 60 m off hide the sea there, and the walls seen from them are blank in the app; those walls should get windows some time when the files are made again.
+
+### Who lives upstairs (built 2026-12-27)
+
+Fifteen people live in the two houses, each with a day from midnight to midnight. They and their days are invented, and every card says so; what the cards tell of laws, poets and finds is not.
+
+| Where | Who |
+|---|---|
+| House of Diana, under the roof | A porter, his wife who mends clothes, her father (once enslaved) and a girl who fetches the water |
+| House of Diana, first floor | The woman who rents the floor and lets its rooms, the enslaved woman who works for her, a clerk, a midwife, and Saturninus, one of the four to follow, who now has his room here |
+| House of the Painted Vaults | The innkeeper, the enslaved woman who works there, a Greek trader, two sailors, a woman waiting for a ship to Africa |
+
+**What is known, and where from.**
+
+- Under the roof: [Juvenal's third satire](https://www.poetryintranslation.com/PITBR/Latin/JuvenalSatires3.php) on the fire that the top floor hears of last, and on what a poor man named Cordus owned;
+  [Martial 12.32](https://www.tertullian.org/fathers/martial_epigrams_book12.htm) on a family put out on 1 July.
+- Renting: the Digest on a house rented whole and let room by room, and on a neighbour's building that takes the light ([19.2](https://droitromain.univ-grenoble-alpes.fr/Anglica/D19_Scott.htm)); on what is thrown
+  from windows ([9.3](https://droitromain.univ-grenoble-alpes.fr/Anglica/D9_Scott.htm)); on what innkeepers answer for ([4.9](https://droitromain.univ-grenoble-alpes.fr/Anglica/D4_Scott.htm)).
+- Guests: the [scratched walls of the House of the Painted Vaults](https://ostia-antica.org/graffiti/regio3/casa-delle-volte-dipinte/casa-delle-volte-dipinte.htm), and the Greek trader's prayer to Hermes and the ships in the
+  [House of the Aurighi](https://ostia-antica.org/graffiti/regio3/caseggiato-degli-aurighi-apartment/caseggiato-degli-aurighi-apartment.htm).
+- The midwife: the relief of [tomb 100 on the Isola Sacra](https://www.romanports.org/en/isola-sacra-tombs/tomb-100-0.html).
+
+**How it works.**
+
+- `tenants.ts` holds the places in each house (beds, seats, the hearth, the windows), the ways between them and everyone's day as a list of "until this hour, here, doing this". It finds the way from place to place, up and down the stairs.
+  Whoever goes out leaves by the street door and is back at the given hour.
+- They are drawn only for a walker within 40 m, with the farm and harbour people's code (`country.ts`). New in `gait.ts` and `tools.ts`: lying down, eating and writing; blankets, mats, brooms, water jugs, mending and bread.
+- After dark lamps burn where people sit, and whoever goes about the house carries a lantern.
+- Saturninus's room was on the ground floor by rule; following him, the camera now goes up the stairs with him.
+- Rooms no longer brighten all at once at sunrise, but over a little more than an hour.
+- No file of the town changed: this is code only.
+
+**Checked in the page** (a headless browser on the desktop, both tiers): all fifteen at their hours, a tap on each, the lamps, and Saturninus followed up and down the stairs. Frame times at 1600 × 900: 7 to 13 ms on the full tier, 2 to 4 ms on the light one.
+Not tried on a phone. `scripts/test/ostia-tenants.mjs` checks that every day hangs together, that the ways keep to the floors, that nobody walks through anybody, that there is light after dark, and the cards.
+
+**Not perfect:** a lamp's light goes through walls, and only the three nearest lamps and lanterns light a room.
 
 ## Data and permission
 
@@ -1577,6 +1707,7 @@ phone.
 | `src/city3d/day.ts`, `streets.ts`, `crowd.ts` | AD 79's people: everyone's day; the streets as a network and the ways along them; those near you, going about it, and the children's games |
 | `src/city3d/people.ts`, `walkers.ts`, `wear.ts`, `folk.ts`, `folk-look.ts`, `gait.ts` | Today's visitors; what all walkers share; what everyone wears; who is drawn, near to far; how they are drawn; how they move |
 | `scripts/data/city3d/hours.mjs`, `src/city3d/shops.ts`, `night.ts` | When each shop opens and closes; the shops' boards; the stars, the Moon and the lamps |
+| `src/city3d/lanterns.ts` | The lanterns people carry after dark, and which of them light the street |
 | `src/city3d/beast-day.ts`, `animals.ts` | The animals and carts: their trips and their day; those near you, on their way |
 | `src/city3d/lives.ts`, `life-texts.ts`, `follow.ts` | The four people to follow: their stops, their stories, the camera and the panel |
 | `src/city3d/tour-stops.ts`, `tour-texts.ts`, `tour.ts` | The guided tours: their stops, what is told there, the panel (Phase 5) |
@@ -1594,6 +1725,8 @@ phone.
 | `scripts/data/city3d/walk.mjs`, `src/city3d/walkmap.ts` | Where one can walk, worked out from the meshes (after the two builds), and the app's search for the way; its files are `walk.bin` and, outside the walls, `walk-tombs.bin`, `walk-misteri.bin` and `walk-farm.bin` |
 | `scripts/data/city3d/light.mjs`, `src/city3d/townlight.ts` | The town's light worked out ahead of time (after the two builds), and the app's look-up of it; its files are `light.*`, `sky-*`, `sun-*` and `lamps-*` beside the meshes |
 | `scripts/data/city3d/ostia/life.mjs`, `scripts/data/city3d/ships.mjs`, `src/city3d/ostia-work.ts`, `ostia-cards.ts`, `scripts/test/ostia-life.mjs` | Ostia's life (Phase 6, step 4): opening hours, lamps and their light; the ships of both harbours; who works where; what a tap tells; its checks |
+| `src/city3d/tenants.ts`, `tenant-cards.ts`, `scripts/test/ostia-tenants.mjs` | Who lives upstairs in Ostia's two houses: their places and their days, what a tap tells, their checks |
+| `src/city3d/ostia-lives.ts`, `ostia-life-texts.ts`, `ostia-tour.ts`, `ostia-tour-texts.ts`, `ostia-quiz.ts`, `scripts/test/ostia-tour.mjs` | Ostia's people to follow, its tour and its quiz (Phase 6, step 5), and their checks |
 | `src/city3d/plants.ts`, `grow.ts`, `leaves.ts` | The trees and shrubs: which version of each is drawn, how they are grown, how they are drawn |
 | `scripts/data/city3d/pompeii/build-port.mjs`, `port-texts.mjs` | What stands outside the walls, and its cards (Phase 4); its files are `port.json` and `port.bin` |
 | `scripts/data/city3d/pompeii/build-villas.mjs`, `villa-plans.mjs`, `villa-texts.mjs`, `extract-villas.mjs`, `frieze.py` | The road of tombs, the villas and the farm (Phase 4, step 3): the builder, the plans, the cards, the map's extract, the painted room's figures; the files are `villas.json`, `villas.bin` and `frieze.jpg` |

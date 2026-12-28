@@ -9,8 +9,9 @@ export interface TourStop {
   epoch?: 'now' | 'compare';
   /** The day of the farming year (the usual one if left out), and the hour. */
   date?: DateId; hour: number;
-  /** On foot: where one stands, what one looks at (plan metres: x east, y north), and how far up from level (radians). */
-  stand?: { at: XY; look: XY; up?: number };
+  /** On foot: where one stands, what one looks at (plan metres: x east, y north), how far up from level (radians), and upstairs
+   * how high the floor is. */
+  stand?: { at: XY; look: XY; up?: number; floor?: number };
   /** How much more the eye opens there, in stops: for a hall lit by the hole in its roof. */
   dim?: number;
   /** From the air: what one looks at, from where (east and north of it), and how high up. */

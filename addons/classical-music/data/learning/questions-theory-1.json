@@ -1,0 +1,4139 @@
+[
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What does 'legato' ask the player to do?",
+  "answer": "Play the notes smoothly connected",
+  "wrong": [
+   "Play the notes short and detached",
+   "Gradually get louder",
+   "Slow down gradually"
+  ],
+  "note": "From the Italian for 'tied together'.",
+  "term": "legato",
+  "example": {
+   "synth": "staccato-vs-legato"
+  }
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What does 'staccato' mean?",
+  "answer": "Short and detached",
+  "wrong": [
+   "Smooth and connected",
+   "Very loud",
+   "Held for full value"
+  ],
+  "note": "A dot above or below the note marks staccato.",
+  "term": "staccato"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What does 'piano' (p) mean as a dynamic?",
+  "answer": "Soft",
+  "wrong": [
+   "Loud",
+   "Slow",
+   "Smooth"
+  ],
+  "note": "The pianoforte was named for its ability to play soft and loud.",
+  "term": "piano-dynamic"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What does 'forte' (f) mean?",
+  "answer": "Loud",
+  "wrong": [
+   "Soft",
+   "Fast",
+   "Strongly accented and short"
+  ],
+  "term": "forte"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What does 'ff' stand for?",
+  "answer": "Fortissimo: very loud",
+  "wrong": [
+   "Forte-forte: loud then loud again",
+   "Fortepiano: loud then soft",
+   "Fine: the end"
+  ],
+  "term": "fortissimo"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What does 'pp' stand for?",
+  "answer": "Pianissimo: very soft",
+  "wrong": [
+   "Più piano: a little softer",
+   "Pizzicato: plucked",
+   "Presto possibile: as fast as possible"
+  ],
+  "term": "pianissimo"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which marking tells players to get gradually louder?",
+  "answer": "Crescendo",
+  "wrong": [
+   "Diminuendo",
+   "Ritardando",
+   "Sforzando"
+  ],
+  "note": "Shown by 'cresc.' or an opening hairpin.",
+  "term": "crescendo",
+  "example": {
+   "synth": "crescendo"
+  }
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which marking tells players to get gradually softer?",
+  "answer": "Diminuendo",
+  "wrong": [
+   "Crescendo",
+   "Accelerando",
+   "Fortepiano"
+  ],
+  "note": "Decrescendo means the same.",
+  "term": "diminuendo",
+  "example": {
+   "synth": "diminuendo"
+  }
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What does 'accelerando' mean?",
+  "answer": "Gradually getting faster",
+  "wrong": [
+   "Gradually getting slower",
+   "Gradually getting louder",
+   "Suddenly faster"
+  ],
+  "term": "accelerando",
+  "example": {
+   "synth": "accelerando"
+  }
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What does 'ritardando' mean?",
+  "answer": "Gradually getting slower",
+  "wrong": [
+   "Gradually getting faster",
+   "Gradually getting softer",
+   "Hold the note"
+  ],
+  "note": "Abbreviated rit. or ritard.",
+  "term": "ritardando",
+  "example": {
+   "synth": "ritardando"
+  }
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What does 'andante' mean?",
+  "answer": "At a walking pace",
+  "wrong": [
+   "Very fast",
+   "Very slow and broad",
+   "Lively and cheerful"
+  ],
+  "note": "From andare, 'to walk'.",
+  "term": "andante"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What does 'allegro' mean?",
+  "answer": "Fast and lively",
+  "wrong": [
+   "Slow and stately",
+   "At a walking pace",
+   "Gradually faster"
+  ],
+  "note": "Originally 'cheerful'.",
+  "term": "allegro"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What does 'adagio' mean?",
+  "answer": "Slow",
+  "wrong": [
+   "Fast",
+   "Moderate",
+   "Very fast"
+  ],
+  "note": "Literally 'at ease'.",
+  "term": "adagio"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What does 'presto' mean?",
+  "answer": "Very fast",
+  "wrong": [
+   "Very slow",
+   "Moderately slow",
+   "Suddenly soft"
+  ],
+  "term": "presto"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What does 'largo' mean?",
+  "answer": "Very slow and broad",
+  "wrong": [
+   "Very loud",
+   "Fast and lively",
+   "Smoothly connected"
+  ],
+  "note": "Italian for 'broad'.",
+  "term": "largo"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is a fermata?",
+  "answer": "A sign to hold a note or rest longer than written",
+  "wrong": [
+   "A sign to repeat from the beginning",
+   "A sudden accent",
+   "A rapid alternation of two notes"
+  ],
+  "note": "It looks like a dot under an arch.",
+  "term": "fermata",
+  "example": {
+   "synth": "fermata"
+  }
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What does 'pizzicato' tell a string player to do?",
+  "answer": "Pluck the strings with the fingers",
+  "wrong": [
+   "Play with the wood of the bow",
+   "Play with a mute",
+   "Bounce the bow"
+  ],
+  "note": "Cancelled by the word 'arco'.",
+  "term": "pizzicato",
+  "example": {
+   "synth": "pizzicato"
+  }
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What does 'arco' mean?",
+  "answer": "Play with the bow",
+  "wrong": [
+   "Pluck the strings",
+   "Play an arpeggio",
+   "Play softly"
+  ],
+  "term": "arco",
+  "example": {
+   "synth": "arco-vs-pizzicato"
+  }
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is a trill?",
+  "answer": "A rapid alternation between a note and the note above",
+  "wrong": [
+   "A slide between two notes",
+   "A held note",
+   "Plucking the strings"
+  ],
+  "note": "Marked 'tr'.",
+  "term": "trill",
+  "example": {
+   "synth": "trill"
+  }
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is a glissando?",
+  "answer": "A slide from one pitch to another",
+  "wrong": [
+   "A rapid repeated note",
+   "A short, crushed grace note",
+   "A sudden loud accent"
+  ],
+  "note": "Gershwin's Rhapsody in Blue opens with one on the clarinet.",
+  "term": "glissando",
+  "example": {
+   "synth": "glissando"
+  }
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is an arpeggio?",
+  "answer": "The notes of a chord played one after another",
+  "wrong": [
+   "All the notes of a chord played at once",
+   "A scale played very fast",
+   "A melody played backwards"
+  ],
+  "note": "From arpeggiare, to play like a harp.",
+  "term": "arpeggio",
+  "example": {
+   "synth": "arpeggio"
+  }
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is a cadenza?",
+  "answer": "A virtuoso solo passage, originally improvised, near the end of a movement",
+  "wrong": [
+   "The final chord of a piece",
+   "A slow introduction",
+   "A repeated bass line"
+  ],
+  "term": "cadenza"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What does 'a tempo' mean?",
+  "answer": "Return to the main tempo",
+  "wrong": [
+   "Play in strict time without rubato",
+   "Slow down",
+   "Speed up"
+  ],
+  "term": "a-tempo"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is rubato?",
+  "answer": "Flexible tempo, stretching and hurrying for expression",
+  "wrong": [
+   "A rapid tremolo",
+   "A very loud dynamic",
+   "A repeated rhythmic pattern"
+  ],
+  "note": "Literally 'robbed time'.",
+  "term": "rubato",
+  "example": {
+   "synth": "rubato"
+  }
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is a motif?",
+  "answer": "A short musical idea that is repeated and developed",
+  "wrong": [
+   "A complete movement",
+   "A type of dance",
+   "The last section of a sonata"
+  ],
+  "note": "Beethoven's Fifth opens with the most famous motif of all.",
+  "term": "motif"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is an ostinato?",
+  "answer": "A short pattern repeated persistently",
+  "wrong": [
+   "A sudden pause",
+   "A slow introduction",
+   "A melody without accompaniment"
+  ],
+  "note": "Italian for 'obstinate'.",
+  "term": "ostinato",
+  "example": {
+   "synth": "ostinato"
+  }
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is syncopation?",
+  "answer": "Accents on weak beats or off the beat",
+  "wrong": [
+   "Playing two notes at once",
+   "A gradual increase in speed",
+   "Repeating a phrase higher each time"
+  ],
+  "term": "syncopation",
+  "example": {
+   "synth": "syncopation"
+  }
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is a triplet?",
+  "answer": "Three notes in the time of two",
+  "wrong": [
+   "Three instruments playing together",
+   "A three-note chord",
+   "A piece in three movements"
+  ],
+  "term": "triplet",
+  "example": {
+   "synth": "triplets"
+  }
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is monophony?",
+  "answer": "A single melody with no accompaniment",
+  "wrong": [
+   "Two melodies at once",
+   "A melody with chords",
+   "Music for one instrument with orchestra"
+  ],
+  "note": "Gregorian chant is monophonic.",
+  "term": "monophony",
+  "example": {
+   "synth": "monophony"
+  }
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is homophony?",
+  "answer": "A melody supported by chords",
+  "wrong": [
+   "Several independent melodies",
+   "A single unaccompanied line",
+   "Two groups answering each other"
+  ],
+  "term": "homophony",
+  "example": {
+   "synth": "homophony"
+  }
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is polyphony?",
+  "answer": "Several independent melodic lines at once",
+  "wrong": [
+   "A melody with chordal accompaniment",
+   "A single melody sung by many",
+   "A repeated bass line"
+  ],
+  "term": "polyphony",
+  "example": {
+   "synth": "polyphony"
+  }
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is a canon?",
+  "answer": "A piece where voices enter one after another with the same melody",
+  "wrong": [
+   "A loud orchestral chord",
+   "A Catholic church service",
+   "A slow dance in triple time"
+  ],
+  "note": "A round such as 'Frère Jacques' is a canon.",
+  "term": "canon",
+  "example": {
+   "synth": "canon"
+  }
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What does 'tutti' mean?",
+  "answer": "Everyone plays",
+  "wrong": [
+   "One player alone",
+   "Play softly",
+   "Repeat from the beginning"
+  ],
+  "note": "Italian for 'all'.",
+  "term": "tutti"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is a symphony?",
+  "answer": "A large work for orchestra, usually in four movements",
+  "wrong": [
+   "A work for solo voice and piano",
+   "A sacred work for choir",
+   "A one-movement piano piece"
+  ],
+  "term": "symphony"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is a concerto?",
+  "answer": "A work for soloist and orchestra",
+  "wrong": [
+   "A work for unaccompanied choir",
+   "A staged drama sung throughout",
+   "A set of dances for keyboard"
+  ],
+  "term": "concerto"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is an opera?",
+  "answer": "A staged drama in which the words are sung",
+  "wrong": [
+   "A sacred work performed without staging",
+   "A work for string quartet",
+   "A dance performance without words"
+  ],
+  "note": "Opera was born in Florence around 1600.",
+  "term": "opera"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is an oratorio?",
+  "answer": "A large sacred work for soloists, choir and orchestra, performed without staging",
+  "wrong": [
+   "A comic opera with spoken dialogue",
+   "A piece for solo organ",
+   "A song cycle"
+  ],
+  "note": "Handel's Messiah is the most famous.",
+  "term": "oratorio"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is a lied?",
+  "answer": "A German art song for voice and piano",
+  "wrong": [
+   "A Polish dance",
+   "A French organ piece",
+   "An Italian comic opera"
+  ],
+  "note": "Plural: lieder.",
+  "term": "lied"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is a string quartet?",
+  "answer": "A work for two violins, viola and cello",
+  "wrong": [
+   "A work for four violins",
+   "A work for piano and three strings",
+   "Four movements for string orchestra"
+  ],
+  "term": "string-quartet"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is a nocturne?",
+  "answer": "A dreamy 'night piece', usually for piano",
+  "wrong": [
+   "A fast virtuoso study",
+   "A Polish dance",
+   "A sacred song"
+  ],
+  "note": "John Field invented it; Chopin perfected it.",
+  "term": "nocturne"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is an étude?",
+  "answer": "A study piece focusing on a technical skill",
+  "wrong": [
+   "An opera overture",
+   "A slow movement",
+   "A choral prelude"
+  ],
+  "term": "etude"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is a requiem?",
+  "answer": "A Mass for the dead",
+  "wrong": [
+   "A wedding march",
+   "A Christmas carol",
+   "A dance suite"
+  ],
+  "term": "requiem"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is a ballet?",
+  "answer": "A theatrical work telling a story through dance and music",
+  "wrong": [
+   "A narrative piano piece",
+   "A song for several voices",
+   "A Lutheran hymn"
+  ],
+  "term": "ballet"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is the tonic?",
+  "answer": "The home note and chord of a key",
+  "wrong": [
+   "The fifth note of the scale",
+   "Any dissonant chord",
+   "The loudest note in a piece"
+  ],
+  "term": "tonic"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is a cadence?",
+  "answer": "A chord progression that ends a phrase",
+  "wrong": [
+   "A fast passage for the soloist",
+   "A type of dance",
+   "An instrument of the percussion family"
+  ],
+  "note": "From Latin cadere, to fall.",
+  "term": "cadence"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which cadence moves from dominant to tonic (V–I)?",
+  "answer": "Perfect cadence",
+  "wrong": [
+   "Plagal cadence",
+   "Imperfect cadence",
+   "Interrupted cadence"
+  ],
+  "term": "perfect-cadence",
+  "example": {
+   "synth": "cadence-perfect"
+  }
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which cadence is known as the 'Amen' cadence?",
+  "answer": "Plagal cadence (IV–I)",
+  "wrong": [
+   "Perfect cadence (V–I)",
+   "Imperfect cadence (I–V)",
+   "Interrupted cadence (V–vi)"
+  ],
+  "term": "plagal-cadence",
+  "example": {
+   "synth": "cadence-plagal"
+  }
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What does 'unison' mean?",
+  "answer": "Everyone performs the same notes together",
+  "wrong": [
+   "Everyone plays different melodies",
+   "One player alone",
+   "Two groups alternating"
+  ],
+  "term": "unison",
+  "example": {
+   "synth": "unison-vs-harmony"
+  }
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is a key signature?",
+  "answer": "The sharps or flats at the start of each staff",
+  "wrong": [
+   "The numbers that show beats per bar",
+   "The composer's name on the score",
+   "The final chord of a piece"
+  ],
+  "term": "key-signature"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is the 'damper pedal' on a piano?",
+  "answer": "The right pedal, which lets notes keep ringing",
+  "wrong": [
+   "The left pedal, which makes the sound softer",
+   "A lever that tunes the strings",
+   "The lid of the piano"
+  ],
+  "term": "damper-pedal"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is an Alberti bass?",
+  "answer": "A broken-chord accompaniment pattern in the left hand",
+  "wrong": [
+   "A very low string instrument",
+   "A repeated bass line in a Baroque chaconne",
+   "A type of bass voice"
+  ],
+  "note": "Named after Domenico Alberti.",
+  "term": "alberti-bass",
+  "example": {
+   "synth": "alberti-bass"
+  }
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is a melisma?",
+  "answer": "Many notes sung on one syllable",
+  "wrong": [
+   "One note per syllable",
+   "Speaking in rhythm",
+   "Singing without words"
+  ],
+  "term": "melisma",
+  "example": {
+   "synth": "melisma"
+  }
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is a waltz?",
+  "answer": "A dance in triple time with a strong first beat",
+  "wrong": [
+   "A march in duple time",
+   "A Polish dance with accents on the third beat",
+   "A slow sacred song"
+  ],
+  "term": "waltz"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is an overture?",
+  "answer": "An orchestral introduction to an opera or play",
+  "wrong": [
+   "The final chorus of an oratorio",
+   "A solo song in an opera",
+   "A short dance in a suite"
+  ],
+  "term": "overture"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is an aria?",
+  "answer": "A lyrical song for solo voice in an opera or oratorio",
+  "wrong": [
+   "The spoken part of an opera",
+   "A piece for full choir",
+   "An instrumental interlude"
+  ],
+  "term": "aria"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What is recitative?",
+  "answer": "Speech-like singing that moves the story along",
+  "wrong": [
+   "A wordless vocal exercise",
+   "A very high soprano passage",
+   "A chorus sung in unison"
+  ],
+  "term": "recitative"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "truefalse",
+  "q": "'Diminuendo' and 'decrescendo' mean the same thing.",
+  "answer": true,
+  "note": "Both mean gradually getting softer.",
+  "term": "diminuendo"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "truefalse",
+  "q": "'Presto' is slower than 'andante'.",
+  "answer": false,
+  "note": "Presto is very fast; andante is a walking pace.",
+  "term": "presto"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "truefalse",
+  "q": "A tie joins two notes of different pitch.",
+  "answer": false,
+  "note": "A tie joins notes of the same pitch; a slur joins different pitches.",
+  "term": "tie"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "truefalse",
+  "q": "A fermata tells the performer to hold a note longer than written.",
+  "answer": true,
+  "term": "fermata"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "truefalse",
+  "q": "Gregorian chant is an example of homophony.",
+  "answer": false,
+  "note": "Chant is monophonic: a single unaccompanied line.",
+  "term": "monophony"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "truefalse",
+  "q": "Sforzando means a sudden strong accent on a note or chord.",
+  "answer": true,
+  "term": "sforzando"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "order",
+  "q": "Put these tempo marks in order from slowest to fastest.",
+  "things": [
+   {
+    "text": "Largo",
+    "value": 1
+   },
+   {
+    "text": "Andante",
+    "value": 2
+   },
+   {
+    "text": "Allegro",
+    "value": 3
+   },
+   {
+    "text": "Presto",
+    "value": 4
+   }
+  ],
+  "note": "Largo is broad and slow; presto very fast.",
+  "term": "largo"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "order",
+  "q": "Put these dynamics in order from softest to loudest.",
+  "things": [
+   {
+    "text": "Pianissimo (pp)",
+    "value": 1
+   },
+   {
+    "text": "Piano (p)",
+    "value": 2
+   },
+   {
+    "text": "Mezzo forte (mf)",
+    "value": 3
+   },
+   {
+    "text": "Fortissimo (ff)",
+    "value": 4
+   }
+  ],
+  "term": "pianissimo"
+ },
+ {
+  "quiz": "terms-1",
+  "level": 1,
+  "type": "order",
+  "q": "Arrange these tempo marks from the slowest to the fastest.",
+  "things": [
+   {
+    "text": "Adagio",
+    "value": 1
+   },
+   {
+    "text": "Moderato",
+    "value": 2
+   },
+   {
+    "text": "Allegro",
+    "value": 3
+   },
+   {
+    "text": "Prestissimo",
+    "value": 4
+   }
+  ],
+  "term": "adagio"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What does 'andantino' usually mean today?",
+  "answer": "A little quicker than andante",
+  "wrong": [
+   "Much slower than andante",
+   "Exactly the same as andante",
+   "Very fast"
+  ],
+  "note": "Even Beethoven was unsure whether it meant faster or slower.",
+  "term": "andantino"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What does 'allegretto' mean?",
+  "answer": "Moderately fast, lighter than allegro",
+  "wrong": [
+   "Faster than presto",
+   "Slow and solemn",
+   "Gradually getting faster"
+  ],
+  "term": "allegretto"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What does 'stringendo' mean?",
+  "answer": "Pressing forward, getting faster and tenser",
+  "wrong": [
+   "Gradually softer",
+   "Played on the strings only",
+   "Slowing down to a stop"
+  ],
+  "term": "stringendo"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is the difference between ritenuto and ritardando?",
+  "answer": "Ritenuto slows at once; ritardando slows gradually",
+  "wrong": [
+   "Ritenuto is faster; ritardando slower",
+   "Ritenuto is for strings only",
+   "There is no difference in any edition"
+  ],
+  "term": "ritenuto"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What does 'alla breve' mean?",
+  "answer": "Cut time: two half-note beats per bar",
+  "wrong": [
+   "Play as briefly as possible",
+   "Very short staccato",
+   "Three beats per bar"
+  ],
+  "term": "alla-breve"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What does 'subito piano' ask for?",
+  "answer": "Suddenly soft",
+  "wrong": [
+   "Gradually soft",
+   "Soft and slow",
+   "Slightly louder"
+  ],
+  "term": "subito"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What does 'fp' (fortepiano) mean as a dynamic?",
+  "answer": "Loud, then immediately soft",
+  "wrong": [
+   "Soft, then immediately loud",
+   "Moderately loud",
+   "Play on the fortepiano"
+  ],
+  "term": "fortepiano-dynamic",
+  "example": {
+   "synth": "fortepiano"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What does 'morendo' mean?",
+  "answer": "Dying away",
+  "wrong": [
+   "More and more",
+   "Slightly faster",
+   "Strongly accented"
+  ],
+  "term": "morendo"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What are terraced dynamics?",
+  "answer": "Sudden shifts between loud and soft levels",
+  "wrong": [
+   "Long gradual crescendos",
+   "Very soft playing throughout",
+   "Dynamics written as numbers"
+  ],
+  "note": "Typical of Baroque music.",
+  "term": "terraced-dynamics",
+  "example": {
+   "synth": "terraced-dynamics"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What does 'tenuto' mean?",
+  "answer": "Hold the note for its full value, slightly stressed",
+  "wrong": [
+   "Play the note very short",
+   "Slide to the next note",
+   "Repeat the note quickly"
+  ],
+  "term": "tenuto",
+  "example": {
+   "synth": "tenuto"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is portato?",
+  "answer": "Notes gently separated under a slur",
+  "wrong": [
+   "Notes slid together",
+   "Notes plucked",
+   "Notes played with the wood of the bow"
+  ],
+  "term": "portato"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is a mordent?",
+  "answer": "A quick alternation: main note, neighbour, main note",
+  "wrong": [
+   "A long trill ending with a turn",
+   "A slide over many notes",
+   "A held note under a fermata"
+  ],
+  "term": "mordent",
+  "example": {
+   "synth": "mordent"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is an appoggiatura?",
+  "answer": "A dissonant 'leaning' note on the beat that resolves by step",
+  "wrong": [
+   "A crushed grace note with no time value",
+   "A note held over into the next chord",
+   "A note an octave higher"
+  ],
+  "term": "appoggiatura",
+  "example": {
+   "synth": "appoggiatura-melodic"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is an acciaccatura?",
+  "answer": "A very quick 'crushed' grace note",
+  "wrong": [
+   "A long leaning note",
+   "A sustained bass note",
+   "A note sung in falsetto"
+  ],
+  "term": "acciaccatura",
+  "example": {
+   "synth": "acciaccatura"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is a turn?",
+  "answer": "A four-note figure circling around a main note",
+  "wrong": [
+   "A sudden change of key",
+   "A repeated bass pattern",
+   "A change of bow direction"
+  ],
+  "term": "turn",
+  "example": {
+   "synth": "turn"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is portamento?",
+  "answer": "An expressive slide between two notes",
+  "wrong": [
+   "A very fast scale",
+   "A held note with a crescendo",
+   "A piece for organ"
+  ],
+  "term": "portamento",
+  "example": {
+   "synth": "portamento"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What does 'col legno' mean?",
+  "answer": "Play with the wood of the bow",
+  "wrong": [
+   "Play with a mute",
+   "Play near the bridge",
+   "Play very softly"
+  ],
+  "note": "Holst's 'Mars' opens col legno.",
+  "term": "col-legno"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What does 'con sordino' mean?",
+  "answer": "With a mute",
+  "wrong": [
+   "Without the bow",
+   "With great feeling",
+   "With the left hand only"
+  ],
+  "term": "con-sordino"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is a double stop?",
+  "answer": "Playing two notes at once on a string instrument",
+  "wrong": [
+   "Stopping twice in a phrase",
+   "Two fermatas in a row",
+   "Two players on one part"
+  ],
+  "term": "double-stop"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "How are string harmonics produced?",
+  "answer": "By lightly touching the string at a node",
+  "wrong": [
+   "By pressing very hard",
+   "By bowing below the bridge",
+   "By retuning the string"
+  ],
+  "term": "harmonics"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is tremolo on a string instrument?",
+  "answer": "Rapid repetition of a note with the bow",
+  "wrong": [
+   "Bouncing the bow off the string",
+   "Plucking two strings at once",
+   "A slide between notes"
+  ],
+  "term": "tremolo",
+  "example": {
+   "synth": "tremolo"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is the una corda pedal?",
+  "answer": "The left (soft) pedal",
+  "wrong": [
+   "The right (sustaining) pedal",
+   "The middle (sostenuto) pedal",
+   "An organ pedal"
+  ],
+  "note": "Italian for 'one string'.",
+  "term": "una-corda"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is a prepared piano?",
+  "answer": "A piano with objects placed between its strings",
+  "wrong": [
+   "A piano tuned for a concert",
+   "A piano with its lid removed",
+   "An electronic keyboard"
+  ],
+  "note": "Invented by John Cage in 1940.",
+  "term": "prepared-piano"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is coloratura?",
+  "answer": "Florid, agile singing with runs and trills",
+  "wrong": [
+   "Singing half-spoken",
+   "Singing in falsetto",
+   "Very loud chest-voice singing"
+  ],
+  "term": "coloratura"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is vocalise?",
+  "answer": "Wordless singing on a vowel",
+  "wrong": [
+   "Speaking over music",
+   "A chant on one note",
+   "Singing in unison"
+  ],
+  "note": "Rachmaninoff wrote a famous one.",
+  "term": "vocalise"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Who was a castrato?",
+  "answer": "A male singer castrated before puberty to keep a high voice",
+  "wrong": [
+   "A low female voice",
+   "A boy chorister",
+   "A singer of comic roles"
+  ],
+  "term": "castrato"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is a phrase in music?",
+  "answer": "A musical 'sentence' usually ending with a cadence",
+  "wrong": [
+   "A complete movement",
+   "A single chord",
+   "A tempo marking"
+  ],
+  "term": "phrase"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is a period?",
+  "answer": "A pair of phrases: antecedent and consequent",
+  "wrong": [
+   "A historical era",
+   "A long rest",
+   "The last note of a piece"
+  ],
+  "term": "period"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is a sequence?",
+  "answer": "A pattern repeated at successively higher or lower pitches",
+  "wrong": [
+   "A set of dances",
+   "A series of fermatas",
+   "A piece played twice"
+  ],
+  "term": "sequence",
+  "example": {
+   "synth": "melodic-sequence"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is melodic inversion?",
+  "answer": "A melody turned upside down",
+  "wrong": [
+   "A melody played backwards",
+   "A melody in longer notes",
+   "A melody played by a lower instrument"
+  ],
+  "term": "inversion",
+  "example": {
+   "synth": "inversion"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is retrograde?",
+  "answer": "A melody played backwards",
+  "wrong": [
+   "A melody upside down",
+   "A melody in shorter notes",
+   "A melody repeated higher"
+  ],
+  "term": "retrograde",
+  "example": {
+   "synth": "retrograde"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is augmentation?",
+  "answer": "A theme presented in longer note values",
+  "wrong": [
+   "A theme played louder",
+   "A theme with extra notes added",
+   "A theme in a higher key"
+  ],
+  "term": "augmentation",
+  "example": {
+   "synth": "augmentation"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is a hemiola?",
+  "answer": "Two bars of triple time felt as three of duple time",
+  "wrong": [
+   "A half-step dissonance",
+   "A dotted rhythm",
+   "A rest of half a beat"
+  ],
+  "note": "Greek for 'one and a half'.",
+  "term": "hemiola",
+  "example": {
+   "synth": "hemiola"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is an anacrusis?",
+  "answer": "An upbeat before the first strong beat",
+  "wrong": [
+   "A sudden accent on the last beat",
+   "A chord with a missing fifth",
+   "A final chord held long"
+  ],
+  "term": "anacrusis"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which time signature is a compound meter?",
+  "answer": "6/8",
+  "wrong": [
+   "3/4",
+   "2/4",
+   "4/4"
+  ],
+  "term": "compound-meter"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is the dominant of a key?",
+  "answer": "The fifth note of the scale and its chord",
+  "wrong": [
+   "The fourth note of the scale",
+   "The home note",
+   "The seventh note"
+  ],
+  "term": "dominant"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is the subdominant?",
+  "answer": "The fourth degree of the scale and its chord",
+  "wrong": [
+   "The second degree",
+   "The fifth degree",
+   "The note below the tonic"
+  ],
+  "term": "subdominant"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is a triad?",
+  "answer": "A three-note chord of root, third and fifth",
+  "wrong": [
+   "Any three-movement work",
+   "A group of three players",
+   "Three notes played in a row"
+  ],
+  "term": "triad",
+  "example": {
+   "synth": "chord-major"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is a suspension?",
+  "answer": "A note held over into a new chord where it clashes, then resolves down",
+  "wrong": [
+   "A sudden silence",
+   "A chord with no third",
+   "A note held by a fermata"
+  ],
+  "term": "suspension",
+  "example": {
+   "synth": "suspension"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is a pedal point?",
+  "answer": "A sustained bass note under changing harmonies",
+  "wrong": [
+   "A note played with the foot",
+   "A short rest",
+   "A rapidly repeated melody"
+  ],
+  "term": "pedal-point",
+  "example": {
+   "synth": "pedal-point"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is an imperfect cadence?",
+  "answer": "A phrase ending on the dominant chord",
+  "wrong": [
+   "A phrase ending on the tonic",
+   "V moving to vi",
+   "IV moving to I"
+  ],
+  "term": "imperfect-cadence",
+  "example": {
+   "synth": "cadence-imperfect"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is an interrupted cadence?",
+  "answer": "Dominant moving to an unexpected chord, usually vi",
+  "wrong": [
+   "Dominant to tonic",
+   "Subdominant to tonic",
+   "Tonic to dominant"
+  ],
+  "term": "interrupted-cadence",
+  "example": {
+   "synth": "cadence-interrupted"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is a Picardy third?",
+  "answer": "A major final chord in a minor-key piece",
+  "wrong": [
+   "A minor final chord in a major key",
+   "A third added above the melody",
+   "A chord built on the third degree"
+  ],
+  "term": "picardy-third",
+  "example": {
+   "synth": "cadence-picardy"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is modulation?",
+  "answer": "Changing from one key to another",
+  "wrong": [
+   "Changing the tempo",
+   "Changing the dynamics",
+   "Changing instruments"
+  ],
+  "term": "modulation",
+  "example": {
+   "synth": "modulation-dominant"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is a pivot chord?",
+  "answer": "A chord shared by two keys, used to modulate",
+  "wrong": [
+   "The final chord of a piece",
+   "A chord played on the beat",
+   "A chord with a pedal"
+  ],
+  "term": "pivot-chord"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which pair are relative keys?",
+  "answer": "C major and A minor",
+  "wrong": [
+   "C major and C minor",
+   "C major and G major",
+   "A minor and E minor"
+  ],
+  "note": "Relative keys share a key signature.",
+  "term": "relative-key"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which pair are parallel keys?",
+  "answer": "D major and D minor",
+  "wrong": [
+   "D major and B minor",
+   "D major and A major",
+   "D minor and F major"
+  ],
+  "note": "Parallel keys share a tonic.",
+  "term": "parallel-key"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is basso continuo?",
+  "answer": "A Baroque bass line with improvised keyboard chords",
+  "wrong": [
+   "A sustained drone",
+   "A very long bass solo",
+   "A choir of bass voices"
+  ],
+  "term": "basso-continuo",
+  "example": {
+   "synth": "basso-continuo"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is the circle of fifths?",
+  "answer": "An arrangement of keys a fifth apart, adding one sharp or flat each step",
+  "wrong": [
+   "A round sung by five voices",
+   "A circle of five dancers",
+   "A five-note scale"
+  ],
+  "term": "circle-of-fifths",
+  "example": {
+   "synth": "circle-of-fifths"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is the pentatonic scale?",
+  "answer": "A five-note scale without semitones",
+  "wrong": [
+   "A scale of whole tones",
+   "A scale with eight notes",
+   "A scale with all twelve notes"
+  ],
+  "term": "pentatonic-scale",
+  "example": {
+   "synth": "scale-pentatonic"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is the whole-tone scale?",
+  "answer": "A six-note scale made entirely of whole steps",
+  "wrong": [
+   "A seven-note major scale",
+   "A scale of semitones",
+   "A five-note folk scale"
+  ],
+  "term": "whole-tone-scale",
+  "example": {
+   "synth": "scale-whole-tone"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is a fugue?",
+  "answer": "A contrapuntal piece in which a subject enters in each voice in turn",
+  "wrong": [
+   "A song with repeated verses",
+   "A dance in triple time",
+   "A slow orchestral introduction"
+  ],
+  "note": "Latin fuga: flight.",
+  "term": "fugue",
+  "example": {
+   "synth": "form-fugue"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is a cantus firmus?",
+  "answer": "A pre-existing melody used as the basis of a polyphonic work",
+  "wrong": [
+   "A loud church bell",
+   "A type of bass voice",
+   "A fast final movement"
+  ],
+  "term": "cantus-firmus",
+  "example": {
+   "synth": "cantus-firmus"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is heterophony?",
+  "answer": "Several simultaneous variants of the same melody",
+  "wrong": [
+   "A single melody alone",
+   "Melody with chords",
+   "Two different keys at once"
+  ],
+  "term": "heterophony",
+  "example": {
+   "synth": "heterophony"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is antiphony?",
+  "answer": "Two groups of performers alternating",
+  "wrong": [
+   "Singing in falsetto",
+   "A very slow chant",
+   "Music without harmony"
+  ],
+  "term": "antiphony",
+  "example": {
+   "synth": "antiphony"
+  }
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is a leitmotif?",
+  "answer": "A recurring musical idea linked to a character or idea",
+  "wrong": [
+   "The main tune of an overture",
+   "A final chorus",
+   "A short dance"
+  ],
+  "note": "Wagner's Ring is built on them.",
+  "term": "leitmotif"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is the galant style?",
+  "answer": "A light, elegant mid-18th-century style with simple accompaniments",
+  "wrong": [
+   "A Romantic style of heroic music",
+   "Medieval chant",
+   "A style of 20th-century jazz"
+  ],
+  "term": "galant"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is bel canto?",
+  "answer": "Italian singing of beauty and agility, and the opera of Rossini, Bellini and Donizetti",
+  "wrong": [
+   "German speech-song",
+   "French court ballet",
+   "English church music"
+  ],
+  "term": "bel-canto"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "choice",
+  "q": "What is a toccata?",
+  "answer": "A virtuoso keyboard piece showing off the player's touch",
+  "wrong": [
+   "A slow vocal piece",
+   "A Polish dance",
+   "A work for string quartet"
+  ],
+  "note": "Italian toccare: to touch.",
+  "term": "toccata"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "truefalse",
+  "q": "In Baroque practice, trills usually begin on the upper note.",
+  "answer": true,
+  "term": "trill"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "truefalse",
+  "q": "Pizzicato was first used in the 20th century.",
+  "answer": false,
+  "note": "Monteverdi used it in 1624.",
+  "term": "pizzicato"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "truefalse",
+  "q": "A seventh chord has four different notes.",
+  "answer": true,
+  "term": "seventh-chord"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "truefalse",
+  "q": "The relative minor of G major is E minor.",
+  "answer": true,
+  "term": "relative-key"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "truefalse",
+  "q": "The plagal cadence goes from dominant to tonic.",
+  "answer": false,
+  "note": "Plagal is IV–I; V–I is the perfect cadence.",
+  "term": "plagal-cadence"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "order",
+  "q": "Order these less common tempo marks, slowest first.",
+  "things": [
+   {
+    "text": "Lento",
+    "value": 1
+   },
+   {
+    "text": "Andantino",
+    "value": 2
+   },
+   {
+    "text": "Allegretto",
+    "value": 3
+   },
+   {
+    "text": "Vivace",
+    "value": 4
+   }
+  ],
+  "term": "allegretto"
+ },
+ {
+  "quiz": "terms-2",
+  "level": 2,
+  "type": "order",
+  "q": "Put these steps of a suspension in the right order.",
+  "things": [
+   {
+    "text": "Preparation",
+    "value": 1
+   },
+   {
+    "text": "Suspension (dissonance)",
+    "value": 2
+   },
+   {
+    "text": "Resolution",
+    "value": 3
+   },
+   {
+    "text": "Next chord",
+    "value": 4
+   }
+  ],
+  "term": "suspension"
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What does 'l'istesso tempo' mean?",
+  "answer": "The beat keeps the same speed despite a new time signature",
+  "wrong": [
+   "Return to the first tempo",
+   "Play the passage twice",
+   "Slow down slightly"
+  ],
+  "term": "listesso-tempo"
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What is sul ponticello?",
+  "answer": "Bowing very near the bridge for a glassy sound",
+  "wrong": [
+   "Bowing over the fingerboard",
+   "Plucking near the bridge",
+   "Playing with a mute"
+  ],
+  "term": "sul-ponticello"
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What is sul tasto?",
+  "answer": "Bowing over the fingerboard for a soft, veiled sound",
+  "wrong": [
+   "Bowing on the bridge",
+   "Striking the strings with the wood",
+   "Bouncing the bow"
+  ],
+  "note": "Also called flautando.",
+  "term": "sul-tasto"
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What is scordatura?",
+  "answer": "Retuning the strings of an instrument",
+  "wrong": [
+   "Playing out of tune by mistake",
+   "Playing two strings at once",
+   "Muting the strings"
+  ],
+  "note": "Saint-Saëns retunes the soloist's E string in Danse macabre.",
+  "term": "scordatura"
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What is spiccato?",
+  "answer": "A bowing in which the bow bounces off the string",
+  "wrong": [
+   "Bowing near the bridge",
+   "Bowing with the wood",
+   "Plucking the string"
+  ],
+  "term": "spiccato"
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What is flutter-tonguing?",
+  "answer": "Rolling an R while blowing a wind instrument",
+  "wrong": [
+   "Breathing in through the nose while playing",
+   "Playing two notes at once",
+   "Tonguing very slowly"
+  ],
+  "term": "flutter-tonguing"
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What is circular breathing?",
+  "answer": "Inhaling through the nose while pushing air from the cheeks",
+  "wrong": [
+   "Breathing between every note",
+   "Singing while playing",
+   "Breathing in time with the conductor"
+  ],
+  "term": "circular-breathing"
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What is Sprechstimme?",
+  "answer": "A vocal style between speech and song",
+  "wrong": [
+   "Wordless singing",
+   "Very high falsetto",
+   "Choral chant on one note"
+  ],
+  "note": "Schoenberg's Pierrot lunaire is the classic example.",
+  "term": "sprechstimme"
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What is messa di voce?",
+  "answer": "A sustained note that swells and fades",
+  "wrong": [
+   "A short, crushed grace note",
+   "A sung recitative",
+   "A falsetto passage"
+  ],
+  "term": "messa-di-voce"
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What is isorhythm?",
+  "answer": "A repeating rhythmic pattern combined with a repeating pitch series",
+  "wrong": [
+   "Equal note values throughout",
+   "A rhythm shared by all voices",
+   "Rhythm in compound time"
+  ],
+  "note": "Typical of the 14th-century motet.",
+  "term": "isorhythm"
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "In isorhythm, what is the 'talea'?",
+  "answer": "The repeating rhythmic pattern",
+  "wrong": [
+   "The repeating pitch series",
+   "The top voice",
+   "The final cadence"
+  ],
+  "note": "The pitch series is the 'color'.",
+  "term": "isorhythm"
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What is a Neapolitan sixth chord?",
+  "answer": "A major chord on the flattened second degree, usually in first inversion",
+  "wrong": [
+   "A chord built on the sixth degree",
+   "An augmented sixth chord",
+   "A chord of stacked sixths"
+  ],
+  "term": "neapolitan-sixth",
+  "example": {
+   "synth": "chord-neapolitan"
+  }
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "In C minor, which chord is the Neapolitan?",
+  "answer": "D-flat major",
+  "wrong": [
+   "D major",
+   "A-flat major",
+   "F minor"
+  ],
+  "term": "neapolitan-sixth"
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "How does the interval of an augmented sixth normally resolve?",
+  "answer": "Outward to an octave on the dominant",
+  "wrong": [
+   "Inward to a unison on the tonic",
+   "Down to a fifth",
+   "Up to a ninth"
+  ],
+  "term": "augmented-sixth",
+  "example": {
+   "synth": "chord-augmented-6th"
+  }
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Which augmented sixth chord sounds identical to a dominant seventh?",
+  "answer": "German sixth",
+  "wrong": [
+   "Italian sixth",
+   "French sixth",
+   "Neapolitan sixth"
+  ],
+  "term": "augmented-sixth"
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Why can a diminished seventh chord resolve to so many keys?",
+  "answer": "It is symmetrical, made of equal minor thirds",
+  "wrong": [
+   "It contains all twelve notes",
+   "It has no third",
+   "It is always in root position"
+  ],
+  "term": "diminished-seventh",
+  "example": {
+   "synth": "chord-diminished-7th"
+  }
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Which notes make up the Tristan chord in its usual spelling?",
+  "answer": "F, B, D-sharp, G-sharp",
+  "wrong": [
+   "C, E, G, B-flat",
+   "F, A, C, E",
+   "D, F, A-flat, C-flat"
+  ],
+  "term": "tristan-chord",
+  "example": {
+   "synth": "chord-tristan"
+  }
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Which composer's work opens with the Tristan chord?",
+  "answer": "Richard Wagner",
+  "wrong": [
+   "Richard Strauss",
+   "Gustav Mahler",
+   "Claude Debussy"
+  ],
+  "term": "tristan-chord"
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What is tonicization?",
+  "answer": "Briefly treating a chord as a temporary tonic",
+  "wrong": [
+   "Returning to the tonic at the end",
+   "Tuning to the tonic",
+   "Doubling the tonic note"
+  ],
+  "term": "tonicization",
+  "example": {
+   "synth": "tonicization"
+  }
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What does 'enharmonic' describe?",
+  "answer": "Notes that sound the same but are spelled differently",
+  "wrong": [
+   "Notes an octave apart",
+   "Notes that clash",
+   "Notes of the harmonic series"
+  ],
+  "term": "enharmonic"
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What is a Phrygian cadence?",
+  "answer": "iv6–V in a minor key, with the bass falling a semitone",
+  "wrong": [
+   "V–I in a major key",
+   "IV–I in a minor key",
+   "V–vi in a major key"
+  ],
+  "term": "phrygian-cadence",
+  "example": {
+   "synth": "cadence-phrygian"
+  }
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What is quartal harmony?",
+  "answer": "Chords built from stacked fourths",
+  "wrong": [
+   "Harmony in four voices",
+   "Chords on the fourth degree",
+   "Music in 4/4 time"
+  ],
+  "term": "quartal-harmony",
+  "example": {
+   "synth": "chord-quartal"
+  }
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What is the octatonic scale?",
+  "answer": "An eight-note scale alternating semitones and whole tones",
+  "wrong": [
+   "A scale spanning eight octaves",
+   "A major scale with an added note",
+   "A scale of eight whole tones"
+  ],
+  "term": "octatonic-scale",
+  "example": {
+   "synth": "scale-octatonic"
+  }
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "How many basic forms of a twelve-tone row are there (before transposition)?",
+  "answer": "Four: prime, inversion, retrograde, retrograde inversion",
+  "wrong": [
+   "Two: prime and inversion",
+   "Twelve: one per pitch",
+   "Forty-eight"
+  ],
+  "note": "Transposed to twelve levels they give 48 forms.",
+  "term": "twelve-tone-row",
+  "example": {
+   "synth": "twelve-tone-row"
+  }
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What does total serialism add to twelve-tone technique?",
+  "answer": "Series also control durations, dynamics and articulation",
+  "wrong": [
+   "Chance operations",
+   "Electronic sounds",
+   "Tonal cadences"
+  ],
+  "term": "serialism"
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Who systematised pitch-class set theory in 'The Structure of Atonal Music' (1973)?",
+  "answer": "Allen Forte",
+  "wrong": [
+   "Heinrich Schenker",
+   "Arnold Schoenberg",
+   "Hugo Riemann"
+  ],
+  "term": "set-theory"
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What is the Ursatz in Schenkerian analysis?",
+  "answer": "The fundamental structure: a descending line over I–V–I",
+  "wrong": [
+   "The first theme of a sonata",
+   "The original manuscript",
+   "A row of twelve notes"
+  ],
+  "term": "schenkerian-analysis"
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Which theorist named the harmonic functions tonic, dominant and subdominant in the 1890s?",
+  "answer": "Hugo Riemann",
+  "wrong": [
+   "Jean-Philippe Rameau",
+   "Johann Joseph Fux",
+   "Allen Forte"
+  ],
+  "term": "functional-harmony"
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What is a tonal answer in a fugue?",
+  "answer": "An answer adjusted so that it stays within the home key",
+  "wrong": [
+   "An exact transposition of the subject",
+   "The subject in the tonic",
+   "A free counter-melody"
+  ],
+  "term": "answer"
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What is a stretto in a fugue?",
+  "answer": "Overlapping entries of the subject",
+  "wrong": [
+   "A section without the subject",
+   "The final chord",
+   "A slow introduction"
+  ],
+  "term": "stretto",
+  "example": {
+   "synth": "form-fugue",
+   "start": 27,
+   "end": 33
+  }
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What is fauxbourdon?",
+  "answer": "Fifteenth-century chains of parallel six-three chords",
+  "wrong": [
+   "A bass instrument",
+   "A false recapitulation",
+   "A French dance"
+  ],
+  "term": "fauxbourdon",
+  "example": {
+   "synth": "fauxbourdon"
+  }
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What is hocket?",
+  "answer": "A melody split between voices that alternate notes",
+  "wrong": [
+   "A rhythmic mode",
+   "A type of organum",
+   "A sustained drone"
+  ],
+  "note": "From the Old French for 'hiccup'.",
+  "term": "hocket",
+  "example": {
+   "synth": "hocket"
+  }
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What is Klangfarbenmelodie?",
+  "answer": "A melody of changing tone colours passed between instruments",
+  "wrong": [
+   "A melody in parallel thirds",
+   "A folk melody",
+   "A melody over a drone"
+  ],
+  "note": "Coined by Schoenberg in 1911.",
+  "term": "klangfarbenmelodie",
+  "example": {
+   "synth": "klangfarbenmelodie"
+  }
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What is a false recapitulation?",
+  "answer": "The main theme returning early in the wrong key during the development",
+  "wrong": [
+   "A recapitulation with no second theme",
+   "A repeat of the exposition",
+   "A coda that sounds like a new piece"
+  ],
+  "term": "false-recapitulation",
+  "example": {
+   "synth": "form-sonata",
+   "start": 47,
+   "end": 58
+  }
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "What is Empfindsamkeit?",
+  "answer": "C. P. E. Bach's 'sensitive style' of sudden emotional contrasts",
+  "wrong": [
+   "Wagner's music drama",
+   "A Viennese dance",
+   "French Baroque ornamentation"
+  ],
+  "term": "empfindsamkeit"
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Which composer founded musique concrète in 1948?",
+  "answer": "Pierre Schaeffer",
+  "wrong": [
+   "Pierre Boulez",
+   "Karlheinz Stockhausen",
+   "Edgard Varèse"
+  ],
+  "term": "musique-concrete"
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "choice",
+  "q": "Spectralism builds music from what?",
+  "answer": "The acoustic spectrum (overtones) of sounds",
+  "wrong": [
+   "Chance operations with dice",
+   "Folk songs",
+   "Twelve-tone rows"
+  ],
+  "term": "spectralism"
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "truefalse",
+  "q": "Mean-tone temperament makes all 24 keys equally usable.",
+  "answer": false,
+  "note": "Mean-tone has a 'wolf' fifth; remote keys are unusable.",
+  "term": "mean-tone"
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "truefalse",
+  "q": "In equal temperament, major thirds are slightly wider than pure thirds.",
+  "answer": true,
+  "term": "equal-temperament"
+ },
+ {
+  "quiz": "terms-3",
+  "level": 3,
+  "type": "order",
+  "q": "Put these tuning systems in the order they became the norm for keyboards.",
+  "things": [
+   {
+    "text": "Pythagorean tuning",
+    "value": 1
+   },
+   {
+    "text": "Mean-tone temperament",
+    "value": 2
+   },
+   {
+    "text": "Well temperament",
+    "value": 3
+   },
+   {
+    "text": "Equal temperament",
+    "value": 4
+   }
+  ],
+  "term": "well-temperament"
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which instrument plays this tune?",
+  "answer": "Violin",
+  "wrong": [
+   "Viola",
+   "Cello",
+   "Oboe"
+  ],
+  "note": "The highest member of the string family.",
+  "example": {
+   "synth": "inst-violin"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which instrument plays this tune?",
+  "answer": "Viola",
+  "wrong": [
+   "Violin",
+   "Cello",
+   "Clarinet"
+  ],
+  "note": "Slightly larger and darker than the violin.",
+  "example": {
+   "synth": "inst-viola"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which instrument plays this tune?",
+  "answer": "Cello",
+  "wrong": [
+   "Double bass",
+   "Viola",
+   "Bassoon"
+  ],
+  "note": "A warm, singing tenor-bass string instrument.",
+  "example": {
+   "synth": "inst-cello"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which instrument plays this tune?",
+  "answer": "Double bass",
+  "wrong": [
+   "Cello",
+   "Tuba",
+   "Bassoon"
+  ],
+  "note": "The lowest bowed string instrument.",
+  "example": {
+   "synth": "inst-double-bass"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which instrument plays this tune?",
+  "answer": "Harp",
+  "wrong": [
+   "Harpsichord",
+   "Guitar",
+   "Celesta"
+  ],
+  "note": "Plucked strings with a rippling resonance.",
+  "example": {
+   "synth": "inst-harp"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which instrument plays this tune?",
+  "answer": "Flute",
+  "wrong": [
+   "Recorder",
+   "Oboe",
+   "Clarinet"
+  ],
+  "note": "A pure, breathy tone without a reed.",
+  "example": {
+   "synth": "inst-flute"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which instrument plays this tune?",
+  "answer": "Piccolo",
+  "wrong": [
+   "Flute",
+   "Recorder",
+   "Oboe"
+  ],
+  "note": "A small flute sounding an octave higher.",
+  "example": {
+   "synth": "inst-piccolo"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which instrument plays this tune?",
+  "answer": "Oboe",
+  "wrong": [
+   "Clarinet",
+   "Bassoon",
+   "Flute"
+  ],
+  "note": "A double reed gives the oboe its penetrating, nasal tone.",
+  "example": {
+   "synth": "inst-oboe"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which instrument plays this tune?",
+  "answer": "Clarinet",
+  "wrong": [
+   "Oboe",
+   "Flute",
+   "Bassoon"
+  ],
+  "note": "A single reed and a smooth, round tone.",
+  "example": {
+   "synth": "inst-clarinet"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which instrument plays this tune?",
+  "answer": "Bassoon",
+  "wrong": [
+   "Cello",
+   "Oboe",
+   "Tuba"
+  ],
+  "note": "The bass of the woodwind family, a double reed.",
+  "example": {
+   "synth": "inst-bassoon"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which instrument plays this tune?",
+  "answer": "French horn",
+  "wrong": [
+   "Trumpet",
+   "Trombone",
+   "Tuba"
+  ],
+  "note": "A mellow, round brass tone.",
+  "example": {
+   "synth": "inst-horn"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which instrument plays this tune?",
+  "answer": "Trumpet",
+  "wrong": [
+   "French horn",
+   "Trombone",
+   "Oboe"
+  ],
+  "note": "The brightest, highest brass instrument.",
+  "example": {
+   "synth": "inst-trumpet"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which instrument plays this tune?",
+  "answer": "Trombone",
+  "wrong": [
+   "French horn",
+   "Tuba",
+   "Trumpet"
+  ],
+  "note": "A brass instrument with a slide.",
+  "example": {
+   "synth": "inst-trombone"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which instrument plays this tune?",
+  "answer": "Tuba",
+  "wrong": [
+   "Trombone",
+   "Double bass",
+   "Bassoon"
+  ],
+  "note": "The lowest brass instrument.",
+  "example": {
+   "synth": "inst-tuba"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which instrument plays this tune?",
+  "answer": "Timpani",
+  "wrong": [
+   "Bass drum",
+   "Xylophone",
+   "Glockenspiel"
+  ],
+  "note": "Kettledrums tuned to definite pitches.",
+  "example": {
+   "synth": "inst-timpani"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which instrument plays this tune?",
+  "answer": "Harpsichord",
+  "wrong": [
+   "Piano",
+   "Harp",
+   "Organ"
+  ],
+  "note": "Strings plucked by quills: no soft or loud by touch.",
+  "example": {
+   "synth": "inst-harpsichord"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which instrument plays this tune?",
+  "answer": "Organ",
+  "wrong": [
+   "Harpsichord",
+   "Piano",
+   "Celesta"
+  ],
+  "note": "Pipes sustain the sound as long as the keys are held.",
+  "example": {
+   "synth": "inst-organ"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which instrument plays this tune?",
+  "answer": "Piano",
+  "wrong": [
+   "Harpsichord",
+   "Celesta",
+   "Organ"
+  ],
+  "note": "Hammers strike the strings; the sound fades after each note.",
+  "example": {
+   "synth": "inst-piano"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which instrument plays this tune?",
+  "answer": "Celesta",
+  "wrong": [
+   "Glockenspiel",
+   "Xylophone",
+   "Harp"
+  ],
+  "note": "Hammers strike metal plates: the sound of the Sugar Plum Fairy.",
+  "example": {
+   "synth": "inst-celesta"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which instrument plays this tune?",
+  "answer": "Glockenspiel",
+  "wrong": [
+   "Celesta",
+   "Xylophone",
+   "Harpsichord"
+  ],
+  "note": "Metal bars struck with hard mallets.",
+  "example": {
+   "synth": "inst-glockenspiel"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which instrument plays this tune?",
+  "answer": "Xylophone",
+  "wrong": [
+   "Glockenspiel",
+   "Celesta",
+   "Timpani"
+  ],
+  "note": "Wooden bars give a dry, bright tone.",
+  "example": {
+   "synth": "inst-xylophone"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which instrument plays this tune?",
+  "answer": "Recorder",
+  "wrong": [
+   "Flute",
+   "Oboe",
+   "Piccolo"
+  ],
+  "note": "An end-blown wooden flute, popular in the Baroque.",
+  "example": {
+   "synth": "inst-recorder"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which instrument plays this tune?",
+  "answer": "Guitar",
+  "wrong": [
+   "Harp",
+   "Harpsichord",
+   "Piano"
+  ],
+  "note": "Plucked strings with a warm, intimate tone.",
+  "example": {
+   "synth": "inst-guitar"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which instrument plays this tune?",
+  "answer": "Choir",
+  "wrong": [
+   "String section",
+   "Organ",
+   "Woodwind ensemble"
+  ],
+  "note": "Human voices singing together.",
+  "example": {
+   "synth": "inst-choir"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which instrument plays this tune?",
+  "answer": "String section",
+  "wrong": [
+   "Choir",
+   "Organ",
+   "Brass section"
+  ],
+  "note": "Violins, violas, cellos and basses together.",
+  "example": {
+   "synth": "inst-strings"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "In which order do the instrument families play?",
+  "answer": "Strings, woodwinds, brass, percussion",
+  "wrong": [
+   "Woodwinds, strings, percussion, brass",
+   "Brass, percussion, strings, woodwinds",
+   "Percussion, brass, woodwinds, strings"
+  ],
+  "term": "orchestration",
+  "example": {
+   "synth": "orchestra-families"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "The same tune is played twice. How does the second version differ?",
+  "answer": "It is in minor instead of major",
+  "wrong": [
+   "It is faster",
+   "It is played by a different instrument",
+   "It is in a different meter"
+  ],
+  "term": "parallel-key",
+  "example": {
+   "synth": "major-vs-minor"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Is this scale major or minor?",
+  "answer": "Major",
+  "wrong": [
+   "Minor",
+   "Whole-tone",
+   "Chromatic"
+  ],
+  "term": "ionian",
+  "example": {
+   "synth": "scale-major"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Is this scale major or minor?",
+  "answer": "Minor",
+  "wrong": [
+   "Major",
+   "Pentatonic",
+   "Whole-tone"
+  ],
+  "term": "aeolian",
+  "example": {
+   "synth": "scale-natural-minor"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Is this chord major or minor?",
+  "answer": "Major",
+  "wrong": [
+   "Minor",
+   "Diminished",
+   "Augmented"
+  ],
+  "note": "A major triad sounds bright and stable.",
+  "term": "triad",
+  "example": {
+   "synth": "chord-major"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Is this chord major or minor?",
+  "answer": "Minor",
+  "wrong": [
+   "Major",
+   "Augmented",
+   "Dominant seventh"
+  ],
+  "note": "A minor triad sounds darker.",
+  "term": "triad",
+  "example": {
+   "synth": "chord-minor"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which texture is this?",
+  "answer": "Monophony",
+  "wrong": [
+   "Homophony",
+   "Polyphony",
+   "Heterophony"
+  ],
+  "note": "A single unaccompanied line.",
+  "term": "monophony",
+  "example": {
+   "synth": "monophony"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which texture is this?",
+  "answer": "Homophony",
+  "wrong": [
+   "Monophony",
+   "Polyphony",
+   "Canon"
+  ],
+  "note": "A melody supported by chords.",
+  "term": "homophony",
+  "example": {
+   "synth": "homophony"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which texture is this?",
+  "answer": "Polyphony",
+  "wrong": [
+   "Monophony",
+   "Homophony",
+   "Unison"
+  ],
+  "note": "Several independent lines.",
+  "term": "polyphony",
+  "example": {
+   "synth": "polyphony"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which texture is this?",
+  "answer": "Heterophony",
+  "wrong": [
+   "Homophony",
+   "Canon",
+   "Monophony"
+  ],
+  "note": "Several simultaneous versions of the same tune.",
+  "term": "heterophony",
+  "example": {
+   "synth": "heterophony"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What do you hear?",
+  "answer": "A round: the same melody entering in three voices",
+  "wrong": [
+   "Three different melodies at once",
+   "A melody with chords",
+   "Two groups alternating"
+  ],
+  "term": "canon",
+  "example": {
+   "synth": "canon"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What happens in this example?",
+  "answer": "Voices enter one after another imitating each other",
+  "wrong": [
+   "All voices sing in rhythm together",
+   "One voice sings alone",
+   "Two keys sound at once"
+  ],
+  "term": "imitation",
+  "example": {
+   "synth": "imitation"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "How many independent lines do you hear?",
+  "answer": "Two",
+  "wrong": [
+   "One",
+   "Four",
+   "Six"
+  ],
+  "term": "counterpoint",
+  "example": {
+   "synth": "counterpoint"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What changes between the two halves of this example?",
+  "answer": "Unison becomes harmony",
+  "wrong": [
+   "Major becomes minor",
+   "Fast becomes slow",
+   "Loud becomes soft"
+  ],
+  "term": "unison",
+  "example": {
+   "synth": "unison-vs-harmony"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What do the two groups do in this example?",
+  "answer": "They answer each other from left and right",
+  "wrong": [
+   "They play the same notes together",
+   "They play in different keys",
+   "One plays a drone, the other a melody"
+  ],
+  "term": "antiphony",
+  "example": {
+   "synth": "antiphony"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What do you hear?",
+  "answer": "Call and response: a phrase answered by another",
+  "wrong": [
+   "A drone under a melody",
+   "A canon",
+   "A melody played backwards"
+  ],
+  "term": "antiphony",
+  "example": {
+   "synth": "call-and-response"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What holds this music together?",
+  "answer": "A sustained drone note",
+  "wrong": [
+   "A walking bass",
+   "An Alberti bass",
+   "A ground bass that changes key"
+  ],
+  "term": "drone",
+  "example": {
+   "synth": "drone"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What do you hear repeated throughout?",
+  "answer": "An ostinato pattern",
+  "wrong": [
+   "A fermata",
+   "A glissando",
+   "A cadenza"
+  ],
+  "term": "ostinato",
+  "example": {
+   "synth": "ostinato"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "How does the volume change?",
+  "answer": "It gets gradually louder",
+  "wrong": [
+   "It gets gradually softer",
+   "It stays the same",
+   "It jumps between loud and soft"
+  ],
+  "term": "crescendo",
+  "example": {
+   "synth": "crescendo"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "How does the volume change?",
+  "answer": "It gets gradually softer",
+  "wrong": [
+   "It gets gradually louder",
+   "It alternates loud and soft",
+   "It has sudden accents"
+  ],
+  "term": "diminuendo",
+  "example": {
+   "synth": "diminuendo"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What dynamic effect do you hear?",
+  "answer": "Sudden strong accents (sforzando)",
+  "wrong": [
+   "A slow crescendo",
+   "A fade-out",
+   "Echo effects"
+  ],
+  "term": "sforzando",
+  "example": {
+   "synth": "sforzando"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What dynamic effect do you hear?",
+  "answer": "Loud attacks that drop immediately to soft (fortepiano)",
+  "wrong": [
+   "A gradual crescendo",
+   "A continuous fortissimo",
+   "A gradual diminuendo"
+  ],
+  "term": "fortepiano-dynamic",
+  "example": {
+   "synth": "fortepiano"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "How do the dynamics behave in this Baroque-style example?",
+  "answer": "Loud and soft blocks alternate like echoes",
+  "wrong": [
+   "A long smooth crescendo",
+   "Constant pianissimo",
+   "A diminuendo to silence"
+  ],
+  "term": "terraced-dynamics",
+  "example": {
+   "synth": "terraced-dynamics"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What orchestral effect do you hear?",
+  "answer": "A long, gradual orchestral crescendo",
+  "wrong": [
+   "A sudden silence",
+   "A string pizzicato",
+   "A trumpet fanfare"
+  ],
+  "note": "The Mannheim orchestra made such crescendos famous.",
+  "term": "crescendo",
+  "example": {
+   "synth": "mannheim-steamroller"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "How are these notes played?",
+  "answer": "Short and detached (staccato)",
+  "wrong": [
+   "Smooth and connected (legato)",
+   "Sliding (glissando)",
+   "Held with fermatas"
+  ],
+  "term": "staccato",
+  "example": {
+   "synth": "staccato"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "How are these notes played?",
+  "answer": "Smooth and connected (legato)",
+  "wrong": [
+   "Short and detached (staccato)",
+   "Plucked (pizzicato)",
+   "Trilled"
+  ],
+  "term": "legato",
+  "example": {
+   "synth": "legato"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "The phrase is played twice. Which description fits?",
+  "answer": "First detached, then smooth",
+  "wrong": [
+   "First smooth, then detached",
+   "Both detached",
+   "First loud, then soft"
+  ],
+  "term": "legato",
+  "example": {
+   "synth": "staccato-vs-legato"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "How are the notes in this example articulated?",
+  "answer": "Strongly accented",
+  "wrong": [
+   "Very soft and smooth",
+   "Sliding between pitches",
+   "Plucked"
+  ],
+  "term": "accent",
+  "example": {
+   "synth": "accent"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "How are these strings played?",
+  "answer": "Plucked (pizzicato)",
+  "wrong": [
+   "Bowed (arco)",
+   "With the wood of the bow (col legno)",
+   "With tremolo"
+  ],
+  "term": "pizzicato",
+  "example": {
+   "synth": "pizzicato"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "How does the playing technique change?",
+  "answer": "Plucked, then bowed",
+  "wrong": [
+   "Bowed, then plucked",
+   "Muted, then unmuted",
+   "Loud, then soft"
+  ],
+  "term": "arco",
+  "example": {
+   "synth": "arco-vs-pizzicato"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What string effect do you hear?",
+  "answer": "Tremolo: rapid repetition of the notes",
+  "wrong": [
+   "Pizzicato",
+   "Glissando",
+   "Harmonics"
+  ],
+  "term": "tremolo",
+  "example": {
+   "synth": "tremolo"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which ornament do you hear?",
+  "answer": "A trill",
+  "wrong": [
+   "A glissando",
+   "An arpeggio",
+   "A slide"
+  ],
+  "term": "trill",
+  "example": {
+   "synth": "trill"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What do you hear?",
+  "answer": "A glissando: a slide across many notes",
+  "wrong": [
+   "A trill",
+   "A staccato scale",
+   "A fermata"
+  ],
+  "term": "glissando",
+  "example": {
+   "synth": "glissando"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What do you hear?",
+  "answer": "The notes of a chord played one after another",
+  "wrong": [
+   "All notes of a chord at once",
+   "A chromatic scale",
+   "A single repeated note"
+  ],
+  "term": "arpeggio",
+  "example": {
+   "synth": "arpeggio"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What kind of accompaniment does the left hand play?",
+  "answer": "An Alberti bass",
+  "wrong": [
+   "A walking bass",
+   "A drone",
+   "A stride bass"
+  ],
+  "term": "alberti-bass",
+  "example": {
+   "synth": "alberti-bass"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "How does the tempo change through this example?",
+  "answer": "The same phrase gets faster each time",
+  "wrong": [
+   "The same phrase gets slower each time",
+   "The tempo stays the same",
+   "The phrase speeds up and then slows down"
+  ],
+  "term": "largo",
+  "example": {
+   "synth": "tempo-ladder"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What happens to the tempo?",
+  "answer": "It gradually speeds up (accelerando)",
+  "wrong": [
+   "It gradually slows down (ritardando)",
+   "It stays strict",
+   "It stops suddenly"
+  ],
+  "term": "accelerando",
+  "example": {
+   "synth": "accelerando"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What happens to the tempo?",
+  "answer": "It gradually slows down (ritardando)",
+  "wrong": [
+   "It gradually speeds up (accelerando)",
+   "It stays strict",
+   "It alternates fast and slow"
+  ],
+  "term": "ritardando",
+  "example": {
+   "synth": "ritardando"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What do you hear on the long held note?",
+  "answer": "A fermata: the note is held longer than its value",
+  "wrong": [
+   "A trill",
+   "A crescendo",
+   "A sudden accent"
+  ],
+  "term": "fermata",
+  "example": {
+   "synth": "fermata"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "The same phrase is played twice. How does the second differ?",
+  "answer": "It is played with flexible tempo (rubato)",
+  "wrong": [
+   "It is played faster throughout",
+   "It is played in minor",
+   "It is played staccato"
+  ],
+  "term": "rubato",
+  "example": {
+   "synth": "rubato"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which rhythm dominates this example?",
+  "answer": "Triplets: three notes in the time of two",
+  "wrong": [
+   "Dotted rhythms",
+   "Syncopation",
+   "Long held notes"
+  ],
+  "term": "triplet",
+  "example": {
+   "synth": "triplets"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which rhythmic feature do you hear?",
+  "answer": "Syncopation: accents off the beat",
+  "wrong": [
+   "Even triplets",
+   "A strict march on the beat",
+   "No pulse at all"
+  ],
+  "term": "syncopation",
+  "example": {
+   "synth": "syncopation"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "Which rhythm do you hear, typical of a French overture?",
+  "answer": "Dotted rhythms",
+  "wrong": [
+   "Triplets",
+   "Syncopation",
+   "Even quavers"
+  ],
+  "term": "dotted-rhythm",
+  "example": {
+   "synth": "dotted-rhythm"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "How is the text set in this example?",
+  "answer": "Many notes on one syllable (melisma)",
+  "wrong": [
+   "One note per syllable",
+   "Spoken, not sung",
+   "Sung on one repeated note"
+  ],
+  "term": "melisma",
+  "example": {
+   "synth": "melisma"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "How is the text set in this example?",
+  "answer": "One note per syllable (syllabic)",
+  "wrong": [
+   "Many notes per syllable",
+   "Wordless vocalise",
+   "Sprechstimme"
+  ],
+  "term": "syllabic",
+  "example": {
+   "synth": "syllabic"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "choice",
+  "q": "What do you hear?",
+  "answer": "A fast scale run",
+  "wrong": [
+   "An arpeggio",
+   "A trill",
+   "A drone"
+  ],
+  "example": {
+   "synth": "scale-run"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "truefalse",
+  "q": "This example is in a minor key.",
+  "answer": false,
+  "note": "It is the major scale.",
+  "term": "ionian",
+  "example": {
+   "synth": "scale-major"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "truefalse",
+  "q": "In this example the music gets louder.",
+  "answer": true,
+  "term": "crescendo",
+  "example": {
+   "synth": "crescendo"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "truefalse",
+  "q": "This instrument is a trumpet.",
+  "answer": false,
+  "note": "It is a French horn: rounder and mellower.",
+  "example": {
+   "synth": "inst-horn"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "truefalse",
+  "q": "This instrument is a clarinet.",
+  "answer": true,
+  "example": {
+   "synth": "inst-clarinet"
+  }
+ },
+ {
+  "quiz": "ear-1",
+  "level": 1,
+  "type": "truefalse",
+  "q": "These notes are played legato.",
+  "answer": false,
+  "note": "They are short and detached: staccato.",
+  "term": "staccato",
+  "example": {
+   "synth": "staccato"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which interval is this?",
+  "answer": "Minor second",
+  "wrong": [
+   "Major second",
+   "Minor third",
+   "Perfect fourth"
+  ],
+  "note": "A semitone: the 'Jaws' interval.",
+  "term": "interval",
+  "example": {
+   "synth": "interval-minor-2nd"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which interval is this?",
+  "answer": "Major second",
+  "wrong": [
+   "Minor second",
+   "Major third",
+   "Perfect fourth"
+  ],
+  "note": "A whole tone.",
+  "term": "interval",
+  "example": {
+   "synth": "interval-major-2nd"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which interval is this?",
+  "answer": "Minor third",
+  "wrong": [
+   "Major third",
+   "Major second",
+   "Perfect fourth"
+  ],
+  "note": "Three semitones.",
+  "term": "interval",
+  "example": {
+   "synth": "interval-minor-3rd"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which interval is this?",
+  "answer": "Major third",
+  "wrong": [
+   "Minor third",
+   "Perfect fourth",
+   "Perfect fifth"
+  ],
+  "note": "Four semitones: the bottom of a major triad.",
+  "term": "interval",
+  "example": {
+   "synth": "interval-major-3rd"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which interval is this?",
+  "answer": "Perfect fourth",
+  "wrong": [
+   "Perfect fifth",
+   "Major third",
+   "Tritone"
+  ],
+  "note": "Five semitones: 'Here comes the bride'.",
+  "term": "interval",
+  "example": {
+   "synth": "interval-perfect-4th"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which interval is this?",
+  "answer": "Tritone",
+  "wrong": [
+   "Perfect fourth",
+   "Perfect fifth",
+   "Minor sixth"
+  ],
+  "note": "Six semitones: exactly half an octave.",
+  "term": "interval",
+  "example": {
+   "synth": "interval-tritone"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which interval is this?",
+  "answer": "Perfect fifth",
+  "wrong": [
+   "Perfect fourth",
+   "Major sixth",
+   "Octave"
+  ],
+  "note": "Seven semitones: open and hollow.",
+  "term": "interval",
+  "example": {
+   "synth": "interval-perfect-5th"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which interval is this?",
+  "answer": "Minor sixth",
+  "wrong": [
+   "Major sixth",
+   "Perfect fifth",
+   "Minor seventh"
+  ],
+  "note": "Eight semitones.",
+  "term": "interval",
+  "example": {
+   "synth": "interval-minor-6th"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which interval is this?",
+  "answer": "Major sixth",
+  "wrong": [
+   "Minor sixth",
+   "Minor seventh",
+   "Perfect fifth"
+  ],
+  "note": "Nine semitones.",
+  "term": "interval",
+  "example": {
+   "synth": "interval-major-6th"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which interval is this?",
+  "answer": "Minor seventh",
+  "wrong": [
+   "Major seventh",
+   "Major sixth",
+   "Octave"
+  ],
+  "note": "Ten semitones: found in the dominant seventh chord.",
+  "term": "interval",
+  "example": {
+   "synth": "interval-minor-7th"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which interval is this?",
+  "answer": "Major seventh",
+  "wrong": [
+   "Minor seventh",
+   "Octave",
+   "Minor second"
+  ],
+  "note": "Eleven semitones: a semitone short of an octave.",
+  "term": "interval",
+  "example": {
+   "synth": "interval-major-7th"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which interval is this?",
+  "answer": "Octave",
+  "wrong": [
+   "Perfect fifth",
+   "Major seventh",
+   "Unison"
+  ],
+  "note": "Twelve semitones: the same note higher.",
+  "term": "interval",
+  "example": {
+   "synth": "interval-octave"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which chord is this?",
+  "answer": "Major triad",
+  "wrong": [
+   "Minor triad",
+   "Diminished triad",
+   "Augmented triad"
+  ],
+  "term": "triad",
+  "example": {
+   "synth": "chord-major"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which chord is this?",
+  "answer": "Minor triad",
+  "wrong": [
+   "Major triad",
+   "Augmented triad",
+   "Diminished triad"
+  ],
+  "term": "triad",
+  "example": {
+   "synth": "chord-minor"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which chord is this?",
+  "answer": "Diminished triad",
+  "wrong": [
+   "Minor triad",
+   "Augmented triad",
+   "Major triad"
+  ],
+  "term": "triad",
+  "example": {
+   "synth": "chord-diminished"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which chord is this?",
+  "answer": "Augmented triad",
+  "wrong": [
+   "Diminished triad",
+   "Major triad",
+   "Minor triad"
+  ],
+  "term": "triad",
+  "example": {
+   "synth": "chord-augmented"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which chord is this?",
+  "answer": "Dominant seventh",
+  "wrong": [
+   "Major seventh",
+   "Diminished seventh",
+   "Minor triad"
+  ],
+  "term": "seventh-chord",
+  "example": {
+   "synth": "chord-dominant-7th"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which chord is this?",
+  "answer": "Diminished seventh",
+  "wrong": [
+   "Dominant seventh",
+   "Half-diminished seventh",
+   "Augmented triad"
+  ],
+  "term": "seventh-chord",
+  "example": {
+   "synth": "chord-diminished-7th"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which chord is this?",
+  "answer": "Half-diminished seventh",
+  "wrong": [
+   "Diminished seventh",
+   "Dominant seventh",
+   "Major seventh"
+  ],
+  "term": "seventh-chord",
+  "example": {
+   "synth": "chord-half-diminished-7th"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which chord is this?",
+  "answer": "Major seventh chord",
+  "wrong": [
+   "Dominant seventh",
+   "Minor triad",
+   "Diminished seventh"
+  ],
+  "term": "seventh-chord",
+  "example": {
+   "synth": "chord-major-7th"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which cadence ends this phrase?",
+  "answer": "Perfect cadence (V–I)",
+  "wrong": [
+   "Plagal cadence (IV–I)",
+   "Imperfect cadence (ending on V)",
+   "Interrupted cadence (V–vi)"
+  ],
+  "note": "A full close on the tonic.",
+  "term": "perfect-cadence",
+  "example": {
+   "synth": "cadence-perfect"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which cadence ends this phrase?",
+  "answer": "Plagal cadence (IV–I)",
+  "wrong": [
+   "Perfect cadence (V–I)",
+   "Imperfect cadence (ending on V)",
+   "Phrygian cadence"
+  ],
+  "note": "The 'Amen' cadence.",
+  "term": "plagal-cadence",
+  "example": {
+   "synth": "cadence-plagal"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which cadence ends this phrase?",
+  "answer": "Imperfect cadence (ending on V)",
+  "wrong": [
+   "Perfect cadence (V–I)",
+   "Plagal cadence (IV–I)",
+   "Interrupted cadence (V–vi)"
+  ],
+  "note": "It sounds open, like a question.",
+  "term": "imperfect-cadence",
+  "example": {
+   "synth": "cadence-imperfect"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which cadence ends this phrase?",
+  "answer": "Interrupted cadence (V–vi)",
+  "wrong": [
+   "Perfect cadence (V–I)",
+   "Imperfect cadence (ending on V)",
+   "Plagal cadence (IV–I)"
+  ],
+  "note": "The expected tonic is replaced by a minor chord.",
+  "term": "interrupted-cadence",
+  "example": {
+   "synth": "cadence-interrupted"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which cadence ends this phrase?",
+  "answer": "Picardy third: a minor piece ending on a major chord",
+  "wrong": [
+   "Perfect cadence ending in minor",
+   "Plagal cadence in major",
+   "Interrupted cadence"
+  ],
+  "term": "picardy-third",
+  "example": {
+   "synth": "cadence-picardy"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which cadence ends this phrase?",
+  "answer": "Phrygian cadence (iv6–V in minor)",
+  "wrong": [
+   "Perfect cadence (V–I)",
+   "Plagal cadence (IV–I)",
+   "Interrupted cadence (V–vi)"
+  ],
+  "note": "The bass falls a semitone onto the dominant.",
+  "term": "phrygian-cadence",
+  "example": {
+   "synth": "cadence-phrygian"
+  }
+ },
+ {
+  "quiz": "ear-2",
+  "level": 2,
+  "type": "choice",
+  "q": "Which mode is this?",
+  "answer": "Ionian (major)",
+  "wrong": [
+   "Dorian",
+   "Mixolydian",
+   "Lydian"
+  ],
+  "term": "ionian",
+  "example": {
+   "synth": "mode-ionian"
+  }
+ }
+]

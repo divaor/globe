@@ -1,0 +1,3593 @@
+[
+ {
+  "id": "shakespeare--hamlet",
+  "title": "Hamlet",
+  "original": "The Tragedy of Hamlet, Prince of Denmark",
+  "year": "1600",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "tragedy",
+  "forms": [
+   "blank-verse",
+   "five-acts",
+   "play-within-a-play"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Elsinore (Helsingør), Denmark",
+   "at": [
+    12.6216,
+    56.039
+   ],
+   "country": "DNK",
+   "text": "The royal castle of Elsinore, Kronborg, on the Øresund, in a legendary Danish past."
+  },
+  "places": [
+   {
+    "name": "Kronborg Castle, Helsingør",
+    "at": [
+     12.6216,
+     56.039
+    ],
+    "role": "The real castle on the Sound, completed in the 1580s; English actors played there in Shakespeare's time"
+   },
+   {
+    "name": "Wittenberg",
+    "at": [
+     12.6484,
+     51.8664
+    ],
+    "role": "Hamlet and Horatio are students at its university"
+   },
+   {
+    "name": "Paris",
+    "at": [
+     2.3522,
+     48.8566
+    ],
+    "role": "Laertes returns there, spied on by Polonius's servant"
+   },
+   {
+    "name": "England",
+    "at": [
+     -0.1276,
+     51.5072
+    ],
+    "role": "Claudius sends Hamlet there with a sealed order for his death"
+   },
+   {
+    "name": "The Globe, Southwark",
+    "at": [
+     -0.0971,
+     51.5081
+    ],
+    "role": "Probably first performed here around 1600"
+   }
+  ],
+  "plot": "The ghost of the late King Hamlet tells his son that he was murdered by his brother Claudius, who has taken both the throne and the queen, Gertrude. Prince Hamlet feigns madness, rejects Ophelia, tests the king's guilt with a play about a poisoning, and by mistake kills her father Polonius; Ophelia goes mad and drowns. In a rigged fencing match with Ophelia's brother Laertes, the queen drinks poisoned wine, Laertes and Hamlet are wounded with a poisoned blade, and Hamlet kills Claudius before dying; Fortinbras of Norway takes the throne.",
+  "why": "The most famous play in the world, whose hesitant, brilliant hero became the mirror of modern consciousness.",
+  "details": "The story goes back to Amleth in Saxo Grammaticus's 13th-century history of the Danes, retold by Belleforest; a lost earlier play on Hamlet existed in London by 1589. Shakespeare's play survives in three different early texts (1603, 1604 and the Folio of 1623) and is his longest. The play-within-the-play, The Mousetrap, the gravedigger's scene with Yorick's skull and the soliloquies have been quoted, painted and set to music endlessly.",
+  "firstLine": {
+   "original": "Who's there?"
+  },
+  "quote": {
+   "original": "To be, or not to be, that is the question:",
+   "speaker": "hamlet"
+  },
+  "characters": [
+   {
+    "id": "hamlet",
+    "name": "Hamlet",
+    "role": "protagonist",
+    "text": "Prince of Denmark, student, avenger and philosopher.",
+    "at": [
+     12.6216,
+     56.039
+    ]
+   },
+   {
+    "id": "claudius",
+    "name": "Claudius",
+    "role": "villain",
+    "text": "Hamlet's uncle, who poisoned his brother and married his widow."
+   },
+   {
+    "id": "gertrude",
+    "name": "Gertrude",
+    "role": "queen",
+    "text": "Hamlet's mother."
+   },
+   {
+    "id": "ophelia",
+    "name": "Ophelia",
+    "role": "beloved",
+    "text": "Polonius's daughter, driven mad by grief."
+   },
+   {
+    "id": "polonius",
+    "name": "Polonius",
+    "role": "counsellor",
+    "text": "The king's long-winded chief minister."
+   },
+   {
+    "id": "horatio",
+    "name": "Horatio",
+    "role": "friend",
+    "text": "Hamlet's loyal fellow student, who survives to tell his story."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "overture",
+    "composer": "tchaikovsky",
+    "title": "Hamlet, fantasy-overture",
+    "catalog": "Op. 67"
+   },
+   {
+    "kind": "symphonic",
+    "composer": "liszt",
+    "title": "Hamlet",
+    "catalog": "S. 104"
+   },
+   {
+    "kind": "opera",
+    "composer": "thomas",
+    "title": "Hamlet"
+   },
+   {
+    "kind": "film",
+    "composer": "shostakovich",
+    "title": "Hamlet",
+    "catalog": "Op. 116"
+   }
+  ],
+  "themes": [
+   "revenge",
+   "madness",
+   "death",
+   "doubt",
+   "corruption"
+  ],
+  "wiki": "Hamlet",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--macbeth",
+  "title": "Macbeth",
+  "original": "The Tragedy of Macbeth",
+  "year": "1606",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "tragedy",
+  "forms": [
+   "blank-verse",
+   "five-acts"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Scotland",
+   "at": [
+    -4.2247,
+    57.4778
+   ],
+   "country": "GBR",
+   "from": "1040",
+   "to": "1057",
+   "approx": true,
+   "text": "Scotland in the 11th century, from the reign of Duncan to Macbeth's death; the point marks Inverness, where Macbeth's castle stands in the play."
+  },
+  "places": [
+   {
+    "name": "Forres",
+    "at": [
+     -3.6094,
+     57.6098
+    ],
+    "role": "Duncan's camp; on the heath nearby Macbeth and Banquo meet the witches"
+   },
+   {
+    "name": "Glamis Castle",
+    "at": [
+     -3.0017,
+     56.6206
+    ],
+    "role": "Macbeth is Thane of Glamis"
+   },
+   {
+    "name": "Cawdor",
+    "at": [
+     -3.9314,
+     57.5244
+    ],
+    "role": "The witches hail him Thane of Cawdor, a title he immediately receives"
+   },
+   {
+    "name": "Scone",
+    "at": [
+     -3.4406,
+     56.4253
+    ],
+    "role": "Where Macbeth is crowned"
+   },
+   {
+    "name": "Birnam",
+    "at": [
+     -3.5797,
+     56.5583
+    ],
+    "role": "Malcolm's soldiers cut branches from Birnam Wood"
+   },
+   {
+    "name": "Dunsinane Hill",
+    "at": [
+     -3.2803,
+     56.4686
+    ],
+    "role": "Macbeth's last stronghold"
+   }
+  ],
+  "plot": "Returning from victory, the Scottish general Macbeth meets three witches who prophesy that he will be king. Urged on by Lady Macbeth, he murders King Duncan in his sleep, becomes king, and to secure the crown has his friend Banquo and the family of Macduff killed. Haunted by Banquo's ghost, Lady Macbeth sleepwalks and dies, and Macbeth, trusting the witches' promise that no man born of woman can harm him, is killed by Macduff, who was 'from his mother's womb untimely ripped'.",
+  "why": "Shakespeare's shortest and darkest tragedy, a study of ambition and guilt that has never left the stage.",
+  "details": "Written around 1606 for King James VI and I, descended from Banquo, it draws on Holinshed's Chronicles and alters history: the real Macbeth reigned for seventeen years and was killed in 1057 at Lumphanan. Its witches reflect James's own interest in witchcraft. Actors still avoid naming it in the theatre, calling it 'the Scottish play'.",
+  "firstLine": {
+   "original": "When shall we three meet again / In thunder, lightning, or in rain?",
+   "speaker": "witches"
+  },
+  "quote": {
+   "original": "Tomorrow, and tomorrow, and tomorrow, / Creeps in this petty pace from day to day, / To the last syllable of recorded time;",
+   "speaker": "macbeth"
+  },
+  "characters": [
+   {
+    "id": "macbeth",
+    "name": "Macbeth",
+    "role": "protagonist",
+    "text": "A brave general turned tyrant.",
+    "at": [
+     -4.2247,
+     57.4778
+    ]
+   },
+   {
+    "id": "lady-macbeth",
+    "name": "Lady Macbeth",
+    "role": "wife",
+    "text": "His ambitious wife, destroyed by guilt.",
+    "at": [
+     -4.2247,
+     57.4778
+    ]
+   },
+   {
+    "id": "witches",
+    "name": "The Three Witches",
+    "role": "prophets",
+    "text": "The 'weird sisters' of the heath.",
+    "at": [
+     -3.6094,
+     57.6098
+    ]
+   },
+   {
+    "id": "banquo",
+    "name": "Banquo",
+    "role": "friend",
+    "text": "Macbeth's fellow general, ancestor of the Stuart kings."
+   },
+   {
+    "id": "macduff",
+    "name": "Macduff",
+    "role": "avenger",
+    "text": "Thane of Fife, whose family Macbeth murders."
+   },
+   {
+    "id": "duncan",
+    "name": "Duncan",
+    "role": "king",
+    "text": "The gracious old king of Scotland."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "opera",
+    "composer": "verdi",
+    "title": "Macbeth"
+   },
+   {
+    "kind": "symphonic",
+    "composer": "r-strauss",
+    "title": "Macbeth",
+    "catalog": "Op. 23"
+   }
+  ],
+  "themes": [
+   "ambition",
+   "guilt",
+   "fate",
+   "tyranny"
+  ],
+  "wiki": "Macbeth",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--king-lear",
+  "title": "King Lear",
+  "original": "The Tragedy of King Lear",
+  "year": "1605",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "tragedy",
+  "forms": [
+   "blank-verse",
+   "five-acts"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Ancient Britain",
+   "at": [
+    1.3134,
+    51.1279
+   ],
+   "country": "GBR",
+   "text": "A pagan Britain long before Rome; the last acts gather at Dover, where the French army lands."
+  },
+  "places": [
+   {
+    "name": "Dover cliffs",
+    "at": [
+     1.3567,
+     51.1295
+    ],
+    "role": "Edgar leads his blinded father to an imaginary cliff edge; the chalk cliff west of Dover is still called Shakespeare Cliff"
+   },
+   {
+    "name": "Dover",
+    "at": [
+     1.3134,
+     51.1279
+    ],
+    "role": "Cordelia lands with the army of France"
+   }
+  ],
+  "plot": "The aged King Lear divides his kingdom between the daughters who flatter him best, Goneril and Regan, and banishes his honest youngest daughter, Cordelia. Thrown out by the elder two, he wanders mad on the heath in a storm with his Fool, while the Earl of Gloucester, betrayed by his bastard son Edmund, is blinded and led by his disguised legitimate son Edgar. Cordelia returns with a French army and is reconciled with her father, but they are defeated; she is hanged in prison, and Lear dies with her body in his arms.",
+  "why": "Often called the greatest of all tragedies, a vision of human suffering, cruelty and love at the edge of nothing.",
+  "details": "The story of Leir comes from Geoffrey of Monmouth and Holinshed, and an older play, King Leir, ended happily. Shakespeare's version exists in two texts, the Quarto of 1608 and the Folio of 1623. For a century and a half the stage used Nahum Tate's 1681 adaptation, in which Cordelia survives and marries Edgar. Its storm on the heath and its final image of Lear carrying the dead Cordelia are among the most powerful scenes in drama.",
+  "quote": {
+   "original": "Blow, winds, and crack your cheeks! rage! blow!",
+   "speaker": "lear"
+  },
+  "characters": [
+   {
+    "id": "lear",
+    "name": "King Lear",
+    "role": "protagonist",
+    "text": "An old king who learns too late who loves him."
+   },
+   {
+    "id": "cordelia",
+    "name": "Cordelia",
+    "role": "daughter",
+    "text": "His youngest, who will not flatter."
+   },
+   {
+    "id": "goneril",
+    "name": "Goneril",
+    "role": "daughter",
+    "text": "His eldest, cruel and ambitious."
+   },
+   {
+    "id": "regan",
+    "name": "Regan",
+    "role": "daughter",
+    "text": "His second daughter, her sister's rival in cruelty."
+   },
+   {
+    "id": "edmund",
+    "name": "Edmund",
+    "role": "villain",
+    "text": "Gloucester's bastard son."
+   },
+   {
+    "id": "fool",
+    "name": "The Fool",
+    "role": "jester",
+    "text": "Lear's companion, who tells him the truth in riddles."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "overture",
+    "composer": "berlioz",
+    "title": "Le roi Lear",
+    "catalog": "Op. 4"
+   },
+   {
+    "kind": "incidental",
+    "composer": "balakirev",
+    "title": "King Lear"
+   },
+   {
+    "kind": "film",
+    "composer": "shostakovich",
+    "title": "King Lear",
+    "catalog": "Op. 137"
+   }
+  ],
+  "themes": [
+   "ingratitude",
+   "madness",
+   "justice",
+   "nature",
+   "love"
+  ],
+  "wiki": "King Lear",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--othello",
+  "title": "Othello",
+  "original": "The Tragedy of Othello, the Moor of Venice",
+  "year": "1603",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "tragedy",
+  "forms": [
+   "blank-verse",
+   "five-acts"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Venice and Cyprus",
+   "at": [
+    33.9419,
+    35.1253
+   ],
+   "country": "CYP",
+   "text": "Venice and a seaport in Cyprus, then Venetian, at a time of Turkish threat before the Ottoman conquest of 1571; the point marks Famagusta, the island's chief port."
+  },
+  "places": [
+   {
+    "name": "Venice",
+    "at": [
+     12.3155,
+     45.4408
+    ],
+    "role": "Desdemona elopes with Othello; the Senate sends him to defend Cyprus"
+   },
+   {
+    "name": "Famagusta",
+    "at": [
+     33.9419,
+     35.1253
+    ],
+    "role": "The citadel of Famagusta is known locally as Othello's Tower"
+   },
+   {
+    "name": "Aleppo",
+    "at": [
+     37.1343,
+     36.2021
+    ],
+    "role": "In his last speech Othello recalls killing a Turk who struck a Venetian there"
+   }
+  ],
+  "plot": "Othello, a Moorish general in the service of Venice, secretly marries Desdemona, a senator's daughter. Sent to defend Cyprus, he is manipulated by his ensign Iago, who resents being passed over for Michael Cassio and convinces him, with a stolen handkerchief, that Desdemona is unfaithful with Cassio. Othello smothers Desdemona in her bed; Iago's wife Emilia exposes the plot, Iago kills her, and Othello kills himself.",
+  "why": "The great tragedy of jealousy and manipulation, with Iago as the most chilling villain in drama.",
+  "details": "Shakespeare took the story from an Italian novella in Giraldi Cinthio's Hecatommithi (1565), where the characters are mostly nameless. A black hero at the centre of a tragedy was rare on the Elizabethan stage; the African American actor Ira Aldridge became a celebrated Othello across Europe in the 19th century. Verdi's Otello (1887), to Arrigo Boito's libretto, cuts the first act in Venice and begins with the storm off Cyprus.",
+  "quote": {
+   "original": "O, beware, my lord, of jealousy; / It is the green-eyed monster which doth mock / The meat it feeds on;",
+   "speaker": "iago"
+  },
+  "characters": [
+   {
+    "id": "othello",
+    "name": "Othello",
+    "role": "protagonist",
+    "text": "A Moorish general of great nobility and fatal trust.",
+    "at": [
+     33.9419,
+     35.1253
+    ]
+   },
+   {
+    "id": "desdemona",
+    "name": "Desdemona",
+    "role": "wife",
+    "text": "A Venetian lady who defies her father for love.",
+    "at": [
+     12.3155,
+     45.4408
+    ]
+   },
+   {
+    "id": "iago",
+    "name": "Iago",
+    "role": "villain",
+    "text": "Othello's ensign, a master of insinuation."
+   },
+   {
+    "id": "cassio",
+    "name": "Michael Cassio",
+    "role": "lieutenant",
+    "text": "The young officer Iago uses as bait."
+   },
+   {
+    "id": "emilia",
+    "name": "Emilia",
+    "role": "wife",
+    "text": "Iago's wife and Desdemona's maid, who finally speaks out."
+   },
+   {
+    "id": "roderigo",
+    "name": "Roderigo",
+    "role": "dupe",
+    "text": "A foolish Venetian in love with Desdemona."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "opera",
+    "composer": "verdi",
+    "title": "Otello"
+   },
+   {
+    "kind": "opera",
+    "composer": "rossini",
+    "title": "Otello"
+   },
+   {
+    "kind": "overture",
+    "composer": "dvorak",
+    "title": "Othello",
+    "catalog": "Op. 93"
+   }
+  ],
+  "themes": [
+   "jealousy",
+   "race",
+   "manipulation",
+   "love"
+  ],
+  "wiki": "Othello",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--romeo-and-juliet",
+  "title": "Romeo and Juliet",
+  "original": "The Most Excellent and Lamentable Tragedy of Romeo and Juliet",
+  "year": "1595",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "tragedy",
+  "forms": [
+   "blank-verse",
+   "sonnet",
+   "five-acts",
+   "chorus"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Verona",
+   "at": [
+    10.9916,
+    45.4384
+   ],
+   "country": "ITA",
+   "text": "Verona and Mantua in a few summer days, at the time of the feuding families of the Italian city-states."
+  },
+  "places": [
+   {
+    "name": "Casa di Giulietta, Verona",
+    "at": [
+     10.9988,
+     45.4419
+    ],
+    "role": "The house with a balcony shown to visitors as Juliet's"
+   },
+   {
+    "name": "Mantua",
+    "at": [
+     10.7914,
+     45.1564
+    ],
+    "role": "Romeo's place of exile, where he buys poison from an apothecary"
+   },
+   {
+    "name": "Tomba di Giulietta, Verona",
+    "at": [
+     10.9958,
+     45.4322
+    ],
+    "role": "A sarcophagus in a former convent shown as Juliet's tomb"
+   }
+  ],
+  "plot": "In Verona, Romeo of the Montagues and Juliet of the Capulets, children of feuding families, fall in love at a masked ball and are secretly married by Friar Laurence. When Juliet's cousin Tybalt kills Romeo's friend Mercutio, Romeo kills Tybalt and is banished to Mantua. To escape a forced marriage, Juliet takes a potion that makes her seem dead; the message explaining the plan never reaches Romeo, who poisons himself at her tomb, and Juliet, waking, stabs herself. Their deaths reconcile the families.",
+  "why": "The archetypal love story of the West, which made Verona a place of pilgrimage for lovers.",
+  "details": "The story came from Italian novellas by Luigi da Porto and Bandello, through Arthur Brooke's English poem of 1562. Shakespeare compressed months into four days and filled the play with sonnets: the prologue is one, and the lovers' first exchange forms another. Volunteers of the Club di Giulietta in Verona answer the letters sent to Juliet.",
+  "firstLine": {
+   "original": "Two households, both alike in dignity, / In fair Verona, where we lay our scene,"
+  },
+  "quote": {
+   "original": "What's in a name? that which we call a rose / By any other name would smell as sweet;",
+   "speaker": "juliet"
+  },
+  "characters": [
+   {
+    "id": "romeo",
+    "name": "Romeo",
+    "role": "lover",
+    "text": "Montague's son, impulsive and passionate.",
+    "at": [
+     10.9916,
+     45.4384
+    ]
+   },
+   {
+    "id": "juliet",
+    "name": "Juliet",
+    "role": "lover",
+    "text": "Capulet's daughter, not yet fourteen.",
+    "at": [
+     10.9988,
+     45.4419
+    ]
+   },
+   {
+    "id": "mercutio",
+    "name": "Mercutio",
+    "role": "friend",
+    "text": "Romeo's witty friend, kinsman of the Prince."
+   },
+   {
+    "id": "tybalt",
+    "name": "Tybalt",
+    "role": "cousin",
+    "text": "Juliet's fiery cousin."
+   },
+   {
+    "id": "nurse",
+    "name": "The Nurse",
+    "role": "confidante",
+    "text": "Juliet's bawdy, talkative nurse."
+   },
+   {
+    "id": "friar-laurence",
+    "name": "Friar Laurence",
+    "role": "priest",
+    "text": "A well-meaning Franciscan whose plans go wrong."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "overture",
+    "composer": "tchaikovsky",
+    "title": "Romeo and Juliet, overture-fantasy"
+   },
+   {
+    "kind": "ballet",
+    "composer": "prokofiev",
+    "title": "Romeo and Juliet",
+    "catalog": "Op. 64"
+   },
+   {
+    "kind": "opera",
+    "composer": "gounod",
+    "title": "Roméo et Juliette"
+   },
+   {
+    "kind": "symphonic",
+    "composer": "berlioz",
+    "title": "Roméo et Juliette",
+    "catalog": "Op. 17"
+   },
+   {
+    "kind": "musical",
+    "composer": "bernstein",
+    "title": "West Side Story"
+   }
+  ],
+  "themes": [
+   "love",
+   "feud",
+   "fate",
+   "youth"
+  ],
+  "wiki": "Romeo and Juliet",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--julius-caesar",
+  "title": "Julius Caesar",
+  "original": "The Tragedy of Julius Caesar",
+  "year": "1599",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "tragedy",
+  "forms": [
+   "blank-verse",
+   "five-acts"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Rome",
+   "at": [
+    12.4964,
+    41.9028
+   ],
+   "country": "ITA",
+   "from": "-0044",
+   "to": "-0042",
+   "text": "Rome from February to March 44 BC, then the battlefield of Philippi in 42 BC."
+  },
+  "places": [
+   {
+    "name": "Curia of Pompey, Rome",
+    "at": [
+     12.4768,
+     41.8955
+    ],
+    "role": "Caesar was stabbed at a meeting of the Senate in the hall attached to Pompey's theatre"
+   },
+   {
+    "name": "Forum Romanum",
+    "at": [
+     12.4853,
+     41.8925
+    ],
+    "role": "Brutus and Antony address the people over Caesar's body"
+   },
+   {
+    "name": "Sardis",
+    "at": [
+     28.0403,
+     38.4882
+    ],
+    "role": "Brutus's camp, where Caesar's ghost appears to him"
+   },
+   {
+    "name": "Philippi",
+    "at": [
+     24.2864,
+     41.0136
+    ],
+    "role": "The defeat and suicide of Brutus and Cassius"
+   },
+   {
+    "name": "The Globe, Southwark",
+    "at": [
+     -0.0971,
+     51.5081
+    ],
+    "role": "In September 1599 the Swiss traveller Thomas Platter saw a play about Caesar across the Thames, probably at the new Globe"
+   }
+  ],
+  "plot": "Fearing that Julius Caesar will make himself king, the envious Cassius wins over the idealistic Brutus to a conspiracy, and on the Ides of March they stab Caesar in the Senate. At the funeral Brutus justifies the murder, but Mark Antony's speech turns the crowd against the conspirators, who flee Rome. At Philippi they are defeated by Antony and Octavius, and both take their own lives; Antony calls Brutus 'the noblest Roman of them all'.",
+  "why": "Shakespeare's great political tragedy, a study of idealism, rhetoric and power.",
+  "details": "Shakespeare followed Plutarch's Lives in Thomas North's English version (1579) closely. Platter's diary entry is probably one of the earliest records of a performance at the newly built Globe. Antony's funeral oration is a classic of persuasion. Phrases such as 'Beware the Ides of March' and 'Et tu, Brute?' come from it. Orson Welles's 1937 Mercury Theatre production set it in Fascist Italy.",
+  "quote": {
+   "original": "Friends, Romans, countrymen, lend me your ears;",
+   "speaker": "mark-antony"
+  },
+  "characters": [
+   {
+    "id": "caesar",
+    "name": "Julius Caesar",
+    "role": "dictator",
+    "text": "The great general, proud and doomed.",
+    "at": [
+     12.4768,
+     41.8955
+    ]
+   },
+   {
+    "id": "brutus",
+    "name": "Marcus Brutus",
+    "role": "protagonist",
+    "text": "An honourable man who kills his friend for Rome."
+   },
+   {
+    "id": "cassius",
+    "name": "Cassius",
+    "role": "conspirator",
+    "text": "Lean, envious and shrewd."
+   },
+   {
+    "id": "mark-antony",
+    "name": "Mark Antony",
+    "role": "avenger",
+    "text": "Caesar's friend, who turns the people with words.",
+    "at": [
+     12.4853,
+     41.8925
+    ]
+   },
+   {
+    "id": "portia-b",
+    "name": "Portia",
+    "role": "wife",
+    "text": "Brutus's devoted wife, Cato's daughter."
+   },
+   {
+    "id": "calpurnia",
+    "name": "Calpurnia",
+    "role": "wife",
+    "text": "Caesar's wife, who dreams of his murder."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "overture",
+    "composer": "schumann",
+    "title": "Julius Caesar",
+    "catalog": "Op. 128"
+   }
+  ],
+  "themes": [
+   "power",
+   "honour",
+   "rhetoric",
+   "conspiracy"
+  ],
+  "wiki": "Julius Caesar (play)",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--antony-and-cleopatra",
+  "title": "Antony and Cleopatra",
+  "original": "The Tragedy of Antony and Cleopatra",
+  "year": "1606",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "tragedy",
+  "forms": [
+   "blank-verse",
+   "five-acts"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Alexandria and Rome",
+   "at": [
+    29.9187,
+    31.2001
+   ],
+   "country": "EGY",
+   "from": "-0040",
+   "to": "-0030",
+   "approx": true,
+   "text": "Egypt, Rome and the eastern Mediterranean from about 40 BC to Cleopatra's death in 30 BC."
+  },
+  "places": [
+   {
+    "name": "Alexandria",
+    "at": [
+     29.9187,
+     31.2001
+    ],
+    "role": "Cleopatra's palace and her monument, where she dies"
+   },
+   {
+    "name": "Rome",
+    "at": [
+     12.4964,
+     41.9028
+    ],
+    "role": "Antony's marriage of policy to Octavia"
+   },
+   {
+    "name": "Misenum",
+    "at": [
+     14.0833,
+     40.7833
+    ],
+    "role": "The triumvirs feast with Pompey on his galley"
+   },
+   {
+    "name": "Actium",
+    "at": [
+     20.7656,
+     38.9547
+    ],
+    "role": "Cleopatra's ships flee the sea battle and Antony follows"
+   },
+   {
+    "name": "Tarsus",
+    "at": [
+     34.8986,
+     36.9177
+    ],
+    "role": "Enobarbus describes Cleopatra's first meeting with Antony on her barge on the river Cydnus"
+   }
+  ],
+  "plot": "Mark Antony, one of the three rulers of the Roman world, neglects his duties for his passion for Cleopatra, queen of Egypt. Called back to Rome, he makes peace with Octavius Caesar by marrying his sister Octavia, but returns to Cleopatra. At Actium her ships flee and he follows, losing the war; his followers desert him, and on false news of her death he falls on his sword. Captured by Octavius, Cleopatra dresses in her royal robes and dies by the bite of an asp rather than be led in triumph.",
+  "why": "Shakespeare's most expansive tragedy, a world-spanning drama of love, politics and the clash of Rome and Egypt.",
+  "details": "Based again on North's Plutarch; Enobarbus's description of the barge is a famous versification of North's prose. The play has over forty scenes that leap across the Mediterranean. Cleopatra, written for a boy actor, is one of the greatest female roles. Dryden rewrote it in heroic style as All for Love (1677), and Shaw answered it with Caesar and Cleopatra.",
+  "quote": {
+   "original": "Age cannot wither her, nor custom stale / Her infinite variety:",
+   "speaker": "enobarbus"
+  },
+  "characters": [
+   {
+    "id": "antony",
+    "name": "Mark Antony",
+    "role": "protagonist",
+    "text": "A great soldier divided between Rome and love.",
+    "at": [
+     29.9187,
+     31.2001
+    ]
+   },
+   {
+    "id": "cleopatra",
+    "name": "Cleopatra",
+    "role": "queen",
+    "text": "The queen of Egypt, changeable and magnificent.",
+    "at": [
+     29.9187,
+     31.2001
+    ]
+   },
+   {
+    "id": "octavius",
+    "name": "Octavius Caesar",
+    "role": "rival",
+    "text": "The cold, efficient future Augustus."
+   },
+   {
+    "id": "enobarbus",
+    "name": "Enobarbus",
+    "role": "follower",
+    "text": "Antony's blunt friend, who deserts him and dies of remorse."
+   },
+   {
+    "id": "octavia",
+    "name": "Octavia",
+    "role": "wife",
+    "text": "Octavius's sister, married to Antony for peace."
+   },
+   {
+    "id": "charmian",
+    "name": "Charmian",
+    "role": "attendant",
+    "text": "Cleopatra's lady-in-waiting, who dies with her."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "opera",
+    "composer": "barber",
+    "title": "Antony and Cleopatra"
+   }
+  ],
+  "themes": [
+   "love",
+   "empire",
+   "honour",
+   "East and West"
+  ],
+  "wiki": "Antony and Cleopatra",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--coriolanus",
+  "title": "Coriolanus",
+  "original": "The Tragedy of Coriolanus",
+  "year": "1608",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "tragedy",
+  "forms": [
+   "blank-verse",
+   "five-acts"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Rome and Corioli",
+   "at": [
+    12.4964,
+    41.9028
+   ],
+   "country": "ITA",
+   "from": "-0493",
+   "to": "-0488",
+   "approx": true,
+   "text": "The early Roman Republic, around 490 BC, during wars with the Volscians."
+  },
+  "places": [
+   {
+    "name": "Anzio",
+    "at": [
+     12.6286,
+     41.4475
+    ],
+    "role": "Antium, the Volscian city where Coriolanus goes to join his enemy Aufidius"
+   }
+  ],
+  "plot": "Caius Marcius wins the surname Coriolanus by taking the Volscian city of Corioli single-handed, but his contempt for the common people costs him the consulship and he is banished. He joins his old enemy Aufidius and marches on Rome, relenting only when his mother Volumnia kneels before him; the Volscians kill him as a traitor.",
+  "why": "Shakespeare's most political tragedy, about a war hero unfit for peace.",
+  "details": "Based on North's Plutarch; written around 1608, at a time of grain riots in the English Midlands, which echo in the opening scene of hungry citizens. Beethoven's Coriolan overture was written for a different play, by Heinrich von Collin. T. S. Eliot considered it, with Antony and Cleopatra, Shakespeare's most assured artistic success. Ralph Fiennes filmed it in a modern Balkan setting in 2011.",
+  "quote": {
+   "original": "You common cry of curs!",
+   "speaker": "coriolanus"
+  },
+  "characters": [
+   {
+    "id": "coriolanus",
+    "name": "Coriolanus",
+    "role": "protagonist",
+    "text": "A proud, fearless soldier."
+   },
+   {
+    "id": "volumnia",
+    "name": "Volumnia",
+    "role": "mother",
+    "text": "His formidable mother."
+   },
+   {
+    "id": "aufidius",
+    "name": "Tullus Aufidius",
+    "role": "rival",
+    "text": "The Volscian general."
+   }
+  ],
+  "themes": [
+   "pride",
+   "politics",
+   "war",
+   "mothers and sons"
+  ],
+  "wiki": "Coriolanus",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--titus-andronicus",
+  "title": "Titus Andronicus",
+  "original": "The Most Lamentable Roman Tragedy of Titus Andronicus",
+  "year": "1592",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "tragedy",
+  "forms": [
+   "blank-verse",
+   "five-acts"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Rome",
+   "at": [
+    12.4964,
+    41.9028
+   ],
+   "country": "ITA",
+   "text": "An imaginary late Roman Empire, at war with the Goths."
+  },
+  "plot": "The general Titus returns victorious and sacrifices the son of the captive Goth queen Tamora, who becomes empress and takes revenge with her lover Aaron the Moor: Titus's daughter Lavinia is raped and mutilated and his sons are executed. Titus feigns madness and serves Tamora a pie made of her sons before a final massacre.",
+  "why": "Shakespeare's first tragedy, a blood-soaked revenge play that was hugely popular in its day.",
+  "details": "Printed in 1594, it follows the fashion of Seneca and Kyd's Spanish Tragedy. Long despised, it has been rediscovered by modern directors. Julie Taymor's film Titus (1999) brought it to wide audiences, and scholars believe George Peele wrote part of it, probably including the first act. Its villain Aaron the Moor is one of the first black characters with a major role on the English stage.",
+  "characters": [
+   {
+    "id": "titus",
+    "name": "Titus Andronicus",
+    "role": "protagonist",
+    "text": "A Roman general."
+   },
+   {
+    "id": "tamora",
+    "name": "Tamora",
+    "role": "queen",
+    "text": "Queen of the Goths."
+   },
+   {
+    "id": "aaron",
+    "name": "Aaron",
+    "role": "villain",
+    "text": "Tamora's lover."
+   }
+  ],
+  "themes": [
+   "revenge",
+   "violence"
+  ],
+  "wiki": "Titus Andronicus",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--midsummer-nights-dream",
+  "title": "A Midsummer Night's Dream",
+  "original": "A Midsummer Night's Dream",
+  "year": "1595",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "comedy",
+  "forms": [
+   "blank-verse",
+   "five-acts",
+   "play-within-a-play"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Athens and a wood nearby",
+   "at": [
+    23.7275,
+    37.9838
+   ],
+   "country": "GRC",
+   "text": "Legendary Athens on the eve of Duke Theseus's wedding to Hippolyta, queen of the Amazons."
+  },
+  "plot": "Four young Athenians, Hermia and Lysander, Helena and Demetrius, flee into a wood ruled by the quarrelling fairy king and queen, Oberon and Titania. Oberon's servant Puck squeezes a love potion on the wrong eyes, so both men fall for Helena, and he gives the weaver Bottom, rehearsing a play with his fellow craftsmen, the head of an ass, with which Titania falls in love. All is set right by morning, the couples marry, and the craftsmen perform their absurd tragedy of Pyramus and Thisbe at the wedding.",
+  "why": "Shakespeare's most magical comedy, a fusion of myth, fairy lore and theatre that has inspired music, painting and dance.",
+  "details": "Probably written around 1595, perhaps for an aristocratic wedding, it mixes Ovid's Pyramus and Thisbe, Chaucer's Knight's Tale and English folklore of Robin Goodfellow. Mendelssohn wrote the overture at seventeen in 1826 and the incidental music, with its Wedding March, in 1842–1843. Its three worlds, the Athenian court, the fairies of the wood and the craftsmen rehearsing their play, are tangled together by Puck's mischief.",
+  "quote": {
+   "original": "Lord, what fools these mortals be!",
+   "speaker": "puck"
+  },
+  "characters": [
+   {
+    "id": "oberon",
+    "name": "Oberon",
+    "role": "fairy king",
+    "text": "King of the fairies."
+   },
+   {
+    "id": "titania",
+    "name": "Titania",
+    "role": "fairy queen",
+    "text": "His proud queen."
+   },
+   {
+    "id": "puck",
+    "name": "Puck (Robin Goodfellow)",
+    "role": "trickster",
+    "text": "Oberon's mischievous servant."
+   },
+   {
+    "id": "bottom",
+    "name": "Nick Bottom",
+    "role": "weaver",
+    "text": "An irrepressible amateur actor."
+   },
+   {
+    "id": "hermia",
+    "name": "Hermia",
+    "role": "lover",
+    "text": "Small, fiery and in love with Lysander."
+   },
+   {
+    "id": "helena",
+    "name": "Helena",
+    "role": "lover",
+    "text": "Tall, insecure and in love with Demetrius."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "incidental",
+    "composer": "mendelssohn",
+    "title": "A Midsummer Night's Dream, overture",
+    "catalog": "Op. 21"
+   },
+   {
+    "kind": "incidental",
+    "composer": "mendelssohn",
+    "title": "A Midsummer Night's Dream, incidental music",
+    "catalog": "Op. 61"
+   },
+   {
+    "kind": "opera",
+    "composer": "britten",
+    "title": "A Midsummer Night's Dream",
+    "catalog": "Op. 64"
+   },
+   {
+    "kind": "semi-opera",
+    "composer": "purcell",
+    "title": "The Fairy-Queen",
+    "catalog": "Z. 629"
+   }
+  ],
+  "themes": [
+   "love",
+   "magic",
+   "dreams",
+   "theatre"
+  ],
+  "wiki": "A Midsummer Night's Dream",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--the-tempest",
+  "title": "The Tempest",
+  "original": "The Tempest",
+  "year": "1611",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "tragicomedy",
+  "forms": [
+   "blank-verse",
+   "five-acts",
+   "three-unities"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "An enchanted island",
+   "text": "An island in the Mediterranean, between Tunis and Naples, during a single afternoon."
+  },
+  "places": [
+   {
+    "name": "Naples",
+    "at": [
+     14.2681,
+     40.8518
+    ],
+    "role": "King Alonso's kingdom"
+   },
+   {
+    "name": "Milan",
+    "at": [
+     9.19,
+     45.4642
+    ],
+    "role": "Prospero's lost dukedom"
+   },
+   {
+    "name": "Tunis",
+    "at": [
+     10.1815,
+     36.8065
+    ],
+    "role": "The royal party is returning from the wedding of Alonso's daughter to the king of Tunis"
+   },
+   {
+    "name": "Algiers",
+    "at": [
+     3.0588,
+     36.7538
+    ],
+    "role": "Birthplace of the witch Sycorax, Caliban's mother"
+   },
+   {
+    "name": "Bermuda",
+    "at": [
+     -64.7505,
+     32.3078
+    ],
+    "role": "Ariel fetches dew from 'the still-vexed Bermoothes'; the wreck of the Sea Venture there in 1609 inspired the play"
+   }
+  ],
+  "plot": "Prospero, the rightful Duke of Milan, overthrown by his brother Antonio and cast adrift with his daughter Miranda, has lived for twelve years on an island, ruling the spirit Ariel and the savage Caliban through magic. When his enemies sail past, he raises a storm and brings them ashore. Miranda and Ferdinand, son of the King of Naples, fall in love; Caliban plots with two drunkards; Prospero confronts the usurpers, forgives them, frees Ariel, and renounces his magic before sailing home.",
+  "why": "Probably Shakespeare's last play written alone, often read as his farewell to the stage, and a key text for thinking about colonialism.",
+  "details": "Accounts of the Virginia Company ship Sea Venture, wrecked on Bermuda in 1609 with all its people surviving, inspired it, and Gonzalo's ideal commonwealth comes from Florio's translation of Montaigne's 'Of Cannibals'. It is one of only two of his plays that observe the unities of time and place. It opens the First Folio. Prospero's farewell to his art has long been read as Shakespeare's farewell to the stage.",
+  "quote": {
+   "original": "We are such stuff / As dreams are made on, and our little life / Is rounded with a sleep.",
+   "speaker": "prospero"
+  },
+  "characters": [
+   {
+    "id": "prospero",
+    "name": "Prospero",
+    "role": "magician",
+    "text": "The exiled Duke of Milan, master of the island."
+   },
+   {
+    "id": "miranda",
+    "name": "Miranda",
+    "role": "daughter",
+    "text": "Who has seen no man but her father and Caliban."
+   },
+   {
+    "id": "ariel",
+    "name": "Ariel",
+    "role": "spirit",
+    "text": "An airy spirit longing for freedom."
+   },
+   {
+    "id": "caliban",
+    "name": "Caliban",
+    "role": "native",
+    "text": "Son of Sycorax, enslaved by Prospero."
+   },
+   {
+    "id": "ferdinand",
+    "name": "Ferdinand",
+    "role": "prince",
+    "text": "Son of the King of Naples."
+   },
+   {
+    "id": "gonzalo",
+    "name": "Gonzalo",
+    "role": "counsellor",
+    "text": "An honest old lord who dreams of an ideal commonwealth."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "symphonic",
+    "composer": "tchaikovsky",
+    "title": "The Tempest",
+    "catalog": "Op. 18"
+   },
+   {
+    "kind": "incidental",
+    "composer": "sibelius",
+    "title": "The Tempest",
+    "catalog": "Op. 109"
+   },
+   {
+    "kind": "opera",
+    "composer": "ades",
+    "title": "The Tempest"
+   }
+  ],
+  "themes": [
+   "power",
+   "forgiveness",
+   "colonialism",
+   "magic",
+   "theatre"
+  ],
+  "wiki": "The Tempest",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--merchant-of-venice",
+  "title": "The Merchant of Venice",
+  "original": "The Merchant of Venice",
+  "year": "1597",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "comedy",
+  "forms": [
+   "blank-verse",
+   "five-acts"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Venice and Belmont",
+   "at": [
+    12.3155,
+    45.4408
+   ],
+   "country": "ITA",
+   "text": "Venice, its Rialto and its court of justice, and the country house of Belmont, in the 16th century."
+  },
+  "places": [
+   {
+    "name": "Rialto, Venice",
+    "at": [
+     12.3359,
+     45.438
+    ],
+    "role": "The merchants' quarter where Shylock and Antonio do business"
+   },
+   {
+    "name": "Venetian Ghetto",
+    "at": [
+     12.3263,
+     45.4445
+    ],
+    "role": "The Jewish quarter of Venice, established in 1516"
+   },
+   {
+    "name": "Padua",
+    "at": [
+     11.8768,
+     45.4064
+    ],
+    "role": "Portia's learned cousin Bellario, whose robes she borrows, is a lawyer there"
+   }
+  ],
+  "plot": "To help his friend Bassanio court the rich heiress Portia, the merchant Antonio borrows three thousand ducats from the Jewish moneylender Shylock, whom he has often insulted, pledging a pound of his own flesh. Bassanio wins Portia by choosing the right casket of lead; Antonio's ships are reported lost and Shylock, embittered also by his daughter Jessica's flight with a Christian, demands his bond. Disguised as a lawyer, Portia defeats him in court: he may take flesh but not a drop of blood, and he is forced to convert.",
+  "why": "A comedy that has become a troubling, much-debated drama about prejudice, mercy and money.",
+  "details": "The pound-of-flesh story comes from Giovanni Fiorentino's Il Pecorone and the caskets from medieval tales; Marlowe's Jew of Malta was a model. Jews had been expelled from England since 1290. Shylock's 'Hath not a Jew eyes?' and Portia's speech on mercy are among the most quoted passages in Shakespeare. Lorenzo's words on music in Act V were set by Vaughan Williams.",
+  "quote": {
+   "original": "The quality of mercy is not strain'd, / It droppeth as the gentle rain from heaven / Upon the place beneath:",
+   "speaker": "portia"
+  },
+  "characters": [
+   {
+    "id": "shylock",
+    "name": "Shylock",
+    "role": "moneylender",
+    "text": "A Jewish usurer, wronged and vengeful.",
+    "at": [
+     12.3359,
+     45.438
+    ]
+   },
+   {
+    "id": "portia",
+    "name": "Portia",
+    "role": "heiress",
+    "text": "Witty, wise lady of Belmont who disguises herself as a lawyer."
+   },
+   {
+    "id": "antonio",
+    "name": "Antonio",
+    "role": "merchant",
+    "text": "A melancholy merchant devoted to Bassanio."
+   },
+   {
+    "id": "bassanio",
+    "name": "Bassanio",
+    "role": "suitor",
+    "text": "A spendthrift young gentleman."
+   },
+   {
+    "id": "jessica",
+    "name": "Jessica",
+    "role": "daughter",
+    "text": "Shylock's daughter, who elopes with Lorenzo.",
+    "at": [
+     12.3263,
+     45.4445
+    ]
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "incidental",
+    "composer": "faure",
+    "title": "Shylock",
+    "catalog": "Op. 57"
+   },
+   {
+    "kind": "choral",
+    "composer": "vaughan-williams",
+    "title": "Serenade to Music"
+   }
+  ],
+  "themes": [
+   "mercy",
+   "justice",
+   "prejudice",
+   "money",
+   "friendship"
+  ],
+  "wiki": "The Merchant of Venice",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--twelfth-night",
+  "title": "Twelfth Night",
+  "original": "Twelfth Night, or What You Will",
+  "year": "1601",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "comedy",
+  "forms": [
+   "blank-verse",
+   "prose",
+   "five-acts"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Illyria",
+   "at": [
+    16.4402,
+    43.5081
+   ],
+   "country": "HRV",
+   "text": "Illyria, the ancient name of the eastern Adriatic coast, as a land of romance; the point is placed on the Dalmatian coast."
+  },
+  "places": [
+   {
+    "name": "Middle Temple Hall, London",
+    "at": [
+     -0.1104,
+     51.5118
+    ],
+    "role": "The law student John Manningham saw it performed here on 2 February 1602"
+   }
+  ],
+  "plot": "Shipwrecked in Illyria and believing her twin brother Sebastian drowned, Viola disguises herself as a young man, Cesario, and serves Duke Orsino, whom she falls in love with; he sends her to woo the Countess Olivia, who falls in love with Cesario. Meanwhile Olivia's uncle Sir Toby Belch and the maid Maria trick the puritanical steward Malvolio into believing his mistress loves him. Sebastian's arrival untangles everything.",
+  "why": "Shakespeare's most musical and bittersweet comedy of disguise and desire.",
+  "details": "The title refers to the last night of the Christmas festivities, a time of misrule. The plot of twins and disguise goes back to Plautus and the Italian comedy Gl'ingannati. The jester Feste's songs, such as 'O mistress mine', have been set by many composers. Viola's speech of hidden love, 'She never told her love', is one of the most admired passages in the comedies.",
+  "firstLine": {
+   "original": "If music be the food of love, play on;",
+   "speaker": "orsino"
+  },
+  "quote": {
+   "original": "Some are born great, some achieve greatness, and some have greatness thrust upon 'em.",
+   "speaker": "malvolio"
+  },
+  "characters": [
+   {
+    "id": "viola",
+    "name": "Viola",
+    "role": "heroine",
+    "text": "A shipwrecked lady disguised as the page Cesario."
+   },
+   {
+    "id": "orsino",
+    "name": "Orsino",
+    "role": "duke",
+    "text": "A lovesick duke of Illyria."
+   },
+   {
+    "id": "olivia",
+    "name": "Olivia",
+    "role": "countess",
+    "text": "A grieving countess who falls for Cesario."
+   },
+   {
+    "id": "malvolio",
+    "name": "Malvolio",
+    "role": "steward",
+    "text": "Olivia's pompous steward."
+   },
+   {
+    "id": "feste",
+    "name": "Feste",
+    "role": "jester",
+    "text": "A wise fool and singer."
+   },
+   {
+    "id": "sir-toby",
+    "name": "Sir Toby Belch",
+    "role": "uncle",
+    "text": "Olivia's drunken, merry uncle."
+   }
+  ],
+  "themes": [
+   "disguise",
+   "love",
+   "identity",
+   "folly"
+  ],
+  "wiki": "Twelfth Night",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--much-ado-about-nothing",
+  "title": "Much Ado About Nothing",
+  "original": "Much Ado About Nothing",
+  "year": "1598",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "comedy",
+  "forms": [
+   "prose",
+   "blank-verse",
+   "five-acts"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "Messina, Sicily",
+   "at": [
+    15.5542,
+    38.1938
+   ],
+   "country": "ITA",
+   "text": "The house of Leonato, governor of Messina, as soldiers return from a war."
+  },
+  "plot": "Returning from war, the young Claudio falls in love with Hero, daughter of the governor of Messina, while her cousin Beatrice and the soldier Benedick keep up a 'merry war' of wit. Friends trick Beatrice and Benedick into falling in love by letting each overhear that the other is secretly lovesick. The villain Don John makes Claudio believe Hero unfaithful, and he shames her at the altar; she is reported dead, the bumbling constable Dogberry uncovers the plot, and both couples marry.",
+  "why": "A sparkling comedy whose sparring lovers became the model of romantic comedy.",
+  "details": "The plot of Hero and Claudio comes from the tale of Ariodante and Ginevra in Ariosto's Orlando Furioso and from Bandello, who set it in Messina. Berlioz's comic opera concentrates on the witty couple. Dogberry and the night watch, the play's clowns, are the unlikely heroes who expose the plot. Beatrice and Benedick's 'merry war' of wit made them the model of the bickering lovers of later comedy.",
+  "quote": {
+   "original": "I do love nothing in the world so well as you: is not that strange?",
+   "speaker": "benedick"
+  },
+  "characters": [
+   {
+    "id": "beatrice",
+    "name": "Beatrice",
+    "role": "heroine",
+    "text": "A sharp-tongued, generous lady.",
+    "at": [
+     15.5542,
+     38.1938
+    ]
+   },
+   {
+    "id": "benedick",
+    "name": "Benedick",
+    "role": "soldier",
+    "text": "A confirmed bachelor."
+   },
+   {
+    "id": "hero",
+    "name": "Hero",
+    "role": "bride",
+    "text": "Leonato's gentle daughter, slandered."
+   },
+   {
+    "id": "claudio",
+    "name": "Claudio",
+    "role": "lover",
+    "text": "A young lord, quick to believe the worst."
+   },
+   {
+    "id": "don-john",
+    "name": "Don John",
+    "role": "villain",
+    "text": "The bastard brother of the Prince."
+   },
+   {
+    "id": "dogberry",
+    "name": "Dogberry",
+    "role": "constable",
+    "text": "A self-important master of malapropism."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "opera",
+    "composer": "berlioz",
+    "title": "Béatrice et Bénédict"
+   }
+  ],
+  "themes": [
+   "love",
+   "wit",
+   "slander",
+   "honour"
+  ],
+  "wiki": "Much Ado About Nothing",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--as-you-like-it",
+  "title": "As You Like It",
+  "original": "As You Like It",
+  "year": "1599",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "comedy",
+  "forms": [
+   "prose",
+   "blank-verse",
+   "five-acts"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "The Forest of Arden",
+   "at": [
+    5.5,
+    50.0
+   ],
+   "text": "A pastoral forest where a banished duke lives like Robin Hood; Shakespeare's source, Lodge's Rosalynde, places it in the Ardennes, and the name also recalls the Forest of Arden near Stratford, his mother's family name."
+  },
+  "places": [
+   {
+    "name": "Forest of Arden, Warwickshire",
+    "at": [
+     -1.75,
+     52.3
+    ],
+    "role": "The ancient woodland north of Stratford-upon-Avon"
+   }
+  ],
+  "plot": "Rosalind, banished by her usurping uncle Duke Frederick, flees to the Forest of Arden disguised as a young man, Ganymede, with her cousin Celia and the jester Touchstone. There she meets Orlando, who has fled his cruel elder brother and hangs love poems to her on the trees, and in disguise she teaches him how to woo her. The melancholy Jaques comments on everyone; four couples marry and the rightful duke is restored.",
+  "why": "Shakespeare's great pastoral comedy, with Rosalind as his largest female role.",
+  "details": "Based on Thomas Lodge's prose romance Rosalynde (1590). It contains Jaques's 'Seven Ages of Man' speech and songs such as 'Under the greenwood tree' and 'It was a lover and his lass', whose setting by Thomas Morley survives. With its forest exile and its four marriages blessed by Hymen, the god of marriage, it is the most pastoral of Shakespeare's comedies.",
+  "quote": {
+   "original": "All the world's a stage, / And all the men and women merely players:",
+   "speaker": "jaques"
+  },
+  "characters": [
+   {
+    "id": "rosalind",
+    "name": "Rosalind",
+    "role": "heroine",
+    "text": "A witty princess disguised as Ganymede.",
+    "at": [
+     5.5,
+     50.0
+    ]
+   },
+   {
+    "id": "orlando",
+    "name": "Orlando",
+    "role": "lover",
+    "text": "A young man who writes bad poems to her."
+   },
+   {
+    "id": "celia",
+    "name": "Celia",
+    "role": "cousin",
+    "text": "Rosalind's devoted cousin."
+   },
+   {
+    "id": "jaques",
+    "name": "Jaques",
+    "role": "melancholic",
+    "text": "A cynical observer."
+   },
+   {
+    "id": "touchstone",
+    "name": "Touchstone",
+    "role": "jester",
+    "text": "A worldly-wise fool."
+   }
+  ],
+  "themes": [
+   "love",
+   "pastoral",
+   "disguise",
+   "exile"
+  ],
+  "wiki": "As You Like It",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--taming-of-the-shrew",
+  "title": "The Taming of the Shrew",
+  "original": "The Taming of the Shrew",
+  "year": "1591",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "comedy",
+  "forms": [
+   "blank-verse",
+   "five-acts",
+   "play-within-a-play"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Padua",
+   "at": [
+    11.8768,
+    45.4064
+   ],
+   "country": "ITA",
+   "text": "Padua and Petruchio's country house; the frame story takes place in Warwickshire."
+  },
+  "places": [
+   {
+    "name": "Verona",
+    "at": [
+     10.9916,
+     45.4384
+    ],
+    "role": "Petruchio's home town"
+   }
+  ],
+  "plot": "A lord tricks the drunken tinker Christopher Sly into believing he is a nobleman and has a play performed for him: in Padua, the merchant Baptista will not let his sweet daughter Bianca marry until her shrewish elder sister Katherina is wed. Petruchio from Verona marries Kate for her dowry and 'tames' her by starving her and contradicting her, and in the final scene she delivers a speech on wifely obedience.",
+  "why": "One of Shakespeare's most popular and most controversial comedies.",
+  "details": "Its framing story of Sly is never completed. Modern productions debate whether Kate's final speech is sincere or ironic; the play inspired Cole Porter's musical Kiss Me, Kate. Its subplot of Bianca's disguised suitors comes from Ariosto's comedy I Suppositi, through George Gascoigne's English version, Supposes. The play is set in Padua, where Petruchio arrives from Verona to 'wive it wealthily'.",
+  "quote": {
+   "original": "And kiss me, Kate, we will be married o' Sunday.",
+   "speaker": "petruchio"
+  },
+  "characters": [
+   {
+    "id": "katherina",
+    "name": "Katherina",
+    "role": "heroine",
+    "text": "A fiery, sharp-tongued woman."
+   },
+   {
+    "id": "petruchio",
+    "name": "Petruchio",
+    "role": "suitor",
+    "text": "A fortune-hunter from Verona.",
+    "at": [
+     10.9916,
+     45.4384
+    ]
+   },
+   {
+    "id": "sly",
+    "name": "Christopher Sly",
+    "role": "frame",
+    "text": "A drunken tinker."
+   }
+  ],
+  "themes": [
+   "marriage",
+   "power",
+   "gender"
+  ],
+  "wiki": "The Taming of the Shrew",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--merry-wives-of-windsor",
+  "title": "The Merry Wives of Windsor",
+  "original": "The Merry Wives of Windsor",
+  "year": "1598",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "comedy",
+  "forms": [
+   "prose",
+   "five-acts"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Windsor",
+   "at": [
+    -0.6044,
+    51.4839
+   ],
+   "country": "GBR",
+   "text": "The town of Windsor, its inns and Windsor Great Park, in Shakespeare's England."
+  },
+  "places": [
+   {
+    "name": "Windsor Great Park",
+    "at": [
+     -0.6,
+     51.45
+    ],
+    "role": "Falstaff waits at midnight at Herne's Oak, disguised with antlers"
+   },
+   {
+    "name": "Thames at Datchet",
+    "at": [
+     -0.5667,
+     51.4833
+    ],
+    "role": "Falstaff, hidden in a laundry basket, is tipped into the river"
+   }
+  ],
+  "plot": "The fat knight Sir John Falstaff, short of money, sends identical love letters to two wealthy married women, Mistress Ford and Mistress Page. They compare letters and take revenge: he is carried out in a laundry basket and dumped in the Thames, beaten as an old woman, and finally pinched by 'fairies' at Herne's Oak. Meanwhile young Anne Page outwits her parents to marry the man she loves.",
+  "why": "Shakespeare's only comedy set in contemporary England, and the source of three operas about Falstaff.",
+  "details": "Legend says Queen Elizabeth wanted to see Falstaff in love; the story is first recorded in 1702. Verdi's Falstaff (1893), his last opera, adds scenes from Henry IV. Its small-town characters include the Welsh parson Evans and the French doctor Caius, whose accents are part of the comedy. It is Shakespeare's only comedy set in the England of his own day, in the town of Windsor and its park, where Falstaff is tormented at Herne's Oak.",
+  "characters": [
+   {
+    "id": "falstaff",
+    "name": "Sir John Falstaff",
+    "role": "protagonist",
+    "text": "A fat, broke and boastful knight.",
+    "at": [
+     -0.6044,
+     51.4839
+    ]
+   },
+   {
+    "id": "mistress-ford",
+    "name": "Mistress Ford",
+    "role": "wife",
+    "text": "One of the merry wives."
+   },
+   {
+    "id": "mistress-page",
+    "name": "Mistress Page",
+    "role": "wife",
+    "text": "Her friend and co-conspirator."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "opera",
+    "composer": "verdi",
+    "title": "Falstaff"
+   },
+   {
+    "kind": "opera",
+    "composer": "nicolai",
+    "title": "Die lustigen Weiber von Windsor"
+   },
+   {
+    "kind": "opera",
+    "composer": "salieri",
+    "title": "Falstaff"
+   },
+   {
+    "kind": "opera",
+    "composer": "vaughan-williams",
+    "title": "Sir John in Love"
+   }
+  ],
+  "themes": [
+   "comedy",
+   "marriage",
+   "jealousy"
+  ],
+  "wiki": "The Merry Wives of Windsor",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--measure-for-measure",
+  "title": "Measure for Measure",
+  "original": "Measure for Measure",
+  "year": "1604",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "comedy",
+  "forms": [
+   "blank-verse",
+   "five-acts"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Vienna",
+   "at": [
+    16.3725,
+    48.2083
+   ],
+   "country": "AUT",
+   "text": "A Vienna full of brothels and corruption, in Shakespeare's time."
+  },
+  "plot": "Duke Vincentio leaves Vienna in the hands of the strict Angelo and stays, disguised as a friar, to watch. Angelo condemns young Claudio to death for getting his fiancée pregnant, then offers to spare him if his sister Isabella, a novice nun, will sleep with him. The disguised Duke arranges a 'bed trick' in which Angelo's abandoned fiancée Mariana takes Isabella's place, and finally exposes Angelo.",
+  "why": "One of Shakespeare's 'problem plays', a dark comedy about justice, hypocrisy and power.",
+  "details": "Its title comes from the Sermon on the Mount. Wagner's early opera Das Liebesverbot (1836) moves the story to Palermo. Its source is a story in Giraldi Cinthio's Hecatommithi, the collection that also gave Shakespeare Othello, and George Whetstone's play Promos and Cassandra. Isabella's silence when the Duke proposes marriage at the end is left open to each production.",
+  "quote": {
+   "original": "O, it is excellent / To have a giant's strength; but it is tyrannous / To use it like a giant.",
+   "speaker": "isabella"
+  },
+  "characters": [
+   {
+    "id": "isabella",
+    "name": "Isabella",
+    "role": "heroine",
+    "text": "A novice of passionate chastity."
+   },
+   {
+    "id": "angelo",
+    "name": "Angelo",
+    "role": "deputy",
+    "text": "A puritan undone by desire."
+   },
+   {
+    "id": "duke-vincentio",
+    "name": "Duke Vincentio",
+    "role": "ruler",
+    "text": "Who watches in disguise."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "opera",
+    "composer": "wagner",
+    "title": "Das Liebesverbot"
+   }
+  ],
+  "themes": [
+   "justice",
+   "hypocrisy",
+   "mercy",
+   "power"
+  ],
+  "wiki": "Measure for Measure",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--comedy-of-errors",
+  "title": "The Comedy of Errors",
+  "original": "The Comedy of Errors",
+  "year": "1594",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "comedy",
+  "forms": [
+   "blank-verse",
+   "five-acts",
+   "three-unities"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Ephesus",
+   "at": [
+    27.3417,
+    37.9411
+   ],
+   "country": "TUR",
+   "text": "The Greek city of Ephesus during a single day."
+  },
+  "places": [
+   {
+    "name": "Gray's Inn, London",
+    "at": [
+     -0.1139,
+     51.5203
+    ],
+    "role": "Performed during the Christmas revels on 28 December 1594"
+   }
+  ],
+  "plot": "Two sets of identical twins, the masters Antipholus and their servants Dromio, separated at birth by a shipwreck, find themselves in the same city on the same day, causing a chain of mistaken identities, beatings, arrests and accusations of madness until their long-lost parents are reunited.",
+  "why": "Shakespeare's shortest play and purest farce.",
+  "details": "Adapted from Plautus's Menaechmi, it doubles the twins for twice the confusion. It was performed at the riotous Gray's Inn revels, later remembered as 'the night of errors'. It is Shakespeare's shortest play, and it frames the farce with the threatened execution of the twins' father Egeon, who has searched for his lost son.",
+  "characters": [
+   {
+    "id": "antipholus",
+    "name": "The two Antipholuses",
+    "role": "twins",
+    "text": "Of Syracuse and of Ephesus."
+   },
+   {
+    "id": "dromio",
+    "name": "The two Dromios",
+    "role": "twins",
+    "text": "Their servants."
+   }
+  ],
+  "themes": [
+   "identity",
+   "farce",
+   "family"
+  ],
+  "wiki": "The Comedy of Errors",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--two-gentlemen-of-verona",
+  "title": "The Two Gentlemen of Verona",
+  "original": "The Two Gentlemen of Verona",
+  "year": "1590",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "comedy",
+  "forms": [
+   "blank-verse",
+   "five-acts"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Verona and Milan",
+   "at": [
+    9.19,
+    45.4642
+   ],
+   "country": "ITA",
+   "text": "Verona, the court of Milan and a forest of outlaws in between."
+  },
+  "plot": "The friends Valentine and Proteus leave Verona for the court of Milan, where both fall in love with Silvia; Proteus betrays both his friend and his faithful Julia, who follows him disguised as a page. All ends in reconciliation in an outlaws' forest.",
+  "why": "Possibly Shakespeare's first comedy, with the comic servant Launce and his dog Crab.",
+  "details": "The song 'Who is Silvia?' was set by Schubert in German translation as 'An Silvia'. Its heroine disguised as a page, its forest of outlaws and its rivalry of friends return in the later comedies. Julia's story comes from Jorge de Montemayor's pastoral romance Diana. Launce's monologues to his unmoved dog Crab are among its best-loved scenes.",
+  "characters": [
+   {
+    "id": "valentine",
+    "name": "Valentine",
+    "role": "friend",
+    "text": "The faithful lover."
+   },
+   {
+    "id": "proteus",
+    "name": "Proteus",
+    "role": "friend",
+    "text": "The fickle one."
+   },
+   {
+    "id": "launce",
+    "name": "Launce",
+    "role": "servant",
+    "text": "A clown with an ungrateful dog, Crab."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "song",
+    "composer": "schubert",
+    "title": "An Silvia",
+    "catalog": "D. 891"
+   }
+  ],
+  "themes": [
+   "friendship",
+   "love",
+   "betrayal"
+  ],
+  "wiki": "The Two Gentlemen of Verona",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--troilus-and-cressida",
+  "title": "Troilus and Cressida",
+  "original": "The History of Troilus and Cressida",
+  "year": "1602",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "tragicomedy",
+  "forms": [
+   "blank-verse",
+   "five-acts"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Troy",
+   "at": [
+    26.2389,
+    39.9575
+   ],
+   "country": "TUR",
+   "text": "The seventh year of the Trojan War, inside Troy and in the Greek camp."
+  },
+  "plot": "The Trojan prince Troilus wins Cressida with the help of her uncle Pandarus, but she is exchanged for a Trojan prisoner and soon gives herself to the Greek Diomedes. Meanwhile the Greek leaders debate order and honour, Achilles sulks, and the play ends with Achilles' treacherous killing of the unarmed Hector.",
+  "why": "Shakespeare's most bitter play, a satire of love and war in the Homeric world.",
+  "details": "It retells Chaucer's Troilus and Criseyde with Homeric matter from Chapman's translation. The scurrilous Thersites reduces everything to 'war and lechery'. The First Folio squeezed it in between the histories and the tragedies, and it has been called a 'problem play' ever since. The preface to the 1609 Quarto claims it was 'never staled with the stage', and it may have been written for a private audience.",
+  "quote": {
+   "original": "Take but degree away, untune that string, / And, hark, what discord follows!",
+   "speaker": "ulysses"
+  },
+  "characters": [
+   {
+    "id": "troilus",
+    "name": "Troilus",
+    "role": "lover",
+    "text": "A Trojan prince."
+   },
+   {
+    "id": "cressida",
+    "name": "Cressida",
+    "role": "lover",
+    "text": "A Trojan woman sent to the Greeks."
+   },
+   {
+    "id": "ulysses",
+    "name": "Ulysses",
+    "role": "Greek leader",
+    "text": "A cunning orator."
+   }
+  ],
+  "themes": [
+   "love",
+   "war",
+   "disillusion"
+  ],
+  "wiki": "Troilus and Cressida",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--winters-tale",
+  "title": "The Winter's Tale",
+  "original": "The Winter's Tale",
+  "year": "1610",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "tragicomedy",
+  "forms": [
+   "blank-verse",
+   "five-acts"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "Sicilia and Bohemia",
+   "at": [
+    13.3615,
+    38.1157
+   ],
+   "country": "ITA",
+   "text": "The court of Sicilia and a pastoral Bohemia, sixteen years apart; the point marks Palermo."
+  },
+  "places": [
+   {
+    "name": "Bohemia",
+    "at": [
+     14.4378,
+     50.0755
+    ],
+    "role": "Shakespeare gave landlocked Bohemia a sea coast, where the baby Perdita is abandoned"
+   },
+   {
+    "name": "Delphi",
+    "at": [
+     22.5009,
+     38.4824
+    ],
+    "role": "The oracle of Apollo proclaims Hermione innocent"
+   }
+  ],
+  "plot": "King Leontes of Sicilia becomes insanely jealous of his wife Hermione and his friend Polixenes, king of Bohemia. He imprisons the queen and orders their newborn daughter abandoned; their son dies and Hermione is reported dead. Sixteen years later the girl, Perdita, raised by shepherds in Bohemia, falls in love with Polixenes' son Florizel. They flee to Sicilia, where Perdita is recognised, and a statue of Hermione comes to life.",
+  "why": "A late romance of loss and miraculous restoration, famous for its strange stage direction about a bear.",
+  "details": "Based on Robert Greene's prose romance Pandosto (1588), in which the queen really dies. The rogue Autolycus sings some of Shakespeare's liveliest songs. Its leap of sixteen years, bridged by Time himself as chorus, and its sheep-shearing feast make it unique among the plays. Its final scene, in which the statue of the supposedly dead Hermione comes to life, is one of the most moving in Shakespeare.",
+  "quote": {
+   "original": "Exit, pursued by a bear."
+  },
+  "characters": [
+   {
+    "id": "leontes",
+    "name": "Leontes",
+    "role": "king",
+    "text": "King of Sicilia, consumed by jealousy."
+   },
+   {
+    "id": "hermione",
+    "name": "Hermione",
+    "role": "queen",
+    "text": "His wronged, dignified wife."
+   },
+   {
+    "id": "perdita",
+    "name": "Perdita",
+    "role": "princess",
+    "text": "The 'lost one', raised as a shepherdess.",
+    "at": [
+     14.4378,
+     50.0755
+    ]
+   }
+  ],
+  "themes": [
+   "jealousy",
+   "time",
+   "forgiveness",
+   "rebirth"
+  ],
+  "wiki": "The Winter's Tale",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--cymbeline",
+  "title": "Cymbeline",
+  "original": "Cymbeline, King of Britain",
+  "year": "1610",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "tragicomedy",
+  "forms": [
+   "blank-verse",
+   "five-acts"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Ancient Britain and Rome",
+   "at": [
+    -0.1276,
+    51.5072
+   ],
+   "country": "GBR",
+   "text": "Britain under King Cymbeline in the time of Augustus, with scenes in Rome and Wales."
+  },
+  "places": [
+   {
+    "name": "Milford Haven",
+    "at": [
+     -5.0333,
+     51.7142
+    ],
+    "role": "Innogen, disguised as a boy, travels to the Welsh port"
+   },
+   {
+    "name": "Rome",
+    "at": [
+     12.4964,
+     41.9028
+    ],
+    "role": "Iachimo wagers on her chastity"
+   }
+  ],
+  "plot": "Innogen, daughter of King Cymbeline, secretly marries the poor gentleman Posthumus, who is banished to Rome, where the villain Iachimo bets that he can seduce her. Through false evidence he convinces Posthumus, who orders her death. Disguised as a boy in the Welsh mountains, she meets her lost brothers, and after a war with Rome everyone is recognised and reconciled.",
+  "why": "A fairy-tale romance that contains one of Shakespeare's most beautiful songs, 'Fear no more the heat o' the sun'.",
+  "details": "Cloten's serenade 'Hark, hark! the lark' was set by Schubert in German as 'Ständchen'. The First Folio printed it as a tragedy, the last play in the volume. Its plot draws on Holinshed's legendary British history and on a wager story in Boccaccio's Decameron, and Innogen's waking beside a headless body she takes for her husband's is one of Shakespeare's strangest scenes.",
+  "quote": {
+   "original": "Fear no more the heat o' the sun, / Nor the furious winter's rages;"
+  },
+  "characters": [
+   {
+    "id": "innogen",
+    "name": "Innogen (Imogen)",
+    "role": "heroine",
+    "text": "The king's daughter, faithful and resourceful."
+   },
+   {
+    "id": "iachimo",
+    "name": "Iachimo",
+    "role": "villain",
+    "text": "An Italian trickster."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "song",
+    "composer": "schubert",
+    "title": "Ständchen (Horch, horch! die Lerch')",
+    "catalog": "D. 889"
+   }
+  ],
+  "themes": [
+   "fidelity",
+   "identity",
+   "reconciliation"
+  ],
+  "wiki": "Cymbeline",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--pericles",
+  "title": "Pericles, Prince of Tyre",
+  "original": "Pericles, Prince of Tyre",
+  "year": "1608",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "tragicomedy",
+  "forms": [
+   "blank-verse",
+   "chorus"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "The eastern Mediterranean",
+   "at": [
+    35.1939,
+    33.2705
+   ],
+   "country": "LBN",
+   "text": "Cities of the Hellenistic eastern Mediterranean, over some fifteen years."
+  },
+  "journey": [
+   {
+    "place": "Antioch",
+    "at": [
+     36.1611,
+     36.2021
+    ],
+    "text": "Pericles solves the king's riddle and discovers his incest, and flees."
+   },
+   {
+    "place": "Tyre",
+    "at": [
+     35.1939,
+     33.2705
+    ],
+    "text": "His own city, which he leaves to escape the assassins of Antiochus."
+   },
+   {
+    "place": "Tarsus",
+    "at": [
+     34.8986,
+     36.9177
+    ],
+    "text": "He relieves the famine-struck city."
+   },
+   {
+    "place": "Pentapolis",
+    "at": [
+     21.8553,
+     32.8222
+    ],
+    "text": "Shipwrecked, he wins a tournament and the hand of Princess Thaisa."
+   },
+   {
+    "place": "Ephesus",
+    "at": [
+     27.3417,
+     37.9411
+    ],
+    "text": "Thaisa, thought dead in childbirth at sea, is revived and becomes a priestess of Diana."
+   },
+   {
+    "place": "Mytilene",
+    "at": [
+     26.5557,
+     39.1047
+    ],
+    "text": "His lost daughter Marina, sold to a brothel, keeps her virtue; father and daughter are reunited."
+   },
+   {
+    "place": "Ephesus",
+    "at": [
+     27.3417,
+     37.9411
+    ],
+    "text": "In Diana's temple Pericles finds his wife again."
+   }
+  ],
+  "plot": "Prince Pericles of Tyre wanders the Mediterranean through shipwrecks and losses: he wins and loses his wife Thaisa, leaves his baby daughter Marina in Tarsus, where she is nearly murdered, sold to pirates and a brothel in Mytilene. The medieval poet Gower narrates as chorus until father, daughter and mother are miraculously reunited.",
+  "why": "The first of Shakespeare's late romances, a sea-voyage of loss and reunion.",
+  "details": "Written with George Wilkins, it was left out of the First Folio. The chorus is the poet John Gower, whose Confessio Amantis was a source. It was very popular in its day, and T. S. Eliot's poem Marina was inspired by its scene of reunion. Its wanderings across the eastern Mediterranean, from Antioch and Tyre to Tarsus, Pentapolis, Mytilene and Ephesus, make it a true voyage play.",
+  "characters": [
+   {
+    "id": "pericles",
+    "name": "Pericles",
+    "role": "hero",
+    "text": "A wandering prince."
+   },
+   {
+    "id": "marina",
+    "name": "Marina",
+    "role": "daughter",
+    "text": "Born at sea.",
+    "at": [
+     26.5557,
+     39.1047
+    ]
+   },
+   {
+    "id": "gower",
+    "name": "Gower",
+    "role": "chorus",
+    "text": "The medieval poet as narrator."
+   }
+  ],
+  "themes": [
+   "voyage",
+   "loss",
+   "reunion",
+   "providence"
+  ],
+  "wiki": "Pericles, Prince of Tyre",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--richard-iii",
+  "title": "Richard III",
+  "original": "The Tragedy of King Richard the Third",
+  "year": "1592",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "history-play",
+  "forms": [
+   "blank-verse",
+   "five-acts"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "London",
+   "at": [
+    -0.0759,
+    51.5081
+   ],
+   "country": "GBR",
+   "from": "1471",
+   "to": "1485",
+   "text": "London, the Tower and the battlefield of Bosworth, from 1471 to 1485."
+  },
+  "places": [
+   {
+    "name": "Tower of London",
+    "at": [
+     -0.0759,
+     51.5081
+    ],
+    "role": "Clarence is drowned in a butt of wine and the two young princes are murdered"
+   },
+   {
+    "name": "Bosworth Field",
+    "at": [
+     -1.4103,
+     52.5917
+    ],
+    "role": "Richard is killed by Henry Tudor, Earl of Richmond"
+   },
+   {
+    "name": "Leicester Cathedral",
+    "at": [
+     -1.1365,
+     52.6344
+    ],
+    "role": "Richard III's remains, found under a car park in 2012, were reburied here"
+   }
+  ],
+  "plot": "The deformed, charming Richard, Duke of Gloucester, plots his way to the throne: he has his brother Clarence murdered, woos Lady Anne over the corpse of the king he killed, imprisons and kills his young nephews and eliminates his allies. Haunted by his victims' ghosts on the eve of battle, he is defeated and killed at Bosworth by Henry Tudor, who founds the Tudor dynasty.",
+  "why": "Shakespeare's first great villain-hero, whose winking soliloquies made Richard III's black legend unforgettable.",
+  "details": "It concludes the cycle begun with the three parts of Henry VI and draws on Thomas More's History of King Richard III through Holinshed. Richard Burbage made his name in the role. It is Shakespeare's second-longest play, after Hamlet. Laurence Olivier filmed it in 1955, and Ian McKellen's film of 1995 moved it to a fascist Britain of the 1930s.",
+  "firstLine": {
+   "original": "Now is the winter of our discontent / Made glorious summer by this sun of York;",
+   "speaker": "richard"
+  },
+  "quote": {
+   "original": "A horse! a horse! my kingdom for a horse!",
+   "speaker": "richard"
+  },
+  "characters": [
+   {
+    "id": "richard",
+    "name": "Richard, Duke of Gloucester",
+    "role": "protagonist",
+    "text": "Later Richard III, a gleeful murderer.",
+    "at": [
+     -0.0759,
+     51.5081
+    ]
+   },
+   {
+    "id": "anne",
+    "name": "Lady Anne",
+    "role": "widow",
+    "text": "Wooed over her father-in-law's coffin."
+   },
+   {
+    "id": "buckingham",
+    "name": "Duke of Buckingham",
+    "role": "ally",
+    "text": "Richard's accomplice, later his victim."
+   },
+   {
+    "id": "clarence",
+    "name": "George, Duke of Clarence",
+    "role": "brother",
+    "text": "Murdered in the Tower."
+   },
+   {
+    "id": "queen-elizabeth",
+    "name": "Queen Elizabeth",
+    "role": "queen",
+    "text": "Edward IV's widow, mother of the princes."
+   },
+   {
+    "id": "richmond",
+    "name": "Henry, Earl of Richmond",
+    "role": "victor",
+    "text": "The future Henry VII.",
+    "at": [
+     -1.4103,
+     52.5917
+    ]
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "symphonic",
+    "composer": "smetana",
+    "title": "Richard III"
+   }
+  ],
+  "themes": [
+   "tyranny",
+   "ambition",
+   "conscience",
+   "history"
+  ],
+  "wiki": "Richard III (play)",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--richard-ii",
+  "title": "Richard II",
+  "original": "The Tragedy of King Richard the Second",
+  "year": "1595",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "history-play",
+  "forms": [
+   "blank-verse",
+   "five-acts"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "England",
+   "at": [
+    -0.1273,
+    51.4994
+   ],
+   "country": "GBR",
+   "from": "1398",
+   "to": "1400",
+   "text": "England from 1398 to 1400, from Coventry to Westminster."
+  },
+  "places": [
+   {
+    "name": "Coventry",
+    "at": [
+     -1.5197,
+     52.4068
+    ],
+    "role": "The lists where Richard stops the duel between Bolingbroke and Mowbray"
+   },
+   {
+    "name": "Flint Castle",
+    "at": [
+     -3.1325,
+     53.2508
+    ],
+    "role": "Richard surrenders to Bolingbroke"
+   },
+   {
+    "name": "Westminster Hall",
+    "at": [
+     -0.1253,
+     51.4998
+    ],
+    "role": "Richard gives up his crown"
+   },
+   {
+    "name": "Pontefract Castle",
+    "at": [
+     -1.3046,
+     53.6953
+    ],
+    "role": "Richard is murdered in prison"
+   }
+  ],
+  "plot": "King Richard II exiles his cousin Henry Bolingbroke and seizes his inheritance after the death of Henry's father, John of Gaunt. Bolingbroke returns with an army, and the eloquent but weak king is forced to abdicate, imprisoned and murdered at Pomfret.",
+  "why": "A lyrical history play about the fall of an anointed king, written entirely in verse.",
+  "details": "The abdication scene was cut from editions printed under Elizabeth. On the eve of the Earl of Essex's rebellion in February 1601, his supporters paid the Lord Chamberlain's Men to stage it at the Globe. It begins the second cycle of history plays, continued in the two parts of Henry IV and in Henry V.",
+  "quote": {
+   "original": "This royal throne of kings, this scepter'd isle, / This earth of majesty, this seat of Mars, / This other Eden, demi-paradise,",
+   "speaker": "john-of-gaunt"
+  },
+  "characters": [
+   {
+    "id": "richard-ii",
+    "name": "Richard II",
+    "role": "king",
+    "text": "A poet-king who loses his crown."
+   },
+   {
+    "id": "bolingbroke",
+    "name": "Henry Bolingbroke",
+    "role": "rival",
+    "text": "The future Henry IV."
+   },
+   {
+    "id": "john-of-gaunt",
+    "name": "John of Gaunt",
+    "role": "elder",
+    "text": "The dying duke who praises England."
+   }
+  ],
+  "themes": [
+   "kingship",
+   "deposition",
+   "England"
+  ],
+  "wiki": "Richard II (play)",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--henry-iv-part-1",
+  "title": "Henry IV, Part 1",
+  "original": "The History of Henry the Fourth",
+  "year": "1596",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "history-play",
+  "forms": [
+   "blank-verse",
+   "prose",
+   "five-acts"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "England and Wales",
+   "at": [
+    -2.7183,
+    52.7544
+   ],
+   "country": "GBR",
+   "from": "1402",
+   "to": "1403",
+   "text": "England in 1402–1403, from the London taverns to the battle of Shrewsbury."
+  },
+  "places": [
+   {
+    "name": "Eastcheap, London",
+    "at": [
+     -0.0853,
+     51.5108
+    ],
+    "role": "The Boar's Head Tavern, Falstaff's headquarters"
+   },
+   {
+    "name": "Gad's Hill",
+    "at": [
+     0.4581,
+     51.4131
+    ],
+    "role": "Falstaff robs travellers and is robbed in turn by Hal and Poins"
+   },
+   {
+    "name": "Battlefield, Shrewsbury",
+    "at": [
+     -2.7183,
+     52.7544
+    ],
+    "role": "Hal kills Hotspur in the battle of 1403"
+   },
+   {
+    "name": "Wales",
+    "at": [
+     -3.7837,
+     52.1307
+    ],
+    "role": "Owen Glendower, who claims he can call spirits from the vasty deep"
+   }
+  ],
+  "plot": "King Henry IV, troubled by rebellion and by his wayward son Prince Hal, who spends his days in Eastcheap taverns with the fat knight Falstaff, faces a revolt led by the fiery Henry Percy, called Hotspur. Hal promises to redeem himself, and at the battle of Shrewsbury he kills Hotspur, while Falstaff fakes death and claims the credit.",
+  "why": "Shakespeare's richest history play, home of Falstaff, the greatest comic character in English.",
+  "details": "Falstaff was first called Sir John Oldcastle, after a real Lollard martyr, until Oldcastle's descendants objected. Elgar's symphonic study Falstaff (1913) follows the knight through both parts of Henry IV. In a tavern scene Falstaff and Hal take turns playing the king, a masterpiece of comic improvisation with a dark undertone. Hotspur, the impetuous rebel from the north, is set against Hal as his mirror and rival, and dies by Hal's hand at Shrewsbury.",
+  "quote": {
+   "original": "The better part of valour is discretion;",
+   "speaker": "falstaff"
+  },
+  "characters": [
+   {
+    "id": "falstaff",
+    "name": "Sir John Falstaff",
+    "role": "companion",
+    "text": "A fat, witty, cowardly knight.",
+    "at": [
+     -0.0853,
+     51.5108
+    ]
+   },
+   {
+    "id": "prince-hal",
+    "name": "Prince Hal",
+    "role": "prince",
+    "text": "The future Henry V, slumming in the taverns."
+   },
+   {
+    "id": "hotspur",
+    "name": "Hotspur",
+    "role": "rebel",
+    "text": "Henry Percy, a hot-headed young warrior.",
+    "at": [
+     -2.7183,
+     52.7544
+    ]
+   },
+   {
+    "id": "henry-iv",
+    "name": "King Henry IV",
+    "role": "king",
+    "text": "The usurper, weary and guilty."
+   },
+   {
+    "id": "glendower",
+    "name": "Owen Glendower",
+    "role": "rebel",
+    "text": "The Welsh leader, proud and mystical."
+   },
+   {
+    "id": "poins",
+    "name": "Poins",
+    "role": "companion",
+    "text": "Hal's prank-loving friend."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "symphonic",
+    "composer": "elgar",
+    "title": "Falstaff",
+    "catalog": "Op. 68"
+   }
+  ],
+  "themes": [
+   "honour",
+   "kingship",
+   "father and son",
+   "comedy"
+  ],
+  "wiki": "Henry IV, Part 1",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--henry-iv-part-2",
+  "title": "Henry IV, Part 2",
+  "original": "The Second Part of Henry the Fourth",
+  "year": "1597",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "history-play",
+  "forms": [
+   "blank-verse",
+   "prose",
+   "five-acts"
+  ],
+  "level": 2,
+  "setting": {
+   "place": "England",
+   "at": [
+    -0.1273,
+    51.4994
+   ],
+   "country": "GBR",
+   "from": "1403",
+   "to": "1413",
+   "text": "England from 1403 to the death of Henry IV in 1413."
+  },
+  "places": [
+   {
+    "name": "Jerusalem Chamber, Westminster Abbey",
+    "at": [
+     -0.1277,
+     51.4994
+    ],
+    "role": "Henry IV, told he would die in Jerusalem, dies in the room of that name"
+   },
+   {
+    "name": "Gloucestershire",
+    "at": [
+     -2.2,
+     51.85
+    ],
+    "role": "Falstaff recruits soldiers at Justice Shallow's house"
+   }
+  ],
+  "plot": "As rebellion continues and the king sickens, Falstaff recruits ragged soldiers and reminisces with old Justice Shallow. The dying king reproaches Hal for taking the crown from his pillow; Hal is crowned Henry V and publicly rejects Falstaff.",
+  "why": "An autumnal sequel full of age, illness and memory, ending in one of Shakespeare's cruellest rejections.",
+  "details": "Its epilogue promised more of Falstaff in a play about Henry V, a promise kept only by the report of his death. It includes Justice Shallow's orchard, Falstaff's ragged recruits Mouldy, Shadow, Wart, Feeble and Bullcalf, and Hal's crushing 'I know thee not, old man'. Its brooding, sleepless king speaks the line 'Uneasy lies the head that wears a crown'.",
+  "quote": {
+   "original": "Uneasy lies the head that wears a crown.",
+   "speaker": "henry-iv"
+  },
+  "characters": [
+   {
+    "id": "falstaff",
+    "name": "Falstaff",
+    "role": "companion",
+    "text": "Older and sadder."
+   },
+   {
+    "id": "prince-hal",
+    "name": "Prince Hal",
+    "role": "prince",
+    "text": "Who becomes King Henry V."
+   },
+   {
+    "id": "henry-iv",
+    "name": "King Henry IV",
+    "role": "king",
+    "text": "Dying, sleepless and guilty."
+   }
+  ],
+  "adaptations": [
+   {
+    "kind": "symphonic",
+    "composer": "elgar",
+    "title": "Falstaff",
+    "catalog": "Op. 68"
+   }
+  ],
+  "themes": [
+   "age",
+   "kingship",
+   "rejection"
+  ],
+  "wiki": "Henry IV, Part 2",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--henry-v",
+  "title": "Henry V",
+  "original": "The Life of Henry the Fifth",
+  "year": "1599",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "history-play",
+  "forms": [
+   "blank-verse",
+   "prose",
+   "five-acts",
+   "chorus"
+  ],
+  "level": 1,
+  "setting": {
+   "place": "France",
+   "at": [
+    2.1389,
+    50.4631
+   ],
+   "country": "FRA",
+   "from": "1414",
+   "to": "1420",
+   "text": "England and France from 1414 to 1420, culminating in the battle of Agincourt on 25 October 1415."
+  },
+  "journey": [
+   {
+    "place": "Southampton",
+    "at": [
+     -1.4044,
+     50.9097
+    ],
+    "text": "The king uncovers a plot against him before embarking."
+   },
+   {
+    "place": "Harfleur",
+    "at": [
+     0.1981,
+     49.5069
+    ],
+    "text": "The siege of the port: 'Once more unto the breach'."
+   },
+   {
+    "place": "Agincourt",
+    "at": [
+     2.1389,
+     50.4631
+    ],
+    "text": "The outnumbered English army defeats the French."
+   },
+   {
+    "place": "Troyes",
+    "at": [
+     4.0744,
+     48.2973
+    ],
+    "text": "The peace treaty of 1420 and Henry's wooing of Princess Katherine."
+   }
+  ],
+  "plot": "The former Prince Hal, now King Henry V, claims the French crown, invades France, takes Harfleur and, with an exhausted and outnumbered army, wins the battle of Agincourt. He marries the French princess Katherine to seal the peace. A Chorus asks the audience to imagine the armies and the sea within 'this wooden O'.",
+  "why": "Shakespeare's great national epic, both a celebration and a questioning of war.",
+  "details": "Written in 1599, probably for the new Globe, while the Earl of Essex campaigned in Ireland, whom the Chorus mentions. Falstaff's death is reported by Mistress Quickly. Laurence Olivier's 1944 film was made as wartime propaganda, Kenneth Branagh's of 1989 shows the mud. The scenes of Princess Katherine learning English are partly in French. The Chorus apologises for the 'wooden O' of the theatre and asks the audience to imagine the fields of France.",
+  "firstLine": {
+   "original": "O for a Muse of fire, that would ascend / The brightest heaven of invention,",
+   "speaker": "chorus"
+  },
+  "quote": {
+   "original": "We few, we happy few, we band of brothers;",
+   "speaker": "henry-v"
+  },
+  "characters": [
+   {
+    "id": "henry-v",
+    "name": "King Henry V",
+    "role": "protagonist",
+    "text": "A charismatic, ruthless warrior-king.",
+    "at": [
+     2.1389,
+     50.4631
+    ]
+   },
+   {
+    "id": "chorus",
+    "name": "The Chorus",
+    "role": "narrator",
+    "text": "Who apologises for the small stage."
+   },
+   {
+    "id": "fluellen",
+    "name": "Fluellen",
+    "role": "captain",
+    "text": "A pedantic, brave Welsh officer."
+   },
+   {
+    "id": "katherine",
+    "name": "Princess Katherine",
+    "role": "princess",
+    "text": "A French princess learning English.",
+    "at": [
+     4.0744,
+     48.2973
+    ]
+   },
+   {
+    "id": "pistol",
+    "name": "Pistol",
+    "role": "soldier",
+    "text": "A swaggering survivor of the Eastcheap tavern."
+   }
+  ],
+  "themes": [
+   "war",
+   "kingship",
+   "nation",
+   "leadership"
+  ],
+  "wiki": "Henry V (play)",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "yearApprox": true
+ },
+ {
+  "id": "shakespeare--sonnets",
+  "title": "Sonnets",
+  "original": "Shake-speares Sonnets",
+  "year": "1609",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "sonnet-sequence",
+  "forms": [
+   "sonnet",
+   "iambic-pentameter"
+  ],
+  "level": 1,
+  "places": [
+   {
+    "name": "London",
+    "at": [
+     -0.1276,
+     51.5072
+    ],
+    "role": "Published by Thomas Thorpe in 1609, with a mysterious dedication to 'Mr. W. H.'"
+   }
+  ],
+  "plot": "A sequence of 154 sonnets: most are addressed to a beautiful young man whom the poet urges to marry and promises to make immortal in verse; others concern a rival poet and a 'Dark Lady' who torments the poet with desire and betrays him with the young man.",
+  "why": "The most famous sonnet sequence in English, and the source of endless speculation about Shakespeare's life.",
+  "details": "Some sonnets circulated in manuscript among friends by 1598. The Shakespearean sonnet has three quatrains and a final couplet rhyming abab cdcd efef gg. The identities of the young man (perhaps the Earl of Southampton or of Pembroke), the Dark Lady and the rival poet have never been established. Wordsworth wrote that with this key Shakespeare unlocked his heart.",
+  "characters": [
+   {
+    "id": "fair-youth",
+    "name": "The Fair Youth",
+    "role": "beloved",
+    "text": "A beautiful young man of high rank."
+   },
+   {
+    "id": "dark-lady",
+    "name": "The Dark Lady",
+    "role": "mistress",
+    "text": "A dark-haired, faithless woman."
+   },
+   {
+    "id": "rival-poet",
+    "name": "The Rival Poet",
+    "role": "rival",
+    "text": "A poet who competes for the youth's favour."
+   }
+  ],
+  "themes": [
+   "love",
+   "time",
+   "beauty",
+   "immortality through art"
+  ],
+  "wiki": "Shakespeare's sonnets",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ]
+ },
+ {
+  "id": "shakespeare--sonnet-18",
+  "partOf": "shakespeare--sonnets",
+  "title": "Sonnet 18: Shall I compare thee to a summer's day?",
+  "original": "Sonnet 18",
+  "year": "1609",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "lyric-poetry",
+  "forms": [
+   "sonnet",
+   "iambic-pentameter"
+  ],
+  "level": 1,
+  "plot": "The poet compares his beloved to a summer's day and finds the day wanting: summer is too short and changeable, but the beloved's 'eternal summer' will never fade, because it lives in this poem.",
+  "why": "Perhaps the most famous love poem in English.",
+  "details": "It belongs to the sonnets addressed to the young man and closes with the promise of immortality through verse: 'So long as men can breathe or eyes can see, / So long lives this, and this gives life to thee.' It is usually read as addressed to the young man, though the poem itself never says so.",
+  "firstLine": {
+   "original": "Shall I compare thee to a summer's day? / Thou art more lovely and more temperate:"
+  },
+  "themes": [
+   "love",
+   "beauty",
+   "immortality"
+  ],
+  "wiki": "Sonnet 18",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ],
+  "characters": [
+   {
+    "id": "poet",
+    "name": "The poet",
+    "role": "speaker",
+    "text": "The voice who promises that his verse will make the beloved's beauty eternal."
+   },
+   {
+    "id": "fair-youth",
+    "name": "The Fair Youth",
+    "role": "addressee",
+    "text": "The beloved whose beauty the poem preserves."
+   }
+  ]
+ },
+ {
+  "id": "shakespeare--sonnet-116",
+  "partOf": "shakespeare--sonnets",
+  "title": "Sonnet 116: Let me not to the marriage of true minds",
+  "original": "Sonnet 116",
+  "year": "1609",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "lyric-poetry",
+  "forms": [
+   "sonnet",
+   "iambic-pentameter"
+  ],
+  "level": 2,
+  "plot": "True love does not change when circumstances change: it is a fixed mark that looks on tempests and is never shaken, the star for every wandering ship, and not Time's fool.",
+  "why": "A celebrated definition of constant love, read at countless weddings.",
+  "details": "Its language echoes the marriage service of the Book of Common Prayer ('impediments'). Love is 'an ever-fixed mark' and 'the star to every wandering bark', a sailor's image, and the closing couplet stakes everything on its truth: 'If this be error and upon me proved, / I never writ, nor no man ever loved.' It is one of the poems most often read at weddings.",
+  "firstLine": {
+   "original": "Let me not to the marriage of true minds / Admit impediments."
+  },
+  "themes": [
+   "constancy",
+   "love",
+   "time"
+  ],
+  "wiki": "Sonnet 116",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ]
+ },
+ {
+  "id": "shakespeare--sonnet-130",
+  "partOf": "shakespeare--sonnets",
+  "title": "Sonnet 130: My mistress' eyes are nothing like the sun",
+  "original": "Sonnet 130",
+  "year": "1609",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "lyric-poetry",
+  "forms": [
+   "sonnet",
+   "iambic-pentameter"
+  ],
+  "level": 2,
+  "plot": "A parody of Petrarchan praise: the poet's mistress has dun breasts, wiry hair and reeking breath, and walks on the ground like anyone else, yet he thinks his love as rare as any woman falsely praised with comparisons.",
+  "why": "A witty anti-Petrarchan sonnet from the Dark Lady sequence.",
+  "details": "It mocks the clichés of eyes like suns, coral lips and snowy skin that Petrarch's imitators had worn out. Its final couplet turns the joke into a compliment: 'And yet, by heaven, I think my love as rare / As any she belied with false compare.' It belongs to the sonnets addressed to or about the 'dark lady' (127–152).",
+  "firstLine": {
+   "original": "My mistress' eyes are nothing like the sun;"
+  },
+  "themes": [
+   "love",
+   "parody",
+   "honesty"
+  ],
+  "wiki": "Sonnet 130",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ]
+ },
+ {
+  "id": "shakespeare--venus-and-adonis",
+  "title": "Venus and Adonis",
+  "original": "Venus and Adonis",
+  "year": "1593",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "long-poem",
+  "forms": [
+   "verse"
+  ],
+  "level": 3,
+  "plot": "The goddess Venus passionately woos the beautiful youth Adonis, who prefers hunting; he is killed by a boar, and from his blood springs a flower, while the grieving goddess curses love to be forever troubled.",
+  "why": "Shakespeare's first publication and his bestseller in his lifetime.",
+  "details": "Printed in 1593 by Richard Field, a fellow native of Stratford, and dedicated to the Earl of Southampton, it was written while plague closed the theatres. Based on Ovid's Metamorphoses, it went through many editions. It is written in six-line stanzas rhyming ababcc, often called the Venus and Adonis stanza. It was Shakespeare's first published work and the most often reprinted of his writings in his lifetime.",
+  "characters": [
+   {
+    "id": "venus",
+    "name": "Venus",
+    "role": "goddess",
+    "text": "Goddess of love, rejected."
+   },
+   {
+    "id": "adonis",
+    "name": "Adonis",
+    "role": "youth",
+    "text": "A hunter indifferent to love."
+   }
+  ],
+  "themes": [
+   "desire",
+   "death",
+   "beauty"
+  ],
+  "wiki": "Venus and Adonis (Shakespeare poem)",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ]
+ },
+ {
+  "id": "shakespeare--rape-of-lucrece",
+  "title": "The Rape of Lucrece",
+  "original": "Lucrece",
+  "year": "1594",
+  "published": {
+   "place": "London",
+   "at": [
+    -0.1276,
+    51.5072
+   ]
+  },
+  "genre": "long-poem",
+  "forms": [
+   "verse"
+  ],
+  "level": 3,
+  "setting": {
+   "place": "Ardea and Rome",
+   "at": [
+    12.4964,
+    41.9028
+   ],
+   "country": "ITA",
+   "text": "The siege of Ardea and the city of Collatium near Rome, at the end of the Roman monarchy, traditionally 509 BC."
+  },
+  "plot": "Tarquin, son of the king of Rome, rapes Lucrece, the virtuous wife of his fellow officer Collatine. She tells her husband and father what happened and stabs herself; Brutus swears vengeance, and the Tarquins are expelled, ending the monarchy.",
+  "why": "Shakespeare's tragic narrative poem, a companion to Venus and Adonis.",
+  "details": "Written in rhyme royal stanzas and dedicated to Southampton in 1594, it draws on Ovid and Livy. Benjamin Britten's opera The Rape of Lucretia (1946) is based on a later French play by André Obey. At 1,855 lines it is Shakespeare's longest poem. Its long description of a painting of the fall of Troy, which Lucrece studies in her grief, is a famous set piece.",
+  "characters": [
+   {
+    "id": "lucrece",
+    "name": "Lucrece",
+    "role": "heroine",
+    "text": "A Roman matron."
+   },
+   {
+    "id": "tarquin",
+    "name": "Tarquin",
+    "role": "villain",
+    "text": "Sextus Tarquinius, the king's son."
+   }
+  ],
+  "themes": [
+   "honour",
+   "violence",
+   "tyranny"
+  ],
+  "wiki": "The Rape of Lucrece",
+  "author": "shakespeare",
+  "language": "English",
+  "era": "renaissance",
+  "movements": [
+   "elizabethan",
+   "renaissance"
+  ]
+ }
+]

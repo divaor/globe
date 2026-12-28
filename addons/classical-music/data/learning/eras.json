@@ -1,0 +1,1047 @@
+[
+ {
+  "id": "medieval",
+  "name": "Medieval",
+  "start": 500,
+  "end": 1400,
+  "colour": "#8b5a2b",
+  "icon": "🏰",
+  "text": "Nine centuries in which Western music was sung in monasteries, cathedrals and courts, first as single-line chant and then as the first written polyphony. Notation, counterpoint, the motet, the polyphonic mass and the art of courtly song were all invented in this age.",
+  "details": "Medieval music begins with plainchant: a single unaccompanied line in free, speech-like rhythm, built on the eight church modes and sung in Latin by monks, nuns and clergy through the daily Office and the Mass. Under the Carolingian kings in the eighth and ninth centuries the Roman repertory was fused with Frankish practice into what we call Gregorian chant, and to fix it singers invented neumes, the first music notation. Around 900 the treatise Musica enchiriadis describes organum, a second voice moving in parallel fourths or fifths with the chant; this was the seed of all Western polyphony. In the eleventh century Guido of Arezzo set notes on a staff of lines and taught sight-singing with syllables. Around 1200 the singers of Notre-Dame in Paris, Léonin and Pérotin, stretched chant into long held notes beneath florid upper voices organised in repeating rhythmic modes, and the motet was born when words were added to those upper voices. In the fourteenth century the Ars nova of Philippe de Vitry and Guillaume de Machaut allowed duple as well as triple time, built motets on isorhythmic patterns and produced the first complete polyphonic mass by one composer. Italy had its own trecento style of madrigal and ballata, led by the blind organist Francesco Landini, and the century closed with the rhythmically intricate ars subtilior of the papal court at Avignon. Beside the church stood secular song: troubadours in Occitania, trouvères in northern France, Minnesänger in Germany and the Cantigas of Alfonso X in Castile sang of love, crusade and the Virgin. Instruments included the vielle, rebec, harp, psaltery, lute, recorder, shawm, bagpipe, portative organ and drums, though written music was mostly vocal. Thinkers following Boethius saw music as a science of number within the quadrivium, so the perfect consonances were the octave, fifth and fourth, and the third was still treated as unstable. Music was paid for by the Church, the monastic orders, cathedral chapters, the new universities and the great courts of kings, popes and nobles.",
+  "hallmarks": [
+   "monophonic chant",
+   "free, speech-like rhythm",
+   "church modes",
+   "parallel fourths and fifths (organum)",
+   "drones under melodies",
+   "bare octaves and fifths at cadences",
+   "rhythmic modes in triple time",
+   "several texts sung at once in motets",
+   "hocket",
+   "isorhythm",
+   "Landini cadence",
+   "nasal timbres of vielle, shawm and psaltery"
+  ],
+  "composers": [
+   "hildegard",
+   "leonin",
+   "perotin",
+   "guido",
+   "bernart",
+   "beatriz-dia",
+   "alfonso-x",
+   "adam-halle",
+   "vitry",
+   "machaut",
+   "landini",
+   "solage",
+   "cordier"
+  ],
+  "works": [
+   {
+    "composer": "hildegard",
+    "work": "Ordo Virtutum",
+    "listen": "Single sung lines of wide range that soar far above the usual compass of chant."
+   },
+   {
+    "composer": "perotin",
+    "work": "Viderunt omnes",
+    "listen": "Four voices bounce in triple-time rhythmic patterns over long held notes of the chant."
+   },
+   {
+    "composer": "machaut",
+    "work": "Messe de Nostre Dame",
+    "listen": "The Kyrie opens with a slow chant tenor clothed in four-voice polyphony with sharp, bright cadences."
+   },
+   {
+    "composer": "machaut",
+    "work": "Ma fin est mon commencement",
+    "listen": "A rondeau in which one part sings the other backwards: a musical palindrome."
+   },
+   {
+    "composer": "landini",
+    "work": "Ecco la primavera",
+    "listen": "A lilting two-voice ballata celebrating spring."
+   },
+   {
+    "composer": "alfonso-x",
+    "work": "Cantigas de Santa Maria",
+    "listen": "Monophonic songs to the Virgin with refrains, often performed with drums and plucked strings."
+   }
+  ],
+  "periods": [
+   {
+    "id": "chant",
+    "name": "Age of plainchant",
+    "start": 600,
+    "end": 1100,
+    "text": "Liturgical chant was the main written music; the Gregorian repertory took shape under the Carolingians and neumes were invented to record it."
+   },
+   {
+    "id": "troubadour",
+    "name": "Troubadours, trouvères and Minnesänger",
+    "start": 1100,
+    "end": 1300,
+    "text": "Poet-composers at the courts of southern France, northern France and Germany created a secular art of love song in the vernacular."
+   },
+   {
+    "id": "notre-dame",
+    "name": "Notre-Dame school",
+    "start": 1160,
+    "end": 1250,
+    "text": "At the new cathedral of Paris, Léonin and Pérotin wrote organa in two to four voices organised by rhythmic modes."
+   },
+   {
+    "id": "ars-antiqua",
+    "name": "Ars antiqua",
+    "start": 1170,
+    "end": 1310,
+    "text": "The 'old art' of the thirteenth century: Notre-Dame organum, conductus and the early motet, with notation that began to measure rhythm (Franco of Cologne)."
+   },
+   {
+    "id": "ars-nova",
+    "name": "Ars nova",
+    "start": 1310,
+    "end": 1377,
+    "text": "The 'new art' of Philippe de Vitry and Machaut: duple time, shorter note values, isorhythmic motets and the formes fixes of courtly song."
+   },
+   {
+    "id": "trecento",
+    "name": "Trecento",
+    "start": 1330,
+    "end": 1400,
+    "text": "Fourteenth-century Italian polyphony of madrigals, caccias and ballatas, from Jacopo da Bologna to Francesco Landini."
+   },
+   {
+    "id": "ars-subtilior",
+    "name": "Ars subtilior",
+    "start": 1370,
+    "end": 1420,
+    "text": "The 'subtler art' of Avignon and southern courts: rhythmically intricate chansons, sometimes written in heart-shaped or circular scores."
+   }
+  ]
+ },
+ {
+  "id": "renaissance",
+  "name": "Renaissance",
+  "start": 1400,
+  "end": 1600,
+  "colour": "#2e7d32",
+  "icon": "🎨",
+  "text": "Two centuries of smooth, sonorous vocal polyphony in which voices of equal importance imitate one another and full triads replace the bare fifths of the Middle Ages. Printing spread music across Europe while the madrigal, the parody mass and the instrumental consort flourished.",
+  "details": "The Renaissance sound begins with a sweetening of harmony. English composers such as John Dunstaple filled their music with thirds and sixths, a 'contenance angloise' that Guillaume Du Fay and Gilles Binchois absorbed at the Burgundian court in the 1430s. Over the next generations Franco-Flemish musicians trained in the choir schools of Cambrai, Antwerp and the Low Countries carried this style to every court in Europe: Johannes Ockeghem wrote long, seamless lines, Josquin des Prez balanced them into clear phrases passed from voice to voice in pervading imitation, and composers such as Lassus and Palestrina refined dissonance into a model of controlled suspensions and smooth stepwise motion that teachers still use. The mass, built on a borrowed cantus firmus or parodying a whole chanson or motet, was the largest form; the motet, chanson and, from about 1530, the Italian madrigal carried the most expressive writing. Humanism made composers care for the meaning of words, which led to vivid word painting and, by the 1590s, the bold chromaticism of Gesualdo and the young Monteverdi. The Reformation created the Lutheran chorale and the English anthem, while the Council of Trent asked Catholic composers to keep sacred words intelligible. Instruments were built in families or consorts: viols, recorders, crumhorns, shawms, cornetts and sackbuts, with the lute and vihuela as the domestic instruments of choice and the organ and harpsichord rising in importance. Dances such as the pavane and galliard were paired, and keyboard and lute players developed the first independent instrumental forms: ricercar, fantasia, toccata and variations. In 1501 Ottaviano Petrucci published the first book of polyphony printed from movable type in Venice, and printed partbooks soon allowed amateurs to sing at home. Musicians served in the chapels of popes, emperors and princes (the Medici, the Este of Ferrara, the Sforza of Milan, the Dukes of Bavaria), in cathedrals and at St Mark's in Venice, where Willaert and the Gabrielis exploited divided choirs. The Church, royal and ducal courts, city governments and a growing public of literate amateurs paid for it all.",
+  "hallmarks": [
+   "smooth, flowing polyphony",
+   "imitation passed between voices",
+   "full triads rich in thirds and sixths",
+   "carefully prepared suspensions",
+   "a cappella choral sound",
+   "modal harmony",
+   "word painting",
+   "cantus firmus and parody masses",
+   "paired dances (pavane and galliard)",
+   "consorts of viols and recorders",
+   "lute songs",
+   "divided choirs answering each other"
+  ],
+  "composers": [
+   "dunstaple",
+   "dufay",
+   "binchois",
+   "ockeghem",
+   "josquin",
+   "isaac",
+   "janequin",
+   "willaert",
+   "tallis",
+   "palestrina",
+   "lassus",
+   "byrd",
+   "victoria",
+   "gesualdo",
+   "g-gabrieli",
+   "dowland",
+   "morley",
+   "casulana"
+  ],
+  "works": [
+   {
+    "composer": "dufay",
+    "work": "Nuper rosarum flores",
+    "listen": "An isorhythmic motet for the consecration of Florence Cathedral in 1436, its upper voices floating over two slow tenors."
+   },
+   {
+    "composer": "josquin",
+    "work": "Ave Maria... virgo serena",
+    "listen": "Each phrase enters voice by voice in clear imitation, from soprano down to bass."
+   },
+   {
+    "composer": "palestrina",
+    "work": "Missa Papae Marcelli",
+    "listen": "Six voices in luminous, mostly stepwise lines that keep the words easy to follow."
+   },
+   {
+    "composer": "tallis",
+    "work": "Spem in alium",
+    "listen": "Forty independent voices in eight choirs, entering one by one around the listener."
+   },
+   {
+    "composer": "janequin",
+    "work": "La guerre",
+    "listen": "A chanson imitating the sounds of battle with rapid onomatopoeic syllables."
+   },
+   {
+    "composer": "gesualdo",
+    "work": "Moro, lasso, al mio duolo",
+    "listen": "Wrenching chromatic chords that slide unexpectedly from one to the next."
+   },
+   {
+    "composer": "dowland",
+    "work": "Flow, my tears",
+    "listen": "A melancholy lute song that begins with a falling four-note figure."
+   }
+  ],
+  "periods": [
+   {
+    "id": "contenance-angloise",
+    "name": "Contenance angloise",
+    "start": 1420,
+    "end": 1460,
+    "text": "The 'English manner' of Dunstaple and Power, full of thirds and sixths, which transformed continental style."
+   },
+   {
+    "id": "burgundian",
+    "name": "Burgundian school",
+    "start": 1420,
+    "end": 1470,
+    "text": "Du Fay, Binchois and their circle at and around the court of the Dukes of Burgundy: elegant chansons and the first cyclic masses on the continent."
+   },
+   {
+    "id": "franco-flemish",
+    "name": "Franco-Flemish school",
+    "start": 1450,
+    "end": 1600,
+    "text": "Generations of northern composers, from Ockeghem and Josquin to Gombert, Willaert and Lassus, who made imitative polyphony the international style."
+   },
+   {
+    "id": "venetian-school",
+    "name": "Venetian school",
+    "start": 1527,
+    "end": 1612,
+    "text": "From Willaert's arrival at St Mark's to Giovanni Gabrieli's death: divided choirs, brilliant brass and the first printed dynamic markings."
+   },
+   {
+    "id": "roman-school",
+    "name": "Roman school",
+    "start": 1550,
+    "end": 1620,
+    "text": "Palestrina, Victoria and their followers in Rome wrote serene sacred polyphony in the spirit of the Counter-Reformation."
+   },
+   {
+    "id": "spanish-golden-age",
+    "name": "Spanish Golden Age",
+    "start": 1500,
+    "end": 1611,
+    "text": "Morales, Guerrero, Victoria, Cabezón and the vihuelists made Spain a centre of sacred polyphony and instrumental variation."
+   },
+   {
+    "id": "english-madrigal",
+    "name": "English madrigal school",
+    "start": 1588,
+    "end": 1627,
+    "text": "After Musica transalpina (1588), Morley, Weelkes, Wilbye and Gibbons created a lighter English madrigal, with Dowland's lute songs alongside."
+   }
+  ]
+ },
+ {
+  "id": "baroque",
+  "name": "Baroque",
+  "start": 1600,
+  "end": 1750,
+  "colour": "#b8860b",
+  "icon": "🎻",
+  "text": "From the first operas in Florence to the death of Bach, the Baroque replaced balanced polyphony with dramatic contrast, a melody supported by basso continuo and the new system of major and minor keys. Opera, oratorio, cantata, concerto, sonata, suite and fugue were all born or perfected in this age.",
+  "details": "The Baroque began as a revolt. Around 1600 a circle of Florentine humanists, inspired by ideas of ancient Greek drama, argued that a single expressive voice over simple chords would move listeners more than complex counterpoint. The result was monody and opera: Peri's Euridice in 1600 and Monteverdi's L'Orfeo in 1607. Underneath almost all Baroque music runs the basso continuo, a bass line played by cello, viola da gamba or bassoon and filled in with improvised chords on harpsichord, organ, lute or theorbo from figures written above the notes. Over the century the church modes gave way to the major and minor keys, chords moving by fifths and cadences that pull firmly home. Composers aimed to represent one passion or affect per movement, so a Baroque piece usually keeps a single mood driven by steady motor rhythms and spun-out sequences. Contrast was the other great principle: soloists against full ensemble, loud against soft in terraced dynamics, choir against choir. From these ideas came the cantata, the oratorio, the trio sonata, Corelli's concerto grosso, Vivaldi's solo concerto with its ritornello form, the dance suite, the French overture and the fugue as perfected by Bach. Melodies were richly ornamented, and French and Italian styles stood as rival national tastes. The violin family, built in Cremona by the Amatis, Stradivari and Guarneri, displaced the viols; the harpsichord and organ reached their peak; natural trumpets and horns, oboes and transverse flutes entered the orchestra. Music was made at absolutist courts such as Versailles, Dresden and Vienna, in churches such as St Mark's in Venice and the Thomaskirche in Leipzig, in Venetian orphanages like the Pietà, in university collegia musica that met in coffee houses, and in the new public opera houses that opened in Venice in 1637, Hamburg in 1678 and later London. In 1672 John Banister began charging admission to concerts in London, among the first public concerts anywhere. Patrons were kings and princes, the Catholic and Lutheran churches, town councils, opera impresarios and, increasingly, a paying public.",
+  "hallmarks": [
+   "basso continuo",
+   "terraced dynamics",
+   "steady motor rhythms",
+   "richly ornamented melodies",
+   "sequences round the circle of fifths",
+   "ritornello form",
+   "fugue and imitative counterpoint",
+   "da capo arias",
+   "soloists against tutti (concertato)",
+   "one affect per movement",
+   "harpsichord and organ",
+   "dance rhythms: allemande, courante, sarabande, gigue"
+  ],
+  "composers": [
+   "monteverdi",
+   "schutz",
+   "lully",
+   "purcell",
+   "corelli",
+   "buxtehude",
+   "couperin",
+   "vivaldi",
+   "telemann",
+   "rameau",
+   "handel",
+   "bach",
+   "d-scarlatti",
+   "strozzi",
+   "jacquet"
+  ],
+  "works": [
+   {
+    "composer": "monteverdi",
+    "work": "L'Orfeo",
+    "catalog": "SV 318",
+    "listen": "The opening Toccata: a festive brass fanfare repeated three times over a drone."
+   },
+   {
+    "composer": "purcell",
+    "work": "Dido and Aeneas",
+    "catalog": "Z. 626",
+    "listen": "Dido's Lament unfolds over a chromatic ground bass that falls again and again."
+   },
+   {
+    "composer": "corelli",
+    "work": "Concerto Grosso in G minor (Christmas Concerto)",
+    "catalog": "Op. 6 No. 8",
+    "movement": 1,
+    "listen": "A small group of soloists alternates with the full string band over continuo."
+   },
+   {
+    "composer": "vivaldi",
+    "work": "The Four Seasons: Spring",
+    "catalog": "RV 269",
+    "movement": 1,
+    "listen": "The tutti ritornello in E major returns between episodes of solo birdsong."
+   },
+   {
+    "composer": "bach",
+    "work": "Brandenburg Concerto No. 2 in F major",
+    "catalog": "BWV 1047",
+    "movement": 1,
+    "listen": "Trumpet, recorder, oboe and violin trade the theme above the string ripieno."
+   },
+   {
+    "composer": "handel",
+    "work": "Messiah",
+    "catalog": "HWV 56",
+    "listen": "The Sinfony opens as a French overture with stately dotted rhythms."
+   },
+   {
+    "composer": "bach",
+    "work": "Toccata and Fugue in D minor",
+    "catalog": "BWV 565",
+    "listen": "A dramatic flourish on the organ, plunging down to a thunderous chord."
+   }
+  ],
+  "periods": [
+   {
+    "id": "early-baroque",
+    "name": "Early Baroque",
+    "start": 1600,
+    "end": 1650,
+    "text": "Monody, the first operas, the concertato style of Venice and Schütz, and the toccatas of Frescobaldi."
+   },
+   {
+    "id": "middle-baroque",
+    "name": "Middle Baroque",
+    "start": 1650,
+    "end": 1700,
+    "text": "Public opera in Venice, Lully at Versailles, Purcell in London, Corelli's trio sonatas and the firm establishment of major-minor tonality."
+   },
+   {
+    "id": "late-baroque",
+    "name": "Late Baroque",
+    "start": 1700,
+    "end": 1750,
+    "text": "The age of Vivaldi, Bach, Handel, Telemann, Rameau and Domenico Scarlatti: ritornello concertos, mature fugue, opera seria and oratorio."
+   },
+   {
+    "id": "french-baroque",
+    "name": "French Baroque",
+    "start": 1653,
+    "end": 1764,
+    "text": "From Lully's rise at the court of Louis XIV to Rameau's death: tragédie lyrique, ballet, the French overture and the harpsichord ordres of Couperin."
+   },
+   {
+    "id": "stile-antico",
+    "name": "Stile antico",
+    "start": 1600,
+    "end": 1750,
+    "text": "The deliberate survival of Palestrina-style polyphony in church music beside the new concertato style, codified in Fux's Gradus ad Parnassum (1725)."
+   },
+   {
+    "id": "colonial-baroque",
+    "name": "Colonial Baroque",
+    "start": 1600,
+    "end": 1780,
+    "text": "Cathedral and mission music of Spanish and Portuguese America, from Padilla in Puebla to Zipoli in the Jesuit missions."
+   }
+  ]
+ },
+ {
+  "id": "classical",
+  "name": "Classical",
+  "start": 1750,
+  "end": 1820,
+  "colour": "#1e88e5",
+  "icon": "🏛️",
+  "text": "The age of Haydn, Mozart and the young Beethoven prized clarity, balance and drama built from contrasting themes. The symphony, string quartet, piano sonata and solo concerto took their lasting shape, all organised by sonata form.",
+  "details": "Around 1730 to 1750 younger composers turned away from the dense counterpoint and continuous spinning-out of the late Baroque toward a lighter galant style: tuneful melody over simple accompaniment, in short, balanced phrases that question and answer like sentences. In Berlin and Hamburg C. P. E. Bach cultivated the sensitive, surprising Empfindsamkeit; in Milan Sammartini and in Mannheim Johann Stamitz developed the concert symphony, and the Mannheim orchestra astonished visitors with its long crescendos and rising 'rockets'. In Vienna and at the Esterházy palaces Joseph Haydn spent decades shaping the symphony and the string quartet, and Mozart brought the same principles to opera and the piano concerto. Classical music thinks in contrasts within a single movement: a first theme and a second theme in a new key, tension and resolution, departure and return. That logic is sonata form, which governs first movements and often slow movements and finales too, with minuet and trio and rondo as lighter partners. Textures are mostly homophonic, a melody over an accompaniment such as the Alberti bass, with harmony moving more slowly and cadences marking the architecture clearly. Dynamics change gradually. The basso continuo faded away; the harpsichord was replaced by the fortepiano, whose touch-sensitive hammers could shade loud and soft; and the orchestra settled into strings with pairs of flutes, oboes, bassoons, horns and trumpets, timpani, and increasingly clarinets. In opera Gluck's reforms stripped away vocal excess, while comic opera with its lively ensembles, culminating in Mozart's collaborations with Da Ponte, became the most modern stage genre. Enlightenment ideals of naturalness and universality, and later the storms of the French Revolution, shaped the period's expression. Music was made in aristocratic palaces and churches, but also in public concerts, from the Concert Spirituel in Paris to the Bach-Abel and Salomon concerts in London, and in middle-class homes where amateurs played sonatas and quartets bought from a booming publishing trade. Patrons ranged from princes such as the Esterházys and the Archbishop of Salzburg to subscription audiences and publishers, and Beethoven's career showed that a composer could live, if precariously, as an independent artist.",
+  "hallmarks": [
+   "balanced four-bar phrases",
+   "melody with accompaniment",
+   "Alberti bass",
+   "clear cadences",
+   "sonata form",
+   "gradual crescendos and diminuendos",
+   "Mannheim rocket",
+   "contrasting themes in one movement",
+   "fortepiano",
+   "orchestra without continuo",
+   "comic-opera ensembles",
+   "four-movement symphony and quartet"
+  ],
+  "composers": [
+   "cpe-bach",
+   "sammartini",
+   "j-stamitz",
+   "gluck",
+   "haydn",
+   "jc-bach",
+   "boccherini",
+   "mozart",
+   "clementi",
+   "salieri",
+   "cimarosa",
+   "beethoven",
+   "martines",
+   "saint-georges"
+  ],
+  "works": [
+   {
+    "composer": "haydn",
+    "work": "Symphony No. 94 in G major (Surprise)",
+    "catalog": "Hob. I:94",
+    "movement": 2,
+    "listen": "A quiet, innocent theme interrupted by a sudden fortissimo chord."
+   },
+   {
+    "composer": "haydn",
+    "work": "String Quartet in C major (Emperor)",
+    "catalog": "Op. 76 No. 3",
+    "movement": 2,
+    "listen": "The hymn 'Gott erhalte' in simple four-part harmony before variations begin."
+   },
+   {
+    "composer": "mozart",
+    "work": "Serenade No. 13 in G major (Eine kleine Nachtmusik)",
+    "catalog": "K. 525",
+    "movement": 1,
+    "listen": "A rising 'rocket' theme in unison, then a graceful answer."
+   },
+   {
+    "composer": "mozart",
+    "work": "Symphony No. 40 in G minor",
+    "catalog": "K. 550",
+    "movement": 1,
+    "listen": "An agitated sighing theme in the violins over throbbing violas."
+   },
+   {
+    "composer": "mozart",
+    "work": "Le nozze di Figaro",
+    "catalog": "K. 492",
+    "listen": "The overture's hushed, scurrying opening bursts into a full-orchestra forte."
+   },
+   {
+    "composer": "beethoven",
+    "work": "Symphony No. 5 in C minor",
+    "catalog": "Op. 67",
+    "movement": 1,
+    "listen": "The four-note motif hammered out by the whole orchestra."
+   },
+   {
+    "composer": "gluck",
+    "work": "Orfeo ed Euridice",
+    "listen": "A bright, festive overture, then mourning choruses for Euridice in simple, noble lines."
+   }
+  ],
+  "periods": [
+   {
+    "id": "galant",
+    "name": "Galant style",
+    "start": 1720,
+    "end": 1770,
+    "text": "Light, tuneful, elegant music in short phrases over simple bass lines, a reaction against late-Baroque complexity."
+   },
+   {
+    "id": "empfindsamkeit",
+    "name": "Empfindsamkeit",
+    "start": 1740,
+    "end": 1780,
+    "text": "The 'sensitive style' of North Germany, above all C. P. E. Bach: sudden shifts of mood, sighing figures and free fantasias."
+   },
+   {
+    "id": "mannheim",
+    "name": "Mannheim school",
+    "start": 1741,
+    "end": 1778,
+    "text": "Stamitz and his successors at the Mannheim court built a famously disciplined orchestra and a four-movement symphony full of crescendos and rockets."
+   },
+   {
+    "id": "opera-reform",
+    "name": "Gluck's opera reform",
+    "start": 1762,
+    "end": 1779,
+    "text": "From Orfeo ed Euridice in Vienna to Iphigénie en Tauride in Paris, Gluck subordinated vocal display to drama."
+   },
+   {
+    "id": "sturm-und-drang",
+    "name": "Sturm und Drang",
+    "start": 1765,
+    "end": 1780,
+    "text": "A wave of agitated minor-key works, such as Haydn's 'Farewell' Symphony and Mozart's 'little' G minor Symphony."
+   },
+   {
+    "id": "viennese-classical",
+    "name": "Viennese Classicism",
+    "start": 1770,
+    "end": 1827,
+    "text": "The mature style of Haydn, Mozart and Beethoven, centred on Vienna."
+   }
+  ]
+ },
+ {
+  "id": "romantic",
+  "name": "Romantic",
+  "start": 1820,
+  "end": 1900,
+  "colour": "#c62828",
+  "icon": "🌹",
+  "text": "Romantic composers made music the voice of personal feeling, nature, the supernatural and the nation, stretching harmony, orchestra and form to express it. It was the age of the virtuoso, the lied, the symphonic poem, grand opera and Wagner's music drama.",
+  "details": "Romanticism grew out of literature and philosophy around 1800, and writers such as E. T. A. Hoffmann hailed instrumental music, above all Beethoven's, as the most Romantic of arts because it could speak of the infinite. Composers born around 1810, including Chopin, Schumann, Mendelssohn, Liszt and Berlioz, made the expression of individual feeling their goal. Melodies became longer and more song-like; harmony grew richer through chromatic chords, diminished sevenths, augmented sixths and sudden shifts to distant keys; and performers stretched time with rubato and dynamics from a whisper to a roar. Music was linked to poetry, painting and stories: Schubert and Schumann turned the lied and song cycle into a major art; Berlioz's Symphonie fantastique told an autobiographical tale with a recurring idée fixe; Liszt invented the symphonic poem; Wagner wove his music dramas from leitmotifs. Small character pieces for piano, such as nocturnes, ballades and songs without words, stood beside huge symphonies by Brahms, Bruckner, Tchaikovsky and Mahler. In Italy bel canto opera by Rossini, Bellini and Donizetti gave way to the dramatic power of Verdi and, by the 1890s, the raw realism of verismo. A rising sense of nationhood led composers in Russia, Bohemia, Norway, Spain and elsewhere to draw on folk song and national legend. The orchestra grew larger and more colourful thanks to valved horns and trumpets, the tuba, harps, piccolo, cor anglais and more percussion, while the piano, now built with an iron frame, became louder, richer and the centre of domestic music-making. Virtuosos such as Paganini and Liszt became international celebrities. Critics argued over absolute versus program music, with Hanslick and Brahms on one side and the New German School of Liszt and Wagner on the other. Music moved into public concert halls such as the Vienna Musikverein, great opera houses from La Scala to the Paris Opéra and Wagner's own Bayreuth, aristocratic and bourgeois salons, and new conservatories in Leipzig, Paris, St Petersburg and elsewhere. It was financed by ticket sales, publishers, impresarios, state theatres and wealthy individuals, such as Ludwig II of Bavaria for Wagner and Nadezhda von Meck for Tchaikovsky.",
+  "hallmarks": [
+   "long singing melodies",
+   "rich chromatic harmony",
+   "expressive rubato",
+   "huge dynamic range",
+   "large orchestra with brass, harp and percussion",
+   "program music",
+   "leitmotifs",
+   "virtuoso display",
+   "folk tunes and national colour",
+   "lieder and piano character pieces",
+   "thematic transformation",
+   "cyclic form"
+  ],
+  "composers": [
+   "schubert",
+   "berlioz",
+   "mendelssohn",
+   "chopin",
+   "schumann",
+   "clara-schumann",
+   "liszt",
+   "wagner",
+   "verdi",
+   "brahms",
+   "bruckner",
+   "tchaikovsky",
+   "dvorak",
+   "smetana",
+   "grieg",
+   "mussorgsky",
+   "puccini",
+   "mahler",
+   "fanny-mendelssohn"
+  ],
+  "works": [
+   {
+    "composer": "schubert",
+    "work": "Erlkönig",
+    "catalog": "D. 328",
+    "listen": "Pounding piano octaves depict the galloping horse through the night."
+   },
+   {
+    "composer": "berlioz",
+    "work": "Symphonie fantastique",
+    "catalog": "Op. 14",
+    "movement": 1,
+    "listen": "A dreamy slow introduction before the idée fixe appears."
+   },
+   {
+    "composer": "chopin",
+    "work": "Nocturne in E-flat major",
+    "catalog": "Op. 9 No. 2",
+    "listen": "A singing, ornamented melody over a gently rocking left hand."
+   },
+   {
+    "composer": "wagner",
+    "work": "Tristan und Isolde",
+    "listen": "The Prelude's rising cellos lead to the ambiguous Tristan chord."
+   },
+   {
+    "composer": "verdi",
+    "work": "La traviata",
+    "listen": "The Prelude opens with high, hushed divided violins, foreshadowing Violetta's illness."
+   },
+   {
+    "composer": "tchaikovsky",
+    "work": "Symphony No. 6 in B minor (Pathétique)",
+    "catalog": "Op. 74",
+    "movement": 1,
+    "listen": "A dark bassoon melody rises out of the lowest strings."
+   },
+   {
+    "composer": "smetana",
+    "work": "Má vlast: Vltava",
+    "listen": "Two flutes ripple like the springs that become the river."
+   }
+  ],
+  "periods": [
+   {
+    "id": "early-romantic",
+    "name": "Early Romantic",
+    "start": 1815,
+    "end": 1850,
+    "text": "Schubert, Weber, Mendelssohn, Chopin, Schumann and Berlioz: the lied, the character piece, the concert overture and the program symphony."
+   },
+   {
+    "id": "bel-canto",
+    "name": "Bel canto opera",
+    "start": 1813,
+    "end": 1850,
+    "text": "The Italian opera of Rossini, Bellini and Donizetti, built on beautiful, agile singing."
+   },
+   {
+    "id": "virtuoso",
+    "name": "Age of the virtuoso",
+    "start": 1828,
+    "end": 1860,
+    "text": "Paganini's tours and Liszt's recitals made the travelling virtuoso a Romantic hero."
+   },
+   {
+    "id": "new-german",
+    "name": "New German School",
+    "start": 1850,
+    "end": 1890,
+    "text": "Liszt at Weimar and Wagner championed program music, the symphonic poem and music drama as the 'music of the future'."
+   },
+   {
+    "id": "nationalism",
+    "name": "Musical nationalism",
+    "start": 1836,
+    "end": 1920,
+    "text": "From Glinka's A Life for the Tsar onward, composers built national styles from folk song, dance, language and legend."
+   },
+   {
+    "id": "late-romantic",
+    "name": "Late Romantic",
+    "start": 1850,
+    "end": 1910,
+    "text": "Brahms, Bruckner, Tchaikovsky, Mahler and Richard Strauss pushed the symphony and chromatic harmony to their limits."
+   },
+   {
+    "id": "verismo",
+    "name": "Verismo",
+    "start": 1890,
+    "end": 1910,
+    "text": "Italian 'realist' opera of everyday passion and violence, launched by Mascagni's Cavalleria rusticana."
+   }
+  ]
+ },
+ {
+  "id": "modern",
+  "name": "Modern",
+  "start": 1900,
+  "end": 1945,
+  "colour": "#6a1b9a",
+  "icon": "⚡",
+  "text": "Between 1900 and the end of the Second World War composers broke the rules of tonality, rhythm and form in a burst of competing revolutions. Impressionism, expressionism, atonality, primitivism, neoclassicism and twelve-tone music appeared within a single generation.",
+  "details": "The early twentieth century inherited a harmonic language stretched to breaking point by Wagner, and composers answered in radically different ways. In Paris Debussy dissolved functional harmony into colour, using whole-tone and pentatonic scales, parallel chords and shimmering orchestration, an approach critics called impressionism; Ravel combined similar colours with classical precision. In Vienna Arnold Schoenberg went further, abandoning a tonal centre altogether in 1908 and, with his pupils Alban Berg and Anton Webern, writing intense expressionist works; in the early 1920s he systematised his method into twelve-tone composition, ordering all twelve pitches in a row. Stravinsky's The Rite of Spring of 1913, with its pounding irregular rhythms and clashing chords, caused a near riot and made rhythm a new frontier. After the First World War many composers turned to neoclassicism, reviving Baroque and Classical forms with modern harmony: Stravinsky's Pulcinella, Prokofiev's Classical Symphony, Hindemith's music for use and the light, ironic style of the Parisian group Les Six. Bartók and Kodály collected peasant songs with the phonograph and built new languages from their modes and rhythms; Janáček followed the melody of Czech speech; Villa-Lobos, Copland and others forged national modernisms in the Americas. Jazz fascinated Ravel, Milhaud and Gershwin. The orchestra reached its largest size and was then deliberately shrunk to chamber ensembles; percussion moved to the foreground, and Varèse imagined music as organised sound. Recording, radio and sound film transformed how music reached listeners and gave composers new employers. Politics weighed heavily: Soviet composers such as Shostakovich and Prokofiev worked under the demands of socialist realism, while the Nazis condemned modernist and Jewish composers as 'degenerate', driving Schoenberg, Hindemith, Weill, Bartók and many others into exile, often to the United States. Music was made in Parisian ballet theatres and salons, Viennese societies, Berlin opera houses, Soviet concert halls, American universities and Hollywood studios, and was paid for by impresarios such as Diaghilev, private patrons such as the Princesse de Polignac and Elizabeth Sprague Coolidge, broadcasters, film studios and the state.",
+  "hallmarks": [
+   "extended or abandoned tonality",
+   "whole-tone and pentatonic scales",
+   "parallel chords",
+   "unresolved dissonance",
+   "irregular, shifting meters",
+   "pounding ostinatos",
+   "polytonality",
+   "Sprechstimme",
+   "twelve-tone rows",
+   "neoclassical clarity",
+   "jazz rhythms and blue notes",
+   "percussion in the foreground"
+  ],
+  "composers": [
+   "debussy",
+   "ravel",
+   "satie",
+   "schoenberg",
+   "berg",
+   "webern",
+   "stravinsky",
+   "bartok",
+   "prokofiev",
+   "shostakovich",
+   "janacek",
+   "ives",
+   "gershwin",
+   "copland",
+   "hindemith",
+   "poulenc",
+   "l-boulanger",
+   "villa-lobos",
+   "messiaen"
+  ],
+  "works": [
+   {
+    "composer": "debussy",
+    "work": "Prélude à l'après-midi d'un faune",
+    "listen": "A languid solo flute slides down and up a chromatic tritone."
+   },
+   {
+    "composer": "schoenberg",
+    "work": "Pierrot lunaire",
+    "catalog": "Op. 21",
+    "listen": "A voice half-speaking, half-singing in Sprechstimme over a small mixed ensemble."
+   },
+   {
+    "composer": "stravinsky",
+    "work": "The Rite of Spring",
+    "listen": "A lone bassoon wails in its highest register, strange and ancient."
+   },
+   {
+    "composer": "bartok",
+    "work": "Music for Strings, Percussion and Celesta",
+    "catalog": "Sz. 106",
+    "movement": 1,
+    "listen": "A chromatic fugue subject creeps in on muted violas."
+   },
+   {
+    "composer": "berg",
+    "work": "Violin Concerto",
+    "listen": "The soloist's open strings sound arpeggios that hint at the work's tone row."
+   },
+   {
+    "composer": "prokofiev",
+    "work": "Symphony No. 1 in D major (Classical)",
+    "catalog": "Op. 25",
+    "movement": 1,
+    "listen": "A Haydnesque rocket with wry harmonic twists."
+   },
+   {
+    "composer": "gershwin",
+    "work": "Rhapsody in Blue",
+    "listen": "A clarinet trill swoops up in a famous glissando."
+   }
+  ],
+  "periods": [
+   {
+    "id": "impressionism",
+    "name": "Impressionism",
+    "start": 1890,
+    "end": 1920,
+    "text": "Debussy, Ravel and their followers favoured colour, atmosphere and suggestion over Germanic development."
+   },
+   {
+    "id": "expressionism",
+    "name": "Expressionism",
+    "start": 1908,
+    "end": 1925,
+    "text": "Atonal, intensely emotional works by Schoenberg, Berg and Webern, akin to expressionist painting."
+   },
+   {
+    "id": "second-viennese",
+    "name": "Second Viennese School",
+    "start": 1904,
+    "end": 1945,
+    "text": "Schoenberg and his pupils Berg and Webern, from free atonality to twelve-tone composition."
+   },
+   {
+    "id": "primitivism",
+    "name": "Primitivism",
+    "start": 1911,
+    "end": 1925,
+    "text": "Raw, percussive evocations of ancient ritual, such as The Rite of Spring and Bartók's Allegro barbaro."
+   },
+   {
+    "id": "futurism",
+    "name": "Futurism",
+    "start": 1910,
+    "end": 1925,
+    "text": "Italian artists such as Luigi Russolo celebrated machines and built noise-instruments, foreshadowing later music of sound and noise."
+   },
+   {
+    "id": "neoclassicism",
+    "name": "Neoclassicism",
+    "start": 1920,
+    "end": 1950,
+    "text": "A return to the clarity and forms of the eighteenth century, led by Stravinsky, Prokofiev, Hindemith and Les Six."
+   },
+   {
+    "id": "les-six",
+    "name": "Les Six",
+    "start": 1920,
+    "end": 1925,
+    "text": "Six young Parisians, among them Poulenc, Milhaud, Honegger and Tailleferre, championed by Satie and Cocteau."
+   }
+  ]
+ },
+ {
+  "id": "postwar",
+  "name": "Postwar",
+  "start": 1945,
+  "end": 1975,
+  "colour": "#455a64",
+  "icon": "📡",
+  "text": "After 1945 a new generation tried to rebuild music from zero with total serialism, tape and electronic studios, chance procedures and dense sound masses. By the 1960s collage, quotation and the first minimalist pieces were already pointing beyond the avant-garde.",
+  "details": "For many young composers in 1945 the old musical language seemed compromised by the catastrophe of the war. At the Darmstadt summer courses, founded in 1946, Pierre Boulez, Karlheinz Stockhausen, Luigi Nono and others took Webern as their model and extended serial ordering from pitch to duration, dynamics and attack, a method called total serialism, sparked by Messiaen's piano study Mode de valeurs et d'intensités of 1949. The resulting music was often pointillist: isolated notes scattered in register and time. At the same time technology opened new worlds. In 1948 Pierre Schaeffer created musique concrète in a Paris radio studio from recorded sounds such as railway noises; in 1951 the West German radio in Cologne founded an electronic studio where Stockhausen built pieces from pure sine tones; later the RCA synthesizer at Columbia-Princeton served Milton Babbitt. In America John Cage turned the opposite way, using the I Ching and other chance procedures to remove his own choices, and in 4'33'' of 1952 he framed silence and ambient sound as music; Morton Feldman and others invented graphic notation. Lutosławski adopted controlled chance in which players move freely within fixed limits. Xenakis applied mathematics and architecture to clouds of glissandi; Ligeti wove dense micropolyphony in Atmosphères; Penderecki and the Polish school created sonorism, with clusters and extended string techniques in his Threnody. Berio's Sinfonia piled quotations into collage. Meanwhile tonal composers such as Britten, Shostakovich, Barber and Bernstein continued to write widely loved operas, symphonies and musicals. Around 1960 a quite different reaction began in California and New York, where La Monte Young, Terry Riley, Steve Reich and Philip Glass built music from drones, repetition and steady pulse. New music was made in radio studios, at festivals such as Darmstadt, Donaueschingen and the Warsaw Autumn, in university electronic studios, in New York lofts and galleries, and in opera houses. It was paid for by public broadcasters, state cultural ministries, universities, foundations and commissioning bodies such as the Koussevitzky Foundation, and Cold War rivalry made avant-garde art a matter of cultural prestige on both sides.",
+  "hallmarks": [
+   "pointillist textures",
+   "total serialism",
+   "tape and electronic sounds",
+   "chance and indeterminacy",
+   "graphic scores",
+   "clusters and sound masses",
+   "glissando clouds",
+   "extended instrumental techniques",
+   "silence as material",
+   "quotation and collage",
+   "sound placed in space",
+   "early repetitive minimalism"
+  ],
+  "composers": [
+   "messiaen",
+   "boulez",
+   "stockhausen",
+   "cage",
+   "schaeffer",
+   "xenakis",
+   "ligeti",
+   "penderecki",
+   "lutoslawski",
+   "berio",
+   "nono",
+   "feldman",
+   "britten",
+   "shostakovich",
+   "bernstein",
+   "riley",
+   "reich"
+  ],
+  "works": [
+   {
+    "composer": "cage",
+    "work": "4'33''",
+    "listen": "No notes are played: the music is the sound of the room and the audience."
+   },
+   {
+    "composer": "stockhausen",
+    "work": "Gesang der Jünglinge",
+    "listen": "A boy's recorded voice fused with electronic tones that swirl around the hall."
+   },
+   {
+    "composer": "ligeti",
+    "work": "Atmosphères",
+    "listen": "A huge, motionless cluster in which every string player has a separate part."
+   },
+   {
+    "composer": "penderecki",
+    "work": "Threnody to the Victims of Hiroshima",
+    "listen": "Strings scream at their highest possible pitches before forming dense clusters."
+   },
+   {
+    "composer": "boulez",
+    "work": "Le marteau sans maître",
+    "listen": "Alto flute, guitar, vibraphone and percussion in brittle, glittering fragments."
+   },
+   {
+    "composer": "riley",
+    "work": "In C",
+    "listen": "A steady high C pulse under short patterns that players repeat as often as they like."
+   },
+   {
+    "composer": "britten",
+    "work": "War Requiem",
+    "catalog": "Op. 66",
+    "listen": "Bells and a hushed chorus intone 'Requiem aeternam' around a tritone."
+   }
+  ],
+  "periods": [
+   {
+    "id": "total-serialism",
+    "name": "Total serialism",
+    "start": 1949,
+    "end": 1965,
+    "text": "Serial ordering applied to every parameter, from pitch to duration, dynamics and attack, centred on Darmstadt."
+   },
+   {
+    "id": "musique-concrete",
+    "name": "Musique concrète",
+    "start": 1948,
+    "end": 1960,
+    "text": "Music made by editing and transforming recorded sounds, pioneered by Pierre Schaeffer and Pierre Henry in Paris."
+   },
+   {
+    "id": "electronic",
+    "name": "Electronic studio music",
+    "start": 1951,
+    "end": 1975,
+    "text": "Works synthesised from oscillators and later synthesizers in studios in Cologne, Milan, New York and elsewhere."
+   },
+   {
+    "id": "aleatory",
+    "name": "Aleatory and indeterminacy",
+    "start": 1951,
+    "end": 1975,
+    "text": "Chance in composition or performance, from Cage's I Ching pieces to Lutosławski's controlled aleatory."
+   },
+   {
+    "id": "sonorism",
+    "name": "Sonorism and sound mass",
+    "start": 1959,
+    "end": 1975,
+    "text": "Polish composers such as Penderecki, and Xenakis and Ligeti elsewhere, made texture and timbre the main subject of music."
+   },
+   {
+    "id": "minimalism",
+    "name": "Early minimalism",
+    "start": 1958,
+    "end": 1975,
+    "text": "La Monte Young, Riley, Reich and Glass reduced music to drones, repeated patterns and gradual processes."
+   }
+  ]
+ },
+ {
+  "id": "contemporary",
+  "name": "Contemporary",
+  "start": 1975,
+  "end": null,
+  "colour": "#00897b",
+  "icon": "🌐",
+  "text": "Since the mid-1970s no single style has dominated: minimalism, spectralism, polystylism, new complexity, neo-romanticism and electronics coexist. Composers draw freely on the whole history of music and on traditions from around the world.",
+  "details": "By the mid-1970s the postwar avant-garde had lost its claim to be the only way forward, and the following decades are best described as pluralist. Minimalism reached concert halls and opera houses: Philip Glass's Einstein on the Beach and Steve Reich's Music for 18 Musicians both appeared in 1976, and John Adams turned minimalist pulse into the language of large orchestral works and operas such as Nixon in China. A related, spiritual stillness, sometimes called holy minimalism, came from Arvo Pärt, whose tintinnabuli style of bell-like triads began with Für Alina in 1976, from Henryk Górecki, whose Third Symphony became a best-selling recording in 1992, and from John Tavener. In France the spectral composers Gérard Grisey and Tristan Murail analysed the overtones of a single sound and built harmony and form from them; Kaija Saariaho developed a luminous personal style from spectral ideas and electronics at IRCAM, the Paris research institute founded by Boulez in 1977. Alfred Schnittke's polystylism juxtaposed Baroque pastiche, tango and dissonance; Brian Ferneyhough's new complexity pushed notation to extreme density; Sofia Gubaidulina wove religious symbolism into works such as her violin concerto Offertorium. Many composers returned openly to tonality and melody, a trend loosely called neo-romanticism, while others, such as Thomas Adès and Unsuk Chin, combined modernist sophistication with vivid colour and wit. Computers, samplers and live electronics became everyday tools, and the boundaries between concert music, film and game scores, jazz, rock and traditions from Asia, Africa and Latin America became porous. Choral music by composers such as Eric Whitacre gained huge audiences through recordings and online performances, and Caroline Shaw's vocal Partita won the Pulitzer Prize in 2013. New music is heard at festivals, in opera houses that commission new operas, in university and research studios, on records and streaming platforms, and in cinemas. It is funded by a mixture of state subsidies, orchestras' and festivals' commissions, foundations, universities, broadcasters, film studios and record labels such as ECM, whose New Series launched in 1984 with Pärt's Tabula rasa.",
+  "hallmarks": [
+   "steady pulse and repetition",
+   "slowly changing harmony",
+   "bell-like tintinnabuli triads",
+   "chords built from overtone spectra",
+   "collisions of styles (polystylism)",
+   "return of tonality and melody",
+   "live electronics",
+   "influences from world musics",
+   "extreme rhythmic complexity",
+   "cinematic orchestration",
+   "minimalist opera",
+   "new sounds from traditional instruments"
+  ],
+  "composers": [
+   "part",
+   "glass",
+   "reich",
+   "adams",
+   "gorecki",
+   "schnittke",
+   "gubaidulina",
+   "saariaho",
+   "grisey",
+   "tavener",
+   "ades",
+   "chin",
+   "whitacre",
+   "shaw",
+   "andriessen",
+   "vasks"
+  ],
+  "works": [
+   {
+    "composer": "reich",
+    "work": "Music for 18 Musicians",
+    "listen": "Pulsing pianos, marimbas and voices cycle through a sequence of eleven chords."
+   },
+   {
+    "composer": "glass",
+    "work": "Einstein on the Beach",
+    "listen": "Voices count numbers over rapid, repeating organ arpeggios."
+   },
+   {
+    "composer": "part",
+    "work": "Spiegel im Spiegel",
+    "listen": "A slow violin line over gently rising piano triads in F major."
+   },
+   {
+    "composer": "gorecki",
+    "work": "Symphony No. 3 (Symphony of Sorrowful Songs)",
+    "catalog": "Op. 36",
+    "movement": 1,
+    "listen": "A slow canon that rises from the lowest double basses through the string orchestra."
+   },
+   {
+    "composer": "adams",
+    "work": "Short Ride in a Fast Machine",
+    "listen": "A relentless woodblock pulse against shifting brass and wind patterns."
+   },
+   {
+    "composer": "saariaho",
+    "work": "L'amour de loin",
+    "listen": "Shimmering orchestral colours that seem to float, inspired by the troubadour Jaufre Rudel."
+   },
+   {
+    "composer": "gubaidulina",
+    "work": "Offertorium",
+    "listen": "The theme of Bach's Musical Offering is passed from instrument to instrument, then gradually dismantled note by note."
+   }
+  ],
+  "periods": [
+   {
+    "id": "post-minimalism",
+    "name": "Post-minimalism",
+    "start": 1975,
+    "end": null,
+    "text": "Composers such as Adams and the later Reich and Glass enriched minimalist pulse with fuller harmony, melody and drama."
+   },
+   {
+    "id": "holy-minimalism",
+    "name": "Holy minimalism",
+    "start": 1976,
+    "end": null,
+    "text": "Slow, spiritual, harmonically simple music by Pärt, Górecki, Tavener and others."
+   },
+   {
+    "id": "spectralism",
+    "name": "Spectralism",
+    "start": 1973,
+    "end": null,
+    "text": "French-led music that builds harmony and form from the acoustic spectrum of sounds."
+   },
+   {
+    "id": "polystylism",
+    "name": "Polystylism",
+    "start": 1971,
+    "end": null,
+    "text": "Schnittke's term for colliding historical and popular styles within a single work."
+   },
+   {
+    "id": "new-complexity",
+    "name": "New complexity",
+    "start": 1975,
+    "end": null,
+    "text": "Extremely dense, intricately notated music associated with Brian Ferneyhough and Michael Finnissy."
+   },
+   {
+    "id": "neo-romanticism",
+    "name": "Neo-romanticism",
+    "start": 1975,
+    "end": null,
+    "text": "A return to tonality, melody and emotional directness after the avant-garde."
+   }
+  ]
+ }
+]

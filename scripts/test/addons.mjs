@@ -1,4 +1,4 @@
-// Checks add-ons (v0.58.0; music, groups and listening questions v0.59.0) with Node: the pack checker (src/addons/validate.ts) accepts a good pack and finds each
+// Checks add-ons (v0.58.0; music, groups and listening questions v0.59.0; a story's trail v0.100.0; clue-by-clue questions v0.101.0) with Node: the pack checker (src/addons/validate.ts) accepts a good pack and finds each
 // kind of mistake with its place; rounds of quizzes and dailies (src/addons/questions.ts) have the right length and
 // answers, the same daily questions for everyone on a day; achievements and their tiers (src/addons/progress.ts);
 // zips written and read back, and a zip made by the zip tool (src/addons/zip.ts); Commons addresses (MD5); and the
@@ -192,6 +192,22 @@ check(has(bad((p) => { p.quizzes[0].questions.push({ ...listen, answer: { text: 
 check(has(bad((p) => { p.quizzes[0].questions.push({ ...listen, wrong: [{ text: 'Goldberg', audio: '@aria' }] }); }), 'wrong', 'own words'), 'a listening question with two sounds of the same words');
 const lr = Q.quizRound(good, { id: 'l', name: 'L', count: 1, questions: [listen] }, words, Q.seeded(3));
 check(lr.length === 1 && lr[0].kind === 'choice' && lr[0].options.length === 2 && lr[0].answer === 'Goldberg' && lr[0].sounds?.Goldberg === '@aria' && lr[0].sounds?.Other?.start === 30, 'a listening question becomes a choice with a sound for each answer');
+// ---- clue by clue (v0.101.0)
+const clues = { type: 'clues', q: 'Which traveller?', clues: [{ text: 'Sets off', place: 'vienna' }, { at: [2.35, 48.86], label: 'Paris' }, { text: 'Arrives', at: [-0.13, 51.51], label: 'London' }], answer: 'Mozart', wrong: ['Bach', 'Chopin'] };
+const vc = bad((p) => { p.quizzes[0].questions.push(clues); });
+check(vc.ok, `a clue-by-clue question passes (${vc.errors.map((e) => `${e.path}: ${e.msg}`).join('; ') || 'no errors'})`);
+check(has(bad((p) => { p.quizzes[0].questions.push({ ...clues, clues: clues.clues.slice(0, 1) }); }), 'clues', '2 to 10'), 'one clue only is refused');
+check(has(bad((p) => { p.quizzes[0].questions.push({ ...clues, clues: [clues.clues[0], { label: 'Nothing to show' }] }); }), 'clues[1]', 'A clue needs'), 'a clue with nothing to show');
+check(has(bad((p) => { p.quizzes[0].questions.push({ ...clues, clues: [clues.clues[0], { place: 'atlantis' }] }); }), 'clues[1].place'), 'a clue at an unknown place');
+check(has(bad((p) => { p.quizzes[0].questions.push({ ...clues, wrong: [] }); }), 'wrong'), 'a clue-by-clue question with no other answer');
+const cr = Q.quizRound(good, { id: 'c', name: 'C', count: 1, questions: [clues] }, words, Q.seeded(3));
+check(cr.length === 1 && cr[0].kind === 'choice' && cr[0].options.length === 3 && cr[0].answer === 'Mozart' && cr[0].seen === 1 && cr[0].clues.length === 3
+  && cr[0].clues[0].at?.[0] === 16.37 && cr[0].clues[0].label === 'Vienna' && cr[0].clues[1].label === 'Paris' && cr[0].route === true && cr[0].world === 'earth', 'its clues keep their order, places and names, one on show');
+// ---- a story's trail (v0.100.0)
+check(bad((p) => { p.stories[0].trail = true; }).ok, 'a story with a trail passes');
+check(has(bad((p) => { p.stories[0].trail = 'yes'; }), 'stories[0].trail', 'true or false'), 'a trail is true or false');
+check(bad((p) => { p.tours[0].stops[1].world = undefined; p.tours[0].stops[1].zoom = 400; }).ok, 'a camera can come as close as a city (zoom 400)');
+check(has(bad((p) => { p.tours[0].stops[1].zoom = 500; }), 'tours[0].stops[1].zoom', ''), 'a zoom past 400 is refused');
 const T = await load('src/addons/text.ts');
 const gs = T.byGroup([{ id: 1 }, { id: 2, group: 'B' }, { id: 3, group: 'A' }, { id: 4 }, { id: 5, group: 'B' }]);
 check(gs.map((g) => `${g.name}:${g.xs.map((x) => x.id).join('')}`).join(' ') === ':14 B:25 A:3', 'lists split by their groups, in the order they first appear');

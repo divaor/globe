@@ -354,7 +354,7 @@
     "zoom": {
      "type": "number",
      "minimum": 0.5,
-     "maximum": 40
+     "maximum": 400
     },
     "icon": {
      "type": "string"
@@ -590,7 +590,7 @@
     "zoom": {
      "type": "number",
      "minimum": 0.5,
-     "maximum": 40
+     "maximum": 400
     },
     "place": {
      "$ref": "#/$defs/Id"
@@ -1097,8 +1097,97 @@
       "wrong"
      ],
      "additionalProperties": false
+    },
+    {
+     "description": "Clue by clue (v0.101.0): 2 to 10 clues shown one at a time; the reader answers whenever they know. Clues with a place get numbered pins joined by a line.",
+     "type": "object",
+     "properties": {
+      "type": {
+       "const": "clues"
+      },
+      "q": {
+       "$ref": "#/$defs/Text"
+      },
+      "img": {
+       "$ref": "#/$defs/Media"
+      },
+      "audio": {
+       "$ref": "#/$defs/Media"
+      },
+      "view": {
+       "$ref": "#/$defs/View"
+      },
+      "after": {
+       "$ref": "#/$defs/View"
+      },
+      "note": {
+       "$ref": "#/$defs/Text"
+      },
+      "item": {
+       "$ref": "#/$defs/Id"
+      },
+      "clues": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/Clue"
+       },
+       "minItems": 2,
+       "maxItems": 10
+      },
+      "answer": {
+       "$ref": "#/$defs/Text"
+      },
+      "wrong": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/Text"
+       },
+       "minItems": 1,
+       "maxItems": 5
+      },
+      "route": {
+       "type": "boolean"
+      },
+      "world": {
+       "$ref": "#/$defs/World"
+      }
+     },
+     "required": [
+      "type",
+      "q",
+      "clues",
+      "answer",
+      "wrong"
+     ],
+     "additionalProperties": false
     }
    ]
+  },
+  "Clue": {
+   "description": "A clue: words, a picture, a sound and/or a place; `label` names the place after the answer.",
+   "type": "object",
+   "properties": {
+    "text": {
+     "$ref": "#/$defs/Text"
+    },
+    "at": {
+     "$ref": "#/$defs/LonLat"
+    },
+    "place": {
+     "$ref": "#/$defs/Id"
+    },
+    "label": {
+     "$ref": "#/$defs/Text"
+    },
+    "img": {
+     "$ref": "#/$defs/Media"
+    },
+    "audio": {
+     "$ref": "#/$defs/Media"
+    }
+   },
+   "required": [],
+   "additionalProperties": false
   },
   "SoundChoice": {
    "type": "object",
@@ -1413,7 +1502,7 @@
     "zoom": {
      "type": "number",
      "minimum": 0.5,
-     "maximum": 40
+     "maximum": 400
     },
     "place": {
      "$ref": "#/$defs/Id"
@@ -1817,6 +1906,10 @@
     "group": {
      "description": "A heading it is listed under (v0.59.0).",
      "$ref": "#/$defs/Text"
+    },
+    "trail": {
+     "description": "Keep the moves of earlier steps on the map, a journey’s route so far (v0.100.0).",
+     "type": "boolean"
     },
     "start": {
      "$ref": "#/$defs/Date"

@@ -36,6 +36,8 @@ export const CLIPS = {
   // Work outside the walls (Phase 4, step 4).
   hoe: { rows: 32, seconds: 2.5 }, reap: { rows: 24, seconds: 2.3 }, prune: { rows: 24, seconds: 3.4 }, pick: { rows: 32, seconds: 4.2 }, pluck: { rows: 32, seconds: 4.6 },
   plough: { rows: 32, seconds: 1 }, scull: { rows: 24, seconds: 2.7 }, sit: { rows: 12, seconds: 7 }, mend: { rows: 24, seconds: 3.1 }, lean: { rows: 12, seconds: 9 }, tally: { rows: 24, seconds: 5 },
+  // Indoors (Phase 6): asleep on a bed or a mat, eating, writing with the tablet on the knee.
+  lie: { rows: 12, seconds: 5.2 }, eat: { rows: 24, seconds: 6.4 }, write: { rows: 24, seconds: 6 },
 } as const;
 export type Clip = keyof typeof CLIPS;
 const NAMES = Object.keys(CLIPS) as Clip[];
@@ -76,7 +78,7 @@ export interface Manner { stride: number; arms: number; stoop: number }
 type Pose = Partial<Record<string, THREE.Quaternion>>;
 /** A pose at a moment (`p`, 0 to 1): turns from the bone before, but for the thighs and upper arms, whose are from
  * upright, so that the hips and the shoulders can turn without them; and how far the hips move aside. */
-interface Moment { turn: Pose; free: Pose; aside: number; /** off the ground, for a moment of a run (m) */ up?: number }
+interface Moment { turn: Pose; free: Pose; aside: number; /** off the ground, for a moment of a run (m) */ up?: number; /** lying: how high the hips are, whatever the feet do (m, for a grown person) */ hips?: number }
 
 function walk(p: number, m: Manner): Moment {
   const turn: Pose = {}, free: Pose = {}, w = p * TAU;
@@ -289,6 +291,33 @@ const POSES: Record<Clip, (p: number, m: Manner) => Moment> = {
     o.turn.spine_02 = q(-13); o.turn.head = q(-17 + 4 * s, 3 * c, 0);
     return o;
   },
+  // On the back, face up, one hand on the belly, one knee a little up; breathing. (The head is behind them, the feet ahead.)
+  lie: (p) => {
+    const turn: Pose = {}, free: Pose = {}, b = 0.5 - 0.5 * Math.cos(p * TAU);
+    turn.pelvis = q(90); turn.spine_01 = q(-1.5); turn.spine_02 = q(-1 + 0.8 * b); turn.spine_03 = q(-2 + 0.6 * b);
+    turn.neck_01 = q(-9); turn.head = q(-3, 24, 0);
+    free.thigh_l = q(90, 2); free.thigh_r = q(97, -3); turn.calf_l = q(-2); turn.calf_r = q(-14);
+    turn.foot_l = q(-34, 10); turn.foot_r = q(-30, -10); turn.ball_l = q(0); turn.ball_r = q(0);
+    free.upperarm_l = q(84, 11); turn.lowerarm_l = q(12, 0, 0); turn.hand_l = q(4);
+    free.upperarm_r = q(97 + b, -15); turn.lowerarm_r = q(52, 52, 0); turn.hand_r = q(8);
+    return { turn, free, aside: 0, hips: 0.115 + 0.002 * b };
+  },
+  // Seated, a piece of bread in the right hand, up to the mouth and down again.
+  eat: (p, m) => {
+    const o = seated(p, m), up = bump(p, 0.24, 0.17) + bump(p, 0.66, 0.17), s = Math.sin(p * TAU);
+    o.free.upperarm_l = q(20, 0, -2); o.turn.lowerarm_l = q(52, -30, 0); o.turn.hand_l = q(6);
+    o.free.upperarm_r = q(20 + 26 * up, 0, 2 - 3 * up); o.turn.lowerarm_r = q(52 + 70 * up, 28, 0); o.turn.hand_r = q(6 + 12 * up);
+    o.turn.head = q(-9 + 3 * up, 8 * s * (1 - up), 0);
+    return o;
+  },
+  // Seated, a tablet held on the knee, the stylus going along it; now and then a look up to think.
+  write: (p, m) => {
+    const o = seated(p, m), up = bump(p, 0.78, 0.18), w = Math.sin(p * TAU * 5) * (1 - up);
+    o.turn.spine_02 = q(-11 + 5 * up); o.turn.head = q(-20 + 20 * up, 10 * up, 0);
+    o.free.upperarm_l = q(20, 0, -2); o.turn.lowerarm_l = q(66, -26, 0); o.turn.hand_l = q(4);
+    o.free.upperarm_r = q(26 + w, 0, 2); o.turn.lowerarm_r = q(66 + 2 * w - 8 * up, 34 + 3 * w, 0); o.turn.hand_r = q(-8);
+    return o;
+  },
   // Leaning on a staff.
   lean: (p, m) => {
     const o = standing(p, m, -1, 0.7), s = Math.sin(p * TAU);
@@ -454,7 +483,7 @@ export function bake(people: { joints: number[][]; manner: Manner }[]): { map: T
       for (let r = 0; r <= rows; r++) {
         const o = POSES[clip]((r % rows) / rows, manner);
         bones(joints, o, R, at, joints[0][1]);
-        const y = joints[0][1] - lowest() + 0.004 + (o.up ?? 0);
+        const y = o.hips !== undefined ? (o.hips * joints[0][1]) / 0.9 : joints[0][1] - lowest() + 0.004 + (o.up ?? 0);
         bones(joints, o, R, at, y);
         if (clip === 'walk' || clip === 'run') {
           // How far the foot on the ground goes back between its heel's touch and the other's: half of a whole walk; in a
