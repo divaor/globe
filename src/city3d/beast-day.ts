@@ -10,6 +10,7 @@
 // back up in the afternoon, so none meets another head on. The five animals in the bakery of the Chaste Lovers probably
 // carried its goods (Genovese and Cocca, 2000): hence bread by donkey at dawn. Beasts worked the mills blindfolded, in a
 // ring barely wide enough, a man pushing with them. When each one goes where is made up within that.
+import { round, type Block } from './detour';
 import { Streets, type On, type Spot } from './streets';
 import type { Shop } from './day';
 
@@ -330,7 +331,7 @@ export interface DogStay { on: On; p: Spot; yaw: number; do: DogDo; from: number
 export interface Dog { id: number; kind: 'hound' | 'mastiff'; speed: number; aside: number; cross: number; stays: DogStay[]; /** a house's own, on its chain: where that is fixed (x, z) */ chain?: Spot }
 
 /** The line a dog trots from one of its places to the next, along the pavements. */
-export const dogWay = (net: Streets, d: Pick<Dog, 'aside' | 'cross'>, a: { on: On; p: Spot }, b: { on: On; p: Spot }): Spot[] => [a.p, ...net.walk(a.on, b.on, d.aside, d.cross), b.p];
+export const dogWay = (net: Streets, d: Pick<Dog, 'aside' | 'cross'>, a: { on: On; p: Spot }, b: { on: On; p: Spot }, basins: readonly Block[] = []): Spot[] => round([a.p, ...net.walk(a.on, b.on, d.aside, d.cross), b.p], basins);
 const far = (p: Spot[]) => p.reduce((s, q, i) => (i ? s + dist(p[i - 1], q) : 0), 0);
 
 /** Dogs of the street, each about its own few corners: up and about early and late, asleep in the shade at noon; and the

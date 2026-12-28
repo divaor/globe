@@ -17,7 +17,7 @@ async function load(file) {
   fs.writeFileSync(out, output[0].code);
   return import(`file://${out.replace(/\\/g, '/')}?${Date.now()}`);
 }
-const { Day, playerAt } = await load('src/city3d/day.ts'), { SunDay } = await load('src/city3d/sun.ts');
+const { Day, playerAt } = await load('src/city3d/day.ts'), { SunDay } = await load('src/city3d/sun.ts'), { basins } = await load('src/city3d/detour.ts');
 const json = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data/city3d/pompeii', f), 'utf8'));
 let failed = 0;
 const check = (ok, msg) => { console.log(`${ok ? 'ok  ' : 'FAIL'} ${msg}`); if (!ok) failed++; };
@@ -31,7 +31,7 @@ const sun = new SunDay(40.7499502, 14.4880982, 79, 10, 15);
 const plan = {
   streets: [...C.walks, ...sq.ways.map((line) => ({ w: 0.5, line }))], doors: [...C.doors, ...X.doors, ...domus.map((d) => d.at)],
   great: domus.filter((d) => d.size).sort((a, b) => b.size - a.size).slice(0, 24).map((d) => d.at), shops: [...C.shops, ...X.shops], baths,
-  fountains: C.places.filter((p) => p.kind === 'fountain').map((p) => p.at), gates: C.places.filter((p) => p.kind === 'gate').map((p) => p.at),
+  fountains: C.places.filter((p) => p.kind === 'fountain').map((p) => p.at), basins: basins(C.places), gates: C.places.filter((p) => p.kind === 'gate').map((p) => p.at),
   square: { from: sq.from, to: sq.to, half: sq.half, school: sq.school, clear: [] }, rise: sun.rise, set: sun.set,
 };
 const D = new Day(plan).make(), again = new Day(plan).make(), { net } = D;

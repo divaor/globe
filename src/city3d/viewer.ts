@@ -6,7 +6,7 @@
 // houses: data/city3d/<city>/<area>.json (the plan: streets, places, shops) and .bin (the meshes, gzipped).
 import * as THREE from 'three';
 import { MapControls } from 'three/examples/jsm/controls/MapControls.js';
-import { DoorOpen, Footprints, Volume2, VolumeX, X } from 'lucide';
+import { ChevronsDown, ChevronsUp, DoorOpen, Footprints, Volume2, VolumeX, X } from 'lucide';
 import { h, icon, segmented, toggle } from '../ui/dom';
 import { L, lang } from '../app/i18n';
 import { dataUrl } from '../data/store';
@@ -57,7 +57,7 @@ import type { City3DDef } from './cities';
 type Lang5 = 'en' | 'es' | 'pt' | 'fr' | 'de';
 export type T5 = Record<Lang5, string>;
 export type XY = [number, number];
-export interface Place { id: string; kind: string; name: T5; own?: string; addr?: string; q?: string; text?: T5; today?: T5; /** How we know (Phase 4). */ note?: T5; at: XY; poly?: XY[][]; /** there in one time only */ epoch?: 'then' | 'now' }
+export interface Place { id: string; kind: string; name: T5; own?: string; addr?: string; q?: string; text?: T5; today?: T5; /** How we know (Phase 4). */ note?: T5; at: XY; poly?: XY[][]; /** A water basin's stone, the street's side first (Ostia; detour.ts) */ box?: XY[]; /** there in one time only */ epoch?: 'then' | 'now' }
 /** A shop: where one stands before it, which way is in, how wide it opens; how high, how far in its boards stood, and when
  * it opens and closes (Phase 3, step 2). */
 export interface Shop { at: XY; face: number; kind: string; w: number; h?: number; in?: number; hours?: [number, number] }
@@ -205,6 +205,9 @@ const LANTERN = 0.8;
 const STREET_EYE = 0.9;
 /** And upstairs, where no lamp shines in. */
 const UNLIT_EYE = 0.7;
+/** The walker's own lamp, against a lantern in the street; and from how far off the stairs of a house are offered (m). */
+const OWN_LAMP = 0.7, NIGHT_EXPOSURE = 360;
+const BY_STAIRS = 14;
 
 /** Three's renderer draws the city (Look 1, docs/pompeii-3d-plan.md) on WebGPU where the device has it, else on
  * WebGL 2; ?r3d=gl2 in the address, or city3d.renderer = gl2 in localStorage, keeps it on WebGL 2, to check that. */
@@ -355,6 +358,7 @@ export class City3DView {
   private crops: Crops | null = null;
   /** The button that leads back to the street, shown to a walker who has none in front. */
   private outEl: HTMLButtonElement;
+  private stairsEl: HTMLButtonElement;
   private outAt = 0;
   private ray = new THREE.Raycaster();
   private last = performance.now();
@@ -419,6 +423,8 @@ export class City3DView {
     this.tourEl.addEventListener('change', () => { const id = this.tourEl.value; this.tourEl.value = ''; if (id === 'quiz') { const go = this.quiz; this.close(); go?.(); } else this.startTour(id); });
     this.outEl = h('button', { type: 'button', class: 'c3d-out', hidden: true }, icon(DoorOpen, 16), L('Back to the street', 'Volver a la calle')) as HTMLButtonElement;
     this.outEl.addEventListener('click', () => this.walkOut());
+    this.stairsEl = h('button', { type: 'button', class: 'c3d-out', hidden: true }) as HTMLButtonElement;
+    this.stairsEl.addEventListener('click', () => { const s = this.stairsHere(); if (s) { this.hideCard(); this.walkTo(...s.to, s.y); } });
     const time = h('input', { type: 'range', class: 'c3d-slider', min: String(FIRST_HOUR), max: String(LAST_HOUR), step: '0.05', value: String(this.info.hour), 'aria-label': L('Time of day', 'Hora del día') }) as HTMLInputElement;
     time.addEventListener('input', () => { this.info.hour = Number(time.value); this.toFields = 0; this.placeSun(); this.following?.land(); });
     this.timeEl = time;
@@ -430,7 +436,7 @@ export class City3DView {
       h('div', { class: 'c3d-head glass' },
         h('div', { class: 'c3d-title' }, (this.titleEl = h('strong', null, `🏛️ ${def.name()}, ${def.then()}`)), h('span', { class: 'c3d-pre' }, L('Preview', 'Avance')), h('span', { class: 'c3d-area muted small' }, def.area())),
         this.soundEl, close),
-      h('div', { class: 'c3d-bar' }, epochSeg, viewSeg, this.gotoEl, this.followEl, this.tourEl, this.outEl),
+      h('div', { class: 'c3d-bar' }, epochSeg, viewSeg, this.gotoEl, this.followEl, this.tourEl, this.stairsEl, this.outEl),
       this.cardEl,
       h('div', { class: 'c3d-foot glass' },
         // The time on its own line: its text changes length (no Roman hour after sunset), and beside the slider that
@@ -1045,7 +1051,7 @@ export class City3DView {
    * also counted by themselves, and the darker answer holds: a closed room next to a bright court was left in the dark.
    * In the streets nothing changes. */
   private adapt(dt: number) {
-    let ev = 0;
+    let ev = 0, own = 0;
     if (this.info.view === 'walk' && this.townLight && !this.glide) {
       const { pos, yaw } = this.walk, { time } = this, here: Spot = [pos.x, pos.z];
       let s = 0, n = 0, open = 0, seen = true;
@@ -1070,14 +1076,41 @@ export class City3DView {
         // (Upstairs, in a passage or a room that no lamp shines into, further still.)
         if (this.storeyAt(here, pos.y)) ev += UNLIT_EYE * Math.max(0, 1 - 4 * lamps) * this.light.night.value;
       }
+      // From dusk to dawn, under a roof with no lamp near, there is nothing for an eye to open up to: a small lamp of one's own, as
+      // bright in the picture while there is still some light in the sky as later.
+      const dusk = Math.max(this.clock - this.sun.set, this.sun.rise - this.clock) / 0.4;
+      if (n && dusk > 0 && time === 'then' && this.night && this.light && !this.following)
+        own = this.roofed() * Math.min(1, dusk) * Math.max(0, Math.min(1, -1.5 - s / n)) * Math.max(0, 1 - 2 * this.night.near(pos.x, pos.z, this.clock)) * Math.max(1, Math.min(4, NIGHT_EXPOSURE / this.light.exposure));
       if (this.dim && Math.hypot(pos.x - this.dim.at.x, pos.z - this.dim.at.z) < 4) ev += this.dim.ev;
       if (this.light) this.light.nearAir.value = 2 ** -this.evEye;
     } else if (this.light) this.light.nearAir.value = 1;
+    this.ownLamp(own, dt);
     if (Math.abs(ev - this.evEye) < 0.002) return;
     // Slowly on foot; at once for somebody just set down somewhere else.
     this.evEye += (ev - this.evEye) * (this.landed ? 1 : 1 - Math.exp(-dt / 0.45));
     this.landed = false;
     this.expose();
+  }
+
+  /** How much of a lamp the walker needs under a ceiling or a roof (looked at a few times a second): none without one; less with a
+   * wall close ahead, which would be as bright as by day. */
+  private roofed(): number {
+    const { roof, ray, walk: { pos, yaw } } = this, now = performance.now();
+    if (now - roof.at < 200 && Math.hypot(pos.x - roof.x, pos.z - roof.z) < 1) return roof.much;
+    const from = new THREE.Vector3(pos.x, pos.y + EYE, pos.z), far = (dir: THREE.Vector3, most: number) => { ray.layers.set(THEN); ray.set(from, dir); ray.far = most; return ray.intersectObjects(this.meshes, false)[0]?.distance ?? most; };
+    const over = far(new THREE.Vector3(0, 1, 0), 14) < 14, wall = over ? far(new THREE.Vector3(-Math.sin(yaw), 0, -Math.cos(yaw)), 4) : 4;
+    Object.assign(roof, { at: now, x: pos.x, z: pos.z, much: over ? 0.16 + 0.84 * Math.min(1, Math.max(0, (wall - 0.5) / 3)) ** 1.3 : 0 });
+    return roof.much;
+  }
+  private readonly roof = { at: -1e9, x: 0, z: 0, much: 0 };
+  /** The walker's own lamp (lanterns.ts), held low, a little to the right and ahead: lit up and put out little by little, and the
+   * weaker the wider the eye is open. */
+  private ownLamp(want: number, dt: number) {
+    const own = this.night?.lanterns.own, { pos, yaw } = this.walk, s = Math.sin(yaw), c = Math.cos(yaw);
+    if (!own) return;
+    own.here += (want * OWN_LAMP * 2 ** (-0.8 * Math.max(0, this.evEye - 1)) - own.here) * (this.landed ? 1 : 1 - Math.exp(-dt / 0.5));
+    if (own.here < 0.004) { own.here = 0; return; }
+    own.x = pos.x + c * 0.28 - s * 0.3; own.z = pos.z - s * 0.28 - c * 0.3; own.y = pos.y + 1.05;
   }
 
   /** The share of the sky's light on the ground at a place, from the ground's own corners (a city without a map of it). */
@@ -1179,7 +1212,7 @@ export class City3DView {
       this.camera.fov = 68;
     } else {
       c.enabled = true;
-      this.outEl.hidden = true;
+      this.outEl.hidden = this.stairsEl.hidden = true;
       // Up again over where the walk ended, as high as before and looking the same way.
       if (this.walk.fly) {
         const { pos, target, from } = this.walk.fly, at = this.walk.pos.clone().setY(target.y);
@@ -1341,6 +1374,9 @@ export class City3DView {
     if (this.storeyAt(from, w.pos.y) || this.storeyAt(to0, y0)) {
       w.goal = null;
       this.follow(this.byStairs(from, w.pos.y, to0, y0) ?? []);
+      // At the top of a flight one would stand before a wall.
+      const up = this.storeyAt(to0, y0);
+      if (w.way.length && up && Math.abs(y0 - w.pos.y) > 1) w.look = this.furthest(up.map.near(this.time, to0, 1.2) ?? to0, up.map);
       return;
     }
     [x, z] = to0;
@@ -1361,6 +1397,8 @@ export class City3DView {
   private readStoreys(buf: ArrayBuffer) {
     const maps = WalkMap.readAll(buf);
     this.storeys = (this.town!.floors ?? []).map(({ ring, floors }) => ({ ring, floors, maps: maps.splice(0, floors.length - 1) }));
+    // Their street doors look like all the others: a name over them, for who comes near.
+    for (const { floors: [f] } of this.storeys) { const [a, b] = f.stairs![0][0]; this.addLabel(L('Stairs', 'Escalera'), new THREE.Vector3((a[0] + b[0]) / 2, 2.5, -(a[1] + b[1]) / 2), 45, 'then'); }
   }
   /** Which floor above the ground a place at a height is on, if any: the house, the floor (1 the first) and its map. Someone on the
    * stairs is still on the floor below, up to the last steps. */
@@ -1583,6 +1621,18 @@ export class City3DView {
     return dir - Math.PI / 2;
   }
 
+  /** The way to look from a place upstairs: where there is the most room. */
+  private furthest(p: Spot, map: WalkMap): number | null {
+    let best = 1.5, yaw: number | null = null;
+    for (let k = 0; k < 24; k++) {
+      const a = (k / 12) * Math.PI;
+      let m = 0;
+      while (m < 14 && map.clear(this.time, p, [p[0] - Math.sin(a) * (m + 0.5), p[1] - Math.cos(a) * (m + 0.5)])) m += 0.5;
+      if (m > best) { best = m; yaw = a; }
+    }
+    return yaw;
+  }
+
   /** The streets' sound (sound.ts), off until its button is tapped. */
   readonly sound = new Sound(this, () => this.showSound());
   private showSound() {
@@ -1622,7 +1672,7 @@ export class City3DView {
     this.following = new Follow(this, soul, () => this.unfollow());
     this.cardEl.after(this.following.panel);
     this.el.classList.add('c3d-following');
-    this.outEl.hidden = true;
+    this.outEl.hidden = this.stairsEl.hidden = true;
     this.following.land();
     this.hourSet++; // (everyone is at once where this hour finds them, there)
     this.info.following = soul.life?.id ?? soul.role;
@@ -1820,6 +1870,21 @@ export class City3DView {
     let near: Spot | null = null, d = 25;
     for (const q of this.streetSpots(25)) { const e = Math.hypot(q[0] - p[0], q[1] - p[1]); if (e < d) { d = e; near = q; } }
     this.outEl.hidden = !!near && (map ? map.clear(this.time, p, near) : d < 5);
+    // The stairs, of a house that has any to climb.
+    const s = this.stairsHere();
+    this.stairsEl.hidden = !s;
+    if (s && this.stairsEl.dataset.up !== String(s.up)) {
+      this.stairsEl.dataset.up = String(s.up);
+      this.stairsEl.replaceChildren(icon(s.up ? ChevronsUp : ChevronsDown, 16), s.up ? L('Up the stairs', 'Subir la escalera') : L('Down the stairs', 'Bajar la escalera'));
+    }
+  }
+  /** Where the stairs lead from here, in one of the houses with floors to climb to, or before it: a floor up; from the top one, down. */
+  private stairsHere(): { to: Spot; y: number; up: boolean } | null {
+    const { x, y, z } = this.walk.pos, on = this.storeyAt([x, z], y), head = (h: City3DView['storeys'][number], k: number, up: boolean) => { const [a, b] = h.floors[k - 1].up![1]; return { to: [a, -b] as Spot, y: h.floors[k].h, up }; };
+    if (on) return on.house.floors[on.k].up ? head(on.house, on.k + 1, true) : on.k > 1 ? head(on.house, on.k - 1, false) : null;
+    if (this.time !== 'then' || y > 2) return null;
+    const off = (r: XY[]) => (inRing([x, -z], r) ? 0 : Math.min(...r.slice(1).map((b, i) => segDist([x, -z], r[i], b).d))), near = this.storeys.map((h) => ({ h, d: off(h.ring) })).sort((a, b) => a.d - b.d)[0];
+    return near && near.d < BY_STAIRS ? head(near.h, 1, true) : null;
   }
 
   /** The four of lives.ts in their list, once their day is made. */

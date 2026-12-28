@@ -11290,6 +11290,19 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     v.walkOut();
     await still();
     out.down = v.walk.pos.y;
+    // The same way by the button, from the yard, where no stairs are in sight; and after dark one's own lamp in the passage behind it.
+    v.standAt(spot('diana'));
+    await new Promise((r) => setTimeout(r, 800));
+    out.stairs = v.stairsEl.hidden ? 'hidden' : v.stairsEl.textContent;
+    v.stairsEl.click();
+    await still();
+    out.first = v.walk.pos.y;
+    v.stand([37, -100.3], 2.1);
+    out.dayLamp = v.night.lanterns.own.here;
+    v.setClock(20.25);
+    for (let k = 0; k < 20 && v.night.lanterns.own.here < 0.3; k++) await new Promise((r) => setTimeout(r, 250));
+    out.ownLamp = v.night.lanterns.own.here;
+    v.setClock(9.5);
     for (let k = 0; k < 240 && !(i.people && v.animals); k++) await new Promise((r) => setTimeout(r, 250));
     out.people = i.people; out.trips = v.animals?.road.trips.length ?? 0; out.moored = [v.town.ships.length, v.town.lamps.length]; out.sound = !v.soundEl.hidden;
     const porter = v.folk.then?.people.find((p) => p.part === 'docker');
@@ -11324,6 +11337,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(o.off < 0.6 && o.end < 1 && /^Counter room Part of: Bar on the Via di Diana/.test(o.room) && /Street About AD 200/.test(o.kerb), `on foot: before the counter (${o.off.toFixed(2)} m off), and a way there from the forum (${o.end.toFixed(2)} m off); "${o.room.slice(0, 50)}…", "${o.kerb.slice(0, 40)}…"`);
   check(/^12\.\d The grandfather Once enslaved, now free (Looking out of the window|Resting|On the way) About AD 200: .* What we know: /.test(o.elder), `somebody lives up there ("${o.elder.slice(0, 80)}…")`);
   check(Math.abs(o.up[0] - 12.2) < 0.1 && o.up[1] < 0.6 && /^Room under the roof Part of: House of Diana/.test(o.up[2]) && Math.abs(o.down) < 0.5, `up the stairs of the House of Diana to ${o.up[0].toFixed(1)} m ("${o.up[2].slice(0, 50)}…"), and down to the street (${o.down.toFixed(1)} m)`);
+  check(/Up the stairs/.test(o.stairs) && Math.abs(o.first - 5.2) < 0.1 && !o.dayLamp && o.ownLamp >= 0.3, `the button "${o.stairs}" leads from the yard to the first floor (${o.first.toFixed(1)} m); a lamp of one's own in its dark passages only after dark (${o.dayLamp}, ${o.ownLamp.toFixed(2)})`);
   check(o.people > 150 && o.trips > 300 && o.moored[0] > 20 && o.moored[1] > 400 && o.sound && /Isis|river boat being loaded/.test(o.porter), `its life: ${o.people} people drawn, ${o.trips} trips by cart and pack animal, ${o.moored.join(' ships and ')} lamps; "${o.porter.slice(0, 60)}…"`);
   check(o.noon === 0 && o.lit >= 2 && o.shade > 100, `after dark ${o.lit} lanterns light the fireman's way, ${o.shade} triangles of wall round the first, and by day ${o.noon}`);
   check(/Felix/.test(o.follow) && /Cornelia Chreste/.test(o.follow) && /Saturninus/.test(o.follow) && /Vitalis/.test(o.follow) && /^Cornelia Chreste/.test(o.life) && /A goose for Saturninus/.test(o.life) && /A day in Rome’s port/.test(o.tours) && /A quiz about it/.test(o.tours) && /^quay: The quay on the Tiber/.test(o.tour),

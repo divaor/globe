@@ -129,13 +129,14 @@ export function drawBasins(M, { crossings, walk, taken }) {
     for (const [x, y, a, b] of [[0, -d / 2 + 0.08, w, 0.16], [0, d / 2 - 0.08, w, 0.16], [-w / 2 + 0.08, 0, 0.16, d - 0.32], [w / 2 - 0.08, 0, 0.16, d - 0.32]]) box(M, 'marble', T, P(x, y), 0, a, b, 0.86, ang, e, 'all');
     quad(M, 'water', T, [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([x, y]) => [...P((x * (w - 0.3)) / 2, (y * (d - 0.3)) / 2), 0.7]), [0, 0, 1], [[0, 0], [1, 0], [1, 1], [0, 1]], [s, 2, sure, 0]);
     box(M, 'marble', T, P(0, d / 2 + 0.02), 0, 0.42, 0.3, 1.45, ang, e, 'top');
-    made.push(c);
+    // (With its box on the ground, for those who walk round it: the street's side first, the spout behind.)
+    made.push({ at: c, box: [P(-w / 2, -d / 2), P(w / 2, -d / 2), P(w / 2, d / 2 + 0.17), P(-w / 2, d / 2 + 0.17)] });
   };
   for (const x of crossings) {
     const { at: p, d, c, side } = x, n = [d[1], -d[0]];
     for (const [s, t] of [[1, 1], [-1, 1], [1, -1], [-1, -1]]) {
       const q = [p[0] + d[0] * s * (x.gap + 1.6) + n[0] * t * (c - 0.62), p[1] + d[1] * s * (x.gap + 1.6) + n[1] * t * (c - 0.62)], ang = Math.atan2(d[1], d[0]), ok = [[-1.2, -0.45], [1.2, -0.45], [1.2, 0.45], [-1.2, 0.45]].every(([a, b]) => inMP([q[0] + d[0] * a + n[0] * b, q[1] + d[1] * a + n[1] * b], walk));
-      if (!ok || side < 1 || made.some((m) => Math.hypot(m[0] - q[0], m[1] - q[1]) < 95) || taken.some((r) => inRing(q, r))) continue;
+      if (!ok || side < 1 || made.some(({ at: m }) => Math.hypot(m[0] - q[0], m[1] - q[1]) < 95) || taken.some((r) => inRing(q, r))) continue;
       basin(q, t > 0 ? ang + Math.PI : ang, 1.9, 0.92, GUESS);
       break;
     }
