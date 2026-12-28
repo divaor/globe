@@ -9,9 +9,14 @@ Germanic languages and everything they replaced, met or lived beside.
 | `langs.json` | the languages: branch, colour, dates, the names of their stages (Old English, Middle English…), and dialects |
 | `zones/<set>.json` | the zones of the map and the history of each: home, court, written, who |
 | `words/*.json` | twelve everyday words and a line of real text in each language and stage |
+| `moments.json` | the moments to visit: a year, a place and what was happening |
 
 `node scripts/data/tongues/build-tongues.mjs` checks all of it and writes `public/data/tongues/`. `--check` only checks.
-`--set <name>` checks one zone file (with `--out DIR` it also builds that set alone, shapes too, into DIR). `--at <year> [--set <name>]` prints every zone at a date. `--shapes` makes the shapes again.
+`--set <name>` (or several, with commas) checks one zone file (with `--out DIR` it also builds that set alone, shapes too, into DIR). `--at <year> [--set <name>]` prints every zone at a date. `--shapes` makes the shapes again: needed
+after any change to a zone's provinces or to a cut (`--keep 30%` says how much detail stays). They are cut from Natural Earth's own
+provinces, `.cache/ne/ne_10m_admin_1_states_provinces.geojson` (`node scripts/data/build-base.mjs --download` fetches it); a province
+it doesn't have keeps the app's coarser shape. What is published: `index.json` (languages, zones, timelines), `zones.json` (shapes),
+`who-<set>.json` (the notes, read when a place is tapped), `words.json`, `moments.json` and `names.json` (for the search).
 
 ## The zones
 
