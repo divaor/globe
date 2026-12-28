@@ -29,7 +29,7 @@ export interface Family { groups: { id: string; branch: string; name: T5; langs:
 /** The life of one language, for "Follow a language" (scripts/data/tongues/pages/). */
 export interface LangPage {
   intro: T2; before: T2; began: T2; court: T2; today: T2;
-  changes: { a: string; b: string; x: T2 }[];
+  changes: { a: string; an?: T2; b: string; bn?: T2; x: T2 }[];
   steps: { y: number; at: [number, number]; zoom?: number; view?: View; icon: string; t: T2; x: T2 }[];
   works: { y: number; t: T2; by?: T2; x: T2; line?: { text: string; means: T2 } }[];
   dialects: { n: T2; x: T2 }[]; sources: string[];

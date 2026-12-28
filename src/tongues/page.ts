@@ -20,6 +20,8 @@ export interface Article {
   step: () => number;
 }
 
+/** A word as it is written, and what it means or where it comes from. */
+const form = (w: string, note?: T2) => h('span', null, h('span', { lang: 'und' }, w), note ? h('span', { class: 'muted small' }, ` (${tx(note)})`) : null);
 export function article(p: LangPage, host: PageHost): Article {
   const para = (t: T2) => h('p', null, tx(t));
   // ---- The journey ----
@@ -55,7 +57,7 @@ export function article(p: LangPage, host: PageHost): Article {
     sec('before', L('What people spoke before', 'Qué se hablaba antes'), para(p.before));
     sec('began', L('How it began', 'Cómo empezó'), para(p.began));
     sec('court', L('Kings, courts and books', 'Reyes, cortes y libros'), para(p.court));
-    if (p.changes.length) sec('changes', L('How its sounds changed', 'Cómo cambiaron sus sonidos'), h('div', { class: 'tng-changes' }, ...p.changes.map((c) => h('div', null, h('b', { lang: 'und' }, c.a, h('span', { class: 'muted' }, ' → '), c.b), h('p', { class: 'small' }, tx(c.x))))));
+    if (p.changes.length) sec('changes', L('How its sounds changed', 'Cómo cambiaron sus sonidos'), h('div', { class: 'tng-changes' }, ...p.changes.map((c) => h('div', null, h('b', null, form(c.a, c.an), h('span', { class: 'muted' }, ' → '), form(c.b, c.bn)), h('p', { class: 'small' }, tx(c.x))))));
     sec('words', L('Its words', 'Sus palabras'), ...words);
     if (p.works.length) sec('works', L('The writings that made it', 'Los escritos que la formaron'), ...p.works.map((w) => {
       const y = h('button', { type: 'button', class: 'rel-span-y tng-work-y', 'data-work': String(w.y), 'aria-label': L('The map in {0}', 'El mapa en {0}', dateText(w.y)) }, dateText(w.y));

@@ -199,7 +199,7 @@ for (const [id, p] of pages) {
   if (!l) { err(`${w}: no such language`); continue; }
   for (const [k, en, es] of [['intro', 260, 310], ['before', 450, 540], ['began', 550, 660], ['court', 450, 540], ['today', 330, 400]]) text2(`${w} ${k}`, p[k], en, es);
   const range = (k, a, b) => { const n = p[k]?.length ?? 0; if (n < a || n > b) err(`${w}: ${n} ${k}, ${a} to ${b}`); return p[k] ?? []; };
-  range('changes', l.to != null && l.to < 700 ? 0 : 2, 6).forEach((c, i) => { if (!c.a || !c.b || c.a.length > 40 || c.b.length > 40) err(`${w} change ${i}: a, b`); text2(`${w} change ${i}`, c.x, 160, 190); });
+  range('changes', l.to != null && l.to < 700 ? 0 : 2, 6).forEach((c, i) => { if (!c.a || !c.b || c.a.length > 40 || c.b.length > 40) err(`${w} change ${i}: a, b`); if (/[()]/.test(c.a + c.b)) err(`${w} change ${i}: a note in brackets goes in an or bn, in both languages`); for (const k of ['an', 'bn']) if (c[k]) text2(`${w} change ${i} ${k}`, c[k], 30, 30); text2(`${w} change ${i}`, c.x, 160, 190); });
   let prev = -Infinity;
   range('steps', 4, 14).forEach((s) => {
     const v = `${w} step ${s.y}`;
