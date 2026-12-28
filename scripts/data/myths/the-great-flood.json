@@ -1,0 +1,1028 @@
+{
+  "id": "the-great-flood",
+  "name": { "en": "The great flood", "es": "El gran diluvio" },
+  "icon": "🌊",
+  "era": "ancient",
+  "region": { "en": "The whole world", "es": "Todo el mundo" },
+  "start": "-1800",
+  "end": "2026",
+  "summary": { "en": "A god whispers to a wall, a fish asks for a rope, a llama will not eat: how peoples who mostly never met came to tell of a drowned world, which tales travelled, which grew at home, and what the mud and the rocks say.", "es": "Un dios le susurra a una pared, un pez pide una cuerda, una llama no quiere comer: cómo pueblos que en su mayoría nunca se vieron llegaron a contar de un mundo ahogado, qué relatos viajaron, cuáles nacieron en casa y qué dicen el barro y las rocas." },
+  "camera": { "lon": 45, "lat": 28, "zoom": 1.2 },
+  "sides": [
+    {
+      "id": "known",
+      "name": { "en": "How the tale travelled (known)", "es": "Cómo viajó el relato (se sabe)" },
+      "color": "#1f6f9e"
+    },
+    {
+      "id": "argued",
+      "name": { "en": "How it may have travelled (argued)", "es": "Cómo pudo viajar (se discute)" },
+      "color": "#c77d0a"
+    }
+  ],
+  "steps": [
+    {
+      "date": "-1750",
+      "title": { "en": "A god talks to a wall", "es": "Un dios le habla a una pared" },
+      "text": { "en": "The oldest flood stories we can read are pressed in clay in southern Iraq. The gods agree to drown noisy humankind; one of them warns a man by whispering to the reed wall of his house.", "es": "Los relatos de diluvio más antiguos que podemos leer están en arcilla, en el sur de Irak. Los dioses acuerdan ahogar a la ruidosa humanidad; uno avisa a un hombre susurrándole a la pared de juncos de su casa." },
+      "details": { "en": "This story follows one idea, water that drowns the world and a few who come through, among peoples who mostly never met. For many readers the Flood is holy scripture; for historians it is also a tale with a date on every copy. We keep the two side by side. The oldest copies known come from a flat land between two rivers that break their banks without warning. There the flood was a hinge of time: kings had reigned before it or after it. Enlil sent it because people had become too many and too loud, and Enki, or Ea, bound by an oath of silence, told the secret to a wall. A man was listening on the other side. His name changes from poem to poem: Ziusudra, Atrahasis, Uta-napishti. The boat and the animals are already there; the birds sent out to look for land we meet only in later copies.", "es": "Esta historia sigue una idea, el agua que ahoga el mundo y unos pocos que se salvan, entre pueblos que en su mayoría nunca se conocieron. Para muchos lectores el Diluvio es escritura sagrada; para los historiadores es además un relato con fecha en cada copia. Aquí van las dos cosas, una al lado de la otra. Las copias más antiguas que se conocen vienen de una tierra plana entre dos ríos que se desbordan sin avisar. Allí el diluvio partía el tiempo en dos: los reyes habían reinado antes o después. Enlil lo envió porque la gente era demasiada y hacía demasiado ruido, y Enki, o Ea, atado por un juramento de silencio, le contó el secreto a una pared. Del otro lado escuchaba un hombre. Su nombre cambia de poema en poema: Ziusudra, Atrahasis, Uta-napishti. El barco y los animales ya están; las aves que buscan tierra aparecen solo en copias posteriores." },
+      "camera": { "lon": 45, "lat": 32.2, "zoom": 9 },
+      "places": [
+        {
+          "id": "sumerian-king-list",
+          "name": { "en": "The list with a flood in it", "es": "La lista con un diluvio adentro" },
+          "icon": "👑",
+          "date": "-1800",
+          "at": [45.8536, 31.2858],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Probably Larsa, Iraq (now in Oxford)", "es": "Probablemente Larsa, Irak (hoy en Oxford)" },
+          "country": "IRQ",
+          "text": { "en": "A clay prism lists the kings of Sumer. The first eight rule for 241,200 years in five cities. Then comes one short line, 'The Flood swept over', and the kings start again with shorter lives.", "es": "Un prisma de arcilla lista a los reyes de Sumer. Los ocho primeros gobiernan 241 200 años en cinco ciudades. Luego viene una línea breve, «el Diluvio pasó por encima», y los reyes vuelven a empezar con vidas más cortas." },
+          "details": { "en": "The prism, 20 cm tall and written about 1800 BC, is in the Ashmolean Museum. It is the most complete of some two dozen copies. Its purpose was politics: only one city at a time could hold the kingship that had come down from heaven. The oldest copy known, a few centuries older, starts straight away with the city of Kish and has no flood at all. So the kings before the flood, and the flood itself, seem to have been put in front of the list later, when scribes joined two traditions into one.", "es": "El prisma, de 20 cm de alto y escrito hacia 1800 a. C., está en el Museo Ashmolean. Es la más completa de unas dos docenas de copias. Su propósito era político: solo una ciudad a la vez podía tener la realeza bajada del cielo. La copia más antigua que se conoce, unos siglos anterior, empieza directamente con la ciudad de Kish y no trae ningún diluvio. Así que los reyes de antes del diluvio, y el diluvio mismo, parecen haberse puesto después al comienzo de la lista, cuando los escribas unieron dos tradiciones en una." },
+          "wiki": { "en": "Sumerian King List", "es": "Lista Real Sumeria" }
+        },
+        {
+          "id": "atrahasis-tablets",
+          "name": { "en": "The noise of humankind", "es": "El ruido de la humanidad" },
+          "icon": "📜",
+          "date": "-1635",
+          "at": [44.2522, 33.0592],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Probably Sippar, Iraq", "es": "Probablemente Sippar, Irak" },
+          "country": "IRQ",
+          "text": { "en": "In the poem of Atrahasis people are made of clay to do the gods' digging, then keep the god Enlil awake. He tries plague and drought before the flood. A young scribe copied it on three tablets about 1635 BC.", "es": "En el poema de Atrahasis la gente se hace de arcilla para cavar en lugar de los dioses, y luego no deja dormir al dios Enlil. Él prueba con peste y sequía antes del diluvio. Un joven escriba lo copió hacia 1635 a. C." },
+          "details": { "en": "The scribe, Ipiq-Aya, signed his work, dated it by a year of King Ammi-saduqa of Babylon and counted the lines: 1,245. The pieces are now in several museums, most of them in London. The gods soon regret what they have done. The mother goddess weeps over people floating like dragonflies on the river, and with nobody left to bake and brew for them the gods go hungry. In the end they find another way to keep the numbers down: some women will be barren, some babies will die, some priestesses will never give birth. A poem about a flood was also an answer to a parent's hardest question.", "es": "El escriba, Ipiq-Aya, firmó su trabajo, lo fechó por un año del rey Ammi-saduqa de Babilonia y contó las líneas: 1245. Los pedazos están hoy en varios museos, la mayoría en Londres. Los dioses pronto se arrepienten. La diosa madre llora por la gente que flota como libélulas en el río y, sin nadie que les haga pan y cerveza, los dioses pasan hambre. Al final hallan otro modo de limitar el número: habrá mujeres estériles, bebés que mueren, sacerdotisas que nunca darán a luz. Un poema sobre un diluvio era también una respuesta a la pregunta más dura de unos padres." },
+          "wiki": { "en": "Atra-Hasis", "es": "Atrahasis" }
+        },
+        {
+          "id": "ark-tablet",
+          "name": { "en": "The round ark", "es": "El arca redonda" },
+          "icon": "🛟",
+          "date": "-1750",
+          "at": [44.4209, 32.5363],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Babylonia, Iraq (exact place unknown)", "es": "Babilonia, Irak (lugar exacto desconocido)" },
+          "country": "IRQ",
+          "text": { "en": "A tablet the size of a mobile phone tells the hero to build a giant coracle: a round boat of coiled rope, sealed with bitumen, almost 70 metres across. Irving Finkel published it in 2014.", "es": "Una tablilla del tamaño de un celular ordena al héroe construir una quffa gigante: una barca redonda de cuerda enrollada, sellada con betún, de casi 70 metros de ancho. Irving Finkel la publicó en 2014." },
+          "details": { "en": "Its sixty lines give floor area, ribs, cabins and vats of pitch like a builder's order, and say that the wild animals went in two by two, the oldest text known to do so. A British airman had brought it home from the Middle East after the war; in 1985 his son showed it to Finkel, a curator at the British Museum. Round boats like it, called quffa, carried people, melons and donkeys on the Tigris until the 20th century. Did anyone build the giant? Nobody thinks so: a scribe seems to have worked out, with real boatmen's figures, what the biggest coracle in the world would need.", "es": "Sus sesenta líneas dan superficie, costillas, cabinas y tinas de brea como un pedido de obra, y dicen que los animales salvajes entraron de dos en dos, en el texto más antiguo conocido que lo cuenta. Un aviador británico la había traído de Medio Oriente después de la guerra; en 1985 su hijo se la mostró a Finkel, curador del Museo Británico. Barcas redondas así, llamadas quffa, llevaron gente, melones y burros por el Tigris hasta el siglo XX. ¿Alguien construyó la gigante? Nadie lo cree: parece que un escriba calculó, con cifras de barqueros de verdad, lo que pediría la quffa más grande del mundo." },
+          "wiki": { "en": "Irving Finkel", "es": "Irving Finkel" }
+        },
+        {
+          "id": "eridu-genesis",
+          "name": { "en": "Ziusudra opens a window", "es": "Ziusudra abre una ventana" },
+          "icon": "☀️",
+          "date": "-1600",
+          "at": [45.2306, 32.1269],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Nippur, Iraq (now in Philadelphia)", "es": "Nippur, Irak (hoy en Filadelfia)" },
+          "country": "IRQ",
+          "text": { "en": "Only the bottom third of this Sumerian tablet survives. For seven days and nights the storm rocks the huge boat. Then King Ziusudra opens a hole, and the sun god comes in with his rays.", "es": "De esta tablilla sumeria solo queda el tercio de abajo. Durante siete días y siete noches la tormenta sacude el enorme barco. Entonces el rey Ziusudra abre un hueco, y el dios del sol entra con sus rayos." },
+          "details": { "en": "Diggers from Philadelphia found it at Nippur, the holy city of the god Enlil, and Arno Poebel published it in 1914. It is often called the Eridu Genesis, because it first tells how the gods made people and animals and founded the first five cities, Eridu before all. After the flood the king bows to the great gods and is given breath eternal, in Dilmun, the land where the sun rises. The tablet was written about 1600 BC, no earlier than the Babylonian poems. That Sumerians told the story first is likely, but it cannot be shown from this piece.", "es": "Excavadores de Filadelfia la hallaron en Nippur, la ciudad santa del dios Enlil, y Arno Poebel la publicó en 1914. Suele llamarse Génesis de Eridu, porque cuenta primero cómo los dioses hicieron a la gente y los animales y fundaron las cinco primeras ciudades, Eridu antes que todas. Tras el diluvio el rey se inclina ante los grandes dioses y recibe aliento eterno, en Dilmun, la tierra donde sale el sol. La tablilla se escribió hacia 1600 a. C., no antes que los poemas babilónicos. Que los sumerios lo contaran primero es probable, pero este pedazo no lo demuestra." },
+          "wiki": { "en": "Eridu Genesis", "es": "Génesis de Eridu" }
+        }
+      ]
+    },
+    {
+      "date": "-1200",
+      "title": { "en": "The tale goes to school", "es": "El relato va a la escuela" },
+      "text": { "en": "From Anatolia to Palestine, boys who learned to write copied Babylonian poems. That is one road we can prove: flood tablets and Gilgamesh tablets turn up a thousand kilometres from Babylon.", "es": "De Anatolia a Palestina, los muchachos que aprendían a escribir copiaban poemas babilónicos. Es un camino que sí se puede probar: hay tablillas del diluvio y de Gilgamesh a mil kilómetros de Babilonia." },
+      "details": { "en": "In the Late Bronze Age, from about 1500 to 1200 BC, kings of Egypt, the Hittites and Syria wrote to each other in Babylonian, on clay. Their clerks had to learn it, and they learned with word lists, proverbs and famous poems. So the flood travelled in school bags. Pieces of Atrahasis have been dug up at Ugarit on the Syrian coast and at Hattusa, the Hittite capital, and part of the Gilgamesh epic at Megiddo. Meanwhile the story moved house. About 1100 BC, tradition says, a scholar called Sin-leqi-unninni put Gilgamesh into its classic form in eleven tablets, and the eleventh now held the flood. There it means something new. The survivor tells it to a king who wants to live for ever, and the point is: this happened once, and it will not happen for you.", "es": "A fines de la Edad del Bronce, entre 1500 y 1200 a. C., los reyes de Egipto, los hititas y Siria se escribían en babilonio, sobre arcilla. Sus secretarios tenían que aprenderlo, y lo hacían con listas de palabras, proverbios y poemas famosos. Así el diluvio viajó en la mochila. Se han desenterrado pedazos del Atrahasis en Ugarit, en la costa siria, y en Hattusa, la capital hitita, y parte de la epopeya de Gilgamesh en Meguido. Mientras tanto, el relato cambió de casa. Hacia 1100 a. C., dice la tradición, un sabio llamado Sin-leqi-unninni dio al Gilgamesh su forma clásica en once tablillas, y la undécima contenía ahora el diluvio. Allí significa otra cosa. El sobreviviente se lo cuenta a un rey que quiere vivir para siempre, y la lección es: esto pasó una vez, y para ti no pasará." },
+      "camera": { "lon": 39.6, "lat": 35.6, "zoom": 5.2 },
+      "moves": [
+        {
+          "side": "known",
+          "path": [[44.42, 32.54], [41.9, 34.4], [38.6, 35.9], [35.9, 35.62]],
+          "label": { "en": "schoolbooks to the west", "es": "libros de escuela al oeste" }
+        },
+        {
+          "side": "known",
+          "path": [[38.6, 35.9], [36.6, 33.8], [35.25, 32.65]]
+        },
+        {
+          "side": "known",
+          "path": [[38.6, 35.9], [36.6, 37.9], [34.65, 39.95]]
+        },
+        {
+          "side": "known",
+          "path": [[44.42, 32.54], [43.9, 34.4], [43.2, 36.25]]
+        }
+      ],
+      "places": [
+        {
+          "id": "ugarit-flood-tablet",
+          "name": { "en": "'I am Atrahasis'", "es": "«Yo soy Atrahasis»" },
+          "icon": "📜",
+          "date": "-1300",
+          "at": [35.7847, 35.6019],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Ugarit (Ras Shamra), Syria", "es": "Ugarit (Ras Shamra), Siria" },
+          "country": "SYR",
+          "text": { "en": "In this port with its own alphabet, a scribe's house held a Babylonian flood poem told by the hero himself: 'I am Atrahasis, I lived in the temple of Ea my lord.'", "es": "En este puerto con alfabeto propio, la casa de un escriba guardaba un poema babilónico del diluvio contado por el héroe mismo: «Yo soy Atrahasis, vivía en el templo de Ea, mi señor»." },
+          "details": { "en": "Ugarit traded with Egypt, Cyprus and the Greek world, and its people wrote in half a dozen languages. Its own poems tell of a storm god, Baal, who fights the Sea, not of a flood that ends the world; the flood came in from the east with the schoolbooks. When raiders and famine ended the city about 1185 BC, the tablets were baked or buried where they lay. A place like this is where a tale can change language: sailors, merchants and scribes who spoke Greek, Hebrew's cousins and Babylonian met on its quays.", "es": "Ugarit comerciaba con Egipto, Chipre y el mundo griego, y su gente escribía en media docena de lenguas. Sus propios poemas hablan de un dios de la tormenta, Baal, que lucha contra el Mar, no de un diluvio que acaba con el mundo; el diluvio llegó del este con los libros de escuela. Cuando los asaltos y el hambre acabaron con la ciudad, hacia 1185 a. C., las tablillas quedaron cocidas o enterradas donde estaban. En un lugar así un relato puede cambiar de lengua: en sus muelles se cruzaban marinos, mercaderes y escribas que hablaban griego, babilonio y lenguas primas del hebreo." },
+          "wiki": { "en": "Ugarit", "es": "Ugarit" }
+        },
+        {
+          "id": "megiddo-gilgamesh",
+          "name": { "en": "Gilgamesh in Canaan", "es": "Gilgamesh en Canaán" },
+          "icon": "🏺",
+          "date": "-1350",
+          "at": [35.1848, 32.5853],
+          "cat": "find",
+          "type": "work",
+          "place": { "en": "Megiddo, Israel", "es": "Meguido, Israel" },
+          "country": "ISR",
+          "text": { "en": "A lump of clay, found by chance on a dig's spoil heap in the 1950s, holds lines of the Gilgamesh epic. So the poem was read in Canaan centuries before the Bible was written there.", "es": "Un trozo de arcilla, hallado por azar en los años cincuenta entre la tierra ya excavada, lleva versos de la epopeya de Gilgamesh. O sea que el poema se leía en Canaán siglos antes de que allí se escribiera la Biblia." },
+          "details": { "en": "The lines tell of Enkidu's dreams of death, not of the flood, and at that date the flood may not yet have been part of the epic. But the find matters. Tests of the clay suggest that the tablet was written in Canaan itself, probably near Gezer, not sent from Babylon. It is in the Israel Museum in Jerusalem. It shows that nobody needed to wait for the exile in Babylon, almost eight centuries later, to hear a Babylonian tale in this land. Which road the flood took into Genesis, the early one or the late one, or both, is still argued over.", "es": "Los versos hablan de los sueños de muerte de Enkidu, no del diluvio, y en esa fecha el diluvio quizá todavía no era parte de la epopeya. Pero el hallazgo importa. Los análisis de la arcilla indican que la tablilla se escribió en el propio Canaán, probablemente cerca de Guézer, y no fue enviada desde Babilonia. Está en el Museo de Israel, en Jerusalén. Muestra que nadie tuvo que esperar el exilio en Babilonia, casi ocho siglos después, para oír en esta tierra un relato babilónico. Por qué camino entró el diluvio en el Génesis, el temprano, el tardío o ambos, se sigue discutiendo." },
+          "wiki": { "en": "Tel Megiddo", "es": "Megido" },
+          "whs": 1108
+        },
+        {
+          "id": "flood-tablet-nineveh",
+          "name": { "en": "Tablet eleven", "es": "La tablilla once" },
+          "icon": "🕊️",
+          "date": "-650",
+          "at": [43.1528, 36.3594],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Nineveh, Mosul, Iraq (now in London)", "es": "Nínive, Mosul, Irak (hoy en Londres)" },
+          "country": "IRQ",
+          "text": { "en": "The best-known flood tablet was copied for the library of King Ashurbanipal. A dove, a swallow and a raven fly out from the boat, stuck on a mountain; only the raven does not come back.", "es": "La tablilla del diluvio más conocida se copió para la biblioteca del rey Asurbanipal. Una paloma, una golondrina y un cuervo salen del barco, varado en un monte; solo el cuervo no vuelve." },
+          "details": { "en": "The king of Assyria boasted that he could read the old scripts, 'from before the flood', and sent men to collect tablets from every temple. When enemies burned Nineveh in 612 BC, the fire baked the clay and saved the library that parchment would not have survived. The broken tablet, 15 cm high, is in the British Museum. Its boat is no coracle but a cube, sixty metres each way, with six decks. The mountain, Nimush, is usually taken to be a sharp peak in Iraqi Kurdistan, where the plain ends.", "es": "El rey de Asiria presumía de leer las escrituras antiguas, «de antes del diluvio», y mandó hombres a juntar tablillas de todos los templos. Cuando sus enemigos quemaron Nínive en 612 a. C., el fuego coció la arcilla y salvó una biblioteca que en pergamino se habría perdido. La tablilla rota, de 15 cm de alto, está en el Museo Británico. Su barco no es redondo sino un cubo, de sesenta metros por lado, con seis cubiertas. El monte, Nimush, suele identificarse con un pico afilado del Kurdistán iraquí, donde termina la llanura." },
+          "wiki": { "en": "Gilgamesh flood myth", "es": "Mito del diluvio de Gilgamesh" }
+        }
+      ]
+    },
+    {
+      "date": "-850",
+      "title": { "en": "The man who dug instead", "es": "El hombre que prefirió cavar" },
+      "text": { "en": "In China's great flood nobody builds an ark. Yu cuts channels for thirteen years until the water runs to the sea, and is made king. It is a story about work, and about who has the right to rule.", "es": "En el gran diluvio de China nadie construye un arca. Yu abre canales durante trece años hasta que el agua corre al mar, y lo hacen rey. Es un relato sobre el trabajo y sobre quién tiene derecho a gobernar." },
+      "details": { "en": "Same water, other question. The Mesopotamian story asks who will be saved; the Chinese one asks who will clean up. In the oldest tellings no god sends this flood as a punishment, and humankind is not wiped out: the land is simply unusable. Yu's father, Gun, tries to block the water with dykes and fails. Yu listens to the shape of the land and lets the rivers go where they want to go. The oldest record so far is cast inside a bronze vessel of about the 9th century BC. The rulers of Zhou, who had themselves taken power, told the tale to say that Heaven gives the land to whoever makes it fit to live in. When the water behaved, the king was a good king; when the Yellow River broke its banks, people could wonder. Nothing links this story to Babylon's, and few scholars look for a link.", "es": "La misma agua, otra pregunta. El relato de Mesopotamia pregunta quién se salvará; el chino, quién va a limpiar. En las versiones más antiguas ningún dios manda este diluvio como castigo, y la humanidad no desaparece: simplemente no se puede usar la tierra. Gun, el padre de Yu, intenta atajar el agua con diques y fracasa. Yu escucha la forma del terreno y deja que los ríos vayan adonde quieren ir. El registro más antiguo hasta ahora está fundido dentro de una vasija de bronce de hacia el siglo IX a. C. Los soberanos Zhou, que también habían tomado el poder, contaban esto para decir que el Cielo da la tierra a quien la hace habitable. Si el agua se portaba bien, el rey era bueno; si el río Amarillo rompía sus orillas, la gente podía dudar. Nada une este relato con el de Babilonia, y pocos expertos buscan un lazo." },
+      "camera": { "lon": 112.5, "lat": 33, "zoom": 4.6 },
+      "places": [
+        {
+          "id": "bin-gong-xu",
+          "name": { "en": "Yu's name in bronze", "es": "El nombre de Yu en bronce" },
+          "icon": "🏺",
+          "date": "-850",
+          "at": [116.4343, 39.9331],
+          "cat": "art",
+          "type": "work",
+          "place": { "en": "Poly Art Museum, Beijing, China", "es": "Museo de Arte Poly, Pekín, China" },
+          "country": "CHN",
+          "text": { "en": "Inside a bronze food vessel, 98 characters begin with Heaven ordering Yu to lay out the land, cut through the hills and drain the rivers. No older mention of Yu is known.", "es": "Dentro de una vasija de bronce para comida, 98 caracteres empiezan con el Cielo que ordena a Yu disponer las tierras, cortar los cerros y encauzar los ríos. No se conoce una mención más antigua de Yu." },
+          "details": { "en": "The vessel, called the Bin Gong xu after the lord who had it made, came up on the Hong Kong antiques market in 2002 without its lid and without a history: it had probably been looted from a tomb. Experts accept it as genuine from its casting and its script. Most of the text is about virtue, not water. Yu is held up as an example to a nobleman of the Zhou court, so by then readers must already have known the tale. How much older it is, nobody can tell. No writing of the Xia, the dynasty he is said to have founded, has been found.", "es": "La vasija, llamada Bin Gong xu por el señor que la encargó, apareció en 2002 en el mercado de antigüedades de Hong Kong, sin tapa y sin historia: probablemente la saquearon de una tumba. Los expertos la aceptan como auténtica por su fundición y su escritura. Casi todo el texto habla de la virtud, no del agua. Yu se pone como ejemplo a un noble de la corte Zhou, así que los lectores ya debían conocer el relato. Cuánto más viejo es, nadie lo sabe. No se ha hallado ningún escrito de los Xia, la dinastía que se dice que fundó." },
+          "sample": {
+            "text": "天命禹敷土",
+            "latin": "tiān mìng Yǔ fū tǔ",
+            "means": { "en": "'Heaven ordered Yu to lay out the land'", "es": "«El Cielo ordenó a Yu disponer las tierras»" }
+          },
+          "wiki": { "en": "Yu the Great", "es": "Yu el Grande" }
+        },
+        {
+          "id": "dujiangyan",
+          "name": { "en": "Dig deep, build low", "es": "Cava hondo, construye bajo" },
+          "icon": "🏞️",
+          "date": "-256",
+          "at": [103.6087, 31.0013],
+          "cat": "flood",
+          "type": "structure",
+          "place": { "en": "Dujiangyan, Sichuan, China", "es": "Dujiangyan, Sichuan, China" },
+          "country": "CHN",
+          "text": { "en": "The governor Li Bing tamed a flooding river without a dam: he split it with a bank shaped like a fish's mouth and cut a channel through the hill. It has watered the Chengdu plain ever since.", "es": "El gobernador Li Bing domó un río desbordado sin represa: lo partió con un banco en forma de boca de pez y abrió un canal a través del cerro. Desde entonces riega la llanura de Chengdu." },
+          "details": { "en": "Workers are said to have heated the rock with fires and cracked it with cold water, for years, because there was no gunpowder yet. The rule carved here, 'dig the channel deep, keep the weir low', is Yu's lesson turned into engineering: give the water room. Li Bing became a legend in his turn. A temple above the river honours him, stories make him fight the river dragon in the shape of a bull, and in spring the opening of the water is acted out for visitors. A tale about a flood helped people to think about rivers for two thousand years.", "es": "Se cuenta que los obreros calentaban la roca con fuego y la partían con agua fría, durante años, porque aún no había pólvora. La regla tallada aquí, «cava hondo el cauce, mantén baja la presa», es la lección de Yu hecha ingeniería: darle espacio al agua. Li Bing se volvió leyenda a su vez. Un templo sobre el río lo honra, los cuentos lo hacen pelear con el dragón del río en forma de toro, y en primavera se representa la apertura de las aguas ante los visitantes. Un relato de diluvio ayudó a pensar los ríos durante dos mil años." },
+          "wiki": { "en": "Dujiangyan", "es": "Sistema de irrigación de Dujiangyan" },
+          "whs": 1001
+        },
+        {
+          "id": "yu-mausoleum",
+          "name": { "en": "A tomb for the dyke breaker", "es": "Una tumba para el domador de aguas" },
+          "icon": "🕯️",
+          "date": "-210",
+          "at": [120.6146, 29.9696],
+          "cat": "sacred",
+          "type": "site",
+          "place": { "en": "Shaoxing, Zhejiang, China", "es": "Shaoxing, Zhejiang, China" },
+          "country": "CHN",
+          "text": { "en": "Yu is said to have died here, below Mount Kuaiji. The First Emperor is recorded sacrificing to him in 210 BC. Since 2007 the ceremony each April has been a state one.", "es": "Se dice que Yu murió aquí, al pie del monte Kuaiji. Consta que el Primer Emperador le ofreció sacrificios en 210 a. C. Desde 2007 la ceremonia de cada abril es de Estado." },
+          "wiki": { "en": "Yu the Great", "es": "Yu el Grande" }
+        }
+      ]
+    },
+    {
+      "date": "-700",
+      "title": { "en": "A rope round a fish's horn", "es": "Una cuerda al cuerno de un pez" },
+      "text": { "en": "In India the warning comes from a tiny fish that a man has been kind to. In Iran a wise king is warned of deadly winters, not water, and builds a shelter for the seed of all living things.", "es": "En la India avisa un pececito al que un hombre ha tratado con bondad. En Irán, un rey sabio recibe aviso de inviernos mortales, no de agua, y construye un refugio para la semilla de todo lo que vive." },
+      "details": { "en": "Manu's flood stands in the Shatapatha Brahmana, a book that explains why each step of a Vedic ritual is done as it is. For Hindus it is sacred, and the fish is honoured as Matsya, the first descent of Vishnu; the oldest text does not name him. Later books made the story grow: the boat took in seven sages, then the seeds of every plant, then the Vedas themselves. Did it come from Mesopotamia? A warning, a boat, a mountain: some scholars think so, and Indian traders had known Sumer's ports long before. Others answer that rivers drown the plains of India every monsoon and that the kindness, the growing fish and the rope are found nowhere else. Nothing settles it. Zoroastrians, whose old hymns are cousins of the Vedas, tell of a like shelter and a like warning, but there the danger is snow.", "es": "El diluvio de Manu está en el Shatapatha Brahmana, un libro que explica por qué cada paso de un ritual védico se hace como se hace. Para los hindúes es sagrado, y al pez se lo honra como Matsya, el primer descenso de Vishnu; el texto más antiguo no dice quién es. Los libros posteriores hicieron crecer el relato: al barco subieron siete sabios, luego las semillas de todas las plantas, luego los propios Vedas. ¿Vino de Mesopotamia? Un aviso, un barco, una montaña: algunos expertos creen que sí, y los mercaderes de la India conocían desde mucho antes los puertos de Sumer. Otros responden que cada monzón inunda las llanuras de la India y que la bondad, el pez que crece y la cuerda no están en ningún otro lado. Nada lo decide. Los zoroastrianos, cuyos himnos antiguos son primos de los Vedas, cuentan de un aviso y un refugio parecidos, pero allí el peligro es la nieve." },
+      "camera": { "lon": 68, "lat": 25, "zoom": 3.1 },
+      "moves": [
+        {
+          "side": "argued",
+          "path": [[47.6, 30.2], [50.6, 27.6], [56.7, 26.0], [62, 24.6], [67.2, 24.4], [72.5, 27.5], [76.4, 29.8]],
+          "label": { "en": "argued", "es": "discutido" }
+        }
+      ],
+      "places": [
+        {
+          "id": "manu-flood-brahmana",
+          "name": { "en": "Manu and the little fish", "es": "Manu y el pececito" },
+          "icon": "🐟",
+          "date": "-700",
+          "at": [76.83, 29.97],
+          "cat": "flood",
+          "type": "work",
+          "place": { "en": "Kurukshetra, Haryana, India", "es": "Kurukshetra, Haryana, India" },
+          "country": "IND",
+          "text": { "en": "'Rear me, and I will save you.' Manu keeps the fish in a jar, a pit and the sea; it tows his ship to a northern mountain. The slope he came down is still called, says the book, Manu's descent.", "es": "«Críame y yo te salvaré». Manu guarda al pez en una jarra, un pozo y el mar; el pez remolca su barco hasta un monte del norte. La ladera por donde bajó se llama todavía, dice el libro, el descenso de Manu." },
+          "details": { "en": "The marker stands in the old Kuru country, one of the lands where the priests who composed these books lived; the text names no place but 'the northern mountain', the Himalaya. The boat is only half of the tale. Alone in the world, Manu pours butter, sour milk, whey and curds into the water, and from the offering a woman rises: Ida, who is also the name of the portion of food shared out at the sacrifice. Through her he begins the human race again. The lesson for priests was plain: it is the rite, done with care, that keeps the world going.", "es": "El marcador está en el antiguo país de los kuru, una de las tierras donde vivían los sacerdotes que compusieron estos libros; el texto no nombra más lugar que «el monte del norte», el Himalaya. El barco es solo la mitad del relato. Solo en el mundo, Manu vierte en el agua mantequilla, leche agria, suero y cuajada, y de la ofrenda surge una mujer: Ida, que es también el nombre de la porción de comida que se reparte en el sacrificio. Con ella recomienza la humanidad. La lección para los sacerdotes era clara: el rito, hecho con cuidado, sostiene el mundo." },
+          "quote": {
+            "text": "Rear me, I will save thee!",
+            "lang": "en",
+            "means": { "en": "Rear me, I will save thee!", "es": "¡Críame, yo te salvaré!" },
+            "from": { "en": "Shatapatha Brahmana 1.8.1, translated by Julius Eggeling, 1882", "es": "Shatapatha Brahmana 1.8.1, según la traducción inglesa de Julius Eggeling, 1882" },
+            "free": true
+          },
+          "wiki": { "en": "Manu (Hinduism)", "es": "Manu (hinduismo)" }
+        },
+        {
+          "id": "matsya-nagalapuram",
+          "name": { "en": "A temple for the fish", "es": "Un templo para el pez" },
+          "icon": "🛕",
+          "date": "1520",
+          "at": [79.7896, 13.39],
+          "cat": "sacred",
+          "type": "structure",
+          "place": { "en": "Nagalapuram, Andhra Pradesh, India", "es": "Nagalapuram, en Andhra Pradesh, India" },
+          "country": "IND",
+          "text": { "en": "Few temples are given to Vishnu as the fish. In this one, built under the Vijayanagara kings, the low sun of March shines through the gates for a few evenings and falls on the god.", "es": "Pocos templos están dedicados a Vishnu como pez. En este, levantado bajo los reyes de Vijayanagara, el sol bajo de marzo cruza las puertas unas pocas tardes y cae sobre el dios." },
+          "details": { "en": "The Vedanarayana temple tells the later form of the story. A demon steals the Vedas while the creator sleeps, and Vishnu, as a fish, dives to the bottom of the waters and brings them back. So what is saved from the flood is not only life but knowledge, and Narayana here is lord of the Vedas. The king Krishnadevaraya, who ruled from 1509 to 1529, is remembered as the builder. For worshippers the light on the statue in March is the sun god's own visit, and the town keeps a float festival at the same time.", "es": "El templo de Vedanarayana cuenta la forma posterior del relato. Un demonio roba los Vedas mientras duerme el creador, y Vishnu, hecho pez, baja al fondo de las aguas y los trae de vuelta. Lo que se salva del diluvio no es solo la vida sino el saber, y Narayana es aquí señor de los Vedas. Se recuerda como constructor al rey Krishnadevaraya, que gobernó de 1509 a 1529. Para los fieles, la luz sobre la estatua en marzo es la visita del propio dios del sol, y en esos días el pueblo celebra un festival con balsas." },
+          "wiki": { "en": "Matsya", "es": "Matsia (dios)" }
+        },
+        {
+          "id": "yima-vara",
+          "name": { "en": "Yima's shelter from the snow", "es": "El refugio de Yima contra la nieve" },
+          "icon": "❄️",
+          "date": "-500",
+          "at": [54.3675, 31.8974],
+          "cat": "flood",
+          "type": "work",
+          "place": { "en": "Yazd, Iran, home of an old Zoroastrian community", "es": "Yazd, Irán, hogar de una antigua comunidad zoroastriana" },
+          "country": "IRN",
+          "text": { "en": "In a Zoroastrian holy book, Ahura Mazda warns King Yima that terrible winters are coming. He builds an enclosure and brings in, two by two, the seeds of people, animals, plants and fires.", "es": "En un libro sagrado zoroastriano, Ahura Mazda avisa al rey Yima que vienen inviernos terribles. Él construye un recinto y lleva, de dos en dos, las semillas de personas, animales, plantas y fuegos." },
+          "details": { "en": "The Vendidad, part of the Avesta, was spoken aloud by priests for centuries before it was written; its age is uncertain, perhaps the time of the Persian kings, and the oldest copy we have is from the 1300s. Inside the shelter there are streets, lights of its own and a year that feels like a day. The snow will melt into floods, the text adds, so water is not quite absent. Some scholars see the Mesopotamian flood in a cold climate; others an old memory of the steppe. Zoroastrians, today a small faith with communities in Iran and India, read it as God's care for creation.", "es": "El Vendidad, parte del Avesta, lo recitaron los sacerdotes durante siglos antes de escribirse; su edad es incierta, quizá la época de los reyes persas, y la copia más antigua que tenemos es del siglo XIV. Dentro del refugio hay calles, luces propias y un año que parece un día. La nieve se derretirá en inundaciones, añade el texto, así que el agua no falta del todo. Algunos expertos ven el diluvio de Mesopotamia en clima frío; otros, un viejo recuerdo de la estepa. Los zoroastrianos, hoy una fe pequeña con comunidades en Irán y la India, leen aquí el cuidado de Dios por la creación." },
+          "wiki": { "en": "Jamshid", "es": "Jamshid" }
+        }
+      ]
+    },
+    {
+      "date": "-500",
+      "title": { "en": "Noah and the rainbow", "es": "Noé y el arco iris" },
+      "text": { "en": "In Genesis the flood is no longer about noise. The world is drowned because of violence, one just man is saved, and God himself makes a promise: never again. The rainbow is its sign.", "es": "En el Génesis el diluvio ya no se debe al ruido. El mundo se ahoga por la violencia, se salva un hombre justo, y Dios mismo hace una promesa: nunca más. El arco iris es su señal." },
+      "details": { "en": "Jews, and later Christians, received the story as part of God's word, and by tradition Moses wrote it down. Historians see a text put together about the 6th or 5th century BC from older ones, by people who had known Babylon, some of them as deportees. The likeness is close: a boat sealed with pitch, one family, the animals, a mountain, birds sent out, a sacrifice that smells good. The difference is what the text cares about. There is one God, not a quarrelling crowd; the reason is moral; and the hero is not made immortal: he plants a vineyard and gets drunk. Most scholars say that the writers knew the Mesopotamian story and answered it. Many believers see no trouble in that: God can speak through a tale people knew, or both may remember one event. Geology, as we shall see, has looked for that event and not found it.", "es": "Los judíos, y más tarde los cristianos, recibieron el relato como parte de la palabra de Dios, y según la tradición lo escribió Moisés. Los historiadores ven un texto armado hacia los siglos VI o V a. C. con otros más antiguos, por gente que había conocido Babilonia, a veces como deportada. El parecido es grande: un barco sellado con brea, una familia, los animales, una montaña, aves que salen a explorar, un sacrificio que huele bien. La diferencia está en lo que le importa al texto. Hay un solo Dios, no una multitud que pelea; la razón es moral; y el héroe no se vuelve inmortal: planta una viña y se emborracha. La mayoría de los expertos dice que los autores conocían el relato de Mesopotamia y le respondieron. Muchos creyentes no ven problema: Dios puede hablar con un relato que la gente conocía, o ambos pueden recordar un mismo hecho. La geología, ya veremos, buscó ese hecho y no lo encontró." },
+      "camera": { "lon": 40, "lat": 32.8, "zoom": 6.6 },
+      "moves": [
+        {
+          "side": "known",
+          "path": [[44.42, 32.54], [41.5, 34.6], [38.2, 35.8], [36.4, 33.7], [35.3, 31.9]],
+          "label": { "en": "related, scholars agree", "es": "emparentados: hay acuerdo" }
+        }
+      ],
+      "places": [
+        {
+          "id": "genesis-flood",
+          "name": { "en": "The flood in Genesis", "es": "El diluvio en el Génesis" },
+          "icon": "🌈",
+          "date": "-500",
+          "at": [35.2354, 31.778],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Jerusalem", "es": "Jerusalén" },
+          "text": { "en": "Four chapters of the Hebrew Bible, holy to Jews and Christians. Noah takes in his family and the animals; the ark comes to rest 'upon the mountains of Ararat', and the bow is set in the clouds.", "es": "Cuatro capítulos de la Biblia hebrea, sagrada para judíos y cristianos. Noé hace entrar a su familia y a los animales; el arca se posa «sobre los montes de Ararat», y el arco queda puesto en las nubes." },
+          "details": { "en": "Careful readers have long noticed that things are said twice. Noah is to take two of every animal, and then seven pairs of the clean ones; the rain lasts forty days, the waters a hundred and fifty. Since the 1700s many scholars have explained this as two accounts woven together by an editor who did not want to lose either. Traditional readers answer that the first command is general and the second adds detail. Rabbis drew from the chapters seven laws for all humankind, not only for Jews. The bow, some say, is a warrior's bow, hung up.", "es": "Los lectores atentos notaron hace mucho que hay cosas dichas dos veces. Noé debe llevar dos de cada animal, y luego siete parejas de los puros; la lluvia dura cuarenta días, las aguas ciento cincuenta. Desde el siglo XVIII muchos expertos lo explican como dos relatos tejidos por un editor que no quiso perder ninguno. Los lectores tradicionales responden que la primera orden es general y la segunda añade el detalle. Los rabinos sacaron de estos capítulos siete leyes para toda la humanidad, no solo para los judíos. El arco, dicen algunos, es el de un guerrero, ya colgado." },
+          "quote": {
+            "text": "אֶת־קַשְׁתִּי נָתַתִּי בֶּעָנָן",
+            "lang": "he",
+            "latin": "et-qashtí natáti be'anán",
+            "means": { "en": "I have set my bow in the clouds", "es": "He puesto mi arco en las nubes" },
+            "from": { "en": "Genesis 9:13", "es": "Génesis 9:13" },
+            "free": true
+          },
+          "wiki": { "en": "Genesis flood narrative", "es": "Narrativa del Diluvio del Génesis" }
+        },
+        {
+          "id": "jehoiachin-rations",
+          "name": { "en": "Oil for a captive king", "es": "Aceite para un rey cautivo" },
+          "icon": "🫙",
+          "date": "-592",
+          "at": [44.4209, 32.5425],
+          "cat": "find",
+          "type": "work",
+          "place": { "en": "Babylon, Iraq (now in Berlin)", "es": "Babilonia, Irak (hoy en Berlín)" },
+          "country": "IRQ",
+          "text": { "en": "Receipts from the palace of Babylon list oil given to Jehoiachin, king of Judah, and his five sons. They prove that Judeans lived at the very heart of the land where the flood was told.", "es": "Recibos del palacio de Babilonia anotan aceite para Joaquín, rey de Judá, y sus cinco hijos. Prueban que había gente de Judá en el corazón mismo de la tierra donde se contaba el diluvio." },
+          "details": { "en": "Nebuchadnezzar carried off the king in 597 BC and thousands more when he burned Jerusalem about ten years later. Other tablets, from a village called 'Judah-town', show the children of the deported farming, lending and marrying beside canals. Some stayed for good, and Jewish learning would flourish there for more than a thousand years. Whether the flood entered the Bible here, or centuries earlier, is open. But here, people who prayed to one God heard every spring what Marduk had done, and had every reason to tell the beginnings of the world their own way.", "es": "Nabucodonosor se llevó al rey en 597 a. C. y a miles más cuando quemó Jerusalén unos diez años después. Otras tablillas, de una aldea llamada «ciudad de Judá», muestran a los hijos de los deportados cultivando, prestando y casándose junto a los canales. Algunos se quedaron para siempre, y el saber judío floreció allí más de mil años. Si el diluvio entró en la Biblia aquí, o siglos antes, sigue abierto. Pero aquí, gente que rezaba a un solo Dios oía cada primavera las hazañas de Marduk, y tenía todos los motivos para contar los comienzos del mundo a su manera." },
+          "wiki": { "en": "Jehoiachin's Rations Tablets", "es": "Tablillas de racionamiento de Joaquín" },
+          "whs": 1278
+        },
+        {
+          "id": "qumran-flood-calendar",
+          "name": { "en": "The flood by the calendar", "es": "El diluvio según el calendario" },
+          "icon": "📜",
+          "date": "-50",
+          "at": [35.4594, 31.7414],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Qumran, Dead Sea", "es": "Qumrán, mar Muerto" },
+          "text": { "en": "A scroll from the caves by the Dead Sea, known as 4Q252, works out every date of the flood, weekday by weekday, so that Noah spends exactly one year of 364 days in the ark.", "es": "Un rollo de las cuevas junto al mar Muerto, llamado 4Q252, calcula cada fecha del diluvio, con su día de la semana, de modo que Noé pasa en el arca justo un año de 364 días." },
+          "details": { "en": "Readers have never left the story alone. The people who copied this scroll, in the 1st century BC, kept a sun calendar of 364 days, which puts every feast on the same weekday for ever, and quarrelled about it with the priests in Jerusalem. For them the numbers in Genesis were a proof. Other caves held the book of Enoch, where the flood punishes the angels who had married human women, and a retelling in which Noah speaks in his own voice. The scrolls are the oldest copies of biblical books that we have; they are kept in Jerusalem.", "es": "Los lectores nunca han dejado en paz este relato. Quienes copiaron el rollo, en el siglo I a. C., usaban un calendario solar de 364 días, que pone cada fiesta siempre en el mismo día de la semana, y por eso discutían con los sacerdotes de Jerusalén. Para ellos los números del Génesis eran una prueba. Otras cuevas guardaban el libro de Enoc, donde el diluvio castiga a los ángeles que se habían casado con mujeres, y una versión en la que Noé habla con su propia voz. Los rollos son las copias más antiguas que tenemos de libros bíblicos; se guardan en Jerusalén." },
+          "wiki": { "en": "4Q252", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "-466",
+      "title": { "en": "Stones over the shoulder", "es": "Piedras por encima del hombro" },
+      "text": { "en": "The Greeks have their own two survivors, Deucalion and Pyrrha, who make new people out of stones. Most scholars think that the idea of the flood came to them by sea, from the East.", "es": "Los griegos tienen sus dos sobrevivientes, Deucalión y Pirra, que hacen gente nueva con piedras. La mayoría de los expertos cree que la idea del diluvio les llegó por mar, desde Oriente." },
+      "details": { "en": "Homer never mentions a world flood, and Hesiod, who lists the ages of humankind, does not either. The first poem we have that tells it is an ode by Pindar of about 466 BC. By then Greeks had been trading, fighting and serving as soldiers in the Near East for centuries, and had taken their alphabet from there. The borrowed story was soon at home. Towns competed for the mountain where the chest had landed: Parnassus, Othrys, Athos, Etna in Sicily. Family trees began with Deucalion's son Hellen, so the survivors became the grandparents of all Greeks. And writers went on swapping details with the East: by the 2nd century AD a Greek author can describe a Deucalion who takes pairs of lions, snakes and pigs on board, which no early Greek had said.", "es": "Homero nunca menciona un diluvio mundial, y Hesíodo, que enumera las edades de la humanidad, tampoco. El primer poema conservado que lo cuenta es una oda de Píndaro de hacia 466 a. C. Para entonces los griegos llevaban siglos comerciando, peleando y sirviendo como soldados en Oriente Próximo, y de allí habían tomado su alfabeto. El relato prestado pronto se sintió en casa. Varias ciudades competían por el monte donde había parado el arca: Parnaso, Otris, Atos, el Etna en Sicilia. Los árboles genealógicos empezaban con Helén, hijo de Deucalión, así que los sobrevivientes pasaron a ser los abuelos de todos los griegos. Y los escritores siguieron cambiando detalles con Oriente: en el siglo II d. C. un autor griego describe a un Deucalión que sube a bordo parejas de leones, serpientes y cerdos, cosa que ningún griego antiguo había dicho." },
+      "camera": { "lon": 29.8, "lat": 38, "zoom": 6 },
+      "moves": [
+        {
+          "side": "argued",
+          "path": [[35.6, 35.6], [33, 35.2], [30.4, 35.7], [27.8, 36.0], [25.6, 37.0], [24.4, 38.0], [23.2, 38.6]],
+          "label": { "en": "likely, by sea", "es": "probable, por mar" }
+        }
+      ],
+      "places": [
+        {
+          "id": "deucalion-opus",
+          "name": { "en": "The city of the first people", "es": "La ciudad de los primeros" },
+          "icon": "🪨",
+          "date": "-466",
+          "at": [22.999, 38.652],
+          "cat": "flood",
+          "type": "work",
+          "place": { "en": "Opus (Atalanti), Greece", "es": "Opunte (Atalanti), Grecia" },
+          "country": "GRC",
+          "text": { "en": "For a wrestler from Opus, Pindar sings that Deucalion and Pyrrha came down from Parnassus, founded the first house there and, without sleeping together, made one people out of stone.", "es": "Para un luchador de Opunte, Píndaro canta que Deucalión y Pirra bajaron del Parnaso, fundaron allí la primera casa y, sin acostarse juntos, hicieron de piedra un solo pueblo." },
+          "details": { "en": "It is praise for a small town: your ancestors are the oldest of all. The poet even stops himself, telling his mouth not to speak of wars among the gods. Four and a half centuries later the Roman poet Ovid gave the story the form that everybody knows, with dolphins swimming among the oak trees and wolves among the sheep, and with the riddle of the 'bones of the great mother'. That riddle, stones for bones, belongs to the Greeks alone; no tablet from the East has it. Borrowing a tale does not mean copying it.", "es": "Es un elogio para un pueblo chico: tus antepasados son los más antiguos de todos. El poeta hasta se frena a sí mismo y ordena a su boca no hablar de guerras entre dioses. Cuatro siglos y medio después el romano Ovidio le dio la forma que todos conocen, con delfines que nadan entre los robles y lobos entre las ovejas, y con el acertijo de los «huesos de la gran madre». Ese acertijo, piedras por huesos, es solo de los griegos; ninguna tablilla de Oriente lo trae. Tomar prestado un relato no es copiarlo." },
+          "wiki": { "en": "Deucalion", "es": "Deucalión" }
+        },
+        {
+          "id": "parian-marble",
+          "name": { "en": "The flood gets a year", "es": "El diluvio recibe un año" },
+          "icon": "🗿",
+          "date": "-264",
+          "at": [25.1484, 37.0853],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Paros, Greece", "es": "Paros, Grecia" },
+          "country": "GRC",
+          "text": { "en": "A marble slab on Paros listed the past year by year, counted back from 264 BC. The flood, and the rains Deucalion fled, fall in what we would call 1528 BC, before the fall of Troy.", "es": "Una losa de mármol en Paros enumeraba el pasado año por año, contando hacia atrás desde 264 a. C. El diluvio, y las lluvias de las que huyó Deucalión, caen en lo que llamaríamos 1528 a. C., antes de la caída de Troya." },
+          "details": { "en": "Whoever paid for it did not separate legend from history: the flood, the arrival of corn, Homer and the battle of Marathon stand in one column, each with its distance in years. A larger piece came to England in 1627 and is in Oxford; its top, with the flood on it, was lost soon after, but a scholar had already copied it. Another piece is in the museum of Paros. The date itself is guesswork by generations, yet later Christian writers used figures like it to fit Deucalion, Noah and the kings of Egypt into a single table of the world.", "es": "Quien la pagó no separaba leyenda e historia: el diluvio, la llegada del trigo, Homero y la batalla de Maratón están en una sola columna, cada uno con su distancia en años. Un pedazo grande llegó a Inglaterra en 1627 y está en Oxford; su parte de arriba, donde estaba el diluvio, se perdió poco después, pero un erudito ya la había copiado. Otro pedazo está en el museo de Paros. La fecha es un cálculo por generaciones, pero los escritores cristianos usaron cifras como esa para meter a Deucalión, a Noé y a los reyes de Egipto en una sola tabla del mundo." },
+          "wiki": { "en": "Parian Chronicle", "es": "Crónica de Paros" }
+        },
+        {
+          "id": "hierapolis-chasm",
+          "name": { "en": "Where the water ran out", "es": "Por donde se fue el agua" },
+          "icon": "🕳️",
+          "date": "160",
+          "at": [37.955, 36.528],
+          "cat": "sacred",
+          "type": "site",
+          "place": { "en": "Hierapolis (Manbij), Syria", "es": "Hierápolis (Manbij), Siria" },
+          "country": "SYR",
+          "text": { "en": "Twice a year crowds carried sea water to this temple of the Syrian Goddess and poured it into a crack in the ground: the hole, they said, that had swallowed the flood.", "es": "Dos veces al año la multitud traía agua de mar a este templo de la Diosa Siria y la vertía en una grieta del suelo: el agujero, decían, que se había tragado el diluvio." },
+          "details": { "en": "The report is by Lucian, a Syrian who wrote in Greek, and who says that he had seen it. In his telling Deucalion built the temple, and his ark held a pair of every beast, all of them tame while the danger lasted. A Greek name, a Babylonian boat, a Syrian ritual: here one can watch stories mixing. Athens showed a crack of its own, about a cubit wide, near the temple of Olympian Zeus, where people threw in wheat meal mixed with honey every year. Such holes made the flood something you could visit.", "es": "Lo cuenta Luciano, un sirio que escribía en griego y que dice haberlo visto. En su versión Deucalión construyó el templo, y en su arca iba una pareja de cada bestia, todas mansas mientras duró el peligro. Un nombre griego, un barco babilónico, un rito sirio: aquí se ve cómo se mezclan los relatos. Atenas mostraba una grieta propia, de un codo de ancho, cerca del templo de Zeus Olímpico, donde cada año se echaba harina de trigo con miel. Agujeros así hacían del diluvio algo que se podía visitar." },
+          "wiki": { "en": "Manbij", "es": "Manbiŷ" }
+        }
+      ]
+    },
+    {
+      "date": "632",
+      "title": { "en": "Where the ship came down", "es": "Donde se posó la nave" },
+      "text": { "en": "In the Quran Nuh is a prophet who pleads with his people for centuries, and whose own son drowns. His ship rests on Al-Judi. Jews, Christians and Muslims have shown several mountains to pilgrims.", "es": "En el Corán, Nuh es un profeta que ruega a su pueblo durante siglos, y su propio hijo se ahoga. Su nave se posa sobre Al-Yudi. Judíos, cristianos y musulmanes han mostrado varias montañas a los peregrinos." },
+      "details": { "en": "Genesis says 'the mountains of Ararat', which means the old kingdom of Urartu, a whole country of mountains. So the place had to be found, and for over two thousand years people have found it. About 280 BC Berossus, a priest of Babylon who wrote in Greek, said that part of the boat still lay in the Gordyaean mountains, north of the Tigris plain, and that people scraped off the pitch to wear as a charm. Syriac Christians built a monastery on that same range, near today's Cizre. The Quran, revealed to Muhammad between about 610 and 632, as Muslims believe, names Al-Judi, and most Muslims have understood this mountain. The great white cone that the world now calls Ararat was joined to Noah later, by Armenians in the Middle Ages, and by Europeans after them. A story that is loved needs somewhere to stand.", "es": "El Génesis dice «los montes de Ararat», es decir, el antiguo reino de Urartu, un país entero de montañas. Así que había que encontrar el lugar, y hace más de dos mil años que la gente lo encuentra. Hacia 280 a. C. Beroso, un sacerdote de Babilonia que escribía en griego, dijo que parte del barco seguía en los montes gordianos, al norte de la llanura del Tigris, y que la gente raspaba la brea para llevarla como amuleto. Los cristianos siríacos levantaron un monasterio en esa misma sierra, cerca de la actual Cizre. El Corán, revelado a Mahoma entre 610 y 632 aproximadamente, según creen los musulmanes, nombra a Al-Yudi, y la mayoría de los musulmanes ha entendido esa montaña. El gran cono blanco que hoy el mundo llama Ararat se unió a Noé más tarde, por los armenios de la Edad Media y después por los europeos. Un relato querido necesita un sitio donde apoyarse." },
+      "camera": { "lon": 38.5, "lat": 32.2, "zoom": 4 },
+      "places": [
+        {
+          "id": "nuh-in-the-quran",
+          "name": { "en": "The son who climbed a mountain", "es": "El hijo que subió a un monte" },
+          "icon": "📖",
+          "date": "620",
+          "at": [39.8262, 21.4225],
+          "cat": "sacred",
+          "type": "work",
+          "place": { "en": "Mecca, Saudi Arabia", "es": "La Meca, Arabia Saudita" },
+          "country": "SAU",
+          "text": { "en": "'Come aboard with us', Nuh calls to his son. The young man answers that a mountain will save him, and a wave comes between them. For Muslims Nuh is one of the greatest of the prophets.", "es": "«Sube con nosotros», llama Nuh a su hijo. El joven responde que lo salvará una montaña, y una ola se interpone entre los dos. Para los musulmanes Nuh es uno de los más grandes profetas." },
+          "details": { "en": "The scene is in the eleventh surah, Hud, and a whole surah, the seventy-first, carries Nuh's name; both are counted among those revealed in Mecca, when Muhammad was himself being laughed at. Nuh calls his people by night and by day for 950 years. They put their fingers in their ears. After the flood he asks God about his son, and is told that what binds a family is what a person does, not blood alone. Believers read here patience, and the limit of what even a father who is a prophet can do. The Quran does not say that the whole Earth was covered, and Muslim scholars have held both views.", "es": "La escena está en la sura once, Hud, y una sura entera, la setenta y uno, lleva el nombre de Nuh; las dos se cuentan entre las reveladas en La Meca, cuando se burlaban del propio Mahoma. Nuh llama a los suyos de noche y de día durante 950 años. Ellos se tapan los oídos con los dedos. Tras el diluvio pregunta a Dios por su hijo, y se le responde que lo que une a una familia es lo que cada uno hace, no solo la sangre. Los creyentes leen aquí la paciencia, y el límite de lo que puede hasta un padre que es profeta. El Corán no dice que se cubriera toda la Tierra, y los sabios musulmanes han sostenido las dos ideas." },
+          "wiki": { "en": "Noah in Islam", "es": "" }
+        },
+        {
+          "id": "mount-judi",
+          "name": { "en": "Mount Judi", "es": "El monte Judi" },
+          "icon": "⛰️",
+          "date": "-280",
+          "at": [42.47, 37.39],
+          "cat": "sacred",
+          "type": "place",
+          "place": { "en": "Near Cizre, Şırnak, Turkey", "es": "Cerca de Cizre, Şırnak, Turquía" },
+          "country": "TUR",
+          "text": { "en": "Long before Ararat, this ridge above the Tigris was the ark's resting place for Babylonians, Syriac Christians and Muslims. In Cizre visitors are still shown a long tomb as Noah's.", "es": "Mucho antes que el Ararat, esta cresta sobre el Tigris fue el lugar del arca para babilonios, cristianos siríacos y musulmanes. En Cizre todavía se muestra una tumba larguísima como la de Noé." },
+          "details": { "en": "It makes sense from the south: Judi is the first high wall that a person sees who comes up from the plains of Iraq, just where a boat drifting north would strike. A 'monastery of the ark' stood there until lightning burned it in the 8th century, and travellers of the early 1900s saw Muslims, Christians and Yazidis go up together for a yearly feast. The region saw the massacres of Armenians and Syriac Christians in 1915 and fighting between the state and Kurdish militants from the 1980s on, so for long stretches the mountain was closed. No remains of a ship have been confirmed.", "es": "Visto desde el sur tiene sentido: el Judi es la primera pared alta que ve quien sube de las llanuras de Irak, justo donde chocaría un barco que flotara hacia el norte. Allí hubo un «monasterio del arca» hasta que un rayo lo quemó en el siglo VIII, y viajeros de principios del siglo XX vieron a musulmanes, cristianos y yazidíes subir juntos a una fiesta anual. La región vivió las matanzas de armenios y cristianos siríacos de 1915 y los combates entre el Estado y militantes kurdos desde los años ochenta, así que la montaña estuvo cerrada por largos periodos. No se ha confirmado ningún resto de una nave." },
+          "wiki": { "en": "Mount Judi", "es": "Monte Judi" }
+        },
+        {
+          "id": "apamea-noah-coin",
+          "name": { "en": "Noah in small change", "es": "Noé en monedas" },
+          "icon": "🪙",
+          "date": "202",
+          "at": [30.1667, 38.0733],
+          "cat": "art",
+          "type": "work",
+          "place": { "en": "Apamea (Dinar), Turkey", "es": "Apamea (Dinar), Turquía" },
+          "country": "TUR",
+          "text": { "en": "Bronze coins of this Greek city show a couple in a floating chest, a dove above with a branch, and on the chest three letters: NΩE, Noah. They were struck from about 202 to 253.", "es": "Monedas de bronce de esta ciudad griega muestran a una pareja en un cofre que flota, una paloma con una rama y, en el cofre, tres letras: NΩE, Noé. Se acuñaron entre 202 y 253, más o menos." },
+          "details": { "en": "The city was nicknamed Kibotos, 'the chest', and that is the word the Greek Bible uses for the ark. Perhaps that was enough: a town proud of its nickname met the story told by its Jewish neighbours and put it on its money, while it still worshipped Greek gods. On the right of the same picture the couple stand on dry land with their hands raised. Few pieces survive; one, of the emperor Philip the Arab, is in Berlin. Some have seen Deucalion here, but the name on the box is clear.", "es": "La ciudad tenía el apodo de Kibotos, «el cofre», y esa es la palabra que la Biblia griega usa para el arca. Quizá bastó con eso: una ciudad orgullosa de su apodo conoció el relato de sus vecinos judíos y lo puso en sus monedas, mientras seguía adorando a dioses griegos. A la derecha de la misma escena la pareja está en tierra firme con las manos en alto. Quedan pocas piezas; una, del emperador Filipo el Árabe, está en Berlín. Algunos han visto aquí a Deucalión, pero el nombre en la caja es claro." },
+          "wiki": { "en": "Apamea (Phrygia)", "es": "Apamea (Frigia)" }
+        },
+        {
+          "id": "mount-ararat",
+          "name": { "en": "Ararat, or Masis", "es": "Ararat, o Masis" },
+          "icon": "🏔️",
+          "date": "1100",
+          "at": [44.2983, 39.7019],
+          "cat": "sacred",
+          "type": "place",
+          "place": { "en": "Ağrı, eastern Turkey", "es": "Ağrı, este de Turquía" },
+          "country": "TUR",
+          "text": { "en": "Armenians knew this 5137-metre volcano as Masis, home of kings and spirits, and tied it firmly to Noah about 900 years ago. Now it is in Turkey, and in the middle of Armenia's coat of arms.", "es": "Los armenios llamaban Masis a este volcán de 5137 metros, casa de reyes y espíritus, y lo unieron firmemente a Noé hace unos 900 años. Hoy está en Turquía, y en el centro del escudo de Armenia." },
+          "details": { "en": "Older Armenian writers had looked to the southern mountains, like their Syriac teachers. Once Masis was Noah's, monks told travellers that nobody could climb it: an angel had carried a sleeping monk, Jacob, back down again and again and given him a piece of the ark as a consolation. A piece of wood said to be that one is kept in the cathedral of Etchmiadzin. In 1829 the scientist Friedrich Parrot reached the top with the young Armenian writer Khachatur Abovian and others; many in the valley did not believe them. It is a volcano that last erupted in 1840.", "es": "Los autores armenios más antiguos miraban a las montañas del sur, como sus maestros siríacos. Una vez que Masis fue de Noé, los monjes contaban a los viajeros que nadie podía subir: un ángel había bajado dormido, una y otra vez, al monje Jacobo, y le había dado de consuelo un trozo del arca. Una madera que se tiene por esa se guarda en la catedral de Echmiadzin. En 1829 el científico Friedrich Parrot llegó a la cima con el joven escritor armenio Jachatur Abovián y otros; muchos en el valle no les creyeron. Es un volcán, y su última erupción fue en 1840." },
+          "wiki": { "en": "Mount Ararat", "es": "Monte Ararat" }
+        }
+      ]
+    },
+    {
+      "date": "1558",
+      "title": { "en": "A world that ended in water", "es": "Un mundo que acabó en agua" },
+      "text": { "en": "The Mexica and the Maya told of earlier worlds destroyed before ours, and carved it in stone before any Spaniard came. The full tales, though, were written down after the conquest.", "es": "Los mexicas y los mayas hablaban de mundos anteriores destruidos antes del nuestro, y lo tallaron en piedra antes de que llegara un español. Pero los relatos completos se escribieron después de la conquista." },
+      "details": { "en": "This is where the question of missions begins. Friars crossed the ocean sure that all humankind came from Noah's sons, and they looked for the flood; the Indigenous nobles who wrote for them, or for themselves in Latin letters, had been to mission schools. So when a text of 1558 has a man, his wife and a hollow tree, readers ask: how much of Noah is in it? Here we can answer in part, because older evidence survives. The Sun Stone names an age that ended in water, and a Maya book painted before the conquest shows a downpour from the sky. The idea is their own. It is also a different idea: not one flood but one of several endings, by jaguars, wind, fire and water, with the world we live in waiting for its turn. What a scribe may have borrowed is a detail such as the boat.", "es": "Aquí empieza la pregunta por las misiones. Los frailes cruzaron el océano seguros de que toda la humanidad venía de los hijos de Noé, y buscaban el diluvio; los nobles indígenas que escribían para ellos, o para sí mismos en letras latinas, habían pasado por sus escuelas. Así que cuando un texto de 1558 trae a un hombre, su esposa y un tronco hueco, los lectores preguntan: ¿cuánto hay de Noé? Aquí se puede contestar en parte, porque quedan pruebas más antiguas. La Piedra del Sol nombra una edad que acabó en agua, y un libro maya pintado antes de la conquista muestra un aguacero que cae del cielo. La idea es suya. Y es otra idea: no un diluvio único sino uno de varios finales, por jaguares, viento, fuego y agua, con nuestro mundo esperando turno. Lo que un escriba pudo tomar prestado es un detalle como el barco." },
+      "camera": { "lon": -93.8, "lat": 18, "zoom": 6.6 },
+      "places": [
+        {
+          "id": "sun-stone-four-suns",
+          "name": { "en": "Four suns before this one", "es": "Cuatro soles antes de este" },
+          "icon": "☀️",
+          "date": "1510",
+          "at": [-99.1332, 19.4326],
+          "cat": "art",
+          "type": "work",
+          "place": { "en": "Tenochtitlan (Mexico City), Mexico", "es": "Tenochtitlan (Ciudad de México), México" },
+          "country": "MEX",
+          "text": { "en": "Round the face in the middle of the Sun Stone are four boxes: the days on which four earlier worlds ended. One is 4 Water. It was carved before Cortés landed, so no friar put it there.", "es": "Alrededor del rostro central de la Piedra del Sol hay cuatro recuadros: los días en que acabaron cuatro mundos anteriores. Uno es 4 Agua. Se talló antes de que llegara Cortés, así que no lo puso ningún fraile." },
+          "details": { "en": "The basalt disc is 3.6 metres across and weighs about 24 tonnes. It was probably made in the reign of Moctezuma II, buried after the conquest, and found again under the main square on 17 December 1790. The four boxes read 4 Jaguar, 4 Wind, 4 Rain and 4 Water. Together with the points round them they form the sign of our own age, 4 Movement, which was to end in earthquakes. It is not a calendar to tell the time with, as people often say, but a picture of the ages, and of the sun that must be fed. It is in the National Museum of Anthropology.", "es": "El disco de basalto mide 3,6 metros y pesa unas 24 toneladas. Se hizo probablemente bajo Moctezuma II, se enterró tras la conquista y reapareció bajo la plaza mayor el 17 de diciembre de 1790. Los cuatro recuadros dicen 4 Jaguar, 4 Viento, 4 Lluvia y 4 Agua. Junto con las puntas que los rodean forman el signo de nuestra propia edad, 4 Movimiento, que debía acabar en terremotos. No es un calendario para consultar la fecha, como suele decirse, sino una imagen de las edades y del sol, al que hay que alimentar. Está en el Museo Nacional de Antropología." },
+          "wiki": { "en": "Aztec sun stone", "es": "Piedra del Sol" },
+          "whs": 412
+        },
+        {
+          "id": "legend-of-the-suns",
+          "name": { "en": "Tata, Nene and the fish", "es": "Tata, Nene y los pescados" },
+          "icon": "🌲",
+          "date": "1558",
+          "at": [-99.18, 19.67],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Cuauhtitlan, Mexico", "es": "Cuauhtitlán, México" },
+          "country": "MEX",
+          "text": { "en": "In a Nahuatl text of 1558 the god Titlacahuan tells a couple to hollow out a cypress and eat one ear of maize each. When the water falls they roast fish, the smoke dirties the sky, and they become dogs.", "es": "En un texto náhuatl de 1558 el dios Titlacahuan ordena a una pareja ahuecar un ahuehuete y comer una mazorca cada uno. Al bajar el agua asan pescado, el humo ensucia el cielo, y ellos acaban convertidos en perros." },
+          "details": { "en": "The Legend of the Suns was written by an unknown Nahua author, with dates counted back from 22 May 1558. It explains pictures that he must have had before him. The hollow tree looks like the ark, but the rest does not. The fish are the drowned people of that age, so the meal is a horror; the angry gods cut off the couple's heads and stick them on their backsides, and that is where dogs come from. Nobody repopulates the Earth from this boat: new people are made later, from old bones that Quetzalcoatl fetches from the land of the dead.", "es": "La Leyenda de los Soles la escribió un autor nahua desconocido, con fechas contadas hacia atrás desde el 22 de mayo de 1558. Explica unas pinturas que debía tener delante. El tronco hueco se parece al arca, pero lo demás no. Los pescados son la gente ahogada de esa edad, así que la comida es un horror; los dioses, furiosos, les cortan la cabeza a los dos y se la pegan en el trasero, y de ahí vienen los perros. De este barco no sale una nueva humanidad: a la gente la hacen después, con huesos viejos que Quetzalcóatl trae del país de los muertos." },
+          "wiki": { "en": "Codex Chimalpopoca", "es": "Códice Chimalpopoca" }
+        },
+        {
+          "id": "dresden-codex-flood",
+          "name": { "en": "The sky opens its jaws", "es": "El cielo abre las fauces" },
+          "icon": "🐊",
+          "date": "1300",
+          "at": [-88.5678, 20.6843],
+          "cat": "art",
+          "type": "work",
+          "place": { "en": "Yucatán, Mexico (now in Dresden)", "es": "Yucatán, México (hoy en Dresde)" },
+          "country": "MEX",
+          "text": { "en": "On page 74 of a Maya book a sky crocodile pours out a torrent, an old goddess tips over her jar, and a black god crouches with his spears. The end of a world, or the start of the rains?", "es": "En la página 74 de un libro maya un cocodrilo celeste vomita un torrente, una diosa anciana vuelca su cántaro y un dios negro se agacha con sus lanzas. ¿El fin de un mundo o el comienzo de las lluvias?" },
+          "details": { "en": "The Dresden Codex is one of only four Maya books that survived; friars burned many, and damp took others. It was folded and painted on fig-bark paper in Yucatán, probably in the 1200s or 1300s, and has been in the library of Dresden since the 1740s. Most of it is about the stars, eclipses and rain. Many scholars link this page with inscriptions and with colonial Maya texts in which a crocodile is killed and the sky falls in a flood before the present world is set in order. Others see no more than the yearly storm season. Either way it is Maya, and older than Columbus.", "es": "El Códice de Dresde es uno de los solo cuatro libros mayas que se salvaron; los frailes quemaron muchos y la humedad se llevó otros. Se plegó y pintó sobre papel de corteza de higuera en Yucatán, probablemente en los siglos XIII o XIV, y está en la biblioteca de Dresde desde la década de 1740. Trata sobre todo de astros, eclipses y lluvias. Muchos expertos unen esta página con inscripciones y con textos mayas coloniales en que matan a un cocodrilo y el cielo cae en un diluvio antes de que se ordene el mundo actual. Otros no ven más que la temporada anual de tormentas. En ambos casos es maya, y anterior a Colón." },
+          "wiki": { "en": "Dresden Codex", "es": "Códice de Dresde" }
+        },
+        {
+          "id": "wooden-people-flood",
+          "name": { "en": "The pots strike back", "es": "Las ollas se vengan" },
+          "icon": "🪵",
+          "date": "1555",
+          "at": [-91.172, 15.023],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Q'umarkaj (Santa Cruz del Quiché), Guatemala", "es": "Q'umarkaj, junto a Santa Cruz del Quiché, Guatemala" },
+          "country": "GTM",
+          "text": { "en": "In the K'iche' Popol Vuh the gods drown people made of wood, who had no heart and no memory. Their dogs, grindstones and cooking pots join in and hit them. The survivors are the monkeys.", "es": "En el Popol Vuh de los k'iche' los dioses ahogan a la gente de madera, que no tenía corazón ni memoria. Sus perros, sus piedras de moler y sus ollas se suman y los golpean. Los sobrevivientes son los monos." },
+          "details": { "en": "The book was written in the K'iche' language and Latin letters between about 1554 and 1558, by lords who say that they do so because the old book can no longer be seen, 'now in Christendom'. In this flood nobody is saved and nobody is just: it is a failed experiment, washed away so that the makers can try again, with maize. The revolt of the pots, who complain of being burned on the fire every day, was no import either. Household things that attack their owners are painted on Moche walls in Peru, more than eight hundred years earlier.", "es": "El libro se escribió en lengua k'iche' y letras latinas entre 1554 y 1558, más o menos, por señores que dicen hacerlo porque el libro antiguo ya no se puede ver, «ahora en la cristiandad». En este diluvio nadie se salva y nadie es justo: es un experimento fallido, que se lava para que los creadores prueben de nuevo, con maíz. La rebelión de las ollas, que se quejan de que las queman en el fuego todos los días, tampoco vino de afuera. En Perú, más de ochocientos años antes, los moche pintaron en sus muros objetos de la casa que atacan a sus dueños." },
+          "wiki": { "en": "Popol Vuh", "es": "Popol Vuh" }
+        }
+      ]
+    },
+    {
+      "date": "1608",
+      "title": { "en": "The llama that would not eat", "es": "La llama que no quería comer" },
+      "text": { "en": "In the Andes the warning comes from llamas, the mountains rise with the water, and the ancestors may be macaws. The priests who wrote it all down looked for Noah and kept finding something else.", "es": "En los Andes avisan las llamas, los cerros crecen con el agua y los antepasados pueden ser guacamayas. Los sacerdotes que lo anotaron buscaban a Noé y encontraban siempre otra cosa." },
+      "details": { "en": "Each people had its own mountain. That is the pattern from Colombia to Chile: water climbs, one particular peak stays dry, and the people who live beside it come from those who reached it. The tale is a deed of ownership as much as a memory. Our sources are awkward. Cristóbal de Molina, a priest in Cuzco, questioned old men in the 1570s; Francisco de Ávila had the stories of Huarochirí collected about 1608 while he was destroying its shrines; Diego de Rosales, a Jesuit in Chile, called the serpent on the hill the devil. All of them believed that they were hearing a worn-down copy of Genesis. Did they put questions that suggested the answers? Surely, at times. But a sulking llama, a fox with a wet tail and brides with feathers were not in their Bible. And this coast is hit by great earthquakes and tsunamis, so that running uphill is sound advice.", "es": "Cada pueblo tenía su propio cerro. Ese es el patrón de Colombia a Chile: el agua sube, una cumbre precisa queda seca, y la gente que vive a su lado desciende de quienes llegaron a ella. El relato es un título de propiedad tanto como un recuerdo. Las fuentes son incómodas. Cristóbal de Molina, cura en el Cuzco, interrogó a ancianos en la década de 1570; Francisco de Ávila hizo reunir los relatos de Huarochirí hacia 1608 mientras destruía sus santuarios; Diego de Rosales, jesuita en Chile, llamó demonio a la serpiente del cerro. Todos creían oír una copia gastada del Génesis. ¿Hacían preguntas que sugerían la respuesta? Seguramente, a veces. Pero una llama enfurruñada, un zorro con la cola mojada y unas novias con plumas no estaban en su Biblia. Y esta costa sufre grandes terremotos y tsunamis, así que correr cerro arriba es un buen consejo." },
+      "camera": { "lon": -74, "lat": -17.5, "zoom": 1.95 },
+      "places": [
+        {
+          "id": "huarochiri-llama",
+          "name": { "en": "The llama and the wet fox", "es": "La llama y el zorro mojado" },
+          "icon": "🦙",
+          "date": "1608",
+          "at": [-76.39, -12.017],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Huarochirí, Peru (manuscript in Madrid)", "es": "Huarochirí, Perú (manuscrito en Madrid)" },
+          "country": "PER",
+          "text": { "en": "A man scolds his llama for not eating. 'In five days the sea will come over the land', it answers. They climb Villcacoto, already packed with animals, and the last fox gets the tip of its tail wet: it is still black.", "es": "Un hombre regaña a su llama porque no come. «En cinco días el mar cubrirá la tierra», responde ella. Suben al Villcacoto, ya lleno de animales, y al último zorro se le moja la punta de la cola: sigue negra." },
+          "details": { "en": "The Huarochirí Manuscript is the only book of its age that tells the religion of an Andean people at length in Quechua, their own language. Its unnamed writer was a Christian from the region, and he says openly that he is of two minds. We Christians think that this was the time of the Flood, he remarks after the story, but they say that it was Villcacoto that saved them. In the next chapter the sun dies for five days, and mortars and grindstones begin to eat people. The manuscript is in the National Library of Spain.", "es": "El Manuscrito de Huarochirí es el único libro de su época que cuenta por extenso la religión de un pueblo andino en quechua, su propia lengua. Quien lo escribió, sin dar su nombre, era un cristiano de la región, y dice abiertamente que duda. Nosotros los cristianos creemos que era el tiempo del Diluvio, comenta tras el relato, pero ellos dicen que los salvó el Villcacoto. En el capítulo siguiente el sol muere por cinco días, y los morteros y batanes empiezan a comerse a la gente. El manuscrito está en la Biblioteca Nacional de España." },
+          "wiki": { "en": "Huarochirí Manuscript", "es": "Manuscrito de Huarochirí" }
+        },
+        {
+          "id": "canari-macaws",
+          "name": { "en": "The children of the macaw", "es": "Los hijos de la guacamaya" },
+          "icon": "🦜",
+          "date": "1575",
+          "at": [-78.8747, -2.5403],
+          "cat": "flood",
+          "type": "work",
+          "place": { "en": "Cañar and Azuay, Ecuador", "es": "Cañar y Azuay, Ecuador" },
+          "country": "ECU",
+          "text": { "en": "Two Cañari brothers sit out the flood on a hill that grows as the water does. Afterwards somebody cooks for them in secret: two macaws with the faces of women, dressed as Cañari.", "es": "Dos hermanos cañaris pasan el diluvio en un cerro que crece junto con el agua. Después alguien les cocina en secreto: dos guacamayas con cara de mujer, vestidas como cañaris." },
+          "details": { "en": "The brothers hide and wait. They catch the smaller bird, and from her come six sons and daughters and all the Cañari. She also brings the seeds they sow. Molina, who wrote this down in Cuzco in the 1570s, adds that the people held the mountain sacred and prized macaw feathers for their feasts. The Cañari, whose land the Incas had conquered not long before the Spanish came, live today in the highlands of southern Ecuador and still tell of the macaws, whose picture can be seen on murals, schools and dance costumes.", "es": "Los hermanos se esconden y esperan. Atrapan a la más pequeña, y de ella nacen seis hijos e hijas y todos los cañaris. Ella trae también las semillas que siembran. Molina, que lo anotó en el Cuzco en la década de 1570, añade que la gente tenía el cerro por sagrado y apreciaba las plumas de guacamaya para sus fiestas. Los cañaris, cuya tierra habían conquistado los incas poco antes de que llegaran los españoles, viven hoy en la sierra sur de Ecuador y siguen contando de las guacamayas, que se ven en murales, escuelas y trajes de baile." },
+          "wiki": { "en": "Cañari", "es": "Cañari" }
+        },
+        {
+          "id": "trentren-caicai",
+          "name": { "en": "Trentren and Caicai", "es": "Trentren y Caicai" },
+          "icon": "🐍",
+          "date": "1674",
+          "at": [-73.2, -38.73],
+          "cat": "flood",
+          "type": "work",
+          "place": { "en": "Wallmapu (Araucanía), Chile", "es": "Wallmapu (La Araucanía), Chile" },
+          "country": "CHL",
+          "text": { "en": "For the Mapuche, Caicai, serpent of the water, made the sea rise, and Trentren, serpent of the land, raised the hills. Those whom the water caught turned into fish and rocks.", "es": "Para los mapuches, Caicai, la serpiente del agua, hizo subir el mar, y Trentren, la serpiente de la tierra, levantó los cerros. A quienes alcanzó el agua se convirtieron en peces y rocas." },
+          "details": { "en": "Rosales finished his history of Chile in 1674, after decades among the Mapuche, and his is the first full account. He reports that nobody could agree how many people were saved, that families named after fish were said to descend from the drowned, and that hills called Trentren were kept in mind in case the sea came again. That was wise: in 1960 the strongest earthquake ever measured, of magnitude 9.5, struck this coast and sent waves over it. The Mapuche, more than a million and a half people, tell the story today as the founding of their world, and many hills keep the name.", "es": "Rosales terminó su historia de Chile en 1674, tras décadas entre los mapuches, y el suyo es el primer relato completo. Cuenta que nadie se ponía de acuerdo en cuántos se salvaron, que de los ahogados se decían descendientes las familias con nombre de pez, y que los cerros llamados Trentren se tenían presentes por si el mar volvía. Era sensato: en 1960 el terremoto más fuerte jamás medido, de magnitud 9,5, sacudió esta costa y lanzó olas sobre ella. Los mapuches, más de un millón y medio de personas, cuentan hoy esta historia como la fundación de su mundo, y muchos cerros conservan el nombre." },
+          "wiki": { "en": "Legend of Trentren Vilu and Caicai Vilu", "es": "Trentren Vilu y Caicai Vilu" }
+        },
+        {
+          "id": "bochica-tequendama",
+          "name": { "en": "Bochica opens the rock", "es": "Bochica abre la roca" },
+          "icon": "🌈",
+          "date": "1625",
+          "at": [-74.2928, 4.5756],
+          "cat": "flood",
+          "type": "place",
+          "place": { "en": "Tequendama Falls, Soacha, Colombia", "es": "Salto del Tequendama, Soacha, Colombia" },
+          "country": "COL",
+          "text": { "en": "When the god Chibchacum drowned the plain of Bogotá, says a Muisca story, old Bochica came on a rainbow and struck the rock with his staff. The water still falls there, 130 metres.", "es": "Cuando el dios Chibchacum inundó la sabana de Bogotá, dice un relato muisca, el viejo Bochica llegó en un arco iris y golpeó la roca con su vara. El agua cae allí todavía, 130 metros." },
+          "details": { "en": "The friar Pedro Simón wrote it down in the 1620s. Chibchacum was punished: he must carry the Earth on his shoulders, and when he shifts the weight it quakes. The plain really was a lake, high in the Andes, but it drained tens of thousands of years ago, before people are known to have lived there. So the tale may be a clever reading of a flat, marshy plain with one narrow way out, not a memory. Bochica's white beard and his sermons pleased the friars, who took him for an apostle; how much of him they added nobody can now measure. Muisca communities live around Bogotá today.", "es": "Lo anotó el fraile Pedro Simón en la década de 1620. Chibchacum recibió su castigo: carga la Tierra sobre los hombros, y cuando cambia el peso de lado hay temblor. La sabana fue de verdad un lago, en lo alto de los Andes, pero se vació hace decenas de miles de años, antes de que se sepa de gente allí. Así que el relato puede ser una lectura inteligente de una llanura plana y pantanosa con una sola salida estrecha, no un recuerdo. La barba blanca de Bochica y sus sermones gustaron a los frailes, que lo tomaron por un apóstol; cuánto le agregaron ya nadie puede medirlo. Hoy hay comunidades muiscas alrededor de Bogotá." },
+          "wiki": { "en": "Tequendama Falls", "es": "Salto del Tequendama" }
+        }
+      ]
+    },
+    {
+      "date": "1823-08-31",
+      "title": { "en": "The sermon at Kailua", "es": "El sermón de Kailua" },
+      "text": { "en": "Missionaries carried Noah round the world and asked everyone about the flood. Sometimes they were told an old story, sometimes their own came back to them in new clothes.", "es": "Los misioneros llevaron a Noé por todo el mundo y preguntaron a todos por el diluvio. A veces les contaban un relato antiguo; otras, el suyo volvía a ellos con ropa nueva." },
+      "details": { "en": "On Sunday 31 August 1823 William Ellis preached about Noah to some 800 people at Kailua, on the island of Hawaiʻi. Afterwards several asked him to stay. Their fathers, they said, had told them that the sea once covered everything but the top of Mauna Kea, where two people were saved; but of a ship, or of Noah, they had never heard. It is a rare moment: we can hear the two tales meet. Fifty years later the Hawaiian flood had an ark, three sons and a rainbow. Elsewhere it is harder to tell. In 1918 James Frazer filled a long chapter with floods from every continent, and noted that he could find hardly any in Africa. He concluded that some came from missionaries, a few were borrowed long before, and most grew at home, out of real water: tidal waves, burst lakes, rivers in spate, and sea shells found on a hill.", "es": "El domingo 31 de agosto de 1823 William Ellis predicó sobre Noé ante unas 800 personas en Kailua, en la isla de Hawái. Después varios le pidieron que se quedara. Sus padres, dijeron, les habían contado que una vez el mar lo cubrió todo menos la cima del Mauna Kea, donde se salvaron dos personas; pero de un barco, o de Noé, nunca habían oído. Es un momento raro: podemos oír cómo se encuentran los dos relatos. Cincuenta años después el diluvio hawaiano tenía arca, tres hijos y arco iris. En otros lados es más difícil saberlo. En 1918 James Frazer llenó un largo capítulo con diluvios de todos los continentes, y observó que en África casi no hallaba ninguno. Concluyó que algunos venían de misioneros, unos pocos eran préstamos antiguos, y la mayoría había nacido en casa, de agua verdadera: maremotos, lagos que revientan, ríos crecidos y conchas marinas halladas en un cerro." },
+      "camera": { "lon": 167, "lat": 8, "zoom": 1.27 },
+      "places": [
+        {
+          "id": "kai-a-kahinalii",
+          "name": { "en": "The sea of Kahinaliʻi", "es": "El mar de Kahinaliʻi" },
+          "icon": "🌊",
+          "date": "1823",
+          "at": [-155.994, 19.639],
+          "cat": "flood",
+          "type": "event",
+          "place": { "en": "Kailua-Kona, Hawaiʻi, USA", "es": "Kailua-Kona, Hawái, EE. UU." },
+          "country": "USA",
+          "text": { "en": "Hawaiians had their own name for the great flood: Kai a Kahinaliʻi. The governor of the island listened to the missionary and doubted that his people could descend from Noah.", "es": "Los hawaianos tenían su propio nombre para la gran inundación: Kai a Kahinaliʻi. El gobernador de la isla escuchó al misionero y dudó de que su pueblo pudiera descender de Noé." },
+          "details": { "en": "The sea of Kahinaliʻi also belongs to the family of Pele, the goddess of the volcanoes: in one chant her mother comes with her as a great wave. The Hawaiian scholars and Martha Beckwith, who gathered their writings in 1940, saw that the word can mean a tsunami, or in a figure of speech the fall of chiefs, for hina is to fall and aliʻi are the chiefs. The islands are struck by waves from Alaska, Chile and Japan, and by land that sinks when the volcanoes move. A sea that comes ashore needed no missionary.", "es": "El mar de Kahinaliʻi pertenece también a la familia de Pele, la diosa de los volcanes: en un canto su madre la acompaña hecha una gran ola. Los eruditos hawaianos, y Martha Beckwith, que reunió sus escritos en 1940, vieron que la palabra puede significar un tsunami o, en sentido figurado, la caída de los jefes, porque hina es caer y aliʻi son los jefes. A las islas llegan olas de Alaska, Chile y Japón, y la costa se hunde cuando los volcanes se mueven. Un mar que entra en tierra no necesitaba misioneros." },
+          "quote": {
+            "text": "... they said they had never before heard of a ship, or of Noah, having always been accustomed to call it the kai a Kahinárii.",
+            "lang": "en",
+            "means": { "en": "... they said they had never before heard of a ship, or of Noah, having always been accustomed to call it the kai a Kahinárii.", "es": "... dijeron que nunca antes habían oído hablar de un barco, ni de Noé, y que siempre lo habían llamado kai a Kahinárii." },
+            "from": { "en": "William Ellis, Narrative of a Tour through Hawaii, 1826", "es": "William Ellis, relato de su viaje por Hawái, 1826" },
+            "free": true
+          },
+          "wiki": { "en": "Kailua-Kona, Hawaii", "es": "Kailua (condado de Hawái)" }
+        },
+        {
+          "id": "nuu-mauna-kea",
+          "name": { "en": "Nuʻu and his chiefly boat", "es": "Nuʻu y su barco de jefe" },
+          "icon": "🛶",
+          "date": "1878",
+          "at": [-155.4681, 19.8207],
+          "cat": "flood",
+          "type": "work",
+          "place": { "en": "Mauna Kea, Hawaiʻi, USA", "es": "Mauna Kea, Hawái, EE. UU." },
+          "country": "USA",
+          "text": { "en": "In Abraham Fornander's book of 1878 Nuʻu builds a great canoe with a house on it and lands on Mauna Kea with his wife, his three sons and their wives. He thanks the Moon by mistake, and a god corrects him.", "es": "En el libro de Abraham Fornander de 1878, Nuʻu construye una gran canoa con una casa encima y llega al Mauna Kea con su esposa, sus tres hijos y las esposas de ellos. Da gracias a la Luna por error, y un dios lo corrige." },
+          "details": { "en": "Fornander, a Swede who became a Hawaiian judge, thought that Hawaiians had brought the story from the ancient Near East. Few agree today. The old chant he prints speaks of the sea rising, not of a boat. His helpers and other writers of the time, such as Kepelino, were Hawaiian Christians who had grown up with the Bible and were proud to show that their own people had known these things too. Beckwith wrote in 1940 that the version told to missionaries strains after the Bible, though the name Nuʻu is old. A borrowed detail is not a lie: it shows what people did with a new book.", "es": "Fornander, un sueco que llegó a ser juez en Hawái, creía que los hawaianos habían traído el relato del antiguo Oriente. Hoy pocos lo aceptan. El canto antiguo que imprime habla del mar que sube, no de un barco. Sus ayudantes y otros autores de la época, como Kepelino, eran cristianos hawaianos criados con la Biblia y orgullosos de mostrar que su pueblo también había sabido estas cosas. Beckwith escribió en 1940 que la versión contada a los misioneros fuerza el parecido con la Biblia, aunque el nombre de Nuʻu es antiguo. Un detalle prestado no es una mentira: muestra qué hizo la gente con un libro nuevo." },
+          "wiki": { "en": "Nuʻu", "es": "" }
+        },
+        {
+          "id": "miao-gourd-flood",
+          "name": { "en": "Sister and brother in a gourd", "es": "Hermana y hermano en una calabaza" },
+          "icon": "🎃",
+          "date": "1911",
+          "at": [107.98, 26.57],
+          "cat": "flood",
+          "type": "work",
+          "place": { "en": "Guizhou, China", "es": "Guizhou, China" },
+          "country": "CHN",
+          "text": { "en": "In songs of the Miao, or Hmong, Thunder quarrels with his brother and drowns the earth. A brother and sister float in a gourd or a wooden drum, and must decide whether they may marry.", "es": "En los cantos de los miao, o hmong, el Trueno se pelea con su hermano y ahoga la tierra. Un hermano y una hermana flotan en una calabaza o un tambor de madera, y deben decidir si pueden casarse." },
+          "details": { "en": "The missionary Samuel Clarke printed several versions in 1911 and noticed what they share: always just two survivors, a sister and a brother. She refuses, then asks for a sign: two millstones rolled down two hills must come to rest one on the other. In one telling he cheats, with a second pair hidden in the valley. Their child has no arms or legs; cut up and scattered, it becomes the peoples of the land. Tales like it are told by many groups in southern China, Vietnam, Laos and Thailand, where big gourds are floats, bottles and seed boxes. Few doubt that this family of stories is local, though some tellers had by then put Noah's sons into it.", "es": "El misionero Samuel Clarke imprimió varias versiones en 1911 y notó lo que tienen en común: siempre hay solo dos sobrevivientes, una hermana y un hermano. Ella se niega y luego pide una señal: dos piedras de molino echadas a rodar por dos cerros deben quedar una sobre otra. En una versión él hace trampa, con otro par escondido en el valle. Su hijo nace sin brazos ni piernas; cortado y esparcido, se vuelve los pueblos de la tierra. Relatos parecidos cuentan muchos grupos del sur de China, Vietnam, Laos y Tailandia, donde las calabazas grandes sirven de flotador, botella y caja de semillas. Pocos dudan de que esta familia de relatos sea local, aunque algunos narradores ya habían metido en ella a los hijos de Noé." },
+          "wiki": { "en": "Miao people", "es": "Miao" }
+        },
+        {
+          "id": "raiatea-ruahatu",
+          "name": { "en": "A hook in the god's hair", "es": "Un anzuelo en el pelo del dios" },
+          "icon": "🪝",
+          "date": "1829",
+          "at": [-151.36, -16.82],
+          "cat": "flood",
+          "type": "work",
+          "place": { "en": "Raʻiātea, French Polynesia", "es": "Raiatea, Polinesia Francesa" },
+          "country": "PYF",
+          "text": { "en": "A fisherman drops his line in a forbidden place and hooks the hair of Ruahatu, god of the sea. The angry god drowns the island, but lets the man and his family wait on a tiny reef islet.", "es": "Un pescador echa la línea en un lugar prohibido y engancha el pelo de Ruahatu, dios del mar. El dios, furioso, ahoga la isla, pero deja que el hombre y su familia esperen en un islote del arrecife." },
+          "wiki": { "en": "Raʻiātea", "es": "Raiatea" }
+        }
+      ]
+    },
+    {
+      "date": "1831-02-18",
+      "title": { "en": "A geologist takes it back", "es": "Un geólogo se desdice" },
+      "text": { "en": "European scholars searched the rocks for Noah's flood for more than a century. The same people, many of them clergymen, then found that the gravel told of many ages, and later of ice.", "es": "Los sabios europeos buscaron el diluvio de Noé en las rocas durante más de un siglo. Los mismos, muchos de ellos clérigos, hallaron después que la grava hablaba de muchas edades y, más tarde, de hielo." },
+      "details": { "en": "Fossil shells lie on mountain tops, and the Flood was the obvious reason. Not everyone was convinced: about 1508 Leonardo da Vinci worked out in a notebook how slowly a cockle walks, and concluded that it could not reach the hills of northern Italy from the sea in forty days. Later naturalists collected fossils as 'relics of the Deluge'. But the shells lay in many layers, one above another, with land and sea by turns, and one flood cannot do that. What finally looked like flood mud, the loose clay and boulders spread over northern Europe, turned out to have been dropped by glaciers. On 18 February 1831 the Reverend Adam Sedgwick, leaving the chair of the Geological Society in London, publicly read his 'recantation'. Neither he nor William Buckland, also a priest, gave up his faith. Today geologists of every religion and none agree: rocks record thousands of floods, and no single one that covered the Earth.", "es": "Hay conchas fósiles en las cimas de las montañas, y el Diluvio era la razón evidente. No todos quedaron convencidos: hacia 1508 Leonardo da Vinci calculó en un cuaderno lo despacio que anda un berberecho, y concluyó que no podía llegar del mar a los cerros del norte de Italia en cuarenta días. Naturalistas posteriores juntaban fósiles como «reliquias del Diluvio». Pero las conchas estaban en muchas capas, unas sobre otras, con tierra y mar por turnos, y un solo diluvio no puede hacer eso. Lo que por fin parecía barro del diluvio, la arcilla suelta y las rocas esparcidas por el norte de Europa, resultó haberlo dejado el hielo de los glaciares. El 18 de febrero de 1831 el reverendo Adam Sedgwick, al dejar la presidencia de la Sociedad Geológica de Londres, leyó en público su «retractación». Ni él ni William Buckland, también sacerdote, perdieron la fe. Hoy los geólogos de todas las religiones y de ninguna coinciden: las rocas guardan miles de inundaciones, y ninguna que cubriera la Tierra entera." },
+      "camera": { "lon": 4, "lat": 50.4, "zoom": 6 },
+      "places": [
+        {
+          "id": "homo-diluvii-testis",
+          "name": { "en": "The man who saw the Flood", "es": "El hombre que vio el Diluvio" },
+          "icon": "🦎",
+          "date": "1726",
+          "at": [8.888, 47.664],
+          "cat": "hoax",
+          "type": "fossil",
+          "place": { "en": "Öhningen, Germany (now in Haarlem)", "es": "Öhningen, Alemania (hoy en Haarlem)" },
+          "country": "DEU",
+          "text": { "en": "In 1726 the Swiss doctor Johann Jakob Scheuchzer announced the skeleton of a sinner drowned in the Flood. It was a giant salamander, about a metre long.", "es": "En 1726 el médico suizo Johann Jakob Scheuchzer anunció el esqueleto de un pecador ahogado en el Diluvio. Era una salamandra gigante, de cerca de un metro." },
+          "details": { "en": "He called it Homo diluvii testis, 'the man who witnessed the Flood', printed its portrait at life size and hung a rhyme on it to warn the wicked. The Teylers Museum in Haarlem bought it in 1802. In 1811 the great anatomist Georges Cuvier came with a needle, scraped the stone away in front of witnesses and uncovered two short front legs, just where he had said that they would be. The animal lived in a warm lake many millions of years ago. Its relatives still live in rivers of China and Japan. The species now bears its mistaken finder's name: Andrias scheuchzeri. It is still on show.", "es": "Lo llamó Homo diluvii testis, «el hombre testigo del Diluvio», imprimió su retrato a tamaño natural y le colgó unos versos para advertir a los malvados. El Museo Teyler de Haarlem lo compró en 1802. En 1811 el gran anatomista Georges Cuvier llegó con una aguja, raspó la piedra ante testigos y descubrió dos patas delanteras cortas, justo donde había dicho que estarían. El animal vivió en un lago cálido hace muchos millones de años. Sus parientes viven aún en ríos de China y Japón. La especie lleva hoy el nombre de quien se equivocó: Andrias scheuchzeri. Sigue en exhibición." },
+          "wiki": { "en": "Andrias scheuchzeri", "es": "Andrias scheuchzeri" }
+        },
+        {
+          "id": "kirkdale-cave",
+          "name": { "en": "The hyenas of Yorkshire", "es": "Las hienas de Yorkshire" },
+          "icon": "🦴",
+          "date": "1821",
+          "at": [-0.9617, 54.2633],
+          "cat": "find",
+          "type": "fossil",
+          "place": { "en": "Kirkdale, North Yorkshire, England", "es": "Kirkdale, Yorkshire del Norte, Inglaterra" },
+          "country": "GBR",
+          "text": { "en": "Quarrymen found a cave full of bones: elephant, hippopotamus, rhinoceros. Washed in by the Flood? William Buckland showed that hyenas had lived there and dragged their dinner home.", "es": "Unos canteros hallaron una cueva llena de huesos: elefante, hipopótamo, rinoceronte. ¿Los arrastró el Diluvio? William Buckland mostró que allí habían vivido hienas que se llevaban la cena a casa." },
+          "details": { "en": "Buckland, an Oxford professor and a clergyman with a famous sense of humour, watched a menagerie's hyena crack ox bones and compared the splinters. They matched. The Royal Society gave him its Copley Medal, and visitors laughed at a cartoon of him crawling into the den. He still thought that the mud on top came from Noah's flood, and said so in a splendid book, Reliquiae Diluvianae, of 1823. Within fifteen years he had changed his mind, and he became one of the first in Britain to accept that ice had once covered its hills. The bones are about 120,000 years old, from a warm time between two ice ages.", "es": "Buckland, profesor de Oxford y clérigo con un humor famoso, observó cómo la hiena de una casa de fieras rompía huesos de buey y comparó las astillas. Coincidían. La Royal Society le dio la medalla Copley, y circuló una caricatura de él entrando a gatas en la guarida. Todavía creía que el barro de encima venía del diluvio de Noé, y lo dijo en un libro espléndido, Reliquiae Diluvianae, de 1823. En menos de quince años había cambiado de idea, y fue de los primeros en Gran Bretaña en aceptar que el hielo había cubierto sus cerros. Los huesos tienen unos 120 000 años, de una época cálida entre dos glaciaciones." },
+          "wiki": { "en": "Kirkdale Cave", "es": "" }
+        },
+        {
+          "id": "sedgwick-recants",
+          "name": { "en": "Adam Sedgwick", "es": "Adam Sedgwick" },
+          "icon": "🔨",
+          "date": "1831",
+          "life": ["1785-03-22", "1873-01-27"],
+          "at": [-0.117, 51.511],
+          "cat": "person",
+          "type": "person",
+          "place": { "en": "Geological Society, Somerset House, London, England", "es": "Sociedad Geológica, Somerset House, Londres, Inglaterra" },
+          "country": "GBR",
+          "text": { "en": "He had taught that the gravel of Europe was left by the Flood. Then he compared the gravels, saw that they were not of one age, and said so from the chair, in front of everyone.", "es": "Había enseñado que la grava de Europa la dejó el Diluvio. Luego comparó las gravas, vio que no eran de una misma época y lo dijo desde la presidencia, delante de todos." },
+          "details": { "en": "The professor at Cambridge explained how the mistake had been made. Scholars had seen marks of floods in many countries, had a flood in their sacred history, and had joined the two before checking whether the marks were of the same time. He called the idea a philosophic heresy that he had himself helped to spread. In the summer of that same year he took a student walking in Wales to teach him to read rocks: Charles Darwin. The two stayed friends, though the old man was pained by On the Origin of Species.", "es": "El profesor de Cambridge explicó cómo se había cometido el error. Los sabios habían visto huellas de inundaciones en muchos países, tenían un diluvio en su historia sagrada y habían unido las dos cosas sin comprobar si las huellas eran de la misma época. Llamó a la idea una herejía filosófica que él mismo había ayudado a difundir. En el verano de ese mismo año llevó a un estudiante a caminar por Gales para enseñarle a leer las rocas: Charles Darwin. Siguieron siendo amigos, aunque al viejo le dolió El origen de las especies." },
+          "quote": {
+            "text": "I think it right, as one of my last acts before I quit this Chair, thus publicly to read my recantation.",
+            "lang": "en",
+            "means": { "en": "I think it right, as one of my last acts before I quit this Chair, thus publicly to read my recantation.", "es": "Creo justo, como uno de mis últimos actos antes de dejar esta presidencia, leer así en público mi retractación." },
+            "from": { "en": "Address to the Geological Society, 18 February 1831", "es": "Discurso ante la Sociedad Geológica, 18 de febrero de 1831" },
+            "free": true
+          },
+          "wiki": { "en": "Adam Sedgwick", "es": "Adam Sedgwick" }
+        }
+      ]
+    },
+    {
+      "date": "1872-12-03",
+      "title": { "en": "The tablet that shook London", "es": "La tablilla que sacudió Londres" },
+      "text": { "en": "A self-taught engraver at the British Museum finds the flood on a clay tablet, older than the Bibles on his shelves. On 3 December 1872 he reads it out, with the prime minister in the room.", "es": "Un grabador autodidacta del Museo Británico encuentra el diluvio en una tablilla de arcilla, más antigua que las Biblias de su estante. El 3 de diciembre de 1872 la lee en voz alta, con el primer ministro en la sala." },
+      "details": { "en": "George Smith had left school at fourteen to engrave banknotes, and spent his lunch hours in front of the Assyrian cases until the museum gave him a job. The tablets from Nineveh had lain in boxes for almost twenty years. Reading that a ship had come to rest on a mountain and that a dove had flown out and come back, he knew at once what he had. Newspapers rejoiced: the Bible was proved true. Others said: the Bible was proved a copy. Both had run ahead. The tablet showed that the story was older and wider than anyone in Europe had known, and nothing about whether it had happened. A century and a half later the quarrel has cooled. Many synagogues, seminaries and universities now read the two texts side by side, to see what each one wanted to say.", "es": "George Smith había dejado la escuela a los catorce años para grabar billetes, y pasaba la hora del almuerzo ante las vitrinas asirias, hasta que el museo le dio trabajo. Las tablillas de Nínive llevaban casi veinte años en cajas. Al leer que un barco se había posado en un monte y que una paloma había salido y vuelto, supo enseguida lo que tenía. Los periódicos se alegraron: la Biblia quedaba probada. Otros dijeron: queda probado que la Biblia es una copia. Todos se habían adelantado. La tablilla mostraba que el relato era más viejo y más extendido de lo que nadie en Europa sabía, y nada sobre si había ocurrido. Siglo y medio después la pelea se ha enfriado. Muchas sinagogas, seminarios y universidades leen hoy los dos textos juntos, para ver qué quería decir cada uno." },
+      "camera": { "lon": 21, "lat": 44, "zoom": 2.8 },
+      "places": [
+        {
+          "id": "george-smith",
+          "name": { "en": "George Smith", "es": "George Smith" },
+          "icon": "🔎",
+          "date": "1872",
+          "life": ["1840-03-26", "1876-08-19"],
+          "at": [-0.1269, 51.5194],
+          "cat": "person",
+          "type": "person",
+          "place": { "en": "British Museum, London, England", "es": "Museo Británico, Londres, Inglaterra" },
+          "country": "GBR",
+          "text": { "en": "The engraver who taught himself cuneiform was the first person in some two thousand years to read of Uta-napishti. He died at 36 in Aleppo, on his way home from a third expedition.", "es": "El grabador que aprendió solo la escritura cuneiforme fue el primero en unos dos mil años en leer sobre Uta-napishti. Murió a los 36 en Alepo, de regreso de una tercera expedición." },
+          "details": { "en": "A famous anecdote says that he was so excited when the cleaned tablet was handed to him that he ran round the room and began to take off his clothes. It was first told in print half a century later by E. A. Wallis Budge, a colleague who had not been there, so it may be museum gossip. What is certain is the speed of his work: in about ten years he helped to read Assyrian history, published the Babylonian creation poem as well as the flood, and made mistakes that he corrected himself. He left a widow and small children, who lived on a government pension.", "es": "Una anécdota famosa dice que, cuando le entregaron la tablilla ya limpia, se emocionó tanto que corrió por la sala y empezó a quitarse la ropa. La publicó medio siglo después E. A. Wallis Budge, un colega que no había estado allí, así que puede ser chisme de museo. Lo seguro es la rapidez de su trabajo: en unos diez años ayudó a leer la historia asiria, publicó el poema babilónico de la creación además del diluvio, y cometió errores que él mismo corrigió. Dejó una viuda e hijos pequeños, que vivieron de una pensión del gobierno." },
+          "wiki": { "en": "George Smith (Assyriologist)", "es": "George Smith (asiriólogo)" }
+        },
+        {
+          "id": "smith-at-nineveh",
+          "name": { "en": "Looking for the missing lines", "es": "En busca de las líneas perdidas" },
+          "icon": "⛏️",
+          "date": "1873-05",
+          "at": [43.1528, 36.3594],
+          "cat": "find",
+          "type": "event",
+          "place": { "en": "Kuyunjik, Nineveh, Mosul, Iraq", "es": "Kuyunjik, Nínive, Mosul, Irak" },
+          "country": "IRQ",
+          "text": { "en": "A London newspaper paid Smith to go and dig for the gap in the story. Within days, in a mound of thousands of pieces, he picked up a fragment with the order to build the boat.", "es": "Un diario de Londres le pagó a Smith para que fuera a cavar en busca del hueco del relato. A los pocos días, en un montículo con miles de pedazos, recogió un fragmento con la orden de construir el barco." },
+          "details": { "en": "It seems too good to be true, and it half was: the piece later proved to belong to another poem of the flood, that of Atrahasis. The Daily Telegraph, which had offered 1,000 guineas, had its headline and called him home. The library itself had been found twenty years earlier by Hormuzd Rassam, an Assyrian from Mosul, who got little thanks for it: British writers of the time often gave the credit to his English colleagues. Mosul's own people lost much more in 2015 and 2016, when the group calling itself Islamic State tore down gates and walls of Nineveh; some have since been rebuilt.", "es": "Parece demasiado bueno para ser cierto, y lo era a medias: resultó que el pedazo era de otro poema del diluvio, el de Atrahasis. El Daily Telegraph, que había ofrecido 1000 guineas, ya tenía su titular y lo hizo volver. La biblioteca la había hallado veinte años antes Hormuzd Rassam, un asirio de Mosul al que se le agradeció poco: los autores británicos de la época solían dar el mérito a sus colegas ingleses. La propia gente de Mosul perdió mucho más en 2015 y 2016, cuando el grupo que se llama Estado Islámico derribó puertas y murallas de Nínive; algunas se han reconstruido desde entonces." },
+          "wiki": { "en": "Nineveh", "es": "Nínive" }
+        },
+        {
+          "id": "babel-bibel",
+          "name": { "en": "Babylon used as a weapon", "es": "Babilonia usada como arma" },
+          "icon": "⚠️",
+          "date": "1902-01-13",
+          "at": [13.395, 52.5176],
+          "cat": "event",
+          "type": "event",
+          "place": { "en": "Sing-Akademie, Berlin, Germany", "es": "Sing-Akademie, Berlín, Alemania" },
+          "country": "DEU",
+          "text": { "en": "Before the Kaiser, Friedrich Delitzsch claimed that the best of the Bible came from Babylon. Later he used the idea to attack Jews, and asked Christians to drop the Old Testament.", "es": "Ante el káiser, Friedrich Delitzsch sostuvo que lo mejor de la Biblia venía de Babilonia. Más tarde usó la idea para atacar a los judíos, y pidió a los cristianos dejar el Antiguo Testamento." },
+          "details": { "en": "The lecture, 'Babel und Bibel', started as a lesson about tablets and became a public storm. Hundreds of articles and pamphlets answered it. Jewish scholars replied that a story changed so deeply is no copy, and that the changes, one God, justice, a promise, are the point. By 1920 Delitzsch was calling the Hebrew Bible 'the great deception', and such words found a welcome among people who would soon come to power. A likeness between two tales is a fact to study. It says nothing about the worth of a people, and it has been made to say so more than once.", "es": "La conferencia, «Babel und Bibel», empezó como una lección sobre tablillas y se volvió una tormenta pública. Le respondieron cientos de artículos y folletos. Los estudiosos judíos contestaron que un relato cambiado tan a fondo no es una copia, y que los cambios, un solo Dios, la justicia, una promesa, son lo esencial. Hacia 1920 Delitzsch llamaba a la Biblia hebrea «el gran engaño», y esas palabras fueron bien recibidas por gente que pronto llegaría al poder. El parecido entre dos relatos es un dato para estudiar. No dice nada sobre el valor de un pueblo, y más de una vez se le ha hecho decirlo." },
+          "wiki": { "en": "Friedrich Delitzsch", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1929-03",
+      "title": { "en": "Mud at Ur", "es": "Barro en Ur" },
+      "text": { "en": "Leonard Woolley digs below the royal graves of Ur and hits clean river mud, some three metres of it. 'The Flood', say the newspapers. Then other cities turn up floods of other dates.", "es": "Leonard Woolley cava bajo las tumbas reales de Ur y da con barro de río limpio, unos tres metros. «El Diluvio», dicen los periódicos. Luego otras ciudades muestran inundaciones de otras fechas." },
+      "details": { "en": "It was a fair idea. Above the mud lay the pots of one people, below it the pots of another; something had come between them. Woolley told the press in 1929 that this was the flood behind the Sumerian story and so behind Noah's: not the whole Earth, but the whole world of those who lived there. Kish, farther north, had flood layers too, and in 1931 Erich Schmidt found one at Shuruppak, the very city of the flood hero. When the finds were dated, the picture fell apart. The mud at Ur is far older than that at Shuruppak, which is of about 2900 BC; Kish has several floods; and Eridu, a morning's walk from Ur, has none. So the rivers drowned cities, more than once and never all together. Did one of those days start the story? Many think that Shuruppak is the best candidate. Nobody can prove it.", "es": "Era una idea razonable. Sobre el barro estaban las vasijas de un pueblo y debajo las de otro; algo se había interpuesto. Woolley dijo a la prensa en 1929 que era el diluvio que hay detrás del relato sumerio y, por tanto, del de Noé: no toda la Tierra, pero sí todo el mundo de quienes vivían allí. Kish, más al norte, tenía también capas de inundación, y en 1931 Erich Schmidt halló una en Shuruppak, la ciudad misma del héroe del diluvio. Al fechar los hallazgos, el cuadro se deshizo. El barro de Ur es mucho más viejo que el de Shuruppak, que es de hacia 2900 a. C.; Kish tiene varias inundaciones; y Eridu, a una mañana a pie de Ur, ninguna. Los ríos ahogaron ciudades, más de una vez y nunca todas juntas. ¿Empezó el relato uno de esos días? Muchos creen que Shuruppak es la mejor candidata. Nadie puede probarlo." },
+      "camera": { "lon": 45.4, "lat": 31.7, "zoom": 12 },
+      "places": [
+        {
+          "id": "ur-flood-pit",
+          "name": { "en": "The flood pit at Ur", "es": "El pozo del diluvio en Ur" },
+          "icon": "🕳️",
+          "date": "1929",
+          "at": [46.1031, 30.9626],
+          "cat": "find",
+          "type": "site",
+          "place": { "en": "Ur (Tell el-Muqayyar), Iraq", "es": "Ur (Tell el-Muqayyar), Irak" },
+          "country": "IRQ",
+          "text": { "en": "Woolley's workmen thought that they had reached the bottom. He told them to dig on, and after some three metres of empty silt, flints and painted pots came up again.", "es": "Los obreros de Woolley creían haber llegado al fondo. Él les dijo que siguieran, y tras unos tres metros de limo vacío volvieron a salir sílex y vasijas pintadas." },
+          "details": { "en": "His book tells how two of his staff could not explain it, and how his wife Katharine passed by, looked in and said that of course it was the Flood. The son of a clergyman, Woolley knew what the word would do in the newspapers, and the money for digging came partly from the public. He dug a much larger pit the next winter to make sure: 14 metres long, going down below sea level. He was careful to say that only the lower valley had been under water, but the headline was stronger than the footnote. The pit has partly fallen in; people still ask to see it.", "es": "Su libro cuenta que dos de sus ayudantes no supieron explicarlo, y que su esposa Katharine pasó, miró y dijo que era, claro, el Diluvio. Hijo de un clérigo, Woolley sabía el efecto que tendría la palabra en los periódicos, y parte del dinero para excavar venía del público. El invierno siguiente abrió un pozo mucho más grande para asegurarse, hasta por debajo del nivel del mar. Tuvo cuidado de decir que solo el valle bajo había estado bajo el agua, pero el titular pudo más que la nota al pie. El pozo se ha derrumbado en parte; la gente todavía pide verlo." },
+          "wiki": { "en": "Leonard Woolley", "es": "Leonard Woolley" },
+          "whs": 1481
+        },
+        {
+          "id": "noah-of-philadelphia",
+          "name": { "en": "'Noah' in the basement", "es": "«Noé» en el sótano" },
+          "icon": "💀",
+          "date": "-4500",
+          "at": [46.11, 30.95],
+          "cat": "find",
+          "type": "fossil",
+          "place": { "en": "Ur, Iraq (now in Philadelphia)", "es": "Ur, Irak (hoy en Filadelfia)" },
+          "country": "IRQ",
+          "text": { "en": "A strong man of about fifty was buried in the flood mud of Ur some 6,500 years ago. His skeleton lay in a box without a label at the Penn Museum until 2014, when the records were put online.", "es": "A un hombre fuerte de unos cincuenta años lo enterraron en el barro de la inundación de Ur hace unos 6500 años. Su esqueleto quedó en una caja sin etiqueta del Museo Penn hasta 2014, al digitalizarse los registros." },
+          "details": { "en": "Woolley had lifted him in one piece in 1930, set in wax with the earth around him, and sent him by ship to Philadelphia. The museum's list said 'not accounted for'. Then the researcher William Hafford matched the field notes and photographs with a mystery skeleton in the basement. The team nicknamed him Noah, though Hafford remarked that Uta-napishti would fit better. He did not live through the flood that made the silt: he lived after it, and his grave was cut down into the mud. He is the oldest witness to life going on there.", "es": "Woolley lo había sacado entero en 1930, fijado con cera y con la tierra alrededor, y lo mandó por barco a Filadelfia. La lista del museo decía «sin localizar». Hasta que el investigador William Hafford unió las notas y fotos de campo con un esqueleto misterioso del sótano. El equipo lo apodó Noé, aunque Hafford comentó que Uta-napishti le iría mejor. No vivió la inundación que dejó el limo: vivió después, y su tumba se abrió en ese barro. Es el testigo más viejo de que allí la vida siguió." },
+          "wiki": { "en": "Ur", "es": "Ur" },
+          "whs": 1481
+        },
+        {
+          "id": "shuruppak-flood-layer",
+          "name": { "en": "The hero's own city", "es": "La ciudad del héroe" },
+          "icon": "🏚️",
+          "date": "-2900",
+          "at": [45.5096, 31.7775],
+          "cat": "flood",
+          "type": "site",
+          "place": { "en": "Shuruppak (Tell Fara), Iraq", "es": "Shuruppak (Tell Fara), Irak" },
+          "country": "IRQ",
+          "text": { "en": "At Shuruppak, where the poems place the man with the boat, about 60 cm of river silt cover the houses of around 2900 BC. The city was built again on top, and grew.", "es": "En Shuruppak, donde los poemas ponen al hombre del barco, unos 60 cm de limo de río cubren las casas de hacia 2900 a. C. La ciudad se volvió a construir encima, y creció." },
+          "details": { "en": "Everything seems to fit: the place, an important town in the king list, and a date before the first long texts. That is just why caution is needed. A layer of silt says that the river came; it does not say that anyone made a poem about it. Rivers here also changed their beds, and a city could be left by its water as well as drowned by it. Shuruppak later had some of the earliest libraries known, about 2600 BC, among them a father's good advice to a son called Ziusudra, with no word about a flood. The mound has been badly looted since the wars of 1991 and 2003.", "es": "Todo parece encajar: el lugar, una ciudad importante de la lista de reyes, y una fecha anterior a los primeros textos largos. Por eso mismo hay que ir con cuidado. Una capa de limo dice que vino el río; no dice que alguien hiciera un poema. Aquí los ríos también cambiaban de cauce, y el agua podía abandonar una ciudad igual que ahogarla. Shuruppak tuvo después algunas de las bibliotecas más antiguas conocidas, hacia 2600 a. C., y en ellas los buenos consejos de un padre a un hijo llamado Ziusudra, sin una palabra sobre un diluvio. El montículo fue muy saqueado desde las guerras de 1991 y 2003." },
+          "wiki": { "en": "Shuruppak", "es": "Shurupak" }
+        }
+      ]
+    },
+    {
+      "date": "1997",
+      "title": { "en": "A sea in search of a story", "es": "Un mar en busca de un relato" },
+      "text": { "en": "Two geologists say that the Mediterranean burst into the Black Sea about 5600 BC, and that Noah is the memory of it. Others drill the mud and find a far smaller rise, or none.", "es": "Dos geólogos dicen que el Mediterráneo irrumpió en el mar Negro hacia 5600 a. C., y que Noé es el recuerdo de eso. Otros perforan el barro y encuentran una subida mucho menor, o ninguna." },
+      "details": { "en": "William Ryan and Walter Pitman of Columbia University had shells and drowned beaches on their side. The Black Sea, they argued in 1997, had been a shrunken lake; then salt water broke through the Bosporus with the force of two hundred Niagaras and drove farmers out in all directions, carrying the story with them. Their book was a bestseller. In 2009 Liviu Giosan's team dated shells from the Danube delta and got a rise of 5 to 10 metres, not 50 or more. Other groups see the two seas joining gently; Ryan's side has published new cores in reply, and the size of the flood is still argued over. The leap from the sea to the story is weaker still. It has to stay alive for four thousand years without a trace, change a permanent sea into waters that go down, and move to Iraq. After the last Ice Age the sea rose about 120 metres all round the world. People lost land everywhere; mostly it went slowly.", "es": "William Ryan y Walter Pitman, de la Universidad de Columbia, tenían a su favor conchas y playas hundidas. El mar Negro, sostuvieron en 1997, era un lago encogido; luego el agua salada rompió por el Bósforo con la fuerza de doscientos Niágaras y expulsó a los agricultores en todas direcciones, con el relato a cuestas. Su libro fue un éxito de ventas. En 2009 el equipo de Liviu Giosan fechó conchas del delta del Danubio y obtuvo una subida de 5 a 10 metros, no de 50 o más. Otros grupos ven a los dos mares unirse con suavidad; el bando de Ryan ha respondido con nuevos sondeos, y el tamaño de la inundación se sigue discutiendo. El salto del mar al relato es más débil aún. Tiene que sobrevivir cuatro mil años sin dejar rastro, convertir un mar permanente en aguas que bajan, y mudarse a Irak. Tras la última glaciación el mar subió unos 120 metros en todo el mundo. La gente perdió tierra en todas partes; casi siempre, despacio." },
+      "camera": { "lon": 28, "lat": 41, "zoom": 2.25 },
+      "places": [
+        {
+          "id": "bosporus-flood-1997",
+          "name": { "en": "The waterfall at the Bosporus", "es": "La catarata del Bósforo" },
+          "icon": "🌊",
+          "date": "1997",
+          "at": [29.07, 41.12],
+          "cat": "flood",
+          "type": "event",
+          "place": { "en": "Bosporus, Istanbul, Turkey", "es": "Bósforo, Estambul, Turquía" },
+          "country": "TUR",
+          "text": { "en": "Ryan and Pitman's idea: about 7,600 years ago the sea broke through here, and the lake behind it rose by the height of a finger every hour, until the shores had moved many kilometres.", "es": "La idea de Ryan y Pitman: hace unos 7600 años el mar rompió por aquí, y el lago de atrás subió un dedo cada hora, hasta que las orillas se corrieron muchos kilómetros." },
+          "details": { "en": "What is not disputed: the Black Sea was once cut off and nearly fresh, its level was lower, and Mediterranean water and shells came in during the last ten thousand years. What is disputed: how low the lake was, whether it filled in months or over centuries, and even which way the water ran first, for some cores suggest that the lake was spilling out into the Mediterranean. The robot dives of Robert Ballard, the finder of the Titanic, photographed an old beach far below today's surface off Sinop and splendid Byzantine shipwrecks. No drowned village has been confirmed there.", "es": "Lo que no se discute: el mar Negro estuvo aislado y era casi dulce, su nivel era más bajo, y el agua y las conchas del Mediterráneo entraron en los últimos diez mil años. Lo que se discute: cuán bajo estaba el lago, si se llenó en meses o en siglos, e incluso hacia dónde corrió primero el agua, porque algunos sondeos indican que el lago se vaciaba hacia el Mediterráneo. Los robots de Robert Ballard, el que halló el Titanic, fotografiaron frente a Sinop una playa antigua muy por debajo de la superficie actual y espléndidos naufragios bizantinos. No se ha confirmado allí ninguna aldea hundida." },
+          "wiki": { "en": "Black Sea deluge hypothesis", "es": "Inundación del mar Negro" }
+        },
+        {
+          "id": "persian-gulf-valley",
+          "name": { "en": "The valley under the Gulf", "es": "El valle bajo el Golfo" },
+          "icon": "🐚",
+          "date": "-10000",
+          "at": [51.5, 27.0],
+          "cat": "flood",
+          "type": "place",
+          "place": { "en": "Persian Gulf", "es": "Golfo Pérsico" },
+          "text": { "en": "In the Ice Age the Gulf was a wide green valley with the joined Tigris and Euphrates running down it. The sea filled it between about 12,000 and 6000 BC, sometimes by a kilometre of shore in a few years.", "es": "En la Edad de Hielo el Golfo era un ancho valle verde por el que bajaban juntos el Tigris y el Éufrates. El mar lo llenó entre 12 000 y 6000 a. C., a veces un kilómetro de costa en pocos años." },
+          "details": { "en": "It is nearer to Sumer than the Black Sea, and so some researchers prefer it as the root of the flood, or of Eden. The archaeologist Jeffrey Rose wrote in 2010 of a 'Gulf Oasis' whose people were pushed up on to the shores where villages appear around 5500 BC. It is a good question for divers, and so far hardly anything has been found under water. As a source for a poem written four thousand years later it has the same trouble as every such idea: nothing in between.", "es": "Está más cerca de Sumer que el mar Negro, y por eso algunos investigadores lo prefieren como raíz del diluvio, o del Edén. El arqueólogo Jeffrey Rose escribió en 2010 sobre un «oasis del Golfo» cuya gente fue empujada hacia las orillas donde aparecen aldeas alrededor de 5500 a. C. Es una buena pregunta para los buzos, y hasta ahora casi no se ha hallado nada bajo el agua. Como fuente de un poema escrito cuatro mil años después tiene el mismo problema que todas estas ideas: nada en el medio." },
+          "wiki": { "en": "Persian Gulf", "es": "Golfo Pérsico" }
+        },
+        {
+          "id": "doggerland",
+          "name": { "en": "The drowned land nobody remembers", "es": "La tierra hundida que nadie recuerda" },
+          "icon": "🎣",
+          "date": "-6200",
+          "at": [2.5, 54.6],
+          "cat": "flood",
+          "type": "place",
+          "place": { "en": "Dogger Bank, North Sea", "es": "Banco Dogger, mar del Norte" },
+          "text": { "en": "Hunters lived where the North Sea is now. Trawlers bring up their tools, mammoth teeth and even part of a skull. The sea took the last of it by about 5000 BC, and no story is known to recall it.", "es": "Donde hoy está el mar del Norte vivían cazadores. Los pesqueros sacan sus herramientas, dientes de mamut y hasta parte de un cráneo. El mar se llevó lo último hacia 5000 a. C., y no se conoce relato que lo recuerde." },
+          "details": { "en": "In 1931 the trawler Colinda hauled up a lump of peat with a barbed point of antler in it. Since then oil companies' soundings have let scientists draw the rivers, hills and lakes of this country, now called Doggerland. About 6200 BC, when little was left of it, a huge landslide off Norway sent a tsunami over its shores. If floods always left stories, there ought to be one here. Perhaps it was lost when farmers with other languages replaced the hunters. It is a useful reminder: a true flood can vanish from memory, and a remembered flood need not be true.", "es": "En 1931 el pesquero Colinda subió un bloque de turba con una punta dentada de asta adentro. Desde entonces los sondeos de las petroleras han permitido dibujar los ríos, cerros y lagos de ese país, hoy llamado Doggerland. Hacia 6200 a. C., cuando ya quedaba poco, un enorme deslizamiento frente a Noruega lanzó un tsunami sobre sus costas. Si las inundaciones dejaran siempre relatos, aquí debería haber uno. Quizá se perdió cuando agricultores de otras lenguas reemplazaron a los cazadores. Es un recordatorio útil: una inundación verdadera puede borrarse de la memoria, y una recordada no tiene por qué ser verdadera." },
+          "wiki": { "en": "Doggerland", "es": "Doggerland" }
+        }
+      ]
+    },
+    {
+      "date": "2016-08",
+      "title": { "en": "Two old floods, one new year", "es": "Dos inundaciones antiguas, un mismo año" },
+      "text": { "en": "In 2016 scientists claim to have found the flood of Yu in a gorge on the Yellow River, and argue that Aboriginal stories remember coasts drowned more than 7,000 years ago.", "es": "En 2016 unos científicos dicen haber hallado la inundación de Yu en un cañón del río Amarillo, y otros sostienen que relatos aborígenes recuerdan costas hundidas hace más de 7000 años." },
+      "details": { "en": "The two claims look alike and are very different. In China a real burst of water was found first, and the question is whether anyone remembered it: a thousand years lie between the flood and the first line about Yu. In Australia the stories come first. Patrick Nunn and Nicholas Reid gathered them from 21 places right round the coast, each saying that the sea once came in and stayed, and looked up when the sea last stood so low. The answer was always more than 7,000 years ago. Can a story live that long? They point to families who had the duty to check each other's telling. Doubters answer that people who live by a shallow bay may work out for themselves that it was once dry, and that tales told a few hundred years ago have been seen to change fast. For the peoples concerned the point is not the date: these places are their country, and they can say how it came to be.", "es": "Las dos afirmaciones se parecen y son muy distintas. En China se halló primero una avalancha de agua real, y la pregunta es si alguien la recordó: mil años separan la inundación de la primera línea sobre Yu. En Australia primero están los relatos. Patrick Nunn y Nicholas Reid los reunieron en 21 lugares alrededor de toda la costa, en los que se dice que el mar entró una vez y se quedó, y buscaron cuándo estuvo el mar tan bajo. La respuesta fue siempre más de 7000 años. ¿Puede vivir tanto un relato? Ellos señalan a familias con el deber de corregirse unas a otras. Los que dudan responden que quien vive junto a una bahía poco profunda puede deducir que antes fue tierra seca, y que se ha visto cambiar rápido relatos de hace pocos siglos. Para los pueblos en cuestión la fecha no es lo esencial: esos lugares son su país, y ellos pueden decir cómo llegó a ser." },
+      "camera": { "lon": 121, "lat": 1, "zoom": 1.45 },
+      "places": [
+        {
+          "id": "jishi-gorge-flood",
+          "name": { "en": "The dam that burst", "es": "El dique que reventó" },
+          "icon": "💥",
+          "date": "2016-08-05",
+          "at": [102.72, 35.83],
+          "cat": "find",
+          "type": "event",
+          "place": { "en": "Jishi Gorge, Qinghai, China", "es": "Cañón de Jishi, Qinghai, China" },
+          "country": "CHN",
+          "text": { "en": "Wu Qinglong's team wrote in Science that a landslide dammed the Yellow River here and that the lake broke out about 1920 BC in one of the greatest floods of the last ten thousand years: Yu's?", "es": "El equipo de Wu Qinglong escribió en Science que un derrumbe tapó aquí el río Amarillo y que el lago se vació hacia 1920 a. C. en una de las mayores inundaciones de los últimos diez mil años. ¿La de Yu?" },
+          "details": { "en": "The date came from the bones of children killed by an earthquake at Lajia, 25 km downstream, whose houses were then covered with sand that the authors took for flood sand. If they are right, the first dynasty, the Xia, would begin about 1900 BC, later than tradition says, and close to the age of the great city dug up at Erlitou. Replies came within a year: the lake may have emptied thousands of years earlier, the sand may be ordinary, and the flood was probably much smaller. Most historians add that Yu's flood is not one night of terror but years of standing water. The case is open.", "es": "La fecha salió de los huesos de niños muertos en un terremoto en Lajia, 25 km río abajo, cuyas casas cubrió después una arena que los autores tomaron por arena de la crecida. Si tienen razón, la primera dinastía, la Xia, empezaría hacia 1900 a. C., más tarde de lo que dice la tradición y cerca de la edad de la gran ciudad excavada en Erlitou. Las respuestas llegaron en menos de un año: el lago pudo vaciarse miles de años antes, la arena puede ser común, y la crecida fue probablemente mucho menor. La mayoría de los historiadores añade que el diluvio de Yu no es una noche de terror sino años de agua estancada. El caso sigue abierto." },
+          "wiki": { "en": "Great Flood (China)", "es": "Inundación de Gun-Yu" }
+        },
+        {
+          "id": "spencer-gulf-guuranda",
+          "name": { "en": "How the gulf came in", "es": "Cómo entró el golfo" },
+          "icon": "🦘",
+          "date": "1930",
+          "at": [137.55, -34.4],
+          "cat": "flood",
+          "type": "work",
+          "place": { "en": "Spencer Gulf and Guuranda (Yorke Peninsula), South Australia", "es": "Golfo Spencer y Guuranda (península de Yorke), Australia Meridional" },
+          "country": "AUS",
+          "text": { "en": "In a Narungga story there were only lagoons here, until Kangaroo drew a magic bone along the ground. The earth opened behind him, and the sea came tumbling in along the track.", "es": "En un relato narungga aquí solo había lagunas, hasta que Canguro arrastró un hueso mágico por el suelo. La tierra se abrió tras él, y el mar entró a tumbos por el surco." },
+          "details": { "en": "It was printed in 1930, as a tale 'handed down through the ages'. In 2019 the Narungga scholar Lester-Irabinna Rigney and archaeologists published a study that set his people's accounts beside new maps of the sea floor. The gulf did fill, from the mouth to the north, and the peninsula was cut off about 9,900 to 9,200 years ago. They found a strong agreement for several events, and warned against squeezing the stories into geology: there are several versions, with layers of meaning, and no single 'true' one. Narungga people keep Guuranda, the name of their country, in use, and are teaching their language again.", "es": "Se imprimió en 1930, como un relato «transmitido a través de las edades». En 2019 el estudioso narungga Lester-Irabinna Rigney y un grupo de arqueólogos publicaron un trabajo que pone los relatos de su pueblo junto a nuevos mapas del fondo del mar. El golfo sí se llenó, de la boca hacia el norte, y la península quedó separada hace entre 9900 y 9200 años. Hallaron una fuerte coincidencia en varios hechos, y advirtieron que no hay que meter los relatos a la fuerza en la geología: hay varias versiones, con capas de sentido, y ninguna es la única «verdadera». Los narungga mantienen en uso Guuranda, el nombre de su país, y vuelven a enseñar su lengua." },
+          "wiki": { "en": "Spencer Gulf", "es": "Golfo de Spencer" }
+        },
+        {
+          "id": "ngurunderi-pages",
+          "name": { "en": "Ngurunderi raises the sea", "es": "Ngurunderi levanta el mar" },
+          "icon": "🏝️",
+          "date": "1936",
+          "at": [138.3, -35.77],
+          "cat": "flood",
+          "type": "work",
+          "place": { "en": "The Pages, Backstairs Passage, South Australia", "es": "Islas The Pages, pasaje de Backstairs, Australia Meridional" },
+          "country": "AUS",
+          "text": { "en": "Milerum, a Ngarrindjeri man, told how the ancestor Ngurunderi called up the sea as his wives fled towards Kangaroo Island. They became the small islands called The Pages.", "es": "Milerum, un hombre ngarrindjeri, contó cómo el antepasado Ngurunderi hizo subir el mar cuando sus esposas huían hacia la isla Canguro. Ellas se volvieron las pequeñas islas The Pages." },
+          "details": { "en": "Milerum, also called Clarence Long, was a weaver, singer and teacher who worked for years with the South Australian Museum so that his people's knowledge would be kept; this telling was printed in an Adelaide newspaper on 16 May 1936, and Aboriginal language centres share it today. In it Ngurunderi shapes the whole Murray River and coast as he travels, makes the fish, sets the law, and at last goes to the sky. The strait really was dry land; the sea cut off Kangaroo Island about 10,000 years ago or a little earlier. For the Ngarrindjeri this is not a report on sea level but the account of who made their country.", "es": "Milerum, llamado también Clarence Long, fue tejedor, cantor y maestro, y trabajó años con el Museo de Australia Meridional para que se guardara el saber de su pueblo; esta versión se imprimió en un diario de Adelaida el 16 de mayo de 1936, y hoy la comparten centros de lenguas aborígenes. En ella Ngurunderi da forma a todo el río Murray y a la costa mientras viaja, hace los peces, pone la ley y al fin sube al cielo. El estrecho fue de verdad tierra seca; el mar separó la isla Canguro hace unos 10 000 años o poco más. Para los ngarrindjeri esto no es un informe sobre el nivel del mar, sino el relato de quién hizo su país." },
+          "wiki": { "en": "Ngarrindjeri", "es": "Ngarrindjeri" }
+        }
+      ]
+    },
+    {
+      "date": "2026",
+      "title": { "en": "The flood that never ends", "es": "El diluvio que no termina" },
+      "text": { "en": "The ark is a theme park, a pudding, a film and a mountain that someone 'discovers' every few years. And the question stays: why do so many peoples, who never met, tell of a drowned world?", "es": "El arca es un parque temático, un postre, una película y un monte que alguien «descubre» cada pocos años. Y queda la pregunta: ¿por qué tantos pueblos que nunca se vieron cuentan de un mundo ahogado?" },
+      "details": { "en": "There is no single answer. One family of stories really did travel: from Iraq to Israel and very likely to Greece, then with the Bible and the Quran to most of the world. Others grew where people live beside rivers, on shores hit by tsunamis, below lakes that burst; and most people live near water. Some began as good reasoning about sea shells on a mountain. Some were bent towards Noah by those who asked, or by those who answered. And water suits the task: it kills, it cleans, and it goes away and leaves a fresh start, which fire and stone do not. Many believers hold that behind them all stands one real flood. The rocks do not show one that covered the Earth, and the tales differ in just the ways one would expect if there were many. What they share is a question that has not aged: when the water comes, who is warned, who listens, and who is let aboard?", "es": "No hay una sola respuesta. Una familia de relatos sí viajó: de Irak a Israel y muy probablemente a Grecia, y luego, con la Biblia y el Corán, a casi todo el mundo. Otros nacieron donde la gente vive junto a ríos, en costas con tsunamis, debajo de lagos que revientan; y casi toda la gente vive cerca del agua. Algunos empezaron como un buen razonamiento sobre conchas en un cerro. A otros los acercó a Noé quien preguntaba, o quien respondía. Y el agua sirve para la tarea: mata, limpia, se va y deja un comienzo nuevo, cosa que el fuego y la piedra no hacen. Muchos creyentes sostienen que detrás de todos hay un solo diluvio real. Las rocas no muestran uno que cubriera la Tierra, y los relatos difieren justo como se esperaría si hubo muchos. Lo que comparten es una pregunta que no envejece: cuando llega el agua, ¿a quién se avisa, quién escucha y a quién se deja subir?" },
+      "camera": { "lon": 3, "lat": 28, "zoom": 1.03 },
+      "places": [
+        {
+          "id": "ark-encounter",
+          "name": { "en": "Ark Encounter", "es": "Ark Encounter" },
+          "icon": "🛳️",
+          "date": "2016-07-07",
+          "at": [-84.5859, 38.6253],
+          "cat": "stage",
+          "type": "structure",
+          "place": { "en": "Williamstown, Kentucky, USA", "es": "Williamstown, Kentucky, EE. UU." },
+          "country": "USA",
+          "text": { "en": "A wooden ark 155 metres long, built to the measures in Genesis by a Christian group that teaches that the Earth is about 6,000 years old. Its owners counted over nine million visitors in ten years.", "es": "Un arca de madera de 155 metros, hecha con las medidas del Génesis por un grupo cristiano que enseña que la Tierra tiene unos 6000 años. Sus dueños contaron más de nueve millones de visitantes en diez años." },
+          "details": { "en": "Answers in Genesis opened it on 7 July 2016. Inside are cages with model animals, young dinosaurs among them, and rooms that explain the flood as the maker of the Grand Canyon. Visitors admire the carpentry; geologists, many Christians among them, object that the science is wrong. The state of Kentucky gave back part of the sales tax for ten years, after a court had ruled that it could. The figure of nine million is the park's own, from July 2026; critics who read the tax records have counted fewer than it had promised. It does not float. It stands on concrete, on a hill.", "es": "Answers in Genesis la abrió el 7 de julio de 2016. Adentro hay jaulas con animales de imitación, entre ellos dinosaurios jóvenes, y salas que explican el diluvio como el autor del Gran Cañón. Los visitantes admiran la carpintería; los geólogos, muchos cristianos entre ellos, objetan que la ciencia está mal. El estado de Kentucky devolvió parte del impuesto a las ventas durante diez años, después de que un tribunal dijo que podía. La cifra de nueve millones es del propio parque, de julio de 2026; críticos que leyeron los registros de impuestos contaron menos de lo prometido. No flota. Está sobre concreto, en una colina." },
+          "wiki": { "en": "Ark Encounter", "es": "" }
+        },
+        {
+          "id": "ark-hunters-ararat",
+          "name": { "en": "Searching the ice of Ararat", "es": "En busca del arca en el hielo" },
+          "icon": "🧗",
+          "date": "1955",
+          "at": [44.2342, 39.4406],
+          "cat": "hoax",
+          "type": "site",
+          "place": { "en": "Durupınar and Mount Ararat, Turkey", "es": "Durupınar y monte Ararat, Turquía" },
+          "country": "TUR",
+          "text": { "en": "Climbers have brought wood, photographs and satellite pictures from Ararat, and visitors are shown a ship-shaped ridge at Durupınar. Geologists say that it is a natural fold of rock and mud.", "es": "Los escaladores han traído madera, fotos e imágenes de satélite del Ararat, y a los visitantes se les muestra una loma con forma de barco en Durupınar. Los geólogos dicen que es un pliegue natural de roca y lodo." },
+          "details": { "en": "In 1955 the Frenchman Fernand Navarra came down with a hewn beam; laboratories later dated it to about the 6th to 8th century AD, the time of early pilgrims. In 2010 a team from Hong Kong and Turkey showed a film of wooden rooms high in the ice and never gave scientists the exact spot. The ridge at Durupınar, noticed on an air photograph in 1959, is measured again and again, most recently with soil tests and radar. Many who search are sincere, and some have spent their savings. Most archaeologists point to a simpler problem: wood used by people five thousand years ago was wood that people used again.", "es": "En 1955 el francés Fernand Navarra bajó con una viga labrada; los laboratorios la fecharon después hacia los siglos VI a VIII d. C., la época de los primeros peregrinos. En 2010 un equipo de Hong Kong y Turquía mostró una filmación de cuartos de madera en lo alto del hielo y nunca dio a los científicos el lugar exacto. La loma de Durupınar, vista en una foto aérea en 1959, se mide una y otra vez, hace poco con análisis de suelo y radar. Muchos de los que buscan son sinceros, y algunos gastaron sus ahorros. La mayoría de los arqueólogos señala un problema más simple: la madera que servía hace cinco mil años era madera que alguien volvía a usar." },
+          "wiki": { "en": "Searches for Noah's Ark", "es": "Búsquedas del Arca de Noé" }
+        },
+        {
+          "id": "ashure",
+          "name": { "en": "Noah's pudding", "es": "El postre de Noé" },
+          "icon": "🍲",
+          "date": "2026",
+          "at": [28.9784, 41.0082],
+          "cat": "sacred",
+          "type": "dish",
+          "place": { "en": "Istanbul, Turkey", "es": "Estambul, Turquía" },
+          "country": "TUR",
+          "text": { "en": "When the ship had landed, people say, everyone emptied their pockets into one pot: wheat, chickpeas, figs, nuts. In Turkey neighbours still give each other bowls of aşure in the month of Muharram.", "es": "Cuando la nave tocó tierra, cuentan, todos vaciaron sus bolsas en una sola olla: trigo, garbanzos, higos, nueces. En Turquía los vecinos todavía se regalan tazones de aşure en el mes de muharram." },
+          "details": { "en": "The name comes from the Arabic for 'tenth', the tenth day of the month, on which tradition places Noah's landing and much else. For Alevis, and for Shia Muslims, the same day mourns Husayn, the Prophet's grandson, killed at Karbala in 680; Alevis cook aşure after twelve days of fasting. Armenians make a very similar sweet, anushabur, for New Year and Christmas. No old book of scripture has the pudding. It is a story that people have added with a spoon, and perhaps the kindest use anyone has found for the end of the world.", "es": "El nombre viene del árabe «décimo», el décimo día del mes, en que la tradición pone la llegada de Noé y muchas otras cosas. Para los alevíes, y para los musulmanes chiíes, ese día se llora a Husayn, el nieto del Profeta, muerto en Kerbala en 680; los alevíes cocinan aşure tras doce días de ayuno. Los armenios hacen un dulce muy parecido, el anushabur, para Año Nuevo y Navidad. Ningún libro sagrado antiguo trae el postre. Es un relato que la gente agregó con una cuchara, y quizá el uso más amable que se le ha dado al fin del mundo." },
+          "wiki": { "en": "Ashure", "es": "Aşure" }
+        },
+        {
+          "id": "round-ark-kerala",
+          "name": { "en": "The round ark floats", "es": "El arca redonda flota" },
+          "icon": "🛟",
+          "date": "2014",
+          "at": [76.3388, 9.4981],
+          "cat": "stage",
+          "type": "ship",
+          "place": { "en": "Alappuzha, Kerala, India", "es": "Alappuzha, Kerala, India" },
+          "country": "IND",
+          "text": { "en": "Boatbuilders in Kerala made a smaller copy of the round boat on the Ark Tablet for a television film: reeds, rope and bitumen. It leaked and needed a pump, but it floated.", "es": "Constructores de barcos de Kerala hicieron para un documental una copia más pequeña del barco redondo de la Tablilla del Arca: juncos, cuerda y betún. Hacía agua y necesitó una bomba, pero flotó." },
+          "wiki": { "en": "Coracle", "es": "Coracle" }
+        }
+      ]
+    }
+  ],
+  "outcome": { "en": "The oldest flood stories known were written in Iraq almost four thousand years ago. From there the tale can be followed, tablet by tablet, towards the Bible and, very likely, to Greece; the Bible and the Quran carried it over the world as a sacred story about violence, warning and mercy. In China, the Americas, Australia and the Pacific people told of great waters in their own way and for their own reasons, sometimes with a little of Noah mixed in later. Many local floods are proved, one over the whole Earth is not. The tale lives on because its question does: who is warned, and who is let aboard.", "es": "Los relatos de diluvio más antiguos que se conocen se escribieron en Irak hace casi cuatro mil años. Desde allí se los puede seguir, tablilla a tablilla, hacia la Biblia y, muy probablemente, hasta Grecia; la Biblia y el Corán los llevaron por el mundo como relato sagrado sobre la violencia, el aviso y la misericordia. En China, América, Australia y el Pacífico la gente habló de grandes aguas a su manera y por sus propias razones, a veces con un poco de Noé mezclado después. Muchas inundaciones locales están probadas; una sobre toda la Tierra, no. El relato sigue vivo porque sigue viva su pregunta: a quién se avisa y a quién se deja subir." },
+  "sources": [
+    { "title": "W. G. Lambert and A. R. Millard, Atra-Hasis: The Babylonian Story of the Flood (Oxford, 1969)", "url": "https://search.worldcat.org/search?q=Lambert+Millard+Atra-hasis" },
+    { "title": "The Flood story (1.7.4), Electronic Text Corpus of Sumerian Literature, University of Oxford", "url": "https://etcsl.orinst.ox.ac.uk/section1/tr174.htm" },
+    { "title": "Ashmolean Museum, Oxford: Sumerian King List (AN1923.444)", "url": "https://www.ashmolean.org/sumerian-king-list" },
+    { "title": "Irving Finkel, The Ark Before Noah: Decoding the Story of the Flood (2014)", "url": "https://search.worldcat.org/search?q=Finkel+The+Ark+Before+Noah" },
+    { "title": "Andrew George, The Babylonian Gilgamesh Epic (Oxford, 2003)", "url": "https://search.worldcat.org/search?q=George+Babylonian+Gilgamesh+Epic" },
+    { "title": "George Smith, The Chaldean Account of Genesis, new edition revised by A. H. Sayce (1880), Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/60559" },
+    { "title": "Mark Edward Lewis, The Flood Myths of Early China (2006)", "url": "https://search.worldcat.org/search?q=Lewis+Flood+Myths+of+Early+China" },
+    { "title": "The Satapatha-Brahmana, part I, translated by Julius Eggeling, Sacred Books of the East 12 (1882)", "url": "https://archive.org/details/satapathabrhma01eggeuoft" },
+    { "title": "Norman Cohn, Noah's Flood: The Genesis Story in Western Thought (Yale, 1996)", "url": "https://search.worldcat.org/search?q=Cohn+Noah%27s+Flood+Genesis+Story+Western+Thought" },
+    { "title": "Flavius Josephus, The Antiquities of the Jews, book 1, chapter 3, with Berossus on the remains of the boat, Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/2848" },
+    { "title": "M. L. West, The East Face of Helicon (Oxford, 1997)", "url": "https://search.worldcat.org/search?q=West+East+Face+of+Helicon" },
+    { "title": "Cristóbal de Molina, The Fables and Rites of the Yncas, in Narratives of the Rites and Laws of the Yncas, translated by Clements Markham (1873)", "url": "https://archive.org/details/narrativesofrite00markiala" },
+    { "title": "Frank Salomon and George Urioste, The Huarochirí Manuscript (University of Texas Press, 1991)", "url": "https://search.worldcat.org/search?q=Salomon+Urioste+Huarochir%C3%AD+Manuscript" },
+    { "title": "Francisca Barrera-Campos, Cristianización del mito indígena en la Historia General del Reino de Chile, del jesuita Diego de Rosales, Araucaria 21 (2019)", "url": "https://www.redalyc.org/journal/282/28264997028/" },
+    { "title": "William Ellis, Narrative of a Tour through Hawaii (1826) and Polynesian Researches (1829)", "url": "https://archive.org/details/narrativeoftour00elli" },
+    { "title": "Martha Beckwith, Hawaiian Mythology (1940), chapter 22", "url": "https://archive.org/details/hawaiianmytholog00beck_0" },
+    { "title": "Samuel R. Clarke, Among the Tribes in South-West China (1911)", "url": "https://archive.org/details/amongtribesinsou00clar" },
+    { "title": "James George Frazer, Folk-lore in the Old Testament, volume 1 (1918), chapter 4, The Great Flood", "url": "https://search.worldcat.org/search?q=Frazer+Folk-lore+in+the+Old+Testament" },
+    { "title": "Adam Sedgwick, Address to the Geological Society, 18 February 1831, with commentary, TalkOrigins Archive", "url": "https://talkorigins.org/origins/postmonth/apr02.html" },
+    { "title": "Archaeology Magazine, Storeroom Surprise: the Ur skeleton at the Penn Museum (2014)", "url": "https://archaeology.org/issues/november-december-2014/digs-discoveries/trenches-ur-burial-discovered-penn-museum" },
+    { "title": "Woods Hole Oceanographic Institution, Noah's Not-so-big Flood (2009)", "url": "https://www.whoi.edu/oceanus/feature/noahs-not-so-big-flood" },
+    { "title": "Wu Qinglong and others, Outburst flood at 1920 BCE supports historicity of China's Great Flood and the Xia dynasty, Science 353 (2016)", "url": "https://doi.org/10.1126/science.aaf0842" },
+    { "title": "Patrick Nunn and Nicholas Reid, Aboriginal Memories of Inundation of the Australian Coast Dating from More than 7000 Years Ago, Australian Geographer 47 (2016)", "url": "https://hdl.handle.net/1959.11/22097" },
+    { "title": "Amy Roberts, Adrian Mollenmans, Lester-Irabinna Rigney and Geoff Bailey, Marine transgression and the creation of Yorke Peninsula/Guuranda (2019)", "url": "https://eprints.whiterose.ac.uk/id/eprint/145862/" },
+    { "title": "Aboriginal Living Languages South Australia: Ngurunderi, as told by Milerum (1936)", "url": "https://aboriginallivinglanguages.com.au/story/2006/" }
+  ]
+}

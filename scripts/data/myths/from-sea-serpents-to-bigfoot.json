@@ -1,0 +1,1006 @@
+{
+  "id": "from-sea-serpents-to-bigfoot",
+  "name": { "en": "From sea serpents to Bigfoot", "es": "De las serpientes marinas a Pie Grande" },
+  "icon": "🦑",
+  "era": "contemporary",
+  "region": { "en": "The whole world", "es": "Todo el mundo" },
+  "start": "-400",
+  "end": "2026",
+  "summary": { "en": "Unicorns, krakens, mermaids, yetis and a monster in a Scottish loch: animals that people have half seen. Some turned out to be real, some were stitched together, and some are a bear on its hind legs.", "es": "Unicornios, krakens, sirenas, yetis y un monstruo en un lago escocés: animales que la gente ha visto a medias. Unos resultaron reales, otros estaban cosidos, y otros son un oso parado en dos patas." },
+  "camera": { "lon": -20, "lat": 25, "zoom": 1.1 },
+  "sides": [
+    { "id": "tusks", "name": { "en": "Narwhal waters, and the way of the tusks (rough)", "es": "Aguas del narval y camino de los colmillos (aproximado)" }, "color": "#5b7fb0" },
+    { "id": "mermaid", "name": { "en": "Journey of a false mermaid", "es": "Viaje de una sirena falsa" }, "color": "#b0557a" }
+  ],
+  "steps": [
+    {
+      "date": "-400",
+      "title": { "en": "The horn from India", "es": "El cuerno de la India" },
+      "text": { "en": "A Greek doctor who had never been to India wrote that wild asses there had a single horn, and that whoever drank from it could not be poisoned. Two thousand years of hunting followed.", "es": "Un médico griego que nunca había ido a la India escribió que allí los asnos salvajes tenían un solo cuerno, y que a quien bebía de él no lo mataba el veneno. Siguieron dos mil años de búsqueda." },
+      "details": { "en": "Nobody in this first step is lying. Ctesias, at the court of Persia, wrote down what travellers told him. Behind his ass stand, most likely, the Indian rhinoceros, whose horn really was made into cups, and the swift wild asses and antelopes of the dry lands, rolled into one on the long road west. Then each writer copied the last. The animal grew a stag's head and an elephant's feet, shrank to the size of a kid, moved into the Bible when Greek translators needed a word for a wild ox, and lay down in a virgin's lap as an image of Christ. Unlike the dragon, the unicorn has hardly any myths of its own. It was never a god or a monster. For most of its life it was natural history: an animal that learned people had every reason to believe in, and had not yet seen.", "es": "En este primer paso nadie miente. Ctesias, en la corte de Persia, anotó lo que le contaban los viajeros. Detrás de su asno están, muy probablemente, el rinoceronte indio, con cuyo cuerno de verdad se hacían copas, y los veloces asnos salvajes y antílopes de las tierras secas, fundidos en uno por el largo camino al oeste. Después cada autor copió al anterior. Al animal le salieron cabeza de ciervo y patas de elefante, se encogió hasta el tamaño de un cabrito, entró en la Biblia cuando los traductores griegos necesitaron una palabra para un toro salvaje, y se echó en el regazo de una virgen como imagen de Cristo. A diferencia del dragón, el unicornio casi no tiene mitos propios. Nunca fue dios ni monstruo. Durante la mayor parte de su vida fue historia natural: un animal en el que la gente culta tenía todos los motivos para creer, y que aún no había visto." },
+      "camera": { "lon": 56, "lat": 27, "zoom": 1.4 },
+      "places": [
+        {
+          "id": "ctesias-unicorn",
+          "name": { "en": "The wild ass of Ctesias", "es": "El asno salvaje de Ctesias" },
+          "icon": "🦄",
+          "date": "-400",
+          "at": [27.374, 36.686],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Knidos, Turkey", "es": "Cnido, Turquía" },
+          "country": "TUR",
+          "text": { "en": "White body, dark red head, blue eyes, and a horn a cubit long: white below, black in the middle, flaming red at the tip. It outruns any horse and fights to the death for its foals.", "es": "Cuerpo blanco, cabeza rojo oscuro, ojos azules y un cuerno de un codo: blanco abajo, negro en medio, rojo encendido en la punta. Corre más que cualquier caballo y muere peleando por sus crías." },
+          "details": { "en": "Ctesias came home to Knidos after years as physician to the Persian king, and wrote a book on India, of which only a summary survives. It has men with dogs' heads in it, and parrots that speak: the parrots were true. How was a reader to tell? He said that cups made of the horn protected against poison and fits, provided that one drank from them at the right moment. It was this line, not the animal's beauty, that kept the unicorn alive. Kings have always had reasons to be interested in poison.", "es": "Ctesias volvió a Cnido tras años como médico del rey de Persia y escribió un libro sobre la India, del que solo queda un resumen. En él hay hombres con cabeza de perro y loros que hablan: lo de los loros era cierto. ¿Cómo iba a distinguirlo el lector? Dijo que las copas hechas con el cuerno protegían del veneno y de los ataques, siempre que se bebiera en el momento justo. Fue esa línea, y no la belleza del animal, lo que mantuvo vivo al unicornio. A los reyes siempre les ha interesado el tema del veneno." },
+          "wiki": { "en": "Ctesias", "es": "Ctesias" }
+        },
+        {
+          "id": "pliny-monoceros",
+          "name": { "en": "Pliny's one-horned beast", "es": "La bestia de un cuerno de Plinio" },
+          "icon": "📜",
+          "date": "77",
+          "at": [12.4853, 41.8925],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Rome, Italy", "es": "Roma, Italia" },
+          "country": "ITA",
+          "text": { "en": "In Pliny's great encyclopedia it has a horse's body, a stag's head, an elephant's feet, a boar's tail, a deep bellow and one black horn. It cannot, he adds, be caught alive.", "es": "En la gran enciclopedia de Plinio tiene cuerpo de caballo, cabeza de ciervo, patas de elefante, cola de jabalí, un bramido grave y un solo cuerno negro. No se deja, añade, atrapar vivo." },
+          "wiki": { "en": "Natural History (Pliny)", "es": "Naturalis historia" }
+        },
+        {
+          "id": "physiologus-unicorn",
+          "name": { "en": "The unicorn and the maiden", "es": "El unicornio y la doncella" },
+          "icon": "🕊️",
+          "date": "200",
+          "at": [29.9187, 31.2001],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Alexandria, Egypt", "es": "Alejandría, Egipto" },
+          "country": "EGY",
+          "text": { "en": "A small Greek book on animals and their Christian meanings, the Physiologus, says that no hunter can catch the unicorn, but that it will leap into a virgin's lap. All medieval unicorns come from here.", "es": "Un librito griego sobre los animales y su sentido cristiano, el Fisiólogo, dice que ningún cazador atrapa al unicornio, pero que él salta al regazo de una virgen. De aquí salen todos los unicornios medievales." },
+          "details": { "en": "It was put together, probably in Alexandria and probably in the 2nd or 3rd century, and was translated from Ethiopia to Iceland. Out of it grew the bestiaries, the animal books of the Middle Ages. Their question was not whether a beast existed but what it meant. The pelican feeds its young with its blood; the unicorn, tamed by a maiden and killed by hunters, is Christ, born of Mary. A reader might well meet the beaver and the unicorn on facing pages, with nothing to say that only one of them could be found in a river.", "es": "Se compuso probablemente en Alejandría y probablemente en el siglo II o III, y se tradujo desde Etiopía hasta Islandia. De él crecieron los bestiarios, los libros de animales de la Edad Media. Su pregunta no era si una bestia existía, sino qué significaba. El pelícano alimenta a sus crías con su sangre; el unicornio, amansado por una doncella y muerto por los cazadores, es Cristo, nacido de María. Un lector podía encontrar al castor y al unicornio en páginas vecinas, sin nada que le dijera que solo uno de los dos vivía en los ríos." },
+          "wiki": { "en": "Physiologus", "es": "Physiologus" }
+        },
+        {
+          "id": "marco-polo-unicorn",
+          "name": { "en": "Marco Polo meets a unicorn", "es": "Marco Polo conoce a un unicornio" },
+          "icon": "🦏",
+          "date": "1292",
+          "at": [97.2, 5.15],
+          "cat": "beast",
+          "type": "animal",
+          "place": { "en": "Northern Sumatra, Indonesia", "es": "Norte de Sumatra, Indonesia" },
+          "country": "IDN",
+          "text": { "en": "He had found one at last, and he was shocked. It had the hair of a buffalo and the feet of an elephant, and it loved mud. Marco Polo was looking at a Sumatran rhinoceros.", "es": "Por fin había encontrado uno, y se quedó espantado. Tenía pelo de búfalo y patas de elefante, y le encantaba el lodo. Marco Polo estaba viendo un rinoceronte de Sumatra." },
+          "details": { "en": "His reaction is worth a second look. He did not say 'so there are no unicorns'. He said that everybody had been wrong about what they look like. That is how a belief defends itself, and it is also, now and then, how knowledge grows. The Sumatran rhinoceros is the hairy one, and the closest living relative of the woolly rhinoceros of the Ice Age. Fewer than 50 are thought to be left. The horn is still believed by some to be a medicine, which it is not, and that old mistake has nearly finished the animal off.", "es": "Su reacción merece una segunda mirada. No dijo «entonces no hay unicornios». Dijo que todos se habían equivocado sobre su aspecto. Así se defiende una creencia, y así también, de vez en cuando, crece el conocimiento. El rinoceronte de Sumatra es el peludo, el pariente vivo más cercano del rinoceronte lanudo de la Edad de Hielo. Se cree que quedan menos de 50. Hay quien todavía toma el cuerno por medicina, que no lo es, y ese viejo error casi ha acabado con el animal." },
+          "wiki": { "en": "Sumatran rhinoceros", "es": "Dicerorhinus sumatrensis" },
+          "quote": {
+            "text": "'Tis a passing ugly beast to look upon, and is not in the least like that which our stories tell of as being caught in the lap of a virgin; in fact, 'tis altogether different from what we fancied.",
+            "lang": "en",
+            "means": { "en": "It is a very ugly animal, nothing like the one in our tales that a virgin catches in her lap. It is quite different from what we imagined.", "es": "Es una bestia feísima, y no se parece en nada a la que cuentan nuestros relatos, la que se deja atrapar en el regazo de una virgen; en realidad, es muy distinta de como la imaginábamos." },
+            "from": { "en": "The Book of Ser Marco Polo, translated by Henry Yule, 1871", "es": "El libro de Marco Polo, según la traducción inglesa de Henry Yule, 1871" },
+            "free": true
+          }
+        },
+        {
+          "id": "lady-and-the-unicorn",
+          "name": { "en": "The Lady and the Unicorn", "es": "La dama y el unicornio" },
+          "icon": "🧵",
+          "date": "1500",
+          "at": [2.344, 48.8506],
+          "cat": "art",
+          "type": "work",
+          "place": { "en": "Cluny Museum, Paris, France", "es": "Museo de Cluny, París, Francia" },
+          "country": "FRA",
+          "text": { "en": "Six tapestries of about 1500, red and full of flowers. Five show the senses; in one of them the unicorn looks at itself in a mirror. The horn is drawn from life: it is a narwhal's tusk.", "es": "Seis tapices de hacia 1500, rojos y llenos de flores. Cinco muestran los sentidos; en uno, el unicornio se mira en un espejo. El cuerno está copiado del natural: es un colmillo de narval." },
+          "wiki": { "en": "The Lady and the Unicorn", "es": "La dama y el unicornio" }
+        }
+      ]
+    },
+    {
+      "date": "1539",
+      "title": { "en": "Monsters on the map", "es": "Monstruos en el mapa" },
+      "text": { "en": "A Swedish priest in exile printed the best map of the North that anyone had made, and filled its sea with monsters. Fishermen had described them to him. Whales are among them, badly seen.", "es": "Un sacerdote sueco en el exilio imprimió el mejor mapa del Norte que se había hecho, y llenó su mar de monstruos. Se los habían descrito los pescadores. Entre ellos hay ballenas, mal vistas." },
+      "details": { "en": "Olaus Magnus could not go home, for Sweden had turned Lutheran. In Italy he spent twelve years on a map that would show the learned world what it was losing. The land is astonishingly good. The sea is crowded: a red serpent coiled round a ship, a sea pig with eyes in its side, a lobster gripping a man, sailors cooking supper on a whale. It's easy to smile. But nobody had ever seen a whale whole and alive. What people had was a back, a spout, a fluke in bad light, or a stinking heap on a beach; from that, artists had to build an animal. Some of his beasts are clearly whales, orcas and walruses. They were meant as information, and as a warning to foreign fishing boats, some think, to keep off. Then others copied the pictures and left out the doubts.", "es": "Olaus Magnus no podía volver a casa, porque Suecia se había hecho luterana. En Italia dedicó doce años a un mapa que mostrara al mundo culto lo que perdía. La tierra es asombrosamente buena. El mar está lleno: una serpiente roja enroscada en un barco, un cerdo marino con ojos en el costado, una langosta que aferra a un hombre, marineros que cocinan sobre una ballena. Es fácil sonreír. Pero nadie había visto nunca una ballena entera y viva. Lo que se tenía era un lomo, un chorro, una aleta con mala luz, o un montón hediondo en una playa; con eso, los artistas tenían que armar un animal. Algunas de sus bestias son claramente ballenas, orcas y morsas. Eran información y, creen algunos, un aviso a los pescadores extranjeros para que no se acercaran. Luego otros copiaron los dibujos y dejaron fuera las dudas." },
+      "camera": { "lon": 4, "lat": 52.5, "zoom": 3.2 },
+      "places": [
+        {
+          "id": "brendan-whale",
+          "name": { "en": "Easter on the whale's back", "es": "Pascua sobre el lomo de la ballena" },
+          "icon": "🐋",
+          "date": "900",
+          "at": [-8.0536, 53.2414],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Clonfert, Ireland", "es": "Clonfert, Irlanda" },
+          "country": "IRL",
+          "text": { "en": "In the Voyage of Saint Brendan the monks land on a bare island, light a fire and see it swim away. It is Jasconius, the biggest fish in the sea. Each Easter he lets them come back.", "es": "En el Viaje de san Brandán los monjes desembarcan en una isla pelada, encienden fuego y la ven irse nadando. Es Jasconio, el mayor pez del mar. Cada Pascua los deja volver." },
+          "details": { "en": "The tale of the island that dives is far older than Brendan. The Physiologus tells it of a sea beast with a back like a beach, which is the Devil, waiting for careless sailors; Sindbad meets it too, and it was told in Persia and in Hebrew. Nobody needs to have cooked on a whale for that. A slow back covered with barnacles, awash in the swell, looks like a reef, and sailors know how much depends on telling the two apart. The Irish version, written in Latin perhaps in the 9th century, is the only one in which the monster is a friend.", "es": "El cuento de la isla que se sumerge es mucho más viejo que Brandán. El Fisiólogo lo cuenta de una bestia marina con lomo de playa, que es el Diablo y espera a los marineros descuidados; también la encuentra Simbad, y se contaba en Persia y en hebreo. Para eso no hace falta que nadie cocinara sobre una ballena. Un lomo lento cubierto de percebes, a flor de agua, parece un arrecife, y los marineros saben cuánto importa distinguirlos. La versión irlandesa, escrita en latín quizá en el siglo IX, es la única en que el monstruo es un amigo." },
+          "wiki": { "en": "Brendan the Navigator", "es": "Brandán el Navegante" }
+        },
+        {
+          "id": "carta-marina",
+          "name": { "en": "The Carta marina", "es": "La Carta marina" },
+          "icon": "🗺️",
+          "date": "1539",
+          "at": [12.3358, 45.4342],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Venice, Italy", "es": "Venecia, Italia" },
+          "country": "ITA",
+          "text": { "en": "Nine woodblocks, printed in Venice and joined into a sheet more than a metre and a half wide. It was thought lost until 1886. Only two copies are known today, in Munich and in Uppsala.", "es": "Nueve planchas de madera, impresas en Venecia y unidas en una hoja de más de metro y medio de ancho. Se creyó perdida hasta 1886. Hoy solo se conocen dos ejemplares, en Múnich y en Upsala." },
+          "wiki": { "en": "Carta marina", "es": "Carta marina" }
+        },
+        {
+          "id": "olaus-sea-serpent",
+          "name": { "en": "The serpent that lived near Bergen", "es": "La serpiente que vivía cerca de Bergen" },
+          "icon": "🐍",
+          "date": "1555",
+          "at": [4.9, 60.75],
+          "cat": "beast",
+          "type": "animal",
+          "place": { "en": "The coast off Bergen, Norway", "es": "La costa frente a Bergen, Noruega" },
+          "country": "NOR",
+          "text": { "en": "Sixty metres long, wrote Olaus, with a mane and shining eyes. On summer nights it came out of its caves to eat calves and pigs, and it took men off the decks of ships.", "es": "Sesenta metros de largo, escribió Olaus, con crin y ojos brillantes. En las noches de verano salía de sus cuevas a comer terneros y cerdos, y se llevaba a hombres de la cubierta de los barcos." },
+          "details": { "en": "This is the birth certificate of the sea serpent as a modern animal. Norse poets had told of the serpent that lies round the whole world, but that one is unique, and Thor's enemy. Olaus's is a kind of beast, with a size, a home and a diet. Within a few years Conrad Gessner in Zurich had copied it into his great book on the animals of the sea, and it went from book to book for 200 years. What had the Norwegians seen? Perhaps a line of porpoises, a giant oarfish, a basking shark or a whale. No single answer fits, and it's likely that there never was just one.", "es": "Esta es la partida de nacimiento de la serpiente marina como animal moderno. Los poetas nórdicos hablaban de la serpiente que rodea el mundo entero, pero esa es única, y enemiga de Thor. La de Olaus es una especie, con tamaño, domicilio y dieta. En pocos años Conrad Gessner, en Zúrich, la copió en su gran libro sobre los animales del mar, y pasó de libro en libro durante 200 años. ¿Qué habían visto los noruegos? Quizá una fila de marsopas, un pez remo gigante, un tiburón peregrino o una ballena. Ninguna respuesta sirve para todo, y es probable que nunca hubiera una sola." },
+          "wiki": { "en": "Sea serpent", "es": "Serpiente marina" }
+        }
+      ]
+    },
+    {
+      "date": "1638",
+      "title": { "en": "The professor and the tooth", "es": "El profesor y el diente" },
+      "text": { "en": "The dealers of Copenhagen quarrelled over what unicorn horn really was, and asked Ole Worm to settle it. He showed them a skull. The horn was a tooth, and its owner lived in the sea.", "es": "Los comerciantes de Copenhague discutían qué era en realidad el cuerno de unicornio, y pidieron a Ole Worm que lo resolviera. Él les mostró un cráneo. El cuerno era un diente, y su dueño vivía en el mar." },
+      "details": { "en": "For centuries the long twisted horns in Europe's treasuries had been worth more than gold. They came from Greenland and the coasts beyond, through Norse, Icelandic and later Danish and English hands, and somewhere along the way the sellers stopped saying what animal they were from. Hunters in the Arctic had known all the time. Worm's lecture of 1638 is one of the clean moments in this story: here is the horn, here is the skull it grows from, compare. He did it knowing that his own king was rich in tusks. It did not kill the unicorn. People reasoned that if the sea had one, the land must too, since every beast of the land was thought to have its double in the water. But the price began to fall, and apothecaries' powder of unicorn slowly went out of fashion.", "es": "Durante siglos los largos cuernos retorcidos de los tesoros de Europa valieron más que el oro. Venían de Groenlandia y de las costas de más allá, por manos nórdicas, islandesas y luego danesas e inglesas, y en algún punto del camino los vendedores dejaron de decir de qué animal eran. Los cazadores del Ártico lo supieron siempre. La conferencia de Worm en 1638 es uno de los momentos limpios de esta historia: aquí está el cuerno, aquí el cráneo del que crece, comparen. Lo hizo sabiendo que su propio rey era rico en colmillos. No mató al unicornio. La gente razonó que si el mar tenía uno, la tierra también, porque se creía que cada bestia terrestre tenía su doble en el agua. Pero el precio empezó a bajar, y el polvo de unicornio de las boticas fue pasando de moda." },
+      "camera": { "lon": -22, "lat": 65.5, "zoom": 2.6 },
+      "control": {
+        "tusks": [
+          { "minus": [{ "poly": [[-78, 79], [-62, 77.5], [-57, 75.5], [-54.5, 72.5], [-54, 69.5], [-54.5, 67], [-60, 66], [-66, 70], [-73, 72.5], [-80, 74.2], [-90, 74.4], [-90, 73.6], [-81, 73.4]] }, "GRL", "CAN"] },
+          { "minus": [{ "poly": [[-22, 69.8], [-18, 72], [-16, 76], [-10, 79], [-4, 80], [-6, 76], [-12, 72.5], [-18, 70]] }, "GRL"] }
+        ]
+      },
+      "moves": [
+        {
+          "side": "tusks",
+          "path": [[-55.5, 71], [-54, 66], [-50, 60.5], [-40, 58.8], [-22, 62.8], [-8, 61], [3, 58.6], [5, 57.6], [7.5, 57.4], [10.6, 58.1], [11.3, 57.3], [11.7, 56.6], [12.5, 56.15], [12.66, 55.8]],
+          "by": "sea",
+          "label": { "en": "Tusks to Copenhagen (rough)", "es": "Colmillos a Copenhague (aproximado)" }
+        }
+      ],
+      "places": [
+        {
+          "id": "narwhal",
+          "name": { "en": "The unicorn of the sea", "es": "El unicornio del mar" },
+          "icon": "🐳",
+          "date": "1638",
+          "at": [-68, 74.5],
+          "cat": "beast",
+          "type": "animal",
+          "place": { "en": "Baffin Bay, between Greenland and Canada", "es": "Bahía de Baffin, entre Groenlandia y Canadá" },
+          "text": { "en": "The tusk is the male narwhal's left tooth, grown out through the lip in a spiral, up to three metres long. Inuit in Greenland and Canada hunt it to eat, as they have for a thousand years.", "es": "El colmillo es el diente izquierdo del narval macho, que crece en espiral a través del labio, hasta tres metros. Los inuit de Groenlandia y Canadá lo cazan para comer, como desde hace mil años." },
+          "details": { "en": "They have their own account of the horn. In a story told on both sides of the bay, a cruel mother was pulled into the sea by the whale that her mistreated son had harpooned, and became the first narwhal; the tusk is her long hair, twisted into a braid. It is a story about how one treats the helpless, not a mistake in zoology, for nobody who told it had any doubt about what a narwhal was. The tooth is alive inside and full of nerves. What it is for is still discussed: rank among males, most likely, and perhaps feeling the water too.", "es": "Ellos tienen su propio relato del cuerno. En una historia que se cuenta a los dos lados de la bahía, una madre cruel fue arrastrada al mar por la ballena que había arponeado el hijo al que maltrataba, y se volvió el primer narval; el colmillo es su pelo largo, retorcido en una trenza. Es una historia sobre cómo se trata a los indefensos, no un error de zoología, porque quienes la contaban sabían muy bien qué era un narval. El diente está vivo por dentro y lleno de nervios. Para qué sirve todavía se discute: rango entre los machos, muy probablemente, y quizá también sentir el agua." },
+          "wiki": { "en": "Narwhal", "es": "Monodon monoceros" }
+        },
+        {
+          "id": "frobisher-horn",
+          "name": { "en": "The spider test", "es": "La prueba de las arañas" },
+          "icon": "🕷️",
+          "date": "1577-07-22",
+          "at": [-65.6, 62.9],
+          "cat": "find",
+          "type": "event",
+          "place": { "en": "Frobisher Bay, Nunavut, Canada", "es": "Bahía de Frobisher, Nunavut, Canadá" },
+          "country": "CAN",
+          "text": { "en": "Martin Frobisher's men found a dead sea unicorn on a beach. They put spiders into the horn; the spiders died, so it was real. Queen Elizabeth kept it with her jewels.", "es": "Los hombres de Martin Frobisher hallaron en una playa un unicornio de mar muerto. Metieron arañas en el cuerno; las arañas murieron, así que era auténtico. La reina Isabel lo guardó con sus joyas." },
+          "wiki": { "en": "Martin Frobisher", "es": "Martin Frobisher" }
+        },
+        {
+          "id": "ole-worm",
+          "name": { "en": "Ole Worm", "es": "Ole Worm" },
+          "icon": "🦷",
+          "date": "1638",
+          "life": ["1588", "1654"],
+          "at": [12.5731, 55.6806],
+          "cat": "person",
+          "type": "person",
+          "place": { "en": "Copenhagen, Denmark", "es": "Copenhague, Dinamarca" },
+          "country": "DNK",
+          "text": { "en": "A doctor and professor who collected everything: runes, stuffed fish, giants' bones. His cabinet became one of the first famous museums. He kept a live great auk as a pet, a bird now extinct.", "es": "Médico y profesor que coleccionaba de todo: runas, peces disecados, huesos de gigantes. Su gabinete fue uno de los primeros museos famosos. Tuvo de mascota un alca gigante viva, ave hoy extinta." },
+          "details": { "en": "He asked in his lecture three plain questions. Is it built like a horn? No. Does it sit in the skull as horns do? No, it stands in a socket, as teeth do. Do we have the animal? We do. He described the skull with the tusk still in its left side and drew it. Mapmakers and whalers had said as much before him, but nobody had set out the proof. He went on believing some odd things, as everyone does, and died in the plague of 1654, having stayed in the city to treat the sick.", "es": "En su conferencia hizo tres preguntas sencillas. ¿Está hecho como un cuerno? No. ¿Se asienta en el cráneo como los cuernos? No, está en un alvéolo, como los dientes. ¿Tenemos el animal? Sí. Describió el cráneo con el colmillo todavía en el lado izquierdo y lo dibujó. Algún cartógrafo y algún ballenero ya lo habían dicho, pero nadie había expuesto la prueba. Siguió creyendo algunas cosas raras, como todo el mundo, y murió en la peste de 1654, por quedarse en la ciudad a atender a los enfermos." },
+          "wiki": { "en": "Ole Worm", "es": "Ole Worm" }
+        },
+        {
+          "id": "unicorn-throne",
+          "name": { "en": "The unicorn throne", "es": "El trono de unicornio" },
+          "icon": "👑",
+          "date": "1671",
+          "at": [12.5773, 55.6858],
+          "cat": "art",
+          "type": "work",
+          "place": { "en": "Rosenborg Castle, Copenhagen, Denmark", "es": "Castillo de Rosenborg, Copenhague, Dinamarca" },
+          "country": "DNK",
+          "text": { "en": "The kings of Denmark were crowned on a chair of narwhal tusks. It was ready in 1671, a whole generation after Worm had told the city what they were. It is still a splendid chair.", "es": "A los reyes de Dinamarca los coronaban en un sillón de colmillos de narval. Quedó listo en 1671, toda una generación después de que Worm dijera a la ciudad lo que eran. Sigue siendo un sillón espléndido." },
+          "wiki": { "en": "Throne Chair of Denmark", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1753",
+      "title": { "en": "The bishop asks the fishermen", "es": "El obispo pregunta a los pescadores" },
+      "text": { "en": "Erik Pontoppidan, bishop of Bergen, asked fishermen about the kraken and found that they all told the same story. He concluded that it must be true. It is a fair argument, and it can go wrong.", "es": "Erik Pontoppidan, obispo de Bergen, preguntó por el kraken a los pescadores y vio que todos contaban lo mismo. Concluyó que debía ser verdad. Es un buen argumento, y puede fallar." },
+      "details": { "en": "The bishop wasn't a fool. He laughed at tales of mermaids who sing and foretell the future, and thought that behind much nonsense there might be animals not yet described. For that he did what good researchers do: he asked those who were there. But people who fish the same water also tell each other the same stories, and then ten witnesses are really one. His kraken is less a squid than a place in the sea: a bank that rises, water boiling with fish, an island that is gone next day. Fishermen knew such things well, and they are real. The arms as tall as masts may come from something else, a tentacle in a net or a carcass on a beach. A legend can be made of several true things that never belonged together.", "es": "El obispo no era tonto. Se reía de las sirenas que cantan y adivinan el futuro, y pensaba que detrás de mucho disparate podía haber animales aún sin describir. Para eso hizo lo que hace un buen investigador: preguntó a quienes estaban allí. Pero quienes pescan en las mismas aguas también se cuentan las mismas historias, y entonces diez testigos son en realidad uno. Su kraken es menos un calamar que un lugar del mar: un banco que sube, agua que hierve de peces, una isla que al día siguiente no está. Los pescadores conocían bien esas cosas, y son reales. Los brazos altos como mástiles quizá vengan de otra parte, de un tentáculo en una red o de un cadáver en la playa. Una leyenda puede estar hecha de varias cosas ciertas que nunca fueron juntas." },
+      "camera": { "lon": -22, "lat": 62, "zoom": 3.1 },
+      "control": { "tusks": null },
+      "places": [
+        {
+          "id": "hafgufa",
+          "name": { "en": "The fish like an island", "es": "El pez como una isla" },
+          "icon": "🏝️",
+          "date": "1250",
+          "at": [5.3221, 60.3975],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Bergen, Norway", "es": "Bergen, Noruega" },
+          "country": "NOR",
+          "text": { "en": "In the King's Mirror a father tells his son of the hafgufa. It belches up food, holds its mouth open as wide as a fjord, and shuts it when the fish have swum in. There are perhaps two of them.", "es": "En el Espejo del rey un padre le habla a su hijo del hafgufa. Eructa comida, abre la boca, ancha como un fiordo, y la cierra cuando los peces ya entraron. Quizá solo haya dos." },
+          "details": { "en": "The book was written in Norway about 1250 to teach a king's son about the world, and most of its whales can be recognised. This one looked like pure fancy until the 2010s, when people filmed humpback whales near Vancouver Island and Bryde's whales in the Gulf of Thailand doing just that: hanging upright at the surface with their jaws wide open while fish swam in to hide. In 2023 three scholars in Australia put the old texts and the films side by side and thought the match too good for chance. If they are right, somebody saw this 800 years ago, described it well, and wasn't believed.", "es": "El libro se escribió en Noruega hacia 1250 para enseñarle el mundo al hijo de un rey, y casi todas sus ballenas se reconocen. Esta parecía pura fantasía hasta la década de 2010, cuando se filmó a ballenas jorobadas cerca de la isla de Vancouver y a ballenas de Bryde en el golfo de Tailandia haciendo justo eso: quedarse derechas en la superficie con las mandíbulas abiertas mientras los peces entraban a esconderse. En 2023 tres estudiosos de Australia pusieron juntos los textos viejos y las películas, y el parecido les pareció demasiado para ser casual. Si tienen razón, alguien lo vio hace 800 años, lo describió bien y nadie le creyó." },
+          "wiki": { "en": "Hafgufa", "es": "" },
+          "quote": {
+            "text": "...on those occasions when men have seen it, it has appeared more like an island than a fish.",
+            "lang": "en",
+            "means": { "en": "Whenever people have seen it, it looked like an island, not a fish.", "es": "...en las ocasiones en que los hombres lo han visto, ha parecido más una isla que un pez." },
+            "from": { "en": "The King's Mirror, translated by Laurence M. Larson, 1917", "es": "El Espejo del rey, según la traducción inglesa de Laurence M. Larson, 1917" },
+            "free": true
+          }
+        },
+        {
+          "id": "egede-sea-monster",
+          "name": { "en": "A most dreadful animal", "es": "Un animal espantoso" },
+          "icon": "🌊",
+          "date": "1734-07-06",
+          "at": [-52.6, 64.0],
+          "cat": "beast",
+          "type": "event",
+          "place": { "en": "Off Nuuk, Greenland", "es": "Frente a Nuuk, Groenlandia" },
+          "country": "GRL",
+          "text": { "en": "Missionaries on the way to Greenland saw it rise higher than the main-top, with a pointed snout and broad flippers. It blew like a whale. When it dived, its tail came up a ship's length from its body.", "es": "Unos misioneros que llegaban a Groenlandia lo vieron alzarse más alto que la cofa mayor, con hocico afilado y aletas anchas. Soplaba como ballena. Al hundirse, la cola salió a un barco de distancia." },
+          "details": { "en": "Hans Egede printed it, and nobody has ever called him a liar: he had come to preach, not to sell papers. In 2005 the biologist Charles Paxton and two colleagues went back to the sources. Probably it was his son Poul who saw it, they concluded, and probably it was a whale of a kind that he didn't know, a humpback, a right whale or one of the last grey whales of the Atlantic. The snake's tail, a whole ship's length away? Perhaps a male whale on its back, in a state of excitement. The missionary would not have wanted to print that.", "es": "Lo publicó Hans Egede, y nadie lo ha llamado mentiroso: había ido a predicar, no a vender diarios. En 2005 el biólogo Charles Paxton y dos colegas volvieron a las fuentes. Probablemente lo vio su hijo Poul, concluyeron, y probablemente era una ballena de un tipo que él no conocía: una jorobada, una franca o una de las últimas ballenas grises del Atlántico. ¿Y la cola de serpiente, a un barco de distancia? Quizá un macho de espaldas, en estado de excitación. El misionero no habría querido imprimir eso." },
+          "wiki": { "en": "Hans Egede", "es": "Hans Egede" }
+        },
+        {
+          "id": "pontoppidan-kraken",
+          "name": { "en": "The kraken", "es": "El kraken" },
+          "icon": "🦑",
+          "date": "1753",
+          "at": [4.6, 60.2],
+          "cat": "beast",
+          "type": "animal",
+          "place": { "en": "The sea off Bergen, Norway", "es": "El mar frente a Bergen, Noruega" },
+          "country": "NOR",
+          "text": { "en": "Round, flat, full of arms, and so big that no one had ever seen all of it. When the line touched bottom too soon and the cod bit like mad, the fishermen knew who was down there, and rowed.", "es": "Redondo, plano, lleno de brazos, y tan grande que nadie lo había visto entero. Cuando el sedal tocaba fondo demasiado pronto y el bacalao picaba como loco, los pescadores sabían quién estaba abajo, y remaban." },
+          "wiki": { "en": "Kraken", "es": "Kraken" }
+        }
+      ]
+    },
+    {
+      "date": "1799",
+      "title": { "en": "It had to be a fake", "es": "Tenía que ser falso" },
+      "text": { "en": "A skin came from Australia with the fur of an otter and the beak of a duck. Europe had been fooled by stuffed monsters before. George Shaw looked for the stitches, and there were none.", "es": "De Australia llegó una piel con pelo de nutria y pico de pato. A Europa ya la habían engañado con monstruos disecados. George Shaw buscó las costuras, y no las había." },
+      "details": { "en": "The platypus is the unicorn turned round: a real animal that looked like a lie. Sailors' ports in the East sold mermaids made of monkeys and fish, so doubt was only sensible, and Shaw said so in print. He soaked the beak in water, moved the jaws and decided to trust his eyes. Then came a worse problem. Did it lay eggs? That would break the whole order of nature, and learned men in London, Paris and Edinburgh argued over it for 85 years. In Australia there were people who knew. Aboriginal hunters had been digging out platypus burrows for thousands of years, and some had told the settlers. The question was asked again and again in Europe because the answer had come from people whose word didn't count.", "es": "El ornitorrinco es el unicornio al revés: un animal real que parecía mentira. En los puertos de Oriente se vendían sirenas hechas de mono y pez, así que dudar era lo sensato, y Shaw lo escribió. Remojó el pico en agua, movió las mandíbulas y decidió fiarse de sus ojos. Luego vino un problema peor. ¿Ponía huevos? Eso rompería todo el orden de la naturaleza, y los sabios de Londres, París y Edimburgo lo discutieron durante 85 años. En Australia había quien lo sabía. Los cazadores aborígenes llevaban miles de años abriendo madrigueras de ornitorrinco, y algunos se lo habían dicho a los colonos. En Europa se preguntó una y otra vez porque la respuesta venía de gente cuya palabra no contaba." },
+      "camera": { "lon": 90, "lat": 14, "zoom": 1.0 },
+      "places": [
+        {
+          "id": "platypus-hawkesbury",
+          "name": { "en": "A mole that lives in the river", "es": "Un topo que vive en el río" },
+          "icon": "🦆",
+          "date": "1797",
+          "at": [150.72, -33.6],
+          "cat": "beast",
+          "type": "animal",
+          "place": { "en": "Hawkesbury River, New South Wales, Australia", "es": "Río Hawkesbury, Nueva Gales del Sur, Australia" },
+          "country": "AUS",
+          "text": { "en": "By a lagoon on this river Governor John Hunter watched an Aboriginal man wait an hour for a platypus to come up, and spear it. Hunter drew the animal, and sent a skin to England.", "es": "Junto a una laguna de este río, el gobernador John Hunter vio a un hombre aborigen esperar una hora a que saliera un ornitorrinco, y alancearlo. Hunter dibujó el animal y mandó una piel a Inglaterra." },
+          "wiki": { "en": "Platypus", "es": "Ornithorhynchus anatinus" }
+        },
+        {
+          "id": "platypus-shaw",
+          "name": { "en": "George Shaw looks for the stitches", "es": "George Shaw busca las costuras" },
+          "icon": "🔎",
+          "date": "1799",
+          "at": [-0.1269, 51.5194],
+          "cat": "find",
+          "type": "event",
+          "place": { "en": "British Museum, London, United Kingdom", "es": "Museo Británico, Londres, Reino Unido" },
+          "country": "GBR",
+          "text": { "en": "He gave it its first scientific name, Platypus anatinus, the flat-footed duck, and confessed in the same breath that he almost doubted the testimony of his own eyes.", "es": "Le dio su primer nombre científico, Platypus anatinus, el pato de pies planos, y confesó de paso que casi dudaba del testimonio de sus propios ojos." },
+          "details": { "en": "There is a story that one can still see where he cut into the skin with scissors, to find the join. It is often repeated, and it may be only a story. His text says that he used water: he soaked the beak until every part could be moved, and found nothing false. In matters so strange, he wrote, some doubt was not only pardonable but praiseworthy. It's a good rule for everything on this map. The name did not last, because a beetle already had it. The animal has been Ornithorhynchus, bird-snout, ever since.", "es": "Se cuenta que todavía se ve dónde cortó la piel con unas tijeras para encontrar la unión. Se repite mucho, y quizá sea solo un cuento. Su texto dice que usó agua: remojó el pico hasta que todas las partes se movieron, y no halló nada falso. En asuntos tan extraños, escribió, cierta duda no solo se perdona, sino que merece elogio. Es una buena regla para todo este mapa. El nombre no duró, porque ya lo tenía un escarabajo. Desde entonces el animal es Ornithorhynchus, hocico de ave." },
+          "wiki": { "en": "George Shaw (biologist)", "es": "George Shaw" },
+          "quote": {
+            "text": "So accurate is the similitude that, at first view, it naturally excites the idea of some deceptive preparation by artificial means.",
+            "lang": "en",
+            "means": { "en": "It looks so exactly like a duck's beak that your first thought is that somebody has faked it.", "es": "Tan exacto es el parecido que, a primera vista, despierta naturalmente la idea de alguna preparación engañosa hecha por medios artificiales." },
+            "from": { "en": "George Shaw, The Naturalist's Miscellany, volume 10, 1799", "es": "George Shaw, The Naturalist's Miscellany, tomo 10, 1799" },
+            "free": true
+          }
+        },
+        {
+          "id": "platypus-egg",
+          "name": { "en": "Two words from Queensland", "es": "Un telegrama desde Queensland" },
+          "icon": "🥚",
+          "date": "1884",
+          "at": [151.61, -25.63],
+          "cat": "find",
+          "type": "event",
+          "place": { "en": "Burnett River, Queensland, Australia", "es": "Río Burnett, Queensland, Australia" },
+          "country": "AUS",
+          "text": { "en": "William Caldwell shot a platypus with one egg laid and another on the way, and telegraphed the news. He had been led to it by some 150 Aboriginal people, whom he paid badly and thanked little.", "es": "William Caldwell mató una hembra con un huevo puesto y otro en camino, y telegrafió la noticia. Lo habían guiado unas 150 personas aborígenes, a las que pagó mal y agradeció poco." },
+          "details": { "en": "His message, monotremes oviparous, ovum meroblastic, was read out to scientists meeting in Montreal in September 1884 and settled a quarrel of 85 years: these mammals lay eggs, and the eggs are like a bird's. Yet as early as 1822 the surgeon Patrick Hill had printed what Cookoogong, an Aboriginal leader in New South Wales, told him: that it is well known to lay two eggs, about the size and colour of a hen's. The size was wrong, for they are far smaller. The main thing was right. It took 62 years and a great many dead platypuses to believe him.", "es": "Su mensaje, monotremas ovíparos, óvulo meroblástico, se leyó ante los científicos reunidos en Montreal en septiembre de 1884 y cerró una disputa de 85 años: estos mamíferos ponen huevos, y los huevos son como los de las aves. Pero ya en 1822 el cirujano Patrick Hill había publicado lo que le dijo Cookoogong, un líder aborigen de Nueva Gales del Sur: que es bien sabido que pone dos huevos, más o menos del tamaño y color de los de gallina. El tamaño estaba mal, porque son mucho más pequeños. Lo principal estaba bien. Hicieron falta 62 años y muchísimos ornitorrincos muertos para creerle." },
+          "wiki": { "en": "Monotreme", "es": "Monotremata" }
+        }
+      ]
+    },
+    {
+      "date": "1817-08",
+      "title": { "en": "A serpent in the harbour", "es": "Una serpiente en el puerto" },
+      "text": { "en": "In August 1817 the town of Gloucester, Massachusetts, saw a sea serpent, day after day, from the shore. Learned men took sworn statements. Then they made one mistake, and were laughed at.", "es": "En agosto de 1817 el pueblo de Gloucester, Massachusetts, vio una serpiente marina, día tras día, desde la orilla. Unos sabios tomaron declaraciones juradas. Luego cometieron un error, y se rieron de ellos." },
+      "details": { "en": "It is the best attested sea serpent there is. Hundreds saw it, in daylight, in calm water, over weeks; a man shot at it. The Linnaean Society of New England sent a list of questions and told the magistrate to keep the witnesses apart. The answers agree on a dark thing like a row of barrels and on little else. Then some labourers killed a small snake with bumps on its back on the shore nearby, and the Society declared it the monster's young, and gave it a Latin name. It was a common black snake with a diseased spine. The case shows both halves of the problem. So many people aren't likely to have invented it. And so many people, honest and under oath, could still not say what it was.", "es": "Es la serpiente marina con mejores testigos. La vieron cientos de personas, de día, con el agua en calma, durante semanas; un hombre le disparó. La Sociedad Linneana de Nueva Inglaterra mandó una lista de preguntas y pidió al juez que separara a los testigos. Las respuestas coinciden en una cosa oscura como una fila de barriles y en poco más. Luego, en la orilla cercana, unos jornaleros mataron una culebra con bultos en el lomo, y la Sociedad la declaró cría del monstruo y le puso nombre latino. Era una culebra negra común con la columna enferma. El caso muestra las dos mitades del problema. No es probable que tanta gente lo inventara. Y tanta gente, honesta y bajo juramento, no pudo decir qué era." },
+      "camera": { "lon": -29, "lat": 8, "zoom": 1.2 },
+      "places": [
+        {
+          "id": "gloucester-serpent",
+          "name": { "en": "The Gloucester sea serpent", "es": "La serpiente marina de Gloucester" },
+          "icon": "🐍",
+          "date": "1817-08",
+          "at": [-70.66, 42.605],
+          "cat": "beast",
+          "type": "event",
+          "place": { "en": "Gloucester, Massachusetts, United States", "es": "Gloucester, Massachusetts, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "'His motion was vertical, like the caterpillar', said the man who had shot at it. That is a good clue: snakes and fish bend sideways. Animals that go up and down are mammals.", "es": "«Se movía en vertical, como la oruga», dijo el hombre que le disparó. Es una buena pista: serpientes y peces se doblan hacia los lados. Los animales que suben y bajan son mamíferos." },
+          "details": { "en": "So a whale out of its usual place, or a file of porpoises or seals, swimming one behind another, would do well, and so might several things on different days. Some have thought of a big fish trailing a net with its floats. Nobody can tell now. Sightings went on along that coast for years, and brought visitors: hotel keepers learned early what a monster is worth. The snake with the bumps was cut up and drawn. It was the naturalist Charles Alexandre Lesueur who showed that it was an ordinary one, deformed.", "es": "Así que serviría una ballena fuera de lugar, o una fila de marsopas o focas nadando una tras otra, y quizá varias cosas en días distintos. Hay quien ha pensado en un pez grande que arrastraba una red con sus flotadores. Ya nadie puede saberlo. En esa costa se siguió viendo durante años, y atrajo visitantes: los hoteleros aprendieron pronto cuánto vale un monstruo. La culebra de los bultos fue abierta y dibujada. Fue el naturalista Charles Alexandre Lesueur quien mostró que era una común, deformada." },
+          "wiki": { "en": "Gloucester sea serpent", "es": "" },
+          "quote": {
+            "text": "His head formed something like the head of the rattle snake, but nearly as large as the head of a horse. When he moved on the surface of the water, his motion was slow, at times playing about in circles, and sometimes moving nearly straight forward.",
+            "lang": "en",
+            "means": { "en": "It had a head like a rattlesnake's, but almost as big as a horse's. It swam slowly, sometimes in circles, sometimes nearly straight.", "es": "Tenía la cabeza parecida a la de la serpiente de cascabel, pero casi tan grande como la de un caballo. Cuando se movía en la superficie del agua, iba despacio, a veces jugando en círculos y a veces casi en línea recta." },
+            "from": { "en": "Solomon Allen, ship's master, sworn statement at Gloucester, 1817", "es": "Solomon Allen, capitán de barco, declaración jurada en Gloucester, 1817" },
+            "free": true
+          }
+        },
+        {
+          "id": "hydrarchos",
+          "name": { "en": "The skeleton on Broadway", "es": "El esqueleto de Broadway" },
+          "icon": "🦴",
+          "date": "1845",
+          "at": [-74.0045, 40.7145],
+          "cat": "hoax",
+          "type": "event",
+          "place": { "en": "New York, United States", "es": "Nueva York, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Albert Koch showed New York the bones of the sea serpent, 114 feet of them, some 35 metres. They were real bones, from several animals, strung together. All of them had been whales.", "es": "Albert Koch mostró en Nueva York los huesos de la serpiente marina: 114 pies, unos 35 metros. Eran huesos de verdad, de varios animales, ensartados. Todos habían sido ballenas." },
+          "details": { "en": "He had dug them up in Alabama. They belonged to Basilosaurus, a whale with teeth that lived some 38 million years ago and was in truth long and thin, half as long as Koch's monster and quite strange enough. The anatomist Jeffries Wyman saw at once that the teeth had two roots, as no reptile's do, and that the backbone came from animals of different ages. Koch packed up and went to Dresden and Berlin, where people paid again. It's worth noticing the order: first the public wanted a sea serpent, and then somebody found the bones of one.", "es": "Los había desenterrado en Alabama. Eran de Basilosaurus, una ballena con dientes que vivió hace unos 38 millones de años y que de verdad era larga y delgada, la mitad de larga que el monstruo de Koch y ya bastante extraña. El anatomista Jeffries Wyman vio enseguida que los dientes tenían dos raíces, como no los tiene ningún reptil, y que la columna era de animales de distintas edades. Koch empacó y se fue a Dresde y a Berlín, donde la gente volvió a pagar. Vale la pena fijarse en el orden: primero el público quiso una serpiente marina, y después alguien encontró los huesos de una." },
+          "wiki": { "en": "Basilosaurus", "es": "Basilosaurus" }
+        },
+        {
+          "id": "daedalus-serpent",
+          "name": { "en": "What the officers of the Daedalus saw", "es": "Lo que vieron los oficiales del Daedalus" },
+          "icon": "⛵",
+          "date": "1848-08-06",
+          "at": [9.37, -24.73],
+          "cat": "beast",
+          "type": "event",
+          "place": { "en": "South Atlantic, off Namibia", "es": "Atlántico Sur, frente a Namibia" },
+          "text": { "en": "A captain, his officers and several sailors watched it for twenty minutes: a snake's head held above the sea, twenty metres of body behind. Richard Owen, who wasn't there, told them it was a seal.", "es": "Un capitán, sus oficiales y varios marineros lo miraron veinte minutos: una cabeza de serpiente sobre el mar y veinte metros de cuerpo detrás. Richard Owen, que no estaba, les dijo que era una foca." },
+          "details": { "en": "Owen was the greatest anatomist in Britain, and he asked the right question: why, if the sea is full of such serpents, has no bone of one ever been washed up? Captain M'Quhae answered in The Times that he knew what he had seen, and that it was no seal. Both had a point. The officers' sketches have been looked at again since. One recent suggestion is a sei whale feeding at the surface: it swims with its long flat upper jaw above the water, and a streak of foam, or the whale's own back, behind it.", "es": "Owen era el mayor anatomista de Gran Bretaña, e hizo la pregunta correcta: si el mar está lleno de serpientes así, ¿por qué nunca ha llegado a la playa un hueso de alguna? El capitán M'Quhae respondió en The Times que sabía lo que había visto, y que no era una foca. Los dos tenían algo de razón. Los dibujos de los oficiales se han vuelto a mirar desde entonces. Una propuesta reciente es un rorcual norteño que comía en la superficie: nada con la larga y plana mandíbula superior fuera del agua, y detrás una estela de espuma o su propio lomo." },
+          "wiki": { "en": "HMS Daedalus (1826)", "es": "" },
+          "quote": {
+            "text": "...had it been a man of my acquaintance, I should easily have recognized his features with the naked eye.",
+            "lang": "en",
+            "means": { "en": "It passed so close that, if it had been a man I knew, I would have recognised his face.", "es": "...si hubiera sido un hombre conocido mío, habría reconocido fácilmente sus facciones a simple vista." },
+            "from": { "en": "Captain Peter M'Quhae, report to the Admiralty, October 1848", "es": "Capitán Peter M'Quhae, informe al Almirantazgo, octubre de 1848" },
+            "free": true
+          }
+        }
+      ]
+    },
+    {
+      "date": "1842",
+      "title": { "en": "The mermaid with a monkey's face", "es": "La sirena con cara de mono" },
+      "text": { "en": "P. T. Barnum's naturalist told him that the mermaid was a fake. Then what was he to do with it? He hired it at once, wrote letters to the papers under other names, and sold tickets.", "es": "El naturalista de P. T. Barnum le dijo que la sirena era falsa. ¿Qué hacer con ella, entonces? Barnum la alquiló enseguida, escribió cartas a los diarios con otros nombres y vendió boletos." },
+      "details": { "en": "Here something new comes in. Olaus Magnus and the bishop of Bergen believed what they printed. Barnum did not, and he had understood that it didn't matter: people would pay to decide for themselves. The posters showed a lovely woman with a fish's tail. Inside was a black, dried, shrieking thing less than a metre long. Visitors came to be fooled, or to be the one who was not. The object itself was made in Japan, where craftsmen joined monkey and fish with great skill, for temples and fairs, and also, it seems, for Dutch traders. So a mermaid that a Japanese village had made to be prayed to, or stared at, was turned in London and New York into a question of science and a scandal. Every blurred monster on a website has some of Barnum in it.", "es": "Aquí entra algo nuevo. Olaus Magnus y el obispo de Bergen creían lo que imprimían. Barnum no, y había entendido que no importaba: la gente pagaría por decidir sola. Los carteles mostraban a una mujer preciosa con cola de pez. Adentro había una cosa negra, seca, que parecía gritar, de menos de un metro. El público iba a que lo engañaran, o a ser el que no se dejaba. El objeto se hizo en Japón, donde los artesanos unían mono y pez con gran habilidad, para templos y ferias, y también, según parece, para comerciantes holandeses. Así, una sirena hecha en un pueblo japonés para rezarle, o para mirarla, se volvió en Londres y Nueva York un asunto de ciencia y un escándalo. En cada monstruo borroso de internet hay algo de Barnum." },
+      "camera": { "lon": 22, "lat": 47, "zoom": 1.0 },
+      "moves": [
+        {
+          "side": "mermaid",
+          "path": [[129.3, 32.5], [124.5, 28], [119.4, 23.9], [115, 18], [110, 8], [107, 4.5], [107, 0.8], [107.4, -1], [107.15, -2.9], [106.8, -5.2], [105.75, -6.0], [104.3, -7], [80, -18], [50, -30], [25, -36], [17, -34.5], [0, -15], [-18, 5], [-20, 25], [-12, 42], [-5.5, 49.3], [-0.5, 50.6]],
+          "by": "sea",
+          "label": { "en": "A false mermaid to London, 1822 (rough)", "es": "Una sirena falsa a Londres, 1822 (aproximado)" }
+        }
+      ],
+      "places": [
+        {
+          "id": "eades-mermaid",
+          "name": { "en": "The captain who sold his ship", "es": "El capitán que vendió su barco" },
+          "icon": "🚢",
+          "date": "1822",
+          "at": [-0.1385, 51.5067],
+          "cat": "hoax",
+          "type": "event",
+          "place": { "en": "St James's, London, United Kingdom", "es": "St James's, Londres, Reino Unido" },
+          "country": "GBR",
+          "text": { "en": "Samuel Eades paid for the mermaid with the price of a ship that was mostly not his. In London thousands came to see it, a surgeon exposed it, and the ship's owner sued. Eades paid for years.", "es": "Samuel Eades pagó la sirena con lo que le dieron por un barco que casi no era suyo. En Londres la vieron miles, un cirujano la desenmascaró y el dueño del barco lo demandó. Eades pagó durante años." },
+          "wiki": { "en": "Fiji mermaid", "es": "Sirena de Fiyi" }
+        },
+        {
+          "id": "feejee-mermaid",
+          "name": { "en": "The Feejee mermaid", "es": "La sirena de Fiyi" },
+          "icon": "🧜",
+          "date": "1842-08",
+          "at": [-74.0089, 40.7112],
+          "cat": "hoax",
+          "type": "event",
+          "place": { "en": "Barnum's American Museum, New York, United States", "es": "American Museum de Barnum, Nueva York, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "It had nothing to do with Fiji. A friend of Barnum's, posing as 'Dr Griffin' of a London society that did not exist, showed it to editors as a secret, which was the surest way to have it printed.", "es": "No tenía nada que ver con Fiyi. Un amigo de Barnum, que se hacía pasar por el «doctor Griffin» de una sociedad de Londres inexistente, se la mostró en secreto a los directores de diarios: así se publicó seguro." },
+          "details": { "en": "Barnum told the whole trick himself in his memoirs of 1855. He had it on hire from Moses Kimball of the Boston Museum, who had bought it from the son of a ship's captain; it was very probably Eades's mermaid. His naturalist said that he couldn't see how it was made. Then why call it false? Because I don't believe in mermaids, said the man. That is no reason at all, said Barnum. In Charleston, in the South, two newspapers quarrelled over it as a matter of honour. The mermaid itself is lost, perhaps burned with one of the two museums.", "es": "El propio Barnum contó todo el truco en sus memorias de 1855. Se la alquilaba Moses Kimball, del Museo de Boston, que la había comprado al hijo de un capitán de barco; muy probablemente era la sirena de Eades. Su naturalista dijo que no veía cómo estaba hecha. ¿Por qué llamarla falsa, entonces? Porque no creo en las sirenas, dijo el hombre. Esa no es razón, dijo Barnum. En Charleston, en el Sur, dos diarios se pelearon por ella como si fuera cuestión de honor. La sirena se perdió, quizá quemada con uno de los dos museos." },
+          "wiki": { "en": "Fiji mermaid", "es": "Sirena de Fiyi" }
+        },
+        {
+          "id": "enjuin-mermaid",
+          "name": { "en": "The mermaid of Enjuin", "es": "La sirena de Enjuin" },
+          "icon": "⛩️",
+          "date": "2023",
+          "at": [133.585, 34.535],
+          "cat": "find",
+          "type": "work",
+          "place": { "en": "Enjuin temple, Asakuchi, Japan", "es": "Templo Enjuin, Asakuchi, Japón" },
+          "country": "JPN",
+          "text": { "en": "A temple near Okayama keeps a mermaid 30 centimetres long, and people have prayed to it for health. Scanned in 2022, it turned out to be paper, cloth, cotton, a fish's tail and pufferfish skin.", "es": "Un templo cerca de Okayama guarda una sirena de 30 centímetros, a la que la gente ha rezado por su salud. Examinada en 2022, resultó ser papel, tela, algodón, cola de pez y piel de pez globo." },
+          "details": { "en": "A note in its box says that it was netted off Tosa in the 1730s. The team from Kurashiki University of Science and the Arts, who published their results in February 2023, dated it to the 1800s, probably late in the century. It has no skeleton in the body and no monkey either, though there are hairs from some animal. The temple has kept it; prayers don't need a skeleton. In Japanese tales whoever eats a mermaid's flesh doesn't grow old. That is why, in an epidemic, one might want a mermaid nearby.", "es": "Una nota en su caja dice que cayó en una red frente a Tosa en la década de 1730. El equipo de la Universidad de Ciencias y Artes de Kurashiki, que publicó sus resultados en febrero de 2023, la fechó en el siglo XIX, probablemente hacia el final. No tiene esqueleto en el cuerpo ni tampoco mono, aunque hay pelos de algún animal. El templo la ha conservado; las oraciones no necesitan esqueleto. En los cuentos japoneses, quien come carne de sirena no envejece. Por eso, en una epidemia, uno puede querer una sirena cerca." },
+          "wiki": { "en": "Ningyo", "es": "Ningyo" }
+        }
+      ]
+    },
+    {
+      "date": "1857",
+      "title": { "en": "The kraken gets a Latin name", "es": "El kraken recibe un nombre latino" },
+      "text": { "en": "For a century the kraken had been a joke. Then Japetus Steenstrup put a huge beak on a table in Copenhagen and called its owner Architeuthis: the ruling squid. The fishermen had been partly right.", "es": "Durante un siglo el kraken había sido un chiste. Entonces Japetus Steenstrup puso un pico enorme sobre una mesa en Copenhague y llamó a su dueño Architeuthis: el calamar jefe. Los pescadores tenían parte de razón." },
+      "details": { "en": "He worked like a detective. He gathered old reports of strange carcasses on the coasts of Iceland and Denmark, and compared them with the beak of an animal that had been washed up in Jutland and cut up for bait. Later finds in Newfoundland settled it, with whole animals and photographs. So one legend was true? Look at the sizes. A giant squid may reach about 12 metres, most of it two long thin tentacles, and it lives in the dark many hundreds of metres down. The kraken of the bishop was a mile and a half around. It pulls down no ships. Science had not found the kraken; it had found an animal that may have lent it its arms, and people quickly forgot the difference. Every seeker of monsters since then has said: they laughed at the giant squid, too.", "es": "Trabajó como un detective. Reunió viejos informes de cadáveres extraños en las costas de Islandia y Dinamarca, y los comparó con el pico de un animal que había varado en Jutlandia y que cortaron para carnada. Hallazgos posteriores en Terranova lo confirmaron, con animales enteros y fotografías. ¿Entonces una leyenda era cierta? Hay que mirar los tamaños. Un calamar gigante llega quizá a unos 12 metros, casi todo dos tentáculos largos y delgados, y vive en lo oscuro, a muchos cientos de metros. El kraken del obispo medía milla y media de contorno. No hunde barcos. La ciencia no había hallado al kraken, sino a un animal que quizá le prestó los brazos, y la diferencia se olvidó pronto. Todo buscador de monstruos ha dicho desde entonces: del calamar gigante también se reían." },
+      "camera": { "lon": -22, "lat": 45, "zoom": 2.2 },
+      "places": [
+        {
+          "id": "sea-monk",
+          "name": { "en": "The sea monk", "es": "El monje marino" },
+          "icon": "🙏",
+          "date": "1550",
+          "at": [12.7, 55.85],
+          "cat": "beast",
+          "type": "animal",
+          "place": { "en": "The Øresund, between Denmark and Sweden", "es": "El Øresund, entre Dinamarca y Suecia" },
+          "country": "DNK",
+          "text": { "en": "About 1550 something was caught here that looked like a monk in a scaly habit. Three books drew it. Steenstrup thought it a squid; others since have said an angel shark. Nobody kept it.", "es": "Hacia 1550 se pescó aquí algo que parecía un monje con hábito de escamas. Lo dibujaron tres libros. Steenstrup creyó que era un calamar; otros han dicho después que un angelote. Nadie lo guardó." },
+          "wiki": { "en": "Sea monk", "es": "" }
+        },
+        {
+          "id": "steenstrup-architeuthis",
+          "name": { "en": "Architeuthis", "es": "Architeuthis" },
+          "icon": "🦑",
+          "date": "1857",
+          "at": [12.5757, 55.6796],
+          "cat": "find",
+          "type": "species",
+          "place": { "en": "Copenhagen, Denmark", "es": "Copenhague, Dinamarca" },
+          "country": "DNK",
+          "text": { "en": "The beak that gave the giant squid its scientific name is still in Copenhagen's zoological museum. The rest of the animal had been carted off for bait before the professor heard of it.", "es": "El pico que dio al calamar gigante su nombre científico sigue en el museo zoológico de Copenhague. El resto del animal se lo habían llevado en carretas como carnada antes de que el profesor se enterara." },
+          "wiki": { "en": "Giant squid", "es": "Architeuthis" }
+        },
+        {
+          "id": "alecton-squid",
+          "name": { "en": "A warship against a squid", "es": "Un buque de guerra contra un calamar" },
+          "icon": "💣",
+          "date": "1861-11-30",
+          "at": [-15.2, 29.6],
+          "cat": "beast",
+          "type": "event",
+          "place": { "en": "Off Tenerife, Canary Islands, Spain", "es": "Frente a Tenerife, islas Canarias, España" },
+          "country": "ESP",
+          "text": { "en": "The crew of the French ship Alecton fired on a giant squid and got a rope round it. It broke. They brought home a piece of the tail, and the Academy in Paris did not quite believe them.", "es": "La tripulación del buque francés Alecton disparó a un calamar gigante y logró echarle una cuerda. Se partió. Llevaron a casa un trozo de cola, y la Academia, en París, no les creyó del todo." },
+          "details": { "en": "Jules Verne did. In Twenty Thousand Leagues under the Sea (1870) his travellers talk about the Alecton and then fight a whole troop of the animals from the deck of the Nautilus, with axes. The scene has made the giant squid a killer for good, in films and theme parks. No attack on a ship has ever been proved. The animal does have one great enemy, the sperm whale, which carries the round scars of its suckers on its skin, and whose stomach was for a long time the best place in the world to look for it.", "es": "Jules Verne sí. En Veinte mil leguas de viaje submarino (1870) sus viajeros hablan del Alecton y luego pelean a hachazos contra todo un grupo de esos animales en la cubierta del Nautilus. La escena hizo del calamar gigante un asesino para siempre, en el cine y en los parques de diversiones. Nunca se ha probado un ataque a un barco. El animal sí tiene un gran enemigo, el cachalote, que lleva en la piel las cicatrices redondas de sus ventosas, y cuyo estómago fue mucho tiempo el mejor lugar del mundo para buscarlo." },
+          "wiki": { "en": "French corvette Alecton", "es": "" }
+        },
+        {
+          "id": "piccot-squid",
+          "name": { "en": "The squid over the bathtub", "es": "El calamar sobre la bañera" },
+          "icon": "🛁",
+          "date": "1873",
+          "at": [-52.86, 47.63],
+          "cat": "find",
+          "type": "animal",
+          "place": { "en": "Portugal Cove and St John's, Newfoundland, Canada", "es": "Portugal Cove y San Juan, Terranova, Canadá" },
+          "country": "CAN",
+          "text": { "en": "Fishermen in a small boat cut an arm off a giant squid. Weeks later a whole one came up in a net, and the Reverend Moses Harvey hung it over his bath rail to have it photographed.", "es": "Unos pescadores en un bote le cortaron un brazo a un calamar gigante. Semanas después salió uno entero en una red, y el reverendo Moses Harvey lo colgó sobre su bañera para fotografiarlo." },
+          "details": { "en": "Theophilus Piccot and his companions had taken it for wreckage and poked it with a hook. In the version told since, Piccot's twelve-year-old son did the chopping; how much of that is true nobody can say. Dogs ate one piece. The rest went to Harvey, who knew what he had: one of the greatest rarities, he thought, in the whole animal kingdom. His photograph of the second squid, its ten arms draped like washing, was the first ever taken of a complete head and arms, and it ended the argument.", "es": "Theophilus Piccot y sus compañeros lo habían tomado por restos de un naufragio y lo tocaron con un gancho. En la versión que se cuenta desde entonces, el hijo de Piccot, de doce años, dio los hachazos; nadie sabe cuánto hay de cierto. Un trozo se lo comieron los perros. El resto fue para Harvey, que sabía lo que tenía: una de las mayores rarezas, pensaba, de todo el reino animal. Su fotografía del segundo calamar, con los diez brazos tendidos como ropa lavada, fue la primera de una cabeza y unos brazos completos, y acabó con la discusión." },
+          "wiki": { "en": "Moses Harvey", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "1901",
+      "title": { "en": "Unknown to whom?", "es": "¿Desconocido para quién?" },
+      "text": { "en": "The Mbuti of the Congo forest hunted the okapi, and soldiers wore belts of its striped skin. In 1901 it was 'discovered'. Most animals found by science had been well known to somebody.", "es": "Los mbuti de la selva del Congo cazaban el okapi, y había soldados con cinturones de su piel rayada. En 1901 fue «descubierto». Casi todo animal hallado por la ciencia ya era bien conocido por alguien." },
+      "details": { "en": "In 1812 Georges Cuvier, the great man of bones in Paris, had written that there was little hope of finding new species of large quadrupeds. The okapi made that sentence famous, together with the gorillas of the mountains (1902), the giant lizard of Komodo (1912) and, as late as 1992, the saola. Hunters of monsters quote these cases with joy: so why not a yeti? But the cases all run the same way. Local people described a plain animal, with its food, its tracks and its taste. Somebody asked them, and within a few years there was a skin, a skull and a name. Where the search has gone on for a century, with cameras, and brought home only stories, that silence is evidence as well. The lesson is not that every tale hides an animal. It is to ask the people who live there, and then to listen to exactly what they say.", "es": "En 1812 Georges Cuvier, el gran hombre de los huesos en París, había escrito que quedaba poca esperanza de hallar nuevas especies de grandes cuadrúpedos. El okapi hizo famosa esa frase, junto con los gorilas de montaña (1902), el lagarto gigante de Komodo (1912) y, todavía en 1992, el saola. Los cazadores de monstruos citan estos casos con alegría: ¿por qué no un yeti? Pero todos los casos van en la misma dirección. La gente del lugar describía un animal corriente, con su comida, sus huellas y su sabor. Alguien les preguntó, y en pocos años había una piel, un cráneo y un nombre. Donde la búsqueda lleva un siglo, con cámaras, y solo ha traído relatos, ese silencio también es una prueba. La lección no es que todo cuento esconda un animal. Es preguntar a quienes viven allí, y luego escuchar exactamente lo que dicen." },
+      "camera": { "lon": 68, "lat": 8, "zoom": 1.4 },
+      "places": [
+        {
+          "id": "okapi",
+          "name": { "en": "The okapi", "es": "El okapi" },
+          "icon": "🦓",
+          "date": "1901",
+          "at": [29.45, 0.6],
+          "cat": "find",
+          "type": "species",
+          "place": { "en": "Ituri forest, Democratic Republic of the Congo", "es": "Selva de Ituri, República Democrática del Congo" },
+          "country": "COD",
+          "text": { "en": "Harry Johnston expected a forest zebra. So when his Mbuti guides showed him the tracks, of a cloven hoof, he thought that they were fooling him. They weren't. It is a cousin of the giraffe.", "es": "Harry Johnston esperaba una cebra de selva. Por eso, cuando sus guías mbuti le mostraron las huellas, de pezuña partida, creyó que lo engañaban. No era así. Es pariente de la jirafa." },
+          "details": { "en": "How he came to meet them is told less often. A German showman had tricked a group of Mbuti away from home, to exhibit them in Europe. Johnston, the British governor of Uganda, freed them and took them back, and on the way he asked about the striped 'donkey' that Henry Stanley had mentioned in his book. They knew it well. Johnston got pieces of skin, fell ill with fever and had to leave; a Swedish officer, Karl Eriksson, sent him a whole skin and two skulls. In London it was named Okapia johnstoni. The Mbuti name lives on in the first half.", "es": "Cómo los conoció se cuenta menos. Un empresario alemán se había llevado con engaños a un grupo de mbuti para exhibirlos en Europa. Johnston, gobernador británico de Uganda, los liberó y los llevó de vuelta, y en el camino les preguntó por el «asno» rayado que mencionaba Henry Stanley en su libro. Lo conocían bien. Johnston consiguió trozos de piel, enfermó de fiebre y tuvo que irse; un oficial sueco, Karl Eriksson, le mandó una piel entera y dos cráneos. En Londres lo llamaron Okapia johnstoni. El nombre de la selva vive en la primera mitad." },
+          "wiki": { "en": "Okapi", "es": "Okapia johnstoni" }
+        },
+        {
+          "id": "ouwens-komodo",
+          "name": { "en": "The dragon that turned up", "es": "El dragón que apareció" },
+          "icon": "🦎",
+          "date": "1912",
+          "at": [106.7975, -6.5977],
+          "cat": "find",
+          "type": "species",
+          "place": { "en": "Bogor, Java, Indonesia", "es": "Bogor, Java, Indonesia" },
+          "country": "IDN",
+          "text": { "en": "Rumours of a land crocodile on a small island reached a museum on Java, and an officer went and got one. Pieter Ouwens described the Komodo dragon in 1912. The islanders call it ora.", "es": "A un museo de Java llegaron rumores de un cocodrilo de tierra en una isla pequeña, y un oficial fue y consiguió uno. Pieter Ouwens describió el dragón de Komodo en 1912. Los isleños lo llaman ora." },
+          "wiki": { "en": "Komodo dragon", "es": "Varanus komodoensis" }
+        },
+        {
+          "id": "saola",
+          "name": { "en": "The horns on the wall", "es": "Los cuernos en la pared" },
+          "icon": "🦌",
+          "date": "1992",
+          "at": [105.4, 18.3],
+          "cat": "find",
+          "type": "species",
+          "place": { "en": "Vu Quang, Vietnam", "es": "Vu Quang, Vietnam" },
+          "country": "VNM",
+          "text": { "en": "In hunters' houses in Vietnam, in 1992, biologists saw long straight horns that fitted no animal they knew. The saola weighs as much as a person. No biologist has yet met one in the wild.", "es": "En casas de cazadores de Vietnam, en 1992, unos biólogos vieron cuernos largos y rectos que no eran de ningún animal conocido. El saola pesa como una persona. Ningún biólogo ha visto aún uno en libertad." },
+          "details": { "en": "It was the first large land mammal new to science in more than fifty years. Everything known about it comes from villagers, from a few captured animals that soon died, and from a handful of pictures by automatic cameras; the last known one is from 2013. It lives in the wet mountains between Vietnam and Laos, where wire snares set for other animals fill the forest. The journalists' name for it was the Asian unicorn, though it has two horns. There may be a few dozen left, or none. Here is a real animal that people fail to see, and it has left horns, skins and photographs all the same.", "es": "Fue el primer gran mamífero terrestre nuevo para la ciencia en más de cincuenta años. Todo lo que se sabe de él viene de los aldeanos, de unos pocos ejemplares capturados que murieron pronto y de un puñado de fotos de cámaras automáticas; la última conocida es de 2013. Vive en las montañas húmedas entre Vietnam y Laos, donde la selva está llena de trampas de alambre puestas para otros animales. Los periodistas lo llamaron el unicornio asiático, aunque tiene dos cuernos. Quizá queden unas docenas, o ninguno. Es un animal real que nadie logra ver, y aun así ha dejado cuernos, pieles y fotografías." },
+          "wiki": { "en": "Saola", "es": "Pseudoryx nghetinhensis" }
+        }
+      ]
+    },
+    {
+      "date": "1921",
+      "title": { "en": "The mistranslated snowman", "es": "El hombre de las nieves mal traducido" },
+      "text": { "en": "Climbers on Everest found large footprints in the snow. A journalist asked the porters about them, got a Tibetan word wrong and wrote 'abominable snowman'. A mistake made the yeti famous.", "es": "Unos escaladores hallaron grandes huellas en la nieve del Everest. Un periodista preguntó a los porteadores, entendió mal una palabra tibetana y escribió «abominable hombre de las nieves». Un error hizo famoso al yeti." },
+      "details": { "en": "Sherpas and Tibetans had their own beings of the high country, several of them, with different names, tempers and places in the world. Some are bears, and some are closer to spirits; there's a tale of yetis tricked into fighting one another, and a yeti may guard a holy place. The English papers wanted one thing: an ape-man, a missing link. That fashion was their own. The 1950s brought Shipton's photograph, a newspaper's expedition, then Edmund Hillary's, sent with modern cameras to settle it. The results are quickly told. Every hair, bone and hide that could be tested belonged to a known animal, nearly always a bear. That doesn't empty the story, since for most people who live there nothing depended on a laboratory. It answers the question that visitors had asked, not theirs.", "es": "Los sherpas y los tibetanos tenían sus propios seres de las alturas, varios, con distintos nombres, caracteres y lugares en el mundo. Algunos son osos y otros están más cerca de los espíritus; hay un cuento de yetis a los que hicieron pelearse entre sí con un truco, y un yeti puede cuidar un lugar sagrado. Los diarios ingleses querían una sola cosa: un hombre mono, un eslabón perdido. Esa moda era suya. La década de 1950 trajo la foto de Shipton, la expedición de un diario y luego la de Edmund Hillary, enviada con cámaras modernas para resolverlo. El resultado se cuenta rápido. Todo pelo, hueso o cuero que se pudo analizar era de un animal conocido, casi siempre un oso. Eso no vacía el relato, porque para casi nadie de allí dependía de un laboratorio. Responde a la pregunta de los visitantes, no a la suya." },
+      "camera": { "lon": 87.4, "lat": 28.7, "zoom": 9 },
+      "places": [
+        {
+          "id": "newman-abominable",
+          "name": { "en": "The word that was wrong", "es": "La palabra equivocada" },
+          "icon": "🗞️",
+          "date": "1921",
+          "at": [88.2627, 27.036],
+          "cat": "text",
+          "type": "event",
+          "place": { "en": "Darjeeling, India", "es": "Darjeeling, India" },
+          "country": "IND",
+          "text": { "en": "Henry Newman took down a name for a wild man of the snows and misheard or mistranslated half of it. Filthy, he thought, might be meant; abominable, he wrote. He owned up years later.", "es": "Henry Newman anotó un nombre del hombre salvaje de las nieves y oyó o tradujo mal la mitad. Quizá querían decir sucio; él escribió abominable. Lo reconoció años después." },
+          "details": { "en": "The leader of the expedition, Charles Howard-Bury, had been quite calm about it. He had seen the tracks himself, on a snow pass at over 6,000 metres. They were made, he thought, by a loping grey wolf, whose hind feet land in the prints of the front ones, so that they look like those of a barefoot man. His porters said that it was the wild man of the snows, and he noted that Tibetan children were frightened with him when they were naughty, much as English ones were with the bogeyman. Then he came down from the mountain, and read in the papers all about the creature he was supposed to have met.", "es": "El jefe de la expedición, Charles Howard-Bury, se lo había tomado con calma. Él mismo había visto las huellas, en un paso nevado a más de 6000 metros. Las hizo, pensaba, un lobo gris al trote, que pone las patas traseras en las marcas de las delanteras, y así parecen de un hombre descalzo. Sus porteadores dijeron que era el hombre salvaje de las nieves, y él anotó que a los niños tibetanos los asustaban con él cuando se portaban mal, como a los ingleses con el coco. Luego bajó de la montaña y leyó en los diarios todo sobre la criatura que supuestamente había encontrado." },
+          "wiki": { "en": "Yeti", "es": "Yeti" }
+        },
+        {
+          "id": "shipton-footprint",
+          "name": { "en": "The footprint and the ice axe", "es": "La huella y el piolet" },
+          "icon": "👣",
+          "date": "1951-11-08",
+          "at": [86.45, 27.97],
+          "cat": "beast",
+          "type": "event",
+          "place": { "en": "Menlung glacier, on the border of Nepal and China", "es": "Glaciar Menlung, en la frontera de Nepal y China" },
+          "text": { "en": "Eric Shipton laid an ice axe beside a print a third of a metre long, with a huge toe, and took the picture. It is sharp and puzzling. Most think of melting snow; some, of a joke by Shipton.", "es": "Eric Shipton puso un piolet junto a una huella de un tercio de metro, con un dedo enorme, y tomó la foto. Es nítida y extraña. Casi todos piensan en nieve derretida; algunos, en una broma de Shipton." },
+          "wiki": { "en": "Eric Shipton", "es": "Eric Shipton" }
+        },
+        {
+          "id": "khumjung-scalp",
+          "name": { "en": "The scalp that went to London", "es": "El cuero cabelludo que fue a Londres" },
+          "icon": "🧢",
+          "date": "1960",
+          "at": [86.72, 27.82],
+          "cat": "find",
+          "type": "event",
+          "place": { "en": "Khumjung, Khumbu, Nepal", "es": "Khumjung, Khumbu, Nepal" },
+          "country": "NPL",
+          "text": { "en": "The village lent Edmund Hillary its yeti scalp for six weeks, and the elder Khumjo Chumbi flew with it to Chicago, Paris and London. It had been moulded, long ago, from the hide of a serow.", "es": "La aldea le prestó a Edmund Hillary su cuero cabelludo de yeti por seis semanas, y el anciano Khumjo Chumbi voló con él a Chicago, París y Londres. Se había moldeado, hacía mucho, con piel de serow." },
+          "details": { "en": "A serow is a goat-like animal of the mountains, and nobody in Khumjung need have meant to deceive: the cap may have been made for a dance, as a copy of another that was kept elsewhere. Khumjo Chumbi had come to look after it, and answered the reporters politely. In his country, he told them, there were no giraffes or kangaroos either, so people there knew nothing of those. The scalp went home on time. Visitors to the monastery can still see it, for a small sum. Hillary stayed in touch, too, and the next year he built the village a school, which has done more for Khumbu than any monster.", "es": "El serow es un animal de montaña parecido a una cabra, y en Khumjung nadie tuvo por qué querer engañar: el gorro pudo hacerse para una danza, como copia de otro que se guardaba en otra parte. Khumjo Chumbi fue para cuidarlo, y respondió con cortesía a los reporteros. En su país, les dijo, tampoco había jirafas ni canguros, así que allí nadie sabía nada de ellos. El cuero cabelludo volvió a tiempo. Quien visita el monasterio todavía puede verlo por una pequeña suma. Hillary también siguió en contacto, y al año siguiente construyó en la aldea una escuela, que ha hecho más por Khumbu que cualquier monstruo." },
+          "wiki": { "en": "Khumjung", "es": "Khumjung" }
+        },
+        {
+          "id": "yeti-bears",
+          "name": { "en": "Eight bears and a dog", "es": "Ocho osos y un perro" },
+          "icon": "🐻",
+          "date": "2017",
+          "at": [89.2, 30.6],
+          "cat": "find",
+          "type": "species",
+          "place": { "en": "Tibetan Plateau, China", "es": "Meseta Tibetana, China" },
+          "country": "CHN",
+          "text": { "en": "Charlotte Lindqvist's team read the DNA of nine yeti relics, among them a bone, a tooth, skin and hairs. Eight came from bears of three kinds that live here, and one from a dog.", "es": "El equipo de Charlotte Lindqvist leyó el ADN de nueve reliquias de yeti, entre ellas un hueso, un diente, piel y pelos. Ocho eran de osos de tres tipos que viven aquí, y una, de un perro." },
+          "wiki": { "en": "Tibetan blue bear", "es": "Ursus arctos pruinosus" }
+        }
+      ]
+    },
+    {
+      "date": "1933",
+      "title": { "en": "A monster for a new road", "es": "Un monstruo para una carretera nueva" },
+      "text": { "en": "In spring 1933 a couple driving by Loch Ness saw something roll in the water. The local paper printed the word monster. By winter the loch had reporters, big-game hunters and traffic jams.", "es": "En la primavera de 1933 una pareja que pasaba en auto junto al lago Ness vio revolverse algo en el agua. El diario local usó la palabra monstruo. En invierno había reporteros, cazadores y atascos." },
+      "details": { "en": "Highland lochs had always had their water-horses, beautiful beasts that let children climb on their backs and then ran into the deep. They're shape-shifters, and belong to a different kind of story. The thing of 1933 was an animal, and a new one. A road along the shore had just been rebuilt, with the trees cut back. King Kong was in the cinemas, with a long-necked dinosaur rising from a misty lake; that summer a man said he had seen a long neck cross the road. From then on people saw necks. The loch is 37 kilometres long and full of what makes monsters: waves from boats that arrive long after the boat has gone, logs, swimming deer, birds with nothing beside them to show their size. And there is hope, which brings back many of the same people every summer.", "es": "Los lagos de las Tierras Altas siempre tuvieron sus caballos de agua, bestias hermosas que dejaban que los niños se les subieran al lomo y luego se lanzaban a lo hondo. Cambian de forma, y son de otra clase de relato. Lo de 1933 era un animal, y nuevo. Acababan de rehacer una carretera por la orilla, con los árboles cortados. En los cines estaba King Kong, con un dinosaurio de cuello largo que sale de un lago con niebla; ese verano un hombre dijo que había visto cruzar la carretera un cuello largo. Desde entonces la gente vio cuellos. El lago mide 37 kilómetros y está lleno de lo que hace monstruos: olas de barcos que llegan mucho después del barco, troncos, ciervos que nadan, aves sin nada al lado que muestre su tamaño. Y hay esperanza, que cada verano trae de vuelta a muchos de los mismos." },
+      "camera": { "lon": -4.42, "lat": 57.34, "zoom": 30 },
+      "places": [
+        {
+          "id": "columba-river-ness",
+          "name": { "en": "The saint and the water beast", "es": "El santo y la bestia del agua" },
+          "icon": "✝️",
+          "date": "700",
+          "at": [-4.233, 57.466],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "River Ness, Inverness, United Kingdom", "es": "Río Ness, Inverness, Reino Unido" },
+          "country": "GBR",
+          "text": { "en": "Adomnán's life of Saint Columba, written about 700, tells how the saint turned back a beast that had killed a swimmer. It was in the river, not the loch, and it is a story about faith.", "es": "La vida de san Columba, escrita por Adomnán hacia 700, cuenta cómo el santo hizo retroceder a una bestia que había matado a un nadador. Fue en el río, no en el lago, y es un relato sobre la fe." },
+          "details": { "en": "Adomnán was abbot of Iona a hundred years after Columba, and beasts, storms and kings obey the saint all through the book. The Picts on the bank see the monster stop and praise the God of the Christians: that is the point. In 1933 the passage was dug up as the first sighting, set in 565, and since then every guidebook has the monster haunting the loch for 1,400 years. Between Columba and 1933 there is very little, and nothing that looks like the animal on the postcards. An old story had been found for a young monster, as often happens.", "es": "Adomnán fue abad de Iona cien años después de Columba, y en todo el libro bestias, tormentas y reyes obedecen al santo. Los pictos de la orilla ven detenerse al monstruo y alaban al Dios de los cristianos: de eso se trata. En 1933 el pasaje se desenterró como primer avistamiento, situado en 565, y desde entonces toda guía turística tiene al monstruo rondando el lago desde hace 1400 años. Entre Columba y 1933 hay muy poco, y nada que se parezca al animal de las postales. Se le había encontrado un cuento viejo a un monstruo joven, como pasa a menudo." },
+          "wiki": { "en": "Adomnán", "es": "Adomnán" },
+          "quote": {
+            "text": "Thou shalt go no further, nor touch the man; go back with all speed.",
+            "lang": "en",
+            "means": { "en": "Stop there. Don't touch him. Go back, quickly.", "es": "No irás más lejos ni tocarás a ese hombre; vuélvete a toda prisa." },
+            "from": { "en": "Adomnán, Life of Saint Columba, translated from Latin by William Reeves, 1874", "es": "Adomnán, Vida de san Columba, según la traducción del latín al inglés de William Reeves, 1874" },
+            "free": true
+          }
+        },
+        {
+          "id": "nessie-1933",
+          "name": { "en": "The word in the Courier", "es": "La palabra en el Courier" },
+          "icon": "📰",
+          "date": "1933-05-02",
+          "at": [-4.335, 57.4],
+          "cat": "beast",
+          "type": "event",
+          "place": { "en": "Loch Ness, near Abriachan, United Kingdom", "es": "Lago Ness, cerca de Abriachan, Reino Unido" },
+          "country": "GBR",
+          "text": { "en": "Aldie Mackay, who ran a hotel, had cried out to her husband to stop the car. The water bailiff who wrote for the paper as a sideline made half a column of it. His editor chose 'monster'.", "es": "Aldie Mackay, que llevaba un hotel, le había gritado a su marido que parara el auto. El guardapesca que escribía para el diario en sus ratos libres sacó media columna. El director eligió «monstruo»." },
+          "wiki": { "en": "Loch Ness Monster", "es": "Monstruo del lago Ness" }
+        },
+        {
+          "id": "surgeons-photograph",
+          "name": { "en": "The surgeon's photograph", "es": "La foto del cirujano" },
+          "icon": "📷",
+          "date": "1934-04-21",
+          "at": [-4.585, 57.225],
+          "cat": "hoax",
+          "type": "event",
+          "place": { "en": "Loch Ness, near Invermoriston, United Kingdom", "es": "Lago Ness, cerca de Invermoriston, Reino Unido" },
+          "country": "GBR",
+          "text": { "en": "The famous long neck in the Daily Mail was a toy submarine with a modelled head, about 30 centimetres high. A respectable London doctor lent his name. It was believed for 60 years.", "es": "El famoso cuello largo del Daily Mail era un submarino de juguete con una cabeza modelada, de unos 30 centímetros de alto. Un médico respetable de Londres prestó su nombre. Se creyó durante 60 años." },
+          "details": { "en": "It was revenge. Marmaduke Wetherell, a film man and big-game hunter, had been hired by the Daily Mail to find the beast in 1933, and announced fresh footprints. They had been made with a dried hippopotamus foot, of the kind used for umbrella stands, and the paper dropped him. So he and his sons gave them their monster. His stepson Christian Spurling told the story at the end of his life, at 93, and it was printed in 1994. A few people doubt the confession. Alastair Boyd, who tracked it down with David Martin, had no wish to end the legend: he was sure that he had once seen the animal himself.", "es": "Fue una venganza. A Marmaduke Wetherell, hombre de cine y cazador, el Daily Mail lo contrató en 1933 para encontrar a la bestia, y anunció huellas frescas. Estaban hechas con una pata disecada de hipopótamo, de las que se usaban como paragüero, y el diario lo dejó caer. Así que él y sus hijos les dieron su monstruo. Su hijastro Christian Spurling lo contó al final de su vida, a los 93 años, y se publicó en 1994. Unos pocos dudan de la confesión. Alastair Boyd, que la rastreó con David Martin, no quería acabar con la leyenda: estaba seguro de haber visto una vez al animal." },
+          "wiki": { "en": "Loch Ness Monster", "es": "Monstruo del lago Ness" }
+        },
+        {
+          "id": "ness-edna",
+          "name": { "en": "What the water said", "es": "Lo que dijo el agua" },
+          "icon": "🧬",
+          "date": "2019",
+          "at": [-4.49, 57.278],
+          "cat": "find",
+          "type": "event",
+          "place": { "en": "Loch Ness, United Kingdom", "es": "Lago Ness, Reino Unido" },
+          "country": "GBR",
+          "text": { "en": "Neil Gemmell's team took some 250 samples of water and read the DNA in them. There were no reptiles, sharks or sturgeon, but there was eel nearly everywhere. How big the eels are, DNA can't say.", "es": "El equipo de Neil Gemmell tomó unas 250 muestras de agua y leyó el ADN que contenían. No había reptiles, tiburones ni esturiones, pero sí anguila en casi todas partes. De qué tamaño, el ADN no lo dice." },
+          "details": { "en": "That last sentence was enough for the headlines of September 2019: Nessie may be a giant eel. Gemmell had said only that he couldn't rule it out, and no eel of such a size has ever been caught. He had been honest from the start about using the monster as bait, for people who would never read about lake bacteria read about this. The survey itself was a proper one, a census of everything that lives in the loch. A true believer answered, reasonably, that not finding is not proof. It isn't. But it is worth something, and it adds up.", "es": "Esa última frase bastó para los titulares de septiembre de 2019: Nessie podría ser una anguila gigante. Gemmell solo había dicho que no podía descartarlo, y nunca se ha pescado una anguila de ese tamaño. Desde el principio había reconocido que usaba al monstruo como carnada, porque quien nunca leería sobre bacterias de un lago sí leería esto. El estudio en sí era serio, un censo de todo lo que vive en el lago. Un creyente respondió, con razón, que no encontrar no es una prueba. No lo es. Pero algo vale, y se va sumando." },
+          "wiki": { "en": "Environmental DNA", "es": "ADN ambiental" }
+        }
+      ]
+    },
+    {
+      "date": "1938-12-22",
+      "title": { "en": "The fish that came back", "es": "El pez que volvió" },
+      "text": { "en": "A fish that science knew only as a fossil, thought dead for 66 million years, came up in a net off South Africa. If a coelacanth could do that, people asked, why not a dinosaur?", "es": "Un pez que la ciencia solo conocía como fósil, y que creía muerto desde hacía 66 millones de años, salió en una red frente a Sudáfrica. Si un celacanto podía, se preguntó la gente, ¿por qué no un dinosaurio?" },
+      "details": { "en": "It is the best card in the monster hunters' hand, and it's a good one. But see how it was played. One museum curator took a strange fish seriously; within weeks there was a stuffed body, and by 1952 a second, from islands where fishermen had always known it. Compare the dinosaur of the Congo. There a story from the rivers was turned into a brontosaurus by Europeans, in the very years when museums everywhere were putting up a plaster Diplodocus. More than a century of looking has produced nothing. In 1955 the zoologist Bernard Heuvelmans gathered all such cases in a thick book, On the Track of Unknown Animals, and the hunt had a founder. Its name came later: cryptozoology, the study of hidden animals. It has never been accepted as a science, since it begins with the answer.", "es": "Es la mejor carta de los buscadores de monstruos, y es buena. Pero hay que ver cómo se jugó. La encargada de un museo se tomó en serio un pez raro; en unas semanas había un cuerpo disecado, y en 1952 un segundo, de unas islas donde los pescadores lo conocían de siempre. Comparen con el dinosaurio del Congo. Allí un relato de los ríos lo convirtieron en brontosaurio los europeos, justo en los años en que los museos de todas partes montaban un Diplodocus de yeso. Más de un siglo de búsqueda no ha dado nada. En 1955 el zoólogo Bernard Heuvelmans reunió todos estos casos en un grueso libro, Tras la pista de los animales desconocidos, y la búsqueda tuvo fundador. El nombre vino después: criptozoología, el estudio de los animales ocultos. Nunca se ha aceptado como ciencia, porque empieza por la respuesta." },
+      "camera": { "lon": 24, "lat": 11, "zoom": 1.3 },
+      "places": [
+        {
+          "id": "hagenbeck-dinosaur",
+          "name": { "en": "A dinosaur for the zoo", "es": "Un dinosaurio para el zoológico" },
+          "icon": "🦕",
+          "date": "1909",
+          "at": [9.9393, 53.5953],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Hagenbeck's animal park, Hamburg, Germany", "es": "Parque zoológico de Hagenbeck, Hamburgo, Alemania" },
+          "country": "DEU",
+          "text": { "en": "Two travellers had told him of a beast 'half elephant, half dragon' in the swamps of Rhodesia. Carl Hagenbeck, dealer in animals, was almost sure that it was a kind of brontosaurus. He sent men.", "es": "Dos viajeros le habían hablado de una bestia «mitad elefante, mitad dragón» en los pantanos de Rodesia. Carl Hagenbeck, comerciante de animales, casi no dudaba: era un brontosaurio. Mandó gente." },
+          "details": { "en": "They came back with fever and nothing else. He printed the tale in his memoirs of 1909, and the newspapers of the world ran it. At about that time he set life-size dinosaurs of cement among the ponds of his new park. He was a great showman, and he had made his name not only with lions: he also exhibited people, Sami, Nubians, Inuit, in 'shows of nations' that drew huge crowds. The idea of an Africa outside time, where the Age of Reptiles had never ended, belongs to the same shop. A century later it still sells.", "es": "Volvieron con fiebre y nada más. Publicó el cuento en sus memorias de 1909, y los diarios del mundo lo repitieron. Por entonces puso dinosaurios de cemento de tamaño natural entre los estanques de su nuevo parque. Era un gran hombre de espectáculo, y no se hizo famoso solo con leones: también exhibió personas, sami, nubios, inuit, en «exposiciones de pueblos» que atraían multitudes. La idea de un África fuera del tiempo, donde la Era de los Reptiles nunca acabó, sale de la misma tienda. Un siglo después sigue vendiéndose." },
+          "wiki": { "en": "Carl Hagenbeck", "es": "Carl Hagenbeck" }
+        },
+        {
+          "id": "mokele-mbembe",
+          "name": { "en": "Mokele-mbembe", "es": "Mokele-mbembe" },
+          "icon": "🌿",
+          "date": "1913",
+          "at": [17.15, 1.35],
+          "cat": "beast",
+          "type": "animal",
+          "place": { "en": "Lake Tele, Republic of the Congo", "es": "Lago Tele, República del Congo" },
+          "country": "COG",
+          "text": { "en": "On the rivers of the Likouala it was one of several names for a danger in the water, for some an animal and for others a spirit. Outsiders heard a dinosaur, and since 1980 have kept coming to look.", "es": "En los ríos de la Likouala era uno de varios nombres de un peligro del agua, para unos animal y para otros espíritu. Los de afuera oyeron un dinosaurio, y desde 1980 no han dejado de venir a buscarlo." },
+          "details": { "en": "A German officer, Ludwig von Stein, noted the name in 1913, for a brown animal with a long flexible neck. After that the description came to depend a good deal on who was asking. Visitors showed people pictures of dinosaurs and noted who nodded. Some of the expeditions were paid for by creationists, who hoped that a living sauropod would disprove evolution; it would do nothing of the kind. Lake Tele itself is only a few metres deep. What does live round it, gorillas, forest elephants and the people of the villages, has been a protected reserve since 2001 and could use the attention more.", "es": "Un oficial alemán, Ludwig von Stein, anotó el nombre en 1913, para un animal pardo de cuello largo y flexible. Después la descripción pasó a depender bastante de quién preguntara. Los visitantes mostraban dibujos de dinosaurios y anotaban quién asentía. Algunas expediciones las pagaron creacionistas, que esperaban que un saurópodo vivo refutara la evolución; no haría nada parecido. El lago Tele tiene apenas unos metros de hondo. Lo que sí vive a su alrededor, gorilas, elefantes de selva y la gente de las aldeas, está en una reserva protegida desde 2001 y aprovecharía mejor la atención." },
+          "wiki": { "en": "Mokele-mbembe", "es": "Mokele-mbembe" }
+        },
+        {
+          "id": "coelacanth-1938",
+          "name": { "en": "The blue fish on the deck", "es": "El pez azul de la cubierta" },
+          "icon": "🐟",
+          "date": "1938-12-22",
+          "at": [27.904, -33.015],
+          "cat": "find",
+          "type": "event",
+          "place": { "en": "East London, South Africa", "es": "East London, Sudáfrica" },
+          "country": "ZAF",
+          "text": { "en": "Marjorie Courtenay-Latimer, who ran the small museum here, went to wish a trawler's crew a happy Christmas. Under the sharks lay a fish as long as a person, with fins like limbs.", "es": "Marjorie Courtenay-Latimer, encargada del pequeño museo de aquí, fue a desear feliz Navidad a la tripulación de un pesquero. Bajo los tiburones había un pez largo como una persona, con aletas como patas." },
+          "details": { "en": "She took it to the museum by taxi, over the driver's protests, and could find nobody to keep it cold: the mortuary refused. So it was stuffed, and only a letter with her sketch reached the chemist and fish expert J. L. B. Smith, who was on holiday. He could hardly believe what he was looking at. He named it Latimeria chalumnae, after her and after the river mouth where it was caught. It is often called a living fossil. That's a little unfair, for it isn't the same species as any fossil; it is the last twig of a very old branch.", "es": "Lo llevó al museo en taxi, entre las protestas del chofer, y nadie quiso guardarlo en frío: la morgue se negó. Así que lo disecaron, y solo una carta con su dibujo llegó al químico y experto en peces J. L. B. Smith, que estaba de vacaciones. Apenas podía creer lo que miraba. Lo llamó Latimeria chalumnae, por ella y por la desembocadura donde lo pescaron. Suele llamarse fósil viviente. Es un poco injusto, porque no es de la misma especie que ningún fósil; es la última ramita de una rama muy vieja." },
+          "wiki": { "en": "Marjorie Courtenay-Latimer", "es": "Marjorie Courtenay-Latimer" }
+        },
+        {
+          "id": "gombessa",
+          "name": { "en": "The fish called gombessa", "es": "El pez llamado gombessa" },
+          "icon": "🎣",
+          "date": "1952-12",
+          "at": [44.5, -12.25],
+          "cat": "find",
+          "type": "species",
+          "place": { "en": "Anjouan, Comoros", "es": "Anjouan, Comoras" },
+          "country": "COM",
+          "text": { "en": "J. L. B. Smith, who had named the fish, offered a reward on posters and waited 14 years. In the Comoros the fish had a name: gombessa. It turned up now and then on deep lines, at night, and made poor eating.", "es": "J. L. B. Smith, que le había dado nombre al pez, ofreció una recompensa en carteles y esperó 14 años. En las Comoras el pez tenía nombre: gombessa. Aparecía de vez en cuando en los sedales hondos, de noche, y no era bueno para comer." },
+          "wiki": { "en": "Latimeria", "es": "Latimeria" }
+        }
+      ]
+    },
+    {
+      "date": "1958",
+      "title": { "en": "Big feet in the mud", "es": "Pies grandes en el barro" },
+      "text": { "en": "A road crew in northern California found giant footprints round their bulldozer. A newspaper wrote 'Bigfoot'. But the Sts'ailes of British Columbia had been telling of Sasq'ets long before.", "es": "Una cuadrilla de caminos del norte de California halló huellas gigantes alrededor de su topadora. Un diario escribió «Bigfoot», Pie Grande. Pero los sts'ailes de Columbia Británica hablaban de Sasq'ets desde mucho antes." },
+      "details": { "en": "Two stories have been run together here, and it's worth pulling them apart. In the first, giants of the forest belong to many peoples of the Northwest coast, each with its own name and character: some are guardians, some steal children, some are not to be talked about lightly. In the second, America gets its own snowman, seven years after Shipton's photograph, to be hunted with cameras, plaster and guns. The second needed the first to look old, and helped itself without asking much. It has a weakness for hoaxes, as its own enthusiasts admit. When the road builder Ray Wallace died in 2002, his family brought out the carved wooden feet. For the hunters it changed little. For the Sts'ailes it changed nothing at all.", "es": "Aquí se han mezclado dos historias, y vale la pena separarlas. En la primera, los gigantes del bosque son de muchos pueblos de la costa noroeste, cada uno con su nombre y su carácter: unos son guardianes, otros roban niños, y de otros no se habla a la ligera. En la segunda, Estados Unidos consigue su propio hombre de las nieves, siete años después de la foto de Shipton, para perseguirlo con cámaras, yeso y rifles. La segunda necesitaba a la primera para parecer antigua, y se sirvió sin preguntar mucho. Tiene debilidad por los engaños, como admiten sus propios aficionados. Cuando murió en 2002 el constructor de caminos Ray Wallace, su familia sacó los pies de madera tallada. Para los cazadores cambió poco. Para los sts'ailes no cambió nada." },
+      "camera": { "lon": -122.8, "lat": 45.2, "zoom": 7.2 },
+      "control": { "mermaid": null },
+      "places": [
+        {
+          "id": "sasqets",
+          "name": { "en": "Sasq'ets", "es": "Sasq'ets" },
+          "icon": "🌲",
+          "date": "1929",
+          "at": [-121.93, 49.24],
+          "cat": "sacred",
+          "type": "culture",
+          "place": { "en": "Harrison River, British Columbia, Canada", "es": "Río Harrison, Columbia Británica, Canadá" },
+          "country": "CAN",
+          "text": { "en": "For the Sts'ailes, Sasq'ets is a caretaker of the land who can walk in two worlds, and he is on their nation's emblem. A schoolteacher among them, J. W. Burns, put 'Sasquatch' into print in 1929.", "es": "Para los sts'ailes, Sasq'ets cuida la tierra y puede andar en dos mundos, y está en el emblema de su nación. J. W. Burns, maestro de escuela entre ellos, imprimió «Sasquatch» en 1929." },
+          "details": { "en": "Burns wrote for a national magazine, and called his neighbours' accounts tales of hairy giants, though the people in them speak, build fires and have a language close to the tellers' own. That got lost when the giant became an ape. The Sts'ailes today speak for themselves about it: they hold Sasquatch Days every year together with the village of Harrison Hot Springs, with canoe races and salmon, and say that to meet him is a gift, not a trophy. Nothing in this story's footprints and films can prove them wrong, or right. They have not asked for proof.", "es": "Burns escribió para una revista nacional y llamó a los relatos de sus vecinos cuentos de gigantes peludos, aunque en ellos esos seres hablan, hacen fuego y tienen una lengua cercana a la de quienes los cuentan. Eso se perdió cuando el gigante se volvió simio. Hoy los sts'ailes hablan de él por sí mismos: celebran cada año los Sasquatch Days junto con el pueblo de Harrison Hot Springs, con carreras de canoas y salmón, y dicen que encontrarse con él es un regalo, no un trofeo. Ninguna huella ni película de esta historia puede quitarles la razón, ni dársela. No han pedido pruebas." },
+          "wiki": { "en": "Sts'ailes", "es": "" }
+        },
+        {
+          "id": "bluff-creek-tracks",
+          "name": { "en": "The tracks at Bluff Creek", "es": "Las huellas de Bluff Creek" },
+          "icon": "👣",
+          "date": "1958-10",
+          "at": [-123.72, 41.23],
+          "cat": "hoax",
+          "type": "event",
+          "place": { "en": "Bluff Creek, California, United States", "es": "Bluff Creek, California, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Jerry Crew, bulldozer driver, brought a plaster cast 40 centimetres long to the Humboldt Times. The contractor, Ray Wallace, was known for his jokes. The feet, his family said, were of alder wood.", "es": "Jerry Crew, conductor de topadora, llevó al Humboldt Times un molde de yeso de 40 centímetros. El contratista, Ray Wallace, tenía fama de bromista. Los pies, dijo su familia, eran de aliso." },
+          "wiki": { "en": "Bigfoot", "es": "Pie Grande" }
+        },
+        {
+          "id": "patterson-gimlin-film",
+          "name": { "en": "A minute of film", "es": "Un minuto de película" },
+          "icon": "🎞️",
+          "date": "1967-10-20",
+          "at": [-123.7, 41.44],
+          "cat": "stage",
+          "type": "work",
+          "place": { "en": "Bluff Creek, California, United States", "es": "Bluff Creek, California, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "A dark figure walks along a creek, turns its head to the camera and goes. Roger Patterson and Bob Gimlin had come to film Bigfoot. A man in a suit, say most; no one has proved whose suit.", "es": "Una figura oscura camina junto a un arroyo, vuelve la cabeza hacia la cámara y se va. Roger Patterson y Bob Gimlin habían ido a filmar a Pie Grande. Un hombre con disfraz, dicen casi todos; nadie ha probado de quién." },
+          "details": { "en": "It lasts just under a minute and has been studied frame by frame for more than half a century. Patterson had just written a book on Bigfoot and had hired the camera for a film about it: a lucky chance, or a motive. He died in 1972, swearing that it was real, and Gimlin has always said so too. Others claim to have worn the suit or sold it, and their stories don't quite fit either. Meanwhile there are cameras in every pocket and along every trail in those woods, and no second film as good. In 2024 a study found more sightings where there are more black bears, which can stand and walk on two legs.", "es": "Dura poco menos de un minuto y se ha estudiado cuadro por cuadro durante más de medio siglo. Patterson acababa de escribir un libro sobre Pie Grande y había alquilado la cámara para una película sobre él: una feliz casualidad, o un motivo. Murió en 1972 jurando que era real, y Gimlin siempre ha dicho lo mismo. Otros afirman que llevaban el disfraz o que lo vendieron, y sus relatos tampoco encajan del todo. Mientras tanto hay cámaras en cada bolsillo y en cada sendero de esos bosques, y ninguna otra película tan buena. En 2024 un estudio halló más avistamientos donde hay más osos negros, que pueden pararse y andar en dos patas." },
+          "wiki": { "en": "Patterson–Gimlin film", "es": "Película Patterson-Gimlin" }
+        }
+      ]
+    },
+    {
+      "date": "1966-11-15",
+      "title": { "en": "Eyes in the headlights", "es": "Ojos ante los faros" },
+      "text": { "en": "Two young couples met a winged grey thing with red eyes near Point Pleasant, West Virginia. Thirteen months later the town's bridge fell. The two have never been told apart since.", "es": "Dos parejas jóvenes se toparon con una cosa gris y alada, de ojos rojos, cerca de Point Pleasant, Virginia Occidental. Trece meses después cayó el puente del pueblo. Desde entonces se cuentan juntos." },
+      "details": { "en": "Not every monster needs a wilderness; an empty explosives plant or a pinewood close to big towns will do. What these two have in common is the newspaper. In January 1909 papers round Philadelphia filled a slow week with hoofprints on rooftops, and schools closed. In 1966 the wire services gave the Point Pleasant creature a comic-book name, for Batman was on television that year. Then comes the second half of such a legend, the part that makes it last. It takes up a real sorrow. The bridge fell because one steel link cracked. That is a true answer, and it's no comfort. A warning that nobody understood gives the dead at least a story, and the town now celebrates its monster every September and looks after the memorial as well.", "es": "No todo monstruo necesita tierras salvajes; basta una fábrica de explosivos vacía o un pinar cerca de grandes ciudades. Lo que estos dos tienen en común es el diario. En enero de 1909 los periódicos de la zona de Filadelfia llenaron una semana floja con huellas de pezuñas en los tejados, y hubo escuelas que cerraron. En 1966 las agencias dieron a la criatura de Point Pleasant un nombre de historieta, porque ese año Batman estaba en la televisión. Luego viene la segunda mitad de una leyenda así, la que la hace durar. Recoge una pena real. El puente cayó porque se agrietó un eslabón de acero. Es una respuesta cierta, y no consuela. Un aviso que nadie entendió les da a los muertos al menos un relato, y hoy el pueblo celebra a su monstruo cada septiembre y cuida también el monumento." },
+      "camera": { "lon": -78.4, "lat": 39.3, "zoom": 8.5 },
+      "places": [
+        {
+          "id": "jersey-devil",
+          "name": { "en": "The Jersey Devil", "es": "El Diablo de Jersey" },
+          "icon": "😈",
+          "date": "1909-01",
+          "at": [-74.43, 39.5],
+          "cat": "beast",
+          "type": "event",
+          "place": { "en": "Leeds Point and the Pine Barrens, New Jersey, United States", "es": "Leeds Point y los Pine Barrens, Nueva Jersey, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "The thirteenth child of Mother Leeds, born with hooves and bat's wings, had been a local tale. For a week in 1909 it was front-page news. A showman exhibited it: a kangaroo with false wings.", "es": "El decimotercer hijo de la madre Leeds, nacido con pezuñas y alas de murciélago, era un cuento local. Durante una semana de 1909 fue primera plana. Un empresario lo exhibió: un canguro con alas falsas." },
+          "details": { "en": "The tale gives itself the date 1735, but nobody has found it in print before 1859. The historians Brian Regal and Frank Esposito follow it back to a family. Daniel Leeds printed almanacs in the 1680s, quarrelled with his fellow Quakers and was called a servant of Satan; Benjamin Franklin made fun of his son Titan by announcing his death. The Leeds devil, they think, began as a political insult. It is a good argument with some links missing. The poor people of the pinewoods, whom outsiders called degenerate, had to live with the monster as a kind of family portrait.", "es": "El cuento se pone a sí mismo la fecha de 1735, pero nadie lo ha hallado impreso antes de 1859. Los historiadores Brian Regal y Frank Esposito lo siguen hasta una familia. Daniel Leeds imprimió almanaques en la década de 1680, se peleó con los demás cuáqueros y lo llamaron siervo de Satanás; Benjamin Franklin se burló de su hijo Titan anunciando su muerte. El diablo de los Leeds, creen, empezó como insulto político. Es un buen argumento al que le faltan eslabones. La gente pobre de los pinares, a la que los de afuera llamaban degenerada, tuvo que vivir con el monstruo como una especie de retrato de familia." },
+          "wiki": { "en": "Jersey Devil", "es": "Demonio de Jersey" }
+        },
+        {
+          "id": "mothman",
+          "name": { "en": "Mothman", "es": "Mothman, el hombre polilla" },
+          "icon": "🦉",
+          "date": "1966-11-15",
+          "at": [-82.13, 38.84],
+          "cat": "beast",
+          "type": "event",
+          "place": { "en": "Point Pleasant, West Virginia, United States", "es": "Point Pleasant, Virginia Occidental, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Taller than a man, they told a deputy sheriff, with folded wings and eyes like bicycle reflectors. Probably it was a bird: a sandhill crane far from home, or a large owl. An owl's eyes do shine.", "es": "Más alto que un hombre, dijeron a un ayudante del sheriff, con alas plegadas y ojos como reflectores de bicicleta. Probablemente era un ave: una grulla canadiense lejos de casa, o un búho grande. Sus ojos sí brillan." },
+          "details": { "en": "Nobody doubts that the four were frightened. At night, without anything beside it to give the scale, a bird of one metre at ten metres looks like a man at twenty. For a year more people saw it, and a crowd with guns went into the woods, which was the real danger. On 15 December 1967 the Silver Bridge fell into the Ohio in the evening traffic, and 46 people died. It was the writer John Keel who tied the two together, in The Mothman Prophecies of 1975, with men in black and lights in the sky. In the film of 2002 the creature knows what is coming. The witnesses had said nothing of the kind.", "es": "Nadie duda de que los cuatro se asustaron. De noche, sin nada al lado que dé la escala, un ave de un metro a diez metros parece un hombre a veinte. Durante un año la vio más gente, y una multitud armada entró en el bosque, que era el verdadero peligro. El 15 de diciembre de 1967 el puente Silver cayó al Ohio en el tránsito de la tarde, y murieron 46 personas. Fue el escritor John Keel quien unió las dos cosas, en The Mothman Prophecies, de 1975, con hombres de negro y luces en el cielo. En la película de 2002 la criatura sabe lo que viene. Los testigos no habían dicho nada parecido." },
+          "wiki": { "en": "Mothman", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "2009-06-10",
+      "title": { "en": "Monsters with a birthday", "es": "Monstruos con fecha de nacimiento" },
+      "text": { "en": "We know the week when the chupacabra was first described, and the very post in which Slender Man was made up. Knowing it stopped neither. In one case the end was not a joke.", "es": "Sabemos la semana en que se describió por primera vez al chupacabras, y hasta el mensaje en que se inventó a Slender Man. Saberlo no detuvo a ninguno. En un caso el final no fue una broma." },
+      "details": { "en": "These two let us watch a legend being born. One came from a frightened witness and a film she had just seen; memory does that, to everyone, without asking leave. The other was invented openly, by a man on a forum where people were faking ghost pictures for fun. Within days strangers had added victims, fake woodcuts and rules. Nobody owned it, so everybody could believe a little, and it had grown a past: a false medieval one, made in a week. Folklorists were delighted, for they had never been able to see this step before. Then, in 2014, two twelve-year-olds acted on it. It would be easy to blame the internet. Children have always been told of things in the woods. What was missing was somebody nearby who noticed that for one of them it had stopped being a story.", "es": "Estos dos nos dejan ver nacer una leyenda. Uno vino de una testigo asustada y de una película que acababa de ver; la memoria hace eso, a todos, sin pedir permiso. El otro lo inventó abiertamente un hombre en un foro donde la gente falsificaba fotos de fantasmas por diversión. En días, desconocidos le habían añadido víctimas, grabados falsos y reglas. No era de nadie, así que todos podían creer un poco, y le había crecido un pasado: uno medieval y falso, hecho en una semana. Los folcloristas estaban encantados, porque nunca habían podido ver este paso. Luego, en 2014, dos niñas de doce años actuaron en su nombre. Sería fácil culpar a internet. A los niños siempre les han hablado de cosas en el bosque. Faltó alguien cerca que notara que para una de ellas había dejado de ser un cuento." },
+      "camera": { "lon": -79, "lat": 31, "zoom": 2.9 },
+      "places": [
+        {
+          "id": "chupacabra",
+          "name": { "en": "The chupacabra", "es": "El chupacabras" },
+          "icon": "🐐",
+          "date": "1995-08",
+          "at": [-65.9, 18.38],
+          "cat": "beast",
+          "type": "event",
+          "place": { "en": "Canóvanas, north-east Puerto Rico", "es": "Canóvanas, noreste de Puerto Rico" },
+          "country": "PRI",
+          "text": { "en": "Madelyne Tolentino saw it from her window: two legs, long eyes, spines down its back. It closely matches the alien in the film Species, which had opened in Puerto Rico a few weeks before.", "es": "Madelyne Tolentino lo vio desde su ventana: dos patas, ojos alargados, púas en la espalda. Se parece mucho a la criatura de la película Especies, estrenada en Puerto Rico unas semanas antes." },
+          "details": { "en": "She had seen the film, said so, and noticed the likeness herself; it was Benjamin Radford, after five years on the case, who understood what that meant. The dead goats were real. Dogs often kill with a bite to the neck and leave the body, and when carcasses were properly examined, they still had their blood. The name came from a comedian. Within a year it was in Mexico, Central America and Florida, and on the way it went from two legs to four: the 'chupacabras' shot in Texas since 2004 are coyotes that mange has made bald. DNA settled that. What she saw that August day nobody knows.", "es": "Ella había visto la película, lo dijo, y notó el parecido; fue Benjamin Radford, tras cinco años con el caso, quien entendió lo que eso significaba. Las cabras muertas eran reales. Los perros suelen matar de un mordisco en el cuello y dejar el cuerpo, y cuando los cadáveres se examinaron bien, conservaban la sangre. El nombre lo puso un comediante. En un año estaba en México, Centroamérica y Florida, y en el camino pasó de dos patas a cuatro: los «chupacabras» muertos a tiros en Texas desde 2004 son coyotes pelados por la sarna. Lo aclaró el ADN. Lo que ella vio aquel día de agosto no lo sabe nadie." },
+          "wiki": { "en": "Chupacabra", "es": "Chupacabras" }
+        },
+        {
+          "id": "slender-man",
+          "name": { "en": "Slender Man", "es": "Slender Man, el hombre delgado" },
+          "icon": "🕴️",
+          "date": "2009-06-10",
+          "at": [-94.38, 38.91],
+          "cat": "stage",
+          "type": "work",
+          "place": { "en": "Something Awful, an internet forum run from Missouri, United States", "es": "Something Awful, un foro de internet con sede en Misuri, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Eric Knudsen, signing as Victor Surge, posted two doctored photographs of children with a tall, faceless man in a suit behind them, and a few lines of invented witness. That was all.", "es": "Eric Knudsen, que firmaba como Victor Surge, publicó dos fotos retocadas de niños con un hombre alto, de traje y sin rostro detrás, y unas líneas de un testigo inventado. Eso fue todo." },
+          "details": { "en": "The contest on the forum asked for pictures that would fool people elsewhere. His did something odder: people who knew that it was made up wanted more of it. There were films on YouTube that summer, games by 2012, a cinema film in 2018. Folklorists such as Trevor Blank and Lynne McNeill have written on him as a legend like others, only faster. He has old relatives, the Pied Piper, the fairies who take children, the man in the sack; Knudsen himself named horror writers and games. A figure without a face can carry whatever each viewer is afraid of.", "es": "El concurso del foro pedía imágenes que engañaran a la gente en otros sitios. La suya hizo algo más raro: quienes sabían que era un invento querían más. Ese verano hubo videos en YouTube, en 2012 juegos, en 2018 una película de cine. Folcloristas como Trevor Blank y Lynne McNeill han escrito sobre él como una leyenda igual a otras, solo que más rápida. Tiene parientes viejos: el flautista de Hamelin, las hadas que se llevan niños, el hombre del saco; el propio Knudsen citó a escritores de terror y juegos. Una figura sin rostro puede llevar lo que cada uno teme." },
+          "wiki": { "en": "Slender Man", "es": "Slender Man" }
+        },
+        {
+          "id": "waukesha-2014",
+          "name": { "en": "A morning in Waukesha", "es": "Una mañana en Waukesha" },
+          "icon": "🕯️",
+          "date": "2014-05-31",
+          "at": [-88.23, 43.01],
+          "cat": "event",
+          "type": "event",
+          "place": { "en": "Waukesha, Wisconsin, United States", "es": "Waukesha, Wisconsin, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Two twelve-year-old girls tried to kill a classmate, to please Slender Man, they said, or to protect their families from him. She crawled to a path, was found by a cyclist, and lived.", "es": "Dos niñas de doce años intentaron matar a una compañera: para complacer a Slender Man, dijeron, o para proteger de él a sus familias. Ella se arrastró hasta un sendero, la halló un ciclista, y vivió." },
+          "details": { "en": "One of the two proved to be seriously ill, with an illness that makes unreal things real; the other had come to share her belief. The courts sent both to psychiatric hospitals instead of prison. Soon afterwards people on the site where they had read the stories raised money for the girl who had been hurt. Her name and theirs are easy to find, and needn't be here. The case is told in this story because tales about monsters aren't harmless by nature. They are nearly always harmless. The difference lies in who is listening, and whether they are alone with it.", "es": "Una de las dos resultó estar gravemente enferma, con una enfermedad que vuelve real lo irreal; la otra había llegado a compartir su creencia. Los tribunales las mandaron a hospitales psiquiátricos en lugar de la cárcel. Poco después, gente del sitio donde habían leído los relatos reunió dinero para la niña herida. Su nombre y los de ellas son fáciles de encontrar, y no hacen falta aquí. El caso se cuenta en esta historia porque los relatos de monstruos no son inofensivos por naturaleza. Lo son casi siempre. La diferencia está en quién escucha, y en si está a solas con ellos." },
+          "wiki": { "en": "Slender Man stabbing", "es": "" }
+        }
+      ]
+    },
+    {
+      "date": "2026",
+      "title": { "en": "Still looking", "es": "Seguimos buscando" },
+      "text": { "en": "Cameras hang in forests and sink into the deep, and real animals keep turning up, often where local people said. The monsters don't. We go on seeing them, for good reasons.", "es": "Hay cámaras en las selvas y en el fondo del mar, y siguen apareciendo animales reales, muchas veces donde decía la gente del lugar. Los monstruos no. Seguimos viéndolos, y hay buenas razones." },
+      "details": { "en": "Why do honest people see monsters? Because an eye isn't a camera. It takes a shape, a movement and a guess, and the brain fills in the rest from what it knows, quickly, since for our ancestors a bush taken for a bear cost less than a bear taken for a bush. Size can't be judged without something beside it. Memory is rewritten each time it is told, and the papers, the film or the neighbour supply the missing parts. That is why sightings change with the fashion: serpents in 1817, long necks in 1933, apes in 1958. None of it means that witnesses lie, and now and then one of them has seen something new. The way to find out hasn't changed since Ole Worm. Bring the skull. Until then one may enjoy the story, and keep an eye on the water.", "es": "¿Por qué ve monstruos la gente honesta? Porque un ojo no es una cámara. Toma una forma, un movimiento y una suposición, y el cerebro completa el resto con lo que sabe, deprisa, porque a nuestros antepasados les salía más barato tomar un arbusto por un oso que un oso por un arbusto. El tamaño no se puede juzgar sin algo al lado. La memoria se reescribe cada vez que se cuenta, y el diario, la película o el vecino ponen lo que falta. Por eso los avistamientos cambian con la moda: serpientes en 1817, cuellos largos en 1933, simios en 1958. Nada de esto significa que los testigos mientan, y de vez en cuando alguno ha visto algo nuevo. La manera de saberlo no ha cambiado desde Ole Worm. Traigan el cráneo. Mientras tanto se puede disfrutar el cuento, y echarle un ojo al agua." },
+      "camera": { "lon": 149, "lat": -10, "zoom": 1.5 },
+      "places": [
+        {
+          "id": "giant-squid-alive",
+          "name": { "en": "The squid, alive at last", "es": "El calamar, vivo por fin" },
+          "icon": "🎥",
+          "date": "2004-09-30",
+          "at": [141.93, 26.95],
+          "cat": "find",
+          "type": "event",
+          "place": { "en": "Off Chichijima, Ogasawara Islands, Japan", "es": "Frente a Chichijima, islas Ogasawara, Japón" },
+          "country": "JPN",
+          "text": { "en": "At 900 metres a robot camera took more than 500 pictures as a giant squid attacked the bait, got hooked and tore itself free. In 2012 it was filmed at home in the deep, silver and gold.", "es": "A 900 metros una cámara automática tomó más de 500 fotos mientras un calamar gigante atacaba la carnada, se enganchaba y se soltaba. En 2012 lo filmaron en su casa, en lo hondo, plateado y dorado." },
+          "details": { "en": "Tsunemi Kubodera had worked out where to look from the sperm whales, which gather here from September to December to feed. The squid left behind a piece of tentacle five and a half metres long, whose suckers still gripped when it came on deck. People had thought of a sluggish thing drifting in the dark, and it proved to be an active hunter. For the film of 2012, shown in January 2013, Edith Widder used a lamp that imitates the light of a jellyfish, instead of the bright beams that had frightened every squid away. It had not been hiding. We'd been shining lights in its eyes.", "es": "Tsunemi Kubodera dedujo dónde buscar gracias a los cachalotes, que se reúnen aquí de septiembre a diciembre para comer. El calamar dejó un trozo de tentáculo de cinco metros y medio, cuyas ventosas todavía se agarraban al subirlo a cubierta. Se pensaba en un animal lento que flotaba en lo oscuro, y resultó ser un cazador activo. Para la filmación de 2012, mostrada en enero de 2013, Edith Widder usó una lámpara que imita la luz de una medusa, en lugar de los focos que habían espantado a todos los calamares. No se escondía. Le estábamos echando la luz a los ojos." },
+          "wiki": { "en": "Giant squid", "es": "Architeuthis" }
+        },
+        {
+          "id": "vangunu-giant-rat",
+          "name": { "en": "The rat that people told them about", "es": "La rata de la que les hablaron" },
+          "icon": "🐀",
+          "date": "2023",
+          "at": [157.98, -8.68],
+          "cat": "find",
+          "type": "species",
+          "place": { "en": "Zaira, Vangunu, Solomon Islands", "es": "Zaira, Vangunu, Islas Salomón" },
+          "country": "SLB",
+          "text": { "en": "People on Vangunu had always spoken of vika, a giant rat of the treetops. A scientist first got one in 2015, from a felled tree. In 2023 the people of Zaira showed where to hang cameras: 95 photos.", "es": "En Vangunu siempre habían hablado de vika, una rata gigante de las copas de los árboles. Un científico consiguió una en 2015, de un árbol talado. En 2023 la gente de Zaira mostró dónde poner cámaras: 95 fotos." },
+          "details": { "en": "It is some 45 centimetres long with its tail and is said to crack coconuts with its teeth, though so far only gnawed nuts have been found. The paper with the photographs says plainly what made the difference: a deep knowledge of the animal, held by the people of the island. Two of its authors are Solomon Islanders. The pictures seem to show four animals. Their forest is the last large one on Vangunu, and in 2023 logging was planned there. Hidden animals exist. As a rule they are small, brown and in trouble, and someone nearby already knows their name.", "es": "Mide unos 45 centímetros con la cola, y se dice que abre cocos con los dientes, aunque hasta ahora solo se han hallado nueces roídas. El artículo con las fotos dice claramente qué marcó la diferencia: el hondo conocimiento del animal que tiene la gente de la isla. Dos de sus autores son de las Islas Salomón. Las fotos parecen mostrar cuatro animales. Su selva es la última grande de Vangunu, y en 2023 se planeaba talarla. Los animales ocultos existen. Por lo general son pequeños, pardos y están en apuros, y alguien cerca ya sabe su nombre." },
+          "wiki": { "en": "Uromys vika", "es": "Uromys vika" }
+        },
+        {
+          "id": "drop-bear",
+          "name": { "en": "The drop bear", "es": "El oso que cae" },
+          "icon": "🐨",
+          "date": "2012",
+          "at": [151.213, -33.8743],
+          "cat": "hoax",
+          "type": "animal",
+          "place": { "en": "Australian Museum, Sydney, Australia", "es": "Museo Australiano, Sídney, Australia" },
+          "country": "AUS",
+          "text": { "en": "A koala's big cousin that drops from trees on tourists: Australians keep it alive with straight faces. The Australian Museum has a page on it, and in 2012 a journal printed a study.", "es": "Un primo grande del koala que cae de los árboles sobre los turistas: los australianos lo mantienen vivo sin reírse. El Museo Australiano le dedica una página, y en 2012 una revista publicó un estudio." },
+          "details": { "en": "The study, in Australian Geographer, followed drop bears by satellite; the author, Volker Janssen, is a real surveyor, and the journal a real one. The museum recommends forks in the hair or toothpaste behind the ears, and adds that there is no evidence that they work. It's a joke with a use: whoever falls for it is a visitor, and whoever passes it on belongs. Almost every country has something of the sort, from Scotland's wild haggis to the jackalope of Wyoming. It is good to end near a monster that nobody believes in. It shows that telling such stories and being fooled by them were never the same thing.", "es": "El estudio, en Australian Geographer, seguía a los osos por satélite; el autor, Volker Janssen, es un topógrafo de verdad, y la revista también es de verdad. El museo recomienda ponerse tenedores en el pelo o pasta de dientes detrás de las orejas, y añade que no hay pruebas de que funcione. Es una broma con utilidad: quien cae es visitante, y quien la cuenta es de la casa. Casi todos los países tienen algo así, desde el haggis salvaje de Escocia hasta el jackalope de Wyoming. Es bueno terminar cerca de un monstruo en el que nadie cree. Muestra que contar estos cuentos y dejarse engañar por ellos nunca fueron lo mismo." },
+          "wiki": { "en": "Drop bear", "es": "Drop bear" }
+        },
+        {
+          "id": "thylacine",
+          "name": { "en": "The animal that people still see", "es": "El animal que la gente todavía ve" },
+          "icon": "🐅",
+          "date": "1936",
+          "at": [147.3257, -42.865],
+          "cat": "event",
+          "type": "animal",
+          "place": { "en": "Hobart, Tasmania, Australia", "es": "Hobart, Tasmania, Australia" },
+          "country": "AUS",
+          "text": { "en": "The last known thylacine died in Hobart's zoo in 1936, after decades of paid killing. People have gone on reporting it ever since. Here nobody doubts the animal. What is missing is the animal.", "es": "El último tilacino conocido murió en el zoológico de Hobart en 1936, tras décadas de matanza pagada. Desde entonces no han dejado de verlo. Aquí nadie duda del animal. Lo que falta es el animal." },
+          "wiki": { "en": "Thylacine", "es": "Thylacinus cynocephalus" }
+        }
+      ]
+    }
+  ],
+  "outcome": { "en": "Of all the beasts in this story, science has found a handful: the giant squid, the platypus, the okapi, the coelacanth. In each case somebody who lived beside the animal had described it, and there was a body to look at within a few years of anyone asking. The unicorn was a rhinoceros and a tooth. The yeti's relics were bears, and Loch Ness has eels. What remains is worth keeping: sacred beings that were never meant for a museum, jokes, warnings to children, and a long lesson in how honest people see what they expect to see.", "es": "De todas las bestias de esta historia, la ciencia ha encontrado un puñado: el calamar gigante, el ornitorrinco, el okapi, el celacanto. En cada caso alguien que vivía junto al animal lo había descrito, y hubo un cuerpo que mirar pocos años después de que alguien preguntara. El unicornio era un rinoceronte y un diente. Las reliquias del yeti eran de oso, y en el lago Ness hay anguilas. Lo que queda vale la pena: seres sagrados que nunca fueron para un museo, bromas, advertencias a los niños y una larga lección sobre cómo la gente honesta ve lo que espera ver." },
+  "sources": [
+    { "title": "Ctesias, Indica, in the summary by Photius (Livius)", "url": "https://www.livius.org/sources/content/ctesias-overview-of-the-works/photius-excerpt-of-ctesias-indica/" },
+    { "title": "Odell Shepard, The Lore of the Unicorn (1930)", "url": "https://archive.org/details/loreofunicorn00shep" },
+    { "title": "The Travels of Marco Polo, translated by Henry Yule, volume 2", "url": "https://www.gutenberg.org/ebooks/12410" },
+    { "title": "The King's Mirror, translated by Laurence M. Larson (1917)", "url": "https://archive.org/details/kingsmirrorspecu00konuuoft" },
+    { "title": "John McCarthy, Erin Sebo and Matthew Firth, Parallels for cetacean trap feeding and tread-water feeding in the historical record, Marine Mammal Science (2023)", "url": "https://doi.org/10.1111/mms.13009" },
+    { "title": "Erik Pontoppidan, The Natural History of Norway (in English 1755)", "url": "https://archive.org/details/naturalhistoryNc1Pont" },
+    { "title": "C. G. M. Paxton, E. Knatterud and S. L. Hedley, Cetaceans, sex and sea serpents, Archives of Natural History (2005)", "url": "https://doi.org/10.3366/anh.2005.32.1.1" },
+    { "title": "George Shaw, The Naturalist's Miscellany, volume 10 (1799)", "url": "https://archive.org/details/CAT10707725008" },
+    { "title": "Linnaean Society of New England, Report relative to a large marine animal, supposed to be a serpent (1817)", "url": "https://archive.org/details/reportcommittee00linn" },
+    { "title": "A. C. Oudemans, The Great Sea-Serpent (1892), with the reports of the Daedalus and on Koch's skeleton", "url": "https://archive.org/details/greatseaserpenth00oude" },
+    { "title": "P. T. Barnum on the FeJee Mermaid, from his Life (1855), The Lost Museum, City University of New York", "url": "https://lostmuseum.cuny.edu/archive/exhibit/mermaid/" },
+    { "title": "Jan Bondeson, The Feejee Mermaid and Other Essays in Natural and Unnatural History", "url": "https://doi.org/10.7591/9781501722271" },
+    { "title": "Tsunemi Kubodera and Kyoichi Mori, First-ever observations of a live giant squid in the wild, Proceedings of the Royal Society B (2005)", "url": "https://doi.org/10.1098/rspb.2005.3158" },
+    { "title": "Harry Johnston, The Uganda Protectorate (1902)", "url": "https://archive.org/details/ugandaprotectora01johnfo" },
+    { "title": "Charles Howard-Bury and others, Mount Everest: The Reconnaissance, 1921 (1922)", "url": "https://www.gutenberg.org/ebooks/39421" },
+    { "title": "Tianying Lan and others, Evolutionary history of enigmatic bears and the identity of the yeti, Proceedings of the Royal Society B (2017)", "url": "https://doi.org/10.1098/rspb.2017.1804" },
+    { "title": "PBS Nova, The Beast of Loch Ness", "url": "https://www.pbs.org/wgbh/nova/lochness/legend.html" },
+    { "title": "University of Otago, First eDNA study of Loch Ness points to something fishy (2019)", "url": "https://www.otago.ac.nz/news/newsroom/first-edna-study-of-loch-ness-points-to-something-fishy" },
+    { "title": "Daniel Loxton and Donald Prothero, Abominable Science! (2013)", "url": "https://cup.columbia.edu/book/abominable-science/9780231153201" },
+    { "title": "Joshua Blu Buhs, Bigfoot: The Life and Times of a Legend (2009)", "url": "https://doi.org/10.7208/chicago/9780226502151.001.0001" },
+    { "title": "Floe Foxon, Bigfoot: If it's there, could it be a bear?, Journal of Zoology (2024)", "url": "https://doi.org/10.1111/jzo.13148" },
+    { "title": "Brian Regal and Frank J. Esposito, The Secret History of the Jersey Devil (2018)", "url": "https://www.press.jhu.edu/books/title/11756/secret-history-jersey-devil" },
+    { "title": "Live Science, Chupacabra: Facts about the mysterious vampire beast (after Benjamin Radford, Tracking the Chupacabra, 2011)", "url": "https://www.livescience.com/24036-chupacabra-facts.html" },
+    { "title": "Trevor J. Blank and Lynne S. McNeill (eds), Slender Man Is Coming (2018)", "url": "https://doi.org/10.7330/9781607327813" },
+    { "title": "Tyrone Lavery and others, Vangunu giant rat survives in the Zaira Community Resource Management Area, Ecology and Evolution (2023)", "url": "https://doi.org/10.1002/ece3.10703" }
+  ]
+}

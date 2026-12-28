@@ -1,0 +1,1084 @@
+{
+  "id": "here-be-dragons",
+  "name": { "en": "Here be dragons", "es": "Aquí hay dragones" },
+  "icon": "🐉",
+  "era": "contemporary",
+  "region": { "en": "The whole world", "es": "Todo el mundo" },
+  "start": "-9500",
+  "end": "2026",
+  "summary": { "en": "How a snake became a dragon, again and again: with horns in China, feathers in Mexico, a hoard in the north and a saint to fight it, helped along by strange bones, forged monsters and one small copper globe.", "es": "Cómo una serpiente se volvió dragón, una y otra vez: con cuernos en China, plumas en México, un tesoro en el norte y un santo que lo combate, con la ayuda de huesos raros, monstruos falsos y un pequeño globo de cobre." },
+  "camera": { "lon": 60, "lat": 25, "zoom": 1.1 },
+  "sides": [
+    {
+      "id": "feather",
+      "name": { "en": "Mesoamerica, where the serpent has feathers", "es": "Mesoamérica, donde la serpiente tiene plumas" },
+      "color": "#16a085"
+    },
+    {
+      "id": "naga",
+      "name": { "en": "Some of the lands where nagas are honoured", "es": "Algunas tierras donde se honra a los nagas" },
+      "color": "#2e86c1"
+    },
+    {
+      "id": "rain",
+      "name": { "en": "Lands of the rain-bringing dragon: long, yong, ryū, rồng", "es": "Tierras del dragón que trae la lluvia: long, yong, ryū, rồng" },
+      "color": "#c0392b"
+    }
+  ],
+  "steps": [
+    {
+      "date": "-9500",
+      "title": { "en": "Before dragons, snakes", "es": "Antes del dragón, la serpiente" },
+      "text": { "en": "A dragon is a snake that people kept adding to: horns, legs, wings, a beard, fire. The plain snake came first, and it is among the oldest animals ever carved in stone.", "es": "Un dragón es una serpiente a la que la gente fue agregando cosas: cuernos, patas, alas, barba, fuego. Primero fue la serpiente sola, uno de los animales más antiguos tallados en piedra." },
+      "details": { "en": "There is no one dragon. The Chinese long brings rain, the Greek drakōn guards a spring, the feathered serpent of Mexico wears a bird's plumes, and the worm of the north lies on gold. Europeans called them all 'dragon', and that word makes them look more alike than they are. Still, something is shared. From Turkey to Australia people have taken the snake, a creature that lives in holes and water, kills in silence and comes out of its own skin as if new, and made it huge. Did the idea travel, or did it grow up again and again wherever there are snakes, rivers and storms? Both happened, and this story tries to say which is known and which is only argued. It also follows a second thread: people kept finding things, bones above all, that seemed to prove the dragon right.", "es": "No hay un solo dragón. El long chino trae la lluvia, el drákōn griego cuida una fuente, la serpiente emplumada de México lleva plumas de ave y el gusano del norte duerme sobre oro. Los europeos los llamaron a todos «dragón», y esa palabra los hace más parecidos de lo que son. Aun así, algo comparten. De Turquía a Australia, la gente tomó a la serpiente, que vive en agujeros y en el agua, mata en silencio y sale de su propia piel como nueva, y la hizo enorme. ¿Viajó la idea o nació una y otra vez donde hay serpientes, ríos y tormentas? Pasaron las dos cosas, y esta historia intenta decir qué se sabe y qué solo se discute. Sigue también otro hilo: la gente encontraba cosas, sobre todo huesos, que parecían darle la razón al dragón." },
+      "camera": { "lon": 86, "lat": 10, "zoom": 1.25 },
+      "places": [
+        {
+          "id": "gobekli-snakes",
+          "name": { "en": "Snakes on the pillars", "es": "Serpientes en los pilares" },
+          "icon": "🐍",
+          "date": "-9500",
+          "at": [38.9217, 37.2236],
+          "cat": "art",
+          "type": "site",
+          "place": { "en": "Göbekli Tepe, Turkey", "es": "Göbekli Tepe, Turquía" },
+          "country": "TUR",
+          "text": { "en": "Of all the animals carved here by hunters more than 11,000 years ago, snakes are the most common. They pour down the pillars in bundles, with flat, triangular heads like a viper's.", "es": "De todos los animales que unos cazadores tallaron aquí hace más de 11 000 años, las serpientes son los más comunes. Bajan en haces por los pilares, con cabezas planas y triangulares como de víbora." },
+          "details": { "en": "They are not dragons: no horns, no wings, nothing that a snake does not have. But they are far too many to be a warning about the footpath. One pillar has a net of them, another a single snake as thick as an arm. Whether they meant danger, death, a clan or a guardian, nobody can say; the people who cut them had no writing, and the first written words would come some 6,000 years later.", "es": "No son dragones: no tienen cuernos ni alas ni nada que no tenga una serpiente. Pero son demasiadas para ser un aviso en el sendero. Un pilar lleva una red de ellas; otro, una sola, gruesa como un brazo. Si significaban peligro, muerte, un clan o un guardián, nadie lo puede decir: quienes las tallaron no tenían escritura, y las primeras palabras escritas llegarían unos 6000 años después." },
+          "wiki": { "en": "Göbekli Tepe", "es": "Göbekli Tepe" },
+          "whs": 1572
+        },
+        {
+          "id": "rainbow-serpent-arnhem",
+          "name": { "en": "The Rainbow Serpent on the rock", "es": "La Serpiente Arcoíris en la roca" },
+          "icon": "🌈",
+          "date": "-4000",
+          "at": [132.93, -13.05],
+          "cat": "sacred",
+          "type": "site",
+          "place": { "en": "Kakadu and western Arnhem Land, Australia", "es": "Kakadu y el oeste de la Tierra de Arnhem, Australia" },
+          "country": "AUS",
+          "text": { "en": "Beings with a snake's body and another animal's head were painted here perhaps 6,000 years ago, as the rising sea drowned the plains. Rainbow Serpents are painted still.", "es": "Aquí se pintaron, quizá hace 6000 años, seres con cuerpo de serpiente y cabeza de otro animal, cuando el mar que subía inundaba las llanuras. Hoy se siguen pintando Serpientes Arcoíris." },
+          "details": { "en": "The date comes from Paul Taçon, Meredith Wilson and Christopher Chippindale, who compared more than a hundred paintings in 1996. The oldest look to them like pipefish, relatives of the seahorse that the new shallow sea may have washed ashore. If they are right, this is among the longest unbroken religious traditions known. For the Aboriginal peoples of the region the Serpent is no old tale but a living, sacred power in water and storm. Many of its stories belong to certain families and places and are not for outsiders, so we don't tell them here.", "es": "La fecha es de Paul Taçon, Meredith Wilson y Christopher Chippindale, que en 1996 compararon más de cien pinturas. Las más antiguas les recuerdan a los peces pipa, parientes del caballito de mar que el nuevo mar poco profundo quizá dejaba en la orilla. Si aciertan, es una de las tradiciones religiosas sin interrupción más largas que se conocen. Para los pueblos aborígenes de la región, la Serpiente no es un cuento viejo sino un poder vivo y sagrado del agua y la tormenta. Muchos de sus relatos pertenecen a ciertas familias y lugares y no son para extraños, así que aquí no los contamos." },
+          "wiki": { "en": "Rainbow Serpent", "es": "Serpiente Arco Iris" },
+          "whs": 147
+        },
+        {
+          "id": "injalak-ngalyod",
+          "name": { "en": "Ngalyod at Injalak", "es": "Ngalyod en Injalak" },
+          "icon": "🎨",
+          "date": "1989",
+          "at": [133.057, -12.325],
+          "cat": "art",
+          "type": "institution",
+          "place": { "en": "Gunbalanya, Northern Territory, Australia", "es": "Gunbalanya, Territorio del Norte, Australia" },
+          "country": "AUS",
+          "text": { "en": "Kunwinjku artists call the Rainbow Serpent Ngalyod. At Injalak Arts, the community's own art centre, they paint her on bark and paper and take visitors to see the old paintings on the hill.", "es": "Los artistas kunwinjku llaman Ngalyod a la Serpiente Arcoíris. En Injalak Arts, el centro de arte de la propia comunidad, la pintan en corteza y papel y llevan a los visitantes a ver las pinturas antiguas del cerro." },
+          "wiki": { "en": "Gunbalanya, Northern Territory", "es": "Gunbalanya" }
+        }
+      ]
+    },
+    {
+      "date": "-3500",
+      "title": { "en": "Shell, jade and turquoise", "es": "Conchas, jade y turquesa" },
+      "text": { "en": "China's dragons start before China: in a grave with a beast of shells, in small jades with the snout of a pig, and in a turquoise snake laid along a dead man's arm.", "es": "Los dragones de China empiezan antes que China: en una tumba con una bestia de conchas, en jades pequeños con hocico de cerdo y en una serpiente de turquesa puesta a lo largo del brazo de un muerto." },
+      "details": { "en": "It is easy to line these finds up as the family tree of one animal, and many museums do. Archaeologists are more careful. The three places are hundreds of kilometres and many centuries apart, their peoples did not call themselves Chinese, and nobody knows what they called their beasts. One looks like a crocodile, one like a curled embryo, one like a snake with a square nose. What can be said is that long, supple, made-up animals were placed with important dead in northern China for more than 2,500 years before the first Chinese writing. Then, about 1200 BC, scribes at Anyang scratched a sign with a gaping mouth, a horn or crest and a curling tail, and later readers know it as the word long, dragon. From there the line is unbroken, down to the character in today's newspapers.", "es": "Es fácil poner estos hallazgos en fila como el árbol genealógico de un solo animal, y muchos museos lo hacen. Los arqueólogos son más prudentes. Los tres lugares están a cientos de kilómetros y a muchos siglos de distancia, sus pueblos no se llamaban a sí mismos chinos y nadie sabe qué nombre daban a sus bestias. Una parece un cocodrilo; otra, un embrión enroscado; otra, una serpiente de nariz cuadrada. Lo que sí puede decirse es que en el norte de China se pusieron animales largos, flexibles e inventados junto a muertos importantes durante más de 2500 años antes de la primera escritura china. Hacia 1200 a. C., los escribas de Anyang grabaron un signo con la boca abierta, un cuerno o cresta y la cola curva: la palabra long, dragón. Desde ahí la línea no se corta, hasta el carácter de los diarios de hoy." },
+      "camera": { "lon": 116, "lat": 38, "zoom": 3.6 },
+      "places": [
+        {
+          "id": "puyang-shell-dragon",
+          "name": { "en": "The shell beast of Puyang", "es": "La bestia de conchas de Puyang" },
+          "icon": "🐚",
+          "date": "-4300",
+          "at": [115.03, 35.76],
+          "cat": "dragon",
+          "type": "site",
+          "place": { "en": "Xishuipo, Puyang, Henan, China", "es": "Xishuipo, Puyang, provincia de Henan, China" },
+          "country": "CHN",
+          "text": { "en": "A man lay in his grave between two animals laid out in mussel shells: a tiger on one side and, on the other, a long beast with claws. Its finders, in 1987, called it the first dragon of China.", "es": "Un hombre yacía en su tumba entre dos animales hechos con conchas de mejillón: un tigre a un lado y, al otro, una bestia larga con garras. Quienes la hallaron, en 1987, la llamaron el primer dragón de China." },
+          "wiki": { "en": "Yangshao culture", "es": "Cultura de Yangshao" }
+        },
+        {
+          "id": "hongshan-pig-dragon",
+          "name": { "en": "The pig dragon of Hongshan", "es": "El dragón cerdo de Hongshan" },
+          "icon": "🐖",
+          "date": "-3500",
+          "at": [119.5, 41.33],
+          "cat": "art",
+          "type": "work",
+          "place": { "en": "Niuheliang, Liaoning, China", "es": "Niuheliang, Liaoning, China" },
+          "country": "CHN",
+          "text": { "en": "Curled jade rings with big eyes, a wrinkled snout and a slit at the neck were laid on the chests of the dead. 'Pig dragon' is a modern nickname: some see a bear, others an unborn child.", "es": "Anillos curvos de jade, con ojos grandes, hocico arrugado y un corte en el cuello, se ponían sobre el pecho de los muertos. «Dragón cerdo» es un apodo moderno: hay quien ve un oso o un niño aún no nacido." },
+          "details": { "en": "The most famous Hongshan jade is larger and slimmer: a dark green C with a flying mane, 26 cm high. A farmer planting trees at Sanxingtala in Inner Mongolia dug it up in 1971 and took it for a rusty hook. It is said that his little brother pulled it about on a string until somebody noticed it was stone. The local museum bought it for a few yuan and kept it for years without knowing how old it was. Today it is in the National Museum in Beijing, and a bank has used it as its sign. Because it did not come from a proper dig, its age is judged by comparing it with others.", "es": "El jade más famoso de Hongshan es más grande y esbelto: una C verde oscura con la melena al viento, de 26 cm de alto. Un campesino que plantaba árboles en Sanxingtala, en Mongolia Interior, la desenterró en 1971 y la tomó por un gancho oxidado. Se cuenta que su hermano menor la arrastraba con una cuerda, hasta que alguien notó que era piedra. El museo local la compró por unos pocos yuanes y la guardó años sin saber su edad. Hoy está en el Museo Nacional, en Pekín, y un banco la ha usado como emblema. Como no salió de una excavación, su edad se calcula comparándola con otras." },
+          "wiki": { "en": "Pig dragon", "es": "Dragón cerdo" }
+        },
+        {
+          "id": "erlitou-turquoise-dragon",
+          "name": { "en": "The turquoise dragon of Erlitou", "es": "El dragón de turquesa de Erlitou" },
+          "icon": "💠",
+          "date": "-1700",
+          "at": [112.69, 34.7],
+          "cat": "dragon",
+          "type": "work",
+          "place": { "en": "Erlitou, Henan, China", "es": "Erlitou, Henan, China" },
+          "country": "CHN",
+          "text": { "en": "More than 2,000 bits of turquoise form a snake about 70 cm long with a square head and white jade eyes. It lay on a man in the palace area, a bronze bell at his waist.", "es": "Más de 2000 trocitos de turquesa forman una serpiente de unos 70 cm con cabeza cuadrada y ojos de jade blanco. Estaba sobre un hombre, en la zona del palacio, con una campana de bronce a la cintura." },
+          "details": { "en": "It was found in 2002, and the whole block of earth was lifted and taken to a laboratory, because the wood or leather that had held the pieces had rotted away. The man was between 30 and 35. Perhaps he carried the dragon in ceremonies, like a standard or a wand, and rang the bell. Erlitou was the largest town in the region at the time. Many Chinese scholars see in it the capital of the Xia, the first dynasty of the old histories; others answer that nothing written has been found there to prove it.", "es": "Se halló en 2002, y hubo que levantar el bloque entero de tierra y llevarlo a un laboratorio, porque la madera o el cuero que sostenía las piezas se había podrido. El hombre tenía entre 30 y 35 años. Quizá llevaba el dragón en las ceremonias, como estandarte o bastón, y hacía sonar la campana. Erlitou era entonces la ciudad más grande de la región. Muchos estudiosos chinos ven en ella la capital de los Xia, la primera dinastía de las historias antiguas; otros responden que allí no ha aparecido nada escrito que lo pruebe." },
+          "wiki": { "en": "Erlitou culture", "es": "Cultura de Erlitou" }
+        },
+        {
+          "id": "oracle-bone-dragon",
+          "name": { "en": "The sign for dragon", "es": "El signo del dragón" },
+          "icon": "🐢",
+          "date": "-1200",
+          "at": [114.3033, 36.1267],
+          "cat": "text",
+          "type": "script",
+          "place": { "en": "Yinxu, Anyang, China", "es": "Yinxu, Anyang, China" },
+          "country": "CHN",
+          "text": { "en": "The oldest Chinese writing we have, on bones and turtle shells used to question the dead, already has a word for dragon. In some of the texts it seems to go with prayers for rain.", "es": "La escritura china más antigua que tenemos, en huesos y caparazones de tortuga usados para consultar a los muertos, ya tiene una palabra para dragón. En algunos textos parece ir unida a ruegos por lluvia." },
+          "sample": {
+            "text": "龍",
+            "latin": "lóng",
+            "means": { "en": "'dragon', in the form used before the 1950s", "es": "«dragón», en la forma usada antes de los años cincuenta" }
+          },
+          "wiki": { "en": "Oracle bone script", "es": "Escritura en huesos oraculares" },
+          "whs": 1114
+        }
+      ]
+    },
+    {
+      "date": "-1250",
+      "title": { "en": "The storm god's snake", "es": "La serpiente del dios de la tormenta" },
+      "text": { "en": "From the Mediterranean to the Punjab, Bronze Age poets told of a storm god who fights a giant snake. The oldest pictures of a snake with seven heads are older than any of the poems.", "es": "Del Mediterráneo al Punyab, los poetas de la Edad del Bronce contaban de un dios de la tormenta que lucha con una serpiente gigante. Las imágenes más antiguas de una de siete cabezas son anteriores a todos los poemas." },
+      "details": { "en": "Here we can almost hear a tale travel. In 1995 the linguist Calvert Watkins showed that poets in Sanskrit, Old Persian's sister Avestan, Greek, Hittite and later Irish and Norse used the same bare phrase, 'he killed the serpent', with words that come from one source. He concluded that the peoples who spoke those languages had inherited the scene from common ancestors. Yet Ugarit, on the coast of Syria, spoke a Semitic language, Mesopotamia had its own snake killers long before, and neighbours borrow good stories. So inheritance, borrowing and chance are all in the mixture, and scholars still argue over the shares. What was the snake? In India it holds back the rivers; in Anatolia its defeat was told at the spring festival, so that the land should prosper; in Syria it goes with the winter sea. In each case it is what stands between people and good water.", "es": "Aquí casi se puede oír viajar un relato. En 1995 el lingüista Calvert Watkins mostró que poetas en sánscrito, avéstico, griego, hitita y, más tarde, irlandés y nórdico usaban la misma frase desnuda, «mató a la serpiente», con palabras que salen de una misma fuente. Concluyó que los pueblos de esas lenguas habían heredado la escena de antepasados comunes. Pero en Ugarit, en la costa siria, se hablaba una lengua semítica, Mesopotamia tenía sus matadores de serpientes desde mucho antes y los vecinos toman prestadas las buenas historias. Así que hay herencia, préstamo y azar, y aún se discute cuánto de cada cosa. ¿Qué era la serpiente? En la India retiene los ríos; en Anatolia su derrota se contaba en la fiesta de primavera, para que la tierra prosperara; en Siria va con el mar de invierno. Siempre es lo que se interpone entre la gente y el agua buena." },
+      "camera": { "lon": 55, "lat": 33, "zoom": 2.6 },
+      "places": [
+        {
+          "id": "seven-headed-seal",
+          "name": { "en": "Seven heads on a seal", "es": "Siete cabezas en un sello" },
+          "icon": "🐍",
+          "date": "-2300",
+          "at": [44.7269, 33.4836],
+          "cat": "art",
+          "type": "work",
+          "place": { "en": "Eshnunna (Tell Asmar), Iraq", "es": "Eshnunna (Tell Asmar), Irak" },
+          "country": "IRQ",
+          "text": { "en": "On a stone cylinder small enough to wear on a string, two gods attack a snake with seven heads. Some of the necks already hang limp. It was dug up in the 1930s and went to the museum in Baghdad.", "es": "En un cilindro de piedra que cabía en un collar, dos dioses atacan a una serpiente de siete cabezas. Algunos cuellos ya cuelgan. Se desenterró en los años treinta y fue al museo de Bagdad." },
+          "wiki": { "en": "Eshnunna", "es": "Ešnunna" }
+        },
+        {
+          "id": "illuyanka",
+          "name": { "en": "Illuyanka's last party", "es": "La última fiesta de Illuyanka" },
+          "icon": "🍺",
+          "date": "-1400",
+          "at": [34.6153, 40.0197],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Hattusa (Boğazkale), Turkey", "es": "Hattusa (Boğazkale), Turquía" },
+          "country": "TUR",
+          "text": { "en": "The snake Illuyanka had beaten the storm god, so the goddess Inara gave it a feast. It drank until it no longer fitted down its hole, a man tied it up, and the god came back and killed it.", "es": "La serpiente Illuyanka había vencido al dios de la tormenta, así que la diosa Inara le dio un banquete. Bebió hasta no caber por su agujero, un hombre la ató y el dios volvió y la mató." },
+          "details": { "en": "The clay tablets give the story as the words of Kella, a priest, who says it belongs to the spring festival. He adds a second version, in which the snake takes the god's heart and eyes, and the god's own son, married to the snake's daughter, asks for them back. Then the god kills them both. Note the trick with the drink: in Japan, two thousand years later, Susanoo gets an eight-headed serpent drunk before cutting it up. There is no known link between the two. A big snake and a big jar may simply suggest it.", "es": "Las tablillas de barro dan el relato como palabras de Kella, un sacerdote, que lo une a la fiesta de primavera. Agrega una segunda versión: la serpiente le quita al dios el corazón y los ojos, y el hijo del dios, casado con la hija de la serpiente, los pide de vuelta. Después el dios los mata a los dos. Fíjate en el truco de la bebida: en Japón, dos mil años más tarde, Susanoo emborracha a una serpiente de ocho cabezas antes de cortarla. No se conoce ningún lazo entre las dos. Una serpiente grande y una tinaja grande quizá basten para sugerirlo." },
+          "wiki": { "en": "Illuyanka", "es": "Illuyanka" },
+          "whs": 377
+        },
+        {
+          "id": "litan-leviathan",
+          "name": { "en": "Litan and Leviathan", "es": "Litan y Leviatán" },
+          "icon": "🌊",
+          "date": "-1250",
+          "at": [35.785, 35.602],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Ugarit, Syria", "es": "Ugarit, Siria" },
+          "country": "SYR",
+          "text": { "en": "A tablet from Ugarit speaks of Litan, 'the fleeing serpent, the twisting serpent' with seven heads. Centuries later the Book of Isaiah says almost the same words of Leviathan.", "es": "Una tablilla de Ugarit habla de Litan, «la serpiente huidiza, la serpiente tortuosa» de siete cabezas. Siglos después, el libro de Isaías dice casi lo mismo de Leviatán." },
+          "details": { "en": "Few links between two old texts are as clear as this one, found when the tablets were read in the 1930s. The Hebrew prophet used a picture his hearers knew, but gave it a new sense: in Isaiah 27 it is the one God who will punish Leviathan, on a day still to come. In the Book of Job God asks whether Job could pull the beast in with a hook, and Psalm 104 has it made to play in the sea. For Jews and Christians these are holy texts; many read the monster as the powers of evil and disorder, which are not God's equals.", "es": "Pocos lazos entre dos textos antiguos son tan claros como este, descubierto al leerse las tablillas en los años treinta. El profeta hebreo usó una imagen que sus oyentes conocían, pero le dio otro sentido: en Isaías 27 es el Dios único quien castigará a Leviatán, un día aún por venir. En el libro de Job, Dios pregunta si Job podría sacarlo con un anzuelo, y el salmo 104 dice que lo hizo para jugar en el mar. Para judíos y cristianos son textos santos; muchos ven en el monstruo los poderes del mal y del desorden, que no son iguales a Dios." },
+          "wiki": { "en": "Leviathan", "es": "Leviatán" }
+        },
+        {
+          "id": "indra-and-vritra",
+          "name": { "en": "Indra frees the waters", "es": "Indra libera las aguas" },
+          "icon": "⚡",
+          "date": "-1200",
+          "at": [73.5, 31.2],
+          "cat": "sacred",
+          "type": "work",
+          "place": { "en": "The Punjab, Pakistan and India", "es": "El Punyab, Pakistán y la India" },
+          "country": "PAK",
+          "text": { "en": "In the Rigveda, among the oldest holy texts of Hindus, Indra strikes down Vritra, the serpent lying on the mountain, and the shut-in waters run to the sea 'like lowing cows'.", "es": "En el Rigveda, entre los textos sagrados más antiguos de los hindúes, Indra abate a Vritra, la serpiente echada en la montaña, y las aguas encerradas corren al mar «como vacas que mugen»." },
+          "details": { "en": "Hymn 32 of the first book tells it. It was learned by heart, syllable by syllable, for many centuries before it was written, and it is still recited. Vritra's name means something like 'the one who covers' or 'holds back'. Some readers have seen in the battle the first storm of the monsoon, others the melting of mountain ice, others the making of an ordered world. Later books tell it differently: in the Bhagavata Purana, Vritra is a devotee of Vishnu, and his last words are a prayer.", "es": "Lo cuenta el himno 32 del primer libro. Se aprendió de memoria, sílaba por sílaba, durante muchos siglos antes de escribirse, y todavía se recita. El nombre de Vritra significa algo como «el que cubre» o «el que retiene». Unos lectores han visto en el combate la primera tormenta del monzón; otros, el deshielo de las montañas; otros, la creación de un mundo en orden. Libros posteriores lo cuentan de otra manera: en el Bhagavata Purana, Vritra es devoto de Vishnu y sus últimas palabras son una oración." },
+          "quote": {
+            "text": "अहन्नहिमन्वपस्ततर्द",
+            "lang": "sa",
+            "latin": "ahann ahim anv apas tatarda",
+            "means": { "en": "He killed the serpent, he opened a way for the waters", "es": "Mató a la serpiente, abrió paso a las aguas" },
+            "from": { "en": "Rigveda 1.32.1", "es": "Rigveda 1.32.1" },
+            "free": true
+          },
+          "wiki": { "en": "Vritra", "es": "Vritrá" }
+        }
+      ]
+    },
+    {
+      "date": "-575",
+      "title": { "en": "The dragon of Babylon", "es": "El dragón de Babilonia" },
+      "text": { "en": "On Babylon's great gate walked a beast with a snake's head, a lion's forelegs, an eagle's claws behind and a scorpion's sting. It was no enemy: it was Marduk's own animal.", "es": "En la gran puerta de Babilonia caminaba una bestia con cabeza de serpiente, patas delanteras de león, garras de águila atrás y aguijón de escorpión. No era un enemigo: era el animal de Marduk." },
+      "details": { "en": "The Babylonians called it mušḫuššu, 'furious snake'. It had served other gods before Marduk: a cup of Gudea, king of Lagash about 2120 BC, now in the Louvre, shows two of them standing guard for the god Ningishzida. When Babylon rose, its god took over the beast, as he took over much else. So in the same city a dragon could be a monster to be killed, like the brood of Tiamat in the poem recited at New Year, and a guardian to be trusted. Children and visitors walked past more than a hundred of them in the gate's glazed bricks. For the Jews brought to Babylon as captives it was the sign of other people's gods, and one of them, or a later storyteller, answered with a joke about a dragon, a priest and a very bad cake.", "es": "Los babilonios la llamaban mušḫuššu, «serpiente furiosa». Había servido a otros dioses antes que a Marduk: un vaso de Gudea, rey de Lagash hacia 2120 a. C., hoy en el Louvre, muestra a dos de guardia para el dios Ningishzida. Cuando Babilonia creció, su dios se quedó con la bestia, como con tantas otras cosas. Así, en una misma ciudad un dragón podía ser un monstruo que hay que matar, como las crías de Tiamat en el poema que se recitaba en Año Nuevo, y un guardián de confianza. Niños y visitantes pasaban junto a más de cien de ellos en los ladrillos vidriados de la puerta. Para los judíos llevados cautivos a Babilonia era el signo de dioses ajenos, y uno de ellos, o un narrador posterior, respondió con una broma sobre un dragón, unos sacerdotes y un pastel muy malo." },
+      "camera": { "lon": 31, "lat": 42, "zoom": 2.7 },
+      "places": [
+        {
+          "id": "mushhushshu",
+          "name": { "en": "The mušḫuššu", "es": "El mušḫuššu" },
+          "icon": "🐉",
+          "date": "-575",
+          "at": [44.4217, 32.5433],
+          "cat": "dragon",
+          "type": "work",
+          "place": { "en": "Ishtar Gate, Babylon, Iraq", "es": "Puerta de Ishtar, Babilonia, Irak" },
+          "country": "IRQ",
+          "text": { "en": "Rows of these beasts alternated with bulls on the blue Ishtar Gate of King Nebuchadnezzar II. They were made brick by brick from moulds, then glazed and fired, each with one front foot forward.", "es": "Filas de estas bestias alternaban con toros en la azul Puerta de Ishtar del rey Nabucodonosor II. Se hacían ladrillo a ladrillo con moldes, se vidriaban y se cocían, cada una con una pata adelante." },
+          "wiki": { "en": "Mušḫuššu", "es": "Mušḫuššu" },
+          "whs": 278
+        },
+        {
+          "id": "bel-and-the-dragon",
+          "name": { "en": "Daniel feeds the dragon", "es": "Daniel da de comer al dragón" },
+          "icon": "🍰",
+          "date": "-100",
+          "at": [44.4208, 32.5364],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Babylon, Iraq (where the story is set)", "es": "Babilonia, Irak (donde sucede el relato)" },
+          "country": "IRQ",
+          "text": { "en": "The Greek Book of Daniel tells of a dragon that Babylon worshipped. Daniel feeds it cakes of pitch, fat and hair, and it bursts. 'See what you have been worshipping,' he says.", "es": "El libro de Daniel en griego habla de un dragón al que Babilonia adoraba. Daniel le da pasteles de brea, grasa y pelo, y revienta. «Miren lo que adoraban», dice." },
+          "details": { "en": "The tale was probably written in the 2nd century BC, long after Babylon's great days. Catholic and Orthodox Christians have it in their Bible as chapter 14 of Daniel; Jews and most Protestants do not count it as scripture. There is no evidence that Babylonians kept a live snake or lizard in a temple. The recipe, though, had a long life. In a Syriac tale of the 600s Alexander the Great kills a dragon with ox hides stuffed with pitch, lead and sulphur, and about 1200 the same dish is served in Kraków.", "es": "El relato se escribió quizá en el siglo II a. C., mucho después de los grandes días de Babilonia. Católicos y ortodoxos lo tienen en su Biblia como capítulo 14 de Daniel; judíos y la mayoría de los protestantes no lo cuentan como escritura. No hay pruebas de que los babilonios tuvieran una serpiente o un lagarto vivo en un templo. La receta, en cambio, tuvo larga vida. En un relato siríaco del siglo VII, Alejandro Magno mata a un dragón con pieles de buey rellenas de brea, plomo y azufre, y hacia 1200 el mismo plato se sirve en Cracovia." },
+          "wiki": { "en": "Bel and the Dragon", "es": "Historia de Bel y el Dragón" }
+        },
+        {
+          "id": "koldewey-dragon",
+          "name": { "en": "Robert Koldewey", "es": "Robert Koldewey" },
+          "icon": "🔎",
+          "date": "1902",
+          "at": [13.3969, 52.5212],
+          "cat": "person",
+          "type": "person",
+          "life": ["1855-09-10", "1925-02-04"],
+          "place": { "en": "Babylon, and the Pergamon Museum, Berlin", "es": "Babilonia y el Museo de Pérgamo, Berlín" },
+          "country": "DEU",
+          "text": { "en": "The German who dug up the gate wondered whether the beast had been real. Bulls and lions were drawn from life, he argued, so why not this one? In 1918 he compared it with a dinosaur, Iguanodon.", "es": "El alemán que desenterró la puerta se preguntó si la bestia había sido real. Los toros y leones se dibujaban del natural, decía: ¿por qué este no? En 1918 lo comparó con un dinosaurio, el Iguanodon." },
+          "details": { "en": "No zoologist followed him: a creature with parts of a snake, a cat, a bird and a scorpion is put together by an artist, not by nature. But his remark has fed books about living dinosaurs in Africa ever since, with no bone to support them. The gate itself, rebuilt from thousands of fragments, opened to visitors in Berlin in 1930, and Iraq has asked for its return. That wing of the museum has been closed for repairs since 2023, and is not expected to open again before about 2037.", "es": "Ningún zoólogo lo siguió: un ser con partes de serpiente, felino, ave y escorpión lo arma un artista, no la naturaleza. Pero su comentario alimenta desde entonces libros sobre dinosaurios vivos en África, sin un hueso que los apoye. La puerta, reconstruida con miles de fragmentos, se abrió al público en Berlín en 1930, e Irak ha pedido su devolución. Esa ala del museo está cerrada por obras desde 2023 y no se espera que vuelva a abrir antes de 2037, más o menos." },
+          "wiki": { "en": "Robert Koldewey", "es": "Robert Koldewey" }
+        }
+      ]
+    },
+    {
+      "date": "-480",
+      "title": { "en": "The Greeks give it a name", "es": "Los griegos le dan nombre" },
+      "text": { "en": "Our word comes from the Greek drakōn, a huge snake that guards a spring, a tree or a treasure and never seems to sleep. It had no wings and no legs, and it bit rather than burned.", "es": "Nuestra palabra viene del griego drákōn, una serpiente enorme que cuida una fuente, un árbol o un tesoro y que nunca parece dormir. No tenía alas ni patas, y más que quemar, mordía." },
+      "details": { "en": "Greeks liked to connect drakōn with a verb for seeing clearly, and a snake, which has no eyelids, does seem to stare. Heroes met them at the edges of things: one lay coiled round the golden apples of the Hesperides, one round the fleece in Colchis, one at the spring where Thebes would stand, one at Delphi before Apollo came. Real snakes had a gentler side. A good spirit in snake shape was thought to live in the house, and tame ones slithered among the sick in the temples of the healer Asclepius. In Latin the word became draco, and Roman armies took it to war as a banner. Pliny the Elder filled his encyclopedia with Indian dragons big enough to squeeze elephants, which sounds like a python after many retellings. Wings, legs and fire were put together only later, bit by bit, by Christian artists and northern poets.", "es": "A los griegos les gustaba unir drákōn a un verbo que significa ver con claridad, y una serpiente, que no tiene párpados, parece mirar siempre. Los héroes las encontraban en los bordes del mundo: una enroscada en las manzanas de oro de las Hespérides, otra junto al vellocino en la Cólquida, otra en la fuente donde nacería Tebas, otra en Delfos antes de Apolo. Las serpientes reales tenían un lado más amable. Se creía que un buen espíritu con forma de serpiente vivía en la casa, y en los templos del sanador Asclepio las había mansas entre los enfermos. En latín la palabra fue draco, y los ejércitos romanos la llevaron a la guerra como estandarte. Plinio el Viejo llenó su enciclopedia de dragones indios capaces de estrangular elefantes: suena a una pitón contada muchas veces. Alas, patas y fuego se juntaron después, poco a poco, con artistas cristianos y poetas del norte." },
+      "camera": { "lon": 18, "lat": 41, "zoom": 5 },
+      "places": [
+        {
+          "id": "douris-jason-cup",
+          "name": { "en": "Jason in the dragon's mouth", "es": "Jasón en la boca del dragón" },
+          "icon": "🏺",
+          "date": "-480",
+          "at": [12.1, 42.0],
+          "cat": "art",
+          "type": "work",
+          "by": { "en": "Douris", "es": "Duris" },
+          "place": { "en": "Cerveteri, Italy (now in the Vatican Museums)", "es": "Cerveteri, Italia (hoy en los Museos Vaticanos)" },
+          "country": "ITA",
+          "text": { "en": "A bearded snake holds the hero Jason, limp, halfway out of its jaws while Athena looks on. Is he being eaten or spat out? No surviving text tells this version of the Golden Fleece.", "es": "Una serpiente barbuda tiene al héroe Jasón, desmayado, a medio salir de las fauces, y Atenea mira. ¿Lo está tragando o escupiendo? Ningún texto conservado cuenta esta versión del vellocino de oro." },
+          "details": { "en": "The cup was painted in Athens by Douris and buried in an Etruscan tomb, where it was found in the 19th century. It is a reminder of how much is lost. The Jason we know, helped by Medea's drugs, comes from poets, above all Apollonius of Rhodes, two centuries later. Here the fleece hangs on a tree behind, and it seems to be Athena who saves him. A drinker saw the scene only when the cup was empty: it is painted on the inside.", "es": "La copa la pintó Duris en Atenas y acabó en una tumba etrusca, donde se halló en el siglo XIX. Recuerda cuánto se ha perdido. El Jasón que conocemos, ayudado por las drogas de Medea, viene de los poetas, sobre todo de Apolonio de Rodas, dos siglos después. Aquí el vellocino cuelga de un árbol al fondo, y parece que quien lo salva es Atenea. El bebedor veía la escena solo al vaciar la copa: está pintada por dentro." },
+          "wiki": { "en": "Douris (vase painter)", "es": "Duris" }
+        },
+        {
+          "id": "cadmus-dragon",
+          "name": { "en": "The dragon's teeth of Thebes", "es": "Los dientes del dragón de Tebas" },
+          "icon": "🦷",
+          "date": "-409",
+          "at": [23.3194, 38.325],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Thebes, Greece", "es": "Tebas, Grecia" },
+          "country": "GRC",
+          "text": { "en": "Cadmus killed the snake of Ares at a spring and sowed its teeth. Armed men grew from the furrows and fought until five were left, and the old families of Thebes said they were their grandchildren.", "es": "Cadmo mató junto a una fuente a la serpiente de Ares y sembró sus dientes. De los surcos brotaron hombres armados que lucharon hasta quedar cinco, y las viejas familias de Tebas decían ser sus nietos." },
+          "wiki": { "en": "Cadmus", "es": "Cadmo" }
+        },
+        {
+          "id": "draco-standard",
+          "name": { "en": "A dragon that hissed", "es": "Un dragón que silbaba" },
+          "icon": "🎏",
+          "date": "113",
+          "at": [12.4843, 41.8958],
+          "cat": "art",
+          "type": "invention",
+          "place": { "en": "Trajan's Column, Rome, Italy", "es": "Columna de Trajano, Roma, Italia" },
+          "country": "ITA",
+          "text": { "en": "The Dacians rode to war with a bronze wolf's or dragon's head on a pole and a cloth tail that filled with wind and hissed. Rome beat them, carved it on Trajan's Column, and later adopted it.", "es": "Los dacios iban a la guerra con una cabeza de lobo o dragón de bronce en un palo y una cola de tela que se llenaba de viento y silbaba. Roma los venció, la talló en la Columna de Trajano y luego la adoptó." },
+          "details": { "en": "The Greek writer Arrian, about 136, says the idea was Scythian, from the steppe. He admired its use: the tails told riders which way the wind blew, and frightened horses that were not used to them. By the 300s every cohort had its draconarius, a dragon carrier. One such head, of gilded copper, was found in a Roman fort at Niederbieber on the Rhine. Dragon flags outlived Rome. Some historians trace the red dragon of Wales back to them, though several silent centuries lie between.", "es": "El escritor griego Arriano, hacia 136, dice que la idea era escita, de la estepa. Le gustaba su uso: las colas mostraban a los jinetes hacia dónde soplaba el viento y asustaban a los caballos que no las conocían. En el siglo IV cada cohorte tenía su draconarius, el portador del dragón. Una de esas cabezas, de cobre dorado, apareció en un fuerte romano en Niederbieber, junto al Rin. Las banderas con dragones sobrevivieron a Roma. Algunos historiadores ven en ellas el origen del dragón rojo de Gales, aunque en medio hay varios siglos de silencio." },
+          "wiki": { "en": "Draco (military standard)", "es": "" },
+          "whs": 91
+        }
+      ]
+    },
+    {
+      "date": "200",
+      "title": { "en": "The serpent with feathers", "es": "La serpiente con plumas" },
+      "text": { "en": "In Mexico and Central America the great snake grew the green plumes of the quetzal. It joined earth and sky, brought wind and rain, and gave kings the right to rule.", "es": "En México y Centroamérica, a la gran serpiente le salieron las plumas verdes del quetzal. Unía la tierra y el cielo, traía el viento y la lluvia y daba a los reyes el derecho a mandar." },
+      "details": { "en": "Is this a dragon? European friars used the word, but the feathered serpent has a history of its own, with no sign of any contact with the Old World. A stone at La Venta, near the Gulf coast, carved some 2,500 years ago or more, shows a man sitting in the curve of a great crested snake. At Teotihuacan the serpent has a mane of feathers and swims among shells. The Maya called him K'uk'ulkan and Q'uq'umatz, the Nahua Quetzalcoatl, and in each name you can hear a bird and a snake. He became a god of wind and the morning star, and rulers and priests carried his name as a title, which is why god and man are so hard to tell apart in the books written after the Spanish conquest. His worship was also paid for in lives, as the graves under his temple show. Millions of people in the region still speak the languages in which he was named.", "es": "¿Es esto un dragón? Los frailes europeos usaron la palabra, pero la serpiente emplumada tiene su propia historia, sin señal de contacto con el Viejo Mundo. Una piedra de La Venta, cerca del Golfo, tallada hace unos 2500 años o más, muestra a un hombre sentado en la curva de una gran serpiente con cresta. En Teotihuacan la serpiente lleva una melena de plumas y nada entre conchas. Los mayas la llamaron K'uk'ulkan y Q'uq'umatz; los nahuas, Quetzalcóatl, y en cada nombre se oyen un ave y una serpiente. Fue dios del viento y de la estrella de la mañana, y gobernantes y sacerdotes llevaron su nombre como título; por eso cuesta tanto separar al dios del hombre en los libros escritos después de la conquista española. Su culto también se pagó con vidas, como muestran las tumbas bajo su templo. Millones de personas de la región hablan todavía las lenguas en que recibió su nombre." },
+      "camera": { "lon": -93.5, "lat": 18.6, "zoom": 5.2 },
+      "control": {
+        "feather": {
+          "land": [
+            [-105, 22.5],
+            [-97, 23],
+            [-94.5, 18.6],
+            [-91, 19.3],
+            [-90.6, 21.8],
+            [-86.3, 22],
+            [-87.3, 16.5],
+            [-84.5, 15.5],
+            [-85.5, 11],
+            [-88.5, 12.5],
+            [-92.5, 13.8],
+            [-97, 15.3],
+            [-102, 17.3],
+            [-106.5, 20]
+          ]
+        }
+      },
+      "places": [
+        {
+          "id": "teotihuacan-feathered-serpent",
+          "name": { "en": "The Temple of the Feathered Serpent", "es": "El Templo de la Serpiente Emplumada" },
+          "icon": "🛕",
+          "date": "200",
+          "at": [-98.8464, 19.6819],
+          "cat": "art",
+          "type": "structure",
+          "place": { "en": "Teotihuacan, Mexico", "es": "Teotihuacan, México" },
+          "country": "MEX",
+          "text": { "en": "Stone heads ringed with feathers lean out of every step of this pyramid, between shells and waves. About 200 people, many dressed as warriors, were killed and buried under it.", "es": "Cabezas de piedra rodeadas de plumas se asoman en cada nivel de esta pirámide, entre conchas y olas. Unas 200 personas, muchas vestidas de guerreros, fueron muertas y enterradas debajo." },
+          "details": { "en": "Many had their hands tied behind their backs. Around some necks hung collars set with imitation human jaws carved from shell. In 2003 heavy rain opened a hole in front of the temple, and the archaeologist Sergio Gómez let himself down on a rope. Below lay a tunnel sealed for some 1,800 years, about 100 metres long, with tens of thousands of offerings, walls dusted with glittering pyrite, and liquid mercury, perhaps a model of the waters under the world. We don't know what name the people of the city gave the serpent, nor even which language they spoke.", "es": "Muchas tenían las manos atadas a la espalda. De algunos cuellos colgaban collares con imitaciones de mandíbulas humanas talladas en concha. En 2003 una lluvia fuerte abrió un hoyo frente al templo, y el arqueólogo Sergio Gómez bajó con una cuerda. Abajo había un túnel sellado hacía unos 1800 años, de unos 100 metros, con decenas de miles de ofrendas, paredes cubiertas de pirita brillante y mercurio líquido, quizá un modelo de las aguas del inframundo. No sabemos qué nombre daba la gente de la ciudad a la serpiente, ni siquiera qué lengua hablaba." },
+          "wiki": { "en": "Temple of the Feathered Serpent, Teotihuacan", "es": "Pirámide de la Serpiente Emplumada" },
+          "whs": 414
+        },
+        {
+          "id": "yaxchilan-lintel-25",
+          "name": { "en": "A vision in smoke", "es": "Una visión en el humo" },
+          "icon": "💨",
+          "date": "725",
+          "at": [-90.9655, 16.9],
+          "cat": "art",
+          "type": "work",
+          "place": { "en": "Yaxchilán, Mexico (now in the British Museum)", "es": "Yaxchilán, México (hoy en el Museo Británico)" },
+          "country": "MEX",
+          "text": { "en": "A Maya queen, Lady K'abal Xook, has burned paper soaked in her own blood. Out of the smoke rears a huge snake, and from its open jaws a warrior with a spear leans down to her.", "es": "Una reina maya, la señora K'abal Xook, ha quemado papel empapado en su propia sangre. Del humo se alza una serpiente enorme, y de sus fauces abiertas se asoma hacia ella un guerrero con lanza." },
+          "details": { "en": "The snake here is a door. Maya artists used it to show how the dead, or a god, could come into the room. The lintel sat over a doorway in a house that belonged to the queen herself, so visitors had to look up to read it, and part of the writing is cut backwards, as if seen in a mirror. The British explorer Alfred Maudslay had the block sawn out and shipped to London in the 1880s. Lacandon Maya people went on leaving incense in the ruins of Yaxchilán long after.", "es": "Aquí la serpiente es una puerta. Los artistas mayas la usaban para mostrar cómo un muerto, o un dios, podía entrar en la habitación. El dintel estaba sobre la entrada de una casa de la propia reina, así que el visitante debía mirar hacia arriba para leerlo, y parte del texto está tallada al revés, como en un espejo. El explorador británico Alfred Maudslay hizo cortar el bloque y lo mandó a Londres en la década de 1880. Los mayas lacandones siguieron dejando incienso en las ruinas de Yaxchilán mucho tiempo después." },
+          "wiki": { "en": "Yaxchilan", "es": "Yaxchilán" }
+        },
+        {
+          "id": "chichen-shadow-serpent",
+          "name": { "en": "The snake of light at Chichén Itzá", "es": "La serpiente de luz de Chichén Itzá" },
+          "icon": "☀️",
+          "date": "1000",
+          "at": [-88.5686, 20.6829],
+          "cat": "sacred",
+          "type": "structure",
+          "place": { "en": "Chichén Itzá, Yucatán, Mexico", "es": "Chichén Itzá, Yucatán, México" },
+          "country": "MEX",
+          "text": { "en": "On afternoons near the equinoxes, triangles of light run down the stairs of the pyramid of K'uk'ulkan to a stone snake's head. Thousands come to see it; whether the builders planned it is debated.", "es": "En las tardes cercanas a los equinoccios, unos triángulos de luz bajan por la escalera de la pirámide de K'uk'ulkan hasta una cabeza de serpiente. Miles de personas van a verlo; si fue planeado se discute." },
+          "wiki": { "en": "El Castillo, Chichen Itza", "es": "Templo de Kukulcán" },
+          "whs": 483
+        }
+      ]
+    },
+    {
+      "date": "285",
+      "title": { "en": "Nagas become dragon kings", "es": "Los nagas se vuelven reyes dragón" },
+      "text": { "en": "When Buddhist monks carried their books from India to China, translators had no word for naga, the holy serpent of rivers and rain. They wrote long, dragon, and two old families of tales became one.", "es": "Cuando los monjes budistas llevaron sus libros de la India a China, los traductores no tenían palabra para naga, la serpiente sagrada de ríos y lluvias. Escribieron long, dragón, y dos familias de relatos se unieron." },
+      "details": { "en": "This journey we can follow almost page by page. Nagas are cobras, or people with cobra hoods, who live in palaces under the water and own jewels and rain. For Hindus, Buddhists and Jains they are holy beings still. The Chinese dragon was older than any contact with India, but it had no palace, no crown and no family. After the translations it acquired all three: Dragon Kings of the four seas, with crystal halls, daughters and tempers. Temples to them stood in village after village, since they held the rain. If they held it too long, people in the dry north sometimes carried the statue out into the sun to let the king feel the heat for himself. From China the dragon kings travelled on to Korea, Japan and Vietnam, while in Cambodia, Laos and Thailand the naga kept its own name and its hood.", "es": "Este viaje se puede seguir casi página por página. Los nagas son cobras, o personas con capucha de cobra, que viven en palacios bajo el agua y son dueños de joyas y de la lluvia. Para hindúes, budistas y jainistas siguen siendo seres sagrados. El dragón chino era más antiguo que cualquier contacto con la India, pero no tenía palacio, corona ni familia. Después de las traducciones tuvo las tres cosas: Reyes Dragón de los cuatro mares, con salones de cristal, hijas y mal genio. Había templos suyos aldea tras aldea, porque guardaban la lluvia. Si la guardaban demasiado, en el norte seco la gente a veces sacaba la estatua al sol para que el rey sintiera el calor. De China los reyes dragón siguieron a Corea, Japón y Vietnam, mientras que en Camboya, Laos y Tailandia el naga conservó su nombre y su capucha." },
+      "camera": { "lon": 104, "lat": 24, "zoom": 2.3 },
+      "control": { "feather": null, "naga": ["IND", "NPL", "LKA", "BTN", "MMR", "THA", "LAO", "KHM"], "rain": ["CHN", "TWN", "KOR", "PRK", "JPN", "VNM"] },
+      "moves": [
+        {
+          "side": "naga",
+          "path": [[85, 24.7], [74, 33], [76, 39], [94.7, 40.1], [108.9, 34.3]],
+          "label": { "en": "Monks and books, from the 1st century", "es": "Monjes y libros, desde el siglo I" }
+        },
+        {
+          "side": "naga",
+          "path": [[80.3, 13], [92, 10], [99, 9], [103.9, 13.4]],
+          "label": { "en": "Merchants and priests by sea", "es": "Mercaderes y sacerdotes por mar" }
+        }
+      ],
+      "places": [
+        {
+          "id": "mucalinda",
+          "name": { "en": "The naga who sheltered the Buddha", "es": "El naga que cobijó al Buda" },
+          "icon": "🐍",
+          "date": "-100",
+          "at": [84.991, 24.6945],
+          "cat": "sacred",
+          "type": "place",
+          "place": { "en": "Bodh Gaya, India", "es": "Bodh Gaya, India" },
+          "country": "IND",
+          "text": { "en": "Old Buddhist texts tell that, soon after his awakening, the Buddha sat through a week of storm while the naga king Mucalinda wound round him seven times and spread his hood above his head.", "es": "Antiguos textos budistas cuentan que, poco después de su despertar, el Buda pasó sentado una semana de tormenta mientras el rey naga Mucalinda lo rodeaba siete veces y extendía la capucha sobre su cabeza." },
+          "details": { "en": "Images of it are found from India to Cambodia and Thailand, where the Buddha often sits on the coils as on a cushion under a fan of seven heads. Pilgrims at Bodh Gaya, the place of the awakening, are shown a pond with a statue of the scene. For Buddhists it is a story of care: even a dangerous being of the waters can recognise a teacher. The tale also says something about history. Worship of snakes was older in India than Buddhism, and here the old lord of the pool bows to the newcomer without being killed.", "es": "Hay imágenes de esto desde la India hasta Camboya y Tailandia, donde el Buda suele sentarse sobre los anillos como en un cojín, bajo un abanico de siete cabezas. En Bodh Gaya, el lugar del despertar, a los peregrinos se les muestra un estanque con una estatua de la escena. Para los budistas es un relato de cuidado: hasta un ser peligroso de las aguas puede reconocer a un maestro. También dice algo de historia. El culto a las serpientes era en la India más antiguo que el budismo, y aquí el viejo señor del estanque saluda al recién llegado sin que nadie lo mate." },
+          "whs": 1056
+        },
+        {
+          "id": "sutra-of-the-dragon-king",
+          "name": { "en": "The Sutra of the Sea Dragon King", "es": "El Sutra del Rey Dragón del Mar" },
+          "icon": "📜",
+          "date": "285",
+          "at": [108.94, 34.27],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Chang'an (Xi'an), China", "es": "Chang'an (Xi'an), China" },
+          "country": "CHN",
+          "text": { "en": "In 285 the monk Dharmaraksha put into Chinese a sutra that the Buddha preaches in the palace of a naga king. The Sanskrit nagaraja became longwang, dragon king, a title that stuck.", "es": "En 285 el monje Dharmaraksha tradujo al chino un sutra que el Buda predica en el palacio de un rey naga. El sánscrito nagaraja se volvió longwang, rey dragón, un título que se quedó." },
+          "details": { "en": "Dharmaraksha came from Dunhuang, where the desert roads meet; his family were Yuezhi settlers, and he was said to know dozens of languages. He and his helpers translated more than 150 works. In another of them, the Lotus Sutra, the eight-year-old daughter of a dragon king reaches awakening faster than all the learned monks around her, a passage that women in East Asia have loved for centuries. Thanks to such books the dragon kings had names and addresses, and storytellers could go and visit: in the 1500s the Monkey King helps himself to a weapon in their palace.", "es": "Dharmaraksha era de Dunhuang, donde se cruzan los caminos del desierto; su familia era de colonos yuezhi, y se decía que sabía decenas de lenguas. Él y sus ayudantes tradujeron más de 150 obras. En otra de ellas, el Sutra del Loto, la hija de ocho años de un rey dragón alcanza el despertar antes que todos los monjes sabios que la rodean, un pasaje que las mujeres del este de Asia han querido durante siglos. Gracias a esos libros los reyes dragón tenían nombre y dirección, y los narradores podían visitarlos: en el siglo XVI, el Rey Mono se sirve un arma en su palacio." },
+          "sample": { "text": "龍王", "latin": "lóngwáng", "means": { "en": "'dragon king'", "es": "«rey dragón»" } },
+          "wiki": { "en": "Dharmarakṣa", "es": "" }
+        },
+        {
+          "id": "munmu-sea-tomb",
+          "name": { "en": "The king who became a dragon", "es": "El rey que se hizo dragón" },
+          "icon": "👑",
+          "date": "681",
+          "at": [129.4867, 35.7378],
+          "cat": "sacred",
+          "type": "site",
+          "place": { "en": "Bonggil, Gyeongju, South Korea", "es": "Bonggil, Gyeongju, Corea del Sur" },
+          "country": "KOR",
+          "text": { "en": "King Munmu of Silla united most of Korea and asked, says a book of about 1281, to become a dragon of the East Sea and guard it. Rocks just off this beach are honoured as his tomb.", "es": "El rey Munmu de Silla unió casi toda Corea y pidió, dice un libro de hacia 1281, volverse dragón del mar del Este para protegerla. Unas rocas frente a esta playa se veneran como su tumba." },
+          "details": { "en": "Between the rocks lies a flat slab in a small pool. Whether his ashes were ever under it is not known; a survey in 2001 is reported to have found no chamber. His son finished a temple near the shore, Gameunsa, and left a gap under the floor of the main hall so that his father could come in from the sea. The gap is still there among the foundation stones. People hold rites on the beach today, and shamans come to pray facing the rocks.", "es": "Entre las rocas hay una losa plana en una pequeña poza. No se sabe si sus cenizas estuvieron alguna vez debajo; se informó que un estudio de 2001 no halló ninguna cámara. Su hijo terminó un templo cerca de la costa, Gameunsa, y dejó un hueco bajo el piso del salón principal para que su padre pudiera entrar desde el mar. El hueco sigue ahí, entre las piedras de los cimientos. Hoy la gente hace ritos en la playa, y hay chamanas que van a rezar de cara a las rocas." },
+          "wiki": { "en": "Munmu of Silla", "es": "Munmu de Silla" }
+        },
+        {
+          "id": "angkor-naga-bridge",
+          "name": { "en": "The naga bridge of Angkor Thom", "es": "El puente de los nagas de Angkor Thom" },
+          "icon": "🌉",
+          "date": "1190",
+          "at": [103.8594, 13.4267],
+          "cat": "art",
+          "type": "structure",
+          "place": { "en": "Angkor Thom, Cambodia", "es": "Angkor Thom, Camboya" },
+          "country": "KHM",
+          "text": { "en": "Rows of stone gods and demons hold a many-headed naga along each side of the road into the city. To the Khmer, whose first queen was a naga's daughter, it was like walking on a rainbow to heaven.", "es": "Filas de dioses y demonios de piedra sostienen un naga de muchas cabezas a cada lado del camino a la ciudad. Para los jemeres, cuya primera reina era hija de un naga, era como ir al cielo por un arcoíris." },
+          "wiki": { "en": "Angkor Thom", "es": "Angkor Thom" },
+          "whs": 668
+        }
+      ]
+    },
+    {
+      "date": "1030",
+      "title": { "en": "Worms that sleep on gold", "es": "Gusanos que duermen sobre oro" },
+      "text": { "en": "In the north the dragon got the habits we know best. It lies in a mound on treasure that does it no good, wakes when a cup is stolen, and flies out at night to burn the farms.", "es": "En el norte el dragón tomó las costumbres que mejor conocemos. Duerme en un túmulo sobre un tesoro que no le sirve de nada, despierta cuando le roban una copa y sale de noche a quemar las granjas." },
+      "details": { "en": "The old northern word is worm, ormr in Norse, wyrm in English, and the beast was often just that, a huge crawling snake. Two stories shaped all the rest. In the Norse one, Fafnir was a man who killed his father for gold and turned into a serpent to guard it; the young Sigurd dug a pit in his path and stabbed him from below. In the English one, Beowulf, now old, goes out against a dragon that has burned his hall. Gold was for giving away, these poets thought: a lord who shared rings had friends, and one who sat on them was already half a dragon. Such tales were carved on bridges, church doors and gravestones, by people who had been baptised and saw no harm in it. Eight centuries later an Oxford professor of Old English would borrow the lot.", "es": "La vieja palabra del norte es gusano, ormr en nórdico, wyrm en inglés, y a menudo la bestia era eso: una enorme serpiente que se arrastra. Dos relatos dieron forma a todos los demás. En el nórdico, Fafnir era un hombre que mató a su padre por oro y se volvió serpiente para cuidarlo; el joven Sigurd cavó un hoyo en su camino y lo hirió desde abajo. En el inglés, Beowulf, ya viejo, sale contra un dragón que le quemó la casa. El oro era para regalarlo, pensaban estos poetas: el señor que repartía anillos tenía amigos, y el que se sentaba encima ya era medio dragón. Tales historias se tallaron en puentes, puertas de iglesia y lápidas, por gente bautizada que no veía en ello nada malo. Ocho siglos después, un profesor de inglés antiguo de Oxford se lo llevaría todo prestado." },
+      "camera": { "lon": 9, "lat": 57, "zoom": 4.2 },
+      "control": { "naga": null, "rain": null },
+      "places": [
+        {
+          "id": "ramsund-carving",
+          "name": { "en": "Sigurd on the rock at Ramsund", "es": "Sigurd en la roca de Ramsund" },
+          "icon": "🪨",
+          "date": "1030",
+          "at": [16.6256, 59.4445],
+          "cat": "art",
+          "type": "work",
+          "place": { "en": "Ramsund, near Eskilstuna, Sweden", "es": "Ramsund, cerca de Eskilstuna, Suecia" },
+          "country": "SWE",
+          "text": { "en": "The runes run along the dragon's own body, and from below Sigurd drives in his sword. It is a comic strip in stone: he roasts the heart, burns his thumb, licks it and understands the birds.", "es": "Las runas corren por el propio cuerpo del dragón, y desde abajo Sigurd le clava la espada. Es una historieta en piedra: asa el corazón, se quema el pulgar, lo chupa y entiende a los pájaros." },
+          "details": { "en": "The birds warn him that the smith Regin, who sent him, means to kill him, and the picture shows Regin already without his head. Beside it stands the horse Grani, loaded with gold. The runes say nothing about any of this. They say that a woman named Sigrid built a bridge for the soul of Holmger, a Christian good deed, since it helped travellers on their way to church. The stones of a crossing can still be seen beside the rock. The written versions of the story, in Iceland, are some two centuries younger.", "es": "Los pájaros le avisan que el herrero Regin, que lo envió, piensa matarlo, y la imagen muestra a Regin ya sin cabeza. Al lado está el caballo Grani, cargado de oro. Las runas no dicen nada de esto. Dicen que una mujer llamada Sigrid hizo un puente por el alma de Holmger, una buena obra cristiana, pues ayudaba a los viajeros a llegar a la iglesia. Junto a la roca aún se ven piedras del paso. Las versiones escritas del relato, en Islandia, son unos dos siglos más jóvenes." },
+          "wiki": { "en": "Sigurd stones", "es": "Piedras de Sigurd" }
+        },
+        {
+          "id": "beowulf-dragon",
+          "name": { "en": "Beowulf's dragon", "es": "El dragón de Beowulf" },
+          "icon": "🔥",
+          "date": "1000",
+          "at": [-0.127, 51.53],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "British Library, London, United Kingdom", "es": "Biblioteca Británica, Londres, Reino Unido" },
+          "country": "GBR",
+          "text": { "en": "It has slept on a dead people's gold for three hundred years when a runaway slave takes one cup. Fire, flight, a hoard and a poisoned bite: almost every later dragon in English is here already.", "es": "Lleva trescientos años dormido sobre el oro de un pueblo muerto cuando un esclavo fugitivo toma una copa. Fuego, vuelo, tesoro y mordida venenosa: casi todo dragón inglés posterior está ya aquí." },
+          "quote": {
+            "text": "Ða se gæst ongan gledum spiwan, beorht hofu bærnan",
+            "lang": "ang",
+            "means": { "en": "Then the visitor began to spew out fire, to burn the bright houses", "es": "Entonces el visitante empezó a vomitar fuego, a quemar las casas luminosas" },
+            "from": { "en": "Beowulf, lines 2312-2313, manuscript of about 1000", "es": "Beowulf, versos 2312-2313, manuscrito de hacia el año 1000" },
+            "free": true
+          },
+          "wiki": { "en": "Beowulf", "es": "Beowulf" }
+        },
+        {
+          "id": "oseberg-serpent-prow",
+          "name": { "en": "Heads that frighten the land", "es": "Cabezas que asustan a la tierra" },
+          "icon": "⛵",
+          "date": "820",
+          "at": [10.437, 59.3078],
+          "cat": "art",
+          "type": "ship",
+          "place": { "en": "Oseberg, Norway (ship in Oslo)", "es": "Oseberg, Noruega (el barco está en Oslo)" },
+          "country": "NOR",
+          "text": { "en": "The prow of this ship, buried with two women in 834, curls up into a snake's head. Icelanders wrote of an old law: near home, take off gaping heads, so as not to scare the spirits of the land.", "es": "La proa de este barco, enterrado con dos mujeres en 834, se enrosca hasta acabar en cabeza de serpiente. Una vieja ley islandesa mandaba quitar esas cabezas cerca de casa, para no asustar a los espíritus del lugar." },
+          "wiki": { "en": "Oseberg ship", "es": "Barco de Oseberg" }
+        }
+      ]
+    },
+    {
+      "date": "1265",
+      "title": { "en": "Saint George gets his dragon", "es": "San Jorge recibe su dragón" },
+      "text": { "en": "For some 700 years Saint George was a martyr with no dragon at all. The beast and the princess joined him in the 11th century, and a bestseller of the 1260s made the three inseparable.", "es": "Durante unos 700 años, San Jorge fue un mártir sin ningún dragón. La bestia y la princesa se le unieron en el siglo XI, y un libro de gran éxito de la década de 1260 los hizo inseparables." },
+      "details": { "en": "For Christians George is a holy martyr, a soldier who would not deny his faith and was killed about 303. That is what his feast remembers, and churches do not ask anyone to believe in the dragon. It came later. The Bible's last book already calls the devil a dragon thrown down from heaven, so painters showed soldier saints spearing a snake as a picture of good beating evil; another soldier, Saint Theodore, had one long before George. Then the picture turned into a story, with a lake, a king and a girl chosen by lot. It looks like Perseus and Andromeda, and many have said it was made from it, but no text shows the step in between. George is now patron of Georgia, England, Ethiopia, Catalonia and many towns. On 23 April people in Barcelona give each other roses and books, and Muslims in Palestine honour him as al-Khidr, the green one.", "es": "Para los cristianos, Jorge es un santo mártir, un soldado que no quiso negar su fe y fue muerto hacia 303. Eso recuerda su fiesta, y las iglesias no piden a nadie que crea en el dragón. Eso vino después. El último libro de la Biblia ya llama al diablo dragón arrojado del cielo, y los pintores mostraban a santos soldados clavando la lanza en una serpiente como imagen del bien que vence al mal; otro soldado, San Teodoro, tuvo la suya mucho antes que Jorge. Luego la imagen se volvió relato, con un lago, un rey y una joven elegida por sorteo. Se parece a Perseo y Andrómeda, y muchos dicen que salió de ahí, pero ningún texto muestra el paso intermedio. Hoy Jorge es patrono de Georgia, Inglaterra, Etiopía, Cataluña y muchas ciudades. El 23 de abril, en Barcelona se regalan rosas y libros, y en Palestina hay musulmanes que lo honran como al-Khidr, el verde." },
+      "camera": { "lon": 26, "lat": 39.5, "zoom": 3.1 },
+      "places": [
+        {
+          "id": "lydda-saint-george",
+          "name": { "en": "George without a dragon", "es": "Jorge sin dragón" },
+          "icon": "🕯️",
+          "date": "530",
+          "at": [34.8994, 31.9528],
+          "cat": "sacred",
+          "type": "place",
+          "place": { "en": "Lod (Lydda), Israel", "es": "Lod (Lida), Israel" },
+          "country": "ISR",
+          "text": { "en": "About 530 a pilgrim named Theodosius wrote that Saint George was martyred here and that many miracles happened at his tomb. He says nothing of any dragon, and nor does any other early text.", "es": "Hacia 530, un peregrino llamado Teodosio escribió que aquí martirizaron a San Jorge y que en su tumba ocurrían muchos milagros. No habla de ningún dragón, ni tampoco lo hace otro texto antiguo." },
+          "details": { "en": "The oldest lives of George are full of other wonders: he is killed three times, and three times he rises. Church leaders in Rome found them so far-fetched that a list of about 500 puts his story among books of doubtful origin, though it honours the martyrs themselves. What can be said of the man is little: probably a soldier, probably killed in or near Lydda. His tomb is under the Greek Orthodox church of Lod, which shares a wall with a mosque named after al-Khidr.", "es": "Las vidas más antiguas de Jorge están llenas de otras maravillas: lo matan tres veces y tres veces resucita. A los jefes de la Iglesia en Roma les parecieron tan exageradas que una lista de hacia 500 pone su historia entre los libros de origen dudoso, aunque honra a los mártires mismos. Del hombre se puede decir poco: quizá un soldado, quizá muerto en Lida o cerca. Su tumba está bajo la iglesia ortodoxa griega de Lod, que comparte un muro con una mezquita llamada como al-Khidr." },
+          "wiki": { "en": "Saint George", "es": "San Jorge" }
+        },
+        {
+          "id": "georgian-dragon-texts",
+          "name": { "en": "The first written dragon of George", "es": "El primer dragón escrito de Jorge" },
+          "icon": "📜",
+          "date": "1050",
+          "at": [43.6, 42.35],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Georgia, in the Caucasus", "es": "Georgia, en el Cáucaso" },
+          "country": "GEO",
+          "text": { "en": "The oldest known text in which George saves a princess from a dragon is in Georgian, from the 11th century. The oldest known paintings of the scene are on church walls in Georgia too.", "es": "El texto más antiguo conocido en que Jorge salva a una princesa de un dragón está en georgiano y es del siglo XI. Las pinturas más antiguas conocidas de la escena están también en iglesias de Georgia." },
+          "details": { "en": "In it the city is called Lasia and its king sees his people eaten one by one. George does not fight: he makes the sign of the cross, the dragon falls at his feet, and the girl leads it into town on her belt. Whether the tale was born in Georgia, or came from Greek neighbours whose copies are lost, is not settled. Crusaders heard it in the East in the next century and took it home, along with the saint as their protector.", "es": "Allí la ciudad se llama Lasia y su rey ve cómo devoran a su gente uno por uno. Jorge no pelea: hace la señal de la cruz, el dragón cae a sus pies y la joven lo lleva al pueblo atado con su cinturón. No está decidido si el relato nació en Georgia o vino de vecinos griegos cuyas copias se perdieron. Los cruzados lo oyeron en Oriente en el siglo siguiente y se lo llevaron a casa, junto con el santo como protector." },
+          "wiki": { "en": "Saint George and the Dragon", "es": "" }
+        },
+        {
+          "id": "golden-legend",
+          "name": { "en": "The Golden Legend", "es": "La leyenda dorada" },
+          "icon": "📖",
+          "date": "1265",
+          "at": [8.934, 44.4072],
+          "cat": "text",
+          "type": "work",
+          "by": { "en": "Jacobus de Voragine", "es": "Jacobo de la Vorágine" },
+          "place": { "en": "Genoa, Italy", "es": "Génova, Italia" },
+          "country": "ITA",
+          "text": { "en": "Jacobus de Voragine, a Dominican friar, set the fight at 'Silene, in Libya': two sheep a day for the dragon, then the children, then the king's daughter, until a knight rides by.", "es": "Jacobo de la Vorágine, un fraile dominico, puso la pelea en «Silene, en Libia»: dos ovejas al día para el dragón, después los niños, después la hija del rey, hasta que pasa un caballero." },
+          "details": { "en": "After the Bible it was among the most copied books of the Middle Ages, and about a thousand manuscripts survive. Jacobus, who ended his life as archbishop of Genoa, had his doubts. He notes that George's story had been put among the uncertain writings, because no sure account of his death existed, and he gives another version of the fight. Readers skipped that page. No town called Silene has been found in Libya. When William Caxton printed the book in English in 1483 the dragon went with it, and it never left England again.", "es": "Después de la Biblia fue uno de los libros más copiados de la Edad Media, y quedan unos mil manuscritos. Jacobo, que acabó sus días como arzobispo de Génova, tenía dudas. Anota que la historia de Jorge se había puesto entre los escritos inciertos, porque no había un relato seguro de su muerte, y da otra versión de la pelea. Los lectores se saltaron esa página. En Libia no se ha encontrado ninguna ciudad llamada Silene. Cuando William Caxton imprimió el libro en inglés en 1483, el dragón fue con él y nunca más salió de Inglaterra." },
+          "wiki": { "en": "Golden Legend", "es": "Leyenda áurea" }
+        },
+        {
+          "id": "tarasque",
+          "name": { "en": "The Tarasque and Saint Martha", "es": "La Tarasca y Santa Marta" },
+          "icon": "🐢",
+          "date": "1474",
+          "at": [4.6594, 43.8062],
+          "cat": "dragon",
+          "type": "event",
+          "place": { "en": "Tarascon, France", "es": "Tarascón, Francia" },
+          "country": "FRA",
+          "text": { "en": "In Provence it is a woman who tames the dragon: Saint Martha calms the Tarasque with holy water and leads it on her belt. The town has paraded a wooden one since 1474, by tradition.", "es": "En Provenza es una mujer quien doma al dragón: Santa Marta calma a la Tarasca con agua bendita y la lleva atada con su cinturón. La ciudad saca en procesión una de madera desde 1474, según la tradición." },
+          "details": { "en": "The beast has six legs, a turtle's shell and a man's face, and at the end of the old story the people kill it although it is already tame, and are ashamed. UNESCO has listed it with other processional giants and dragons of France and Belgium, among them the Doudou of Mons, whose tail hairs bring luck to anyone who can pull one out. The name travelled: Spanish towns had a tarasca at the head of the Corpus Christi procession, and in Spanish the word came to mean a bad-tempered woman.", "es": "La bestia tiene seis patas, caparazón de tortuga y cara de hombre, y al final del viejo relato la gente la mata aunque ya es mansa, y se avergüenza. La UNESCO la inscribió con otros gigantes y dragones de procesión de Francia y Bélgica, entre ellos el Doudou de Mons, cuyos pelos de la cola dan suerte a quien logre arrancar uno. El nombre viajó: en España las ciudades llevaban una tarasca al frente de la procesión del Corpus, y en español la palabra pasó a significar mujer de mal genio." },
+          "wiki": { "en": "Tarasque", "es": "Tarasca (criatura mitológica)" }
+        }
+      ]
+    },
+    {
+      "date": "1335",
+      "title": { "en": "Bones in the town hall", "es": "Huesos en el ayuntamiento" },
+      "text": { "en": "What does a town do with a skull as long as a child? In Klagenfurt it was the dragon's, of course, and it hung in the town hall. The dragon on the main square still has its forehead.", "es": "¿Qué hace una ciudad con un cráneo tan largo como un niño? En Klagenfurt era del dragón, claro, y colgó en el ayuntamiento. El dragón de la plaza principal tiene todavía su frente." },
+      "details": { "en": "Before anyone knew of the Ice Age, a bone too big for any living animal had to belong to a giant, a saint or a dragon. The question of which came first is a real one. It is tempting to say that bones gave birth to dragons, but in Klagenfurt and Kraków the tales seem to be older than the finds, or at least nobody can show the reverse. More likely a bone proved what people already knew, and then gave the monster its face. A recipe made the same journey. In Kraków a hide stuffed with sulphur kills the dragon, in Brno one filled with quicklime, just as Daniel used pitch and Alexander the Great oxen full of poison. Clerks who could read Latin knew those older stories, and probably cooked from them.", "es": "Antes de que nadie supiera de la Edad de Hielo, un hueso demasiado grande para cualquier animal vivo tenía que ser de un gigante, de un santo o de un dragón. Qué fue primero es una pregunta seria. Es tentador decir que los huesos dieron a luz a los dragones, pero en Klagenfurt y en Cracovia los relatos parecen más antiguos que los hallazgos, o al menos nadie puede mostrar lo contrario. Lo más probable es que un hueso probara lo que la gente ya sabía y después le diera cara al monstruo. Una receta hizo el mismo viaje. En Cracovia mata al dragón una piel rellena de azufre; en Brno, una llena de cal viva, igual que Daniel usó brea y Alejandro Magno, bueyes llenos de veneno. Los clérigos que leían latín conocían esos relatos más viejos, y es probable que cocinaran con ellos." },
+      "camera": { "lon": 17, "lat": 48.4, "zoom": 8 },
+      "places": [
+        {
+          "id": "klagenfurt-lindwurm",
+          "name": { "en": "The Lindwurm of Klagenfurt", "es": "El Lindwurm de Klagenfurt" },
+          "icon": "🦏",
+          "date": "1335",
+          "at": [14.3076, 46.6243],
+          "cat": "find",
+          "type": "fossil",
+          "place": { "en": "Klagenfurt, Austria", "es": "Klagenfurt, Austria" },
+          "country": "AUT",
+          "text": { "en": "The skull came out of a gravel pit near the town, by tradition in 1335. About 1590 Ulrich Vogelsang gave its shape to the stone dragon of the fountain. It is a woolly rhinoceros.", "es": "El cráneo salió de una gravera cerca de la ciudad, según la tradición en 1335. Hacia 1590, Ulrich Vogelsang dio su forma al dragón de piedra de la fuente. Es de un rinoceronte lanudo." },
+          "details": { "en": "The legend says that a dragon in the marsh ate travellers until young men baited a hook with a bull and caught it like a fish. The botanist and fossil expert Franz Unger recognised the rhinoceros around 1840, and the disappointed councillors gave the skull away; it is now in the provincial museum. The fountain has been called the oldest attempt anywhere to rebuild an extinct animal from its bones. As a rhinoceros it is a failure. As a record of careful looking, by a sculptor who had only a head and a story, it is rather good.", "es": "La leyenda dice que un dragón del pantano se comía a los viajeros, hasta que unos jóvenes pusieron un toro en un gancho y lo pescaron como a un pez. El botánico y experto en fósiles Franz Unger reconoció al rinoceronte hacia 1840, y los concejales, decepcionados, regalaron el cráneo; hoy está en el museo regional. Se ha dicho que la fuente es el intento más antiguo de reconstruir un animal extinto a partir de sus huesos. Como rinoceronte es un fracaso. Como muestra de observación atenta, de un escultor que solo tenía una cabeza y un relato, es bastante buena." },
+          "wiki": { "en": "Lindwurmbrunnen", "es": "Lindwurmbrunnen" }
+        },
+        {
+          "id": "wawel-dragon-bones",
+          "name": { "en": "The bones of Wawel", "es": "Los huesos de Wawel" },
+          "icon": "🦴",
+          "date": "1200",
+          "at": [19.9354, 50.0547],
+          "cat": "dragon",
+          "type": "site",
+          "place": { "en": "Wawel Hill, Kraków, Poland", "es": "Colina de Wawel, Cracovia, Polonia" },
+          "country": "POL",
+          "text": { "en": "Bones of a whale, a mammoth and a rhinoceros hang on chains by the door of Kraków's cathedral. Legend calls them the dragon's, and says that the world will end when they fall.", "es": "Huesos de una ballena, un mamut y un rinoceronte cuelgan de cadenas junto a la puerta de la catedral de Cracovia. La leyenda dice que son del dragón y que el mundo acabará cuando caigan." },
+          "details": { "en": "Bishop Wincenty Kadłubek was the first to write the tale, about 1200. In his version two princes kill the beast with hides full of burning sulphur; then one brother murders the other and blames the dragon. The poor shoemaker of today's tellings, whose stuffed sheep makes the dragon drink from the Vistula until it bursts, takes over in books of the 1500s. The animals are only broadly agreed on, since the bones hang too high for a close look. At the foot of the hill a metal dragon by Bronisław Chromy has puffed real fire since the 1970s.", "es": "El obispo Wincenty Kadłubek fue el primero en escribir el relato, hacia 1200. En su versión, dos príncipes matan a la bestia con pieles llenas de azufre ardiente; luego un hermano asesina al otro y culpa al dragón. El zapatero pobre que se cuenta hoy, cuya oveja rellena hace que el dragón beba del Vístula hasta reventar, toma su lugar en libros del siglo XVI. Sobre los animales solo hay un acuerdo general, porque los huesos cuelgan demasiado alto. Al pie de la colina, un dragón de metal de Bronisław Chromy echa fuego de verdad desde los años setenta." },
+          "wiki": { "en": "Wawel Dragon", "es": "Dragón de Wawel" },
+          "whs": 29
+        },
+        {
+          "id": "brno-dragon",
+          "name": { "en": "The dragon of Brno", "es": "El dragón de Brno" },
+          "icon": "🐊",
+          "date": "1608",
+          "at": [16.6087, 49.1932],
+          "cat": "hoax",
+          "type": "animal",
+          "place": { "en": "Old Town Hall, Brno, Czechia", "es": "Antiguo ayuntamiento, Brno, Chequia" },
+          "country": "CZE",
+          "text": { "en": "The terror of the river, they say, swallowed a hide full of quicklime, drank and burst. The body has hung in the town hall's passage since the 1600s, and any visitor can see that it is a crocodile.", "es": "El terror del río, cuentan, tragó una piel llena de cal viva, bebió y reventó. El cuerpo cuelga en el pasaje del ayuntamiento desde el siglo XVII, y cualquier visitante ve que es un cocodrilo." }
+        }
+      ]
+    },
+    {
+      "date": "1392",
+      "title": { "en": "Five claws for the emperor", "es": "Cinco garras para el emperador" },
+      "text": { "en": "In China the rain-bringer became the emperor's own badge. How many claws your dragon had said who you were, and the wrong number on your sleeve could cost you dearly.", "es": "En China, el que traía la lluvia se volvió insignia del emperador. El número de garras de tu dragón decía quién eras, y una de más en la manga podía salir muy cara." },
+      "details": { "en": "Emperors had claimed dragons since the Han: on the day the founder of that dynasty was conceived, it was written, a dragon was seen lying over his mother. Under the Mongol Yuan dynasty the state began to count toes: the great dragon with five claws belonged to the court. Ming and Qing rules went on refining it, and a four-clawed cousin, the mang, was given to nobles and to foreign kings. That is one reason why royal dragons in Korea often have four or five claws and older Japanese ones three. The people kept their own dragons all the same. They danced with them at New Year, raced them as boats in early summer and prayed to them in dry years, whatever the palace wore. In Vietnam the dragon became the sign of an independent kingdom, standing up to the one in the north.", "es": "Los emperadores reclamaban dragones desde los Han: el día en que fue concebido el fundador, se escribió, vieron a uno echado sobre su madre. Con la dinastía mongola Yuan, el Estado empezó a contar dedos: el gran dragón de cinco garras era de la corte. Las reglas Ming y Qing lo fueron afinando, y un primo de cuatro garras, el mang, se daba a nobles y a reyes extranjeros. Es una de las razones por las que los dragones reales de Corea suelen tener cuatro o cinco garras, y los japoneses antiguos, tres. La gente conservó de todos modos los suyos. Bailaba con ellos en Año Nuevo, los hacía competir como botes a principios del verano y les rezaba en años secos, vistiera lo que vistiera el palacio. En Vietnam el dragón fue el signo de un reino independiente, plantado frente al del norte." },
+      "camera": { "lon": 112, "lat": 31, "zoom": 3.1 },
+      "control": { "rain": ["CHN", "TWN", "KOR", "PRK", "JPN", "VNM"] },
+      "places": [
+        {
+          "id": "thang-long",
+          "name": { "en": "The city of the rising dragon", "es": "La ciudad del dragón que asciende" },
+          "icon": "🏯",
+          "date": "1010",
+          "at": [105.84, 21.0353],
+          "cat": "dragon",
+          "type": "place",
+          "place": { "en": "Thăng Long (Hanoi), Vietnam", "es": "Thăng Long (Hanói), Vietnam" },
+          "country": "VNM",
+          "text": { "en": "When King Lý Thái Tổ moved his capital here in 1010, the chronicle says, a golden dragon rose beside his boat. He called the city Thăng Long, 'rising dragon'. Today it is Hanoi.", "es": "Cuando el rey Lý Thái Tổ trajo aquí su capital en 1010, dice la crónica, un dragón dorado se alzó junto a su barco. Llamó a la ciudad Thăng Long, «dragón que asciende». Hoy es Hanói." },
+          "wiki": { "en": "Imperial Citadel of Thăng Long", "es": "Ciudad imperial de Thang Long" },
+          "whs": 1328
+        },
+        {
+          "id": "chen-rong-nine-dragons",
+          "name": { "en": "Nine Dragons in ink", "es": "Nueve dragones en tinta" },
+          "icon": "🖌️",
+          "date": "1244",
+          "at": [119.52, 25.96],
+          "cat": "art",
+          "type": "work",
+          "by": { "en": "Chen Rong", "es": "Chen Rong" },
+          "place": { "en": "Changle, Fujian, China (now in Boston)", "es": "Changle, Fujian, China (hoy en Boston)" },
+          "country": "CHN",
+          "text": { "en": "Chen Rong painted nine dragons rolling through cloud, rock and flood on almost ten metres of paper. It was said that he drank, shouted, soaked his cap in ink and smeared it on.", "es": "Chen Rong pintó nueve dragones que ruedan entre nubes, rocas y aguas en casi diez metros de papel. Se decía que bebía, gritaba, mojaba su gorro en tinta y lo restregaba en el papel." },
+          "details": { "en": "He was an official of the Southern Song as well as a poet, and wrote on the scroll himself that he had painted it in 1244. No two dragons do the same thing: one grips a rock, one plays with a pearl, two fight, one is an old beast at rest. They have the horns, whiskers and scales of every later dragon, but they look like weather that has grown a face. Daoist writers likened the way of the world to a dragon that shows its head and hides its tail. The scroll belonged to a Qing emperor, who added his seals, and has been in the Museum of Fine Arts, Boston, since 1917.", "es": "Era funcionario de los Song del Sur y también poeta, y él mismo escribió en el rollo que lo había pintado en 1244. No hay dos dragones que hagan lo mismo: uno se agarra a una roca, otro juega con una perla, dos pelean, otro es una bestia vieja que descansa. Tienen los cuernos, bigotes y escamas de todos los dragones posteriores, pero parecen tiempo atmosférico al que le salió cara. Autores daoístas compararon el camino del mundo con un dragón que muestra la cabeza y esconde la cola. El rollo fue de un emperador Qing, que le puso sus sellos, y está en el Museo de Bellas Artes de Boston desde 1917." },
+          "wiki": { "en": "Chen Rong", "es": "" }
+        },
+        {
+          "id": "datong-nine-dragon-wall",
+          "name": { "en": "The Nine-Dragon Wall of Datong", "es": "El Muro de los Nueve Dragones de Datong" },
+          "icon": "🧱",
+          "date": "1392",
+          "at": [113.3003, 40.0912],
+          "cat": "art",
+          "type": "structure",
+          "place": { "en": "Datong, Shanxi, China", "es": "Datong, Shanxi, China" },
+          "country": "CHN",
+          "text": { "en": "A wall of glazed tiles 45 metres long and 8 high screened the gate of a Ming prince's palace. The palace burned down in the 1640s. The nine dragons are still there, ripples and all.", "es": "Un muro de azulejos vidriados de 45 metros de largo y 8 de alto tapaba la entrada del palacio de un príncipe Ming. El palacio ardió en la década de 1640. Los nueve dragones siguen ahí." },
+          "wiki": { "en": "Nine-Dragon Wall", "es": "" }
+        },
+        {
+          "id": "dragon-robe",
+          "name": { "en": "The dragon robe", "es": "La túnica del dragón" },
+          "icon": "👘",
+          "date": "1759",
+          "at": [116.3972, 39.9163],
+          "cat": "art",
+          "type": "work",
+          "place": { "en": "Forbidden City, Beijing, China", "es": "Ciudad Prohibida, Pekín, China" },
+          "country": "CHN",
+          "text": { "en": "Nine dragons on the emperor's yellow robe, but you can count only eight: the ninth is hidden under the front flap. That way five show from the front and five from behind, the luckiest number.", "es": "La túnica amarilla del emperador lleva nueve dragones, pero solo se cuentan ocho: el noveno va escondido bajo la solapa. Así se ven cinco por delante y cinco por detrás, el número de la suerte." },
+          "wiki": { "en": "Dragon robe", "es": "Túnica de dragón" },
+          "whs": 439
+        }
+      ]
+    },
+    {
+      "date": "1510",
+      "title": { "en": "Here be dragons, once", "es": "Aquí hay dragones, una vez" },
+      "text": { "en": "Everyone knows that old maps said 'Here be dragons'. In fact the words have been found on one little copper globe of about 1510, and on an ostrich egg that may be its twin.", "es": "Todo el mundo sabe que los mapas antiguos decían «Aquí hay dragones». En realidad, las palabras aparecen en un pequeño globo de cobre de hacia 1510 y en un huevo de avestruz que quizá sea su gemelo." },
+      "details": { "en": "Mapmakers did fill empty corners, though not like that. An English world map of about 1050 has a fine lion in the far north-east of Asia and beside it 'here lions abound'. Others put elephants, cannibals, dog-headed men, or an honest 'unknown land'. Dragons were drawn too, often in India or Africa, where Pliny had said that they lived, and most buyers took them as natural history, like the elephants. The globe's Latin words, HC SVNT DRACONES, stand on the coast of south-east Asia just below the equator, and nobody knows what the engraver had in mind. Some have thought of Marco Polo's Dagroian, a kingdom of cannibals; others, of Komodo's giant lizards, though nothing shows that Europe had heard of them. So the famous warning is mostly a modern invention about the Middle Ages. We like to think that our ancestors were more frightened than they were.", "es": "Los cartógrafos sí llenaban los rincones vacíos, aunque no así. Un mapamundi inglés de hacia 1050 tiene un buen león en el extremo noreste de Asia y al lado «aquí abundan los leones». Otros ponían elefantes, caníbales, hombres con cabeza de perro o un honesto «tierra desconocida». También se dibujaban dragones, a menudo en la India o en África, donde Plinio había dicho que vivían, y casi todos los tomaban por historia natural, como a los elefantes. Las palabras latinas del globo, HC SVNT DRACONES, están en la costa del sudeste de Asia, justo bajo el ecuador, y nadie sabe en qué pensaba el grabador. Unos han pensado en Dagroian, un reino de caníbales de Marco Polo; otros, en los lagartos gigantes de Komodo, aunque nada muestra que Europa supiera de ellos. Así que el famoso aviso es sobre todo un invento moderno sobre la Edad Media. Nos gusta creer que nuestros antepasados tenían más miedo del que tenían." },
+      "camera": { "lon": -37, "lat": 47, "zoom": 2 },
+      "control": { "rain": null },
+      "places": [
+        {
+          "id": "hunt-lenox-globe",
+          "name": { "en": "The Hunt-Lenox Globe", "es": "El globo Hunt-Lenox" },
+          "icon": "🌐",
+          "date": "1510",
+          "at": [-73.9822, 40.7532],
+          "cat": "land",
+          "type": "work",
+          "place": { "en": "New York Public Library, United States", "es": "Biblioteca Pública de Nueva York, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "It is hollow, made of copper and no bigger than a grapefruit, and among the oldest globes that show America. Three tiny words on the coast of Asia made it famous.", "es": "Es hueco, de cobre y no más grande que una toronja, y es de los globos más antiguos que muestran América. Tres palabras diminutas en la costa de Asia lo hicieron famoso." },
+          "details": { "en": "The architect Richard Morris Hunt picked it up cheaply in Paris in 1855, and his children are said to have played with it. The collector James Lenox saw what it was and put it in his library, which later became part of the public one in New York. Who made it is unknown; France is the usual guess. In 2012 a very similar globe, engraved on two halves of ostrich egg, turned up at a map fair in London. Its owner, Stefaan Missinne, dates it to 1504, calls it the model for the copper one and links it with Leonardo da Vinci. Specialists take the likeness seriously and the name of Leonardo much less so.", "es": "El arquitecto Richard Morris Hunt lo compró barato en París en 1855, y se dice que sus hijos jugaron con él. El coleccionista James Lenox vio lo que era y lo puso en su biblioteca, que después pasó a ser parte de la pública de Nueva York. No se sabe quién lo hizo; se suele pensar en Francia. En 2012 apareció en una feria de mapas de Londres un globo muy parecido, grabado en dos mitades de huevo de avestruz. Su dueño, Stefaan Missinne, lo fecha en 1504, dice que es el modelo del de cobre y lo une a Leonardo da Vinci. Los especialistas toman en serio el parecido, y mucho menos el nombre de Leonardo." },
+          "wiki": { "en": "Hunt–Lenox Globe", "es": "Globo de Hunt-Lenox" }
+        },
+        {
+          "id": "psalter-map",
+          "name": { "en": "Dragons under the world", "es": "Dragones bajo el mundo" },
+          "icon": "🗺️",
+          "date": "1265",
+          "at": [-0.127, 51.53],
+          "cat": "land",
+          "type": "work",
+          "place": { "en": "London, England (British Library)", "es": "Londres, Inglaterra (Biblioteca Británica)" },
+          "country": "GBR",
+          "text": { "en": "In a prayer book small enough for one hand, the whole world is a disc nine centimetres across. Christ and two angels stand above it; below it crouch two dragons.", "es": "En un libro de salmos que cabe en una mano, el mundo entero es un disco de nueve centímetros. Arriba están Cristo y dos ángeles; abajo se agachan dos dragones." },
+          "wiki": { "en": "Psalter world map", "es": "Mapamundi del Salterio de la abadía de Westminster" }
+        },
+        {
+          "id": "hic-dracones-1928",
+          "name": { "en": "Who first said 'Here be dragons'?", "es": "¿Quién dijo primero «Aquí hay dragones»?" },
+          "icon": "🎭",
+          "date": "1928",
+          "at": [-0.118, 51.5226],
+          "cat": "hoax",
+          "type": "work",
+          "place": { "en": "Great James Street, London, England", "es": "Great James Street, Londres, Inglaterra" },
+          "country": "GBR",
+          "text": { "en": "The map historian Erin Blake looked for the phrase and found it early in a detective story: in 1928 Dorothy L. Sayers has an old map with 'hic dracones'. By then readers took it for granted.", "es": "La historiadora de mapas Erin Blake buscó la frase y la halló temprano en un cuento policial: en 1928, Dorothy L. Sayers habla de un mapa viejo con «hic dracones». Ya entonces parecía cosa sabida." },
+          "wiki": { "en": "Here be dragons", "es": "Hic sunt dracones" }
+        }
+      ]
+    },
+    {
+      "date": "1640",
+      "title": { "en": "The professor's dragon", "es": "El dragón del profesor" },
+      "text": { "en": "The first modern books on animals had a chapter on dragons. Their authors were no fools: they compared reports, dissected snakes and exposed fakes, but a dragon in a jar is hard to argue with.", "es": "Los primeros libros modernos sobre animales tenían un capítulo de dragones. Sus autores no eran tontos: comparaban informes, abrían serpientes y denunciaban fraudes, pero es difícil discutir con un dragón en un frasco." },
+      "details": { "en": "Travellers were bringing home armadillos, opossums and birds of paradise that arrived without feet. Who could say that a two-legged winged snake was less likely? So naturalists wrote down everything, and marked what they doubted. The evidence was partly made to order. Dried rays, cut and bent, made fine little dragons; sailors and chemists sold them for good money, and collectors still call them Jenny Hanivers. Snakes were given the legs of birds or toads. In the Alps respectable people swore to dragons at the mouths of caves, and in 1723 the Zurich professor Johann Jakob Scheuchzer printed a list of them canton by canton, although he believed only some. The dragon did not vanish from science because one clever man laughed at it. It faded over two centuries, as each stuffed body was looked at once more, and no fresh one came.", "es": "Los viajeros traían a casa armadillos, zarigüeyas y aves del paraíso que llegaban sin patas. ¿Quién podía decir que una serpiente alada de dos patas era menos probable? Así que los naturalistas lo anotaban todo y marcaban lo que dudaban. Parte de las pruebas se hacía por encargo. Con rayas secas, cortadas y dobladas, salían lindos dragoncitos; marineros y boticarios los vendían a buen precio, y los coleccionistas los llaman todavía Jenny Haniver. A las serpientes les ponían patas de ave o de sapo. En los Alpes, gente respetable juraba haber visto dragones en la boca de las cuevas, y en 1723 el profesor de Zúrich Johann Jakob Scheuchzer imprimió una lista por cantones, aunque creía solo en algunos. El dragón no desapareció de la ciencia porque un hombre listo se riera de él. Se fue borrando en dos siglos, a medida que cada cuerpo disecado se miraba otra vez y no llegaba ninguno fresco." },
+      "camera": { "lon": 9.7, "lat": 49, "zoom": 6 },
+      "places": [
+        {
+          "id": "gessner-snake-book",
+          "name": { "en": "Conrad Gessner's snake book", "es": "El libro de serpientes de Conrad Gessner" },
+          "icon": "📗",
+          "date": "1587",
+          "at": [8.5441, 47.3702],
+          "cat": "text",
+          "type": "work",
+          "by": { "en": "Conrad Gessner", "es": "Conrad Gessner" },
+          "place": { "en": "Zurich, Switzerland", "es": "Zúrich, Suiza" },
+          "country": "CHE",
+          "text": { "en": "The town doctor of Zurich gathered all that anyone had written about animals. His volume on snakes, printed after his death, has dragons in it; an earlier one shows how to fake them.", "es": "El médico de la ciudad de Zúrich reunió todo lo que se había escrito sobre los animales. Su tomo de serpientes, impreso tras su muerte, incluye dragones; uno anterior muestra cómo se falsifican." },
+          "details": { "en": "Chemists and other vagabonds, he warned in 1558, shape the bodies of dried rays as they like, twist the tail, cut wings and show the result to the ignorant as a flying serpent. He printed a picture so that nobody need be fooled. In the snake book the winged dragons come with the names of those who reported them, and Gessner's own doubts. He died of the plague in 1565, in his library, it is said, where he had asked to be carried.", "es": "Boticarios y otros vagabundos, advirtió en 1558, dan a las rayas secas la forma que quieren, tuercen la cola, recortan alas y enseñan el resultado a los ignorantes como serpiente voladora. Imprimió un dibujo para que nadie se dejara engañar. En el libro de serpientes, los dragones con alas van con el nombre de quien los contó y con las dudas del propio Gessner. Murió de peste en 1565, según se cuenta en su biblioteca, adonde había pedido que lo llevaran." },
+          "wiki": { "en": "Conrad Gessner", "es": "Conrad Gessner" }
+        },
+        {
+          "id": "aldrovandi-dragon",
+          "name": { "en": "Aldrovandi's dragon", "es": "El dragón de Aldrovandi" },
+          "icon": "🐲",
+          "date": "1572",
+          "at": [11.3518, 44.4966],
+          "cat": "hoax",
+          "type": "person",
+          "life": ["1522-09-11", "1605-05-04"],
+          "place": { "en": "Bologna, Italy", "es": "Bolonia, Italia" },
+          "country": "ITA",
+          "text": { "en": "On 13 May 1572 a herdsman near Bologna killed a 'dragon' with two feet. The same day a man from Bologna with a dragon on his coat of arms became Pope Gregory XIII. What did it mean?", "es": "El 13 de mayo de 1572, un vaquero mató cerca de Bolonia un «dragón» de dos patas. Ese mismo día, un boloñés con un dragón en el escudo fue elegido papa: Gregorio XIII. ¿Qué quería decir?" },
+          "details": { "en": "Ulisse Aldrovandi, who kept one of the largest natural history museums in Europe, was a relative of the new pope. An omen could be a bad one, so he had to be careful. He took the body, had it painted and stuffed, and called it a natural animal, a young one with a swollen belly. It was probably a common snake that somebody had fitted with legs. His book of serpents and dragons came out in 1640, long after his death, with the Bologna dragon in it. The painting survives in the city; the body has been lost.", "es": "Ulisse Aldrovandi, dueño de uno de los mayores museos de historia natural de Europa, era pariente del nuevo papa. Un presagio podía ser malo, así que debía ir con cuidado. Se quedó con el cuerpo, lo hizo pintar y disecar, y dijo que era un animal natural, joven y con el vientre hinchado. Quizá era una culebra común a la que alguien puso patas. Su libro de serpientes y dragones salió en 1640, mucho después de su muerte, con el dragón de Bolonia dentro. La pintura se conserva en la ciudad; el cuerpo se perdió." },
+          "wiki": { "en": "Ulisse Aldrovandi", "es": "Ulisse Aldrovandi" }
+        },
+        {
+          "id": "hamburg-hydra",
+          "name": { "en": "Linnaeus and the hydra", "es": "Linneo y la hidra" },
+          "icon": "🐍",
+          "date": "1735",
+          "at": [9.9937, 53.5503],
+          "cat": "hoax",
+          "type": "event",
+          "place": { "en": "Hamburg, Germany", "es": "Hamburgo, Alemania" },
+          "country": "DEU",
+          "text": { "en": "Hamburg was proud of its stuffed hydra with seven heads. A young Swede, Carl Linnaeus, looked at the teeth: weasels. The body was glued snakeskin. Its price fell, and he left town quickly.", "es": "Hamburgo estaba orgullosa de su hidra disecada de siete cabezas. Un joven sueco, Carlos Linneo, le miró los dientes: comadrejas. El cuerpo era piel de serpiente pegada. Su precio cayó, y él se fue pronto." },
+          "wiki": { "en": "Carl Linnaeus", "es": "Carlos Linneo" }
+        }
+      ]
+    },
+    {
+      "date": "1899",
+      "title": { "en": "From dragon bones to dinosaurs", "es": "De huesos de dragón a dinosaurios" },
+      "text": { "en": "In China 'dragon bones' were medicine, ground up for fevers and bad dreams. Looked at twice, some proved to carry the oldest Chinese writing, and others led to a new ancestor.", "es": "En China, los «huesos de dragón» eran medicina: se molían contra fiebres y malos sueños. Mirados dos veces, unos resultaron llevar la escritura china más antigua, y otros llevaron a un nuevo antepasado." },
+      "details": { "en": "The bones that Chinese farmers dug out of caves and river banks came from extinct horses, deer, elephants and rhinoceroses, and chemists all over the country had drawers of them. From 1899 to 1902 a German doctor, Karl Haberer, bought sacks of them in the shops, and among them was a tooth that looked human. Geologists began to ask the chemists where their dragons came from. One answer was a hill near Beijing. Meanwhile the West had found dragons of its own. When Richard Owen needed a word in 1842 for the giant reptiles coming out of English quarries he made one from Greek, dinosaur, 'terrible lizard'. In the 1890s a Japanese scholar turned it into two Chinese characters, 'terrible dragon', and that is what a dinosaur is called in Japan, China and Korea to this day. In a way the old word had won.", "es": "Los huesos que los campesinos chinos sacaban de cuevas y riberas eran de caballos, ciervos, elefantes y rinocerontes extintos, y las boticas de todo el país tenían cajones llenos. De 1899 a 1902, un médico alemán, Karl Haberer, compró sacos de ellos en las tiendas, y entre ellos había un diente que parecía humano. Los geólogos empezaron a preguntar a los boticarios de dónde venían sus dragones. Una respuesta fue una colina cerca de Pekín. Mientras tanto, Occidente había hallado sus propios dragones. Cuando Richard Owen necesitó en 1842 una palabra para los reptiles gigantes que salían de las canteras inglesas, la armó con griego: dinosaurio, «lagarto terrible». En la década de 1890, un estudioso japonés la pasó a dos caracteres chinos, «dragón terrible», y así se llama al dinosaurio hasta hoy en Japón, China y Corea. En cierto modo, la vieja palabra había ganado." },
+      "camera": { "lon": 85, "lat": 42, "zoom": 1.7 },
+      "places": [
+        {
+          "id": "owen-dinosauria",
+          "name": { "en": "Terrible lizards", "es": "Lagartos terribles" },
+          "icon": "🦕",
+          "date": "1842",
+          "at": [-0.1157, 51.5153],
+          "cat": "find",
+          "type": "event",
+          "place": { "en": "Royal College of Surgeons, London, England", "es": "Real Colegio de Cirujanos, Londres, Inglaterra" },
+          "country": "GBR",
+          "text": { "en": "From a few bones of three animals, Richard Owen saw that they belonged together and named the group Dinosauria. Their first statues, from 1854, still stand in a London park.", "es": "Con unos pocos huesos de tres animales, Richard Owen vio que iban juntos y llamó al grupo Dinosauria. Sus primeras estatuas, de 1854, siguen en pie en un parque de Londres." },
+          "details": { "en": "Did dinosaur bones start the tales of dragons? It is often said and never shown. In China, where fossils were sold as dragon bones, nearly all those that have been studied are of mammals. In Europe the bones in churches and town halls are of whales, mammoths and rhinoceroses. The traffic has mostly run the other way: scientists have borrowed from dragons, down to Dracorex hogwartsia, 'the dragon king of Hogwarts', a horned skull from South Dakota named in 2006 with children's help.", "es": "¿Nacieron los dragones de huesos de dinosaurio? Se dice mucho y nunca se ha probado. En China, donde los fósiles se vendían como huesos de dragón, casi todos los estudiados son de mamíferos. En Europa, los huesos de iglesias y ayuntamientos son de ballenas, mamuts y rinocerontes. El tráfico ha ido más bien al revés: los científicos han tomado cosas de los dragones, hasta llegar a Dracorex hogwartsia, «el rey dragón de Hogwarts», un cráneo con cuernos de Dakota del Sur bautizado en 2006 con ayuda de niños." },
+          "sample": { "text": "恐龍", "latin": "kyōryū / kǒnglóng", "means": { "en": "'terrible dragon': dinosaur", "es": "«dragón terrible»: dinosaurio" } },
+          "wiki": { "en": "Dinosaur", "es": "Dinosauria" }
+        },
+        {
+          "id": "wang-yirong",
+          "name": { "en": "Wang Yirong and the written bones", "es": "Wang Yirong y los huesos escritos" },
+          "icon": "🔎",
+          "date": "1899",
+          "at": [116.417, 39.915],
+          "cat": "person",
+          "type": "person",
+          "life": ["1845", "1900"],
+          "place": { "en": "Beijing, China", "es": "Pekín, China" },
+          "country": "CHN",
+          "text": { "en": "This scholar and official recognised ancient writing on bones that were being sold as medicine. The well-known scene, in which he spots it in his own prescription, was first told long after his death.", "es": "Este erudito y funcionario reconoció escritura antigua en huesos que se vendían como medicina. La conocida escena en que la descubre en su propia receta se contó por primera vez mucho después de su muerte." },
+          "details": { "en": "More likely a dealer in antiques brought them to him, knowing what he liked. He bought several hundred. The next year foreign armies marched on Beijing to crush the Boxer rising; Wang, in charge of part of the defence, killed himself when the city fell. Friends saved the collection and printed it. Farmers near Anyang had been filing the scratches off for years, because chemists paid less for bones that somebody had scribbled on. Nobody can say how many of the king's questions were boiled and drunk.", "es": "Lo más probable es que se los llevara un comerciante de antigüedades que conocía sus gustos. Compró varios cientos. Al año siguiente, ejércitos extranjeros marcharon sobre Pekín para aplastar el levantamiento de los bóxers; Wang, a cargo de parte de la defensa, se quitó la vida al caer la ciudad. Sus amigos salvaron la colección y la imprimieron. Los campesinos de cerca de Anyang llevaban años limando los rasguños, porque los boticarios pagaban menos por huesos garabateados. Nadie puede decir cuántas preguntas de los reyes se hirvieron y se bebieron." },
+          "wiki": { "en": "Wang Yirong", "es": "" }
+        },
+        {
+          "id": "dragon-bone-hill",
+          "name": { "en": "Dragon Bone Hill", "es": "La colina de los Huesos de Dragón" },
+          "icon": "💀",
+          "date": "1929",
+          "at": [115.9258, 39.6886],
+          "cat": "find",
+          "type": "fossil",
+          "place": { "en": "Zhoukoudian, Beijing, China", "es": "Zhoukoudian, Pekín, China" },
+          "country": "CHN",
+          "text": { "en": "By candlelight, on 2 December 1929, Pei Wenzhong dug out a skullcap several hundred thousand years old: Peking Man. Local people called the place Longgushan, Dragon Bone Hill.", "es": "A la luz de las velas, el 2 de diciembre de 1929, Pei Wenzhong sacó un cráneo de varios cientos de miles de años: el Hombre de Pekín. La gente de allí la llamaba Longgushan, colina de los Huesos de Dragón." },
+          "wiki": { "en": "Zhoukoudian Peking Man Site", "es": "Zhoukoudian" },
+          "whs": 449
+        }
+      ]
+    },
+    {
+      "date": "1912",
+      "title": { "en": "A dragon of flesh and blood", "es": "Un dragón de carne y hueso" },
+      "text": { "en": "In 1912 a museum on Java described a new lizard, three metres long, from a few dry islands. The people who lived beside it had known it all along. They called it a sister.", "es": "En 1912, un museo de Java describió un nuevo lagarto de tres metros, de unas pocas islas secas. La gente que vivía a su lado lo conocía desde siempre. Lo llamaba hermana." },
+      "details": { "en": "Fishermen and pearl divers had talked of a land crocodile on Komodo, and in 1910 the Dutch officer Jacques van Steyn van Hensbroek went to look. He shot one a little over two metres long and sent the skin and a photograph to Pieter Ouwens, director of the zoological museum in Buitenzorg, now Bogor. So the biggest lizard alive became known to science only after the electron had. It is a monitor, not a dragon, and it did not give rise to any of the old stories. But the name, spread by an American expedition in the 1920s, was too good to refuse. It bites with venom, and in 2024 scientists reported that the cutting edges of its teeth are coated with iron. It has been listed as endangered since 2021, because the rising sea and warmer weather are shrinking the dry valleys it lives in.", "es": "Pescadores y buscadores de perlas hablaban de un cocodrilo de tierra en Komodo, y en 1910 el oficial holandés Jacques van Steyn van Hensbroek fue a ver. Mató uno de poco más de dos metros y mandó la piel y una foto a Pieter Ouwens, director del museo zoológico de Buitenzorg, hoy Bogor. Así, el lagarto vivo más grande se dio a conocer a la ciencia después que el electrón. Es un varano, no un dragón, y no dio origen a ninguno de los viejos relatos. Pero el nombre, difundido por una expedición estadounidense en los años veinte, era demasiado bueno para rechazarlo. Muerde con veneno, y en 2024 unos científicos informaron que el filo de sus dientes está cubierto de hierro. Está en la lista de especies en peligro desde 2021, porque el mar que sube y el calor reducen los valles secos donde vive." },
+      "camera": { "lon": 113.4, "lat": -7.6, "zoom": 7 },
+      "places": [
+        {
+          "id": "ouwens-komodo",
+          "name": { "en": "The lizard gets a Latin name", "es": "El lagarto recibe nombre latino" },
+          "icon": "🦎",
+          "date": "1912",
+          "at": [106.7975, -6.5977],
+          "cat": "find",
+          "type": "species",
+          "place": { "en": "Bogor, Java, Indonesia", "es": "Bogor, Java, Indonesia" },
+          "country": "IDN",
+          "text": { "en": "Pieter Ouwens named it Varanus komodoensis in a paper of a few pages. Soon the colonial government limited the hunt. In 2021 some 3,400 were left, nearly all in and around one national park.", "es": "Pieter Ouwens lo llamó Varanus komodoensis en un artículo de pocas páginas. Pronto el gobierno colonial limitó la caza. En 2021 quedaban unos 3400, casi todos en un parque nacional y sus alrededores." },
+          "wiki": { "en": "Komodo dragon", "es": "Varanus komodoensis" }
+        },
+        {
+          "id": "putri-naga",
+          "name": { "en": "The princess and her twins", "es": "La princesa y sus gemelos" },
+          "icon": "👭",
+          "date": "1912",
+          "at": [119.4917, -8.5889],
+          "cat": "dragon",
+          "type": "place",
+          "place": { "en": "Komodo village, Indonesia", "es": "Aldea de Komodo, Indonesia" },
+          "country": "IDN",
+          "text": { "en": "On Komodo they tell that the Dragon Princess bore twins, a boy and a lizard girl. Years later the grown son aimed his spear at a great lizard, and his mother cried out: it's your sister, Ora.", "es": "En Komodo cuentan que la Princesa Dragón tuvo gemelos: un niño y una lagarta. Años después, el hijo ya crecido apuntó su lanza a un gran lagarto y su madre gritó: es tu hermana, Ora." },
+          "details": { "en": "The people of the island, the Ata Modo, tell it to visitors as the reason why they don't harm the animals, and say that the old and weak ones used to be fed. No outsider wrote it down before the 20th century, so its age is unknown. In 2019 the provincial governor wanted to close the island and move the villagers out, for the good of the lizards and of richer tourists. They answered that they and the dragons were one family. The plan was dropped, but the arguments about fees, resorts and who may live there go on.", "es": "La gente de la isla, los ata modo, lo cuenta a los visitantes como la razón de que no se dañe a los animales, y dice que antes se daba de comer a los viejos y débiles. Ningún extraño lo escribió antes del siglo XX, así que no se sabe su edad. En 2019, el gobernador de la provincia quiso cerrar la isla y sacar a los habitantes, por el bien de los lagartos y de turistas más ricos. Ellos respondieron que con los dragones eran una sola familia. El plan se abandonó, pero siguen las discusiones sobre tarifas, hoteles y quién puede vivir allí." },
+          "wiki": { "en": "Komodo (island)", "es": "Isla Komodo" },
+          "whs": 609
+        },
+        {
+          "id": "burden-expedition",
+          "name": { "en": "From Komodo to King Kong", "es": "De Komodo a King Kong" },
+          "icon": "🎬",
+          "date": "1926",
+          "at": [119.44, -8.54],
+          "cat": "stage",
+          "type": "event",
+          "place": { "en": "Komodo Island, Indonesia", "es": "Isla de Komodo, Indonesia" },
+          "country": "IDN",
+          "text": { "en": "W. Douglas Burden of New York came in 1926 to film and trap 'dragon lizards'. Two reached the Bronx Zoo alive and soon died. His friend Merian Cooper made a giant ape from the idea.", "es": "W. Douglas Burden, de Nueva York, vino en 1926 a filmar y atrapar «lagartos dragón». Dos llegaron vivos al zoológico del Bronx y pronto murieron. De la idea, su amigo Merian Cooper sacó un simio gigante." },
+          "wiki": { "en": "King Kong (1933 film)", "es": "King Kong (película de 1933)" }
+        }
+      ]
+    },
+    {
+      "date": "2024",
+      "title": { "en": "Dragons today", "es": "Los dragones hoy" },
+      "text": { "en": "No other monster works so hard. Dragons sell books, films and flags, and in 2024, a Year of the Dragon, China had more babies than the year before, for the first time since 2016.", "es": "Ningún otro monstruo trabaja tanto. Los dragones venden libros, películas y banderas, y en 2024, Año del Dragón, nacieron en China más bebés que el año anterior, por primera vez desde 2016." },
+      "details": { "en": "The modern dragon is the worm of the north with lungs, wings and conversation. Tolkien gave it a voice in 1937, and after him came games, novels and House of the Dragon on television. Something new happened too: children's books made friends with it. How to Train Your Dragon, a book of 2003 that became films from 2010 and a version with actors in 2025, ends where Saint George began, with a boy who cannot kill one. Why do dragons work everywhere? The anthropologist David Jones suggested in 2000 that our ancestors were hunted by snakes, big cats and eagles, and that a dragon is all three at once. It is a neat idea, and hard to test. It explains a fright, but not the rain, the gold or the emperor's sleeve. For those you need people, who heard a tale, liked it and added a wing.", "es": "El dragón moderno es el gusano del norte con pulmones, alas y conversación. Tolkien le dio voz en 1937, y tras él llegaron juegos, novelas y La casa del dragón en la televisión. También pasó algo nuevo: los libros infantiles se hicieron sus amigos. Cómo entrenar a tu dragón, un libro de 2003 que dio películas desde 2010 y una versión con actores en 2025, termina donde San Jorge empezó, con un muchacho que no puede matar a uno. ¿Por qué funcionan en todas partes? El antropólogo David Jones propuso en 2000 que a nuestros antepasados los cazaban serpientes, grandes felinos y águilas, y que un dragón es los tres a la vez. Es una idea ingeniosa y difícil de poner a prueba. Explica un susto, pero no la lluvia, ni el oro, ni la manga del emperador. Para eso hace falta gente que oyó un relato, le gustó y le agregó un ala." },
+      "camera": { "lon": 5, "lat": 68, "zoom": 1 },
+      "places": [
+        {
+          "id": "smaug",
+          "name": { "en": "Smaug, who could talk", "es": "Smaug, que sabía hablar" },
+          "icon": "💍",
+          "date": "1937",
+          "at": [-1.2625, 51.7698],
+          "cat": "text",
+          "type": "work",
+          "place": { "en": "Oxford, England", "es": "Oxford, Inglaterra" },
+          "country": "GBR",
+          "text": { "en": "Tolkien taught Beowulf for a living and said it was among his best sources for The Hobbit. His dragon wakes for one stolen cup, as in the poem, but is vain, witty and fond of riddles.", "es": "Tolkien enseñaba Beowulf y dijo que era una de sus mejores fuentes para El hobbit. Su dragón despierta por una copa robada, como en el poema, pero es vanidoso, ingenioso y amigo de acertijos." },
+          "wiki": { "en": "Smaug", "es": "Smaug" }
+        },
+        {
+          "id": "lucky-dragon-godzilla",
+          "name": { "en": "Lucky Dragon No. 5 and Godzilla", "es": "El Dragón Afortunado n.º 5 y Godzilla" },
+          "icon": "☢️",
+          "date": "1954",
+          "at": [139.8258, 35.6506],
+          "cat": "stage",
+          "type": "ship",
+          "place": { "en": "Yumenoshima, Tokyo, Japan", "es": "Yumenoshima, Tokio, Japón" },
+          "country": "JPN",
+          "text": { "en": "On 1 March 1954 ash from a US hydrogen bomb test fell on a Japanese fishing boat, the Lucky Dragon No. 5. Eight months later a monster woken by such bombs waded into Tokyo on film.", "es": "El 1 de marzo de 1954, la ceniza de una bomba de hidrógeno de Estados Unidos cayó sobre un pesquero japonés, el Dragón Afortunado n.º 5. Ocho meses después, en el cine, un monstruo despertado por esas bombas pisó Tokio." },
+          "details": { "en": "All 23 of the crew fell ill, and the radio operator, Aikichi Kuboyama, died that September. Many people of the Marshall Islands were poisoned by the same cloud. The first Godzilla, of 3 November 1954, opens with a fishing boat destroyed by a flash of light, and nobody in the cinema needed an explanation. He is not strictly a dragon; his name joins the Japanese words for gorilla and whale. But one of his enemies, three-headed King Ghidorah, clearly is, and he himself comes out of the sea with his breath burning, as dragons have done for a long time. The real boat is kept in a hall in Tokyo.", "es": "Los 23 tripulantes enfermaron, y el operador de radio, Aikichi Kuboyama, murió ese septiembre. La misma nube envenenó a muchos habitantes de las islas Marshall. El primer Godzilla, del 3 de noviembre de 1954, empieza con un pesquero destruido por un destello, y en el cine nadie necesitó explicación. No es exactamente un dragón; su nombre une las palabras japonesas para gorila y ballena. Pero uno de sus enemigos, King Ghidorah, de tres cabezas, sí lo es, y él mismo sale del mar con el aliento ardiendo, como han hecho los dragones desde hace mucho. El barco de verdad se conserva en un salón de Tokio." },
+          "wiki": { "en": "Daigo Fukuryū Maru", "es": "Daigo Fukuryū Maru" }
+        },
+        {
+          "id": "welsh-dragon-flag",
+          "name": { "en": "The red dragon of Wales", "es": "El dragón rojo de Gales" },
+          "icon": "🚩",
+          "date": "1959",
+          "at": [-3.1791, 51.4816],
+          "cat": "dragon",
+          "type": "work",
+          "place": { "en": "Cardiff, Wales", "es": "Cardiff, Gales" },
+          "country": "GBR",
+          "text": { "en": "In a book of 829-830 a red dragon beats a white one under a hill, a sign that the Welsh will drive out the Saxons. It has been on their official flag since 1959. Bhutan has a dragon on its flag too.", "es": "En un libro de 829-830, un dragón rojo vence a uno blanco bajo una colina, señal de que los galeses echarán a los sajones. Está en su bandera oficial desde 1959. Bután también tiene un dragón en la suya." },
+          "wiki": { "en": "Flag of Wales", "es": "Bandera de Gales" }
+        },
+        {
+          "id": "snake-detection",
+          "name": { "en": "Did snakes give us our eyes?", "es": "¿Nos dieron los ojos las serpientes?" },
+          "icon": "👁️",
+          "date": "2006",
+          "at": [-121.7489, 38.5382],
+          "cat": "find",
+          "type": "person",
+          "place": { "en": "University of California, Davis, United States", "es": "Universidad de California, Davis, Estados Unidos" },
+          "country": "USA",
+          "text": { "en": "Lynne Isbell argued in 2006 that dodging snakes for millions of years sharpened the eyes and brains of our ancestors. Monkeys that never saw one have brain cells that fire at the picture of a snake.", "es": "Lynne Isbell sostuvo en 2006 que esquivar serpientes durante millones de años afinó los ojos y el cerebro de nuestros antepasados. Monos que nunca vieron una tienen neuronas que se activan ante su imagen." },
+          "details": { "en": "If she is right, a snake is the one animal that we are made to notice before we know it, which would help to explain why it is in so many sacred stories. Other scientists doubt it: good eyesight may have come from picking fruit or catching insects, and babies seem to be born quick to spot snakes, not afraid of them. Fear has to be learned. And not every people that knows snakes has made dragons of them. An old fright may be the seed, but it does not tell you what will grow.", "es": "Si acierta, la serpiente es el animal que estamos hechos para notar antes de darnos cuenta, lo que ayudaría a explicar por qué está en tantos relatos sagrados. Otros científicos dudan: la buena vista pudo venir de recoger fruta o cazar insectos, y los bebés parecen nacer rápidos para ver serpientes, no con miedo. El miedo se aprende. Y no todo pueblo que conoce serpientes hizo dragones con ellas. Un susto antiguo puede ser la semilla, pero no dice qué va a crecer." },
+          "wiki": { "en": "Snake detection theory", "es": "" }
+        },
+        {
+          "id": "dragon-year-2024",
+          "name": { "en": "Dragon babies", "es": "Bebés del dragón" },
+          "icon": "👶",
+          "date": "2024",
+          "at": [116.32, 39.92],
+          "cat": "event",
+          "type": "event",
+          "place": { "en": "Beijing, China", "es": "Pekín, China" },
+          "country": "CHN",
+          "text": { "en": "A child born in a dragon year is said to be lucky and strong. In 2024 China counted 9.54 million births, 520,000 more than in 2023. In 2025, Year of the Snake, there were 7.92 million.", "es": "Se dice que quien nace en año del dragón será fuerte y afortunado. En 2024 China contó 9,54 millones de nacimientos, 520 000 más que en 2023. En 2025, Año de la Serpiente, fueron 7,92 millones." },
+          "details": { "en": "The dragon can't take all the credit. Many couples had put off weddings during the pandemic, and married and had children once it was over. But earlier dragon years, such as 1988, 2000 and 2012, also brought a bump in births in Taiwan, Hong Kong or Singapore, and hospitals and later schools have had to plan for the crowd. Families choose the date; the date does not choose the child. Studies that follow dragon children have found little luck in their stars, though some find parents who expect more of them and spend more on their schooling. The next Year of the Dragon begins in 2036.", "es": "El dragón no puede llevarse todo el mérito. Muchas parejas habían aplazado su boda por la pandemia y después se casaron y tuvieron hijos. Pero otros años del dragón, como 1988, 2000 y 2012, también trajeron más nacimientos en Taiwán, Hong Kong o Singapur, y los hospitales, y luego las escuelas, tuvieron que prepararse. Las familias eligen la fecha; la fecha no elige al niño. Los estudios que siguen a los niños dragón hallan poca suerte en las estrellas, aunque algunos encuentran padres que esperan más de ellos y gastan más en su educación. El próximo Año del Dragón empieza en 2036." },
+          "wiki": { "en": "Dragon (zodiac)", "es": "Signo del dragón" }
+        }
+      ]
+    }
+  ],
+  "outcome": { "en": "There was never one dragon. There were many great snakes, some of them related, some not, and a few words, drakōn, draco, long, naga, that travelled and gathered them together. Bones, forgeries and real lizards were taken for proof, but as far as anyone can show they followed the tales and did not start them. In some places the dragon must die so that the town can live; in others it must be asked politely for rain; and for many people serpents of water and storm are holy today.", "es": "Nunca hubo un solo dragón. Hubo muchas serpientes grandes, unas emparentadas y otras no, y unas pocas palabras, drákōn, draco, long, naga, que viajaron y las fueron juntando. Huesos, falsificaciones y lagartos reales se tomaron por pruebas, pero, hasta donde se puede mostrar, llegaron después de los relatos y no antes. En unos lugares el dragón debe morir para que viva la ciudad; en otros hay que pedirle la lluvia con buenos modales; y para mucha gente las serpientes del agua y la tormenta son hoy sagradas." },
+  "sources": [
+    {
+      "title": "Joris Peters and Klaus Schmidt, Animals in the symbolic world of Pre-Pottery Neolithic Göbekli Tepe, Anthropozoologica 39 (2004)",
+      "url": "https://search.worldcat.org/search?q=Animals+in+the+symbolic+world+of+Pre-Pottery+Neolithic+Gobekli+Tepe"
+    },
+    {
+      "title": "Paul Taçon, Meredith Wilson and Christopher Chippindale, Birth of the Rainbow Serpent in Arnhem Land rock art and oral history, Archaeology in Oceania 31 (1996), reported in Times Higher Education",
+      "url": "https://www.timeshighereducation.com/node/9966"
+    },
+    { "title": "Injalak Arts Centre, Gunbalanya", "url": "https://injalak.com/" },
+    {
+      "title": "Sarah Allan, The Shape of the Turtle: Myth, Art, and Cosmos in Early China (SUNY Press, 1991)",
+      "url": "https://search.worldcat.org/search?q=The+Shape+of+the+Turtle+Sarah+Allan"
+    },
+    {
+      "title": "Calvert Watkins, How to Kill a Dragon: Aspects of Indo-European Poetics (Oxford University Press, 1995)",
+      "url": "https://search.worldcat.org/search?q=How+to+Kill+a+Dragon+Watkins"
+    },
+    {
+      "title": "Stephanie Jamison and Joel Brereton, The Rigveda: The Earliest Religious Poetry of India (Oxford University Press, 2014)",
+      "url": "https://search.worldcat.org/search?q=The+Rigveda+Jamison+Brereton"
+    },
+    {
+      "title": "Daniel Ogden, Drakōn: Dragon Myth and Serpent Cult in the Greek and Roman Worlds (Oxford University Press, 2013)",
+      "url": "https://search.worldcat.org/search?q=Drakon+Dragon+Myth+and+Serpent+Cult+Ogden"
+    },
+    {
+      "title": "Robert Koldewey, The Excavations at Babylon (Macmillan, 1914)",
+      "url": "https://search.worldcat.org/search?q=Koldewey+The+Excavations+at+Babylon"
+    },
+    {
+      "title": "Marinus Willem de Visser, The Dragon in China and Japan (Amsterdam, 1913)",
+      "url": "https://search.worldcat.org/search?q=The+Dragon+in+China+and+Japan+Visser"
+    },
+    {
+      "title": "SAT Daizōkyō Text Database, University of Tokyo: Sutra of the Sea Dragon King (T598), translated by Dharmaraksha",
+      "url": "https://21dzk.l.u-tokyo.ac.jp/SAT/"
+    },
+    {
+      "title": "Christopher Walter, The Origins of the Cult of Saint George, Revue des études byzantines 53 (1995)",
+      "url": "https://www.persee.fr/doc/rebyz_0766-5598_1995_num_53_1_1911"
+    },
+    {
+      "title": "Jacobus de Voragine, The Golden Legend, in William Caxton's English (Fordham University, Internet Medieval Sourcebook)",
+      "url": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume3.asp"
+    },
+    {
+      "title": "UNESCO: Processional giants and dragons in Belgium and France",
+      "url": "https://ich.unesco.org/en/RL/processional-giants-and-dragons-in-belgium-and-france-00153"
+    },
+    { "title": "University of Klagenfurt: The Klagenfurt Lindwurm", "url": "https://oemg2005.aau.at/lindwurm_story.html" },
+    {
+      "title": "Adrienne Mayor, The First Fossil Hunters: Dinosaurs, Mammoths, and Myth in Greek and Roman Times (Princeton University Press, 2000)",
+      "url": "https://search.worldcat.org/search?q=The+First+Fossil+Hunters+Mayor"
+    },
+    { "title": "New York Public Library: the Hunt-Lenox Globe", "url": "https://digitalcollections.nypl.org/collections/hunt-lenox-globe" },
+    { "title": "Erin C. Blake, Where Be 'Here be Dragons'? (1999)", "url": "https://search.worldcat.org/search?q=Where+be+Here+be+Dragons+Blake" },
+    {
+      "title": "Paula Findlen, Possessing Nature: Museums, Collecting, and Scientific Culture in Early Modern Italy (University of California Press, 1994)",
+      "url": "https://search.worldcat.org/search?q=Possessing+Nature+Findlen"
+    },
+    {
+      "title": "Lanpo Jia and Weiwen Huang, The Story of Peking Man (Oxford University Press, 1990)",
+      "url": "https://search.worldcat.org/search?q=The+Story+of+Peking+Man+Jia+Lanpo"
+    },
+    {
+      "title": "Natural History Museum, London: Komodo dragons bite prey with iron-tipped teeth (July 2024)",
+      "url": "https://www.nhm.ac.uk/discover/news/2024/july/komodo-dragons-bite-prey-with-iron-tipped-teeth.html"
+    },
+    {
+      "title": "W. Douglas Burden, Dragon Lizards of Komodo (Putnam, 1927)",
+      "url": "https://search.worldcat.org/search?q=Dragon+Lizards+of+Komodo+Burden"
+    },
+    { "title": "Daigo Fukuryu Maru Exhibition Hall, Tokyo", "url": "http://d5f.org/en" },
+    {
+      "title": "Lynne Isbell, Snakes as agents of evolutionary change in primate brains, Journal of Human Evolution 51 (2006)",
+      "url": "https://doi.org/10.1016/j.jhevol.2005.12.012"
+    },
+    {
+      "title": "NPR: China's birth rate fell to a record low last year (20 January 2026)",
+      "url": "https://www.npr.org/2026/01/20/nx-s1-5682326/chinas-birth-rate-fell-to-a-record-low-last-year-despite-attempts-to-boost-it"
+    }
+  ]
+}

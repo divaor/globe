@@ -865,6 +865,7 @@ A backup made as Atlas Globe still opens.
     who will return... Options pick a theme, what lies behind the stories, or one of the 26 ideas on its own.
   - At a past date the map has the stories known by then: a whole ring if already written down, a broken one if only told.
   - Countries' cards name their stories, and the search finds a story by any of its names.
+  - A card opens the big story that tells the same tale (Time travel → Myths and legends, v0.104.0), where there is one.
 - **Customs of the world (Explore → Customs of the world, v0.95.0):** what is usual, accepted, frowned upon or against
   the law today, country by country.
   - 34 subjects in six themes, for 201 countries: at home and at the table (shoes indoors, eating with your hand, the left
@@ -980,8 +981,8 @@ A backup made as Atlas Globe still opens.
   filter needs to be on for. The names are in `src/search/aliases.ts`, the places in `public/data/search/places.json`
   (`scripts/data/search/`).
   It also finds the filters themselves (v0.90.0), by name or by what people call them ("richest countries", "northern
-  lights", "DST"): choosing one turns it on. It finds the stories, 106 famous subjects told inside them (the French
-  Revolution, the Berlin Wall, the Moon landing) and over 6,600 battles, works, events and people: choosing one opens
+  lights", "DST"): choosing one turns it on. It finds the stories, over 300 famous subjects told inside them (the French
+  Revolution, the Berlin Wall, the Moon landing) and over 8,200 battles, works, events and people: choosing one opens
   the story at that step. And 307 countries, empires and civilisations that no longer exist (the Soviet Union, the Ottoman
   Empire, New Spain): choosing one opens Borders through time at a map that has it, outlined, with its years, its capital
   and the countries that are there today; the few on none of the maps show today's regions in their place. An empty box
@@ -1169,6 +1170,17 @@ A backup made as Atlas Globe still opens.
       and ends with how it is today. No culture is told as better or worse than another.
     - Three tours: **Good manners around the world**, from Nimrud to a bite of injera; **They said no**, from Yanga's free town
       to a lunch counter in Greensboro; and **A stranger at the door**, from Sinuhe to a plot of land in Uganda.
+  - Myths and legends (v0.104.0): 10 stories, 160 steps and 548 items on how the great tales were born, travelled and grew,
+    and what may lie behind them. The single legends are on their own map (Filters → Culture → Myths and legends).
+    - One idea, many peoples: the great flood; how the world began; dragons and serpents; tricksters; the land of the dead;
+      lands that never were.
+    - What lies behind: when legends remember (the landslide on the Columbia, the earthquake of 1700, Franklin's ships).
+    - How a legend grows: King Arthur; vampires and Dracula; from sea serpents to Bigfoot.
+    - An arrow says whether a tale is known to have travelled that way or only may have. The same idea in two places is not
+      called a common origin without evidence. The stories of living faiths are told as sacred stories, and Indigenous
+      stories under their peoples' names.
+    - 85 legends of the map open the step that tells them (`src/layers/legends-stories.ts`).
+    - The stories are in `scripts/data/myths/`.
   - Peoples and civilizations: 18 stories and 936 items. The human story from Toumaï, 7 million years ago, to
     Homo erectus, the Neanderthals and Denisovans, Out of Africa, the peopling of the Americas and the
     Austronesian voyages; eleven civilizations (Mesopotamia, Egypt, the Indus, Persia, Kush and Aksum, ancient
