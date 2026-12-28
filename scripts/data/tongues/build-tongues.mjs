@@ -7,6 +7,7 @@
 //   node scripts/data/tongues/build-tongues.mjs --set iberia          check one zone file (or several, with commas; --at 1200 prints it at a date)
 //   node scripts/data/tongues/build-tongues.mjs --set iberia --out DIR  build only that set, shapes too, into DIR (to look at it)
 //   node scripts/data/tongues/build-tongues.mjs --words               check words/*.json only
+//   node scripts/data/tongues/build-tongues.mjs --page spanish        check pages/spanish.json (or several, with commas)
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -189,6 +190,46 @@ moments.forEach((m, i) => {
   text2(`${w} t`, m.t, 60, 72); text2(`${w} x`, m.x, 330, 400);
 });
 
+// ---- Pages of the languages, and the tree ---------------------------------------------------------------------------
+const PDIR = path.join(HERE, 'pages'), ONEPAGE = arg('--page');
+const pages = new Map((fs.existsSync(PDIR) && !ONE && !WORDS ? fs.readdirSync(PDIR) : []).filter((f) => f.endsWith('.json') && (!ONEPAGE || ONEPAGE.split(',').includes(f.slice(0, -5)))).sort().map((f) => [f.slice(0, -5), read(path.join(PDIR, f))]));
+const inBox = (at) => at?.length === 2 && at[0] > BOX[0] && at[0] < BOX[2] && at[1] > BOX[1] && at[1] < BOX[3];
+for (const [id, p] of pages) {
+  const l = LANG.get(id), w = `page ${id}`;
+  if (!l) { err(`${w}: no such language`); continue; }
+  for (const [k, en, es] of [['intro', 260, 310], ['before', 450, 540], ['began', 550, 660], ['court', 450, 540], ['today', 330, 400]]) text2(`${w} ${k}`, p[k], en, es);
+  const range = (k, a, b) => { const n = p[k]?.length ?? 0; if (n < a || n > b) err(`${w}: ${n} ${k}, ${a} to ${b}`); return p[k] ?? []; };
+  range('changes', l.to != null && l.to < 700 ? 0 : 2, 6).forEach((c, i) => { if (!c.a || !c.b || c.a.length > 40 || c.b.length > 40) err(`${w} change ${i}: a, b`); text2(`${w} change ${i}`, c.x, 160, 190); });
+  let prev = -Infinity;
+  range('steps', 4, 14).forEach((s) => {
+    const v = `${w} step ${s.y}`;
+    if (!Number.isInteger(s.y) || s.y <= prev || s.y > LAST) err(`${v}: out of order`); prev = s.y;
+    if (s.y < FIRST) err(`${v}: the map starts in ${FIRST}`);
+    if (!inBox(s.at)) err(`${v}: at`);
+    if (s.zoom != null && !(s.zoom >= 3 && s.zoom <= 7)) err(`${v}: zoom`);
+    if (s.view && !['home', 'court', 'written'].includes(s.view)) err(`${v}: view`);
+    if (!s.icon) err(`${v}: icon`);
+    text2(`${v} t`, s.t, 50, 60); text2(`${v} x`, s.x, 330, 400);
+  });
+  prev = -Infinity;
+  range('works', l.to != null ? 0 : 1, 8).forEach((s) => {
+    const v = `${w} work ${s.y}`;
+    if (!Number.isInteger(s.y) || s.y < prev) err(`${v}: out of order`); prev = s.y;
+    text2(`${v} t`, s.t, 70, 85); if (s.by) text2(`${v} by`, s.by, 50, 60); text2(`${v} x`, s.x, 230, 280);
+    if (s.line) { if (!s.line.text || s.line.text.length > 140) err(`${v}: line`); text2(`${v} line means`, s.line.means, 180, 215); }
+  });
+  range('dialects', 0, 8).forEach((d, i) => { text2(`${w} dialect ${i}`, d.n, 50, 60); text2(`${w} dialect ${i} x`, d.x, 170, 200); });
+  range('sources', 2, 8);
+  for (const k of Object.keys(p)) if (!['intro', 'before', 'began', 'court', 'changes', 'steps', 'works', 'dialects', 'today', 'sources'].includes(k)) err(`${w}: ${k}?`);
+  const raw = JSON.stringify(p); if (/[—–]/.test(raw)) warn(`${w}: a long dash`);
+}
+if (ONEPAGE) {
+  for (const x of ONEPAGE.split(',')) if (!pages.has(x)) err(`no pages/${x}.json`);
+  for (const w of warnings.filter((x) => x.startsWith('page '))) console.log(`! ${w}`);
+  if (errors.length) { for (const e of errors) console.log(`✗ ${e}`); process.exit(1); }
+  for (const [id, p] of pages) console.log(`ok ${id}: ${p.steps.length} steps, ${p.works.length} works, ${p.changes.length} changes, ${p.dialects.length} dialects`); process.exit(0);
+}
+
 // ---- A date in the terminal ----------------------------------------------------------------------------------------
 const mixAt = (home, y) => {
   let i = home.findIndex((h) => h[0] > y); if (i < 0) return home.at(-1)[1]; if (i === 0) return home[0][1];
@@ -267,6 +308,7 @@ const files = {
   'names.json': JSON.stringify(langs.langs.map((l) => ({ id: l.id, from: l.from, ...(l.to != null ? { to: l.to } : {}), n: l.name, ...(l.stages ? { stages: l.stages.map((x) => ({ y: x.y, n: x.name })) } : {}) }))),
   'moments.json': JSON.stringify(moments),
   ...(words ? { 'words.json': JSON.stringify(words) } : {}),
+  ...Object.fromEntries([...pages].map(([id, p]) => [`pages/${id}.json`, JSON.stringify(p)])),
 };
 const say = `ok: ${zones.length} zones in ${sets.length} sets, ${zones.reduce((n, z) => n + z.who.length, 0)} notes, ${words ? Object.keys(words.said).length : 0} languages with words; ${warnings.length} warnings (--lint lists them)`;
 if ((ONE && !arg('--out')) || WORDS) { console.log(say); process.exit(0); }
@@ -276,7 +318,7 @@ if (CHECK) {
   if (!fs.existsSync(s)) err('zones.json missing: run with --shapes'); else { const got = new Set(read(s).objects.zones.geometries.map((x) => x.properties.id)); for (const z of zones) if (!got.has(z.id)) err(`${z.id} has no shape: run with --shapes`); }
   done(); console.log(say); process.exit(0);
 }
-fs.mkdirSync(OUT, { recursive: true });
+fs.mkdirSync(path.join(OUT, 'pages'), { recursive: true });
 for (const [f, t] of Object.entries(files)) fs.writeFileSync(path.join(OUT, f), t);
 if (args.includes('--shapes') || !fs.existsSync(path.join(OUT, 'zones.json'))) { const t = await shapes(); done(); fs.writeFileSync(path.join(OUT, 'zones.json'), t); }
 console.log(say);
