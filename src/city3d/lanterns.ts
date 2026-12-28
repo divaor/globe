@@ -85,7 +85,7 @@ export class Lanterns {
   /** How far the eye is opened up. */
   frame(exposure: number) { this.bright.value = Math.max(exposure, 1e-3); }
   /** How much of their light reaches a place, as `Night.near` counts it. */
-  near(x: number, z: number) { return this.town.lanterns.reduce((n, l) => n + l.value.w / ((l.value.x - x) ** 2 + (l.value.z - z) ** 2 + 1), 0); }
+  near(x: number, z: number) { return this.town.lanterns.reduce((n, l) => n + (l.value.w * l.open) / ((l.value.x - x) ** 2 + (l.value.z - z) ** 2 + 1), 0); }
   begin() { this.list.length = 0; this.body.count = 0; }
 
   /** One for somebody out after dark. `first`: whoever is followed, and who goes with them; (x, z): where one looks from; `under`:

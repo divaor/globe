@@ -111,6 +111,6 @@ export function cityNodeMaterial(mat: string, layer: string, time: Time, scans: 
   m.metalnessNode = float(mat === 'bronze' ? 1 : 0).mul(float(1).sub(sureNode));
   const sky = town.onMap(mat) && !outside ? town.groundSky(time) : town.vertexSky(varying(attribute<'vec4'>('light', 'vec4').w));
   // The tiles see the sky; the boards under them, only what comes in below.
-  lightUp(m, mat === 'roof' ? select(frontFacing, sky, sky.mul(0.12)) as unknown as Node<'float'> : sky, town.bounced(time, !SMALL.has(mat)));
+  lightUp(m, mat === 'roof' ? select(frontFacing, sky, sky.mul(0.12)) as unknown as Node<'float'> : sky, town.bounced(time, !SMALL.has(mat), mat === 'plaster-in'));
   return m;
 }

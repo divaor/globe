@@ -184,6 +184,74 @@ export function fastRays(mesh: THREE.Mesh) {
   mesh.raycast = gridRaycast;
 }
 
+/** Whether a mesh's triangles are sorted yet. */
+export const sorted = (mesh: THREE.Mesh) => grids.has(mesh.geometry);
+
+/** Hands over every triangle of a sorted mesh (three corners, in metres) whose box comes within `reach` metres of a place. */
+export function trianglesNear(mesh: THREE.Mesh, at: THREE.Vector3, reach: number, put: (a: THREE.Vector3, b: THREE.Vector3, c: THREE.Vector3) => void) {
+  const g = mesh.geometry, grid = grids.get(g);
+  if (!grid) return;
+  if (!g.boundingSphere) g.computeBoundingSphere();
+  _sphere.copy(g.boundingSphere!).applyMatrix4(mesh.matrixWorld);
+  if (_sphere.distanceToPoint(at) > reach) return;
+  const k = 1 / mesh.matrixWorld.getMaxScaleOnAxis(), r = reach * k, o = _hitAt.copy(at).applyMatrix4(_inv.copy(mesh.matrixWorld).invert());
+  const p = (g.getAttribute('position') as THREE.BufferAttribute).array, idx = g.index ? g.index.array : null, { x0, z0, nx, nz, cell, start, items } = grid;
+  if (++grid.no === 0xffff) { grid.seen.fill(0); grid.no = 1; }
+  const no = grid.no;
+  const look = (t: number) => {
+    if (grid.seen[t] === no) return;
+    grid.seen[t] = no;
+    const a = (idx ? idx[t * 3] : t * 3) * 3, b = (idx ? idx[t * 3 + 1] : t * 3 + 1) * 3, c = (idx ? idx[t * 3 + 2] : t * 3 + 2) * 3;
+    // From the place to the triangle's box.
+    let d = 0;
+    for (let n = 0; n < 3; n++) {
+      const q = n === 0 ? o.x : n === 1 ? o.y : o.z, e = Math.max(0, Math.min(p[a + n], p[b + n], p[c + n]) - q, q - Math.max(p[a + n], p[b + n], p[c + n]));
+      d += e * e;
+    }
+    if (d > r * r) return;
+    put(_a.set(p[a], p[a + 1], p[a + 2]).applyMatrix4(mesh.matrixWorld), _b.set(p[b], p[b + 1], p[b + 2]).applyMatrix4(mesh.matrixWorld), _c.set(p[c], p[c + 1], p[c + 2]).applyMatrix4(mesh.matrixWorld));
+  };
+  for (let i = 0; i < grid.big.length; i++) look(grid.big[i]);
+  const i0 = Math.max(0, Math.floor((o.x - r - x0) / cell)), i1 = Math.min(nx - 1, Math.floor((o.x + r - x0) / cell));
+  const j0 = Math.max(0, Math.floor((o.z - r - z0) / cell)), j1 = Math.min(nz - 1, Math.floor((o.z + r - z0) / cell));
+  for (let j = j0; j <= j1; j++) for (let i = i0; i <= i1; i++) for (let n = start[j * nx + i]; n < start[j * nx + i + 1]; n++) look(items[n]);
+}
+
+/** What isn't in a lamp's way: what lets light by, what isn't there from near by, and what stands about in the rooms, the lamp's own
+ * stand and table among it (nobody has worked out the light the walls throw back into such shade, so it was pitch dark). Of what is
+ * made of wood, only what is as big as a door or a floor counts (m², a triangle). */
+const THIN = new Set(['tree', 'water', 'cloth', 'dark', 'notice', 'bronze', 'jar', 'amphora', 'basket', 'produce', 'counter', 'oven', 'mill']), BOARDS = 0.95;
+const _u = new THREE.Vector3(), _v = new THREE.Vector3();
+
+/** Whether a mesh has something in the way of a lamp `reach` metres about a place. */
+export function mayBeInTheWay(mesh: THREE.Mesh, at: THREE.Vector3, reach: number) {
+  if (THIN.has(mesh.userData.mat as string)) return false;
+  const g = mesh.geometry;
+  if (!g.boundingSphere) g.computeBoundingSphere();
+  return _sphere.copy(g.boundingSphere!).applyMatrix4(mesh.matrixWorld).distanceToPoint(at) <= reach;
+}
+/** Hands over what a (sorted) mesh has in the way of a lamp there, as trianglesNear does. */
+export function wallsNear(mesh: THREE.Mesh, at: THREE.Vector3, reach: number, put: (a: THREE.Vector3, b: THREE.Vector3, c: THREE.Vector3) => void) {
+  const wood = mesh.userData.mat === 'wood';
+  trianglesNear(mesh, at, reach, (a, b, c) => { if (!wood || _u.subVectors(b, a).cross(_v.subVectors(c, a)).length() >= 2 * BOARDS) put(a, b, c); });
+}
+/** Whether one of `n` triangles (nine numbers each) stands between two places. */
+export function between(P: ArrayLike<number>, n: number, o: THREE.Vector3, p: THREE.Vector3) {
+  const dx = p.x - o.x, dy = p.y - o.y, dz = p.z - o.z;
+  for (let k = 0, end = n * 9; k < end; k += 9) {
+    const ux = P[k + 3] - P[k], uy = P[k + 4] - P[k + 1], uz = P[k + 5] - P[k + 2], vx = P[k + 6] - P[k], vy = P[k + 7] - P[k + 1], vz = P[k + 8] - P[k + 2];
+    const hx = dy * vz - dz * vy, hy = dz * vx - dx * vz, hz = dx * vy - dy * vx, det = ux * hx + uy * hy + uz * hz;
+    if (Math.abs(det) < 1e-9) continue;
+    const sx = o.x - P[k], sy = o.y - P[k + 1], sz = o.z - P[k + 2], u = (sx * hx + sy * hy + sz * hz) / det;
+    if (u < 0 || u > 1) continue;
+    const qx = sy * uz - sz * uy, qy = sz * ux - sx * uz, qz = sx * uy - sy * ux, v = (dx * qx + dy * qy + dz * qz) / det;
+    if (v < 0 || u + v > 1) continue;
+    const t = (vx * qx + vy * qy + vz * qz) / det;
+    if (t > 0.01 && t < 0.99) return true;
+  }
+  return false;
+}
+
 /** Sorts the squares of the meshes within `reach` metres of (x, z) that are not sorted yet, nearest first, for at most
  * `ms` milliseconds (and always one): called each frame on foot, so the tiles round the walker are ready before the
  * walker gets there. */
