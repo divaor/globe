@@ -345,6 +345,8 @@ export class Learn {
   /** Closes the quiz or tour on screen (a map game is starting). */
   async closeAll() { this.stopTour(); await this.stopQuiz(); }
   /** A quiz or a tour is on screen (the back button closes it). */
+  /** A tour's stop that shows the Earth of another date (Languages through time). */
+  get dated(): boolean { return !!this.tour?.steps[this.tour.i]?.tongues; }
   get busy() { return !!this.quiz || !!this.tour; }
 
   /** The filters on the map before a quiz began, put away while it is on (their names and dots would give answers

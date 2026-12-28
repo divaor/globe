@@ -114,12 +114,12 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   // The Time machine (v0.65.0): one date for the whole Earth, under the filters that are on; a game, a quiz or tour,
   // or the screensaver show today's map (but Guess the date's hidden date, and the Through time playlist's dates, v0.67.0).
   const then = new TimeMachine(app, shell, time);
-  then.blocked = () => !!play.host.current || learn.busy || (app.ambient.on && !shell.ambient.dated);
+  then.blocked = () => !!play.host.current || (learn.busy && !learn.dated) || (app.ambient.on && !shell.ambient.dated);
   // Religions through history (v0.88.0): the world by religion at the Time machine's date, with a slider of its own.
   const religions = new Religions(app, shell, then, (id) => void time.stories.beliefs.open(id).catch(() => {}));
   // Languages through time (v0.108.0): what people spoke at the Time machine's date, with a slider of its own.
   const tongues = new Tongues(app, shell, then);
-  then.quiet = () => app.ambient.on || religions.isOpen || tongues.isOpen;
+  then.quiet = () => app.ambient.on || religions.isOpen || tongues.isOpen || learn.dated;
   // Customs of the world (v0.95.0): what is usual, frowned upon or against the law, country by country.
   const customs = new Customs(app, shell);
   // An asteroid passing close (v0.61.0): Tonight's sky closes and the space view shows the flyby round the Earth.
