@@ -1905,6 +1905,7 @@ Its people come from the same code as Pompeii's: `life.mjs` has the opening hour
 `ostia-tour.ts` and `ostia-quiz.ts` those to follow, the tour and the quiz (`npm run test:ostia-tour`). Two houses can be climbed: `upstairs.mjs` draws
 their floors, and `tenants.ts` says who lives there and what each does from midnight to midnight (`npm run test:ostia-tenants`).
 After dark, in both cities, walls stop the light of lanterns and of the lamps upstairs: `lampshade.ts` (`npm run test:lampshade`).
+A new hour is as bright as it should be from its first frame on, whatever is still on its way (`npm run test:flash`).
 
 **Today's cities at past dates** (`scripts/data/cities/build-modern.mjs` builds `public/data/cities/modern.json`,
 v0.69.0; the format in `scripts/data/cities/modern/README.md`): the cities of `modern-pick.mjs` (the app's cities of

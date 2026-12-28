@@ -49,10 +49,13 @@ export class Ahead {
   private casters: Drawn[] = [];
   private turn = true; // (a frame of the picture first)
   private few = 1;
+  /** Where the shadows' own programs are made from, where the frame's own picture follows at once: three draws a light's shadows
+   * once a frame for each camera, and the picture is to have its own again. */
+  private readonly beside = new THREE.PerspectiveCamera();
   /** No step before then: they are to take a sixth of the time at most, also where each takes long. */
   private rest = 0;
 
-  constructor(private readonly renderer: WebGPURenderer, private readonly scene: THREE.Scene, private readonly camera: THREE.Camera, private readonly ways: Way[]) {}
+  constructor(private readonly renderer: WebGPURenderer, private readonly scene: THREE.Scene, private readonly camera: THREE.PerspectiveCamera, private readonly ways: Way[]) {}
 
   get done() { return !this.ways.length; }
 
@@ -78,7 +81,12 @@ export class Ahead {
       some.push(o);
     }
     if (some.length) {
+      // (The light tier's shadows, if they are due, wait for the frame's own picture: here they would be those of these few
+      // things only, and the town lay in full sunlight for a frame or two.)
+      const due = !shade && sun.shadow.needsUpdate;
+      if (due) sun.shadow.needsUpdate = false;
       this.draw(some, way, shade);
+      if (due) sun.shadow.needsUpdate = true;
       const ms = performance.now() - t;
       this.rest = t + ms * 6;
       this.few = Math.max(1, Math.min(16, ms < LONG ? this.few + 1 : ms > LONG * 1.6 ? this.few >> 1 : this.few));
@@ -86,7 +94,7 @@ export class Ahead {
     }
     // The shadows last, then the next picture.
     if (shade) { shade.see(1 << READY); shade.again(); } else sun.shadow.needsUpdate = true;
-    this.draw(this.casters, way, shade);
+    this.draw(this.casters, way, shade, way.passes ? this.camera : this.beside.copy(this.camera, false));
     this.ways.shift();
     this.list = null; this.at = 0; this.met.clear(); this.casters = [];
     return { taken: way.passes, shadows: true };
@@ -102,8 +110,8 @@ export class Ahead {
     return l;
   }
 
-  private draw(list: Drawn[], way: Way, shade: Shade | null) {
-    const { camera } = this, was = list.map((o) => [o.layers.mask, o.frustumCulled, o.visible] as const), mask = camera.layers.mask;
+  private draw(list: Drawn[], way: Way, shade: Shade | null, camera = this.camera) {
+    const was = list.map((o) => [o.layers.mask, o.frustumCulled, o.visible] as const), mask = camera.layers.mask;
     for (const o of list) { o.layers.enable(READY); o.frustumCulled = false; o.visible = true; }
     camera.layers.set(READY);
     try {

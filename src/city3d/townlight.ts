@@ -103,6 +103,9 @@ class Epoch {
   private readonly gain = uniform(1);
   private want: [string, string, number] | null = null;
   private drawn = '';
+  /** Whether the pictures wanted are the lamps' (or the Sun's), and of which the light shown is: null of neither, all dark. */
+  private lamps = false;
+  private shows: boolean | null = null;
   asked = false;
   /** The ground's map as it came, for the eye (TownLight.at). */
   map: { w: number; h: number; data: Uint8Array } | null = null;
@@ -174,6 +177,7 @@ class Epoch {
     // (From before dawn to the evening there is no in-between.)
     if (lamps && i === 0) f = hour < 12 ? 0 : 1;
     this.want = [file(i), file(i + 1), f];
+    this.lamps = !!lamps;
     for (const x of f <= 0 ? [file(i)] : f >= 1 ? [file(i + 1)] : [file(i), file(i + 1)]) {
       if (this.pictures.has(x) || this.coming.has(x)) continue;
       this.coming.set(x, pixels(`${this.base}${x}`).then((p) => {
@@ -195,19 +199,33 @@ class Epoch {
   private draw() {
     if (!this.want) return;
     const [h0, h1, f] = this.want, p0 = this.pictures.get(h0), p1 = this.pictures.get(h1), a = p0 ?? p1, b = p1 ?? p0;
+    // Both still on their way: the light there is stays, but not the Sun's as if it were the lamps', nor theirs as the Sun's
+    // (the whole town shone like one lamp until their picture was there): none, then.
+    if (!a || !b) {
+      if (this.shows === null || this.shows === this.lamps) return;
+      const { value } = this.gain;
+      this.gain.value = 0;
+      this.paint();
+      this.gain.value = value; this.shows = null; this.drawn = '';
+      return;
+    }
     // One of the two still on its way: the other alone, if it is the one that counts most.
-    if (!a || !b) return;
     const t = p0 && p1 ? f : 0, key = `${a.id} ${b.id} ${t} ${this.gain.value}`;
     if (key === this.drawn) return;
     this.drawn = key;
     this.a.value = a; this.b.value = b; this.t.value = t;
+    this.shows = this.gain.value ? this.lamps : null;
+    this.paint();
+    // The hours least lately used go.
+    for (const [h, p] of [[h0, p0], [h1, p1]] as const) if (p) { this.pictures.delete(h); this.pictures.set(h, p); }
+    for (const [h, p] of this.pictures) { if (this.pictures.size <= KEEP) break; this.pictures.delete(h); p.dispose(); }
+  }
+
+  private paint() {
     const r = this.renderer, was = r.getRenderTarget();
     r.setRenderTarget(this.sun);
     this.quad.render(r);
     r.setRenderTarget(was);
-    // The hours least lately used go.
-    for (const [h, p] of [[h0, p0], [h1, p1]] as const) if (p) { this.pictures.delete(h); this.pictures.set(h, p); }
-    for (const [h, p] of this.pictures) { if (this.pictures.size <= KEEP) break; this.pictures.delete(h); p.dispose(); }
   }
 
   dispose() {
