@@ -20,7 +20,7 @@ import type { InfoRow, LayerDef, LayerHit, LayerInstance, LayerTapUi, LegendItem
 import { crowdOf, type Placed } from '../crowd';
 import { begunBy, dateText, happeningAt, thenKey, thenPlace, thenYear } from '../../then/filters';
 import { pick2 } from '../breeds-data';
-import { CREATURE_KINDS, kin, kinCreatures, LEGEND_BEHIND, LEGEND_KINDS, LEGEND_MOTIFS, SURE, type Choice, type Legend } from '../legends-data';
+import { CREATURE_KINDS, kin, kinCreatures, LEGEND_BEHIND, LEGEND_KINDS, LEGEND_MOTIFS, otherName, SURE, type Choice, type Legend } from '../legends-data';
 import { LEGEND_STORIES } from '../legends-stories';
 import { summary, wikiHref, tx2, NEW_RING, inventionSize, INVENTIONS_APART } from './heritage';
 
@@ -186,7 +186,7 @@ const shared: Pick<LayerDef, 'load' | 'onOptionsChanged' | 'drawOverlay' | 'labe
     const out: LayerHit[] = [];
     for (const l of legends) {
       if (isCreatures(inst) !== !!l.cr) continue; // each is found once, by the filter that is about it
-      const own = Math.max(match(nameOf(l)), match(l.n[0]) - 1, match(l.n[1]) - 1), also = l.a ? [...l.a[0], ...l.a[1]].map((n) => [n, match(n) - 2] as const).sort((a, b) => b[1] - a[1])[0] : undefined;
+      const own = Math.max(match(nameOf(l)), match(l.n[0]) - 1, match(l.n[1]) - 1), also = otherName(l, match);
       const sc = Math.max(own, also?.[1] ?? 0);
       if (sc <= 0) continue;
       out.push({ label: nameOf(l), sub: [tx2(inst.def.name), pick2(l.p)].join(' · '), icon: l.i, lon: l.at[0], lat: l.at[1], score: sc, wz: 5.5, dot: l, ...(also && also[1] > own ? { also: also[0] } : {}),

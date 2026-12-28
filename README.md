@@ -884,6 +884,18 @@ A backup made as Atlas Globe still opens.
     and it says who was harmed where a tale was used against people.
   - With Myths and legends on too, each story is drawn once. Countries' cards have a line and a button of their own for the
     creatures, and Where is it from? a category, with what the creature looks like as the clue after a miss.
+- **Fairy and folk tales (Filters → Culture → Fairy and folk tales, v0.107.0):** 92 tales where they are most at home, from
+  Cinderella and Momotaro to Anansi, Brer Rabbit and Juan Bobo.
+  - **A tale's journey:** opening a card draws the versions people wrote down (425 in all) on the globe, numbered by age, each
+    with its year, its place, who wrote it and what was new in it. A line joins two versions only where one is known to come
+    from the other, and a broken line where that is argued. *Follow its journey* goes from one to the next.
+  - The card tells the tale to its end, what older tellings had that ours left out, what it was for, and what became of it.
+  - Choose by kind (magic, dark woods, talking animals, clever folk, tales that teach, tales for the little ones, tales with
+    an author) or by an idea they share: a stepmother, a forbidden door, an animal husband or wife, a helper, a race.
+  - The ring's colour is the age of the oldest version we have. The Time machine shows only what had been written down by
+    the date. Two peoples with the same idea are not said to have it from each other without evidence.
+  - Search finds them in five languages, countries' cards have a line and a button for them, 12 open their step in *Tales
+    that travel*, and Where is it from? has a category.
 - **Customs of the world (Explore → Customs of the world, v0.95.0):** what is usual, accepted, frowned upon or against
   the law today, country by country.
   - 34 subjects in six themes, for 201 countries: at home and at the table (shoes indoors, eating with your hand, the left
@@ -1429,9 +1441,9 @@ A backup made as Atlas Globe still opens.
 - **Where is it from?** (Play → Map games → Where is it from?, or in Fill the map's panel, v0.86.0): fill the map with
   things that come from each country: **animal breeds** (the breed atlases' dogs, cats, horses, cattle, sheep, birds…),
   **paintings and art**, **books**, **music** (kinds of music, dances, songs, operas, instruments), **famous people**
-  (where they were born), **inventions and discoveries**, **famous buildings**, **dishes**, **myths and legends**
-  and **folk creatures** (v0.105.0 and v0.106.0; other countries that tell the same story are no miss), or **a bit of
-  everything**.
+  (where they were born), **inventions and discoveries**, **famous buildings**, **dishes**, **myths and legends**,
+  **folk creatures** and **folk tales** (v0.105.0 to v0.107.0; other countries that tell the same story are no miss), or
+  **a bit of everything**.
   The card shows the thing asked: its picture when there is one, its name and its kind ("Dog breed", "Novel",
   "Cathedral"). A miss brings its clues (who made it and when, what it is like, a person's years), then the neighbours
   and the circle as in Fill the map; the answer says more about it, with the picture's credit. **Easy** asks each

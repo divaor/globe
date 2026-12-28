@@ -1,13 +1,13 @@
 // Where is it from? (Fill the map, v0.86.0): the rules, with no browser code (scripts/test/fill.mjs checks them with
-// Node). A thing is shown (a breed, a painting, a book, music, a person, an invention, a building, a dish, a legend, a folk creature) and the
+// Node). A thing is shown (a breed, a painting, a book, music, a person, an invention, a building, a dish, a legend, a folk creature, a tale) and the
 // country it is from is tapped. Each category has two maps: Easy asks each country's best-known thing (rank 1), Hard
 // a less-known one (rank 2 and on, picked at random), and leaves out the countries that have none. A bit of
 // everything mixes the categories, one at random for each country. A country with nothing in a category is not in its
 // map.
 
-export type WList = 'breeds' | 'art' | 'books' | 'music' | 'people' | 'inventions' | 'buildings' | 'dishes' | 'legends' | 'creatures';
+export type WList = 'breeds' | 'art' | 'books' | 'music' | 'people' | 'inventions' | 'buildings' | 'dishes' | 'legends' | 'creatures' | 'tales';
 export type WCat = WList | 'mixed';
-export const WLISTS: WList[] = ['breeds', 'art', 'books', 'music', 'people', 'inventions', 'buildings', 'dishes', 'legends', 'creatures'];
+export const WLISTS: WList[] = ['breeds', 'art', 'books', 'music', 'people', 'inventions', 'buildings', 'dishes', 'legends', 'creatures', 'tales'];
 export const WCATS: WCat[] = [...WLISTS, 'mixed'];
 export type WLevel = 'easy' | 'hard';
 export const WLEVELS: WLevel[] = ['easy', 'hard'];
