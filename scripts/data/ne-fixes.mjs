@@ -21,3 +21,19 @@ export function fixPlaces(fc) {
   }
   return fc;
 }
+
+// Natural Earth's countries with a wrong or former name (v0.102.1), by ADM0_A3. build-base.mjs and i18n/names.mjs run the
+// countries through fixCountries() first.
+//   - The Spratly Islands have the names and the Wikidata item of Wake Island, 5,000 km away.
+//   - Nauru's official name is Naoero since 2026 (UNTERM; its codes NR and NRU stay).
+const all = (n) => ({ NAME: n, NAME_LONG: n, ADMIN: n, ABBREV: n, SOVEREIGNT: n, NAME_EN: n, NAME_ES: n, NAME_PT: n, NAME_FR: n, NAME_DE: n });
+const COUNTRY_FIX = {
+  PGA: { NAME_EN: 'Spratly Islands', NAME_ES: 'Islas Spratly', NAME_PT: 'Ilhas Spratly', NAME_FR: 'Îles Spratleys', NAME_DE: 'Spratly-Inseln', WIKIDATAID: 'Q215664' },
+  NRU: all('Naoero'),
+};
+
+/** Corrects the known wrong names in a countries FeatureCollection (in place) and returns it. */
+export function fixCountries(fc) {
+  for (const f of fc.features) Object.assign(f.properties, COUNTRY_FIX[f.properties.ADM0_A3]);
+  return fc;
+}

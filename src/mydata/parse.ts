@@ -124,7 +124,7 @@ const ALIASES: Record<string, string[]> = {
   COG: ['congo rep', 'congo', 'congo brazzaville', 'republic of congo'], GMB: ['gambia'], BHS: ['bahamas'],
   FSM: ['micronesia fed sts', 'micronesia', 'micronesia federated states of'], LCA: ['st lucia'], KNA: ['st kitts and nevis'],
   VCT: ['st vincent and the grenadines', 'st vincent and grenadines'], KGZ: ['kyrgyz republic'], SVK: ['slovak republic'],
-  MKD: ['macedonia', 'fyrom', 'macedonia fyr', 'north macedonia'], SWZ: ['swaziland', 'eswatini'], MMR: ['burma', 'myanmar'],
+  MKD: ['macedonia', 'fyrom', 'macedonia fyr', 'north macedonia'], SWZ: ['swaziland', 'eswatini'], NRU: ['nauru', 'naoero'], MMR: ['burma', 'myanmar'],
   CPV: ['cape verde', 'cabo verde'], TLS: ['timor leste', 'east timor'], HKG: ['hong kong sar china', 'hong kong'],
   MAC: ['macao sar china', 'macau', 'macao'], PSE: ['west bank and gaza', 'palestinian territories', 'state of palestine', 'palestine state of'],
   BRN: ['brunei darussalam'], MDA: ['moldova republic of', 'republic of moldova'], VAT: ['holy see', 'vatican'],

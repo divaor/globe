@@ -53,7 +53,9 @@ const countryAt = (lon, lat) => {
 };
 
 const cat = (field, key) => attrs.fields[field]?.categories?.[key];
-const names = (id) => [meta[id]?.n, meta[id]?.es, meta[id]?.sn, meta[id]?.ses].filter(Boolean).map((x) => x.toLowerCase());
+/** Former names people still know a country by, and its people and language are still called after. */
+const FORMER = { NRU: ['Nauru'] };
+const names = (id) => [meta[id]?.n, meta[id]?.es, meta[id]?.sn, meta[id]?.ses, ...(FORMER[id] ?? [])].filter(Boolean).map((x) => x.toLowerCase());
 /** A clue that names its country gives it away. */
 const givesAway = (id, text) => names(id).some((n) => n.length > 3 && text.toLowerCase().includes(n));
 
