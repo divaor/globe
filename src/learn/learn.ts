@@ -50,6 +50,7 @@ import { outside } from '../data/outside';
 import { loadCompanies, nm as coName, what as coWhat, foundedText, sectorName, SECTOR, type CoData, type Company } from '../companies/companies';
 import { fromQuestions, olderQuestions, ownerQuestions, chainOf } from '../companies/logic';
 import { homeFromQs, homeWhyQs } from './homes-quiz';
+import type { Claim } from './claims';
 import { askable, whereQs, whoseQs } from '../customs/quiz';
 
 /** Where chance comes from: Math.random, or a seeded source while the daily challenge picks its questions. */
@@ -63,7 +64,7 @@ function seeded(seed: number): () => number {
 /** FNV-1a: a number from a string (the day). */
 const hash = (str: string) => { let x = 0x811c9dc5; for (let i = 0; i < str.length; i++) { x ^= str.charCodeAt(i); x = Math.imul(x, 0x01000193); } return x >>> 0; };
 
-type QuizKind = 'customwhere' | 'customwhose' | 'homefrom' | 'homewhy' | 'seafeature' | 'zone' | 'find' | 'flag' | 'capital' | 'where' | 'when' | 'dish' | 'era' | 'civ' | 'period' | 'region' | 'champion' | 'link' | 'journey' | 'faith' | 'script' | 'family' | 'plague' | 'disaster' | 'listen' | 'opening' | 'artist' | 'site' | 'inventor' | 'order' | 'detective' | 'daily' | 'world' | 'landed' | 'constellation' | 'element' | 'hop' | 'museum' | 'habitat' | 'lives' | 'grows' | 'season' | 'deep' | 'layers' | 'legacy' | 'deeporder' | 'cofrom' | 'coold' | 'coowner' | 'sport' | 'sportfrom' | 'sportorder' | 'breed' | 'breedfrom' | 'breedjob' | 'horse' | 'horsefrom' | 'horsejob' | 'farm' | 'farmfrom' | 'farmjob' | 'pet' | 'petfrom' | 'petjob' | 'pompeii' | 'ostia';
+type QuizKind = 'claims' | 'customwhere' | 'customwhose' | 'homefrom' | 'homewhy' | 'seafeature' | 'zone' | 'find' | 'flag' | 'capital' | 'where' | 'when' | 'dish' | 'era' | 'civ' | 'period' | 'region' | 'champion' | 'link' | 'journey' | 'faith' | 'script' | 'family' | 'plague' | 'disaster' | 'listen' | 'opening' | 'artist' | 'site' | 'inventor' | 'order' | 'detective' | 'daily' | 'world' | 'landed' | 'constellation' | 'element' | 'hop' | 'museum' | 'habitat' | 'lives' | 'grows' | 'season' | 'deep' | 'layers' | 'legacy' | 'deeporder' | 'cofrom' | 'coold' | 'coowner' | 'sport' | 'sportfrom' | 'sportorder' | 'breed' | 'breedfrom' | 'breedjob' | 'horse' | 'horsefrom' | 'horsejob' | 'farm' | 'farmfrom' | 'farmjob' | 'pet' | 'petfrom' | 'petjob' | 'pompeii' | 'ostia';
 /** An item of a story collection, tagged with its collection. */
 interface QItem extends CollectionItem { kind: StoryKind; pop?: number }
 /** A site of data/layers/heritage.json (scripts/data/world-heritage/build.py). */
@@ -74,6 +75,8 @@ interface Q {
   sea?: { at?: [number, number]; prompt: string; item?: string; hint?: string; labels: Record<string, string>; note?: string };
   /** v0.64.0, the companies: where the answer is, pinned on the map once answered. */
   co?: { at: [number, number]; text: string };
+  /** Real, legend or a bit of both?: the claim, with the story that tells it. */
+  claim?: Claim;
   /** How well do you know Pompeii? and Ostia?: its picture, and where in the 3D town the answer is to be seen (city3d/quiz.ts, ostia-quiz.ts). */
   town?: { city: string; icon: string; see: string };
   id: string; kind?: QuizKind; options?: string[]; item?: QItem; ok?: boolean; given?: string; pick?: string; link?: Link; lang?: string;
@@ -517,6 +520,7 @@ export class Learn {
       ['legacy', '🏺', L('Who gave us this?', '¿Quién nos dio esto?'), L('Paper, algebra, the 365-day year, the tomato…: which past civilization gave it to us?', 'El papel, el álgebra, el año de 365 días, el tomate…: ¿qué civilización del pasado nos lo dio?')],
       ['pompeii', '🏛️', L('How well do you know Pompeii?', '¿Cuánto sabes de Pompeya?'), L('The Roman town under Vesuvius: after each question you can go and see for yourself, in 3D.', 'La ciudad romana bajo el Vesubio: después de cada pregunta puedes ir a verlo en 3D.')],
       ['ostia', '⚓', L('How well do you know Ostia?', '¿Cuánto sabes de Ostia?'), L('Rome’s port about AD 200, its ships, bakeries, firemen and gods: after each question you can go and see for yourself, in 3D.', 'El puerto de Roma hacia el año 200, sus barcos, panaderías, bomberos y dioses: después de cada pregunta puedes ir a verlo en 3D.')],
+      ['claims', '⚖️', L('Real, legend or a bit of both?', '¿Real, leyenda o un poco de las dos?'), L('A fish back from the dead, a pope who was a woman, an island on every map...: which are real, which are legends, and which are both?', 'Un pez que volvió de la extinción, una papisa, una isla que estaba en todos los mapas...: ¿qué es real, qué es leyenda y qué es las dos cosas?')],
       ['customwhere', '🙅', L('Usual here, forbidden there', 'Normal aquí, prohibido allá'), L('Eating with your hand, a glass of wine, a bow...: in which country is it usual, and where is it against the law?', 'Comer con la mano, una copa de vino, una reverencia...: ¿en qué país es habitual y dónde está prohibido?')],
       ['customwhose', '🎎', L('Whose custom was this?', '¿De quién era esta costumbre?'), L('A quarrel settled by singing, a wedding with no priest...: which people of the past did it?', 'Una pelea que se resuelve cantando, una boda sin cura...: ¿qué pueblo del pasado lo hacía?')],
       ['homefrom', '🏡', L('Where is this home from?', '¿De dónde es esta casa?'), L('The yaodong, the trullo, the hogan, the tongkonan...: in which country do people build each home?', 'El yaodong, el trullo, el hogan, el tongkonan...: ¿en qué país se construye cada casa?')],
@@ -638,7 +642,7 @@ export class Learn {
     if (kind === 'family') { await this.startFamilyQuiz(); return; }
     if (kind === 'capital' || kind === 'daily') await loadDeck();
     if (kind === 'daily') { await this.startDaily(); return; }
-    const qs = kind === 'pompeii' || kind === 'ostia' ? await this.townQs(kind, 10) : kind === 'world' ? await this.worldQs(10) : kind === 'landed' ? await this.landedQs(10) : kind === 'constellation' ? await this.constellationQs(10) : kind === 'element' ? await this.elementQs(10) : kind === 'order' ? await this.orderQs(10) : kind === 'deeporder' ? await this.deepOrderQs(10) : kind === 'sportorder' ? await this.sportOrderQs(10) : kind === 'detective' ? await this.detectiveQs(10) : kind === 'hop' ? await this.hopQs(10, region) : kind === 'museum' ? await this.museumQs(10) : kind === 'habitat' ? await this.habitatQs(10) : kind === 'lives' ? await this.livesQs(10) : kind === 'grows' ? await this.growsQs(10) : kind === 'season' ? await this.seasonQs(10) : kind === 'seafeature' ? await this.seaFeatureQs(10) : kind === 'zone' ? await this.zoneQs(10) : kind === 'deep' ? await this.deepQs(10) : kind === 'layers' ? await this.downQs(8) : kind === 'legacy' ? await this.legacyQs(10) : kind === 'homefrom' || kind === 'homewhy' ? await this.homeQs(kind, 10) : kind === 'customwhere' || kind === 'customwhose' ? await this.customQs(kind, 10) : kind === 'cofrom' || kind === 'coold' || kind === 'coowner' ? await this.companyQs(kind, 10) : ITEM_QUIZZES.includes(kind) ? await this.itemQs(kind, 10) : this.countryQs(kind, region, 10);
+    const qs = kind === 'pompeii' || kind === 'ostia' ? await this.townQs(kind, 10) : kind === 'world' ? await this.worldQs(10) : kind === 'landed' ? await this.landedQs(10) : kind === 'constellation' ? await this.constellationQs(10) : kind === 'element' ? await this.elementQs(10) : kind === 'order' ? await this.orderQs(10) : kind === 'deeporder' ? await this.deepOrderQs(10) : kind === 'sportorder' ? await this.sportOrderQs(10) : kind === 'detective' ? await this.detectiveQs(10) : kind === 'hop' ? await this.hopQs(10, region) : kind === 'museum' ? await this.museumQs(10) : kind === 'habitat' ? await this.habitatQs(10) : kind === 'lives' ? await this.livesQs(10) : kind === 'grows' ? await this.growsQs(10) : kind === 'season' ? await this.seasonQs(10) : kind === 'seafeature' ? await this.seaFeatureQs(10) : kind === 'zone' ? await this.zoneQs(10) : kind === 'deep' ? await this.deepQs(10) : kind === 'layers' ? await this.downQs(8) : kind === 'legacy' ? await this.legacyQs(10) : kind === 'homefrom' || kind === 'homewhy' ? await this.homeQs(kind, 10) : kind === 'claims' ? await this.claimQs(10) : kind === 'customwhere' || kind === 'customwhose' ? await this.customQs(kind, 10) : kind === 'cofrom' || kind === 'coold' || kind === 'coowner' ? await this.companyQs(kind, 10) : ITEM_QUIZZES.includes(kind) ? await this.itemQs(kind, 10) : this.countryQs(kind, region, 10);
     if (!qs?.length) { this.needsData(kind === 'detective' ? L('This game needs its maps; check your connection.', 'Este juego necesita sus mapas; revisa tu conexión.') : kind === 'hop' ? L('This quiz needs the border data; check your connection.', 'Este concurso necesita los datos de fronteras; revisa tu conexión.') : kind === 'museum' ? L('This quiz needs the art guide; check your connection.', 'Este concurso necesita la guía de arte; revisa tu conexión.') : kind === 'habitat' || kind === 'lives' ? L('This quiz needs the animal data; check your connection.', 'Este concurso necesita los datos de animales; revisa tu conexión.') : kind === 'grows' || kind === 'season' ? L('This quiz needs the plant data; check your connection.', 'Este concurso necesita los datos de plantas; revisa tu conexión.') : kind === 'homefrom' || kind === 'homewhy' ? L('This quiz needs the homes; check your connection.', 'Este concurso necesita las casas; revisa tu conexión.') : kind === 'legacy' ? L('This quiz needs the legacies; check your connection.', 'Este concurso necesita los legados; revisa tu conexión.') : kind === 'cofrom' || kind === 'coold' || kind === 'coowner' ? L('This quiz needs the companies; check your connection.', 'Este concurso necesita las empresas; revisa tu conexión.') : undefined); return; }
     await this.begin(kind, region, qs);
   }
@@ -1596,6 +1600,17 @@ export class Learn {
     });
   }
   /** Customs of the world (v0.98.0): where something is usual or against the law, and which people of the past did it. */
+  /** Real, legend or a bit of both? (v0.105.0): a claim to judge, then what is known about it. */
+  private async claimQs(n: number): Promise<Q[]> {
+    if (!n) return [];
+    const { claimQs, VERDICTS } = await import('./claims');
+    const all = await loadJSON<{ claims: Claim[] }>('legends/claims.json').then((x) => x.claims).catch(() => [] as Claim[]);
+    const labels = { real: `✅ ${L('Real', 'Real')}`, legend: `🐉 ${L('Legend', 'Leyenda')}`, both: `⚖️ ${L('A bit of both', 'Un poco de las dos')}` };
+    return claimQs(all, n, () => rand()).map((c) => ({
+      id: c.a, kind: 'claims' as const, options: VERDICTS.slice(), claim: c, co: { at: c.at, text: c.icon },
+      sea: { prompt: L('Real, legend or a bit of both?', '¿Real, leyenda o un poco de las dos?'), item: `${c.icon} ${tx(c.q)}`, labels, note: tx(c.no) },
+    }));
+  }
   private async customQs(kind: 'customwhere' | 'customwhose', n: number): Promise<Q[]> {
     if (!n) return [];
     const meta = this.app.data.meta, two = ([en, es]: [string, string]) => tx({ en, es });
@@ -2394,7 +2409,7 @@ export class Learn {
   /** The result: the score, then every question, right or wrong, with a small picture; a tap shows it on the map. */
   private renderResult() {
     const q = this.quiz!;
-    const top = q.kind === 'pompeii' ? L('Pompeian at heart! 🏛️', '¡Con alma de Pompeya! 🏛️') : q.kind === 'ostia' ? L('You know your way round the port! ⚓', '¡Te mueves por el puerto como en casa! ⚓') : q.kind === 'legacy' ? L('Heir of the ages! 🏺', '¡Heredero de los siglos! 🏺') : q.kind === 'homefrom' || q.kind === 'homewhy' ? L('At home anywhere! 🏡', '¡En casa en todas partes! 🏡') : q.kind === 'customwhere' || q.kind === 'customwhose' ? L('A perfect guest! 🤝', '¡Una visita perfecta! 🤝') : q.kind === 'cofrom' || q.kind === 'coold' || q.kind === 'coowner' ? L('Business whiz! 💼', '¡Experto en empresas! 💼') : q.kind === 'seafeature' || q.kind === 'zone' ? L('Ocean explorer! 🌊', '¡Explorador del océano! 🌊') : q.kind === 'deep' || q.kind === 'layers' ? L('Deep digger! ⛏️', '¡Gran excavador! ⛏️') : q.kind === 'habitat' || q.kind === 'lives' ? L('Nature expert! 🐾', '¡Experto en naturaleza! 🐾') : q.kind === 'grows' || q.kind === 'season' ? L('Green thumb! 🌿', '¡Mano verde! 🌿') : q.kind === 'order' ? L('Time keeper! ⏳', '¡Guardián del tiempo! ⏳') : q.kind === 'detective' ? L('Master detective! 🕵️', '¡Gran detective! 🕵️') : q.kind === 'site' ? L('Heritage explorer! 🏛️', '¡Explorador del patrimonio! 🏛️') : q.kind === 'breed' || q.kind === 'breedfrom' || q.kind === 'breedjob' ? L('Dog expert! 🐕', '¡Experto en perros! 🐕') : q.kind === 'horse' || q.kind === 'horsefrom' || q.kind === 'horsejob' ? L('Horse expert! 🐎', '¡Experto en caballos! 🐎') : q.kind === 'farm' || q.kind === 'farmfrom' || q.kind === 'farmjob' ? L('Farm expert! 🚜', '¡Experto en la granja! 🚜') : q.kind === 'pet' || q.kind === 'petfrom' || q.kind === 'petjob' ? L('Pet expert! 🐾', '¡Experto en mascotas! 🐾') : q.kind === 'world' || q.kind === 'landed' ? L('Space explorer! 🚀', '¡Explorador del espacio! 🚀') : q.kind === 'constellation' || q.kind === 'element' ? L('Star gazer! ✨', '¡Observador de estrellas! ✨') : q.kind === 'inventor' ? L('Inventive mind! 💡', '¡Mente inventiva! 💡') : q.kind === 'champion' ? L('Sports master! 🏆', '¡Maestro del deporte! 🏆') : q.kind === 'family' || q.kind === 'script' ? L('Language master! 🗣️', '¡Maestro de las lenguas! 🗣️') : q.kind === 'link' ? L('Data master! 📊', '¡Maestro de los datos! 📊') : q.kind === 'plague' ? L('Disease detective! 🔬', '¡Detective de epidemias! 🔬') : q.kind === 'disaster' ? L('Disaster expert! 🌋', '¡Experto en desastres! 🌋') : q.kind === 'listen' ? L('Golden ears! 🎧', '¡Oído de oro! 🎧') : q.kind === 'opening' ? L('Bookworm! 📚', '¡Ratón de biblioteca! 📚') : q.kind === 'artist' ? L('Art expert! 🎨', '¡Experto en arte! 🎨') : ITEM_QUIZZES.includes(q.kind) ? L('History master! 🏆', '¡Maestro de la historia! 🏆') : L('Geography master! 🏆', '¡Maestro de la geografía! 🏆');
+    const top = q.kind === 'pompeii' ? L('Pompeian at heart! 🏛️', '¡Con alma de Pompeya! 🏛️') : q.kind === 'ostia' ? L('You know your way round the port! ⚓', '¡Te mueves por el puerto como en casa! ⚓') : q.kind === 'claims' ? L('Nobody fools you! 🕵️', '¡A ti nadie te engaña! 🕵️') : q.kind === 'legacy' ? L('Heir of the ages! 🏺', '¡Heredero de los siglos! 🏺') : q.kind === 'homefrom' || q.kind === 'homewhy' ? L('At home anywhere! 🏡', '¡En casa en todas partes! 🏡') : q.kind === 'customwhere' || q.kind === 'customwhose' ? L('A perfect guest! 🤝', '¡Una visita perfecta! 🤝') : q.kind === 'cofrom' || q.kind === 'coold' || q.kind === 'coowner' ? L('Business whiz! 💼', '¡Experto en empresas! 💼') : q.kind === 'seafeature' || q.kind === 'zone' ? L('Ocean explorer! 🌊', '¡Explorador del océano! 🌊') : q.kind === 'deep' || q.kind === 'layers' ? L('Deep digger! ⛏️', '¡Gran excavador! ⛏️') : q.kind === 'habitat' || q.kind === 'lives' ? L('Nature expert! 🐾', '¡Experto en naturaleza! 🐾') : q.kind === 'grows' || q.kind === 'season' ? L('Green thumb! 🌿', '¡Mano verde! 🌿') : q.kind === 'order' ? L('Time keeper! ⏳', '¡Guardián del tiempo! ⏳') : q.kind === 'detective' ? L('Master detective! 🕵️', '¡Gran detective! 🕵️') : q.kind === 'site' ? L('Heritage explorer! 🏛️', '¡Explorador del patrimonio! 🏛️') : q.kind === 'breed' || q.kind === 'breedfrom' || q.kind === 'breedjob' ? L('Dog expert! 🐕', '¡Experto en perros! 🐕') : q.kind === 'horse' || q.kind === 'horsefrom' || q.kind === 'horsejob' ? L('Horse expert! 🐎', '¡Experto en caballos! 🐎') : q.kind === 'farm' || q.kind === 'farmfrom' || q.kind === 'farmjob' ? L('Farm expert! 🚜', '¡Experto en la granja! 🚜') : q.kind === 'pet' || q.kind === 'petfrom' || q.kind === 'petjob' ? L('Pet expert! 🐾', '¡Experto en mascotas! 🐾') : q.kind === 'world' || q.kind === 'landed' ? L('Space explorer! 🚀', '¡Explorador del espacio! 🚀') : q.kind === 'constellation' || q.kind === 'element' ? L('Star gazer! ✨', '¡Observador de estrellas! ✨') : q.kind === 'inventor' ? L('Inventive mind! 💡', '¡Mente inventiva! 💡') : q.kind === 'champion' ? L('Sports master! 🏆', '¡Maestro del deporte! 🏆') : q.kind === 'family' || q.kind === 'script' ? L('Language master! 🗣️', '¡Maestro de las lenguas! 🗣️') : q.kind === 'link' ? L('Data master! 📊', '¡Maestro de los datos! 📊') : q.kind === 'plague' ? L('Disease detective! 🔬', '¡Detective de epidemias! 🔬') : q.kind === 'disaster' ? L('Disaster expert! 🌋', '¡Experto en desastres! 🌋') : q.kind === 'listen' ? L('Golden ears! 🎧', '¡Oído de oro! 🎧') : q.kind === 'opening' ? L('Bookworm! 📚', '¡Ratón de biblioteca! 📚') : q.kind === 'artist' ? L('Art expert! 🎨', '¡Experto en arte! 🎨') : ITEM_QUIZZES.includes(q.kind) ? L('History master! 🏆', '¡Maestro de la historia! 🏆') : L('Geography master! 🏆', '¡Maestro de la geografía! 🏆');
     const msg = q.score >= 9 ? top : q.score >= 6 ? L('Great job! 🌍', '¡Muy bien! 🌍') : L('Keep exploring! 🧭', '¡Sigue explorando! 🧭');
     if (q.kind === 'daily') { this.renderDailyResult(); return; }
     add(this.card, this.quizHead(`${L('Result', 'Resultado')} ${q.score}/${q.qs.length}`, ''));
@@ -2405,8 +2420,23 @@ export class Learn {
     done.addEventListener('click', () => this.stopQuiz());
     const list = h('div', { class: 'quiz-sum', role: 'list' });
     for (const cur of q.qs) list.append(this.resultRow(cur.kind ?? q.kind, cur));
+    const more = q.kind === 'claims' ? this.claimStories(q.qs) : null;
     add(this.card, resultCard({ stars: quizStars(q.score, q.qs.length), score: `${q.score}`, unit: `/ ${q.qs.length}`, headline: msg,
-      sub: q.score > (q.best ?? 0) ? L('New personal best!', '¡Nuevo récord personal!') : undefined, extra: [list], actions: [done, again] }));
+      sub: q.score > (q.best ?? 0) ? L('New personal best!', '¡Nuevo récord personal!') : undefined, extra: more ? [list, more] : [list], actions: [done, again] }));
+  }
+
+  /** The stories behind the claims just judged: a tap leaves the quiz and opens one where the claim is told. */
+  private claimStories(qs: Q[]): HTMLElement | null {
+    const row = h('div', { class: 'chip-row' });
+    for (const { claim: c } of qs) {
+      const key = c?.st?.[0] ?? c?.lg;
+      if (!c?.t || !key) continue;
+      const name = c.t[['en', 'es', 'pt', 'fr', 'de'].indexOf(lang())] ?? c.t[0];
+      const b = h('button', { type: 'button', class: 'pill sm', 'data-claim-story': key }, `${c.icon} ${name}`);
+      b.addEventListener('click', () => void this.stopQuiz().then(() => { if (c.st) this.app.emit('open-story', 'myths', c.st[0], c.st[1]); else this.app.emit('open-legend', c.lg); }));
+      row.append(b);
+    }
+    return row.childElementCount ? h('div', { class: 'claim-stories' }, h('div', { class: 'tool-hint' }, L('Read the stories behind them:', 'Lee las historias que hay detrás:')), row) : null;
   }
 
   /** The daily challenge's result: the score, its squares to share, the streak, and every question. */
@@ -2446,12 +2476,12 @@ export class Learn {
           h('span', { class: 'quiz-sum-ans' }, cur.ok ? right.map((x) => this.depthLabel(x)).join(' · ') : cur.given ? L('you said {0}', 'dijiste {0}', cur.given) : L('no answer', 'sin respuesta'))),
         h('span', { class: 'quiz-sum-mark' }, cur.ok ? '✓' : '✗'));
     }
-    const name = it ? tx(it.name) : sp ? tt(sp.n) : cur.hop ? this.hopWay(cur) : cur.art ? this.workTitle(cur.art.work) : cur.deep ? L('Which goes deeper?', '¿Cuál llega más hondo?') : cur.leg ? tx(cur.leg.name) : cur.co && cur.sea ? cur.sea.item ?? cur.sea.prompt : this.app.data.name(cur.id, lang());
+    const name = it ? tx(it.name) : sp ? tt(sp.n) : cur.hop ? this.hopWay(cur) : cur.art ? this.workTitle(cur.art.work) : cur.deep ? L('Which goes deeper?', '¿Cuál llega más hondo?') : cur.leg ? tx(cur.leg.name) : cur.claim ? tx(cur.claim.q) : cur.co && cur.sea ? cur.sea.item ?? cur.sea.prompt : this.app.data.name(cur.id, lang());
     const right = it
       ? (kind === 'where' ? (it.place ? tx(it.place) : '') : kind === 'when' ? itemWhen(it, Math.min(...(cur.options ?? [cur.id]).map(Number))) : this.optionLabel(kind, cur.id, cur))
       : kind === 'capital' ? this.capital(cur.id) : kind === 'museum' ? this.museumLabel(cur.id) : kind === 'lives' ? this.animalLabel(cur.id) : kind === 'season' ? this.monthLabel(cur.id) : kind === 'deep' ? this.deepLabel(cur.id, true) : kind === 'legacy' ? this.civLabel(cur.id) : cur.sea ? cur.sea.labels[cur.id] ?? '' : '';
     const yours = cur.ok ? '' : kind === 'where' || kind === 'find' ? (cur.given ?? '') : cur.given ? L('you said {0}', 'dijiste {0}', cur.given) : L('no answer', 'sin respuesta');
-    const pic = h('span', { class: 'quiz-thumb' }, it ? it.icon : sp ? sp.e : cur.leg ? cur.leg.icon : cur.town ? cur.town.icon : '');
+    const pic = h('span', { class: 'quiz-thumb' }, it ? it.icon : sp ? sp.e : cur.leg ? cur.leg.icon : cur.town ? cur.town.icon : cur.claim ? cur.claim.icon : '');
     if (it) {
       void itemThumb(it).then((src) => {
         if (!src || !pic.isConnected) return;
@@ -2476,7 +2506,10 @@ export class Learn {
       this.pins = [];
       if (it) this.showItem(it);
       else if (cur.hop) { this.pin = null; this.hopShow = cur; this.app.renderer.selection = cur.id; this.fitCountries([cur.hop.a, cur.hop.b, cur.id]); }
-      else {
+      else if (cur.co) {
+        this.pin = { lon: cur.co.at[0], lat: cur.co.at[1], text: cur.co.text };
+        this.app.flyTo(cur.co.at[0], cur.co.at[1], 4);
+      } else {
         const m = this.app.data.meta[cur.id];
         this.pin = m ? { lon: m.lx, lat: m.ly, text: name } : null;
         this.showCountry(cur.id);

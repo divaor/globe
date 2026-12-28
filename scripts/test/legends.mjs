@@ -36,6 +36,17 @@ const K = known(G.LEGEND_KINDS), B = known(G.LEGEND_BEHIND), M = known(G.LEGEND_
 const strange = all.filter((l) => !K.has(l.k) || !B.has(l.b) || l.m.some((m) => !M.has(m)) || (l.s && !G.SURE[l.s]));
 check(!strange.length, `the filter knows every word the stories use${strange.length ? `: not in ${strange.map((l) => l.id).join(', ')}` : ''}`);
 
+// The quiz Real, legend or a bit of both? (v0.105.0): ten claims with the three answers balanced, and no sacred story asked.
+const quizCode = await (await rolldown({ input: path.join(ROOT, 'src/learn/claims.ts'), platform: 'neutral', logLevel: 'silent' })).generate({ format: 'esm' });
+const { claimQs, VERDICTS } = await import(`data:text/javascript;base64,${Buffer.from(quizCode.output[0].code).toString('base64')}`);
+const claims = J('public/data/legends/claims.json').claims;
+let seed = 11; const rnd = () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
+const runs = Array.from({ length: 200 }, () => claimQs(claims, 10, rnd));
+const share = VERDICTS.map((v) => runs.map((r) => r.filter((c) => c.a === v).length));
+check(claims.length >= 60 && runs.every((r) => r.length === 10 && new Set(r.map((c) => c.id)).size === 10) && share.every((s) => Math.min(...s) >= 3 && Math.max(...s) <= 4) && new Set(runs.flat().map((c) => c.id)).size === claims.length,
+  `${claims.length} claims (${VERDICTS.map((v) => `${v} ${claims.filter((c) => c.a === v).length}`).join(', ')}): each quiz asks ten, 3 or 4 of each answer, and every claim comes up`);
+check(claims.every((c) => (!c.st && !c.lg) || c.t?.[0]) && !claims.some((c) => all.find((l) => l.id === c.lg)?.sa), `${claims.filter((c) => c.t).length} claims link to the story that tells them; none is a sacred story`);
+
 // The same idea elsewhere.
 const bad = [], lonely = [];
 for (const l of all) {

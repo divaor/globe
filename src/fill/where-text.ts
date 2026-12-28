@@ -14,6 +14,7 @@ export const WCAT_TEXT: Record<WCat, { icon: string; name: () => string }> = {
   inventions: { icon: '💡', name: () => L('Inventions and discoveries', 'Inventos y descubrimientos') },
   buildings: { icon: '🏛️', name: () => L('Famous buildings', 'Edificios famosos') },
   dishes: { icon: '🍲', name: () => L('Dishes', 'Platos') },
+  legends: { icon: '🐉', name: () => L('Myths and legends', 'Mitos y leyendas') },
   mixed: { icon: '🎲', name: () => L('A bit of everything', 'Un poco de todo') },
 };
 export const levelName = (l: WLevel) => (l === 'easy' ? L('Easy', 'Fácil') : L('Hard', 'Difícil'));
@@ -32,6 +33,7 @@ export function wherePrompt(cat: WList): string {
     case 'inventions': return L('Where was this invented or discovered?', '¿Dónde se inventó o se descubrió?');
     case 'buildings': return L('Which country is this in?', '¿En qué país está?');
     case 'dishes': return L('Where is this dish from?', '¿De dónde es este plato?');
+    case 'legends': return L('Where is this story from?', '¿De dónde es esta historia?');
   }
 }
 
@@ -84,9 +86,17 @@ const KIND: Record<WList, Record<string, [string, () => string]>> = {
     bread: ['🍞', () => L('Bread', 'Pan')], snack: ['🥟', () => L('Snack', 'Bocado')], sauce: ['🥫', () => L('Sauce', 'Salsa')], cheese: ['🧀', () => L('Cheese', 'Queso')],
     salad: ['🥗', () => L('Salad', 'Ensalada')], drink: ['🥤', () => L('Drink', 'Bebida')],
   },
+  legends: {
+    creation: ['🌅', () => L('Creation story', 'Relato de la creación')], nature: ['🌋', () => L('Why the world is as it is', 'Por qué el mundo es como es')],
+    flood: ['🌊', () => L('A flood or the end of a world', 'Un diluvio o el fin de un mundo')], hero: ['⚔️', () => L('A hero’s story', 'Historia de héroes')],
+    monster: ['🐉', () => L('A monster or strange beast', 'Un monstruo o una bestia extraña')], trickster: ['🦊', () => L('A trickster’s tale', 'Cuento de un embaucador')],
+    place: ['🏝️', () => L('A lost city or land', 'Una ciudad o una tierra perdida')], founding: ['🏰', () => L('How a people or a city began', 'Cómo nació un pueblo o una ciudad')],
+    ghost: ['👻', () => L('A ghost or spirit', 'Un fantasma o espíritu')], love: ['💔', () => L('Love and loss', 'Amor y pérdida')],
+    sacred: ['🕯️', () => L('A sacred story', 'Una historia sagrada')],
+  },
 };
 const kindOf = (it: WItem) => KIND[it.cat ?? 'art']?.[it.k];
-export const kindIcon = (it: WItem) => kindOf(it)?.[0] ?? WCAT_TEXT[it.cat ?? 'mixed'].icon;
+export const kindIcon = (it: WItem) => it.e ?? kindOf(it)?.[0] ?? WCAT_TEXT[it.cat ?? 'mixed'].icon;
 export const kindName = (it: WItem) => kindOf(it)?.[1]() ?? '';
 
 /** Its name in the reader's language. */
@@ -106,6 +116,7 @@ function lifeYears(it: WItem): string {
 /** What is said after the first miss: who made it and when, and its clue (or the person's years). */
 export function whereClues(it: WItem): string[] {
   if (it.cat === 'people') { const y = lifeYears(it); return y ? [y] : []; }
+  if (it.cat === 'legends') return it.y != null ? [L('Oldest record: {0}', 'Registro más antiguo: {0}', yearText(it.y))] : [];
   const out: string[] = [];
   const when = it.y != null && it.cat !== 'breeds' ? yearText(it.y) : '';
   if (it.by) out.push(when ? L('By {0}, {1}', 'De {0}, {1}', it.by, when) : L('By {0}', 'De {0}', it.by));
