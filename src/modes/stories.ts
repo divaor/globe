@@ -597,7 +597,7 @@ export class StoryMode {
         b.addEventListener('click', () => { this.shell.sheet.close(); void this.app.activate(id); });
         return b;
       };
-      wrap.append(h('div', { class: 'chip-row' }, filter('legends', '🐉', L('Myths and legends on the map', 'Mitos y leyendas en el mapa')), filter('creatures', '👹', L('Folk creatures on the map', 'Criaturas del folclore en el mapa'))));
+      wrap.append(h('div', { class: 'chip-row' }, filter('legends', '🐉', L('Myths and legends on the map', 'Mitos y leyendas en el mapa')), filter('creatures', '👹', L('Folk creatures on the map', 'Criaturas del folclore en el mapa')), filter('tales', '📖', L('Fairy and folk tales on the map', 'Cuentos de hadas y populares en el mapa'))));
     }
     // Animals we tamed and bred (v0.77.0; horses and pack animals v0.78.0; farm animals v0.79.0; pets v0.80.0): the breeds
     // where each took shape, and the stories' places, on the map.

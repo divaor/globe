@@ -86,6 +86,12 @@ export const LEGEND_MOTIFS: Choice[] = [
   { value: 'sleeper', icon: '👑', label: { en: 'The king who will return', es: 'El rey que volverá' } },
 ];
 
+/** The best of a story's other names for what was typed: those it also goes by, and what the other languages of the app call
+ *  it (Aschenputtel finds Cinderella in English too). */
+export function otherName(l: { n: string[]; a?: string[][] }, match: (name: string) => number): readonly [string, number] | undefined {
+  return [...new Set([...(l.a?.[0] ?? []), ...(l.a?.[1] ?? []), ...l.n])].map((n) => [n, match(n) - 2] as const).sort((a, b) => b[1] - a[1])[0];
+}
+
 /** The stories of other peoples that share an idea with this one: the rarer idea first, the farther the better spread. */
 export function kin(l: Legend, all: Legend[], most = 6): { idea: string; l: Legend }[] {
   const out: { idea: string; l: Legend }[] = [], used = new Set([l.id]);
