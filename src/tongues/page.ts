@@ -65,7 +65,7 @@ export function article(p: LangPage, host: PageHost): Article {
     }));
     if (p.dialects.length) sec('dialects', L('Its forms', 'Sus formas'), h('dl', { class: 'rel-list' }, ...p.dialects.flatMap((d) => [h('dt', null, tx(d.n)), h('dd', null, tx(d.x))])));
     sec('today', L('Today', 'Hoy'), para(p.today));
-    if (p.sources.length) sec('sources', L('Sources', 'Fuentes'), h('ul', { class: 'rel-src muted small' }, ...p.sources.map((x) => h('li', null, x))));
+    if (p.sources.length) sec('sources', L('Sources and further reading', 'Fuentes y lecturas'), h('ul', { class: 'rel-src muted small' }, ...p.sources.map((x) => h('li', null, x))));
     const box = h('div', null);
     add(box, englishNote(), jump);
     return [box, ...out];

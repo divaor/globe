@@ -116,7 +116,7 @@ heart, milk, fish, house, three, good). One entry per stage of the language in l
   "works": [ { "y": 1200, "t": T, "by"?: T, "x": T, "line"?: { "text": "…", "means": T } } ],
   "dialects": [ { "n": T, "x": T } ],   0 to 8: name 50, what is special about it 170 (200)
   "today": T,            330 (400): who speaks it now, how many (with the year and who counted), what its standing is
-  "sources": [ "Author, Title, year or publisher" ] }       3 to 8, really used
+  "sources": [ "Author, Title, year or publisher" ] }       3 to 8: what it rests on, or where to read more; each must exist as cited
 ```
 
 - `steps`: its journey, in order: 8 to 14 for the big languages, 4 to 8 for the others. Each moves the map to that year and place

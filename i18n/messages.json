@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 9979,
+ "count": 9980,
  "messages": [
   {
    "en": " (below sea level)",
@@ -1735,7 +1735,7 @@
    "en": "A fish",
    "es": "Un pez",
    "where": [
-    "src/tongues/layer.ts:255"
+    "src/tongues/layer.ts:263"
    ]
   },
   {
@@ -3618,7 +3618,7 @@
    "en": "A word, as each place said it",
    "es": "Una palabra, como la decía cada lugar",
    "where": [
-    "src/tongues/layer.ts:240"
+    "src/tongues/layer.ts:248"
    ]
   },
   {
@@ -15558,7 +15558,7 @@
    "en": "Each language",
    "es": "Cada lengua",
    "where": [
-    "src/tongues/layer.ts:235"
+    "src/tongues/layer.ts:243"
    ]
   },
   {
@@ -16709,7 +16709,7 @@
    "en": "Estimates by zone. Languages never had sharp borders. Tap a place for its history.",
    "es": "Estimaciones por zona. Las lenguas nunca tuvieron fronteras nítidas. Toca un lugar para ver su historia.",
    "where": [
-    "src/tongues/layer.ts:208"
+    "src/tongues/layer.ts:216"
    ]
   },
   {
@@ -17454,7 +17454,7 @@
    "en": "Family of languages",
    "es": "Familia de lenguas",
    "where": [
-    "src/tongues/layer.ts:236"
+    "src/tongues/layer.ts:244"
    ]
   },
   {
@@ -18229,7 +18229,7 @@
    "en": "Fire",
    "es": "Fuego",
    "where": [
-    "src/tongues/layer.ts:253"
+    "src/tongues/layer.ts:261"
    ]
   },
   {
@@ -20896,7 +20896,7 @@
    "en": "Good",
    "es": "Bueno",
    "where": [
-    "src/tongues/layer.ts:255"
+    "src/tongues/layer.ts:263"
    ]
   },
   {
@@ -21657,7 +21657,7 @@
    "en": "Hand",
    "es": "Mano",
    "where": [
-    "src/tongues/layer.ts:254"
+    "src/tongues/layer.ts:262"
    ]
   },
   {
@@ -21732,7 +21732,7 @@
    "en": "Hardly anyone",
    "es": "Casi nadie",
    "where": [
-    "src/tongues/layer.ts:193"
+    "src/tongues/layer.ts:201"
    ]
   },
   {
@@ -21886,7 +21886,7 @@
    "en": "Heart",
    "es": "Corazón",
    "where": [
-    "src/tongues/layer.ts:254"
+    "src/tongues/layer.ts:262"
    ]
   },
   {
@@ -22806,7 +22806,7 @@
    "es": "Casa",
    "where": [
     "src/fill/where-text.ts:87",
-    "src/tongues/layer.ts:255"
+    "src/tongues/layer.ts:263"
    ]
   },
   {
@@ -27736,8 +27736,8 @@
    "en": "Languages through time",
    "es": "Las lenguas en el tiempo",
    "where": [
-    "src/tongues/layer.ts:185",
-    "src/tongues/layer.ts:223",
+    "src/tongues/layer.ts:193",
+    "src/tongues/layer.ts:231",
     "src/tongues/panel.ts:62",
     "src/tongues/panel.ts:66",
     "src/tongues/panel.ts:70"
@@ -31443,7 +31443,7 @@
    "en": "Milk",
    "es": "Leche",
    "where": [
-    "src/tongues/layer.ts:254"
+    "src/tongues/layer.ts:262"
    ]
   },
   {
@@ -32129,7 +32129,7 @@
    "en": "Mother",
    "es": "Madre",
    "where": [
-    "src/tongues/layer.ts:253"
+    "src/tongues/layer.ts:261"
    ]
   },
   {
@@ -32744,7 +32744,7 @@
    "en": "Names of the countries and kingdoms too",
    "es": "También los nombres de los países y reinos",
    "where": [
-    "src/tongues/layer.ts:242"
+    "src/tongues/layer.ts:250"
    ]
   },
   {
@@ -32758,7 +32758,7 @@
    "en": "Names on the map",
    "es": "Nombres en el mapa",
    "where": [
-    "src/tongues/layer.ts:238",
+    "src/tongues/layer.ts:246",
     "src/ui/playlists.ts:265"
    ]
   },
@@ -33657,7 +33657,7 @@
    "es": "Noche",
    "where": [
     "src/sky/tonight.ts:538",
-    "src/tongues/layer.ts:253"
+    "src/tongues/layer.ts:261"
    ]
   },
   {
@@ -33899,7 +33899,7 @@
    "en": "No court we know of",
    "es": "Sin corte conocida",
    "where": [
-    "src/tongues/layer.ts:203"
+    "src/tongues/layer.ts:211"
    ]
   },
   {
@@ -34312,7 +34312,7 @@
    "es": "Todavía no vivía nadie",
    "where": [
     "src/religions/layer.ts:192",
-    "src/tongues/layer.ts:204"
+    "src/tongues/layer.ts:212"
    ]
   },
   {
@@ -34962,7 +34962,7 @@
    "en": "Not on this map yet",
    "es": "Todavía no está en este mapa",
    "where": [
-    "src/tongues/layer.ts:205"
+    "src/tongues/layer.ts:213"
    ]
   },
   {
@@ -35276,7 +35276,7 @@
    "en": "Nothing written that we know of",
    "es": "Nada escrito, que se sepa",
    "where": [
-    "src/tongues/layer.ts:203"
+    "src/tongues/layer.ts:211"
    ]
   },
   {
@@ -36468,7 +36468,7 @@
    "en": "One of several",
    "es": "Una de varias",
    "where": [
-    "src/tongues/layer.ts:191"
+    "src/tongues/layer.ts:199"
    ]
   },
   {
@@ -44011,7 +44011,7 @@
    "es": "Mostrar todas las lenguas",
    "where": [
     "src/layers/packs/regional.ts:274",
-    "src/tongues/layer.ts:194"
+    "src/tongues/layer.ts:202"
    ]
   },
   {
@@ -45330,7 +45330,13 @@
    "where": [
     "src/app/i18n.ts:203",
     "src/legacy/legacy.ts:550",
-    "src/religions/page.ts:150",
+    "src/religions/page.ts:150"
+   ]
+  },
+  {
+   "en": "Sources and further reading",
+   "es": "Fuentes y lecturas",
+   "where": [
     "src/tongues/page.ts:68"
    ]
   },
@@ -45690,28 +45696,28 @@
    "en": "Spoken at court",
    "es": "Hablado en la corte",
    "where": [
-    "src/tongues/layer.ts:231"
+    "src/tongues/layer.ts:239"
    ]
   },
   {
    "en": "Spoken at court, {0}",
    "es": "Hablado en la corte, {0}",
    "where": [
-    "src/tongues/layer.ts:182"
+    "src/tongues/layer.ts:190"
    ]
   },
   {
    "en": "Spoken at home",
    "es": "Hablado en casa",
    "where": [
-    "src/tongues/layer.ts:230"
+    "src/tongues/layer.ts:238"
    ]
   },
   {
    "en": "Spoken at home, {0}",
    "es": "Hablado en casa, {0}",
    "where": [
-    "src/tongues/layer.ts:182"
+    "src/tongues/layer.ts:190"
    ]
   },
   {
@@ -46542,7 +46548,7 @@
    "en": "Stripes: a second one",
    "es": "Rayas: una segunda",
    "where": [
-    "src/tongues/layer.ts:202"
+    "src/tongues/layer.ts:210"
    ]
   },
   {
@@ -46556,7 +46562,7 @@
    "en": "Stripes: a second one, spoken by a quarter or more",
    "es": "Rayas: una segunda, hablada por una cuarta parte o más",
    "where": [
-    "src/tongues/layer.ts:202"
+    "src/tongues/layer.ts:210"
    ]
   },
   {
@@ -46723,7 +46729,7 @@
    "where": [
     "src/sky/sky.ts:568",
     "src/sky/tonight.ts:590",
-    "src/tongues/layer.ts:254"
+    "src/tongues/layer.ts:262"
    ]
   },
   {
@@ -47254,7 +47260,7 @@
    "en": "Tap a place for the history of its languages.",
    "es": "Toca un lugar para ver la historia de sus lenguas.",
    "where": [
-    "src/tongues/layer.ts:208"
+    "src/tongues/layer.ts:216"
    ]
   },
   {
@@ -52566,7 +52572,7 @@
    "en": "The languages of the date",
    "es": "Las lenguas de la fecha",
    "where": [
-    "src/tongues/layer.ts:227"
+    "src/tongues/layer.ts:235"
    ]
   },
   {
@@ -52580,7 +52586,7 @@
    "en": "The languages’ names",
    "es": "Los nombres de las lenguas",
    "where": [
-    "src/tongues/layer.ts:239"
+    "src/tongues/layer.ts:247"
    ]
   },
   {
@@ -52962,7 +52968,7 @@
    "en": "The main one",
    "es": "La principal",
    "where": [
-    "src/tongues/layer.ts:191"
+    "src/tongues/layer.ts:199"
    ]
   },
   {
@@ -56023,7 +56029,7 @@
    "en": "This map starts in 500 BC: before then hardly anyone in Europe wrote down what they spoke.",
    "es": "Este mapa empieza en 500 a. C.: antes, casi nadie en Europa escribió lo que hablaba.",
    "where": [
-    "src/tongues/layer.ts:188"
+    "src/tongues/layer.ts:196"
    ]
   },
   {
@@ -56308,7 +56314,7 @@
    "en": "Three",
    "es": "Tres",
    "where": [
-    "src/tongues/layer.ts:255"
+    "src/tongues/layer.ts:263"
    ]
   },
   {
@@ -58552,7 +58558,7 @@
    "es": "Menos del {0} %",
    "where": [
     "src/religions/layer.ts:180",
-    "src/tongues/layer.ts:190"
+    "src/tongues/layer.ts:198"
    ]
   },
   {
@@ -59668,7 +59674,7 @@
    "en": "Water",
    "es": "Agua",
    "where": [
-    "src/tongues/layer.ts:253"
+    "src/tongues/layer.ts:261"
    ]
   },
   {
@@ -60437,7 +60443,7 @@
    "en": "What people spoke in Europe and on North Africa’s coast at any date from 500 BC to today: at home, at court and in writing. Latin turning into Spanish, French, Italian and Romanian, the Germanic languages on the move, and the ones that vanished. Go back in time, or tap a place.",
    "es": "Lo que la gente hablaba en Europa y en la costa del norte de África en cualquier fecha, desde 500 a. C. hasta hoy: en casa, en la corte y por escrito. El latín que se vuelve español, francés, italiano y rumano, las lenguas germánicas en movimiento y las que desaparecieron. Vuelve atrás en el tiempo o toca un lugar.",
    "where": [
-    "src/tongues/layer.ts:224"
+    "src/tongues/layer.ts:232"
    ]
   },
   {
@@ -64061,7 +64067,7 @@
    "en": "Written",
    "es": "Escrito",
    "where": [
-    "src/tongues/layer.ts:232"
+    "src/tongues/layer.ts:240"
    ]
   },
   {
@@ -64096,7 +64102,7 @@
    "en": "Written, {0}",
    "es": "Escrito, {0}",
    "where": [
-    "src/tongues/layer.ts:182"
+    "src/tongues/layer.ts:190"
    ]
   },
   {
@@ -70777,7 +70783,7 @@
    "es": "{0} % o más",
    "where": [
     "src/religions/layer.ts:180",
-    "src/tongues/layer.ts:190"
+    "src/tongues/layer.ts:198"
    ]
   },
   {
@@ -71099,7 +71105,7 @@
    "es": "{0}–{1} %",
    "where": [
     "src/religions/layer.ts:180",
-    "src/tongues/layer.ts:190"
+    "src/tongues/layer.ts:198"
    ]
   },
   {
