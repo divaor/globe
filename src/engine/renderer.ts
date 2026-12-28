@@ -1049,7 +1049,10 @@ export class Renderer {
     const wz = view.webZoom;
     const set = this.settings.labels;
     const meta = this.data.meta;
-    if (set.countries) {
+    // A filter that names the countries its own way (what they call themselves), in place of the map's names.
+    const namer = this.layerLabels ? [...this.layers].reverse().find((l) => l.ready && l.def.countryName) : undefined;
+    const alone = !!namer?.def.onlyCountryNames?.(namer);
+    if (set.countries || namer) {
       // The top filter's value for each country goes under its name (fertility "4.5", "Spanish"...).
       const valueLayer = set.values ? [...this.layers].reverse().find((l) => l.ready && !l.def.hidden && l.def.valueLabel) : undefined;
       for (const s of rc.visibleShapes(rc.level.countries)) {
@@ -1060,6 +1063,15 @@ export class Renderer {
         const big = m.lr <= 3;
         const size = Math.max(9.5, Math.min(20, 15.5 - m.lr * 1.3 + (wz - 3) * 1.6));
         const value = valueLayer ? valueLayer.def.valueLabel!(s.id, valueLayer) : null;
+        if (namer) {
+          const own = namer.def.countryName!(s.id, namer);
+          if (own) labels.add({
+            text: own.text, x: p[0], y: p[1], priority: 900 - m.lr * 40 + (s.id === this.selection ? 500 : 0),
+            size, weight: big ? 700 : 600, color: th.label, halo: th.labelHalo, script: true,
+            sub: [own.sub, value].filter(Boolean).join(' · ') || undefined, subSize: Math.max(9.5, Math.min(12, size * 0.72)), subColor: th.label,
+          });
+          continue;
+        }
         labels.add({
           text: nm(m.sn ?? m.n, m.ses ?? m.es), x: p[0], y: p[1], priority: 900 - m.lr * 40 + (s.id === this.selection ? 500 : 0),
           size, weight: big ? 700 : 600, color: th.label, halo: th.labelHalo, caps: big && wz < 5.5,
@@ -1067,6 +1079,7 @@ export class Renderer {
         });
       }
     }
+    if (alone) return;
     // The Map style shows more cities, their dots and names bigger the more people live there.
     const mapLook = mapView.style === 'map' && !this.worldStyle;
     if (set.capitals || set.cities) {

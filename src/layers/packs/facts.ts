@@ -5,9 +5,10 @@ import { categorical } from '../../engine/colors';
 import { CURATED, P } from '../factsCurated';
 import { loadJSON, dataUrl } from '../../data/store';
 import { populationThen } from '../../then/population';
-import { lang, fmtNumber, fmtCompact, fmtMoney, tx, t, L, nm, fileLang, appLocale } from '../../app/i18n';
+import { lang, fmtNumber, fmtCompact, fmtMoney, tx, t, L, nm, fileLang, appLocale, langName } from '../../app/i18n';
 import { categoricalLayer, numericLayer, type CategoryInfo } from '../choropleth';
 import { LC } from '../context';
+import { loadOwnNames, ownNameRow, ownNamesLayer } from './ownnames';
 import type { App } from '../../app/app';
 import type { Shell } from '../../ui/shell';
 import type { CategoryId, I18nText, InfoRow, LayerDef, LayerHit, LayerInstance, RenderCtx } from '../types';
@@ -432,7 +433,8 @@ function nationalColours(): LayerDef {
 function cardRows(id: string): InfoRow[] {
   const iso = LC.data.meta[id]?.iso;
   const d = DS.data[id] ?? (iso ? DS.data[iso] : undefined);
-  if (!d) return [];
+  const ownName = ownNameRow(id);
+  if (!d) return ownName ? [ownName] : [];
   const f = DS.fields;
   const cat = (k: string, v: unknown) => (typeof v === 'string' && f[k]?.categories?.[v] ? tx(f[k].categories![v]) : String(v));
   const rows: InfoRow[] = [];
@@ -441,7 +443,8 @@ function cardRows(id: string): InfoRow[] {
   const pop = typeof d.population === 'number' ? d.population : meta?.pop;
   if (pop) rows.push({ icon: '👥', label: t('population'), value: fmtCompact(pop) });
   if (typeof d.gdp_per_capita === 'number') rows.push({ icon: '💰', label: t('gdpPerCapita'), value: fmtMoney(d.gdp_per_capita) });
-  add('🗣️', 'languages', ((d.languages as string[]) ?? []).slice(0, 3).map((x) => cat('languages', x)).join(', '));
+  if (ownName) rows.push(ownName);
+  add('🗣️', 'languages', ((d.languages as string[]) ?? []).slice(0, 3).map((x) => langName(x, f.languages?.categories?.[x])).join(', '));
   add('💱', 'currency', ((d.currency as string[]) ?? []).map((x) => cat('currency', x)).join(', '));
   add('📐', 'area_km2', typeof d.area_km2 === 'number' ? `${fmtNumber(d.area_km2)} km²` : null);
   add('❤️', 'life_expectancy', typeof d.life_expectancy === 'number' ? `${fmtNumber(d.life_expectancy, 1)} ${L('years', 'años')}` : null);
@@ -468,12 +471,13 @@ export default async function register(app: App, shell: Shell) {
     [DS, MINERALS] = await Promise.all([
       loadJSON<Dataset>('attributes/countries.json'),
       loadJSON<Record<string, Mineral>>('attributes/minerals.json').catch(() => ({})),
+      loadOwnNames().catch(() => null), // the cards go without the line
     ]);
   } catch (e) {
     console.warn('country facts unavailable', e);
     return;
   }
-  const defs: LayerDef[] = [languagesLayer(), nationalAnimals(), flagsLayer, nationalColours()];
+  const defs: LayerDef[] = [languagesLayer(), nationalAnimals(), ownNamesLayer, flagsLayer, nationalColours()];
   if (Object.keys(MINERALS).length) defs.push(mineralsLayer());
   const plugs = plugsLayer();
   if (plugs) defs.push(plugs);

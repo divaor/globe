@@ -12,6 +12,8 @@ export interface LabelSpec {
   halo: string;
   italic?: boolean;
   caps?: boolean;        // letter-spaced capitals (country / sea names)
+  /** In any script (a country's own name): the app's script fonts first (app/scriptFonts.ts), for phones without them. */
+  script?: boolean;
   /** Marker drawn at (x, y); text is offset to the right when present. */
   marker?: { kind: 'dot' | 'capital' | 'square' | 'triangle'; color: string; r: number; stroke?: string };
   /** Optional second line (e.g. a live clock, a value or an animal's name). */
@@ -71,6 +73,11 @@ export class LabelEngine {
   /** Names whose point fails this are not drawn (those over the opening of the Earth cut open); reset each frame. */
   clip: ((x: number, y: number) => boolean) | null = null;
 
+  constructor() {
+    // A font has arrived: names measured in the one that stood in for it are measured again.
+    if (typeof document !== 'undefined') document.fonts?.addEventListener?.('loadingdone', () => this.widths.clear());
+  }
+
   begin(w: number, h: number) {
     this.clip = null;
     this.items.length = 0;
@@ -91,7 +98,7 @@ export class LabelEngine {
   }
 
   private font(l: LabelSpec, size = l.size) {
-    return `${l.italic ? 'italic ' : ''}${l.weight ?? 500} ${Math.round(size * this.scale * 10) / 10}px ${FONT}`;
+    return `${l.italic ? 'italic ' : ''}${l.weight ?? 500} ${Math.round(size * this.scale * 10) / 10}px ${l.script ? '"Atlas Scripts", ' : ''}${FONT}`;
   }
 
   private measure(ctx: CanvasRenderingContext2D, text: string, font: string, spacing: number): number {
