@@ -12,6 +12,8 @@ const ROOT = path.resolve(SRC, '../../..');
 const OUT = path.join(ROOT, 'public/data/legends/legends.json');
 /** The stories' signs and names by country, for the countries' cards: small, read when the app starts. */
 const HOMES = path.join(ROOT, 'public/data/legends/countries.json');
+/** The claims of the quiz Real, legend or a bit of both? */
+const QUIZ = path.join(ROOT, 'public/data/legends/claims.json');
 const check = process.argv.includes('--check'), lint = process.argv.includes('--lint');
 const only = process.argv.includes('--only') ? process.argv[process.argv.indexOf('--only') + 1] : null;
 const KIND = ['creation', 'nature', 'flood', 'hero', 'monster', 'trickster', 'place', 'founding', 'ghost', 'love'];
@@ -99,9 +101,37 @@ const byCountry = {};
 legends.forEach((l, i) => { for (const c of l.c) (byCountry[c] ??= []).push(i); });
 for (const list of Object.values(byCountry)) list.sort((a, b) => legends[a].c.length - legends[b].c.length || legends[a].y - legends[b].y);
 const homes = JSON.stringify({ n: legends.map((l) => [l.i, ...l.n]), c: Object.fromEntries(Object.entries(byCountry).sort(([a], [b]) => (a < b ? -1 : 1))) });
+// The quiz Real, legend or a bit of both? (Learn, v0.105.0): its claims, each with the name of the story's step or the legend that tells it.
+const claims = [];
+if (!only) {
+  const ids = new Map(legends.map((l) => [l.id, l])), seen = new Set();
+  const bad = (id, m) => { console.error(`ERROR quiz/claims.json ${id}: ${m}`); errors++; };
+  for (const c of read('scripts/data/legends/quiz/claims.json').claims) {
+    if (seen.has(c.id)) bad(c.id, 'given twice'); seen.add(c.id);
+    if (!['real', 'legend', 'both'].includes(c.a)) bad(c.id, `a: ${c.a}`);
+    for (const [k, max] of [['q', 100], ['no', 190]]) for (const g of ['en', 'es']) {
+      const s = c[k]?.[g];
+      if (typeof s !== 'string' || !s.trim() || s !== s.trim()) bad(c.id, `${k}.${g} is missing or has spaces around it`);
+      else if (s.length > max) bad(c.id, `${k}.${g}: ${s.length} characters, the most is ${max}`);
+      else if (/[‘’“”]/.test(s)) bad(c.id, `${k}.${g}: straight quotes and apostrophes`);
+    }
+    if (!Array.isArray(c.at) || Math.abs(c.at[0]) > 180 || Math.abs(c.at[1]) > 85) bad(c.id, 'at: [lon, lat]');
+    let t;
+    if (c.st) {
+      const f = path.join(ROOT, 'scripts/data/myths', `${c.st[0]}.json`), s = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null;
+      if (!s?.steps[c.st[1]]) bad(c.id, `no story ${c.st.join(' ')}`); else t = [s.steps[c.st[1]].title.en, s.steps[c.st[1]].title.es];
+    } else if (c.lg) {
+      const l = ids.get(c.lg);
+      if (!l) bad(c.id, `no legend ${c.lg}`); else if (l.sa) bad(c.id, `${c.lg} is a sacred story: never asked`); else t = l.n;
+    }
+    claims.push({ ...c, ...(t ? { t } : {}) });
+  }
+  if (errors) { console.error(`${errors} errors`); process.exit(1); }
+}
+const quiz = JSON.stringify({ claims });
 const count = (k, of) => of.map((v) => `${v} ${legends.filter((h) => (Array.isArray(h[k]) ? h[k].includes(v) : h[k] === v)).length}`).join(', ');
 if (check || only) {
-  if (!only) for (const [f, t] of [[OUT, text], [HOMES, homes]]) if (!fs.existsSync(f) || fs.readFileSync(f, 'utf8') !== t) { console.error(`${path.relative(ROOT, f)} is not up to date: run node scripts/data/legends/build-legends.mjs`); process.exit(1); }
-} else { fs.mkdirSync(path.dirname(OUT), { recursive: true }); fs.writeFileSync(OUT, text); fs.writeFileSync(HOMES, homes); }
+  if (!only) for (const [f, t] of [[OUT, text], [HOMES, homes], [QUIZ, quiz]]) if (!fs.existsSync(f) || fs.readFileSync(f, 'utf8') !== t) { console.error(`${path.relative(ROOT, f)} is not up to date: run node scripts/data/legends/build-legends.mjs`); process.exit(1); }
+} else { fs.mkdirSync(path.dirname(OUT), { recursive: true }); fs.writeFileSync(OUT, text); fs.writeFileSync(HOMES, homes); fs.writeFileSync(QUIZ, quiz); }
 console.log(`ok: ${legends.length} legends at home in ${new Set(legends.flatMap((h) => h.c)).size} countries, ${legends.filter((h) => h.sa).length} sacred to somebody today; ${warnings} warnings${lint ? '' : ' (--lint lists them)'}`);
 console.log(`   themes: ${count('k', KIND)}\n   shared ideas: ${count('m', MOTIFS)}\n   behind them: ${count('b', BEHIND)}; ${count('s', SURE)}`);

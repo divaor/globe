@@ -201,6 +201,8 @@ let homes: Homes | null = null;
 export default function register(app: App, shell: Shell) {
   APP = app;
   app.register([def]);
+  // A story by its id (the end of the quiz Real, legend or a bit of both?).
+  app.on('open-legend', (id) => void loadLegends().then(() => { const l = byId.get(String(id)); if (l) void go(l); }).catch(() => {}));
   shell.card.extraRows.push((id) => {
     const list = homes?.c[id];
     if (!list?.length) return null;
