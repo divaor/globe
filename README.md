@@ -869,7 +869,7 @@ A backup made as Atlas Globe still opens.
   - Shares from before the first censuses (about 1850) are estimates, and the panel says so. Words that linguists worked out
     carry a star; where only today's words are known, it says so.
 - **Follow a language (Languages through time → a language, or Family tree, v0.109.0):** a page for each Romance and Germanic
-  language, PAGES in all, from Latin and Old Germanic to today's.
+  language, 52 in all, from Latin and Old Germanic to today's.
   - Its journey, one step at a time: each step moves the map to its year and place, and to what was spoken at home, at court or
     in writing. The slider moves the story too. Before the language was born, the map shows what people spoke there instead.
   - What was spoken before and what is left of it, how it began, what kings, courts and books used, how its sounds changed
