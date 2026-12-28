@@ -2,15 +2,19 @@
 // section, on the map of a date when it was spoken. Its names are a small file of their own, loaded when the search opens.
 import type { App } from '../app/app';
 import type { Hit } from '../ui/search';
-import { L } from '../app/i18n';
+import { L, tx } from '../app/i18n';
 import { loadJSON } from '../data/store';
 import { dateText } from '../then/filters';
-import { t5, type T5 } from './data';
+import { t5, type T2, type T5 } from './data';
 import { hooks } from './layer';
 
 interface Name { id: string; from: number; to?: number; n: T5; stages?: { y: number; n: T5 }[] }
-let list: Name[] = [];
-export async function loadTongueNames() { if (!list.length) list = await loadJSON<Name[]>('tongues/names.json'); }
+/** A word's journey or a text through the ages: its name, and the word's forms on the way. */
+interface WordName { id: string; i: string; n: T5 | T2; w?: string[] }
+let list: Name[] = [], words: WordName[] = [];
+export async function loadTongueNames() {
+  if (!list.length) [list, words] = await Promise.all([loadJSON<Name[]>('tongues/names.json'), loadJSON<WordName[]>('tongues/trip-names.json')]);
+}
 
 export function searchTongues(app: App, score: (name: string) => number): Hit[] {
   const [lon, lat] = app.renderer.view.center(), out: Hit[] = [];
@@ -26,6 +30,16 @@ export function searchTongues(app: App, score: (name: string) => number): Hit[] 
       kind: 'place', lon, lat, label: t5(n), icon: '🗣️', score: s + (past ? 8 : -6), tag: `🗣️ ${L('Languages through time', 'Las lenguas en el tiempo')}`,
       sub: l.to != null ? L('Spoken until {0}: where, and how it sounded', 'Se habló hasta {0}: dónde y cómo sonaba', dateText(l.to)) : L('Where it was spoken at any date, and how it changed', 'Dónde se hablaba en cualquier fecha y cómo cambió'),
       pick: () => hooks.open(y != null ? `${l.id}@${y}` : l.id),
+    });
+  }
+  // Words: a plain word is often a place, a dish or an animal too, so the journeys come after those.
+  for (const w of words) {
+    const own = Math.max(...Object.values(w.n).map((x) => score(x as string))), form = w.w ? Math.max(...w.w.map(score)) - 8 : 0, s = Math.max(own, form);
+    if (s < 70) continue;
+    out.push({
+      kind: 'place', lon, lat, label: tx(w.n as T2), icon: w.i, score: s - 12, tag: `🗣️ ${L('Languages through time', 'Las lenguas en el tiempo')}`,
+      sub: w.w ? L('The word’s journey: {0} → {1}', 'El viaje de la palabra: {0} → {1}', w.w[0], w.w[w.w.length - 1]) : L('The same text through the ages', 'El mismo texto a través de los siglos'),
+      pick: () => hooks.open(w.id),
     });
   }
   return out.sort((a, b) => b.score - a.score).slice(0, 4);

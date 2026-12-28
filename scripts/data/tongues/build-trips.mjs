@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Words that travelled (TRIPS.md): checks trips/, gifts/ and texts/ and writes public/data/tongues/{trips,gifts,texts}.json.
+// Words that travelled (TRIPS.md): checks trips/, gifts/ and texts/ and writes public/data/tongues/{trips,gifts,texts,trip-names}.json.
 //   node scripts/data/tongues/build-trips.mjs [--check]     build, or check that what is published is up to date
 //   node scripts/data/tongues/build-trips.mjs --file trips/x.json,gifts/y.json   check only these
 import fs from 'node:fs';
@@ -67,7 +67,10 @@ for (const f of files('texts')) {
 }
 for (const w of warnings) console.log(`! ${w}`);
 if (errors.length) { for (const e of errors) console.log(`✗ ${e}`); console.log(`${errors.length} errors`); process.exit(1); }
-const out = { 'trips.json': JSON.stringify({ beyond, trips }), 'gifts.json': JSON.stringify(gifts), 'texts.json': JSON.stringify(texts) };
+const out = { 'trips.json': JSON.stringify({ beyond, trips }), 'gifts.json': JSON.stringify(gifts),
+  // For the search: each word in the five languages, and its forms on the way.
+  'trip-names.json': JSON.stringify([...trips.map((t) => ({ id: `word:${t.id}`, i: t.icon, n: t.name, w: [...new Set(t.stops.map((s) => s.w.replace(/^\*/, '')))] })), ...texts.map((t) => ({ id: `text:${t.id}`, i: t.icon, n: t.name }))]),
+  'texts.json': JSON.stringify(texts) };
 const say = `ok: ${trips.length} journeys with ${trips.reduce((n, t) => n + t.stops.length, 0)} stops, ${gifts.length} pairs with ${gifts.reduce((n, g) => n + g.words.length, 0)} words, ${texts.length} texts in ${texts.reduce((n, t) => n + t.versions.length, 0)} versions`;
 if (ONLY) { console.log(say); process.exit(0); }
 if (CHECK) { for (const [f, t] of Object.entries(out)) if (!fs.existsSync(path.join(OUT, f)) || fs.readFileSync(path.join(OUT, f), 'utf8') !== t) { console.log(`✗ ${f} is not up to date: run node scripts/data/tongues/build-trips.mjs`); process.exit(1); } console.log(say); process.exit(0); }

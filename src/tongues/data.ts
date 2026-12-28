@@ -175,3 +175,35 @@ export function heardAt(y: number, view: View): Map<string, { main: number; all:
 export const lifeOf = (c: string): [number, number | null] => { const l = LANG.get(rolled(c)); return l ? [Math.max(FIRST, l.from), l.to ?? null] : [FIRST, null]; };
 
 export const percent = (v: number): string => (v < 1 ? L('under {0}%', 'menos del {0} %', 1) : L('{0}%', '{0} %', fmtNumber(Math.round(v))));
+
+// ---- Words that travelled ------------------------------------------------------------------------------------------
+/** A word followed from mouth to mouth (scripts/data/tongues/TRIPS.md): `of` is the stop it came from, the one before when left out. */
+export interface Stop { y: number; lang: string; w: string; native?: string; at: [number, number]; place: T2; means?: T2; x?: T2; of?: number; sure?: false }
+export interface Trip { id: string; icon: string; kind: 'heir' | 'loan'; name: T5; story: T2; stops: Stop[]; src: string[] }
+export interface Gift { to: string; from: string; y: [number, number]; how: T2; many?: T2; words: { w: string; of: string; native?: string; m: T2; x?: T2 }[]; src: string[] }
+export interface OldText { id: string; icon: string; name: T2; about: T2; means: T2; versions: TextVersion[] }
+export interface TextVersion { y: number; lang: string; name?: T5; at: [number, number]; place: T2; text: string; lat?: string; from: T2; x?: T2; src: string }
+
+let trips: Trip[] = [], gifts: Gift[] = [], texts: OldText[] = [], wordsLoad: Promise<void> | null = null;
+/** Languages from outside this map that words came from or went to: Sanskrit, Nahuatl… */
+const BEYOND = new Map<string, { name: T5; color: string }>();
+export function loadTrips(): Promise<void> {
+  return (wordsLoad ??= Promise.all([loadJSON<{ beyond: Record<string, { name: T5; color: string }>; trips: Trip[] }>('tongues/trips.json'), loadJSON<Gift[]>('tongues/gifts.json'), loadJSON<OldText[]>('tongues/texts.json')]).then(([t, g, x]) => {
+    for (const [k, v] of Object.entries(t.beyond)) BEYOND.set(k, v);
+    trips = t.trips; gifts = g; texts = x;
+  }, (e) => { wordsLoad = null; throw e; }));
+}
+export const allTrips = () => trips;
+export const tripOf = (id: string) => trips.find((t) => t.id === id) ?? null;
+export const allTexts = () => texts;
+export const textOf = (id: string) => texts.find((t) => t.id === id) ?? null;
+/** What a language took from others, and what others took from it, the oldest first. */
+export const taken = (id: string) => gifts.filter((g) => rolled(g.to) === id).sort((a, b) => a.y[0] - b.y[0]);
+export const given = (id: string) => gifts.filter((g) => rolled(g.from) === id).sort((a, b) => a.y[0] - b.y[0]);
+/** The journeys a language had a part in. */
+export const tripsWith = (id: string) => trips.filter((t) => t.stops.some((s) => rolled(s.lang) === id));
+/** Any language's name, this map's or not, a branch's too. */
+export const anyName = (c: string, y?: number): string => (BEYOND.has(c) ? t5(BEYOND.get(c)!.name) : BRANCH.has(c) && !LANG.has(c) ? branchName(c) : langName(c, y));
+export const anyColor = (c: string): string => BEYOND.get(c)?.color ?? (LANG.has(rolled(c)) ? langColor(c) : branchColor(c));
+/** The stop a stop came from: the first has none. */
+export const cameFrom = (t: Trip, i: number): number | null => (i === 0 ? null : t.stops[i].of ?? i - 1);

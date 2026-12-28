@@ -371,7 +371,7 @@ export class TimeMachine {
    */
   private cityLabels(rc: RenderCtx) {
     this.cityDots = [];
-    if (this.secret || this.app.layers.some((l) => l.def.id === 'ancient-cities')) return;
+    if (this.secret || this.app.renderer.silent() || this.app.layers.some((l) => l.def.id === 'ancient-cities')) return;
     if (!cities().length) { this.cityLoad ??= loadCities().then(() => this.app.renderer.requestRender(), () => {}); return; }
     const y = this.app.when!, wz = rc.webZoom;
     const max = wz < 2.5 ? 30 : wz < 4 ? 80 : 400;
