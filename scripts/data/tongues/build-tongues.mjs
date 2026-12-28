@@ -119,6 +119,8 @@ const tidy = (w, s) => {
   if (/[’‘“”]/.test(s)) err(`${w}: curly quotes (straight ones here)`);
   if (/\b(BCE|CE)\b/.test(s)) err(`${w}: BCE or CE`);
   if (/\s{2,}|^\s|\s$/.test(s)) err(`${w}: stray spaces`);
+  if (/(?<![\p{L}\d])'(?:[^'"]|(?<=\p{L})'(?=\p{L}))+'(?![\p{L}\d])/u.test(s) && !/line|means/.test(w)) err(`${w}: words quoted with single marks (double ones here)`);
+  if (/ es$/.test(w) && /\d%|(?<![\d.])\d{1,3}\.\d{1,2}(?![\d.])/.test(s)) err(`${w}: Spanish numbers go 11,7 %`);
 };
 const text2 = (w, t, en, es) => {
   for (const [g, max] of [['en', en], ['es', es]]) { const s = t?.[g]; if (!s) { err(`${w}: no ${g}`); continue; } if (s.length > max) err(`${w}: ${g} has ${s.length} characters, the most is ${max}`); tidy(`${w} ${g}`, s); }
