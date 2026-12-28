@@ -851,7 +851,7 @@ A backup made as Atlas Globe still opens.
     historians say.
   - Also a filter, **Religions through time** (People): the main religion, the main branch, or one religion's part of the
     people, at the Time machine's date. Followers before about 1850 are estimates, and the panel says how sure they are.
-- **Myths and legends (Filters → Culture → Myths and legends, v0.103.0):** 280 stories from every part of the world,
+- **Myths and legends (Filters → Culture → Myths and legends, v0.103.0):** 433 stories from every part of the world,
   each where it is set or was told: how the world began, great floods, heroes, monsters, tricksters, lost cities, how
   peoples and cities began, ghosts, and love and loss.
   - The ring of a story's sign has the colour of what lies behind it: something that happened, somebody who lived or a real
@@ -866,11 +866,24 @@ A backup made as Atlas Globe still opens.
   - At a past date the map has the stories known by then: a whole ring if already written down, a broken one if only told.
   - Countries' cards name their stories, and the search finds a story by any of its names.
   - A card opens the big story that tells the same tale (Time travel → Myths and legends, v0.104.0), where there is one.
-  - **Real, legend or a bit of both?** (Learn → Quiz, v0.105.0): 75 claims to judge, ten at a time: a fish back from the
+  - **Real, legend or a bit of both?** (Learn → Quiz, v0.105.0): 87 claims to judge, ten at a time: a fish back from the
     dead, a pope who was a woman, an island on every map. Each answer says what is known and shows the place, and the end
     of the quiz links to the stories behind them. The sacred stories of living faiths are never asked.
   - **Where is it from?** has a Myths and legends category (v0.105.0), and there are two guided tours: What the legends
     remembered and Monsters of the world (10 stops each).
+- **Folk creatures (Filters → Culture → Folk creatures, v0.106.0):** the 220 of those stories that are about a being people
+  have met at the well, on the mountain or under the bed: fifteen yokai and more of Japan, the aluxes of the Maya,
+  leprechauns, trolls, the domovoi behind the stove, the tokoloshe, the bunyip.
+  - Ten sorts to choose from: little people and house spirits; keepers of the forest, the mountain and the mine; those of
+    rivers, lakes and the sea; shapeshifters; terrors of the night; the restless dead; giants and ogres; dragons and
+    fabulous beasts; the ones told to frighten children; and legends of our own time.
+  - A card also says what it looks like, how people kept it away or happy (a bowl of porridge on Christmas Eve, a drink of
+    maize left at the edge of the field) and what may lie behind it. *Others like it elsewhere* leads to the same sort of
+    being among other peoples.
+  - Beings that people pray to are not here, nor any that a people keeps to itself. Where a belief is alive, the card says so,
+    and it says who was harmed where a tale was used against people.
+  - With Myths and legends on too, each story is drawn once. Countries' cards have a line and a button of their own for the
+    creatures, and Where is it from? a category, with what the creature looks like as the clue after a miss.
 - **Customs of the world (Explore → Customs of the world, v0.95.0):** what is usual, accepted, frowned upon or against
   the law today, country by country.
   - 34 subjects in six themes, for 201 countries: at home and at the table (shoes indoors, eating with your hand, the left
@@ -1175,16 +1188,17 @@ A backup made as Atlas Globe still opens.
       and ends with how it is today. No culture is told as better or worse than another.
     - Three tours: **Good manners around the world**, from Nimrud to a bite of injera; **They said no**, from Yanga's free town
       to a lunch counter in Greensboro; and **A stranger at the door**, from Sinuhe to a plot of land in Uganda.
-  - Myths and legends (v0.104.0): 10 stories, 160 steps and 548 items on how the great tales were born, travelled and grew,
+  - Myths and legends (v0.104.0): 12 stories, 192 steps and 658 items on how the great tales were born, travelled and grew,
     and what may lie behind them. The single legends are on their own map (Filters → Culture → Myths and legends).
     - One idea, many peoples: the great flood; how the world began; dragons and serpents; tricksters; the land of the dead;
       lands that never were.
     - What lies behind: when legends remember (the landslide on the Columbia, the earthquake of 1700, Franklin's ships).
     - How a legend grows: King Arthur; vampires and Dracula; from sea serpents to Bigfoot.
+    - The unseen neighbours (v0.106.0): the parade of the yokai, and the little people.
     - An arrow says whether a tale is known to have travelled that way or only may have. The same idea in two places is not
       called a common origin without evidence. The stories of living faiths are told as sacred stories, and Indigenous
       stories under their peoples' names.
-    - 85 legends of the map open the step that tells them (`src/layers/legends-stories.ts`).
+    - 119 legends of the map open the step that tells them (`src/layers/legends-stories.ts`).
     - The stories are in `scripts/data/myths/`.
   - Peoples and civilizations: 18 stories and 936 items. The human story from Toumaï, 7 million years ago, to
     Homo erectus, the Neanderthals and Denisovans, Out of Africa, the peopling of the Americas and the
@@ -1416,7 +1430,8 @@ A backup made as Atlas Globe still opens.
   things that come from each country: **animal breeds** (the breed atlases' dogs, cats, horses, cattle, sheep, birds…),
   **paintings and art**, **books**, **music** (kinds of music, dances, songs, operas, instruments), **famous people**
   (where they were born), **inventions and discoveries**, **famous buildings**, **dishes**, **myths and legends**
-  (v0.105.0; other countries that tell the same story are no miss), or **a bit of everything**.
+  and **folk creatures** (v0.105.0 and v0.106.0; other countries that tell the same story are no miss), or **a bit of
+  everything**.
   The card shows the thing asked: its picture when there is one, its name and its kind ("Dog breed", "Novel",
   "Cathedral"). A miss brings its clues (who made it and when, what it is like, a person's years), then the neighbours
   and the circle as in Fill the map; the answer says more about it, with the picture's credit. **Easy** asks each

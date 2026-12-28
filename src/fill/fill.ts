@@ -6,7 +6,7 @@
 // countries, capitals and flags in its decks too. A region of the day, the same for everyone, is in the Map games
 // panel. Add-ons' sets (v0.58.0, marked Custom) are played the same way: each target asked with its picture, sound
 // and clues (fill/packs.ts). Where is it from? (v0.86.0) fills the map with things from each country — breeds,
-// paintings, books, music, famous people, inventions, buildings, dishes, or a bit of everything — each at two levels:
+// paintings, books, music, famous people, inventions, buildings, dishes, legends, folk creatures, or a bit of everything — each at two levels:
 // Easy asks a country's best-known one, Hard something less known (fill/where-logic.ts).
 import { PaintBucket, Share2, SkipForward, ChevronRight, RotateCcw, Play } from 'lucide';
 import { geoEqualEarth, geoPath } from 'd3-geo';
@@ -937,7 +937,7 @@ export class FillMap implements HostGame {
       chips.append(b);
     }
     const out: HTMLElement[] = [h('h3', { class: 'sec-title' }, L('Where is it from?', '¿De dónde es?')),
-      h('p', { class: 'tool-hint' }, L('Breeds, paintings, books, music, famous people, inventions, buildings and dishes: tap the country each one comes from.', 'Razas, pinturas, libros, música, personas famosas, inventos, edificios y platos: toca el país de donde viene cada uno.')), chips];
+      h('p', { class: 'tool-hint' }, L('Breeds, paintings, books, music, famous people, inventions, buildings, dishes, legends and folk creatures: tap the country each one comes from.', 'Razas, pinturas, libros, música, personas famosas, inventos, edificios, platos, leyendas y criaturas del folclore: toca el país de donde viene cada uno.')), chips];
     if (cur) {
       const lv = segmented<WLevel>(cur.level, WLEVELS.map((l) => ({ value: l, label: levelName(l) })), (v) => {
         set.wlevel = v; set.cat = `${cur.cat}:${v}` as WKey; saveFill(); redraw();

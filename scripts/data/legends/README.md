@@ -49,6 +49,9 @@ node scripts/data/legends/build-legends.mjs --only africa.json --lint     # one 
         "to": { "en": "Jews, Christians and Muslims", "es": "..." },
         "faith": { "en": "...", "es": "..." }   // what it means to those who believe it, in words they would accept (up to 320)
       },
+      "creature": "little",                     // only for a folk creature (v0.106.0): what sort of being it is (see below); never with `sacred`
+      "looks": { "en": "...", "es": "..." },    //   what it looks like (up to 200)
+      "ward": { "en": "...", "es": "..." },     //   how people kept it away, kept it friendly or got rid of it (up to 240)
       "wiki": { "en": "...", "es": "..." },     // exact Wikipedia titles; "" where there is no article
       "src": ["Ruth Ludwin et al., Dating the 1700 Cascadia Earthquake (2005)"]     // 1 to 4: what this card rests on
     }
@@ -73,3 +76,9 @@ author, a newspaper or a showman we can name or date), unknown (nobody knows).
 
 **The map and the year.** At a past date a story is a full dot from `first` on, and a hollow one between `told.year` and `first`: told aloud,
 not yet written down. So `first` is only ever a record we have, and a claim of great age goes in `told`, with who makes it.
+
+**Folk creatures** (v0.106.0). A card with `creature` is also on the **Folk creatures** filter, which shows only these: little (little
+people and spirits of the house), wild (keepers of the forest, the mountain and the mine), water (in rivers, lakes and the sea), shape (those who
+change shape), night (blood drinkers and terrors of the night), dead (the restless dead), giant (giants and ogres), beast (dragons and fabulous
+beasts), child (told to frighten children), modern (legends of our own time: first told after about 1900). A being that people pray to in a
+living faith (Garuda, the Barong) is not a folk creature: its card has `sacred` instead.

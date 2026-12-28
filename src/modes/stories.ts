@@ -590,11 +590,14 @@ export class StoryMode {
       };
       wrap.append(h('div', { class: 'chip-row' }, link('', '🤝', L('Customs of the world today', 'Las costumbres del mundo hoy')), link('past', '⏳', L('Customs of the past', 'Costumbres del pasado')), link('me', '🧭', L('What’s normal to me', 'Lo que es normal para mí'))));
     }
-    // Myths and legends (v0.104.0): the map of single myths, legends and sacred stories (v0.103.0).
+    // Myths and legends (v0.104.0): the maps of single myths, legends and sacred stories (v0.103.0) and of folk creatures (v0.106.0).
     if (this.kind === 'myths') {
-      const b = h('button', { type: 'button', class: 'pill story-browse-all', 'data-filter': 'legends' }, `🐉 ${L('Myths and legends on the map', 'Mitos y leyendas en el mapa')}`);
-      b.addEventListener('click', () => { this.shell.sheet.close(); void this.app.activate('legends'); });
-      wrap.append(h('div', { class: 'chip-row' }, b));
+      const filter = (id: string, ic: string, label: string) => {
+        const b = h('button', { type: 'button', class: 'pill story-browse-all', 'data-filter': id }, `${ic} ${label}`);
+        b.addEventListener('click', () => { this.shell.sheet.close(); void this.app.activate(id); });
+        return b;
+      };
+      wrap.append(h('div', { class: 'chip-row' }, filter('legends', '🐉', L('Myths and legends on the map', 'Mitos y leyendas en el mapa')), filter('creatures', '👹', L('Folk creatures on the map', 'Criaturas del folclore en el mapa'))));
     }
     // Animals we tamed and bred (v0.77.0; horses and pack animals v0.78.0; farm animals v0.79.0; pets v0.80.0): the breeds
     // where each took shape, and the stories' places, on the map.

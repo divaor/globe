@@ -7,6 +7,7 @@ export interface Legend {
   id: string; /** Its name in en, es, pt, fr, de. */ n: string[]; i: string; k: string; m: string[]; at: [number, number]; c: string[];
   p: Two; pe: Two; se: Two; /** The oldest record, and what it is. */ y: number; fi: Two; /** Told earlier than that: since when, and who says so. */ t?: number; th?: Two;
   st: Two; me: Two; b: Behind; s?: Sure; bt: Two; td: Two; /** Whose faith it belongs to, and what it is to them. */ sa?: [Two, Two];
+  /** A folk creature (v0.106.0): what sort of being, what it looks like, and how people kept it away or friendly. */ cr?: string; lo?: Two; wa?: Two;
   w: Two; a?: [string[], string[]]; src: string[];
 }
 export interface Choice { value: string; icon: string; label: { en: string; es: string } }
@@ -23,6 +24,19 @@ export const LEGEND_KINDS: Choice[] = [
   { value: 'founding', icon: '🏰', label: { en: 'How a people or a city began', es: 'Cómo nació un pueblo o una ciudad' } },
   { value: 'ghost', icon: '👻', label: { en: 'Ghosts and spirits', es: 'Fantasmas y espíritus' } },
   { value: 'love', icon: '💔', label: { en: 'Love and loss', es: 'Amor y pérdida' } },
+];
+/** What sort of being a folk creature is (v0.106.0): what a reader would look for it under. */
+export const CREATURE_KINDS: Choice[] = [
+  { value: 'little', icon: '🧝', label: { en: 'Little people and house spirits', es: 'Gente pequeña y espíritus de la casa' } },
+  { value: 'wild', icon: '🌲', label: { en: 'Keepers of the forest, the mountain and the mine', es: 'Guardianes del bosque, la montaña y la mina' } },
+  { value: 'water', icon: '🧜', label: { en: 'In rivers, lakes and the sea', es: 'De los ríos, los lagos y el mar' } },
+  { value: 'shape', icon: '🎭', label: { en: 'Those who change shape', es: 'Los que cambian de forma' } },
+  { value: 'night', icon: '🦇', label: { en: 'Blood drinkers and terrors of the night', es: 'Bebedores de sangre y terrores de la noche' } },
+  { value: 'dead', icon: '👻', label: { en: 'The restless dead', es: 'Muertos sin descanso' } },
+  { value: 'giant', icon: '👹', label: { en: 'Giants and ogres', es: 'Gigantes y ogros' } },
+  { value: 'beast', icon: '🐉', label: { en: 'Dragons and fabulous beasts', es: 'Dragones y bestias fabulosas' } },
+  { value: 'child', icon: '🧸', label: { en: 'Told to frighten children', es: 'Para asustar a los niños' } },
+  { value: 'modern', icon: '📸', label: { en: 'Legends of our own time', es: 'Leyendas de nuestro tiempo' } },
 ];
 /** The colours of what lies behind a story: something real, something seen, an idea, an invention, nobody knows. */
 const REAL = '#c62828', SEEN = '#ea7200', IDEA = '#1e88e5', MADE = '#00897b', UNKNOWN = '#78909c';
@@ -84,6 +98,16 @@ export function kin(l: Legend, all: Legend[], most = 6): { idea: string; l: Lege
       if (used.has(x.id) || seen.has(x.c[0]) || n >= Math.ceil(most / by.length) || out.length >= most) continue;
       seen.add(x.c[0]); used.add(x.id); out.push({ idea: m, l: x }); n++;
     }
+  }
+  return out;
+}
+
+/** The creatures of other countries most like this one: of the same sort, sharing the most ideas, the oldest first; one from each country. */
+export function kinCreatures(l: Legend, all: Legend[], most = 6): Legend[] {
+  const shared = (x: Legend) => x.m.filter((m) => l.m.includes(m)).length, seen = new Set(l.c), out: Legend[] = [];
+  for (const x of all.filter((x) => x.cr && x.cr === l.cr && x.id !== l.id && !x.c.some((c) => l.c.includes(c))).sort((a, b) => shared(b) - shared(a) || a.y - b.y)) {
+    if (seen.has(x.c[0]) || out.length >= most) continue;
+    seen.add(x.c[0]); out.push(x);
   }
   return out;
 }
