@@ -12412,6 +12412,12 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
 
   const got = []; for (const [q, w] of [['日本', /^(\S+ )?Japan/], ['Suomi', /Finland/], ['sakartvelo', /Georgia/], ['Misr', /Egypt/], ['Hrvatska', /Croatia/]]) got.push([q, (await find(q))[0] ?? '', w]);
   check(got.every(([, r, w]) => w.test(r)), `the search: ${got.map(([q, r]) => `"${q}" → ${r}`).join('; ')}`);
+  // Nauru's new name, and the Spratly Islands, once called Wake Island (v0.102.1).
+  const nr = await find('Nauru'), sp = await find('Spratly'), wk = await find('Wake Island');
+  await F(() => window.atlas.shell.search.close?.());
+  const cards = await F(async () => { const out = []; for (const id of ['NRU', 'PGA']) { window.atlas.app.select(id); await new Promise((r) => setTimeout(r, 1200)); out.push((document.querySelector('.country-card:not([hidden])')?.innerText ?? '').replace(/\s+/g, ' ')); } return out; });
+  check(/Naoero.*Old name: Nauru/.test(nr[0]) && /^(\S+ )?Spratly Islands/.test(sp[0]) && !/Spratly/.test(wk.join('|')) && /Wake Island/.test(wk[0]) && /^(✕ |× )?Naoero/.test(cards[0]) && !/\bNauru\b/.test(cards[0].slice(0, 200)) && /Spratly Islands/.test(cards[1]) && !/Wake/.test(cards[1]),
+    `Naoero and the Spratly Islands: "Nauru" → ${nr[0]}; "Spratly" → ${sp.slice(0, 2).join(' + ')}; "Wake Island" → ${wk[0]}; the cards: ${cards.map((c) => c.slice(0, 60)).join(' | ')}`);
   check(!errors.length, `no page errors with own names${errors.length ? ': ' + errors.join(' | ') : ''}`);
   await ctx.close();
 

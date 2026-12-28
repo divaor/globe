@@ -726,7 +726,7 @@ ISO 3166-1 alpha-3 codes, in capitals: `"country"` of items, Fill the map target
 | MOZ | Mozambique | Mozambique | AF |
 | MMR | Myanmar | Birmania | AS |
 | NAM | Namibia | Namibia | AF |
-| NRU | Nauru | Nauru | OC |
+| NRU | Naoero | Naoero | OC |
 | NPL | Nepal | Nepal | AS |
 | NLD | Netherlands | Países Bajos | EU |
 | NCL | New Caledonia | Nueva Caledonia | OC |
@@ -789,6 +789,7 @@ ISO 3166-1 alpha-3 codes, in capitals: `"country"` of items, Fill the map target
 | SSD | South Sudan | Sudán del Sur | AF |
 | SPI | Southern Patagonian Ice Field | Campo de hielo Patagónico Sur | SA |
 | ESP | Spain | España | EU |
+| PGA | Spratly Islands | Islas Spratly | AS |
 | LKA | Sri Lanka | Sri Lanka | AS |
 | SDN | Sudan | Sudán | AF |
 | SUR | Suriname | Surinam | SA |
@@ -822,7 +823,6 @@ ISO 3166-1 alpha-3 codes, in capitals: `"country"` of items, Fill the map target
 | VAT | Vatican City | Ciudad del Vaticano | EU |
 | VEN | Venezuela | Venezuela | SA |
 | VNM | Vietnam | Vietnam | AS |
-| PGA | Wake Island | Isla Wake | AS |
 | WLF | Wallis and Futuna | Wallis y Futuna | OC |
 | ESH | Western Sahara | Sahara Occidental | AF |
 | YEM | Yemen | Yemen | AS |

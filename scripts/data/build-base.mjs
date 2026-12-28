@@ -23,7 +23,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import mapshaper from 'mapshaper';
 import { rewindTopology } from './winding.mjs';
-import { fixPlaces } from './ne-fixes.mjs';
+import { fixCountries, fixPlaces } from './ne-fixes.mjs';
 import { feature } from 'topojson-client';
 import { downloadUpdates, updateProvinces, provinceFinder, UPDATES } from './admin1-updates.mjs';
 import { wholeTopology, wholeMeta, wholeAdmin1, wholeCities } from './whole-countries.mjs';
@@ -195,7 +195,7 @@ async function countries() {
     wholeTopology(topo);
     await fs.writeFile(out, JSON.stringify(topo));
   }
-  const fc = await readJSON(src('ne_10m_admin_0_countries'));
+  const fc = fixCountries(await readJSON(src('ne_10m_admin_0_countries')));
   const meta = {};
   for (const f of fc.features) {
     const p = f.properties;

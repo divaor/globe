@@ -30,7 +30,7 @@ check(P.guessDecimal(['3,5', '12,75', '0,4'], ';') === ',' && P.guessDecimal(['3
 // Names.
 const m = (s) => C.match(s);
 check(m('Brasil') === 'BRA' && m('Alemania') === 'DEU' && m('Estados Unidos') === 'USA' && m('México') === 'MEX', 'country names in Spanish');
-check(m('United States') === 'USA' && m('Korea, Rep.') === 'KOR' && m("Côte d'Ivoire") === 'CIV' && m('Türkiye') === 'TUR' && m('Viet Nam') === 'VNM' && m('Congo, Dem. Rep.') === 'COD', 'aliases used by the World Bank and the UN');
+check(m('United States') === 'USA' && m('Korea, Rep.') === 'KOR' && m("Côte d'Ivoire") === 'CIV' && m('Türkiye') === 'TUR' && m('Nauru') === 'NRU' && m('Naoero') === 'NRU' && m('Viet Nam') === 'VNM' && m('Congo, Dem. Rep.') === 'COD', 'aliases used by the World Bank and the UN');
 check(m('ARG') === 'ARG' && m('ar') === null && m('AR') === 'ARG' && m('OWID_KOS') === 'XKX', 'ISO codes (alpha-3, alpha-2) and Our World in Data’s code for Kosovo');
 check(m('World') === 'group' && m('High income') === 'group' && m('European Union (27)') === 'group' && m('OWID_WRL') === 'group' && m('Sub-Saharan Africa') === 'group', 'world and regional totals are set aside');
 check(m('South Africa') === 'ZAF' && m('Central African Republic') === 'CAF' && m('American Samoa') === 'ASM', 'countries whose names contain a region’s are still countries');
