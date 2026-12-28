@@ -9,7 +9,7 @@
 // carry the usual date's only, and read the other four dates' from the website: without a connection the usual date's stand in,
 // at the same time of the day as the townspeople have it.
 import * as THREE from 'three';
-import { Fn, If, clamp, dot, float, max, mix, normalWorld, normalWorldGeometry, positionWorld, renderGroup, select, smoothstep, sqrt, texture, uniform, uv, vec2, vec3, vec4 } from 'three/tsl';
+import { Fn, If, Loop, abs, clamp, dot, float, int, max, min, mix, normalWorld, normalWorldGeometry, positionWorld, renderGroup, select, smoothstep, sqrt, step, texture, uniform, uniformArray, uv, vec2, vec3, vec4 } from 'three/tsl';
 import { NodeMaterial, QuadMesh, type Node, type WebGPURenderer } from 'three/webgpu';
 import { dataUrl } from '../data/store';
 import { cityFile } from './files';
@@ -45,7 +45,13 @@ const LEAST = 0.026;
 const BOUNCED = 1.7;
 
 /** How many of the lanterns people carry light the street about them at once (lanterns.ts), and how far their light goes (m). */
-const LANTERNS = 3, LANTERN_FAR = 9;
+const LANTERNS = 3;
+export const LANTERN_FAR = 9;
+/** What each of them sees round about (lampshade.ts): the six sides of a cube beside one another, each so many dots square and
+ * showing a dot more than its own all round, so that one can be read between two dots right up to its edge. */
+export const SIDES = 6, TILE = 128, FACE = 1 - 2 / TILE;
+/** How far off a surface its light is asked for, so that it isn't in its own way (m). */
+const OFF = 0.035, SLACK = 0.02;
 
 /** How long the usual date's light stands in for another's that could not be read, before that is tried again (ms). */
 const RETRY = 20_000;
@@ -223,10 +229,16 @@ export class TownLight {
   /** Of a town with one picture for its lamps: how many of each kind burn (0 to 1), and whether it is night. */
   private readonly burning = uniform(new THREE.Vector3()).setGroup(renderGroup);
   private readonly dark = uniform(0).setGroup(renderGroup);
-  /** The lanterns carried near by after dark (lanterns.ts): where each one's flame is, and how far it is lit up (w, 0 to 1); and the
+  /** The lanterns carried near by after dark (lanterns.ts): where each one's flame is, and how far it is lit up (w, 0 to 1), and
+   * whether one sees it from where one looks (`open`); and the
    * light of one at a metre: none by day. */
-  readonly lanterns = Array.from({ length: LANTERNS }, () => uniform(new THREE.Vector4()).setGroup(renderGroup));
+  readonly lanterns = Array.from({ length: LANTERNS }, () => ({ value: new THREE.Vector4(), open: 1 }));
+  /** The same as they are drawn: each where it was when what is in its way was last drawn (lampshade.ts sets them). */
+  readonly shown = this.lanterns.map(() => new THREE.Vector4());
+  private readonly flames = uniformArray(this.shown, 'vec4').setGroup(renderGroup) as ReturnType<typeof uniformArray>;
   readonly lantern = uniform(new THREE.Vector3()).setGroup(renderGroup);
+  /** What is in the way of their light: one over how far off the nearest thing is, all round each of them (lampshade.ts). */
+  readonly reach = texture(new THREE.DataTexture(new Uint8Array(4), 1, 1));
   private readonly times: Record<Time, Epoch>;
   private constructor(readonly info: Info, base: string, renderer: WebGPURenderer, readonly verts: VertexLight, readonly found: boolean) {
     this.ground = new Set(info.ground);
@@ -304,35 +316,75 @@ export class TownLight {
     const s = max(v, 0);
     return max(s.mul(s), this.tune.least);
   }
-  /** The light of the lanterns carried near by, on the point drawn: worked out here as it is drawn, as they move. No wall stops it,
-   * but one that is turned away from it stays dark. */
+  /** Whether nothing stands between a light (the `row`th) and a place, `p` from the light, on a surface that faces `n`: 1, or 0 in
+   * the shade, softly from one to the other. */
+  private seen(row: Node<'float'>, p: Node<'vec3'>, n: Node<'vec3'>): Node<'float'> {
+    // The side of the cube it is on, and where on it: as lampshade.ts draws them.
+    const a = abs(p).toVar(), x = a.x.greaterThan(a.y).and(a.x.greaterThan(a.z)), y = a.y.greaterThan(a.z);
+    const turn = (v: Node<'vec3'>) => select(x, v.zyx, select(y, v.xzy, v)) as unknown as Node<'vec3'>;
+    const q = turn(p).toVar(), z = abs(q.z).toVar(), near = float(1).div(z).toVar();
+    const side = select(x, float(0), select(y, float(2), float(4))).add(select(q.z.lessThan(0), float(1), float(0)));
+    // The nine dots about it, each asked how far off this surface, going on flat, would be there: a floor that runs away from the
+    // light is in nobody's way but its own.
+    const t = q.xy.mul(near).mul(FACE / 2).add(0.5).mul(TILE).toVar(), dot0 = t.floor().toVar(), f = t.sub(dot0).sub(0.5).toVar();
+    const k = dot(p, n).toVar(), slope = turn(n).xy.div(select(k.lessThan(0), min(k, -0.02), max(k, 0.02))).mul(2 / (TILE * FACE)).toVar();
+    const w = (e: Node<'float'>, i: Node<'float'>) => select(i.equal(0), e.mul(e).oneMinus().sub(0.25), e.mul(i).add(0.5).pow2().mul(0.5)) as unknown as Node<'float'>;
+    const lit = float(0).toVar(), corner = vec2(side, row).mul(TILE).add(dot0).add(0.5).toVar();
+    const three = { start: int(-1), end: int(1), type: 'int', condition: '<=' } as const;
+    const open = (o: Node<'vec2'>) => {
+      const here = max(near.add(dot(slope, o.sub(f))), near).toVar();
+      const one = (this.reach.sample(corner.add(o).div(vec2(TILE * SIDES, TILE * LANTERNS))) as unknown as { level(l: number): Node<'vec4'> }).level(0).r;
+      return step(one, here.add(here.mul(here).mul(SLACK)));
+    };
+    // The four at the corners first: where they agree, as nearly everywhere, that is all there is to know.
+    lit.assign(open(vec2(-1, -1)).add(open(vec2(1, -1))).add(open(vec2(-1, 1))).add(open(vec2(1, 1))).mul(0.25));
+    If(lit.greaterThan(0.1).and(lit.lessThan(0.9)), () => {
+      lit.assign(0);
+      Loop(three, three, ({ i, j }) => {
+        const o = vec2(float(i), float(j)).toVar();
+        lit.addAssign(open(o).mul(w(f.x, o.x)).mul(w(f.y, o.y)));
+      });
+    });
+    return lit as unknown as Node<'float'>;
+  }
+  /** The light of the lanterns carried near by, on the point drawn: worked out here as it is drawn, as they move. */
   private carried(): Node<'vec3'> {
     return Fn(() => {
       const e = float(0).toVar();
       If(this.lantern.x.greaterThan(0), () => {
-        for (const l of this.lanterns) {
-          const to = l.xyz.sub(positionWorld), d2 = dot(to, to), on = clamp(dot(normalWorld, to).div(sqrt(d2.add(0.01))).mul(0.75).add(0.25), 0, 1);
-          // (And a little from all round: what the ground and the walls by it throw back.)
-          e.addAssign(l.w.mul(on.div(d2.add(0.35)).add(float(0.11).div(d2.add(0.5)))).mul(smoothstep((LANTERN_FAR / 3) ** 2, LANTERN_FAR ** 2, d2).oneMinus()));
-        }
+        Loop(LANTERNS, ({ i }) => {
+          const at = (this.flames.element(i) as unknown as Node<'vec4'>).toVar(), to = at.xyz.sub(positionWorld).toVar(), d2 = dot(to, to).toVar();
+          If(d2.lessThan(LANTERN_FAR ** 2).and(at.w.greaterThan(0)), () => {
+            const on = clamp(dot(normalWorld, to).div(sqrt(d2.add(0.01))).mul(0.75).add(0.25), 0, 1);
+            // (And a little from all round: what the ground and the walls by it throw back.)
+            const much = on.div(d2.add(0.35)).add(float(0.11).div(d2.add(0.5))).mul(smoothstep((LANTERN_FAR / 3) ** 2, LANTERN_FAR ** 2, d2).oneMinus());
+            e.addAssign(at.w.mul(much).mul(this.seen(float(i), normalWorldGeometry.mul(OFF).sub(to) as unknown as Node<'vec3'>, normalWorldGeometry)));
+          });
+        });
       });
       return this.lantern.mul(e);
     })() as unknown as Node<'vec3'>;
   }
-  /** The Sun's light thrown back on to the point drawn, and by night the lamps'; with that of the lanterns carried in AD 79. */
-  bounced(time: Time, wall: boolean): Node<'vec3'> {
-    const e = this.thrown(time, wall);
+  /** The Sun's light thrown back on to the point drawn, and by night the lamps'; with that of the lanterns carried in AD 79. `room`:
+   * for the walls of rooms. */
+  bounced(time: Time, wall: boolean, room = false): Node<'vec3'> {
+    const e = this.thrown(time, wall, room);
     return time === 'then' ? e.add(this.carried()) as Node<'vec3'> : e;
+  }
+  /** The street's lamps hang below the floors upstairs: none of their light falls on what faces up there, nor on the rooms' walls. */
+  private below(room: boolean): Node<'float'> {
+    const y = positionWorld.y, floor = smoothstep(2.6, 3.4, y).mul(max(normalWorld.y, 0)).oneMinus();
+    return (room ? floor.mul(smoothstep(3.9, 4.25, y).oneMinus()) : floor) as unknown as Node<'float'>;
   }
   /** The Sun's light thrown back on to the point drawn. `wall`: read from a little way out in front of it, so that no
    * light comes through a wall from its other side; not for small things, which might stand against one. */
-  private thrown(time: Time, wall: boolean): Node<'vec3'> {
+  private thrown(time: Time, wall: boolean, room: boolean): Node<'vec3'> {
     const { info } = this, [w, h] = info.size, n = normalWorld;
     let p = this.place();
     if (!this.found) {
       // By day the same everywhere; by night the lamps', strongest up to where they hang.
       if (wall) p = p.add(normalWorldGeometry.xz.mul(vec2(0.8 / (w * info.cell), 0.8 / (h * info.cell))));
-      const s = this.times[time].sky.sample(p).gba, lamps = time === 'then' && info.lamps ? dot(s.mul(s), this.burning).mul(smoothstep(8, 2, positionWorld.y)) : float(0);
+      const s = this.times[time].sky.sample(p).gba, lamps = time === 'then' && info.lamps ? dot(s.mul(s), this.burning).mul(smoothstep(8, 2, positionWorld.y)).mul(this.below(room)) : float(0);
       return this.sun.mul(this.tint).mul(mix(float(EVEN_SUN), lamps as Node<'float'>, this.dark)).mul(this.tune.sun).mul(smoothstep(16, 9, positionWorld.y)) as Node<'vec3'>;
     }
     if (wall) p = p.add(normalWorldGeometry.xz.mul(vec2(info.off / (w * info.cell), info.off / (h * info.cell))));
