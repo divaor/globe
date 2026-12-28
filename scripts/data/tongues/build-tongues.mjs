@@ -207,8 +207,9 @@ const inBox = (at) => at?.length === 2 && Object.values(WORLDS).some((w) => insi
 const moments = fs.existsSync(path.join(HERE, 'moments.json')) ? read(path.join(HERE, 'moments.json')).moments : [];
 moments.forEach((m, i) => {
   const w = `moment ${m.y}`;
-  if (!Number.isInteger(m.y) || m.y < FIRST || m.y > LAST || (i && m.y <= moments[i - 1].y)) err(`${w}: out of order`);
-  if (!inBox(m.at)) err(`${w}: at`);
+  if (!Number.isInteger(m.y) || m.y < FIRST || m.y > LAST || (i && (m.part ?? 'europe') === (moments[i - 1].part ?? 'europe') && m.y <= moments[i - 1].y)) err(`${w}: out of order`);
+  if (m.part && !WORLDS[m.part]) err(`${w}: part`);
+  if (!inside(WORLDS[m.part ?? 'europe'].box, ...(m.at ?? [999, 999]))) err(`${w}: not in its part of the world`);
   if (m.view && !['home', 'court', 'written'].includes(m.view)) err(`${w}: view`);
   if (!m.icon) err(`${w}: icon`);
   text2(`${w} t`, m.t, 60, 72); text2(`${w} x`, m.x, 330, 400);
