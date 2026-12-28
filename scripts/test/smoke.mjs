@@ -12463,7 +12463,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     await page.waitForFunction(() => document.querySelector('.country-card:not([hidden]) .legend-parts'), null, { timeout: 8000 }).catch(() => {});
     return cardText();
   };
-  const lake = all.find((x) => x.id === 'llao-and-skell'), c1 = await tap('llao-and-skell');
+  const lake = all.find((x) => x.id === 'siegfried'), c1 = await tap('siegfried');
   check(c1.includes(lake.n[0]) && ['The story', 'What it meant', 'What really happened?', 'Today', 'Sources:', 'Oldest record', 'What lies behind it Something that happened'].every((w) => c1.toLowerCase().includes(w.toLowerCase())), `a tap opens its card: ${c1.slice(0, 170)}…`);
   const like = await F(() => [...document.querySelectorAll('.country-card [data-legend]')].map((b) => [b.dataset.legend, b.textContent]));
   const other = like[0] ? all.find((x) => x.id === like[0][0]) : null;

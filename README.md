@@ -851,7 +851,7 @@ A backup made as Atlas Globe still opens.
     historians say.
   - Also a filter, **Religions through time** (People): the main religion, the main branch, or one religion's part of the
     people, at the Time machine's date. Followers before about 1850 are estimates, and the panel says how sure they are.
-- **Myths and legends (Filters → Culture → Myths and legends, v0.103.0):** about 280 stories from every part of the world,
+- **Myths and legends (Filters → Culture → Myths and legends, v0.103.0):** 280 stories from every part of the world,
   each where it is set or was told: how the world began, great floods, heroes, monsters, tricksters, lost cities, how
   peoples and cities began, ghosts, and love and loss.
   - The ring of a story's sign has the colour of what lies behind it: something that happened, somebody who lived or a real
