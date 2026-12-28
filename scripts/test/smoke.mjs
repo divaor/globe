@@ -12529,13 +12529,13 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
 
   // From a legend's card to the big story that tells it, at its step and with its card open.
   const all = await F(async () => (await (await fetch('data/legends/legends.json')).json()).legends.map((l) => ({ id: l.id, name: l.n[0] })));
-  for (const [id, story, word] of [['bridge-of-the-gods', 'when-legends-remember', /river|dam|landslide/i], ['anansi', 'tricksters', /Anansi/], ['yeti', 'from-sea-serpents-to-bigfoot', /yeti/i]]) {
+  for (const [id, story, word] of [['bridge-of-the-gods', 'when-legends-remember', /The mountain in the river/], ['anansi', 'tricksters', /Ananse at home/], ['yeti', 'from-sea-serpents-to-bigfoot', /The scalp that went to London/]]) {
     await F((n) => { const a = window.atlas.app, l = a.instance('legends'), it = l.def.search((x) => (x === n ? 100 : 0), l, 'en')[0]; it.open({ card: (...x) => window.atlas.shell.card.showCustom(...x) }); }, all.find((l) => l.id === id).name);
     await wait(700);
     await F(() => [...document.querySelectorAll('.country-card:not([hidden]) button, .country-card:not([hidden]) a')].find((b) => b.textContent.trim() === 'Open its story')?.click());
     await page.waitForSelector('.warbar', { timeout: 20000 }).catch(() => {}); await wait(2200);
     const m = await F(M);
-    check(m.mode === 'myths' && m.story === story && !!m.bar && word.test(`${m.card} ${m.bar}`), `${id}: "Open its story" → ${m.story}, "${m.bar}"; card: ${m.card.slice(0, 80)}`);
+    check(m.mode === 'myths' && m.story === story && !!m.bar && word.test(m.card), `${id}: "Open its story" → ${m.story}, "${m.bar}"; card: ${m.card.slice(0, 80)}`);
     await F(() => document.querySelector('.warbar .wb-exit')?.click()); await wait(900);
     await F(() => window.atlas.app.activate('legends')); await wait(400);
   }
