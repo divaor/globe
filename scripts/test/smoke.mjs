@@ -13026,7 +13026,9 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const moved = went.slice(1).filter((x, i) => Math.hypot(x.c[0] - went[i].c[0], x.c[1] - went[i].c[1]) > 0.5).length;
   check(/Nahuatl/.test(story) && went.length >= 5 && went.every((x, i) => x.s === i && (!i || x.y >= went[i - 1].y)) && moved >= went.length - 2 && went[0].c[0] < -80 && went.at(-1).c[0] > -10 && /From /.test(went[1].said),
     `chocolate: ${went.length} stops from ${went[0].y} to ${went.at(-1).y}, the map moved ${moved} times, from ${went[0].c.map(Math.round)} to ${went.at(-1).c.map(Math.round)}; ${went[1].said.slice(0, 90)}…`);
-  await click('[data-tng="whole"]'); await wait(2000);
+  // The map flies there: look once it has stopped.
+  await click('[data-tng="whole"]'); let was = await centre();
+  for (let i = 0; i < 20; i++) { await wait(500); const now = await centre(); if (i > 1 && Math.hypot(now[0] - was[0], now[1] - was[1]) < 0.01) break; was = now; }
   const wide = await centre(), leg = await F(() => { const i = window.atlas.app.instance('tongues'); return JSON.stringify(i.def.legend(i)).slice(0, 4000); });
   check(wide[0] < -20 && wide[0] > -80 && /chocolate/i.test(leg), `the whole journey fits the map, over the Atlantic (${wide.map(Math.round)}), and the key names the word`);
 
@@ -13205,7 +13207,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await wait(1800);
   const parts = () => F(() => ({ on: document.querySelector('[data-tng="part"] [aria-pressed="true"]')?.textContent.trim(), all: [...document.querySelectorAll('[data-tng="part"] button')].map((x) => x.textContent.trim()), quick: [...document.querySelectorAll('[data-tng-year]')].map((x) => x.textContent.trim()), n: document.querySelectorAll('[data-moment]').length }));
   const af = await parts(), y0 = await F(() => window.atlas.app.when);
-  check(af.on === 'Africa and the Middle East' && af.all.length === 3 && y0 === 1300 && af.quick.includes('600') && af.quick.includes('1950') && af.n >= 30, `over Africa it opens with that part, in ${y0}: ${af.on}, ${af.quick.join(', ')}; ${af.n} moments`);
+  check(af.on === 'Africa and the Middle East' && ['Europe', 'The Americas', 'Asia'].every((x) => af.all.includes(x)) && y0 === 1300 && af.quick.includes('600') && af.quick.includes('1950') && af.n >= 30, `over Africa it opens with that part, in ${y0}: ${af.on}, ${af.quick.join(', ')}; ${af.n} moments`);
 
   // Five places through the centuries.
   const ages = async (at, zoom, years) => { await fly(at, zoom); const o = []; for (const y of years) { await when(y); if (!o.length) { await tap(at); await wait(1300); } const i = await info(); o.push({ y, place: i.place, l: i.home[0][0], p: Math.round(i.home[0][1]), court: i.court, written: i.written, who: await text('[data-tng="who"]') }); } return o; };
@@ -13298,7 +13300,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await wait(1800);
   const parts = () => F(() => ({ on: document.querySelector('[data-tng="part"] [aria-pressed="true"]')?.textContent.trim(), all: [...document.querySelectorAll('[data-tng="part"] button')].map((x) => x.textContent.trim()), quick: [...document.querySelectorAll('[data-tng-year]')].map((x) => x.textContent.trim()), n: document.querySelectorAll('[data-moment]').length }));
   const as = await parts(), y0 = await F(() => window.atlas.app.when);
-  check(as.on === 'Asia' && as.all.length === 4 && y0 === 1000 && as.quick.includes('1600') && as.quick.includes('1950') && as.n >= 35, `over India it opens with that part, in ${y0}: ${as.on}, ${as.quick.join(', ')}; ${as.n} moments`);
+  check(as.on === 'Asia' && ['Europe', 'The Americas', 'Africa and the Middle East'].every((x) => as.all.includes(x)) && y0 === 1000 && as.quick.includes('1600') && as.quick.includes('1950') && as.n >= 35, `over India it opens with that part, in ${y0}: ${as.on}, ${as.quick.join(', ')}; ${as.n} moments`);
 
   // Five places through the centuries.
   const ages = async (at, zoom, years) => { await fly(at, zoom); const o = []; for (const y of years) { await when(y); if (!o.length) { await tap(at); await wait(1300); } const i = await info(); o.push({ y, place: i.place, l: i.home[0][0], p: Math.round(i.home[0][1]), court: i.court, written: i.written, who: await text('[data-tng="who"]') }); } return o; };
