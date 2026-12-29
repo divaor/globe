@@ -876,7 +876,7 @@ A backup made as Atlas Globe still opens.
     (noctem → noche), the writings that made it with a line of them, its forms, where it stands today, and the sources.
   - The family tree, Romance and Germanic: a line for each language from its birth to its end, sisters together, growing with
     the date. A tap opens the language; each page shows its mother, sisters and daughters.
-- **Words that travelled (Languages through time → Words, v0.110.0):** {TRIPS} words followed over the map, from mouth to mouth.
+- **Words that travelled (Languages through time → Words, v0.110.0):** 125 words followed over the map, from mouth to mouth.
   - One word, many daughters: what became of noctem (noche, nuit, notte, noapte), of the Old Germanic words and of the oldest
     ones of all. And words that changed hands: sugar from India, chocolate from Mexico, war from the Franks, coach from a
     Hungarian village.
@@ -884,7 +884,7 @@ A backup made as Atlas Globe still opens.
     The countries that had the word by then take their language's colour. Each journey names its sources.
   - One text through the ages: the opening of the Lord's Prayer in 40 versions, from Greek and Gothic to today, and the first
     article of the Universal Declaration of Human Rights in 45 languages, each on its place.
-  - A language's page says what it took from others and what it gave them: {GIFTS} exchanges, such as Arabic into Spanish or Norse and
+  - A language's page says what it took from others and what it gave them: 76 exchanges, such as Arabic into Spanish or Norse and
     French into English, with how the two met and some of the words.
   - *Where did this word come from?*, a game made from all of these, and a guided tour, Words that travelled (10 stops, from the
     word for a hundred to OK). The search finds a word by any of its forms: noapte, chocolatl, sukkar.
@@ -1862,6 +1862,10 @@ before. The cut is made after simplification, so no other shape moves. What is b
 the borders timeline's 2026 map (`build-history.mjs --keep-colours` on the recorded source commit: only
 `world_2026.json` changes), Put it on the map's places, the stories' areas that take in either, the animals' countries,
 the map games' capitals and the travel guide's Laayoune.
+**Regions corrected** (v0.110.0). Natural Earth gives two provinces of Ecuador each other's names (Ambato is in
+Tungurahua, Tena in Napo) and files 63 cities under a neighbouring region: La Plata, Mar del Plata, Puno, Xining, Tirana...
+`scripts/data/region-fixes.mjs` puts them right when the maps are built, and `--check` sees that they stay so.
+
 **Countries whole** (v0.58.1). Natural Earth draws the north of Cyprus that Turkish Cypriots administer (recognised
 only by Türkiye) and the UN buffer zone, Somaliland and Baikonur apart from Cyprus, Somalia and Kazakhstan.
 `scripts/data/whole-countries.mjs` draws each in its country: the shapes are merged on the built topology (the drawn
