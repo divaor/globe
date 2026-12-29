@@ -86,8 +86,14 @@ export function partAt(lon: number, lat: number): string | null {
   const z = zoneAt(lon, lat), f = firstLook(lon, lat);
   return z ? partOfZone(z) : in_.find((p) => p.id === f)?.id ?? in_[0].id;
 }
-/** The part of the world the map is looking at; Europe from anywhere else. */
-export function partInView(): string { const c = window.atlas?.app.renderer.view.center(); return (c && partAt(c[0], c[1])) ?? 'europe'; }
+/**
+ * The part of the world the map is looking at; Europe from anywhere else. From far out (the globe as the app opens) Europe and
+ * Africa are both in sight: Europe, where the section's story starts, unless the map looks south of the Sahara.
+ */
+export function partInView(): string {
+  const v = window.atlas?.app.renderer.view, c = v?.center(), p = c && partAt(c[0], c[1]);
+  return !p || (p === 'africa' && v!.zoom < 2 && c[1] > 10) ? 'europe' : p;
+}
 export const ready = () => !!index && told.length > 0;
 /** Who lived in each zone: the longest texts, loaded when a place is first asked for. */
 export function loadNotes(id: string): Promise<void> {
