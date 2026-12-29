@@ -10,13 +10,15 @@ Germanic languages and everything they replaced, met or lived beside.
 | `zones/<set>.json` | the zones of the map and the history of each: home, court, written, who |
 | `words/*.json` | twelve everyday words and a line of real text in each language and stage |
 | `moments.json` | the moments to visit: a year, a place and what was happening |
+| `pages/<language>.json` | the page of a Romance or Germanic language (v0.109.0) |
+| `tree.json` | which language grew out of which, and when (v0.109.0) |
 
 `node scripts/data/tongues/build-tongues.mjs` checks all of it and writes `public/data/tongues/`. `--check` only checks.
 `--set <name>` (or several, with commas) checks one zone file (with `--out DIR` it also builds that set alone, shapes too, into DIR). `--at <year> [--set <name>]` prints every zone at a date. `--shapes` makes the shapes again: needed
 after any change to a zone's provinces or to a cut (`--keep 30%` says how much detail stays). They are cut from Natural Earth's own
 provinces, `.cache/ne/ne_10m_admin_1_states_provinces.geojson` (`node scripts/data/build-base.mjs --download` fetches it); a province
 it doesn't have keeps the app's coarser shape. What is published: `index.json` (languages, zones, timelines), `zones.json` (shapes),
-`who-<set>.json` (the notes, read when a place is tapped), `words.json`, `moments.json` and `names.json` (for the search).
+`who-<set>.json` (the notes, read when a place is tapped), `words.json`, `moments.json`, `names.json` (for the search) and `pages/`.
 
 ## The zones
 
@@ -99,3 +101,32 @@ heart, milk, fish, house, three, good). One entry per stage of the language in l
 - `sure`: `attested` (found in texts) or `rebuilt` (worked out by linguists from its daughters or from names; such forms start with *).
 - `line`: a real line somebody wrote, at most 140 characters, with its source and date. Left out where there is none.
 - `note`: at most 200 characters: what is striking about the language or how we know it.
+
+## Pages
+
+`pages/<id>.json`: the life of one language, for "Follow a language". Everything in English and Spanish (`{ "en": …, "es": … }`).
+
+```
+{ "intro": T,            at most 260 characters (es 310): what makes it itself, in two or three sentences
+  "before": T,           450 (540): what people spoke there before, who they were, and what is left of it in the language
+  "began": T,            550 (660): how it began: who spoke it first, when people noticed it was another language, what was new in it
+  "court": T,            450 (540): what kings, courts, laws and churches spoke and wrote, and when (or whether) this became theirs
+  "changes": [ { "a": "noctem", "b": "noche", "x": T } ],   2 to 6: an old form, its form here, and the rule in plain words, 160 (190); "an" and "bn" (T, 30) say what a form means or where it is from, never in brackets inside "a" or "b"
+  "steps": [ { "y": 1085, "at": [-4.02, 39.86], "zoom"?: 5, "view"?: "court", "icon": "🏰", "t": T, "x": T } ],
+  "works": [ { "y": 1200, "t": T, "by"?: T, "x": T, "line"?: { "text": "…", "means": T } } ],
+  "dialects": [ { "n": T, "x": T } ],   0 to 8: name 50, what is special about it 170 (200)
+  "today": T,            330 (400): who speaks it now, how many (with the year and who counted), what its standing is
+  "sources": [ "Author, Title, year or publisher" ] }       3 to 8: what it rests on, or where to read more; each must exist as cited
+```
+
+- `steps`: its journey, in order: 8 to 14 for the big languages, 4 to 8 for the others. Each moves the map to that year and place
+  (`zoom` 3.5 to 6; `view` home, court or written: the map that shows it best). `t` at most 50 characters (60), `x` 330 (400). The
+  first step is before the language or at its birth, the last is today (`y` 2000 to 2020). What a step says must agree with what the map
+  shows at that date (`--at <year>`); if it doesn't, tell us.
+- `works`: the writings that mattered for the language: first texts, the book that made its standard, a Bible, a law, a grammar, a
+  dictionary, songs. 3 to 8 (1 to 4 for the small ones), `t` 70 (85), `by` 50 (60), `x` 230 (280). `line`: a real line in the original
+  spelling, at most 140 characters, only when you are sure of it, with `means` 180 (215).
+
+`tree.json`: `groups` (sisters shown together: `id`, `branch`, `name` in five languages, `langs` in the order they are drawn, `note`: what holds
+them together or what is disputed, 220 (250)) and `of` (what each language grew out of, at its own `from` date). Every language of a branch
+that has a group is in exactly one.

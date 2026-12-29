@@ -12922,6 +12922,79 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   }
 }
 
+// 111. Follow a language (v0.109.0), on a phone. The family tree grows with the date, in both halves, and opens a language;
+// its page tells what was spoken before, how it began, the court, its sounds, its words, its writings, its forms and today; its
+// journey moves the map, the date and the view step by step; before the language was born its map shows what was spoken instead.
+// Every page loads, its steps are in order and on the map. The search opens the tree; in Spanish.
+{
+  const { page, ctx, errors } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=10,47,3.2&lang=en&languages=tree:italic@600');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const info = () => F(() => JSON.parse(JSON.stringify(window.atlas.tongues.info)));
+  const text = (sel) => F((sel) => (document.querySelector(sel)?.innerText ?? '').replace(/\s+/g, ' ').trim(), sel);
+  const click = (sel) => F((sel) => document.querySelector(sel)?.click(), sel);
+  const when = async (y) => { await F((y) => window.atlas.app.setWhen(y), y); await wait(350); };
+  const centre = () => F(() => window.atlas.app.renderer.view.center());
+  await page.waitForFunction(() => document.querySelector('[data-tree="spanish"]'), null, { timeout: 30000 }).catch(() => {});
+  await wait(800);
+
+  // The tree, at three dates and in its two halves.
+  const grown = () => F(() => { const l = [...document.querySelectorAll('[data-tree]')]; return { n: l.length, born: l.filter((x) => !x.classList.contains('young')).map((x) => x.dataset.tree), gone: l.filter((x) => x.classList.contains('gone')).map((x) => x.dataset.tree), stems: document.querySelectorAll('.tng-tree-stem:not(.young)').length }; });
+  const t1 = await grown(); await when(1000); const t2 = await grown(); await when(null); const t3 = await grown();
+  check(t1.born.includes('latin') && !t1.born.includes('spanish') && t2.born.includes('spanish') && !t2.born.includes('portuguese') && t3.born.length === t3.n && t3.gone.includes('dalmatian') && t1.stems < t2.stems && t2.stems < t3.stems,
+    `the Romance tree grows: ${t1.born.length} of ${t1.n} lines in 600, ${t2.born.length} in 1000, ${t3.born.length} today (${t3.gone.length} no longer spoken); stems ${t1.stems}, ${t2.stems}, ${t3.stems}`);
+  await F(() => [...document.querySelectorAll('[data-tng="half"] button')].at(-1).click()); await wait(400);
+  const g1 = await grown();
+  check(['gothic', 'english', 'yiddish', 'icelandic'].every((x) => g1.born.includes(x)) && !g1.born.includes('latin'), `the Germanic half: ${g1.n} lines, ${g1.gone.join(', ')} gone`);
+  await click('[data-tree="english"]');
+  await page.waitForFunction(() => document.querySelector('[data-tng="journey"]'), null, { timeout: 20000 }).catch(() => {}); await wait(900);
+
+  // English: its page, its family, and its journey.
+  const secs = await F(() => [...document.querySelectorAll('[data-tng-sec]')].map((x) => x.dataset.tngSec)), kin = await text('[data-tng="kin"]'), i0 = await info();
+  check(i0.lang === 'english' && ['before', 'began', 'court', 'changes', 'words', 'works', 'dialects', 'today', 'sources'].every((x) => secs.includes(x)) && /Early Germanic/.test(kin) && /Scots/.test(kin), `a tap on English in the tree opens its page: ${secs.join(', ')}; ${kin}`);
+  await click('.tng-note[data-step="0"]'); await wait(1900);
+  const s0 = await info(), l0 = await F(() => { const i = window.atlas.app.instance('tongues'); return i.def.legend(i).items?.length ?? 0; });
+  const went = [];
+  for (let i = 0; i < 40; i++) {
+    const a = await info(), c = await centre(), said = await text('[data-tng="step"]');
+    went.push({ s: a.step, y: a.year, c, said });
+    if (await F(() => document.querySelector('[data-tng="step-next"]').disabled)) break;
+    await click('[data-tng="step-next"]'); await wait(1650);
+  }
+  const moved = went.slice(1).filter((x, i) => Math.hypot(x.c[0] - went[i].c[0], x.c[1] - went[i].c[1]) > 0.3).length;
+  check(s0.step === 0 && l0 > 1 && went.length >= 10 && went.every((x, i) => x.s === i && (!i || x.y > went[i - 1].y)) && new Set(went.map((x) => x.said)).size === went.length && moved > went.length / 2,
+    `its journey: ${went.length} steps from ${went[0].y} to ${went.at(-1).y}, the map moved ${moved} times; at first ${l0} languages on its map; ${went[0].said.slice(0, 70)}…`);
+  await when(1100); const s2 = await info(), st = await text('[data-tng="step"]');
+  check(s2.step > 0 && s2.step < went.length - 1 && went[s2.step].y <= 1100 && went[s2.step + 1].y > 1100, `the slider moves the story too: in 1100, step ${s2.step + 1}, ${st.slice(0, 60)}…`);
+  await click('[data-work]'); await wait(400); const s3 = await info();
+  check(s3.year === Number(await F(() => document.querySelector('[data-work]').dataset.work)), `a writing's year takes the map there (${s3.year})`);
+
+  // Every page: it loads, and it is whole in both languages.
+  const all = await F(async () => {
+    const t = await (await fetch('data/tongues/tree.json')).json(), bad = [];
+    const pages = await Promise.all(t.pages.map(async (id) => [id, await (await fetch(`data/tongues/pages/${id}.json`)).json()]));
+    for (const [id, p] of pages) if (!p.intro?.en || !p.intro?.es || p.steps.length < 4 || p.steps.some((s, i) => !s.x.es || (i && s.y <= p.steps[i - 1].y))) bad.push(id);
+    return { n: pages.length, bad, steps: pages.reduce((a, [, p]) => a + p.steps.length, 0), works: pages.reduce((a, [, p]) => a + p.works.length, 0) };
+  });
+  check(all.n >= 50 && !all.bad.length, `${all.n} pages, ${all.steps} steps and ${all.works} writings${all.bad.length ? `; not whole: ${all.bad.join(', ')}` : ''}`);
+
+  // The search opens the tree.
+  await F(() => window.atlas.shell.sheet.close()); await wait(400);
+  await F(() => window.atlas.shell.search.open());
+  await page.waitForFunction(() => { const s = window.atlas.shell.search; return s.places && s.loading.size === 0; }, null, { timeout: 60000 }).catch(() => {});
+  await page.fill('.search-field', 'Germanic languages'); await wait(500);
+  await F(() => [...document.querySelectorAll('.search-results .search-item')].find((x) => /Germanic languages/.test(x.innerText) && /family tree/i.test(x.innerText))?.click());
+  await page.waitForFunction(() => document.querySelector('[data-tree="gothic"]'), null, { timeout: 20000 }).catch(() => {});
+  check(await F(() => !!document.querySelector('[data-tree="gothic"]')), 'the search opens the Germanic tree');
+  check(!errors.length, `no page errors in Follow a language${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+  const x = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=2,42,3&lang=es&languages=spanish@1250');
+  await x.page.waitForFunction(() => document.querySelector('[data-tng="journey"]'), null, { timeout: 30000 }).catch(() => {}); await x.page.waitForTimeout(900);
+  const t = await x.page.evaluate(() => (document.querySelector('.sheet:not([hidden])')?.innerText ?? '').replace(/\s+/g, ' '));
+  check([/Síguela/, /Qué se hablaba antes/, /Reyes, cortes y libros/, /Los escritos que la formaron/, /Nació de/].every((r) => r.test(t)) && !x.errors.length, `in Spanish, Spanish in 1250: ${t.slice(0, 160)}…${x.errors.length ? ` errors: ${x.errors.join(' | ')}` : ''}`);
+  await x.ctx.close();
+}
+
 await browser.close();
 console.log(failures.length ? `\n${failures.length} check(s) failed` : '\nall checks passed');
 process.exit(failures.length ? 1 : 0);

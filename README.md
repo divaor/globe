@@ -868,6 +868,14 @@ A backup made as Atlas Globe still opens.
     by name, by the name of an old form or by its everyday name. Texts are in English and Spanish.
   - Shares from before the first censuses (about 1850) are estimates, and the panel says so. Words that linguists worked out
     carry a star; where only today's words are known, it says so.
+- **Follow a language (Languages through time → a language, or Family tree, v0.109.0):** a page for each Romance and Germanic
+  language, 52 in all, from Latin and Old Germanic to today's.
+  - Its journey, one step at a time: each step moves the map to its year and place, and to what was spoken at home, at court or
+    in writing. The slider moves the story too. Before the language was born, the map shows what people spoke there instead.
+  - What was spoken before and what is left of it, how it began, what kings, courts and books used, how its sounds changed
+    (noctem → noche), the writings that made it with a line of them, its forms, where it stands today, and the sources.
+  - The family tree, Romance and Germanic: a line for each language from its birth to its end, sisters together, growing with
+    the date. A tap opens the language; each page shows its mother, sisters and daughters.
 - **Myths and legends (Filters → Culture → Myths and legends, v0.103.0):** 433 stories from every part of the world,
   each where it is set or was told: how the world began, great floods, heroes, monsters, tricksters, lost cities, how
   peoples and cities began, ghosts, and love and loss.
@@ -2009,7 +2017,8 @@ Maddison Project Database 2023 (CC BY 4.0). The pages are written by hand from t
 rules and how the zones are cut are in `scripts/data/tongues/README.md`; its `--check` is in `npm run check:data`): which part of
 each zone's people spoke what at home, what its court spoke and what was written, at the dates when it changed, written by hand from
 histories of the languages, inscriptions, place names and, from about 1850, censuses. The shapes are cut from Natural Earth's
-provinces (public domain). Before the censuses the shares are estimates.
+provinces (public domain). Before the censuses the shares are estimates. The languages' pages (`pages/`) and the family tree
+(`tree.json`, v0.109.0) are checked by the same script; each page names its sources.
 
 **Myths and legends** (`scripts/data/legends/build-legends.mjs` builds `public/data/legends/`, v0.103.0; the format and the
 rules are in `scripts/data/legends/README.md`): written for this app, one file per part of the world, from the old texts,

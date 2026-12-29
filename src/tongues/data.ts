@@ -24,18 +24,31 @@ export interface Said {
 }
 interface Words { words: { id: string; name: T5 }[]; said: Record<string, Said[]> }
 export type View = 'home' | 'court' | 'written';
+/** Sisters shown together in the family tree, and what each language grew out of; which ones have a page. */
+export interface Family { groups: { id: string; branch: string; name: T5; langs: string[]; note?: T2 }[]; of: Record<string, string>; pages: string[] }
+/** The life of one language, for "Follow a language" (scripts/data/tongues/pages/). */
+export interface LangPage {
+  intro: T2; before: T2; began: T2; court: T2; today: T2;
+  changes: { a: string; an?: T2; b: string; bn?: T2; x: T2 }[];
+  steps: { y: number; at: [number, number]; zoom?: number; view?: View; icon: string; t: T2; x: T2 }[];
+  works: { y: number; t: T2; by?: T2; x: T2; line?: { text: string; means: T2 } }[];
+  dialects: { n: T2; x: T2 }[]; sources: string[];
+}
 
 export const FIRST = -500;
 /** The newest date the zones have: what "today" shows. */
 export const LAST = 2020;
 
+let kin: Family | null = null;
+const pages = new Map<string, Promise<LangPage>>();
 let index: Index | null = null, words: Words | null = null, shapes: Shape<{ id: string }>[] = [];
 const who: Record<string, [number, T2][]> = {}, notes = new Map<string, Promise<void>>();
 let loading: Promise<void> | null = null;
 const BRANCH = new Map<string, Branch>(), LANG = new Map<string, Lang>(), DIALECT = new Map<string, Dialect>(), ZONE = new Map<string, Zone>(), SHAPE = new Map<string, Shape<{ id: string }>>();
 
 export function loadTongues(): Promise<void> {
-  return (loading ??= Promise.all([loadJSON<Index>('tongues/index.json'), loadJSON<Topology>('tongues/zones.json'), loadJSON<Words>('tongues/words.json')]).then(([i, z, w]) => {
+  return (loading ??= Promise.all([loadJSON<Index>('tongues/index.json'), loadJSON<Topology>('tongues/zones.json'), loadJSON<Words>('tongues/words.json'), loadJSON<Family>('tongues/tree.json')]).then(([i, z, w, t]) => {
+    kin = t;
     for (const b of i.branches) BRANCH.set(b.id, b);
     for (const l of i.langs) LANG.set(l.id, l);
     for (const d of i.dialects) DIALECT.set(d.id, d);
@@ -52,6 +65,14 @@ export function loadNotes(id: string): Promise<void> {
   const set = ZONE.get(id)?.set ?? '';
   let p = notes.get(set);
   if (!p) notes.set(set, p = loadJSON<Record<string, [number, T2][]>>(`tongues/who-${set}.json`).then((n) => { Object.assign(who, n); }, (e) => { notes.delete(set); throw e; }));
+  return p;
+}
+
+export const tree = () => kin;
+export const hasPage = (id: string) => !!kin?.pages.includes(id);
+export function loadPage(id: string): Promise<LangPage> {
+  let p = pages.get(id);
+  if (!p) pages.set(id, p = loadJSON<LangPage>(`tongues/pages/${id}.json`).catch((e) => { pages.delete(id); throw e; }));
   return p;
 }
 
