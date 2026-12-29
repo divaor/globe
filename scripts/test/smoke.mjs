@@ -11685,7 +11685,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await F(() => { const l = window.atlas.app.instance('life-past'); l.def.legend(l).actions[0].onClick(); });
   await wait(900);
   const best = await card(), best2 = await at(800, /Life in 800/);
-  check(/^\S+ Castil+e .*Life in 1500 .*places in 1500/.test(l1) && /^\S+ Roman Empire .*Life in 100 .*places in 100 /.test(l2) && /^\S+ Spain Life in 1850 .*places in 1850/.test(l3) && /^Spain Europe/.test(l4) && l5 === l2 && /Life in 100 .*number 1 of \d+ places in 100 /.test(best) && /Life in 800 .*number \d+ of \d+ places in 800 /.test(best2),
+  check(/^\S+ Castil+e .*Life in 1500 .*places in 1500/.test(l1) && /^\S+ Roman Empire .*Life in 100 .*places in 100 /.test(l2) && /^\S+ Spain Life in 1850 .*places in 1850/.test(l3) && /^Spain Europe/.test(l4) && l5 === l2 && /Life in 100 .*Number 1 of \d+ places in 100 /.test(best) && /Life in 800 .*Number \d+ of \d+ places in 800 /.test(best2),
     `Life in the past follows the date: "${l1.slice(0, 110)}"; "${l2.slice(0, 100)}"; "${l3.slice(0, 80)}"; today "${l4.slice(0, 20)}"; from the list "${best.slice(0, 90)}", then "${best2.slice(0, 90)}"`);
   await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('life-past'); });
 
