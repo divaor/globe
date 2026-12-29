@@ -12915,7 +12915,9 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await ctx.close();
   for (const [lg, w] of [['es', [/Las lenguas en el tiempo/, /En casa/i, /Inglés medio/, /Quién vivía aquí/i]], ['de', [/Zu Hause/i, /Mittelenglisch/]]]) {
     const x = await open({ ...devices['Pixel 7'] }, `#p=globe&l=political&c=2,48,3&lang=${lg}&languages=in:${p1.place}@1150`);
-    await x.page.waitForFunction(() => document.querySelector('[data-tng="home"]'), null, { timeout: 30000 }).catch(() => {}); await x.page.waitForTimeout(900);
+    await x.page.waitForFunction(() => document.querySelector('[data-tng="home"]'), null, { timeout: 30000 }).catch(() => {});
+    // The notes of a place come in a file of their own, a moment later on a real connection.
+    await x.page.waitForFunction((re) => re.every((r) => new RegExp(r, 'i').test(document.querySelector('.sheet:not([hidden])')?.innerText ?? '')), w.map((r) => r.source), { timeout: 8000 }).catch(() => {}); await x.page.waitForTimeout(300);
     const t = await x.page.evaluate(() => (document.querySelector('.sheet:not([hidden])')?.innerText ?? '').replace(/\s+/g, ' '));
     check(w.every((r) => r.test(t)) && !x.errors.length, `${lg}, from a link to Kent in 1150: ${t.slice(0, 60)}… ${/(🏠.{0,60})/u.exec(t.slice(60))?.[1] ?? ''}${x.errors.length ? ` errors: ${x.errors.join(' | ')}` : ''}`);
     await x.ctx.close();
