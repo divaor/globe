@@ -430,5 +430,10 @@ for (const [f, t] of Object.entries(files)) fs.writeFileSync(path.join(OUT, f), 
 const shapeFiles = ONE ? [['zones.json', zones]] : parts.map((w) => [`zones-${w}.json`, zonesOf(w)]);
 const ofPart = arg('--shapes'), again = (f) => args.includes('--shapes') && (!ofPart || ofPart.startsWith('--') || f === `zones-${ofPart}.json`);
 for (const [f, list] of shapeFiles) if (again(f) || !fs.existsSync(path.join(OUT, f))) { const t = await shapes(list); done(); fs.writeFileSync(path.join(OUT, f), t); }
+// Zones added since the shapes were drawn: the map would leave them blank, and the app can't open them.
+for (const [f, list] of shapeFiles) {
+  const got = new Set(read(path.join(OUT, f)).objects.zones.geometries.map((x) => x.properties.id)), none = list.filter((z) => !got.has(z.id)).map((z) => z.id);
+  if (none.length) console.error(`! ${f} has no shape for ${none.length} zones (${none.slice(0, 5).join(', ')}${none.length > 5 ? '…' : ''}): run with --shapes ${f.replace(/^zones-?|\.json$/g, '')}`);
+}
 console.log(say);
 console.log(Object.keys(files).filter((f) => !f.startsWith('pages/')).concat(shapeFiles.map(([f]) => f)).map((f) => `${f} ${(fs.statSync(path.join(OUT, f)).size / 1024).toFixed(0)} KB`).join(', '));

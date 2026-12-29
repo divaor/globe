@@ -13427,7 +13427,8 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check((await info()).year === mo && (await text('[data-tng="now"]')).includes(String(mo)), `the moment of ${mo}: ${(await text('[data-tng="now"]')).slice(0, 110)}…`);
 
   // Small groups of islands: a dot with a name from afar, opened by a tap in the sea beside it; and the last places, added for whole seas.
-  await fly([176, -14], 5); await when(1700); await wait(900);
+  // (The moment before may show what was written, and nobody wrote here in 1700.)
+  await F(() => window.atlas.app.setOption('tongues', 'view', 'home')); await fly([176, -14], 5); await when(1700); await wait(900);
   await page.waitForFunction(() => window.atlas.app.renderer.labels.drawn.some((l) => /Vanuatu/.test(l.text)), null, { timeout: 8000 }).catch(() => {});
   const drawn = await F(() => window.atlas.app.renderer.labels.drawn.map((l) => l.text)), isles = ['Samoan', 'Tongan', 'Tuvaluan', 'Vanuatu', 'Fijian'].filter((n) => drawn.some((x) => x.includes(n)));
   await tap([179.45, -8.35]); await wait(1300); const tv = (await info()).place;
@@ -13454,7 +13455,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await F(() => window.atlas.shell.sheet.close()); await wait(600);
   await F(() => window.atlas.then.set(100)); await fly([110.2, 23.9], 30); await tap([110.2, 23.9]); await wait(1500);
   const k1 = await text('.country-card'); await F(() => window.atlas.then.set(1900)); await wait(700); const k2 = await text('.country-card');
-  check(/Tai/.test(k1) && /Zhuang/.test(k2) && k1 !== k2, `a card in Guangxi in 100 and in 1900: ${k1.slice(0, 90)}… → ${k2.slice(0, 90)}…`);
+  check(/At home Zhuang/.test(k1) && /At home Cantonese/.test(k2), `a card in Guangxi in 100 and in 1900: ${k1.slice(0, 90)}… → ${k2.slice(0, 90)}…`);
   await F(() => { window.atlas.then.set(null); window.atlas.shell.card.hide(); window.atlas.app.deactivate('tongues'); });
   await F(() => window.atlas.shell.search.open());
   await page.waitForFunction(() => { const s = window.atlas.shell.search; return s.places && s.loading.size === 0; }, null, { timeout: 60000 }).catch(() => {});
