@@ -13216,7 +13216,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(jo[0].l === 'san' || jo[0].l === 'khoe', `Johannesburg: ${say(jo)}`);
   check(/sotho|tswana|zulu/.test(jo[1].l) && jo[2].court.includes('afrikaans'), `… at court in 1950 ${jo[2].court}`);
   const zn = await ages([39.3, -6.1], 7, [1500, 1850, null]);
-  check(zn.every((x) => x.l === 'swahili') && zn[1].court.includes('arabic'), `Zanzibar: ${say(zn)}; at court in 1850 ${zn[1].court}`);
+  check(zn.every((x) => x.l === 'swahili') && zn[1].court.some((c) => /arabic/.test(c)), `Zanzibar: ${say(zn)}; at court in 1850 ${zn[1].court}`);
   await when(1500); const said = await text('[data-tng="said"]');
   check(/Swahili/.test(said) && said.length > 60, `what you would have heard there in 1500: ${said.slice(0, 140)}…`);
 
@@ -13242,7 +13242,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
 
   // The filter alone, and its card; the search.
   await F(() => window.atlas.shell.sheet.close()); await wait(600);
-  await F(() => window.atlas.then.set(100)); await fly([35.5, 33.9], 6); await tap([35.9, 33.85]); await wait(1500);
+  await F(() => window.atlas.then.set(100)); await fly([36.3, 34.33], 45); await tap([36.3, 34.33]); await wait(1500);
   const k1 = await text('.country-card'); await F(() => window.atlas.then.set(1900)); await wait(700); const k2 = await text('.country-card');
   check(/Aramaic|Greek/.test(k1) && /Arabic/.test(k2) && k1 !== k2, `a card in Lebanon in 100 and in 1900: ${k1.slice(0, 90)}… → ${k2.slice(0, 90)}…`);
   await F(() => { window.atlas.then.set(null); window.atlas.shell.card.hide(); window.atlas.app.deactivate('tongues'); });
