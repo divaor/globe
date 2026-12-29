@@ -66,6 +66,7 @@ for (const l of langs.langs) {
   five(l.id, l.name);
   if (!BR.has(l.branch)) err(`${l.id}: no branch ${l.branch}`);
   if (!/^#[0-9a-f]{6}$/.test(l.color)) err(`${l.id}: colour`);
+  if (l.also && (!Array.isArray(l.also) || l.also.some((a) => !a || typeof a !== "string"))) err(`${l.id}: also is a list of names`);
   if (l.short) five(`${l.id} short`, l.short);
   let p = -Infinity; for (const s of l.stages ?? []) { five(`${l.id} ${s.y}`, s.name); if (s.y <= p) err(`${l.id}: stages out of order`); p = s.y; }
 }
@@ -343,12 +344,12 @@ const packed = (z) => ({ id: z.id, set: z.set, name: z.name, ...(z.at ? { at: z.
 const parts = Object.keys(WORLDS).filter((w) => zones.some((z) => worldOf(z.set) === w)), zonesOf = (w) => zones.filter((z) => worldOf(z.set) === w);
 const files = {
   // One set to look at (--set … --out DIR) keeps its zones in index.json and zones.json; the app's zones are in a file for each part of the world.
-  'index.json': JSON.stringify({ about: 'Languages through time (scripts/data/tongues): the languages, and the parts of the world told (map-<part>.json: each zone with what was spoken at home, in per cent, changing in a straight line between dates, at court and in writing, from each date on; zones-<part>.json: its shape).', branches: langs.branches, langs: langs.langs, dialects: langs.dialects, ...(ONE ? { zones: zones.map(packed) } : { parts: parts.map((w) => ({ id: w, box: WORLDS[w].box })) }) }),
+  'index.json': JSON.stringify({ about: 'Languages through time (scripts/data/tongues): the languages, and the parts of the world told (map-<part>.json: each zone with what was spoken at home, in per cent, changing in a straight line between dates, at court and in writing, from each date on; zones-<part>.json: its shape).', branches: langs.branches, langs: langs.langs.map(({ also, ...l }) => l), dialects: langs.dialects, ...(ONE ? { zones: zones.map(packed) } : { parts: parts.map((w) => ({ id: w, box: WORLDS[w].box })) }) }),
   ...(ONE ? {} : Object.fromEntries(parts.map((w) => [`map-${w}.json`, JSON.stringify({ zones: zonesOf(w).map(packed) })]))),
   // The notes are the biggest part: one file for each set, read when a place of it is tapped.
   ...Object.fromEntries([...new Set(zones.map((z) => z.set))].map((s) => [`who-${s}.json`, JSON.stringify(Object.fromEntries(zones.filter((z) => z.set === s).map((z) => [z.id, z.who.map((n) => [n.y, n.t])])))])),
   // What the search needs before the section is opened.
-  'names.json': JSON.stringify(langs.langs.map((l) => ({ id: l.id, from: l.from, ...(l.to != null ? { to: l.to } : {}), n: l.name, ...(l.stages ? { stages: l.stages.map((x) => ({ y: x.y, n: x.name })) } : {}) }))),
+  'names.json': JSON.stringify(langs.langs.map((l) => ({ id: l.id, from: l.from, ...(l.to != null ? { to: l.to } : {}), n: l.name, ...(l.stages ? { stages: l.stages.map((x) => ({ y: x.y, n: x.name })) } : {}), ...(l.also ? { also: l.also } : {}) })).concat(langs.dialects.map((d) => ({ id: d.id, of: d.of, n: d.name })))),
   'moments.json': JSON.stringify(moments),
   ...(words ? { 'words.json': JSON.stringify(words) } : {}),
   ...(tree ? { 'tree.json': JSON.stringify({ ...tree, pages: [...pages.keys()] }) } : {}),

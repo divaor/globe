@@ -6,7 +6,7 @@ Germanic languages and everything they replaced, met or lived beside.
 
 | Part | What it holds |
 |---|---|
-| `langs.json` | the languages: branch, colour, dates, the names of their stages (Old English, Middle English…), and dialects |
+| `langs.json` | the languages: branch, colour, dates, the names of their stages (Old English, Middle English…), and dialects. `short`: a shorter name for the map, only where cutting the full one at its brackets or after its first two languages (as `mapName` in src/tongues/data.ts does) reads badly. `also`: other names people type for it (Aztec, Iroquois), for the search alone |
 | `zones/<set>.json` | the zones of the map and the history of each: home, court, written, who |
 | `words/*.json` | twelve everyday words and a line of real text in each language and stage |
 | `moments.json` | the moments to visit: a year, a place and what was happening |
