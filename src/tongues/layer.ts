@@ -2,7 +2,7 @@
 // language, striped with a second one that a quarter or more spoke), at court or in writing; one language's part of the
 // people; and, over the map, the languages' names or one everyday word as each place said it.
 import { geoArea, geoCentroid, geoContains } from 'd3-geo';
-import type { Geometry, Polygon } from 'geojson';
+import type { Geometry, MultiPolygon, Polygon } from 'geojson';
 import { L } from '../app/i18n';
 import { LC } from '../layers/context';
 import { stripes } from '../layers/stripes';
@@ -10,7 +10,7 @@ import { dateText } from '../then/filters';
 import { bboxOf, fixWinding, type Shape } from '../data/store';
 import type { LayerDef, LayerInstance, Legend, LegendItem, RenderCtx } from '../layers/types';
 import {
-  FIRST, branchColor, branchName, branchOf, byBranch, byLanguage, dialectIn, heardAt, homeAt, langColor, langName, lifeOf, lived, loadTongues, percent, ranked, ready, rolled, saidAt, shapeOf, stepAt, wordList, yearNow, zoneAt, zones, zoneShapes, type View,
+  FIRST, branchColor, branchName, branchOf, byBranch, byLanguage, dialectIn, heardAt, homeAt, langColor, langName, lifeOf, lived, loadTongues, mapName, parts, percent, ranked, ready, rolled, saidAt, shapeOf, stepAt, wordList, yearNow, zoneAt, zones, zoneShapes, type View,
 } from './data';
 
 import { drawShow, showLabels, showLegend, shown, tapShow, tripCells } from './trip-map';
@@ -41,7 +41,7 @@ let cache: { key: string; cells: Map<string, Cell> } = { key: '', cells: new Map
 const ALSO = 25;
 
 export function cellsAt(y: number, view: View, only: string | null, branches: boolean): Map<string, Cell> {
-  const key = `${y}|${view}|${only}|${branches}`;
+  const key = `${y}|${view}|${only}|${branches}|${zones().length}`;
   if (cache.key === key) return cache.cells;
   const cells = new Map<string, Cell>();
   for (const z of zones()) {
@@ -81,21 +81,27 @@ const nameOf = (c: string, inst: LayerInstance, y: number) => (byBranches(inst) 
 type Any = { feature: unknown; bbox: Shape['bbox'] };
 const areas = new Map<string, number>();
 export const areaOf = (id: string) => { let a = areas.get(id); if (a == null) areas.set(id, (a = geoArea(shapeOf(id)!.feature as never))); return a; };
-/** The part of the globe the zones are in: a country's land beyond it (French Guiana, Svalbard) stays as it was. */
-const FRAME = (() => {
-  const [w, s, e, n] = [-32, 18, 45, 72.5], ring: [number, number][] = [];
-  for (let x = w; x <= e; x += 3.5) ring.push([x, n]);
-  for (let y = n; y >= s; y -= 5.45) ring.push([e, y]);
-  for (let x = e; x >= w; x -= 3.5) ring.push([x, s]);
-  ring.push([w, n]);
-  const g = { type: 'Polygon', coordinates: [ring] } as Polygon;
-  fixWinding(g);
-  return g;
-})();
+/** The parts of the globe the zones are in: a country's land beyond them (Svalbard, Réunion) stays as it was. */
+let frames: { n: number; g: MultiPolygon } | null = null;
+function frame(): MultiPolygon {
+  if (frames?.n === parts().length) return frames.g;
+  const coordinates = parts().map(({ box: [w, s, e, n] }) => {
+    const ring: [number, number][] = [], X = Math.ceil((e - w) / 3.5), Y = Math.ceil((n - s) / 5.5);
+    for (let i = 0; i < X; i++) ring.push([w + ((e - w) * i) / X, n]);
+    for (let i = 0; i < Y; i++) ring.push([e, n - ((n - s) * i) / Y]);
+    for (let i = 0; i < X; i++) ring.push([e - ((e - w) * i) / X, s]);
+    for (let i = 0; i <= Y; i++) ring.push([w, s + ((n - s) * i) / Y]);
+    const g = { type: 'Polygon', coordinates: [ring] } as Polygon;
+    fixWinding(g);
+    return g.coordinates;
+  });
+  return (frames = { n: parts().length, g: { type: 'MultiPolygon', coordinates } }).g;
+}
 /** The countries whose every zone is here, with their largest one: painted first, so no sliver shows at the coast. */
 const WHOLE: Record<string, string> = {};
+let counted = 0;
 function wholes(): Record<string, string> {
-  if (!Object.keys(WHOLE).length) for (const z of zones()) {
+  if (counted !== zones().length && (counted = zones().length)) for (const z of zones()) {
     const c = COUNTRY[z.id.slice(0, 2)];
     if (c && (!WHOLE[c] || areaOf(z.id) > areaOf(WHOLE[c]))) WHOLE[c] = z.id;
   }
@@ -104,6 +110,8 @@ function wholes(): Record<string, string> {
 const COUNTRY: Record<string, string> = {
   es: 'ESP', pt: 'PRT', ad: 'AND', fr: 'FRA', be: 'BEL', lu: 'LUX', nl: 'NLD', it: 'ITA', mt: 'MLT', tn: 'TUN', dz: 'DZA', ly: 'LBY', ma: 'MAR', de: 'DEU', at: 'AUT', ch: 'CHE', li: 'LIE', cz: 'CZE',
   dk: 'DNK', se: 'SWE', no: 'NOR', is: 'ISL', fo: 'FRO', fi: 'FIN', ee: 'EST', lv: 'LVA', lt: 'LTU', gb: 'GBR', ie: 'IRL', im: 'IMN', pl: 'POL', sk: 'SVK', hu: 'HUN', ro: 'ROU', md: 'MDA', si: 'SVN', hr: 'HRV', ba: 'BIH', rs: 'SRB', me: 'MNE', xk: 'XKX', mk: 'MKD', al: 'ALB', gr: 'GRC', bg: 'BGR',
+  us: 'USA', bm: 'BMU', ca: 'CAN', gl: 'GRL', pm: 'SPM', mx: 'MEX', gt: 'GTM', bz: 'BLZ', hn: 'HND', sv: 'SLV', ni: 'NIC', cr: 'CRI', pa: 'PAN', cu: 'CUB', do: 'DOM', ht: 'HTI', jm: 'JAM', pr: 'PRI', tt: 'TTO', bs: 'BHS', bb: 'BRB', lc: 'LCA',
+  vc: 'VCT', gd: 'GRD', ag: 'ATG', dm: 'DMA', kn: 'KNA', aw: 'ABW', cw: 'CUW', gy: 'GUY', sr: 'SUR', co: 'COL', ve: 'VEN', ec: 'ECU', pe: 'PER', bo: 'BOL', br: 'BRA', cl: 'CHL', ar: 'ARG', py: 'PRY', uy: 'URY', fk: 'FLK',
 };
 
 function drawFill(rc: RenderCtx, inst: LayerInstance) {
@@ -115,7 +123,7 @@ function drawFill(rc: RenderCtx, inst: LayerInstance) {
   const put = <T,>(m: Map<string, T[]>, k: string, v: T) => { const a = m.get(k); if (a) a.push(v); else m.set(k, [v]); };
   rc.fillCountries(rc.level.byId.keys(), BEYOND);
   ctx.save();
-  ctx.beginPath(); path(FRAME as never); ctx.clip();
+  ctx.beginPath(); path(frame() as never); ctx.clip();
   for (const [c, id] of Object.entries(wholes())) put(under, colorOf(cells.get(id)!, inst), c);
   for (const [c, ids] of under) rc.fillCountries(ids, c);
   ctx.restore();
@@ -160,7 +168,7 @@ function labels(rc: RenderCtx, inst: LayerInstance) {
     else {
       // Close by, the dialect's own name.
       const d = viewOf(inst) === 'home' && !byBranches(inst) && rc.webZoom >= 4.6 ? dialectIn(homeAt(id, y), x.c) : null;
-      text = d ? langName(d) : nameOf(x.c, inst, y);
+      text = d ? mapName(d) : byBranches(inst) ? branchName(x.c) : mapName(x.c, y, viewOf(inst) === 'home');
     }
     const at = middle(id), p = rc.project(at[0], at[1]);
     if (p) spots.push({ id, text, sub, x: p[0], y: p[1], px });
@@ -201,7 +209,7 @@ function legend(inst: LayerInstance): Legend {
   const w = showLegend(when);
   if (w) return w;
   if (!ready()) return { kind: 'html', html: '', title, note: L('Loading…', 'Cargando…') };
-  if (y < FIRST) return { kind: 'html', html: '', title, note: L('This map starts in 500 BC: before then hardly anyone in Europe wrote down what they spoke.', 'Este mapa empieza en 500 a. C.: antes, casi nadie en Europa escribió lo que hablaba.') };
+  if (y < FIRST) return { kind: 'html', html: '', title, note: L('This map starts in 500 BC: before then hardly anyone here wrote down what they spoke.', 'Este mapa empieza en 500 a. C.: antes, casi nadie aquí escribió lo que hablaba.') };
   if (only) {
     const names = [L('Under {0}%', 'Menos del {0} %', STEPS[1]), ...STEPS.slice(1).map((s, i, a) => (i === a.length - 1 ? L('{0}% or more', '{0} % o más', s) : L('{0}–{1}%', '{0}–{1} %', s, a[i + 1])))];
     const items: LegendItem[] = view === 'home' ? names.map((label, i) => ({ color: shareColor(only, STEPS[i]), label })) : [{ color: shareColor(only, 100), label: L('The main one', 'La principal') }, { color: shareColor(only, 40), label: L('One of several', 'Una de varias') }];
@@ -242,8 +250,8 @@ export function tapZone(lon: number, lat: number): boolean {
 export const tonguesLayer: LayerDef = {
   id: LAYER, category: 'people', icon: '🗣️', kind: 'fill', defaultOpacity: 0.94,
   name: { en: 'Languages through time', es: 'Las lenguas en el tiempo' },
-  desc: { en: 'What people spoke in Europe and on North Africa’s coast at any date from 500 BC to today: at home, at court and in writing. Latin turning into Spanish, French, Italian and Romanian, the Germanic languages on the move, and the ones that vanished. Go back in time, or tap a place.', es: 'Lo que la gente hablaba en Europa y en la costa del norte de África en cualquier fecha, desde 500 a. C. hasta hoy: en casa, en la corte y por escrito. El latín que se vuelve español, francés, italiano y rumano, las lenguas germánicas en movimiento y las que desaparecieron. Vuelve atrás en el tiempo o toca un lugar.' },
-  keywords: 'language languages latin romance germanic celtic slavic old english old norse french spanish german italian dialect dialects history of languages linguistics extinct dead languages court gothic gaulish lengua lenguas idioma idiomas latín romances germánicas dialecto dialectos historia de las lenguas lingüística extintas muertas corte',
+  desc: { en: 'What people spoke in Europe, North Africa and the Americas at any date from 500 BC to today: at home, at court and in writing. Latin turning into Spanish, French, Italian and Romanian, the Germanic languages on the move, the first languages of the Americas, and the ones that vanished. Go back in time, or tap a place.', es: 'Lo que la gente hablaba en Europa, el norte de África y América en cualquier fecha, desde 500 a. C. hasta hoy: en casa, en la corte y por escrito. El latín que se vuelve español, francés, italiano y rumano, las lenguas germánicas en movimiento, las primeras lenguas de América y las que desaparecieron. Vuelve atrás en el tiempo o toca un lugar.' },
+  keywords: 'language languages indigenous native american nahuatl quechua maya guarani latin romance germanic celtic slavic old english old norse french spanish german italian dialect dialects history of languages linguistics extinct dead languages court gothic gaulish lengua lenguas indígenas originarias idioma idiomas latín romances germánicas dialecto dialectos historia de las lenguas lingüística extintas muertas corte',
   credit: 'Written for Mundora from the work of historians of the languages; zones from Natural Earth’s provinces (public domain)',
   then: { what: { en: 'The languages of the date', es: 'Las lenguas de la fecha' }, from: FIRST },
   options: [

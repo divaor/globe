@@ -23,7 +23,7 @@ import { family, familyTree, type Tree } from './tree';
 import { setShow } from './trip-map';
 import { borrowed, wordPage, wordsTab, type WordHost, type WordId, type WordPage } from './words';
 import {
-  FIRST, LAST, branches, byLanguage, dialectIn, heardAt, homeAt, isDialect, langColor, langName, hasPage, language, languages, branchName, branchColor, lifeOf, lived, loadNotes, loadPage, loadTongues, loadTrips, textOf, tripOf, notesOf, percent, ranked, ready, rolled, saidAt, saidIn, stepAt, t5, wordList, yearNow, zone, zoneName, zones, type Said, type T2, type View,
+  FIRST, LAST, branches, byLanguage, dialectIn, heardAt, homeAt, isDialect, langColor, langName, hasPage, language, languages, branchName, branchColor, lifeOf, lived, loadNotes, loadPage, loadTongues, loadTrips, textOf, tripOf, notesOf, percent, ranked, ready, rolled, saidAt, saidIn, stepAt, t5, wordList, yearNow, zone, zoneName, zones, type Said, type T2, type View, grown, partAt, partInView, partName, partOfZone, parts,
 } from './data';
 
 const SHEET = 'tongues';
@@ -35,7 +35,7 @@ const YEARS = Array.from({ length: Math.floor((LAST - FIRST) / 20) + 1 }, (_, i)
 const SCALE: Scale = { years: YEARS, ticks: [FIRST, LAST, 1000, 1, 1500, 500], last: LAST };
 /** How far apart two places are, in degrees. */
 const apart = (a: [number, number], b: [number, number]) => (geoDistance(a, b) * 180) / Math.PI;
-interface Moment { y: number; at: [number, number]; zoom?: number; view?: View; icon: string; t: T2; x: T2 }
+interface Moment { y: number; part?: string; at: [number, number]; zoom?: number; view?: View; icon: string; t: T2; x: T2 }
 /** What a place spoke at the date: `update` moves it to a new one. */
 interface PlaceView { id: string; parts: () => HTMLElement[]; update: () => void }
 
@@ -47,6 +47,8 @@ export class Tongues {
   private word: WordId | null = null;
   private wordAt: WordPage | null = null;
   private place: string | null = null;
+  /** The part of the world the date's moments and languages are told for. */
+  private part = 'europe';
   /** Which half of the family tree is shown. */
   private half = 'italic';
   private article: Article | null = null;
@@ -69,6 +71,7 @@ export class Tongues {
 
   constructor(private app: App, private shell: Shell, private then: TimeMachine) {
     app.register([tonguesLayer]);
+    grown.then = () => this.update();
     hooks.open = (l) => void this.open(l);
     hooks.place = (id) => { if (this.isOpen) this.setPlace(id); else this.showCard(id); };
     hooks.step = (i) => this.wordAt?.steps.go(i);
@@ -119,22 +122,23 @@ export class Tongues {
     body.append(h('p', { class: 'muted' }, L('Loading…', 'Cargando…')));
     requestAnimationFrame(() => this.inset(true));
     try {
-      const [, m] = await Promise.all([loadTongues(), this.moments.length ? null : loadJSON<Moment[]>('tongues/moments.json')]);
+      const [, m] = await Promise.all([loadTongues(!!what), this.moments.length ? null : loadJSON<Moment[]>('tongues/moments.json')]);
       if (m) this.moments = m;
       if (!this.app.isActive(LAYER)) await this.app.activate(LAYER);
       if (this.body !== body) return;
       const [id, y] = (what ?? '').split('@');
       if (id.startsWith('word:') || id.startsWith('text:')) { await loadTrips(); if (this.body !== body) return; this.tab = 'words'; if (tripOf(id.slice(5)) || textOf(id.slice(5))) { this.setWord(id as WordId, y ? Number(y) : undefined); return; } }
       if (id.startsWith('tree:')) { this.tab = 'tree'; this.half = id.slice(5) === 'germanic' ? 'germanic' : 'italic'; this.option('pick', ''); if (y) this.date(Number(y)); else if (this.app.when != null && this.app.when < FIRST) this.date(FIRST); this.render(); return; }
-      if (id.startsWith('in:') && zone(id.slice(3))) { this.place = id.slice(3); if (y) this.date(Number(y)); this.render(); this.fly(middle(this.place), 5); return; }
+      if (id.startsWith('in:') && zone(id.slice(3))) { this.place = id.slice(3); this.part = partOfZone(this.place); if (y) this.date(Number(y)); this.render(); this.ui.place?.scrollIntoView({ block: 'start' }); this.fly(middle(this.place), 5); return; }
       if (id && language(rolled(id))) this.setLang(rolled(id), y ? Number(y) : undefined);
       else {
         this.option('pick', '');
+        this.part = partInView();
         // The first time, a date when the map has the most to show; one the reader chose stays.
-        if (this.app.when == null) this.date(1200); else if (this.app.when < FIRST) this.date(FIRST);
+        if (this.app.when == null) this.date(this.part === 'americas' ? 1450 : 1200); else if (this.app.when < FIRST) this.date(FIRST);
         this.render();
         const v = this.app.renderer.view, c = v.center();
-        if (!(c[0] > -20 && c[0] < 40 && c[1] > 28 && c[1] < 68) || v.zoom < 2.6) this.fly([8, 47], 4);
+        if (partAt(c[0], c[1]) !== this.part || v.zoom < 2.6) this.flyPart();
       }
     } catch { if (this.body === body) body.replaceChildren(h('p', null, L('It could not load. Check the connection and try again.', 'No se pudo cargar. Revisa la conexión e inténtalo de nuevo.'))); }
   }
@@ -154,6 +158,9 @@ export class Tongues {
   private view(): View { const i = this.app.instance(LAYER); return i ? viewOf(i) : 'home'; }
   private shownLang() { const i = this.app.instance(LAYER); return i ? pickedOf(i) : null; }
   private fly(at: [number, number], zoom: number) { const v = this.app.renderer.view; v.flyTo({ lon: at[0], lat: at[1], zoom: Math.min(v.maxZoom, zoom) }, 1400); }
+
+  private flyPart() { if (this.part === 'americas') this.fly([-84, 14], 2.3); else this.fly([8, 47], 4); }
+  private moment(): Moment[] { return this.moments.filter((m) => (m.part ?? 'europe') === this.part); }
 
   // ---- The date --------------------------------------------------------------------------------------------------------
 
@@ -262,7 +269,7 @@ export class Tongues {
     today.addEventListener('click', () => { this.stop(); this.date(null); });
     u.range = h('input', { type: 'range', class: 'slider rel-range', min: String(FIRST), max: String(LAST), step: String(STEP), 'data-tng': 'range', 'aria-label': L('Date', 'Fecha') }) as HTMLInputElement;
     u.range.addEventListener('input', () => { this.stop(); this.date(Number(u.range!.value)); });
-    const quick = h('div', { class: 'chip-row' }, ...[-500, 100, 500, 800, 1000, 1200, 1500, 1800].map((y) => { const b = h('button', { type: 'button', class: 'pill sm', 'data-tng-year': String(y) }, dateText(y)); b.addEventListener('click', () => { this.stop(); this.date(y); }); return b; }));
+    const quick = h('div', { class: 'chip-row' }, ...(this.part === 'americas' ? [-500, 500, 1000, 1450, 1600, 1750, 1850, 1920] : [-500, 100, 500, 800, 1000, 1200, 1500, 1800]).map((y) => { const b = h('button', { type: 'button', class: 'pill sm', 'data-tng-year': String(y) }, dateText(y)); b.addEventListener('click', () => { this.stop(); this.date(y); }); return b; }));
     return [h('div', { class: 'rel-when' }, u.date, h('div', { class: 'rel-btns' }, nav(-1, L('Earlier', 'Antes'), ChevronLeft), u.play, nav(1, L('Later', 'Después'), ChevronRight), today)), u.range, quick];
   }
   private views(): HTMLElement {
@@ -287,12 +294,14 @@ export class Tongues {
       chips.querySelectorAll('.pill').forEach((x) => x.classList.toggle('on', x === b));
       this.option('word', b.dataset.tngWord!);
     });
-    const trips = h('div', { class: 'tng-moments', 'data-tng': 'moments' }, ...this.moments.map((m) => {
+    const trips = h('div', { class: 'tng-moments', 'data-tng': 'moments' }, ...this.moment().map((m) => {
       const b = h('button', { type: 'button', class: 'rel-span', 'data-moment': String(m.y) }, h('span', { class: 'rel-span-y' }, dateText(m.y)), h('span', { class: 'rel-span-who' }, `${m.icon} ${tx(m.t)}`));
       b.addEventListener('click', () => this.visit(m));
       return b;
     }));
-    return h('div', null, ...bar, this.views(), u.now, u.place,
+    const where = parts().length < 2 ? null : segmented<string>(this.part, parts().map((p) => ({ value: p.id, label: partName(p.id) })), (v) => { this.part = v; this.stop(); this.place = null; this.flyPart(); this.render(); });
+    where?.setAttribute('data-tng', 'part');
+    return h('div', null, where, ...bar, this.views(), u.now, u.place,
       h('div', { class: 'sec-title' }, L('On the map', 'En el mapa')), h('p', { class: 'muted small' }, L('Show the languages’ names, or one word as each place said it.', 'Muestra los nombres de las lenguas o una palabra como la decía cada lugar.')), chips,
       h('div', { class: 'sec-title' }, L('Languages at this date', 'Lenguas en esta fecha')), u.heard,
       h('div', { class: 'sec-title' }, L('Moments to visit', 'Momentos para visitar')), trips,
@@ -311,8 +320,14 @@ export class Tongues {
     const p = (t: string) => h('p', null, t);
     return h('details', { class: 'rel-notes small' }, h('summary', null, L('How sure is this map?', '¿Qué tan seguro es este mapa?')),
       p(L('Nobody asked people what they spoke at home before about 1850. For earlier dates the shares are estimates made for Mundora from what historians of the languages conclude, out of place names, inscriptions, laws and letters. They give the shape of the story, not exact counts.', 'Nadie preguntaba a la gente qué hablaba en casa antes de 1850, más o menos. Para fechas anteriores, las partes son estimaciones hechas para Mundora a partir de lo que concluyen los historiadores de las lenguas, con nombres de lugares, inscripciones, leyes y cartas. Dan la forma de la historia, no cifras exactas.')),
+      p(L('Languages that very few people speak are not listed: they are counted with the main one. So in today’s big cities, where people speak hundreds of languages, the main one looks somewhat bigger than it is.', 'Las lenguas que habla muy poca gente no aparecen: se cuentan con la principal. Por eso, en las grandes ciudades de hoy, donde se hablan cientos de lenguas, la principal parece algo mayor de lo que es.')),
       p(L('Languages never had sharp borders: one village understood the next, all the way from Lisbon to Naples. The zones are made of today’s provinces, cut where a well-known language line ran.', 'Las lenguas nunca tuvieron fronteras nítidas: un pueblo entendía al siguiente, desde Lisboa hasta Nápoles. Las zonas están hechas de las provincias de hoy, cortadas donde pasaba una línea lingüística conocida.')),
-      p(L('No one went to bed speaking Latin and woke up speaking Spanish. The map changes the name around 750, but people only noticed that their speech and the Latin of the books had become two languages between about 800 and 1200.', 'Nadie se acostó hablando latín y se despertó hablando español. El mapa cambia el nombre hacia 750, pero la gente solo notó que su habla y el latín de los libros ya eran dos lenguas entre 800 y 1200, más o menos.')),
+      ...(this.part === 'americas' ? [
+        p(L('In the Americas, only the Maya and a few of their neighbours wrote down their languages before 1492. For the rest, the map before then follows what linguists work out from today’s languages, what archaeologists find and what each people tells of its own past. Where no one can tell, it says “A language nobody wrote down”.', 'En América, solo los mayas y unos pocos vecinos escribieron sus lenguas antes de 1492. Para las demás, el mapa anterior a esa fecha sigue lo que los lingüistas deducen de las lenguas de hoy, lo que encuentran los arqueólogos y lo que cada pueblo cuenta de su pasado. Donde nadie puede saberlo, dice “Una lengua que nadie escribió”.')),
+        p(L('A colour here often stands for a family of many languages, not for one: there were more than a thousand. The newcomers’ epidemics, wars and forced labour killed most people within a few generations, and nobody counted them. The shares follow those who were left.', 'Aquí un color suele ser una familia de muchas lenguas, no una sola: había más de mil. Las epidemias, las guerras y el trabajo forzado que trajeron los recién llegados mataron a la mayoría de la gente en pocas generaciones, y nadie los contó. Las partes son las de quienes quedaron.')),
+      ] : [
+        p(L('No one went to bed speaking Latin and woke up speaking Spanish. The map changes the name around 750, but people only noticed that their speech and the Latin of the books had become two languages between about 800 and 1200.', 'Nadie se acostó hablando latín y se despertó hablando español. El mapa cambia el nombre hacia 750, pero la gente solo notó que su habla y el latín de los libros ya eran dos lenguas entre 800 y 1200, más o menos.'))
+      ]),
       p(L('Words with a star (*) were never found in a text: linguists worked them out by comparing the languages that came after.', 'Las palabras con asterisco (*) nunca se encontraron en un texto: los lingüistas las dedujeron al comparar las lenguas que vinieron después.')));
   }
 
@@ -333,9 +348,9 @@ export class Tongues {
 
   /** What was going on around the date: the last of the moments before it. */
   private nowText(el: HTMLElement, y: number) {
-    const m = [...this.moments].reverse().find((x) => x.y <= y);
-    if (el.dataset.y === String(m?.y)) return;
-    el.dataset.y = String(m?.y);
+    const m = [...this.moment()].reverse().find((x) => x.y <= y), key = `${this.part}${m?.y}`;
+    if (el.dataset.y === key) return;
+    el.dataset.y = key;
     if (!m) { el.replaceChildren(h('p', null, L('This map starts in 500 BC.', 'Este mapa empieza en 500 a. C.'))); return; }
     const go = h('button', { type: 'button', class: 'pill sm', 'data-tng': 'go' }, L('See it on the map', 'Verlo en el mapa'));
     go.addEventListener('click', () => this.visit(m));
@@ -344,7 +359,7 @@ export class Tongues {
 
   /** The languages of the date, by family, the widest first: each opens its page. */
   private heardList(el: HTMLElement, y: number) {
-    const heard = heardAt(y, this.view()), out: HTMLElement[] = [];
+    const heard = heardAt(y, this.view(), this.part), out: HTMLElement[] = [];
     for (const b of branches()) {
       const l = [...heard].filter(([c]) => language(c)?.branch === b.id).sort((p, q) => q[1].all - p[1].all);
       if (!l.length) continue;
@@ -373,6 +388,8 @@ export class Tongues {
     this.place = id;
     this.app.renderer.requestRender();
     if (!this.ui.place) { this.showCard(id); return; }
+    // A place in the other part of the world brings that part's moments and languages.
+    if (partOfZone(id) !== this.part) { this.part = partOfZone(id); this.render(); }
     this.placeBox(true);
     this.ui.place.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   }

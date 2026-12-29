@@ -11,7 +11,7 @@ export interface TonguesStop { year: number | null; view?: 'home' | 'court' | 'w
 let on = false;
 export async function showTongues(app: App, s: TonguesStop) {
   on = true;
-  await Promise.all([loadTongues(), s.word ? loadTrips() : null]);
+  await Promise.all([loadTongues(true), s.word ? loadTrips() : null]);
   if (!on) return;
   if (!app.isActive(LAYER)) await app.setStack(['political', LAYER]);
   app.setOption(LAYER, 'view', s.view ?? 'home');
