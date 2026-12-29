@@ -33,6 +33,9 @@ export const WORLDS = {
   americas: { box: [-180, -57, -10, 84], sets: ['us-east', 'us-west', 'canada-arctic', 'mexico-central', 'caribbean', 'andes', 'brazil', 'south-cone'] },
   africa: { box: [-26, -41, 66, 43.5], sets: ['nile-horn', 'sahel', 'west-africa', 'gulf-guinea', 'congo-angola', 'east-africa', 'southern-africa', 'levant-arabia', 'anatolia-caucasus'] },
   asia: { box: [43, -12, 180, 82], sets: ['siberia', 'iran-afghan', 'central-asia', 'pakistan-northwest', 'north-india', 'east-india', 'south-india'] },
+  fareast: { box: [73, -12, 154, 55], sets: ['china-north', 'china-south', 'china-west-mongolia', 'japan-korea', 'mainland-sea', 'malay-world', 'east-indonesia-philippines'] },
+  // The Pacific crosses the line where east meets west: from 112 east to 109 west.
+  pacific: { box: [112, -56, -109.5, 30], sets: ['australia', 'new-guinea-melanesia', 'polynesia-micronesia'] },
 };
 /** The countries each set covers, whole (the Atlantic islands included, the far territories not); "USA:Texas" is one province. */
 const US_WEST = ['Alaska', 'Hawaii', 'Washington', 'Oregon', 'California', 'Nevada', 'Idaho', 'Montana', 'Wyoming', 'Utah', 'Colorado', 'Arizona', 'New Mexico', 'Texas', 'Oklahoma', 'Kansas', 'Nebraska', 'South Dakota', 'North Dakota'].map((s) => `USA:${s}`);
@@ -40,6 +43,11 @@ const US_WEST = ['Alaska', 'Hawaii', 'Washington', 'Oregon', 'California', 'Neva
 const RUS_WEST = ['Pskov', 'Saint Petersburg', 'Bryansk', 'Smolensk', 'Novgorod', 'Leningrad', 'Karelia', 'Autonomous Republic of Crimea', 'Sevastopol', 'Murmansk', 'Kaluga', 'Tver', 'Kursk', 'Oryol', 'Belgorod', 'Tula', 'Moscow', 'Lipetsk', 'Yaroslavl', 'Voronezh', 'Ryazan', 'Vladimir', 'Vologda', 'Tambov', 'Ivanovo', 'Arkhangelsk', 'Kostroma', 'Nenets Autonomous Okrug'].map((s) => `RUS:${s}`);
 const RUS_VOLGA = ['Krasnodar Krai', 'Republic of Adygea', 'Rostov', 'Karachay-Cherkess Republic', 'Kabardino-Balkaria', 'Stavropol Krai', 'Republic of North Ossetia-Alania', 'Volgograd', 'Republic of Mordovia', 'Republic of Ingushetia', 'Republic of Kalmykia', 'Penza', 'Nizhny Novgorod', 'Chechen Republic', 'Republic of Dagestan', 'Saratov', 'Ulyanovsk', 'Chuvash Republic', 'Astrakhan', 'Mari El Republic', 'Samara', 'Kirov', 'Republic of Tatarstan', 'Udmurt Republic', 'Orenburg', 'Komi Republic', 'Bashkortostan', 'Perm Krai'].map((s) => `RUS:${s}`);
 const IND = (l) => l.map((s) => `IND:${s}`);
+const CHN = (l) => l.map((s) => `CHN:${s}`);
+const IDN = (l) => l.map((s) => `IDN:${s}`);
+/** Indonesia east of Bali and Borneo, and its half of New Guinea; what is left is the Malay world. */
+const IDN_EAST = IDN(['West Nusa Tenggara', 'East Nusa Tenggara', 'Maluku', 'North Maluku', 'North Sulawesi', 'Gorontalo', 'Central Sulawesi', 'West Sulawesi', 'South Sulawesi', 'Southeast Sulawesi']);
+const IDN_PAPUA = IDN(['South Papua', 'Papua', 'Central Papua', 'West Papua', 'Highland Papua', 'Southwest Papua']);
 export const SETS = {
   iberia: ['ESP', 'PRT', 'AND', 'GIB'],
   'france-low': ['FRA', 'BEL', 'LUX', 'NLD', 'MCO', 'JEY', 'GGY'],
@@ -74,11 +82,21 @@ export const SETS = {
   'north-india': ['NPL', ...IND(['Delhi', 'Uttarakhand', 'Uttar Pradesh', 'Bihar', 'Jharkhand', 'Madhya Pradesh', 'Chhattisgarh'])],
   'east-india': ['BGD', 'BTN', ...IND(['West Bengal', 'Odisha', 'Sikkim', 'Assam', 'Meghalaya', 'Tripura', 'Mizoram', 'Manipur', 'Nagaland', 'Arunachal Pradesh', 'Andaman and Nicobar Islands'])],
   'south-india': ['LKA', 'MDV', 'IOT', ...IND(['Maharashtra', 'Goa', 'Karnataka', 'Kerala', 'Tamil Nadu', 'Puducherry', 'Telangana', 'Andhra Pradesh', 'Lakshadweep'])],
+  'china-north': CHN(['Heilongjiang', 'Jilin', 'Liaoning', 'Hebei', 'Beijing', 'Tianjin', 'Shandong', 'Shanxi', 'Shaanxi', 'Henan', 'Anhui', 'Jiangsu', 'Shanghai', 'Hubei', 'Ningxia']),
+  'china-south': ['TWN', 'HKG', 'MAC', ...CHN(['Zhejiang', 'Fujian', 'Jiangxi', 'Hunan', 'Guangdong', 'Guangxi', 'Hainan', 'Paracel Islands', 'Guizhou', 'Yunnan', 'Sichuan', 'Chongqing'])],
+  'china-west-mongolia': ['MNG', ...CHN(['Xinjiang', 'Tibet', 'Qinghai', 'Gansu', 'Inner Mongolia'])],
+  'japan-korea': ['JPN', 'KOR', 'PRK'],
+  'mainland-sea': ['MMR', 'THA', 'LAO', 'KHM', 'VNM', 'PGA'],
+  'malay-world': ['MYS', 'SGP', 'BRN', 'IDN'],
+  'east-indonesia-philippines': ['PHL', 'TLS', ...IDN_EAST],
+  australia: ['AUS', 'CSI', 'NFK'],
+  'new-guinea-melanesia': ['PNG', 'SLB', 'VUT', 'NCL', 'FJI', ...IDN_PAPUA],
+  'polynesia-micronesia': ['NZL', 'WSM', 'ASM', 'TON', 'TUV', 'NIU', 'COK', 'PYF', 'PCN', 'WLF', 'CLP', 'KIR', 'NRU', 'MHL', 'FSM', 'PLW', 'GUM', 'MNP', 'UMI'],
 };
 /** Sets that take a country's provinces but the ones another set names. */
-const BUT = { 'us-east': US_WEST, siberia: [...RUS_WEST, ...RUS_VOLGA, 'RUS:Kaliningrad'] };
+const BUT = { 'us-east': US_WEST, siberia: [...RUS_WEST, ...RUS_VOLGA, 'RUS:Kaliningrad'], 'malay-world': [...IDN_EAST, ...IDN_PAPUA] };
 const worldOf = (s) => Object.keys(WORLDS).find((w) => WORLDS[w].sets.includes(s));
-const inside = (b, x, y) => x > b[0] && x < b[2] && y > b[1] && y < b[3];
+const inside = (b, x, y) => (b[0] < b[2] ? x > b[0] && x < b[2] : x > b[0] || x < b[2]) && y > b[1] && y < b[3];
 
 // ---- Languages -----------------------------------------------------------------------------------------------------
 const G5 = ['en', 'es', 'pt', 'fr', 'de'];
@@ -152,13 +170,15 @@ function stepsOf(w, text) {
 const topo = read(path.join(ROOT, 'public/data/base/admin1.json'));
 const where = new Map(); // "ESP:Burgos" → the parts of the world whose box it is in
 const DC = 'USA:District of Columbia';
+/** Islands the maps leave without a name: the Phoenix and Line Islands, east of the line. */
+const NAMELESS = { KIR: 'Phoenix and Line Islands' };
 const adm = new Map(); // "ESP:Burgos" → geometries (some provinces come in several)
 for (const g of topo.objects.admin1.geometries) {
-  const p = g.properties;
-  const w = p.n ? Object.keys(WORLDS).filter((x) => inside(WORLDS[x].box, p.lx, p.ly)) : [];
+  const p = g.properties, n = p.n ?? NAMELESS[p.a];
+  const w = n ? Object.keys(WORLDS).filter((x) => inside(WORLDS[x].box, p.lx, p.ly)) : [];
   if (!w.length) continue;
   // Washington is both a state and the capital's district.
-  const k = p.a === 'USA' && p.n === 'Washington' && p.lx > -90 ? DC : `${p.a}:${p.n}`; if (!adm.has(k)) { adm.set(k, []); where.set(k, w); } adm.get(k).push(g);
+  const k = p.a === 'USA' && p.n === 'Washington' && p.lx > -90 ? DC : `${p.a}:${n}`; if (!adm.has(k)) { adm.set(k, []); where.set(k, w); } adm.get(k).push(g);
 }
 const names = fs.existsSync(path.join(HERE, 'zones')) ? fs.readdirSync(path.join(HERE, 'zones')).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)).sort() : [];
 const sets = ONE ? ONE.split(',') : names;
@@ -317,7 +337,7 @@ function fine() {
   if (!fs.existsSync(NE)) { console.log(`no ${path.relative(ROOT, NE)} (node scripts/data/build-base.mjs --download): the app's coarser provinces are used`); return new Map(); }
   const out = new Map(), str = (v) => (typeof v === 'string' ? v.trim() : ''), iso = { SAH: 'ESH', KOS: 'XKX', ALD: 'ALA', PSX: 'PSE', SDS: 'SSD' };
   for (const f of read(NE).features) {
-    const p = fixProvince(f.properties), c = iso[p.adm0_a3] ?? p.adm0_a3, k = p.iso_3166_2 === 'US-DC' ? DC : str(p.name_en) === 'Federally Administered Tribal Areas' ? 'PAK:Khyber Pakhtunkhwa' : [`${c}:${str(p.name_en)}`, `${c}:${str(p.name)}`].find((x) => adm.has(x)) ?? `${c}:${str(p.name_en) || str(p.name)}`;
+    const p = fixProvince(f.properties), c = iso[p.adm0_a3] ?? p.adm0_a3, k = p.iso_3166_2 === 'US-DC' ? DC : str(p.name_en) === 'Federally Administered Tribal Areas' ? 'PAK:Khyber Pakhtunkhwa' : [`${c}:${str(p.name_en)}`, `${c}:${str(p.name)}`].find((x) => adm.has(x)) ?? `${c}:${str(p.name_en) || str(p.name) || NAMELESS[c]}`;
     if (!Object.values(WORLDS).some((w) => inside(w.box, p.longitude, p.latitude))) continue;
     if (REDRAWN.has(k)) continue;
     if (!out.has(k)) out.set(k, []); out.get(k).push(...(f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates));

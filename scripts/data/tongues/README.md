@@ -31,6 +31,8 @@ All of them use the same dates, -500 to 2020.
 | The Americas | us-east, us-west, canada-arctic, mexico-central, caribbean, andes, brazil, south-cone | v0.111.0 |
 | Africa and the Middle East | nile-horn, sahel, west-africa, gulf-guinea, congo-angola, east-africa, southern-africa, levant-arabia, anatolia-caucasus | v0.112.0 |
 | Asia | siberia, iran-afghan, central-asia, pakistan-northwest, north-india, east-india, south-india | v0.113.0 |
+| East and Southeast Asia | china-north, china-south, china-west-mongolia, japan-korea, mainland-sea, malay-world, east-indonesia-philippines | v0.114.0 |
+| Australia and the Pacific | australia, new-guinea-melanesia, polynesia-micronesia (Hawaii is in us-west, Rapa Nui in south-cone) | v0.114.0 |
 
 ### The Americas: what is different
 
@@ -117,6 +119,48 @@ All of them use the same dates, -500 to 2020.
   the Taliban. The dead of every side count the same.
 - **Today**: the last census that asked for the mother tongue: India 2011 (its next one is being counted in 2027), Pakistan 2023, Nepal 2021, Bangladesh and Iran none (estimates; say which), Sri Lanka by community, Russia 2020-21 (language at home; many didn't answer), Ukraine 2001 (and later surveys),
   Belarus 2019, Kazakhstan 2021, Uzbekistan, Turkmenistan and Afghanistan estimates.
+
+### East and Southeast Asia: what is different
+
+- **Uneven light.** China writes from 1200 BC, Korea and Vietnam are described by Chinese writers from about 100 BC, Japan from about 57, the Khmer, Mon, Cham, Pyu and Malay carve stones from about 350 to 700; Borneo, the Philippines,
+  Sulawesi and the hills of Southeast Asia are mostly dark until 1500 or later. Before its first witness a place's language is worked out from its daughter languages, loanwords, river names and digs. Where most scholars
+  agree, tell it; where they don't, mix it with `unknown`. A note says how we know.
+- **Chinese is a family.** About as far apart as the Romance languages, with one way of writing: say so neutrally ("many Chinese call them dialects, most linguists languages"). At home `chinese` (Old, then Middle Chinese) until each branch may appear
+  (`min` 300; `wu`, `yue`, `gan`, `xiang` 800; `mandarin`, `hakka` 1000; the dialect `jin` in Shanxi), then the branch. Overseas or where several mix, `chinese`, `min` (`hokkien`, `teochew`), `yue`, `hakka`.
+- **It spread slowly.** In 500 BC Chinese was spoken along the Yellow River and the Wei; the south of the Yangzi was the land of the Yue and other peoples (`tai-early`, `zhuang`, `kam`, `hlai`, `hmong`, `mien`, `vietnamese`, `unknown`),
+  the kingdoms of Chu, Wu and Yue wrote Chinese and mostly spoke something else. Armies (from 221 BC), then above all migrants (after 311, 755 and 1127) made the south Chinese; many hills kept their languages until 1700 or today.
+- **Written** in China, Korea, Japan and Vietnam: `chinese` until 200, then `literary-chinese` until about 1920 (1895 in Korea, 1945 at Japan's court of law, 1919 in Vietnam). Everyday writing: Japanese in kana (about 800 to 900), hangul (1443, the state's from 1894),
+  chu nom for Vietnamese (from about 1200) and quoc ngu (1651, everywhere from about 1920), novels and plays in `mandarin` (from about 1250), schoolbooks from 1920. Tangut, Khitan and Jurchen scripts, Mongol in Uyghur letters (1204), Tibetan (about 650), Manchu (1599), Yi, Dongba, Zhuang characters.
+- **Written in the south**: Sanskrit and Pali with scripts from India, then Pyu, Mon, Khmer, Cham, Old Malay (683), Old Javanese (804), Burmese (1112), Thai (1292), Lao, Shan; baybayin; Arabic letters (Jawi, from about 1300); Dutch, Portuguese, Spanish, French, English; the Latin alphabets of missions and states.
+- **Court**: those who ruled the place among themselves. Dynasties from the steppe spoke their own language and wrote Chinese: Northern Wei (`xianbei`), Liao (`mongolian`, its stage is Khitan), Jin (`jurchen`), Western Xia (`tangut`), Yuan (`mongolian`), Qing (`jurchen`, its stage is Manchu).
+  Then the colony's government, then the state's. A people without kings has its elders: their language. `-` where nobody knows.
+- **The Austronesian languages** came from Taiwan by sea from about 2000 BC on; by 500 BC they were spoken in all the islands. Where older peoples lived on (the Aslian forests, the Agta, Timor, Halmahera), say so: never "empty land".
+- **The Tai languages** spread from Guangxi and northern Vietnam to the Menam and the Salween between about 700 and 1300, and most villages changed language only after the new kingdoms did (1250 to 1700). The Burmese came down the Irrawaddy about 800 to 1000; the Vietnamese went south from the Red River from 1069 to 1760.
+- **Conquest, colonies and war, plainly.** Who did it, who suffered, and how many by whose count: the Mongol conquest; the Taiping war; Taiwan's and Korea's rule by Japan and its language laws; Nanjing 1937; the women forced into the brothels of Japan's army; Hiroshima and Nagasaki; the famine of 1959 to 1961 in China;
+  the Cultural Revolution; Tiananmen 1989; Jeju 1948; the Korean and Vietnamese wars; the bombs on Laos; the Khmer Rouge 1975 to 1979; Indonesia 1965 to 1966; East Timor 1975 to 1999; the Rohingya 2017; Myanmar's war since 2021. "Ruled", never "civilised" or "opened up".
+- **Names.** "People", "nation", "speakers", not "tribe"; the people's own name (Indigenous peoples of Taiwan, Ainu, Orang Asli, Lumad). In Spanish "pueblo", never "tribu" or "etnia". Pinyin for China, except names everybody knows (Hong Kong, Canton for the old port, Pekin in Spanish); surnames first, as they are said there.
+- **Disputed places and events.** Say who lived there, what they spoke and what each side calls it; nothing on who is right. Taiwan (its own government since 1949; China claims it, few states recognise it); Tibet and Xinjiang (camps and schools: say who reports what, and China's answer); Hong Kong 2019 to 2020; the islands and reefs of the
+  South China Sea; Senkaku or Diaoyu; Dokdo or Takeshima; the kingdom of Goguryeo, which Korea and China both count as theirs; southern Thailand; Papua; Myanmar or Burma.
+- **Today**: the last census or survey that asked for the language spoken at home: Philippines 2020, Indonesia 2020, Singapore 2020, Hong Kong and Macau 2021, Taiwan 2020, Cambodia 2019, Malaysia, Vietnam 2019, Laos 2015 and Thailand by people or by estimate; China's survey of about 2000 and later studies (its census doesn't ask), Myanmar, Japan and the Koreas estimates.
+  Say in the report which you used. Speaking Mandarin (Indonesian, Filipino) at school isn't speaking it at home: give both in a note.
+
+### Australia and the Pacific: what is different
+
+- **Australia**: over 250 languages when the British came in 1788, spoken for tens of thousands of years, but changing places nobody can date: tell them from -500 as they were in 1788, and say so in the first note. `unknown` where no list of words was taken down in time.
+  Everybody spoke several. A code stands for a group of neighbours: name the people whose land the zone is in its notes (Gadigal, Wurundjeri, Whadjuk…).
+- **What happened there, plainly.** Smallpox in 1789, land taken without treaty, killings on the frontier (name place, date and by whose count: the University of Newcastle's map of massacres), Tasmania's war, missions, reserves, wages kept back, children taken away until about 1970 (the Stolen Generations), languages forbidden in schools and dormitories.
+  And those who kept them: elders, linguists they taught, land rights 1976, Mabo 1992, the languages spoken again today (Kaurna, Gumbaynggirr, palawa kani, Noongar). The dead may not always be named: no photographs and no names of recently dead Aboriginal people unless they are public figures whose families allow it.
+  "Aboriginal people", "Torres Strait Islanders", "First Nations", a people's own name; "Aboriginal" as an adjective, not "Aborigines" (nor "aborígenes": "pueblos aborígenes" or their name). Nothing secret or sacred, and no story that isn't told in public by its own people.
+- **New Guinea and Melanesia**: a thousand languages, over 800 of them in Papua New Guinea alone, in valleys that outsiders first saw in 1933 or later. The highlands grew taro 7,000 years ago: gardeners, not "stone age tribes". Papuan languages first everywhere; Oceanic ones on the coasts since about 1300 BC.
+  Before the first witness, tell the group from -500 and say that we work backwards.
+- **The Pacific**: people reached Fiji, Tonga and Samoa about 900 to 800 BC (`polynesian-early`), the Marshalls, Kiribati, Chuuk and Pohnpei about 1, the Marianas and Palau before 1000 BC, Tahiti and the Cooks about 900 to 1100, the Marquesas about 1000, Aotearoa about 1250, the Chathams about 1450.
+  Until then a zone is `x` (nobody lived there): "x" up to the date, then the language.
+- **Written**: nothing before the 1800s but rongorongo and a few wordlists; then mission bibles and newspapers in the peoples' own languages, long before English took over. Woleai's script (about 1910).
+- **Court**: chiefs, the Tu'i Tonga, the kings of Tahiti, Fiji's vunivalu; then the colony, then the state.
+- **Colonies, ships and bombs.** Blackbirding (people carried off to Queensland, Fiji, Peru and New Caledonia), measles in Fiji 1875 and influenza in Samoa 1918, wars of 1845 to 1872 over Maori land, the phosphate of Nauru and Banaba, the war of 1941 to 1945, the atomic tests at Bikini, Enewetak, Maralinga, Christmas Island and Moruroa: who did it and who paid for it.
+  `tok-pisin`, `bislama`, `kriol-australia`, `fiji-hindi` are languages, not broken anything.
+- **Disputed**: Papua (Indonesia's since 1963 and the vote of 1969; many Papuans contest it), New Caledonia's votes of 2018 to 2021 and what came after, Bougainville's vote of 2019. Neutral words, both sides.
+- **Today**: the last census that asked for the language at home (Australia 2021, Aotearoa New Zealand 2023, Fiji by people, New Caledonia, French Polynesia 2017 or later, Kiribati, Palau, Guam and the Marianas 2020, Papua New Guinea by estimate).
 
 ## The zones
 
