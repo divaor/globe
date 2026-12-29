@@ -36,6 +36,7 @@ export function attachLearn(addons: Addons, x: LearnHost): AddonPlayer {
   x.learn.beforeStart = () => { learnBefore?.(); void player.close(); };
   const gameBefore = x.play.host.beforeStart;
   x.play.host.beforeStart = async () => { await gameBefore?.(); await player.close(); };
+  shell.asking.push(() => player.asking);
   shell.onBack(() => { if (!player.busy) return false; void player.close(); return true; }, () => player.busy);
 
   addons.open.quiz = (live, id) => void player.startQuiz(live, id);

@@ -414,6 +414,8 @@ A backup made as Atlas Globe still opens.
     of 118 places in 1500"). Hand-written profiles of the cultures of the past (life expectancy, income in Maddison
     Project dollars, food, government, languages) and, from 1800, Gapminder's numbers by today's countries under each
     polity and Regimes of the World's governments.
+  - **The panel of a place (v0.113.0):** a short answer ends its label's line; a long one goes under it, across the
+    panel; what goes with it (the same at home today) on a smaller line of its own.
   - **Play with time (v0.67.0):**
     - **The world when you were born** (The world then, 🌍): give your year (1900 to today, kept on this device only,
       with Forget my year) and the date goes there: "The world in 1985, the year you were born", with "Since you were
@@ -1417,7 +1419,9 @@ A backup made as Atlas Globe still opens.
   how deep?, down to the core, name the sea feature, which ocean zone?),
   each ending with every answer and its picture; two games of time:
   Put them in order (four things from the stories, oldest first, then shown in order with their dates and pins on the
-  map) and Time detective (a map of old borders with no names: which of four years is it from?); a daily challenge
+  map) and Time detective (a map of old borders with no names: which of four years is it from?); while a quiz
+  is on, a mouse over the map outlines the country without naming it, and the quizzes that ask you to find a country or
+  a state hide the seas' names too (v0.113.0); a daily challenge
   of eight questions, the same for everyone each day, with a streak and a result to share (every quiz puts the
   filters away while it is on, so their names give nothing away, and brings them back after); your progress, with right
   answers, day streaks and badges for six subjects, the daily challenge and the tours (kept in this browser);

@@ -5403,6 +5403,27 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   const dg = await d.page.evaluate(() => window.atlas.onmap.info);
   check(tip && dg.items[1].given === target.i, `on a computer: no name under the pointer during the game; ${target.name} dragged onto its place`);
   await d.page.evaluate(() => window.atlas.onmap.stop());
+  // Nor during a quiz (v0.113.0): the country under the pointer is outlined, not named; named again once it's closed.
+  const over = async () => {
+    await d.page.waitForFunction(() => !window.atlas.app.renderer.moving, null, { timeout: 10000 }).catch(() => {});
+    const at = await d.page.evaluate(() => { const v = window.atlas.app.renderer.view, r = window.atlas.app.renderer.canvasRect(), p = v.project(-102, 23.5); return [r.left + p[0], r.top + p[1]]; });
+    await d.page.mouse.move(at[0] - 12, at[1]); await d.page.waitForTimeout(200); await d.page.mouse.move(at[0], at[1]); await d.page.waitForTimeout(400);
+    return d.page.evaluate(() => { const t = document.querySelector('.tooltip'); return { tip: t && !t.hidden ? t.textContent : '', hover: window.atlas.app.renderer.hover }; });
+  };
+  const seen = {};
+  for (const k of ['find', 'daily', 'capital', 'region']) {
+    await d.page.evaluate((x) => window.atlas.learn['startQuiz'](x, x === 'region' ? 'MEX' : 'world'), k);
+    await d.page.waitForFunction(() => !!window.atlas.learn.quiz, null, { timeout: 20000 }).catch(() => {});
+    await d.page.waitForTimeout(1200);
+    await d.page.evaluate(() => window.atlas.app.renderer.view.flyTo({ lon: -102, lat: 23.5, zoom: 3 }, 1)); await d.page.waitForTimeout(500);
+    seen[k] = { ...await over(), seas: await d.page.evaluate(() => window.atlas.app.renderer.settings.labels.seas) };
+    await d.page.evaluate(() => window.atlas.learn['stopQuiz']()); await d.page.waitForTimeout(800);
+  }
+  const free = await over();
+  check(Object.values(seen).every((x) => x.tip === '' && x.hover === 'MEX') && /Mexico/.test(free.tip), `on a computer: no name under the pointer during a quiz either (${Object.entries(seen).map(([k, x]) => `${k}: "${x.tip}", ${x.hover} outlined`).join('; ')}); after it: "${free.tip}"`);
+  // Nor the seas' names where a country is to be found (the Gulf of Oman); they stay where the answer is picked, and after.
+  const seasAfter = await d.page.evaluate(() => window.atlas.app.renderer.settings.labels.seas);
+  check(!seen.find.seas && !seen.region.seas && seen.capital.seas && seasAfter, `the seas' names: find ${seen.find.seas}, states ${seen.region.seas}, capital ${seen.capital.seas}, after the quizzes ${seasAfter}`);
   await d.ctx.close();
 
   // In Spanish.
@@ -8148,12 +8169,20 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const menu = await F(() => { const f = document.querySelector('[data-fold="quiz:pack:smoke-pack"]'); return { quiz: !!f?.open && !!f.querySelector('.fold-head .custom-tag') && !!f.querySelector('[data-addon-quiz="smoke-pack:basics"]'), daily: !!f?.querySelector('[data-addon-daily="smoke-pack:day"]') }; });
   await page.click('[data-addon-quiz="smoke-pack:basics"]');
   const tapAt = async (lon, lat) => { const p = await F(([lo, la]) => window.atlas.app.renderer.view.project(lo, la), [lon, lat]); if (p) await page.mouse.click(p[0], p[1]); };
+  let under = null;
   const round = [];
   for (let i = 0; i < 4; i++) {
     await wait(i === 2 ? 2600 : 1600);
     const q = await F(() => document.querySelector('.addon-card .quiz-q')?.textContent ?? '');
     if (/Goldberg/.test(q)) await page.click('.addon-card [data-addon-opt="Bach"]');
-    else if (/Vienna/.test(q)) { await F(() => window.atlas.app.renderer.view.flyTo({ lon: 16.37, lat: 48.21, zoom: 4 }, 1)); await wait(500); await tapAt(16.5, 48.1); }
+    else if (/Vienna/.test(q)) {
+      await F(() => window.atlas.app.renderer.view.flyTo({ lon: 16.37, lat: 48.21, zoom: 4 }, 1)); await wait(500);
+      // No name under the mouse and no seas' names while it asks for a place (v0.113.0).
+      const at = await F(() => { const v = window.atlas.app.renderer.view, r = window.atlas.app.renderer.canvasRect(), p = v.project(15, 47.5); return [r.left + p[0], r.top + p[1]]; });
+      await page.mouse.move(at[0] - 10, at[1]); await wait(200); await page.mouse.move(at[0], at[1]); await wait(400);
+      under = await F(() => { const e = document.querySelector('.tooltip'), r = window.atlas.app.renderer; return { tip: e && !e.hidden ? e.textContent : '', hover: r.hover, seas: r.settings.labels.seas }; });
+      await tapAt(16.5, 48.1);
+    }
     else if (/Apollo/.test(q)) { const w = await F(() => window.atlas.space.surface.id); round.push(w); await F(() => window.atlas.app.renderer.view.flyTo({ lon: 23.47, lat: 0.67, zoom: 2 }, 1)); await wait(600); await tapAt(23.5, 0.8); }
     else if (/born first/.test(q)) for (const name of ['Bach', 'Mozart', 'Chopin']) await F((n) => [...document.querySelectorAll('.addon-card [data-addon-order]')].find((b) => b.textContent.includes(n))?.click(), name);
     round.push(await F(() => document.querySelector('.addon-card [data-addon-fb]')?.dataset.addonFb ?? 'none'));
@@ -8161,6 +8190,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   }
   await wait(800);
   const result = await F(() => ({ score: document.querySelector('.addon-card .result-score')?.textContent ?? '', p: JSON.parse(localStorage.getItem('atlas-addons:progress') || '{}')['smoke-pack'] }));
+  check(under?.tip === '' && under.hover === 'AUT' && !under.seas, `a pack's quiz that asks for a place: "${under?.tip}" under the mouse (${under?.hover} outlined), the seas' names ${under?.seas ? 'shown' : 'hidden'}`);
   check(menu.quiz && menu.daily && round.filter((x) => x === 'ok').length === 4 && round.includes('moon') && result.score.startsWith('4') && result.p?.quizzes?.basics?.best === 4 && result.p.worlds.includes('moon') && result.p.badges.first,
     `Learn → Quiz: Custom quizzes and the daily; a choice, a tap on the Earth, a tap on the Moon (shown with no names) and an order, all right (${round.join(', ')}), the result 4/4 kept, the Moon visited and an achievement earned`);
   await page.click('.addon-card [data-addon-done]');
@@ -8335,13 +8365,13 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(qlist.head && qlist.after === 'music-pack:ear' && qlist.ids[0] === 'music-pack:plain' && /Baroque/.test(q1.q) && q1.rows.length === 3 && q1.rows.every((r, k) => r.label === 'ABC'[k] && r.player)
     && q1a.fb === 'ok' && q1a.labels.every((l) => /^[ABC] · (Bach|Chopin|Ravel)$/.test(l)),
     `a pack's quizzes under their group ("Listening": ${qlist.ids.join(', ')}); a listening question: ${q1.rows.map((r) => r.label).join(' ')} each with a player, answered right, then ${q1a.labels.join(', ')}`);
-  // The quiz's music: its button turns it off, and on again (the tours' switch).
+  // The quiz's music: its button turns it off, and on again (the background music's own switch, v0.100.0).
   await page.click('.addon-card [data-addon-music]');
   await wait(300);
-  const off = await F(() => ({ key: localStorage.getItem('atlas-addons:music'), btn: document.querySelector('.addon-card [data-addon-music]')?.dataset.addonMusic }));
+  const off = await F(() => ({ key: localStorage.getItem('atlas-addons:bg-music'), btn: document.querySelector('.addon-card [data-addon-music]')?.dataset.addonMusic }));
   await page.click('.addon-card [data-addon-music]');
   await wait(300);
-  const on = await F(() => ({ key: localStorage.getItem('atlas-addons:music'), btn: document.querySelector('.addon-card [data-addon-music]')?.dataset.addonMusic }));
+  const on = await F(() => ({ key: localStorage.getItem('atlas-addons:bg-music'), btn: document.querySelector('.addon-card [data-addon-music]')?.dataset.addonMusic }));
   check(q1.music === 'on' && off.key === '0' && off.btn === 'off' && on.key === '1' && on.btn === 'on', `the quiz's music: a ♫ button (${q1.music}), turned off (${off.key}) and on again (${on.key})`);
   await F(() => document.querySelector('.addon-card .icon-btn[aria-label="Close"]')?.click());
   await wait(1200);
@@ -9522,6 +9552,14 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await wait(500);
   const aztec = await cardText();
   check(/Would you want to live here\?/.test(aztec) && /out of 100/.test(aztec) && /Life expectancy/.test(aztec) && /today:/.test(aztec), `a place in 1500: ${aztec.slice(0, 320)}`);
+  // Its rows read easily (v0.113.0): what goes with a value on lines of its own; a long answer under its label, right
+  // across the card, not in a narrow column beside it; the ✕ in the corner.
+  const read = await F(() => {
+    const c = document.querySelector('.country-card'), box = (e) => e.getBoundingClientRect(), cb = box(c), x = box(c.querySelector('.card-close'));
+    const rows = [...c.querySelectorAll('.row')].map((r) => { const l = box(r.children[1]), v = box(r.children[2]); return { long: r.children[2].textContent.length > 40, under: v.top >= l.bottom - 2, left: Math.abs(v.left - l.left) < 2, more: r.querySelectorAll('.row-more').length }; });
+    return { more: rows.reduce((n, r) => n + r.more, 0), long: rows.filter((r) => r.long).length, bad: rows.filter((r) => r.long && !(r.under && r.left)).length, over: c.scrollWidth - c.clientWidth, x: Math.round(cb.right - x.right), y: Math.round(x.top - cb.top) };
+  });
+  check(read.more >= 3 && read.long >= 2 && !read.bad && read.over <= 0 && read.x < 14 && Math.abs(read.y) < 14, `its rows: ${read.more} side facts on lines of their own, ${read.long} long answers under their labels (${read.bad} not), nothing past the card's edge (${read.over}), the ✕ in the corner (${read.x}, ${read.y})`);
   await F(() => window.atlas.shell.card.hide());
   await F(() => window.atlas.app.setOption('life-past', 'show', 'life'));
   await wait(600);
@@ -9534,6 +9572,24 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(/Life expectancy at birth, 1500/.test(lf2?.title ?? '') && /Where life is best today/.test(lf3?.title ?? ''), `its views: "${lf2?.title}"; today: "${lf3?.title}"`);
   check(!errors.length, `no console errors (${errors.slice(0, 3).join(' | ')})`);
   await ctx.close();
+
+  // The same in Spanish, on a computer with the light theme's scroll bars (the user's report, v0.113.0): the card of an old
+  // country with Population on, whose label is longer than the card, in the dark theme.
+  const es = await open({ viewport: { width: 1280, height: 800 }, colorScheme: 'light' }, '#p=globe&l=political,fact-population&c=-99,18,4&lang=es');
+  const G = (f, a) => es.page.evaluate(f, a);
+  await G(() => window.atlas.then.set(1530));
+  await es.page.waitForFunction(() => window.atlas.then.info?.loaded && window.atlas.app.layers.some((l) => l.def.id === 'fact-population' && l.ready), null, { timeout: 20000 }).catch(() => {});
+  await es.page.waitForTimeout(1500);
+  await G(() => { document.documentElement.dataset.theme = 'dark'; window.atlas.then.placeCard(-99.4, 18.1, true); });
+  await es.page.waitForTimeout(500);
+  const spain = await G(() => {
+    const c = document.querySelector('.country-card'), b = document.querySelector('.timebar:not([hidden])')?.getBoundingClientRect(), r = c.getBoundingClientRect();
+    const pop = [...c.querySelectorAll('.row')].find((x) => /Población de entonces/.test(x.textContent))?.children[2];
+    return { over: c.scrollWidth - c.clientWidth, pop: pop?.textContent ?? '', w: Math.round(pop?.getBoundingClientRect().width ?? 0), lines: pop?.getClientRects().length, part: /Vice Royalty/.test(c.textContent), clear: !b || r.bottom <= b.top || r.left >= b.right, bars: getComputedStyle(document.documentElement).colorScheme };
+  });
+  check(/millones/.test(spain.pop) && spain.w > 90 && spain.lines === 1 && spain.over <= 0 && !spain.part && spain.clear && spain.bars === 'dark', `in Spanish on a computer: "${spain.pop}" on one line (${spain.w} px), nothing past the edge (${spain.over}), not part of itself, above the time bar, the scroll bars ${spain.bars}`);
+  check(!es.errors.length, `no page errors in Spanish${es.errors.length ? ': ' + es.errors.join(' | ') : ''}`);
+  await es.ctx.close();
 }
 
 // 80. A point and its other side, coordinates, true size (v0.70.0). The search reads coordinates written in many
@@ -11629,7 +11685,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await F(() => { const l = window.atlas.app.instance('life-past'); l.def.legend(l).actions[0].onClick(); });
   await wait(900);
   const best = await card(), best2 = await at(800, /Life in 800/);
-  check(/^\S+ Castil+e .*Life in 1500 .*places in 1500/.test(l1) && /^\S+ Roman Empire .*Life in 100 .*places in 100 /.test(l2) && /^\S+ Spain Life in 1850 .*places in 1850/.test(l3) && /^Spain Europe/.test(l4) && l5 === l2 && /Life in 100 .*number 1 of \d+ places in 100 /.test(best) && /Life in 800 .*number \d+ of \d+ places in 800 /.test(best2),
+  check(/^\S+ Castil+e .*Life in 1500 .*places in 1500/.test(l1) && /^\S+ Roman Empire .*Life in 100 .*places in 100 /.test(l2) && /^\S+ Spain Life in 1850 .*places in 1850/.test(l3) && /^Spain Europe/.test(l4) && l5 === l2 && /Life in 100 .*Number 1 of \d+ places in 100 /.test(best) && /Life in 800 .*Number \d+ of \d+ places in 800 /.test(best2),
     `Life in the past follows the date: "${l1.slice(0, 110)}"; "${l2.slice(0, 100)}"; "${l3.slice(0, 80)}"; today "${l4.slice(0, 20)}"; from the list "${best.slice(0, 90)}", then "${best2.slice(0, 90)}"`);
   await F(() => { window.atlas.shell.card.hide(); window.atlas.app.deactivate('life-past'); });
 
