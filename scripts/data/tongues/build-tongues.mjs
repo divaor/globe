@@ -31,6 +31,7 @@ const FIRST = -500, LAST = 2020;
 export const WORLDS = {
   europe: { box: [-32, 18, 45, 72.5], sets: ['iberia', 'france-low', 'italy-africa', 'germany-alps', 'north', 'britain-ireland', 'east-balkans'] },
   americas: { box: [-180, -57, -10, 84], sets: ['us-east', 'us-west', 'canada-arctic', 'mexico-central', 'caribbean', 'andes', 'brazil', 'south-cone'] },
+  africa: { box: [-26, -41, 66, 43.5], sets: ['nile-horn', 'sahel', 'west-africa', 'gulf-guinea', 'congo-angola', 'east-africa', 'southern-africa', 'levant-arabia', 'anatolia-caucasus'] },
 };
 /** The countries each set covers, whole (the Atlantic islands included, the far territories not); "USA:Texas" is one province. */
 const US_WEST = ['Alaska', 'Hawaii', 'Washington', 'Oregon', 'California', 'Nevada', 'Idaho', 'Montana', 'Wyoming', 'Utah', 'Colorado', 'Arizona', 'New Mexico', 'Texas', 'Oklahoma', 'Kansas', 'Nebraska', 'South Dakota', 'North Dakota'].map((s) => `USA:${s}`);
@@ -50,6 +51,15 @@ export const SETS = {
   andes: ['COL', 'VEN', 'ECU', 'PER', 'BOL'],
   brazil: ['BRA'],
   'south-cone': ['CHL', 'ARG', 'PRY', 'URY', 'FLK'],
+  'nile-horn': ['EGY', 'SDN', 'SSD', 'ETH', 'ERI', 'DJI', 'SOM'],
+  sahel: ['ESH', 'MRT', 'MLI', 'BFA', 'NER', 'TCD'],
+  'west-africa': ['SEN', 'GMB', 'GNB', 'GIN', 'SLE', 'LBR', 'CIV', 'CPV'],
+  'gulf-guinea': ['GHA', 'TGO', 'BEN', 'NGA', 'CMR', 'GNQ', 'STP'],
+  'congo-angola': ['CAF', 'GAB', 'COG', 'COD', 'AGO'],
+  'east-africa': ['KEN', 'UGA', 'TZA', 'RWA', 'BDI', 'MDG', 'COM', 'SYC', 'MUS', 'FRA'],
+  'southern-africa': ['ZAF', 'LSO', 'SWZ', 'NAM', 'BWA', 'ZWE', 'ZMB', 'MWI', 'MOZ', 'SHN'],
+  'levant-arabia': ['SYR', 'LBN', 'ISR', 'PSE', 'JOR', 'IRQ', 'KWT', 'BHR', 'QAT', 'ARE', 'OMN', 'YEM', 'SAU'],
+  'anatolia-caucasus': ['TUR', 'CYP', 'ESB', 'WSB', 'GEO', 'ARM', 'AZE'],
 };
 /** Sets that take a country's provinces but the ones another set names. */
 const BUT = { 'us-east': US_WEST };
