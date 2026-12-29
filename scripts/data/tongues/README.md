@@ -6,7 +6,7 @@ Germanic languages and everything they replaced, met or lived beside.
 
 | Part | What it holds |
 |---|---|
-| `langs.json` | the languages: branch, colour, dates, the names of their stages (Old English, Middle English…), and dialects |
+| `langs.json` | the languages: branch, colour, dates, the names of their stages (Old English, Middle English…), and dialects. `short`: a shorter name for the map, only where cutting the full one at its brackets or after its first two languages (as `mapName` in src/tongues/data.ts does) reads badly. `also`: other names people type for it (Aztec, Iroquois), for the search alone |
 | `zones/<set>.json` | the zones of the map and the history of each: home, court, written, who |
 | `words/*.json` | twelve everyday words and a line of real text in each language and stage |
 | `moments.json` | the moments to visit: a year, a place and what was happening |
@@ -19,6 +19,42 @@ after any change to a zone's provinces or to a cut (`--keep 30%` says how much d
 provinces, `.cache/ne/ne_10m_admin_1_states_provinces.geojson` (`node scripts/data/build-base.mjs --download` fetches it); a province
 it doesn't have keeps the app's coarser shape. What is published: `index.json` (languages, zones, timelines), `zones.json` (shapes),
 `who-<set>.json` (the notes, read when a place is tapped), `words.json`, `moments.json`, `names.json` (for the search) and `pages/`.
+
+## The parts of the world
+
+`WORLDS` in build-tongues.mjs: each part of the world has a box and its sets of zones, and the app loads one part after another.
+All of them use the same dates, -500 to 2020.
+
+| Part | Sets | Since |
+|---|---|---|
+| Europe and North Africa's coast | iberia, france-low, italy-africa, germany-alps, north, britain-ireland, east-balkans | v0.108.0 |
+| The Americas | us-east, us-west, canada-arctic, mexico-central, caribbean, andes, brazil, south-cone | v0.111.0 |
+
+### The Americas: what is different
+
+- **Before writing, hardly anything is certain.** What a place spoke before its first written witness (often 1500 to 1800) is worked
+  out from its daughter languages, place names and digs. Where most scholars agree on it, tell it (the Maya of the Classic cities,
+  the Arawakan speakers who settled the islands, the Thule Inuit). Where they don't, or where nothing tells us, `unknown` is the
+  honest answer: `-500 unknown*; 1300 …`. A mix such as `mixtec70 unknown30` says "probably". A note says how we know.
+- **`x`** where nobody lived yet: the Bahamas until about 700, Jamaica until about 600, Bermuda until 1612, the Falkland Islands until 1764, and
+  the parts of Greenland and the high Arctic that stood empty at a date.
+- **The numbers of 1492 to 1650 are deaths, not language change.** Smallpox, measles, war, slavery and hunger killed most of the people
+  of many regions within a few generations. The shares are of those alive at the date, so a colony of a few thousand settlers can be the
+  majority where a people had been all but wiped out. Say so in a note, plainly.
+- **Languages carried in chains.** Enslaved Africans were most of the people of the sugar islands and of parts of Brazil and the South. They count
+  as people of the zone: `yoruba`, `gbe`, `akan`, `kongo`, `african-other` for those born in Africa, and the creoles their children made.
+- **Court**: those who ruled the place among themselves: a Maya or Inca court, the council of a confederacy or a town, then the colony's
+  government, then the state's. `-` where nobody knows. A quipu or a wampum belt isn't writing in this sense: tell of it in a note.
+- **Written**: Maya glyphs (from about 250 BC), Zapotec and Isthmian signs, then Nahuatl, Maya, Quechua, Guarani, Tupi, Massachusett… in the Latin
+  alphabet, the Cherokee syllabary (1821), Cree and Inuktitut syllabics (from 1840), Mi'kmaq signs.
+- **Names.** The people's own name first where it is known in English and Spanish (Haudenosaunee, or Iroquois; Diné, or Navajo; Mapuche; Inuit, never
+  "Eskimo"). "Indigenous peoples", "First Nations" in Canada, "Native Americans" in the United States; Spanish "pueblos indígenas",
+  "pueblos originarios" in the south, never "indios" but in a quotation. Never "discovery", "tribes without a history" or "vanished": these peoples are here.
+  Falkland Islands / Islas Malvinas: both names, and nothing on who is right.
+- **Schools** that punished children for their language (Canada, the United States, Greenland's "little Danes", Mexico, Chile, Brazil…) belong in the
+  notes, and so do those who kept, wrote down or brought back a language.
+- `lx`, `ly` of admin1.json tell where a province is. States and provinces are big there: cut them where a language's land ended (the Navajo Nation, Acadiana,
+  Nunavik, the upper Rio Negro).
 
 ## The zones
 
@@ -112,7 +148,7 @@ heart, milk, fish, house, three, good). One entry per stage of the language in l
   "began": T,            550 (660): how it began: who spoke it first, when people noticed it was another language, what was new in it
   "court": T,            450 (540): what kings, courts, laws and churches spoke and wrote, and when (or whether) this became theirs
   "changes": [ { "a": "noctem", "b": "noche", "x": T } ],   2 to 6: an old form, its form here, and the rule in plain words, 160 (190); "an" and "bn" (T, 30) say what a form means or where it is from, never in brackets inside "a" or "b"
-  "steps": [ { "y": 1085, "at": [-4.02, 39.86], "zoom"?: 5, "view"?: "court", "icon": "🏰", "t": T, "x": T } ],
+  "steps": [ { "y": 1085, "at": [-4.02, 39.86], "zoom"?: 5, "view"?: "court", "icon": "🏰", "t": T, "x": T } ],  4 to 20
   "works": [ { "y": 1200, "t": T, "by"?: T, "x": T, "line"?: { "text": "…", "means": T } } ],
   "dialects": [ { "n": T, "x": T } ],   0 to 8: name 50, what is special about it 170 (200)
   "today": T,            330 (400): who speaks it now, how many (with the year and who counted), what its standing is
