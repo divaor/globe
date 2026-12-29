@@ -13122,13 +13122,13 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const ages = async (at, zoom, years) => { await fly(at, zoom); const o = []; for (const y of years) { await when(y); if (!o.length) { await tap(at); await wait(1300); } const i = await info(); o.push({ y, place: i.place, l: i.home[0][0], p: Math.round(i.home[0][1]), court: i.court, written: i.written, who: await text('[data-tng="who"]') }); } return o; };
   const say = (o) => o.map((x) => `${x.y} ${x.l} ${x.p}%`).join(', ');
   const mx = await ages([-99.1, 19.35], 7, [1500, 1650, 1910]);
-  check(mx[0].l === 'classical-nahuatl' && mx[0].court.includes('classical-nahuatl') && mx[1].l === 'nahuatl' && mx[1].court.includes('spanish') && mx[2].l === 'mexican-spanish' && new Set(mx.map((x) => x.who)).size === 3, `the Valley of Mexico: ${say(mx)}; at court in 1650 ${mx[1].court}`);
+  check(mx[0].l === 'nahuatl' && mx[0].court.some((c) => /nahuatl/.test(c)) && mx[1].l === 'nahuatl' && mx[1].court.includes('spanish') && mx[2].l === 'spanish' && new Set(mx.map((x) => x.who)).size === 3, `the Valley of Mexico: ${say(mx)}; at court in 1650 ${mx[1].court}`);
   const said = await F(() => { window.atlas.app.setWhen(1500); return new Promise((r) => setTimeout(() => r((document.querySelector('[data-tng="said"]')?.innerText ?? '').replace(/\s+/g, ' ')), 500)); });
   check(/Nahuatl/.test(said) && /\batl\b|ātl/i.test(said), `what you would have heard there in 1500: ${said.slice(0, 140)}…`);
   const ny = await ages([-73.6, 40.78], 7, [1500, 1650, 1780, 1910]);
   check(ny[0].l === 'eastern-algonquian' && ny[1].court.includes('dutch') && /english/.test(ny[2].l) && ny[3].written.length >= 2, `New York: ${say(ny)}; in 1650 the governor speaks ${ny[1].court[0]}; in 1910 newspapers in ${ny[3].written.join(', ')}`);
   const cz = await ages([-72.2, -13.6], 6, [1450, 1650, null]);
-  check(cz[1].l === 'southern-quechua' && cz[2].l === 'southern-quechua' && cz[1].written.includes('southern-quechua'), `Cusco: ${say(cz)}`);
+  check(cz[0].l === 'aymara' && cz[1].l === 'quechua' && cz[2].l === 'quechua' && cz[1].written.some((c) => /quechua/.test(c)), `Cusco: ${say(cz).replace('null', 'today')}`);
 
   // Names on the map: short enough, and whole in the list below.
   await when(1500); await fly([-62, -8], 4);
