@@ -874,6 +874,11 @@ A backup made as Atlas Globe still opens.
     speakers' children made, and the languages of later newcomers. Where nobody can tell what was spoken, the map says so.
     121 of these languages have everyday words, from today's community dictionaries, from the first word lists of 1560 to 1900
     and, for the Maya cities, from the glyphs; the note names the source and the people whose words they are.
+  - **Africa and the Middle East (v0.112.0):** a third part, from Istanbul to the Cape, with its own quick dates and 39 moments:
+    Egyptian, Aramaic and Greek giving way to Arabic over centuries, the spread of the Bantu languages, the courts of Mali, Benin,
+    Kongo and Aksum, Africa's own scripts, the languages of the colonies and the hundreds spoken today. Three languages a day are
+    normal in much of Africa, and the panel says that the map shows only the one of home. Two more family trees (Semitic and its
+    relatives, Bantu) and pages to follow the big languages, such as Arabic, Hebrew, Turkish, Swahili and Zulu.
     The pages of the five European languages go on over the ocean.
 - **Follow a language (Languages through time → a language, or Family tree, v0.109.0):** a page for each Romance and Germanic
   language, 52 in all, from Latin and Old Germanic to today's.
