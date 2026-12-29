@@ -6197,6 +6197,9 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
     await F(() => window.atlas.shell.openSettings());
     await page.waitForTimeout(700);
     const set = await F(() => ({ formats: document.querySelector('[data-settings="formats"]')?.textContent ?? '', langs: document.querySelector('.settings')?.innerText ?? '' }));
+    // The buttons written once as the page is built (v0.115.0): in the phone's language from the start, not in English.
+    const once = await F(() => [document.querySelector('.search-btn')?.getAttribute('aria-label'), ...[...document.querySelectorAll('.zoombar button')].map((b) => b.getAttribute('aria-label') ?? b.title), document.querySelector('nav.dock')?.getAttribute('aria-label')]);
+    check(once.length >= 5 && once[0] === 'Buscar lugares' && !once.some((x) => !x || ['Search places', 'Zoom in', 'Zoom out', 'Reset view', 'Main'].includes(x)), `pt phone: the search box, the zoom buttons and the bar's name are in Portuguese at once: ${once.join(', ')}`);
     check(s.lang === 'pt-BR' && s.bar === BAR.pt && s.n === NAME.pt && s.sea === 'Mar do Norte', `a Portuguese phone: <html lang="${s.lang}">, the bar "${s.bar}", "${s.n}", "${s.sea}"`);
     check(/10\.935,5/.test(set.formats) && ['Português (Brasil)', 'Français', 'Deutsch', 'Español (España)'].every((x) => set.langs.includes(x)), `Portuguese numbers "${set.formats.slice(0, 60)}"; Settings offers the five languages`);
     check(!errors.length, `pt phone: no page errors${errors.length ? ': ' + errors.join(' | ') : ''}`);
@@ -9588,6 +9591,15 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     return { over: c.scrollWidth - c.clientWidth, pop: pop?.textContent ?? '', w: Math.round(pop?.getBoundingClientRect().width ?? 0), lines: pop?.getClientRects().length, part: /Vice Royalty/.test(c.textContent), clear: !b || r.bottom <= b.top || r.left >= b.right, bars: getComputedStyle(document.documentElement).colorScheme };
   });
   check(/millones/.test(spain.pop) && spain.w > 90 && spain.lines === 1 && spain.over <= 0 && !spain.part && spain.clear && spain.bars === 'dark', `in Spanish on a computer: "${spain.pop}" on one line (${spain.w} px), nothing past the edge (${spain.over}), not part of itself, above the time bar, the scroll bars ${spain.bars}`);
+  // The old maps' names in the reader's language (v0.115.0): on the card, on the map and under the mouse.
+  const drawn = (pg) => pg.evaluate(() => window.atlas.app.renderer.labels.drawn.map((l) => l.text));
+  const mx = await G(() => document.querySelector('.country-card')?.innerText.replace(/\s+/g, ' ') ?? '');
+  await G(() => { window.atlas.shell.card.hide(); window.atlas.app.setStack(['political']); window.atlas.app.renderer.view.flyTo({ lon: 14, lat: 47, zoom: 4 }, 1); });
+  await es.page.waitForTimeout(1500);
+  const euro = await drawn(es.page), at = await G(() => { const r = window.atlas.app.renderer, c = r.canvasRect(), q = r.view.project(11, 49.5); return [c.left + q[0], c.top + q[1]]; });
+  await es.page.mouse.move(at[0] - 12, at[1]); await es.page.waitForTimeout(200); await es.page.mouse.move(at[0], at[1]); await es.page.waitForTimeout(500);
+  const tip = await G(() => { const e = document.querySelector('.tooltip'); return e && !e.hidden ? e.textContent : ''; });
+  check(/Virreinato de Nueva España/.test(mx) && !/Viceroyalty/.test(mx) && euro.some((x) => /sacro imperio/i.test(x)) && euro.some((x) => /imperio otomano/i.test(x)) && !euro.some((x) => /empire|kingdom|duchy/i.test(x)) && /^Sacro Imperio Romano/.test(tip), `1530 in Spanish: ${mx.slice(0, 60)}… | on the map ${euro.slice(0, 10).join(', ')} | under the mouse ${tip.slice(0, 60)}`);
   check(!es.errors.length, `no page errors in Spanish${es.errors.length ? ': ' + es.errors.join(' | ') : ''}`);
   await es.ctx.close();
 }
@@ -13263,7 +13275,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await wait(1800);
   const parts = () => F(() => ({ on: document.querySelector('[data-tng="part"] [aria-pressed="true"]')?.textContent.trim(), all: [...document.querySelectorAll('[data-tng="part"] button')].map((x) => x.textContent.trim()), quick: [...document.querySelectorAll('[data-tng-year]')].map((x) => x.textContent.trim()), n: document.querySelectorAll('[data-moment]').length }));
   const af = await parts(), y0 = await F(() => window.atlas.app.when);
-  check(af.on === 'Africa and the Middle East' && ['Europe', 'The Americas', 'Asia'].every((x) => af.all.includes(x)) && y0 === 1300 && af.quick.includes('600') && af.quick.includes('1950') && af.n >= 30, `over Africa it opens with that part, in ${y0}: ${af.on}, ${af.quick.join(', ')}; ${af.n} moments`);
+  check(af.on === 'Africa and the Middle East' && ['Europe', 'The Americas', 'North, Central and South Asia'].every((x) => af.all.includes(x)) && y0 === 1300 && af.quick.includes('600') && af.quick.includes('1950') && af.n >= 30, `over Africa it opens with that part, in ${y0}: ${af.on}, ${af.quick.join(', ')}; ${af.n} moments`);
 
   // Five places through the centuries.
   const ages = async (at, zoom, years) => { await fly(at, zoom); const o = []; for (const y of years) { await when(y); if (!o.length) { await tap(at); await wait(1300); } const i = await info(); o.push({ y, place: i.place, l: i.home[0][0], p: Math.round(i.home[0][1]), court: i.court, written: i.written, who: await text('[data-tng="who"]') }); } return o; };

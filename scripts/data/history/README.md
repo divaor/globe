@@ -9,6 +9,7 @@ format, the processing decisions and the known limitations are documented in
 | --- | --- |
 | `build-history.mjs` | Full pipeline: snapshot TopoJSONs, `index.json`, `entities.json`, `changes.json`. |
 | `check-history.mjs` | Validates the published folder. Exits 1 on errors; files over 250 KB only produce warnings. |
+| `build-names.mjs` | `names.txt` (the maps' names in five languages, by hand) to `names.json`; `--check`, `--list`. Run it after the maps change: it fails for a new name that needs a line. |
 | `preview-history.mjs` | QA PNGs (equirectangular, optional orthographic view or bounding box) via d3-geo and sharp. |
 
 They only use packages already in `package.json`: mapshaper, d3-geo, d3-geo-projection, d3-color,

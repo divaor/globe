@@ -28,6 +28,8 @@ async function boot() {
   const resize = () => app.renderer.resize(root.clientWidth, root.clientHeight);
   new ResizeObserver(resize).observe(root);
   resize();
+  // The language first: the shell's buttons are written as it is built.
+  await app.prepare();
   const shell = new Shell(app);
   await app.start();
   // Spain's Spanish: the page's texts and the map's labels with Spain's words, when chosen.

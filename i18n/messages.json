@@ -6039,7 +6039,7 @@
    "en": "Ancient",
    "es": "Antigüedad",
    "where": [
-    "src/modes/history.ts:36",
+    "src/modes/history.ts:40",
     "src/then/when.ts:192"
    ]
   },
@@ -6523,14 +6523,14 @@
    "en": "Appeared",
    "es": "Aparecen",
    "where": [
-    "src/modes/history.ts:424"
+    "src/modes/history.ts:430"
    ]
   },
   {
    "en": "Approx. area",
    "es": "Superficie aprox.",
    "where": [
-    "src/modes/history.ts:382"
+    "src/modes/history.ts:388"
    ]
   },
   {
@@ -9493,7 +9493,7 @@
    "en": "Border precision",
    "es": "Precisión de la frontera",
    "where": [
-    "src/modes/history.ts:383"
+    "src/modes/history.ts:389"
    ]
   },
   {
@@ -9518,8 +9518,8 @@
    "es": "Fronteras en el tiempo",
    "where": [
     "src/app/i18n.ts:177",
-    "src/modes/history.ts:61",
-    "src/modes/history.ts:197"
+    "src/modes/history.ts:65",
+    "src/modes/history.ts:203"
    ]
   },
   {
@@ -14992,7 +14992,7 @@
    "en": "Disappeared",
    "es": "Desaparecen",
    "where": [
-    "src/modes/history.ts:425"
+    "src/modes/history.ts:431"
    ]
   },
   {
@@ -15726,7 +15726,7 @@
    "en": "Each colour is one polity; colours stay the same over time.",
    "es": "Cada color es una entidad política; los colores se mantienen en el tiempo.",
    "where": [
-    "src/modes/history.ts:69"
+    "src/modes/history.ts:73"
    ]
   },
   {
@@ -15975,7 +15975,7 @@
    "en": "Early modern",
    "es": "Edad Moderna",
    "where": [
-    "src/modes/history.ts:38",
+    "src/modes/history.ts:42",
     "src/then/when.ts:194"
    ]
   },
@@ -19415,7 +19415,7 @@
    "en": "Formerly",
    "es": "Antes",
    "where": [
-    "src/modes/history.ts:377"
+    "src/modes/history.ts:383"
    ]
   },
   {
@@ -21558,7 +21558,7 @@
    "en": "Grew",
    "es": "Crecen",
    "where": [
-    "src/modes/history.ts:426"
+    "src/modes/history.ts:432"
    ]
   },
   {
@@ -22689,14 +22689,14 @@
    "en": "Historical borders",
    "es": "Fronteras históricas",
    "where": [
-    "src/modes/history.ts:68"
+    "src/modes/history.ts:72"
    ]
   },
   {
    "en": "Historical political borders.",
    "es": "Fronteras políticas históricas.",
    "where": [
-    "src/modes/history.ts:62"
+    "src/modes/history.ts:66"
    ]
   },
   {
@@ -25889,7 +25889,7 @@
    "en": "Interactive world map. Drag to rotate, pinch or scroll to zoom, tap a country for details.",
    "es": "Mapa del mundo interactivo. Arrastra para girarlo, pellizca o desplázate para acercarte y toca un país para ver sus datos.",
    "where": [
-    "src/app/app.ts:321"
+    "src/app/app.ts:333"
    ]
   },
   {
@@ -30812,6 +30812,7 @@
    "en": "Map style",
    "es": "Estilo del mapa",
    "where": [
+    "src/ui/mapstyle.ts:19",
     "src/ui/mapstyle.ts:61",
     "src/ui/mapstyle.ts:78"
    ]
@@ -31836,7 +31837,7 @@
    "es": "Edad Media",
    "where": [
     "src/app/i18n.ts:190",
-    "src/modes/history.ts:37",
+    "src/modes/history.ts:41",
     "src/then/when.ts:193"
    ]
   },
@@ -32055,7 +32056,7 @@
    "en": "Modern",
    "es": "Edad Contemporánea",
    "where": [
-    "src/modes/history.ts:39",
+    "src/modes/history.ts:43",
     "src/then/when.ts:195"
    ]
   },
@@ -34300,7 +34301,7 @@
    "en": "No big changes.",
    "es": "Sin cambios grandes.",
    "where": [
-    "src/modes/history.ts:437"
+    "src/modes/history.ts:445"
    ]
   },
   {
@@ -36190,7 +36191,7 @@
    "en": "Older borders are approximate.",
    "es": "Las fronteras antiguas son aproximadas.",
    "where": [
-    "src/modes/history.ts:70"
+    "src/modes/history.ts:74"
    ]
   },
   {
@@ -36722,7 +36723,7 @@
    "en": "On the maps",
    "es": "En los mapas",
    "where": [
-    "src/modes/history.ts:381"
+    "src/modes/history.ts:387"
    ]
   },
   {
@@ -38540,7 +38541,7 @@
    "es": "Parte de",
    "where": [
     "src/app/i18n.ts:96",
-    "src/modes/history.ts:380"
+    "src/modes/history.ts:386"
    ]
   },
   {
@@ -40408,7 +40409,7 @@
    "es": "Prehistoria",
    "where": [
     "src/app/i18n.ts:188",
-    "src/modes/history.ts:35",
+    "src/modes/history.ts:39",
     "src/then/when.ts:191"
    ]
   },
@@ -41661,7 +41662,7 @@
    "en": "Renamed",
    "es": "Cambian de nombre",
    "where": [
-    "src/modes/history.ts:435"
+    "src/modes/history.ts:443"
    ]
   },
   {
@@ -44872,7 +44873,7 @@
    "en": "Shrank",
    "es": "Se reducen",
    "where": [
-    "src/modes/history.ts:427"
+    "src/modes/history.ts:433"
    ]
   },
   {
@@ -56783,7 +56784,7 @@
    "en": "This is the first map.",
    "es": "Este es el primer mapa.",
    "where": [
-    "src/modes/history.ts:405"
+    "src/modes/history.ts:411"
    ]
   },
   {
@@ -59199,7 +59200,7 @@
    "en": "Under",
    "es": "Bajo",
    "where": [
-    "src/modes/history.ts:378"
+    "src/modes/history.ts:384"
    ]
   },
   {
@@ -66449,7 +66450,7 @@
    "en": "approximate",
    "es": "aproximada",
    "where": [
-    "src/modes/history.ts:383"
+    "src/modes/history.ts:389"
    ]
   },
   {
@@ -68113,7 +68114,7 @@
    "en": "moderate",
    "es": "moderada",
    "where": [
-    "src/modes/history.ts:383"
+    "src/modes/history.ts:389"
    ]
   },
   {
@@ -68587,7 +68588,7 @@
    "en": "recognised",
    "es": "reconocida",
    "where": [
-    "src/modes/history.ts:383"
+    "src/modes/history.ts:389"
    ]
   },
   {
@@ -70784,7 +70785,7 @@
    "en": "{0} maps",
    "es": "{0} mapas",
    "where": [
-    "src/modes/history.ts:198"
+    "src/modes/history.ts:204"
    ]
   },
   {

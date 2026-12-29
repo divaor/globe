@@ -8,7 +8,7 @@ import type { Topology, GeometryCollection } from 'topojson-specification';
 import type { Feature, MultiLineString, Polygon } from 'geojson';
 import { loadJSON, shapesFrom, chunkLines, type Shape, type Line } from '../data/store';
 import { oklch } from '../engine/colors';
-import { t, lang, fmtNumber, L, dataLang, tx, nm, wikiSearch } from '../app/i18n';
+import { t, lang, fmtNumber, L, dataLang, tx, wikiSearch } from '../app/i18n';
 import { h, clear } from '../ui/dom';
 import { TimeBar } from '../ui/timebar';
 import type { App } from '../app/app';
@@ -25,7 +25,11 @@ interface Change { from: number; to: number; appeared: string[]; disappeared: st
 
 /** The name to show for a polity: today's name on the present-day map, else the historical one. */
 const plain = (s: string) => s.toLowerCase().replace(/[^\p{L}]/gu, '');
-const nameOf = (p: HP) => (lang() === 'es' ? p.ds : undefined) ?? nm(p.d ?? p.n ?? '');
+/** The maps' names in the app's languages (v0.115.0): {the map's name: [en, es, pt, fr, de]}, '' or missing where a language
+ *  says the same as the English. Their own list, not the shared one of `nm`: "Beaver" here is a people, "China" a dynasty's. */
+let mapNames: Record<string, string[]> = {};
+const ownName = (n: string) => { const r = mapNames[n]; return r ? r[['en', 'es', 'pt', 'fr', 'de'].indexOf(lang())] || r[0] || n : n; };
+const nameOf = (p: HP) => ownName(p.d ?? p.n ?? '');
 interface Entity { c: number; first: number; last: number; n: number }
 
 const COLORS = Array.from({ length: 24 }, (_, i) => oklch([0.74, 0.64, 0.82][i % 3], [0.12, 0.14, 0.1][i % 3], (i * 137.508 + 20) % 360));
@@ -78,11 +82,13 @@ export class HistoryMode {
 
   private async ensureIndex() {
     if (this.snaps.length) return;
-    const [idx, ent, ch] = await Promise.all([
+    const [idx, ent, ch, names] = await Promise.all([
       loadJSON<{ snapshots: Snap[] }>('history/index.json'),
       loadJSON<Record<string, Entity>>('history/entities.json'),
       loadJSON<Change[]>('history/changes.json'),
+      loadJSON<Record<string, string[]>>('history/names.json').catch(() => ({})),
     ]);
+    mapNames = names;
     this.snaps = idx.snapshots;
     this.entities = ent;
     this.changes = ch;
@@ -374,10 +380,10 @@ export class HistoryMode {
     const yl = (y: number) => (y < 0 ? (L('{0} BC', '{0} a. C.', fmtNumber(-y))) : String(y));
     const rows = [
       ...extra,
-      ...(p.rn ? [{ label: L('Formerly', 'Antes'), value: nm(p.rn, p.rns), icon: '✏️' }] : []),
-      ...(p.s ? [{ label: L('Under', 'Bajo'), value: p.s, icon: '👑' }] : []),
+      ...(p.rn && ownName(p.rn) !== nameOf(p) ? [{ label: L('Formerly', 'Antes'), value: ownName(p.rn), icon: '✏️' }] : []),
+      ...(p.s ? [{ label: L('Under', 'Bajo'), value: ownName(p.s), icon: '👑' }] : []),
       // Not "part of" itself: the maps write New Spain both Viceroyalty and Vice Royalty.
-      ...(p.p && plain(p.p) !== plain(p.n ?? '') ? [{ label: L('Part of', 'Parte de'), value: p.p, icon: '🧩' }] : []),
+      ...(p.p && plain(ownName(p.p)) !== plain(ownName(p.n ?? '')) ? [{ label: L('Part of', 'Parte de'), value: ownName(p.p), icon: '🧩' }] : []),
       ...(e ? [{ label: L('On the maps', 'En los mapas'), value: `${yl(e.first)} – ${yl(e.last)}`, icon: '📅' }] : []),
       { label: L('Approx. area', 'Superficie aprox.'), value: `${fmtNumber(Math.round(hit.area * 6371 * 6371 / 1000) * 1000)} km²`, icon: '📐' },
       { label: L('Border precision', 'Precisión de la frontera'), value: [L('approximate', 'aproximada'), L('moderate', 'moderada'), L('recognised', 'reconocida')][Math.max(0, Math.min(2, (p.pr || 1) - 1))], icon: '📏' },
@@ -407,7 +413,7 @@ export class HistoryMode {
       // Names as shown on the map they belong to (today's names on the present-day map).
       const shown = (name: string, i: number) => {
         const sh = this.loaded.get(i)?.shapes.find((x) => x.feature.properties.n === name);
-        return sh ? nameOf(sh.feature.properties) : name;
+        return sh ? nameOf(sh.feature.properties) : ownName(name);
       };
       const section = (label: string, icon: string, items: (string | [string, number])[], at = di) => {
         if (!items.length) return;
@@ -425,10 +431,12 @@ export class HistoryMode {
       section(L('Disappeared', 'Desaparecen'), '⚫', ch.disappeared, Math.max(0, di - 1));
       section(L('Grew', 'Crecen'), '📈', ch.grew);
       section(L('Shrank', 'Se reducen'), '📉', ch.shrank);
-      if (ch.renamed?.length) {
+      // A new name that this language does not tell from the old one (Turkey, Türkiye) is no news here.
+      const renamed = (ch.renamed ?? []).filter(([from, to]) => ownName(from) !== ownName(to));
+      if (renamed.length) {
         const list = h('div', { class: 'chip-row' });
-        for (const [from, to, fromEs, toEs] of ch.renamed) {
-          const b = h('button', { type: 'button', class: 'chip' }, `${nm(from, fromEs)} → ${nm(to, toEs)}`);
+        for (const [from, to] of renamed) {
+          const b = h('button', { type: 'button', class: 'chip' }, `${ownName(from)} → ${ownName(to)}`);
           b.addEventListener('click', () => this.locate(from));
           list.append(b);
         }
