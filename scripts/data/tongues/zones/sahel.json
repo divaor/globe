@@ -1,0 +1,3512 @@
+{
+"cuts": {
+"chemama": [[-16.7, 16.0], [-16.6, 16.55], [-16.1, 16.72], [-15.7, 16.78], [-15.3, 16.85], [-14.9, 16.95], [-14.5, 16.98], [-14.1, 16.9], [-13.7, 16.72], [-13.35, 16.6], [-12.9, 16.75], [-12.9, 15.9], [-13.6, 15.9], [-14.6, 16.3], [-15.5, 16.2], [-16.4, 15.7]],
+"bambuk": [[-12.6, 13.95], [-11.9, 13.95], [-11.4, 13.8], [-10.9, 13.55], [-10.4, 13.45], [-9.8, 13.5], [-9.8, 11.5], [-12.6, 11.5]],
+"kangaba": [[-9.6, 12.9], [-8.9, 12.75], [-8.5, 12.6], [-8.15, 12.45], [-7.95, 12.2], [-7.85, 11.9], [-7.85, 11.3], [-9.6, 11.3]],
+"azawagh": [[3.5, 15.35], [4.6, 15.25], [5.4, 15.3], [6.0, 15.2], [6.9, 15.1], [6.9, 19], [3.5, 19]],
+"kawar": [[11.3, 16.5], [11.0, 18], [10.8, 19.5], [10.6, 21.5], [10.5, 23.8], [16.5, 23.8], [16.5, 16.5]],
+"mounio": [[9.75, 12.5], [9.8, 13.4], [9.65, 14.2], [9.7, 15], [10.2, 16], [10.8, 17.3], [12.5, 17.9], [12.5, 12.5]],
+"west-bank": [[0.7, 15.1], [0.92, 14.73], [1.2, 14.45], [1.45, 14.2], [1.53, 13.9], [1.8, 13.65], [2.05, 13.5], [2.2, 13.4], [2.35, 13.1], [2.7, 12.7], [2.9, 12.4], [2.9, 11.5], [-0.3, 11.5], [-0.3, 15.1]],
+"arewa": [[3.7, 12.5], [3.62, 13.2], [3.55, 13.7], [3.0, 13.95], [2.85, 14.4], [2.9, 15.0], [3.0, 15.7], [4.6, 16], [5, 12.5]],
+"kobe": [[19.9, 15.3], [20.8, 15.25], [21.3, 14.95], [21.8, 14.85], [22.3, 14.8], [23.3, 14.75], [23.3, 16.3], [19.9, 16.3]]
+},
+"zones": [
+{
+ "id": "eh-western-sahara",
+ "name": {
+  "en": "Western Sahara",
+  "es": "Sahara Occidental"
+ },
+ "adm": [
+  "ESH:Western Sahara"
+ ],
+ "home": "-500 unknown35 berber*; 300 unknown10 berber*; 700 berber*; 1250 hassaniya3 berber*; 1400 hassaniya14 berber*; 1550 hassaniya36 berber*; 1675 hassaniya62 berber*; 1800 hassaniya86 berber*; 1900 hassaniya96 berber*; 1934 hassaniya95 spanish2 berber*; 1974 spanish21 berber1 hassaniya*; 1977 arabic18 berber4 spanish1 hassaniya*; 1991 arabic38 berber8 hassaniya*; 2020 arabic55 berber13 hassaniya*",
+ "court": "-500 -; 700 berber; 1050 berber arabic; 1500 hassaniya berber; 1700 hassaniya; 1884 hassaniya spanish; 1934 spanish hassaniya; 1976 arabic french spanish; 2020 arabic french spanish",
+ "written": "-500 -; 1050 arabic; 1884 arabic spanish; 1934 spanish arabic; 1976 arabic french spanish; 2020 arabic french spanish",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Rock carvings near Smara show elephants, giraffes and cattle from greener times. By now it was desert, and Berber-speaking herders were moving from well to well.",
+    "es": "Cerca de Smara hay grabados de elefantes, jirafas y vacas, de tiempos más verdes. Para entonces ya era desierto, y pastores de lengua bereber iban de pozo en pozo."
+   }
+  },
+  {
+   "y": 1050,
+   "t": {
+    "en": "Veiled camel herders of the Sanhaja joined the Almoravids, who went on to rule Morocco and half of Spain. They prayed in Arabic and spoke Berber.",
+    "es": "Los sanhaya, camelleros de rostro velado, se unieron a los almorávides, que llegaron a gobernar Marruecos y media España. Rezaban en árabe y hablaban bereber."
+   }
+  },
+  {
+   "y": 1400,
+   "t": {
+    "en": "Arab herders, the Banu Maqil, had been drifting south along the Atlantic. One of their branches, the Beni Hassan, gave its name to the Arabic spoken here: Hassaniya.",
+    "es": "Unos pastores árabes, los Banu Maqil, bajaban desde hacía tiempo junto al Atlántico. Una de sus ramas, los Beni Hassan, dio nombre al árabe que se habla aquí: el hasanía."
+   }
+  },
+  {
+   "y": 1600,
+   "t": {
+    "en": "The Reguibat, the largest Sahrawi people, trace themselves to Sidi Ahmed al-Rguibi, a holy man of about this time. Berber families like theirs took up Arabic step by step.",
+    "es": "Los erguibat, el mayor pueblo saharaui, dicen descender de Sidi Ahmed al-Rguibi, un santo de esta época. Familias bereberes como la suya fueron adoptando el árabe poco a poco."
+   }
+  },
+  {
+   "y": 1884,
+   "t": {
+    "en": "Spain claimed the coast and built Villa Cisneros, today Dakhla. For fifty years its men hardly left the shore, and the desert went on in Hassaniya.",
+    "es": "España reclamó la costa y levantó Villa Cisneros, hoy Dajla. Durante cincuenta años sus hombres apenas se alejaron de la orilla, y el desierto siguió en hasanía."
+   }
+  },
+  {
+   "y": 1898,
+   "t": {
+    "en": "The scholar Ma al-Aynayn began to build Smara, a city of stone in the desert, with a library of thousands of Arabic books. French troops wrecked it in 1913.",
+    "es": "El sabio Ma al-Aynayn empezó a construir Smara, una ciudad de piedra en el desierto, con una biblioteca de miles de libros en árabe. Tropas francesas la arrasaron en 1913."
+   }
+  },
+  {
+   "y": 1975,
+   "t": {
+    "en": "Spain, on leaving, had counted 73,497 Sahrawis. Morocco and Mauritania moved in, Polisario fought them, and tens of thousands fled to camps in Algeria. Schools there teach Spanish too.",
+    "es": "España había contado 73 497 saharauis cuando se fue. Entraron Marruecos y Mauritania, el Frente Polisario los combatió y decenas de miles huyeron a campamentos en Argelia, donde la escuela también enseña español."
+   }
+  },
+  {
+   "y": 2024,
+   "t": {
+    "en": "Morocco runs most of it as its \"Southern Provinces\"; the Sahrawi Republic claims it all and calls it occupied. In El Aaiún province 84 in 100 use Moroccan Arabic, 38 Hassaniya, 18 Berber.",
+    "es": "Marruecos administra la mayor parte como sus \"Provincias del Sur\"; la República Saharaui la reclama entera y la llama ocupada. En la provincia de El Aaiún, 84 de cada 100 usan el árabe marroquí, 38 el hasanía y 18 el bereber."
+   }
+  }
+ ]
+},
+{
+ "id": "mr-adrar",
+ "name": {
+  "en": "The Adrar and the Northern Coast",
+  "es": "El Adrar y la costa norte"
+ },
+ "adm": [
+  "MRT:Adrar",
+  "MRT:Tiris Zemmour",
+  "MRT:Dakhlet Nouadhibou",
+  "MRT:Inchiri"
+ ],
+ "home": "-500 berber25 soninke15 unknown*; 300 berber52 soninke14 unknown*; 700 berber80 soninke12 unknown*; 1050 soninke10 berber*; 1400 hassaniya9 soninke9 berber*; 1550 hassaniya27 soninke6 berber*; 1675 hassaniya55 soninke3 berber*; 1800 hassaniya87 berber*; 1900 hassaniya97 berber*; 1950 hassaniya97 french2 berber*; 1970 hassaniya89 fula5 wolof3 soninke*; 2020 fula6 wolof4 soninke3 hassaniya*",
+ "court": "-500 -; 700 berber; 1054 berber arabic; 1500 hassaniya berber; 1740 hassaniya; 1909 french hassaniya; 1960 french arabic; 1968 arabic french; 2020 arabic french",
+ "written": "-500 -; 1054 arabic; 1909 arabic french; 2020 arabic french",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Rock pictures in the Adrar show horses and ox carts. Tradition calls the farmers of its palm valleys the Bafur; what they spoke isn't known, and Berber herders were coming in.",
+    "es": "En el Adrar hay dibujos de caballos y carros de bueyes. La tradición llama bafur a los agricultores de sus palmerales; no se sabe qué hablaban, y ya llegaban pastores bereberes."
+   }
+  },
+  {
+   "y": 1054,
+   "t": {
+    "en": "The Almoravids made Azougui, near Atar, one of their first strongholds. By 1110 an empire begun by Berber-speaking men of the desert held Zaragoza, in Spain.",
+    "es": "Los almorávides hicieron de Azugui, cerca de Atar, una de sus primeras fortalezas. En 1110, un imperio nacido entre hombres del desierto de lengua bereber tenía Zaragoza, en España."
+   }
+  },
+  {
+   "y": 1445,
+   "t": {
+    "en": "The Portuguese set up a trading post on the island of Arguin. Zenaga people, seized in raids and taken to Portugal, came back as their interpreters.",
+    "es": "Los portugueses pusieron una factoría en la isla de Arguin. Gente zenaga, capturada en sus incursiones y llevada a Portugal, volvió con ellos como intérprete."
+   }
+  },
+  {
+   "y": 1500,
+   "t": {
+    "en": "In the stone towns of Ouadane and Chinguetti salt and gold traders spoke Azer, a Soninke full of Berber words. Outside the walls the camps spoke Zenaga, a Berber language.",
+    "es": "En los pueblos de piedra de Uadán y Chinguetti, los mercaderes de sal y oro hablaban azer, un soninké lleno de palabras bereberes. Fuera de los muros, los campamentos hablaban zenaga, lengua bereber."
+   }
+  },
+  {
+   "y": 1740,
+   "t": {
+    "en": "Arab warrior families founded the emirate of the Adrar. Hassaniya was now the speech of tents and towns, though dunes, plants and wells kept Berber names.",
+    "es": "Familias guerreras árabes fundaron el emirato del Adrar. El hasanía era ya la lengua de tiendas y pueblos, aunque dunas, plantas y pozos conservaron nombres bereberes."
+   }
+  },
+  {
+   "y": 1816,
+   "t": {
+    "en": "The French frigate Méduse ran aground on the bank of Arguin. The Imraguen, who fish mullet there on foot with nets, speak Hassaniya with Zenaga words for the sea and its fish.",
+    "es": "La fragata francesa Méduse encalló en el banco de Arguin. Allí los imraguen pescan mújoles a pie, con redes, y hablan un hasanía con palabras zenaga para el mar y sus peces."
+   }
+  },
+  {
+   "y": 1909,
+   "t": {
+    "en": "Colonel Gouraud took Atar for France. Families of Chinguetti kept their libraries, chests of Arabic books on law, stars and grammar, some older than the 13th century.",
+    "es": "El coronel Gouraud tomó Atar para Francia. Las familias de Chinguetti guardaron sus bibliotecas: cofres de libros árabes de derecho, astros y gramática, algunos anteriores al siglo XIII."
+   }
+  },
+  {
+   "y": 1963,
+   "t": {
+    "en": "A railway began to carry iron ore from Zouérat to Nouadhibou, 700 km through the sand. Miners and dockers from the south brought Pulaar, Wolof and Soninke.",
+    "es": "Un tren empezó a llevar mineral de hierro de Zuérat a Nuadibú, 700 km por la arena. Mineros y estibadores del sur trajeron el pulaar, el wólof y el soninké."
+   }
+  }
+ ]
+},
+{
+ "id": "mr-trarza",
+ "name": {
+  "en": "Trarza, Brakna and Nouakchott",
+  "es": "Trarza, Brakna y Nuakchot"
+ },
+ "adm": [
+  "MRT:Trarza",
+  "MRT:Brakna",
+  "MRT:Nouakchott North",
+  "MRT:Nouakchott South",
+  "MRT:Nouakchott West"
+ ],
+ "home": "-500 fula15 wolof15 berber15 unknown*; 500 fula20 wolof16 berber38 unknown*; 900 fula17 wolof13 unknown5 berber*; 1100 fula10 wolof9 berber*; 1400 hassaniya4 fula6 wolof4 berber*; 1550 hassaniya14 fula4 wolof3 berber*; 1675 hassaniya32 fula3 wolof3 berber*; 1800 hassaniya66 fula2 wolof2 berber*; 1900 berber12 fula2 wolof2 hassaniya*; 1950 berber7 fula2 wolof3 hassaniya*; 1973 berber1 fula7 wolof5 soninke3 hassaniya*; 2020 fula12 wolof6 soninke5 hassaniya*",
+ "court": "-500 -; 900 berber; 1050 berber arabic; 1500 hassaniya berber; 1675 hassaniya; 1903 french hassaniya; 1960 french arabic; 1968 arabic french; 2020 arabic french",
+ "written": "-500 -; 1050 arabic; 1903 arabic french; 2020 arabic french",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "This was savanna still. Traditions of the Wolof, the Serer and the Fula all tell of forebears who lived north of the Senegal before the desert and the camel herders came.",
+    "es": "Esto era todavía sabana. Las tradiciones de wólof, serer y fula hablan de antepasados que vivían al norte del Senegal antes de que llegaran el desierto y los camelleros."
+   }
+  },
+  {
+   "y": 1040,
+   "t": {
+    "en": "Abdallah ibn Yasin preached here to Sanhaja herders, and so the Almoravid movement began. The Berber of those who stayed behind, Zenaga, would be spoken for nine more centuries.",
+    "es": "Abdallah ibn Yasin predicó aquí a los pastores sanhaya, y así nació el movimiento almorávide. El bereber de los que se quedaron, el zenaga, se hablaría nueve siglos más."
+   }
+  },
+  {
+   "y": 1674,
+   "t": {
+    "en": "The Berber teacher Nasir al-Din led a holy war against the Arab warriors, and fell. The losers gave up arms for books, and little by little Zenaga for the Arabic of the victors.",
+    "es": "El maestro bereber Nasir al-Din encabezó una guerra santa contra los guerreros árabes y cayó. Los vencidos cambiaron las armas por los libros y, poco a poco, el zenaga por el árabe de los vencedores."
+   }
+  },
+  {
+   "y": 1720,
+   "t": {
+    "en": "French, Dutch and English ships fought over gum arabic from the acacias of Trarza, used to print cloth. Enslaved people gathered much of it; the emirs dealt in Arabic and took their dues.",
+    "es": "Barcos franceses, holandeses e ingleses se disputaban la goma arábiga de Trarza, que servía para estampar telas. Gran parte la recogían personas esclavizadas; los emires trataban en árabe y cobraban sus derechos."
+   }
+  },
+  {
+   "y": 1877,
+   "t": {
+    "en": "Faidherbe, once governor of Senegal, published the first book on Zenaga. Whole families of scholars still spoke it at home, but wrote only Arabic.",
+    "es": "Faidherbe, antiguo gobernador del Senegal, publicó el primer libro sobre el zenaga. Familias enteras de sabios aún lo hablaban en casa, pero solo escribían en árabe."
+   }
+  },
+  {
+   "y": 1958,
+   "t": {
+    "en": "Nouakchott was begun among dunes, a capital for some 15,000 people. After the droughts of 1973 and 1984 herders pitched their tents around it; now over a million live there.",
+    "es": "Entre dunas se puso la primera piedra de Nuakchot, capital pensada para unas 15 000 personas. Tras las sequías de 1973 y 1984, los pastores plantaron allí sus tiendas; hoy pasa del millón."
+   }
+  },
+  {
+   "y": 2020,
+   "t": {
+    "en": "Some 4,500 people around Mederdra, most of them over 40, still spoke Zenaga in the 2000s. In Nouakchott's markets Hassaniya leads, with Pulaar, Wolof and Soninke in the next stall.",
+    "es": "Unas 4500 personas de cerca de Mederdra, la mayoría de más de 40 años, aún hablaban zenaga en la década de 2000. En los mercados de Nuakchot domina el hasanía, con el pulaar, el wólof y el soninké en el puesto de al lado."
+   }
+  }
+ ]
+},
+{
+ "id": "mr-senegal-bank",
+ "name": {
+  "en": "North Bank of the Senegal",
+  "es": "Orilla norte del Senegal"
+ },
+ "adm": [
+  "MRT:Gorgol",
+  "MRT:Trarza@chemama",
+  "MRT:Brakna@chemama"
+ ],
+ "home": "-500 fula32 wolof10 atlantic-other10 soninke5 unknown*; 500 wolof14 atlantic-other13 soninke6 unknown17 fula*; 900 wolof14 atlantic-other12 soninke8 berber3 fula*; 1200 wolof14 atlantic-other7 soninke8 berber2 fula*; 1500 wolof14 soninke8 berber4 fula*; 1700 wolof12 soninke8 hassaniya14 fula*; 1850 wolof9 soninke8 hassaniya19 fula*; 1950 wolof7 soninke8 hassaniya22 fula*; 1988 wolof6 soninke8 hassaniya29 fula*; 1991 wolof6 soninke8 hassaniya38 fula*; 2020 wolof6 soninke8 hassaniya34 fula*",
+ "court": "-500 -; 850 fula; 1030 fula arabic; 1512 fula; 1776 fula arabic; 1891 french fula; 1960 french arabic; 1968 arabic french; 2020 arabic french",
+ "written": "-500 -; 1030 arabic; 1776 arabic fula; 1891 arabic french fula; 1968 arabic french; 2020 arabic french",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Farmers sowed the river banks as the flood drew back, and fishermen lived beside them. Fula, Wolof and Serer are cousins, and many scholars look for their common home around here.",
+    "es": "Los agricultores sembraban la orilla cuando bajaba la crecida, y junto a ellos vivían pescadores. El fula, el wólof y el serer son primos, y muchos estudiosos buscan por aquí su cuna común."
+   }
+  },
+  {
+   "y": 1040,
+   "t": {
+    "en": "War Jabi, king of Takrur, had taken up Islam and died about now. His country was among the first south of the desert to do so; its Fula speakers are still called Tukulor after it.",
+    "es": "War Yabi, rey de Takrur, había adoptado el islam y murió por entonces. Su país fue de los primeros al sur del desierto en hacerlo; de él viene \"tukulor\", nombre de sus hablantes de fula."
+   }
+  },
+  {
+   "y": 1512,
+   "t": {
+    "en": "Koli Tenguella, a Fula leader, took the valley, and his line, the Denianke, ruled Futa Toro for over 250 years. From here Fula herders had long been setting out eastward.",
+    "es": "Koli Tenguella, jefe fula, tomó el valle, y sus herederos, los denianké, gobernaron el Futa Toro más de 250 años. Desde aquí partían hacia el este, desde hacía tiempo, los pastores fula."
+   }
+  },
+  {
+   "y": 1776,
+   "t": {
+    "en": "Fula clerics, the Torodbe, overthrew the Denianke. Their almamy Abdul Kader forbade the French to carry off his Muslim subjects as slaves. Poets wrote Fula in Arabic letters.",
+    "es": "Los clérigos fula, los torodbe, derrocaron a los denianké. Su almamy Abdul Kader prohibió a los franceses llevarse como esclavos a sus súbditos musulmanes, y se escribían poemas en fula con letras árabes."
+   }
+  },
+  {
+   "y": 1891,
+   "t": {
+    "en": "France took Futa Toro, and in 1905 made the river a border. Families had fields on one bank and houses on the other, and crossed by canoe as before.",
+    "es": "Francia tomó el Futa Toro, y en 1905 hizo del río una frontera. Había familias con campos en una orilla y casa en la otra, que siguieron cruzando en canoa."
+   }
+  },
+  {
+   "y": 1966,
+   "t": {
+    "en": "Pupils from the river went on strike when Arabic became compulsory in secondary schools: they feared for their places, and for Pulaar, Soninke and Wolof.",
+    "es": "Los alumnos del río hicieron huelga cuando el árabe se volvió obligatorio en la secundaria: temían por sus puestos, y por el pulaar, el soninké y el wólof."
+   }
+  },
+  {
+   "y": 1989,
+   "t": {
+    "en": "After riots here and in Senegal, soldiers drove some 60,000 Black Mauritanians, most of them Pulaar speakers, across the river, and hundreds were killed. Many came home only after 2008.",
+    "es": "Tras los disturbios de aquí y de Senegal, los soldados expulsaron al otro lado del río a unos 60 000 mauritanos negros, la mayoría de lengua pulaar, y mataron a cientos. Muchos no volvieron hasta después de 2008."
+   }
+  },
+  {
+   "y": 2020,
+   "t": {
+    "en": "Pulaar is the language of the river from Boghé to Kaédi, Wolof that of Rosso and its ferry. School teaches in Arabic and French; a law of 2022 lets the three river languages in.",
+    "es": "El pulaar es la lengua del río, de Boghé a Kaédi, y el wólof la de Rosso y su transbordador. La escuela usa árabe y francés; una ley de 2022 abre la puerta a las tres lenguas del río."
+   }
+  }
+ ]
+},
+{
+ "id": "mr-guidimaka",
+ "name": {
+  "en": "Guidimaka",
+  "es": "Guidimaka"
+ },
+ "adm": [
+  "MRT:Guidimaka"
+ ],
+ "home": "-500 soninke35 fula3 unknown*; 500 soninke64 fula6 unknown*; 900 soninke86 fula10 unknown*; 1400 fula9 berber3 soninke*; 1700 fula12 hassaniya7 soninke*; 1850 fula15 hassaniya11 soninke*; 1950 fula21 hassaniya18 soninke*; 1988 fula28 hassaniya22 soninke*; 2020 fula28 hassaniya25 soninke*",
+ "court": "-500 -; 700 soninke; 1500 soninke fula; 1700 soninke; 1890 french soninke; 1960 french arabic; 1968 arabic french; 2020 arabic french",
+ "written": "-500 -; 1100 arabic; 1890 arabic french; 1968 arabic french; 2020 arabic french",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Farmers with millet and cattle were moving down from the drying north to these greener hills. They were probably forebears of the Soninke.",
+    "es": "Agricultores con mijo y vacas bajaban del norte, cada vez más seco, a estas colinas más verdes. Eran probablemente antepasados de los soninké."
+   }
+  },
+  {
+   "y": 1240,
+   "t": {
+    "en": "When Wagadu, old Ghana, broke up, its Soninke families scattered. Their tales name the ancestors, village by village, who cleared the land along the river Karakoro.",
+    "es": "Cuando se deshizo Wagadu, la antigua Ghana, sus familias soninké se dispersaron. Sus relatos nombran, aldea por aldea, a los antepasados que abrieron campos junto al río Karakoro."
+   }
+  },
+  {
+   "y": 1720,
+   "t": {
+    "en": "Soninke women grew indigo and wove cloth, and their men went trading as far as the Gambia. They also sold and kept captives, from the wars of Kaarta and Segu.",
+    "es": "Las mujeres soninké cultivaban índigo y tejían, y sus hombres comerciaban hasta Gambia. También vendían y retenían cautivos, traídos de las guerras de Kaarta y Segú."
+   }
+  },
+  {
+   "y": 1886,
+   "t": {
+    "en": "The Soninke cleric Mamadou Lamine Dramé raised the upper river against the French. They shot prisoners, burned villages and hunted him to his death the next year.",
+    "es": "El clérigo soninké Mamadou Lamine Dramé levantó el alto río contra los franceses. Estos fusilaron a prisioneros, quemaron aldeas y lo persiguieron hasta su muerte, al año siguiente."
+   }
+  },
+  {
+   "y": 1965,
+   "t": {
+    "en": "Young men left for the factories of Paris, as their grandfathers had left as ships' stokers. In the 1970s most West African workers in France were Soninke from this stretch of river.",
+    "es": "Los jóvenes se iban a las fábricas de París, como sus abuelos se habían ido de fogoneros en los barcos. En los años 70, la mayoría de los obreros de África occidental en Francia eran soninké de esta parte del río."
+   }
+  },
+  {
+   "y": 1984,
+   "t": {
+    "en": "The desert's drought sent Hassaniya and Pulaar speakers with what was left of their herds to Guidimaka, the wettest corner of the country. Sélibaby became a town of three languages.",
+    "es": "La sequía empujó a hablantes de hasanía y pulaar, con lo que quedaba de sus rebaños, a Guidimaka, el rincón más lluvioso del país. Sélibaby se volvió una ciudad de tres lenguas."
+   }
+  },
+  {
+   "y": 2020,
+   "t": {
+    "en": "About half the people speak Soninke at home. Voice messages in it cross daily between Sélibaby, Bamako, Paris and New York.",
+    "es": "Cerca de la mitad de la gente habla soninké en casa. Cada día cruzan mensajes de voz en esa lengua entre Sélibaby, Bamako, París y Nueva York."
+   }
+  }
+ ]
+},
+{
+ "id": "mr-hodh",
+ "name": {
+  "en": "The Hodh, Tagant and Tichitt",
+  "es": "El Hodh, Tagant y Tichitt"
+ },
+ "adm": [
+  "MRT:Hodh Ech Chargui",
+  "MRT:Hodh El Gharbi",
+  "MRT:Assaba",
+  "MRT:Tagant"
+ ],
+ "home": "-500 soninke55 berber5 unknown*; 1 soninke58 berber12 unknown*; 300 soninke60 berber20 unknown*; 700 berber30 unknown6 soninke*; 1000 berber34 fula3 soninke*; 1240 berber43 fula7 soninke*; 1400 soninke35 fula9 hassaniya4 berber*; 1550 soninke20 hassaniya20 fula8 berber*; 1675 soninke12 berber37 fula8 hassaniya*; 1800 berber10 soninke8 fula8 hassaniya*; 1900 fula8 soninke5 hassaniya*; 1950 fula8 soninke4 hassaniya*; 2020 fula8 soninke3 hassaniya*",
+ "court": "-500 -; 700 soninke berber; 1240 manding soninke; 1450 berber; 1550 hassaniya berber; 1700 hassaniya; 1911 french hassaniya; 1960 french arabic; 1968 arabic french; 2020 arabic french",
+ "written": "-500 -; 950 arabic; 1911 arabic french; 2020 arabic french",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Hundreds of stone villages lined the cliffs of Tichitt and Walata, whose people were among the first on Earth to sow pearl millet, about 1900 BC. They were probably forebears of the Soninke.",
+    "es": "Cientos de aldeas de piedra bordeaban los acantilados de Tichitt y Walata; su gente fue de la primera del mundo en sembrar mijo perla, hacia 1900 a. C. Eran probablemente antepasados de los soninké."
+   }
+  },
+  {
+   "y": 951,
+   "t": {
+    "en": "The traveller Ibn Hawqal wrote of a man of Awdaghost, the Berber oasis town, who owed 42,000 gold dinars and had it on paper, before witnesses. Business here was written in Arabic.",
+    "es": "El viajero Ibn Hawqal cuenta de un hombre de Audagost, la ciudad bereber del oasis, que debía 42 000 dinares de oro y lo tenía por escrito, ante testigos. Aquí los negocios se escribían en árabe."
+   }
+  },
+  {
+   "y": 1068,
+   "t": {
+    "en": "Al-Bakri described the king of Ghana: gold on his dogs' collars, a town with twelve mosques near his own, ministers who read Arabic. His own people, the Soninke, called the land Wagadu.",
+    "es": "Al-Bakri describió al rey de Ghana: oro en los collares de sus perros, una ciudad con doce mezquitas junto a la suya, ministros que leían árabe. Su pueblo, los soninké, llamaba al país Wagadu."
+   }
+  },
+  {
+   "y": 1352,
+   "t": {
+    "en": "Ibn Battuta rested fifty days at Walata, first town of the empire of Mali. Most people were Masufa Berbers, and he was amazed at how freely their women talked with men.",
+    "es": "Ibn Battuta descansó cincuenta días en Walata, primera ciudad del imperio de Malí. La mayoría eran bereberes masufa, y lo asombró la libertad con que sus mujeres conversaban con los hombres."
+   }
+  },
+  {
+   "y": 1778,
+   "t": {
+    "en": "In Tagant the Idaw Ish, a people of Berber descent, threw off their Arab lords and set up an emirate. By then they too spoke Hassaniya.",
+    "es": "En Tagant, los idaw ish, pueblo de origen bereber, se sacudieron a sus señores árabes y fundaron un emirato. Para entonces ellos también hablaban hasanía."
+   }
+  },
+  {
+   "y": 1939,
+   "t": {
+    "en": "Charles Monteil published a study of Azer, the Soninke of the old caravan towns. Only a few old people of Tichitt and Walata still knew it, and then it fell silent.",
+    "es": "Charles Monteil publicó un estudio del azer, el soninké de las viejas ciudades caravaneras. Solo lo sabían ya unos pocos ancianos de Tichitt y Walata, y después calló."
+   }
+  },
+  {
+   "y": 1981,
+   "t": {
+    "en": "Mauritania was the last country to abolish slavery. The Haratin, whose forebears the Moors enslaved, speak Hassaniya too: by estimates 3 to 5 people in 10. They fight what is left of it.",
+    "es": "Mauritania fue el último país en abolir la esclavitud. Los haratin, cuyos antepasados fueron esclavos de los moros, también hablan hasanía. Se calcula que son de tres a cinco de cada diez, y luchan contra lo que queda de ella."
+   }
+  },
+  {
+   "y": 2020,
+   "t": {
+    "en": "Beside Hassaniya and Fula, the camp of Mbera hears Tuareg and Songhay: since 2012 it has sheltered tens of thousands of people who fled the war in Mali.",
+    "es": "Junto al hasanía y el fula, en el campamento de Mbera se oyen el tuareg y el songhay: desde 2012 da refugio a decenas de miles de personas que huyeron de la guerra de Malí."
+   }
+  }
+ ]
+},
+{
+ "id": "ml-gajaga-khasso",
+ "name": {
+  "en": "Gajaga and Khasso (Kayes)",
+  "es": "Gajaga y Khasso (Kayes)"
+ },
+ "adm": [
+  "MLI:Kayes"
+ ],
+ "home": "-500 soninke15 manding15 unknown*; 500 soninke38 manding34 fula4 unknown*; 1000 manding40 fula9 soninke*; 1400 manding37 fula17 soninke*; 1650 manding36 fula20 soninke*; 1850 manding39 fula18 soninke*; 1950 manding42 fula16 hassaniya2 soninke*; 1990 soninke39 fula16 hassaniya2 manding*; 2020 soninke37 fula17 hassaniya2 manding*",
+ "court": "-500 -; 700 soninke; 1240 manding soninke; 1550 soninke; 1700 soninke manding; 1855 fula manding soninke; 1880 french; 2020 french",
+ "written": "-500 -; 1100 arabic; 1855 arabic fula; 1880 french arabic; 2020 french",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Fishing and farming villages dotted the upper Senegal and the Falémé. The rapids here would later divide two worlds: Soninke downstream, Manding upstream.",
+    "es": "Aldeas de pescadores y agricultores salpicaban el alto Senegal y el Falémé. Los rápidos de aquí separarían luego dos mundos: el soninké río abajo y el mandinga río arriba."
+   }
+  },
+  {
+   "y": 1068,
+   "t": {
+    "en": "Al-Bakri wrote that the best gold came from Ghiyaru, near this river. The Soninke of Gajaga, the merchants of the upper Senegal, kept the trade in their hands for centuries.",
+    "es": "Al-Bakri escribió que el mejor oro venía de Ghiyaru, cerca de este río. Los soninké de Gajaga, mercaderes del alto Senegal, tuvieron ese comercio en sus manos durante siglos."
+   }
+  },
+  {
+   "y": 1681,
+   "t": {
+    "en": "By tradition the sons of a Fula herder, Sega Doua, came to rule Khasso. They had married Malinke women and spoke like them: so was born Khassonke, a Manding language of Fula families.",
+    "es": "Según la tradición, los hijos de un pastor fula, Sega Doua, llegaron a gobernar Khasso. Se casaban con mujeres malinké y hablaban como ellas: así nació el khassonké, lengua mandinga de familias fula."
+   }
+  },
+  {
+   "y": 1720,
+   "t": {
+    "en": "At Fort Saint-Joseph the French bought gold and people. Boatmen from Saint-Louis, the laptots, took the captives downriver. By 1790 Soninke of Gajaga had joined them and learned some Wolof.",
+    "es": "En el fuerte Saint-Joseph los franceses compraban oro y personas. Barqueros de San Luis, los laptots, llevaban a los cautivos río abajo. Hacia 1790 se les habían unido soninké de Gajaga, que aprendían algo de wólof."
+   }
+  },
+  {
+   "y": 1857,
+   "t": {
+    "en": "Umar Tal and his Fula army besieged Médine for 97 days. King Sambala of Khasso held it with the French; Umar turned away and looked for his empire in the east.",
+    "es": "Umar Tal y su ejército fula sitiaron Médine 97 días. El rey Sambala de Khasso la defendió con los franceses; Umar dio media vuelta y buscó su imperio en el este."
+   }
+  },
+  {
+   "y": 1892,
+   "t": {
+    "en": "Kayes became the capital of the French Sudan. Men pressed into labour laid rails from here to the Niger, and Bambara, the soldiers' language, came up the line with them.",
+    "es": "Kayes fue la capital del Sudán francés. Hombres llevados a trabajar por la fuerza tendieron los rieles hasta el Níger, y con ellos llegó el bambara, la lengua de los soldados."
+   }
+  },
+  {
+   "y": 2017,
+   "t": {
+    "en": "Soninke at home and in France spoke out against slavery by descent, alive in some villages. Their movement, Gambana, grew by voice messages in Soninke; many were driven from home.",
+    "es": "Soninké de aquí y de Francia empezaron a denunciar la esclavitud por herencia, viva aún en algunas aldeas. Su movimiento, Gambana, creció con mensajes de voz en soninké; a muchos los echaron de casa."
+   }
+  },
+  {
+   "y": 2022,
+   "t": {
+    "en": "In the whole region of Kayes the census found 27 in 100 raised in Soninke, 24 in Malinke, 19 in Bambara, 15 in Fula and 10 in Khassonke.",
+    "es": "En toda la región de Kayes, el censo halló que de cada 100 personas 27 crecieron en soninké, 24 en malinké, 19 en bambara, 15 en fula y 10 en khassonké."
+   }
+  }
+ ]
+},
+{
+ "id": "ml-manden",
+ "name": {
+  "en": "Manden and Bambuk",
+  "es": "Mandén y Bambuk"
+ },
+ "adm": [
+  "MLI:Kita",
+  "MLI:Koulikoro@kangaba",
+  "MLI:Kayes@bambuk"
+ ],
+ "home": "-500 manding40 unknown*; 500 manding66 soninke2 unknown*; 1000 soninke4 unknown5 manding*; 1235 soninke4 fula2 manding*; 1400 soninke2 fula4 manding*; 1650 soninke2 fula6 manding*; 1850 soninke2 fula7 manding*; 1950 soninke2 fula6 manding*; 2020 soninke2 fula6 manding*",
+ "court": "-500 -; 900 manding; 1893 french manding; 1960 french; 2020 french",
+ "written": "-500 -; 1325 arabic; 1893 french arabic; 1960 french manding; 2020 french manding",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Smiths were learning to smelt iron on the wooded upper Niger. Out of the speech of these farmers and hunters would grow Bambara, Malinke, Dyula and their sisters.",
+    "es": "En el alto Níger, cubierto de bosques, los herreros aprendían a fundir hierro. Del habla de aquellos agricultores y cazadores saldrían el bambara, el malinké, el diula y sus hermanas."
+   }
+  },
+  {
+   "y": 1235,
+   "t": {
+    "en": "Sundiata Keita, says the epic, could not walk as a child, then beat the sorcerer king of Sosso at Kirina and founded Mali. Griots have sung it in Manding ever since.",
+    "es": "Sundiata Keita, dice la epopeya, de niño no podía andar; luego venció en Kirina al rey brujo de Sosso y fundó Malí. Los griots la cantan en mandinga desde entonces."
+   }
+  },
+  {
+   "y": 1324,
+   "t": {
+    "en": "Mansa Musa crossed Cairo on the way to Mecca and spent so much gold that its price was still low twelve years later. The gold came from Bambuk and Bure, dug by Malinke villagers.",
+    "es": "Mansa Musa pasó por El Cairo rumbo a La Meca y gastó tanto oro que doce años después su precio seguía bajo. El oro venía de Bambuk y Bure, y lo sacaban aldeanos malinké."
+   }
+  },
+  {
+   "y": 1352,
+   "t": {
+    "en": "At the court of Mali Ibn Battuta saw how it was done: the mansa spoke low, and Dugha, his spokesman, said it aloud. Poets in feathers and wooden masks reminded him of the kings before.",
+    "es": "En la corte de Malí, Ibn Battuta vio cómo se hacía: el mansa hablaba bajo y Dugha, su portavoz, lo decía en voz alta. Poetas con plumas y máscaras de madera le recordaban a los reyes de antes."
+   }
+  },
+  {
+   "y": 1599,
+   "t": {
+    "en": "Mansa Mahmud failed to retake Djenné, and the empire shrank to its cradle. The Keita stayed on at Kangaba, as village lords with a very long memory.",
+    "es": "Mansa Mahmud no pudo recobrar Yenné y el imperio se encogió hasta su cuna. Los Keita siguieron en Kangaba, como señores de aldea con muy larga memoria."
+   }
+  },
+  {
+   "y": 1893,
+   "t": {
+    "en": "France held all Manden, and forced Malinke men to carry its loads and fight its wars. In Bambuk women went on washing gold from the pits each dry season.",
+    "es": "Francia tenía ya todo el Mandén, y obligó a los malinké a cargar sus bultos y pelear sus guerras. En Bambuk las mujeres siguieron lavando oro cada estación seca."
+   }
+  },
+  {
+   "y": 1949,
+   "t": {
+    "en": "In the Ivory Coast Solomana Kanté, a Guinean, made N'Ko, an alphabet for all the Manding languages, after reading that Africans had no writing. Traders carried its handwritten books here.",
+    "es": "En Costa de Marfil, Solomana Kanté, un guineano, creó el n'ko, un alfabeto para todas las lenguas mandingas, tras leer que los africanos no tenían escritura. Los mercaderes trajeron aquí sus libros a mano."
+   }
+  },
+  {
+   "y": 2020,
+   "t": {
+    "en": "Every seven years young people thatch the sacred hut of Kangaba anew, while the griots of Kela, shut inside by night, recite the story of Manden. Nobody may record it.",
+    "es": "Cada siete años los jóvenes rehacen el techo de la choza sagrada de Kangaba, mientras los griots de Kela, encerrados de noche, recitan la historia del Mandén. Nadie puede grabarla."
+   }
+  }
+ ]
+},
+{
+ "id": "ml-kaarta",
+ "name": {
+  "en": "Kaarta and Wagadu (Nioro and Nara)",
+  "es": "Kaarta y Wagadu (Nioro y Nara)"
+ },
+ "adm": [
+  "MLI:Nioro",
+  "MLI:Nara"
+ ],
+ "home": "-500 soninke45 unknown*; 500 berber2 unknown18 soninke*; 1000 berber5 fula4 soninke*; 1250 manding8 fula8 soninke*; 1500 manding12 fula15 berber3 soninke*; 1650 manding13 fula18 hassaniya4 soninke*; 1754 manding22 fula17 hassaniya6 soninke*; 1850 manding29 fula17 hassaniya7 soninke*; 1900 manding22 fula24 hassaniya8 soninke*; 1950 manding22 fula24 hassaniya8 soninke*; 2020 manding24 fula24 hassaniya9 soninke*",
+ "court": "-500 -; 700 soninke; 1250 manding soninke; 1450 soninke; 1754 manding; 1855 fula arabic; 1891 french; 2020 french",
+ "written": "-500 -; 1050 arabic; 1855 arabic fula; 1891 french arabic; 2020 french",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Herders and millet farmers were leaving the drying cliffs of Tichitt for the ponds and floodplains here. Scholars see in them the people who would build Wagadu.",
+    "es": "Pastores y agricultores de mijo dejaban los acantilados resecos de Tichitt por las lagunas y llanuras de aquí. Los estudiosos ven en ellos a la gente que levantaría Wagadu."
+   }
+  },
+  {
+   "y": 700,
+   "t": {
+    "en": "Soninke tales give Wagadu a guardian: the snake Bida, who took a girl each year and sent rain and gold. Her lover cut off its heads, and the land dried up.",
+    "es": "Los relatos soninké dan a Wagadu un guardián: la serpiente Bida, que cada año recibía a una joven y mandaba lluvia y oro. El novio de una le cortó las cabezas, y la tierra se secó."
+   }
+  },
+  {
+   "y": 1203,
+   "t": {
+    "en": "Sumanguru Kante, king of Sosso, seized the old capital, tradition says; a generation later Mali had it. Soninke traders left for the south in numbers and carried their language along.",
+    "es": "Sumanguru Kanté, rey de Sosso, tomó la vieja capital, según la tradición; una generación después era de Malí. Muchos mercaderes soninké partieron al sur con su lengua a cuestas."
+   }
+  },
+  {
+   "y": 1754,
+   "t": {
+    "en": "Bambara of the Massassi clan, pushed out of Segu, built the kingdom of Kaarta by raiding. For a century the masters spoke Bambara and most villages Soninke.",
+    "es": "Bambara del clan massassi, echados de Segú, levantaron el reino de Kaarta a fuerza de incursiones. Durante un siglo los amos hablaron bambara y la mayoría de las aldeas, soninké."
+   }
+  },
+  {
+   "y": 1855,
+   "t": {
+    "en": "Umar Tal took Nioro, had many of the Massassi killed and called thousands of Fula families here from Futa Toro. One person in four still speaks their language.",
+    "es": "Umar Tal tomó Nioro, hizo matar a muchos de los massassi y llamó a miles de familias fula del Futa Toro. Una persona de cada cuatro habla todavía su lengua."
+   }
+  },
+  {
+   "y": 1930,
+   "t": {
+    "en": "One night, he said, Woyo Couloubayi of Assatiémala was shown 123 signs for writing Bambara, one for each syllable. A few dozen people still read his script, Masaba.",
+    "es": "Una noche, contaba, a Woyo Couloubayi, de Assatiémala, le fueron mostrados 123 signos para escribir bambara, uno por sílaba. Unas decenas de personas leen todavía su escritura, el masaba."
+   }
+  },
+  {
+   "y": 1943,
+   "t": {
+    "en": "Sheikh Hamallah of Nioro, a mystic whom crowds followed and the French feared, died in exile in France. His town is still a place of pilgrimage, and of prayer in Arabic.",
+    "es": "El jeque Hamallah de Nioro, místico al que seguían multitudes y temían los franceses, murió desterrado en Francia. Su ciudad sigue siendo lugar de peregrinación, y de rezo en árabe."
+   }
+  },
+  {
+   "y": 2022,
+   "t": {
+    "en": "In both regions, Nioro and Nara, the census found Soninke in first place, with some 43 people in 100. Along the border one hears the Hassaniya of the herders.",
+    "es": "En las dos regiones, Nioro y Nara, el censo halló en primer lugar el soninké, con unas 43 personas de cada 100. Junto a la frontera se oye el hasanía de los pastores."
+   }
+  }
+ ]
+},
+{
+ "id": "ml-bamako",
+ "name": {
+  "en": "Bamako, Beledugu and Wasulu",
+  "es": "Bamako, Beledugu y Wasulu"
+ },
+ "adm": [
+  "MLI:Bamako",
+  "MLI:Koulikoro",
+  "MLI:Dioïla",
+  "MLI:Bougouni"
+ ],
+ "home": "-500 manding35 unknown*; 500 manding62 unknown*; 1000 soninke3 unknown7 manding*; 1400 soninke4 fula4 manding*; 1650 soninke4 fula7 manding*; 1850 soninke4 fula7 manding*; 1950 soninke4 fula6 manding*; 2020 soninke5 fula7 dogon3 senufo2 manding*",
+ "court": "-500 -; 1000 manding; 1883 french manding; 1960 french; 2020 french",
+ "written": "-500 -; 1200 arabic; 1883 french arabic; 1972 french manding; 2020 french manding",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Small villages of farmers and smiths, probably forebears of today's Bambara and Malinke. Their speech is worked out from its daughters, not from any text.",
+    "es": "Aldeas pequeñas de agricultores y herreros, probablemente antepasados de los bambara y malinké de hoy. Su habla se deduce de sus lenguas hijas, no de ningún texto."
+   }
+  },
+  {
+   "y": 1200,
+   "t": {
+    "en": "The griots' Sosso lay here, the kingdom of the smith Sumanguru Kante. His balafon, they say, was won from the spirits; a very old one is still guarded in Niagassola, in Guinea.",
+    "es": "Aquí sitúan los griots Sosso, el reino del herrero Sumanguru Kanté. Su balafón, dicen, lo ganó a los espíritus; uno muy antiguo se guarda aún en Niagassola, en Guinea."
+   }
+  },
+  {
+   "y": 1650,
+   "t": {
+    "en": "By its own tradition Bamako was founded by Niaré hunters, Soninke who took up Bambara. In Wasulu, Fula families with names like Diallo and Sidibé did the same.",
+    "es": "Según su propia tradición, Bamako la fundaron cazadores niaré, soninké que adoptaron el bambara. En Wasulu hicieron lo mismo familias fula de apellidos como Diallo y Sidibé."
+   }
+  },
+  {
+   "y": 1888,
+   "t": {
+    "en": "Wasulu rose against Samori Touré, who was fighting France and took its grain, men and slaves. Between his army and the French whole districts were left empty.",
+    "es": "Wasulu se alzó contra Samori Touré, que luchaba contra Francia y le quitaba grano, hombres y esclavos. Entre su ejército y los franceses, comarcas enteras quedaron vacías."
+   }
+  },
+  {
+   "y": 1915,
+   "t": {
+    "en": "Beledugu refused to give more men for the war in Europe. Koumi Diossé, its leader, blew himself up in his house rather than be taken.",
+    "es": "Beledugu se negó a dar más hombres para la guerra de Europa. Koumi Diossé, su jefe, se voló con pólvora en su casa antes que dejarse apresar."
+   }
+  },
+  {
+   "y": 1972,
+   "t": {
+    "en": "Kibaru, \"the news\", a monthly for villagers, came out in Bambara, spelt in a Latin alphabet with letters such as ɛ, ɔ and ŋ. School had been in French only.",
+    "es": "Salió Kibaru, \"la noticia\", un mensual para aldeanos escrito en bambara, con un alfabeto latino que tiene letras como ɛ, ɔ y ŋ. La escuela había sido solo en francés."
+   }
+  },
+  {
+   "y": 1990,
+   "t": {
+    "en": "Oumou Sangaré sang against forced marriage in the Bambara of Wasulu and sold 250,000 cassettes. Women all over West Africa knew the words by heart.",
+    "es": "Oumou Sangaré cantó contra el matrimonio forzado en el bambara de Wasulu y vendió 250 000 casetes. Mujeres de toda África occidental se sabían la letra."
+   }
+  },
+  {
+   "y": 2022,
+   "t": {
+    "en": "Two in three people of Bamako grew up with Bambara, by the census, and still more live in it. In 2023 a new constitution made 13 national languages official, and French a working language.",
+    "es": "Dos de cada tres habitantes de Bamako crecieron en bambara, según el censo, y aún más viven en él. En 2023 una nueva constitución hizo oficiales 13 lenguas nacionales y dejó el francés como lengua de trabajo."
+   }
+  }
+ ]
+},
+{
+ "id": "ml-segou",
+ "name": {
+  "en": "Segu",
+  "es": "Segú"
+ },
+ "adm": [
+  "MLI:Ségou"
+ ],
+ "home": "-500 mande-other15 manding25 soninke12 unknown*; 500 mande-other16 manding42 soninke20 unknown*; 1000 mande-other13 soninke22 unknown5 manding*; 1400 mande-other10 soninke16 fula8 manding*; 1712 mande-other7 soninke10 fula9 manding*; 1850 mande-other5 soninke6 fula8 manding*; 1900 mande-other5 soninke5 fula9 manding*; 1950 mande-other4 soninke3 fula8 senufo2 manding*; 2020 mande-other3 soninke2 fula7 senufo2 manding*",
+ "court": "-500 -; 1000 soninke manding; 1240 manding; 1861 fula arabic; 1890 french; 2020 french",
+ "written": "-500 -; 1350 arabic; 1861 arabic fula; 1890 french arabic; 1972 french manding; 2020 french manding",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Just downstream, on the edge of the inland delta, the town of Dia was already some 300 years old. Bozo fishers, whose language is a distant cousin of Soninke, worked the river.",
+    "es": "Río abajo, al borde del delta interior, el pueblo de Dia tenía ya unos 300 años. En el río trabajaban los pescadores bozo, cuya lengua es prima lejana del soninké."
+   }
+  },
+  {
+   "y": 1400,
+   "t": {
+    "en": "The towns of Sinsani and Nyamina belonged to the Marka, Muslim traders of Soninke descent. Among Bambara farmers they came to speak Bambara, and kept Arabic for books and prayer.",
+    "es": "Los pueblos de Sinsani y Nyamina eran de los marka, mercaderes musulmanes de origen soninké. Entre campesinos bambara acabaron hablando bambara, y dejaron el árabe para el libro y el rezo."
+   }
+  },
+  {
+   "y": 1712,
+   "t": {
+    "en": "Biton Coulibaly turned an age group of young hunters, the ton, into an army, and Segu into a kingdom. Its soldiers were often captives; its language was Bambara.",
+    "es": "Biton Coulibaly convirtió una hermandad de cazadores jóvenes, el ton, en un ejército, y Segú en un reino. Sus soldados eran a menudo cautivos; su lengua, el bambara."
+   }
+  },
+  {
+   "y": 1796,
+   "t": {
+    "en": "Mungo Park saw the Niger at Segu, \"flowing slowly to the eastward\". A woman gave the hungry stranger fish and a mat, and her girls made up a song about him in Bambara as they spun.",
+    "es": "Mungo Park vio en Segú el Níger, que \"corría despacio hacia el este\". Una mujer dio pescado y una estera al forastero hambriento, y sus muchachas, mientras hilaban, le inventaron una canción en bambara."
+   }
+  },
+  {
+   "y": 1861,
+   "t": {
+    "en": "Umar Tal entered Segu and burned the carved gods of its kings. For thirty years the palace spoke Fula and wrote Arabic; the fields around it stayed Bambara.",
+    "es": "Umar Tal entró en Segú y quemó los dioses tallados de sus reyes. Durante treinta años el palacio habló fula y escribió árabe; los campos de alrededor siguieron en bambara."
+   }
+  },
+  {
+   "y": 1890,
+   "t": {
+    "en": "Colonel Archinard took the city and sent the library of Umar's family to Paris: over 500 volumes in Arabic, some in Fula. They are in the National Library of France.",
+    "es": "El coronel Archinard tomó la ciudad y envió a París la biblioteca de la familia de Umar: más de 500 volúmenes en árabe, y algo en fula. Están en la Biblioteca Nacional de Francia."
+   }
+  },
+  {
+   "y": 1934,
+   "t": {
+    "en": "The Office du Niger began to flood the plain for cotton and rice. Mossi and Samo families were brought from far off, many by force; some villages still speak Mooré.",
+    "es": "La Office du Niger empezó a inundar la llanura para algodón y arroz. Trajeron de lejos a familias mossi y samo, muchas a la fuerza; hay aldeas que aún hablan mooré."
+   }
+  },
+  {
+   "y": 2022,
+   "t": {
+    "en": "The census found 80 in 100 with Bambara as mother tongue and 85 with Bambara as main language: other tongues still pass into it, one family at a time.",
+    "es": "El censo halló a 80 de cada 100 con el bambara como lengua materna y a 85 con él como lengua principal: otras lenguas siguen pasando a él, familia por familia."
+   }
+  }
+ ]
+},
+{
+ "id": "ml-kenedougou",
+ "name": {
+  "en": "Kénédougou, Minyanka and Bwa Country",
+  "es": "Kénédougou, país minyanka y país bwa"
+ },
+ "adm": [
+  "MLI:Sikasso",
+  "MLI:Koutiala",
+  "MLI:San"
+ ],
+ "home": "-500 senufo40 unknown*; 500 senufo58 mande-other9 unknown*; 1000 mande-other11 manding5 unknown8 senufo*; 1400 mande-other10 manding11 fula2 senufo*; 1650 mande-other9 manding13 fula3 senufo*; 1850 mande-other7 manding18 fula3 senufo*; 1900 mande-other7 manding19 fula3 senufo*; 1950 mande-other6 manding27 fula4 senufo*; 1990 mande-other5 manding38 fula5 dogon2 senufo*; 2020 mande-other4 manding44 fula5 dogon2 senufo*",
+ "court": "-500 -; 1000 senufo; 1820 manding senufo; 1898 french; 2020 french",
+ "written": "-500 -; 1820 arabic; 1898 french arabic; 2020 french",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Farmers of the savanna, probably forebears of the Senufo, the Minyanka and the Bwa. Their Gur languages mark every noun with a class, as Bantu languages do.",
+    "es": "Agricultores de la sabana, probablemente antepasados de los senufo, los minyanka y los bwa. Sus lenguas gur marcan cada nombre con una clase, como hacen las bantúes."
+   }
+  },
+  {
+   "y": 1000,
+   "t": {
+    "en": "No king ruled these villages. In sacred groves the poro society taught boys for years, with songs and signs of its own that they were not to repeat outside.",
+    "es": "Ningún rey mandaba en estas aldeas. En bosques sagrados, la sociedad poro enseñaba durante años a los muchachos, con cantos y signos propios que no debían repetir fuera."
+   }
+  },
+  {
+   "y": 1820,
+   "t": {
+    "en": "The Traoré, warriors and traders from Kong, built the kingdom of Kénédougou. At court they spoke Dyula; their subjects in the fields spoke Senufo.",
+    "es": "Los Traoré, guerreros y mercaderes venidos de Kong, levantaron el reino de Kénédougou. En la corte hablaban diula; sus súbditos, en los campos, senufo."
+   }
+  },
+  {
+   "y": 1898,
+   "t": {
+    "en": "French cannon broke the great wall of Sikasso, which had held off Samori for over a year. King Babemba had his guard shoot him: \"death is better than shame\", says the Bambara proverb.",
+    "es": "Los cañones franceses rompieron la gran muralla de Sikasso, que había resistido a Samori más de un año. El rey Babemba se hizo matar por su guardia: \"mejor la muerte que la vergüenza\", dice el proverbio bambara."
+   }
+  },
+  {
+   "y": 1916,
+   "t": {
+    "en": "Bwa and Minyanka villages around San joined the great rising against French army levies. Artillery flattened them one by one.",
+    "es": "Aldeas bwa y minyanka cercanas a San se unieron al gran alzamiento contra el reclutamiento francés. La artillería las arrasó una por una."
+   }
+  },
+  {
+   "y": 1922,
+   "t": {
+    "en": "The White Fathers settled at Mandiakuy among the Bwa, wrote down their language, Bomu, and sang mass in it. The town has kept its big church and its Bomu hymns.",
+    "es": "Los Padres Blancos se instalaron en Mandiakuy, entre los bwa, escribieron su lengua, el bomu, y cantaron misa en ella. El pueblo conserva su gran iglesia y sus cantos en bomu."
+   }
+  },
+  {
+   "y": 1974,
+   "t": {
+    "en": "The cotton company taught growers to read, weigh and keep accounts, nearly always in Bambara. Koutiala grew rich on cotton, and its Minyanka farmers grew bilingual.",
+    "es": "La compañía algodonera enseñó a los campesinos a leer, pesar y llevar cuentas, casi siempre en bambara. Koutiala prosperó con el algodón, y sus campesinos minyanka se volvieron bilingües."
+   }
+  },
+  {
+   "y": 2022,
+   "t": {
+    "en": "In Koutiala half the people grew up with Minyanka, in Sikasso a third with Senufo, in San a quarter with Bobo or Bomu. As the language people use most, Bambara now leads in all three.",
+    "es": "En Koutiala la mitad creció en minyanka, en Sikasso un tercio en senufo, en San una cuarta parte en bobo o bomu. Como lengua más usada, el bambara ya va delante en las tres."
+   }
+  }
+ ]
+},
+{
+ "id": "ml-inner-delta",
+ "name": {
+  "en": "The Inner Delta: Djenné and Masina",
+  "es": "El delta interior: Yenné y Masina"
+ },
+ "adm": [
+  "MLI:Mopti"
+ ],
+ "home": "-500 mande-other35 unknown*; 500 mande-other55 soninke16 unknown*; 1000 soninke25 songhay8 unknown13 mande-other*; 1300 soninke20 songhay15 manding10 fula9 mande-other*; 1500 soninke9 songhay22 manding9 fula23 mande-other*; 1650 soninke6 songhay20 manding11 fula30 mande-other*; 1820 songhay16 manding15 dogon4 mande-other27 fula*; 1900 songhay14 manding17 dogon6 mande-other26 fula*; 1950 songhay12 manding21 dogon7 mande-other24 fula*; 2020 songhay10 manding30 dogon7 mande-other20 fula*",
+ "court": "-500 -; 900 soninke; 1240 manding; 1468 songhay fula; 1591 arabic songhay; 1660 fula songhay; 1818 fula arabic; 1893 french fula; 1960 french; 2020 french",
+ "written": "-500 -; 1180 arabic; 1818 arabic fula; 1893 french arabic; 2020 french",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Fishers used the mounds of the flood plain. On one of them Djenné-Djeno began about 250 BC, soon one of the first cities south of the Sahara, with no palace that diggers could find.",
+    "es": "Los pescadores usaban los montículos de la llanura inundable. En uno nació, hacia 250 a. C., Yenné-Yeno, pronto una de las primeras ciudades al sur del Sahara, en la que no se ha hallado ningún palacio."
+   }
+  },
+  {
+   "y": 1180,
+   "t": {
+    "en": "By the chronicle of Timbuktu, Koi Kunboro, lord of Djenné, turned Muslim before 4,200 scholars and tore down his palace to build a mosque. \"Koi\", chief, is a Songhay word.",
+    "es": "Según la crónica de Tombuctú, Koi Kunboro, señor de Yenné, se hizo musulmán ante 4200 sabios y derribó su palacio para construir una mezquita. \"Koi\", jefe, es palabra songhay."
+   }
+  },
+  {
+   "y": 1400,
+   "t": {
+    "en": "Fula herders had come for the bourgou, the grass left by the flood. Bozo kept the water, Marka and Songhay the towns, and each craft its language.",
+    "es": "Los pastores fula habían llegado por el burgú, el pasto que deja la crecida. Los bozo guardaban el agua, los marka y los songhay las ciudades, y cada oficio su lengua."
+   }
+  },
+  {
+   "y": 1473,
+   "t": {
+    "en": "After a siege of seven years, says the chronicle, Sonni Ali of Songhay entered Djenné and married its ruler's mother. In the town people still speak a Songhay of their own.",
+    "es": "Tras un sitio de siete años, dice la crónica, Sonni Ali de Songhay entró en Yenné y se casó con la madre de su señor. En la ciudad se habla todavía un songhay propio."
+   }
+  },
+  {
+   "y": 1818,
+   "t": {
+    "en": "Seku Amadu, a Fula cleric, founded a Muslim state ruled by a council of forty from Hamdallahi, \"praise be to God\". It fixed the dates and paths of the herds, which are kept to this day.",
+    "es": "Seku Amadu, clérigo fula, fundó un estado musulmán regido por un consejo de cuarenta desde Hamdallahi, \"alabado sea Dios\". Fijó las fechas y rutas del ganado, que se respetan hasta hoy."
+   }
+  },
+  {
+   "y": 1907,
+   "t": {
+    "en": "The great mosque of Djenné was raised again in mud brick. Every year the whole town plasters it in a day, with shouted orders and jokes in Songhay, Bozo, Fula and Bambara.",
+    "es": "La gran mezquita de Yenné se levantó de nuevo, en adobe. Cada año toda la ciudad la revoca en un día, entre órdenes y bromas en songhay, bozo, fula y bambara."
+   }
+  },
+  {
+   "y": 2022,
+   "t": {
+    "en": "The census of the Mopti region: 29 in 100 have Fula as mother tongue, 27 Bambara, 19 Bozo, 9 Songhay, 7 Dogon. As main language Bambara is already well ahead.",
+    "es": "El censo de la región de Mopti: 29 de cada 100 tienen el fula como lengua materna, 27 el bambara, 19 el bozo, 9 el songhay, 7 el dogón. Como lengua principal, el bambara ya va muy por delante."
+   }
+  }
+ ]
+},
+{
+ "id": "ml-dogon",
+ "name": {
+  "en": "Dogon Country",
+  "es": "País dogón"
+ },
+ "adm": [
+  "MLI:Bandiagara"
+ ],
+ "home": "-500 dogon22 unknown*; 500 dogon34 unknown*; 1000 dogon46 unknown*; 1400 dogon71 fula3 unknown*; 1600 fula6 unknown6 dogon*; 1800 fula10 unknown2 dogon*; 1865 fula14 manding2 dogon*; 1900 fula13 manding2 dogon*; 1950 fula10 manding3 dogon*; 2009 fula6 manding4 dogon*; 2020 fula2 manding6 dogon*",
+ "court": "-500 -; 1400 dogon; 1864 fula; 1893 french fula; 1960 french; 2020 french",
+ "written": "-500 -; 1864 arabic; 1893 french arabic; 2020 french",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Within a few centuries farmers would build round granaries of coiled mud in the caves of the Bandiagara cliff. Nothing tells what they spoke; the Dogon languages may already have been near.",
+    "es": "En los siglos siguientes, unos agricultores harían graneros redondos de rollos de barro en las cuevas del acantilado de Bandiagara. Nada dice qué hablaban; las lenguas dogón quizá ya estaban cerca."
+   }
+  },
+  {
+   "y": 1100,
+   "t": {
+    "en": "The people whom the Dogon call Tellem, \"we found them\", laid their dead in caves high in the cliff, in tunics and caps of cotton that are among the oldest cloth of West Africa.",
+    "es": "Los que los dogones llaman tellem, \"los encontramos\", dejaban a sus muertos en cuevas altas del acantilado, con túnicas y gorros de algodón que están entre las telas más antiguas de África occidental."
+   }
+  },
+  {
+   "y": 1450,
+   "t": {
+    "en": "The Dogon say that they came from Manden and settled by the cliff for safety. Their languages tell another tale: they are so unlike each other that they must be very old here.",
+    "es": "Los dogones dicen que vinieron del Mandén y se asentaron junto al acantilado por seguridad. Sus lenguas cuentan otra cosa: son tan distintas entre sí que deben de llevar aquí muchísimo tiempo."
+   }
+  },
+  {
+   "y": 1864,
+   "t": {
+    "en": "Umar Tal died in a cave at Déguembéré, at war with the Fula of Masina. His nephew Tidiani made Bandiagara a capital, with Dogon help and a Fula court.",
+    "es": "Umar Tal murió en una cueva de Déguembéré, en guerra con los fula de Masina. Su sobrino Tidiani hizo de Bandiagara una capital, con ayuda dogón y una corte fula."
+   }
+  },
+  {
+   "y": 1967,
+   "t": {
+    "en": "The Sigi, held every sixty years, set out from village to village until 1973. For it a few men learn sigi so, a secret language of a few hundred words, to speak to the masks.",
+    "es": "El sigui, que se celebra cada sesenta años, partió de aldea en aldea hasta 1973. Para él unos pocos hombres aprenden el sigi so, lengua secreta de unos cientos de palabras, y hablan con las máscaras."
+   }
+  },
+  {
+   "y": 2013,
+   "t": {
+    "en": "Some twenty Dogon languages are told apart, and one stranger: Bangime, spoken by a few thousand at most in seven villages. It is related to no language known.",
+    "es": "Se distinguen unas veinte lenguas dogón, y una extraña: el bangime, hablado en siete aldeas por unos pocos miles de personas a lo sumo. No tiene ninguna lengua pariente conocida."
+   }
+  },
+  {
+   "y": 2019,
+   "t": {
+    "en": "War between armed groups and militias turned neighbours on each other. Some 160 Fula were killed at Ogossagou, Dogon villagers at Sobane Da. Most Fula fled the region.",
+    "es": "La guerra entre grupos armados y milicias enfrentó a los vecinos. En Ogossagou mataron a unos 160 fula; en Sobane Da, a aldeanos dogones. La mayoría de los fula huyó de la región."
+   }
+  },
+  {
+   "y": 2022,
+   "t": {
+    "en": "The census found that 91 in 100 people grew up with a Dogon language. Strangers from two ends of the plateau often need Jamsay, Tommo So or Bambara to talk.",
+    "es": "El censo halló que 91 de cada 100 personas crecieron en una lengua dogón. Dos desconocidos de extremos opuestos de la meseta suelen necesitar el jamsay, el tommo so o el bambara para entenderse."
+   }
+  }
+ ]
+},
+{
+ "id": "ml-hombori",
+ "name": {
+  "en": "Douentza and the Hombori Mountains",
+  "es": "Douentza y los montes de Hombori"
+ },
+ "adm": [
+  "MLI:Douentza"
+ ],
+ "home": "-500 dogon10 songhay10 unknown*; 500 dogon18 songhay22 unknown*; 1000 dogon30 songhay32 unknown*; 1400 songhay34 fula9 berber5 unknown14 dogon*; 1600 songhay28 fula22 berber8 dogon*; 1800 songhay17 fula33 berber9 dogon*; 1900 songhay15 fula35 berber8 manding2 dogon*; 1950 songhay13 fula33 berber7 manding4 dogon*; 2020 songhay8 fula25 berber6 manding13 dogon*",
+ "court": "-500 -; 1000 songhay; 1350 manding songhay; 1468 songhay; 1591 songhay fula; 1700 fula; 1894 french; 1960 french; 2020 french",
+ "written": "-500 -; 1550 arabic; 1820 arabic fula; 1894 french arabic; 2020 french",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Rock towers up to 600 m high rise from the plain here. People sheltered at their feet, by the springs; the Dogon and Songhay villages of today are their latest heirs.",
+    "es": "De la llanura se alzan aquí torres de roca de hasta 600 m. La gente se refugiaba al pie, junto a los manantiales; las aldeas dogón y songhay de hoy son sus últimas herederas."
+   }
+  },
+  {
+   "y": 1000,
+   "t": {
+    "en": "Songhay farmers held the foot of the rocks at Hombori. Their speech, Humburi Senni, was cut off from the river so early that people of Gao find it hard to follow.",
+    "es": "Agricultores songhay ocupaban el pie de las rocas de Hombori. Su habla, el humburi senni, se separó tan pronto de la del río que a la gente de Gao le cuesta seguirla."
+   }
+  },
+  {
+   "y": 1484,
+   "t": {
+    "en": "The Mossi, coming and going to raid the Niger, passed this way until Sonni Ali of Songhay drove them back. He took the mountains of the Dogon and Hombori too.",
+    "es": "Los mossi pasaban por aquí para saquear el Níger, hasta que Sonni Ali de Songhay los rechazó. También tomó las montañas de los dogones y de Hombori."
+   }
+  },
+  {
+   "y": 1700,
+   "t": {
+    "en": "Fula warrior chiefs ruled from Dalla and Boni. Their praise singers told their raids and duels in Fula, to the sound of a lute with three or four strings.",
+    "es": "Jefes guerreros fula gobernaban desde Dalla y Boni. Sus cantores contaban en fula incursiones y duelos, al son de un laúd de tres o cuatro cuerdas."
+   }
+  },
+  {
+   "y": 1914,
+   "t": {
+    "en": "After the rains of 1913 failed, hunger killed people from here to Lake Chad. Many of the former slaves of the Fula, the Riimaybe, left; those who stayed speak Fula like their old masters.",
+    "es": "Tras faltar las lluvias de 1913, el hambre mató desde aquí hasta el lago Chad. Muchos antiguos esclavos de los fula, los riimaybe, se fueron; los que se quedaron hablan fula, como sus viejos amos."
+   }
+  },
+  {
+   "y": 1984,
+   "t": {
+    "en": "Drought emptied the pastures, and Dogon farmers came down from the plateau to till the plain. The last desert elephants of Mali went on walking their circle between ponds.",
+    "es": "La sequía vació los pastos, y campesinos dogones bajaron de la meseta a cultivar la llanura. Los últimos elefantes del desierto de Malí siguieron su ronda de laguna en laguna."
+   }
+  },
+  {
+   "y": 2022,
+   "t": {
+    "en": "The census counted 48 in 100 with Dogon as mother tongue, 24 with Fula, 12 with Bambara and 7 with Songhay. War has closed most schools since 2012.",
+    "es": "El censo contó a 48 de cada 100 con el dogón como lengua materna, 24 con el fula, 12 con el bambara y 7 con el songhay. La guerra ha cerrado la mayoría de las escuelas desde 2012."
+   }
+  }
+ ]
+},
+{
+ "id": "ml-timbuktu",
+ "name": {
+  "en": "Timbuktu",
+  "es": "Tombuctú"
+ },
+ "adm": [
+  "MLI:Timbuktu"
+ ],
+ "home": "-500 berber15 songhay10 unknown*; 500 berber26 songhay26 soninke10 unknown*; 1000 berber35 soninke10 unknown17 songhay*; 1325 berber40 soninke6 manding5 fula3 songhay*; 1500 berber33 soninke3 manding3 fula6 songhay*; 1600 berber34 hassaniya3 manding2 fula7 songhay*; 1800 berber40 hassaniya6 fula7 songhay*; 1900 berber40 hassaniya7 fula7 songhay*; 1950 berber41 hassaniya6 fula6 songhay*; 2020 songhay43 hassaniya5 fula4 manding4 berber*",
+ "court": "-500 -; 1100 berber; 1325 manding berber; 1433 berber; 1468 songhay arabic; 1591 arabic songhay; 1660 songhay arabic; 1737 berber songhay; 1826 fula arabic; 1863 arabic berber; 1894 french; 1960 french; 2020 french",
+ "written": "-500 -; 1200 arabic; 1894 arabic french; 1960 french arabic; 2020 french arabic",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Lakes and mounds along the great bend were home to fishers and rice growers. The town of Timbuktu was more than a thousand years away.",
+    "es": "Junto a los lagos y montículos de la gran curva vivían pescadores y cultivadores de arroz. Para la ciudad de Tombuctú faltaban más de mil años."
+   }
+  },
+  {
+   "y": 1100,
+   "t": {
+    "en": "By tradition Tuareg herders left their things in a summer camp here with an old woman named Buktu, and Timbuktu grew around her well. Songhay became the language of its streets.",
+    "es": "Según la tradición, unos pastores tuareg dejaban aquí sus cosas, en un campamento de verano, al cuidado de una anciana, Buktu; en torno a su pozo creció Tombuctú. La lengua de sus calles fue el songhay."
+   }
+  },
+  {
+   "y": 1325,
+   "t": {
+    "en": "Mansa Musa came back from Mecca with as-Sahili, a poet from Granada, who is said to have built the mosque of Djinguereber. Salt and gold changed hands here, and soon books.",
+    "es": "Mansa Musa volvió de La Meca con as-Sahili, poeta de Granada, de quien se dice que construyó la mezquita de Djinguereber. Aquí cambiaban de manos la sal y el oro, y pronto los libros."
+   }
+  },
+  {
+   "y": 1526,
+   "t": {
+    "en": "Leo Africanus wrote that books sold here for more profit than any other goods. Teachers at Sankoré gave their lessons in Arabic and explained them in Songhay.",
+    "es": "León el Africano escribió que aquí los libros dejaban más ganancia que cualquier otra mercancía. Los maestros de Sankoré enseñaban en árabe y explicaban en songhay."
+   }
+  },
+  {
+   "y": 1591,
+   "t": {
+    "en": "An army from Morocco, led by Judar, a Spaniard by birth, broke Songhay with guns. Many soldiers spoke Spanish. Their children, the Arma, speak Songhay.",
+    "es": "Un ejército de Marruecos, al mando de Yuder, nacido en España, quebró Songhay con armas de fuego. Muchos soldados hablaban español. Sus descendientes, los arma, hablan songhay."
+   }
+  },
+  {
+   "y": 1593,
+   "t": {
+    "en": "The scholar Ahmad Baba was marched to Marrakesh in chains; the soldiers took 1,600 of his books. About 1655 al-Sa'di wrote the city's history in Arabic, the Tarikh al-Sudan.",
+    "es": "Al sabio Ahmad Baba lo llevaron encadenado a Marrakech; los soldados le quitaron 1600 libros. Hacia 1655, al-Sa'di escribió en árabe la historia de la ciudad, el Tarij al-Sudan."
+   }
+  },
+  {
+   "y": 1828,
+   "t": {
+    "en": "René Caillié, disguised as a Muslim, reached the city Europe dreamed of and found houses of mud. He had learned Arabic in Brakna to pass for an Egyptian.",
+    "es": "René Caillié, disfrazado de musulmán, llegó a la ciudad con que soñaba Europa y halló casas de barro. Había aprendido árabe en Brakna para hacerse pasar por egipcio."
+   }
+  },
+  {
+   "y": 2012,
+   "t": {
+    "en": "Armed men held the city and burned some 4,000 manuscripts. Librarians had already begun to smuggle hundreds of thousands out to Bamako in tin trunks.",
+    "es": "Hombres armados ocuparon la ciudad y quemaron unos 4000 manuscritos. Los bibliotecarios ya habían empezado a sacar cientos de miles, a escondidas, hacia Bamako en baúles de lata."
+   }
+  },
+  {
+   "y": 2022,
+   "t": {
+    "en": "In the region 43 in 100 grew up with Tuareg and 42 with Songhay. Ali Farka Touré, of Niafunké, sang in both, in Fula and in Bambara.",
+    "es": "En la región, 43 de cada 100 crecieron en tuareg y 42 en songhay. Ali Farka Touré, de Niafunké, cantaba en las dos lenguas, en fula y en bambara."
+   }
+  }
+ ]
+},
+{
+ "id": "ml-taoudenit",
+ "name": {
+  "en": "Araouane, Taghaza and Taoudenni",
+  "es": "Araouane, Taghaza y Taoudeni"
+ },
+ "adm": [
+  "MLI:Taoudénit"
+ ],
+ "home": "-500 berber40 unknown*; 500 berber84 unknown*; 1000 songhay2 soninke2 berber*; 1400 hassaniya6 songhay3 berber*; 1600 hassaniya28 songhay4 berber*; 1750 hassaniya54 songhay4 berber*; 1850 hassaniya70 songhay4 berber*; 1950 berber16 songhay4 hassaniya*; 2020 berber15 songhay4 manding5 hassaniya*",
+ "court": "-500 -; 1050 berber; 1540 songhay berber; 1591 arabic; 1700 hassaniya berber; 1902 french; 1960 french; 2020 french",
+ "written": "-500 -; 1050 arabic; 1902 arabic french; 1960 french arabic; 2020 french arabic",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "The lakes that had fed hippos and fishermen were salt flats now. A few Berber-speaking herders crossed what is one of the emptiest places on Earth.",
+    "es": "Los lagos que habían dado de comer a hipopótamos y pescadores eran ya salinas. Unos pocos pastores de lengua bereber cruzaban uno de los lugares más vacíos de la Tierra."
+   }
+  },
+  {
+   "y": 1352,
+   "t": {
+    "en": "At Taghaza Ibn Battuta slept in a house of salt blocks roofed with camel skins. Enslaved people of the Masufa Berbers dug the salt, and there was not a tree.",
+    "es": "En Taghaza, Ibn Battuta durmió en una casa de bloques de sal con techo de cuero de camello. La sal la cavaban esclavos de los bereberes masufa, y no había ni un árbol."
+   }
+  },
+  {
+   "y": 1585,
+   "t": {
+    "en": "The sultan of Morocco and the askia of Songhay fought over Taghaza, so miners moved south to a new pit, Taoudenni. Slabs from it still reach Timbuktu.",
+    "es": "El sultán de Marruecos y el askia de Songhay se disputaban Taghaza, así que los mineros se fueron más al sur, a una mina nueva: Taoudeni. Sus placas de sal llegan todavía a Tombuctú."
+   }
+  },
+  {
+   "y": 1790,
+   "t": {
+    "en": "Sidi al-Mukhtar of the Kunta, an Arab clan of scholars, settled disputes from the Senegal to the Aïr with letters. Pupils from all over the desert came to his tents to learn Arabic.",
+    "es": "Sidi al-Mujtar, de los kunta, clan árabe de sabios, resolvía con cartas pleitos desde el Senegal hasta el Aïr. A sus tiendas llegaban de todo el desierto discípulos para aprender árabe."
+   }
+  },
+  {
+   "y": 1906,
+   "t": {
+    "en": "The French counted camels in the azalai, the salt caravan, by the tens of thousands. Its Berabish guides named each dune and star in Hassaniya.",
+    "es": "Los franceses contaban por decenas de miles los camellos del azalai, la caravana de la sal. Sus guías berabich nombraban en hasanía cada duna y cada estrella."
+   }
+  },
+  {
+   "y": 1969,
+   "t": {
+    "en": "Taoudenni became a prison for the enemies of Mali's ruler, Moussa Traoré. Fallen ministers and officers dug clay there; few came home before it closed in 1988.",
+    "es": "Taoudeni fue prisión para los enemigos del gobernante de Malí, Moussa Traoré. Ministros y oficiales caídos cavaban barro allí; pocos volvieron a casa antes de que cerrara en 1988."
+   }
+  },
+  {
+   "y": 2022,
+   "t": {
+    "en": "A region bigger than Italy, with 100,000 people. In the census three in four gave Hassaniya, or \"Arabic\", as mother tongue, and one in seven Tuareg.",
+    "es": "Una región mayor que Italia, con 100 000 personas. En el censo, tres de cada cuatro dieron como lengua materna el hasanía, o \"árabe\", y una de cada siete el tuareg."
+   }
+  }
+ ]
+},
+{
+ "id": "ml-gao",
+ "name": {
+  "en": "Gao",
+  "es": "Gao"
+ },
+ "adm": [
+  "MLI:Gao"
+ ],
+ "home": "-500 songhay25 berber8 unknown*; 500 songhay52 berber20 unknown*; 900 berber29 unknown5 songhay*; 1350 berber28 manding4 songhay*; 1550 berber24 fula2 songhay*; 1700 berber36 fula2 songhay*; 1850 berber38 fula2 hassaniya3 songhay*; 1950 berber33 fula2 hassaniya5 songhay*; 2020 berber33 manding4 hassaniya6 songhay*",
+ "court": "-500 -; 700 songhay; 1080 songhay arabic; 1300 manding songhay; 1430 songhay; 1493 songhay arabic; 1591 arabic songhay; 1660 songhay; 1770 berber songhay; 1898 french; 1960 french; 2020 french",
+ "written": "-500 -; 1042 arabic; 1898 french arabic; 2020 french",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Along the river lived the Sorko, who fished and hunted hippos, and farmers of rice and millet. Songhay probably spread upstream from here with their boats.",
+    "es": "En el río vivían los sorko, que pescaban y cazaban hipopótamos, y agricultores de arroz y mijo. Probablemente el songhay subió río arriba desde aquí con sus barcas."
+   }
+  },
+  {
+   "y": 872,
+   "t": {
+    "en": "The Arab historian al-Ya'qubi heard of Kawkaw, that is Gao, as the greatest kingdom of the Sudan, \"land of the Blacks\": many kings obeyed it. Its money was salt, says a later writer.",
+    "es": "El historiador árabe al-Yaqubi oyó hablar de Kawkaw, es decir Gao, como el mayor reino del Sudán, \"tierra de los negros\": muchos reyes le obedecían. Su moneda era la sal, dice un autor posterior."
+   }
+  },
+  {
+   "y": 1100,
+   "t": {
+    "en": "Tombstones of marble carved in Almería, in Spain, crossed the desert for the kings of Gao, and one for a queen. They are among the first writing of West Africa, in Arabic.",
+    "es": "Lápidas de mármol labradas en Almería, en España, cruzaron el desierto para los reyes de Gao, y una para una reina. Están entre los primeros escritos de África occidental, en árabe."
+   }
+  },
+  {
+   "y": 1493,
+   "t": {
+    "en": "Muhammad Ture took the throne as askia. His tomb, a stepped pyramid of mud bristling with sticks, stands in Gao. He ruled in Songhay and wrote in Arabic, as far as the Aïr.",
+    "es": "Muhammad Ture tomó el trono como askia. Su tumba, una pirámide escalonada de barro erizada de palos, sigue en Gao. Gobernó en songhay y escribió en árabe, hasta el Aïr."
+   }
+  },
+  {
+   "y": 1591,
+   "t": {
+    "en": "At Tondibi, near Gao, cattle driven at the Moroccan guns turned and trampled Songhay's own army. Gao, once the greater city, dwindled to a village.",
+    "es": "En Tondibi, cerca de Gao, los bueyes lanzados contra los fusiles marroquíes dieron vuelta y arrollaron al propio ejército songhay. Gao, antes la ciudad mayor, se redujo a una aldea."
+   }
+  },
+  {
+   "y": 1770,
+   "t": {
+    "en": "Iwellemmedan Tuareg took Gao and became lords of the river. Farmers paid them in grain, yet the villages kept Koyraboro Senni, \"the townspeople's language\".",
+    "es": "Los tuareg iwellemmedan tomaron Gao y fueron los señores del río. Los campesinos les pagaban en grano, pero las aldeas conservaron el koyraboro senni, \"lengua de la gente del pueblo\"."
+   }
+  },
+  {
+   "y": 2012,
+   "t": {
+    "en": "Tuareg rebels declared a state of Azawad, and men of other armed groups soon took Gao from them. When television and music were banned, young people protested in the streets.",
+    "es": "Rebeldes tuareg proclamaron un estado, el Azawad, y hombres de otros grupos armados pronto les quitaron Gao. Cuando prohibieron la televisión y la música, los jóvenes protestaron en las calles."
+   }
+  },
+  {
+   "y": 2022,
+   "t": {
+    "en": "In the census 55 in 100 gave Songhay as mother tongue and 33 Tuareg.",
+    "es": "En el censo, 55 de cada 100 dieron como lengua materna el songhay y 33 el tuareg."
+   }
+  }
+ ]
+},
+{
+ "id": "ml-adagh",
+ "name": {
+  "en": "The Adagh and Ménaka",
+  "es": "El Adagh y Ménaka"
+ },
+ "adm": [
+  "MLI:Kidal",
+  "MLI:Ménaka"
+ ],
+ "home": "-500 berber30 unknown*; 300 berber60 unknown*; 700 songhay5 unknown7 berber*; 1000 songhay6 berber*; 1400 songhay8 berber*; 1700 songhay8 berber*; 1900 songhay8 hassaniya4 berber*; 1950 songhay8 hassaniya4 berber*; 2020 songhay9 hassaniya5 manding4 berber*",
+ "court": "-500 -; 700 berber; 1903 french berber; 1960 french; 2020 french",
+ "written": "-500 -; 300 berber; 1011 arabic berber; 1903 arabic berber french; 1960 french berber arabic; 2020 french berber arabic",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Men with spears, horses and ostriches are pecked into the rocks of these hills. Berber speakers were settling among older peoples whose languages left no trace.",
+    "es": "En las rocas de estos cerros hay grabados hombres con lanzas, caballos y avestruces. Gente de lengua bereber se instalaba entre pueblos más antiguos, cuyas lenguas no dejaron rastro."
+   }
+  },
+  {
+   "y": 1013,
+   "t": {
+    "en": "On a cliff by the market of Tadmekka someone carved a line in Arabic with its date. With one of 1011 it is the oldest dated writing known in West Africa. Tifinagh letters stand close by.",
+    "es": "En un risco junto al mercado de Tadmekka alguien grabó una línea en árabe con su fecha. Con otra de 1011, es la escritura fechada más antigua que se conoce en África occidental. Cerca hay letras tifinagh."
+   }
+  },
+  {
+   "y": 1068,
+   "t": {
+    "en": "The gold coins of Tadmekka were called \"bald\", al-Bakri says, as nothing was stamped on them. Its people veiled their faces, and he thought its city finer than Ghana or Gao.",
+    "es": "A las monedas de oro de Tadmekka las llamaban \"calvas\", dice al-Bakri, porque no llevaban sello. Su gente se velaba el rostro, y la ciudad le parecía mejor que Ghana o Gao."
+   }
+  },
+  {
+   "y": 1650,
+   "t": {
+    "en": "The town had long been empty. Its scholars, the Kel Essuk, taught Arabic from tent to tent, while mothers taught children Tifinagh with a finger in the sand.",
+    "es": "La ciudad llevaba mucho tiempo vacía. Sus sabios, los kel essuk, enseñaban árabe de tienda en tienda, mientras las madres enseñaban a los niños el tifinagh con el dedo en la arena."
+   }
+  },
+  {
+   "y": 1916,
+   "t": {
+    "en": "Firhoun, chief of the Iwellemmedan of Ménaka, rose against the French, who killed hundreds of his people at Anderamboukane. He died that June.",
+    "es": "Firhoun, jefe de los iwellemmedan de Ménaka, se alzó contra los franceses, que mataron a cientos de los suyos en Anderamboukane. Él murió en junio."
+   }
+  },
+  {
+   "y": 1963,
+   "t": {
+    "en": "Tuareg of Kidal rebelled against the new state of Mali; the army shot men, killed herds and poisoned wells. Many children grew up in exile in Algeria and Libya.",
+    "es": "Los tuareg de Kidal se rebelaron contra el nuevo estado de Malí; el ejército fusiló a hombres, mató rebaños y envenenó pozos. Muchos niños crecieron en el exilio, en Argelia y Libia."
+   }
+  },
+  {
+   "y": 1982,
+   "t": {
+    "en": "Exiles from here in Tamanrasset and Libya's camps made songs in Tuareg with electric guitars. Their cassettes passed from hand to hand; the band is called Tinariwen, \"deserts\".",
+    "es": "Exiliados de aquí, en Tamanrasset y en campamentos de Libia, hicieron canciones en tuareg con guitarras eléctricas. Sus casetes corrían de mano en mano; el grupo se llama Tinariwen, \"desiertos\"."
+   }
+  },
+  {
+   "y": 2022,
+   "t": {
+    "en": "Tuareg is the mother tongue of 83 in 100 people in Kidal and 75 in Ménaka. The Idaksahak, herders of Ménaka, speak a Songhay so mixed with Tuareg that no one else follows it.",
+    "es": "El tuareg es la lengua materna de 83 de cada 100 personas en Kidal y de 75 en Ménaka. Los idaksahak, pastores de Ménaka, hablan un songhay tan mezclado con tuareg que nadie más lo sigue."
+   }
+  }
+ ]
+},
+{
+ "id": "bf-yatenga",
+ "name": {
+  "en": "Yatenga and the Kurumba",
+  "es": "Yatenga y los kurumba"
+ },
+ "adm": [
+  "BFA:Yatenga",
+  "BFA:Zondoma",
+  "BFA:Loroum",
+  "BFA:Bam"
+ ],
+ "home": "-500 senufo15 dogon15 unknown*; 500 senufo25 dogon23 unknown*; 1000 senufo38 dogon36 unknown*; 1400 dogon38 mossi6 unknown8 senufo*; 1540 dogon25 mossi26 fula4 senufo*; 1700 senufo25 dogon5 fula8 mossi*; 1850 senufo10 fula9 mossi*; 1900 senufo7 fula9 mossi*; 1950 senufo4 fula9 mossi*; 2020 senufo2 fula8 mossi*",
+ "court": "-500 -; 1000 senufo; 1540 mossi; 1895 french mossi; 1960 french; 2020 french",
+ "written": "-500 -; 1800 arabic; 1895 french arabic; 1960 french; 1980 french mossi; 2020 french mossi",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Smiths and millet farmers lived on these dry plains. Later peoples tell of Kibse, that is Dogon, and Kurumba before them; what was spoken this early nobody knows.",
+    "es": "En estas llanuras secas vivían herreros y agricultores de mijo. Los pueblos posteriores recuerdan a los kibse, es decir dogones, y a los kurumba; qué se hablaba tan temprano no lo sabe nadie."
+   }
+  },
+  {
+   "y": 1540,
+   "t": {
+    "en": "By tradition Naaba Yadega, a Mossi prince passed over for the throne, rode north and founded Yatenga. Most Dogon left for the cliffs in the north; the Kurumba stayed as priests of the earth.",
+    "es": "Naaba Yadega, príncipe mossi que perdió un trono, según la tradición, fundó al norte su reino, Yatenga. La mayoría de los dogones se fue a los acantilados; los kurumba quedaron como sacerdotes de la tierra."
+   }
+  },
+  {
+   "y": 1760,
+   "t": {
+    "en": "Naaba Kango made Ouahigouya his capital: the name means \"come and bow\" in Mooré. Yarse traders, once Manding speakers, now sold salt and cloth in Mooré.",
+    "es": "Naaba Kango hizo de Ouahigouya su capital: el nombre quiere decir en mooré \"ven a inclinarte\". Los mercaderes yarse, antes de lengua mandinga, vendían ya sal y telas en mooré."
+   }
+  },
+  {
+   "y": 1895,
+   "t": {
+    "en": "In the middle of a war between two royal houses, Naaba Baongo signed a treaty with France, the first of the Mossi kings to do so. He was killed in battle within weeks.",
+    "es": "En plena guerra entre dos casas reales, Naaba Baongo firmó un tratado con Francia, el primero de los reyes mossi en hacerlo. A las pocas semanas murió en combate."
+   }
+  },
+  {
+   "y": 1935,
+   "t": {
+    "en": "Kurumfé, the Kurumba tongue, was yielding to Mooré village by village. Its speakers still dance with tall antelope masks, and count some tens of thousands, mostly to the north.",
+    "es": "El kurumfé, la lengua de los kurumba, cedía ante el mooré aldea por aldea. Sus hablantes bailan aún con altas máscaras de antílope y son unas decenas de miles, la mayoría más al norte."
+   }
+  },
+  {
+   "y": 1967,
+   "t": {
+    "en": "Bernard Lédéa Ouédraogo turned the kombi-naam, old Mossi age groups, into farmers' unions, with the motto of \"development without harm\". They met, and learned to read, in Mooré.",
+    "es": "Bernard Lédéa Ouédraogo convirtió los kombi-naam, antiguas hermandades juveniles mossi, en uniones campesinas, con el lema \"desarrollar sin dañar\". Se reunían y aprendían a leer en mooré."
+   }
+  },
+  {
+   "y": 1980,
+   "t": {
+    "en": "After the droughts Yacouba Sawadogo dug zaï, planting pits, and filled them with dung before the rain. The method went round the world under its Mooré name.",
+    "es": "Tras las sequías, Yacouba Sawadogo cavó zaï, hoyos de siembra que se llenan de estiércol antes de la lluvia. El método dio la vuelta al mundo con su nombre mooré."
+   }
+  },
+  {
+   "y": 2019,
+   "t": {
+    "en": "War came down from the north. Ouahigouya filled with families who had fled, Fula and Mooré speakers alike, and hundreds of schools closed.",
+    "es": "La guerra bajó del norte. Ouahigouya se llenó de familias huidas, tanto de lengua fula como mooré, y cerraron cientos de escuelas."
+   }
+  }
+ ]
+},
+{
+ "id": "bf-ouagadougou",
+ "name": {
+  "en": "Ouagadougou and the Mossi Plateau",
+  "es": "Uagadugú y la meseta mossi"
+ },
+ "adm": [
+  "BFA:Kadiogo",
+  "BFA:Oubritenga",
+  "BFA:Kourwéogo",
+  "BFA:Bazèga",
+  "BFA:Boulkiemdé",
+  "BFA:Passoré",
+  "BFA:Sanmatenga",
+  "BFA:Namentenga",
+  "BFA:Ganzourgou",
+  "BFA:Zoundwéogo"
+ ],
+ "home": "-500 senufo15 unknown*; 500 senufo28 unknown*; 1000 senufo50 dogon6 unknown*; 1300 mossi9 dogon8 unknown26 senufo*; 1495 mossi35 dogon5 mande-other3 senufo*; 1650 senufo24 fula3 mande-other2 mossi*; 1800 senufo6 fula4 mossi*; 1900 senufo3 fula4 mossi*; 1950 fula4 manding2 mossi*; 2020 fula4 french4 manding2 mossi*",
+ "court": "-500 -; 1495 mossi; 1896 french mossi; 1960 french; 2020 french",
+ "written": "-500 -; 1800 arabic; 1896 french arabic; 1901 french mossi; 2020 french mossi",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "West of here iron was being smelted already. On this plateau clay furnaces of the last thousand years still stand, as at Tiwêga, near Kaya. What the first smiths spoke nobody knows.",
+    "es": "Al oeste de aquí ya se fundía hierro. En esta meseta siguen en pie hornos de arcilla del último milenio, como en Tiwêga, cerca de Kaya. Qué hablaban los primeros herreros no lo sabe nadie."
+   }
+  },
+  {
+   "y": 1495,
+   "t": {
+    "en": "About now, tradition says, Naaba Oubri and his horsemen came from Tenkodogo and made themselves lords of the plateau. The older farmers kept the rites of the earth and learned Mooré.",
+    "es": "Por estas fechas, dice la tradición, Naaba Oubri y sus jinetes vinieron de Tenkodogo y se hicieron señores de la meseta. Los antiguos campesinos conservaron los ritos de la tierra y aprendieron mooré."
+   }
+  },
+  {
+   "y": 1700,
+   "t": {
+    "en": "The kings' history was drummed as well as told: Mooré has high and low tones, and the bendré, a drum of gourd and skin, speaks them. At court it recited 20 and more kings by their names.",
+    "es": "La historia de los reyes se contaba y se tamborileaba: el mooré tiene tonos altos y bajos, y el bendré, tambor de calabaza y cuero, los dice. En la corte recitaba más de 20 reyes por su nombre."
+   }
+  },
+  {
+   "y": 1896,
+   "t": {
+    "en": "Lieutenant Voulet took Ouagadougou and set it on fire. Naaba Wobgo, \"the elephant\", fled south and never gave in; the French crowned his brother in his place.",
+    "es": "El teniente Voulet tomó Uagadugú y la incendió. Naaba Wobgo, \"el elefante\", huyó al sur y nunca se rindió; los franceses coronaron en su lugar a su hermano."
+   }
+  },
+  {
+   "y": 1901,
+   "t": {
+    "en": "The White Fathers came to Ouagadougou, preached in Mooré and printed catechisms and a grammar. The colony's own schools allowed only French.",
+    "es": "Los Padres Blancos llegaron a Uagadugú, predicaron en mooré e imprimieron catecismos y una gramática. Las escuelas de la colonia solo admitían el francés."
+   }
+  },
+  {
+   "y": 1932,
+   "t": {
+    "en": "France split Upper Volta among its neighbours to send Mossi workers to the plantations and rails of the Ivory Coast. It was put together again in 1947, but the road south stayed open.",
+    "es": "Francia repartió el Alto Volta entre sus vecinos para enviar obreros mossi a las plantaciones y vías de Costa de Marfil. Lo recompuso en 1947, pero el camino al sur siguió abierto."
+   }
+  },
+  {
+   "y": 1984,
+   "t": {
+    "en": "Thomas Sankara gave the country a name in its own languages: Burkina, \"upright people\", is Mooré, Faso, \"father's house\", Dyula, and the -bè of Burkinabè is Fula.",
+    "es": "Thomas Sankara dio al país un nombre en sus propias lenguas: Burkina, \"gente íntegra\", es mooré; Faso, \"casa del padre\", es diula, y el -bè de burkinabè es fula."
+   }
+  },
+  {
+   "y": 2019,
+   "t": {
+    "en": "The census: 53 in 100 people of the country speak Mooré at home and 2 French, mostly in Ouagadougou. In 2023 the national languages were made official, and French a working language.",
+    "es": "El censo: 53 de cada 100 personas del país hablan mooré en casa y 2 francés, sobre todo en Uagadugú. En 2023 las lenguas nacionales pasaron a ser oficiales, y el francés, lengua de trabajo."
+   }
+  }
+ ]
+},
+{
+ "id": "bf-tenkodogo",
+ "name": {
+  "en": "Tenkodogo and the Bissa",
+  "es": "Tenkodogo y los bissa"
+ },
+ "adm": [
+  "BFA:Boulgou",
+  "BFA:Koulpélogo",
+  "BFA:Kouritenga"
+ ],
+ "home": "-500 senufo15 mande-other15 unknown*; 500 senufo25 mande-other31 unknown*; 1000 senufo30 unknown20 mande-other*; 1400 senufo25 mossi15 unknown4 mande-other*; 1600 mossi36 senufo13 fula3 mande-other*; 1800 mande-other42 senufo6 fula5 mossi*; 1900 mande-other40 senufo5 fula6 mossi*; 1950 mande-other37 senufo4 fula6 mossi*; 2020 mande-other34 senufo3 fula7 mossi*",
+ "court": "-500 -; 1400 mossi mande-other; 1650 mossi; 1897 french mossi; 1960 french; 2020 french",
+ "written": "-500 -; 1800 arabic; 1897 french arabic; 1900 french mossi; 2020 french mossi",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Bissa, spoken here, has its nearest kin far off: Samo in the north-west and Busa in Nigeria. Its forebears probably came east in small groups, in an age no story reaches.",
+    "es": "El bissa, que se habla aquí, tiene lejos a sus parientes más cercanos: el samo al noroeste y el busa en Nigeria. Sus antepasados vinieron quizá en pequeños grupos, en una época que ningún relato alcanza."
+   }
+  },
+  {
+   "y": 1400,
+   "t": {
+    "en": "The Mossi tell of Yennenga, a princess of Dagomba who rode off on her stallion and met a Mande hunter, Rialé. Their son was called Ouedraogo, \"stallion\"; half the country bears the name.",
+    "es": "Los mossi cuentan de Yennenga, princesa de Dagomba que huyó en su semental y halló a un cazador mandé, Rialé. Su hijo se llamó Ouedraogo, \"semental\"; medio país lleva ese apellido."
+   }
+  },
+  {
+   "y": 1600,
+   "t": {
+    "en": "Tenkodogo, \"old land\" in Mooré, was the eldest of the Mossi kingdoms, and a small one. Bissa farmers around it kept their own chiefs and speech.",
+    "es": "Tenkodogo, \"tierra vieja\" en mooré, era el mayor en edad de los reinos mossi, y uno pequeño. Los campesinos bissa de alrededor conservaron sus jefes y su lengua."
+   }
+  },
+  {
+   "y": 1900,
+   "t": {
+    "en": "The White Fathers founded their first mission of the country at Koupéla, in January, among Mooré speakers. A cathedral stands there now, and the country's first cardinal was a Mossi.",
+    "es": "Los Padres Blancos fundaron en enero, en Koupéla, la primera misión del país, entre gente de lengua mooré. Hoy hay allí una catedral, y el primer cardenal del país fue un mossi."
+   }
+  },
+  {
+   "y": 1957,
+   "t": {
+    "en": "The Bissa boundary with Ghana was a line on a map: families in Garango and Bawku went on sharing funerals and markets. South of it they are called Busanga.",
+    "es": "El límite de los bissa con Ghana era una raya en el mapa: familias de Garango y Bawku siguieron compartiendo funerales y mercados. Al sur de la raya los llaman busanga."
+   }
+  },
+  {
+   "y": 1985,
+   "t": {
+    "en": "Young Bissa of Béguédo went to pick tomatoes near Naples and Foggia, and sent for their brothers. The town, full of tiled villas, is called \"little Italy\", and many greet with \"ciao\".",
+    "es": "Jóvenes bissa de Béguédo se fueron a cosechar tomates cerca de Nápoles y Foggia, y llamaron a sus hermanos. Al pueblo, lleno de casas de teja, le dicen \"la pequeña Italia\", y muchos saludan con \"ciao\"."
+   }
+  },
+  {
+   "y": 2006,
+   "t": {
+    "en": "The census found 63 in 100 people of Boulgou speaking Bissa at home. In Kouritenga, next door, it was one in 100, and Mooré 92.",
+    "es": "El censo halló que 63 de cada 100 personas de Boulgou hablaban bissa en casa. En la vecina Kouritenga era una de cada 100, y 92 hablaban mooré."
+   }
+  }
+ ]
+},
+{
+ "id": "bf-samo",
+ "name": {
+  "en": "Samo Country",
+  "es": "País samo"
+ },
+ "adm": [
+  "BFA:Sourou",
+  "BFA:Nayala"
+ ],
+ "home": "-500 mande-other25 unknown*; 500 mande-other46 dogon10 unknown*; 1000 dogon12 unknown18 mande-other*; 1400 dogon8 manding5 unknown6 mande-other*; 1650 manding8 mossi8 fula4 mande-other*; 1800 manding10 mossi11 fula5 mande-other*; 1950 manding11 mossi16 fula6 mande-other*; 2020 manding18 mossi23 fula5 senufo3 mande-other*",
+ "court": "-500 -; 1000 mande-other; 1896 french; 1960 french; 2020 french",
+ "written": "-500 -; 1896 french; 1950 french mande-other; 2020 french",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Villages by the marshes of the Sourou. The Samo languages belong to the Mande family but split from Manding thousands of years ago: a Samo and a Bambara can't follow each other at all.",
+    "es": "Aldeas junto a los pantanos del Sourou. Las lenguas samo son de la familia mandé, pero se separaron del mandinga hace miles de años: un samo y un bambara no se entienden en absoluto."
+   }
+  },
+  {
+   "y": 1000,
+   "t": {
+    "en": "No king, no capital: each Samo village had its masters of the earth and of the rain. From one valley to the next people already found each other hard to understand.",
+    "es": "Ni rey ni capital: cada aldea samo tenía sus señores de la tierra y de la lluvia. De un valle a otro la gente ya se entendía a duras penas."
+   }
+  },
+  {
+   "y": 1650,
+   "t": {
+    "en": "The horsemen of Yatenga raided for grain and captives. The Samo fought back with poisoned arrows behind tight mud walls, but Mooré crept in on the eastern side.",
+    "es": "Los jinetes de Yatenga atacaban por grano y cautivos. Los samo respondían con flechas envenenadas tras apretados muros de barro, pero el mooré fue entrando por el este."
+   }
+  },
+  {
+   "y": 1913,
+   "t": {
+    "en": "The White Fathers opened a mission at Toma. Their first helper was Alfred Diban, a Samo who had been sold as a slave in the north and had escaped on foot.",
+    "es": "Los Padres Blancos abrieron una misión en Toma. Su primer ayudante fue Alfred Diban, un samo que había sido vendido como esclavo en el norte y había escapado a pie."
+   }
+  },
+  {
+   "y": 1922,
+   "t": {
+    "en": "Diban's son Joseph Ki-Zerbo was born at Toma. In 1956 he was the first African to win France's top degree for history teachers; later he edited volume I of UNESCO's History of Africa.",
+    "es": "En Toma nació el hijo de Diban, Joseph Ki-Zerbo. En 1956 fue el primer africano que ganó en Francia la agregación de historia, y luego dirigió el tomo I de la Historia de África de la UNESCO."
+   }
+  },
+  {
+   "y": 1985,
+   "t": {
+    "en": "The valley of the Sourou was dammed for rice, onions and maize. Settlers from the dry Mossi plateau came for plots, and Dyula was the language they all bargained in.",
+    "es": "Represaron el valle del Sourou para arroz, cebolla y maíz. Llegaron por parcelas colonos de la seca meseta mossi, y todos regateaban en diula."
+   }
+  },
+  {
+   "y": 2006,
+   "t": {
+    "en": "By the census about half the people of Sourou and Nayala spoke one of the Samo languages at home, 22 in 100 Mooré and 11 Dyula or its sister Dafing.",
+    "es": "Según el censo, cerca de la mitad de la gente de Sourou y Nayala hablaba en casa una de las lenguas samo, 22 de cada 100 mooré y 11 diula o su hermano el dafing."
+   }
+  }
+ ]
+},
+{
+ "id": "bf-mouhoun",
+ "name": {
+  "en": "Bend of the Mouhoun",
+  "es": "Curva del Mouhoun"
+ },
+ "adm": [
+  "BFA:Kossi",
+  "BFA:Banwa",
+  "BFA:Mouhoun",
+  "BFA:Balé"
+ ],
+ "home": "-500 senufo30 unknown*; 500 mande-other10 unknown35 senufo*; 1000 mande-other12 manding3 unknown13 senufo*; 1400 mande-other13 manding13 fula2 senufo*; 1700 mande-other11 manding24 fula7 senufo*; 1850 mande-other10 manding28 fula9 senufo*; 1914 mossi3 mande-other9 manding28 fula9 senufo*; 1950 mossi10 mande-other8 manding29 fula8 senufo*; 1985 mossi24 mande-other8 manding26 fula8 senufo*; 2020 senufo28 mande-other7 manding27 fula7 mossi*",
+ "court": "-500 -; 1000 senufo; 1700 senufo manding; 1896 french; 1960 french; 2020 french",
+ "written": "-500 -; 1750 arabic; 1896 french arabic; 1960 french; 2020 french",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "At Douroula people were smelting iron by the 8th century BC, among the first in West Africa. The Bwa who live around it speak a Gur language, but nobody can say what the smelters spoke.",
+    "es": "En Douroula ya se fundía hierro en el siglo VIII a. C., de lo más antiguo de África occidental. Los bwa que viven alrededor hablan una lengua gur, pero nadie sabe qué hablaban los herreros."
+   }
+  },
+  {
+   "y": 1300,
+   "t": {
+    "en": "Marka traders and weavers settled among the Bwa. They were of Soninke descent, by their own account, and spoke a Manding; their cotton cloth, indigo and white, went far.",
+    "es": "Entre los bwa se asentaron mercaderes y tejedores marka. Eran de origen soninké, según ellos mismos, y hablaban una lengua mandinga; sus telas de algodón, blancas y añil, llegaban lejos."
+   }
+  },
+  {
+   "y": 1700,
+   "t": {
+    "en": "Bwa and Bobo carvers made masks of leaves, then of wood, that dance after the harvest. They stand for a spirit, Do, and speak in a voice that the uninitiated aren't meant to understand.",
+    "es": "Los bwa y los bobo hacían máscaras de hojas, y luego de madera, que bailan tras la cosecha. Representan a un espíritu, Do, y hablan con una voz que los no iniciados no deben entender."
+   }
+  },
+  {
+   "y": 1850,
+   "t": {
+    "en": "Mamadou Karantao, a Marka cleric back from Mecca, waged holy war on the Bwa and Ko and founded Ouahabou. The mosque in mud brick is still in use.",
+    "es": "Mamadou Karantao, clérigo marka que volvía de La Meca, hizo la guerra santa a los bwa y los ko y fundó Ouahabou. Su mezquita de adobe sigue en uso."
+   }
+  },
+  {
+   "y": 1915,
+   "t": {
+    "en": "At Bouna, a Marka village, elders swore on the shrines to give no more sons to France. Bwa, Bobo, Samo and Marka rose together; over 100 villages were razed and some 30,000 people killed.",
+    "es": "En Bouna, aldea marka, los ancianos juraron ante los altares no dar más hijos a Francia. Se alzaron juntos bwa, bobo, samo y marka; más de 100 aldeas fueron arrasadas y murieron unas 30 000 personas."
+   }
+  },
+  {
+   "y": 1962,
+   "t": {
+    "en": "Nazi Boni, a Bwa politician, published Crépuscule des temps anciens, the first novel of the country. It is written in French, about the Bwa before the war of 1915.",
+    "es": "Nazi Boni, político bwa, publicó Crépuscule des temps anciens, la primera novela del país. Está escrita en francés y trata de los bwa antes de la guerra de 1915."
+   }
+  },
+  {
+   "y": 1980,
+   "t": {
+    "en": "Mossi families driven out by drought cleared the bush here for cotton, tens of thousands of them. The people who had received them could soon hear more Mooré than Bwamu.",
+    "es": "Decenas de miles de mossi, empujados por la sequía, abrieron aquí el monte para sembrar algodón. Los que los recibieron pronto oían más mooré que bwamu."
+   }
+  },
+  {
+   "y": 2006,
+   "t": {
+    "en": "By the census 30 in 100 people of the four provinces spoke Mooré at home, 20 Bwamu, 17 Dyula or Dafing, 7 Fula and 3 Bobo. Few corners of the country are so evenly mixed.",
+    "es": "Según el censo, en las cuatro provincias 30 de cada 100 personas hablaban en casa mooré, 20 bwamu, 17 diula o dafing, 7 fula y 3 bobo. Pocos rincones del país están tan repartidos."
+   }
+  }
+ ]
+},
+{
+ "id": "bf-bobo",
+ "name": {
+  "en": "Bobo-Dioulasso",
+  "es": "Bobo-Dioulasso"
+ },
+ "adm": [
+  "BFA:Houet",
+  "BFA:Kénédougou",
+  "BFA:Tuy"
+ ],
+ "home": "-500 senufo25 mande-other20 unknown*; 500 senufo35 mande-other36 unknown*; 1000 senufo43 unknown11 mande-other*; 1400 senufo45 manding5 mande-other*; 1700 senufo43 manding12 mande-other*; 1800 senufo41 manding16 fula2 mande-other*; 1900 senufo38 manding20 fula3 mande-other*; 1950 mande-other31 senufo30 mossi9 fula3 manding*; 1985 mossi25 mande-other20 senufo22 fula4 manding*; 2020 mossi31 senufo19 mande-other13 fula5 manding*",
+ "court": "-500 -; 1000 mande-other senufo; 1714 manding; 1897 french; 1960 french; 2020 french",
+ "written": "-500 -; 1714 arabic; 1897 french arabic; 1960 french; 2020 french",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Bobo, a Mande language, met the Gur languages here. By the springs of Dafra lived, and live, catfish that nobody may kill: they are ancestors.",
+    "es": "El bobo, lengua mandé, se encontró aquí con las lenguas gur. En los manantiales de Dafra vivían, y viven, unos bagres que nadie puede matar: son antepasados."
+   }
+  },
+  {
+   "y": 1400,
+   "t": {
+    "en": "Two Bobo villages by the stream Houet grew into Sya. The Dyula, Manding-speaking traders, came for its kola nuts and gold and called it \"house of the Bobo-Dyula\", Bobo-Dioulasso.",
+    "es": "Dos aldeas bobo junto al arroyo Houet crecieron hasta ser Sya. Los diula, mercaderes de lengua mandinga, venían por nuez de cola y oro y la llamaron \"casa de los bobo-diula\", Bobo-Dioulasso."
+   }
+  },
+  {
+   "y": 1714,
+   "t": {
+    "en": "Famagan Ouattara, of the ruling house of Kong, led horsemen here and stayed. With Zara and Dyula merchants his heirs ran the market, and Dyula became everybody's second language.",
+    "es": "Famagan Ouattara, de la casa reinante de Kong, trajo aquí a sus jinetes y se quedó. Con los mercaderes zara y diula, sus herederos manejaron el mercado, y el diula fue la segunda lengua de todos."
+   }
+  },
+  {
+   "y": 1880,
+   "t": {
+    "en": "Bobo-Dioulasso built its great mosque of mud and wood, prickly with beams. Bobo, Dyula and Zara raised it together, and it still stands in the old town.",
+    "es": "Bobo-Dioulasso levantó su gran mezquita de barro y madera, erizada de vigas. La construyeron juntos bobo, diula y zara, y sigue en pie en la ciudad vieja."
+   }
+  },
+  {
+   "y": 1897,
+   "t": {
+    "en": "The French shelled Noumoudara and killed its chief Amoro and hundreds of Tiefo. The Tiefo went over to Dyula; in the 2010s linguists recorded the last few speakers of their northern tongue.",
+    "es": "Los franceses bombardearon Noumoudara y mataron a su jefe Amoro y a cientos de tiefo. Los tiefo pasaron al diula; hacia 2010 los lingüistas grabaron a los últimos hablantes de su lengua del norte."
+   }
+  },
+  {
+   "y": 1934,
+   "t": {
+    "en": "The railway from Abidjan reached Bobo-Dioulasso, capital of trade of the Upper Volta. Dyula, the language of its market, became that of barracks and workshops too.",
+    "es": "El tren de Abiyán llegó a Bobo-Dioulasso, capital comercial del Alto Volta. El diula, lengua de su mercado, lo fue también de cuarteles y talleres."
+   }
+  },
+  {
+   "y": 2006,
+   "t": {
+    "en": "By the census 30 in 100 people of the three provinces spoke Mooré at home, 27 Dyula and 11 Bobo, whose land this was. Among people aged 15 to 39 Dyula came first.",
+    "es": "Según el censo, 30 de cada 100 personas de las tres provincias hablaban mooré en casa, 27 diula y 11 bobo, la lengua del lugar. Entre los de 15 a 39 años, el diula iba primero."
+   }
+  },
+  {
+   "y": 2018,
+   "t": {
+    "en": "Linguists showed how the Sambla talk with a balafon: three players at a feast tease guests and ask for coins by playing the tones of Seenku, their Mande language.",
+    "es": "Los lingüistas mostraron cómo los sambla hablan con un balafón: en la fiesta, los músicos bromean con los invitados y piden monedas tocando los tonos del seenku, su lengua mandé."
+   }
+  }
+ ]
+},
+{
+ "id": "bf-banfora",
+ "name": {
+  "en": "Banfora and Sindou",
+  "es": "Banfora y Sindou"
+ },
+ "adm": [
+  "BFA:Comoé",
+  "BFA:Léraba"
+ ],
+ "home": "-500 senufo30 unknown*; 500 senufo60 unknown*; 1000 unknown14 senufo*; 1400 manding5 senufo*; 1700 manding9 fula2 senufo*; 1850 manding12 fula2 senufo*; 1950 manding15 mossi3 fula3 senufo*; 1985 manding18 mossi12 fula5 senufo*; 2020 manding21 mossi18 fula6 senufo*",
+ "court": "-500 -; 1000 senufo; 1720 manding senufo; 1897 french; 1960 french; 2020 french",
+ "written": "-500 -; 1720 arabic; 1897 french arabic; 1960 french; 2020 french",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Waterfalls, domes of rock and a wetter savanna. The small Gur peoples of today, Gouin, Turka, Karaboro, Senufo, are probably heirs of its farmers.",
+    "es": "Cascadas, cúpulas de roca y una sabana más húmeda. Los pequeños pueblos gur de hoy, gouin, turka, karaboro y senufo, son probablemente herederos de sus agricultores."
+   }
+  },
+  {
+   "y": 1500,
+   "t": {
+    "en": "The Senufo of Sindou, by their own account, lived on top of a wall of rock needles, safe from raiders. They came down to farm, and only later built the town at its foot.",
+    "es": "Los senufo de Sindou, según cuentan, vivían en lo alto de una muralla de agujas de roca, a salvo de los asaltantes. Bajaban a cultivar, y solo más tarde hicieron el pueblo al pie."
+   }
+  },
+  {
+   "y": 1720,
+   "t": {
+    "en": "Ouattara princes from Kong took tribute between here and the Black Volta. Dyula came with their caravans, and villagers who sold yams and kola learned it.",
+    "es": "Príncipes Ouattara de Kong cobraban tributo de aquí al Volta Negro. El diula llegó con sus caravanas, y lo aprendieron los aldeanos que vendían ñame y cola."
+   }
+  },
+  {
+   "y": 1897,
+   "t": {
+    "en": "Samori's army burned Kong and searched the hills for food and slaves; people hid among the peaks of Sindou. Months later the French held the country.",
+    "es": "El ejército de Samori quemó Kong y registró las colinas en busca de comida y esclavos; la gente se escondió entre los picos de Sindou. Meses después los franceses dominaban el país."
+   }
+  },
+  {
+   "y": 1974,
+   "t": {
+    "en": "A sugar mill rose by the falls of Banfora, and cane covered the plain. Workers came from all over the country, and their common language was Dyula.",
+    "es": "Junto a las cascadas de Banfora se alzó un ingenio de azúcar, y la caña cubrió la llanura. Llegaron obreros de todo el país, y su lengua común era el diula."
+   }
+  },
+  {
+   "y": 2002,
+   "t": {
+    "en": "War in the Ivory Coast sent home some 360,000 people of Burkina, many through here. Children who had known only Abidjan's French sat down in village schools.",
+    "es": "La guerra de Costa de Marfil devolvió a unos 360 000 burkinabè, muchos por aquí. Niños que solo conocían el francés de Abiyán se sentaron en escuelas de aldea."
+   }
+  },
+  {
+   "y": 2012,
+   "t": {
+    "en": "UNESCO listed the balafon of the Senufo. A good player speaks with it: the tune follows the tones of the words, and dancers answer a joke nobody has said aloud.",
+    "es": "La UNESCO inscribió el balafón de los senufo. Un buen músico habla con él: la melodía sigue los tonos de las palabras, y los que bailan responden a una broma que nadie ha dicho en voz alta."
+   }
+  }
+ ]
+},
+{
+ "id": "bf-lobi",
+ "name": {
+  "en": "Lobi and Dagara Country",
+  "es": "País lobi y dagara"
+ },
+ "adm": [
+  "BFA:Poni",
+  "BFA:Noumbiel",
+  "BFA:Bougouriba",
+  "BFA:Ioba"
+ ],
+ "home": "-500 senufo25 unknown*; 500 senufo46 unknown*; 1000 senufo72 unknown*; 1500 manding2 unknown3 senufo*; 1770 manding3 senufo*; 1950 manding3 mossi3 senufo*; 2020 manding3 mossi13 fula3 senufo*",
+ "court": "-500 -; 1000 senufo; 1897 french; 1960 french; 2020 french",
+ "written": "-500 -; 1897 french; 1935 french senufo; 2020 french senufo",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Stone axes and grindstones lie in the fields here; of the people who left them, not one word. The older farmers whom later comers found, Gan and Teguessié, speak Gur languages.",
+    "es": "En los campos de aquí aparecen hachas y piedras de moler; de quienes las dejaron, ni una palabra. Los agricultores más antiguos que hallaron los recién llegados, gan y teguessié, son de lengua gur."
+   }
+  },
+  {
+   "y": 1050,
+   "t": {
+    "en": "At Loropéni walls of laterite 6 m high enclose an empty square, the best kept of ten such forts. They are tied to the gold trade; nobody knows for sure who built them.",
+    "es": "En Loropéni, muros de laterita de 6 m encierran un cuadrado vacío en el monte: es la mejor conservada de diez fortalezas así. Se las vincula con el oro; no se sabe bien quién las levantó."
+   }
+  },
+  {
+   "y": 1770,
+   "t": {
+    "en": "The Lobi crossed the Black Volta from the east, a few families at a time, and the Birifor and Dagara followed. They built houses like forts and had no chief.",
+    "es": "Los lobi cruzaron el Volta Negro desde el este, unas pocas familias cada vez, y los siguieron los birifor y los dagara. Hacían casas como fuertes y no tenían jefe."
+   }
+  },
+  {
+   "y": 1901,
+   "t": {
+    "en": "Officers complained that every Lobi house had to be conquered one by one. Elders swore not to take the white man's road or his school, and many held to it for generations.",
+    "es": "Los oficiales se quejaban de que había que conquistar cada casa lobi, una por una. Los ancianos juraron no tomar el camino de los blancos ni su escuela, y muchos lo cumplieron durante generaciones."
+   }
+  },
+  {
+   "y": 1932,
+   "t": {
+    "en": "Drought and rumour drew thousands of Dagara to a missionary at Jirapa, over the border, who prayed for rain. Dissin had its own mission within a year, and hymns with xylophone, in Dagara.",
+    "es": "La sequía y los rumores llevaron a miles de dagara hasta un misionero de Jirapa, al otro lado de la frontera, que rezaba por la lluvia. Dissin tuvo misión en un año, y cantos en dagara con xilófono."
+   }
+  },
+  {
+   "y": 1970,
+   "t": {
+    "en": "Every seven years Lobi children are taken to the Black Volta for the joro. They come back with a new name and secret words, and may not answer to the old name.",
+    "es": "Cada siete años llevan a los niños lobi al Volta Negro para el joro. Vuelven con un nombre nuevo y palabras secretas, y no deben responder al nombre viejo."
+   }
+  },
+  {
+   "y": 2006,
+   "t": {
+    "en": "Nearly nine homes in ten spoke a Gur language in the census: Lobiri 37 in 100, Dagara 37, Birifor and others the rest. Gold diggers had already begun to bring Mooré.",
+    "es": "En el censo, casi nueve de cada diez personas hablaban en casa una lengua gur: lobiri 37 de cada 100, dagara 37, y el resto birifor y otras. Los buscadores de oro ya traían el mooré."
+   }
+  }
+ ]
+},
+{
+ "id": "bf-gurunsi",
+ "name": {
+  "en": "Gurunsi Country",
+  "es": "País gurunsi"
+ },
+ "adm": [
+  "BFA:Sanguié",
+  "BFA:Sissili",
+  "BFA:Ziro",
+  "BFA:Nahouri"
+ ],
+ "home": "-500 senufo25 unknown*; 500 senufo50 unknown*; 1000 unknown18 senufo*; 1400 mossi2 unknown3 senufo*; 1700 mossi6 fula2 senufo*; 1900 mossi9 fula3 senufo*; 1950 mossi16 fula4 senufo*; 1985 mossi29 fula6 senufo*; 2020 mossi36 fula7 senufo*",
+ "court": "-500 -; 1000 senufo; 1885 songhay senufo; 1897 french; 1960 french; 2020 french",
+ "written": "-500 -; 1897 french; 1912 french senufo; 2020 french senufo",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Hoe farmers of the wooded savanna. The Gur languages of today, Lyélé, Nuni and Kasem, may have been growing apart here already, one river at a time.",
+    "es": "Agricultores de azada en la sabana arbolada. Las lenguas gur de hoy, el lyélé, el nuni y el kasem, tal vez ya se iban separando aquí, río por río."
+   }
+  },
+  {
+   "y": 1500,
+   "t": {
+    "en": "The Mossi called everyone between them and the forest Gurunsi, people without a king. The Lyela, Nuna and Kassena never used the word: each village had its priest of the earth.",
+    "es": "Los mossi llamaban gurunsi, gente sin rey, a todos los que vivían entre ellos y la selva. Los lyela, nuna y kassena nunca usaron la palabra: cada aldea tenía su sacerdote de la tierra."
+   }
+  },
+  {
+   "y": 1700,
+   "t": {
+    "en": "The Kassena of Tiébélé built a court of rounded houses and corridors. The women paint its walls with signs, a calabash, an arrow, a python's skin, and each has a meaning in Kasem.",
+    "es": "Los kassena de Tiébélé levantaron una corte de casas redondeadas y pasillos. Las mujeres pintan sus muros con signos, una calabaza, una flecha, una piel de pitón, y cada uno tiene su sentido en kasem."
+   }
+  },
+  {
+   "y": 1885,
+   "t": {
+    "en": "Babatu led Zarma horsemen from the Niger to raid here for slaves. Hamaria, a Gurunsi captive in his army, turned the other captives against him and signed with the French in 1896.",
+    "es": "Babatu traía jinetes zarma desde el Níger a cazar esclavos aquí. Hamaria, gurunsi cautivo en su ejército, volvió contra él a los demás y firmó con los franceses en 1896."
+   }
+  },
+  {
+   "y": 1912,
+   "t": {
+    "en": "The White Fathers opened a mission at Réo. One of them, Francis Nicolas, later published hundreds of riddles, proverbs and tales in Lyélé.",
+    "es": "Los Padres Blancos abrieron una misión en Réo. Uno de ellos, Francis Nicolas, publicó más tarde cientos de adivinanzas, proverbios y cuentos en lyélé."
+   }
+  },
+  {
+   "y": 1974,
+   "t": {
+    "en": "River blindness was driven back and the drought drove people south, so Mossi farmers poured into the empty valleys of Sissili and Ziro. There Mooré is now ahead of Nuni.",
+    "es": "Se venció la ceguera de los ríos y la sequía empujó a la gente al sur: los mossi llenaron los valles vacíos de Sissili y Ziro. Allí el mooré va hoy por delante del nuni."
+   }
+  },
+  {
+   "y": 2024,
+   "t": {
+    "en": "The royal court of Tiébélé entered UNESCO's list. Its painters are old women who teach girls in Kasem, a language of some hundred thousand people in Burkina and more in Ghana.",
+    "es": "La corte real de Tiébélé entró en la lista de la UNESCO. Sus pintoras son ancianas que enseñan a las jóvenes en kasem, lengua de cien mil o más personas en Burkina y otras tantas en Ghana."
+   }
+  }
+ ]
+},
+{
+ "id": "bf-gurma",
+ "name": {
+  "en": "Gurma",
+  "es": "Gurma"
+ },
+ "adm": [
+  "BFA:Gourma",
+  "BFA:Tapoa",
+  "BFA:Gnagna",
+  "BFA:Komondjari",
+  "BFA:Kompienga"
+ ],
+ "home": "-500 senufo25 unknown*; 500 senufo50 unknown*; 1000 songhay3 unknown20 senufo*; 1400 songhay3 unknown4 senufo*; 1700 fula6 mossi4 songhay3 senufo*; 1850 fula10 mossi6 songhay3 senufo*; 1950 fula12 mossi10 songhay3 senufo*; 2020 fula10 mossi15 songhay1 senufo*",
+ "court": "-500 -; 1400 senufo; 1897 french senufo; 1960 french; 2020 french",
+ "written": "-500 -; 1800 arabic; 1897 french arabic; 1960 french senufo; 2020 french senufo",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Open woodland full of elephants, with few people. Those who farmed it may have spoken an early form of Gulmancema and the Gur tongues next to it.",
+    "es": "Sabana arbolada llena de elefantes, con poca gente. Quienes la cultivaban quizá hablaban una forma temprana del gulmancema y de las lenguas gur vecinas."
+   }
+  },
+  {
+   "y": 1400,
+   "t": {
+    "en": "Diaba Lompo came down from the sky, say the Gulmanceba, and left his footprint in the rock at Pama. He is the forefather of all the kings, or nunbado, of Gurma.",
+    "es": "Diaba Lompo bajó del cielo, dicen los gulmanceba, y dejó la huella de su pie en la roca, en Pama. De él descienden todos los reyes, o nunbado, de Gurma."
+   }
+  },
+  {
+   "y": 1720,
+   "t": {
+    "en": "King Yendabili moved to a place that Hausa kola traders called Fada, \"the palace\". Fada N'Gourma keeps the name, though Gulmancema has its own, Nungu.",
+    "es": "El rey Yendabili se instaló en un lugar que los hausa, mercaderes de cola, llamaron Fada, \"el palacio\". Fada N'Gourma conserva ese nombre, aunque en gulmancema es Nungu."
+   }
+  },
+  {
+   "y": 1895,
+   "t": {
+    "en": "French and German officers raced each other through Gurma, each with a treaty in a language its chiefs couldn't read. In 1897 the two empires drew the line, and France kept Fada.",
+    "es": "Oficiales franceses y alemanes corrían por Gurma, cada uno con un tratado en una lengua que sus jefes no leían. En 1897 los dos imperios trazaron la línea, y Francia se quedó con Fada."
+   }
+  },
+  {
+   "y": 1963,
+   "t": {
+    "en": "Michel Cartry, an anthropologist, saw diviners question the earth with signs in the sand and cut the answer on a bit of calabash: a message another specialist can read days later.",
+    "es": "El antropólogo Michel Cartry vio a los adivinos preguntar a la tierra con signos en la arena y grabar la respuesta en un trozo de calabaza: un mensaje que otro especialista lee días después."
+   }
+  },
+  {
+   "y": 1989,
+   "t": {
+    "en": "Benoît Ouoba, a linguist, founded Tin Tua, \"let's develop ourselves\", at Fada. In fifteen years over 290,000 people joined its reading classes, in Gulmancema and five other languages.",
+    "es": "El lingüista Benoît Ouoba fundó en Fada Tin Tua, \"desarrollémonos\". En quince años, más de 290 000 personas se apuntaron a sus clases de lectura, en gulmancema y otras cinco lenguas."
+   }
+  },
+  {
+   "y": 2006,
+   "t": {
+    "en": "By the census 83 in 100 people of Tapoa and 76 of Gnagna spoke Gulmancema at home. Around Fada, the old capital, it was 43, with 36 for Mooré.",
+    "es": "Según el censo, 83 de cada 100 personas de Tapoa y 76 de Gnagna hablaban gulmancema en casa. En torno a Fada, la vieja capital, eran 43, y 36 hablaban mooré."
+   }
+  },
+  {
+   "y": 2019,
+   "t": {
+    "en": "Armed groups took hold of the forests of the east. Villages emptied into Fada and Diapaga, and most schools between them closed.",
+    "es": "Grupos armados se hicieron fuertes en los bosques del este. Las aldeas se vaciaron hacia Fada y Diapaga, y entre las dos cerró la mayoría de las escuelas."
+   }
+  }
+ ]
+},
+{
+ "id": "bf-liptako",
+ "name": {
+  "en": "Liptako, Jelgooji and Oudalan",
+  "es": "Liptako, Yelgoyi y Oudalan"
+ },
+ "adm": [
+  "BFA:Séno",
+  "BFA:Yagha",
+  "BFA:Soum",
+  "BFA:Oudalan"
+ ],
+ "home": "-500 senufo15 songhay15 unknown*; 500 senufo26 songhay31 unknown*; 1000 senufo38 unknown20 songhay*; 1400 songhay44 fula6 berber3 senufo*; 1600 songhay38 fula17 berber5 senufo*; 1700 songhay30 fula29 berber7 senufo*; 1810 songhay19 senufo20 berber10 mossi2 fula*; 1900 songhay16 senufo14 berber13 mossi3 fula*; 1950 songhay14 senufo10 berber13 mossi7 fula*; 2020 songhay6 senufo11 berber10 mossi9 fula*",
+ "court": "-500 -; 1400 songhay senufo; 1700 senufo fula; 1810 fula arabic; 1897 french fula; 1960 french; 2020 french",
+ "written": "-500 -; 1810 arabic fula; 1897 french arabic; 1960 french; 2020 french",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Millet farmers had long lived on old dunes by the ponds, at Oursi for one. They were about to learn to work iron; what they spoke is unknown.",
+    "es": "Desde hacía mucho vivían agricultores de mijo sobre dunas viejas, junto a lagunas como la de Oursi. Estaban por aprender a trabajar el hierro; se ignora qué hablaban."
+   }
+  },
+  {
+   "y": 600,
+   "t": {
+    "en": "The dead of Kissi, by a pond in Oudalan, wore glass beads from the Middle East and cloth of wool. Trade crossed the Sahara before any Arab writer told of it.",
+    "es": "Los muertos de Kissi, junto a una laguna de Oudalan, llevaban cuentas de vidrio de Oriente Medio y telas de lana. Se comerciaba a través del Sahara antes de que lo contara ningún autor árabe."
+   }
+  },
+  {
+   "y": 1400,
+   "t": {
+    "en": "Songhay villages held the north, the Kurumba of Lurum the centre, the Gulmanceba the south. Fula herders asked for leave to graze between them.",
+    "es": "Las aldeas songhay ocupaban el norte; los kurumba de Lurum, el centro; los gulmanceba, el sur. Los pastores fula pedían permiso para pastar entre ellos."
+   }
+  },
+  {
+   "y": 1810,
+   "t": {
+    "en": "Ibrahim Saidou, armed with a flag from Usman dan Fodio in Sokoto, threw off the Gulmanceba lords and founded the emirate of Liptako at Dori. Fula became the language of rule.",
+    "es": "Ibrahim Saidou, con una bandera de Usman dan Fodio de Sokoto, se sacudió a los señores gulmanceba y fundó el emirato de Liptako en Dori. El fula pasó a ser la lengua del poder."
+   }
+  },
+  {
+   "y": 1853,
+   "t": {
+    "en": "Heinrich Barth found the market of Dori full of salt traders from the desert and Mossi with donkeys. He could travel here because he spoke with people in Hausa, Fula and Arabic.",
+    "es": "Heinrich Barth halló el mercado de Dori lleno de mercaderes de sal del desierto y de mossi con burros. Podía viajar por aquí porque hablaba con la gente en hausa, fula y árabe."
+   }
+  },
+  {
+   "y": 1916,
+   "t": {
+    "en": "The Tuareg of Oudalan rose with those of the Niger bend and were crushed. Their former slaves, the Bella, speak Tuareg too, and today are the greater number.",
+    "es": "Los tuareg de Oudalan se alzaron con los de la curva del Níger y fueron aplastados. Sus antiguos esclavos, los bella, también hablan tuareg, y hoy son más que ellos."
+   }
+  },
+  {
+   "y": 1973,
+   "t": {
+    "en": "The rains failed again and the cattle of Oudalan died by the thousand. Herders sold what was left for sacks of maize; some never went back to the pastures.",
+    "es": "Volvieron a faltar las lluvias y el ganado de Oudalan murió por miles. Los pastores cambiaron lo que quedaba por sacos de maíz; algunos nunca volvieron al pasto."
+   }
+  },
+  {
+   "y": 2022,
+   "t": {
+    "en": "Djibo, town of Fula preachers and a great cattle market, was cut off by armed groups; food came by air. Hundreds of thousands left the province, where school had been closed for years.",
+    "es": "Djibo, ciudad de predicadores fula y gran mercado de ganado, quedó cercada por grupos armados; la comida llegaba por aire. Cientos de miles dejaron la provincia, con las escuelas cerradas desde hacía años."
+   }
+  }
+ ]
+},
+{
+ "id": "ne-air",
+ "name": {
+  "en": "The Aïr and the Azawagh",
+  "es": "El Aïr y el Azawagh"
+ },
+ "adm": [
+  "NER:Agadez",
+  "NER:Tahoua@azawagh"
+ ],
+ "home": "-500 hausa15 berber28 unknown*; 500 berber46 hausa26 unknown*; 1000 hausa25 songhay5 unknown8 berber*; 1300 hausa20 songhay8 berber*; 1500 hausa12 songhay11 berber*; 1700 hausa8 songhay9 fula2 berber*; 1850 hausa8 songhay6 fula3 arabic2 berber*; 1900 hausa8 songhay4 fula5 arabic3 berber*; 1950 hausa9 songhay3 fula7 arabic3 berber*; 2020 hausa23 songhay3 fula9 arabic4 berber*",
+ "court": "-500 -; 1000 berber; 1501 berber songhay; 1600 berber; 1904 french berber; 1960 french; 2020 french",
+ "written": "-500 -; 300 berber; 1350 arabic berber; 1904 arabic berber french; 1960 french berber arabic; 2020 french berber arabic",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Near In-Gall people were melting copper in small furnaces. Hausa tales place their forebears in the Aïr; Berber speakers were only starting to come in from the north.",
+    "es": "Cerca de In-Gall se fundía cobre en hornos pequeños. Los relatos hausa sitúan en el Aïr a sus antepasados; la gente de lengua bereber apenas empezaba a llegar del norte."
+   }
+  },
+  {
+   "y": 1353,
+   "t": {
+    "en": "Ibn Battuta reached Takedda, whose sultan was a Berber. Copper bars served as money there, thin ones for meat and wood, thick ones for slaves, grain and butter.",
+    "es": "Ibn Battuta llegó a Takedda, cuyo sultán era bereber. Allí las barras de cobre servían de moneda: las finas para carne y leña, las gruesas para esclavos, grano y mantequilla."
+   }
+  },
+  {
+   "y": 1449,
+   "t": {
+    "en": "Tuareg clans who couldn't agree set up a sultan above them all, in the Aïr. By their story he was fetched from Istanbul; his palace and the mud tower of Agadez still stand.",
+    "es": "Unos clanes tuareg que no se ponían de acuerdo pusieron por encima de todos un sultán, en el Aïr. Según su relato lo trajeron de Estambul; su palacio y la torre de barro de Agadez siguen en pie."
+   }
+  },
+  {
+   "y": 1501,
+   "t": {
+    "en": "Songhay armies took the Aïr and left colonists. When Heinrich Barth came in 1850 the townspeople of Agadez still spoke a kind of Songhay, 1,000 km from Timbuktu.",
+    "es": "Los ejércitos songhay tomaron el Aïr y dejaron colonos. Cuando Heinrich Barth llegó, en 1850, la gente de la ciudad de Agadez aún hablaba una forma de songhay, a 1000 km de Tombuctú."
+   }
+  },
+  {
+   "y": 1917,
+   "t": {
+    "en": "Kaocen, with guns from the Sanusi and even a cannon, had besieged the French in Agadez for 80 days. Relieved, they put scores of scholars and notables to death at Agadez and In-Gall.",
+    "es": "Kaocen, con armas de los sanusíes y hasta un cañón, había sitiado a los franceses en Agadez durante 80 días. Ya libres, estos mataron a decenas de sabios y notables en Agadez e In-Gall."
+   }
+  },
+  {
+   "y": 1971,
+   "t": {
+    "en": "The uranium mine of Arlit opened and Hausa workers came north to it. Agadez had already let its own Songhay go; its sister, Tasawaq, lives on at In-Gall.",
+    "es": "Se abrió la mina de uranio de Arlit y obreros hausa subieron al norte. Agadez ya había perdido su propio songhay; su hermano, el tasawaq, sigue vivo en In-Gall."
+   }
+  },
+  {
+   "y": 1990,
+   "t": {
+    "en": "Soldiers killed scores, perhaps hundreds, of Tuareg around Tchintabaraden after an attack on a police post. A rebellion followed, and with it a new music: guitar songs in Tamajaq.",
+    "es": "Los soldados mataron a decenas, quizá cientos, de tuareg cerca de Tchintabaraden tras el asalto a un puesto. Siguió una rebelión, y con ella una música nueva: canciones en tamajaq con guitarra."
+   }
+  },
+  {
+   "y": 2020,
+   "t": {
+    "en": "Tamajaq is ahead in the mountains and pastures, Hausa in the streets of Agadez. Girls and smiths still write short messages in Tifinagh, on leather, rock and now on phones.",
+    "es": "El tamajaq domina en montes y pastos; el hausa, en las calles de Agadez. Muchachas y herreros escriben aún mensajes breves en tifinagh, en cuero, en roca y ahora en el teléfono."
+   }
+  }
+ ]
+},
+{
+ "id": "ne-kawar",
+ "name": {
+  "en": "Kawar and Djado",
+  "es": "Kawar y Djado"
+ },
+ "adm": [
+  "NER:Agadez@kawar"
+ ],
+ "home": "-500 kanuri45 unknown*; 500 berber5 unknown20 kanuri*; 1000 berber6 unknown4 kanuri*; 1500 berber8 kanuri*; 1800 berber17 hausa3 kanuri*; 1900 berber15 hausa4 kanuri*; 1950 berber12 hausa5 kanuri*; 2020 berber9 hausa18 arabic5 kanuri*",
+ "court": "-500 -; 800 kanuri; 1750 berber kanuri; 1906 french; 1960 french; 2020 french",
+ "written": "-500 -; 900 arabic; 1906 arabic french; 1960 french arabic; 2020 french arabic",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "A string of palm oases under a cliff, halfway between Lake Chad and the Fezzan. Its salt pans may have been worked already, probably by kin of the Tubu and Kanuri.",
+    "es": "Un rosario de oasis de palmeras al pie de un acantilado, a medio camino entre el lago Chad y el Fezán. Quizá ya se explotaba su sal; vivían aquí, probablemente, parientes de los tubu y los kanuri."
+   }
+  },
+  {
+   "y": 666,
+   "t": {
+    "en": "The Arab general Uqba ibn Nafi marched to Kawar, an Egyptian historian tells, and asked what lay beyond. Nobody there could say, so he turned back.",
+    "es": "El general árabe Uqba ibn Nafi marchó hasta Kawar, cuenta un historiador egipcio, y preguntó qué había más allá. Allí nadie supo decírselo, y dio media vuelta."
+   }
+  },
+  {
+   "y": 890,
+   "t": {
+    "en": "Al-Ya'qubi wrote that Kawar was a Muslim town of mixed peoples, most of them Berbers, who brought in slaves from the south. Arabic was already the language of its deals.",
+    "es": "Al-Yaqubi escribió que Kawar era una ciudad musulmana de gentes mezcladas, en su mayoría bereberes, que traían esclavos del sur. El árabe ya era la lengua de los tratos."
+   }
+  },
+  {
+   "y": 1450,
+   "t": {
+    "en": "Kanuri salt workers from Bornu settled at Bilma and Fachi and built walled towns of salt and clay. Over the centuries their Kanuri drifted away from that of Bornu.",
+    "es": "Trabajadores kanuri de la sal, venidos de Bornu, se asentaron en Bilma y Fachi e hicieron pueblos amurallados de sal y barro. Su kanuri se fue apartando del de Bornu."
+   }
+  },
+  {
+   "y": 1760,
+   "t": {
+    "en": "After a war with Bornu the Tuareg of the Aïr controlled the salt. Each autumn thousands of camels crossed the Ténéré with grain and went home with cones of salt.",
+    "es": "Tras una guerra con Bornu, los tuareg del Aïr dominaron la sal. Cada otoño miles de camellos cruzaban el Teneré con grano y volvían con panes de sal en forma de cono."
+   }
+  },
+  {
+   "y": 1870,
+   "t": {
+    "en": "By now raids and mosquitoes had emptied Djado, a fortress town of salt and mud. Kanuri families from Chirfa still come every year, but only for the dates.",
+    "es": "Para entonces los asaltos y los mosquitos habían vaciado Djado, ciudad fortificada de sal y barro. Familias kanuri de Chirfa vuelven cada año, pero solo por los dátiles."
+   }
+  },
+  {
+   "y": 2014,
+   "t": {
+    "en": "Gold was found on the plateau of Djado. Within weeks thousands of diggers from Niger, Chad and Sudan camped there, and Hausa, Arabic and Tubu mixed at the pits.",
+    "es": "Hallaron oro en la meseta de Djado. En pocas semanas acamparon allí miles de buscadores de Níger, Chad y Sudán, y en los pozos se mezclaron el hausa, el árabe y el tubu."
+   }
+  }
+ ]
+},
+{
+ "id": "ne-ader-gobir",
+ "name": {
+  "en": "Ader, Gobir and Maradi",
+  "es": "Ader, Gobir y Maradi"
+ },
+ "adm": [
+  "NER:Tahoua",
+  "NER:Maradi"
+ ],
+ "home": "-500 hausa35 unknown*; 500 hausa62 unknown*; 1000 berber4 unknown10 hausa*; 1400 berber5 fula2 hausa*; 1700 berber8 fula4 hausa*; 1900 berber7 fula6 hausa*; 1950 berber6 fula6 hausa*; 2020 berber5 fula6 hausa*",
+ "court": "-500 -; 1000 hausa; 1700 hausa berber; 1820 hausa; 1899 french hausa; 1960 french; 2020 french",
+ "written": "-500 -; 1450 arabic; 1750 arabic hausa; 1899 french hausa arabic; 1960 french hausa; 2020 french hausa",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Farmers and iron workers lived in the valleys of Ader, where slag lies in heaps. Hausa may well have been spoken here already; its cousins fill the hills of Nigeria.",
+    "es": "En los valles de Ader, donde la escoria se amontona, vivían agricultores y herreros. Es muy posible que ya se hablara hausa; sus lenguas primas llenan las colinas de Nigeria."
+   }
+  },
+  {
+   "y": 1200,
+   "t": {
+    "en": "The Gobirawa say they once lived in the Aïr and moved south before the Tuareg, step by step. Their Hausa kingdom kept the desert's gate for the rest.",
+    "es": "Los gobirawa dicen que antes vivían en el Aïr y que bajaron al sur, paso a paso, ante los tuareg. Su reino hausa guardaba para los demás la puerta del desierto."
+   }
+  },
+  {
+   "y": 1674,
+   "t": {
+    "en": "Agabba, son of the sultan of Agadez, took Ader. The new lords were Tuareg, but their farmers spoke Hausa and in time so did the court.",
+    "es": "Agabba, hijo del sultán de Agadez, tomó Ader. Los nuevos señores eran tuareg, pero sus campesinos hablaban hausa, y con el tiempo también la corte."
+   }
+  },
+  {
+   "y": 1808,
+   "t": {
+    "en": "Usman dan Fodio's army killed the king of Gobir at Alkalawa. Those who wouldn't bow to Sokoto rebuilt Hausa courts to the north, at Maradi in 1819 and at Tibiri in 1836.",
+    "es": "El ejército de Usman dan Fodio mató al rey de Gobir en Alkalawa. Los que no aceptaron a Sokoto rehicieron sus cortes hausa más al norte: en Maradi en 1819 y en Tibiri en 1836."
+   }
+  },
+  {
+   "y": 1899,
+   "t": {
+    "en": "The column of Voulet and Chanoine shot, stabbed and hanged people of Birni N'Konni by the hundred, perhaps by the thousand. A line with Britain then cut the Hausa land in two.",
+    "es": "La columna de Voulet y Chanoine fusiló, acuchilló y ahorcó en Birni N'Konni a cientos de personas, quizá miles. Luego, una línea trazada con Gran Bretaña partió en dos la tierra hausa."
+   }
+  },
+  {
+   "y": 1914,
+   "t": {
+    "en": "The rains of 1913 had failed, and the French still took the tax. Tens of thousands starved or fled to Nigeria, where the same language was spoken under another flag.",
+    "es": "Habían faltado las lluvias de 1913, y los franceses siguieron cobrando el impuesto. Decenas de miles murieron de hambre o huyeron a Nigeria, donde se hablaba la misma lengua bajo otra bandera."
+   }
+  },
+  {
+   "y": 1975,
+   "t": {
+    "en": "Women of Maradi's court led the bori, dances in which spirits, each with a Hausa name and voice, speak through people. In the market, traders wrote Hausa in Arabic letters, ajami.",
+    "es": "En Maradi, mujeres de la corte dirigían el bori, bailes en los que espíritus con nombre y voz en hausa hablan por la gente. En el mercado, los mercaderes escribían hausa con letras árabes, el ajami."
+   }
+  },
+  {
+   "y": 2025,
+   "t": {
+    "en": "Niger's military rulers named Hausa the national language, and French and English working languages. In Maradi nine people in ten had long spoken it at home.",
+    "es": "Los militares que gobiernan Níger declararon el hausa lengua nacional, y el francés y el inglés, lenguas de trabajo. En Maradi, nueve de cada diez personas lo hablaban en casa desde hacía mucho."
+   }
+  }
+ ]
+},
+{
+ "id": "ne-damagaram",
+ "name": {
+  "en": "Damagaram",
+  "es": "Damagaram"
+ },
+ "adm": [
+  "NER:Zinder"
+ ],
+ "home": "-500 hausa20 kanuri10 unknown*; 500 hausa38 kanuri10 chadic-other12 unknown*; 1000 hausa58 kanuri18 chadic-other10 unknown*; 1400 kanuri32 berber2 unknown4 hausa*; 1731 kanuri29 berber5 fula3 hausa*; 1850 kanuri20 berber7 fula5 hausa*; 1900 kanuri15 berber7 fula6 hausa*; 1950 kanuri10 berber6 fula9 hausa*; 2020 kanuri6 berber4 fula10 hausa*",
+ "court": "-500 -; 1000 kanuri hausa; 1850 hausa kanuri; 1899 french hausa; 1960 french; 2020 french",
+ "written": "-500 -; 1500 arabic; 1850 arabic hausa; 1899 french hausa arabic; 1960 french hausa; 2020 french hausa",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Boulders of granite and thin grass, with small villages. Two big families of languages, Chadic and Saharan, were probably already meeting around here.",
+    "es": "Peñascos de granito y hierba rala, con aldeas pequeñas. Dos grandes familias de lenguas, la chádica y la sahariana, probablemente ya se encontraban por aquí."
+   }
+  },
+  {
+   "y": 1400,
+   "t": {
+    "en": "The country paid tribute to Bornu, and villages spoke Hausa or Dagara, a kind of Kanuri, side by side. Bornu's officers wore Kanuri titles that Hausa has kept.",
+    "es": "El país pagaba tributo a Bornu, y había aldeas de habla hausa y otras de dagara, una forma de kanuri. Los oficiales de Bornu llevaban títulos kanuri que el hausa ha conservado."
+   }
+  },
+  {
+   "y": 1731,
+   "t": {
+    "en": "Mallam, a Muslim teacher of Kanuri descent, founded a small state, Damagaram. Its sultans bowed to Bornu but came to rule in Hausa from the town of Zinder.",
+    "es": "Mallam, maestro musulmán de origen kanuri, fundó un pequeño estado, Damagaram. Sus sultanes se inclinaban ante Bornu, pero acabaron gobernando en hausa desde la ciudad de Zinder."
+   }
+  },
+  {
+   "y": 1860,
+   "t": {
+    "en": "Sultan Tanimoun had his smiths cast cannon and make powder, and planted dates and lemons. Traders from Ghadames and Tripoli lived in Zinder and wrote their accounts in Arabic.",
+    "es": "El sultán Tanimoun hizo a sus herreros fundir cañones y fabricar pólvora, y plantó dátiles y limones. En Zinder vivían mercaderes de Gadames y Trípoli que llevaban sus cuentas en árabe."
+   }
+  },
+  {
+   "y": 1899,
+   "t": {
+    "en": "The sultan had had a French captain, Cazemajou, killed; now a French column beat him and cut off his head. Zinder was Niger's capital from 1911 to 1926.",
+    "es": "El sultán había hecho matar a un capitán francés, Cazemajou; ahora una columna francesa lo venció y le cortó la cabeza. Zinder fue la capital de Níger de 1911 a 1926."
+   }
+  },
+  {
+   "y": 1955,
+   "t": {
+    "en": "Groundnuts for French oil filled the lorries on the road to Kano. Hausa was the language of the scales, and Dagara families were turning to it one by one.",
+    "es": "El maní para el aceite francés llenaba los camiones camino de Kano. El hausa era la lengua de la balanza, y las familias dagara se iban pasando a él una por una."
+   }
+  },
+  {
+   "y": 1977,
+   "t": {
+    "en": "In the census of 1977, 70 in 100 people of the whole region had Hausa as first language, 14 Fula and 11 Kanuri. Many who call themselves Kanuri speak only Hausa.",
+    "es": "En el censo de 1977, 70 de cada 100 personas de toda la región tenían el hausa como primera lengua, 14 el fula y 11 el kanuri. Muchos que se dicen kanuri solo hablan hausa."
+   }
+  }
+ ]
+},
+{
+ "id": "ne-diffa",
+ "name": {
+  "en": "Manga, Mounio and the Komadugu",
+  "es": "Manga, Mounio y el Komadugu"
+ },
+ "adm": [
+  "NER:Diffa",
+  "NER:Zinder@mounio"
+ ],
+ "home": "-500 kanuri35 chadic-other15 unknown*; 500 kanuri25 chadic-other46 unknown*; 1000 chadic-other46 hausa3 unknown13 kanuri*; 1400 chadic-other12 hausa5 sudanese-arabic3 kanuri*; 1600 chadic-other7 hausa5 sudanese-arabic4 fula3 kanuri*; 1800 chadic-other4 hausa7 sudanese-arabic5 fula10 kanuri*; 1900 chadic-other3 hausa8 sudanese-arabic5 fula15 kanuri*; 1950 chadic-other3 hausa9 sudanese-arabic5 fula21 kanuri*; 2020 chadic-other2 hausa12 sudanese-arabic5 fula25 kanuri*",
+ "court": "-500 -; 900 kanuri; 1899 french kanuri; 1960 french; 2020 french",
+ "written": "-500 -; 1080 arabic; 1650 arabic kanuri; 1899 french arabic; 1960 french; 2020 french",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "In the hills of Termit iron was smelted early, though how early is much argued. Herders between there and Lake Chad probably spoke forms of the Saharan family, like Kanuri today.",
+    "es": "En los cerros de Termit se fundió hierro muy pronto, aunque se discute mucho cuándo. Los pastores de allí al lago Chad hablaban quizá lenguas de la familia sahariana, como el kanuri de hoy."
+   }
+  },
+  {
+   "y": 1470,
+   "t": {
+    "en": "The kings of Kanem, driven west, built the walled city of Ngazargamu just south of the river. Kanuri took shape around them, out of Kanembu and the tongues of those they ruled.",
+    "es": "Los reyes de Kanem, empujados al oeste, levantaron la ciudad amurallada de Ngazargamu, al sur del río. En torno a ellos se formó el kanuri, del kanembu y las lenguas de sus súbditos."
+   }
+  },
+  {
+   "y": 1580,
+   "t": {
+    "en": "Mai Idris Alauma bought muskets and Turkish gunners, and his imam Ahmad ibn Furtu wrote up the wars in Arabic. They are among the first history books written south of the Sahara.",
+    "es": "El mai Idris Alauma compró mosquetes y artilleros turcos, y su imán, Ahmad ibn Furtu, contó sus guerras en árabe. Son de los primeros libros de historia escritos al sur del Sahara."
+   }
+  },
+  {
+   "y": 1669,
+   "t": {
+    "en": "A scholar of Bornu finished a Qur'an with notes between its lines in Old Kanembu, in Arabic letters. Teachers still use a form of that old tongue, Tarjumo, which their pupils must learn.",
+    "es": "Un sabio de Bornu terminó un Corán con notas entre líneas en kanembu antiguo, con letras árabes. Los maestros usan todavía una forma de esa lengua, el tarjumo, que sus alumnos tienen que aprender."
+   }
+  },
+  {
+   "y": 1808,
+   "t": {
+    "en": "Fula fighters of Usman dan Fodio burned Ngazargamu. The rulers fled east, and Manga villages along the Komadugu set up on their own.",
+    "es": "Los combatientes fula de Usman dan Fodio quemaron Ngazargamu. Los reyes huyeron al este, y las aldeas manga del Komadugu se arreglaron por su cuenta."
+   }
+  },
+  {
+   "y": 1973,
+   "t": {
+    "en": "Lake Chad drew back from Niger altogether and herds died at its old shore. Fishers at N'Guigmi planted millet and peppers where they had cast nets.",
+    "es": "El lago Chad se retiró del todo de Níger y los rebaños murieron en su antigua orilla. Los pescadores de N'Guigmi sembraron mijo y pimientos donde antes echaban las redes."
+   }
+  },
+  {
+   "y": 2015,
+   "t": {
+    "en": "Boko Haram attacked Bosso and Diffa. A quarter of a million people from both sides of the border sheltered along the main road, most of them speaking Kanuri, Hausa or Buduma.",
+    "es": "Boko Haram atacó Bosso y Diffa. Un cuarto de millón de personas de ambos lados de la frontera se refugió junto a la carretera; casi todas hablaban kanuri, hausa o buduma."
+   }
+  }
+ ]
+},
+{
+ "id": "ne-zarma",
+ "name": {
+  "en": "Zarma Country: Niamey and Dosso",
+  "es": "País zarma: Niamey y Dosso"
+ },
+ "adm": [
+  "NER:Niamey",
+  "NER:Dosso",
+  "NER:Tillabéri"
+ ],
+ "home": "-500 songhay20 unknown*; 500 songhay42 hausa5 unknown*; 1000 songhay62 hausa10 unknown*; 1400 hausa12 unknown7 senufo3 songhay*; 1650 hausa7 fula6 berber2 songhay*; 1850 hausa6 fula7 berber3 songhay*; 1950 hausa8 fula7 berber3 songhay*; 2020 hausa17 fula9 berber4 songhay*",
+ "court": "-500 -; 1000 songhay; 1899 french songhay; 1960 french; 2020 french",
+ "written": "-500 -; 1500 arabic; 1899 french arabic; 1960 french; 2020 french",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Fishers and rice growers along the river, millet farmers on the plateau. Songhay has no sure relatives nearby; many scholars tie it to the Saharan tongues of the north-east.",
+    "es": "Pescadores y cultivadores de arroz junto al río, y de mijo en la meseta. El songhay no tiene parientes seguros cerca; muchos estudiosos lo unen a lenguas saharianas del noreste."
+   }
+  },
+  {
+   "y": 1500,
+   "t": {
+    "en": "The Zarma say Mali Bero carried them here from the west on a flying raft of straw, after a quarrel with Tuareg children. Their language is a sister of Gao's Songhay.",
+    "es": "Los zarma cuentan que Mali Bero los trajo del oeste en una balsa de paja voladora, tras un pleito con niños tuareg. Su lengua es hermana del songhay de Gao."
+   }
+  },
+  {
+   "y": 1591,
+   "t": {
+    "en": "When Morocco took Gao, askias who refused to yield went on fighting downstream, in Dendi. The Moroccans never got far beyond Say.",
+    "es": "Cuando Marruecos tomó Gao, los askias que no quisieron rendirse siguieron luchando río abajo, en Dendi. Los marroquíes nunca pasaron mucho más allá de Say."
+   }
+  },
+  {
+   "y": 1896,
+   "t": {
+    "en": "Issa Korombé, the Zarma war leader, fell at Boumba against the Fula and their allies. Griots sing him still; the zarmakoy of Dosso turned to the French for help.",
+    "es": "Issa Korombé, jefe de guerra zarma, cayó en Boumba contra los fula y sus aliados. Los griots lo cantan todavía; el zarmakoy de Dosso buscó la ayuda de los franceses."
+   }
+  },
+  {
+   "y": 1905,
+   "t": {
+    "en": "A blind preacher, Saidou, called on the Zarma villages of Kobkitanda to throw out the French, who crushed them. Forced labour went on for forty years more.",
+    "es": "Un predicador ciego, Saidou, llamó a las aldeas zarma de Kobkitanda a echar a los franceses, que las aplastaron. El trabajo forzado siguió cuarenta años más."
+   }
+  },
+  {
+   "y": 1926,
+   "t": {
+    "en": "Niamey, a cluster of villages by the river, became the capital for good. Zarma men walked each dry season to the ports of the Gold Coast and came home with cloth, songs and some English.",
+    "es": "Niamey, un puñado de aldeas junto al río, fue la capital definitiva. En la estación seca los zarma iban a pie a los puertos de la Costa de Oro y volvían con telas, canciones y algo de inglés."
+   }
+  },
+  {
+   "y": 1931,
+   "t": {
+    "en": "Locusts had eaten the millet, and officers wouldn't believe that people were starving. The famine that followed is the worst the Zarma country remembers.",
+    "es": "La langosta se había comido el mijo y los oficiales no creían que la gente muriera de hambre. La hambruna que siguió es la peor que recuerda el país zarma."
+   }
+  },
+  {
+   "y": 1977,
+   "t": {
+    "en": "Around Niamey the census of 1977 found 64 in 100 people with Zarma or Songhay as first language and 12 with Hausa. In the markets of the capital Hausa has since caught up.",
+    "es": "En el censo de 1977, 64 de cada 100 personas de la zona de Niamey tenían como primera lengua el zarma o songhay, y 12 el hausa. En los mercados de la capital, el hausa ya lo ha alcanzado."
+   }
+  }
+ ]
+},
+{
+ "id": "ne-west-bank",
+ "name": {
+  "en": "Right Bank: Téra and Say",
+  "es": "Orilla derecha: Téra y Say"
+ },
+ "adm": [
+  "NER:Tillabéri@west-bank"
+ ],
+ "home": "-500 senufo25 songhay15 unknown*; 500 senufo38 songhay31 unknown*; 1000 senufo40 unknown12 songhay*; 1400 senufo35 fula5 berber2 songhay*; 1650 senufo24 fula11 berber4 songhay*; 1810 senufo14 fula25 berber4 songhay*; 1900 senufo10 fula31 berber5 songhay*; 1950 senufo9 fula31 berber5 songhay*; 2020 senufo8 fula31 berber5 songhay*",
+ "court": "-500 -; 1000 songhay senufo; 1600 songhay; 1820 fula songhay; 1898 french; 1960 french; 2020 french",
+ "written": "-500 -; 1500 arabic; 1820 arabic fula; 1898 french arabic; 1960 french; 2020 french",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Villages of farmers along the Sirba and the Gorouol, streams that run dry each year. Some of their speech was probably Gur, some perhaps an early Songhay.",
+    "es": "Aldeas de agricultores junto al Sirba y el Gorouol, ríos que se secan cada año. Allí se hablaban probablemente lenguas gur y quizá un songhay temprano."
+   }
+  },
+  {
+   "y": 500,
+   "t": {
+    "en": "At Bura people buried their dead under tall clay jars topped with faces and horsemen. The site was found in 1975 by a boy who was hunting; the language of its makers is unknown.",
+    "es": "En Bura enterraban a los muertos bajo altas vasijas de barro coronadas con rostros y jinetes. Las halló en 1975 un muchacho que cazaba; no se sabe qué lengua hablaban quienes las hicieron."
+   }
+  },
+  {
+   "y": 1600,
+   "t": {
+    "en": "Songhay nobles who fled the Moroccans settled around Téra and Gothèye and ruled its Kurumba and Gurma villages. Most of those took up Songhay.",
+    "es": "Nobles songhay que huían de los marroquíes se asentaron en torno a Téra y Gothèye y gobernaron a sus aldeas kurumba y gurma. La mayoría de estas adoptó el songhay."
+   }
+  },
+  {
+   "y": 1810,
+   "t": {
+    "en": "Alfa Mohamed Diobo, a Fula scholar from Masina, founded Say, which soon counted as a holy town. Pupils came from far to read Arabic books explained in Fula.",
+    "es": "Alfa Mohamed Diobo, sabio fula de Masina, fundó Say, que pronto pasó por ciudad santa. De lejos venían alumnos a leer libros en árabe explicados en fula."
+   }
+  },
+  {
+   "y": 1890,
+   "t": {
+    "en": "In London and Paris a line was drawn from Say to Barroua on Lake Chad: France to the north, Britain to the south. Nobody in Say had been asked, or told.",
+    "es": "En Londres y París trazaron una línea de Say a Barroua, en el lago Chad: Francia al norte, Gran Bretaña al sur. A nadie en Say se le preguntó ni se le avisó."
+   }
+  },
+  {
+   "y": 1948,
+   "t": {
+    "en": "Jean Rouch filmed the Sohantye of Wanzerbé, near Téra, magicians who claim descent from Sonni Ali. He wrote down their spells, in a Songhay so old that it is hard to follow.",
+    "es": "Jean Rouch filmó a los sohantye de Wanzerbé, cerca de Téra, magos que se dicen descendientes de Sonni Ali. Puso por escrito sus conjuros, en un songhay tan antiguo que cuesta seguirlo."
+   }
+  },
+  {
+   "y": 1986,
+   "t": {
+    "en": "The Islamic University opened at Say. Students from some twenty countries take courses there in Arabic, French and English.",
+    "es": "En Say abrió la Universidad Islámica. Estudiantes de unos veinte países siguen allí cursos en árabe, francés e inglés."
+   }
+  },
+  {
+   "y": 2021,
+   "t": {
+    "en": "Armed groups held much of the bush along the border with Burkina Faso; villagers were killed and schools shut. Songhay, Fula and Gurma families fled to Téra, Torodi and Niamey.",
+    "es": "Grupos armados dominaban buena parte del monte junto a la frontera con Burkina Faso; mataron a aldeanos y cerraron las escuelas. Familias songhay, fula y gurma huyeron a Téra, Torodi y Niamey."
+   }
+  }
+ ]
+},
+{
+ "id": "ne-arewa",
+ "name": {
+  "en": "Arewa and Kurfey",
+  "es": "Arewa y Kurfey"
+ },
+ "adm": [
+  "NER:Dosso@arewa",
+  "NER:Tillabéri@arewa"
+ ],
+ "home": "-500 hausa15 songhay10 unknown*; 500 hausa35 songhay15 unknown*; 1000 hausa50 songhay20 unknown*; 1400 songhay23 berber5 unknown8 hausa*; 1650 songhay17 berber6 fula3 hausa*; 1850 songhay13 berber6 fula4 hausa*; 1950 songhay10 berber7 fula5 hausa*; 2020 songhay8 berber7 fula6 hausa*",
+ "court": "-500 -; 1000 hausa; 1899 french hausa; 1960 french; 2020 french",
+ "written": "-500 -; 1899 french; 1960 french hausa; 2020 french hausa",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Dry valleys, the dallols, run south here with water just under the sand. Hausa and Songhay farmers would later meet along them; who dug the first wells isn't known.",
+    "es": "Aquí bajan hacia el sur valles secos, los dallol, con agua bajo la arena. En ellos se encontrarían después campesinos hausa y songhay; no se sabe quién cavó los primeros pozos."
+   }
+  },
+  {
+   "y": 1300,
+   "t": {
+    "en": "Heaps of slag and thousands of small furnaces around Dogondoutchi, Hausa for \"high rock\", tell of smiths who worked here for centuries.",
+    "es": "Los montones de escoria y los miles de hornos pequeños cerca de Dogondoutchi, \"roca alta\" en hausa, hablan de herreros que trabajaron aquí durante siglos."
+   }
+  },
+  {
+   "y": 1650,
+   "t": {
+    "en": "By tradition riders from Bornu, led by Ari, married into the old Gubawa families. Their children, the Mawri, spoke Hausa: chiefs ruled the people, and priests the land.",
+    "es": "Según la tradición, jinetes de Bornu al mando de Ari se casaron con las viejas familias gubawa. Sus hijos, los mawri, hablaban hausa: los jefes mandaban en la gente y los sacerdotes en la tierra."
+   }
+  },
+  {
+   "y": 1899,
+   "t": {
+    "en": "At Lougou the Sarraounia, queen and priestess, fought the column of Voulet and Chanoine with arrows and slipped away into the bush. \"Sarraounia\" is Hausa for queen.",
+    "es": "En Lougou, la Sarraounia, reina y sacerdotisa, combatió con flechas a la columna de Voulet y Chanoine y se escabulló en el monte. \"Sarraounia\" quiere decir reina en hausa."
+   }
+  },
+  {
+   "y": 1925,
+   "t": {
+    "en": "Around Filingué spirits of a new kind took hold of dancers: the Hauka, who marched, saluted and barked orders in a made-up French. The governor's men had them locked up.",
+    "es": "En la zona de Filingué se apoderó de los bailarines una nueva clase de espíritus: los hauka, que desfilaban, saludaban y ladraban órdenes en un francés inventado. Las autoridades los encerraron."
+   }
+  },
+  {
+   "y": 1986,
+   "t": {
+    "en": "Med Hondo's film Sarraounia, from a novel by Abdoulaye Mamani, carried the queen of Lougou to the world. Niger's schoolchildren learn her name now.",
+    "es": "La película Sarraounia, de Med Hondo, basada en una novela de Abdoulaye Mamani, llevó a la reina de Lougou por el mundo. Hoy los escolares de Níger aprenden su nombre."
+   }
+  },
+  {
+   "y": 2020,
+   "t": {
+    "en": "Eight people in ten speak Hausa at home. At weddings the Zarma and the Mawri trade insults by custom: as \"joking cousins\", they may not take offence.",
+    "es": "Ocho de cada diez hablan hausa en casa. En las bodas, zarma y mawri se insultan por costumbre: son \"primos de broma\" y no pueden ofenderse."
+   }
+  }
+ ]
+},
+{
+ "id": "td-tibesti",
+ "name": {
+  "en": "Tibesti and Borkou",
+  "es": "Tibesti y Borku"
+ },
+ "adm": [
+  "TCD:Tibesti",
+  "TCD:Borkou"
+ ],
+ "home": "-500 kanuri55 unknown*; 500 kanuri85 unknown*; 1000 berber2 unknown3 kanuri*; 1500 berber2 kanuri*; 1850 sudanese-arabic4 kanuri*; 1950 sudanese-arabic7 kanuri*; 2020 sudanese-arabic12 kanuri*",
+ "court": "-500 -; 1000 kanuri; 1914 french kanuri; 1960 french; 1978 arabic french; 2020 arabic french",
+ "written": "-500 -; 1850 arabic; 1914 french arabic; 1978 arabic french; 2020 arabic french",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "About 440 BC Herodotus wrote of \"cave-dwelling Ethiopians\" south of Libya, the swiftest runners known, whose speech was like the squeak of bats. Many think of the Tubu of these mountains.",
+    "es": "Hacia 440 a. C. Heródoto habló de unos \"etíopes de las cuevas\", al sur de Libia, los más veloces que se conocían, que chillaban como murciélagos al hablar. Muchos piensan en los tubu de estas montañas."
+   }
+  },
+  {
+   "y": 1000,
+   "t": {
+    "en": "Tu, \"the rock\", is the Tubu name for Tibesti, and Teda or Tubu its people. Their language is a cousin of Kanuri, and they lived scattered in clans, each with its own camel brand.",
+    "es": "Los tubu llaman Tu, \"la roca\", al Tibesti, y de ahí viene su nombre. Su lengua es prima del kanuri, y vivían dispersos en clanes, cada uno con su marca de camello."
+   }
+  },
+  {
+   "y": 1600,
+   "t": {
+    "en": "Clans of the massif agreed to put a derde above them, a judge rather than a king, always from the Tomagra clan. He held court in Tedaga, under a tree.",
+    "es": "Los clanes del macizo acordaron poner sobre ellos un derde, juez más que rey, siempre del clan tomagra. Impartía justicia en tedaga, a la sombra de un árbol."
+   }
+  },
+  {
+   "y": 1869,
+   "t": {
+    "en": "Gustav Nachtigal, first European in Tibesti, was held at Bardaï for a month and fled by night. He brought home the first good word list of Tedaga.",
+    "es": "Gustav Nachtigal, primer europeo en el Tibesti, estuvo retenido un mes en Bardaï y huyó de noche. Se llevó la primera buena lista de palabras del tedaga."
+   }
+  },
+  {
+   "y": 1913,
+   "t": {
+    "en": "The French stormed the Sanusi lodge at Aïn Galaka, where children had learned Arabic and the Qur'an. Faya became their garrison town among the palms.",
+    "es": "Los franceses asaltaron la zauía sanusí de Aïn Galaka, donde los niños aprendían árabe y el Corán. Faya fue su ciudad de guarnición, entre palmeras."
+   }
+  },
+  {
+   "y": 1987,
+   "t": {
+    "en": "Fighters in pickup trucks, many of them Tubu, beat Libya's tanks at Fada and Ouadi Doum. In 1994 the court at The Hague gave the Aouzou strip to Chad.",
+    "es": "Combatientes, muchos de ellos tubu, en camionetas, vencieron a los tanques de Libia en Fada y Ouadi Doum. En 1994, el tribunal de La Haya dio a Chad la franja de Aouzou."
+   }
+  },
+  {
+   "y": 2013,
+   "t": {
+    "en": "A gold rush brought tens of thousands of men to Tibesti, and with them the Arabic of Chad and Sudan. Tedaga is still what a child here hears first.",
+    "es": "La fiebre del oro llevó al Tibesti a decenas de miles de hombres, y con ellos el árabe de Chad y de Sudán. El tedaga sigue siendo lo primero que oye aquí un niño."
+   }
+  }
+ ]
+},
+{
+ "id": "td-ennedi",
+ "name": {
+  "en": "Ennedi and the Zaghawa",
+  "es": "Ennedi y los zaghawa"
+ },
+ "adm": [
+  "TCD:Ennedi-Est",
+  "TCD:Ennedi-Ouest",
+  "TCD:Wadi Fira@kobe"
+ ],
+ "home": "-500 kanuri45 unknown*; 500 kanuri78 unknown*; 1000 unknown3 kanuri*; 1400 sudanese-arabic3 kanuri*; 1700 sudanese-arabic8 kanuri*; 1850 sudanese-arabic12 kanuri*; 1950 sudanese-arabic16 kanuri*; 2020 sudanese-arabic21 kanuri*",
+ "court": "-500 -; 900 kanuri; 1650 kanuri arabic; 1912 french kanuri; 1960 french; 1978 french arabic; 2020 french arabic",
+ "written": "-500 -; 1650 arabic; 1912 arabic french; 1960 french arabic; 2020 french arabic",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Painters had covered the rock shelters of Ennedi with cows, women in fine skirts and, lately, horses at full gallop. They probably spoke early Saharan languages.",
+    "es": "Los abrigos de roca de Ennedi estaban cubiertos de vacas, mujeres con faldas finas y, desde hacía poco, caballos a todo galope. Es probable que sus pintores hablaran lenguas saharianas tempranas."
+   }
+  },
+  {
+   "y": 872,
+   "t": {
+    "en": "Al-Ya'qubi, an Arab historian, put the Zaghawa in Kanem: they lived in huts of reeds, had no towns, and their king was called Kakura. They call themselves Beri, and their language Beria.",
+    "es": "Al-Yaqubi, historiador árabe, situó a los zaghawa en Kanem: vivían en chozas de caña, sin ciudades, y su rey se llamaba Kakura. Ellos se llaman beri, y a su lengua, beria."
+   }
+  },
+  {
+   "y": 1650,
+   "t": {
+    "en": "By tradition Abdullay Boru brought Islam to the Kobe Zaghawa and became their sultan. Rain rites on the mountains went on, with prayers in Beria, for three centuries more.",
+    "es": "Según la tradición, Abdullay Boru llevó el islam a los zaghawa kobe y fue su sultán. Los ritos de lluvia en las montañas, con rezos en beria, siguieron tres siglos más."
+   }
+  },
+  {
+   "y": 1912,
+   "t": {
+    "en": "French officers took Iriba and Fada. When they drew the border with Darfur in 1924, half the Zaghawa found themselves British subjects.",
+    "es": "Oficiales franceses tomaron Iriba y Fada. Cuando se fijó la frontera con Darfur, en 1924, la mitad de los zaghawa resultó ser súbdita británica."
+   }
+  },
+  {
+   "y": 1955,
+   "t": {
+    "en": "Adam Tajir, a schoolteacher, made letters for Beria out of the brands that clans burn on their camels. A vet, Siddick Adam Issa, reworked them in 2000; computers got them in 2025.",
+    "es": "Adam Tajir, un maestro, hizo letras para el beria con las marcas que los clanes ponen a sus camellos. Un veterinario, Siddick Adam Issa, las rehízo en 2000; en 2025 llegaron a las computadoras."
+   }
+  },
+  {
+   "y": 1990,
+   "t": {
+    "en": "Idriss Déby, a herder's son from Berdoba, drove into N'Djamena with an army full of Zaghawa. In barracks and ministries people learned to know the sound of Beria.",
+    "es": "Idriss Déby, hijo de un pastor de Berdoba, entró en Yamena con un ejército lleno de zaghawa. En cuarteles y ministerios la gente empezó a reconocer el sonido del beria."
+   }
+  },
+  {
+   "y": 2003,
+   "t": {
+    "en": "War in Darfur drove some 200,000 people across the border within a year, many of them Zaghawa, to camps at Iridimi, Touloum and Am Nabak. Schools there taught in Arabic.",
+    "es": "La guerra de Darfur empujó en un año a unas 200 000 personas al otro lado de la frontera, muchas de ellas zaghawa, a campos como Iridimi, Touloum y Am Nabak. Sus escuelas enseñaban en árabe."
+   }
+  }
+ ]
+},
+{
+ "id": "td-ouaddai",
+ "name": {
+  "en": "Ouaddaï and Dar Sila",
+  "es": "Uadai y Dar Sila"
+ },
+ "adm": [
+  "TCD:Ouaddaï",
+  "TCD:Wadi Fira",
+  "TCD:Sila"
+ ],
+ "home": "-500 fur40 unknown*; 500 fur66 unknown*; 1000 unknown12 fur*; 1400 sudanese-arabic6 unknown3 fur*; 1640 sudanese-arabic16 fur*; 1800 sudanese-arabic22 fur*; 1900 sudanese-arabic25 kanuri2 fur*; 1950 sudanese-arabic29 kanuri2 fur*; 2020 sudanese-arabic40 kanuri3 fur*",
+ "court": "-500 -; 1000 fur; 1500 arabic fur; 1635 fur arabic; 1909 french fur arabic; 1960 french; 1978 french arabic; 2020 french arabic",
+ "written": "-500 -; 1500 arabic; 1909 arabic french; 1960 french arabic; 2020 french arabic",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Millet terraces climb hills here that nobody farms now. The languages of the region, Maba, Masalit, Mimi, Tama, are so unlike each other that they must be very old in it.",
+    "es": "Por estos cerros suben terrazas de mijo que ya nadie cultiva. Las lenguas de la región, maba, masalit, mimi, tama, son tan distintas entre sí que deben de llevar aquí muchísimo tiempo."
+   }
+  },
+  {
+   "y": 1500,
+   "t": {
+    "en": "The Tunjur ruled from Kadama, after the Daju; both came from the east. The Daju went on in the hills of Sila with a sultan and a language of their own, and still do.",
+    "es": "Los tunjur gobernaban desde Kadama, tras los daju; ambos venían del este. Los daju siguieron en los cerros de Sila con sultán y lengua propios, y allí siguen."
+   }
+  },
+  {
+   "y": 1635,
+   "t": {
+    "en": "Abd el-Kerim raised the Maba against the Tunjur and founded Wadai, with a brick palace at Ouara. The court spoke Maba, or Bura Mabang, and wrote its letters in Arabic.",
+    "es": "Abd el-Kerim alzó a los maba contra los tunjur y fundó Uadai, con un palacio de ladrillo en Ouara. La corte hablaba maba, o bura mabang, y escribía sus cartas en árabe."
+   }
+  },
+  {
+   "y": 1810,
+   "t": {
+    "en": "A merchant found the straight road over the desert to Benghazi. Wadai sold ivory, ostrich feathers and enslaved people for guns; from about 1850 Abéché was the capital.",
+    "es": "Un mercader halló el camino directo a Bengasi por el desierto. Uadai vendía marfil, plumas de avestruz y esclavos a cambio de armas; desde cerca de 1850 la capital fue Abéché."
+   }
+  },
+  {
+   "y": 1910,
+   "t": {
+    "en": "Sultan Tajeddin of the Masalit destroyed two French columns and killed Colonel Moll. He too fell; France and Britain later split his land, Dar Masalit, between them.",
+    "es": "El sultán Tajeddin de los masalit destruyó dos columnas francesas y mató al coronel Moll. Él también cayó; Francia y Gran Bretaña se repartieron luego su tierra, Dar Masalit."
+   }
+  },
+  {
+   "y": 1917,
+   "t": {
+    "en": "On 15 November French troops at Abéché hacked scholars and dignitaries to death with machetes, a hundred or more. Many who could teach fled to Egypt and Sudan with their books.",
+    "es": "El 15 de noviembre, tropas francesas mataron a machetazos en Abéché a sabios y dignatarios, cien o más. Muchos de los que podían enseñar huyeron con sus libros a Egipto y Sudán."
+   }
+  },
+  {
+   "y": 1950,
+   "t": {
+    "en": "Sheikh Ulaysh Awuda taught hundreds of pupils in Arabic at Abéché until the French sent him away and opened a school in both languages.",
+    "es": "El jeque Ulaysh Awuda enseñaba en árabe a cientos de alumnos en Abéché, hasta que los franceses lo expulsaron y abrieron una escuela en las dos lenguas."
+   }
+  },
+  {
+   "y": 2023,
+   "t": {
+    "en": "War in Sudan sent over half a million people through Adré in a year, most of them Masalit who had survived massacres in Geneina. The border town had held 40,000.",
+    "es": "En un año, la guerra de Sudán llevó por Adré a más de medio millón de personas, la mayoría masalit que habían sobrevivido a las matanzas de Geneina. El pueblo tenía 40 000 habitantes."
+   }
+  }
+ ]
+},
+{
+ "id": "td-batha",
+ "name": {
+  "en": "Batha and Lake Fitri",
+  "es": "Batha y el lago Fitri"
+ },
+ "adm": [
+  "TCD:Batha"
+ ],
+ "home": "-500 sara20 chadic-other20 unknown*; 500 sara35 chadic-other26 unknown*; 1000 chadic-other28 kanuri8 unknown15 sara*; 1400 chadic-other22 kanuri13 sudanese-arabic10 unknown3 sara*; 1550 chadic-other15 kanuri12 sudanese-arabic25 sara*; 1750 sara38 chadic-other11 kanuri9 sudanese-arabic*; 1900 sara32 chadic-other9 kanuri7 sudanese-arabic*; 1950 sara30 chadic-other8 kanuri7 sudanese-arabic*; 2020 sara26 chadic-other6 kanuri6 sudanese-arabic*",
+ "court": "-500 -; 1000 sara; 1635 sara fur; 1909 french; 1960 french; 1978 french arabic; 2020 french arabic",
+ "written": "-500 -; 1550 arabic; 1909 arabic french; 1960 french arabic; 2020 french arabic",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Lake Fitri filled each year from the river Batha, as it does now, and drew fishers and hunters. Of what they spoke we have only guesses.",
+    "es": "El lago Fitri se llenaba cada año con el río Batha, como ahora, y atraía a pescadores y cazadores. De lo que hablaban solo hay conjeturas."
+   }
+  },
+  {
+   "y": 1380,
+   "t": {
+    "en": "The Bulala of Lake Fitri fought four kings of Kanem to the death and took their capital, Njimi. Their language, Naba, is a cousin of Bagirmi and Sara.",
+    "es": "Los bulala del lago Fitri dieron muerte en combate a cuatro reyes de Kanem y tomaron su capital, Njimi. Su lengua, el naba, es prima del bagirmi y del sara."
+   }
+  },
+  {
+   "y": 1526,
+   "t": {
+    "en": "Leo Africanus wrote of Gaoga, a kingdom between Bornu and Nubia that traded with Cairo. Many scholars take it to be that of the Bulala.",
+    "es": "León el Africano habló de Gaoga, reino entre Bornu y Nubia que comerciaba con El Cairo. Muchos estudiosos creen que era el de los bulala."
+   }
+  },
+  {
+   "y": 1600,
+   "t": {
+    "en": "Arabs of the Juhayna, coming from the Nile, had given up camels for cows, which stand rain better. Their Arabic spread west with the herds to beyond Lake Chad.",
+    "es": "Árabes yuhayna, venidos del Nilo, habían cambiado los camellos por vacas, que aguantan mejor la lluvia. Su árabe se extendió al oeste con el ganado, hasta más allá del lago Chad."
+   }
+  },
+  {
+   "y": 1700,
+   "t": {
+    "en": "The sultan at Yao paid tribute to Wadai, but kept a rank no other vassal had, for the age of his house and its name as an old Muslim line.",
+    "es": "El sultán de Yao pagaba tributo a Uadai. Conservaba, eso sí, un rango que no tenía otro vasallo, por la antigüedad de su casa y su fama de gran linaje musulmán."
+   }
+  },
+  {
+   "y": 1909,
+   "t": {
+    "en": "The French came to Yao and Ati. They counted the Missirié and other Arab clans by their tents and fixed their routes, always through interpreters of Arabic.",
+    "es": "Los franceses llegaron a Yao y Ati. Contaban por tiendas a los missirié y otros clanes árabes y les fijaban las rutas, siempre con intérpretes de árabe."
+   }
+  },
+  {
+   "y": 1984,
+   "t": {
+    "en": "Lake Fitri all but dried up, and much of the cattle died. Arab camps have since settled ever closer to its shore.",
+    "es": "El lago Fitri quedó casi seco y murió buena parte del ganado. Desde entonces los campamentos árabes se instalan cada vez más cerca de la orilla."
+   }
+  },
+  {
+   "y": 2020,
+   "t": {
+    "en": "Naba lives on in the villages around the lake, among Bulala, Kuka and Medogo. Beyond them Arabic is the mother tongue of the pastures and the talk of every market.",
+    "es": "El naba vive en las aldeas del lago, entre bulala, kuka y medogo. Más allá, el árabe es la lengua materna de los pastos y la de todos los mercados."
+   }
+  }
+ ]
+},
+{
+ "id": "td-guera",
+ "name": {
+  "en": "The Guéra Mountains",
+  "es": "Las montañas del Guéra"
+ },
+ "adm": [
+  "TCD:Guéra"
+ ],
+ "home": "-500 chadic-other30 unknown*; 500 chadic-other52 sara8 unknown*; 1000 sara12 unknown20 chadic-other*; 1400 sara14 sudanese-arabic3 unknown4 chadic-other*; 1700 sara13 sudanese-arabic11 chadic-other*; 1850 sara12 sudanese-arabic14 chadic-other*; 1950 sara11 sudanese-arabic20 chadic-other*; 2020 sara10 sudanese-arabic30 fula2 chadic-other*",
+ "court": "-500 -; 1000 chadic-other sara; 1911 french; 1960 french; 1978 french arabic; 2020 french arabic",
+ "written": "-500 -; 1911 french; 1978 french arabic; 2020 french arabic",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Granite peaks rise to 1,600 m from a flat plain. People speaking Chadic languages, far cousins of Hausa, may already have been moving in among them.",
+    "es": "Picos de granito se alzan hasta 1600 m sobre una llanura. Entre ellos quizá ya se iba instalando gente de lenguas chádicas, primas lejanas del hausa."
+   }
+  },
+  {
+   "y": 1000,
+   "t": {
+    "en": "Each hill became a refuge, and nearly each hill a language: Dangaléat, Migama, Mokilko, Bidiya and some fifteen more. Arabs later called them all Hadjarai, \"of the stones\".",
+    "es": "Cada cerro fue un refugio, y casi cada cerro una lengua: dangaléat, migama, mokilko, bidiya y unas quince más. Los árabes los llamaron luego a todos hadjarai, \"los de las piedras\"."
+   }
+  },
+  {
+   "y": 1520,
+   "t": {
+    "en": "The Kenga of Mount Guéra, whose speech is close to Bagirmi, say that hunters from their villages went west and founded the kingdom of Bagirmi. Both sides still tell it.",
+    "es": "Los kenga del monte Guéra, de habla cercana al bagirmi, cuentan que cazadores de sus aldeas fueron al oeste y fundaron el reino de Bagirmi. Las dos partes lo cuentan aún."
+   }
+  },
+  {
+   "y": 1850,
+   "t": {
+    "en": "Wadai's horsemen came every dry season to take slaves. Villages watched from the rocks and called on the margay, spirits of a place, who spoke through women in trance.",
+    "es": "Los jinetes de Uadai venían cada estación seca por esclavos. Las aldeas vigilaban desde las rocas e invocaban a los margay, espíritus del lugar que hablaban por boca de mujeres en trance."
+   }
+  },
+  {
+   "y": 1965,
+   "t": {
+    "en": "At Mangalmé Moubi farmers, taxed several times over, killed officials; the army killed hundreds. Chad's long civil wars are usually counted from that day.",
+    "es": "En Mangalmé, campesinos moubi a los que cobraban varias veces el impuesto mataron a funcionarios; el ejército mató a cientos. De ahí se suelen contar las largas guerras civiles de Chad."
+   }
+  },
+  {
+   "y": 1987,
+   "t": {
+    "en": "Hissène Habré's police turned on the Hadjarai, who had helped him to power, and arrested, tortured and killed them. A court in Dakar gave him life in prison in 2016.",
+    "es": "La policía de Hissène Habré se volvió contra los hadjarai, que lo habían ayudado a llegar al poder: detuvo, torturó y mató. En 2016, un tribunal de Dakar lo condenó a cadena perpetua."
+   }
+  },
+  {
+   "y": 2020,
+   "t": {
+    "en": "Around twenty languages are still spoken in the mountains, some by fewer than 5,000 people. In Mongo, the main town, children of all of them play in Arabic.",
+    "es": "En las montañas se hablan aún unas veinte lenguas, algunas con menos de 5000 hablantes. En Mongo, la ciudad principal, niños de todas ellas juegan en árabe."
+   }
+  }
+ ]
+},
+{
+ "id": "td-salamat",
+ "name": {
+  "en": "Salamat",
+  "es": "Salamat"
+ },
+ "adm": [
+  "TCD:Salamat"
+ ],
+ "home": "-500 sara25 fur10 unknown*; 500 sara38 fur20 unknown*; 1000 fur30 unknown20 sara*; 1400 fur36 sudanese-arabic6 unknown7 sara*; 1700 fur33 sudanese-arabic24 sara*; 1850 sara33 fur29 sudanese-arabic*; 1900 sara18 fur25 sudanese-arabic*; 1950 sara15 fur22 sudanese-arabic*; 2020 sara11 fur19 sudanese-arabic*",
+ "court": "-500 -; 1500 fur; 1750 fur arabic; 1890 arabic fur; 1911 french; 1960 french; 1978 french arabic; 2020 french arabic",
+ "written": "-500 -; 1750 arabic; 1911 french arabic; 2020 french arabic",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Each summer the rivers turned these plains into a lake, as they still do. Fishers and gatherers lived on the mounds; their languages may be ancestors of Sara and its kin.",
+    "es": "Cada verano los ríos hacían de estas llanuras un lago, como todavía hoy. En los montículos vivían pescadores y recolectores; quizá hablaban lenguas antepasadas del sara y sus parientes."
+   }
+  },
+  {
+   "y": 1700,
+   "t": {
+    "en": "Salamat Arabs brought their cows down to the grass left by the flood, and married into the villages. The country took their name, and more and more their Arabic.",
+    "es": "Los árabes salamat bajaban con sus vacas al pasto que deja la crecida y se casaban en las aldeas. El país tomó su nombre y, cada vez más, su árabe."
+   }
+  },
+  {
+   "y": 1800,
+   "t": {
+    "en": "The sultans of Runga sent slaves and ivory to two masters at once, Wadai and Darfur. Runga is a cousin of Maba; its speakers now live on both sides of the southern border.",
+    "es": "Los sultanes de Runga enviaban esclavos y marfil a dos amos a la vez, Uadai y Darfur. El runga es primo del maba; sus hablantes viven hoy a los dos lados de la frontera sur."
+   }
+  },
+  {
+   "y": 1890,
+   "t": {
+    "en": "Rabih az-Zubayr, a slave trader's captain from the Nile, then his ally al-Sanusi, sultan of Dar al-Kuti, emptied the south of here. Whole peoples were killed, sold or driven off.",
+    "es": "Rabih az-Zubayr, capitán de un traficante de esclavos del Nilo, y luego su aliado al-Sanusi, sultán de Dar al-Kuti, vaciaron el sur de esta región. A pueblos enteros los mataron, los vendieron o los dispersaron."
+   }
+  },
+  {
+   "y": 1911,
+   "t": {
+    "en": "French troops killed al-Sanusi and made Am Timan a post. Survivors gathered along the new roads, from many peoples, and Arabic was the language they had in common.",
+    "es": "Tropas francesas mataron a al-Sanusi e hicieron de Am Timan un puesto. Los supervivientes, de muchos pueblos, se juntaron en los caminos nuevos, y el árabe era su lengua común."
+   }
+  },
+  {
+   "y": 1963,
+   "t": {
+    "en": "Zakouma, where raiders had once hunted people, became a national park, and its villages were moved out. Between 2002 and 2010 poachers killed nine in ten of its elephants.",
+    "es": "Zakouma, donde antes se cazaba gente, pasó a ser parque nacional, y sacaron de allí a las aldeas. Entre 2002 y 2010 los furtivos mataron a nueve de cada diez elefantes."
+   }
+  },
+  {
+   "y": 2020,
+   "t": {
+    "en": "About seven people in ten speak Arabic at home. Fongoro, a cousin of Bagirmi in the east, has almost no speakers left, and nobody knows how many small tongues went before it.",
+    "es": "Unas siete de cada diez personas hablan árabe en casa. El fongoro, primo del bagirmi, casi no tiene ya hablantes, y nadie sabe cuántas lenguas pequeñas callaron antes."
+   }
+  }
+ ]
+},
+{
+ "id": "td-kanem",
+ "name": {
+  "en": "Kanem and Bahr el Gazel",
+  "es": "Kanem y Bahr el Gazel"
+ },
+ "adm": [
+  "TCD:Kanem",
+  "TCD:Bahr el Gazel"
+ ],
+ "home": "-500 kanuri45 chadic-other15 unknown*; 500 chadic-other17 unknown15 kanuri*; 900 chadic-other14 unknown3 kanuri*; 1250 chadic-other5 sudanese-arabic3 kanuri*; 1400 sudanese-arabic8 sara8 chadic-other2 kanuri*; 1650 sudanese-arabic15 sara2 kanuri*; 1842 sudanese-arabic19 kanuri*; 1900 sudanese-arabic18 kanuri*; 1950 sudanese-arabic16 kanuri*; 2020 sudanese-arabic13 kanuri*",
+ "court": "-500 -; 800 kanuri; 1380 sara; 1570 kanuri; 1650 kanuri fur; 1842 arabic kanuri; 1902 french kanuri; 1960 french; 1978 french arabic; 2020 french arabic",
+ "written": "-500 -; 1085 arabic; 1902 arabic french; 1960 french arabic; 2020 french arabic",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Herders and farmers used the hollows between old dunes, where water is near. Most probably spoke early Saharan languages, of the family of Kanuri, Teda and Daza.",
+    "es": "Pastores y agricultores aprovechaban las hondonadas entre dunas viejas, donde el agua está cerca. Lo más probable es que hablaran lenguas saharianas tempranas, de la familia del kanuri, el teda y el daza."
+   }
+  },
+  {
+   "y": 872,
+   "t": {
+    "en": "Al-Ya'qubi named Kanem among the kingdoms south of the desert. It grew rich by sending captives over the desert to the Fezzan, and lasted, in one place or another, a thousand years.",
+    "es": "Al-Yaqubi nombró a Kanem entre los reinos del sur del desierto. Se enriqueció enviando cautivos al Fezán por el desierto y duró, en un lugar o en otro, mil años."
+   }
+  },
+  {
+   "y": 1085,
+   "t": {
+    "en": "King Hummay was Muslim, and a letter he had written for a teacher is known from later copies. The kings, the Sayfawa, claimed an Arab ancestor and spoke Kanembu.",
+    "es": "El rey Hummay era musulmán, y se conoce por copias posteriores una carta suya a favor de un maestro. Los reyes, los sayfawa, decían tener un antepasado árabe y hablaban kanembu."
+   }
+  },
+  {
+   "y": 1257,
+   "t": {
+    "en": "Kanem sent a giraffe as a gift to the sultan of Tunis, and crowds came out to see it. In Cairo, Kanem had already paid for a hostel for its own students of Arabic.",
+    "es": "Kanem mandó una jirafa de regalo al sultán de Túnez, y las multitudes salieron a verla. En El Cairo, Kanem ya había pagado un albergue para sus estudiantes de árabe."
+   }
+  },
+  {
+   "y": 1387,
+   "t": {
+    "en": "Beaten by the Bulala, king Umar ibn Idris left Njimi with his court for Bornu, west of the lake. Those who stayed are the Kanembu; those who left became the Kanuri.",
+    "es": "Vencido por los bulala, el rey Umar ibn Idris dejó Njimi con su corte y se fue a Bornu, al oeste del lago. Los que se quedaron son los kanembu; de los que se fueron salieron los kanuri."
+   }
+  },
+  {
+   "y": 1842,
+   "t": {
+    "en": "The Awlad Sulayman, Arabs driven from Libya by the Turks, fell on Kanem and stole tens of thousands of camels. Their Libyan Arabic can still be told from Chad's.",
+    "es": "Los awlad Sulayman, árabes que los turcos habían echado de Libia, cayeron sobre Kanem y robaron decenas de miles de camellos. Su árabe libio se distingue todavía del de Chad."
+   }
+  },
+  {
+   "y": 1902,
+   "t": {
+    "en": "The French took the Sanusi lodge of Bir Alali after two bloody failures. Mao, the old seat of a governor of Wadai, became their post, and its alifa stayed on in his palace.",
+    "es": "Los franceses tomaron la zauía sanusí de Bir Alali tras dos fracasos sangrientos. Mao, antigua sede de un gobernador de Uadai, fue su puesto, y su alifa siguió en su palacio."
+   }
+  },
+  {
+   "y": 2020,
+   "t": {
+    "en": "Dazaga, the language of the Gorane herders, and Kanembu are spoken by most. Many men sell in N'Djamena, or work in Libya, and come back with one more Arabic.",
+    "es": "La mayoría habla dazaga, la lengua de los pastores goran, o kanembu. Muchos hombres venden en Yamena o trabajan en Libia, y vuelven con un árabe más."
+   }
+  }
+ ]
+},
+{
+ "id": "td-lac",
+ "name": {
+  "en": "Lake Chad",
+  "es": "El lago Chad"
+ },
+ "adm": [
+  "TCD:Lac"
+ ],
+ "home": "-500 chadic-other45 kanuri10 unknown*; 500 kanuri20 unknown20 chadic-other*; 1000 kanuri35 unknown4 chadic-other*; 1400 kanuri46 sudanese-arabic3 chadic-other*; 1650 chadic-other44 sudanese-arabic5 kanuri*; 1850 chadic-other40 sudanese-arabic8 kanuri*; 1950 chadic-other33 sudanese-arabic7 hausa2 kanuri*; 2020 chadic-other25 sudanese-arabic8 hausa4 fula3 kanuri*",
+ "court": "-500 -; 900 chadic-other kanuri; 1902 french; 1960 french; 1978 french arabic; 2020 french arabic",
+ "written": "-500 -; 1750 arabic; 1902 french arabic; 1960 french arabic; 2020 french arabic",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "The lake was larger than now, with a rim of reeds and hundreds of islands. A dugout canoe found west of it, at Dufuna, is some 8,000 years old: boats came early here.",
+    "es": "El lago era mayor que hoy, con orla de juncos y cientos de islas. Una canoa hallada al oeste, en Dufuna, tiene unos 8000 años: aquí los barcos llegaron pronto."
+   }
+  },
+  {
+   "y": 1200,
+   "t": {
+    "en": "The Yedina, whom others call Buduma, \"people of the grass\", took to the islands. Their language is Chadic, close to that of the Kotoko towns on the southern shore.",
+    "es": "Los yedina, a quienes otros llaman buduma, \"gente de la hierba\", se instalaron en las islas. Su lengua es chádica, cercana a la de las ciudades kotoko de la orilla sur."
+   }
+  },
+  {
+   "y": 1580,
+   "t": {
+    "en": "Kings of Bornu ringed the lake but could not rule it. The Buduma came out of the reeds in papyrus boats, took cattle and people, and were gone before the horsemen arrived.",
+    "es": "Los reyes de Bornu rodeaban el lago, pero no lo gobernaban. Los buduma salían de los juncos en barcas de papiro, se llevaban ganado y gente, y se iban antes de que llegaran los jinetes."
+   }
+  },
+  {
+   "y": 1823,
+   "t": {
+    "en": "Dixon Denham met Buduma who had come ashore to sell, and noted how they lived. Their Kouri cows, with thick horns like floats, swim from island to island.",
+    "es": "Dixon Denham vio a unos buduma que venían a vender y tomó nota de cómo vivían. Sus vacas kuri, de cuernos gruesos como flotadores, nadan de isla en isla."
+   }
+  },
+  {
+   "y": 1950,
+   "t": {
+    "en": "Kanembu farmers walled off arms of the lake at Bol and grew wheat and maize in the black mud. A Buduma who wanted to sell there needed Kanembu.",
+    "es": "Los campesinos kanembu cerraban con diques brazos del lago en Bol y sembraban trigo y maíz en el barro negro. El buduma que quisiera vender allí necesitaba el kanembu."
+   }
+  },
+  {
+   "y": 1984,
+   "t": {
+    "en": "The lake had shrunk from 25,000 km² to less than a tenth of open water. Islands became pastures, and fishers from Mali and Nigeria came with Hausa.",
+    "es": "El lago había pasado de 25 000 km² a menos de una décima parte de agua abierta. Las islas se volvieron pastos, y llegaron pescadores de Malí y Nigeria que hablaban hausa."
+   }
+  },
+  {
+   "y": 2015,
+   "t": {
+    "en": "Boko Haram burned Ngouboua on the shore, and the army ordered the islands cleared. Tens of thousands of Buduma were moved to camps on dry land.",
+    "es": "Boko Haram quemó Ngouboua, en la orilla, y el ejército mandó evacuar las islas. Decenas de miles de buduma acabaron en campamentos en tierra firme."
+   }
+  }
+ ]
+},
+{
+ "id": "td-kotoko",
+ "name": {
+  "en": "Lower Chari: Sao Towns and N'Djamena",
+  "es": "Bajo Chari: ciudades sao y Yamena"
+ },
+ "adm": [
+  "TCD:Hadjer-Lamis",
+  "TCD:N'Djamena"
+ ],
+ "home": "-500 chadic-other60 unknown*; 500 kanuri5 unknown16 chadic-other*; 1000 kanuri8 unknown4 chadic-other*; 1400 kanuri10 sudanese-arabic6 sara2 chadic-other*; 1600 kanuri13 sudanese-arabic17 sara4 chadic-other*; 1800 chadic-other42 kanuri11 sara5 sudanese-arabic*; 1900 chadic-other27 kanuri12 sara5 sudanese-arabic*; 1950 chadic-other18 kanuri12 sara9 french2 sudanese-arabic*; 2020 sara17 kanuri12 chadic-other9 french5 sudanese-arabic*",
+ "court": "-500 -; 1000 chadic-other; 1560 chadic-other kanuri; 1893 arabic; 1900 french; 1960 french; 1978 french arabic; 2020 french arabic",
+ "written": "-500 -; 1500 arabic; 1900 french arabic; 2020 french arabic",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "People were settling on low mounds by the Chari. At Mdaga, north of today's capital, one was lived on from about 450 BC until the 1800s.",
+    "es": "La gente se instalaba en montículos bajos junto al Chari. En Mdaga, al norte de la capital de hoy, uno estuvo habitado desde cerca de 450 a. C. hasta el siglo XIX."
+   }
+  },
+  {
+   "y": 1100,
+   "t": {
+    "en": "The Sao, say the tales, were giants who drew their bows with one foot. They left walled towns, big burial jars and small clay heads; the Kotoko call them forebears.",
+    "es": "Los sao, dicen los relatos, eran gigantes que tensaban el arco con el pie. Dejaron ciudades amuralladas, grandes urnas y cabecitas de barro; los kotoko los llaman antepasados."
+   }
+  },
+  {
+   "y": 1391,
+   "t": {
+    "en": "The king of Bornu wrote to Cairo, in Arabic, to complain that Arabs of the region were carrying off free Muslims and selling them. It is the first letter we have from around Lake Chad.",
+    "es": "El rey de Bornu escribió a El Cairo, en árabe, para quejarse de que unos árabes de la región se llevaban a musulmanes libres y los vendían. Es la primera carta que se conserva del entorno del lago Chad."
+   }
+  },
+  {
+   "y": 1580,
+   "t": {
+    "en": "Idris Alauma of Bornu took Sao towns by filling their moats and cutting their trees. The Kotoko cities along the river kept their princes and paid tribute.",
+    "es": "Idris Alauma, de Bornu, tomó ciudades sao llenando sus fosos y talando sus árboles. Las ciudades kotoko del río conservaron a sus príncipes y pagaron tributo."
+   }
+  },
+  {
+   "y": 1900,
+   "t": {
+    "en": "On 22 April Rabih and the French major Lamy both fell at Kousseri. The fort built across the river took Lamy's name, and Arab, Kotoko and Bagirmi families settled by it.",
+    "es": "El 22 de abril, Rabih y el comandante francés Lamy cayeron en Kousseri. El fuerte de la otra orilla tomó el nombre de Lamy, y junto a él se instalaron familias árabes, kotoko y bagirmi."
+   }
+  },
+  {
+   "y": 1973,
+   "t": {
+    "en": "Fort-Lamy became N'Djamena, after an Arab village: \"we have rested\". Clerks and soldiers from the Sara south had filled the town, and French and Arabic shared its streets.",
+    "es": "Fort-Lamy pasó a ser Yamena, por una aldea árabe: \"hemos descansado\". Empleados y soldados del sur, sara, habían llenado la ciudad, y el francés y el árabe se repartían sus calles."
+   }
+  },
+  {
+   "y": 1979,
+   "t": {
+    "en": "War broke out between president and prime minister, and the city split along the lines of north and south. Tens of thousands of southerners left; many came back years later.",
+    "es": "Estalló la guerra entre el presidente y el primer ministro, y la ciudad se partió entre norte y sur. Decenas de miles de sureños se fueron; muchos volvieron años después."
+   }
+  },
+  {
+   "y": 2020,
+   "t": {
+    "en": "Chadian Arabic is what strangers speak first in N'Djamena, and more and more the first language of children. Kotoko is left to the old river towns.",
+    "es": "En Yamena, dos desconocidos se hablan primero en árabe chadiano, que es también, cada vez más, la primera lengua de los niños. El kotoko queda en los viejos pueblos del río."
+   }
+  }
+ ]
+},
+{
+ "id": "td-bagirmi",
+ "name": {
+  "en": "Bagirmi",
+  "es": "Bagirmi"
+ },
+ "adm": [
+  "TCD:Chari-Baguirmi"
+ ],
+ "home": "-500 sara25 chadic-other25 unknown*; 500 sara42 chadic-other29 unknown*; 1000 chadic-other30 unknown11 sara*; 1400 chadic-other24 sudanese-arabic6 fula2 sara*; 1600 sudanese-arabic15 chadic-other15 fula8 sara*; 1800 sudanese-arabic25 chadic-other9 fula12 sara*; 1900 sudanese-arabic34 chadic-other7 fula12 kanuri2 sara*; 1950 sara41 chadic-other7 fula12 kanuri3 sudanese-arabic*; 2020 sara32 chadic-other7 fula11 kanuri5 sudanese-arabic*",
+ "court": "-500 -; 1522 sara; 1600 sara arabic; 1897 french sara; 1960 french; 1978 french arabic; 2020 french arabic",
+ "written": "-500 -; 1570 arabic; 1897 arabic french; 1960 french arabic; 2020 french arabic",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Clay plains between two rivers, flooded half the year. Ancestors of the Bagirmi and Sara tongues and of Chadic ones probably already shared them.",
+    "es": "Llanuras de arcilla entre dos ríos, inundadas medio año. Es probable que ya las compartieran antepasados de las lenguas bagirmi y sara y de otras chádicas."
+   }
+  },
+  {
+   "y": 1522,
+   "t": {
+    "en": "Hunters from the hills of Kenga stopped under a tamarind where a Fula girl, Enya, sold milk. So, the story goes, arose Massenya, capital of Bagirmi: mass is \"tamarind\".",
+    "es": "Unos cazadores de los cerros de Kenga se detuvieron bajo un tamarindo donde una muchacha fula, Enya, vendía leche. Así, cuentan, nació Massenya, capital de Bagirmi: mass es \"tamarindo\"."
+   }
+  },
+  {
+   "y": 1570,
+   "t": {
+    "en": "Under King Abdallah the court took up Islam. The mbang, the ruler, spoke Tar Barma, and his scholars wrote the lists of kings in Arabic.",
+    "es": "Con el rey Abdallah la corte adoptó el islam. El mbang, el soberano, hablaba tar barma, y sus sabios escribían en árabe las listas de reyes."
+   }
+  },
+  {
+   "y": 1852,
+   "t": {
+    "en": "Heinrich Barth, taken for a spy, was put in irons at Massenya. He whiled away the wait with a blind Fula scholar who had read Aristotle and Plato in Arabic.",
+    "es": "A Heinrich Barth lo tomaron por espía y lo encadenaron en Massenya. Se le hizo corta la espera con un sabio fula, ciego, que había leído a Aristóteles y Platón en árabe."
+   }
+  },
+  {
+   "y": 1871,
+   "t": {
+    "en": "Wadai blew up Massenya's wall and marched off thousands, among them the best weavers, dyers and builders, to work in Abéché.",
+    "es": "Uadai voló la muralla de Massenya y se llevó a miles de personas, entre ellas los mejores tejedores, tintoreros y albañiles, para que trabajaran en Abéché."
+   }
+  },
+  {
+   "y": 1893,
+   "t": {
+    "en": "Rabih's army burned what was left, and in 1897 the mbang Gaourang signed with France to be rid of it. His kingdom, once feared by all the south, had few people now.",
+    "es": "El ejército de Rabih quemó lo que quedaba, y en 1897 el mbang Gaourang firmó con Francia para librarse de él. Su reino, antes temido en todo el sur, tenía ya poca gente."
+   }
+  },
+  {
+   "y": 1926,
+   "t": {
+    "en": "Gaston Muraz, an army doctor, printed a phrase book of the soldiers' Arabic, Turku, a pidgin with hardly any grammar. A form of it lives on at Bongor, to the south.",
+    "es": "Gaston Muraz, médico militar, publicó un vocabulario del árabe de los soldados, el turku, un pidgin casi sin gramática. Una forma de él sigue viva en Bongor, más al sur."
+   }
+  },
+  {
+   "y": 2020,
+   "t": {
+    "en": "The mbang still sits at Massenya, but Tar Barma is giving way to Arabic, village by village along the road. Arab and Fula herders outnumber its speakers.",
+    "es": "El mbang sigue en Massenya, pero el tar barma cede ante el árabe, aldea por aldea junto a la carretera. Los pastores árabes y fula son más que sus hablantes."
+   }
+  }
+ ]
+},
+{
+ "id": "td-mayo-kebbi",
+ "name": {
+  "en": "Mayo-Kebbi and the Middle Logone",
+  "es": "Mayo-Kebbi y el Logone medio"
+ },
+ "adm": [
+  "TCD:Mayo-Kebbi Est",
+  "TCD:Mayo-Kebbi Ouest",
+  "TCD:Tandjilé"
+ ],
+ "home": "-500 chadic-other35 adamawa20 unknown*; 500 chadic-other50 adamawa28 unknown*; 1000 adamawa32 unknown9 chadic-other*; 1400 adamawa33 sara5 chadic-other*; 1700 adamawa32 sara6 chadic-other*; 1850 adamawa30 sara7 fula3 chadic-other*; 1950 adamawa27 sara10 fula3 sudanese-arabic2 chadic-other*; 2020 adamawa23 sara14 fula3 sudanese-arabic4 chadic-other*",
+ "court": "-500 -; 1000 chadic-other; 1750 adamawa chadic-other; 1903 french; 1960 french; 1978 french arabic; 2020 french arabic",
+ "written": "-500 -; 1903 french; 1978 french arabic; 2020 french arabic",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Rivers here can flow in flood from the basin of the Chad to that of the Niger, and people moved the same way. Chadic and Adamawa languages met along the banks.",
+    "es": "En las crecidas, el agua pasa aquí de la cuenca del Chad a la del Níger, y la gente iba por el mismo camino. En estas orillas se encontraron lenguas chádicas y de Adamawa."
+   }
+  },
+  {
+   "y": 1750,
+   "t": {
+    "en": "The Mundang made their king, the Gong of Léré, master of rain. He was believed to answer for the harvest with his life, and old men tell of kings put to death after some years.",
+    "es": "Los mundang hicieron de su rey, el gong de Léré, el dueño de la lluvia. Se creía que respondía de la cosecha con su vida, y los ancianos hablan de reyes muertos tras unos años de reinado."
+   }
+  },
+  {
+   "y": 1840,
+   "t": {
+    "en": "Fula horsemen from Adamawa raided for slaves. The Mundang at Léré had horses too and held them off; Tupuri and Masa hid their cattle in the marshes.",
+    "es": "Jinetes fula de Adamawa venían a buscar esclavos. Los mundang de Léré también tenían caballos y los contuvieron; los tupuri y los masa escondían su ganado en los pantanos."
+   }
+  },
+  {
+   "y": 1911,
+   "t": {
+    "en": "France gave Germany this corner, from Léré to the Logone, for a free hand in Morocco. War brought it back in 1914, and few of its people ever learned a word of German.",
+    "es": "Francia dio a Alemania este rincón, de Léré al Logone, a cambio de manos libres en Marruecos. La guerra lo devolvió en 1914, y casi nadie aquí llegó a aprender una palabra de alemán."
+   }
+  },
+  {
+   "y": 1926,
+   "t": {
+    "en": "André Gide came up the Logone and admired the houses of the Musgum, tall shells of mud with no wood in them. Fewer and fewer are built; Musgum, a Chadic language, holds on.",
+    "es": "André Gide remontó el Logone y admiró las casas de los musgum, altos cascarones de barro sin nada de madera. Cada vez se hacen menos; el musgum, lengua chádica, resiste."
+   }
+  },
+  {
+   "y": 1950,
+   "t": {
+    "en": "In the gurna camps Tupuri men drank milk, fattened and danced in rows. A composer made one new song a year, and its jokes about lovers and thieves ran through every village.",
+    "es": "En los campamentos del gurna, los tupuri bebían leche, engordaban y bailaban en fila. Un compositor hacía cada año una canción nueva, y sus burlas de amantes y ladrones corrían por todas las aldeas."
+   }
+  },
+  {
+   "y": 1983,
+   "t": {
+    "en": "The whole Bible came out in Mundang, long the work of Lutheran missionaries and Mundang pastors. Church had become the place to read one's own language; school was in French.",
+    "es": "Salió la Biblia completa en mundang, obra de misioneros luteranos y pastores mundang. La iglesia era el lugar donde se leía la propia lengua; la escuela era en francés."
+   }
+  },
+  {
+   "y": 2020,
+   "t": {
+    "en": "Masana, Marba, Mundang, Tupuri, Nangjere, Gabri, Zimé: some fifteen languages of two unrelated families share three provinces, and no one of them has a majority.",
+    "es": "Masana, marba, mundang, tupuri, nangjere, gabri, zimé: unas quince lenguas de dos familias sin parentesco comparten tres provincias, y ninguna tiene mayoría."
+   }
+  }
+ ]
+},
+{
+ "id": "td-sara",
+ "name": {
+  "en": "Sara Country",
+  "es": "País sara"
+ },
+ "adm": [
+  "TCD:Logone Occidental",
+  "TCD:Logone Oriental",
+  "TCD:Mandoul",
+  "TCD:Moyen-Chari"
+ ],
+ "home": "-500 sara50 adamawa10 unknown*; 500 adamawa12 unknown18 sara*; 1000 adamawa10 unknown5 sara*; 1400 adamawa9 sara*; 1800 adamawa7 sara*; 1900 adamawa5 sara*; 1950 adamawa3 sudanese-arabic2 sara*; 2020 adamawa2 sudanese-arabic4 french2 fula2 sara*",
+ "court": "-500 -; 1000 sara; 1900 french; 1960 french; 1978 french arabic; 2020 french arabic",
+ "written": "-500 -; 1900 french; 1950 french sara; 1978 french sara arabic; 2020 french sara arabic",
+ "who": [
+  {
+   "y": -500,
+   "t": {
+    "en": "Fishers and sorghum growers along the Chari and Logone. The dozen Sara languages are so alike that they probably spread later from one place, perhaps not far away.",
+    "es": "Pescadores y agricultores de sorgo junto al Chari y el Logone. La docena de lenguas sara se parecen tanto que probablemente se extendieron más tarde desde un solo lugar, quizá no lejano."
+   }
+  },
+  {
+   "y": 1400,
+   "t": {
+    "en": "Villages lived without kings, except where the mbang of Bédaya had charge of the rites of sowing. Laka, Ngambay, Mbay and Sar follow each other almost like steps of a stair.",
+    "es": "Las aldeas vivían sin reyes, salvo donde el mbang de Bédaya tenía a su cargo los ritos de la siembra. El laka, el ngambay, el mbay y el sar se suceden casi como peldaños de una escalera."
+   }
+  },
+  {
+   "y": 1820,
+   "t": {
+    "en": "Bagirmi's horsemen came for slaves each dry season; many ended in Cairo or Istanbul. \"Sara\" is what the northerners called them, and only later their own name.",
+    "es": "Los jinetes de Bagirmi venían por esclavos cada estación seca; muchos acabaron en El Cairo o Estambul. \"Sara\" los llamaban los del norte, y solo después fue su propio nombre."
+   }
+  },
+  {
+   "y": 1925,
+   "t": {
+    "en": "The French took thousands of Sara men to build the railway from the Congo to the sea. So many died that villages hid in the bush when the recruiters came.",
+    "es": "Los franceses se llevaron a miles de sara a construir el ferrocarril del Congo al mar, el Congo-Océan. Fueron tantos los muertos que las aldeas se escondían en el monte cuando llegaban los reclutadores."
+   }
+  },
+  {
+   "y": 1952,
+   "t": {
+    "en": "At Bébalem on 16 April troops fired on Ngambay villagers who had risen against their chief after an election. The count was 24 dead, or many times that, as people there say.",
+    "es": "El 16 de abril, en Bébalem, las tropas dispararon contra aldeanos ngambay alzados contra su jefe tras unas elecciones. La cuenta oficial fue de 24 muertos; la gente de allí habla de muchos más."
+   }
+  },
+  {
+   "y": 1973,
+   "t": {
+    "en": "President Tombalbaye, a Sara, made civil servants go through yondo, the initiation in which boys learn a secret language and a new name. Pastors who refused were killed.",
+    "es": "El presidente Tombalbaye, sara, obligó a los funcionarios a pasar por el yondo, la iniciación en que los muchachos aprenden una lengua secreta y un nombre nuevo. Mataron a pastores que se negaron."
+   }
+  },
+  {
+   "y": 1977,
+   "t": {
+    "en": "A linguist, Pascal Boyeldieu, began to write down Laal, spoken in two fishing villages, Gori and Damtar. Its 750 or so speakers have a language with no known relative.",
+    "es": "El lingüista Pascal Boyeldieu empezó a describir el laal, que se habla en dos aldeas de pescadores, Gori y Damtar. Sus 750 hablantes, más o menos, tienen una lengua sin parientes conocidos."
+   }
+  },
+  {
+   "y": 2020,
+   "t": {
+    "en": "Nine people in ten speak a Sara language at home. Ngambay fills the market of Moundou, Sar that of Sarh; school begins in French, and Arabic comes with the lorries.",
+    "es": "Nueve de cada diez hablan en casa una lengua sara. El ngambay llena el mercado de Moundou, el sar el de Sarh; la escuela empieza en francés, y el árabe llega con los camiones."
+   }
+  }
+ ]
+}
+]
+}

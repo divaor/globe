@@ -29,6 +29,7 @@ All of them use the same dates, -500 to 2020.
 |---|---|---|
 | Europe and North Africa's coast | iberia, france-low, italy-africa, germany-alps, north, britain-ireland, east-balkans | v0.108.0 |
 | The Americas | us-east, us-west, canada-arctic, mexico-central, caribbean, andes, brazil, south-cone | v0.111.0 |
+| Africa and the Middle East | nile-horn, sahel, west-africa, gulf-guinea, congo-angola, east-africa, southern-africa, levant-arabia, anatolia-caucasus | v0.112.0 |
 
 ### The Americas: what is different
 
@@ -55,6 +56,34 @@ All of them use the same dates, -500 to 2020.
   notes, and so do those who kept, wrote down or brought back a language.
 - `lx`, `ly` of admin1.json tell where a province is. States and provinces are big there: cut them where a language's land ended (the Navajo Nation, Acadiana,
   Nunavik, the upper Rio Negro).
+
+### Africa and the Middle East: what is different
+
+- **Two worlds of evidence.** The Middle East, Egypt, Nubia and Aksum have written witnesses for the whole time; most of Africa south of the Sahara has them only
+  from about 800 (Arab travellers), 1450 (Portuguese ships) or 1850. Before its first witness a place's language is worked out from its daughter languages,
+  loanwords, pottery and place names. Where most scholars agree, tell it; where they don't, mix it with `unknown`. A note says how we know, and names oral tradition
+  (griots, court historians, genealogies) as the witness it is.
+- **The Bantu languages spread** from the borderland of Cameroon and Nigeria, slowly and mixing with those they met. Dates to keep on the map: the forest of Cameroon and Gabon by
+  500 BC, the Great Lakes about 500 BC, the lower Congo about 400 BC to 1, the coast of Kenya and Tanzania about 100 to 300, Zambia, Malawi and Mozambique about 200 to 400, Zimbabwe
+  and the north-east of South Africa about 300 to 500, KwaZulu-Natal about 400 to 600, the Eastern Cape about 700 to 1100. Before them: foragers whose languages are mostly
+  unknown (`unknown`), `san` and `khoe` in the south, `hadza`, `iraqw` (Southern Cushitic herders), `kalenjin` and other Nilotic herders in the east.
+  Never "empty land": people lived there.
+- **Arabic came in waves, and slowly.** Armies in the 630s and 640s, but most people of Syria, Iraq and Egypt still spoke Aramaic or Coptic at home for some three to six centuries.
+  In the Sudan, Mauritania and Chad Arabic spread among most people only between about 1300 and 1900. It is written long before it is spoken: Timbuktu, Kano, Harar, Kilwa.
+- **Regional forms of Arabic** are dialects in langs.json (`egyptian-arabic`, `levantine-arabic`, `iraqi-arabic`, `gulf-arabic`, `yemeni-arabic`, `sudanese-arabic`, `hassaniya`): at home from
+  about 1000; `arabic` before that, and for writing and courts at every date.
+- **Court**: those who ruled the place, among themselves: the mansa of Mali, the oba of Benin, the negus, the caliph, the sultan; then the colony's government; then the state's.
+  A people without kings has a council of elders: their language. `-` where nobody knows.
+- **Written**: demotic, Coptic, Meroitic, Old Nubian, Sabaic, Ge'ez, Aramaic and Syriac, Greek, Latin; Arabic, and African languages in Arabic letters (Hausa, Fula, Wolof, Swahili, Kanuri, Malagasy);
+  scripts of Africa's own (Vai 1833, Bamum 1896, N'Ko 1949, Adlam 1989, Tifinagh, nsibidi); then the Latin alphabet of missions and schools.
+- **Slavery and colonies, plainly.** Who carried people off (across the Atlantic, the Sahara, the Red Sea and the Indian Ocean), who fought it, who died (the Herero and Nama genocide of 1904 to 1908,
+  the Congo of Leopold II, the camps of the Boer War and of Kenya). Colonies are "ruled", never "civilised" or "opened up". Languages banned in schools, and those who kept them.
+- **Names.** "People", "nation", "speakers", not "tribe"; San or the people's own name (never "Bushmen" but as an old name), Khoekhoe, Amazigh, Ovambo. In Spanish "pueblo", never "tribu" or "etnia".
+- **Disputed places and events.** Say who lived there, what they spoke and what each side calls it; nothing on who is right. Western Sahara; Jerusalem, the West Bank, Gaza and the Golan; Cyprus north and south;
+  Nagorno-Karabakh, or Artsakh; Abkhazia and South Ossetia; Kurdistan; Tigray. The Armenian genocide of 1915 and that of the Assyrians (Sayfo) are called by that name; the flight and expulsion of the Palestinians in 1948
+  (the Nakba) and that of the Jews of Arab countries after it are both told where they happened. The living and the dead of every side count the same.
+- **Today** many countries have one language for school and the state (English, French, Portuguese, Arabic) and others at home. Home shares come from the last census that asked for the language spoken at home;
+  where none did, say in your report what you used. The Gulf states: count everybody who lives there, so most speak Hindi, Urdu, Malayalam, Bengali… at home.
 
 ## The zones
 

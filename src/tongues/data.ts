@@ -4,6 +4,7 @@
 import { geoContains } from 'd3-geo';
 import type { Topology } from 'topojson-specification';
 import { loadJSON, shapesFrom, type Shape } from '../data/store';
+import { firstLook } from './parts';
 import { L, fmtNumber, lang, tx } from '../app/i18n';
 import { LC } from '../layers/context';
 
@@ -27,7 +28,7 @@ export interface Said {
 interface Words { words: { id: string; name: T5 }[]; said: Record<string, Said[]> }
 export type View = 'home' | 'court' | 'written';
 /** Sisters shown together in the family tree, and what each language grew out of; which ones have a page. */
-export interface Family { groups: { id: string; branch: string; name: T5; langs: string[]; note?: T2 }[]; of: Record<string, string>; pages: string[] }
+export interface Family { views: { id: string; name: T5; branches: string[] }[]; groups: { id: string; branch: string; name: T5; langs: string[]; note?: T2 }[]; of: Record<string, string>; pages: string[] }
 /** The life of one language, for "Follow a language" (scripts/data/tongues/pages/). */
 export interface LangPage {
   intro: T2; before: T2; began: T2; court: T2; today: T2;
@@ -77,11 +78,22 @@ export async function loadTongues(all = false): Promise<void> {
 }
 export const parts = (): Part[] => index?.parts ?? [];
 export const partOfZone = (id: string): string => PART_OF.get(id) ?? 'europe';
-export const partName = (id: string): string => (id === 'americas' ? L('The Americas', 'América') : L('Europe', 'Europa'));
 const within = (b: Part['box'], x: number, y: number) => x > b[0] && x < b[2] && y > b[1] && y < b[3];
-export const partAt = (lon: number, lat: number): string | null => parts().find((p) => within(p.box, lon, lat))?.id ?? null;
-/** The part of the world the map is looking at; Europe from anywhere else. */
-export function partInView(): string { const c = window.atlas?.app.renderer.view.center(); return (c && partAt(c[0], c[1])) ?? 'europe'; }
+/** The part a point is in: its zone's, or the one whose box it is in; two boxes can overlap, as Europe's and Africa's do around the Mediterranean. */
+export function partAt(lon: number, lat: number): string | null {
+  const in_ = parts().filter((p) => within(p.box, lon, lat));
+  if (in_.length < 2) return in_[0]?.id ?? null;
+  const z = zoneAt(lon, lat), f = firstLook(lon, lat);
+  return z ? partOfZone(z) : in_.find((p) => p.id === f)?.id ?? in_[0].id;
+}
+/**
+ * The part of the world the map is looking at; Europe from anywhere else. From far out (the globe as the app opens) Europe and
+ * Africa are both in sight: Europe, where the section's story starts, unless the map looks south of the Sahara.
+ */
+export function partInView(): string {
+  const v = window.atlas?.app.renderer.view, c = v?.center(), p = c && partAt(c[0], c[1]);
+  return !p || (p === 'africa' && v!.zoom < 2 && c[1] > 10) ? 'europe' : p;
+}
 export const ready = () => !!index && told.length > 0;
 /** Who lived in each zone: the longest texts, loaded when a place is first asked for. */
 export function loadNotes(id: string): Promise<void> {

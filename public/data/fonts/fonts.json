@@ -20,7 +20,7 @@
   {
    "file": "NotoSansArmenian.woff2",
    "name": "Noto Sans Armenian",
-   "range": "U+531-535,U+540,U+561,U+575-576,U+57D,U+57F"
+   "range": "U+531-535,U+540,U+542-543,U+545,U+561-566,U+569-571,U+573-582,U+584-587"
   },
   {
    "file": "NotoSansAvestan.woff2",
@@ -35,7 +35,7 @@
   {
    "file": "NotoSansBengali.woff2",
    "name": "Noto Sans Bengali",
-   "range": "U+982,U+985-986,U+989,U+993,U+995-996,U+999-99A,U+99C,U+99E,U+9A1,U+9A3-9A8,U+9AC-9B0,U+9B2,U+9B6,U+9B8-9B9,U+9BC,U+9BE-9BF,U+9C1-9C2,U+9C7,U+9CB,U+9CD"
+   "range": "U+982,U+985-986,U+989,U+993,U+995-99C,U+99E,U+9A1,U+9A3-9A8,U+9AA,U+9AC-9B0,U+9B2,U+9B6,U+9B8-9B9,U+9BC,U+9BE-9BF,U+9C1-9C3,U+9C7,U+9CB,U+9CD"
   },
   {
    "file": "NotoSansBrahmi.woff2",
@@ -55,7 +55,7 @@
   {
    "file": "NotoSansCoptic.woff2",
    "name": "Noto Sans Coptic",
-   "range": "U+2C80,U+2C82,U+2C84,U+2C86,U+2C88,U+2C9F,U+2CA7,U+2CA9,U+2CE1"
+   "range": "U+3E3,U+3E5,U+3E9,U+3EB,U+3ED,U+2C80-2C89,U+2C8F,U+2C93,U+2C95,U+2C97,U+2C99,U+2C9B,U+2C9F,U+2CA1,U+2CA3,U+2CA5,U+2CA7,U+2CA9,U+2CB1,U+2CDF,U+2CE1"
   },
   {
    "file": "NotoSansCuneiform.woff2",
@@ -75,12 +75,12 @@
   {
    "file": "NotoSansEthiopic.woff2",
    "name": "Noto Sans Ethiopic",
-   "range": "U+1200,U+1208,U+1210,U+1218,U+122B,U+122D,U+1275,U+12A2,U+12A4,U+12EB,U+12EE,U+1335,U+1371-1373,U+137B"
+   "range": "U+1200-1201,U+1203,U+1208-120E,U+1210,U+1213,U+1215,U+1218-121D,U+1220,U+1223,U+1226,U+1228-122B,U+122D,U+1230,U+1233,U+1235,U+123A,U+123D,U+1240,U+1243,U+1255,U+1260-1265,U+1270-1272,U+1275,U+1290,U+1293,U+1295,U+129D,U+12A0,U+12A2-12A6,U+12A9,U+12AD,U+12BD,U+12C8,U+12CA-12CB,U+12CD,U+12D3,U+12D5,U+12E8,U+12EB,U+12ED-12EE,U+12F0-12F1,U+12F3,U+12F5,U+1302,U+1305,U+1308,U+130B,U+1323,U+1325,U+1329,U+1335,U+1338,U+133D,U+1340,U+1343,U+1345,U+1361-1362,U+1371-1373,U+137B"
   },
   {
    "file": "NotoSansGeorgian.woff2",
    "name": "Noto Sans Georgian",
-   "range": "U+10D0-10D5,U+10D7,U+10DA,U+10DD,U+10E0-10E1,U+10E5"
+   "range": "U+10D0-10EC,U+10EE-10EF,U+10F2,U+10F4,U+10F8"
   },
   {
    "file": "NotoSansGlagolitic.woff2",
@@ -105,7 +105,7 @@
   {
    "file": "NotoSansImperialAramaic.woff2",
    "name": "Noto Sans Imperial Aramaic",
-   "range": "U+10840-10843,U+1084B-1084C,U+10854"
+   "range": "U+10840-10849,U+1084B-1084D,U+1084F,U+10853-10855"
   },
   {
    "file": "NotoSansJavanese.woff2",
@@ -145,7 +145,7 @@
   {
    "file": "NotoSansMalayalam.woff2",
    "name": "Noto Sans Malayalam",
-   "range": "U+D15,U+D2F,U+D37,U+D3F,U+D4D"
+   "range": "U+D02,U+D05,U+D15,U+D19-D1A,U+D1C,U+D1F,U+D23-D24,U+D26,U+D28,U+D2A,U+D2E-D30,U+D32-D33,U+D35-D39,U+D3E-D43,U+D46,U+D48,U+D4B,U+D4D,U+D7B,U+D7D"
   },
   {
    "file": "NotoSansMeroitic.woff2",
@@ -165,7 +165,7 @@
   {
    "file": "NotoSansNKo.woff2",
    "name": "Noto Sans NKo",
-   "range": "U+7CA,U+7CF,U+7D2,U+7D6,U+7D8,U+7DB,U+7DE,U+7EC,U+7F2"
+   "range": "U+7CA,U+7CC,U+7CF,U+7D2,U+7D6,U+7D8,U+7DB,U+7DE,U+7EC,U+7F2"
   },
   {
    "file": "NotoSansNabataean.woff2",
@@ -220,7 +220,7 @@
   {
    "file": "NotoSansPhoenician.woff2",
    "name": "Noto Sans Phoenician",
-   "range": "U+10900-10905,U+10907,U+10909-1090D,U+1090F,U+10913-10915"
+   "range": "U+10900-10907,U+10909-1090D,U+1090F,U+10912-10915"
   },
   {
    "file": "NotoSansRunic.woff2",
@@ -245,7 +245,7 @@
   {
    "file": "NotoSansSyriac.woff2",
    "name": "Noto Sans Syriac",
-   "range": "U+710,U+712-713,U+715"
+   "range": "U+710,U+712-713,U+715,U+717-71B,U+71D,U+71F-722,U+729-72C,U+732,U+735,U+738-739,U+73C,U+742"
   },
   {
    "file": "NotoSansTamil.woff2",

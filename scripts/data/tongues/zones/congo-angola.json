@@ -1,0 +1,891 @@
+{
+ "cuts": {
+  "teke-bank": [[15.4, -4.7], [16.95, -4.7], [17.0, -4.0], [17.2, -3.5], [17.2, -3.0], [17.05, -2.4], [17.0, -1.9], [17.05, -1.4], [16.9, -0.4], [15.4, -0.4]],
+  "uele-north": [[22.0, 3.45], [22.9, 3.5], [23.7, 3.5], [24.5, 3.35], [25.2, 3.3], [25.8, 3.3], [26.4, 3.15], [27.05, 3.1], [27.35, 3.4], [27.85, 3.6], [28.5, 3.5], [29.0, 3.75], [29.3, 4.15], [29.45, 4.8], [29.2, 5.8], [22.0, 5.8]],
+  "isangi": [[21.9, 2.9], [24.7, 2.9], [24.7, 2.0], [24.8, 1.4], [24.95, 0.9], [24.85, 0.3], [24.9, -0.4], [25.0, -1.0], [25.1, -1.6], [25.1, -2.6], [21.9, -2.6]],
+  "mambasa": [[27.0, 0.2], [29.6, 0.2], [29.65, 0.9], [29.55, 1.3], [29.6, 1.7], [29.7, 2.1], [29.65, 2.6], [29.5, 3.0], [29.4, 3.8], [27.0, 3.8]],
+  "virunga": [[28.5, -2.3], [28.45, -1.7], [28.5, -1.3], [28.7, -1.0], [28.95, -0.8], [29.25, -0.7], [29.9, -0.6], [29.9, -2.3]],
+  "lunda-west": [[21.4, -7.2], [24.4, -7.2], [24.4, -8.2], [24.65, -9.0], [24.7, -9.6], [24.4, -10.0], [24.1, -10.35], [23.95, -11.0], [23.85, -12.0], [21.4, -12.0]],
+  "kuba": [[19.4, -2.0], [22.9, -2.0], [22.9, -4.9], [22.3, -5.1], [21.7, -5.2], [21.1, -5.12], [20.5, -5.2], [19.9, -5.1], [19.4, -5.1]]
+ },
+ "zones": [
+  {
+   "id": "cf-bangui",
+   "name": {"en": "Bangui", "es": "Bangui"},
+   "adm": ["CAF:Bangui"],
+   "home": "-500 gbaya35 unknown*; 500 gbaya66 mongo4 unknown*; 1000 gbaya88 mongo7 unknown*; 1500 gbaya92 mongo*; 1889 gbaya90 mongo*; 1915 sango4 gbaya90 french2 mongo*; 1962 sango28 gbaya63 french3 mongo*; 1994 sango75 gbaya17 french3 sara*; 2020 sango84 gbaya8 french4 hausa2 sara*",
+   "court": "-500 -; 1000 gbaya; 1889 french; 1991 french sango; 2020 french sango",
+   "written": "-500 -; 1889 french; 1911 french sango; 2020 french sango",
+   "who": [
+    {"y": -500, "t": {"en": "Fishers and farmers lived beside these rapids on the Ubangi. The city keeps the memory: its name is usually explained as \"the rapids\" in Bobangi, the language of the river traders.", "es": "Junto a estos rápidos del Ubangi vivían pescadores y agricultores. La ciudad lo recuerda: su nombre suele explicarse como \"los rápidos\" en bobangi, la lengua de los comerciantes del río."}},
+    {"y": 1800, "t": {"en": "Canoes of the Bobangi and the Gbanziri met here with fish, ivory and captives. Ngbaka and Gbaya farmers held the land behind the river.", "es": "Aquí se cruzaban las canoas de los bobangi y los gbanziri con pescado, marfil y cautivos. Tierra adentro vivían agricultores ngbaka y gbaya."}},
+    {"y": 1889, "t": {"en": "The French set up a post at the rapids. Its soldiers and porters came from Senegal, Gabon and the lower Congo, and they needed one way of talking to everybody on the river.", "es": "Los franceses pusieron un puesto junto a los rápidos. Sus soldados y cargadores venían de Senegal, Gabón y el bajo Congo, y necesitaban una sola manera de hablar con toda la gente del río."}},
+    {"y": 1911, "t": {"en": "That way was Sango: the speech of Ngbandi fishers of the upper Ubangi, made simpler by all who learned it in a hurry. A priest, Father Calloc'h, now printed a word list and short grammar.", "es": "Esa manera fue el sango: el habla de los pescadores ngbandi del alto Ubangi, simplificada por todos los que la aprendieron deprisa. El padre Calloc'h imprimió entonces un vocabulario y una breve gramática."}},
+    {"y": 1962, "t": {"en": "The linguist William Samarin met two girls in Bangui whose first language was Sango, the first he had found. By 1994 seven in ten small children here spoke nothing else.", "es": "El lingüista William Samarin conoció en Bangui a dos muchachas cuya primera lengua era el sango, las primeras que hallaba. En 1994 siete de cada diez niños pequeños ya no hablaban otra."}},
+    {"y": 1991, "t": {"en": "Sango became an official language beside French. Few countries of Africa have one African language that almost everybody understands. This one has.", "es": "El sango pasó a ser lengua oficial junto al francés. Pocos países de África tienen una lengua africana que casi todos entiendan. Este la tiene."}},
+    {"y": 2013, "t": {"en": "Séléka rebels, most of them Muslims, took the city and killed and looted. Anti-balaka militias then hunted Muslims, and most fled. Estimates for two years are 3,000 to 6,000 dead or more.", "es": "Los rebeldes de la Séléka, en su mayoría musulmanes, tomaron la ciudad, mataron y saquearon. Luego las milicias antibalaka persiguieron a los musulmanes, y casi todos huyeron. Se calculan de 3000 a 6000 muertos o más en dos años."}},
+    {"y": 2016, "t": {"en": "In the PK5 quarter, where Hausa, Fula and Arabic are spoken, Muslim traders and their Christian neighbours signed a peace of their own.", "es": "En el barrio PK5, donde se habla hausa, fula y árabe, los comerciantes musulmanes y sus vecinos cristianos firmaron su propia paz."}}
+   ]
+  },
+  {
+   "id": "cf-forest",
+   "name": {"en": "The Lobaye and upper Sangha forest", "es": "La selva de Lobaye y el alto Sangha"},
+   "adm": ["CAF:Lobaye", "CAF:Sangha-Mbaéré"],
+   "home": "-500 unknown78 mongo*; 500 unknown45 mongo35 gbaya15 fang*; 1000 unknown22 mongo45 gbaya26 fang*; 1500 unknown6 mongo48 gbaya38 fang*; 1900 mongo36 gbaya56 fang*; 1930 mongo35 gbaya57 fang*; 1960 sango5 mongo32 gbaya56 fang*; 2020 sango42 mongo19 gbaya32 fang5 french*",
+   "court": "-500 -; 1000 mongo gbaya; 1899 french; 1991 french sango; 2020 french sango",
+   "written": "-500 -; 1899 french; 1925 french sango; 2020 french sango",
+   "who": [
+    {"y": -500, "t": {"en": "Foragers had lived in this forest for thousands of years. What they spoke before they met farmers, nobody knows.", "es": "En esta selva vivían desde hacía miles de años pueblos cazadores y recolectores. Nadie sabe qué hablaban antes de conocer a los agricultores."}},
+    {"y": 700, "t": {"en": "Farmers came along the rivers. The Aka foragers took up a Bantu language, yet kept hundreds of words of their own for honey, plants and the hunt. They may come from a lost language.", "es": "Llegaron agricultores por los ríos. Los aka, que vivían de la selva, adoptaron una lengua bantú, pero guardaron cientos de palabras propias para la miel, las plantas y la caza, quizá de una lengua perdida."}},
+    {"y": 1899, "t": {"en": "France handed the forest to private companies. Their agents wanted rubber and ivory, and held women and children hostage until the men brought enough.", "es": "Francia entregó la selva a compañías privadas. Sus agentes querían caucho y marfil, y tenían de rehenes a mujeres y niños hasta que los hombres traían bastante."}},
+    {"y": 1910, "t": {"en": "Barthélemy Boganda was born in Bobangui, a Ngbaka village. Priest, deputy and father of the country's independence, he died in a plane crash near Boda in 1959.", "es": "En Bobangui, una aldea ngbaka, nació Barthélemy Boganda. Sacerdote, diputado y padre de la independencia del país, murió en un accidente de avión cerca de Boda en 1959."}},
+    {"y": 1925, "t": {"en": "André Gide wrote down the \"ball\" of Bambio: men who had missed a month's rubber had to circle the trading post all day under beams. One fell dead. \"Now I know,\" he wrote. \"I must speak.\"", "es": "André Gide anotó el \"baile\" de Bambio: a unos caucheros que habían fallado un mes los hicieron girar todo el día alrededor de la factoría cargando vigas. Uno cayó muerto. \"Ahora sé\", escribió, \"debo hablar\"."}},
+    {"y": 2003, "t": {"en": "UNESCO honoured the songs of the Aka: four voices or more, each free to change its line, which fit together with nobody leading.", "es": "La UNESCO distinguió los cantos de los aka: cuatro voces o más, cada una libre de cambiar su línea, que encajan sin que nadie dirija."}},
+    {"y": 2020, "t": {"en": "Most children in the small towns now start with Sango. In the camps Aka is still handed down, and most Aka also speak the language of the villagers they trade with.", "es": "En los pueblos la mayoría de los niños empieza ya con el sango. En los campamentos el aka se sigue transmitiendo, y casi todos los aka hablan además la lengua de los aldeanos con quienes comercian."}}
+   ]
+  },
+  {
+   "id": "cf-gbaya",
+   "name": {"en": "Gbaya country and the north-west", "es": "El país gbaya y el noroeste"},
+   "adm": ["CAF:Nana-Mambéré", "CAF:Mambéré", "CAF:Mambéré-Kadéï", "CAF:Ouham", "CAF:Ouham-Fafa", "CAF:Ouham-Pendé", "CAF:Lim-Pendé"],
+   "home": "-500 gbaya30 adamawa15 sara10 unknown*; 500 gbaya50 adamawa16 sara14 unknown*; 1000 gbaya60 adamawa17 sara18 unknown*; 1500 gbaya64 adamawa16 sara*; 1850 gbaya65 adamawa15 sara*; 1930 gbaya63 adamawa13 sara20 fula*; 1960 sango4 gbaya60 adamawa12 sara18 fula*; 2020 sango34 gbaya42 sara11 adamawa7 fula*",
+   "court": "-500 -; 1000 gbaya; 1894 french gbaya; 1911 german; 1914 french; 1991 french sango; 2020 french sango",
+   "written": "-500 -; 1894 french; 1911 german; 1914 french; 1930 french sango; 2020 french sango",
+   "who": [
+    {"y": -500, "t": {"en": "Around Bouar tall granite stones stand in hundreds of groups, dated from before 3000 BC to the last centuries BC. In Gbaya they are tazunu, \"standing stones\". Who raised them is unknown.", "es": "Cerca de Bouar se alzan cientos de grupos de grandes piedras de granito, con fechas desde antes del 3000 a. C. hasta los últimos siglos a. C. En gbaya se llaman tazunu, \"piedras de pie\". No se sabe quién las puso."}},
+    {"y": 1000, "t": {"en": "Gbaya farmers held the savanna, with speakers of Mbum to the north-west and of Sara languages to the north. They had no kings: each village settled its own affairs.", "es": "Agricultores gbaya ocupaban la sabana, con hablantes de mbum al noroeste y de lenguas sara al norte. No tenían reyes: cada aldea arreglaba sus asuntos."}},
+    {"y": 1840, "t": {"en": "Riders of the new Fula state of Ngaoundéré came in the dry season to catch slaves. The Gbaya hid in caves and thickets, and rallied around war chiefs.", "es": "Los jinetes del nuevo Estado fula de Ngaoundéré llegaban cada estación seca a capturar esclavos. Los gbaya se escondían en cuevas y matorrales y se unieron en torno a jefes de guerra."}},
+    {"y": 1911, "t": {"en": "France gave the west of the country to Germany to have a free hand in Morocco. Carnot and Bouar were part of German Cameroon until the war of 1914.", "es": "Francia cedió el oeste del país a Alemania para tener las manos libres en Marruecos. Carnot y Bouar fueron parte del Camerún alemán hasta la guerra de 1914."}},
+    {"y": 1928, "t": {"en": "Karnu, a Gbaya prophet, told people to stop paying taxes and carrying loads. He was killed, but the revolt, Kongo-Wara, \"the hoe-handle war\", lasted until 1931.", "es": "Karnu, un profeta gbaya, llamó a no pagar impuestos ni llevar cargas. Lo mataron, pero la rebelión, Kongo-Wara, \"la guerra del mango de azada\", duró hasta 1931."}},
+    {"y": 1930, "t": {"en": "Mbororo herders, who speak Fula, had begun to come from Cameroon with their long-horned cattle. The country now had milk, and one more language.", "es": "Los pastores mbororo, que hablan fula, habían empezado a llegar de Camerún con sus vacas de cuernos largos. El país ganó leche, y una lengua más."}},
+    {"y": 2014, "t": {"en": "Séléka rebels had killed and burned villages. Then anti-balaka militias drove nearly all Muslims out of the west, Fula herders above all: ethnic cleansing, said UN investigators.", "es": "Los rebeldes de la Séléka habían matado y quemado aldeas. Luego las milicias antibalaka expulsaron del oeste a casi todos los musulmanes, sobre todo a los pastores fula: limpieza étnica, según investigadores de la ONU."}},
+    {"y": 2018, "t": {"en": "In a survey of homes across the country nearly half named Sango as their mother tongue. Gbaya came second with one in seven, most of them here.", "es": "En una encuesta de hogares de todo el país casi la mitad dio el sango como lengua materna. El gbaya quedó segundo, con uno de cada siete, la mayoría aquí."}}
+   ]
+  },
+  {
+   "id": "cf-banda",
+   "name": {"en": "Banda and Mandja country", "es": "El país banda y mandja"},
+   "adm": ["CAF:Ouaka", "CAF:Haute-Kotto", "CAF:Kémo", "CAF:Nana-Grébizi", "CAF:Ombella-M'Poko", "CAF:Basse-Kotto"],
+   "home": "-500 gbaya25 sara25 unknown*; 500 gbaya48 sara26 unknown*; 1000 gbaya67 sara25 unknown*; 1500 gbaya76 sara*; 1800 gbaya81 sara*; 1890 gbaya92 sara*; 1930 gbaya96 sara*; 1960 sango6 gbaya90 sara*; 2020 sango45 gbaya51 sara2 french*",
+   "court": "-500 -; 1000 gbaya; 1890 french gbaya; 1910 french; 1991 french sango; 2020 french sango",
+   "written": "-500 -; 1890 french; 1921 french sango; 2020 french sango",
+   "who": [
+    {"y": -500, "t": {"en": "Banda, Mandja and Ngbandi belong to the Ubangian family. Its speakers probably spread eastwards bit by bit, planting yams and oil palms among older peoples of the savanna.", "es": "El banda, el mandja y el ngbandi son de la familia ubangi. Sus hablantes probablemente avanzaron poco a poco hacia el este, sembrando ñame y palma de aceite entre pueblos más antiguos de la sabana."}},
+    {"y": 1600, "t": {"en": "On the great bend of the Ubangi the Sango and the Yakoma lived by canoe and net. Their speech, a form of Ngbandi, was heard all along the river and would one day become Sango.", "es": "En la gran curva del Ubangi los sango y los yakoma vivían de la canoa y la red. Su habla, una forma del ngbandi, se oía por todo el río y un día sería el sango."}},
+    {"y": 1860, "t": {"en": "Slave raiders from the north broke up villages year after year. By their own tradition many Banda clans moved west and south, and the land behind them stood half empty.", "es": "Los cazadores de esclavos del norte deshacían aldeas año tras año. Según su propia tradición, muchos clanes banda se fueron al oeste y al sur, y la tierra detrás quedó medio vacía."}},
+    {"y": 1903, "t": {"en": "To supply its troops in Chad, France forced the Mandja to carry loads. People fled and starved. At Fort-Crampel two officials killed a prisoner with dynamite.", "es": "Para abastecer a sus tropas en el Chad, Francia obligó a los mandja a llevar cargas. La gente huía y pasaba hambre. En Fort-Crampel dos funcionarios mataron a un preso con dinamita."}},
+    {"y": 1918, "t": {"en": "Félix Éboué, an official born in French Guiana, printed word lists of Sango, Banda, Baya and Mandjia. In 1940 he was the first governor in Africa to side with Free France.", "es": "Félix Éboué, funcionario nacido en la Guayana Francesa, imprimió vocabularios de sango, banda, baya y mandjia. En 1940 fue el primer gobernador de África en unirse a la Francia Libre."}},
+    {"y": 1921, "t": {"en": "René Maran set his novel Batouala among the Banda of Grimari. It won the Goncourt prize, the first for a Black writer, and was banned in the colonies.", "es": "René Maran situó su novela Batouala entre los banda de Grimari. Ganó el premio Goncourt, el primero para un escritor negro, y fue prohibida en las colonias."}},
+    {"y": 2020, "t": {"en": "In a Banda horn orchestra each player has one note, and together they weave the tune. The villages keep Banda, Mandja and Yakoma; in the small towns children start with Sango.", "es": "En una orquesta banda de trompas cada músico tiene una sola nota y entre todos tejen la melodía. Las aldeas guardan el banda, el mandja y el yakoma; en los pueblos los niños empiezan con el sango."}}
+   ]
+  },
+  {
+   "id": "cf-mbomou",
+   "name": {"en": "The Nzakara and Zande kingdoms", "es": "Los reinos nzakara y zande"},
+   "adm": ["CAF:Mbomou", "CAF:Haut-Mbomou"],
+   "home": "-500 zande25 sara20 unknown*; 500 zande45 sara20 gbaya10 unknown*; 1000 zande60 sara20 gbaya12 unknown*; 1750 zande70 sara15 gbaya*; 1890 zande88 sara5 gbaya*; 1930 zande89 sara4 gbaya*; 1960 zande87 sango4 sara3 gbaya*; 2020 zande60 sango33 gbaya5 french*",
+   "court": "-500 -; 1000 zande; 1770 zande gbaya; 1830 zande; 1894 french zande; 1917 french; 1991 french sango; 2020 french sango",
+   "written": "-500 -; 1875 arabic; 1894 french arabic; 1920 french zande; 1935 french sango zande; 2020 french sango zande",
+   "who": [
+    {"y": -500, "t": {"en": "Nobody can say for sure what was spoken on the Mbomou then. Zande and Nzakara, close sisters today, probably took shape along this river.", "es": "Nadie puede decir con seguridad qué se hablaba entonces en el Mbomou. El zande y el nzakara, hoy hermanas cercanas, probablemente se formaron junto a este río."}},
+    {"y": 1780, "t": {"en": "The Bandia, a clan of Ngbandi speakers, seized power over the Nzakara. Within two generations the conquerors had given up their own language for that of their subjects.", "es": "Los bandia, un clan de habla ngbandi, tomaron el poder sobre los nzakara. En dos generaciones los conquistadores habían dejado su lengua por la de sus súbditos."}},
+    {"y": 1800, "t": {"en": "Princes of the Avongara clan were leading the Zande east from the Mbomou. Each prince wanted a land of his own, so the kingdoms kept multiplying.", "es": "Los príncipes del clan avongara llevaban a los zande desde el Mbomou hacia el este. Cada príncipe quería una tierra propia, así que los reinos no dejaban de multiplicarse."}},
+    {"y": 1890, "t": {"en": "King Bangassou signed first with Leopold's officers, then with the French. His capital had thousands of people, and court poets who mocked the great to the sound of a small harp.", "es": "El rey Bangassou firmó primero con los oficiales de Leopoldo II y luego con los franceses. Su capital tenía miles de habitantes, y poetas que se burlaban de los grandes al son de una pequeña arpa."}},
+    {"y": 1899, "t": {"en": "One company was given the lands of three kings, Bangassou, Rafaï and Zémio, to draw rubber and ivory from them. Sleeping sickness travelled with the carriers.", "es": "Una sola compañía recibió las tierras de tres reyes, Bangassou, Rafaï y Zémio, para sacar caucho y marfil. La enfermedad del sueño viajó con los cargadores."}},
+    {"y": 1963, "t": {"en": "Éric de Dampierre published the songs of the Nzakara harpists in their own language, with a French translation. The last of those poets were already old.", "es": "Éric de Dampierre publicó los cantos de los arpistas nzakara en su propia lengua, con traducción al francés. Los últimos de aquellos poetas ya eran viejos."}},
+    {"y": 2008, "t": {"en": "Fighters of the Lord's Resistance Army, driven out of Uganda, attacked Obo and carried off its young people. Zande families crowded into the towns, where Sango is spoken.", "es": "Combatientes del Ejército de Resistencia del Señor, expulsados de Uganda, atacaron Obo y se llevaron a sus jóvenes. Las familias zande se refugiaron en los pueblos, donde se habla sango."}}
+   ]
+  },
+  {
+   "id": "cf-north-east",
+   "name": {"en": "Dar al-Kuti and the far north-east", "es": "Dar al-Kuti y el extremo noreste"},
+   "adm": ["CAF:Vakaga", "CAF:Bamingui-Bangoran"],
+   "home": "-500 sara45 unknown*; 500 sara68 fur8 unknown*; 1000 sara85 fur*; 1750 sara76 gbaya12 fur*; 1830 sara72 gbaya14 sudanese-arabic2 fur*; 1900 sara36 gbaya38 sudanese-arabic10 fur*; 1960 sara41 gbaya30 sudanese-arabic13 sango4 fur*; 2020 sara30 gbaya17 sudanese-arabic18 sango27 fur*",
+   "court": "-500 -; 1000 sara; 1830 fur arabic; 1911 french; 1991 french sango; 2020 french sango",
+   "written": "-500 -; 1830 arabic; 1897 arabic french; 1911 french arabic; 2020 french arabic sango",
+   "who": [
+    {"y": -500, "t": {"en": "The farmers and hunters of this dry savanna probably spoke languages akin to today's Sara, Gula and Kara, of the Central Sudanic family.", "es": "Los agricultores y cazadores de esta sabana seca probablemente hablaban lenguas emparentadas con el sara, el gula y el kara de hoy, de la familia sudánica central."}},
+    {"y": 1830, "t": {"en": "Runga nobles from the edge of Wadai ruled a new Muslim state, Dar al-Kuti. Dar means \"land\" in Arabic, the language they wrote; at home they spoke Runga.", "es": "Nobles runga de la frontera del Wadai gobernaban un nuevo Estado musulmán, Dar al-Kuti. Dar es \"tierra\" en árabe, la lengua en que escribían; en casa hablaban runga."}},
+    {"y": 1890, "t": {"en": "The warlord Rabih put Muhammad al-Sanusi in power. From Ndélé, a fortress town of thousands, his riders hunted people to sell across the Sahara.", "es": "El caudillo Rabih puso en el poder a Muhammad al-Sanusi. Desde Ndélé, una ciudad fortaleza con miles de habitantes, sus jinetes cazaban gente para venderla al otro lado del Sahara."}},
+    {"y": 1911, "t": {"en": "The French, who had signed treaties with al-Sanusi, killed him. Raiding had left so few people that much of his land later became game parks.", "es": "Los franceses, que habían firmado tratados con al-Sanusi, lo mataron. Las razias habían dejado tan poca gente que buena parte de sus tierras son hoy parques de fauna."}},
+    {"y": 1935, "t": {"en": "Banda families brought to Ndélé as captives stayed on, and so did their language. Traders from Chad made their Arabic the common speech of the markets.", "es": "Las familias banda llevadas a Ndélé como cautivas se quedaron, y con ellas su lengua. Los comerciantes del Chad hicieron de su árabe el habla común de los mercados."}},
+    {"y": 2012, "t": {"en": "Rebels of the neglected north-east joined forces as Séléka, \"the alliance\" in Sango. A few months later they held Bangui, and the country slid into war.", "es": "Los rebeldes del olvidado noreste se unieron como Séléka, \"la alianza\" en sango. Pocos meses después dominaban Bangui, y el país cayó en la guerra."}},
+    {"y": 2020, "t": {"en": "In Birao, nearer to Sudan than to any paved road at home, people greet each other in Arabic, Gula or Kara. In Ndélé one hears Sango, Runga and Banda.", "es": "En Birao, más cerca de Sudán que de cualquier carretera asfaltada del país, la gente se saluda en árabe, gula o kara. En Ndélé se oyen el sango, el runga y el banda."}}
+   ]
+  },
+  {
+   "id": "ga-coast",
+   "name": {"en": "The Gabon estuary and the lower Ogooué", "es": "El estuario de Gabón y el bajo Ogooué"},
+   "adm": ["GAB:Estuaire", "GAB:Moyen-Ogooué", "GAB:Ogooué-Maritime"],
+   "home": "-500 teke42 unknown*; 1 teke62 unknown*; 500 teke60 unknown*; 1000 teke80 unknown*; 1500 teke*; 1800 teke96 fang*; 1860 teke70 fang27 french*; 1910 teke42 fang52 french*; 1960 teke34 fang49 french*; 1990 teke21 fang31 kikongo2 french*; 2020 teke6 fang8 kikongo2 french*",
+   "court": "-500 -; 1000 teke; 1843 teke french; 1886 french; 2020 french",
+   "written": "-500 -; 1842 teke english french; 1880 french teke; 1960 french; 2020 french",
+   "who": [
+    {"y": -500, "t": {"en": "Villages with pottery and polished axes stood by the estuary. Their people probably spoke early Bantu, from which Myene comes. Foragers lived in the forest behind.", "es": "Junto al estuario había aldeas con cerámica y hachas pulidas. Su gente probablemente hablaba un bantú antiguo, del que viene el myene. En la selva vivían cazadores y recolectores."}},
+    {"y": 1473, "t": {"en": "Portuguese sailors saw a hooded cloak, gabão, in the shape of the estuary: hence Gabon. The Mpongwe, who speak Myene, became the brokers between ship and forest.", "es": "Unos marinos portugueses vieron en la forma del estuario un capote, gabão: de ahí Gabón. Los mpongwe, de habla myene, fueron los intermediarios entre el barco y la selva."}},
+    {"y": 1800, "t": {"en": "At Cape Lopez the Orungu, Myene speakers too, had kings who grew strong by selling captives brought down the Ogooué. São Tomé and Brazil bought them.", "es": "En el cabo López los orungu, también de habla myene, tenían reyes que se hicieron fuertes vendiendo cautivos bajados por el Ogooué. Los compraban en Santo Tomé y Brasil."}},
+    {"y": 1847, "t": {"en": "John Leighton Wilson, an American missionary at Baraka, published a grammar of Mpongwe. Two years later the French settled freed captives nearby, in Libreville, \"free town\".", "es": "John Leighton Wilson, misionero estadounidense en Baraka, publicó una gramática del mpongwe. Dos años después los franceses instalaron cerca a cautivos liberados: Libreville, \"ciudad libre\"."}},
+    {"y": 1880, "t": {"en": "Fang families had come down to the coast to trade without middlemen. The Mpongwe, struck by smallpox and falling births, were soon a minority in their own land.", "es": "Familias fang habían bajado a la costa para comerciar sin intermediarios. Los mpongwe, golpeados por la viruela y con menos nacimientos, pronto fueron minoría en su propia tierra."}},
+    {"y": 1934, "t": {"en": "André Raponda Walker, the first Gabonese priest, published a dictionary of Mpongwe, his mother's language. He spent his long life collecting the tales, plants and tongues of the country.", "es": "André Raponda Walker, el primer sacerdote gabonés, publicó un diccionario del mpongwe, la lengua de su madre. Dedicó su larga vida a reunir los cuentos, las plantas y las lenguas del país."}},
+    {"y": 1960, "t": {"en": "Independence, then oil, brought people from every province to Libreville and Port-Gentil. With forty languages in the street, parents settled on French.", "es": "La independencia, y luego el petróleo, llevaron gente de todas las provincias a Libreville y Port-Gentil. Con cuarenta lenguas en la calle, los padres se quedaron con el francés."}},
+    {"y": 2020, "t": {"en": "In surveys at least seven in ten Gabonese said French was the language of their home. In Libreville many of the young know no other, and Myene is mostly for grandparents.", "es": "En las encuestas al menos siete de cada diez gaboneses dijeron que en casa hablan francés. En Libreville muchos jóvenes no saben otra lengua, y el myene es sobre todo cosa de abuelos."}}
+   ]
+  },
+  {
+   "id": "ga-ntem",
+   "name": {"en": "The Fang of the Woleu and the Ntem", "es": "Los fang del Woleu y el Ntem"},
+   "adm": ["GAB:Woleu-Ntem"],
+   "home": "-500 teke18 fang25 unknown*; 500 teke29 fang31 unknown*; 1000 teke40 fang42 unknown*; 1700 teke44 fang*; 1800 teke24 fang*; 1860 teke5 fang*; 1930 french1 fang*; 1960 french6 fang*; 1990 french21 fang*; 2020 french48 fang*",
+   "court": "-500 -; 1000 fang; 1907 french; 1911 german; 1914 french; 2020 french",
+   "written": "-500 -; 1907 french; 1911 german; 1914 french; 1930 french fang; 1960 french; 2020 french",
+   "who": [
+    {"y": -500, "t": {"en": "Around Oyem people were smelting iron in clay furnaces, among the earliest in the forest. They may well have spoken early Bantu languages.", "es": "Cerca de Oyem ya se fundía hierro en hornos de barro, de los más antiguos de la selva. Es muy posible que esa gente hablara lenguas bantúes antiguas."}},
+    {"y": 1800, "t": {"en": "The Fang came from the north-east, clan by clan, clearing gardens as they went. Their tradition tells how they cut a doorway through a giant tree, the adzap, to enter the forest.", "es": "Los fang llegaron del noreste, clan por clan, abriendo huertos a su paso. Su tradición cuenta que tallaron una puerta en un árbol gigante, el adzap, para entrar en la selva."}},
+    {"y": 1850, "t": {"en": "The mvet is a harp and also the epic sung to it. All night long the bard tells the war of mortals against the iron people of Engong, who cannot die.", "es": "El mvet es un arpa y también la epopeya que se canta con ella. Toda la noche el bardo narra la guerra de los mortales contra la gente de hierro de Engong, que no puede morir."}},
+    {"y": 1911, "t": {"en": "The Woleu and the Ntem became German, part of the price for Morocco. In 1914 French troops took them back.", "es": "El Woleu y el Ntem pasaron a ser alemanes, parte del precio de Marruecos. En 1914 las tropas francesas los recuperaron."}},
+    {"y": 1947, "t": {"en": "A congress at Mitzic brought together Fang from Gabon, Cameroon and Spanish Guinea to talk of their language, customs and unity. A new Fang congress claimed its heritage in 2025.", "es": "Un congreso reunió en Mitzic a fang de Gabón, Camerún y la Guinea Española para hablar de su lengua, sus costumbres y su unidad. Un nuevo congreso fang reclamó su herencia en 2025."}},
+    {"y": 2020, "t": {"en": "Fang is spoken on both sides of the borders with Cameroon and Equatorial Guinea. It holds better here than in Libreville, yet many town children answer in French.", "es": "El fang se habla a ambos lados de las fronteras con Camerún y Guinea Ecuatorial. Resiste mejor aquí que en Libreville, aunque muchos niños de los pueblos contestan en francés."}}
+   ]
+  },
+  {
+   "id": "ga-south",
+   "name": {"en": "Punu country: Ngounié and Nyanga", "es": "El país punu: Ngounié y Nyanga"},
+   "adm": ["GAB:Ngounié", "GAB:Nyanga"],
+   "home": "-500 teke28 unknown*; 500 teke54 kikongo4 unknown*; 1000 teke75 kikongo6 unknown*; 1500 teke92 kikongo*; 1900 teke94 kikongo*; 1960 teke87 kikongo5 french*; 1990 teke70 kikongo4 french*; 2020 teke46 kikongo2 fang2 french*",
+   "court": "-500 -; 1000 teke; 1500 teke kikongo; 1890 french; 2020 french",
+   "written": "-500 -; 1890 french; 2020 french",
+   "who": [
+    {"y": -500, "t": {"en": "Foragers knew every path of this forest. Farmers speaking early Bantu languages were only beginning to clear gardens in it.", "es": "Pueblos cazadores y recolectores conocían cada sendero de esta selva. Agricultores que hablaban lenguas bantúes antiguas apenas empezaban a abrir huertos en ella."}},
+    {"y": 1610, "t": {"en": "The English sailor Andrew Battell told of \"a kind of little people\" inland who hunted elephants and paid their lord in tusks: probably forebears of today's Babongo.", "es": "El marino inglés Andrew Battell contó de \"una gente pequeña\" tierra adentro que cazaba elefantes y pagaba a su señor en colmillos: probablemente antepasados de los babongo de hoy."}},
+    {"y": 1650, "t": {"en": "The king of Loango kept a governor at Mayumba. From there came ivory and tukula, a red wood whose powder dyed cloth and skin as far away as Angola.", "es": "El rey de Loango tenía un gobernador en Mayumba. De allí salían marfil y tukula, una madera roja cuyo polvo teñía telas y pieles hasta en Angola."}},
+    {"y": 1864, "t": {"en": "The traveller Paul Du Chaillu wrote down words of the Ishogo, the Ashango and the Obongo foragers. Smallpox came at the same time and emptied whole villages.", "es": "El viajero Paul Du Chaillu anotó palabras de los ishogo, los ashango y los obongo, gente de la selva. La viruela llegó a la vez y vació aldeas enteras."}},
+    {"y": 1900, "t": {"en": "In the Bwiti ceremonies of the Tsogo people eat the bitter iboga root and sing to the harp until dawn. The Fang took up Bwiti, and many Tsogo words with it.", "es": "En las ceremonias bwiti de los tsogo se come la amarga raíz de iboga y se canta con arpa hasta el alba. Los fang adoptaron el bwiti, y con él muchas palabras tsogo."}},
+    {"y": 1960, "t": {"en": "Timber camps and the road north drew the young away. In Libreville Punu became the language most heard after French and Fang.", "es": "Los campamentos madereros y la carretera del norte se llevaron a los jóvenes. En Libreville el punu fue la lengua más oída después del francés y el fang."}},
+    {"y": 2020, "t": {"en": "Punu, Eshira, Tsogo, Nzebi and their sisters are still the talk of the villages. In Mouila and Tchibanga many parents now speak to their children in French.", "es": "El punu, el eshira, el tsogo, el nzebi y sus hermanas siguen siendo el habla de las aldeas. En Mouila y Tchibanga muchos padres ya hablan a sus hijos en francés."}}
+   ]
+  },
+  {
+   "id": "ga-upper-ogooue",
+   "name": {"en": "The upper Ogooué and the Ivindo", "es": "El alto Ogooué y el Ivindo"},
+   "adm": ["GAB:Haut-Ogooué", "GAB:Ogooué-Lolo", "GAB:Ogooué-Ivindo"],
+   "home": "-500 teke28 fang7 unknown*; 500 teke42 fang8 unknown*; 1000 teke58 fang10 unknown*; 1500 teke84 fang*; 1900 teke86 fang*; 1960 teke79 fang14 french*; 1990 teke62 fang11 french*; 2020 teke41 fang7 french*",
+   "court": "-500 -; 1000 teke; 1880 french teke; 1900 french; 2020 french",
+   "written": "-500 -; 1880 french; 2020 french",
+   "who": [
+    {"y": -500, "t": {"en": "By the Ogooué at Lopé early ironworkers pecked circles, lizards and throwing knives into the rocks, some 1,800 figures in all. Many scholars think they spoke Bantu languages.", "es": "Junto al Ogooué, en Lopé, los primeros herreros grabaron en las rocas círculos, lagartos y cuchillos arrojadizos, unas 1800 figuras. Muchos estudiosos creen que hablaban lenguas bantúes."}},
+    {"y": 700, "t": {"en": "For some centuries hardly a trace of people is found on the middle Ogooué. All over the Congo forest numbers had fallen after 400. An epidemic may have been the cause.", "es": "Durante unos siglos apenas hay huellas de gente en el Ogooué medio. En toda la selva del Congo la población había caído después del 400. Quizá fue una epidemia."}},
+    {"y": 1850, "t": {"en": "Kota families kept the bones of their dead in baskets, watched over by figures of wood and shining copper. Half a century later such figures amazed Picasso in Paris.", "es": "Las familias kota guardaban los huesos de sus muertos en cestas, vigiladas por figuras de madera y cobre brillante. Medio siglo después esas figuras asombraron a Picasso en París."}},
+    {"y": 1880, "t": {"en": "Pierre de Brazza founded Franceville and settled freed slaves there. Okande and Adouma paddlers, masters of the rapids, had carried him up the river.", "es": "Pierre de Brazza fundó Franceville e instaló allí a esclavos liberados. Lo habían llevado río arriba los remeros okande y adouma, maestros de los rápidos."}},
+    {"y": 1929, "t": {"en": "Wongo led the Awandji in a revolt against forced work and taxes. He was caught and died a prisoner, far from home.", "es": "Wongo encabezó a los awandji en una rebelión contra el trabajo forzado y los impuestos. Lo capturaron y murió preso, lejos de su tierra."}},
+    {"y": 1962, "t": {"en": "Manganese left Moanda by a cableway 76 km long, and later by train. Miners came from all over the country, and French was what they shared.", "es": "El manganeso salía de Moanda por un teleférico de 76 km, y después en tren. Los mineros venían de todo el país, y el francés era lo que compartían."}},
+    {"y": 2020, "t": {"en": "Nzebi, Mbere, Teke and Kota live on, more in villages than in towns. Omar Bongo, president from 1967 to 2009, was a Teke born near here, at Lewai.", "es": "El nzebi, el mbere, el teke y el kota siguen vivos, más en las aldeas que en las ciudades. Omar Bongo, presidente de 1967 a 2009, era un teke nacido en Lewai, en esta región."}}
+   ]
+  },
+  {
+   "id": "cg-loango",
+   "name": {"en": "The Loango coast", "es": "La costa de Loango"},
+   "adm": ["COG:Kouilou", "COG:Pointe-Noire"],
+   "home": "-500 kikongo22 unknown*; 1 kikongo35 unknown*; 500 kikongo60 unknown*; 1000 kikongo88 unknown*; 1870 kikongo*; 1890 kikongo98 french*; 1921 kituba4 kikongo94 french*; 1934 kituba16 kikongo79 lingala2 french*; 1960 kituba42 kikongo46 lingala5 french*; 1990 kituba55 kikongo18 lingala8 french*; 2020 kituba38 kikongo6 lingala8 teke2 french*",
+   "court": "-500 -; 1300 kikongo; 1883 french kikongo; 1897 french; 2020 french",
+   "written": "-500 -; 1766 kikongo french; 1776 -; 1883 french; 1900 french kikongo; 1992 french kituba; 2020 french kituba",
+   "who": [
+    {"y": -500, "t": {"en": "The first known villages near Pointe-Noire date from about now, with pottery like that of the Gabon coast. Bantu languages may have come south along this shore.", "es": "Las primeras aldeas conocidas cerca de Pointe-Noire son más o menos de esta época, con cerámica parecida a la de la costa de Gabón. Las lenguas bantúes quizá bajaron por esta orilla."}},
+    {"y": 1550, "t": {"en": "Loango had a king of its own, the Maloango, and ruled the coast as far as Mayumba. Its raffia cloth, so fine that visitors compared it with silk, was also its money.", "es": "Loango tenía su propio rey, el maloango, y dominaba la costa hasta Mayumba. Su tela de rafia, tan fina que los visitantes la comparaban con la seda, era también su moneda."}},
+    {"y": 1776, "t": {"en": "French priests had learned the language, close kin of Kikongo, and written a grammar and a dictionary. The abbé Proyart now told Europe how regular and rich it was.", "es": "Unos sacerdotes franceses habían aprendido la lengua, muy cercana al kikongo, y escrito una gramática y un diccionario. El abate Proyart contó entonces a Europa lo regular y rica que era."}},
+    {"y": 1790, "t": {"en": "The slave trade was at its height. In all, well over a million people were shipped from Loango, Malembo and Cabinda, most of them brought from far inland.", "es": "La trata de esclavos estaba en su punto más alto. En total se embarcó a bastante más de un millón de personas en Loango, Malembo y Cabinda, casi todas traídas de muy adentro."}},
+    {"y": 1921, "t": {"en": "France drove men from as far as Chad to build a railway to the sea. At least 20,000 died before it opened in 1934.", "es": "Francia obligó a hombres traídos hasta del Chad a construir un ferrocarril al mar. Al menos 20 000 murieron antes de que se inaugurara en 1934."}},
+    {"y": 1934, "t": {"en": "Along the rails a new language took hold, grown out of Kikongo but simpler and quicker to learn: Kituba, here also called Munukutuba, \"I speak\".", "es": "A lo largo de las vías se impuso una lengua nueva, nacida del kikongo pero más simple y rápida de aprender: el kituba, aquí llamado también munukutuba, \"yo hablo\"."}},
+    {"y": 2020, "t": {"en": "In Pointe-Noire, a city of oil and ships, children grow up with Kituba, French or both. Vili, the tongue of the old kingdom, is kept by elders and fishing villages.", "es": "En Pointe-Noire, ciudad de petróleo y barcos, los niños crecen con kituba, francés o ambos. El vili, la lengua del antiguo reino, lo guardan los mayores y las aldeas de pescadores."}}
+   ]
+  },
+  {
+   "id": "cg-niari",
+   "name": {"en": "The Niari valley", "es": "El valle del Niari"},
+   "adm": ["COG:Niari", "COG:Bouenza", "COG:Lékoumou"],
+   "home": "-500 kikongo8 teke18 unknown*; 1 kikongo24 teke30 unknown*; 500 kikongo29 teke31 unknown*; 1000 kikongo43 teke42 unknown*; 1500 kikongo54 teke*; 1900 kikongo57 teke*; 1921 kikongo59 teke*; 1934 kituba11 kikongo49 teke*; 1960 kituba28 kikongo38 teke31 french*; 2020 kituba46 kikongo12 teke14 lingala3 french*",
+   "court": "-500 -; 1000 teke kikongo; 1887 french; 2020 french",
+   "written": "-500 -; 1887 french; 1910 french kikongo; 1992 french kituba kikongo; 2020 french kituba kikongo",
+   "who": [
+    {"y": -500, "t": {"en": "Rock shelters in these hills keep the stone tools of foragers. Farmers came from the coast and the plateaux, probably with two branches of Bantu: one is Kikongo, the other Teke and Punu.", "es": "Los abrigos de estas colinas guardan herramientas de cazadores y recolectores. Luego llegaron agricultores de la costa y de las mesetas, probablemente con dos ramas del bantú: el kikongo, y la del teke y el punu."}},
+    {"y": 1400, "t": {"en": "Copper from Boko-Songho was cast into rings and bars, and wanted by Kongo, Loango and the Teke alike. Whoever held the mines held the valley.", "es": "El cobre de Boko-Songho se fundía en anillos y barras, y lo querían por igual el Kongo, Loango y los teke. Quien tenía las minas tenía el valle."}},
+    {"y": 1750, "t": {"en": "Caravans crossed the valley to Loango with ivory and captives. Beembe, Kunyi and Punu villages guided them, taxed them and lost people to them.", "es": "Las caravanas cruzaban el valle hacia Loango con marfil y cautivos. Las aldeas beembe, kunyi y punu las guiaban, les cobraban peaje y perdían gente por ellas."}},
+    {"y": 1934, "t": {"en": "The railway ran the length of the valley and carried Kituba with it. Dolisie, a depot town full of strangers, spoke it from its first day.", "es": "El ferrocarril recorría todo el valle y llevaba consigo el kituba. Dolisie, una ciudad de talleres llena de forasteros, lo habló desde el primer día."}},
+    {"y": 1947, "t": {"en": "A revival began among the pupils of the Swedish mission at Ngouedi. It spread in hymns, new ones every week, sung in Kikongo.", "es": "Entre los alumnos de la misión sueca de Ngouedi empezó un gran despertar religioso. Se extendió con himnos, nuevos cada semana, cantados en kikongo."}},
+    {"y": 1999, "t": {"en": "Militias fought over Dolisie and Nkayi in the civil war. Tens of thousands of people lived hidden in the forest for months.", "es": "En la guerra civil las milicias se disputaron Dolisie y Nkayi. Decenas de miles de personas vivieron meses escondidas en la selva."}},
+    {"y": 2002, "t": {"en": "The constitution again named Lingala and Kituba national languages. Here Kituba is what most town children learn first; Beembe, Punu, Nzebi and Teke hold the villages.", "es": "La Constitución volvió a nombrar lenguas nacionales al lingala y al kituba. Aquí el kituba es lo primero que aprenden los niños de las ciudades; el beembe, el punu, el nzebi y el teke tienen las aldeas."}}
+   ]
+  },
+  {
+   "id": "cg-pool",
+   "name": {"en": "Brazzaville and the Pool", "es": "Brazzaville y el Pool"},
+   "adm": ["COG:Brazzaville", "COG:Pool"],
+   "home": "-500 teke24 kikongo5 unknown*; 500 teke46 kikongo14 unknown*; 1000 teke62 kikongo24 unknown*; 1500 teke65 kikongo*; 1700 teke48 kikongo50 mongo*; 1880 teke28 kikongo69 mongo*; 1910 teke22 kikongo70 lingala4 french2 mongo*; 1921 teke20 kikongo69 lingala7 french*; 1960 teke11 kikongo51 kituba5 lingala25 french*; 1990 teke8 kikongo32 kituba8 lingala34 french*; 2020 teke4 kikongo11 kituba6 lingala27 french*",
+   "court": "-500 -; 1200 teke; 1500 teke kikongo; 1880 french teke; 1892 french; 2020 french",
+   "written": "-500 -; 1880 french; 1910 french kikongo; 1940 french kikongo lingala; 1992 french lingala kituba; 2020 french lingala kituba",
+   "who": [
+    {"y": -500, "t": {"en": "Fishers and foragers camped around the great Pool, where the river stops being navigable. Teke is the oldest language that anybody can name here.", "es": "Pescadores y recolectores acampaban alrededor del gran Pool, donde el río deja de ser navegable. El teke es la lengua más antigua que se puede nombrar aquí."}},
+    {"y": 1550, "t": {"en": "The market of the Pool was known as Mpumbu. Agents sent there from the coast for ivory and captives were pombeiros, a word the Portuguese then used all over Africa.", "es": "El mercado del Pool se conocía como Mpumbu. A los agentes que iban allí desde la costa por marfil y cautivos los llamaban pombeiros, palabra que los portugueses usaron luego por toda África."}},
+    {"y": 1880, "t": {"en": "The Teke king, the Makoko, put his mark on a treaty with Brazza. France read it as a gift of the north bank and built Brazzaville in a Teke village.", "es": "El rey teke, el makoko, puso su marca en un tratado con Brazza. Francia lo leyó como el regalo de la orilla norte y levantó Brazzaville en una aldea teke."}},
+    {"y": 1926, "t": {"en": "In Paris André Matswa, a Kongo from the Pool, founded a league for the rights of Africans. He died in prison in 1942, and many of his people refused to believe it.", "es": "André Matswa, un kongo del Pool, fundó en París una liga por los derechos de los africanos. Murió en prisión en 1942, y muchos de los suyos se negaron a creerlo."}},
+    {"y": 1940, "t": {"en": "Brazzaville became the capital of Free France, and its radio spoke French to the world. In the bars people danced to songs in Lingala from both banks.", "es": "Brazzaville fue la capital de la Francia Libre, y su radio hablaba en francés al mundo. En los bares se bailaba con canciones en lingala de las dos orillas."}},
+    {"y": 1959, "t": {"en": "The city had two halves. In the north, Poto-Poto, people used Lingala, brought by river and army; in the south, Bacongo, they spoke Lari, a form of Kikongo.", "es": "La ciudad tenía dos mitades. En el norte, Poto-Poto, se usaba el lingala, llegado por el río y el ejército; en el sur, Bacongo, se hablaba lari, una forma del kikongo."}},
+    {"y": 1998, "t": {"en": "In the civil wars militias fought street by street, and the wrong language at a roadblock could cost a life. Thousands died, and most of the people of the Pool had to flee.", "es": "En las guerras civiles las milicias pelearon calle por calle, y la lengua equivocada en un retén podía costar la vida. Murieron miles de personas, y la mayoría de la gente del Pool tuvo que huir."}},
+    {"y": 2020, "t": {"en": "In a survey of 2023 about half the Congolese asked said they spoke French at home, ahead of Kituba and Lingala. In Brazzaville most people live in two or three languages a day.", "es": "En una encuesta de 2023 cerca de la mitad de los congoleños consultados dijo hablar francés en casa, más que kituba o lingala. En Brazzaville casi todos viven en dos o tres lenguas al día."}}
+   ]
+  },
+  {
+   "id": "cg-teke",
+   "name": {"en": "The Teke plateaux and the river", "es": "Las mesetas teke y el río"},
+   "adm": ["COG:Plateaux", "COD:Mai-Ndombe@teke-bank"],
+   "home": "-500 teke22 unknown*; 500 teke54 mongo5 unknown*; 1000 teke78 mongo7 unknown*; 1500 teke90 mongo*; 1800 teke78 mongo*; 1890 teke72 mongo*; 1930 teke71 mongo25 lingala*; 1960 teke65 mongo21 lingala12 french*; 2020 teke42 mongo10 lingala33 kuba6 french*",
+   "court": "-500 -; 1200 teke; 1885 teke french; 1910 french; 2020 french",
+   "written": "-500 -; 1885 french; 1930 french lingala; 2020 french lingala",
+   "who": [
+    {"y": -500, "t": {"en": "Linguists place an old centre of the western Bantu languages not far to the east, between the rivers Kasai and Kamtsha. From there Teke speakers took to these sandy, windy grasslands.", "es": "Los lingüistas sitúan un antiguo centro de las lenguas bantúes occidentales no lejos, al este, entre los ríos Kasai y Kamtsha. De allí los teke pasaron a estos pastizales arenosos y ventosos."}},
+    {"y": 1400, "t": {"en": "The Teke, or Tio, kingdom was one of the great powers of the river. Its king, the Makoko, ruled more by rites than by armies: his force came from the spirit of a waterfall.", "es": "El reino teke, o tio, era una de las grandes potencias del río. Su rey, el makoko, mandaba más por ritos que por ejércitos: su fuerza venía del espíritu de una cascada."}},
+    {"y": 1591, "t": {"en": "A book printed in Rome from the tales of the trader Duarte Lopes told Europe of the \"Anziques\", quick archers and honest dealers. It meant the Teke.", "es": "Un libro impreso en Roma con los relatos del comerciante Duarte Lopes habló a Europa de los \"anziques\", arqueros veloces y tratantes honrados. Eran los teke."}},
+    {"y": 1750, "t": {"en": "The Bobangi made the river their road. Their canoes carried ivory, cassava, pots and captives between the Ubangi and the Pool, and every landing understood their language.", "es": "Los bobangi hicieron del río su camino. Sus canoas llevaban marfil, yuca, ollas y cautivos entre el Ubangi y el Pool, y en cada embarcadero se entendía su lengua."}},
+    {"y": 1885, "t": {"en": "Treaties and maps gave the west bank to France and the east bank to Leopold II. Teke families went on crossing the river as before.", "es": "Los tratados y los mapas dieron la orilla oeste a Francia y la este a Leopoldo II. Las familias teke siguieron cruzando el río como antes."}},
+    {"y": 1956, "t": {"en": "Ngalifourou died at Ngabé, over ninety years old. Widow of the Makoko and keeper of his shrine, she had spoken for the Teke before the French for half a century.", "es": "Murió en Ngabé, con más de noventa años, Ngalifourou. Viuda del makoko y guardiana de su santuario, había hablado por los teke ante los franceses durante medio siglo."}},
+    {"y": 2018, "t": {"en": "At Yumbi, on the Congo-Kinshasa side, Tende attackers killed more than 500 of their Nunu neighbours in three days. The two peoples had shared markets, river and Lingala.", "es": "En Yumbi, del lado de Kinsasa, atacantes tende mataron en tres días a más de 500 de sus vecinos nunu. Los dos pueblos habían compartido mercados, río y lingala."}}
+   ]
+  },
+  {
+   "id": "cg-north",
+   "name": {"en": "The Cuvette, the Sangha and the Likouala", "es": "La Cuvette, el Sangha y la Likouala"},
+   "adm": ["COG:Cuvette", "COG:Cuvette-Ouest", "COG:Sangha", "COG:Likouala"],
+   "home": "-500 mongo14 fang10 unknown*; 500 mongo40 fang15 teke8 unknown*; 1000 mongo56 fang17 teke11 unknown*; 1500 mongo64 fang18 teke14 gbaya*; 1900 mongo65 fang17 teke14 gbaya*; 1930 mongo63 fang17 teke14 gbaya3 lingala*; 1960 mongo56 fang14 teke13 lingala14 french*; 2020 mongo28 fang5 teke7 lingala38 french*",
+   "court": "-500 -; 1000 mongo fang; 1891 french; 2020 french",
+   "written": "-500 -; 1891 french; 1950 french lingala; 2020 french lingala",
+   "who": [
+    {"y": -500, "t": {"en": "Fishers and foragers lived beside one of the largest swamp forests on Earth. The first villages with pottery were appearing on the banks of the Sangha and the Likouala.", "es": "Pescadores y recolectores vivían junto a uno de los mayores bosques pantanosos de la Tierra. En las orillas del Sangha y del Likouala aparecían las primeras aldeas con cerámica."}},
+    {"y": 1000, "t": {"en": "Aka foragers gave meat, honey and song; villagers gave iron, salt and bananas. Each side learned to speak with the other, and both speak Bantu languages today.", "es": "Los aka daban carne, miel y cantos; los aldeanos, hierro, sal y bananas. Cada parte aprendió a hablar con la otra, y hoy las dos hablan lenguas bantúes."}},
+    {"y": 1750, "t": {"en": "Likuba, Likwala and Bobangi boatmen sold smoked fish, clay pots and cassava as far as the Pool. The slave trade took people down the same rivers.", "es": "Los barqueros likuba, likwala y bobangi vendían pescado ahumado, ollas y yuca hasta el Pool. La trata se llevaba a la gente por los mismos ríos."}},
+    {"y": 1899, "t": {"en": "Paris gave nearly all this land to concession companies. Their guards took rubber by force, and whole villages moved deep into the swamps to escape them.", "es": "París dio casi toda esta tierra a compañías concesionarias. Sus guardias sacaban el caucho por la fuerza, y aldeas enteras se metieron en los pantanos para escapar."}},
+    {"y": 1912, "t": {"en": "A strip along the Sangha became German, so that Cameroon could reach the Congo river. Two years later, in the war, Ouesso was French again.", "es": "Una franja a lo largo del Sangha pasó a ser alemana, para que Camerún llegara al río Congo. Dos años después, en la guerra, Ouesso volvió a ser francesa."}},
+    {"y": 1969, "t": {"en": "Marien Ngouabi, an officer from Ombele in the Cuvette, proclaimed a people's republic, with Marxism as its creed. The army spoke Lingala, and Lingala gained with it.", "es": "Marien Ngouabi, un oficial de Ombele, en la Cuvette, proclamó una república popular de credo marxista. El ejército hablaba lingala, y el lingala ganó con él."}},
+    {"y": 2011, "t": {"en": "The Congo passed the first law in Africa on the rights of Indigenous peoples, such as the Aka and the Baka. It forbids calling them \"Pygmies\".", "es": "El Congo aprobó la primera ley de África sobre los derechos de los pueblos indígenas, como los aka y los baka. Prohíbe llamarlos \"pigmeos\"."}},
+    {"y": 2020, "t": {"en": "Lingala is the first language of many children in Ouesso, Impfondo and Owando. Mbosi, Bomitaba, Kwele and Aka go on in villages and camps.", "es": "El lingala es la primera lengua de muchos niños en Ouesso, Impfondo y Owando. El mbosi, el bomitaba, el kwele y el aka siguen en aldeas y campamentos."}}
+   ]
+  },
+  {
+   "id": "cd-kinshasa",
+   "name": {"en": "Kinshasa", "es": "Kinsasa"},
+   "adm": ["COD:Kinshasa"],
+   "home": "-500 teke18 unknown*; 500 teke53 kikongo7 unknown*; 1000 teke74 kikongo12 unknown*; 1500 teke84 kikongo*; 1800 teke70 kikongo20 mongo*; 1881 teke62 kikongo25 mongo*; 1910 teke18 kikongo42 kituba10 mongo12 lingala*; 1930 teke6 kikongo38 kituba9 lingala44 french*; 1960 kikongo23 kituba5 lingala63 luba4 french*; 1990 kikongo8 kituba2 lingala81 luba4 french*; 2020 kikongo4 lingala82 luba2 swahili2 french*",
+   "court": "-500 -; 1200 teke; 1881 french teke; 1891 french; 1965 french lingala; 2020 french lingala",
+   "written": "-500 -; 1881 french english; 1908 french; 1920 french lingala kikongo; 1965 french lingala; 2020 french lingala",
+   "who": [
+    {"y": -500, "t": {"en": "Where the river widens into a lake before the rapids, people had fished and traded for thousands of years. Their languages are lost.", "es": "Donde el río se ensancha en un lago antes de los rápidos, la gente pescaba y comerciaba desde hacía miles de años. Sus lenguas se perdieron."}},
+    {"y": 1700, "t": {"en": "Kintambo and Kinshasa were towns of Teke lords who lived from the ivory and slave markets. Bobangi and Zombo traders had their own quarters there.", "es": "Kintambo y Kinsasa eran pueblos de señores teke que vivían de los mercados de marfil y esclavos. Los comerciantes bobangi y zombo tenían allí sus propios barrios."}},
+    {"y": 1881, "t": {"en": "Henry Stanley founded Léopoldville beside Kintambo for King Leopold II. Soldiers and porters from Zanzibar, the coast and upriver brought a dozen languages.", "es": "Henry Stanley fundó Léopoldville junto a Kintambo para el rey Leopoldo II. Soldados y cargadores de Zanzíbar, de la costa y de río arriba trajeron una docena de lenguas."}},
+    {"y": 1929, "t": {"en": "The capital of the Belgian Congo moved up from Boma. The army gave its orders in Lingala, Catholic schools taught in it, and bit by bit it drove Kituba out of the streets.", "es": "La capital del Congo Belga subió desde Boma. El ejército daba órdenes en lingala, las escuelas católicas enseñaban en él, y poco a poco el lingala sacó al kituba de las calles."}},
+    {"y": 1960, "t": {"en": "\"Indépendance Cha Cha\", played by Joseph Kabasele's band and sung mostly in Lingala, was the tune of freedom. Rumba made the city's language known all over Africa.", "es": "\"Indépendance Cha Cha\", de la orquesta de Joseph Kabasele, cantada sobre todo en lingala, fue la música de la libertad. La rumba hizo conocida en toda África la lengua de la ciudad."}},
+    {"y": 1974, "t": {"en": "The world heard Lingala when the stadium shouted for Muhammad Ali against George Foreman: \"Ali, boma ye!\", \"Ali, kill him!\"", "es": "El mundo oyó el lingala cuando el estadio gritaba por Muhammad Ali contra George Foreman: \"¡Ali, boma ye!\", \"¡Ali, mátalo!\""}},
+    {"y": 2020, "t": {"en": "With some 15 million people this is one of the largest cities in Africa. Almost everybody speaks Lingala, full of French words, and more and more children begin with French.", "es": "Con unos 15 millones de habitantes, es una de las mayores ciudades de África. Casi todos hablan lingala, lleno de palabras francesas, y cada vez más niños empiezan por el francés."}}
+   ]
+  },
+  {
+   "id": "cd-lower-congo",
+   "name": {"en": "The lower Congo", "es": "El bajo Congo"},
+   "adm": ["COD:Kongo Central"],
+   "home": "-500 kikongo8 unknown*; 1 kikongo30 unknown*; 500 kikongo60 unknown*; 1000 kikongo88 unknown*; 1880 kikongo*; 1900 kituba3 kikongo95 french*; 1930 kituba8 kikongo90 french*; 1960 kituba13 kikongo81 lingala5 french*; 2020 kituba17 kikongo57 lingala20 french*",
+   "court": "-500 -; 1300 kikongo; 1885 french kikongo; 1908 french; 2020 french",
+   "written": "-500 -; 1491 portuguese latin; 1624 portuguese kikongo latin; 1750 portuguese; 1878 english kikongo; 1890 french kikongo; 1960 french kikongo kituba; 2020 french kikongo kituba",
+   "who": [
+    {"y": -500, "t": {"en": "About 400 BC farmers settled below the rapids. Their pottery is called Ngovo. Iron came only after AD 30, with new pots, Kay Ladio, and perhaps with the parent of Kikongo, from the east.", "es": "Hacia el 400 a. C. se asentaron agricultores río abajo de los rápidos. Su cerámica se llama Ngovo. El hierro llegó solo después del 30 d. C., con otras vasijas, Kay Ladio, y quizá con la lengua madre del kikongo, desde el este."}},
+    {"y": 1485, "t": {"en": "Portuguese sailors carved their names on the rocks of Yellala, near Matadi. Kongo men taken to Lisbon came back as interpreters.", "es": "Marinos portugueses grabaron sus nombres en las rocas de Yellala, cerca de Matadi. Unos kongo llevados a Lisboa volvieron como intérpretes."}},
+    {"y": 1652, "t": {"en": "The friar Joris van Gheel copied out a dictionary of Latin, Spanish and Kikongo, the oldest of any Bantu language. Manuel Roboredo, a priest with a Kongo mother, had done much of the work.", "es": "El fraile Joris van Gheel copió un diccionario de latín, español y kikongo, el más antiguo de una lengua bantú. Gran parte era obra de Manuel Roboredo, sacerdote de madre kongo."}},
+    {"y": 1898, "t": {"en": "The railway from Matadi was finished; officially nearly 2,000 workers had died. In its camps men from many lands turned a trade form of Kikongo into a language of its own, Kituba.", "es": "Se terminó el ferrocarril desde Matadi; según la cuenta oficial murieron casi 2000 obreros. En sus campamentos, hombres de muchas tierras hicieron de un kikongo de comercio una lengua propia, el kituba."}},
+    {"y": 1905, "t": {"en": "The whole Bible came out in Kikongo, the work of the Swede Karl Laman and of Kongo teachers. The teachers also filled hundreds of notebooks for him about their own people's life.", "es": "Salió la Biblia completa en kikongo, obra del sueco Karl Laman y de maestros kongo. Los maestros llenaron además para él cientos de cuadernos sobre la vida de su propio pueblo."}},
+    {"y": 1921, "t": {"en": "Simon Kimbangu healed and preached in Kikongo at Nkamba. The Belgians kept him in prison until he died thirty years later. His church has millions of members today.", "es": "Simon Kimbangu curaba y predicaba en kikongo en Nkamba. Los belgas lo tuvieron preso hasta su muerte, treinta años después. Hoy su iglesia tiene millones de fieles."}},
+    {"y": 1930, "t": {"en": "Officials and soldiers spoke Kituba, so people called it Kikongo ya leta, \"Kikongo of the state\". It travelled east to the Kwilu, while the villages here kept their own Kikongo.", "es": "Funcionarios y soldados hablaban kituba, y la gente lo llamó kikongo ya leta, \"kikongo del Estado\". Viajó al este hasta el Kwilu, mientras las aldeas de aquí guardaban su propio kikongo."}},
+    {"y": 2020, "t": {"en": "Kikongo, in its Ndibu, Manianga or Yombe form, is still the language of most homes. In Matadi and Boma people share Kituba, and Lingala comes down the road with the lorries.", "es": "El kikongo, en su forma ndibu, manianga o yombe, sigue siendo la lengua de la mayoría de los hogares. En Matadi y Boma se comparte el kituba, y el lingala baja por la carretera con los camiones."}}
+   ]
+  },
+  {
+   "id": "cd-kwango",
+   "name": {"en": "The Kwango and the Kwilu", "es": "El Kwango y el Kwilu"},
+   "adm": ["COD:Kwango", "COD:Kwilu"],
+   "home": "-500 kuba10 unknown*; 1 kuba42 unknown*; 500 kuba55 unknown*; 1000 kuba80 unknown*; 1500 kuba*; 1700 kuba95 chokwe*; 1900 kuba95 chokwe*; 1930 kuba85 chokwe5 kituba*; 1960 kuba70 chokwe4 kituba25 french*; 2020 kuba42 chokwe3 kituba45 lingala8 french*",
+   "court": "-500 -; 1000 kuba; 1750 kuba chokwe; 1890 french kuba; 1908 french; 2020 french",
+   "written": "-500 -; 1893 french kikongo; 1920 french kituba; 2020 french kituba",
+   "who": [
+    {"y": -500, "t": {"en": "The oldest ironworking known south of the great forest, from the 2nd century BC, was found near Idiofa. Its smiths may have spoken the parent of Yansi, Teke, Kikongo and many more.", "es": "Cerca de Idiofa se halló el trabajo del hierro más antiguo que se conoce al sur de la gran selva, del siglo II a. C. Sus herreros quizá hablaban la madre del yansi, el teke, el kikongo y muchas más."}},
+    {"y": 1600, "t": {"en": "Pende elders tell that their forebears lived by the sea in Angola and left when the Portuguese came. They settled at last between the Kwilu and the Kasai.", "es": "Los ancianos pende cuentan que sus antepasados vivían junto al mar, en Angola, y se fueron cuando llegaron los portugueses. Al fin se asentaron entre el Kwilu y el Kasai."}},
+    {"y": 1750, "t": {"en": "Lords sent by the Lunda emperor became kings of the Yaka, with the title Kiamfu. They kept some Lunda court words, but they and their children spoke Yaka.", "es": "Señores enviados por el emperador lunda se hicieron reyes de los yaka, con el título de kiamfu. Guardaron algunas palabras de la corte lunda, pero ellos y sus hijos hablaban yaka."}},
+    {"y": 1911, "t": {"en": "Lever, the soap maker, was granted huge palm groves and built Leverville. Men were pressed to climb for the fruit, and in the workers' camps the language they shared was Kituba.", "es": "Lever, el fabricante de jabón, obtuvo enormes palmerales y construyó Leverville. A los hombres los obligaban a trepar por el fruto, y en los campamentos la lengua común era el kituba."}},
+    {"y": 1931, "t": {"en": "The Pende rose against the palm oil companies and the taxes, and killed a Belgian official. Belgian troops then killed hundreds of them: counts run as high as 550.", "es": "Los pende se levantaron contra las compañías de aceite de palma y los impuestos, y mataron a un funcionario belga. Las tropas belgas mataron luego a cientos: las cuentas llegan hasta 550."}},
+    {"y": 1964, "t": {"en": "Pierre Mulele, a former minister, led a peasant rising in the Kwilu. His fighters learned their rules by heart: respect all people, steal nothing, do not harm prisoners.", "es": "Pierre Mulele, exministro, encabezó un alzamiento campesino en el Kwilu. Sus combatientes aprendían de memoria las reglas: respetar a todos, no robar, no maltratar a los presos."}},
+    {"y": 2020, "t": {"en": "In Kikwit and Bandundu most children start with Kituba, here called Kikongo ya leta. In the villages Yaka, Mbala, Pende, Yansi, Suku and others live on, and Lingala gains ground.", "es": "En Kikwit y Bandundu casi todos los niños empiezan con el kituba, aquí llamado kikongo ya leta. En las aldeas siguen vivos el yaka, el mbala, el pende, el yansi, el suku y otras, y el lingala avanza."}}
+   ]
+  },
+  {
+   "id": "cd-mai-ndombe",
+   "name": {"en": "Lake Mai-Ndombe and the lower Kasai", "es": "El lago Mai-Ndombe y el bajo Kasai"},
+   "adm": ["COD:Mai-Ndombe"],
+   "home": "-500 mongo14 kuba8 unknown*; 500 mongo36 kuba22 unknown*; 1000 mongo51 kuba31 unknown*; 1500 mongo61 kuba*; 1900 mongo62 kuba*; 1930 mongo60 kuba37 lingala*; 1960 mongo54 kuba32 lingala13 french*; 2020 mongo35 kuba24 lingala35 kituba3 french*",
+   "court": "-500 -; 1400 mongo kuba; 1890 french; 2020 french",
+   "written": "-500 -; 1893 french; 1930 french lingala; 2020 french lingala",
+   "who": [
+    {"y": -500, "t": {"en": "Foragers lived around the lake when the first Bantu-speaking villages appeared. Their descendants, the Twa, now speak forms of Ntomba and Bolia with turns of their own.", "es": "Alrededor del lago vivían cazadores y recolectores cuando aparecieron las primeras aldeas de habla bantú. Sus descendientes, los twa, hablan hoy formas del ntomba y el bolia con giros propios."}},
+    {"y": 1450, "t": {"en": "By Bolia tradition a king had to be accepted by the spirits: he went through trials and dreams before he could rule. The Ntomba and the Sakata had sacred chiefs as well.", "es": "Según la tradición bolia, al rey debían aceptarlo los espíritus: pasaba por pruebas y sueños antes de gobernar. También los ntomba y los sakata tenían jefes sagrados."}},
+    {"y": 1882, "t": {"en": "Stanley reached the lake and named it after Leopold II. Today it has an African name again: Mai-Ndombe, \"black water\".", "es": "Stanley llegó al lago y le puso el nombre de Leopoldo II. Hoy lleva otra vez un nombre africano: Mai-Ndombe, \"agua negra\"."}},
+    {"y": 1896, "t": {"en": "The king made the land around the lake his private Crown Domain. Soldiers burned villages that brought too little rubber, and the profits paid for palaces and arcades in Belgium.", "es": "El rey hizo de la tierra en torno al lago su dominio privado. Los soldados quemaban las aldeas que daban poco caucho, y las ganancias pagaron palacios y arcos en Bélgica."}},
+    {"y": 1903, "t": {"en": "Near Bolobo the British consul Roger Casement took down the words of people who had fled from the lake. His report helped to end Leopold's rule in 1908.", "es": "Cerca de Bolobo el cónsul británico Roger Casement anotó las palabras de gente que había huido del lago. Su informe ayudó a poner fin al dominio de Leopoldo en 1908."}},
+    {"y": 1908, "t": {"en": "Belgium took the Congo over from its king. Nobody had counted the people: estimates of the loss under him, by violence, hunger, disease and fewer births, run from one to ten million.", "es": "Bélgica le quitó el Congo a su rey. Nadie había contado a la gente: los cálculos de la pérdida bajo su mando, por violencia, hambre, enfermedad y menos nacimientos, van de uno a diez millones."}},
+    {"y": 1970, "t": {"en": "In the villages Twa and Oto people spoke the same language, but custom kept them from marrying or eating together. Twa leaders have asked ever since for equal rights and land.", "es": "En las aldeas los twa y los oto hablaban la misma lengua, pero la costumbre les impedía casarse o comer juntos. Desde entonces líderes twa piden iguales derechos y tierras."}},
+    {"y": 2020, "t": {"en": "Boats from Kinshasa carry Lingala to Nioki, Kutu and Inongo. Sakata, Ntomba, Bolia and Boma are spoken in the villages around.", "es": "Los barcos de Kinsasa llevan el lingala a Nioki, Kutu e Inongo. En las aldeas de alrededor se hablan el sakata, el ntomba, el bolia y el boma."}}
+   ]
+  },
+  {
+   "id": "cd-river",
+   "name": {"en": "The great river: Équateur and Mongala", "es": "El gran río: Équateur y Mongala"},
+   "adm": ["COD:Équateur", "COD:Mongala"],
+   "home": "-500 mongo24 unknown*; 1 mongo50 unknown*; 500 mongo55 unknown*; 1000 mongo80 unknown*; 1500 mongo*; 1882 mongo*; 1910 mongo92 lingala*; 1930 mongo84 lingala*; 1960 mongo68 lingala30 french*; 2020 mongo40 lingala53 gbaya4 french*",
+   "court": "-500 -; 1000 mongo; 1884 french mongo; 1895 french; 1965 french lingala; 2020 french lingala",
+   "written": "-500 -; 1884 french english; 1901 french lingala; 1920 french lingala mongo; 1960 french lingala; 2020 french lingala",
+   "who": [
+    {"y": -500, "t": {"en": "Potters who settled at Imbonga about 400 BC are the first farmers known in the heart of the forest. They came by canoe, and most likely spoke a Bantu language.", "es": "Los alfareros que se asentaron en Imbonga hacia el 400 a. C. son los primeros agricultores conocidos en el corazón de la selva. Llegaron en canoa, y lo más probable es que hablaran una lengua bantú."}},
+    {"y": 500, "t": {"en": "Between about 400 and 600 the great forest lost most of its people, as the ages of old pots and hearths show. New settlers came up the rivers only centuries later.", "es": "Entre el 400 y el 600 la gran selva perdió a la mayoría de su gente, como muestran las fechas de ollas y fogones. Nuevos pobladores remontaron los ríos solo siglos después."}},
+    {"y": 1750, "t": {"en": "In the Ngiri swamps people lived on islands of heaped earth and fished between them. The Bobangi, great traders, took their speech to every landing on the river.", "es": "En los pantanos del Ngiri la gente vivía en islas de tierra amontonada y pescaba entre ellas. Los bobangi, grandes comerciantes, llevaron su habla a cada embarcadero del río."}},
+    {"y": 1884, "t": {"en": "White officers, their soldiers and boat crews talked with everyone in a shortened Bobangi. From the station of Bangala, founded this year, it was called Bangala.", "es": "Los oficiales blancos, sus soldados y sus tripulaciones hablaban con todos en un bobangi recortado. Por la estación de Bangala, fundada este año, lo llamaron bangala."}},
+    {"y": 1901, "t": {"en": "At the same station the priest Egide De Boeck set out to \"improve\" the trade language. He gave it more grammar, schoolbooks and a new name: Lingala.", "es": "En esa misma estación el sacerdote Egide De Boeck se propuso \"mejorar\" la lengua del comercio. Le dio más gramática, libros de escuela y un nombre nuevo: lingala."}},
+    {"y": 1903, "t": {"en": "At Basankusu the ABIR company took rubber with hostages, whips and guns. Roger Casement and the missionaries told the world what they had seen.", "es": "En Basankusu la compañía ABIR sacaba caucho con rehenes, látigos y fusiles. Roger Casement y los misioneros contaron al mundo lo que habían visto."}},
+    {"y": 1930, "t": {"en": "Joseph-Désiré Mobutu was born in Lisala, a cook's son of a Ngbandi family. As president he governed in French and won over the crowds in Lingala.", "es": "En Lisala nació Joseph-Désiré Mobutu, hijo de un cocinero de familia ngbandi. Como presidente gobernaba en francés y se ganaba a las multitudes en lingala."}},
+    {"y": 2020, "t": {"en": "On the long barges between Mbandaka and Bumba everything is bought and sold in Lingala. Mongo, Ngombe, Budza and Libinza are the languages of the banks.", "es": "En las largas barcazas entre Mbandaka y Bumba todo se compra y se vende en lingala. El mongo, el ngombe, el budza y el libinza son las lenguas de las orillas."}}
+   ]
+  },
+  {
+   "id": "cd-mongo",
+   "name": {"en": "Mongo country", "es": "El país mongo"},
+   "adm": ["COD:Tshuapa"],
+   "home": "-500 mongo14 unknown*; 500 mongo45 unknown*; 1000 mongo75 unknown*; 1500 mongo*; 1900 mongo*; 1930 mongo98 lingala*; 1960 mongo87 lingala12 french*; 2020 mongo64 lingala33 french*",
+   "court": "-500 -; 1000 mongo; 1892 french; 2020 french",
+   "written": "-500 -; 1892 french; 1905 french mongo english; 1920 french mongo; 1960 french lingala mongo; 2020 french lingala",
+   "who": [
+    {"y": -500, "t": {"en": "Foragers had the deep forest almost to themselves. The first Bantu-speaking villages were to follow the Tshuapa and the Lomela upstream.", "es": "Los cazadores y recolectores tenían la selva profunda casi para ellos solos. Las primeras aldeas de habla bantú iban a seguir río arriba el Tshuapa y el Lomela."}},
+    {"y": 1400, "t": {"en": "Mongo families moved through the forest garden by garden. Over hundreds of kilometres each village understood the next, though people at the two ends could not understand each other.", "es": "Las familias mongo avanzaban por la selva de huerto en huerto. A lo largo de cientos de kilómetros cada aldea entendía a la siguiente, aunque los de un extremo no entendían a los del otro."}},
+    {"y": 1700, "t": {"en": "By the fire people told of Lianja, who came out of his mother's leg fully armed, and with his sister Nsongo led the Mongo to the great river.", "es": "Junto al fuego se contaba la historia de Lianja, que salió armado de la pierna de su madre y, con su hermana Nsongo, llevó a los mongo hasta el gran río."}},
+    {"y": 1904, "t": {"en": "At Baringa Alice Seeley Harris photographed Nsala looking at the hand and foot of his little daughter, killed by rubber guards. The picture went round the world.", "es": "En Baringa Alice Seeley Harris fotografió a Nsala mirando la mano y el pie de su hija pequeña, asesinada por los guardias del caucho. La foto dio la vuelta al mundo."}},
+    {"y": 1937, "t": {"en": "Two priests, Boelaert and Hulstaert, founded the journal Aequatoria. They wrote down Mongo tales and proverbs, and argued that schools should teach in Mongo, not Lingala.", "es": "Dos sacerdotes, Boelaert y Hulstaert, fundaron la revista Aequatoria. Anotaron cuentos y proverbios mongo, y defendieron que la escuela enseñara en mongo y no en lingala."}},
+    {"y": 1970, "t": {"en": "Salonga, Africa's largest rainforest park, was created. It shelters bonobos, which many Mongo families would not hunt: old tales make them kin of people.", "es": "Se creó Salonga, el mayor parque de selva tropical de África. Protege a los bonobos, que muchas familias mongo no cazaban: los viejos cuentos los hacen parientes de la gente."}},
+    {"y": 2020, "t": {"en": "Roads are few here, and most homes still speak Mongo. Lingala comes with the school, the church, the traders and the phone.", "es": "Aquí hay pocos caminos, y la mayoría de los hogares sigue hablando mongo. El lingala llega con la escuela, la iglesia, los comerciantes y el teléfono."}}
+   ]
+  },
+  {
+   "id": "cd-ubangi",
+   "name": {"en": "Ngbandi and Ngbaka country", "es": "El país ngbandi y ngbaka"},
+   "adm": ["COD:South Ubangi", "COD:North Ubangi"],
+   "home": "-500 mongo10 gbaya14 unknown*; 500 mongo25 gbaya40 unknown*; 1000 mongo28 gbaya60 unknown*; 1500 mongo22 gbaya*; 1850 mongo15 gbaya*; 1910 mongo14 gbaya*; 1930 mongo13 gbaya83 lingala*; 1960 mongo11 gbaya75 lingala*; 2020 mongo6 gbaya56 lingala36 french*",
+   "court": "-500 -; 1000 gbaya; 1890 french gbaya; 1908 french; 1965 french lingala; 2020 french lingala",
+   "written": "-500 -; 1890 french; 1912 french gbaya lingala; 1950 french lingala; 2020 french lingala",
+   "who": [
+    {"y": -500, "t": {"en": "Two families of languages met between these rivers: Bantu, coming from the west, and Ubangian, from the north. Which was here first is still debated.", "es": "Entre estos ríos se encontraron dos familias de lenguas: la bantú, que venía del oeste, y la ubangi, del norte. Todavía se discute cuál llegó primero."}},
+    {"y": 1650, "t": {"en": "Ngbandi chiefs spread their rule south of the Ubangi. Some Bantu-speaking villages took up Ngbandi, and others kept their language beside it.", "es": "Los jefes ngbandi extendieron su dominio al sur del Ubangi. Algunas aldeas de habla bantú adoptaron el ngbandi, y otras guardaron su lengua al lado."}},
+    {"y": 1850, "t": {"en": "Fleeing slave raiders in the north, the Ngbaka and the Mbanza crossed the Ubangi. Today they are most of the people of the Gemena plateau.", "es": "Huyendo de los cazadores de esclavos del norte, los ngbaka y los mbanza cruzaron el Ubangi. Hoy son la mayoría en la meseta de Gemena."}},
+    {"y": 1928, "t": {"en": "The Flemish friar Basiel Tanghe wrote down Ngbandi tales, proverbs and history. Others did the same for Ngbaka, but in the schools Lingala won.", "es": "El fraile flamenco Basiel Tanghe anotó cuentos, proverbios e historia de los ngbandi. Otros hicieron lo mismo con el ngbaka, pero en las escuelas ganó el lingala."}},
+    {"y": 1976, "t": {"en": "A new virus was named after a small river near here, the Ebola. That is how French ears had caught its Ngbandi name, Legbala, \"white water\".", "es": "A un virus nuevo le pusieron el nombre de un pequeño río de esta zona, el Ébola. Así había sonado a oídos franceses su nombre ngbandi, Legbala, \"agua blanca\"."}},
+    {"y": 1985, "t": {"en": "At Gbadolite, the village of his family, President Mobutu had marble palaces and a runway fit for the Concorde. After his fall in 1997 people and forest moved in.", "es": "En Gbadolite, la aldea de su familia, el presidente Mobutu tenía palacios de mármol y una pista apta para el Concorde. Tras su caída, en 1997, entraron la gente y la selva."}},
+    {"y": 2020, "t": {"en": "Ngbaka and Ngbandi are the first languages of most villages. In Gemena, Zongo and Gbadolite many children begin with Lingala; across the river it would be Sango.", "es": "El ngbaka y el ngbandi son la primera lengua de casi todas las aldeas. En Gemena, Zongo y Gbadolite muchos niños empiezan con el lingala; al otro lado del río sería el sango."}}
+   ]
+  },
+  {
+   "id": "cd-zande",
+   "name": {"en": "Zande country on the Uele", "es": "El país zande del Uele"},
+   "adm": ["COD:Bas-Uele@uele-north", "COD:Haut-Uele@uele-north"],
+   "home": "-500 zande4 sara28 mongo4 unknown*; 500 zande14 sara42 mongo15 unknown*; 1000 zande24 sara46 mongo19 unknown*; 1750 zande33 sara44 mongo18 gbaya*; 1820 zande62 sara22 mongo11 gbaya*; 1870 zande80 sara11 mongo6 gbaya*; 1910 zande86 sara8 mongo5 lingala*; 1960 zande83 sara4 mongo3 lingala*; 2020 zande63 sara3 mongo2 swahili3 lingala*",
+   "court": "-500 -; 1000 sara; 1790 zande; 1892 zande french; 1912 french; 2020 french",
+   "written": "-500 -; 1892 french; 1915 french zande; 1960 french lingala zande; 2020 french lingala zande",
+   "who": [
+    {"y": -500, "t": {"en": "Long before the Zande, farmers on the Uele spoke mostly Central Sudanic and Bantu languages. The names of old clans are nearly all that is left of them here.", "es": "Mucho antes de los zande, los agricultores del Uele hablaban sobre todo lenguas sudánicas centrales y bantúes. De ellos quedan aquí poco más que los nombres de viejos clanes."}},
+    {"y": 1800, "t": {"en": "Zande princes of the Avongara clan crossed the Mbomou and took land after land. Within a century peoples of a dozen languages were speaking Zande.", "es": "Los príncipes zande del clan avongara cruzaron el Mbomou y tomaron tierra tras tierra. En un siglo, pueblos de una docena de lenguas hablaban zande."}},
+    {"y": 1870, "t": {"en": "The traveller Georg Schweinfurth wrote down Zande words, names of plants and songs. He admired the harpists, who played for days on end.", "es": "El viajero Georg Schweinfurth anotó palabras zande, nombres de plantas y canciones. Admiraba a los arpistas, que tocaban días enteros."}},
+    {"y": 1912, "t": {"en": "New borders met in the middle of the Zande lands. People became Congolese, Sudanese or French subjects, but shared one language and one trickster, Ture the spider.", "es": "Nuevas fronteras se cruzaron en medio de las tierras zande. La gente pasó a ser congoleña, sudanesa o súbdita francesa, con una misma lengua y un mismo pícaro, la araña Ture."}},
+    {"y": 1927, "t": {"en": "At Gangala-na-Bodio Zande handlers trained wild elephants to pull ploughs and carts. This school, the only one in Africa, had begun at Api in 1900. Handlers from India came only in 1920.", "es": "En Gangala-na-Bodio cuidadores zande adiestraban elefantes salvajes para tirar de arados y carretas. La escuela, única en África, había empezado en Api en 1900. De la India solo llegaron cuidadores en 1920."}},
+    {"y": 2008, "t": {"en": "At Christmas the Lord's Resistance Army killed hundreds of people around Doruma and Faradje. For years many families did not dare to sleep at home.", "es": "En Navidad el Ejército de Resistencia del Señor mató a cientos de personas cerca de Doruma y Faradje. Durante años muchas familias no se atrevieron a dormir en casa."}},
+    {"y": 2020, "t": {"en": "Soldiers and traders use Bangala, an eastern form of Lingala. Most homes still speak Zande, which has its own Bible, radio programmes and songs.", "es": "Soldados y comerciantes usan el bangala, una forma oriental del lingala. Casi todos los hogares siguen hablando zande, que tiene su Biblia, sus programas de radio y sus canciones."}}
+   ]
+  },
+  {
+   "id": "cd-mangbetu",
+   "name": {"en": "The Mangbetu kingdom and the upper Uele", "es": "El reino mangbetu y el alto Uele"},
+   "adm": ["COD:Haut-Uele"],
+   "home": "-500 sara40 unknown*; 500 sara54 kivu12 unknown*; 1000 sara62 kivu17 gbaya6 unknown*; 1500 sara68 kivu18 gbaya*; 1850 sara66 kivu17 gbaya13 zande*; 1900 sara65 kivu17 gbaya12 zande*; 1930 sara62 kivu16 gbaya11 zande7 lingala*; 1960 sara55 kivu15 gbaya9 zande5 lingala*; 2020 sara38 kivu12 gbaya7 swahili6 lingala*",
+   "court": "-500 -; 1000 sara; 1893 french sara; 1910 french; 2020 french",
+   "written": "-500 -; 1893 french; 1930 french lingala; 2020 french lingala swahili",
+   "who": [
+    {"y": -500, "t": {"en": "Of the languages that can be named here, the Central Sudanic ones are the oldest: Mangbetu, Mamvu, Logo. The Asua foragers of the forest have one too, all their own.", "es": "De las lenguas que se pueden nombrar aquí, las sudánicas centrales son las más antiguas: mangbetu, mamvu, logo. Los asua, que viven de la selva, tienen también una propia."}},
+    {"y": 1820, "t": {"en": "King Nabiembali brought many peoples under one rule. His court spoke Mangbetu, and villages that had other languages began to take it up.", "es": "El rey Nabiembali reunió a muchos pueblos bajo un solo mando. En su corte se hablaba mangbetu, y aldeas que tenían otras lenguas empezaron a adoptarlo."}},
+    {"y": 1870, "t": {"en": "King Mbunza received the traveller Georg Schweinfurth in a vast wooden hall, with dancing and ivory trumpets. Three years later slave traders killed the king.", "es": "El rey Mbunza recibió al viajero Georg Schweinfurth en una enorme sala de madera, con danzas y trompetas de marfil. Tres años después unos traficantes de esclavos lo mataron."}},
+    {"y": 1906, "t": {"en": "Gold had been found at Moto, near Watsa. Thousands of men were marched to the mines, and Bangala, the soldiers' Lingala, became their common tongue.", "es": "Se había hallado oro en Moto, cerca de Watsa. Llevaron a miles de hombres a las minas, y el bangala, el lingala de los soldados, fue su lengua común."}},
+    {"y": 1910, "t": {"en": "Herbert Lang and James Chapin bought thousands of Mangbetu pieces for a museum in New York: harps, jars and knives topped by long, elegant heads, the court's ideal of beauty.", "es": "Herbert Lang y James Chapin compraron miles de piezas mangbetu para un museo de Nueva York: arpas, vasijas y cuchillos con cabezas largas y elegantes, el ideal de belleza de la corte."}},
+    {"y": 1964, "t": {"en": "During the Simba rebellion an officer killed Anuarite Nengapeta, a young Budu nun, at Isiro. In 1985 she became the first Congolese woman to be beatified.", "es": "Durante la rebelión simba un oficial mató en Isiro a Anuarite Nengapeta, una joven monja budu. En 1985 fue la primera mujer congoleña beatificada."}},
+    {"y": 2020, "t": {"en": "Many people here get by in three or four languages. Mangbetu, Logo, Mamvu and Budu fill the villages; Lingala comes from the west, Swahili from the east.", "es": "Aquí mucha gente se arregla en tres o cuatro lenguas. El mangbetu, el logo, el mamvu y el budu llenan las aldeas; el lingala llega del oeste y el suajili del este."}}
+   ]
+  },
+  {
+   "id": "cd-aruwimi",
+   "name": {"en": "Below the Falls: Lokele and Boa country", "es": "Río abajo de las cataratas: lokele y boa"},
+   "adm": ["COD:Tshopo@isangi", "COD:Bas-Uele"],
+   "home": "-500 mongo14 unknown*; 500 mongo48 unknown*; 1000 mongo76 unknown*; 1500 mongo*; 1880 mongo*; 1893 mongo96 swahili*; 1930 mongo86 swahili5 lingala*; 1960 mongo70 swahili6 lingala*; 2020 mongo43 swahili9 zande2 lingala*",
+   "court": "-500 -; 1000 mongo; 1887 swahili mongo; 1893 french; 2020 french",
+   "written": "-500 -; 1893 french; 1900 french english mongo; 1930 french lingala mongo; 1960 french lingala; 2020 french lingala",
+   "who": [
+    {"y": -500, "t": {"en": "Most of the people on the Aruwimi and the Lomami were foragers. The fishing towns that would line the big river for days on end were still to come.", "es": "Casi toda la gente del Aruwimi y el Lomami vivía de la caza y la recolección. Aún faltaban los pueblos de pescadores que bordearían el gran río durante días de viaje."}},
+    {"y": 1500, "t": {"en": "The Lokele sent news by drum: a hollow log with two tones, like those of their language. To be clear it used whole phrases: not \"moon\", but \"the moon looks down at the earth\".", "es": "Los lokele mandaban noticias con un tambor de tronco hueco de dos tonos, como los de su lengua. Para ser claro usaba frases enteras: no \"luna\", sino \"la luna mira hacia la tierra\"."}},
+    {"y": 1877, "t": {"en": "At the mouth of the Aruwimi dozens of great canoes came out to stop Henry Stanley. His party shot its way through and carried off the ivory of the nearest town.", "es": "En la boca del Aruwimi decenas de grandes canoas salieron a detener a Henry Stanley. Su grupo se abrió paso a tiros y se llevó el marfil del pueblo más cercano."}},
+    {"y": 1896, "t": {"en": "Baptists settled at Yakusu and learned Lokele. They printed readers and gospels, and pupils carried the written language up and down the river.", "es": "Unos bautistas se instalaron en Yakusu y aprendieron lokele. Imprimieron cartillas y evangelios, y los alumnos llevaron la lengua escrita río arriba y río abajo."}},
+    {"y": 1905, "t": {"en": "Rubber first, cotton later: the Boa around Buta had to deliver both. They rose against it more than once, and soldiers put them down.", "es": "Primero caucho, después algodón: los boa de la zona de Buta tenían que entregar ambos. Se levantaron más de una vez, y los soldados los aplastaron."}},
+    {"y": 1949, "t": {"en": "John Carrington, a missionary who could drum in Lokele, explained the talking drums to the world in a book. Even then, he noted, the young no longer learned them.", "es": "John Carrington, un misionero que sabía tocar en lokele, explicó al mundo los tambores parlantes en un libro. Ya entonces, notaba, los jóvenes no los aprendían."}},
+    {"y": 2020, "t": {"en": "Between Kisangani and Bumba, Swahili gives way to Lingala: the markets change language within a few days by boat. At home there is Lokele, Topoke, So, Mbole and Boa.", "es": "Entre Kisangani y Bumba el suajili cede el paso al lingala: los mercados cambian de lengua en unos días de barco. En casa se habla lokele, topoke, so, mbole y boa."}}
+   ]
+  },
+  {
+   "id": "cd-kisangani",
+   "name": {"en": "Kisangani and the Falls", "es": "Kisangani y las cataratas"},
+   "adm": ["COD:Tshopo"],
+   "home": "-500 kivu10 mongo8 unknown*; 500 kivu38 mongo24 unknown*; 1000 kivu54 mongo31 unknown*; 1500 kivu61 mongo34 unknown*; 1870 kivu64 mongo*; 1893 kivu54 mongo29 swahili*; 1930 kivu44 mongo24 lingala6 swahili*; 1960 kivu34 mongo18 lingala13 french2 swahili*; 2020 kivu16 mongo9 lingala22 french4 swahili*",
+   "court": "-500 -; 1000 kivu mongo; 1883 swahili kivu; 1893 french; 2020 french",
+   "written": "-500 -; 1883 swahili arabic french; 1893 french swahili; 1950 french swahili lingala; 2020 french swahili lingala",
+   "who": [
+    {"y": -500, "t": {"en": "The forest east of the great bend belonged to foragers. Their languages are unknown; the farmers who followed spoke forebears of Kumu, Lengola and Bali.", "es": "La selva al este de la gran curva era de pueblos cazadores y recolectores. No se sabe qué hablaban; los agricultores que llegaron después hablaban antepasados del kumu, el lengola y el bali."}},
+    {"y": 1400, "t": {"en": "The Enya, or Wagenia, fixed scaffolds of tree trunks in the rapids and hung great baskets from them to catch fish. They still do, and fishing places pass down in families.", "es": "Los enya, o wagenia, plantaban andamios de troncos en los rápidos y colgaban de ellos grandes cestas para pescar. Aún lo hacen, y los puestos de pesca pasan de padres a hijos."}},
+    {"y": 1887, "t": {"en": "Swahili-speaking traders from the east held the Falls. Unable to push them out, Leopold II named the greatest of them, Tippu Tip, governor in his service.", "es": "Comerciantes de habla suajili llegados del este dominaban las cataratas. Como no podía echarlos, Leopoldo II nombró gobernador a su servicio al mayor de ellos, Tippu Tip."}},
+    {"y": 1893, "t": {"en": "Leopold's officers broke with the traders and beat them. Swahili stayed: the town the Belgians called Stanleyville was Kisangani, \"on the island\", to its people.", "es": "Los oficiales de Leopoldo rompieron con los comerciantes y los vencieron. El suajili se quedó: la Stanleyville de los belgas era para su gente Kisangani, \"en la isla\"."}},
+    {"y": 1958, "t": {"en": "Patrice Lumumba, once a postal clerk here, came back to speak to crowds. A Tetela by birth, he had learned Swahili and Lingala, and wrote in French.", "es": "Patrice Lumumba, que había sido empleado de correos aquí, volvió para hablar a las multitudes. Tetela de nacimiento, había aprendido suajili y lingala, y escribía en francés."}},
+    {"y": 1964, "t": {"en": "Rebels called Simba, \"lions\" in Swahili, held the city for over three months, with more than a thousand foreigners as hostages. Thousands of Congolese were killed.", "es": "Unos rebeldes llamados simba, \"leones\" en suajili, dominaron la ciudad más de tres meses, con más de mil extranjeros como rehenes. Miles de congoleños fueron asesinados."}},
+    {"y": 2000, "t": {"en": "The armies of Rwanda and Uganda, allies when they invaded in 1998, fought each other in the streets for six days. Hundreds of townspeople died.", "es": "Los ejércitos de Ruanda y Uganda, aliados al invadir el país en 1998, pelearon entre sí en las calles durante seis días. Murieron cientos de habitantes."}},
+    {"y": 2020, "t": {"en": "The market's Swahili and the army's Lingala share the city, and most people use both. Enya, Kumu, Lengola and Mituku are the languages of the villages.", "es": "El suajili del mercado y el lingala del ejército comparten la ciudad, y casi todos usan los dos. El enya, el kumu, el lengola y el mituku son las lenguas de las aldeas."}}
+   ]
+  },
+  {
+   "id": "cd-ituri-forest",
+   "name": {"en": "The Ituri forest", "es": "La selva del Ituri"},
+   "adm": ["COD:Ituri@mambasa"],
+   "home": "-500 unknown70 sara20 kivu*; 500 unknown42 sara34 kivu*; 1000 unknown25 sara42 kivu*; 1500 unknown10 sara48 kivu*; 1800 sara53 kivu*; 1870 sara53 kivu*; 1890 sara52 swahili2 kivu*; 1930 sara46 swahili10 kivu*; 1960 sara38 swahili20 kivu*; 2020 sara22 swahili37 lingala4 french2 kivu*",
+   "court": "-500 -; 1000 sara kivu; 1895 french; 2020 french",
+   "written": "-500 -; 1895 french; 1925 french swahili; 2020 french swahili",
+   "who": [
+    {"y": -500, "t": {"en": "Foragers, small in build, had lived here for thousands of years. A pharaoh's letter of about 2270 BC asks for a dancer of that kind, brought from lands far to the south.", "es": "Aquí vivían desde hacía miles de años cazadores y recolectores de baja estatura. Una carta de un faraón, de hacia 2270 a. C., pide un bailarín así, traído de tierras muy al sur."}},
+    {"y": 1000, "t": {"en": "Lese farmers from the north and Bila farmers from the south-west cleared gardens. Foragers traded meat for bananas and, over generations, took up the farmers' languages.", "es": "Agricultores lese del norte y bila del suroeste abrieron huertos. Los pueblos de la selva cambiaban carne por bananas y, con las generaciones, adoptaron las lenguas de los agricultores."}},
+    {"y": 1800, "t": {"en": "So the Efe speak Lese and the Sua speak Bila, each in their own way. What they share with no one is music: songs in many voices, with few words or none.", "es": "Por eso los efe hablan lese y los sua hablan bila, cada uno a su manera. Lo que no comparten con nadie es la música: cantos a muchas voces, con pocas palabras o ninguna."}},
+    {"y": 1888, "t": {"en": "Henry Stanley crossed the forest three times with hundreds of porters, to reach Emin Pasha. Hunger, sickness and arrows killed more than half of them.", "es": "Henry Stanley cruzó tres veces la selva con cientos de cargadores para llegar hasta Emin Pachá. El hambre, la enfermedad y las flechas mataron a más de la mitad."}},
+    {"y": 1901, "t": {"en": "Europe learned that a striped cousin of the giraffe lived here. Zoologists kept the name they heard from the people of the forest: o'api, okapi.", "es": "Europa se enteró de que aquí vivía un pariente rayado de la jirafa. Los zoólogos conservaron el nombre que oyeron a la gente de la selva: o'api, okapi."}},
+    {"y": 1961, "t": {"en": "Colin Turnbull told of life in a Mbuti camp in his book The Forest People. The forest, they had explained to him, was their father and mother.", "es": "Colin Turnbull contó la vida de un campamento mbuti en su libro La gente de la selva. La selva, le habían explicado, era su padre y su madre."}},
+    {"y": 2002, "t": {"en": "MLC and RCD-N rebels hunted Mbuti, Nande and others through the forest in an operation they called \"wiping the slate\". Mbuti leaders took their testimony to the United Nations.", "es": "Rebeldes del MLC y el RCD-N persiguieron por la selva a mbuti, nande y otros en una operación que llamaron \"borrar la pizarra\". Líderes mbuti llevaron su testimonio a las Naciones Unidas."}},
+    {"y": 2020, "t": {"en": "Gold and land draw settlers from Kivu, and with them Swahili. Around Epulu Mbuti children grow up between Bila or Lese and the Swahili of the road.", "es": "El oro y la tierra atraen a colonos de Kivu, y con ellos el suajili. Cerca de Epulu los niños mbuti crecen entre el bila o el lese y el suajili de la carretera."}}
+   ]
+  },
+  {
+   "id": "cd-ituri-hills",
+   "name": {"en": "The Ituri hills and Lake Albert", "es": "Las colinas del Ituri y el lago Alberto"},
+   "adm": ["COD:Ituri"],
+   "home": "-500 sara45 unknown*; 500 sara68 kivu8 unknown*; 1000 sara78 kivu10 unknown*; 1400 sara85 kivu10 nyoro*; 1600 sara80 kivu9 nyoro9 luo*; 1750 sara65 kivu8 nyoro9 luo*; 1880 sara63 kivu8 nyoro7 luo*; 1900 sara62 kivu8 nyoro7 swahili1 luo*; 1960 sara55 kivu6 nyoro5 swahili12 luo*; 2020 sara42 kivu4 swahili30 lingala5 luo*",
+   "court": "-500 -; 1000 sara; 1650 sara luo nyoro; 1897 french; 2020 french",
+   "written": "-500 -; 1897 french; 1920 french swahili luo; 2020 french swahili",
+   "who": [
+    {"y": -500, "t": {"en": "On these cool hills lived farmers and herders of the Central Sudanic family. Lendu, Ngiti and Lugbara come from their speech.", "es": "En estas colinas frescas vivían agricultores y pastores de la familia sudánica central. De su habla vienen el lendu, el ngiti y el lugbara."}},
+    {"y": 1500, "t": {"en": "The Hema came with cattle from Bunyoro, across Lake Albert. In the south they kept their own language; in the north they took up Lendu, that of their neighbours.", "es": "Los hema llegaron con su ganado desde Bunyoro, al otro lado del lago Alberto. En el sur guardaron su lengua; en el norte adoptaron el lendu, la de sus vecinos."}},
+    {"y": 1700, "t": {"en": "Alur chiefs, speakers of a Luo language from the Nile, settled among Lendu and Okebo farmers. By tradition villages asked for a chief's son because he could call the rain.", "es": "Jefes alur, de una lengua luo venida del Nilo, se instalaron entre agricultores lendu y okebo. Según la tradición, las aldeas pedían un hijo de jefe porque sabía llamar la lluvia."}},
+    {"y": 1887, "t": {"en": "Emin Pasha, a doctor who governed the upper Nile for Egypt, was cut off beside Lake Albert by the war in Sudan. His soldiers' Arabic grew into Nubi, still spoken in Uganda.", "es": "Emin Pachá, un médico que gobernaba el alto Nilo para Egipto, quedó aislado junto al lago Alberto por la guerra de Sudán. Del árabe de sus soldados nació el nubi, aún vivo en Uganda."}},
+    {"y": 1905, "t": {"en": "Gold had been struck at Kilo. The mines took men from every hill, and Swahili, the language of foremen and traders, became that of pay day.", "es": "Se había hallado oro en Kilo. Las minas tomaron hombres de todas las colinas, y el suajili, la lengua de capataces y comerciantes, fue la del día de pago."}},
+    {"y": 1999, "t": {"en": "War broke out between militias that claimed to defend Hema or Lendu, though many on the two sides had the same mother tongue. By 2003 the UN put the dead at 50,000.", "es": "Estalló la guerra entre milicias que decían defender a los hema o a los lendu, aunque muchos de los dos bandos tenían la misma lengua materna. En 2003 la ONU calculaba 50 000 muertos."}},
+    {"y": 2012, "t": {"en": "The International Criminal Court's first verdict found Thomas Lubanga, a militia leader here, guilty of making children fight. Free since 2020, he formed a new armed group in 2025.", "es": "En su primera sentencia, la Corte Penal Internacional declaró culpable a Thomas Lubanga, jefe de una milicia en la guerra del Ituri, de hacer combatir a niños. Libre desde 2020, formó otro grupo armado en 2025."}},
+    {"y": 2020, "t": {"en": "Bunia speaks Swahili; Aru, nearer to Uganda, Lingala and Lugbara. In the hills Lendu, Ngiti and Alur are the first words most children hear.", "es": "Bunia habla suajili; Aru, más cerca de Uganda, lingala y lugbara. En las colinas el lendu, el ngiti y el alur son las primeras palabras que oye la mayoría de los niños."}}
+   ]
+  },
+  {
+   "id": "cd-nande",
+   "name": {"en": "Nande and Nyanga country", "es": "El país nande y nyanga"},
+   "adm": ["COD:North Kivu"],
+   "home": "-500 sara10 kivu28 unknown*; 1 sara8 kivu52 unknown*; 500 sara4 kivu75 unknown*; 1000 kivu92 unknown*; 1500 kivu*; 1870 kivu*; 1900 kivu98 swahili*; 1930 kivu95 swahili*; 1960 kivu88 swahili11 french*; 2020 kivu68 swahili29 french*",
+   "court": "-500 -; 1000 kivu; 1897 french kivu; 1910 french; 2020 french",
+   "written": "-500 -; 1897 french; 1925 french swahili; 2020 french swahili",
+   "who": [
+    {"y": -500, "t": {"en": "At Ishango, by Lake Edward, people had carved rows of notches on a bone some 20,000 years before. Now Bantu-speaking farmers were settling around the same lakes.", "es": "En Ishango, junto al lago Eduardo, alguien había tallado filas de muescas en un hueso unos 20 000 años antes. Ahora agricultores de habla bantú se asentaban en torno a los mismos lagos."}},
+    {"y": 1700, "t": {"en": "Nande families crossed the Semliki from the east and cleared the high forest. Those who stayed on the other side are Uganda's Konzo: one language, two names, one border.", "es": "Familias nande cruzaron el Semliki desde el este y talaron el bosque alto. Quienes se quedaron del otro lado son los konzo de Uganda: una lengua, dos nombres, una frontera."}},
+    {"y": 1850, "t": {"en": "Nande carriers took salt from the lakes over the mountains and came home with goats, iron and bark cloth. Trade is still what they are known for.", "es": "Los cargadores nande llevaban la sal de los lagos por las montañas y volvían con cabras, hierro y tela de corteza. Todavía son famosos como comerciantes."}},
+    {"y": 1925, "t": {"en": "Africa's first national park, today's Virunga, was marked out here. Villages and fishers were put out of it, and the quarrel over that land goes on.", "es": "Aquí se trazó el primer parque nacional de África, el Virunga de hoy. Sacaron de él a aldeas y pescadores, y la disputa por esa tierra continúa."}},
+    {"y": 1956, "t": {"en": "Over twelve days She-Karisi Rureke sang, told and danced the Nyanga epic of Mwindo, the hero who was born walking and talking, while others wrote it down.", "es": "Durante doce días She-Karisi Rureke cantó, contó y bailó la epopeya nyanga de Mwindo, el héroe que nació caminando y hablando, mientras otros la escribían."}},
+    {"y": 2014, "t": {"en": "The ADF, an armed group that came from Uganda, began to massacre villagers around Beni. In the years since it has killed thousands.", "es": "Las ADF, un grupo armado llegado de Uganda, empezaron a masacrar a aldeanos cerca de Beni. Desde entonces han matado a miles."}},
+    {"y": 2018, "t": {"en": "Ebola struck Beni and Butembo. Health teams learned that posters in French were no use: people asked for messages in Nande and in their own kind of Swahili.", "es": "El ébola golpeó Beni y Butembo. Los equipos de salud aprendieron que los carteles en francés no servían: la gente pedía mensajes en nande y en su propio suajili."}},
+    {"y": 2020, "t": {"en": "In Butembo people still speak Nande at home, in church and in the shops. Nyanga and Kumu, in the forests of Walikale, have far fewer speakers and Swahili all around.", "es": "En Butembo se sigue hablando nande en casa, en la iglesia y en las tiendas. El nyanga y el kumu, en las selvas de Walikale, tienen muchos menos hablantes y el suajili alrededor."}}
+   ]
+  },
+  {
+   "id": "cd-rutshuru",
+   "name": {"en": "Rutshuru, Masisi and Goma", "es": "Rutshuru, Masisi y Goma"},
+   "adm": ["COD:North Kivu@virunga"],
+   "home": "-500 kivu24 rwanda12 unknown*; 500 kivu46 rwanda28 unknown*; 1000 kivu54 rwanda40 unknown*; 1500 kivu54 rwanda*; 1800 kivu46 rwanda*; 1895 kivu45 rwanda*; 1930 kivu40 swahili2 rwanda*; 1960 kivu24 swahili8 rwanda*; 1990 kivu18 swahili22 rwanda*; 2020 kivu12 swahili38 french4 rwanda*",
+   "court": "-500 -; 1000 kivu rwanda; 1911 french; 2020 french",
+   "written": "-500 -; 1911 french; 1925 french swahili; 2020 french swahili",
+   "who": [
+    {"y": -500, "t": {"en": "Farmers who smelted iron were settling around these lakes and volcanoes, and Bantu languages came with them. Twa foragers knew the forests above.", "es": "Agricultores que fundían hierro se asentaban en torno a estos lagos y volcanes, y con ellos llegaron lenguas bantúes. Los twa conocían los bosques de arriba."}},
+    {"y": 1500, "t": {"en": "Hunde and Kinyarwanda met here. The people of Bwisha, around Rutshuru, spoke a form of Kinyarwanda long before there was any border.", "es": "Aquí se encontraban el hunde y el kiñaruanda. La gente de Bwisha, en torno a Rutshuru, hablaba una forma del kiñaruanda mucho antes de que hubiera frontera alguna."}},
+    {"y": 1895, "t": {"en": "King Rwabugiri of Rwanda died after thirty years of wars around Lake Kivu. How far and how firmly he ruled on this side is still argued over.", "es": "Murió el rey Rwabugiri de Ruanda, tras treinta años de guerras en torno al lago Kivu. Todavía se discute hasta dónde y con qué firmeza gobernó de este lado."}},
+    {"y": 1911, "t": {"en": "Belgium, Britain and Germany fixed their borders across the volcanoes. Speakers of Kinyarwanda found themselves in three different colonies.", "es": "Bélgica, Gran Bretaña y Alemania fijaron sus fronteras a través de los volcanes. Los hablantes de kiñaruanda quedaron en tres colonias distintas."}},
+    {"y": 1937, "t": {"en": "The Belgians began to move Rwandans to Masisi to farm: 85,000 by 1955, by their own count. Others came alone, or fled here in 1959. Kinyarwanda became the main language of hills once Hunde.", "es": "Los belgas empezaron a trasladar a ruandeses a Masisi para cultivar: 85 000 hasta 1955, según su propia cuenta. Otros llegaron solos, o huyendo en 1959. El kiñaruanda pasó a ser la lengua principal de unas colinas antes hunde."}},
+    {"y": 1981, "t": {"en": "A law took Congolese nationality from many speakers of Kinyarwanda. Who belongs to this land has been one of the questions behind the wars since 1993.", "es": "Una ley quitó la nacionalidad congoleña a muchos hablantes de kiñaruanda. Quién pertenece a esta tierra ha sido una de las preguntas detrás de las guerras desde 1993."}},
+    {"y": 1994, "t": {"en": "After the genocide of the Tutsi in Rwanda up to 800,000 people, mostly Hutu, many of the killers among them, crossed into Goma within days. Cholera and dysentery killed almost 50,000.", "es": "Tras el genocidio de los tutsis en Ruanda, hasta 800 000 personas, casi todas hutus y entre ellas muchos de los asesinos, entraron en Goma en pocos días. El cólera y la disentería mataron a casi 50 000."}},
+    {"y": 2020, "t": {"en": "Goma has grown from a small port to well over a million people, many of them fled from the hills. The city's language is Swahili; Kinyarwanda, Hunde and Nande are heard too.", "es": "Goma pasó de ser un pequeño puerto a tener mucho más de un millón de habitantes, muchos huidos de las colinas. La ciudad habla suajili; también se oyen el kiñaruanda, el hunde y el nande."}},
+    {"y": 2025, "t": {"en": "M23 rebels took Goma; the UN counted 2,900 dead. UN experts say Rwanda commands them; Rwanda denies it. They say they defend the Tutsi. Congo speaks of an aggression by Rwanda.", "es": "Los rebeldes del M23 tomaron Goma; la ONU contó 2900 muertos. Según expertos de la ONU los manda Ruanda, que lo niega. Ellos dicen defender a los tutsis. El Congo habla de una agresión de Ruanda."}}
+   ]
+  },
+  {
+   "id": "cd-south-kivu",
+   "name": {"en": "The Shi kingdoms and the Lega forest", "es": "Los reinos shi y la selva lega"},
+   "adm": ["COD:South Kivu"],
+   "home": "-500 kivu30 unknown*; 1 kivu60 unknown*; 500 kivu84 unknown*; 1000 kivu96 unknown*; 1500 kivu*; 1850 kivu97 rwanda*; 1910 kivu97 rwanda*; 1930 kivu95 rwanda3 swahili*; 1960 kivu86 rwanda4 swahili*; 2020 kivu55 rwanda3 french4 swahili*",
+   "court": "-500 -; 1000 kivu; 1900 french kivu; 1912 french; 2020 french",
+   "written": "-500 -; 1900 french; 1920 french swahili kivu; 1960 french swahili; 2020 french swahili",
+   "who": [
+    {"y": -500, "t": {"en": "Fine grooved pots, called Urewe, and iron furnaces were appearing around the lakes. Their makers probably spoke the parent of Shi, Nande, Kinyarwanda and their sisters.", "es": "En torno a los lagos aparecían hornos de hierro y finas vasijas acanaladas, llamadas urewe. Quienes las hacían probablemente hablaban la madre del shi, el nande, el kiñaruanda y sus hermanas."}},
+    {"y": 1500, "t": {"en": "Lega men and women climbed the grades of bwami by learning. Each small figure of ivory or wood stood for a proverb, and there were hundreds of them to know.", "es": "Los hombres y mujeres lega subían los grados del bwami a fuerza de aprender. Cada figurilla de marfil o madera representaba un proverbio, y había que saber cientos."}},
+    {"y": 1700, "t": {"en": "The Shi had kings, the bami, who opened the sowing season every year. Kabare and Ngweshe were the strongest, and their royal houses are still there.", "es": "Los shi tenían reyes, los bami, que abrían cada año la época de siembra. Kabare y Ngweshe eran los más fuertes, y sus casas reales todavía existen."}},
+    {"y": 1850, "t": {"en": "Herders from Rwanda had settled with their cattle on the heights of Mulenge. How early is still disputed. Their descendants, the Banyamulenge, speak a form of Kinyarwanda.", "es": "Pastores de Ruanda se habían instalado con su ganado en las alturas de Mulenge. Todavía se discute desde cuándo. Sus descendientes, los banyamulenge, hablan una forma del kiñaruanda."}},
+    {"y": 1910, "t": {"en": "The White Fathers began to write Shi for prayers and school. In the offices, mines and plantations around Bukavu the Belgians used Swahili.", "es": "Los Padres Blancos empezaron a escribir el shi para los rezos y la escuela. En las oficinas, minas y plantaciones en torno a Bukavu los belgas usaban el suajili."}},
+    {"y": 1965, "t": {"en": "Che Guevara spent seven months with rebels in the hills above Lake Tanganyika. He took lessons in Swahili, and his code name was Tatu, \"three\".", "es": "El Che Guevara pasó siete meses con los rebeldes en las colinas del lago Tanganica. Tomó clases de suajili, y su nombre en clave era Tatu, \"tres\"."}},
+    {"y": 1996, "t": {"en": "Rwanda's army and Congolese rebels broke up the camps of Hutu refugees and went on to topple Mobutu. A UN report of 2010 says they killed tens of thousands of refugees. Rwanda rejects it.", "es": "El ejército de Ruanda y rebeldes congoleños deshicieron los campamentos de refugiados hutus y siguieron hasta derrocar a Mobutu. Un informe de la ONU de 2010 dice que mataron a decenas de miles de refugiados. Ruanda lo rechaza."}},
+    {"y": 2018, "t": {"en": "Denis Mukwege, a doctor in Bukavu, won the Nobel Peace Prize. His hospital has cared for tens of thousands of women raped in the wars that began in 1996.", "es": "Denis Mukwege, médico en Bukavu, ganó el Nobel de la Paz. Su hospital ha atendido a decenas de miles de mujeres violadas en las guerras que empezaron en 1996."}},
+    {"y": 2020, "t": {"en": "Bukavu, where a study once counted over 40 languages, raises its children in Swahili. Outside it, Shi, Lega, Bembe and Fuliiru are still what most families speak.", "es": "Bukavu, donde un estudio contó más de 40 lenguas, cría a sus niños en suajili. Fuera de ella, el shi, el lega, el bembe y el fuliiru siguen siendo lo que habla la mayoría de las familias."}}
+   ]
+  },
+  {
+   "id": "cd-maniema",
+   "name": {"en": "Maniema", "es": "Maniema"},
+   "adm": ["COD:Maniema"],
+   "home": "-500 kivu12 mongo8 unknown*; 500 kivu45 mongo20 luba5 unknown*; 1000 kivu58 mongo26 luba7 unknown*; 1500 kivu64 mongo28 luba*; 1860 kivu64 mongo28 luba*; 1893 kivu52 mongo25 luba6 swahili*; 1930 kivu46 mongo22 luba5 swahili*; 1960 kivu38 mongo18 luba4 swahili*; 2020 kivu21 mongo11 luba2 french2 swahili*",
+   "court": "-500 -; 1000 kivu mongo; 1865 swahili arabic; 1893 french; 2020 french",
+   "written": "-500 -; 1865 swahili arabic; 1893 french swahili; 2020 french swahili",
+   "who": [
+    {"y": -500, "t": {"en": "Forest and savanna meet here, and so would their languages: Lega and Zimba from the east, Kusu from the west, Hemba and Bangubangu from the south.", "es": "Aquí se juntan la selva y la sabana, y se juntarían también sus lenguas: el lega y el zimba del este, el kusu del oeste, el hemba y el bangubangu del sur."}},
+    {"y": 1865, "t": {"en": "Traders from Zanzibar settled at Nyangwe and then Kasongo. They wrote Swahili in Arabic letters, planted rice, and took thousands of people as slaves.", "es": "Comerciantes de Zanzíbar se instalaron en Nyangwe y luego en Kasongo. Escribían suajili con letras árabes, sembraban arroz y esclavizaron a miles de personas."}},
+    {"y": 1871, "t": {"en": "David Livingstone saw gunmen fire on the market crowd at Nyangwe. Hundreds were shot or drowned, most of them women. His report helped to close Zanzibar's slave market.", "es": "David Livingstone vio a hombres armados disparar contra la gente del mercado de Nyangwe. Cientos murieron a tiros o ahogados, casi todas mujeres. Su relato ayudó a cerrar el mercado de esclavos de Zanzíbar."}},
+    {"y": 1880, "t": {"en": "The traders' followers called themselves waungwana, free-born people. From that word comes Kingwana, an old name for the Swahili of the Congo.", "es": "Los seguidores de los comerciantes se llamaban a sí mismos waungwana, gente nacida libre. De esa palabra viene kingwana, un viejo nombre del suajili del Congo."}},
+    {"y": 1893, "t": {"en": "Leopold's army took Nyangwe and Kasongo. Tippu Tip, back in Zanzibar, told his life in Swahili: one of the first autobiographies in the language.", "es": "El ejército de Leopoldo tomó Nyangwe y Kasongo. Tippu Tip, de vuelta en Zanzíbar, contó su vida en suajili: una de las primeras autobiografías en esa lengua."}},
+    {"y": 1911, "t": {"en": "Trains from the south now met the river boats at Kindu, and the town drew people from everywhere. Stokers, clerks and market women all used Swahili.", "es": "Los trenes del sur se encontraban ya con los barcos del río en Kindu, y la ciudad atrajo a gente de todas partes. Fogoneros, empleados y vendedoras usaban todos el suajili."}},
+    {"y": 1998, "t": {"en": "A second war brought in the armies of seven countries. The aid group IRC put the dead of 1998 to 2007 at 5.4 million, most from disease and hunger. Other researchers put them far lower.", "es": "Una segunda guerra trajo a los ejércitos de siete países. La organización IRC calculó 5,4 millones de muertos entre 1998 y 2007, la mayoría por enfermedad y hambre. Otros investigadores dan cifras mucho menores."}},
+    {"y": 2020, "t": {"en": "Swahili is the first language of most people in the old land of the caravans. Many villages have let their own tongue go; Lega and Kusu are the strongest that remain.", "es": "El suajili es la primera lengua de la mayoría en la antigua tierra de las caravanas. Muchas aldeas han dejado su lengua propia; el lega y el kusu son las que mejor resisten."}}
+   ]
+  },
+  {
+   "id": "cd-tanganyika",
+   "name": {"en": "The west shore of Lake Tanganyika", "es": "La orilla oeste del lago Tanganica"},
+   "adm": ["COD:Tanganyika"],
+   "home": "-500 luba6 bemba4 unknown*; 500 luba32 bemba18 kivu12 unknown*; 1000 luba48 bemba25 kivu15 unknown*; 1500 luba57 bemba26 kivu*; 1845 luba58 bemba26 kivu*; 1890 luba55 bemba25 swahili5 kivu*; 1930 luba52 bemba22 swahili14 kivu*; 1960 luba45 bemba17 swahili28 kivu*; 2020 luba32 bemba9 kivu5 french2 swahili*",
+   "court": "-500 -; 1000 luba; 1500 luba bemba; 1885 french swahili; 1908 french; 2020 french",
+   "written": "-500 -; 1885 french swahili; 2020 french swahili",
+   "who": [
+    {"y": -500, "t": {"en": "Fishers and foragers lived along the lake. Bantu-speaking farmers reached this shore in the centuries that followed, some from the northern lakes, others from the west.", "es": "Junto al lago vivían pescadores, cazadores y recolectores. En los siglos siguientes llegaron a esta orilla agricultores de habla bantú, unos desde los lagos del norte, otros desde el oeste."}},
+    {"y": 1600, "t": {"en": "Hemba families carved their founders standing calm, hands on the belly. Each figure had a name, and the names told a village its history back to the first settler.", "es": "Las familias hemba tallaban a sus fundadores de pie, serenos, con las manos en el vientre. Cada figura tenía nombre, y los nombres contaban a la aldea su historia hasta el primer poblador."}},
+    {"y": 1845, "t": {"en": "Canoes from Ujiji brought Swahili-speaking traders. They wanted ivory, then people, and whole districts of the Tabwa and the Holoholo were emptied.", "es": "Las canoas de Ujiji trajeron comerciantes de habla suajili. Querían marfil, después gente, y comarcas enteras de los tabwa y los holoholo quedaron vacías."}},
+    {"y": 1885, "t": {"en": "The White Fathers took over the fort of Mpala and gathered freed slaves around it, with a captain of their own, Léopold Joubert. Their schools taught in Swahili.", "es": "Los Padres Blancos se hicieron cargo del fuerte de Mpala y reunieron allí a esclavos liberados, con su propio capitán, Léopold Joubert. Sus escuelas enseñaban en suajili."}},
+    {"y": 1910, "t": {"en": "Stefano Kaoze, a Tabwa seminarian, published an essay on how his people think, one of the first texts printed by a Congolese. In 1917 he became the first priest of the Belgian Congo.", "es": "Stefano Kaoze, seminarista tabwa, publicó un ensayo sobre cómo piensa su pueblo, uno de los primeros textos impresos de un congoleño. En 1917 fue el primer sacerdote del Congo Belga."}},
+    {"y": 1915, "t": {"en": "The British hauled two gunboats overland to the lake and beat the German ships. The harbour of that war grew into Albertville, now Kalemie.", "es": "Los británicos llevaron por tierra dos lanchas cañoneras hasta el lago y vencieron a los barcos alemanes. El puerto de aquella guerra creció y fue Albertville, hoy Kalemie."}},
+    {"y": 2016, "t": {"en": "Twa and Luba neighbours fought over land and old humiliations, and hundreds died. The two peoples have long spoken the same language.", "es": "Vecinos twa y luba pelearon por la tierra y por viejas humillaciones, y murieron cientos. Los dos pueblos hablan desde hace mucho la misma lengua."}},
+    {"y": 2020, "t": {"en": "Swahili rules in Kalemie, Moba and Kongolo. Luba, Hemba and Tabwa are kept in the villages, more by the old than by the young.", "es": "El suajili manda en Kalemie, Moba y Kongolo. El luba, el hemba y el tabwa se conservan en las aldeas, más entre los viejos que entre los jóvenes."}}
+   ]
+  },
+  {
+   "id": "cd-luba",
+   "name": {"en": "The Luba and Songye kingdoms", "es": "Los reinos luba y songye"},
+   "adm": ["COD:Haut-Lomami", "COD:Lomami"],
+   "home": "-500 luba6 unknown*; 500 luba30 unknown*; 900 luba84 unknown*; 1400 luba*; 1870 luba*; 1900 luba97 chokwe*; 1930 luba95 chokwe2 swahili*; 1960 luba88 chokwe2 swahili*; 2020 luba77 chokwe2 swahili17 lingala2 french*",
+   "court": "-500 -; 900 luba; 1892 french luba; 1910 french; 2020 french",
+   "written": "-500 -; 1892 french; 1915 french luba; 1950 french luba swahili; 2020 french luba swahili",
+   "who": [
+    {"y": -500, "t": {"en": "Fishers and foragers knew the lakes and marshes of the Upemba. The first farmers with iron came about the 6th century AD, most likely with a Bantu language.", "es": "Pescadores, cazadores y recolectores conocían los lagos y pantanos del Upemba. Los primeros agricultores con hierro llegaron hacia el siglo VI d. C., muy probablemente con una lengua bantú."}},
+    {"y": 800, "t": {"en": "By Lake Kisale people were buried with fine pots and jewels of iron and copper. The same customs run on into Luba times, so these were probably early Luba speakers.", "es": "Junto al lago Kisale se enterraba a la gente con finas vasijas y joyas de hierro y cobre. Las mismas costumbres siguen hasta tiempos luba, así que probablemente ya hablaban un luba antiguo."}},
+    {"y": 1600, "t": {"en": "By tradition the hunter-prince Kalala Ilunga overthrew the cruel Nkongolo and founded the Luba line. Chiefs far and wide wanted a Luba ancestor, or at least a Luba title.", "es": "Según la tradición, el príncipe cazador Kalala Ilunga derrocó al cruel Nkongolo y fundó el linaje luba. Jefes de lejos querían un antepasado luba, o al menos un título luba."}},
+    {"y": 1750, "t": {"en": "The \"men of memory\" read history with their fingertips from the lukasa, a board of beads and shells: each bead a king, a journey or a sacred place.", "es": "Los \"hombres de la memoria\" leían la historia con la yema de los dedos en el lukasa, una tabla con cuentas y conchas: cada cuenta, un rey, un viaje o un lugar sagrado."}},
+    {"y": 1875, "t": {"en": "Msiri's guns in the south and Swahili traders in the east broke the kingdom. Rival princes sold captives to both sides.", "es": "Las armas de Msiri en el sur y los comerciantes suajilis en el este rompieron el reino. Príncipes rivales vendían cautivos a unos y a otros."}},
+    {"y": 1936, "t": {"en": "The Belgians hanged the Songye chief Kamanda ya Kaumbu, Lumpungu II, at Kabinda for a murder. Many thought him innocent, and popular painters still tell his story.", "es": "Los belgas ahorcaron en Kabinda al jefe songye Kamanda ya Kaumbu, Lumpungu II, por un asesinato. Muchos lo creían inocente, y los pintores populares todavía cuentan su historia."}},
+    {"y": 1945, "t": {"en": "After years among Luba speakers at Kamina, the Flemish priest Placide Tempels wrote Bantu Philosophy. African thinkers have argued with him ever since.", "es": "Tras años entre hablantes de luba en Kamina, el sacerdote flamenco Placide Tempels escribió La filosofía bantú. Los pensadores africanos discuten con él desde entonces."}},
+    {"y": 2020, "t": {"en": "Kiluba and Songye are strong in the villages. Tshiluba reaches in from the west and Swahili from the south, along the railway through Kamina.", "es": "El kiluba y el songye tienen fuerza en las aldeas. El tshiluba entra por el oeste y el suajili por el sur, a lo largo del ferrocarril de Kamina."}}
+   ]
+  },
+  {
+   "id": "cd-lunda",
+   "name": {"en": "The Lunda heartland", "es": "El corazón de los lunda"},
+   "adm": ["COD:Lualaba@lunda-west"],
+   "home": "-500 chokwe4 unknown*; 500 chokwe50 unknown*; 1000 chokwe85 luba4 unknown*; 1500 chokwe96 luba*; 1890 chokwe96 luba*; 1930 chokwe95 luba3 swahili*; 1960 chokwe90 luba3 swahili*; 2020 chokwe72 luba3 french3 swahili*",
+   "court": "-500 -; 1000 chokwe; 1903 french chokwe; 1920 french; 2020 french",
+   "written": "-500 -; 1903 french; 1925 french chokwe; 1960 french swahili; 2020 french swahili",
+   "who": [
+    {"y": -500, "t": {"en": "Small bands of foragers used these wooded plains. The languages they spoke are lost; the farmers who came later brought the forebear of Lunda and Chokwe.", "es": "Pequeños grupos de cazadores y recolectores usaban estas llanuras arboladas. Sus lenguas se perdieron; los agricultores que llegaron después trajeron la antepasada del lunda y el chokwe."}},
+    {"y": 1600, "t": {"en": "Queen Ruwej gave her royal bracelet to a stranger, the hunter Chibinda Ilunga, a Luba prince. So the story goes, and that her angry brothers left to found kingdoms in the west.", "es": "La reina Ruwej dio su brazalete real a un extranjero, el cazador Chibinda Ilunga, príncipe luba. Así lo cuentan, y que sus hermanos, furiosos, se fueron a fundar reinos en el oeste."}},
+    {"y": 1750, "t": {"en": "The mwant yav ruled from the Kwango to the Luapula with a trick of kinship: every new lord became the father, son or brother that his title had always been.", "es": "El mwant yav mandaba del Kwango al Luapula con un truco de parentesco: cada nuevo señor pasaba a ser el padre, el hijo o el hermano que su título había sido siempre."}},
+    {"y": 1887, "t": {"en": "The Portuguese officer Henrique de Carvalho reached Musumba, the capital. He wrote down the court's traditions and made a grammar of Lunda.", "es": "El oficial portugués Henrique de Carvalho llegó a Musumba, la capital. Anotó las tradiciones de la corte y compuso una gramática del lunda."}},
+    {"y": 1890, "t": {"en": "Chokwe hunters, rich from ivory and armed with guns, had overrun Musumba and held it for ten years. The Lunda princes Mushid and Kawel drove them back, only to meet the Belgians.", "es": "Cazadores chokwe, ricos por el marfil y bien armados, habían tomado Musumba y la tuvieron diez años. Los príncipes lunda Mushid y Kawel los echaron, para toparse con los belgas."}},
+    {"y": 1960, "t": {"en": "Moïse Tshombe, a Lunda of Musumba married to the king's daughter, declared Katanga independent. The secession lasted until 1963 and cost thousands of lives.", "es": "Moïse Tshombe, un lunda de Musumba casado con la hija del rey, declaró independiente Katanga. La secesión duró hasta 1963 y costó miles de vidas."}},
+    {"y": 2020, "t": {"en": "The mwant yav still reigns at Musumba, where people speak Ruund, the old Lunda. Chokwe and Luvale are spoken to the south, and Swahili in the railway towns.", "es": "El mwant yav todavía reina en Musumba, donde se habla ruund, el viejo lunda. Al sur se habla chokwe y luvale, y suajili en las ciudades del tren."}}
+   ]
+  },
+  {
+   "id": "cd-copperbelt",
+   "name": {"en": "The Copperbelt and the Luapula", "es": "El cinturón del cobre y el Luapula"},
+   "adm": ["COD:Haut-Katanga", "COD:Lualaba"],
+   "home": "-500 luba3 bemba3 unknown*; 500 luba25 bemba35 unknown*; 1000 luba40 bemba48 unknown*; 1500 luba45 bemba*; 1855 luba45 bemba*; 1885 luba43 bemba47 swahili2 sukuma*; 1910 luba42 bemba47 swahili5 sukuma*; 1930 luba37 bemba38 french1 swahili*; 1960 luba26 bemba22 french2 swahili*; 2020 luba12 bemba11 french5 swahili*",
+   "court": "-500 -; 900 luba bemba; 1750 chokwe bemba; 1860 sukuma swahili; 1892 french; 2020 french",
+   "written": "-500 -; 1870 swahili arabic; 1892 french english; 1915 french swahili; 2020 french swahili",
+   "who": [
+    {"y": -500, "t": {"en": "Foragers hunted in these woods, with green copper stone lying at their feet. Smelting came with farmers in the first centuries AD, probably speakers of Bantu languages.", "es": "En estos bosques vivían cazadores y recolectores, con la piedra verde del cobre a sus pies. La fundición llegó con agricultores en los primeros siglos d. C., probablemente hablantes de lenguas bantúes."}},
+    {"y": 1000, "t": {"en": "Smiths of these hills cast copper into small crosses. They served as money and went into graves, and some were traded as far as Zimbabwe.", "es": "Los herreros de estas colinas fundían el cobre en pequeñas cruces. Servían de moneda y acompañaban a los muertos, y algunas llegaron por el comercio hasta Zimbabue."}},
+    {"y": 1750, "t": {"en": "A Lunda general, the Kazembe, had set up his court on the Luapula. His people took up the Bemba speech of the river, but kept Lunda for titles and praise songs.", "es": "Un general lunda, el kazembe, había puesto su corte en el Luapula. Su gente adoptó el habla bemba del río, pero guardó el lunda para los títulos y los cantos de alabanza."}},
+    {"y": 1860, "t": {"en": "Msiri, a trader's son from Nyamwezi country in Tanzania, made himself king at Bunkeya. In 1891 an officer in Leopold's service shot him for refusing the king's flag.", "es": "Msiri, hijo de un comerciante nyamwezi de Tanzania, se hizo rey en Bunkeya. En 1891 un oficial al servicio de Leopoldo lo mató de un tiro por rechazar la bandera del rey."}},
+    {"y": 1910, "t": {"en": "Elisabethville was built beside the mines. Workers came from Zambia, Rwanda and the Kasai, and the company settled on Swahili to talk to all of them.", "es": "Junto a las minas se construyó Elisabethville. Los obreros venían de Zambia, Ruanda y el Kasai, y la compañía eligió el suajili para hablar con todos."}},
+    {"y": 1965, "t": {"en": "André Yav wrote a history of Elisabethville for an association of former house servants. It is in the town's own Swahili, and shows the masters as seen from the kitchen.", "es": "André Yav escribió una historia de Elisabethville para una asociación de antiguos sirvientes. Está en el suajili de la ciudad, y muestra a los patrones vistos desde la cocina."}},
+    {"y": 1992, "t": {"en": "Politicians and mobs drove out hundreds of thousands of people of Kasai origin, many of them born here. Tshiluba, long heard in the workers' quarters, fell quiet.", "es": "Políticos y turbas expulsaron a cientos de miles de personas de origen kasaiano, muchas nacidas aquí. El tshiluba, tan oído en los barrios obreros, enmudeció."}},
+    {"y": 2020, "t": {"en": "Swahili, with its own turns and plenty of French, is the mother tongue of Lubumbashi, Likasi and Kolwezi. Bemba, Lamba, Sanga and Kaonde are spoken in the country around.", "es": "El suajili, con giros propios y mucho francés, es la lengua materna de Lubumbashi, Likasi y Kolwezi. En el campo de alrededor se habla bemba, lamba, sanga y kaonde."}}
+   ]
+  },
+  {
+   "id": "cd-kasai",
+   "name": {"en": "The Kasai: Luba and Lulua", "es": "El Kasai: luba y lulua"},
+   "adm": ["COD:Kasaï-Oriental", "COD:Kasaï-Central", "COD:Kasaï"],
+   "home": "-500 luba5 kuba6 unknown*; 500 luba45 kuba22 chokwe5 unknown*; 1000 luba66 kuba22 chokwe6 unknown*; 1500 luba74 kuba19 chokwe*; 1850 luba75 kuba15 chokwe*; 1930 luba80 kuba10 chokwe*; 1960 luba84 kuba7 chokwe*; 2020 luba86 kuba4 chokwe4 lingala3 french*",
+   "court": "-500 -; 1000 luba; 1884 luba french; 1895 french; 2020 french",
+   "written": "-500 -; 1884 french; 1891 english luba french; 1908 french luba; 2020 french luba",
+   "who": [
+    {"y": -500, "t": {"en": "Rivers flow side by side to the north here, with strips of forest between grasslands. Foragers lived along them; farmers speaking Bantu languages followed over the next centuries.", "es": "Aquí los ríos corren paralelos hacia el norte, con franjas de selva entre pastizales. En ellas vivían cazadores y recolectores; en los siglos siguientes llegaron agricultores de habla bantú."}},
+    {"y": 1600, "t": {"en": "Luba-speaking families moved west in small groups, among Kete and other older villages. No king ruled them all, and each group had its own chief.", "es": "Familias de habla luba avanzaron hacia el oeste en pequeños grupos, entre aldeas kete y otras más antiguas. Ningún rey los gobernaba a todos, y cada grupo tenía su jefe."}},
+    {"y": 1875, "t": {"en": "The Lulua chief Kalamba Mukenge had war charms burned and hemp smoked in company as a sign of peace. His followers were the Bena Diamba, \"people of hemp\".", "es": "El jefe lulua Kalamba Mukenge mandó quemar los amuletos de guerra y fumar cáñamo en común en señal de paz. Sus seguidores eran los Bena Diamba, \"la gente del cáñamo\"."}},
+    {"y": 1895, "t": {"en": "Slave raids drove tens of thousands of Luba west to the new stations of Luluabourg and Luebo. Presbyterians from the United States and Belgian priests wrote down the Tshiluba they shared.", "es": "Las cacerías de esclavos empujaron a miles de luba al oeste, a los nuevos puestos de Luluabourg y Luebo. Presbiterianos de Estados Unidos y curas belgas escribieron el tshiluba que compartían."}},
+    {"y": 1959, "t": {"en": "Luba and Lulua, two peoples with one language, fought over land and votes. Luba families fled east, and Mbuji-Mayi, a diamond camp, became a city of refugees.", "es": "Los luba y los lulua, dos pueblos con una misma lengua, pelearon por tierras y votos. Las familias luba huyeron al este, y Mbuji-Mayi, un campamento de diamantes, fue ciudad de refugiados."}},
+    {"y": 2004, "t": {"en": "A survey of translators named the Tshiluba word ilunga the hardest in the world: one who forgives once, bears it twice, never a third time. Many speakers know it mainly as a name.", "es": "Una encuesta de traductores eligió la palabra tshiluba ilunga como la más difícil del mundo: quien perdona una vez, aguanta dos y nunca una tercera. Muchos hablantes la conocen más como nombre."}},
+    {"y": 2016, "t": {"en": "The army killed a chief, the Kamuina Nsapu, and a war followed that took thousands of lives and drove over a million people from home.", "es": "El ejército mató a un jefe, el Kamuina Nsapu, y siguió una guerra que costó miles de vidas y expulsó de sus hogares a más de un millón de personas."}},
+    {"y": 2020, "t": {"en": "Of the Congo's four national languages Tshiluba is the one learned mostly from one's mother, not in the street. Kananga and Mbuji-Mayi speak it all day long.", "es": "De las cuatro lenguas nacionales del Congo, el tshiluba es la que más se aprende de la madre y no en la calle. Kananga y Mbuji-Mayi la hablan todo el día."}}
+   ]
+  },
+  {
+   "id": "cd-tetela",
+   "name": {"en": "Tetela country", "es": "El país tetela"},
+   "adm": ["COD:Sankuru"],
+   "home": "-500 mongo8 unknown*; 500 mongo55 unknown*; 1000 mongo86 luba4 unknown*; 1500 mongo93 luba*; 1890 mongo93 luba*; 1930 mongo92 luba7 lingala*; 1960 mongo89 luba7 lingala*; 2020 mongo78 luba9 lingala8 swahili3 french*",
+   "court": "-500 -; 1000 mongo; 1887 swahili mongo; 1893 french; 2020 french",
+   "written": "-500 -; 1893 french; 1914 french english mongo; 1960 french mongo; 2020 french mongo",
+   "who": [
+    {"y": -500, "t": {"en": "The great forest thins out here into savanna. Foragers lived in both; which languages they had, nobody can say.", "es": "Aquí la gran selva se aclara y se vuelve sabana. En las dos vivían cazadores y recolectores; qué lenguas tenían, nadie puede decirlo."}},
+    {"y": 1400, "t": {"en": "The Tetela and the Kusu tell that they descend from one man, Ankutshu Membele. Their languages are kin to Mongo, spoken in the forest they left behind.", "es": "Los tetela y los kusu cuentan que descienden de un mismo hombre, Ankutshu Membele. Sus lenguas son parientes del mongo, que se habla en la selva que dejaron atrás."}},
+    {"y": 1893, "t": {"en": "Ngongo Lutete, once a slave himself, had ruled the Lomami for the Swahili traders and then for Leopold. A Belgian officer had him shot on false charges.", "es": "Ngongo Lutete, que había sido esclavo, dominó el Lomami para los comerciantes suajilis y luego para Leopoldo. Un oficial belga lo hizo fusilar con acusaciones falsas."}},
+    {"y": 1895, "t": {"en": "His soldiers rose at Luluabourg and fought on for years. The Belgians called every rebel a \"Batetela\", whatever language he spoke.", "es": "Sus soldados se sublevaron en Luluabourg y pelearon durante años. Los belgas llamaban \"batetela\" a todo rebelde, hablara la lengua que hablara."}},
+    {"y": 1914, "t": {"en": "American Methodists opened a mission at Wembo Nyama. Hymns, school readers and in time a Bible gave Tetela a written form.", "es": "Metodistas estadounidenses abrieron una misión en Wembo Nyama. Himnos, libros de lectura y con el tiempo una Biblia dieron al tetela una forma escrita."}},
+    {"y": 1925, "t": {"en": "Patrice Lumumba was born at Onalua and grew up in Tetela. On 30 June 1960, as prime minister, he told the king of Belgium in French what the colony had been.", "es": "En Onalua nació Patrice Lumumba, que creció en tetela. El 30 de junio de 1960, como primer ministro, le dijo en francés al rey de Bélgica lo que había sido la colonia."}},
+    {"y": 1961, "t": {"en": "Lumumba was handed to his enemies in Katanga and shot, with Belgian officers present. All that came home was a tooth kept by a Belgian policeman: it was brought to Onalua in 2022.", "es": "Lumumba fue entregado a sus enemigos en Katanga y fusilado en presencia de oficiales belgas. Lo único que volvió de él fue un diente que guardaba un policía belga: llegó a Onalua en 2022."}},
+    {"y": 2020, "t": {"en": "Tetela is the daily language of Sankuru, at home and in the markets of Lodja. Those who leave pick up Lingala, Swahili or Tshiluba, depending on the road they take.", "es": "El tetela es la lengua diaria del Sankuru, en casa y en los mercados de Lodja. Quienes se van aprenden lingala, suajili o tshiluba, según el camino que tomen."}}
+   ]
+  },
+  {
+   "id": "cd-kuba",
+   "name": {"en": "The Kuba kingdom", "es": "El reino kuba"},
+   "adm": ["COD:Kasaï@kuba"],
+   "home": "-500 kuba8 mongo4 unknown*; 500 kuba48 mongo18 unknown*; 1000 kuba64 mongo24 unknown*; 1500 kuba70 mongo25 luba*; 1900 kuba66 mongo21 luba*; 1930 kuba61 mongo19 luba19 lingala*; 1960 kuba55 mongo17 luba25 lingala*; 2020 kuba43 mongo12 luba33 lingala9 french*",
+   "court": "-500 -; 1000 kuba; 1904 french kuba; 2020 french kuba",
+   "written": "-500 -; 1892 english; 1904 french luba; 2020 french luba",
+   "who": [
+    {"y": -500, "t": {"en": "Between the Kasai and the Sankuru foragers hunted at the forest's edge. The Cwa, who may descend from them, now speak Kuba languages.", "es": "Entre el Kasai y el Sankuru cazaban y recolectaban pueblos del borde de la selva. Los cwa, que quizá descienden de ellos, hablan hoy lenguas kuba."}},
+    {"y": 1625, "t": {"en": "Shyaam aMbul aNgoong, a traveller from the west, became king. Tradition credits him with maize, tobacco, velvety raffia cloth and the statues of the kings.", "es": "Shyaam aMbul aNgoong, un viajero llegado del oeste, se hizo rey. La tradición le atribuye el maíz, el tabaco, la tela de rafia aterciopelada y las estatuas de los reyes."}},
+    {"y": 1680, "t": {"en": "The court's memory keeps a day when the sun went dark. Historians matched it with the eclipse of 1680, and so could put dates to the Kuba kings.", "es": "La memoria de la corte guarda un día en que el sol se oscureció. Los historiadores lo emparejaron con el eclipse de 1680, y así pudieron poner fechas a los reyes kuba."}},
+    {"y": 1892, "t": {"en": "William Sheppard, a Black Presbyterian from Virginia, reached the hidden capital. He had learned the language on the way, and the king took him for an ancestor come back.", "es": "William Sheppard, un presbiteriano negro de Virginia, llegó a la capital oculta. Había aprendido la lengua por el camino, y el rey lo tomó por un antepasado que volvía."}},
+    {"y": 1899, "t": {"en": "Sheppard counted 81 severed right hands smoking over a fire, cut off by raiders in the state's pay. He told the world; a rubber company took him to court and lost.", "es": "Sheppard contó 81 manos derechas ahumándose sobre un fuego, cortadas por saqueadores al servicio del Estado. Lo contó al mundo; una compañía de caucho lo llevó a juicio y perdió."}},
+    {"y": 1953, "t": {"en": "Learning Bushong at the court, Jan Vansina saw that songs and tales worked like archives. His books on oral tradition changed how Africa's past is written.", "es": "Al aprender bushong en la corte, Jan Vansina vio que cantos y relatos funcionaban como archivos. Sus libros sobre la tradición oral cambiaron la forma de escribir el pasado de África."}},
+    {"y": 2020, "t": {"en": "The king still holds court at Mushenge, and Bushong is spoken all around. Tshiluba gains in the markets to the south, Lingala at the river port of Ilebo.", "es": "El rey sigue teniendo su corte en Mushenge, y alrededor se habla bushong. El tshiluba gana en los mercados del sur, y el lingala en el puerto fluvial de Ilebo."}}
+   ]
+  },
+  {
+   "id": "ao-cabinda",
+   "name": {"en": "Cabinda: Ngoyo and Kakongo", "es": "Cabinda: Ngoyo y Kakongo"},
+   "adm": ["AGO:Cabinda"],
+   "home": "-500 kikongo16 unknown*; 1 kikongo30 unknown*; 500 kikongo60 unknown*; 1000 kikongo88 unknown*; 1850 kikongo*; 1885 kikongo98 portuguese*; 1940 kikongo93 portuguese*; 1975 kikongo80 portuguese*; 2000 kikongo58 portuguese*; 2020 kikongo42 kimbundu2 portuguese*",
+   "court": "-500 -; 1400 kikongo; 1885 portuguese kikongo; 1910 portuguese; 2020 portuguese",
+   "written": "-500 -; 1650 portuguese; 1873 portuguese french kikongo; 1921 portuguese; 2020 portuguese",
+   "who": [
+    {"y": -500, "t": {"en": "Bantu-speaking farmers were coming down the coast from Gabon. The people who lived here before them left shells and stone tools, but no trace of their speech.", "es": "Agricultores de habla bantú bajaban por la costa desde Gabón. La gente que vivía aquí antes dejó conchas y herramientas de piedra, pero ninguna huella de su habla."}},
+    {"y": 1600, "t": {"en": "Two small kingdoms, Kakongo and Ngoyo, ruled this shore. By tradition their royal families were kin to those of Loango and Kongo, and so was their language.", "es": "Dos pequeños reinos, Kakongo y Ngoyo, dominaban esta costa. Según la tradición, sus familias reales eran parientes de las de Loango y el Kongo, y también lo era su lengua."}},
+    {"y": 1783, "t": {"en": "Portugal began a fort at Cabinda to shut others out of the slave trade. A French squadron tore it down the next year, and ships of all flags went on buying people here.", "es": "Portugal empezó un fuerte en Cabinda para dejar fuera de la trata a los demás. Una escuadra francesa lo derribó al año siguiente, y barcos de todas las banderas siguieron comprando gente."}},
+    {"y": 1850, "t": {"en": "Woyo women sent messages on wooden pot lids, whose carved figures stood for proverbs. A wife could serve her husband's dinner under the one that spoke her mind.", "es": "Las mujeres woyo mandaban mensajes en tapas de olla de madera, con figuras que representaban proverbios. Una esposa podía servir la cena bajo el que decía lo que pensaba."}},
+    {"y": 1873, "t": {"en": "French priests opened a mission at Landana. They wrote grammars, a dictionary and prayers in the local Kikongo, which they called Fiote.", "es": "Unos sacerdotes franceses abrieron una misión en Landana. Escribieron gramáticas, un diccionario y oraciones en el kikongo local, que llamaban fiote."}},
+    {"y": 1885, "t": {"en": "Chiefs signed the treaty of Simulambuco with Portugal. Leopold's Congo soon cut them off from Angola. Some Cabindans cite the treaty to ask for independence; others do not.", "es": "Los jefes firmaron con Portugal el tratado de Simulambuco. El Congo de Leopoldo los separó pronto de Angola. Unos cabindeños invocan el tratado para pedir la independencia; otros, no."}},
+    {"y": 1975, "t": {"en": "Oil had been flowing offshore since the 1960s. At Angola's independence rival armies fought for Cabinda, and an armed movement for a state of its own has never quite gone away.", "es": "Desde los años sesenta salía petróleo del mar. Con la independencia de Angola varios ejércitos pelearon por Cabinda, y nunca ha desaparecido del todo un movimiento armado que pide un Estado propio."}},
+    {"y": 2020, "t": {"en": "In the census of 2024 some 54% gave Portuguese as their mother tongue and 40% the local Kikongo, called Fiote or Ibinda.", "es": "En el censo de 2024 cerca del 54 % dio el portugués como lengua materna y el 40 % el kikongo local, llamado fiote o ibinda."}}
+   ]
+  },
+  {
+   "id": "ao-kongo",
+   "name": {"en": "The heart of the kingdom of Kongo", "es": "El corazón del reino del Kongo"},
+   "adm": ["AGO:Zaire", "AGO:Uíge"],
+   "home": "-500 kikongo5 unknown*; 1 kikongo25 unknown*; 500 kikongo55 unknown*; 1000 kikongo85 kimbundu3 unknown*; 1500 kikongo96 kimbundu*; 1900 kikongo95 kimbundu*; 1940 kikongo94 kimbundu5 portuguese*; 1960 kikongo89 kimbundu5 portuguese*; 1990 kikongo72 kimbundu5 lingala4 portuguese*; 2020 kikongo51 kimbundu4 portuguese*",
+   "court": "-500 -; 1300 kikongo; 1509 kikongo portuguese; 1914 portuguese; 2020 portuguese",
+   "written": "-500 -; 1491 portuguese latin; 1556 portuguese kikongo latin; 1800 portuguese; 1879 portuguese kikongo english; 1921 portuguese; 1975 portuguese kikongo; 2020 portuguese kikongo",
+   "who": [
+    {"y": -500, "t": {"en": "Foragers lived on these plateaux. Farmers with pottery were only a few days' walk to the north, and their Bantu language would grow into Kikongo here.", "es": "En estas mesetas vivían cazadores y recolectores. A pocos días de camino, al norte, había ya agricultores con cerámica, y su lengua bantú llegaría a ser aquí el kikongo."}},
+    {"y": 1390, "t": {"en": "About now, by tradition, Lukeni lua Nimi founded a kingdom at Mbanza Kongo. A century later it reached from the ocean to the Kwango, with governors, roads and shell money.", "es": "Más o menos entonces, según la tradición, Lukeni lua Nimi fundó un reino en Mbanza Kongo. Un siglo después iba del océano al Kwango, con gobernadores, caminos y moneda de conchas."}},
+    {"y": 1526, "t": {"en": "King Nzinga a Nkuwu had been baptised in 1491. His son Afonso, who wrote fluent Portuguese, now begged the king of Portugal to stop traders carrying off his people.", "es": "El rey Nzinga a Nkuwu se había bautizado en 1491. Su hijo Afonso, que escribía buen portugués, rogó entonces al rey de Portugal que frenara a los traficantes que se llevaban a su gente."}},
+    {"y": 1624, "t": {"en": "The Jesuit Mateus Cardoso and masters of the court published a catechism in Portuguese and Kikongo, line under line. No older book in a Bantu language survives.", "es": "El jesuita Mateus Cardoso y maestros de la corte publicaron un catecismo en portugués y kikongo, línea bajo línea. No se conserva un libro más antiguo en una lengua bantú."}},
+    {"y": 1665, "t": {"en": "At Mbwila the Portuguese of Luanda killed King António I. Forty years of civil war followed, and its prisoners filled the slave ships.", "es": "En Mbwila los portugueses de Luanda mataron al rey António I. Siguieron cuarenta años de guerra civil, y sus prisioneros llenaron los barcos de esclavos."}},
+    {"y": 1706, "t": {"en": "Kimpa Vita, a woman of about 22, preached that Jesus was born at Mbanza Kongo and that there were Black saints. She was burned as a heretic, but the kingdom was made whole again.", "es": "Kimpa Vita, una mujer de unos 22 años, predicaba que Jesús había nacido en Mbanza Kongo y que había santos negros. La quemaron por hereje, pero el reino volvió a unirse."}},
+    {"y": 1961, "t": {"en": "In a rising against forced labour UPA rebels killed hundreds of settlers and African workers. Army and settlers then killed perhaps 20,000; 400,000 fled to the Congo and learned Lingala.", "es": "En un alzamiento contra el trabajo forzado, rebeldes de la UPA mataron a cientos de colonos y trabajadores africanos. Luego el ejército y los colonos mataron quizá a 20 000; 400 000 huyeron al Congo y aprendieron lingala."}},
+    {"y": 2020, "t": {"en": "In the census of 2024 Kikongo was the mother tongue of 70% in Zaire province, the highest share of any African language in Angola. In Uíge Portuguese had just overtaken it.", "es": "En el censo de 2024 el kikongo era la lengua materna del 70 % en la provincia de Zaire, la mayor proporción de una lengua africana en Angola. En Uíge el portugués acababa de superarlo."}}
+   ]
+  },
+  {
+   "id": "ao-luanda",
+   "name": {"en": "Luanda", "es": "Luanda"},
+   "adm": ["AGO:Luanda"],
+   "home": "-500 kimbundu4 unknown*; 500 kimbundu58 unknown*; 1000 kimbundu93 unknown*; 1500 kimbundu94 kikongo*; 1576 kimbundu93 kikongo*; 1650 kimbundu88 kikongo4 portuguese*; 1800 kimbundu88 kikongo4 portuguese*; 1900 kimbundu75 kikongo3 umbundu2 portuguese*; 1940 kimbundu60 kikongo4 umbundu5 portuguese*; 1975 kimbundu36 kikongo8 umbundu7 portuguese*; 2000 kimbundu25 kikongo11 umbundu8 portuguese*; 2020 kimbundu17 kikongo10 umbundu5 portuguese*",
+   "court": "-500 -; 1350 kimbundu kikongo; 1576 portuguese; 2020 portuguese",
+   "written": "-500 -; 1576 portuguese latin; 1642 portuguese kimbundu latin; 1800 portuguese; 1880 portuguese kimbundu; 1921 portuguese; 1975 portuguese kimbundu; 2020 portuguese kimbundu",
+   "who": [
+    {"y": -500, "t": {"en": "People fished and gathered shellfish on this bay. Long after them, women would dive off the island for nzimbu, small shells that were the money of the kings of Kongo.", "es": "En esta bahía la gente pescaba y recogía mariscos. Mucho después, las mujeres bucearían junto a la isla en busca de nzimbu, las conchitas que eran la moneda de los reyes del Kongo."}},
+    {"y": 1576, "t": {"en": "Paulo Dias de Novais founded the town for war and the slave trade. Nearly three million people were shipped from Luanda, more than from any other port in Africa.", "es": "Paulo Dias de Novais fundó la ciudad para la guerra y la trata. De Luanda se embarcó a casi tres millones de personas, más que de ningún otro puerto de África."}},
+    {"y": 1642, "t": {"en": "The first book in Kimbundu came out, a catechism begun by Francesco Pacconio. A grammar followed in 1697, written in Brazil, where enslaved Angolans had made it a common language.", "es": "Salió el primer libro en kimbundu, un catecismo empezado por Francesco Pacconio. En 1697 siguió una gramática, escrita en Brasil, donde los angoleños esclavizados la habían hecho lengua común."}},
+    {"y": 1760, "t": {"en": "In this Portuguese town the everyday language was Kimbundu. Children of the settlers learned it from African mothers and nurses, and some knew little else.", "es": "En esta ciudad portuguesa la lengua de todos los días era el kimbundu. Los hijos de los colonos la aprendían de madres y niñeras africanas, y algunos apenas sabían otra."}},
+    {"y": 1891, "t": {"en": "Joaquim Dias Cordeiro da Matta published proverbs and riddles in Kimbundu, and then a dictionary. Luanda's African newspapers were printing both languages.", "es": "Joaquim Dias Cordeiro da Matta publicó proverbios y adivinanzas en kimbundu, y luego un diccionario. Los periódicos africanos de Luanda imprimían las dos lenguas."}},
+    {"y": 1921, "t": {"en": "Governor Norton de Matos banned African languages from schools and print, except beside Portuguese to teach religion. Later, only those who spoke good Portuguese could be citizens.", "es": "El gobernador Norton de Matos prohibió las lenguas africanas en la escuela y la imprenta, salvo junto al portugués para enseñar religión. Después, solo quien hablaba bien portugués podía ser ciudadano."}},
+    {"y": 1950, "t": {"en": "The band Ngola Ritmos sang in Kimbundu when it was frowned upon. Its leader, Liceu Vieira Dias, was jailed for his politics in 1959.", "es": "El grupo Ngola Ritmos cantaba en kimbundu cuando estaba mal visto. A su líder, Liceu Vieira Dias, lo encarcelaron por sus ideas políticas en 1959."}},
+    {"y": 2020, "t": {"en": "War, until 2002, filled the city with families from every province, and Portuguese was what they shared. In 2024 it was the mother tongue of 65%, and Kimbundu of 17%.", "es": "La guerra, hasta 2002, llenó la ciudad de familias de todas las provincias, y lo que compartían era el portugués. En 2024 era la lengua materna del 65 %, y el kimbundu, la del 17 %."}}
+   ]
+  },
+  {
+   "id": "ao-ndongo",
+   "name": {"en": "Ndongo and Matamba", "es": "Ndongo y Matamba"},
+   "adm": ["AGO:Cuanza Norte", "AGO:Bengo", "AGO:Malanje"],
+   "home": "-500 kimbundu2 unknown*; 500 kimbundu55 unknown*; 1000 kimbundu90 unknown*; 1500 kimbundu94 kikongo*; 1620 kimbundu94 kikongo*; 1900 kimbundu91 kikongo6 portuguese*; 1940 kimbundu86 kikongo6 portuguese*; 1975 kimbundu68 kikongo6 umbundu3 portuguese*; 2000 kimbundu53 kikongo5 umbundu3 portuguese*; 2020 kimbundu43 kikongo5 umbundu2 chokwe2 portuguese*",
+   "court": "-500 -; 1400 kimbundu; 1626 kimbundu portuguese; 1745 portuguese kimbundu; 1911 portuguese; 2020 portuguese",
+   "written": "-500 -; 1590 portuguese latin; 1642 portuguese kimbundu; 1700 portuguese; 1921 portuguese; 1975 portuguese kimbundu; 2020 portuguese kimbundu",
+   "who": [
+    {"y": -500, "t": {"en": "Foragers hunted along the Kwanza and the Lukala. Farmers with iron came several centuries later, and Kimbundu grew out of their Bantu language.", "es": "A lo largo del Kwanza y el Lukala vivían cazadores y recolectores. Varios siglos después llegaron agricultores con hierro, y de su lengua bantú nació el kimbundu."}},
+    {"y": 1500, "t": {"en": "The rulers of Ndongo bore the title ngola. The Portuguese made it the name of the whole country: Angola.", "es": "Los soberanos de Ndongo llevaban el título de ngola. Los portugueses hicieron de él el nombre de todo el país: Angola."}},
+    {"y": 1622, "t": {"en": "Njinga came to Luanda as envoy of Ndongo. Offered no chair, she sat on the back of an attendant, the story goes, and spoke with the governor as an equal.", "es": "Njinga llegó a Luanda como enviada de Ndongo. Como no le ofrecieron silla, se sentó sobre la espalda de una sirvienta, según cuentan, y habló con el gobernador de igual a igual."}},
+    {"y": 1656, "t": {"en": "After thirty years of war Queen Njinga made peace from her new kingdom, Matamba. Her letters, set down in Portuguese by her secretaries, survive.", "es": "Tras treinta años de guerra, la reina Njinga hizo las paces desde su nuevo reino, Matamba. Se conservan sus cartas, puestas en portugués por sus secretarios."}},
+    {"y": 1780, "t": {"en": "The chiefs of the Dembos wrote to governors and to each other in Portuguese, and handed their papers down from ruler to ruler. UNESCO lists these archives as a memory of the world.", "es": "Los jefes de los Dembos escribían en portugués a los gobernadores y entre ellos, y los papeles pasaban de un jefe al siguiente. La UNESCO inscribió esos archivos como memoria del mundo."}},
+    {"y": 1850, "t": {"en": "The Ambaquistas, Kimbundu speakers from Ambaca, travelled the interior with paper, ink and shoes. Any chief who needed a letter could hire one.", "es": "Los ambaquistas, gente de habla kimbundu de Ambaca, recorrían el interior con papel, tinta y zapatos. Cualquier jefe que necesitara una carta podía contratar a uno."}},
+    {"y": 1961, "t": {"en": "In the Baixa de Cassanje farmers forced to grow cotton burned the seed. Portuguese planes bombed their villages: hundreds died, or up to 7,000. Weeks later the war of independence began.", "es": "En la Baixa de Cassanje los campesinos obligados a cultivar algodón quemaron la semilla. Aviones portugueses bombardearon sus aldeas: murieron cientos, o hasta 7000. Semanas después empezó la guerra de independencia."}},
+    {"y": 2020, "t": {"en": "Kimbundu gave Brazil the words quilombo, moleque and caçula. In Malanje it is still ahead of Portuguese, 49% to 43% of mother tongues; nearer to Luanda it has fallen behind.", "es": "El kimbundu dio a Brasil las palabras quilombo, moleque y caçula. En Malanje aún supera al portugués, 49 % a 43 % como lengua materna; más cerca de Luanda ha quedado atrás."}}
+   ]
+  },
+  {
+   "id": "ao-libolo",
+   "name": {"en": "Libolo, Kibala and Amboim", "es": "Libolo, Kibala y Amboim"},
+   "adm": ["AGO:Cuanza Sul"],
+   "home": "-500 unknown*; 500 kimbundu40 umbundu14 unknown*; 1000 kimbundu62 umbundu25 unknown*; 1500 kimbundu71 umbundu*; 1800 kimbundu68 umbundu*; 1900 kimbundu67 umbundu32 portuguese*; 1940 kimbundu60 umbundu36 portuguese*; 1975 kimbundu49 umbundu34 portuguese*; 2000 kimbundu39 umbundu28 portuguese*; 2020 kimbundu30 umbundu21 portuguese*",
+   "court": "-500 -; 1300 kimbundu umbundu; 1769 kimbundu umbundu portuguese; 1900 portuguese; 2020 portuguese",
+   "written": "-500 -; 1769 portuguese; 2020 portuguese",
+   "who": [
+    {"y": -500, "t": {"en": "Foragers lived in these hills between the highlands and the sea, and left stone tools and paintings. What they spoke is unknown.", "es": "En estas colinas, entre el altiplano y el mar, vivían cazadores y recolectores, que dejaron herramientas y pinturas. No se sabe qué hablaban."}},
+    {"y": 1500, "t": {"en": "Around Kibala lords were buried on hilltops in great tombs of dry stone. They have been little studied; the people who care for them speak Kibala.", "es": "Cerca de Kibala se enterraba a los señores en las cimas, en grandes tumbas de piedra seca. Se han estudiado poco; la gente que las cuida habla kibala."}},
+    {"y": 1601, "t": {"en": "Andrew Battell, an English sailor, lived among the Imbangala, war bands camped near today's Porto Amboim. They took captives inland and sold them to the ships.", "es": "Andrew Battell, un marino inglés, vivió entre los imbangala, bandas guerreras acampadas cerca del actual Porto Amboim. Tomaban cautivos tierra adentro y los vendían a los barcos."}},
+    {"y": 1769, "t": {"en": "Governor Sousa Coutinho founded Novo Redondo, now Sumbe, between Luanda and Benguela. Away from the shore the chiefs of Libolo and Amboim still ruled.", "es": "El gobernador Sousa Coutinho fundó Novo Redondo, hoy Sumbe, entre Luanda y Benguela. Lejos de la orilla seguían mandando los jefes de Libolo y Amboim."}},
+    {"y": 1917, "t": {"en": "Farmers of Seles and Amboim rose against the coffee planters who had taken their land. Umbundu workers brought down from the highlands then filled the estates.", "es": "Los campesinos de Seles y Amboim se levantaron contra los cafetaleros que les habían quitado la tierra. Luego llenaron las fincas trabajadores umbundu traídos del altiplano."}},
+    {"y": 1975, "t": {"en": "At Ebo Cuban and Angolan troops stopped a South African column on its way to Luanda, days after independence. Spanish and Afrikaans were heard in the hills.", "es": "En Ebo tropas cubanas y angoleñas detuvieron a una columna sudafricana que iba hacia Luanda, días después de la independencia. En las colinas se oyeron el español y el afrikáans."}},
+    {"y": 2020, "t": {"en": "The census counts Ngoya and Kibala as Kimbundu; many speakers say they are a language of their own, halfway to Umbundu. Portuguese is now the mother tongue of 48%.", "es": "El censo cuenta el ngoya y el kibala como kimbundu; muchos hablantes dicen que son una lengua aparte, a medio camino del umbundu. El portugués es ya la lengua materna del 48 %."}}
+   ]
+  },
+  {
+   "id": "ao-umbundu",
+   "name": {"en": "The Umbundu highlands and Benguela", "es": "El altiplano umbundu y Benguela"},
+   "adm": ["AGO:Huambo", "AGO:Bié", "AGO:Benguela"],
+   "home": "-500 san22 unknown*; 500 umbundu30 san14 unknown*; 1000 umbundu70 chokwe5 san7 unknown*; 1500 umbundu90 chokwe6 san*; 1617 umbundu92 chokwe6 san*; 1700 umbundu92 chokwe*; 1900 umbundu90 chokwe8 portuguese*; 1940 umbundu88 chokwe6 portuguese*; 1975 umbundu75 chokwe5 portuguese*; 2000 umbundu62 chokwe4 portuguese*; 2020 umbundu49 chokwe3 portuguese*",
+   "court": "-500 -; 1000 umbundu; 1617 umbundu portuguese; 1902 portuguese; 2020 portuguese",
+   "written": "-500 -; 1617 portuguese; 1885 portuguese umbundu; 1921 portuguese; 1975 portuguese umbundu; 2020 portuguese umbundu",
+   "who": [
+    {"y": -500, "t": {"en": "Foragers lived on these cool highlands, some of them perhaps speakers of languages with clicks. Farmers and cattle came about a thousand years later.", "es": "En este altiplano fresco vivían cazadores y recolectores, algunos quizá hablantes de lenguas con chasquidos. Los agricultores y el ganado llegaron unos mil años después."}},
+    {"y": 1200, "t": {"en": "Feti, by the upper Kunene, was a town of cattle owners and smiths who buried their lords under mounds. Umbundu tradition puts the beginning of its people there.", "es": "Feti, junto al alto Kunene, era un pueblo de ganaderos y herreros que enterraban a sus señores bajo montículos. La tradición umbundu pone allí el comienzo de su gente."}},
+    {"y": 1617, "t": {"en": "The Portuguese founded Benguela. It became the third slave port of Africa: by one estimate 760,000 people were shipped from its beach, most of them to Brazil.", "es": "Los portugueses fundaron Benguela. Llegó a ser el tercer puerto de la trata en África: según una estimación, 760 000 personas fueron embarcadas en su playa, la mayoría para Brasil."}},
+    {"y": 1750, "t": {"en": "Bailundo, Bié, Huambo and a dozen other kingdoms shared the highlands, each with its capital on a rocky hill. They had one language, Umbundu, but seldom one policy.", "es": "Bailundo, Bié, Huambo y una docena de reinos más se repartían el altiplano, cada uno con su capital en un cerro de roca. Tenían una lengua, el umbundu, pero rara vez una política."}},
+    {"y": 1850, "t": {"en": "Umbundu caravans, sometimes a thousand strong, walked as far as the upper Zambezi and the Congo for wax, ivory and slaves. Their language was the one of trade in half of Angola.", "es": "Caravanas umbundu, a veces de mil personas, caminaban hasta el alto Zambeze y el Congo por cera, marfil y esclavos. Su lengua era la del comercio en media Angola."}},
+    {"y": 1902, "t": {"en": "Bailundo rose against forced labour and swindling traders, and lost. American missionaries there had printed the first Umbundu books in the 1880s.", "es": "Bailundo se levantó contra el trabajo forzado y los comerciantes tramposos, y perdió. Allí misioneros estadounidenses habían impreso los primeros libros en umbundu en la década de 1880."}},
+    {"y": 1993, "t": {"en": "Army and UNITA fought over Huambo for 55 days; some 10,000 people died, and UNITA took a city in ruins. War drove many highlanders to the coast, where many children switched to Portuguese.", "es": "El ejército y la UNITA se disputaron Huambo durante 55 días; murieron unas 10 000 personas, y la UNITA tomó una ciudad en ruinas. La guerra empujó a muchos a la costa, donde numerosos niños pasaron al portugués."}},
+    {"y": 2020, "t": {"en": "Umbundu is the second language of Angola. Here it runs level with Portuguese: 49% to 47% of mother tongues in the census of 2024, with Portuguese ahead in the towns.", "es": "El umbundu es la segunda lengua de Angola. Aquí va a la par del portugués: 49 % a 47 % como lengua materna en el censo de 2024, con el portugués por delante en las ciudades."}}
+   ]
+  },
+  {
+   "id": "ao-huila",
+   "name": {"en": "The Huíla plateau", "es": "La meseta de Huíla"},
+   "adm": ["AGO:Huíla"],
+   "home": "-500 san58 unknown*; 500 san45 herero20 unknown*; 1000 san28 herero58 umbundu4 unknown*; 1500 san14 herero77 umbundu*; 1850 san6 herero75 umbundu*; 1900 san3 herero66 umbundu24 chokwe4 portuguese*; 1940 herero56 umbundu32 chokwe5 portuguese*; 1975 herero45 umbundu35 chokwe5 portuguese*; 2000 herero40 umbundu33 chokwe4 portuguese*; 2020 herero36 umbundu31 chokwe4 portuguese*",
+   "court": "-500 -; 1000 herero; 1769 herero portuguese; 1890 portuguese; 2020 portuguese",
+   "written": "-500 -; 1769 portuguese; 1890 portuguese herero; 1921 portuguese; 2020 portuguese",
+   "who": [
+    {"y": -500, "t": {"en": "San foragers, whose languages have clicks, lived on this plateau. A few !Xun families are still in the province.", "es": "En esta meseta vivían cazadores y recolectores san, cuyas lenguas tienen chasquidos. Algunas familias !xun siguen en la provincia."}},
+    {"y": 900, "t": {"en": "Herders and farmers with Bantu languages had settled among them. Nyaneka and Nkhumbi grew out of that speech, close kin of Ovambo and Herero.", "es": "Entre ellos se habían instalado pastores y agricultores de lenguas bantúes. De esa habla nacieron el nyaneka y el nkhumbi, parientes cercanos del ovambo y el herero."}},
+    {"y": 1769, "t": {"en": "The Portuguese planted a small settlement, Alba Nova, in the lands of the king of Huíla. It hung on for a while beside cattle and people far more numerous than itself.", "es": "Los portugueses fundaron una pequeña colonia, Alba Nova, en tierras del rey de Huíla. Resistió un tiempo junto a un ganado y una gente mucho más numerosos que ella."}},
+    {"y": 1881, "t": {"en": "Boer families who had crossed the Kalahari by ox wagon settled at Humpata. Afrikaans was spoken there for 47 years, until most of them moved on to Namibia.", "es": "Familias bóeres que habían cruzado el Kalahari en carretas de bueyes se instalaron en Humpata. Allí se habló afrikáans 47 años, hasta que casi todas se fueron a Namibia."}},
+    {"y": 1885, "t": {"en": "Poor families from Madeira founded Lubango. At the Huíla mission, begun in 1881, Catholic priests wrote down the grammar and proverbs of Nyaneka.", "es": "Familias pobres de Madeira fundaron Lubango. En la misión de Huíla, abierta en 1881, sacerdotes católicos anotaron la gramática y los proverbios del nyaneka."}},
+    {"y": 1915, "t": {"en": "Drought and war brought the worst famine in memory to the south. People traded their cattle, and even their children, for food.", "es": "La sequía y la guerra trajeron al sur la peor hambruna que se recuerda. La gente cambiaba su ganado, y hasta a sus hijos, por comida."}},
+    {"y": 1950, "t": {"en": "Umbundu farmers were moving down from the crowded highlands, and Nganguela speakers in from the east. Umbundu became the common language of farm and market.", "es": "Agricultores umbundu bajaban del altiplano, ya muy poblado, y del este llegaban hablantes de nganguela. El umbundu fue la lengua común del campo y el mercado."}},
+    {"y": 2020, "t": {"en": "No province of Angola is so evenly shared. In 2024 Nyaneka was the mother tongue of 32%, Umbundu of 30% and Portuguese of 29%.", "es": "Ninguna provincia de Angola está tan repartida. En 2024 el nyaneka era la lengua materna del 32 %, el umbundu del 30 % y el portugués del 29 %."}}
+   ]
+  },
+  {
+   "id": "ao-namib",
+   "name": {"en": "The Namib coast", "es": "La costa del Namib"},
+   "adm": ["AGO:Namibe"],
+   "home": "-500 khoe8 unknown*; 1 khoe28 unknown*; 500 khoe42 herero10 unknown*; 1000 khoe35 herero32 unknown*; 1500 khoe25 herero56 unknown*; 1840 khoe15 herero76 unknown*; 1880 khoe11 herero69 unknown4 umbundu4 portuguese*; 1930 khoe4 herero50 umbundu16 portuguese*; 1960 khoe1 herero41 umbundu23 portuguese*; 1990 herero33 umbundu32 portuguese*; 2020 herero26 umbundu32 chokwe2 kimbundu2 portuguese*",
+   "court": "-500 -; 1000 herero khoe; 1840 portuguese herero; 1900 portuguese; 2020 portuguese",
+   "written": "-500 -; 1840 portuguese; 2020 portuguese",
+   "who": [
+    {"y": -500, "t": {"en": "Fishers lived at the mouths of the desert's dry rivers. Inland, on the rocks of Tchitundo-Hulu, people engraved hundreds of circles and suns.", "es": "En las bocas de los ríos secos del desierto vivían pescadores. Tierra adentro, en las rocas de Tchitundo-Hulu, la gente grabó cientos de círculos y soles."}},
+    {"y": 200, "t": {"en": "Herders came with sheep. They probably brought Kwadi, a language with clicks whose nearest kin are the Khoe languages of Botswana and Namibia.", "es": "Llegaron pastores con ovejas. Probablemente trajeron el kwadi, una lengua con chasquidos cuyos parientes más cercanos son las lenguas khoe de Botsuana y Namibia."}},
+    {"y": 1500, "t": {"en": "The Kuvale and the Himba, who speak forms of Herero, followed the grass with their cattle. The Kwisi and Twa who lived beside them had taken up their language.", "es": "Los kuvale y los himba, que hablan formas del herero, seguían el pasto con su ganado. Los kwisi y los twa, que vivían a su lado, habían adoptado su lengua."}},
+    {"y": 1849, "t": {"en": "Portuguese families from Pernambuco, in Brazil, landed at Moçâmedes after riots against them there. They brought sugar cane and the accent of another shore.", "es": "Familias portuguesas de Pernambuco, en Brasil, desembarcaron en Moçâmedes tras los disturbios contra ellas. Trajeron caña de azúcar y el acento de otra orilla."}},
+    {"y": 1940, "t": {"en": "The army made war on the Kuvale, whom it accused of stealing cattle. It killed hundreds, took nearly all their herds and sent many people away to forced labour.", "es": "El ejército hizo la guerra a los kuvale, a quienes acusaba de robar ganado. Mató a cientos, les quitó casi todos los rebaños y mandó a muchos a trabajos forzados."}},
+    {"y": 1965, "t": {"en": "The linguist Ernst Westphal met the last few people who used Kwadi. In 2014 two elders could still recall words and phrases heard in childhood.", "es": "El lingüista Ernst Westphal conoció a las últimas personas que usaban el kwadi. En 2014 dos ancianos aún recordaban palabras y frases oídas en la infancia."}},
+    {"y": 2020, "t": {"en": "Families who fled the war in the highlands made Umbundu the second language of this coast, after Portuguese. The Kuvale still have their cattle, and their Herero.", "es": "Las familias que huyeron de la guerra en el altiplano hicieron del umbundu la segunda lengua de esta costa, tras el portugués. Los kuvale conservan su ganado, y su herero."}}
+   ]
+  },
+  {
+   "id": "ao-ovambo",
+   "name": {"en": "The Ovambo floodplains", "es": "Las llanuras ovambo"},
+   "adm": ["AGO:Cunene"],
+   "home": "-500 san82 unknown*; 500 san66 herero20 unknown*; 1000 san42 herero52 unknown*; 1500 san22 herero*; 1850 san11 herero*; 1900 san8 herero*; 1960 san3 herero94 portuguese*; 2000 herero88 umbundu4 chokwe2 portuguese*; 2020 herero80 umbundu6 chokwe3 portuguese*",
+   "court": "-500 -; 1200 herero; 1917 portuguese; 2020 portuguese",
+   "written": "-500 -; 1891 german herero; 1915 portuguese; 1927 portuguese herero; 2020 portuguese herero",
+   "who": [
+    {"y": -500, "t": {"en": "San families hunted and gathered between the shallow channels that flood after the rains. Theirs, kin to today's !Xun, were probably the only languages here.", "es": "Familias san cazaban y recolectaban entre los cauces bajos que se inundan tras las lluvias. Las suyas, parientes del !xun de hoy, eran probablemente las únicas lenguas."}},
+    {"y": 1500, "t": {"en": "Ovambo farmers had learned to live with the yearly flood, the efundja: it filled the pools and brought fish. They shared the plains with the San, and married some of them.", "es": "Los agricultores ovambo habían aprendido a vivir con la crecida anual, la efundja: llenaba las charcas y traía peces. Compartían las llanuras con los san, y se casaban con algunos."}},
+    {"y": 1891, "t": {"en": "German missionaries opened a station near the Kwanyama court at Ondjiva. They put Kwanyama into writing, and later a New Testament was printed in it.", "es": "Misioneros alemanes abrieron una estación cerca de la corte kwanyama, en Ondjiva. Pusieron el kwanyama por escrito, y más tarde se imprimió en él un Nuevo Testamento."}},
+    {"y": 1904, "t": {"en": "At a ford of the Kunene, warriors of the Ombadja destroyed a Portuguese column. Some 300 soldiers died, one of the worst defeats of a colonial army in Africa.", "es": "En un vado del Kunene, guerreros ombadja destruyeron una columna portuguesa. Murieron unos 300 soldados, una de las peores derrotas de un ejército colonial en África."}},
+    {"y": 1917, "t": {"en": "King Mandume, driven south by the Portuguese, died fighting the South Africans: by their bullets, they said; by his own hand, say his people. The border had cut his kingdom in two.", "es": "El rey Mandume, empujado al sur por los portugueses, murió luchando contra los sudafricanos: por sus balas, decían ellos; por su propia mano, dice su pueblo. La frontera había partido en dos su reino."}},
+    {"y": 1981, "t": {"en": "South Africa's army took Ondjiva and stayed in the province for years. Kwanyama speakers served in the armies of both sides.", "es": "El ejército de Sudáfrica tomó Ondjiva y se quedó años en la provincia. En los ejércitos de los dos bandos había hablantes de kwanyama."}},
+    {"y": 2020, "t": {"en": "In 2024 only 9% of the province had Portuguese as mother tongue, the lowest share in Angola. Kwanyama, with 57%, is also spoken over the border, on Namibian radio and in its schools.", "es": "En 2024 solo el 9 % de la provincia tenía el portugués como lengua materna, lo más bajo de Angola. El kwanyama, con el 57 %, se habla también al otro lado, en la radio y las escuelas de Namibia."}}
+   ]
+  },
+  {
+   "id": "ao-kubango",
+   "name": {"en": "The Kubango and the Cuando", "es": "El Kubango y el Cuando"},
+   "adm": ["AGO:Cuando Cubango"],
+   "home": "-500 san92 unknown*; 500 san76 chokwe10 herero8 unknown*; 1000 san54 chokwe30 herero*; 1500 san33 chokwe50 herero*; 1850 san18 chokwe66 herero*; 1900 san13 chokwe69 umbundu3 herero*; 1960 san6 chokwe73 umbundu8 portuguese2 herero*; 1990 san2 chokwe70 umbundu11 portuguese10 herero*; 2020 chokwe62 umbundu13 herero4 portuguese*",
+   "court": "-500 -; 1000 chokwe; 1889 chokwe portuguese; 1915 portuguese; 2020 portuguese",
+   "written": "-500 -; 1889 portuguese; 1935 portuguese chokwe; 2020 portuguese",
+   "who": [
+    {"y": -500, "t": {"en": "San families lived along these long, clear rivers: forebears of the !Xun and of the Khwe. Their languages are full of clicks.", "es": "Junto a estos ríos largos y claros vivían familias san, antepasadas de los !xun y los khwe. Sus lenguas están llenas de chasquidos."}},
+    {"y": 1000, "t": {"en": "Bantu-speaking farmers were moving down the rivers from the north. Some learned from the San more than paths and plants: Mbukushu, on the lower Kubango, took clicks from them.", "es": "Agricultores de habla bantú bajaban por los ríos desde el norte. Algunos aprendieron de los san algo más que senderos y plantas: el mbukushu, en el bajo Kubango, tomó de ellos los chasquidos."}},
+    {"y": 1800, "t": {"en": "\"Nganguela\" was what Umbundu traders called the peoples of the east. The word stuck to a dozen of them, who call themselves Luchazi, Mbunda, Nyemba or Mbwela.", "es": "\"Nganguela\" llamaban los comerciantes umbundu a los pueblos del este. La palabra se les quedó a una docena de ellos, que se llaman a sí mismos luchazi, mbunda, nyemba o mbwela."}},
+    {"y": 1889, "t": {"en": "Portugal's officers raised flags on the Kubango to keep out the British and the Germans. The villages paid tribute to their own chiefs for another generation.", "es": "Oficiales portugueses izaron banderas en el Kubango para cerrar el paso a británicos y alemanes. Las aldeas siguieron pagando tributo a sus propios jefes una generación más."}},
+    {"y": 1967, "t": {"en": "The colonial police recruited San trackers, the Flechas, to hunt guerrillas. After 1975 thousands left with the South African army; their !Xun is now spoken near Kimberley too.", "es": "La policía colonial reclutó a rastreadores san, los flechas, contra la guerrilla. Después de 1975 miles se fueron con el ejército sudafricano; hoy su !xun se habla también cerca de Kimberley."}},
+    {"y": 1988, "t": {"en": "The long battle of Cuito Cuanavale, among the largest in Africa since 1945, ended. Peace talks followed, and Namibia's independence. The mines are still being cleared.", "es": "Terminó la larga batalla de Cuito Cuanavale, una de las mayores de África desde 1945. Siguieron las negociaciones y la independencia de Namibia. Todavía se retiran minas."}},
+    {"y": 2020, "t": {"en": "In 2024 only 11,400 people in all Angola gave a San language as their mother tongue. In these provinces 47% named Nganguela, and 21% Portuguese.", "es": "En 2024 solo 11 400 personas en toda Angola dieron una lengua san como materna. En estas provincias el 47 % nombró el nganguela, y el 21 %, el portugués."}}
+   ]
+  },
+  {
+   "id": "ao-chokwe",
+   "name": {"en": "Chokwe country", "es": "El país chokwe"},
+   "adm": ["AGO:Lunda Norte", "AGO:Lunda Sul", "AGO:Moxico"],
+   "home": "-500 san30 unknown*; 500 san18 chokwe40 unknown*; 1000 san8 chokwe76 unknown*; 1500 san3 chokwe94 kuba*; 1900 chokwe97 kuba*; 1940 chokwe96 portuguese1 kuba*; 1975 chokwe89 portuguese6 kimbundu2 kuba*; 2000 chokwe76 kimbundu3 umbundu2 portuguese*; 2020 chokwe66 kimbundu3 umbundu2 portuguese*",
+   "court": "-500 -; 1000 chokwe; 1896 chokwe portuguese; 1920 portuguese; 2020 portuguese",
+   "written": "-500 -; 1885 portuguese; 1930 portuguese chokwe; 2020 portuguese chokwe",
+   "who": [
+    {"y": -500, "t": {"en": "Foragers lived here between the headwaters of the Congo and the Zambezi, some of them probably San. Their paintings and engravings can still be seen in the far east.", "es": "Aquí, entre las fuentes del Congo y del Zambeze, vivían cazadores y recolectores, algunos probablemente san. Sus pinturas y grabados aún se ven en el extremo oriental."}},
+    {"y": 1600, "t": {"en": "Lunda princes, angry that a foreigner had married their queen, left the court of Musumba and came west. Chokwe and Luvale chiefs trace their families to them.", "es": "Príncipes lunda, furiosos porque un extranjero se había casado con su reina, dejaron la corte de Musumba y vinieron al oeste. De ellos dicen descender los jefes chokwe y luvale."}},
+    {"y": 1750, "t": {"en": "By the fire men drew sona in the sand: one unbroken line around a grid of dots, traced while they told the story it showed. Mathematicians study them today.", "es": "Junto al fuego los hombres dibujaban sona en la arena: una línea sin cortes alrededor de una red de puntos, trazada mientras contaban su historia. Hoy los estudian los matemáticos."}},
+    {"y": 1860, "t": {"en": "Chokwe hunters and wax gatherers spread north and east in a great wave. Their carvers honoured the hunter Chibinda Ilunga, with his gun, horn and calm broad face.", "es": "Los cazadores y recolectores de cera chokwe se extendieron al norte y al este en una gran ola. Sus talladores honraban al cazador Chibinda Ilunga, con su fusil, su cuerno y su rostro sereno."}},
+    {"y": 1917, "t": {"en": "The company Diamang was given the diamonds and ruled Lunda like a state. Its museum at Dundo collected Chokwe songs and carvings, while its mines ran on forced labour.", "es": "La compañía Diamang recibió los diamantes y mandaba en Lunda como un Estado. Su museo de Dundo reunía cantos y tallas chokwe, mientras sus minas vivían del trabajo forzado."}},
+    {"y": 1966, "t": {"en": "Guerrillas opened an eastern front in Moxico. The army herded villagers into guarded settlements, and thousands of Luvale and Luchazi families fled to Zambia.", "es": "La guerrilla abrió un frente oriental en Moxico. El ejército encerró a los aldeanos en poblados vigilados, y miles de familias luvale y luchazi huyeron a Zambia."}},
+    {"y": 2002, "t": {"en": "The army killed Jonas Savimbi, the leader of UNITA, near Lucusse in Moxico. Six weeks later the war was over. In 27 years it had cost at least half a million lives, by most estimates.", "es": "El ejército mató a Jonas Savimbi, el líder de la UNITA, cerca de Lucusse, en Moxico. Seis semanas después terminó la guerra. En 27 años había costado al menos medio millón de vidas, según la mayoría de los cálculos."}},
+    {"y": 2020, "t": {"en": "In the two Lundas six in ten people have Chokwe as mother tongue; in the far east over a third have Luvale. Miners from across the border add Lingala to Dundo's markets.", "es": "En las dos Lundas seis de cada diez personas tienen el chokwe como lengua materna; en el extremo este más de un tercio, el luvale. Los mineros del otro lado suman el lingala en los mercados."}}
+   ]
+  }
+ ]
+}

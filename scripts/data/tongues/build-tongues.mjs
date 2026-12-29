@@ -31,6 +31,7 @@ const FIRST = -500, LAST = 2020;
 export const WORLDS = {
   europe: { box: [-32, 18, 45, 72.5], sets: ['iberia', 'france-low', 'italy-africa', 'germany-alps', 'north', 'britain-ireland', 'east-balkans'] },
   americas: { box: [-180, -57, -10, 84], sets: ['us-east', 'us-west', 'canada-arctic', 'mexico-central', 'caribbean', 'andes', 'brazil', 'south-cone'] },
+  africa: { box: [-26, -41, 66, 43.5], sets: ['nile-horn', 'sahel', 'west-africa', 'gulf-guinea', 'congo-angola', 'east-africa', 'southern-africa', 'levant-arabia', 'anatolia-caucasus'] },
 };
 /** The countries each set covers, whole (the Atlantic islands included, the far territories not); "USA:Texas" is one province. */
 const US_WEST = ['Alaska', 'Hawaii', 'Washington', 'Oregon', 'California', 'Nevada', 'Idaho', 'Montana', 'Wyoming', 'Utah', 'Colorado', 'Arizona', 'New Mexico', 'Texas', 'Oklahoma', 'Kansas', 'Nebraska', 'South Dakota', 'North Dakota'].map((s) => `USA:${s}`);
@@ -50,6 +51,15 @@ export const SETS = {
   andes: ['COL', 'VEN', 'ECU', 'PER', 'BOL'],
   brazil: ['BRA'],
   'south-cone': ['CHL', 'ARG', 'PRY', 'URY', 'FLK'],
+  'nile-horn': ['EGY', 'SDN', 'SSD', 'ETH', 'ERI', 'DJI', 'SOM'],
+  sahel: ['ESH', 'MRT', 'MLI', 'BFA', 'NER', 'TCD'],
+  'west-africa': ['SEN', 'GMB', 'GNB', 'GIN', 'SLE', 'LBR', 'CIV', 'CPV'],
+  'gulf-guinea': ['GHA', 'TGO', 'BEN', 'NGA', 'CMR', 'GNQ', 'STP'],
+  'congo-angola': ['CAF', 'GAB', 'COG', 'COD', 'AGO'],
+  'east-africa': ['KEN', 'UGA', 'TZA', 'RWA', 'BDI', 'MDG', 'COM', 'SYC', 'MUS', 'FRA:Réunion', 'FRA:Mayotte'],
+  'southern-africa': ['ZAF', 'LSO', 'SWZ', 'NAM', 'BWA', 'ZWE', 'ZMB', 'MWI', 'MOZ', 'SHN'],
+  'levant-arabia': ['SYR', 'LBN', 'ISR', 'PSE', 'JOR', 'IRQ', 'KWT', 'BHR', 'QAT', 'ARE', 'OMN', 'YEM', 'SAU'],
+  'anatolia-caucasus': ['TUR', 'CYP', 'ESB', 'WSB', 'GEO', 'ARM', 'AZE'],
 };
 /** Sets that take a country's provinces but the ones another set names. */
 const BUT = { 'us-east': US_WEST };
@@ -256,7 +266,9 @@ for (const [id, p] of pages) {
 const tree = !ONE && !WORDS && fs.existsSync(path.join(HERE, 'tree.json')) ? read(path.join(HERE, 'tree.json')) : null;
 if (tree) {
   const seen = new Set();
+  for (const v of tree.views) { five(`tree view ${v.id}`, v.name); for (const b of v.branches) if (!tree.groups.some((g) => g.branch === b)) err(`tree view ${v.id}: nothing of ${b}`); }
   for (const g of tree.groups) {
+    if (tree.views.filter((v) => v.branches.includes(g.branch)).length !== 1) err(`tree ${g.id}: in no view, or in two`);
     five(`tree ${g.id}`, g.name); if (g.note) text2(`tree ${g.id} note`, g.note, 220, 250); if (!BR.has(g.branch)) err(`tree ${g.id}: no branch ${g.branch}`);
     for (const c of g.langs) { if (LANG.get(c)?.branch !== g.branch) err(`tree ${g.id}: ${c}?`); if (seen.has(c)) err(`tree: ${c} twice`); seen.add(c); }
   }
@@ -285,18 +297,21 @@ if (AT != null && !errors.length) for (const z of zones) console.log(`${z.id.pad
 // The app's own provinces are drawn with few points. The zones are cut from Natural Earth's own (the file build-base.mjs
 // --download leaves in .cache/ne), found by the same names; a province it doesn't have keeps the app's shape.
 const NE = path.join(ROOT, '.cache/ne/ne_10m_admin_1_states_provinces.geojson');
+/** Countries (or single regions) that were drawn again under the old names: Natural Earth's old ones and the app's new ones don't fit together. */
+const REDRAWN = new Set(['CIV', 'GHA', 'TCD', 'MRT', 'QAT', 'ETH:Gambela']);
 function fine() {
   if (!fs.existsSync(NE)) { console.log(`no ${path.relative(ROOT, NE)} (node scripts/data/build-base.mjs --download): the app's coarser provinces are used`); return new Map(); }
   const out = new Map(), str = (v) => (typeof v === 'string' ? v.trim() : ''), iso = { SAH: 'ESH', KOS: 'XKX', ALD: 'ALA', PSX: 'PSE', SDS: 'SSD' };
   for (const f of read(NE).features) {
     const p = fixProvince(f.properties), c = iso[p.adm0_a3] ?? p.adm0_a3, k = p.iso_3166_2 === 'US-DC' ? DC : [`${c}:${str(p.name_en)}`, `${c}:${str(p.name)}`].find((x) => adm.has(x)) ?? `${c}:${str(p.name_en) || str(p.name)}`;
     if (!Object.values(WORLDS).some((w) => inside(w.box, p.longitude, p.latitude))) continue;
+    if (REDRAWN.has(k)) continue;
     if (!out.has(k)) out.set(k, []); out.get(k).push(...(f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates));
   }
   // Morocco's regions were redrawn: where most of a country's are not there, all of it keeps the app's shapes, so that no gap is left.
   const used = [...new Set(zones.flatMap((z) => z.adm.map((a) => a.split('@')[0])))], by = new Map();
   for (const k of used) { const c = k.slice(0, 3), n = by.get(c) ?? [0, 0]; n[0]++; if (!out.has(k)) n[1]++; by.set(c, n); }
-  for (const [c, [all, not]] of by) if (not * 2 > all) for (const k of used) if (k.startsWith(`${c}:`)) out.delete(k);
+  for (const [c, [all, not]] of by) if (not * 2 > all || REDRAWN.has(c)) for (const k of used) if (k.startsWith(`${c}:`)) out.delete(k);
   return out;
 }
 /** Every zone as GeoJSON: whole provinces, and the pieces of the cut ones. */
