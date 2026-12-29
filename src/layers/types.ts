@@ -58,7 +58,8 @@ export type Legend = LegendBase & (
    */
   | { kind: 'bivariate'; cells: LegendItem[]; x: string; y: string });
 
-export interface InfoRow { label: string; value: string; icon?: string }
+/** A line of a card. `more`: what goes with the value, each on a smaller line of its own under it (the same at home today…). */
+export interface InfoRow { label: string; value: string; icon?: string; more?: string[] }
 
 export type LayerOptionDef =
   | { id: string; label: I18nText; type: 'select'; choices: { value: string; label: I18nText; icon?: string; group?: I18nText }[]; default: string }

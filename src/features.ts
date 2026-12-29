@@ -131,6 +131,7 @@ export async function startFeatures(app: App, shell: Shell, shared: URLSearchPar
   play.host.exitMode = async () => { await time.modes.find((m) => m.id === app.mode)?.exit(); };
   learn.beforeStart = () => void play.host.close();
   // The back button (the apps): a map game, then a quiz or tour, closes before the country's card.
+  shell.asking.push(() => learn.asking);
   shell.onBack(() => { if (!learn.busy) return false; void learn.closeAll(); return true; }, () => learn.busy);
   shell.onBack(() => { if (!play.host.current) return false; void play.host.close(); return true; }, () => !!play.host.current);
   // Master the world (v0.34.0): on the games' card and map; Learn's Quiz panel links to it and back.

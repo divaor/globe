@@ -239,6 +239,9 @@ export class Shell {
   /** The Time machine's hover label (v0.65.0): undefined when it is not on (today's country is named), null for none. */
   eraHover: ((x: number, y: number, g: [number, number] | null) => { title: string; sub?: string } | null | undefined) | null = null;
 
+  /** Is a quiz asking? (Learn's and the add-ons'.) Then the place under the pointer is outlined but not named. */
+  asking: (() => boolean)[] = [];
+
   /** Redraws the bar above the map (after something its chips show changed). */
   refreshChips() { this.renderChips(); }
 
@@ -547,8 +550,10 @@ export class Shell {
       if (this.hoverId) { this.hoverId = null; r.hover = null; r.requestRender(); }
       return;
     }
+    // During a quiz the name under the pointer would be the answer: the outline only, until the results are up.
+    const quiz = this.asking.some((f) => f());
     // At a past date (the Time machine) today's countries are not on the map: it names what was there then, if anything.
-    const era = this.eraHover?.(x, y, r.view.invert(x, y));
+    const era = quiz ? undefined : this.eraHover?.(x, y, r.view.invert(x, y));
     if (era !== undefined) {
       if (this.hoverId) { this.hoverId = null; r.hover = null; r.requestRender(); }
       if (!era) { this.tooltip.hidden = true; return; }
@@ -560,7 +565,7 @@ export class Shell {
     }
     const id = r.pickCountry(x, y);
     if (id !== this.hoverId) { this.hoverId = id; r.hover = id; r.requestRender(); }
-    if (!id) { this.tooltip.hidden = true; return; }
+    if (!id || quiz) { this.tooltip.hidden = true; return; }
     const m = this.app.data.meta[id];
     const top = [...this.app.layers].reverse().find((l) => l.ready && l.def.info && l.def.id !== 'political');
     const extra = top?.def.info?.(id, top, this.app.lang)?.[0];

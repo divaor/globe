@@ -5,12 +5,12 @@
   {
    "file": "NotoNaskhArabic.woff2",
    "name": "Noto Naskh Arabic",
-   "range": "U+621-63A,U+641-64B,U+64E-652,U+660-663,U+670,U+67E,U+686,U+6A9,U+6AF,U+6C1,U+6CC,U+6CE,U+775,U+778"
+   "range": "U+60C,U+61B,U+621-63A,U+641-64B,U+64E-652,U+655,U+660-663,U+670,U+67A,U+67C-67F,U+681,U+683-688,U+693,U+69A,U+6A9-6AA,U+6AF,U+6B3,U+6BB,U+6BE,U+6C1,U+6C4,U+6C6-6C8,U+6CC-6CE,U+6D0,U+6D2,U+6D5,U+6FE,U+768,U+775,U+778"
   },
   {
    "file": "NotoSans.woff2",
    "name": "Noto Sans",
-   "range": "U+460,U+463,U+465,U+467,U+46B,U+483,U+485,U+A651"
+   "range": "U+460-461,U+463,U+465,U+467,U+46B,U+483,U+485,U+A651,U+A657"
   },
   {
    "file": "NotoSansAdlam.woff2",
@@ -35,7 +35,7 @@
   {
    "file": "NotoSansBengali.woff2",
    "name": "Noto Sans Bengali",
-   "range": "U+982,U+985-986,U+989,U+993,U+995-99C,U+99E,U+9A1,U+9A3-9A8,U+9AA,U+9AC-9B0,U+9B2,U+9B6,U+9B8-9B9,U+9BC,U+9BE-9BF,U+9C1-9C3,U+9C7,U+9CB,U+9CD"
+   "range": "U+982,U+985-987,U+989,U+993,U+995-99C,U+99E-99F,U+9A1,U+9A3-9A8,U+9AA,U+9AC-9B0,U+9B2,U+9B6-9B9,U+9BC,U+9BE-9C3,U+9C7,U+9CB,U+9CD,U+9F0"
   },
   {
    "file": "NotoSansBrahmi.woff2",
@@ -65,7 +65,7 @@
   {
    "file": "NotoSansDevanagari.woff2",
    "name": "Noto Sans Devanagari",
-   "range": "U+901-903,U+905-908,U+90A,U+915-917,U+91A-91C,U+91E-928,U+92A-930,U+932-933,U+935-939,U+93C-943,U+947-948,U+94B-94D,U+964-965,U+967,U+969"
+   "range": "U+901-903,U+905-90A,U+90F,U+913-928,U+92A-930,U+932-933,U+935-939,U+93C-943,U+947-948,U+94B-94D,U+964-965,U+967,U+969"
   },
   {
    "file": "NotoSansEgyptianHieroglyphs.woff2",
@@ -93,9 +93,14 @@
    "range": "U+10330-10335,U+10337-1033F,U+10342-10346,U+10349"
   },
   {
+   "file": "NotoSansGujarati.woff2",
+   "name": "Noto Sans Gujarati",
+   "range": "U+A82,U+A86,U+A88-A89,U+A8F,U+A95,U+A97-A98,U+A9B-A9C,U+AA1,U+AA3-AA8,U+AAA,U+AAE-AB0,U+AB2,U+AB5,U+AB7-AB9,U+ABE-AC3,U+AC7-AC8,U+ACB,U+ACD"
+  },
+  {
    "file": "NotoSansGurmukhi.woff2",
    "name": "Noto Sans Gurmukhi",
-   "range": "U+A15-A17,U+A24,U+A28,U+A2A,U+A2E,U+A30,U+A38,U+A3E-A41,U+A74"
+   "range": "U+A02,U+A05-A07,U+A09,U+A10,U+A15-A18,U+A1A-A1C,U+A21,U+A23-A28,U+A2A-A2B,U+A2E,U+A30,U+A32,U+A35,U+A38-A39,U+A3E-A42,U+A47-A48,U+A4B,U+A70-A71,U+A74"
   },
   {
    "file": "NotoSansHebrew.woff2",
@@ -115,7 +120,7 @@
   {
    "file": "NotoSansKannada.woff2",
    "name": "Noto Sans Kannada",
-   "range": "U+CA8,U+CAC,U+CB3,U+CBE,U+CC6"
+   "range": "U+C82,U+C85,U+C87,U+C89,U+C8E,U+C92,U+C95,U+C97,U+C9A,U+C9C,U+CA1,U+CA4,U+CA6-CA8,U+CAA,U+CAC,U+CAE-CB3,U+CB5-CB6,U+CB8-CB9,U+CBE-CC3,U+CC6-CC8,U+CCA,U+CCD"
   },
   {
    "file": "NotoSansKharoshthi.woff2",
@@ -145,7 +150,12 @@
   {
    "file": "NotoSansMalayalam.woff2",
    "name": "Noto Sans Malayalam",
-   "range": "U+D02,U+D05,U+D15,U+D19-D1A,U+D1C,U+D1F,U+D23-D24,U+D26,U+D28,U+D2A,U+D2E-D30,U+D32-D33,U+D35-D39,U+D3E-D43,U+D46,U+D48,U+D4B,U+D4D,U+D7B,U+D7D"
+   "range": "U+D02,U+D05,U+D07,U+D09,U+D15,U+D19-D1A,U+D1C,U+D1F,U+D23-D24,U+D26,U+D28,U+D2A,U+D2D-D33,U+D35-D39,U+D3E-D43,U+D46-D48,U+D4A-D4B,U+D4D,U+D7B-D7D"
+  },
+  {
+   "file": "NotoSansMeeteiMayek.woff2",
+   "name": "Noto Sans Meetei Mayek",
+   "range": "U+ABC1,U+ABC3,U+ABC5,U+ABC8-ABCA,U+ABCC-ABCD,U+ABCF-ABD2,U+ABD5,U+ABDD,U+ABE0-ABE1,U+ABE3-ABE5,U+ABE8-ABEA"
   },
   {
    "file": "NotoSansMeroitic.woff2",
@@ -160,7 +170,7 @@
   {
    "file": "NotoSansMyanmar.woff2",
    "name": "Noto Sans Myanmar",
-   "range": "U+1000,U+1002,U+1004,U+1014-1015,U+1019,U+101B-101C,U+101F,U+102B-102E,U+1039-103A,U+103C"
+   "range": "U+1000,U+1002,U+1004,U+100A,U+1010,U+1014-1015,U+1019,U+101B-101C,U+101E-101F,U+1021,U+102B-102F,U+1031,U+1036-103A,U+103C,U+103E,U+104B,U+104F"
   },
   {
    "file": "NotoSansNKo.woff2",
@@ -185,7 +195,7 @@
   {
    "file": "NotoSansOlChiki.woff2",
    "name": "Noto Sans Ol Chiki",
-   "range": "U+1C5A,U+1C5E-1C61,U+1C64,U+1C66,U+1C68,U+1C6A"
+   "range": "U+1C5A-1C61,U+1C63-1C6B,U+1C6D-1C6F,U+1C71-1C72,U+1C78-1C79"
   },
   {
    "file": "NotoSansOldItalic.woff2",
@@ -201,6 +211,11 @@
    "file": "NotoSansOldTurkic.woff2",
    "name": "Noto Sans Old Turkic",
    "range": "U+10C06-10C07,U+10C09,U+10C11,U+10C1C,U+10C23,U+10C3C,U+10C45"
+  },
+  {
+   "file": "NotoSansOriya.woff2",
+   "name": "Noto Sans Oriya",
+   "range": "U+B01,U+B06,U+B09,U+B15,U+B17-B18,U+B1B-B1C,U+B21,U+B23-B28,U+B2A,U+B2C-B30,U+B32,U+B37-B39,U+B3C,U+B3E-B40,U+B42-B43,U+B47,U+B4B,U+B4D,U+B5F"
   },
   {
    "file": "NotoSansOsmanya.woff2",
@@ -230,7 +245,7 @@
   {
    "file": "NotoSansSinhala.woff2",
    "name": "Noto Sans Sinhala",
-   "range": "U+D82,U+D85,U+D9A,U+D9C,U+DA0-DA1,U+DAB,U+DAF-DB1,U+DB6,U+DB8,U+DBB,U+DBD,U+DC1,U+DC3-DC4,U+DCA,U+DCF,U+DD2-DD4,U+DDD"
+   "range": "U+D82,U+D85-D87,U+D89,U+D8B,U+D9A,U+D9C,U+DA0-DA1,U+DAB,U+DAD,U+DAF-DB1,U+DB3-DB4,U+DB6,U+DB8,U+DBA-DBB,U+DBD,U+DC0-DC5,U+DCA,U+DCF-DD4,U+DD9,U+DDC-DDD"
   },
   {
    "file": "NotoSansSogdian.woff2",
@@ -250,12 +265,17 @@
   {
    "file": "NotoSansTamil.woff2",
    "name": "Noto Sans Tamil",
-   "range": "U+B85-B89,U+B8E,U+B95,U+B99-B9A,U+BA3-BA4,U+BA9-BAA,U+BAE,U+BB0-BB2,U+BB4-BB5,U+BBE-BBF,U+BC1-BC2,U+BC6-BC8,U+BCD"
+   "range": "U+B85-B8A,U+B8E,U+B95,U+B99-B9A,U+B9E-B9F,U+BA3-BA4,U+BA8-BAA,U+BAE-BB5,U+BBE-BC2,U+BC6-BC8,U+BCA-BCB,U+BCD"
+  },
+  {
+   "file": "NotoSansTelugu.woff2",
+   "name": "Noto Sans Telugu",
+   "range": "U+C01-C02,U+C07,U+C09,U+C15,U+C17,U+C1A,U+C1C,U+C1F,U+C21,U+C24,U+C26,U+C28,U+C2A,U+C2C,U+C2E-C30,U+C32-C33,U+C35-C38,U+C3E-C42,U+C46-C47,U+C4A-C4B,U+C4D"
   },
   {
    "file": "NotoSansThaana.woff2",
    "name": "Noto Sans Thaana",
-   "range": "U+780,U+783,U+787-788,U+78B-78C,U+796,U+7A7-7A8,U+7AC,U+7B0"
+   "range": "U+780,U+782-783,U+785-78E,U+790-791,U+796,U+7A6-7A8,U+7AA,U+7AC-7AD,U+7B0"
   },
   {
    "file": "NotoSansThai.woff2",
@@ -285,7 +305,7 @@
   {
    "file": "NotoSerifTibetan.woff2",
    "name": "Noto Serif Tibetan",
-   "range": "U+F0B,U+F40-F42,U+F44,U+F51,U+F56,U+F60-F61,U+F63-F64,U+F66,U+F72,U+F74,U+F7A,U+FB2"
+   "range": "U+F0B,U+F0D,U+F40-F42,U+F44,U+F46,U+F49,U+F51,U+F53-F56,U+F58-F5B,U+F5E-F64,U+F66,U+F68,U+F72,U+F74,U+F7A,U+F7C,U+F99,U+FA9,U+FB1-FB3"
   },
   {
    "file": "NotoSansCJKJP.woff2",

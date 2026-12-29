@@ -161,7 +161,8 @@ function placeCard(p: Place, y: number, all: Place[]) {
     const list = ranked(all), at = list.indexOf(p) + 1;
     const mine = me?.v ? scoreOf(me.v, new Date().getFullYear()) : null;
     rows.unshift({ icon: '🏠', label: L('Would you want to live here?', '¿Querrías vivir aquí?'),
-      value: `${L('{0} out of 100: number {1} of {2} places in {3}', '{0} de 100: el número {1} de {2} lugares en {3}', p.score, at, list.length, dateText(y))}${mine != null && me ? ` · ${L('{0} today: {1}', '{0} hoy: {1}', me.name, mine)}` : ''}` });
+      value: L('{0} out of 100', '{0} de 100', p.score), more: [L('Number {0} of {1} places in {2}', 'El número {0} de {1} lugares en {2}', at, list.length, dateText(y)),
+        ...(mine != null && me ? [L('{0} today: {1}', '{0} hoy: {1}', me.name, mine)] : [])] });
   }
   const notes = t.v.daily ? [two(t.v.daily)] : [];
   const links: { label: string; href?: string; onClick?: () => void }[] = [];

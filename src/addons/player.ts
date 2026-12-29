@@ -75,6 +75,8 @@ export class AddonPlayer {
   }
 
   get busy() { return !!this.quiz || !!this.tour; }
+  /** A quiz is on and its results aren't up yet: no name under the pointer. */
+  get asking() { return !!this.quiz && !this.quiz.done; }
 
   /** The map centres below the card and, on a phone, above the dock and its chips (v0.101.0), as in the app's own
    *  lessons; Time travel's bars set the bottom themselves. */
@@ -211,7 +213,7 @@ export class AddonPlayer {
     }
     if (cur.kind === 'tap' && this.quiz === q) {
       q.labels = { ...r.settings.labels };
-      r.settings.labels = { ...q.labels, countries: false, capitals: false, cities: false };
+      r.settings.labels = { ...q.labels, countries: false, capitals: false, cities: false, seas: false };
       if (r.view.current.kind !== 'globe' && (cur.tap?.world ?? 'earth') === 'earth') this.p.app.setProjection('globe');
     }
     r.requestRender();
@@ -225,7 +227,7 @@ export class AddonPlayer {
     peek.addEventListener('click', () => { q.peek = !q.peek; this.render(); });
     const close = h('button', { type: 'button', class: 'icon-btn sm', 'aria-label': t('close') }, icon(X, 16));
     close.addEventListener('click', () => void this.stopQuiz());
-    // The quiz's music (v0.59.0), when it has some: the same switch as the tours'.
+    // The quiz's music (v0.59.0), when it has some: the background music's own switch.
     let music: HTMLElement | null = null;
     if (soundtrack.has) {
       const on = bgWanted();

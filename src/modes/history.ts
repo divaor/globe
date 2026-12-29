@@ -24,6 +24,7 @@ export interface Loaded { shapes: HShape[]; borders: Line[]; coast: Line[] }
 interface Change { from: number; to: number; appeared: string[]; disappeared: string[]; grew: [string, number][]; shrank: [string, number][]; renamed?: string[][] }
 
 /** The name to show for a polity: today's name on the present-day map, else the historical one. */
+const plain = (s: string) => s.toLowerCase().replace(/[^\p{L}]/gu, '');
 const nameOf = (p: HP) => (lang() === 'es' ? p.ds : undefined) ?? nm(p.d ?? p.n ?? '');
 interface Entity { c: number; first: number; last: number; n: number }
 
@@ -375,7 +376,8 @@ export class HistoryMode {
       ...extra,
       ...(p.rn ? [{ label: L('Formerly', 'Antes'), value: nm(p.rn, p.rns), icon: '✏️' }] : []),
       ...(p.s ? [{ label: L('Under', 'Bajo'), value: p.s, icon: '👑' }] : []),
-      ...(p.p ? [{ label: L('Part of', 'Parte de'), value: p.p, icon: '🧩' }] : []),
+      // Not "part of" itself: the maps write New Spain both Viceroyalty and Vice Royalty.
+      ...(p.p && plain(p.p) !== plain(p.n ?? '') ? [{ label: L('Part of', 'Parte de'), value: p.p, icon: '🧩' }] : []),
       ...(e ? [{ label: L('On the maps', 'En los mapas'), value: `${yl(e.first)} – ${yl(e.last)}`, icon: '📅' }] : []),
       { label: L('Approx. area', 'Superficie aprox.'), value: `${fmtNumber(Math.round(hit.area * 6371 * 6371 / 1000) * 1000)} km²`, icon: '📐' },
       { label: L('Border precision', 'Precisión de la frontera'), value: [L('approximate', 'aproximada'), L('moderate', 'moderada'), L('recognised', 'reconocida')][Math.max(0, Math.min(2, (p.pr || 1) - 1))], icon: '📏' },

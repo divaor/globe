@@ -29,12 +29,17 @@ const FIRST = -500, LAST = 2020;
 
 /** The parts of the world told, each in files of its own that the app loads one by one: the box its places are in, and its sets. */
 export const WORLDS = {
-  europe: { box: [-32, 18, 45, 72.5], sets: ['iberia', 'france-low', 'italy-africa', 'germany-alps', 'north', 'britain-ireland', 'east-balkans'] },
+  europe: { box: [-32, 18, 62, 72.5], sets: ['iberia', 'france-low', 'italy-africa', 'germany-alps', 'north', 'britain-ireland', 'east-balkans', 'east-slavic', 'volga-caucasus'] },
   americas: { box: [-180, -57, -10, 84], sets: ['us-east', 'us-west', 'canada-arctic', 'mexico-central', 'caribbean', 'andes', 'brazil', 'south-cone'] },
   africa: { box: [-26, -41, 66, 43.5], sets: ['nile-horn', 'sahel', 'west-africa', 'gulf-guinea', 'congo-angola', 'east-africa', 'southern-africa', 'levant-arabia', 'anatolia-caucasus'] },
+  asia: { box: [43, -12, 180, 82], sets: ['siberia', 'iran-afghan', 'central-asia', 'pakistan-northwest', 'north-india', 'east-india', 'south-india'] },
 };
 /** The countries each set covers, whole (the Atlantic islands included, the far territories not); "USA:Texas" is one province. */
 const US_WEST = ['Alaska', 'Hawaii', 'Washington', 'Oregon', 'California', 'Nevada', 'Idaho', 'Montana', 'Wyoming', 'Utah', 'Colorado', 'Arizona', 'New Mexico', 'Texas', 'Oklahoma', 'Kansas', 'Nebraska', 'South Dakota', 'North Dakota'].map((s) => `USA:${s}`);
+/** Russia west of the Urals, in two sets; what is left of it is Siberia. */
+const RUS_WEST = ['Pskov', 'Saint Petersburg', 'Bryansk', 'Smolensk', 'Novgorod', 'Leningrad', 'Karelia', 'Autonomous Republic of Crimea', 'Sevastopol', 'Murmansk', 'Kaluga', 'Tver', 'Kursk', 'Oryol', 'Belgorod', 'Tula', 'Moscow', 'Lipetsk', 'Yaroslavl', 'Voronezh', 'Ryazan', 'Vladimir', 'Vologda', 'Tambov', 'Ivanovo', 'Arkhangelsk', 'Kostroma', 'Nenets Autonomous Okrug'].map((s) => `RUS:${s}`);
+const RUS_VOLGA = ['Krasnodar Krai', 'Republic of Adygea', 'Rostov', 'Karachay-Cherkess Republic', 'Kabardino-Balkaria', 'Stavropol Krai', 'Republic of North Ossetia-Alania', 'Volgograd', 'Republic of Mordovia', 'Republic of Ingushetia', 'Republic of Kalmykia', 'Penza', 'Nizhny Novgorod', 'Chechen Republic', 'Republic of Dagestan', 'Saratov', 'Ulyanovsk', 'Chuvash Republic', 'Astrakhan', 'Mari El Republic', 'Samara', 'Kirov', 'Republic of Tatarstan', 'Udmurt Republic', 'Orenburg', 'Komi Republic', 'Bashkortostan', 'Perm Krai'].map((s) => `RUS:${s}`);
+const IND = (l) => l.map((s) => `IND:${s}`);
 export const SETS = {
   iberia: ['ESP', 'PRT', 'AND', 'GIB'],
   'france-low': ['FRA', 'BEL', 'LUX', 'NLD', 'MCO', 'JEY', 'GGY'],
@@ -60,9 +65,18 @@ export const SETS = {
   'southern-africa': ['ZAF', 'LSO', 'SWZ', 'NAM', 'BWA', 'ZWE', 'ZMB', 'MWI', 'MOZ', 'SHN'],
   'levant-arabia': ['SYR', 'LBN', 'ISR', 'PSE', 'JOR', 'IRQ', 'KWT', 'BHR', 'QAT', 'ARE', 'OMN', 'YEM', 'SAU'],
   'anatolia-caucasus': ['TUR', 'CYP', 'ESB', 'WSB', 'GEO', 'ARM', 'AZE'],
+  'east-slavic': ['UKR', 'BLR', ...RUS_WEST],
+  'volga-caucasus': RUS_VOLGA,
+  siberia: ['RUS'],
+  'iran-afghan': ['IRN', 'AFG'],
+  'central-asia': ['KAZ', 'KGZ', 'UZB', 'TKM', 'TJK'],
+  'pakistan-northwest': ['PAK', ...IND(['Jammu and Kashmir', 'Ladakh', 'Himachal Pradesh', 'Punjab', 'Chandigarh', 'Haryana', 'Rajasthan', 'Gujarat', 'Dadra and Nagar Haveli and Daman and Diu'])],
+  'north-india': ['NPL', ...IND(['Delhi', 'Uttarakhand', 'Uttar Pradesh', 'Bihar', 'Jharkhand', 'Madhya Pradesh', 'Chhattisgarh'])],
+  'east-india': ['BGD', 'BTN', ...IND(['West Bengal', 'Odisha', 'Sikkim', 'Assam', 'Meghalaya', 'Tripura', 'Mizoram', 'Manipur', 'Nagaland', 'Arunachal Pradesh', 'Andaman and Nicobar Islands'])],
+  'south-india': ['LKA', 'MDV', 'IOT', ...IND(['Maharashtra', 'Goa', 'Karnataka', 'Kerala', 'Tamil Nadu', 'Puducherry', 'Telangana', 'Andhra Pradesh', 'Lakshadweep'])],
 };
 /** Sets that take a country's provinces but the ones another set names. */
-const BUT = { 'us-east': US_WEST };
+const BUT = { 'us-east': US_WEST, siberia: [...RUS_WEST, ...RUS_VOLGA, 'RUS:Kaliningrad'] };
 const worldOf = (s) => Object.keys(WORLDS).find((w) => WORLDS[w].sets.includes(s));
 const inside = (b, x, y) => x > b[0] && x < b[2] && y > b[1] && y < b[3];
 
@@ -180,7 +194,7 @@ if (!WORDS) for (const s of sets) {
     }
     const home = homeOf(`${w} home`, z.home), court = stepsOf(`${w} court`, z.court), written = stepsOf(`${w} written`, z.written);
     const who = z.who ?? []; let p = -Infinity;
-    if (who.length < 4 || who.length > 9) err(`${w}: ${who.length} notes in who (4 to 9)`);
+    if (who.length < 4 || who.length > 10) err(`${w}: ${who.length} notes in who (4 to 10)`);
     who.forEach((n, i) => { if (!Number.isInteger(n.y) || n.y < p) err(`${w}: who ${i}: year out of order`); p = n.y; text2(`${w} who ${n.y}`, n.t, 190, 230); });
     zones.push({ id: z.id, set: s, name: z.name, adm: z.adm ?? [], at: z.at, home, court, written, who });
   }
@@ -292,18 +306,19 @@ const mixAt = (home, y) => {
 };
 const stepAt = (st, y) => { let r = st[0]?.[1] ?? []; for (const [d, l] of st) if (d <= y) r = l; return r; };
 if (AT != null && !errors.length) for (const z of zones) console.log(`${z.id.padEnd(26)} ${Object.entries(mixAt(z.home, +AT)).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ${v}`).join(', ')}  | court: ${stepAt(z.court, +AT).join(', ') || '-'} | written: ${stepAt(z.written, +AT).join(', ') || '-'}`);
+if (AT != null && !errors.length) process.exit(0); // a question about a date publishes nothing
 
 // ---- Shapes --------------------------------------------------------------------------------------------------------
 // The app's own provinces are drawn with few points. The zones are cut from Natural Earth's own (the file build-base.mjs
 // --download leaves in .cache/ne), found by the same names; a province it doesn't have keeps the app's shape.
 const NE = path.join(ROOT, '.cache/ne/ne_10m_admin_1_states_provinces.geojson');
 /** Countries (or single regions) that were drawn again under the old names: Natural Earth's old ones and the app's new ones don't fit together. */
-const REDRAWN = new Set(['CIV', 'GHA', 'TCD', 'MRT', 'QAT', 'ETH:Gambela']);
+const REDRAWN = new Set(['ESH', 'NPL', 'CIV', 'GHA', 'TCD', 'MRT', 'QAT', 'SDN:North Darfur', 'SDN:West Darfur', 'SDN:Central Darfur', 'SDN:South Darfur', 'SDN:East Darfur', 'ETH:Gambela']);
 function fine() {
   if (!fs.existsSync(NE)) { console.log(`no ${path.relative(ROOT, NE)} (node scripts/data/build-base.mjs --download): the app's coarser provinces are used`); return new Map(); }
   const out = new Map(), str = (v) => (typeof v === 'string' ? v.trim() : ''), iso = { SAH: 'ESH', KOS: 'XKX', ALD: 'ALA', PSX: 'PSE', SDS: 'SSD' };
   for (const f of read(NE).features) {
-    const p = fixProvince(f.properties), c = iso[p.adm0_a3] ?? p.adm0_a3, k = p.iso_3166_2 === 'US-DC' ? DC : [`${c}:${str(p.name_en)}`, `${c}:${str(p.name)}`].find((x) => adm.has(x)) ?? `${c}:${str(p.name_en) || str(p.name)}`;
+    const p = fixProvince(f.properties), c = iso[p.adm0_a3] ?? p.adm0_a3, k = p.iso_3166_2 === 'US-DC' ? DC : str(p.name_en) === 'Federally Administered Tribal Areas' ? 'PAK:Khyber Pakhtunkhwa' : [`${c}:${str(p.name_en)}`, `${c}:${str(p.name)}`].find((x) => adm.has(x)) ?? `${c}:${str(p.name_en) || str(p.name)}`;
     if (!Object.values(WORLDS).some((w) => inside(w.box, p.longitude, p.latitude))) continue;
     if (REDRAWN.has(k)) continue;
     if (!out.has(k)) out.set(k, []); out.get(k).push(...(f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates));

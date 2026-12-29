@@ -256,21 +256,23 @@ function times(a: number, b: number): string {
 /** The rows of a polity's life card at a date, against home today (`home`, its name). */
 export function lifeRows(t: LifeThen, y: number, home: { name: string; v: ReturnType<typeof todayOf> } | null): InfoRow[] {
   const v = t.v, h = home?.v ?? null, rows: InfoRow[] = [];
-  const vs = (now: string) => (home ? L('{0} today: {1}', '{0} hoy: {1}', home.name, now) : '');
+  /** The same at home today, on a line of its own under the value. */
+  const vs = (now: string) => (home ? [L('{0} today: {1}', '{0} hoy: {1}', home.name, now)] : []);
   if (v.life != null) {
-    const adult = v.adult != null && y < 1900 ? L('; who reached 15 lived to about {0}', '; quien llegaba a los 15 vivía hasta unos {0}', v.adult) : '';
-    rows.push({ icon: '❤️', label: L('Life expectancy at birth', 'Esperanza de vida al nacer'), value: `${L('About {0} years', 'Unos {0} años', Math.round(v.life))}${adult}${h?.life != null ? ` · ${vs(L('{0} years', '{0} años', Math.round(h.life)))}` : ''}` });
+    rows.push({ icon: '❤️', label: L('Life expectancy at birth', 'Esperanza de vida al nacer'), value: L('About {0} years', 'Unos {0} años', Math.round(v.life)),
+      more: [...(v.adult != null && y < 1900 ? [L('Those who reached 15 lived to about {0}', 'Quien llegaba a los 15 vivía hasta unos {0}', v.adult)] : []),
+        ...(h?.life != null ? vs(L('{0} years', '{0} años', Math.round(h.life))) : [])] });
   }
-  if (v.child != null) rows.push({ icon: '👶', label: L('Children dying before 5', 'Niños que morían antes de los 5'), value: `${L('About {0} in 100', 'Unos {0} de cada 100', Math.round(v.child))}${h?.child != null ? ` · ${vs(fmtNumber(h.child, h.child < 10 ? 1 : 0))}` : ''}` });
-  if (v.gdp != null) rows.push({ icon: '💰', label: L('Income per person', 'Ingreso por persona'), value: `${money(v.gdp)}${h?.gdp != null ? ` · ${vs(money(h.gdp))} (${times(v.gdp, h.gdp)})` : ''}` });
+  if (v.child != null) rows.push({ icon: '👶', label: L('Children dying before 5', 'Niños que morían antes de los 5'), value: L('About {0} in 100', 'Unos {0} de cada 100', Math.round(v.child)), more: h?.child != null ? vs(fmtNumber(h.child, h.child < 10 ? 1 : 0)) : [] });
+  if (v.gdp != null) rows.push({ icon: '💰', label: L('Income per person', 'Ingreso por persona'), value: money(v.gdp), more: h?.gdp != null ? vs(`${money(h.gdp)} (${times(v.gdp, h.gdp)})`) : [] });
   if (v.foodText || v.food) rows.push({ icon: '🍞', label: L('What people ate', 'Qué se comía'), value: v.foodText ? two(v.foodText) : foodName(v.food!) });
   const gov = v.govText ? two(v.govText) : v.gov ? govName(v.gov) : t.regime != null ? govName(`regime-${t.regime}`) : '';
   if (gov) rows.push({ icon: '🏛️', label: L('Government', 'Gobierno'), value: gov });
   if (v.langs?.length) rows.push({ icon: '🗣️', label: L('Languages', 'Idiomas'), value: `${v.langs.map(two).join(', ')}${v.family ? ` (${familyName(v.family)})` : ''}` });
   if (v.beliefs) rows.push({ icon: '🙏', label: L('Beliefs', 'Creencias'), value: two(v.beliefs) });
-  if (v.literacy != null) rows.push({ icon: '📖', label: L('Could read', 'Sabían leer'), value: `${L('About {0}%', 'Cerca del {0} %', Math.round(v.literacy))}${h?.literacy != null ? ` · ${vs(`${Math.round(h.literacy)} %`)}` : ''}` });
+  if (v.literacy != null) rows.push({ icon: '📖', label: L('Could read', 'Sabían leer'), value: L('About {0}%', 'Cerca del {0} %', Math.round(v.literacy)), more: h?.literacy != null ? vs(`${Math.round(h.literacy)} %`) : [] });
   if (v.unfree != null && v.unfree >= 3) rows.push({ icon: '⛓️', label: L('Enslaved or serfs', 'Esclavos o siervos'), value: L('About {0}% of the people', 'Cerca del {0} % de la gente', Math.round(v.unfree)) });
-  if (v.height != null) rows.push({ icon: '📏', label: L('Height of men', 'Estatura de los hombres'), value: `${L('About {0} cm', 'Unos {0} cm', Math.round(v.height))}${h?.height != null ? ` · ${vs(`${Math.round(h.height)} cm`)}` : ''}` });
+  if (v.height != null) rows.push({ icon: '📏', label: L('Height of men', 'Estatura de los hombres'), value: L('About {0} cm', 'Unos {0} cm', Math.round(v.height)), more: h?.height != null ? vs(`${Math.round(h.height)} cm`) : [] });
   if (v.women) rows.push({ icon: '👩', label: L('Women', 'Las mujeres'), value: two(v.women) });
   if (v.pop != null && !t.data) rows.push({ icon: '👥', label: L('People', 'Personas'), value: L('About {0} (an estimate)', 'Unos {0} (una estimación)', fmtNumber(roundTwo(v.pop))) });
   return rows;

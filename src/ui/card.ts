@@ -140,7 +140,7 @@ export class CountryCard {
     add(this.body,
       this.picture?.el ?? null,
       h('div', { class: 'card-head' }, h('span', { class: 'flag-emoji' }, iconText), h('div', null, h('div', { class: 'card-title' }, title), subEl)),
-      h('div', { class: 'rows' }, rows.map(rowEl)),
+      rowsEl(rows),
       extra ?? null,
       ...notes.map((n) => h('p', { class: 'card-note' }, n)),
       actions);
@@ -191,11 +191,9 @@ export class CountryCard {
     if (m.type && /dependency|indeterminate|disputed|lease/i.test(m.type) && m.sov && m.sov !== m.n) rows.push({ label: t('sovereign'), value: m.sov, icon: '🔗' });
     for (const fn of this.extraRows) { const r = fn(id); if (r) rows.push(...r); }
 
-    const filterRows = filterInfo.map(rowEl);
     const shown = new Set(filterInfo.map((r) => r.label));
     const keep = rows.filter((r) => !shown.has(r.label));
     rows.length = 0; rows.push(...keep);
-    const pickEls = pickInfo.map(rowEl);
 
     const wiki = wikiSearch(name);
     const fly = h('button', { type: 'button', class: 'pill' }, icon(Navigation, 16), t('flyTo'));
@@ -212,9 +210,9 @@ export class CountryCard {
     add(this.body,
       less,
       h('div', { class: 'card-head' }, flag, h('div', null, h('div', { class: 'card-title' }, name), h('div', { class: 'card-sub' }, `${t(`cont.${m.ct}`)} · ${subregion(m.sr)}`))),
-      filterRows.length ? h('div', { class: 'rows filter-rows' }, filterRows) : null,
-      pickEls.length ? h('div', { class: 'rows pick-rows' }, pickEls) : null,
-      h('div', { class: 'rows' }, rows.map(rowEl)),
+      filterInfo.length ? rowsEl(filterInfo, 'filter-rows') : null,
+      pickInfo.length ? rowsEl(pickInfo, 'pick-rows') : null,
+      rowsEl(rows),
       actions,
     );
     this.el.hidden = false;
@@ -249,8 +247,18 @@ export class CountryCard {
   }
 }
 
+/**
+ * A row of a card (v0.113.0): a short value at the end of its label's line; one that doesn't fit there goes under the
+ * label, across the card (main.css does that); a sentence reads as text, not in bold.
+ */
 function rowEl(r: InfoRow): HTMLElement {
-  return h('div', { class: 'row' }, h('span', { class: 'row-icon' }, r.icon ?? '•'), h('span', { class: 'row-label' }, r.label), h('span', { class: 'row-value' }, r.value));
+  return h('div', { class: 'row' }, h('span', { class: 'row-icon' }, r.icon ?? '•'), h('span', { class: 'row-label' }, r.label),
+    h('span', { class: `row-value${r.value.length > 40 ? ' text' : ''}` }, r.value), ...(r.more ?? []).map((x) => h('span', { class: 'row-more' }, x)));
+}
+/** The rows of a card, with a line between them when some take more than one. */
+function rowsEl(rows: InfoRow[], cls = ''): HTMLElement {
+  const tall = rows.some((r) => r.more?.length || r.label.length + r.value.length > 40);
+  return h('div', { class: `rows${cls ? ` ${cls}` : ''}${tall ? ' lined' : ''}` }, rows.map(rowEl));
 }
 
 export { tx };
