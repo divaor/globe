@@ -5411,16 +5411,19 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
     return d.page.evaluate(() => { const t = document.querySelector('.tooltip'); return { tip: t && !t.hidden ? t.textContent : '', hover: window.atlas.app.renderer.hover }; });
   };
   const seen = {};
-  for (const k of ['find', 'daily', 'capital']) {
-    await d.page.evaluate((x) => window.atlas.learn['startQuiz'](x, 'world'), k);
+  for (const k of ['find', 'daily', 'capital', 'region']) {
+    await d.page.evaluate((x) => window.atlas.learn['startQuiz'](x, x === 'region' ? 'MEX' : 'world'), k);
     await d.page.waitForFunction(() => !!window.atlas.learn.quiz, null, { timeout: 20000 }).catch(() => {});
     await d.page.waitForTimeout(1200);
     await d.page.evaluate(() => window.atlas.app.renderer.view.flyTo({ lon: -102, lat: 23.5, zoom: 3 }, 1)); await d.page.waitForTimeout(500);
-    seen[k] = await over();
+    seen[k] = { ...await over(), seas: await d.page.evaluate(() => window.atlas.app.renderer.settings.labels.seas) };
     await d.page.evaluate(() => window.atlas.learn['stopQuiz']()); await d.page.waitForTimeout(800);
   }
   const free = await over();
   check(Object.values(seen).every((x) => x.tip === '' && x.hover === 'MEX') && /Mexico/.test(free.tip), `on a computer: no name under the pointer during a quiz either (${Object.entries(seen).map(([k, x]) => `${k}: "${x.tip}", ${x.hover} outlined`).join('; ')}); after it: "${free.tip}"`);
+  // Nor the seas' names where a country is to be found (the Gulf of Oman); they stay where the answer is picked, and after.
+  const seasAfter = await d.page.evaluate(() => window.atlas.app.renderer.settings.labels.seas);
+  check(!seen.find.seas && !seen.region.seas && seen.capital.seas && seasAfter, `the seas' names: find ${seen.find.seas}, states ${seen.region.seas}, capital ${seen.capital.seas}, after the quizzes ${seasAfter}`);
   await d.ctx.close();
 
   // In Spanish.
@@ -8166,12 +8169,20 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const menu = await F(() => { const f = document.querySelector('[data-fold="quiz:pack:smoke-pack"]'); return { quiz: !!f?.open && !!f.querySelector('.fold-head .custom-tag') && !!f.querySelector('[data-addon-quiz="smoke-pack:basics"]'), daily: !!f?.querySelector('[data-addon-daily="smoke-pack:day"]') }; });
   await page.click('[data-addon-quiz="smoke-pack:basics"]');
   const tapAt = async (lon, lat) => { const p = await F(([lo, la]) => window.atlas.app.renderer.view.project(lo, la), [lon, lat]); if (p) await page.mouse.click(p[0], p[1]); };
+  let under = null;
   const round = [];
   for (let i = 0; i < 4; i++) {
     await wait(i === 2 ? 2600 : 1600);
     const q = await F(() => document.querySelector('.addon-card .quiz-q')?.textContent ?? '');
     if (/Goldberg/.test(q)) await page.click('.addon-card [data-addon-opt="Bach"]');
-    else if (/Vienna/.test(q)) { await F(() => window.atlas.app.renderer.view.flyTo({ lon: 16.37, lat: 48.21, zoom: 4 }, 1)); await wait(500); await tapAt(16.5, 48.1); }
+    else if (/Vienna/.test(q)) {
+      await F(() => window.atlas.app.renderer.view.flyTo({ lon: 16.37, lat: 48.21, zoom: 4 }, 1)); await wait(500);
+      // No name under the mouse and no seas' names while it asks for a place (v0.113.0).
+      const at = await F(() => { const v = window.atlas.app.renderer.view, r = window.atlas.app.renderer.canvasRect(), p = v.project(15, 47.5); return [r.left + p[0], r.top + p[1]]; });
+      await page.mouse.move(at[0] - 10, at[1]); await wait(200); await page.mouse.move(at[0], at[1]); await wait(400);
+      under = await F(() => { const e = document.querySelector('.tooltip'), r = window.atlas.app.renderer; return { tip: e && !e.hidden ? e.textContent : '', hover: r.hover, seas: r.settings.labels.seas }; });
+      await tapAt(16.5, 48.1);
+    }
     else if (/Apollo/.test(q)) { const w = await F(() => window.atlas.space.surface.id); round.push(w); await F(() => window.atlas.app.renderer.view.flyTo({ lon: 23.47, lat: 0.67, zoom: 2 }, 1)); await wait(600); await tapAt(23.5, 0.8); }
     else if (/born first/.test(q)) for (const name of ['Bach', 'Mozart', 'Chopin']) await F((n) => [...document.querySelectorAll('.addon-card [data-addon-order]')].find((b) => b.textContent.includes(n))?.click(), name);
     round.push(await F(() => document.querySelector('.addon-card [data-addon-fb]')?.dataset.addonFb ?? 'none'));
@@ -8179,6 +8190,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   }
   await wait(800);
   const result = await F(() => ({ score: document.querySelector('.addon-card .result-score')?.textContent ?? '', p: JSON.parse(localStorage.getItem('atlas-addons:progress') || '{}')['smoke-pack'] }));
+  check(under?.tip === '' && under.hover === 'AUT' && !under.seas, `a pack's quiz that asks for a place: "${under?.tip}" under the mouse (${under?.hover} outlined), the seas' names ${under?.seas ? 'shown' : 'hidden'}`);
   check(menu.quiz && menu.daily && round.filter((x) => x === 'ok').length === 4 && round.includes('moon') && result.score.startsWith('4') && result.p?.quizzes?.basics?.best === 4 && result.p.worlds.includes('moon') && result.p.badges.first,
     `Learn → Quiz: Custom quizzes and the daily; a choice, a tap on the Earth, a tap on the Moon (shown with no names) and an order, all right (${round.join(', ')}), the result 4/4 kept, the Moon visited and an achievement earned`);
   await page.click('.addon-card [data-addon-done]');

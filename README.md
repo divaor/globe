@@ -1408,7 +1408,8 @@ A backup made as Atlas Globe still opens.
   each ending with every answer and its picture; two games of time:
   Put them in order (four things from the stories, oldest first, then shown in order with their dates and pins on the
   map) and Time detective (a map of old borders with no names: which of four years is it from?); while a quiz
-  is on, a mouse over the map outlines the country without naming it (v0.113.0); a daily challenge
+  is on, a mouse over the map outlines the country without naming it, and the quizzes that ask you to find a country or
+  a state hide the seas' names too (v0.113.0); a daily challenge
   of eight questions, the same for everyone each day, with a streak and a result to share (every quiz puts the
   filters away while it is on, so their names give nothing away, and brings them back after); your progress, with right
   answers, day streaks and badges for six subjects, the daily challenge and the tours (kept in this browser);

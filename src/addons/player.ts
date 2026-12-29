@@ -213,7 +213,7 @@ export class AddonPlayer {
     }
     if (cur.kind === 'tap' && this.quiz === q) {
       q.labels = { ...r.settings.labels };
-      r.settings.labels = { ...q.labels, countries: false, capitals: false, cities: false };
+      r.settings.labels = { ...q.labels, countries: false, capitals: false, cities: false, seas: false };
       if (r.view.current.kind !== 'globe' && (cur.tap?.world ?? 'earth') === 'earth') this.p.app.setProjection('globe');
     }
     r.requestRender();

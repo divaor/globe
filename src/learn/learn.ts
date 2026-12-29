@@ -755,7 +755,9 @@ export class Learn {
     }
     if (this.space?.active) await this.space.exit();
     const hide = MAP_QUIZZES.includes(kind);
-    this.app.renderer.settings.labels = hide ? { ...q.savedLabels, countries: false, capitals: false, cities: false } : { ...q.savedLabels };
+    // The seas' names too (v0.113.0): the Gulf of Oman or the Sea of Japan would point at the country asked for.
+    const seas = q.savedLabels.seas && (!hide || kind === 'detective');
+    this.app.renderer.settings.labels = hide ? { ...q.savedLabels, countries: false, capitals: false, cities: false, seas } : { ...q.savedLabels };
     this.hideRegionNames(hide);
     if (hide && this.app.renderer.view.current.kind !== 'globe') this.app.setProjection('globe');
     if (kind === 'detective' && cur?.det) {
@@ -860,7 +862,7 @@ export class Learn {
     const pick = shuffle(list.slice());
     const qs: Q[] = (all ? pick : pick.slice(0, 10)).map((r) => ({ id: r.id }));
     const labels = { ...this.app.renderer.settings.labels };
-    Object.assign(this.app.renderer.settings.labels, { countries: false, capitals: false, cities: false });
+    Object.assign(this.app.renderer.settings.labels, { countries: false, capitals: false, cities: false, seas: false });
     this.hideRegionNames(true);
     this.regions = { a3, list };
     this.focusRegion = null;
