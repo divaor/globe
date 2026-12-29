@@ -62,6 +62,7 @@ const BLOCKS = [
   [0x03e2, 0x03ef, 'NotoSansCoptic'], [0x2c80, 0x2cff, 'NotoSansCoptic'], [0x2d30, 0x2d7f, 'NotoSansTifinagh'],
   [0xa000, 0xa4cf, 'NotoSansYi'], [0xa500, 0xa63f, 'NotoSansVai'],
   [0xa6a0, 0xa6ff, 'NotoSansBamum'], [0x16800, 0x16a3f, 'NotoSansBamum'], [0xa840, 0xa87f, 'NotoSansPhagsPa'],
+  [0xaae0, 0xaaff, 'NotoSansMeeteiMayek'], [0xabc0, 0xabff, 'NotoSansMeeteiMayek'],
   [0x10000, 0x100ff, 'NotoSansLinearB'], [0x10300, 0x1032f, 'NotoSansOldItalic'], [0x10330, 0x1034f, 'NotoSansGothic'],
   [0x10380, 0x1039f, 'NotoSansUgaritic'], [0x103a0, 0x103df, 'NotoSansOldPersian'], [0x10480, 0x104af, 'NotoSansOsmanya'],
   [0x10600, 0x1077f, 'NotoSansLinearA'], [0x10800, 0x1083f, 'NotoSansCypriot'], [0x10840, 0x1085f, 'NotoSansImperialAramaic'],
@@ -97,13 +98,13 @@ const displayName = (font) => (font.startsWith('cjk:') ? `Noto Sans CJK ${font.s
  */
 function collect() {
   const texts = [];
-  const walk = (v, where) => {
-    if (typeof v === 'string') { texts.push([v, where, false]); return; }
-    if (Array.isArray(v)) v.forEach((x, i) => walk(x, `${where}[${i}]`));
+  const walk = (v, where, strict = false) => {
+    if (typeof v === 'string') { texts.push([v, where, strict]); return; }
+    if (Array.isArray(v)) v.forEach((x, i) => walk(x, `${where}[${i}]`, strict));
     else if (v && typeof v === 'object') {
       if (typeof v.sample?.text === 'string') texts.push([v.sample.text, `${where}.sample`, true]);
       if (typeof v.icon === 'string' && v.name) texts.push([v.icon, `${where}.icon`, true]);
-      for (const [k, x] of Object.entries(v)) if (k !== 'sample' && k !== 'icon') walk(x, `${where}.${k}`);
+      for (const [k, x] of Object.entries(v)) if (k !== 'sample' && k !== 'icon') walk(x, `${where}.${k}`, strict);
     }
   };
   for (const dir of fs.readdirSync(path.join(ROOT, 'scripts/data'))) {
@@ -117,9 +118,9 @@ function collect() {
       try { walk(JSON.parse(fs.readFileSync(path.join(d, f), 'utf8')), `${dir}/${f}`); } catch { /* not a story */ }
     }
   }
-  // The languages' lines, words and texts in their own scripts (v0.110.0), one folder deeper.
+  // The languages' lines, words and texts in their own scripts (v0.110.0), one folder deeper. All of it must have a font.
   for (const d of fs.readdirSync(path.join(ROOT, 'scripts/data/tongues'), { withFileTypes: true }).filter((x) => x.isDirectory())) {
-    for (const f of fs.readdirSync(path.join(ROOT, 'scripts/data/tongues', d.name)).filter((x) => x.endsWith('.json')).sort()) walk(JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/data/tongues', d.name, f), 'utf8')), `tongues/${d.name}/${f}`);
+    for (const f of fs.readdirSync(path.join(ROOT, 'scripts/data/tongues', d.name)).filter((x) => x.endsWith('.json')).sort()) walk(JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/data/tongues', d.name, f), 'utf8')), `tongues/${d.name}/${f}`, true);
   }
   // What countries call themselves, on the map and on every card (v0.102.0): all of it must have a font.
   for (const [id, l] of Object.entries(JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/data/ownnames/names.json'), 'utf8')).names)) for (const e of l) texts.push([e.name, `ownnames ${id}`, true]);
