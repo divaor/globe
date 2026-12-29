@@ -26,6 +26,7 @@ import { rewindTopology } from './winding.mjs';
 import { fixCountries, fixPlaces } from './ne-fixes.mjs';
 import { feature } from 'topojson-client';
 import { downloadUpdates, updateProvinces, provinceFinder, UPDATES } from './admin1-updates.mjs';
+import { cityRegion, fixProvince, provinceAt } from './region-fixes.mjs';
 import { wholeTopology, wholeMeta, wholeAdmin1, wholeCities } from './whole-countries.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
@@ -243,7 +244,7 @@ async function cities() {
   // In the countries whose provinces were updated (v0.47.0), a city's state is the one it lies in, by the dataset's own
   // detailed lines (else by the built shapes: admin1-updates.mjs).
   const topo = await readJSON(path.join(BASE, 'admin1.json'));
-  const provinceOf = provinceFinder(feature(topo, topo.objects.admin1).features);
+  const provinceOf = provinceFinder(feature(topo, topo.objects.admin1).features), at = provinceAt(topo);
   const rows = [];
   for (const f of fc.features) {
     const p = f.properties;
@@ -258,7 +259,7 @@ async function cities() {
     if (re) p.NAME_ES = re[1];
     // Western Sahara's towns are its own (v0.43.6), in its one region, as on the map.
     const ws = inWesternSahara(countryId(p.ADM0_A3), lon, lat);
-    const a1 = ws ? 'Western Sahara' : UPDATES[countryId(p.ADM0_A3)] ? provinceOf(countryId(p.ADM0_A3), lon, lat) : p.ADM1NAME;
+    const a1 = ws ? 'Western Sahara' : UPDATES[countryId(p.ADM0_A3)] ? provinceOf(countryId(p.ADM0_A3), lon, lat) : cityRegion(countryId(p.ADM0_A3), name, lon, lat, p.ADM1NAME, at);
     rows.push([round(lon), round(lat), name, p.NAME_ES && p.NAME_ES !== name ? p.NAME_ES : 0,
       p.POP_MAX || 0, Math.round((p.MIN_ZOOM || 10) * 10) / 10, cap, flags, ws ? 'ESH' : countryId(p.ADM0_A3),
       p.TIMEZONE || 0, a1 || 0]);
@@ -275,6 +276,7 @@ async function cities() {
 async function admin1() {
   await countryIds();
   const file = await prep('ne_10m_admin_1_states_provinces', (p) => {
+    fixProvince(p);
     const n = str(p.name_en) || str(p.name), re = RENAMED[n];
     return {
       n: re ? re[0] : n, es: re ? re[1] : str(p.name_es) || str(p.name_en) || str(p.name),

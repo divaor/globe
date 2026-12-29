@@ -18,6 +18,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import mapshaper from 'mapshaper';
 import { rewindTopology } from './winding.mjs';
+import { fixProvince } from './region-fixes.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const SRC = path.join(ROOT, '.cache/ne/ne_10m_admin_1_states_provinces.geojson');
@@ -165,6 +166,7 @@ async function main() {
     for (const f of fc.features) {
       const p = f.properties;
       if (p.adm0_a3 !== a3 || !f.geometry) continue;
+      fixProvince(p);
       let en = str(p.name_en) || str(p.name);
       if (!en || cfg.drop?.includes(en) || (cfg.keep && !cfg.keep(p))) continue;
       let es = str(p.name_es) || en;
