@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 10034,
+ "count": 10035,
  "messages": [
   {
    "en": " (below sea level)",
@@ -1370,7 +1370,7 @@
    "en": "A colour here often stands for a family of many languages, not for one: there were more than a thousand. The newcomers’ epidemics, wars and forced labour killed most people within a few generations, and nobody counted them. The shares follow those who were left.",
    "es": "Aquí un color suele ser una familia de muchas lenguas, no una sola: había más de mil. Las epidemias, las guerras y el trabajo forzado que trajeron los recién llegados mataron a la mayoría de la gente en pocas generaciones, y nadie los contó. Las partes son las de quienes quedaron.",
    "where": [
-    "src/tongues/panel.ts:326"
+    "src/tongues/panel.ts:327"
    ]
   },
   {
@@ -3464,7 +3464,7 @@
    "en": "A tree is a simplification: languages part little by little, and neighbours keep borrowing from each other.",
    "es": "Un árbol simplifica: las lenguas se separan poco a poco y las vecinas siguen prestándose palabras.",
    "where": [
-    "src/tongues/panel.ts:594"
+    "src/tongues/panel.ts:595"
    ]
   },
   {
@@ -5207,7 +5207,7 @@
    "en": "All languages",
    "es": "Todas las lenguas",
    "where": [
-    "src/tongues/panel.ts:518"
+    "src/tongues/panel.ts:519"
    ]
   },
   {
@@ -7285,7 +7285,7 @@
    "es": "En la corte",
    "where": [
     "src/tongues/panel.ts:276",
-    "src/tongues/panel.ts:444"
+    "src/tongues/panel.ts:445"
    ]
   },
   {
@@ -7321,7 +7321,7 @@
    "es": "En casa",
    "where": [
     "src/tongues/panel.ts:276",
-    "src/tongues/panel.ts:437"
+    "src/tongues/panel.ts:438"
    ]
   },
   {
@@ -7349,7 +7349,7 @@
    "en": "At home through the ages",
    "es": "En casa a través de los siglos",
    "where": [
-    "src/tongues/panel.ts:412"
+    "src/tongues/panel.ts:413"
    ]
   },
   {
@@ -15670,7 +15670,7 @@
    "en": "Each line runs from when a language parted from its mother to when it was last spoken. Move the date, or press Play, and the tree grows; tap a language to follow it.",
    "es": "Cada línea va desde que una lengua se separó de su madre hasta que se dejó de hablar. Mueve la fecha o toca Reproducir y el árbol crece; toca una lengua para seguirla.",
    "where": [
-    "src/tongues/panel.ts:593"
+    "src/tongues/panel.ts:594"
    ]
   },
   {
@@ -17354,7 +17354,7 @@
    "en": "Explore its languages",
    "es": "Explorar sus lenguas",
    "where": [
-    "src/tongues/panel.ts:495"
+    "src/tongues/panel.ts:496"
    ]
   },
   {
@@ -19762,7 +19762,7 @@
    "en": "From it came",
    "es": "De ella nacieron",
    "where": [
-    "src/tongues/panel.ts:577"
+    "src/tongues/panel.ts:578"
    ]
   },
   {
@@ -20546,7 +20546,7 @@
    "en": "Germanic",
    "es": "Germánicas",
    "where": [
-    "src/tongues/panel.ts:590"
+    "src/tongues/panel.ts:591"
    ]
   },
   {
@@ -23154,7 +23154,7 @@
    "en": "How it sounded: {0}",
    "es": "Cómo sonaba: {0}",
    "where": [
-    "src/tongues/panel.ts:537"
+    "src/tongues/panel.ts:538"
    ]
   },
   {
@@ -24743,7 +24743,7 @@
    "en": "In the Americas, only the Maya and a few of their neighbours wrote down their languages before 1492. For the rest, the map before then follows what linguists work out from today’s languages, what archaeologists find and what each people tells of its own past. Where no one can tell, it says “A language nobody wrote down”.",
    "es": "En América, solo los mayas y unos pocos vecinos escribieron sus lenguas antes de 1492. Para las demás, el mapa anterior a esa fecha sigue lo que los lingüistas deducen de las lenguas de hoy, lo que encuentran los arqueólogos y lo que cada pueblo cuenta de su pasado. Donde nadie puede saberlo, dice “Una lengua que nadie escribió”.",
    "where": [
-    "src/tongues/panel.ts:325"
+    "src/tongues/panel.ts:326"
    ]
   },
   {
@@ -25335,7 +25335,7 @@
    "es": "Por escrito",
    "where": [
     "src/tongues/panel.ts:276",
-    "src/tongues/panel.ts:444"
+    "src/tongues/panel.ts:445"
    ]
   },
   {
@@ -26018,7 +26018,7 @@
     "src/customs/panel.ts:213",
     "src/religions/panel.ts:97",
     "src/tongues/panel.ts:143",
-    "src/tongues/panel.ts:429"
+    "src/tongues/panel.ts:430"
    ]
   },
   {
@@ -26060,7 +26060,7 @@
    "en": "It grew out of",
    "es": "Nació de",
    "where": [
-    "src/tongues/panel.ts:577"
+    "src/tongues/panel.ts:578"
    ]
   },
   {
@@ -26481,7 +26481,7 @@
    "en": "Its forms on this map",
    "es": "Sus formas en este mapa",
    "where": [
-    "src/tongues/panel.ts:542"
+    "src/tongues/panel.ts:543"
    ]
   },
   {
@@ -26546,7 +26546,7 @@
    "en": "Its nearest sisters",
    "es": "Sus hermanas más cercanas",
    "where": [
-    "src/tongues/panel.ts:577"
+    "src/tongues/panel.ts:578"
    ]
   },
   {
@@ -26704,7 +26704,7 @@
    "en": "Its whole history, step by step",
    "es": "Toda su historia, paso a paso",
    "where": [
-    "src/tongues/panel.ts:468"
+    "src/tongues/panel.ts:469"
    ]
   },
   {
@@ -27892,7 +27892,7 @@
    "en": "Languages never had sharp borders: one village understood the next, all the way from Lisbon to Naples. The zones are made of today’s provinces, cut where a well-known language line ran.",
    "es": "Las lenguas nunca tuvieron fronteras nítidas: un pueblo entendía al siguiente, desde Lisboa hasta Nápoles. Las zonas están hechas de las provincias de hoy, cortadas donde pasaba una línea lingüística conocida.",
    "where": [
-    "src/tongues/panel.ts:323"
+    "src/tongues/panel.ts:324"
    ]
   },
   {
@@ -27910,6 +27910,13 @@
    ]
   },
   {
+   "en": "Languages that very few people speak are not listed: they are counted with the main one. So in today’s big cities, where people speak hundreds of languages, the main one looks somewhat bigger than it is.",
+   "es": "Las lenguas que habla muy poca gente no aparecen: se cuentan con la principal. Por eso, en las grandes ciudades de hoy, donde se hablan cientos de lenguas, la principal parece algo mayor de lo que es.",
+   "where": [
+    "src/tongues/panel.ts:323"
+   ]
+  },
+  {
    "en": "Languages through time",
    "es": "Las lenguas en el tiempo",
    "where": [
@@ -27924,7 +27931,7 @@
    "en": "Languages, {0}",
    "es": "Lenguas, {0}",
    "where": [
-    "src/tongues/panel.ts:494"
+    "src/tongues/panel.ts:495"
    ]
   },
   {
@@ -34211,7 +34218,7 @@
    "en": "No one went to bed speaking Latin and woke up speaking Spanish. The map changes the name around 750, but people only noticed that their speech and the Latin of the books had become two languages between about 800 and 1200.",
    "es": "Nadie se acostó hablando latín y se despertó hablando español. El mapa cambia el nombre hacia 750, pero la gente solo notó que su habla y el latín de los libros ya eran dos lenguas entre 800 y 1200, más o menos.",
    "where": [
-    "src/tongues/panel.ts:328"
+    "src/tongues/panel.ts:329"
    ]
   },
   {
@@ -34389,7 +34396,7 @@
    "en": "No words of it are left that we can show.",
    "es": "No quedan palabras suyas que podamos mostrar.",
    "where": [
-    "src/tongues/panel.ts:537"
+    "src/tongues/panel.ts:538"
    ]
   },
   {
@@ -34495,7 +34502,7 @@
    "es": "Que se sepa, aquí todavía no vivía nadie.",
    "where": [
     "src/religions/panel.ts:350",
-    "src/tongues/panel.ts:434"
+    "src/tongues/panel.ts:435"
    ]
   },
   {
@@ -35046,7 +35053,7 @@
    "en": "Not found in any text: worked out by linguists.",
    "es": "No aparecen en ningún texto: las dedujeron los lingüistas.",
    "where": [
-    "src/tongues/panel.ts:455"
+    "src/tongues/panel.ts:456"
    ]
   },
   {
@@ -35425,14 +35432,14 @@
    "en": "Nothing that we know of",
    "es": "Nada, que se sepa",
    "where": [
-    "src/tongues/panel.ts:435"
+    "src/tongues/panel.ts:436"
    ]
   },
   {
    "en": "Nothing that we know of.",
    "es": "Nada, que se sepa.",
    "where": [
-    "src/tongues/panel.ts:367"
+    "src/tongues/panel.ts:368"
    ]
   },
   {
@@ -37342,7 +37349,7 @@
    "en": "Other languages",
    "es": "Otras lenguas",
    "where": [
-    "src/tongues/panel.ts:464"
+    "src/tongues/panel.ts:465"
    ]
   },
   {
@@ -41844,7 +41851,7 @@
    "en": "Romance",
    "es": "Romances",
    "where": [
-    "src/tongues/panel.ts:590"
+    "src/tongues/panel.ts:591"
    ]
   },
   {
@@ -43372,7 +43379,7 @@
     "src/customs/me.ts:93",
     "src/customs/panel.ts:254",
     "src/learn/learn.ts:2774",
-    "src/tongues/panel.ts:354"
+    "src/tongues/panel.ts:355"
    ]
   },
   {
@@ -47493,7 +47500,7 @@
    "en": "Tap a language to see where it was spoken at any date, how it sounded in each of its ages, and which words changed.",
    "es": "Toca una lengua para ver dónde se hablaba en cualquier fecha, cómo sonaba en cada una de sus épocas y qué palabras cambiaron.",
    "where": [
-    "src/tongues/panel.ts:504"
+    "src/tongues/panel.ts:505"
    ]
   },
   {
@@ -47571,7 +47578,7 @@
    "en": "Tap a place on the map: who lived there, what they spoke, and the words you would have heard.",
    "es": "Toca un lugar del mapa: quién vivía allí, qué hablaba y las palabras que habrías oído.",
    "where": [
-    "src/tongues/panel.ts:398"
+    "src/tongues/panel.ts:399"
    ]
   },
   {
@@ -52856,7 +52863,7 @@
    "en": "The languages of {0} through time",
    "es": "Las lenguas de {0} a lo largo del tiempo",
    "where": [
-    "src/tongues/panel.ts:464"
+    "src/tongues/panel.ts:465"
    ]
   },
   {
@@ -54261,7 +54268,7 @@
    "en": "The same words through the ages",
    "es": "Las mismas palabras a través de los siglos",
    "where": [
-    "src/tongues/panel.ts:543"
+    "src/tongues/panel.ts:544"
    ]
   },
   {
@@ -55876,7 +55883,7 @@
    "en": "These are the words as they are said now: nobody wrote down how they sounded then.",
    "es": "Estas son las palabras como se dicen ahora: nadie anotó cómo sonaban entonces.",
    "where": [
-    "src/tongues/panel.ts:454"
+    "src/tongues/panel.ts:455"
    ]
   },
   {
@@ -56327,7 +56334,7 @@
    "en": "This map starts in 500 BC.",
    "es": "Este mapa empieza en 500 a. C.",
    "where": [
-    "src/tongues/panel.ts:353"
+    "src/tongues/panel.ts:354"
    ]
   },
   {
@@ -60980,7 +60987,7 @@
    "en": "What you would have heard: {0}",
    "es": "Lo que habrías oído: {0}",
    "where": [
-    "src/tongues/panel.ts:425"
+    "src/tongues/panel.ts:426"
    ]
   },
   {
@@ -63246,7 +63253,7 @@
    "es": "Quién vivía aquí",
    "where": [
     "src/then/machine.ts:579",
-    "src/tongues/panel.ts:424"
+    "src/tongues/panel.ts:425"
    ]
   },
   {
@@ -64181,7 +64188,7 @@
    "en": "Words with a star (*) were never found in a text: linguists worked them out by comparing the languages that came after.",
    "es": "Las palabras con asterisco (*) nunca se encontraron en un texto: los lingüistas las dedujeron al comparar las lenguas que vinieron después.",
    "where": [
-    "src/tongues/panel.ts:330"
+    "src/tongues/panel.ts:331"
    ]
   },
   {
@@ -65876,7 +65883,7 @@
    "en": "around {0}",
    "es": "hacia {0}",
    "where": [
-    "src/tongues/panel.ts:424"
+    "src/tongues/panel.ts:425"
    ]
   },
   {
@@ -65884,7 +65891,7 @@
    "es": "al principio",
    "where": [
     "src/religions/panel.ts:372",
-    "src/tongues/panel.ts:540"
+    "src/tongues/panel.ts:541"
    ]
   },
   {
@@ -65986,7 +65993,7 @@
    "en": "before {0}",
    "es": "antes de {0}",
    "where": [
-    "src/tongues/panel.ts:500"
+    "src/tongues/panel.ts:501"
    ]
   },
   {
@@ -66655,8 +66662,8 @@
    "es": "desde {0}",
    "where": [
     "src/religions/panel.ts:372",
-    "src/tongues/panel.ts:424",
-    "src/tongues/panel.ts:540",
+    "src/tongues/panel.ts:425",
+    "src/tongues/panel.ts:541",
     "src/ui/filters.ts:43"
    ]
   },
@@ -66664,7 +66671,7 @@
    "en": "from {0} to today",
    "es": "desde {0} hasta hoy",
    "where": [
-    "src/tongues/panel.ts:501",
+    "src/tongues/panel.ts:502",
     "src/tongues/tree.ts:20"
    ]
   },
@@ -68872,7 +68879,7 @@
    "en": "{0, plural, =0 {at home nowhere} one {at home in # zone} other {at home in # zones}}",
    "es": "{0, plural, =0 {en casa, en ningún lugar} one {en casa en # zona} other {en casa en # zonas}}",
    "where": [
-    "src/tongues/panel.ts:530"
+    "src/tongues/panel.ts:531"
    ]
   },
   {
@@ -69189,7 +69196,7 @@
    "en": "{0, plural, one {at court in #} other {at court in #}}",
    "es": "{0, plural, one {en la corte en #} other {en la corte en #}}",
    "where": [
-    "src/tongues/panel.ts:531"
+    "src/tongues/panel.ts:532"
    ]
   },
   {
@@ -69203,7 +69210,7 @@
    "en": "{0, plural, one {written in #} other {written in #}}",
    "es": "{0, plural, one {escrita en #} other {escrita en #}}",
    "where": [
-    "src/tongues/panel.ts:532"
+    "src/tongues/panel.ts:533"
    ]
   },
   {
