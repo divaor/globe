@@ -13272,7 +13272,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await wait(1800);
   const parts = () => F(() => ({ on: document.querySelector('[data-tng="part"] [aria-pressed="true"]')?.textContent.trim(), all: [...document.querySelectorAll('[data-tng="part"] button')].map((x) => x.textContent.trim()), quick: [...document.querySelectorAll('[data-tng-year]')].map((x) => x.textContent.trim()), n: document.querySelectorAll('[data-moment]').length }));
   const af = await parts(), y0 = await F(() => window.atlas.app.when);
-  check(af.on === 'Africa and the Middle East' && ['Europe', 'The Americas', 'Asia'].every((x) => af.all.includes(x)) && y0 === 1300 && af.quick.includes('600') && af.quick.includes('1950') && af.n >= 30, `over Africa it opens with that part, in ${y0}: ${af.on}, ${af.quick.join(', ')}; ${af.n} moments`);
+  check(af.on === 'Africa and the Middle East' && ['Europe', 'The Americas', 'North, Central and South Asia'].every((x) => af.all.includes(x)) && y0 === 1300 && af.quick.includes('600') && af.quick.includes('1950') && af.n >= 30, `over Africa it opens with that part, in ${y0}: ${af.on}, ${af.quick.join(', ')}; ${af.n} moments`);
 
   // Five places through the centuries.
   const ages = async (at, zoom, years) => { await fly(at, zoom); const o = []; for (const y of years) { await when(y); if (!o.length) { await tap(at); await wait(1300); } const i = await info(); o.push({ y, place: i.place, l: i.home[0][0], p: Math.round(i.home[0][1]), court: i.court, written: i.written, who: await text('[data-tng="who"]') }); } return o; };
