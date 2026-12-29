@@ -24740,8 +24740,8 @@
    ]
   },
   {
-   "en": "In the Americas, only the Maya and a few of their neighbours wrote down their languages before 1492. For the rest, the map before then follows what linguists work out from today’s languages, what archaeologists find and what each people tells of its own past. Where no one can tell, it says unknown.",
-   "es": "En América, solo los mayas y unos pocos vecinos escribieron sus lenguas antes de 1492. Para las demás, el mapa anterior a esa fecha sigue lo que los lingüistas deducen de las lenguas de hoy, lo que encuentran los arqueólogos y lo que cada pueblo cuenta de su pasado. Donde nadie puede saberlo, dice desconocida.",
+   "en": "In the Americas, only the Maya and a few of their neighbours wrote down their languages before 1492. For the rest, the map before then follows what linguists work out from today’s languages, what archaeologists find and what each people tells of its own past. Where no one can tell, it says “A language nobody wrote down”.",
+   "es": "En América, solo los mayas y unos pocos vecinos escribieron sus lenguas antes de 1492. Para las demás, el mapa anterior a esa fecha sigue lo que los lingüistas deducen de las lenguas de hoy, lo que encuentran los arqueólogos y lo que cada pueblo cuenta de su pasado. Donde nadie puede saberlo, dice “Una lengua que nadie escribió”.",
    "where": [
     "src/tongues/panel.ts:325"
    ]
@@ -68629,7 +68629,7 @@
    "es": "menos del {0} %",
    "where": [
     "src/religions/data.ts:202",
-    "src/tongues/data.ts:201"
+    "src/tongues/data.ts:212"
    ]
   },
   {
@@ -71116,7 +71116,7 @@
    "es": "{0} %",
    "where": [
     "src/religions/data.ts:202",
-    "src/tongues/data.ts:201"
+    "src/tongues/data.ts:212"
    ]
   },
   {
