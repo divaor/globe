@@ -29,8 +29,8 @@ export function wordQs(gifts: GiftIn[], trips: TripIn[], n: number, r: () => num
     if (others.length === 3) lent.push({ ask: 'lent', answer: g.from, options: mix([g.from, ...others]), to: g.to, y: g.y[1], w: w.w, of: w.of, m: w.m, x: w.x, how: g.how });
   }
   for (const t of mix(trips.filter((t) => t.kind === 'heir'))) {
-    // Only what one language alone says, against three others of the same journey that say it another way.
-    const last = [...new Map(t.stops.slice(1).map((s) => [s.lang, s])).values()], alone = last.filter((s) => last.filter((o) => plain(o.w) === plain(s.w)).length === 1);
+    // Only what one language alone says, at any date, against three others of the same journey that say it another way.
+    const last = [...new Map(t.stops.slice(1).map((s) => [s.lang, s])).values()], alone = last.filter((s) => !t.stops.some((o) => o.lang !== s.lang && plain(o.w) === plain(s.w)));
     if (alone.length < 4) continue;
     const [s, ...rest] = mix(alone);
     says.push({ ask: 'says', answer: s.lang, options: mix([s.lang, ...rest.slice(0, 3).map((o) => o.lang)]), y: s.y, w: s.w, of: t.stops[0].w, x: s.x, trip: t.id, at: s.at });
