@@ -1,0 +1,6198 @@
+{
+ "trips": [
+  {
+   "id": "sugar",
+   "icon": "🍬",
+   "kind": "loan",
+   "name": {
+    "en": "sugar",
+    "es": "azúcar",
+    "pt": "açúcar",
+    "fr": "sucre",
+    "de": "Zucker"
+   },
+   "story": {
+    "en": "One word, two roads. In India śarkarā was grit, and then the crystals made from cane juice. Through Greek it reached old Rus as sakhar. The Persians learned to refine it, and the Arabs planted the cane around the Mediterranean and sold it west as sukkar. Spanish and Portuguese took the word with its article: azúcar, açúcar. Italian left the article out: zucchero, and from there sucre, sugar and Zucker. Later, enslaved people grew it in the Americas.",
+    "es": "Una palabra, dos caminos. En la India, śarkarā era arenilla y luego los cristales que se sacaban del jugo de la caña. Por el griego llegó a la antigua Rus como sájar. Los persas aprendieron a refinarla, y los árabes sembraron la caña alrededor del Mediterráneo y la vendieron en Occidente como sukkar. El español y el portugués tomaron la palabra con su artículo: azúcar, açúcar. El italiano lo dejó fuera: zucchero, y de ahí sucre, sugar y Zucker. Más tarde, en América, la caña la cultivaron personas esclavizadas."
+   },
+   "stops": [
+    {
+     "y": -300,
+     "lang": "sanskrit",
+     "w": "śarkarā",
+     "at": [
+      80.3,
+      26.4
+     ],
+     "place": {
+      "en": "The Ganges plain, India",
+      "es": "La llanura del Ganges, India"
+     },
+     "means": {
+      "en": "grit, gravel; then sugar in grains",
+      "es": "arenilla, grava; luego azúcar en granos"
+     }
+    },
+    {
+     "y": 65,
+     "lang": "greek",
+     "w": "sákkharon",
+     "native": "σάκχαρον",
+     "at": [
+      35.9,
+      37.26
+     ],
+     "place": {
+      "en": "Cilicia, home of the doctor Dioscorides",
+      "es": "Cilicia, tierra del médico Dioscórides"
+     },
+     "means": {
+      "en": "a kind of hard honey found in reeds",
+      "es": "una especie de miel dura que se halla en cañas"
+     },
+     "x": {
+      "en": "Dioscorides knew it mostly by hearsay, as a rare medicine from India and Arabia that crunched like salt between the teeth.",
+      "es": "Dioscórides la conocía casi de oídas: una medicina rara de la India y de Arabia que crujía entre los dientes como la sal."
+     }
+    },
+    {
+     "y": 600,
+     "lang": "persian",
+     "w": "shakar",
+     "native": "شکر",
+     "at": [
+      48.7,
+      32.0
+     ],
+     "place": {
+      "en": "Khuzestan, in the south-west of Persia",
+      "es": "Juzestán, en el suroeste de Persia"
+     },
+     "means": {
+      "en": "sugar",
+      "es": "azúcar"
+     },
+     "x": {
+      "en": "Here people learned to boil and clean the juice again and again until the sugar came out white.",
+      "es": "Aquí se aprendió a hervir y limpiar el jugo una y otra vez hasta que el azúcar salía blanca."
+     },
+     "of": 0
+    },
+    {
+     "y": 700,
+     "lang": "arabic",
+     "w": "sukkar",
+     "native": "سكر",
+     "at": [
+      47.8,
+      30.5
+     ],
+     "place": {
+      "en": "Basra, Iraq",
+      "es": "Basora, Irak"
+     },
+     "x": {
+      "en": "The Arabs took the cane to Egypt, Sicily and al-Andalus, and the word went with it.",
+      "es": "Los árabes llevaron la caña a Egipto, Sicilia y al-Ándalus, y la palabra viajó con ella."
+     }
+    },
+    {
+     "y": 950,
+     "lang": "andalusi-arabic",
+     "w": "as-súkkar",
+     "at": [
+      -3.52,
+      36.75
+     ],
+     "place": {
+      "en": "The warm coast of Granada",
+      "es": "La costa cálida de Granada"
+     },
+     "x": {
+      "en": "With its article, al-, which before an s is said as-: \"the sugar\".",
+      "es": "Con su artículo, al-, que delante de una s se dice as-: \"el azúcar\"."
+     }
+    },
+    {
+     "y": 1170,
+     "lang": "russian",
+     "w": "sakhar",
+     "native": "сахаръ",
+     "at": [
+      27.73,
+      52.07
+     ],
+     "place": {
+      "en": "Turov, in old Rus",
+      "es": "Túrov, en la antigua Rus"
+     },
+     "x": {
+      "en": "A monk, Kirill of Turov, writes it: it had come from Byzantium with the Greek books.",
+      "es": "La escribe un monje, Cirilo de Túrov: había llegado de Bizancio con los libros griegos."
+     },
+     "of": 1
+    },
+    {
+     "y": 1180,
+     "lang": "french",
+     "w": "çucre",
+     "at": [
+      4.08,
+      48.3
+     ],
+     "place": {
+      "en": "Troyes, at the great fairs of Champagne",
+      "es": "Troyes, en las ferias de Champaña"
+     },
+     "x": {
+      "en": "The poet Chrétien de Troyes uses it. It probably came by way of Italy, although Italian writes it down only a century later.",
+      "es": "La usa el poeta Chrétien de Troyes. Quizá vino por Italia, aunque el italiano no la escribe hasta un siglo después."
+     },
+     "of": 3
+    },
+    {
+     "y": 1240,
+     "lang": "spanish",
+     "w": "açúcar",
+     "at": [
+      -4.02,
+      39.86
+     ],
+     "place": {
+      "en": "Toledo, Castile",
+      "es": "Toledo, Castilla"
+     },
+     "x": {
+      "en": "Article and noun became one word. The Archpriest of Hita wrote about 1330: \"en açúcar muy poco yaze mucho dulçor\", much sweetness lies in a little sugar.",
+      "es": "Artículo y nombre se volvieron una sola palabra. El Arcipreste de Hita escribió hacia 1330: \"en açúcar muy poco yaze mucho dulçor\"."
+     },
+     "of": 4
+    },
+    {
+     "y": 1286,
+     "lang": "italian",
+     "w": "zuccoro",
+     "at": [
+      11.25,
+      43.77
+     ],
+     "place": {
+      "en": "Tuscany",
+      "es": "Toscana"
+     },
+     "x": {
+      "en": "Italian took the bare noun, without the article; today, zucchero. Merchants carried it over the Alps, where it became Zucker.",
+      "es": "El italiano tomó el nombre solo, sin artículo; hoy, zucchero. Los mercaderes la llevaron al otro lado de los Alpes, donde se volvió Zucker."
+     },
+     "of": 3
+    },
+    {
+     "y": 1299,
+     "lang": "english",
+     "w": "zuker, sucre",
+     "at": [
+      -1.58,
+      54.78
+     ],
+     "place": {
+      "en": "Durham Priory",
+      "es": "Priorato de Durham"
+     },
+     "x": {
+      "en": "The monks' accounts list \"Zuker Roch\", rock sugar. It was dear, and was bought as a spice and a medicine.",
+      "es": "Las cuentas de los monjes anotan \"Zuker Roch\", azúcar en piedra. Era cara, y se compraba como especia y como medicina."
+     },
+     "of": 6
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Corominas and Pascual, Diccionario crítico etimológico castellano e hispánico",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)",
+    "Oxford English Dictionary and Merriam-Webster, first known uses",
+    "Vasmer, Etymological Dictionary of the Russian Language"
+   ]
+  },
+  {
+   "id": "coffee",
+   "icon": "☕",
+   "kind": "loan",
+   "name": {
+    "en": "coffee",
+    "es": "café",
+    "pt": "café",
+    "fr": "café",
+    "de": "Kaffee"
+   },
+   "story": {
+    "en": "Sufis in Yemen drank qahwa to stay awake for their night prayers. In old Arabic poems the word means wine. The Turks, who had no w, said kahve, and from Istanbul the drink and its name spread with merchants and with armies. Hungarians kept the v: kávé. Italians turned hv into ff: caffè. Finnish did the opposite with the Swedish ff: kahvi. The story that the name comes from Kaffa, in Ethiopia, is often told, but nobody has proved it.",
+    "es": "Los sufíes de Yemen bebían qahwa para no dormirse en sus oraciones nocturnas. En los viejos poemas árabes, la palabra quiere decir vino. Los turcos, que no tenían el sonido de la w, decían kahve, y desde Estambul la bebida y su nombre se difundieron con los mercaderes y con los ejércitos. El húngaro guardó la v: kávé. El italiano cambió hv por ff: caffè. El finés hizo lo contrario con la ff del sueco: kahvi. Se cuenta mucho que el nombre viene de Kaffa, en Etiopía, pero nadie lo ha demostrado."
+   },
+   "stops": [
+    {
+     "y": 1450,
+     "lang": "arabic",
+     "w": "qahwa",
+     "native": "قهوة",
+     "at": [
+      43.25,
+      13.32
+     ],
+     "place": {
+      "en": "Mocha, Yemen",
+      "es": "Moca, Yemen"
+     },
+     "means": {
+      "en": "in old poems, wine; then coffee",
+      "es": "en poemas antiguos, vino; luego café"
+     },
+     "x": {
+      "en": "The port of Mocha sold so much of it that its own name became a word for coffee too.",
+      "es": "El puerto de Moca vendía tanto que su propio nombre acabó sirviendo también para el café."
+     }
+    },
+    {
+     "y": 1555,
+     "lang": "turkish",
+     "w": "kahve",
+     "native": "قهوه",
+     "at": [
+      28.97,
+      41.01
+     ],
+     "place": {
+      "en": "Istanbul",
+      "es": "Estambul"
+     },
+     "x": {
+      "en": "Two Syrians opened the first coffee houses of the city about 1555. People came to talk, play chess and hear poems.",
+      "es": "Dos sirios abrieron hacia 1555 los primeros cafés de la ciudad. La gente iba a platicar, jugar ajedrez y oír poemas."
+     }
+    },
+    {
+     "y": 1570,
+     "lang": "italian",
+     "w": "caveé, caffè",
+     "at": [
+      12.34,
+      45.44
+     ],
+     "place": {
+      "en": "Venice",
+      "es": "Venecia"
+     },
+     "x": {
+      "en": "The first spellings feel their way: caveé. By 1615 it is caffè.",
+      "es": "Las primeras grafías van a tientas: caveé. En 1615 ya es caffè."
+     }
+    },
+    {
+     "y": 1601,
+     "lang": "english",
+     "w": "coffe",
+     "at": [
+      -0.1,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "x": {
+      "en": "Oxford had a coffee house about 1650 and London soon after. For a penny you could sit, read the news and argue.",
+      "es": "Oxford tuvo un café hacia 1650, y Londres poco después. Por un penique uno podía sentarse, leer las noticias y discutir."
+     },
+     "of": 1
+    },
+    {
+     "y": 1628,
+     "lang": "hungarian",
+     "w": "kávé",
+     "at": [
+      19.04,
+      47.5
+     ],
+     "place": {
+      "en": "Buda, under Ottoman rule",
+      "es": "Buda, bajo el dominio otomano"
+     },
+     "x": {
+      "en": "It came straight from the Turks, without passing through Italy, and so it still has their v.",
+      "es": "Llegó directamente de los turcos, sin pasar por Italia, y por eso conserva su v."
+     },
+     "of": 1
+    },
+    {
+     "y": 1640,
+     "lang": "dutch",
+     "w": "koffie",
+     "at": [
+      4.9,
+      52.37
+     ],
+     "place": {
+      "en": "Amsterdam",
+      "es": "Ámsterdam"
+     },
+     "x": {
+      "en": "By the end of the century the Dutch were growing it in Java, with the forced labour of the people there.",
+      "es": "A fines del siglo, los holandeses ya lo cultivaban en Java, con el trabajo forzado de la gente de ahí."
+     },
+     "of": 1
+    },
+    {
+     "y": 1665,
+     "lang": "french",
+     "w": "café",
+     "at": [
+      5.37,
+      43.3
+     ],
+     "place": {
+      "en": "Marseille, the port for the Levant",
+      "es": "Marsella, el puerto de Levante"
+     },
+     "x": {
+      "en": "French made the drink and the place one word. Spanish and Portuguese say it the same way.",
+      "es": "El francés usó una misma palabra para la bebida y el lugar. El español y el portugués la dicen igual."
+     },
+     "of": 2
+    },
+    {
+     "y": 1708,
+     "lang": "swedish",
+     "w": "caffe",
+     "at": [
+      18.07,
+      59.33
+     ],
+     "place": {
+      "en": "Stockholm",
+      "es": "Estocolmo"
+     },
+     "x": {
+      "en": "The Swedish government forbade coffee several times in the 18th century, without much success.",
+      "es": "El gobierno sueco prohibió el café varias veces en el siglo XVIII, sin mucho éxito."
+     }
+    },
+    {
+     "y": 1724,
+     "lang": "russian",
+     "w": "kofiy",
+     "native": "кофий",
+     "at": [
+      30.32,
+      59.94
+     ],
+     "place": {
+      "en": "Saint Petersburg",
+      "es": "San Petersburgo"
+     },
+     "x": {
+      "en": "From Dutch or English, in the days of Peter the Great, who had learned shipbuilding in Holland.",
+      "es": "Del holandés o del inglés, en tiempos de Pedro el Grande, que había aprendido a construir barcos en Holanda."
+     },
+     "of": 5
+    },
+    {
+     "y": 1750,
+     "lang": "finnish",
+     "w": "kahvi",
+     "at": [
+      22.27,
+      60.45
+     ],
+     "place": {
+      "en": "Turku, Finland",
+      "es": "Turku, Finlandia"
+     },
+     "x": {
+      "en": "Old Finnish had no f, so the Swedish ff became hv. By chance it looks like the Turkish word again.",
+      "es": "El finés antiguo no tenía f, y la ff sueca se volvió hv. Por casualidad se parece otra vez a la palabra turca."
+     },
+     "of": 7
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)",
+    "Etymologisch woordenboek van het Nederlands (etymologiebank.nl)",
+    "Új magyar etimológiai szótár (uesz.nytud.hu)",
+    "Svenska Akademiens ordbok (saob.se); Vasmer, Etymological Dictionary of the Russian Language"
+   ]
+  },
+  {
+   "id": "orange",
+   "icon": "🍊",
+   "kind": "loan",
+   "name": {
+    "en": "orange",
+    "es": "naranja",
+    "pt": "laranja",
+    "fr": "orange",
+    "de": "Orange"
+   },
+   "story": {
+    "en": "The tree came from India to the Arabs in the 10th century, and with it nāranj. Spanish kept the n: naranja. In Italian the n of \"una narancia\" was heard as part of una, and was lost; French lost it too. English never had \"a norange\", as people often say: the n was gone before it arrived. These were bitter oranges. The sweet one came from China with the Portuguese, and so Greeks say portokáli, and the Dutch sinaasappel, \"China's apple\".",
+    "es": "El árbol llegó de la India a los árabes en el siglo X, y con él, nāranj. El español guardó la n: naranja. En italiano, la n de \"una narancia\" se oyó como parte de una, y se perdió; el francés también la perdió. No es cierto que el inglés dijera antes \"a norange\", como se suele contar: la n ya no estaba cuando llegó. Eran naranjas amargas. La dulce vino de China con los portugueses, y por eso los griegos dicen portokáli, y los holandeses, sinaasappel, \"manzana de China\"."
+   },
+   "stops": [
+    {
+     "y": 300,
+     "lang": "sanskrit",
+     "w": "nāraṅga",
+     "at": [
+      83.0,
+      25.32
+     ],
+     "place": {
+      "en": "Varanasi, India",
+      "es": "Benarés, India"
+     },
+     "means": {
+      "en": "orange tree",
+      "es": "naranjo"
+     },
+     "x": {
+      "en": "Sanskrit itself probably borrowed it from a language of southern India.",
+      "es": "El propio sánscrito probablemente la tomó de una lengua del sur de la India."
+     }
+    },
+    {
+     "y": 800,
+     "lang": "persian",
+     "w": "nārang",
+     "native": "نارنگ",
+     "at": [
+      52.53,
+      29.61
+     ],
+     "place": {
+      "en": "Shiraz, Persia",
+      "es": "Shiraz, Persia"
+     }
+    },
+    {
+     "y": 943,
+     "lang": "arabic",
+     "w": "nāranj",
+     "native": "نارنج",
+     "at": [
+      47.8,
+      30.5
+     ],
+     "place": {
+      "en": "Basra, Iraq",
+      "es": "Basora, Irak"
+     },
+     "means": {
+      "en": "the bitter orange",
+      "es": "la naranja amarga"
+     },
+     "x": {
+      "en": "The traveller al-Masudi says that the tree had come from India to Oman and Basra within living memory, and had lost some of its scent on the way.",
+      "es": "El viajero al-Masudi cuenta que el árbol había llegado hacía poco de la India a Omán y Basora, y que en el camino había perdido parte de su aroma."
+     }
+    },
+    {
+     "y": 1050,
+     "lang": "siculo-arabic",
+     "w": "nāranj",
+     "native": "نارنج",
+     "at": [
+      13.36,
+      38.12
+     ],
+     "place": {
+      "en": "Palermo, in Arab Sicily",
+      "es": "Palermo, en la Sicilia árabe"
+     }
+    },
+    {
+     "y": 1200,
+     "lang": "anglo-norman",
+     "w": "pume orenge",
+     "at": [
+      -0.1,
+      51.51
+     ],
+     "place": {
+      "en": "England, among French speakers",
+      "es": "Inglaterra, entre hablantes de francés"
+     },
+     "means": {
+      "en": "orange apple",
+      "es": "manzana naranja"
+     },
+     "x": {
+      "en": "The a became an o, probably because it made people think of the town of Orange, on the Rhône.",
+      "es": "La a se volvió o, probablemente porque hacía pensar en la ciudad de Orange, junto al Ródano."
+     }
+    },
+    {
+     "y": 1300,
+     "lang": "spanish",
+     "w": "naranja",
+     "at": [
+      -5.98,
+      37.39
+     ],
+     "place": {
+      "en": "Seville",
+      "es": "Sevilla"
+     },
+     "means": {
+      "en": "bitter orange, and its tree",
+      "es": "naranja amarga"
+     },
+     "x": {
+      "en": "From the Arabic of al-Andalus, where the trees scented the courtyards. Seville's streets are still lined with bitter oranges.",
+      "es": "Del árabe de al-Ándalus, donde los naranjos perfumaban los patios. Las calles de Sevilla siguen llenas de naranjos amargos."
+     },
+     "of": 2
+    },
+    {
+     "y": 1350,
+     "lang": "italian",
+     "w": "arancia",
+     "at": [
+      12.34,
+      45.44
+     ],
+     "place": {
+      "en": "Italy; in Venice, naranza",
+      "es": "Italia; en Venecia, naranza"
+     },
+     "x": {
+      "en": "Una narancia, un'arancia: say them aloud and you hear the same. Venetian, and Spanish next door, kept the n.",
+      "es": "Una narancia, un'arancia: dichas en voz alta suenan igual. El veneciano, como el español, conservó la n."
+     },
+     "of": 3
+    },
+    {
+     "y": 1350,
+     "lang": "english",
+     "w": "orenge",
+     "at": [
+      -0.1,
+      51.51
+     ],
+     "place": {
+      "en": "England",
+      "es": "Inglaterra"
+     },
+     "x": {
+      "en": "In the 16th century the fruit gave its name to the colour. Until then English had called it yellow-red.",
+      "es": "En el siglo XVI, la fruta le dio su nombre al color. Hasta entonces, el inglés lo llamaba amarillo rojizo."
+     },
+     "of": 4
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Corominas and Pascual, Diccionario crítico etimológico castellano e hispánico",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)",
+    "Etymologisch woordenboek van het Nederlands (etymologiebank.nl)",
+    "Oxford English Dictionary and Merriam-Webster, first known uses"
+   ]
+  },
+  {
+   "id": "cotton",
+   "icon": "🧵",
+   "kind": "loan",
+   "name": {
+    "en": "cotton",
+    "es": "algodón",
+    "pt": "algodão",
+    "fr": "coton",
+    "de": "Baumwolle"
+   },
+   "story": {
+    "en": "Arabs planted cotton in Sicily and al-Andalus, and quṭn came to Europe twice. In Spain it came with the article: algodón, algodão. Through the ports of Sicily and Genoa it came without: cotone, coton, cotton. Barcelona, in the middle, said it both ways. German keeps Kattun for the cloth, but calls the plant Baumwolle, \"tree wool\", which is how Herodotus had described it: wool that grows on trees.",
+    "es": "Los árabes sembraron algodón en Sicilia y en al-Ándalus, y quṭn entró en Europa dos veces. En España entró con el artículo: algodón, algodão. Por los puertos de Sicilia y Génova entró sin él: cotone, coton, cotton. Barcelona, en medio, lo decía de las dos maneras. El alemán guarda Kattun para la tela, pero a la planta la llama Baumwolle, \"lana de árbol\", tal como la había descrito Heródoto: lana que crece en los árboles."
+   },
+   "stops": [
+    {
+     "y": 850,
+     "lang": "arabic",
+     "w": "quṭn",
+     "native": "قطن",
+     "at": [
+      37.16,
+      36.2
+     ],
+     "place": {
+      "en": "Aleppo, Syria",
+      "es": "Alepo, Siria"
+     },
+     "means": {
+      "en": "cotton",
+      "es": "algodón"
+     }
+    },
+    {
+     "y": 1000,
+     "lang": "andalusi-arabic",
+     "w": "al-quṭún",
+     "native": "القطن",
+     "at": [
+      -5.98,
+      37.39
+     ],
+     "place": {
+      "en": "Seville, in al-Andalus",
+      "es": "Sevilla, en al-Ándalus"
+     },
+     "x": {
+      "en": "In al-Andalus people said quṭún, with the stress at the end, where Spanish still has it.",
+      "es": "En al-Ándalus decían quṭún, con el acento al final, donde el español lo tiene todavía."
+     }
+    },
+    {
+     "y": 1144,
+     "lang": "written-latin",
+     "w": "cutuneus",
+     "at": [
+      13.36,
+      38.12
+     ],
+     "place": {
+      "en": "Sicily, under the Norman kings",
+      "es": "Sicilia, bajo los reyes normandos"
+     },
+     "means": {
+      "en": "made of cotton",
+      "es": "de algodón"
+     },
+     "of": 0
+    },
+    {
+     "y": 1156,
+     "lang": "written-latin",
+     "w": "cutto",
+     "at": [
+      8.93,
+      44.41
+     ],
+     "place": {
+      "en": "The port of Genoa",
+      "es": "El puerto de Génova"
+     },
+     "means": {
+      "en": "cotton",
+      "es": "algodón"
+     },
+     "x": {
+      "en": "Genoese notaries wrote down what the ships brought in, and gave the word a Latin dress.",
+      "es": "Los notarios de Génova anotaban lo que traían los barcos, y le pusieron a la palabra ropa latina."
+     },
+     "of": 0
+    },
+    {
+     "y": 1160,
+     "lang": "french",
+     "w": "coton",
+     "at": [
+      1.1,
+      49.44
+     ],
+     "place": {
+      "en": "Normandy (the Roman d'Énéas)",
+      "es": "Normandía (el Roman d'Énéas)"
+     }
+    },
+    {
+     "y": 1165,
+     "lang": "spanish",
+     "w": "algodón",
+     "at": [
+      -3.7,
+      42.34
+     ],
+     "place": {
+      "en": "Castile",
+      "es": "Castilla"
+     },
+     "x": {
+      "en": "Al- is \"the\". Spanish speakers heard al-quṭún as one word, and kept it whole.",
+      "es": "Al- es \"el\". Los hablantes de español oyeron al-quṭún como una sola palabra, y la guardaron entera."
+     },
+     "of": 1
+    },
+    {
+     "y": 1250,
+     "lang": "catalan",
+     "w": "cotó, alcotó",
+     "at": [
+      2.17,
+      41.38
+     ],
+     "place": {
+      "en": "Barcelona",
+      "es": "Barcelona"
+     },
+     "x": {
+      "en": "Documents of 1249 and 1252 have one form each: Barcelona traded with both the Muslim south and Italy.",
+      "es": "Hay documentos de 1249 y 1252, cada uno con una forma: Barcelona comerciaba con el sur musulmán y con Italia."
+     },
+     "of": 1
+    },
+    {
+     "y": 1284,
+     "lang": "dutch",
+     "w": "cotoen, catoen",
+     "at": [
+      3.22,
+      51.21
+     ],
+     "place": {
+      "en": "The cloth towns of Flanders",
+      "es": "Las ciudades pañeras de Flandes"
+     },
+     "means": {
+      "en": "a cotton cloth",
+      "es": "una tela de algodón"
+     },
+     "x": {
+      "en": "A weaver called Willelmus Cotoen is named in 1272. Later the first o weakened to an a: katoen.",
+      "es": "En 1272 aparece un tejedor llamado Willelmus Cotoen. Luego la primera o se debilitó en a: katoen."
+     },
+     "of": 4
+    },
+    {
+     "y": 1350,
+     "lang": "english",
+     "w": "coton",
+     "at": [
+      -0.1,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "means": {
+      "en": "cotton",
+      "es": "algodón"
+     },
+     "of": 4
+    },
+    {
+     "y": 1650,
+     "lang": "german",
+     "w": "Kattun",
+     "at": [
+      9.99,
+      53.55
+     ],
+     "place": {
+      "en": "Hamburg",
+      "es": "Hamburgo"
+     },
+     "means": {
+      "en": "light printed cotton cloth",
+      "es": "tela ligera de algodón estampada"
+     },
+     "x": {
+      "en": "It came from Dutch when ships were bringing painted cottons from India.",
+      "es": "Vino del holandés, cuando los barcos traían de la India telas de algodón pintadas."
+     },
+     "of": 7
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)",
+    "Etymologisch woordenboek van het Nederlands (etymologiebank.nl)",
+    "Corominas and Pascual, Diccionario crítico etimológico castellano e hispánico",
+    "Coromines, Diccionari etimològic i complementari de la llengua catalana (decat.iec.cat)"
+   ]
+  },
+  {
+   "id": "alcohol",
+   "icon": "⚗️",
+   "kind": "loan",
+   "name": {
+    "en": "alcohol",
+    "es": "alcohol",
+    "pt": "álcool",
+    "fr": "alcool",
+    "de": "Alkohol"
+   },
+   "story": {
+    "en": "Kuḥl was the fine black powder that people in the East still put around their eyes: kohl. In Spain, too, alcohol was make-up. For the alchemists it became any powder ground as fine as could be, and then the finest part of anything. So when the doctor Paracelsus wanted a name for the \"finest part\" of wine, he wrote alcohol vini. In time the wine dropped out, and the word for eye paint was left for the spirit.",
+    "es": "El kuḥl era el fino polvo negro que en Oriente todavía se pone alrededor de los ojos: el kohl. También en España, el alcohol era maquillaje. Para los alquimistas pasó a ser cualquier polvo molido lo más fino posible, y luego la parte más fina de cualquier cosa. Por eso, cuando el médico Paracelso quiso nombrar \"lo más fino\" del vino, escribió alcohol vini. Con el tiempo se dejó de decir vino, y la palabra del maquillaje se quedó con la bebida."
+   },
+   "stops": [
+    {
+     "y": 850,
+     "lang": "arabic",
+     "w": "kuḥl",
+     "native": "كحل",
+     "at": [
+      44.4,
+      33.32
+     ],
+     "place": {
+      "en": "Baghdad",
+      "es": "Bagdad"
+     },
+     "means": {
+      "en": "fine black powder for the eyes",
+      "es": "polvo negro muy fino para los ojos"
+     }
+    },
+    {
+     "y": 1000,
+     "lang": "andalusi-arabic",
+     "w": "al-kuḥúl",
+     "native": "الكحل",
+     "at": [
+      -4.78,
+      37.89
+     ],
+     "place": {
+      "en": "Córdoba, in al-Andalus",
+      "es": "Córdoba, en al-Ándalus"
+     }
+    },
+    {
+     "y": 1249,
+     "lang": "catalan",
+     "w": "alcofoll",
+     "at": [
+      2.17,
+      41.38
+     ],
+     "place": {
+      "en": "Catalonia",
+      "es": "Cataluña"
+     },
+     "x": {
+      "en": "Catalan had no sound like the deep Arabic ḥ. The nearest it could find was f.",
+      "es": "El catalán no tenía un sonido como la ḥ profunda del árabe. Lo más parecido que halló fue la f."
+     }
+    },
+    {
+     "y": 1278,
+     "lang": "spanish",
+     "w": "alcohol",
+     "at": [
+      -4.02,
+      39.86
+     ],
+     "place": {
+      "en": "Toledo, at the court of Alfonso X",
+      "es": "Toledo, en la corte de Alfonso X"
+     },
+     "x": {
+      "en": "Alcoholarse meant to paint your eyes, and an alcoholera was the little jar for the powder.",
+      "es": "Alcoholarse era pintarse los ojos, y la alcoholera era el frasquito del polvo."
+     },
+     "of": 1
+    },
+    {
+     "y": 1527,
+     "lang": "german",
+     "w": "alcohol vini",
+     "at": [
+      7.59,
+      47.56
+     ],
+     "place": {
+      "en": "Basel, where Paracelsus taught",
+      "es": "Basilea, donde enseñaba Paracelso"
+     },
+     "means": {
+      "en": "the finest part of the wine",
+      "es": "la parte más fina del vino"
+     },
+     "x": {
+      "en": "Distilled wine already had other names: water of life, burning water.",
+      "es": "El vino destilado ya tenía otros nombres: agua de vida, agua ardiente."
+     }
+    },
+    {
+     "y": 1612,
+     "lang": "french",
+     "w": "alcool",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "means": {
+      "en": "spirit of wine",
+      "es": "espíritu de vino"
+     }
+    },
+    {
+     "y": 1672,
+     "lang": "english",
+     "w": "alcohol",
+     "at": [
+      -1.26,
+      51.75
+     ],
+     "place": {
+      "en": "England",
+      "es": "Inglaterra"
+     },
+     "x": {
+      "en": "English had known it since 1543 as a fine powder. Kohl, the eye paint, came again later, straight from Arabic.",
+      "es": "El inglés lo conocía desde 1543 como un polvo fino. Kohl, el maquillaje, llegó después, directamente del árabe."
+     },
+     "of": 4
+    },
+    {
+     "y": 1786,
+     "lang": "spanish",
+     "w": "alcohol",
+     "at": [
+      -3.7,
+      40.42
+     ],
+     "place": {
+      "en": "Madrid",
+      "es": "Madrid"
+     },
+     "x": {
+      "en": "The new meaning came back to Spanish from French, and little by little pushed the eye paint out.",
+      "es": "El nuevo sentido regresó al español desde el francés, y poco a poco desplazó al maquillaje."
+     },
+     "of": 5
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)",
+    "Corominas and Pascual, Diccionario crítico etimológico castellano e hispánico",
+    "Coromines, Diccionari etimològic i complementari de la llengua catalana (decat.iec.cat)",
+    "Oxford English Dictionary and Merriam-Webster, first known uses"
+   ]
+  },
+  {
+   "id": "algebra",
+   "icon": "🧮",
+   "kind": "loan",
+   "name": {
+    "en": "algebra",
+    "es": "álgebra",
+    "pt": "álgebra",
+    "fr": "algèbre",
+    "de": "Algebra"
+   },
+   "story": {
+    "en": "Al-jabr is putting back what is broken or missing. Al-Khwārizmī used it in Baghdad for a step in solving equations: a quantity taken away on one side is given back on the other. His book gave Europe its algebra, by way of Toledo. But in Spain the word also kept its other job, the setting of bones. So in Don Quixote, when a man breaks his ribs, he sends for an \"algebrista\".",
+    "es": "Al-jabr es volver a poner en su lugar lo roto o lo que falta. En Bagdad, al-Juarismi llamó así a un paso para resolver ecuaciones: lo que se quita de un lado se repone en el otro. Su libro le dio a Europa el álgebra, pasando por Toledo. Pero en España la palabra conservó además su otro oficio, el de componer huesos. Por eso, en el Quijote, a un hombre con las costillas rotas lo cura un \"algebrista\"."
+   },
+   "stops": [
+    {
+     "y": 825,
+     "lang": "arabic",
+     "w": "al-jabr",
+     "native": "الجبر",
+     "at": [
+      44.4,
+      33.32
+     ],
+     "place": {
+      "en": "Baghdad",
+      "es": "Bagdad"
+     },
+     "means": {
+      "en": "putting back, restoring; setting bones",
+      "es": "reponer, restaurar; componer huesos"
+     },
+     "x": {
+      "en": "Al-Khwārizmī wrote his book to be useful: for sharing out inheritances, for trade and for measuring land.",
+      "es": "Al-Juarismi escribió su libro para que fuera útil: para repartir herencias, comerciar y medir tierras."
+     }
+    },
+    {
+     "y": 1170,
+     "lang": "written-latin",
+     "w": "algebra",
+     "at": [
+      -4.02,
+      39.86
+     ],
+     "place": {
+      "en": "Toledo, among the translators",
+      "es": "Toledo, entre los traductores"
+     },
+     "means": {
+      "en": "the reckoning of unknowns",
+      "es": "el cálculo con incógnitas"
+     },
+     "x": {
+      "en": "Gerard of Cremona came from Italy to read one Arabic book, stayed all his life and put some seventy into Latin.",
+      "es": "Gerardo de Cremona vino de Italia para leer un libro árabe, se quedó toda la vida y pasó unos setenta al latín."
+     }
+    },
+    {
+     "y": 1202,
+     "lang": "written-latin",
+     "w": "algebra et almuchabala",
+     "at": [
+      10.4,
+      43.72
+     ],
+     "place": {
+      "en": "Pisa",
+      "es": "Pisa"
+     },
+     "x": {
+      "en": "Leonardo of Pisa, called Fibonacci, had learned to reckon as a boy in Bugia, in what is now Algeria.",
+      "es": "Leonardo de Pisa, llamado Fibonacci, había aprendido a calcular de niño en Bugía, en la actual Argelia."
+     },
+     "of": 0
+    },
+    {
+     "y": 1380,
+     "lang": "french",
+     "w": "algèbre",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "of": 1
+    },
+    {
+     "y": 1461,
+     "lang": "german",
+     "w": "algebra",
+     "at": [
+      12.1,
+      49.02
+     ],
+     "place": {
+      "en": "St Emmeram's Abbey, Regensburg",
+      "es": "Abadía de San Emerano, Ratisbona"
+     },
+     "x": {
+      "en": "The oldest algebra known in German names its master: \"Machmet\", that is, Muḥammad al-Khwārizmī.",
+      "es": "El álgebra más antigua que se conoce en alemán nombra a su maestro: \"Machmet\", es decir, Muḥammad al-Juarismi."
+     },
+     "of": 1
+    },
+    {
+     "y": 1495,
+     "lang": "spanish",
+     "w": "álgebra",
+     "at": [
+      -5.66,
+      40.97
+     ],
+     "place": {
+      "en": "Salamanca, in Nebrija's dictionary",
+      "es": "Salamanca, en el diccionario de Nebrija"
+     },
+     "means": {
+      "en": "the art of setting bones",
+      "es": "el arte de componer huesos"
+     },
+     "x": {
+      "en": "From the Arabic of al-Andalus. As a part of mathematics it isn't found in Spanish until 1611.",
+      "es": "Del árabe de al-Ándalus. En español no aparece como parte de las matemáticas hasta 1611."
+     },
+     "of": 0
+    },
+    {
+     "y": 1551,
+     "lang": "english",
+     "w": "algebra",
+     "at": [
+      -0.1,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "means": {
+      "en": "the part of mathematics",
+      "es": "la parte de las matemáticas"
+     },
+     "x": {
+      "en": "Ten years earlier English too had used it for the setting of bones.",
+      "es": "Diez años antes, también en inglés se había usado para el arte de componer huesos."
+     },
+     "of": 1
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Corominas and Pascual, Diccionario crítico etimológico castellano e hispánico",
+    "Coromines, Diccionari etimològic i complementari de la llengua catalana (decat.iec.cat)",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)",
+    "Oxford English Dictionary and Merriam-Webster, first known uses"
+   ]
+  },
+  {
+   "id": "algorithm",
+   "icon": "💻",
+   "kind": "loan",
+   "name": {
+    "en": "algorithm",
+    "es": "algoritmo",
+    "pt": "algoritmo",
+    "fr": "algorithme",
+    "de": "Algorithmus"
+   },
+   "story": {
+    "en": "A man became a method. Al-Khwārizmī, \"the man from Khwarazm\", wrote in Baghdad about reckoning with the Indian figures. The Latin version of his book gave his name as Algorizmi, and before long algorismus was not a person but a way of doing sums. Spanish made guarismo of it, \"a figure\", and Portuguese algarismo. In the 16th century scholars thought it must be Greek, from arithmós, \"number\", and put in the th.",
+    "es": "Un hombre se volvió un método. Al-Juarismi, \"el de Corasmia\", escribió en Bagdad sobre cómo calcular con las cifras de la India. La versión latina de su libro lo llamaba Algorizmi, y al poco tiempo algorismus ya no era una persona, sino una manera de hacer cuentas. El español sacó de ahí guarismo, y el portugués, algarismo: una cifra. En el siglo XVI, los eruditos creyeron que tenía que ser griega, de arithmós, \"número\", y cambiaron la palabra."
+   },
+   "stops": [
+    {
+     "y": 825,
+     "lang": "arabic",
+     "w": "al-Khwārizmī",
+     "native": "الخوارزمي",
+     "at": [
+      60.36,
+      41.38
+     ],
+     "place": {
+      "en": "Khwarazm (Khiva, Uzbekistan)",
+      "es": "Corasmia (Jiva, Uzbekistán)"
+     },
+     "means": {
+      "en": "the man from Khwarazm",
+      "es": "el hombre de Corasmia"
+     },
+     "x": {
+      "en": "Muḥammad ibn Mūsā worked in Baghdad, but his name says where his family came from.",
+      "es": "Muḥammad ibn Mūsā trabajaba en Bagdad, pero su nombre dice de dónde venía su familia."
+     }
+    },
+    {
+     "y": 1150,
+     "lang": "written-latin",
+     "w": "algorismus",
+     "at": [
+      -4.02,
+      39.86
+     ],
+     "place": {
+      "en": "Toledo",
+      "es": "Toledo"
+     },
+     "means": {
+      "en": "reckoning with the Indian figures",
+      "es": "el cálculo con las cifras de la India"
+     },
+     "x": {
+      "en": "The Latin book opens \"Dixit Algorizmi\": Algorizmi said.",
+      "es": "El libro latino empieza \"Dixit Algorizmi\": dijo Algorizmi."
+     }
+    },
+    {
+     "y": 1225,
+     "lang": "french",
+     "w": "augorisme",
+     "at": [
+      3.33,
+      49.38
+     ],
+     "place": {
+      "en": "Soissons",
+      "es": "Soissons"
+     },
+     "x": {
+      "en": "An l before a consonant turned into u, as when alba became aube.",
+      "es": "La l delante de una consonante se volvió u, como cuando alba pasó a aube."
+     }
+    },
+    {
+     "y": 1230,
+     "lang": "english",
+     "w": "augrim",
+     "at": [
+      -2.72,
+      52.35
+     ],
+     "place": {
+      "en": "The Welsh Marches",
+      "es": "La frontera con Gales"
+     },
+     "x": {
+      "en": "A book for women hermits says the miser scratches in the ashes, like a reckoner drawing his figures of augrim.",
+      "es": "Un libro para ermitañas dice que el avaro escarba en la ceniza como quien traza sus cifras de augrim."
+     }
+    },
+    {
+     "y": 1266,
+     "lang": "spanish",
+     "w": "alguarismo, guarismo",
+     "at": [
+      -5.98,
+      37.39
+     ],
+     "place": {
+      "en": "The books of Alfonso X",
+      "es": "Los libros de Alfonso X"
+     },
+     "means": {
+      "en": "the new figures; later, any figure",
+      "es": "las nuevas cifras; luego, cualquier cifra"
+     },
+     "x": {
+      "en": "The al- was taken for the Arabic article, and fell away.",
+      "es": "El al- se tomó por el artículo árabe, y se cayó."
+     },
+     "of": 0
+    },
+    {
+     "y": 1554,
+     "lang": "french",
+     "w": "algoritme",
+     "at": [
+      4.83,
+      45.76
+     ],
+     "place": {
+      "en": "France",
+      "es": "Francia"
+     },
+     "means": {
+      "en": "reckoning",
+      "es": "el cálculo"
+     },
+     "x": {
+      "en": "The learned th or t comes from Greek arithmós, which has nothing to do with it.",
+      "es": "La t culta viene del griego arithmós, que no tiene nada que ver."
+     },
+     "of": 2
+    },
+    {
+     "y": 1811,
+     "lang": "english",
+     "w": "algorithm",
+     "at": [
+      -0.1,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "means": {
+      "en": "a rule to solve something step by step",
+      "es": "una regla para resolver algo paso a paso"
+     },
+     "x": {
+      "en": "Today it names what computers do, and al-Khwārizmī's home town has a statue of him.",
+      "es": "Hoy nombra lo que hacen las computadoras, y en Jiva hay una estatua de al-Juarismi."
+     }
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Corominas and Pascual, Diccionario crítico etimológico castellano e hispánico",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)",
+    "Middle English Dictionary (quod.lib.umich.edu), s.v. augrim",
+    "Oxford English Dictionary and Merriam-Webster, first known uses"
+   ]
+  },
+  {
+   "id": "zero",
+   "icon": "0️⃣",
+   "kind": "loan",
+   "name": {
+    "en": "zero",
+    "es": "cero",
+    "pt": "zero",
+    "fr": "zéro",
+    "de": "Null"
+   },
+   "story": {
+    "en": "Indian scholars called the sign for nothing śūnya, \"empty\". The Arabs did not borrow the word: they translated it, ṣifr. Europe then borrowed ṣifr twice. In Spain it became cifra, and since nought was the strangest of the new figures, its name passed to all of them, and later to secret writing: cipher, decipher. In Pisa it became zephirum, and that wore down to zero. German calls it Null, from Latin nulla, \"none\", but every figure is a Ziffer.",
+    "es": "Los sabios de la India llamaban śūnya, \"vacío\", al signo de la nada. Los árabes no tomaron la palabra: la tradujeron: ṣifr. Europa tomó luego ṣifr dos veces. En España se volvió cifra, y como el cero era la más rara de las nuevas figuras, su nombre pasó a todas ellas, y después a la escritura secreta: descifrar. En Pisa se volvió zephirum, que se fue gastando hasta quedar en zero. El alemán lo llama Null, del latín nulla, \"ninguna\", pero toda cifra es una Ziffer."
+   },
+   "stops": [
+    {
+     "y": 628,
+     "lang": "sanskrit",
+     "w": "śūnya",
+     "native": "शून्य",
+     "at": [
+      72.27,
+      25.0
+     ],
+     "place": {
+      "en": "Bhinmal, Rajasthan",
+      "es": "Bhinmal, Rajastán"
+     },
+     "means": {
+      "en": "empty; nothing",
+      "es": "vacío; nada"
+     },
+     "x": {
+      "en": "Brahmagupta gave rules for reckoning with it: a number taken from itself is śūnya.",
+      "es": "Brahmagupta dio reglas para calcular con él: un número menos él mismo es śūnya."
+     }
+    },
+    {
+     "y": 825,
+     "lang": "arabic",
+     "w": "ṣifr",
+     "native": "صفر",
+     "at": [
+      44.4,
+      33.32
+     ],
+     "place": {
+      "en": "Baghdad",
+      "es": "Bagdad"
+     },
+     "means": {
+      "en": "empty; the sign for nothing",
+      "es": "vacío; el signo de la nada"
+     },
+     "x": {
+      "en": "The idea travelled and the word stayed behind: Arabic used its own word for empty.",
+      "es": "Viajó la idea y la palabra se quedó: el árabe usó la suya para decir vacío."
+     }
+    },
+    {
+     "y": 1150,
+     "lang": "written-latin",
+     "w": "cifra",
+     "at": [
+      -4.02,
+      39.86
+     ],
+     "place": {
+      "en": "Toledo",
+      "es": "Toledo"
+     }
+    },
+    {
+     "y": 1202,
+     "lang": "written-latin",
+     "w": "zephirum",
+     "at": [
+      10.4,
+      43.72
+     ],
+     "place": {
+      "en": "Pisa, in Fibonacci's book",
+      "es": "Pisa, en el libro de Fibonacci"
+     },
+     "x": {
+      "en": "\"With these nine figures, and with this sign 0, which the Arabs call zephirum, any number is written.\"",
+      "es": "\"Con estas nueve figuras y con este signo 0, que los árabes llaman zephirum, se escribe cualquier número.\""
+     },
+     "of": 1
+    },
+    {
+     "y": 1220,
+     "lang": "french",
+     "w": "cifre, chifre",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "means": {
+      "en": "a nought; a person who counts for nothing",
+      "es": "un cero; alguien que no cuenta"
+     },
+     "x": {
+      "en": "Later, any figure; and by 1498, secret writing too, because in it figures stood for letters.",
+      "es": "Después, cualquier cifra; y en 1498 también la escritura secreta, porque en ella los números valían por letras."
+     },
+     "of": 2
+    },
+    {
+     "y": 1275,
+     "lang": "catalan",
+     "w": "xifra",
+     "at": [
+      2.65,
+      39.57
+     ],
+     "place": {
+      "en": "Majorca, in the works of Ramon Llull",
+      "es": "Mallorca, en las obras de Ramon Llull"
+     },
+     "means": {
+      "en": "a nought; later, a figure",
+      "es": "un cero; luego, una cifra"
+     },
+     "of": 1
+    },
+    {
+     "y": 1400,
+     "lang": "german",
+     "w": "Ziffer",
+     "at": [
+      11.08,
+      49.45
+     ],
+     "place": {
+      "en": "Nuremberg",
+      "es": "Núremberg"
+     },
+     "means": {
+      "en": "a nought; soon, any figure",
+      "es": "un cero; pronto, cualquier cifra"
+     },
+     "of": 2
+    },
+    {
+     "y": 1480,
+     "lang": "italian",
+     "w": "zero",
+     "at": [
+      11.25,
+      43.77
+     ],
+     "place": {
+      "en": "Florence",
+      "es": "Florencia"
+     },
+     "means": {
+      "en": "the figure 0",
+      "es": "la cifra 0"
+     },
+     "x": {
+      "en": "Zephirum, zefiro, zevero, zero: worn down in the mouths of merchants, a syllable at a time.",
+      "es": "Zephirum, zefiro, zevero, zero: los mercaderes la fueron gastando sílaba a sílaba."
+     },
+     "of": 3
+    },
+    {
+     "y": 1598,
+     "lang": "english",
+     "w": "zero",
+     "at": [
+      -0.1,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "x": {
+      "en": "English already had cipher, from French: \"a mere cipher\" is a person of no account.",
+      "es": "El inglés ya tenía cipher, del francés: \"a mere cipher\" es un cero a la izquierda."
+     }
+    },
+    {
+     "y": 1600,
+     "lang": "spanish",
+     "w": "cero",
+     "at": [
+      -3.7,
+      40.42
+     ],
+     "place": {
+      "en": "Castile",
+      "es": "Castilla"
+     },
+     "x": {
+      "en": "So in Spanish cifra and cero, both from ṣifr, came to live side by side.",
+      "es": "Así, cifra y cero, las dos de ṣifr, acabaron viviendo juntas en español."
+     },
+     "of": 7
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Corominas and Pascual, Diccionario crítico etimológico castellano e hispánico",
+    "Coromines, Diccionari etimològic i complementari de la llengua catalana (decat.iec.cat)",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)",
+    "Oxford English Dictionary and Merriam-Webster, first known uses"
+   ]
+  },
+  {
+   "id": "admiral",
+   "icon": "⚓",
+   "kind": "loan",
+   "name": {
+    "en": "admiral",
+    "es": "almirante",
+    "pt": "almirante",
+    "fr": "amiral",
+    "de": "Admiral"
+   },
+   "story": {
+    "en": "An amīr was a commander, on land as much as at sea. In the oldest French poems an amiral is a Muslim prince. The sea came in at Palermo: the Norman kings of Sicily kept the Arabic title for a chief minister, who also led the fleet, and Genoa, France and Castile copied it. The Latin scribes thought of admirari, \"to admire\", and that is where English and German got their d. How it got its ending, -al or -ante, is still argued.",
+    "es": "Un amīr era un comandante, en tierra tanto como en el mar. En los poemas franceses más antiguos, un amiral es un príncipe musulmán. El mar entró en Palermo: los reyes normandos de Sicilia conservaron el título árabe para un gran ministro que además mandaba la flota, y Génova, Francia y Castilla los imitaron. Los escribas pensaron en el latín admirari, \"admirar\", y de ahí viene la d del inglés y del alemán. De dónde salió el final, -al o -ante, todavía se discute."
+   },
+   "stops": [
+    {
+     "y": 650,
+     "lang": "arabic",
+     "w": "amīr",
+     "native": "أمير",
+     "at": [
+      36.3,
+      33.51
+     ],
+     "place": {
+      "en": "Damascus",
+      "es": "Damasco"
+     },
+     "means": {
+      "en": "commander, prince",
+      "es": "comandante, príncipe"
+     },
+     "x": {
+      "en": "Emir is the same word, borrowed again later on. The United Arab Emirates have it in their name.",
+      "es": "Emir es la misma palabra, tomada otra vez siglos después. Los Emiratos Árabes Unidos la llevan en el nombre."
+     }
+    },
+    {
+     "y": 801,
+     "lang": "written-latin",
+     "w": "amiratus",
+     "at": [
+      6.08,
+      50.78
+     ],
+     "place": {
+      "en": "The Frankish court, Aachen",
+      "es": "La corte franca, Aquisgrán"
+     },
+     "means": {
+      "en": "a Muslim governor",
+      "es": "un gobernador musulmán"
+     },
+     "x": {
+      "en": "The royal annals give the title to Ibrahim, who ruled what is now Tunisia and sent an envoy to Charlemagne.",
+      "es": "Los anales reales le dan ese título a Ibrahim, que gobernaba lo que hoy es Túnez y envió un embajador a Carlomagno."
+     }
+    },
+    {
+     "y": 1100,
+     "lang": "french",
+     "w": "amiralt",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "The Song of Roland",
+      "es": "El Cantar de Roldán"
+     },
+     "means": {
+      "en": "a Muslim prince",
+      "es": "un príncipe musulmán"
+     }
+    },
+    {
+     "y": 1132,
+     "lang": "written-latin",
+     "w": "ammiratus ammiratorum",
+     "at": [
+      13.36,
+      38.12
+     ],
+     "place": {
+      "en": "Palermo, capital of Norman Sicily",
+      "es": "Palermo, capital de la Sicilia normanda"
+     },
+     "means": {
+      "en": "emir of emirs: chief minister, with the fleet",
+      "es": "emir de emires: gran ministro, con la flota"
+     },
+     "x": {
+      "en": "The first was George of Antioch, a Christian who spoke Greek and Arabic. His church in Palermo is still called Saint Mary of the Admiral.",
+      "es": "El primero fue Jorge de Antioquía, un cristiano que hablaba griego y árabe. Su iglesia en Palermo aún se llama Santa María del Almirante."
+     },
+     "of": 0
+    },
+    {
+     "y": 1212,
+     "lang": "french",
+     "w": "amiral",
+     "at": [
+      28.97,
+      41.01
+     ],
+     "place": {
+      "en": "Villehardouin, on crusade",
+      "es": "Villehardouin, en la cruzada"
+     },
+     "means": {
+      "en": "commander of a fleet",
+      "es": "comandante de una flota"
+     }
+    },
+    {
+     "y": 1254,
+     "lang": "spanish",
+     "w": "almirante",
+     "at": [
+      -5.98,
+      37.39
+     ],
+     "place": {
+      "en": "Seville",
+      "es": "Sevilla"
+     },
+     "x": {
+      "en": "An old Spanish word for an emir. Now Alfonso X had an \"almirante de la mar\". The al- was added by habit: so many Arabic words had it.",
+      "es": "Era una vieja palabra para un emir. Ahora Alfonso X tenía un \"almirante de la mar\". El al- se le pegó por costumbre: tantas palabras árabes lo traían."
+     },
+     "of": 3
+    },
+    {
+     "y": 1289,
+     "lang": "catalan",
+     "w": "almirall",
+     "at": [
+      2.17,
+      41.38
+     ],
+     "place": {
+      "en": "Barcelona",
+      "es": "Barcelona"
+     },
+     "x": {
+      "en": "In those years Roger of Lauria led the Catalan and Aragonese fleet and won battle after battle.",
+      "es": "En esos años, Roger de Lauria mandaba la flota catalana y aragonesa y ganaba batalla tras batalla."
+     },
+     "of": 3
+    },
+    {
+     "y": 1425,
+     "lang": "english",
+     "w": "admiral",
+     "at": [
+      -1.1,
+      50.8
+     ],
+     "place": {
+      "en": "Portsmouth",
+      "es": "Portsmouth"
+     },
+     "x": {
+      "en": "English also knew the older sense: in its romances an \"amiral\" was still a Muslim lord.",
+      "es": "El inglés también conocía el sentido antiguo: en sus romances, un \"amiral\" era todavía un señor musulmán."
+     },
+     "of": 4
+    },
+    {
+     "y": 1492,
+     "lang": "dutch",
+     "w": "amirael, admirael",
+     "at": [
+      3.61,
+      51.5
+     ],
+     "place": {
+      "en": "Zeeland",
+      "es": "Zelanda"
+     },
+     "of": 4
+    },
+    {
+     "y": 1700,
+     "lang": "russian",
+     "w": "admiral",
+     "native": "адмирал",
+     "at": [
+      39.2,
+      51.66
+     ],
+     "place": {
+      "en": "Voronezh, Peter the Great's shipyards",
+      "es": "Vorónezh, astilleros de Pedro el Grande"
+     },
+     "x": {
+      "en": "Peter built Russia's first war fleet, with Dutch shipwrights and Dutch words.",
+      "es": "Pedro construyó la primera flota de guerra rusa, con carpinteros holandeses y palabras holandesas."
+     }
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Corominas and Pascual, Diccionario crítico etimológico castellano e hispánico",
+    "Etymologisch woordenboek van het Nederlands (etymologiebank.nl)",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)",
+    "Vasmer, Etymological Dictionary of the Russian Language"
+   ]
+  },
+  {
+   "id": "checkmate",
+   "icon": "♟️",
+   "kind": "loan",
+   "name": {
+    "en": "checkmate",
+    "es": "jaque mate",
+    "pt": "xeque-mate",
+    "fr": "échec et mat",
+    "de": "Schachmatt"
+   },
+   "story": {
+    "en": "You warn the king: shāh! And when he has no way out: shāh māt, \"the king is helpless\". The Arabs heard their own word māta, \"he died\", and so people still say that it means \"the king is dead\". From crying \"king!\" at the board came the game's name in French, échecs, and échec, a failure. In England, check became holding back, then making sure. The king's money was counted on a chequered cloth: hence the Exchequer, and the bank's cheque.",
+    "es": "Al rey se le avisa: ¡shāh! Y cuando ya no tiene salida: shāh māt, \"el rey está sin recursos\". Los árabes oyeron en eso su propia palabra māta, \"murió\", y por eso todavía se dice que significa \"el rey ha muerto\". De gritar \"¡rey!\" ante el tablero salieron el nombre francés del juego, échecs, y échec, un fracaso. En Inglaterra, check pasó a ser frenar, y luego comprobar. Las cuentas del rey se hacían sobre un paño a cuadros: de ahí el Exchequer, y el cheque del banco."
+   },
+   "stops": [
+    {
+     "y": 600,
+     "lang": "persian",
+     "w": "shāh māt",
+     "native": "شاه مات",
+     "at": [
+      44.58,
+      33.09
+     ],
+     "place": {
+      "en": "Ctesiphon, capital of Persia",
+      "es": "Ctesifonte, capital de Persia"
+     },
+     "means": {
+      "en": "the king is helpless",
+      "es": "el rey está sin salida"
+     },
+     "x": {
+      "en": "The game had come from India, where it was called \"the four parts of the army\".",
+      "es": "El juego había venido de la India, donde se llamaba \"las cuatro partes del ejército\"."
+     }
+    },
+    {
+     "y": 850,
+     "lang": "arabic",
+     "w": "shāh māt",
+     "native": "شاه مات",
+     "at": [
+      44.4,
+      33.32
+     ],
+     "place": {
+      "en": "Baghdad",
+      "es": "Bagdad"
+     },
+     "means": {
+      "en": "understood as: the king died",
+      "es": "entendido como: el rey murió"
+     }
+    },
+    {
+     "y": 1100,
+     "lang": "french",
+     "w": "eschec",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "The Song of Roland",
+      "es": "El Cantar de Roldán"
+     },
+     "means": {
+      "en": "\"king!\"; in the plural, the game",
+      "es": "\"¡rey!\"; en plural, el juego"
+     },
+     "x": {
+      "en": "French put an e before sc- (schola gave école), and here too: scac, eschac, eschec.",
+      "es": "El francés ponía una e delante de sc-, como en escuela, y también aquí: scac, eschac, eschec."
+     }
+    },
+    {
+     "y": 1178,
+     "lang": "anglo-norman",
+     "w": "eschequier",
+     "at": [
+      -1.31,
+      51.06
+     ],
+     "place": {
+      "en": "Winchester, the king's treasury",
+      "es": "Winchester, el tesoro del rey"
+     },
+     "means": {
+      "en": "chessboard; the cloth for counting money",
+      "es": "tablero; el paño para contar dinero"
+     },
+     "x": {
+      "en": "The king's officials moved counters over a cloth marked in squares. Britain's finance ministry is still the Exchequer.",
+      "es": "Los funcionarios del rey movían fichas sobre un paño a cuadros. El ministerio de Hacienda británico aún se llama Exchequer."
+     }
+    },
+    {
+     "y": 1200,
+     "lang": "german",
+     "w": "schāch unde mat",
+     "at": [
+      10.31,
+      50.97
+     ],
+     "place": {
+      "en": "The Wartburg, among the court poets",
+      "es": "La Wartburg, entre los poetas de corte"
+     },
+     "means": {
+      "en": "check and mate",
+      "es": "jaque y mate"
+     },
+     "x": {
+      "en": "Matt also came to mean weak or dull: in German, a tired person is matt, and so is paint without shine.",
+      "es": "Matt pasó a significar también débil o apagado: en alemán es matt quien está rendido, y la pintura sin brillo."
+     },
+     "of": 2
+    },
+    {
+     "y": 1280,
+     "lang": "russian",
+     "w": "shakhmaty",
+     "native": "шахматы",
+     "at": [
+      31.28,
+      58.52
+     ],
+     "place": {
+      "en": "Novgorod",
+      "es": "Nóvgorod"
+     },
+     "means": {
+      "en": "chess",
+      "es": "ajedrez"
+     },
+     "x": {
+      "en": "Russians named the whole game after the last move. The word may have come through German merchants or up the Volga from the East.",
+      "es": "Los rusos le pusieron a todo el juego el nombre de la última jugada. Pudo llegar con mercaderes alemanes o desde Oriente, por el Volga."
+     },
+     "sure": false
+    },
+    {
+     "y": 1283,
+     "lang": "spanish",
+     "w": "xaque, mate",
+     "at": [
+      -5.98,
+      37.39
+     ],
+     "place": {
+      "en": "Seville, Alfonso X's Book of Games",
+      "es": "Sevilla, el Libro de los juegos"
+     },
+     "means": {
+      "en": "check, mate",
+      "es": "jaque, mate"
+     },
+     "x": {
+      "en": "Ajedrez is another Arabic word, ash-shiṭranj, and the bishop is al-fīl, \"the elephant\": alfil.",
+      "es": "Ajedrez es otra palabra árabe, ash-shiṭranj, y el alfil es al-fīl, \"el elefante\"."
+     },
+     "of": 1
+    },
+    {
+     "y": 1370,
+     "lang": "english",
+     "w": "chek, mat",
+     "at": [
+      -0.1,
+      51.51
+     ],
+     "place": {
+      "en": "London, in the days of Chaucer",
+      "es": "Londres, en tiempos de Chaucer"
+     },
+     "means": {
+      "en": "checkmate",
+      "es": "jaque mate"
+     },
+     "x": {
+      "en": "The cheque took its French-looking spelling from the Exchequer, in the 18th century.",
+      "es": "El cheque tomó su grafía de aire francés del Exchequer, en el siglo XVIII."
+     },
+     "of": 2
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)",
+    "Corominas and Pascual, Diccionario crítico etimológico castellano e hispánico",
+    "Vasmer, Etymological Dictionary of the Russian Language",
+    "Oxford English Dictionary and Merriam-Webster, first known uses"
+   ]
+  },
+  {
+   "id": "tulip",
+   "icon": "🌷",
+   "kind": "loan",
+   "name": {
+    "en": "tulip",
+    "es": "tulipán",
+    "pt": "tulipa",
+    "fr": "tulipe",
+    "de": "Tulpe"
+   },
+   "story": {
+    "en": "Turban and tulip are one word. Persian dulband, Turkish tülbent, is the cloth wound round the head. The emperor's ambassador, Busbecq, wrote that the Turks called the flower \"tulipan\". In fact they called it lâle, and still do. Perhaps somebody told him what the flower looked like, or he saw it tucked into a turban. The mistake went to Vienna and Leiden with the bulbs. Spanish and Italian keep the -an; Dutch tulp and German Tulpe lost it.",
+    "es": "Turbante y tulipán son la misma palabra. El dulband persa, tülbent en turco, es la tela que se enrolla en la cabeza. Busbecq, embajador del emperador, escribió que los turcos llamaban \"tulipan\" a la flor. En realidad la llamaban lâle, y así la llaman todavía. Quizá alguien le dijo a qué se parecía, o la vio prendida en un turbante. El error viajó a Viena y a Leiden junto con los bulbos. El español y el italiano conservan el final; el tulp holandés y la Tulpe alemana lo perdieron."
+   },
+   "stops": [
+    {
+     "y": 1300,
+     "lang": "persian",
+     "w": "dulband",
+     "native": "دلبند",
+     "at": [
+      62.2,
+      34.35
+     ],
+     "place": {
+      "en": "Herat",
+      "es": "Herat"
+     },
+     "means": {
+      "en": "cloth wound round the head, turban",
+      "es": "tela enrollada en la cabeza, turbante"
+     }
+    },
+    {
+     "y": 1450,
+     "lang": "turkish",
+     "w": "tülbent",
+     "native": "دلبند",
+     "at": [
+      26.56,
+      41.68
+     ],
+     "place": {
+      "en": "Edirne",
+      "es": "Edirne"
+     },
+     "x": {
+      "en": "In Turkish today, tülbent is the fine muslin for a headscarf.",
+      "es": "En el turco de hoy, tülbent es la muselina fina de los pañuelos para la cabeza."
+     }
+    },
+    {
+     "y": 1487,
+     "lang": "italian",
+     "w": "turbante",
+     "at": [
+      12.34,
+      45.44
+     ],
+     "place": {
+      "en": "Venice",
+      "es": "Venecia"
+     },
+     "means": {
+      "en": "turban",
+      "es": "turbante"
+     }
+    },
+    {
+     "y": 1500,
+     "lang": "french",
+     "w": "toliban, turbant",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "x": {
+      "en": "For a while French had both an l and an r in the middle: toliban, turban. The flower would keep the l and the hat the r.",
+      "es": "Durante un tiempo el francés dudó entre la l y la r: toliban, turban. La flor se quedaría con la l, y el turbante, con la r."
+     }
+    },
+    {
+     "y": 1554,
+     "lang": "written-latin",
+     "w": "tulipan",
+     "at": [
+      28.0,
+      41.4
+     ],
+     "place": {
+      "en": "The road to Constantinople",
+      "es": "El camino a Constantinopla"
+     },
+     "means": {
+      "en": "the flower",
+      "es": "la flor"
+     },
+     "x": {
+      "en": "Busbecq saw fields of them flowering in midwinter, and paid well for a few.",
+      "es": "Busbecq vio campos enteros en flor en pleno invierno, y pagó bien por unos cuantos."
+     },
+     "of": 1
+    },
+    {
+     "y": 1578,
+     "lang": "english",
+     "w": "tulipan, tulipa",
+     "at": [
+      -0.1,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     }
+    },
+    {
+     "y": 1581,
+     "lang": "dutch",
+     "w": "tulipa, tulp",
+     "at": [
+      4.49,
+      52.16
+     ],
+     "place": {
+      "en": "Leiden",
+      "es": "Leiden"
+     },
+     "x": {
+      "en": "In the winter of 1637 one bulb could be promised for the price of a house, until in February the buyers stopped coming.",
+      "es": "En el invierno de 1637, un bulbo podía prometerse por el precio de una casa, hasta que en febrero dejaron de llegar compradores."
+     },
+     "of": 4
+    },
+    {
+     "y": 1600,
+     "lang": "french",
+     "w": "tulipan, tulipe",
+     "at": [
+      3.06,
+      50.64
+     ],
+     "place": {
+      "en": "Northern France",
+      "es": "El norte de Francia"
+     },
+     "of": 4
+    },
+    {
+     "y": 1650,
+     "lang": "german",
+     "w": "Tulpe",
+     "at": [
+      13.4,
+      52.52
+     ],
+     "place": {
+      "en": "Germany",
+      "es": "Alemania"
+     },
+     "x": {
+      "en": "German had said Tulipan since 1586, and took the short Dutch form along with the Dutch bulbs.",
+      "es": "El alemán decía Tulipan desde 1586, y tomó la forma corta holandesa junto con los bulbos holandeses."
+     },
+     "of": 6
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)",
+    "Etymologisch woordenboek van het Nederlands (etymologiebank.nl)",
+    "Corominas and Pascual, Diccionario crítico etimológico castellano e hispánico",
+    "Oxford English Dictionary and Merriam-Webster, first known uses"
+   ]
+  },
+  {
+   "id": "church",
+   "icon": "⛪",
+   "kind": "loan",
+   "name": {
+    "en": "church",
+    "es": "iglesia",
+    "pt": "igreja",
+    "fr": "église",
+    "de": "Kirche"
+   },
+   "story": {
+    "en": "Greek Christians of the 4th century had a word for the building: kyrikón, \"the Lord's\". Germanic peoples on the Roman border picked it up, probably around Trier, and it became church, Kirche, kerk. The Slavs took it from Germanic, and the Finns from the Swedes. The Latin West used another Greek word, ekklēsía, \"assembly\": iglesia, igreja, église. Romanian has a third, biserică, from basilica. So this one line on the map parts Europe in two.",
+    "es": "Los cristianos griegos del siglo IV tenían una palabra para el edificio: kyrikón, \"la casa del Señor\". La tomaron pueblos germánicos de la frontera romana, probablemente cerca de Tréveris, y dio church, Kirche, kerk. Los eslavos la tomaron del germánico, y los fineses, de los suecos. El Occidente latino usó otra palabra griega, ekklēsía, \"asamblea\": iglesia, igreja, église. El rumano tiene una tercera, biserică, de basílica. Así, esta línea parte en dos el mapa de Europa."
+   },
+   "stops": [
+    {
+     "y": 330,
+     "lang": "greek",
+     "w": "kyriakón, kyrikón",
+     "native": "κυριακόν",
+     "at": [
+      28.97,
+      41.01
+     ],
+     "place": {
+      "en": "The Greek-speaking East",
+      "es": "El Oriente de lengua griega"
+     },
+     "means": {
+      "en": "the Lord's (house)",
+      "es": "(la casa) del Señor"
+     }
+    },
+    {
+     "y": 350,
+     "lang": "germanic-early",
+     "w": "*kirika",
+     "at": [
+      6.64,
+      49.75
+     ],
+     "place": {
+      "en": "Trier, on the Roman border",
+      "es": "Tréveris, en la frontera romana"
+     },
+     "means": {
+      "en": "church",
+      "es": "iglesia"
+     },
+     "x": {
+      "en": "Constantine lived here and had great churches built. Nobody wrote the word down yet: it is worked out from its daughters.",
+      "es": "Constantino vivió aquí y mandó construir grandes iglesias. Nadie escribió aún la palabra: se deduce de sus hijas."
+     }
+    },
+    {
+     "y": 602,
+     "lang": "english",
+     "w": "cirice",
+     "at": [
+      1.08,
+      51.28
+     ],
+     "place": {
+      "en": "Canterbury, in King Æthelberht's laws",
+      "es": "Canterbury, en las leyes de Æthelberht"
+     },
+     "x": {
+      "en": "The oldest laws in English begin with it: who steals from God and the church pays twelve times over. The two c's are said ch.",
+      "es": "Las leyes más antiguas en inglés empiezan con ella: quien roba a Dios y a la iglesia paga doce veces lo robado. Las dos c suenan como ch."
+     }
+    },
+    {
+     "y": 750,
+     "lang": "german",
+     "w": "kirihha",
+     "at": [
+      9.38,
+      47.42
+     ],
+     "place": {
+      "en": "Saint Gall Abbey",
+      "es": "Abadía de San Galo"
+     },
+     "x": {
+      "en": "In the south, k after a vowel turned into the sound of Bach: kirihha, today Kirche.",
+      "es": "En el sur, la k después de vocal pasó a sonar casi como una jota: kirihha, hoy Kirche."
+     },
+     "of": 1
+    },
+    {
+     "y": 777,
+     "lang": "dutch",
+     "w": "Upkirika",
+     "at": [
+      5.34,
+      51.97
+     ],
+     "place": {
+      "en": "Dorestad, a port on the Rhine",
+      "es": "Dorestad, un puerto del Rin"
+     },
+     "x": {
+      "en": "\"The upper church\", in a gift of Charlemagne's to the church of Utrecht. Today, kerk.",
+      "es": "\"La iglesia de arriba\", en una donación de Carlomagno a la iglesia de Utrecht. Hoy, kerk."
+     },
+     "of": 1
+    },
+    {
+     "y": 870,
+     "lang": "church-slavonic",
+     "w": "crĭky",
+     "native": "црькꙑ",
+     "at": [
+      17.05,
+      48.8
+     ],
+     "place": {
+      "en": "Great Moravia",
+      "es": "La Gran Moravia"
+     },
+     "x": {
+      "en": "The k became ts before the i. Russian tserkov, Serbian and Croatian crkva and Polish cerkiew come from here.",
+      "es": "La k se volvió ts delante de la i. De aquí vienen el ruso tsérkov, el serbio y croata crkva y el polaco cerkiew."
+     },
+     "of": 1
+    },
+    {
+     "y": 1000,
+     "lang": "norse",
+     "w": "kirkja",
+     "at": [
+      10.4,
+      63.43
+     ],
+     "place": {
+      "en": "Trondheim, Norway",
+      "es": "Trondheim, Noruega"
+     },
+     "x": {
+      "en": "It came with missionaries from England. The Vikings' k then went back to Scotland and the north of England: kirk.",
+      "es": "Llegó con misioneros de Inglaterra. Luego la k de los vikingos volvió a Escocia y al norte de Inglaterra: kirk."
+     },
+     "of": 2
+    },
+    {
+     "y": 1200,
+     "lang": "finnish",
+     "w": "kirkko",
+     "at": [
+      22.27,
+      60.45
+     ],
+     "place": {
+      "en": "Turku, Finland",
+      "es": "Turku, Finlandia"
+     }
+    }
+   ],
+   "src": [
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)",
+    "Etymologisch woordenboek van het Nederlands (etymologiebank.nl)",
+    "Oxford English Dictionary and Merriam-Webster, first known uses",
+    "Vasmer, Etymological Dictionary of the Russian Language",
+    "Svenska Akademiens ordbok (saob.se)"
+   ]
+  },
+  {
+   "id": "paper",
+   "icon": "📄",
+   "kind": "loan",
+   "name": {
+    "en": "paper",
+    "es": "papel",
+    "pt": "papel",
+    "fr": "papier",
+    "de": "Papier"
+   },
+   "story": {
+    "en": "The word is older than the thing. Pápyros was a reed of the Nile and the sheets made from it. Paper, made from rags, was invented in China; the Arabs learned the craft in Central Asia and brought it to al-Andalus. They called it kāghad, a word from Persian. But when Catalans learned to make it around Xàtiva, they gave the new sheet the old Latin name, and sold both to their neighbours. Russian went its own way: bumaga.",
+    "es": "La palabra es más vieja que la cosa. Pápyros era un junco del Nilo y las hojas que se hacían con él. El papel, hecho de trapos, se inventó en China; los árabes aprendieron el oficio en Asia Central y lo llevaron a al-Ándalus. Lo llamaban kāghad, palabra venida del persa. Pero cuando los catalanes aprendieron a hacerlo cerca de Játiva, le dieron a la hoja nueva el viejo nombre latino, y vendieron las dos cosas a sus vecinos. El ruso siguió su propio camino: bumaga."
+   },
+   "stops": [
+    {
+     "y": -300,
+     "lang": "greek",
+     "w": "pápyros",
+     "native": "πάπυρος",
+     "at": [
+      31.0,
+      30.9
+     ],
+     "place": {
+      "en": "The Nile delta, Egypt",
+      "es": "El delta del Nilo, Egipto"
+     },
+     "means": {
+      "en": "a reed of the Nile, and sheets made of it",
+      "es": "un junco del Nilo, y las hojas hechas con él"
+     },
+     "x": {
+      "en": "It is often said to be Egyptian for \"the king's\". That is a guess: no Egyptian text has it.",
+      "es": "Se dice a menudo que en egipcio significaba \"lo del rey\". Es una conjetura: ningún texto egipcio la trae."
+     }
+    },
+    {
+     "y": -50,
+     "lang": "latin",
+     "w": "papyrus",
+     "at": [
+      12.49,
+      41.89
+     ],
+     "place": {
+      "en": "Rome",
+      "es": "Roma"
+     }
+    },
+    {
+     "y": 1249,
+     "lang": "catalan",
+     "w": "paper",
+     "at": [
+      3.08,
+      42.53
+     ],
+     "place": {
+      "en": "Collioure, in the harbour tolls",
+      "es": "Colliure, en los derechos del puerto"
+     },
+     "means": {
+      "en": "sheets made of rags",
+      "es": "hojas hechas de trapos"
+     },
+     "x": {
+      "en": "The list of duties to pay has pepper, saffron and a \"load of paper\". Xàtiva had been famous for its paper a century before, under Muslim rule.",
+      "es": "La lista de lo que se paga trae pimienta, azafrán y una \"carga de paper\". Játiva ya era famosa por su papel un siglo antes, bajo gobierno musulmán."
+     }
+    },
+    {
+     "y": 1290,
+     "lang": "french",
+     "w": "papier",
+     "at": [
+      4.08,
+      48.3
+     ],
+     "place": {
+      "en": "The fairs of Champagne",
+      "es": "Las ferias de Champaña"
+     },
+     "x": {
+      "en": "In the south of France, bills tell \"Catalan paper\" from \"Lombard paper\".",
+      "es": "En el sur de Francia, las cuentas distinguen el \"papel catalán\" del \"papel lombardo\"."
+     }
+    },
+    {
+     "y": 1330,
+     "lang": "spanish",
+     "w": "papel",
+     "at": [
+      -3.05,
+      40.83
+     ],
+     "place": {
+      "en": "Hita, in the Book of Good Love",
+      "es": "Hita, en el Libro de buen amor"
+     },
+     "x": {
+      "en": "There it rhymes with words in -er: the poet still said paper, as the Catalans did. The l came later.",
+      "es": "Ahí rima con palabras en -er: el poeta todavía decía paper, como los catalanes. La l vino después."
+     },
+     "of": 2
+    },
+    {
+     "y": 1351,
+     "lang": "dutch",
+     "w": "papier",
+     "at": [
+      3.22,
+      51.21
+     ],
+     "place": {
+      "en": "Bruges",
+      "es": "Brujas"
+     },
+     "of": 3
+    },
+    {
+     "y": 1370,
+     "lang": "english",
+     "w": "papir",
+     "at": [
+      -0.1,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "x": {
+      "en": "English monks and clerks went on writing on parchment, sheepskin, for anything that had to last.",
+      "es": "Los monjes y escribanos ingleses siguieron usando pergamino, piel de oveja, para todo lo que debía durar."
+     },
+     "of": 3
+    },
+    {
+     "y": 1400,
+     "lang": "german",
+     "w": "papier",
+     "at": [
+      11.08,
+      49.45
+     ],
+     "place": {
+      "en": "Nuremberg",
+      "es": "Núremberg"
+     },
+     "x": {
+      "en": "The first paper mill known in Germany had begun to turn here in 1390.",
+      "es": "Aquí había empezado a girar en 1390 el primer molino de papel que se conoce en Alemania."
+     },
+     "of": 3
+    }
+   ],
+   "src": [
+    "Coromines, Diccionari etimològic i complementari de la llengua catalana (decat.iec.cat)",
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)",
+    "Etymologisch woordenboek van het Nederlands (etymologiebank.nl)",
+    "Corominas and Pascual, Diccionario crítico etimológico castellano e hispánico"
+   ]
+  },
+  {
+   "id": "chair",
+   "icon": "🪑",
+   "kind": "loan",
+   "name": {
+    "en": "chair",
+    "es": "silla",
+    "pt": "cadeira",
+    "fr": "chaise",
+    "de": "Stuhl"
+   },
+   "story": {
+    "en": "Kathédra was \"what you sit down on\". In Rome it became the armchair of a teacher, and then of a bishop: a cathedral is the church that has his chair. In the west it went back to being any seat: cadeira, cadira, chaiere. In Castile it slid from the seat to the part of you that sits, cadera, the hip, and silla took over the furniture. Around 1400 Parisians were turning r into z, and so French has two: the professor's chaire, and the chaise at the table.",
+    "es": "Kathédra era \"donde uno se sienta\". En Roma fue el sillón del maestro y luego el del obispo: una catedral es la iglesia que tiene su silla. En el oeste volvió a ser cualquier asiento: cadeira, cadira, chaiere. En Castilla pasó del asiento a la parte del cuerpo que se sienta, la cadera, y del mueble se encargó la silla. Hacia 1400, en París cambiaban la r por z, y por eso el francés tiene dos: la chaire del profesor y la chaise de la mesa."
+   },
+   "stops": [
+    {
+     "y": -400,
+     "lang": "greek",
+     "w": "kathédra",
+     "native": "καθέδρα",
+     "at": [
+      23.73,
+      37.98
+     ],
+     "place": {
+      "en": "Athens",
+      "es": "Atenas"
+     },
+     "means": {
+      "en": "seat, armchair",
+      "es": "asiento, sillón"
+     },
+     "x": {
+      "en": "From kata, \"down\", and hédra, \"seat\".",
+      "es": "De kata, \"abajo\", y hédra, \"asiento\"."
+     }
+    },
+    {
+     "y": -30,
+     "lang": "latin",
+     "w": "cathedra",
+     "at": [
+      12.49,
+      41.89
+     ],
+     "place": {
+      "en": "Rome",
+      "es": "Roma"
+     },
+     "means": {
+      "en": "armchair; later, a teacher's or bishop's seat",
+      "es": "sillón; luego, el asiento del maestro o del obispo"
+     }
+    },
+    {
+     "y": 1043,
+     "lang": "catalan",
+     "w": "cadira",
+     "at": [
+      2.17,
+      41.38
+     ],
+     "place": {
+      "en": "Catalonia",
+      "es": "Cataluña"
+     },
+     "means": {
+      "en": "any chair",
+      "es": "cualquier silla"
+     },
+     "x": {
+      "en": "Between vowels the Latin t softened to d. Portuguese has the same in cadeira.",
+      "es": "Entre vocales, la t latina se suavizó en d. Lo mismo hizo el portugués en cadeira."
+     }
+    },
+    {
+     "y": 1120,
+     "lang": "french",
+     "w": "chaere",
+     "at": [
+      1.1,
+      49.44
+     ],
+     "place": {
+      "en": "Normandy",
+      "es": "Normandía"
+     },
+     "means": {
+      "en": "seat, throne",
+      "es": "asiento, trono"
+     },
+     "x": {
+      "en": "In French the t went altogether, and ca- became cha-, as in cantare, chanter.",
+      "es": "En francés la t desapareció del todo, y ca- se volvió cha-, como en cantare, chanter."
+     },
+     "of": 1
+    },
+    {
+     "y": 1176,
+     "lang": "welsh",
+     "w": "cadair",
+     "at": [
+      -4.66,
+      52.08
+     ],
+     "place": {
+      "en": "Cardigan Castle, Wales",
+      "es": "Castillo de Cardigan, Gales"
+     },
+     "means": {
+      "en": "chair",
+      "es": "silla"
+     },
+     "x": {
+      "en": "Welsh had it from Roman Britain. Here Lord Rhys gave a chair to the best poet and another to the best musician; poets still compete for one.",
+      "es": "El galés la tenía desde la Britania romana. Aquí lord Rhys dio una silla al mejor poeta y otra al mejor músico; los poetas aún compiten por una."
+     },
+     "of": 1
+    },
+    {
+     "y": 1260,
+     "lang": "spanish",
+     "w": "cadera",
+     "at": [
+      -4.02,
+      39.86
+     ],
+     "place": {
+      "en": "Toledo",
+      "es": "Toledo"
+     },
+     "means": {
+      "en": "chair; then the hip",
+      "es": "silla; luego la cadera"
+     },
+     "x": {
+      "en": "Learned Spanish took the word again, straight from the Latin books: cátedra, a professor's post.",
+      "es": "El español culto volvió a tomar la palabra de los libros en latín: cátedra, el puesto del profesor."
+     },
+     "of": 1
+    },
+    {
+     "y": 1300,
+     "lang": "english",
+     "w": "chaiere",
+     "at": [
+      1.08,
+      51.28
+     ],
+     "place": {
+      "en": "Canterbury",
+      "es": "Canterbury"
+     },
+     "means": {
+      "en": "a chair with a back",
+      "es": "una silla con respaldo"
+     },
+     "x": {
+      "en": "From the Normans. The older word, stool, had to make do with a seat without a back.",
+      "es": "De los normandos. La palabra más antigua, stool, se quedó con el asiento sin respaldo."
+     },
+     "of": 3
+    },
+    {
+     "y": 1420,
+     "lang": "french",
+     "w": "chaise",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "of": 3
+    },
+    {
+     "y": 1550,
+     "lang": "german",
+     "w": "Katheder",
+     "at": [
+      12.65,
+      51.87
+     ],
+     "place": {
+      "en": "The university of Wittenberg",
+      "es": "La universidad de Wittenberg"
+     },
+     "means": {
+      "en": "a lecturer's desk",
+      "es": "la mesa alta del profesor"
+     },
+     "x": {
+      "en": "Taken from Latin by scholars. For the furniture German has Stuhl, the cousin of English stool.",
+      "es": "La tomaron los sabios del latín. Para el mueble, el alemán tiene Stuhl, prima del inglés stool."
+     },
+     "of": 1
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Corominas and Pascual, Diccionario crítico etimológico castellano e hispánico",
+    "Coromines, Diccionari etimològic i complementari de la llengua catalana (decat.iec.cat)",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)",
+    "Oxford English Dictionary and Merriam-Webster, first known uses"
+   ]
+  },
+  {
+   "id": "butter",
+   "icon": "🧈",
+   "kind": "loan",
+   "name": {
+    "en": "butter",
+    "es": "mantequilla",
+    "pt": "manteiga",
+    "fr": "beurre",
+    "de": "Butter"
+   },
+   "story": {
+    "en": "Greeks and Romans cooked with oil, and butter was what other peoples ate. The Greeks named it boútyron, it seems \"cow cheese\", or perhaps made that out of a northern word. Rome kept it for ointments. The peoples of the north, who made plenty of it, took the southern name all the same: butter, boter. Italian burro is French beurre. In Spanish a burro is a donkey, and what you spread is mantequilla, from manteca, a word nobody has traced for certain.",
+    "es": "Los griegos y los romanos cocinaban con aceite, y la mantequilla era lo que comían otros pueblos. Los griegos la llamaron boútyron, al parecer \"queso de vaca\", o quizá arreglaron así una palabra del norte. En Roma servía para ungüentos. Los pueblos del norte, que hacían mucha, tomaron de todos modos el nombre del sur: butter, boter. El burro italiano es el beurre francés, y no tiene nada que ver con el animal. Mantequilla viene de manteca, de origen incierto."
+   },
+   "stops": [
+    {
+     "y": -400,
+     "lang": "greek",
+     "w": "boútyron",
+     "native": "βούτυρον",
+     "at": [
+      27.29,
+      36.89
+     ],
+     "place": {
+      "en": "Kos, among the pupils of Hippocrates",
+      "es": "Cos, entre los discípulos de Hipócrates"
+     },
+     "means": {
+      "en": "butter; perhaps \"cow cheese\"",
+      "es": "mantequilla; quizá \"queso de vaca\""
+     },
+     "x": {
+      "en": "A medical book tells how the Scythians of the steppe shake mare's milk until the fat rises to the top.",
+      "es": "Un libro de medicina cuenta que los escitas de la estepa agitan leche de yegua hasta que sube la grasa."
+     }
+    },
+    {
+     "y": 77,
+     "lang": "latin",
+     "w": "būtȳrum",
+     "at": [
+      12.49,
+      41.89
+     ],
+     "place": {
+      "en": "Rome",
+      "es": "Roma"
+     },
+     "x": {
+      "en": "Pliny calls it the finest food of the \"barbarian peoples\", and the one that sets their rich apart from their poor.",
+      "es": "Plinio la llama el alimento más fino de los \"pueblos bárbaros\", y el que distingue entre ellos a los ricos de los pobres."
+     }
+    },
+    {
+     "y": 700,
+     "lang": "english",
+     "w": "butere",
+     "at": [
+      -1.31,
+      51.06
+     ],
+     "place": {
+      "en": "Southern England",
+      "es": "El sur de Inglaterra"
+     }
+    },
+    {
+     "y": 1050,
+     "lang": "german",
+     "w": "butira",
+     "at": [
+      9.38,
+      47.42
+     ],
+     "place": {
+      "en": "By Lake Constance",
+      "es": "Junto al lago de Constanza"
+     },
+     "x": {
+      "en": "The older word was anko, and in parts of Switzerland butter is still Anke.",
+      "es": "La palabra más antigua era anko, y en partes de Suiza la mantequilla sigue siendo Anke."
+     },
+     "of": 1
+    },
+    {
+     "y": 1120,
+     "lang": "french",
+     "w": "bure, burre",
+     "at": [
+      1.1,
+      49.44
+     ],
+     "place": {
+      "en": "Normandy",
+      "es": "Normandía"
+     },
+     "x": {
+      "en": "Rouen cathedral has a \"Butter Tower\": it is said to have been paid for by people who wanted to eat butter in Lent.",
+      "es": "La catedral de Ruan tiene una \"Torre de la Mantequilla\": se dice que la pagó la gente que quería comerla en Cuaresma."
+     },
+     "of": 1
+    },
+    {
+     "y": 1155,
+     "lang": "dutch",
+     "w": "boter",
+     "at": [
+      3.22,
+      51.21
+     ],
+     "place": {
+      "en": "Flanders",
+      "es": "Flandes"
+     },
+     "of": 1
+    },
+    {
+     "y": 1350,
+     "lang": "italian",
+     "w": "burro",
+     "at": [
+      9.19,
+      45.46
+     ],
+     "place": {
+      "en": "The Po valley",
+      "es": "El valle del Po"
+     },
+     "x": {
+      "en": "Borrowed over the Alps from French. South of the Po, oil went on ruling the kitchen.",
+      "es": "Vino del francés, por encima de los Alpes. Al sur del Po, en la cocina siguió mandando el aceite."
+     },
+     "of": 4
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Etymologisch woordenboek van het Nederlands (etymologiebank.nl)",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)",
+    "Corominas and Pascual, Diccionario crítico etimológico castellano e hispánico",
+    "Treccani, Vocabolario (treccani.it)"
+   ]
+  },
+  {
+   "id": "tea",
+   "icon": "🍵",
+   "kind": "loan",
+   "name": {
+    "en": "tea",
+    "es": "té",
+    "pt": "chá",
+    "fr": "thé",
+    "de": "Tee"
+   },
+   "story": {
+    "en": "In China the sign is one, 茶, but it is said in many ways: chá in Canton and the north, tê in the port of Amoy. Whoever bought it overland, or from Macau like the Portuguese, says chá: chay in Russian, çay in Turkish, chai in Hindi. Whoever got it from the Dutch, who loaded at Java the tea of Amoy, says té, thé, Tee, tea. Polish has a third way: herbata, from Latin herba thea, \"tea herb\". The word tells you by which door it came in.",
+    "es": "En China el signo es uno, 茶, pero se dice de muchas maneras: chá en Cantón y en el norte, tê en el puerto de Amoy. Quien lo compró por tierra, o en Macao, como los portugueses, dice chá: chay en ruso, çay en turco, chai en hindi. Quien lo recibió de los holandeses, que cargaban en Java el té de Amoy, dice té, thé, Tee, tea. El polaco tiene un tercer camino: herbata, del latín herba thea, \"hierba té\". La palabra dice por qué puerta entró."
+   },
+   "stops": [
+    {
+     "y": 760,
+     "lang": "chinese",
+     "w": "chá",
+     "native": "茶",
+     "at": [
+      108.94,
+      34.34
+     ],
+     "place": {
+      "en": "Chang'an, capital of the Tang",
+      "es": "Chang'an, capital de los Tang"
+     },
+     "means": {
+      "en": "tea",
+      "es": "té"
+     },
+     "x": {
+      "en": "In these years Lu Yu wrote the first book about tea: how to grow it, boil it and drink it.",
+      "es": "En estos años, Lu Yu escribió el primer libro sobre el té: cómo cultivarlo, hervirlo y beberlo."
+     }
+    },
+    {
+     "y": 1550,
+     "lang": "persian",
+     "w": "chāy",
+     "native": "چای",
+     "at": [
+      49.6,
+      37.3
+     ],
+     "place": {
+      "en": "Gilan, on the Caspian Sea",
+      "es": "Guilán, a orillas del mar Caspio"
+     },
+     "x": {
+      "en": "A merchant from here, Hajji Muhammad, told the Venetians about \"Chiai Catai\", the tea of China: the first Europe read of it.",
+      "es": "Un mercader de aquí, Hayyi Muhammad, les habló a los venecianos del \"Chiai Catai\", el té de China: lo primero que Europa leyó sobre él."
+     }
+    },
+    {
+     "y": 1560,
+     "lang": "portuguese",
+     "w": "chá",
+     "at": [
+      113.54,
+      22.19
+     ],
+     "place": {
+      "en": "Macau",
+      "es": "Macao"
+     },
+     "x": {
+      "en": "The Portuguese settled here in the 1550s and heard the word in Cantonese.",
+      "es": "Los portugueses se instalaron aquí en la década de 1550 y oyeron la palabra en cantonés."
+     },
+     "of": 0
+    },
+    {
+     "y": 1610,
+     "lang": "chinese",
+     "w": "tê",
+     "native": "茶",
+     "at": [
+      118.09,
+      24.48
+     ],
+     "place": {
+      "en": "Amoy (Xiamen), in Hokkien",
+      "es": "Amoy (Xiamen), en hokkien"
+     },
+     "x": {
+      "en": "An old t, which most of China turned into ch, stayed a t on this coast.",
+      "es": "Una t antigua, que en casi toda China se volvió ch, siguió siendo t en esta costa."
+     },
+     "of": 0
+    },
+    {
+     "y": 1637,
+     "lang": "dutch",
+     "w": "thee",
+     "at": [
+      4.9,
+      52.37
+     ],
+     "place": {
+      "en": "Amsterdam",
+      "es": "Ámsterdam"
+     },
+     "x": {
+      "en": "The Company's directors order \"some jars of Chinese tea\" with every ship from Java.",
+      "es": "Los directores de la Compañía piden \"unas tinajas de té chino\" en cada barco que venga de Java."
+     }
+    },
+    {
+     "y": 1638,
+     "lang": "russian",
+     "w": "chay",
+     "native": "чай",
+     "at": [
+      37.62,
+      55.75
+     ],
+     "place": {
+      "en": "Moscow",
+      "es": "Moscú"
+     },
+     "x": {
+      "en": "A Mongol khan sent some to the tsar. The envoy tried to refuse it: who would want dry leaves?",
+      "es": "Un kan mongol le mandó un poco al zar. El enviado quiso rechazarlo: ¿quién iba a querer unas hojas secas?"
+     },
+     "of": 0
+    },
+    {
+     "y": 1648,
+     "lang": "french",
+     "w": "thé",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "x": {
+      "en": "The h is never heard. It only makes the word look learned, as if it were Greek.",
+      "es": "La h no suena. Solo le da a la palabra un aire culto, como si fuera griega."
+     },
+     "of": 4
+    },
+    {
+     "y": 1655,
+     "lang": "english",
+     "w": "tea",
+     "at": [
+      -0.1,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "x": {
+      "en": "English had first tried chaa, in 1598. For a century after, tea was said \"tay\", and poets rhymed it with obey.",
+      "es": "El inglés había probado antes con chaa, en 1598. Durante un siglo tea se dijo \"tei\", y los poetas la rimaban con obey."
+     },
+     "of": 4
+    },
+    {
+     "y": 1700,
+     "lang": "polish",
+     "w": "herbata",
+     "at": [
+      21.01,
+      52.23
+     ],
+     "place": {
+      "en": "Warsaw",
+      "es": "Varsovia"
+     },
+     "x": {
+      "en": "The Latin of the apothecaries' jars, run together. Lithuanian made arbata of it.",
+      "es": "El latín de los frascos de botica, dicho de corrido. El lituano hizo de ahí arbata."
+     },
+     "of": 4
+    }
+   ],
+   "src": [
+    "Etymologisch woordenboek van het Nederlands (etymologiebank.nl)",
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)",
+    "Vasmer, Etymological Dictionary of the Russian Language",
+    "Oxford English Dictionary and Merriam-Webster, first known uses"
+   ]
+  },
+  {
+   "id": "rice",
+   "icon": "🍚",
+   "kind": "loan",
+   "name": {
+    "en": "rice",
+    "es": "arroz",
+    "pt": "arroz",
+    "fr": "riz",
+    "de": "Reis"
+   },
+   "story": {
+    "en": "Alexander's soldiers saw rice growing in India, and Greeks wrote its name as óryza, probably after hearing it from Iranians. Rome knew it as a dear medicine from far away. The Arabs grew it in Egypt, and then in the marshes of Valencia: ar-ruzz, arroz, with the article inside. Italy had its riso from Byzantine Greek, and from the Po valley the word went north: ris, rice, Reis. The z of French riz was put back by scholars, so that it would look like Latin.",
+    "es": "Los soldados de Alejandro vieron crecer el arroz en la India, y los griegos escribieron su nombre óryza, probablemente tras oírlo de los iranios. Roma lo conoció como una medicina cara y lejana. Los árabes lo sembraron en Egipto, y luego en las marismas de Valencia: ar-ruzz, arroz, con el artículo adentro. Italia sacó su riso del griego bizantino, y del valle del Po la palabra subió al norte: ris, rice, Reis. La z del riz francés la pusieron los eruditos, para que se pareciera al latín."
+   },
+   "stops": [
+    {
+     "y": -800,
+     "lang": "sanskrit",
+     "w": "vrīhi",
+     "native": "व्रीहि",
+     "at": [
+      80.3,
+      26.4
+     ],
+     "place": {
+      "en": "The Ganges plain, India",
+      "es": "La llanura del Ganges, India"
+     },
+     "means": {
+      "en": "rice",
+      "es": "arroz"
+     }
+    },
+    {
+     "y": -300,
+     "lang": "greek",
+     "w": "óryza",
+     "native": "ὄρυζα",
+     "at": [
+      29.9,
+      31.2
+     ],
+     "place": {
+      "en": "Alexandria",
+      "es": "Alejandría"
+     },
+     "x": {
+      "en": "The word had changed on the way through Iran: Pashto, in Afghanistan, still says wrižē.",
+      "es": "La palabra había cambiado al pasar por Irán: el pastún, en Afganistán, dice todavía wrižē."
+     }
+    },
+    {
+     "y": 50,
+     "lang": "latin",
+     "w": "oryza",
+     "at": [
+      12.49,
+      41.89
+     ],
+     "place": {
+      "en": "Rome",
+      "es": "Roma"
+     },
+     "x": {
+      "en": "Horace tells of a miser horrified at the price of the bowl of rice gruel his doctor orders.",
+      "es": "Horacio cuenta de un avaro que se horroriza por el precio del atole de arroz que le receta el médico."
+     }
+    },
+    {
+     "y": 700,
+     "lang": "arabic",
+     "w": "(ar-)ruzz",
+     "native": "الرز",
+     "at": [
+      31.23,
+      30.04
+     ],
+     "place": {
+      "en": "Fustat, Egypt",
+      "es": "Fustat, Egipto"
+     },
+     "x": {
+      "en": "Whether Arabic had it from Greek or straight from Iran is argued.",
+      "es": "Se discute si el árabe lo tomó del griego o directamente de Irán."
+     },
+     "sure": false,
+     "of": 1
+    },
+    {
+     "y": 1230,
+     "lang": "italian",
+     "w": "riso",
+     "at": [
+      14.77,
+      40.68
+     ],
+     "place": {
+      "en": "Salerno, home of doctors",
+      "es": "Salerno, tierra de médicos"
+     },
+     "of": 1
+    },
+    {
+     "y": 1251,
+     "lang": "spanish",
+     "w": "arroz",
+     "at": [
+      -4.02,
+      39.86
+     ],
+     "place": {
+      "en": "Toledo, Castile",
+      "es": "Toledo, Castilla"
+     },
+     "of": 3
+    },
+    {
+     "y": 1262,
+     "lang": "catalan",
+     "w": "arròs",
+     "at": [
+      -0.33,
+      39.3
+     ],
+     "place": {
+      "en": "The Albufera, near Valencia",
+      "es": "La Albufera, cerca de Valencia"
+     },
+     "x": {
+      "en": "The kings of Aragon tried to ban the flooded fields, for fear of fevers. The rice won, and with it paella.",
+      "es": "Los reyes de Aragón quisieron prohibir los campos inundados, por miedo a las fiebres. Ganó el arroz, y con él, la paella."
+     },
+     "of": 3
+    },
+    {
+     "y": 1270,
+     "lang": "french",
+     "w": "ris",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "x": {
+      "en": "English took it from French at about the same time: rys, now rice.",
+      "es": "El inglés la tomó del francés por la misma época: rys, hoy rice."
+     },
+     "of": 4
+    },
+    {
+     "y": 1493,
+     "lang": "hungarian",
+     "w": "rizs",
+     "at": [
+      19.04,
+      47.5
+     ],
+     "place": {
+      "en": "Buda, at a court full of Italians",
+      "es": "Buda, en una corte llena de italianos"
+     },
+     "x": {
+      "en": "Queen Beatrice of Naples had brought her countrymen with her, and their food and their words came too.",
+      "es": "La reina Beatriz de Nápoles se había traído a su gente, y con ella llegaron también su comida y sus palabras."
+     },
+     "of": 4
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Corominas and Pascual, Diccionario crítico etimológico castellano e hispánico",
+    "Coromines, Diccionari etimològic i complementari de la llengua catalana (decat.iec.cat)",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)",
+    "Új magyar etimológiai szótár (uesz.nytud.hu)"
+   ]
+  },
+  {
+   "id": "pepper",
+   "icon": "🌶️",
+   "kind": "loan",
+   "name": {
+    "en": "pepper",
+    "es": "pimienta",
+    "pt": "pimenta",
+    "fr": "poivre",
+    "de": "Pfeffer"
+   },
+   "story": {
+    "en": "Pippalī was the long pepper of the Ganges. Greeks and Romans called the round one by the same name, and paid so much for it that the word is in nearly every language of Europe. Spanish and Portuguese prefer pimienta, from Latin pigmentum, \"colour\", then \"spice\". When Columbus's people brought back a hot red fruit, it got the old name too, though it is no relation: the peppers of America, and the Serbs' paprika, \"little pepper\".",
+    "es": "Pippalī era la pimienta larga del Ganges. Griegos y romanos llamaron igual a la redonda, y pagaron tanto por ella que la palabra está en casi todas las lenguas de Europa. El español y el portugués prefieren pimienta, del latín pigmentum, \"color\" y luego \"especia\". Cuando la gente de Colón trajo un fruto rojo y picante, el chile, le tocó también el viejo nombre, aunque no son parientes: de ahí el pimiento, y la paprika de los serbios, \"pimientita\"."
+   },
+   "stops": [
+    {
+     "y": -500,
+     "lang": "sanskrit",
+     "w": "pippalī",
+     "native": "पिप्पली",
+     "at": [
+      85.14,
+      25.6
+     ],
+     "place": {
+      "en": "Bihar, India",
+      "es": "Bihar, India"
+     },
+     "means": {
+      "en": "long pepper; berry",
+      "es": "pimienta larga; baya"
+     }
+    },
+    {
+     "y": -400,
+     "lang": "greek",
+     "w": "péperi",
+     "native": "πέπερι",
+     "at": [
+      23.73,
+      37.98
+     ],
+     "place": {
+      "en": "Athens",
+      "es": "Atenas"
+     },
+     "means": {
+      "en": "pepper",
+      "es": "pimienta"
+     },
+     "x": {
+      "en": "It came by way of Persia, from a later Indian form with r, pipparī. For the Greeks it was a medicine, \"the Indian remedy\".",
+      "es": "Llegó por Persia, de una forma india más tardía, con r: pipparī. Para los griegos era una medicina, \"el remedio indio\"."
+     }
+    },
+    {
+     "y": -30,
+     "lang": "latin",
+     "w": "piper",
+     "at": [
+      12.49,
+      41.89
+     ],
+     "place": {
+      "en": "Rome",
+      "es": "Roma"
+     },
+     "x": {
+      "en": "Ships sailed for southern India with the monsoon. In 408 Alaric the Goth asked for 3,000 pounds of pepper to spare Rome.",
+      "es": "Los barcos iban al sur de la India con el monzón. En 408, el godo Alarico pidió 3 000 libras de pimienta por no atacar Roma."
+     }
+    },
+    {
+     "y": 735,
+     "lang": "english",
+     "w": "pipor",
+     "at": [
+      -1.47,
+      54.98
+     ],
+     "place": {
+      "en": "Jarrow Abbey",
+      "es": "Abadía de Jarrow"
+     },
+     "x": {
+      "en": "On his deathbed the monk Bede shared out his few treasures: some pepper, cloths and incense.",
+      "es": "En su lecho de muerte, el monje Beda repartió sus pocos tesoros: algo de pimienta, unos paños e incienso."
+     }
+    },
+    {
+     "y": 750,
+     "lang": "german",
+     "w": "pfeffar",
+     "at": [
+      9.38,
+      47.42
+     ],
+     "place": {
+      "en": "Saint Gall",
+      "es": "San Galo"
+     },
+     "x": {
+      "en": "High German turned p into pf and ff. To wish someone far away, you still send them \"where the pepper grows\".",
+      "es": "El alto alemán cambió la p en pf y en ff. A quien uno quiere lejos, aún lo manda \"adonde crece la pimienta\"."
+     },
+     "of": 2
+    },
+    {
+     "y": 1140,
+     "lang": "french",
+     "w": "peivre",
+     "at": [
+      5.37,
+      43.3
+     ],
+     "place": {
+      "en": "Marseille",
+      "es": "Marsella"
+     },
+     "of": 2
+    },
+    {
+     "y": 1193,
+     "lang": "russian",
+     "w": "pĭpĭrĭ",
+     "native": "пьпьрь",
+     "at": [
+      31.28,
+      58.52
+     ],
+     "place": {
+      "en": "Novgorod",
+      "es": "Nóvgorod"
+     },
+     "x": {
+      "en": "The Slavs had it from Latin. Today, perets; and pryanik, spiced bread, comes from the same root.",
+      "es": "Los eslavos la tomaron del latín. Hoy, périets; y de la misma raíz viene prianik, el pan de especias."
+     },
+     "of": 2
+    },
+    {
+     "y": 1700,
+     "lang": "serbo-croatian",
+     "w": "papar, paprika",
+     "at": [
+      20.46,
+      44.82
+     ],
+     "place": {
+      "en": "Belgrade",
+      "es": "Belgrado"
+     },
+     "means": {
+      "en": "pepper; paprika, the red one from America",
+      "es": "pimienta; paprika, la roja de América"
+     },
+     "x": {
+      "en": "The plant came with the Ottomans, and -ika is a small, fond ending.",
+      "es": "La planta llegó con los otomanos, y -ika es una terminación de diminutivo, cariñosa."
+     },
+     "of": 2
+    },
+    {
+     "y": 1748,
+     "lang": "hungarian",
+     "w": "paprika",
+     "at": [
+      20.15,
+      46.25
+     ],
+     "place": {
+      "en": "Szeged, Hungary",
+      "es": "Szeged, Hungría"
+     },
+     "means": {
+      "en": "the red pepper and its powder",
+      "es": "el pimiento rojo y su polvo"
+     },
+     "x": {
+      "en": "Hungarian cooking gave it to the world: English and German have the word from here.",
+      "es": "La cocina húngara se la dio al mundo: de aquí la tomaron el inglés y el alemán."
+     }
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)",
+    "Etymologisch woordenboek van het Nederlands (etymologiebank.nl)",
+    "Új magyar etimológiai szótár (uesz.nytud.hu)",
+    "Vasmer, Etymological Dictionary of the Russian Language"
+   ]
+  },
+  {
+   "id": "lemon",
+   "icon": "🍋",
+   "kind": "loan",
+   "name": {
+    "en": "lemon",
+    "es": "limón",
+    "pt": "limão",
+    "fr": "citron",
+    "de": "Zitrone"
+   },
+   "story": {
+    "en": "The lemon came from the lands between India and China, and Arab gardeners planted it from Iraq to Spain. Persian līmū and Arabic laymūn cover both the lemon and the lime, and Mexico still calls the little green one limón. In French, limon was driven out by citron, from an older Latin word, and so was Limone in German. But the old name is still in the glass: limonade, lemonade, Limo.",
+    "es": "El limón vino de las tierras entre la India y China, y los jardineros árabes lo plantaron desde Irak hasta España. El līmū persa y el laymūn árabe nombran tanto al amarillo como al verde, igual que en México, donde limón es sobre todo el verde y chiquito. En francés, a limon la desplazó citron, de una palabra latina más antigua, y lo mismo pasó en alemán. Pero el viejo nombre sigue en el vaso: limonade, limonada, Limo."
+   },
+   "stops": [
+    {
+     "y": 950,
+     "lang": "persian",
+     "w": "līmū",
+     "native": "لیمو",
+     "at": [
+      56.27,
+      27.18
+     ],
+     "place": {
+      "en": "The Strait of Hormuz, Persia",
+      "es": "El estrecho de Ormuz, Persia"
+     },
+     "means": {
+      "en": "lemon, lime",
+      "es": "limón, lima"
+     }
+    },
+    {
+     "y": 1050,
+     "lang": "arabic",
+     "w": "laymūn",
+     "native": "ليمون",
+     "at": [
+      31.23,
+      30.04
+     ],
+     "place": {
+      "en": "Cairo",
+      "es": "El Cairo"
+     }
+    },
+    {
+     "y": 1314,
+     "lang": "french",
+     "w": "limon",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris, in a book on surgery",
+      "es": "París, en un libro de cirugía"
+     },
+     "x": {
+      "en": "Probably from Italian, although French happens to write it down first.",
+      "es": "Probablemente del italiano, aunque el francés la escribe antes por casualidad."
+     }
+    },
+    {
+     "y": 1317,
+     "lang": "catalan",
+     "w": "llimó",
+     "at": [
+      -0.38,
+      39.47
+     ],
+     "place": {
+      "en": "Valencia",
+      "es": "Valencia"
+     },
+     "x": {
+      "en": "Catalan starts it with ll-, as it does with Latin words: luna, lluna. Later the fruit became feminine: llimona.",
+      "es": "El catalán la empieza con ll-, como las palabras latinas: luna, lluna. Luego la fruta se volvió femenina: llimona."
+     },
+     "of": 1
+    },
+    {
+     "y": 1350,
+     "lang": "italian",
+     "w": "limone",
+     "at": [
+      10.65,
+      45.65
+     ],
+     "place": {
+      "en": "Lake Garda",
+      "es": "El lago de Garda"
+     },
+     "x": {
+      "en": "Here, almost at the foot of the Alps, lemons were grown in houses of stone pillars, roofed over in winter.",
+      "es": "Aquí, casi al pie de los Alpes, se cultivaban limones entre pilares de piedra que se techaban en invierno."
+     },
+     "of": 1
+    },
+    {
+     "y": 1375,
+     "lang": "dutch",
+     "w": "lymoen",
+     "at": [
+      3.22,
+      51.21
+     ],
+     "place": {
+      "en": "Bruges",
+      "es": "Brujas"
+     },
+     "of": 2
+    },
+    {
+     "y": 1420,
+     "lang": "spanish",
+     "w": "limón",
+     "at": [
+      -5.98,
+      37.39
+     ],
+     "place": {
+      "en": "Seville",
+      "es": "Sevilla"
+     },
+     "x": {
+      "en": "Columbus took the first seeds to the Caribbean on his second voyage, in 1493.",
+      "es": "Colón llevó las primeras semillas al Caribe en su segundo viaje, en 1493."
+     },
+     "of": 1
+    },
+    {
+     "y": 1420,
+     "lang": "english",
+     "w": "lymon",
+     "at": [
+      -1.4,
+      50.9
+     ],
+     "place": {
+      "en": "The port of Southampton",
+      "es": "El puerto de Southampton"
+     },
+     "of": 2
+    },
+    {
+     "y": 1490,
+     "lang": "russian",
+     "w": "limon",
+     "native": "лимон",
+     "at": [
+      31.28,
+      58.52
+     ],
+     "place": {
+      "en": "Novgorod",
+      "es": "Nóvgorod"
+     },
+     "x": {
+      "en": "First seen inside a surname, Limonov. The fruit itself is often on the table in the Domostroy, a 16th-century book on keeping house.",
+      "es": "Aparece primero dentro de un apellido, Limónov. La fruta sale mucho en el Domostrói, un libro del siglo XVI sobre el gobierno de la casa."
+     },
+     "of": 4
+    },
+    {
+     "y": 1690,
+     "lang": "german",
+     "w": "Limonade",
+     "at": [
+      13.4,
+      52.52
+     ],
+     "place": {
+      "en": "Berlin",
+      "es": "Berlín"
+     },
+     "means": {
+      "en": "lemon drink",
+      "es": "agua de limón"
+     },
+     "x": {
+      "en": "From French. Shortened, Limo is now any sweet fizzy drink.",
+      "es": "Del francés. Abreviada, Limo es hoy cualquier refresco con gas."
+     },
+     "of": 2
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Coromines, Diccionari etimològic i complementari de la llengua catalana (decat.iec.cat)",
+    "Corominas and Pascual, Diccionario crítico etimológico castellano e hispánico",
+    "Etymologisch woordenboek van het Nederlands (etymologiebank.nl)",
+    "Vasmer, Etymological Dictionary of the Russian Language"
+   ]
+  },
+  {
+   "id": "saffron",
+   "icon": "🌼",
+   "kind": "loan",
+   "name": {
+    "en": "saffron",
+    "es": "azafrán",
+    "pt": "açafrão",
+    "fr": "safran",
+    "de": "Safran"
+   },
+   "story": {
+    "en": "It takes about 150 flowers, picked by hand at dawn, to make a gram: saffron has always been dear, and always faked. The Romans called it crocus. The Arabs planted it again around the Mediterranean, and their zaʿfarān took the old name's place almost everywhere. Spanish took it with the article, azafrán, and Portuguese too, açafrão; the others took it without. It dyed robes and hair, went into medicines, and is still what makes paella and risotto yellow.",
+    "es": "Hacen falta unas 150 flores para un gramo, cortadas a mano al amanecer; por eso el azafrán siempre ha sido caro, y siempre se ha falsificado. Los romanos lo llamaban crocus. Los árabes volvieron a sembrarlo alrededor del Mediterráneo, y su zaʿfarān reemplazó casi en todas partes al viejo nombre. El español lo tomó con el artículo, azafrán, y también el portugués, açafrão; los demás, sin él. Teñía túnicas y cabellos, servía de medicina y todavía pinta de amarillo la paella y el risotto."
+   },
+   "stops": [
+    {
+     "y": 850,
+     "lang": "arabic",
+     "w": "zaʿfarān",
+     "native": "زعفران",
+     "at": [
+      48.52,
+      34.8
+     ],
+     "place": {
+      "en": "The highlands of western Persia",
+      "es": "Las tierras altas del oeste de Persia"
+     },
+     "means": {
+      "en": "saffron",
+      "es": "azafrán"
+     },
+     "x": {
+      "en": "The Arabs found the fields here. The name may be Persian too, but nobody has shown it for certain.",
+      "es": "Los árabes hallaron aquí los sembradíos. Quizá el nombre también sea persa, pero nadie lo ha demostrado."
+     }
+    },
+    {
+     "y": 950,
+     "lang": "andalusi-arabic",
+     "w": "az-zaʿfarān",
+     "native": "الزعفران",
+     "at": [
+      -4.02,
+      39.86
+     ],
+     "place": {
+      "en": "Toledo, in al-Andalus",
+      "es": "Toledo, en al-Ándalus"
+     }
+    },
+    {
+     "y": 1130,
+     "lang": "anglo-norman",
+     "w": "safran",
+     "at": [
+      -1.26,
+      51.75
+     ],
+     "place": {
+      "en": "England, in a book of precious stones",
+      "es": "Inglaterra, en un libro de piedras preciosas"
+     },
+     "means": {
+      "en": "a yellow dye",
+      "es": "un tinte amarillo"
+     },
+     "x": {
+      "en": "It speaks of linen dyed with saffron. As a seasoning it shows up in French only a century later.",
+      "es": "Habla de lino teñido con azafrán. Como condimento no aparece en francés hasta un siglo después."
+     },
+     "of": 0
+    },
+    {
+     "y": 1150,
+     "lang": "german",
+     "w": "saf(f)rān",
+     "at": [
+      7.59,
+      47.56
+     ],
+     "place": {
+      "en": "Basel, on the Rhine",
+      "es": "Basilea, junto al Rin"
+     },
+     "means": {
+      "en": "the spice and the dye",
+      "es": "la especia y el tinte"
+     },
+     "x": {
+      "en": "The guild of the spice merchants of Basel, and that of Zurich, are still called the Saffron.",
+      "es": "El gremio de los especieros de Basilea y el de Zúrich todavía se llaman \"del Azafrán\"."
+     }
+    },
+    {
+     "y": 1223,
+     "lang": "spanish",
+     "w": "azafrán",
+     "at": [
+      -2.14,
+      40.07
+     ],
+     "place": {
+      "en": "Cuenca, Castile",
+      "es": "Cuenca, Castilla"
+     },
+     "x": {
+      "en": "La Mancha still grows it, and whole families sit round a table in autumn to pluck the red threads.",
+      "es": "En La Mancha se sigue cultivando, y en otoño familias enteras se sientan a la mesa a sacar los hilos rojos."
+     },
+     "of": 1
+    },
+    {
+     "y": 1249,
+     "lang": "catalan",
+     "w": "safrà",
+     "at": [
+      3.08,
+      42.53
+     ],
+     "place": {
+      "en": "The harbour tolls of Collioure",
+      "es": "Los derechos del puerto de Colliure"
+     },
+     "of": 0
+    },
+    {
+     "y": 1250,
+     "lang": "english",
+     "w": "saffran",
+     "at": [
+      0.24,
+      52.02
+     ],
+     "place": {
+      "en": "Walden, Essex",
+      "es": "Walden, Essex"
+     },
+     "x": {
+      "en": "In the 16th century this town grew so much of it that it has been called Saffron Walden ever since.",
+      "es": "En el siglo XVI este pueblo cultivaba tanto que desde entonces se llama Saffron Walden."
+     },
+     "of": 2
+    },
+    {
+     "y": 1350,
+     "lang": "italian",
+     "w": "zafferano",
+     "at": [
+      13.4,
+      42.35
+     ],
+     "place": {
+      "en": "L'Aquila, in the Abruzzi",
+      "es": "L'Aquila, en los Abruzos"
+     },
+     "x": {
+      "en": "Italian kept the z of the Arabic, doubled the f and put a vowel at the end, as it likes its words to have.",
+      "es": "El italiano conservó la z del árabe, duplicó la f y puso una vocal al final, como le gusta que terminen sus palabras."
+     },
+     "of": 0
+    },
+    {
+     "y": 1489,
+     "lang": "russian",
+     "w": "shafran",
+     "native": "шафран",
+     "at": [
+      37.62,
+      55.75
+     ],
+     "place": {
+      "en": "Moscow",
+      "es": "Moscú"
+     },
+     "of": 3
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)",
+    "Corominas and Pascual, Diccionario crítico etimológico castellano e hispánico",
+    "Coromines, Diccionari etimològic i complementari de la llengua catalana (decat.iec.cat)",
+    "Vasmer, Etymological Dictionary of the Russian Language"
+   ]
+  },
+  {
+   "id": "magazine",
+   "icon": "📰",
+   "kind": "loan",
+   "name": {
+    "en": "magazine",
+    "es": "revista",
+    "pt": "revista",
+    "fr": "magazine",
+    "de": "Magazin"
+   },
+   "story": {
+    "en": "Makhāzin are storehouses. Merchants from Marseille, Pisa and Barcelona rented them in the ports of North Africa, and took the word home. In French and Russian the storehouse became a shop. In English it held gunpowder, until in 1731 a London printer launched a monthly \"to treasure up, as in a magazine\", the best of the press. French then took magazine back as a paper. Spanish kept the older sense: almacén. The paper it calls revista.",
+    "es": "Los makhāzin son almacenes. Mercaderes de Marsella, Pisa y Barcelona los alquilaban en los puertos del norte de África, y se llevaron la palabra a casa. En francés y en ruso, el depósito acabó siendo una tienda. En inglés guardaba pólvora, hasta que en 1731 un impresor de Londres lanzó una publicación mensual para \"atesorar, como en un magazine\", lo mejor de la prensa. El francés volvió a tomar magazine para la revista. El español guarda el sentido antiguo: almacén."
+   },
+   "stops": [
+    {
+     "y": 1100,
+     "lang": "arabic",
+     "w": "makhāzin",
+     "native": "مخازن",
+     "at": [
+      10.18,
+      36.81
+     ],
+     "place": {
+      "en": "The port of Tunis",
+      "es": "El puerto de Túnez"
+     },
+     "means": {
+      "en": "storehouses",
+      "es": "almacenes, depósitos"
+     },
+     "x": {
+      "en": "The plural of makhzan. Khazana means \"to store\".",
+      "es": "Es el plural de makhzan. Khazana quiere decir \"guardar\"."
+     }
+    },
+    {
+     "y": 1228,
+     "lang": "written-latin",
+     "w": "magazenum",
+     "at": [
+      5.37,
+      43.3
+     ],
+     "place": {
+      "en": "Marseille, in the city's statutes",
+      "es": "Marsella, en los estatutos de la ciudad"
+     },
+     "means": {
+      "en": "a merchants' warehouse across the sea",
+      "es": "una bodega de mercaderes, del otro lado del mar"
+     }
+    },
+    {
+     "y": 1250,
+     "lang": "spanish",
+     "w": "almazén",
+     "at": [
+      -5.98,
+      37.39
+     ],
+     "place": {
+      "en": "Seville",
+      "es": "Sevilla"
+     },
+     "means": {
+      "en": "storehouse, above all of arms",
+      "es": "depósito, sobre todo de armas"
+     },
+     "x": {
+      "en": "From the singular, with its article: al-makhzan. In several countries of South America an almacén is the corner shop.",
+      "es": "Del singular, con su artículo: al-makhzan. En varios países de Sudamérica, el almacén es la tienda de la esquina."
+     },
+     "of": 0
+    },
+    {
+     "y": 1275,
+     "lang": "catalan",
+     "w": "matzem",
+     "at": [
+      2.17,
+      41.38
+     ],
+     "place": {
+      "en": "Barcelona, trading with Tunis",
+      "es": "Barcelona, en su comercio con Túnez"
+     },
+     "means": {
+      "en": "warehouse",
+      "es": "bodega"
+     },
+     "of": 0
+    },
+    {
+     "y": 1340,
+     "lang": "italian",
+     "w": "magazzino",
+     "at": [
+      10.4,
+      43.72
+     ],
+     "place": {
+      "en": "Pisa",
+      "es": "Pisa"
+     },
+     "of": 0
+    },
+    {
+     "y": 1409,
+     "lang": "french",
+     "w": "magasin",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "means": {
+      "en": "warehouse; from 1723, a shop",
+      "es": "bodega; desde 1723, una tienda"
+     },
+     "x": {
+      "en": "The big Paris stores of the 19th century were the grands magasins.",
+      "es": "Las grandes tiendas del París del siglo XIX eran los grands magasins."
+     }
+    },
+    {
+     "y": 1720,
+     "lang": "russian",
+     "w": "magazin",
+     "native": "магазин",
+     "at": [
+      30.32,
+      59.94
+     ],
+     "place": {
+      "en": "Saint Petersburg",
+      "es": "San Petersburgo"
+     },
+     "means": {
+      "en": "shop",
+      "es": "tienda"
+     }
+    },
+    {
+     "y": 1731,
+     "lang": "english",
+     "w": "magazine",
+     "at": [
+      -0.1,
+      51.52
+     ],
+     "place": {
+      "en": "London, Saint John's Gate",
+      "es": "Londres, Saint John's Gate"
+     },
+     "means": {
+      "en": "a periodical: a storehouse of reading",
+      "es": "una revista: un almacén de lecturas"
+     },
+     "x": {
+      "en": "Edward Cave called his monthly The Gentleman's Magazine. It ran for almost two hundred years.",
+      "es": "Edward Cave llamó a su revista mensual The Gentleman's Magazine. Duró casi doscientos años."
+     },
+     "of": 5
+    },
+    {
+     "y": 1776,
+     "lang": "french",
+     "w": "magazine",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "means": {
+      "en": "an illustrated periodical",
+      "es": "una revista ilustrada"
+     }
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Coromines, Diccionari etimològic i complementari de la llengua catalana (decat.iec.cat)",
+    "Corominas and Pascual, Diccionario crítico etimológico castellano e hispánico",
+    "Vasmer, Etymological Dictionary of the Russian Language",
+    "Oxford English Dictionary and Merriam-Webster, first known uses"
+   ]
+  },
+  {
+   "id": "tariff",
+   "icon": "📋",
+   "kind": "loan",
+   "name": {
+    "en": "tariff",
+    "es": "tarifa",
+    "pt": "tarifa",
+    "fr": "tarif",
+    "de": "Tarif"
+   },
+   "story": {
+    "en": "Taʿrīf is \"making known\": the notice that told merchants what they had to pay. Through the customs houses of the Mediterranean it came to Barcelona and Venice as a list of duties, prices and weights. In most languages it is still any list of prices, of a taxi or a hotel. English kept it for the duty at the border. People often say that it comes from the town of Tarifa, where ships were made to pay. It doesn't: the town is named after a man, Ṭarīf.",
+    "es": "Taʿrīf es \"dar a conocer\": el aviso que decía a los mercaderes cuánto debían pagar. Por las aduanas del Mediterráneo llegó a Barcelona y a Venecia como una lista de derechos, precios y pesos. En casi todas las lenguas sigue siendo una lista de precios: del taxi, del teléfono, de un hotel. El inglés la dejó para el impuesto de la frontera, el arancel. Se cuenta mucho que viene de la ciudad de Tarifa, donde cobraban a los barcos. No es así: la ciudad se llama así por un hombre, Ṭarīf."
+   },
+   "stops": [
+    {
+     "y": 1200,
+     "lang": "arabic",
+     "w": "taʿrīf",
+     "native": "تعريف",
+     "at": [
+      29.9,
+      31.2
+     ],
+     "place": {
+      "en": "The customs house of Alexandria",
+      "es": "La aduana de Alejandría"
+     },
+     "means": {
+      "en": "making known, notice",
+      "es": "dar a conocer, aviso"
+     },
+     "x": {
+      "en": "From the root of ʿarafa, \"to know\".",
+      "es": "De la raíz de ʿarafa, \"saber\"."
+     }
+    },
+    {
+     "y": 1315,
+     "lang": "catalan",
+     "w": "tariffa",
+     "at": [
+      2.17,
+      41.38
+     ],
+     "place": {
+      "en": "Barcelona",
+      "es": "Barcelona"
+     },
+     "means": {
+      "en": "list of duties to pay",
+      "es": "lista de derechos por pagar"
+     }
+    },
+    {
+     "y": 1338,
+     "lang": "italian",
+     "w": "tariffa",
+     "at": [
+      12.34,
+      45.44
+     ],
+     "place": {
+      "en": "Venice",
+      "es": "Venecia"
+     },
+     "means": {
+      "en": "table of prices, coins and weights",
+      "es": "tabla de precios, monedas y pesos"
+     },
+     "x": {
+      "en": "Merchants carried little books of tables, so as not to be cheated when every port had its own pound.",
+      "es": "Los mercaderes llevaban libritos de tablas para que no los engañaran, pues cada puerto tenía su propia libra."
+     },
+     "of": 0
+    },
+    {
+     "y": 1550,
+     "lang": "german",
+     "w": "Tariffa, Triffa",
+     "at": [
+      10.9,
+      48.37
+     ],
+     "place": {
+      "en": "Augsburg",
+      "es": "Augsburgo"
+     },
+     "x": {
+      "en": "German clerks tried it out as Driffa and Triffa before settling on Tarif.",
+      "es": "Los escribientes alemanes probaron con Driffa y Triffa antes de quedarse con Tarif."
+     }
+    },
+    {
+     "y": 1572,
+     "lang": "french",
+     "w": "tariffe",
+     "at": [
+      4.4,
+      51.22
+     ],
+     "place": {
+      "en": "Antwerp, in a book of exchange tables",
+      "es": "Amberes, en un libro de tablas de cambio"
+     },
+     "of": 2
+    },
+    {
+     "y": 1592,
+     "lang": "english",
+     "w": "tariff",
+     "at": [
+      -0.1,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "means": {
+      "en": "later, the duty on goods from abroad",
+      "es": "luego, el impuesto a lo que viene de fuera"
+     },
+     "of": 2
+    },
+    {
+     "y": 1680,
+     "lang": "spanish",
+     "w": "tarifa",
+     "at": [
+      -6.29,
+      36.53
+     ],
+     "place": {
+      "en": "Cádiz, port for the Americas",
+      "es": "Cádiz, puerto de las Américas"
+     },
+     "means": {
+      "en": "list of prices",
+      "es": "lista de precios"
+     },
+     "x": {
+      "en": "Spanish already had arancel for the duty, and that is an Arabic word as well.",
+      "es": "Para el impuesto, el español ya tenía arancel, que es también una palabra árabe."
+     },
+     "of": 1
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Coromines, Diccionari etimològic i complementari de la llengua catalana (decat.iec.cat)",
+    "Corominas and Pascual, Diccionario crítico etimológico castellano e hispánico",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)",
+    "Oxford English Dictionary and Merriam-Webster, first known uses"
+   ]
+  },
+  {
+   "id": "mattress",
+   "icon": "🛏️",
+   "kind": "loan",
+   "name": {
+    "en": "mattress",
+    "es": "colchón",
+    "pt": "colchão",
+    "fr": "matelas",
+    "de": "Matratze"
+   },
+   "story": {
+    "en": "Maṭraḥ is \"the place where something is thrown\": the cushions laid on the floor to sit or sleep on. Merchants and crusaders liked them better than a sack of straw. The word went to Catalonia first, with its article, and later to Italy without it. The French turned materas into matelas; the tz of German Matratze keeps an older Italian zz. Old Spanish had almadraque, from the same Arabic word, but today says colchón, from Latin culcita, \"cushion\".",
+    "es": "Maṭraḥ es \"el lugar donde se echa algo\": los cojines puestos en el suelo para sentarse o dormir. A los mercaderes y a los cruzados les gustaron más que un costal de paja. La palabra llegó primero a Cataluña, con su artículo, y después a Italia, sin él. Los franceses cambiaron materas por matelas; la tz del alemán Matratze guarda una vieja zz italiana. El español antiguo tenía almadraque, de la misma palabra árabe, pero hoy dice colchón, del latín culcita, \"cojín\"."
+   },
+   "stops": [
+    {
+     "y": 900,
+     "lang": "arabic",
+     "w": "maṭraḥ",
+     "native": "مطرح",
+     "at": [
+      36.3,
+      33.51
+     ],
+     "place": {
+      "en": "Damascus",
+      "es": "Damasco"
+     },
+     "means": {
+      "en": "place where something is thrown; floor cushion",
+      "es": "lugar donde se echa algo; cojín para el suelo"
+     },
+     "x": {
+      "en": "From ṭaraḥa, \"to throw\".",
+      "es": "De ṭaraḥa, \"echar, tirar\"."
+     }
+    },
+    {
+     "y": 1085,
+     "lang": "catalan",
+     "w": "almatratz",
+     "at": [
+      2.17,
+      41.38
+     ],
+     "place": {
+      "en": "Catalonia",
+      "es": "Cataluña"
+     },
+     "means": {
+      "en": "a padded bed",
+      "es": "una cama acolchada"
+     },
+     "x": {
+      "en": "Later the article fell off, and an r became an l: today, matalàs.",
+      "es": "Después se cayó el artículo, y una r se volvió l: hoy, matalàs."
+     }
+    },
+    {
+     "y": 1255,
+     "lang": "written-latin",
+     "w": "mataracius",
+     "at": [
+      12.34,
+      45.44
+     ],
+     "place": {
+      "en": "Venice",
+      "es": "Venecia"
+     },
+     "of": 0
+    },
+    {
+     "y": 1300,
+     "lang": "italian",
+     "w": "materasso",
+     "at": [
+      11.25,
+      43.77
+     ],
+     "place": {
+      "en": "Florence",
+      "es": "Florencia"
+     }
+    },
+    {
+     "y": 1306,
+     "lang": "french",
+     "w": "materas",
+     "at": [
+      5.13,
+      48.45
+     ],
+     "place": {
+      "en": "Joinville, home of an old crusader",
+      "es": "Joinville, casa de un viejo cruzado"
+     },
+     "means": {
+      "en": "a rug or cushion to sleep on",
+      "es": "tapete o cojín para dormir"
+     },
+     "x": {
+      "en": "Jean de Joinville had been in Egypt and Syria with King Louis IX, and wrote his memories of it as an old man.",
+      "es": "Jean de Joinville había estado en Egipto y Siria con el rey Luis IX, y ya viejo escribió sus recuerdos."
+     }
+    },
+    {
+     "y": 1350,
+     "lang": "english",
+     "w": "materas",
+     "at": [
+      -1.08,
+      53.96
+     ],
+     "place": {
+      "en": "York",
+      "es": "York"
+     },
+     "means": {
+      "en": "a stuffed bed",
+      "es": "una cama rellena"
+     }
+    },
+    {
+     "y": 1395,
+     "lang": "hungarian",
+     "w": "matrac",
+     "at": [
+      24.5,
+      47.13
+     ],
+     "place": {
+      "en": "Beszterce, in a word list",
+      "es": "Beszterce, en una lista de palabras"
+     },
+     "x": {
+      "en": "The scribe put the Hungarian word beside the Latin one. The town is Bistrița today, in Romania.",
+      "es": "El copista puso la palabra húngara junto a la latina. La ciudad es hoy Bistrița, en Rumania."
+     },
+     "of": 3
+    },
+    {
+     "y": 1419,
+     "lang": "french",
+     "w": "matelas",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "of": 4
+    },
+    {
+     "y": 1450,
+     "lang": "german",
+     "w": "Matratze",
+     "at": [
+      10.9,
+      48.37
+     ],
+     "place": {
+      "en": "Augsburg",
+      "es": "Augsburgo"
+     },
+     "of": 3
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Coromines, Diccionari etimològic i complementari de la llengua catalana (decat.iec.cat)",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)",
+    "Etymologisch woordenboek van het Nederlands (etymologiebank.nl)",
+    "Új magyar etimológiai szótár (uesz.nytud.hu)"
+   ]
+  },
+  {
+   "id": "lute",
+   "icon": "🎶",
+   "kind": "loan",
+   "name": {
+    "en": "lute",
+    "es": "laúd",
+    "pt": "alaúde",
+    "fr": "luth",
+    "de": "Laute"
+   },
+   "story": {
+    "en": "Al-ʿūd means \"the wood\". Musicians brought it from Baghdad to Córdoba, and from al-Andalus and Sicily it went to every court in Europe. Portuguese kept the article whole: alaúde. In the others only its l is left: laúd, liuto, luth, Laute, lute. So when English says \"the lute\", it says \"the the wood\". In Europe players came to pluck it with their fingers instead of a quill, and tied frets round its neck. The ʿūd of today has none.",
+    "es": "Al-ʿūd quiere decir \"la madera\". Los músicos lo llevaron de Bagdad a Córdoba, y de al-Ándalus y Sicilia pasó a todas las cortes de Europa. El portugués conservó entero el artículo: alaúde. En las demás solo queda la l: laúd, liuto, luth, Laute, lute. Así que \"el laúd\" es, en el fondo, \"el la madera\". En Europa empezaron a tocarlo con los dedos, en vez de una pluma, y le ataron trastes al mástil. El ʿūd de hoy no los tiene."
+   },
+   "stops": [
+    {
+     "y": 800,
+     "lang": "arabic",
+     "w": "al-ʿūd",
+     "native": "العود",
+     "at": [
+      44.4,
+      33.32
+     ],
+     "place": {
+      "en": "Baghdad",
+      "es": "Bagdad"
+     },
+     "means": {
+      "en": "the wood; the lute",
+      "es": "la madera; el laúd"
+     }
+    },
+    {
+     "y": 822,
+     "lang": "andalusi-arabic",
+     "w": "al-ʿūd",
+     "native": "العود",
+     "at": [
+      -4.78,
+      37.89
+     ],
+     "place": {
+      "en": "Córdoba, at the emir's court",
+      "es": "Córdoba, en la corte del emir"
+     },
+     "x": {
+      "en": "The singer Ziryab arrived from Baghdad about 822. He is said to have added a fifth string, for the soul.",
+      "es": "El cantor Ziryab llegó de Bagdad hacia 822. Se dice que le agregó una quinta cuerda, la del alma."
+     }
+    },
+    {
+     "y": 1254,
+     "lang": "spanish",
+     "w": "alod, laúd",
+     "at": [
+      -5.66,
+      40.97
+     ],
+     "place": {
+      "en": "Castile",
+      "es": "Castilla"
+     },
+     "x": {
+      "en": "In the Book of Good Love, about 1330, it leads a parade of instruments: \"el corpudo alaút\", the big-bellied lute.",
+      "es": "En el Libro de buen amor, hacia 1330, desfila con los demás instrumentos: \"el corpudo alaút\", el laúd panzón."
+     }
+    },
+    {
+     "y": 1275,
+     "lang": "french",
+     "w": "leüt",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris (the Romance of the Rose)",
+      "es": "París (el Roman de la Rose)"
+     }
+    },
+    {
+     "y": 1290,
+     "lang": "italian",
+     "w": "liuto",
+     "at": [
+      11.25,
+      43.77
+     ],
+     "place": {
+      "en": "Tuscany",
+      "es": "Toscana"
+     },
+     "x": {
+      "en": "Dante, about 1310, meets a forger in Hell with a belly so swollen that he is \"made like a lute\".",
+      "es": "Dante, hacia 1310, halla en el infierno a un falsificador con el vientre tan hinchado que está \"hecho como un laúd\"."
+     },
+     "of": 2
+    },
+    {
+     "y": 1300,
+     "lang": "occitan",
+     "w": "laüt",
+     "at": [
+      1.44,
+      43.6
+     ],
+     "place": {
+      "en": "Toulouse",
+      "es": "Toulouse"
+     },
+     "of": 2
+    },
+    {
+     "y": 1300,
+     "lang": "english",
+     "w": "lute",
+     "at": [
+      -0.1,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "of": 3
+    },
+    {
+     "y": 1350,
+     "lang": "german",
+     "w": "lūte",
+     "at": [
+      11.08,
+      49.45
+     ],
+     "place": {
+      "en": "Nuremberg",
+      "es": "Núremberg"
+     },
+     "x": {
+      "en": "The word turned feminine, as nearly everything ending in -e does in German.",
+      "es": "La palabra se volvió femenina, como casi todo lo que en alemán termina en -e."
+     },
+     "of": 3
+    },
+    {
+     "y": 1600,
+     "lang": "greek",
+     "w": "lagoúto",
+     "native": "λαγούτο",
+     "at": [
+      25.13,
+      35.34
+     ],
+     "place": {
+      "en": "Candia, in Venetian Crete",
+      "es": "Candía, en la Creta veneciana"
+     },
+     "x": {
+      "en": "In the poem Erotokritos the hero plays it by night under his lady's window. The lute had come back east, from Venice.",
+      "es": "En el poema Erotókritos, el héroe lo toca de noche bajo la ventana de su dama. El laúd había vuelto a Oriente, desde Venecia."
+     },
+     "of": 4
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)",
+    "Corominas and Pascual, Diccionario crítico etimológico castellano e hispánico",
+    "Oxford English Dictionary and Merriam-Webster, first known uses",
+    "Vitsentzos Kornaros, Erotokritos, part I"
+   ]
+  },
+  {
+   "id": "syrup",
+   "icon": "🍯",
+   "kind": "loan",
+   "name": {
+    "en": "syrup",
+    "es": "jarabe",
+    "pt": "xarope",
+    "fr": "sirop",
+    "de": "Sirup"
+   },
+   "story": {
+    "en": "Sharāb is simply \"a drink\". What Europe borrowed was the doctors' drink: sugar boiled with fruit or herbs, to make the medicine go down. A monk who had come from Tunis put it into Latin, and the pharmacies did the rest. Later the Turks sent a cooler cousin from the same root: sherbet, sorbet. In Mexico a jarabe is also a dance, made of several tunes mixed together, it is said, like a syrup.",
+    "es": "Sharāb es simplemente \"una bebida\". Lo que Europa tomó fue la bebida de los médicos: azúcar hervida con frutas o hierbas, para que la medicina pasara mejor. Un monje llegado de Túnez la puso en latín, y las boticas hicieron el resto. Después, los turcos mandaron una prima más fresca, de la misma raíz: el sorbete. Y en México, el jarabe es también un baile, hecho de varios sones mezclados, según se dice, como un jarabe de botica."
+   },
+   "stops": [
+    {
+     "y": 900,
+     "lang": "arabic",
+     "w": "sharāb",
+     "native": "شراب",
+     "at": [
+      44.4,
+      33.32
+     ],
+     "place": {
+      "en": "Baghdad",
+      "es": "Bagdad"
+     },
+     "means": {
+      "en": "a drink",
+      "es": "una bebida"
+     },
+     "x": {
+      "en": "From shariba, \"to drink\". Today in Arabic it can also mean wine.",
+      "es": "De shariba, \"beber\". En el árabe de hoy también puede ser vino."
+     }
+    },
+    {
+     "y": 1085,
+     "lang": "written-latin",
+     "w": "siropus",
+     "at": [
+      13.81,
+      41.49
+     ],
+     "place": {
+      "en": "The abbey of Monte Cassino",
+      "es": "La abadía de Montecassino"
+     },
+     "means": {
+      "en": "a sweet medicine",
+      "es": "una medicina dulce"
+     },
+     "x": {
+      "en": "Constantine the African translated the great Arabic books of medicine here. Latin wrote a p for the final b.",
+      "es": "Constantino el Africano tradujo aquí los grandes libros árabes de medicina. El latín puso una p en lugar de la b final."
+     }
+    },
+    {
+     "y": 1177,
+     "lang": "french",
+     "w": "sirop",
+     "at": [
+      4.08,
+      48.3
+     ],
+     "place": {
+      "en": "Troyes",
+      "es": "Troyes"
+     }
+    },
+    {
+     "y": 1240,
+     "lang": "dutch",
+     "w": "siroop, stroop",
+     "at": [
+      5.69,
+      50.85
+     ],
+     "place": {
+      "en": "Limburg",
+      "es": "Limburgo"
+     },
+     "x": {
+      "en": "By 1514 the first vowel had gone: stroop, now the thick syrup inside a stroopwafel.",
+      "es": "En 1514 ya se había perdido la primera vocal: stroop, hoy el jarabe espeso que rellena el stroopwafel."
+     }
+    },
+    {
+     "y": 1270,
+     "lang": "spanish",
+     "w": "xarabe",
+     "at": [
+      -4.02,
+      39.86
+     ],
+     "place": {
+      "en": "Toledo",
+      "es": "Toledo"
+     },
+     "x": {
+      "en": "Straight from the Arabic of al-Andalus, with the sound of sh. In the 17th century that sound moved back to become a j.",
+      "es": "Directamente del árabe de al-Ándalus, con sonido de sh. En el siglo XVII, ese sonido se fue hacia atrás y se volvió jota."
+     },
+     "of": 0
+    },
+    {
+     "y": 1350,
+     "lang": "english",
+     "w": "sirup",
+     "at": [
+      -0.1,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "of": 2
+    },
+    {
+     "y": 1500,
+     "lang": "turkish",
+     "w": "şerbet",
+     "native": "شربت",
+     "at": [
+      28.97,
+      41.01
+     ],
+     "place": {
+      "en": "Istanbul",
+      "es": "Estambul"
+     },
+     "means": {
+      "en": "a cold drink of fruit or flowers",
+      "es": "una bebida fría de frutas o flores"
+     },
+     "x": {
+      "en": "From sharba, a sister of sharāb. The palace had snow brought down from Mount Uludağ to chill it.",
+      "es": "De sharba, hermana de sharāb. Para enfriarlo, el palacio mandaba traer nieve del monte Uludağ."
+     },
+     "of": 0
+    },
+    {
+     "y": 1581,
+     "lang": "italian",
+     "w": "sorbetto",
+     "at": [
+      12.34,
+      45.44
+     ],
+     "place": {
+      "en": "Venice",
+      "es": "Venecia"
+     },
+     "means": {
+      "en": "Turkish drink; then a water ice",
+      "es": "bebida turca; luego, nieve de agua"
+     },
+     "x": {
+      "en": "Italians heard sorbire in it, \"to sip\".",
+      "es": "Los italianos oyeron en ella sorbire, \"sorber\"."
+     }
+    },
+    {
+     "y": 1603,
+     "lang": "english",
+     "w": "sherbet",
+     "at": [
+      -0.1,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "means": {
+      "en": "a cold fruit drink",
+      "es": "una bebida fría de frutas"
+     },
+     "x": {
+      "en": "In Britain it ended up as a fizzy powder for children, and in the United States as an ice.",
+      "es": "En Gran Bretaña acabó siendo un polvo efervescente para niños, y en Estados Unidos, una nieve."
+     },
+     "of": 6
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Etymologisch woordenboek van het Nederlands (etymologiebank.nl)",
+    "Corominas and Pascual, Diccionario crítico etimológico castellano e hispánico",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)",
+    "Oxford English Dictionary and Merriam-Webster, first known uses"
+   ]
+  },
+  {
+   "id": "jar",
+   "icon": "🏺",
+   "kind": "loan",
+   "name": {
+    "en": "jar",
+    "es": "jarra",
+    "pt": "jarra",
+    "fr": "jarre",
+    "de": "Krug"
+   },
+   "story": {
+    "en": "The jarra was the big clay jar in which the whole Mediterranean moved its oil, water and honey. Crusaders wrote the word down in the Holy Land, and Catalan and Spanish potters had it from al-Andalus. It shrank as it went north. In Spanish a jarra is a jug with a handle; in English a jar is a small pot with a lid, and nowadays of glass. German never took it and says Krug, or Glas for the glass one.",
+    "es": "La jarra era la gran vasija de barro en que todo el Mediterráneo movía su aceite, su agua y su miel. Los cruzados escribieron la palabra en Tierra Santa, y los alfareros catalanes y castellanos la tomaron de al-Ándalus. Al subir al norte se fue haciendo chica. En español, una jarra tiene asa y es para servir; en inglés, jar es un frasco con tapa, hoy de vidrio. El alemán nunca la tomó: dice Krug, o Glas si es de vidrio."
+   },
+   "stops": [
+    {
+     "y": 900,
+     "lang": "arabic",
+     "w": "jarra",
+     "native": "جرة",
+     "at": [
+      31.23,
+      30.04
+     ],
+     "place": {
+      "en": "Fustat, Egypt",
+      "es": "Fustat, Egipto"
+     },
+     "means": {
+      "en": "big clay jar",
+      "es": "vasija grande de barro"
+     }
+    },
+    {
+     "y": 1200,
+     "lang": "french",
+     "w": "jare",
+     "at": [
+      35.07,
+      32.93
+     ],
+     "place": {
+      "en": "Acre, in the crusaders' laws",
+      "es": "Acre, en las leyes de los cruzados"
+     },
+     "x": {
+      "en": "It was an everyday word in the French spoken in the kingdom of the crusaders. In France itself it appears only in the 15th century.",
+      "es": "Era una palabra de todos los días en el francés del reino de los cruzados. En la propia Francia no aparece hasta el siglo XV."
+     }
+    },
+    {
+     "y": 1233,
+     "lang": "catalan",
+     "w": "jarra, gerra",
+     "at": [
+      2.17,
+      41.38
+     ],
+     "place": {
+      "en": "Catalonia",
+      "es": "Cataluña"
+     },
+     "of": 0
+    },
+    {
+     "y": 1251,
+     "lang": "spanish",
+     "w": "jarra",
+     "at": [
+      -4.02,
+      39.86
+     ],
+     "place": {
+      "en": "Toledo, in the tales of Calila",
+      "es": "Toledo, en los cuentos de Calila"
+     },
+     "x": {
+      "en": "A holy man dreams of the riches his jar of honey will bring, waves his stick, and breaks it over his own head. The tale came from India, through Arabic.",
+      "es": "Un religioso sueña con las riquezas que le dará su jarra de miel, agita el palo y se la rompe encima. El cuento vino de la India, por el árabe."
+     },
+     "of": 0
+    },
+    {
+     "y": 1350,
+     "lang": "italian",
+     "w": "giarra",
+     "at": [
+      15.18,
+      37.72
+     ],
+     "place": {
+      "en": "Sicily",
+      "es": "Sicilia"
+     },
+     "x": {
+      "en": "At the foot of Etna there is a town called Giarre, \"jars\": it is said that they were used there to collect a share of the wine.",
+      "es": "Al pie del Etna hay una ciudad llamada Giarre, \"jarras\": se dice que en ellas se recogía ahí una parte del vino."
+     },
+     "of": 0
+    },
+    {
+     "y": 1449,
+     "lang": "french",
+     "w": "jarre",
+     "at": [
+      5.37,
+      43.3
+     ],
+     "place": {
+      "en": "The ports of Provence",
+      "es": "Los puertos de Provenza"
+     },
+     "means": {
+      "en": "tall jar for oil",
+      "es": "tinaja para aceite"
+     },
+     "of": 2
+    },
+    {
+     "y": 1592,
+     "lang": "english",
+     "w": "jar",
+     "at": [
+      -0.1,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "means": {
+      "en": "oil jar; later, a small pot with a lid",
+      "es": "tinaja de aceite; luego, un frasco con tapa"
+     }
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Coromines, Diccionari etimològic i complementari de la llengua catalana (decat.iec.cat)",
+    "Corominas and Pascual, Diccionario crítico etimológico castellano e hispánico",
+    "Oxford English Dictionary and Merriam-Webster, first known uses"
+   ]
+  },
+  {
+   "id": "pyjamas",
+   "icon": "😴",
+   "kind": "loan",
+   "name": {
+    "en": "pyjamas",
+    "es": "piyama",
+    "pt": "pijama",
+    "fr": "pyjama",
+    "de": "Pyjama"
+   },
+   "story": {
+    "en": "Pāyjāma is \"leg clothing\", the loose trousers tied at the waist that men and women wore in Persia and India. The British of the East India Company found them cooler than breeches, first for lounging and then for sleeping. Somewhere on the way home they gained a jacket. English made them a plural, like trousers. German and French made them one thing: ein Pyjama, un pyjama. In Spain it is el pijama; in Mexico, la piyama.",
+    "es": "Pāyjāma es \"ropa de piernas\": el pantalón suelto, atado a la cintura, que usaban hombres y mujeres en Persia y en la India. A los británicos de la Compañía de las Indias les pareció más fresco que sus pantalones ajustados, primero para descansar y luego para dormir. En algún momento del regreso a casa le agregaron un saco. El inglés lo hizo plural, como trousers. El francés y el alemán, una sola prenda. En España es el pijama; en México, la piyama."
+   },
+   "stops": [
+    {
+     "y": 1600,
+     "lang": "persian",
+     "w": "pāyjāma",
+     "native": "پای‌جامه",
+     "at": [
+      51.67,
+      32.65
+     ],
+     "place": {
+      "en": "Isfahan, Persia",
+      "es": "Isfahán, Persia"
+     },
+     "means": {
+      "en": "leg clothing: loose trousers",
+      "es": "ropa de piernas: pantalón suelto"
+     },
+     "x": {
+      "en": "Pāy, \"foot, leg\", is a distant cousin of Latin pes and of English foot.",
+      "es": "Pāy, \"pie, pierna\", es pariente lejana del latín pes, y por lo tanto de nuestro pie."
+     }
+    },
+    {
+     "y": 1700,
+     "lang": "hindi",
+     "w": "pājāma",
+     "native": "पाजामा",
+     "at": [
+      77.23,
+      28.65
+     ],
+     "place": {
+      "en": "Delhi, the Mughal capital",
+      "es": "Delhi, capital de los mogoles"
+     }
+    },
+    {
+     "y": 1800,
+     "lang": "english",
+     "w": "pai jamahs",
+     "at": [
+      88.36,
+      22.57
+     ],
+     "place": {
+      "en": "Calcutta, British India",
+      "es": "Calcuta, India británica"
+     }
+    },
+    {
+     "y": 1880,
+     "lang": "english",
+     "w": "pyjamas",
+     "at": [
+      -0.1,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "means": {
+      "en": "a suit to sleep in",
+      "es": "un traje para dormir"
+     },
+     "x": {
+      "en": "Until then men in Europe had slept in long shirts.",
+      "es": "Hasta entonces, los hombres de Europa dormían con camisas largas."
+     }
+    },
+    {
+     "y": 1882,
+     "lang": "french",
+     "w": "pyjama",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     }
+    },
+    {
+     "y": 1908,
+     "lang": "dutch",
+     "w": "pyjama",
+     "at": [
+      4.9,
+      52.37
+     ],
+     "place": {
+      "en": "Amsterdam",
+      "es": "Ámsterdam"
+     },
+     "x": {
+      "en": "Seventy years earlier, Dutch books on India had already described the trousers.",
+      "es": "Setenta años antes, los libros holandeses sobre la India ya describían el pantalón."
+     },
+     "of": 3
+    },
+    {
+     "y": 1910,
+     "lang": "german",
+     "w": "Pyjama",
+     "at": [
+      13.4,
+      52.52
+     ],
+     "place": {
+      "en": "Berlin",
+      "es": "Berlín"
+     },
+     "x": {
+      "en": "German also has a word of its own, Schlafanzug, \"sleeping suit\".",
+      "es": "El alemán tiene además una palabra propia, Schlafanzug, \"traje de dormir\"."
+     },
+     "of": 3
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Etymologisch woordenboek van het Nederlands (etymologiebank.nl)",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)",
+    "Oxford English Dictionary and Merriam-Webster, first known uses"
+   ]
+  },
+  {
+   "id": "shampoo",
+   "icon": "🧴",
+   "kind": "loan",
+   "name": {
+    "en": "shampoo",
+    "es": "champú",
+    "pt": "xampu",
+    "fr": "shampooing",
+    "de": "Shampoo"
+   },
+   "story": {
+    "en": "Chāmpo! is an order: \"press! knead!\" British travellers brought it home for the massage they had been given in Asia. In Brighton, Sake Dean Mahomed, born in Patna, opened baths where he \"shampooed\" the sick with steam and oils, and became Shampooing Surgeon to two kings. Hairdressers took up the word for rubbing the head, and by 1900 it was the soap itself. French uses the whole English -ing: shampooing.",
+    "es": "¡Chāmpo! es una orden: \"¡aprieta!, ¡amasa!\". Los viajeros británicos la llevaron a casa para nombrar los masajes que les habían dado en Asia. En Brighton, Sake Dean Mahomed, nacido en Patna, abrió unos baños donde daba \"shampoo\" a los enfermos con vapor y aceites, y fue masajista oficial de dos reyes. Los peluqueros tomaron la palabra para frotar la cabeza, y hacia 1900 ya era el jabón mismo. El francés usa la forma inglesa entera, con -ing: shampooing."
+   },
+   "stops": [
+    {
+     "y": 1750,
+     "lang": "hindi",
+     "w": "chāmpo",
+     "native": "चाँपो",
+     "at": [
+      85.14,
+      25.6
+     ],
+     "place": {
+      "en": "Patna, India",
+      "es": "Patna, India"
+     },
+     "means": {
+      "en": "press! knead!",
+      "es": "¡aprieta!, ¡amasa!"
+     },
+     "x": {
+      "en": "From chāmpnā, \"to press\". Head massage is still an everyday pleasure in India.",
+      "es": "De chāmpnā, \"apretar\". El masaje de cabeza sigue siendo un placer de todos los días en la India."
+     }
+    },
+    {
+     "y": 1762,
+     "lang": "english",
+     "w": "shampoo",
+     "at": [
+      -0.1,
+      51.51
+     ],
+     "place": {
+      "en": "London, in a book of travels",
+      "es": "Londres, en un libro de viajes"
+     },
+     "means": {
+      "en": "to massage",
+      "es": "dar masaje"
+     },
+     "x": {
+      "en": "The author says he would have been frightened, had he not seen others \"shampooed\" before him.",
+      "es": "El autor dice que se habría asustado de no haber visto antes a otros recibir el masaje."
+     }
+    },
+    {
+     "y": 1814,
+     "lang": "english",
+     "w": "shampooing",
+     "at": [
+      -0.14,
+      50.82
+     ],
+     "place": {
+      "en": "Mahomed's Baths, Brighton",
+      "es": "Los baños de Mahomed, Brighton"
+     },
+     "means": {
+      "en": "steam bath and massage",
+      "es": "baño de vapor y masaje"
+     }
+    },
+    {
+     "y": 1860,
+     "lang": "english",
+     "w": "shampoo",
+     "at": [
+      -0.1,
+      51.51
+     ],
+     "place": {
+      "en": "London, at the hairdresser's",
+      "es": "Londres, en la peluquería"
+     },
+     "means": {
+      "en": "to wash the hair",
+      "es": "lavar el cabello"
+     }
+    },
+    {
+     "y": 1877,
+     "lang": "french",
+     "w": "shampooing",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "x": {
+      "en": "It is said something like \"shom-pwan\": no English speaker would know it.",
+      "es": "Se dice más o menos \"champuán\": ningún inglés la reconocería."
+     }
+    },
+    {
+     "y": 1903,
+     "lang": "german",
+     "w": "Shampoon",
+     "at": [
+      13.3,
+      52.52
+     ],
+     "place": {
+      "en": "Berlin",
+      "es": "Berlín"
+     },
+     "means": {
+      "en": "a soap for the hair",
+      "es": "un jabón para el cabello"
+     },
+     "x": {
+      "en": "Hans Schwarzkopf sold it as a powder, in paper packets. Some Germans wrote Schaumpun, thinking of Schaum, \"foam\".",
+      "es": "Hans Schwarzkopf lo vendía en polvo, en sobrecitos. Algunos escribían Schaumpun, pensando en Schaum, \"espuma\"."
+     },
+     "of": 3
+    },
+    {
+     "y": 1908,
+     "lang": "spanish",
+     "w": "champú",
+     "at": [
+      -3.7,
+      40.42
+     ],
+     "place": {
+      "en": "Madrid",
+      "es": "Madrid"
+     },
+     "x": {
+      "en": "Spanish wrote it down as it sounded. In Latin America many people keep the English spelling, shampoo.",
+      "es": "El español la escribió como sonaba. En América Latina mucha gente conserva la grafía inglesa, shampoo."
+     },
+     "of": 3
+    }
+   ],
+   "src": [
+    "Oxford English Dictionary and Merriam-Webster, first known uses",
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)",
+    "Clínica Universidad de Navarra, Diccionario médico (first use in Spanish, after Corominas)"
+   ]
+  },
+  {
+   "id": "ketchup",
+   "icon": "🍅",
+   "kind": "loan",
+   "name": {
+    "en": "ketchup",
+    "es": "cátsup",
+    "pt": "ketchup",
+    "fr": "ketchup",
+    "de": "Ketchup"
+   },
+   "story": {
+    "en": "The first ketchup had no tomato: in the Hokkien of southern China, kê-chiap was the brine of preserved fish. Traders knew it around the South China Sea. Whether the English had the word from Chinese or from Malay kecap, and which of those two came first, is still argued. British cooks then tried to copy the sauce at home with mushrooms, anchovies or walnuts. The tomato came in the United States, about 1812, and a great deal of sugar after it.",
+    "es": "La primera cátsup no llevaba jitomate: en el hokkien del sur de China, kê-chiap era la salmuera del pescado en conserva. La conocían los mercaderes de todo el mar de la China Meridional. Todavía se discute si los ingleses tomaron la palabra del chino o del malayo kecap, y cuál de los dos fue primero. Luego, los cocineros británicos quisieron imitar la salsa en casa con hongos, anchoas o nueces. El jitomate llegó en Estados Unidos, hacia 1812, y después, muchísima azúcar."
+   },
+   "stops": [
+    {
+     "y": 1650,
+     "lang": "chinese",
+     "w": "kê-chiap",
+     "native": "鮭汁",
+     "at": [
+      118.09,
+      24.48
+     ],
+     "place": {
+      "en": "Amoy (Xiamen), in Hokkien",
+      "es": "Amoy (Xiamen), en hokkien"
+     },
+     "means": {
+      "en": "brine of preserved fish",
+      "es": "salmuera de pescado en conserva"
+     }
+    },
+    {
+     "y": 1680,
+     "lang": "malay",
+     "w": "kecap",
+     "at": [
+      106.83,
+      -6.13
+     ],
+     "place": {
+      "en": "Batavia, now Jakarta",
+      "es": "Batavia, hoy Yakarta"
+     },
+     "means": {
+      "en": "a salty sauce, now of soya",
+      "es": "una salsa salada, hoy de soya"
+     },
+     "x": {
+      "en": "In Indonesia today kecap is soy sauce, and the thick sweet one goes on everything.",
+      "es": "En la Indonesia de hoy, kecap es la salsa de soya, y la dulce y espesa va con todo."
+     },
+     "sure": false
+    },
+    {
+     "y": 1690,
+     "lang": "english",
+     "w": "catchup",
+     "at": [
+      -0.1,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "means": {
+      "en": "\"a high East India sauce\"",
+      "es": "\"una salsa fuerte de las Indias Orientales\""
+     },
+     "x": {
+      "en": "In 1711 a merchant wrote that the best came from Tonkin, in what is now Vietnam.",
+      "es": "En 1711, un mercader escribió que la mejor venía de Tonkín, en lo que hoy es Vietnam."
+     },
+     "sure": false
+    },
+    {
+     "y": 1812,
+     "lang": "english",
+     "w": "ketchup",
+     "at": [
+      -75.16,
+      39.95
+     ],
+     "place": {
+      "en": "Philadelphia",
+      "es": "Filadelfia"
+     },
+     "means": {
+      "en": "tomato sauce",
+      "es": "salsa de jitomate"
+     },
+     "x": {
+      "en": "The doctor James Mease published the first known recipe with tomatoes, which he called love apples.",
+      "es": "El médico James Mease publicó la primera receta conocida con jitomate, al que llamaba manzana del amor."
+     }
+    },
+    {
+     "y": 1816,
+     "lang": "french",
+     "w": "ket-chop",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "means": {
+      "en": "an English sauce",
+      "es": "una salsa inglesa"
+     },
+     "of": 2
+    },
+    {
+     "y": 1872,
+     "lang": "dutch",
+     "w": "ketjap",
+     "at": [
+      4.9,
+      52.37
+     ],
+     "place": {
+      "en": "Amsterdam",
+      "es": "Ámsterdam"
+     },
+     "means": {
+      "en": "soy sauce",
+      "es": "salsa de soya"
+     },
+     "x": {
+      "en": "It came from the Indonesian islands, then a Dutch colony. A few years later came ketchup too, from English, and Dutch still has both.",
+      "es": "Vino de las islas de Indonesia, entonces colonia holandesa. Pocos años después llegó también ketchup, del inglés, y el holandés tiene las dos."
+     },
+     "of": 1
+    }
+   ],
+   "src": [
+    "Oxford English Dictionary and Merriam-Webster, first known uses",
+    "Etymologisch woordenboek van het Nederlands (etymologiebank.nl)",
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)"
+   ]
+  },
+  {
+   "id": "bazaar",
+   "icon": "🛍️",
+   "kind": "loan",
+   "name": {
+    "en": "bazaar",
+    "es": "bazar",
+    "pt": "bazar",
+    "fr": "bazar",
+    "de": "Basar"
+   },
+   "story": {
+    "en": "Persian wāzār, later bāzār, was the market, and the word travelled with whoever sold there. Hungarians probably had it before they came to Europe: vásár, and vasárnap, \"market day\", is their Sunday. For the Turks too, pazar is both market and Sunday, and Novi Pazar in Serbia is \"new market\". Western Europe got it in pieces, from merchants, pilgrims and sailors, and then all at once from the Thousand and One Nights.",
+    "es": "El wāzār persa, luego bāzār, era el mercado, y la palabra viajó con quienes vendían en él. Los húngaros probablemente la traían desde antes de llegar a Europa: vásár, y vasárnap, \"día de mercado\", es su domingo. También para los turcos pazar es a la vez mercado y domingo, y Novi Pazar, en Serbia, es \"mercado nuevo\". Europa occidental la recibió por partes, de mercaderes, peregrinos y marineros, y luego de golpe con Las mil y una noches."
+   },
+   "stops": [
+    {
+     "y": 500,
+     "lang": "persian",
+     "w": "wāzār",
+     "at": [
+      44.58,
+      33.09
+     ],
+     "place": {
+      "en": "Ctesiphon, capital of Persia",
+      "es": "Ctesifonte, capital de Persia"
+     },
+     "means": {
+      "en": "market",
+      "es": "mercado"
+     }
+    },
+    {
+     "y": 1055,
+     "lang": "hungarian",
+     "w": "uuasara, vásár",
+     "at": [
+      17.89,
+      46.91
+     ],
+     "place": {
+      "en": "Tihany Abbey, Hungary",
+      "es": "Abadía de Tihany, Hungría"
+     },
+     "x": {
+      "en": "It stands in the name of a place in the charter of the abbey, the oldest document with Hungarian words in it.",
+      "es": "Está en el nombre de un lugar, en el acta de fundación de la abadía, el documento más antiguo con palabras húngaras."
+     }
+    },
+    {
+     "y": 1340,
+     "lang": "italian",
+     "w": "bazarra",
+     "at": [
+      8.93,
+      44.41
+     ],
+     "place": {
+      "en": "Genoa",
+      "es": "Génova"
+     },
+     "means": {
+      "en": "a market in the East",
+      "es": "un mercado de Oriente"
+     },
+     "of": 0
+    },
+    {
+     "y": 1432,
+     "lang": "french",
+     "w": "bathzar",
+     "at": [
+      36.3,
+      33.51
+     ],
+     "place": {
+      "en": "Damascus",
+      "es": "Damasco"
+     },
+     "x": {
+      "en": "Bertrandon de la Broquière, sent by the Duke of Burgundy as a spy, crossed the Ottoman lands dressed as a Turk.",
+      "es": "Bertrandon de la Broquière, espía del duque de Borgoña, cruzó las tierras otomanas vestido de turco."
+     },
+     "of": 0
+    },
+    {
+     "y": 1461,
+     "lang": "turkish",
+     "w": "pazar",
+     "native": "بازار",
+     "at": [
+      20.52,
+      43.14
+     ],
+     "place": {
+      "en": "Novi Pazar, Serbia",
+      "es": "Novi Pazar, Serbia"
+     },
+     "means": {
+      "en": "market",
+      "es": "mercado"
+     },
+     "x": {
+      "en": "The Ottoman governor Isa Bey founded a \"new market\" here on the road to Bosnia. Old Turkish has p for the Persian b.",
+      "es": "El gobernador otomano Isa Bey fundó aquí un \"mercado nuevo\" en el camino a Bosnia. El turco puso una p por la b persa."
+     },
+     "of": 0
+    },
+    {
+     "y": 1499,
+     "lang": "russian",
+     "w": "bazar",
+     "native": "базар",
+     "at": [
+      49.11,
+      55.79
+     ],
+     "place": {
+      "en": "Kazan, on the Volga",
+      "es": "Kazán, en el Volga"
+     },
+     "x": {
+      "en": "It came from the Tatars, neighbours and trading partners of Moscow. In slang, a bazar is also a chat.",
+      "es": "Vino de los tártaros, vecinos y socios comerciales de Moscú. En el habla popular, un bazar es también una plática."
+     },
+     "of": 0
+    },
+    {
+     "y": 1544,
+     "lang": "portuguese",
+     "w": "bazar",
+     "at": [
+      73.83,
+      15.5
+     ],
+     "place": {
+      "en": "Goa, Portuguese India",
+      "es": "Goa, India portuguesa"
+     },
+     "of": 0
+    },
+    {
+     "y": 1599,
+     "lang": "english",
+     "w": "bazar",
+     "at": [
+      -0.1,
+      51.51
+     ],
+     "place": {
+      "en": "London, in travellers' tales",
+      "es": "Londres, en relatos de viajeros"
+     },
+     "of": 0
+    },
+    {
+     "y": 1823,
+     "lang": "french",
+     "w": "bazar",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "means": {
+      "en": "a shop with a bit of everything",
+      "es": "una tienda con un poco de todo"
+     },
+     "x": {
+      "en": "So the word came to mean a jumble as well: quel bazar!, what a mess!",
+      "es": "Así, la palabra pasó a ser también un desorden: quel bazar!, ¡qué tiradero!"
+     },
+     "of": 3
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Új magyar etimológiai szótár (uesz.nytud.hu)",
+    "Etymologisch woordenboek van het Nederlands (etymologiebank.nl)",
+    "Vasmer, Etymological Dictionary of the Russian Language",
+    "Oxford English Dictionary and Merriam-Webster, first known uses"
+   ]
+  },
+  {
+   "id": "caravan",
+   "icon": "🐪",
+   "kind": "loan",
+   "name": {
+    "en": "caravan",
+    "es": "caravana",
+    "pt": "caravana",
+    "fr": "caravane",
+    "de": "Karawane"
+   },
+   "story": {
+    "en": "Kārwān was a company of travellers and their camels, together for safety. The Arabs named a city in Tunisia after it, Kairouan, and the crusaders brought it home. In 17th-century England a caravan was a long covered coach, then the wagon of circus people, and at last the little house towed by a car. Cut down to its last syllable, it became van. In Mexico, una caravana is also a bow.",
+    "es": "Kārwān era un grupo de viajeros con sus camellos, juntos para ir más seguros. Los árabes le pusieron ese nombre a una ciudad de Túnez, Kairuán, y los cruzados la trajeron a Europa. En la Inglaterra del siglo XVII, caravan era un coche largo y cubierto; luego, el carromato de la gente del circo, y al fin, la casita que arrastra un auto. Cortada hasta la última sílaba, quedó en van, camioneta. En México, una caravana es además una reverencia."
+   },
+   "stops": [
+    {
+     "y": 500,
+     "lang": "persian",
+     "w": "kārwān",
+     "native": "کاروان",
+     "at": [
+      48.52,
+      34.8
+     ],
+     "place": {
+      "en": "Hamadan, on the road to China",
+      "es": "Hamadán, en el camino a China"
+     },
+     "means": {
+      "en": "company of travellers with their animals",
+      "es": "grupo de viajeros con sus animales"
+     }
+    },
+    {
+     "y": 670,
+     "lang": "arabic",
+     "w": "al-Qayrawān",
+     "native": "القيروان",
+     "at": [
+      10.1,
+      35.68
+     ],
+     "place": {
+      "en": "Kairouan, Tunisia",
+      "es": "Kairuán, Túnez"
+     },
+     "means": {
+      "en": "halt, camp",
+      "es": "alto, campamento"
+     },
+     "x": {
+      "en": "Uqba ibn Nafi's army camped here in 670, and the camp became a great city of mosques and learning.",
+      "es": "El ejército de Uqba ibn Nafi acampó aquí en 670, y el campamento se volvió una gran ciudad de mezquitas y saber."
+     }
+    },
+    {
+     "y": 1161,
+     "lang": "written-latin",
+     "w": "caravana",
+     "at": [
+      35.07,
+      32.93
+     ],
+     "place": {
+      "en": "Acre, in the crusader kingdom",
+      "es": "Acre, en el reino de los cruzados"
+     },
+     "means": {
+      "en": "caravan",
+      "es": "caravana"
+     },
+     "of": 0
+    },
+    {
+     "y": 1195,
+     "lang": "french",
+     "w": "carvane",
+     "at": [
+      34.8,
+      31.4
+     ],
+     "place": {
+      "en": "The desert south of Jerusalem",
+      "es": "El desierto al sur de Jerusalén"
+     },
+     "x": {
+      "en": "Ambroise, a poet on the Third Crusade, uses the word. In 1192 Richard the Lionheart took a huge caravan from Egypt here.",
+      "es": "La usa Ambroise, poeta de la Tercera Cruzada. En 1192, Ricardo Corazón de León tomó aquí una enorme caravana venida de Egipto."
+     }
+    },
+    {
+     "y": 1250,
+     "lang": "german",
+     "w": "karwan",
+     "at": [
+      16.37,
+      48.21
+     ],
+     "place": {
+      "en": "Vienna, on the crusaders' road",
+      "es": "Viena, en el camino de los cruzados"
+     },
+     "means": {
+      "en": "the baggage of an army",
+      "es": "el bagaje de un ejército"
+     },
+     "of": 2
+    },
+    {
+     "y": 1350,
+     "lang": "italian",
+     "w": "caravana, carovana",
+     "at": [
+      8.93,
+      44.41
+     ],
+     "place": {
+      "en": "Genoa",
+      "es": "Génova"
+     },
+     "means": {
+      "en": "caravan; ships sailing together",
+      "es": "caravana; barcos que navegan juntos"
+     },
+     "of": 2
+    },
+    {
+     "y": 1588,
+     "lang": "english",
+     "w": "caravan",
+     "at": [
+      -0.1,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "means": {
+      "en": "company of travellers in the East",
+      "es": "grupo de viajeros en Oriente"
+     }
+    },
+    {
+     "y": 1674,
+     "lang": "english",
+     "w": "caravan",
+     "at": [
+      -0.1,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "means": {
+      "en": "a covered coach for passengers",
+      "es": "un coche cubierto para pasajeros"
+     }
+    },
+    {
+     "y": 1829,
+     "lang": "english",
+     "w": "van",
+     "at": [
+      -1.55,
+      53.8
+     ],
+     "place": {
+      "en": "The roads of England",
+      "es": "Los caminos de Inglaterra"
+     },
+     "means": {
+      "en": "a closed wagon",
+      "es": "un carro cerrado"
+     }
+    },
+    {
+     "y": 1933,
+     "lang": "french",
+     "w": "caravane",
+     "at": [
+      7.0,
+      43.55
+     ],
+     "place": {
+      "en": "The French Riviera",
+      "es": "La Costa Azul"
+     },
+     "means": {
+      "en": "a little house towed by a car",
+      "es": "una casita que arrastra un auto"
+     },
+     "x": {
+      "en": "French took back its own word, with the meaning the English had given it.",
+      "es": "El francés recuperó su propia palabra, con el sentido que le habían dado los ingleses."
+     },
+     "of": 7
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)",
+    "Oxford English Dictionary and Merriam-Webster, first known uses"
+   ]
+  },
+  {
+   "id": "apricot",
+   "icon": "🍑",
+   "kind": "loan",
+   "name": {
+    "en": "apricot",
+    "es": "albaricoque",
+    "pt": "damasco",
+    "fr": "abricot",
+    "de": "Aprikose"
+   },
+   "story": {
+    "en": "It left Rome early and came home by the long way round. Latin praecoquum was \"the early one\", a peach that ripened first. Greek borrowed it, Arabic had it from Greek as al-barqūq, and Spain got it back with an article: albaricoque. Spanish, Portuguese and Catalan handed it on to France, and it went north from there. Mexico calls the fruit chabacano; in Brazil, Argentina and Chile it is damasco, after the city of Damascus.",
+    "es": "Salió de Roma muy temprano y volvió por el camino largo. El latín praecoquum era \"el temprano\", un durazno que maduraba antes. El griego lo tomó, el árabe lo recibió del griego como al-barqūq, y España lo recuperó con artículo: albaricoque. El español, el portugués y el catalán se la pasaron a Francia, y de ahí subió al norte. En México, la fruta se llama chabacano; en Brasil, Argentina y Chile, damasco, por la ciudad de Damasco."
+   },
+   "stops": [
+    {
+     "y": 50,
+     "lang": "latin",
+     "w": "(persicum) praecoquum",
+     "at": [
+      12.49,
+      41.89
+     ],
+     "place": {
+      "en": "Rome",
+      "es": "Roma"
+     },
+     "means": {
+      "en": "early-ripening (peach)",
+      "es": "(durazno) que madura temprano"
+     },
+     "x": {
+      "en": "From prae, \"before\", and coquere, \"to cook, to ripen\": precocious is the same word.",
+      "es": "De prae, \"antes\", y coquere, \"cocer, madurar\": precoz es la misma palabra."
+     }
+    },
+    {
+     "y": 65,
+     "lang": "greek",
+     "w": "praikókion",
+     "native": "πραικόκιον",
+     "at": [
+      35.9,
+      37.26
+     ],
+     "place": {
+      "en": "Cilicia (Dioscorides)",
+      "es": "Cilicia (Dioscórides)"
+     },
+     "means": {
+      "en": "apricot",
+      "es": "albaricoque, chabacano"
+     }
+    },
+    {
+     "y": 850,
+     "lang": "arabic",
+     "w": "al-barqūq",
+     "native": "البرقوق",
+     "at": [
+      36.3,
+      33.51
+     ],
+     "place": {
+      "en": "Damascus",
+      "es": "Damasco"
+     },
+     "x": {
+      "en": "Arabic had no p, so it used a b. In much of the Arab world today, barqūq is the plum.",
+      "es": "El árabe no tenía p, y puso una b. Hoy, en buena parte del mundo árabe, barqūq es la ciruela."
+     }
+    },
+    {
+     "y": 1250,
+     "lang": "spanish",
+     "w": "albaricoque",
+     "at": [
+      -1.13,
+      37.99
+     ],
+     "place": {
+      "en": "The orchards of Murcia",
+      "es": "Las huertas de Murcia"
+     }
+    },
+    {
+     "y": 1350,
+     "lang": "catalan",
+     "w": "albercoc",
+     "at": [
+      2.17,
+      41.38
+     ],
+     "place": {
+      "en": "Barcelona",
+      "es": "Barcelona"
+     },
+     "of": 2
+    },
+    {
+     "y": 1545,
+     "lang": "french",
+     "w": "abricot",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris, in a book on trees and birds",
+      "es": "París, en un libro de árboles y pájaros"
+     },
+     "x": {
+      "en": "From Spanish or Portuguese; a traveller of 1525 has aubercot, from Catalan. The l of the article was lost on the way.",
+      "es": "Del español o del portugués; un viajero de 1525 dice aubercot, del catalán. La l del artículo se perdió en el camino."
+     },
+     "of": 3
+    },
+    {
+     "y": 1551,
+     "lang": "english",
+     "w": "abrecock",
+     "at": [
+      -0.1,
+      51.51
+     ],
+     "place": {
+      "en": "London, in the king's gardens",
+      "es": "Londres, en los jardines del rey"
+     },
+     "x": {
+      "en": "It is thought that the p of apricot comes from Latin apricus, \"sunny\", as if that were its origin.",
+      "es": "Se cree que la p de apricot viene del latín apricus, \"soleado\", como si ese fuera su origen."
+     },
+     "of": 4
+    },
+    {
+     "y": 1563,
+     "lang": "dutch",
+     "w": "abricoc, abrikoos",
+     "at": [
+      4.4,
+      51.22
+     ],
+     "place": {
+      "en": "Antwerp",
+      "es": "Amberes"
+     },
+     "x": {
+      "en": "The -s was the French plural: they heard abricots, and took it for one fruit.",
+      "es": "La -s era el plural francés: oyeron abricots, y lo tomaron por una sola fruta."
+     },
+     "of": 5
+    },
+    {
+     "y": 1650,
+     "lang": "german",
+     "w": "Aprikose",
+     "at": [
+      9.99,
+      53.55
+     ],
+     "place": {
+      "en": "Hamburg",
+      "es": "Hamburgo"
+     },
+     "x": {
+      "en": "Austria says Marille instead, from Italian.",
+      "es": "En Austria se dice Marille, que viene del italiano."
+     }
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Corominas and Pascual, Diccionario crítico etimológico castellano e hispánico",
+    "Coromines, Diccionari etimològic i complementari de la llengua catalana (decat.iec.cat)",
+    "Etymologisch woordenboek van het Nederlands (etymologiebank.nl)",
+    "Pfeifer, Etymologisches Wörterbuch des Deutschen (dwds.de)"
+   ]
+  },
+  {
+   "id": "aubergine",
+   "icon": "🍆",
+   "kind": "loan",
+   "name": {
+    "en": "aubergine",
+    "es": "berenjena",
+    "pt": "berinjela",
+    "fr": "aubergine",
+    "de": "Aubergine"
+   },
+   "story": {
+    "en": "Few words have been pulled about so much. Persian bādingān became Arabic bādhinjān, and every port heard it its own way: berenjena in Spain, albergínia in Catalonia, melitzána in Greece. Italians mixed it with mela, \"apple\": melanzana, which some then explained as mela insana, \"mad apple\". Turkish made patlıcan, and Hungarian padlizsán. English in India says brinjal, from Portuguese; in America, eggplant, from a small white kind.",
+    "es": "Pocas palabras han sufrido tantos jalones. El bādingān persa pasó al árabe como bādhinjān, y cada puerto lo oyó a su manera: berenjena en España, albergínia en Cataluña, melitzána en Grecia. Los italianos lo mezclaron con mela, \"manzana\": melanzana, que algunos explicaron luego como mela insana, \"manzana loca\". El turco hizo patlıcan, y el húngaro, padlizsán. En la India, el inglés dice brinjal, del portugués; en Estados Unidos, eggplant, \"planta de huevo\", por una variedad blanca y chica."
+   },
+   "stops": [
+    {
+     "y": 300,
+     "lang": "sanskrit",
+     "w": "vātiṅgaṇa",
+     "at": [
+      83.0,
+      25.32
+     ],
+     "place": {
+      "en": "Northern India",
+      "es": "El norte de la India"
+     },
+     "means": {
+      "en": "aubergine",
+      "es": "berenjena"
+     }
+    },
+    {
+     "y": 650,
+     "lang": "persian",
+     "w": "bādingān",
+     "native": "بادنگان",
+     "at": [
+      52.53,
+      29.61
+     ],
+     "place": {
+      "en": "Fars, Persia",
+      "es": "Fars, Persia"
+     }
+    },
+    {
+     "y": 880,
+     "lang": "arabic",
+     "w": "bādhinjān",
+     "native": "باذنجان",
+     "at": [
+      44.4,
+      33.32
+     ],
+     "place": {
+      "en": "Baghdad",
+      "es": "Bagdad"
+     },
+     "x": {
+      "en": "At first the doctors distrusted it and blamed it for a long list of illnesses. The cooks won in the end.",
+      "es": "Al principio, los médicos le tenían desconfianza y le achacaban una larga lista de males. Al final ganaron los cocineros."
+     }
+    },
+    {
+     "y": 1150,
+     "lang": "greek",
+     "w": "melintzána",
+     "native": "μελιντζάνα",
+     "at": [
+      28.97,
+      41.01
+     ],
+     "place": {
+      "en": "Constantinople",
+      "es": "Constantinopla"
+     },
+     "x": {
+      "en": "Greek had no b at the time, and made it an m. Perhaps mélas, \"black\", helped.",
+      "es": "El griego de entonces no tenía b, y puso una m. Quizá ayudó mélas, \"negro\"."
+     }
+    },
+    {
+     "y": 1290,
+     "lang": "italian",
+     "w": "petronciano",
+     "at": [
+      11.34,
+      44.49
+     ],
+     "place": {
+      "en": "Bologna, in an old tale",
+      "es": "Bolonia, en un viejo cuento"
+     },
+     "x": {
+      "en": "A professor teaches that whoever eats it for nine days goes mad. A student does, comes back and shows him his backside. \"Write: proved\", says the master.",
+      "es": "Un profesor enseña que quien la come nueve días enloquece. Un alumno lo hace, vuelve y le enseña el trasero. \"Escriban: probado\", dice el maestro."
+     },
+     "of": 2
+    },
+    {
+     "y": 1328,
+     "lang": "catalan",
+     "w": "albergínia",
+     "at": [
+      2.17,
+      41.38
+     ],
+     "place": {
+      "en": "Barcelona",
+      "es": "Barcelona"
+     },
+     "of": 2
+    },
+    {
+     "y": 1420,
+     "lang": "spanish",
+     "w": "berenjena",
+     "at": [
+      -4.02,
+      39.86
+     ],
+     "place": {
+      "en": "Toledo",
+      "es": "Toledo"
+     },
+     "x": {
+      "en": "It was a favourite of Muslim and Jewish kitchens, and in the days of the Inquisition a taste for it could arouse suspicion.",
+      "es": "Era la favorita de las cocinas musulmanas y judías, y en tiempos de la Inquisición el gusto por ella podía levantar sospechas."
+     },
+     "of": 2
+    },
+    {
+     "y": 1750,
+     "lang": "french",
+     "w": "aubergine",
+     "at": [
+      2.9,
+      42.7
+     ],
+     "place": {
+      "en": "Roussillon",
+      "es": "El Rosellón"
+     },
+     "of": 5
+    },
+    {
+     "y": 1775,
+     "lang": "english",
+     "w": "aubergine",
+     "at": [
+      -0.1,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     }
+    },
+    {
+     "y": 1889,
+     "lang": "hungarian",
+     "w": "padlizsán",
+     "at": [
+      19.04,
+      47.5
+     ],
+     "place": {
+      "en": "Budapest",
+      "es": "Budapest"
+     },
+     "x": {
+      "en": "From Turkish patlıcan, by way of the Serbs.",
+      "es": "Del turco patlıcan, pasando por los serbios."
+     },
+     "of": 2
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Coromines, Diccionari etimològic i complementari de la llengua catalana (decat.iec.cat)",
+    "Corominas and Pascual, Diccionario crítico etimológico castellano e hispánico",
+    "Új magyar etimológiai szótár (uesz.nytud.hu)",
+    "Il Novellino, tale 35 (tr. E. Storer, Project Gutenberg)"
+   ]
+  },
+  {
+   "id": "arsenal",
+   "icon": "⛵",
+   "kind": "loan",
+   "name": {
+    "en": "arsenal",
+    "es": "arsenal",
+    "pt": "arsenal",
+    "fr": "arsenal",
+    "de": "Arsenal"
+   },
+   "story": {
+    "en": "Dār aṣ-ṣināʿa, \"the house of making\", was the yard where the Arab fleets were built. Italian and Spanish ports copied the yards and the name, each in its own way: darsena in Genoa, drassana in Barcelona, atarazana in Seville, arzanà in Venice. From Venice, the biggest works in Europe, it spread as arsenal, and moved from ships to guns. The Turks turned darsena into tersane, and from Turkish it went back into Arabic: tarsāna.",
+    "es": "Dār aṣ-ṣināʿa, \"la casa de la fabricación\", era el astillero donde se construían las flotas árabes. Los puertos italianos y españoles copiaron los astilleros y el nombre, cada uno a su modo: darsena en Génova, drassana en Barcelona, atarazana en Sevilla, arzanà en Venecia. De Venecia, la mayor fábrica de Europa, se extendió como arsenal, y pasó de los barcos a las armas. Los turcos hicieron tersane de darsena, y del turco volvió al árabe: tarsāna."
+   },
+   "stops": [
+    {
+     "y": 700,
+     "lang": "arabic",
+     "w": "dār aṣ-ṣināʿa",
+     "native": "دار الصناعة",
+     "at": [
+      10.18,
+      36.81
+     ],
+     "place": {
+      "en": "The new port of Tunis",
+      "es": "El nuevo puerto de Túnez"
+     },
+     "means": {
+      "en": "house of making; shipyard",
+      "es": "casa de la fabricación; astillero"
+     },
+     "x": {
+      "en": "The governor brought a thousand Copts from Egypt, it is said, to build the ships.",
+      "es": "El gobernador trajo de Egipto, según se cuenta, a mil coptos para construir los barcos."
+     }
+    },
+    {
+     "y": 1147,
+     "lang": "ligurian",
+     "w": "darsena",
+     "at": [
+      8.92,
+      44.41
+     ],
+     "place": {
+      "en": "Genoa",
+      "es": "Génova"
+     },
+     "means": {
+      "en": "inner harbour",
+      "es": "puerto interior, dársena"
+     }
+    },
+    {
+     "y": 1149,
+     "lang": "catalan",
+     "w": "daraçana, drassana",
+     "at": [
+      0.52,
+      40.81
+     ],
+     "place": {
+      "en": "Tortosa",
+      "es": "Tortosa"
+     },
+     "means": {
+      "en": "shipyard",
+      "es": "astillero"
+     },
+     "x": {
+      "en": "The great Gothic yards of Barcelona, the Drassanes, are now its museum of the sea.",
+      "es": "Los grandes astilleros góticos de Barcelona, las Drassanes, son hoy su museo marítimo."
+     },
+     "of": 0
+    },
+    {
+     "y": 1252,
+     "lang": "spanish",
+     "w": "atarazana",
+     "at": [
+      -5.99,
+      37.38
+     ],
+     "place": {
+      "en": "Seville",
+      "es": "Sevilla"
+     },
+     "x": {
+      "en": "Alfonso X built seventeen naves for his galleys here. The article is still at the front: at-, from al-.",
+      "es": "Alfonso X mandó hacer aquí diecisiete naves para sus galeras. El artículo sigue al principio: at-, de al-."
+     },
+     "of": 0
+    },
+    {
+     "y": 1307,
+     "lang": "venetian",
+     "w": "arzanà",
+     "at": [
+      12.35,
+      45.44
+     ],
+     "place": {
+      "en": "Venice",
+      "es": "Venecia"
+     },
+     "x": {
+      "en": "Dante put its boiling pitch in Hell. Venetians probably took the d for their own de, \"of\", and dropped it.",
+      "es": "Dante puso en el infierno su brea hirviente. Los venecianos quizá tomaron la d por su propio de, y la soltaron."
+     },
+     "of": 0
+    },
+    {
+     "y": 1459,
+     "lang": "french",
+     "w": "arsenac, arsenal",
+     "at": [
+      12.35,
+      45.43
+     ],
+     "place": {
+      "en": "Venice, in a French envoy's report",
+      "es": "Venecia, en el informe de un enviado francés"
+     },
+     "x": {
+      "en": "Jean de Chambes, sent by King Charles VII, tells what he saw there.",
+      "es": "Jean de Chambes, enviado del rey Carlos VII, cuenta lo que vio ahí."
+     }
+    },
+    {
+     "y": 1515,
+     "lang": "turkish",
+     "w": "tersane",
+     "native": "ترسانه",
+     "at": [
+      28.96,
+      41.03
+     ],
+     "place": {
+      "en": "The Golden Horn, Istanbul",
+      "es": "El Cuerno de Oro, Estambul"
+     },
+     "x": {
+      "en": "Its end was made to look like hane, \"house\", as in many Turkish words. The meaning came back by accident.",
+      "es": "Al final lo hicieron parecer hane, \"casa\", como en muchas palabras turcas. El sentido volvió por casualidad."
+     },
+     "of": 1
+    },
+    {
+     "y": 1555,
+     "lang": "english",
+     "w": "arsenal",
+     "at": [
+      0.07,
+      51.49
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "means": {
+      "en": "later, a store of weapons",
+      "es": "luego, un depósito de armas"
+     },
+     "x": {
+      "en": "Workers at the Royal Arsenal in Woolwich founded a football club in 1886. It still carries the name.",
+      "es": "Unos trabajadores del Arsenal Real de Woolwich fundaron en 1886 un club de futbol que aún lleva ese nombre."
+     },
+     "of": 4
+    },
+    {
+     "y": 1830,
+     "lang": "arabic",
+     "w": "tarsāna",
+     "native": "ترسانة",
+     "at": [
+      29.88,
+      31.19
+     ],
+     "place": {
+      "en": "Alexandria, Egypt",
+      "es": "Alejandría, Egipto"
+     },
+     "means": {
+      "en": "shipyard; arsenal",
+      "es": "astillero; arsenal"
+     },
+     "of": 6
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé (cnrtl.fr)",
+    "Coromines, Diccionari etimològic i complementari de la llengua catalana (decat.iec.cat)",
+    "Corominas and Pascual, Diccionario crítico etimológico castellano e hispánico",
+    "TDV İslâm Ansiklopedisi, Tersane",
+    "Oxford English Dictionary and Merriam-Webster, first known uses"
+   ]
+  }
+ ]
+}
