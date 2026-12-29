@@ -89,7 +89,7 @@ export class Tongues {
       const s0 = Math.max(...[name, L('History of languages', 'Historia de las lenguas'), L('Dead languages', 'Lenguas muertas'), L('Dialects', 'Dialectos')].map(score));
       return [
         ...(s0 > 0 ? [{ kind: 'place' as const, lon, lat, label: name, sub: L('What people spoke at any date: at home, at court and in writing', 'Lo que se hablaba en cualquier fecha: en casa, en la corte y por escrito'), icon: '🗣️', score: s0 + 8, pick: () => void this.open() }] : []),
-        ...([['italic', L('Romance languages', 'Lenguas romances'), L('Latin', 'Latín')], ['germanic', L('Germanic languages', 'Lenguas germánicas'), ''], ['afroasiatic', L('Semitic languages', 'Lenguas semíticas'), ''], ['bantu', L('Bantu languages', 'Lenguas bantúes'), '']] as const).flatMap(([b, n, m]) => {
+        ...([['italic', L('Romance languages', 'Lenguas romances'), L('Latin', 'Latín')], ['germanic', L('Germanic languages', 'Lenguas germánicas'), ''], ['afroasiatic', L('Semitic languages', 'Lenguas semíticas'), ''], ['bantu', L('Bantu languages', 'Lenguas bantúes'), ''], ['indo-iranian', L('Iranian and Indo-Aryan languages', 'Lenguas iranias e indoarias'), L('Sanskrit', 'Sánscrito')], ['dravidian', L('Dravidian languages', 'Lenguas drávidas'), ''], ['turkic', L('Turkic languages', 'Lenguas túrquicas'), '']] as const).flatMap(([b, n, m]) => {
           const v = Math.max(score(n), score(L('Family tree of the languages', 'Árbol de las lenguas')) - 2, m ? score(m) - 20 : 0);
           return v >= 45 ? [{ kind: 'place' as const, lon, lat, label: n, sub: L('Their family tree, growing with the date', 'Su árbol familiar, que crece con la fecha'), icon: '🌳', score: v + 6, tag: `🗣️ ${name}`, pick: () => void this.open(`tree:${b}`) }] : [];
         }),
