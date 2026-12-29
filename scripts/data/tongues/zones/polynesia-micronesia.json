@@ -1,0 +1,837 @@
+{
+ "cuts": {
+  "manukau": [
+   [
+    174.7,
+    -36.95
+   ],
+   [
+    174.8,
+    -36.925
+   ],
+   [
+    174.87,
+    -36.935
+   ],
+   [
+    174.92,
+    -36.975
+   ],
+   [
+    174.99,
+    -37.05
+   ],
+   [
+    175.0,
+    -37.1
+   ],
+   [
+    174.9,
+    -37.11
+   ],
+   [
+    174.82,
+    -37.06
+   ],
+   [
+    174.7,
+    -37.03
+   ]
+  ],
+  "taupo": [
+   [
+    175.68,
+    -38.62
+   ],
+   [
+    175.75,
+    -38.45
+   ],
+   [
+    176.1,
+    -38.38
+   ],
+   [
+    176.6,
+    -38.2
+   ],
+   [
+    176.7,
+    -39.5
+   ],
+   [
+    175.5,
+    -39.5
+   ],
+   [
+    175.55,
+    -39.0
+   ],
+   [
+    175.62,
+    -38.8
+   ]
+  ],
+  "urewera": [
+   [
+    176.62,
+    -38.4
+   ],
+   [
+    176.85,
+    -38.12
+   ],
+   [
+    177.02,
+    -38.08
+   ],
+   [
+    177.2,
+    -38.15
+   ],
+   [
+    177.3,
+    -38.45
+   ],
+   [
+    177.25,
+    -38.75
+   ],
+   [
+    177.15,
+    -38.86
+   ],
+   [
+    176.85,
+    -38.85
+   ],
+   [
+    176.6,
+    -38.65
+   ]
+  ],
+  "whanganui": [
+   [
+    174.5,
+    -40.2
+   ],
+   [
+    175.15,
+    -40.2
+   ],
+   [
+    175.45,
+    -40.0
+   ],
+   [
+    175.9,
+    -39.95
+   ],
+   [
+    176.3,
+    -39.6
+   ],
+   [
+    176.5,
+    -39.3
+   ],
+   [
+    176.0,
+    -38.6
+   ],
+   [
+    174.9,
+    -38.3
+   ],
+   [
+    174.5,
+    -39.0
+   ]
+  ],
+  "tararua": [
+   [
+    176.0,
+    -40.9
+   ],
+   [
+    175.75,
+    -40.65
+   ],
+   [
+    175.85,
+    -40.35
+   ],
+   [
+    176.05,
+    -40.05
+   ],
+   [
+    176.2,
+    -39.85
+   ],
+   [
+    176.9,
+    -39.95
+   ],
+   [
+    176.9,
+    -40.8
+   ]
+  ],
+  "wairarapa": [
+   [
+    175.15,
+    -41.65
+   ],
+   [
+    175.2,
+    -41.35
+   ],
+   [
+    175.22,
+    -41.1
+   ],
+   [
+    175.35,
+    -40.85
+   ],
+   [
+    175.6,
+    -40.6
+   ],
+   [
+    176.6,
+    -40.6
+   ],
+   [
+    176.6,
+    -41.3
+   ],
+   [
+    175.6,
+    -41.75
+   ]
+  ],
+  "gambier": [
+   [
+    -139.6,
+    -24.0
+   ],
+   [
+    -134.0,
+    -24.0
+   ],
+   [
+    -134.0,
+    -20.2
+   ],
+   [
+    -139.6,
+    -20.2
+   ]
+  ],
+  "banaba": [
+   [
+    169.3,
+    -1.1
+   ],
+   [
+    169.8,
+    -1.1
+   ],
+   [
+    169.8,
+    -0.6
+   ],
+   [
+    169.3,
+    -0.6
+   ]
+  ],
+  "line": [
+   [
+    -175.0,
+    -12.5
+   ],
+   [
+    -149.0,
+    -12.5
+   ],
+   [
+    -149.0,
+    6.0
+   ],
+   [
+    -175.0,
+    6.0
+   ]
+  ],
+  "nukuoro": [
+   [
+    154.4,
+    0.5
+   ],
+   [
+    155.2,
+    0.5
+   ],
+   [
+    155.2,
+    4.2
+   ],
+   [
+    154.4,
+    4.2
+   ]
+  ],
+  "outer": [
+   [
+    139.0,
+    6.0
+   ],
+   [
+    148.5,
+    6.0
+   ],
+   [
+    148.5,
+    11.0
+   ],
+   [
+    139.0,
+    11.0
+   ]
+  ]
+ },
+ "zones": [
+  {
+   "id": "nz-northland",
+   "name": {
+    "en": "Northland (Te Tai Tokerau)",
+    "es": "Northland (Te Tai Tokerau)"
+   },
+   "adm": [
+    "NZL:Northland",
+    "NZL:Three Kings Islands"
+   ],
+   "home": "-500 x; 1250 maori*; 1814 maori*; 1840 english4 maori*; 1853 english14 maori*; 1860 maori66 scottish-gaelic5 english*; 1881 maori34 scottish-gaelic3 english*; 1901 maori24 serbo-croatian4 english*; 1936 maori24 serbo-croatian2 english*; 1955 maori18 english*; 1980 maori8 english*; 2020 maori7 english*",
+   "court": "-500 -; 1250 maori; 1840 maori english; 1865 english; 1987 english maori; 2020 english maori",
+   "written": "-500 -; 1815 maori english; 1865 english maori; 1899 english serbo-croatian maori; 1920 english maori; 2020 english maori",
+   "who": [
+    {
+     "y": -500,
+     "t": {
+      "en": "Nobody lives here yet. Forests of kauri, trees that can stand for 2,000 years, are full of birds; bats are the only land mammals.",
+      "es": "Todavía no vive nadie aquí. Los bosques de kauri, árboles que pueden durar 2000 años, están llenos de aves; los únicos mamíferos de tierra son los murciélagos."
+     }
+    },
+    {
+     "y": 1280,
+     "t": {
+      "en": "Canoes from eastern Polynesia landed about 1250 to 1300. Older books said 950; seeds gnawed by the rats that came along gave the new date. By tradition Kupe sailed home from Hokianga.",
+      "es": "Canoas de la Polinesia oriental llegaron hacia 1250 a 1300. Los libros viejos decían 950; semillas roídas por las ratas que venían a bordo dieron la nueva fecha. Según la tradición, Kupe volvió a casa desde Hokianga."
+     }
+    },
+    {
+     "y": 1815,
+     "t": {
+      "en": "The missionary Thomas Kendall printed \"A Korao no New Zealand\", the first book in Māori. His school at Rangihoua opened in 1816 with 33 pupils.",
+      "es": "El misionero Thomas Kendall imprimió \"A Korao no New Zealand\", el primer libro en maorí. Su escuela de Rangihoua abrió en 1816 con 33 alumnos."
+     }
+    },
+    {
+     "y": 1820,
+     "t": {
+      "en": "The chiefs Hongi Hika and Waikato spent months in England and helped Samuel Lee of Cambridge make the first Māori grammar. Hongi also came home with muskets.",
+      "es": "Los jefes Hongi Hika y Waikato pasaron meses en Inglaterra y ayudaron a Samuel Lee, de Cambridge, a hacer la primera gramática maorí. Hongi volvió además con mosquetes."
+     }
+    },
+    {
+     "y": 1840,
+     "t": {
+      "en": "At Waitangi on 6 February chiefs signed a treaty. The English text gives the Queen \"sovereignty\"; the Māori one gives her \"kawanatanga\", government, and keeps the chiefs' \"rangatiratanga\".",
+      "es": "En Waitangi, el 6 de febrero, los jefes firmaron un tratado. El texto inglés da a la reina la \"soberanía\"; el maorí le da \"kawanatanga\", el gobierno, y deja a los jefes su \"rangatiratanga\"."
+     }
+    },
+    {
+     "y": 1854,
+     "t": {
+      "en": "Gaelic speakers from Nova Scotia followed their minister Norman McLeod by way of Australia to Waipū. Over 800 came in the end. He preached to them until he died in 1866.",
+      "es": "Hablantes de gaélico de Nueva Escocia siguieron a su pastor Norman McLeod, pasando por Australia, hasta Waipū. Al final llegaron más de 800. Él les predicó hasta su muerte en 1866."
+     }
+    },
+    {
+     "y": 1899,
+     "t": {
+      "en": "Dalmatians dug kauri gum beside Māori families, who called them \"Tarara\", probably from the sound of their fast talk. That year they printed the country's first Croatian newspaper, four issues long.",
+      "es": "Los dálmatas sacaban resina de kauri junto a familias maoríes, que los llamaban \"Tarara\", quizá por lo rápido que hablaban. Ese año sacaron el primer periódico croata del país, de cuatro números."
+     }
+    },
+    {
+     "y": 1975,
+     "t": {
+      "en": "Whina Cooper of Te Rarawa, almost 80, set out from Te Hāpua to walk the 1,000 km to Parliament in Wellington. Thousands joined her: \"Not one more acre of Māori land\".",
+      "es": "Whina Cooper, de Te Rarawa, con casi 80 años, salió de Te Hāpua para caminar los 1000 km hasta el Parlamento, en Wellington. Miles se le unieron: \"Ni un acre más de tierra maorí\"."
+     }
+    },
+    {
+     "y": 2023,
+     "t": {
+      "en": "In the census 10 in 100 people of Northland said they could hold a conversation in Māori. In the whole country it was 4 in 100: 213,849 people.",
+      "es": "En el censo, 10 de cada 100 habitantes de Northland dijeron poder conversar en maorí. En todo el país fueron 4 de cada 100: 213 849 personas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "nz-auckland",
+   "name": {
+    "en": "Auckland (Tāmaki Makaurau)",
+    "es": "Auckland (Tāmaki Makaurau)"
+   },
+   "adm": [
+    "NZL:Auckland"
+   ],
+   "home": "-500 x; 1270 maori*; 1839 maori*; 1845 maori45 english*; 1853 maori22 english*; 1865 maori6 english*; 1901 maori3 english*; 1945 maori3 english*; 1975 maori4 samoan2 english*; 1996 samoan4 yue3 maori3 english*; 2020 mandarin6 samoan3 hindustani3 maori2 english*",
+   "court": "-500 -; 1270 maori; 1840 english maori; 1865 english; 1987 english maori; 2020 english maori",
+   "written": "-500 -; 1835 maori; 1842 english maori; 1865 english; 1987 english maori; 2020 english maori chinese",
+   "who": [
+    {
+     "y": 1400,
+     "t": {
+      "en": "People and dogs left footprints in wet ash on Motutapu. The volcano Rangitoto had just risen from the sea beside it: families were living here to see it, about 1400.",
+      "es": "Personas y perros dejaron huellas en la ceniza mojada de Motutapu. El volcán Rangitoto acababa de salir del mar al lado: aquí ya vivían familias que lo vieron, hacia 1400."
+     }
+    },
+    {
+     "y": 1740,
+     "t": {
+      "en": "Kiwi Tāmaki of Te Waiohua ruled from the terraced volcano Maungakiekie, one of the largest forts in the land. About 1740 Ngāti Whātua killed him and took the isthmus.",
+      "es": "Kiwi Tāmaki, de Te Waiohua, mandaba desde el volcán aterrazado de Maungakiekie, uno de los mayores fuertes del país. Hacia 1740 los ngāti whātua lo mataron y tomaron el istmo."
+     }
+    },
+    {
+     "y": 1821,
+     "t": {
+      "en": "Ngāpuhi came south with muskets and stormed the fort of Mauinaina. For years almost nobody dared to live on the isthmus that its people call \"Tāmaki desired by many\".",
+      "es": "Los ngāpuhi bajaron con mosquetes y tomaron el fuerte de Mauinaina. Durante años casi nadie se atrevió a vivir en el istmo que su gente llama \"Tāmaki, deseada por muchos\"."
+     }
+    },
+    {
+     "y": 1840,
+     "t": {
+      "en": "Āpihai Te Kawau of Ngāti Whātua invited Governor Hobson to build his capital here and sold some 3,000 acres for £50 and goods such as blankets and tools.",
+      "es": "Āpihai Te Kawau, de los ngāti whātua, invitó al gobernador Hobson a levantar aquí su capital y vendió unas 1200 hectáreas por 50 libras y bienes como mantas y herramientas."
+     }
+    },
+    {
+     "y": 1842,
+     "t": {
+      "en": "The government began \"Te Karere o Nui Tireni\", the first newspaper in Māori. Its readers wrote back: by then perhaps half of all grown-up Māori could read a little.",
+      "es": "El gobierno empezó \"Te Karere o Nui Tireni\", el primer periódico en maorí. Los lectores le escribían cartas: quizá la mitad de los maoríes adultos ya sabía leer un poco."
+     }
+    },
+    {
+     "y": 1950,
+     "t": {
+      "en": "Māori families were leaving the country for jobs in the city. Many parents who had been strapped at school for speaking Māori now raised their children in English.",
+      "es": "Las familias maoríes dejaban el campo por los empleos de la ciudad. Muchos padres a los que en la escuela habían azotado por hablar maorí criaron a sus hijos en inglés."
+     }
+    },
+    {
+     "y": 1978,
+     "t": {
+      "en": "After 506 days police and soldiers cleared Takaparawhau, Bastion Point, where Ngāti Whātua were defending their last land by the harbour. 222 people were arrested. Ten years later they got it back.",
+      "es": "Tras 506 días, policías y soldados desalojaron Takaparawhau (Bastion Point), donde los ngāti whātua defendían su última tierra junto al puerto. Hubo 222 detenidos. Diez años después la recuperaron."
+     }
+    },
+    {
+     "y": 1987,
+     "t": {
+      "en": "A new immigration law stopped choosing people by country of origin. Families came from Hong Kong, Taiwan and Korea, later from China and India.",
+      "es": "Una nueva ley de inmigración dejó de elegir a la gente por su país de origen. Llegaron familias de Hong Kong, Taiwán y Corea, y más tarde de China y la India."
+     }
+    },
+    {
+     "y": 2023,
+     "t": {
+      "en": "In the Auckland region, with 1.66 million people, 78,231 spoke Mandarin, 75,066 Samoan, 49,644 Hindi and 43,563 Māori.",
+      "es": "En la región de Auckland, con 1,66 millones de habitantes, 78 231 hablaban mandarín, 75 066 samoano, 49 644 hindi y 43 563 maorí."
+     }
+    }
+   ]
+  },
+  {
+   "id": "nz-manukau",
+   "name": {
+    "en": "Manukau and South Auckland",
+    "es": "Manukau y el sur de Auckland"
+   },
+   "adm": [
+    "NZL:Auckland@manukau"
+   ],
+   "home": "-500 x; 1270 maori*; 1840 maori*; 1862 maori55 english*; 1864 maori18 english*; 1901 maori9 english*; 1945 maori8 english*; 1966 maori11 samoan3 rarotongan2 english*; 1976 maori10 samoan8 tongan2 rarotongan4 english*; 1996 samoan13 maori7 tongan4 rarotongan3 english*; 2020 samoan13 tongan5 punjabi5 maori4 english*",
+   "court": "-500 -; 1270 maori; 1840 maori english; 1863 english; 1987 english maori; 2020 english maori",
+   "written": "-500 -; 1836 maori; 1847 maori english; 1863 english; 1978 english samoan maori; 2020 english samoan maori",
+   "who": [
+    {
+     "y": 1350,
+     "t": {
+      "en": "At Ihumātao gardeners planted among lava stones, which hold the heat of the sun. That let plants from the tropics such as kūmara, the sweet potato, grow in a cooler land.",
+      "es": "En Ihumātao los horticultores plantaban entre piedras de lava, que guardan el calor del sol. Así crecían en una tierra más fría plantas del trópico como la kūmara, el camote."
+     }
+    },
+    {
+     "y": 1600,
+     "t": {
+      "en": "At Ōtāhuhu little more than a kilometre of land parts two seas. Crews dragged their canoes across; by tradition the great canoe Tainui went this way too.",
+      "es": "En Ōtāhuhu, poco más de un kilómetro de tierra separa dos mares. Las tripulaciones arrastraban por ahí sus canoas; según la tradición, también pasó la gran canoa Tainui."
+     }
+    },
+    {
+     "y": 1847,
+     "t": {
+      "en": "Retired British soldiers, many of them Irish, got a cottage and an acre at Onehunga, Ōtāhuhu, Panmure and Howick for guarding Auckland.",
+      "es": "Soldados británicos retirados, muchos de ellos irlandeses, recibieron una casita y un acre en Onehunga, Ōtāhuhu, Panmure y Howick a cambio de proteger Auckland."
+     }
+    },
+    {
+     "y": 1863,
+     "t": {
+      "en": "On 9 July the governor told the Māori of Māngere and Ihumātao to swear loyalty to the Queen or go south to the Waikato. Most went. Their farms were looted and confiscated.",
+      "es": "El 9 de julio el gobernador ordenó a los maoríes de Māngere e Ihumātao jurar lealtad a la reina o irse al sur, al Waikato. La mayoría se fue. Sus granjas fueron saqueadas y confiscadas."
+     }
+    },
+    {
+     "y": 1965,
+     "t": {
+      "en": "Factories needed hands. Families from Samoa, the Cook Islands, Niue and Tonga moved into new houses in Ōtara and Māngere, and churches filled with hymns in five languages.",
+      "es": "Las fábricas necesitaban manos. Familias de Samoa, las Islas Cook, Niue y Tonga ocuparon las casas nuevas de Ōtara y Māngere, y las iglesias se llenaron de himnos en cinco lenguas."
+     }
+    },
+    {
+     "y": 1976,
+     "t": {
+      "en": "Police raided homes at dawn looking for expired visas. Later figures showed that Pacific people were a third of overstayers but 86 in 100 of those taken to court. The government apologised in 2021.",
+      "es": "La policía allanaba casas al amanecer en busca de visas vencidas. Los isleños eran un tercio de los que se quedaban sin permiso, pero 86 de cada 100 de los llevados a juicio. El gobierno pidió perdón en 2021."
+     }
+    },
+    {
+     "y": 1977,
+     "t": {
+      "en": "Pupils of a few Ōtara schools showed each other their dances and songs. The festival, Polyfest, has grown into one of the largest of Pacific cultures in the world.",
+      "es": "Alumnos de unas pocas escuelas de Ōtara se mostraron sus danzas y cantos. Aquel festival, el Polyfest, se ha vuelto uno de los mayores del mundo de las culturas del Pacífico."
+     }
+    },
+    {
+     "y": 2019,
+     "t": {
+      "en": "Thousands camped at Ihumātao to stop houses being built on land confiscated in 1863. The next year the government bought it for 30 million dollars.",
+      "es": "Miles de personas acamparon en Ihumātao para que no se construyeran casas en tierra confiscada en 1863. Al año siguiente el gobierno la compró por 30 millones de dólares."
+     }
+    },
+    {
+     "y": 2023,
+     "t": {
+      "en": "In Māngere-Ōtāhuhu 18 in 100 people speak Samoan and 10 in 100 Tongan. The Sikh temple at Takanini, among the largest outside India, serves the many Punjabi speakers.",
+      "es": "En Māngere-Ōtāhuhu, 18 de cada 100 personas hablan samoano y 10 de cada 100 tongano. El templo sij de Takanini, de los mayores fuera de la India, reúne a los muchos hablantes de panyabí."
+     }
+    }
+   ]
+  },
+  {
+   "id": "nz-waikato",
+   "name": {
+    "en": "Waikato, the King Country and Hauraki",
+    "es": "Waikato, King Country y Hauraki"
+   },
+   "adm": [
+    "NZL:Waikato"
+   ],
+   "home": "-500 x; 1280 maori*; 1840 maori*; 1860 english5 maori*; 1864 english14 maori*; 1870 maori48 english*; 1886 maori28 english*; 1911 maori16 english*; 1945 maori14 english*; 1965 maori10 english*; 1985 maori5 english*; 2020 maori4 english*",
+   "court": "-500 -; 1280 maori; 1864 maori english; 1883 english; 1987 english maori; 2020 english maori",
+   "written": "-500 -; 1835 maori; 1842 maori english; 1865 english maori; 2020 english maori",
+   "who": [
+    {
+     "y": 1350,
+     "t": {
+      "en": "By tradition the canoe Tainui, led by Hoturoa, ended its voyage at Kāwhia, where two stones mark its resting place. Waikato, Maniapoto and Hauraki families trace their descent from its crew.",
+      "es": "Según la tradición, la canoa Tainui, guiada por Hoturoa, terminó su viaje en Kāwhia, donde dos piedras marcan el lugar. Familias de Waikato, Maniapoto y Hauraki descienden de su tripulación."
+     }
+    },
+    {
+     "y": 1858,
+     "t": {
+      "en": "To hold on to their land and laws many iwi chose a king: Pōtatau Te Wherowhero, raised up at Ngāruawāhia. The Kīngitanga still has a monarch today.",
+      "es": "Para conservar sus tierras y sus leyes, muchos iwi eligieron un rey: Pōtatau Te Wherowhero, proclamado en Ngāruawāhia. El Kīngitanga todavía tiene monarca hoy."
+     }
+    },
+    {
+     "y": 1862,
+     "t": {
+      "en": "Wiremu Toetoe and Te Hemara Rerehau had learned printing in Vienna, and Archduke Maximilian gave them a press. On it the king's own Māori newspaper, \"Te Hokioi\", was printed.",
+      "es": "Wiremu Toetoe y Te Hemara Rerehau habían aprendido a imprimir en Viena, y el archiduque Maximiliano les regaló una prensa. En ella se imprimió el periódico maorí del rey, \"Te Hokioi\"."
+     }
+    },
+    {
+     "y": 1863,
+     "t": {
+      "en": "On 12 July British troops crossed the Mangatāwhiri stream into the Waikato. After the war some 1.2 million acres were confiscated, and King Tāwhiao's people withdrew to the south.",
+      "es": "El 12 de julio las tropas británicas cruzaron el arroyo Mangatāwhiri y entraron en el Waikato. Tras la guerra se confiscaron unas 485 000 hectáreas, y la gente del rey Tāwhiao se retiró al sur."
+     }
+    },
+    {
+     "y": 1881,
+     "t": {
+      "en": "Tāwhiao laid his guns before a magistrate at Pirongia. For 17 years settlers had kept out of the hills beyond, still called the King Country, where life went on in Māori.",
+      "es": "Tāwhiao puso sus armas ante un magistrado en Pirongia. Durante 17 años los colonos no entraron en las sierras del sur, llamadas todavía King Country, \"país del rey\", donde se vivía en maorí."
+     }
+    },
+    {
+     "y": 1917,
+     "t": {
+      "en": "Conscription was extended to Māori of one district only, Waikato-Maniapoto. Te Puea Hērangi stood by the men who refused. In 1921 she began the marae of Tūrangawaewae.",
+      "es": "El servicio militar obligatorio se extendió a los maoríes de un solo distrito, Waikato-Maniapoto. Te Puea Hērangi apoyó a los que se negaron. En 1921 fundó el marae de Tūrangawaewae."
+     }
+    },
+    {
+     "y": 1995,
+     "t": {
+      "en": "Queen Elizabeth signed in person a law in which the Crown apologised for the invasion of the Waikato. With 170 million dollars in land and money it was the first of the great settlements.",
+      "es": "La reina Isabel firmó en persona una ley en la que la Corona pedía perdón por invadir el Waikato. Con 170 millones de dólares en tierra y dinero, fue el primero de los grandes acuerdos."
+     }
+    },
+    {
+     "y": 2024,
+     "t": {
+      "en": "Ngā wai hono i te pō, 27 years old, became Māori queen after the death of her father, King Tūheitia. She teaches haka and has a master's degree in Māori customary law.",
+      "es": "Ngā wai hono i te pō, de 27 años, fue proclamada reina maorí a la muerte de su padre, el rey Tūheitia. Enseña haka y tiene una maestría en derecho consuetudinario maorí."
+     }
+    }
+   ]
+  },
+  {
+   "id": "nz-bay-of-plenty",
+   "name": {
+    "en": "Tauranga, Rotorua and Taupō",
+    "es": "Tauranga, Rotorua y Taupō"
+   },
+   "adm": [
+    "NZL:Bay of Plenty",
+    "NZL:Waikato@taupo"
+   ],
+   "home": "-500 x; 1280 maori*; 1840 maori*; 1864 english8 maori*; 1881 maori66 english*; 1906 maori42 english*; 1936 maori29 english*; 1961 maori18 english*; 1985 maori8 english*; 2020 maori6 english*",
+   "court": "-500 -; 1280 maori; 1865 english maori; 1910 english; 1987 english maori; 2020 english maori",
+   "written": "-500 -; 1835 maori; 1864 maori english; 1886 english maori; 2020 english maori",
+   "who": [
+    {
+     "y": 1314,
+     "t": {
+      "en": "About this year Tarawera erupted and spread ash over the north. Hardly a trace of people has been found below that layer, so it marks where the country's human history starts.",
+      "es": "Hacia este año el Tarawera entró en erupción y cubrió el norte de ceniza. Debajo de esa capa casi no se han hallado rastros de gente: marca el comienzo de la historia humana del país."
+     }
+    },
+    {
+     "y": 1350,
+     "t": {
+      "en": "By tradition the canoe Te Arawa, under Tamatekapua, landed at Maketū. Its people say that the bow of their canoe is Maketū and the stern the mountain Tongariro.",
+      "es": "Según la tradición, la canoa Te Arawa, al mando de Tamatekapua, llegó a Maketū. Su gente dice que la proa de su canoa es Maketū y la popa, el monte Tongariro."
+     }
+    },
+    {
+     "y": 1823,
+     "t": {
+      "en": "Hongi Hika's men dragged war canoes overland from the coast to Lake Rotorua and took the island of Mokoia with muskets.",
+      "es": "Los hombres de Hongi Hika arrastraron canoas de guerra por tierra desde la costa hasta el lago Rotorua y tomaron con mosquetes la isla de Mokoia."
+     }
+    },
+    {
+     "y": 1864,
+     "t": {
+      "en": "At Gate Pā in Tauranga some 230 Māori threw back 1,700 British troops. Hēnare Taratoa had sent the general their rules of war in writing: the wounded would be spared.",
+      "es": "En Gate Pā, en Tauranga, unos 230 maoríes rechazaron a 1700 soldados británicos. Hēnare Taratoa había mandado al general sus reglas de guerra por escrito: se respetaría a los heridos."
+     }
+    },
+    {
+     "y": 1886,
+     "t": {
+      "en": "On 10 June Tarawera split open, killed some 120 people and buried the Pink and White Terraces. Sophia Hinerangi, who guided visitors in English and Māori, sheltered dozens in her house.",
+      "es": "El 10 de junio el Tarawera se abrió, mató a unas 120 personas y sepultó las Terrazas Rosa y Blanca. Sophia Hinerangi, guía de turistas en inglés y maorí, dio refugio a decenas en su casa."
+     }
+    },
+    {
+     "y": 1941,
+     "t": {
+      "en": "Men of Te Arawa went to war in B Company of the 28th Māori Battalion, the \"Penny Divers\", named after the children who dived for tourists' coins at Whakarewarewa.",
+      "es": "Hombres de Te Arawa fueron a la guerra en la compañía B del 28.º Batallón Maorí, los \"Penny Divers\", por los niños que se zambullían por las monedas de los turistas en Whakarewarewa."
+     }
+    },
+    {
+     "y": 2017,
+     "t": {
+      "en": "Rotorua declared itself the country's first bilingual city, with Māori and English on its signs and in its council.",
+      "es": "Rotorua se declaró la primera ciudad bilingüe del país, con maorí e inglés en sus letreros y en su concejo."
+     }
+    },
+    {
+     "y": 2023,
+     "t": {
+      "en": "Nine in 100 people of the Bay of Plenty region speak Māori, the third largest share in the country after Gisborne and Northland.",
+      "es": "Nueve de cada 100 habitantes de la región de Bay of Plenty hablan maorí, la tercera proporción más alta del país, después de Gisborne y Northland."
+     }
+    }
+   ]
+  },
+  {
+   "id": "nz-te-urewera",
+   "name": {
+    "en": "Te Urewera, land of Tūhoe",
+    "es": "Te Urewera, tierra de los tūhoe"
+   },
+   "adm": [
+    "NZL:Bay of Plenty@urewera",
+    "NZL:Hawke's Bay@urewera",
+    "NZL:Gisborne@urewera"
+   ],
+   "home": "-500 x; 1350 maori*; 1900 english2 maori*; 1930 english6 maori*; 1960 english14 maori*; 1985 english38 maori*; 2020 maori45 english*",
+   "court": "-500 -; 1350 maori; 1896 maori english; 1922 english; 1987 english maori; 2014 maori english; 2020 maori english",
+   "written": "-500 -; 1845 maori; 1896 maori english; 1930 english maori; 2020 english maori",
+   "who": [
+    {
+     "y": 1350,
+     "t": {
+      "en": "Tūhoe tell that they descend from Hine-pūkohu-rangi, the maiden of the mist, and from the people of the canoe Mātaatua. They are often called the Children of the Mist.",
+      "es": "Los tūhoe cuentan que descienden de Hine-pūkohu-rangi, la doncella de la niebla, y de la gente de la canoa Mātaatua. Suelen llamarlos los hijos de la niebla."
+     }
+    },
+    {
+     "y": 1866,
+     "t": {
+      "en": "A missionary had been killed at Ōpōtiki by others, yet the Crown also confiscated Tūhoe land: most of their few flat acres and their way to the sea.",
+      "es": "En Ōpōtiki otros habían matado a un misionero, pero la Corona confiscó también tierra de los tūhoe: casi todo su escaso terreno llano y su salida al mar."
+     }
+    },
+    {
+     "y": 1869,
+     "t": {
+      "en": "Tūhoe sheltered the prophet Te Kooti. For two years government columns burnt their villages, food stores and gardens to make them give him up.",
+      "es": "Los tūhoe dieron refugio al profeta Te Kooti. Durante dos años las columnas del gobierno quemaron sus aldeas, sus reservas de comida y sus huertos para que lo entregaran."
+     }
+    },
+    {
+     "y": 1896,
+     "t": {
+      "en": "A law promised Tūhoe a reserve of 650,000 acres governed by their own committees. The Crown bought up most of it instead, and in 1922 Parliament ended it.",
+      "es": "Una ley prometió a los tūhoe una reserva de 263 000 hectáreas gobernada por sus propios comités. En lugar de eso la Corona compró la mayor parte, y en 1922 el Parlamento la abolió."
+     }
+    },
+    {
+     "y": 1916,
+     "t": {
+      "en": "Some 70 police marched to Maungapōhatu to arrest the prophet Rua Kēnana. Two Māori were shot dead, one of them his son Toko. In 2019 Parliament pardoned Rua.",
+      "es": "Unos 70 policías marcharon a Maungapōhatu para detener al profeta Rua Kēnana. Dos maoríes murieron a tiros, uno de ellos su hijo Toko. En 2019 el Parlamento indultó a Rua."
+     }
+    },
+    {
+     "y": 1925,
+     "t": {
+      "en": "Elsdon Best's book \"Tūhoe\" came out. He had lived among them for years, and much of what he wrote he owed to Tūtakangahau, an elder of Maungapōhatu.",
+      "es": "Salió el libro \"Tūhoe\", de Elsdon Best. Había vivido años entre ellos, y mucho de lo que escribió se lo debía a Tūtakangahau, un anciano de Maungapōhatu."
+     }
+    },
+    {
+     "y": 1977,
+     "t": {
+      "en": "The school at Rūātoki became the first officially bilingual one. Its children still arrived speaking Māori, when fewer than 5 in 100 Māori pupils in the country did.",
+      "es": "La escuela de Rūātoki fue la primera oficialmente bilingüe. Sus niños todavía llegaban hablando maorí, cuando en el país lo hacían menos de 5 de cada 100 alumnos maoríes."
+     }
+    },
+    {
+     "y": 2007,
+     "t": {
+      "en": "Armed police blocked the road at Rūātoki and stopped families in their cars, looking for a secret camp. No one was convicted of terrorism; in 2014 the police said sorry at people's homes.",
+      "es": "Policías armados cerraron el camino en Rūātoki y pararon a las familias en sus autos, en busca de un campamento secreto. Nadie fue condenado por terrorismo; en 2014 la policía pidió perdón casa por casa."
+     }
+    },
+    {
+     "y": 2014,
+     "t": {
+      "en": "A law ended the national park: Te Urewera now belongs to itself, a legal person, with a board on which Tūhoe have the majority. About half the people here still speak Māori.",
+      "es": "Una ley puso fin al parque nacional: Te Urewera se pertenece a sí misma, como persona jurídica, con un consejo de mayoría tūhoe. Cerca de la mitad de su gente todavía habla maorí."
+     }
+    }
+   ]
+  },
+  {
+   "id": "nz-tairawhiti",
+   "name": {
+    "en": "Gisborne and the East Cape (Tairāwhiti)",
+    "es": "Gisborne y el cabo Este (Tairāwhiti)"
+   },
+   "adm": [
+    "NZL:Gisborne"
+   ],
+   "home": "-500 x; 1290 maori*; 1840 maori*; 1870 english8 maori*; 1886 maori62 english*; 1911 maori42 english*; 1936 maori41 english*; 1961 maori30 english*; 1985 maori14 english*; 2020 maori11 english*",
+   "court": "-500 -; 1290 maori; 1865 maori english; 1890 english; 1987 english maori; 2020 english maori",
+   "written": "-500 -; 1834 maori; 1865 maori english; 1890 english maori; 2020 english maori",
+   "who": [
+    {
+     "y": 1300,
+     "t": {
+      "en": "At Whāngārā people tell of their forefather Paikea, who came over the sea on the back of a whale. The book and the film \"Whale Rider\" (2002) grew from that story.",
+      "es": "En Whāngārā cuentan de su antepasado Paikea, que llegó por el mar a lomos de una ballena. De ese relato nacieron el libro y la película \"Jinete de ballenas\" (2002)."
+     }
+    },
+    {
+     "y": 1769,
+     "t": {
+      "en": "Cook's boats landed at Tūranga. Tupaia, a priest from Ra'iātea who sailed with him, spoke to the people and was understood. That did not stop the shooting: Te Maro was the first of several killed.",
+      "es": "Los botes de Cook llegaron a Tūranga. Tupaia, un sacerdote de Ra'iātea que viajaba con él, habló a la gente y lo entendieron. Aun así hubo disparos: Te Maro fue el primero de varios muertos."
+     }
+    },
+    {
+     "y": 1834,
+     "t": {
+      "en": "Piripi Taumata-a-Kura, taken north as a captive, had learned to read at a mission. He came home to Waiapu and taught reading and prayers before any English missionary settled there.",
+      "es": "Piripi Taumata-a-Kura, llevado al norte como cautivo, había aprendido a leer en una misión. Volvió a Waiapu y enseñó a leer y a rezar antes de que se instalara ningún misionero inglés."
+     }
+    },
+    {
+     "y": 1868,
+     "t": {
+      "en": "Te Kooti, held without trial on the Chathams, escaped with some 300 people and killed about 50 at Matawhero, settlers and Māori. At Ngātapa government forces then shot as many as 120 prisoners.",
+      "es": "Te Kooti, preso sin juicio en las Chatham, escapó con unas 300 personas y mató a unas 50 en Matawhero, colonos y maoríes. En Ngātapa las fuerzas del gobierno fusilaron luego hasta 120 prisioneros."
+     }
+    },
+    {
+     "y": 1928,
+     "t": {
+      "en": "Āpirana Ngata of Ngāti Porou, the first Māori to finish a university degree at home, published the first part of \"Ngā Mōteatea\": sung poems with the stories behind them.",
+      "es": "Āpirana Ngata, de los ngāti porou, primer maorí con un título universitario en su país, publicó la primera parte de \"Ngā Mōteatea\": poemas cantados con las historias que guardan."
+     }
+    },
+    {
+     "y": 1943,
+     "t": {
+      "en": "Te Moananui-a-Kiwa Ngārimu died in Tunisia and was given the Victoria Cross. When it was presented to his parents at Ruatōrea, some 7,000 people came.",
+      "es": "Te Moananui-a-Kiwa Ngārimu murió en Túnez y recibió la Cruz Victoria. Cuando se la entregaron a sus padres, en Ruatōrea, acudieron unas 7000 personas."
+     }
+    },
+    {
+     "y": 1962,
+     "t": {
+      "en": "Hoani Waititi, from a coast village near the cape, wrote \"Te Rangatahi\", the school book from which a whole generation learned Māori.",
+      "es": "Hoani Waititi, de una aldea de la costa cercana al cabo, escribió \"Te Rangatahi\", el libro escolar con el que toda una generación aprendió maorí."
+     }
+    },
+    {
+     "y": 2023,
+     "t": {
+      "en": "Seventeen in 100 people speak Māori, the largest share of any region. In February Cyclone Gabrielle cut the coast's villages off, some of them for weeks.",
+      "es": "Hablan maorí 17 de cada 100 personas, la proporción más alta de todas las regiones. En febrero el ciclón Gabrielle dejó aisladas las aldeas de la costa, algunas durante semanas."
+     }
+    }
+   ]
+  }
+ ]
+}
