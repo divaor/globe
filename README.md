@@ -872,6 +872,8 @@ A backup made as Atlas Globe still opens.
     25 moments. Its 362 zones tell the languages that were there first, by the names their peoples use, and what came after
     1492: Spanish, Portuguese, English, French and Dutch, the African languages carried there in chains, the creoles their
     speakers' children made, and the languages of later newcomers. Where nobody can tell what was spoken, the map says so.
+    121 of these languages have everyday words, from today's community dictionaries, from the first word lists of 1560 to 1900
+    and, for the Maya cities, from the glyphs; the note names the source and the people whose words they are.
     The pages of the five European languages go on over the ocean.
 - **Follow a language (Languages through time → a language, or Family tree, v0.109.0):** a page for each Romance and Germanic
   language, 52 in all, from Latin and Old Germanic to today's.
