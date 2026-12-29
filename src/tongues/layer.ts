@@ -209,7 +209,7 @@ function legend(inst: LayerInstance): Legend {
   const w = showLegend(when);
   if (w) return w;
   if (!ready()) return { kind: 'html', html: '', title, note: L('Loading…', 'Cargando…') };
-  if (y < FIRST) return { kind: 'html', html: '', title, note: L('This map starts in 500 BC: before then hardly anyone in Europe wrote down what they spoke.', 'Este mapa empieza en 500 a. C.: antes, casi nadie en Europa escribió lo que hablaba.') };
+  if (y < FIRST) return { kind: 'html', html: '', title, note: L('This map starts in 500 BC: before then hardly anyone here wrote down what they spoke.', 'Este mapa empieza en 500 a. C.: antes, casi nadie aquí escribió lo que hablaba.') };
   if (only) {
     const names = [L('Under {0}%', 'Menos del {0} %', STEPS[1]), ...STEPS.slice(1).map((s, i, a) => (i === a.length - 1 ? L('{0}% or more', '{0} % o más', s) : L('{0}–{1}%', '{0}–{1} %', s, a[i + 1])))];
     const items: LegendItem[] = view === 'home' ? names.map((label, i) => ({ color: shareColor(only, STEPS[i]), label })) : [{ color: shareColor(only, 100), label: L('The main one', 'La principal') }, { color: shareColor(only, 40), label: L('One of several', 'Una de varias') }];
@@ -250,8 +250,8 @@ export function tapZone(lon: number, lat: number): boolean {
 export const tonguesLayer: LayerDef = {
   id: LAYER, category: 'people', icon: '🗣️', kind: 'fill', defaultOpacity: 0.94,
   name: { en: 'Languages through time', es: 'Las lenguas en el tiempo' },
-  desc: { en: 'What people spoke in Europe and on North Africa’s coast at any date from 500 BC to today: at home, at court and in writing. Latin turning into Spanish, French, Italian and Romanian, the Germanic languages on the move, and the ones that vanished. Go back in time, or tap a place.', es: 'Lo que la gente hablaba en Europa y en la costa del norte de África en cualquier fecha, desde 500 a. C. hasta hoy: en casa, en la corte y por escrito. El latín que se vuelve español, francés, italiano y rumano, las lenguas germánicas en movimiento y las que desaparecieron. Vuelve atrás en el tiempo o toca un lugar.' },
-  keywords: 'language languages latin romance germanic celtic slavic old english old norse french spanish german italian dialect dialects history of languages linguistics extinct dead languages court gothic gaulish lengua lenguas idioma idiomas latín romances germánicas dialecto dialectos historia de las lenguas lingüística extintas muertas corte',
+  desc: { en: 'What people spoke in Europe, North Africa and the Americas at any date from 500 BC to today: at home, at court and in writing. Latin turning into Spanish, French, Italian and Romanian, the Germanic languages on the move, the first languages of the Americas, and the ones that vanished. Go back in time, or tap a place.', es: 'Lo que la gente hablaba en Europa, el norte de África y América en cualquier fecha, desde 500 a. C. hasta hoy: en casa, en la corte y por escrito. El latín que se vuelve español, francés, italiano y rumano, las lenguas germánicas en movimiento, las primeras lenguas de América y las que desaparecieron. Vuelve atrás en el tiempo o toca un lugar.' },
+  keywords: 'language languages indigenous native american nahuatl quechua maya guarani latin romance germanic celtic slavic old english old norse french spanish german italian dialect dialects history of languages linguistics extinct dead languages court gothic gaulish lengua lenguas indígenas originarias idioma idiomas latín romances germánicas dialecto dialectos historia de las lenguas lingüística extintas muertas corte',
   credit: 'Written for Mundora from the work of historians of the languages; zones from Natural Earth’s provinces (public domain)',
   then: { what: { en: 'The languages of the date', es: 'Las lenguas de la fecha' }, from: FIRST },
   options: [
