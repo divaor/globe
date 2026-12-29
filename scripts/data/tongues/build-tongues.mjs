@@ -326,7 +326,7 @@ async function shapes(list = zones) {
   for (const z of list) if (!got.has(z.id)) err(`${z.id} has no shape`);
   return JSON.stringify(out);
 }
-if (ONE && !errors.length) geojson(); // the cuts leave something
+if (ONE && !errors.length) geojson(fine()); // the cuts leave something
 
 // ---- Out -----------------------------------------------------------------------------------------------------------
 const done = () => {
