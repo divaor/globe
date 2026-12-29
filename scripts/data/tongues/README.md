@@ -14,8 +14,8 @@ Germanic languages and everything they replaced, met or lived beside.
 | `tree.json` | which language grew out of which, and when (v0.109.0) |
 
 `node scripts/data/tongues/build-tongues.mjs` checks all of it and writes `public/data/tongues/`. `--check` only checks.
-`--set <name>` (or several, with commas) checks one zone file (with `--out DIR` it also builds that set alone, shapes too, into DIR). `--at <year> [--set <name>]` prints every zone at a date. `--shapes` makes the shapes again: needed
-after any change to a zone's provinces or to a cut (`--keep 30%` says how much detail stays). They are cut from Natural Earth's own
+`--set <name>` (or several, with commas) checks one zone file (with `--out DIR` it also builds that set alone, shapes too, into DIR). `--at <year> [--set <name>]` prints every zone at a date and publishes nothing. `--shapes` makes the shapes again: needed
+after any change to a zone's provinces or to a cut (`--keep 30%` says how much detail stays; groups of small islands keep all of it, the high Arctic a tenth; one part a run: `--shapes pacific`). They are cut from Natural Earth's own
 provinces, `.cache/ne/ne_10m_admin_1_states_provinces.geojson` (`node scripts/data/build-base.mjs --download` fetches it); a province
 it doesn't have keeps the app's coarser shape. What is published: `index.json` (languages, zones, timelines), `zones.json` (shapes),
 `who-<set>.json` (the notes, read when a place is tapped), `words.json`, `moments.json`, `names.json` (for the search) and `pages/`.
