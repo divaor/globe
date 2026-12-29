@@ -317,7 +317,7 @@ function fine() {
   if (!fs.existsSync(NE)) { console.log(`no ${path.relative(ROOT, NE)} (node scripts/data/build-base.mjs --download): the app's coarser provinces are used`); return new Map(); }
   const out = new Map(), str = (v) => (typeof v === 'string' ? v.trim() : ''), iso = { SAH: 'ESH', KOS: 'XKX', ALD: 'ALA', PSX: 'PSE', SDS: 'SSD' };
   for (const f of read(NE).features) {
-    const p = fixProvince(f.properties), c = iso[p.adm0_a3] ?? p.adm0_a3, k = p.iso_3166_2 === 'US-DC' ? DC : [`${c}:${str(p.name_en)}`, `${c}:${str(p.name)}`].find((x) => adm.has(x)) ?? `${c}:${str(p.name_en) || str(p.name)}`;
+    const p = fixProvince(f.properties), c = iso[p.adm0_a3] ?? p.adm0_a3, k = p.iso_3166_2 === 'US-DC' ? DC : str(p.name_en) === 'Federally Administered Tribal Areas' ? 'PAK:Khyber Pakhtunkhwa' : [`${c}:${str(p.name_en)}`, `${c}:${str(p.name)}`].find((x) => adm.has(x)) ?? `${c}:${str(p.name_en) || str(p.name)}`;
     if (!Object.values(WORLDS).some((w) => inside(w.box, p.longitude, p.latitude))) continue;
     if (REDRAWN.has(k)) continue;
     if (!out.has(k)) out.set(k, []); out.get(k).push(...(f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates));
