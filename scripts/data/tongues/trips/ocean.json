@@ -1,0 +1,3986 @@
+{
+ "trips": [
+  {
+   "id": "chocolate",
+   "icon": "🍫",
+   "kind": "loan",
+   "name": {
+    "en": "chocolate",
+    "es": "chocolate",
+    "pt": "chocolate",
+    "fr": "chocolat",
+    "de": "Schokolade"
+   },
+   "story": {
+    "en": "In Mexico it was a drink, spiced and full of foam. The Spaniards learnt to love it there, and the word crossed the sea with the cacao. Nahuatl ends many words in -tl; Spanish mouths made that -te, as in tomate and aguacate. How the word was first put together is still argued: sour water, a drink beaten with a stick... The famous \"bitter water\" is only one guess. The solid bar is an invention of the 19th century.",
+    "es": "En México era una bebida, con especias y mucha espuma. Los españoles se aficionaron a ella allí, y la palabra cruzó el mar con el cacao. En náhuatl muchas palabras terminan en -tl; en boca de los españoles eso se volvió -te, como en tomate y aguacate. Cómo se formó la palabra todavía se discute: agua agria, bebida batida con un palito... La famosa \"agua amarga\" es solo una conjetura. La tableta es un invento del siglo XIX."
+   },
+   "stops": [
+    {
+     "y": 1575,
+     "lang": "nahuatl",
+     "w": "chocolatl",
+     "at": [
+      -98.97,
+      18.9
+     ],
+     "place": {
+      "en": "Central Mexico",
+      "es": "Centro de México"
+     },
+     "means": {
+      "en": "a drink of ground cacao",
+      "es": "una bebida de cacao molido"
+     },
+     "x": {
+      "en": "Francisco Hernández, the king's doctor, writes it down in the 1570s. The great Nahuatl dictionary of 1571 doesn't have it.",
+      "es": "Francisco Hernández, médico del rey, la escribe en la década de 1570. El gran vocabulario náhuatl de 1571 no la trae."
+     }
+    },
+    {
+     "y": 1579,
+     "lang": "spanish",
+     "w": "chocolate",
+     "at": [
+      -99.13,
+      19.43
+     ],
+     "place": {
+      "en": "Mexico City",
+      "es": "Ciudad de México"
+     },
+     "x": {
+      "en": "It is in some verses for a church festival: \"cacao y achiote para hacer chocolate\", cacao and annatto to make chocolate.",
+      "es": "Sale en unos versos para una fiesta religiosa: \"cacao y achiote para hacer chocolate\"."
+     }
+    },
+    {
+     "y": 1590,
+     "lang": "spanish",
+     "w": "chocolate",
+     "at": [
+      -5.99,
+      37.39
+     ],
+     "place": {
+      "en": "Seville",
+      "es": "Sevilla"
+     },
+     "x": {
+      "en": "Father José de Acosta prints it in his book on the Indies, with a warning: people there are mad about it.",
+      "es": "El padre José de Acosta la imprime en su libro sobre las Indias, y avisa que allá la gente se muere por él."
+     }
+    },
+    {
+     "y": 1598,
+     "lang": "french",
+     "w": "chocolate",
+     "at": [
+      2.35,
+      48.86
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "x": {
+      "en": "It arrives in the translation of Acosta's book. The ending is dropped later: chocolat, 1659.",
+      "es": "Llega con la traducción del libro de Acosta. La e final se pierde después: chocolat, 1659."
+     }
+    },
+    {
+     "y": 1604,
+     "lang": "english",
+     "w": "chocolate",
+     "at": [
+      -0.12,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "x": {
+      "en": "The same book again, now in English. The first chocolate house in London opens half a century later.",
+      "es": "Otra vez el mismo libro, ahora en inglés. La primera casa de chocolate de Londres abre medio siglo después."
+     },
+     "of": 2
+    },
+    {
+     "y": 1606,
+     "lang": "italian",
+     "w": "cioccolate",
+     "at": [
+      11.26,
+      43.77
+     ],
+     "place": {
+      "en": "Florence",
+      "es": "Florencia"
+     },
+     "x": {
+      "en": "Francesco Carletti, a merchant who had been round the world, tells the grand duke how it is drunk in Central America.",
+      "es": "Francesco Carletti, un comerciante que había dado la vuelta al mundo, le cuenta al gran duque cómo se bebe en Centroamérica."
+     },
+     "of": 1
+    },
+    {
+     "y": 1625,
+     "lang": "german",
+     "w": "Chocolate",
+     "at": [
+      10.5,
+      51.0
+     ],
+     "place": {
+      "en": "The German lands",
+      "es": "Tierras alemanas"
+     },
+     "x": {
+      "en": "Known from the early 17th century in many spellings. Schokolade, with d, wins in the 18th.",
+      "es": "Se conoce desde principios del siglo XVII, escrita de muchas maneras. Schokolade, con d, se impone en el XVIII."
+     },
+     "of": 2
+    }
+   ],
+   "src": [
+    "TLFi, chocolat",
+    "DWDS (Pfeifer), Schokolade",
+    "Corominas, chocolate",
+    "A. Hernández Triviño, Chocolate: historia de un nahuatlismo (Estudios de Cultura Náhuatl 46, 2013)",
+    "Accademia della Crusca, cioccolata"
+   ]
+  },
+  {
+   "id": "cocoa",
+   "icon": "🫘",
+   "kind": "loan",
+   "name": {
+    "en": "cocoa",
+    "es": "cacao",
+    "pt": "cacau",
+    "fr": "cacao",
+    "de": "Kakao"
+   },
+   "story": {
+    "en": "Cacao beans were food and money: in the markets of Mexico you could pay with them. The word reached Europe as cacao, and most languages left it so. English already had a word very like it, coco, for the coconut: the Portuguese had named it after a bogeyman, for the three holes that make a face. The two got mixed up, and so English drinks cocoa, while cacao is left for the tree.",
+    "es": "El cacao era comida y también dinero: en los mercados de México se pagaba con los granos. La palabra llegó a Europa como cacao, y casi todas las lenguas la dejaron así. El inglés ya tenía otra muy parecida, coco: los portugueses le habían puesto ese nombre a la fruta por el coco que asusta a los niños, por los tres hoyos que parecen una cara. Las dos se confundieron, y por eso en inglés se toma cocoa, y cacao quedó para el árbol."
+   },
+   "stops": [
+    {
+     "y": 480,
+     "lang": "maya",
+     "w": "kakaw",
+     "at": [
+      -89.46,
+      17.77
+     ],
+     "place": {
+      "en": "Río Azul, Guatemala",
+      "es": "Río Azul, Guatemala"
+     },
+     "means": {
+      "en": "cacao",
+      "es": "cacao"
+     },
+     "x": {
+      "en": "Painted in Maya glyphs on a jar in a tomb. When it was opened 1,500 years later, there were still traces of the drink.",
+      "es": "Pintada en glifos mayas en una vasija de una tumba. Cuando la abrieron, 1500 años después, aún tenía restos de la bebida."
+     }
+    },
+    {
+     "y": 1519,
+     "lang": "nahuatl",
+     "w": "cacahuatl",
+     "at": [
+      -99.13,
+      19.43
+     ],
+     "place": {
+      "en": "Mexico-Tenochtitlan",
+      "es": "México-Tenochtitlan"
+     },
+     "x": {
+      "en": "Who learnt the word from whom, in ancient Mexico and Central America, is still argued.",
+      "es": "Quién aprendió la palabra de quién, en el México y la Centroamérica antiguos, todavía se discute."
+     },
+     "sure": false
+    },
+    {
+     "y": 1535,
+     "lang": "spanish",
+     "w": "cacao",
+     "at": [
+      -69.9,
+      18.48
+     ],
+     "place": {
+      "en": "Santo Domingo",
+      "es": "Santo Domingo"
+     },
+     "x": {
+      "en": "Oviedo, who lives here, writes that in Nicaragua a rabbit costs ten beans.",
+      "es": "Oviedo, que vive aquí, escribe que en Nicaragua un conejo cuesta diez granos."
+     }
+    },
+    {
+     "y": 1555,
+     "lang": "english",
+     "w": "cacao",
+     "at": [
+      -0.12,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     }
+    },
+    {
+     "y": 1568,
+     "lang": "french",
+     "w": "cacao",
+     "at": [
+      2.35,
+      48.86
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "x": {
+      "en": "In 1532 a first French book had printed it wrong: cacap.",
+      "es": "En 1532 un primer libro francés la había impreso mal: cacap."
+     },
+     "of": 2
+    },
+    {
+     "y": 1707,
+     "lang": "english",
+     "w": "cocoa",
+     "at": [
+      -0.1,
+      51.5
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "x": {
+      "en": "The new form, under the pull of coco. In 1755 the printers of Johnson's dictionary ran the two words together in one entry.",
+      "es": "La forma nueva, por influencia de coco. En 1755 los impresores del diccionario de Johnson juntaron las dos palabras en una sola entrada."
+     },
+     "of": 3
+    }
+   ],
+   "src": [
+    "Etymonline, cocoa, coco",
+    "TLFi, cacao",
+    "DWDS (Pfeifer), Kakao",
+    "Corominas, cacao",
+    "D. Stuart, The Río Azul cacao pot (Antiquity, 1988)"
+   ]
+  },
+  {
+   "id": "tomato",
+   "icon": "🍅",
+   "kind": "loan",
+   "name": {
+    "en": "tomato",
+    "es": "tomate, jitomate",
+    "pt": "tomate",
+    "fr": "tomate",
+    "de": "Tomate"
+   },
+   "story": {
+    "en": "In Nahuatl a tomatl was any plump, juicy fruit; the word perhaps comes from a verb for swelling. The big red one was xitomatl, and in central Mexico it is still jitomate, while tomate there is the small green one. Spain sent the short word round Europe. Some made up names of their own: in Italy it is a golden apple, pomodoro, and in Austria an apple of paradise, Paradeiser.",
+    "es": "En náhuatl, tomatl era cualquier fruto gordito y jugoso; la palabra viene quizá de un verbo que significa hincharse. El grande y rojo era xitomatl, y en el centro de México sigue siendo jitomate, mientras que tomate es allí el verde y chico. España repartió por Europa la palabra corta. Algunos le inventaron nombre propio: en Italia es manzana de oro, pomodoro, y en Austria manzana del paraíso, Paradeiser."
+   },
+   "stops": [
+    {
+     "y": 1519,
+     "lang": "nahuatl",
+     "w": "tomatl",
+     "at": [
+      -99.13,
+      19.43
+     ],
+     "place": {
+      "en": "Mexico-Tenochtitlan",
+      "es": "México-Tenochtitlan"
+     },
+     "means": {
+      "en": "a plump, juicy fruit",
+      "es": "un fruto gordito y jugoso"
+     }
+    },
+    {
+     "y": 1532,
+     "lang": "spanish",
+     "w": "tomate",
+     "at": [
+      -97.4,
+      19.3
+     ],
+     "place": {
+      "en": "New Spain (Mexico)",
+      "es": "Nueva España (México)"
+     },
+     "means": {
+      "en": "tomato",
+      "es": "tomate"
+     },
+     "x": {
+      "en": "First written by the friars who were learning Nahuatl.",
+      "es": "La escriben primero los frailes que estaban aprendiendo náhuatl."
+     }
+    },
+    {
+     "y": 1598,
+     "lang": "french",
+     "w": "tomate",
+     "at": [
+      2.35,
+      48.86
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "x": {
+      "en": "Once, in a translation; then hardly again until the 18th century. People also said pomme d'amour, love apple.",
+      "es": "Una vez, en una traducción; luego casi nada hasta el siglo XVIII. También se decía pomme d'amour, manzana del amor."
+     }
+    },
+    {
+     "y": 1604,
+     "lang": "english",
+     "w": "tomate",
+     "at": [
+      -0.12,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "of": 1
+    },
+    {
+     "y": 1753,
+     "lang": "english",
+     "w": "tomato",
+     "at": [
+      -0.1,
+      51.5
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "x": {
+      "en": "The ending changes to match another plant from the Americas: potato.",
+      "es": "La terminación cambia para parecerse a la de otra planta de América: potato, la papa."
+     }
+    },
+    {
+     "y": 1803,
+     "lang": "catalan",
+     "w": "tomàquet",
+     "at": [
+      2.17,
+      41.39
+     ],
+     "place": {
+      "en": "Barcelona",
+      "es": "Barcelona"
+     },
+     "x": {
+      "en": "Catalan has a whole family: tomata, tomaca, tomàtec, tomàtiga. Tomàquet is a cross between two of them.",
+      "es": "El catalán tiene toda una familia: tomata, tomaca, tomàtec, tomàtiga. Tomàquet es un cruce de dos de ellas."
+     },
+     "of": 1
+    },
+    {
+     "y": 1825,
+     "lang": "german",
+     "w": "Tomate",
+     "at": [
+      10.5,
+      51.0
+     ],
+     "place": {
+      "en": "The German lands",
+      "es": "Tierras alemanas"
+     },
+     "x": {
+      "en": "Until people began to eat it, it was a garden plant called Liebesapfel, love apple.",
+      "es": "Antes de que la gente empezara a comerlo era una planta de adorno: Liebesapfel, manzana del amor."
+     },
+     "of": 2
+    }
+   ],
+   "src": [
+    "Corominas, tomate",
+    "Coromines, Diccionari etimològic, tomàquet",
+    "TLFi, tomate",
+    "DWDS (Pfeifer), Tomate",
+    "etymologiebank.nl, tomaat"
+   ]
+  },
+  {
+   "id": "avocado",
+   "icon": "🥑",
+   "kind": "loan",
+   "name": {
+    "en": "avocado",
+    "es": "aguacate, palta",
+    "pt": "abacate",
+    "fr": "avocat",
+    "de": "Avocado"
+   },
+   "story": {
+    "en": "The Aztecs' ahuacatl became aguacate in Spanish. Then ears went to work on it. Some Spaniards heard avocado, their old word for a lawyer; in French avocat is still both, the fruit and the lawyer. In Jamaica the English made it an alligator pear. From Peru to Argentina it is palta, from Quechua. It is often said that ahuacatl meant testicle: one old dictionary gives that too, but it was probably a nickname taken from the fruit.",
+    "es": "El ahuacatl de los aztecas se volvió aguacate en español. Después cada oído hizo lo suyo. Algunos españoles oyeron avocado, forma antigua de abogado; en francés avocat sigue siendo las dos cosas, la fruta y el abogado. En Jamaica los ingleses lo volvieron pera caimán, alligator pear. Del Perú a la Argentina es palta, del quechua. Se dice mucho que ahuacatl significaba testículo: un vocabulario antiguo lo da también, pero probablemente era un apodo sacado de la fruta."
+   },
+   "stops": [
+    {
+     "y": 1541,
+     "lang": "nahuatl",
+     "w": "ahuacatl",
+     "at": [
+      -99.13,
+      19.43
+     ],
+     "place": {
+      "en": "Mexico City",
+      "es": "Ciudad de México"
+     },
+     "means": {
+      "en": "avocado",
+      "es": "aguacate"
+     }
+    },
+    {
+     "y": 1560,
+     "lang": "spanish",
+     "w": "aguacate",
+     "at": [
+      -96.13,
+      19.2
+     ],
+     "place": {
+      "en": "Veracruz",
+      "es": "Veracruz"
+     },
+     "x": {
+      "en": "Spanish turned hua into gua, as it did with many words from the Americas.",
+      "es": "El español cambió hua por gua, como en tantas otras palabras de América."
+     }
+    },
+    {
+     "y": 1697,
+     "lang": "english",
+     "w": "avogato pear",
+     "at": [
+      -76.79,
+      17.97
+     ],
+     "place": {
+      "en": "Jamaica",
+      "es": "Jamaica"
+     },
+     "x": {
+      "en": "So the buccaneer William Dampier writes it. A year before, in a list of the island's plants, it is an allegator pear.",
+      "es": "Así lo escribe el bucanero William Dampier. Un año antes, en una lista de plantas de la isla, es allegator pear."
+     }
+    },
+    {
+     "y": 1722,
+     "lang": "french",
+     "w": "avocat",
+     "at": [
+      -61.07,
+      14.6
+     ],
+     "place": {
+      "en": "Martinique",
+      "es": "Martinica"
+     },
+     "means": {
+      "en": "avocado; also: lawyer",
+      "es": "aguacate; también: abogado"
+     },
+     "x": {
+      "en": "Father Labat, who ran a sugar estate here worked by enslaved people, describes the tree in his book on the islands. The word was already in print in 1716.",
+      "es": "El padre Labat, que administraba aquí una hacienda de azúcar con personas esclavizadas, describe el árbol en su libro sobre las islas. La palabra ya se había impreso en 1716."
+     },
+     "of": 1
+    },
+    {
+     "y": 1770,
+     "lang": "dutch",
+     "w": "avoacat",
+     "at": [
+      -55.17,
+      5.82
+     ],
+     "place": {
+      "en": "Suriname",
+      "es": "Surinam"
+     },
+     "means": {
+      "en": "avocado",
+      "es": "aguacate"
+     },
+     "x": {
+      "en": "Later advocaat, \"lawyer\" as well. The yellow Dutch egg drink advocaat may have its name from the fruit.",
+      "es": "Más tarde advocaat, también \"abogado\". El advocaat, licor holandés de huevo, quizá se llame así por la fruta."
+     },
+     "of": 1
+    }
+   ],
+   "src": [
+    "Corominas, aguacate",
+    "etymologiebank.nl, avocado, advocaat",
+    "Etymonline, avocado",
+    "Wordorigins, avocado",
+    "A. de Molina, Vocabulario, 1571, auacatl"
+   ]
+  },
+  {
+   "id": "potato",
+   "icon": "🥔",
+   "kind": "loan",
+   "name": {
+    "en": "potato",
+    "es": "papa, patata",
+    "pt": "batata",
+    "fr": "pomme de terre",
+    "de": "Kartoffel"
+   },
+   "story": {
+    "en": "Two plants, two words, one muddle. Batata was the sweet potato of the Taíno, the first to reach Europe. The potato of the Andes was papa, in Quechua, and so it still is in Latin America and the Canaries. In Spain the two crossed and gave patata. English took the name of the first plant and gave it to the second. Others looked at the soil: for the French and the Dutch it is an earth apple, and German Kartoffel is an Italian truffle.",
+    "es": "Dos plantas, dos palabras y una confusión. Batata era el camote de los taínos, el primero que llegó a Europa. La de los Andes era papa, en quechua, y así sigue en América Latina y en Canarias. En España las dos se cruzaron y salió patata. El inglés tomó el nombre de la primera planta y se lo puso a la segunda. Otros miraron la tierra: para franceses y holandeses es manzana de tierra, y la Kartoffel alemana es una trufa italiana."
+   },
+   "stops": [
+    {
+     "y": 1500,
+     "lang": "taino",
+     "w": "batata",
+     "at": [
+      -70.7,
+      19.2
+     ],
+     "place": {
+      "en": "Hispaniola",
+      "es": "La Española"
+     },
+     "means": {
+      "en": "sweet potato",
+      "es": "camote"
+     }
+    },
+    {
+     "y": 1519,
+     "lang": "spanish",
+     "w": "batata",
+     "at": [
+      -69.9,
+      18.48
+     ],
+     "place": {
+      "en": "Santo Domingo",
+      "es": "Santo Domingo"
+     }
+    },
+    {
+     "y": 1563,
+     "lang": "spanish",
+     "w": "patata",
+     "at": [
+      -6.14,
+      36.68
+     ],
+     "place": {
+      "en": "Jerez de la Frontera",
+      "es": "Jerez de la Frontera"
+     },
+     "x": {
+      "en": "A contract for about five tonnes of patatas: probably still sweet potatoes, though that is argued. Later the word went to the potato of the Andes, the papa.",
+      "es": "Un contrato por unas cinco toneladas de patatas: probablemente todavía camotes, aunque se discute. Más tarde la palabra pasó a la de los Andes, la papa."
+     }
+    },
+    {
+     "y": 1565,
+     "lang": "english",
+     "w": "potato",
+     "at": [
+      -64.4,
+      10.35
+     ],
+     "place": {
+      "en": "Coast of Venezuela",
+      "es": "Costa de Venezuela"
+     },
+     "x": {
+      "en": "In the account of John Hawkins's second voyage, which traded in enslaved Africans. It is the sweet potato.",
+      "es": "En el relato del segundo viaje de John Hawkins, que comerciaba con africanos esclavizados. Es el camote."
+     }
+    },
+    {
+     "y": 1597,
+     "lang": "english",
+     "w": "potato",
+     "at": [
+      -0.12,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "means": {
+      "en": "potato (the one from the Andes)",
+      "es": "papa (la de los Andes)"
+     },
+     "x": {
+      "en": "John Gerard draws the new plant in his herbal and gives it the old one's name. He thinks, wrongly, that it is from Virginia.",
+      "es": "John Gerard dibuja la planta nueva en su libro de hierbas y le da el nombre de la otra. Cree, por error, que es de Virginia."
+     }
+    },
+    {
+     "y": 1601,
+     "lang": "french",
+     "w": "patate",
+     "at": [
+      -61.55,
+      16.2
+     ],
+     "place": {
+      "en": "The Caribbean",
+      "es": "El Caribe"
+     },
+     "means": {
+      "en": "sweet potato",
+      "es": "camote"
+     },
+     "x": {
+      "en": "In France it is now a homely word for the pomme de terre, the potato; in Quebec it has meant that since the 18th century.",
+      "es": "Hoy en Francia es una forma familiar de decir pomme de terre, papa; en Quebec significa eso desde el siglo XVIII."
+     },
+     "of": 2
+    },
+    {
+     "y": 1768,
+     "lang": "swedish",
+     "w": "potatis",
+     "at": [
+      12.53,
+      57.93
+     ],
+     "place": {
+      "en": "Alingsås, Sweden",
+      "es": "Alingsås, Suecia"
+     },
+     "means": {
+      "en": "potato",
+      "es": "papa"
+     },
+     "x": {
+      "en": "Swedes heard the English plural, potatoes, and took it for one potato.",
+      "es": "Los suecos oyeron el plural inglés, potatoes, y creyeron que era una sola papa."
+     },
+     "of": 4
+    }
+   ],
+   "src": [
+    "Corominas, papa, patata",
+    "D. Caramazana and M. Romero Bejarano, patatas en Jerez (Anuario de Estudios Atlánticos 71, 2025)",
+    "Etymonline, potato",
+    "SAOB, potatis",
+    "TLFi, patate; DWDS (Pfeifer), Kartoffel"
+   ]
+  },
+  {
+   "id": "maize",
+   "icon": "🌽",
+   "kind": "loan",
+   "name": {
+    "en": "maize",
+    "es": "maíz",
+    "pt": "milho",
+    "fr": "maïs",
+    "de": "Mais"
+   },
+   "story": {
+    "en": "Taíno mahiz was in Latin before it was in any other language of Europe: in November 1493 Peter Martyr, at the court of Spain, already describes the grain. Then the plant outran its name. Many took it for a Turkish crop: Turkish corn in old German books, granturco in Italian. Others used a grain they knew: Portuguese milho was millet, and in North America corn, which meant any grain, came to mean only this one.",
+    "es": "El mahiz de los taínos estuvo en latín antes que en ninguna otra lengua de Europa: en noviembre de 1493 Pedro Mártir, en la corte de España, ya describe el grano. Luego la planta corrió más que su nombre. Muchos la creyeron turca: trigo turco en los viejos libros alemanes, granturco en italiano. Otros usaron un grano conocido: el milho portugués era el mijo, y en Norteamérica corn, que era cualquier grano, pasó a ser solo este."
+   },
+   "stops": [
+    {
+     "y": 1492,
+     "lang": "taino",
+     "w": "mahiz",
+     "at": [
+      -72.2,
+      19.7
+     ],
+     "place": {
+      "en": "Hispaniola",
+      "es": "La Española"
+     },
+     "means": {
+      "en": "maize",
+      "es": "maíz"
+     }
+    },
+    {
+     "y": 1493,
+     "lang": "written-latin",
+     "w": "maizium",
+     "at": [
+      2.17,
+      41.39
+     ],
+     "place": {
+      "en": "The Spanish court, Barcelona",
+      "es": "La corte de España, Barcelona"
+     },
+     "x": {
+      "en": "A letter from Peter Martyr, an Italian at court, to a cardinal in Rome.",
+      "es": "Una carta de Pedro Mártir, un italiano de la corte, a un cardenal de Roma."
+     }
+    },
+    {
+     "y": 1500,
+     "lang": "spanish",
+     "w": "maíz",
+     "at": [
+      -69.9,
+      18.48
+     ],
+     "place": {
+      "en": "Santo Domingo",
+      "es": "Santo Domingo"
+     },
+     "x": {
+      "en": "The h between the vowels, which the Taíno pronounced, soon stopped being heard.",
+      "es": "La h entre las vocales, que los taínos sí pronunciaban, pronto dejó de oírse."
+     },
+     "of": 0
+    },
+    {
+     "y": 1533,
+     "lang": "french",
+     "w": "maizi",
+     "at": [
+      2.35,
+      48.86
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "x": {
+      "en": "From a translation of Peter Martyr. By 1568 it is mais, now maïs.",
+      "es": "De una traducción de Pedro Mártir. En 1568 ya es mais, hoy maïs."
+     },
+     "of": 1
+    },
+    {
+     "y": 1550,
+     "lang": "german",
+     "w": "Mays",
+     "at": [
+      10.5,
+      51.0
+     ],
+     "place": {
+      "en": "The German lands",
+      "es": "Tierras alemanas"
+     },
+     "x": {
+      "en": "It is also Türckisch korn, Turkish corn: that is how Leonhart Fuchs labels it in his herbal of 1542.",
+      "es": "También es Türckisch korn, trigo turco: así lo llama Leonhart Fuchs en su libro de plantas de 1542."
+     },
+     "of": 2
+    },
+    {
+     "y": 1555,
+     "lang": "english",
+     "w": "maize",
+     "at": [
+      -0.12,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "x": {
+      "en": "The books of the voyages bring it. The English who settled in America called it Indian corn, and then just corn.",
+      "es": "La traen los libros de viajes. Los ingleses que se establecieron en América lo llamaron Indian corn, y luego solo corn."
+     },
+     "of": 2
+    }
+   ],
+   "src": [
+    "Corominas, maíz",
+    "TLFi, maïs",
+    "DWDS (Pfeifer), Mais",
+    "Pedro Mártir, Décadas, letter of 13 November 1493",
+    "Etymonline, maize, corn"
+   ]
+  },
+  {
+   "id": "tobacco",
+   "icon": "🌿",
+   "kind": "loan",
+   "name": {
+    "en": "tobacco",
+    "es": "tabaco",
+    "pt": "tabaco",
+    "fr": "tabac",
+    "de": "Tabak"
+   },
+   "story": {
+    "en": "Few words went round the world so fast. In 1535 Spanish has it, by 1600 half of Europe, Persia and Japan. It is not even sure that it is from the Americas: for one chronicler tabaco was the roll of leaves the Taíno smoked, for another their pipe, and Corominas thought that Spaniards had brought the word with them, from Arabic ṭubbāq, a healing herb. Turkish went another way and says tütün, \"smoke\".",
+    "es": "Pocas palabras dieron la vuelta al mundo tan rápido. En 1535 está en español; hacia 1600, en media Europa, en Persia y en Japón. Ni siquiera es seguro que sea de América: para un cronista, tabaco era el rollo de hojas que fumaban los taínos; para otro, su pipa; y Corominas pensaba que los españoles llevaban ya la palabra, del árabe ṭubbāq, una hierba medicinal. El turco tomó otro camino y dice tütün, \"humo\"."
+   },
+   "stops": [
+    {
+     "y": 1492,
+     "lang": "taino",
+     "w": "tabaco",
+     "at": [
+      -76.0,
+      21.1
+     ],
+     "place": {
+      "en": "Eastern Cuba",
+      "es": "Oriente de Cuba"
+     },
+     "means": {
+      "en": "a roll of leaves to smoke, or a pipe",
+      "es": "un rollo de hojas para fumar, o una pipa"
+     }
+    },
+    {
+     "y": 1535,
+     "lang": "spanish",
+     "w": "tabaco",
+     "at": [
+      -69.9,
+      18.48
+     ],
+     "place": {
+      "en": "Santo Domingo",
+      "es": "Santo Domingo"
+     },
+     "means": {
+      "en": "tobacco",
+      "es": "tabaco"
+     },
+     "sure": false
+    },
+    {
+     "y": 1577,
+     "lang": "english",
+     "w": "tobacco",
+     "at": [
+      -0.12,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "x": {
+      "en": "In a book of \"joyful news\", translated from a doctor of Seville, Nicolás Monardes, who recommends it for headaches, coughs and wounds.",
+      "es": "En un libro de \"alegres noticias\", traducido de un médico de Sevilla, Nicolás Monardes, que lo recomienda para el dolor de cabeza, la tos y las heridas."
+     }
+    },
+    {
+     "y": 1590,
+     "lang": "portuguese",
+     "w": "tabaco",
+     "at": [
+      -9.14,
+      38.71
+     ],
+     "place": {
+      "en": "Lisbon",
+      "es": "Lisboa"
+     },
+     "x": {
+      "en": "From Lisbon Jean Nicot, the French ambassador, had sent the plant to his queen about 1560. Nicotine is named after him.",
+      "es": "Desde Lisboa el embajador francés, Jean Nicot, le había mandado la planta a su reina hacia 1560. De él viene nicotina."
+     },
+     "of": 1
+    },
+    {
+     "y": 1600,
+     "lang": "japanese",
+     "w": "tabako",
+     "native": "タバコ",
+     "at": [
+      129.87,
+      32.75
+     ],
+     "place": {
+      "en": "Nagasaki",
+      "es": "Nagasaki"
+     },
+     "x": {
+      "en": "It came on Portuguese ships and is still the everyday word. Few in Japan think of it as foreign.",
+      "es": "Llegó en barcos portugueses y sigue siendo la palabra de todos los días. A pocos en Japón les suena extranjera."
+     }
+    },
+    {
+     "y": 1601,
+     "lang": "french",
+     "w": "tabac",
+     "at": [
+      -64.7,
+      18.4
+     ],
+     "place": {
+      "en": "The Caribbean",
+      "es": "El Caribe"
+     },
+     "x": {
+      "en": "Champlain, who would later found Quebec, writes it on his voyage to the West Indies.",
+      "es": "La escribe Champlain, el futuro fundador de Quebec, en su viaje a las Antillas."
+     },
+     "of": 1
+    },
+    {
+     "y": 1605,
+     "lang": "persian",
+     "w": "tanbāku",
+     "native": "تنباکو",
+     "at": [
+      51.67,
+      32.65
+     ],
+     "place": {
+      "en": "Isfahan",
+      "es": "Isfahán"
+     },
+     "x": {
+      "en": "Tobacco reached Persia about 1590, and was soon smoked through water. The word probably came with European traders; Arabic and Turkish use it for water-pipe tobacco.",
+      "es": "El tabaco llegó a Persia hacia 1590, y pronto se fumó pasando el humo por agua. La palabra vino probablemente con comerciantes europeos; el árabe y el turco la usan para la pipa de agua."
+     },
+     "of": 3,
+     "sure": false
+    },
+    {
+     "y": 1630,
+     "lang": "german",
+     "w": "Tabak",
+     "at": [
+      10.5,
+      51.0
+     ],
+     "place": {
+      "en": "The German lands",
+      "es": "Tierras alemanas"
+     },
+     "x": {
+      "en": "Soldiers of the Thirty Years' War spread the habit.",
+      "es": "Los soldados de la guerra de los Treinta Años extendieron la costumbre."
+     },
+     "of": 1
+    }
+   ],
+   "src": [
+    "Corominas, tabaco",
+    "TLFi, tabac",
+    "DWDS (Pfeifer), Tabak",
+    "Encyclopaedia Iranica, tobacco",
+    "Etymonline, tobacco"
+   ]
+  },
+  {
+   "id": "hammock",
+   "icon": "🌴",
+   "kind": "loan",
+   "name": {
+    "en": "hammock",
+    "es": "hamaca",
+    "pt": "rede",
+    "fr": "hamac",
+    "de": "Hängematte"
+   },
+   "story": {
+    "en": "A net to sleep in, away from the damp and the insects. Columbus's sailors saw it on their first voyage, and in time ships hung rows of them for their crews. Then each language tried to make sense of the sound. The Dutch turned hamak into hangmak and hangmat, \"hanging mat\", and the Germans into Hängematte: it looks like a plain German word, and it isn't. Portuguese never needed it: there it is a rede, a net.",
+    "es": "Una red para dormir lejos de la humedad y de los bichos. Los marineros de Colón la vieron en su primer viaje, y con el tiempo los barcos colgaron filas enteras para la tripulación. Después cada lengua quiso encontrarle sentido al sonido. Los holandeses pasaron de hamak a hangmak y hangmat, \"estera colgante\", y los alemanes a Hängematte: parece una palabra alemana de toda la vida, y no lo es. El portugués no la necesitó: allí es rede, red."
+   },
+   "stops": [
+    {
+     "y": 1492,
+     "lang": "taino",
+     "w": "hamaka",
+     "at": [
+      -75.1,
+      21.1
+     ],
+     "place": {
+      "en": "Northern Cuba",
+      "es": "Norte de Cuba"
+     },
+     "means": {
+      "en": "a net to sleep in",
+      "es": "red para dormir"
+     }
+    },
+    {
+     "y": 1519,
+     "lang": "spanish",
+     "w": "hamaca",
+     "at": [
+      -69.9,
+      18.48
+     ],
+     "place": {
+      "en": "Santo Domingo",
+      "es": "Santo Domingo"
+     }
+    },
+    {
+     "y": 1525,
+     "lang": "italian",
+     "w": "amaca",
+     "at": [
+      12.34,
+      45.44
+     ],
+     "place": {
+      "en": "Venice",
+      "es": "Venecia"
+     },
+     "x": {
+      "en": "Antonio Pigafetta, back from sailing round the world with Magellan's fleet, writes amache. Italian lets the h go.",
+      "es": "Antonio Pigafetta, de vuelta de la primera vuelta al mundo con la flota de Magallanes, escribe amache. El italiano deja caer la h."
+     }
+    },
+    {
+     "y": 1555,
+     "lang": "english",
+     "w": "hamaca",
+     "at": [
+      -0.12,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "x": {
+      "en": "A century later it is hammock, with the ending of old words like hillock.",
+      "es": "Un siglo después ya es hammock, con la terminación de palabras viejas como hillock, loma."
+     },
+     "of": 1
+    },
+    {
+     "y": 1623,
+     "lang": "dutch",
+     "w": "hamack",
+     "at": [
+      4.9,
+      52.37
+     ],
+     "place": {
+      "en": "Amsterdam",
+      "es": "Ámsterdam"
+     },
+     "of": 1
+    },
+    {
+     "y": 1627,
+     "lang": "german",
+     "w": "Hengmatte",
+     "at": [
+      8.6,
+      53.6
+     ],
+     "place": {
+      "en": "The North Sea coast",
+      "es": "Costa del mar del Norte"
+     },
+     "means": {
+      "en": "a \"hanging mat\"",
+      "es": "una \"estera colgante\""
+     }
+    },
+    {
+     "y": 1659,
+     "lang": "french",
+     "w": "hamac",
+     "at": [
+      2.35,
+      48.86
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "means": {
+      "en": "hammock",
+      "es": "hamaca"
+     },
+     "of": 1
+    }
+   ],
+   "src": [
+    "Corominas, hamaca",
+    "etymologiebank.nl, hangmat",
+    "DWDS (Pfeifer), Hängematte",
+    "TLFi, hamac",
+    "Etymonline, hammock"
+   ]
+  },
+  {
+   "id": "hurricane",
+   "icon": "🌀",
+   "kind": "loan",
+   "name": {
+    "en": "hurricane",
+    "es": "huracán",
+    "pt": "furacão",
+    "fr": "ouragan",
+    "de": "Orkan, Hurrikan"
+   },
+   "story": {
+    "en": "The Taíno word for the great storms of late summer. Spanish wrote furacán, then huracán, and every ear caught something different: the OED counts 39 English spellings, harrycain and hurlecane among them. The French learnt it in the small islands, with a g. Dutch made orkaan, and from there Orkan came to mean any violent gale of the North Sea. Then German borrowed it again, as Hurrikan, for the storms of the Caribbean.",
+    "es": "La palabra taína para las grandes tormentas del final del verano. El español escribió furacán, luego huracán, y cada oído entendió otra cosa: el diccionario de Oxford cuenta 39 formas en inglés, como harrycain y hurlecane. Los franceses la aprendieron en las islas chicas, con g. El holandés hizo orkaan, y de ahí Orkan pasó a ser cualquier temporal violento del mar del Norte. Luego el alemán la tomó otra vez, Hurrikan, para los del Caribe."
+   },
+   "stops": [
+    {
+     "y": 1500,
+     "lang": "taino",
+     "w": "hurakán",
+     "at": [
+      -70.7,
+      19.2
+     ],
+     "place": {
+      "en": "Hispaniola",
+      "es": "La Española"
+     },
+     "means": {
+      "en": "great storm",
+      "es": "gran tormenta"
+     },
+     "x": {
+      "en": "The popular link with a one-legged Maya god of storms is not proven.",
+      "es": "La conocida relación con un dios maya de una sola pierna no está probada."
+     }
+    },
+    {
+     "y": 1510,
+     "lang": "spanish",
+     "w": "furacán, huracán",
+     "at": [
+      -69.9,
+      18.48
+     ],
+     "place": {
+      "en": "Santo Domingo",
+      "es": "Santo Domingo"
+     },
+     "x": {
+      "en": "In 1502 one of them had flattened the new town and sunk most of a fleet that had just sailed for Spain.",
+      "es": "En 1502 uno de ellos había arrasado la villa recién fundada y hundido casi toda una flota que acababa de salir hacia España."
+     }
+    },
+    {
+     "y": 1550,
+     "lang": "portuguese",
+     "w": "furacão",
+     "at": [
+      -9.14,
+      38.71
+     ],
+     "place": {
+      "en": "Lisbon",
+      "es": "Lisboa"
+     },
+     "x": {
+      "en": "It kept the f that Spanish lost, and an ending like that of coração.",
+      "es": "Guardó la f que el español perdió, y le puso una terminación como la de coração."
+     }
+    },
+    {
+     "y": 1555,
+     "lang": "english",
+     "w": "furacane, hurricane",
+     "at": [
+      -0.12,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "x": {
+      "en": "Spelt any way you like until about 1690. Shakespeare's hurricano is a waterspout.",
+      "es": "Cada quien la escribió a su manera hasta 1690 o así. El hurricano de Shakespeare es una tromba de agua."
+     },
+     "of": 1
+    },
+    {
+     "y": 1640,
+     "lang": "french",
+     "w": "ouragan",
+     "at": [
+      -61.07,
+      14.6
+     ],
+     "place": {
+      "en": "Martinique",
+      "es": "Martinica"
+     },
+     "x": {
+      "en": "Taken from the trade talk of the Lesser Antilles, half Carib and half European.",
+      "es": "Tomada del habla de los tratos en las Antillas Menores, mitad caribe y mitad europea."
+     },
+     "of": 1
+    },
+    {
+     "y": 1644,
+     "lang": "dutch",
+     "w": "uracaen, orkaan",
+     "at": [
+      4.9,
+      52.37
+     ],
+     "place": {
+      "en": "Amsterdam",
+      "es": "Ámsterdam"
+     },
+     "of": 1
+    },
+    {
+     "y": 1669,
+     "lang": "german",
+     "w": "Orkan",
+     "at": [
+      8.6,
+      53.6
+     ],
+     "place": {
+      "en": "The North Sea coast",
+      "es": "Costa del mar del Norte"
+     },
+     "means": {
+      "en": "violent gale",
+      "es": "temporal muy violento"
+     }
+    },
+    {
+     "y": 1672,
+     "lang": "swedish",
+     "w": "orkan",
+     "at": [
+      18.07,
+      59.33
+     ],
+     "place": {
+      "en": "Stockholm",
+      "es": "Estocolmo"
+     }
+    }
+   ],
+   "src": [
+    "Corominas, huracán",
+    "OED, hurricane",
+    "TLFi, ouragan",
+    "etymologiebank.nl, orkaan",
+    "DWDS (Pfeifer), Orkan; SAOB, orkan"
+   ]
+  },
+  {
+   "id": "canoe",
+   "icon": "🛶",
+   "kind": "loan",
+   "name": {
+    "en": "canoe",
+    "es": "canoa",
+    "pt": "canoa",
+    "fr": "canoë",
+    "de": "Kanu"
+   },
+   "story": {
+    "en": "The first word of the Americas that Europe learnt. Until 25 October 1492 Columbus calls the islanders' boats almadías, an Arabic word that sailors used in Africa. On the 26th he writes canoa, and the word is soon in a Spanish dictionary. French made two of it: canot, a ship's small boat, and centuries later canoë, back from English for the sport. German spelt the English word as it sounded: Kanu.",
+    "es": "La primera palabra de América que aprendió Europa. Hasta el 25 de octubre de 1492 Colón llama almadías a las barcas de los isleños, una voz árabe que los marineros usaban en África. El 26 escribe canoa, y pronto la palabra está en un diccionario de español. El francés hizo dos: canot, el bote de un barco, y siglos después canoë, de vuelta desde el inglés para el deporte. El alemán escribió la palabra inglesa como sonaba: Kanu."
+   },
+   "stops": [
+    {
+     "y": 1492,
+     "lang": "taino",
+     "w": "canoa",
+     "at": [
+      -75.75,
+      22.2
+     ],
+     "place": {
+      "en": "The Bahamas",
+      "es": "Las Bahamas"
+     },
+     "means": {
+      "en": "a boat carved from one trunk",
+      "es": "barca hecha de un solo tronco"
+     }
+    },
+    {
+     "y": 1495,
+     "lang": "spanish",
+     "w": "canoa",
+     "at": [
+      -5.66,
+      40.97
+     ],
+     "place": {
+      "en": "Salamanca",
+      "es": "Salamanca"
+     },
+     "x": {
+      "en": "Antonio de Nebrija lets it into his Spanish-Latin dictionary: the only word from the Americas there. The book has no date; about 1495 is the usual guess.",
+      "es": "Antonio de Nebrija la incluye en su vocabulario español-latino: la única palabra de América que hay ahí. El libro no lleva fecha; se calcula que es de hacia 1495."
+     }
+    },
+    {
+     "y": 1555,
+     "lang": "english",
+     "w": "canoa, canoe",
+     "at": [
+      -0.12,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     }
+    },
+    {
+     "y": 1599,
+     "lang": "french",
+     "w": "canot",
+     "at": [
+      -61.4,
+      15.4
+     ],
+     "place": {
+      "en": "The Lesser Antilles",
+      "es": "Las Antillas Menores"
+     },
+     "x": {
+      "en": "In 1519 it was canoe. Here the ending turned into -ot, as in small things: a little boat.",
+      "es": "En 1519 era canoe. Aquí la terminación pasó a -ot, como en las cosas pequeñas: un botecito."
+     },
+     "of": 1
+    },
+    {
+     "y": 1775,
+     "lang": "german",
+     "w": "Kanu",
+     "at": [
+      10.5,
+      51.0
+     ],
+     "place": {
+      "en": "The German lands",
+      "es": "Tierras alemanas"
+     },
+     "of": 2
+    },
+    {
+     "y": 1792,
+     "lang": "swedish",
+     "w": "kanot",
+     "at": [
+      18.07,
+      59.33
+     ],
+     "place": {
+      "en": "Stockholm",
+      "es": "Estocolmo"
+     },
+     "x": {
+      "en": "Borrowed from a page, not from a voice: the French don't pronounce the t, but the Swedes read it.",
+      "es": "Tomada de lo escrito y no de lo oído: los franceses no pronuncian la t, pero los suecos la leyeron."
+     },
+     "of": 3
+    },
+    {
+     "y": 1867,
+     "lang": "french",
+     "w": "canoë",
+     "at": [
+      2.35,
+      48.86
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "means": {
+      "en": "canoe, for sport",
+      "es": "canoa deportiva"
+     },
+     "of": 2
+    }
+   ],
+   "src": [
+    "Corominas, canoa",
+    "TLFi, canot, canoë",
+    "DWDS (Pfeifer), Kanu",
+    "SAOB, kanot",
+    "Colón, Diario, 26 October 1492"
+   ]
+  },
+  {
+   "id": "barbecue",
+   "icon": "🍖",
+   "kind": "loan",
+   "name": {
+    "en": "barbecue",
+    "es": "barbacoa",
+    "pt": "churrasco",
+    "fr": "barbecue",
+    "de": "Barbecue"
+   },
+   "story": {
+    "en": "First it was a frame of sticks: to sleep on, to keep maize off the ground, to dry fish or meat over a slow fire. In Mexico barbacoa became the meat itself, cooked for hours in a pit; in English, a way of cooking and then a party in the open air. The tale that it is French, \"barbe à queue\", from beard to tail, was made up long after. In Brazil it is churrasco, a word shared with the neighbours who speak Spanish.",
+    "es": "Primero fue un armazón de palos: para dormir encima, para guardar el maíz lejos del suelo, para secar pescado o carne a fuego lento. En México la barbacoa pasó a ser la carne misma, cocida por horas en un hoyo; en inglés, una manera de cocinar y luego una fiesta al aire libre. El cuento de que es francés, \"barbe à queue\", de la barba a la cola, se inventó mucho después. En Brasil se dice churrasco, palabra que comparte con sus vecinos de habla española."
+   },
+   "stops": [
+    {
+     "y": 1500,
+     "lang": "taino",
+     "w": "barbacoa",
+     "at": [
+      -70.7,
+      19.2
+     ],
+     "place": {
+      "en": "Hispaniola",
+      "es": "La Española"
+     },
+     "means": {
+      "en": "a raised frame of sticks",
+      "es": "armazón de palos en alto"
+     }
+    },
+    {
+     "y": 1518,
+     "lang": "spanish",
+     "w": "barbacoa",
+     "at": [
+      -79.5,
+      8.98
+     ],
+     "place": {
+      "en": "Panama",
+      "es": "Panamá"
+     },
+     "x": {
+      "en": "The oldest records are from the Isthmus, so some think that the word is from here and not from the Taíno.",
+      "es": "Los registros más antiguos son del Istmo, y por eso hay quien piensa que la palabra es de aquí y no de los taínos."
+     },
+     "sure": false
+    },
+    {
+     "y": 1661,
+     "lang": "english",
+     "w": "barbacue",
+     "at": [
+      -76.79,
+      17.97
+     ],
+     "place": {
+      "en": "Jamaica",
+      "es": "Jamaica"
+     },
+     "means": {
+      "en": "to dry or roast on a frame",
+      "es": "secar o asar sobre un armazón"
+     },
+     "x": {
+      "en": "It starts as a verb. But in 1697 Dampier still sleeps on borbecus, \"frames of sticks\".",
+      "es": "Empieza como verbo. Pero en 1697 Dampier todavía duerme sobre borbecus, \"armazones de palos\"."
+     }
+    },
+    {
+     "y": 1733,
+     "lang": "english",
+     "w": "barbacue",
+     "at": [
+      -70.9,
+      42.52
+     ],
+     "place": {
+      "en": "Salem, Massachusetts",
+      "es": "Salem, Massachusetts"
+     },
+     "means": {
+      "en": "a meal with friends in the open air",
+      "es": "comida con amigos al aire libre"
+     },
+     "x": {
+      "en": "From a judge's diary: \"Fair and hot; Browne, barbacue; hack overset.\" The day was fine and the carriage turned over.",
+      "es": "Del diario de un juez: buen tiempo, calor, barbacue con Browne, y el coche se volcó."
+     }
+    },
+    {
+     "y": 1870,
+     "lang": "dutch",
+     "w": "barbecue",
+     "at": [
+      4.9,
+      52.37
+     ],
+     "place": {
+      "en": "Amsterdam",
+      "es": "Ámsterdam"
+     },
+     "x": {
+      "en": "Used to tell readers about a meeting in Texas. The Dutch lit their own from the 1960s.",
+      "es": "Para contarles a los lectores cómo era una reunión en Texas. Los holandeses encendieron los suyos desde los años sesenta."
+     }
+    },
+    {
+     "y": 1954,
+     "lang": "french",
+     "w": "barbecue",
+     "at": [
+      2.35,
+      48.86
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "means": {
+      "en": "grill; meal in the open air",
+      "es": "parrilla; comida al aire libre"
+     },
+     "of": 3
+    }
+   ],
+   "src": [
+    "Corominas, barbacoa",
+    "OED, barbecue",
+    "TLFi, barbecue",
+    "etymologiebank.nl, barbecue",
+    "M. Quinion, World Wide Words, barbecue"
+   ]
+  },
+  {
+   "id": "cannibal",
+   "icon": "🗺️",
+   "kind": "loan",
+   "name": {
+    "en": "cannibal",
+    "es": "caníbal",
+    "pt": "canibal",
+    "fr": "cannibale",
+    "de": "Kannibale"
+   },
+   "story": {
+    "en": "The Taíno told Columbus about neighbours they feared, the caniba or caribe, and said that they ate people. He was looking for China, and thought that caniba must be the men of the Great Khan. One name became two: the Caribbean Sea and the cannibal. The charge came from enemies, and it was useful: the Spanish crown allowed so-called cannibals to be enslaved, so more and more peoples were given the name.",
+    "es": "Los taínos le hablaron a Colón de unos vecinos temidos, los caniba o caribe, y le dijeron que comían gente. Él buscaba China, y pensó que los caniba serían los hombres del Gran Kan. De un nombre salieron dos: el mar Caribe y el caníbal. La acusación venía de enemigos, y resultó útil: la corona española permitía esclavizar a los llamados caníbales, así que cada vez se le dio ese nombre a más pueblos."
+   },
+   "stops": [
+    {
+     "y": 1492,
+     "lang": "taino",
+     "w": "caniba",
+     "at": [
+      -74.3,
+      20.3
+     ],
+     "place": {
+      "en": "Eastern Cuba",
+      "es": "Oriente de Cuba"
+     },
+     "means": {
+      "en": "the Caribs, feared neighbours",
+      "es": "los caribes, vecinos temidos"
+     },
+     "x": {
+      "en": "Descendants of the island Caribs, the Kalinago, live in Dominica today.",
+      "es": "Los kalinago, descendientes de los caribes de las islas, viven hoy en Dominica."
+     }
+    },
+    {
+     "y": 1492,
+     "lang": "spanish",
+     "w": "caníbal, caribe",
+     "at": [
+      -73.0,
+      19.92
+     ],
+     "place": {
+      "en": "On board, off Haiti",
+      "es": "A bordo, frente a Haití"
+     },
+     "x": {
+      "en": "Columbus's diary: \"Caniba is nothing but the people of the Great Khan.\"",
+      "es": "El diario de Colón: \"Caniba no es otra cosa sino la gente del Gran Can\"."
+     }
+    },
+    {
+     "y": 1515,
+     "lang": "french",
+     "w": "canibale",
+     "at": [
+      2.35,
+      48.86
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "means": {
+      "en": "eater of human flesh",
+      "es": "quien come carne humana"
+     },
+     "x": {
+      "en": "Montaigne's essay \"On Cannibals\" (1580) turns it round: are we, with our wars and tortures, any better?",
+      "es": "Montaigne le da la vuelta en su ensayo \"De los caníbales\" (1580): ¿somos mejores nosotros, con nuestras guerras y torturas?"
+     }
+    },
+    {
+     "y": 1550,
+     "lang": "german",
+     "w": "Canibal",
+     "at": [
+      10.5,
+      51.0
+     ],
+     "place": {
+      "en": "The German lands",
+      "es": "Tierras alemanas"
+     },
+     "of": 1
+    },
+    {
+     "y": 1555,
+     "lang": "english",
+     "w": "cannibal",
+     "at": [
+      -0.12,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "of": 1
+    },
+    {
+     "y": 1566,
+     "lang": "dutch",
+     "w": "canibal",
+     "at": [
+      4.4,
+      51.22
+     ],
+     "place": {
+      "en": "Antwerp",
+      "es": "Amberes"
+     },
+     "of": 1
+    },
+    {
+     "y": 1611,
+     "lang": "english",
+     "w": "Caliban",
+     "at": [
+      -0.1,
+      51.5
+     ],
+     "place": {
+      "en": "Shakespeare's The Tempest",
+      "es": "La tempestad, de Shakespeare"
+     },
+     "means": {
+      "en": "an islander made a servant",
+      "es": "un isleño hecho sirviente"
+     },
+     "x": {
+      "en": "The master of a stolen island: his name is probably cannibal with the letters moved.",
+      "es": "El dueño de una isla robada: su nombre es, probablemente, caníbal con las letras cambiadas."
+     },
+     "of": 4,
+     "sure": false
+    }
+   ],
+   "src": [
+    "Corominas, caribe",
+    "TLFi, cannibale",
+    "DWDS (Pfeifer), Kannibale",
+    "etymologiebank.nl, kannibaal",
+    "Colón, Diario, 23 November and 11 December 1492"
+   ]
+  },
+  {
+   "id": "coca",
+   "icon": "🥤",
+   "kind": "loan",
+   "name": {
+    "en": "coca",
+    "es": "coca",
+    "pt": "coca",
+    "fr": "coca",
+    "de": "Koka"
+   },
+   "story": {
+    "en": "For thousands of years people in the Andes have chewed or brewed the leaves of the coca bush against hunger, cold and thin air. Europe learnt the word from the chroniclers. In 1860 Albert Niemann, a student in Göttingen, isolated what is in the leaf and called it Cocain. In 1886 a syrup in Atlanta was named after its two plants: coca from the Andes and kola, a West African nut. The drug has been out of it for about a century.",
+    "es": "Desde hace miles de años la gente de los Andes masca hojas de coca, o las toma en infusión, contra el hambre, el frío y la falta de aire en las alturas. Europa aprendió la palabra de los cronistas. En 1860 Albert Niemann, un estudiante de Gotinga, aisló lo que hay en la hoja y lo llamó Cocain. En 1886, en Atlanta, a un jarabe le pusieron el nombre de sus dos plantas: la coca de los Andes y la cola, una nuez de África occidental. Hace como un siglo que ya no lleva la droga."
+   },
+   "stops": [
+    {
+     "y": 1530,
+     "lang": "quechua",
+     "w": "kuka",
+     "at": [
+      -71.97,
+      -13.53
+     ],
+     "place": {
+      "en": "Cuzco",
+      "es": "Cusco"
+     },
+     "means": {
+      "en": "the coca bush and its leaf",
+      "es": "la planta de coca y su hoja"
+     },
+     "x": {
+      "en": "Aymara, spoken further south, has it too, and may be where Quechua got it.",
+      "es": "También la tiene el aimara, que se habla más al sur, y quizá de ahí la tomó el quechua."
+     }
+    },
+    {
+     "y": 1550,
+     "lang": "spanish",
+     "w": "coca",
+     "at": [
+      -77.03,
+      -12.05
+     ],
+     "place": {
+      "en": "Lima",
+      "es": "Lima"
+     }
+    },
+    {
+     "y": 1564,
+     "lang": "dutch",
+     "w": "coca",
+     "at": [
+      4.4,
+      51.22
+     ],
+     "place": {
+      "en": "Antwerp",
+      "es": "Amberes"
+     }
+    },
+    {
+     "y": 1568,
+     "lang": "french",
+     "w": "coca",
+     "at": [
+      2.35,
+      48.86
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "of": 1
+    },
+    {
+     "y": 1577,
+     "lang": "english",
+     "w": "coca",
+     "at": [
+      -0.12,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "of": 1
+    },
+    {
+     "y": 1860,
+     "lang": "german",
+     "w": "Cocain",
+     "at": [
+      9.93,
+      51.53
+     ],
+     "place": {
+      "en": "Göttingen",
+      "es": "Gotinga"
+     },
+     "means": {
+      "en": "the drug in the coca leaf",
+      "es": "la droga de la hoja de coca"
+     },
+     "x": {
+      "en": "Coca and the ending -in(e), which chemists put on what they draw out of plants: nicotine, morphine, caffeine.",
+      "es": "Coca y la terminación -ina, que los químicos ponen a lo que sacan de las plantas: nicotina, morfina, cafeína."
+     },
+     "of": 1
+    },
+    {
+     "y": 1886,
+     "lang": "english",
+     "w": "Coca-Cola",
+     "at": [
+      -84.39,
+      33.75
+     ],
+     "place": {
+      "en": "Atlanta",
+      "es": "Atlanta"
+     },
+     "means": {
+      "en": "a fizzy drink",
+      "es": "un refresco"
+     },
+     "x": {
+      "en": "The name was thought up by the bookkeeper, Frank Robinson, who found that two big Cs would look well.",
+      "es": "El nombre se le ocurrió al contador, Frank Robinson, a quien le pareció que dos ces grandes se verían bien."
+     },
+     "of": 4
+    }
+   ],
+   "src": [
+    "Corominas, coca",
+    "etymologiebank.nl, coca",
+    "TLFi, coca, cocaïne",
+    "Etymonline, cocaine, Coca-Cola",
+    "A. Niemann, Über eine neue organische Base in den Cocablättern, 1860"
+   ]
+  },
+  {
+   "id": "jerky",
+   "icon": "🥩",
+   "kind": "loan",
+   "name": {
+    "en": "jerky",
+    "es": "charqui, cecina",
+    "pt": "charque",
+    "fr": "jerky",
+    "de": "Jerky"
+   },
+   "story": {
+    "en": "In the high Andes meat was dried in the sun by day and the frost by night: ch'arki. The Spaniards took the word and the dried meat on their ships, and English sailors in the Caribbean heard something like \"jerk\": jerkin beef, then jerked beef, and in California jerky. It has nothing to do with the other jerk, to pull. The fiery jerk of Jamaica is the same word, for meat cooked there over a slow fire.",
+    "es": "En lo alto de los Andes la carne se secaba con el sol del día y la helada de la noche: ch'arki. Los españoles llevaron la palabra y la carne seca en sus barcos, y los marineros ingleses del Caribe oyeron algo como \"jerk\": jerkin beef, luego jerked beef, y en California jerky. No tiene nada que ver con el otro jerk, tirar de algo. El jerk picante de Jamaica es la misma palabra, para la carne que allí se cocina a fuego lento."
+   },
+   "stops": [
+    {
+     "y": 1530,
+     "lang": "quechua",
+     "w": "ch'arki",
+     "at": [
+      -71.97,
+      -13.53
+     ],
+     "place": {
+      "en": "Cuzco",
+      "es": "Cusco"
+     },
+     "means": {
+      "en": "dried meat",
+      "es": "carne seca"
+     },
+     "x": {
+      "en": "It was mostly llama meat, kept for a long time in the storehouses along the Inca roads.",
+      "es": "Era sobre todo carne de llama, y se guardaba por mucho tiempo en los depósitos de los caminos incas."
+     }
+    },
+    {
+     "y": 1602,
+     "lang": "spanish",
+     "w": "charqui",
+     "at": [
+      -77.03,
+      -12.05
+     ],
+     "place": {
+      "en": "Peru",
+      "es": "Perú"
+     },
+     "x": {
+      "en": "Garcilaso de la Vega, son of an Inca noblewoman and a Spanish captain, writes about it. Corominas doubted that it is Quechua; most dictionaries say that it is.",
+      "es": "La escribe el Inca Garcilaso de la Vega, hijo de una noble inca y de un capitán español. Corominas dudaba de que fuera quechua; casi todos los diccionarios dicen que sí."
+     },
+     "sure": false
+    },
+    {
+     "y": 1612,
+     "lang": "english",
+     "w": "jerkin beef",
+     "at": [
+      -64.7,
+      18.4
+     ],
+     "place": {
+      "en": "The West Indies",
+      "es": "Las Antillas"
+     },
+     "x": {
+      "en": "Captain John Smith writes that the people of Virginia dry their meat until it is like the \"jerkin beef\" of the West Indies.",
+      "es": "El capitán John Smith cuenta que la gente de Virginia seca la carne hasta dejarla como el \"jerkin beef\" de las Antillas."
+     }
+    },
+    {
+     "y": 1780,
+     "lang": "portuguese",
+     "w": "charque",
+     "at": [
+      -52.34,
+      -31.77
+     ],
+     "place": {
+      "en": "Pelotas, southern Brazil",
+      "es": "Pelotas, sur de Brasil"
+     },
+     "means": {
+      "en": "salted, dried beef",
+      "es": "carne de res salada y seca"
+     },
+     "x": {
+      "en": "The great salting yards of the south, worked by enslaved people, sold it to the whole coast.",
+      "es": "Los grandes saladeros del sur, donde trabajaban personas esclavizadas, la vendían a toda la costa."
+     },
+     "of": 1
+    },
+    {
+     "y": 1850,
+     "lang": "english",
+     "w": "jerky",
+     "at": [
+      -121.89,
+      36.6
+     ],
+     "place": {
+      "en": "Monterey, California",
+      "es": "Monterey, California"
+     },
+     "means": {
+      "en": "strips of dried meat",
+      "es": "tiras de carne seca"
+     },
+     "of": 2
+    }
+   ],
+   "src": [
+    "Corominas, charqui",
+    "OED, jerk, jerky",
+    "Etymonline, jerky",
+    "Wordorigins, jerky"
+   ]
+  },
+  {
+   "id": "cashew",
+   "icon": "🥜",
+   "kind": "loan",
+   "name": {
+    "en": "cashew",
+    "es": "marañón, nuez de la India",
+    "pt": "caju",
+    "fr": "noix de cajou",
+    "de": "Cashew"
+   },
+   "story": {
+    "en": "The Tupi of the coast of Brazil called the tree and its fruit akaîu. The Portuguese dropped the first vowel, caju, and soon planted it in India, where it did so well that Mexico calls the nut nuez de la India. English cashew lost the same vowel; it comes from the Portuguese or from the French form, acajou. In French, acajou slid from one tree to another and today it is mahogany; the nut is a cajou.",
+    "es": "Los tupíes de la costa de Brasil llamaban akaîu al árbol y a su fruta. Los portugueses le quitaron la primera vocal, caju, y pronto lo plantaron en la India, donde se dio tan bien que en México a la semilla se le dice nuez de la India. El inglés cashew perdió la misma vocal; viene del portugués o de la forma francesa, acajou. En francés, acajou pasó de un árbol a otro y hoy es la caoba; la nuez es cajou."
+   },
+   "stops": [
+    {
+     "y": 1550,
+     "lang": "tupi",
+     "w": "akaîu",
+     "at": [
+      -34.95,
+      -8.0
+     ],
+     "place": {
+      "en": "The coast of Brazil",
+      "es": "Costa de Brasil"
+     },
+     "means": {
+      "en": "the cashew tree and its fruit",
+      "es": "el árbol del marañón y su fruta"
+     }
+    },
+    {
+     "y": 1557,
+     "lang": "french",
+     "w": "acaïou",
+     "at": [
+      -43.17,
+      -22.9
+     ],
+     "place": {
+      "en": "Rio de Janeiro",
+      "es": "Rio de Janeiro"
+     },
+     "x": {
+      "en": "André Thevet writes it down after a stay in a short-lived French colony in the bay.",
+      "es": "La escribe André Thevet después de vivir en una colonia francesa que duró poco en la bahía."
+     }
+    },
+    {
+     "y": 1570,
+     "lang": "portuguese",
+     "w": "caju",
+     "at": [
+      -38.5,
+      -12.97
+     ],
+     "place": {
+      "en": "Bahia, Brazil",
+      "es": "Bahía, Brasil"
+     },
+     "x": {
+      "en": "Gândavo describes a long yellow fruit with a \"chestnut\" on its tip whose shell blisters the lips. Roasted, he says, it beats almonds.",
+      "es": "Gândavo describe una fruta amarilla y larga, con una \"castaña\" en la punta cuya cáscara ampolla los labios. Asada, dice, es mejor que la almendra."
+     },
+     "of": 0
+    },
+    {
+     "y": 1578,
+     "lang": "portuguese",
+     "w": "caju",
+     "at": [
+      76.26,
+      9.97
+     ],
+     "place": {
+      "en": "Cochin, India",
+      "es": "Cochín, India"
+     },
+     "x": {
+      "en": "A doctor, Cristóbal Acosta, finds the tree already growing in gardens here.",
+      "es": "Un médico, Cristóbal Acosta, encuentra el árbol ya crecido en las huertas de aquí."
+     }
+    },
+    {
+     "y": 1650,
+     "lang": "hindi",
+     "w": "kājū",
+     "native": "काजू",
+     "at": [
+      72.83,
+      18.95
+     ],
+     "place": {
+      "en": "Western India",
+      "es": "Oeste de la India"
+     },
+     "x": {
+      "en": "India took the word from the Portuguese, and today it sounds as Indian as any other.",
+      "es": "La India la tomó de los portugueses, y hoy suena tan india como cualquier otra."
+     }
+    },
+    {
+     "y": 1650,
+     "lang": "malay",
+     "w": "gajus",
+     "at": [
+      102.25,
+      2.19
+     ],
+     "place": {
+      "en": "Malacca",
+      "es": "Malaca"
+     },
+     "of": 3
+    },
+    {
+     "y": 1703,
+     "lang": "english",
+     "w": "cashew",
+     "at": [
+      -0.12,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "x": {
+      "en": "In the voyages of William Dampier, who had seen the tree in Brazil.",
+      "es": "En los viajes de William Dampier, que había visto el árbol en Brasil."
+     },
+     "of": 1,
+     "sure": false
+    }
+   ],
+   "src": [
+    "TLFi, acajou",
+    "Hobson-Jobson, cashew",
+    "P. de M. Gândavo, Tractado da terra do Brasil, chapter 6",
+    "Etymonline, cashew",
+    "OED, cashew"
+   ]
+  },
+  {
+   "id": "banana",
+   "icon": "🍌",
+   "kind": "loan",
+   "name": {
+    "en": "banana",
+    "es": "plátano, banana",
+    "pt": "banana",
+    "fr": "banane",
+    "de": "Banane"
+   },
+   "story": {
+    "en": "The plant is from the islands between Asia and Australia and had been grown in Africa for many centuries. The name is from West Africa, but from which language nobody knows: Wolof, Susu, and others have been proposed. Portuguese ships took both to Brazil, in the years of the slave trade. Arabic banān, \"fingers\", is a pretty idea and only a coincidence. Mexico and Spain say plátano, once the name of a shade tree.",
+    "es": "La planta es de las islas que hay entre Asia y Australia, y en África se cultivaba desde hacía muchos siglos. El nombre es de África occidental, pero no se sabe de qué lengua: se han propuesto el wólof, el susu y otras. Los barcos portugueses llevaron las dos cosas a Brasil, en los años de la trata de esclavos. El árabe banān, \"dedos\", es una idea bonita y pura coincidencia. En México y España se dice plátano, antes nombre de un árbol de sombra."
+   },
+   "stops": [
+    {
+     "y": 1500,
+     "lang": "west-african",
+     "w": "banana",
+     "at": [
+      -13.7,
+      9.55
+     ],
+     "place": {
+      "en": "Upper Guinea",
+      "es": "Alta Guinea"
+     },
+     "means": {
+      "en": "banana",
+      "es": "plátano, banana"
+     },
+     "x": {
+      "en": "Susu, spoken here, has banam. Whether it gave the word or took it is not known.",
+      "es": "El susu, que se habla aquí, tiene banam. No se sabe si dio la palabra o la recibió."
+     }
+    },
+    {
+     "y": 1563,
+     "lang": "portuguese",
+     "w": "banana",
+     "at": [
+      73.91,
+      15.5
+     ],
+     "place": {
+      "en": "Goa",
+      "es": "Goa"
+     },
+     "x": {
+      "en": "The doctor Garcia de Orta notes in Goa that this is what they call the figs of India in Guinea.",
+      "es": "El médico Garcia de Orta apunta en Goa que así les dicen en Guinea a los higos de la India."
+     }
+    },
+    {
+     "y": 1570,
+     "lang": "portuguese",
+     "w": "banana",
+     "at": [
+      -38.5,
+      -12.97
+     ],
+     "place": {
+      "en": "Bahia, Brazil",
+      "es": "Bahía, Brasil"
+     },
+     "x": {
+      "en": "\"A fruit they call bananas, and in the Indians' tongue pacovas.\" Parts of Brazil still say pacova.",
+      "es": "\"Una fruta que llaman bananas, y en la lengua de los indios pacovas\". En partes de Brasil aún se dice pacova."
+     },
+     "of": 0
+    },
+    {
+     "y": 1596,
+     "lang": "dutch",
+     "w": "banana",
+     "at": [
+      4.9,
+      52.37
+     ],
+     "place": {
+      "en": "Amsterdam",
+      "es": "Ámsterdam"
+     },
+     "x": {
+      "en": "In Linschoten's book on the Portuguese in India, the guide for every Dutch captain.",
+      "es": "En el libro de Linschoten sobre los portugueses en la India, guía de todo capitán holandés."
+     },
+     "of": 1
+    },
+    {
+     "y": 1597,
+     "lang": "english",
+     "w": "banana",
+     "at": [
+      -0.12,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "x": {
+      "en": "Three centuries later Honduras becomes the model of the \"banana republic\", in stories by O. Henry (1904).",
+      "es": "Tres siglos después, Honduras sirve de modelo a la \"república bananera\", en unos cuentos de O. Henry (1904)."
+     },
+     "of": 1
+    },
+    {
+     "y": 1598,
+     "lang": "french",
+     "w": "bannana",
+     "at": [
+      49.85,
+      -17.0
+     ],
+     "place": {
+      "en": "Sainte-Marie, off Madagascar",
+      "es": "Santa María, frente a Madagascar"
+     },
+     "x": {
+      "en": "A Dutch fleet stops here on its way to Java and is offered lemons, milk and bannanas.",
+      "es": "Una flota holandesa para aquí camino de Java, y le ofrecen limones, leche y bannanas."
+     },
+     "of": 3
+    }
+   ],
+   "src": [
+    "DWDS (Pfeifer), Banane",
+    "etymologiebank.nl, banaan",
+    "TLFi, banane",
+    "Garcia de Orta, Colóquios, Goa, 1563",
+    "Etymonline, banana"
+   ]
+  },
+  {
+   "id": "gumbo",
+   "icon": "🍲",
+   "kind": "loan",
+   "name": {
+    "en": "gumbo",
+    "es": "gumbo, quimbombó",
+    "pt": "gumbo",
+    "fr": "gombo",
+    "de": "Gumbo"
+   },
+   "story": {
+    "en": "Okra crossed the Atlantic in the time of the slave trade, and its names came in the memory of the people who were carried off. In Kimbundu, the language of Luanda, it is ki-ngombo: Cuba made quimbombó of it, and the French islands gombo. In Louisiana the name went from the pod to the thick stew that it goes into. English okra is African too, probably from Igbo, and was heard in Jamaica by 1679.",
+    "es": "La okra cruzó el Atlántico en tiempos de la trata de esclavos, y sus nombres llegaron en la memoria de la gente que fue llevada a la fuerza. En kimbundu, la lengua de Luanda, es ki-ngombo: Cuba hizo quimbombó, y las islas francesas, gombo. En Luisiana el nombre pasó de la vaina al guiso espeso en que se pone. El inglés okra también es africano, probablemente del igbo, y ya se oía en Jamaica en 1679."
+   },
+   "stops": [
+    {
+     "y": 1600,
+     "lang": "kimbundu",
+     "w": "ki-ngombo",
+     "at": [
+      13.23,
+      -8.84
+     ],
+     "place": {
+      "en": "Luanda, Angola",
+      "es": "Luanda, Angola"
+     },
+     "means": {
+      "en": "okra",
+      "es": "okra"
+     }
+    },
+    {
+     "y": 1648,
+     "lang": "portuguese",
+     "w": "quingombó",
+     "at": [
+      -34.88,
+      -8.05
+     ],
+     "place": {
+      "en": "Recife, Brazil",
+      "es": "Recife, Brasil"
+     },
+     "x": {
+      "en": "Georg Marcgrave, naturalist of the Dutch in Brazil, prints quingombo in his Latin book. It is eaten boiled, with oil, vinegar and pepper.",
+      "es": "Georg Marcgrave, naturalista de los holandeses en Brasil, imprime quingombo en su libro en latín. Se come cocido, con aceite, vinagre y pimienta."
+     }
+    },
+    {
+     "y": 1757,
+     "lang": "french",
+     "w": "gombo",
+     "at": [
+      -72.3,
+      18.6
+     ],
+     "place": {
+      "en": "The French Antilles",
+      "es": "Las Antillas francesas"
+     },
+     "x": {
+      "en": "First in Diderot's Encyclopédie, as gombaut.",
+      "es": "Por primera vez en la Enciclopedia de Diderot, como gombaut."
+     },
+     "of": 0
+    },
+    {
+     "y": 1805,
+     "lang": "english",
+     "w": "gumbo",
+     "at": [
+      -90.07,
+      29.95
+     ],
+     "place": {
+      "en": "New Orleans",
+      "es": "Nueva Orleans"
+     },
+     "means": {
+      "en": "a thick stew, with okra or without",
+      "es": "un guiso espeso, con okra o sin ella"
+     },
+     "x": {
+      "en": "West African, French, Spanish and Choctaw cooking in one pot.",
+      "es": "Cocina de África occidental, francesa, española y choctaw en una sola olla."
+     }
+    },
+    {
+     "y": 1836,
+     "lang": "spanish",
+     "w": "quimbombó",
+     "at": [
+      -81.58,
+      23.05
+     ],
+     "place": {
+      "en": "Matanzas, Cuba",
+      "es": "Matanzas, Cuba"
+     },
+     "means": {
+      "en": "okra",
+      "es": "okra"
+     },
+     "of": 0,
+     "x": {
+      "en": "In Esteban Pichardo's dictionary of the words of Cuba.",
+      "es": "En el diccionario de voces cubanas de Esteban Pichardo."
+     }
+    }
+   ],
+   "src": [
+    "TLFi, gombo",
+    "Etymonline, gumbo, okra",
+    "OED, okra",
+    "M. Alcántara-Rodríguez and others on Marcgrave's Historia naturalis Brasiliae",
+    "E. Pichardo, Diccionario provincial de voces cubanas, 1836"
+   ]
+  },
+  {
+   "id": "zombie",
+   "icon": "🧟",
+   "kind": "loan",
+   "name": {
+    "en": "zombie",
+    "es": "zombi",
+    "pt": "zumbi",
+    "fr": "zombie",
+    "de": "Zombie"
+   },
+   "story": {
+    "en": "In Central Africa it was a spirit; which of two like words it comes from, nzambi, God, or the ghost nzumbi, is argued. In the Caribbean it was a ghost. And in Haiti it gathered the worst fear of people who had been enslaved: that even death would not set them free, and they would go on working without a will. In 1929, with Haiti under US occupation, a travel book carried that zombie to New York. The rest is cinema.",
+    "es": "En África central era un espíritu; de cuál de dos palabras parecidas viene, nzambi, Dios, o nzumbi, fantasma, todavía se discute. En el Caribe fue un fantasma. Y en Haití reunió el peor miedo de quienes habían sido esclavos: que ni la muerte los liberara, y tuvieran que seguir trabajando sin voluntad. En 1929, con Haití ocupado por Estados Unidos, un libro de viajes llevó ese zombi a Nueva York. Lo demás es cine."
+   },
+   "stops": [
+    {
+     "y": 1624,
+     "lang": "kongo",
+     "w": "nzambi",
+     "at": [
+      14.25,
+      -6.27
+     ],
+     "place": {
+      "en": "Mbanza Kongo, Angola",
+      "es": "Mbanza Kongo, Angola"
+     },
+     "means": {
+      "en": "God; a spirit",
+      "es": "Dios; un espíritu"
+     },
+     "x": {
+      "en": "Nzambi is God in a catechism in Kongo printed in 1624.",
+      "es": "Nzambi es Dios en un catecismo en kikongo impreso en 1624."
+     }
+    },
+    {
+     "y": 1697,
+     "lang": "french",
+     "w": "zombi",
+     "at": [
+      -61.73,
+      16.0
+     ],
+     "place": {
+      "en": "Guadeloupe",
+      "es": "Guadalupe"
+     },
+     "means": {
+      "en": "ghost",
+      "es": "fantasma"
+     },
+     "x": {
+      "en": "In print for the first time: a mocking novel, Le Zombi du Grand Pérou, set among the planters of the island.",
+      "es": "Impresa por primera vez: una novela burlona, Le Zombi du Grand Pérou, que pasa entre los hacendados de la isla."
+     },
+     "sure": false
+    },
+    {
+     "y": 1788,
+     "lang": "english",
+     "w": "zombie",
+     "at": [
+      -0.12,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "x": {
+      "en": "A magazine explains the beliefs of the enslaved Africans of the Caribbean: \"The Zombies make a great figure\".",
+      "es": "Una revista cuenta en qué creen los africanos esclavizados del Caribe: los zombis, dice, ocupan un gran lugar."
+     }
+    },
+    {
+     "y": 1797,
+     "lang": "haitian",
+     "w": "zonbi",
+     "at": [
+      -72.2,
+      19.76
+     ],
+     "place": {
+      "en": "Cap-Français, now in Haiti",
+      "es": "Cap-Français, hoy en Haití"
+     },
+     "means": {
+      "en": "a spirit, a dead person who returns",
+      "es": "un espíritu, un muerto que vuelve"
+     },
+     "x": {
+      "en": "Moreau de Saint-Méry explains it to readers in France: \"a Creole word that means spirit, ghost\".",
+      "es": "Moreau de Saint-Méry se la explica a los lectores de Francia: \"palabra criolla que significa espíritu, aparecido\"."
+     },
+     "of": 1
+    },
+    {
+     "y": 1929,
+     "lang": "english",
+     "w": "zombie",
+     "at": [
+      -74.0,
+      40.71
+     ],
+     "place": {
+      "en": "New York",
+      "es": "Nueva York"
+     },
+     "means": {
+      "en": "a walking body without a will",
+      "es": "un cuerpo que camina sin voluntad"
+     },
+     "x": {
+      "en": "William Seabrook's The Magic Island: dead men working in the cane fields. The first film, White Zombie, follows in 1932.",
+      "es": "La isla mágica, de William Seabrook: muertos que trabajan en los cañaverales. La primera película, White Zombie, es de 1932."
+     }
+    }
+   ],
+   "src": [
+    "TLFi, zombie",
+    "OED, zombie",
+    "SAOB, zombie",
+    "American Dialect Society list, zombie in 1788",
+    "Moreau de Saint-Méry, Description de la partie française de l'isle Saint-Domingue, 1797"
+   ]
+  },
+  {
+   "id": "fetish",
+   "icon": "🔮",
+   "kind": "loan",
+   "name": {
+    "en": "fetish",
+    "es": "fetiche",
+    "pt": "fetiche",
+    "fr": "fétiche",
+    "de": "Fetisch"
+   },
+   "story": {
+    "en": "Latin facticius was simply \"made by hand\". In Portugal that became feitiço, a charm or a spell, as hechizo did in Spain. On the coast of West Africa, sailors used their own word for the sacred objects of the people they traded with, and Europe took it for an African one. Scholars built theories on it; then the word came home, for the things that Europeans themselves can't stop adoring.",
+    "es": "En latín, facticius era simplemente \"hecho a mano\". En Portugal se volvió feitiço, un amuleto o un embrujo, igual que hechizo en España. En la costa de África occidental los marineros usaron esa palabra suya para los objetos sagrados de la gente con la que comerciaban, y Europa creyó que era africana. Los sabios montaron teorías con ella; después la palabra volvió a casa, para las cosas que los propios europeos no pueden dejar de adorar."
+   },
+   "stops": [
+    {
+     "y": 77,
+     "lang": "latin",
+     "w": "facticius",
+     "at": [
+      12.49,
+      41.89
+     ],
+     "place": {
+      "en": "Rome",
+      "es": "Roma"
+     },
+     "means": {
+      "en": "made by hand, not natural",
+      "es": "hecho a mano, no natural"
+     }
+    },
+    {
+     "y": 1450,
+     "lang": "portuguese",
+     "w": "feitiço",
+     "at": [
+      -9.14,
+      38.71
+     ],
+     "place": {
+      "en": "Lisbon",
+      "es": "Lisboa"
+     },
+     "means": {
+      "en": "charm, spell",
+      "es": "amuleto, hechizo"
+     }
+    },
+    {
+     "y": 1602,
+     "lang": "dutch",
+     "w": "fetisso",
+     "at": [
+      -1.2,
+      5.13
+     ],
+     "place": {
+      "en": "The Gold Coast (Ghana)",
+      "es": "La Costa de Oro (Ghana)"
+     },
+     "means": {
+      "en": "sacred object of West Africa",
+      "es": "objeto sagrado de África occidental"
+     },
+     "x": {
+      "en": "Pieter de Marees picks it up on the coast, from Africans who had learnt it from the Portuguese.",
+      "es": "Pieter de Marees la recoge en la costa, de africanos que la habían aprendido de los portugueses."
+     }
+    },
+    {
+     "y": 1605,
+     "lang": "french",
+     "w": "fétiche",
+     "at": [
+      2.35,
+      48.86
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "x": {
+      "en": "In the translation of De Marees it is fetisso; fetiche comes in 1669.",
+      "es": "En la traducción de De Marees es fetisso; fetiche llega en 1669."
+     }
+    },
+    {
+     "y": 1613,
+     "lang": "english",
+     "w": "fetisso, fetish",
+     "at": [
+      -0.12,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "of": 2
+    },
+    {
+     "y": 1760,
+     "lang": "french",
+     "w": "fétichisme",
+     "at": [
+      5.04,
+      47.32
+     ],
+     "place": {
+      "en": "Dijon",
+      "es": "Dijon"
+     },
+     "means": {
+      "en": "the worship of things",
+      "es": "el culto a las cosas"
+     },
+     "x": {
+      "en": "Charles de Brosses coins it for what he takes to be the first religion of all. The theory is long abandoned.",
+      "es": "Charles de Brosses la inventa para lo que él cree la primera religión de todas. La teoría está abandonada hace mucho."
+     },
+     "of": 3
+    },
+    {
+     "y": 1780,
+     "lang": "german",
+     "w": "Fetisch",
+     "at": [
+      10.5,
+      51.0
+     ],
+     "place": {
+      "en": "The German lands",
+      "es": "Tierras alemanas"
+     },
+     "means": {
+      "en": "sacred object; later: an obsession",
+      "es": "objeto sagrado; luego: obsesión"
+     },
+     "x": {
+      "en": "In 1867 Marx says that goods in a market are fetishes too, and doctors soon give the word its sexual sense.",
+      "es": "En 1867 Marx dice que las mercancías también son fetiches, y pronto los médicos le dan el sentido sexual."
+     },
+     "of": 3
+    }
+   ],
+   "src": [
+    "TLFi, fétiche",
+    "DWDS (Pfeifer), Fetisch",
+    "etymologiebank.nl, fetisj",
+    "Corominas, hacer (hechizo)",
+    "C. de Brosses, Du culte des dieux fétiches, 1760"
+   ]
+  },
+  {
+   "id": "guerrilla",
+   "icon": "⛰️",
+   "kind": "loan",
+   "name": {
+    "en": "guerrilla",
+    "es": "guerrilla",
+    "pt": "guerrilha",
+    "fr": "guérilla",
+    "de": "Guerilla"
+   },
+   "story": {
+    "en": "Guerra, war, with the ending that makes things small: a little war. For centuries a guerrilla was a small party sent to skirmish. Then Napoleon invaded Spain, and armed bands of villagers wore his army down. English and French officers took the word home, and heard in it something else: in English a guerrilla is also the fighter. For Spanish that is a guerrillero or a guerrillera, and the guerrilla is the band.",
+    "es": "Guerra, con la terminación que hace pequeñas las cosas. Durante siglos una guerrilla fue una partida chica que salía a escaramuzar. Después Napoleón invadió España, y bandas de gente armada de los pueblos fueron desgastando a su ejército. Los oficiales ingleses y franceses se llevaron la palabra y le entendieron otra cosa: en inglés, a guerrilla es también quien pelea. En español es el guerrillero o la guerrillera, y la guerrilla es la banda."
+   },
+   "stops": [
+    {
+     "y": 1535,
+     "lang": "spanish",
+     "w": "guerrilla",
+     "at": [
+      -69.9,
+      18.48
+     ],
+     "place": {
+      "en": "Santo Domingo",
+      "es": "Santo Domingo"
+     },
+     "means": {
+      "en": "a small party of fighters",
+      "es": "una partida pequeña de combate"
+     }
+    },
+    {
+     "y": 1808,
+     "lang": "spanish",
+     "w": "guerrilla",
+     "at": [
+      -3.7,
+      40.42
+     ],
+     "place": {
+      "en": "Madrid",
+      "es": "Madrid"
+     },
+     "means": {
+      "en": "a band of civilians against an army",
+      "es": "una banda de civiles contra un ejército"
+     },
+     "x": {
+      "en": "Not only peasants: priests, students and women fought in them.",
+      "es": "No solo campesinos: también pelearon curas, estudiantes y mujeres."
+     }
+    },
+    {
+     "y": 1809,
+     "lang": "english",
+     "w": "guerrilla",
+     "at": [
+      -5.64,
+      39.64
+     ],
+     "place": {
+      "en": "Wellington's camp, Extremadura",
+      "es": "El campamento de Wellington, Extremadura"
+     },
+     "x": {
+      "en": "In a dispatch of August 1809 from the British general, who fought the same enemy.",
+      "es": "En un parte de agosto de 1809 del general británico, que peleaba contra el mismo enemigo."
+     }
+    },
+    {
+     "y": 1812,
+     "lang": "french",
+     "w": "guérilla",
+     "at": [
+      30.31,
+      59.94
+     ],
+     "place": {
+      "en": "Saint Petersburg",
+      "es": "San Petersburgo"
+     },
+     "x": {
+      "en": "Joseph de Maistre, a diplomat, uses it for the Russian peasants who harass Napoleon's retreat.",
+      "es": "El diplomático Joseph de Maistre la usa para los campesinos rusos que acosan la retirada de Napoleón."
+     },
+     "of": 1
+    },
+    {
+     "y": 1815,
+     "lang": "swedish",
+     "w": "guerilla",
+     "at": [
+      18.07,
+      59.33
+     ],
+     "place": {
+      "en": "Stockholm",
+      "es": "Estocolmo"
+     },
+     "of": 1
+    },
+    {
+     "y": 1825,
+     "lang": "german",
+     "w": "Guerilla",
+     "at": [
+      10.5,
+      51.0
+     ],
+     "place": {
+      "en": "The German lands",
+      "es": "Tierras alemanas"
+     },
+     "x": {
+      "en": "Usually as Guerillakrieg, \"war of the guerrillas\", that is, of the bands.",
+      "es": "Casi siempre como Guerillakrieg, \"guerra de guerrillas\", es decir, de las bandas."
+     },
+     "of": 1
+    }
+   ],
+   "src": [
+    "Corominas, guerra",
+    "TLFi, guérilla",
+    "DWDS (Pfeifer), Guerillakrieg",
+    "SAOB, guerilla",
+    "OED, guerrilla"
+   ]
+  },
+  {
+   "id": "tank",
+   "icon": "🛢️",
+   "kind": "loan",
+   "name": {
+    "en": "tank",
+    "es": "tanque",
+    "pt": "tanque",
+    "fr": "char (tank)",
+    "de": "Panzer (Tank)"
+   },
+   "story": {
+    "en": "A pond in India became a weapon in France. The Portuguese called the great stone pools of Indian temples tanques; whether they brought the word or found one like it there, Gujarati tānkh, is argued. The English in India made it tank, for ponds and then for any large container. In 1915, to hide a new armoured vehicle from spies, the British said that they were building water tanks. The false name stayed.",
+    "es": "Un estanque de la India se volvió un arma en Francia. Los portugueses llamaron tanques a las grandes albercas de piedra de los templos indios; si llevaron la palabra o encontraron allá una parecida, el guyaratí tānkh, todavía se discute. Los ingleses de la India la hicieron tank, para las albercas y luego para cualquier depósito grande. En 1915, para esconder de los espías un nuevo vehículo blindado, los británicos dijeron que hacían tanques de agua. El nombre falso se quedó."
+   },
+   "stops": [
+    {
+     "y": 1450,
+     "lang": "portuguese",
+     "w": "tanque",
+     "at": [
+      -9.14,
+      38.71
+     ],
+     "place": {
+      "en": "Lisbon",
+      "es": "Lisboa"
+     },
+     "means": {
+      "en": "pond, pool",
+      "es": "estanque, alberca"
+     },
+     "x": {
+      "en": "Perhaps from estancar, to hold water back, like Spanish estanque.",
+      "es": "Quizá de estancar, detener el agua, como el español estanque."
+     }
+    },
+    {
+     "y": 1498,
+     "lang": "portuguese",
+     "w": "tanque",
+     "at": [
+      75.78,
+      11.25
+     ],
+     "place": {
+      "en": "Calicut, India",
+      "es": "Calicut, India"
+     },
+     "x": {
+      "en": "Vasco da Gama's men admire, beside a temple, \"a great tanque wrought in cut stone\".",
+      "es": "Los hombres de Vasco da Gama admiran, junto a un templo, \"un gran tanque labrado en piedra\"."
+     },
+     "sure": false
+    },
+    {
+     "y": 1616,
+     "lang": "english",
+     "w": "tank",
+     "at": [
+      72.83,
+      21.17
+     ],
+     "place": {
+      "en": "Surat, India",
+      "es": "Surat, India"
+     },
+     "x": {
+      "en": "\"Ponds, which they call Tankes,\" writes the chaplain Edward Terry. India still says tank for a pond.",
+      "es": "\"Estanques, que llaman tankes\", escribe el capellán Edward Terry. En la India todavía se le dice tank a un estanque."
+     }
+    },
+    {
+     "y": 1690,
+     "lang": "english",
+     "w": "tank",
+     "at": [
+      -0.12,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "means": {
+      "en": "a large container",
+      "es": "un depósito grande"
+     }
+    },
+    {
+     "y": 1916,
+     "lang": "english",
+     "w": "tank",
+     "at": [
+      2.82,
+      50.05
+     ],
+     "place": {
+      "en": "Flers, on the Somme",
+      "es": "Flers, en el Somme"
+     },
+     "means": {
+      "en": "armoured fighting vehicle",
+      "es": "vehículo de combate blindado"
+     },
+     "x": {
+      "en": "First used in battle on 15 September 1916.",
+      "es": "Entró en combate por primera vez el 15 de septiembre de 1916."
+     }
+    },
+    {
+     "y": 1917,
+     "lang": "german",
+     "w": "Tank",
+     "at": [
+      3.23,
+      50.17
+     ],
+     "place": {
+      "en": "Cambrai, on the front",
+      "es": "Cambrai, en el frente"
+     },
+     "x": {
+      "en": "Later replaced by Panzer, armour, a word that had come from Old French panciere, for the belly.",
+      "es": "Después lo reemplazó Panzer, armadura, palabra que venía del francés antiguo panciere, la que cubre la panza."
+     }
+    }
+   ],
+   "src": [
+    "Hobson-Jobson, tank",
+    "etymologiebank.nl, tank",
+    "DWDS (Pfeifer), Tank, Panzer",
+    "Roteiro da viagem de Vasco da Gama",
+    "OED, tank"
+   ]
+  },
+  {
+   "id": "caste",
+   "icon": "👥",
+   "kind": "loan",
+   "name": {
+    "en": "caste",
+    "es": "casta",
+    "pt": "casta",
+    "fr": "caste",
+    "de": "Kaste"
+   },
+   "story": {
+    "en": "It sounds Indian and it is Iberian. Casta was a breed or a line of descent, of horses or of people. The Portuguese in India used it for the groups that people there were born into, married within and worked in; the languages of India have their own words, jāti and varna. English and French learnt it from them. By 1789 a French pamphlet could throw it back at Europe: the nobles, it said, are a caste.",
+    "es": "Suena a la India y es ibérica. Casta era la raza de un caballo o el linaje de una persona. Los portugueses la usaron en la India para los grupos en que allá se nacía, se casaba y se trabajaba; las lenguas de la India tienen sus propias palabras, jāti y varna. El inglés y el francés la aprendieron de ellos. En 1789 un folleto francés pudo devolvérsela a Europa: los nobles, decía, son una casta."
+   },
+   "stops": [
+    {
+     "y": 1450,
+     "lang": "portuguese",
+     "w": "casta",
+     "at": [
+      -9.14,
+      38.71
+     ],
+     "place": {
+      "en": "Lisbon",
+      "es": "Lisboa"
+     },
+     "means": {
+      "en": "breed, lineage",
+      "es": "raza, linaje"
+     },
+     "x": {
+      "en": "Spanish has it too, by 1417. From Latin castus, \"pure\", or from a Gothic word for a brood: both have been argued.",
+      "es": "En español ya está en 1417. Del latín castus, \"puro\", o de una palabra gótica para la cría de los animales: se han defendido las dos."
+     }
+    },
+    {
+     "y": 1563,
+     "lang": "portuguese",
+     "w": "casta",
+     "at": [
+      73.91,
+      15.5
+     ],
+     "place": {
+      "en": "Goa",
+      "es": "Goa"
+     },
+     "means": {
+      "en": "group one is born into, in India",
+      "es": "grupo en que se nace, en la India"
+     },
+     "x": {
+      "en": "Garcia de Orta: nobody there leaves his father's trade, and all those of the casta of shoemakers are shoemakers.",
+      "es": "Garcia de Orta: allá nadie deja el oficio de su padre, y todos los de la casta de los zapateros son zapateros."
+     }
+    },
+    {
+     "y": 1613,
+     "lang": "english",
+     "w": "cast",
+     "at": [
+      -0.12,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     }
+    },
+    {
+     "y": 1659,
+     "lang": "french",
+     "w": "caste",
+     "at": [
+      2.35,
+      48.86
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "of": 1
+    },
+    {
+     "y": 1750,
+     "lang": "spanish",
+     "w": "casta",
+     "at": [
+      -99.13,
+      19.43
+     ],
+     "place": {
+      "en": "Mexico City",
+      "es": "Ciudad de México"
+     },
+     "means": {
+      "en": "people of mixed descent",
+      "es": "gente de origen mezclado"
+     },
+     "x": {
+      "en": "Painters make sets of pictures that name each mixture: mestizo, mulato, castizo... Life was less tidy than the paintings.",
+      "es": "Los pintores hacen series de cuadros con el nombre de cada mezcla: mestizo, mulato, castizo... La vida era menos ordenada que los cuadros."
+     },
+     "of": 0,
+     "sure": false
+    },
+    {
+     "y": 1780,
+     "lang": "german",
+     "w": "Kaste",
+     "at": [
+      10.5,
+      51.0
+     ],
+     "place": {
+      "en": "The German lands",
+      "es": "Tierras alemanas"
+     },
+     "means": {
+      "en": "group one is born into, in India",
+      "es": "grupo en que se nace, en la India"
+     },
+     "of": 3
+    },
+    {
+     "y": 1789,
+     "lang": "french",
+     "w": "caste",
+     "at": [
+      2.32,
+      48.87
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "means": {
+      "en": "a class closed to others",
+      "es": "una clase cerrada a los demás"
+     },
+     "x": {
+      "en": "Sieyès, What Is the Third Estate?, a few months before the Revolution.",
+      "es": "Sieyès, ¿Qué es el tercer estado?, pocos meses antes de la Revolución."
+     },
+     "of": 3
+    }
+   ],
+   "src": [
+    "Corominas, casta",
+    "TLFi, caste",
+    "Hobson-Jobson, caste",
+    "DWDS (Pfeifer), Kaste",
+    "Â. Barreto Xavier, Languages of difference in the Portuguese Empire (2016)"
+   ]
+  },
+  {
+   "id": "embarrass",
+   "icon": "😳",
+   "kind": "loan",
+   "name": {
+    "en": "embarrass",
+    "es": "avergonzar (embarazar)",
+    "pt": "embaraçar",
+    "fr": "embarrasser",
+    "de": "verlegen machen"
+   },
+   "story": {
+    "en": "It begins with a cord. In the west of the Iberian Peninsula a baraço was a cord or a noose, and embaraçar was to tangle someone up in it. Spanish took the verb as \"to hinder\", French as \"to put in a tight spot\", and English went on to the red face. In Spanish, meanwhile, embarazada, \"hindered\", became a polite word for pregnant, and then the plain one. Hence a classic slip by learners: \"estoy embarazado\", I'm pregnant. German uses words of its own.",
+    "es": "Empieza con una cuerda. En el oeste de la península ibérica, un baraço era un cordel o un lazo, y embaraçar era enredar a alguien en él. El español tomó el verbo como \"estorbar\", el francés como \"poner en apuros\", y el inglés llegó hasta la cara roja. Mientras tanto, en español, embarazada, \"estorbada\", se volvió una manera cortés de decir preñada, y luego la normal. De ahí el tropiezo clásico de quien aprende español y, avergonzado, dice \"estoy embarazado\". El alemán usa palabras propias."
+   },
+   "stops": [
+    {
+     "y": 1120,
+     "lang": "galician-portuguese",
+     "w": "baraço",
+     "at": [
+      -7.7,
+      40.75
+     ],
+     "place": {
+      "en": "Northern Portugal",
+      "es": "Norte de Portugal"
+     },
+     "means": {
+      "en": "cord, noose",
+      "es": "cordel, lazo"
+     },
+     "x": {
+      "en": "In charters of the 12th century, as baraça. Nobody knows where the word came from.",
+      "es": "En documentos del siglo XII, como baraça. Nadie sabe de dónde salió la palabra."
+     }
+    },
+    {
+     "y": 1460,
+     "lang": "spanish",
+     "w": "embarazar",
+     "at": [
+      -4.72,
+      41.65
+     ],
+     "place": {
+      "en": "Castile",
+      "es": "Castilla"
+     },
+     "means": {
+      "en": "to hinder, to get in the way",
+      "es": "estorbar, impedir"
+     },
+     "x": {
+      "en": "Corominas thinks it came in from Portuguese or Leonese: only there does the simple word exist.",
+      "es": "Corominas piensa que entró desde el portugués o el leonés: solo allí existe la palabra simple."
+     }
+    },
+    {
+     "y": 1570,
+     "lang": "french",
+     "w": "embarrasser",
+     "at": [
+      0.57,
+      44.16
+     ],
+     "place": {
+      "en": "Gascony",
+      "es": "Gascuña"
+     },
+     "means": {
+      "en": "to put in a difficult spot",
+      "es": "poner en una situación difícil"
+     },
+     "x": {
+      "en": "Blaise de Monluc, an old soldier, says he left the court so as not to be \"embarassé\" between one side and the other.",
+      "es": "Blaise de Monluc, viejo soldado, dice que dejó la corte para no verse \"embarassé\" entre unos y otros."
+     }
+    },
+    {
+     "y": 1578,
+     "lang": "english",
+     "w": "embarrass",
+     "at": [
+      -0.12,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     }
+    },
+    {
+     "y": 1828,
+     "lang": "english",
+     "w": "embarrass",
+     "at": [
+      -0.1,
+      51.5
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "means": {
+      "en": "to make someone blush",
+      "es": "hacer que alguien se sonroje"
+     }
+    }
+   ],
+   "src": [
+    "Corominas, embarazar",
+    "Coromines, Diccionari etimològic, baraça",
+    "TLFi, embarrasser",
+    "Merriam-Webster, embarrass",
+    "Etymonline, embarrass"
+   ]
+  },
+  {
+   "id": "stampede",
+   "icon": "🐎",
+   "kind": "loan",
+   "name": {
+    "en": "stampede",
+    "es": "estampida",
+    "pt": "debandada",
+    "fr": "débandade",
+    "de": "Stampede"
+   },
+   "story": {
+    "en": "An Old Germanic verb for pounding gave Occitan estampida: first a noisy quarrel, then a song to stamp your feet to at the courts of the south. In Spanish it was a bang, a crash. The herders of northern Mexico used it for the moment when thousands of hooves take fright and run, and the traders of the Santa Fe Trail learnt the word there, along with rodeo and lasso. Portuguese and French have another word for it, from bande.",
+    "es": "Un verbo germánico antiguo que era golpear dio en occitano estampida: primero una riña ruidosa, luego una canción para zapatear en las cortes del sur. En español fue un estallido, un estruendo. Los vaqueros del norte de México la usaron para el momento en que miles de pezuñas se asustan y corren, y los comerciantes del camino de Santa Fe la aprendieron allí, junto con rodeo y lazo. El portugués y el francés usan otra palabra, de bande."
+   },
+   "stops": [
+    {
+     "y": 300,
+     "lang": "germanic-early",
+     "w": "*stampjan",
+     "at": [
+      8.5,
+      50.5
+     ],
+     "place": {
+      "en": "Germanic lands",
+      "es": "Tierras germánicas"
+     },
+     "means": {
+      "en": "to stamp, to pound",
+      "es": "pisar fuerte, machacar"
+     }
+    },
+    {
+     "y": 1200,
+     "lang": "occitan",
+     "w": "estampida",
+     "at": [
+      4.81,
+      43.95
+     ],
+     "place": {
+      "en": "Courts of Provence",
+      "es": "Cortes de Provenza"
+     },
+     "means": {
+      "en": "noisy quarrel; dance song",
+      "es": "riña ruidosa; canción de baile"
+     },
+     "x": {
+      "en": "The oldest one that survives is Kalenda maya, by Raimbaut de Vaqueiras.",
+      "es": "La más antigua que se conserva es Kalenda maya, de Raimbaut de Vaqueiras."
+     }
+    },
+    {
+     "y": 1570,
+     "lang": "spanish",
+     "w": "estampida, estampido",
+     "at": [
+      -5.99,
+      37.39
+     ],
+     "place": {
+      "en": "Spain",
+      "es": "España"
+     },
+     "means": {
+      "en": "bang, crash",
+      "es": "estruendo, estallido"
+     }
+    },
+    {
+     "y": 1800,
+     "lang": "spanish",
+     "w": "estampida",
+     "at": [
+      -104.9,
+      26.9
+     ],
+     "place": {
+      "en": "Northern Mexico",
+      "es": "Norte de México"
+     },
+     "means": {
+      "en": "sudden flight of a herd",
+      "es": "huida repentina de una manada"
+     }
+    },
+    {
+     "y": 1828,
+     "lang": "english",
+     "w": "stampiado, stampede",
+     "at": [
+      -101.4,
+      37.7
+     ],
+     "place": {
+      "en": "The Santa Fe Trail",
+      "es": "El camino de Santa Fe"
+     },
+     "x": {
+      "en": "Traders write it as they hear it: stampiado, stampedo, stampede. At night it was their worst fear.",
+      "es": "Los comerciantes la escriben como la oyen: stampiado, stampedo, stampede. De noche era su peor miedo."
+     }
+    },
+    {
+     "y": 1912,
+     "lang": "english",
+     "w": "Stampede",
+     "at": [
+      -114.06,
+      51.04
+     ],
+     "place": {
+      "en": "Calgary, Canada",
+      "es": "Calgary, Canadá"
+     },
+     "means": {
+      "en": "a great rodeo",
+      "es": "un gran rodeo"
+     }
+    }
+   ],
+   "src": [
+    "Coromines, Diccionari etimològic, estampir",
+    "Corominas, estampar",
+    "OED, stampede",
+    "Etymonline, stampede",
+    "Merriam-Webster, stampede, estampie"
+   ]
+  },
+  {
+   "id": "dollar",
+   "icon": "💵",
+   "kind": "loan",
+   "name": {
+    "en": "dollar",
+    "es": "dólar",
+    "pt": "dólar",
+    "fr": "dollar",
+    "de": "Dollar"
+   },
+   "story": {
+    "en": "About 1518 the silver of a Bohemian valley, Saint Joachim's, began to be struck into heavy coins: Joachimsthaler, \"the ones from Joachim's valley\", soon just Taler. Thal, valley, is the same word as English dale. Dutch and Low German said daler, and the English dollar. In America the coin in every purse was the Spanish peso, the \"Spanish dollar\", and when the new United States chose its money in 1785 it took that name, not pound.",
+    "es": "Hacia 1518 la plata de un valle de Bohemia, el de San Joaquín, empezó a acuñarse en monedas pesadas: Joachimsthaler, \"las del valle de Joaquín\", pronto solo Taler. Thal, valle, es la misma palabra que el inglés dale. El holandés y el bajo alemán decían daler, y los ingleses, dollar. En América la moneda de todos los bolsillos era el peso español, el Spanish dollar, y cuando Estados Unidos eligió su dinero, en 1785, tomó ese nombre y no el de libra."
+   },
+   "stops": [
+    {
+     "y": 1520,
+     "lang": "german",
+     "w": "Joachimsthaler, Taler",
+     "at": [
+      12.91,
+      50.37
+     ],
+     "place": {
+      "en": "Jáchymov, Bohemia",
+      "es": "Jáchymov, Bohemia"
+     },
+     "means": {
+      "en": "silver coin from Joachim's valley",
+      "es": "moneda de plata del valle de Joaquín"
+     }
+    },
+    {
+     "y": 1540,
+     "lang": "dutch",
+     "w": "daler, daelder",
+     "at": [
+      4.4,
+      51.22
+     ],
+     "place": {
+      "en": "Antwerp",
+      "es": "Amberes"
+     },
+     "means": {
+      "en": "large silver coin",
+      "es": "moneda grande de plata"
+     }
+    },
+    {
+     "y": 1553,
+     "lang": "english",
+     "w": "daler",
+     "at": [
+      -0.12,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "x": {
+      "en": "By about 1600 it is dollar. Shakespeare's Macbeth has \"ten thousand dollars\", centuries before there were any in his Scotland.",
+      "es": "Hacia 1600 ya es dollar. En Macbeth, de Shakespeare, se pagan \"diez mil dollars\", siglos antes de que los hubiera en esa Escocia."
+     }
+    },
+    {
+     "y": 1700,
+     "lang": "english",
+     "w": "Spanish dollar",
+     "at": [
+      -71.06,
+      42.36
+     ],
+     "place": {
+      "en": "Boston",
+      "es": "Boston"
+     },
+     "means": {
+      "en": "the Spanish peso, worth eight reales",
+      "es": "el peso español, de ocho reales"
+     }
+    },
+    {
+     "y": 1776,
+     "lang": "french",
+     "w": "dollar",
+     "at": [
+      -0.1,
+      51.5
+     ],
+     "place": {
+      "en": "A French newspaper in London",
+      "es": "Un periódico francés en Londres"
+     },
+     "x": {
+      "en": "News of the American war: a hundredweight of goods in Boston, says a newspaper, costs only five dollars.",
+      "es": "Noticias de la guerra en América: en Boston, dice un periódico, el quintal cuesta solo cinco dollars."
+     }
+    },
+    {
+     "y": 1785,
+     "lang": "english",
+     "w": "dollar",
+     "at": [
+      -74.01,
+      40.71
+     ],
+     "place": {
+      "en": "New York",
+      "es": "Nueva York"
+     },
+     "means": {
+      "en": "money of the United States",
+      "es": "moneda de Estados Unidos"
+     },
+     "of": 3
+    },
+    {
+     "y": 1991,
+     "lang": "slovene",
+     "w": "tolar",
+     "at": [
+      14.51,
+      46.05
+     ],
+     "place": {
+      "en": "Ljubljana",
+      "es": "Liubliana"
+     },
+     "means": {
+      "en": "money of Slovenia until 2006",
+      "es": "moneda de Eslovenia hasta 2006"
+     },
+     "x": {
+      "en": "The valley's other grandchild. In Swedish and Danish it had been the daler.",
+      "es": "Otro nieto del valle. En sueco y en danés había sido el daler."
+     },
+     "of": 0
+    }
+   ],
+   "src": [
+    "DWDS (Pfeifer), Taler, Dollar",
+    "etymologiebank.nl, daalder, dollar",
+    "TLFi, dollar",
+    "Etymonline, dollar, thaler",
+    "OED, dollar"
+   ]
+  },
+  {
+   "id": "kangaroo",
+   "icon": "🦘",
+   "kind": "loan",
+   "name": {
+    "en": "kangaroo",
+    "es": "canguro",
+    "pt": "canguru",
+    "fr": "kangourou",
+    "de": "Känguru"
+   },
+   "story": {
+    "en": "In 1770 the Endeavour lay for repairs in a river of northern Australia, and the Guugu Yimithirr people told James Cook's crew the name of one large grey animal: gangurru. The story that it meant \"I don't know\" is false. It began when a later visitor was given another word, and was laid to rest in the 1970s by a linguist, John Haviland, who found gangurru alive and well. Europe used it for every kind of kangaroo.",
+    "es": "En 1770 el Endeavour estaba en reparación en un río del norte de Australia, y los guugu yimithirr les dijeron a los hombres de James Cook el nombre de un animal grande y gris: gangurru. La historia de que significaba \"no sé\" es falsa. Nació cuando a un visitante posterior le dieron otra palabra, y la enterró en los años setenta un lingüista, John Haviland, que encontró gangurru vivo y en uso. Europa la usó para toda clase de canguros."
+   },
+   "stops": [
+    {
+     "y": 1770,
+     "lang": "guugu-yimithirr",
+     "w": "gangurru",
+     "at": [
+      145.25,
+      -15.47
+     ],
+     "place": {
+      "en": "Endeavour River, Australia",
+      "es": "Río Endeavour, Australia"
+     },
+     "means": {
+      "en": "one kind of large grey kangaroo",
+      "es": "una clase de canguro grande y gris"
+     }
+    },
+    {
+     "y": 1773,
+     "lang": "english",
+     "w": "kangaroo",
+     "at": [
+      -0.12,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "means": {
+      "en": "any kangaroo",
+      "es": "cualquier canguro"
+     },
+     "x": {
+      "en": "In the printed account of Cook's voyage. Joseph Banks had written kanguru in his journal.",
+      "es": "En el relato impreso del viaje de Cook. Joseph Banks había escrito kanguru en su diario."
+     }
+    },
+    {
+     "y": 1774,
+     "lang": "french",
+     "w": "kanguroo",
+     "at": [
+      2.35,
+      48.86
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     }
+    },
+    {
+     "y": 1776,
+     "lang": "swedish",
+     "w": "kanguro",
+     "at": [
+      18.07,
+      59.33
+     ],
+     "place": {
+      "en": "Stockholm",
+      "es": "Estocolmo"
+     },
+     "of": 1
+    },
+    {
+     "y": 1789,
+     "lang": "spanish",
+     "w": "kanguroo",
+     "at": [
+      -3.7,
+      40.42
+     ],
+     "place": {
+      "en": "Madrid",
+      "es": "Madrid"
+     },
+     "x": {
+      "en": "First in a newspaper. Canguro, with a Spanish ending, comes in the 19th century.",
+      "es": "Primero en un periódico. Canguro, con terminación española, llega en el siglo XIX."
+     },
+     "of": 1
+    },
+    {
+     "y": 1791,
+     "lang": "english",
+     "w": "kangaroo",
+     "at": [
+      151.21,
+      -33.86
+     ],
+     "place": {
+      "en": "Sydney",
+      "es": "Sídney"
+     },
+     "x": {
+      "en": "The people of Sydney spoke another language and took the word for English. Seeing cattle, a man named Colbee asked if they were kangaroos.",
+      "es": "La gente de Sídney hablaba otra lengua y creyó que la palabra era inglesa. Al ver unas vacas, un hombre llamado Colbee preguntó si eran canguros."
+     },
+     "of": 1
+    }
+   ],
+   "src": [
+    "J. B. Haviland, A last look at Cook's Guugu Yimidhirr word list (Oceania 44, 1974)",
+    "Wordorigins, kangaroo",
+    "TLFi, kangourou",
+    "SAOB, känguru",
+    "W. Tench, A Complete Account of the Settlement at Port Jackson, 1793"
+   ]
+  },
+  {
+   "id": "taboo",
+   "icon": "🤫",
+   "kind": "loan",
+   "name": {
+    "en": "taboo",
+    "es": "tabú",
+    "pt": "tabu",
+    "fr": "tabou",
+    "de": "Tabu"
+   },
+   "story": {
+    "en": "In June 1777 James Cook is a guest in Tonga and notices that some food may not be eaten, some houses not entered, some people not touched. Everything of the kind is tapu: set apart, sacred, forbidden. The word lives all over Polynesia, tapu in Māori, kapu in Hawaii. Europe had many bans but no word for the ones nobody explains, and it soon found this one useful at home.",
+    "es": "En junio de 1777 James Cook es huésped en Tonga y nota que hay comidas que no se pueden comer, casas en que no se entra, personas que no se tocan. Todo eso es tapu: apartado, sagrado, prohibido. La palabra vive en toda la Polinesia: tapu en maorí, kapu en Hawái. Europa tenía muchas prohibiciones, pero no una palabra para las que nadie explica, y pronto esta le sirvió en casa."
+   },
+   "stops": [
+    {
+     "y": 1777,
+     "lang": "tongan",
+     "w": "tapu",
+     "at": [
+      -175.2,
+      -21.14
+     ],
+     "place": {
+      "en": "Tongatapu, Tonga",
+      "es": "Tongatapu, Tonga"
+     },
+     "means": {
+      "en": "set apart, sacred, forbidden",
+      "es": "apartado, sagrado, prohibido"
+     },
+     "x": {
+      "en": "The island has the word in its own name.",
+      "es": "La isla lleva la palabra en su propio nombre."
+     }
+    },
+    {
+     "y": 1784,
+     "lang": "english",
+     "w": "taboo",
+     "at": [
+      -0.12,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "x": {
+      "en": "In Cook's journal, printed after his death: a word of \"very comprehensive meaning; but, in general, signifies that a thing is forbidden\".",
+      "es": "En el diario de Cook, impreso tras su muerte: palabra de sentido muy amplio, \"pero, en general, significa que una cosa está prohibida\"."
+     }
+    },
+    {
+     "y": 1785,
+     "lang": "french",
+     "w": "taboo, tabou",
+     "at": [
+      2.35,
+      48.86
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "x": {
+      "en": "Spelt tabou, to be read as it sounds, from 1822.",
+      "es": "Con la forma tabou, que se lee como suena, desde 1822."
+     }
+    },
+    {
+     "y": 1787,
+     "lang": "swedish",
+     "w": "tabu",
+     "at": [
+      18.07,
+      59.33
+     ],
+     "place": {
+      "en": "Stockholm",
+      "es": "Estocolmo"
+     },
+     "of": 1
+    },
+    {
+     "y": 1820,
+     "lang": "german",
+     "w": "Tabu",
+     "at": [
+      10.5,
+      51.0
+     ],
+     "place": {
+      "en": "The German lands",
+      "es": "Tierras alemanas"
+     },
+     "of": 1
+    },
+    {
+     "y": 1913,
+     "lang": "german",
+     "w": "Tabu",
+     "at": [
+      16.37,
+      48.21
+     ],
+     "place": {
+      "en": "Vienna",
+      "es": "Viena"
+     },
+     "means": {
+      "en": "what is not done or spoken of",
+      "es": "lo que no se hace ni se dice"
+     },
+     "x": {
+      "en": "Sigmund Freud's Totem and Taboo joins two words from opposite ends of the earth: totem is Ojibwe.",
+      "es": "Tótem y tabú, de Sigmund Freud, junta dos palabras de extremos opuestos del mundo: tótem es ojibwa."
+     }
+    }
+   ],
+   "src": [
+    "J. Cook and J. King, A Voyage to the Pacific Ocean, 1784",
+    "OED, taboo",
+    "TLFi, tabou",
+    "DWDS (Pfeifer), Tabu",
+    "SAOB, tabu"
+   ]
+  },
+  {
+   "id": "tattoo",
+   "icon": "🖋️",
+   "kind": "loan",
+   "name": {
+    "en": "tattoo",
+    "es": "tatuaje",
+    "pt": "tatuagem",
+    "fr": "tatouage",
+    "de": "Tätowierung, Tattoo"
+   },
+   "story": {
+    "en": "Europeans had pricked pictures into their skin before, pilgrims to Jerusalem among them, but they had no good word for it. In 1769 the crew of the Endeavour saw the art in Tahiti, learnt its name, tatau, and some came home wearing it. English gave it the spelling of another tattoo, the drum call that sent soldiers to bed, from Dutch \"tap toe\": turn the taps off. The two have nothing else in common.",
+    "es": "En Europa ya había gente que se picaba dibujos en la piel, como los peregrinos de Jerusalén, pero no tenía una buena palabra para eso. En 1769 la tripulación del Endeavour vio ese arte en Tahití, aprendió su nombre, tatau, y algunos volvieron con él puesto. El inglés lo escribió como otro tattoo que ya tenía: el toque de tambor que mandaba a dormir a los soldados, del holandés \"tap toe\", cierren la llave del barril. No tienen nada más en común."
+   },
+   "stops": [
+    {
+     "y": 1769,
+     "lang": "tahitian",
+     "w": "tatau",
+     "at": [
+      -149.5,
+      -17.5
+     ],
+     "place": {
+      "en": "Tahiti",
+      "es": "Tahití"
+     },
+     "means": {
+      "en": "mark, picture on the skin",
+      "es": "marca, dibujo en la piel"
+     },
+     "x": {
+      "en": "Samoa says tatau too, and there the art never stopped.",
+      "es": "En Samoa también se dice tatau, y allí el arte nunca se interrumpió."
+     }
+    },
+    {
+     "y": 1769,
+     "lang": "english",
+     "w": "tattow",
+     "at": [
+      -151.0,
+      -16.75
+     ],
+     "place": {
+      "en": "Aboard the Endeavour",
+      "es": "A bordo del Endeavour"
+     },
+     "x": {
+      "en": "James Cook in his journal: \"Both sexes paint their Bodys, Tattow, as it is called in their Language.\"",
+      "es": "James Cook en su diario: \"Los dos sexos se pintan el cuerpo, tattow, como se dice en su lengua\"."
+     }
+    },
+    {
+     "y": 1777,
+     "lang": "german",
+     "w": "tätowieren",
+     "at": [
+      10.5,
+      51.0
+     ],
+     "place": {
+      "en": "The German lands",
+      "es": "Tierras alemanas"
+     },
+     "means": {
+      "en": "to tattoo",
+      "es": "tatuar"
+     },
+     "x": {
+      "en": "Taken from English books, and then shaped after the French verb.",
+      "es": "Tomada de libros ingleses, y luego arreglada según el verbo francés."
+     }
+    },
+    {
+     "y": 1778,
+     "lang": "french",
+     "w": "tatouer",
+     "at": [
+      2.35,
+      48.86
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "means": {
+      "en": "to tattoo",
+      "es": "tatuar"
+     },
+     "x": {
+      "en": "Made into a proper French verb. Spanish tatuar and Italian tatuare follow it.",
+      "es": "Convertida en verbo francés con todas las de la ley. De ahí siguen el español tatuar y el italiano tatuare."
+     },
+     "of": 1
+    },
+    {
+     "y": 1783,
+     "lang": "swedish",
+     "w": "tatuera",
+     "at": [
+      18.07,
+      59.33
+     ],
+     "place": {
+      "en": "Stockholm",
+      "es": "Estocolmo"
+     },
+     "means": {
+      "en": "to tattoo",
+      "es": "tatuar"
+     },
+     "of": 1
+    }
+   ],
+   "src": [
+    "J. Cook, Journal of the first voyage, July 1769",
+    "OED, tattoo",
+    "TLFi, tatouer",
+    "DWDS (Pfeifer), tätowieren",
+    "SAOB, tatuera"
+   ]
+  },
+  {
+   "id": "ok",
+   "icon": "👌",
+   "kind": "loan",
+   "name": {
+    "en": "OK",
+    "es": "OK, okey",
+    "pt": "OK",
+    "fr": "OK",
+    "de": "okay, OK"
+   },
+   "story": {
+    "en": "It was a joke. In 1838 and 1839 the newspapers of Boston loved abbreviations, the more misspelt the better: o.k. stood for \"oll korrect\". It would have died with the fashion, but in 1840 the friends of President Van Buren, \"Old Kinderhook\", used it as a slogan. Allen Walker Read tracked all this down in 1963. Nothing has been proved of the tales about a baker, a railway clerk, Choctaw, Greek or Wolof.",
+    "es": "Era un chiste. En 1838 y 1839 a los periódicos de Boston les encantaban las abreviaturas, y mejor si estaban mal escritas: o.k. era \"oll korrect\", por all correct, todo correcto. Habría muerto con la moda, pero en 1840 los amigos del presidente Van Buren, \"Old Kinderhook\", la usaron de lema. Todo esto lo rastreó Allen Walker Read en 1963. De las historias sobre un panadero, un empleado del tren, el choctaw, el griego o el wólof no hay nada probado."
+   },
+   "stops": [
+    {
+     "y": 1839,
+     "lang": "english",
+     "w": "o.k.",
+     "at": [
+      -71.06,
+      42.36
+     ],
+     "place": {
+      "en": "Boston",
+      "es": "Boston"
+     },
+     "means": {
+      "en": "all correct",
+      "es": "todo correcto"
+     },
+     "x": {
+      "en": "Boston Morning Post, 23 March 1839: the first one known.",
+      "es": "Boston Morning Post, 23 de marzo de 1839: el primero que se conoce."
+     }
+    },
+    {
+     "y": 1840,
+     "lang": "english",
+     "w": "O.K.",
+     "at": [
+      -74.01,
+      40.71
+     ],
+     "place": {
+      "en": "New York",
+      "es": "Nueva York"
+     },
+     "x": {
+      "en": "The Democratic O.K. Club shouts it in the streets for Van Buren, who loses the election all the same.",
+      "es": "El Democratic O.K. Club lo grita en las calles por Van Buren, que de todos modos pierde la elección."
+     }
+    },
+    {
+     "y": 1869,
+     "lang": "french",
+     "w": "O.K.",
+     "at": [
+      2.35,
+      48.86
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     }
+    },
+    {
+     "y": 1890,
+     "lang": "german",
+     "w": "o.k.",
+     "at": [
+      10.5,
+      51.0
+     ],
+     "place": {
+      "en": "Germany",
+      "es": "Alemania"
+     },
+     "of": 1
+    },
+    {
+     "y": 1899,
+     "lang": "dutch",
+     "w": "o.k.",
+     "at": [
+      4.9,
+      52.37
+     ],
+     "place": {
+      "en": "Amsterdam",
+      "es": "Ámsterdam"
+     },
+     "x": {
+      "en": "Now written oké, with an accent, as if it had always been Dutch.",
+      "es": "Hoy se escribe oké, con acento, como si siempre hubiera sido holandesa."
+     },
+     "of": 1
+    }
+   ],
+   "src": [
+    "A. W. Read, The first stage in the history of \"O.K.\" (American Speech 38, 1963)",
+    "etymologiebank.nl, oké",
+    "OED, OK",
+    "Merriam-Webster, The hilarious history of OK"
+   ]
+  }
+ ]
+}

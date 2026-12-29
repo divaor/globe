@@ -56,6 +56,8 @@ const BLOCKS = [
   [0x1780, 0x17ff, 'NotoSansKhmer'], [0x19e0, 0x19ff, 'NotoSansKhmer'], [0x1800, 0x18af, 'NotoSansMongolian'],
   [0x1b00, 0x1b7f, 'NotoSansBalinese'], [0x1c50, 0x1c7f, 'NotoSansOlChiki'], [0xa980, 0xa9df, 'NotoSansJavanese'],
   [0x2800, 0x28ff, 'NotoSansSymbols2'],
+  // Old Cyrillic, as in the first Slavic books: ѧ, ꙑ and the signs over holy words.
+  [0x0460, 0x0489, 'NotoSans'], [0x2de0, 0x2dff, 'NotoSans'], [0xa640, 0xa69f, 'NotoSans'],
   [0x2c00, 0x2c5f, 'NotoSansGlagolitic'], [0x1e000, 0x1e02f, 'NotoSansGlagolitic'],
   [0x2c80, 0x2cff, 'NotoSansCoptic'], [0x2d30, 0x2d7f, 'NotoSansTifinagh'],
   [0xa000, 0xa4cf, 'NotoSansYi'], [0xa500, 0xa63f, 'NotoSansVai'],
@@ -81,7 +83,7 @@ const BLOCKS = [
   [0x20000, 0x2a6df, 'jigmo:Jigmo2'], [0x2a700, 0x323af, 'jigmo:Jigmo3'], [0x2f800, 0x2fa1f, 'cjk:SC'],
 ];
 /** What the system's fonts show well enough: Latin, IPA, Greek, Cyrillic, punctuation, symbols, emoji. */
-const SYSTEM = [[0x0000, 0x052f], [0x1d00, 0x1dbf], [0x1e00, 0x1fff], [0x2000, 0x27ff], [0x2900, 0x2bff], [0x2c60, 0x2c7f],
+const SYSTEM = [[0x0000, 0x045f], [0x048a, 0x052f], [0x1d00, 0x1dbf], [0x1e00, 0x1fff], [0x2000, 0x27ff], [0x2900, 0x2bff], [0x2c60, 0x2c7f],
   [0xa720, 0xa7ff], [0xfe00, 0xfe0f], [0xfe20, 0xfe2f], [0x1f000, 0x1faff], [0xe0000, 0xe007f]];
 const inRanges = (cp, list) => list.some(([a, b]) => cp >= a && cp <= b);
 const fontOf = (cp) => BLOCKS.find(([a, b]) => cp >= a && cp <= b)?.[2];
@@ -114,6 +116,10 @@ function collect() {
     for (const f of fs.readdirSync(d).filter((x) => x.endsWith('.json') && !(dir === 'lives' && (x === '_facts.json' || x === '_people.json'))).sort()) {
       try { walk(JSON.parse(fs.readFileSync(path.join(d, f), 'utf8')), `${dir}/${f}`); } catch { /* not a story */ }
     }
+  }
+  // The languages' lines, words and texts in their own scripts (v0.110.0), one folder deeper.
+  for (const d of fs.readdirSync(path.join(ROOT, 'scripts/data/tongues'), { withFileTypes: true }).filter((x) => x.isDirectory())) {
+    for (const f of fs.readdirSync(path.join(ROOT, 'scripts/data/tongues', d.name)).filter((x) => x.endsWith('.json')).sort()) walk(JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/data/tongues', d.name, f), 'utf8')), `tongues/${d.name}/${f}`);
   }
   // What countries call themselves, on the map and on every card (v0.102.0): all of it must have a font.
   for (const [id, l] of Object.entries(JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/data/ownnames/names.json'), 'utf8')).names)) for (const e of l) texts.push([e.name, `ownnames ${id}`, true]);

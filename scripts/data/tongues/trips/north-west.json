@@ -1,0 +1,5445 @@
+{
+ "trips": [
+  {
+   "id": "war",
+   "icon": "⚔️",
+   "kind": "loan",
+   "name": {
+    "en": "war",
+    "es": "guerra",
+    "pt": "guerra",
+    "fr": "guerre",
+    "de": "Krieg"
+   },
+   "story": {
+    "en": "When the Franks ruled Gaul, their word for a quarrel, *werra, pushed out the Roman word for war, bellum, perhaps because that now sounded just like \"beautiful\". Latin speakers no longer had a w, so they put a g before it: guerre, guerra. The Normans kept the w and took it to England: war. German still has the root in verwirren, to confuse, but calls war Krieg.",
+    "es": "Cuando los francos gobernaban la Galia, su palabra para pelea, *werra, desplazó a bellum, la palabra romana para la guerra, quizá porque ya sonaba igual que \"bello\". Quienes hablaban latín ya no tenían el sonido de la w, y le pusieron una g delante: guerre, guerra. Los normandos conservaron la w y la llevaron a Inglaterra: war. El alemán guarda la raíz en verwirren, confundir, pero a la guerra la llama Krieg."
+   },
+   "stops": [
+    {
+     "y": 500,
+     "lang": "frankish",
+     "w": "*werra",
+     "at": [
+      3.39,
+      50.61
+     ],
+     "place": {
+      "en": "Tournai, among the Franks",
+      "es": "Tournai, entre los francos"
+     },
+     "means": {
+      "en": "quarrel, disorder",
+      "es": "pelea, desorden"
+     }
+    },
+    {
+     "y": 850,
+     "lang": "latin",
+     "w": "werra",
+     "at": [
+      3.14,
+      49.57
+     ],
+     "place": {
+      "en": "The Frankish kings' Latin",
+      "es": "El latín de los reyes francos"
+     },
+     "means": {
+      "en": "war",
+      "es": "guerra"
+     },
+     "x": {
+      "en": "It slips into Latin documents of the 9th century: the clerks had begun to write what everybody said.",
+      "es": "Se cuela en documentos en latín del siglo IX: los escribanos empezaban a poner lo que decía todo el mundo."
+     }
+    },
+    {
+     "y": 1100,
+     "lang": "french",
+     "w": "guerre",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "The Song of Roland",
+      "es": "El Cantar de Roldán"
+     },
+     "x": {
+      "en": "Gu for the Germanic w became a habit: wardōn gave garder, and Wilhelm became Guillaume.",
+      "es": "Cambiar la w germánica por gu se volvió costumbre: wardōn dio garder, y Wilhelm se volvió Guillaume."
+     }
+    },
+    {
+     "y": 1140,
+     "lang": "spanish",
+     "w": "guerra",
+     "at": [
+      -3.7,
+      42.34
+     ],
+     "place": {
+      "en": "Castile",
+      "es": "Castilla"
+     },
+     "x": {
+      "en": "In Spain it is first seen in 1017, inside a Latin text. One study thinks it crossed the Pyrenees from France.",
+      "es": "En España aparece por primera vez en 1017, dentro de un texto en latín. Un estudio cree que cruzó los Pirineos desde Francia."
+     },
+     "sure": false
+    },
+    {
+     "y": 1154,
+     "lang": "english",
+     "w": "werre",
+     "at": [
+      -0.24,
+      52.57
+     ],
+     "place": {
+      "en": "Peterborough Abbey",
+      "es": "Abadía de Peterborough"
+     },
+     "x": {
+      "en": "The monks tell of a \"micel uuerre\", a great war, between King Stephen and an earl. It came with the Normans, who still said w.",
+      "es": "Los monjes hablan de una \"micel uuerre\", una gran guerra, entre el rey Esteban y un conde. Llegó con los normandos, que seguían diciendo w."
+     },
+     "of": 2
+    },
+    {
+     "y": 1250,
+     "lang": "italian",
+     "w": "guerra",
+     "at": [
+      11.25,
+      43.77
+     ],
+     "place": {
+      "en": "Tuscany",
+      "es": "Toscana"
+     },
+     "of": 0
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé, guerre",
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, wirr",
+    "B. Müller, La \"guerra\", lexicológicamente, Cuadernos del CEMyR 13, 2005"
+   ]
+  },
+  {
+   "id": "blank",
+   "icon": "⚪",
+   "kind": "loan",
+   "name": {
+    "en": "white",
+    "es": "blanco",
+    "pt": "branco",
+    "fr": "blanc",
+    "de": "weiß"
+   },
+   "story": {
+    "en": "The Romans had two whites: albus, plain, and candidus, dazzling. Germanic peoples said blank of anything that shone, like a sword or a pale horse. The word won in Gaul, Italy and Spain, and each mouth bent it: French blanc, Italian bianco, Spanish blanco, Portuguese branco. English took it from French for white, then for paper with nothing on it: a blank page. German blank still means shiny.",
+    "es": "Los romanos tenían dos blancos: albus, sin brillo, y candidus, deslumbrante. Los pueblos germánicos decían blank de lo que relucía, como una espada o un caballo claro. La palabra triunfó en la Galia, en Italia y en España, y cada boca la acomodó: blanc en francés, bianco en italiano, blanco en español, branco en portugués. El inglés la tomó del francés para el color y luego para el papel sin nada escrito: blank. En alemán, blank todavía es \"reluciente\"."
+   },
+   "stops": [
+    {
+     "y": 200,
+     "lang": "germanic-early",
+     "w": "*blankaz",
+     "at": [
+      6.96,
+      50.94
+     ],
+     "place": {
+      "en": "The Rhine frontier",
+      "es": "La frontera del Rin"
+     },
+     "means": {
+      "en": "shining; pale, of a horse",
+      "es": "reluciente; claro, dicho de un caballo"
+     }
+    },
+    {
+     "y": 975,
+     "lang": "french",
+     "w": "blanc",
+     "at": [
+      3.08,
+      45.78
+     ],
+     "place": {
+      "en": "Clermont, in a poem on the Passion",
+      "es": "Clermont, en un poema sobre la Pasión"
+     },
+     "means": {
+      "en": "white",
+      "es": "blanco"
+     },
+     "x": {
+      "en": "\"Blanc vestimenz\": white clothes. It is one of the oldest poems in the language.",
+      "es": "\"Blanc vestimenz\": ropa blanca. Es uno de los poemas más antiguos de la lengua."
+     }
+    },
+    {
+     "y": 1200,
+     "lang": "spanish",
+     "w": "blanco",
+     "at": [
+      -3.7,
+      42.34
+     ],
+     "place": {
+      "en": "Castile, the Poem of the Cid",
+      "es": "Castilla, el Cantar de mio Cid"
+     },
+     "x": {
+      "en": "The Cid puts on a shirt \"tan blanca commo el sol\", as white as the sun. The old word lives on in alba, dawn.",
+      "es": "El Cid se pone una camisa \"tan blanca commo el sol\". La palabra antigua sigue viva en alba, la primera luz del día."
+     },
+     "of": 0
+    },
+    {
+     "y": 1230,
+     "lang": "english",
+     "w": "blank",
+     "at": [
+      -0.13,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "x": {
+      "en": "A blanket was at first a cloth of undyed white wool. Blank paper comes three centuries later.",
+      "es": "Una blanket (cobija) era al principio una tela de lana blanca sin teñir. El papel blank llega tres siglos después."
+     },
+     "of": 1
+    },
+    {
+     "y": 1250,
+     "lang": "galician-portuguese",
+     "w": "branco",
+     "at": [
+      -8.54,
+      42.88
+     ],
+     "place": {
+      "en": "Galicia and northern Portugal",
+      "es": "Galicia y el norte de Portugal"
+     },
+     "x": {
+      "en": "Here bl turned into br, as in obrigado beside Spanish obligado.",
+      "es": "Aquí bl se volvió br, igual que en obrigado frente al español obligado."
+     },
+     "of": 0
+    },
+    {
+     "y": 1260,
+     "lang": "italian",
+     "w": "bianco",
+     "at": [
+      11.25,
+      43.77
+     ],
+     "place": {
+      "en": "Tuscany",
+      "es": "Toscana"
+     },
+     "x": {
+      "en": "Italian softened the l after a consonant: blank gave bianco as Latin flore gave fiore.",
+      "es": "El italiano ablandó la l tras consonante: blank dio bianco, como el latín flore dio fiore."
+     },
+     "of": 0
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé, blanc",
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, blank",
+    "J. Coromines, Diccionari etimològic i complementari de la llengua catalana, blanc"
+   ]
+  },
+  {
+   "id": "soap",
+   "icon": "🧼",
+   "kind": "loan",
+   "name": {
+    "en": "soap",
+    "es": "jabón",
+    "pt": "sabão",
+    "fr": "savon",
+    "de": "Seife"
+   },
+   "story": {
+    "en": "Pliny tells the Romans of a curiosity from the north: sapo, made of tallow and ashes, used to redden the hair and, among the Germans, more by men than by women. The word is Germanic. Rome took it, found that the stuff also washes, and passed it on to all its daughters. Through Greek it reached Arabic, and Iberian ships took it to Japan. Finnish still has the ai it had about 2,000 years ago.",
+    "es": "Plinio les cuenta a los romanos una curiosidad del norte: el sapo, hecho de sebo y ceniza, que servía para enrojecer el pelo y que entre los germanos usaban más los hombres que las mujeres. La palabra es germánica. Roma la tomó, descubrió que aquello también lava y la dejó en herencia a todas sus hijas. Por el griego llegó al árabe, y los barcos ibéricos la llevaron a Japón. El finés conserva el ai que tenía hace unos 2000 años."
+   },
+   "stops": [
+    {
+     "y": 1,
+     "lang": "germanic-early",
+     "w": "*saipō",
+     "at": [
+      8.7,
+      50.6
+     ],
+     "place": {
+      "en": "Beyond the Rhine",
+      "es": "Más allá del Rin"
+     },
+     "means": {
+      "en": "a paste of fat and ashes",
+      "es": "una pasta de grasa y ceniza"
+     }
+    },
+    {
+     "y": 77,
+     "lang": "latin",
+     "w": "sapo",
+     "at": [
+      12.48,
+      41.89
+     ],
+     "place": {
+      "en": "Rome, Pliny's Natural History",
+      "es": "Roma, Historia natural de Plinio"
+     },
+     "means": {
+      "en": "a dye that reddens the hair",
+      "es": "un tinte que enrojece el pelo"
+     },
+     "x": {
+      "en": "Pliny says the Gauls invented it. It is the first time we see the word in writing.",
+      "es": "Plinio dice que lo inventaron los galos. Es la primera vez que vemos la palabra escrita."
+     }
+    },
+    {
+     "y": 180,
+     "lang": "greek",
+     "w": "sápōn",
+     "native": "σάπων",
+     "at": [
+      27.18,
+      39.13
+     ],
+     "place": {
+      "en": "Pergamon and Rome, Galen the doctor",
+      "es": "Pérgamo y Roma, el médico Galeno"
+     },
+     "means": {
+      "en": "a paste for washing",
+      "es": "una pasta para lavar"
+     }
+    },
+    {
+     "y": 300,
+     "lang": "finnish",
+     "w": "saippua",
+     "at": [
+      22.27,
+      60.45
+     ],
+     "place": {
+      "en": "The Baltic coast",
+      "es": "La costa del Báltico"
+     },
+     "means": {
+      "en": "soap",
+      "es": "jabón"
+     },
+     "x": {
+      "en": "Finns like to show off saippuakivikauppias, a soapstone seller: it reads the same backwards.",
+      "es": "Los fineses presumen de saippuakivikauppias, vendedor de esteatita: se lee igual al revés."
+     },
+     "of": 0
+    },
+    {
+     "y": 850,
+     "lang": "arabic",
+     "w": "ṣābūn",
+     "native": "صابون",
+     "at": [
+      36.72,
+      35.0
+     ],
+     "place": {
+      "en": "Syria",
+      "es": "Siria"
+     },
+     "x": {
+      "en": "Syria became famous for hard soap made with olive oil. Greek probably reached Arabic through Aramaic.",
+      "es": "Siria se hizo famosa por su jabón duro de aceite de oliva. Del griego pasó al árabe probablemente a través del arameo."
+     },
+     "of": 2
+    },
+    {
+     "y": 1180,
+     "lang": "french",
+     "w": "savon",
+     "at": [
+      5.37,
+      43.3
+     ],
+     "place": {
+      "en": "France",
+      "es": "Francia"
+     },
+     "of": 1
+    },
+    {
+     "y": 1275,
+     "lang": "spanish",
+     "w": "xabón",
+     "at": [
+      -5.98,
+      37.39
+     ],
+     "place": {
+      "en": "Castile and Seville",
+      "es": "Castilla y Sevilla"
+     },
+     "x": {
+      "en": "The x sounded like English sh. Later that sound moved to the throat: jabón.",
+      "es": "La x sonaba como la sh del inglés. Después ese sonido se fue a la garganta: jabón."
+     },
+     "of": 1
+    },
+    {
+     "y": 1600,
+     "lang": "japanese",
+     "w": "shabon",
+     "native": "シャボン",
+     "at": [
+      129.87,
+      32.75
+     ],
+     "place": {
+      "en": "Nagasaki, with the Iberian ships",
+      "es": "Nagasaki, con los barcos ibéricos"
+     },
+     "x": {
+      "en": "From Spanish or Portuguese. Today it lives on in shabondama, soap bubble.",
+      "es": "Del español o del portugués. Hoy sigue vivo en shabondama, burbuja de jabón."
+     }
+    }
+   ],
+   "src": [
+    "Pliny, Natural History 28.191",
+    "Trésor de la langue française informatisé, savon",
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Seife"
+   ]
+  },
+  {
+   "id": "robe",
+   "icon": "👗",
+   "kind": "loan",
+   "name": {
+    "en": "robe",
+    "es": "ropa",
+    "pt": "roupa",
+    "fr": "robe",
+    "de": "Robe"
+   },
+   "story": {
+    "en": "What do robes and robbers share? The same Germanic word: what you tear from a beaten enemy. The best of the booty was often his clothes, so in French robe slid from plunder to garment within ten years. The Goths had left a very similar word in Spain, with p: ropa, now any clothes at all. In Italian roba is any stuff whatever. German kept the crime, Raub, and bought the dress back from Paris.",
+    "es": "¿Qué tienen en común un vestido francés, robe, y un robo? La misma palabra germánica: lo que se le arranca al enemigo vencido. Lo mejor del botín solía ser lo que llevaba puesto, y en francés robe pasó de saqueo a vestido en apenas diez años. Los godos habían dejado en España una palabra muy parecida, con p: ropa, hoy cualquier prenda. En italiano, roba es cualquier cosa. El alemán se quedó con el delito, Raub, y volvió a comprar el vestido en París."
+   },
+   "stops": [
+    {
+     "y": 200,
+     "lang": "germanic-early",
+     "w": "*raubō",
+     "at": [
+      9.5,
+      51.0
+     ],
+     "place": {
+      "en": "Germania",
+      "es": "Germania"
+     },
+     "means": {
+      "en": "booty torn from an enemy",
+      "es": "botín arrancado al enemigo"
+     }
+    },
+    {
+     "y": 550,
+     "lang": "gothic",
+     "w": "*raupa",
+     "at": [
+      -4.02,
+      39.86
+     ],
+     "place": {
+      "en": "Toledo, among the Goths",
+      "es": "Toledo, entre los godos"
+     },
+     "x": {
+      "en": "A form with p, tied to German raufen, to pluck. Spanish ropa and Portuguese roupa come from it.",
+      "es": "Una forma con p, ligada al alemán raufen, arrancar. De ella vienen la ropa y, en portugués, la roupa."
+     },
+     "sure": false
+    },
+    {
+     "y": 730,
+     "lang": "latin",
+     "w": "rauba",
+     "at": [
+      9.06,
+      47.7
+     ],
+     "place": {
+      "en": "The laws of the Alemanni",
+      "es": "Las leyes de los alamanes"
+     },
+     "means": {
+      "en": "stolen goods",
+      "es": "cosas robadas"
+     },
+     "of": 0
+    },
+    {
+     "y": 1155,
+     "lang": "french",
+     "w": "robe",
+     "at": [
+      -0.36,
+      49.18
+     ],
+     "place": {
+      "en": "Caen, the poet Wace",
+      "es": "Caen, el poeta Wace"
+     },
+     "means": {
+      "en": "booty; ten years later, a garment",
+      "es": "botín; diez años después, un vestido"
+     },
+     "x": {
+      "en": "Wace uses it for plunder in 1155. By 1165 the ladies of the romances are wearing it.",
+      "es": "Wace la usa para el saqueo en 1155. Hacia 1165 ya la llevan puesta las damas de las novelas."
+     },
+     "of": 0
+    },
+    {
+     "y": 1200,
+     "lang": "spanish",
+     "w": "ropa",
+     "at": [
+      -3.7,
+      42.34
+     ],
+     "place": {
+      "en": "Castile",
+      "es": "Castilla"
+     },
+     "means": {
+      "en": "cloth, clothes",
+      "es": "telas, prendas de vestir"
+     },
+     "of": 1
+    },
+    {
+     "y": 1275,
+     "lang": "english",
+     "w": "robe",
+     "at": [
+      -0.13,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "means": {
+      "en": "a long, fine garment",
+      "es": "una prenda larga y elegante"
+     },
+     "x": {
+      "en": "English already had the thief's half of the family: rob, and its own bereave.",
+      "es": "El inglés ya tenía la mitad ladrona de la familia: rob, robar, y su propio bereave, despojar."
+     },
+     "of": 3
+    },
+    {
+     "y": 1300,
+     "lang": "italian",
+     "w": "roba",
+     "at": [
+      11.25,
+      43.77
+     ],
+     "place": {
+      "en": "Tuscany",
+      "es": "Toscana"
+     },
+     "means": {
+      "en": "goods, stuff",
+      "es": "cosas, mercancía"
+     },
+     "x": {
+      "en": "\"Che roba!\" is still what you say of something incredible.",
+      "es": "\"Che roba!\" se sigue diciendo ante algo increíble."
+     },
+     "of": 0
+    },
+    {
+     "y": 1590,
+     "lang": "german",
+     "w": "Robe",
+     "at": [
+      8.68,
+      50.11
+     ],
+     "place": {
+      "en": "The German courts",
+      "es": "Las cortes alemanas"
+     },
+     "means": {
+      "en": "a lady's grand gown",
+      "es": "un gran vestido de dama"
+     },
+     "of": 3
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé, robe",
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Robe",
+    "Diccionario de la lengua española, ropa",
+    "J. Coromines, Diccionari etimològic i complementari de la llengua catalana, robar"
+   ]
+  },
+  {
+   "id": "garden",
+   "icon": "🌷",
+   "kind": "loan",
+   "name": {
+    "en": "garden",
+    "es": "jardín",
+    "pt": "jardim",
+    "fr": "jardin",
+    "de": "Garten"
+   },
+   "story": {
+    "en": "A garden is a fence before it is flowers. Germanic *gard- was an enclosure; Gaul probably spoke of a fenced plot, *hortus gardinus, then dropped the first half and kept the fence. French jardin went everywhere: giardino, jardín, jardim. The Normans still said it with a hard g and gave England garden, although English already had its own yard. German Garten never left home, until Kindergarten.",
+    "es": "Un jardín fue una cerca antes que flores. El germánico *gard- era un recinto; en la Galia probablemente se hablaba de un huerto cercado, *hortus gardinus, y al final cayó el huerto y quedó la cerca. El francés jardin llegó a todas partes: giardino, jardín, jardim. Los normandos lo decían con g dura y le dieron garden a Inglaterra, que ya tenía su propio yard, patio. El alemán Garten no salió de casa, hasta que inventó el Kindergarten."
+   },
+   "stops": [
+    {
+     "y": 100,
+     "lang": "germanic-early",
+     "w": "*gardaz",
+     "at": [
+      9.0,
+      53.0
+     ],
+     "place": {
+      "en": "Germania",
+      "es": "Germania"
+     },
+     "means": {
+      "en": "fence, enclosed yard",
+      "es": "cerca, patio cercado"
+     }
+    },
+    {
+     "y": 850,
+     "lang": "latin",
+     "w": "gardinium",
+     "at": [
+      2.35,
+      48.95
+     ],
+     "place": {
+      "en": "A monastery in northern Gaul",
+      "es": "Un monasterio del norte de la Galia"
+     },
+     "means": {
+      "en": "a fenced kitchen garden",
+      "es": "un huerto cercado"
+     }
+    },
+    {
+     "y": 900,
+     "lang": "norse",
+     "w": "garðr",
+     "at": [
+      10.75,
+      59.9
+     ],
+     "place": {
+      "en": "Norway",
+      "es": "Noruega"
+     },
+     "means": {
+      "en": "farm, yard, wall",
+      "es": "granja, patio, muro"
+     },
+     "x": {
+      "en": "The Norse called Constantinople Miklagarðr, the great enclosure, for its walls.",
+      "es": "Los nórdicos llamaban a Constantinopla Miklagarðr, el gran recinto, por sus murallas."
+     },
+     "of": 0
+    },
+    {
+     "y": 1138,
+     "lang": "french",
+     "w": "jardin",
+     "at": [
+      0.69,
+      47.39
+     ],
+     "place": {
+      "en": "France",
+      "es": "Francia"
+     },
+     "means": {
+      "en": "a garden to live from and to enjoy",
+      "es": "un jardín para comer y para disfrutar"
+     },
+     "of": 1
+    },
+    {
+     "y": 1270,
+     "lang": "italian",
+     "w": "giardino",
+     "at": [
+      13.36,
+      38.12
+     ],
+     "place": {
+      "en": "Sicily and Tuscany",
+      "es": "Sicilia y Toscana"
+     }
+    },
+    {
+     "y": 1300,
+     "lang": "english",
+     "w": "gardin",
+     "at": [
+      1.08,
+      51.28
+     ],
+     "place": {
+      "en": "England",
+      "es": "Inglaterra"
+     },
+     "x": {
+      "en": "From the north of France, where g stayed hard. The native twin, geard, had become yard.",
+      "es": "Del norte de Francia, donde la g seguía siendo dura. Su gemela inglesa, geard, ya era yard."
+     },
+     "of": 3
+    },
+    {
+     "y": 1495,
+     "lang": "spanish",
+     "w": "jardín",
+     "at": [
+      -5.66,
+      40.96
+     ],
+     "place": {
+      "en": "Salamanca, Nebrija's dictionary",
+      "es": "Salamanca, el diccionario de Nebrija"
+     },
+     "x": {
+      "en": "A late guest: until then people spoke of the huerto, from Latin hortus, or the vergel.",
+      "es": "Llegó tarde: hasta entonces se hablaba del huerto, del latín hortus, o del vergel."
+     },
+     "of": 3
+    },
+    {
+     "y": 1840,
+     "lang": "german",
+     "w": "Kindergarten",
+     "at": [
+      11.18,
+      50.68
+     ],
+     "place": {
+      "en": "Bad Blankenburg, Fröbel's school",
+      "es": "Bad Blankenburg, la escuela de Fröbel"
+     },
+     "means": {
+      "en": "a garden of children",
+      "es": "un jardín de niños"
+     },
+     "x": {
+      "en": "Friedrich Fröbel's name was kept in English and translated in Mexico: jardín de niños.",
+      "es": "El nombre que le puso Friedrich Fröbel se quedó igual en inglés y se tradujo en México: jardín de niños."
+     },
+     "of": 0
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé, jardin",
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Garten",
+    "J. Coromines, Diccionari etimològic i complementari de la llengua catalana, jardí"
+   ]
+  },
+  {
+   "id": "guard",
+   "icon": "💂",
+   "kind": "loan",
+   "name": {
+    "en": "guard",
+    "es": "guardia",
+    "pt": "guarda",
+    "fr": "garde",
+    "de": "Garde"
+   },
+   "story": {
+    "en": "English owns this word three times over. Its own ward watches a gate or a hospital. The Normans, who kept the w, brought warden and wardrobe, the place that guards the robes. Paris said gu, and sent guard and guardian later. In the south the eyes won: Italian guardare is to look, while Spanish guardar is to put away safely. All from Germanic *wardōn, to keep watch.",
+    "es": "El inglés tiene esta palabra por triplicado. La suya, ward, vigila una puerta o una sala de hospital. Los normandos, que conservaban la w, trajeron warden, guardián, y wardrobe, el lugar que guarda la ropa. París decía gu, y mandó más tarde guard y guardian. En el sur ganaron los ojos: en italiano guardare es mirar, mientras que en español guardar es poner a salvo. Todo viene del germánico *wardōn, vigilar."
+   },
+   "stops": [
+    {
+     "y": 200,
+     "lang": "germanic-early",
+     "w": "*wardōn",
+     "at": [
+      9.5,
+      51.5
+     ],
+     "place": {
+      "en": "Germania",
+      "es": "Germania"
+     },
+     "means": {
+      "en": "to keep watch",
+      "es": "vigilar"
+     }
+    },
+    {
+     "y": 360,
+     "lang": "gothic",
+     "w": "wardja",
+     "at": [
+      25.61,
+      43.22
+     ],
+     "place": {
+      "en": "Nicopolis, Wulfila's Bible",
+      "es": "Nicópolis, la Biblia de Wulfila"
+     },
+     "means": {
+      "en": "sentry",
+      "es": "centinela"
+     },
+     "x": {
+      "en": "In Wulfila's Gothic Bible, the sentries at the tomb of Jesus.",
+      "es": "En la Biblia gótica de Wulfila, los centinelas del sepulcro de Jesús."
+     }
+    },
+    {
+     "y": 890,
+     "lang": "english",
+     "w": "weard",
+     "at": [
+      -1.31,
+      51.06
+     ],
+     "place": {
+      "en": "Winchester",
+      "es": "Winchester"
+     },
+     "means": {
+      "en": "keeper",
+      "es": "guardián"
+     },
+     "x": {
+      "en": "The master of a house was the hlāfweard, the loaf-keeper. Worn down by use, he became the lord.",
+      "es": "El dueño de la casa era el hlāfweard, el guardián del pan. De tanto usarse se gastó y quedó lord, señor."
+     },
+     "of": 0
+    },
+    {
+     "y": 975,
+     "lang": "french",
+     "w": "guarder",
+     "at": [
+      3.08,
+      45.78
+     ],
+     "place": {
+      "en": "Gaul, the first poems",
+      "es": "La Galia, los primeros poemas"
+     },
+     "means": {
+      "en": "to look; to look after",
+      "es": "mirar; cuidar"
+     },
+     "of": 0
+    },
+    {
+     "y": 1200,
+     "lang": "spanish",
+     "w": "guardar",
+     "at": [
+      -3.7,
+      42.34
+     ],
+     "place": {
+      "en": "Castile",
+      "es": "Castilla"
+     },
+     "means": {
+      "en": "to keep safe, to put away",
+      "es": "poner a salvo"
+     },
+     "of": 0
+    },
+    {
+     "y": 1225,
+     "lang": "english",
+     "w": "wardein",
+     "at": [
+      -1.4,
+      50.91
+     ],
+     "place": {
+      "en": "Norman England",
+      "es": "La Inglaterra normanda"
+     },
+     "means": {
+      "en": "keeper of a place",
+      "es": "encargado de un lugar"
+     },
+     "of": 3
+    },
+    {
+     "y": 1250,
+     "lang": "italian",
+     "w": "guardare",
+     "at": [
+      11.25,
+      43.77
+     ],
+     "place": {
+      "en": "Tuscany",
+      "es": "Toscana"
+     },
+     "means": {
+      "en": "to look",
+      "es": "mirar"
+     },
+     "of": 0
+    },
+    {
+     "y": 1425,
+     "lang": "english",
+     "w": "garde",
+     "at": [
+      -0.13,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "means": {
+      "en": "defence; a body of soldiers",
+      "es": "defensa; cuerpo de soldados"
+     },
+     "x": {
+      "en": "The same French word again, this time as Paris said it.",
+      "es": "La misma palabra francesa otra vez, ahora como la decía París."
+     },
+     "of": 3
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé, garder, garde",
+    "M. Philippa et al., Etymologisch Woordenboek van het Nederlands, garderobe",
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Garderobe"
+   ]
+  },
+  {
+   "id": "window",
+   "icon": "🪟",
+   "kind": "loan",
+   "name": {
+    "en": "window",
+    "es": "ventana",
+    "pt": "janela",
+    "fr": "fenêtre",
+    "de": "Fenster"
+   },
+   "story": {
+    "en": "A Norse house had a small opening that let in light and air and let out the smoke: vindauga, the wind's eye. Norse settlers took the word to England, where it beat both the native \"eye-hole\" and the French fenester, and to Ireland. Swedes and Germans went the other way and took the Roman fenestra. Spanish had the Norse idea all by itself: ventana comes from viento.",
+    "es": "Las casas nórdicas tenían un hueco pequeño por donde entraban la luz y el aire y salía el humo: vindauga, el ojo del viento. Los colonos nórdicos llevaron la palabra a Irlanda y a Inglaterra, donde le ganó al \"agujero ojo\" de los ingleses y al fenester de los franceses. Suecos y alemanes hicieron lo contrario y tomaron la fenestra romana. El español tuvo por su cuenta la misma idea que los nórdicos: ventana viene de viento."
+   },
+   "stops": [
+    {
+     "y": 900,
+     "lang": "norse",
+     "w": "vindauga",
+     "at": [
+      6.9,
+      61.1
+     ],
+     "place": {
+      "en": "A farm in Norway",
+      "es": "Una granja en Noruega"
+     },
+     "means": {
+      "en": "wind's eye, an opening for air",
+      "es": "ojo del viento, un hueco para el aire"
+     }
+    },
+    {
+     "y": 1150,
+     "lang": "irish",
+     "w": "fuindeóc",
+     "at": [
+      -6.27,
+      53.34
+     ],
+     "place": {
+      "en": "Dublin, a Norse town",
+      "es": "Dublín, ciudad nórdica"
+     },
+     "means": {
+      "en": "window",
+      "es": "ventana"
+     },
+     "x": {
+      "en": "Irish had no v at the start of a word and used f: today fuinneog. Scottish Gaelic says uinneag.",
+      "es": "El irlandés no tenía v al principio de palabra y puso f: hoy es fuinneog. El gaélico escocés dice uinneag."
+     }
+    },
+    {
+     "y": 1200,
+     "lang": "english",
+     "w": "windou",
+     "at": [
+      -1.5,
+      52.6
+     ],
+     "place": {
+      "en": "The English Midlands",
+      "es": "El centro de Inglaterra"
+     },
+     "x": {
+      "en": "The old word was ēagþyrl, eye-hole. Its other half is still in your nostril, the nose-hole.",
+      "es": "La palabra antigua era ēagþyrl, agujero ojo. Su segunda parte sigue en nostril, fosa nasal: el agujero de la nariz."
+     },
+     "of": 0
+    },
+    {
+     "y": 1361,
+     "lang": "danish",
+     "w": "vindughe",
+     "at": [
+      12.08,
+      55.64
+     ],
+     "place": {
+      "en": "Denmark",
+      "es": "Dinamarca"
+     },
+     "x": {
+      "en": "Merchants paid a tax on the windows they sold through. Today it is vindue. In Sweden the Roman word won: fönster.",
+      "es": "Los comerciantes pagaban un impuesto por la ventana por la que vendían. Hoy es vindue. En Suecia ganó la palabra romana: fönster."
+     },
+     "of": 0
+    }
+   ],
+   "src": [
+    "Middle English Dictionary, windoue",
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Fenster",
+    "Electronic Dictionary of the Irish Language, fuindeóc"
+   ]
+  },
+  {
+   "id": "egg",
+   "icon": "🥚",
+   "kind": "loan",
+   "name": {
+    "en": "egg",
+    "es": "huevo",
+    "pt": "ovo",
+    "fr": "œuf",
+    "de": "Ei"
+   },
+   "story": {
+    "en": "English had its own egg, ǣg, later ey, with eyren for more than one. The Norse who settled the north and east said egg, from the same old word: their mouths had hardened a j into gg. For centuries both were heard, until the printers of London had to choose. To egg somebody on has nothing to do with hens: it is Norse eggja, to sharpen, to urge.",
+    "es": "El inglés tenía su propio huevo, ǣg, después ey, con eyren para más de uno. Los nórdicos que se instalaron en el norte y el este decían egg, de la misma palabra antigua: en su boca una j se había endurecido en gg. Durante siglos se oyeron las dos, hasta que los impresores de Londres tuvieron que elegir. To egg on, incitar a alguien, no tiene que ver con las gallinas: es el nórdico eggja, afilar, azuzar."
+   },
+   "stops": [
+    {
+     "y": -300,
+     "lang": "germanic-early",
+     "w": "*ajją",
+     "at": [
+      10.0,
+      55.5
+     ],
+     "place": {
+      "en": "Southern Scandinavia",
+      "es": "El sur de Escandinavia"
+     },
+     "means": {
+      "en": "egg",
+      "es": "huevo"
+     }
+    },
+    {
+     "y": 900,
+     "lang": "norse",
+     "w": "egg",
+     "at": [
+      10.75,
+      59.9
+     ],
+     "place": {
+      "en": "Norway",
+      "es": "Noruega"
+     }
+    },
+    {
+     "y": 950,
+     "lang": "english",
+     "w": "ǣg",
+     "at": [
+      -1.31,
+      51.06
+     ],
+     "place": {
+      "en": "Winchester",
+      "es": "Winchester"
+     },
+     "of": 0
+    },
+    {
+     "y": 1350,
+     "lang": "northumbrian",
+     "w": "egg",
+     "at": [
+      -1.08,
+      53.96
+     ],
+     "place": {
+      "en": "Yorkshire, where Danes had settled",
+      "es": "Yorkshire, donde se instalaron daneses"
+     },
+     "of": 1
+    },
+    {
+     "y": 1490,
+     "lang": "english",
+     "w": "egges",
+     "at": [
+      1.44,
+      51.37
+     ],
+     "place": {
+      "en": "The Kent coast, in Caxton's tale",
+      "es": "La costa de Kent, según Caxton"
+     },
+     "x": {
+      "en": "Caxton prints it: a merchant asks for \"egges\" and the good wife answers that she speaks no French. Another man says eyren, and she understands.",
+      "es": "Lo cuenta Caxton: un mercader pide \"egges\" y la señora le responde que no habla francés. Otro dice eyren, y ella entiende."
+     }
+    },
+    {
+     "y": 1562,
+     "lang": "gothic",
+     "w": "ada",
+     "at": [
+      34.1,
+      44.95
+     ],
+     "place": {
+      "en": "Crimea, the last Goths",
+      "es": "Crimea, los últimos godos"
+     },
+     "x": {
+      "en": "An envoy in Constantinople wrote down some 80 words of the Goths of Crimea. One was ada, egg.",
+      "es": "Un embajador en Constantinopla anotó unas 80 palabras de los godos de Crimea. Una era ada, huevo."
+     },
+     "of": 0
+    }
+   ],
+   "src": [
+    "W. Caxton, prologue to Eneydos, 1490",
+    "A. Breeze, Nomina 23, 2000",
+    "O. G. de Busbecq, letter of 1562, TITUS edition"
+   ]
+  },
+  {
+   "id": "they",
+   "icon": "👥",
+   "kind": "loan",
+   "name": {
+    "en": "they",
+    "es": "ellos",
+    "pt": "eles",
+    "fr": "ils",
+    "de": "sie"
+   },
+   "story": {
+    "en": "Languages lend each other cheeses and ships, hardly ever words like they. English is the famous exception. Its own hīe, him and hira had come to sound too much like he, him and her. In the villages where English and Norse lived side by side, people took up the Norse þeir. It moved south for 300 years, first they, then their and them. Some scholars now think an English word, þā, helped it along.",
+    "es": "Las lenguas se prestan quesos y barcos, casi nunca palabras como \"ellos\". El inglés es la excepción famosa. Sus antiguos hīe, him y hira ya sonaban casi igual que he, him y her: él, a él, ella. En las aldeas donde convivían ingleses y nórdicos, la gente adoptó el nórdico þeir. Tardó 300 años en bajar al sur: primero they, luego their y them. Hoy hay quien piensa que una palabra inglesa, þā, lo ayudó."
+   },
+   "stops": [
+    {
+     "y": 900,
+     "lang": "norse",
+     "w": "þeir",
+     "at": [
+      -1.08,
+      53.96
+     ],
+     "place": {
+      "en": "York, a Danish kingdom",
+      "es": "York, un reino danés"
+     },
+     "means": {
+      "en": "they, those men",
+      "es": "ellos, aquellos"
+     }
+    },
+    {
+     "y": 1175,
+     "lang": "english",
+     "w": "þeȝȝ",
+     "at": [
+      -0.38,
+      52.77
+     ],
+     "place": {
+      "en": "Bourne, in the old Danelaw",
+      "es": "Bourne, en la antigua zona danesa"
+     },
+     "means": {
+      "en": "they",
+      "es": "ellos"
+     },
+     "x": {
+      "en": "The monk Orm writes þeȝȝ. He doubles letters to show how English should be read aloud.",
+      "es": "El monje Orm escribe þeȝȝ. Duplica letras para enseñar cómo se lee el inglés en voz alta."
+     },
+     "sure": false
+    },
+    {
+     "y": 1390,
+     "lang": "english",
+     "w": "they",
+     "at": [
+      -0.08,
+      51.5
+     ],
+     "place": {
+      "en": "London, Chaucer's Canterbury Tales",
+      "es": "Londres, los Cuentos de Canterbury"
+     },
+     "x": {
+      "en": "Chaucer says they but still hir and hem, not their and them. A poem of about 1375 already uses it for one unknown person.",
+      "es": "Chaucer dice they, pero todavía hir y hem, no their y them. Un poema de hacia 1375 ya lo usa para una sola persona desconocida."
+     }
+    },
+    {
+     "y": 1485,
+     "lang": "english",
+     "w": "their, them",
+     "at": [
+      -0.13,
+      51.5
+     ],
+     "place": {
+      "en": "Westminster, Caxton's press",
+      "es": "Westminster, la imprenta de Caxton"
+     },
+     "x": {
+      "en": "Hem never quite died: it is the 'em of \"tell 'em\".",
+      "es": "Hem no murió del todo: es el 'em de \"tell 'em\", diles."
+     }
+    }
+   ],
+   "src": [
+    "Middle English Dictionary, thei",
+    "M. Cole, A native origin for Present-Day English they, their, them, Diachronica 35, 2018",
+    "M. Cole and S. M. Pons-Sanz, Origin and Spread of the Personal Pronoun They: La Estorie del Evangelie, a Case Study, 2023"
+   ]
+  },
+  {
+   "id": "shirt",
+   "icon": "👕",
+   "kind": "loan",
+   "name": {
+    "en": "shirt",
+    "es": "camisa",
+    "pt": "camisa",
+    "fr": "chemise",
+    "de": "Hemd"
+   },
+   "story": {
+    "en": "Shirt and skirt are one word. Germanic *skurt- meant cut short, like English short itself: a short garment, not a cloak to the feet. In England sk had softened to sh, giving shirt; in the mouths of the Norse it stayed hard: skyrta. When the two met again in the north, English kept both and shared out the body: shirt above, skirt below. The Dutch and Germans made it an apron.",
+    "es": "Shirt, camisa, y skirt, falda, son la misma palabra. El germánico *skurt- quería decir cortado, como el propio short inglés: una prenda corta, no un manto hasta los pies. En Inglaterra sk se había ablandado en sh y salió shirt; en boca nórdica siguió dura: skyrta. Cuando las dos se reencontraron en el norte, el inglés se quedó con ambas y se repartieron el cuerpo: shirt arriba, skirt abajo. Neerlandeses y alemanes hicieron con ella un delantal."
+   },
+   "stops": [
+    {
+     "y": 100,
+     "lang": "germanic-early",
+     "w": "*skurtijǭ",
+     "at": [
+      9.5,
+      54.5
+     ],
+     "place": {
+      "en": "Germania",
+      "es": "Germania"
+     },
+     "means": {
+      "en": "a short garment",
+      "es": "una prenda corta"
+     }
+    },
+    {
+     "y": 950,
+     "lang": "norse",
+     "w": "skyrta",
+     "at": [
+      10.75,
+      59.9
+     ],
+     "place": {
+      "en": "Norway",
+      "es": "Noruega"
+     },
+     "means": {
+      "en": "shirt, tunic",
+      "es": "camisa, túnica"
+     }
+    },
+    {
+     "y": 1000,
+     "lang": "english",
+     "w": "scyrte",
+     "at": [
+      -1.31,
+      51.06
+     ],
+     "place": {
+      "en": "Winchester",
+      "es": "Winchester"
+     },
+     "means": {
+      "en": "a short tunic",
+      "es": "una túnica corta"
+     },
+     "x": {
+      "en": "Written sc, it already sounded like sh: scip was ship, fisc was fish.",
+      "es": "Se escribía sc, pero ya sonaba como sh: scip era ship, barco; fisc era fish, pez."
+     },
+     "of": 0
+    },
+    {
+     "y": 1300,
+     "lang": "dutch",
+     "w": "scorte",
+     "at": [
+      3.22,
+      51.21
+     ],
+     "place": {
+      "en": "Flanders",
+      "es": "Flandes"
+     },
+     "means": {
+      "en": "apron",
+      "es": "delantal"
+     },
+     "of": 0
+    },
+    {
+     "y": 1325,
+     "lang": "english",
+     "w": "skirt",
+     "at": [
+      -1.58,
+      54.78
+     ],
+     "place": {
+      "en": "The north, the poem Cursor Mundi",
+      "es": "El norte, el poema Cursor Mundi"
+     },
+     "means": {
+      "en": "the part of a dress below the waist",
+      "es": "la parte del vestido bajo la cintura"
+     },
+     "x": {
+      "en": "Sk at the start of an English word is often a Norse footprint: sky, skin, skill, skull.",
+      "es": "Sk al principio de una palabra inglesa suele ser huella nórdica: sky, cielo; skin, piel; skill, destreza."
+     },
+     "of": 1
+    },
+    {
+     "y": 1920,
+     "lang": "english",
+     "w": "T-shirt",
+     "at": [
+      -73.99,
+      40.73
+     ],
+     "place": {
+      "en": "New York, a novel by Fitzgerald",
+      "es": "Nueva York, una novela de Fitzgerald"
+     },
+     "means": {
+      "en": "a shirt in the shape of a T",
+      "es": "una camiseta en forma de T"
+     },
+     "of": 2
+    },
+    {
+     "y": 1950,
+     "lang": "french",
+     "w": "tee-shirt",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "x": {
+      "en": "The French spell the letter as they hear it. In Mexico it is a playera, a beach shirt.",
+      "es": "Los franceses escriben la letra como la oyen. En México es una playera, por la playa."
+     }
+    }
+   ],
+   "src": [
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Schurz",
+    "Middle English Dictionary, skirt",
+    "Trésor de la langue française informatisé, tee-shirt"
+   ]
+  },
+  {
+   "id": "street",
+   "icon": "🛣️",
+   "kind": "loan",
+   "name": {
+    "en": "street",
+    "es": "calle",
+    "pt": "rua",
+    "fr": "rue",
+    "de": "Straße"
+   },
+   "story": {
+    "en": "Roman engineers laid a via strata, a road spread with stone. Peoples with no paved roads took the word with the thing, so early that the t is still there: street, straat, Straße. Latin itself later softened it to strada, as Italians say today. In the east it became the name of a desert road and, in the Quran, the straight path the faithful ask to be led along: ṣirāṭ.",
+    "es": "Los ingenieros romanos tendían una via strata, un camino cubierto de piedra. Los pueblos que no tenían caminos empedrados tomaron la palabra junto con la cosa, y tan pronto que todavía conservan la t: street, straat, Straße. El propio latín la ablandó después: strada, como dicen hoy los italianos. En oriente fue el nombre de un camino del desierto y, en el Corán, el camino recto por el que los fieles piden ser guiados: ṣirāṭ."
+   },
+   "stops": [
+    {
+     "y": 330,
+     "lang": "latin",
+     "w": "(via) strata",
+     "at": [
+      12.48,
+      41.89
+     ],
+     "place": {
+      "en": "Rome",
+      "es": "Roma"
+     },
+     "means": {
+      "en": "a paved road",
+      "es": "un camino empedrado"
+     }
+    },
+    {
+     "y": 540,
+     "lang": "greek",
+     "w": "Strata",
+     "native": "Στράτα",
+     "at": [
+      38.27,
+      34.55
+     ],
+     "place": {
+      "en": "The desert south of Palmyra",
+      "es": "El desierto al sur de Palmira"
+     },
+     "means": {
+      "en": "the name of a road",
+      "es": "el nombre de un camino"
+     },
+     "x": {
+      "en": "Two Arab kings fought over this land. One argued that it was Roman because its very name was Latin, says Procopius.",
+      "es": "Dos reyes árabes se disputaban esta tierra. Uno alegó que era romana porque hasta su nombre era latino, cuenta Procopio."
+     }
+    },
+    {
+     "y": 650,
+     "lang": "arabic",
+     "w": "ṣirāṭ",
+     "native": "صراط",
+     "at": [
+      39.61,
+      24.47
+     ],
+     "place": {
+      "en": "Medina, the Quran",
+      "es": "Medina, el Corán"
+     },
+     "means": {
+      "en": "the straight path to God",
+      "es": "el camino recto hacia Dios"
+     },
+     "x": {
+      "en": "Scholars think it came by way of Greek and Aramaic. It is in the first sura, said in every prayer.",
+      "es": "Los estudiosos creen que llegó por el griego y el arameo. Está en la primera sura, que se dice en cada rezo."
+     }
+    },
+    {
+     "y": 725,
+     "lang": "english",
+     "w": "strǣt",
+     "at": [
+      -0.34,
+      51.75
+     ],
+     "place": {
+      "en": "Along the old roads of England",
+      "es": "En los viejos caminos de Inglaterra"
+     },
+     "means": {
+      "en": "a Roman road",
+      "es": "una calzada romana"
+     },
+     "of": 0
+    },
+    {
+     "y": 750,
+     "lang": "german",
+     "w": "strāza",
+     "at": [
+      6.96,
+      50.94
+     ],
+     "place": {
+      "en": "Cologne, once a Roman city",
+      "es": "Colonia, antigua ciudad romana"
+     },
+     "means": {
+      "en": "road, street",
+      "es": "camino, calle"
+     },
+     "x": {
+      "en": "German turned t into ss: water is Wasser, and strata became Straße.",
+      "es": "El alemán cambió la t por ss: agua, water en inglés, es Wasser, y strata acabó en Straße."
+     },
+     "of": 0
+    },
+    {
+     "y": 1050,
+     "lang": "irish",
+     "w": "sráit",
+     "at": [
+      -6.27,
+      53.34
+     ],
+     "place": {
+      "en": "Dublin",
+      "es": "Dublín"
+     },
+     "means": {
+      "en": "street of a town",
+      "es": "calle de una ciudad"
+     },
+     "of": 0,
+     "sure": false,
+     "x": {
+      "en": "Perhaps it came through the Norse of Dublin, who said stræti, or through the English.",
+      "es": "Quizá llegó por los nórdicos de Dublín, que decían stræti, o por los ingleses."
+     }
+    },
+    {
+     "y": 1250,
+     "lang": "italian",
+     "w": "strada",
+     "at": [
+      11.25,
+      43.77
+     ],
+     "place": {
+      "en": "Tuscany",
+      "es": "Toscana"
+     },
+     "means": {
+      "en": "road, street",
+      "es": "camino, calle"
+     },
+     "x": {
+      "en": "Its child autostrada, motorway, was born near Milan in 1924 and has gone back into many languages.",
+      "es": "Su hija autostrada, autopista, nació cerca de Milán en 1924 y ha vuelto a muchas lenguas."
+     },
+     "of": 0
+    }
+   ],
+   "src": [
+    "M. Philippa et al., Etymologisch Woordenboek van het Nederlands, straat",
+    "Procopius, History of the Wars 2.1",
+    "A. Jeffery, The Foreign Vocabulary of the Qur'an, 1938"
+   ]
+  },
+  {
+   "id": "wine",
+   "icon": "🍷",
+   "kind": "loan",
+   "name": {
+    "en": "wine",
+    "es": "vino",
+    "pt": "vinho",
+    "fr": "vin",
+    "de": "Wein"
+   },
+   "story": {
+    "en": "Nobody knows who said it first. Greek, Latin, Hittite, Hebrew and Georgian all have a word like win- or wain- for the drink, and the vine was tamed near the Caucasus; it probably travelled with the jars. We know the later road well. Roman merchants took vinum up the Rhine, and the Germanic peoples kept its w, which Latin has since lost. The Finns, last in line, probably had it from the Swedes.",
+    "es": "Nadie sabe quién dijo primero esta palabra. El griego, el latín, el hitita, el hebreo y el georgiano tienen para la bebida una palabra parecida a win- o wain-, y la vid se domesticó cerca del Cáucaso; probablemente la palabra viajó con las ánforas. El camino posterior sí se conoce. Los comerciantes romanos subieron el vinum por el Rin, y los pueblos germánicos conservaron su w, que el latín perdió después. Los fineses, los últimos, probablemente la recibieron de los suecos."
+   },
+   "stops": [
+    {
+     "y": -1250,
+     "lang": "greek",
+     "w": "woînos",
+     "native": "ϝοῖνος",
+     "at": [
+      21.7,
+      37.03
+     ],
+     "place": {
+      "en": "Pylos, a Mycenaean palace",
+      "es": "Pilos, un palacio micénico"
+     },
+     "means": {
+      "en": "wine",
+      "es": "vino"
+     },
+     "x": {
+      "en": "The palace clerks wrote it wo-no on clay. Later Greek dropped the w: oînos.",
+      "es": "Los escribas del palacio la escribían wo-no en barro. El griego posterior perdió la w: oînos."
+     }
+    },
+    {
+     "y": -750,
+     "lang": "hebrew",
+     "w": "yayin",
+     "native": "יין",
+     "at": [
+      35.23,
+      31.78
+     ],
+     "place": {
+      "en": "Jerusalem",
+      "es": "Jerusalén"
+     },
+     "x": {
+      "en": "Probably the same traveller: Hebrew turned w at the start of a word into y.",
+      "es": "Probablemente la misma viajera: el hebreo cambió la w del principio por y."
+     },
+     "sure": false
+    },
+    {
+     "y": -200,
+     "lang": "latin",
+     "w": "vinum",
+     "at": [
+      12.48,
+      41.89
+     ],
+     "place": {
+      "en": "Rome",
+      "es": "Roma"
+     },
+     "x": {
+      "en": "Pronounced WEE-noom. A cousin of the Greek word or a loan from the same source: scholars disagree.",
+      "es": "Se pronunciaba \"uinum\". Prima de la palabra griega o préstamo de la misma fuente: no hay acuerdo."
+     },
+     "of": 0,
+     "sure": false
+    },
+    {
+     "y": -50,
+     "lang": "germanic-early",
+     "w": "*wīną",
+     "at": [
+      6.96,
+      50.94
+     ],
+     "place": {
+      "en": "The Rhine",
+      "es": "El Rin"
+     },
+     "x": {
+      "en": "Caesar says the Suebi let no wine in at all: they thought it made men soft.",
+      "es": "César dice que los suevos no dejaban entrar nada de vino: creían que ablandaba a los hombres."
+     }
+    },
+    {
+     "y": 360,
+     "lang": "gothic",
+     "w": "wein",
+     "native": "𐍅𐌴𐌹𐌽",
+     "at": [
+      25.61,
+      43.22
+     ],
+     "place": {
+      "en": "Nicopolis, Wulfila's Bible",
+      "es": "Nicópolis, la Biblia de Wulfila"
+     }
+    },
+    {
+     "y": 750,
+     "lang": "irish",
+     "w": "fín",
+     "at": [
+      -9.0,
+      53.3
+     ],
+     "place": {
+      "en": "The monasteries of Ireland",
+      "es": "Los monasterios de Irlanda"
+     },
+     "x": {
+      "en": "Needed for Mass, and shipped from Gaul. The Latin v, still a w, became f.",
+      "es": "Hacía falta para la misa y llegaba por barco de la Galia. La v latina, que aún sonaba w, se volvió f."
+     },
+     "of": 2
+    },
+    {
+     "y": 890,
+     "lang": "church-slavonic",
+     "w": "vino",
+     "native": "вино",
+     "at": [
+      26.8,
+      43.14
+     ],
+     "place": {
+      "en": "Preslav",
+      "es": "Preslav"
+     },
+     "of": 2,
+     "sure": false,
+     "x": {
+      "en": "Perhaps straight from Latin, perhaps by way of the Goths, who said wein.",
+      "es": "Quizá directamente del latín, quizá por los godos, que decían wein."
+     }
+    },
+    {
+     "y": 1544,
+     "lang": "finnish",
+     "w": "wina",
+     "at": [
+      22.27,
+      60.45
+     ],
+     "place": {
+      "en": "Turku, Agricola's prayer book",
+      "es": "Turku, el libro de rezos de Agricola"
+     },
+     "x": {
+      "en": "Finnish added a vowel, since its nouns hardly ever end in n. Today viina is strong drink, and wine is viini.",
+      "es": "El finés agregó una vocal, porque sus nombres casi nunca terminan en n. Hoy viina es aguardiente, y el vino es viini."
+     },
+     "of": 3
+    }
+   ],
+   "src": [
+    "M. Philippa et al., Etymologisch Woordenboek van het Nederlands, wijn",
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Wein",
+    "Caesar, Gallic War 4.2",
+    "Oxford Gothic Grammar, 2019"
+   ]
+  },
+  {
+   "id": "cheese-north",
+   "icon": "🧀",
+   "kind": "loan",
+   "name": {
+    "en": "cheese",
+    "es": "queso",
+    "pt": "queijo",
+    "fr": "fromage",
+    "de": "Käse"
+   },
+   "story": {
+    "en": "The peoples north of the Rhine made soft curds. From the Romans they learnt to press hard cheese that keeps and travels, and took the name with the recipe: caseus became cheese, Käse and kaas. Further north nobody needed it. Scandinavians had their own word, ost, and gave it to the Finns, who say juusto. So a line crosses Europe's dairies: caseus to the south, ost to the north.",
+    "es": "Los pueblos al norte del Rin hacían requesón. De los romanos aprendieron a prensar un queso duro, que aguanta y viaja, y tomaron el nombre junto con la receta: caseus se volvió cheese, Käse y kaas. Más al norte no hizo falta. Los escandinavos tenían su propia palabra, ost, y se la dieron a los fineses, que dicen juusto. Así, una línea cruza las queserías de Europa: caseus al sur, ost al norte."
+   },
+   "stops": [
+    {
+     "y": -50,
+     "lang": "latin",
+     "w": "caseus",
+     "at": [
+      12.48,
+      41.89
+     ],
+     "place": {
+      "en": "Rome",
+      "es": "Roma"
+     },
+     "means": {
+      "en": "cheese",
+      "es": "queso"
+     }
+    },
+    {
+     "y": 200,
+     "lang": "germanic-early",
+     "w": "*kāsī",
+     "at": [
+      6.08,
+      51.84
+     ],
+     "place": {
+      "en": "The Lower Rhine, a legion camp",
+      "es": "El Bajo Rin, un campamento de legión"
+     },
+     "means": {
+      "en": "hard cheese, as Romans made it",
+      "es": "queso duro, como el de los romanos"
+     }
+    },
+    {
+     "y": 800,
+     "lang": "german",
+     "w": "kāsi",
+     "at": [
+      9.38,
+      47.42
+     ],
+     "place": {
+      "en": "St Gallen, in the Alps",
+      "es": "San Galo, en los Alpes"
+     },
+     "means": {
+      "en": "cheese",
+      "es": "queso"
+     }
+    },
+    {
+     "y": 850,
+     "lang": "irish",
+     "w": "cáise",
+     "at": [
+      -9.0,
+      53.3
+     ],
+     "place": {
+      "en": "Ireland",
+      "es": "Irlanda"
+     },
+     "of": 0
+    },
+    {
+     "y": 900,
+     "lang": "english",
+     "w": "cȳse",
+     "at": [
+      -1.31,
+      51.06
+     ],
+     "place": {
+      "en": "Wessex",
+      "es": "Wessex"
+     },
+     "x": {
+      "en": "English softened k before e and i to ch: cheese, chin, church. German did not: Käse, Kinn, Kirche.",
+      "es": "El inglés ablandó la k ante e, i en ch: cheese, chin, church. El alemán no: Käse, Kinn, Kirche."
+     },
+     "of": 1
+    },
+    {
+     "y": 1240,
+     "lang": "dutch",
+     "w": "case",
+     "at": [
+      4.7,
+      52.01
+     ],
+     "place": {
+      "en": "The Low Countries",
+      "es": "Los Países Bajos"
+     },
+     "of": 1
+    },
+    {
+     "y": 1550,
+     "lang": "frisian",
+     "w": "tsiis",
+     "at": [
+      5.57,
+      53.07
+     ],
+     "place": {
+      "en": "Friesland",
+      "es": "Frisia"
+     },
+     "x": {
+      "en": "Legend has it that the rebel Grutte Pier unmasked foreigners by making them say \"green cheese\": griene tsiis.",
+      "es": "Cuenta la leyenda que el rebelde Grutte Pier descubría a los forasteros haciéndolos decir \"queso verde\": griene tsiis."
+     },
+     "of": 1
+    }
+   ],
+   "src": [
+    "M. Philippa et al., Etymologisch Woordenboek van het Nederlands, kaas",
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Käse",
+    "Fries Museum, Grutte Pier"
+   ]
+  },
+  {
+   "id": "mile",
+   "icon": "📏",
+   "kind": "loan",
+   "name": {
+    "en": "mile",
+    "es": "milla",
+    "pt": "milha",
+    "fr": "mille",
+    "de": "Meile"
+   },
+   "story": {
+    "en": "A thousand double steps of a Roman soldier: mille passuum, about 1,480 metres. In the plural it was milia, and the Germanic peoples took that plural for the name of one thing. Then every country stretched it as it liked. The English mile grew a little, the German one reached some 7.5 kilometres, the Swedish one passed ten. When Sweden went metric it could not part with its mil, so it made it exactly 10 kilometres.",
+    "es": "Mil pasos dobles de un soldado romano: mille passuum, unos 1480 metros. En plural era milia, y los pueblos germánicos tomaron ese plural como nombre de una sola cosa. Después cada país la estiró a su gusto. La milla inglesa creció un poco, la alemana llegó a unos 7,5 kilómetros y la sueca pasó de diez. Cuando Suecia adoptó el sistema métrico no quiso despedirse de su mil, y la dejó en 10 kilómetros exactos."
+   },
+   "stops": [
+    {
+     "y": -120,
+     "lang": "latin",
+     "w": "milia (passuum)",
+     "at": [
+      12.48,
+      41.89
+     ],
+     "place": {
+      "en": "Rome, the milestones",
+      "es": "Roma, los miliarios"
+     },
+     "means": {
+      "en": "a thousand double steps",
+      "es": "mil pasos dobles"
+     }
+    },
+    {
+     "y": 790,
+     "lang": "english",
+     "w": "mīl",
+     "at": [
+      -2.5,
+      52.1
+     ],
+     "place": {
+      "en": "England",
+      "es": "Inglaterra"
+     },
+     "means": {
+      "en": "a mile, of no fixed length",
+      "es": "una milla, sin medida fija"
+     }
+    },
+    {
+     "y": 850,
+     "lang": "german",
+     "w": "mīla",
+     "at": [
+      6.96,
+      50.94
+     ],
+     "place": {
+      "en": "The Rhineland",
+      "es": "Renania"
+     },
+     "means": {
+      "en": "mile",
+      "es": "milla"
+     },
+     "x": {
+      "en": "A German mile was later about an hour and a half on foot.",
+      "es": "Una milla alemana llegó a ser hora y media de camino a pie."
+     },
+     "of": 0
+    },
+    {
+     "y": 1150,
+     "lang": "norse",
+     "w": "míla",
+     "at": [
+      12.6,
+      55.9
+     ],
+     "place": {
+      "en": "Scandinavia",
+      "es": "Escandinavia"
+     },
+     "x": {
+      "en": "It took the place of the old northern measure, the rǫst: the way from one rest to the next.",
+      "es": "Ocupó el lugar de la vieja medida del norte, la rǫst: lo que se andaba de un descanso a otro."
+     },
+     "of": 1
+    },
+    {
+     "y": 1250,
+     "lang": "spanish",
+     "w": "milla",
+     "at": [
+      -3.7,
+      42.34
+     ],
+     "place": {
+      "en": "Castile",
+      "es": "Castilla"
+     },
+     "x": {
+      "en": "On land Spain preferred the league, legua, a word from Gaul. The mile stayed with the sailors.",
+      "es": "En tierra, España prefirió la legua, palabra venida de la Galia. La milla se quedó con los marinos."
+     },
+     "of": 0
+    },
+    {
+     "y": 1593,
+     "lang": "english",
+     "w": "mile",
+     "at": [
+      -0.13,
+      51.5
+     ],
+     "place": {
+      "en": "Westminster, an Act of Parliament",
+      "es": "Westminster, una ley del Parlamento"
+     },
+     "means": {
+      "en": "5,280 feet, 1,609 metres",
+      "es": "5280 pies, 1609 metros"
+     },
+     "x": {
+      "en": "Made to hold exactly eight furlongs, a furlong being a furrow's length, so no field had to be measured again.",
+      "es": "Se ajustó a ocho furlongs (un furlong es el largo de un surco) para no tener que volver a medir los campos."
+     },
+     "of": 1
+    },
+    {
+     "y": 1889,
+     "lang": "swedish",
+     "w": "mil",
+     "at": [
+      18.07,
+      59.33
+     ],
+     "place": {
+      "en": "Stockholm",
+      "es": "Estocolmo"
+     },
+     "means": {
+      "en": "10 kilometres",
+      "es": "10 kilómetros"
+     },
+     "x": {
+      "en": "Swedes and Norwegians still count long trips and petrol by the mil.",
+      "es": "Suecos y noruegos todavía cuentan en mil los viajes largos y la gasolina."
+     },
+     "of": 3
+    }
+   ],
+   "src": [
+    "M. Philippa et al., Etymologisch Woordenboek van het Nederlands, mijl",
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Meile",
+    "Svenska Akademiens ordbok, mil"
+   ]
+  },
+  {
+   "id": "king",
+   "icon": "👑",
+   "kind": "loan",
+   "name": {
+    "en": "king",
+    "es": "rey",
+    "pt": "rei",
+    "fr": "roi",
+    "de": "König"
+   },
+   "story": {
+    "en": "The first Germanic kings were men of a good family: *kuningaz comes from *kunją, kin. In Finland the word fell into a sort of freezer: kuningas still has the ancient ending, -as, that English and German lost long ago. The Slavs took it too and made it knyaz, prince. In Poland the prince's title was given to priests, out of respect, and in Lithuania kunigas is simply the priest.",
+    "es": "Los primeros reyes germánicos eran hombres de buena familia: *kuningaz viene de *kunją, parentela. En Finlandia la palabra quedó como en un congelador: kuningas conserva la antigua terminación, -as, que el inglés y el alemán perdieron hace mucho. Los eslavos también la tomaron e hicieron de ella kniaz, príncipe. En Polonia, el título del príncipe se les dio por respeto a los sacerdotes, y en Lituania kunigas es, sin más, el cura."
+   },
+   "stops": [
+    {
+     "y": 100,
+     "lang": "germanic-early",
+     "w": "*kuningaz",
+     "at": [
+      12.0,
+      55.7
+     ],
+     "place": {
+      "en": "Southern Scandinavia",
+      "es": "El sur de Escandinavia"
+     },
+     "means": {
+      "en": "man of a noble family, ruler",
+      "es": "hombre de familia noble, jefe"
+     }
+    },
+    {
+     "y": 250,
+     "lang": "finnish",
+     "w": "kuningas",
+     "at": [
+      22.27,
+      60.45
+     ],
+     "place": {
+      "en": "The coast of Finland",
+      "es": "La costa de Finlandia"
+     },
+     "means": {
+      "en": "king",
+      "es": "rey"
+     },
+     "x": {
+      "en": "Finnish hardly touches its loans: *hrengaz, ring, is still rengas.",
+      "es": "El finés casi no toca lo que le prestan: *hrengaz, anillo, sigue siendo rengas."
+     }
+    },
+    {
+     "y": 870,
+     "lang": "church-slavonic",
+     "w": "kŭnędzĭ",
+     "native": "кънѧѕь",
+     "at": [
+      17.1,
+      48.8
+     ],
+     "place": {
+      "en": "Great Moravia",
+      "es": "Gran Moravia"
+     },
+     "means": {
+      "en": "prince",
+      "es": "príncipe"
+     },
+     "of": 0
+    },
+    {
+     "y": 890,
+     "lang": "english",
+     "w": "cyning",
+     "at": [
+      -1.31,
+      51.06
+     ],
+     "place": {
+      "en": "Winchester, Alfred's court",
+      "es": "Winchester, la corte de Alfredo"
+     },
+     "means": {
+      "en": "king",
+      "es": "rey"
+     },
+     "of": 0
+    },
+    {
+     "y": 1100,
+     "lang": "russian",
+     "w": "knyaz",
+     "native": "князь",
+     "at": [
+      30.52,
+      50.45
+     ],
+     "place": {
+      "en": "Kyiv",
+      "es": "Kiev"
+     },
+     "means": {
+      "en": "prince",
+      "es": "príncipe"
+     },
+     "x": {
+      "en": "The rulers of Kyiv, Novgorod and Moscow were princes, knyaz. The greater title was tsar.",
+      "es": "Los señores de Kiev, Nóvgorod y Moscú eran príncipes, kniaz. El título mayor era zar."
+     },
+     "of": 2
+    },
+    {
+     "y": 1400,
+     "lang": "polish",
+     "w": "ksiądz",
+     "at": [
+      19.94,
+      50.06
+     ],
+     "place": {
+      "en": "Kraków",
+      "es": "Cracovia"
+     },
+     "means": {
+      "en": "prince; then priest",
+      "es": "príncipe; después, sacerdote"
+     },
+     "x": {
+      "en": "The prince is now książę, once the \"little prince\", the ruler's son.",
+      "es": "El príncipe es hoy książę, antes el \"principito\", el hijo del señor."
+     },
+     "of": 2
+    },
+    {
+     "y": 1550,
+     "lang": "lithuanian",
+     "w": "kunigas",
+     "at": [
+      20.5,
+      54.71
+     ],
+     "place": {
+      "en": "Königsberg, the first Lithuanian books",
+      "es": "Königsberg, los primeros libros lituanos"
+     },
+     "means": {
+      "en": "priest",
+      "es": "sacerdote"
+     },
+     "x": {
+      "en": "A later loan, from the Germans. It first meant lord; a duke is a kunigaikštis, from the same word.",
+      "es": "Préstamo posterior, de los alemanes. Primero quiso decir señor; un duque es un kunigaikštis, de la misma palabra."
+     },
+     "of": 0
+    }
+   ],
+   "src": [
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, König",
+    "M. Philippa et al., Etymologisch Woordenboek van het Nederlands, koning",
+    "M. Vasmer, Russisches etymologisches Wörterbuch, князь"
+   ]
+  },
+  {
+   "id": "tsar",
+   "icon": "🦅",
+   "kind": "loan",
+   "name": {
+    "en": "tsar",
+    "es": "zar",
+    "pt": "czar",
+    "fr": "tsar",
+    "de": "Zar"
+   },
+   "story": {
+    "en": "A surname that became a throne. Every ruler of Rome called himself Caesar, so the neighbours took it for the word for emperor. The Germanic peoples learnt it so early that they kept the old sound, KAI-sar: Kaiser. The Slavs shortened cěsarĭ to tsar. Bulgaria's ruler bore it first, then Moscow's, when Rome and Constantinople had fallen. It is probably the most successful family name in history.",
+    "es": "Un apellido que se volvió trono. Todos los que mandaban en Roma se llamaban César, y los vecinos creyeron que así se decía emperador. Los pueblos germánicos lo aprendieron tan pronto que conservaron el sonido antiguo, káisar: Kaiser. Los eslavos acortaron cěsarĭ en zar. El primero en llevarlo fue el soberano de Bulgaria, y luego el de Moscú, cuando Roma y Constantinopla ya habían caído. Quizá sea el apellido con más éxito de la historia."
+   },
+   "stops": [
+    {
+     "y": -44,
+     "lang": "latin",
+     "w": "Caesar",
+     "at": [
+      12.48,
+      41.89
+     ],
+     "place": {
+      "en": "Rome",
+      "es": "Roma"
+     },
+     "means": {
+      "en": "the family name of Julius Caesar",
+      "es": "el apellido de Julio César"
+     }
+    },
+    {
+     "y": 10,
+     "lang": "greek",
+     "w": "Kaîsar",
+     "native": "Καῖσαρ",
+     "at": [
+      28.0,
+      39.0
+     ],
+     "place": {
+      "en": "The Greek cities of Asia",
+      "es": "Las ciudades griegas de Asia"
+     },
+     "means": {
+      "en": "the emperor",
+      "es": "el emperador"
+     },
+     "x": {
+      "en": "\"Render unto Caesar\": the Gospels use it for whoever rules in Rome.",
+      "es": "\"Den al César lo que es del César\": los Evangelios llaman así a quien mande en Roma."
+     }
+    },
+    {
+     "y": 360,
+     "lang": "gothic",
+     "w": "kaisar",
+     "native": "𐌺𐌰𐌹𐍃𐌰𐍂",
+     "at": [
+      25.61,
+      43.22
+     ],
+     "place": {
+      "en": "Nicopolis, Wulfila's Bible",
+      "es": "Nicópolis, la Biblia de Wulfila"
+     }
+    },
+    {
+     "y": 800,
+     "lang": "german",
+     "w": "keisar",
+     "at": [
+      6.08,
+      50.78
+     ],
+     "place": {
+      "en": "Aachen, Charlemagne's court",
+      "es": "Aquisgrán, la corte de Carlomagno"
+     },
+     "x": {
+      "en": "Borrowed centuries before this, perhaps in Caesar's own lifetime: it may be the oldest Latin word in German.",
+      "es": "Se tomó siglos antes, quizá en vida del propio César: puede ser la palabra latina más antigua del alemán."
+     },
+     "of": 0
+    },
+    {
+     "y": 890,
+     "lang": "church-slavonic",
+     "w": "cěsarĭ",
+     "native": "цѣсарь",
+     "at": [
+      26.8,
+      43.14
+     ],
+     "place": {
+      "en": "Preslav, the first Slavic books",
+      "es": "Preslav, los primeros libros eslavos"
+     },
+     "means": {
+      "en": "emperor, king",
+      "es": "emperador, rey"
+     },
+     "of": 2,
+     "sure": false,
+     "x": {
+      "en": "Perhaps from the Goths, perhaps from Greek: scholars disagree.",
+      "es": "Quizá de los godos, quizá del griego: no hay acuerdo."
+     }
+    },
+    {
+     "y": 913,
+     "lang": "bulgarian",
+     "w": "tsar",
+     "native": "цар",
+     "at": [
+      28.98,
+      41.01
+     ],
+     "place": {
+      "en": "Simeon at the gates of Constantinople",
+      "es": "Simeón ante Constantinopla"
+     },
+     "means": {
+      "en": "ruler of the Bulgarians",
+      "es": "soberano de los búlgaros"
+     }
+    },
+    {
+     "y": 1453,
+     "lang": "turkish",
+     "w": "Kayser-i Rûm",
+     "at": [
+      28.95,
+      41.01
+     ],
+     "place": {
+      "en": "Istanbul, Mehmed II",
+      "es": "Estambul, Mehmed II"
+     },
+     "means": {
+      "en": "emperor of Rome",
+      "es": "emperador de Roma"
+     },
+     "x": {
+      "en": "Having taken Constantinople, the sultan also took its title: he too was Caesar of Rome.",
+      "es": "Tras tomar Constantinopla, el sultán tomó también el título: él era ahora el César de Roma."
+     },
+     "of": 1
+    },
+    {
+     "y": 1547,
+     "lang": "russian",
+     "w": "tsar",
+     "native": "царь",
+     "at": [
+      37.62,
+      55.75
+     ],
+     "place": {
+      "en": "Moscow, Ivan IV is crowned",
+      "es": "Moscú, coronación de Iván IV"
+     },
+     "means": {
+      "en": "ruler of Russia",
+      "es": "soberano de Rusia"
+     },
+     "of": 4
+    },
+    {
+     "y": 1555,
+     "lang": "english",
+     "w": "czar",
+     "at": [
+      -0.13,
+      51.51
+     ],
+     "place": {
+      "en": "London, merchants back from Moscow",
+      "es": "Londres, mercaderes de vuelta de Moscú"
+     },
+     "x": {
+      "en": "The odd cz comes from a book in Latin by Herberstein, an Austrian envoy, printed in 1549.",
+      "es": "La rara cz viene de un libro en latín de Herberstein, embajador austriaco, impreso en 1549."
+     }
+    }
+   ],
+   "src": [
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Kaiser, Zar",
+    "Trésor de la langue française informatisé, tsar"
+   ]
+  },
+  {
+   "id": "ski",
+   "icon": "⛷️",
+   "kind": "loan",
+   "name": {
+    "en": "ski",
+    "es": "esquí",
+    "pt": "esqui",
+    "fr": "ski",
+    "de": "Ski"
+   },
+   "story": {
+    "en": "In Norse skíð was a piece of split wood, for the fire or for the foot. English has the same word in its old shide, German in Scheit, a log. For thousands of years northern people crossed the snow on such boards, but the rest of Europe only took them up when Norwegians made a sport of it. Slalom is theirs as well: slalåm, a track down a gentle slope, in the speech of Telemark.",
+    "es": "En nórdico, skíð era un trozo de madera partida, para el fuego o para el pie. El alemán tiene la misma palabra en Scheit, leño. Durante miles de años, la gente del norte cruzó la nieve sobre tablas así, pero el resto de Europa no las adoptó hasta que los noruegos hicieron de ellas un deporte. También es suyo el eslalon: slalåm, huella por una ladera suave, en el habla de Telemark."
+   },
+   "stops": [
+    {
+     "y": 1000,
+     "lang": "norse",
+     "w": "skíð",
+     "at": [
+      10.4,
+      63.43
+     ],
+     "place": {
+      "en": "Trøndelag",
+      "es": "Trøndelag"
+     },
+     "means": {
+      "en": "split piece of wood; snow shoe",
+      "es": "trozo de madera partida; tabla de nieve"
+     }
+    },
+    {
+     "y": 1700,
+     "lang": "norwegian",
+     "w": "ski",
+     "at": [
+      8.6,
+      59.55
+     ],
+     "place": {
+      "en": "Telemark",
+      "es": "Telemark"
+     },
+     "means": {
+      "en": "board for the snow",
+      "es": "tabla para la nieve"
+     },
+     "x": {
+      "en": "In Norwegian it sounds like \"shee\". Hence the German spelling Schi, and the Italian one, sci.",
+      "es": "En noruego suena \"shi\". De ahí la grafía alemana Schi, y la italiana, sci."
+     }
+    },
+    {
+     "y": 1755,
+     "lang": "english",
+     "w": "ski",
+     "at": [
+      -0.13,
+      51.51
+     ],
+     "place": {
+      "en": "London, a book about Norway",
+      "es": "Londres, un libro sobre Noruega"
+     },
+     "x": {
+      "en": "A curiosity from abroad. The sport came with Norwegians and British tourists, over a century later.",
+      "es": "Una curiosidad de tierras lejanas. El deporte llegó más de un siglo después, con noruegos y turistas británicos."
+     }
+    },
+    {
+     "y": 1810,
+     "lang": "german",
+     "w": "Ski",
+     "at": [
+      13.4,
+      52.52
+     ],
+     "place": {
+      "en": "Germany",
+      "es": "Alemania"
+     },
+     "of": 1
+    },
+    {
+     "y": 1842,
+     "lang": "french",
+     "w": "skie, ski",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris, an illustrated magazine",
+      "es": "París, una revista ilustrada"
+     },
+     "of": 1
+    },
+    {
+     "y": 1901,
+     "lang": "italian",
+     "w": "sci",
+     "at": [
+      7.69,
+      45.07
+     ],
+     "place": {
+      "en": "Turin, Italy's first ski club",
+      "es": "Turín, el primer club de esquí de Italia"
+     },
+     "of": 1
+    },
+    {
+     "y": 1907,
+     "lang": "spanish",
+     "w": "esquí",
+     "at": [
+      2.17,
+      41.39
+     ],
+     "place": {
+      "en": "Barcelona, a magazine",
+      "es": "Barcelona, una revista"
+     },
+     "x": {
+      "en": "Spanish does not start a word with sk: it puts an e before it, as in escuela and estrés.",
+      "es": "El español no empieza palabras con sk: les pone una e delante, como en escuela y estrés."
+     },
+     "of": 4
+    }
+   ],
+   "src": [
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Ski, Slalom",
+    "Trésor de la langue française informatisé, ski, slalom",
+    "Real Academia Española, Diccionario histórico de la lengua española, esquí"
+   ]
+  },
+  {
+   "id": "cookie",
+   "icon": "🍪",
+   "kind": "loan",
+   "name": {
+    "en": "cookie",
+    "es": "galleta",
+    "pt": "biscoito",
+    "fr": "biscuit",
+    "de": "Keks"
+   },
+   "story": {
+    "en": "Dutch bakers made koek, cake, and its little one, koekje. The Dutch of New York handed it to their English neighbours along with boss, from baas, master. Britain went on saying biscuit, baked twice, and the ocean lies between the two words. Since 1994 it is also the little file a web page leaves with you, and in that sense it has gone round the world. German Keks is a cousin: English cakes, taken for one cake.",
+    "es": "Los panaderos neerlandeses hacían koek, pastel, y el pequeño, koekje. Los neerlandeses de Nueva York les pasaron la palabra a sus vecinos ingleses, junto con boss, jefe, que viene de baas, amo. Inglaterra siguió diciendo biscuit, dos veces horneado, y el océano quedó en medio de las dos palabras. Desde 1994 es también el archivito que te deja una página web, y con ese sentido dio la vuelta al mundo. El alemán Keks es primo: el inglés cakes, tomado por un solo pastel."
+   },
+   "stops": [
+    {
+     "y": 1285,
+     "lang": "dutch",
+     "w": "coekelkin",
+     "at": [
+      3.22,
+      51.21
+     ],
+     "place": {
+      "en": "Flanders",
+      "es": "Flandes"
+     },
+     "means": {
+      "en": "a little cake",
+      "es": "un pastelito"
+     },
+     "x": {
+      "en": "\"Mac mi een coekelkin\", make me a little cake, says a Flemish text.",
+      "es": "\"Mac mi een coekelkin\", hazme un pastelito, dice un texto flamenco."
+     }
+    },
+    {
+     "y": 1701,
+     "lang": "scots",
+     "w": "cuckie",
+     "at": [
+      -3.19,
+      55.95
+     ],
+     "place": {
+      "en": "Edinburgh",
+      "es": "Edimburgo"
+     },
+     "means": {
+      "en": "a plain bun",
+      "es": "un panecillo sencillo"
+     },
+     "x": {
+      "en": "In Scotland a cookie is still a bun. Dictionaries think it is the same Dutch word, come over the North Sea.",
+      "es": "En Escocia una cookie sigue siendo un panecillo. Se cree que es la misma palabra neerlandesa, llegada por el mar del Norte."
+     },
+     "sure": false
+    },
+    {
+     "y": 1703,
+     "lang": "english",
+     "w": "cookie",
+     "at": [
+      -74.01,
+      40.7
+     ],
+     "place": {
+      "en": "New York, once New Amsterdam",
+      "es": "Nueva York, antes Nueva Ámsterdam"
+     },
+     "means": {
+      "en": "a small flat cake",
+      "es": "una galleta"
+     },
+     "x": {
+      "en": "The earliest are said to be 800 cookies for a funeral.",
+      "es": "Se dice que las primeras fueron 800 cookies para un funeral."
+     },
+     "of": 0
+    },
+    {
+     "y": 1796,
+     "lang": "english",
+     "w": "cookie",
+     "at": [
+      -72.68,
+      41.76
+     ],
+     "place": {
+      "en": "Hartford, American Cookery",
+      "es": "Hartford, American Cookery"
+     },
+     "x": {
+      "en": "Amelia Simmons puts it in the first cookbook written by an American.",
+      "es": "Amelia Simmons la pone en el primer recetario escrito por una estadounidense."
+     }
+    },
+    {
+     "y": 1994,
+     "lang": "english",
+     "w": "cookie",
+     "at": [
+      -122.08,
+      37.39
+     ],
+     "place": {
+      "en": "Mountain View, California",
+      "es": "Mountain View, California"
+     },
+     "means": {
+      "en": "a small file left by a web page",
+      "es": "un archivito que deja una página web"
+     },
+     "x": {
+      "en": "Lou Montulli took it from programmers' slang, magic cookie: a scrap of data passed back unchanged.",
+      "es": "Lou Montulli la tomó de la jerga de los programadores, magic cookie: un dato que va y vuelve sin cambios."
+     }
+    },
+    {
+     "y": 2000,
+     "lang": "spanish",
+     "w": "cookie",
+     "at": [
+      -99.13,
+      19.43
+     ],
+     "place": {
+      "en": "Mexico City",
+      "es": "Ciudad de México"
+     },
+     "x": {
+      "en": "Spanish eats galletas and accepts cookies.",
+      "es": "En español las galletas se comen y las cookies se aceptan."
+     }
+    }
+   ],
+   "src": [
+    "M. Philippa et al., Etymologisch Woordenboek van het Nederlands, koek",
+    "Dictionaries of the Scots Language, cookie",
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Keks"
+   ]
+  },
+  {
+   "id": "yacht",
+   "icon": "⛵",
+   "kind": "loan",
+   "name": {
+    "en": "yacht",
+    "es": "yate",
+    "pt": "iate",
+    "fr": "yacht",
+    "de": "Jacht"
+   },
+   "story": {
+    "en": "To the Dutch a jacht was a hunt, and a jachtschip a ship quick enough for one: it carried messages, spied on fleets, chased smugglers. In 1660 Amsterdam gave one to Charles II of England. Soon the king was racing his brother's yachts, and the hunter became a toy for kings. The English kept a spelling nobody can pronounce by looking at it; Spanish wrote down what it heard: yate.",
+    "es": "Para los neerlandeses, jacht era la caza, y un jachtschip, un barco lo bastante veloz para cazar: llevaba mensajes, espiaba flotas, perseguía contrabandistas. En 1660, Ámsterdam le regaló uno a Carlos II de Inglaterra. Pronto el rey hacía carreras contra los yates de su hermano, y el cazador se volvió juguete de reyes. El inglés conservó una ortografía que no dice cómo se pronuncia; el español escribió lo que oía: yate."
+   },
+   "stops": [
+    {
+     "y": 1528,
+     "lang": "dutch",
+     "w": "jacht",
+     "at": [
+      3.61,
+      51.5
+     ],
+     "place": {
+      "en": "Middelburg, in Zeeland",
+      "es": "Middelburg, en Zelanda"
+     },
+     "means": {
+      "en": "a fast ship for scouting",
+      "es": "un barco rápido para explorar"
+     }
+    },
+    {
+     "y": 1557,
+     "lang": "english",
+     "w": "yeaghe",
+     "at": [
+      31.1,
+      70.37
+     ],
+     "place": {
+      "en": "Off Lapland, an English captain",
+      "es": "Frente a Laponia, un capitán inglés"
+     },
+     "x": {
+      "en": "Stephen Burrough, searching for lost ships in the Arctic, meets \"three or foure Norway yeaghes\".",
+      "es": "Stephen Burrough, que busca barcos perdidos en el Ártico, se topa con \"three or foure Norway yeaghes\"."
+     }
+    },
+    {
+     "y": 1570,
+     "lang": "french",
+     "w": "iachte",
+     "at": [
+      2.38,
+      51.04
+     ],
+     "place": {
+      "en": "Flanders",
+      "es": "Flandes"
+     },
+     "means": {
+      "en": "a small warship",
+      "es": "un barco de guerra pequeño"
+     },
+     "of": 0
+    },
+    {
+     "y": 1590,
+     "lang": "german",
+     "w": "Jacht",
+     "at": [
+      9.99,
+      53.55
+     ],
+     "place": {
+      "en": "Hamburg",
+      "es": "Hamburgo"
+     },
+     "of": 0
+    },
+    {
+     "y": 1660,
+     "lang": "english",
+     "w": "yacht",
+     "at": [
+      -0.01,
+      51.48
+     ],
+     "place": {
+      "en": "Greenwich, the royal yacht Mary",
+      "es": "Greenwich, el yate real Mary"
+     },
+     "means": {
+      "en": "a ship for pleasure",
+      "es": "un barco de recreo"
+     },
+     "x": {
+      "en": "In 1661 Charles raced his brother to Gravesend and back for 100 pounds. He lost on the way out and won on the way home.",
+      "es": "En 1661, Carlos corrió contra su hermano hasta Gravesend y de vuelta por 100 libras. Perdió a la ida y ganó al regreso."
+     },
+     "of": 1
+    },
+    {
+     "y": 1700,
+     "lang": "russian",
+     "w": "yakhta",
+     "native": "яхта",
+     "at": [
+      30.32,
+      59.94
+     ],
+     "place": {
+      "en": "Russia of Peter the Great",
+      "es": "La Rusia de Pedro el Grande"
+     },
+     "x": {
+      "en": "Peter learnt shipbuilding in the Dutch yards, and many Russian words of the sea are Dutch.",
+      "es": "Pedro aprendió a construir barcos en los astilleros neerlandeses, y muchas palabras rusas de mar son neerlandesas."
+     },
+     "of": 0
+    },
+    {
+     "y": 1850,
+     "lang": "spanish",
+     "w": "yate",
+     "at": [
+      -3.8,
+      43.46
+     ],
+     "place": {
+      "en": "The ports of Spain",
+      "es": "Los puertos de España"
+     },
+     "means": {
+      "en": "a pleasure boat, usually a grand one",
+      "es": "un barco de recreo, por lo general lujoso"
+     },
+     "of": 4
+    }
+   ],
+   "src": [
+    "M. Philippa et al., Etymologisch Woordenboek van het Nederlands, jacht",
+    "Trésor de la langue française informatisé, yacht",
+    "J. Evelyn, Diary, 1 October 1661",
+    "Diccionario de la lengua española, yate"
+   ]
+  },
+  {
+   "id": "boulevard",
+   "icon": "🌳",
+   "kind": "loan",
+   "name": {
+    "en": "boulevard",
+    "es": "bulevar",
+    "pt": "bulevar",
+    "fr": "boulevard",
+    "de": "Boulevard"
+   },
+   "story": {
+    "en": "In Flanders a bolwerc was a rampart of thick logs and earth. French soldiers bent it into bolevers and boulevard. In 1670 Louis XIV, sure of his frontiers, had the walls of Paris pulled down and trees planted along the line; Parisians strolled there and went on calling it the boulevard. So a fortress became the smartest street in town. The older sense lives on in bulwark and baluarte.",
+    "es": "En Flandes, un bolwerc era una defensa de troncos y tierra. Los soldados franceses lo torcieron en bolevers y boulevard. En 1670, Luis XIV, seguro de sus fronteras, mandó derribar las murallas de París y poner árboles en su lugar; los parisinos paseaban por ahí y lo siguieron llamando el boulevard. Así, una fortaleza se volvió la calle más elegante. El sentido antiguo sigue vivo en baluarte y en el inglés bulwark."
+   },
+   "stops": [
+    {
+     "y": 1350,
+     "lang": "dutch",
+     "w": "bolwerc",
+     "at": [
+      3.22,
+      51.21
+     ],
+     "place": {
+      "en": "Bruges",
+      "es": "Brujas"
+     },
+     "means": {
+      "en": "a rampart of logs and earth",
+      "es": "defensa de troncos y tierra"
+     }
+    },
+    {
+     "y": 1365,
+     "lang": "french",
+     "w": "bolevers",
+     "at": [
+      5.57,
+      50.64
+     ],
+     "place": {
+      "en": "Liège, a chronicle of war",
+      "es": "Lieja, una crónica de guerra"
+     },
+     "means": {
+      "en": "fortification",
+      "es": "fortificación"
+     }
+    },
+    {
+     "y": 1418,
+     "lang": "english",
+     "w": "bulwark",
+     "at": [
+      -0.13,
+      51.51
+     ],
+     "place": {
+      "en": "England",
+      "es": "Inglaterra"
+     },
+     "x": {
+      "en": "English borrowed it on its own, straight from across the North Sea, and never went through France.",
+      "es": "El inglés la tomó por su cuenta, directamente del otro lado del mar del Norte, sin pasar por Francia."
+     },
+     "of": 0
+    },
+    {
+     "y": 1453,
+     "lang": "spanish",
+     "w": "baluarte",
+     "at": [
+      -4.72,
+      41.65
+     ],
+     "place": {
+      "en": "Castile",
+      "es": "Castilla"
+     },
+     "means": {
+      "en": "bastion",
+      "es": "bastión"
+     },
+     "of": 1
+    },
+    {
+     "y": 1750,
+     "lang": "french",
+     "w": "boulevard",
+     "at": [
+      2.34,
+      48.87
+     ],
+     "place": {
+      "en": "Paris, the Grands Boulevards",
+      "es": "París, los Grands Boulevards"
+     },
+     "means": {
+      "en": "a walk with trees, where the walls were",
+      "es": "paseo con árboles donde hubo murallas"
+     },
+     "of": 1
+    },
+    {
+     "y": 1769,
+     "lang": "english",
+     "w": "boulevard",
+     "at": [
+      -0.13,
+      51.51
+     ],
+     "place": {
+      "en": "London, travellers to Paris",
+      "es": "Londres, viajeros a París"
+     },
+     "x": {
+      "en": "English now had the word twice, as wall and as walk.",
+      "es": "El inglés ya tenía la palabra dos veces: como muralla y como paseo."
+     }
+    },
+    {
+     "y": 1775,
+     "lang": "german",
+     "w": "Boulevard",
+     "at": [
+      13.4,
+      52.52
+     ],
+     "place": {
+      "en": "Berlin, travellers to Paris",
+      "es": "Berlín, viajeros a París"
+     },
+     "x": {
+      "en": "For a century it meant the ones in Paris. The gaudy papers sold in the street are still the Boulevardpresse.",
+      "es": "Durante un siglo fueron solo los de París. La prensa sensacionalista que se vende en la calle es todavía la Boulevardpresse."
+     },
+     "of": 4
+    },
+    {
+     "y": 1796,
+     "lang": "russian",
+     "w": "bulvar",
+     "native": "бульвар",
+     "at": [
+      37.6,
+      55.76
+     ],
+     "place": {
+      "en": "Moscow, Tverskoy Boulevard",
+      "es": "Moscú, el bulevar Tverskói"
+     },
+     "x": {
+      "en": "Laid out, as in Paris, where the old wall of the White City had stood.",
+      "es": "Trazado, como en París, donde había estado la vieja muralla de la Ciudad Blanca."
+     },
+     "of": 4
+    },
+    {
+     "y": 1860,
+     "lang": "spanish",
+     "w": "bulevar",
+     "at": [
+      -3.7,
+      40.42
+     ],
+     "place": {
+      "en": "Madrid",
+      "es": "Madrid"
+     },
+     "of": 4
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé, boulevard",
+    "M. Philippa et al., Etymologisch Woordenboek van het Nederlands, bolwerk, boulevard",
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Boulevard",
+    "Real Academia Española, Diccionario histórico de la lengua española, baluarte"
+   ]
+  },
+  {
+   "id": "beef",
+   "icon": "🥩",
+   "kind": "loan",
+   "name": {
+    "en": "beefsteak",
+    "es": "bistec",
+    "pt": "bife",
+    "fr": "bifteck",
+    "de": "Beefsteak"
+   },
+   "story": {
+    "en": "French lent England its ox, buef, and got it back grilled. In between came steak, a Norse word for meat roasted on a spike. Paris wrote bifteck, Mexico bistec, Buenos Aires bife. In Ivanhoe, Walter Scott jokes that beasts are Saxon while a peasant minds them and French once a lord eats them. It is too neat: for centuries beef was also the live ox, and its old plural is still beeves.",
+    "es": "El francés le prestó a Inglaterra su buey, buef, y lo recibió de vuelta a la parrilla. Por el camino se le unió steak, palabra nórdica para la carne asada en un pincho. París escribió bifteck, México bistec, Buenos Aires bife. En Ivanhoe, Walter Scott bromea con que los animales son sajones mientras los cuida un campesino y franceses cuando se los come un señor. Es demasiado redondo: durante siglos beef fue también el buey vivo."
+   },
+   "stops": [
+    {
+     "y": -50,
+     "lang": "latin",
+     "w": "bovem",
+     "at": [
+      12.48,
+      41.89
+     ],
+     "place": {
+      "en": "Rome",
+      "es": "Roma"
+     },
+     "means": {
+      "en": "ox, cow",
+      "es": "buey, vaca"
+     }
+    },
+    {
+     "y": 1130,
+     "lang": "french",
+     "w": "buef",
+     "at": [
+      0.1,
+      49.49
+     ],
+     "place": {
+      "en": "Normandy",
+      "es": "Normandía"
+     },
+     "means": {
+      "en": "ox; later also its meat",
+      "es": "buey; después, también su carne"
+     }
+    },
+    {
+     "y": 1300,
+     "lang": "english",
+     "w": "beef",
+     "at": [
+      -0.13,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "means": {
+      "en": "ox, and its meat",
+      "es": "buey, y su carne"
+     }
+    },
+    {
+     "y": 1711,
+     "lang": "english",
+     "w": "beef-steak",
+     "at": [
+      -0.12,
+      51.51
+     ],
+     "place": {
+      "en": "London, the coffee houses",
+      "es": "Londres, los cafés"
+     },
+     "means": {
+      "en": "a slice of beef for grilling",
+      "es": "una tajada de res para asar"
+     },
+     "x": {
+      "en": "Joseph Addison names a Beef-steak Club. Steak is a Viking word: Norse steik, roast meat.",
+      "es": "Joseph Addison habla de un Beef-steak Club. Steak es palabra vikinga: el nórdico steik, carne asada."
+     }
+    },
+    {
+     "y": 1735,
+     "lang": "french",
+     "w": "beeft steks",
+     "at": [
+      4.31,
+      52.08
+     ],
+     "place": {
+      "en": "The Hague, a French cookbook",
+      "es": "La Haya, un recetario francés"
+     },
+     "x": {
+      "en": "\"Beeft steks à l'angloise\", writes the cook Vincent La Chapelle. In 1807 it is at last bifteck.",
+      "es": "\"Beeft steks à l'angloise\", escribe el cocinero Vincent La Chapelle. En 1807 es por fin bifteck."
+     }
+    },
+    {
+     "y": 1800,
+     "lang": "german",
+     "w": "Beefsteak",
+     "at": [
+      13.4,
+      52.52
+     ],
+     "place": {
+      "en": "Berlin",
+      "es": "Berlín"
+     },
+     "of": 3
+    },
+    {
+     "y": 1850,
+     "lang": "italian",
+     "w": "bistecca",
+     "at": [
+      11.25,
+      43.77
+     ],
+     "place": {
+      "en": "Florence",
+      "es": "Florencia"
+     },
+     "x": {
+      "en": "Florence made it its own dish, the bistecca alla fiorentina.",
+      "es": "Florencia la hizo plato propio, la bistecca alla fiorentina."
+     },
+     "of": 3
+    },
+    {
+     "y": 1860,
+     "lang": "spanish",
+     "w": "bistec",
+     "at": [
+      -99.13,
+      19.43
+     ],
+     "place": {
+      "en": "Mexico City",
+      "es": "Ciudad de México"
+     },
+     "x": {
+      "en": "Mexico cuts it thin and puts it in tacos. Argentina and Uruguay say bife, straight from English beef.",
+      "es": "México lo corta delgado y lo pone en tacos. Argentina y Uruguay dicen bife, tomado directamente del inglés beef."
+     },
+     "of": 3
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé, bœuf, bifteck",
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Steak",
+    "Middle English Dictionary, bef",
+    "Diccionario panhispánico de dudas, bistec"
+   ]
+  },
+  {
+   "id": "budget",
+   "icon": "👜",
+   "kind": "loan",
+   "name": {
+    "en": "budget",
+    "es": "presupuesto",
+    "pt": "orçamento",
+    "fr": "budget",
+    "de": "Budget"
+   },
+   "story": {
+    "en": "The Gauls carried a bulga, a leather bag. In French the small one was a bougette, and in English a budget: tinkers and pedlars had one. In 1733 a pamphlet mocked the minister Walpole as a quack opening his bag of remedies: The Budget Opened. The joke stuck, and the bag became the nation's accounts. France took it back in the 18th century without knowing its own child. Spanish says presupuesto.",
+    "es": "Los galos llevaban una bulga, una bolsa de cuero. En francés, la chica era una bougette, y en inglés un budget: la usaban hojalateros y vendedores ambulantes. En 1733, un folleto se burló del ministro Walpole pintándolo como un charlatán que abre su bolsa de remedios: The Budget Opened. La broma pegó, y la bolsa pasó a ser las cuentas del país. Francia la recuperó en el siglo XVIII sin reconocer a su propia hija."
+   },
+   "stops": [
+    {
+     "y": -150,
+     "lang": "gaulish",
+     "w": "bulga",
+     "at": [
+      4.04,
+      46.92
+     ],
+     "place": {
+      "en": "Bibracte, in Gaul",
+      "es": "Bibracte, en la Galia"
+     },
+     "means": {
+      "en": "a leather bag",
+      "es": "una bolsa de cuero"
+     },
+     "x": {
+      "en": "Irish has a sister word, bolg: a bag, and also the belly.",
+      "es": "El irlandés tiene una palabra hermana, bolg: bolsa, y también panza."
+     }
+    },
+    {
+     "y": -120,
+     "lang": "latin",
+     "w": "bulga",
+     "at": [
+      12.48,
+      41.89
+     ],
+     "place": {
+      "en": "Rome, the poet Lucilius",
+      "es": "Roma, el poeta Lucilio"
+     },
+     "x": {
+      "en": "Lucilius already jokes with it: he uses it for the belly.",
+      "es": "Lucilio ya hace chistes con ella: la usa para la panza."
+     }
+    },
+    {
+     "y": 1190,
+     "lang": "french",
+     "w": "bougette",
+     "at": [
+      6.18,
+      49.12
+     ],
+     "place": {
+      "en": "Lorraine",
+      "es": "Lorena"
+     },
+     "means": {
+      "en": "a small travelling bag",
+      "es": "una bolsa pequeña de viaje"
+     }
+    },
+    {
+     "y": 1432,
+     "lang": "english",
+     "w": "bowgette",
+     "at": [
+      -0.13,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "means": {
+      "en": "a pouch, a wallet",
+      "es": "una bolsa, un zurrón"
+     }
+    },
+    {
+     "y": 1733,
+     "lang": "english",
+     "w": "budget",
+     "at": [
+      -0.12,
+      51.51
+     ],
+     "place": {
+      "en": "London, a pamphlet against Walpole",
+      "es": "Londres, un folleto contra Walpole"
+     },
+     "means": {
+      "en": "the State's plan for its money",
+      "es": "el plan del Estado para su dinero"
+     }
+    },
+    {
+     "y": 1764,
+     "lang": "french",
+     "w": "budget",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "x": {
+      "en": "In 1798 a journalist complained: don't our deputies know that a budget is only a bougette, a leather pouch?",
+      "es": "En 1798, un periodista protestó: ¿no saben los diputados que un budget no es más que una bougette, una bolsa de cuero?"
+     }
+    },
+    {
+     "y": 1780,
+     "lang": "german",
+     "w": "Budget",
+     "at": [
+      13.4,
+      52.52
+     ],
+     "place": {
+      "en": "Berlin",
+      "es": "Berlín"
+     },
+     "x": {
+      "en": "From English; but Germans soon said it the French way, and still do.",
+      "es": "Del inglés; pero los alemanes pronto la pronunciaron a la francesa, y así siguen."
+     },
+     "of": 4
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé, budget, bougette, bouge",
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Budget",
+    "The Budget Opened, London, 1733"
+   ]
+  },
+  {
+   "id": "flirt",
+   "icon": "😉",
+   "kind": "loan",
+   "name": {
+    "en": "flirt",
+    "es": "coqueteo",
+    "pt": "flerte",
+    "fr": "flirt",
+    "de": "Flirt"
+   },
+   "story": {
+    "en": "A pretty tale says that flirt is French: conter fleurette, to whisper little flowers. No text shows it, and the great French dictionary itself sends the word back to London. In the 16th century to flirt was to flick something away with a finger, or to sneer: a quick sound for a quick gesture. Fans flirted, birds flirted, and by the 18th century so did hearts that never settled. Then Europe borrowed it.",
+    "es": "Un cuento bonito dice que flirt es francés: conter fleurette, susurrar florecitas. Ningún texto lo prueba, y el gran diccionario francés manda la palabra de regreso a Londres. En el siglo XVI, to flirt era lanzar algo de un golpecito con el dedo, o hacer una mueca de burla: un sonido rápido para un gesto rápido. Hacían flirt los abanicos y los pájaros, y en el siglo XVIII, los corazones que no se decidían. Después Europa la pidió prestada."
+   },
+   "stops": [
+    {
+     "y": 1553,
+     "lang": "english",
+     "w": "flurt",
+     "at": [
+      -0.13,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "means": {
+      "en": "to sneer; to flick with a finger",
+      "es": "burlarse; lanzar con el dedo"
+     }
+    },
+    {
+     "y": 1750,
+     "lang": "english",
+     "w": "flirt",
+     "at": [
+      -2.36,
+      51.38
+     ],
+     "place": {
+      "en": "The ballrooms of England",
+      "es": "Los salones de baile de Inglaterra"
+     },
+     "means": {
+      "en": "to play at love",
+      "es": "jugar al amor"
+     }
+    },
+    {
+     "y": 1855,
+     "lang": "french",
+     "w": "flirter",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris, a theatre critic",
+      "es": "París, un crítico de teatro"
+     },
+     "x": {
+      "en": "The noun, un flirt, follows in 1879. It can be the game or the person you play it with.",
+      "es": "El sustantivo, un flirt, llega en 1879. Puede ser el juego o la persona con quien se juega."
+     }
+    },
+    {
+     "y": 1890,
+     "lang": "german",
+     "w": "flirten",
+     "at": [
+      13.4,
+      52.52
+     ],
+     "place": {
+      "en": "Berlin",
+      "es": "Berlín"
+     },
+     "x": {
+      "en": "It pushed out older German words such as schäkern and liebäugeln, to make loving eyes.",
+      "es": "Desplazó a palabras alemanas como schäkern y liebäugeln, hacer ojitos."
+     },
+     "of": 1
+    },
+    {
+     "y": 1900,
+     "lang": "spanish",
+     "w": "flirtear",
+     "at": [
+      -3.7,
+      40.42
+     ],
+     "place": {
+      "en": "Madrid",
+      "es": "Madrid"
+     },
+     "x": {
+      "en": "Spanish had plenty of its own: coquetear, and in Mexico ligar and echar los perros.",
+      "es": "El español ya tenía de sobra: coquetear y, en México, ligar y echar los perros."
+     },
+     "of": 1
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé, flirter, flirt",
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, flirten",
+    "Diccionario de la lengua española, flirtear"
+   ]
+  },
+  {
+   "id": "sport",
+   "icon": "⚽",
+   "kind": "loan",
+   "name": {
+    "en": "sport",
+    "es": "deporte",
+    "pt": "esporte",
+    "fr": "sport",
+    "de": "Sport"
+   },
+   "story": {
+    "en": "In Old French desport was whatever carries your mind away: talk, music, a stroll. English took it as disport, bit off the first syllable and made it sport, a pastime, then the hunt and the race. In 1828 it came home to Paris as an English novelty. Spain had its own deporte, a pastime, long asleep in old books: around 1900 writers woke it up to translate sport.",
+    "es": "En francés antiguo, desport era todo lo que se lleva lejos los pensamientos: la charla, la música, un paseo. El inglés la tomó con la forma disport, le mordió la primera sílaba y quedó sport, pasatiempo, y después la caza y las carreras. En 1828 volvió a París como novedad inglesa. España tenía su propio deporte, pasatiempo, dormido en los libros viejos: hacia 1900, los escritores lo despertaron para traducir sport."
+   },
+   "stops": [
+    {
+     "y": -50,
+     "lang": "latin",
+     "w": "deportare",
+     "at": [
+      12.48,
+      41.89
+     ],
+     "place": {
+      "en": "Rome",
+      "es": "Roma"
+     },
+     "means": {
+      "en": "to carry away",
+      "es": "llevarse lejos"
+     }
+    },
+    {
+     "y": 1150,
+     "lang": "french",
+     "w": "desport",
+     "at": [
+      0.34,
+      46.58
+     ],
+     "place": {
+      "en": "Poitou, the Romance of Thebes",
+      "es": "Poitou, la Novela de Tebas"
+     },
+     "means": {
+      "en": "amusement, delight",
+      "es": "diversión, placer"
+     }
+    },
+    {
+     "y": 1303,
+     "lang": "english",
+     "w": "disport",
+     "at": [
+      -0.13,
+      51.51
+     ],
+     "place": {
+      "en": "England",
+      "es": "Inglaterra"
+     },
+     "means": {
+      "en": "pastime",
+      "es": "pasatiempo"
+     }
+    },
+    {
+     "y": 1425,
+     "lang": "english",
+     "w": "sport",
+     "at": [
+      -0.13,
+      51.51
+     ],
+     "place": {
+      "en": "England",
+      "es": "Inglaterra"
+     },
+     "x": {
+      "en": "Cutting off the start is an English habit: fence comes from defence.",
+      "es": "Cortar el principio es una costumbre inglesa: fence, cerca, viene de defence, defensa."
+     }
+    },
+    {
+     "y": 1440,
+     "lang": "spanish",
+     "w": "deporte",
+     "at": [
+      -4.72,
+      41.65
+     ],
+     "place": {
+      "en": "Castile, the court poets",
+      "es": "Castilla, los poetas de la corte"
+     },
+     "means": {
+      "en": "pastime, enjoyment",
+      "es": "pasatiempo, gusto"
+     },
+     "x": {
+      "en": "Older Castilian had said depuerto. The word went out of use after about 1500.",
+      "es": "El castellano más antiguo decía depuerto. La palabra dejó de usarse hacia el siglo XVI."
+     },
+     "of": 0
+    },
+    {
+     "y": 1828,
+     "lang": "french",
+     "w": "sport",
+     "at": [
+      2.48,
+      48.9
+     ],
+     "place": {
+      "en": "Paris, a magazine about horses",
+      "es": "París, una revista de caballos"
+     },
+     "means": {
+      "en": "racing, hunting, boxing",
+      "es": "carreras, caza, boxeo"
+     },
+     "of": 3
+    },
+    {
+     "y": 1830,
+     "lang": "german",
+     "w": "Sport",
+     "at": [
+      13.4,
+      52.52
+     ],
+     "place": {
+      "en": "Berlin",
+      "es": "Berlín"
+     },
+     "x": {
+      "en": "For a long time its rival was Turnen, the gymnastics of Friedrich Jahn, with no races and no records.",
+      "es": "Durante mucho tiempo su rival fue el Turnen, la gimnasia de Friedrich Jahn, sin carreras ni récords."
+     },
+     "of": 3
+    },
+    {
+     "y": 1900,
+     "lang": "spanish",
+     "w": "deporte",
+     "at": [
+      -3.7,
+      40.42
+     ],
+     "place": {
+      "en": "Madrid and Barcelona",
+      "es": "Madrid y Barcelona"
+     },
+     "means": {
+      "en": "sport",
+      "es": "actividad física y juego con reglas"
+     },
+     "of": 4
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé, sport",
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Sport",
+    "J. Corominas and J. A. Pascual, Diccionario crítico etimológico castellano e hispánico, deporte"
+   ]
+  },
+  {
+   "id": "piano",
+   "icon": "🎹",
+   "kind": "loan",
+   "name": {
+    "en": "piano",
+    "es": "piano",
+    "pt": "piano",
+    "fr": "piano",
+    "de": "Klavier"
+   },
+   "story": {
+    "en": "A harpsichord plucks its strings and is always equally loud. About 1700 Bartolomeo Cristofori, in Florence, made one that struck them with little hammers, so the finger could choose: a harpsichord \"with the soft and the loud\", col piano e forte. The long name wore away until only the first half was left. The instrument that can thunder is called, almost everywhere, \"softly\". Germans say Klavier, keyboard.",
+    "es": "El clavecín puntea sus cuerdas y suena siempre igual de fuerte. Hacia 1700, Bartolomeo Cristofori hizo en Florencia uno que las golpeaba con martillitos, y así el dedo podía elegir: un clavecín \"con el suave y el fuerte\", col piano e forte. El nombre largo se fue gastando hasta que solo quedó la primera mitad. El instrumento que puede tronar se llama, en casi todas partes, \"suave\". Los alemanes dicen Klavier, teclado."
+   },
+   "stops": [
+    {
+     "y": -50,
+     "lang": "latin",
+     "w": "planus",
+     "at": [
+      12.48,
+      41.89
+     ],
+     "place": {
+      "en": "Rome",
+      "es": "Roma"
+     },
+     "means": {
+      "en": "flat, smooth",
+      "es": "plano, liso"
+     }
+    },
+    {
+     "y": 1300,
+     "lang": "italian",
+     "w": "piano",
+     "at": [
+      11.25,
+      43.77
+     ],
+     "place": {
+      "en": "Tuscany",
+      "es": "Toscana"
+     },
+     "means": {
+      "en": "flat; gently, softly",
+      "es": "plano; despacio, en voz baja"
+     },
+     "x": {
+      "en": "The same Latin word gave Spanish llano. In Italian pl became pi.",
+      "es": "La misma palabra latina dio llano en español. En italiano, pl se volvió pi."
+     }
+    },
+    {
+     "y": 1711,
+     "lang": "italian",
+     "w": "col piano e forte",
+     "at": [
+      11.26,
+      43.77
+     ],
+     "place": {
+      "en": "Florence, the Medici court",
+      "es": "Florencia, la corte de los Médici"
+     },
+     "means": {
+      "en": "a harpsichord with soft and loud",
+      "es": "un clavecín con suave y fuerte"
+     },
+     "x": {
+      "en": "Scipione Maffei tells of it in a journal. It was already in the prince's inventory of 1700.",
+      "es": "Scipione Maffei habla de él en una revista. Ya estaba en el inventario del príncipe de 1700."
+     }
+    },
+    {
+     "y": 1767,
+     "lang": "english",
+     "w": "piano forte",
+     "at": [
+      -0.12,
+      51.51
+     ],
+     "place": {
+      "en": "London, Covent Garden",
+      "es": "Londres, Covent Garden"
+     },
+     "means": {
+      "en": "the new keyboard instrument",
+      "es": "el nuevo instrumento de teclado"
+     },
+     "x": {
+      "en": "A theatre bill promises a singer accompanied \"on a new instrument call'd Piano Forte\".",
+      "es": "Un cartel de teatro anuncia a una cantante acompañada \"en un instrumento nuevo llamado Piano Forte\"."
+     }
+    },
+    {
+     "y": 1774,
+     "lang": "french",
+     "w": "piano",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris, six sonatas for sale",
+      "es": "París, seis sonatas a la venta"
+     },
+     "x": {
+      "en": "The short name appears in an advertisement for printed music.",
+      "es": "El nombre corto aparece en un anuncio de partituras."
+     },
+     "of": 2
+    },
+    {
+     "y": 1780,
+     "lang": "german",
+     "w": "Pianoforte",
+     "at": [
+      16.37,
+      48.21
+     ],
+     "place": {
+      "en": "Vienna, Mozart's city",
+      "es": "Viena, la ciudad de Mozart"
+     },
+     "x": {
+      "en": "The word Klavier, from French clavier, then meant any keyboard. In the 19th century only the piano kept it.",
+      "es": "Klavier, del francés clavier, era entonces cualquier teclado. En el siglo XIX solo el piano se quedó con el nombre."
+     },
+     "of": 2
+    },
+    {
+     "y": 1800,
+     "lang": "spanish",
+     "w": "piano",
+     "at": [
+      -3.7,
+      40.42
+     ],
+     "place": {
+      "en": "Madrid",
+      "es": "Madrid"
+     },
+     "of": 2
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé, piano",
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Klavier",
+    "The Metropolitan Museum of Art, The Pianofortes of Bartolomeo Cristofori"
+   ]
+  },
+  {
+   "id": "bank",
+   "icon": "🏦",
+   "kind": "loan",
+   "name": {
+    "en": "bank",
+    "es": "banco",
+    "pt": "banco",
+    "fr": "banque",
+    "de": "Bank"
+   },
+   "story": {
+    "en": "The Germanic peoples sat on a *bankiz, a bench. In the market squares of Italy the money changers worked at one, and banco and banca came to mean the business itself; France, England and Germany then bought the word back with interest. A little bench, banchetto, gave us the banquet. That a ruined banker had his bench broken, banca rotta, is a good story; rotta may only have meant that the bank had failed.",
+    "es": "Los pueblos germánicos se sentaban en un *bankiz, un banco. En las plazas de Italia, los cambistas trabajaban en uno, y banco y banca acabaron por ser el negocio mismo; Francia, Inglaterra y Alemania volvieron a comprar la palabra, con intereses. De un banquito, banchetto, salió el banquete. Que al banquero arruinado le rompían el banco, banca rotta, es una buena historia; quizá rotta solo quería decir que el negocio había quebrado."
+   },
+   "stops": [
+    {
+     "y": 100,
+     "lang": "germanic-early",
+     "w": "*bankiz",
+     "at": [
+      9.0,
+      52.0
+     ],
+     "place": {
+      "en": "Germania",
+      "es": "Germania"
+     },
+     "means": {
+      "en": "bench",
+      "es": "banca para sentarse"
+     }
+    },
+    {
+     "y": 1200,
+     "lang": "italian",
+     "w": "banco",
+     "at": [
+      8.93,
+      44.41
+     ],
+     "place": {
+      "en": "Genoa, the changers' tables",
+      "es": "Génova, las mesas de los cambistas"
+     },
+     "means": {
+      "en": "a money changer's table",
+      "es": "la mesa de un cambista"
+     }
+    },
+    {
+     "y": 1458,
+     "lang": "french",
+     "w": "banque",
+     "at": [
+      4.45,
+      50.61
+     ],
+     "place": {
+      "en": "Brabant, a letter of the dauphin Louis",
+      "es": "Brabante, una carta del delfín Luis"
+     },
+     "means": {
+      "en": "a business that lends money",
+      "es": "un negocio que presta dinero"
+     },
+     "x": {
+      "en": "\"We have borrowed from the bank in this town\", he writes. Three years later he was King Louis XI.",
+      "es": "\"Hemos pedido prestado al banco en esta ciudad\", escribe. Tres años después era el rey Luis XI."
+     }
+    },
+    {
+     "y": 1474,
+     "lang": "english",
+     "w": "bank",
+     "at": [
+      -0.09,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     },
+     "x": {
+      "en": "Lombard Street, where Italians lent money, is still a street of banks. English had its own bench all along.",
+      "es": "Lombard Street, donde prestaban los italianos, sigue siendo calle de bancos. Para sentarse, el inglés ya tenía bench."
+     }
+    },
+    {
+     "y": 1480,
+     "lang": "german",
+     "w": "Bank",
+     "at": [
+      11.08,
+      49.45
+     ],
+     "place": {
+      "en": "Nuremberg",
+      "es": "Núremberg"
+     },
+     "x": {
+      "en": "German tells the two apart in the plural: Bänke are benches, Banken lend money.",
+      "es": "El alemán las distingue en plural: Bänke son bancas para sentarse, Banken prestan dinero."
+     },
+     "of": 1
+    },
+    {
+     "y": 1661,
+     "lang": "swedish",
+     "w": "banco",
+     "at": [
+      18.07,
+      59.33
+     ],
+     "place": {
+      "en": "Stockholms Banco",
+      "es": "El Stockholms Banco"
+     },
+     "x": {
+      "en": "It printed the first true banknotes in Europe, and printed too many. The bank failed; the idea did not.",
+      "es": "Imprimió los primeros billetes de banco de Europa, y demasiados. El banco quebró; la idea, no."
+     },
+     "of": 1
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé, banque, banquet",
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Bank",
+    "Vocabolario Treccani, banco"
+   ]
+  },
+  {
+   "id": "alarm",
+   "icon": "🚨",
+   "kind": "loan",
+   "name": {
+    "en": "alarm",
+    "es": "alarma",
+    "pt": "alarme",
+    "fr": "alarme",
+    "de": "Alarm"
+   },
+   "story": {
+    "en": "All'arme! To arms! shouted the sentries of Italy when the enemy came. The shout passed from army to army until nobody heard three words in it any more, just one: alarm. First it was the cry, then the fear it caused, later the bell or the clock that makes it. In German it also lost its head: Lärm, plain noise. Spanish did the same as Italian with its own words: al arma, alarma.",
+    "es": "All'arme! ¡A las armas!, gritaban los centinelas de Italia cuando llegaba el enemigo. El grito pasó de ejército en ejército hasta que nadie oyó ya tres palabras, sino una: alarma. Primero fue el grito, luego el susto y mucho después la campana o el reloj que lo da. En alemán, además, perdió la cabeza: Lärm, ruido a secas. El español hizo lo mismo que el italiano con sus propias palabras: al arma, alarma."
+   },
+   "stops": [
+    {
+     "y": 1300,
+     "lang": "italian",
+     "w": "all'arme",
+     "at": [
+      11.25,
+      43.77
+     ],
+     "place": {
+      "en": "Florence",
+      "es": "Florencia"
+     },
+     "means": {
+      "en": "to arms!",
+      "es": "¡a las armas!"
+     }
+    },
+    {
+     "y": 1306,
+     "lang": "french",
+     "w": "alarme",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "France, a chronicle of war",
+      "es": "Francia, una crónica de guerra"
+     },
+     "x": {
+      "en": "The Italian form gives it away: a French soldier would have shouted \"as armes\".",
+      "es": "La delata la forma italiana: un soldado francés habría gritado \"as armes\"."
+     }
+    },
+    {
+     "y": 1378,
+     "lang": "english",
+     "w": "alarme",
+     "at": [
+      -0.13,
+      51.51
+     ],
+     "place": {
+      "en": "London, Piers Plowman",
+      "es": "Londres, Piers Plowman"
+     },
+     "x": {
+      "en": "Shakespeare's trumpets still sound \"alarums\". Alarm clocks appear in the late 17th century.",
+      "es": "En Shakespeare todavía suenan \"alarums\" de trompeta. El reloj con alarma aparece a fines del siglo XVII."
+     }
+    },
+    {
+     "y": 1525,
+     "lang": "german",
+     "w": "Lermen",
+     "at": [
+      12.37,
+      51.34
+     ],
+     "place": {
+      "en": "Saxony",
+      "es": "Sajonia"
+     },
+     "means": {
+      "en": "uproar; later, noise",
+      "es": "alboroto; después, ruido"
+     },
+     "x": {
+      "en": "Alarm lost its first letter. German keeps both: Alarm warns you, Lärm only annoys you.",
+      "es": "Alarm perdió la primera letra. El alemán guarda las dos: Alarm avisa, Lärm solo molesta."
+     },
+     "of": 0
+    },
+    {
+     "y": 1588,
+     "lang": "spanish",
+     "w": "al arma, alarma",
+     "at": [
+      -3.7,
+      40.42
+     ],
+     "place": {
+      "en": "Madrid, a poem by Virués",
+      "es": "Madrid, un poema de Virués"
+     },
+     "means": {
+      "en": "to arms!; danger",
+      "es": "¡a las armas!; peligro"
+     },
+     "of": 0
+    },
+    {
+     "y": 1620,
+     "lang": "swedish",
+     "w": "larm",
+     "at": [
+      18.07,
+      59.33
+     ],
+     "place": {
+      "en": "The army of Gustavus Adolphus",
+      "es": "El ejército de Gustavo Adolfo"
+     },
+     "means": {
+      "en": "alarm; noise",
+      "es": "alarma; ruido"
+     },
+     "of": 3
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé, alarme",
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Alarm, Lärm",
+    "Svenska Akademiens ordbok, larm",
+    "Real Academia Española, Diccionario histórico, alarma"
+   ]
+  },
+  {
+   "id": "robot",
+   "icon": "🤖",
+   "kind": "loan",
+   "name": {
+    "en": "robot",
+    "es": "robot",
+    "pt": "robô",
+    "fr": "robot",
+    "de": "Roboter"
+   },
+   "story": {
+    "en": "The oldest layer is bitter: Slavic rabota was the work of someone who is not free. In Bohemia robota meant the days a peasant owed his lord, and German landlords borrowed the word with the custom, which lasted until 1848. In 1920 Karel Čapek needed a name for the artificial workers of his play R.U.R., and his brother Josef, a painter, said: roboty. In the play they rebel. German Arbeit, work, is a distant cousin.",
+    "es": "La capa más antigua es amarga: el eslavo rabota era el trabajo de quien no es libre. En Bohemia, robota eran los días que el campesino le debía a su señor, y los terratenientes alemanes tomaron la palabra junto con la costumbre, que duró hasta 1848. En 1920, Karel Čapek buscaba nombre para los obreros artificiales de su obra R.U.R., y su hermano Josef, pintor, le dijo: roboty. En la obra se rebelan. El alemán Arbeit, trabajo, es un primo lejano."
+   },
+   "stops": [
+    {
+     "y": 880,
+     "lang": "church-slavonic",
+     "w": "rabota",
+     "native": "работа",
+     "at": [
+      17.1,
+      48.8
+     ],
+     "place": {
+      "en": "Great Moravia",
+      "es": "Gran Moravia"
+     },
+     "means": {
+      "en": "servitude, slavery",
+      "es": "servidumbre, esclavitud"
+     }
+    },
+    {
+     "y": 1340,
+     "lang": "czech",
+     "w": "robota",
+     "at": [
+      14.42,
+      50.09
+     ],
+     "place": {
+      "en": "Bohemia",
+      "es": "Bohemia"
+     },
+     "means": {
+      "en": "unpaid work owed to a lord",
+      "es": "trabajo sin paga que se debe al señor"
+     }
+    },
+    {
+     "y": 1350,
+     "lang": "german",
+     "w": "Robot",
+     "at": [
+      13.7,
+      51.05
+     ],
+     "place": {
+      "en": "Saxony and Austria",
+      "es": "Sajonia y Austria"
+     },
+     "x": {
+      "en": "In Austria the revolution of 1848 did away with it.",
+      "es": "En Austria la abolió la revolución de 1848."
+     }
+    },
+    {
+     "y": 1920,
+     "lang": "czech",
+     "w": "robot",
+     "at": [
+      14.4,
+      50.08
+     ],
+     "place": {
+      "en": "Prague, the play R.U.R.",
+      "es": "Praga, la obra R.U.R."
+     },
+     "means": {
+      "en": "an artificial worker",
+      "es": "un obrero artificial"
+     },
+     "x": {
+      "en": "Čapek's robots are not made of metal but of artificial flesh, mixed in vats.",
+      "es": "Los robots de Čapek no son de metal sino de carne artificial, preparada en tinas."
+     },
+     "of": 1
+    },
+    {
+     "y": 1922,
+     "lang": "german",
+     "w": "Roboter",
+     "at": [
+      13.4,
+      52.52
+     ],
+     "place": {
+      "en": "Pick's translation",
+      "es": "La traducción de Pick"
+     },
+     "x": {
+      "en": "The translator Otto Pick gave it the ending -er, like Arbeiter, worker. German still keeps it.",
+      "es": "El traductor Otto Pick le puso la terminación -er, como en Arbeiter, obrero. El alemán la conserva."
+     }
+    },
+    {
+     "y": 1922,
+     "lang": "english",
+     "w": "robot",
+     "at": [
+      -73.99,
+      40.75
+     ],
+     "place": {
+      "en": "New York, R.U.R. on stage",
+      "es": "Nueva York, R.U.R. en escena"
+     },
+     "means": {
+      "en": "a machine in human shape",
+      "es": "una máquina con forma humana"
+     },
+     "of": 3
+    },
+    {
+     "y": 1924,
+     "lang": "french",
+     "w": "robot",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "of": 3
+    },
+    {
+     "y": 1941,
+     "lang": "english",
+     "w": "robotics",
+     "at": [
+      -73.94,
+      40.68
+     ],
+     "place": {
+      "en": "New York, Isaac Asimov",
+      "es": "Nueva York, Isaac Asimov"
+     },
+     "means": {
+      "en": "the science of robots",
+      "es": "la ciencia de los robots"
+     },
+     "x": {
+      "en": "Asimov used it in a story and thought the word existed already.",
+      "es": "Asimov la usó en un cuento y creía que la palabra ya existía."
+     },
+     "of": 5
+    }
+   ],
+   "src": [
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Roboter",
+    "Trésor de la langue française informatisé, robot",
+    "K. Čapek, R.U.R., Prague, 1920"
+   ]
+  },
+  {
+   "id": "vampire",
+   "icon": "🧛",
+   "kind": "loan",
+   "name": {
+    "en": "vampire",
+    "es": "vampiro",
+    "pt": "vampiro",
+    "fr": "vampire",
+    "de": "Vampir"
+   },
+   "story": {
+    "en": "In the villages of the Slavs an upir was a dead person who would not lie still. In 1725 an Austrian official in northern Serbia, newly won from the Turks, reported that the peasants had dug one up and staked him. A Vienna paper printed it, with the word Vampyri. A second case, in 1732, set all Europe talking: doctors, bishops and Voltaire argued about it. The novels came later; Dracula, in 1897.",
+    "es": "En las aldeas eslavas, un upir era un muerto que no se quedaba quieto. En 1725, un funcionario austriaco informó desde el norte de Serbia, recién ganado a los turcos, que los campesinos habían desenterrado a uno y le habían clavado una estaca. Un periódico de Viena lo publicó, con la palabra Vampyri. Un segundo caso, en 1732, dio de qué hablar a toda Europa: discutieron médicos, obispos y Voltaire. Las novelas vinieron después; Drácula, en 1897."
+   },
+   "stops": [
+    {
+     "y": 1047,
+     "lang": "slavic-early",
+     "w": "upirĭ",
+     "native": "упирь",
+     "at": [
+      31.28,
+      58.52
+     ],
+     "place": {
+      "en": "Novgorod",
+      "es": "Nóvgorod"
+     },
+     "means": {
+      "en": "a dead person who walks",
+      "es": "un muerto que anda"
+     },
+     "x": {
+      "en": "The oldest trace is a man's name: the priest who copied a book signs as Upir. It may have been a nickname.",
+      "es": "El rastro más antiguo es un nombre: el sacerdote que copió un libro firma Upir. Quizá era un apodo."
+     }
+    },
+    {
+     "y": 1725,
+     "lang": "serbo-croatian",
+     "w": "vampir",
+     "native": "вампир",
+     "at": [
+      21.41,
+      44.73
+     ],
+     "place": {
+      "en": "Kisiljevo, on the Danube",
+      "es": "Kisiljevo, a orillas del Danubio"
+     },
+     "means": {
+      "en": "a dead person who drinks blood",
+      "es": "un muerto que bebe sangre"
+     },
+     "x": {
+      "en": "How the m got in is not settled. The man they dug up was called Petar Blagojević.",
+      "es": "No está claro cómo entró la m. El hombre al que desenterraron se llamaba Petar Blagojević."
+     },
+     "sure": false
+    },
+    {
+     "y": 1725,
+     "lang": "german",
+     "w": "Vampyri",
+     "at": [
+      16.37,
+      48.21
+     ],
+     "place": {
+      "en": "Vienna, a newspaper of 21 July",
+      "es": "Viena, un periódico del 21 de julio"
+     }
+    },
+    {
+     "y": 1732,
+     "lang": "english",
+     "w": "vampyre",
+     "at": [
+      -0.13,
+      51.51
+     ],
+     "place": {
+      "en": "London, the magazines",
+      "es": "Londres, las revistas"
+     },
+     "x": {
+      "en": "The news came in March; by May a London paper was using it for ministers who suck their country dry.",
+      "es": "La noticia llegó en marzo; en mayo, un periódico de Londres ya llamaba así a los ministros que desangran al país."
+     }
+    },
+    {
+     "y": 1738,
+     "lang": "french",
+     "w": "vampire",
+     "at": [
+      4.31,
+      52.08
+     ],
+     "place": {
+      "en": "The Hague, d'Argens's letters",
+      "es": "La Haya, las cartas de d'Argens"
+     },
+     "x": {
+      "en": "In 1763 Buffon gave the name to a bat of tropical America that really does drink blood.",
+      "es": "En 1763, Buffon le puso el nombre a un murciélago de la América tropical que sí bebe sangre."
+     },
+     "of": 2
+    },
+    {
+     "y": 1753,
+     "lang": "spanish",
+     "w": "vampiro",
+     "at": [
+      -5.85,
+      43.36
+     ],
+     "place": {
+      "en": "Oviedo, Father Feijoo",
+      "es": "Oviedo, el padre Feijoo"
+     },
+     "x": {
+      "en": "The monk Feijoo read the reports and did not believe a word.",
+      "es": "El monje Feijoo leyó los informes y no les creyó nada."
+     }
+    }
+   ],
+   "src": [
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Vampir",
+    "Trésor de la langue française informatisé, vampire",
+    "Wienerisches Diarium, 21 July 1725",
+    "B. J. Feijoo, Cartas eruditas y curiosas IV, 20, 1753"
+   ]
+  },
+  {
+   "id": "slave",
+   "icon": "⛓️",
+   "kind": "loan",
+   "name": {
+    "en": "slave",
+    "es": "esclavo",
+    "pt": "escravo",
+    "fr": "esclave",
+    "de": "Sklave"
+   },
+   "story": {
+    "en": "The Slavs call themselves Slověne, perhaps \"people of the word\". In the early Middle Ages so many of them were captured and sold, by Germans, Byzantines, Venetians and others, that their name came to mean a human being owned by another. It pushed out older words, Latin servus among them. Later the same word was put on the Africans carried to America. In Venice \"your slave\", s-ciavo, was a polite greeting: today ciao.",
+    "es": "Los eslavos se llaman a sí mismos Slověne, quizá \"gente de la palabra\". En la Alta Edad Media, germanos, bizantinos, venecianos y otros capturaron y vendieron a tantos que su nombre acabó significando un ser humano que es propiedad de otro. Desplazó a palabras más antiguas, como el latín servus. Más tarde, la misma palabra se les impuso a los africanos llevados a América. En Venecia, \"su esclavo\", s-ciavo, era un saludo cortés: hoy es ciao."
+   },
+   "stops": [
+    {
+     "y": 550,
+     "lang": "slavic-early",
+     "w": "*slověne",
+     "at": [
+      26.5,
+      45.0
+     ],
+     "place": {
+      "en": "The Lower Danube",
+      "es": "El Bajo Danubio"
+     },
+     "means": {
+      "en": "the Slavs' name for themselves",
+      "es": "el nombre que se daban los eslavos"
+     }
+    },
+    {
+     "y": 580,
+     "lang": "greek",
+     "w": "Sklábos",
+     "native": "Σκλάβος",
+     "at": [
+      28.98,
+      41.01
+     ],
+     "place": {
+      "en": "Constantinople",
+      "es": "Constantinopla"
+     },
+     "means": {
+      "en": "a Slav",
+      "es": "un eslavo"
+     },
+     "x": {
+      "en": "Greek has no word beginning with sl, so it put a k in the middle.",
+      "es": "El griego no tenía palabras que empezaran con sl, y metió una k en medio."
+     }
+    },
+    {
+     "y": 900,
+     "lang": "latin",
+     "w": "sclavus",
+     "at": [
+      12.1,
+      49.02
+     ],
+     "place": {
+      "en": "Bavaria, charters of the monasteries",
+      "es": "Baviera, documentos de los monasterios"
+     },
+     "means": {
+      "en": "a Slav; an unfree person",
+      "es": "un eslavo; una persona sin libertad"
+     },
+     "x": {
+      "en": "Some charters still speak of \"Slavs, free and unfree\"; others already set \"the free\" against \"the Slavs\".",
+      "es": "Unos documentos hablan aún de \"eslavos libres y no libres\"; otros ya oponen \"los libres\" a \"los eslavos\"."
+     }
+    },
+    {
+     "y": 950,
+     "lang": "arabic",
+     "w": "ṣaqāliba",
+     "native": "صقالبة",
+     "at": [
+      -4.78,
+      37.88
+     ],
+     "place": {
+      "en": "Córdoba, the caliph's court",
+      "es": "Córdoba, la corte del califa"
+     },
+     "means": {
+      "en": "Slavs, and other enslaved Europeans",
+      "es": "eslavos y otros europeos esclavizados"
+     },
+     "x": {
+      "en": "Many had been made eunuchs. Some rose to command armies, and later ruled cities such as Denia.",
+      "es": "A muchos los habían castrado. Algunos llegaron a mandar ejércitos y, después, a gobernar ciudades como Denia."
+     },
+     "of": 1
+    },
+    {
+     "y": 1175,
+     "lang": "french",
+     "w": "esclave",
+     "at": [
+      0.69,
+      47.39
+     ],
+     "place": {
+      "en": "France",
+      "es": "Francia"
+     },
+     "means": {
+      "en": "a person owned by another",
+      "es": "una persona que es propiedad de otra"
+     },
+     "of": 2
+    },
+    {
+     "y": 1300,
+     "lang": "english",
+     "w": "sclave",
+     "at": [
+      -0.13,
+      51.51
+     ],
+     "place": {
+      "en": "England",
+      "es": "Inglaterra"
+     }
+    },
+    {
+     "y": 1350,
+     "lang": "venetian",
+     "w": "s-ciavo",
+     "at": [
+      12.34,
+      45.44
+     ],
+     "place": {
+      "en": "Venice, port of the slave trade",
+      "es": "Venecia, puerto del tráfico de esclavos"
+     },
+     "x": {
+      "en": "Venice and Genoa sold people of many nations from the Black Sea: Tatars, Circassians, Russians.",
+      "es": "Venecia y Génova vendían gente de muchos pueblos del mar Negro: tártaros, circasianos, rusos."
+     },
+     "of": 2
+    },
+    {
+     "y": 1450,
+     "lang": "spanish",
+     "w": "esclavo",
+     "at": [
+      -5.98,
+      37.39
+     ],
+     "place": {
+      "en": "Seville",
+      "es": "Sevilla"
+     },
+     "x": {
+      "en": "Older texts say siervo or cautivo. Spanish cannot begin a word with sc, so it put an e in front.",
+      "es": "Los textos más antiguos dicen siervo o cautivo. El español no empieza palabras con sc, y le puso una e delante."
+     },
+     "of": 2
+    },
+    {
+     "y": 1470,
+     "lang": "portuguese",
+     "w": "escravo",
+     "at": [
+      -9.14,
+      38.71
+     ],
+     "place": {
+      "en": "Lisbon",
+      "es": "Lisboa"
+     },
+     "x": {
+      "en": "Since 1444 ships had been bringing captives from Africa. Over 12 million people would be forced across the Atlantic.",
+      "es": "Desde 1444 llegaban barcos con cautivos de África. Más de 12 millones de personas serían embarcadas a la fuerza hacia América."
+     },
+     "of": 2
+    },
+    {
+     "y": 1818,
+     "lang": "italian",
+     "w": "ciao",
+     "at": [
+      9.19,
+      45.46
+     ],
+     "place": {
+      "en": "Milan and Venice",
+      "es": "Milán y Venecia"
+     },
+     "means": {
+      "en": "hello; goodbye",
+      "es": "hola; adiós"
+     },
+     "x": {
+      "en": "In South America it said goodbye with the Italian emigrants: chau, chao.",
+      "es": "Con los emigrantes italianos llegó a Sudamérica como despedida: chau, chao."
+     },
+     "of": 6
+    }
+   ],
+   "src": [
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Sklave",
+    "Trésor de la langue française informatisé, esclave",
+    "Vocabolario Treccani, ciao",
+    "Trans-Atlantic Slave Trade Database, slavevoyages.org"
+   ]
+  },
+  {
+   "id": "horde",
+   "icon": "🏕️",
+   "kind": "loan",
+   "name": {
+    "en": "horde",
+    "es": "horda",
+    "pt": "horda",
+    "fr": "horde",
+    "de": "Horde"
+   },
+   "story": {
+    "en": "On the steppe an ordu was the camp of the khan: tents, court and guard in good order. Batu's camp on the Volga ruled Russia, and the Russians said orda. The word went west through Ukraine and Poland, picked up an h on the way, nobody knows why, and there became a wild crowd. In Turkey ordu is simply the army. And in India the language of the \"exalted camp\", Delhi, was called Urdu.",
+    "es": "En la estepa, un ordu era el campamento del kan: tiendas, corte y guardia en perfecto orden. El de Batú, junto al Volga, dominaba Rusia, y los rusos decían orda. La palabra siguió hacia el oeste por Ucrania y Polonia, ganó por el camino una h que nadie sabe explicar, y ahí se volvió una multitud salvaje. En Turquía, ordu es simplemente el ejército. Y en la India, la lengua del \"campamento sublime\", Delhi, se llamó urdu."
+   },
+   "stops": [
+    {
+     "y": 735,
+     "lang": "steppe",
+     "w": "ordu",
+     "at": [
+      102.8,
+      47.55
+     ],
+     "place": {
+      "en": "The Orkhon valley, Mongolia",
+      "es": "El valle del Orjón, Mongolia"
+     },
+     "means": {
+      "en": "the ruler's camp",
+      "es": "el campamento del soberano"
+     },
+     "x": {
+      "en": "It stands in the oldest Turkic texts, carved in stone for a khan and his brother.",
+      "es": "Está en los textos túrquicos más antiguos, grabados en piedra para un kan y su hermano."
+     }
+    },
+    {
+     "y": 1300,
+     "lang": "russian",
+     "w": "orda",
+     "native": "орда",
+     "at": [
+      47.5,
+      48.6
+     ],
+     "place": {
+      "en": "The khan's camp on the Lower Volga",
+      "es": "El campamento del kan en el Bajo Volga"
+     },
+     "means": {
+      "en": "the state of the Mongol khans",
+      "es": "el Estado de los kanes mongoles"
+     }
+    },
+    {
+     "y": 1400,
+     "lang": "polish",
+     "w": "orda",
+     "at": [
+      19.94,
+      50.06
+     ],
+     "place": {
+      "en": "Kraków, by way of Ukraine",
+      "es": "Cracovia, a través de Ucrania"
+     },
+     "means": {
+      "en": "the Tatars",
+      "es": "los tártaros"
+     }
+    },
+    {
+     "y": 1429,
+     "lang": "german",
+     "w": "horda",
+     "at": [
+      19.03,
+      54.04
+     ],
+     "place": {
+      "en": "The Teutonic Knights in Prussia",
+      "es": "Los caballeros teutónicos en Prusia"
+     },
+     "means": {
+      "en": "a Tatar army",
+      "es": "un ejército tártaro"
+     },
+     "x": {
+      "en": "The first h ever seen on the word.",
+      "es": "La primera h que se le conoce a la palabra."
+     }
+    },
+    {
+     "y": 1450,
+     "lang": "turkish",
+     "w": "ordu",
+     "at": [
+      26.56,
+      41.68
+     ],
+     "place": {
+      "en": "Edirne, the sultan's court",
+      "es": "Edirne, la corte del sultán"
+     },
+     "means": {
+      "en": "army",
+      "es": "ejército"
+     },
+     "of": 0
+    },
+    {
+     "y": 1555,
+     "lang": "english",
+     "w": "horde",
+     "at": [
+      -0.13,
+      51.51
+     ],
+     "place": {
+      "en": "London, books of travels",
+      "es": "Londres, libros de viajes"
+     },
+     "means": {
+      "en": "a tribe of nomads",
+      "es": "una tribu de nómadas"
+     },
+     "of": 3
+    },
+    {
+     "y": 1559,
+     "lang": "french",
+     "w": "horde",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris, a book about the Turks",
+      "es": "París, un libro sobre los turcos"
+     },
+     "x": {
+      "en": "In 1767 it is a gang of troublemakers. In 1769 somebody speaks of \"this horde of honest people\": the Quakers.",
+      "es": "En 1767 ya es una banda de revoltosos. En 1769, alguien habla de \"esta horda de gente honrada\": los cuáqueros."
+     },
+     "of": 3
+    },
+    {
+     "y": 1780,
+     "lang": "hindi",
+     "w": "urdū",
+     "native": "اردو",
+     "at": [
+      77.24,
+      28.65
+     ],
+     "place": {
+      "en": "Delhi, the poet Mushafi",
+      "es": "Delhi, el poeta Mushafi"
+     },
+     "means": {
+      "en": "the language of Delhi",
+      "es": "la lengua de Delhi"
+     },
+     "x": {
+      "en": "Short for the language \"of the exalted camp\", the emperor's city. The Mughals had brought the word from Central Asia.",
+      "es": "Abreviatura de la lengua \"del campamento sublime\", la ciudad del emperador. Los mogoles trajeron la palabra de Asia Central."
+     },
+     "of": 0
+    }
+   ],
+   "src": [
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Horde",
+    "Trésor de la langue française informatisé, horde",
+    "Encyclopaedia Iranica, Urdu"
+   ]
+  },
+  {
+   "id": "quark",
+   "icon": "⚛️",
+   "kind": "loan",
+   "name": {
+    "en": "quark",
+    "es": "quark",
+    "pt": "quark",
+    "fr": "quark",
+    "de": "Quark"
+   },
+   "story": {
+    "en": "Fresh white cheese, tvarog to the Slavs. Germans learnt it from their Slav neighbours in the east, turned tw into qu, and use it to this day for the cheese and for nonsense. In 1939 James Joyce wrote \"Three quarks for Muster Mark!\", a cry of gulls. In 1963 the physicist Murray Gell-Mann had a sound in his head for his new particles, which go in threes, and found its spelling there. Whether Joyce had the cheese in mind is a guess.",
+    "es": "Un queso blanco y fresco, tvarog para los eslavos. Los alemanes lo aprendieron de sus vecinos eslavos del este, cambiaron tw por qu, y lo usan hasta hoy para el queso y para las tonterías. En 1939, James Joyce escribió \"Three quarks for Muster Mark!\", un grito de gaviotas. En 1963, el físico Murray Gell-Mann tenía en la cabeza un sonido para sus nuevas partículas, que van de tres en tres, y ahí encontró cómo escribirlo. Que Joyce pensara en el queso es solo una suposición."
+   },
+   "stops": [
+    {
+     "y": 1200,
+     "lang": "sorbian",
+     "w": "twarog",
+     "at": [
+      14.33,
+      51.76
+     ],
+     "place": {
+      "en": "Lusatia, Slav country by Saxony",
+      "es": "Lusacia, tierra eslava junto a Sajonia"
+     },
+     "means": {
+      "en": "fresh white cheese",
+      "es": "queso blanco fresco"
+     }
+    },
+    {
+     "y": 1350,
+     "lang": "german",
+     "w": "twarc, quark",
+     "at": [
+      13.74,
+      51.05
+     ],
+     "place": {
+      "en": "Saxony",
+      "es": "Sajonia"
+     },
+     "x": {
+      "en": "From the 16th century it is also rubbish. In Goethe's Faust, Mephistopheles complains of man's nose in every \"Quark\".",
+      "es": "Desde el siglo XVI es también una tontería. En el Fausto de Goethe, Mefistófeles se queja de que el hombre mete la nariz en todo \"Quark\"."
+     }
+    },
+    {
+     "y": 1915,
+     "lang": "dutch",
+     "w": "kwark",
+     "at": [
+      4.9,
+      52.37
+     ],
+     "place": {
+      "en": "Amsterdam",
+      "es": "Ámsterdam"
+     }
+    },
+    {
+     "y": 1939,
+     "lang": "english",
+     "w": "quark",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris, Finnegans Wake",
+      "es": "París, Finnegans Wake"
+     },
+     "means": {
+      "en": "a cry of sea birds",
+      "es": "un grito de aves marinas"
+     },
+     "of": 1,
+     "sure": false
+    },
+    {
+     "y": 1964,
+     "lang": "english",
+     "w": "quark",
+     "at": [
+      -118.13,
+      34.14
+     ],
+     "place": {
+      "en": "Pasadena, Murray Gell-Mann",
+      "es": "Pasadena, Murray Gell-Mann"
+     },
+     "means": {
+      "en": "one of the smallest known pieces of matter",
+      "es": "una de las piezas más pequeñas de materia que se conocen"
+     },
+     "x": {
+      "en": "Joyce rhymes it with Mark. Gell-Mann wanted it to sound like quart, and imagined an order at a bar.",
+      "es": "Joyce la rima con Mark. Gell-Mann quería que sonara como quart y se imaginó un pedido en un bar."
+     }
+    }
+   ],
+   "src": [
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Quark",
+    "M. Philippa et al., Etymologisch Woordenboek van het Nederlands, kwark",
+    "J. Joyce, Finnegans Wake, 1939",
+    "Merriam-Webster, What Does Quark Have to Do with Finnegans Wake?"
+   ]
+  },
+  {
+   "id": "whisky",
+   "icon": "🥃",
+   "kind": "loan",
+   "name": {
+    "en": "whisky",
+    "es": "whisky",
+    "pt": "uísque",
+    "fr": "whisky",
+    "de": "Whisky"
+   },
+   "story": {
+    "en": "The doctors who first distilled wine called the result aqua vitae, water of life. Monks and healers carried the art to Ireland and Scotland, where people had grain but no vines, and put the name into Gaelic, word for word: uisce beatha. The English wrote down usquebaugh and then let the life go: whisky is only \"water\". Vodka, \"little water\", ended up in the same place by another road.",
+    "es": "Los médicos que destilaron vino por primera vez llamaron al resultado aqua vitae, agua de vida. Monjes y curanderos llevaron el arte a Irlanda y Escocia, donde había grano pero no viñas, y tradujeron el nombre al gaélico palabra por palabra: uisce beatha. Los ingleses escribieron usquebaugh y luego dejaron ir la vida: whisky es solo \"agua\". El vodka, \"agüita\", llegó al mismo sitio por otro camino."
+   },
+   "stops": [
+    {
+     "y": 1290,
+     "lang": "latin",
+     "w": "aqua vitae",
+     "at": [
+      11.34,
+      44.49
+     ],
+     "place": {
+      "en": "Bologna, the doctors",
+      "es": "Bolonia, los médicos"
+     },
+     "means": {
+      "en": "water of life: distilled wine",
+      "es": "agua de vida: vino destilado"
+     }
+    },
+    {
+     "y": 1405,
+     "lang": "irish",
+     "w": "uisce beatha",
+     "at": [
+      -7.9,
+      53.95
+     ],
+     "place": {
+      "en": "Leitrim, the annals of Ireland",
+      "es": "Leitrim, los anales de Irlanda"
+     },
+     "means": {
+      "en": "the same, soon made from grain",
+      "es": "lo mismo, pronto hecho de grano"
+     },
+     "x": {
+      "en": "A chief's heir drank too much of it and died. For him, say the annals, it was \"deathly water\".",
+      "es": "El heredero de un jefe bebió de más y murió. Para él, dicen los anales, fue \"agua de muerte\"."
+     }
+    },
+    {
+     "y": 1494,
+     "lang": "scottish-gaelic",
+     "w": "uisge beatha",
+     "at": [
+      -3.19,
+      55.95
+     ],
+     "place": {
+      "en": "Scotland, King James IV's accounts",
+      "es": "Escocia, las cuentas del rey Jacobo IV"
+     },
+     "means": {
+      "en": "a spirit made from malt",
+      "es": "un aguardiente de malta"
+     },
+     "x": {
+      "en": "The king's accounts, in Latin, give Friar John Cor eight bolls of malt \"to make aqua vitae\". Lindores Abbey claims him, but nobody knows which house was his.",
+      "es": "Las cuentas del rey, en latín, le dan a fray John Cor ocho medidas de malta \"para hacer aqua vitae\". La abadía de Lindores lo reclama, pero no se sabe de qué convento era."
+     }
+    },
+    {
+     "y": 1581,
+     "lang": "english",
+     "w": "uskebeaghe",
+     "at": [
+      -6.26,
+      53.34
+     ],
+     "place": {
+      "en": "Dublin, English officers",
+      "es": "Dublín, oficiales ingleses"
+     },
+     "of": 1
+    },
+    {
+     "y": 1715,
+     "lang": "scots",
+     "w": "whiskie",
+     "at": [
+      -3.19,
+      55.95
+     ],
+     "place": {
+      "en": "Edinburgh, a satirical song",
+      "es": "Edimburgo, una canción satírica"
+     },
+     "x": {
+      "en": "\"Whiskie shall put our brains in rage.\" Later Scotland settled on whisky, Ireland and the United States on whiskey.",
+      "es": "\"El whiskie nos pondrá furioso el cerebro.\" Después Escocia prefirió whisky; Irlanda y Estados Unidos, whiskey."
+     },
+     "of": 2
+    },
+    {
+     "y": 1770,
+     "lang": "french",
+     "w": "wiskey, whisky",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris, a book about England",
+      "es": "París, un libro sobre Inglaterra"
+     }
+    }
+   ],
+   "src": [
+    "Trésor de la langue française informatisé, whisky",
+    "Dictionaries of the Scots Language, whisky",
+    "Annals of Connacht, year 1405, CELT, University College Cork",
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Whisky"
+   ]
+  },
+  {
+   "id": "clan",
+   "icon": "🏰",
+   "kind": "loan",
+   "name": {
+    "en": "clan",
+    "es": "clan",
+    "pt": "clã",
+    "fr": "clan",
+    "de": "Clan"
+   },
+   "story": {
+    "en": "Nothing sounds more Highland, yet it is Latin: planta, a sprout. Christian Britons used it for children, the shoots of a family. Old Irish had no p, and when it met one in a loan it said k instead: pascha, Easter, became cásc, and planta became cland, offspring. In the Highlands it grew into all who claim one ancestor. Welsh did have a p and never changed it: there plant is still children.",
+    "es": "Nada suena más a las Tierras Altas de Escocia, y sin embargo es latín: planta, brote. Los britanos cristianos la usaban para los hijos, los retoños de una familia. El irlandés antiguo no tenía p, y cuando la encontraba en un préstamo decía k: pascha, Pascua, se volvió cásc, y planta se volvió cland, descendencia. En las Tierras Altas creció hasta abarcar a todos los que dicen tener un mismo antepasado. El galés sí tenía p y no la tocó: ahí plant todavía son los hijos."
+   },
+   "stops": [
+    {
+     "y": -50,
+     "lang": "latin",
+     "w": "planta",
+     "at": [
+      12.48,
+      41.89
+     ],
+     "place": {
+      "en": "Rome",
+      "es": "Roma"
+     },
+     "means": {
+      "en": "sprout, cutting",
+      "es": "brote, esqueje"
+     }
+    },
+    {
+     "y": 600,
+     "lang": "welsh",
+     "w": "plant",
+     "at": [
+      -3.4,
+      51.6
+     ],
+     "place": {
+      "en": "The monasteries of Wales",
+      "es": "Los monasterios de Gales"
+     },
+     "means": {
+      "en": "children",
+      "es": "hijos, niños"
+     }
+    },
+    {
+     "y": 750,
+     "lang": "irish",
+     "w": "cland",
+     "at": [
+      -9.0,
+      53.3
+     ],
+     "place": {
+      "en": "The monasteries of Ireland",
+      "es": "Los monasterios de Irlanda"
+     },
+     "means": {
+      "en": "children, descendants",
+      "es": "hijos, descendientes"
+     }
+    },
+    {
+     "y": 1150,
+     "lang": "scottish-gaelic",
+     "w": "clann",
+     "at": [
+      -2.05,
+      57.52
+     ],
+     "place": {
+      "en": "Deer, Aberdeenshire",
+      "es": "Deer, Aberdeenshire"
+     },
+     "means": {
+      "en": "a family and its followers",
+      "es": "una familia y su gente"
+     },
+     "x": {
+      "en": "Notes added to the Book of Deer, among the first Gaelic written in Scotland, name the chief of a clan.",
+      "es": "Las notas añadidas al Libro de Deer, de lo primero escrito en gaélico en Escocia, nombran al jefe de un clan."
+     }
+    },
+    {
+     "y": 1420,
+     "lang": "scots",
+     "w": "clan",
+     "at": [
+      -3.36,
+      56.2
+     ],
+     "place": {
+      "en": "Loch Leven, Wyntoun's chronicle",
+      "es": "Loch Leven, la crónica de Wyntoun"
+     },
+     "x": {
+      "en": "Andrew Wyntoun tells how two clans fought before the king at Perth in 1396, thirty men a side.",
+      "es": "Andrew Wyntoun cuenta cómo dos clanes pelearon ante el rey en Perth en 1396, treinta hombres por bando."
+     }
+    },
+    {
+     "y": 1750,
+     "lang": "french",
+     "w": "clan",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris, a pocket dictionary",
+      "es": "París, un diccionario de bolsillo"
+     },
+     "x": {
+      "en": "Four years after Culloden, the battle that broke the clans, the abbé Prévost explains what they are.",
+      "es": "Cuatro años después de Culloden, la batalla que acabó con los clanes, el abate Prévost explica qué son."
+     }
+    },
+    {
+     "y": 1790,
+     "lang": "german",
+     "w": "Clan",
+     "at": [
+      9.93,
+      51.53
+     ],
+     "place": {
+      "en": "Germany",
+      "es": "Alemania"
+     },
+     "x": {
+      "en": "Europe was reading the songs of Ossian. Later the word stretched to totems, mafias and big families.",
+      "es": "Europa leía los cantos de Ossian. Después la palabra se estiró hasta los tótems, las mafias y las familias grandes."
+     },
+     "of": 4
+    }
+   ],
+   "src": [
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Clan",
+    "Dictionaries of the Scots Language, clan",
+    "Trésor de la langue française informatisé, clan"
+   ]
+  },
+  {
+   "id": "coach",
+   "icon": "🐎",
+   "kind": "loan",
+   "name": {
+    "en": "coach",
+    "es": "coche",
+    "pt": "coche",
+    "fr": "coche",
+    "de": "Kutsche"
+   },
+   "story": {
+    "en": "Kocs is a village on the road from Buda to Vienna. In the 15th century its wheelwrights built a light, quick wagon, a kocsi szekér, and soon every prince wanted one: Kutsche, coche, coach. In Spanish it became the car. At Oxford, students called the tutor who carried them through an examination a coach; the rowers borrowed the joke, and now a coach shouts from the side of every pitch. (A few scholars look to Czech instead.)",
+    "es": "Kocs es un pueblo en el camino de Buda a Viena. En el siglo XV, sus carreteros hacían un carro ligero y rápido, el kocsi szekér, y pronto todos los príncipes quisieron uno: Kutsche, coach, coche. En español acabó siendo el automóvil. En Oxford, los estudiantes llamaban coach al maestro particular que los \"llevaba\" hasta pasar el examen; los remeros copiaron el chiste, y hoy hay un coach gritando junto a cada cancha. (Algún estudioso prefiere un origen checo.)"
+   },
+   "stops": [
+    {
+     "y": 1493,
+     "lang": "hungarian",
+     "w": "kocsi",
+     "at": [
+      18.21,
+      47.61
+     ],
+     "place": {
+      "en": "Kocs, Hungary",
+      "es": "Kocs, Hungría"
+     },
+     "means": {
+      "en": "(a wagon) from Kocs",
+      "es": "(carro) de Kocs"
+     },
+     "x": {
+      "en": "Horses were changed here, on the road between the two capitals.",
+      "es": "Aquí se cambiaban los caballos, en el camino entre las dos capitales."
+     }
+    },
+    {
+     "y": 1540,
+     "lang": "german",
+     "w": "Gutsche",
+     "at": [
+      16.37,
+      48.21
+     ],
+     "place": {
+      "en": "Vienna",
+      "es": "Viena"
+     },
+     "means": {
+      "en": "a covered travelling carriage",
+      "es": "un carruaje cubierto para viajar"
+     },
+     "x": {
+      "en": "The first texts explain the novelty with another word: Gutschenwagen, a Kocs-wagon.",
+      "es": "Los primeros textos explican la novedad con otra palabra: Gutschenwagen, carro de Kocs."
+     }
+    },
+    {
+     "y": 1550,
+     "lang": "spanish",
+     "w": "coche",
+     "at": [
+      -4.72,
+      41.65
+     ],
+     "place": {
+      "en": "Valladolid, the emperor's court",
+      "es": "Valladolid, la corte del emperador"
+     },
+     "x": {
+      "en": "Charles V was a Habsburg of Vienna's family and king of Castile: perhaps his court brought the fashion.",
+      "es": "Carlos V era de los Habsburgo de Viena y rey de Castilla: quizá su corte trajo la moda."
+     },
+     "of": 0,
+     "sure": false
+    },
+    {
+     "y": 1550,
+     "lang": "french",
+     "w": "coche",
+     "at": [
+      2.35,
+      48.85
+     ],
+     "place": {
+      "en": "Paris",
+      "es": "París"
+     },
+     "of": 1
+    },
+    {
+     "y": 1556,
+     "lang": "english",
+     "w": "coache",
+     "at": [
+      -0.13,
+      51.51
+     ],
+     "place": {
+      "en": "London",
+      "es": "Londres"
+     }
+    },
+    {
+     "y": 1830,
+     "lang": "english",
+     "w": "coach",
+     "at": [
+      -1.26,
+      51.75
+     ],
+     "place": {
+      "en": "Oxford",
+      "es": "Oxford"
+     },
+     "means": {
+      "en": "a private tutor",
+      "es": "un maestro particular"
+     },
+     "x": {
+      "en": "Student slang: he carries you to where you want to go.",
+      "es": "Jerga de estudiantes: te lleva adonde quieres llegar."
+     }
+    },
+    {
+     "y": 1861,
+     "lang": "english",
+     "w": "coach",
+     "at": [
+      -1.25,
+      51.74
+     ],
+     "place": {
+      "en": "The rowers of Oxford and Cambridge",
+      "es": "Los remeros de Oxford y Cambridge"
+     },
+     "means": {
+      "en": "a trainer in sport",
+      "es": "un entrenador deportivo"
+     }
+    },
+    {
+     "y": 1910,
+     "lang": "spanish",
+     "w": "coche",
+     "at": [
+      -99.13,
+      19.43
+     ],
+     "place": {
+      "en": "Mexico City",
+      "es": "Ciudad de México"
+     },
+     "means": {
+      "en": "a motor car",
+      "es": "un automóvil"
+     },
+     "x": {
+      "en": "Mexico also says carro. In Guatemala, careful: a coche is a pig, from the call coch, coch.",
+      "es": "En México también se dice carro. En Guatemala, cuidado: un coche es un cerdo, por el grito coch, coch."
+     },
+     "of": 2
+    }
+   ],
+   "src": [
+    "W. Pfeifer, Etymologisches Wörterbuch des Deutschen, Kutsche, Coach",
+    "Trésor de la langue française informatisé, coach",
+    "J. Coromines, Diccionari etimològic i complementari de la llengua catalana, cotxe"
+   ]
+  },
+  {
+   "id": "glamour",
+   "icon": "✨",
+   "kind": "loan",
+   "name": {
+    "en": "glamour",
+    "es": "glamur",
+    "pt": "glamour",
+    "fr": "glamour",
+    "de": "Glamour"
+   },
+   "story": {
+    "en": "Glamour is grammar. In the Middle Ages grammar meant Latin, and to people who could not read, a man with a Latin book might as well be a wizard. French made grimoire, a book of spells, from gramaire. In Scotland the word swapped r for l: to cast the glamour was to bewitch somebody's eyes. Walter Scott's books took it to England, and Hollywood to the world. The spell is still cast on the eyes.",
+    "es": "Glamur es gramática. En la Edad Media, gramática quería decir latín, y para quien no sabía leer, un hombre con un libro en latín bien podía ser un brujo. De gramaire, el francés sacó grimoire, libro de hechizos. En Escocia la palabra cambió la r por l: echar el glamour era embrujarle los ojos a alguien. Los libros de Walter Scott la llevaron a Inglaterra, y Hollywood, al mundo. El hechizo sigue siendo para los ojos."
+   },
+   "stops": [
+    {
+     "y": -150,
+     "lang": "greek",
+     "w": "grammatikḗ",
+     "native": "γραμματική",
+     "at": [
+      29.92,
+      31.2
+     ],
+     "place": {
+      "en": "Alexandria",
+      "es": "Alejandría"
+     },
+     "means": {
+      "en": "the art of letters",
+      "es": "el arte de las letras"
+     }
+    },
+    {
+     "y": -50,
+     "lang": "latin",
+     "w": "grammatica",
+     "at": [
+      12.48,
+      41.89
+     ],
+     "place": {
+      "en": "Rome",
+      "es": "Roma"
+     }
+    },
+    {
+     "y": 1125,
+     "lang": "french",
+     "w": "gramaire",
+     "at": [
+      -0.36,
+      49.18
+     ],
+     "place": {
+      "en": "Normandy and England",
+      "es": "Normandía e Inglaterra"
+     },
+     "means": {
+      "en": "Latin and book learning",
+      "es": "el latín y el saber de los libros"
+     },
+     "x": {
+      "en": "By about 1165 it can also be a book of magic.",
+      "es": "Hacia 1165 ya puede ser también un libro de magia."
+     }
+    },
+    {
+     "y": 1325,
+     "lang": "english",
+     "w": "gramarye",
+     "at": [
+      -0.13,
+      51.51
+     ],
+     "place": {
+      "en": "England",
+      "es": "Inglaterra"
+     },
+     "means": {
+      "en": "learning; later, magic",
+      "es": "saber; más tarde, magia"
+     }
+    },
+    {
+     "y": 1715,
+     "lang": "scots",
+     "w": "glamer",
+     "at": [
+      -3.19,
+      55.65
+     ],
+     "place": {
+      "en": "Tweeddale, in the Borders",
+      "es": "Tweeddale, en el sur de Escocia"
+     },
+     "means": {
+      "en": "a spell that deceives the eyes",
+      "es": "un hechizo que engaña la vista"
+     },
+     "x": {
+      "en": "Burns, in 1789, still rhymes glamour with grammar, \"hell's black grammar\".",
+      "es": "Burns, en 1789, todavía rima glamour con grammar, la \"negra gramática del infierno\"."
+     }
+    },
+    {
+     "y": 1830,
+     "lang": "english",
+     "w": "glamour",
+     "at": [
+      -2.78,
+      55.6
+     ],
+     "place": {
+      "en": "Abbotsford, Walter Scott's house",
+      "es": "Abbotsford, la casa de Walter Scott"
+     },
+     "means": {
+      "en": "magic, charm",
+      "es": "magia, encanto"
+     }
+    },
+    {
+     "y": 1935,
+     "lang": "english",
+     "w": "glamour",
+     "at": [
+      -118.33,
+      34.1
+     ],
+     "place": {
+      "en": "Hollywood",
+      "es": "Hollywood"
+     },
+     "means": {
+      "en": "dazzling beauty",
+      "es": "belleza que deslumbra"
+     }
+    },
+    {
+     "y": 1950,
+     "lang": "spanish",
+     "w": "glamour, glamur",
+     "at": [
+      -99.13,
+      19.43
+     ],
+     "place": {
+      "en": "Mexico City, the golden age of film",
+      "es": "Ciudad de México, la época de oro del cine"
+     },
+     "x": {
+      "en": "The Academy admits it now as glamur, spelt as it sounds.",
+      "es": "La Academia ya la admite como glamur, escrita como suena."
+     }
+    }
+   ],
+   "src": [
+    "Dictionaries of the Scots Language, glamour",
+    "Trésor de la langue française informatisé, grammaire, grimoire",
+    "Diccionario panhispánico de dudas, glamour"
+   ]
+  }
+ ]
+}
