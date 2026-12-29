@@ -4,6 +4,7 @@
 import { geoContains } from 'd3-geo';
 import type { Topology } from 'topojson-specification';
 import { loadJSON, shapesFrom, type Shape } from '../data/store';
+import { firstLook } from './parts';
 import { L, fmtNumber, lang, tx } from '../app/i18n';
 import { LC } from '../layers/context';
 
@@ -77,9 +78,14 @@ export async function loadTongues(all = false): Promise<void> {
 }
 export const parts = (): Part[] => index?.parts ?? [];
 export const partOfZone = (id: string): string => PART_OF.get(id) ?? 'europe';
-export const partName = (id: string): string => (id === 'americas' ? L('The Americas', 'América') : L('Europe', 'Europa'));
 const within = (b: Part['box'], x: number, y: number) => x > b[0] && x < b[2] && y > b[1] && y < b[3];
-export const partAt = (lon: number, lat: number): string | null => parts().find((p) => within(p.box, lon, lat))?.id ?? null;
+/** The part a point is in: its zone's, or the one whose box it is in; two boxes can overlap, as Europe's and Africa's do around the Mediterranean. */
+export function partAt(lon: number, lat: number): string | null {
+  const in_ = parts().filter((p) => within(p.box, lon, lat));
+  if (in_.length < 2) return in_[0]?.id ?? null;
+  const z = zoneAt(lon, lat), f = firstLook(lon, lat);
+  return z ? partOfZone(z) : in_.find((p) => p.id === f)?.id ?? in_[0].id;
+}
 /** The part of the world the map is looking at; Europe from anywhere else. */
 export function partInView(): string { const c = window.atlas?.app.renderer.view.center(); return (c && partAt(c[0], c[1])) ?? 'europe'; }
 export const ready = () => !!index && told.length > 0;

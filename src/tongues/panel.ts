@@ -1,5 +1,5 @@
-// Languages through time (v0.108.0), Explore → Languages through time: what people spoke in Europe and on North Africa's
-// coast at any date from 500 BC, at home, at court and in writing, with a slider and a player; what any place spoke and who
+// Languages through time (v0.108.0), Explore → Languages through time: what people spoke in Europe, the Americas,
+// Africa and the Middle East at any date from 500 BC, at home, at court and in writing, with a slider and a player; what any place spoke and who
 // lived there; and each language on the map, with its words and a line written in it at each of its ages. The map is the
 // filter "Languages through time" (layer.ts), at the Time machine's date: while the panel is open its slider takes the place
 // of the Time machine's bar.
@@ -23,8 +23,9 @@ import { family, familyTree, type Tree } from './tree';
 import { setShow } from './trip-map';
 import { borrowed, wordPage, wordsTab, type WordHost, type WordId, type WordPage } from './words';
 import {
-  FIRST, LAST, branches, byLanguage, dialectIn, heardAt, homeAt, isDialect, langColor, langName, hasPage, language, languages, branchName, branchColor, lifeOf, lived, loadNotes, loadPage, loadTongues, loadTrips, textOf, tripOf, notesOf, percent, ranked, ready, rolled, saidAt, saidIn, stepAt, t5, wordList, yearNow, zone, zoneName, zones, type Said, type T2, type View, grown, partAt, partInView, partName, partOfZone, parts,
+  FIRST, LAST, branches, byLanguage, dialectIn, heardAt, homeAt, isDialect, langColor, langName, hasPage, language, languages, branchName, branchColor, lifeOf, lived, loadNotes, loadPage, loadTongues, loadTrips, textOf, tripOf, notesOf, percent, ranked, ready, rolled, saidAt, saidIn, stepAt, t5, wordList, yearNow, zone, zoneName, zones, type Said, type T2, type View, grown, partAt, partInView, partOfZone, parts,
 } from './data';
+import { look, partName } from './parts';
 
 const SHEET = 'tongues';
 type Tab = 'time' | 'langs' | 'tree' | 'words';
@@ -135,7 +136,7 @@ export class Tongues {
         this.option('pick', '');
         this.part = partInView();
         // The first time, a date when the map has the most to show; one the reader chose stays.
-        if (this.app.when == null) this.date(this.part === 'americas' ? 1450 : 1200); else if (this.app.when < FIRST) this.date(FIRST);
+        if (this.app.when == null) this.date(look(this.part).first); else if (this.app.when < FIRST) this.date(FIRST);
         this.render();
         const v = this.app.renderer.view, c = v.center();
         if (partAt(c[0], c[1]) !== this.part || v.zoom < 2.6) this.flyPart();
@@ -159,7 +160,7 @@ export class Tongues {
   private shownLang() { const i = this.app.instance(LAYER); return i ? pickedOf(i) : null; }
   private fly(at: [number, number], zoom: number) { const v = this.app.renderer.view; v.flyTo({ lon: at[0], lat: at[1], zoom: Math.min(v.maxZoom, zoom) }, 1400); }
 
-  private flyPart() { if (this.part === 'americas') this.fly([-84, 14], 2.3); else this.fly([8, 47], 4); }
+  private flyPart() { const l = look(this.part); this.fly(l.at, l.zoom); }
   private moment(): Moment[] { return this.moments.filter((m) => (m.part ?? 'europe') === this.part); }
 
   // ---- The date --------------------------------------------------------------------------------------------------------
@@ -269,7 +270,7 @@ export class Tongues {
     today.addEventListener('click', () => { this.stop(); this.date(null); });
     u.range = h('input', { type: 'range', class: 'slider rel-range', min: String(FIRST), max: String(LAST), step: String(STEP), 'data-tng': 'range', 'aria-label': L('Date', 'Fecha') }) as HTMLInputElement;
     u.range.addEventListener('input', () => { this.stop(); this.date(Number(u.range!.value)); });
-    const quick = h('div', { class: 'chip-row' }, ...(this.part === 'americas' ? [-500, 500, 1000, 1450, 1600, 1750, 1850, 1920] : [-500, 100, 500, 800, 1000, 1200, 1500, 1800]).map((y) => { const b = h('button', { type: 'button', class: 'pill sm', 'data-tng-year': String(y) }, dateText(y)); b.addEventListener('click', () => { this.stop(); this.date(y); }); return b; }));
+    const quick = h('div', { class: 'chip-row' }, ...look(this.part).dates.map((y) => { const b = h('button', { type: 'button', class: 'pill sm', 'data-tng-year': String(y) }, dateText(y)); b.addEventListener('click', () => { this.stop(); this.date(y); }); return b; }));
     return [h('div', { class: 'rel-when' }, u.date, h('div', { class: 'rel-btns' }, nav(-1, L('Earlier', 'Antes'), ChevronLeft), u.play, nav(1, L('Later', 'Después'), ChevronRight), today)), u.range, quick];
   }
   private views(): HTMLElement {
@@ -299,8 +300,11 @@ export class Tongues {
       b.addEventListener('click', () => this.visit(m));
       return b;
     }));
-    const where = parts().length < 2 ? null : segmented<string>(this.part, parts().map((p) => ({ value: p.id, label: partName(p.id) })), (v) => { this.part = v; this.stop(); this.place = null; this.flyPart(); this.render(); });
-    where?.setAttribute('data-tng', 'part');
+    const where = parts().length < 2 ? null : h('div', { class: 'chip-row', 'data-tng': 'part', role: 'group', 'aria-label': L('Part of the world', 'Parte del mundo') }, ...parts().map((p) => {
+      const on = p.id === this.part, b = h('button', { type: 'button', class: `pill sm${on ? ' on' : ''}`, 'aria-pressed': String(on) }, partName(p.id));
+      b.addEventListener('click', () => { if (this.part === p.id) { this.flyPart(); return; } this.part = p.id; this.stop(); this.place = null; this.flyPart(); this.render(); });
+      return b;
+    }));
     return h('div', null, where, ...bar, this.views(), u.now, u.place,
       h('div', { class: 'sec-title' }, L('On the map', 'En el mapa')), h('p', { class: 'muted small' }, L('Show the languages’ names, or one word as each place said it.', 'Muestra los nombres de las lenguas o una palabra como la decía cada lugar.')), chips,
       h('div', { class: 'sec-title' }, L('Languages at this date', 'Lenguas en esta fecha')), u.heard,
@@ -325,6 +329,9 @@ export class Tongues {
       ...(this.part === 'americas' ? [
         p(L('In the Americas, only the Maya and a few of their neighbours wrote down their languages before 1492. For the rest, the map before then follows what linguists work out from today’s languages, what archaeologists find and what each people tells of its own past. Where no one can tell, it says “A language nobody wrote down”.', 'En América, solo los mayas y unos pocos vecinos escribieron sus lenguas antes de 1492. Para las demás, el mapa anterior a esa fecha sigue lo que los lingüistas deducen de las lenguas de hoy, lo que encuentran los arqueólogos y lo que cada pueblo cuenta de su pasado. Donde nadie puede saberlo, dice “Una lengua que nadie escribió”.')),
         p(L('A colour here often stands for a family of many languages, not for one: there were more than a thousand. The newcomers’ epidemics, wars and forced labour killed most people within a few generations, and nobody counted them. The shares follow those who were left.', 'Aquí un color suele ser una familia de muchas lenguas, no una sola: había más de mil. Las epidemias, las guerras y el trabajo forzado que trajeron los recién llegados mataron a la mayoría de la gente en pocas generaciones, y nadie los contó. Las partes son las de quienes quedaron.')),
+      ] : this.part === 'africa' ? [
+        p(L('Egypt, the Middle East and Ethiopia have written witnesses for most of these 2,500 years. South of the Sahara most languages were first written down between 800 and 1900. Before that the map follows what linguists work out from today’s languages, what archaeologists find, and the history that griots, court historians and families have handed down.', 'Egipto, Medio Oriente y Etiopía tienen testimonios escritos de casi todos estos 2500 años. Al sur del Sahara, la mayoría de las lenguas se escribió por primera vez entre 800 y 1900. Antes de eso, el mapa sigue lo que los lingüistas deducen de las lenguas de hoy, lo que encuentran los arqueólogos y la historia que han transmitido los griots, los historiadores de las cortes y las familias.')),
+        p(L('A colour here often stands for a group of sister languages, not for one: Africa alone has some 2,000. Many people speak three or four every day, one at home, another at the market and another at school. The map shows the one of the home.', 'Aquí un color suele ser un grupo de lenguas hermanas, no una sola: solo en África hay unas 2000. Mucha gente habla tres o cuatro cada día: una en casa, otra en el mercado y otra en la escuela. El mapa muestra la de casa.')),
       ] : [
         p(L('No one went to bed speaking Latin and woke up speaking Spanish. The map changes the name around 750, but people only noticed that their speech and the Latin of the books had become two languages between about 800 and 1200.', 'Nadie se acostó hablando latín y se despertó hablando español. El mapa cambia el nombre hacia 750, pero la gente solo notó que su habla y el latín de los libros ya eran dos lenguas entre 800 y 1200, más o menos.'))
       ]),
