@@ -129,13 +129,13 @@ export class Tongues {
       const [id, y] = (what ?? '').split('@');
       if (id.startsWith('word:') || id.startsWith('text:')) { await loadTrips(); if (this.body !== body) return; this.tab = 'words'; if (tripOf(id.slice(5)) || textOf(id.slice(5))) { this.setWord(id as WordId, y ? Number(y) : undefined); return; } }
       if (id.startsWith('tree:')) { this.tab = 'tree'; this.half = id.slice(5) === 'germanic' ? 'germanic' : 'italic'; this.option('pick', ''); if (y) this.date(Number(y)); else if (this.app.when != null && this.app.when < FIRST) this.date(FIRST); this.render(); return; }
-      if (id.startsWith('in:') && zone(id.slice(3))) { this.place = id.slice(3); this.part = partOfZone(this.place); if (y) this.date(Number(y)); this.render(); this.fly(middle(this.place), 5); return; }
+      if (id.startsWith('in:') && zone(id.slice(3))) { this.place = id.slice(3); this.part = partOfZone(this.place); if (y) this.date(Number(y)); this.render(); this.ui.place?.scrollIntoView({ block: 'start' }); this.fly(middle(this.place), 5); return; }
       if (id && language(rolled(id))) this.setLang(rolled(id), y ? Number(y) : undefined);
       else {
         this.option('pick', '');
         this.part = partInView();
         // The first time, a date when the map has the most to show; one the reader chose stays.
-        if (this.app.when == null) this.date(1200); else if (this.app.when < FIRST) this.date(FIRST);
+        if (this.app.when == null) this.date(this.part === 'americas' ? 1450 : 1200); else if (this.app.when < FIRST) this.date(FIRST);
         this.render();
         const v = this.app.renderer.view, c = v.center();
         if (partAt(c[0], c[1]) !== this.part || v.zoom < 2.6) this.flyPart();

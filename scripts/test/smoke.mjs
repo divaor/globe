@@ -13111,7 +13111,8 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await wait(1800);
   const parts = () => F(() => ({ on: document.querySelector('[data-tng="part"] .on, [data-tng="part"] [aria-pressed="true"], [data-tng="part"] [aria-checked="true"]')?.textContent.trim(), quick: [...document.querySelectorAll('[data-tng-year]')].map((x) => x.textContent.trim()), n: document.querySelectorAll('[data-moment]').length }));
   const am = await parts(), c0 = await centre();
-  check(am.on === 'The Americas' && am.quick.includes('1450') && am.quick.includes('1920') && am.n >= 24 && c0[0] < -60, `over the Americas it opens with that part: ${am.on}, ${am.quick.join(', ')}; ${am.n} moments`);
+  const y0 = await F(() => window.atlas.app.when);
+  check(am.on === 'The Americas' && y0 === 1450 && am.quick.includes('1450') && am.quick.includes('1920') && am.n >= 24 && c0[0] < -60, `over the Americas it opens with that part, in ${y0}: ${am.on}, ${am.quick.join(', ')}; ${am.n} moments`);
   await F(() => [...document.querySelectorAll('[data-tng="part"] button')].find((b) => /Europe/.test(b.textContent))?.click()); await wait(1900);
   const eu = await parts(), c1 = await centre();
   check(eu.on === 'Europe' && eu.quick.includes('1200') && c1[0] > -10 && eu.n !== am.n, `the switch goes to Europe (${c1.map(Math.round)}), with ${eu.n} moments of its own`);
@@ -13173,7 +13174,9 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     const x = await open({ ...devices['Pixel 7'] }, `#p=globe&l=political&c=-72,-13,3&lang=${lg}&languages=in:pe-cusco@1650`);
     await x.page.waitForFunction(() => document.querySelector('[data-tng="home"]'), null, { timeout: 30000 }).catch(() => {}); await x.page.waitForTimeout(900);
     const t = await x.page.evaluate(() => (document.querySelector('.sheet:not([hidden])')?.innerText ?? '').replace(/\s+/g, ' '));
-    check(w.every((r) => r.test(t)) && !x.errors.length, `${lg}, from a link to Cusco in 1650: ${t.slice(0, 60)}… ${/(🏠.{0,80})/u.exec(t.slice(60))?.[1] ?? ''}${x.errors.length ? ` errors: ${x.errors.join(' | ')}` : ''}`);
+    // On a phone the link leads to the place's card, not to the top of the panel.
+    const seen = await x.page.evaluate(() => { const b = document.querySelector('[data-tng="home"]')?.getBoundingClientRect(); return !!b && b.top < window.innerHeight && b.top > 0; });
+    check(seen && w.every((r) => r.test(t)) && !x.errors.length, `${lg}, from a link to Cusco in 1650, with its card in sight: ${t.slice(0, 60)}… ${/(🏠.{0,80})/u.exec(t.slice(60))?.[1] ?? ''}${x.errors.length ? ` errors: ${x.errors.join(' | ')}` : ''}`);
     await x.ctx.close();
   }
 }
