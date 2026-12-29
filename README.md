@@ -1862,9 +1862,10 @@ before. The cut is made after simplification, so no other shape moves. What is b
 the borders timeline's 2026 map (`build-history.mjs --keep-colours` on the recorded source commit: only
 `world_2026.json` changes), Put it on the map's places, the stories' areas that take in either, the animals' countries,
 the map games' capitals and the travel guide's Laayoune.
-**Regions corrected** (v0.110.0). Natural Earth gives two provinces of Ecuador each other's names (Ambato is in
-Tungurahua, Tena in Napo) and files 63 cities under a neighbouring region: La Plata, Mar del Plata, Puno, Xining, Tirana...
-`scripts/data/region-fixes.mjs` puts them right when the maps are built, and `--check` sees that they stay so.
+**Regions corrected** (v0.110.0). Natural Earth gives some regions the name of another one of their country: two of
+Ecuador (Ambato is in Tungurahua, Tena in Napo), four of Eritrea, eight of Guyana and two of Slovenia. It also files 63
+cities under a neighbouring region: La Plata, Mar del Plata, Puno, Xining, Tirana... `scripts/data/region-fixes.mjs`
+puts them right when the maps are built, and `--check` sees that they stay so.
 
 **Countries whole** (v0.58.1). Natural Earth draws the north of Cyprus that Turkish Cypriots administer (recognised
 only by Türkiye) and the UN buffer zone, Somaliland and Baikonur apart from Cyprus, Somalia and Kazakhstan.
