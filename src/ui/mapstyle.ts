@@ -16,7 +16,7 @@ export class MapStyleMenu {
   private anchor: HTMLElement | null = null;
 
   constructor(private app: App, root: HTMLElement) {
-    this.el = h('div', { class: 'mapstyle glass', hidden: true, role: 'dialog', 'aria-label': 'Map style' });
+    this.el = h('div', { class: 'mapstyle glass', hidden: true, role: 'dialog', 'aria-label': L('Map style', 'Estilo del mapa') });
     root.append(this.el);
     document.addEventListener('pointerdown', (e) => {
       if (this.el.hidden) return;

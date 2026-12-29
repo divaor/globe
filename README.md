@@ -414,6 +414,9 @@ A backup made as Atlas Globe still opens.
     of 118 places in 1500"). Hand-written profiles of the cultures of the past (life expectancy, income in Maddison
     Project dollars, food, government, languages) and, from 1800, Gapminder's numbers by today's countries under each
     polity and Regimes of the World's governments.
+  - **The old maps in your language (v0.115.0):** the countries, empires, cultures and peoples of the border maps have their
+    names in Spanish, Portuguese, French and German on the map, on the cards, under the mouse, in the changes between two maps
+    and in Life in the past ("Virreinato de Nueva España", "Heiliges Römisches Reich"). A people's own name stays as it is.
   - **The panel of a place (v0.113.0):** a short answer ends its label's line; a long one goes under it, across the
     panel; what goes with it (the same at home today) on a smaller line of its own.
   - **Play with time (v0.67.0):**
@@ -1888,6 +1891,12 @@ Main sources: Natural Earth (public domain), NASA Blue Marble and GIBS, NOAA ETO
 ECMWF ERA-Interim, GPCP, Köppen–Geiger (Kottek/Rubel), GeoNames (CC BY 4.0), aourednik/historical-basemaps (GPL-3.0),
 Merdith et al. 2021 plate model (CC BY 4.0), PB2002 plates (ODC-By), CIA World Factbook, World Bank, Our World in Data
 (CC BY 4.0), mledoze/countries (ODbL), Unicode CLDR, flag-icons (MIT).
+
+**The names on the old maps** (v0.115.0) are written by hand in `scripts/data/history/names.txt`, one line per name of the
+maps with its English, Spanish, Portuguese, French and German; the English also corrects what the maps misspell ("Burgandy")
+or name wrongly (Brazil was no kingdom in 1878). `scripts/data/history/build-names.mjs` makes `public/data/history/names.json`
+and `--list` tells which names have no line: about 1,700, nearly all of them peoples' own names. The maps' data and everything that
+points at it (Life in the past, the search's former countries) still go by the maps' own spelling.
 
 **Western Sahara** (v0.43.6) is drawn whole. Natural Earth (since v5) puts the part Morocco administers, west of the
 sand wall, inside Morocco and keeps only the strip east of it as Western Sahara. `scripts/data/build-base.mjs` cuts
