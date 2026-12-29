@@ -883,6 +883,13 @@ A backup made as Atlas Globe still opens.
     relatives, Bantu) and pages to follow 19 languages, from Egyptian and Aramaic to Arabic, Hebrew,
     Turkish, Swahili and Zulu. Most first word lists of West Africa come from the freed captives who told Sigismund Koelle their
     languages in Freetown, printed in 1854; each note names the speaker where the book does.
+  - **Asia, the first half (v0.113.0):** a fourth part, from Kyiv and Isfahan to Kamchatka and Sri Lanka: Ukraine, Belarus, Russia,
+    the Caucasus' north, Iran, Afghanistan, Central Asia, Pakistan, India, Nepal, Bhutan, Bangladesh, Sri Lanka and the Maldives, with
+    43 moments of its own. The Prakrits turning into Hindi, Bengali and Marathi, Sanskrit and then Persian at the courts of half a
+    continent, Turkic crossing the steppe, the first languages of Siberia, and the alphabets that states gave and took away. Four
+    more family trees (Slavic and Baltic, Iranian and Indo-Aryan, Dravidian, Turkic), 22 more pages to follow a language, from Church
+    Slavonic and Persian to Hindi and Urdu, Tamil and Sinhala, and a guided tour, The tongues of Asia (10 stops). East and Southeast
+    Asia and the Pacific come next.
 - **Follow a language (Languages through time → a language, or Family tree, v0.109.0):** a page for each Romance and Germanic
   language, 52 in all, from Latin and Old Germanic to today's.
   - Its journey, one step at a time: each step moves the map to its year and place, and to what was spoken at home, at court or
@@ -2056,7 +2063,9 @@ languages and the texts through the ages (`trips/`, `gifts/`, `texts/`, v0.110.0
 each one names (Corominas, TLFi, DWDS, Treccani, SAOB, Etymonline and others), and texts letter by letter from editions. The
 Americas (v0.111.0) follow, besides, today's censuses (the American Community Survey, Statistics Canada, INEGI, IBGE, INEI, INE
 and others), the colonial counts and grammars, and what each people publishes about its own language; what was spoken before the
-first written witness is what linguists and archaeologists conclude, and `unknown` where they cannot.
+first written witness is what linguists and archaeologists conclude, and `unknown` where they cannot. Asia (v0.113.0) follows the
+inscriptions, the censuses from the Russian Empire's of 1897 and British India's to today's, and the Linguistic Survey of India; some
+of northern India's lines are cut along district boundaries from OCHA's Common Operational Datasets (CC BY-IGO).
 
 **Myths and legends** (`scripts/data/legends/build-legends.mjs` builds `public/data/legends/`, v0.103.0; the format and the
 rules are in `scripts/data/legends/README.md`): written for this app, one file per part of the world, from the old texts,
