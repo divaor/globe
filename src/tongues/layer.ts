@@ -112,6 +112,7 @@ const COUNTRY: Record<string, string> = {
   dk: 'DNK', se: 'SWE', no: 'NOR', is: 'ISL', fo: 'FRO', fi: 'FIN', ee: 'EST', lv: 'LVA', lt: 'LTU', gb: 'GBR', ie: 'IRL', im: 'IMN', pl: 'POL', sk: 'SVK', hu: 'HUN', ro: 'ROU', md: 'MDA', si: 'SVN', hr: 'HRV', ba: 'BIH', rs: 'SRB', me: 'MNE', xk: 'XKX', mk: 'MKD', al: 'ALB', gr: 'GRC', bg: 'BGR',
   us: 'USA', bm: 'BMU', ca: 'CAN', gl: 'GRL', pm: 'SPM', mx: 'MEX', gt: 'GTM', bz: 'BLZ', hn: 'HND', sv: 'SLV', ni: 'NIC', cr: 'CRI', pa: 'PAN', cu: 'CUB', do: 'DOM', ht: 'HTI', jm: 'JAM', pr: 'PRI', tt: 'TTO', bs: 'BHS', bb: 'BRB', lc: 'LCA',
   vc: 'VCT', gd: 'GRD', ag: 'ATG', dm: 'DMA', kn: 'KNA', aw: 'ABW', cw: 'CUW', gy: 'GUY', sr: 'SUR', co: 'COL', ve: 'VEN', ec: 'ECU', pe: 'PER', bo: 'BOL', br: 'BRA', cl: 'CHL', ar: 'ARG', py: 'PRY', uy: 'URY', fk: 'FLK',
+  ua: 'UKR', by: 'BLR',
 };
 
 function drawFill(rc: RenderCtx, inst: LayerInstance) {
