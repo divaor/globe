@@ -2450,6 +2450,8 @@ button.rel-row { cursor: pointer; }
 .tng-lang { display: flex; flex-direction: column; gap: 2px; padding: 8px 10px; border: 1px solid var(--line); border-left: 5px solid var(--rel); border-radius: var(--r-md); background: var(--chip); color: inherit; font: inherit; font-size: var(--fs-sm); text-align: left; cursor: pointer; }
 .tng-title { display: flex; align-items: center; font-size: var(--fs-xl); }
 .tng-scroll { overflow-x: auto; }
+/* The parts of the world: one row that slides sideways on a phone, all of them in sight on a wide screen. */
+@media (max-width: 700px) { .religions .tng-parts, .tng-parts { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; margin-inline: -4px; padding-inline: 4px; } .tng-parts > * { flex: none; } }
 .tng-table { border-collapse: collapse; font-size: var(--fs-sm); }
 .tng-table th, .tng-table td { padding: 5px 12px 5px 0; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
 .tng-table tbody th { color: var(--muted); font-weight: 400; }

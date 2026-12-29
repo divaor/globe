@@ -890,8 +890,18 @@ A backup made as Atlas Globe still opens.
     43 moments of its own. The Prakrits turning into Hindi, Bengali and Marathi, Sanskrit and then Persian at the courts of half a
     continent, Turkic crossing the steppe, the first languages of Siberia, and the alphabets that states gave and took away. Four
     more family trees (Slavic and Baltic, Iranian and Indo-Aryan, Dravidian, Turkic), 22 more pages to follow a language, from Church
-    Slavonic and Persian to Hindi and Urdu, Tamil and Sinhala, and a guided tour, The tongues of Asia (10 stops). East and Southeast
-    Asia and the Pacific come next.
+    Slavonic and Persian to Hindi and Urdu, Tamil and Sinhala, and a guided tour, The tongues of Asia (10 stops).
+  - **East and Southeast Asia, Australia and the Pacific (v0.114.0):** two more parts that complete the world. One goes from
+    Mongolia, Tibet, China, Korea and Japan to Burma, Vietnam, Java and the Philippines, with 43 moments of its own; the other from New
+    Guinea and Australia to Hawaii, New Zealand and Easter Island, with 27. One written Chinese over many spoken ones, Japanese and Korean
+    finding letters of their own, Malay carried from port to port until it became Indonesian, canoes that took one family of languages
+    from Taiwan to Madagascar and Easter Island, and hundreds of Australian and Papuan languages, with what was done to those who spoke
+    them. An island shows nobody until its first canoes land. Groups too small to see are a dot with
+    their name, and a tap in the sea beside them opens them. Svalbard, Christmas Island and the Cocos Islands have their own entries
+    too. Two more family trees (Sino-Tibetan, Austronesian), 22 more pages to follow a language (Chinese, Mandarin, Cantonese,
+    Hokkien, Japanese, Korean, Mongolian, Tibetan, Ainu, Vietnamese, Khmer, Thai, Burmese, Malay and Indonesian, Javanese, Tagalog,
+    Cebuano, Māori, Hawaiian, Tok Pisin, Western Desert and Kaurna), and two guided tours (Languages that crossed the Pacific; The
+    brush and the voice, 10 stops each).
 - **Follow a language (Languages through time → a language, or Family tree, v0.109.0):** a page for each Romance and Germanic
   language, 52 in all, from Latin and Old Germanic to today's.
   - Its journey, one step at a time: each step moves the map to its year and place, and to what was spoken at home, at court or
@@ -2069,7 +2079,11 @@ Americas (v0.111.0) follow, besides, today's censuses (the American Community Su
 and others), the colonial counts and grammars, and what each people publishes about its own language; what was spoken before the
 first written witness is what linguists and archaeologists conclude, and `unknown` where they cannot. Asia (v0.113.0) follows the
 inscriptions, the censuses from the Russian Empire's of 1897 and British India's to today's, and the Linguistic Survey of India; some
-of northern India's lines are cut along district boundaries from OCHA's Common Operational Datasets (CC BY-IGO).
+of northern India's lines are cut along district boundaries from OCHA's Common Operational Datasets (CC BY-IGO). East and Southeast
+Asia, Australia and the Pacific (v0.114.0) follow the dynastic histories and rhyme books, the inscriptions, the first word lists of
+travellers and missionaries, the censuses, and what language centres and the University of Newcastle's map of colonial massacres
+publish; some lines there are cut along county boundaries from geoBoundaries (public domain) and district boundaries from OCHA (the
+Myanmar Information Management Unit, the Royal Thai Survey Department and Laos' National Geographic Department, CC BY-IGO).
 
 **Myths and legends** (`scripts/data/legends/build-legends.mjs` builds `public/data/legends/`, v0.103.0; the format and the
 rules are in `scripts/data/legends/README.md`): written for this app, one file per part of the world, from the old texts,

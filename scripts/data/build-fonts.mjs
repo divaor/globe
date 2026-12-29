@@ -56,6 +56,15 @@ const BLOCKS = [
   [0x1780, 0x17ff, 'NotoSansKhmer'], [0x19e0, 0x19ff, 'NotoSansKhmer'], [0x1800, 0x18af, 'NotoSansMongolian'],
   [0x1b00, 0x1b7f, 'NotoSansBalinese'], [0x1c50, 0x1c7f, 'NotoSansOlChiki'], [0xa980, 0xa9df, 'NotoSansJavanese'],
   [0x2800, 0x28ff, 'NotoSansSymbols2'],
+  // Southeast Asia and its islands, and the hills of southern China.
+  [0x1720, 0x173f, 'NotoSansHanunoo'], [0x1740, 0x175f, 'NotoSansBuhid'], [0x1760, 0x177f, 'NotoSansTagbanwa'],
+  [0x1950, 0x197f, 'NotoSansTaiLe'], [0x1980, 0x19df, 'NotoSansNewTaiLue'], [0x1a00, 0x1a1f, 'NotoSansBuginese'],
+  [0x1a20, 0x1aaf, 'NotoSansTaiTham'], [0x1b80, 0x1bbf, 'NotoSansSundanese'], [0x1cc0, 0x1ccf, 'NotoSansSundanese'],
+  [0x1bc0, 0x1bff, 'NotoSansBatak'], [0xa4d0, 0xa4ff, 'NotoSansLisu'], [0xa900, 0xa92f, 'NotoSansKayahLi'],
+  [0xa930, 0xa95f, 'NotoSansRejang'], [0xa9e0, 0xa9ff, 'NotoSansMyanmar'], [0xaa00, 0xaa5f, 'NotoSansCham'],
+  [0xaa60, 0xaa7f, 'NotoSansMyanmar'], [0xaa80, 0xaadf, 'NotoSansTaiViet'], [0x10d00, 0x10d3f, 'NotoSansHanifiRohingya'],
+  [0x16f00, 0x16f9f, 'NotoSansMiao'], [0x18b00, 0x18cff, 'NotoSerifKhitanSmallScript'],
+  [0x1e100, 0x1e14f, 'NotoSerifNyiakengPuachueHmong'],
   // Old Cyrillic, as in the first Slavic books: ѧ, ꙑ and the signs over holy words.
   [0x0460, 0x0489, 'NotoSans'], [0x2de0, 0x2dff, 'NotoSans'], [0xa640, 0xa69f, 'NotoSans'],
   [0x2c00, 0x2c5f, 'NotoSansGlagolitic'], [0x1e000, 0x1e02f, 'NotoSansGlagolitic'],
