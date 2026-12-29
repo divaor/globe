@@ -13428,6 +13428,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
 
   // Small groups of islands: a dot with a name from afar, opened by a tap in the sea beside it; and the last places, added for whole seas.
   await fly([176, -14], 5); await when(1700); await wait(900);
+  await page.waitForFunction(() => window.atlas.app.renderer.labels.drawn.some((l) => /Vanuatu/.test(l.text)), null, { timeout: 8000 }).catch(() => {});
   const drawn = await F(() => window.atlas.app.renderer.labels.drawn.map((l) => l.text)), isles = ['Samoan', 'Tongan', 'Tuvaluan', 'Vanuatu', 'Fijian'].filter((n) => drawn.some((x) => x.includes(n)));
   await tap([179.45, -8.35]); await wait(1300); const tv = (await info()).place;
   check(isles.length >= 3 && tv === 'tv-tuvalu', `the islands' names from afar: ${isles.join(', ')}; a tap beside Funafuti opens ${tv}`);
@@ -13435,7 +13436,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(sv[0].l === 'russian' && sv[1].l === 'russian' && sv[2].l === 'norwegian' && cx[1].l === 'yue' && cx[2].l === 'english' && eh[0].place === 'eh-western-sahara', `Svalbard: ${say(sv)}; Christmas Island: ${say(cx)}; Western Sahara: ${say(eh)}`);
 
   // Two more family trees, and two journeys.
-  for (const [id, w] of [['sino-tibetan', /Mandarin|Cantonese/], ['austronesian', /Malay|Tagalog|Maori/]]) {
+  for (const [id, w] of [['sino-tibetan', /Mandarin|Cantonese/], ['austronesian', /Malay|Tagalog|M[aā]ori/]]) {
     await F((id) => window.atlas.tongues.open(`tree:${id}`), id); await wait(1400); await when(1900);
     const t = await text('[data-tng="tree"]') || await text('.sheet:not([hidden])');
     check(w.test(t) && await F((id) => document.querySelector(`[data-tng="half"] [data-view="${id}"]`)?.getAttribute('aria-pressed') === 'true', id), `the tree of ${id}: ${t.slice(0, 120)}…`);

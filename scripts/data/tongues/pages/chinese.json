@@ -1,0 +1,593 @@
+{
+ "intro": {
+  "en": "A family of languages as far apart as Spanish and French, held together for two thousand years by one way of writing. This is their common story: from questions scratched on bones to a page that Shanghai, Canton and Xiamen read aloud in three ways.",
+  "es": "Una familia de lenguas tan distintas como el español y el francés, unidas durante dos mil años por una misma escritura. Esta es la historia que comparten: desde preguntas grabadas en huesos hasta una página que Shanghái, Cantón y Xiamen leen en voz alta de tres maneras."
+ },
+ "before": {
+  "en": "The first writing, from about 1250 BC, is already Chinese. Before that there's only reasoning. Chinese is a distant cousin of Tibetan and Burmese, and many linguists look for their common forebear among the millet farmers of the Yellow River, some 6,000 or 7,000 years ago. Along the Yangzi and farther south people grew rice and spoke other languages, kin perhaps of Thai, Hmong or Vietnamese. Much of today's China once spoke something else.",
+  "es": "La primera escritura, de hacia 1250 a. C., ya es chino. Antes solo hay deducciones. El chino es primo lejano del tibetano y del birmano, y muchos lingüistas buscan al antepasado común entre los campesinos que cultivaban mijo junto al río Amarillo hace unos 6000 o 7000 años. A orillas del Yangtsé y más al sur, la gente sembraba arroz y hablaba otras lenguas, quizá parientes del tailandés, el hmong o el vietnamita. Buena parte de la China actual hablaba antes otra cosa."
+ },
+ "began": {
+  "en": "Chinese signs stand for words, not sounds, so nobody can read off how Old Chinese sounded. Linguists work it out from rhymes, from signs that share a part and from today's sisters. It seems to have had bunches of consonants, such as *kr-, and no tones, the melodies that now tell words apart. Soldiers, farmers and exiles took it south, where it mixed and drifted. Min left first, some 2,000 years ago; the others over the next thousand. Many Chinese call them dialects. Most linguists say languages, since their speakers can't follow each other.",
+  "es": "Los signos chinos representan palabras, no sonidos, así que nadie puede leer sin más cómo sonaba el chino antiguo. Los lingüistas lo deducen de las rimas, de los signos que comparten una parte y de las hermanas de hoy. Parece que tenía grupos de consonantes, como *kr-, y que no tenía tonos, las melodías que hoy distinguen las palabras. Soldados, campesinos y exiliados lo llevaron al sur, donde se mezcló y cambió. El min se separó primero, hace unos 2000 años; las demás, a lo largo de los mil siguientes. Muchos chinos las llaman dialectos. La mayoría de los lingüistas, lenguas, porque sus hablantes no se entienden entre sí."
+ },
+ "court": {
+  "en": "Each age had its model of good speech: Luoyang, Chang'an, Kaifeng, later Nanjing and Beijing. On paper everyone used Literary Chinese, which kept to the words of Confucius's age as Europe kept to Latin. Offices ran on it in China, Korea, Japan and Vietnam, and people who couldn't say a word to each other could write one. The old exams ended in 1905, and in the 1920s schoolbooks changed to everyday speech, that of Beijing.",
+  "es": "Cada época tuvo su modelo del buen hablar: Luoyang, Chang'an, Kaifeng, más tarde Nankín y Pekín. En el papel todos usaban el chino literario, fiel a las palabras de los tiempos de Confucio, como Europa lo fue al latín. Con él trabajaban las oficinas de China, Corea, Japón y Vietnam, y quienes no podían decirse una sola palabra podían escribírsela. Los antiguos exámenes acabaron en 1905, y en los años veinte los libros escolares pasaron al habla cotidiana, la de Pekín."
+ },
+ "today": {
+  "en": "About 1.3 billion people, nearly one in six on earth, have a Chinese language as their first, by Ethnologue's estimates of the 2020s: some 940 million Mandarin, the others Wu, Yue, Min, Hakka, Gan, Xiang and more. Mainland China and Singapore write simplified characters; Taiwan, Hong Kong and Macau write the full ones.",
+  "es": "Unos 1300 millones de personas, casi una de cada seis en el mundo, tienen como primera lengua una lengua china, según las estimaciones de Ethnologue de los años 2020: unos 940 millones, el mandarín; las demás, el wu, el yue, el min, el hakka, el gan, el xiang y otras. En China continental y Singapur se escribe con caracteres simplificados; en Taiwán, Hong Kong y Macao, con los completos."
+ },
+ "changes": [
+  {
+   "a": "shi",
+   "an": {
+    "en": "ten, in Mandarin",
+    "es": "diez, en mandarín"
+   },
+   "b": "sap",
+   "bn": {
+    "en": "ten, in Cantonese",
+    "es": "diez, en cantonés"
+   },
+   "x": {
+    "en": "Many old words ended in -p, -t or -k. The south keeps them: Hokkien has tsap, and so does Korean, which borrowed it: sip. Mandarin dropped every one.",
+    "es": "Muchas palabras antiguas terminaban en -p, -t o -k. El sur las conserva: el hokkien dice tsap, y el coreano, que tomó la palabra prestada, sip. El mandarín las perdió todas."
+   }
+  },
+  {
+   "a": "*krong",
+   "an": {
+    "en": "river, in Old Chinese",
+    "es": "río, en chino antiguo"
+   },
+   "b": "jiang",
+   "bn": {
+    "en": "river, in Mandarin",
+    "es": "río, en mandarín"
+   },
+   "x": {
+    "en": "Perhaps a loan from the first people of the Yangzi: a river is still song in Vietnamese. Cantonese gong kept the hard start that Mandarin softened.",
+    "es": "Quizá la tomaron de los primeros pueblos del Yangtsé: en vietnamita, río todavía es song. El cantonés gong conservó el comienzo duro que el mandarín ablandó."
+   }
+  },
+  {
+   "a": "*but",
+   "an": {
+    "en": "Buddha, about AD 100",
+    "es": "Buda, hacia el año 100"
+   },
+   "b": "Fo",
+   "bn": {
+    "en": "Buddha, in Mandarin",
+    "es": "Buda, en mandarín"
+   },
+   "x": {
+    "en": "Monks from the west brought the name. No Chinese word had an f then; it grew later out of p and b. Japanese, which borrowed early, says butsu.",
+    "es": "Trajeron el nombre monjes del oeste. Entonces ninguna palabra china tenía f; nació después, de la p y la b. El japonés, que la tomó pronto, dice butsu."
+   }
+  },
+  {
+   "a": "mai, dipping",
+   "an": {
+    "en": "to buy",
+    "es": "comprar, voz que baja y sube"
+   },
+   "b": "mai, falling",
+   "bn": {
+    "en": "to sell",
+    "es": "vender, voz que cae"
+   },
+   "x": {
+    "en": "One sound, two melodies, two words: that's a tone. The falling one may go back to a lost -s, an ending that turned buying into selling.",
+    "es": "Un mismo sonido, dos melodías, dos palabras: eso es un tono. El que cae puede venir de una -s perdida, una terminación que convertía comprar en vender."
+   }
+  },
+  {
+   "a": "馬",
+   "an": {
+    "en": "horse, ten strokes",
+    "es": "caballo, diez trazos"
+   },
+   "b": "马",
+   "bn": {
+    "en": "horse, three strokes",
+    "es": "caballo, tres trazos"
+   },
+   "x": {
+    "en": "From 1956 mainland China made over 2,000 characters simpler, often with shapes that people had long used in handwriting. Both signs are ma.",
+    "es": "Desde 1956, China continental simplificó más de 2000 caracteres, muchas veces con formas que la gente ya usaba al escribir a mano. Los dos signos se leen ma."
+   }
+  },
+  {
+   "a": "keizai",
+   "an": {
+    "en": "economy, in Japanese",
+    "es": "economía, en japonés"
+   },
+   "b": "jingji",
+   "bn": {
+    "en": "economy, in Mandarin",
+    "es": "economía, en mandarín"
+   },
+   "x": {
+    "en": "Around 1900 Japan had made new words from Chinese characters for new things: society, telephone, science. Chinese students took them home by the hundred.",
+    "es": "Hacia 1900, Japón había formado con caracteres chinos palabras para cosas nuevas: sociedad, teléfono, ciencia. Los estudiantes chinos se llevaron cientos a casa."
+   }
+  }
+ ],
+ "steps": [
+  {
+   "y": -500,
+   "at": [
+    114.3,
+    36.1
+   ],
+   "zoom": 5,
+   "view": "written",
+   "icon": "🐢",
+   "t": {
+    "en": "Questions under a field",
+    "es": "Preguntas bajo un campo"
+   },
+   "x": {
+    "en": "Under these fields lies a city five centuries dead. Nobody remembers what its kings left there: ox bones and turtle shells with questions to the dead. Will it rain? Will Lady Hao's child be born well? The king read the cracks and answered. Later a scribe cut the outcome: a girl, \"not good\". It's the oldest Chinese we can read.",
+    "es": "Bajo estos campos hay una ciudad muerta hace quinientos años, y nadie recuerda lo que dejaron ahí sus reyes: huesos de buey y caparazones de tortuga con preguntas a los muertos. ¿Lloverá? ¿Nacerá bien el hijo de la señora Hao? El rey leía las grietas y respondía. Luego el escriba grabó lo que pasó: fue niña, \"no fue bueno\". Es el chino más antiguo que podemos leer."
+   }
+  },
+  {
+   "y": -484,
+   "at": [
+    117.0,
+    35.6
+   ],
+   "zoom": 5,
+   "view": "court",
+   "icon": "🎶",
+   "t": {
+    "en": "Nothing to say without the songs",
+    "es": "Sin las canciones, nada que decir"
+   },
+   "x": {
+    "en": "Home in Lu after fourteen years away, Confucius teaches the Odes, some 300 songs of farmers, lovers and kings. \"If you don't study them, you'll have nothing to say\", he once told his son. He means it: envoys of rival states quote a line at a banquet to hint at what they can't say aloud. Every court knows them by heart.",
+    "es": "Tras catorce años de camino, Confucio está de vuelta en Lu y enseña las Odas, unas 300 canciones de campesinos, enamorados y reyes. \"Si no las estudias, no tendrás nada que decir\", le dijo una vez a su hijo. Habla en serio: en los banquetes, los enviados de los reinos rivales citan un verso para insinuar lo que no pueden pedir en voz alta. En la corte, todos se las saben de memoria."
+   }
+  },
+  {
+   "y": -214,
+   "at": [
+    109.3,
+    28.7
+   ],
+   "zoom": 5,
+   "view": "court",
+   "icon": "📋",
+   "t": {
+    "en": "New words from the First Emperor",
+    "es": "Palabras nuevas del Primer Emperador"
+   },
+   "x": {
+    "en": "Qin has conquered six kingdoms, each with its own way of writing. In a far county a clerk keeps a board with the new rules: write \"wine\" with this sign, say \"imperial\" instead of \"royal\", call the people \"the black-headed\". One width for all carts, says the court, and one writing. The board ends in a well and is found in 2002.",
+    "es": "Qin ha conquistado seis reinos, cada uno con sus costumbres al escribir. En un distrito lejano, un funcionario guarda una tabla con las reglas nuevas: \"vino\" se escribe con este signo, ya no se dice \"real\" sino \"imperial\", y al pueblo se le llama \"los de cabeza negra\". Un solo ancho para las carretas, manda la corte, y una sola escritura. La tabla acaba en un pozo y sale a la luz en 2002."
+   }
+  },
+  {
+   "y": 224,
+   "at": [
+    114.88,
+    30.4
+   ],
+   "zoom": 5,
+   "view": "written",
+   "icon": "📿",
+   "t": {
+    "en": "What he didn't understand he left out",
+    "es": "Lo que no entendía, lo dejaba fuera"
+   },
+   "x": {
+    "en": "The monk Vighna brings 500 verses of the Buddha from India. His companion puts them into Chinese as he can: here only the sound, there only the sense. How clumsy, thinks the scholar Zhi Qian. Let people understand, says Vighna, that's enough. What isn't understood is left out. From such books Chinese gets shijie, \"world\".",
+    "es": "El monje Vighna ha venido de la India con 500 versos del Buda. Su compañero los pasa al chino como puede: a veces solo el sonido, a veces solo el sentido. Qué torpe, piensa el letrado Zhi Qian. Que la gente entienda, dice Vighna, y basta. Lo que no se comprende se deja fuera. De libros así saca el chino la palabra shijie, \"mundo\"."
+   }
+  },
+  {
+   "y": 601,
+   "at": [
+    108.95,
+    34.3
+   ],
+   "zoom": 5,
+   "view": "written",
+   "icon": "📖",
+   "t": {
+    "en": "How to spell without letters",
+    "es": "Cómo deletrear sin letras"
+   },
+   "x": {
+    "en": "How do you write down a sound without an alphabet? Lu Fayan's book of rhymes uses two other words. For \"east\" it gives de, virtue, and hong, red: take the start of the first and the rest of the second, and you get dong. So thousands of characters are sorted by sound. For centuries the state exams will rhyme by its heirs.",
+    "es": "¿Cómo se anota un sonido si no hay alfabeto? El nuevo libro de rimas de Lu Fayan lo hace con otras dos palabras. Para \"este\" pone de, virtud, y hong, rojo: se toma el comienzo de la primera y el resto de la segunda, y sale dong. Así quedan ordenados por su sonido miles de caracteres. Durante siglos, en los exámenes del Estado habrá que rimar según los libros que nacen de este."
+   }
+  },
+  {
+   "y": 868,
+   "at": [
+    94.66,
+    40.14
+   ],
+   "zoom": 5,
+   "view": "written",
+   "icon": "📜",
+   "t": {
+    "en": "For his mother and father",
+    "es": "Por su madre y su padre"
+   },
+   "x": {
+    "en": "\"Reverently made for free distribution to all by Wang Jie on behalf of his two parents\", ends a printed roll five metres long, a sermon of the Buddha. The day: 11 May 868. No older printed book has a date. Found in a walled-up cave, it was bought by Aurel Stein for London in 1907. Many in China call that plunder.",
+    "es": "\"Hecho con reverencia para repartirlo gratis a todos, por Wang Jie, en nombre de sus dos padres\", dice el final de un rollo impreso de unos cinco metros, y da la fecha: 11 de mayo de 868. Ningún libro impreso más antiguo lleva fecha. Es un sermón del Buda en chino. Quedó tapiado en una cueva, y en 1907 lo compró Aurel Stein para Londres; muchos en China lo llaman saqueo."
+   }
+  },
+  {
+   "y": 885,
+   "at": [
+    129.2,
+    35.85
+   ],
+   "zoom": 5,
+   "view": "written",
+   "icon": "🎓",
+   "t": {
+    "en": "Ten years to pass the exam",
+    "es": "Diez años para aprobar el examen"
+   },
+   "x": {
+    "en": "At twelve Choe Chiwon sailed from Silla to China. Pass the exam within ten years, said his father, or you're no son of mine. He passed in six and is home at 28. He writes in Literary Chinese, as learned people do in Korea, Japan and Vietnam. At home he speaks Korean, and the two languages aren't even related.",
+    "es": "A los doce años, Choe Chiwon zarpó de Silla hacia China. \"Aprueba el examen en diez años\", le dijo su padre, \"o no eres hijo mío\". Lo aprobó en seis, trabajó allá y a los 28 está de vuelta. Escribe cartas y poemas en chino literario, como la gente culta de Corea, Japón y Vietnam. En casa habla coreano, y las dos lenguas ni siquiera son parientes."
+   }
+  },
+  {
+   "y": 1010,
+   "at": [
+    114.3,
+    34.8
+   ],
+   "zoom": 5,
+   "view": "written",
+   "icon": "🖌️",
+   "t": {
+    "en": "A rhyme only Fujian can hear",
+    "es": "Una rima que solo oye Fujian"
+   },
+   "x": {
+    "en": "In the emperor's exam a man from Fujian begins: \"What is the way of heaven? Look up: ever higher.\" The words for \"what\" and \"high\", he and gao, should rhyme. In the capital they don't. In Fujian they do, and the examiner is from there too. He passes. A scholar tells it as a joke: one language on paper, several in the mouth.",
+    "es": "En el examen del emperador, uno de Fujian empieza así: \"¿Cómo es el camino del cielo? Mira arriba: cada vez más alto\". Las palabras de \"cómo\" y \"alto\", he y gao, deberían rimar. En la capital no riman. En Fujian sí, y da la casualidad de que el examinador también es de allá. Lo aprueba. Un letrado lo cuenta como chiste: en el papel una sola lengua, en la boca varias."
+   }
+  },
+  {
+   "y": 1597,
+   "at": [
+    116.4,
+    39.92
+   ],
+   "zoom": 5,
+   "view": "written",
+   "icon": "🖋️",
+   "t": {
+    "en": "Talking with brushes",
+    "es": "Conversar con pinceles"
+   },
+   "x": {
+    "en": "Two envoys winter in the emperor's guest house: Phung Khac Khoan of Vietnam, nearly seventy, and Yi Su-gwang of Korea. Neither speaks the other's language, and hardly any of their men speak Chinese. So they take ink and paper, ask about each other's country and trade poems. Years later pupils in Vietnam know Yi's by heart.",
+    "es": "Dos enviados pasan el invierno en la casa de huéspedes del emperador: Phung Khac Khoan, de Vietnam, de casi setenta años, y Yi Su-gwang, de Corea. Ninguno habla la lengua del otro, y casi nadie de su gente habla chino. Entonces se sientan con tinta y papel, se preguntan por sus países e intercambian poemas. Años después, en Vietnam habrá alumnos que se sepan de memoria los de Yi."
+   }
+  },
+  {
+   "y": 1606,
+   "at": [
+    119.53,
+    26.2
+   ],
+   "zoom": 5,
+   "view": "written",
+   "icon": "🌊",
+   "t": {
+    "en": "Why the old songs don't rhyme",
+    "es": "Por qué ya no riman las viejas canciones"
+   },
+   "x": {
+    "en": "An old soldier, Chen Di, reads the Odes by the sea day and night. Many no longer rhyme, so teachers bend the sounds. No, he writes: times are old and new, lands lie north and south, characters change and sounds shift. Mu, mother, always rhymes there with words in -i, so once it was mi. The study of lost sounds starts here.",
+    "es": "Un viejo soldado, Chen Di, lee las Odas junto al mar, de día y de noche. Muchas ya no riman, y los maestros fuerzan los sonidos para que ayuden. No, escribe él: hay tiempos antiguos y modernos, tierras del norte y del sur; los caracteres cambian y los sonidos se mueven. Mu, madre, rima ahí siempre con palabras en -i, así que antes debió ser mi. Aquí empieza el estudio de los sonidos perdidos."
+   }
+  },
+  {
+   "y": 1777,
+   "at": [
+    114.8,
+    28.4
+   ],
+   "zoom": 5.5,
+   "view": "written",
+   "icon": "⚖️",
+   "t": {
+    "en": "Killed for a dictionary",
+    "es": "Muerto por un diccionario"
+   },
+   "x": {
+    "en": "Wang Xihou has made a handy dictionary. The Kangxi emperor's, with 47,000 characters, is hard to use, says his preface, and he prints emperors' names in full, which is forbidden. A neighbour denounces him. The Qianlong emperor has him beheaded and his family arrested. In these years thousands of books are hunted down and burnt.",
+    "es": "Wang Xihou ha hecho un diccionario práctico. El grande, el del emperador Kangxi, con unos 47 000 caracteres, es difícil de usar, dice en el prólogo, y además imprime completos los nombres de los emperadores, cosa prohibida. Un vecino lo denuncia. El emperador Qianlong manda decapitarlo y arrestar a su familia. En esos años se persiguen y queman miles de libros."
+   }
+  },
+  {
+   "y": 1916,
+   "at": [
+    -76.5,
+    42.44
+   ],
+   "zoom": 5,
+   "view": "written",
+   "icon": "⛈️",
+   "t": {
+    "en": "A quarrel about a wet boat",
+    "es": "Pleito por una barca mojada"
+   },
+   "x": {
+    "en": "A storm on a lake in New York State soaks some Chinese students. One, Ren Hongjun, makes a poem of it in grand old words. Those are dead words, answers his friend Hu Shi; living people should write living speech. The others are furious. In January 1917 Hu says so in a Chinese magazine; within a few years schoolbooks do it.",
+    "es": "Una tormenta en un lago del estado de Nueva York empapa a unos estudiantes chinos, y uno, Ren Hongjun, hace con eso un poema lleno de viejas palabras solemnes. Son palabras muertas, le contesta su amigo Hu Shi; los vivos deben escribir como hablan los vivos. Los demás se enojan. En enero de 1917, Hu lo dice en una revista china, y pocos años después los libros escolares lo hacen."
+   }
+  },
+  {
+   "y": 1935,
+   "at": [
+    118.8,
+    32.06
+   ],
+   "zoom": 5,
+   "view": "written",
+   "icon": "✂️",
+   "t": {
+    "en": "Fewer strokes, for half a year",
+    "es": "Menos trazos, por medio año"
+   },
+   "x": {
+    "en": "Turtle takes 16 strokes to write, salt 24. In August the education ministry allows 324 simpler characters, many of them shapes that shopkeepers have long used. Old officials are outraged, and in February the list is withdrawn. The Communists take up the idea and from 1956 go much further. Taiwan keeps the full forms to this day.",
+    "es": "Tortuga se escribe con 16 trazos; sal, con 24. En agosto, el ministerio de educación autoriza 324 caracteres más sencillos, muchos con formas que los tenderos usan desde hace siglos. Los viejos funcionarios se indignan, y en febrero se retira la lista. Los comunistas retoman la idea y desde 1956 la llevan mucho más lejos. Taiwán conserva hasta hoy las formas completas."
+   }
+  },
+  {
+   "y": 2015,
+   "at": [
+    112.97,
+    28.2
+   ],
+   "zoom": 5,
+   "view": "home",
+   "icon": "🎙️",
+   "t": {
+    "en": "Recording the grandparents",
+    "es": "Grabar a los abuelos"
+   },
+   "x": {
+    "en": "Wang Han, a star of Hunan's television, gives five million yuan to record how people talk in 53 places, for the province's museum. The state starts a survey of all China the same year. Many grandparents speak Xiang, their grandchildren Mandarin. Give them a page and both can read it, each in their own sounds.",
+    "es": "Wang Han, estrella de la televisión de Hunan, pone cinco millones de yuanes para grabar cómo se habla en 53 lugares de la provincia. Las grabaciones irán a su museo. Ese mismo año, el Estado empieza a registrar las hablas de toda China. La razón es sencilla: muchos abuelos hablan xiang; sus nietos, mandarín. Si les dan una página, ambos la leen, cada quien con sus sonidos."
+   }
+  }
+ ],
+ "works": [
+  {
+   "y": -600,
+   "t": {
+    "en": "The Book of Odes",
+    "es": "El libro de las Odas"
+   },
+   "by": {
+    "en": "Many hands, about 1000 to 600 BC",
+    "es": "Muchas manos, entre 1000 y 600 a. C."
+   },
+   "x": {
+    "en": "305 songs of harvests, wars and love. In one a girl tells her visitor to go gently and not wake the dog. The first begins with birds calling and a young man who can't sleep. Schoolchildren learnt them all for 2,000 years.",
+    "es": "305 canciones de cosechas, guerras y amor. En una, una muchacha le pide a su visitante que vaya despacio y no despierte al perro. La primera empieza con el canto de unas aves y un joven que no puede dormir. Durante 2000 años los escolares se las aprendieron todas."
+   },
+   "line": {
+    "text": "關關雎鳩，在河之洲。",
+    "means": {
+     "en": "Guan, guan, call the ospreys on the islet in the river.",
+     "es": "Guan, guan, llaman las águilas pescadoras en la isla del río."
+    }
+   }
+  },
+  {
+   "y": -400,
+   "t": {
+    "en": "The Analects",
+    "es": "Las Analectas"
+   },
+   "by": {
+    "en": "Pupils of Confucius",
+    "es": "Discípulos de Confucio"
+   },
+   "x": {
+    "en": "What his pupils remembered: short talks, jokes, a sigh, what he ate. One of them noticed that he had two ways of speaking, and when he used the finer one.",
+    "es": "Lo que recordaban sus discípulos: charlas breves, bromas, un suspiro, lo que comía. Uno de ellos notó que tenía dos maneras de hablar, y cuándo usaba la más cuidada."
+   },
+   "line": {
+    "text": "子所雅言，詩、書、執禮，皆雅言也。",
+    "means": {
+     "en": "When the Master used elegant speech: for the Odes, the Documents and the rites, it was always elegant speech.",
+     "es": "Cuándo usaba el Maestro el habla elegante: para las Odas, los Documentos y los ritos, siempre el habla elegante."
+    }
+   }
+  },
+  {
+   "y": 601,
+   "t": {
+    "en": "Qieyun, a book of rhymes",
+    "es": "Qieyun, un libro de rimas"
+   },
+   "by": {
+    "en": "Lu Fayan",
+    "es": "Lu Fayan"
+   },
+   "x": {
+    "en": "One of the friends who planned it cheers the others on in the preface. For long only leaves of it were known, from the caves of Dunhuang. A nearly whole copy, revised in 706, turned up in Beijing in 1947.",
+    "es": "En el prólogo, uno de los amigos que lo planearon anima a los demás. Durante mucho tiempo solo se conocieron hojas sueltas, de las cuevas de Dunhuang. Una copia casi entera, revisada en 706, apareció en Pekín en 1947."
+   },
+   "line": {
+    "text": "我輩數人，定則定矣。",
+    "means": {
+     "en": "There are a few of us here: what we decide is decided.",
+     "es": "Somos unos cuantos: lo que decidamos, decidido queda."
+    }
+   }
+  },
+  {
+   "y": 807,
+   "t": {
+    "en": "River Snow",
+    "es": "Nieve en el río"
+   },
+   "by": {
+    "en": "Liu Zongyuan",
+    "es": "Liu Zongyuan"
+   },
+   "x": {
+    "en": "Written in exile in the south, at Yongzhou. The first, second and last lines rhyme: jue, mie, xue. In Mandarin that limps. In Cantonese, zyut, mit, syut, they still end alike, as they did for him.",
+    "es": "Lo escribió desterrado en el sur, en Yongzhou. Riman el primer verso, el segundo y el último: jue, mie, xue. En mandarín la rima cojea. En cantonés, zyut, mit, syut, todavía terminan igual, como para él."
+   },
+   "line": {
+    "text": "千山鳥飛絕，萬徑人蹤滅。孤舟簑笠翁，獨釣寒江雪。",
+    "means": {
+     "en": "A thousand hills, no bird in flight; ten thousand paths, no footprint. In a lone boat an old man in a straw cape fishes the cold river's snow.",
+     "es": "Mil montes, ningún pájaro en vuelo; diez mil senderos, ninguna huella. En una barca sola, un viejo con capa de paja pesca la nieve del río helado."
+    }
+   }
+  },
+  {
+   "y": 1919,
+   "t": {
+    "en": "Kong Yiji",
+    "es": "Kong Yiji"
+   },
+   "by": {
+    "en": "Lu Xun",
+    "es": "Lu Xun"
+   },
+   "x": {
+    "en": "A failed scholar drinks at the counter in his torn long gown, steals books and is laughed at. He can still show off one thing to the boy who warms the wine. In a few pages of everyday Chinese the old learning is buried.",
+    "es": "Un letrado fracasado bebe junto al mostrador con su túnica rota, roba libros y todos se ríen de él. Aún puede presumir de algo ante el muchacho que calienta el vino. En unas pocas páginas de chino cotidiano queda enterrado el viejo saber."
+   },
+   "line": {
+    "text": "回字有四樣寫法，你知道麽？",
+    "means": {
+     "en": "There are four ways to write the character hui. Did you know that?",
+     "es": "El carácter hui se puede escribir de cuatro maneras. ¿Lo sabías?"
+    }
+   }
+  },
+  {
+   "y": 1988,
+   "t": {
+    "en": "Book from the Sky",
+    "es": "Libro del cielo"
+   },
+   "by": {
+    "en": "Xu Bing",
+    "es": "Xu Bing"
+   },
+   "x": {
+    "en": "Scrolls and books in fine old print, with some 4,000 different characters, and not one of them exists. Xu Bing cut them all by hand. Visitors to the show in Beijing spent hours looking for a single sign that they could read.",
+    "es": "Rollos y libros en hermosa letra antigua, con unos 4000 caracteres distintos, y ninguno existe. Xu Bing los talló todos a mano. En la exposición de Pekín hubo visitantes que pasaron horas buscando un solo signo que pudieran leer."
+   }
+  }
+ ],
+ "dialects": [
+  {
+   "n": {
+    "en": "Mandarin",
+    "es": "Mandarín"
+   },
+   "x": {
+    "en": "The north and the south-west, from Harbin to Kunming, and the schools of all China. It has its own page. I is wo, eat is chi, not is bu.",
+    "es": "El norte y el suroeste, de Harbin a Kunming, y las escuelas de toda China. Tiene su propia página. Yo es wo; comer, chi; no, bu."
+   }
+  },
+  {
+   "n": {
+    "en": "Wu: Shanghai, Suzhou, Wenzhou",
+    "es": "Wu: Shanghái, Suzhou, Wenzhou"
+   },
+   "x": {
+    "en": "About 80 million people. It still keeps b, p and a puffed p apart, as Tang poets did. Wenzhou's is so hard to follow that people say it served as a code in war.",
+    "es": "Unos 80 millones de personas. Aún distingue la b, la p y una p soplada, como los poetas Tang. El de Wenzhou es tan difícil que, según se cuenta, sirvió de clave en la guerra."
+   }
+  },
+  {
+   "n": {
+    "en": "Yue: Canton, Hong Kong",
+    "es": "Yue: Cantón, Hong Kong"
+   },
+   "x": {
+    "en": "Cantonese and its sisters, with six tones and all the old endings. It has its own page. I is ngo, eat is sik, not is m.",
+    "es": "El cantonés y sus hermanas, con seis tonos y todas las terminaciones antiguas. Tiene su propia página. Yo es ngo; comer, sik; no, m."
+   }
+  },
+  {
+   "n": {
+    "en": "Min: Fujian, Chaozhou, Taiwan",
+    "es": "Min: Fujian, Chaozhou, Taiwán"
+   },
+   "x": {
+    "en": "The branch that left first, among them Hokkien and Teochew. It has its own page. In Hokkien I is gua, eat is tsiah.",
+    "es": "La rama que se separó primero, con el hokkien y el teochew. Tiene su propia página. En hokkien, yo es gua; comer, tsiah."
+   }
+  },
+  {
+   "n": {
+    "en": "Hakka: the guest people",
+    "es": "Hakka: la gente huésped"
+   },
+   "x": {
+    "en": "From the hills where Guangdong, Fujian and Jiangxi meet to Taiwan and Borneo. Better sell your forebears' fields, runs a saying, than forget their words.",
+    "es": "De los montes donde se juntan Guangdong, Fujian y Jiangxi hasta Taiwán y Borneo. Más vale vender los campos de los antepasados, dice un refrán, que olvidar sus palabras."
+   }
+  },
+  {
+   "n": {
+    "en": "Gan: Jiangxi",
+    "es": "Gan: Jiangxi"
+   },
+   "x": {
+    "en": "Some 20 million people. One word, qiak, serves for eating rice, drinking tea and smoking. Its sounds are so close to Hakka's that some linguists would join the two.",
+    "es": "Unos 20 millones de personas. Una sola palabra, qiak, sirve para comer arroz, tomar té y fumar. Suena tan cerca del hakka que algunos lingüistas los juntarían."
+   }
+  },
+  {
+   "n": {
+    "en": "Xiang: Hunan",
+    "es": "Xiang: Hunan"
+   },
+   "x": {
+    "en": "Some 35 million people. In the hills old Xiang still has b, d and g. In Changsha, centuries of neighbours have drawn it close to Mandarin.",
+    "es": "Unos 35 millones de personas. En los montes, el xiang antiguo aún tiene b, d y g. En Changsha, siglos de vecindad lo han acercado al mandarín."
+   }
+  },
+  {
+   "n": {
+    "en": "Jin: Shanxi",
+    "es": "Jin: Shanxi"
+   },
+   "x": {
+    "en": "Some linguists count it as Mandarin, as this map does; others give it a branch of its own. Words that once ended in -p, -t or -k stop with a catch in the throat.",
+    "es": "Unos lingüistas lo cuentan como mandarín, igual que este mapa; otros, como rama aparte. Las palabras que terminaban en -p, -t o -k se cortan con un golpe en la garganta."
+   }
+  }
+ ],
+ "sources": [
+  "Jerry Norman, Chinese, Cambridge University Press, 1988",
+  "William H. Baxter and Laurent Sagart, Old Chinese: A New Reconstruction, Oxford University Press, 2014",
+  "Yifan Zheng, An Examination of the Liye No. 8-461 'Tablet of Nomenclature Changes', Acta Orientalia Academiae Scientiarum Hungaricae, 2024",
+  "Peter Francis Kornicki, Languages, Scripts, and Chinese Texts in East Asia, Oxford University Press, 2018",
+  "British Library, The Diamond Sutra, Or.8210/P.2",
+  "Luther Carrington Goodrich, The Literary Inquisition of Ch'ien-lung, Waverly Press, 1935",
+  "Chinese Wikisource: Book of Odes, Analects, prefaces of the Qieyun and of Chen Di's Maoshi guyin kao, Kong Yiji",
+  "Ethnologue: Languages of the World, 27th edition, SIL International, 2024"
+ ]
+}
