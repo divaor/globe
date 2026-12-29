@@ -56,7 +56,7 @@ export const SETS = {
   'west-africa': ['SEN', 'GMB', 'GNB', 'GIN', 'SLE', 'LBR', 'CIV', 'CPV'],
   'gulf-guinea': ['GHA', 'TGO', 'BEN', 'NGA', 'CMR', 'GNQ', 'STP'],
   'congo-angola': ['CAF', 'GAB', 'COG', 'COD', 'AGO'],
-  'east-africa': ['KEN', 'UGA', 'TZA', 'RWA', 'BDI', 'MDG', 'COM', 'SYC', 'MUS', 'FRA'],
+  'east-africa': ['KEN', 'UGA', 'TZA', 'RWA', 'BDI', 'MDG', 'COM', 'SYC', 'MUS', 'FRA:Réunion', 'FRA:Mayotte'],
   'southern-africa': ['ZAF', 'LSO', 'SWZ', 'NAM', 'BWA', 'ZWE', 'ZMB', 'MWI', 'MOZ', 'SHN'],
   'levant-arabia': ['SYR', 'LBN', 'ISR', 'PSE', 'JOR', 'IRQ', 'KWT', 'BHR', 'QAT', 'ARE', 'OMN', 'YEM', 'SAU'],
   'anatolia-caucasus': ['TUR', 'CYP', 'ESB', 'WSB', 'GEO', 'ARM', 'AZE'],
