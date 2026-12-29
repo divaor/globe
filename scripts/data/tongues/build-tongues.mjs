@@ -326,6 +326,7 @@ const mixAt = (home, y) => {
 };
 const stepAt = (st, y) => { let r = st[0]?.[1] ?? []; for (const [d, l] of st) if (d <= y) r = l; return r; };
 if (AT != null && !errors.length) for (const z of zones) console.log(`${z.id.padEnd(26)} ${Object.entries(mixAt(z.home, +AT)).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ${v}`).join(', ')}  | court: ${stepAt(z.court, +AT).join(', ') || '-'} | written: ${stepAt(z.written, +AT).join(', ') || '-'}`);
+if (AT != null && !errors.length) process.exit(0); // a question about a date publishes nothing
 
 // ---- Shapes --------------------------------------------------------------------------------------------------------
 // The app's own provinces are drawn with few points. The zones are cut from Natural Earth's own (the file build-base.mjs
