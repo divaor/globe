@@ -9588,6 +9588,15 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     return { over: c.scrollWidth - c.clientWidth, pop: pop?.textContent ?? '', w: Math.round(pop?.getBoundingClientRect().width ?? 0), lines: pop?.getClientRects().length, part: /Vice Royalty/.test(c.textContent), clear: !b || r.bottom <= b.top || r.left >= b.right, bars: getComputedStyle(document.documentElement).colorScheme };
   });
   check(/millones/.test(spain.pop) && spain.w > 90 && spain.lines === 1 && spain.over <= 0 && !spain.part && spain.clear && spain.bars === 'dark', `in Spanish on a computer: "${spain.pop}" on one line (${spain.w} px), nothing past the edge (${spain.over}), not part of itself, above the time bar, the scroll bars ${spain.bars}`);
+  // The old maps' names in the reader's language (v0.115.0): on the card, on the map and under the mouse.
+  const drawn = (pg) => pg.evaluate(() => window.atlas.app.renderer.labels.drawn.map((l) => l.text));
+  const mx = await G(() => document.querySelector('.country-card')?.innerText.replace(/\s+/g, ' ') ?? '');
+  await G(() => { window.atlas.shell.card.hide(); window.atlas.app.setStack(['political']); window.atlas.app.renderer.view.flyTo({ lon: 14, lat: 47, zoom: 4 }, 1); });
+  await es.page.waitForTimeout(1500);
+  const euro = await drawn(es.page), at = await G(() => { const r = window.atlas.app.renderer, c = r.canvasRect(), q = r.view.project(11, 49.5); return [c.left + q[0], c.top + q[1]]; });
+  await es.page.mouse.move(at[0] - 12, at[1]); await es.page.waitForTimeout(200); await es.page.mouse.move(at[0], at[1]); await es.page.waitForTimeout(500);
+  const tip = await G(() => { const e = document.querySelector('.tooltip'); return e && !e.hidden ? e.textContent : ''; });
+  check(/Virreinato de Nueva España/.test(mx) && !/Viceroyalty/.test(mx) && euro.some((x) => /sacro imperio/i.test(x)) && euro.some((x) => /imperio otomano/i.test(x)) && !euro.some((x) => /empire|kingdom|duchy/i.test(x)) && /^Sacro Imperio Romano/.test(tip), `1530 in Spanish: ${mx.slice(0, 60)}… | on the map ${euro.slice(0, 10).join(', ')} | under the mouse ${tip.slice(0, 60)}`);
   check(!es.errors.length, `no page errors in Spanish${es.errors.length ? ': ' + es.errors.join(' | ') : ''}`);
   await es.ctx.close();
 }
