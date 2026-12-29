@@ -159,12 +159,24 @@ export class App {
   isActive(id: string) { return this.layers.some((l) => l.def.id === id); }
   instance(id: string) { return this.layers.find((l) => l.def.id === id); }
 
-  async start() {
-    const saved = this.restore();
+  /** What was saved, once read (prepare()). */
+  private saved: Saved | null = null;
+  /**
+   * Reads what was saved and the language's texts (v0.115.0). Before the shell is built: its search button, zoom
+   * buttons and the panels' close buttons are written once, and showed in English whatever the language.
+   */
+  async prepare() {
+    if (this.saved) return;
+    this.saved = this.restore();
     setSpanish(this.spanish);
     await this.loadLang(this.lang);
     this.useCatalog(this.lang);
     setLang(this.lang);
+  }
+
+  async start() {
+    await this.prepare();
+    const saved = this.saved!;
     // ?pseudo (v0.41.0): every text that goes through the language files shows accented and in brackets, so what
     // is still written straight into the code stands out (for checking before a new language ships).
     if (/[?&]pseudo\b/.test(location.search)) setPseudo(true);

@@ -6197,6 +6197,9 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
     await F(() => window.atlas.shell.openSettings());
     await page.waitForTimeout(700);
     const set = await F(() => ({ formats: document.querySelector('[data-settings="formats"]')?.textContent ?? '', langs: document.querySelector('.settings')?.innerText ?? '' }));
+    // The buttons written once as the page is built (v0.115.0): in the phone's language from the start, not in English.
+    const once = await F(() => [document.querySelector('.search-btn')?.getAttribute('aria-label'), ...[...document.querySelectorAll('.zoombar button')].map((b) => b.getAttribute('aria-label') ?? b.title), document.querySelector('nav.dock')?.getAttribute('aria-label')]);
+    check(once.length === 5 && once[0] === 'Buscar lugares' && !once.some((x) => !x || ['Search places', 'Zoom in', 'Zoom out', 'Reset view', 'Main'].includes(x)), `pt phone: the search box, the zoom buttons and the bar's name are in Portuguese at once: ${once.join(', ')}`);
     check(s.lang === 'pt-BR' && s.bar === BAR.pt && s.n === NAME.pt && s.sea === 'Mar do Norte', `a Portuguese phone: <html lang="${s.lang}">, the bar "${s.bar}", "${s.n}", "${s.sea}"`);
     check(/10\.935,5/.test(set.formats) && ['Português (Brasil)', 'Français', 'Deutsch', 'Español (España)'].every((x) => set.langs.includes(x)), `Portuguese numbers "${set.formats.slice(0, 60)}"; Settings offers the five languages`);
     check(!errors.length, `pt phone: no page errors${errors.length ? ': ' + errors.join(' | ') : ''}`);

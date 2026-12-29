@@ -25889,7 +25889,7 @@
    "en": "Interactive world map. Drag to rotate, pinch or scroll to zoom, tap a country for details.",
    "es": "Mapa del mundo interactivo. Arrastra para girarlo, pellizca o desplázate para acercarte y toca un país para ver sus datos.",
    "where": [
-    "src/app/app.ts:321"
+    "src/app/app.ts:333"
    ]
   },
   {
@@ -30812,6 +30812,7 @@
    "en": "Map style",
    "es": "Estilo del mapa",
    "where": [
+    "src/ui/mapstyle.ts:19",
     "src/ui/mapstyle.ts:61",
     "src/ui/mapstyle.ts:78"
    ]
