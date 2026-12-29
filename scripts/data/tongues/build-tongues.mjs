@@ -194,7 +194,7 @@ if (!WORDS) for (const s of sets) {
     }
     const home = homeOf(`${w} home`, z.home), court = stepsOf(`${w} court`, z.court), written = stepsOf(`${w} written`, z.written);
     const who = z.who ?? []; let p = -Infinity;
-    if (who.length < 4 || who.length > 9) err(`${w}: ${who.length} notes in who (4 to 9)`);
+    if (who.length < 4 || who.length > 10) err(`${w}: ${who.length} notes in who (4 to 10)`);
     who.forEach((n, i) => { if (!Number.isInteger(n.y) || n.y < p) err(`${w}: who ${i}: year out of order`); p = n.y; text2(`${w} who ${n.y}`, n.t, 190, 230); });
     zones.push({ id: z.id, set: s, name: z.name, adm: z.adm ?? [], at: z.at, home, court, written, who });
   }
