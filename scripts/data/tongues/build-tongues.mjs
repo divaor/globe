@@ -29,12 +29,17 @@ const FIRST = -500, LAST = 2020;
 
 /** The parts of the world told, each in files of its own that the app loads one by one: the box its places are in, and its sets. */
 export const WORLDS = {
-  europe: { box: [-32, 18, 45, 72.5], sets: ['iberia', 'france-low', 'italy-africa', 'germany-alps', 'north', 'britain-ireland', 'east-balkans'] },
+  europe: { box: [-32, 18, 62, 72.5], sets: ['iberia', 'france-low', 'italy-africa', 'germany-alps', 'north', 'britain-ireland', 'east-balkans', 'east-slavic', 'volga-caucasus'] },
   americas: { box: [-180, -57, -10, 84], sets: ['us-east', 'us-west', 'canada-arctic', 'mexico-central', 'caribbean', 'andes', 'brazil', 'south-cone'] },
   africa: { box: [-26, -41, 66, 43.5], sets: ['nile-horn', 'sahel', 'west-africa', 'gulf-guinea', 'congo-angola', 'east-africa', 'southern-africa', 'levant-arabia', 'anatolia-caucasus'] },
+  asia: { box: [43, -12, 180, 82], sets: ['siberia', 'iran-afghan', 'central-asia', 'pakistan-northwest', 'north-india', 'east-india', 'south-india'] },
 };
 /** The countries each set covers, whole (the Atlantic islands included, the far territories not); "USA:Texas" is one province. */
 const US_WEST = ['Alaska', 'Hawaii', 'Washington', 'Oregon', 'California', 'Nevada', 'Idaho', 'Montana', 'Wyoming', 'Utah', 'Colorado', 'Arizona', 'New Mexico', 'Texas', 'Oklahoma', 'Kansas', 'Nebraska', 'South Dakota', 'North Dakota'].map((s) => `USA:${s}`);
+/** Russia west of the Urals, in two sets; what is left of it is Siberia. */
+const RUS_WEST = ['Pskov', 'Saint Petersburg', 'Bryansk', 'Smolensk', 'Novgorod', 'Leningrad', 'Karelia', 'Autonomous Republic of Crimea', 'Sevastopol', 'Murmansk', 'Kaluga', 'Tver', 'Kursk', 'Oryol', 'Belgorod', 'Tula', 'Moscow', 'Lipetsk', 'Yaroslavl', 'Voronezh', 'Ryazan', 'Vladimir', 'Vologda', 'Tambov', 'Ivanovo', 'Arkhangelsk', 'Kostroma', 'Nenets Autonomous Okrug'].map((s) => `RUS:${s}`);
+const RUS_VOLGA = ['Krasnodar Krai', 'Republic of Adygea', 'Rostov', 'Karachay-Cherkess Republic', 'Kabardino-Balkaria', 'Stavropol Krai', 'Republic of North Ossetia-Alania', 'Volgograd', 'Republic of Mordovia', 'Republic of Ingushetia', 'Republic of Kalmykia', 'Penza', 'Nizhny Novgorod', 'Chechen Republic', 'Republic of Dagestan', 'Saratov', 'Ulyanovsk', 'Chuvash Republic', 'Astrakhan', 'Mari El Republic', 'Samara', 'Kirov', 'Republic of Tatarstan', 'Udmurt Republic', 'Orenburg', 'Komi Republic', 'Bashkortostan', 'Perm Krai'].map((s) => `RUS:${s}`);
+const IND = (l) => l.map((s) => `IND:${s}`);
 export const SETS = {
   iberia: ['ESP', 'PRT', 'AND', 'GIB'],
   'france-low': ['FRA', 'BEL', 'LUX', 'NLD', 'MCO', 'JEY', 'GGY'],
@@ -60,9 +65,18 @@ export const SETS = {
   'southern-africa': ['ZAF', 'LSO', 'SWZ', 'NAM', 'BWA', 'ZWE', 'ZMB', 'MWI', 'MOZ', 'SHN'],
   'levant-arabia': ['SYR', 'LBN', 'ISR', 'PSE', 'JOR', 'IRQ', 'KWT', 'BHR', 'QAT', 'ARE', 'OMN', 'YEM', 'SAU'],
   'anatolia-caucasus': ['TUR', 'CYP', 'ESB', 'WSB', 'GEO', 'ARM', 'AZE'],
+  'east-slavic': ['UKR', 'BLR', ...RUS_WEST],
+  'volga-caucasus': RUS_VOLGA,
+  siberia: ['RUS'],
+  'iran-afghan': ['IRN', 'AFG'],
+  'central-asia': ['KAZ', 'KGZ', 'UZB', 'TKM', 'TJK'],
+  'pakistan-northwest': ['PAK', ...IND(['Jammu and Kashmir', 'Ladakh', 'Himachal Pradesh', 'Punjab', 'Chandigarh', 'Haryana', 'Rajasthan', 'Gujarat', 'Dadra and Nagar Haveli and Daman and Diu'])],
+  'north-india': ['NPL', ...IND(['Delhi', 'Uttarakhand', 'Uttar Pradesh', 'Bihar', 'Jharkhand', 'Madhya Pradesh', 'Chhattisgarh'])],
+  'east-india': ['BGD', 'BTN', ...IND(['West Bengal', 'Odisha', 'Sikkim', 'Assam', 'Meghalaya', 'Tripura', 'Mizoram', 'Manipur', 'Nagaland', 'Arunachal Pradesh', 'Andaman and Nicobar Islands'])],
+  'south-india': ['LKA', 'MDV', ...IND(['Maharashtra', 'Goa', 'Karnataka', 'Kerala', 'Tamil Nadu', 'Puducherry', 'Telangana', 'Andhra Pradesh', 'Lakshadweep'])],
 };
 /** Sets that take a country's provinces but the ones another set names. */
-const BUT = { 'us-east': US_WEST };
+const BUT = { 'us-east': US_WEST, siberia: [...RUS_WEST, ...RUS_VOLGA, 'RUS:Kaliningrad'] };
 const worldOf = (s) => Object.keys(WORLDS).find((w) => WORLDS[w].sets.includes(s));
 const inside = (b, x, y) => x > b[0] && x < b[2] && y > b[1] && y < b[3];
 

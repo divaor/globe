@@ -27,9 +27,10 @@ All of them use the same dates, -500 to 2020.
 
 | Part | Sets | Since |
 |---|---|---|
-| Europe and North Africa's coast | iberia, france-low, italy-africa, germany-alps, north, britain-ireland, east-balkans | v0.108.0 |
+| Europe and North Africa's coast | iberia, france-low, italy-africa, germany-alps, north, britain-ireland, east-balkans; east-slavic and volga-caucasus since v0.113.0 | v0.108.0 |
 | The Americas | us-east, us-west, canada-arctic, mexico-central, caribbean, andes, brazil, south-cone | v0.111.0 |
 | Africa and the Middle East | nile-horn, sahel, west-africa, gulf-guinea, congo-angola, east-africa, southern-africa, levant-arabia, anatolia-caucasus | v0.112.0 |
+| Asia | siberia, iran-afghan, central-asia, pakistan-northwest, north-india, east-india, south-india | v0.113.0 |
 
 ### The Americas: what is different
 
@@ -84,6 +85,38 @@ All of them use the same dates, -500 to 2020.
   (the Nakba) and that of the Jews of Arab countries after it are both told where they happened. The living and the dead of every side count the same.
 - **Today** many countries have one language for school and the state (English, French, Portuguese, Arabic) and others at home. Home shares come from the last census that asked for the language spoken at home;
   where none did, say in your report what you used. The Gulf states: count everybody who lives there, so most speak Hindi, Urdu, Malayalam, Bengali… at home.
+
+### Russia, Iran, Central and South Asia: what is different
+
+- **Uneven light.** Iran, Gandhara, the Ganges plain, the Tamil country and Sri Lanka have written witnesses from 500 to 100 BC; the forests of Russia from about 860; Siberia only from about 1600.
+  Before its first witness a place's language is worked out from river and place names, loanwords, daughter languages and digs. Where most scholars agree, tell it; where they don't, mix it with
+  `unknown`. A note says how we know.
+- **Slavic came late to most of Russia.** About 500 BC the upper Volga and Oka were `merya` and other Finnic and Volgaic languages, the upper Dnieper and the Moscow river `dnieper-baltic`, the steppe `scythian`.
+  Slavic (`slavic-early`) spread north and east from about 500 to 1100 and then along the rivers; many villages changed their language only between 1000 and 1500. `slavic-early` until 1100, then
+  `russian`, `ukrainian`, `belarusian` at home: the spoken forms parted slowly between about 1100 and 1500, and a note says so. Written: `church-slavonic`, and the everyday East Slavic of the birch-bark letters.
+- **The steppe changed its riders.** `scythian` (Iranian: Scythians, Sakas, Sarmatians, Alans) until about 350 to 500; then Turkic riders (`steppe`, `old-turkic`, `chuvash` for Bulgars and Khazars), Mongols in the 1200s, whose
+  armies and heirs mostly spoke Kipchak Turkic within a century. Oases kept `sogdian` and `bactrian` until about 900 to 1000, then turned to Persian (`tajik` form) and to Turkic, and many people there still speak both.
+- **Persian** is one language with three names today: `persian` in Iran, the dialects `dari` in Afghanistan and `tajik` in Tajikistan and Uzbekistan. It was the court and written language from Anatolia to Bengal for centuries:
+  put it at court and in writing wherever it was, not at home where it wasn't.
+- **Hindi and Urdu** are one spoken language with two written forms: `hindustani` at home before about 1850, then the dialects `hindi` and `urdu` as people themselves answer the census; at court and in writing the form that was used.
+  Say so neutrally: neither is a dialect of the other. What the census of India counts as "Hindi" holds many languages with their own names: tell them apart here (`bihari`, `awadhi`, `braj`, `rajasthani`, `pahari`), as linguists do, and give
+  the census figure in a note.
+- **Prakrits at home.** From 500 BC northern India spoke Middle Indo-Aryan (`prakrit`), not Sanskrit; the modern languages part from about 900 to 1100 on. `sanskrit` is for court and writing (from about 150 in inscriptions; before that taught
+  by heart, which a note may tell), `pali` for Buddhist writing. The Dravidian languages were there first in the south; whether they were spoken in the Indus valley is an open question: say it is one.
+- **Written**: Achaemenid cuneiform (Elamite, Old Persian, Babylonian), Aramaic, Kharosthi and Brahmi, Greek in Bactria, Bactrian, Sogdian, Pahlavi, Avestan; the scripts of India, Nepal, Tibet and Sri Lanka; Orkhon runes; Arabic letters for Persian, Chagatai,
+  Urdu, Pashto, Sindhi, Kashmiri; Cyrillic, and the Soviet changes from Arabic to Latin (about 1928) to Cyrillic (about 1940) and back to Latin in some states; Ol Chiki (1925), Meitei Mayek, the Naga and Mizo Latin alphabets.
+- **Court**: those who ruled the place among themselves: the shah, the khan, the Mughals (Turki, then Persian), the Cholas, the maharaja, the East India Company, the tsar, the Party, the state. `-` where nobody knows.
+- **Conquest and deportation, plainly.** The Mongol armies; Timur; the taking of Siberia for furs (tribute, hostages, smallpox); the Circassians driven out in 1864; the famine of 1932 to 1933 in Ukraine (the Holodomor), Kazakhstan and southern Russia;
+  the peoples deported by Stalin's government (Koreans 1937, Germans 1941, Karachay, Kalmyks, Chechens and Ingush, Balkars, Crimean Tatars 1943 to 1944); boarding schools in the north; the famine of Bengal in 1943; the partition of 1947,
+  with its dead and its millions of refugees on both sides; the war of 1971 in Bangladesh. Who did it, who suffered, and how many by whose count. "Ruled", never "civilised" or "opened up".
+- **Caste** is part of who spoke what (Sanskrit for some, Prakrit for others, in the plays too): tell it as a fact of the time, with those it shut out and those who fought it. Dalit and Adivasi are the words their movements use.
+- **Names.** Kyiv in English, Kiev in Spanish; Lviv, Kharkiv, Odesa in English (Lviv, Járkov, Odesa in Spanish). "People", "nation", "speakers", not "tribe" (but "Scheduled Tribe" as India's legal word); Nenets, Khanty, Sakha, Chukchi by their own names. In Spanish
+  "pueblo", never "tribu" or "etnia". "Bangla" or "Bengali", "Odia", "Meitei", "Dhivehi". The people of India's past are not "invaders" or "natives" by religion.
+- **Disputed places and events.** Say who lived there, what they spoke and what each side calls it; nothing on who is right. Crimea (taken by Russia in 2014, Ukraine and the UN's General Assembly hold it to be Ukraine's) and the war Russia started against Ukraine in 2022;
+  Kashmir, Ladakh and Gilgit-Baltistan (India, Pakistan, China); Arunachal Pradesh; the Durand line; the Rohingya; Balochistan; the Tamils and Sinhalese in Sri Lanka's civil war; Chechnya's two wars; Manipur since 2023; Karakalpakstan; Afghanistan under
+  the Taliban. The dead of every side count the same.
+- **Today**: the last census that asked for the mother tongue: India 2011 (its next one is being counted in 2027), Pakistan 2023, Nepal 2021, Bangladesh and Iran none (estimates; say which), Sri Lanka by community, Russia 2020-21 (language at home; many didn't answer), Ukraine 2001 (and later surveys),
+  Belarus 2019, Kazakhstan 2021, Uzbekistan, Turkmenistan and Afghanistan estimates.
 
 ## The zones
 
