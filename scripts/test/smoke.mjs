@@ -13181,6 +13181,97 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   }
 }
 
+// 114. Languages through time in Africa and the Middle East (v0.112.0), on a phone. Opened over Africa it tells that part, with its own
+// dates and moments; places through the centuries: Cairo, Baghdad, Kano, Johannesburg, Zanzibar; a moment to visit; the trees of the
+// Semitic and of the Bantu languages; the journey of Swahili; the filter's card; the search; every zone whole; in Spanish and in French.
+{
+  const { page, ctx, errors } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=22,6,2.4&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const info = () => F(() => JSON.parse(JSON.stringify(window.atlas.tongues.info)));
+  const text = (sel) => F((sel) => (document.querySelector(sel)?.innerText ?? '').replace(/\s+/g, ' ').trim(), sel);
+  const click = (sel) => F((sel) => document.querySelector(sel)?.click(), sel);
+  const when = async (y) => { await F((y) => window.atlas.app.setWhen(y), y); await wait(350); };
+  const centre = () => F(() => window.atlas.app.renderer.view.center());
+  const tap = (at) => F((at) => { const p = window.atlas.app.renderer.view.project(at[0], at[1]); window.atlas.app.emit('tap', p[0], p[1]); }, at);
+  const fly = async (at, zoom) => { await F(([at, zoom]) => window.atlas.app.renderer.view.flyTo({ lon: at[0], lat: at[1], zoom }, 1), [at, zoom]); await wait(500); };
+
+  await F(() => window.atlas.tongues.open());
+  await page.waitForFunction(() => document.querySelector('[data-tng="heard"] [data-lang]'), null, { timeout: 30000 }).catch(() => {});
+  await wait(1800);
+  const parts = () => F(() => ({ on: document.querySelector('[data-tng="part"] [aria-pressed="true"]')?.textContent.trim(), all: [...document.querySelectorAll('[data-tng="part"] button')].map((x) => x.textContent.trim()), quick: [...document.querySelectorAll('[data-tng-year]')].map((x) => x.textContent.trim()), n: document.querySelectorAll('[data-moment]').length }));
+  const af = await parts(), y0 = await F(() => window.atlas.app.when);
+  check(af.on === 'Africa and the Middle East' && af.all.length === 3 && y0 === 1300 && af.quick.includes('600') && af.quick.includes('1950') && af.n >= 30, `over Africa it opens with that part, in ${y0}: ${af.on}, ${af.quick.join(', ')}; ${af.n} moments`);
+
+  // Five places through the centuries.
+  const ages = async (at, zoom, years) => { await fly(at, zoom); const o = []; for (const y of years) { await when(y); if (!o.length) { await tap(at); await wait(1300); } const i = await info(); o.push({ y, place: i.place, l: i.home[0][0], p: Math.round(i.home[0][1]), court: i.court, written: i.written, who: await text('[data-tng="who"]') }); } return o; };
+  const say = (o) => o.map((x) => `${x.y} ${x.l} ${x.p}%`).join(', ').replace('null', 'today');
+  const ca = await ages([31.25, 30.0], 6, [-400, 100, 1300, null]);
+  check(ca[0].l === 'egyptian' && ca[1].court.includes('greek') && /arabic/.test(ca[2].l) && /arabic/.test(ca[3].l) && new Set(ca.map((x) => x.who)).size === 4, `Cairo: ${say(ca)}; at court in 100 ${ca[1].court}`);
+  const bg = await ages([44.4, 33.3], 6, [-400, 500, 1000, null]);
+  check(bg[1].l === 'aramaic' && bg[1].court.includes('persian') && /arabic/.test(bg[3].l), `Baghdad: ${say(bg)}; at court in 500 ${bg[1].court}`);
+  const kn = await ages([8.5, 12.0], 6, [1300, 1700, 1950]);
+  check(kn.every((x) => x.l === 'hausa') && kn[1].written.some((c) => /arabic|hausa/.test(c)) && kn[2].written.includes('english'), `Kano: ${say(kn)}; written in 1950 ${kn[2].written}`);
+  const jo = await ages([28.05, -26.2], 6, [100, 1500, 1950]);
+  check(jo[0].l === 'san' || jo[0].l === 'khoe', `Johannesburg: ${say(jo)}`);
+  check(/sotho|tswana|zulu/.test(jo[1].l) && jo[2].court.includes('afrikaans'), `… at court in 1950 ${jo[2].court}`);
+  const zn = await ages([39.3, -6.1], 7, [1500, 1850, null]);
+  check(zn.every((x) => x.l === 'swahili') && zn[1].court.includes('arabic'), `Zanzibar: ${say(zn)}; at court in 1850 ${zn[1].court}`);
+  await when(1500); const said = await text('[data-tng="said"]');
+  check(/Swahili/.test(said) && said.length > 60, `what you would have heard there in 1500: ${said.slice(0, 140)}…`);
+
+  // A moment to visit, and the names on the map.
+  await when(1500); await fly([18, 2], 3.2);
+  const names = await F(() => window.atlas.app.renderer.labels.drawn.map((l) => l.text));
+  check(names.length > 8 && names.every((t) => t.length <= 34), `${names.length} names on the map in 1500, such as ${names.slice(0, 6).join(', ')}`);
+  const mo = await F(() => { const b = [...document.querySelectorAll('[data-moment]')], n = b[Math.floor(b.length / 2)]; n.click(); return Number(n.dataset.moment); }); await wait(1900);
+  check((await info()).year === mo && (await text('[data-tng="now"]')).includes(String(mo)), `the moment of ${mo}: ${(await text('[data-tng="now"]')).slice(0, 110)}…`);
+
+  // Two more family trees, and a journey.
+  for (const [id, w] of [['afroasiatic', /Arabic|Hebrew/], ['bantu', /Swahili/]]) {
+    await F((id) => window.atlas.tongues.open(`tree:${id}`), id); await wait(1400); await when(1900);
+    const t = await text('[data-tng="tree"]') || await text('.sheet:not([hidden])');
+    check(w.test(t) && await F((id) => document.querySelector(`[data-tng="half"] [data-view="${id}"]`)?.getAttribute('aria-pressed') === 'true', id), `the tree of ${id}: ${t.slice(0, 120)}…`);
+  }
+  await F(() => window.atlas.tongues.open('swahili')); await page.waitForFunction(() => document.querySelector('[data-tng="journey"]'), null, { timeout: 20000 }).catch(() => {}); await wait(900);
+  const steps = await F(async () => (await (await fetch('data/tongues/pages/swahili.json')).json()).steps.map((s) => [s.y, s.at?.[0] ?? null, s.at?.[1] ?? null]));
+  const far = steps.findIndex((s, i) => i > 1 && s[1] != null);
+  await click(`.tng-note[data-step="${far}"]`); await wait(2100);
+  const s1 = await info(), c3 = await centre();
+  check(steps.length >= 8 && s1.year === steps[far][0] && Math.hypot(c3[0] - steps[far][1], c3[1] - steps[far][2]) < 12, `the journey of Swahili, step ${far + 1} of ${steps.length} (${steps[far][0]}): ${(await text('[data-tng="step"]')).slice(0, 90)}…`);
+
+  // The filter alone, and its card; the search.
+  await F(() => window.atlas.shell.sheet.close()); await wait(600);
+  await F(() => window.atlas.then.set(100)); await fly([35.5, 33.9], 6); await tap([35.9, 33.85]); await wait(1500);
+  const k1 = await text('.country-card'); await F(() => window.atlas.then.set(1900)); await wait(700); const k2 = await text('.country-card');
+  check(/Aramaic|Greek/.test(k1) && /Arabic/.test(k2) && k1 !== k2, `a card in Lebanon in 100 and in 1900: ${k1.slice(0, 90)}… → ${k2.slice(0, 90)}…`);
+  await F(() => { window.atlas.then.set(null); window.atlas.shell.card.hide(); window.atlas.app.deactivate('tongues'); });
+  await F(() => window.atlas.shell.search.open());
+  await page.waitForFunction(() => { const s = window.atlas.shell.search; return s.places && s.loading.size === 0; }, null, { timeout: 60000 }).catch(() => {});
+  const got = [];
+  for (const [q, w] of [['Swahili', /Swahili/], ['Yoruba', /Yoruba/], ['Aramaic', /Aramaic/], ['Bantu languages', /Bantu/], ['Coptic', /Coptic/]]) { await page.fill('.search-field', q); await wait(450); const r = await F(() => [...document.querySelectorAll('.search-results .search-item')].slice(0, 5).map((b) => b.innerText.replace(/\s+/g, ' ').trim())); got.push([q, r.some((x) => w.test(x)), r[0]]); }
+  check(got.every((x) => x[1]), `the search: ${got.map(([q, , r]) => `"${q}" → ${r?.slice(0, 60)}`).join('; ')}`);
+
+  // Every zone: a shape, a home, notes in both languages.
+  const all = await F(async () => {
+    const get = async (f) => (await fetch(`data/tongues/${f}.json`)).json(), z = (await get('map-africa')).zones, shapes = new Set((await get('zones-africa')).objects.zones.geometries.map((g) => g.properties.id));
+    const sets = [...new Set(z.map((x) => x.set))], who = Object.assign({}, ...await Promise.all(sets.map(async (s) => { const w = await get(`who-${s}`); return w.zones ?? w; })));
+    const bad = z.filter((x) => { const n = who[x.id]; return !shapes.has(x.id) || !x.home.length || !Array.isArray(n) || n.length < 3 || n.some((k) => !k[1]?.en || !k[1]?.es); }).map((x) => x.id);
+    return { n: z.length, sets: sets.length, bad, notes: z.reduce((a, x) => a + (who[x.id]?.length ?? 0), 0) };
+  });
+  check(all.n >= 450 && all.sets === 9 && !all.bad.length, `${all.n} zones in ${all.sets} sets, ${all.notes} notes${all.bad.length ? `; not whole: ${all.bad.slice(0, 8).join(', ')}` : ''}`);
+  check(!errors.length, `no page errors in Africa${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+  for (const [lg, w] of [['es', [/África/, /En casa/i, /Árabe/i, /Quién vivía aquí/i]], ['fr', [/Afrique/, /arabe/i]]]) {
+    const x = await open({ ...devices['Pixel 7'] }, `#p=globe&l=political&c=31,30,3&lang=${lg}&languages=in:${ca[0].place}@1300`);
+    await x.page.waitForFunction(() => document.querySelector('[data-tng="home"]'), null, { timeout: 30000 }).catch(() => {}); await x.page.waitForTimeout(900);
+    const t = await x.page.evaluate(() => (document.querySelector('.sheet:not([hidden])')?.innerText ?? '').replace(/\s+/g, ' '));
+    const seen = await x.page.evaluate(() => { const b = document.querySelector('[data-tng="home"]')?.getBoundingClientRect(); return !!b && b.top < window.innerHeight && b.top > 0; });
+    check(seen && w.every((r) => r.test(t)) && !x.errors.length, `${lg}, from a link to Cairo in 1300, with its card in sight: ${t.slice(0, 60)}… ${/(🏠.{0,80})/u.exec(t.slice(60))?.[1] ?? ''}${x.errors.length ? ` errors: ${x.errors.join(' | ')}` : ''}`);
+    await x.ctx.close();
+  }
+}
+
 await browser.close();
 console.log(failures.length ? `\n${failures.length} check(s) failed` : '\nall checks passed');
 process.exit(failures.length ? 1 : 0);
