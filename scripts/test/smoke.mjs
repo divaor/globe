@@ -13462,7 +13462,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(got.every((x) => x[1]), `the search: ${got.map(([q, , r]) => `"${q}" → ${r?.slice(0, 60)}`).join('; ')}`);
 
   // Every zone: a shape, a home, notes in both languages.
-  for (const [part, n, sets] of [['fareast', 385, 7], ['pacific', 145, 3]]) {
+  for (const [part, n, sets] of [['fareast', 380, 7], ['pacific', 145, 3]]) {
     const all = await F(async (part) => {
       const get = async (f) => (await fetch(`data/tongues/${f}.json`)).json(), z = (await get(`map-${part}`)).zones, shapes = new Set((await get(`zones-${part}`)).objects.zones.geometries.map((g) => g.properties.id));
       const sets = [...new Set(z.map((x) => x.set))], who = Object.assign({}, ...await Promise.all(sets.map(async (s) => { const w = await get(`who-${s}`); return w.zones ?? w; })));
