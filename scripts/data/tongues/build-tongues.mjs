@@ -225,7 +225,7 @@ for (const [id, p] of pages) {
   const range = (k, a, b) => { const n = p[k]?.length ?? 0; if (n < a || n > b) err(`${w}: ${n} ${k}, ${a} to ${b}`); return p[k] ?? []; };
   range('changes', l.to != null && l.to < 700 ? 0 : 2, 6).forEach((c, i) => { if (!c.a || !c.b || c.a.length > 40 || c.b.length > 40) err(`${w} change ${i}: a, b`); if (/[()]/.test(c.a + c.b)) err(`${w} change ${i}: a note in brackets goes in an or bn, in both languages`); for (const k of ['an', 'bn']) if (c[k]) text2(`${w} change ${i} ${k}`, c[k], 30, 30); text2(`${w} change ${i}`, c.x, 160, 190); });
   let prev = -Infinity;
-  range('steps', 4, 14).forEach((s) => {
+  range('steps', 4, 20).forEach((s) => {
     const v = `${w} step ${s.y}`;
     if (!Number.isInteger(s.y) || s.y <= prev || s.y > LAST) err(`${v}: out of order`); prev = s.y;
     if (s.y < FIRST) err(`${v}: the map starts in ${FIRST}`);

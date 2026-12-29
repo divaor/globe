@@ -148,7 +148,7 @@ heart, milk, fish, house, three, good). One entry per stage of the language in l
   "began": T,            550 (660): how it began: who spoke it first, when people noticed it was another language, what was new in it
   "court": T,            450 (540): what kings, courts, laws and churches spoke and wrote, and when (or whether) this became theirs
   "changes": [ { "a": "noctem", "b": "noche", "x": T } ],   2 to 6: an old form, its form here, and the rule in plain words, 160 (190); "an" and "bn" (T, 30) say what a form means or where it is from, never in brackets inside "a" or "b"
-  "steps": [ { "y": 1085, "at": [-4.02, 39.86], "zoom"?: 5, "view"?: "court", "icon": "🏰", "t": T, "x": T } ],
+  "steps": [ { "y": 1085, "at": [-4.02, 39.86], "zoom"?: 5, "view"?: "court", "icon": "🏰", "t": T, "x": T } ],  4 to 20
   "works": [ { "y": 1200, "t": T, "by"?: T, "x": T, "line"?: { "text": "…", "means": T } } ],
   "dialects": [ { "n": T, "x": T } ],   0 to 8: name 50, what is special about it 170 (200)
   "today": T,            330 (400): who speaks it now, how many (with the year and who counted), what its standing is
