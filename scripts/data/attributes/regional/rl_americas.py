@@ -59,7 +59,7 @@ R('COL', 'Amazonas', 'spa tca', 'Indigenous ~55%: Ticuna, Uitoto, Cocama, Yagua'
 R('COL', 'Vichada', 'spa guh', 'Indigenous ~45%: Sikuani, Piaroa')
 R('VEN', 'Amazonas', 'spa guh pid', 'Indigenous ~50%: Jivi (Sikuani), Piaroa, Yanomami, Ye\'kwana, Curripaco')
 R('VEN', 'Delta Amacuro', 'spa wba', 'Warao ~25%')
-R('GUY', ['Barima-Waini', 'Cuyuni-Mazaruni', 'Demerara-Mahaica', 'East Berbice-Corentyne', 'Mahaica-Berbice', 'Pomeroon-Supenaam',
+R('GUY', ['Barima-Waini', 'Cuyuni-Mazaruni', 'Demerara-Mahaica', 'East Berbice-Corentyne', 'Essequibo Islands-West Demerara', 'Mahaica-Berbice', 'Pomeroon-Supenaam',
           'Upper Demerara-Berbice', 'Potaro-Siparuni'], 'gyn eng', 'Guyanese Creole (Creolese) is the everyday language; English is official')
 R('GUY', 'Upper Takutu-Upper Essequibo', 'mbc wap gyn', 'Rupununi: Macushi and Wapishana (Amerindian ~85%)')
 R('SUR', 'Paramaribo', 'nld srn', '2012 census: Dutch is the main home language; Sranan Tongo widely used')

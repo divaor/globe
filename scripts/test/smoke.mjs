@@ -12995,6 +12995,101 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await x.ctx.close();
 }
 
+// 112. Words that travelled (v0.110.0), on a phone. A word's journey from the list: its stops move the map and the date, its lines
+// grow, and the whole of it is drawn at the end; one text through the ages; what a language took and gave; the game; the search;
+// the tour, whose stops show a word at a date and leave the map clean; every journey, loan and text whole in both languages.
+{
+  const { page, ctx, errors } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=10,47,3.2&lang=en&languages=1');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  const wait = (ms) => page.waitForTimeout(ms);
+  const info = () => F(() => JSON.parse(JSON.stringify(window.atlas.tongues.info)));
+  const text = (sel) => F((sel) => (document.querySelector(sel)?.innerText ?? '').replace(/\s+/g, ' ').trim(), sel);
+  const click = (sel) => F((sel) => document.querySelector(sel)?.click(), sel);
+  const centre = () => F(() => window.atlas.app.renderer.view.center());
+  await page.waitForFunction(() => document.querySelector('[data-tng="now"]'), null, { timeout: 30000 }).catch(() => {});
+  await F(() => [...document.querySelectorAll('.tng-tabs button, .seg button')].find((b) => b.textContent.trim() === 'Words')?.click());
+  await page.waitForFunction(() => document.querySelectorAll('[data-trip]').length > 20, null, { timeout: 20000 }).catch(() => {});
+  const list = await F(() => ({ trips: document.querySelectorAll('[data-trip]').length, texts: [...document.querySelectorAll('[data-text]')].map((x) => x.dataset.text) }));
+  check(list.trips >= 90 && list.texts.includes('our-father') && list.texts.includes('article-1'), `the Words tab: ${list.trips} journeys and ${list.texts.length} texts (${list.texts.join(', ')})`);
+
+  // Chocolate, from Mexico to the German lands, stop by stop.
+  await click('[data-trip="chocolate"]'); await page.waitForFunction(() => document.querySelector('[data-tng-word-page="chocolate"]'), null, { timeout: 15000 }).catch(() => {}); await wait(1200);
+  const story = await text('[data-tng-word-page]'); await click('.tng-note[data-step="0"]'); await wait(1900);
+  const went = [];
+  for (let i = 0; i < 14; i++) {
+    const a = await info(); went.push({ s: a.step, y: a.year, c: await centre(), said: await text('[data-tng="step"]') });
+    if (await F(() => document.querySelector('[data-tng="step-next"]').disabled)) break;
+    await click('[data-tng="step-next"]'); await wait(1650);
+  }
+  const moved = went.slice(1).filter((x, i) => Math.hypot(x.c[0] - went[i].c[0], x.c[1] - went[i].c[1]) > 0.5).length;
+  check(/Nahuatl/.test(story) && went.length >= 5 && went.every((x, i) => x.s === i && (!i || x.y >= went[i - 1].y)) && moved >= went.length - 2 && went[0].c[0] < -80 && went.at(-1).c[0] > -10 && /From /.test(went[1].said),
+    `chocolate: ${went.length} stops from ${went[0].y} to ${went.at(-1).y}, the map moved ${moved} times, from ${went[0].c.map(Math.round)} to ${went.at(-1).c.map(Math.round)}; ${went[1].said.slice(0, 90)}…`);
+  await click('[data-tng="whole"]'); await wait(2000);
+  const wide = await centre(), leg = await F(() => { const i = window.atlas.app.instance('tongues'); return JSON.stringify(i.def.legend(i)).slice(0, 4000); });
+  check(wide[0] < -20 && wide[0] > -80 && /chocolate/i.test(leg), `the whole journey fits the map, over the Atlantic (${wide.map(Math.round)}), and the key names the word`);
+
+  // One text through the ages.
+  await click('[data-tng="back"]'); await wait(500); await click('[data-text="our-father"]'); await wait(1200);
+  const seen = []; await click('.tng-note[data-step="0"]'); await wait(1500);
+  for (let i = 0; i < 4; i++) { seen.push(await text('[data-tng="step"]')); await click('[data-tng="step-next"]'); await wait(1300); }
+  check(/hēmṓn/.test(seen[0]) && /atta unsar/.test(seen[1]) && /Pater noster/.test(seen[2]) && new Set(seen).size === 4, `the Our Father, version by version: ${seen.map((x) => x.slice(0, 40)).join(' / ')}`);
+
+  // What a language took and gave.
+  await F(() => window.atlas.tongues.open('spanish')); await page.waitForFunction(() => document.querySelector('[data-gift="arabic"]'), null, { timeout: 20000 }).catch(() => {});
+  const lent = await F(() => { const d = document.querySelector('[data-gift="arabic"]'); if (d) d.open = true; return { words: d?.querySelectorAll('dt').length ?? 0, t: (d?.innerText ?? '').replace(/\s+/g, ' ').slice(0, 160), all: document.querySelectorAll('[data-gift]').length, trips: document.querySelectorAll('[data-tng-page] [data-trip]').length }; });
+  check(lent.words >= 6 && lent.all >= 4 && lent.trips >= 5, `on Spanish's page, ${lent.words} words from Arabic, ${lent.all} exchanges and ${lent.trips} journeys: ${lent.t}…`);
+
+  // The game: five questions, each with its answer explained.
+  await F(() => window.atlas.tongues.open('word:chocolate')); await wait(900); await click('[data-tng="back"]'); await wait(500); await click('[data-tng="word-quiz"]');
+  await page.waitForSelector('.learn-card:not([hidden]) .quiz-opt', { timeout: 30000 }).catch(() => {});
+  const asked = [];
+  for (let i = 0; i < 5; i++) {
+    asked.push(await F(() => ({ q: document.querySelector('.learn-card .quiz-q')?.textContent ?? '', item: document.querySelector('.learn-card .quiz-item')?.textContent ?? '', n: document.querySelectorAll('.learn-card .quiz-opt').length })));
+    await F(() => document.querySelector('.learn-card .quiz-opt')?.click()); await wait(350);
+    asked[i].note = await text('.learn-card .quiz-note') || await text('.learn-card'); 
+    await F(() => [...document.querySelectorAll('.learn-card button')].find((b) => /^Next|^Result|^See/.test(b.textContent.trim()))?.click()); await wait(450);
+  }
+  check(asked.every((x) => x.item && x.n >= 3 && /, from /.test(x.note)) && new Set(asked.map((x) => x.item)).size === 5, `the game asks and explains: ${asked.map((x) => x.item).join(' | ')}`);
+  await F(() => window.atlas.learn.closeAll()); await wait(500);
+
+  // The tour: ten words, each at its date; then today's map again.
+  await F(() => window.atlas.learn.openTours());
+  await page.waitForSelector('[data-tour="Words that travelled"]', { timeout: 10000, state: 'attached' }).catch(() => {}); await click('[data-tour="Words that travelled"]');
+  await page.waitForSelector('.learn-card:not([hidden]) .tour-tools', { timeout: 30000 }).catch(() => {}); await wait(1200);
+  const { stops, left } = await F(async () => {
+    const l = window.atlas.learn, sleep = (ms) => new Promise((r) => setTimeout(r, ms)), out = [];
+    for (let i = 0; i < 10; i++) { const k = window.atlas.app.instance('tongues'); out.push({ when: window.atlas.app.when, on: !!k, key: k ? JSON.stringify(k.def.legend(k)) : '' }); if (i < 9) { void l.nextStep(); await sleep(1500); } }
+    await l.closeAll(); await sleep(700);
+    return { stops: out, left: window.atlas.app.when };
+  });
+  check(stops.every((s) => s.on) && stops.map((s) => s.when).join() === '1200,750,750,1250,1560,1300,1556,1625,1941,' && new Set(stops.map((s) => s.key)).size === 10 && left == null, `the tour: ${stops.length} words, at ${stops.map((s) => s.when ?? 'today').join(', ')}; afterwards the map is ${left ?? 'today'}'s`);
+
+  // Every journey, loan and text: whole, in both languages.
+  const all = await F(async () => {
+    const [t, g, x] = await Promise.all(['trips', 'gifts', 'texts'].map(async (f) => (await fetch(`data/tongues/${f}.json`)).json())), bad = [];
+    for (const k of t.trips) if (!k.story?.en || !k.story?.es || k.stops.length < 3 || k.stops.some((s) => !s.w || !s.place?.es)) bad.push(k.id);
+    for (const k of g) if (!k.how?.es || k.words.length < 6 || k.words.some((w) => !w.m?.en || !w.m?.es)) bad.push(`${k.to}<${k.from}`);
+    for (const k of x) if (!k.about?.es || k.versions.length < 10 || k.versions.some((v) => !v.text || !v.from?.es)) bad.push(k.id);
+    return { t: t.trips.length, g: g.length, x: x.length, bad };
+  });
+  check(all.t >= 100 && all.g >= 30 && all.x === 2 && !all.bad.length, `${all.t} journeys, ${all.g} exchanges between languages, ${all.x} texts${all.bad.length ? `; not whole: ${all.bad.join(', ')}` : ''}`);
+
+  // The search finds a word by any of its forms.
+  await F(() => window.atlas.shell.sheet.close()); await wait(400); await F(() => window.atlas.shell.search.open());
+  await page.waitForFunction(() => { const s = window.atlas.shell.search; return s.places && s.loading.size === 0; }, null, { timeout: 60000 }).catch(() => {});
+  await page.fill('.search-field', 'chocolatl'); await wait(600);
+  await F(() => [...document.querySelectorAll('.search-results .search-item')].find((x) => /chocolate/i.test(x.innerText) && /word/i.test(x.innerText))?.click());
+  await page.waitForFunction(() => document.querySelector('[data-tng-word-page="chocolate"]'), null, { timeout: 20000 }).catch(() => {});
+  check(await F(() => !!document.querySelector('[data-tng-word-page="chocolate"]')), 'the search finds chocolate by its Nahuatl form and opens its journey');
+  check(!errors.length, `no page errors in Words that travelled${errors.length ? ': ' + errors.join(' | ') : ''}`);
+  await ctx.close();
+  const x = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=2,42,3&lang=es&languages=word:war@1250');
+  await x.page.waitForFunction(() => document.querySelector('[data-tng-word-page]'), null, { timeout: 30000 }).catch(() => {}); await x.page.waitForTimeout(900);
+  const t = await x.page.evaluate(() => (document.querySelector('.sheet:not([hidden])')?.innerText ?? '').replace(/\s+/g, ' '));
+  check([/guerra/, /Su recorrido/i, /Todo el viaje/i, /Otras palabras que hicieron ese camino/i].every((r) => r.test(t)) && !x.errors.length, `in Spanish, war in 1250: ${t.slice(0, 160)}…${x.errors.length ? ` errors: ${x.errors.join(' | ')}` : ''}`);
+  await x.ctx.close();
+}
+
 await browser.close();
 console.log(failures.length ? `\n${failures.length} check(s) failed` : '\nall checks passed');
 process.exit(failures.length ? 1 : 0);

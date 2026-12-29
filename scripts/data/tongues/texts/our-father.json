@@ -1,0 +1,958 @@
+{
+ "id": "our-father",
+ "icon": "🙏",
+ "name": {
+  "en": "The Lord's Prayer",
+  "es": "El padrenuestro"
+ },
+ "about": {
+  "en": "Few texts have been translated so often, so it works like a ruler: the same words, over and over, in one language after another. For some of them it is among the oldest things we can read. Here is how it opens, from Greek, Gothic and Latin to our own time.",
+  "es": "Pocos textos se han traducido tantas veces, y por eso sirve de regla para medir: las mismas palabras, una y otra vez, en una lengua tras otra. En algunas es de lo más antiguo que podemos leer. Así empieza, del griego, el gótico y el latín hasta nuestros días."
+ },
+ "means": {
+  "en": "\"Our Father, who art in heaven, hallowed be thy name, thy kingdom come.\" That is, our Father in heaven, may your name be held holy, may your kingdom come. The spelling is that of each source. Four are quoted from a collection of 1809 that sometimes changed it.",
+  "es": "\"Padre nuestro, que estás en el cielo, santificado sea tu nombre, venga a nosotros tu reino\". Es decir, que tu nombre sea tenido por santo y que llegue tu reino. La ortografía es la de cada fuente. Cuatro se citan por una colección de 1809 que a veces la cambiaba."
+ },
+ "versions": [
+  {
+   "y": 80,
+   "lang": "greek",
+   "at": [
+    36.16,
+    36.2
+   ],
+   "place": {
+    "en": "Antioch, Syria",
+    "es": "Antioquía, Siria"
+   },
+   "text": "πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς, ἁγιασθήτω τὸ ὄνομά σου, ἐλθέτω ἡ βασιλεία σου",
+   "lat": "páter hēmṓn ho en toîs ouranoîs, hagiasthḗtō tò ónomá sou, elthétō hē basileía sou",
+   "from": {
+    "en": "Gospel of Matthew, probably written in Syria about AD 80",
+    "es": "Evangelio de Mateo, escrito probablemente en Siria hacia el año 80 d. C."
+   },
+   "x": {
+    "en": "Nearly all the other versions go back to this one, directly or through Latin. \"Páter\" and \"ónoma\" are distant cousins of English \"father\" and \"name\".",
+    "es": "Casi todas las demás versiones vienen de esta, directamente o a través del latín. \"Páter\" y \"ónoma\" son parientes de \"padre\" y \"nombre\"."
+   },
+   "src": "Nestle-Aland text, shown at wulfila.be"
+  },
+  {
+   "y": 350,
+   "lang": "gothic",
+   "at": [
+    25.61,
+    43.22
+   ],
+   "place": {
+    "en": "Nicopolis ad Istrum, Bulgaria",
+    "es": "Nicópolis ad Istrum, Bulgaria"
+   },
+   "text": "𐌰𐍄𐍄𐌰 𐌿𐌽𐍃𐌰𐍂 𐌸𐌿 𐌹𐌽 𐌷𐌹𐌼𐌹𐌽𐌰𐌼, 𐍅𐌴𐌹𐌷𐌽𐌰𐌹 𐌽𐌰𐌼𐍉 𐌸𐌴𐌹𐌽. 𐌵𐌹𐌼𐌰𐌹 𐌸𐌹𐌿𐌳𐌹𐌽𐌰𐍃𐍃𐌿𐍃 𐌸𐌴𐌹𐌽𐍃.",
+   "lat": "atta unsar þu in himinam, weihnai namo þein. qimai þiudinassus þeins.",
+   "from": {
+    "en": "Bible of Bishop Wulfila, 4th century, in a copy of about 520, the Codex Argenteus",
+    "es": "Biblia del obispo Ulfilas, siglo IV, en una copia de hacia 520, el Codex Argenteus"
+   },
+   "x": {
+    "en": "From the oldest long text in any Germanic language. \"Atta\", father, is a word small children make; \"namo\" and \"himinam\" are close to German \"Name\" and \"Himmel\".",
+    "es": "Viene del texto largo más antiguo en una lengua germánica. \"Atta\", padre, es palabra de niño pequeño; \"namo\" y \"himinam\" se parecen al alemán \"Name\" y \"Himmel\"."
+   },
+   "src": "Project Wulfila, wulfila.be"
+  },
+  {
+   "y": 383,
+   "lang": "latin",
+   "at": [
+    12.48,
+    41.89
+   ],
+   "place": {
+    "en": "Rome",
+    "es": "Roma"
+   },
+   "text": "Pater noster qui in caelis es sanctificetur nomen tuum veniat regnum tuum",
+   "from": {
+    "en": "Gospel of Matthew in Jerome's Latin Bible, the Vulgate, about 383",
+    "es": "Evangelio de Mateo en la Biblia latina de Jerónimo, la Vulgata, hacia 383"
+   },
+   "x": {
+    "en": "Most medieval versions in the West were made from Latin. The prayer said in church is a little different: \"Pater noster, qui es in caelis... adveniat regnum tuum\".",
+    "es": "Casi todas las versiones medievales de Occidente salen del latín. La oración que se reza cambia un poco: \"Pater noster, qui es in caelis... adveniat regnum tuum\"."
+   },
+   "src": "Vulgate, ccel.org"
+  },
+  {
+   "y": 790,
+   "lang": "german",
+   "name": {
+    "en": "Old High German (Alemannic)",
+    "es": "Alto alemán antiguo (alemánico)",
+    "pt": "Alto-alemão antigo (alemânico)",
+    "fr": "Vieux haut allemand (alémanique)",
+    "de": "Althochdeutsch (Alemannisch)"
+   },
+   "at": [
+    9.377,
+    47.423
+   ],
+   "place": {
+    "en": "St Gallen, Switzerland",
+    "es": "San Galo, Suiza"
+   },
+   "text": "Fater unseer, thû pist in himile, uuîhi namun dînan. qhueme rîhhi dîn.",
+   "from": {
+    "en": "St Gallen Paternoster, copied about 790, abbey library, Cod. Sang. 911",
+    "es": "Padrenuestro de San Galo, copiado hacia 790, biblioteca de la abadía, Cod. Sang. 911"
+   },
+   "x": {
+    "en": "One of the oldest prayers in German. It follows the Latin word by word: \"Pater noster\", \"Fater unseer\". Germans still pray \"Vater unser\", in that old order.",
+    "es": "Una de las oraciones más antiguas en alemán. Sigue el latín palabra por palabra: \"Pater noster\", \"Fater unseer\". Aún hoy se reza \"Vater unser\", en ese orden antiguo."
+   },
+   "src": "Müllenhoff and Scherer, Denkmäler deutscher Poesie und Prosa (1873), no. 57, with the manuscript's \"unseer\", which they correct to \"unsar\""
+  },
+  {
+   "y": 830,
+   "lang": "german",
+   "name": {
+    "en": "Old High German (East Franconian)",
+    "es": "Alto alemán antiguo (franconio oriental)",
+    "pt": "Alto-alemão antigo (francônio oriental)",
+    "fr": "Vieux haut allemand (francique oriental)",
+    "de": "Althochdeutsch (Ostfränkisch)"
+   },
+   "at": [
+    9.68,
+    50.55
+   ],
+   "place": {
+    "en": "Fulda, Germany",
+    "es": "Fulda, Alemania"
+   },
+   "text": "fater unser thu thar bist in himile, si giheilagot thin namo, queme thín rihhi",
+   "from": {
+    "en": "Gospel harmony of Tatian, translated at Fulda abbey about 830",
+    "es": "Armonía de los evangelios de Taciano, traducida en la abadía de Fulda hacia 830"
+   },
+   "x": {
+    "en": "Another region, another verb: \"giheilagot\" is today's \"geheiligt\", hallowed, where St Gallen wrote \"uuîhi\". And \"rihhi\" is today's \"Reich\", realm.",
+    "es": "Otra región, otro verbo: \"giheilagot\" es el actual \"geheiligt\", santificado, donde San Galo escribió \"uuîhi\". Y \"rihhi\" es el actual \"Reich\", reino."
+   },
+   "src": "Sievers, Tatian (1892), ch. 34,6"
+  },
+  {
+   "y": 830,
+   "lang": "low-german",
+   "name": {
+    "en": "Old Saxon",
+    "es": "Sajón antiguo",
+    "pt": "Saxão antigo",
+    "fr": "Vieux saxon",
+    "de": "Altsächsisch"
+   },
+   "at": [
+    9.0,
+    52.3
+   ],
+   "place": {
+    "en": "Old Saxony, northern Germany",
+    "es": "Antigua Sajonia, norte de Alemania"
+   },
+   "text": "Fadar ûsa firiho barno, thu bist an them hôhon himila rîkea, geuuîhid sî thîn namo uuordo gehuuilico. Cuma thîn craftag rîki.",
+   "from": {
+    "en": "The Heliand, a life of Christ in Saxon verse, about 830, lines 1600-1603",
+    "es": "El Heliand, una vida de Cristo en verso sajón, hacia 830, versos 1600-1603"
+   },
+   "x": {
+    "en": "A poem, not a translation: \"Our Father, of the children of men, you are in the high kingdom of heaven; hallowed be your name with every word. Come your mighty kingdom.\"",
+    "es": "Es un poema, no una traducción: \"Padre nuestro, de los hijos de los hombres, estás en el alto reino de los cielos; santificado sea tu nombre con cada palabra. Venga tu reino poderoso\"."
+   },
+   "src": "Behaghel, Heliand und Genesis (1910)"
+  },
+  {
+   "y": 960,
+   "lang": "northumbrian",
+   "at": [
+    -1.574,
+    54.858
+   ],
+   "place": {
+    "en": "Chester-le-Street, England",
+    "es": "Chester-le-Street, Inglaterra"
+   },
+   "text": "fæder urer ðu arð ł bist in heofnum ł heofnas sie gehalgad noma ðin tocymeð ric ðin",
+   "from": {
+    "en": "Written by the priest Aldred between the lines of the Lindisfarne Gospels, about 950-970",
+    "es": "Lo escribió el sacerdote Aldred entre las líneas de los Evangelios de Lindisfarne, hacia 950-970"
+   },
+   "x": {
+    "en": "The oldest Gospels in English that survive. \"ł\" means \"or\": over one Latin word Aldred offers two of his own, \"arð\" or \"bist\", \"heofnum\" or \"heofnas\".",
+    "es": "Son los evangelios en inglés más antiguos que se conservan. \"ł\" quiere decir \"o\": sobre una palabra latina, Aldred propone dos: \"arð\" o \"bist\", \"heofnum\" o \"heofnas\"."
+   },
+   "src": "Kemble and Hardwick, The Gospel according to Saint Matthew (1858)"
+  },
+  {
+   "y": 990,
+   "lang": "west-saxon",
+   "at": [
+    -1.31,
+    51.06
+   ],
+   "place": {
+    "en": "Wessex, southern England",
+    "es": "Wessex, sur de Inglaterra"
+   },
+   "text": "Fæder ūre þū þe eart on heofonum, Sī þīn nama gehālgod. Tōbecume þīn rīce.",
+   "from": {
+    "en": "West Saxon Gospels, translated perhaps about 990; the long marks are the editor's",
+    "es": "Evangelios en sajón occidental, traducidos quizá hacia 990; las rayitas sobre las vocales son del editor"
+   },
+   "x": {
+    "en": "Already close to \"hallowed be thy name\". \"Þ\" is the sound th. \"Rīce\", kingdom, is no longer a word, but it is still there at the end of \"bishopric\".",
+    "es": "Ya se parece al inglés \"hallowed be thy name\". La \"þ\" suena como la z de España. \"Rīce\", reino, ya no se usa, pero sigue al final de \"bishopric\", obispado."
+   },
+   "src": "Bright, The Gospel of Saint Matthew in West-Saxon (1904)"
+  },
+  {
+   "y": 1000,
+   "lang": "church-slavonic",
+   "at": [
+    24.16,
+    40.31
+   ],
+   "place": {
+    "en": "Zograf monastery, Mount Athos",
+    "es": "Monasterio de Zograf, monte Athos"
+   },
+   "text": "Ѡч҃е нашь· і҅же еси на небесехъ· да ст҃итъ сѧ і҅мѧ твое· да придетъ цр҃ствие твое·",
+   "lat": "otьče našь, iže esi na nebesechъ, da svętitъ sę imę tvoe, da pridetъ cěsarьstvie tvoe",
+   "from": {
+    "en": "Codex Zographensis, about 1000, after the 9th-century translation of Cyril and Methodius",
+    "es": "Codex Zographensis, hacia 1000, según la traducción de Cirilo y Metodio, del siglo IX"
+   },
+   "x": {
+    "en": "Found at Zograf in 1843, perhaps written in Macedonia. It is in Glagolitic, the first Slavic alphabet; the edition prints Cyrillic. The sign on top marks shortened words.",
+    "es": "Se halló en Zograf en 1843; quizá se escribió en Macedonia. Está en glagolítico, el primer alfabeto eslavo; la edición lo imprime en cirílico. El signo de arriba marca las abreviaturas."
+   },
+   "src": "Jagić, Quattuor evangeliorum codex glagoliticus (1879)"
+  },
+  {
+   "y": 1150,
+   "lang": "anglo-norman",
+   "at": [
+    -1.31,
+    51.06
+   ],
+   "place": {
+    "en": "Winchester, England",
+    "es": "Winchester, Inglaterra"
+   },
+   "text": "Li nostre Pere, qui ies ès ciels, saintefiez seit li tuens nums. Avienget li tuns regnes.",
+   "from": {
+    "en": "Prayers in a psalter of about 1150, probably the Winchester Psalter (British Library)",
+    "es": "Oraciones de un salterio de hacia 1150, probablemente el de Winchester (British Library)"
+   },
+   "x": {
+    "en": "The French of England after the Norman conquest. \"Li nostre Pere\", \"the our Father\", has an article before \"our\", as Italian still does: \"il nostro\".",
+    "es": "El francés de Inglaterra tras la conquista normanda. \"Li nostre Pere\", \"el nuestro Padre\", lleva artículo antes del posesivo, como el italiano: \"il nostro\"."
+   },
+   "src": "F. Michel, Libri psalmorum versio antiqua gallica (1860)"
+  },
+  {
+   "y": 1200,
+   "lang": "norse",
+   "name": {
+    "en": "Old Norse (Norway)",
+    "es": "Nórdico antiguo (Noruega)",
+    "pt": "Nórdico antigo (Noruega)",
+    "fr": "Vieux norrois (Norvège)",
+    "de": "Altnordisch (Norwegen)"
+   },
+   "at": [
+    5.32,
+    60.39
+   ],
+   "place": {
+    "en": "Bergen, Norway",
+    "es": "Bergen, Noruega"
+   },
+   "text": "Faðer var sa er er a himnum. … Verði nafn þitt hæilagt. … Til come riki þitt.",
+   "from": {
+    "en": "Old Norwegian Homily Book, about 1200: a sermon that explains the prayer line by line",
+    "es": "Libro de homilías noruego, hacia 1200: un sermón que explica la oración línea por línea"
+   },
+   "x": {
+    "en": "\"Sa er er\" is \"he who is\": the first \"er\" is \"who\", the second \"is\". In the dots, the preacher explains each line to people who knew no Latin.",
+    "es": "\"Sa er er\" es \"el que está\": el primer \"er\" es \"que\" y el segundo, \"está\". En los puntos suspensivos, el predicador explica cada línea a quien no sabía latín."
+   },
+   "src": "Unger, Gammel norsk Homiliebog (1864), pp. 195-196"
+  },
+  {
+   "y": 1288,
+   "lang": "occitan",
+   "at": [
+    3.215,
+    43.344
+   ],
+   "place": {
+    "en": "Béziers, France",
+    "es": "Béziers, Francia"
+   },
+   "text": "Paire nostre quez ies els cels, Tos noms sia sanctifiatz, A nos venha lo tieus regnatz",
+   "from": {
+    "en": "Breviari d'amor, an encyclopedia in verse that Matfre Ermengaud began in 1288",
+    "es": "Breviari d'amor, enciclopedia en verso que Matfre Ermengaud empezó en 1288"
+   },
+   "x": {
+    "en": "In verse: \"sanctifiatz\" rhymes with \"regnatz\". Old Occitan still marked the subject with an -s, as Latin did: \"tos noms\", your name.",
+    "es": "Está en verso: \"sanctifiatz\" rima con \"regnatz\". El occitano antiguo aún marcaba el sujeto con -s, como el latín: \"tos noms\", tu nombre."
+   },
+   "src": "Azaïs, Le Breviari d'amor de Matfre Ermengaud I (1862), lines 14760-14762"
+  },
+  {
+   "y": 1290,
+   "lang": "dutch",
+   "name": {
+    "en": "Middle Dutch",
+    "es": "Neerlandés medio",
+    "pt": "Neerlandês médio",
+    "fr": "Moyen néerlandais",
+    "de": "Mittelniederländisch"
+   },
+   "at": [
+    5.187,
+    50.816
+   ],
+   "place": {
+    "en": "Sint-Truiden, Belgium",
+    "es": "Sint-Truiden, Bélgica"
+   },
+   "text": "Onse vader die best in den hemele, ghegheilegt si dijn name, toe comende si dijn rike",
+   "from": {
+    "en": "Liège Diatessaron, a life of Christ woven from the four Gospels, about 1275-1300",
+    "es": "Diatessaron de Lieja, una vida de Cristo tejida con los cuatro evangelios, hacia 1275-1300"
+   },
+   "x": {
+    "en": "\"Dijn name\", thy name: Dutch still had a word for \"thou\" and \"thy\". Later it gave them up, as English did, and \"jij\" and \"jouw\" took their place.",
+    "es": "\"Dijn name\", tu nombre: el neerlandés tenía aún el mismo \"tú\" que el alemán (\"du\", \"dein\"). Después lo perdió, y hoy se dice \"jij\" y \"jouw\"."
+   },
+   "src": "De Bruin, Het Luikse Diatessaron (1970), dbnl.org"
+  },
+  {
+   "y": 1384,
+   "lang": "english",
+   "name": {
+    "en": "Middle English",
+    "es": "Inglés medio",
+    "pt": "Inglês médio",
+    "fr": "Moyen anglais",
+    "de": "Mittelenglisch"
+   },
+   "at": [
+    -1.257,
+    51.752
+   ],
+   "place": {
+    "en": "Oxford, England",
+    "es": "Oxford, Inglaterra"
+   },
+   "text": "Oure fadir that art in heuenes, halwid be thi name; Thi kyngdom cumme to",
+   "from": {
+    "en": "Wycliffe's Bible, first version, about 1384",
+    "es": "Biblia de Wycliffe, primera versión, hacia 1384"
+   },
+   "x": {
+    "en": "The first whole Bible in English, copied by hand. In 1409 the Church in England banned translations made without leave, yet some 250 copies survive.",
+    "es": "La primera Biblia completa en inglés, copiada a mano. En 1409 la Iglesia de Inglaterra prohibió traducir sin permiso, pero quedan unas 250 copias."
+   },
+   "src": "Bosworth and Waring, The Gothic and Anglo-Saxon Gospels (1888)"
+  },
+  {
+   "y": 1471,
+   "lang": "italian",
+   "at": [
+    12.335,
+    45.438
+   ],
+   "place": {
+    "en": "Venice",
+    "es": "Venecia"
+   },
+   "text": "Patre nostro, el qual sei in Cielo, Sia sanctificato il Nome tuo; Venga il tuo Regno",
+   "from": {
+    "en": "The first Bible printed in Italian, by Nicolò Malermi, Venice, 1471",
+    "es": "La primera Biblia impresa en italiano, de Nicolò Malermi, Venecia, 1471"
+   },
+   "x": {
+    "en": "Latin still shows in the spelling: \"Patre\" and \"sanctificato\", where Italian soon settled on \"Padre\" and \"santificato\".",
+    "es": "El latín se asoma todavía en la ortografía: \"Patre\" y \"sanctificato\", donde el italiano pronto se quedó con \"Padre\" y \"santificato\"."
+   },
+   "src": "J. C. Adelung, Mithridates II (1809), archive.org, no. 215"
+  },
+  {
+   "y": 1494,
+   "lang": "low-german",
+   "name": {
+    "en": "Middle Low German",
+    "es": "Bajo alemán medio",
+    "pt": "Baixo-alemão médio",
+    "fr": "Moyen bas allemand",
+    "de": "Mittelniederdeutsch"
+   },
+   "at": [
+    10.686,
+    53.866
+   ],
+   "place": {
+    "en": "Lübeck, Germany",
+    "es": "Lubeca, Alemania"
+   },
+   "text": "Vader vnse de du bist in den hemmelen. ghehilghet werde din name to kame vns din rike",
+   "from": {
+    "en": "Bible printed in Lübeck by Steffen Arndes, 1494",
+    "es": "Biblia impresa en Lubeca por Steffen Arndes, 1494"
+   },
+   "x": {
+    "en": "The language of the Hanseatic League, understood in ports from Bruges to Riga. \"Rike\" and \"to kame\" have k and t where High German says \"Reich\" and \"zukommen\".",
+    "es": "La lengua de la Liga Hanseática, que se entendía de Brujas a Riga. \"Rike\" y \"to kame\" tienen k y t donde el alto alemán dice \"Reich\" y \"zukommen\"."
+   },
+   "src": "The 1494 Bible itself, Library of Congress, loc.gov/item/55003629, image 819 (abbreviations written out)"
+  },
+  {
+   "y": 1520,
+   "lang": "scots",
+   "at": [
+    -4.39,
+    55.61
+   ],
+   "place": {
+    "en": "Loudoun, Ayrshire, Scotland",
+    "es": "Loudoun, Ayrshire, Escocia"
+   },
+   "text": "Our fader that art in heuenis, hallewit be thi name. Thi kingdom cum to.",
+   "from": {
+    "en": "New Testament in Scots by Murdoch Nisbet, about 1520, first printed in 1901",
+    "es": "Nuevo Testamento en escocés de Murdoch Nisbet, hacia 1520, impreso apenas en 1901"
+   },
+   "x": {
+    "en": "Nisbet turned Wycliffe's English Bible into Scots: \"hallewit\" has the Scots ending -it, where English has -ed.",
+    "es": "Nisbet pasó al escocés la Biblia inglesa de Wycliffe: \"hallewit\" lleva la terminación escocesa -it, donde el inglés pone -ed."
+   },
+   "src": "The New Testament in Scots I, Scottish Text Society (1901)"
+  },
+  {
+   "y": 1526,
+   "lang": "swedish",
+   "at": [
+    18.07,
+    59.325
+   ],
+   "place": {
+    "en": "Stockholm",
+    "es": "Estocolmo"
+   },
+   "text": "Fadher wår som är j himblomen / Helghat wardhe titt nampn / Tillkomme titt rike",
+   "from": {
+    "en": "The first New Testament printed in Swedish, Stockholm, 1526",
+    "es": "El primer Nuevo Testamento impreso en sueco, Estocolmo, 1526"
+   },
+   "x": {
+    "en": "Historians of Swedish begin the modern language with this book. The slanting strokes are the commas of the time.",
+    "es": "Los historiadores del sueco hacen empezar la lengua moderna con este libro. Las rayas inclinadas son las comas de la época."
+   },
+   "src": "I. Berg, Språknytt 3/2017, p. 26"
+  },
+  {
+   "y": 1530,
+   "lang": "french",
+   "at": [
+    4.4,
+    51.22
+   ],
+   "place": {
+    "en": "Antwerp, Belgium",
+    "es": "Amberes, Bélgica"
+   },
+   "text": "Nostre Pere, qui es es cieulx, Ton nom soit sainctifié. Ton royaume aduienne.",
+   "from": {
+    "en": "The first complete French Bible in print, Antwerp, 1530, attributed to Lefèvre d'Étaples",
+    "es": "La primera Biblia completa impresa en francés, Amberes, 1530, atribuida a Lefèvre d'Étaples"
+   },
+   "x": {
+    "en": "\"Es es\": the first \"es\" is \"are\", the second is \"in the\", from \"en les\". The second lives on only in set phrases such as \"docteur ès lettres\".",
+    "es": "\"Es es\": el primero es \"estás\" y el segundo, \"en los\", de \"en les\". Este último solo queda en fórmulas como \"docteur ès lettres\", doctor en letras."
+   },
+   "src": "The Lord's Prayer in Five Hundred Languages (1905), p. 51, archive.org"
+  },
+  {
+   "y": 1540,
+   "lang": "icelandic",
+   "at": [
+    -20.52,
+    64.126
+   ],
+   "place": {
+    "en": "Skálholt, Iceland",
+    "es": "Skálholt, Islandia"
+   },
+   "text": "Faðir vor, sá þú ert á himnum. Helgist nafn þitt, til komi þitt ríki",
+   "from": {
+    "en": "New Testament of Oddur Gottskálksson, the oldest printed book in Icelandic that survives",
+    "es": "Nuevo Testamento de Oddur Gottskálksson, el libro impreso más antiguo que queda en islandés"
+   },
+   "x": {
+    "en": "By tradition he translated it in a cowshed at Skálholt; it was printed in Denmark. Here in modern spelling: an Icelander reads it with no trouble.",
+    "es": "Según la tradición, lo tradujo en un establo de Skálholt; se imprimió en Dinamarca. Aquí va con ortografía moderna: un islandés lo lee sin problema."
+   },
+   "src": "I. Berg, Språknytt 3/2017, p. 26"
+  },
+  {
+   "y": 1545,
+   "lang": "german",
+   "at": [
+    12.64,
+    51.87
+   ],
+   "place": {
+    "en": "Wittenberg, Germany",
+    "es": "Wittenberg, Alemania"
+   },
+   "text": "VNser Vater in dem Himel. Dein Name werde geheiliget. Dein Reich kome.",
+   "from": {
+    "en": "Luther's Bible, the last edition of his lifetime, Wittenberg, 1545",
+    "es": "Biblia de Lutero, la última edición publicada en vida del traductor, Wittenberg, 1545"
+   },
+   "x": {
+    "en": "Luther wanted the Bible to sound like people talking: here \"Vnser Vater\", our Father, as anyone would say it, not the Latin order \"Vater unser\".",
+    "es": "Lutero quería que la Biblia sonara como habla la gente: aquí \"Vnser Vater\", nuestro Padre, como diría cualquiera, y no \"Vater unser\", en el orden del latín."
+   },
+   "src": "Luther-Bibel 1545, zeno.org"
+  },
+  {
+   "y": 1550,
+   "lang": "danish",
+   "at": [
+    12.57,
+    55.68
+   ],
+   "place": {
+    "en": "Copenhagen",
+    "es": "Copenhague"
+   },
+   "text": "Vor fader i Himmelen. Helligt vorde dit Naffn. Tilkomme dit Rige.",
+   "from": {
+    "en": "Bible of King Christian III, the first complete Bible in Danish, 1550",
+    "es": "Biblia del rey Christian III, la primera completa en danés, 1550"
+   },
+   "x": {
+    "en": "Norway, then ruled from Copenhagen, had no Bible of its own: for centuries Norwegians prayed in church in Danish.",
+    "es": "Noruega, gobernada entonces desde Copenhague, no tenía Biblia propia: durante siglos los noruegos rezaron en danés en la iglesia."
+   },
+   "src": "I. Berg, Språknytt 3/2017, p. 26"
+  },
+  {
+   "y": 1562,
+   "lang": "romansh",
+   "at": [
+    10.08,
+    46.75
+   ],
+   "place": {
+    "en": "Susch, Lower Engadine, Switzerland",
+    "es": "Susch, Baja Engadina, Suiza"
+   },
+   "text": "Bap noass tü quell chi èsch in ls tschèls. Fatt saingk uènnga ilg teis nuom, ilg teis raginam uènnga naun proa.",
+   "from": {
+    "en": "Book of psalms and hymns by Durich Chiampell of Susch, printed in Basel in 1562",
+    "es": "Libro de salmos y cantos de Durich Chiampell, de Susch, impreso en Basilea en 1562"
+   },
+   "x": {
+    "en": "It was sung: in the book each line of the prayer opens a verse of a hymn, set to a German tune. \"Tschèls\" are the skies, \"caelis\" in Latin.",
+    "es": "Se cantaba: en el libro, cada línea de la oración abre una estrofa, con la melodía de un canto alemán. \"Tschèls\" son los cielos, \"caelis\" en latín."
+   },
+   "src": "Un cudesch da Psalms (1562), pp. 329-330, e-rara.ch"
+  },
+  {
+   "y": 1569,
+   "lang": "spanish",
+   "at": [
+    7.59,
+    47.56
+   ],
+   "place": {
+    "en": "Basel, Switzerland",
+    "es": "Basilea, Suiza"
+   },
+   "text": "Padre nuestro, que estás en los cielos, Sea sanctificado tu Nombre. Vẽga tu Reyno.",
+   "from": {
+    "en": "The Bear Bible of Casiodoro de Reina, the first complete Bible in print in Spanish, 1569",
+    "es": "Biblia del Oso, de Casiodoro de Reina, la primera Biblia completa impresa en español, 1569"
+   },
+   "x": {
+    "en": "Why Basel? Reina had fled Seville and the Inquisition, which banned Bibles in Spanish. The sign over the e stands for an n: \"Venga\".",
+    "es": "¿Por qué en Basilea? Reina había huido de Sevilla y de la Inquisición, que prohibía la Biblia en español. La tilde sobre la e vale por una n: \"Venga\"."
+   },
+   "src": "La Biblia (1569), Matthew 6, archive.org (long s printed as s)"
+  },
+  {
+   "y": 1591,
+   "lang": "sardinian",
+   "at": [
+    9.1,
+    40.2
+   ],
+   "place": {
+    "en": "Sardinia",
+    "es": "Cerdeña"
+   },
+   "text": "Babbu nostru qui ses in sos quelos, santifficadu siat su nomine tuo. Aduengiat su rennu tou",
+   "from": {
+    "en": "Angelo Rocca's book on the Vatican Library, Rome, 1591: how they prayed outside the towns",
+    "es": "Libro de Angelo Rocca sobre la Biblioteca Vaticana, Roma, 1591: así se rezaba fuera de las ciudades"
+   },
+   "x": {
+    "en": "\"Su\" and \"sos\", both \"the\", come from Latin \"ipse\", not from \"ille\" like \"el\" or \"il\". And \"quelos\", skies, still has the k sound of Latin \"caelos\".",
+    "es": "\"Su\" y \"sos\", el y los, vienen del latín \"ipse\", no de \"ille\" como \"el\" y \"los\". Y \"quelos\", cielos, guarda el sonido k del latín \"caelos\"."
+   },
+   "src": "Rocca, Bibliotheca Apostolica Vaticana (1591), p. 376, archive.org"
+  },
+  {
+   "y": 1593,
+   "lang": "romanian",
+   "at": [
+    27.6,
+    47.16
+   ],
+   "place": {
+    "en": "Moldavia (printed in Poland)",
+    "es": "Moldavia (impreso en Polonia)"
+   },
+   "text": "Parintele nostru ce iesti in ceriu, swinçaskese numele teu: se vie inpereçia ta",
+   "from": {
+    "en": "Written down by the Moldavian nobleman Luca Stroici in 1593; printed in Kraków in 1594",
+    "es": "Lo escribió el noble moldavo Luca Stroici en 1593; se imprimió en Cracovia en 1594"
+   },
+   "x": {
+    "en": "Romanian was then written in Cyrillic; Stroici used Latin letters in the Polish way. \"Inpereçia\", kingdom, goes back to Latin \"imperator\".",
+    "es": "El rumano se escribía entonces en cirílico; Stroici usó letras latinas a la manera polaca. \"Inpereçia\", reino, viene en el fondo del latín \"imperator\"."
+   },
+   "src": "Gaster, Chrestomathie roumaine I (1891), p. 39"
+  },
+  {
+   "y": 1593,
+   "lang": "friulian",
+   "at": [
+    13.62,
+    45.94
+   ],
+   "place": {
+    "en": "Gorizia, Friuli, Italy",
+    "es": "Gorizia, Friul, Italia"
+   },
+   "text": "Pari nestri, ch'ees in cijl: see santificaat lu to nom: vigna lu to ream",
+   "from": {
+    "en": "Hieronymus Megiser's samples of forty languages, Frankfurt, 1593",
+    "es": "Muestras de cuarenta lenguas de Hieronymus Megiser, Fráncfort, 1593"
+   },
+   "x": {
+    "en": "The double letters are long vowels, which Friulian still has: \"santificaat\" is \"santificât\" in today's spelling.",
+    "es": "Las letras dobles son vocales largas, que el friulano aún tiene: \"santificaat\" se escribe hoy \"santificât\"."
+   },
+   "src": "Megiser 1593, as edited by G. Zanello, Ladinia XLII (2018), p. 240, micura.it"
+  },
+  {
+   "y": 1597,
+   "lang": "frisian",
+   "at": [
+    5.8,
+    53.2
+   ],
+   "place": {
+    "en": "Friesland, Netherlands",
+    "es": "Frisia, Países Bajos"
+   },
+   "text": "Ws haita dw derstu biste yne hymil, Dyn name wird heiligt. Dyn ryck to komme.",
+   "from": {
+    "en": "Bonaventura Vulcanius, a book on the Goths and their language, Leiden, 1597",
+    "es": "Bonaventura Vulcanius, libro sobre los godos y su lengua, Leiden, 1597"
+   },
+   "x": {
+    "en": "\"Haita\", father, is today's Frisian \"heit\". Vulcanius added this because a collection of forty languages had left Frisian out. He doesn't say where he found it.",
+    "es": "\"Haita\", padre, es el \"heit\" del frisón de hoy. Vulcanius lo añadió porque una colección de cuarenta lenguas había dejado fuera el frisón. No dice de dónde lo sacó."
+   },
+   "src": "Vulcanius, De literis et lingua Getarum (1597), p. 98, archive.org"
+  },
+  {
+   "y": 1606,
+   "lang": "catalan",
+   "at": [
+    2.17,
+    41.38
+   ],
+   "place": {
+    "en": "Barcelona",
+    "es": "Barcelona"
+   },
+   "text": "Pare nostro, que estau en lo cel. Sanctificat sea el vostre sant nom vinga en nos altres el vostre sant reine",
+   "from": {
+    "en": "Bernardo Aldrete, On the Origin of the Castilian Language, Rome, 1606",
+    "es": "Bernardo Aldrete, Del origen y principio de la lengua castellana, Roma, 1606"
+   },
+   "x": {
+    "en": "\"Estau\" and \"vostre\": this prayer says \"you\", not \"thou\", to God. Aldrete was from Málaga, and some Spanish may have slipped in: \"sea\", where Catalan has \"sia\".",
+    "es": "\"Estau\" y \"vostre\": aquí a Dios se le habla de vos, no de tú. Aldrete era de Málaga, y quizá se le coló algo de español: \"sea\", que en catalán es \"sia\"."
+   },
+   "src": "Aldrete (1606), archive.org (long s printed as s)"
+  },
+  {
+   "y": 1611,
+   "lang": "english",
+   "at": [
+    -0.13,
+    51.51
+   ],
+   "place": {
+    "en": "London",
+    "es": "Londres"
+   },
+   "text": "Our father which art in heauen, hallowed be thy name. Thy kingdome come.",
+   "from": {
+    "en": "King James Bible, London, 1611, in the spelling of the first edition",
+    "es": "Biblia del rey Jacobo, Londres, 1611, con la ortografía de la primera edición"
+   },
+   "x": {
+    "en": "\"Which\" could still be said of a person: \"who art in heaven\" came later. And u and v were one letter with two shapes: \"heauen\".",
+    "es": "\"Which\", que hoy se usa para cosas, valía aún para personas: \"who art in heaven\" llegó después. Y la u y la v eran una sola letra: \"heauen\"."
+   },
+   "src": "The Holy Bible, an exact reprint of 1611 (Oxford, 1833), archive.org"
+  },
+  {
+   "y": 1681,
+   "lang": "portuguese",
+   "at": [
+    106.81,
+    -6.13
+   ],
+   "place": {
+    "en": "Batavia, now Jakarta, Indonesia",
+    "es": "Batavia, hoy Yakarta, Indonesia"
+   },
+   "text": "Pae nosso que estás n'os ceos, sanctificado seja o teu nome. Venha o teu reyno.",
+   "from": {
+    "en": "New Testament of João Ferreira de Almeida, printed in Amsterdam in 1681",
+    "es": "Nuevo Testamento de João Ferreira de Almeida, impreso en Ámsterdam en 1681"
+   },
+   "x": {
+    "en": "The first New Testament printed in Portuguese was made in Asia, by a Protestant minister who lived in Batavia. Revised many times, his Bible is still read.",
+    "es": "El primer Nuevo Testamento impreso en portugués se hizo en Asia: lo tradujo un pastor protestante que vivía en Batavia. Muy revisada, su Biblia se lee todavía."
+   },
+   "src": "The 1681 New Testament itself, p. 10, archive.org, PORBAP_DBS_HS (it puts \"estás\" in brackets, as a word added)"
+  },
+  {
+   "y": 1700,
+   "lang": "norn",
+   "at": [
+    -2.96,
+    58.98
+   ],
+   "place": {
+    "en": "Orkney, Scotland",
+    "es": "Islas Orcadas, Escocia"
+   },
+   "text": "Favor i ir i chimrie, Helleur ir i nam thite, gilla cosdum thite cumma",
+   "from": {
+    "en": "James Wallace, An Account of the Islands of Orkney, London, 1700",
+    "es": "James Wallace, An Account of the Islands of Orkney, Londres, 1700"
+   },
+   "x": {
+    "en": "The Norse of the northern isles, close to its end. The printer may have garbled it: \"Favor\" seems to hide \"fa vor\", father our, and \"cosdum\" is \"kingdom\".",
+    "es": "El nórdico de las islas del norte, ya cerca de su fin. Quizá el impresor lo enredó: \"Favor\" parece esconder \"fa vor\", padre nuestro, y \"cosdum\" es \"reino\"."
+   },
+   "src": "Wallace (1700), p. 68, archive.org"
+  },
+  {
+   "y": 1715,
+   "lang": "walloon",
+   "at": [
+    5.57,
+    50.63
+   ],
+   "place": {
+    "en": "Liège, Belgium",
+    "es": "Lieja, Bélgica"
+   },
+   "text": "Nos Peer, ki es a Cir, Vos sen No seúye santifii; Vos Roame nos adveigne",
+   "from": {
+    "en": "John Chamberlayne's collection of Lord's Prayers, Amsterdam, 1715",
+    "es": "Colección de padrenuestros de John Chamberlayne, Ámsterdam, 1715"
+   },
+   "x": {
+    "en": "Written down by ear: \"ki\" where French has \"qui\". \"Cir\", heaven, and \"No\", name, are \"cîr\" and \"no\" in today's Walloon too.",
+    "es": "Está escrito de oído: \"ki\" donde el francés pone \"qui\". \"Cir\", cielo, y \"No\", nombre, son también \"cîr\" y \"no\" en el valón de hoy."
+   },
+   "src": "J. C. Adelung, Mithridates II (1809), archive.org, no. 255"
+  },
+  {
+   "y": 1787,
+   "lang": "galician",
+   "at": [
+    -8.545,
+    42.88
+   ],
+   "place": {
+    "en": "Santiago de Compostela",
+    "es": "Santiago de Compostela"
+   },
+   "text": "Padre nostro que estas no Ceo, Santificado sea o teu Nome; Venja a nosoutros o teu Renjo",
+   "from": {
+    "en": "Lorenzo Hervás's collection of Lord's Prayers in over 300 languages, Cesena, 1787",
+    "es": "Colección de padrenuestros de Lorenzo Hervás en más de 300 lenguas, Cesena, 1787"
+   },
+   "x": {
+    "en": "\"No ceo\" is \"en\" and \"o\" melted together, \"in the sky\", as in Portuguese. Very little was printed in Galician then, so writers each spelt it their own way.",
+    "es": "\"No ceo\" junta \"en\" y \"o\": en el cielo, igual que en portugués. Entonces se imprimía muy poco en gallego, y cada quien lo escribía a su manera."
+   },
+   "src": "J. C. Adelung, Mithridates II (1809), archive.org, no. 239, after Hervás"
+  },
+  {
+   "y": 1787,
+   "lang": "sicilian",
+   "at": [
+    13.36,
+    38.115
+   ],
+   "place": {
+    "en": "Palermo, Sicily",
+    "es": "Palermo, Sicilia"
+   },
+   "text": "Patri nostru, chi stai in Celu, Sia santificatu lu to Nomu; Vegna lu to Regnu",
+   "from": {
+    "en": "Lorenzo Hervás's collection of Lord's Prayers in over 300 languages, Cesena, 1787",
+    "es": "Colección de padrenuestros de Lorenzo Hervás en más de 300 lenguas, Cesena, 1787"
+   },
+   "x": {
+    "en": "In Sicilian the last o of Italian is u and the last e is i: \"nostru\", \"Celu\", \"Regnu\", \"Patri\". \"Stai\" is Spanish \"estás\", where Italian says \"sei\".",
+    "es": "Donde el italiano termina en o y en e, el siciliano termina en u y en i: \"nostru\", \"Celu\", \"Patri\". Y dice \"stai\", estás, donde el italiano dice \"sei\", eres."
+   },
+   "src": "J. C. Adelung, Mithridates II (1809), archive.org, no. 226, after Hervás"
+  },
+  {
+   "y": 1823,
+   "lang": "faroese",
+   "at": [
+    -6.8,
+    61.53
+   ],
+   "place": {
+    "en": "Suðuroy, Faroe Islands",
+    "es": "Suðuroy, islas Feroe"
+   },
+   "text": "Feâjir vaar, tâ sum ér ui Himlunun! haillit væri Navn tuit! Kómi Ruigji tuit!",
+   "from": {
+    "en": "Gospel of Matthew by Johan Henrik Schrøter, printed in Randers, Denmark, 1823",
+    "es": "Evangelio de Mateo de Johan Henrik Schrøter, impreso en Randers, Dinamarca, 1823"
+   },
+   "x": {
+    "en": "The first book of the Bible in Faroese. The language had no agreed spelling until 1846, so the priest wrote what he heard: \"Ruigji\" is today's \"ríki\".",
+    "es": "El primer libro de la Biblia en feroés. La lengua no tuvo ortografía fija hasta 1846, así que el sacerdote escribió lo que oía: \"Ruigji\" es hoy \"ríki\"."
+   },
+   "src": "Evangelium Sankta Matthæussa (1823), p. 24, archive.org"
+  },
+  {
+   "y": 1879,
+   "lang": "dalmatian",
+   "at": [
+    14.57,
+    45.03
+   ],
+   "place": {
+    "en": "Krk, Croatia",
+    "es": "Krk, Croacia"
+   },
+   "text": "Tuóta nuéster che te sánte intél sil, sáit santificuót el náum to, vigna el ráigno to",
+   "from": {
+    "en": "Written down from Antonio Udina of Krk (Veglia) on 1 November 1879",
+    "es": "Recogido de labios de Antonio Udina, de Krk (Veglia), el 1 de noviembre de 1879"
+   },
+   "x": {
+    "en": "Udina had learnt it as a boy, listening to his parents. He was the last person known to speak it, and he died in 1898.",
+    "es": "Udina lo había aprendido de niño, oyendo a sus padres. Fue la última persona de la que se sabe que lo hablaba, y murió en 1898."
+   },
+   "src": "Bartoli, Das Dalmatische II (1906), no. 124"
+  },
+  {
+   "y": 1921,
+   "lang": "norwegian",
+   "name": {
+    "en": "Norwegian (Nynorsk)",
+    "es": "Noruego (nynorsk)",
+    "pt": "Norueguês (nynorsk)",
+    "fr": "Norvégien (nynorsk)",
+    "de": "Norwegisch (Nynorsk)"
+   },
+   "at": [
+    10.75,
+    59.91
+   ],
+   "place": {
+    "en": "Oslo, then called Kristiania",
+    "es": "Oslo, entonces Kristiania"
+   },
+   "text": "Fader vår, du som er i himmelen! Lat namnet ditt helgast; lat riket ditt koma",
+   "from": {
+    "en": "The first complete Bible in Nynorsk, published by a student society in 1921",
+    "es": "La primera Biblia completa en nynorsk, publicada por una asociación de estudiantes en 1921"
+   },
+   "x": {
+    "en": "After centuries of Danish in church, a Bible in the written language that Ivar Aasen built from the dialects of Norway in the 19th century.",
+    "es": "Tras siglos de danés en la iglesia, una Biblia en la lengua escrita que Ivar Aasen armó en el siglo XIX a partir de los dialectos de Noruega."
+   },
+   "src": "Studentmållagsbibelen 1921, nynorsk.no"
+  },
+  {
+   "y": 1949,
+   "lang": "yiddish",
+   "at": [
+    -0.07,
+    51.52
+   ],
+   "place": {
+    "en": "London",
+    "es": "Londres"
+   },
+   "text": "אונדזער פאטער, וואס דו ביסט אין הימל, געהייליקט זאל ווערן דיין נאמען. זאל דיין מלכות קומען.",
+   "lat": "undzer foter, vos du bist in himl, geheylikt zol vern dayn nomen. zol dayn malkhes kumen.",
+   "from": {
+    "en": "New Testament of Aaron Krolenbaum, London, 1949, here in a revised edition of 2022",
+    "es": "Nuevo Testamento de Aaron Krolenbaum, Londres, 1949, aquí en una edición revisada de 2022"
+   },
+   "x": {
+    "en": "Nearly every word is Germanic: \"foter\", \"himl\", \"nomen\". But the kingdom is \"malkhes\", from Hebrew, the source of many Yiddish words for sacred things.",
+    "es": "Casi todas las palabras son germánicas: \"foter\", \"himl\", \"nomen\". Pero el reino es \"malkhes\", del hebreo, de donde el yidis toma mucho de lo sagrado."
+   },
+   "src": "Orthodox Yiddish Brit Chadasha, © 2022 Artists for Israel International, CC BY 4.0, ebible.org"
+  },
+  {
+   "y": 2009,
+   "lang": "luxembourgish",
+   "at": [
+    6.13,
+    49.61
+   ],
+   "place": {
+    "en": "Luxembourg",
+    "es": "Luxemburgo"
+   },
+   "text": "Papp, däin Numm sief gehellegt; däi Räich soll kommen",
+   "from": {
+    "en": "Gospel of Luke, 11:2, as read in church; the first Luxembourgish Gospel book is from 2009",
+    "es": "Evangelio de Lucas 11,2, como se lee en misa; el primer evangeliario luxemburgués es de 2009"
+   },
+   "x": {
+    "en": "Luke's prayer is shorter and starts with one word, \"Father\": here \"Papp\", what children say at home. Luxembourgish became the national language by law in 1984.",
+    "es": "La oración de Lucas es más corta y empieza con una palabra, \"Padre\": aquí \"Papp\", como se dice en casa. El luxemburgués es lengua nacional por ley desde 1984."
+   },
+   "src": "Archdiocese of Luxembourg, cathol.lu (17th Sunday, year C)"
+  }
+ ]
+}

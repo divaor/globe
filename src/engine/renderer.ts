@@ -1047,7 +1047,11 @@ export class Renderer {
   /** A filter on the map has names of its own there, in place of the countries' and islands'. */
   quiet() { return this.layerLabels && this.layers.some((l) => l.ready && l.def.quietNames?.(l)); }
 
+  /** A filter wants the map to itself: no other names at all. */
+  silent() { return this.layerLabels && this.layers.some((l) => l.ready && l.def.onlyOwnNames?.(l)); }
+
   private baseLabels(rc: RenderCtx) {
+    if (this.silent()) return;
     const { view, theme: th, labels } = rc;
     const wz = view.webZoom;
     const set = this.settings.labels;

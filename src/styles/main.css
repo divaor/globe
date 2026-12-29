@@ -2454,6 +2454,11 @@ button.rel-row { cursor: pointer; }
 .tng-dots { display: flex; gap: 3px; }
 .tng-dots i { flex: 1; height: 4px; border-radius: var(--r-pill); background: var(--line); }
 .tng-dots i.on { background: var(--accent); }
+.tng-trips { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+.tng-trip { display: flex; flex-direction: column; gap: 2px; padding: 8px 10px; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--chip); color: inherit; font: inherit; text-align: left; cursor: pointer; overflow-wrap: anywhere; }
+.tng-word { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.tng-word b { font-size: var(--fs-xl); }
+.tng-gift p { line-height: 1.5; }
 .tng-kin { display: flex; flex-direction: column; gap: 3px; margin-top: 6px; }
 .tng-article { display: flex; flex-direction: column; gap: 10px; }
 .tng-changes { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px 14px; }

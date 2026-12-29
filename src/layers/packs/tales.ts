@@ -13,8 +13,8 @@ import { LC } from '../context';
 import type { App } from '../../app/app';
 import type { Shell } from '../../ui/shell';
 import type { InfoRow, LayerDef, LayerHit, LayerInstance, LayerTapUi, LegendItem, RenderCtx } from '../types';
-import { geoDistance, geoInterpolate } from 'd3-geo';
 import { crowdOf, type Placed } from '../crowd';
+import { route, spread } from '../route';
 import { begunBy, dateText, happeningAt, thenKey, thenPlace, thenYear } from '../../then/filters';
 import { pick2 } from '../breeds-data';
 import { ageOf, kinTales, TALE_AGES, TALE_IDEAS, TALE_KINDS, versionsBy, type Choice, type Tale, type TaleVersion } from '../tales-data';
@@ -64,19 +64,10 @@ const stepOf = (inst: LayerInstance) => (inst.state.step as number | null) ?? nu
 let timer = 0;
 /** Stops following a journey. */
 function halt(inst: LayerInstance) { clearTimeout(timer); timer = 0; inst.state.going = false; }
-/** The part of the map with every version of a tale (never more than one side of the globe). */
-function whole(t: Tale, vs: TaleVersion[]): { at: [number, number]; span: number } {
-  // The middle of them all, so that a tale of Europe with one version in China and one in California shows Europe.
-  const R = Math.PI / 180, m = [0, 0, 0];
-  for (const { at: [x, y] } of vs) { m[0] += Math.cos(y * R) * Math.cos(x * R); m[1] += Math.cos(y * R) * Math.sin(x * R); m[2] += Math.sin(y * R); }
-  const at: [number, number] = Math.hypot(...m) < 1e-6 ? t.at : [Math.atan2(m[1], m[0]) / R, Math.atan2(m[2], Math.hypot(m[0], m[1])) / R];
-  const far = Math.max(...vs.map((v) => geoDistance(v.at, at))) / R;
-  return { at, span: Math.min(150, Math.max(14, far * 2.5)) };
-}
 function stand(t: Tale, inst: LayerInstance, i: number | null) {
   inst.state.step = i;
   const shell = window.atlas?.shell, vs = versionsBy(t, thenYear());
-  if (shell && vs.length) { const w = i == null ? whole(t, vs) : { at: vs[i].at, span: 26 }; shell.frame(w.at[0], w.at[1], w.span); }
+  if (shell && vs.length) { const w = i == null ? spread(vs.map((v) => v.at)) : { at: vs[i].at, span: 26 }; shell.frame(w.at[0], w.at[1], w.span); }
   document.querySelectorAll('.tale-version').forEach((b, k) => b.classList.toggle('on', k === i));
   if (i != null) document.querySelectorAll('.tale-version')[i]?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   LC.requestRender();
@@ -91,27 +82,10 @@ function follow(t: Tale, inst: LayerInstance, i = 0) {
   stand(t, inst, i);
   timer = window.setTimeout(() => follow(t, inst, i + 1), 3200);
 }
-/** A line along the great circle, with the tip of an arrow short of the end. */
-function route(rc: RenderCtx, a: [number, number], b: [number, number], sure: boolean) {
-  const { ctx } = rc, f = geoInterpolate(a, b), color = rc.theme.dark ? '#ffd43b' : '#b45309';
-  const draw = (w: number, ink: string) => {
-    ctx.beginPath();
-    let pen = false;
-    for (let k = 0; k <= 48; k++) { const p = rc.project(...(f(k / 48) as [number, number])); if (!p) { pen = false; continue; } if (pen) ctx.lineTo(p[0], p[1]); else ctx.moveTo(p[0], p[1]); pen = true; }
-    ctx.lineWidth = w; ctx.strokeStyle = ink; ctx.lineCap = 'round'; ctx.stroke();
-  };
-  ctx.setLineDash([]); draw(5, rc.theme.dark ? 'rgba(10,16,30,0.75)' : 'rgba(255,255,255,0.85)');
-  ctx.setLineDash(sure ? [] : [7, 6]); draw(2.4, color); ctx.setLineDash([]);
-  const tip = rc.project(b[0], b[1]), back = rc.project(...(f(0.93) as [number, number]));
-  if (!tip || !back || Math.hypot(tip[0] - back[0], tip[1] - back[1]) < 2) return;
-  const ang = Math.atan2(tip[1] - back[1], tip[0] - back[0]), x = tip[0] - 11 * Math.cos(ang), y = tip[1] - 11 * Math.sin(ang);
-  ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - 9 * Math.cos(ang - 0.45), y - 9 * Math.sin(ang - 0.45)); ctx.lineTo(x - 9 * Math.cos(ang + 0.45), y - 9 * Math.sin(ang + 0.45)); ctx.closePath();
-  ctx.fillStyle = color; ctx.fill();
-}
 /** The open tale's versions: numbered, with their lines. */
 function drawJourney(rc: RenderCtx, inst: LayerInstance, t: Tale) {
   const { ctx } = rc, vs = versionsBy(t, thenYear()), step = stepOf(inst), last = inst.state.going && step != null ? step : vs.length - 1;
-  vs.forEach((v, i) => { if (v.f != null && i <= last) route(rc, vs[v.f].at, v.at, v.s === 'known'); });
+  vs.forEach((v, i) => { if (v.f != null && i <= last) route(rc, vs[v.f].at, v.at, { sure: v.s === 'known' }); });
   // (By the version's place in the list; one behind the globe has none.)
   const at: ([number, number] | null)[] = [];
   vs.forEach((v, i) => {

@@ -13,9 +13,11 @@ import {
   FIRST, branchColor, branchName, branchOf, byBranch, byLanguage, dialectIn, heardAt, homeAt, langColor, langName, lifeOf, lived, loadTongues, percent, ranked, ready, rolled, saidAt, shapeOf, stepAt, wordList, yearNow, zoneAt, zones, zoneShapes, type View,
 } from './data';
 
+import { drawShow, showLabels, showLegend, shown, tapShow, tripCells } from './trip-map';
+
 export const LAYER = 'tongues';
 /** What the section adds to the filter (panel.ts). */
-export const hooks: { open: (lang?: string) => void; place: (id: string) => void; mark: () => string | null } = { open: () => {}, place: () => {}, mark: () => null };
+export const hooks: { open: (lang?: string) => void; place: (id: string) => void; mark: () => string | null; step: (i: number) => void } = { open: () => {}, place: () => {}, mark: () => null, step: () => {} };
 
 export const viewOf = (inst: LayerInstance): View => (['court', 'written'].includes(String(inst.options.view)) ? (inst.options.view as View) : 'home');
 /** The language a page or the search asked for. */
@@ -72,7 +74,7 @@ function shareColor(c: string, v: number): string {
 const NONE = '#c9c6bf', EMPTY = '#ece9e1', SILENT = '#d9d4c8';
 /** Land this map doesn't tell yet. */
 const BEYOND = '#8a8f98';
-const colorOf = (x: Cell, inst: LayerInstance) => (x.v === -1 ? EMPTY : x.v === -2 ? SILENT : !x.c ? NONE : onlyOf(inst) ? shareColor(x.c, x.v) : byBranches(inst) ? branchColor(x.c) : langColor(x.c));
+const colorOf = (x: Cell, inst: LayerInstance) => (shown() && 'trip' in shown()! ? (x.c ? langColor(x.c) : EMPTY) : x.v === -1 ? EMPTY : x.v === -2 ? SILENT : !x.c ? NONE : onlyOf(inst) ? shareColor(x.c, x.v) : byBranches(inst) ? branchColor(x.c) : langColor(x.c));
 const nameOf = (c: string, inst: LayerInstance, y: number) => (byBranches(inst) ? branchName(c) : langName(c, y, viewOf(inst) === 'home'));
 
 // ---- Drawing --------------------------------------------------------------------------------------------------------
@@ -107,7 +109,9 @@ const COUNTRY: Record<string, string> = {
 function drawFill(rc: RenderCtx, inst: LayerInstance) {
   const y = yearNow(rc.when);
   if (!ready() || y < FIRST) return;
-  const cells = cellsOf(inst, y), { ctx, path } = rc, parts = new Map<string, Any[]>(), also = new Map<string, Any[]>(), under = new Map<string, string[]>();
+  // A word's journey: only the lands of the languages it had reached by then keep their colour.
+  const word = shown(), had = word && 'trip' in word ? tripCells(y) : null;
+  const cells = had ? new Map<string, Cell>(zones().map((z) => [z.id, { c: had.get(z.id) ?? '', also: null, v: had.has(z.id) ? 100 : 0 }])) : cellsOf(inst, y), { ctx, path } = rc, parts = new Map<string, Any[]>(), also = new Map<string, Any[]>(), under = new Map<string, string[]>();
   const put = <T,>(m: Map<string, T[]>, k: string, v: T) => { const a = m.get(k); if (a) a.push(v); else m.set(k, [v]); };
   rc.fillCountries(rc.level.byId.keys(), BEYOND);
   ctx.save();
@@ -129,6 +133,7 @@ function drawFill(rc: RenderCtx, inst: LayerInstance) {
 
 /** The zone the section or the card tells about. */
 function drawOverlay(rc: RenderCtx) {
+  if (shown()) { drawShow(rc); return; }
   const id = hooks.mark(), s = id ? shapeOf(id) : null;
   if (!s || yearNow(rc.when) < FIRST) return;
   const { ctx, path } = rc;
@@ -136,6 +141,7 @@ function drawOverlay(rc: RenderCtx) {
 }
 
 function labels(rc: RenderCtx, inst: LayerInstance) {
+  if (shown()) { showLabels(rc); return; }
   const y = yearNow(rc.when);
   if (!ready() || y < FIRST) return;
   const cells = cellsOf(inst, y), only = onlyOf(inst), word = byBranches(inst) ? null : wordOf(inst), k = rc.view.pxPerRadian;
@@ -192,6 +198,8 @@ export const viewTitle = (v: View, when: string): string =>
 function legend(inst: LayerInstance): Legend {
   const y = yearNow(), when = dateText(LC.when()), title = L('Languages through time', 'Las lenguas en el tiempo'), view = viewOf(inst), only = onlyOf(inst);
   const open = { icon: '🗣️', label: title, primary: true, onClick: () => hooks.open(only ?? undefined) };
+  const w = showLegend(when);
+  if (w) return w;
   if (!ready()) return { kind: 'html', html: '', title, note: L('Loading…', 'Cargando…') };
   if (y < FIRST) return { kind: 'html', html: '', title, note: L('This map starts in 500 BC: before then hardly anyone in Europe wrote down what they spoke.', 'Este mapa empieza en 500 a. C.: antes, casi nadie en Europa escribió lo que hablaba.') };
   if (only) {
@@ -220,6 +228,11 @@ function legend(inst: LayerInstance): Legend {
 
 /** A tap on the map: the zone there. */
 export function tapZone(lon: number, lat: number): boolean {
+  if (shown()) {
+    const v = window.atlas!.app.renderer.view, p = v.project(lon, lat), i = p ? tapShow((x, y) => v.project(x, y), p[0], p[1]) : null;
+    if (i != null) hooks.step(i);
+    return true;
+  }
   if (!ready() || yearNow() < FIRST) return false;
   const id = zoneAt(lon, lat);
   if (id) hooks.place(id);
@@ -249,7 +262,8 @@ export const tonguesLayer: LayerDef = {
     ] },
     { id: 'states', label: { en: 'Names of the countries and kingdoms too', es: 'También los nombres de los países y reinos' }, type: 'toggle', default: false },
   ],
-  quietNames: (inst) => inst.options.states !== true,
+  quietNames: (inst) => !!shown() || inst.options.states !== true,
+  onlyOwnNames: () => !!shown(),
   async load() { await loadTongues(); },
   onOptionsChanged() { LC.requestRender(); },
   onWhen() { LC.requestRender(); },

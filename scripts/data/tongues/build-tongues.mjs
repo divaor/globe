@@ -9,6 +9,7 @@
 //   node scripts/data/tongues/build-tongues.mjs --words               check words/*.json only
 //   node scripts/data/tongues/build-tongues.mjs --page spanish        check pages/spanish.json (or several, with commas)
 import fs from 'node:fs';
+import { fixProvince } from '../region-fixes.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { feature } from 'topojson-client';
@@ -262,7 +263,7 @@ function fine() {
   if (!fs.existsSync(NE)) { console.log(`no ${path.relative(ROOT, NE)} (node scripts/data/build-base.mjs --download): the app's coarser provinces are used`); return new Map(); }
   const out = new Map(), str = (v) => (typeof v === 'string' ? v.trim() : ''), iso = { SAH: 'ESH', KOS: 'XKX', ALD: 'ALA', PSX: 'PSE', SDS: 'SSD' };
   for (const f of read(NE).features) {
-    const p = f.properties, c = iso[p.adm0_a3] ?? p.adm0_a3, k = [`${c}:${str(p.name_en)}`, `${c}:${str(p.name)}`].find((x) => adm.has(x)) ?? `${c}:${str(p.name_en) || str(p.name)}`;
+    const p = fixProvince(f.properties), c = iso[p.adm0_a3] ?? p.adm0_a3, k = [`${c}:${str(p.name_en)}`, `${c}:${str(p.name)}`].find((x) => adm.has(x)) ?? `${c}:${str(p.name_en) || str(p.name)}`;
     if (!(p.longitude > BOX[0] && p.longitude < BOX[2] && p.latitude > BOX[1] && p.latitude < BOX[3])) continue;
     if (!out.has(k)) out.set(k, []); out.get(k).push(...(f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates));
   }
