@@ -61,7 +61,7 @@ export const SETS = {
   'west-africa': ['SEN', 'GMB', 'GNB', 'GIN', 'SLE', 'LBR', 'CIV', 'CPV'],
   'gulf-guinea': ['GHA', 'TGO', 'BEN', 'NGA', 'CMR', 'GNQ', 'STP'],
   'congo-angola': ['CAF', 'GAB', 'COG', 'COD', 'AGO'],
-  'east-africa': ['KEN', 'UGA', 'TZA', 'RWA', 'BDI', 'MDG', 'COM', 'SYC', 'MUS', 'FRA'],
+  'east-africa': ['KEN', 'UGA', 'TZA', 'RWA', 'BDI', 'MDG', 'COM', 'SYC', 'MUS', 'FRA:Réunion', 'FRA:Mayotte'],
   'southern-africa': ['ZAF', 'LSO', 'SWZ', 'NAM', 'BWA', 'ZWE', 'ZMB', 'MWI', 'MOZ', 'SHN'],
   'levant-arabia': ['SYR', 'LBN', 'ISR', 'PSE', 'JOR', 'IRQ', 'KWT', 'BHR', 'QAT', 'ARE', 'OMN', 'YEM', 'SAU'],
   'anatolia-caucasus': ['TUR', 'CYP', 'ESB', 'WSB', 'GEO', 'ARM', 'AZE'],
@@ -73,7 +73,7 @@ export const SETS = {
   'pakistan-northwest': ['PAK', ...IND(['Jammu and Kashmir', 'Ladakh', 'Himachal Pradesh', 'Punjab', 'Chandigarh', 'Haryana', 'Rajasthan', 'Gujarat', 'Dadra and Nagar Haveli and Daman and Diu'])],
   'north-india': ['NPL', ...IND(['Delhi', 'Uttarakhand', 'Uttar Pradesh', 'Bihar', 'Jharkhand', 'Madhya Pradesh', 'Chhattisgarh'])],
   'east-india': ['BGD', 'BTN', ...IND(['West Bengal', 'Odisha', 'Sikkim', 'Assam', 'Meghalaya', 'Tripura', 'Mizoram', 'Manipur', 'Nagaland', 'Arunachal Pradesh', 'Andaman and Nicobar Islands'])],
-  'south-india': ['LKA', 'MDV', ...IND(['Maharashtra', 'Goa', 'Karnataka', 'Kerala', 'Tamil Nadu', 'Puducherry', 'Telangana', 'Andhra Pradesh', 'Lakshadweep'])],
+  'south-india': ['LKA', 'MDV', 'IOT', ...IND(['Maharashtra', 'Goa', 'Karnataka', 'Kerala', 'Tamil Nadu', 'Puducherry', 'Telangana', 'Andhra Pradesh', 'Lakshadweep'])],
 };
 /** Sets that take a country's provinces but the ones another set names. */
 const BUT = { 'us-east': US_WEST, siberia: [...RUS_WEST, ...RUS_VOLGA, 'RUS:Kaliningrad'] };
