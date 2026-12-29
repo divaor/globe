@@ -10,7 +10,7 @@ import { LC } from '../layers/context';
 export type T2 = { en: string; es: string };
 export type T5 = { en: string; es: string; pt: string; fr: string; de: string };
 export interface Branch { id: string; family: string; color: string; name: T5 }
-export interface Lang { id: string; branch: string; color: string; from: number; to?: number; name: T5; stages?: { y: number; name: T5 }[] }
+export interface Lang { id: string; branch: string; color: string; from: number; to?: number; name: T5; /** For the map, where the name is long. */ short?: T5; stages?: { y: number; name: T5 }[] }
 export interface Dialect { id: string; of: string; name: T5 }
 /** Per cent of a zone's people by language (or dialect) at a date; `x`: nobody lived there yet. */
 export type Mix = Record<string, number>;
@@ -124,6 +124,17 @@ export function langName(c: string, y?: number, home = true): string {
   let n = l.name;
   if (y != null && (home || c !== 'latin')) for (const s of l.stages ?? []) if (s.y <= y) n = s.name;
   return t5(n);
+}
+/** A name short enough to be written on the map: its own short one, or without the brackets, or its first two of several. */
+export function mapName(c: string, y?: number, home = true): string {
+  const l = LANG.get(c), full = langName(c, y, home);
+  if (l?.short && full === t5(l.name)) return t5(l.short);
+  if (full.length <= 28) return full;
+  const bare = full.replace(/\s*\([^)]*\)/g, '');
+  if (bare.length <= 28) return bare;
+  const all = bare.split(/,\s*|\s+(?:and|y|e|et|und)\s+/), bits = all.filter((b) => !/^(other|otras|outras|autres|andere|their|its|sus|leurs|ses|ihre|seine|parientes|vizinhas|aparentadas|apparentées|Verwandte)(\s|$)/i.test(b));
+  if (all.length < 3 && bits.length === all.length) return bare; // "Celtic of the Danube and the Alps" is one name.
+  return bits.length > 1 ? `${bits[0]}, ${bits[1]}…` : `${bits[0]}…`;
 }
 export const branchName = (id: string) => t5(BRANCH.get(id)?.name);
 export const langColor = (c: string) => LANG.get(rolled(c))?.color ?? '#999999';

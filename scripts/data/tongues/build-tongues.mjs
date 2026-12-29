@@ -66,6 +66,7 @@ for (const l of langs.langs) {
   five(l.id, l.name);
   if (!BR.has(l.branch)) err(`${l.id}: no branch ${l.branch}`);
   if (!/^#[0-9a-f]{6}$/.test(l.color)) err(`${l.id}: colour`);
+  if (l.short) five(`${l.id} short`, l.short);
   let p = -Infinity; for (const s of l.stages ?? []) { five(`${l.id} ${s.y}`, s.name); if (s.y <= p) err(`${l.id}: stages out of order`); p = s.y; }
 }
 for (const d of langs.dialects) { five(d.id, d.name); if (!LANG.has(d.of)) err(`${d.id}: no language ${d.of}`); if (LANG.has(d.id)) err(`${d.id}: a language and a dialect`); }

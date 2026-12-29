@@ -10,7 +10,7 @@ import { dateText } from '../then/filters';
 import { bboxOf, fixWinding, type Shape } from '../data/store';
 import type { LayerDef, LayerInstance, Legend, LegendItem, RenderCtx } from '../layers/types';
 import {
-  FIRST, branchColor, branchName, branchOf, byBranch, byLanguage, dialectIn, heardAt, homeAt, langColor, langName, lifeOf, lived, loadTongues, parts, percent, ranked, ready, rolled, saidAt, shapeOf, stepAt, wordList, yearNow, zoneAt, zones, zoneShapes, type View,
+  FIRST, branchColor, branchName, branchOf, byBranch, byLanguage, dialectIn, heardAt, homeAt, langColor, langName, lifeOf, lived, loadTongues, mapName, parts, percent, ranked, ready, rolled, saidAt, shapeOf, stepAt, wordList, yearNow, zoneAt, zones, zoneShapes, type View,
 } from './data';
 
 import { drawShow, showLabels, showLegend, shown, tapShow, tripCells } from './trip-map';
@@ -168,7 +168,7 @@ function labels(rc: RenderCtx, inst: LayerInstance) {
     else {
       // Close by, the dialect's own name.
       const d = viewOf(inst) === 'home' && !byBranches(inst) && rc.webZoom >= 4.6 ? dialectIn(homeAt(id, y), x.c) : null;
-      text = d ? langName(d) : nameOf(x.c, inst, y);
+      text = d ? mapName(d) : byBranches(inst) ? branchName(x.c) : mapName(x.c, y, viewOf(inst) === 'home');
     }
     const at = middle(id), p = rc.project(at[0], at[1]);
     if (p) spots.push({ id, text, sub, x: p[0], y: p[1], px });
