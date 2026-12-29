@@ -295,6 +295,8 @@ if (AT != null && !errors.length) for (const z of zones) console.log(`${z.id.pad
 // The app's own provinces are drawn with few points. The zones are cut from Natural Earth's own (the file build-base.mjs
 // --download leaves in .cache/ne), found by the same names; a province it doesn't have keeps the app's shape.
 const NE = path.join(ROOT, '.cache/ne/ne_10m_admin_1_states_provinces.geojson');
+/** Countries that drew some of their regions again under the old names: Natural Earth's old ones and the app's new ones don't fit together. */
+const REDRAWN = new Set(['CIV', 'GHA', 'TCD', 'MRT']);
 function fine() {
   if (!fs.existsSync(NE)) { console.log(`no ${path.relative(ROOT, NE)} (node scripts/data/build-base.mjs --download): the app's coarser provinces are used`); return new Map(); }
   const out = new Map(), str = (v) => (typeof v === 'string' ? v.trim() : ''), iso = { SAH: 'ESH', KOS: 'XKX', ALD: 'ALA', PSX: 'PSE', SDS: 'SSD' };
@@ -306,7 +308,7 @@ function fine() {
   // Morocco's regions were redrawn: where most of a country's are not there, all of it keeps the app's shapes, so that no gap is left.
   const used = [...new Set(zones.flatMap((z) => z.adm.map((a) => a.split('@')[0])))], by = new Map();
   for (const k of used) { const c = k.slice(0, 3), n = by.get(c) ?? [0, 0]; n[0]++; if (!out.has(k)) n[1]++; by.set(c, n); }
-  for (const [c, [all, not]] of by) if (not * 2 > all) for (const k of used) if (k.startsWith(`${c}:`)) out.delete(k);
+  for (const [c, [all, not]] of by) if (not * 2 > all || REDRAWN.has(c)) for (const k of used) if (k.startsWith(`${c}:`)) out.delete(k);
   return out;
 }
 /** Every zone as GeoJSON: whole provinces, and the pieces of the cut ones. */
