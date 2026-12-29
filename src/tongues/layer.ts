@@ -10,7 +10,7 @@ import { dateText } from '../then/filters';
 import { bboxOf, fixWinding, type Shape } from '../data/store';
 import type { LayerDef, LayerInstance, Legend, LegendItem, RenderCtx } from '../layers/types';
 import {
-  FIRST, branchColor, branchName, branchOf, byBranch, byLanguage, dialectIn, heardAt, homeAt, langColor, langName, lifeOf, lived, loadTongues, mapName, parts, percent, ranked, ready, rolled, saidAt, shapeOf, stepAt, wordList, yearNow, zoneAt, zones, zoneShapes, type View,
+  FIRST, branchColor, branchName, branchOf, byBranch, byLanguage, dialectIn, heardAt, homeAt, isIsles, langColor, langName, lifeOf, lived, loadTongues, mapName, parts, percent, ranked, ready, rolled, saidAt, shapeOf, stepAt, wordList, yearNow, zoneAt, zones, zoneShapes, type View,
 } from './data';
 
 import { drawShow, showLabels, showLegend, shown, tapShow, tripCells } from './trip-map';
@@ -81,11 +81,12 @@ const nameOf = (c: string, inst: LayerInstance, y: number) => (byBranches(inst) 
 type Any = { feature: unknown; bbox: Shape['bbox'] };
 const areas = new Map<string, number>();
 export const areaOf = (id: string) => { let a = areas.get(id); if (a == null) areas.set(id, (a = geoArea(shapeOf(id)!.feature as never))); return a; };
-/** The parts of the globe the zones are in: a country's land beyond them (Svalbard, Réunion) stays as it was. */
+/** The parts of the globe the zones are in: a country's land beyond them (Réunion) stays as it was. */
 let frames: { n: number; g: MultiPolygon } | null = null;
 function frame(): MultiPolygon {
   if (frames?.n === parts().length) return frames.g;
-  const coordinates = parts().map(({ box: [w, s, e, n] }) => {
+  const coordinates = parts().map(({ box: [w, s, to, n] }) => {
+    const e = to < w ? to + 360 : to;
     const ring: [number, number][] = [], X = Math.ceil((e - w) / 3.5), Y = Math.ceil((n - s) / 5.5);
     for (let i = 0; i < X; i++) ring.push([w + ((e - w) * i) / X, n]);
     for (let i = 0; i < Y; i++) ring.push([e, n - ((n - s) * i) / Y]);
@@ -116,6 +117,8 @@ const COUNTRY: Record<string, string> = {
   eg: 'EGY', sd: 'SDN', ss: 'SSD', et: 'ETH', er: 'ERI', dj: 'DJI', so: 'SOM', ke: 'KEN', ug: 'UGA', rw: 'RWA', bi: 'BDI', tz: 'TZA', mg: 'MDG', km: 'COM', mu: 'MUS', sn: 'SEN', gm: 'GMB', gw: 'GNB', gn: 'GIN', sl: 'SLE', lr: 'LBR', ci: 'CIV', cv: 'CPV',
   za: 'ZAF', ls: 'LSO', sz: 'SWZ', na: 'NAM', bw: 'BWA', zw: 'ZWE', zm: 'ZMB', mw: 'MWI', mz: 'MOZ', cf: 'CAF', ga: 'GAB', cg: 'COG', cd: 'COD', ao: 'AGO', eh: 'ESH', mr: 'MRT', ml: 'MLI', bf: 'BFA', ne: 'NER', td: 'TCD', gh: 'GHA', tg: 'TGO', bj: 'BEN', ng: 'NGA', cm: 'CMR', gq: 'GNQ', st: 'STP',
   tr: 'TUR', cy: 'CYP', ge: 'GEO', am: 'ARM', az: 'AZE', sy: 'SYR', lb: 'LBN', il: 'ISR', ps: 'PSE', jo: 'JOR', iq: 'IRQ', kw: 'KWT', bh: 'BHR', sa: 'SAU', qa: 'QAT', ae: 'ARE', om: 'OMN', ye: 'YEM',
+  cn: 'CHN', tw: 'TWN', mn: 'MNG', kp: 'PRK', kr: 'KOR', jp: 'JPN', vn: 'VNM', la: 'LAO', kh: 'KHM', th: 'THA', mm: 'MMR', my: 'MYS', sg: 'SGP', bn: 'BRN', id: 'IDN', tl: 'TLS', ph: 'PHL',
+  au: 'AUS', cx: 'IOA', cc: 'IOA', nf: 'NFK', pg: 'PNG', sb: 'SLB', vu: 'VUT', nc: 'NCL', fj: 'FJI', nz: 'NZL', to: 'TON', ws: 'WSM', as: 'ASM', tv: 'TUV', wf: 'WLF', nu: 'NIU', ck: 'COK', pf: 'PYF', pn: 'PCN', ki: 'KIR', nr: 'NRU', mh: 'MHL', fm: 'FSM', pw: 'PLW', gu: 'GUM', mp: 'MNP',
   ir: 'IRN', af: 'AFG', kz: 'KAZ', kg: 'KGZ', uz: 'UZB', tm: 'TKM', tj: 'TJK', pk: 'PAK', in: 'IND', np: 'NPL', bt: 'BTN', bd: 'BGD', lk: 'LKA', mv: 'MDV',
 };
 
@@ -142,15 +145,28 @@ function drawFill(rc: RenderCtx, inst: LayerInstance) {
   for (const [c, list] of parts) fill(list, c);
   const scale = ctx.getTransform().a || 1;
   for (const [c, list] of also) { const p = stripes(ctx, c, scale); if (p) fill(list, p); }
+  // Islands too small to see from here: a dot in their colour.
+  for (const [id, x] of cells) {
+    if ((had && !had.has(id)) || !isDot(id, rc)) continue;
+    const at = middle(id), p = rc.project(at[0], at[1]);
+    if (!p) continue;
+    ctx.beginPath(); ctx.arc(p[0], p[1], dotSize(rc), 0, 2 * Math.PI);
+    ctx.fillStyle = colorOf(x, inst); ctx.fill();
+    ctx.lineWidth = 1; ctx.strokeStyle = 'rgba(255,255,255,0.8)'; ctx.stroke();
+  }
 }
+/** Whether a zone of small islands is drawn as a dot: while it would be under some 8 pixels wide. */
+const isDot = (id: string, rc: RenderCtx) => isIsles(id) && !!shapeOf(id) && Math.sqrt(areaOf(id)) * rc.view.pxPerRadian < 8;
+const dotSize = (rc: RenderCtx) => Math.max(2, Math.min(4.5, 1.6 + rc.webZoom * 0.8));
 
 /** The zone the section or the card tells about. */
 function drawOverlay(rc: RenderCtx) {
   if (shown()) { drawShow(rc); return; }
   const id = hooks.mark(), s = id ? shapeOf(id) : null;
   if (!s || yearNow(rc.when) < FIRST) return;
-  const { ctx, path } = rc;
-  for (const [w, c] of [[4.5, 'rgba(10,16,30,0.7)'], [2, '#ffd43b']] as const) { ctx.beginPath(); path(s.feature as never); ctx.lineWidth = w; ctx.lineJoin = 'round'; ctx.strokeStyle = c; ctx.stroke(); }
+  const { ctx, path } = rc, dot = isDot(s.id, rc) ? rc.project(...middle(s.id)) : null;
+  if (dot) for (const [w, c] of [[4.5, 'rgba(10,16,30,0.7)'], [2, '#ffd43b']] as const) { ctx.beginPath(); ctx.arc(dot[0], dot[1], dotSize(rc) + 2.5, 0, 2 * Math.PI); ctx.lineWidth = w; ctx.strokeStyle = c; ctx.stroke(); }
+  else for (const [w, c] of [[4.5, 'rgba(10,16,30,0.7)'], [2, '#ffd43b']] as const) { ctx.beginPath(); path(s.feature as never); ctx.lineWidth = w; ctx.lineJoin = 'round'; ctx.strokeStyle = c; ctx.stroke(); }
 }
 
 function labels(rc: RenderCtx, inst: LayerInstance) {
@@ -158,10 +174,11 @@ function labels(rc: RenderCtx, inst: LayerInstance) {
   const y = yearNow(rc.when);
   if (!ready() || y < FIRST) return;
   const cells = cellsOf(inst, y), only = onlyOf(inst), word = byBranches(inst) ? null : wordOf(inst), k = rc.view.pxPerRadian;
-  const spots: { id: string; text: string; sub?: string; x: number; y: number; px: number }[] = [];
+  const spots: { id: string; text: string; sub?: string; x: number; y: number; px: number; isle?: boolean }[] = [];
   for (const [id, x] of cells) {
     if (!x.c || !shapeOf(id)) continue;
-    const px = Math.sqrt(areaOf(id)) * k;
+    // A group of islands gets its name from some way out, under its dot, where there is room.
+    const wide = Math.sqrt(areaOf(id)) * k, isle = wide < 40 && isIsles(id) && rc.webZoom >= 1.7, px = isle ? Math.max(27, wide) : wide;
     if (px < 6) continue;
     let text = '', sub: string | undefined;
     if (word) {
@@ -176,18 +193,18 @@ function labels(rc: RenderCtx, inst: LayerInstance) {
       text = d ? mapName(d) : byBranches(inst) ? branchName(x.c) : mapName(x.c, y, viewOf(inst) === 'home');
     }
     const at = middle(id), p = rc.project(at[0], at[1]);
-    if (p) spots.push({ id, text, sub, x: p[0], y: p[1], px });
+    if (p) spots.push({ id, text, sub, x: p[0], y: p[1] + (isle && wide < 8 ? 6 + dotSize(rc) : 0), px, isle });
   }
   spots.sort((a, b) => b.px - a.px);
   // One name for the neighbours that share it, as big as they are together, in the biggest one's place.
-  const done: { text: string; sub?: string; x: number; y: number; px: number }[] = [], apart = word ? 95 : 150;
+  const done: typeof spots = [], apart = word ? 95 : 150;
   for (const s of spots) {
     const near = only ? undefined : done.find((d) => d.text === s.text && Math.hypot(d.x - s.x, d.y - s.y) < apart);
     if (near) near.px = Math.hypot(near.px, s.px);
-    else done.push({ text: s.text, sub: s.sub, x: s.x, y: s.y, px: s.px });
+    else done.push({ ...s });
   }
   for (const s of done) {
-    if (s.px < 26 || (s.px < 40 && !word && s.text.length * 5.6 > s.px * 3)) continue;
+    if (s.px < 26 || (s.px < 40 && !word && !s.isle && s.text.length * 5.6 > s.px * 3)) continue;
     rc.labels.add({ text: s.text, sub: s.sub, x: s.x, y: s.y, priority: 640 + Math.min(200, s.px), size: Math.max(10, Math.min(word ? 15 : 13, 9 + s.px / 60)), weight: 700, color: rc.theme.label, halo: rc.theme.labelHalo });
   }
 }
@@ -239,6 +256,24 @@ function legend(inst: LayerInstance): Legend {
   };
 }
 
+const islets = new Map<string, [number, number][]>();
+/** The middle of each island of a zone. */
+function isletsOf(id: string): [number, number][] {
+  let l = islets.get(id);
+  if (!l) {
+    const g = (shapeOf(id)!.feature as unknown as { geometry: Geometry }).geometry;
+    islets.set(id, (l = (g.type === 'MultiPolygon' ? g.coordinates : g.type === 'Polygon' ? [g.coordinates] : []).map((coordinates) => geoCentroid({ type: 'Polygon', coordinates } as Polygon))));
+  }
+  return l;
+}
+/** The group of small islands within a fingertip of a tap in the sea. */
+function isleNear(lon: number, lat: number): string | null {
+  const v = window.atlas!.app.renderer.view, p = v.project(lon, lat);
+  let best: string | null = null, d = 22;
+  if (p) for (const z of zones()) if (isIsles(z.id) && shapeOf(z.id)) for (const at of isletsOf(z.id)) { const q = v.project(...at), e = q ? Math.hypot(q[0] - p[0], q[1] - p[1]) : 99; if (e < d) { d = e; best = z.id; } }
+  return best;
+}
+
 /** A tap on the map: the zone there. */
 export function tapZone(lon: number, lat: number): boolean {
   if (shown()) {
@@ -247,7 +282,7 @@ export function tapZone(lon: number, lat: number): boolean {
     return true;
   }
   if (!ready() || yearNow() < FIRST) return false;
-  const id = zoneAt(lon, lat);
+  const id = zoneAt(lon, lat) ?? isleNear(lon, lat);
   if (id) hooks.place(id);
   return !!id;
 }
@@ -255,7 +290,7 @@ export function tapZone(lon: number, lat: number): boolean {
 export const tonguesLayer: LayerDef = {
   id: LAYER, category: 'people', icon: '🗣️', kind: 'fill', defaultOpacity: 0.94,
   name: { en: 'Languages through time', es: 'Las lenguas en el tiempo' },
-  desc: { en: 'What people spoke in Europe, Africa, the Middle East, the Americas and much of Asia at any date from 500 BC to today: at home, at court and in writing. Latin turning into Spanish, French, Italian and Romanian, Sanskrit’s daughters across India, Arabic, Turkic and the Bantu languages on the move, the first languages of the Americas, and the ones that vanished. Go back in time, or tap a place.', es: 'Lo que la gente hablaba en Europa, África, Medio Oriente, América y buena parte de Asia en cualquier fecha, desde 500 a. C. hasta hoy: en casa, en la corte y por escrito. El latín que se vuelve español, francés, italiano y rumano, las hijas del sánscrito por toda la India, el árabe, las lenguas túrquicas y las bantúes en movimiento, las primeras lenguas de América y las que desaparecieron. Vuelve atrás en el tiempo o toca un lugar.' },
+  desc: { en: 'What people spoke around the world at any date from 500 BC to today: at home, at court and in writing. Latin turning into Spanish, French, Italian and Romanian, Sanskrit’s daughters across India, Chinese and its sisters, the voyagers who carried one family of languages from Madagascar to Easter Island, the first languages of the Americas and Australia, and the ones that vanished. Go back in time, or tap a place.', es: 'Lo que la gente hablaba en todo el mundo en cualquier fecha, desde 500 a. C. hasta hoy: en casa, en la corte y por escrito. El latín que se vuelve español, francés, italiano y rumano, las hijas del sánscrito por toda la India, el chino y sus lenguas hermanas, los navegantes que llevaron una misma familia de lenguas de Madagascar a la isla de Pascua, las primeras lenguas de América y Australia y las que desaparecieron. Vuelve atrás en el tiempo o toca un lugar.' },
   keywords: 'language languages indigenous native american nahuatl quechua maya guarani latin romance germanic celtic slavic turkic iranian indian dravidian sanskrit hindi urdu persian bengali tamil russian arabic bantu old english old norse french spanish german italian dialect dialects history of languages linguistics extinct dead languages court gothic gaulish lengua lenguas indígenas originarias idioma idiomas latín romances germánicas eslavas túrquicas iranias drávidas sánscrito hindi urdu persa bengalí tamil ruso árabe bantúes dialecto dialectos historia de las lenguas lingüística extintas muertas corte',
   credit: 'Written for Mundora from the work of historians of the languages; zones from Natural Earth’s provinces (public domain) and, in some countries, OCHA’s district lines (CC BY-IGO)',
   then: { what: { en: 'The languages of the date', es: 'Las lenguas de la fecha' }, from: FIRST },

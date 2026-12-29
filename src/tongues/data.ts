@@ -1,8 +1,9 @@
 // Languages through time (v0.108.0): what people spoke at home in each zone of Europe and North Africa's coast, and of the
 // Americas (v0.111.0), at any date from 500 BC, what the court spoke, what was written, and who lived there (public/data/tongues/, written from historians'
 // estimates; scripts/data/tongues/). The filter (layer.ts) and the section (panel.ts) both read from here.
-import { geoContains } from 'd3-geo';
-import type { Topology } from 'topojson-specification';
+import { geoArea, geoContains } from 'd3-geo';
+import { neighbors } from 'topojson-client';
+import type { GeometryCollection, Topology } from 'topojson-specification';
 import { loadJSON, shapesFrom, type Shape } from '../data/store';
 import { firstLook } from './parts';
 import { L, fmtNumber, lang, tx } from '../app/i18n';
@@ -50,14 +51,20 @@ const PART_OF = new Map<string, string>(), partLoads = new Map<string, Promise<v
 export const grown: { then: () => void } = { then: () => {} };
 const who: Record<string, [number, T2][]> = {}, notes = new Map<string, Promise<void>>();
 let loading: Promise<void> | null = null;
-const BRANCH = new Map<string, Branch>(), LANG = new Map<string, Lang>(), DIALECT = new Map<string, Dialect>(), ZONE = new Map<string, Zone>(), SHAPE = new Map<string, Shape<{ id: string }>>();
+const BRANCH = new Map<string, Branch>(), LANG = new Map<string, Lang>(), DIALECT = new Map<string, Dialect>(), ZONE = new Map<string, Zone>(), SHAPE = new Map<string, Shape<{ id: string }>>(), ISLES = new Set<string>();
 
+/** Of a part's zones, those made of small islands: no land border with another, and under some 15,000 km² in all. */
+function islesIn(topo: Topology, list: Shape<{ id: string }>[]): string[] {
+  const g = (topo.objects.zones as GeometryCollection).geometries, near = neighbors(g as never), alone = new Set(g.filter((_, i) => !near[i].length).map((x) => (x.properties as { id: string }).id));
+  return list.filter((s) => alone.has(s.id) && geoArea(s.feature as never) < 3.7e-4).map((s) => s.id);
+}
 function loadPart(id: string): Promise<void> {
   let p = partLoads.get(id);
   if (!p) partLoads.set(id, p = Promise.all([loadJSON<{ zones: Zone[] }>(`tongues/map-${id}.json`), loadJSON<Topology>(`tongues/zones-${id}.json`)]).then(([m, z]) => {
     for (const x of m.zones) { ZONE.set(x.id, x); PART_OF.set(x.id, id); }
     const more = shapesFrom<{ id: string }>(z, 'zones', (x) => x.id);
     for (const s of more) SHAPE.set(s.id, s);
+    for (const i of islesIn(z, more)) ISLES.add(i);
     told = [...told, ...m.zones]; shapes = [...shapes, ...more];
     grown.then(); LC.notify?.(); LC.requestRender();
   }, (e) => { partLoads.delete(id); throw e; }));
@@ -78,7 +85,8 @@ export async function loadTongues(all = false): Promise<void> {
 }
 export const parts = (): Part[] => index?.parts ?? [];
 export const partOfZone = (id: string): string => PART_OF.get(id) ?? 'europe';
-const within = (b: Part['box'], x: number, y: number) => x > b[0] && x < b[2] && y > b[1] && y < b[3];
+/** In a box of longitudes and latitudes; one that starts east of where it ends goes over the 180° line, as the Pacific's does. */
+const within = (b: Part['box'], x: number, y: number) => (b[0] < b[2] ? x > b[0] && x < b[2] : x > b[0] || x < b[2]) && y > b[1] && y < b[3];
 /** The part a point is in: its zone's, or the one whose box it is in; two boxes can overlap, as Europe's and Africa's do around the Mediterranean. */
 export function partAt(lon: number, lat: number): string | null {
   const in_ = parts().filter((p) => within(p.box, lon, lat));
@@ -117,6 +125,8 @@ export const zone = (id: string) => ZONE.get(id) ?? null;
 export const zoneName = (id: string) => tx(ZONE.get(id)?.name);
 export const zoneShapes = () => shapes;
 export const shapeOf = (id: string) => SHAPE.get(id) ?? null;
+/** Zones made of small islands only (Tonga, the Azores, the Maldives), found when their part's shapes come. */
+export const isIsles = (id: string) => ISLES.has(id);
 export const branches = (): Branch[] => index?.branches ?? [];
 export const languages = (): Lang[] => index?.langs ?? [];
 export const language = (id: string) => LANG.get(id) ?? null;
@@ -188,9 +198,14 @@ export const notesOf = (id: string): [number, T2][] => who[id] ?? [];
 
 /** The zone at a point, or the nearest within a sliver of the coast. */
 export function zoneAt(lon: number, lat: number): string | null {
-  for (const s of shapes) { const b = s.bbox; if (lon >= b[0] && lon <= b[2] && lat >= b[1] && lat <= b[3] && geoContains(s.feature as never, [lon, lat])) return s.id; }
-  const near = [0.04, 0.09].flatMap((r) => [0, 1, 2, 3, 4, 5, 6, 7].map((i) => [lon + (r * Math.cos(i * Math.PI / 4)) / Math.cos((lat * Math.PI) / 180), lat + r * Math.sin(i * Math.PI / 4)]));
-  for (const [x, y] of near) for (const s of shapes) { const b = s.bbox; if (x >= b[0] && x <= b[2] && y >= b[1] && y <= b[3] && geoContains(s.feature as never, [x, y])) return s.id; }
+  const hit = (x0: number, y: number) => {
+    const x = ((x0 + 540) % 360) - 180;
+    for (const s of shapes) { const b = s.bbox; if ((b[0] <= b[2] ? x >= b[0] && x <= b[2] : x >= b[0] || x <= b[2]) && y >= b[1] && y <= b[3] && geoContains(s.feature as never, [x, y])) return s.id; }
+    return null;
+  };
+  const here = hit(lon, lat);
+  if (here) return here;
+  for (const r of [0.04, 0.09]) for (let i = 0; i < 8; i++) { const id = hit(lon + (r * Math.cos(i * Math.PI / 4)) / Math.cos((lat * Math.PI) / 180), lat + r * Math.sin(i * Math.PI / 4)); if (id) return id; }
   return null;
 }
 

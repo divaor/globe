@@ -29,11 +29,11 @@ const FIRST = -500, LAST = 2020;
 
 /** The parts of the world told, each in files of its own that the app loads one by one: the box its places are in, and its sets. */
 export const WORLDS = {
-  europe: { box: [-32, 18, 62, 72.5], sets: ['iberia', 'france-low', 'italy-africa', 'germany-alps', 'north', 'britain-ireland', 'east-balkans', 'east-slavic', 'volga-caucasus'] },
+  europe: { box: [-32, 18, 62, 81], sets: ['iberia', 'france-low', 'italy-africa', 'germany-alps', 'north', 'britain-ireland', 'east-balkans', 'east-slavic', 'volga-caucasus'] },
   americas: { box: [-180, -57, -10, 84], sets: ['us-east', 'us-west', 'canada-arctic', 'mexico-central', 'caribbean', 'andes', 'brazil', 'south-cone'] },
   africa: { box: [-26, -41, 66, 43.5], sets: ['nile-horn', 'sahel', 'west-africa', 'gulf-guinea', 'congo-angola', 'east-africa', 'southern-africa', 'levant-arabia', 'anatolia-caucasus'] },
   asia: { box: [43, -12, 180, 82], sets: ['siberia', 'iran-afghan', 'central-asia', 'pakistan-northwest', 'north-india', 'east-india', 'south-india'] },
-  fareast: { box: [73, -12, 154, 55], sets: ['china-north', 'china-south', 'china-west-mongolia', 'japan-korea', 'mainland-sea', 'malay-world', 'east-indonesia-philippines'] },
+  fareast: { box: [73, -12.6, 154, 55], sets: ['china-north', 'china-south', 'china-west-mongolia', 'japan-korea', 'mainland-sea', 'malay-world', 'east-indonesia-philippines'] },
   // The Pacific crosses the line where east meets west: from 112 east to 109 west.
   pacific: { box: [112, -56, -109.5, 30], sets: ['australia', 'new-guinea-melanesia', 'polynesia-micronesia'] },
 };
@@ -87,7 +87,7 @@ export const SETS = {
   'china-west-mongolia': ['MNG', ...CHN(['Xinjiang', 'Tibet', 'Qinghai', 'Gansu', 'Inner Mongolia'])],
   'japan-korea': ['JPN', 'KOR', 'PRK'],
   'mainland-sea': ['MMR', 'THA', 'LAO', 'KHM', 'VNM', 'PGA'],
-  'malay-world': ['MYS', 'SGP', 'BRN', 'IDN'],
+  'malay-world': ['MYS', 'SGP', 'BRN', 'IDN', 'IOA'],
   'east-indonesia-philippines': ['PHL', 'TLS', ...IDN_EAST],
   australia: ['AUS', 'CSI', 'NFK'],
   'new-guinea-melanesia': ['PNG', 'SLB', 'VUT', 'NCL', 'FJI', ...IDN_PAPUA],
@@ -332,7 +332,7 @@ if (AT != null && !errors.length) for (const z of zones) console.log(`${z.id.pad
 // --download leaves in .cache/ne), found by the same names; a province it doesn't have keeps the app's shape.
 const NE = path.join(ROOT, '.cache/ne/ne_10m_admin_1_states_provinces.geojson');
 /** Countries (or single regions) that were drawn again under the old names: Natural Earth's old ones and the app's new ones don't fit together. */
-const REDRAWN = new Set(['VNM', 'LAO', 'KHM', 'NPL', 'CIV', 'GHA', 'TCD', 'MRT', 'QAT', 'ETH:Gambela', 'IDN:Papua', 'IDN:West Papua']);
+const REDRAWN = new Set(['ESH', 'VNM', 'LAO', 'KHM', 'NPL', 'CIV', 'GHA', 'TCD', 'MRT', 'QAT', 'SDN:North Darfur', 'SDN:West Darfur', 'SDN:Central Darfur', 'SDN:South Darfur', 'SDN:East Darfur', 'ETH:Gambela', 'IDN:Papua', 'IDN:West Papua']);
 function fine() {
   if (!fs.existsSync(NE)) { console.log(`no ${path.relative(ROOT, NE)} (node scripts/data/build-base.mjs --download): the app's coarser provinces are used`); return new Map(); }
   const out = new Map(), str = (v) => (typeof v === 'string' ? v.trim() : ''), iso = { SAH: 'ESH', KOS: 'XKX', ALD: 'ALA', PSX: 'PSE', SDS: 'SSD' };
@@ -372,7 +372,14 @@ function geojson(from, list = zones) {
 async function shapes(list = zones) {
   const { default: mapshaper } = await import('mapshaper');
   const { rewindTopology } = await import('../winding.mjs');
-  const res = await mapshaper.applyCommands(`-i in.json snap -simplify ${arg('--keep') ?? '30%'} keep-shapes -dissolve id -clean -o out.json format=topojson quantization=60000`, { 'in.json': JSON.stringify(geojson(fine(), list)) });
+  // A group of small islands (under some 15,000 km² in all, with small pieces) keeps every islet and all its points: simplified, an
+  // archipelago would be left with three islands. The same holds for any zone that small: it costs little.
+  const g = geojson(fine(), list), size = new Map(), few = arg('--keep') ?? '30%';
+  const km2 = (r) => { let a = 0, y = 0; for (let i = 0; i < r.length - 1; i++) { a += r[i][0] * r[i + 1][1] - r[i + 1][0] * r[i][1]; y += r[i][1]; } return Math.abs(a / 2) * 12392 * Math.cos((y / (r.length - 1)) * Math.PI / 180); };
+  for (const f of g.features) size.set(f.properties.id, (size.get(f.properties.id) ?? 0) + f.geometry.coordinates.reduce((s, c) => s + km2(c[0]), 0));
+  const many = new Map(); for (const f of g.features) many.set(f.properties.id, (many.get(f.properties.id) ?? 0) + f.geometry.coordinates.length);
+  for (const f of g.features) f.properties.keep = size.get(f.properties.id) < 15000 && many.get(f.properties.id) > 3 && size.get(f.properties.id) / many.get(f.properties.id) < 60 ? '100%' : f.geometry.coordinates[0][0][0][1] > 70 ? '10%' : few; // the Arctic's coasts have far more points than people
+  const res = await mapshaper.applyCommands(`-i in.json snap -simplify variable percentage=keep keep-shapes -dissolve id -clean -o out.json format=topojson quantization=60000`, { 'in.json': JSON.stringify(g) });
   const out = JSON.parse(Object.values(res)[0].toString());
   out.objects = { zones: out.objects[Object.keys(out.objects)[0]] };
   rewindTopology(out);

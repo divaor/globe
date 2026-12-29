@@ -13374,7 +13374,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
 
 // 116. Languages through time in East and Southeast Asia, Australia and the Pacific (v0.114.0), on a phone. Opened over China it tells
 // that part, over Australia the other; places through the centuries; a moment to visit in each; the two new trees; the journeys of Chinese
-// and Maori; the filter's card; the search; every zone whole; the islands empty before their first canoes; in Spanish and in French.
+// and Maori; the filter's card; the search; every zone whole; the islands empty before their first canoes, their dots and a tap beside them; in Spanish and in French.
 {
   const { page, ctx, errors } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=112,30,2.4&lang=en');
   const F = (fn, arg) => page.evaluate(fn, arg);
@@ -13426,6 +13426,14 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   const mo = await F(() => { const b = [...document.querySelectorAll('[data-moment]')], n = b[Math.floor(b.length / 2)]; n.click(); return Number(n.dataset.moment); }); await wait(1900);
   check((await info()).year === mo && (await text('[data-tng="now"]')).includes(String(mo)), `the moment of ${mo}: ${(await text('[data-tng="now"]')).slice(0, 110)}…`);
 
+  // Small groups of islands: a dot with a name from afar, opened by a tap in the sea beside it; and the last places, added for whole seas.
+  await fly([176, -14], 5); await when(1700); await wait(900);
+  const drawn = await F(() => window.atlas.app.renderer.labels.drawn.map((l) => l.text)), isles = ['Samoan', 'Tongan', 'Tuvaluan', 'Vanuatu', 'Fijian'].filter((n) => drawn.some((x) => x.includes(n)));
+  await tap([179.45, -8.35]); await wait(1300); const tv = (await info()).place;
+  check(isles.length >= 3 && tv === 'tv-tuvalu', `the islands' names from afar: ${isles.join(', ')}; a tap beside Funafuti opens ${tv}`);
+  const sv = await ages([17, 78.6], 14, [1750, 1960, null]), cx = await ages([105.63, -10.48], 30, [1500, 1920, null]), eh = await ages([-13, 24.5], 14, [-300, 1600, null]);
+  check(sv[0].l === 'russian' && sv[1].l === 'russian' && sv[2].l === 'norwegian' && cx[1].l === 'yue' && cx[2].l === 'english' && eh[0].place === 'eh-western-sahara', `Svalbard: ${say(sv)}; Christmas Island: ${say(cx)}; Western Sahara: ${say(eh)}`);
+
   // Two more family trees, and two journeys.
   for (const [id, w] of [['sino-tibetan', /Mandarin|Cantonese/], ['austronesian', /Malay|Tagalog|Maori/]]) {
     await F((id) => window.atlas.tongues.open(`tree:${id}`), id); await wait(1400); await when(1900);
@@ -13454,7 +13462,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   check(got.every((x) => x[1]), `the search: ${got.map(([q, , r]) => `"${q}" → ${r?.slice(0, 60)}`).join('; ')}`);
 
   // Every zone: a shape, a home, notes in both languages.
-  for (const [part, n, sets] of [['fareast', 375, 7], ['pacific', 125, 3]]) {
+  for (const [part, n, sets] of [['fareast', 385, 7], ['pacific', 145, 3]]) {
     const all = await F(async (part) => {
       const get = async (f) => (await fetch(`data/tongues/${f}.json`)).json(), z = (await get(`map-${part}`)).zones, shapes = new Set((await get(`zones-${part}`)).objects.zones.geometries.map((g) => g.properties.id));
       const sets = [...new Set(z.map((x) => x.set))], who = Object.assign({}, ...await Promise.all(sets.map(async (s) => { const w = await get(`who-${s}`); return w.zones ?? w; })));

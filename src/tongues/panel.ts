@@ -1,6 +1,5 @@
-// Languages through time (v0.108.0), Explore → Languages through time: what people spoke in Europe, the Americas,
-// Africa, the Middle East and much of Asia at any date from 500 BC, at home, at court and in writing, with a slider and a player; what any place spoke and who
-// lived there; and each language on the map, with its words and a line written in it at each of its ages. The map is the
+// Languages through time (v0.108.0), Explore → Languages through time: what people spoke around the world at any
+// date from 500 BC, at home, at court and in writing, with a slider and a player; what any place spoke and who lived there; and each language on the map, with its words and a line written in it at each of its ages. The map is the
 // filter "Languages through time" (layer.ts), at the Time machine's date: while the panel is open its slider takes the place
 // of the Time machine's bar.
 import { ChevronLeft, ChevronRight, MessagesSquare, Pause, Play } from 'lucide';
@@ -300,11 +299,13 @@ export class Tongues {
       b.addEventListener('click', () => this.visit(m));
       return b;
     }));
-    const where = parts().length < 2 ? null : h('div', { class: 'chip-row', 'data-tng': 'part', role: 'group', 'aria-label': L('Part of the world', 'Parte del mundo') }, ...parts().map((p) => {
+    const where = parts().length < 2 ? null : h('div', { class: 'chip-row tng-parts', 'data-tng': 'part', role: 'group', 'aria-label': L('Part of the world', 'Parte del mundo') }, ...parts().map((p) => {
       const on = p.id === this.part, b = h('button', { type: 'button', class: `pill sm${on ? ' on' : ''}`, 'aria-pressed': String(on) }, partName(p.id));
       b.addEventListener('click', () => { if (this.part === p.id) { this.flyPart(); return; } this.part = p.id; this.stop(); this.place = null; this.flyPart(); this.render(); });
       return b;
     }));
+    // One row that slides: the part in view is brought into sight.
+    if (where) requestAnimationFrame(() => { const on = where.querySelector<HTMLElement>('.on'); if (on) where.scrollLeft = Math.max(0, on.offsetLeft - where.offsetLeft - 48); });
     return h('div', null, where, ...bar, this.views(), u.now, u.place,
       h('div', { class: 'sec-title' }, L('On the map', 'En el mapa')), h('p', { class: 'muted small' }, L('Show the languages’ names, or one word as each place said it.', 'Muestra los nombres de las lenguas o una palabra como la decía cada lugar.')), chips,
       h('div', { class: 'sec-title' }, L('Languages at this date', 'Lenguas en esta fecha')), u.heard,

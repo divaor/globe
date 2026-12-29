@@ -894,7 +894,9 @@ A backup made as Atlas Globe still opens.
     Guinea and Australia to Hawaii, New Zealand and Easter Island, with 27. One written Chinese over many spoken ones, Japanese and Korean
     finding letters of their own, Malay carried from port to port until it became Indonesian, canoes that took one family of languages
     from Taiwan to Madagascar and Easter Island, and hundreds of Australian and Papuan languages, with what was done to those who spoke
-    them. An island shows nobody until its first canoes land. Two more family trees (Sino-Tibetan, Austronesian), and two guided tours
+    them. An island shows nobody until its first canoes land. Groups too small to see are a dot with
+    their name, and a tap in the sea beside them opens them. Svalbard, Christmas Island and the Cocos Islands have their own entries
+    too. Two more family trees (Sino-Tibetan, Austronesian), and two guided tours
     (Languages that crossed the Pacific; The brush and the voice, 10 stops each).
 - **Follow a language (Languages through time → a language, or Family tree, v0.109.0):** a page for each Romance and Germanic
   language, 52 in all, from Latin and Old Germanic to today's.
