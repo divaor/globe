@@ -5403,6 +5403,24 @@ for (const proj of ['equirectangular', 'mercator', 'miller']) {
   const dg = await d.page.evaluate(() => window.atlas.onmap.info);
   check(tip && dg.items[1].given === target.i, `on a computer: no name under the pointer during the game; ${target.name} dragged onto its place`);
   await d.page.evaluate(() => window.atlas.onmap.stop());
+  // Nor during a quiz (v0.113.0): the country under the pointer is outlined, not named; named again once it's closed.
+  const over = async () => {
+    await d.page.waitForFunction(() => !window.atlas.app.renderer.moving, null, { timeout: 10000 }).catch(() => {});
+    const at = await d.page.evaluate(() => { const v = window.atlas.app.renderer.view, r = window.atlas.app.renderer.canvasRect(), p = v.project(-102, 23.5); return [r.left + p[0], r.top + p[1]]; });
+    await d.page.mouse.move(at[0] - 12, at[1]); await d.page.waitForTimeout(200); await d.page.mouse.move(at[0], at[1]); await d.page.waitForTimeout(400);
+    return d.page.evaluate(() => { const t = document.querySelector('.tooltip'); return { tip: t && !t.hidden ? t.textContent : '', hover: window.atlas.app.renderer.hover }; });
+  };
+  const seen = {};
+  for (const k of ['find', 'daily', 'capital']) {
+    await d.page.evaluate((x) => window.atlas.learn['startQuiz'](x, 'world'), k);
+    await d.page.waitForFunction(() => !!window.atlas.learn.quiz, null, { timeout: 20000 }).catch(() => {});
+    await d.page.waitForTimeout(1200);
+    await d.page.evaluate(() => window.atlas.app.renderer.view.flyTo({ lon: -102, lat: 23.5, zoom: 3 }, 1)); await d.page.waitForTimeout(500);
+    seen[k] = await over();
+    await d.page.evaluate(() => window.atlas.learn['stopQuiz']()); await d.page.waitForTimeout(800);
+  }
+  const free = await over();
+  check(Object.values(seen).every((x) => x.tip === '' && x.hover === 'MEX') && /Mexico/.test(free.tip), `on a computer: no name under the pointer during a quiz either (${Object.entries(seen).map(([k, x]) => `${k}: "${x.tip}", ${x.hover} outlined`).join('; ')}); after it: "${free.tip}"`);
   await d.ctx.close();
 
   // In Spanish.

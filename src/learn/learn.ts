@@ -348,6 +348,8 @@ export class Learn {
   /** A tour's stop that shows the Earth of another date (Languages through time). */
   get dated(): boolean { return !!this.tour?.steps[this.tour.i]?.tongues; }
   get busy() { return !!this.quiz || !!this.tour; }
+  /** A quiz is on and its results aren't up yet: no name under the pointer. */
+  get asking() { return !!this.quiz && !this.quiz.done; }
 
   /** The filters on the map before a quiz began, put away while it is on (their names and dots would give answers
    * away: World Heritage's "Acropolis, Athens" on "Where is Greece?") and put back when it ends, as the games do. */

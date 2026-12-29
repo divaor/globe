@@ -75,6 +75,8 @@ export class AddonPlayer {
   }
 
   get busy() { return !!this.quiz || !!this.tour; }
+  /** A quiz is on and its results aren't up yet: no name under the pointer. */
+  get asking() { return !!this.quiz && !this.quiz.done; }
 
   /** The map centres below the card and, on a phone, above the dock and its chips (v0.101.0), as in the app's own
    *  lessons; Time travel's bars set the bottom themselves. */
