@@ -312,7 +312,7 @@ if (AT != null && !errors.length) for (const z of zones) console.log(`${z.id.pad
 // --download leaves in .cache/ne), found by the same names; a province it doesn't have keeps the app's shape.
 const NE = path.join(ROOT, '.cache/ne/ne_10m_admin_1_states_provinces.geojson');
 /** Countries (or single regions) that were drawn again under the old names: Natural Earth's old ones and the app's new ones don't fit together. */
-const REDRAWN = new Set(['CIV', 'GHA', 'TCD', 'MRT', 'QAT', 'ETH:Gambela']);
+const REDRAWN = new Set(['NPL', 'CIV', 'GHA', 'TCD', 'MRT', 'QAT', 'ETH:Gambela']);
 function fine() {
   if (!fs.existsSync(NE)) { console.log(`no ${path.relative(ROOT, NE)} (node scripts/data/build-base.mjs --download): the app's coarser provinces are used`); return new Map(); }
   const out = new Map(), str = (v) => (typeof v === 'string' ? v.trim() : ''), iso = { SAH: 'ESH', KOS: 'XKX', ALD: 'ALA', PSX: 'PSE', SDS: 'SSD' };
