@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 10120,
+ "count": 10119,
  "messages": [
   {
    "en": " (below sea level)",
@@ -22028,7 +22028,7 @@
    "en": "Hardly anyone",
    "es": "Casi nadie",
    "where": [
-    "src/tongues/layer.ts:239"
+    "src/tongues/layer.ts:240"
    ]
   },
   {
@@ -28159,7 +28159,7 @@
    "en": "Languages through time",
    "es": "Las lenguas en el tiempo",
    "where": [
-    "src/tongues/layer.ts:229",
+    "src/tongues/layer.ts:230",
     "src/tongues/layer.ts:292",
     "src/tongues/panel.ts:79",
     "src/tongues/panel.ts:83",
@@ -34378,7 +34378,7 @@
    "en": "No court we know of",
    "es": "Sin corte conocida",
    "where": [
-    "src/tongues/layer.ts:249"
+    "src/tongues/layer.ts:250"
    ]
   },
   {
@@ -34805,7 +34805,7 @@
    "es": "Todavía no vivía nadie",
    "where": [
     "src/religions/layer.ts:192",
-    "src/tongues/layer.ts:250"
+    "src/tongues/layer.ts:251"
    ]
   },
   {
@@ -35466,13 +35466,6 @@
    ]
   },
   {
-   "en": "Not on this map yet",
-   "es": "Todavía no está en este mapa",
-   "where": [
-    "src/tongues/layer.ts:251"
-   ]
-  },
-  {
    "en": "Not one of our 400 animals: its map is GBIF’s live map, and needs the internet.",
    "es": "No es uno de nuestros 400 animales: su mapa es el mapa en vivo de GBIF y necesita internet.",
    "where": [
@@ -35783,7 +35776,7 @@
    "en": "Nothing written that we know of",
    "es": "Nada escrito, que se sepa",
    "where": [
-    "src/tongues/layer.ts:249"
+    "src/tongues/layer.ts:250"
    ]
   },
   {
@@ -37017,7 +37010,7 @@
    "en": "One of several",
    "es": "Una de varias",
    "where": [
-    "src/tongues/layer.ts:237"
+    "src/tongues/layer.ts:238"
    ]
   },
   {
@@ -44651,7 +44644,7 @@
    "es": "Mostrar todas las lenguas",
    "where": [
     "src/layers/packs/regional.ts:274",
-    "src/tongues/layer.ts:240"
+    "src/tongues/layer.ts:241"
    ]
   },
   {
@@ -46358,7 +46351,7 @@
    "en": "Spoken at court, {0}",
    "es": "Hablado en la corte, {0}",
    "where": [
-    "src/tongues/layer.ts:226"
+    "src/tongues/layer.ts:227"
    ]
   },
   {
@@ -46372,7 +46365,7 @@
    "en": "Spoken at home, {0}",
    "es": "Hablado en casa, {0}",
    "where": [
-    "src/tongues/layer.ts:226"
+    "src/tongues/layer.ts:227"
    ]
   },
   {
@@ -47210,7 +47203,7 @@
    "en": "Stripes: a second one",
    "es": "Rayas: una segunda",
    "where": [
-    "src/tongues/layer.ts:248"
+    "src/tongues/layer.ts:249"
    ]
   },
   {
@@ -47224,7 +47217,7 @@
    "en": "Stripes: a second one, spoken by a quarter or more",
    "es": "Rayas: una segunda, hablada por una cuarta parte o más",
    "where": [
-    "src/tongues/layer.ts:248"
+    "src/tongues/layer.ts:249"
    ]
   },
   {
@@ -53708,7 +53701,7 @@
    "en": "The main one",
    "es": "La principal",
    "where": [
-    "src/tongues/layer.ts:237"
+    "src/tongues/layer.ts:238"
    ]
   },
   {
@@ -56839,7 +56832,7 @@
    "en": "This map starts in 500 BC: before then hardly anyone here wrote down what they spoke.",
    "es": "Este mapa empieza en 500 a. C.: antes, casi nadie aquí escribió lo que hablaba.",
    "where": [
-    "src/tongues/layer.ts:234"
+    "src/tongues/layer.ts:235"
    ]
   },
   {
@@ -59396,7 +59389,7 @@
    "es": "Menos del {0} %",
    "where": [
     "src/religions/layer.ts:180",
-    "src/tongues/layer.ts:236"
+    "src/tongues/layer.ts:237"
    ]
   },
   {
@@ -65054,7 +65047,7 @@
    "en": "Written, {0}",
    "es": "Escrito, {0}",
    "where": [
-    "src/tongues/layer.ts:226"
+    "src/tongues/layer.ts:227"
    ]
   },
   {
@@ -71742,7 +71735,7 @@
    "es": "{0} % o más",
    "where": [
     "src/religions/layer.ts:180",
-    "src/tongues/layer.ts:236"
+    "src/tongues/layer.ts:237"
    ]
   },
   {
@@ -72079,7 +72072,7 @@
    "es": "{0}–{1} %",
    "where": [
     "src/religions/layer.ts:180",
-    "src/tongues/layer.ts:236"
+    "src/tongues/layer.ts:237"
    ]
   },
   {

@@ -72,7 +72,7 @@ function shareColor(c: string, v: number): string {
   return mixed('#f3efe6', langColor(c), [0.1, 0.24, 0.42, 0.62, 0.82, 1][i]);
 }
 const NONE = '#c9c6bf', EMPTY = '#ece9e1', SILENT = '#d9d4c8';
-/** Land this map doesn't tell yet. */
+/** Land no zone covers. */
 const BEYOND = '#8a8f98';
 const colorOf = (x: Cell, inst: LayerInstance) => (shown() && 'trip' in shown()! ? (x.c ? langColor(x.c) : EMPTY) : x.v === -1 ? EMPTY : x.v === -2 ? SILENT : !x.c ? NONE : onlyOf(inst) ? shareColor(x.c, x.v) : byBranches(inst) ? branchColor(x.c) : langColor(x.c));
 const nameOf = (c: string, inst: LayerInstance, y: number) => (byBranches(inst) ? branchName(c) : langName(c, y, viewOf(inst) === 'home'));
@@ -129,6 +129,7 @@ function drawFill(rc: RenderCtx, inst: LayerInstance) {
   const word = shown(), had = word && 'trip' in word ? tripCells(y) : null;
   const cells = had ? new Map<string, Cell>(zones().map((z) => [z.id, { c: had.get(z.id) ?? '', also: null, v: had.has(z.id) ? 100 : 0 }])) : cellsOf(inst, y), { ctx, path } = rc, parts = new Map<string, Any[]>(), also = new Map<string, Any[]>(), under = new Map<string, string[]>();
   const put = <T,>(m: Map<string, T[]>, k: string, v: T) => { const a = m.get(k); if (a) a.push(v); else m.set(k, [v]); };
+  // Land without a zone: Antarctica, and islets where nobody has ever made a home.
   rc.fillCountries(rc.level.byId.keys(), BEYOND);
   ctx.save();
   ctx.beginPath(); path(frame() as never); ctx.clip();
@@ -248,7 +249,6 @@ function legend(inst: LayerInstance): Legend {
   if (cells.some((x) => x.also)) items.push({ color: '#9aa4b2', shape: 'hatch', label: view === 'home' ? L('Stripes: a second one, spoken by a quarter or more', 'Rayas: una segunda, hablada por una cuarta parte o más') : L('Stripes: a second one', 'Rayas: una segunda') });
   if (cells.some((x) => x.v === -2)) items.push({ color: SILENT, label: view === 'court' ? L('No court we know of', 'Sin corte conocida') : L('Nothing written that we know of', 'Nada escrito, que se sepa') });
   if (cells.some((x) => x.v === -1)) items.push({ color: EMPTY, label: L('Nobody lived there yet', 'Todavía no vivía nadie') });
-  items.push({ color: BEYOND, label: L('Not on this map yet', 'Todavía no está en este mapa') });
   return {
     kind: 'categories', title: viewTitle(view, when), items,
     note: y < 1850 && view === 'home' ? L('Estimates by zone. Languages never had sharp borders. Tap a place for its history.', 'Estimaciones por zona. Las lenguas nunca tuvieron fronteras nítidas. Toca un lugar para ver su historia.') : L('Tap a place for the history of its languages.', 'Toca un lugar para ver la historia de sus lenguas.'),
