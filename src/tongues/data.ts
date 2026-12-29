@@ -241,7 +241,7 @@ export const given = (id: string) => gifts.filter((g) => rolled(g.from) === id).
 /** The journeys a language had a part in. */
 export const tripsWith = (id: string) => trips.filter((t) => t.stops.some((s) => rolled(s.lang) === id));
 /** Any language's name, this map's or not, a branch's too. */
-export const anyName = (c: string, y?: number): string => (BEYOND.has(c) ? t5(BEYOND.get(c)!.name) : BRANCH.has(c) && !LANG.has(c) ? branchName(c) : langName(c, y));
+export const anyName = (c: string, y?: number): string => (BEYOND.has(c) ? t5(BEYOND.get(c)!.name) : BRANCH.has(c) && !LANG.has(c) ? branchName(c) : LANG.get(c)?.short ? t5(LANG.get(c)!.short!) : langName(c, y));
 export const anyColor = (c: string): string => BEYOND.get(c)?.color ?? (LANG.has(rolled(c)) ? langColor(c) : branchColor(c));
 /** The stop a stop came from: the first has none. */
 export const cameFrom = (t: Trip, i: number): number | null => (i === 0 ? null : t.stops[i].of ?? i - 1);
