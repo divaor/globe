@@ -3,15 +3,19 @@
 import { h } from '../ui/dom';
 import { L, tx } from '../app/i18n';
 import { dateText } from '../then/filters';
-import { FIRST, LAST, branchName, language, lifeOf, t5, tree } from './data';
+import { FIRST, LAST, language, lifeOf, t5, tree } from './data';
 
 export interface Tree { el: HTMLElement; update: (y: number) => void }
 const at = (y: number) => ((Math.min(LAST, Math.max(FIRST, y)) - FIRST) / (LAST - FIRST)) * 100;
 
-export function familyTree(branch: string, open: (id: string) => void): Tree {
-  const T = tree()!, rows = new Map<string, { row: HTMLElement; grown: HTMLElement; from: number; to: number; stem?: HTMLElement }>();
+/** The families that have a tree, and the one asked for (the first when there is none of that name). */
+export const treeViews = () => tree()?.views ?? [];
+export const treeView = (id: string) => treeViews().find((v) => v.id === id) ?? treeViews()[0];
+
+export function familyTree(id: string, open: (id: string) => void): Tree {
+  const T = tree()!, view = treeView(id), rows = new Map<string, { row: HTMLElement; grown: HTMLElement; from: number; to: number; stem?: HTMLElement }>();
   const now = h('i', { class: 'tng-tree-now' }), body = h('div', { class: 'tng-tree-rows' });
-  for (const g of T.groups.filter((x) => x.branch === branch)) {
+  for (const g of T.groups.filter((x) => view.branches.includes(x.branch))) {
     body.append(h('div', { class: 'tng-tree-g' }, h('b', null, t5(g.name)), g.note ? h('span', { class: 'muted small' }, tx(g.note)) : null));
     for (const id of g.langs) {
       const l = language(id);
@@ -36,7 +40,7 @@ export function familyTree(branch: string, open: (id: string) => void): Tree {
   const place = () => { for (const [s, m, id] of stems) { const y = (x: string) => { const e = rows.get(x)!.row; return e.offsetTop + e.offsetHeight - 6; }, a = y(m), b = y(id); s.style.top = `${Math.min(a, b)}px`; s.style.height = `${Math.abs(b - a)}px`; } };
   new ResizeObserver(place).observe(body);
   body.append(now);
-  const el = h('div', { class: 'tng-tree', 'data-tng': 'tree', role: 'group', 'aria-label': L('Family tree: {0}', 'Árbol familiar: {0}', branchName(branch)) },
+  const el = h('div', { class: 'tng-tree', 'data-tng': 'tree', role: 'group', 'aria-label': L('Family tree: {0}', 'Árbol familiar: {0}', t5(view.name)) },
     h('div', { class: 'tng-tree-years muted small', 'aria-hidden': 'true' }, ...[FIRST, 1, 500, 1000, 1500].map((y) => h('span', { style: `left: ${at(y)}%` }, dateText(y)))), body);
   return {
     el,

@@ -266,7 +266,9 @@ for (const [id, p] of pages) {
 const tree = !ONE && !WORDS && fs.existsSync(path.join(HERE, 'tree.json')) ? read(path.join(HERE, 'tree.json')) : null;
 if (tree) {
   const seen = new Set();
+  for (const v of tree.views) { five(`tree view ${v.id}`, v.name); for (const b of v.branches) if (!tree.groups.some((g) => g.branch === b)) err(`tree view ${v.id}: nothing of ${b}`); }
   for (const g of tree.groups) {
+    if (tree.views.filter((v) => v.branches.includes(g.branch)).length !== 1) err(`tree ${g.id}: in no view, or in two`);
     five(`tree ${g.id}`, g.name); if (g.note) text2(`tree ${g.id} note`, g.note, 220, 250); if (!BR.has(g.branch)) err(`tree ${g.id}: no branch ${g.branch}`);
     for (const c of g.langs) { if (LANG.get(c)?.branch !== g.branch) err(`tree ${g.id}: ${c}?`); if (seen.has(c)) err(`tree: ${c} twice`); seen.add(c); }
   }
@@ -295,14 +297,15 @@ if (AT != null && !errors.length) for (const z of zones) console.log(`${z.id.pad
 // The app's own provinces are drawn with few points. The zones are cut from Natural Earth's own (the file build-base.mjs
 // --download leaves in .cache/ne), found by the same names; a province it doesn't have keeps the app's shape.
 const NE = path.join(ROOT, '.cache/ne/ne_10m_admin_1_states_provinces.geojson');
-/** Countries that drew some of their regions again under the old names: Natural Earth's old ones and the app's new ones don't fit together. */
-const REDRAWN = new Set(['CIV', 'GHA', 'TCD', 'MRT']);
+/** Countries (or single regions) that were drawn again under the old names: Natural Earth's old ones and the app's new ones don't fit together. */
+const REDRAWN = new Set(['CIV', 'GHA', 'TCD', 'MRT', 'ETH:Gambela']);
 function fine() {
   if (!fs.existsSync(NE)) { console.log(`no ${path.relative(ROOT, NE)} (node scripts/data/build-base.mjs --download): the app's coarser provinces are used`); return new Map(); }
   const out = new Map(), str = (v) => (typeof v === 'string' ? v.trim() : ''), iso = { SAH: 'ESH', KOS: 'XKX', ALD: 'ALA', PSX: 'PSE', SDS: 'SSD' };
   for (const f of read(NE).features) {
     const p = fixProvince(f.properties), c = iso[p.adm0_a3] ?? p.adm0_a3, k = p.iso_3166_2 === 'US-DC' ? DC : [`${c}:${str(p.name_en)}`, `${c}:${str(p.name)}`].find((x) => adm.has(x)) ?? `${c}:${str(p.name_en) || str(p.name)}`;
     if (!Object.values(WORLDS).some((w) => inside(w.box, p.longitude, p.latitude))) continue;
+    if (REDRAWN.has(k)) continue;
     if (!out.has(k)) out.set(k, []); out.get(k).push(...(f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates));
   }
   // Morocco's regions were redrawn: where most of a country's are not there, all of it keeps the app's shapes, so that no gap is left.

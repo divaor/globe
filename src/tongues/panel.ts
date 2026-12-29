@@ -19,7 +19,7 @@ import { searchTongues } from './search';
 import { LAYER, areaOf, hooks, middle, pickedOf, tapZone, tonguesLayer, viewOf } from './layer';
 import { article, type Article } from './page';
 import { lineOf } from './steps';
-import { family, familyTree, type Tree } from './tree';
+import { family, familyTree, treeView, treeViews, type Tree } from './tree';
 import { setShow } from './trip-map';
 import { borrowed, wordPage, wordsTab, type WordHost, type WordId, type WordPage } from './words';
 import {
@@ -50,7 +50,7 @@ export class Tongues {
   private place: string | null = null;
   /** The part of the world the date's moments and languages are told for. */
   private part = 'europe';
-  /** Which half of the family tree is shown. */
+  /** Which family's tree is shown. */
   private half = 'italic';
   private article: Article | null = null;
   private kin: Tree | null = null;
@@ -89,7 +89,7 @@ export class Tongues {
       const s0 = Math.max(...[name, L('History of languages', 'Historia de las lenguas'), L('Dead languages', 'Lenguas muertas'), L('Dialects', 'Dialectos')].map(score));
       return [
         ...(s0 > 0 ? [{ kind: 'place' as const, lon, lat, label: name, sub: L('What people spoke at any date: at home, at court and in writing', 'Lo que se hablaba en cualquier fecha: en casa, en la corte y por escrito'), icon: '🗣️', score: s0 + 8, pick: () => void this.open() }] : []),
-        ...([['italic', L('Romance languages', 'Lenguas romances'), L('Latin', 'Latín')], ['germanic', L('Germanic languages', 'Lenguas germánicas'), '']] as const).flatMap(([b, n, m]) => {
+        ...([['italic', L('Romance languages', 'Lenguas romances'), L('Latin', 'Latín')], ['germanic', L('Germanic languages', 'Lenguas germánicas'), ''], ['afroasiatic', L('Semitic languages', 'Lenguas semíticas'), ''], ['bantu', L('Bantu languages', 'Lenguas bantúes'), '']] as const).flatMap(([b, n, m]) => {
           const v = Math.max(score(n), score(L('Family tree of the languages', 'Árbol de las lenguas')) - 2, m ? score(m) - 20 : 0);
           return v >= 45 ? [{ kind: 'place' as const, lon, lat, label: n, sub: L('Their family tree, growing with the date', 'Su árbol familiar, que crece con la fecha'), icon: '🌳', score: v + 6, tag: `🗣️ ${name}`, pick: () => void this.open(`tree:${b}`) }] : [];
         }),
@@ -102,7 +102,7 @@ export class Tongues {
 
   // ---- Opening and closing -------------------------------------------------------------------------------------------
 
-  /** Opens the section, or a language ("english", "english@1100": at that date), a place ("in:gb-kent") or a half of the family tree ("tree:germanic"). */
+  /** Opens the section, or a language ("english", "english@1100": at that date), a place ("in:gb-kent") or a family's tree ("tree:germanic"). */
   async open(what?: string) {
     const body = h('div', { class: 'tongues religions' });
     this.body = body;
@@ -129,7 +129,7 @@ export class Tongues {
       if (this.body !== body) return;
       const [id, y] = (what ?? '').split('@');
       if (id.startsWith('word:') || id.startsWith('text:')) { await loadTrips(); if (this.body !== body) return; this.tab = 'words'; if (tripOf(id.slice(5)) || textOf(id.slice(5))) { this.setWord(id as WordId, y ? Number(y) : undefined); return; } }
-      if (id.startsWith('tree:')) { this.tab = 'tree'; this.half = id.slice(5) === 'germanic' ? 'germanic' : 'italic'; this.option('pick', ''); if (y) this.date(Number(y)); else if (this.app.when != null && this.app.when < FIRST) this.date(FIRST); this.render(); return; }
+      if (id.startsWith('tree:')) { this.tab = 'tree'; this.half = treeView(id.slice(5)).id; this.option('pick', ''); if (y) this.date(Number(y)); else if (this.app.when != null && this.app.when < FIRST) this.date(FIRST); this.render(); return; }
       if (id.startsWith('in:') && zone(id.slice(3))) { this.place = id.slice(3); this.part = partOfZone(this.place); if (y) this.date(Number(y)); this.render(); this.ui.place?.scrollIntoView({ block: 'start' }); this.fly(middle(this.place), 5); return; }
       if (id && language(rolled(id))) this.setLang(rolled(id), y ? Number(y) : undefined);
       else {
@@ -595,8 +595,13 @@ export class Tongues {
   }
   private treeTab(bar: HTMLElement[]): HTMLElement {
     const slot = h('div'), draw = () => { this.kin = familyTree(this.half, (id) => this.setLang(id)); slot.replaceChildren(this.kin.el); this.kin.update(yearNow()); };
-    const half = segmented<string>(this.half, [{ value: 'italic', label: L('Romance', 'Romances') }, { value: 'germanic', label: L('Germanic', 'Germánicas') }], (v) => { this.half = v; draw(); });
-    half.setAttribute('data-tng', 'half');
+    const half = h('div', { class: 'chip-row', 'data-tng': 'half', role: 'group', 'aria-label': L('Family', 'Familia') }, ...treeViews().map((v) => {
+      const b = h('button', { type: 'button', class: 'pill sm', 'data-view': v.id }, t5(v.name));
+      b.addEventListener('click', () => { this.half = v.id; mark(); draw(); });
+      return b;
+    }));
+    const mark = () => half.querySelectorAll<HTMLElement>('[data-view]').forEach((b) => { const on = b.dataset.view === this.half; b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); });
+    mark();
     draw();
     return h('div', null, h('p', { class: 'small' }, L('Each line runs from when a language parted from its mother to when it was last spoken. Move the date, or press Play, and the tree grows; tap a language to follow it.', 'Cada línea va desde que una lengua se separó de su madre hasta que se dejó de hablar. Mueve la fecha o toca Reproducir y el árbol crece; toca una lengua para seguirla.')),
       ...bar, half, slot, h('p', { class: 'muted small' }, L('A tree is a simplification: languages part little by little, and neighbours keep borrowing from each other.', 'Un árbol simplifica: las lenguas se separan poco a poco y las vecinas siguen prestándose palabras.')));

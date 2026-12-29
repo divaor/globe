@@ -12922,7 +12922,7 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   }
 }
 
-// 111. Follow a language (v0.109.0), on a phone. The family tree grows with the date, in both halves, and opens a language;
+// 111. Follow a language (v0.109.0), on a phone. The family tree grows with the date, in two families, and opens a language;
 // its page tells what was spoken before, how it began, the court, its sounds, its words, its writings, its forms and today; its
 // journey moves the map, the date and the view step by step; before the language was born its map shows what was spoken instead.
 // Every page loads, its steps are in order and on the map. The search opens the tree; in Spanish.
@@ -12938,14 +12938,14 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await page.waitForFunction(() => document.querySelector('[data-tree="spanish"]'), null, { timeout: 30000 }).catch(() => {});
   await wait(800);
 
-  // The tree, at three dates and in its two halves.
+  // The tree, at three dates, and the Germanic one.
   const grown = () => F(() => { const l = [...document.querySelectorAll('[data-tree]')]; return { n: l.length, born: l.filter((x) => !x.classList.contains('young')).map((x) => x.dataset.tree), gone: l.filter((x) => x.classList.contains('gone')).map((x) => x.dataset.tree), stems: document.querySelectorAll('.tng-tree-stem:not(.young)').length }; });
   const t1 = await grown(); await when(1000); const t2 = await grown(); await when(null); const t3 = await grown();
   check(t1.born.includes('latin') && !t1.born.includes('spanish') && t2.born.includes('spanish') && !t2.born.includes('portuguese') && t3.born.length === t3.n && t3.gone.includes('dalmatian') && t1.stems < t2.stems && t2.stems < t3.stems,
     `the Romance tree grows: ${t1.born.length} of ${t1.n} lines in 600, ${t2.born.length} in 1000, ${t3.born.length} today (${t3.gone.length} no longer spoken); stems ${t1.stems}, ${t2.stems}, ${t3.stems}`);
-  await F(() => [...document.querySelectorAll('[data-tng="half"] button')].at(-1).click()); await wait(400);
+  await click('[data-tng="half"] [data-view="germanic"]'); await wait(400);
   const g1 = await grown();
-  check(['gothic', 'english', 'yiddish', 'icelandic'].every((x) => g1.born.includes(x)) && !g1.born.includes('latin'), `the Germanic half: ${g1.n} lines, ${g1.gone.join(', ')} gone`);
+  check(['gothic', 'english', 'yiddish', 'icelandic'].every((x) => g1.born.includes(x)) && !g1.born.includes('latin'), `the Germanic tree: ${g1.n} lines, ${g1.gone.join(', ')} gone`);
   await click('[data-tree="english"]');
   await page.waitForFunction(() => document.querySelector('[data-tng="journey"]'), null, { timeout: 20000 }).catch(() => {}); await wait(900);
 

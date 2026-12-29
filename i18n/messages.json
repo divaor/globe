@@ -3471,7 +3471,7 @@
    "en": "A tree is a simplification: languages part little by little, and neighbours keep borrowing from each other.",
    "es": "Un árbol simplifica: las lenguas se separan poco a poco y las vecinas siguen prestándose palabras.",
    "where": [
-    "src/tongues/panel.ts:602"
+    "src/tongues/panel.ts:607"
    ]
   },
   {
@@ -8234,6 +8234,13 @@
    "es": "La aldea de Banpo",
    "where": [
     "src/learn/tours.ts:278"
+   ]
+  },
+  {
+   "en": "Bantu languages",
+   "es": "Lenguas bantúes",
+   "where": [
+    "src/tongues/panel.ts:92"
    ]
   },
   {
@@ -15684,7 +15691,7 @@
    "en": "Each line runs from when a language parted from its mother to when it was last spoken. Move the date, or press Play, and the tree grows; tap a language to follow it.",
    "es": "Cada línea va desde que una lengua se separó de su madre hasta que se dejó de hablar. Mueve la fecha o toca Reproducir y el árbol crece; toca una lengua para seguirla.",
    "where": [
-    "src/tongues/panel.ts:601"
+    "src/tongues/panel.ts:606"
    ]
   },
   {
@@ -17588,7 +17595,8 @@
    "es": "Familia",
    "where": [
     "src/layers/packs/geology.ts:221",
-    "src/layers/packs/regional.ts:172"
+    "src/layers/packs/regional.ts:172",
+    "src/tongues/panel.ts:598"
    ]
   },
   {
@@ -17616,7 +17624,7 @@
    "en": "Family tree: {0}",
    "es": "Árbol familiar: {0}",
    "where": [
-    "src/tongues/tree.ts:39"
+    "src/tongues/tree.ts:43"
    ]
   },
   {
@@ -20561,13 +20569,6 @@
    "es": "Emigrantes y marineros alemanes e italianos llevaron al Río de la Plata el bandoneón, una concertina hecha para la iglesia y la música popular. Allí se convirtió en la voz del tango.",
    "where": [
     "src/learn/tours.ts:744"
-   ]
-  },
-  {
-   "en": "Germanic",
-   "es": "Germánicas",
-   "where": [
-    "src/tongues/panel.ts:598"
    ]
   },
   {
@@ -41876,13 +41877,6 @@
    ]
   },
   {
-   "en": "Romance",
-   "es": "Romances",
-   "where": [
-    "src/tongues/panel.ts:598"
-   ]
-  },
-  {
    "en": "Romance languages",
    "es": "Lenguas romances",
    "where": [
@@ -43635,6 +43629,13 @@
    "es": "Vendiendo pan",
    "where": [
     "src/city3d/folk-cards.ts:20"
+   ]
+  },
+  {
+   "en": "Semitic languages",
+   "es": "Lenguas semíticas",
+   "where": [
+    "src/tongues/panel.ts:92"
    ]
   },
   {
@@ -66700,7 +66701,7 @@
    "es": "desde {0} hasta hoy",
    "where": [
     "src/tongues/panel.ts:509",
-    "src/tongues/tree.ts:20"
+    "src/tongues/tree.ts:24"
    ]
   },
   {

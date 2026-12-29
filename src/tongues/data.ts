@@ -28,7 +28,7 @@ export interface Said {
 interface Words { words: { id: string; name: T5 }[]; said: Record<string, Said[]> }
 export type View = 'home' | 'court' | 'written';
 /** Sisters shown together in the family tree, and what each language grew out of; which ones have a page. */
-export interface Family { groups: { id: string; branch: string; name: T5; langs: string[]; note?: T2 }[]; of: Record<string, string>; pages: string[] }
+export interface Family { views: { id: string; name: T5; branches: string[] }[]; groups: { id: string; branch: string; name: T5; langs: string[]; note?: T2 }[]; of: Record<string, string>; pages: string[] }
 /** The life of one language, for "Follow a language" (scripts/data/tongues/pages/). */
 export interface LangPage {
   intro: T2; before: T2; began: T2; court: T2; today: T2;
