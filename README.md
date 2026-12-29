@@ -868,6 +868,11 @@ A backup made as Atlas Globe still opens.
     by name, by the name of an old form or by its everyday name. Texts are in English and Spanish.
   - Shares from before the first censuses (about 1850) are estimates, and the panel says so. Words that linguists worked out
     carry a star; where only today's words are known, it says so.
+  - **The Americas (v0.111.0):** a second part of the map, from the Arctic to Tierra del Fuego, with its own quick dates and
+    25 moments. Its 362 zones tell the languages that were there first, by the names their peoples use, and what came after
+    1492: Spanish, Portuguese, English, French and Dutch, the African languages carried there in chains, the creoles their
+    speakers' children made, and the languages of later newcomers. Where nobody can tell what was spoken, the map says so.
+    The pages of the five European languages go on over the ocean.
 - **Follow a language (Languages through time → a language, or Family tree, v0.109.0):** a page for each Romance and Germanic
   language, 52 in all, from Latin and Old Germanic to today's.
   - Its journey, one step at a time: each step moves the map to its year and place, and to what was spoken at home, at court or
@@ -2038,7 +2043,10 @@ provinces (public domain). Before the censuses the shares are estimates. The lan
 (`tree.json`, v0.109.0) are checked by the same script; each page names its sources. The words' journeys, the exchanges between
 languages and the texts through the ages (`trips/`, `gifts/`, `texts/`, v0.110.0) are checked by
 `scripts/data/tongues/build-trips.mjs`, whose rules are in `TRIPS.md`: words and first dates from the etymological dictionaries
-each one names (Corominas, TLFi, DWDS, Treccani, SAOB, Etymonline and others), and texts letter by letter from editions.
+each one names (Corominas, TLFi, DWDS, Treccani, SAOB, Etymonline and others), and texts letter by letter from editions. The
+Americas (v0.111.0) follow, besides, today's censuses (the American Community Survey, Statistics Canada, INEGI, IBGE, INEI, INE
+and others), the colonial counts and grammars, and what each people publishes about its own language; what was spoken before the
+first written witness is what linguists and archaeologists conclude, and `unknown` where they cannot.
 
 **Myths and legends** (`scripts/data/legends/build-legends.mjs` builds `public/data/legends/`, v0.103.0; the format and the
 rules are in `scripts/data/legends/README.md`): written for this app, one file per part of the world, from the old texts,
