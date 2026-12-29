@@ -1,4 +1,6 @@
 :root {
+  /* The scroll bars and the browser's own controls follow the app's theme, not the computer's. */
+  color-scheme: dark;
   --bg: #050b18;
   --glass: rgba(14, 24, 44, 0.72);
   --glass-strong: rgba(14, 24, 44, 0.9);
@@ -61,6 +63,7 @@
   --hue-me: #9fb2cf;
 }
 :root[data-theme='light'] {
+  color-scheme: light;
   --bg: #efebe2;
   --glass: rgba(255, 255, 255, 0.78);
   --glass-strong: rgba(255, 255, 255, 0.95);
@@ -420,7 +423,9 @@ a.cr-lic { color: var(--accent); }
 .lg-html .lg-row { font-size: var(--fs-sm); margin: 2px 0; }
 
 /* ---------- country card */
-.country-card { position: absolute; right: calc(64px + var(--safe-r)); top: calc(70px + var(--safe-t)); width: min(340px, calc(100vw - 24px)); max-height: calc(100vh - 190px); overflow-y: auto; border-radius: var(--radius); padding: 16px; animation: pop .18s ease-out; }
+.country-card { position: absolute; right: calc(64px + var(--safe-r)); top: calc(70px + var(--safe-t)); width: min(340px, calc(100vw - 24px)); max-height: calc(100vh - 190px); overflow-y: auto; scrollbar-width: thin; border-radius: var(--radius); padding: 16px; background: var(--glass-strong); animation: pop .18s ease-out; }
+/* The time bar is as wide as the space beside the card on most computers: the card ends above it (v0.113.0). */
+@media (min-width: 721px) and (max-width: 1700px) { html:has(.timebar:not([hidden])) .country-card { max-height: calc(100vh - 306px); } }
 @keyframes pop { from { opacity: 0; transform: translateY(6px) scale(.98); } }
 @keyframes fade-in { from { opacity: 0; } }
 .card-close { position: absolute; top: 8px; right: 8px; }
@@ -447,10 +452,16 @@ a.cr-lic { color: var(--accent); }
 .card-sub { font-size: var(--fs-sm); color: var(--muted); margin-top: 2px; }
 .rows { margin-top: 12px; display: flex; flex-direction: column; gap: 1px; }
 .rows + .rows { border-top: 1px solid var(--line); padding-top: 10px; }
-.row { display: grid; grid-template-columns: 22px auto 1fr; gap: 8px; align-items: baseline; padding: 4px 0; font-size: var(--fs-md); }
-.row-icon { text-align: center; }
-.row-label { color: var(--muted); white-space: nowrap; }
-.row-value { text-align: right; font-weight: 650; word-break: break-word; }
+/* A short value ends its label's line; one that doesn't fit there goes under it, from the same edge (v0.113.0). */
+.row { position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; column-gap: 12px; padding: 4px 0 4px 30px; font-size: var(--fs-md); line-height: 1.35; }
+.row-icon { position: absolute; left: 0; width: 22px; text-align: center; }
+.row-label { color: var(--muted); overflow-wrap: anywhere; min-width: 0; }
+.row-value { font-weight: 650; overflow-wrap: anywhere; min-width: 0; }
+.row-value.text { font-weight: 400; }
+.row-more { flex: 0 0 100%; font-size: var(--fs-sm); color: var(--muted); }
+.rows.lined { gap: 0; }
+.rows.lined .row { padding-block: 7px; }
+.rows.lined .row + .row { border-top: 1px solid var(--line); }
 .card-actions { display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap; }
 
 /* ---------- search */
@@ -782,7 +793,8 @@ html.mode-time.mode-story .zoombar { bottom: calc(var(--wb-h, 200px) + 96px + va
    and Android's guidance), without changing how it looks: a small control gets an invisible hit area centred on it.
    Inputs, which cannot have one, are 44 tall. */
 @media (pointer: coarse) {
-  :is(.icon-btn, .brand, .search-btn, .fchip-main, .fchip-x, .fchip.add, .chip, .pill, .seg-btn, .dt-now, .today-remind, .switch, .menu-item, .mw-deck, .tb-play, .plan-star, .sky-place) { position: relative; }
+  /* :where: it never undoes a place of a button's own (a card's ✕ in its corner). */
+  :where(.icon-btn, .brand, .search-btn, .fchip-main, .fchip-x, .fchip.add, .chip, .pill, .seg-btn, .dt-now, .today-remind, .switch, .menu-item, .mw-deck, .tb-play, .plan-star, .sky-place) { position: relative; }
   :is(.icon-btn, .brand, .search-btn, .fchip-main, .fchip-x, .fchip.add, .chip, .pill, .seg-btn, .dt-now, .today-remind, .switch, .menu-item, .mw-deck, .tb-play, .plan-star, .sky-place)::after {
     content: ''; position: absolute; left: 50%; top: 50%; width: max(100%, 44px); height: max(100%, 44px); transform: translate(-50%, -50%);
   }
@@ -1441,8 +1453,6 @@ textarea.trip-input { resize: vertical; }
 .guide-wv { margin-top: 16px; padding: 12px 14px; border-radius: var(--r-md); border: 1px solid var(--line); background: var(--chip); font-size: var(--fs-md); line-height: 1.5; }
 .guide-wv p { margin: 6px 0; }
 .guide-wv-head { font-size: var(--fs-sm); }
-.guide-facts .row { grid-template-columns: 22px minmax(110px, auto) 1fr; }
-.guide-facts .row-value { overflow-wrap: anywhere; }
 .guide-chart { width: 100%; max-width: 460px; height: auto; display: block; margin: 4px 0; }
 .guide-chart .gc-best { fill: rgba(63, 208, 224, 0.13); }
 .guide-chart .gc-rain { fill: #4c8fd6; opacity: .75; }

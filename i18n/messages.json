@@ -1,6 +1,6 @@
 {
  "about": "The app's texts, by their English (scripts/i18n/extract.mjs). A language file, public/data/i18n/<lang>.json, maps each \"en\" (or \"key\", for a text with a context: the same English with another meaning) to its translation; \"es\" is the Spanish, for reference.",
- "count": 10067,
+ "count": 10068,
  "messages": [
   {
    "en": " (below sea level)",
@@ -915,13 +915,6 @@
    "es": ": de {0} a {1} de antigüedad",
    "where": [
     "src/earth/inside.ts:243"
-   ]
-  },
-  {
-   "en": "; who reached 15 lived to about {0}",
-   "es": "; quien llegaba a los 15 vivía hasta unos {0}",
-   "where": [
-    "src/then/lifepast.ts:261"
    ]
   },
   {
@@ -3766,7 +3759,7 @@
    "en": "A year, in 2017 dollars with prices adjusted. Bare survival is about $900.",
    "es": "Al año, en dólares de 2017 ajustados por precios. Sobrevivir apenas cuesta unos 900 dólares.",
    "where": [
-    "src/layers/packs/lifepast.ts:328"
+    "src/layers/packs/lifepast.ts:329"
    ]
   },
   {
@@ -4191,7 +4184,7 @@
    "where": [
     "src/then/cities.ts:167",
     "src/then/cities.ts:210",
-    "src/then/lifepast.ts:275"
+    "src/then/lifepast.ts:277"
    ]
   },
   {
@@ -4219,14 +4212,14 @@
    "en": "About {0} cm",
    "es": "Unos {0} cm",
    "where": [
-    "src/then/lifepast.ts:273"
+    "src/then/lifepast.ts:275"
    ]
   },
   {
    "en": "About {0} in 100",
    "es": "Unos {0} de cada 100",
    "where": [
-    "src/then/lifepast.ts:264"
+    "src/then/lifepast.ts:266"
    ]
   },
   {
@@ -4261,14 +4254,14 @@
    "en": "About {0}%",
    "es": "Cerca del {0} %",
    "where": [
-    "src/then/lifepast.ts:271"
+    "src/then/lifepast.ts:273"
    ]
   },
   {
    "en": "About {0}% of the people",
    "es": "Cerca del {0} % de la gente",
    "where": [
-    "src/then/lifepast.ts:272"
+    "src/then/lifepast.ts:274"
    ]
   },
   {
@@ -6018,7 +6011,7 @@
    "en": "Ancient",
    "es": "Antigüedad",
    "where": [
-    "src/modes/history.ts:35",
+    "src/modes/history.ts:36",
     "src/then/when.ts:192"
    ]
   },
@@ -6502,14 +6495,14 @@
    "en": "Appeared",
    "es": "Aparecen",
    "where": [
-    "src/modes/history.ts:422"
+    "src/modes/history.ts:424"
    ]
   },
   {
    "en": "Approx. area",
    "es": "Superficie aprox.",
    "where": [
-    "src/modes/history.ts:380"
+    "src/modes/history.ts:382"
    ]
   },
   {
@@ -8738,7 +8731,7 @@
    "en": "Beliefs",
    "es": "Creencias",
    "where": [
-    "src/then/lifepast.ts:270"
+    "src/then/lifepast.ts:272"
    ]
   },
   {
@@ -9451,7 +9444,7 @@
    "en": "Border precision",
    "es": "Precisión de la frontera",
    "where": [
-    "src/modes/history.ts:381"
+    "src/modes/history.ts:383"
    ]
   },
   {
@@ -9476,8 +9469,8 @@
    "es": "Fronteras en el tiempo",
    "where": [
     "src/app/i18n.ts:177",
-    "src/modes/history.ts:60",
-    "src/modes/history.ts:196"
+    "src/modes/history.ts:61",
+    "src/modes/history.ts:197"
    ]
   },
   {
@@ -11559,7 +11552,7 @@
    "en": "Children dying before 5",
    "es": "Niños que morían antes de los 5",
    "where": [
-    "src/then/lifepast.ts:264"
+    "src/then/lifepast.ts:266"
    ]
   },
   {
@@ -12623,7 +12616,7 @@
    "en": "Compare with where I am",
    "es": "Comparar con dónde estoy",
    "where": [
-    "src/layers/packs/lifepast.ts:169"
+    "src/layers/packs/lifepast.ts:170"
    ]
   },
   {
@@ -13131,7 +13124,7 @@
    "en": "Could read",
    "es": "Sabían leer",
    "where": [
-    "src/then/lifepast.ts:271"
+    "src/then/lifepast.ts:273"
    ]
   },
   {
@@ -14929,7 +14922,7 @@
    "en": "Disappeared",
    "es": "Desaparecen",
    "where": [
-    "src/modes/history.ts:423"
+    "src/modes/history.ts:425"
    ]
   },
   {
@@ -15663,7 +15656,7 @@
    "en": "Each colour is one polity; colours stay the same over time.",
    "es": "Cada color es una entidad política; los colores se mantienen en el tiempo.",
    "where": [
-    "src/modes/history.ts:68"
+    "src/modes/history.ts:69"
    ]
   },
   {
@@ -15912,7 +15905,7 @@
    "en": "Early modern",
    "es": "Edad Moderna",
    "where": [
-    "src/modes/history.ts:37",
+    "src/modes/history.ts:38",
     "src/then/when.ts:194"
    ]
   },
@@ -16630,7 +16623,7 @@
    "en": "Enslaved or serfs",
    "es": "Esclavos o siervos",
    "where": [
-    "src/then/lifepast.ts:272"
+    "src/then/lifepast.ts:274"
    ]
   },
   {
@@ -19338,7 +19331,7 @@
    "en": "Formerly",
    "es": "Antes",
    "where": [
-    "src/modes/history.ts:376"
+    "src/modes/history.ts:377"
    ]
   },
   {
@@ -19616,7 +19609,7 @@
    "en": "From 1800, elections and rights by Regimes of the World (V-Dem), for places without a written history here.",
    "es": "Desde 1800, elecciones y derechos según Regimes of the World (V-Dem), para los lugares sin una historia escrita aquí.",
    "where": [
-    "src/layers/packs/lifepast.ts:336"
+    "src/layers/packs/lifepast.ts:337"
    ]
   },
   {
@@ -20476,7 +20469,7 @@
    "en": "Gapminder (life expectancy, income, children), {0}",
    "es": "Gapminder (esperanza de vida, ingreso, niños), {0}",
    "where": [
-    "src/then/lifepast.ts:284"
+    "src/then/lifepast.ts:286"
    ]
   },
   {
@@ -20865,14 +20858,14 @@
    "en": "Go back in time and see how people lived: where you would have wanted to live, life expectancy, income, what people ate, who ruled and what languages they spoke, compared with home today.",
    "es": "Retrocede en el tiempo y mira cómo vivía la gente: dónde habrías querido vivir, la esperanza de vida, el ingreso, qué se comía, quién gobernaba y qué lenguas se hablaban, comparado con tu país hoy.",
    "where": [
-    "src/layers/packs/lifepast.ts:204"
+    "src/layers/packs/lifepast.ts:205"
    ]
   },
   {
    "en": "Go back in time to see what people ate in each place.",
    "es": "Retrocede en el tiempo para ver qué se comía en cada lugar.",
    "where": [
-    "src/layers/packs/lifepast.ts:281"
+    "src/layers/packs/lifepast.ts:282"
    ]
   },
   {
@@ -21171,15 +21164,15 @@
    "en": "Government",
    "es": "Gobierno",
    "where": [
-    "src/layers/packs/lifepast.ts:197",
-    "src/then/lifepast.ts:268"
+    "src/layers/packs/lifepast.ts:198",
+    "src/then/lifepast.ts:270"
    ]
   },
   {
    "en": "Government, {0}",
    "es": "Gobierno, {0}",
    "where": [
-    "src/layers/packs/lifepast.ts:334"
+    "src/layers/packs/lifepast.ts:335"
    ]
   },
   {
@@ -21474,7 +21467,7 @@
    "en": "Grew",
    "es": "Crecen",
    "where": [
-    "src/modes/history.ts:424"
+    "src/modes/history.ts:426"
    ]
   },
   {
@@ -22144,7 +22137,7 @@
    "en": "Height of men",
    "es": "Estatura de los hombres",
    "where": [
-    "src/then/lifepast.ts:273"
+    "src/then/lifepast.ts:275"
    ]
   },
   {
@@ -22598,14 +22591,14 @@
    "en": "Historical borders",
    "es": "Fronteras históricas",
    "where": [
-    "src/modes/history.ts:67"
+    "src/modes/history.ts:68"
    ]
   },
   {
    "en": "Historical political borders.",
    "es": "Fronteras políticas históricas.",
    "where": [
-    "src/modes/history.ts:61"
+    "src/modes/history.ts:62"
    ]
   },
   {
@@ -23379,7 +23372,7 @@
    "en": "How people lived in each place of the date’s map",
    "es": "Cómo vivía la gente en cada lugar del mapa de la fecha",
    "where": [
-    "src/layers/packs/lifepast.ts:207"
+    "src/layers/packs/lifepast.ts:208"
    ]
   },
   {
@@ -24650,7 +24643,7 @@
    "en": "In between",
    "es": "En medio",
    "where": [
-    "src/layers/packs/lifepast.ts:313"
+    "src/layers/packs/lifepast.ts:314"
    ]
   },
   {
@@ -25555,14 +25548,14 @@
    "en": "Income per person",
    "es": "Ingreso por persona",
    "where": [
-    "src/then/lifepast.ts:265"
+    "src/then/lifepast.ts:267"
    ]
   },
   {
    "en": "Income per person, {0}",
    "es": "Ingreso por persona, {0}",
    "where": [
-    "src/layers/packs/lifepast.ts:326"
+    "src/layers/packs/lifepast.ts:327"
    ]
   },
   {
@@ -26545,7 +26538,7 @@
    "es": "Sus costumbres, y quién habrías sido",
    "where": [
     "src/customs/past-layer.ts:34",
-    "src/layers/packs/lifepast.ts:173"
+    "src/layers/packs/lifepast.ts:174"
    ]
   },
   {
@@ -27917,7 +27910,7 @@
    "en": "Language families, {0}",
    "es": "Familias de lenguas, {0}",
    "where": [
-    "src/layers/packs/lifepast.ts:338"
+    "src/layers/packs/lifepast.ts:339"
    ]
   },
   {
@@ -27949,7 +27942,7 @@
     "src/fill/fill.ts:57",
     "src/guide/guide.ts:608",
     "src/layers/packs/facts.ts:108",
-    "src/layers/packs/lifepast.ts:198"
+    "src/layers/packs/lifepast.ts:199"
    ]
   },
   {
@@ -28682,7 +28675,7 @@
    "en": "Life expectancy",
    "es": "Esperanza de vida",
    "where": [
-    "src/layers/packs/lifepast.ts:194",
+    "src/layers/packs/lifepast.ts:195",
     "src/tools/tools.ts:185"
    ]
   },
@@ -28697,7 +28690,7 @@
    "en": "Life expectancy at birth, {0}",
    "es": "Esperanza de vida al nacer, {0}",
    "where": [
-    "src/layers/packs/lifepast.ts:319"
+    "src/layers/packs/lifepast.ts:320"
    ]
   },
   {
@@ -28711,22 +28704,22 @@
    "en": "Life expectancy, income, freedom, reading and peace together, out of 100. Tap a place to compare it with home.",
    "es": "La esperanza de vida, el ingreso, la libertad, la lectura y la paz juntas, sobre 100. Toca un lugar para compararlo con tu país.",
    "where": [
-    "src/layers/packs/lifepast.ts:314"
+    "src/layers/packs/lifepast.ts:315"
    ]
   },
   {
    "en": "Life in the past",
    "es": "La vida en el pasado",
    "where": [
-    "src/layers/packs/lifepast.ts:203",
-    "src/layers/packs/lifepast.ts:270"
+    "src/layers/packs/lifepast.ts:204",
+    "src/layers/packs/lifepast.ts:271"
    ]
   },
   {
    "en": "Life in {0}",
    "es": "La vida en {0}",
    "where": [
-    "src/layers/packs/lifepast.ts:178"
+    "src/layers/packs/lifepast.ts:179"
    ]
   },
   {
@@ -31647,7 +31640,7 @@
    "es": "Edad Media",
    "where": [
     "src/app/i18n.ts:190",
-    "src/modes/history.ts:36",
+    "src/modes/history.ts:37",
     "src/then/when.ts:193"
    ]
   },
@@ -31866,7 +31859,7 @@
    "en": "Modern",
    "es": "Edad Contemporánea",
    "where": [
-    "src/modes/history.ts:38",
+    "src/modes/history.ts:39",
     "src/then/when.ts:195"
    ]
   },
@@ -32306,7 +32299,7 @@
    "en": "Most of the gap with today is children: many died before 5. Those who grew up often lived into their 50s or 60s.",
    "es": "Casi toda la diferencia con hoy son los niños: muchos morían antes de los 5. Quienes crecían solían vivir hasta los 50 o 60.",
    "where": [
-    "src/layers/packs/lifepast.ts:321"
+    "src/layers/packs/lifepast.ts:322"
    ]
   },
   {
@@ -34097,7 +34090,7 @@
    "en": "No big changes.",
    "es": "Sin cambios grandes.",
    "where": [
-    "src/modes/history.ts:435"
+    "src/modes/history.ts:437"
    ]
   },
   {
@@ -35683,6 +35676,13 @@
    ]
   },
   {
+   "en": "Number {0} of {1} places in {2}",
+   "es": "El número {0} de {1} lugares en {2}",
+   "where": [
+    "src/layers/packs/lifepast.ts:164"
+   ]
+  },
+  {
    "en": "Numbers and dates as on your phone: {0}",
    "es": "Números y fechas como en tu teléfono: {0}",
    "where": [
@@ -35973,7 +35973,7 @@
    "en": "Older borders are approximate.",
    "es": "Las fronteras antiguas son aproximadas.",
    "where": [
-    "src/modes/history.ts:69"
+    "src/modes/history.ts:70"
    ]
   },
   {
@@ -36505,7 +36505,7 @@
    "en": "On the maps",
    "es": "En los mapas",
    "where": [
-    "src/modes/history.ts:379"
+    "src/modes/history.ts:381"
    ]
   },
   {
@@ -38295,7 +38295,7 @@
    "es": "Parte de",
    "where": [
     "src/app/i18n.ts:96",
-    "src/modes/history.ts:378"
+    "src/modes/history.ts:380"
    ]
   },
   {
@@ -38522,7 +38522,7 @@
     "src/fill/fill.ts:59",
     "src/guide/guide.ts:50",
     "src/layers/packs/heritage.ts:554",
-    "src/then/lifepast.ts:275",
+    "src/then/lifepast.ts:277",
     "src/then/machine.ts:968"
    ]
   },
@@ -40163,7 +40163,7 @@
    "es": "Prehistoria",
    "where": [
     "src/app/i18n.ts:188",
-    "src/modes/history.ts:34",
+    "src/modes/history.ts:35",
     "src/then/when.ts:191"
    ]
   },
@@ -41416,7 +41416,7 @@
    "en": "Renamed",
    "es": "Cambian de nombre",
    "where": [
-    "src/modes/history.ts:433"
+    "src/modes/history.ts:435"
    ]
   },
   {
@@ -42127,7 +42127,7 @@
    "en": "Rough estimates. Sources: {0}",
    "es": "Estimaciones aproximadas. Fuentes: {0}",
    "where": [
-    "src/layers/packs/lifepast.ts:176"
+    "src/layers/packs/lifepast.ts:177"
    ]
   },
   {
@@ -44627,7 +44627,7 @@
    "en": "Shrank",
    "es": "Se reducen",
    "where": [
-    "src/modes/history.ts:425"
+    "src/modes/history.ts:427"
    ]
   },
   {
@@ -46338,7 +46338,7 @@
    "en": "Standard of living",
    "es": "Nivel de vida",
    "where": [
-    "src/layers/packs/lifepast.ts:195"
+    "src/layers/packs/lifepast.ts:196"
    ]
   },
   {
@@ -47691,7 +47691,7 @@
    "en": "Tap a place for who ruled and how.",
    "es": "Toca un lugar para ver quién gobernaba y cómo.",
    "where": [
-    "src/layers/packs/lifepast.ts:336"
+    "src/layers/packs/lifepast.ts:337"
    ]
   },
   {
@@ -51136,7 +51136,7 @@
    "en": "The best places then",
    "es": "Los mejores lugares entonces",
    "where": [
-    "src/layers/packs/lifepast.ts:313"
+    "src/layers/packs/lifepast.ts:314"
    ]
   },
   {
@@ -51994,7 +51994,7 @@
    "en": "The family of the language most people spoke. Tap a place for the languages themselves.",
    "es": "La familia de la lengua que hablaba la mayoría. Toca un lugar para ver las lenguas.",
    "where": [
-    "src/layers/packs/lifepast.ts:339"
+    "src/layers/packs/lifepast.ts:340"
    ]
   },
   {
@@ -52758,7 +52758,7 @@
    "en": "The hardest places then",
    "es": "Los lugares más duros entonces",
    "where": [
-    "src/layers/packs/lifepast.ts:313"
+    "src/layers/packs/lifepast.ts:314"
    ]
   },
   {
@@ -53393,7 +53393,7 @@
    "en": "The main food of most people. Tap a place for what was on the table.",
    "es": "El alimento principal de la mayoría. Toca un lugar para ver qué había en la mesa.",
    "where": [
-    "src/layers/packs/lifepast.ts:332"
+    "src/layers/packs/lifepast.ts:333"
    ]
   },
   {
@@ -54465,7 +54465,7 @@
    "en": "The score weighs life expectancy (35%), income (30%), freedom from slavery and serfdom (15%), reading (10%) and peace (10%).",
    "es": "La puntuación pondera la esperanza de vida (35 %), el ingreso (30 %), la libertad frente a la esclavitud y la servidumbre (15 %), la lectura (10 %) y la paz (10 %).",
    "where": [
-    "src/layers/packs/lifepast.ts:177"
+    "src/layers/packs/lifepast.ts:178"
    ]
   },
   {
@@ -56385,7 +56385,7 @@
    "en": "This filter shows the places of the border maps, from 10,000 BC.",
    "es": "Este filtro muestra los lugares de los mapas de fronteras, desde el 10 000 a. C.",
    "where": [
-    "src/layers/packs/lifepast.ts:285"
+    "src/layers/packs/lifepast.ts:286"
    ]
   },
   {
@@ -56475,7 +56475,7 @@
    "en": "This is the first map.",
    "es": "Este es el primer mapa.",
    "where": [
-    "src/modes/history.ts:403"
+    "src/modes/history.ts:405"
    ]
   },
   {
@@ -56774,6 +56774,13 @@
    "es": "Los que le deben algo, o esperan deberle, vienen a saludarlo. Quiere ser edil, uno de los dos hombres que cuidan de las calles, los mercados y los edificios públicos. Para eso hay que ser ciudadano, nacido libre y tener al menos 25 años.",
    "where": [
     "src/city3d/life-texts.ts:58"
+   ]
+  },
+  {
+   "en": "Those who reached 15 lived to about {0}",
+   "es": "Quien llegaba a los 15 vivía hasta unos {0}",
+   "where": [
+    "src/then/lifepast.ts:263"
    ]
   },
   {
@@ -57467,7 +57474,7 @@
    "en": "Today, by country. Go back in time to see how people lived then, and where you would have wanted to live.",
    "es": "Hoy, por país. Retrocede en el tiempo para ver cómo vivía la gente entonces y dónde habrías querido vivir.",
    "where": [
-    "src/layers/packs/lifepast.ts:280"
+    "src/layers/packs/lifepast.ts:281"
    ]
   },
   {
@@ -58877,7 +58884,7 @@
    "en": "Under",
    "es": "Bajo",
    "where": [
-    "src/modes/history.ts:377"
+    "src/modes/history.ts:378"
    ]
   },
   {
@@ -60929,16 +60936,16 @@
    "en": "What people ate",
    "es": "Qué se comía",
    "where": [
-    "src/layers/packs/lifepast.ts:196",
-    "src/layers/packs/lifepast.ts:281",
-    "src/then/lifepast.ts:266"
+    "src/layers/packs/lifepast.ts:197",
+    "src/layers/packs/lifepast.ts:282",
+    "src/then/lifepast.ts:268"
    ]
   },
   {
    "en": "What people ate in {0}",
    "es": "Qué se comía en {0}",
    "where": [
-    "src/layers/packs/lifepast.ts:331"
+    "src/layers/packs/lifepast.ts:332"
    ]
   },
   {
@@ -61480,7 +61487,7 @@
    "en": "Where I would want to live",
    "es": "Dónde querría vivir",
    "where": [
-    "src/layers/packs/lifepast.ts:193"
+    "src/layers/packs/lifepast.ts:194"
    ]
   },
   {
@@ -62125,7 +62132,7 @@
    "en": "Where life is best today",
    "es": "Dónde se vive mejor hoy",
    "where": [
-    "src/layers/packs/lifepast.ts:312"
+    "src/layers/packs/lifepast.ts:313"
    ]
   },
   {
@@ -62524,7 +62531,7 @@
    "en": "Where you would want to live in {0}",
    "es": "Dónde querrías vivir en {0}",
    "where": [
-    "src/layers/packs/lifepast.ts:312"
+    "src/layers/packs/lifepast.ts:313"
    ]
   },
   {
@@ -64265,7 +64272,7 @@
    "es": "Las mujeres",
    "where": [
     "src/city3d/ostia-quiz.ts:57",
-    "src/then/lifepast.ts:274"
+    "src/then/lifepast.ts:276"
    ]
   },
   {
@@ -66078,7 +66085,7 @@
    "en": "approximate",
    "es": "aproximada",
    "where": [
-    "src/modes/history.ts:381"
+    "src/modes/history.ts:383"
    ]
   },
   {
@@ -67742,7 +67749,7 @@
    "en": "moderate",
    "es": "moderada",
    "where": [
-    "src/modes/history.ts:381"
+    "src/modes/history.ts:383"
    ]
   },
   {
@@ -68216,7 +68223,7 @@
    "en": "recognised",
    "es": "reconocida",
    "where": [
-    "src/modes/history.ts:381"
+    "src/modes/history.ts:383"
    ]
   },
   {
@@ -68772,7 +68779,7 @@
    "where": [
     "src/app/i18n.ts:240",
     "src/deeptime/deeptime.ts:341",
-    "src/layers/packs/lifepast.ts:301",
+    "src/layers/packs/lifepast.ts:302",
     "src/master/master.ts:968",
     "src/religions/panel.ts:244"
    ]
@@ -70413,7 +70420,7 @@
    "en": "{0} maps",
    "es": "{0} mapas",
    "where": [
-    "src/modes/history.ts:197"
+    "src/modes/history.ts:198"
    ]
   },
   {
@@ -70753,8 +70760,8 @@
    ]
   },
   {
-   "en": "{0} out of 100: number {1} of {2} places in {3}",
-   "es": "{0} de 100: el número {1} de {2} lugares en {3}",
+   "en": "{0} out of 100",
+   "es": "{0} de 100",
    "where": [
     "src/layers/packs/lifepast.ts:164"
    ]
@@ -71126,15 +71133,15 @@
    "en": "{0} today: {1}",
    "es": "{0} hoy: {1}",
    "where": [
-    "src/layers/packs/lifepast.ts:164",
-    "src/then/lifepast.ts:259"
+    "src/layers/packs/lifepast.ts:165",
+    "src/then/lifepast.ts:260"
    ]
   },
   {
    "en": "{0} today: {1}.",
    "es": "{0} hoy: {1}.",
    "where": [
-    "src/layers/packs/lifepast.ts:303"
+    "src/layers/packs/lifepast.ts:304"
    ]
   },
   {
@@ -71223,9 +71230,9 @@
    "where": [
     "src/deeptime/deeptime.ts:93",
     "src/green/data.ts:124",
-    "src/layers/packs/lifepast.ts:320",
     "src/layers/packs/lifepast.ts:321",
-    "src/then/lifepast.ts:262"
+    "src/layers/packs/lifepast.ts:322",
+    "src/then/lifepast.ts:264"
    ]
   },
   {
@@ -71256,7 +71263,7 @@
    "en": "{0} yrs",
    "es": "{0} años",
    "where": [
-    "src/layers/packs/lifepast.ts:261"
+    "src/layers/packs/lifepast.ts:262"
    ]
   },
   {

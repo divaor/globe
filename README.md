@@ -414,6 +414,8 @@ A backup made as Atlas Globe still opens.
     of 118 places in 1500"). Hand-written profiles of the cultures of the past (life expectancy, income in Maddison
     Project dollars, food, government, languages) and, from 1800, Gapminder's numbers by today's countries under each
     polity and Regimes of the World's governments.
+  - **The panel of a place (v0.113.0):** a short answer ends its label's line; a long one goes under it, across the
+    panel; what goes with it (the same at home today) on a smaller line of its own.
   - **Play with time (v0.67.0):**
     - **The world when you were born** (The world then, 🌍): give your year (1900 to today, kept on this device only,
       with Forget my year) and the date goes there: "The world in 1985, the year you were born", with "Since you were

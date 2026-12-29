@@ -227,7 +227,7 @@ export class AddonPlayer {
     peek.addEventListener('click', () => { q.peek = !q.peek; this.render(); });
     const close = h('button', { type: 'button', class: 'icon-btn sm', 'aria-label': t('close') }, icon(X, 16));
     close.addEventListener('click', () => void this.stopQuiz());
-    // The quiz's music (v0.59.0), when it has some: the same switch as the tours'.
+    // The quiz's music (v0.59.0), when it has some: the background music's own switch.
     let music: HTMLElement | null = null;
     if (soundtrack.has) {
       const on = bgWanted();
