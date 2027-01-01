@@ -27,6 +27,7 @@ the app before Phase 3.
 | 4. Countryside and farming | Vineyards, olive groves, gardens, farm villas, the river port, the farming year | In four steps, all on the website: the shore, the river and the harbour (PR #148), the fields (PR #149), the villas and tombs (PR #153), people at work and the farming year (PR #155) | After v0.87.0 |
 | 5. Tours and finishing | Guided tours, a quiz, How sure polished, smaller phone apps | In two steps, both on the website: the tours and the smaller apps (PR #157), the quiz, How sure are we? and mending (PR #159) | After v0.91.0 |
 | 6. The second city | Ostia, Rome's port, around AD 200: apartment blocks, warehouses, the river and the shore | Four steps, the first three on the website: the ground plan with the river and the coast (PR #160), the buildings (PR #161), streets, shops, rooms and walking (PR #165); the fourth, people, ships, carts, lamps and sound, is built | |
+| 7. A third city | Tenochtitlan in 1519: an island city of canals, gardens and temples | Checked on 2027-01-01, nothing built; waiting for Diego's decisions | |
 
 Every shipped release went out on 2026-12-08:
 
@@ -1691,6 +1692,76 @@ Three things Diego found in Ostia on a phone; two of them were in Pompeii too.
 
 **Not perfect:** in some places the pavements in the towns' data run along a house wall or just inside it, and people walk half in the wall there: about 2% of all steps in Ostia, 1% in Pompeii. That is older than this.
 
+## Phase 7: a third city, Tenochtitlan (agreed 2027-01-01; step 1 built)
+
+**The idea:** the capital of the Mexica (Aztecs) in 1519, on its island in Lake Texcoco, with its twin Tlatelolco. It is the city whose
+reconstruction set the look (see [the photoreal look](#the-photoreal-look)), and the first one here that isn't Roman.
+
+### What there is to build from
+
+| What | Source | Licence | What it is good for |
+|---|---|---|---|
+| The island, its shore, the main canals, streets and causeways, the aqueducts, the four quarters, the palaces, over today's streets | [Hanns J. Prem's plan](https://commons.wikimedia.org/wiki/File:Tenochtitlan_solo.png), by a scholar of ancient Mexico, 2009 | CC BY-SA 3.0 | **The base.** Today's streets lie under it, so it can be put in its true place. 2,199 × 2,477 px, about 2.6 m of ground to a pixel; its lines are drawn thick, so expect some 10 m either way. 4.0 MB |
+| The lake, its western shore, the causeways to the mainland, the dike, the small islands | [The same author's plan of the lake](https://commons.wikimedia.org/wiki/File:Tenochtitlan_Plano.jpg) | CC BY-SA 3.0 | The surroundings. 0.3 MB |
+| The names and places of some fifty wards | [The same author, after Alfonso Caso (1956)](https://commons.wikimedia.org/wiki/File:Barrios_Tenochtitlan_OSM2.png) | CC BY-SA 3.0 | Names on the map. 2.4 MB |
+| What has been dug out | OpenStreetMap | ODbL | The Great Temple wall by wall with its building stages II to VII marked; some 30 outlines at Tlatelolco; the small windows in the pavement. Little else: the city lies under Mexico City |
+| The mountains round the valley | [INEGI](https://www.inegi.org.mx/inegi/terminos.html) and SRTM, through the [Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/) | Free, with INEGI named and our changes stated | The horizon with Popocatépetl. Not the city's own ground, which has sunk by metres since |
+| How houses, boats, stalls, clothes and reeds can be made | [cdmx-eagle](https://github.com/nim442/cdmx-eagle), the copy on Diego's computer | MIT | Generators for thatch, canoes, market stalls, pots, baskets, cloaks and hair, to be adapted. **Not its plan:** it squeezes the distances and says that it invents the shore and the city |
+
+**To cite, not to trace:** Thomas Kole's [Portrait of Tenochtitlan](https://tenochtitlan.thomaskole.nl/) (its pictures are CC BY 4.0; no plan or model is offered), Calnek's, González
+Aparicio's and Marquina's plans, INAH's reports. The maps of 1524 and about 1550 are old enough to be free, but too rough to measure from.
+
+### What is known, and how well
+
+- **Size:** estimates run from [7.5 km²](https://estudiosamericanos.revistas.csic.es/index.php/estudiosamericanos/article/download/778/773/774) and [9.4 km²](https://dialnet.unirioja.es/descarga/articulo/8205553.pdf) to 13.5 km²; Prem's outline measures about 12 km² (measured here by eye). Pompeii inside its walls has 0.66 km².
+- **People:** from 75,000 to 95,000 (Jiménez Martínez 2022) to 200,000 and more. The app's card says 200,000; the 3D city should give the range.
+- **The sacred precinct:** most often given as 460 × 430 m, by others as 350 to 450 m a side. Sahagún counts 78 buildings; a handful are dug out in part: the Great Temple, the House of the Eagles,
+  the round temple of Ehecatl (about 36 m), the ball court, the great skull rack, the calmecac. Whether a wall went round it is disputed.
+- **The Great Temple:** about 82 m a side and 45 m high in its last stage by one account, 100 × 80 m and 60 m with its two shrines by another. The last stage was pulled down to the floor, so its height is an estimate.
+  It faces west, its axis about 5½° off true ([Šprajc 1999](https://iaps.zrc-sazu.si/sites/default/files/sprajctemplomayor.pdf)).
+- **Causeways:** the one to Iztapalapa was dug through: [15 to 20 m wide on top](https://revistas.inah.gob.mx/index.php/anales/article/view/7238/8081), a canal on each side.
+- **Houses:** plots of 100 to 500 m², one or more small one-room houses round a yard, seldom with a door to the street (Valero de García Lascurain 1990, CC BY 4.0). Moctezuma's palace covered about 2.4 ha.
+- **Not known:** where almost any ordinary house stood. That would be 20,000 plots or more, placed by rule and marked as imagined.
+
+**Not read:** UNAM's pages on the precinct and the city didn't answer (error 503), and INAH's pages on the single buildings couldn't be reached. They come before the precinct is built.
+
+### What carries over from Pompeii and Ostia
+
+- **Carries over:** the viewer, light, sky, water, walking, people's bodies and their days, lanterns, sound, tours, quiz, Compare, How sure are we?, and the download on first opening.
+- **New:** courtyard houses of adobe with flat and thatched roofs; stepped temples; canals as streets, with canoes; raised gardens; dress, hair and tools; tours and texts.
+- **The hard part is the size.** Both towns are made of houses each with a mesh of its own. At 12 km² that can't be downloaded, so the houses have to come from some forty designs drawn again and again, as the trees are now.
+- **No carts and no beasts of burden:** loads went by canoe and on people's backs, so that part of the work falls away.
+
+### Proposed, and agreed on 2027-01-01
+
+1. **When:** autumn 1519, just before the Spaniards arrived on 8 November: the rains over, the maize ripe, the volcanoes clear. No single day is known, so the cards say the date is our choice.
+2. **How much:** the whole island from the air; on foot and by canoe the precinct, the quarter round it, one canal with its gardens, and Tlatelolco with its market.
+3. **Human sacrifice:** told plainly in words on the cards, with what was found and what is disputed. The skull rack stands where it was dug out. No scene of it.
+4. **Today:** the streets of Mexico City as a plan on the ground, with the ruins that can be seen and a few landmarks as plain blocks.
+
+**In six steps:** the ground plan with the lake, causeways and mountains; the houses and gardens; the precinct, palaces and Tlatelolco; streets, canals, walking and canoes; people, market, lamps and sound;
+tour, quiz and people to follow. Steps 1 to 3 are each about the size of an Ostia step or larger.
+
+**Licences to keep apart:** what is traced from Prem's plans stays in a file of its own under CC BY-SA 3.0, apart from OpenStreetMap's data under the ODbL. Mexican law asks for INAH's
+[permit](https://tramites.inah.gob.mx/Descargables/INAH_01_004_A_y_B_REPRODUCCION_MONUMENTOS.pdf) to reproduce monuments for commercial ends; the app earns nothing, so it shouldn't apply, but nothing read speaks of reconstructions. This is a reading of the texts, not legal advice.
+
+### Step 1: the ground plan (built 2027-01-01)
+
+Seen from above only, in autumn 1519 and today: the lake, the island, the causeways, the mountains.
+
+- **1519:** the shore, 31 km of canals, the main streets and the five causeways are Prem's, put in their true place by today's streets under his plan. So are the dike, the aqueduct, the small islands and the
+  squares. The Great Temple (82 m a side, 45 m high with its shrines) and its twin at Tlatelolco stand over their ruins as plain steps, a smaller one in each of the four quarters.
+  Between the streets lie 11,539 house plots on 444 ha and 13,092 garden beds on 1,104 ha, by rule and marked as imagined; the lanes, small canals and 84 wooden bridges too.
+- **Today:** the picture of the streets on the ground, the two dug-out sites, the houses round them as plain blocks, the Cathedral, the Latin American Tower, the Palace of Fine Arts and the Monument to the Revolution.
+- **The mountains** are the real ones, 120 × 107 km at 600 m to a square, with Popocatépetl and Iztaccíhuatl under snow. The lakes beyond Prem's plan are an estimate from the ground's height today.
+- **Cards** in five languages for 28 places and for every kind of ground, 23 names on the map, 11 places to go to. The Great Temple's card tells of the people killed there, and that their number is disputed.
+- **Left out for now** (`sketch` in `cities.ts`): walking, people, tours and sound. It opens at 15:30, when the low sun shows the temples, and the clock doesn't speak of Roman hours.
+- **Its files:** 6.1 MB, which the phone apps read from the website the first time it is opened, as Ostia's. The privacy pages say so.
+- **Licences:** 1519 and today share no mesh. What is traced from Prem is in `scripts/data/city3d/tenochtitlan/prem.ts` (CC BY-SA 3.0), which the app's code never takes in; the meshes, the shore and the picture of 1519
+  made from it are under the same licence, and today's part under the ODbL. `SOURCES.md` and the credits say which is which.
+- **Not known, or not good enough yet:** the causeways' widths (15 to 20 m where one was dug; the others are drawn a little narrower, by guess); how the small canals ran; whether a wall stood round the precinct (none is drawn);
+  the names on the map lie one over the other when seen from low down; the gardens are flat, without plants.
+
 ## Data and permission
 
 - **OpenStreetMap** (© OpenStreetMap contributors, ODbL 1.0) is the source of the plan: walls, buildings with their
@@ -1750,6 +1821,7 @@ Three things Diego found in Ostia on a phone; two of them were in Pompeii too.
 | 19 | The generated files in git: each rebuild of the town adds about 20 MB to the repository's history (257 MB now). Keep them in git, move them to Git LFS, or build them during deployment? Look 2 didn't need a rebuild and adds 10 MB of pictures; nor did Look 3, whose light is in files of its own (11 MB, again at each change of the meshes); still open for the next rebuild | Look 4 |
 | 20 | Where the people's animations come from: a CC0 set (such as Quaternius's), or posed in Blender on MakeHuman's game rig? Answered: neither; `gait.ts` works them out in the app from how the joints turn through a step, so there is nothing to download and every body walks in its own proportions | 3 |
 | 21 | Phones that keep up with the full tier (a flagship holds about 60 fps walking since the ray fix): give it to them, or keep every phone on the light tier? Answered: chosen by each device's measured frame times (`TierWatch`, see Look 1) | Look 1 |
+| 22 | A third city: Tenochtitlan in autumn 1519? How much of it on foot, and how to speak of human sacrifice. Answered on 2027-01-01: yes, as proposed in Phase 7 | 7 |
 
 ## Where the code lives
 
@@ -1778,6 +1850,7 @@ Three things Diego found in Ostia on a phone; two of them were in Pompeii too.
 | `src/city3d/quiz.ts`, `sure.ts` | The quiz's questions; How sure are we? in words (Phase 5) |
 | `src/city3d/ahead.ts` | Today's ruins and Compare made ready while AD 79 is looked at (Phase 5) |
 | `scripts/data/city3d/pompeii/gate.mjs` | The Herculaneum Gate and the water tower (Phase 5) |
+| `scripts/data/city3d/tenochtitlan/`, `src/city3d/site-tenochtitlan.ts`, `scripts/test/tenochtitlan.mjs` | Tenochtitlan's ground plan (Phase 7, step 1): `prem.ts` has the lines of 1519 (CC BY-SA 3.0), `extract.mjs` today's map, `relief.mjs` the mountains, `texts.mjs` the cards, `build-plan.mjs` the meshes and `land.mjs` the pictures of the ground; the lake and the land round it; the check |
 | `scripts/app/lean.mjs`, `src/native/sitefile.ts` | What the phone apps leave out and read from the website when it is asked for |
 | `src/city3d/roles.ts`, `folk-cards.ts` | Who is enslaved, freed or free; what a tap on somebody tells |
 | `src/city3d/hear.ts`, `sound.ts`, `sounds.ts` | What can be heard from where one stands, how it is played, the recordings |

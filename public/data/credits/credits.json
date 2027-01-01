@@ -99,11 +99,11 @@
           "name": "Terrain Tiles",
           "by": "Mapzen (Tilezen), on the AWS Registry of Open Data; heights from USGS 3DEP, SRTM and GMTED2010, NOAA ETOPO1, ArcticDEM (NSF), EU-DEM (Copernicus), Geoscience Australia, Canada (Open Government Licence – Canada), Austria (offene Daten Österreichs), Mexico (INEGI), New Zealand (LINZ), Norway (Kartverket) and the UK Environment Agency",
           "what": {
-            "en": "Close-up heights, downloaded as you zoom in, for the detailed relief, the elevation colours and the 3D view.",
-            "es": "Alturas en detalle, que se descargan al acercar el mapa, para el relieve detallado, los colores de elevación y la vista 3D.",
-            "pt": "Altitudes em detalhe, baixadas quando você aproxima o mapa, para o relevo detalhado, as cores de altitude e a vista 3D.",
-            "fr": "Des altitudes détaillées, téléchargées quand tu zoomes, pour le relief détaillé, les couleurs d’altitude et la vue 3D.",
-            "de": "Genaue Höhen, beim Hineinzoomen geladen, für das detaillierte Relief, die Höhenfarben und die 3D-Ansicht."
+            "en": "Close-up heights, downloaded as you zoom in, for the detailed relief, the elevation colours and 3D; and the mountains in Tenochtitlan in 3D.",
+            "es": "Alturas en detalle, que se descargan al acercar el mapa, para el relieve, los colores de elevación y la vista 3D; y las montañas de Tenochtitlan en 3D.",
+            "pt": "Altitudes em detalhe, baixadas quando você aproxima o mapa, para o relevo, as cores de altitude e a vista 3D; e as montanhas de Tenochtitlán em 3D.",
+            "fr": "Des altitudes détaillées, téléchargées quand tu zoomes, pour le relief, les couleurs et la vue 3D ; et les montagnes de Tenochtitlan en 3D.",
+            "de": "Genaue Höhen, beim Hineinzoomen geladen, für Relief, Höhenfarben und 3D-Ansicht; und die Berge in Tenochtitlan in 3D."
           },
           "licence": "Free to use with attribution",
           "licenceUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
@@ -1056,15 +1056,30 @@
           "url": "https://doi.org/10.1371/journal.pone.0162587"
         },
         {
+          "id": "prem-tenochtitlan",
+          "name": "Plans of Tenochtitlan and its lake",
+          "by": "Hanns J. Prem, on Wikimedia Commons (1998 and 2009)",
+          "what": {
+            "en": "Where the island, canals, causeways and shore lie in Tenochtitlan in 3D, traced from two of his plans; what we made from them has the same licence.",
+            "es": "Dónde están la isla, los canales, las calzadas y la orilla en Tenochtitlan en 3D, según dos de sus planos; lo que hicimos con ellos tiene la misma licencia.",
+            "pt": "Onde ficam a ilha, os canais, as calçadas e a margem em Tenochtitlán em 3D, traçado de duas plantas dele; o que fizemos com elas tem a mesma licença.",
+            "fr": "L’emplacement de l’île, des canaux, des chaussées et de la rive dans Tenochtitlan en 3D, d’après deux de ses plans ; ce qui en est tiré a la même licence.",
+            "de": "Wo Insel, Kanäle, Dammstraßen und Ufer in Tenochtitlan in 3D liegen, nach zwei seiner Pläne; was wir daraus gemacht haben, hat dieselbe Lizenz."
+          },
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "url": "https://commons.wikimedia.org/wiki/File:Tenochtitlan_solo.png"
+        },
+        {
           "id": "openstreetmap",
           "name": "OpenStreetMap",
           "by": "OpenStreetMap contributors",
           "what": {
-            "en": "Its maps of the ruins of Pompeii and Ostia, wall by wall, from which the 3D towns are built.",
-            "es": "Sus mapas de las ruinas de Pompeya y Ostia, muro a muro, con los que se construyen las ciudades en 3D.",
-            "pt": "Seus mapas das ruínas de Pompeia e Óstia, parede por parede, com os quais as cidades em 3D são construídas.",
-            "fr": "Ses cartes des ruines de Pompéi et d’Ostie, mur par mur, d’où sont tirées les villes en 3D.",
-            "de": "Seine Karten der Ruinen von Pompeji und Ostia, Mauer für Mauer, aus denen die 3D-Städte gebaut werden."
+            "en": "Its maps of the ruins of Pompeii and Ostia, wall by wall, from which the 3D towns are built, and today’s streets and houses in Tenochtitlan in 3D.",
+            "es": "Sus mapas de las ruinas de Pompeya y Ostia, muro a muro, con los que se construyen las ciudades en 3D, y lo que hay hoy en Tenochtitlan en 3D.",
+            "pt": "Seus mapas das ruínas de Pompeia e Óstia, parede por parede, com os quais as cidades em 3D são construídas, e o que há hoje em Tenochtitlán em 3D.",
+            "fr": "Ses cartes des ruines de Pompéi et d’Ostie, mur par mur, d’où sont tirées les villes en 3D, et la ville d’aujourd’hui dans Tenochtitlan en 3D.",
+            "de": "Seine Karten der Ruinen von Pompeji und Ostia, Mauer für Mauer, aus denen die 3D-Städte gebaut werden, und das heutige Mexiko-Stadt in Tenochtitlan in 3D."
           },
           "licence": "ODbL 1.0",
           "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",

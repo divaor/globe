@@ -4,6 +4,7 @@ import { L } from '../app/i18n';
 import { REACH } from './fields';
 import { SEA, pompeii, type Epoch, type P2 } from './site';
 import { MAP_OSTIA, SEA_OSTIA, ostia } from './site-ostia';
+import { MAP_TENOCHTITLAN, SEA_TENOCHTITLAN, tenochtitlan } from './site-tenochtitlan';
 
 export interface Site {
   height(x: number, z: number): number; colour(x: number, z: number, y: number): [number, number, number];
@@ -24,8 +25,12 @@ export interface Landscape {
   shoal: { x: number; z: number; w: number; h: number; cell: number; times: Epoch[] };
   /** Whether what grows in rows is on a map of its own (fields.ts). */
   crops: boolean;
-  /** The names on the land, by time (none: both): where, and how high. */
-  labels(): { text: string; at: [number, number, number]; epoch?: Epoch }[];
+  /** A lake, not a sea: no swell and no surf. */
+  calm?: boolean;
+  /** The land and its water go on inside the town's ring (Tenochtitlan, whose canals are the lake itself). */
+  whole?: boolean;
+  /** The names on the land, by time (none: both): where, and how high; from how far off they show, if not from 40 km. */
+  labels(): { text: string; at: [number, number, number]; epoch?: Epoch; far?: number }[];
 }
 
 const POMPEII: Landscape = {
@@ -48,4 +53,16 @@ const OSTIA: Landscape = {
     { text: L('To Rome', 'Hacia Roma'), at: [5000, 10, -3600] }, { text: 'Fiumicino', at: [-4700, 15, -1500], epoch: 'now' },
   ],
 };
-export const landscapeOf = (id: string): Landscape => (id === 'ostia' ? OSTIA : POMPEII);
+const TENOCHTITLAN: Landscape = {
+  site: tenochtitlan, sea: SEA_TENOCHTITLAN, fine: 16, calm: true, whole: true,
+  // The Valley of Mexico with the lakes, and the two volcanoes 60 and 70 km off in the south-east.
+  x: { from: -45000, to: 75000, near: [-6300, 4300], peak: [40000, 63000], step: 550 }, z: { from: -45000, to: 62000, near: [-6600, 6200], peak: [20000, 54000], step: 550 },
+  map: MAP_TENOCHTITLAN, fold: [-6150, -5480, -3800, -1700], shoal: { x: -6300, z: -6600, w: 12600, h: 13200, cell: 30, times: ['then'] }, crops: false,
+  labels: () => [
+    { text: 'Popocatépetl', at: [53300, 3250, 45600], far: 120000 }, { text: 'Iztaccíhuatl', at: [51400, 3100, 28300], far: 120000 },
+    { text: L('Lake Texcoco', 'Lago de Texcoco'), at: [5600, 10, 1900], epoch: 'then' }, { text: L('To Tepeyac', 'Hacia el Tepeyac'), at: [1500, 70, -5700], epoch: 'then' },
+    { text: 'Chapultepec', at: [-5300, 70, 1620] }, { text: 'Iztapalapa', at: [3900, 20, 8700] }, { text: 'Coyoacán', at: [-3600, 20, 9300] }, { text: 'Tlacopan', at: [-5900, 15, -2500], epoch: 'then' }, { text: 'Tacuba', at: [-5900, 15, -2500], epoch: 'now' },
+    { text: 'Azcapotzalco', at: [-5700, 15, -4850] }, { text: 'Cerro de la Estrella', at: [4378, 260, 10107], epoch: 'now' }, { text: 'Huixachtécatl', at: [4378, 260, 10107], epoch: 'then' },
+  ],
+};
+export const landscapeOf = (id: string): Landscape => (id === 'ostia' ? OSTIA : id === 'tenochtitlan' ? TENOCHTITLAN : POMPEII);

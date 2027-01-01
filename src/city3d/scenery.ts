@@ -130,7 +130,7 @@ function terrain(of: Landscape, epoch: Epoch, half: number, ring: P2[] | undefin
   pos.length = col.length = idx.length = 0;
   return {
     mesh: m, sea,
-    town: (x, z) => !!inWall && inRing([x, z], inWall), open: (x, z) => site.shore(x, z) < 0,
+    town: (x, z) => !of.whole && !!inWall && inRing([x, z], inWall), open: (x, z) => site.shore(x, z) < 0,
     at(x, z) {
       const i = cell(xs, x), j = cell(zs, z);
       let u = (x - xs[i]) / (xs[i + 1] - xs[i]), v = (z - zs[j]) / (zs[j + 1] - zs[j]), h: ArrayLike<number> = Y, a = j * nx + i, w = nx;
@@ -220,7 +220,7 @@ function water(of: Landscape, epoch: Epoch, land: Land, time: Node<'float'>, sca
   map.needsUpdate = true;
   const p = positionWorld.xz, st = p.sub(vec2(x0, z0)).div(vec2(w, h)), far = distance(cameraPosition, positionWorld);
   const known = smoothstep(0, 0.02, st.x).mul(smoothstep(0, 0.02, st.y)).mul(smoothstep(1, 0.98, st.x)).mul(smoothstep(1, 0.98, st.y)).mul(times.includes(epoch) ? 1 : 0);
-  const s = texture(map).sample(st), deep = mix(float(4), s.r.mul(4), known), open = mix(float(1), s.g, known);
+  const s = texture(map).sample(st), deep = mix(float(4), s.r.mul(4), known), open = mix(float(of.calm ? 0 : 1), s.g, known);
   // Waves from the west, long ones on the open sea and ripples everywhere, each lower the further off it is seen.
   const wave = (dx: number, dz: number, long: number, high: Node<'float'> | number, fast: number, to: number) => {
     const k = (2 * Math.PI) / long, a = p.x.mul(dx * k).add(p.y.mul(dz * k)).add(time.mul(fast * Math.sqrt(9.8 * k)));
@@ -240,7 +240,7 @@ function water(of: Landscape, epoch: Epoch, land: Land, time: Node<'float'>, sca
   };
   const edge = smoothstep(0.1, 0.02, deep).mul(0.6), foam = max(max(surf(0), surf(0.5)), edge).mul(smoothstep(0.3, 0.75, fine.x.mul(0.6).add(fine.z.mul(0.5)))).mul(open).mul(known).mul(smoothstep(800, 120, far)).mul(0.75);
   m.colorNode = mix(sea, vec3(0.62, 0.65, 0.64), foam);
-  m.roughnessNode = mix(mix(float(0.08), float(0.2), smoothstep(150, 2500, far)), float(0.8), foam);
+  m.roughnessNode = mix(mix(float(of.calm ? 0.13 : 0.08), float(of.calm ? 0.36 : 0.2), smoothstep(150, 2500, far)), float(0.8), foam);
   m.normalNode = transformNormalToView(vec3(slope.x.negate(), 1, slope.y.negate()).normalize());
   const mesh = new THREE.Mesh(new THREE.PlaneGeometry(90000, 90000).rotateX(-Math.PI / 2), m);
   mesh.position.y = SEA[epoch];
@@ -253,7 +253,7 @@ export function scenery(of: Landscape, plan: Plan, ring: P2[] | undefined, light
   const then = terrain(of, 'then', plan.half, ring, clouds, scans), now = terrain(of, 'now', plan.half, ring, clouds, scans);
   const time = uniform(0).setGroup(renderGroup), seas = [water(of, 'then', then, time, scans), water(of, 'now', now, time, scans)];
   const s = sky(light, clouds);
-  const labels = of.labels().map((l) => ({ text: l.text, at: new THREE.Vector3(...l.at), far: 40000, epoch: l.epoch }));
+  const labels = of.labels().map((l) => ({ text: l.text, at: new THREE.Vector3(...l.at), far: l.far ?? 40000, epoch: l.epoch }));
   /** Moves the waves on (s). */
   const waves = (t: number) => { time.value = t % 3600; };
   return { objects: [then.mesh, now.mesh, ...seas, s.mesh] as THREE.Object3D[], sky: s, labels, land: { then, now }, waves };

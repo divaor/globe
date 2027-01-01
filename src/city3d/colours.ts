@@ -1220,6 +1220,66 @@ const colour35 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 
 }, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
 
+const colour37 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
+
+	const seed = vExt.x.div( 255. );
+	const face = vExt.y;
+	const uv = vTuv;
+	const xz = vWPos.xz;
+	const far = smoothstep( 60., 420., distance( camPos, vWPos ) );
+	const c = vec3( .8 ).toVar();
+
+	// A garden plot in the lake in autumn: beds across it (uv.y runs along it, in metres), a crop to each plot: ripe maize, beans and squash,
+	// amaranth, flowers, greens, or dark wet earth. Its banks (face 0), mud and reeds held by stakes.
+
+	const kind = fract( seed.mul( 7.13 ) );
+	const crop = select( kind.lessThan( .4 ), vec3( .56, .5, .25 ), select( kind.lessThan( .6 ), vec3( .33, .43, .18 ), select( kind.lessThan( .7 ), vec3( .47, .25, .2 ), select( kind.lessThan( .76 ), vec3( .74, .52, .2 ), select( kind.lessThan( .9 ), vec3( .42, .52, .25 ), vec3( .33, .27, .19 ) ) ) ) ) );
+	const row = smoothstep( .1, .34, abs( fract( uv.y.div( 1.1 ) ).sub( .5 ) ) );
+	const grown = smoothstep( .28, .5, fbm( xz.mul( .55 ).add( seed.mul( 31. ) ) ) );
+	c.assign( mix( vec3( .3, .24, .17 ), crop.mul( add( .8, mul( .4, vnoise( xz.mul( 3.1 ) ) ) ) ), mix( row, .72, far ).mul( mix( .55, 1., grown ) ) ) );
+	c.assign( mix( c, mix( vec3( .27, .24, .16 ), vec3( .34, .38, .18 ), vnoise( uv.mul( vec2( 1.4, 3. ) ) ) ), step( face, .5 ) ) );
+
+	return srgb( clamp( c, 0., 1. ) );
+
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
+
+const colour38 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
+
+	const seed = vExt.x.div( 255. );
+	const face = vExt.y;
+	const xz = vWPos.xz;
+	const c = vec3( .8 ).toVar();
+
+	// A house's yard: lime plaster, or beaten earth, each plot its own; the edge of its low platform, stones in mud.
+
+	const lime = smoothstep( .45, .6, fract( seed.mul( 5.7 ) ).add( vExt.w.div( 255. ) ) );
+	c.assign( mix( mix( vec3( .56, .46, .35 ), vec3( .65, .55, .42 ), seed ), mix( vec3( .8, .76, .67 ), vec3( .87, .83, .75 ), seed ), lime ) );
+	c.mulAssign( add( .88, mul( .2, fbm( xz.mul( .6 ).add( seed.mul( 19. ) ) ) ) ) );
+	c.assign( mix( c, vec3( .46, .42, .37 ), step( face, .5 ).mul( .8 ) ) );
+
+	return srgb( clamp( c, 0., 1. ) );
+
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
+
+const colour39 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
+
+	const seed = vExt.x.div( 255. );
+	const uv = vTuv;
+	const c = vec3( .8 ).toVar();
+
+	// Walls as the fourth number says: 0 white lime plaster, 1 bare adobe, 2 painted red, 3 painted blue; today's: 4 concrete and grey stone,
+	// 5 the dark red volcanic stone of the old centre, 6 cream, 7 red tiles on a roof, 8 blue glass.
+
+	const k = int( vExt.w.add( .5 ) );
+	const lime = mix( vec3( .84, .81, .74 ), vec3( .91, .88, .82 ), seed );
+	const today = select( k.equal( 4 ), mix( vec3( .55, .54, .51 ), vec3( .7, .68, .64 ), seed ), select( k.equal( 5 ), vec3( .5, .3, .25 ), select( k.equal( 6 ), vec3( .78, .7, .56 ), select( k.equal( 7 ), vec3( .6, .4, .32 ), vec3( .36, .47, .55 ) ) ) ) );
+	c.assign( select( k.equal( 1 ), mix( vec3( .53, .41, .3 ), vec3( .62, .5, .37 ), seed ), select( k.equal( 2 ), vec3( .6, .2, .14 ), select( k.equal( 3 ), vec3( .2, .42, .55 ), select( k.greaterThan( 3 ), today, lime ) ) ) ) );
+	c.mulAssign( add( .9, mul( .16, fbm( uv.mul( .7 ).add( seed.mul( 23. ) ) ) ) ) );
+
+	return srgb( clamp( c, 0., 1. ) );
+
+}, { vExt: 'vec4', vTuv: 'vec2', vWPos: 'vec3', vWNrm: 'vec3', camPos: 'vec3', return: 'vec3' } );
+
 /** Each material's colour, by its number in MATS: AD 79's and, where it differs, today's. */
 export const COLOURS: Record<number, { then: any; now: any }> = {
   0: { then: colour0, now: colour0 },
@@ -1259,4 +1319,7 @@ export const COLOURS: Record<number, { then: any; now: any }> = {
   34: { then: colour34, now: colour34 },
   35: { then: colour35, now: colour35 },
   36: { then: colour36, now: colour36 },
+  37: { then: colour37, now: colour37 },
+  38: { then: colour38, now: colour38 },
+  39: { then: colour39, now: colour39 },
 };

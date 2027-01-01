@@ -2050,6 +2050,11 @@ the website the first time it is opened. `npm run test:ostia` checks it (part of
 Its people come from the same code as Pompeii's: `life.mjs` has the opening hours and lamps, `ostia-work.ts` who works where, `ostia-lives.ts`,
 `ostia-tour.ts` and `ostia-quiz.ts` those to follow, the tour and the quiz (`npm run test:ostia-tour`). Two houses can be climbed: `upstairs.mjs` draws
 their floors, and `tenants.ts` says who lives there and what each does from midnight to midnight (`npm run test:ostia-tenants`).
+**Tenochtitlan in 3D** (Phase 7; `scripts/data/city3d/tenochtitlan/`), so far its ground plan, to fly over: the island in its lake in autumn 1519 and
+Mexico City there today. `extract.mjs` keeps what OpenStreetMap maps, `relief.mjs` the mountains, `build-plan.mjs` makes the plan and `land.mjs` paints the
+ground round it (run these two after a change to `src/city3d/site-tenochtitlan.ts` or `prem.ts`). The shore, canals and causeways of 1519 are
+traced from Hanns J. Prem's plans, under CC BY-SA 3.0: they stay in a file of their own, which only these scripts read, never the app's code. A
+city with `sketch` in `cities.ts` can only be flown over. `npm run test:tenochtitlan` checks it.
 After dark, in both cities, walls stop the light of lanterns and of the lamps upstairs: `lampshade.ts` (`npm run test:lampshade`).
 A new hour is as bright as it should be from its first frame on, whatever is still on its way (`npm run test:flash`).
 People and dogs go round the fountains and water basins in the streets: `detour.ts` (`npm run test:detour`).

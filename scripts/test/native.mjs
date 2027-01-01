@@ -58,10 +58,10 @@ check(/^tiles\/[0-9a-f]{16}\.bin$/.test(a) && a !== b && a === U.tileFile('https
 {
   const L = await import(pathToFileURL(path.join(ROOT, 'scripts/app/lean.mjs')).href);
   const data = path.join(ROOT, 'public/data'), all = L.files(data, 'city3d/'), out = all.filter((f) => L.LEFT_OUT.test(f));
-  const light = JSON.parse(fs.readFileSync(path.join(data, 'city3d/pompeii/light.json'), 'utf8')), due = Object.values(light.dates).reduce((n, d) => n + d.hours.length, 0) * 2, ostia = all.filter((f) => f.startsWith('city3d/ostia/')).length;
+  const light = JSON.parse(fs.readFileSync(path.join(data, 'city3d/pompeii/light.json'), 'utf8')), due = Object.values(light.dates).reduce((n, d) => n + d.hours.length, 0) * 2, [ostia, tenoch] = ['ostia', 'tenochtitlan'].map((c) => all.filter((f) => f.startsWith(`city3d/${c}/`)).length);
   const mb = out.reduce((n, f) => n + fs.statSync(path.join(data, f)).size, 0) / 1e6;
-  check(out.length === due + ostia && due > 0 && ostia >= 4 && all.every((f) => L.LEFT_OUT.test(f) === U.onSite(f)) && !U.onSite('city3d/pompeii/sun-then-10.jpg'),
-    `left to the website: Pompeii's light on its four other dates and all of Ostia, by the same rule on both sides (${out.length} files, ${mb.toFixed(1)} MB)`);
+  check(out.length === due + ostia + tenoch && due > 0 && ostia >= 4 && tenoch >= 4 && all.every((f) => L.LEFT_OUT.test(f) === U.onSite(f)) && !U.onSite('city3d/pompeii/sun-then-10.jpg'),
+    `left to the website: Pompeii's light on its four other dates and all of Ostia and Tenochtitlan, by the same rule on both sides (${out.length} files, ${mb.toFixed(1)} MB)`);
   check(U.siteUrl(out[0], `https://localhost/data/${out[0]}?v=1.2.3&d=abc`) === `https://divaor.github.io/globe/data/${out[0]}?v=1.2.3&d=abc`, 'and read from there by the same address and mark');
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'lean-')), dir = path.join(tmp, 'data/city3d/pompeii');
   fs.mkdirSync(dir, { recursive: true });

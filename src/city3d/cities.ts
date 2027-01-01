@@ -20,6 +20,14 @@ export interface City3DDef {
   /** Made in the shorter way of Phase 6: one file with the town, one with its rooms and one map for walkers, their light in their
    * meshes; one day of the year. */
   bare?: boolean;
+  /** Only its ground plan so far (Phase 7, step 1): looked at from the air; nobody in it, no walking, no sound. */
+  sketch?: boolean;
+  /** Not Roman: the clock without Rome's hours. */
+  hours?: 'plain';
+  /** The hour it opens at; left out: three and a half after sunrise. */
+  hour?: number;
+  /** How far the camera sees (m; left out: 45 km), and how thick the haze is against Pompeii's: thinner where the horizon is far. */
+  sight?: { far: number; haze: number };
   /** Where the camera starts: the point looked at (x east, y north) and how far from it, east, up and south; how far that point may
    * go (west, south, east, north), and how far off the camera. Left out: as for Pompeii. */
   start?: { at: [number, number]; off: [number, number, number] }; reach?: [number, number, number, number]; farthest?: number;
@@ -153,6 +161,19 @@ export const CITIES_3D: City3DDef[] = [{
     // (Not in Go to:) the firemen's yard, before the emperors' shrine; the temple of Serapis; a shop for poultry.
     barracks: { at: [313.8, 320.8], look: [294, 311.6] }, serapis: { at: [-364, -85], look: [-376, -87], up: 0.08 }, poultry: { at: [-243.4, -51.6], look: [-241, -46.4], up: -0.05 },
   },
+}, {
+  id: 'tenochtitlan',
+  name: () => L('Tenochtitlan', 'Tenochtitlan'),
+  area: () => L('The ground plan of the city in the lake, with its canals, gardens and causeways', 'El plano de la ciudad en el lago, con sus canales, chinampas y calzadas'),
+  file: 'city3d/tenochtitlan/city', town: 'city3d/tenochtitlan/city', bare: true, sketch: true, hours: 'plain',
+  // The Great Temple.
+  lat: 19.435, lon: -99.1314,
+  // Autumn 1519: the rains over, the maize ripe, the Spaniards (who came on 8 November, by the calendar of the time) not yet there. No one day is
+  // known, so this one is our choice.
+  day: [1519, 11, 1],
+  then: () => L('autumn 1519', 'otoño de 1519'),
+  // From the north-west, over the lake: the city, the volcanoes behind it.
+  start: { at: [-100, 250], off: [-2250, 820, -2350] }, hour: 15.5, reach: [-6800, -6500, 5500, 6800], farthest: 9000, sight: { far: 120000, haze: 0.42 },
 }];
 
 /** The tours' names (their stories are in tour-texts.ts, which comes with the 3D view). */
@@ -169,7 +190,7 @@ export class Cities3D {
     shell.onBack(() => { if (!this.view) return false; this.close(); return true; }, () => !!this.view);
     // The search: "Pompeii 3D", "walk through Pompeii", "Roman town in 3D".
     shell.search.extra.push((_q, score) => CITIES_3D.flatMap((c) => {
-      const words = [L('{0} in 3D', '{0} en 3D', c.name()), L('Walk through {0}', 'Recorrer {0}', c.name()), L('A Roman town in 3D', 'Una ciudad romana en 3D')];
+      const words = [L('{0} in 3D', '{0} en 3D', c.name()), L('Walk through {0}', 'Recorrer {0}', c.name()), ...(c.hours ? [] : [L('A Roman town in 3D', 'Una ciudad romana en 3D')])];
       const s = Math.max(...words.map(score));
       if (s <= 0) return [];
       return [{ kind: 'place' as const, lon: c.lon, lat: c.lat, label: L('{0} in 3D', '{0} en 3D', c.name()), sub: c.area(), icon: '🏛️', score: s + 8, tag: `🏛️ ${L('3D (preview)', '3D (avance)')}`, pick: () => void this.open(c.id) }];
