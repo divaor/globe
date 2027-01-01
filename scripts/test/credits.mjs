@@ -35,7 +35,7 @@ const REQUIRED = ['id', 'name', 'what', 'licence', 'url'];
 const OPTIONAL = ['by', 'licenceUrl'];
 const MAX = 160;
 /** Licences the screen shows, in the short form; those before the break have a licence text to link to. */
-const WITH_TEXT = ['CC0', 'CC BY 4.0', 'CC BY-SA 4.0', 'CC BY-IGO 3.0', 'CC0 and CC BY 4.0', 'Public domain and CC BY-SA 4.0', 'ODbL 1.0',
+const WITH_TEXT = ['CC0', 'CC BY 4.0', 'CC BY-SA 4.0', 'CC BY-SA 3.0', 'CC BY-IGO 3.0', 'CC0 and CC BY 4.0', 'Public domain and CC BY-SA 4.0', 'ODbL 1.0',
   'ODC-By 1.0', 'CC BY 3.0', 'OGL v3.0', 'OGL – Canada', 'GPL-3.0', 'MIT', 'ISC', 'BSD 3-Clause', 'OFL 1.1', 'Unicode License v3', 'Each file’s own licence', 'Each photo’s own licence'];
 const LICENCES = [...WITH_TEXT, 'Public domain', 'Free to use', 'Free to use with attribution', 'Free to use with citation', 'Cited as a source'];
 
@@ -140,7 +140,7 @@ const KNOWN = [
   'openngc|mattia verga', 'washington double star|us naval observatory', 'international meteor organization', 'astronomy engine|cosinekitty',
   // History and the cards' own sources.
   'historical basemaps', 'ourednik', 'thinkquest', 'gapminder', 'maddison', 'pew research', 'v dem|regimes of the world', 'unesco|world heritage list', 'slavevoyages|trans atlantic slave trade database',
-  'aiello', 'venner', 'salomon', 'unaids', 'fao', 'whoi', 'mbari', 'schmidt ocean institute', 'interridge', 'earth impact database', 'cnsa', 'isro', 'jaxa', 'esa',
+  'aiello', 'venner', 'salomon', 'prem', 'unaids', 'fao', 'whoi', 'mbari', 'schmidt ocean institute', 'interridge', 'earth impact database', 'cnsa', 'isro', 'jaxa', 'esa',
   // Code and fonts that the README and the credit lines name.
   'flag icons|lipiridis', 'noto', 'jigmo',
   // Words, pictures and what is read live.

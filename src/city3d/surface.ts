@@ -239,6 +239,16 @@ const MAKE: Record<string, Make> = {
     const t = g.scan('grass', g.xz), big = g.blotches(g.xz, 17), near = g.blotches(g.xz, 5);
     return { c: stain(paint.mul(t.g), ramp(0.4, 0.95, big.x).mul(0.35), col(0.86, 0.8, 0.6)).mul(mix(0.88, 1.1, near.y)), r: float(1), at: g.xz, s: t.s.mul(1.5) };
   },
+  /** The beds of the lake gardens: wet earth, and leaves over it. */
+  milpa: (g, paint) => {
+    const t = g.scan('earth', g.solid), b = g.scan('grass', g.solid, 1.4), k = ramp(0.35, 0.65, g.blotches(g.xz, 4).x).toVar();
+    return { c: paint.mul(mix(t.g, b.g, k)), r: float(0.96), at: g.solid, s: mix(t.s, b.s.mul(1.5), k) };
+  },
+  patio: (g, paint) => {
+    const t = g.scan('beaten', g.solid), big = g.blotches(g.xz, 7);
+    return { c: stain(paint.mul(mix(vec3(1), t.g, 0.6)), ramp(0.6, 0.95, big.x).mul(0.3), col(0.6, 0.53, 0.44)), r: mix(0.75, 0.95, t.r), at: g.solid, s: t.s.mul(0.6) };
+  },
+  stucco: simple('plaster', { rough: [0.72, 0.94], grain: 0.8, dirt: 0.25 }),
   ruinfloor: (g, paint) => {
     const t = g.scan('beaten', g.xz), e = g.scan('earth', g.xz), k = ramp(0.4, 0.6, g.blotches(g.xz, 5).y).toVar();
     return { c: paint.mul(mix(t.g, e.g, k)), r: float(0.92), at: g.xz, s: mix(t.s, e.s, k) };

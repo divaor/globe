@@ -30,6 +30,7 @@ import type { Port } from './work';
 import { DATES, USUAL, dayHour, townHour, type DateId } from './seasons';
 import { cityFile } from './files';
 import { landscapeOf } from './landscapes';
+import { setValley, type Valley } from './site-tenochtitlan';
 import { fieldsMap, scenery, type Land } from './scenery';
 import { Clouds } from './clouds';
 import { TownLight, VertexLight, type Lamp, type Time } from './townlight';
@@ -113,6 +114,9 @@ export interface Town {
   upper?: NonNullable<Town['houses']>;
   floors?: { host: string; ring: XY[]; floors: { h: number; stairs?: [XY[], number][]; up?: [XY, XY] }[] }[];
   upstairs?: string;
+  /** Of Tenochtitlan (Phase 7): the valley's heights and the lake's shore (site-tenochtitlan.ts), and the causeways and streets with a
+   * name of their own, each with half its width. */
+  valley?: Valley; ways?: { id: string; name: T5; text: T5; today?: T5; note?: T5; half: number; line: XY[] }[];
   /** What grows there, of a city that is still growing (its name changes with it). */
   plants?: string;
 }
@@ -141,7 +145,7 @@ const STREET_MATS = new Set(['paving', 'basalt', 'sidewalk', 'kerb']);
 const OUTSIDE_MATS = new Set(['roof', 'plaster-out', 'ruin', 'ruinfloor', 'meadow', 'tree']);
 /** The kinds of the town's landmarks, drawn in simple forms (v0.83.0). */
 const LANDMARK_KINDS = new Set(['forum', 'temple', 'basilica', 'theatre', 'amphitheatre', 'baths', 'palaestra', 'public', 'water', 'arch', 'quadriporticus', 'palaestra-large', 'gate', 'tower']);
-const GROUND_MATS = new Set(['paving', 'basalt', 'sidewalk', 'stone', 'floor', 'ruinfloor', 'garden', 'marble', 'kerb', 'meadow', 'sand', 'slabs', 'mosaic']);
+const GROUND_MATS = new Set(['paving', 'basalt', 'sidewalk', 'stone', 'floor', 'ruinfloor', 'garden', 'marble', 'kerb', 'meadow', 'sand', 'slabs', 'mosaic', 'milpa', 'patio']);
 export const t5 = (t: T5 | undefined) => {
   const l = lang() as Lang5, s = t ? t[l] ?? t.en : '';
   // (French keeps its semicolons, question marks and quotes on the line of the word they follow.)
@@ -149,7 +153,7 @@ export const t5 = (t: T5 | undefined) => {
 };
 /** The newest kind of file this version of the app can draw (`format` in scripts/data/city3d/ostia/build-plan.mjs): the phone apps
  * read a growing city from the website, which may be ahead of them. */
-const FORMAT = 4, NEWER = 'newer';
+const FORMAT = 5, NEWER = 'newer';
 /** The detailed part of a city that has none. */
 const NO_PLAN: Plan = { origin: [0, 0], angle: 0, half: 0, floor: 0, streets: [], crossings: [], places: [], kinds: {}, shops: [], gardens: [], blocks: [], meshes: [], bin: '' };
 /** "about AD 200" at the start of a line. */
@@ -374,7 +378,7 @@ export class City3DView {
 
   constructor(private app: App, readonly def: City3DDef, private onClosed: () => void) {
     this.sun = this.usual = new SunDay(def.lat, def.lon, ...def.day);
-    this.info.hour = Math.round((this.sun.rise + 3.5) * 4) / 4;
+    this.info.hour = def.hour ?? Math.round((this.sun.rise + 3.5) * 4) / 4;
     this.canvas = h('canvas', { class: 'c3d-canvas' });
     this.status = h('div', { class: 'c3d-status' }, L('Loading the town…', 'Cargando la ciudad…'));
     this.labelsEl = h('div', { class: 'c3d-labels' });
@@ -397,11 +401,12 @@ export class City3DView {
       h('div', { class: 'c3d-split-line' }), h('div', { class: 'c3d-split-knob' }, '⇆'), thenLabel, nowLabel);
     const close = h('button', { type: 'button', class: 'icon-btn c3d-close', 'aria-label': L('Close the 3D view', 'Cerrar la vista 3D') }, icon(X, 20));
     close.addEventListener('click', () => this.close());
-    this.soundEl = h('button', { type: 'button', class: 'icon-btn c3d-sound', hidden: !hasSound() }) as HTMLButtonElement;
+    this.soundEl = h('button', { type: 'button', class: 'icon-btn c3d-sound', hidden: def.sketch || !hasSound() }) as HTMLButtonElement;
     this.soundEl.addEventListener('click', () => this.sound.toggle());
     this.showSound();
     const epochSeg = this.epochSeg = segmented<Epoch>('then', [{ value: 'then', label: first(def.then()) }, { value: 'now', label: L('Today', 'Hoy') }, { value: 'compare', label: L('Compare', 'Comparar') }], (v) => this.setEpoch(v));
     const viewSeg = this.viewSeg = segmented<View>('fly', [{ value: 'fly', label: L('Fly', 'Volar') }, { value: 'walk', label: L('Walk', 'Caminar') }], (v) => this.setView(v));
+    viewSeg.hidden = !!def.sketch;
     // The whole town's landmarks, to fly to (v0.83.0); filled once the town has loaded.
     this.gotoEl = h('select', { class: 'c3d-goto', hidden: true, 'aria-label': L('Go to a place', 'Ir a un lugar') }) as HTMLSelectElement;
     this.gotoEl.addEventListener('change', () => {
@@ -542,11 +547,13 @@ export class City3DView {
     // The photoreal look: the sky lights everything (and shows in what is smooth), the haze is the scene's fogNode
     // (not an old-style fog as well: that would be drawn instead of it on whatever three makes node materials of).
     const light = (this.light = new PhotoLight());
+    if (this.def.sight) { light.haze.value *= this.def.sight.haze; this.camera.far = this.def.sight.far; this.camera.updateProjectionMatrix(); }
     this.scene.environment = light.env;
     (this.scene as unknown as { fogNode: unknown }).fogNode = light.hazeNode();
     this.scene.add(this.sunLight, this.sunLight.target);
     if (this.tier === 'full') this.shade = new Shade(renderer, this.scene, this.camera, this.sunLight, light);
     this.clouds = new Clouds(renderer, light, small || this.tier === 'light');
+    if (town?.valley) setValley(town.valley);
     const land = scenery(landscapeOf(this.def.id), plan, town?.ring, light, this.clouds, this.scans);
     this.sky = land.sky;
     this.land = land.land;
@@ -614,6 +621,7 @@ export class City3DView {
     this.lampShade = new LampShade(renderer, townLight, () => this.meshes.filter((m) => m.layers.isEnabled(THEN)));
     this.shutters = new Shutters([...plan.shops, ...(town?.shops ?? []), ...(town?.boards ?? [])], plan.floor, this.scans, townLight, THEN);
     this.scene.add(this.shutters.mesh);
+    if (this.def.sketch) { this.loop(); void this.fields(); if (!this.closed) this.readyAhead(); return; }
     const people = await import('./people').catch(() => null);
     if (people && !this.closed) void people.addPeople(this);
     if (this.def.bare) {
@@ -910,7 +918,7 @@ export class City3DView {
     const mins = Math.round(this.info.hour * 60), hh = Math.floor(mins / 60), mm = mins % 60;
     const clock = `${hh}:${String(mm).padStart(2, '0')}`;
     const rh = this.sun.romanHour(this.info.hour);
-    this.clockEl.textContent = rh ? L('{0} · Roman hour {1} of 12', '{0} · hora romana {1} de 12', clock, rh)
+    this.clockEl.textContent = rh && this.def.hours === 'plain' ? clock : rh ? L('{0} · Roman hour {1} of 12', '{0} · hora romana {1} de 12', clock, rh)
       : this.info.hour < this.sun.rise ? L('{0} · before sunrise', '{0} · antes de la salida del sol', clock) : L('{0} · after sunset', '{0} · después de la puesta del sol', clock);
     this.sunIconEl.textContent = rh ? '☀️' : this.info.hour > this.sun.rise - 1 && this.info.hour < this.sun.set + 1 ? '🌅' : '🌙';
     this.doingEl.textContent = this.doing();
@@ -937,6 +945,7 @@ export class City3DView {
   get closes() { return this.def.bare ? 19 : closesAt(this.info.date); }
   /** What the town is doing at this hour, in a few words (day.ts has the reasons). */
   private doing() {
+    if (this.def.sketch) return L('A first step: the ground plan. Houses and people come later.', 'Un primer paso: el plano. Las casas y la gente llegarán después.');
     const h = this.info.hour, { rise, set } = this.sun, R = (roman: number) => rise + ((set - rise) * roman) / 12;
     // Today the ruins are a site to visit: 9 to 17 from 15 October to 15 March, 9 to 19 the rest of the year.
     if (this.info.epoch === 'now' && this.def.bare) return h >= 9 && h < 19 ? L('By day the ruins are open to visitors', 'De día, las ruinas están abiertas a las visitas') : L('The ruins are closed: nobody about', 'Las ruinas están cerradas: no hay nadie');
@@ -1897,6 +1906,7 @@ export class City3DView {
   private setHint() {
     this.hintEl.textContent = this.info.view === 'walk'
       ? L('Tap the ground to walk there · drag to look around · tap a building to read about it', 'Toca el suelo para caminar hasta allí · arrastra para mirar alrededor · toca un edificio para saber qué era')
+      : this.def.sketch ? L('Drag to move · two fingers or right-drag to turn · pinch or scroll to zoom · tap a place to read about it', 'Arrastra para moverte · dos dedos o botón derecho para girar · pellizca o usa la rueda para acercar · toca un lugar para saber qué era')
       : L('Drag to move · two fingers or right-drag to turn · pinch or scroll to zoom · tap a building to read about it', 'Arrastra para moverte · dos dedos o botón derecho para girar · pellizca o usa la rueda para acercar · toca un edificio para saber qué era');
   }
 
@@ -2113,6 +2123,7 @@ export class City3DView {
    * street, an unnamed house in the dug-out part, or the part still buried. */
   private townCard(p: XY, epoch: 'then' | 'now', mat: string) {
     const town = this.town!;
+    if (town.ways) { this.groundCard(p, epoch, mat); return; }
     let place: Place | null = null, area = Infinity;
     for (const pl of town.places) if (!pl.epoch || pl.epoch === epoch) for (const r of pl.poly ?? []) if (inRing(p, r)) { const a = ringArea(r); if (a < area) { area = a; place = pl; } }
     const { ring, walls } = town;
@@ -2179,6 +2190,21 @@ export class City3DView {
       : L('Where exactly its walls and rooms were is reconstructed from other buildings of the time.', 'Dónde estaban exactamente sus paredes y habitaciones está reconstruido a partir de otros edificios de la época.');
     // (Bare ground has nothing to be sure of.)
     this.renderCard({ name, sub: [place?.addr ?? '', sub], text, today, note, built: !(town.note && kind === 'buried') }, epoch);
+  }
+
+  /** The card of a point of a ground plan (Tenochtitlan): a known place, a causeway with a name, else what the ground there is: a garden
+   * plot, a yard, a street, a canal, the lake, the valley; today, the city over it all. */
+  private groundCard(p: XY, epoch: 'then' | 'now', mat: string) {
+    const town = this.town!, road = mat === 'sidewalk' || mat === 'stone' || mat === 'wood', inside = inRing(p, [...town.ring]);
+    let place: Place | null = null, area = Infinity;
+    for (const pl of town.places) if (!pl.epoch || pl.epoch === epoch) for (const r of pl.poly ?? []) if (inRing(p, r)) { const a = ringArea(r); if (a < area) { area = a; place = pl; } }
+    let way: NonNullable<Town['ways']>[number] | null = null, best = Infinity;
+    if (!place && epoch === 'then' && road) for (const w of town.ways!) for (let i = 1; i < w.line.length; i++) { const d = segDist(p, w.line[i - 1], w.line[i]).d; if (d < w.half + 3 && d < best) { best = d; way = w; } }
+    const kind = place?.kind ?? (epoch === 'now' ? 'city' : road ? (inside ? 'street' : 'causeway') : mat === 'milpa' || mat === 'patio' ? (!inside ? 'isle' : mat === 'milpa' ? 'chinampa' : 'plot') : mat === 'water' ? (inside ? 'canal' : 'lake') : mat === 'land' ? 'land' : '');
+    const k = town.kinds[kind], own = place ?? way;
+    if (!k) { this.hideCard(); return; }
+    const name = t5(own?.name ?? k.name);
+    this.renderCard({ name, sub: [own && t5(k.name) !== name ? t5(k.name) : ''], text: t5(own?.text ?? k.text), today: t5(own?.today ?? k.today), note: t5(own?.note ?? k.note ?? town.note), built: mat !== 'land' && mat !== 'water' }, epoch);
   }
 
   /** The room of a house to walk into at a plan point (the smallest that holds it), if any; over the ground floor of the houses with

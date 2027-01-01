@@ -30,7 +30,9 @@ export const MATS = ['plaster-out', 'plaster-in', 'ruin', 'roof', 'paving', 'sid
   // Phase 5, step 2: the front of the water's house by the Vesuvius Gate.
   'brick',
   // Phase 6, step 3 (Ostia): what stands in an open doorway till the room behind it is there, or while it is far off.
-  'dark'] as const;
+  'dark',
+  // Phase 7 (Tenochtitlan): the garden plots in the lake with what grows on them, the houses' yards, walls in lime plaster or bare adobe.
+  'milpa', 'patio', 'stucco'] as const;
 
 /** How sure we are, as colours for the "How sure are we?" view: survives, excavated and recorded, like other
  * buildings of the time, imagined. */
@@ -78,7 +80,7 @@ export function lightUp(m: MeshStandardNodeMaterial, share: Node<'float'>, bounc
 
 /** Which ground is on top where two lie at the same height (a dug-out garden on the bare ground of the ruins round it):
  * without it now one was in front and now the other, and the place flickered as the camera flew over. */
-const ON_TOP: Partial<Record<(typeof MATS)[number], number>> = { sidewalk: 1, garden: 2, sand: 2, slabs: 3, marble: 4, stone: 5, water: 6 };
+const ON_TOP: Partial<Record<(typeof MATS)[number], number>> = { sidewalk: 1, patio: 2, milpa: 2, garden: 2, sand: 2, slabs: 3, marble: 4, stone: 5, water: 6 };
 
 /** A roof from below, where a house has no ceiling of its own (the crossroads', and under any eaves): boards on rafters
  * half a metre apart, laid down the slope. */

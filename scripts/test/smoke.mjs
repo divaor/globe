@@ -11418,6 +11418,44 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await page.context().close();
 }
 
+// 92c. Tenochtitlan in 3D (Phase 7, step 1), on a phone: its card has "See its ground plan in 3D". In autumn 1519 the lake lies round the
+// island, and today there is none; a tap on the Great Temple, a canal, a garden, a causeway and the lake gives their cards, and today the
+// Cathedral's. It can only be flown over yet: no Walk, no people to follow, no tours, no sound. Compare shows both times; back closes it; the search finds it.
+{
+  const { page, errors } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=-99.131,19.435,8&lang=en');
+  const F = (fn, arg) => page.evaluate(fn, arg);
+  await F(() => window.atlas.app.activate('ancient-cities'));
+  await page.waitForFunction(() => window.atlas.app.instance('ancient-cities')?.ready, null, { timeout: 20000 }).catch(() => {});
+  await F(() => { const l = window.atlas.app.instance('ancient-cities'); const h = l.def.search((s) => (/^tenochtitlan$/i.test(s) ? 10 : 0)).find((x) => /Tenochtitlan/.test(x.label)); window.atlas.shell.search.onLayerHit?.(l.def, l, h); });
+  await page.waitForSelector('.country-card:not([hidden])', { timeout: 8000 }).catch(() => {});
+  await page.waitForTimeout(500);
+  const btn = await F(() => { const b = [...document.querySelectorAll('.country-card:not([hidden]) a, .country-card:not([hidden]) button')].find((x) => /in 3D/.test(x.textContent)); b?.click(); return b?.textContent.trim() ?? ''; });
+  await page.waitForFunction(() => { const i = window.atlas.city3d.info; return i && i.state !== 'loading' && i.frames > 3; }, null, { timeout: 60000 }).catch(() => {});
+  await page.waitForTimeout(1200);
+  const o = await F(async () => {
+    const v = window.atlas.city3d.view, i = v.info, text = () => document.querySelector('.c3d-card:not([hidden])')?.innerText.replace(/\s+/g, ' ') ?? '', card = (at, t, mat) => { v.showCard(at, t, mat); const s = text(); v.hideCard(); return s; };
+    const wet = (t, x, y) => v.land[t].at(x, -y) < v.land[t].sea, at = (id) => v.town.places.find((p) => p.id === id).at, way = v.town.ways.find((w) => w.id === 'iztapalapa').line;
+    const out = { state: i.state, error: i.error, title: document.querySelector('.c3d-title strong')?.textContent, meshes: i.meshes, triangles: i.triangles, buttons: [...document.querySelectorAll('.c3d .seg-btn')].filter((b) => b.offsetParent).map((b) => b.textContent).join(),
+      lists: [...document.querySelectorAll('.c3d select')].filter((b) => b.offsetParent).length, sound: !!document.querySelector('.c3d-sound')?.offsetParent, spots: document.querySelectorAll('.c3d-goto option').length, clock: document.querySelector('.c3d-foot')?.innerText.replace(/\s+/g, ' ') ?? '',
+      temple: card(at('great-temple'), 'then', 'stucco'), canal: card([-1020, 420], 'then', 'water'), garden: card([-1500, 420], 'then', 'milpa'), plot: card([300, -100], 'then', 'patio'), way: card([(way[3][0] + way[4][0]) / 2, (way[3][1] + way[4][1]) / 2], 'then', 'sidewalk'), lake: card([-2500, -500], 'then', 'water'), cathedral: card(at('cathedral'), 'now', 'stucco'), wet: [wet('then', -2500, -500), wet('now', -2500, -500)] };
+    v.setEpoch('compare');
+    await new Promise((r) => setTimeout(r, 800));
+    out.compare = i.epoch;
+    v.setEpoch('then');
+    return out;
+  });
+  check(/See its ground plan in 3D \(preview\)/.test(btn) && o.state === 'ready' && /Tenochtitlan, autumn 1519/.test(o.title) && o.meshes > 200 && o.triangles > 150000 && o.buttons === 'Autumn 1519,Today,Compare' && o.lists === 1 && !o.sound && o.spots > 10 && o.compare === 'compare',
+    `Tenochtitlan opens from its card ("${btn}"): ${o.title}, ${o.meshes} meshes, ${Math.round(o.triangles)} triangles; ${o.buttons} ${o.error}`);
+  check(/^Great Temple/.test(o.temple) && /^Canal/.test(o.canal) && /^Garden plot in the lake/.test(o.garden) && /^House plot/.test(o.plot) && /^Causeway to Iztapalapa/.test(o.way) && /^Lake Texcoco/.test(o.lake) && /^Cathedral/.test(o.cathedral) && o.wet.join() === 'true,false' && /A first step: the ground plan/.test(o.clock) && !/Roman/.test(o.clock),
+    `its cards: ${['temple', 'canal', 'garden', 'plot', 'way', 'lake', 'cathedral'].map((k) => `"${o[k].slice(0, 34)}…"`).join(', ')}; the lake was there and is gone (${o.wet.join()}); "${o.clock.slice(0, 70)}…"`);
+  await F(() => window.atlas.shell.back());
+  await page.waitForTimeout(500);
+  const shut = await F(() => !window.atlas.city3d.isOpen && !document.querySelector('.c3d')), hits = await F(() => window.atlas.shell.search.extra.flatMap((f) => f('tenochtitlan 3d', (s) => (/Tenochtitlan in 3D/i.test(s) ? 80 : 0))).map((h) => h.label));
+  check(shut && hits.includes('Tenochtitlan in 3D'), `back closes it, and the search finds it: ${hits.join(', ')}`);
+  check(errors.length === 0, `no console errors (${errors.slice(0, 3).join(' | ')})`);
+  await page.context().close();
+}
+
 // 93. Where is it from? (v0.86.0), on a phone. The Map games list has it as a game of its own: it opens Fill the map at
 // its ten categories, A bit of everything in Easy. Each category's map holds only the countries that have one. Animal
 // breeds in Central America: Mexico's best known is the Chihuahua, with its picture and its kind; a miss gives the
