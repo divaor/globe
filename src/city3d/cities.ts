@@ -164,7 +164,7 @@ export const CITIES_3D: City3DDef[] = [{
 }, {
   id: 'tenochtitlan',
   name: () => L('Tenochtitlan', 'Tenochtitlan'),
-  area: () => L('The ground plan of the city in the lake, with its canals, gardens and causeways', 'El plano de la ciudad en el lago, con sus canales, chinampas y calzadas'),
+  area: () => L('The city in its lake, with its houses, canals, gardens and causeways', 'La ciudad en su lago, con sus casas, canales, chinampas y calzadas'),
   file: 'city3d/tenochtitlan/city', town: 'city3d/tenochtitlan/city', bare: true, sketch: true, hours: 'plain',
   // The Great Temple.
   lat: 19.435, lon: -99.1314,

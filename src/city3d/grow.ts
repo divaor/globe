@@ -14,8 +14,8 @@ export const ROWED = ['vine', 'pergola', 'cabbage', 'onions', 'salad', 'flowers'
 export type Rowed = (typeof ROWED)[number];
 export const isShrub = (k: number) => (k >= 6 && k <= 8) || k === 10;
 
-type RGB = [number, number, number];
-interface Broad { trunk: number; r: number; levels: number; fork: [number, number]; angle: [number, number]; ratio: [number, number]; length: number; up: number; cards: number; spread: number; leaf: number }
+export type RGB = [number, number, number];
+export interface Broad { trunk: number; r: number; levels: number; fork: [number, number]; angle: [number, number]; ratio: [number, number]; length: number; up: number; cards: number; spread: number; leaf: number }
 const BROAD: Partial<Record<Kind, Broad>> = {
   // A fig: low, spreading, big leaves.
   fig: { trunk: 1.3, r: 0.18, levels: 3, fork: [2, 3], angle: [25, 50], ratio: [0.6, 0.8], length: 2.2, up: 0.12, cards: 24, spread: 0.42, leaf: 0.6 },
@@ -34,7 +34,7 @@ const BROAD: Partial<Record<Kind, Broad>> = {
 };
 /** The leaves' two colours (sRGB; each card somewhere between them), the bark's, and which quarter of the picture of
  * leaves they are cut from: broad, narrow, needles, small. */
-interface Look { leaf: [RGB, RGB]; bark: RGB; cut: number; /** the share of the leaves that are there, how large they are, and how much of the dark mass inside */ keep?: number; size?: number; core?: number; /** twigs in place of leaves */ bare?: boolean }
+export interface Look { leaf: [RGB, RGB]; bark: RGB; cut: number; /** the share of the leaves that are there, how large they are, and how much of the dark mass inside */ keep?: number; size?: number; core?: number; /** twigs in place of leaves */ bare?: boolean }
 const LOOKS: Record<Kind | Rowed, Look> = {
   fig: { leaf: [[0.2, 0.32, 0.1], [0.33, 0.45, 0.14]], bark: [0.55, 0.52, 0.46], cut: 0 },
   laurel: { leaf: [[0.1, 0.19, 0.07], [0.19, 0.28, 0.1]], bark: [0.36, 0.32, 0.27], cut: 1 },
@@ -119,13 +119,22 @@ export type Detail = 'near' | 'mid' | 'picture';
 /** A plant: y up, its foot at the origin. */
 export interface Plant { geometry: THREE.BufferGeometry; /** The middle of the ball round it (its height) and its radius. */ middle: number; radius: number }
 
-class Grower {
+/** What a plant that isn't among the kinds here brings along (lake-plants.ts): its look, what it has in flower and in fruit, whether it is as low
+ * as a shrub, whether its crown is broad. */
+export interface Own { look: Look; flowers?: { share: number; of: RGB[] }; fruit?: { n: number; r: number; of: [RGB, RGB] }; low?: boolean; broad?: Broad }
+
+export class Grower {
   private pos: number[] = []; private nrm: number[] = []; private uv: number[] = []; private col: number[] = []; private aux: number[] = []; private idx: number[] = [];
   private cards: { c: Vec; size: number; n: Vec }[] = [];
   readonly r: () => number;
   readonly near: boolean;
   readonly look: Look;
-  constructor(readonly kind: Kind | Rowed, seed: number, readonly detail: Detail, readonly date: DateId) { this.r = dice(seed); this.near = detail !== 'mid'; this.look = { ...LOOKS[kind], ...YEAR[date]?.[kind] }; }
+  private readonly own: Own;
+  constructor(kind: Kind | Rowed | Own, seed: number, readonly detail: Detail, date: DateId) {
+    this.r = dice(seed); this.near = detail !== 'mid';
+    this.own = typeof kind === 'object' ? kind : { look: { ...LOOKS[kind], ...YEAR[date]?.[kind] }, flowers: FLOWERS[date][kind], fruit: FRUIT[date][kind], low: isShrub(KINDS.indexOf(kind as Kind)), broad: BROAD[kind as Kind] };
+    this.look = this.own.look;
+  }
   between = (a: number, b: number) => a + (b - a) * this.r();
   /** (No further than two and a bit, or a tuft of leaves hangs in the air by itself.) */
   gauss = () => Math.max(-2.1, Math.min(2.1, Math.sqrt(-2 * Math.log(1 - this.r())) * Math.cos(2 * Math.PI * this.r())));
@@ -134,7 +143,7 @@ class Grower {
    * square roots of light, three times it, so that dark leaves have steps enough. */
   private vert(p: Vec, n: Vec, u: number, v: number, c: RGB, what: number, open: number, sway: number) {
     this.pos.push(p.x, p.y, p.z); this.nrm.push(n.x, n.y, n.z); this.uv.push(u, v);
-    this.col.push(...c.map((x) => Math.round(255 * Math.sqrt(Math.min(1, 3 * (what ? (isShrub(KINDS.indexOf(this.kind as Kind)) ? 1.2 : LEAFY) : 1) * Math.pow(x, 2.2))))));
+    this.col.push(...c.map((x) => Math.round(255 * Math.sqrt(Math.min(1, 3 * (what ? (this.own.low ? 1.2 : LEAFY) : 1) * Math.pow(x, 2.2))))));
     this.aux.push(Math.round(what * 255), Math.round(open * 255), Math.round(sway * 255), 0);
     return this.pos.length / 3 - 1;
   }
@@ -223,6 +232,26 @@ class Grower {
     for (let i = 0; i < at.count; i += 3) this.idx.push(...[0, 1, 2].map((e) => { const n = new V().fromBufferAttribute(at, i + e); return this.vert(p.clone().addScaledVector(n, r), n, 0, 0, c.map((x) => x * (0.82 + 0.2 * n.y)) as RGB, 0, open, 0); }));
     g.dispose();
   }
+  /** A broad stiff leaf (an agave's) through places with half its width there, hollow along its middle; `side`: across it. */
+  leafBlade(along: (readonly [Vec, number])[], side: Vec, c: RGB) {
+    let was: number[] | null = null;
+    const d = along[along.length - 1][0].clone().sub(along[0][0]).normalize(), up = side.clone().cross(d).normalize();
+    if (up.y < 0) up.negate();
+    along.forEach(([p, w], i) => {
+      const k = i / (along.length - 1), open = 0.45 + 0.5 * k, edge = c.map((x) => x * (0.92 + 0.2 * k)) as RGB, row = [-1, 0, 1].map((e) => this.vert(p.clone().addScaledVector(side, e * w).addScaledVector(up, e ? 0.3 * w : 0), up.clone().addScaledVector(side, -0.55 * e).normalize(), 0, 0, e ? edge : c, 0, open, 0));
+      if (was) for (const e of [0, 1]) this.idx.push(was[e], was[e + 1], row[e + 1], was[e], row[e + 1], row[e]);
+      was = row;
+    });
+  }
+  /** A flat pad (a prickly pear's), its foot at `p`, upward along `d`, facing `n`. */
+  pad(p: Vec, d: Vec, n: Vec, r: number, c: RGB) {
+    const side = d.clone().cross(n).normalize(), mid = p.clone().addScaledVector(d, r), sides = this.near ? 10 : 6, t = 0.13 * r;
+    for (const f of [1, -1]) {
+      const out = n.clone().multiplyScalar(f), heart = this.vert(mid.clone().addScaledVector(out, t), out, 0, 0, c, 0, 0.9, 0), ring = Array.from({ length: sides }, (_, k) => { const a = (k / sides) * 6.283, e = side.clone().multiplyScalar(Math.cos(a) * 0.72).addScaledVector(d, Math.sin(a)); return this.vert(mid.clone().addScaledVector(e, r), e.clone().multiplyScalar(0.6).add(out).normalize(), 0, 0, c.map((x) => x * 0.82) as RGB, 0, 0.8, 0); });
+      for (let k = 0; k < sides; k++) { const l = (k + 1) % sides; if (f > 0) this.idx.push(heart, ring[k], ring[l]); else this.idx.push(heart, ring[l], ring[k]); }
+    }
+    return mid.addScaledVector(d, r * 0.9);
+  }
   /** Any colour between the two its leaves have. */
   tone = (k = this.r(), up = 1) => this.look.leaf[0].map((x, i) => (x + (this.look.leaf[1][i] - x) * k) * up) as RGB;
 
@@ -246,7 +275,7 @@ class Grower {
     const q = (f: (c: Vec) => number, t: number) => { const s = this.cards.map((c) => f(c.c)).sort((a, b) => a - b); return s[Math.floor(t * (s.length - 1))]; };
     const lo = new V(q((c) => c.x, 0.04), q((c) => c.y, 0.04), q((c) => c.z, 0.04)), hi = new V(q((c) => c.x, 0.96), q((c) => c.y, 0.96), q((c) => c.z, 0.96));
     const mid = lo.clone().add(hi).multiplyScalar(0.5), half = hi.clone().sub(lo).multiplyScalar(0.5);
-    const tall = Math.max(hi.y, 0.1), flowers = FLOWERS[this.date][this.kind], fruit = FRUIT[this.date][this.kind];
+    const tall = Math.max(hi.y, 0.1), { flowers, fruit } = this.own;
     // In the middle distance a few big cards stand for many.
     const every = this.near ? 1 : 5, grown = this.near ? 1 : Math.sqrt(every) * 0.8;
     this.cards.forEach(({ c, size, n }, i) => {
@@ -270,7 +299,7 @@ class Grower {
     // The mass inside: every face of it a scrap of the same leaves, or it shows as a smooth ball.
     const ball = new THREE.IcosahedronGeometry(1, this.near ? 2 : 1), p = ball.getAttribute('position'), k0 = this.r() * 6;
     // (Under a broad crown it would show from below, so there it is flatter.)
-    const flat = new V(1, !BROAD[this.kind as Kind] || this.detail === 'picture' ? 1 : this.near ? 0.6 : 0.7, 1);
+    const flat = new V(1, !this.own.broad || this.detail === 'picture' ? 1 : this.near ? 0.6 : 0.7, 1);
     for (let f = 0; f < p.count; f += 3) {
       const turn = this.r() * 6.28, cu = ((cut % 2) + 0.5) / 2, cv = (Math.floor(cut / 2) + 0.5) / 2, shade = 0.5 + 0.4 * this.r();
       for (let e = 0; e < 3; e++) {
@@ -308,15 +337,17 @@ class Grower {
   }
 }
 
+/** A tree of trunk, forks and clusters of leaves. */
+export function broad(g: Grower, k: Broad, core: number): Plant {
+  const { pts } = g.limb(new V(), new V(g.between(-0.1, 0.1), 1, g.between(-0.1, 0.1)), k.trunk, k.r, k.r * 0.8, 3, 0.3);
+  const n = 3 + Math.floor(g.r() * 2);
+  for (let i = 0; i < n; i++) { const a = (i * 2 * Math.PI) / n + g.r() * 0.7; g.branch(pts[3], new V(Math.cos(a), 1.2, Math.sin(a)).normalize(), k.length, k.r * 0.7, 1, k); }
+  return g.done(core);
+}
 /** One of the kinds, whole (`near`) or simplified: the same plant both ways. */
 export function grow(kind: Kind, detail: Detail, date: DateId = 'october', seed = 7): Plant {
   const g = new Grower(kind, seed + KINDS.indexOf(kind) * 13, detail, date), O = new V(), up = new V(0, 1, 0), k = BROAD[kind];
-  if (k) {
-    const { pts } = g.limb(O, new V(g.between(-0.1, 0.1), 1, g.between(-0.1, 0.1)), k.trunk, k.r, k.r * 0.8, 3, 0.3);
-    const n = 3 + Math.floor(g.r() * 2);
-    for (let i = 0; i < n; i++) { const a = (i * 2 * Math.PI) / n + g.r() * 0.7; g.branch(pts[3], new V(Math.cos(a), 1.2, Math.sin(a)).normalize(), k.length, k.r * 0.7, 1, k); }
-    return g.done(kind === 'olive' ? 0.62 : 0.72);
-  }
+  if (k) return broad(g, k, kind === 'olive' ? 0.62 : 0.72);
   if (kind === 'cypress') {
     // As build-city.mjs has them, 8.5 m.
     const H = 8.5, R = H * 0.09;
@@ -490,10 +521,22 @@ export function growRow(kind: Rowed, detail: 'near' | 'mid', date: DateId = 'oct
 
 /** The picture the leaves are cut from, in four quarters: broad leaves, narrow ones, needles, small round ones. How light
  * each point is (red) and whether there is a leaf at all (alpha). */
-export function leafPicture(size: number): THREE.DataTexture {
+export function leafPicture(size: number): THREE.DataTexture { return picture(size, 5, quarters); }
+/** A picture of leaves, drawn in shades of red from black to full: how light each is. */
+export function picture(size: number, seed: number, draw: (g: CanvasRenderingContext2D, half: number, r: () => number, size: number) => void): THREE.DataTexture {
   const c = document.createElement('canvas');
   c.width = c.height = size;
-  const g = c.getContext('2d', { willReadFrequently: true })!, half = size / 2, r = dice(5);
+  const g = c.getContext('2d', { willReadFrequently: true })!;
+  draw(g, size / 2, dice(seed), size);
+  const d = g.getImageData(0, 0, size, size).data, out = new Uint8Array(d.length);
+  for (let i = 0; i < d.length; i += 4) { out[i] = d[i + 3] > 8 ? d[i] : 185; out[i + 3] = d[i + 3]; }
+  const t = new THREE.DataTexture(out, size, size, THREE.RGBAFormat);
+  t.colorSpace = THREE.NoColorSpace;
+  t.magFilter = THREE.LinearFilter; t.minFilter = THREE.LinearMipmapLinearFilter; t.generateMipmaps = true; t.anisotropy = 4;
+  t.needsUpdate = true;
+  return t;
+}
+function quarters(g: CanvasRenderingContext2D, half: number, r: () => number, size: number) {
   const leaves: [number, number, number, number][] = [[62, 0.19, 0.6, 0.12], [150, 0.17, 0.25, 0.09], [300, 0.2, 0.07, 0.06], [190, 0.1, 0.6, 0.07]]; // how many, long, wide (of long), in from the rim
   leaves.forEach(([n, long, wide, rim], k) => {
     const ox = (k % 2) * half, oy = Math.floor(k / 2) * half;
@@ -511,11 +554,4 @@ export function leafPicture(size: number): THREE.DataTexture {
       g.restore();
     }
   });
-  const d = g.getImageData(0, 0, size, size).data, out = new Uint8Array(d.length);
-  for (let i = 0; i < d.length; i += 4) { out[i] = d[i + 3] > 8 ? d[i] : 185; out[i + 3] = d[i + 3]; }
-  const t = new THREE.DataTexture(out, size, size, THREE.RGBAFormat);
-  t.colorSpace = THREE.NoColorSpace;
-  t.magFilter = THREE.LinearFilter; t.minFilter = THREE.LinearMipmapLinearFilter; t.generateMipmaps = true; t.anisotropy = 4;
-  t.needsUpdate = true;
-  return t;
 }
