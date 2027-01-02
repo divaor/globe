@@ -22,6 +22,8 @@ import { Shade, TierWatch, tierChoice, type Tier, depthBias } from './shade';
 import { fastRays, warmRays } from './rays';
 import { Plants } from './plants';
 import { Crops } from './crops';
+import type { Beds } from './beds';
+import type { Homes, HomesIdx } from './homes';
 import { loadFrieze } from './frieze';
 import { cardOf, type Crop } from './fields';
 import { ostiaBeast } from './ostia-cards';
@@ -97,6 +99,8 @@ export interface Town {
    * and the picture of their light (townlight.ts, Lit), the ships and the landing they lie at (ostia-work.ts). */
   great?: Door[]; boards?: Shop[]; lamps?: Lamp[]; ground?: { file: string; at: XY; size: XY; cell: number };
   ships?: Berth[]; landing?: number; bank?: XY[][]; ferries?: Door[]; cranes?: [number, number, number, number][];
+  /** Of Tenochtitlan (Phase 7, step 2): its houses, walls and crops (homes.ts). */
+  homes?: HomesIdx;
   meshes: MeshIdx[]; bin: string;
   /** The insides of the houses to walk into (v0.85.0): a file of their own, loaded once the town is on the screen. */
   inside?: { meshes: MeshIdx[]; bin: string; /** where their share of the sky's light starts in the file (Ostia) */ light?: number };
@@ -153,7 +157,7 @@ export const t5 = (t: T5 | undefined) => {
 };
 /** The newest kind of file this version of the app can draw (`format` in scripts/data/city3d/ostia/build-plan.mjs): the phone apps
  * read a growing city from the website, which may be ahead of them. */
-const FORMAT = 5, NEWER = 'newer';
+const FORMAT = 6, NEWER = 'newer';
 /** The detailed part of a city that has none. */
 const NO_PLAN: Plan = { origin: [0, 0], angle: 0, half: 0, floor: 0, streets: [], crossings: [], places: [], kinds: {}, shops: [], gardens: [], blocks: [], meshes: [], bin: '' };
 /** "about AD 200" at the start of a line. */
@@ -621,7 +625,12 @@ export class City3DView {
     this.lampShade = new LampShade(renderer, townLight, () => this.meshes.filter((m) => m.layers.isEnabled(THEN)));
     this.shutters = new Shutters([...plan.shops, ...(town?.shops ?? []), ...(town?.boards ?? [])], plan.floor, this.scans, townLight, THEN);
     this.scene.add(this.shutters.mesh);
-    if (this.def.sketch) { this.loop(); void this.fields(); if (!this.closed) this.readyAhead(); return; }
+    if (this.def.sketch) {
+      this.loop(); void this.fields();
+      await this.settle();
+      if (!this.closed) this.readyAhead();
+      return;
+    }
     const people = await import('./people').catch(() => null);
     if (people && !this.closed) void people.addPeople(this);
     if (this.def.bare) {
@@ -682,6 +691,29 @@ export class City3DView {
     }
   }
 
+  /** The houses, the walls and what grows on the garden beds of a city set out by rule (homes.ts). */
+  private homes: Homes | null = null;
+  private beds: Beds | null = null;
+  private async settle() {
+    const idx = this.town?.homes;
+    if (!idx) return;
+    try {
+      const [{ Homes }, file] = await Promise.all([import('./homes'), cityBin(this.folder + idx.bin)]);
+      if (this.closed) return;
+      const homes = (this.homes = new Homes(file, idx, this.scans, this.townLight!, THEN));
+      this.cleanup.push(() => homes.dispose());
+      this.scene.add(...homes.objects);
+      this.info.bytes += file.byteLength;
+      this.placeShadow(true);
+      await this.grow();
+      if (this.closed || !this.plants) return;
+      const beds = (this.beds = await (await import('./beds')).Beds.grow(homes, this.plants, THEN));
+      this.cleanup.push(() => beds.dispose());
+      this.scene.add(...beds.objects);
+      this.plants.again();
+    } catch { /* the plots stay bare */ }
+  }
+
   /** The maps of the fields, after the town is on the screen. */
   private maps: Promise<void>[] = [];
   private fields() {
@@ -712,7 +744,7 @@ export class City3DView {
     try {
       this.seeds.plants ??= await cityBin(this.folder + (this.town?.plants ?? 'plants.bin'));
       if (stale()) return;
-      plants = await Plants.load(this.seeds.plants, date, this.renderer, this.townLight, { then: land.then.at, now: land.now.at }, { then: THEN, now: NOW }, innerWidth < 900);
+      plants = await Plants.load(this.seeds.plants, date, this.town?.homes ? (await import('./lake-plants')).LAKE : undefined, this.renderer, this.townLight, { then: land.then.at, now: land.now.at }, { then: THEN, now: NOW }, innerWidth < 900);
       if (stale()) { plants.dispose(); return; }
       if (first) {
         stand();
@@ -945,7 +977,7 @@ export class City3DView {
   get closes() { return this.def.bare ? 19 : closesAt(this.info.date); }
   /** What the town is doing at this hour, in a few words (day.ts has the reasons). */
   private doing() {
-    if (this.def.sketch) return L('A first step: the ground plan. Houses and people come later.', 'Un primer paso: el plano. Las casas y la gente llegarán después.');
+    if (this.def.sketch) return L('Houses and gardens stand; the temples are only blocks so far, and the people come later.', 'Ya están las casas y las chinampas; los templos son por ahora simples bloques y la gente llegará después.');
     const h = this.info.hour, { rise, set } = this.sun, R = (roman: number) => rise + ((set - rise) * roman) / 12;
     // Today the ruins are a site to visit: 9 to 17 from 15 October to 15 March, 9 to 19 the rest of the year.
     if (this.info.epoch === 'now' && this.def.bare) return h >= 9 && h < 19 ? L('By day the ruins are open to visitors', 'De día, las ruinas están abiertas a las visitas') : L('The ruins are closed: nobody about', 'Las ruinas están cerradas: no hay nadie');
@@ -2007,6 +2039,9 @@ export class City3DView {
     // Someone, unless the animal is nearer.
     const one = epoch === 'then' ? this.folk.then?.hit(ray, Math.min(hit?.distance ?? 120, 120)) : null;
     if (one && !(beast && Math.hypot(beast.x - ray.origin.x, beast.z - ray.origin.z) < one.d - 0.4)) { this.personCard(one.who); return; }
+    // A house, a wall, a bed of maize (homes.ts).
+    const piece = epoch === 'then' ? this.homes?.hit(ray, first?.distance ?? this.ray.far) : null;
+    if (piece) { this.townCard([piece.at.x, -piece.at.z], 'then', piece.card); return; }
     if (beast) { this.renderCard({ ...beastCard(beast.card), ...(this.def.bare ? ostiaBeast(beast.card) : {}), sub: [] }, epoch); return; }
     if (open) {
       // The open land, or the water: on foot, there; from the air, what it is.
@@ -2200,8 +2235,8 @@ export class City3DView {
     for (const pl of town.places) if (!pl.epoch || pl.epoch === epoch) for (const r of pl.poly ?? []) if (inRing(p, r)) { const a = ringArea(r); if (a < area) { area = a; place = pl; } }
     let way: NonNullable<Town['ways']>[number] | null = null, best = Infinity;
     if (!place && epoch === 'then' && road) for (const w of town.ways!) for (let i = 1; i < w.line.length; i++) { const d = segDist(p, w.line[i - 1], w.line[i]).d; if (d < w.half + 3 && d < best) { best = d; way = w; } }
-    const kind = place?.kind ?? (epoch === 'now' ? 'city' : road ? (inside ? 'street' : 'causeway') : mat === 'milpa' || mat === 'patio' ? (!inside ? 'isle' : mat === 'milpa' ? 'chinampa' : 'plot') : mat === 'water' ? (inside ? 'canal' : 'lake') : mat === 'land' ? 'land' : '');
-    const k = town.kinds[kind], own = place ?? way;
+    const piece = mat.startsWith('piece-') && town.kinds[mat] ? mat : '', kind = piece || (place?.kind ?? (epoch === 'now' ? 'city' : road ? (inside ? 'street' : 'causeway') : mat === 'milpa' || mat === 'patio' ? (!inside ? 'isle' : mat === 'milpa' ? 'chinampa' : 'plot') : mat === 'water' ? (inside ? 'canal' : 'lake') : mat === 'land' ? 'land' : ''));
+    const k = town.kinds[kind], own = piece ? null : place ?? way;
     if (!k) { this.hideCard(); return; }
     const name = t5(own?.name ?? k.name);
     this.renderCard({ name, sub: [own && t5(k.name) !== name ? t5(k.name) : ''], text: t5(own?.text ?? k.text), today: t5(own?.today ?? k.today), note: t5(own?.note ?? k.note ?? town.note), built: mat !== 'land' && mat !== 'water' }, epoch);
@@ -2458,7 +2493,8 @@ export class City3DView {
     this.waves?.(now / 1000);
     this.thin();
     this.night?.frame(now / 1000, this.renderer.toneMappingExposure);
-    if (this.plants?.update(now / 1000, this.camera.position, this.sunDir, this.info.epoch, this.tier === 'light')) this.crops?.pick(this.info.epoch, this.camera.position, this.plants.u.mid.value);
+    this.homes?.update(this.camera.position, this.sunDir, this.tier === 'light');
+    if (this.plants?.update(now / 1000, this.camera.position, this.sunDir, this.info.epoch, this.tier === 'light')) { this.crops?.pick(this.info.epoch, this.camera.position, this.plants.u.mid.value); this.beds?.pick(this.camera.position, this.plants.u.mid.value); }
     this.adapt(dt);
     if (this.info.epoch !== 'now') this.lampShade?.update(this.camera.position, this.tier === 'light');
     // The full tier works the Sun's light in the streets' air out with its shadows (beams.ts); Compare is drawn plain.

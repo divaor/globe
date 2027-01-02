@@ -1229,14 +1229,14 @@ const colour37 = /*@__PURE__*/ Fn( ( [ vExt, vTuv, vWPos, vWNrm, camPos ] ) => {
 	const far = smoothstep( 60., 420., distance( camPos, vWPos ) );
 	const c = vec3( .8 ).toVar();
 
-	// A garden plot in the lake in autumn: beds across it (uv.y runs along it, in metres), a crop to each plot: ripe maize, beans and squash,
-	// amaranth, flowers, greens, or dark wet earth. Its banks (face 0), mud and reeds held by stakes.
+	// A garden bed in the lake in autumn: dark lake mud, weeds and straw over it here and there (what is grown on it stands there itself:
+	// homes.ts, beds.ts). Its banks (face 0), mud and reeds held by stakes.
 
-	const kind = fract( seed.mul( 7.13 ) );
-	const crop = select( kind.lessThan( .4 ), vec3( .56, .5, .25 ), select( kind.lessThan( .6 ), vec3( .33, .43, .18 ), select( kind.lessThan( .7 ), vec3( .47, .25, .2 ), select( kind.lessThan( .76 ), vec3( .74, .52, .2 ), select( kind.lessThan( .9 ), vec3( .42, .52, .25 ), vec3( .33, .27, .19 ) ) ) ) ) );
-	const row = smoothstep( .1, .34, abs( fract( uv.y.div( 1.1 ) ).sub( .5 ) ) );
-	const grown = smoothstep( .28, .5, fbm( xz.mul( .55 ).add( seed.mul( 31. ) ) ) );
-	c.assign( mix( vec3( .3, .24, .17 ), crop.mul( add( .8, mul( .4, vnoise( xz.mul( 3.1 ) ) ) ) ), mix( row, .72, far ).mul( mix( .55, 1., grown ) ) ) );
+	const weeds = smoothstep( .46, .72, fbm( xz.mul( .5 ).add( seed.mul( 31. ) ) ) ), straw = smoothstep( .6, .85, vnoise( xz.mul( 2.3 ).add( 7. ) ) );
+	const ridge = smoothstep( .08, .42, abs( fract( uv.x.div( .95 ) ).sub( .5 ) ) );
+	c.assign( mix( vec3( .27, .215, .155 ), vec3( .36, .295, .215 ), vnoise( xz.mul( .9 ) ) ).mul( mix( mix( .78, 1.08, ridge ), 1., far ) ) );
+	c.assign( mix( c, vec3( .45, .39, .25 ), straw.mul( .45 ) ) );
+	c.assign( mix( c, mix( vec3( .25, .31, .13 ), vec3( .36, .41, .18 ), vnoise( xz.mul( 3.1 ) ) ), weeds.mul( .75 ) ) );
 	c.assign( mix( c, mix( vec3( .27, .24, .16 ), vec3( .34, .38, .18 ), vnoise( uv.mul( vec2( 1.4, 3. ) ) ) ), step( face, .5 ) ) );
 
 	return srgb( clamp( c, 0., 1. ) );

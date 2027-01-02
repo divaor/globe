@@ -14,6 +14,7 @@ import { Meshes, box, floor, pack, quad, rim, wall } from '../mesh.mjs';
 import { bufferLine, diff, hash, inRing, inter, ringArea, segDist } from '../geom.mjs';
 import { AQUEDUCT, CANALS, CAUSEWAYS, DIKE, ISLAND, ISLETS, PENINSULA, PRECINCT, SHORE, STREETS, TLATELOLCO } from './prem.ts';
 import { LAKE, setValley, tenochtitlan } from '../../../../src/city3d/site-tenochtitlan.ts';
+import { Homes } from './homes.mjs';
 import { AREAS, KINDS, NOTE, PLACES, WAYS } from './texts.mjs';
 
 const DIR = 'scripts/data/city3d/tenochtitlan', OUT = 'public/data/city3d/tenochtitlan', O = JSON.parse(readFileSync(`${DIR}/osm-tenochtitlan.json`, 'utf8')), RELIEF = JSON.parse(readFileSync(`${DIR}/relief.json`, 'utf8'));
@@ -119,9 +120,10 @@ for (const r of roads) {
 /** The plots, by rule: blocks on the city's own grid, in the middle of both towns and along the main streets houses wall to wall, further
  * out garden strips in the water, each second one with a house at its end. Lanes one way, small canals the other. */
 const BA = 112, BB = 92, main = roads.filter((r) => inRing(r.line[0], ISLAND) || inRing(r.line[1], ISLAND)), centres = [[[-60, -30], 900], [[-560, 1760], 560]];
-let yards = 0, gardens = 0, built = 0, green = 0;
+let yards = 0, gardens = 0, built = 0, green = 0, huts = 0;
 /** What is left of a block (`free`) cut out for one plot. */
-const layer = (free, whole) => (r, h, mat, o = {}) => { const mp = whole ? [r] : inter([r], free).filter((p) => Math.abs(ringArea(p[0])) > 24); for (const p of mp) pad([p], h, mat, 'then', GUESS, o); return mp.length; };
+const layer = (free, whole) => (r, h, mat, o = {}, then = null) => { const mp = whole ? [r] : inter([r], free).filter((p) => Math.abs(ringArea(p[0])) > 24); for (const p of mp) { pad([p], h, mat, 'then', GUESS, o); then?.(whole || Math.abs(ringArea(p[0])) > Math.abs(ringArea(r[0])) - 0.5 ? null : p[0]); } return mp.length; };
+const homes = new Homes(at, TURN);
 /** A block of garden strips, side by side across it or along it, some with a house at one end. */
 function strips(lay, [a0, b0, a1, b1], i, j, wide, houses) {
   const along = hash(i, j, 7) < 0.72, L = along ? a1 - a0 : b1 - b0, k = Math.round(L / (wide + 2.5 * hash(i, j, 8))), W = L / k;
@@ -129,8 +131,9 @@ function strips(lay, [a0, b0, a1, b1], i, j, wide, houses) {
     const u0 = q * W + 0.9, u1 = (q + 1) * W - 0.9, half = hash(i, j, 9) < 0.5, lo = along ? b0 : a0, hi = along ? b1 : a1, m = (lo + hi) / 2;
     for (const [v0, v1] of half ? [[lo, m - 1], [m + 1, hi]] : [[lo, hi]]) {
       const o = along ? [a0 + u0, v0] : [v0, b0 + u0], r = along ? rect(a0 + u0, v0, a0 + u1, v1) : rect(v0, b0 + u0, v1, b0 + u1), base = back(at(...o));
-      gardens += lay(r, -0.72 - 0.12 * hash(i, j, q), 'milpa', { uv: (x, y) => { const [a, b2] = back([x, y]); return along ? [a - base[0], b2 - base[1]] : [b2 - base[1], a - base[0]]; } });
-      if (hash(i, j, q, Math.round(v0)) < houses) yards += lay(along ? rect(a0 + u0 + 0.6, v0 + 0.8, a0 + u1 - 0.6, v0 + 12) : rect(v0 + 0.8, b0 + u0 + 0.6, v0 + 12, b0 + u1 - 0.6), -0.25, 'patio', { to: -1, more: 0 });
+      const h = r2(-0.72 - 0.12 * hash(i, j, q)), home = hash(i, j, q, Math.round(v0)) < houses, id = [i, j, q, Math.round(v0)], uv = (x, y) => { const [a, b2] = back([x, y]); return along ? [a - base[0], b2 - base[1]] : [b2 - base[1], a - base[0]]; };
+      gardens += lay(r, h, 'milpa', { uv }, (ring) => homes.bed(!along, (along ? a0 : b0) + u0, (along ? a0 : b0) + u1, home ? v0 + 12 : v0, v1, ring, h, id));
+      if (home) { const f = along ? [a0 + u0 + 0.6, v0 + 0.8, a0 + u1 - 0.6, v0 + 12] : [v0 + 0.8, b0 + u0 + 0.6, v0 + 12, b0 + u1 - 0.6]; yards += lay(rect(...f), -0.25, 'patio', { to: -1, more: 0 }, (ring) => { huts += homes.hut(f, ring, -0.25, id); }); }
     }
   }
 }
@@ -149,11 +152,14 @@ for (let i = -30; i < 30; i++) for (let j = -32; j < 34; j++) {
   if (town) {
     for (const p of free) pad([p], 0, 'sidewalk', 'then', GUESS, { side: 'stone', c: mid(p[0]) });
     built += sum(free);
-    // Lanes of 2 to 3 m between the yards; the yards' low platforms.
-    const nb = 3, lane = 1.3, step = (b1 - b0) / nb;
+    // Four rows of plots with lanes of 2 to 3 m between them, a plot wall to wall with the next; the great lords' broader ones in the middle.
+    const nb = 4, lane = 1.3, step = (b1 - b0) / nb, rich = Math.max(0, Math.min(1, busy));
     for (let q = 0; q < nb; q++) {
       let a = a0 + 1.4; const B0 = b0 + q * step + lane, B1 = b0 + (q + 1) * step - lane;
-      for (let k = 0; a < a1 - 9; k++) { const wide = Math.min(a1 - 1.4 - a, 17 + 15 * hash(i, j, q * 9 + k)), rest = a1 - 1.4 - a - wide, W = rest < 11 ? a1 - 1.4 - a : wide; yards += lay(rect(a, B0, a + W - (rest < 11 ? 0 : 1.3), B1), 0.3 + 0.35 * hash(i, j, q, k), 'patio', { to: 0, more: Math.round(90 * Math.max(0, busy)) }); a += W; }
+      for (let k = 0; a < a1 - 9; k++) {
+        const grand = rich > 0.5 && hash(i, j, q, k, 8) < 0.45 * rich, wide = (grand ? 23 : 11) + (grand ? 10 : 11) * hash(i, j, q * 9 + k), rest = a1 - 1.4 - a - wide, W = rest < 10.5 ? a1 - 1.4 - a : wide, f = [a, B0, a + W, B1], h = r2(0.3 + (grand ? 0.5 : 0) + 0.35 * hash(i, j, q, k));
+        yards += lay(rect(...f), h, 'patio', { to: 0, more: Math.round(90 * rich) }, (ring) => homes.plot(f, ring, h, rich, [i, j, q, k], q % 2 ? 2 : 0, !k)); a += W;
+      }
     }
   } else {
     green += sum(free);
@@ -243,6 +249,7 @@ const sky = Buffer.concat(all.flatMap((p) => (p.layer === 'both' ? [p, p] : [p])
 const gz = gzipSync(Buffer.concat([buf, sky]), { level: 9 });
 gz[9] = 3; // the same on every system
 mkdirSync(OUT, { recursive: true });
+const grown = homes.write(OUT);
 const bin = `city-${createHash('sha256').update(buf).update(sky).digest('hex').slice(0, 8)}.bin`;
 for (const f of readdirSync(OUT)) if (/^city(-[0-9a-f]{8})?\.bin$/.test(f) && f !== bin) unlinkSync(`${OUT}/${f}`);
 writeFileSync(`${OUT}/${bin}`, gz);
@@ -251,9 +258,10 @@ const french = (k, v) => (k === 'fr' && typeof v === 'string' ? v.replace(/ ([:;
 writeFileSync(`${OUT}/city.json`, JSON.stringify({
   about: 'Tenochtitlan’s ground plan in 1519, and Mexico City today; made by scripts/data/city3d/tenochtitlan/build-plan.mjs. 1519 (layer "then", and the lines of "ways"): adapted from two plans by Hanns J. Prem, Wikimedia Commons, and under their licence, CC BY-SA 3.0. Today (layer "now"): © OpenStreetMap contributors, ODbL 1.0. Relief: Terrain Tiles on AWS (Mapzen), from INEGI’s Continental Relief and SRTM, changed.',
   origin: O.origin, floor: 0, bounds: [-2700, -2700, 1700, 3000], ring: round(shut(ISLAND)), walls: [], note: NOTE, valley: { ...VALLEY, relief: { ...RELIEF, about: undefined } },
-  streets: [], walks: [], ways: lines, places, kinds: KINDS, labels, spots, dug: [], meshes: index, bin, light: buf.byteLength, format: 5,
+  streets: [], walks: [], ways: lines, places, kinds: KINDS, labels, spots, dug: [], meshes: index, bin, light: buf.byteLength, ...grown, format: 6,
 }, french) + '\n');
 const by = {};
 for (const m of index) by[m.mat] = (by[m.mat] ?? 0) + m.ni / 3;
+console.log(homes.counts, `trees ${homes.trees.length}, room for ${homes.people} people, garden homes ${huts}`);
 console.log(`yards ${yards}, garden plots ${gardens}; built-up blocks ${(built / 1e4).toFixed(0)} ha, gardens ${(green / 1e4).toFixed(0)} ha; bridges ${bridges}; ${modern} houses of today; ${places.length} places`);
 console.log(`meshes ${index.length}, vertices ${index.reduce((s, m) => s + m.n, 0)}, triangles ${index.reduce((s, m) => s + m.ni / 3, 0)}; ${(gz.length / 1e6).toFixed(2)} MB, ${(buf.length / 1e6).toFixed(1)} unpacked`, by);

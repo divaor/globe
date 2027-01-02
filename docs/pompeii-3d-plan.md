@@ -1692,7 +1692,7 @@ Three things Diego found in Ostia on a phone; two of them were in Pompeii too.
 
 **Not perfect:** in some places the pavements in the towns' data run along a house wall or just inside it, and people walk half in the wall there: about 2% of all steps in Ostia, 1% in Pompeii. That is older than this.
 
-## Phase 7: a third city, Tenochtitlan (agreed 2027-01-01; step 1 built)
+## Phase 7: a third city, Tenochtitlan (agreed 2027-01-01; steps 1 and 2 built)
 
 **The idea:** the capital of the Mexica (Aztecs) in 1519, on its island in Lake Texcoco, with its twin Tlatelolco. It is the city whose
 reconstruction set the look (see [the photoreal look](#the-photoreal-look)), and the first one here that isn't Roman.
@@ -1745,7 +1745,7 @@ tour, quiz and people to follow. Steps 1 to 3 are each about the size of an Osti
 **Licences to keep apart:** what is traced from Prem's plans stays in a file of its own under CC BY-SA 3.0, apart from OpenStreetMap's data under the ODbL. Mexican law asks for INAH's
 [permit](https://tramites.inah.gob.mx/Descargables/INAH_01_004_A_y_B_REPRODUCCION_MONUMENTOS.pdf) to reproduce monuments for commercial ends; the app earns nothing, so it shouldn't apply, but nothing read speaks of reconstructions. This is a reading of the texts, not legal advice.
 
-### Step 1: the ground plan (built 2027-01-01)
+### Step 1: the ground plan (built 2027-01-01, on the website since then: PR #202)
 
 Seen from above only, in autumn 1519 and today: the lake, the island, the causeways, the mountains.
 
@@ -1761,6 +1761,32 @@ Seen from above only, in autumn 1519 and today: the lake, the island, the causew
   made from it are under the same licence, and today's part under the ODbL. `SOURCES.md` and the credits say which is which.
 - **Not known, or not good enough yet:** the causeways' widths (15 to 20 m where one was dug; the others are drawn a little narrower, by guess); how the small canals ran; whether a wall stood round the precinct (none is drawn);
   the names on the map lie one over the other when seen from low down; the gardens are flat, without plants.
+
+### Step 2: the houses and gardens (built 2027-01-02)
+
+Every plot has its houses and every garden bed its crops, still seen from above only. All of it is imagined, by rule, and every card says so.
+
+- **Houses:** 34,295 on the plots and garden ends, with yard walls, steam baths and maize bins: about 12,000 of adobe, 9,600 coated with lime, 11,500 huts of cane and straw and 1,042 houses of the great, 182 of them
+  with a second storey. A common family's room has 8 to 40 m². Near the two centres 20 of 100 have a roof of straw, further out 57. Counted by rooms there is place for some 171,000 people, between the estimates of 75,000 and 200,000.
+- **Gardens:** 52,549 patches of ripe maize, amaranth, beans and squash, marigolds, chillies and greens on the beds, with 51,069 willows, capulins, tejocotes, magueys, nopals and reeds.
+- **How so many are drawn:** a house is 17 bytes (where, how large, which way, what kind), 1.2 MB for all, and there are two sets of shapes. One plain shape with a painted door serves every house of a 400 m square in one draw, and from
+  above 380 m the whole city in one. Within 120 m (70 on the light tier) 14 shapes with real doors, beams, thatch, jars and hearths take its place. A shape's corners are shares of the house's size plus metres, so a door stays a door's size.
+  Crops are ragged blocks with rows from afar, and plants one by one within 62 m.
+- **Cards** in five languages for the four kinds of house, the yard wall, the steam bath, the maize bin and the six crops. A tap finds the piece itself (`Homes.hit`), not the ground under it.
+- **Its files:** 8.3 MB in all (6.1 MB before).
+- **Speed** on Diego's desktop, headless, ms a frame (Ostia's for comparison): full tier 8.9 over the city (10.0), 5 to 6 low over the houses (10), 9.2 over the gardens, 6.2 moving (11.2); light tier at a phone’s size 0.8 to 1.8 (2.1 to 4.5). Not tried on a phone.
+- **Not known, or not good enough yet:** wall heights, how high the beds stood over the water and how tall the willows were are guesses, and so is the share of each kind of house. Plants near by and the blocks of crops further off
+  differ in tone, which shows as a line on the beds when flying low. The roofs carry no flowers yet, though writers speak of them. The small islands have no trees.
+
+**What it rests on:**
+
+- **Plots, rooms and roofs:** plots of 100 to 500 m² with one or several houses round a yard, of one room and 10 to 40 m² (Calnek, through [Valero de García Lascurain 1990](https://estudiosamericanos.revistas.csic.es/index.php/estudiosamericanos/article/download/778/773/774)). The same
+  article has the order from straw to adobe with beamed roofs, flat roofs in the middle and huts further out, plants on the roofs, the hanging of canes in the doorway (Torquemada), and the second storey kept for great lords and valiant captains on
+  pain of death (Durán).
+- **Houses of kin in one walled yard:** [Smith, Heath-Smith and Montiel 1999, on Yautepec](https://www.latinamericanstudies.org/aztecs/aztec-houses.pdf).
+- **Huts in the gardens, 7.3 to 11.9 m², and remains of amaranth, quelites, epazote, chilli and maize:** [Mejía Appel and Jiménez González on Xochimilco, Arqueología 67](https://www.revistas.inah.gob.mx/index.php/arqueologia/article/download/22391/23909/48597).
+- **The beds' size and crops, the willows at their edges:** [Wikipedia, Chinampa](https://en.wikipedia.org/wiki/Chinampa). Five to seven people to a house: Calnek 1972 ([record](https://ehrafarchaeology.yale.edu/traditions/nu93/documents/026)).
+- **Lime on the houses of the great:** [Wikipedia, Aztec architecture](https://en.wikipedia.org/wiki/Aztec_architecture).
 
 ## Data and permission
 
@@ -1850,7 +1876,8 @@ Seen from above only, in autumn 1519 and today: the lake, the island, the causew
 | `src/city3d/quiz.ts`, `sure.ts` | The quiz's questions; How sure are we? in words (Phase 5) |
 | `src/city3d/ahead.ts` | Today's ruins and Compare made ready while AD 79 is looked at (Phase 5) |
 | `scripts/data/city3d/pompeii/gate.mjs` | The Herculaneum Gate and the water tower (Phase 5) |
-| `scripts/data/city3d/tenochtitlan/`, `src/city3d/site-tenochtitlan.ts`, `scripts/test/tenochtitlan.mjs` | Tenochtitlan's ground plan (Phase 7, step 1): `prem.ts` has the lines of 1519 (CC BY-SA 3.0), `extract.mjs` today's map, `relief.mjs` the mountains, `texts.mjs` the cards, `build-plan.mjs` the meshes and `land.mjs` the pictures of the ground; the lake and the land round it; the check |
+| `scripts/data/city3d/tenochtitlan/`, `src/city3d/site-tenochtitlan.ts`, `scripts/test/tenochtitlan.mjs` | Tenochtitlan's ground plan (Phase 7, step 1): `prem.ts` has the lines of 1519 (CC BY-SA 3.0), `extract.mjs` today's map, `relief.mjs` the mountains, `texts.mjs` the cards, `build-plan.mjs` the meshes, `homes.mjs` the houses, crops and trees on them (step 2) and `land.mjs` the pictures of the ground; the lake and the land round it; the check |
+| `src/city3d/homes.ts`, `homes-shapes.ts`, `homes-look.ts`, `beds.ts`, `lake-plants.ts` | Tenochtitlan's houses: which shape each has and what a tap finds, the shapes, how they are painted; the crops near by, plant by plant; the trees and crops themselves (Phase 7, step 2) |
 | `scripts/app/lean.mjs`, `src/native/sitefile.ts` | What the phone apps leave out and read from the website when it is asked for |
 | `src/city3d/roles.ts`, `folk-cards.ts` | Who is enslaved, freed or free; what a tap on somebody tells |
 | `src/city3d/hear.ts`, `sound.ts`, `sounds.ts` | What can be heard from where one stands, how it is played, the recordings |

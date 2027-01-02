@@ -11418,9 +11418,9 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
   await page.context().close();
 }
 
-// 92c. Tenochtitlan in 3D (Phase 7, step 1), on a phone: its card has "See its ground plan in 3D". In autumn 1519 the lake lies round the
+// 92c. Tenochtitlan in 3D (Phase 7, steps 1 and 2), on a phone: its card has "See it from the air in 3D". In autumn 1519 the lake lies round the
 // island, and today there is none; a tap on the Great Temple, a canal, a garden, a causeway and the lake gives their cards, and today the
-// Cathedral's. It can only be flown over yet: no Walk, no people to follow, no tours, no sound. Compare shows both times; back closes it; the search finds it.
+// Cathedral's. Its houses, gardens and trees are there; a house tapped on tells what it is. It can only be flown over yet: no Walk, no people to follow, no tours, no sound. Compare shows both times; back closes it; the search finds it.
 {
   const { page, errors } = await open({ ...devices['Pixel 7'] }, '#p=globe&l=political&c=-99.131,19.435,8&lang=en');
   const F = (fn, arg) => page.evaluate(fn, arg);
@@ -11438,18 +11438,30 @@ for (const dev of ['Pixel 7', 'iPhone 13']) {
     const out = { state: i.state, error: i.error, title: document.querySelector('.c3d-title strong')?.textContent, meshes: i.meshes, triangles: i.triangles, buttons: [...document.querySelectorAll('.c3d .seg-btn')].filter((b) => b.offsetParent).map((b) => b.textContent).join(),
       lists: [...document.querySelectorAll('.c3d select')].filter((b) => b.offsetParent).length, sound: !!document.querySelector('.c3d-sound')?.offsetParent, spots: document.querySelectorAll('.c3d-goto option').length, clock: document.querySelector('.c3d-foot')?.innerText.replace(/\s+/g, ' ') ?? '',
       temple: card(at('great-temple'), 'then', 'stucco'), canal: card([-1020, 420], 'then', 'water'), garden: card([-1500, 420], 'then', 'milpa'), plot: card([300, -100], 'then', 'patio'), way: card([(way[3][0] + way[4][0]) / 2, (way[3][1] + way[4][1]) / 2], 'then', 'sidewalk'), lake: card([-2500, -500], 'then', 'water'), cathedral: card(at('cathedral'), 'now', 'stucco'), wet: [wet('then', -2500, -500), wet('now', -2500, -500)] };
+    for (let k = 0; k < 200 && !v.beds; k++) await new Promise((r) => setTimeout(r, 100));
+    out.homes = [v.homes?.n ?? 0, v.plants?.counts.then ?? 0, v.homes?.tiles.length ?? 0];
+    // Over a thatched hut, looking down on its roof.
+    if (v.homes) {
+      const H = v.homes, k = [...Array(H.tiles[0].n[0]).keys()].find((q) => H.look[q * 4] === 3) ?? 0, r = document.querySelector('.c3d canvas').getBoundingClientRect(), p = [H.spot[k * 4], H.spot[k * 4 + 1] + H.size[k * 4 + 1], H.spot[k * 4 + 2]];
+      v.controls.target.set(...p); v.camera.position.set(p[0] + 4, p[1] + 30, p[2] + 6); v.controls.update();
+      await new Promise((d) => setTimeout(d, 900));
+      const n = v.controls.target.clone().set(...p).project(v.camera);
+      v.tap(r.left + ((n.x + 1) / 2) * r.width, r.top + ((1 - n.y) / 2) * r.height);
+      out.hut = text(); v.hideCard();
+    }
     v.setEpoch('compare');
     await new Promise((r) => setTimeout(r, 800));
     out.compare = i.epoch;
     v.setEpoch('then');
     return out;
   });
-  check(/See its ground plan in 3D \(preview\)/.test(btn) && o.state === 'ready' && /Tenochtitlan, autumn 1519/.test(o.title) && o.meshes > 200 && o.triangles > 150000 && o.buttons === 'Autumn 1519,Today,Compare' && o.lists === 1 && !o.sound && o.spots > 10 && o.compare === 'compare',
+  check(/See it from the air in 3D \(preview\)/.test(btn) && o.state === 'ready' && /Tenochtitlan, autumn 1519/.test(o.title) && o.meshes > 200 && o.triangles > 150000 && o.buttons === 'Autumn 1519,Today,Compare' && o.lists === 1 && !o.sound && o.spots > 10 && o.compare === 'compare',
     `Tenochtitlan opens from its card ("${btn}"): ${o.title}, ${o.meshes} meshes, ${Math.round(o.triangles)} triangles; ${o.buttons} ${o.error}`);
-  check(/^Great Temple/.test(o.temple) && /^Canal/.test(o.canal) && /^Garden plot in the lake/.test(o.garden) && /^House plot/.test(o.plot) && /^Causeway to Iztapalapa/.test(o.way) && /^Lake Texcoco/.test(o.lake) && /^Cathedral/.test(o.cathedral) && o.wet.join() === 'true,false' && /A first step: the ground plan/.test(o.clock) && !/Roman/.test(o.clock),
+  check(/^Great Temple/.test(o.temple) && /^Canal/.test(o.canal) && /^Garden plot in the lake/.test(o.garden) && /^House plot/.test(o.plot) && /^Causeway to Iztapalapa/.test(o.way) && /^Lake Texcoco/.test(o.lake) && /^Cathedral/.test(o.cathedral) && o.wet.join() === 'true,false' && /Houses and gardens stand/.test(o.clock) && !/Roman/.test(o.clock),
     `its cards: ${['temple', 'canal', 'garden', 'plot', 'way', 'lake', 'cathedral'].map((k) => `"${o[k].slice(0, 34)}…"`).join(', ')}; the lake was there and is gone (${o.wet.join()}); "${o.clock.slice(0, 70)}…"`);
   await F(() => window.atlas.shell.back());
   await page.waitForTimeout(500);
+  check(o.homes[0] > 100e3 && o.homes[1] > 40e3 && /^Thatched hut/.test(o.hut ?? '') && /imagined/.test(o.hut), `its houses, walls and crops (${o.homes[0]} pieces on ${o.homes[2]} squares) and ${o.homes[1]} plants; a tap on a roof: "${(o.hut ?? '').slice(0, 60)}…"`);
   const shut = await F(() => !window.atlas.city3d.isOpen && !document.querySelector('.c3d')), hits = await F(() => window.atlas.shell.search.extra.flatMap((f) => f('tenochtitlan 3d', (s) => (/Tenochtitlan in 3D/i.test(s) ? 80 : 0))).map((h) => h.label));
   check(shut && hits.includes('Tenochtitlan in 3D'), `back closes it, and the search finds it: ${hits.join(', ')}`);
   check(errors.length === 0, `no console errors (${errors.slice(0, 3).join(' | ')})`);

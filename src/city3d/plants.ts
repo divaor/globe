@@ -5,7 +5,7 @@
 import * as THREE from 'three';
 import { renderGroup, uniform } from 'three/tsl';
 import type { WebGPURenderer } from 'three/webgpu';
-import { KINDS, grow, isShrub, leafPicture, type Plant } from './grow';
+import { KINDS, grow, isShrub, leafPicture, type Detail, type Plant } from './grow';
 import { SHEET, SMALL, WHOLE, cardMaterial, plantMaterial, studioMaterial } from './leaves';
 import type { DateId } from './seasons';
 import type { Time, TownLight } from './townlight';
@@ -65,6 +65,10 @@ export class Few {
   }
 }
 
+/** What grows in a city: its kinds as their file numbers them, which are low, and how each is grown. */
+export interface Flora { kinds: readonly string[]; low: (k: number) => boolean; grow: (k: number, detail: Detail, date: DateId) => Plant; /** the picture its leaves are cut from; left out: grow.ts's */ leaves?: (size: number) => THREE.DataTexture }
+const ROMAN: Flora = { kinds: KINDS, low: isShrub, grow: (k, detail, date) => grow(KINDS[k], detail, date) };
+
 type Rest = [renderer: WebGPURenderer, town: TownLight, lands: Record<Time, (x: number, z: number) => number>, layers: Record<Time, number>, small: boolean];
 
 export class Plants {
@@ -85,23 +89,26 @@ export class Plants {
   private readonly picked = new THREE.Vector3(NaN, 0, 0);
 
   /** Grown a kind at a time, with a pause for a frame in between: a phone would stand still for half a second. */
-  static async load(file: ArrayBuffer, date: DateId, ...rest: Rest): Promise<Plants> {
+  static async load(file: ArrayBuffer, date: DateId, flora: Flora | undefined, ...rest: Rest): Promise<Plants> {
+    const of = flora ?? ROMAN;
     const all: Plant[][] = [];
     for (const detail of ['near', 'mid', 'picture'] as const) {
       const row: Plant[] = [];
-      for (const k of KINDS) { row.push(grow(k, detail, date)); await new Promise((r) => setTimeout(r)); }
+      for (let k = 0; k < of.kinds.length; k++) { row.push(of.grow(k, detail, date)); await new Promise((r) => setTimeout(r)); }
       all.push(row);
     }
-    return new Plants(all, file, ...rest);
+    return new Plants(of, all, file, ...rest);
   }
 
-  private constructor([near, mid, whole]: Plant[][], file: ArrayBuffer, renderer: WebGPURenderer, town: TownLight, lands: Record<Time, (x: number, z: number) => number>, layers: Record<Time, number>, small: boolean) {
+  private readonly low: Flora['low'];
+  private constructor(flora: Flora, [near, mid, whole]: Plant[][], file: ArrayBuffer, renderer: WebGPURenderer, town: TownLight, lands: Record<Time, (x: number, z: number) => number>, layers: Record<Time, number>, small: boolean) {
     const head = new Int32Array(file, 0, 3), view = new DataView(file);
     if (head[0] !== 1 || file.byteLength !== 32 + 8 * (head[1] + head[2])) throw new Error('not the plants’ file');
     this.counts = { then: head[1], now: head[2] };
-    this.leaves = leafPicture(small ? 512 : 1024);
+    const low = (this.low = flora.low);
+    this.leaves = (flora.leaves ?? leafPicture)(small ? 512 : 1024);
     this.sheet = this.pictures(renderer, whole, small ? 96 : 128);
-    const balls = near.map((p, k) => [p.middle, p.radius, isShrub(k) ? MID.shrub : MID.tree, isShrub(k) ? SHRUBS_TO : 1e6]);
+    const balls = near.map((p, k) => [p.middle, p.radius, low(k) ? MID.shrub : MID.tree, low(k) ? SHRUBS_TO : 1e6]);
     const card = new THREE.PlaneGeometry(2, 2);
     const make = (time: Time, from: number) => {
       const spots = read(view, from, this.counts[time], (x, z) => town.at(time, x, z), lands[time]);
@@ -189,7 +196,7 @@ export class Plants {
       const dx = at[i * 4] - eye.x, dz = at[i * 4 + 2] - eye.z;
       if (Math.abs(dx) > MID.tree || Math.abs(dz) > MID.tree) continue;
       // (A small one, a card sooner: leaves.ts reckons the same.)
-      const reach = (isShrub(kind[i]) ? MID.shrub : MID.tree) * k * sooner(at[i * 4 + 3]), d = Math.hypot(dx, at[i * 4 + 1] - eye.y, dz);
+      const reach = (this.low(kind[i]) ? MID.shrub : MID.tree) * k * sooner(at[i * 4 + 3]), d = Math.hypot(dx, at[i * 4 + 1] - eye.y, dz);
       if (d > reach) continue;
       (d < reach * WHOLE ? near : mid)[kind[i]].add(spots, i);
     }
